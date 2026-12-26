@@ -1,0 +1,130 @@
+{
+ "title": "Is it done?",
+ "intro": "You are learning how to tell whether food is done, and when only a thermometer can say it is safe.",
+ "errors": {
+  "looks-at-meat": {
+   "means": "You may carry a good sign for bread over to meat.",
+   "next": "Ask yourself: can this food make somebody ill if it is not hot enough inside?"
+  },
+  "measures-everything": {
+   "means": "You are careful, but slow.",
+   "next": "Ask yourself: what happens if a carrot is a little too firm?"
+  },
+  "wrong-direction": {
+   "means": "You may think of the heat only.",
+   "next": "Ask yourself: how far must the heat travel, and from what start?"
+  },
+  "thinks-it-changes-nothing": {
+   "means": "You may think only the dial counts.",
+   "next": "Change one thing and picture two pans side by side."
+  },
+  "sees-a-change-everywhere": {
+   "means": "You may take each detail for a clue.",
+   "next": "Ask yourself: does it change the way the heat takes to the middle?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "which-check": {
+   "title": "Which check?",
+   "about": "This checks that you can choose the check that settles whether food is done."
+  },
+  "longer-or-shorter": {
+   "title": "Longer or shorter?",
+   "about": "This checks that you can say how one change moves the cooking time."
+  },
+  "write-the-missing-line": {
+   "title": "Write the missing line",
+   "materials": "Paper and a pencil",
+   "setup": "A recipe for {food} says only:\n{old}",
+   "say": "Write a better line. When does the cook look first? What shows that it is done? What if it is not? Is safety part of it, or only taste? Here is one good line:\n{key}",
+   "watch": [
+    {
+     "see": "If your line has a time and a sign:",
+     "means": "The time says when to look, the sign says when to stop.",
+     "next": "Add what to do if the sign is not there."
+    },
+    {
+     "see": "If you gave meat a color:",
+     "means": "Color does not show safety.",
+     "next": "Put the number in."
+    },
+    {
+     "see": "If you gave the potatoes a temperature:",
+     "means": "It would work, but a fork is faster.",
+     "next": "Save the thermometer for food that can make people ill."
+    },
+    {
+     "see": "If your line is long:",
+     "means": "A cook reads it with full hands.",
+     "next": "Cut it to two sentences."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "after 18 minutes a toothpick from the middle comes out clean; if not, 2 more minutes": "After 18 minutes a toothpick from the middle comes out clean.\nIf not, 2 more minutes.",
+    "until 165°F (74°C) in the thickest part, away from the bone; clear juice proves nothing": "Until 165°F (74°C) in the thickest part, away from the bone.\nClear juice proves nothing.",
+    "after 15 minutes a fork slides into the biggest piece": "After 15 minutes a fork slides into the biggest piece.",
+    "until 165°F (74°C), tip in from the side; the time depends on thickness": "Until 165°F (74°C), tip in from the side.\nThe time depends on thickness.",
+    "deep golden, and hollow when a grown-up taps the bottom; a thermometer shows about 200°F (93°C)": "Deep golden, and hollow when a grown-up taps the bottom.\nA thermometer shows about 200°F (93°C)."
+   }
+  },
+  "who-is-right": {
+   "title": "Who is right?",
+   "materials": "A partner for the second voice, or two colors of ink",
+   "setup": "Two cooks talk:\n{talk}",
+   "say": "Who is right about safety? Who is right about taste? What would each have to show the other? Write the next two lines of the talk. Then compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you kept safety and taste apart:",
+     "means": "Most kitchen quarrels end there.",
+     "next": "Say which of the two this one is about."
+    },
+    {
+     "see": "If you sided with the more careful one:",
+     "means": "Careful is not always right: a carrot needs no thermometer.",
+     "next": "Ask what could happen to the eater."
+    },
+    {
+     "see": "If you wrote that both are right:",
+     "means": "That can be true when one means taste.",
+     "next": "Say what each one means."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "Ben: the sign beats the clock": "Ben: the sign beats the clock.",
+    "Leo: for poultry only 165°F counts": "Leo: for poultry only 165°F (74°C) counts.",
+    "Sam: “I want 165°F for the carrots, to be safe.” Kim: “A fork goes in, that is enough.”": "Sam: “I want 165°F (74°C) for the carrots, to be safe.” Kim: “A fork goes in, that is enough.”",
+    "Kim: a carrot needs no safe number; softness is the question": "Kim: a carrot needs no safe number.\nSoftness is the question.",
+    "Omar: safe at 145°F and 3 minutes; Ida may still like it browner": "Omar: safe at 145°F (63°C) and 3 minutes.\nIda may still like it browner."
+   }
+  }
+ },
+ "lines": {
+  "check": "Which check settles whether it is done? Tap one. Then tap the check mark.",
+  "time": "The recipe was tested one way, and this cook changes one thing. How long will it take? Tap one. Then tap the check mark.",
+  "check.t": "Here an undercooked middle can make people ill, and no look shows it.",
+  "check.f": "Softness or a dry middle is the whole question here, and that can be felt.",
+  "check.l": "What you want is a color, a melt, a boil or a sound, and that can be seen or heard.",
+  "check.w1": "The crust can be golden while the chicken inside is not at 165°F (74°C).",
+  "check.w2": "A toothpick shows whether the middle is still wet batter.",
+  "check.w3": "Cooks fish out one strand, let it cool and bite: no hard core.",
+  "check.w4": "A toothpick from the middle comes out clean.",
+  "check.w5": "A cooled spoonful shows whether the grain still has a hard core.",
+  "check.w6": "Canned chickpeas are already cooked. Only the softness is a matter of taste.",
+  "check.w7": "The pops grow rare: two or three seconds between them.",
+  "time.m": "The heat has farther to go, starts from colder food, or is weaker.",
+  "time.s": "The heat has a shorter way, starts from warmer food, or is stronger.",
+  "time.n": "The pieces and the heat around them are the same, so the way to the middle is the same.",
+  "time.w1": "Crowded vegetables give off steam, and the pan stays cooler.",
+  "time.w2": "High up water boils at a lower temperature, so boiling cooks more slowly.",
+  "time.w3": "Moving air carries heat to the food faster. Many recipes then lower the oven by about 25°F.",
+  "time.w4": "Split lentils have lost their skins and are thinner.",
+  "time.w5": "The little salt that cooks use changes the boiling point by far less than a degree.",
+  "time.w6": "Boiling water stays at the same temperature, however wildly it bubbles."
+ }
+}

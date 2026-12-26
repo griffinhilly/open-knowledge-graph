@@ -1,0 +1,218 @@
+{
+ "title": "Cell theory",
+ "intro": "You are learning the three statements of cell theory. A theory in science is not a guess. It is an explanation that has passed many tests.",
+ "errors": {
+  "mixes-up-the-statements": {
+   "means": "You may be taking one of the three statements for another.",
+   "next": "Ask: is this about what things are made of, the smallest thing that lives, or where cells come from?"
+  },
+  "takes-theory-for-a-guess": {
+   "means": "You may be reading “theory” as a guess, as people often do in daily talk.",
+   "next": "Ask how many findings the explanation accounts for."
+  },
+  "thinks-it-can-start-from-nothing": {
+   "means": "You may think living things can arise from food, water or dirt.",
+   "next": "Ask whether a spore or an egg could have got in."
+  },
+  "thinks-viruses-are-cells": {
+   "means": "You may be counting viruses as cells.",
+   "next": "Ask whether it can take in food and divide by itself."
+  },
+  "thinks-tiny-is-not-alive": {
+   "means": "You may not be counting one cell as a living thing.",
+   "next": "Name what this one cell does by itself."
+  },
+  "mixes-up-the-history": {
+   "means": "A finding may have gone to the wrong time or person.",
+   "next": "Ask which tools they had and what others had seen before."
+  },
+  "takes-one-case-for-all": {
+   "means": "A few cases may look like proof for every case.",
+   "next": "Ask what a single counterexample, one case that breaks the rule, would do."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "which-statement-does-it-support": {
+   "title": "Which statement?",
+   "about": "This checks that you can link a finding to one of the three statements."
+  },
+  "does-it-follow": {
+   "title": "Does it follow?",
+   "about": "This checks that you can judge what a finding shows and spot a wrong step."
+  },
+  "at-the-edge": {
+   "title": "At the edge of life",
+   "materials": "paper and pencil",
+   "setup": "The case: {c}. Is it alive?\nWhat is known: {f}",
+   "say": "1. List four or five things that you think every living thing does or has.\n2. Test the case against each.\n3. Write the best reason for yes and for no, so that people on each side would agree.\n4. What point of your list does your answer hang on?\n5. Does cell theory decide it? Say why.\n6. Change one point. What falls out or comes in?",
+   "watch": [
+    {
+     "see": "If your list would let a flame in:",
+     "means": "The list is too wide.",
+     "next": "Add something that only living things have."
+    },
+    {
+     "see": "If your list would shut out a mule, which can hardly ever have young:",
+     "means": "Having young should not be asked of each single animal.",
+     "next": "Ask it of the mule's cells, or of its kind."
+    },
+    {
+     "see": "If one side is much weaker:",
+     "means": "You have already made up your mind.",
+     "next": "Write the weak side again, as its lawyer would."
+    },
+    {
+     "see": "If you say that it hangs on the definition:",
+     "means": "You have found the heart of the question.",
+     "next": "Say why a good definition is still worth having."
+    }
+   ],
+   "values": {
+    "it has genes and a coat; it changes over time; it does not feed and does not divide; copies are built only in a living cell": "It has genes and a coat. It changes over time. It does not feed or divide. Copies are built only in a living cell.",
+    "its cells do almost nothing for years; with water they start again; some seeds have sprouted after hundreds of years": "Its cells do almost nothing for years. With water they start again. Some seeds have sprouted after hundreds of years.",
+    "its parents are a horse and a donkey; it eats, grows and heals; it can hardly ever have young of its own": "Its parents are a horse and a donkey. It eats, grows and heals. It can hardly ever have young of its own.",
+    "it takes in oxygen, grows, moves and makes new flames; it has no cells and passes on no plan": "It takes in oxygen, grows, moves and makes new flames. It has no cells and passes on no plan."
+   }
+  },
+  "letter-to-the-doubter": {
+   "title": "Answer the doubter",
+   "materials": "paper and pencil",
+   "setup": "It is {y}. Somebody writes to you:\n“{d}”",
+   "say": "1. Write back. Begin with what the person has rightly seen.\n2. Draw a test with two jars or flasks that differ in one thing only.\n3. Write what each side should expect to see: “If you are right” and “If I am right.”\n4. Compare with the test that was really made:\n{t}\n5. What doubt is still left?\n6. Sign with your name and the year.",
+   "watch": [
+    {
+     "see": "If your two jars differ in two things:",
+     "means": "Nobody can tell which one mattered.",
+     "next": "Make one of them the same."
+    },
+    {
+     "see": "If you write only what you expect:",
+     "means": "The other side cannot lose.",
+     "next": "Write what would prove you wrong."
+    },
+    {
+     "see": "If you would like to try it at home:",
+     "means": "The wish is a good sign, but rotting meat and old broth grow germs.",
+     "next": "Keep it on paper."
+    },
+    {
+     "see": "If you find a doubt that is left:",
+     "means": "You are thinking like the people of that time.",
+     "next": "Invent a test that would remove it."
+    }
+   ],
+   "safety": "Keep this test on paper only. Do not grow anything from meat, broth or old food.",
+   "values": {
+    "maggots come from rotting meat; everybody has seen it": "Maggots come from rotting meat. Everybody has seen it.",
+    "broth goes cloudy with tiny life, though I boiled it": "Broth goes cloudy with tiny life, though I boiled it.",
+    "you spoil the air when you seal the flask": "You spoil the air when you seal the flask.",
+    "two jars of meat, one open, one under fine cloth: flies come to both, maggots only in the open one": "Two jars of meat, one open and one under fine cloth. Flies come to both, but maggots appear only in the open one.",
+    "boil longer, and seal one flask while it boils; leave the other one open": "Boil longer and seal one flask while it boils. Leave the other one open.",
+    "a flask with a long bent neck: air comes in, dust stays in the bend": "A flask with a long bent neck lets air in, while dust stays in the bend."
+   }
+  }
+ },
+ "lines": {
+  "support": "Which of the three statements does this finding bear on? Tap one. Then tap the check mark.",
+  "support.m": "It tells what a living thing is built from.",
+  "support.u": "It tells what one cell can do by itself, or that less than a cell cannot live.",
+  "support.f": "It tells where a cell comes from.",
+  "support.w1": "The small rooms show that onion is built of cells.",
+  "support.w2": "The tiles show that frog skin is built of cells.",
+  "support.w3": "The finding shows that animals and plants are both built of cells.",
+  "support.w4": "The finding shows that very different living things are built of cells.",
+  "support.w5": "The disks show that blood holds cells, the red blood cells.",
+  "support.w6": "The finding shows that even the pores of a leaf are bordered by cells.",
+  "support.w7": "The finding shows that one more animal is built of cells.",
+  "support.w8": "The finding shows that hard bone holds cells inside it.",
+  "support.w9": "The boxes show that seaweed is built of cells with walls.",
+  "support.w10": "The finding shows that the layers of a jellyfish are built of cells.",
+  "support.w11": "The finding shows that a root tip is built of cells.",
+  "support.w12": "The finding shows that one cell is enough to live.",
+  "support.w13": "The finding shows that what is less than a cell does not go on living.",
+  "support.w14": "The finding shows that one cell can live without a body around it.",
+  "support.w15": "The finding shows that one cell can live outside the body if it is fed.",
+  "support.w16": "The finding shows that one part of a cell cannot live alone.",
+  "support.w17": "The finding shows that one cell does everything it needs to live.",
+  "support.w18": "The finding shows that one cell can notice things and act by itself.",
+  "support.w19": "The finding shows that a part of a cell is not alive by itself.",
+  "support.w20": "The finding shows that one cell can feed itself and move by itself.",
+  "support.w21": "The finding shows that one cell can keep itself going for a while.",
+  "support.w22": "The finding shows that a single heart cell is already active.",
+  "support.w23": "The finding shows that a new cell comes from an old cell.",
+  "support.w24": "The finding shows that cells come quickly from other cells.",
+  "support.w25": "The finding shows that new cells come from old ones.",
+  "support.w26": "The finding shows that new skin comes from skin cells.",
+  "support.w27": "The finding shows that without a cell getting in, no cells appear.",
+  "support.w28": "The finding shows that all your many cells came from one cell.",
+  "support.w29": "The finding shows that a new yeast cell comes from a mother cell.",
+  "support.w30": "The finding shows that one old cell has become two new cells.",
+  "support.w31": "The finding shows that maggots come from eggs, and eggs from flies.",
+  "support.w32": "The finding shows that even cells that make you ill come from cells.",
+  "support.w33": "The finding shows an unbroken line of cells back to the first ones.",
+  "theory.i1": "What does “theory” mean in “cell theory”? Tap one. Then tap the check mark.",
+  "theory.i1.why": "A theory in science ties together findings from countless living things and has passed many tests.",
+  "theory.i2": "What was Hooke looking at? Tap one. Then tap the check mark.",
+  "theory.i2.why": "Cork is dead bark, so only the walls of its cells were left.",
+  "theory.i3": "Which idea did this help to prepare? Tap one. Then tap the check mark.",
+  "theory.i3.why": "It showed that one cell can live alone, though that was said clearly only much later.",
+  "theory.i4": "What was new about their claim? Tap one. Then tap the check mark.",
+  "theory.i4.why": "They named one building block for plants and animals, which surprised many people.",
+  "theory.i5": "Which statement had to be mended? Tap one. Then tap the check mark.",
+  "theory.i5.why": "Remak saw cells divide, so new cells do not form out of a liquid.",
+  "theory.i6": "What does this show? Tap one. Then tap the check mark.",
+  "theory.i6.why": "Remak wrote it first, yet many books name only Virchow.",
+  "theory.i7": "What did the cloth keep out? Tap one. Then tap the check mark.",
+  "theory.i7.why": "Air went through the cloth, so air alone makes no maggots.",
+  "theory.i8": "What does this speak against? Tap one. Then tap the check mark.",
+  "theory.i8.why": "The broth stayed clear until the neck was broken off and germs got in.",
+  "theory.i9": "Why does this objection not work here? Tap one. Then tap the check mark.",
+  "theory.i9.why": "The neck was bent and left open, so fresh air could reach the broth.",
+  "theory.i10": "Which step goes too far? Tap one. Then tap the check mark.",
+  "theory.i10.why": "Ten plants support the statement, but ten cases cannot prove it for every living thing.",
+  "theory.i11": "Choose the finding that would do it. Tap one. Then tap the check mark.",
+  "theory.i11.why": "One clear living thing without cells would be enough to change the statement.",
+  "theory.i12": "Why is a virus not called a cell? Tap one. Then tap the check mark.",
+  "theory.i12.why": "It has no working parts of its own for feeding or dividing.",
+  "theory.i13": "Where is the gap in this argument? Tap one. Then tap the check mark.",
+  "theory.i13.why": "A virus does not copy itself, because a living cell builds the copies.",
+  "theory.i14": "What is the best reply to Lena? Tap one. Then tap the check mark.",
+  "theory.i14.why": "How the first cells arose about four billion years ago is still studied, and this statement does not answer it.",
+  "theory.i15": "Does the third statement say that cells live forever? Tap one. Then tap the check mark.",
+  "theory.i15.why": "It speaks of where cells come from, and many cells die every second.",
+  "theory.i16": "Does this break the first statement? Tap one. Then tap the check mark.",
+  "theory.i16.why": "Living things also hold material that their cells have made.",
+  "theory.i17": "What does this alga show? Tap one. Then tap the check mark.",
+  "theory.i17.why": "It has very many nuclei in one space, so it stretches what we mean by “cell.”",
+  "theory.i18": "Where did the new skin cells come from? Tap one. Then tap the check mark.",
+  "theory.i18.why": "Skin cells at the edge and below the cut divide.",
+  "theory.i19": "What does the third statement suggest? Tap one. Then tap the check mark.",
+  "theory.i19.why": "Cells come from cells, and this thought still guides the search for causes of cancer.",
+  "theory.i20": "Where did the mold come from? Tap one. Then tap the check mark.",
+  "theory.i20.why": "Spores are cells from a mold that was there before.",
+  "theory.i21": "Which statement gets support? Tap one. Then tap the check mark.",
+  "theory.i21.why": "The slice shows what a mushroom is built of.",
+  "theory.i22": "Which statement gets support? Tap one. Then tap the check mark.",
+  "theory.i22.why": "The film shows where the new cell came from.",
+  "theory.i23": "Why did cell theory come so late? Tap one. Then tap the check mark.",
+  "theory.i23.why": "Through a poor lens a cell is only a gray spot.",
+  "theory.i24": "Which came last? Tap one. Then tap the check mark.",
+  "theory.i24.why": "Hooke worked in 1665, Schwann in 1839 and Pasteur about 1860.",
+  "theory.i25": "What does the first statement say about this robot? Tap one. Then tap the check mark.",
+  "theory.i25.why": "Every living thing has cells by this statement, though people can argue about how to define life.",
+  "theory.i26": "Why does this help medicine? Tap one. Then tap the check mark.",
+  "theory.i26.why": "Cells share a common plan, so yeast can teach us about our own cells.",
+  "theory.i27": "What is right instead? Tap one. Then tap the check mark.",
+  "theory.i27.why": "Cells of one kind are nearly the same size in both animals.",
+  "theory.i28": "What do the single cells show here? Tap one. Then tap the check mark.",
+  "theory.i28.why": "The unit that lives is the cell, even in a body.",
+  "theory.i29": "Why trust the theory anyway? Tap one. Then tap the check mark.",
+  "theory.i29.why": "In science, trust comes from tests that could have failed.",
+  "theory.i30": "How did these long cells come about? Tap one. Then tap the check mark.",
+  "theory.i30.why": "Even this odd case begins with cells that came from cells."
+ }
+}

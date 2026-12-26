@@ -1,0 +1,912 @@
+{
+ "topic": "japanese-yokai-folklore-spirits",
+ "learner": "self",
+ "jobs": {
+  "what-kind-of-yokai": "the variety of the concept",
+  "told-drawn-or-explained": "tell three kinds of source apart",
+  "invent-and-label": "produce, and label it honestly",
+  "a-sound-at-night": "new use: from an experience to a story and to a cause; find what goes too far"
+ },
+ "understand": {
+  "what": "yōkai is a wide Japanese word for strange beings and strange happenings: animals that change shape, old tools that come alive, beings of a certain place, sounds without a cause",
+  "mixed": "they can be dangerous, funny or helpful; “demon” is a poor translation",
+  "sources": "some were collected from people who told of them, some were invented by artists such as Toriyama Sekien in the 18th century or Mizuki Shigeru in the 20th",
+  "kami": "kami are the holy beings of Shinto, a living religion; the line between yōkai and kami is not sharp, and scholars explain it in different ways",
+  "theories": "why people tell of yōkai has several explanations; none covers all"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells kinds of yōkai apart"
+  },
+  "source": {
+   "claim": "explain",
+   "does": "tells a collected tale, an artist’s invention and an explanation apart"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "invents a being of today and labels it honestly"
+  },
+  "explain": {
+   "claim": "transfer",
+   "does": "keeps apart what was noticed, what was told and what may be the cause"
+  }
+ },
+ "errors": {
+  "sees-an-animal": {
+   "looks": "sees an animal that changes",
+   "suggests": "animals may be blamed without being the point",
+   "next": "ask: does a fox, a tanuki or a cat take another shape?"
+  },
+  "sees-a-thing": {
+   "looks": "sees an old thing that comes alive",
+   "suggests": "a tool may be used by somebody else",
+   "next": "ask: is the thing itself alive?"
+  },
+  "sees-a-being-of-a-place": {
+   "looks": "sees a being that lives in one place",
+   "suggests": "a place may only be where it happens",
+   "next": "ask: is there a body that lives there?"
+  },
+  "sees-a-happening": {
+   "looks": "sees a strange happening",
+   "suggests": "something strange occurs in all of them",
+   "next": "ask: is there only a sound, a light or a wall, and nobody to be seen?"
+  },
+  "takes-it-as-told": {
+   "looks": "says it was collected from tellers",
+   "suggests": "it may sound old",
+   "next": "look for a collector, a village, or “people there say”"
+  },
+  "takes-it-as-invented": {
+   "looks": "says that an artist made it up",
+   "suggests": "an artist may have drawn what was told before",
+   "next": "ask: does the line say that the idea is the artist’s own?"
+  },
+  "takes-it-as-an-explanation": {
+   "looks": "says it is an explanation by a scholar",
+   "suggests": "the word “because” may be in a tale too",
+   "next": "ask: does somebody speak about yōkai from outside?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-yokai",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "a": "an animal that takes another shape",
+     "t": "an old thing that has come alive",
+     "p": "a being that lives in one kind of place",
+     "h": "a strange happening"
+    },
+    "items": [
+     {
+      "t": "The kind guest leaves at dawn, and in the snow there are the tracks of a fox.",
+      "g": "a",
+      "e": {
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“The fox has seven disguises, the tanuki has eight,” people say.",
+      "g": "a",
+      "e": {
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A tea kettle on the fire suddenly grows a tail and runs: it was a tanuki all the time.",
+      "g": "a",
+      "e": {
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The old cat stands on its hind legs at night with a towel on its head.",
+      "g": "a",
+      "e": {
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The beautiful stranger is afraid of dogs, for they would smell what she is.",
+      "g": "a",
+      "e": {
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A monk who snores begins to grow fur on his hands.",
+      "g": "a",
+      "e": {
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "He pays with gold coins; in the morning they are dry leaves.",
+      "g": "a",
+      "e": {
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The new servant works well, but her shadow on the paper screen has a tail.",
+      "g": "a",
+      "e": {
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "After a hundred years, a scroll says, tools get a spirit.",
+      "g": "t",
+      "e": {
+       "a": "sees-an-animal",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A straw sandal that somebody has thrown away runs through the house and sings.",
+      "g": "t",
+      "e": {
+       "a": "sees-an-animal",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Lutes and pots march down the street, angry that they were put out with the trash.",
+      "g": "t",
+      "e": {
+       "a": "sees-an-animal",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "An umbrella with one eye hops on one leg.",
+      "g": "t",
+      "e": {
+       "a": "sees-an-animal",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The paper lantern opens a mouth and sticks out its tongue.",
+      "g": "t",
+      "e": {
+       "a": "sees-an-animal",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "At year’s end people sweep out old tools, so that none of them wakes up.",
+      "g": "t",
+      "e": {
+       "a": "sees-an-animal",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The worn-out broom sweeps the yard at night although nobody holds it.",
+      "g": "t",
+      "e": {
+       "a": "sees-an-animal",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The old lute that nobody plays any more plucks its own strings and complains.",
+      "g": "t",
+      "e": {
+       "a": "sees-an-animal",
+       "p": "sees-a-being-of-a-place",
+       "h": "sees-a-happening"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "It has a dish of water on its head, lives in the river and loves cucumbers.",
+      "g": "p",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "h": "sees-a-happening"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "In an old house in Iwate a child is seen in the parlor whom nobody in the family knows.",
+      "g": "p",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "h": "sees-a-happening"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "High in the mountains lives a being with wings and a red face with a long nose.",
+      "g": "p",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "h": "sees-a-happening"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A woman in white meets travelers in a snowstorm.",
+      "g": "p",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "h": "sees-a-happening"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "If you bow, it must bow back, and the water runs out of the dish on its head.",
+      "g": "p",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "h": "sees-a-happening"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A spirit lives in that tree; whoever cuts the tree down will have bad luck.",
+      "g": "p",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "h": "sees-a-happening"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "From the sea rose a being with scales, three legs and a beak, and spoke to an official.",
+      "g": "p",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "h": "sees-a-happening"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "In the mountains lives an old woman, the yamauba; some travelers she helps, others had better run.",
+      "g": "p",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "h": "sees-a-happening"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "On a dark road you suddenly cannot go on, as if a wall stood there.",
+      "g": "h",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "By the river somebody seems to wash beans; you look, and there is nobody.",
+      "g": "h",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "At night the whole house creaks and shakes, and there is no wind.",
+      "g": "h",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "In the hills your call comes back to you a moment later.",
+      "g": "h",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Drums are heard far off at midnight, now here, now there; no feast is on.",
+      "g": "h",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Lights dance over the field, and when you come near, they are gone.",
+      "g": "h",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A gust, and there is a cut on your leg that you did not feel.",
+      "g": "h",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Steps follow you on a dark road; you turn round, and there is nobody.",
+      "g": "h",
+      "e": {
+       "a": "sees-an-animal",
+       "t": "sees-a-thing",
+       "p": "sees-a-being-of-a-place"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "told-drawn-or-explained",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "source",
+    "groups": {
+     "c": "told by people and collected",
+     "i": "made up by an artist",
+     "s": "an explanation by a scholar"
+    },
+    "items": [
+     {
+      "t": "“If you sweep low with a stick, the wall goes away,” people on that coast told Yanagita.",
+      "g": "c",
+      "e": {
+       "i": "takes-it-as-invented",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "In the Tōno district a family grew rich, it was said, as long as the child stayed in the parlor.",
+      "g": "c",
+      "e": {
+       "i": "takes-it-as-invented",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "An old farmer tells a student which pond the kappa lived in.",
+      "g": "c",
+      "e": {
+       "i": "takes-it-as-invented",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Three villages have three names for the same sound by the river.",
+      "g": "c",
+      "e": {
+       "i": "takes-it-as-invented",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A teacher writes to all the schools and asks what the grandparents say about foxes.",
+      "g": "c",
+      "e": {
+       "i": "takes-it-as-invented",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“My aunt saw it on the way to the bath,” begins the note in the collector’s book.",
+      "g": "c",
+      "e": {
+       "i": "takes-it-as-invented",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Two versions of the snow woman’s tale were written down in two valleys.",
+      "g": "c",
+      "e": {
+       "i": "takes-it-as-invented",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "People there say that you must not whistle at night; a visitor noted it in 1910.",
+      "g": "c",
+      "e": {
+       "i": "takes-it-as-invented",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“It sat by that bridge,” says an old woman, and the visitor writes down her words.",
+      "g": "c",
+      "e": {
+       "i": "takes-it-as-invented",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A notebook lists what fishermen in one bay say about lights on the water.",
+      "g": "c",
+      "e": {
+       "i": "takes-it-as-invented",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "In his fourth book of 1784 Sekien drew household goods as beings, most of them his own ideas.",
+      "g": "i",
+      "e": {
+       "c": "takes-it-as-told",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Mizuki Shigeru needed new figures for his comic and thought up some himself.",
+      "g": "i",
+      "e": {
+       "c": "takes-it-as-told",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The famous one-eyed umbrella comes from pictures and plays, not from people who say that they met it.",
+      "g": "i",
+      "e": {
+       "c": "takes-it-as-told",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The painter made a being out of a pun on two words.",
+      "g": "i",
+      "e": {
+       "c": "takes-it-as-told",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A game studio wants a cute ghost for level three and holds a contest.",
+      "g": "i",
+      "e": {
+       "c": "takes-it-as-told",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A book of 1776 gave many beings the look that we know today.",
+      "g": "i",
+      "e": {
+       "c": "takes-it-as-told",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“I drew the wall with eyes and short legs, so that you can like it,” says the artist.",
+      "g": "i",
+      "e": {
+       "c": "takes-it-as-told",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "For a town festival a designer creates a river sprite in the colors of the soccer club.",
+      "g": "i",
+      "e": {
+       "c": "takes-it-as-told",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "For a children’s book a writer thinks up a ghost that lives in a pencil case.",
+      "g": "i",
+      "e": {
+       "c": "takes-it-as-told",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A carver gives the kappa sunglasses, because he finds it funny.",
+      "g": "i",
+      "e": {
+       "c": "takes-it-as-told",
+       "s": "takes-it-as-an-explanation"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The kappa may have served to keep children away from deep water.",
+      "g": "s",
+      "e": {
+       "c": "takes-it-as-told",
+       "i": "takes-it-as-invented"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Komatsu says: kami are worshipped, yōkai are not, and one can turn into the other.",
+      "g": "s",
+      "e": {
+       "c": "takes-it-as-told",
+       "i": "takes-it-as-invented"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Yanagita thought that yōkai were once gods who had lost their worshippers.",
+      "g": "s",
+      "e": {
+       "c": "takes-it-as-told",
+       "i": "takes-it-as-invented"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Inoue Enryō studied them in order to put an end to superstition.",
+      "g": "s",
+      "e": {
+       "c": "takes-it-as-told",
+       "i": "takes-it-as-invented"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A name makes a danger easier to handle, writes one researcher.",
+      "g": "s",
+      "e": {
+       "c": "takes-it-as-told",
+       "i": "takes-it-as-invented"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Wood shrinks and swells with the weather: so the creaking house was explained.",
+      "g": "s",
+      "e": {
+       "c": "takes-it-as-told",
+       "i": "takes-it-as-invented"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Yōkai gather at borders such as dusk, bridges and gates, says one theory.",
+      "g": "s",
+      "e": {
+       "c": "takes-it-as-told",
+       "i": "takes-it-as-invented"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The long nose of the tengu may have grown out of the beak of an older, birdlike form.",
+      "g": "s",
+      "e": {
+       "c": "takes-it-as-told",
+       "i": "takes-it-as-invented"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Perhaps people told of foxes when something odd needed a cause, says a teacher.",
+      "g": "s",
+      "e": {
+       "c": "takes-it-as-told",
+       "i": "takes-it-as-invented"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A book compares kappa tales from forty places and asks what they share.",
+      "g": "s",
+      "e": {
+       "c": "takes-it-as-told",
+       "i": "takes-it-as-invented"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "invent-and-label",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the last bus at night",
+      "m": "a sound that nobody can place"
+     },
+     {
+      "w": "a drawer full of old chargers",
+      "m": "things that are always there when you do not need them"
+     },
+     {
+      "w": "the school hallway in the vacation",
+      "m": "a door that was closed a moment ago"
+     },
+     {
+      "w": "the group chat at two in the morning",
+      "m": "a message that disappears before you can read it"
+     },
+     {
+      "w": "the hour before a thunderstorm",
+      "m": "the silence of the birds"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the place or time: {w} | what is odd there: {m}",
+   "ask": "make up a being or a happening for it: name, look or sound, habit | give it one rule: what must you do, and what must you not do? | draw it, or write 100 words as a person who has met it | write a label under it: “invented by me, today, in the style of a yōkai” | say in one sentence what it tells about the place or the hour",
+   "watch": [
+    {
+     "see": "your being can do everything",
+     "means": "that means it scares nobody",
+     "next": "next, give it one small rule, like the kappa’s bow"
+    },
+    {
+     "see": "you took over a figure from a game",
+     "means": "that means the maker is somebody else",
+     "next": "next, name the source or change it until it is yours"
+    },
+    {
+     "see": "the label feels like a pity",
+     "means": "that means it could pass for real",
+     "next": "next, leave the label on: others will thank you"
+    }
+   ],
+   "safety": "do not use a figure that people worship, such as Inari, and do not make a being out of a real person."
+  },
+  {
+   "id": "a-sound-at-night",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "The house creaks at night although nobody is walking.",
+      "y": "yanari: little beings shake the house",
+      "x": "So people in old Japan were stupid.",
+      "k": "they noticed something real and gave it a name; wood that moves with the weather is one likely cause today"
+     },
+     {
+      "h": "You call into a valley, and the call comes back.",
+      "y": "a spirit of the trees or the mountain answers",
+      "x": "Now that we know about sound waves, the story is worthless.",
+      "k": "the cause and the story do two different jobs; the story still says how the place feels"
+     },
+     {
+      "h": "On a night road you suddenly dare not go on.",
+      "y": "nurikabe: a wall that you cannot see; sweep low with a stick",
+      "x": "This proves that the wall exists.",
+      "k": "it shows that people had this feeling; a tired walker who stops and does something calm may well get on again"
+     },
+     {
+      "h": "By the river it sounds as if beans were being washed.",
+      "y": "azukiarai: go near and you will fall in",
+      "x": "The story was made up by parents to scare children.",
+      "k": "it may have kept children from the water; that somebody made it up for this is a guess"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "what was noticed: {h} | what was told: {y}",
+   "ask": "write what a person could hear, see or feel, without any being | name two possible causes and how you would test one of them | write what the story gives that the cause does not | somebody writes: “{x}” what goes too far? | compare: {k}",
+   "watch": [
+    {
+     "see": "your first line already has a ghost in it",
+     "means": "that means noticing and telling are mixed",
+     "next": "next, use only words for hearing, seeing and feeling"
+    },
+    {
+     "see": "you have one cause and are sure of it",
+     "means": "that means you have not tested it",
+     "next": "next, write what would speak against it"
+    },
+    {
+     "see": "you find the story better than the cause",
+     "means": "that means you can enjoy both",
+     "next": "next, say what each is good for"
+    }
+   ],
+   "safety": "think it through at home; do not go to a river or out onto a road at night for it."
+  }
+ ],
+ "left_out": {
+  "dark tales of origin": "some yōkai are linked to dead children or to violence; left out",
+  "Inari and the shrine fox": "the shrine fox is a messenger in a living religion; named in the lesson, not used as a yōkai in the games",
+  "whether they exist": "the games ask what is told and by whom"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Y%C5%8Dkai",
+  "https://en.wikipedia.org/wiki/Toriyama_Sekien",
+  "https://en.wikipedia.org/wiki/Tsukumogami",
+  "https://en.wikipedia.org/wiki/Kappa_(folklore)",
+  "https://en.wikipedia.org/wiki/Nurikabe",
+  "https://en.wikipedia.org/wiki/Zashiki-warashi",
+  "https://en.wikipedia.org/wiki/Kodama_(spirit)",
+  "https://en.wikipedia.org/wiki/Azukiarai",
+  "https://en.wikipedia.org/wiki/Yanari",
+  "https://en.wikipedia.org/wiki/Kasa-obake",
+  "https://inari.jp/en/faq/ (Fushimi Inari Taisha on its foxes)"
+ ],
+ "lines": {
+  "kind": "what kind of yōkai does this line tell about?",
+  "kind.a": "a fox, a tanuki or a cat is behind it",
+  "kind.t": "a tool or a household object has a spirit of its own",
+  "kind.p": "it has a body and a home: river, mountain, parlor",
+  "kind.h": "something is heard, seen or felt, and nobody is there to be seen",
+  "kind.w1": "a kitsune has worn a human shape",
+  "kind.w2": "the saying is about animals that change",
+  "kind.w3": "the kettle was a disguise, not a living tool",
+  "kind.w4": "a cat that has grown strange with age",
+  "kind.w5": "dogs know a fox in any shape",
+  "kind.w6": "the animal shows through while he sleeps",
+  "kind.w7": "such false money is a joke of foxes and tanuki",
+  "kind.w8": "that is the idea of tsukumogami",
+  "kind.w9": "the sandal itself is alive",
+  "kind.w10": "the old household goods act by themselves",
+  "kind.w11": "the umbrella is the being",
+  "kind.w12": "the lantern itself has come alive",
+  "kind.w13": "they fear the spirit in the old things",
+  "kind.w14": "the broom moves of its own will",
+  "kind.w15": "the kappa belongs to the river",
+  "kind.w16": "the zashiki-warashi belongs to the house and brings it luck",
+  "kind.w17": "the tengu is at home in the mountains",
+  "kind.w18": "the yuki-onna belongs to snow and cold",
+  "kind.w19": "the polite kappa of the rivers",
+  "kind.w20": "a kodama lives in the tree",
+  "kind.w21": "the amabie said that it lived in the open sea",
+  "kind.w22": "the nurikabe is a wall that is felt, not seen",
+  "kind.w23": "the sound is called azukiarai",
+  "kind.w24": "that is called yanari, house creaking",
+  "kind.w25": "people said that a spirit was answering",
+  "kind.w26": "people heard them in old Edo",
+  "kind.w27": "only lights are seen, no body",
+  "kind.w28": "nobody was seen; people gave the happening a name",
+  "source": "where does this come from?",
+  "source.c": "somebody asked people and wrote down what they said",
+  "source.i": "the idea or the look comes from one maker",
+  "source.s": "somebody asks from outside what yōkai are or why people tell of them",
+  "source.w1": "he wrote down what was said there",
+  "source.w2": "from Yanagita’s collection of tales",
+  "source.w3": "a teller, a place and somebody who writes it down",
+  "source.w4": "such lists come from asking people",
+  "source.w5": "the answers are told lore",
+  "source.w6": "a teller speaks from hearsay",
+  "source.w7": "versions are a mark of told tales",
+  "source.w8": "a saying, heard and noted",
+  "source.w9": "one maker thought them up",
+  "source.w10": "they are his",
+  "source.w11": "it lives in pictures, not in reports",
+  "source.w12": "wordplay by one person",
+  "source.w13": "it is designed for the game",
+  "source.w14": "Sekien’s pictures fixed the look",
+  "source.w15": "the look is the artist’s own",
+  "source.w16": "made by one person for one purpose",
+  "source.w17": "a guess about its use",
+  "source.w18": "a rule that sorts beings",
+  "source.w19": "his theory about their origin",
+  "source.w20": "he looked for natural causes",
+  "source.w21": "a reason why people name such things",
+  "source.w22": "a natural cause for the happening",
+  "source.w23": "one theory among several",
+  "source.w24": "a view on how the picture changed",
+  "kind.w29": "the shadow shows the animal",
+  "kind.w30": "the lute itself has come alive",
+  "kind.w31": "the yamauba is at home in the mountains",
+  "kind.w32": "only steps are heard, no body",
+  "source.w25": "a teller, a place and a note",
+  "source.w26": "it was gathered by asking",
+  "source.w27": "one writer thought it up",
+  "source.w28": "the look is his own joke",
+  "source.w29": "a guess about why people tell",
+  "source.w30": "a question from outside the tales"
+ }
+}

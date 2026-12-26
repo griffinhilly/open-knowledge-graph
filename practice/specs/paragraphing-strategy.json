@@ -1,0 +1,725 @@
+{
+ "topic": "paragraphing-strategy",
+ "learner": "self",
+ "understand": {
+  "sign": "a new paragraph is a sign to the reader: here begins something new",
+  "where": "break when the idea, the side, the time, the place or the speaker changes",
+  "size": "length follows the idea; no number of sentences is a law",
+  "short": "a very short paragraph stands out, but only among longer ones",
+  "custom": "customs differ: newspapers and screens like short paragraphs, books carry longer ones",
+  "late": "breaks can be set or moved after the draft: then you see what belongs together"
+ },
+ "can": {
+  "break": {
+   "claim": "recognize",
+   "does": "finds the place where a new idea begins"
+  },
+  "layout": {
+   "claim": "explain",
+   "does": "says whether a layout needs a split, a merger or nothing"
+  },
+  "solo": {
+   "claim": "produce",
+   "does": "gives one sentence a paragraph of its own and judges the effect"
+  },
+  "rebreak": {
+   "claim": "transfer",
+   "does": "takes all breaks out of a text and sets them anew"
+  }
+ },
+ "errors": {
+  "breaks-too-early": {
+   "looks": "breaks inside the first idea",
+   "suggests": "a lively sentence may look like a new start",
+   "next": "say in five words what the text is about so far: does this sentence still fit?"
+  },
+  "breaks-too-late": {
+   "looks": "lets the new idea begin in the old paragraph",
+   "suggests": "the turn may be quiet",
+   "next": "look for the first sentence that no longer fits the first one"
+  },
+  "splits-what-belongs-together": {
+   "looks": "wants to split one idea",
+   "suggests": "it looks long",
+   "next": "do all parts answer the same question?"
+  },
+  "misses-that-it-is-too-full": {
+   "looks": "does not see that there are several ideas",
+   "suggests": "they share a subject",
+   "next": "how many questions are answered here?"
+  },
+  "misses-that-it-is-torn": {
+   "looks": "does not see that one idea is cut apart",
+   "suggests": "short pieces look tidy",
+   "next": "could the second piece stand without the first?"
+  },
+  "goes-by-length-or-rule": {
+   "looks": "goes by a rule of length",
+   "suggests": "may have learned a fixed number of sentences",
+   "next": "forget the count; what is each paragraph for?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-new-idea-begin",
+   "can": "break",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "where",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1 The harbor is busiest before dawn. 2 Fishing boats come in with their lamps on. 3 By noon it is a quiet place. 4 Cats sleep on the nets. 5 One man paints his boat. 6 You can hear the ropes creak.",
+      "a": "before sentence 3",
+      "no": {
+       "before sentence 4": "breaks-too-late",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1 The harbor is busiest before dawn. 2 Fishing boats come in with their lamps on. 3 Buyers shout prices across the ice. 4 By noon it is a quiet place. 5 Cats sleep on the nets. 6 One man paints his boat.",
+      "a": "before sentence 4",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1 Paper is easy to make. 2 Old sheets are soaked in water. 3 The pulp is spread on a frame. 4 Good paper is another matter. 5 It must take ink without blurring. 6 It must fold without cracking.",
+      "a": "before sentence 4",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "1 Paper is easy to make. 2 Old sheets are soaked in water. 3 The pulp is spread on a frame. 4 Then it dries overnight. 5 Good paper is another matter. 6 It must take ink without blurring.",
+      "a": "before sentence 5",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 4": "breaks-too-early"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "1 My aunt collects bells. 2 There is a cow bell in the hall. 3 A ship’s bell hangs by the bath. 4 The smallest fits on a finger. 5 Nobody knows why she began. 6 She says that a dream told her.",
+      "a": "before sentence 5",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 4": "breaks-too-early"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1 My aunt collects bells. 2 There is a cow bell in the hall. 3 Nobody knows why she began. 4 She says that a dream told her. 5 My father blames a loud market. 6 The neighbors have their own story.",
+      "a": "before sentence 3",
+      "no": {
+       "before sentence 4": "breaks-too-late",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1 Penguins do not fly. 2 Their wings are short and stiff. 3 Under water they seem to fly. 4 They beat their wings as birds do. 5 They turn in a flash. 6 A seal has to be quick to catch one.",
+      "a": "before sentence 3",
+      "no": {
+       "before sentence 4": "breaks-too-late",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "1 Penguins do not fly. 2 Their wings are short and stiff. 3 Their bones are heavy. 4 Under water they seem to fly. 5 They beat their wings as birds do. 6 They turn in a flash.",
+      "a": "before sentence 4",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1 The first plan was a disaster. 2 Nobody had asked the cook. 3 The tent had two poles too few. 4 The second plan was shorter. 5 It had three lines. 6 Each line named one person.",
+      "a": "before sentence 4",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1 The first plan was a disaster. 2 Nobody had asked the cook. 3 The tent had two poles too few. 4 The invitations named the wrong day. 5 The second plan was shorter. 6 It had three lines.",
+      "a": "before sentence 5",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 4": "breaks-too-early"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1 Old maps are full of mistakes. 2 Islands appear that nobody ever found. 3 Rivers flow uphill. 4 One map puts a lake in a desert. 5 Yet sailors trusted them. 6 They had nothing better.",
+      "a": "before sentence 5",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 4": "breaks-too-early"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1 Old maps are full of mistakes. 2 Islands appear that nobody ever found. 3 Yet sailors trusted them. 4 They had nothing better. 5 They wrote corrections in the margin. 6 They passed them on to their children.",
+      "a": "before sentence 3",
+      "no": {
+       "before sentence 4": "breaks-too-late",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "1 Our library lends more than books. 2 You can borrow a drill. 3 The idea came from a flood. 4 Many people had lost their tools. 5 The librarian put a box in the hall. 6 Within a week it was full.",
+      "a": "before sentence 3",
+      "no": {
+       "before sentence 4": "breaks-too-late",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1 Our library lends more than books. 2 You can borrow a drill. 3 There are cake pans in all sizes. 4 The idea came from a flood. 5 Many people had lost their tools. 6 The librarian put a box in the hall.",
+      "a": "before sentence 4",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1 Learning to juggle takes patience. 2 At first the balls fly forward. 3 You run after them all evening. 4 Then one day it clicks. 5 Your hands stop asking questions. 6 The balls hang in the air.",
+      "a": "before sentence 4",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1 Learning to juggle takes patience. 2 At first the balls fly forward. 3 You run after them all evening. 4 Your sister laughs. 5 Then one day it clicks. 6 Your hands stop asking questions.",
+      "a": "before sentence 5",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 4": "breaks-too-early"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "1 Moss needs very little. 2 It has no real roots. 3 It drinks through its leaves. 4 It can dry out and turn green again. 5 It gives a great deal. 6 Birds line their nests with it.",
+      "a": "before sentence 5",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 4": "breaks-too-early"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1 Moss needs very little. 2 It has no real roots. 3 It gives a great deal. 4 Birds line their nests with it. 5 It holds rain like a sponge. 6 Tiny animals live in it.",
+      "a": "before sentence 3",
+      "no": {
+       "before sentence 4": "breaks-too-late",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1 The judge listened to the baker first. 2 He had sold forty loaves, he said. 3 The customer told another story. 4 Her loaf weighed far too little. 5 She had weighed it twice. 6 Her neighbor had watched.",
+      "a": "before sentence 3",
+      "no": {
+       "before sentence 4": "breaks-too-late",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "1 The judge listened to the baker first. 2 He had sold forty loaves, he said. 3 The scale had been checked in May. 4 The customer told another story. 5 Her loaf weighed far too little. 6 She had weighed it twice.",
+      "a": "before sentence 4",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1 Kites were used for work. 2 They carried fishing lines over water. 3 They lifted instruments into clouds. 4 Today most of them fly for fun. 5 Families meet on windy hills. 6 Clubs build kites as long as a bus.",
+      "a": "before sentence 4",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 5": "breaks-too-late"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1 Kites were used for work. 2 They carried fishing lines over water. 3 They lifted instruments into clouds. 4 One helped to start a bridge. 5 Today most of them fly for fun. 6 Families meet on windy hills.",
+      "a": "before sentence 5",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 4": "breaks-too-early"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1 The new boy said little. 2 He ate alone by the window. 3 He drew in the margin of his book. 4 He answered with a nod. 5 On Thursday the class rabbit escaped. 6 Chairs fell over.",
+      "a": "before sentence 5",
+      "no": {
+       "before sentence 3": "breaks-too-early",
+       "before sentence 4": "breaks-too-early"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1 The new boy said little. 2 He ate alone by the window. 3 On Thursday the class rabbit escaped. 4 Chairs fell over. 5 Somebody screamed. 6 The rabbit hid behind the piano.",
+      "a": "before sentence 3",
+      "no": {
+       "before sentence 4": "breaks-too-late",
+       "before sentence 5": "breaks-too-late"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "split-join-or-leave",
+   "can": "layout",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "layout",
+    "groups": {
+     "s": "Split it: more than one idea in one paragraph",
+     "j": "Join it: one idea is torn apart",
+     "l": "Leave it as it is"
+    },
+    "items": [
+     {
+      "t": "One paragraph: how to build a kite, how to fly it, who invented it.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "j": "misses-that-it-is-too-full",
+       "l": "misses-that-it-is-too-full"
+      }
+     },
+     {
+      "t": "One paragraph: all reasons for the tunnel and all reasons against it.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "j": "misses-that-it-is-too-full",
+       "l": "misses-that-it-is-too-full"
+      }
+     },
+     {
+      "t": "One paragraph: Mia asks, Tom answers, Mia laughs and replies.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "j": "misses-that-it-is-too-full",
+       "l": "misses-that-it-is-too-full"
+      }
+     },
+     {
+      "t": "One paragraph: my first day at camp and my last day, six weeks later.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "j": "misses-that-it-is-too-full",
+       "l": "misses-that-it-is-too-full"
+      }
+     },
+     {
+      "t": "One paragraph: the recipe, and the life story of the cook.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "j": "misses-that-it-is-too-full",
+       "l": "misses-that-it-is-too-full"
+      }
+     },
+     {
+      "t": "One paragraph: ten sentences on life in the village, then ten on life in the city.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "j": "misses-that-it-is-too-full",
+       "l": "misses-that-it-is-too-full"
+      }
+     },
+     {
+      "t": "One paragraph: the hero’s childhood, the war, the wedding of his daughter.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "j": "misses-that-it-is-too-full",
+       "l": "misses-that-it-is-too-full"
+      }
+     },
+     {
+      "t": "One paragraph: a question to the reader, the history of soap, a call to vote.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "j": "misses-that-it-is-too-full",
+       "l": "misses-that-it-is-too-full"
+      }
+     },
+     {
+      "t": "Two paragraphs: a claim about crows. Then the only proof for it, one sentence long.",
+      "g": "j",
+      "w": "j1",
+      "e": {
+       "s": "misses-that-it-is-torn",
+       "l": "misses-that-it-is-torn"
+      }
+     },
+     {
+      "t": "Three paragraphs: three small examples of the same kindness, one line each.",
+      "g": "j",
+      "w": "j2",
+      "e": {
+       "s": "misses-that-it-is-torn",
+       "l": "misses-that-it-is-torn"
+      }
+     },
+     {
+      "t": "Two paragraphs: how to mix the dough. Then how long to mix it.",
+      "g": "j",
+      "w": "j3",
+      "e": {
+       "s": "misses-that-it-is-torn",
+       "l": "misses-that-it-is-torn"
+      }
+     },
+     {
+      "t": "Four paragraphs of one sentence each: four features of the same face.",
+      "g": "j",
+      "w": "j4",
+      "e": {
+       "s": "misses-that-it-is-torn",
+       "l": "misses-that-it-is-torn"
+      }
+     },
+     {
+      "t": "Two paragraphs: what the word “curfew” means. Then an example of the word in use.",
+      "g": "j",
+      "w": "j5",
+      "e": {
+       "s": "misses-that-it-is-torn",
+       "l": "misses-that-it-is-torn"
+      }
+     },
+     {
+      "t": "Two paragraphs: “The dog had gray ears.” Then: “He also had a gray chin.”",
+      "g": "j",
+      "w": "j6",
+      "e": {
+       "s": "misses-that-it-is-torn",
+       "l": "misses-that-it-is-torn"
+      }
+     },
+     {
+      "t": "Three paragraphs: a number, what was counted, and where.",
+      "g": "j",
+      "w": "j7",
+      "e": {
+       "s": "misses-that-it-is-torn",
+       "l": "misses-that-it-is-torn"
+      }
+     },
+     {
+      "t": "Two paragraphs: a rule of the game. Then its one exception, in five words.",
+      "g": "j",
+      "w": "j8",
+      "e": {
+       "s": "misses-that-it-is-torn",
+       "l": "misses-that-it-is-torn"
+      }
+     },
+     {
+      "t": "One long paragraph: seven steps of a single proof, each resting on the one before.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "s": "splits-what-belongs-together",
+       "j": "goes-by-length-or-rule"
+      }
+     },
+     {
+      "t": "One paragraph of a single sentence after three long ones. It holds the main point.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "s": "splits-what-belongs-together",
+       "j": "goes-by-length-or-rule"
+      }
+     },
+     {
+      "t": "Two paragraphs: what speaks for the tunnel. Then what speaks against it.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "s": "splits-what-belongs-together",
+       "j": "goes-by-length-or-rule"
+      }
+     },
+     {
+      "t": "One paragraph of eleven sentences: a walk through one market, stand by stand.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "s": "splits-what-belongs-together",
+       "j": "goes-by-length-or-rule"
+      }
+     },
+     {
+      "t": "Two paragraphs: the village before the flood. Then the village after it.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "s": "splits-what-belongs-together",
+       "j": "goes-by-length-or-rule"
+      }
+     },
+     {
+      "t": "A news report with six short paragraphs, one fact in each.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "s": "splits-what-belongs-together",
+       "j": "goes-by-length-or-rule"
+      }
+     },
+     {
+      "t": "Two paragraphs: how the clock works. Then who built it.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "s": "splits-what-belongs-together",
+       "j": "goes-by-length-or-rule"
+      }
+     },
+     {
+      "t": "One paragraph of nine lines: a single scene without a pause, as the runner sees it.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "s": "splits-what-belongs-together",
+       "j": "goes-by-length-or-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sentence-alone",
+   "can": "solo",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "somebody searches the whole house for their glasses",
+      "k": "They were on her nose."
+     },
+     {
+      "s": "a team trains for a year for one game",
+      "k": "It rained."
+     },
+     {
+      "s": "a letter is written, torn up and written again",
+      "k": "He never sent it."
+     },
+     {
+      "s": "a town argues about the color of a bench",
+      "k": "Nobody had asked who sits on it."
+     }
+    ]
+   },
+   "materials": "paper or a blank document",
+   "setup": "the scene: {s}",
+   "ask": "write two full paragraphs of four or five sentences about it | then write one sentence that turns everything, for example: {k} | version 1: put this sentence at the end of the second paragraph | version 2: give it a paragraph of its own | read both aloud, or look at both on the page: what does the white space do? | now give three other sentences a paragraph of their own as well: what happens to the first one? | say in one line when a sentence deserves to stand alone",
+   "watch": [
+    {
+     "see": "the lonely sentence is only one more detail",
+     "means": "it cannot carry the weight",
+     "next": "which sentence changes how you see the rest?"
+    },
+    {
+     "see": "you like version 1 better",
+     "means": "allowed; a quiet end can be stronger",
+     "next": "say what you gain by it"
+    },
+    {
+     "see": "all sentences stand alone",
+     "means": "then none stands out",
+     "next": "join them again, all but one"
+    },
+    {
+     "see": "it looks like an advertisement",
+     "means": "too much effect",
+     "next": "use it once per page at most"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "take-out-all-breaks",
+   "can": "rebreak",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a page of a story with some talk in it"
+     },
+     {
+      "w": "a page that explains something"
+     },
+     {
+      "w": "a news report"
+     },
+     {
+      "w": "a text of your own"
+     }
+    ]
+   },
+   "materials": "a text on a screen that you may change, or a copy on paper; a pencil",
+   "setup": "choose {w}",
+   "ask": "remove all breaks, or let somebody read it to you without a pause | mark where you would break, and write in the margin why: new idea, other side, other time, other place, new speaker, or weight | compare with the first version | where do you differ? find a reason for each of the two ways | is there a rule that every break in the text follows? look for one that breaks your rule | where two ways are good, choose by what the reader needs: a rest, or a push",
+   "watch": [
+    {
+     "see": "you break after every fifth sentence",
+     "means": "that is a rule of number",
+     "next": "write the reason in the margin; if there is none, take the break out"
+    },
+    {
+     "see": "you differ from the author",
+     "means": "that is no mistake",
+     "next": "can you say what your break does?"
+    },
+    {
+     "see": "the news report has more breaks than you",
+     "means": "a custom of that kind of text",
+     "next": "compare it with a page of a book"
+    },
+    {
+     "see": "you find no reason for a break",
+     "means": "then there may be none",
+     "next": "see what happens if you join the two"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which sentence belongs under a topic sentence": "topic-sentences-and-unity",
+  "how long a paragraph should be": "no number is scored",
+  "linking words between paragraphs": "transitions-and-cohesion"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html"
+ ],
+ "lines": {
+  "where.i1": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i1.why": "noon turns from the busy hours to the quiet ones; the sentences before it belong to the first idea",
+  "where.i2": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i2.why": "noon turns from the busy hours to the quiet ones; the sentences before it belong to the first idea",
+  "where.i3": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i3.why": "from how paper is made to what good paper must do; the sentences before it belong to the first idea",
+  "where.i4": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i4.why": "from how paper is made to what good paper must do; the sentences before it belong to the first idea",
+  "where.i5": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i5.why": "from the bells themselves to the riddle of how it began; the sentences before it belong to the first idea",
+  "where.i6": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i6.why": "from the bells themselves to the riddle of how it began; the sentences before it belong to the first idea",
+  "where.i7": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i7.why": "from the air to the water; the sentences before it belong to the first idea",
+  "where.i8": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i8.why": "from the air to the water; the sentences before it belong to the first idea",
+  "where.i9": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i9.why": "the second plan is a new point; the sentences before it belong to the first idea",
+  "where.i10": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i10.why": "the second plan is a new point; the sentences before it belong to the first idea",
+  "where.i11": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i11.why": "“Yet” turns from the mistakes to the people who used the maps; what came before belongs to the first idea.",
+  "where.i12": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i12.why": "“Yet” turns from the mistakes to the people who used the maps; what came before belongs to the first idea.",
+  "where.i13": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i13.why": "from what it lends to where the idea came from; the sentences before it belong to the first idea",
+  "where.i14": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i14.why": "from what it lends to where the idea came from; the sentences before it belong to the first idea",
+  "where.i15": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i15.why": "from the hard beginning to the moment of success; the sentences before it belong to the first idea",
+  "where.i16": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i16.why": "from the hard beginning to the moment of success; the sentences before it belong to the first idea",
+  "where.i17": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i17.why": "from what moss needs to what it gives; the sentences before it belong to the first idea",
+  "where.i18": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i18.why": "from what moss needs to what it gives; the sentences before it belong to the first idea",
+  "where.i19": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i19.why": "a new speaker with another account begins; the sentences before it belong to the first idea",
+  "where.i20": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i20.why": "a new speaker with another account begins; the sentences before it belong to the first idea",
+  "where.i21": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i21.why": "from work in the past to fun today; the sentences before it belong to the first idea",
+  "where.i22": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i22.why": "from work in the past to fun today; the sentences before it belong to the first idea",
+  "where.i23": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i23.why": "from what he was like to an event on one day; the sentences before it belong to the first idea",
+  "where.i24": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i24.why": "from what he was like to an event on one day; the sentences before it belong to the first idea",
+  "layout.s1": "It holds three questions: how to build, how to fly and who invented.",
+  "layout.s2": "It holds two sides: reasons for and reasons against.",
+  "layout.s3": "It holds two speakers, and in a story each new speaker gets a new paragraph.",
+  "layout.s4": "It holds two times: the first day and the last.",
+  "layout.s5": "It holds two jobs: steps for cooking and a life story.",
+  "layout.s6": "It holds two places, each with ten sentences of its own.",
+  "layout.s7": "It holds three times: childhood, war and wedding.",
+  "layout.s8": "It holds three jobs: a question, a history and a call.",
+  "layout.j1": "The pieces belong together: the claim needs its proof.",
+  "layout.j2": "The pieces belong together: all three show one kindness.",
+  "layout.j3": "The pieces belong together: both are about one step of the work.",
+  "layout.j4": "The pieces belong together: all four describe one face.",
+  "layout.j5": "The pieces belong together: the example explains the word.",
+  "layout.j6": "The pieces belong together: both describe the gray hair of one dog.",
+  "layout.j7": "The pieces belong together: the number means nothing without the rest.",
+  "layout.j8": "The pieces belong together: the exception limits the rule.",
+  "layout.l1": "It has one job, though it is long: a single proof.",
+  "layout.l2": "It has one job, though it is short: to make the main point stand out.",
+  "layout.l3": "Each paragraph has one job: one side of the question.",
+  "layout.l4": "It has one job, though it is long: a walk through the market.",
+  "layout.l5": "Each paragraph has one job: one time, before or after.",
+  "layout.l6": "Each paragraph has one job: one fact, as newspapers like it.",
+  "layout.l7": "Each paragraph has one job: one question.",
+  "layout.l8": "It has one job, though it is long: a single scene without a pause.",
+  "layout": "What does this layout need?",
+  "layout.s": "the paragraph answers two questions or lets two sides speak at once",
+  "layout.j": "the pieces answer the same question and need each other",
+  "layout.l": "each paragraph has one job, whatever its length"
+ }
+}

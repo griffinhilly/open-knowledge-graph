@@ -1,0 +1,200 @@
+{
+ "title": "Finding and using online help",
+ "intro": "You are learning to find help that fits your fault, and to spot traps that look like help.",
+ "errors": {
+  "takes-the-logo-for-the-maker": {
+   "means": "You may be trusting a logo and color, which are easy to copy.",
+   "next": "Read the address from the right. Which name stands before the ending?"
+  },
+  "throws-out-good-advice": {
+   "means": "You may be throwing out all advice that is not from the maker.",
+   "next": "Advice may be good, so check it."
+  },
+  "first-is-best": {
+   "means": "You may be taking the first result because it is on top.",
+   "next": "Look at the address and for the word “Sponsored.”"
+  },
+  "searches-too-wide": {
+   "means": "You may be searching with words that fit a thousand faults.",
+   "next": "Add the exact message."
+  },
+  "does-not-check-the-fit": {
+   "means": "You may be following an answer to another case.",
+   "next": "Compare version, system and message."
+  },
+  "follows-blindly": {
+   "means": "You may be doing what stands there without understanding it.",
+   "next": "Ask what this step does and whether you can undo it."
+  },
+  "puts-private-things-in": {
+   "means": "You may be putting private things into a search or a question.",
+   "next": "Ask whether the fault depends on your name."
+  }
+ },
+ "tasks": {
+  "what-kind-of-page": {
+   "title": "What kind of page?",
+   "about": "This checks that you can tell the maker’s help, advice and traps apart."
+  },
+  "search-and-fit": {
+   "title": "Search and fit",
+   "about": "This checks that you can search well and judge whether an answer fits."
+  },
+  "a-question-one-can-answer": {
+   "title": "A question one can answer",
+   "materials": "paper, a pencil",
+   "setup": "What happened: {c}",
+   "say": "Write for people who never saw your screen: what you wanted, did, expected and got, plus program and system. Title it in ten words. Strike out private details and complaints. Read it to a partner or a toy. A likely answer is:\n{h}\nCould somebody find it from your text? Which detail decided? Turn the title into three search words.",
+   "safety": "Your question stays on paper, so post nothing.",
+   "watch": [
+    {
+     "see": "If your title is “Help, urgent!”:",
+     "means": "Nobody can tell whether they can help.",
+     "next": "Put the fault itself into it."
+    },
+    {
+     "see": "If you leave out what you expected:",
+     "means": "Then others do not see what is wrong.",
+     "next": "Finish the sentence “I thought that ...”"
+    },
+    {
+     "see": "If you write half a page:",
+     "means": "It may all be true, but the core drowns.",
+     "next": "Underline the three facts that matter."
+    },
+    {
+     "see": "If you find the answer while writing:",
+     "means": "This happens often and is a good result.",
+     "next": "Write the answer below your question."
+    }
+   ],
+   "values": {
+    "you drew a cat for an hour; now the picture is white, but the file is still 4 MB; the program is Paintly 8 on a tablet; you had tapped on something with an eye": "You drew a cat for an hour. Now the picture is white, but the file is still 4 MB. It is Paintly 8 on a tablet. You had tapped something with an eye.",
+    "perhaps the drawing is only hidden: the eye switches a layer off": "Perhaps the drawing is only hidden, because the eye switches a layer off.",
+    "the music program plays, but each note comes half a second late; only with the wireless headphones": "The music program plays, but each note comes half a second late. This happens only with the wireless headphones.",
+    "the sound travels by radio, and that takes time: try it with a cable": "The sound travels by radio, which takes time. Try it with a cable.",
+    "in a table the sum of 2, 3 and 5 is 5; the 2 and the 3 stand at the left edge of their boxes, the 5 at the right": "In a table, the sum of 2, 3 and 5 comes out as 5. The 2 and 3 stand at the left of their boxes, the 5 at the right.",
+    "two of the numbers are stored as text, and the sum leaves them out": "Two numbers are stored as text, so the sum leaves them out.",
+    "the text jumps to a new page after each heading; it began when you chose another pattern for headings": "The text jumps to a new page after each heading. It began when you chose another heading pattern.",
+    "the pattern has “new page before” switched on": "The pattern has “new page before” switched on."
+   }
+  },
+  "should-i-follow-this": {
+   "title": "Should I follow this?",
+   "materials": "a pencil",
+   "setup": "Your fault: in the drawing program, the brushes are gone.\nA tip: {t}",
+   "say": "Who says it, and how do they know? Does it fit your version, system and fault? Explain each step in your own words. Where can you not? Can it be undone, and what is lost at worst? Decide: do it, do it after something, or leave it. Compare:\n{v}\nWrite one rule that fits all four tips.",
+   "safety": "Judge the tips on paper, and carry out none.",
+   "watch": [
+    {
+     "see": "If you go by the number of views:",
+     "means": "Many have seen it, but did it help them?",
+     "next": "Ask who gains if you paste it."
+    },
+    {
+     "see": "If you trust the maker without looking:",
+     "means": "A tip can be right and still cost your drawings.",
+     "next": "Read its second sentence once more."
+    },
+    {
+     "see": "If you refuse all four tips:",
+     "means": "Then the brushes stay gone.",
+     "next": "Find the ones that can be undone."
+    },
+    {
+     "see": "If your rule is “ask before you delete”:",
+     "means": "That is a good beginning.",
+     "next": "Check whether it holds for commands too."
+    }
+   ],
+   "values": {
+    "forum, last month, your version: “Close Paintly, rename the folder brushes to brushes-old, start Paintly again; it makes a new one.”": "A forum, last month, for your version: “Close Paintly, rename the folder brushes to brushes-old, start Paintly again. It makes a new one.”",
+    "a good tip: the old folder is still there, so it can be undone; ask the owner of the device": "A good tip, since the old folder stays and it can be undone. Ask the device’s owner.",
+    "video, 3 million views: “This secret command makes every PC twice as fast. Copy it from below.”": "A video with 3 million views: “This secret command makes every PC twice as fast. Copy it from below.”",
+    "no: nobody says what it does, and it promises too much": "No. Nobody says what it does, and it promises too much.",
+    "the maker’s help: “Reset to factory settings. Your drawings are deleted.”": "The maker’s help: “Reset to factory settings. Your drawings are deleted.”",
+    "right, but dear: first copy the drawings, and try all that is smaller": "Right, but costly. Copy the drawings first, and try smaller fixes before it.",
+    "an AI helper: “Press Ctrl and Alt and B, this repairs brushes.” You find these keys nowhere in the maker’s help.": "An AI helper: “Press Ctrl and Alt and B, this repairs brushes.” The maker’s help lists no such keys.",
+    "ask back or look it up: it can be made up; the keys may do something else": "Ask back or look it up. It can be made up, and the keys may do something else."
+   }
+  }
+ },
+ "lines": {
+  "page": "The program is Paintly, at paintly.example. What kind of help is this? Tap one. Then tap the check mark.",
+  "page.m": "It stands at the maker’s address or in the program itself.",
+  "page.a": "Somebody else wrote it, so it can be good or out of date.",
+  "page.f": "It wants money, access, a call or a command run.",
+  "page.w1": "Help comes in front, and the maker’s name stands before the ending.",
+  "page.w4": "Help does not need to be online.",
+  "page.w5": "It is at the maker’s address, from the maker’s people.",
+  "page.w8": "It is good for seeing whether a fault is already known.",
+  "page.w9": "An equal had the same fault, so check the version.",
+  "page.w11": "It is old, though perhaps still right.",
+  "page.w12": "Your aunt knows much, but her version may differ.",
+  "page.w14": "It sounds sure, so check whether this menu exists.",
+  "page.w15": "It is good on what Paintly is, less on your fault.",
+  "page.w16": "Look for the answer that fits your version.",
+  "page.w17": "A paid spot, another address and a number to call are warnings.",
+  "page.w18": "The name before the ending is “fix-now,” not “paintly.”",
+  "page.w19": "A drawing program does not look for viruses.",
+  "page.w20": "Gift cards are what cheats ask for.",
+  "page.w21": "You would be running a stranger’s command.",
+  "page.w22": "Makers do not call you because of an error.",
+  "page.w23": "An “l” stands in place of the “i.”",
+  "page.w24": "Hurry and a password request are two warning signs.",
+  "fit.i1": "Which search is best? Tap one. Then tap the check mark.",
+  "fit.i1.why": "It has the name, the version and the exact words.",
+  "fit.i2": "What do you leave out of the search? Tap one. Then tap the check mark.",
+  "fit.i2.why": "That part finds nothing and gives away who you are.",
+  "fit.i3": "What do you try next? Tap one. Then tap the check mark.",
+  "fit.i3.why": "Marks ask for those exact words, and some may be only yours.",
+  "fit.i4": "What is it worth to you? Tap one. Then tap the check mark.",
+  "fit.i4.why": "Menus and causes change with version and system.",
+  "fit.i5": "Which one do you read first? Tap one. Then tap the check mark.",
+  "fit.i5.why": "Thanks from 2015 were given to the old version.",
+  "fit.i6": "What do you ask before anything else? Tap one. Then tap the check mark.",
+  "fit.i6.why": "Thirty people can be wrong, or joking.",
+  "fit.i7": "Why can you try this without worry? Tap one. Then tap the check mark.",
+  "fit.i7.why": "You try it, look and set it back.",
+  "fit.i8": "What do you do? Tap one. Then tap the check mark.",
+  "fit.i8.why": "A command runs with your rights, so ask somebody who can read it.",
+  "fit.i9": "What do you conclude? Tap one. Then tap the check mark.",
+  "fit.i9.why": "Check the maker’s help, since a sure-sounding answer can be wrong.",
+  "fit.i10": "What will the first answer be? Tap one. Then tap the check mark.",
+  "fit.i10.why": "A day is lost, so say what exactly at the start.",
+  "fit.i11": "What do you do with it? Tap one. Then tap the check mark.",
+  "fit.i11.why": "The edge shows who you are. Many forums are closed under 13, so ask through a grown-up.",
+  "fit.i12": "What has just helped? Tap one. Then tap the check mark.",
+  "fit.i12.why": "To explain it, you must look at each step.",
+  "fit.i13": "Who alone can open the account? Tap one. Then tap the check mark.",
+  "fit.i13.why": "Accounts need official help, so type the maker’s address yourself.",
+  "fit.i14": "Where do you find the real number? Tap one. Then tap the check mark.",
+  "fit.i14.why": "The FTC warns that false support numbers appear in search results.",
+  "fit.i15": "What does that tell you? Tap one. Then tap the check mark.",
+  "fit.i15.why": "No honest support does that, so stop and tell a grown-up.",
+  "fit.i16": "How do you find the place? Tap one. Then tap the check mark.",
+  "fit.i16.why": "Or switch the help page to Spanish, often at the bottom.",
+  "fit.i17": "What do you owe the next person with this fault? Tap one. Then tap the check mark.",
+  "fit.i17.why": "It makes your own search shorter next time too.",
+  "fit.i18": "What do you add? Tap one. Then tap the check mark.",
+  "fit.i18.why": "Add the version or the error number. In many search engines, -kids leaves out pages with “kids.”",
+  "fit.i19": "What do you make of it? Tap one. Then tap the check mark.",
+  "fit.i19.why": "Somebody who sends the guard away has a reason.",
+  "fit.i20": "When is this the fastest? Tap one. Then tap the check mark.",
+  "fit.i20.why": "What belongs to your version is written in your version.",
+  "fit.i21": "What is a way? Tap one. Then tap the check mark.",
+  "fit.i21.why": "With the exact words you need only a short visit, or ask somebody.",
+  "fit.i22": "Which one first? Tap one. Then tap the check mark.",
+  "fit.i22.why": "Try first what costs little and can be undone.",
+  "fit.i23": "What do you take from it? Tap one. Then tap the check mark.",
+  "fit.i23.why": "The cause can be the same, but the menus differ.",
+  "fit.i24": "What do you answer? Tap one. Then tap the check mark.",
+  "fit.i24.why": "Close the chat and check that the address is really the maker’s.",
+  "page.x1": "The maker’s name stands just before the ending.",
+  "page.x2": "It is part of the program, and it tells you your version.",
+  "page.x3": "Other users wrote it, so check that it fits.",
+  "page.x4": "It may be good, but it is two versions old, so menus may differ.",
+  "page.x5": "Whoever controls your screen can do anything that you can.",
+  "page.x6": "The code opens your account, and it is for you alone."
+ }
+}

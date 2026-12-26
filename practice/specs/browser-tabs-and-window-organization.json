@@ -1,0 +1,825 @@
+{
+ "topic": "browser-tabs-and-window-organization",
+ "learner": "self",
+ "understand": {
+  "tab": "a tab holds one page; a window holds a set of tabs",
+  "sort": "one window for each task, tabs inside it for that task; then the next page is where you expect it",
+  "three": "for each open tab ask: needed now? keep it | needed later? save it | done? close it",
+  "back": "a tab closed by mistake can mostly be opened again; what you had typed into it may be lost; private tabs are gone",
+  "keys": "Ctrl+T new tab, Ctrl+W close, Ctrl+Shift+T open again, Ctrl+Tab next, Ctrl+1 to Ctrl+8 the tab with that number, Ctrl+9 the last one; on a Mac mostly the Command button instead of Ctrl",
+  "number": "there is no proven right number of tabs; it is too many when you can no longer find the one you want or the computer gets slow"
+ },
+ "can": {
+  "press": {
+   "claim": "produce",
+   "does": "knows which keyboard shortcut does a task"
+  },
+  "decide": {
+   "claim": "explain",
+   "does": "keeps, saves or closes a tab for a reason"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans windows and tabs for a real piece of work"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the weak point in how somebody works"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor of the right answer",
+   "suggests": "the two may still be one thing for you",
+   "next": "say in one sentence what the one does and the other does not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not know the word yet",
+   "next": "read the meaning on the page once more, then find the word in the clue that decides"
+  },
+  "keeps-to-be-safe": {
+   "looks": "keeps a page open that is done or needed much later",
+   "suggests": "may fear to lose it",
+   "next": "ask: how would you find it again tomorrow?"
+  },
+  "closes-too-soon": {
+   "looks": "closes a page that is still needed",
+   "suggests": "may want a clean row at any price",
+   "next": "ask: what will you do in the next ten minutes?"
+  },
+  "saves-everything": {
+   "looks": "saves a page that nobody will need again",
+   "suggests": "moves the mess from the tabs to the bookmarks",
+   "next": "ask: when exactly will you open it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-keys",
+   "can": "press",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "keys",
+    "pairs": [
+     {
+      "q": "You want an empty tab beside the one you are reading.",
+      "a": "Ctrl+T",
+      "near": [
+       "Ctrl+N",
+       "Ctrl+Shift+T"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "A second page is needed in this same window, and the first must stay open.",
+      "a": "Ctrl+T",
+      "near": [
+       "Ctrl+N",
+       "Ctrl+Shift+T"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "Time for a new search in this same window, while the old results stay.",
+      "a": "Ctrl+T",
+      "near": [
+       "Ctrl+N",
+       "Ctrl+Shift+T"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "Seven tabs are open; the one in front is no longer needed.",
+      "a": "Ctrl+W",
+      "near": [
+       "Ctrl+T",
+       "Ctrl+Shift+T"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "You read the article to the end; away with it.",
+      "a": "Ctrl+W",
+      "near": [
+       "Ctrl+T",
+       "Ctrl+Shift+T"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "Oops: you just closed the wrong tab.",
+      "a": "Ctrl+Shift+T",
+      "near": [
+       "Ctrl+T",
+       "Ctrl+W"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "Three tabs too many are gone, and you want them back one after the other.",
+      "a": "Ctrl+Shift+T",
+      "near": [
+       "Ctrl+T",
+       "Ctrl+W"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "Go one tab to the right, without the mouse.",
+      "a": "Ctrl+Tab",
+      "near": [
+       "Ctrl+Shift+Tab",
+       "Ctrl+T"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "Walk through all open tabs in turn, from left to right.",
+      "a": "Ctrl+Tab",
+      "near": [
+       "Ctrl+Shift+Tab",
+       "Ctrl+T"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "You went one tab too far to the right.",
+      "a": "Ctrl+Shift+Tab",
+      "near": [
+       "Ctrl+Tab",
+       "Ctrl+Shift+T"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "From right to left, one tab after the other.",
+      "a": "Ctrl+Shift+Tab",
+      "near": [
+       "Ctrl+Tab",
+       "Ctrl+Shift+T"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "Mail is always your first tab; jump there at once.",
+      "a": "Ctrl+1",
+      "near": [
+       "Ctrl+9",
+       "Ctrl+Tab"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "From the sixth tab to the very first, in one step.",
+      "a": "Ctrl+1",
+      "near": [
+       "Ctrl+9",
+       "Ctrl+Tab"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "Twelve tabs are open; you want the last one on the right.",
+      "a": "Ctrl+9",
+      "near": [
+       "Ctrl+1",
+       "Ctrl+Tab"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "Something new opened at the far right. Jump there.",
+      "a": "Ctrl+9",
+      "near": [
+       "Ctrl+1",
+       "Ctrl+Tab"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "You start a new task and want a window of its own for it.",
+      "a": "Ctrl+N",
+      "near": [
+       "Ctrl+T",
+       "Ctrl+W"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "The pages for the trip should not mix with those for school.",
+      "a": "Ctrl+N",
+      "near": [
+       "Ctrl+T",
+       "Ctrl+W"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "You read a long page and look for the word “whale” on it.",
+      "a": "Ctrl+F",
+      "near": [
+       "Ctrl+H",
+       "Ctrl+D"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "Where on this page is the phone number?",
+      "a": "Ctrl+F",
+      "near": [
+       "Ctrl+H",
+       "Ctrl+D"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "A list has 300 names; you want to jump to “Ortega”.",
+      "a": "Ctrl+F",
+      "near": [
+       "Ctrl+H",
+       "Ctrl+D"
+      ],
+      "w": "w20"
+     },
+     {
+      "q": "You will need this page each week and want to save its address.",
+      "a": "Ctrl+D",
+      "near": [
+       "Ctrl+H",
+       "Ctrl+F"
+      ],
+      "w": "w21"
+     },
+     {
+      "q": "Before closing it, you want to keep this address for next month.",
+      "a": "Ctrl+D",
+      "near": [
+       "Ctrl+H",
+       "Ctrl+F"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "Which page was it this morning? Open the list of visited pages.",
+      "a": "Ctrl+H",
+      "near": [
+       "Ctrl+D",
+       "Ctrl+F"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "Yesterday you read about it, then switched the computer off.",
+      "a": "Ctrl+H",
+      "near": [
+       "Ctrl+D",
+       "Ctrl+F"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "Keep all your pages in this one window, but add an empty place for a new address.",
+      "a": "Ctrl+T",
+      "near": [
+       "Ctrl+N",
+       "Ctrl+Shift+T"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "An advertisement opened in a tab in front of you. Away with that one tab.",
+      "a": "Ctrl+W",
+      "near": [
+       "Ctrl+T",
+       "Ctrl+Shift+T"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "The page you closed a minute ago was needed after all.",
+      "a": "Ctrl+Shift+T",
+      "near": [
+       "Ctrl+T",
+       "Ctrl+W"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "Does this long recipe say anything about nuts?",
+      "a": "Ctrl+F",
+      "near": [
+       "Ctrl+H",
+       "Ctrl+D"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "The club’s dates are four clicks deep. Keep the address.",
+      "a": "Ctrl+D",
+      "near": [
+       "Ctrl+H",
+       "Ctrl+F"
+      ],
+      "w": "w29"
+     },
+     {
+      "q": "You closed a page last Friday and know only the day.",
+      "a": "Ctrl+H",
+      "near": [
+       "Ctrl+D",
+       "Ctrl+F"
+      ],
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-save-close",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tab",
+    "groups": {
+     "k": "keep it open",
+     "s": "save it, then close it",
+     "c": "just close it"
+    },
+    "items": [
+     {
+      "t": "the text you are writing for school, at this moment",
+      "g": "k",
+      "e": {
+       "s": "closes-too-soon",
+       "c": "closes-too-soon"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the source that you are quoting from right now",
+      "g": "k",
+      "e": {
+       "s": "closes-too-soon",
+       "c": "closes-too-soon"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "a form, half filled in, that you will send in five minutes",
+      "g": "k",
+      "e": {
+       "s": "closes-too-soon",
+       "c": "closes-too-soon"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the dictionary that you use for every second line of a translation",
+      "g": "k",
+      "e": {
+       "s": "closes-too-soon",
+       "c": "closes-too-soon"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "the map, while you copy the way onto paper",
+      "g": "k",
+      "e": {
+       "s": "closes-too-soon",
+       "c": "closes-too-soon"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a video lesson that you follow step by step just now",
+      "g": "k",
+      "e": {
+       "s": "closes-too-soon",
+       "c": "closes-too-soon"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "a waiting line for tickets that says: “Do not close this page”",
+      "g": "k",
+      "e": {
+       "s": "closes-too-soon",
+       "c": "closes-too-soon"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "your unsent message to the coach",
+      "g": "k",
+      "e": {
+       "s": "closes-too-soon",
+       "c": "closes-too-soon"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "two offers that you are comparing at this moment",
+      "g": "k",
+      "e": {
+       "s": "closes-too-soon",
+       "c": "closes-too-soon"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "a file that is still being uploaded",
+      "g": "k",
+      "e": {
+       "s": "closes-too-soon",
+       "c": "closes-too-soon"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "the reading list for a talk that you give next month",
+      "g": "s",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "c": "closes-too-soon"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "the club’s dates for the whole season",
+      "g": "s",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "c": "closes-too-soon"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "a long article for Sunday",
+      "g": "s",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "c": "closes-too-soon"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "the bus timetable that you look at every week",
+      "g": "s",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "c": "closes-too-soon"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "the start page of an online course that goes on next week",
+      "g": "s",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "c": "closes-too-soon"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "a source for your paper, which you will quote tomorrow",
+      "g": "s",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "c": "closes-too-soon"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "the recipe that you want to cook on Saturday",
+      "g": "s",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "c": "closes-too-soon"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "forms for the summer camp, open until May",
+      "g": "s",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "c": "closes-too-soon"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "a tutorial on knots, for the trip in two weeks",
+      "g": "s",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "c": "closes-too-soon"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "the page where you renew your library books each month",
+      "g": "s",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "c": "closes-too-soon"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "a list of search results; the best page is already open beside it",
+      "g": "c",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "s": "saves-everything"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "today’s weather, which you have read",
+      "g": "c",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "s": "saves-everything"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "the height of a mountain; you wrote the number down an hour ago",
+      "g": "c",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "s": "saves-everything"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "an advertisement that opened by itself",
+      "g": "c",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "s": "saves-everything"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“Page not found”",
+      "g": "c",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "s": "saves-everything"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "the third copy of the same article",
+      "g": "c",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "s": "saves-everything"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“Your message has been sent”",
+      "g": "c",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "s": "saves-everything"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "yesterday’s sports results, which you know by now",
+      "g": "c",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "s": "saves-everything"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "a wrong page that you opened by mistake",
+      "g": "c",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "s": "saves-everything"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "an empty tab",
+      "g": "c",
+      "e": {
+       "k": "keeps-to-be-safe",
+       "s": "saves-everything"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "windows-on-paper",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a talk about owls, in two days",
+      "also": "mail, and music in the background",
+      "v": "window 1: slides and the two or three sources in use; window 2: mail; music in a tab of its own or in its app"
+     },
+     {
+      "job": "a day trip for four friends",
+      "also": "a chat about it",
+      "v": "window 1: map, trains, weather, opening hours; window 2: chat"
+     },
+     {
+      "job": "learning ten words of Spanish",
+      "also": "a video lesson",
+      "v": "window 1: word list and dictionary; window 2, beside it: the video"
+     },
+     {
+      "job": "choosing a used bike with a parent",
+      "also": "homework that is half done",
+      "v": "window 1: three bikes to compare; window 2: homework, put down until later"
+     }
+    ]
+   },
+   "materials": "ten slips of paper, two sheets, a pencil",
+   "setup": "the sheets are windows, the slips are tabs | the work: {job} | also open: {also}",
+   "ask": "write on slips the pages you would open | lay them onto the sheets, one sheet for each task | one plan: {v} | say for each slip: now, later, done | take away until each slip can be read at a glance | a new question comes up in the middle: where does its slip go? | what would you do at the end of the sitting?",
+   "watch": [
+    {
+     "see": "one sheet for all",
+     "means": "works with five pages, hardly with fifteen",
+     "next": "add five more slips and look for one"
+    },
+    {
+     "see": "a sheet for each page",
+     "means": "then the windows are the mess",
+     "next": "ask: which pages belong to one task?"
+    },
+    {
+     "see": "forgets the end",
+     "means": "open tabs are a to-do list without words",
+     "next": "ask: which slips do you save, which go?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "advice-for-a-tab-collector",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "has 40 tabs open, since any of them could be important",
+      "v": "the fear is losing pages: save a set into one folder with a date, then close it"
+     },
+     {
+      "p": "closes everything every hour and searches the same page five times a day",
+      "v": "the row is clean, but the work is double: keep what is in use, save what comes back"
+     },
+     {
+      "p": "has one window for school, chat, videos and games",
+      "v": "each look for a page passes the games: one window for school, the rest in another"
+     },
+     {
+      "p": "saves every page and has 900 bookmarks",
+      "v": "the mess has only moved: save what will be opened again on a day that has a name"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a made-up person, Lin, {p}",
+   "ask": "first say what is good about it: Lin has a reason | then name what it costs Lin on one afternoon | give one change, only one, small enough to begin today | one view: {v} | how will Lin notice after a week that it helped? | argue against your own advice: for whom would it be wrong?",
+   "watch": [
+    {
+     "see": "laughs at Lin",
+     "means": "most people know this from themselves",
+     "next": "ask: which reason does Lin have?"
+    },
+    {
+     "see": "gives five rules",
+     "means": "nobody keeps five at once",
+     "next": "choose the one that saves most"
+    },
+    {
+     "see": "names an exact number of tabs",
+     "means": "there is no proof for a number",
+     "next": "say how one notices that it is too many"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a browser keeps": "web-browser-essentials",
+  "folders for bookmarks": "browser-bookmarks-and-favorites-management",
+  "windows of other programs": "window-taskbar-and-window-switching",
+  "Safari and Firefox shortcuts": "a few differ; not scored",
+  "more shortcut items": "24 clues for 11 shortcuts; more would repeat the same thought"
+ },
+ "sources": [
+  "https://support.google.com/chrome/answer/157179"
+ ],
+ "lines": {
+  "keys": "Windows or Chromebook, with Chrome or Edge: which shortcut?",
+  "keys.why": "T stands for tab, N for new window, W closes, Shift often turns something round",
+  "keys.w1": "T for tab",
+  "keys.w2": "open a new tab, then type the address there",
+  "keys.w3": "a new tab for the new search",
+  "keys.w4": "W closes only the tab in front",
+  "keys.w5": "W closes only the tab in front",
+  "keys.w6": "it brings the last closed tab back",
+  "keys.w7": "each press brings one back",
+  "keys.w8": "Tab walks to the right",
+  "keys.w9": "each press goes one farther",
+  "keys.w10": "Shift turns the direction round",
+  "keys.w11": "Shift turns the direction round",
+  "keys.w12": "the number is the place in the row",
+  "keys.w13": "numbers jump, Tab walks",
+  "keys.w14": "9 always means the last, however many there are",
+  "keys.w15": "9 is the last, not the ninth",
+  "keys.w16": "N for new window",
+  "keys.w17": "one window for each task",
+  "keys.w18": "F for find",
+  "keys.w19": "F searches only the page in front",
+  "keys.w20": "F for find",
+  "keys.w21": "D makes a bookmark",
+  "keys.w22": "save first, then close",
+  "keys.w23": "H for history",
+  "keys.w24": "the history lists it with the time",
+  "tab": "you clean up your tabs. What fits this one best?",
+  "tab.k": "it is needed in what you are doing right now",
+  "tab.s": "it will be needed, but not in this sitting",
+  "tab.c": "it is done, or found again in a moment",
+  "tab.w1": "you work in it",
+  "tab.w2": "you look at it every minute",
+  "tab.w3": "closing may lose what you typed",
+  "tab.w4": "you go back to it all the time",
+  "tab.w5": "you still need it for some minutes",
+  "tab.w6": "it runs beside your work",
+  "tab.w7": "closing loses the place",
+  "tab.w8": "closing may lose it",
+  "tab.w9": "you need both side by side",
+  "tab.w10": "closing may stop it",
+  "tab.w11": "you need it, but later",
+  "tab.w12": "you will open them many times",
+  "tab.w13": "it need not wait open for days",
+  "tab.w14": "a bookmark is always one click away",
+  "tab.w15": "you will be back",
+  "tab.w16": "tomorrow you must find it again",
+  "tab.w17": "it is not needed until then",
+  "tab.w18": "they are needed later, and hard to find again",
+  "tab.w19": "the address is enough until then",
+  "tab.w20": "a regular visit deserves a bookmark",
+  "tab.w21": "it did its job",
+  "tab.w22": "tomorrow it will be out of date",
+  "tab.w23": "the answer is found in a second",
+  "tab.w24": "nobody asked for it",
+  "tab.w25": "there is nothing in it",
+  "tab.w26": "one is enough",
+  "tab.w27": "it has done its job",
+  "tab.w28": "they are read",
+  "tab.w29": "it was never needed",
+  "tab.w30": "it holds nothing",
+  "keys.w25": "T for tab.",
+  "keys.w26": "W closes only the tab in front.",
+  "keys.w27": "It brings the last closed tab back.",
+  "keys.w28": "F finds the word on the page in front.",
+  "keys.w29": "D makes a bookmark.",
+  "keys.w30": "The history lists pages by day."
+ }
+}

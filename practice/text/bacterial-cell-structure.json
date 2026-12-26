@@ -1,0 +1,215 @@
+{
+ "title": "Bacterial cell structure",
+ "intro": "You are learning the parts of a bacterium, a living thing made of one cell without a nucleus. You learn what each part does.",
+ "errors": {
+  "gives-it-a-nucleus": {
+   "means": "You may be giving a bacterium parts that only larger cells have.",
+   "next": "Ask whether there is a membrane around the DNA."
+  },
+  "mixes-up-wall-and-membrane": {
+   "means": "You may be mixing up the wall and the membrane, which both lie around the cell.",
+   "next": "Remember that the wall holds the shape and the membrane chooses what passes."
+  },
+  "thinks-all-have-all-parts": {
+   "means": "You may think every bacterium has every part, because drawings show them all at once.",
+   "next": "Ask whether the cell could live without that part."
+  },
+  "thinks-bacteria-want-to-harm": {
+   "means": "You may be explaining a part by a wish to make people ill.",
+   "next": "Ask what the part does for the cell itself."
+  },
+  "thinks-antibiotics-hit-everything": {
+   "means": "You may expect an antibiotic to work on viruses or on our own cells.",
+   "next": "Ask whether this one has the part that the medicine hits."
+  },
+  "thinks-the-drug-teaches-them": {
+   "means": "It may look as if single bacteria learn to resist a medicine.",
+   "next": "Ask which ones were still alive after it was used."
+  },
+  "slips-in-the-numbers": {
+   "means": "A size or a number has slipped, as large and small numbers are hard to picture.",
+   "next": "Write each step with its units."
+  },
+  "mixes-up-near-ones": {
+   "means": "You may be mixing up two parts or ideas that are close in meaning.",
+   "next": "Say in one sentence what each of the two does."
+  },
+  "does-not-know-it-yet": {
+   "means": "This one may be new to you, or you tapped too fast.",
+   "next": "Find it on the page and say its job aloud."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or a word may be new to you.",
+   "next": "Say in one sentence what makes something belong to each group."
+  }
+ },
+ "tasks": {
+  "whose-part-is-it": {
+   "title": "Whose part is it?",
+   "about": "This checks that you can tell what bacteria have, what your cells have, and what both have."
+  },
+  "part-and-its-job": {
+   "title": "Part and job",
+   "about": "This checks that you can name a part from its job."
+  },
+  "what-would-happen-then": {
+   "title": "What would happen?",
+   "about": "This checks that you can reason from a part to what it causes, with sizes and medicines."
+  },
+  "mend-the-drawing": {
+   "title": "Mend the drawing",
+   "materials": "paper and colored pencils",
+   "setup": "Somebody describes a drawing:\n“{d}”",
+   "say": "1. Draw it as described.\n2. Circle each mistake and give it a number.\n3. For each, write what is wrong and what the cell would lack or could not do.\n4. Compare:\n{e}\n5. Draw it right: a DNA ring, ribosomes as dots, a membrane and a wall. Add extra parts only if you can say what they do.\n6. The cell is 2 micrometers long. How many fit across a pencil line of half a millimeter? (250)",
+   "watch": [
+    {
+     "see": "If you forgot the ribosomes:",
+     "means": "They may look like mere dots to you.",
+     "next": "Ask who builds the proteins."
+    },
+    {
+     "see": "If your wall and your membrane are one line:",
+     "means": "Their two jobs may have melted together.",
+     "next": "Write “holds” and “chooses” beside them."
+    },
+    {
+     "see": "If you left out the flagella and can say why:",
+     "means": "You know that not all bacteria have them.",
+     "next": "Draw a second kind that has them."
+    },
+    {
+     "see": "If your answer to the sum is not 250:",
+     "means": "The units may have slipped.",
+     "next": "Turn half a millimeter into 500 micrometers and divide by 2."
+    }
+   ],
+   "values": {
+    "a rod with a nucleus in the middle, four mitochondria, a membrane outside and a wall inside it, and one long thread at the end": "A rod with a nucleus in the middle, four mitochondria, a membrane outside, a wall inside it and one long thread at the end.",
+    "no nucleus, no mitochondria; the wall lies outside the membrane; the thread is fine: a flagellum": "There is no nucleus and no mitochondria. The wall lies outside the membrane. The thread is fine: it is a flagellum.",
+    "a round cell with a wall and no membrane; its DNA is in the wall; ribosomes only in the nucleus": "A round cell with a wall and no membrane. Its DNA is in the wall, and ribosomes are only in the nucleus.",
+    "a membrane is missing; the DNA lies free inside; there is no nucleus, and ribosomes are all over the inside": "A membrane is missing. The DNA lies free inside. There is no nucleus, and ribosomes are all over the inside.",
+    "a spiral cell with flagella, capsule, pili and wall, and the note: every bacterium looks like this": "A spiral cell with flagella, a capsule, pili and a wall, with a note: every bacterium looks like this.",
+    "each part can occur, the note is wrong: many lack some of them": "Each part can occur, but the note is wrong: many bacteria lack some of them."
+   }
+  }
+ },
+ "lines": {
+  "whose": "Whose cells does this describe? Tap one. Then tap the check mark.",
+  "whose.b": "Our cells have nothing like this.",
+  "whose.h": "Bacteria live without this.",
+  "whose.x": "Every one of these cells needs this.",
+  "whose.w1": "Our cells have a membrane but no wall.",
+  "whose.w2": "Our DNA lies in a nucleus, in many long threads.",
+  "whose.w3": "Our cells have no wall, so penicillin has nothing to stop in them.",
+  "whose.w4": "Our sperm cells swim by lashing a tail, not by turning a thread.",
+  "whose.w5": "These rings are called plasmids, and our cells do not pass them on like this.",
+  "whose.w6": "This slime coat is called a capsule, and our cells have nothing like it.",
+  "whose.w7": "These hairs are pili and their like, which only bacteria have.",
+  "whose.w8": "Even our fastest cells need many hours to split.",
+  "whose.w9": "This is the Gram test, which sorts bacteria by their walls.",
+  "whose.w10": "Hard spores are a way for some bacteria to last, not to multiply.",
+  "whose.w11": "Our cells are parts of a body and are not whole living things by themselves.",
+  "whose.w12": "A nucleus is the main thing our cells have and bacteria lack.",
+  "whose.w13": "Bacteria free the energy of food at their membrane instead.",
+  "whose.w14": "Our cells are often 10 to 30 micrometers long, against 2 for an E. coli.",
+  "whose.w15": "These threads are chromosomes, found in most cells of a person.",
+  "whose.w16": "These are red blood cells, which are cells of our own bodies.",
+  "whose.w17": "Bacteria have almost no inner rooms with skins around them.",
+  "whose.w18": "Our cells join into tissues such as skin, muscle and nerve.",
+  "whose.w19": "A white blood cell can swallow a bacterium whole.",
+  "whose.w20": "Muscle cells are cells of our own bodies.",
+  "whose.w21": "A nerve cell is one of our own cells.",
+  "whose.w22": "Bacteria split in two instead of joining sperm and egg.",
+  "whose.w23": "No cell can do without a membrane.",
+  "whose.w24": "Both use the same DNA code, in a ring or in threads.",
+  "whose.w25": "Ribosomes do the same job in both, though their size differs a little.",
+  "whose.w26": "The watery jelly, called cytoplasm, fills every cell.",
+  "whose.w27": "All living cells take in food and give off waste.",
+  "whose.w28": "In both, new cells come from cells, though they divide in different ways.",
+  "whose.w29": "In both, proteins work as pumps, tools and more.",
+  "whose.w30": "Both kinds of cell are about 70 percent water inside.",
+  "whose.w31": "All known cells carry energy in ATP.",
+  "whose.w32": "Both copy the plan so that each new cell gets one.",
+  "whose.w33": "Water moves toward where more is dissolved, so it leaves either kind of cell.",
+  "bacpart": "Which part does this? Tap one. Then tap the check mark.",
+  "bacpart.why": "Say the name of the part and what it does together.",
+  "bacpart.w1": "The cell wall is a stiff net that holds against the pressure of water.",
+  "bacpart.w2": "Penicillin spoils the building of the cell wall, and without a sound wall the cell bursts.",
+  "bacpart.w3": "The membrane is a thin skin with gates in it.",
+  "bacpart.w4": "The machines that free energy sit in the membrane.",
+  "bacpart.w5": "A flagellum turns like a propeller, and many bacteria have none.",
+  "bacpart.w6": "With a flagellum the cell swims a little, tests, and swims on.",
+  "bacpart.w7": "Pili are short stiff hairs that hold on, and books also call short ones fimbriae.",
+  "bacpart.w8": "A special long pilus forms the bridge for DNA.",
+  "bacpart.w9": "The capsule is a coat of slime that not all kinds have.",
+  "bacpart.w10": "The slime of the capsule holds water.",
+  "bacpart.w11": "Thousands of ribosomes in one cell build its proteins.",
+  "bacpart.w12": "Each grain is a ribosome, a small machine for building proteins.",
+  "bacpart.w13": "The DNA ring lies in a region without a skin around it.",
+  "bacpart.w14": "The DNA ring can be a millimeter or more, in a cell two thousandths of a millimeter long.",
+  "bacpart.w15": "A plasmid is extra, and the cell can often live without it.",
+  "bacpart.w16": "A plasmid passed on is one way that resistance spreads.",
+  "bac.i1": "What happens to this cell? Tap one. Then tap the check mark.",
+  "bac.i1.why": "The wall would have held against the pressure of the water.",
+  "bac.i2": "What does penicillin do to the virus? Tap one. Then tap the check mark.",
+  "bac.i2.why": "A virus has no wall for penicillin to act on.",
+  "bac.i3": "Why does penicillin not burst your cells? Tap one. Then tap the check mark.",
+  "bac.i3.why": "A good medicine hits what the germ has and you do not.",
+  "bac.i4": "Will penicillin work on it? Tap one. Then tap the check mark.",
+  "bac.i4.why": "The target is missing, so a doctor picks another medicine, such as one that hits ribosomes.",
+  "bac.i5": "Which ones are left to multiply? Tap one. Then tap the check mark.",
+  "bac.i5.why": "The medicine did not teach them; it left over the ones that already had the plan.",
+  "bac.i6": "Which is a better sentence? Tap one. Then tap the check mark.",
+  "bac.i6.why": "Single cells mostly do not change, but the mix of the group does.",
+  "bac.i7": "Why does that worry doctors? Tap one. Then tap the check mark.",
+  "bac.i7.why": "A neighbor can get the plan without being a child of that cell.",
+  "bac.i8": "How many in a row make a millimeter? Tap one. Then tap the check mark.",
+  "bac.i8.why": "The sum is 1,000 divided by 2, which is 500.",
+  "bac.i9": "How many are there after 2 hours? Tap one. Then tap the check mark.",
+  "bac.i9.why": "Two hours hold six doublings: 2, 4, 8, 16, 32, 64.",
+  "bac.i10": "Why does this not happen? Tap one. Then tap the check mark.",
+  "bac.i10.why": "Doubling lasts only as long as there is enough of everything.",
+  "bac.i11": "What must go from the drawing? Tap one. Then tap the check mark.",
+  "bac.i11.why": "A bacterium has neither a nucleus nor mitochondria.",
+  "bac.i12": "What is wrong with this? Tap one. Then tap the check mark.",
+  "bac.i12.why": "A nucleus is a room around the DNA, not the DNA itself.",
+  "bac.i13": "Which step is wrong? Tap one. Then tap the check mark.",
+  "bac.i13.why": "Step 2 should say that some have them, and then step 3 no longer follows.",
+  "bac.i14": "How is that possible? Tap one. Then tap the check mark.",
+  "bac.i14.why": "Proteins in the membrane catch sugar and pass a signal to the flagella.",
+  "bac.i15": "What does the color tell? Tap one. Then tap the check mark.",
+  "bac.i15.why": "A thick wall turns purple and a thin wall with an outer skin turns pink, which helps choose a medicine.",
+  "bac.i16": "What is right instead? Tap one. Then tap the check mark.",
+  "bac.i16.why": "Their thin wall lies between two membranes and does not hold the purple dye.",
+  "bac.i17": "What are the spores for? Tap one. Then tap the check mark.",
+  "bac.i17.why": "One cell makes one spore, and one cell comes out again.",
+  "bac.i18": "Which parts help the cells to stay there? Tap one. Then tap the check mark.",
+  "bac.i18.why": "Pili and slime hold on, and such films also grow on teeth until brushing breaks them up.",
+  "bac.i19": "Why is this useful? Tap one. Then tap the check mark.",
+  "bac.i19.why": "The difference gives a medicine its target.",
+  "bac.i20": "How did the capsule become common in them? Tap one. Then tap the check mark.",
+  "bac.i20.why": "Cells with a coat were eaten less, so they were left to divide more often.",
+  "bac.i21": "What does this do for the bacteria? Tap one. Then tap the check mark.",
+  "bac.i21.why": "They get energy, and the acid is waste to them, though we like the taste.",
+  "bac.i22": "How many times as long is the white cell? Tap one. Then tap the check mark.",
+  "bac.i22.why": "The sum is 12 divided by 2, so the big cell can wrap around the small one.",
+  "bac.i23": "What would be better? Tap one. Then tap the check mark.",
+  "bac.i23.why": "A grown-up asks a pharmacy what to do, and nobody takes or shares leftover medicine.",
+  "bac.i24": "What must be special about it? Tap one. Then tap the check mark.",
+  "bac.i24.why": "In most cells the proteins would fall apart in such heat.",
+  "bac.i25": "What does this hint at? Tap one. Then tap the check mark.",
+  "bac.i25.why": "Long ago one cell took another in and it stayed, and many findings support this.",
+  "bac.i26": "Which loss is deadly for any cell? Tap one. Then tap the check mark.",
+  "bac.i26.why": "Without a membrane there is no inside.",
+  "bac.i27": "What is missing in this model? Tap one. Then tap the check mark.",
+  "bac.i27.why": "The sausage skin can stand for the membrane, but the stiff wall must be added.",
+  "bac.i28": "What does most of the work? Tap one. Then tap the check mark.",
+  "bac.i28.why": "Soap loosens the grease in which they stick, and rubbing and rinsing carry them away.",
+  "bac.i29": "What has passed over? Tap one. Then tap the check mark.",
+  "bac.i29.why": "A plasmid passed over, and the giver keeps a copy."
+ }
+}

@@ -1,0 +1,704 @@
+{
+ "topic": "navigating-group-dynamics",
+ "learner": "self",
+ "understand": {
+  "norm": "a norm = what is done here, though often nobody ever said it; you notice it when somebody breaks it",
+  "say": "who has a say need not be who has the title",
+  "voice": "in a well-known experiment with lines, people often went along with a wrong answer that all others gave; when one other person broke ranks, far fewer did",
+  "talk": "three things people say in a group: they open it up, they press, or they bring it to a decision; a good group needs the first and the last",
+  "one": "one person can start a change, but nobody can be made responsible for a whole group",
+  "leave": "you may leave a group that hurts people, and tell a grown-up; that is not telling tales",
+  "quiet": "being quiet is not the same as having nothing to say, and not the same as agreeing"
+ },
+ "can": {
+  "norm": {
+   "claim": "recognize",
+   "does": "tells an unwritten norm from an agreed rule and one person’s habit"
+  },
+  "talk": {
+   "claim": "recognize",
+   "does": "tells what a sentence does in a group"
+  },
+  "map": {
+   "claim": "explain",
+   "does": "finds out who has a say, and predicts a change"
+  },
+  "ally": {
+   "claim": "transfer",
+   "does": "uses the idea of one other voice, and its limits"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "thinks-rules-are-written": {
+   "looks": "takes an unwritten norm for an agreed rule",
+   "suggests": "may think that a rule everybody keeps must have been made",
+   "next": "ask: when was it said, and by whom?"
+  },
+  "takes-a-habit-for-a-norm": {
+   "looks": "takes one person’s way for the group’s way",
+   "suggests": "may see that it happens often",
+   "next": "ask: what would the others do if somebody did it differently?"
+  },
+  "takes-pressure-for-a-decision": {
+   "looks": "takes pressure for a way of deciding",
+   "suggests": "it can end the talk quickly",
+   "next": "ask: may somebody say no after this sentence?"
+  },
+  "takes-a-question-for-delay": {
+   "looks": "takes an open question for trouble or delay",
+   "suggests": "may want to be done",
+   "next": "ask: what could the group find out through it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "norm-rule-or-habit",
+   "can": "norm",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "norm",
+    "groups": {
+     "n": "an unwritten norm",
+     "r": "a rule that was agreed or written",
+     "h": "one person’s habit"
+    },
+    "items": [
+     {
+      "t": "Nobody sits in the last seat, and nobody knows why.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "All wear dark shoes to practice, though no one asked for it.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "Whoever comes late gets groans from everybody.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "In the chat everybody answers within a minute, or gets a question mark.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "When Dana jokes, all laugh, funny or not.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "Here you do not say aloud that you studied.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "New members wait until somebody speaks to them.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "The last one out turns off the light, without a word about it.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "All clap after each solo, since nobody does otherwise.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "At lunch everybody has a fixed place that nobody gave out.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "Nobody admits to liking the old songs.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "Those who disagree say so only on the way home.",
+      "g": "n",
+      "e": {
+       "r": "thinks-rules-are-written"
+      }
+     },
+     {
+      "t": "The club’s paper says: “Whoever misses two meetings gets a call.”",
+      "g": "r"
+     },
+     {
+      "t": "They voted: “Phones go in the basket.”",
+      "g": "r"
+     },
+     {
+      "t": "On the wall it says: “Whoever cooks does not wash up.”",
+      "g": "r"
+     },
+     {
+      "t": "The coach read out what happens when you are late.",
+      "g": "r"
+     },
+     {
+      "t": "All signed that everybody gets to play.",
+      "g": "r"
+     },
+     {
+      "t": "The plan says: “Kim writes, Omar draws.”",
+      "g": "r"
+     },
+     {
+      "t": "They said on day one: “Nobody posts a photo without asking.”",
+      "g": "r"
+     },
+     {
+      "t": "The handbook lists the days for borrowing.",
+      "g": "r"
+     },
+     {
+      "t": "They settled it aloud: “Each speaks once before anyone speaks twice.”",
+      "g": "r"
+     },
+     {
+      "t": "Five fouls and you sit down: it is in the rules of the game.",
+      "g": "r"
+     },
+     {
+      "t": "The choir’s letter asks for a black shirt.",
+      "g": "r"
+     },
+     {
+      "t": "The band shook hands on it: “No practice on Sundays.”",
+      "g": "r"
+     },
+     {
+      "t": "Leo hums while he thinks.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     },
+     {
+      "t": "Ana eats her apple before the bread.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     },
+     {
+      "t": "Raj writes everything in green.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     },
+     {
+      "t": "Mei comes ten minutes early.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     },
+     {
+      "t": "Tom closes his eyes when he listens.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     },
+     {
+      "t": "Ines taps her pen on the table.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     },
+     {
+      "t": "Ben takes notes in little drawings.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     },
+     {
+      "t": "Zoe always ties the left shoe first.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     },
+     {
+      "t": "Kofi counts the stairs.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     },
+     {
+      "t": "Lin calls people by their full name.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     },
+     {
+      "t": "Sam drinks his tea from a jar.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     },
+     {
+      "t": "Nils says goodbye twice.",
+      "g": "h",
+      "e": {
+       "n": "takes-a-habit-for-a-norm"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "open-press-or-decide",
+   "can": "talk",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "talk",
+    "groups": {
+     "o": "invites other views",
+     "p": "puts pressure on somebody",
+     "d": "leads to a decision"
+    },
+    "items": [
+     {
+      "t": "What do we not know yet?",
+      "g": "o",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "Kim, would you like to add something? You need not.",
+      "g": "o",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "Does anybody see it differently?",
+      "g": "o",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "Let each write down an idea before we talk.",
+      "g": "o",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "What speaks against it?",
+      "g": "o",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "I see it differently, and I can tell you why.",
+      "g": "o",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Can you say more about that?",
+      "g": "o",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "Who should we ask who is not here?",
+      "g": "o",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "I may be wrong; what do you see?",
+      "g": "o",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "What would the younger ones say to this?",
+      "g": "o",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "Let us hear two more ideas first.",
+      "g": "o",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "Come on, everybody else agrees.",
+      "g": "p",
+      "e": {
+       "o": "takes-pressure-for-a-decision",
+       "d": "takes-pressure-for-a-decision"
+      }
+     },
+     {
+      "t": "Only you are making trouble.",
+      "g": "p",
+      "e": {
+       "o": "takes-pressure-for-a-decision",
+       "d": "takes-pressure-for-a-decision"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A real friend would say yes.",
+      "g": "p",
+      "e": {
+       "o": "takes-pressure-for-a-decision",
+       "d": "takes-pressure-for-a-decision"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "We have no time for your questions.",
+      "g": "p",
+      "e": {
+       "o": "takes-pressure-for-a-decision",
+       "d": "takes-pressure-for-a-decision"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Whoever is against it can leave.",
+      "g": "p",
+      "e": {
+       "o": "takes-pressure-for-a-decision",
+       "d": "takes-pressure-for-a-decision"
+      }
+     },
+     {
+      "t": "Do not be a baby.",
+      "g": "p",
+      "e": {
+       "o": "takes-pressure-for-a-decision",
+       "d": "takes-pressure-for-a-decision"
+      }
+     },
+     {
+      "t": "You will see what happens if you say no.",
+      "g": "p",
+      "e": {
+       "o": "takes-pressure-for-a-decision",
+       "d": "takes-pressure-for-a-decision"
+      }
+     },
+     {
+      "t": "Nobody wants to hear that.",
+      "g": "p",
+      "e": {
+       "o": "takes-pressure-for-a-decision",
+       "d": "takes-pressure-for-a-decision"
+      }
+     },
+     {
+      "t": "Are you with us or against us?",
+      "g": "p",
+      "e": {
+       "o": "takes-pressure-for-a-decision",
+       "d": "takes-pressure-for-a-decision"
+      }
+     },
+     {
+      "t": "After all we did for you, you owe us this.",
+      "g": "p",
+      "e": {
+       "o": "takes-pressure-for-a-decision",
+       "d": "takes-pressure-for-a-decision"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Then we will tell everybody that it was you.",
+      "g": "p",
+      "e": {
+       "o": "takes-pressure-for-a-decision",
+       "d": "takes-pressure-for-a-decision"
+      }
+     },
+     {
+      "t": "We have two ideas: which fits our goal better?",
+      "g": "d",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "Let us vote, and write down who disagrees.",
+      "g": "d",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "Omar writes, Mei calls, I print: “All right?”",
+      "g": "d",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "We try it for a week and then look again.",
+      "g": "d",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "I sum up: “Friday, three o’clock, in the gym.”",
+      "g": "d",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "All have spoken; can everybody live with plan B?",
+      "g": "d",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "The money is enough for one: which first?",
+      "g": "d",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "The paper is due Thursday, so let us choose today.",
+      "g": "d",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Let us write down what we have settled.",
+      "g": "d",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "Hands up for the lake; hands up for the museum.",
+      "g": "d",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      }
+     },
+     {
+      "t": "We leave it open until Ana is back.",
+      "g": "d",
+      "e": {
+       "p": "takes-a-question-for-delay"
+      },
+      "w": "w7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-has-a-say",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "A band: Ines is the singer and “the boss.” When Raj, the drummer, frowns, the song is dropped.",
+      "c": "Raj is ill for a month"
+     },
+     {
+      "g": "A class project: Tom talks most. Lin has the only list of who does what. Everybody asks Lin.",
+      "c": "Lin shares the list with all"
+     },
+     {
+      "g": "Five friends: nobody decides. They always end up at Kofi’s, because he answers first.",
+      "c": "the question is asked in the morning and answered at noon"
+     },
+     {
+      "g": "A theater group: the two oldest choose the play. Three others only complain on the way home.",
+      "c": "each writes one wish on a slip before the talk"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented group: {g}",
+   "ask": "draw a dot for each person or part of the group | draw an arrow from A to B when B often does what A wants | who has the title, who has the say? | which norm did nobody ever agree on? | now one change: {c} | predict: which arrow gets weaker, which stronger? give a reason, and say what else could happen",
+   "watch": [
+    {
+     "see": "title and say point to different people",
+     "means": "you look at what happens, not at what it is called",
+     "next": "next, find out what the quiet power rests on: knowledge, speed, fear, liking?"
+    },
+    {
+     "see": "you drew all arrows from the one who talks most",
+     "means": "talking and deciding are two things",
+     "next": "next, ask: whose frown stops the plan?"
+    },
+    {
+     "see": "you predict that everything will be fair after one change",
+     "means": "a change can do little, or shift the power to somebody else",
+     "next": "next, find one way it could go wrong"
+    },
+    {
+     "see": "you call the quiet ones weak",
+     "means": "quiet people may agree, wait, be afraid or be thinking",
+     "next": "next, invent a question that would let them answer safely"
+    }
+   ],
+   "safety": "an invented group; do not draw your own friends and leave the sheet about"
+  },
+  {
+   "id": "one-other-voice",
+   "can": "ally",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Seven people say the short line is the longest. The eighth sees that it is not.",
+      "l": "only a line is at stake here; no one gets hurt by a wrong answer"
+     },
+     {
+      "s": "A team laughs at a new player’s shoes. One player does not laugh.",
+      "l": "the one who does not laugh may be next; bringing a grown-up can be better than speaking up"
+     },
+     {
+      "s": "A club votes to skip the safety check, since it takes so long. One member doubts.",
+      "l": "with danger a vote does not count: do not do it, leave, tell a grown-up"
+     },
+     {
+      "s": "A group likes a plan. One member says no to everything, every week.",
+      "l": "a different voice is useful when it brings a reason, not only because it is different"
+     }
+    ]
+   },
+   "materials": "none; paper if you like",
+   "setup": "the experiment: people were asked which line is as long as another; all the others gave the same wrong answer on purpose | people went along with it in about a third of the answers; when one other person broke ranks, far less often | a scene: {s}",
+   "ask": "explain in two sentences why one other voice changes so much | then use it on the scene: what could one more person say or do? | where does the idea reach its limit here? one answer: {l} | last: was it weak to go along? argue both sides",
+   "watch": [
+    {
+     "see": "you say: it is hard to be the only one, not hard to see the line",
+     "means": "that is the point of the experiment",
+     "next": "next, ask what a group could do so that nobody has to be the only one: write first, then talk"
+    },
+    {
+     "see": "you say: “I would never go along”",
+     "means": "most people think so",
+     "next": "next, think of clapping when all clap; nobody needs to hear your example"
+    },
+    {
+     "see": "you make one person responsible for the whole group",
+     "means": "one voice can help, but it does not owe the group a rescue",
+     "next": "next, name who else could act, a grown-up among them"
+    },
+    {
+     "see": "this makes you think of somebody who hurts, threatens or touches you, at home or anywhere",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "do not try the experiment on somebody who does not know about it"
+  }
+ ],
+ "left_out": {
+  "your own groups": "nobody asks who leaves you out or whom you leave out",
+  "what to do when pressed": "peer-pressure-and-decision-making has it",
+  "sharing out work": "cooperation-and-teamwork has it"
+ },
+ "sources": [
+  "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience (summary only)",
+  "https://www.simplypsychology.org/conformity.html (summary only: from about 32 percent of answers to about 5 percent with one who broke ranks)",
+  "https://www.childhelphotline.org/"
+ ],
+ "lines": {
+  "norm": "in an invented group. what is this?",
+  "norm.n": "all keep to it, though it was never agreed; you would notice at once if somebody did it differently",
+  "norm.r": "it was said, voted, signed or printed; you can look it up or ask who made it",
+  "norm.h": "it belongs to one person; the others need not do it",
+  "talk": "somebody says this in a group. what does the sentence do?",
+  "talk.o": "after it, somebody can say something new",
+  "talk.w1": "after it, somebody can say something new | saying no openly makes room for others who doubt",
+  "talk.p": "after it, a no costs something: shame, fear or a place in the group",
+  "talk.w2": "after it, a no costs something: shame, fear or a place in the group | it turns a different view into a fault",
+  "talk.w3": "after it, a no costs something: shame, fear or a place in the group | friendship is used as the price",
+  "talk.w4": "after it, a no costs something: shame, fear or a place in the group | it sounds practical, but it closes one person’s mouth",
+  "talk.w5": "after it, a no costs something: shame, fear or a place in the group | a debt is used to get a yes",
+  "talk.d": "after it, the group knows what is settled or how it will be settled",
+  "talk.w6": "after it, the group knows what is settled or how it will be settled | a real deadline is a reason, not a threat",
+  "talk.w7": "after it, the group knows what is settled or how it will be settled | deciding to wait is a decision"
+ }
+}

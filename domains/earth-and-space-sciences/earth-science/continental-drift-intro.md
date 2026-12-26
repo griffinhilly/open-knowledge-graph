@@ -24,45 +24,68 @@ status: validated
 # Introduction to Continental Drift
 
 ## Core Idea
-Continental drift is the idea that Earth's continents have not always been in their current positions — they have slowly moved over millions of years. In 1912, Alfred Wegener proposed that all the continents were once joined in a single supercontinent called Pangaea, which broke apart and drifted to their present locations. His evidence included the jigsaw-puzzle fit of coastlines (especially South America and Africa), matching fossils on continents now separated by oceans, similar rock formations on different continents, and evidence of past climates in unexpected locations (glacial scratches in tropical Africa). Wegener's idea was rejected at first because he could not explain what force moved the continents, but it was later confirmed by the theory of plate tectonics.
+The continents have not always been where they are, and they still move by a few centimeters a year. About 300 million years ago they were joined in one large land, Pangaea. From 1912 on, Alfred Wegener collected traces. He had coasts that fit, the same fossils, matching rocks and signs of ice in hot lands. Many experts doubted him, since he could not name a force strong enough. When the sea floor was mapped, the missing part was found: plates that carry the continents.
 
 ## How It's Best Learned
-Cut out continent shapes from a map and let students physically fit them together like puzzle pieces, especially South America and Africa. Show maps of fossil distributions — the same land-dwelling reptile (Mesosaurus) found on both South America and Africa, which could not have swum across the Atlantic. Discuss what kind of evidence would convince skeptics. The historical rejection and eventual acceptance of Wegener's idea is also a valuable lesson about how science works.
+1. Trace South America and Africa from a map and cut them out. Sit down, use blunt scissors and cut away from yourself.
+2. Push them together. Where do they fit, and where not?
+3. Write on both pieces, at the right places: Mesosaurus, very old rock, traces of ice.
+4. Cover the coasts with your hand. Do the marks still fit? That is a second, separate trace.
+5. Pull them apart on the table, one finger width at a time. On a small map one width is about 500 kilometers. How many years would that take?
+6. Write what a doubter would say, and what you would answer.
+
+If you get stuck, take one trace and ask how else it could have come about. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Continents move quickly enough that we could notice. They move only a few centimeters per year — about as fast as your fingernails grow.
-- Wegener's idea was accepted immediately. It was rejected for nearly 50 years because he could not explain the mechanism. Only when seafloor spreading was discovered in the 1960s did scientists accept it.
-- The continents float on liquid lava. Continents "float" on the denser but mostly solid mantle rock, which flows extremely slowly.
+- “You could feel or see them move.” It is a few centimeters a year, about as fast as fingernails grow.
+- “Everybody laughed at Wegener for no reason.” The doubters had a good point: no force.
+- “He knew of plates and ridges.” They were found after his death.
+- “Continents swim on lava.” The rock below is hot and solid, and it creeps.
+- “Pangaea was the first land.” There were others before it.
 
 ## Questions
 
 ```yaml
-- question: "What was the strongest evidence that the continents were once joined together?"
+- question: "The same land animal is found as a fossil in Brazil and in South Africa. Why does this speak for lands that were once joined?"
   type: multiple-choice
-  options:
-    - "The continents are all the same shape"
-    - "Matching coastline shapes, identical fossils on separate continents, and matching rock formations across ocean basins"
-    - "Ancient maps showed the continents connected"
-    - "Sailors reported seeing the continents move"
-  answer: 1
-  explanation: "Wegener compiled multiple independent lines of evidence: the jigsaw fit of continents (especially South America and Africa), identical fossils of land animals found on continents now separated by thousands of kilometers of ocean, matching rock types and mountain chains that align when continents are reassembled, and glacial evidence in currently tropical locations."
+  options: ["Fossils are always found near coasts.", "Animals looked alike everywhere then.", "Bones can drift over the sea for years.", "It could not have crossed an ocean."]
+  answer: 3
+  explanation: "A land animal cannot swim across an ocean, and it is unlikely that the same kind arose twice. Together with matching rocks and coasts, this becomes strong."
 
-- question: "Why was Wegener's continental drift hypothesis rejected by most scientists for decades?"
+- question: "Many experts did not accept the idea of Wegener. What was their good point, and what did they overlook?"
   type: short-answer
-  answer: "Wegener could describe the evidence that continents had moved but could not explain what force was powerful enough to move entire continents. Without a plausible mechanism, most scientists found his idea unconvincing, even though his evidence was strong."
-  explanation: "This changed in the 1960s when scientists discovered seafloor spreading and mapped the system of mid-ocean ridges. This provided the mechanism Wegener was missing: the continents are carried on tectonic plates that are pushed and pulled by forces in the mantle. Wegener's observations were vindicated, but the explanation was different from what he had proposed."
+  answer: "Their good point was that the forces he named were far too weak to move continents. They overlooked that several separate traces pointed the same way, which needed an explanation."
+  explanation: "That something happened and how it happened are two questions. In the 1960s the sea floor showed how: new floor forms at ridges, and plates carry the lands."
 
-- question: "Continents move at a rate of several meters per year."
+- question: "At 3 centimeters a year, two continents are 30 kilometers farther apart after a million years."
   type: true-false
-  answer: false
-  explanation: "Continents typically move only a few centimeters per year — about the speed fingernails grow. This is why the movement is undetectable without precise instruments. Over millions of years, however, a few centimeters per year adds up to thousands of kilometers."
+  answer: true
+  explanation: "3 million centimeters are 30,000 meters, or 30 kilometers. In 100 million years that makes 3,000 kilometers, an ocean."
 ```
 
 ## Explainer
-Look at a world map. Notice how the east coast of South America and the west coast of Africa look like they could fit together, like two pieces of a jigsaw puzzle. You are not imagining it. In 1912, a German scientist named **Alfred Wegener** proposed a radical idea: these continents were once joined and have slowly drifted apart over millions of years. He called the original supercontinent **Pangaea**, meaning "all lands."
+Tear a newspaper in two. The edges fit, and the lines of print run on across the tear. Alfred Wegener used this picture himself.
 
-Wegener gathered four types of evidence. First, the **coastline fit** — not just South America and Africa, but when you reassemble all the continents, they fit together remarkably well. Second, **fossils**: identical fossils of Mesosaurus, a small freshwater reptile, were found in both Brazil and South Africa. This animal could not have swum across thousands of kilometers of open ocean, so the simplest explanation is that the two continents were once connected. Third, **matching rocks**: mountain chains and distinctive rock formations on one continent line up perfectly with formations on another when the continents are pushed back together. Fourth, **climate evidence**: glacial scratches and deposits were found in places like India and Africa that are now tropical, suggesting those continents were once near the South Pole.
+He studied weather. He gave a talk on his idea in 1912 and wrote a book in 1915. The idea that continents move is called continental drift. He said they were once one large land, Pangaea.
 
-Despite all this evidence, most scientists rejected Wegener's idea. The problem was the **mechanism** — Wegener could show that continents had moved but could not explain what force was powerful enough to push entire continents across the surface of the Earth. His suggested explanations (centrifugal force, tidal forces) were shown to be far too weak. Without a convincing "how," even strong "what" evidence was not enough.
+His traces:
 
-The answer came decades later, in the 1960s, when scientists discovered **seafloor spreading** — new ocean floor being created at mid-ocean ridges and pushing outward in both directions. This provided the missing mechanism: continents are not plowing through ocean floor like ships through water. Instead, they are passengers riding on huge slabs of Earth's outer layer (tectonic plates) that are moved by forces in the mantle below. Wegener was right about the observation but wrong about the mechanism. His story is a powerful example of how science works — good evidence eventually wins, even when the initial explanation needs revision.
+- Coasts fit.
+- The same fossils, such as the reptile Mesosaurus and the plant Glossopteris, lie on lands far apart. This is fossil evidence.
+- Rocks match.
+- Ice left marks in lands that are hot today.
+
+Many experts doubted him. His forces were far too weak, and his speed was far too high. He had no working mechanism, which means a way for it to happen.
+
+Later, in the 1950s, a long ridge under the Atlantic was mapped, partly by Marie Tharp. It is called a mid-ocean ridge. The sea floor is youngest there, because new floor forms and moves away. This is seafloor spreading. The Earth's stiff outer rock is broken into tectonic plates, which carry land and sea floor. This idea is plate tectonics. Satellites now measure the movement.
+
+Worked example: does it add up?
+
+1. Africa and South America are about 5,000 kilometers apart.
+2. Say they move 4 centimeters a year.
+3. That is 40 kilometers in a million years.
+4. 5,000 ÷ 40 = 125 million years.
+5. The oldest sea floor there, and the last shared land animals, are about 130 million years old.
+6. Two separate ways give nearly one answer.
+
+The plates ride on the mantle, rock that is hot and solid and creeps very slowly. What drives the plates most is still being studied. That something is so, and why it is so, are two questions.

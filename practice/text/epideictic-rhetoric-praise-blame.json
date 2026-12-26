@@ -1,0 +1,188 @@
+{
+ "title": "Epideictic Rhetoric: Praise and Blame",
+ "intro": "You are learning about speeches of praise and blame. They show what a group holds dear.",
+ "errors": {
+  "hears-a-plan": {
+   "means": "You took it for a speech about what to do. A strong wish is not always a plan.",
+   "next": "Ask whether the listeners can make a decision here."
+  },
+  "hears-a-trial": {
+   "means": "You took it for a speech that judges the past. The past tense may have led you.",
+   "next": "Ask whether something is in doubt, or all agree and honor it."
+  },
+  "hears-praise-or-blame": {
+   "means": "You took it for praise or blame. A warm or angry tone may have led you.",
+   "next": "Ask whether the listeners must decide, judge or honor."
+  },
+  "names-it-again": {
+   "means": "You picked another general word of praise. A bigger word still only names.",
+   "next": "Ask whether you could film it."
+  },
+  "shows-another-quality": {
+   "means": "This scene is vivid, but it shows a different quality.",
+   "next": "Ask which quality a stranger would name after this scene."
+  }
+ },
+ "tasks": {
+  "which-of-the-three-kinds": {
+   "title": "Which of the three kinds?",
+   "about": "You tell three kinds of public speech apart."
+  },
+  "which-scene-shows-it": {
+   "title": "Which scene shows it?",
+   "about": "You find the sentence that lets listeners see a quality."
+  },
+  "one-minute-of-praise": {
+   "title": "One minute of praise",
+   "materials": "paper and a timer",
+   "setup": "Praise {w}.\nFor example: {e}.",
+   "say": "Write the quality in one word on the back of the sheet.\nWrite one scene that shows it, without that word.\nSay what would be missing without it.\nEnd with a line that others could say along.\nSpeak or sign for one minute. Can a partner name the word on the back? Alone, record it, play it back after an hour and name it.\nWhy is this praise and not advice? Nobody has to decide anything afterward.",
+   "watch": [
+    {
+     "see": "If your partner names another quality:",
+     "means": "The scene shows that quality more clearly.",
+     "next": "Change your word, or change the scene."
+    },
+    {
+     "see": "If your speech is a list of good qualities:",
+     "means": "Each one stays pale.",
+     "next": "Keep one and give it a scene."
+    },
+    {
+     "see": "If you made it bigger than it was:",
+     "means": "Listeners who know the truth stop believing you.",
+     "next": "Take the true small detail, for it is enough."
+    },
+    {
+     "see": "If your voice shakes or you have to laugh:",
+     "means": "Both belong to such speeches.",
+     "next": "Pause, breathe out and go on."
+    }
+   ],
+   "safety": "Choose freely whom or what you praise. Nobody has to speak about a loss or about family. Do not record other people without asking them."
+  },
+  "what-did-lincoln-honor": {
+   "title": "What did Lincoln honor?",
+   "materials": "paper and a pencil",
+   "setup": "In 1863, during the American Civil War, President Abraham Lincoln spoke for about two minutes. It was the opening of a cemetery for fallen soldiers. One line:\n{q}",
+   "say": "Say the line in your own words. “To hallow” means to make holy.\n{h}\nWhich value does the line hold up?\nThe listeners did not have to vote or judge. So what was the speech for?\nLincoln also asks the living to go on with a task. Why does this break a neat box?\nWrite your own line for a small occasion, with the same turn: not our words, but their deed.",
+   "watch": [
+    {
+     "see": "If you named the value as courage:",
+     "means": "That is one good answer, and sacrifice, equality and duty fit too.",
+     "next": "Give the words in the line that carry it."
+    },
+    {
+     "see": "If you said that he makes a plan:",
+     "means": "The task that he names is a value, not a measure to vote on.",
+     "next": "Say what exactly the listeners would have to decide."
+    },
+    {
+     "see": "If old words stop you:",
+     "means": "That is normal after so many years.",
+     "next": "Put a word of today in its place and read again."
+    },
+    {
+     "see": "If you disagree with a thought in it:",
+     "means": "That is allowed, once you have said what the line does.",
+     "next": "Answer it in a sentence of your own."
+    }
+   ],
+   "values": {
+    "what does he set against what?": "What does he set against what?",
+    "why does he say no three times to the very thing they came for?": "Why does he say no three times to the very thing they came for?",
+    "where does he turn from the dead to the listeners?": "Where does he turn from the dead to the listeners?"
+   }
+  }
+ },
+ "lines": {
+  "kind.f1": "The listeners can still decide about the bridge.",
+  "kind.f2": "The listeners can still decide whether to wait.",
+  "kind.f3": "The listeners can still decide who gets the money.",
+  "kind.f4": "The listeners can still decide between two roads.",
+  "kind.f5": "The listeners can still decide where the market will be.",
+  "kind.f6": "The listeners can still decide about a second nurse.",
+  "kind.f7": "The listeners can still decide whether to sign.",
+  "kind.f8": "The listeners can still decide whether to plant the hill.",
+  "kind.f9": "The listeners can still decide between no and yes.",
+  "kind.f10": "The listeners can still decide to begin with the river.",
+  "kind.f11": "The listeners can still decide who will be captain.",
+  "kind.f12": "The listeners can still decide what happens to the mine.",
+  "kind.p1": "The listeners must judge where she was that night.",
+  "kind.p2": "The listeners must judge whether he is to blame for signing.",
+  "kind.p3": "The listeners must judge which deeds he did.",
+  "kind.p4": "The listeners must judge who wrote the letter.",
+  "kind.p5": "The listeners must judge which story is true.",
+  "kind.p6": "The listeners must judge whether the deed was lawful.",
+  "kind.p7": "The listeners must judge whether the company hid the leak.",
+  "kind.p8": "The listeners must judge which came first, promise or sale.",
+  "kind.p9": "The listeners must judge who struck first.",
+  "kind.p10": "The listeners must judge whether the time can be proved.",
+  "kind.p11": "The listeners must judge who answers for the damage.",
+  "kind.p12": "The listeners must judge whether she is guilty.",
+  "kind.n1": "The line honors her work; it is in the past, but nobody doubts it.",
+  "kind.n2": "The line honors a man for sharing.",
+  "kind.n3": "The line blames cruelty; there is nothing to vote on.",
+  "kind.n4": "The line honors the woman; the name is already chosen.",
+  "kind.n5": "The line honors the graduates for keeping on.",
+  "kind.n6": "The line honors a friend; no real prize is being decided.",
+  "kind.n7": "The line honors people by contrast: called slow, they crossed the desert.",
+  "kind.n8": "The line blames a habit; there is nothing to vote on.",
+  "kind.n9": "The line honors somebody with thanks.",
+  "kind.n10": "The line honors him for work without boasting.",
+  "kind.n11": "The line honors a team; the cup is already given.",
+  "kind.n12": "The line honors the builders; the silence is a sign, not a plan.",
+  "kind": "One line from a speech. Which kind of speech is it?",
+  "kind.f": "A choice lies ahead, and the listeners can decide it.",
+  "kind.p": "Something is in doubt or on trial, and the listeners judge it.",
+  "kind.n": "Nothing has to be decided; the speaker says what deserves honor or shame.",
+  "scene.i1": "Which sentence shows the quality, so that you can see it?",
+  "scene.i1.why": "You can count the eleven times, and that is patience.",
+  "scene.i2": "Which sentence shows the quality, so that you can see it?",
+  "scene.i2.why": "You can picture her at the door, and “alone” shows the risk.",
+  "scene.i3": "Which sentence shows the quality, so that you can see it?",
+  "scene.i3.why": "You can picture the extra plate, and it is there for a stranger.",
+  "scene.i4": "Which sentence shows the quality, so that you can see it?",
+  "scene.i4.why": "You can picture the loose step, and nobody mends it for half a year.",
+  "scene.i5": "Which sentence shows the quality, so that you can see it?",
+  "scene.i5.why": "You can picture the paper going back, and her son waits like the others.",
+  "scene.i6": "Which sentence shows the quality, so that you can see it?",
+  "scene.i6.why": "You can picture the finger, and it points away from herself.",
+  "scene.i7": "Which sentence shows the quality, so that you can see it?",
+  "scene.i7.why": "You can picture him waiting, and it costs him time.",
+  "scene.i8": "Which sentence shows the quality, so that you can see it?",
+  "scene.i8.why": "You can count the checks, and there are three for each bolt.",
+  "scene.i9": "Which sentence shows the quality, so that you can see it?",
+  "scene.i9.why": "You can picture the boat, and he thinks of himself first.",
+  "scene.i10": "Which sentence shows the quality, so that you can see it?",
+  "scene.i10.why": "You can hear the joke, and it makes a broken car funny.",
+  "scene.i11": "Which sentence shows the quality, so that you can see it?",
+  "scene.i11.why": "You can picture him there, and ten defeats do not keep him away.",
+  "scene.i12": "Which sentence shows the quality, so that you can see it?",
+  "scene.i12.why": "You can picture the printed letter, and it shows her own mistake.",
+  "scene.i13": "Which sentence shows the quality, so that you can see it?",
+  "scene.i13.why": "You can hear the hum, and it goes on in the storm.",
+  "scene.i14": "Which sentence shows the quality, so that you can see it?",
+  "scene.i14.why": "You can hear the nine doors, and not one stays open.",
+  "scene.i15": "Which sentence shows the quality, so that you can see it?",
+  "scene.i15.why": "You can picture the open radio, and she is ninety.",
+  "scene.i16": "Which sentence shows the quality, so that you can see it?",
+  "scene.i16.why": "You can picture him stop, and he gives up time for a rival.",
+  "scene.i17": "Which sentence shows the quality, so that you can see it?",
+  "scene.i17.why": "You can picture her sowing, and the flood was only a week ago.",
+  "scene.i18": "Which sentence shows the quality, so that you can see it?",
+  "scene.i18.why": "You can picture the hair, and it finds no gap.",
+  "scene.i19": "Which sentence shows the quality, so that you can see it?",
+  "scene.i19.why": "You can picture him counting, and it is his own wedding.",
+  "scene.i20": "Which sentence shows the quality, so that you can see it?",
+  "scene.i20.why": "You can picture the book, and she keeps its title to herself.",
+  "scene.i21": "Which sentence shows the quality, so that you can see it?",
+  "scene.i21.why": "You can picture the medal, and he wore it only for his mother.",
+  "scene.i22": "Which sentence shows the quality, so that you can see it?",
+  "scene.i22.why": "You can picture the old buttons, and he throws none away.",
+  "scene.i23": "Which sentence shows the quality, so that you can see it?",
+  "scene.i23.why": "You can picture her with the water, and she helps without playing.",
+  "scene.i24": "Which sentence shows the quality, so that you can see it?",
+  "scene.i24.why": "You can picture the list, and everybody can read her mistakes."
+ }
+}

@@ -23,67 +23,98 @@ status: draft
 # Tale Types and the Aarne-Thompson Classification System
 
 ## Core Idea
-The Aarne-Thompson tale-type classification organizes folktales by plot structure and character roles, revealing that similar stories recur across cultures. The system identifies tale types whose versions appear worldwide with local variations, suggesting either cultural transmission or independent invention of similar narrative solutions. Classification enables folklorists to map tale distribution and transformations across regions.
+Many tales are told in many places with other names and details, but with the same plot. Such a plot is called a “tale type”, and a big index gives each type a number: Cinderella is 510A. Three scholars made it: Antti Aarne in 1910, Stith Thompson in 1928 and 1961, and Hans-Jörg Uther in 2004. So it is now called the ATU index. The number helps you find tellings and compare them; it does not say which one is first or best.
 
 ## How It's Best Learned
-Use an Aarne-Thompson index to examine multiple variants of a single tale type from different cultures and time periods. Map which tale types appear in which regions.
+Work alone or with any partner.
+
+1. Choose a tale you know and write its plot in one sentence without names.
+2. Find its number in a free online collection, for example the folktexts pages of D. L. Ashliman, University of Pittsburgh.
+3. Read two tellings from different countries.
+4. Make a table: “who helps”, “what is the sign”, “how does it end”.
+5. Underline what both have. That is close to the type.
+6. Choose one difference and ask what it changes.
+
+Some old tellings are harsh. Stop and take another one if a tale is not for you. If you are stuck, begin with type 510A or 333; you know the plot already.
 
 ## Common Misconceptions
-Tale-type classification reveals which version is the 'original' or most authentic. (All versions are authentic to their culture and moment; classification documents distribution, not hierarchy.) Tales of the same type are essentially identical. (Variants within a type exhibit significant transformation.)
+- The number does not show the original. It shows only which plot it is.
+- One type is not one text, since helpers, signs and endings change.
+- A magic shoe is a motif, one element. A type runs from trouble to end.
+- Does the same plot prove that the tale traveled? People can hit on similar ideas too, so travel has to be shown by dates and routes.
+- The index does not cover the whole world equally. It is fullest for Europe.
 
 ## Questions
 
 ```yaml
-- question: What is the primary purpose of the Aarne-Thompson tale-type classification system?
+- question: "Which of these is a tale type and not a motif?"
   type: multiple-choice
   options:
-  - To rank stories by quality and identify the best versions
-  - To identify recurring narrative structures (plot types) and map how similar stories appear across different cultures and time periods
-  - To prove which culture invented stories first
-  - To eliminate variations and establish a canonical version of each tale
-  answer: 1
-  explanation: The Aarne-Thompson system organizes folktales by plot structure and character roles. It reveals that similar stories recur across cultures with local variations. This enables folklorists to study tale distribution, cultural transmission, and the independent invention of similar narrative solutions to common human problems.
-
-- question: What does the discovery that the same tale type appears in multiple cultures typically suggest?
-  type: multiple-choice
-  options:
-  - One culture stole the story from another, proving cultural hierarchy
-  - The tale is not actually authentic to any culture
-  - Either cultural transmission (the tale spread through trade and contact) or independent invention (cultures developed similar solutions to similar narrative problems) occurred
-  - The tale is too generic to have real cultural significance
+    - "A golden slipper that fits only one girl"
+    - "A bird that can talk and gives good advice"
+    - "A lost shoe leads a prince to a poor girl"
+    - "A stepmother who is cruel to a girl at home"
   answer: 2
-  explanation: When the same tale type appears in different cultures, folklorists investigate whether transmission occurred (through migration, trade, or cultural contact) or whether independent invention explains the similarity (humans face similar challenges and develop similar narrative solutions). Both explanations are valid and interesting.
+  explanation: "It runs from a trouble to an end; the other three are single things or persons that can stand in many plots."
 
-- question: The Aarne-Thompson classification system establishes which version of a tale is the original or most authentic.
+- question: "You find the same type in Norway and in Ireland. What do you know for sure?"
+  type: multiple-choice
+  options:
+    - "The tale began in Norway"
+    - "The plots are similar"
+    - "One telling copied the other"
+    - "Both tellers read one book"
+  answer: 1
+  explanation: "The number says that the plots are similar; where it began and how it traveled needs other evidence, such as dates."
+
+- question: "A tale type number tells you which telling is the oldest."
   type: true-false
   answer: false
-  explanation: Classification documents distribution and structure, not authenticity hierarchy. All versions are authentic to their own culture and moment. The classification system is a research tool, not a ranking of authenticity.
+  explanation: "The number names the plot; age has to be found from dated texts."
 
-- question: All tales classified under the same tale type are essentially identical in plot, characters, and meaning.
+- question: "In two tellings of type 333 the girl can be eaten in one and get away in the other."
   type: true-false
-  answer: false
-  explanation: While tale types share core narrative structure, variants exhibit significant transformation. The same type might be tragic in one culture and comic in another; characters might be gender-reversed; the moral emphasis might differ. Variation within type is significant.
+  answer: true
+  explanation: "In Perrault’s telling of 1697 the wolf eats her; in a French telling written down about 1870 she tricks him and runs home; the type is the same."
 
-- question: Explain what folklorists learn about cultural values and concerns by examining variants of a single tale type across different cultures.
+- question: "Why is it useful to give a tale a number, although no two tellings are the same?"
   type: short-answer
-  answer: "Variants share a core plot, so their differences stand out: which helper appears, what the hero or heroine is rewarded for, and how the story ends show what each culture valued or feared. Comparing Cinderella variants, for instance, shows some centering beauty and marriage and others placing more weight on filial virtue."
-  explanation: Examining variants reveals what each culture emphasized, valued, and worried about. For example, versions of 'Cinderella' across cultures (Chinese, Korean, European, West African) share the core narrative—a mistreated girl, magical assistance, transformation—yet differ in details. What kind of magical helper appears? Does she marry (as in European versions) or accomplish something else? What values does the story affirm? European versions often emphasize beauty and marriage as transformation; some Asian versions emphasize filial piety and virtue more centrally. West African versions might emphasize different family structures and community values. By comparing variants, folklorists learn what narrative problems and solutions each culture developed. This reveals cultural priorities without requiring a hierarchy of authenticity or originality.
+  answer: "The number brings tellings together that have different titles and languages, so you can put them side by side and see what stays and what changes."
+  explanation: "A good answer names a use, such as finding or comparing; if you wrote that it finds the true version, look at the Core Idea again."
 ```
 
 ## Explainer
 
-The Aarne-Thompson tale-type classification system, developed by Antti Aarne in 1910 and expanded by Stith Thompson, provides a systematic method for organizing and studying folktales. Rather than treating tales as isolated narratives from individual cultures, the system identifies tale types—recurring narrative structures that appear across cultures and time periods with local variations. This enables comparative study of how different societies tell similar stories.
+A librarian needs a place for each book. People who study folktales had the same trouble, because one tale has a hundred titles.
 
-The classification works by identifying core plot elements and character roles. "Cinderella" tales, for example, share a recognizable structure: a girl is mistreated by family, receives magical assistance, attends an event where she meets a noble figure (usually a prince), loses a token (shoe, ring), and is identified and elevated through that token. This basic structure appears in hundreds of versions worldwide. The Aarne-Thompson system catalogs this as tale type 510, and folklorists have documented Chinese, Korean, European, West African, and many other versions.
+Antti Aarne in Finland sorted tales by plot in 1910. Stith Thompson in the United States enlarged his list in 1928 and 1961. Hans-Jörg Uther in Germany revised it in 2004. The letters “ATU” stand for the three names.
 
-What makes classification valuable is that it enables comparative study. By identifying variants of the same tale type, folklorists can examine how different cultures adapt the basic narrative. This reveals cultural values, concerns, and narrative preferences. A European version of Cinderella emphasizes beauty and the prince as rescuer; a Vietnamese version emphasizes virtue and filial piety; an African version might emphasize different family structures or the role of community. The comparison reveals what each culture prioritized.
+A “tale type” is a whole plot. A “motif” is one small element. A “variant” is one telling.
 
-The existence of the same tale type in multiple cultures raises the question of transmission versus independent invention. Did the tale spread through cultural contact (migration, trade, conquest) or did different cultures independently develop similar narrative solutions? The answer often involves both. Some tales clearly spread through cultural transmission; the Cinderella type, for example, is often thought to have spread across Eurasia through trade and cultural contact, though its history is debated. Yet some similarities suggest independent invention: cultures facing similar human challenges (how to triumph over oppression, how to find a mate, how to gain wisdom) develop similar narrative structures.
+The shelves:
+- animal tales, 1 to 299
+- tales of magic, 300 to 749
+- religious tales, 750 to 849
+- realistic tales, 850 to 999
+- tales of the stupid ogre, 1000 to 1199
+- jokes and anecdotes, 1200 to 1999
+- formula tales, 2000 to 2399
 
-The Aarne-Thompson system is not a hierarchy or ranking. All variants are equally authentic to their own culture and moment. A Chinese Cinderella is not less authentic than a French one; the difference reflects cultural context and values, not authenticity. The system is a research tool for mapping distribution and understanding variation.
+A formula tale is a chain that grows link by link, like the runaway pancake.
 
-Importantly, examining variant versions teaches us about the malleability of narrative. The same basic tale type can be configured in dramatically different ways: tragic, comic, educational, romantic. Characters can be regendered; settings can be transformed; moral emphases can shift. This reveals that narratives are not fixed but cultural property that communities adapt and reshape. The tale type provides a recognizable structure, but within that structure, infinite variation is possible.
+**Worked example.** A girl in rags is helped by a black ewe, loses a silk slipper, and a prince finds her.
 
-The Aarne-Thompson system has limitations. Some tales don't fit neatly into categories; some are hybrids of multiple types. The system is Eurocentric in its origins, though it has expanded globally. Yet despite limitations, it remains a valuable tool for studying folklore comparatively, revealing both universal narrative patterns and culturally specific variations.
+1. Take the names away.
+2. Say the plot in one sentence: a girl treated badly gets magic help and is found again by something she lost.
+3. Look at what drives it. It is magic, so the number is from 300 to 749.
+4. Find it: 510A.
+5. Put a second telling beside it. In China, about 850, Ye Xian is helped by the bones of a fish, and a king finds her by a golden slipper.
+6. What stays? Bad treatment, magic help, a sign. What changes? Ewe or fish, silk or gold.
+
+You may say that the plots are alike. You may not say yet who told it first, or how it traveled. A tale can travel with traders, books and families, and people can hit on similar ideas too.
+
+The index has limits. It was built mostly from European collections, and some tales fit two shelves. Thompson also left out tales that he found indecent.
+
+The number is an address, not a prize.
 
 

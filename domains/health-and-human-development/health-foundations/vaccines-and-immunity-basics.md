@@ -27,54 +27,73 @@ status: validated
 
 ## Core Idea
 
-Your immune system is your body's defense against disease -- a complex network of cells, tissues, and organs that identifies and destroys germs. When your immune system fights off a disease for the first time, it creates memory cells that "remember" that specific germ. If the same germ invades again, the immune system can respond much faster, often destroying the germ before you even feel sick. This is called immunity. Vaccines work by safely introducing your immune system to a weakened, inactivated, or partial version of a germ -- enough for the immune system to build memory cells and immunity without you actually getting sick. This is why vaccinated people are protected: their immune system has already practiced fighting that specific disease.
+Your immune system recognizes germs by parts of them and fights them. After the first meeting, memory cells stay, so the next answer is faster. A vaccine shows your body such a part, or a weakened or dead germ. Or it lets the body make the part for a short time. So memory forms without the illness. Most people are well protected by it, not all, and some people cannot get some vaccines.
 
 ## How It's Best Learned
 
-Use the "wanted poster" analogy: a vaccine shows the immune system a "wanted poster" of a dangerous germ, so if the real germ shows up, the immune system recognizes it immediately and mobilizes a rapid response. Compare first-time infection (slow response, you get sick while the immune system figures things out) to second exposure (fast response, germ is eliminated quickly). Discuss the history of smallpox eradication as a concrete example of vaccines eliminating a disease that killed millions. Address common vaccine concerns with factual, respectful explanations.
+1. Learn three words: antigen, antibody, memory cell. Which comes from the germ, and which does the body make?
+2. Draw the first and the second meeting as two hills.
+3. Put a vaccine in the place of the first meeting.
+4. Take a claim and look for “always”, “never” and “all”.
+5. Put the word that fits: most, some or rarely.
+6. Answer a worry: what is true in it, one fact, and one question for a nurse.
+
+If you are stuck, ask who makes it: the germ or the body? Work alone or with a partner. Questions about your own shots go to your doctor or nurse.
 
 ## Common Misconceptions
 
-- Thinking vaccines give you the disease they're meant to prevent -- vaccines use weakened, inactivated, or partial versions of germs that cannot cause the full disease.
-- Believing natural immunity (from getting sick) is always better than vaccine-induced immunity -- while natural infection does produce immunity, it comes with the risk of serious illness, complications, and death that vaccines avoid.
-- Thinking vaccines are only for children -- many vaccines require boosters, and new vaccines (like flu shots) are needed throughout life.
+- “The flu shot gives you flu.” It holds no living virus.
+- “No fever means that it does not work.” People differ.
+- “Protection begins at once.” It takes weeks.
+- “Vaccines protect everybody who gets them.” Most, not all.
+- “Live vaccines are safe for all.” People with a weak immune system may not be able to get them.
+- “Antibiotics do the same as vaccines.” They work on bacteria and leave no memory.
+- “Somebody who is not vaccinated is careless.” Some people cannot be.
 
 ## Questions
 
 ```yaml
-- question: "How do vaccines protect you from disease without making you sick?"
+- question: "What stays in the body for years after most vaccines and makes the next answer fast?"
   type: multiple-choice
   options:
-    - "Vaccines contain antibiotics that kill germs in your body"
-    - "Vaccines introduce a safe version of the germ so your immune system can build memory cells without you getting the actual disease"
-    - "Vaccines coat your organs with a protective layer"
-    - "Vaccines strengthen your muscles so germs can't enter"
+    - "The antigen from the shot"
+    - "Memory cells for that germ"
+    - "An antibiotic in the blood"
+    - "A weakened germ that grows"
   answer: 1
-  explanation: "Vaccines contain a weakened, inactivated, or partial version of the pathogen -- enough for the immune system to recognize the threat and produce antibodies and memory cells, but not enough to cause the full disease. When the real pathogen is encountered later, the immune system already has the antibodies and memory to mount a fast, effective response. This is the same mechanism as natural immunity, but without the dangerous disease experience."
+  explanation: "Memory cells wait and divide fast when the germ comes. The antigen is soon broken down, antibiotics are not how vaccines work, and a healthy body clears a weakened germ."
 
-- question: "Once you've been vaccinated against a disease, you can never be infected by it again."
+- question: "Somebody can fall ill with measles a few days after the first shot, and the vaccine can still be a good one."
   type: true-false
-  answer: false
-  explanation: "Vaccines greatly reduce the risk of infection and typically prevent serious illness, but most do not provide 100% guaranteed protection in every individual. Some vaccines' protection fades over time (which is why boosters are needed). Some pathogens mutate (like the flu virus), requiring updated vaccines. And some people's immune systems respond less strongly to vaccines than others. Vaccines dramatically reduce risk, but 'dramatically reduce' is not the same as 'eliminate entirely.'"
+  answer: true
+  explanation: "Protection takes weeks to build, so a germ caught before or just after the shot can still make a person ill. A few people are not protected later either."
 
-- question: "Explain what herd immunity means and why unvaccinated people in a mostly vaccinated community are partially protected."
+- question: "A baby is too young for the measles vaccine. How can it help the baby that most people around it are immune? Why does the same idea not work for tetanus?"
   type: short-answer
-  answer: "Herd immunity occurs when a large enough percentage of a community is vaccinated (or immune) that the disease has very few susceptible hosts to spread to, making outbreaks unlikely. Unvaccinated individuals benefit because the disease can't easily reach them -- most of the people around them are immune and can't pass the infection along. The disease chain of transmission is broken."
-  explanation: "Herd immunity is a community-level effect that protects people who cannot be vaccinated (infants, immunocompromised individuals) by surrounding them with immune people. The threshold varies by disease -- measles requires about 95% immunity due to its extreme contagiousness, while less contagious diseases may reach herd immunity at 70-80%. When vaccination rates drop below these thresholds, outbreaks can return."
+  answer: "Measles passes from person to person. If most are immune, it finds few people to go on to, so it reaches the baby less often. Tetanus comes from soil and dirt in a wound, not from other people."
+  explanation: "A good answer names the way the germ travels in both cases."
 ```
 
 ## Explainer
 
-Your body has a built-in defense force: the **immune system**. It's a network of cells, proteins, and organs that work together to identify and destroy germs before they can cause serious harm. Understanding how this system works -- and how vaccines help it work better -- is one of the most important health concepts you'll ever learn.
+Your **immune system** is your body’s defense against germs.
 
-When a germ (say, a new virus) enters your body for the first time, your immune system has never seen it before. It takes time -- days to weeks -- to figure out what the invader looks like, produce the right **antibodies** (proteins that lock onto specific germs and neutralize them), and ramp up enough immune cells to fight off the infection. During this time, you feel sick because the germ is multiplying faster than your immune system can eliminate it.
+Three words help. An **antigen** is the part of a germ that the body can recognize. An **antibody** is a protein that fits it and sticks to it. A **memory cell** is a cell that stays and answers faster next time.
 
-But here's the brilliant part: during this fight, your immune system creates **memory cells** -- specialized cells that remember the specific germ that invaded. If the same germ shows up again months or years later, the memory cells recognize it immediately and trigger a rapid, massive immune response. The germ is destroyed so quickly that you may never feel sick at all. This is **immunity**, and it's why you typically only get diseases like chickenpox once.
+The first meeting with a germ takes days to weeks, and meanwhile one can feel ill. Afterward memory cells stay. At the second meeting the answer is fast, often before one notices.
 
-**Vaccines** exploit this same mechanism, but without the dangerous disease experience. A vaccine introduces your immune system to a harmless version of a pathogen: it might be a weakened form that can't cause real illness, an inactivated (killed) version, or just a piece of the germ (like a protein from its surface). Your immune system treats this harmless version as a real threat, producing antibodies and memory cells. Now, if you encounter the actual, dangerous version of the germ, your immune system already knows exactly how to fight it.
+**Example: measles.** A virus with a certain surface gets into Lin’s body. Without a vaccine, nothing is noticed for more than a week. Then come fever and a rash, while the body is still building its answer.
 
-Think of it like a fire drill. A fire drill doesn't set the building on fire -- it lets everyone practice the response so that if a real fire happens, they know exactly what to do and can act immediately. A vaccine is a fire drill for your immune system.
+With a vaccine some years before, her body has met a weakened measles virus. Memory cells know the surface, antibodies are there within days, and most people do not fall ill at all. A few still do, often less badly.
 
-Vaccines have been one of humanity's greatest health achievements. Smallpox -- a disease that killed about 300 million people in the 20th century alone -- was **completely eradicated** through vaccination by 1980. Polio, which once paralyzed tens of thousands of children yearly, has been nearly eliminated. Measles, mumps, rubella, whooping cough, and many other once-common diseases have been dramatically reduced through widespread vaccination programs.
+A vaccine can hold weakened germs, dead germs, parts of germs or treated poisons of germs. An **mRNA** vaccine is a short-lived plan from which the body makes one part. It does not get to the genes.
 
-When enough people in a community are vaccinated, a phenomenon called **herd immunity** develops. Because most people are immune, the disease can't find enough susceptible hosts to spread effectively, so even unvaccinated individuals (including babies too young for vaccines and people whose immune systems are compromised) receive indirect protection. The chain of transmission is broken. This is why vaccination is not just a personal health decision but a community health measure.
+You may notice a sore arm, tiredness or sometimes fever for a day or two. Some people faint, above all between 11 and 18. Get the shot sitting or lying down, and stay about 15 minutes. Severe allergic reactions are rare, and helpers are ready for them. The signs often come within minutes: a swollen face, tongue or throat, a tight throat, a hoarse voice, hard breathing, feeling faint or dizzy, or pale, blue or gray skin or lips. Tell a grown-up at once. Use epinephrine (an injector or nose spray) at once if it is there, then call 911. If no grown-up is near, call 911 yourself. Lie down, or sit up if breathing is hard. Somebody pregnant lies on the left side. Do not stand or walk, even when better. If you are no better after 5 minutes, use a second dose, if there is one. Go to the hospital even when better. Allergy pills never replace epinephrine.
+
+Smallpox killed up to 3 of 10 who had it. The last natural case was in 1977, and it was declared gone in 1980. Polio had about 350,000 cases in 1988 and has more than 99 percent fewer today.
+
+One person with measles can infect up to 18 others. When most are immune, it finds few. That helps babies and people who cannot get the vaccine. It does not help against tetanus, which comes from soil.
+
+Some cannot get some vaccines: with a severe allergy to a part of one, or with a weak immune system and a live vaccine. A doctor decides.
+
+People differ in what they think about vaccines. Ask a doctor or nurse. You need not tell classmates whether you are vaccinated. A doctor, a nurse or the school office may ask.

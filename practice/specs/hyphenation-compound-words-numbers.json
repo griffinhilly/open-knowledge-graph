@@ -1,0 +1,868 @@
+{
+ "topic": "hyphenation-compound-words-numbers",
+ "learner": "self",
+ "understand": {
+  "job": "a hyphen ties words into one: a man-eating shark is a shark that eats men; a man eating shark is a man at dinner",
+  "before": "a compound adjective (two words that describe a noun together), right before the noun, mostly get a hyphen: a five-dollar ticket, a well-known singer",
+  "after": "after the noun most of them stand open: the ticket costs five dollars; the singer is well known",
+  "ly": "no hyphen after an adverb with -ly: a highly skilled cook",
+  "numbers": "in words, numbers from twenty-one to ninety-nine get one, also inside bigger numbers: one hundred twenty-five",
+  "age": "a six-year-old boy has two; the boy is six years old has none",
+  "guides": "for compound nouns there is no rule that always works (ice cream, toothbrush, mother-in-law): a dictionary decides, and dictionaries differ and change"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "sets the right number of hyphens"
+  },
+  "sense": {
+   "claim": "explain",
+   "does": "says what a hyphen does to the sense"
+  },
+  "headline": {
+   "claim": "transfer",
+   "does": "mends a line that can be read in two ways"
+  },
+  "number": {
+   "claim": "explain",
+   "does": "finds and tests the rule for numbers in words"
+  }
+ },
+ "errors": {
+  "hyphen-by-habit": {
+   "looks": "sets a hyphen where none is needed",
+   "suggests": "may set it wherever two words describe together",
+   "next": "look: does it end in -ly? does it stand after the noun? is it a round hundred?"
+  },
+  "leaves-the-pair-open": {
+   "looks": "leaves out a hyphen that ties",
+   "suggests": "may hear no difference: there is none to hear",
+   "next": "which words belong together? put a finger on each pair"
+  },
+  "ties-too-much": {
+   "looks": "sets one hyphen too many",
+   "suggests": "may tie all the words in the group",
+   "next": "try each word alone with the noun: a new ticket works, so new stays free"
+  },
+  "reads-past-the-hyphen": {
+   "looks": "reads past the hyphen",
+   "suggests": "it is a small mark",
+   "next": "say the tied words as one, then the noun"
+  },
+  "adds-a-third-story": {
+   "looks": "chooses a sense that neither form has",
+   "suggests": "may guess",
+   "next": "ask: what is it? then: which kind?"
+  },
+  "ties-in-the-head": {
+   "looks": "ties words that are not tied on paper",
+   "suggests": "the sense suggests it",
+   "next": "read each word alone with the noun"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-hyphens",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "count",
+    "groups": {
+     "n": "none",
+     "o": "one",
+     "t": "two"
+    },
+    "items": [
+     {
+      "t": "a highly skilled cook",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The girl is six years old.",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "three hundred spoons",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The ticket cost five dollars.",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "a badly painted fence",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a big red balloon",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "seventeen gray geese",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The walk took four hours.",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "a freshly baked pie",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "a cold wet morning",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Our bridge is two miles long.",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "one hundred twelve steps",
+      "g": "n",
+      "e": {
+       "o": "hyphen-by-habit",
+       "t": "hyphen-by-habit"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "twenty five spoons",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "a five dollar ticket",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "one hundred thirty two steps",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "a well known singer",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "a ten foot rope",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "sixty eight gray geese",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "a four hour walk",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "a green eyed cat",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "a new three wheel bike",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "a good looking hat",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "a slow moving train",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "an old one eyed pirate",
+      "g": "o",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "t": "ties-too-much"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "a six year old girl",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "a twenty five dollar ticket",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "seventy one or seventy two geese",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "a hundred year old tree",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "her father in law",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "a two foot long fish",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "a forty five minute walk",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "an up to date map",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "a red haired, green eyed doll",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "thirty three cats and forty four dogs",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "a three week old kitten",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "a one eyed, two headed monster",
+      "g": "t",
+      "e": {
+       "n": "leaves-the-pair-open",
+       "o": "leaves-the-pair-open"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-tied-together",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sense",
+    "items": [
+     {
+      "id": "i1",
+      "show": "a man-eating shark",
+      "a": "a shark that eats people",
+      "no": {
+       "a person who eats shark": "reads-past-the-hyphen",
+       "a shark and a person at dinner": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "a man eating shark",
+      "a": "a person who eats shark",
+      "no": {
+       "a shark that eats people": "ties-in-the-head",
+       "a shark with a human face": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "ten two-gallon jugs",
+      "a": "ten jugs of two gallons each",
+      "no": {
+       "two jugs of ten gallons each": "reads-past-the-hyphen",
+       "twelve jugs of one gallon": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "two ten-gallon jugs",
+      "a": "two jugs of ten gallons each",
+      "no": {
+       "ten jugs of two gallons each": "reads-past-the-hyphen",
+       "twelve jugs of one gallon": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "a small-town mayor",
+      "a": "the mayor of a small town",
+      "no": {
+       "a mayor who is small": "reads-past-the-hyphen",
+       "a small mayor of a large town": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "a light-blue box",
+      "a": "a box of a pale blue color",
+      "no": {
+       "a blue box that weighs little": "reads-past-the-hyphen",
+       "a blue box with a lamp in it": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "twenty-one-dollar bills",
+      "a": "bills of twenty-one dollars",
+      "no": {
+       "twenty bills of one dollar each": "reads-past-the-hyphen",
+       "twenty-one bills of one dollar": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "twenty one-dollar bills",
+      "a": "twenty bills, worth one dollar each",
+      "no": {
+       "bills over twenty-one dollars": "reads-past-the-hyphen",
+       "one bill worth twenty dollars": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "an old-book seller",
+      "a": "somebody who sells old books",
+      "no": {
+       "a seller of books who is old": "reads-past-the-hyphen",
+       "an old book that is for sale": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "an old bookseller",
+      "a": "a seller of books who is old",
+      "no": {
+       "somebody who sells old books": "ties-in-the-head",
+       "an old book that is for sale": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "a slow-cooked soup",
+      "a": "a soup that was cooked slowly",
+      "no": {
+       "a cooked soup that is served slowly": "adds-a-third-story",
+       "a soup made by a slow cook": "reads-past-the-hyphen"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "a hot-soup stand",
+      "a": "a stand that sells hot soup",
+      "no": {
+       "a soup stand on a hot day": "reads-past-the-hyphen",
+       "a hot stand made for soup bowls": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "a loud-music room",
+      "a": "a room for loud music",
+      "no": {
+       "a music room that is loud": "reads-past-the-hyphen",
+       "a loud room where nobody plays": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "a wild-goose hunter",
+      "a": "somebody who hunts wild geese",
+      "no": {
+       "a goose hunter who is wild": "reads-past-the-hyphen",
+       "a wild goose that hunts": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "a wild goose-hunter",
+      "a": "a goose hunter who is wild",
+      "no": {
+       "somebody who hunts wild geese": "reads-past-the-hyphen",
+       "a wild goose that hunts": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "a foreign-language teacher",
+      "a": "somebody who teaches another language",
+      "no": {
+       "a language teacher from abroad": "reads-past-the-hyphen",
+       "a teacher who speaks no language": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "three-legged stools",
+      "a": "stools with three legs",
+      "no": {
+       "three stools that have legs": "reads-past-the-hyphen",
+       "stools for people with three legs": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "three legged stools",
+      "a": "three stools that have legs",
+      "no": {
+       "stools with three legs": "ties-in-the-head",
+       "three stools and one leg": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "a sweet-potato pie",
+      "a": "a pie made of sweet potatoes",
+      "no": {
+       "a potato pie that is sweet": "reads-past-the-hyphen",
+       "a pie and a sweet potato": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "re-cover the old chair",
+      "a": "put new cloth on it",
+      "no": {
+       "find it again": "reads-past-the-hyphen",
+       "hide it under a cloth": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "a little-known song",
+      "a": "a song that few people know",
+      "no": {
+       "a short song that people know": "reads-past-the-hyphen",
+       "a song that nobody may know": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "re-sign the letter",
+      "a": "sign it once more",
+      "no": {
+       "give up your job by letter": "reads-past-the-hyphen",
+       "tear up the letter": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "a deep-sea explorer",
+      "a": "an explorer of the deep sea",
+      "no": {
+       "a sea explorer who thinks deeply": "reads-past-the-hyphen",
+       "an explorer who is under water now": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "a used-car seller",
+      "a": "somebody who sells used cars",
+      "no": {
+       "a car seller who has been used": "reads-past-the-hyphen",
+       "somebody who has sold a car": "adds-a-third-story"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "a silver-spoon box",
+      "a": "a box for silver spoons",
+      "no": {
+       "a spoon box made of silver": "reads-past-the-hyphen",
+       "a box and a silver spoon": "adds-a-third-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "headline-hospital",
+   "can": "headline",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "Small business owner wins prize",
+      "r": "the owner is small, or the business is",
+      "m": "“Small-business owner wins prize”"
+     },
+     {
+      "h": "Club sells twenty four dollar cups",
+      "r": "twenty cups at four dollars; or twenty-four cups at a dollar; or cups at twenty-four dollars",
+      "m": "“Club sells twenty four-dollar cups”"
+     },
+     {
+      "h": "Town looks for more experienced drivers",
+      "r": "a larger number of experienced drivers, or drivers with more experience",
+      "m": "“Town looks for more-experienced drivers.” Or: “Town looks for ten experienced drivers”"
+     },
+     {
+      "h": "Old furniture dealer opens new shop",
+      "r": "the dealer is old, or the furniture is",
+      "m": "“Old-furniture dealer opens new shop.” Or: “Furniture dealer, 80, opens new shop”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a headline: “{h}”",
+   "ask": "find each way to read it and draw a tiny picture for each: {r} | which one did the writer mean? you cannot know: choose one | mend it with a hyphen so that only your reading is left: {m} | mend it a second time without any hyphen, with other words | invent a headline of your own that falls apart without its hyphen | decide: when is a hyphen enough, and when are new words better?",
+   "watch": [
+    {
+     "see": "finds one reading only",
+     "means": "the other one is hidden by the sense",
+     "next": "read the first two words, stop, then read the last two"
+    },
+    {
+     "see": "ties all words with hyphens",
+     "means": "then the reader must guess again",
+     "next": "one tie, one pair"
+    },
+    {
+     "see": "the mended line is longer",
+     "means": "often worth it",
+     "next": "would it fit on a poster?"
+    },
+    {
+     "see": "says nobody would misread it",
+     "means": "mostly true, but a reader may stumble for a second",
+     "next": "ask what a stumble costs in a headline"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-number-rule-on-trial",
+   "can": "number",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "21, 40, 45, 100, 125",
+      "a": "twenty-one, forty, forty-five, one hundred, one hundred twenty-five"
+     },
+     {
+      "n": "18, 80, 88, 800, 888",
+      "a": "eighteen, eighty, eighty-eight, eight hundred, eight hundred eighty-eight"
+     },
+     {
+      "n": "36, 60, 306, 360, 366",
+      "a": "thirty-six, sixty, three hundred six, three hundred sixty, three hundred sixty-six"
+     },
+     {
+      "n": "19, 90, 99, 1,000, 1,099",
+      "a": "nineteen, ninety, ninety-nine, one thousand, one thousand ninety-nine"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write these numbers in words: {n}",
+   "ask": "compare: {a} (British writers add “and” after “hundred”; that changes no hyphen) | which of them has a hyphen? say the rule in one sentence that would let a robot do it | try to break your rule: test it on 20, 21, 99, 100 and 101 | how many numbers from 1 to 100 have a hyphen? find a way without writing them all, then check: 72, that is eight tens with nine each | now use one in front of a noun: “a tree of 45 years”: “a forty-five-year-old tree”; count its hyphens",
+   "watch": [
+    {
+     "see": "sets a hyphen in “one hundred”",
+     "means": "the word pair looks like one number",
+     "next": "the tie is only for tens and ones"
+    },
+    {
+     "see": "says the rule is: two words, one hyphen",
+     "means": "“one hundred” breaks it",
+     "next": "ask: which two words?"
+    },
+    {
+     "see": "counts 81 numbers",
+     "means": "nine tens instead of eight: ten to nineteen have words of their own",
+     "next": "write 11 to 19 in words"
+    },
+    {
+     "see": "writes “fourty”",
+     "means": "“forty” has no u",
+     "next": "cover it and write it again"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "well written after a verb": "dictionaries differ; not scored",
+  "two-thirds, e-mail, part-time after a noun": "guides differ; not scored",
+  "one hundred and five": "the and is usual in Britain and often left out in America; not scored",
+  "hyphen or dash": "colons-dashes-parentheses"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/punctuation/hyphen_use.html"
+ ],
+ "lines": {
+  "count": "how many hyphens are missing?",
+  "count.n": "no compound adjective before a noun and no number that takes a hyphen",
+  "count.o": "one compound adjective before a noun, or one number that takes a hyphen",
+  "count.t": "a compound of three parts, or two pairs that each take a hyphen",
+  "count.w1": "“highly” ends in “-ly” and shows already that it belongs to “skilled”",
+  "count.w2": "it stands after the noun, as an ordinary part of the sentence",
+  "count.w3": "a round hundred has no hyphen; only “twenty-one” to “ninety-nine” do",
+  "count.w4": "“five dollars” is no description of another noun here",
+  "count.w5": "“badly” ends in “-ly” and shows already that it belongs to “painted”",
+  "count.w6": "“big” and “red” each describe the balloon; they do not work as one",
+  "count.w7": "the numbers up to twenty are single words",
+  "count.w8": "“four hours” is no description of another noun here",
+  "count.w9": "“freshly” ends in “-ly” and shows already that it belongs to “baked”",
+  "count.w10": "“cold” and “wet” each describe the morning; a comma may stand between them, but no hyphen",
+  "count.w11": "it stands after the noun, as an ordinary part of the sentence",
+  "count.w12": "“twelve” is a single word, and a hundred is not tied",
+  "count.w13": "numbers from “twenty-one” to “ninety-nine” get one: “twenty-five”",
+  "count.w14": "“five” and “dollar” describe the ticket together: “five-dollar”",
+  "count.w15": "only the last pair is tied: “thirty-two”",
+  "count.w16": "“well” and “known” describe the singer together: “well-known”",
+  "count.w17": "“ten” and “foot” describe the rope together: “ten-foot”",
+  "count.w18": "numbers from “twenty-one” to “ninety-nine” get one: “sixty-eight”",
+  "count.w19": "“four” and “hour” describe the walk together: “four-hour”",
+  "count.w20": "“green” tells about the eyes, not the cat: “green-eyed”",
+  "count.w21": "“three” and “wheel” belong together; “new” stays free: “three-wheel”",
+  "count.w22": "“good” and “looking” describe the hat together: “good-looking”",
+  "count.w23": "“slow” and “moving” describe the train together: “slow-moving”",
+  "count.w24": "“one” and “eyed” belong together; “old” stays free: “one-eyed”",
+  "count.w25": "all three words describe the girl as one: “six-year-old”",
+  "count.w26": "“twenty-five” is tied, and it is tied to “dollar”: “twenty-five-dollar”",
+  "count.w27": "each number has its own: “seventy-one”, “seventy-two”",
+  "count.w28": "all three words describe the tree as one: “hundred-year-old”",
+  "count.w29": "the family word has two: “father-in-law”",
+  "count.w30": "all three words describe the fish as one: “two-foot-long”",
+  "count.w31": "“forty-five” is tied, and it is tied to “minute”: “forty-five-minute”",
+  "count.w32": "all three words describe the map as one: “up-to-date”",
+  "count.w33": "two pairs: “red-haired”, “green-eyed”",
+  "count.w34": "each number has its own: “thirty-three”, “forty-four”",
+  "count.w35": "all three words describe the kitten as one: “three-week-old”",
+  "count.w36": "two pairs: “one-eyed”, “two-headed”",
+  "sense.i1": "what do the words say, just as they are written?",
+  "sense.i1.why": "“man-eating” is tied: it tells what kind of shark",
+  "sense.i2": "what do the words say, just as they are written?",
+  "sense.i2.why": "nothing is tied: “a man”, and what he eats",
+  "sense.i3": "what do the words say, just as they are written?",
+  "sense.i3.why": "“two-gallon” tells how big each jug is",
+  "sense.i4": "what do the words say, just as they are written?",
+  "sense.i4.why": "“ten-gallon” tells how big each jug is",
+  "sense.i5": "what do the words say, just as they are written?",
+  "sense.i5.why": "“small” is tied to “town”",
+  "sense.i6": "what do the words say, just as they are written?",
+  "sense.i6.why": "“light” is tied to “blue”: it tells about the color",
+  "sense.i7": "what do the words say, just as they are written?",
+  "sense.i7.why": "all is tied: it tells what each bill comes to",
+  "sense.i8": "what do the words say, just as they are written?",
+  "sense.i8.why": "“one-dollar” is tied; “twenty” counts them",
+  "sense.i9": "what do the words say, just as they are written?",
+  "sense.i9.why": "“old” is tied to “book”",
+  "sense.i10": "what do the words say, just as they are written?",
+  "sense.i10.why": "“old” is not tied, so it tells about the seller",
+  "sense.i11": "what do the words say, just as they are written?",
+  "sense.i11.why": "“slow” is tied to “cooked”",
+  "sense.i12": "what do the words say, just as they are written?",
+  "sense.i12.why": "“hot” is tied to “soup”",
+  "sense.i13": "what do the words say, just as they are written?",
+  "sense.i13.why": "“loud” is tied to “music”",
+  "sense.i14": "what do the words say, just as they are written?",
+  "sense.i14.why": "“wild” is tied to “goose”",
+  "sense.i15": "what do the words say, just as they are written?",
+  "sense.i15.why": "“goose” is tied to “hunter”, so “wild” tells about the person",
+  "sense.i16": "what do the words say, just as they are written?",
+  "sense.i16.why": "“foreign” is tied to “language”",
+  "sense.i17": "what do the words say, just as they are written?",
+  "sense.i17.why": "“three” is tied to “legged”",
+  "sense.i18": "what do the words say, just as they are written?",
+  "sense.i18.why": "nothing is tied: “three” counts the stools",
+  "sense.i19": "what do the words say, just as they are written?",
+  "sense.i19.why": "“sweet” is tied to “potato”",
+  "sense.i20": "what do the words say, just as they are written?",
+  "sense.i20.why": "the hyphen keeps “re-” apart: cover it again; “recover” means to get something back",
+  "sense.i21": "what do the words say, just as they are written?",
+  "sense.i21.why": "“little” is tied to “known”",
+  "sense.i22": "what do the words say, just as they are written?",
+  "sense.i22.why": "the hyphen keeps “re-” apart: do it again; “resign” means to give up a job",
+  "sense.i23": "what do the words say, just as they are written?",
+  "sense.i23.why": "“deep” is tied to “sea”",
+  "sense.i24": "what do the words say, just as they are written?",
+  "sense.i24.why": "“used” is tied to “car”",
+  "sense.i25": "what do the words say, just as they are written?",
+  "sense.i25.why": "“silver” is tied to “spoon”"
+ }
+}

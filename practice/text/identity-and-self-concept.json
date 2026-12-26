@@ -1,0 +1,132 @@
+{
+ "title": "Identity and self-concept",
+ "intro": "You are learning what makes up an identity, and how a picture of yourself can fit the facts or miss them.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say the reason for each one aloud."
+  },
+  "takes-doing-for-valuing": {
+   "means": "Liking or doing something and holding it dear can both sound like praise.",
+   "next": "Ask whether they would give something up for it, or only enjoy it."
+  },
+  "takes-a-tie-for-a-skill": {
+   "means": "The activity in the sentence may have caught your eye, but the sentence is about a tie.",
+   "next": "Ask who else has to exist for this sentence to be true."
+  },
+  "takes-a-view-for-a-fact": {
+   "means": "An opinion was taken for something counted. It may sound sure.",
+   "next": "Ask whether a camera could have recorded it."
+  },
+  "mixes-up-the-speaker": {
+   "means": "You may have read the name that comes first and stopped there.",
+   "next": "Ask who thinks this."
+  }
+ },
+ "tasks": {
+  "what-does-it-tell": {
+   "title": "What does it tell?",
+   "about": "This checks that you can name what a sentence tells about a person."
+  },
+  "whose-picture-is-it": {
+   "title": "Whose picture is it?",
+   "about": "This checks that you can tell a self-picture from other people’s pictures and from facts."
+  },
+  "one-person-three-places": {
+   "title": "One person, three places",
+   "materials": "paper and pencil",
+   "setup": "An invented person:\n{who}\nDraw three circles for three places and put the person’s name in the middle.",
+   "say": "Write in each circle what others would see there. Underline what is the same in all three; you may invent it. Then answer:\n{q}\nFinish this: “Somebody can be different in two places and still …”. With a partner, compare what you underlined, since two answers can both be right. If you like, think of your own circles, only in your head. You owe them to nobody.",
+   "watch": [
+    {
+     "see": "If you found something that stays the same under different behavior:",
+     "means": "You look below the surface.",
+     "next": "Invent a fourth place that would surprise the others."
+    },
+    {
+     "see": "If you decided that one circle is the real person and the rest is fake:",
+     "means": "People do hide sometimes, but fitting in to a place is not lying.",
+     "next": "Ask whether this person pretends, or only shows another part."
+    },
+    {
+     "see": "If you wrote that others must be told:",
+     "means": "Openness can be good, but the person decides what is told to whom.",
+     "next": "Say who would be safe to tell, and who decides that."
+    },
+    {
+     "see": "If you began to think about yourself and it felt heavy:",
+     "means": "Big questions can do that, and you need no answer today.",
+     "next": "Put the pencil down and talk to somebody you trust if it stays heavy. If somebody hurts you, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. If there is danger now, call 911. You can do each of these yourself."
+    }
+   ],
+   "safety": "The people are invented. Your own answers are private and nobody scores them.",
+   "values": {
+    "Samira, 13: jokes all day with her cousins, hardly speaks in class, prays with her grandmother": "Samira, 13, jokes all day with her cousins, hardly speaks in class and prays with her grandmother.",
+    "Jonas, 14: careful goalkeeper, wild drummer, patient with his little brother": "Jonas, 14, is a careful goalkeeper, a wild drummer and patient with his little brother.",
+    "Alex, 12: is called by one name at school and by another at an aunt’s house, and likes only one of them": "Alex, 12, is called by one name at school and by another at an aunt’s house, and likes only one of them.",
+    "Mina, 15: adopted as a baby, loves chess, wonders about her birth country on some days and not on others": "Mina, 15, was adopted as a baby, loves chess and wonders about her birth country on some days and not on others.",
+    "is the quiet Samira less real than the joking one?": "“Is the quiet Samira less real than the joking one?”",
+    "which of the three would his brother name first?": "“Which of the three would his brother name first?”",
+    "who decides which name fits?": "“Who decides which name fits?”",
+    "does Mina have to choose one answer to: where are you from?": "“Does Mina have to choose one answer to the question ‘Where are you from?’”"
+   }
+  },
+  "both-sides-of-a-saying": {
+   "title": "Both sides of a saying",
+   "materials": "none; paper if you like",
+   "setup": "A saying:\n“{say}”",
+   "say": "First say the best that can be said for it, as somebody who believes it. Then say where it fails. One case is enough.\nCompare.\nFor it: {pro}\nAgainst it: {con}\nLast, rewrite the saying so that it is true: add “some”, “can” or “often”. With a partner, draw lots for the side you argue.",
+   "watch": [
+    {
+     "see": "If you built a fair case for the side you do not like:",
+     "means": "That is the skill.",
+     "next": "Let the case you built answer your own attack."
+    },
+    {
+     "see": "If you found a single case that breaks the saying:",
+     "means": "One counterexample, a case that does not fit, is enough against “always” and “everybody”.",
+     "next": "Check whether your rewritten saying survives it."
+    },
+    {
+     "see": "If you made fun of the people who believe it:",
+     "means": "Then you have not met their best reason yet.",
+     "next": "Start again with “It is true that …”."
+    },
+    {
+     "see": "If your rewritten saying is so careful that it says nothing:",
+     "means": "There are too many maybes in it.",
+     "next": "Take one away and see whether it still holds."
+    }
+   ],
+   "values": {
+    "You have to find out who you are while you are young.": "You have to find out who you are while you are young.",
+    "If you change your mind about yourself, you were fake before.": "If you change your mind about yourself, you were fake before.",
+    "What you took over from your family is not really yours.": "What you took over from your family is not really yours.",
+    "Others know you better than you know yourself.": "Others know you better than you know yourself.",
+    "many people do think hard about it in these years": "Many people do think hard about it in these years.",
+    "some people do pretend in order to please": "Some people do pretend in order to please.",
+    "something never thought about can sit loosely": "Something never thought about can sit loosely.",
+    "others see things that you cannot see, such as how you look when you talk": "Others see things that you cannot see, such as how you look when you talk.",
+    "there is no deadline; some have long known, some find out later, and parts can change at 40": "There is no deadline. Some have long known, some find out later, and parts can change at 40.",
+    "you can be honest on both days; new things were learned in between": "You can be honest on both days, since new things were learned in between.",
+    "a faith, a language or a habit can be taken over and then chosen, held and loved as your own": "A faith, a language or a habit can be taken over and then chosen, held and loved as your own.",
+    "they do not feel what you feel, and they see you only in some places": "They do not feel what you feel, and they see you only in some places."
+   }
+  }
+ },
+ "lines": {
+  "part": "Invented people describe themselves. What does the sentence tell most directly? Tap one. Then tap the check mark.",
+  "part.r": "The sentence needs other people to be true.",
+  "part.w1": "The sentence needs other people to be true. Belonging is a tie, and what this person believes is another part.",
+  "part.w2": "The sentence needs other people to be true. Being a citizen ties somebody to a whole people.",
+  "part.v": "It says what they hold to, also when it costs something.",
+  "part.w3": "It says what they hold to, also when it costs something. Keeping a fast is something this person holds to.",
+  "part.w4": "It says what they hold to, also when it costs something. This person stands up for that wish.",
+  "part.i": "It tells of a liking or a skill.",
+  "part.w5": "It tells of a liking or a skill. Speaking languages is a skill here, and what they mean to this person is not said.",
+  "view": "This is about invented people. Is it their own picture, somebody else’s picture, or something seen or counted? Tap one. Then tap the check mark.",
+  "view.s": "The person thinks it about themselves, and it may fit or not.",
+  "view.o": "Another person sees it that way, and it may fit or not.",
+  "view.f": "Anybody who was there could check it."
+ }
+}

@@ -1,0 +1,954 @@
+{
+ "topic": "oral-tradition-transmission-variation",
+ "learner": "self",
+ "jobs": {
+  "which-tool": "what helps memory, and what lets a tale change",
+  "singer-or-reciter": "counterexample: not all oral traditions vary",
+  "three-days-three-tellings": "produce and test on yourself",
+  "build-with-formulas": "new use, with an error to find"
+ },
+ "understand": {
+  "what": "oral tradition keeps stories, songs, laws and knowledge by voice and memory",
+  "compose": "some singers do not learn a text by heart; they build the tale anew from stock phrases and set scenes, so each telling differs",
+  "exact": "other traditions want every word the same, and have methods to check: Vedic texts in India are the great example",
+  "aids": "rhythm, repeating, lists and fixed phrases help memory",
+  "evidence": "Milman Parry and Albert Lord recorded singers in the Balkans and used what they learned to explain Homer’s style",
+  "write": "writing a telling down saves it and also freezes it"
+ },
+ "can": {
+  "tools": {
+   "claim": "recognize",
+   "does": "tells apart the ways in which spoken tales are kept and changed"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "tells which statements hold for changing traditions, for exact ones or for both"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "finds out on themselves what stays and what changes in retelling"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds a tale from stock phrases and tells it twice in different ways"
+  }
+ },
+ "errors": {
+  "takes-it-for-a-stock-phrase": {
+   "looks": "calls it a stock phrase",
+   "suggests": "the words may be well known, but look at what the line tells about",
+   "next": "ask: is it a few words that come back unchanged?"
+  },
+  "takes-it-for-a-pattern": {
+   "looks": "calls it a pattern of scenes",
+   "suggests": "something may come back, but perhaps only words",
+   "next": "ask: is it the order of events that repeats?"
+  },
+  "takes-it-for-a-check": {
+   "looks": "calls it a check on every word",
+   "suggests": "somebody corrects or repeats, but why?",
+   "next": "ask: would a changed word count as a mistake here?"
+  },
+  "takes-it-for-a-change": {
+   "looks": "calls it a change for the listeners",
+   "suggests": "the line may only tell how somebody remembers",
+   "next": "ask: is this telling different from the last one?"
+  },
+  "thinks-of-the-singer": {
+   "looks": "thinks of singers who build the tale anew",
+   "suggests": "both kinds use memory and voice",
+   "next": "ask: may the words differ next time?"
+  },
+  "thinks-of-the-reciter": {
+   "looks": "thinks of those who keep every word",
+   "suggests": "both kinds need years of practice",
+   "next": "ask: is a changed word a mistake?"
+  },
+  "makes-it-true-of-both": {
+   "looks": "says it is true of both",
+   "suggests": "it may be true of one only",
+   "next": "try to say it about the other kind"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-tool",
+   "can": "tools",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tool",
+    "groups": {
+     "f": "a stock phrase",
+     "s": "a pattern of scenes",
+     "x": "a check on every word",
+     "c": "a change for these listeners"
+    },
+    "items": [
+     {
+      "t": "In Homer, dawn is called “rosy-fingered” again and again.",
+      "g": "f",
+      "e": {
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The sea is “wine-dark” in many places of the poem.",
+      "g": "f",
+      "e": {
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Achilles is “swift-footed”, even when he sits.",
+      "g": "f",
+      "e": {
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Many tales open with “Once upon a time.”",
+      "g": "f",
+      "e": {
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The singer has three ways to say a hero stood up, one for each length of line.",
+      "g": "f",
+      "e": {
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“And they lived happily ever after” closes the tale.",
+      "g": "f",
+      "e": {
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Each time a guest comes, the singer uses the same line for washing hands.",
+      "g": "f",
+      "e": {
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Hector is “glancing-helmed” where the beat needs those syllables.",
+      "g": "f",
+      "e": {
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“Come rain or shine”, the teller says each time the hero sets out.",
+      "g": "f",
+      "e": {
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The eldest brother fails, then the second, then the youngest wins.",
+      "g": "s",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The hero arms himself: greaves, breastplate, sword, shield, helmet, spear.",
+      "g": "s",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "At every door the girl is asked three questions and gives three answers.",
+      "g": "s",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A stranger comes, is fed, and only then is asked for his name.",
+      "g": "s",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "First the challenge, then the boast, then the fight.",
+      "g": "s",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The hero meets a hungry ant, a hungry bird and a hungry fish; later each one helps him.",
+      "g": "s",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "On the way out he passes well, tree and oven; on the way home oven, tree and well.",
+      "g": "s",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Every feast in the song has the same steps: guests, wine, song, quarrel.",
+      "g": "s",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Seven gates are passed, and at each one something is taken away.",
+      "g": "s",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "x": "takes-it-for-a-check",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The pupil says the text word by word, then in pairs of words, then in pairs turned round.",
+      "g": "x",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "If one syllable is wrong, the teacher stops the class and starts again.",
+      "g": "x",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Students learn the hymn with its exact tones, although the language is very old.",
+      "g": "x",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Two reciters who never met say the same thousand hymns alike.",
+      "g": "x",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The verse has a fixed beat; a wrong word makes it limp, and everybody hears it.",
+      "g": "x",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A text is recited backward and forward so that no word can fall out.",
+      "g": "x",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The law is spoken aloud before witnesses who know it and object to any change.",
+      "g": "x",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The reciter must not shorten the prayer, even when he is tired.",
+      "g": "x",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The old hymn is repeated until it is the same ten times running.",
+      "g": "x",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "c": "takes-it-for-a-change"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "For small children she leaves out the battle and makes the giant silly.",
+      "g": "c",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The singer praises the family in whose house he sings.",
+      "g": "c",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "It is late, and the teller drops two of the three tests.",
+      "g": "c",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "In a fishing village the hero is a fisherman; inland he is a shepherd.",
+      "g": "c",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The people laugh at the donkey, so he gives it two more scenes.",
+      "g": "c",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "After the flood that spring, she tells the storm part more slowly.",
+      "g": "c",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "He puts a new bus into the old tale, because everybody waits for one.",
+      "g": "c",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "With only girls in the room, the third brother becomes a sister.",
+      "g": "c",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "For guests from far away he explains the custom first.",
+      "g": "c",
+      "e": {
+       "f": "takes-it-for-a-stock-phrase",
+       "s": "takes-it-for-a-pattern",
+       "x": "takes-it-for-a-check"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "singer-or-reciter",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "groups": {
+     "s": "the singer who builds it anew",
+     "r": "the reciter who keeps every word",
+     "b": "both"
+    },
+    "items": [
+     {
+      "t": "The song lasts one hour tonight and lasted three hours last week.",
+      "g": "s",
+      "e": {
+       "r": "thinks-of-the-reciter",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Two evenings give two different texts of the same song.",
+      "g": "s",
+      "e": {
+       "r": "thinks-of-the-reciter",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The audience can change the course of the tale.",
+      "g": "s",
+      "e": {
+       "r": "thinks-of-the-reciter",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "He says he sang it just as he had heard it, but the recordings differ.",
+      "g": "s",
+      "e": {
+       "r": "thinks-of-the-reciter",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Stock phrases let him go on singing while he plans the next line.",
+      "g": "s",
+      "e": {
+       "r": "thinks-of-the-reciter",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "He can sing a song after hearing it once, in his own words.",
+      "g": "s",
+      "e": {
+       "r": "thinks-of-the-reciter",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "He adds a hero whom the listeners know.",
+      "g": "s",
+      "e": {
+       "r": "thinks-of-the-reciter",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You cannot say which of his versions is the right one.",
+      "g": "s",
+      "e": {
+       "r": "thinks-of-the-reciter",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Parry and Lord recorded such men in the Balkans.",
+      "g": "s",
+      "e": {
+       "r": "thinks-of-the-reciter",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "What he keeps is the plot, the scenes and the phrases.",
+      "g": "s",
+      "e": {
+       "r": "thinks-of-the-reciter",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The pupil learns syllable by syllable.",
+      "g": "r",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A second way of saying the text shows up any slip.",
+      "g": "r",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "He may keep words that hardly anybody understands today.",
+      "g": "r",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "He must not put in a joke, even if the listeners are bored.",
+      "g": "r",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Vedic hymns in India have been handed on like this for some three thousand years.",
+      "g": "r",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "If his version differs from his teacher’s, his is wrong.",
+      "g": "r",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Reciting it in another order is an exercise to test the memory.",
+      "g": "r",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Two schools far apart can compare their texts and find them the same.",
+      "g": "r",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "He may not skip the part that he finds dull.",
+      "g": "r",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A scholar compared this way of keeping to a tape recording.",
+      "g": "r",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "b": "makes-it-true-of-both"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "He learned from somebody who could already do it.",
+      "g": "b",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "r": "thinks-of-the-reciter"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "It took years of practice.",
+      "g": "b",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "r": "thinks-of-the-reciter"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "He needs no book in front of him.",
+      "g": "b",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "r": "thinks-of-the-reciter"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Rhythm helps him.",
+      "g": "b",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "r": "thinks-of-the-reciter"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "If nobody learns it any more, it is gone, unless somebody wrote it down or recorded it.",
+      "g": "b",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "r": "thinks-of-the-reciter"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A written copy can save it, but cannot give the voice.",
+      "g": "b",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "r": "thinks-of-the-reciter"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "He uses skill, not luck.",
+      "g": "b",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "r": "thinks-of-the-reciter"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "People may have done this before they had writing, and they still do it beside writing.",
+      "g": "b",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "r": "thinks-of-the-reciter"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The work can be thousands of lines long.",
+      "g": "b",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "r": "thinks-of-the-reciter"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "It would be wrong to call him primitive.",
+      "g": "b",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "r": "thinks-of-the-reciter"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "He is part of a chain from teacher to pupil.",
+      "g": "b",
+      "e": {
+       "s": "thinks-of-the-singer",
+       "r": "thinks-of-the-reciter"
+      },
+      "w": "w31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-days-three-tellings",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "the tortoise and the hare",
+      "k": "the race, the nap, who wins"
+     },
+     {
+      "s": "a boy who cries wolf",
+      "k": "the false calls, the true call, nobody comes"
+     },
+     {
+      "s": "a film you saw this month, told in two minutes",
+      "k": "who wants what, what is in the way, how it ends"
+     },
+     {
+      "s": "a funny thing that you once saw in the street",
+      "k": "who was there, what went wrong, the last line"
+     }
+    ]
+   },
+   "materials": "a phone or another device that records sound, or paper to note key words; both can be deleted afterward",
+   "setup": "the story: {s}",
+   "ask": "tell it aloud today without notes and record it, or write down key words right after | tell it again tomorrow, and once more a day later, without listening to the first one | now compare the three: which words are the same, which events, which order? | look at these points: {k} | choose one passage and learn it word for word; say what you had to do that you did not do before",
+   "watch": [
+    {
+     "see": "the events stay and the words change",
+     "means": "that means you kept the story like a singer",
+     "next": "next, mark the few phrases that did stay"
+    },
+    {
+     "see": "one phrase comes back each time",
+     "means": "that means you made yourself a formula",
+     "next": "next, say where it helped you go on"
+    },
+    {
+     "see": "the third telling is shorter and better",
+     "means": "that means telling polishes",
+     "next": "next, write what fell out, and whether you miss it"
+    },
+    {
+     "see": "learning word for word took far longer",
+     "means": "that means exact keeping needs a method",
+     "next": "next, try to say it in pairs of words"
+    }
+   ],
+   "safety": "keep the recording to yourself and delete it when you are done."
+  },
+  {
+   "id": "build-with-formulas",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "When the sun had washed its face",
+      "g": "Long is the road and short is the bread",
+      "p": "three doors, at each one a question",
+      "e": "Stock phrases show that the teller is lazy."
+     },
+     {
+      "f": "The gray-eyed morning came",
+      "g": "So he spoke, and nobody answered",
+      "p": "three brothers try, the last one wins",
+      "e": "A story that was changed is a story that was spoiled."
+     },
+     {
+      "f": "Night put out her lamps one by one",
+      "g": "Hear me, friends, and hear me well",
+      "p": "a guest comes, eats, and then tells who she is",
+      "e": "Nobody can remember a long tale without a book."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "your building set: a phrase for the morning or the night: {f} | a phrase for speaking or for the road: {g} | a pattern: {p}",
+   "ask": "make up a small tale with these three parts; note only five key words | tell it aloud in two minutes | tell it again for other listeners: small children, or tired travelers | say what the phrases did for you while you were thinking | somebody says: {e} answer in two sentences, from your own trial",
+   "watch": [
+    {
+     "see": "you stop and search for words",
+     "means": "that means the place for a stock phrase",
+     "next": "next, put one in and go on"
+    },
+    {
+     "see": "both tellings are the same length",
+     "means": "that means you told a text, not a situation",
+     "next": "next, cut one scene or stretch one"
+    },
+    {
+     "see": "your answer uses the word “always”",
+     "means": "that means one other tradition can break it",
+     "next": "next, think of those who keep every word"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how the Homeric poems came into writing": "open; the lesson says so",
+  "whether an oral report is good history": "a question for history lessons",
+  "the telephone game": "whispering in a row is no picture of trained tellers"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Oral_tradition",
+  "https://en.wikipedia.org/wiki/Oral-formulaic_composition",
+  "https://en.wikipedia.org/wiki/Vedic_chant"
+ ],
+ "lines": {
+  "tool": "what is at work in this line?",
+  "tool.f": "a few words come back in the same form and fill a place in the line",
+  "tool.s": "the order of events repeats, so that teller and listener know what comes",
+  "tool.x": "the aim is that nothing changes, and there is a way to notice it",
+  "tool.c": "the teller does something else than last time, on purpose",
+  "tool.w1": "the same words stand ready for every morning",
+  "tool.w2": "two words that fit the beat",
+  "tool.w3": "the phrase fits the verse, not the moment",
+  "tool.w4": "a ready beginning",
+  "tool.w5": "ready phrases for each place in the beat",
+  "tool.w6": "a ready ending",
+  "tool.w7": "the words come back",
+  "tool.w8": "the name gets the phrase that fits",
+  "tool.w9": "the same few words for the same moment",
+  "tool.w10": "three tries in a fixed order",
+  "tool.w11": "the scene always runs in this order",
+  "tool.w12": "the scene repeats",
+  "tool.w13": "the scene of welcome has a set order",
+  "tool.w14": "listeners know what comes next",
+  "tool.w15": "the list comes back in the same order",
+  "tool.w16": "the way back mirrors the way out",
+  "tool.w17": "a frame that can hold any feast",
+  "tool.w18": "one scene, seven times",
+  "tool.w19": "several ways of saying it show up any slip",
+  "tool.w20": "a changed syllable counts as a mistake",
+  "tool.w21": "sound and words must stay",
+  "tool.w22": "the method worked",
+  "tool.w23": "the beat gives the slip away",
+  "tool.w24": "the order is tested from both sides",
+  "tool.w25": "the witnesses are the check",
+  "tool.w26": "nothing may be left out",
+  "tool.w27": "sameness is the aim",
+  "tool.w28": "other listeners, other tale",
+  "tool.w29": "he fits the song to the hosts",
+  "tool.w30": "the evening decides the length",
+  "tool.w31": "the hero fits the place",
+  "tool.w32": "the audience shapes the telling",
+  "tool.w33": "the listeners have just lived through it",
+  "tool.w34": "today comes into the tale",
+  "tool.w35": "the teller fits the hero to the listeners",
+  "tool.w36": "an addition for these listeners",
+  "who": "for whom is this true: the singer who builds the tale anew, the reciter who keeps every word, or both?",
+  "who.s": "the words may differ from one evening to the next",
+  "who.r": "a changed word is a mistake here",
+  "who.b": "it follows from working with voice and memory, whatever the aim",
+  "who.w1": "he may stretch and shorten",
+  "who.w2": "he rebuilds it each time",
+  "who.w3": "he watches the listeners",
+  "who.w4": "“the same” means the same story to him, not the same words",
+  "who.w5": "he makes the verse as he goes",
+  "who.w6": "he takes over the story, not the text",
+  "who.w7": "adding is part of his art",
+  "who.w8": "each evening is a version of its own",
+  "who.w9": "they learned there how long songs are made without writing",
+  "who.w10": "the exact wording is not kept",
+  "who.w11": "the text itself is the thing to keep",
+  "who.w12": "the cross-check protects each word",
+  "who.w13": "he does not swap them for easy ones",
+  "who.w14": "nothing is added",
+  "who.w15": "they were composed and passed on without writing",
+  "who.w16": "the teacher’s text is the measure",
+  "who.w17": "the aim is a text without a gap",
+  "who.w18": "exact keeping makes that possible",
+  "who.w19": "the whole text counts",
+  "who.w20": "said of the Vedic texts",
+  "who.w21": "both arts go from person to person",
+  "who.w22": "neither comes by itself",
+  "who.w23": "voice and memory do the work",
+  "who.w24": "a beat carries words in both cases",
+  "who.w25": "both live only as long as people pass them on",
+  "who.w26": "that holds for every spoken art",
+  "who.w27": "both are trained",
+  "who.w28": "oral does not mean without books",
+  "who.w29": "long epics and long hymn collections were both kept by voice",
+  "who.w30": "both need a trained mind",
+  "who.w31": "a tradition needs a next person"
+ }
+}

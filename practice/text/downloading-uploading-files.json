@@ -1,0 +1,205 @@
+{
+ "title": "Downloading and uploading files",
+ "intro": "You are learning which way a file travels, what goes with it, and what to check first.",
+ "errors": {
+  "turns-the-direction": {
+   "means": "You may be swapping up and down.",
+   "next": "Ask on which side the new copy lies."
+  },
+  "overlooks-the-transfer": {
+   "means": "You may be missing that a file is moving, because another word hides it.",
+   "next": "Ask whether there is a copy in a new place."
+  },
+  "counts-each-loading": {
+   "means": "You may be calling it a download although no file stays for you.",
+   "next": "Ask whether you could open it tomorrow without internet."
+  },
+  "thinks-it-moves": {
+   "means": "You may think the first file is gone once someone has fetched it.",
+   "next": "A file can be downloaded a thousand times. Ask what each copy comes from."
+  },
+  "overlooks-the-hidden-part": {
+   "means": "You may be seeing only what stands on the screen.",
+   "next": "Ask what the file knows about you."
+  },
+  "trusts-the-sender": {
+   "means": "You may be trusting a file because of the sender’s name.",
+   "next": "Ask in another way whether they really sent it."
+  },
+  "fears-every-file": {
+   "means": "You may be taking every file for dangerous.",
+   "next": "Ask whether you looked for it at the real place."
+  }
+ },
+ "tasks": {
+  "down-up-or-neither": {
+   "title": "Down, up or neither?",
+   "about": "This checks that you can say which way a file travels, if it travels."
+  },
+  "what-is-where-now": {
+   "title": "What is where now?",
+   "about": "This checks that you can say where copies lie and what to check."
+  },
+  "pack-it-before-it-goes": {
+   "title": "Pack it before it goes",
+   "materials": "paper, a pencil",
+   "setup": "File: {f}\nGoing to: {w}\nDraw it as a big rectangle with everything visible in it.",
+   "say": "Mark what the reader needs. Mark differently what gives away more. Write round the rectangle what hides in the file. Compare:\n{g}\nHow can you take the rest out: cut, cover, make a new picture or ask somebody? Write: “I send this because ... needs ...” A partner can play a stranger who wants to learn all they can.",
+   "safety": "Use made-up files only, and upload nothing.",
+   "watch": [
+    {
+     "see": "If you find only what one can see:",
+     "means": "Metadata and older versions are hidden inside.",
+     "next": "Ask what the file knows about its maker."
+    },
+    {
+     "see": "If you want to send nothing at all:",
+     "means": "That is safe, but then nothing gets done.",
+     "next": "Look for the smallest change that is enough."
+    },
+    {
+     "see": "If you draw a bar over the text:",
+     "means": "In some files the words stay under it.",
+     "next": "Cut it off, or make a new picture without it."
+    },
+    {
+     "see": "If you think of other people in the picture:",
+     "means": "That is a good thought.",
+     "next": "Ask them before it goes off."
+    }
+   ],
+   "values": {
+    "a photo of your sold skateboard, taken at your front door": "a photo of the skateboard you are selling, taken at your front door",
+    "a public page with advertisements": "a public page with advertisements",
+    "the door, the house number, the location in the metadata; perhaps your face in a window": "The door, the house number and the location in the metadata. Perhaps your face in a window.",
+    "an essay with comments by a friend at the side: “ha, that is so wrong”": "an essay with a friend’s comments at the side, such as “ha, that is so wrong”",
+    "the page where you hand in homework": "the page where you hand in homework",
+    "the comments, your friend’s name, the older versions in the history": "The comments, your friend’s name and the older versions in the history.",
+    "a screenshot of a funny chat": "a screenshot of a funny chat",
+    "a group of 60 people": "a group of 60 people",
+    "names and pictures of the others, the time, other messages at the edge, how full your battery is": "The others’ names and pictures, the time, messages at the edge and your battery level.",
+    "a scan of a certificate from a swimming course": "a scan of a certificate from a swimming course",
+    "an application for a summer job": "an application for a summer job",
+    "birthday, perhaps address and signature; the office needs only the name and the course": "Your birthday, and perhaps address and signature. The office needs only your name and course."
+   }
+  },
+  "three-questions-before-opening": {
+   "title": "Three questions before opening",
+   "materials": "a pencil",
+   "setup": "A file has arrived:\n{s}",
+   "say": "Answer aloud: Did I ask for it? Who is it from, and how do I know? Is it a document, or does it run something? Decide: open, ask first or delete. Compare:\n{v}\nChange one thing so your answer turns round. Which question did the work? Write the three questions on a slip in your own words.",
+   "safety": "Open no real file for this.",
+   "watch": [
+    {
+     "see": "If you decide by the sender’s name alone:",
+     "means": "Anybody can type a name.",
+     "next": "Ask how you could check without answering that message."
+    },
+    {
+     "see": "If you say no to all four:",
+     "means": "Then you never get the choir’s plan.",
+     "next": "Say what would be enough to trust one."
+    },
+    {
+     "see": "If you say the virus scanner will find it:",
+     "means": "It finds much, but not everything.",
+     "next": "Ask why you would open it at all."
+    },
+    {
+     "see": "If you are unsure in one case:",
+     "means": "Then asking first is a good answer.",
+     "next": "Say whom you would ask, and how."
+    }
+   ],
+   "values": {
+    "choir-plan.pdf\nfrom the choir’s own page\nyou went there to fetch it": "choir-plan.pdf\nfrom the choir’s own page\nYou went there to fetch it.",
+    "open: you looked for it, at the real place, and it is a document": "Open it. You looked for it at the real place, and it is a document.",
+    "invoice_4471.zip\nemail from a shop that you do not know\n“pay today”": "invoice_4471.zip\nan email from a shop you do not know\n“pay today”",
+    "leave it closed; it was not expected, it hurries you, and a ZIP hides what is in it; tell a grown-up": "Leave it closed. You did not expect it, it hurries you, and a ZIP hides its contents. Tell a grown-up.",
+    "free-skins-setup.exe\nlink under a video\n“switch off your virus protection first”": "free-skins-setup.exe\na link under a video\n“switch off your virus protection first”",
+    "leave it: it runs a program, and it wants the guard sent away": "Leave it. It runs a program, and it wants your protection switched off.",
+    "trip-photos.zip\nfrom your aunt, who told you on the phone that she would send it": "trip-photos.zip\nfrom your aunt, who told you on the phone that she would send it",
+    "open: expected, and confirmed on the phone; look at what is inside before you open the single files": "Open it. You expected it, and the phone call confirmed it. Look inside before opening the single files."
+   }
+  }
+ },
+ "lines": {
+  "dir": "Look from your own device. What is this? Tap one. Then tap the check mark.",
+  "dir.d": "A file from elsewhere is now kept on your device.",
+  "dir.u": "A file of yours is sent to another computer.",
+  "dir.n": "No file is stored in a new place over the internet.",
+  "dir.w2": "Attaching puts a copy into the email, and it leaves.",
+  "dir.w3": "The page is shown, but no file is kept for you.",
+  "dir.w4": "Storing for offline use is a download under another name.",
+  "dir.w5": "Handing in is sending a copy.",
+  "dir.w6": "The photo stays on the same device.",
+  "dir.w7": "The app comes to your device as files.",
+  "dir.w8": "The service needs its own copy of the picture.",
+  "dir.w9": "Parts are loaded, played and thrown away.",
+  "dir.w10": "It lay on the mail server, and now your device has it too.",
+  "dir.w11": "Nobody presses a button, but copies still leave.",
+  "dir.w14": "The recording is a file that goes to the service.",
+  "dir.w15": "Nothing goes over the internet, and no file is kept.",
+  "dir.w16": "An update is a large file that comes in.",
+  "dir.w19": "The folder is the same, and now the film comes to you.",
+  "dir.w21": "Some letters are sent, but no file is.",
+  "dir.w23": "The scan leaves your phone for another computer.",
+  "dir.w24": "The photo is made on the device itself.",
+  "after.i1": "What about yours? Tap one. Then tap the check mark.",
+  "after.i1.why": "Yours is a separate copy.",
+  "after.i2": "How many are left on the server? Tap one. Then tap the check mark.",
+  "after.i2.why": "Copies are sent, so the first file is not used up.",
+  "after.i3": "What does the contest have? Tap one. Then tap the check mark.",
+  "after.i3.why": "You deleted only your own copy.",
+  "after.i4": "Who may still have it? Tap one. Then tap the check mark.",
+  "after.i4.why": "Two days are enough for someone to save a copy or screenshot.",
+  "after.i5": "What is wise? Tap one. Then tap the check mark.",
+  "after.i5.why": "The account may be in other hands, and the last ending, .exe, runs programs.",
+  "after.i6": "What speaks for opening it? Tap one. Then tap the check mark.",
+  "after.i6.why": "You expected it, it came from the right place, and it is the right kind.",
+  "after.i7": "What is it most likely? Tap one. Then tap the check mark.",
+  "after.i7.why": "Updates come through the device or app, not from a page about something else.",
+  "after.i8": "What are macros? Tap one. Then tap the check mark.",
+  "after.i8.why": "Macros can do harm, so Office on Windows blocks them in internet files.",
+  "after.i9": "What did you not think of? Tap one. Then tap the check mark.",
+  "after.i9.why": "Metadata are facts about a file that travel inside it.",
+  "after.i10": "What can go wrong? Tap one. Then tap the check mark.",
+  "after.i10.why": "A bar covers and does not delete, so take the words out.",
+  "after.i11": "Over which one do you have less say? Tap one. Then tap the check mark.",
+  "after.i11.why": "A chat is not a safe either, but a public page is open to everybody.",
+  "after.i12": "What do you have? Tap one. Then tap the check mark.",
+  "after.i12.why": "You need to start it again, and many browsers offer “Resume.”",
+  "after.i13": "Why is that common? Tap one. Then tap the check mark.",
+  "after.i13.why": "Most homes fetch far more than they send, and lines are built for that.",
+  "after.i14": "What does the school have? Tap one. Then tap the check mark.",
+  "after.i14.why": "Wait for the message that says it has arrived.",
+  "after.i15": "Why is that line worth a screenshot? Tap one. Then tap the check mark.",
+  "after.i15.why": "If something is lost, you can show when you sent it.",
+  "after.i16": "What are the other buttons most likely to be? Tap one. Then tap the check mark.",
+  "after.i16.why": "A button can say anything, and the page earns money with such ones.",
+  "after.i17": "What belongs under it? Tap one. Then tap the check mark.",
+  "after.i17.why": "Most free licenses ask for the name, and downloading does not make it yours.",
+  "after.i18": "What do you do first? Tap one. Then tap the check mark.",
+  "after.i18.why": "It is her poem and her name.",
+  "after.i19": "What does the photo give away? Tap one. Then tap the check mark.",
+  "after.i19.why": "No game needs that, so do not send it, and tell a trusted grown-up.",
+  "after.i20": "What do you do? Tap one. Then tap the check mark.",
+  "after.i20.why": "Removing it fast helps most, and your laptop’s copy changes nothing.",
+  "after.i21": "How did that happen? Tap one. Then tap the check mark.",
+  "after.i21.why": "Every download makes a new copy, and the name was already taken.",
+  "after.i22": "About how much is left after it? Tap one. Then tap the check mark.",
+  "after.i22.why": "Three minus two leaves one, and Wi-Fi would not touch the plan.",
+  "after.i23": "You do not want to show where you live. Which way do you choose? Tap one. Then tap the check mark.",
+  "after.i23.why": "Give what is needed and no more.",
+  "after.i24": "What do you do with it? Tap one. Then tap the check mark.",
+  "after.i24.why": "You did not ask for it, and looking would mean opening it.",
+  "after.i25": "Why does one take longer to load? Tap one. Then tap the check mark.",
+  "after.i25.why": "Loading time depends on size and on the speed of the line.",
+  "dir.x1": "The level comes from another computer and stays on the console.",
+  "dir.x2": "The club keeps its file, and you now have one too.",
+  "dir.x3": "The film leaves your device, and the service keeps it.",
+  "dir.x4": "Your friends hear a copy that lies on the service.",
+  "dir.x5": "Pieces of the map are loaded to be shown, and no file is kept for you.",
+  "dir.x6": "Deleting fetches nothing and sends nothing."
+ }
+}

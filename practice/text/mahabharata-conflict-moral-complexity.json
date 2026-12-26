@@ -1,0 +1,157 @@
+{
+ "title": "The Mahabharata: hard choices",
+ "intro": "You are learning a great poem from India, sacred to many Hindus and still told today. You will ask what kind of reason stands behind a choice.",
+ "errors": {
+  "hears-a-role": {
+   "means": "A person may have a role that is not the point.",
+   "next": "Ask whether the job, the rank or the task is given as the reason."
+  },
+  "hears-a-tie": {
+   "means": "A relative or friend may only be mentioned.",
+   "next": "Ask whether closeness itself is the reason."
+  },
+  "hears-the-result": {
+   "means": "Something will happen, but that may not be the reason.",
+   "next": "Look for what is won, saved or lost in the end."
+  },
+  "hears-a-rule": {
+   "means": "The line may sound strict.",
+   "next": "Ask whether it would hold for a stranger too, and if it costs the victory."
+  },
+  "starts-at-the-end": {
+   "means": "You may be reading the question from last to first.",
+   "next": "Say which step could not happen without the other two."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the parts but not the link between them.",
+   "next": "Ask of each pair which one makes the other possible."
+  }
+ },
+ "tasks": {
+  "kind-of-reason": {
+   "title": "What kind of reason?",
+   "about": "This checks that you can tell a role, a tie, a result and a rule apart."
+  },
+  "chain-of-events": {
+   "title": "What led to what?",
+   "about": "This checks that you know the order of the story."
+  },
+  "half-a-truth": {
+   "title": "Half a truth",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The case:\n{c}",
+   "say": "Write the best defense for the speaker in three sentences. Then write the best accusation in three sentences. The speaker says this:\n“{x}”\nWhere is the weak point? Compare:\n{f}\nWrite what the speaker could have said instead. Decide: “allowed”, “not allowed” or “allowed only if”, and finish the sentence.",
+   "watch": [
+    {
+     "see": "If your defense only speaks of the good result:",
+     "means": "One kind of reason stands alone.",
+     "next": "Add one about a role or a tie."
+    },
+    {
+     "see": "If your new sentence deceives as well:",
+     "means": "The wish to deceive is still there.",
+     "next": "Ask what the other one will believe afterward."
+    },
+    {
+     "see": "If you end with “It depends”:",
+     "means": "You are halfway.",
+     "next": "Say what it depends on."
+    }
+   ],
+   "values": {
+    "he spoke so that Drona would believe something false; true words can deceive": "He spoke so that Drona would believe something false. True words can deceive.",
+    "you knew what the question was about and steered away from it": "You knew what the question was about and steered away from it.",
+    "he knew what the buyer would want to know; silence can deceive too": "The seller knew what the buyer would want to know. Silence can deceive too.",
+    "the kindness is real, and she still believes something that is not so; a true and kind sentence may exist": "The kindness is real, and your friend still believes something that is not so. A true and kind sentence may exist."
+   }
+  },
+  "the-dog-at-the-gate": {
+   "title": "The dog at the gate",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The old scene: at the end of his life Yudhishthira stands at the gate of heaven. A dog has followed him all the way. The god Indra says that dogs may not enter. Yudhishthira would rather stay outside. Then the dog shows itself as the god Dharma: it was a test.\nYour new place:\n{w}\nThe offer:\n{g}",
+   "say": "Write a scene of 120 to 180 words in which somebody gets this offer. The person must really want what is offered. Give one good reason for saying yes, and let the person decide. Choose an end: was it a test or not? Say why you chose so. Write one line on what your person holds fast to.",
+   "watch": [
+    {
+     "see": "If the offer is easy to refuse:",
+     "means": "There is no test.",
+     "next": "Make the wish bigger."
+    },
+    {
+     "see": "If everybody in the scene says what is right:",
+     "means": "It preaches.",
+     "next": "Let the act show it."
+    },
+    {
+     "see": "If your person says yes:",
+     "means": "Your story asks another question.",
+     "next": "Show what it costs."
+    }
+   ],
+   "values": {
+    "a school team before the final": "A school team before the final.",
+    "they may play if they leave one player out without telling her": "They may play if they leave one player out without telling her.",
+    "a young singer before a big contract": "A young singer before a big contract.",
+    "she gets it if she says that the song was hers alone": "She gets it if she says that the song was hers alone.",
+    "a crew in a space film": "A crew in a space film.",
+    "they may fly home if the old robot stays behind": "They may fly home if the old robot stays behind.",
+    "a village in a dry summer": "A village in a dry summer.",
+    "it gets water if it closes its gate to strangers": "It gets water if it closes its gate to strangers."
+   }
+  }
+ },
+ "lines": {
+  "kind": "What kind of reason is this?",
+  "kind.r": "A rank, a job or a task is given as the reason.",
+  "kind.t": "A tie of family, friendship or thanks is the reason.",
+  "kind.e": "The reason is what will be won, saved or lost.",
+  "kind.u": "The act itself is called fair or unfair, whoever does it and whatever follows.",
+  "kind.w1": "Being a warrior is the reason.",
+  "kind.w2": "His office at the throne binds him.",
+  "kind.w3": "The position asks for it.",
+  "kind.w4": "The rank is given as the reason.",
+  "kind.w5": "The post of treasurer asks for it.",
+  "kind.w6": "Her task is the reason.",
+  "kind.w7": "The job is the reason.",
+  "kind.w8": "The place as eldest asks for it.",
+  "kind.w9": "Leading the meeting is a role with limits.",
+  "kind.w10": "Thanks to a friend keeps him there.",
+  "kind.w11": "Teachers and grandfather are close to him.",
+  "kind.w12": "He owes her thanks.",
+  "kind.w13": "The tie between brothers is the reason.",
+  "kind.w14": "Being related is the reason.",
+  "kind.w15": "The tie to the woman who raised him counts more.",
+  "kind.w16": "Friendship decides, not the program.",
+  "kind.w17": "The tie is the whole reason.",
+  "kind.w18": "The reason is the coach himself.",
+  "kind.w19": "It points to what comes after.",
+  "kind.w20": "It weighs a loss against a gain.",
+  "kind.w21": "The saved lives are the reason.",
+  "kind.w22": "It looks at the end of the war.",
+  "kind.w23": "The empty hands at the end are the reason.",
+  "kind.w24": "More children is the hoped-for result.",
+  "kind.w25": "What will become of him is the reason.",
+  "kind.w26": "The gain is counted.",
+  "kind.w27": "He compares what war and peace would bring.",
+  "kind.w28": "The rule holds in every case.",
+  "kind.w29": "The rule about shelter holds for everyone; the reward does not change that.",
+  "kind.w30": "The act itself is judged, not the gain.",
+  "kind.w31": "The rule makes no exception.",
+  "kind.w32": "A rule of fair fighting for both sides.",
+  "kind.w33": "The act is wrong, seen or unseen.",
+  "kind.w34": "Fair is fair, seen or unseen.",
+  "kind.w35": "It holds for friend and enemy alike.",
+  "kind.w36": "It holds for every person and every player.",
+  "order1": "Think of how the quarrel begins. In which order does it happen?",
+  "order1.why": "The cousins are rivals before the kingdom is divided, and the division makes new envy.",
+  "order2": "Think of the dice game. In which order does it happen?",
+  "order2.why": "Everything is lost step by step; the exile is the price of the last game.",
+  "order3": "Think of the way from exile to war. In which order does it happen?",
+  "order3.why": "War comes only after the offers of peace have failed.",
+  "order4": "Think of Arjuna before the battle. In which order does it happen?",
+  "order4.why": "His doubt starts the talk, and the choice comes at its end.",
+  "order5": "Think of the fall of Drona. In which order does it happen?",
+  "order5.why": "The lie works because it comes from the one man who never lies.",
+  "order6": "Think of the time after the war. In which order does it happen?",
+  "order6.why": "He has to rule before he can give up ruling, and the test stands at the very end."
+ }
+}

@@ -1,0 +1,714 @@
+{
+ "topic": "subjunctive-mood",
+ "learner": "self",
+ "understand": {
+  "plain": "after words that ask for something (insist, demand, ask, suggest, recommend, it is vital) formal English, above all in America, uses the base form: that he be, that she go, that he not wait",
+  "should": "British English often says that he should go; both are good",
+  "two": "insist and suggest have two uses: She insists that he go (she wants it); She insists that he went (she says it is so)",
+  "unreal": "in if I had wings the past form speaks of now and says: I have none; if I have time leaves it open",
+  "were": "formal English writes if I were you, if she were here; many good speakers say if I was; settings differ",
+  "fixed": "some old phrases keep the base form: so be it, come what may, if need be"
+ },
+ "can": {
+  "ask": {
+   "claim": "recognize",
+   "does": "tells a wish or demand from a report after the same verb"
+  },
+  "real": {
+   "claim": "explain",
+   "does": "says what a speaker takes to be so"
+  },
+  "rules": {
+   "claim": "transfer",
+   "does": "writes rules and requests with the base form"
+  },
+  "settings": {
+   "claim": "explain",
+   "does": "compares forms in different settings"
+  }
+ },
+ "errors": {
+  "demand-read-as-report": {
+   "looks": "takes a demand for a report",
+   "suggests": "may see the verb only",
+   "next": "is it a fact already, or does somebody want it?"
+  },
+  "report-read-as-demand": {
+   "looks": "takes a report for a demand",
+   "suggests": "may have learned that insist always takes the base form",
+   "next": "ask: could you answer that is true, or that is not true?"
+  },
+  "misses-the-no": {
+   "looks": "does not see that the speaker rules it out",
+   "suggests": "may read if as perhaps each time",
+   "next": "ask: has she wings? does he live here?"
+  },
+  "open-read-as-unreal": {
+   "looks": "thinks if always means that it is not so",
+   "suggests": "may know if I were you best",
+   "next": "does the speaker know the answer? if I have time: perhaps"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "since-read-as-if": {
+   "looks": "overlooks that the speaker takes it as a fact",
+   "suggests": "may read the second half only",
+   "next": "look at the first word: since and because claim that it is so"
+  }
+ },
+ "tasks": [
+  {
+   "id": "wanted-or-reported",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "ask",
+    "groups": {
+     "p": "wanted: the verb is in the subjunctive",
+     "r": "reported: the verb is in the indicative"
+    },
+    "items": [
+     {
+      "t": "The doctor insists that he stay in bed.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "She insisted that the door be locked.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "Omar suggested that his sister sing first.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "The guide suggests that we be at the gate by six.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "The rules demand that each player wear a helmet.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "It is vital that the pilot know the weather.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "We ask that nobody feed the goats.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "The judge ordered that the money be returned.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "Her one wish was that he learn to swim.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "Is it necessary that a driver stop here?",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "They recommend that Leo not play today.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "The law requires that a member pay in May.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "My aunt’s advice, that the tree be cut back, came too late.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "On one condition: that Ana call the office first.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "The coach demanded that the gate stay open.",
+      "g": "p",
+      "e": {
+       "r": "demand-read-as-report"
+      }
+     },
+     {
+      "t": "The doctor insists that he was in bed at nine.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "She insisted that the door was locked when she left.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "His smile suggested that his sister sang well.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "The empty hall suggests that we are too early.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "The report says that each player wears a helmet.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "It is clear that the pilot knows the weather.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "We believe that nobody feeds the goats.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "The clerk found that the money was returned in March.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "Her one worry was that he never slept.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "Is it true that a driver stops here every night?",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "They told us that Leo did not play yesterday.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "The list shows that this member pays in May.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "My aunt’s guess, that the tree is ill, was right.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "One thing is sure: that Ana called the office first.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     },
+     {
+      "t": "The coach notices that the gate stays open.",
+      "g": "r",
+      "e": {
+       "p": "report-read-as-demand"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-speaker-believe",
+   "can": "real",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "real",
+    "groups": {
+     "n": "it is not so",
+     "o": "it may be so or not",
+     "y": "it is so"
+    },
+    "items": [
+     {
+      "t": "IF I HAD WINGS, I would fly to school.",
+      "g": "n",
+      "e": {
+       "o": "misses-the-no",
+       "y": "misses-the-no"
+      }
+     },
+     {
+      "t": "IF THIS RING WERE GOLD, it would be heavier.",
+      "g": "n",
+      "e": {
+       "o": "misses-the-no",
+       "y": "misses-the-no"
+      }
+     },
+     {
+      "t": "She would open the door IF SHE KNEW THE CODE.",
+      "g": "n",
+      "e": {
+       "o": "misses-the-no",
+       "y": "misses-the-no"
+      }
+     },
+     {
+      "t": "What would you do IF CATS PAID RENT?",
+      "g": "n",
+      "e": {
+       "o": "misses-the-no",
+       "y": "misses-the-no"
+      }
+     },
+     {
+      "t": "I wish HE HAD A BROTHER.",
+      "g": "n",
+      "e": {
+       "o": "misses-the-no",
+       "y": "misses-the-no"
+      }
+     },
+     {
+      "t": "I wish TREES COULD WALK.",
+      "g": "n",
+      "e": {
+       "o": "misses-the-no",
+       "y": "misses-the-no"
+      }
+     },
+     {
+      "t": "She talks as if SHE WERE THE QUEEN.",
+      "g": "n",
+      "e": {
+       "o": "misses-the-no",
+       "y": "misses-the-no"
+      }
+     },
+     {
+      "t": "Were IT SUNDAY, we would still be asleep.",
+      "g": "n",
+      "e": {
+       "o": "misses-the-no",
+       "y": "misses-the-no"
+      }
+     },
+     {
+      "t": "Suppose IT RAINED SOUP: would you carry a bowl?",
+      "g": "n",
+      "e": {
+       "o": "misses-the-no",
+       "y": "misses-the-no"
+      }
+     },
+     {
+      "t": "If only WE HAD A CAR!",
+      "g": "n",
+      "e": {
+       "o": "misses-the-no",
+       "y": "misses-the-no"
+      }
+     },
+     {
+      "t": "It is high time YOU WERE IN BED.",
+      "g": "n",
+      "e": {
+       "o": "misses-the-no",
+       "y": "misses-the-no"
+      }
+     },
+     {
+      "t": "IF THIS RING IS GOLD, it is worth a lot.",
+      "g": "o",
+      "e": {
+       "n": "open-read-as-unreal",
+       "y": "wrong-group"
+      }
+     },
+     {
+      "t": "IF SHE KNOWS THE CODE, she can open the door.",
+      "g": "o",
+      "e": {
+       "n": "open-read-as-unreal",
+       "y": "wrong-group"
+      }
+     },
+     {
+      "t": "Close the window IF YOU ARE COLD.",
+      "g": "o",
+      "e": {
+       "n": "open-read-as-unreal",
+       "y": "wrong-group"
+      }
+     },
+     {
+      "t": "What shall we do IF THE BUS IS LATE?",
+      "g": "o",
+      "e": {
+       "n": "open-read-as-unreal",
+       "y": "wrong-group"
+      }
+     },
+     {
+      "t": "I wonder WHETHER HE HAS A BROTHER.",
+      "g": "o",
+      "e": {
+       "n": "open-read-as-unreal",
+       "y": "wrong-group"
+      }
+     },
+     {
+      "t": "Nobody can say WHETHER IT IS RAINING THERE.",
+      "g": "o",
+      "e": {
+       "n": "open-read-as-unreal",
+       "y": "wrong-group"
+      }
+     },
+     {
+      "t": "We will walk unless OMAR HAS THE KEY.",
+      "g": "o",
+      "e": {
+       "n": "open-read-as-unreal",
+       "y": "wrong-group"
+      }
+     },
+     {
+      "t": "Should YOU SEE HER, give her my hat.",
+      "g": "o",
+      "e": {
+       "n": "open-read-as-unreal",
+       "y": "wrong-group"
+      }
+     },
+     {
+      "t": "Suppose IT RAINS TONIGHT: is there a tent?",
+      "g": "o",
+      "e": {
+       "n": "open-read-as-unreal",
+       "y": "wrong-group"
+      }
+     },
+     {
+      "t": "Whether THE SOUP NEEDS SALT is hard to say.",
+      "g": "o",
+      "e": {
+       "n": "open-read-as-unreal",
+       "y": "wrong-group"
+      }
+     },
+     {
+      "t": "You may keep it as long as IT FITS.",
+      "g": "o",
+      "e": {
+       "n": "open-read-as-unreal",
+       "y": "wrong-group"
+      }
+     },
+     {
+      "t": "SINCE SHE KNOWS THE CODE, she can open the door.",
+      "g": "y",
+      "e": {
+       "n": "since-read-as-if",
+       "o": "since-read-as-if"
+      }
+     },
+     {
+      "t": "BECAUSE THIS RING IS GOLD, it is worth a lot.",
+      "g": "y",
+      "e": {
+       "n": "since-read-as-if",
+       "o": "since-read-as-if"
+      }
+     },
+     {
+      "t": "Close the window, AS YOU ARE COLD.",
+      "g": "y",
+      "e": {
+       "n": "since-read-as-if",
+       "o": "since-read-as-if"
+      }
+     },
+     {
+      "t": "What shall we do NOW THAT THE BUS IS LATE?",
+      "g": "y",
+      "e": {
+       "n": "since-read-as-if",
+       "o": "since-read-as-if"
+      }
+     },
+     {
+      "t": "I am glad THAT HE HAS A BROTHER.",
+      "g": "y",
+      "e": {
+       "n": "since-read-as-if",
+       "o": "since-read-as-if"
+      }
+     },
+     {
+      "t": "It is a pity THAT TREES CANNOT WALK.",
+      "g": "y",
+      "e": {
+       "n": "since-read-as-if",
+       "o": "since-read-as-if"
+      }
+     },
+     {
+      "t": "We walked because OMAR HAD THE KEY.",
+      "g": "y",
+      "e": {
+       "n": "since-read-as-if",
+       "o": "since-read-as-if"
+      }
+     },
+     {
+      "t": "Although IT IS SUNDAY, we are up early.",
+      "g": "y",
+      "e": {
+       "n": "since-read-as-if",
+       "o": "since-read-as-if"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Since WE HAVE A CAR NOW, we will drive.",
+      "g": "y",
+      "e": {
+       "n": "since-read-as-if",
+       "o": "since-read-as-if"
+      }
+     },
+     {
+      "t": "She knows THAT THE SOUP NEEDS SALT.",
+      "g": "y",
+      "e": {
+       "n": "since-read-as-if",
+       "o": "since-read-as-if"
+      }
+     },
+     {
+      "t": "Do you realize THAT YOU ARE STILL IN BED?",
+      "g": "y",
+      "e": {
+       "n": "since-read-as-if",
+       "o": "since-read-as-if"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rules-of-the-house-of-owls",
+   "can": "rules",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a club that meets on a roof",
+      "x": "We insist that each member bring a blanket. It is vital that nobody be late."
+     },
+     {
+      "c": "a library for ghosts",
+      "x": "We ask that no reader walk through the shelves. We recommend that each ghost sign its name."
+     },
+     {
+      "c": "a hotel for tired horses",
+      "x": "We ask that every guest wipe its hooves. It is vital that hay be ordered before noon."
+     },
+     {
+      "c": "a school for cooks who burn everything",
+      "x": "We insist that every cook watch the pot. We suggest that the window be open."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a place that does not exist: {c}",
+   "ask": "write five rules for it; begin with “We ask that”, “We insist that”, “It is vital that”, “We recommend that” | use “he”, “she”, “nobody” or “each guest” after “that”, so that the base form can be seen: “each guest bring”, not “each guest brings” | examples: “{x}” | write one rule with “not”: “We ask that he not sing” | turn two of them into the way you would say them to a friend: “You have to ...” | read both lists: which sounds like a letter from an office, and why?",
+   "watch": [
+    {
+     "see": "writes “each guest brings”",
+     "means": "then it sounds like a report of what they do",
+     "next": "ask: is it so already, or do we want it?"
+    },
+    {
+     "see": "writes that “each guest should bring”",
+     "means": "good English, very common in Britain",
+     "next": "write it once without “should” and compare"
+    },
+    {
+     "see": "all rules use “they” or “you”",
+     "means": "then the base form cannot be seen",
+     "next": "change one to “he” or “she”"
+    },
+    {
+     "see": "finds the rules stiff",
+     "means": "they are: this form lives mostly in formal texts",
+     "next": "say where such a tone would help"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "were-was-and-so-be-it",
+   "can": "settings",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "“if I were you,” “if I was you.”",
+      "f": "“were” is the form of formal English for something unreal; “was” is widely heard and also printed",
+      "p": "so be it"
+     },
+     {
+      "q": "“if she were here,” “if she was here.”",
+      "f": "for a dream of now, formal texts prefer “were”; for a real question about the past only “was” fits: “If she was here yesterday, she left a note”",
+      "p": "come what may"
+     },
+     {
+      "q": "“they insist that he go,” “they insist that he should go.”",
+      "f": "the first is usual in America; the second is common in Britain",
+      "p": "if need be"
+     },
+     {
+      "q": "“I wish I were taller,” “I wish I was taller.”",
+      "f": "both are common; formal texts prefer “were”",
+      "p": "be that as it may"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two forms: {q}",
+   "ask": "ask three people, or yourself on three days: which one would you say, and which one would you write to an office? note the answers | do not tell anybody that they are wrong; you collect | look for one example of each in a book, a song or a newspaper, and note where you found it | compare with what is known: {f} | here is an old phrase that has kept the base form: “{p}”; what does it mean, and which word shows the old form? | write three sentences: who uses which form, and which one will you use where?",
+   "watch": [
+    {
+     "see": "everybody asked says the same",
+     "means": "a small group, or one place",
+     "next": "say how many people you asked"
+    },
+    {
+     "see": "says that “was” is wrong here",
+     "means": "formal school English prefers “were”; millions of good speakers say “was”",
+     "next": "ask: in which setting?"
+    },
+    {
+     "see": "uses “were” in “if she were late yesterday, she missed the bus”",
+     "means": "the speaker does not know: nothing unreal there",
+     "next": "ask: does the speaker know the answer?"
+    },
+    {
+     "see": "cannot find an example",
+     "means": "some forms are rare in print",
+     "next": "try songs and speeches"
+    }
+   ],
+   "safety": "ask people you know; note no names"
+  }
+ ],
+ "left_out": {
+  "if I was or if I were for something unreal": "both are widely used; formal school English prefers were; not scored",
+  "should after insist": "a British habit; both are good; not scored",
+  "wish sentences": "lesson only"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_subjunctive"
+ ],
+ "lines": {
+  "ask": "look at the clause after “that”: does it say what somebody wants, or what somebody says is so?",
+  "ask.p": "somebody asks for it; the verb has its base form, as in “be”, “go”, “stay”",
+  "ask.r": "somebody states it; the verb has its usual form for present or past, as in “is”, “goes”, “stayed”",
+  "real": "look at the words in capitals: what does the speaker take to be so?",
+  "real.n": "unreal: a past form, or “were”, speaks about now, so the speaker only imagines it",
+  "real.o": "open: the sentence does not say which it is; look at “if”, “unless”, “whether”, “as long as” or “should” with a present or base form",
+  "real.y": "a fact: “since”, “because” or “now that” takes it for true, and so do “glad that”, “a pity that” and “know that”",
+  "real.w1": "a fact: “although” states something that the speaker takes for true, against what one expects"
+ }
+}

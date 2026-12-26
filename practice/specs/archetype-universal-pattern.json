@@ -1,0 +1,1049 @@
+{
+ "topic": "archetype-universal-pattern",
+ "learner": "self",
+ "jobs": {
+  "who-explains-how": "four explanations told apart",
+  "where-the-argument-slips": "find the error in an argument",
+  "both-sides": "argue the other side",
+  "the-story-that-does-not-fit": "counterexample: look for the case that breaks the pattern"
+ },
+ "understand": {
+  "pattern": "similar figures turn up in stories from many places: a hero who sets out, a wise helper, a trickster",
+  "jung": "the psychologist C. G. Jung explained this by archetypes: patterns that all people are born with, in a layer of the mind he called the collective unconscious",
+  "other": "there are other explanations: tales travel; people everywhere have similar lives and problems; the scholar picked the cases that fit",
+  "contested": "Jung’s explanation is not proven and hard to test; many folklorists reject it, and some therapists and writers still use it",
+  "campbell": "Joseph Campbell’s hero’s journey (1949) builds on it; folklorists said he chose the stories that fit",
+  "use": "you can use a pattern as a question to a story, not as its meaning"
+ },
+ "can": {
+  "explain": {
+   "claim": "recognize",
+   "does": "tells apart a description and three explanations of a likeness"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "finds the weak step in an argument about universal patterns"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "makes the best case for an explanation they do not hold"
+  },
+  "break": {
+   "claim": "transfer",
+   "does": "tests a pattern on a story of their own choice and reports where it fails"
+  }
+ },
+ "errors": {
+  "hears-jung": {
+   "looks": "hears Jung’s explanation",
+   "suggests": "the line may only say that something is found in many places",
+   "next": "ask: does it say that we are born with it?"
+  },
+  "hears-travel": {
+   "looks": "hears that the tale traveled",
+   "suggests": "two places are named, but perhaps no contact",
+   "next": "look for people who carried it: traders, books, families"
+  },
+  "hears-same-life": {
+   "looks": "hears that people live in similar ways",
+   "suggests": "look at what is given as the cause",
+   "next": "ask: is a problem named that people must solve?"
+  },
+  "hears-no-cause": {
+   "looks": "hears only a description",
+   "suggests": "a reason is given, perhaps in a small word",
+   "next": "look for “because”, “so” or “comes from”"
+  },
+  "suspects-the-choice": {
+   "looks": "thinks the cases were chosen to fit",
+   "suggests": "look at whether other cases are left out",
+   "next": "ask: which stories did the speaker look at?"
+  },
+  "suspects-it-cannot-fail": {
+   "looks": "thinks the claim can never be wrong",
+   "suggests": "ask what the speaker would accept as a no",
+   "next": "name a story that would show it is false; if you can, the claim can fail"
+  },
+  "suspects-forgotten-contact": {
+   "looks": "thinks that contact was forgotten",
+   "suggests": "it counts only when a likeness is given as proof of an inborn pattern",
+   "next": "ask: could a book or a traveler have carried it?"
+  },
+  "lets-it-pass": {
+   "looks": "thinks the step is fair",
+   "suggests": "it sounds reasonable at first",
+   "next": "say what was looked at, and what was concluded from it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-explains-how",
+   "can": "explain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "groups": {
+     "d": "no cause: only what is alike",
+     "j": "we are born with the pattern",
+     "t": "the story traveled",
+     "l": "people live in similar ways"
+    },
+    "items": [
+     {
+      "t": "In many stories an old person gives the hero advice or a gift.",
+      "g": "d",
+      "e": {
+       "j": "hears-jung",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Tales from three continents have a youngest child who wins in the end.",
+      "g": "d",
+      "e": {
+       "j": "hears-jung",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Both tales have a flood, a boat and a bird that is sent out.",
+      "g": "d",
+      "e": {
+       "j": "hears-jung",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The hero leaves home, is tested and returns.",
+      "g": "d",
+      "e": {
+       "j": "hears-jung",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Spiders, ravens and coyotes all play tricks in stories.",
+      "g": "d",
+      "e": {
+       "j": "hears-jung",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "I found a wicked stepmother in nine of the ten tales.",
+      "g": "d",
+      "e": {
+       "j": "hears-jung",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Heroes in these books often lose a parent early.",
+      "g": "d",
+      "e": {
+       "j": "hears-jung",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A dark double of the hero turns up in all four novels.",
+      "g": "d",
+      "e": {
+       "j": "hears-jung",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The number three is common in European folktales.",
+      "g": "d",
+      "e": {
+       "j": "hears-jung",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The wise old man is part of the mind of every person at birth.",
+      "g": "j",
+      "e": {
+       "d": "hears-no-cause",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Nobody had to teach us the hero; the picture is inside us from the start.",
+      "g": "j",
+      "e": {
+       "d": "hears-no-cause",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Myths are alike because all people share one deep layer of the unconscious.",
+      "g": "j",
+      "e": {
+       "d": "hears-no-cause",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Dreams bring up figures from myths that the dreamer has never heard.",
+      "g": "j",
+      "e": {
+       "d": "hears-no-cause",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Birds are born knowing how to build; we are born with a mold for heroes.",
+      "g": "j",
+      "e": {
+       "d": "hears-no-cause",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The shadow in stories comes from a part that every human mind has by nature.",
+      "g": "j",
+      "e": {
+       "d": "hears-no-cause",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Even without any contact, each people would produce a trickster, since he lies in our minds.",
+      "g": "j",
+      "e": {
+       "d": "hears-no-cause",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The mother figure in myths is an inherited form, filled with local pictures.",
+      "g": "j",
+      "e": {
+       "d": "hears-no-cause",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The child hero speaks to us because our minds came with a place for it.",
+      "g": "j",
+      "e": {
+       "d": "hears-no-cause",
+       "t": "hears-travel",
+       "l": "hears-same-life"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Traders on the Silk Road told each other tales at night.",
+      "g": "t",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "l": "hears-same-life"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The fable went from Sanskrit into Persian, then Arabic, then Spanish.",
+      "g": "t",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "l": "hears-same-life"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Enslaved Africans brought the spider tales to the Caribbean.",
+      "g": "t",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "l": "hears-same-life"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The village had read the printed book fifty years before the collector came.",
+      "g": "t",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "l": "hears-same-life"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The two peoples were neighbors and married each other for centuries.",
+      "g": "t",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "l": "hears-same-life"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The film was shown everywhere, and now children draw the same hero in every land.",
+      "g": "t",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "l": "hears-same-life"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Missionaries told the flood story there long before anybody wrote down the local ones.",
+      "g": "t",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "l": "hears-same-life"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The sailors’ song and its story turn up in one port after another.",
+      "g": "t",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "l": "hears-same-life"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The oldest version is in the south, and the later ones follow the river north.",
+      "g": "t",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "l": "hears-same-life"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Every people has to teach its young, so stories everywhere have teachers.",
+      "g": "l",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "t": "hears-travel"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Whoever lives by a river fears floods and tells of them.",
+      "g": "l",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "t": "hears-travel"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Weak people everywhere have to be clever, so they enjoy a small animal that wins.",
+      "g": "l",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "t": "hears-travel"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "All of us lose somebody in the end, and that is why so many tales ask about death.",
+      "g": "l",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "t": "hears-travel"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Growing up means leaving home; it is no wonder that heroes leave home.",
+      "g": "l",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "t": "hears-travel"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Where food is short, people dream of a pot that is never empty.",
+      "g": "l",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "t": "hears-travel"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Children are small and adults are big; giants come easily to the mind of anybody who was a child.",
+      "g": "l",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "t": "hears-travel"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Every village has rules and somebody who breaks them, so it has tales of rule breakers.",
+      "g": "l",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "t": "hears-travel"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Night is dark and dangerous for people without lamps, so night has monsters.",
+      "g": "l",
+      "e": {
+       "d": "hears-no-cause",
+       "j": "hears-jung",
+       "t": "hears-travel"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-the-argument-slips",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "slip",
+    "groups": {
+     "f": "the step is fair",
+     "c": "only fitting cases were chosen",
+     "n": "no story could ever show it wrong",
+     "k": "contact is forgotten"
+    },
+    "items": [
+     {
+      "t": "I read twenty tales from Ghana; in fourteen the spider plays a trick. So tricks are common in these twenty.",
+      "g": "f",
+      "e": {
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The two tales are alike. I do not know why yet; I will look at the dates first.",
+      "g": "f",
+      "e": {
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "This film follows the hero’s journey step by step; its writer says he used the book.",
+      "g": "f",
+      "e": {
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The pattern fits these three myths and not the fourth, so it does not fit all myths.",
+      "g": "f",
+      "e": {
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Jung said the patterns are inborn. That is his explanation; it has not been proven.",
+      "g": "f",
+      "e": {
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Both peoples had the tale before they met, so contact cannot be the reason for this likeness.",
+      "g": "f",
+      "e": {
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The helper is old in five tales and a child in two, so a helper need not be old.",
+      "g": "f",
+      "e": {
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "In this telling the shadow is a wolf. In that one there is no such figure at all.",
+      "g": "f",
+      "e": {
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Many stories have a journey, but a journey alone is not yet the hero’s journey.",
+      "g": "f",
+      "e": {
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "My ten myths all have a hero’s journey. I left out the ones where nobody travels.",
+      "g": "c",
+      "e": {
+       "f": "lets-it-pass",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "All peoples have a sky father. I looked for myths with a sky father and found many.",
+      "g": "c",
+      "e": {
+       "f": "lets-it-pass",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Here are six heroes with a mentor. That shows that every hero has a mentor.",
+      "g": "c",
+      "e": {
+       "f": "lets-it-pass",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The book shows the pattern in one version of each tale. The other versions end differently, but never mind.",
+      "g": "c",
+      "e": {
+       "f": "lets-it-pass",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The heroes in my list are all men, so the hero pattern is male by nature.",
+      "g": "c",
+      "e": {
+       "f": "lets-it-pass",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "I quote the middle part of the tale, since the ending does not match the pattern.",
+      "g": "c",
+      "e": {
+       "f": "lets-it-pass",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Tales without a trickster are not typical, so I did not count them.",
+      "g": "c",
+      "e": {
+       "f": "lets-it-pass",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Four of my favorite films have a dark double, so all good stories need one.",
+      "g": "c",
+      "e": {
+       "f": "lets-it-pass",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "We asked for examples of the wise old man; nobody sent a foolish one, so there are none.",
+      "g": "c",
+      "e": {
+       "f": "lets-it-pass",
+       "n": "suspects-it-cannot-fail",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "If the hero comes home, that is the return. If he does not, it is a refused return. So every hero returns.",
+      "g": "n",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "If you see the shadow in the tale, good. If you do not, you are hiding it from yourself.",
+      "g": "n",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The mentor can be a person, a book, a dream or a feeling; every story has one.",
+      "g": "n",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A tale without the pattern just shows that the pattern is hidden there.",
+      "g": "n",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The journey can take place in the world or only in the mind, so all tales have it.",
+      "g": "n",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Anybody who doubts the pattern proves how deeply it is buried.",
+      "g": "n",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The threshold may be a door, a word, a year or a breakfast; it is always there.",
+      "g": "n",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "If the figure is good it is the light side of the archetype, if bad the dark side; it always fits.",
+      "g": "n",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The pattern is there in every myth, though sometimes so weak that nobody can point to it.",
+      "g": "n",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "k": "suspects-forgotten-contact"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A German and a French tale have the same wolf in the same bed. So the wolf is inborn in all of us.",
+      "g": "k",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The Arabic fable and the Spanish one are alike; it must be the collective unconscious.",
+      "g": "k",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Spider tales in Jamaica and in Ghana match. The human mind makes the same spider everywhere.",
+      "g": "k",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Two films from two lands have the same plot, so the plot lies in our nature.",
+      "g": "k",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Pupils on three continents drew the same superhero, so he is an ancient pattern.",
+      "g": "k",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "A Roman and a Greek poet tell of the same god with other names; nature made them agree.",
+      "g": "k",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Both islands tell how a hero fished up land. So all human beings dream of it.",
+      "g": "k",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "The tale of the glass slipper is known in Canada and in France, which proves an inborn slipper.",
+      "g": "k",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Our village and the next one have the same ghost story. It must come from the depths of the soul.",
+      "g": "k",
+      "e": {
+       "f": "lets-it-pass",
+       "c": "suspects-the-choice",
+       "n": "suspects-it-cannot-fail"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "both-sides",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Stories of a great flood are told in many parts of the world.",
+      "a": "born with it: the flood stands for a fear that is in every mind",
+      "b": "similar lives: most peoples lived near water, and rivers do flood",
+      "q": "are there peoples near water who tell no flood story?"
+     },
+     {
+      "l": "A small clever animal beats a big strong one in tales from Africa, America and Europe.",
+      "a": "it traveled: people were taken or moved, and took their tales along",
+      "b": "similar lives: those who have no power enjoy a small winner",
+      "q": "which of the tales are older than the contact?"
+     },
+     {
+      "l": "In many tales a young person leaves home, is tested and returns changed.",
+      "a": "born with it: it is Campbell’s hero’s journey, built on Jung",
+      "b": "similar lives: growing up works like that for many people",
+      "q": "how many tales did we leave out because nobody travels?"
+     },
+     {
+      "l": "Wise old helpers appear in tales from very different places.",
+      "a": "born with it: Jung’s wise old man",
+      "b": "similar lives: older people often do know more, and somebody has to teach",
+      "q": "how often is the helper a child, an animal or a fool?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the likeness: {l}",
+   "ask": "write the best case for the first explanation in 50 words: {a} | now write the best case for the other one in 50 words: {b} | both must sound as if you held them | say which kind of evidence would help to decide; a start: {q} | end with one sentence of your own; not sure is allowed if you say why",
+   "watch": [
+    {
+     "see": "one side is much weaker",
+     "means": "that means you wrote it as its opponent",
+     "next": "next, ask what a person who believes it would say first"
+    },
+    {
+     "see": "you wrote “it is proven”",
+     "means": "that means a claim stands in for evidence",
+     "next": "next, write who holds it and why"
+    },
+    {
+     "see": "both explanations seem partly right",
+     "means": "that means what many scholars say too",
+     "next": "next, write which part of the likeness each one covers best"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-story-that-does-not-fit",
+   "can": "break",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the hero’s journey in three steps: leaves home, is tested, returns",
+      "t": "a story in which nobody leaves, or nobody returns"
+     },
+     {
+      "p": "the wise helper who gives advice or a gift",
+      "t": "a story in which the advice is wrong, or nobody helps"
+     },
+     {
+      "p": "the shadow: an enemy who is like the hero",
+      "t": "a story in which the trouble is a storm, an illness or a mistake"
+     },
+     {
+      "p": "the trickster who breaks the rules",
+      "t": "a story in which the rules are fine, or everybody breaks them"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the pattern: {p}",
+   "ask": "choose three stories that you know well: a tale, a film, a book | before you check, bet which one will fit best | check each step of the pattern and write “yes”, “no” or “only if I stretch the word” | look for a case like this: {t} | write a report of five sentences: what the pattern showed you, and what it made you overlook",
+   "watch": [
+    {
+     "see": "every step is a yes",
+     "means": "that means you may be stretching the words",
+     "next": "next, ask a friend who knows the story, or let a day pass and check again"
+    },
+    {
+     "see": "the pattern misses the best part of the story",
+     "means": "that means it is one lens among several",
+     "next": "next, write what you would ask instead"
+    },
+    {
+     "see": "you like the story less when it does not fit",
+     "means": "that means the pattern has become a rule for you",
+     "next": "next, name what the story does well without it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether Jung was right": "open and contested; the games ask what a speaker says and whether a step is fair",
+  "finding your own archetype": "quizzes of that kind have no good evidence",
+  "the hero’s journey in detail": "hero-journey-monomyth-campbell"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jungian_archetypes",
+  "https://en.wikipedia.org/wiki/Hero%27s_journey",
+  "https://en.wikipedia.org/wiki/Panchatantra",
+  "https://en.wikipedia.org/wiki/Anansi"
+ ],
+ "lines": {
+  "why": "stories from different places are alike: what does this speaker say about the cause?",
+  "why.d": "the line describes; it does not say why",
+  "why.j": "the cause is inside every person from birth; this is Jung’s idea",
+  "why.t": "the cause is contact: somebody carried the story",
+  "why.l": "the cause is a problem or an experience that people meet everywhere",
+  "why.w1": "it only says what is found",
+  "why.w2": "it counts, but gives no cause",
+  "why.w3": "a list of likenesses, no cause",
+  "why.w4": "a pattern in words; why it is so is open",
+  "why.w5": "a likeness, no cause",
+  "why.w6": "a count, no cause",
+  "why.w7": "it says “often”, not why",
+  "why.w8": "what is there, not why",
+  "why.w9": "a fact about tales, no cause",
+  "why.w10": "“at birth”: that is Jung’s idea",
+  "why.w11": "inside from the start means inborn",
+  "why.w12": "the collective unconscious, in Jung’s words",
+  "why.w13": "Jung took this as a sign of inborn patterns",
+  "why.w14": "it compares the pattern to an instinct",
+  "why.w15": "by nature, in every mind: Jung",
+  "why.w16": "the cause is in the mind, not in contact",
+  "why.w17": "inherited form is Jung’s explanation",
+  "why.w18": "came with means inborn",
+  "why.w19": "the route carries the tale",
+  "why.w20": "translations carried it",
+  "why.w21": "people carried the tales with them",
+  "why.w22": "the book carried it",
+  "why.w23": "neighbors pass on tales",
+  "why.w24": "the film carried it",
+  "why.w25": "visitors may have carried it",
+  "why.w26": "the ships carried it",
+  "why.w27": "dates and a route point to travel",
+  "why.w28": "a shared task makes similar figures",
+  "why.w29": "a similar danger, similar stories",
+  "why.w30": "a shared situation is the cause",
+  "why.w31": "a shared experience is the cause",
+  "why.w32": "a step that most lives have",
+  "why.w33": "hunger is the cause here",
+  "why.w34": "an experience that everybody has had",
+  "why.w35": "living together is the cause",
+  "why.w36": "the same danger in many places",
+  "slip": "is the step fair? if not, what is wrong with it?",
+  "slip.f": "the speaker concludes no more than was looked at",
+  "slip.c": "cases that do not fit are left out or were never looked at",
+  "slip.n": "whatever you bring, the speaker has an answer; so it says nothing",
+  "slip.k": "the stories may be alike because they traveled, and nobody asked",
+  "slip.w1": "it speaks only of the twenty",
+  "slip.w2": "it leaves the cause open",
+  "slip.w3": "the writer says so himself",
+  "slip.w4": "one case that fails breaks a claim about all",
+  "slip.w5": "it reports the idea and its standing",
+  "slip.w6": "it asked about contact and ruled it out",
+  "slip.w7": "the two cases carry the point",
+  "slip.w8": "it reports both, also the one without",
+  "slip.w9": "it keeps a wide word from doing too much",
+  "slip.w10": "the left out ones are the test",
+  "slip.w11": "who looks only for them finds only them",
+  "slip.w12": "six were picked; what about the others?",
+  "slip.w13": "the version that fits was chosen",
+  "slip.w14": "the list was made without heroines",
+  "slip.w15": "the part that does not fit is dropped",
+  "slip.w16": "cases against were thrown out",
+  "slip.w17": "favorites are not a fair sample",
+  "slip.w18": "the question brought in only one kind",
+  "slip.w19": "both ends count as a yes",
+  "slip.w20": "a no is turned into a yes",
+  "slip.w21": "the word is so wide that nothing can fall outside",
+  "slip.w22": "nothing could count against it",
+  "slip.w23": "even sitting still would count",
+  "slip.w24": "the doubt itself is used as proof",
+  "slip.w25": "anything at all can be the threshold",
+  "slip.w26": "good and bad both count as a yes",
+  "slip.w27": "if nobody can show it, nobody can test it",
+  "slip.w28": "neighbors and printed books carry tales",
+  "slip.w29": "the book was translated from Arabic into Spanish",
+  "slip.w30": "people from Ghana were taken to Jamaica",
+  "slip.w31": "the second one may simply know the first",
+  "slip.w32": "they have seen the same films",
+  "slip.w33": "the Romans knew the Greek stories",
+  "slip.w34": "the islanders are related and sailed from one to the other",
+  "slip.w35": "French settlers and books brought it",
+  "slip.w36": "the next village is a walk away"
+ }
+}

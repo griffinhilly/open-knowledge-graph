@@ -1,0 +1,837 @@
+{
+ "topic": "competition-and-niches",
+ "learner": "self",
+ "understand": {
+  "limit": "competition happens when at least two living things need the same thing and there is not enough of it",
+  "who": "it can be within one kind (two robins, one nest hole) or between kinds (a robin and a starling)",
+  "quiet": "most of it is quiet: whoever takes the food first leaves less for the others; no fight is needed",
+  "niche": "a niche is the whole way a kind lives: what it eats, where and when, what it needs and what it does to others; the habitat is only the place",
+  "exclude": "two kinds that live on exactly the same limited thing in the same way do not last side by side: the one that does slightly better takes over there",
+  "divide": "many kinds live side by side because their niches differ in food, place or time",
+  "how": "nobody makes a deal: over many generations those that met less competition left more young"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells competition within one kind, between kinds, and a shared place without competition for the thing named"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains who stays, who goes and why, and finds the wrong step in an argument"
+  },
+  "table": {
+   "claim": "explain",
+   "does": "compares two niches point by point and finds where they overlap"
+  },
+  "new": {
+   "claim": "transfer",
+   "does": "predicts what a new kind does to those already there, and argues the other side"
+  }
+ },
+ "errors": {
+  "thinks-competing-means-fighting": {
+   "looks": "says there is no competition because nobody fights",
+   "suggests": "may know the word from sports",
+   "next": "ask: does one leave less for the other?"
+  },
+  "overlooks-the-limit": {
+   "looks": "sees competition where there is plenty for all",
+   "suggests": "may think that using the same thing is enough",
+   "next": "ask: does it run short?"
+  },
+  "mixes-one-kind-and-two-kinds": {
+   "looks": "mixes up competition within one kind and between kinds",
+   "suggests": "may not check the names",
+   "next": "count the kinds: one or two?"
+  },
+  "overlooks-the-difference": {
+   "looks": "sees competition though they use different things, places or times",
+   "suggests": "may look only at the shared place",
+   "next": "ask: what does each take, where and when?"
+  },
+  "takes-the-place-for-the-niche": {
+   "looks": "takes the habitat for the niche",
+   "suggests": "both answer a question about how an animal lives",
+   "next": "habitat is where it lives; niche is how it lives"
+  },
+  "thinks-the-strongest-wins": {
+   "looks": "expects the larger or stronger one to win",
+   "suggests": "fights are easy to picture",
+   "next": "ask: who gets more out of the thing that is short?"
+  },
+  "thinks-animals-make-a-plan": {
+   "looks": "says that the animals agreed or chose to share",
+   "suggests": "it looks like a deal",
+   "next": "ask: which ones left more young?"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-competes-with-whom",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "compete",
+    "groups": {
+     "one": "members of one kind compete",
+     "two": "different kinds compete",
+     "none": "they do not compete for this"
+    },
+    "items": [
+     {
+      "t": "Two robins sing to keep the same garden.",
+      "g": "one",
+      "e": {
+       "two": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Forty oak seedlings stand in one small patch of light.",
+      "g": "one",
+      "e": {
+       "two": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Two male deer push with their antlers over a female.",
+      "g": "one",
+      "e": {
+       "two": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Too many trout live in one pond, and all stay small.",
+      "g": "one",
+      "e": {
+       "two": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Gulls of one kind crowd the last free nest sites on a cliff.",
+      "g": "one",
+      "e": {
+       "two": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Lettuce sown too close stays thin.",
+      "g": "one",
+      "e": {
+       "two": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Two wolf packs want the same valley.",
+      "g": "one",
+      "e": {
+       "two": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Bean plants shade each other in a full pot.",
+      "g": "one",
+      "e": {
+       "two": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Hermit crabs of one kind line up for one empty shell.",
+      "g": "one",
+      "e": {
+       "two": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A strong young owl drives another of its kind from a barn.",
+      "g": "one",
+      "e": {
+       "two": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Caterpillars of one kind strip a bush, and the late ones starve.",
+      "g": "one",
+      "e": {
+       "two": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Starlings drive a woodpecker out of the hole it wants to nest in.",
+      "g": "two",
+      "e": {
+       "one": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Weeds and carrots stand in the same dry bed.",
+      "g": "two",
+      "e": {
+       "one": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Lions and hyenas eat zebras in the same dry season.",
+      "g": "two",
+      "e": {
+       "one": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Two kinds of barnacle cover the same crowded rock.",
+      "g": "two",
+      "e": {
+       "one": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Gray and red squirrels eat the few hazelnuts of one wood.",
+      "g": "two",
+      "e": {
+       "one": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Goats and wild sheep graze one thin mountain meadow.",
+      "g": "two",
+      "e": {
+       "one": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A young pine stands in the shade of tall birches.",
+      "g": "two",
+      "e": {
+       "one": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Ants and mice collect the same few desert seeds.",
+      "g": "two",
+      "e": {
+       "one": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Mold and bacteria grow on the same crumb.",
+      "g": "two",
+      "e": {
+       "one": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Seaweed and young mussels need the same bare stone.",
+      "g": "two",
+      "e": {
+       "one": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Foxes and owls hunt the last mice of a hard winter.",
+      "g": "two",
+      "e": {
+       "one": "mixes-one-kind-and-two-kinds",
+       "none": "thinks-competing-means-fighting"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Giraffes eat high leaves, zebras eat grass.",
+      "g": "none",
+      "e": {
+       "one": "overlooks-the-difference",
+       "two": "overlooks-the-difference"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A hawk hunts by day over the meadow. A bat hunts moths there at night.",
+      "g": "none",
+      "e": {
+       "one": "overlooks-the-difference",
+       "two": "overlooks-the-difference"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A heron takes fish. A duck beside it eats water plants.",
+      "g": "none",
+      "e": {
+       "one": "overlooks-the-difference",
+       "two": "overlooks-the-difference"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Two kinds of whale breathe the air over one ocean.",
+      "g": "none",
+      "e": {
+       "one": "overlooks-the-difference",
+       "two": "overlooks-the-difference"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A woodpecker digs under bark. A finch cracks seeds.",
+      "g": "none",
+      "e": {
+       "one": "overlooks-the-difference",
+       "two": "overlooks-the-difference"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "One flower opens at dawn, the other at night, each with its own visitors.",
+      "g": "none",
+      "e": {
+       "one": "overlooks-the-difference",
+       "two": "overlooks-the-difference"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Deep roots drink far below. Shallow roots catch the rain.",
+      "g": "none",
+      "e": {
+       "one": "overlooks-the-difference",
+       "two": "overlooks-the-difference"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "One lizard hunts on the ground, another in the treetops.",
+      "g": "none",
+      "e": {
+       "one": "overlooks-the-difference",
+       "two": "overlooks-the-difference"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Moss grows on the shady side of a rock, a cactus on the sunny side.",
+      "g": "none",
+      "e": {
+       "one": "overlooks-the-difference",
+       "two": "overlooks-the-difference"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Bees drink nectar. Rabbits eat the leaves of other plants.",
+      "g": "none",
+      "e": {
+       "one": "overlooks-the-difference",
+       "two": "overlooks-the-difference"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Two kinds of fish in a huge swarm of plankton, far more than both can eat.",
+      "g": "none",
+      "e": {
+       "one": "overlooks-the-difference",
+       "two": "overlooks-the-difference"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows-from-the-niche",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "niche",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two kinds of tiny Paramecium are kept in one glass with the same food. Each does well when it is alone.",
+      "a": "One kind died out.",
+      "no": {
+       "Both grew more slowly, and both stayed.": "picks-an-odd-reason",
+       "They shared the food evenly for good.": "thinks-animals-make-a-plan"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two kinds of bird eat the same seeds. Seeds lie knee-deep all year.",
+      "a": "No, nothing runs short.",
+      "no": {
+       "Yes, they eat the same thing.": "overlooks-the-limit",
+       "Yes, but only the smaller bird.": "overlooks-the-limit"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Omar writes: “The two beetles never fight, so they do not compete.” Both eat the same rare mushroom.",
+      "a": "One leaves less for the other.",
+      "no": {
+       "Beetles always fight at night.": "thinks-competing-means-fighting",
+       "Nothing is wrong with it.": "thinks-competing-means-fighting"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“It lives in the pond.”",
+      "a": "its habitat",
+      "no": {
+       "its whole niche": "takes-the-place-for-the-niche",
+       "its food": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“It hunts moths at night, sleeps in hollow trees and is eaten by owls.”",
+      "a": "its niche",
+      "no": {
+       "its habitat only": "takes-the-place-for-the-niche",
+       "its food chain": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A big slow fish and a small quick fish eat the same shrimp. The small one finds them twice as fast.",
+      "a": "The small fish.",
+      "no": {
+       "The big one, because it is stronger.": "thinks-the-strongest-wins",
+       "Neither; size must be equal.": "thinks-the-strongest-wins"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Five kinds of small warbler feed on insects in the same spruce trees. Each spends most time in its own part of the tree.",
+      "a": "They feed in different zones.",
+      "no": {
+       "They agreed on borders.": "thinks-animals-make-a-plan",
+       "There are always enough insects.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "On a rocky shore a small barnacle lives only high up. A scientist removes the larger kind below. Now the small one grows lower down too.",
+      "a": "competition for space",
+      "no": {
+       "a love of dry rock": "thinks-animals-make-a-plan",
+       "the salt water lower down": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Lena says: “Two kinds share a forest, so they share a niche.”",
+      "a": "An owl and a woodpecker.",
+      "no": {
+       "Two owls of one kind.": "mixes-one-kind-and-two-kinds",
+       "Two oaks in one forest.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Rabbits are brought to an island. They eat the same grass as the wild geese there. Grass is short.",
+      "a": "They find less food.",
+      "no": {
+       "They have more young at once.": "picks-an-odd-reason",
+       "They must fight the rabbits.": "thinks-competing-means-fighting"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Finches on an island have beaks of many sizes. A rival takes all the large seeds.",
+      "a": "those with small beaks",
+      "no": {
+       "those with large beaks": "thinks-the-strongest-wins",
+       "those that want small beaks": "thinks-animals-make-a-plan"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“The finches made their beaks smaller so that they could avoid the rival.”",
+      "a": "Small-beaked ones left more young.",
+      "no": {
+       "They decided to avoid it.": "thinks-animals-make-a-plan",
+       "Their beaks wore down from use.": "thinks-animals-make-a-plan"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two kinds of mouse eat the same seeds on the same ground at the same hour. Seeds are short.",
+      "a": "One kind is gone from there.",
+      "no": {
+       "Both get rarer, and both stay.": "picks-an-odd-reason",
+       "Nothing can change at all.": "overlooks-the-limit"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Pia finds two kinds of mouse with the same food that have lived together for years.",
+      "a": "whether they feed at other hours",
+      "no": {
+       "which one has longer teeth": "thinks-the-strongest-wins",
+       "whether they like each other": "thinks-animals-make-a-plan"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Which case breaks the rule “same food means competition”?",
+      "a": "Plenty of grass for cows and deer.",
+      "no": {
+       "Little grass for cows and deer.": "overlooks-the-limit",
+       "Little grass for cows alone.": "mixes-one-kind-and-two-kinds"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two hawks of one kind nest far from each other, each in its own area.",
+      "a": "prey for its own young",
+      "no": {
+       "friends for its young": "thinks-animals-make-a-plan",
+       "a wider niche": "takes-the-place-for-the-niche"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Raccoons eat fruit, eggs, frogs and trash. Koalas eat almost only eucalyptus leaves.",
+      "a": "the raccoon",
+      "no": {
+       "the koala": "picks-an-odd-reason",
+       "both have the same": "takes-the-place-for-the-niche"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A koala wood burns down.",
+      "a": "Their niche is narrow.",
+      "no": {
+       "They are weaker fighters.": "thinks-the-strongest-wins",
+       "They have no habitat at all.": "takes-the-place-for-the-niche"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Tariq: 1 Both birds eat worms. 2 Worms are short this spring. 3 So the bigger bird must win.",
+      "a": "step 3",
+      "no": {
+       "step 2": "overlooks-the-limit",
+       "step 1": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ada: 1 Bats and swallows both eat flying insects. 2 Bats fly at night and swallows by day. 3 So they can never affect each other.",
+      "a": "step 3",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 2": "overlooks-the-difference"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Cattle and grasshoppers live on one dry pasture.",
+      "a": "Yes, for the same grass.",
+      "no": {
+       "No, one is an insect.": "thinks-the-strongest-wins",
+       "No, cattle are far bigger.": "thinks-the-strongest-wins"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A new kind of plant from far away spreads along a river and shades everything.",
+      "a": "They get too little light.",
+      "no": {
+       "They dislike strangers.": "thinks-animals-make-a-plan",
+       "They fight and lose.": "thinks-competing-means-fighting"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A sparrow and a mouse eat the same oats. The farmer stores the oats in a tin.",
+      "a": "No, neither gets any.",
+      "no": {
+       "Yes, even more than before.": "overlooks-the-limit",
+       "Yes, while both are hungry.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Deer in a small park eat the young trees. Birds need the same young trees to nest in.",
+      "a": "Yes, for the young trees.",
+      "no": {
+       "No, they eat different things.": "overlooks-the-difference",
+       "No, they do not fight over it.": "thinks-competing-means-fighting"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-of-a-trade",
+   "can": "table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a barn owl and a red-tailed hawk",
+      "o": "both eat mice; the owl hunts at night, the hawk by day; the owl nests in barns and hollow trees, the hawk high in trees"
+     },
+     {
+      "p": "a house sparrow and a barn swallow",
+      "o": "both nest at buildings; the sparrow eats mostly seeds and crumbs, the swallow catches insects in the air; the swallow flies south in winter, the sparrow stays"
+     },
+     {
+      "p": "a dandelion and a grass plant in one lawn",
+      "o": "both need light, water and minerals; the dandelion has one deep root and flat leaves, grass has shallow roots and upright leaves"
+     },
+     {
+      "p": "a honeybee and a hummingbird",
+      "o": "both drink nectar; the bird can reach into long tubes and hover, the bee also collects pollen and cannot see red as a color"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "compare {p}",
+   "ask": "draw a table with five rows: food, place, time of day, time of year, shelter or nest; fill in what you know and mark guesses with a question mark | circle each row in which they are alike | which circled thing could run short, and when? | check with: {o} | finish this sentence: they can live side by side because ... ; they would compete harder if ...",
+   "watch": [
+    {
+     "see": "you notice that only the row for the place is filled",
+     "means": "that means you have the habitat, not yet the niche",
+     "next": "next, ask what it does from waking to sleeping"
+    },
+    {
+     "see": "you notice a circle in one row only",
+     "means": "that means they overlap a little; that is common",
+     "next": "next, say what would happen if that one thing ran short"
+    },
+    {
+     "see": "you notice that all rows are circled",
+     "means": "that means they would hardly last side by side, or something is missing",
+     "next": "next, look for a difference in size, height or hour"
+    },
+    {
+     "see": "you wrote: it eats that in order to avoid the other",
+     "means": "that means you gave it a plan",
+     "next": "next, write: those that ate something else left more young"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-newcomer-arrives",
+   "can": "new",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a new kind of duck that eats water plants comes to a small pond; swans, frogs and carp live there",
+      "k": "swans eat water plants too; frogs hide and lay eggs in them; carp stir up the mud"
+     },
+     {
+      "n": "a new kind of bush with thick leaves spreads in an open wood; low flowers, young oaks and bees live there",
+      "k": "shade falls on flowers and young oaks; bees may lose the early flowers or gain new ones"
+     },
+     {
+      "n": "a new kind of lizard that hunts by day comes to a garden; toads, wrens and spiders live there",
+      "k": "toads hunt mostly at night; wrens hunt insects by day; spiders are rivals and prey at once"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "{n}",
+   "ask": "write one line on the niche of each one that is there already | who overlaps most with the newcomer? draw a thick line; for little overlap a thin one | write what may happen in one year, and what may happen in fifty | a hint: {k} | now argue the other side: give one good reason why nothing much will change | which fact would settle it? say what you would count, and how often",
+   "watch": [
+    {
+     "see": "you notice that you wrote: the stronger one wins",
+     "means": "that means you thought of a fight",
+     "next": "next, ask who gets more out of what is short"
+    },
+    {
+     "see": "you have only losers",
+     "means": "that means you looked at rivals only",
+     "next": "next, ask: does anybody eat the newcomer, or live in it?"
+    },
+    {
+     "see": "you say it cannot be known",
+     "means": "that means you are careful, and partly right",
+     "next": "next, name the count that would tell you more"
+    },
+    {
+     "see": "your two sides are about equally strong",
+     "means": "that means you have found the open question",
+     "next": "next, choose the count that would decide it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "predators-and-prey": "who eats whom is on its own page",
+  "warbler zones in numbers": "the shares differ from study to study and the zones overlap",
+  "a real pot trial with crowded seedlings": "left as an idea in the lesson; it takes three weeks"
+ },
+ "jobs": {
+  "counterexample": "ask game: same food and still no competition",
+  "find the error": "ask game: worked answers by Omar, Lena and others",
+  "new use": "card a-newcomer-arrives"
+ },
+ "sources": [
+  "https://openstax.org/books/biology-2e/pages/45-6-community-ecology (opened: Paramecium, sharing out, exclusion)",
+  "https://en.wikipedia.org/wiki/Niche_differentiation (opened: barnacles in Scotland, lizards in different parts of the trees)",
+  "https://web.stanford.edu/group/stanfordbirds/text/essays/MacArthur%27s_Warblers.html (summary only: five warblers, zones overlap, 16 positions)",
+  "https://en.wikipedia.org/wiki/Cape_May_warbler (opened: tips of conifer branches)",
+  "from memory: starlings and nest holes, gray and red squirrels in Britain, weeds and lettuce, creosote and desert plants, owls and hawks, giraffes and zebras"
+ ],
+ "lines": {
+  "compete": "who competes here?",
+  "compete.one": "both belong to the same kind and need the same scarce thing",
+  "compete.two": "two kinds need the same scarce thing",
+  "compete.none": "they use different things, places or times, or there is enough",
+  "compete.w1": "both are robins; song keeps a rival out without a fight",
+  "compete.w2": "all are oaks, and the light is short",
+  "compete.w3": "both are deer of one kind; here it does come to a fight",
+  "compete.w4": "trout eat what other trout need; nobody has to fight",
+  "compete.w5": "the nest sites run short among gulls of one kind",
+  "compete.w6": "lettuce takes light and water from lettuce",
+  "compete.w7": "both packs are wolves",
+  "compete.w8": "bean against bean, for light",
+  "compete.w9": "one kind, and too few shells",
+  "compete.w10": "both are owls of one kind",
+  "compete.w11": "the early ones left nothing for others of their kind",
+  "compete.w12": "two kinds of bird need one hole",
+  "compete.w13": "two kinds need the same water",
+  "compete.w14": "two kinds hunt the same prey while it is short",
+  "compete.w15": "two kinds need the same space",
+  "compete.w16": "two kinds need the same nuts",
+  "compete.w17": "two kinds eat the same scarce grass",
+  "compete.w18": "two kinds need the same light",
+  "compete.w19": "even an insect and a mammal can compete",
+  "compete.w20": "two kinds use up one small crumb",
+  "compete.w21": "a seaweed and an animal need one space",
+  "compete.w22": "two kinds hunt prey that is short",
+  "compete.w23": "same plain, different food",
+  "compete.w24": "different prey and different hours",
+  "compete.w25": "same pond, different food",
+  "compete.w26": "air does not run short there",
+  "compete.w27": "same wood, different food",
+  "compete.w28": "different hours, different visitors",
+  "compete.w29": "the water comes from different depths",
+  "compete.w30": "different places, different insects",
+  "compete.w31": "different places with different light",
+  "compete.w32": "nothing here is needed by both",
+  "compete.w33": "same food, but no shortage",
+  "niche.i1": "What happened when they were kept together?",
+  "niche.i1.why": "in the lab one kind got a little more out of the same food, and the other vanished",
+  "niche.i2": "Do they compete for seeds now?",
+  "niche.i2.why": "the same food is not enough for competition; it must also be short",
+  "niche.i3": "What is wrong with it?",
+  "niche.i3.why": "using up what another needs is competition, even if they never meet",
+  "niche.i4": "What does this sentence give?",
+  "niche.i4.why": "the place is only one part of how it lives",
+  "niche.i5": "What does this sentence describe?",
+  "niche.i5.why": "food, time, shelter and enemies: that is a way of living",
+  "niche.i6": "Which one is likely to do better on shrimp?",
+  "niche.i6.why": "what counts is who gets more out of the thing that is short",
+  "niche.i7": "Why can all five live there?",
+  "niche.i7.why": "the zones overlap a little, but differ enough; nobody made a deal",
+  "niche.i8": "What had kept it up there?",
+  "niche.i8.why": "it can live lower; the other kind had pushed it out",
+  "niche.i9": "Which case shows that she is wrong?",
+  "niche.i9.why": "both live in the wood, but one hunts mice at night and one digs for insects by day",
+  "niche.i10": "What is the most likely first effect on the geese?",
+  "niche.i10.why": "the grass that a rabbit has eaten is gone for the goose",
+  "niche.i11": "Which finches will leave more young now?",
+  "niche.i11.why": "small seeds are left, and small beaks suit them; the young inherit the beak",
+  "niche.i12": "How should it be said?",
+  "niche.i12.why": "no bird changes its beak; the group changes over generations",
+  "niche.i13": "What is likely after many years?",
+  "niche.i13.why": "the same niche and a shortage: the kind that does a little better takes over; or their ways come to differ",
+  "niche.i14": "What should she check first?",
+  "niche.i14.why": "if they last side by side, some part of the niche probably differs",
+  "niche.i15": "Choose the case.",
+  "niche.i15.why": "where there is plenty, nobody goes short",
+  "niche.i16": "What does the area give each pair?",
+  "niche.i16.why": "holding an area keeps others of the kind away from the food",
+  "niche.i17": "Which one has the wider niche?",
+  "niche.i17.why": "it uses many more kinds of food, in many more places",
+  "niche.i18": "Why is that worse for koalas than for raccoons?",
+  "niche.i18.why": "one lost food is nearly everything for them; raccoons eat something else",
+  "niche.i19": "Which step does not follow?",
+  "niche.i19.why": "the better worm finder wins, and that need not be the bigger one",
+  "niche.i20": "Which step goes too far?",
+  "niche.i20.why": "some insects may fly at both times, so a little competition is possible; never is too strong",
+  "niche.i21": "Can they compete?",
+  "niche.i21.why": "size and kinship do not matter; the grass is short for both",
+  "niche.i22": "Why do the old plants vanish there?",
+  "niche.i22.why": "the newcomer takes the light first",
+  "niche.i23": "Do sparrow and mouse still compete for them?",
+  "niche.i23.why": "nobody can use what is locked away; now they may compete for other food",
+  "niche.i24": "Do deer and birds compete?",
+  "niche.i24.why": "one needs the tree as food, the other as a nest place: still one scarce thing that both need"
+ }
+}

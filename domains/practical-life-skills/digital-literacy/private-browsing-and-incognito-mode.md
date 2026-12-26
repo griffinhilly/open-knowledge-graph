@@ -22,53 +22,82 @@ status: validated
 # Private Browsing and Incognito Mode
 
 ## Core Idea
-Private or incognito mode prevents your browser from saving browsing history, cookies, and cached data from that session. This is useful for using shared computers, conducting sensitive searches, and protecting your privacy from others on the same device.
+A private, or incognito, window forgets on this device what you did, once all private windows are closed. The site, the network and the internet company can still know. So can your account, if you sign in. Bookmarks stay, and downloads mostly stay too. It is good for a shared device or a surprise present, but it is no disguise or shield.
+
+## How It's Best Learned
+1. Explain a private window with a picture from everyday life. Say where the picture limps.
+2. For a shared device, write five lines: what you do before, during and after.
+3. On a device that is yours, open a private window and visit a harmless page.
+4. Close all private windows. Then look whether the page is in the history.
+5. For each trace ask: is it on this device, or somewhere else?
+
+Work alone or with any partner. On a family or school device, ask first.
+
+## Common Misconceptions
+- “A private window makes me invisible.” The site, the network and the internet company can still know.
+- “Closing it removes my downloads.” Do not count on that. Look for the file yourself.
+- “It protects me from harmful files and false shops.” It does neither.
+- You might think that it is useless. It helps on a shared device or with a surprise present.
 
 ## Questions
 
 ```yaml
-- question: "You use incognito mode on your work laptop to search for job listings during lunch. Your company's IT department monitors all network traffic. Will your searches be hidden from IT?"
+- question: "You look at a site in a private window at school. Who can still know that somebody visited it?"
   type: multiple-choice
   options:
-    - "Yes — incognito mode encrypts all traffic, hiding it from network administrators"
-    - "No — incognito mode only prevents local browser history; network traffic is still visible to IT"
-    - "Yes — incognito mode routes traffic through a private server that bypasses the corporate network"
-    - "Partially — the URLs are hidden but the page content is not"
-  answer: 1
-  explanation: "Incognito mode is strictly on-device: it prevents the browser from writing history, cookies, and cache to local storage. It does nothing to the network traffic itself. Your ISP, your company's network administrator, and any router or proxy logging traffic can still see every domain you contact. The misconception in option A is very common — many users assume incognito implies encryption or anonymity, but it implies neither."
-
-- question: "Which of the following is something incognito mode actually protects against?"
-  type: multiple-choice
-  options:
-    - "Your ISP seeing which websites you visit"
-    - "A website logging your IP address and visit time on its servers"
-    - "Another person on the same device seeing your browsing session after you close the window"
-    - "Malware already installed on your device tracking your keystrokes"
+    - "Nobody, once the window is closed"
+    - "Only the next user of this same computer"
+    - "The site and the school network"
+    - "Only people who have your password"
   answer: 2
-  explanation: "Incognito mode's protection is specifically local and session-scoped: when you close the window, no history entry, persistent cookie, or cache file remains on the device. This means someone picking up the same computer afterward sees no trace of the session. Options A and B describe network-level observers (ISP, remote servers) who operate outside the browser entirely — incognito offers them no protection. Option D describes a threat that already has device access, which a browser mode cannot neutralize."
+  explanation: "The window forgets on the device. The visit itself still went through the school network and arrived at the site."
 
-- question: "Using incognito mode on a school or work network prevents the network administrator from seeing which websites you visit."
+- question: "What does a private window really do for you?"
+  type: multiple-choice
+  options:
+    - "It keeps harmful files away"
+    - "It hides your connection from the site"
+    - "It keeps the visit out of the history"
+    - "It makes your posts nameless"
+  answer: 2
+  explanation: "It is about traces on this device. The site still gets your connection, files stay as they are, and posts carry your account name."
+
+- question: "In every browser, a file that you download in a private window is sure to be gone when you close it."
   type: true-false
   answer: false
-  explanation: "Incognito mode controls only what the browser saves locally — history, cookies, cache. The network administrator sees traffic at the router or proxy level, before it ever reaches the browser's storage layer. Incognito has no effect on what the network logs. To obscure traffic from a network administrator, you would need a VPN or similar tool that encrypts traffic beyond the browser."
+  explanation: "In Chrome, downloads stay until you delete them. Firefox can offer to delete them. So look yourself."
 
-- question: "When you visit a website in incognito mode, that website cannot log your IP address."
+- question: "A site can count your visit even if you come in a private window."
   type: true-false
-  answer: false
-  explanation: "Every request you make — incognito or not — travels across the internet with your IP address attached. The website's server receives and typically logs that address along with the timestamp of your visit. Incognito mode operates entirely on your device, not in transit or on the server. Hiding your IP address requires a tool that routes your traffic through another server (VPN, Tor), not a browser privacy mode."
+  answer: true
+  explanation: "The page is sent to your connection, so the site notices the visit. What it does not get are your old cookies."
 
-- question: "Why is it accurate to say that incognito mode provides 'on-device' privacy but not 'network' or 'server-side' privacy?"
+- question: "A friend says: “Private means nobody can see it.” Write two sentences that put this right."
   type: short-answer
-  answer: "Incognito mode prevents the browser from writing local records (history, cookies, cache) to the device — so anyone who picks up the same device afterward finds no trace of the session. But traffic flows across the network exactly as it would in a normal session: your ISP sees which domains you connect to, network administrators can log all requests, and the websites you visit record your IP address on their servers. The protection ends at the device boundary. Observers on the network or at the destination are completely unaffected by browser privacy mode."
-  explanation: "This distinction matters practically: incognito is the right tool for shared-device scenarios (library computer, partner's laptop) but the wrong tool if your goal is to hide activity from your ISP, employer network, or the websites themselves. Those use cases require encryption and IP masking tools like a VPN."
+  answer: "For example: The browser on this device forgets it. The site, the network and your account, if you sign in, can still know."
+  explanation: "Ask of each trace where it lies: on this device, or somewhere else."
 ```
 
 ## Explainer
 
-From your study of browser history and cache, you know that a standard browser session leaves a trail: every page you visit is logged in history, websites deposit cookies on your device, and downloaded images and scripts are cached for faster future loading. Private browsing mode — called Incognito in Chrome, Private Window in Firefox and Safari — creates a temporary session that discards all of this when you close the window. No history entry is written, no new cookies persist, and no cache files are saved. For someone picking up the same device afterward, the session simply never happened from the browser's perspective.
+You look for a birthday present on the family tablet, and the one who gets it uses the tablet too. The private window was made for this.
 
-The protection is specifically **on-device** and **session-scoped**. Think of it as closing the diary before handing someone else your notebook — but the post office still has a record of every letter you sent. Your **internet service provider (ISP)** still sees which domains you connect to. The websites you visit still log your IP address on their servers. If you're on a work or school network, the network administrator may be logging all traffic regardless of your browser mode. Private browsing cannot hide activity from these outside observers — it only prevents the browser itself from storing a local record.
+Chrome calls it “Incognito”, Firefox and Safari say “Private window”, and Edge says “InPrivate”. It is a fresh window without your old cookies, the small notes by which a site knows you again. When you close all private windows, the browser throws away the list of pages and the new cookies. What you typed into forms goes too.
 
-The most practical use case is **shared device privacy**: logging into your email on a library computer and being confident your session ends completely when you close the window. A secondary use is preventing websites from recognizing you as a returning user via cookies — useful for bypassing soft paywalls or seeing first-visit pricing. Private mode also starts each session without cookies from your regular browsing, so your activity in that window is not linked to your normal browsing profile stored by advertising networks.
+**Worked example.** At the library, Sam uses a private window to look up a bus. Sam downloads the timetable and signs in to mail. Ask of each trace where it lies.
 
-Understanding the limits is just as important as understanding the protection. Private mode does not encrypt your traffic, does not hide your IP address, does not prevent employer or school network monitoring, and does not protect against malware already on the device. If you want to obscure your IP address and traffic content from network-level observers, that requires additional tools like a **VPN (Virtual Private Network)** or the Tor browser — both of which are separate, more advanced concepts. Private browsing is a simple, useful tool for device-level privacy; it is not an anonymity solution.
+1. The list of pages is on the device, and it is forgotten.
+2. The timetable is on the device, saved by Sam. It stays, and Sam must delete it.
+3. The sign-in ends when all private windows are closed. Sign out anyway.
+4. The bus site and the library network know of the visit.
+5. Mail that was sent is with the other person.
+
+So the word “private” is too large. It means private toward the next user, not toward the world.
+
+It does not stop viruses, false shops or a program that watches the device. So type no important passwords on a device that is not yours.
+
+Good uses are a shared device, a second account, a page without old cookies and a surprise.
+
+You need no secret window to ask for help. If something online frightens you, tell somebody you trust.
+
+Does somebody at home check your device and frighten you? A private window does not protect you, and a shared device can show what was looked at. Use a device that this person cannot get at, such as one at school or a friend’s phone. Tell an adult outside your home, or call Childhelp, 1-800-422-4453, or text GO to that number. If there is danger now, call 911.

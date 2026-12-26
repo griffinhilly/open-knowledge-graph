@@ -23,59 +23,85 @@ status: validated
 # Form Filling and Data Entry Safety
 
 ## Core Idea
-Web forms collect your information for registration, shopping, or communication. Before filling out any form, verify the website is legitimate, check for HTTPS security, and only provide necessary information. Type a password only on the login page that you opened yourself, never in a form that came through a message, and be cautious about saving payment information in browsers.
+Before you fill in a form, ask whose it is, what it is for and what it needs. Https keeps others on the way from reading, but it does not make the asker honest. Give only what the purpose needs, which is called data minimization. Type a password only on a sign-in page you opened yourself, never in a form from a message. Under 18, a parent is there before you send your name, address, birthday or money details.
 
 ## How It's Best Learned
 Look at a printed form or a screenshot of a well-known shop's sign-up page. Mark required and optional fields and cross out what a newsletter does not need. Type nothing real: no name, address, birthday, password or card number. Compare it with an invented fake form on paper: misspelled address, too many questions, hurry. Never look for a real suspicious form. Under 18: a parent is there before you send any form.
 
 ## Common Misconceptions
-- All forms are equally safe (check security indicators first). - Browser autofill is always secure (it's convenient but risky for sensitive data). - Required fields marked with asterisks are always essential (sometimes they're just industry practice).
+- “A star means that they need it.” It means only that they require it, and you can ask or leave.
+- You think optional boxes should be filled in to be polite. They may stay empty.
+- “https makes a form safe.” It protects the way, not the end.
+- “Autofill puts in only what I see.” Read every field before “Send”.
+- “A form with a known logo is real.” Logos can be copied, so come your own way.
 
 ## Questions
 
 ```yaml
-- question: "A website shows a padlock icon and 'https://' in the address bar. You are about to enter your credit card number. Is this sufficient to confirm it is safe to proceed?"
+- question: "A form shows https and a padlock. What do you know now?"
   type: multiple-choice
   options:
-    - "Yes — HTTPS encrypts your data, so the site is verified as trustworthy"
-    - "No — HTTPS only encrypts the connection; you must also verify the site's identity through the domain name"
-    - "Yes — a padlock icon is issued by governments and confirms a site is legitimate"
-    - "No — HTTPS is only safe on desktop browsers, not mobile"
+    - "The owner of the site has been checked"
+    - "Nobody on the way can read what you send"
+    - "The questions are fair"
+    - "The form is free of charge"
   answer: 1
-  explanation: "HTTPS encrypts the channel between your browser and the server, protecting data in transit from interception — but it says nothing about whether the site itself is legitimate. A phishing site can and often does have a valid HTTPS certificate. Verifying the domain name carefully (looking for misspellings, suspicious top-level domains, or added words) is a separate, necessary check. Safest is to type the known address yourself or use the app, never a link from a message. HTTPS is necessary but not sufficient."
+  explanation: "The way is protected. Who sits at the end you learn from the domain name and from how you got there."
 
-- question: "You visit your bank's login page and your password manager fails to autofill your credentials, even though you've logged in there before. What does this most likely indicate?"
+- question: "You come through a link to a page that looks like your school’s. The password manager offers nothing. What do you do?"
   type: multiple-choice
   options:
-    - "Your password manager has a bug and you should type the password manually"
-    - "The bank updated its login page and autofill is no longer compatible"
-    - "The current URL does not match the domain where your credentials were saved, suggesting a possible phishing page"
-    - "Your session has expired and you need to reset your password"
-  answer: 2
-  explanation: "Password managers autofill credentials only on the exact domain they were originally saved for. If autofill fails on a page claiming to be your bank, the most likely reason is that the URL is different — a strong indicator of a phishing page mimicking the real site. This is one of the most reliable phishing detectors available and works even when the page visually appears identical to the real thing."
+    - "Type the password by hand"
+    - "Close it and open the school site your own way"
+    - "Turn the manager off and on again"
+    - "Try the password you use for your mail account"
+  answer: 1
+  explanation: "The manager compares addresses. If it stays silent, the page may be a copy, and typing by hand would hand over the password."
 
-- question: "A newsletter signup form is asking for your date of birth and phone number in addition to your email address. These fields are optional. You should fill them out to complete the form properly."
+- question: "A form for a newsletter has a box “Birthday (optional)”. If you leave it empty, the newsletter cannot come."
   type: true-false
   answer: false
-  explanation: "The principle of data minimization means you should provide only information necessary for the stated purpose. A newsletter only needs your email to send you content. Optional fields collecting a birth date or phone number serve marketing or data monetization purposes, not the newsletter itself. Providing more than necessary increases your exposure if the site is breached. Optional means optional — you are not required to fill these fields."
+  explanation: "“Optional” means that the form works without it. The letter needs only an address."
 
-- question: "HTTPS in a website's address bar guarantees the website itself is legitimate and not a phishing site."
+- question: "“https” in the address shows that the website is honest."
   type: true-false
   answer: false
-  explanation: "HTTPS guarantees that the connection between your browser and the server is encrypted, preventing interception in transit. It does NOT verify the identity or legitimacy of the website owner. Attackers routinely obtain valid HTTPS certificates for phishing domains because certificate authorities only verify domain ownership, not intent. You must separately verify the domain name matches the real organization."
+  explanation: "It means that others on the way cannot read what you send. A cheat can have it too. Read the name of the site."
 
-- question: "Why is a dedicated password manager with a master password generally safer than saving passwords in a browser for high-value accounts like banking or email?"
+- question: "A form for a free poster asks for name, address, birthday and phone. Which would you leave out, and what would you do if the form does not let you?"
   type: short-answer
-  answer: "A dedicated password manager requires a master password to unlock stored credentials, adding an independent authentication layer. Browser-saved passwords typically unlock automatically for anyone logged into the operating system, and certain malicious browser scripts (cross-site scripting attacks) can attempt to extract them. A dedicated manager also only autofills on exact matching domains, which detects phishing pages."
-  explanation: "The key distinction is that browser autofill is tied to OS login state — if someone accesses your computer while you're logged in, your saved passwords are exposed. A password manager requires a separate master password, creating defense in depth. The domain-matching behavior is an additional security benefit: the manager acts as a phishing detector, refusing to autofill on URLs that don't exactly match where the password was saved."
+  answer: "Birthday and phone, as the poster needs only a name and an address. If both are required, I ask a parent, write to the site, or do without the poster."
+  explanation: "A poster is worth little. Your data are worth something to others."
 ```
 
 ## Explainer
 
-Every time you fill out a web form — creating an account, checking out of an online store, subscribing to a newsletter — you are sending personal data to a server somewhere. The first question to ask before typing anything is: *is this a legitimate site, and is my connection to it secure?* You've learned about internet safety basics, so you know that **HTTPS** (indicated by a padlock icon in the browser's address bar) means the connection between your browser and the server is encrypted. Without HTTPS, anything you type — including passwords — travels in plain text that could be intercepted on a public network. HTTPS doesn't guarantee the website itself is trustworthy, but its absence is a clear signal not to proceed with any sensitive information.
+A form is a conversation in which only one side asks. You may ask back.
 
-**Verifying the site's identity** goes beyond the padlock. Phishing sites often mimic legitimate ones, using URLs that look similar at a glance: "amaz0n.com" instead of "amazon.com", or a lookalike login page. Before entering credentials or payment information, read the full domain name carefully. Legitimate businesses use consistent, recognizable domains; suspicious variations (extra hyphens, misspellings, unfamiliar top-level domains) are warning signs. Your password security knowledge reinforces this: if you use a password manager, it will only autofill credentials on the exact domain it originally saved them for — if it fails to autofill on a page that claims to be your bank, the URL doesn't match, which is a reliable phishing detector; close the page and open the bank yourself, and do not type the password by hand.
+**Whose form is it?** Come your own way and read the domain name, the site’s own name in the address. A link from a message is no way in.
 
-When filling out any form, distinguish between **required fields** (usually marked with an asterisk) and optional ones. Required fields are the minimum the service needs to function; optional fields often collect additional data for marketing or personalization purposes. The principle of **data minimization** — providing only what is necessary — limits your exposure if the site is ever breached. You don't need to fill every optional field. Be especially cautious about forms that request information that seems unrelated to the stated purpose: a newsletter signup asking for your date of birth or phone number should prompt scrutiny.
+**What is it for?** It may be a poster, a ticket or a vote. If the form does not say, ask or leave.
 
-**Browser autofill** is convenient but requires judgment. Autofill for routine things like your name and shipping address is generally low-risk. Autofill for payment information is higher-risk: browsers store card details in a way that certain malicious scripts (cross-site scripting attacks) can attempt to extract. For sensitive transactions — especially on unfamiliar sites — consider typing the card number manually rather than relying on autofill. Avoid saving passwords in browsers for high-value accounts (banking, email, work systems); a dedicated password manager with encryption is safer because it requires a master password to access stored credentials, rather than unlocking automatically based on who is logged into the OS.
+**What does it need for that?** The rest is wish, not need. A star says that the form will not go on without that box. Required and needed are two things, and you may still leave.
+
+**Worked example.** A site wants to send you a poster. It asks for name, address, email, phone, birthday and favorite band.
+
+1. The poster needs a name and an address.
+2. An email could be useful in case something goes wrong.
+3. Phone, birthday and band are not needed.
+4. The optional ones stay empty.
+5. A box “Send me offers” is already ticked. You untick it.
+6. A parent looks at the form, since your address goes out.
+7. You read it over, send it and note the number.
+
+Https and the padlock mean that nobody on the way reads along. They say nothing about the owner. If the browser says “Not secure”, type nothing.
+
+Autofill, where the browser fills in for you, is handy. Look at every field, because it can put in old or extra data. Never let a shared computer save anything.
+
+A password belongs only on a sign-in page that you opened yourself. When your password manager, the program that stores passwords, stays silent, close the page.
+
+Money and card numbers are for adults, and under 18 a parent is there. Stop signs are hurry, secrecy, and a wish for a password or a code. A wish for a photo of a card or of you is one too.
+
+Sent something by mistake? Tell a parent soon. Early is easier to mend.
+
+Were you tricked? It is not your fault. If a card number or money was given, an adult calls the bank, the card or gift-card company or the payment app at once. In the US the adult also reports it at ReportFraud.ftc.gov. If a password was given, change it on the real site. If a picture was given, or somebody threatens you, pay nothing and send nothing more. Tell an adult you trust, or call 1-800-843-5678 in the US, day or night.

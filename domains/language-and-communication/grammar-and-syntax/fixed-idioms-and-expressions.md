@@ -19,61 +19,87 @@ status: validated
 # Fixed Idioms and Expressions
 
 ## Core Idea
-Idioms are fixed expressions whose meanings cannot be understood from the meanings of the individual words. For example, 'raining cats and dogs' means raining very heavily, 'break the ice' means to start a conversation or social interaction, and 'cost an arm and a leg' means to be very expensive. Native speakers learn idioms through exposure, and they are essential for natural communication and understanding native speech.
+An idiom is a group of words with a sense of its own. To “break the ice” is to help strangers begin to talk, and no ice is needed. You can half guess some idioms from their picture, but others not at all. The same words can also be meant word for word, and the sentence around them tells you which. The key words mostly stay as they are, but the verb changes with the time: “she broke the ice.”
 
 ## How It's Best Learned
-Keep idioms in groups by meaning, such as "reveal a secret: spill the beans, let the cat out of the bag," each with one full example sentence. Write the literal reading beside the idiomatic one. Then test what each idiom tolerates: change the tense ("she spilled the beans"), then swap a word ("spill the lentils"), and notice that the idiom survives the first change but not the second.
+1. When a sentence makes no sense word for word, stop. It may hold an idiom.
+2. Guess from the scene. What happens before and after?
+3. Check in a dictionary under the main word, such as “ice” or “beans.”
+4. Write the idiom in a sentence of your own, with the scene in it.
+5. Test what it allows. “She spilled the beans” works, but “she spilled the lentils” does not.
+6. Write a second sentence in which the words mean just what they say.
+
+If you are stuck, ask somebody, or search the whole phrase together with the word “meaning.”
 
 ## Common Misconceptions
-- If you know every word in an idiom, you can work out its meaning. (Idioms are non-compositional. Knowing "kick" and "bucket" does not reveal that "kick the bucket" means to die.)
-- An idiom must appear in exactly the form a dictionary lists. (The verb takes normal tense and agreement, as in "she broke the ice." What resists change is the choice of key words: "spill the beans" cannot become "spill the lentils.")
-- An idiom can be translated word for word into another language. (A literal translation usually loses the idiomatic meaning, and other languages often use different images for the same idea. French describes heavy rain with "il pleut des cordes," literally "it's raining ropes.")
+- Knowing each word is not enough. “Kick” and “bucket” do not tell you that somebody died.
+- Some idioms can be guessed. You can guess “in the same boat,” but not “kick the bucket.”
+- An idiom is not frozen. The verb changes: “she broke the ice.”
+- A word of the same sense will not do. “Pour the beans” is no idiom.
+- You expect an idiom to go word for word into another language. French rain falls in ropes, not in cats and dogs.
+- You see an idiom each time the words appear. Sometimes there really are beans on the floor.
 
 ## Questions
 
 ```yaml
-- question: "A language learner knows the definitions of 'kick,' 'the,' and 'bucket' very well. She encounters 'kick the bucket' in a novel and concludes that a character is kicking a physical bucket. Why doesn't her vocabulary knowledge help her here?"
+- question: "A reader knows the words “break” and “ice.” In a story, a girl breaks the ice at a party by telling a joke. What helps the reader most?"
   type: multiple-choice
   options:
-    - "Her vocabulary is not advanced enough — she needs to learn more words"
-    - "Idioms are non-compositional: the meaning of 'kick the bucket' cannot be derived from its component words no matter how well you know them individually"
-    - "She should have used surrounding context clues, which would reveal the meaning"
-    - "'Kick the bucket' is too informal to appear in novels"
+    - "looking up “ice” once more in a dictionary"
+    - "seeing what the joke did to the guests"
+    - "knowing how cold the room of the party was"
+    - "leaving the sentence out"
   answer: 1
-  explanation: "Non-compositionality is the defining property of idioms. In regular language, meaning is compositional: 'red car' means what 'red' means plus what 'car' means. Idioms are the exceptions — the whole does not equal the sum of its parts. 'Kick the bucket' (to die) is a stored cultural convention that bears no derivable relationship to feet or buckets. No amount of vocabulary knowledge unlocks it; only exposure to how the language community actually uses the expression does. Context clues (option C) might help identify that something important happened to the character, but they won't reveal the idiomatic meaning without prior knowledge."
+  explanation: "The scene shows it: people begin to talk. The words one by one lead to frozen water, but the sense belongs to the whole phrase. A dictionary entry for “ice” alone may not help, but one for “break the ice” does."
 
-- question: "Which example best illustrates the 'lexical fixedness' of idioms?"
+- question: "Which sentence still holds the idiom for telling a secret?"
   type: multiple-choice
   options:
-    - "'Kick the bucket' can be replaced with 'kick the pail' without changing the idiomatic meaning"
-    - "'It's raining cats and dogs' cannot become 'it's drizzling cats and dogs,' even though both describe rain, because the idiom resists modification"
-    - "Idioms can be translated word-for-word into other languages and preserve their meaning"
-    - "'Break the ice' can be intensified to 'shatter the ice' to mean starting a very awkward conversation"
-  answer: 1
-  explanation: "Lexical fixedness means idioms resist the kinds of modifications that would be perfectly acceptable for literal phrases. 'It's raining very hard' can become 'it's drizzling lightly' — but 'it's raining cats and dogs' cannot become 'it's drizzling cats and dogs.' The idiom functions as a stored unit, not an assembled phrase, so the words can't be swapped, reordered, or scaled. This is why option A, C, and D are all false: 'pail' is not 'bucket' in the idiom's memory; translation doesn't preserve non-compositional meaning; and the idiomatic force comes from the exact phrase, not from any single word in it."
+    - "She has spilled the beans again."
+    - "She has spilled the lentils again."
+    - "She has poured the beans out again."
+    - "She has spilled the bag again."
+  answer: 0
+  explanation: "The verb may change with the time: “spill,” “spilled,” “has spilled.” The key words stay: “spill” and “beans.” With “lentils,” “pour” or “bag,” a reader thinks of the kitchen."
 
-- question: "Knowing the meaning of an idiom is sufficient for using it competently — once you know what 'the whole nine yards' means, you can use it in any conversation."
+- question: "An idiom can hide the message of a notice although every word in it is easy."
+  type: true-false
+  answer: true
+  explanation: "“Cold feet” are two easy words, but a new reader may think of socks. Easy words are not the same as an easy phrase."
+
+- question: "The words “she spilled the beans” always mean that somebody told a secret."
   type: true-false
   answer: false
-  explanation: "Idiomatic competence includes not just knowing what an idiom means, but knowing when, with whom, and in what register it is appropriate. 'The whole nine yards,' 'kick the can down the road,' and 'hit the ground running' are common in professional English but may be opaque to non-native speakers or confusing across dialects. Over-use, misuse, or mismatched idioms can undercut clarity and signal cultural unfamiliarity. Full competence means knowing the pragmatics of idiom use, not just the definition."
+  explanation: "Look at “She spilled the beans, and they rolled under the stove.” Here they are real beans. Read the whole sentence before you decide."
 
-- question: "Once you know an idiom's meaning, you can freely substitute synonyms for its component words — for example, 'pour the beans' instead of 'spill the beans' — without losing the idiomatic meaning."
-  type: true-false
-  answer: false
-  explanation: "Idioms are lexically fixed — they are stored as specific word sequences and resist substitution. 'Spill the beans' (to reveal a secret) cannot become 'pour the beans' or 'spill the lentils.' The idiom behaves more like a single vocabulary item than like an assembled phrase; it is recalled as a chunk, not regenerated fresh each time. This is why idioms must be learned through repeated exposure to the exact expressions rather than through analysis of component words or application of general linguistic rules."
-
-- question: "Why can't a language learner simply learn the meaning of each word in an idiom and use that knowledge to understand the idiom's meaning?"
+- question: "Write two sentences with the words “cold feet”: one as an idiom, one word for word. How does a reader know which is which?"
   type: short-answer
-  answer: "Because idioms are non-compositional: the idiomatic meaning is not derivable from any combination of the component words' meanings. 'Bite the bullet' (to endure something painful with fortitude) has no logical connection to teeth or ammunition. The idiom's meaning is a cultural convention stored as a unit — like a single vocabulary item — separate from the literal meaning of its words. The only way to acquire idiom knowledge is through sufficient exposure to actual usage, which is why vocabulary breadth matters as a prerequisite: a large vocabulary increases the chances of encountering idioms frequently enough to absorb their conventional meanings through context."
-  explanation: "This is the practical implication of non-compositionality. Learners who try to decode idioms from their parts will fail systematically and may produce false interpretations that no amount of dictionary lookup will correct. The learning pathway is exposure and immersion, not analysis."
+  answer: "For example: “Ana got cold feet and did not sing.” “I got cold feet in the snow.” In the first, the rest of the sentence speaks of being afraid. In the second, it speaks of snow."
+  explanation: "Other sentences are fine if the rest of each one decides the sense."
 ```
 
 ## Explainer
 
-When you learned vocabulary, you learned that word meanings combine — "red car" means what "red" means plus what "car" means. Idioms are the exceptions that prove the rule. An idiom is an expression whose **meaning is non-compositional**: the whole does not equal the sum of its parts. "Kick the bucket" has nothing to do with feet or buckets — it means to die. "Break the ice" has nothing to do with frozen water — it means to initiate interaction in an awkward social situation. The individual words are transparent; the idiom's meaning is opaque until you know the convention.
+You read: “Omar was nervous, but one joke broke the ice.” You know each word, and there is no ice. What happened?
 
-This non-compositionality is also why idioms are **lexically fixed**. You can say "it's raining cats and dogs" but not "it's raining dogs and cats" or "it's drizzling cats and dogs" — the expression resists modification that would be perfectly normal for a literal phrase. Similarly, "spill the beans" (reveal a secret) can't become "pour the beans" or "spill the lentils." Idioms behave more like single vocabulary items than like assembled phrases: they are stored as chunks, not generated fresh each time.
+An **idiom** is a group of words that has a sense of its own. To “break the ice” is to make strangers feel free to talk.
 
-The practical consequence is that idioms must be learned through exposure rather than analysis. No amount of knowing what "bite," "the," and "bullet" mean individually will tell you that "bite the bullet" means to endure something painful or unpleasant with fortitude. This is why vocabulary building is a prerequisite — not because you decode idioms from their words, but because a broad vocabulary gives you context to encounter idioms frequently enough to absorb their meanings.
+Can you guess an idiom? Sometimes. “In the same boat” paints a clear picture. “Kick the bucket,” which means to die, does not.
 
-Idioms vary significantly by register, dialect, and era. "The whole nine yards," "kick the can down the road," "par for the course," and "hit the ground running" are common in professional English but may be opaque across dialects or to non-native speakers. **Idiomatic competence** — knowing not just what an idiom means but when and with whom to use it — is one of the markers of advanced language proficiency. Over-use, misuse, or misapplied idioms ("I heard it through the grapevine, so take that with a large grain of salt") can undercut clarity. Fluency with idioms signals not just vocabulary depth but cultural immersion in how a language community actually speaks.
+Work through this example: “The twins do not see eye to eye about music.”
+
+1. Read it word for word. Do they look at each other? That says nothing about music.
+2. Look at the scene: two people, one subject, and a “not.”
+3. Guess: they do not agree.
+4. Test your guess by putting it in: “The twins do not agree about music.” It fits.
+5. Check it in a dictionary under “eye.”
+
+The same words can be plain: “The nurse and I stood eye to eye.” The rest of the sentence decides.
+
+What can change? The time of the verb can: “breaks,” “broke,” “has broken the ice.” The key words mostly cannot: “break the frost” is no idiom.
+
+People do play with idioms on purpose, in jokes and headlines. That works because the reader knows the usual form.
+
+Other languages have other pictures. In French “it rains ropes.” A few pictures are shared, such as “two birds with one stone.”
+
+A last thought: an idiom is a gift if you know it, and a wall if not. Ask who will read you.

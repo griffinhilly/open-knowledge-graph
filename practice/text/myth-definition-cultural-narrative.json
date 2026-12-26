@@ -1,0 +1,170 @@
+{
+ "title": "What scholars mean by myth",
+ "intro": "You are learning what the word “myth” means to scholars: a kind of story, not a lie. You will compare it with legends and folktales.",
+ "errors": {
+  "takes-it-for-myth": {
+   "means": "Gods or wonders may appear in all three kinds.",
+   "next": "Ask whether it is held to be true and tells how things came to be."
+  },
+  "takes-it-for-legend": {
+   "means": "A place or a name may appear without a claim.",
+   "next": "Ask whether the teller says that it happened to people in history."
+  },
+  "takes-it-for-folktale": {
+   "means": "It may sound like one.",
+   "next": "Ask whether teller and listeners know that it is made up."
+  },
+  "reads-story": {
+   "means": "The word may only stand near something old.",
+   "next": "Put “false belief” in its place. Does it fit?"
+  },
+  "reads-false-belief": {
+   "means": "The sentence may speak of truth in passing.",
+   "next": "Put “old sacred story” in its place. Does it fit?"
+  }
+ },
+ "tasks": {
+  "how-is-it-told": {
+   "title": "How is it told?",
+   "about": "This checks that you can tell a myth, a legend and a folktale apart."
+  },
+  "two-meanings": {
+   "title": "Two meanings",
+   "about": "This checks that you can tell which meaning of “myth” a line uses."
+  },
+  "what-the-story-does": {
+   "title": "What the story does",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The story:\n{m}",
+   "say": "Write what the story explains. Write what it gives as a model or a rule, if there is one. Write whom it binds together or lifts up. Now read this claim:\n“{c}”\nUnderline the word that goes too far. Correct the claim, then compare:\n{f}\nWrite one question that you would ask the people who told it.",
+   "watch": [
+    {
+     "see": "If you filled in only the first line:",
+     "means": "Myth looks like bad science to you.",
+     "next": "Ask who told it, on what day, and what they did then."
+    },
+    {
+     "see": "If you wrote “They believed it because they did not know better”:",
+     "means": "You look down on them.",
+     "next": "Write what the story gave them."
+    },
+    {
+     "see": "If you found nothing for one line:",
+     "means": "Not every myth does everything.",
+     "next": "Leave the line empty."
+    }
+   ],
+   "values": {
+    "Babylon, the poem Enuma Elish: the god Marduk beats the sea goddess Tiamat, makes heaven and earth, and the other gods build him a house in Babylon and make him their king": "Babylon, the poem Enuma Elish: the god Marduk beats the sea goddess Tiamat, makes heaven and earth, and the other gods build him a house in Babylon and make him their king.",
+    "it does raise the god of Babylon, and so the city; it also tells how the world was made and was part of a feast; “only” goes too far": "It does raise the god of Babylon, and so the city. It also tells how the world was made, and it was part of a feast. “Only” goes too far.",
+    "Greece, Demeter and Persephone: the daughter of the harvest goddess must live under the earth for a part of each year, and in that time nothing grows": "Greece, Demeter and Persephone: the daughter of the harvest goddess must live under the earth for a part of each year, and in that time nothing grows.",
+    "it does speak of the barren season; it was also at the heart of a feast that gave people hope for life after death; one reason is seldom all": "It does speak of the season when nothing grows. It was also at the heart of a feast that gave people hope for life after death. One reason is seldom all.",
+    "the Eddas of Iceland: the first people, Ask and Embla, were made from two trees that the gods found on the shore": "The Eddas of Iceland: the first people, Ask and Embla, were made from two trees that the gods found on the shore.",
+    "the story links people and trees; what people worshiped must be shown by other evidence": "The story links people and trees. What people worshiped must be shown by other evidence."
+   }
+  },
+  "a-myth-for-today": {
+   "title": "A myth for today",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Your subject:\n{t}",
+   "say": "Write an origin story of 120 to 150 words: in the first times somebody acts, and since then it has been so. Write in earnest, without winking at the reader. What makes it like a myth, and what is missing? Think of who holds it to be true. Now test the definition on this case:\n{x}\nWrite whether you would call it a myth, and in which meaning of the word.",
+   "watch": [
+    {
+     "see": "If it reads like a joke:",
+     "means": "It is closer to a folktale.",
+     "next": "Take out one wink."
+    },
+    {
+     "see": "If you say that yours is a real myth:",
+     "means": "The people who believe it and hand it on were forgotten.",
+     "next": "Write “in the style of a myth”."
+    },
+    {
+     "see": "If the test case fits half:",
+     "means": "The definition has soft edges.",
+     "next": "Write what speaks for it and what against."
+    }
+   ],
+   "safety": "Make up your own beings. Do not use the gods or holy figures of a living religion as characters.",
+   "values": {
+    "why people sleep": "Why people sleep.",
+    "the true story of how your school was founded": "The true story of how your school was founded.",
+    "why no two voices are alike": "Why no two voices are alike.",
+    "a film about superheroes that millions of people love": "A film about superheroes that millions of people love.",
+    "why cats do not come when they are called": "Why cats do not come when they are called.",
+    "a story that a firm tells about its founder in a garage": "A story that a firm tells about its founder in a garage.",
+    "why there is silence after snow": "Why there is silence after snow.",
+    "the story of a nation’s first leader as it is told on a holiday": "The story of a nation’s first leader as it is told on a holiday."
+   }
+  }
+ },
+ "lines": {
+  "told": "Is this story a myth, a legend or a folktale? Look at how it is told and heard.",
+  "told.m": "It is held to be true, and it tells of the first times and of how things came to be.",
+  "told.l": "It is told as something that happened to people, at a time or a place that you can name.",
+  "told.f": "Teller and listeners take it as made up.",
+  "told.w1": "It is held to be true and tells of the first people.",
+  "told.w2": "It says how the sea became as it is, and it is believed.",
+  "told.w3": "The first times, taught as true.",
+  "told.w4": "It gives the reason for a law of life, in earnest.",
+  "told.w5": "Gods and the making of the world, told as true.",
+  "told.w6": "A beginning, heard with respect.",
+  "told.w7": "A beginning, and a song that is sacred.",
+  "told.w8": "A first beginning that is held to be true.",
+  "told.w9": "The first times, told as true.",
+  "told.w10": "The story explains a custom that people keep.",
+  "told.w11": "A place, a year and a witness are named.",
+  "told.w12": "A person and a place, told as true.",
+  "told.w13": "It is told as history about a known place.",
+  "told.w14": "A man of history and a real mountain.",
+  "told.w15": "Place and person are named; the claim is that it happened.",
+  "told.w16": "He claims that it happened, not long ago.",
+  "told.w17": "People, a place and a time in history.",
+  "told.w18": "A duke and a town, told as history.",
+  "told.w19": "Witnesses and a real cape.",
+  "told.w20": "Year and place are given.",
+  "told.w21": "The opening says: now comes a made-up story.",
+  "told.w22": "Both know that it is made up.",
+  "told.w23": "Nobody thinks that it happened.",
+  "told.w24": "No place that you can find, no claim.",
+  "told.w25": "A playful end; nobody asks for proof.",
+  "told.w26": "Told for fun, no name and no year.",
+  "told.w27": "The listeners know the game.",
+  "told.w28": "Nobody minds, for it is fiction.",
+  "told.w29": "No name, no claim.",
+  "told.w30": "The teller himself says that it is made up.",
+  "word": "What does the word “myth” mean in this line?",
+  "word.s": "You could put “old sacred story” in its place.",
+  "word.b": "You could put “mistake that many people believe” in its place.",
+  "word.w1": "It tells something; a mistake does not tell a story.",
+  "word.w2": "A scene comes from a story.",
+  "word.w3": "Stories of how the world began.",
+  "word.w4": "Something happens in it.",
+  "word.w5": "A story that is sung at a feast.",
+  "word.w6": "Only a story has an ending.",
+  "word.w7": "What is holy here is a story.",
+  "word.w8": "Shared stories bind people.",
+  "word.w9": "Stories have versions.",
+  "word.w10": "The place belongs to a story.",
+  "word.w11": "Telling belongs to a story.",
+  "word.w12": "The label speaks of a story that is believed.",
+  "word.w13": "A false claim that many people repeat.",
+  "word.w14": "A claim, and it is wrong.",
+  "word.w15": "She cleared up mistakes.",
+  "word.w16": "It does strike twice.",
+  "word.w17": "A false picture of students.",
+  "word.w18": "Tests suggest that they remember for much longer.",
+  "word.w19": "Here “myth” is set against “fact.”",
+  "word.w20": "A false claim about money.",
+  "word.w21": "A rumor that was not true.",
+  "word.w22": "A claim about sight that tests do not support.",
+  "word.w23": "It did not exist.",
+  "word.w24": "A harmful mistake, not a story.",
+  "word.w25": "A dance can show a story.",
+  "word.w26": "A story with a day of its own.",
+  "word.w27": "A god acts in a story.",
+  "word.w28": "A claim, and a cold desert shows that it is false.",
+  "word.w29": "A false claim about a building.",
+  "word.w30": "What gets a correction is a mistake."
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "title": "Finding and fixing internet problems",
+ "intro": "You are learning to find which link of the internet chain has failed, by testing instead of guessing.",
+ "errors": {
+  "blames-the-line": {
+   "means": "You may be blaming the provider before you have tested.",
+   "next": "Ask whether another device works on the same Wi-Fi."
+  },
+  "misses-the-single-site": {
+   "means": "You may be taking one dead site for a dead internet.",
+   "next": "Open a second site."
+  },
+  "blames-the-device": {
+   "means": "You may be blaming your own device although others fail too.",
+   "next": "Ask what everything that fails has in common."
+  },
+  "test-tells-nothing": {
+   "means": "You may have chosen a test whose result changes nothing.",
+   "next": "Ask what you will do if it says yes, and if no."
+  },
+  "restarts-before-testing": {
+   "means": "You may be restarting before testing, so you learn nothing from it.",
+   "next": "Ask whom a restart would put offline."
+  },
+  "changes-two-things": {
+   "means": "You may be changing several things at once.",
+   "next": "Ask yourself which one of them did it."
+  }
+ },
+ "tasks": {
+  "which-link-has-failed": {
+   "title": "Which link has failed?",
+   "about": "This checks that you can place a fault in the device, the home or the site."
+  },
+  "the-best-next-test": {
+   "title": "The best next test",
+   "about": "This checks that you can pick a test that tells you something."
+  },
+  "the-hidden-link": {
+   "title": "The hidden link",
+   "materials": "paper, a pencil",
+   "setup": "With a partner: one reads the fault and its signs in secret, and answers only what is asked.\nAlone: cover the signs, write your questions first, then look.\nFault: {f}\nSigns: {a}",
+   "say": "Start from: “The laptop opens no page.” Ask for one test at a time. Before each, say what a yes and a no will tell you. Cross off what is ruled out: device, router, line, site. Count the tests until you are sure. Play again in fewer. Which two tests would you always begin with?",
+   "safety": "This is a game on paper, and nobody unplugs a box.",
+   "watch": [
+    {
+     "see": "If you ask whether the router is broken:",
+     "means": "That is a guess, not a test.",
+     "next": "Name something one could do or look at."
+    },
+    {
+     "see": "If you ask for a test and cross nothing off:",
+     "means": "That test was not worth it.",
+     "next": "Choose one that cuts the chain in half."
+    },
+    {
+     "see": "If you are ready after two tests:",
+     "means": "That is very good, if you are also sure.",
+     "next": "Ask which other fault would give the same two answers."
+    },
+    {
+     "see": "If you begin with a restart:",
+     "means": "It may help, and it shows you nothing.",
+     "next": "Keep it for last, with whoever looks after the box."
+    }
+   ],
+   "values": {
+    "the laptop’s Wi-Fi switch is off": "The laptop’s Wi-Fi switch is off.",
+    "phone works, printer works, all sites dead on the laptop; laptop by cable: works": "The phone and the printer work. No site opens on the laptop. By cable, the laptop works.",
+    "the router’s Wi-Fi has hung itself up": "The router’s Wi-Fi is stuck.",
+    "laptop dead, phone dead; laptop by cable: works; the light for the internet is green": "The laptop and the phone get nothing. By cable, the laptop works. The internet light is green.",
+    "the line in the street is cut": "The line in the street is cut.",
+    "all dead by Wi-Fi and by cable; printing works; the neighbor is offline too; mobile data works": "Nothing loads by Wi-Fi or by cable. Printing works. The neighbor is offline too. Mobile data works.",
+    "the video site is down": "The video site is down.",
+    "this site is dead on each device, and by mobile data as well; all other sites open": "This site fails on every device, also by mobile data. All other sites open."
+   }
+  },
+  "the-report": {
+   "title": "Write the report",
+   "materials": "paper, a pencil",
+   "setup": "Your notes:\n{s}",
+   "say": "Write five lines for the person who can mend it: since when, what fails and works, how you tested, numbers or exact words, your suspicion. Leave out anger, guesses without a sign, and passwords. Then compare:\n{m}\nWhat would the reader still ask? Write the next test. Mark each line that is a guess.",
+   "watch": [
+    {
+     "see": "If you write only that the internet is broken:",
+     "means": "Nobody can begin with that.",
+     "next": "Say what does work."
+    },
+    {
+     "see": "If you give a guess as a fact:",
+     "means": "Then the helper looks in the wrong place.",
+     "next": "Begin that line with “I suspect.”"
+    },
+    {
+     "see": "If you leave out what works:",
+     "means": "What works rules out half of the chain.",
+     "next": "Add one thing that works."
+    },
+    {
+     "see": "If you take the microwave oven for a joke:",
+     "means": "It can disturb some Wi-Fi radio nearby.",
+     "next": "Say how you would test whether it is the cause."
+    }
+   ],
+   "values": {
+    "since Tuesday; laptop, phone and TV; evenings only; by cable 3 of 100, in the morning 96": "Since Tuesday. Laptop, phone and TV. Evenings only. By cable: 3 of 100 in the evening, 96 in the morning.",
+    "the line is busy in the evening: three measurements by cable at eight, three at eight in the morning": "The line is busy in the evening. Measure three times by cable at eight p.m., and three times at eight a.m.",
+    "since this morning; only the laptop; the phone is fine; it had an update last night": "Since this morning. Only the laptop. The phone is fine. The laptop had an update last night.",
+    "the laptop alone; the update is the first suspect": "Only the laptop fails, so the update is the first suspect.",
+    "for an hour; everything; the light named Internet is red; the neighbor is online with another provider": "For an hour. Everything. The light named “Internet” is red. The neighbor, with another provider, is online.",
+    "own line or modem; the neighbor’s line proves nothing, for it is another provider": "Suspect your own line or modem. The neighbor proves nothing about it, with another provider.",
+    "for a week, now and then; always when somebody heats food in the microwave oven; near the kitchen only": "For a week, now and then. Always while the microwave oven heats food. Only near the kitchen.",
+    "the radio is disturbed; an example of two things that happen together: test it with the oven off and on": "The radio may be disturbed. Two things happen together, so compare with the oven off and on."
+   }
+  }
+ },
+ "lines": {
+  "link": "Where is the fault most likely? Tap one. Then tap the check mark.",
+  "link.d": "Others on the same Wi-Fi work.",
+  "link.n": "Every device on this Wi-Fi fails, on every site.",
+  "link.s": "Other sites work on the same device.",
+  "link.w2": "Airplane mode cuts off only this device.",
+  "link.w3": "The other devices got in with that password.",
+  "link.w4": "The router’s Wi-Fi works for the phones, so the fault is the laptop’s own.",
+  "link.w5": "A wrong clock makes good certificates look out of date.",
+  "link.w8": "It fails in two places, so the fault travels with it.",
+  "link.w11": "One line outside serves all the homes.",
+  "link.w13": "Phones and sites are fine, so what is left is the way over the router.",
+  "link.w14": "Many people use the line at that hour.",
+  "link.w15": "The router is not sending out its Wi-Fi.",
+  "link.w16": "The network at home works, but the way out does not.",
+  "link.w18": "Error numbers that begin with 5 mean trouble on the site’s side.",
+  "link.w21": "Three ways lead there, and all are slow at the end.",
+  "link.w22": "The site answered that this page is not there, perhaps from a mistyped address.",
+  "next.i1": "Which test tells you most? Tap one. Then tap the check mark.",
+  "next.i1.why": "Whether it works or not, half of the chain is ruled out.",
+  "next.i2": "What do you do first? Tap one. Then tap the check mark.",
+  "next.i2.why": "It takes five seconds and puts nobody offline.",
+  "next.i3": "What did your phone test show about the router? Tap one. Then tap the check mark.",
+  "next.i3.why": "The phone used mobile data, so turn that off for the test.",
+  "next.i4": "What do you do next? Tap one. Then tap the check mark.",
+  "next.i4.why": "The router is their job, and your tests save them time.",
+  "next.i5": "Which one goes on first? Tap one. Then tap the check mark.",
+  "next.i5.why": "The router asks the modem for the line; with one combined box, the question falls away.",
+  "next.i6": "Why leave that hole alone? Tap one. Then tap the check mark.",
+  "next.i6.why": "A restart keeps the settings, but a reset brings the box back to new.",
+  "next.i7": "What helped? Tap one. Then tap the check mark.",
+  "next.i7.why": "Only one change and one test at a time can show it.",
+  "next.i8": "Which link is weak? Tap one. Then tap the check mark.",
+  "next.i8.why": "Only the distance has changed.",
+  "next.i9": "What is it called? Tap one. Then tap the check mark.",
+  "next.i9.why": "DNS is the domain name system; without it, names are not found.",
+  "next.i10": "What is often missing? Tap one. Then tap the check mark.",
+  "next.i10.why": "Many public networks want a click on such a page first.",
+  "next.i11": "What does that rule out? Tap one. Then tap the check mark.",
+  "next.i11.why": "The service works for others, so now look nearer to you.",
+  "next.i12": "Whom do you not need to call? Tap one. Then tap the check mark.",
+  "next.i12.why": "The line brings what it should, so the Wi-Fi is the narrow place.",
+  "next.i13": "What do you give the provider? Tap one. Then tap the check mark.",
+  "next.i13.why": "Numbers measured by cable cannot be blamed on your Wi-Fi.",
+  "next.i14": "Which test could prove you wrong? Tap one. Then tap the check mark.",
+  "next.i14.why": "If it fails in another browser too, your browser is cleared.",
+  "next.i15": "What may have happened? Tap one. Then tap the check mark.",
+  "next.i15.why": "A changed Wi-Fi password would have put the phone out as well.",
+  "next.i16": "What is odd about it? Tap one. Then tap the check mark.",
+  "next.i16.why": "A real warning never asks you to call a number, so call nobody, close it and tell a grown-up.",
+  "next.i17": "What do you know now? Tap one. Then tap the check mark.",
+  "next.i17.why": "Note when it happens and what is running then.",
+  "next.i18": "What does it tell you? Tap one. Then tap the check mark.",
+  "next.i18.why": "The manual explains the lights, so tell the person who looks after it.",
+  "next.i19": "How can you do it without the home’s internet? Tap one. Then tap the check mark.",
+  "next.i19.why": "Providers often have a page about failures, and their number is on the bill.",
+  "next.i20": "What is left? Tap one. Then tap the check mark.",
+  "next.i20.why": "The device on the cable shows that router and line are fine.",
+  "next.i21": "What should you know first? Tap one. Then tap the check mark.",
+  "next.i21.why": "It changes a setting, so ask the owner and note the old one.",
+  "next.i22": "Why is that a poor test? Tap one. Then tap the check mark.",
+  "next.i22.why": "From the same place, only the device would differ.",
+  "next.i23": "What answer fits? Tap one. Then tap the check mark.",
+  "next.i23.why": "The box must first find the line and start its Wi-Fi.",
+  "next.i24": "What does the number not show? Tap one. Then tap the check mark.",
+  "next.i24.why": "Speed is how much arrives each second, and delay is how long answers take.",
+  "link.x1": "Your phone has lost the password, and the others still have it.",
+  "link.x2": "The same app works next to it, so look at the tablet and its settings.",
+  "link.x3": "The blinking light says that the modem finds no line.",
+  "link.x4": "Without power the router sends out nothing.",
+  "link.x5": "The library’s own page tells you where the fault is.",
+  "link.x6": "Too many visitors at once slow down that one site."
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "title": "Rice and grains",
+ "intro": "You are learning how grains take up water, how to fix mistakes, and how to keep cooked rice safe.",
+ "errors": {
+  "turns-the-ratio": {
+   "means": "You may forget which number is the water.",
+   "next": "Tell yourself: a wet, sticky pot had too much."
+  },
+  "blames-the-water": {
+   "means": "You may know only the ratio.",
+   "next": "Ask yourself: was the lid on, was the heat low, did it rest?"
+  },
+  "misses-the-steam": {
+   "means": "You may think water alone does it.",
+   "next": "Ask yourself: what cooks the top layer?"
+  },
+  "heats-it-again": {
+   "means": "You may know that heat kills germs.",
+   "next": "Tell yourself: the poison stays; how long was it warm?"
+  },
+  "sees-danger-everywhere": {
+   "means": "You may fear all leftover rice.",
+   "next": "Ask yourself: how soon was it in the cold, and since when?"
+  },
+  "trusts-the-refrigerator": {
+   "means": "You may think that cold kills germs.",
+   "next": "Tell yourself: cold only slows them; count the days."
+  },
+  "counts-days-only": {
+   "means": "You may think the refrigerator makes up for them.",
+   "next": "Begin with the moment the heat went off."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "what-went-wrong": {
+   "title": "What went wrong?",
+   "about": "This checks that you can find the cause of a wet, hard or burnt pot."
+  },
+  "keep-this-rice": {
+   "title": "Keep this rice?",
+   "about": "This checks that you can judge cooked rice by its warm hours and its days."
+  },
+  "read-the-packet": {
+   "title": "Read the packet",
+   "materials": "Paper and a pencil",
+   "setup": "The packet says:\n{pack}\nYou plan for {for}.",
+   "say": "How much grain do you need, and how much water? Does the time grow too? Why, or why not? Then plan the end. When is the leftover rice or grain in the cold? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If grain and water grew by the same factor:",
+     "means": "The ratio stayed as it was.",
+     "next": "Check: water divided by grain is the same number as before."
+    },
+    {
+     "see": "If you also doubled the time:",
+     "means": "Each grain is as thick as before, so it needs the same time.",
+     "next": "A big pot only takes longer to come to a boil."
+    },
+    {
+     "see": "If you added the same amount to both:",
+     "means": "Then the ratio changed.",
+     "next": "Multiply both."
+    },
+    {
+     "see": "If your plan ends at the table:",
+     "means": "The last step is the box in the refrigerator.",
+     "next": "Write the clock time beside it."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "white rice: 1 cup of rice, 1 1/2 cups of water, 18 minutes, serves 3": "White rice: 1 cup of rice, 1 1/2 cups of water, 18 minutes, serves 3.",
+    "2 cups of rice, 3 cups of water; the time stays about the same": "2 cups of rice, 3 cups of water.\nThe time stays about the same.",
+    "brown rice: 1 cup of rice, 2 1/4 cups of water, 45 minutes, serves 3": "Brown rice: 1 cup of rice, 2 1/4 cups of water, 45 minutes, serves 3.",
+    "3 cups of rice, 6 3/4 cups of water; about the same time, a bigger pot": "3 cups of rice, 6 3/4 cups of water.\nAbout the same time, a bigger pot.",
+    "quinoa: 1 cup of quinoa, 2 cups of water, 15 minutes, serves 4": "Quinoa: 1 cup of quinoa, 2 cups of water, 15 minutes, serves 4.",
+    "1/2 cup of quinoa, 1 cup of water; about the same time": "1/2 cup of quinoa, 1 cup of water.\nAbout the same time.",
+    "couscous: 1 cup of couscous, 1 1/4 cups of boiling water, 5 minutes off the heat, serves 4": "Couscous: 1 cup of couscous, 1 1/4 cups of boiling water, 5 minutes off the heat, serves 4.",
+    "2 cups of couscous, 2 1/2 cups of water; 5 minutes": "2 cups of couscous, 2 1/2 cups of water.\n5 minutes."
+   }
+  },
+  "the-fried-rice-question": {
+   "title": "The fried rice question",
+   "materials": "Paper; a partner if you like",
+   "setup": "The rice stood on the stove all evening. Somebody wants to fry it and says:\n{say}",
+   "say": "What is true in it? What does it leave out? Draw the rice’s evening as a line with clock times. Write what you would say, in three sentences. Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you separated germs from their poison:",
+     "means": "That is the point on which it turns.",
+     "next": "Use the same thought for soup or stew."
+    },
+    {
+     "see": "If you said that rice is dangerous:",
+     "means": "Fresh or quickly cooled rice is a daily food for half the world.",
+     "next": "Say what makes it risky: hours in the warm."
+    },
+    {
+     "see": "If you only said “throw it out”:",
+     "means": "It is right, but nobody will know why.",
+     "next": "Add one sentence with because."
+    },
+    {
+     "see": "If you suggested a plan for next time:",
+     "means": "That helps more than blame.",
+     "next": "Flat box, within the hour."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "the germs do not survive, the poison they made does": "The germs do not survive, the poison they made does.",
+    "dry rice in the bag, yes; cooked rice is full of water": "Dry rice in the bag, yes.\nCooked rice is full of water.",
+    "dinner was at six, bed at ten: four hours in the warm": "Dinner was at six, bed at ten: four hours in the warm.",
+    "day-old, yes, but chilled fast and kept cold; the age is not the problem, the warm hours are": "Day-old, yes, but chilled fast and kept cold.\nThe age is not the problem, the warm hours are."
+   }
+  }
+ },
+ "lines": {
+  "fault": "This is the lid method: measure, boil, cover, turn low. What went wrong? Tap one. Then tap the check mark.",
+  "after": "This is about cooked rice. What happens to it? Tap one. Then tap the check mark.",
+  "fault.m": "The grain had taken up all it could, and the rest made it wet and sticky.",
+  "fault.l": "The water was gone before the middle of the grain was soft.",
+  "fault.s": "The amount of water was right, but the steam got out, the heat was wrong, or the rest was missing.",
+  "fault.w1": "Soaked rice has already taken up part of its water.",
+  "fault.w2": "The cup must be the same for both.",
+  "fault.w3": "Juice counts as water.",
+  "fault.w4": "White rice has no bran and takes up less.",
+  "fault.w5": "More time does not help when the water is gone.",
+  "fault.w6": "Dry vegetables drink water too.",
+  "fault.w7": "Barley needs 2 to 3 cups of water.",
+  "fault.w8": "Each look lets steam out, and the steam cooks the top.",
+  "fault.w9": "Ten minutes of rest let the moisture spread.",
+  "fault.w10": "Stirring rubs starch off the grains. For creamy rice dishes cooks want just that.",
+  "after.e": "It was in the cold within the limit, and it is not old. It is heated once, until it steams all through.",
+  "after.w": "Germs can leave a poison in warm rice, and no heat takes it away.",
+  "after.d": "The US limit is 3 to 4 days in the cold. UK advice is one day.",
+  "after.w1": "Freezing stops the germs, and it was cold in time.",
+  "after.w2": "Above 140°F (60°C) germs hardly grow.",
+  "after.w3": "The pan kills germs, but not the poison they left.",
+  "after.w4": "Above 90°F (32°C) the limit is one hour.",
+  "after.w5": "This poison has no smell and no color.",
+  "after.w6": "Once thawed, the days count again.",
+  "after.w7": "Nobody has a date, and it is at least a week old: it goes out."
+ }
+}

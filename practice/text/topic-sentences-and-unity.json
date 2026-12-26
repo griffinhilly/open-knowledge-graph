@@ -1,0 +1,184 @@
+{
+ "title": "Topic Sentences and Paragraph Unity",
+ "intro": "You are learning to keep a paragraph on one idea. The topic sentence says which idea that is.",
+ "errors": {
+  "goes-by-the-subject": {
+   "means": "The subject is the same, but the idea is another. A shared word can feel like a shared idea.",
+   "next": "Put “because” or “for example” between the two and see whether it holds."
+  },
+  "shuts-out-a-helper": {
+   "means": "This sentence supports the idea, though it may not repeat its words.",
+   "next": "Ask whether it makes the topic sentence easier to believe."
+  },
+  "takes-an-echo-for-support": {
+   "means": "This only repeats the idea. Saying it twice can feel stronger.",
+   "next": "Ask what you know now that you did not know before."
+  },
+  "misses-the-echo": {
+   "means": "This only repeats the first sentence in other words.",
+   "next": "Say both in five words and compare."
+  },
+  "roof-too-wide": {
+   "means": "This sentence covers far more than the details. It is not wrong, only too wide.",
+   "next": "Ask what else would fit under it."
+  },
+  "covers-one-detail-only": {
+   "means": "This sentence covers one detail. That one may have been the most vivid.",
+   "next": "Check it against each of the other details."
+  }
+ },
+ "tasks": {
+  "does-it-serve": {
+   "title": "Does it serve?",
+   "about": "You tell whether a sentence supports, strays or only repeats."
+  },
+  "find-the-roof": {
+   "title": "Find the roof",
+   "about": "You find the topic sentence that covers all details and no more."
+  },
+  "the-roof-test": {
+   "title": "The roof test",
+   "materials": "paper and a pencil",
+   "setup": "A paragraph with numbered sentences:\n{p}",
+   "say": "Read sentence 1 and cover the rest.\nUncover one sentence at a time. Do you believe sentence 1 more easily now?\nMark each: support, off topic or repetition.\nThen check:\n{a}\nMend it: cut the off-topic sentence, move it or widen sentence 1 to cover it.\nWhich did you choose, and why?\nDo the same with a paragraph of your own. Test the sentence you like most first.",
+   "watch": [
+    {
+     "see": "If you keep an off-topic sentence because it is interesting:",
+     "means": "Interesting is not the same as helpful.",
+     "next": "Give it a paragraph of its own."
+    },
+    {
+     "see": "If you change sentence 1 until everything fits:",
+     "means": "The topic sentence may have become too broad.",
+     "next": "Ask what else would fit under it now."
+    },
+    {
+     "see": "If you cut a sentence that helped:",
+     "means": "It may share no word with sentence 1.",
+     "next": "Put “For example” before it and read it again."
+    },
+    {
+     "see": "If a paragraph has no topic sentence at all:",
+     "means": "That is allowed, if you can say it.",
+     "next": "Say it in one line, and split the paragraph if you cannot."
+    }
+   ],
+   "values": {
+    "1 Our town pool is more than a place to swim. 2 On Mondays a choir practices there, because of the echo. 3 The water is changed twice a year. 4 Old men play cards on the steps. 5 It is a meeting place, not just a pool.": "1 Our town pool is more than a place to swim.\n2 On Mondays a choir practices there, because of the echo.\n3 The water is changed twice a year.\n4 Old men play cards on the steps.\n5 It is a meeting place, not just a pool.",
+    "1 Goats are excellent climbers. 2 Their hooves have a soft middle that grips the rock. 3 Goat cheese is popular in France. 4 Some goats even stand in trees to reach the leaves. 5 Their stomach has four chambers.": "1 Goats are excellent climbers.\n2 Their hooves have a soft middle that grips the rock.\n3 Goat cheese is popular in France.\n4 Some goats even stand in trees to reach the leaves.\n5 Their stomach has four chambers.",
+    "1 The night shift has its own rules. 2 Nobody asks how you are before the first coffee. 3 Jokes are told in a whisper. 4 The building was finished in 1964. 5 Whoever finds a cookie shares it.": "1 The night shift has its own rules.\n2 Nobody asks how you are before the first coffee.\n3 Jokes are told in a whisper.\n4 The building was finished in 1964.\n5 Whoever finds a cookie shares it."
+   }
+  },
+  "one-pile-two-paragraphs": {
+   "title": "One pile, two paragraphs",
+   "materials": "paper and a pencil",
+   "setup": "Notes on {t}:\n{n}",
+   "say": "Sort the notes into two piles, each with one idea.\nWrite a topic sentence for each pile. It covers all its notes and no more.\nWrite both paragraphs, three or four sentences each.\nPut the second topic sentence at the end of its paragraph. What changes for the reader?\nCover all but the two topic sentences. Do they tell your line of thought?\nLeave out a note that fits neither pile.",
+   "watch": [
+    {
+     "see": "If your piles are “good” and “bad”:",
+     "means": "That works, but it is the first idea that comes.",
+     "next": "Try another cut: for whom, when or at what cost."
+    },
+    {
+     "see": "If a topic sentence covers one note only:",
+     "means": "It is too narrow, so the other notes have no place.",
+     "next": "Name what the notes share."
+    },
+    {
+     "see": "If the two topic sentences could change places:",
+     "means": "They stand side by side with no link.",
+     "next": "Add “but,” “therefore” or “later.”"
+    },
+    {
+     "see": "If every sentence begins with the same word:",
+     "means": "The unity is there, but the tune is not.",
+     "next": "Join two of them."
+    }
+   ],
+   "values": {
+    "needs no gas / rusts in the rain / parks anywhere / hard work uphill / cheap to repair / no room for a sofa": "needs no gas\nrusts in the rain\nparks anywhere\nhard work uphill\ncheap to repair\nno room for a sofa",
+    "thick walls / cold floors / stories in every room / crooked doors / big garden / long way to the bus": "thick walls\ncold floors\nstories in every room\ncrooked doors\nbig garden\nlong way to the bus",
+    "quiet / hard to find the way / stars / owls / tired eyes / no line at the bakery": "quiet\nhard to find the way\nstars\nowls\ntired eyes\nno line at the bakery"
+   }
+  }
+ },
+ "lines": {
+  "under.s1": "It gives an example: a hook made by a crow.",
+  "under.s2": "It gives a reason: the trucks make the noise.",
+  "under.s3": "It gives a reason: floors can fall in.",
+  "under.s4": "It gives an example: old shirts are used again.",
+  "under.s5": "It gives an example: a bell that visitors may ring.",
+  "under.s6": "It gives an example: tires that make hardly a sound.",
+  "under.s7": "It gives a reason: the dough has to rise.",
+  "under.s8": "It gives an example: no favor for his own daughter.",
+  "under.o1": "It tells of eggs, and they show nothing about cleverness.",
+  "under.o2": "It tells of the name, and that makes no noise.",
+  "under.o3": "It tells of the past, and that is no danger.",
+  "under.o4": "It tells of her birthplace, and that shows no thrift.",
+  "under.o5": "It tells of opening days, and they show nothing about touching.",
+  "under.o6": "It tells what snow is made of, and that does not explain the quiet.",
+  "under.o7": "It tells how bread is eaten, and that does not explain the time.",
+  "under.o8": "It tells of an old job, and that shows no fairness.",
+  "under.e1": "It says “clever” again: “have a good brain.”",
+  "under.e2": "It says “loud” again: “a lot of noise.”",
+  "under.e3": "It says “dangerous” again: “not a safe building.”",
+  "under.e4": "It says “thrifty” again: “does not like to spend.”",
+  "under.e5": "It says “made for touching” again: “hands are welcome.”",
+  "under.e6": "It says “quiet” again: “fall silent.”",
+  "under.e7": "It says “needs time” again: “cannot be hurried.”",
+  "under.e8": "It says “fair” again: “treated all players alike.”",
+  "under": "The first sentence leads the paragraph. What does the second one do?",
+  "under.s": "It gives an example, a reason or a proof; you believe the first sentence more easily now.",
+  "under.o": "The subject is shared, but the first sentence gains nothing by it.",
+  "under.e": "Other words, but nothing new to know.",
+  "roof.i1": "Which topic sentence covers all three details and no more?",
+  "roof.i1.why": "Scraps, eggs and weeds are three uses.",
+  "roof.i2": "Which topic sentence covers all three details and no more?",
+  "roof.i2.why": "Seats, roof and table all change.",
+  "roof.i3": "Which topic sentence covers all three details and no more?",
+  "roof.i3.why": "Three signs of a secret.",
+  "roof.i4": "Which topic sentence covers all three details and no more?",
+  "roof.i4.why": "Water, road and power: all cut off.",
+  "roof.i5": "Which topic sentence covers all three details and no more?",
+  "roof.i5.why": "Three reasons for the hike.",
+  "roof.i6": "Which topic sentence covers all three details and no more?",
+  "roof.i6.why": "Song, juggling and applause belong to a show.",
+  "roof.i7": "Which topic sentence covers all three details and no more?",
+  "roof.i7.why": "All three keep the slope from sliding.",
+  "roof.i8": "Which topic sentence covers all three details and no more?",
+  "roof.i8.why": "Map, rope and food are his failures as a guide.",
+  "roof.i9": "Which topic sentence covers all three details and no more?",
+  "roof.i9.why": "Three things that need repair.",
+  "roof.i10": "Which topic sentence covers all three details and no more?",
+  "roof.i10.why": "Dance, scent and call are three ways to tell.",
+  "roof.i11": "Which topic sentence covers all three details and no more?",
+  "roof.i11.why": "Each feature helps a beginner.",
+  "roof.i12": "Which topic sentence covers all three details and no more?",
+  "roof.i12.why": "Price, speed and warmth are what one needs then.",
+  "roof.i13": "Which topic sentence covers all three details and no more?",
+  "roof.i13.why": "Light, eyes and smell all help in the dark.",
+  "roof.i14": "Which topic sentence covers all three details and no more?",
+  "roof.i14.why": "Three ways to be let down.",
+  "roof.i15": "Which topic sentence covers all three details and no more?",
+  "roof.i15.why": "Each act is that of a helper.",
+  "roof.i16": "Which topic sentence covers all three details and no more?",
+  "roof.i16.why": "Milk, bread and butter are three cases of spoiling.",
+  "roof.i17": "Which topic sentence covers all three details and no more?",
+  "roof.i17.why": "Boat, fire and tools: three uses of wood.",
+  "roof.i18": "Which topic sentence covers all three details and no more?",
+  "roof.i18.why": "Three rules of behavior in one game.",
+  "roof.i19": "Which topic sentence covers all three details and no more?",
+  "roof.i19.why": "Key, code and window let anyone in.",
+  "roof.i20": "Which topic sentence covers all three details and no more?",
+  "roof.i20.why": "Bark, sap and leaves are all of use.",
+  "roof.i21": "Which topic sentence covers all three details and no more?",
+  "roof.i21.why": "Three odd habits of one reader.",
+  "roof.i22": "Which topic sentence covers all three details and no more?",
+  "roof.i22.why": "Kitchen, swap and overpainting: rough treatment.",
+  "roof.i23": "Which topic sentence covers all three details and no more?",
+  "roof.i23.why": "Night study, lens and finds belong to one path.",
+  "roof.i24": "Which topic sentence covers all three details and no more?",
+  "roof.i24.why": "Color, seams and buttons: three faults."
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "title": "Competition and niches",
+ "intro": "You are learning how living things compete for what runs short. You also learn what a niche is: the whole way a kind lives.",
+ "errors": {
+  "thinks-competing-means-fighting": {
+   "means": "You may think there is no competition when nobody fights.",
+   "next": "Ask whether one leaves less for the other."
+  },
+  "overlooks-the-limit": {
+   "means": "You may see competition where there is plenty for all.",
+   "next": "Ask whether the thing runs short."
+  },
+  "mixes-one-kind-and-two-kinds": {
+   "means": "You may be mixing up competition within one kind and between two kinds.",
+   "next": "Count the kinds: is there one or two?"
+  },
+  "overlooks-the-difference": {
+   "means": "You may see competition where they use different things, places or times.",
+   "next": "Ask what each one takes, where and when."
+  },
+  "takes-the-place-for-the-niche": {
+   "means": "You may be taking the habitat for the niche.",
+   "next": "Remember that the habitat is where it lives and the niche is how it lives."
+  },
+  "thinks-the-strongest-wins": {
+   "means": "You may expect the larger or stronger one to win.",
+   "next": "Ask who gets more out of the thing that is short."
+  },
+  "thinks-animals-make-a-plan": {
+   "means": "You may be saying that the animals agreed to share.",
+   "next": "Ask which ones left more young."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "who-competes-with-whom": {
+   "title": "Who competes here?",
+   "about": "This checks that you can tell competition within a kind, between kinds, and no competition apart."
+  },
+  "what-follows-from-the-niche": {
+   "title": "What follows?",
+   "about": "This checks that you can explain who stays, who goes and why."
+  },
+  "two-of-a-trade": {
+   "title": "Two of a trade",
+   "materials": "paper and pencil",
+   "setup": "Compare {p}.",
+   "say": "1. Draw a table with rows for food, place, time of day, time of year and shelter. Mark guesses with a question mark.\n2. Circle each row in which the two are alike.\n3. Which circled thing could run short, and when?\n4. Check with this:\n{o}\n5. Finish: “They can live side by side because …” and “They would compete harder if …”",
+   "watch": [
+    {
+     "see": "If only the row for the place is filled:",
+     "means": "You have the habitat, but not yet the niche.",
+     "next": "Ask what each does from waking to sleeping."
+    },
+    {
+     "see": "If only one row has a circle:",
+     "means": "The two overlap a little, and that is common.",
+     "next": "Say what would happen if that one thing ran short."
+    },
+    {
+     "see": "If all rows are circled:",
+     "means": "The two would hardly last side by side, or something is missing.",
+     "next": "Look for a difference in size, height or hour."
+    },
+    {
+     "see": "If you wrote that one eats something in order to avoid the other:",
+     "means": "The sentence gives the animal a plan.",
+     "next": "Write that those which ate something else left more young."
+    }
+   ],
+   "values": {
+    "both eat mice; the owl hunts at night, the hawk by day; the owl nests in barns and hollow trees, the hawk high in trees": "Both eat mice. The owl hunts at night and the hawk by day. The owl nests in barns and hollow trees, the hawk high in trees.",
+    "both nest at buildings; the sparrow eats mostly seeds and crumbs, the swallow catches insects in the air; the swallow flies south in winter, the sparrow stays": "Both nest at buildings. The sparrow eats mostly seeds and crumbs, and the swallow catches insects in the air. The swallow flies south in winter, and the sparrow stays.",
+    "both need light, water and minerals; the dandelion has one deep root and flat leaves, grass has shallow roots and upright leaves": "Both need light, water and minerals. The dandelion has one deep root and flat leaves. Grass has shallow roots and upright leaves.",
+    "both drink nectar; the bird can reach into long tubes and hover, the bee also collects pollen and cannot see red as a color": "Both drink nectar. The bird can hover and reach into long tubes. The bee also collects pollen and cannot see red as a color."
+   }
+  },
+  "a-newcomer-arrives": {
+   "title": "A newcomer arrives",
+   "materials": "paper and pencil",
+   "setup": "{n}.",
+   "say": "1. Write one line on the niche of each living thing that is there already.\n2. Who overlaps most with the newcomer? Draw a thick line, or a thin one for little overlap.\n3. Write what may happen in one year and in fifty. A hint:\n{k}\n4. Argue the other side: one good reason why little will change.\n5. Which fact would settle it? Say what you would count, and how often.",
+   "watch": [
+    {
+     "see": "If you wrote that the stronger one wins:",
+     "means": "You were thinking of a fight.",
+     "next": "Ask who gets more out of what is short."
+    },
+    {
+     "see": "If you have only losers:",
+     "means": "You have looked at rivals only.",
+     "next": "Ask whether anybody eats the newcomer or lives in it."
+    },
+    {
+     "see": "If you say that it cannot be known:",
+     "means": "You are careful, and partly right.",
+     "next": "Name the count that would tell you more."
+    },
+    {
+     "see": "If your two sides are about equally strong:",
+     "means": "You have found the open question.",
+     "next": "Choose the count that would decide it."
+    }
+   ],
+   "values": {
+    "a new kind of duck that eats water plants comes to a small pond; swans, frogs and carp live there": "A new kind of duck that eats water plants comes to a small pond. Swans, frogs and carp live there",
+    "a new kind of bush with thick leaves spreads in an open wood; low flowers, young oaks and bees live there": "A new kind of bush with thick leaves spreads in an open wood. Low flowers, young oaks and bees live there",
+    "a new kind of lizard that hunts by day comes to a garden; toads, wrens and spiders live there": "A new kind of lizard that hunts by day comes to a garden. Toads, wrens and spiders live there",
+    "swans eat water plants too; frogs hide and lay eggs in them; carp stir up the mud": "Swans eat water plants too. Frogs hide and lay eggs in them. Carp stir up the mud.",
+    "shade falls on flowers and young oaks; bees may lose the early flowers or gain new ones": "Shade falls on flowers and young oaks. Bees may lose the early flowers or gain new ones.",
+    "toads hunt mostly at night; wrens hunt insects by day; spiders are rivals and prey at once": "Toads hunt mostly at night. Wrens hunt insects by day. Spiders are rivals and prey at once."
+   }
+  }
+ },
+ "lines": {
+  "compete": "Who competes here? Tap one. Then tap the check mark.",
+  "compete.one": "Both belong to the same kind and need the same scarce thing.",
+  "compete.two": "Two kinds need the same scarce thing.",
+  "compete.none": "They use different things, places or times, or there is enough.",
+  "compete.w1": "Both are robins, and song keeps a rival out without a fight.",
+  "compete.w2": "All are oaks, and the light is short.",
+  "compete.w3": "Both are deer of one kind, and here it does come to a fight.",
+  "compete.w4": "All are trout that need the same food, and nobody has to fight.",
+  "compete.w5": "All are gulls of one kind, and nest sites are short.",
+  "compete.w6": "All are lettuce plants that take light and water from one another.",
+  "compete.w7": "Both packs are wolves that want the same space.",
+  "compete.w8": "All are bean plants that need the same light.",
+  "compete.w9": "All are crabs of one kind, and there are too few shells.",
+  "compete.w10": "Both are owls of one kind that want the same barn.",
+  "compete.w11": "All are caterpillars of one kind, and the early ones leave nothing.",
+  "compete.w12": "Two kinds of bird need one nest hole.",
+  "compete.w13": "Two kinds of plant need the same water.",
+  "compete.w14": "Two kinds of hunter need the same prey while it is short.",
+  "compete.w15": "Two kinds of barnacle need the same space.",
+  "compete.w16": "Two kinds of squirrel need the same few nuts.",
+  "compete.w17": "Two kinds of grazer need the same scarce grass.",
+  "compete.w18": "Two kinds of tree need the same light.",
+  "compete.w19": "An insect and a mammal, two kinds, need the same few seeds.",
+  "compete.w20": "Two kinds of living thing use up one small crumb.",
+  "compete.w21": "A seaweed and an animal need the same space.",
+  "compete.w22": "Two kinds of hunter need the same scarce prey.",
+  "compete.w23": "They share a plain but eat different food.",
+  "compete.w24": "They hunt different prey at different hours.",
+  "compete.w25": "They share a pond but eat different food.",
+  "compete.w26": "Both use air, but air does not run short there.",
+  "compete.w27": "They share a wood but eat different food.",
+  "compete.w28": "They bloom at different hours and have different visitors.",
+  "compete.w29": "Their roots take water from different depths.",
+  "compete.w30": "They hunt in different places for different insects.",
+  "compete.w31": "They grow in different places with different light.",
+  "compete.w32": "Nothing here is needed by both.",
+  "compete.w33": "They share food, but there is no shortage of it.",
+  "niche.i1": "What happened when they were kept together? Tap one. Then tap the check mark.",
+  "niche.i1.why": "In the lab one kind got a little more out of the same food, and the other vanished.",
+  "niche.i2": "Do they compete for seeds now? Tap one. Then tap the check mark.",
+  "niche.i2.why": "The same food is not enough for competition, because it must also be short.",
+  "niche.i3": "What is wrong with this? Tap one. Then tap the check mark.",
+  "niche.i3.why": "Using up what another needs is competition, even if the two never meet.",
+  "niche.i4": "What does this sentence give? Tap one. Then tap the check mark.",
+  "niche.i4.why": "The place is only one part of how an animal lives.",
+  "niche.i5": "What does this sentence describe? Tap one. Then tap the check mark.",
+  "niche.i5.why": "Food, time, shelter and enemies together make up a way of living.",
+  "niche.i6": "Which one is likely to do better on shrimp? Tap one. Then tap the check mark.",
+  "niche.i6.why": "What counts is who gets more out of the thing that is short.",
+  "niche.i7": "Why can all five live there? Tap one. Then tap the check mark.",
+  "niche.i7.why": "Their zones overlap a little but differ enough, and nobody made a deal.",
+  "niche.i8": "What had kept it up there? Tap one. Then tap the check mark.",
+  "niche.i8.why": "It can live lower, but the other kind had pushed it out.",
+  "niche.i9": "Which case shows that Lena is wrong? Tap one. Then tap the check mark.",
+  "niche.i9.why": "Both live in the wood, but one hunts mice at night and one digs for insects by day.",
+  "niche.i10": "What is the most likely first effect on the geese? Tap one. Then tap the check mark.",
+  "niche.i10.why": "The grass that a rabbit has eaten is gone for the goose.",
+  "niche.i11": "Which finches will leave more young now? Tap one. Then tap the check mark.",
+  "niche.i11.why": "Small seeds are left, small beaks suit them, and the young inherit the beak.",
+  "niche.i12": "How should it be said? Tap one. Then tap the check mark.",
+  "niche.i12.why": "No bird changes its own beak, but the group changes over generations.",
+  "niche.i13": "What is likely after many years? Tap one. Then tap the check mark.",
+  "niche.i13.why": "With the same niche and a shortage, one kind takes over or their ways come to differ.",
+  "niche.i14": "What should Pia check first? Tap one. Then tap the check mark.",
+  "niche.i14.why": "If two kinds last side by side, some part of their niches probably differs.",
+  "niche.i15": "Choose the case that breaks the rule. Tap one. Then tap the check mark.",
+  "niche.i15.why": "Where there is plenty, nobody goes short.",
+  "niche.i16": "What does the area give each pair? Tap one. Then tap the check mark.",
+  "niche.i16.why": "Holding an area keeps others of the kind away from the food.",
+  "niche.i17": "Which one has the wider niche? Tap one. Then tap the check mark.",
+  "niche.i17.why": "The raccoon uses many more kinds of food in many more places.",
+  "niche.i18": "Why is that worse for koalas than for raccoons? Tap one. Then tap the check mark.",
+  "niche.i18.why": "One lost food is nearly everything for a koala, while a raccoon eats something else.",
+  "niche.i19": "Which step does not follow? Tap one. Then tap the check mark.",
+  "niche.i19.why": "The better worm finder wins, and that need not be the bigger bird.",
+  "niche.i20": "Which step goes too far? Tap one. Then tap the check mark.",
+  "niche.i20.why": "Some insects may fly at both times, so “never” is too strong.",
+  "niche.i21": "Can they compete? Tap one. Then tap the check mark.",
+  "niche.i21.why": "Size and kind do not matter, because the grass is short for both.",
+  "niche.i22": "Why do the old plants vanish there? Tap one. Then tap the check mark.",
+  "niche.i22.why": "The newcomer takes the light first.",
+  "niche.i23": "Do sparrow and mouse still compete for them? Tap one. Then tap the check mark.",
+  "niche.i23.why": "Nobody can use what is locked away, though they may now compete for other food.",
+  "niche.i24": "Do deer and birds compete? Tap one. Then tap the check mark.",
+  "niche.i24.why": "One needs the tree as food and one as a nest place, and it is still scarce for both."
+ }
+}

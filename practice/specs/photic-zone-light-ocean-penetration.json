@@ -1,0 +1,831 @@
+{
+ "topic": "photic-zone-light-ocean-penetration",
+ "learner": "self",
+ "understand": {
+  "share": "each layer of water takes the same share of the light, not the same amount: 100, 50, 25, 12.5",
+  "zone": "the photic zone, in which algae can live on light, ends about where 1 percent is left",
+  "clear": "its depth depends on the water: up to about 200 m in the clearest sea, a few meters or less in muddy water",
+  "color": "red is swallowed first, blue gets deepest in clear water: that makes the open sea blue",
+  "zones": "sunlight zone to about 200 m, twilight zone to about 1,000 m, below it darkness",
+  "food": "most life in the deep lives on what sinks from the sunlit zone"
+ },
+ "can": {
+  "light": {
+   "claim": "produce",
+   "does": "works out light and depth with halving"
+  },
+  "zone": {
+   "claim": "recognize",
+   "does": "uses light to say from which zone a report comes"
+  },
+  "coins": {
+   "claim": "explain",
+   "does": "shows with chance why light fades by halves"
+  },
+  "guide": {
+   "claim": "transfer",
+   "does": "finds and mends false sentences about light in the sea"
+  }
+ },
+ "errors": {
+  "takes-the-same-amount-away": {
+   "looks": "takes away the same amount each time",
+   "suggests": "may think of a straight line",
+   "next": "half of what is left, each time"
+  },
+  "one-half-too-many": {
+   "looks": "goes a step too far",
+   "suggests": "may have counted wrongly",
+   "next": "how many steps are there?"
+  },
+  "one-half-too-few": {
+   "looks": "stops a step early",
+   "suggests": "may have counted wrongly",
+   "next": "how many steps are there?"
+  },
+  "multiplies-by-the-fraction": {
+   "looks": "uses the fraction as a number of steps",
+   "suggests": "1/8 is three halvings, not eight",
+   "next": "halve until you get there"
+  },
+  "takes-the-disk-depth-itself": {
+   "looks": "gives the depth of the disk",
+   "suggests": "light goes deeper than your eye can follow the disk",
+   "next": "use the rule"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "may have turned the rule round",
+   "next": "deeper, not shallower"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "times is meant",
+   "next": "read the rule aloud"
+  },
+  "turns-it-round": {
+   "looks": "makes the zone deeper in murky water",
+   "suggests": "may have multiplied out of habit",
+   "next": "more loss, less depth"
+  },
+  "thinks-the-depth-is-fixed": {
+   "looks": "leaves the depth as it was",
+   "suggests": "may have learned 200 m as a fixed number",
+   "next": "what has changed in the water?"
+  },
+  "mixes-up-the-zones": {
+   "looks": "takes another zone",
+   "suggests": "may think that light goes farther or less far",
+   "next": "200 m and 1,000 m are the borders in clear water"
+  },
+  "subtracts-the-depths": {
+   "looks": "gives the difference of the two depths",
+   "suggests": "You may have taken one depth away from the other.",
+   "next": "Ask how many times the depth of bay A fits into that of bay B."
+  },
+  "swaps-the-bays": {
+   "looks": "gives the ratio the other way round",
+   "suggests": "You may have swapped the two bays.",
+   "next": "Ask in which bay the light gets farther down."
+  }
+ },
+ "tasks": [
+  {
+   "id": "light-that-is-left",
+   "can": "light",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "light",
+    "items": [
+     {
+      "id": "i1",
+      "a": "25 percent",
+      "no": {
+       "50 percent": "one-half-too-few",
+       "12.5 percent": "one-half-too-many"
+      },
+      "show": "Every 7 m of this water swallow half of the light that gets there. Depth: 14 m."
+     },
+     {
+      "id": "i2",
+      "a": "12.5 percent",
+      "no": {
+       "6.25 percent": "one-half-too-many",
+       "0 percent": "takes-the-same-amount-away"
+      },
+      "show": "Every 20 m of this water swallow half of the light that gets there. Depth: 60 m."
+     },
+     {
+      "id": "i3",
+      "a": "6.25 percent",
+      "no": {
+       "0 percent": "takes-the-same-amount-away",
+       "12.5 percent": "one-half-too-few"
+      },
+      "show": "Every 17 m of this water swallow half of the light that gets there. Depth: 68 m."
+     },
+     {
+      "id": "i4",
+      "a": "12.5 percent",
+      "no": {
+       "6.25 percent": "one-half-too-many",
+       "0 percent": "takes-the-same-amount-away"
+      },
+      "show": "Every 5 m of this water swallow half of the light that gets there. Depth: 15 m."
+     },
+     {
+      "id": "i5",
+      "a": "52 m",
+      "no": {
+       "65 m": "one-half-too-many",
+       "39 m": "one-half-too-few"
+      },
+      "show": "Half of the light is gone after every 13 m."
+     },
+     {
+      "id": "i6",
+      "a": "36 m",
+      "no": {
+       "54 m": "one-half-too-many",
+       "18 m": "one-half-too-few"
+      },
+      "show": "Half of the light is gone after every 18 m."
+     },
+     {
+      "id": "i7",
+      "a": "48 m",
+      "no": {
+       "192 m": "multiplies-by-the-fraction",
+       "36 m": "one-half-too-few"
+      },
+      "show": "Half of the light is gone after every 12 m."
+     },
+     {
+      "id": "i8",
+      "a": "39 m",
+      "no": {
+       "52 m": "one-half-too-many",
+       "104 m": "multiplies-by-the-fraction"
+      },
+      "show": "Half of the light is gone after every 13 m."
+     },
+     {
+      "id": "i9",
+      "a": "16.2 m",
+      "no": {
+       "2.2 m": "divides-instead",
+       "8.7 m": "adds-instead"
+      },
+      "show": "A white Secchi disk goes out of sight at 6 m. Rule of thumb: 1 percent of the light is left at 2.7 times that depth."
+     },
+     {
+      "id": "i10",
+      "a": "13.5 m",
+      "no": {
+       "7.7 m": "adds-instead",
+       "5.0 m": "takes-the-disk-depth-itself"
+      },
+      "show": "A white Secchi disk goes out of sight at 5 m. Rule of thumb: 1 percent of the light is left at 2.7 times that depth."
+     },
+     {
+      "id": "i11",
+      "a": "81.0 m",
+      "no": {
+       "30.0 m": "takes-the-disk-depth-itself",
+       "32.7 m": "adds-instead"
+      },
+      "show": "A white Secchi disk goes out of sight at 30 m. Rule of thumb: 1 percent of the light is left at 2.7 times that depth."
+     },
+     {
+      "id": "i12",
+      "a": "27.0 m",
+      "no": {
+       "10.0 m": "takes-the-disk-depth-itself",
+       "3.7 m": "divides-instead"
+      },
+      "show": "A white Secchi disk goes out of sight at 10 m. Rule of thumb: 1 percent of the light is left at 2.7 times that depth."
+     },
+     {
+      "id": "i13",
+      "a": "40 m",
+      "no": {
+       "120 m": "thinks-the-depth-is-fixed",
+       "360 m": "turns-it-round"
+      },
+      "show": "Before: 120 m. Now every meter swallows light 3 times as strongly."
+     },
+     {
+      "id": "i14",
+      "a": "40 m",
+      "no": {
+       "160 m": "turns-it-round",
+       "80 m": "thinks-the-depth-is-fixed"
+      },
+      "show": "Before: 80 m. Now every meter swallows light 2 times as strongly."
+     },
+     {
+      "id": "i15",
+      "a": "25 m",
+      "no": {
+       "100 m": "turns-it-round",
+       "50 m": "thinks-the-depth-is-fixed"
+      },
+      "show": "Before: 50 m. Now every meter swallows light 2 times as strongly."
+     },
+     {
+      "id": "i16",
+      "a": "15 m",
+      "no": {
+       "60 m": "thinks-the-depth-is-fixed",
+       "3.75 m": "one-half-too-many"
+      },
+      "show": "Before: 60 m. Now every meter swallows light 4 times as strongly."
+     },
+     {
+      "id": "i17",
+      "a": "at 2,000 m",
+      "no": {
+       "at 60 m": "mixes-up-the-zones",
+       "at 20 m": "mixes-up-the-zones"
+      },
+      "show": "clear tropical sea, at noon"
+     },
+     {
+      "id": "i18",
+      "a": "the upper 50 m",
+      "no": {
+       "at 3,000 m": "mixes-up-the-zones",
+       "at 500 m": "mixes-up-the-zones"
+      },
+      "show": "clear tropical sea, at noon"
+     },
+     {
+      "id": "i19",
+      "a": "at 300 m",
+      "no": {
+       "in a tray on deck": "mixes-up-the-zones",
+       "at 1 m": "mixes-up-the-zones"
+      },
+      "show": "clear tropical sea, at noon"
+     },
+     {
+      "id": "i20",
+      "a": "at 2 m",
+      "no": {
+       "at 40 m": "mixes-up-the-zones",
+       "at 100 m": "mixes-up-the-zones"
+      },
+      "show": "clear tropical sea, at noon"
+     },
+     {
+      "id": "i21",
+      "a": "2 times as deep",
+      "no": {
+       "7 times as deep": "subtracts-the-depths",
+       "half as deep": "swaps-the-bays"
+      },
+      "show": "Bay A: half the light is gone after 7 m. Bay B: after 14 m."
+     },
+     {
+      "id": "i22",
+      "a": "2 times as deep",
+      "no": {
+       "3 times as deep": "subtracts-the-depths",
+       "equally deep": "thinks-the-depth-is-fixed"
+      },
+      "show": "Bay A: half the light is gone after 3 m. Bay B: after 6 m."
+     },
+     {
+      "id": "i23",
+      "a": "5 times as deep",
+      "no": {
+       "12 times as deep": "subtracts-the-depths",
+       "a fifth as deep": "swaps-the-bays"
+      },
+      "show": "Bay A: half the light is gone after 3 m. Bay B: after 15 m."
+     },
+     {
+      "id": "i24",
+      "a": "5 times as deep",
+      "no": {
+       "28 times as deep": "subtracts-the-depths",
+       "equally deep": "thinks-the-depth-is-fixed"
+      },
+      "show": "Bay A: half the light is gone after 7 m. Bay B: after 35 m."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-zone",
+   "can": "zone",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "zone",
+    "groups": {
+     "s": "sunlight zone, down to about 200 m",
+     "t": "twilight zone, 200 to 1,000 m",
+     "d": "dark zone, below 1,000 m"
+    },
+    "items": [
+     {
+      "t": "Tiny algae make more food here than they use up.",
+      "g": "s",
+      "e": {
+       "t": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Seaweed grows on the rock.",
+      "g": "s",
+      "e": {
+       "t": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Sea turtles graze on sea grass.",
+      "g": "s",
+      "e": {
+       "t": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A coral with algae in its skin is growing.",
+      "g": "s",
+      "e": {
+       "t": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "At noon the water is bright blue, and the instrument reads 20 percent of the surface light.",
+      "g": "s",
+      "e": {
+       "t": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Green cells color the water after a storm has brought up nutrients.",
+      "g": "s",
+      "e": {
+       "t": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A diver with ordinary gear reads a slate without a lamp.",
+      "g": "s",
+      "e": {
+       "t": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Over a day oxygen rises, since something here makes it from light.",
+      "g": "s",
+      "e": {
+       "t": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A faint blue gleam comes from above, but no plant or alga lives here on light.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A fish with huge eyes looks upward for shadows.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The light meter reads one ten-thousandth of the surface light.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Animals hide here by day and swim up at night to feed.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A squid lights its belly so that it casts no shadow against the dim light above.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "At noon you can just tell up from down; at night you cannot.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Depth 600 meters, midday: a last trace of blue.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A pale glow at midday, but dead algae only sink through here.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Day and night make no difference to any instrument for light.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "t": "mixes-up-the-zones"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The only light is made by animals.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "t": "mixes-up-the-zones"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "An anglerfish waits with its own lamp at 2,500 meters.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "t": "mixes-up-the-zones"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Bacteria at a hot vent live on chemicals from the rock, not on light.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "t": "mixes-up-the-zones"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A lander at 4,000 meters films only what its own lamps show.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "t": "mixes-up-the-zones"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Snow of dead matter settles on the mud of the deep-sea plain, unseen.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "t": "mixes-up-the-zones"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A blind shrimp crawls over the floor of a trench.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "t": "mixes-up-the-zones"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The sun has never been seen here, not even as a gleam.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "t": "mixes-up-the-zones"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Kelp grows a new leaf toward the light.",
+      "g": "s",
+      "e": {
+       "t": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Half of the surface light is left, and small green cells multiply.",
+      "g": "s",
+      "e": {
+       "t": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A probe at 450 meters still tells noon from midnight.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "At noon a red shrimp looks black in the last weak blue.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "d": "mixes-up-the-zones"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A probe at 3,000 meters shows the same reading at noon and at midnight: zero.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "t": "mixes-up-the-zones"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A whale carcass lies at 1,800 meters; only the lamps of the diving robot show it.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-the-zones",
+       "t": "mixes-up-the-zones"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sixteen-coins",
+   "can": "coins",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "64 paper chips, marked on one side",
+      "r": "about 32, 16, 8, 4, 2, 1; it wobbles, and more so with few",
+      "w": "clear water: each layer is 20 m thick",
+      "z": "about 7 layers are 1 percent: 140 m"
+     },
+     {
+      "n": "32 paper chips, marked on one side",
+      "r": "about 16, 8, 4, 2, 1; it wobbles",
+      "w": "murky water: each layer is 2 m thick",
+      "z": "about 7 layers are 1 percent: 14 m"
+     }
+    ]
+   },
+   "materials": "a cup, paper and pencil, {n}",
+   "setup": "each chip is a bit of light; each throw is one layer of water: {w}",
+   "ask": "throw all chips; those with the mark up are swallowed: take them out | count the rest, write it down, throw them again | go on until none is left | expected: {r} | draw layers downward and the count across: is it a straight line? | how many halvings lead to about 1 percent? work it out: 100, 50, 25, … | so where does the photic zone end here? check: {z}",
+   "watch": [
+    {
+     "see": "you expect that after two throws all are gone",
+     "means": "half and half is not all: half of the rest",
+     "next": "what is half of 32?"
+    },
+    {
+     "see": "your numbers are not exactly half",
+     "means": "chance",
+     "next": "do it three times and add up"
+    },
+    {
+     "see": "one chip lasts very long",
+     "means": "some light does get far",
+     "next": "1 percent is no sharp edge"
+    },
+    {
+     "see": "you draw a straight line",
+     "means": "look at the first and the last step",
+     "next": "equal shares, unequal amounts"
+    }
+   ],
+   "safety": "paper chips, not coins, if small children are near"
+  },
+  {
+   "id": "mend-the-dive-guide",
+   "can": "guide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Red light reaches deepest, since its waves are longest.",
+      "e": "water swallows red first; in clear sea blue gets deepest"
+     },
+     {
+      "x": "The photic zone is 200 m deep in every sea.",
+      "e": "up to about 200 m in the clearest water, a few meters or less in muddy water"
+     },
+     {
+      "x": "At 50 m half of the light is left, so at 100 m there is none.",
+      "e": "half of the half is left: a quarter"
+     },
+     {
+      "x": "The sea is blue only because it mirrors the sky.",
+      "e": "the sky adds a little at the surface; but water swallows red and sends blue back"
+     },
+     {
+      "x": "Nothing lives below the photic zone, for there is no food.",
+      "e": "much lives there: it eats what sinks from above, or what bacteria at vents make"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a guide says: “{x}”",
+   "ask": "what is wrong, and what is right about it? | mend it in one sentence | compare: {e} | draw a picture that would keep a reader from making the mistake | which measurement would convince somebody who does not believe you?",
+   "watch": [
+    {
+     "see": "you change the number and leave the reason",
+     "means": "a new number is no explanation",
+     "next": "what does the light do on its way?"
+    },
+    {
+     "see": "you say it depends, and stop",
+     "means": "on what?",
+     "next": "name mud, algae, or the color"
+    },
+    {
+     "see": "you doubt the blue sea on a gray day",
+     "means": "good test: it looks duller at the surface",
+     "next": "what would a diver see?"
+    },
+    {
+     "see": "you ask about muddy green bays",
+     "means": "there blue is swallowed too, and green gets deepest",
+     "next": "so color tells about what is in the water"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "light-that-is-left",
+  "definition": "which-zone",
+  "new place": "sixteen-coins",
+  "find the error": "mend-the-dive-guide"
+ },
+ "left_out": {
+  "the formula with e": "halving says the same without it; the rule 4.6 ÷ K stays for later",
+  "a Secchi disk on a real lake": "left out: nobody alone on a dock or a boat",
+  "looking at the sun": "nothing here asks for it"
+ },
+ "sources": [
+  "https://oceanservice.noaa.gov/facts/light_travel.html",
+  "https://manoa.hawaii.edu/exploringourfluidearth/physical/ocean-depths/light-ocean",
+  "https://en.wikipedia.org/wiki/Photic_zone",
+  "https://en.wikipedia.org/wiki/Secchi_disk",
+  "the rule 2.7 × Secchi depth: https://www.globalseafood.org/advocate/light-penetration-in-water/ (opened); other pages give 2 to 3"
+ ],
+ "lines": {
+  "light.i1": "how much of the surface light is left there?",
+  "light.i1.why": "2 halvings: 100 → 50 → 25",
+  "light.i2": "how much of the surface light is left there?",
+  "light.i2.why": "3 halvings: 100 → 50 → 25 → 12.5",
+  "light.i3": "how much of the surface light is left there?",
+  "light.i3.why": "4 halvings: 100 → 50 → 25 → 12.5 → 6.25",
+  "light.i4": "how much of the surface light is left there?",
+  "light.i4.why": "3 halvings: 100 → 50 → 25 → 12.5",
+  "light.i5": "at what depth is only 1/16 of the light left?",
+  "light.i5.why": "1/16 is 4 halvings: 4 × 13 = 52",
+  "light.i6": "at what depth is only 1/4 of the light left?",
+  "light.i6.why": "1/4 is 2 halvings: 2 × 18 = 36",
+  "light.i7": "at what depth is only 1/16 of the light left?",
+  "light.i7.why": "1/16 is 4 halvings: 4 × 12 = 48",
+  "light.i8": "at what depth is only 1/8 of the light left?",
+  "light.i8.why": "1/8 is 3 halvings: 3 × 13 = 39",
+  "light.i9": "about how deep is the sunlit zone in this water?",
+  "light.i9.why": "2.7 × 6 = 16.2",
+  "light.i10": "about how deep is the sunlit zone in this water?",
+  "light.i10.why": "2.7 × 5 = 13.5",
+  "light.i11": "about how deep is the sunlit zone in this water?",
+  "light.i11.why": "2.7 × 30 = 81.0",
+  "light.i12": "about how deep is the sunlit zone in this water?",
+  "light.i12.why": "2.7 × 10 = 27.0",
+  "light.i13": "a bloom makes the water murky; how deep is the 1 percent line now?",
+  "light.i13.why": "the same loss needs only 1/3 of the way: 120 ÷ 3 = 40",
+  "light.i14": "a bloom makes the water murky; how deep is the 1 percent line now?",
+  "light.i14.why": "the same loss needs only 1/2 of the way: 80 ÷ 2 = 40",
+  "light.i15": "a bloom makes the water murky; how deep is the 1 percent line now?",
+  "light.i15.why": "the same loss needs only 1/2 of the way: 50 ÷ 2 = 25",
+  "light.i16": "a bloom makes the water murky; how deep is the 1 percent line now?",
+  "light.i16.why": "the same loss needs only 1/4 of the way: 60 ÷ 4 = 15",
+  "light.i17": "where would a camera without a lamp show nothing but the glow of animals?",
+  "light.i17.why": "no sunlight gets below about 1,000 m",
+  "light.i18": "where would fresh green algae that need light thrive?",
+  "light.i18.why": "only in the upper water is there light enough to live on it",
+  "light.i19": "where would a red fish that looks black to its hunters be hard to see?",
+  "light.i19.why": "the red light is gone long before that depth, blue shows no red",
+  "light.i20": "where would a diver without a lamp see a red cloth still bright red?",
+  "light.i20.why": "red light is swallowed first",
+  "light.i21": "The same algae live in both bays. How deep can they live in bay B, compared with bay A?",
+  "light.i21.why": "every share of light lies 2 times as deep: 14 ÷ 7",
+  "light.i22": "The same algae live in both bays. How deep can they live in bay B, compared with bay A?",
+  "light.i22.why": "every share of light lies 2 times as deep: 6 ÷ 3",
+  "light.i23": "The same algae live in both bays. How deep can they live in bay B, compared with bay A?",
+  "light.i23.why": "every share of light lies 5 times as deep: 15 ÷ 3",
+  "light.i24": "The same algae live in both bays. How deep can they live in bay B, compared with bay A?",
+  "light.i24.why": "every share of light lies 5 times as deep: 35 ÷ 7",
+  "zone": "clear open sea: from which zone does this report come?",
+  "zone.s": "light enough for algae to live on",
+  "zone.t": "some faint light, too little for algae",
+  "zone.d": "no sunlight at all",
+  "zone.r1": "that needs at least about 1 percent of the light",
+  "zone.r2": "it lives on light",
+  "zone.r3": "grass grows only where light is plentiful",
+  "zone.r4": "the algae feed it with the help of light",
+  "zone.r5": "far above 1 percent",
+  "zone.r6": "a bloom needs light",
+  "zone.r7": "plenty of light, shallow water",
+  "zone.r8": "algae at work",
+  "zone.r9": "light to see by, not to live on",
+  "zone.r10": "there must be some light for shadows",
+  "zone.r11": "below 1 percent, above nothing",
+  "zone.r12": "dim by day, and not too far down",
+  "zone.r13": "that trick needs light from above",
+  "zone.r14": "the sun still counts, faintly",
+  "zone.r15": "between 200 and 1,000",
+  "zone.r16": "they cannot live here any longer",
+  "zone.r17": "no sunlight gets here",
+  "zone.r18": "no trace of the sun",
+  "zone.r19": "far below the last daylight",
+  "zone.r20": "food without the sun",
+  "zone.r21": "black all round",
+  "zone.r22": "the plain lies thousands of meters down",
+  "zone.r23": "eyes are of no use there",
+  "zone.r24": "below the last trace of light",
+  "zone.r25": "it lives on light",
+  "zone.r26": "far above 1 percent",
+  "zone.r27": "some daylight arrives, but too little for algae",
+  "zone.r28": "there is faint blue light and no red",
+  "zone.r29": "no daylight gets that deep",
+  "zone.r30": "far below the last daylight"
+ }
+}

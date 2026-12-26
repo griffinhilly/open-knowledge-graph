@@ -1,0 +1,164 @@
+{
+ "title": "Word order for weight",
+ "intro": "You are learning what changes when part of a sentence moves to the front. Sometimes the verb must move too.",
+ "errors": {
+  "distrusts-each-turn": {
+   "means": "You may be taking the usual order as the only one.",
+   "next": "Put the opening back. Is it a normal sentence? Then look at the verb."
+  },
+  "no-flip-after-never": {
+   "means": "You may have kept the usual order, which is right nearly everywhere else.",
+   "next": "Say it as a question: “had she seen it?” That order follows “never.”"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "flips-after-everything": {
+   "means": "You may have learned the rule for “never” too widely, or know it from German or Dutch.",
+   "next": "Look for a negative or limiting word in the opening. If there is none, keep the usual order."
+  },
+  "first-is-the-doer": {
+   "means": "That is a good guess in most sentences.",
+   "next": "Ask who fits the verb. “Him,” “them” and “me” are never the doers."
+  },
+  "changes-the-facts": {
+   "means": "You may be reading only the names.",
+   "next": "Say who does it, what is done and to whom."
+  }
+ },
+ "tasks": {
+  "something-at-the-front": {
+   "title": "Something at the front",
+   "about": "This checks that you can see when the helping verb must come before the subject."
+  },
+  "who-does-what-in-old-lines": {
+   "title": "Who does what?",
+   "about": "This checks that you can say who does what when the order is unusual."
+  },
+  "hand-the-word-on": {
+   "title": "Hand the word on",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A text of three sentences:\n“{a} {b}”",
+   "say": "Underline in each sentence what the reader knows already from the sentence before.\nNow turn the second and third sentences so that the known part comes first and the news comes last. For example:\n“{m}”\nRead both versions aloud. In which one do you have to search less?\nWrite two more sentences that go on in the same way.\nLast, when would you break this order on purpose?",
+   "watch": [
+    {
+     "see": "If each of your sentences begins with “it” or “they”:",
+     "means": "That works too, since a pronoun is the shortest known thing.",
+     "next": "Check that it is clear which thing is meant."
+    },
+    {
+     "see": "If a sentence cannot be turned without a strain:",
+     "means": "Not every sentence must be turned.",
+     "next": "Keep the usual order there, since it is mostly the best one."
+    },
+    {
+     "see": "If the facts change while you turn:",
+     "means": "This is easy to do: who built, and who lives there?",
+     "next": "List the facts before and after."
+    },
+    {
+     "see": "If you said that the first version is fine:",
+     "means": "It is right, only harder to follow in a long text.",
+     "next": "Try it with ten sentences."
+    }
+   ]
+  },
+  "one-turned-line": {
+   "title": "One turned line",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A scene: {s}.",
+   "say": "Write it in five or six sentences, all in the usual order.\nChoose the one moment that should weigh most, and turn that one sentence. For example:\n“{x}”\nRead it aloud. Does your voice slow down there?\nNow turn all the others too, and read again. What is lost?\nKeep the version you like best, and write one line about why.",
+   "watch": [
+    {
+     "see": "If you turned all your sentences:",
+     "means": "Then none stands out, and it sounds like an old poem.",
+     "next": "Keep one."
+    },
+    {
+     "see": "If the helping verb is missing after “never”:",
+     "means": "This is easy to forget.",
+     "next": "Say it as a question first: “had the hall been so quiet?”"
+    },
+    {
+     "see": "If your turned line sounds strange:",
+     "means": "It may need the line before it.",
+     "next": "Put the known thing into the sentence before."
+    },
+    {
+     "see": "If you turned nothing and got the weight with a short sentence:",
+     "means": "That is a good way of its own.",
+     "next": "Compare which of the two is louder."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "order": "Something has moved to the front: is the word order after it right? Tap one. Then tap the check mark.",
+  "order.k": "The opening and the word order after it fit together.",
+  "order.n": "After “never,” “hardly” or “only then,” the order is that of a question. This is inversion.",
+  "order.f": "After an ordinary time, place, object or reason, the order stays that of a statement.",
+  "order.w1": "After a place, a verb of moving may stand before a noun.",
+  "order.w2": "After a place, a verb of being or standing may come before a noun.",
+  "order.w3": "With a pronoun the subject comes first, also after a place.",
+  "order.w4": "“Little” means almost nothing here, so it works like “never.”",
+  "who.i1": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i1.why": "“The hounds” is the subject; the fox was put at the front.",
+  "who.i2": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i2.why": "“Him” can only be the one who is trusted.",
+  "who.i3": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i3.why": "“Sang” comes before the sons, who are the singers.",
+  "who.i4": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i4.why": "“My brother” is the subject, right before “has kept.”",
+  "who.i5": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i5.why": "“Did” stands before the subject: “the twins.”",
+  "who.i6": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i6.why": "“Them” cannot be the ones who fear.",
+  "who.i7": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i7.why": "“Gone” tells about both; both are the subject.",
+  "who.i8": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i8.why": "“Behind the queen” is the place; the boy walks.",
+  "who.i9": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i9.why": "“Me” is the one who was not asked.",
+  "who.i10": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i10.why": "The troll guards; the bridge is guarded.",
+  "who.i11": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i11.why": "“Did” stands before the subject: “the captain.”",
+  "who.i12": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i12.why": "The daughter comes; “hunter’s” only tells whose daughter.",
+  "who.i13": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i13.why": "“I” is the subject, before “have.”",
+  "who.i14": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i14.why": "The whole opening is the thing that was known.",
+  "who.i15": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i15.why": "“To the youngest” tells who gets it.",
+  "who.i16": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i16.why": "“After it” means “after the frog”; the cook runs.",
+  "who.i17": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i17.why": "“Had” stands before the subject: “the guest”; “hardly ... when”: one thing right after the other.",
+  "who.i18": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i18.why": "“Only” belongs to “the smallest knight,” who does the waking.",
+  "who.i19": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i19.why": "“The fish” stands right before the verb.",
+  "who.i20": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i20.why": "The cat sleeps; “baker’s” only tells whose cat.",
+  "who.i21": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i21.why": "“Little did he know” means that he did not know.",
+  "who.i22": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i22.why": "“Whom the crowd cheered” names the one who was fined.",
+  "who.i23": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i23.why": "“Only when”: not earlier than that.",
+  "who.i24": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i24.why": "“Red” tells about both; nothing is said about hiding or turning.",
+  "who.i25": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i25.why": "The verb “came” is needed twice and said once: “from the south came the birds.”",
+  "who.i26": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i26.why": "“The messenger” is the one who fears, or does not.",
+  "who.i27": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i27.why": "“Up” belongs to the flag, “down” to the rain.",
+  "who.i28": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i28.why": "“The song that the sailor sang” is the thing that was hated.",
+  "who.i29": "Which plain sentence says the same? Tap one. Then tap the check mark.",
+  "who.i29.why": "The owl flies; the mouse hears nothing."
+ }
+}

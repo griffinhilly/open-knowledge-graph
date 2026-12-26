@@ -1,0 +1,791 @@
+{
+ "topic": "kitchen-equipment-essentials",
+ "learner": "self",
+ "understand": {
+  "place": "a tool earns its place if it does something others cannot do nearly as well, and does it often",
+  "match": "the job decides the tool: how much, how hot, how wet, how long",
+  "pans": "nonstick: gentle heat, eggs and fish, never heated empty, no metal tools; steel and cast iron: strong heat, browning",
+  "thermometer": "the one small tool that shows whether meat is safe: safe inside temperatures, food thermometer in the thickest part, away from bone, while the food is still on the heat: poultry, also ground, 165°F (74°C); leftovers and casseroles 165°F (74°C); ground beef and pork 160°F (71°C); egg dishes 160°F (71°C); fish 145°F (63°C) or until it is opaque and flakes; whole cuts of beef, pork, veal and lamb 145°F (63°C), then 3 minutes of rest",
+  "home": "every kitchen is different: one pot can feed a family"
+ },
+ "can": {
+  "place": {
+   "claim": "transfer",
+   "does": "judges whether a tool earns its place in a certain kitchen"
+  },
+  "match": {
+   "claim": "recognize",
+   "does": "matches a cooking job with the pan or pot"
+  },
+  "kit": {
+   "claim": "produce",
+   "does": "chooses a small kit for a certain household and defends it"
+  },
+  "ad": {
+   "claim": "explain",
+   "does": "takes an advertisement for a kitchen tool apart"
+  }
+ },
+ "errors": {
+  "buys-the-single-use": {
+   "looks": "picks a tool for one rare job",
+   "suggests": "may be drawn by a clever gadget",
+   "next": "ask: how often, and what else could do it?"
+  },
+  "wrong-heat": {
+   "looks": "gives a tool a heat it does not stand",
+   "suggests": "may see only its shape",
+   "next": "ask: what is it made of, and how hot does it get?"
+  },
+  "wrong-tool": {
+   "looks": "takes a tool that does it badly",
+   "suggests": "may know the tool by its name only",
+   "next": "say the job in verbs: scoop, drain, turn, measure"
+  },
+  "thinks-a-tool-is-always-needed": {
+   "looks": "misses that something at hand does the job",
+   "suggests": "may think each recipe word needs its own tool",
+   "next": "ask: what is this tool doing, and what else in the kitchen does that?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "earns-its-place",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "place",
+    "groups": {
+     "g": "get it",
+     "h": "use what is there",
+     "b": "borrow or share it"
+    },
+    "items": [
+     {
+      "t": "They cook chicken every week and guess when it is done; a food thermometer costs little.",
+      "g": "g",
+      "e": {
+       "h": "thinks-a-tool-is-always-needed",
+       "b": "thinks-a-tool-is-always-needed"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "They boil pasta for six in a pot that holds two quarts.",
+      "g": "g",
+      "e": {
+       "h": "thinks-a-tool-is-always-needed",
+       "b": "thinks-a-tool-is-always-needed"
+      }
+     },
+     {
+      "t": "They cut everything on a china plate.",
+      "g": "g",
+      "e": {
+       "h": "thinks-a-tool-is-always-needed",
+       "b": "thinks-a-tool-is-always-needed"
+      }
+     },
+     {
+      "t": "They lift hot pans with a damp dish towel; there are no pot holders.",
+      "g": "g",
+      "e": {
+       "h": "thinks-a-tool-is-always-needed",
+       "b": "thinks-a-tool-is-always-needed"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "They bake every Sunday and guess flour with a coffee mug.",
+      "g": "g",
+      "e": {
+       "h": "thinks-a-tool-is-always-needed",
+       "b": "thinks-a-tool-is-always-needed"
+      }
+     },
+     {
+      "t": "They have one wobbly pan with a loose handle and cook in it daily.",
+      "g": "g",
+      "e": {
+       "h": "thinks-a-tool-is-always-needed",
+       "b": "thinks-a-tool-is-always-needed"
+      }
+     },
+     {
+      "t": "They fish potatoes out of boiling water with a fork; there is no slotted spoon.",
+      "g": "g",
+      "e": {
+       "h": "thinks-a-tool-is-always-needed",
+       "b": "thinks-a-tool-is-always-needed"
+      }
+     },
+     {
+      "t": "They stir soup with a plastic fork that melts at the edge.",
+      "g": "g",
+      "e": {
+       "h": "thinks-a-tool-is-always-needed",
+       "b": "thinks-a-tool-is-always-needed"
+      }
+     },
+     {
+      "t": "Four people eat leftovers daily, and there is not one box with a lid.",
+      "g": "g",
+      "e": {
+       "h": "thinks-a-tool-is-always-needed",
+       "b": "thinks-a-tool-is-always-needed"
+      }
+     },
+     {
+      "t": "They roast vegetables twice a week on a cracked glass plate.",
+      "g": "g",
+      "e": {
+       "h": "thinks-a-tool-is-always-needed",
+       "b": "thinks-a-tool-is-always-needed"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "They have no thermometer in a refrigerator that feels warm.",
+      "g": "g",
+      "e": {
+       "h": "thinks-a-tool-is-always-needed",
+       "b": "thinks-a-tool-is-always-needed"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "An egg slicer; there is a knife, and somebody who uses it well.",
+      "g": "h",
+      "e": {
+       "g": "buys-the-single-use",
+       "b": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A special pot for rice; they own a saucepan with a tight lid.",
+      "g": "h",
+      "e": {
+       "g": "buys-the-single-use",
+       "b": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A garlic peeler; two hands and a board do it.",
+      "g": "h",
+      "e": {
+       "g": "buys-the-single-use",
+       "b": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A machine for hot chocolate; they have a small pot and a whisk.",
+      "g": "h",
+      "e": {
+       "g": "buys-the-single-use",
+       "b": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A second set of measuring cups in a nicer color.",
+      "g": "h",
+      "e": {
+       "g": "buys-the-single-use",
+       "b": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A banana cutter; they eat bananas by hand.",
+      "g": "h",
+      "e": {
+       "g": "buys-the-single-use",
+       "b": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A tool for tearing cooked chicken; they own two forks.",
+      "g": "h",
+      "e": {
+       "g": "buys-the-single-use",
+       "b": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A pasta portion ring; they have a scale.",
+      "g": "h",
+      "e": {
+       "g": "buys-the-single-use",
+       "b": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A pot set of twelve; they own three pots they like.",
+      "g": "h",
+      "e": {
+       "g": "buys-the-single-use",
+       "b": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A salad cutter; a board and a knife are there.",
+      "g": "h",
+      "e": {
+       "g": "buys-the-single-use",
+       "b": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "An avocado tool; a spoon takes out the inside.",
+      "g": "h",
+      "e": {
+       "g": "buys-the-single-use",
+       "b": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A huge stockpot for one street party in June.",
+      "g": "b",
+      "e": {
+       "g": "buys-the-single-use",
+       "h": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A waffle iron for a single birthday.",
+      "g": "b",
+      "e": {
+       "g": "buys-the-single-use",
+       "h": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A cake pan in the shape of a nine, needed once.",
+      "g": "b",
+      "e": {
+       "g": "buys-the-single-use",
+       "h": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A pasta roller; they want to try it out for one evening.",
+      "g": "b",
+      "e": {
+       "g": "buys-the-single-use",
+       "h": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A cherry pitter for the one week when the tree is full.",
+      "g": "b",
+      "e": {
+       "g": "buys-the-single-use",
+       "h": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "Twenty more plates for a family reunion.",
+      "g": "b",
+      "e": {
+       "g": "buys-the-single-use",
+       "h": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "An ice cream maker for the last day of school.",
+      "g": "b",
+      "e": {
+       "g": "buys-the-single-use",
+       "h": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A fondue pot for New Year’s Eve.",
+      "g": "b",
+      "e": {
+       "g": "buys-the-single-use",
+       "h": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A giant sheet pan for the school fair.",
+      "g": "b",
+      "e": {
+       "g": "buys-the-single-use",
+       "h": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A cookie press, for one afternoon in December.",
+      "g": "b",
+      "e": {
+       "g": "buys-the-single-use",
+       "h": "buys-the-single-use"
+      }
+     },
+     {
+      "t": "A punch bowl for a wedding.",
+      "g": "b",
+      "e": {
+       "g": "buys-the-single-use",
+       "h": "buys-the-single-use"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "right-pan",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "match",
+    "groups": {
+     "n": "a nonstick pan, gentle heat",
+     "s": "a steel or cast iron pan",
+     "p": "a deep pot with a lid",
+     "o": "a sheet pan in the oven"
+    },
+    "items": [
+     {
+      "t": "scrambled eggs on low heat",
+      "g": "n",
+      "e": {
+       "s": "wrong-tool",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "a thin fish fillet that breaks easily",
+      "g": "n",
+      "e": {
+       "s": "wrong-tool",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "a cheese omelet, folded",
+      "g": "n",
+      "e": {
+       "s": "wrong-tool",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "crepes, one after the other",
+      "g": "n",
+      "e": {
+       "s": "wrong-tool",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "reheated rice cakes that would stick",
+      "g": "n",
+      "e": {
+       "s": "wrong-tool",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "a soft fried egg white with a firm yolk, under a lid",
+      "g": "n",
+      "e": {
+       "s": "wrong-tool",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "tofu so soft that it tears",
+      "g": "n",
+      "e": {
+       "s": "wrong-tool",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "small pancakes with little fat",
+      "g": "n",
+      "e": {
+       "s": "wrong-tool",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "a steak with a dark crust",
+      "g": "s",
+      "e": {
+       "n": "wrong-heat",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "chops, then a sauce from the brown bits",
+      "g": "s",
+      "e": {
+       "n": "wrong-heat",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "onions until they are deep brown, on fairly high heat",
+      "g": "s",
+      "e": {
+       "n": "wrong-heat",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "a pan that starts on the stove and ends in a hot oven",
+      "g": "s",
+      "e": {
+       "n": "wrong-heat",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "corn bread with a crisp edge",
+      "g": "s",
+      "e": {
+       "n": "wrong-heat",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "peppers with black spots, very hot",
+      "g": "s",
+      "e": {
+       "n": "wrong-heat",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "mushrooms, browned hard",
+      "g": "s",
+      "e": {
+       "n": "wrong-heat",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "flatbreads on a dry, very hot pan",
+      "g": "s",
+      "e": {
+       "n": "wrong-heat",
+       "p": "wrong-tool",
+       "o": "wrong-tool"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "pasta for five",
+      "g": "p",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "lentil soup",
+      "g": "p",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "corn on the cob",
+      "g": "p",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "stock from bones",
+      "g": "p",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "a stew for two evenings",
+      "g": "p",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "potatoes for a mash",
+      "g": "p",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "rice by the lid method",
+      "g": "p",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "beans that must boil hard for 30 minutes",
+      "g": "p",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "o": "wrong-tool"
+      }
+     },
+     {
+      "t": "roast carrots",
+      "g": "o",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "p": "wrong-tool"
+      }
+     },
+     {
+      "t": "two dozen cookies",
+      "g": "o",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "p": "wrong-tool"
+      }
+     },
+     {
+      "t": "chickpeas, spread out and baked crisp for half an hour",
+      "g": "o",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "p": "wrong-tool"
+      }
+     },
+     {
+      "t": "potato wedges",
+      "g": "o",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "p": "wrong-tool"
+      }
+     },
+     {
+      "t": "granola",
+      "g": "o",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "p": "wrong-tool"
+      }
+     },
+     {
+      "t": "a whole head of cauliflower in slices",
+      "g": "o",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "p": "wrong-tool"
+      }
+     },
+     {
+      "t": "toast for ten people",
+      "g": "o",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "p": "wrong-tool"
+      }
+     },
+     {
+      "t": "peppers and zucchini for eight people, all browned at once",
+      "g": "o",
+      "e": {
+       "n": "wrong-tool",
+       "s": "wrong-tool",
+       "p": "wrong-tool"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ten-things",
+   "can": "kit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "two students who cook noodles, eggs and vegetables",
+      "key": "knife, board, one pot with lid, one nonstick pan, colander, wooden spoon, spatula, measuring cup, boxes with lids, pot holders"
+     },
+     {
+      "who": "a family of six that cooks beans, rice and soup daily",
+      "key": "knife, board, big pot, pot with tight lid, skillet, ladle, slotted spoon, colander, boxes, pot holders"
+     },
+     {
+      "who": "a grandfather who bakes bread and roasts chicken",
+      "key": "knife, board, sheet pan, loaf pan, bowl, scale, food thermometer, oven thermometer, dry thick mitts, wire rack"
+     },
+     {
+      "who": "someone who uses a wheelchair and one hand, and likes salads and stews",
+      "key": "board with a rim or pins, knife that fits the hand, light pot with two handles, chopper with a pull, non-slip mat, big bowl, ladle, tongs, reachable boxes, pot holders"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "they start with an empty kitchen: {who}",
+   "ask": "ten things, no more: which? | beside each write two dishes it is for | now somebody takes three away: which can you do without, and how? | which one is there for safety, not for cooking? | compare: {key}",
+   "watch": [
+    {
+     "see": "If each thing has two dishes or more",
+     "means": "It has earned its place.",
+     "next": "Look for the one with only one dish."
+    },
+    {
+     "see": "If your list differs from the one given",
+     "means": "It should: people cook different things.",
+     "next": "Defend one choice aloud."
+    },
+    {
+     "see": "If there is no pot holder and no thermometer",
+     "means": "Tools for safety are easy to forget.",
+     "next": "What would you drop for them?"
+    },
+    {
+     "see": "If the list is full of machines",
+     "means": "A machine needs room, power and washing.",
+     "next": "Ask which hand tool does it too."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "the-advertisement",
+   "can": "ad",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ad": "“Professional 14-piece set. Cook like a star!”",
+      "key": "no word on what the pans are made of; pieces may count lids; skill is not in the box"
+     },
+     {
+      "ad": "“Nothing sticks, ever! Heat it as high as you like!”",
+      "key": "nonstick coatings break down above about 500°F (260°C); never heat them empty, use low to medium heat"
+     },
+     {
+      "ad": "“Slices eggs, apples and time! Only today half price!”",
+      "key": "a knife does it; “only today” wants you to hurry"
+     },
+     {
+      "ad": "“No more thermometer: our tongs feel when the chicken is done.”",
+      "key": "feeling does not show safety; 165°F (74°C) in the thickest part does"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "you read: {ad}",
+   "ask": "what is claimed? | what is not said? | what would you ask the seller? | which tool at home does this job already? | write an honest version of the advertisement in two sentences | compare: {key}",
+   "watch": [
+    {
+     "see": "If you found what is not said",
+     "means": "That is often the main thing.",
+     "next": "Look for the material and the size."
+    },
+    {
+     "see": "If you only said “a lie”",
+     "means": "Some of it may be true.",
+     "next": "Sort: true, open, false."
+    },
+    {
+     "see": "If you spotted the hurry",
+     "means": "“Only today” is there so that you do not compare.",
+     "next": "Wait a day."
+    },
+    {
+     "see": "If a safety claim is in it",
+     "means": "Those need proof.",
+     "next": "Which agency would know? The FDA, the CDC."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "using the tools": "heat and blades: with a grown-up",
+  "which brand": "no brands"
+ },
+ "lines": {
+  "place": "a small kitchen, little money. what do you advise?",
+  "place.g": "the job comes up often here, and nothing in this kitchen does it nearly as well",
+  "place.h": "something in this kitchen already does this job well",
+  "place.b": "the job is real but rare, and nothing at hand can do it",
+  "place.w1": "color and juice do not show it; only a thermometer shows 165°F (74°C)",
+  "place.w2": "heat goes through wet cloth at once",
+  "place.w3": "cracked glass can burst in the heat",
+  "place.w4": "it should show 40°F (4°C) or below",
+  "match": "which one does this job best? a grown-up cooks",
+  "match.n": "delicate food would stick elsewhere; the coating must not get very hot and is never heated empty",
+  "match.s": "it stands strong heat, browns well and leaves brown bits for a sauce",
+  "match.p": "much liquid needs depth, and a lid keeps the steam in",
+  "match.o": "the pieces lie side by side in one layer, and hot air reaches them",
+  "match.w1": "a nonstick pan must not be heated dry and very hot"
+ },
+ "sources": [
+  "https://www.poison.org/articles/teflon-flu",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
+  "pans and tools: page and general knowledge, from memory"
+ ]
+}

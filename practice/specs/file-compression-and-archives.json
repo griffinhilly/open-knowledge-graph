@@ -1,0 +1,765 @@
+{
+ "topic": "file-compression-and-archives",
+ "learner": "self",
+ "understand": {
+  "pattern": "lossless compression writes repeated patterns shorter; nothing is lost, and it can be undone exactly",
+  "limit": "where no pattern is left, nothing shrinks: JPG, MP3 and MP4 are compressed already",
+  "bundle": "an archive packs many files into one; packing and shrinking are two jobs",
+  "out": "extract the files before you work in them",
+  "lossy": "JPG and MP3 are smaller because something was left out: lossy"
+ },
+ "can": {
+  "shrink": {
+   "claim": "recognize",
+   "does": "predicts whether something shrinks"
+  },
+  "code": {
+   "claim": "produce",
+   "does": "writes a text shorter by a rule and brings it back"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "handles archives and sizes"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "shows why no method shrinks everything"
+  }
+ },
+ "errors": {
+  "thinks-nothing-shrinks": {
+   "looks": "overlooks the repetition",
+   "suggests": "it is not always seen at first sight",
+   "next": "look for equal words, lines or areas"
+  },
+  "thinks-all-shrinks": {
+   "looks": "expects each file to shrink a lot",
+   "suggests": "the word compress sounds like squeezing a sponge",
+   "next": "ask: what is repeated in it?"
+  },
+  "miscounts-the-size": {
+   "looks": "calculates the size wrongly",
+   "suggests": "part and whole are easy to swap",
+   "next": "write: before, after, and what is asked"
+  },
+  "trusts-the-package": {
+   "looks": "thinks an archive makes its content safe or private",
+   "suggests": "a ZIP is a box, not a lock and not a guard",
+   "next": "ask: who can open it, and what is in it?"
+  },
+  "thinks-something-is-lost": {
+   "looks": "thinks that a ZIP makes files worse",
+   "suggests": "that is so with JPG and MP3, not with ZIP",
+   "next": "ask: can it be brought back exactly?"
+  },
+  "works-inside-the-archive": {
+   "looks": "works on in the archive",
+   "suggests": "it looks like a folder",
+   "next": "ask: where does your change get saved?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "shrinks-or-not",
+   "can": "shrink",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "zip",
+    "groups": {
+     "a": "it shrinks a lot",
+     "b": "it hardly shrinks"
+    },
+    "items": [
+     {
+      "t": "A .txt file with the words of 200 songs, each with a refrain",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A .csv table: 10,000 lines, “rain, no” in most of them",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "An uncompressed picture (.bmp) of a white page with one small dot",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The text of a web page, with the same tags in every line",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A plain text of nothing but the letter a, a million times",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A log of a machine: date, time, “all is well”, for a year",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A long novel as plain text",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The code of a program, written as text",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A sound recording as .wav: ten minutes of perfect silence",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A list of all bus stops, each line beginning with “Bus stop, City of Lakeside”",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "An uncompressed picture of a chessboard, drawn on a computer",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A plain text file with the numbers from 1 to 100,000, one in each line",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "300 vacation photos as .jpg",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A film as .mp4",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A song as .mp3",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A ZIP file that you put into another ZIP file",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A file of random digits from rolling a thousand dice, already packed as tightly as possible",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A file that was encrypted, so that it looks like noise",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A .7z archive with old letters",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A photo of a meadow as .heic from a phone",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A recorded voice message as .m4a",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A .docx with one page of text and forty .jpg photos",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A .rar archive from a friend",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A video call saved as .webm",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A plain text file with the same recipe pasted into it fifty times",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "A .csv table with the temperature of every hour for ten years",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "A play as plain text, with the speaker’s name in front of each line",
+      "g": "a",
+      "e": {
+       "b": "thinks-nothing-shrinks"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "A music album as .flac",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "A .pptx talk made almost only of .jpg photos",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "Forty pictures from a website as .webp",
+      "g": "b",
+      "e": {
+       "a": "thinks-all-shrinks"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pack-count-unpack",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pack",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A folder has 80 MB. The ZIP file of it has 20 MB.",
+      "a": "to a quarter",
+      "no": {
+       "by a quarter": "miscounts-the-size",
+       "to a half": "miscounts-the-size"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A folder has 60 MB of texts and 200 MB of JPG photos. The texts shrink to a third, the photos not at all.",
+      "a": "220 MB",
+      "no": {
+       "87 MB": "thinks-all-shrinks",
+       "260 MB": "thinks-nothing-shrinks"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Your mail program takes 25 MB. You have 40 MB of JPG photos.",
+      "a": "no, it stays near 40 MB",
+      "no": {
+       "yes, a ZIP halves it": "thinks-all-shrinks",
+       "yes, a single file has no limit": "trusts-the-package"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A ZIP file holds an essay. You open the essay by a double-click inside the ZIP on Windows, write for an hour and press Save.",
+      "a": "the change may not get into the archive",
+      "no": {
+       "the essay gets shorter with every minute": "thinks-something-is-lost",
+       "nothing, a ZIP is a folder like any other": "works-inside-the-archive"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "On a Mac you double-click trip.zip.",
+      "a": "the files are extracted beside it",
+      "no": {
+       "you only look into it; nothing is extracted": "works-inside-the-archive",
+       "the ZIP file is deleted": "thinks-something-is-lost"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A text is zipped and extracted again. You compare it with the first one.",
+      "a": "the same, letter by letter",
+      "no": {
+       "a few letters are missing": "thinks-something-is-lost",
+       "the same words, but the bold ones are plain": "thinks-something-is-lost"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A photo is saved as a JPG at low quality, then turned back into an uncompressed picture.",
+      "a": "no, left-out detail does not come back",
+      "no": {
+       "yes, letter by letter": "thinks-all-shrinks",
+       "yes, if it is large again": "miscounts-the-size"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You must hand in twelve drawings, but the page takes only one file.",
+      "a": "it makes one file out of twelve",
+      "no": {
+       "it makes the drawings sharper": "thinks-something-is-lost",
+       "it hides the names of the drawings": "trusts-the-package"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A stranger sends “prize.zip”. A friend says: “A ZIP is only a folder, open it.”",
+      "a": "a dangerous program can lie inside",
+      "no": {
+       "ZIP files are always too large": "miscounts-the-size",
+       "folders can hold no files from strangers": "works-inside-the-archive"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Windows 11 shows an archive ending in .7z. In 2020 people needed an extra program for it.",
+      "a": "Windows opens ZIP, RAR, 7z and TAR itself",
+      "no": {
+       "Windows opens only ZIP": "works-inside-the-archive",
+       ".7z files are damaged ZIP files": "trusts-the-package"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A ZIP file with a password arrives. The password stands in the same email.",
+      "a": "little: who reads the email has both",
+      "no": {
+       "much, a password is a password": "trusts-the-package",
+       "it makes the file smaller": "miscounts-the-size"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A normal ZIP file without a password lies on a shared computer.",
+      "a": "everybody who can open it",
+      "no": {
+       "only who has made it": "trusts-the-package",
+       "nobody, the text is scrambled": "trusts-the-package"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A .tar file holds 30 files and is as large as all of them together, or a bit larger.",
+      "a": "packed, not compressed",
+      "no": {
+       "compressed, but badly": "thinks-all-shrinks",
+       "lost nothing and halved it": "miscounts-the-size"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You zip a 3 KB file. The ZIP file has 3.1 KB.",
+      "a": "the archive adds a list of its own",
+      "no": {
+       "the text has been written twice": "miscounts-the-size",
+       "something went wrong, do it once more": "thinks-all-shrinks"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The line “wwwwwwwwbbbb” is written as “8w4b”.",
+      "a": "wwwwwbbbw",
+      "no": {
+       "wwwwwbbb": "miscounts-the-size",
+       "wbwbwbwbw": "miscounts-the-size"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The rule: write how often, then the letter. The line is “wbwbwb”.",
+      "a": "1w1b1w1b1w1b",
+      "no": {
+       "3w3b": "miscounts-the-size",
+       "6wb": "miscounts-the-size"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In a text, “the” is replaced by 1 and “ferry” by 2. You get: “1 2 leaves 1 pier.”",
+      "a": "the list: 1 = the, 2 = ferry",
+      "no": {
+       "the length of the ferry": "miscounts-the-size",
+       "nothing, one can guess it": "thinks-something-is-lost"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You extract an archive. The drive says: “Not enough room.” The archive has 2 GB, and 3 GB are free.",
+      "a": "the unpacked files need more than 2 GB",
+      "no": {
+       "the archive is locked": "trusts-the-package",
+       "extracting always needs exactly half": "miscounts-the-size"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "After extracting there are trip.zip and the folder trip.",
+      "a": "the one in the folder",
+      "no": {
+       "the one in the ZIP file": "works-inside-the-archive",
+       "either, they are linked": "works-inside-the-archive"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A text shrinks from 100 KB to 30 KB. Somebody zips the ZIP file and hopes for 9 KB.",
+      "a": "30 KB",
+      "no": {
+       "9 KB": "thinks-all-shrinks",
+       "60 KB": "miscounts-the-size"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A drawing of a flag with three wide stripes, and a photo of a forest. Both have the same number of points and no compression.",
+      "a": "the flag",
+      "no": {
+       "the forest, it has more green": "thinks-all-shrinks",
+       "both alike, they have the same size": "miscounts-the-size"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A page offers a song as WAV (40 MB) and as FLAC (22 MB, lossless).",
+      "a": "nothing",
+      "no": {
+       "FLAC sounds thinner": "thinks-something-is-lost",
+       "FLAC is half as long": "miscounts-the-size"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The connection moves 2 MB in a second. The folder has 120 MB, its ZIP file 30 MB.",
+      "a": "45 seconds",
+      "no": {
+       "15 seconds": "miscounts-the-size",
+       "90 seconds": "miscounts-the-size"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A help forum says: “Delete what you do not need, or zip it. A ZIP of your photos will empty your phone.”",
+      "a": "the ZIP of the photos",
+      "no": {
+       "the deleting": "thinks-something-is-lost",
+       "both parts": "thinks-nothing-shrinks"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "shorter-and-back",
+   "can": "code",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "We will row, row, row the boat, the old boat, the old red boat, and we will row the red boat home.",
+      "h": "row, boat, red, we will"
+     },
+     {
+      "t": "If it rains, it rains; if it snows, it snows; and if it rains and snows, it is what it is.",
+      "h": "if it, rains, snows, it is"
+     },
+     {
+      "t": "The cat sat on the mat, the rat sat on the cat, the bat sat on the rat, and the mat sat still.",
+      "h": "sat on the, the, mat, rat"
+     },
+     {
+      "t": "No dog, no cat, no cow, no hen: no dog barks, no cat purrs, no cow moos, no hen clucks.",
+      "h": "no dog, no cat, no cow, no hen"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "copy this:\n“{t}” | count its characters, spaces included",
+   "ask": "look for pieces that come more than once; hints: {h} | give each a sign that does not occur in the text, such as 1, 2, 3 | write the text with the signs, and the list of signs below it | count again: text and list together | is it shorter? if not, which sign did not pay? | test: a partner, or you tomorrow, brings the text back only from your sheet: is every comma there? | what must be true for this to be called lossless?",
+   "watch": [
+    {
+     "see": "forgets the list in the count",
+     "means": "the reader needs it too",
+     "next": "add it; some signs do not pay then"
+    },
+    {
+     "see": "replaces a long word that comes only once",
+     "means": "then it stands in the list, and nothing is saved",
+     "next": "how often must a word of five letters come to pay?"
+    },
+    {
+     "see": "leaves out commas to save room",
+     "means": "that is lossy: it does not come back",
+     "next": "say what the reader would miss"
+    },
+    {
+     "see": "replaces whole phrases",
+     "means": "clever: longer pieces save more",
+     "next": "try a sign inside another sign"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-machine-that-shrinks-everything",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "My machine makes every text of 3 letters into one of 2 letters, and always brings it back.",
+      "a": "with the letters a and b there are 8 texts of three letters: aaa, aab ... and only 4 of two; so two different ones get the same short form, and nobody can tell them apart afterward"
+     },
+     {
+      "c": "My machine makes every file one bit shorter. So I use it again and again until one bit is left.",
+      "a": "then one bit, 0 or 1, would have to stand for every file in the world: only two can be told apart"
+     },
+     {
+      "c": "My machine shortens many texts and makes none longer.",
+      "a": "the short places are taken by the shortened ones; some others must move to longer ones: each lossless method makes some files longer"
+     },
+     {
+      "c": "I zipped my photos five times. If it does not help, five times was too few.",
+      "a": "after the first time hardly any pattern is left, and each ZIP adds a list of its own: it grows a little"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "somebody claims: “{c}” | nothing may be lost",
+   "ask": "try it small: write down all texts of three letters that you can make with a and b | how many of two letters are there? | give each long one a short one: where does it fail? | compare: {a} | say the reason in two sentences to somebody who believes the claim | why do ZIP files help all the same? what have the files that we use in common?",
+   "watch": [
+    {
+     "see": "says only: that is impossible",
+     "means": "right, but not yet a reason",
+     "next": "count the short forms"
+    },
+    {
+     "see": "finds a text that does get shorter",
+     "means": "of course: some do",
+     "next": "the claim says every"
+    },
+    {
+     "see": "says that one could leave something out",
+     "means": "then it is lossy, and the claim falls",
+     "next": "where is that good enough? photos, sound"
+    },
+    {
+     "see": "asks why real files shrink",
+     "means": "the best question",
+     "next": "texts, tables and pictures are full of repetition; random ones are not"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "extensions": "file-types-and-extensions",
+  "sending large files": "email-composition-and-sending",
+  "numbers with units": "no generator; see the report"
+ },
+ "jobs": {
+  "counterexample": "the-machine-that-shrinks-everything (short proof)",
+  "find the error": "pack-count-unpack",
+  "new use": "shorter-and-back",
+  "produce": "shorter-and-back"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5",
+  "https://support.apple.com/guide/mac-help/zip-and-unzip-files-and-folders-on-mac-mchlp2528/mac"
+ ],
+ "lines": {
+  "zip": "put into a ZIP file, what happens to its size?",
+  "zip.a": "there is much repetition that can be written shorter",
+  "zip.b": "little or no repetition is left to write shorter",
+  "zip.w1": "refrains and common words come again and again",
+  "zip.w2": "the same words in line after line",
+  "zip.w3": "nearly every point is white",
+  "zip.w4": "the tags are repeated",
+  "zip.w5": "a million times a: that is the whole content",
+  "zip.w6": "only a few digits change",
+  "zip.w7": "the words the, and, she stand on every page",
+  "zip.w8": "the same names and signs all through",
+  "zip.w9": "the same value over and over",
+  "zip.w10": "the beginning is the same everywhere",
+  "zip.w11": "two colors in a regular pattern",
+  "zip.w12": "neighboring lines are almost the same",
+  "zip.w13": "JPG has used up the repetition already",
+  "zip.w14": "the film format has compressed it already",
+  "zip.w15": "it was made small when it became an MP3",
+  "zip.w16": "the first packing has used up the repetition",
+  "zip.w17": "chance has no pattern",
+  "zip.w18": "good encryption leaves no visible pattern",
+  "zip.w19": "it is compressed already",
+  "zip.w20": "the phone has compressed it already",
+  "zip.w21": "this format compresses sound",
+  "zip.w22": "the photos make up nearly all of it; and a .docx is packed inside already",
+  "zip.w23": "RAR is an archive that compresses",
+  "zip.w24": "video formats compress by themselves",
+  "pack.i1": "to what part of its size has it shrunk?",
+  "pack.i1.why": "20 of 80 is a quarter; three quarters are saved",
+  "pack.i2": "how large is the ZIP file, about?",
+  "pack.i2.why": "20 for the texts and 200 for the photos",
+  "pack.i3": "does a ZIP file solve it?",
+  "pack.i3.why": "photos hardly shrink; share a link, or send fewer",
+  "pack.i4": "what can go wrong?",
+  "pack.i4.why": "extract it first: right-click, Extract All",
+  "pack.i5": "what happens, by Apple’s guide?",
+  "pack.i5.why": "the unpacked item appears in the same folder, and the .zip stays until you delete it",
+  "pack.i6": "what do you find?",
+  "pack.i6.why": "ZIP is lossless",
+  "pack.i7": "is it the first photo again?",
+  "pack.i7.why": "JPG is lossy; larger is not better",
+  "pack.i8": "what does an archive do for you here?",
+  "pack.i8.why": "packing together is useful even when nothing shrinks",
+  "pack.i9": "what does the friend overlook?",
+  "pack.i9.why": "the box says nothing about its content",
+  "pack.i10": "what does the help page say for version 24H2?",
+  "pack.i10.why": "systems change: look it up for yours",
+  "pack.i11": "what is the lock worth?",
+  "pack.i11.why": "tell the password in another way",
+  "pack.i12": "who can read what is in it?",
+  "pack.i12.why": "compressed is not encrypted",
+  "pack.i13": "what has TAR done?",
+  "pack.i13.why": "TAR only bundles; .tar.gz is bundled and then compressed",
+  "pack.i14": "how can that be?",
+  "pack.i14.why": "name, date and size are noted too; with small files you see it",
+  "pack.i15": "how does “5w3b1w” read when written out?",
+  "pack.i15.why": "five w, three b, one w",
+  "pack.i16": "what does the rule make of it?",
+  "pack.i16.why": "the result is twice as long: the rule fits runs, not changes; another rule, “3 times wb”, would be short",
+  "pack.i17": "what must go along with it?",
+  "pack.i17.why": "without the list nobody can bring it back",
+  "pack.i18": "why is it not enough?",
+  "pack.i18.why": "the files grow back to full size, and the archive stays there too",
+  "pack.i19": "which one do you change when you mend a text?",
+  "pack.i19.why": "the ZIP file still holds the old text; pack again before you send it on",
+  "pack.i20": "what comes out, about?",
+  "pack.i20.why": "no pattern is left after the first time",
+  "pack.i21": "which one shrinks more in a ZIP file?",
+  "pack.i21.why": "whole rows of the flag are the same",
+  "pack.i22": "what is different in the sound?",
+  "pack.i22.why": "lossless: it can be brought back exactly",
+  "pack.i23": "how much time does the ZIP file save?",
+  "pack.i23.why": "60 seconds against 15",
+  "pack.i24": "which part is wrong?",
+  "pack.i24.why": "photos hardly shrink, and as long as the old ones stay you need even more room",
+  "zip.x1": "After the first recipe, everything is repetition.",
+  "zip.x2": "The same few numbers come again and again.",
+  "zip.x3": "The same names and common words come on every page.",
+  "zip.x4": "FLAC has already written the sound shorter.",
+  "zip.x5": "A .pptx is packed already, and so are the photos.",
+  "zip.x6": "WebP is a picture format that compresses."
+ }
+}

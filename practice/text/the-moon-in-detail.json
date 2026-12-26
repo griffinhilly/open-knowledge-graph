@@ -1,0 +1,206 @@
+{
+ "title": "The Moon",
+ "intro": "You are learning what the Moon is like, why we see one side and how the Moon makes the tides.",
+ "errors": {
+  "mixes-up-the-causes": {
+   "means": "You may be naming another cause, since all of them have shaped the Moon.",
+   "next": "Ask whether it was a hit, lava, missing air or gravity."
+  },
+  "thinks-it-does-not-turn": {
+   "means": "You may think the Moon does not turn, since we always see the same side.",
+   "next": "Walk a marked cup round a plate and watch the mark."
+  },
+  "thinks-the-far-side-is-dark": {
+   "means": "The phrase “dark side” may suggest that the far side is always dark.",
+   "next": "Ask where the Sun is at new moon."
+  },
+  "thinks-tides-need-the-near-side-only": {
+   "means": "You may expect one bulge of sea only, toward the Moon.",
+   "next": "Ask which part is pulled least."
+  },
+  "mixes-up-tides-and-water": {
+   "means": "You may be giving tides another cause, such as waves or wind.",
+   "next": "Ask what comes twice a day and about 50 minutes later each day."
+  },
+  "slips-in-the-numbers": {
+   "means": "A size, distance or time has slipped, as these numbers are far beyond daily life.",
+   "next": "Count in Earths."
+  },
+  "says-more-than-is-known": {
+   "means": "You may be taking a strong idea as finished, or a weak one as equal to it.",
+   "next": "Ask what it explains and what it does not."
+  }
+ },
+ "tasks": {
+  "what-made-it-so": {
+   "title": "What made it so?",
+   "about": "This checks that you can link a feature of the Moon or the tides to its cause."
+  },
+  "explain-the-moon": {
+   "title": "Explain the Moon",
+   "about": "This checks that you can explain the same side, the tides and the origin, and find a wrong step."
+  },
+  "same-side-model": {
+   "title": "The same side",
+   "materials": "a plate, a cup, a strip of tape or a sticker, a table",
+   "setup": "The plate is the Earth and the cup is the Moon.\nPut a mark on one side of the cup.",
+   "say": "1. Guess: does the Moon turn?\n2. Move the cup slowly round the plate. This time {m}.\n3. At four places, write which wall the mark faces.\n4. How often has the cup turned? What would someone on the plate see?\n5. Compare: {s}.\n6. Which way of moving fits what we see?\n7. Think of a lamp as the Sun. When is the far side lit?",
+   "watch": [
+    {
+     "see": "If you say that the mark faces the plate, so the cup did not turn:",
+     "means": "You are looking from the plate.",
+     "next": "Look from the wall and ask where the mark pointed at each stop."
+    },
+    {
+     "see": "If you turn the cup faster than you move it:",
+     "means": "That is another case.",
+     "next": "Note it, then try once round and once turned."
+    },
+    {
+     "see": "If you find a moment in which the far side is lit:",
+     "means": "The words “dark side” have lost their magic.",
+     "next": "Explain it to somebody."
+    },
+    {
+     "see": "If you miss the tides in this model:",
+     "means": "You see its limits.",
+     "next": "Name two more things it leaves out."
+    }
+   ],
+   "safety": "Never look at the Sun, not through dark glasses, binoculars or a telescope either. The model does not need it.",
+   "values": {
+    "the mark always looks at the plate": "the mark always looks at the plate",
+    "the mark always looks at the same wall": "the mark always looks at the same wall",
+    "the cup turns twice in one round": "the cup turns twice in one round",
+    "the mark points in turn to all four walls: one turn in one round; from the plate one sees one side only": "the mark points to all four walls in turn, so it turned once in one round, and from the plate one sees one side only",
+    "no turn at all; from the plate one sees all sides, one after the other": "there is no turn at all, and from the plate one sees all sides, one after the other",
+    "from the plate one sees all sides": "from the plate one sees all sides"
+   }
+  },
+  "true-to-scale": {
+   "title": "True to scale",
+   "materials": "paper, pencil, ruler, tape",
+   "setup": "The Earth is a circle of {e}.",
+   "say": "1. Guess how large the Moon is and how far away. Mark it on a paper strip.\n2. Draw the Moon, {m} across, at {d}.\n3. How far off was your guess?\n4. The space station flies 400 kilometers up, and the Earth is 12,756 across. How thin is that gap?\n5. What did a picture in a book change, and why?\n6. Caption your model, adding that {s}.",
+   "watch": [
+    {
+     "see": "If your guess was much too near:",
+     "means": "Pictures in books have taught you so.",
+     "next": "Count 30 Earths in a row."
+    },
+    {
+     "see": "If you say that the book is wrong:",
+     "means": "That is half true, since it had to fit on a page.",
+     "next": "Write what a fair caption would say."
+    },
+    {
+     "see": "If the gap for the space station is about as thin as a thick pencil line:",
+     "means": "You have it right.",
+     "next": "Compare it with the way to the Moon."
+    },
+    {
+     "see": "If you ask how long a trip takes:",
+     "means": "That is a good question, and Apollo needed about three days.",
+     "next": "Work out the average speed."
+    }
+   ],
+   "values": {
+    "2 centimeters": "2 centimeters",
+    "4 centimeters": "4 centimeters",
+    "half a centimeter": "half a centimeter",
+    "a little over 1 centimeter": "a little over 1 centimeter",
+    "60 centimeters": "60 centimeters",
+    "1 meter 20": "1.2 meters",
+    "the Sun would be about 2 meters wide and 235 meters away": "the Sun would be about 2 meters wide and 235 meters away",
+    "the Sun would be a little over 4 meters wide and 470 meters away": "the Sun would be a little over 4 meters wide and 470 meters away"
+   }
+  }
+ },
+ "lines": {
+  "mooncause": "What is the main cause of this? Tap one. Then tap the check mark.",
+  "mooncause.h": "Stones from space struck it, large and small.",
+  "mooncause.l": "Melted rock came up and hardened.",
+  "mooncause.a": "There is nothing to blow, burn, carry sound or keep warm.",
+  "mooncause.g": "The Earth and the Moon pull on each other.",
+  "mooncause.w1": "These round pits are craters left by hits long ago.",
+  "mooncause.w2": "The rays are stuff thrown out when a stone struck.",
+  "mooncause.w3": "Countless small hits ground up the stone.",
+  "mooncause.w4": "A second stone struck after the first.",
+  "mooncause.w5": "The ground sprang back after a very hard hit.",
+  "mooncause.w6": "The heat of a hit melted stone into glass beads.",
+  "mooncause.w7": "The dark plains, called maria, are old lava.",
+  "mooncause.w8": "Lava covered older craters, so this surface is younger.",
+  "mooncause.w9": "This dark, heavy rock, basalt, came from melted rock.",
+  "mooncause.w10": "These channels once carried streams of lava.",
+  "mooncause.w11": "Lava flooded the crater from below.",
+  "mooncause.w12": "Melted rock got through more easily where the crust is thinner.",
+  "mooncause.w13": "With no wind or rain, nothing wipes the prints away.",
+  "mooncause.w14": "With no air to spread the light, the sky stays black.",
+  "mooncause.w15": "With no air, nothing slows the feather.",
+  "mooncause.w16": "With no air to even out the heat, and a very long day, it swings widely.",
+  "mooncause.w17": "Sound needs air to travel.",
+  "mooncause.w18": "With no air, small stones do not burn up on the way.",
+  "mooncause.w19": "The Moon's gravity raises the tides.",
+  "mooncause.w20": "The Earth's pull slowed the Moon until one turn took as long as one round.",
+  "mooncause.w21": "The Earth's gravity holds the Moon in its orbit.",
+  "mooncause.w22": "The bulges of the sea pull the Moon forward a little.",
+  "mooncause.w23": "The tides slow the turning Earth.",
+  "mooncause.w24": "The Moon's gravity stretches even rock a little.",
+  "moon.i1": "How many Earths fit in a row between them? Tap one. Then tap the check mark.",
+  "moon.i1.why": "The sum is 384,400 divided by 12,756, which is about 30.",
+  "moon.i2": "How far away must the Moon be? Tap one. Then tap the check mark.",
+  "moon.i2.why": "The sum is 30 times 4, which is 120 centimeters.",
+  "moon.i3": "Do they fit in between? Tap one. Then tap the check mark.",
+  "moon.i3.why": "The saying that they all fit is true only for part of the month.",
+  "moon.i4": "What is right? Tap one. Then tap the check mark.",
+  "moon.i4.why": "Without turning, the Moon would show us all its sides during a month.",
+  "moon.i5": "What would we see? Tap one. Then tap the check mark.",
+  "moon.i5.why": "Only one turn for each round keeps one side toward us.",
+  "moon.i6": "What about the far side then? Tap one. Then tap the check mark.",
+  "moon.i6.why": "The Sun is behind the Moon then, as seen from here.",
+  "moon.i7": "What does the Earth do in the sky there? Tap one. Then tap the check mark.",
+  "moon.i7.why": "The same side always looks at the Earth, though the Sun does rise and set there.",
+  "moon.i8": "When is the next one, at most coasts? Tap one. Then tap the check mark.",
+  "moon.i8.why": "Two bulges give two high tides a day, a little over 12 hours apart.",
+  "moon.i9": "When about will the matching one come tomorrow? Tap one. Then tap the check mark.",
+  "moon.i9.why": "The Moon has moved on, and the Earth needs about 50 minutes more to catch up.",
+  "moon.i10": "Why? Tap one. Then tap the check mark.",
+  "moon.i10.why": "The solid Earth is pulled more than the far water, which is left a little behind.",
+  "moon.i11": "What is the reason? Tap one. Then tap the check mark.",
+  "moon.i11.why": "These high tides are spring tides, and at half moon the pulls work across each other.",
+  "moon.i12": "Why? Tap one. Then tap the check mark.",
+  "moon.i12.why": "Tides come from the difference between near and far side, which fades quickly with distance.",
+  "moon.i13": "What is wrong with this model? Tap one. Then tap the check mark.",
+  "moon.i13.why": "Gravity pulls on all matter, a magnet hardly on water, and the second bulge would be missing.",
+  "moon.i14": "What follows about their ages? Tap one. Then tap the check mark.",
+  "moon.i14.why": "A surface that has lain open longer has been struck more often.",
+  "moon.i15": "Which crater is younger? Tap one. Then tap the check mark.",
+  "moon.i15.why": "What lies on top came later.",
+  "moon.i16": "Why has the Moon kept so many? Tap one. Then tap the check mark.",
+  "moon.i16.why": "The Earth was struck too, but here the traces wear away.",
+  "moon.i17": "How should this be put today? Tap one. Then tap the check mark.",
+  "moon.i17.why": "Probes found ice in cold places near the poles.",
+  "moon.i18": "How far is that in 1,000 years? Tap one. Then tap the check mark.",
+  "moon.i18.why": "The sum is 1,500 inches divided by 12, which is 125 feet.",
+  "moon.i19": "What does it weigh there? Tap one. Then tap the check mark.",
+  "moon.i19.why": "The sum is 30 divided by 6, while the amount of stone stays the same.",
+  "moon.i20": "Which idea fits both facts? Tap one. Then tap the check mark.",
+  "moon.i20.why": "The outer parts, poor in iron, were thrown out, and the iron stayed mostly with the Earth.",
+  "moon.i21": "What is the best reply? Tap one. Then tap the check mark.",
+  "moon.i21.why": "The crash explains more traces than its rivals, though some details do not fit yet.",
+  "moon.i22": "Which step goes wrong? Tap one. Then tap the check mark.",
+  "moon.i22.why": "A pond is so small that the pull is nearly the same at both ends.",
+  "moon.i23": "When is the next sunrise there? Tap one. Then tap the check mark.",
+  "moon.i23.why": "The Moon turns slowly, so about two weeks of sunshine are followed by two weeks of night.",
+  "moon.i24": "Where do the other two days come from? Tap one. Then tap the check mark.",
+  "moon.i24.why": "The Sun stands in another direction by then, so the Moon has farther to go.",
+  "mooncause.w25": "A very large body struck there long ago and left this basin.",
+  "mooncause.w26": "Hits broke the rock, and their force and heat joined the pieces.",
+  "mooncause.w27": "Melted rock came up slowly here and built the domes.",
+  "mooncause.w28": "A stream of lava ran out from under its hard crust and left the tunnel.",
+  "mooncause.w29": "With no wind, nothing can spread a flag.",
+  "mooncause.w30": "With almost no air pressing on it, water cannot stay liquid.",
+  "mooncause.w31": "The Earth pulls harder on the near side than on the far side.",
+  "mooncause.w32": "The Moon pulls on the Earth too, so both circle one shared point."
+ }
+}

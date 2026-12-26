@@ -1,0 +1,797 @@
+{
+ "topic": "creative-leftover-cooking",
+ "learner": "self",
+ "understand": {
+  "idea": "a leftover is an ingredient that is already cooked",
+  "pattern": "something filling, something with protein, a vegetable, a sauce",
+  "first": "before the idea comes the clock: how long was it warm, how many days was it cold? 2 hours, 3 to 4 days",
+  "heat": "hot dishes from leftovers: 165°F (74°C) all through, steaming; soups and sauces to a boil; heated once",
+  "rice": "cooked rice goes into the cold within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F); eat it within a day and heat it once, steaming all through (UK advice); the US rule for leftovers is 3 to 4 days; out too long: throw it out, since heating again does not destroy the poison"
+ },
+ "can": {
+  "clock": {
+   "claim": "transfer",
+   "does": "checks leftovers before planning with them"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "finds the part that turns leftovers into a meal"
+  },
+  "invent": {
+   "claim": "produce",
+   "does": "plans a new dish from three leftovers and names its safe number"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "settles a quarrel about old food with reasons"
+  }
+ },
+ "errors": {
+  "idea-before-clock": {
+   "looks": "plans a dish with food that must go",
+   "suggests": "may be led by the recipe",
+   "next": "ask first: how long was it warm, and since when is it cold?"
+  },
+  "fears-leftovers": {
+   "looks": "throws out food that is fine",
+   "suggests": "may count each leftover as old",
+   "next": "write down the hours and the days; compare them with 2 and 4"
+  },
+  "sees-only-what-it-was": {
+   "looks": "sees the old meal and not a use",
+   "suggests": "may think a leftover belongs to its first dish",
+   "next": "say what it is without its old name: soft, dry, crunchy, salty"
+  },
+  "misses-the-gap": {
+   "looks": "names something the dish has already",
+   "suggests": "may not look at the parts one by one",
+   "next": "cover the names: filling, protein, vegetable, sauce; which box is empty?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "clock-first",
+   "can": "clock",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "clock",
+    "groups": {
+     "c": "use it, cold or hot",
+     "f": "use it today or freeze it today",
+     "o": "throw it out"
+    },
+    "items": [
+     {
+      "t": "Roast vegetables from Wednesday evening, boxed at once.",
+      "g": "c",
+      "e": {
+       "f": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Rice cooked this morning, in the cold after 40 minutes.",
+      "g": "c",
+      "e": {
+       "f": "wrong-group",
+       "o": "fears-leftovers"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Boiled potatoes, cooked Tuesday, always cold.",
+      "g": "c",
+      "e": {
+       "f": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Chickpeas from a can opened Wednesday, in a box with a lid.",
+      "g": "c",
+      "e": {
+       "f": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Cooked chicken from Wednesday, in the refrigerator an hour after dinner.",
+      "g": "c",
+      "e": {
+       "f": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Lentil salad, made this morning, kept cold.",
+      "g": "c",
+      "e": {
+       "f": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Half a pan of vegetable lasagna from Tuesday evening, covered, cold within the hour.",
+      "g": "c",
+      "e": {
+       "f": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Pasta without sauce, cooked Wednesday, chilled at once.",
+      "g": "c",
+      "e": {
+       "f": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Boiled eggs from Monday, in their shells.",
+      "g": "c",
+      "e": {
+       "f": "wrong-group",
+       "o": "fears-leftovers"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Baked tofu, two days old, in a closed box.",
+      "g": "c",
+      "e": {
+       "f": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Corn, cut from last night’s cobs, cold within an hour.",
+      "g": "c",
+      "e": {
+       "f": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Beef stew, cooked Sunday evening, always cold.",
+      "g": "f",
+      "e": {
+       "c": "wrong-group",
+       "o": "fears-leftovers"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Turkey, four days in the refrigerator, put away hot from the oven.",
+      "g": "f",
+      "e": {
+       "c": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Bean soup with a label: eat by Thursday.",
+      "g": "f",
+      "e": {
+       "c": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Mashed potatoes, cold all the time; tomorrow would be day five.",
+      "g": "f",
+      "e": {
+       "c": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Tomato sauce from Sunday’s pizza, in a closed jar in the refrigerator.",
+      "g": "f",
+      "e": {
+       "c": "wrong-group",
+       "o": "fears-leftovers"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Cooked carrots, 96 hours at 38°F.",
+      "g": "f",
+      "e": {
+       "c": "wrong-group",
+       "o": "fears-leftovers"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Quinoa: cooked on the 5th, cold within the hour; today is the 9th.",
+      "g": "f",
+      "e": {
+       "c": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Pumpkin curry, made the day before Monday, never left out.",
+      "g": "f",
+      "e": {
+       "c": "wrong-group",
+       "o": "fears-leftovers"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Pulled jackfruit; yesterday it was three days old, and it is still cold.",
+      "g": "f",
+      "e": {
+       "c": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Baked fish, chilled at once; the cook wrote on the lid: last day today.",
+      "g": "f",
+      "e": {
+       "c": "wrong-group",
+       "o": "fears-leftovers"
+      }
+     },
+     {
+      "t": "Rice from last night, on the stove until breakfast.",
+      "g": "o",
+      "e": {
+       "c": "idea-before-clock",
+       "f": "idea-before-clock"
+      }
+     },
+     {
+      "t": "Chicken from Wednesday; it stood on the table from six to eleven.",
+      "g": "o",
+      "e": {
+       "c": "idea-before-clock",
+       "f": "idea-before-clock"
+      }
+     },
+     {
+      "t": "Pizza from last night, in its box on the couch.",
+      "g": "o",
+      "e": {
+       "c": "idea-before-clock",
+       "f": "idea-before-clock"
+      }
+     },
+     {
+      "t": "Noodles with egg sauce from last Thursday, always cold.",
+      "g": "o",
+      "e": {
+       "c": "idea-before-clock",
+       "f": "idea-before-clock"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Vegetable stew, two weeks old, for a new pie.",
+      "g": "o",
+      "e": {
+       "c": "idea-before-clock",
+       "f": "idea-before-clock"
+      }
+     },
+     {
+      "t": "Cooked beans, out all night; the plan is a hot chili.",
+      "g": "o",
+      "e": {
+       "c": "idea-before-clock",
+       "f": "idea-before-clock"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Party meatballs from Wednesday; nobody remembers when they went in.",
+      "g": "o",
+      "e": {
+       "c": "idea-before-clock",
+       "f": "idea-before-clock"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Fried rice in a lunch bag since seven this morning, no ice.",
+      "g": "o",
+      "e": {
+       "c": "idea-before-clock",
+       "f": "idea-before-clock"
+      }
+     },
+     {
+      "t": "Cream soup with a sour smell, one day old.",
+      "g": "o",
+      "e": {
+       "c": "idea-before-clock",
+       "f": "idea-before-clock"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A burrito, forgotten in a warm car since Wednesday.",
+      "g": "o",
+      "e": {
+       "c": "idea-before-clock",
+       "f": "idea-before-clock"
+      }
+     },
+     {
+      "t": "Roast vegetables from the 3rd; today is the 17th.",
+      "g": "o",
+      "e": {
+       "c": "idea-before-clock",
+       "f": "idea-before-clock"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-missing",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "groups": {
+     "f": "the filling part",
+     "p": "the protein",
+     "v": "the vegetable",
+     "s": "the sauce"
+    },
+    "items": [
+     {
+      "t": "black beans, roast peppers, salsa",
+      "g": "f",
+      "e": {
+       "p": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "shredded chicken, cabbage, peanut sauce",
+      "g": "f",
+      "e": {
+       "p": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "fried egg, spinach, yogurt with garlic",
+      "g": "f",
+      "e": {
+       "p": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "tofu, broccoli, soy sauce with ginger",
+      "g": "f",
+      "e": {
+       "p": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "flaked salmon, cucumber, lemon mayonnaise",
+      "g": "f",
+      "e": {
+       "p": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "chickpeas, tomatoes, tahini",
+      "g": "f",
+      "e": {
+       "p": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "turkey strips, green beans, gravy",
+      "g": "f",
+      "e": {
+       "p": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "cheese cubes, lettuce, mustard dressing",
+      "g": "f",
+      "e": {
+       "p": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "rice, carrots, curry sauce",
+      "g": "p",
+      "e": {
+       "f": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "noodles, zucchini, tomato sauce",
+      "g": "p",
+      "e": {
+       "f": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "baked potato, broccoli, sour cream with herbs",
+      "g": "p",
+      "e": {
+       "f": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "corn tortillas, peppers, salsa",
+      "g": "p",
+      "e": {
+       "f": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "couscous, eggplant, lemon dressing",
+      "g": "p",
+      "e": {
+       "f": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "toast, mushrooms, herb butter",
+      "g": "p",
+      "e": {
+       "f": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "quinoa, kale, orange dressing",
+      "g": "p",
+      "e": {
+       "f": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "polenta, roast tomatoes, basil oil from the shop",
+      "g": "p",
+      "e": {
+       "f": "misses-the-gap",
+       "v": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "rice, black beans, hot sauce",
+      "g": "v",
+      "e": {
+       "f": "misses-the-gap",
+       "p": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "noodles, tuna, cream sauce",
+      "g": "v",
+      "e": {
+       "f": "misses-the-gap",
+       "p": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "flatbread, falafel, tahini",
+      "g": "v",
+      "e": {
+       "f": "misses-the-gap",
+       "p": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "potatoes, eggs, mustard sauce",
+      "g": "v",
+      "e": {
+       "f": "misses-the-gap",
+       "p": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "bread, cheese, mustard",
+      "g": "v",
+      "e": {
+       "f": "misses-the-gap",
+       "p": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "barley, chicken, brown gravy",
+      "g": "v",
+      "e": {
+       "f": "misses-the-gap",
+       "p": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "tortilla, shredded beef, sour cream",
+      "g": "v",
+      "e": {
+       "f": "misses-the-gap",
+       "p": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "macaroni, tofu, cheese sauce",
+      "g": "v",
+      "e": {
+       "f": "misses-the-gap",
+       "p": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "rice, lentils, roast carrots",
+      "g": "s",
+      "e": {
+       "f": "sees-only-what-it-was",
+       "p": "sees-only-what-it-was",
+       "v": "sees-only-what-it-was"
+      }
+     },
+     {
+      "t": "plain noodles, egg strips, raw cabbage",
+      "g": "s",
+      "e": {
+       "f": "sees-only-what-it-was",
+       "p": "sees-only-what-it-was",
+       "v": "sees-only-what-it-was"
+      }
+     },
+     {
+      "t": "bread cubes, white beans, tomatoes",
+      "g": "s",
+      "e": {
+       "f": "sees-only-what-it-was",
+       "p": "sees-only-what-it-was",
+       "v": "sees-only-what-it-was"
+      }
+     },
+     {
+      "t": "cold potatoes, tuna, green beans",
+      "g": "s",
+      "e": {
+       "f": "sees-only-what-it-was",
+       "p": "sees-only-what-it-was",
+       "v": "sees-only-what-it-was"
+      }
+     },
+     {
+      "t": "bulgur, chickpeas, cucumber",
+      "g": "s",
+      "e": {
+       "f": "sees-only-what-it-was",
+       "p": "sees-only-what-it-was",
+       "v": "sees-only-what-it-was"
+      }
+     },
+     {
+      "t": "dry chicken, wild rice, celery",
+      "g": "s",
+      "e": {
+       "f": "sees-only-what-it-was",
+       "p": "sees-only-what-it-was",
+       "v": "sees-only-what-it-was"
+      }
+     },
+     {
+      "t": "couscous, feta, peppers",
+      "g": "s",
+      "e": {
+       "f": "sees-only-what-it-was",
+       "p": "sees-only-what-it-was",
+       "v": "sees-only-what-it-was"
+      }
+     },
+     {
+      "t": "quinoa, tofu, edamame and corn",
+      "g": "s",
+      "e": {
+       "f": "sees-only-what-it-was",
+       "p": "sees-only-what-it-was",
+       "v": "sees-only-what-it-was"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-boxes",
+   "can": "invent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "boxes": "rice from last night, chilled fast; roast peppers; black beans",
+      "key": "hot: burritos or fried rice with beans, heated once to 165°F (74°C); cold: rice and bean salad with lime, eaten today"
+     },
+     {
+      "boxes": "boiled potatoes; green beans; a boiled egg",
+      "key": "cold: a salad with mustard dressing, at 40°F (4°C) or below until lunch; hot: a potato and bean pan with the egg chopped in, 165°F (74°C)"
+     },
+     {
+      "boxes": "cooked chicken or tofu; noodles; half a cabbage",
+      "key": "hot: noodle soup, brought to a boil; cold: a noodle salad with raw cabbage"
+     },
+     {
+      "boxes": "lentil stew; a flatbread; yogurt",
+      "key": "hot: stew cooked down as a filling, 165°F (74°C), yogurt on top; cold: a lentil spread with yogurt on the bread"
+     },
+     {
+      "boxes": "roast vegetables; a handful of cheese; stale bread",
+      "key": "hot: a baked bread dish with eggs and the vegetables, 165°F (74°C) in the center, since leftovers are in it; cold: a bread salad with vegetables and cheese"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "three boxes, all two days old or less and always cold: {boxes}",
+   "ask": "invent two dishes: one cold, one hot | fill in: filling part, protein, vegetable, sauce | what do you change: the shape, the partner or the seasoning? | write the safe number for the hot one | who eats with you: any allergy, any food they do not eat? | one way: {key}",
+   "watch": [
+    {
+     "see": "If your dish no longer reminds of the first one",
+     "means": "Then you have made something new.",
+     "next": "Give it a name."
+    },
+    {
+     "see": "If you only put all three on a plate",
+     "means": "A fine meal, but not a new one yet.",
+     "next": "Change the shape or the seasoning of one part."
+    },
+    {
+     "see": "If the number is missing",
+     "means": "Hot leftovers reach 165°F (74°C) in the middle.",
+     "next": "Write it on the plan."
+    },
+    {
+     "see": "If a guest cannot eat one part",
+     "means": "Put it in a bowl of its own.",
+     "next": "Plan the rest so that it stands without it."
+    }
+   ],
+   "safety": "paper only; hot pans are for a grown-up | the dish is cooked together, and leftovers are heated only once"
+  },
+  {
+   "id": "the-fourth-day",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "talk": "Nana: “We do not waste food.” Jo: “This stew is nine days old.”",
+      "key": "both have a point: today the stew goes out; next time a box goes into the freezer on day one"
+     },
+     {
+      "talk": "Eli: “Fried hard, old rice is fine.” Mo: “It stood out all night.”",
+      "key": "Mo: the poison stays; saving a dollar of rice is not worth a sick day"
+     },
+     {
+      "talk": "Pat: “Leftovers? I throw them all out.” Sun: “It was cooked yesterday and is cold.”",
+      "key": "Sun: one day old and chilled fast is good food"
+     },
+     {
+      "talk": "Ria: “It has no label, but it smells fine.” Tom: “Since when is it there?”",
+      "key": "Tom: the nose cannot tell; no date, no use; next time a label"
+     }
+    ]
+   },
+   "materials": "a partner for the second voice, or two colors of ink",
+   "setup": "two people at the refrigerator: {talk}",
+   "ask": "write what matters to each of them | who is right about safety, and which number shows it? | find a plan for next time that serves both: no waste, no risk | compare: {key}",
+   "watch": [
+    {
+     "see": "If your plan begins on the day of cooking",
+     "means": "That is where waste is won or lost.",
+     "next": "Write: cook, chill, label, freeze."
+    },
+    {
+     "see": "If you let the thrifty one win",
+     "means": "Thrift is good, sickness costs more.",
+     "next": "Bring in the number of days."
+    },
+    {
+     "see": "If you made one of them stupid",
+     "means": "Both have a reason.",
+     "next": "Write it so that each would nod."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "cooking the dish": "heat: with a grown-up",
+  "money sums": "belongs to cooking on a budget"
+ },
+ "lines": {
+  "clock": "today is Thursday noon, room 70°F. what do you do with this leftover?",
+  "clock.c": "it was in the cold within 2 hours, and it is no more than 3 to 4 days old",
+  "clock.f": "its last day in the refrigerator is here; the freezer stops the clock",
+  "clock.o": "it was warm too long or is too old; a new dish does not make it safe",
+  "clock.w1": "rice is best eaten within a day, heated once until it steams all through",
+  "clock.w2": "boiled eggs keep a week",
+  "clock.w3": "Sunday to Thursday is four days",
+  "clock.w4": "Sunday to Thursday is four days",
+  "clock.w5": "96 hours are four days",
+  "clock.w6": "that was Sunday, four days ago",
+  "clock.w7": "seven days are too many",
+  "clock.w8": "the pan kills germs, but not the poison they left",
+  "clock.w9": "when nobody knows the hours, it goes out",
+  "clock.w10": "an odd smell is reason enough, whatever the date says",
+  "gap": "filling part, protein, vegetable, sauce: which one is missing here?",
+  "gap.f": "there is nothing like rice, bread, noodles, potato or grain in it yet",
+  "gap.p": "beans, eggs, tofu, fish, meat, cheese or nuts are missing",
+  "gap.v": "nothing green, crunchy or juicy is in it yet",
+  "gap.s": "the parts are there, but dry and apart; a dressing, salsa or broth joins them"
+ },
+ "sources": [
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+  "practice/SAFETY-FACTS.md (rice)"
+ ]
+}

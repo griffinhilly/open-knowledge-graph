@@ -1,0 +1,209 @@
+{
+ "title": "Comparing religions and worldviews",
+ "intro": "You are learning to compare religions and other worldviews fairly. A worldview is a basic picture of what the world is, what matters and how to live.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Ask who holds this, and whether the sentence says so."
+  },
+  "faith-taken-for-report": {
+   "means": "You called an inside sentence a report. You may agree with it or know it well, so it sounds like plain fact.",
+   "next": "Look for a who in it, such as “some hold” or “for them.”"
+  },
+  "report-taken-for-faith": {
+   "means": "You called a report a statement of faith. You may have looked at the subject, not at the frame.",
+   "next": "Find the words that name who holds it."
+  },
+  "misses-the-ranking": {
+   "means": "You may not have seen that the sentence ranks. One word can hide the ranking.",
+   "next": "Look for “better,” “still,” “only,” “simple” or “real.”"
+  },
+  "sees-ranking-in-difference": {
+   "means": "You took a named difference for a ranking. Comparing does not always mean judging.",
+   "next": "Ask whether the sentence says which one is better."
+  },
+  "one-tradition-is-the-yardstick": {
+   "means": "You may be measuring by one familiar tradition. Not every religion has the same parts.",
+   "next": "Ask whether the question would make sense to a member."
+  },
+  "all-members-alike": {
+   "means": "You said something of all members at once. You may know one community only.",
+   "next": "Put “many” or “some” in front."
+  },
+  "all-the-same-underneath": {
+   "means": "You said all traditions really teach one thing. That can come from wanting to be friendly.",
+   "next": "Ask what each member would say is special."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added what you heard elsewhere.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "who-is-speaking": {
+   "title": "Who is speaking?",
+   "about": "This checks that you can tell an inside sentence, a report and a ranking apart."
+  },
+  "what-goes-wrong": {
+   "title": "What goes wrong?",
+   "about": "This checks that you can find what makes a comparison unfair."
+  },
+  "one-question-three-answers": {
+   "title": "One question, three answers",
+   "materials": "paper with three columns, or a blank document",
+   "setup": "Compare how three traditions answer this open question: “{q}” Choose three you can read about. Your own is never asked for.",
+   "say": "For each, write one sentence a member would nod at. Begin with “Many …” or “In this tradition …”\nOne start: “{ex}.”\nUnderline what two of them share. Circle what only one has.\nCould each tradition answer your question, or does it fit one best?\nWrite one thing you would have to ask a member.\nWith a partner, read out a sentence. The partner names a word that would trouble a member.",
+   "safety": "Do not write to strangers online to ask about their faith. Use a book, a museum page or somebody you know well.",
+   "watch": [
+    {
+     "see": "If one column stays empty:",
+     "means": "The question may fit the others only.",
+     "next": "Make it wider: change “Which god?” to “What is honored?”"
+    },
+    {
+     "see": "If you write “all” or “every”:",
+     "means": "You may know one group only.",
+     "next": "Put “many” or “some,” and say where."
+    },
+    {
+     "see": "If the three answers sound the same:",
+     "means": "The words may be too wide.",
+     "next": "Add one thing that people do."
+    },
+    {
+     "see": "If you cannot tell what a member would say:",
+     "means": "That is honest, since reading has limits.",
+     "next": "Put a question mark there and note whom you could ask."
+    }
+   ],
+   "values": {
+    "many Jains: harm no living thing": "Many Jains: harm no living thing",
+    "many Christians: baptism with water": "Many Christians: baptism with water",
+    "many Jewish families: candles and a shared meal on Friday evening": "Many Jewish families: candles and a shared meal on Friday evening",
+    "in many Aboriginal Australian communities: stories, songs and places, told by those who may tell them": "In many Aboriginal Australian communities: stories, songs and places, told by those who may tell them"
+   }
+  },
+  "rewrite-the-label": {
+   "title": "Rewrite the label",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "An old museum label, made up for this card, says:\n“{old}”",
+   "say": "Mark each word that ranks or laughs.\nSay what you can still know from the label, and what you cannot.\nWrite a new label of two or three sentences. Say what it is, who uses it and what it means to them. Use the present if they still use it.\nLeave a gap for what you would have to ask, for example {gap}.\nRead both labels aloud. Which would you like to see beside something of your own?",
+   "watch": [
+    {
+     "see": "If your new label is only shorter:",
+     "means": "The slant may be gone, and the meaning too.",
+     "next": "Add what it is for, as its owners say."
+    },
+    {
+     "see": "If your new label praises:",
+     "means": "Praise can be a ranking as well.",
+     "next": "Tell what it is and let the reader admire."
+    },
+    {
+     "see": "If your label speaks in the past:",
+     "means": "The people may be here today.",
+     "next": "Change “was used” to “is used,” if that is true."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "voice": "What kind of sentence is this: said from inside, a report, or a ranking? Tap one. Then tap the check mark.",
+  "voice.i": "Said from inside, as true.",
+  "voice.o": "A report: it names who holds it.",
+  "voice.r": "A ranking of traditions.",
+  "voice.i1": "A Muslim says this as true. A report would begin “Muslims hold that.”",
+  "voice.i2": "A Christian says this as true. Nobody is named as the one who holds it.",
+  "voice.i3": "Someone who keeps the day says it. A report would name who sees it so.",
+  "voice.i4": "A Buddhist teaching, spoken as true.",
+  "voice.i5": "Taught as true by many Hindus, and by Sikhs too. The sentence itself names nobody.",
+  "voice.i6": "A Sikh teaching, given here as the reason itself.",
+  "voice.i7": "Someone who belongs to the river says it, as some Māori people do.",
+  "voice.i8": "A Jain rule, spoken from inside.",
+  "voice.i9": "A humanist speaks here. A worldview without gods has an inside too.",
+  "voice.i10": "Someone who holds it says it as a plain duty.",
+  "voice.i11": "Someone who relies on it speaks.",
+  "voice.o1": "The words “Muslims hold” name whose belief it is.",
+  "voice.o2": "With “for Christians,” the writer reports and takes no side.",
+  "voice.o3": "It tells what people do and why, and says “many.”",
+  "voice.o4": "“Buddhists teach” names the source.",
+  "voice.o5": "It says where this is held, and that it is not everywhere.",
+  "voice.o6": "It describes what happens there.",
+  "voice.o7": "“Some groups” and “speak of” make it a report.",
+  "voice.o8": "It describes an aim and names whose it is.",
+  "voice.o9": "It says who thinks so and leaves the question open.",
+  "voice.o10": "A difference is named, but neither is called better.",
+  "voice.o11": "“In Shinto” tells where this belongs. Kami are the honored spirits or powers.",
+  "voice.r1": "“More advanced” sets up a ladder.",
+  "voice.r2": "“Not yet” and “real” put one kind at the top.",
+  "voice.r3": "“Purer” is a ranking, whichever side it favors.",
+  "voice.r4": "“Only” takes away its worth, and ours is the yardstick.",
+  "voice.r5": "Many traditions pass on deep teaching by voice. A book is not a measure.",
+  "voice.r6": "This ranks too, only with another winner.",
+  "voice.r7": "“Simple,” said twice, looks down.",
+  "voice.r8": "“Before” and “proper” make a ladder. People honor ancestors today.",
+  "voice.r9": "Age is used as a rank.",
+  "voice.r10": "“Sadly” and “still” say that they ought to have stopped.",
+  "voice.r11": "Praise for one side ranks as well.",
+  "flaw.i1": "What does this question take for granted? Tap one. Then tap the check mark.",
+  "flaw.i1.why": "Many traditions live in stories, songs and acts that are passed on by voice.",
+  "flaw.i2": "What does this question take for granted? Tap one. Then tap the check mark.",
+  "flaw.i2.why": "It may be a mosque, a temple, a home, or no place at all.",
+  "flaw.i3": "Which change makes the sentence fairer? Tap one. Then tap the check mark.",
+  "flaw.i3.why": "Over a billion people with many schools do not share one list.",
+  "flaw.i4": "Which reply fits best? Tap one. Then tap the check mark.",
+  "flaw.i4.why": "There are shared themes, but members often name real differences.",
+  "flaw.i5": "What goes wrong? Tap one. Then tap the check mark.",
+  "flaw.i5.why": "Worship can happen at home, in a field or at a spring.",
+  "flaw.i6": "Is it religion or economy? Tap one. Then tap the check mark.",
+  "flaw.i6.why": "The split into two boxes may be ours, not theirs.",
+  "flaw.i7": "What goes wrong? Tap one. Then tap the check mark.",
+  "flaw.i7.why": "Most Buddhists are not monks or nuns, and schools differ.",
+  "flaw.i8": "What is hidden in her question? Tap one. Then tap the check mark.",
+  "flaw.i8.why": "The question assumes one God who made and judges everybody. Most Buddhists do not speak of such a God. Ask what Buddhists hope for, and how it is reached.",
+  "flaw.i9": "What is wrong with the chart? Tap one. Then tap the check mark.",
+  "flaw.i9.why": "Open columns fit more: what is honored, who teaches and how it is passed on.",
+  "flaw.i10": "What does Sam take for granted? Tap one. Then tap the check mark.",
+  "flaw.i10.why": "In many traditions taking part is the heart of it.",
+  "flaw.i11": "What should the museum add? Tap one. Then tap the check mark.",
+  "flaw.i11.why": "Outsiders used the word to look down. The peoples are here today.",
+  "flaw.i12": "What does this show? Tap one. Then tap the check mark.",
+  "flaw.i12.why": "Clear borders between religions are not found everywhere.",
+  "flaw.i13": "What should Nadia write? Tap one. Then tap the check mark.",
+  "flaw.i13.why": "The rule itself makes room for illness, travel and more.",
+  "flaw.i14": "Which step fails? Tap one. Then tap the check mark.",
+  "flaw.i14.why": "A founder is a feature of some traditions, not a sign of being complete.",
+  "flaw.i15": "What is the fair first question? Tap one. Then tap the check mark.",
+  "flaw.i15.why": "First ask what it means to those whose story it is.",
+  "flaw.i16": "What is the trouble? Tap one. Then tap the check mark.",
+  "flaw.i16.why": "For many Quakers the silence is the worship.",
+  "flaw.i17": "What does a fair comparison ask? Tap one. Then tap the check mark.",
+  "flaw.i17.why": "An open question lets each answer in its own words.",
+  "flaw.i18": "Which reply is right? Tap one. Then tap the check mark.",
+  "flaw.i18.why": "A worldview is a picture of what is, what matters and how to live.",
+  "flaw.i19": "What does the pair of headings do? Tap one. Then tap the check mark.",
+  "flaw.i19.why": "One side gets the word religion, the other only beliefs.",
+  "flaw.i20": "What may you conclude? Tap one. Then tap the check mark.",
+  "flaw.i20.why": "Many Hindus meet the divine through an image. Many other people honor God without any image.",
+  "flaw.i21": "What does this suggest? Tap one. Then tap the check mark.",
+  "flaw.i21.why": "Medicine, family and the spirit world may belong together.",
+  "flaw.i22": "Which word should go? Tap one. Then tap the check mark.",
+  "flaw.i22.why": "Strange to whom? The word says where the reporter stands.",
+  "flaw.i23": "What is this step for? Tap one. Then tap the check mark.",
+  "flaw.i23.why": "The view from inside comes first. Questions from outside may follow.",
+  "flaw.i24": "What does she mix up? Tap one. Then tap the check mark.",
+  "flaw.i24.why": "You can describe a practice fairly without taking it up or giving up your own.",
+  "flaw.i25": "What is missing? Tap one. Then tap the check mark.",
+  "flaw.i25.why": "Two groups can come to a similar act on their own.",
+  "flaw.i26": "Which sentence is fairest? Tap one. Then tap the check mark.",
+  "flaw.i26.why": "A rule of a tradition and what each member does are two things.",
+  "flaw.i27": "What should be changed? Tap one. Then tap the check mark.",
+  "flaw.i27.why": "Comparing shows likeness and difference. A prize turns it into a ranking.",
+  "flaw.i28": "What does it suggest? Tap one. Then tap the check mark.",
+  "flaw.i28.why": "Words divide life in different ways.",
+  "flaw.i29": "Which word is the problem? Tap one. Then tap the check mark.",
+  "flaw.i29.why": "There are several Hindu accounts, so write “a Hindu story.”",
+  "flaw.i30": "Why does this matter today? Tap one. Then tap the check mark.",
+  "flaw.i30.why": "Ask of any label who made it, and what for."
+ }
+}

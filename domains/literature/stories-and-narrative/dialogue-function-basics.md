@@ -22,50 +22,79 @@ status: draft
 # Dialogue: Purpose and Function
 
 ## Core Idea
-Dialogue—conversation between characters—serves multiple purposes in a story: it reveals character personality and psychology, advances plot by conveying information or creating conflict, develops relationships between characters, and creates rhythm and pacing in prose. Effective dialogue does more than one thing at once.
+Talk in a story does work. When it is over, somebody knows more, something has been decided or two people stand differently to each other. One line can do several of these at once. If you can take a talk out and nothing is missing, it did no work.
 
 ## How It's Best Learned
-Find a dialogue scene in a story and analyze it: What does each character reveal about themselves? What plot information is conveyed? Does it show conflict between characters? How is the pacing different in this scene compared to narrative passages?
+You can do this alone or with any partner.
+
+1. Choose a talk of ten to twenty lines in a story.
+2. Write down how things are before it. Who knows what, and who wants what?
+3. Write down how things are after it. What is different?
+4. Look for the line at which it changes.
+5. Look for a line that tells the listener something already known. How else could the reader find it out?
+6. Cover the talk and read on. What is missing?
+
+If you are stuck, read the talk aloud in two voices, once friendly and once cold. Which fits?
 
 ## Common Misconceptions
-- Thinking dialogue must sound like real speech; literary dialogue is a stylized version that feels natural while serving story purposes.
-- Confusing dialogue with exposition; good dialogue reveals character and creates conflict, not just delivers information.
-- Assuming all dialogue is equally important; some scenes require extensive dialogue while others need very little.
+- Talk on the page is not a recording. Most ums and greetings are cut.
+- “Talk must always push the story on.” Two people laughing together can also be the point.
+- You let people tell each other what both know. Let the reader learn it another way.
+- More talk is not always livelier. A long journey may need one sentence of telling.
+- You think each line has one job. Good lines often do two or three.
 
 ## Questions
 
 ```yaml
-- question: In a scene, two characters chat about the weather, their day at work, and weekend plans. None of this information is essential to the plot, but the conversation shows them relaxing together and laughing. What is the primary function of this dialogue?
+- question: "Two people are talking, and he speaks first. “I will tell her after supper.” “It is after supper.” “After breakfast, then.” What has changed when this talk is over?"
   type: multiple-choice
   options:
-  - Advancing the plot by revealing important story information
-  - Characterizing the relationship between the two characters and showing they are comfortable together
-  - Creating conflict by revealing opposing viewpoints
-  - Explaining the setting and background information to readers
+  - "She has been told the news."
+  - "He has put it off again."
+  - "They have had their breakfast."
+  - "The two of them have made up."
   answer: 1
-  explanation: Dialogue can reveal character and relationships even when it is not advancing the main plot. This conversation shows ease, affection, and what the characters are like together, which characterizes them and develops the reader's sense of their bond.
+  explanation: "He moves it from supper to breakfast because he does not want to do it. Nobody has been told yet."
 
-- question: A character is hiding a secret from their partner. During dinner, the partner asks several direct questions about the character's recent behavior, and the character deflects or gives vague answers. The partner notices the evasion. What is this dialogue demonstrating?
+- question: "Two brothers are talking. Which line is there only for the reader?"
   type: multiple-choice
   options:
-  - That the characters have good communication skills
-  - That dialogue can reveal what a character is not saying as much as what they are saying
-  - That conflict must always be resolved through conversation
-  - That the secret is unimportant to the plot
+  - "“You still owe me a bicycle from June.”"
+  - "“As you know, we are brothers.”"
+  - "“The barn is on fire!”"
+  - "“Did you lock the gate?”"
   answer: 1
-  explanation: Dialogue can reveal character truth through subtext—what is implied but not stated. The evasion reveals the secret, the character's guilt, and relationship tension without the character explicitly confessing. Silence and deflection can be as revealing as direct speech.
+  explanation: "He does not need to tell his brother that. Talk about a bicycle shows in passing how the two stand."
+
+- question: "Ada speaks first. “Did you eat the last pear?” “What pear?” “The core is in your pocket.” “Ah.” What has changed by the end?"
+  type: short-answer
+  answer: "Both now know that the pear has been found out. The other person stops denying it, as the “Ah” shows."
+  explanation: "Nobody says “I ate it”. The core and the “Ah” do the work, and the two now stand differently."
 ```
 
 ## Explainer
 
-Dialogue is one of the most versatile tools in storytelling. A single conversation can accomplish multiple purposes simultaneously: reveal character personality, advance the plot, create tension, show relationships, and control pacing. Understanding what work dialogue is doing helps you appreciate how skillfully authors use it.
+Read this talk:
+“Where were you at six?”
+“At the pool.”
+“The pool is closed on Mondays.”
+“Oh.”
+It has four lines, and everything has changed.
 
-Dialogue reveals character through voice and content. How a character speaks—their vocabulary, the topics they choose, their sense of humor—shows who they are. A formal character might speak in complete sentences while a casual character uses slang. What characters choose to discuss or avoid reveals their values and concerns. A character who keeps steering conversations back to work shows different priorities than one who consistently asks about others' feelings. Dialogue is characterization.
+Talk in a story is called dialogue. Ask three questions about each one. Who knows more now? What has been decided? How do the two stand to each other?
 
-Dialogue also creates and develops relationships. When characters communicate easily, finish each other's sentences, or make inside jokes, readers feel their intimacy. When characters talk past each other, misunderstand, or argue, readers see friction and conflict. The quality and nature of dialogue between characters shows how they relate. This is often more powerful than narrative description.
+Try one example:
+“Will you hold the ladder?”
+“If you tell me what is up there.”
+“Fine. Letters.”
+“Go on, then. I have got it.”
 
-Good dialogue also advances the story by conveying plot information, creating conflict, or revealing stakes. A conversation might reveal a character's motivation, explain a mystery, show that a character has discovered a secret, or create immediate tension and conflict. However, the best dialogue does this while also revealing character—information delivery combined with characterization feels natural and efficient.
+First, look at the start: one wants to go up, and the other does not know why. Next, find the line that changes it: “Letters”. At the end, the helper knows, and helps. Besides that, you learn that the helper is curious, and that the climber would rather not have said it. That is three jobs in four lines. Showing what somebody is like is called characterization.
 
-Finally, dialogue affects pacing. Extensive dialogue moves quickly; readers move through pages with many lines of speech. Narrative passages with little dialogue move more slowly, giving readers time to absorb description and reflection. Authors use this to control rhythm: quick dialogue during action, slower narrative during reflection.
+Now read this line: “As you know, we have been sisters for thirty years.” Nobody says that to a sister. It is there only for the reader. Background that the reader needs is called exposition. A better line is “You still owe me an apology from second grade.” Now you learn the same, and something is going on.
 
-The key to effective dialogue is that it rarely does just one thing. Great dialogue reveals character while advancing plot, creates conflict while showing relationship dynamics, delivers information while developing voice. This multiplicity makes dialogue a highly efficient storytelling tool.
+Small talk may stay when it puts something off.
+
+Choose between talk and telling. A quarrel works well in talk. Three weeks at sea may need one sentence.
+
+In “Little Women”, the first four lines, one for each sister, show four different people. None has been described yet.

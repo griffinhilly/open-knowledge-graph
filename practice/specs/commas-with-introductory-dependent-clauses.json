@@ -1,0 +1,945 @@
+{
+ "topic": "commas-with-introductory-dependent-clauses",
+ "learner": "self",
+ "understand": {
+  "where": "an opening part with its own subject and verb (when the bus came) gets a comma at its end, just before the main part begins",
+  "end": "the end is not always the first place that sounds finished: If you think that the ice is safe, ask first",
+  "misread": "without the comma a reader can take the wrong road: While we were eating the cat sat on the shelf",
+  "last": "when the dependent clause comes last, mostly no comma: we ate when the bus came; some writers put one before although or whereas, to show a strong contrast",
+  "subject": "an opening that is itself the subject takes no comma: What she said was true; When the bus leaves is a secret",
+  "guides": "after a very short opening without a verb (By noon we were home) books of rules differ"
+ },
+ "can": {
+  "place": {
+   "claim": "produce",
+   "does": "finds the exact place where the comma belongs"
+  },
+  "decide": {
+   "claim": "explain",
+   "does": "tells an opening part from a subject and from a part at the end"
+  },
+  "reader": {
+   "claim": "transfer",
+   "does": "shows how a missing comma sends a reader the wrong way"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "finds the sentence that breaks a false rule"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not know the question yet",
+   "next": "read the sentence aloud and ask the question again, word by word"
+  },
+  "comma-after-the-first-word": {
+   "looks": "taps the joining word itself",
+   "suggests": "may think that although or when is set off by a comma",
+   "next": "read on: where does the opening part end?"
+  },
+  "stops-too-soon": {
+   "looks": "taps a word inside the opening part",
+   "suggests": "may take the first place that sounds complete",
+   "next": "ask: what is the subject of the main part? the comma stands just before it"
+  },
+  "reads-on-too-far": {
+   "looks": "taps a word of the main part",
+   "suggests": "may have read two parts as one, as a hurried reader does",
+   "next": "cover the opening part: what is left must be a whole sentence"
+  },
+  "each-opening-gets-one": {
+   "looks": "puts a comma after an opening that is the subject",
+   "suggests": "may go by the first word only",
+   "next": "ask: what is the verb of the whole sentence? who or what does it?"
+  },
+  "order-does-not-matter": {
+   "looks": "wants a comma although the dependent clause comes last",
+   "suggests": "may tie the comma to the word when or because, not to the place",
+   "next": "turn the sentence round and compare"
+  },
+  "misses-the-opening": {
+   "looks": "sees no need for a comma after an opening part",
+   "suggests": "may hear no stop when reading aloud",
+   "next": "find the subject of the main part and look just before it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-opening-end",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "place",
+    "items": [
+     {
+      "s": "While we were eating Grandma told us a story.",
+      "a": "eating",
+      "no": {
+       "While": "comma-after-the-first-word",
+       "Grandma": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "If you want to cook Grandma will wash up.",
+      "a": "cook",
+      "no": {
+       "If": "comma-after-the-first-word",
+       "want": "stops-too-soon",
+       "Grandma": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "When the band stopped playing every light went out.",
+      "a": "playing",
+      "no": {
+       "When": "comma-after-the-first-word",
+       "stopped": "stops-too-soon",
+       "light": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Although he had practiced for weeks Omar missed every note.",
+      "a": "weeks",
+      "no": {
+       "Although": "comma-after-the-first-word",
+       "practiced": "stops-too-soon",
+       "Omar": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Because the road that we take was flooded nobody came.",
+      "a": "flooded",
+      "no": {
+       "Because": "comma-after-the-first-word",
+       "take": "stops-too-soon",
+       "nobody": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Once I had started to paint the fence fell over.",
+      "a": "paint",
+      "no": {
+       "started": "stops-too-soon",
+       "fence": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Before you open the box that Leo sent read his note.",
+      "a": "sent",
+      "no": {
+       "Before": "comma-after-the-first-word",
+       "box": "stops-too-soon",
+       "read": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Since the power failed our freezer has been warm.",
+      "a": "failed",
+      "no": {
+       "Since": "comma-after-the-first-word",
+       "freezer": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Unless you know that the ice is safe stay on shore.",
+      "a": "safe",
+      "no": {
+       "Unless": "comma-after-the-first-word",
+       "know": "stops-too-soon",
+       "stay": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "After our coach had left the team began to argue.",
+      "a": "left",
+      "no": {
+       "After": "comma-after-the-first-word",
+       "team": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "If the shop that you like has closed come home.",
+      "a": "closed",
+      "no": {
+       "If": "comma-after-the-first-word",
+       "like": "stops-too-soon",
+       "come": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "When I woke up my brother had already gone.",
+      "a": "up",
+      "no": {
+       "When": "comma-after-the-first-word",
+       "woke": "stops-too-soon",
+       "brother": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Whenever we cook smoke fills the whole kitchen.",
+      "a": "cook",
+      "no": {
+       "Whenever": "comma-after-the-first-word",
+       "smoke": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Although Mia said that she was fine we stayed.",
+      "a": "fine",
+      "no": {
+       "Although": "comma-after-the-first-word",
+       "said": "stops-too-soon",
+       "we": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Because the map was old it showed no bridge.",
+      "a": "old",
+      "no": {
+       "Because": "comma-after-the-first-word",
+       "it": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Until the paint is dry keep your hands off.",
+      "a": "dry",
+      "no": {
+       "Until": "comma-after-the-first-word",
+       "keep": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "If you see the boy who lost this scarf tell him.",
+      "a": "scarf",
+      "no": {
+       "If": "comma-after-the-first-word",
+       "boy": "stops-too-soon",
+       "tell": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "While my aunt was driving the radio broke.",
+      "a": "driving",
+      "no": {
+       "While": "comma-after-the-first-word",
+       "radio": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "When you have finished the drawing goes on that wall.",
+      "a": "finished",
+      "no": {
+       "When": "comma-after-the-first-word",
+       "drawing": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Even though they lost the players were proud.",
+      "a": "lost",
+      "no": {
+       "Even": "comma-after-the-first-word",
+       "players": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Once the storm had passed boats left our harbor again.",
+      "a": "passed",
+      "no": {
+       "Once": "comma-after-the-first-word",
+       "boats": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "If nobody objects Priya will speak first.",
+      "a": "objects",
+      "no": {
+       "If": "comma-after-the-first-word",
+       "Priya": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "As Leo climbed the ladder began to shake.",
+      "a": "climbed",
+      "no": {
+       "As": "comma-after-the-first-word",
+       "ladder": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Because you asked why it failed here is my answer.",
+      "a": "failed",
+      "no": {
+       "Because": "comma-after-the-first-word",
+       "asked": "stops-too-soon",
+       "here": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "After she had read the letter from Peru Rosa smiled.",
+      "a": "Peru",
+      "no": {
+       "After": "comma-after-the-first-word",
+       "letter": "stops-too-soon",
+       "Rosa": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "When the wind turned our smoke blew toward them.",
+      "a": "turned",
+      "no": {
+       "When": "comma-after-the-first-word",
+       "smoke": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Although the shop that sells kites is small everybody knows it.",
+      "a": "small",
+      "no": {
+       "Although": "comma-after-the-first-word",
+       "kites": "stops-too-soon",
+       "everybody": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "If you must shout go outside.",
+      "a": "shout",
+      "no": {
+       "If": "comma-after-the-first-word",
+       "go": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "While Ana was washing the dog ran away.",
+      "a": "washing",
+      "no": {
+       "While": "comma-after-the-first-word",
+       "dog": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Before the judges could vote our lamp went out.",
+      "a": "vote",
+      "no": {
+       "Before": "comma-after-the-first-word",
+       "lamp": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Since I know who broke it we can ask him.",
+      "a": "it",
+      "no": {
+       "Since": "comma-after-the-first-word",
+       "know": "stops-too-soon",
+       "we": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Whenever Dad sings the neighbors close their windows.",
+      "a": "sings",
+      "no": {
+       "Whenever": "comma-after-the-first-word",
+       "neighbors": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Because the hill is steep bikes are banned there.",
+      "a": "steep",
+      "no": {
+       "Because": "comma-after-the-first-word",
+       "bikes": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "If what he says is true we have won.",
+      "a": "true",
+      "no": {
+       "If": "comma-after-the-first-word",
+       "says": "stops-too-soon",
+       "we": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "When the play ended people stood up and clapped.",
+      "a": "ended",
+      "no": {
+       "When": "comma-after-the-first-word",
+       "people": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Though Sam eats slowly his plate is always empty.",
+      "a": "slowly",
+      "no": {
+       "Though": "comma-after-the-first-word",
+       "eats": "stops-too-soon",
+       "plate": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Until somebody finds the key that fits nobody can enter.",
+      "a": "fits",
+      "no": {
+       "Until": "comma-after-the-first-word",
+       "key": "stops-too-soon",
+       "nobody": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "As the bus pulled away Kofi remembered his bag.",
+      "a": "away",
+      "no": {
+       "As": "comma-after-the-first-word",
+       "pulled": "stops-too-soon",
+       "Kofi": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "After we had moved to Lima everything changed.",
+      "a": "Lima",
+      "no": {
+       "After": "comma-after-the-first-word",
+       "moved": "stops-too-soon",
+       "everything": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "If the goat that ate your hat returns shut every gate.",
+      "a": "returns",
+      "no": {
+       "If": "comma-after-the-first-word",
+       "hat": "stops-too-soon",
+       "shut": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "While you slept two inches of snow fell.",
+      "a": "slept",
+      "no": {
+       "While": "comma-after-the-first-word",
+       "two": "reads-on-too-far"
+      }
+     },
+     {
+      "s": "Because nobody knew how deep it was they turned back.",
+      "a": "was",
+      "no": {
+       "Because": "comma-after-the-first-word",
+       "knew": "stops-too-soon",
+       "they": "reads-on-too-far"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "comma-or-not-and-why",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "decide",
+    "groups": {
+     "c": "a comma: the opening part ends here",
+     "s": "no comma: the capitals are the subject",
+     "l": "no comma: the dependent clause comes last"
+    },
+    "items": [
+     {
+      "t": "WHEN THE BUS LEFT ___ we were still packing.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "AS LONG AS NOBODY SHOUTS ___ the owl will stay.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "IF WHAT HE SAYS IS TRUE ___ we owe him ten dollars.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "WHENEVER THE LAKE FREEZES ___ the ducks move to the river.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "BECAUSE THE JUDGES COULD NOT AGREE ___ both dancers won.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "ALTHOUGH THE RECIPE LOOKED SIMPLE ___ the cake sank.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "AFTER THE LAST GUEST HAD GONE ___ Mei washed forty cups.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "IF THE ALARM RINGS ___ everybody leaves the building.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "WHERE THE RIVER BENDS ___ the water is deep.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "UNTIL SOMEBODY EXPLAINS THIS SIGN ___ people will keep getting lost.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "SINCE NOBODY HAD A WATCH ___ we guessed the time.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "WHEN THE STORY WAS PRINTED ___ the mayor called the paper.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "UNLESS YOU TELL HIM ___ he will never know.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "WHILE THE BREAD WAS BAKING ___ Omar told us a long story.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "ONCE YOU KNOW THE TRICK ___ the puzzle is easy.",
+      "g": "c",
+      "e": {
+       "s": "misses-the-opening",
+       "l": "misses-the-opening"
+      }
+     },
+     {
+      "t": "WHEN THE BUS LEAVES ___ is still a secret.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "WHAT SHE SAID ___ surprised the whole class.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "WHOEVER COMES LAST ___ shuts the gate.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "WHERE THEY FOUND THE COIN ___ was never written down.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "WHY THE LAMP WENT OUT ___ puzzles everybody.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "HOW THE CAT GOT ONTO THE ROOF ___ remains a mystery.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "WHETHER WE WIN OR LOSE ___ matters less than you think.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "THAT THE KEY WAS MISSING ___ worried nobody but me.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "WHAT THE LABEL PROMISES ___ is not what the box holds.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "WHEN THE FIRST BOATS CAME HERE ___ is hard to say.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "WHOEVER PAINTED THIS WALL ___ loves the color green.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "WHAT MAKES THE ENGINE STOP ___ is a small loose wire.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "WHERE THE PATH ENDS ___ depends on the season.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "HOW MUCH THE TICKETS COST ___ will be announced on Friday.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "WHATEVER YOU COOK ___ tastes better than my soup.",
+      "g": "s",
+      "e": {
+       "c": "each-opening-gets-one"
+      }
+     },
+     {
+      "t": "We were still packing ___ WHEN THE BUS LEFT.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "Both dancers won ___ BECAUSE THE JUDGES COULD NOT AGREE.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "Everybody leaves the building ___ IF THE ALARM RINGS.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "The ducks move to the river ___ WHENEVER THE LAKE FREEZES.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "Mei washed forty cups ___ AFTER THE LAST GUEST HAD GONE.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "People will keep getting lost ___ UNTIL SOMEBODY EXPLAINS THIS SIGN.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "He will never know ___ UNLESS YOU TELL HIM.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "The puzzle is easy ___ ONCE YOU KNOW THE TRICK.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "The mayor called the paper ___ AS SOON AS THE STORY WAS PRINTED.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "Close the windows ___ BEFORE YOU GO TO BED.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "The water is deep ___ WHERE THE RIVER BENDS.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "We have had no letters ___ SINCE SHE MOVED TO PERU.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "The soup tastes better ___ IF YOU WAIT A DAY.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "My hands shake ___ WHEN I HAVE TO SPEAK IN FRONT OF PEOPLE.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     },
+     {
+      "t": "The crowd stayed ___ UNTIL THE LAST RUNNER CAME IN.",
+      "g": "l",
+      "e": {
+       "c": "order-does-not-matter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "send-a-reader-the-wrong-way",
+   "can": "reader",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "While we were eating the cat sat on the shelf.",
+      "w": "for a moment somebody eats the cat",
+      "a": "While we were eating, the cat sat on the shelf."
+     },
+     {
+      "l": "If you want to cook Grandma will wash up.",
+      "w": "for a moment Grandma is in the pot",
+      "a": "If you want to cook, Grandma will wash up."
+     },
+     {
+      "l": "As Leo climbed the ladder began to shake.",
+      "w": "climbed the ladder reads like one piece, and then began has no subject",
+      "a": "As Leo climbed, the ladder began to shake."
+     },
+     {
+      "l": "When I woke up my brother had already gone.",
+      "w": "woke up my brother reads like one piece",
+      "a": "When I woke up, my brother had already gone."
+     },
+     {
+      "l": "Whenever we cook smoke fills the kitchen.",
+      "w": "cook smoke reads like one piece, and then fills has no subject",
+      "a": "Whenever we cook, smoke fills the kitchen."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "copy the line without a comma: {l}",
+   "ask": "ask a partner to read it aloud at once, with no time to prepare; listen for the place where they stop or go back | alone: read it aloud yourself at full speed and mark that place | the wrong road: {w} | mended: {a} | now write two lines of your own that trip a reader; the trick: end the opening part with a verb that could take the next word along | test them on somebody, then mend them",
+   "watch": [
+    {
+     "see": "the reader does not trip",
+     "means": "some readers look ahead and mend it by themselves",
+     "next": "ask what they thought the third or fourth word belonged to"
+    },
+    {
+     "see": "your own line does not trip anybody",
+     "means": "the last verb may not fit the next word",
+     "next": "use a verb such as eat, paint, leave, wash or call, and put a person or a thing after it"
+    },
+    {
+     "see": "the comma goes after while or when",
+     "means": "may set off the joining word",
+     "next": "read only the opening part: where does it end?"
+    },
+    {
+     "see": "somebody mends it by turning the parts round",
+     "means": "right, no comma is needed then",
+     "next": "say what the reader hears first now"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "break-the-rule",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A sentence that begins with when always has a comma.",
+      "b": "When the bus leaves is a secret.",
+      "r": "the comma comes after an opening part, not after a subject"
+     },
+     {
+      "c": "There is always a comma before or after because.",
+      "b": "We stayed in because it rained.",
+      "r": "when the because part comes last, mostly no comma"
+     },
+     {
+      "c": "Put a comma wherever you breathe.",
+      "b": "The woman who sold us the old blue boat with the red sails has moved away.",
+      "r": "a breath may come anywhere; the comma marks where a part ends"
+     },
+     {
+      "c": "The comma comes after the first verb.",
+      "b": "If you think that the ice is safe, ask first.",
+      "r": "the comma comes where the whole opening part ends, and it may hold two verbs"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody told you this rule: {c}",
+   "ask": "find one sentence that breaks it before you read on | one that does: {b} | say the rule again so that it is true: {r} | write a short note to the person who told you: name what is right in the rule, then show the sentence that breaks it | with a partner: let them defend the rule as long as they can",
+   "watch": [
+    {
+     "see": "finds no sentence that breaks it",
+     "means": "may look only for sentences that fit",
+     "next": "begin with what, whoever or when, and make that part the subject"
+    },
+    {
+     "see": "breaks it with a sentence that has no such part",
+     "means": "the rule was not about that",
+     "next": "read the rule again: what kind of sentence does it speak of?"
+    },
+    {
+     "see": "says that writers do as they like",
+     "means": "partly true: some commas are a choice",
+     "next": "ask which comma a reader needs here in order not to trip"
+    },
+    {
+     "see": "makes a new rule that is also too strong",
+     "means": "that happens to makers of rules too",
+     "next": "look for a sentence that breaks the new one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "turning the two parts round": "subordinating-conjunctions has the card",
+  "which joining word": "subordinating-conjunctions",
+  "comma after a short opening without a verb": "books of rules differ, so it is told and not scored",
+  "comma before a last although": "a choice; told and not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/punctuation/commas/extended_rules_for_commas.html",
+  "https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/index.html"
+ ],
+ "lines": {
+  "place": "one comma is missing: tap the word that it comes after",
+  "place.why": "the comma stands where the opening part ends; what follows is a whole sentence, and an order such as read his note is one too",
+  "decide": "look at the part in capitals: does a comma belong at the line?",
+  "decide.c": "the part in capitals opens the sentence, and a main part with its own subject follows",
+  "decide.s": "the part in capitals does the job of a thing: put IT there instead, and the sentence still works; subject and verb are not parted",
+  "decide.l": "the main part comes first, so the reader already has it; mostly no comma is needed",
+  "decide.w1": "what he says is only a piece inside the if part; the if part ends after true",
+  "decide.w2": "put it there: it the water is deep fails; so this is an opening, not a subject"
+ }
+}

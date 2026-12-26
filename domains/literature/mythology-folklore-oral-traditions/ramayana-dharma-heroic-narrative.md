@@ -20,67 +20,95 @@ status: draft
 # The Ramayana: Dharma, Heroism, and the Ideal King
 
 ## Core Idea
-The Ramayana narrates the exile, adventures, and kingship of Rama, exploring dharma (duty, righteousness, cosmic order) through his unwavering commitment even when it demands personal sacrifice. Rama embodies the ideal Hindu hero and king—dutiful, righteous, devoted to family and realm. The epic balances mythic grandeur with intimate emotional moments, making it philosophically rich while remaining accessible across cultures.
+The “Ramayana” is a long poem from India about Prince Rama, his wife Sita and his brother Lakshmana. Rama gives up the throne to keep his father’s word, Ravana carries Sita off, and Rama wins her back with the help of Hanuman. It asks what “dharma” is: what is right for you as a son, a wife, a brother or a king. For many Hindus Rama is the god Vishnu on earth, and the story is holy. There are many tellings, and they differ.
 
 ## How It's Best Learned
-Read the core narrative of Rama's exile and quest to rescue Sita, noting how characters' choices reflect dharmic principles. Compare Rama's heroism to Western heroes and analyze how different cultures valorize different virtues.
+Work alone or with any partner.
+
+1. Read the story in the Explainer once.
+2. Draw a line with five points: “exile”, “sandals”, “Sita is taken”, “bridge” and “crown”.
+3. Choose one point where somebody has to choose.
+4. Write who wants what, and which reason each one gives.
+5. Look at a picture, a dance or a play of the scene from India, Thailand or Indonesia.
+6. Say what that telling makes important.
+7. Keep in mind that many people pray to Rama and Sita.
+
+If you are stuck, begin with Bharata and the sandals. It is the clearest choice.
 
 ## Common Misconceptions
-The Ramayana is a historical account. (While it may preserve historical kernels, the epic is mythic, shaped by literary and philosophical purposes.) Rama's actions always achieve perfect justice. (The epic presents situations where dharma is ambiguous.)
+- “Dharma” is not a list of rules. It depends on who you are and where you stand, and duties can clash.
+- There are hundreds of tellings, not one Ramayana.
+- Is it only an old tale? For many Hindus it is sacred, and it is played each autumn.
+- Ravana is more than stupid and bad. In Valmiki he is learned and brave too, and his pride ruins him.
+- People do not all agree with each act of Rama. They have argued for centuries, above all about how Sita is treated.
 
 ## Questions
 
 ```yaml
-- question: What does the Ramayana reveal through Rama's choice to accept exile rather than claim his birthright to the throne?
+- question: "Why does Rama go into the forest?"
   type: multiple-choice
   options:
-  - Rama is weak and should have fought for the throne
-  - Rama embodies dharma—righteousness and duty—even when it requires personal sacrifice and renunciation of what is rightfully his
-  - The Ramayana is primarily concerned with military conquest
-  - Rama's choice demonstrates that following authority is more important than any other consideration
+    - "He has lost a war against Bharata"
+    - "He keeps his father’s promise"
+    - "He wants to hunt a golden deer"
+    - "He is looking for Hanuman there"
   answer: 1
-  explanation: 'Rama''s acceptance of exile, despite his clear right to the throne, demonstrates his unwavering commitment to dharma. Even though this choice brings suffering to him and Sita, Rama honors his father''s word and duty to the kingdom. This embodies the epic''s central message: the ideal king and hero prioritizes righteous duty over personal desire.'
+  explanation: "The king owed Queen Kaikeyi two wishes; the deer comes much later, and Bharata does not want the throne."
 
-- question: How does the Ramayana's treatment of dharma differ from the Mahabharata's treatment of it?
+- question: "Bharata puts Rama’s sandals on the throne. What does that show?"
   type: multiple-choice
   options:
-  - The Ramayana shows no interest in dharma
-  - The Ramayana presents dharma as clearer and more achievable than the Mahabharata, though still challenging; Rama can act righteously even when it costs him personally
-  - The Ramayana treats dharma as meaningless
-  - Both epics present identical and equally simple views of dharma
-  answer: 1
-  explanation: The Ramayana is often read as presenting a clearer, more navigable path of dharma compared to the Mahabharata's moral ambiguity. Rama's choices, while costly, generally align with dharmic principles. He can be righteous without the irresolvable conflicts that paralyze Arjuna. This makes the Ramayana more accessible and its philosophy more direct.
+    - "Rama is king, and Bharata serves him"
+    - "Bharata is making fun of his brother"
+    - "The throne is damaged and needs a cover"
+    - "Rama has died far away in the forest"
+  answer: 0
+  explanation: "The sandals stand for Rama; Bharata will not take what is not his."
 
-- question: The Ramayana should be understood primarily as a historical chronicle of actual events in Indian history.
+- question: "In the Ramayana two duties can pull a person in different directions."
+  type: true-false
+  answer: true
+  explanation: "Dasaratha must keep his word as a king and would protect his son as a father; he cannot do both."
+
+- question: "In every telling of the story Rama himself kills Ravana."
   type: true-false
   answer: false
-  explanation: The Ramayana is mythic epic shaped by literary, philosophical, and religious purposes, not historical documentation. While it may have preserved kernels of historical tradition, the epic as we know it is a sophisticated philosophical and literary work.
+  explanation: "In Valmiki’s poem he does; in a Jain telling Lakshmana does it, and in a Buddhist one there is no Ravana at all."
 
-- question: Rama's actions in the Ramayana consistently achieve perfect justice and resolve all conflicts satisfactorily.
-  type: true-false
-  answer: false
-  explanation: The epic presents ambiguities and costs. Rama's righteous actions sometimes require him to set aside personal happiness (exiling Sita) or face tragic consequences. Dharma, even when followed faithfully, does not guarantee a painless outcome.
-
-- question: Explain how the Ramayana uses Rama's character to define the ideal king and hero, and why this ideal differs from Western conceptions of heroism.
+- question: "Choose one person who has to choose between two duties. Name both duties and what the person does."
   type: short-answer
-  answer: "Rama is the ideal king because he puts dharma ahead of his own wishes: he accepts exile to keep his father's word and later sends Sita away because his subjects doubt her. Where many Western heroes are celebrated for exceptional deeds or for defying rules, Rama is celebrated for keeping his duties perfectly, at great personal cost."
-  explanation: 'Rama embodies the ideal Hindu king through dharmic devotion: unwavering commitment to duty, family loyalty, righteous judgment, and acceptance of sacrifice. He is not celebrated primarily for military conquest or personal glory (though he achieves both) but for moral constancy. When offered the throne, he refuses it to honor his father''s word. When required to exile the loyal Sita to preserve his reputation, he does so despite personal anguish. Western heroism often emphasizes individual achievement, courage in battle, or the transcendence of ordinary rules through exceptional action. Rama''s heroism emphasizes discipline, duty, and the subordination of personal desire to righteous obligation. His strength is not in breaking rules but in perfectly adhering to them, even at great cost. This reflects a fundamentally different ethical philosophy: rather than the hero as individual exception, the hero as exemplar of proper social order and dharmic adherence.'
+  answer: "For example Vibhishana: as a brother he should stand by Ravana, and he also knows that taking Sita was wrong; he goes over to Rama."
+  explanation: "Any clear clash counts; a good answer gives a real reason to both sides."
 ```
 
 ## Explainer
 
-The Ramayana, one of the great epic poems of Sanskrit literature, tells the story of Rama, the ideal Hindu hero and king. Composed over centuries with contributions from multiple authors, the epic weaves together mythic grandeur, political philosophy, psychological insight, and devotional fervor. At its heart is an exploration of dharma—righteousness, duty, cosmic order—and how an ideal person should act in the face of temptation, suffering, and moral challenge.
+Think of a promise that somebody else made, and that you have to keep. So this story begins.
 
-The narrative arc is familiar to many: Rama is the rightful heir to the throne of Ayodhya, but due to a promise made by his father to Rama's stepmother, Rama is exiled to the forest for fourteen years. Rather than rebel or demand what is rightfully his, Rama accepts the exile, seeing it as his dharmic duty to honor his father's word. Rama is accompanied by his devoted wife Sita and his loyal brother Lakshman. In the forest, the demon Ravana abducts Sita, spurring Rama to organize an army to rescue her. After epic battles, Rama defeats Ravana and rescues Sita, returning to Ayodhya to reclaim the throne.
+**The story in the Sanskrit poem of Valmiki.** King Dasaratha of Ayodhya wants to crown his eldest son Rama. Queen Kaikeyi reminds him of two old wishes: her own son Bharata shall be king, and Rama shall live in the forest for fourteen years. The king is in despair. Rama goes calmly, and Sita and Lakshmana go with him. The king dies of grief.
 
-What distinguishes the Ramayana from a simple adventure narrative is its philosophical depth and its exploration of dharma. Every major action reflects a dharmic principle. Rama's acceptance of exile demonstrates dharma even in the face of personal suffering. His rescue of Sita is not merely personal—it is restoration of family and social order. His kingship, when it comes, is portrayed as the establishment of righteous rule (Ram Raj, the reign of Rama, becomes an ideal of good governance in Indian philosophy).
+Bharata does not want the throne. He begs Rama to come home. Rama keeps his father’s word. So Bharata puts Rama’s sandals on the throne and rules in his name.
 
-The epic also explores dharma's complications. Rama must exile Sita not because he doubts her fidelity but because his subjects doubt it, and the king's primary duty is to his people's perception of order. This creates a tragic dimension: Rama's perfect adherence to dharma requires him to sacrifice personal happiness. Sita's purity is beyond question, yet public doubt necessitates her exile. The epic does not resolve this painlessly; it presents the tragedy as the cost of righteous kingship.
+In the forest the demon king Ravana sends a golden deer. Rama follows it. A false cry for help draws Lakshmana away too, and Ravana carries Sita off to Lanka. The old bird Jatayu tries to stop him and is badly hurt. He tells the brothers who did it.
 
-Rama is often understood as a divine incarnation (an avatar of Vishnu), which gives his actions both cosmic significance and a particular kind of heroic meaning. Unlike Western heroes who often achieve greatness through transgression, exceptional ability, or defiance of rules, Rama achieves greatness through perfect adherence to dharmic principles. He does not break rules or transcend social order; he exemplifies them. This reflects a fundamentally different heroic ideal: the hero as model of virtue rather than as exceptional exception.
+Rama and the monkey king Sugriva promise to help each other. Hanuman, whom many Hindus worship too, takes Rama’s ring, leaps over the sea and finds Sita. Ravana’s brother Vibhishana says that taking her was wrong, and he goes over to Rama. An army builds a bridge of rocks and trees. Rama kills Ravana. They return, and Rama is crowned.
 
-The Ramayana's presentation of dharma is often contrasted with the Mahabharata's. While both epics are concerned with dharma, the Ramayana presents it as more navigable. Rama can be righteous even in difficult circumstances; the path of duty, while costly, is clear. The Mahabharata, by contrast, presents dharma as irresolvable: Arjuna cannot satisfy all his dharmic duties simultaneously. The difference makes the Ramayana more accessible and its philosophy more direct, even as it retains profound emotional and moral complexity.
+The last book tells that Rama later sends Sita away because his people talk. Many scholars think that this book was added later, and readers have argued about it for centuries.
 
-The epic has been continuously reinterpreted across centuries and cultures. It has inspired multiple versions, including Valmiki's Sanskrit original, Tulsidas's vernacular Hindi version (Ramcharitmanas), and adaptations across South Asian cultures. Each version emphasizes different elements and aspects of dharma, suggesting that the epic's richness supports multiple interpretations and that its central questions about duty, heroism, and righteousness remain perpetually relevant.
+“Dharma” is what is right for a person to do, as a son, a wife, a brother or a king.
+
+**Worked example: Bharata.**
+
+1. What could he do? Take the throne, for his mother has won it for him.
+2. What speaks for it? The king’s word, and a land without a ruler.
+3. What speaks against it? It was won by a wrong to his brother.
+4. What does he do? He rules, but in Rama’s name.
+5. So he finds a third way that serves both duties.
+
+**Who made it?** Tradition names the poet Valmiki. The poem has about 24,000 couplets, that is, pairs of lines. Scholars date it between about the 8th century BCE and the 3rd century CE.
+
+**Many tellings.** Kamban wrote one in Tamil in the 12th century, and Tulsidas one in Awadhi, begun in 1574. There are Jain and Buddhist ones, and the “Ramakien” in Thailand. So say which one you mean.
+
+For many Hindus Rama is the god Vishnu on earth. In autumn, towns in northern India play the story, and people bow to the boys who are Rama and Sita.
 
 

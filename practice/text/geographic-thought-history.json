@@ -1,0 +1,195 @@
+{
+ "title": "How geographers have thought",
+ "intro": "You are learning the different ways geographers have asked why places are as they are. Each way brings its own kind of question.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which way of thinking it is.",
+   "next": "Ask what it is about: nature, choice, numbers, meaning or power."
+  },
+  "nature-orders-or-allows": {
+   "means": "You mixed up “nature orders” and “nature allows.” Both speak of climate and land.",
+   "next": "Ask whether people must do it, or may."
+  },
+  "number-or-power": {
+   "means": "You mixed up counting and asking who gains. Both may use the same figures.",
+   "next": "Ask whether the sentence wants to know how much, or who decided."
+  },
+  "feeling-overlooked": {
+   "means": "You may not have noticed that a place means something. Feelings can seem unlike geography.",
+   "next": "Ask who says this, and what the place is to them."
+  },
+  "new-is-right": {
+   "means": "You may think the newest idea must be the true one. Later can sound better informed.",
+   "next": "Ask what question the older way can still answer."
+  },
+  "old-idea-passes": {
+   "means": "You let a claim that nature decides pass. It can sound like science.",
+   "next": "Find people in the same climate who live otherwise."
+  },
+  "one-tool-for-all": {
+   "means": "You may want one way of thinking for every question. One key is easier to carry.",
+   "next": "Ask what this way cannot see."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "who-would-ask-this": {
+   "title": "Who would ask this?",
+   "about": "This checks that you can tell five ways of thinking about places apart."
+  },
+  "test-the-argument": {
+   "title": "Test the argument",
+   "about": "This checks that you can test a claim about why places are as they are."
+  },
+  "one-place-four-questions": {
+   "title": "One place, four questions",
+   "materials": "paper folded into four",
+   "setup": "Take {place}, real, in a photo or on a map. Look at it for five minutes.",
+   "say": "Corner 1, chance and choice: what does the land allow, and what did people pick?\nCorner 2, count: what could you count in ten minutes, and what would it show?\nCorner 3, meaning: for whom is this place special? You may imagine a person.\nCorner 4, power: who decided how it looks? Who gains, and who has to stay away?\nOne start: {start}\nWhich corner told you something new?",
+   "safety": "Look from a public place where you may stand. Keep off roads, river edges and building sites. Ask no strangers.",
+   "watch": [
+    {
+     "see": "If corner 1 says that the land made it so:",
+     "means": "That is the old idea that nature orders.",
+     "next": "Name something else the land would allow."
+    },
+    {
+     "see": "If corner 4 is empty:",
+     "means": "Decisions can seem to leave no sign.",
+     "next": "Look for fences, prices, names and opening hours."
+    },
+    {
+     "see": "If corner 3 is about you only:",
+     "means": "That counts, and others see it otherwise.",
+     "next": "Add somebody older, younger or new here."
+    }
+   ],
+   "values": {
+    "who may park, and for how long?": "Who may park, and for how long?",
+    "is the water a border or a way?": "Is the water a border or a way?",
+    "which corner belongs to whom?": "Which corner belongs to whom?",
+    "which shop is always full?": "Which shop is always full?"
+   }
+  },
+  "a-talk-across-time": {
+   "title": "A talk across time",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two geographers meet: {pair}. They talk about {topic}.",
+   "say": "Write twelve lines, six for each.\nLet each be at their best, with a good reason, a good example and no fool.\nEach asks one question that the other cannot answer well.\nOne of them changes their mind a little. About what?\nEnd with a question that both would like to study.",
+   "watch": [
+    {
+     "see": "If one only makes mistakes:",
+     "means": "Then you learn nothing about the idea.",
+     "next": "Give that side its strongest example."
+    },
+    {
+     "see": "If they talk about their schools of thought:",
+     "means": "People talk about places.",
+     "next": "Let them point at something."
+    },
+    {
+     "see": "If both agree at once:",
+     "means": "The difference is lost.",
+     "next": "Ask what each would do on the first day of work there."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "school": "Which way of thinking speaks here? Tap one. Then tap the check mark.",
+  "school.d": "Environmental determinism: nature decides.",
+  "school.p": "Possibilism: nature allows, people choose.",
+  "school.q": "Quantitative: count and test.",
+  "school.h": "Humanistic: what a place means.",
+  "school.c": "Critical: who has the power.",
+  "school.d1": "A land feature is said to make a character.",
+  "school.d2": "“Must” means that climate gives the order.",
+  "school.d3": "One cause in nature for a whole history.",
+  "school.d4": "The sea does it, not training or trade.",
+  "school.d5": "Climate alone is said to settle it.",
+  "school.d6": "Soil turned into character.",
+  "school.p1": "One river, two choices.",
+  "school.p2": "The land allowed both.",
+  "school.p3": "One limit, three answers.",
+  "school.p4": "A chance is not yet a choice.",
+  "school.p5": "Limits, with room inside them.",
+  "school.p6": "That is the whole idea in one line.",
+  "school.q1": "Distance is measured and compared.",
+  "school.q2": "A pattern in numbers.",
+  "school.q3": "A model that can be tested.",
+  "school.q4": "Like must be compared with like.",
+  "school.q5": "A pattern shows on the map.",
+  "school.q6": "A rule is tested on new cases.",
+  "school.h1": "The place holds a memory.",
+  "school.h2": "Love of a place is the question.",
+  "school.h3": "This goes from a building to a meaning.",
+  "school.h4": "What the tree means to him decides the way.",
+  "school.h5": "The same ground means two things.",
+  "school.h6": "The tie between person and place.",
+  "school.c1": "It asks who had the say.",
+  "school.c2": "Gain and loss are the question.",
+  "school.c3": "It looks for a decision behind a pattern.",
+  "school.c4": "Signs show who had the power to name.",
+  "school.c5": "A map is seen as somebody's work.",
+  "school.c6": "A word served those with power.",
+  "argue.i1": "Which fact breaks the claim? Tap one. Then tap the check mark.",
+  "argue.i1.why": "Think of Mali, the Maya cities or the Khmer state.",
+  "argue.i2": "Is the ranking scientific? Tap one. Then tap the check mark.",
+  "argue.i2.why": "Good numbers do not save a bad conclusion.",
+  "argue.i3": "Which answer fits? Tap one. Then tap the check mark.",
+  "argue.i3.why": "When an idea is handy for the powerful, test it twice.",
+  "argue.i4": "What does this show? Tap one. Then tap the check mark.",
+  "argue.i4.why": "Age does not prove an idea.",
+  "argue.i5": "What follows? Tap one. Then tap the check mark.",
+  "argue.i5.why": "Names of schools often come from later writers.",
+  "argue.i6": "Which way of thinking asks this? Tap one. Then tap the check mark.",
+  "argue.i6.why": "“People chose” hides that some choose for others.",
+  "argue.i7": "What does this show? Tap one. Then tap the check mark.",
+  "argue.i7.why": "A miss can teach where to look.",
+  "argue.i8": "Which case breaks it? Tap one. Then tap the check mark.",
+  "argue.i8.why": "In London in 1854 John Snow mapped cholera around a water pump.",
+  "argue.i9": "What would a critical geographer add? Tap one. Then tap the check mark.",
+  "argue.i9.why": "Who gains and who loses.",
+  "argue.i10": "What would a humanistic geographer add? Tap one. Then tap the check mark.",
+  "argue.i10.why": "What the place means to those who used it.",
+  "argue.i11": "Which case breaks it? Tap one. Then tap the check mark.",
+  "argue.i11.why": "Maps by computer are used in nearly every branch, together with other questions.",
+  "argue.i12": "What does this show? Tap one. Then tap the check mark.",
+  "argue.i12.why": "He came to think that method alone was not enough.",
+  "argue.i13": "What do the numbers miss? Tap one. Then tap the check mark.",
+  "argue.i13.why": "Nobody had counted sitting.",
+  "argue.i14": "Which reply would a possibilist give? Tap one. Then tap the check mark.",
+  "argue.i14.why": "Large desert cities exist, at a price for water.",
+  "argue.i15": "Who would object? Tap one. Then tap the check mark.",
+  "argue.i15.why": "Possible does not mean everything.",
+  "argue.i16": "What should you do with it? Tap one. Then tap the check mark.",
+  "argue.i16.why": "It tells more about those who made the list.",
+  "argue.i17": "What does “critical” mean here? Tap one. Then tap the check mark.",
+  "argue.i17.why": "Many critical studies are full of figures.",
+  "argue.i18": "Which one is true? Tap one. Then tap the check mark.",
+  "argue.i18.why": "Choose the map after the question.",
+  "argue.i19": "What should you ask so that it does not slip into determinism? Tap one. Then tap the check mark.",
+  "argue.i19.why": "Land can matter without deciding. Look for laws, trade and history too.",
+  "argue.i20": "What do they show together? Tap one. Then tap the check mark.",
+  "argue.i20.why": "Each sees what the others miss.",
+  "argue.i21": "Which wording would a possibilist choose? Tap one. Then tap the check mark.",
+  "argue.i21.why": "The river mattered, and so did canals, rules and work.",
+  "argue.i22": "What can the survey alone not tell? Tap one. Then tap the check mark.",
+  "argue.i22.why": "Richer streets may have more trees and better care.",
+  "argue.i23": "What would a critical geographer ask? Tap one. Then tap the check mark.",
+  "argue.i23.why": "Maps are made by somebody, for something.",
+  "argue.i24": "Which reply is best? Tap one. Then tap the check mark.",
+  "argue.i24.why": "To count shops or to ask for memories is a choice already.",
+  "argue.i25": "Which example fits? Tap one. Then tap the check mark.",
+  "argue.i25.why": "In Greek, topos means place and philia means love.",
+  "argue.i26": "Which two ways are joined? Tap one. Then tap the check mark.",
+  "argue.i26.why": "Good studies often join two ways.",
+  "argue.i27": "What speaks against it? Tap one. Then tap the check mark.",
+  "argue.i27.why": "Empires, wars, computers and protest each left a mark on the questions asked.",
+  "argue.i28": "Which reply is right? Tap one. Then tap the check mark.",
+  "argue.i28.why": "The claim that climate makes character failed its test."
+ }
+}

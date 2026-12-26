@@ -1,0 +1,766 @@
+{
+ "topic": "vaccines-and-immunity-basics",
+ "learner": "self",
+ "understand": {
+  "three": "antigen: the part of a germ that the body can recognize; antibody: a protein that fits it and sticks to it; memory cell: a cell that stays and answers faster next time",
+  "vaccine": "a vaccine shows the body an antigen, or lets it make one for a short time, so that memory forms without the illness",
+  "kinds": "weakened germs, dead germs, parts of germs, treated poisons of germs, or a short-lived plan for one part (mRNA)",
+  "time": "protection takes weeks to build; some fades and needs another dose",
+  "limits": "no vaccine protects all; most side effects are mild and short, such as a sore arm or tiredness; serious allergic reactions are rare and are treated at once",
+  "not_all": "some people cannot get some vaccines: a severe allergy to a part of it, a weak immune system with live vaccines; others around them who are immune make it harder for a germ to reach them",
+  "person": "whether somebody is vaccinated says nothing about their worth; the decision is made with a doctor or nurse and, for the young, with the family; questions are welcome"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "tells antigen, antibody and memory cell apart"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "finds claims that go too far or are false"
+  },
+  "curve": {
+   "claim": "explain",
+   "does": "draws the first and the second answer of the body"
+  },
+  "talk": {
+   "claim": "transfer",
+   "does": "answers a worry with respect and with facts"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "swaps-lock-and-fit": {
+   "looks": "swaps the part of the germ and the body’s own protein",
+   "suggests": "the two words sound alike",
+   "next": "antigen: comes from the germ; antibody: the body makes it"
+  },
+  "gives-memory-to-antibodies": {
+   "looks": "takes the protein for the cell that remembers",
+   "suggests": "both stay after an illness",
+   "next": "ask: is it a cell or a protein?"
+  },
+  "misses-the-always": {
+   "looks": "lets an always, never or everybody pass",
+   "suggests": "the direction is right, so it sounds right",
+   "next": "look for all, none, always, at once"
+  },
+  "calls-it-false-for-an-exception": {
+   "looks": "calls something false that is said with care",
+   "suggests": "may know one exception",
+   "next": "look for most, some, usually"
+  },
+  "believes-a-common-rumor": {
+   "looks": "takes a false claim for a too strong one or a true one",
+   "suggests": "it is heard often",
+   "next": "ask: what would have to happen in the body for this to be so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "antigen-antibody-memory",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "name",
+    "groups": {
+     "g": "antigen: the part that is recognized",
+     "b": "antibody: the protein that fits",
+     "m": "memory cell: the cell that stays"
+    },
+    "items": [
+     {
+      "t": "It sits on the surface of the germ.",
+      "g": "g",
+      "e": {
+       "b": "swaps-lock-and-fit"
+      }
+     },
+     {
+      "t": "A vaccine shows it to the body.",
+      "g": "g",
+      "e": {
+       "b": "swaps-lock-and-fit"
+      }
+     },
+     {
+      "t": "By it the body tells one germ from another.",
+      "g": "g",
+      "e": {
+       "b": "swaps-lock-and-fit"
+      }
+     },
+     {
+      "t": "When the flu virus changes, this looks different.",
+      "g": "g",
+      "e": {
+       "b": "swaps-lock-and-fit"
+      }
+     },
+     {
+      "t": "It may be a bit of a virus’s coat.",
+      "g": "g",
+      "e": {
+       "b": "swaps-lock-and-fit"
+      }
+     },
+     {
+      "t": "The body answers to it because it is foreign.",
+      "g": "g",
+      "e": {
+       "b": "swaps-lock-and-fit"
+      }
+     },
+     {
+      "t": "Pollen can act as one in a person with hay fever.",
+      "g": "g",
+      "w": "w1",
+      "e": {
+       "b": "swaps-lock-and-fit"
+      }
+     },
+     {
+      "t": "With an mRNA vaccine the body makes a harmless one for a short time.",
+      "g": "g",
+      "e": {
+       "b": "swaps-lock-and-fit"
+      }
+     },
+     {
+      "t": "It is what the other two are made to fit.",
+      "g": "g",
+      "e": {
+       "b": "swaps-lock-and-fit"
+      }
+     },
+     {
+      "t": "A dead germ still carries it.",
+      "g": "g",
+      "e": {
+       "b": "swaps-lock-and-fit"
+      }
+     },
+     {
+      "t": "This protein has the shape of a Y.",
+      "g": "b",
+      "e": {
+       "g": "swaps-lock-and-fit",
+       "m": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "It sticks to the germ, so that it cannot get into cells.",
+      "g": "b",
+      "e": {
+       "g": "swaps-lock-and-fit",
+       "m": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "A mother passes some on to her baby before birth.",
+      "g": "b",
+      "e": {
+       "g": "swaps-lock-and-fit",
+       "m": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "It can be given ready-made; it works at once and fades in weeks or months.",
+      "g": "b",
+      "e": {
+       "g": "swaps-lock-and-fit",
+       "m": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "It marks a germ for the cells that eat it.",
+      "g": "b",
+      "e": {
+       "g": "swaps-lock-and-fit",
+       "m": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "If a blood test finds it, the body has answered to that germ or vaccine.",
+      "g": "b",
+      "e": {
+       "g": "swaps-lock-and-fit",
+       "m": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "Millions of them are made by one kind of white blood cell.",
+      "g": "b",
+      "e": {
+       "g": "swaps-lock-and-fit",
+       "m": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "It fits one kind of antigen, as a glove fits a hand.",
+      "g": "b",
+      "e": {
+       "g": "swaps-lock-and-fit",
+       "m": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "It swims in the blood and is no cell.",
+      "g": "b",
+      "e": {
+       "g": "swaps-lock-and-fit",
+       "m": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "It gets less in the blood some time after an illness.",
+      "g": "b",
+      "e": {
+       "g": "swaps-lock-and-fit",
+       "m": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "After the first meeting it stays behind and waits.",
+      "g": "m",
+      "e": {
+       "b": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "It is why the second answer is faster.",
+      "g": "m",
+      "e": {
+       "b": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "It can live for years, some for a lifetime.",
+      "g": "m",
+      "e": {
+       "b": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "It divides fast when the same germ comes back.",
+      "g": "m",
+      "e": {
+       "b": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "A vaccine works for a long time because this stays.",
+      "g": "m",
+      "e": {
+       "b": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "This white blood cell has met the germ before.",
+      "g": "m",
+      "e": {
+       "b": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "A booster wakes it and makes more of it.",
+      "g": "m",
+      "e": {
+       "b": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "Without it each meeting would be like the first.",
+      "g": "m",
+      "e": {
+       "b": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "As a living cell it answers to one kind of germ.",
+      "g": "m",
+      "e": {
+       "b": "gives-memory-to-antibodies"
+      }
+     },
+     {
+      "t": "It is quiet as long as the germ stays away.",
+      "g": "m",
+      "e": {
+       "b": "gives-memory-to-antibodies"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "right-too-strong-or-false",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "claim",
+    "groups": {
+     "r": "right as it is said",
+     "s": "too strong: true with “most”, “some” or “rarely”",
+     "f": "false: no small word can mend it"
+    },
+    "items": [
+     {
+      "t": "A sore arm or tiredness for a day or two is common after a shot.",
+      "g": "r",
+      "e": {
+       "s": "calls-it-false-for-an-exception",
+       "f": "calls-it-false-for-an-exception"
+      }
+     },
+     {
+      "t": "It takes some weeks until protection has built up.",
+      "g": "r",
+      "e": {
+       "s": "calls-it-false-for-an-exception",
+       "f": "calls-it-false-for-an-exception"
+      }
+     },
+     {
+      "t": "Some vaccines need another dose after years.",
+      "g": "r",
+      "e": {
+       "s": "calls-it-false-for-an-exception",
+       "f": "calls-it-false-for-an-exception"
+      }
+     },
+     {
+      "t": "Most people vaccinated against measles do not get it; a few still do.",
+      "g": "r",
+      "e": {
+       "s": "calls-it-false-for-an-exception",
+       "f": "calls-it-false-for-an-exception"
+      }
+     },
+     {
+      "t": "Whoever had a severe allergic reaction to a vaccine should not get that one again.",
+      "g": "r",
+      "e": {
+       "s": "calls-it-false-for-an-exception",
+       "f": "calls-it-false-for-an-exception"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Some people with a weak immune system cannot get live vaccines.",
+      "g": "r",
+      "e": {
+       "s": "calls-it-false-for-an-exception",
+       "f": "calls-it-false-for-an-exception"
+      }
+     },
+     {
+      "t": "Smallpox has been gone from the world since about 1980.",
+      "g": "r",
+      "e": {
+       "s": "calls-it-false-for-an-exception",
+       "f": "calls-it-false-for-an-exception"
+      }
+     },
+     {
+      "t": "One person with measles can infect up to 18 others.",
+      "g": "r",
+      "e": {
+       "s": "calls-it-false-for-an-exception",
+       "f": "calls-it-false-for-an-exception"
+      }
+     },
+     {
+      "t": "The flu vaccine is changed often, because the virus changes.",
+      "g": "r",
+      "e": {
+       "s": "calls-it-false-for-an-exception",
+       "f": "calls-it-false-for-an-exception"
+      }
+     },
+     {
+      "t": "When most people are immune, measles spreads less easily.",
+      "g": "r",
+      "e": {
+       "s": "calls-it-false-for-an-exception",
+       "f": "calls-it-false-for-an-exception"
+      }
+     },
+     {
+      "t": "Going through an illness can leave protection too.",
+      "g": "r",
+      "e": {
+       "s": "calls-it-false-for-an-exception",
+       "f": "calls-it-false-for-an-exception"
+      }
+     },
+     {
+      "t": "A vaccine protects everybody who gets it.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-always"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Vaccines never have serious side effects.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-always"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "One shot is always enough for life, whatever the vaccine.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-always"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "If most people are vaccinated, nobody can fall ill.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-always"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "All vaccines contain weakened germs.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-always"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Everybody can get every vaccine.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-always"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Every illness that people can catch can be prevented by a vaccine.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-always"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Every vaccine fully stops a germ from being passed on.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-always"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "If the people around you are immune, every germ is kept away from you.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-always"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Vaccines ended all the old plagues.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-always"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Whoever has had an illness can never get it again.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-always"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Vaccines contain antibiotics that kill the germs in you.",
+      "g": "f",
+      "e": {
+       "r": "believes-a-common-rumor",
+       "s": "believes-a-common-rumor"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A dead germ in a vaccine can start to grow again.",
+      "g": "f",
+      "e": {
+       "r": "believes-a-common-rumor",
+       "s": "believes-a-common-rumor"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The flu shot gives you the flu.",
+      "g": "f",
+      "e": {
+       "r": "believes-a-common-rumor",
+       "s": "believes-a-common-rumor"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "An mRNA vaccine rewrites your genes.",
+      "g": "f",
+      "e": {
+       "r": "believes-a-common-rumor",
+       "s": "believes-a-common-rumor"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Vaccines work only if you have been ill before.",
+      "g": "f",
+      "e": {
+       "r": "believes-a-common-rumor",
+       "s": "believes-a-common-rumor"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Antibodies are a kind of bacteria that live in the blood.",
+      "g": "f",
+      "e": {
+       "r": "believes-a-common-rumor",
+       "s": "believes-a-common-rumor"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Vaccines put a coat round your organs.",
+      "g": "f",
+      "e": {
+       "r": "believes-a-common-rumor",
+       "s": "believes-a-common-rumor"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The immune system forgets everything after a day.",
+      "g": "f",
+      "e": {
+       "r": "believes-a-common-rumor",
+       "s": "believes-a-common-rumor"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Measles can hardly be passed on from one person to another.",
+      "g": "f",
+      "e": {
+       "r": "believes-a-common-rumor",
+       "s": "believes-a-common-rumor"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Antibiotics kill viruses, so vaccines are not needed.",
+      "g": "f",
+      "e": {
+       "r": "believes-a-common-rumor",
+       "s": "believes-a-common-rumor"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A vaccine works within a minute, as soon as the needle is out.",
+      "g": "f",
+      "e": {
+       "r": "believes-a-common-rumor",
+       "s": "believes-a-common-rumor"
+      },
+      "w": "w23"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-hills-on-one-sheet",
+   "can": "curve",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "the same germ comes back after two years",
+      "a": "the second hill rises within days, is higher, and stays longer"
+     },
+     {
+      "e": "a vaccine came first, then the real germ",
+      "a": "the first hill comes from the vaccine, without the illness; the second is fast and high"
+     },
+     {
+      "e": "after two years a different germ comes",
+      "a": "a new low, slow hill, as if for the first time: memory fits one kind only"
+     },
+     {
+      "e": "the flu virus comes back, but its surface has changed",
+      "a": "somewhere in between: memory fits only in part; so the vaccine is renewed"
+     }
+    ]
+   },
+   "materials": "paper and two pencils",
+   "setup": "draw two lines: across the time, upward the amount of antibodies | the first meeting: nothing for some days, then a low hill, highest after about two weeks, then down, but not to zero | now: {e}",
+   "ask": "draw what you expect next, and write why | compare: {a} | mark in the drawing: when does the person feel ill? when do memory cells work? | then explain why somebody can fall ill in the first week after a shot, though the vaccine works | with a partner: cover the reason and let them guess the story from the hills",
+   "watch": [
+    {
+     "see": "your second hill is steeper, and you say why",
+     "means": "you have put memory into the picture",
+     "next": "next, draw somebody whose body answers only weakly"
+    },
+    {
+     "see": "you let the first hill begin on day one",
+     "means": "most people do",
+     "next": "next, ask what has to be made before the first antibody is there"
+    },
+    {
+     "see": "you let the line go back to zero, or stay at the top for good",
+     "means": "it falls, but some stays, and the cells stay as well",
+     "next": "next, draw the booster into it"
+    },
+    {
+     "see": "you are ill or cannot get vaccines",
+     "means": "then your own picture may look different",
+     "next": "your doctor can tell you what holds for you; you owe nobody an explanation"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-worry-and-an-answer",
+   "can": "talk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "My cousin was tired and had a fever after a shot. So it made her ill.",
+      "a": "what is true: she did feel ill; what it may be: her body answering, which most often passes in a day or two; what to ask: how long, how high; a doctor or nurse knows when it is something else"
+     },
+     {
+      "w": "My little brother has leukemia and cannot get some shots. What can be done for him?",
+      "a": "people around him who are immune, and staying away when ill, make it harder for germs to reach him; his doctors plan the rest"
+     },
+     {
+      "w": "I would rather get the illness; that is natural.",
+      "a": "what is true: an illness can leave protection; what weighs against it: measles can harm lungs and brain, and nobody knows beforehand whom"
+     },
+     {
+      "w": "I am so afraid of the needle.",
+      "a": "that is common; say it beforehand, sit or lie down, look away, bring somebody along; fainting can happen, so one stays sitting for about 15 minutes"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{w}”",
+   "ask": "first write what is true or understandable in it | then one fact, with the word most, some or rarely where it belongs | then a question that you would ask, and who would know the answer | one way: {a} | read it as the other person: do you feel laughed at? change that line | last: argue against your own answer; what is its weakest point?",
+   "watch": [
+    {
+     "see": "you began with what is right in the worry",
+     "means": "then people listen",
+     "next": "next, shorten the answer to two sentences"
+    },
+    {
+     "see": "you wrote never, always or stupid",
+     "means": "then the other stops listening, and it is not exact",
+     "next": "next, put in the word that fits: rarely, most"
+    },
+    {
+     "see": "you do not know an answer",
+     "means": "that is honest",
+     "next": "next, write: “I do not know”; I will ask the nurse"
+    },
+    {
+     "see": "you want to decide about a vaccine for yourself",
+     "means": "your questions count",
+     "next": "ask your doctor or nurse, also alone; what the young may decide by themselves differs from place to place"
+    },
+    {
+     "see": "after a shot somebody has a swollen face or throat, hard breathing, or gets faint or dizzy",
+     "means": "it may be a severe allergic reaction; it is rare and needs help at once",
+     "next": "tell a grown-up at once; epinephrine at once if it is there; then 911; no grown-up near: call 911 yourself; lie down, or sit up if breathing is hard; do not stand or walk, even when better; no better after 5 minutes: a second dose, if there is one; to the hospital even when better; allergy pills never replace epinephrine"
+    }
+   ],
+   "safety": "you need not tell a partner or classmates whether you are vaccinated"
+  }
+ ],
+ "left_out": {
+  "which vaccines when": "plans differ by country and change; a doctor or nurse has the present one",
+  "numbers of herd immunity": "herd-immunity-and-vaccination follows",
+  "your own shots": "never asked"
+ },
+ "sources": [
+  "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html",
+  "https://www.who.int/news-room/fact-sheets/detail/measles",
+  "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis",
+  "https://www.who.int/health-topics/smallpox",
+  "https://cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html (summary only)",
+  "mRNA, tetanus, traces of antibiotics, the 15 minutes of sitting, the shape of the two hills: from memory, please check"
+ ],
+ "lines": {
+  "name": "which of the three is meant?",
+  "name.g": "it belongs to the germ, or a vaccine shows it",
+  "name.b": "the body makes it, and it sticks to one kind of antigen",
+  "name.w1": "an antigen is whatever the defense recognizes; here it is a part of the pollen, not of a germ",
+  "name.m": "it lives on long after and answers fast at the next meeting",
+  "claim": "a claim about vaccines. how does it stand?",
+  "claim.r": "it is said with the care that the facts need",
+  "claim.w1": "it is said with the care that the facts need | a doctor finds out what it was and what is possible",
+  "claim.s": "there is something in it, but one word goes too far",
+  "claim.w2": "there is something in it, but one word goes too far | most, not all",
+  "claim.w3": "there is something in it, but one word goes too far | serious ones are rare, not never; mild ones are common",
+  "claim.w4": "there is something in it, but one word goes too far | for some vaccines several doses are needed",
+  "claim.w5": "there is something in it, but one word goes too far | outbreaks get less likely, not impossible",
+  "claim.w6": "there is something in it, but one word goes too far | some do; others hold dead germs, parts, or a plan for a part",
+  "claim.w7": "there is something in it, but one word goes too far | most people can get most",
+  "claim.w8": "there is something in it, but one word goes too far | for some there is none yet",
+  "claim.w9": "there is something in it, but one word goes too far | some lower it much, some little",
+  "claim.w10": "there is something in it, but one word goes too far | tetanus comes from soil and dirty wounds, not from people",
+  "claim.w11": "there is something in it, but one word goes too far | they ended smallpox and pushed others back; clean water, better homes and medicines did much as well",
+  "claim.w12": "there is something in it, but one word goes too far | true for some illnesses in most people, not for all",
+  "claim.f": "it does not work like that",
+  "claim.w13": "it does not work like that | they train the body; traces of an antibiotic can be left in some from the making, but they are not what works",
+  "claim.w14": "it does not work like that | dead germs cannot multiply",
+  "claim.w15": "it does not work like that | the shot holds no living virus; feeling tired is the body’s answer",
+  "claim.w16": "it does not work like that | it does not get into the core of the cell where the genes are, and it is soon broken down",
+  "claim.w17": "it does not work like that | they are for people who have not met the germ",
+  "claim.w18": "it does not work like that | they are proteins that the body makes",
+  "claim.w19": "it does not work like that | they leave memory cells, no coat",
+  "claim.w20": "it does not work like that | memory cells can stay for years",
+  "claim.w21": "it does not work like that | it is one of the most catching illnesses",
+  "claim.w22": "it does not work like that | antibiotics work on bacteria, not on viruses",
+  "claim.w23": "it does not work like that | the body needs days to weeks"
+ }
+}

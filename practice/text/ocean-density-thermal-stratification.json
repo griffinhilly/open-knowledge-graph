@@ -1,0 +1,231 @@
+{
+ "title": "Layers in the sea",
+ "intro": "You are learning why the sea settles into layers of light and dense water, and what makes the layering stronger or weaker.",
+ "errors": {
+  "thinks-warm-sinks": {
+   "means": "You may have mixed up warm and cold.",
+   "next": "Warm water spreads out and is lighter."
+  },
+  "thinks-only-salt-counts": {
+   "means": "You may have looked at the salt only, but temperature counts too.",
+   "next": "Ask which water is colder."
+  },
+  "thinks-salt-makes-it-lighter": {
+   "means": "You may be thinking of how well you float in salt water.",
+   "next": "Salt adds mass to the same volume, so salty water is denser."
+  },
+  "thinks-only-warmth-counts": {
+   "means": "You may have looked at the temperature only, but salt counts too.",
+   "next": "Ask which water has more salt."
+  },
+  "puts-the-dense-on-top": {
+   "means": "You may have started at the bottom.",
+   "next": "Ask what floats."
+  },
+  "mixes-up-two-layers": {
+   "means": "This may be a slip in comparing.",
+   "next": "Write the numbers in a row from smallest to largest."
+  },
+  "misreads-the-density": {
+   "means": "You may have gone by warmth or salt alone.",
+   "next": "Remember that the larger number sinks."
+  },
+  "names-the-wrong-cause": {
+   "means": "You picked the right water for the other reason.",
+   "next": "Ask whether it is the colder one or the saltier one."
+  },
+  "adds-instead-of-mixing": {
+   "means": "You added, but a mixture lies between the two.",
+   "next": "Take the value halfway."
+  },
+  "thinks-the-saltier-wins": {
+   "means": "You gave the saltier value, but the fresher water thins it.",
+   "next": "Take the value halfway."
+  },
+  "thinks-the-top-wins": {
+   "means": "You gave the fresher value, but salt from the other water comes in.",
+   "next": "Take the value halfway."
+  },
+  "subtracts-instead": {
+   "means": "You may be trying any calculation.",
+   "next": "Take the value halfway."
+  },
+  "thinks-salt-leaves-too": {
+   "means": "You may think that the salt leaves with the vapor.",
+   "next": "Only water dries up, so the same salt is in less water."
+  },
+  "overshoots": {
+   "means": "You may have multiplied too much.",
+   "next": "Find how much water is left, then share the salt over it."
+  },
+  "turns-the-effect-round": {
+   "means": "You may have mixed up which layer gets lighter.",
+   "next": "Ask whether the top becomes lighter or denser."
+  },
+  "sees-no-effect": {
+   "means": "You may think that only heat counts.",
+   "next": "Ask what happens to the salt or warmth on top."
+  },
+  "sees-an-effect-where-none-is": {
+   "means": "The event is real, but it may not touch the density.",
+   "next": "Ask whether it changes warmth, salt or mixing."
+  }
+ },
+ "tasks": {
+  "two-waters-in-a-cup": {
+   "title": "Two waters in a cup",
+   "materials": "two clear plastic cups, a spoon and food coloring. The two waters:\n{a}\n{b}",
+   "setup": "Fill one cup to a third with {a}.",
+   "say": "Which water will lie on top? Say why.\nHold the spoon just above the surface. Very slowly, let the other water run over it: {b}.\nLook from the side. The usual result: {r}.\nWhat decides here: {w}, or something else?\nBlow gently over the surface, then stir gently on top. How deep does it mix?\nNow start again the other way round, heavy water on light. What happens?\nWhere in the sea do you find each of the two cases?",
+   "watch": [
+    {
+     "see": "If everything mixed at once:",
+     "means": "The water was poured too fast or from too high.",
+     "next": "Let it run over the spoon, drop by drop at first."
+    },
+    {
+     "see": "If you wrote that the colored water is heavier because of its color:",
+     "means": "A test can settle that.",
+     "next": "Color the other water instead and keep everything else the same."
+    },
+    {
+     "see": "If the border gets blurred after a while:",
+     "means": "Layers hinder mixing, but they do not stop it.",
+     "next": "Say what would speed it up."
+    },
+    {
+     "see": "When you find that light water never goes down by itself:",
+     "means": "Surface water must become colder, saltier or both before it sinks in the sea.",
+     "next": "Name a place where that could happen."
+    }
+   ],
+   "safety": "Use only cold water or water as warm as the room, never hot water. Do not drink it, because salt water does no good. Food coloring stains, so wipe up spills."
+  },
+  "follow-the-chain": {
+   "title": "Follow the chain",
+   "materials": "paper and four slips for the links",
+   "setup": "Write each link on a slip and lay them in a row:\n{s}",
+   "say": "Test one arrow after the other: does the second follow from the first?\nTurn over the first slip that is false.\nMend it and go on from there.\nCompare: {e}.\nWrite a chain of your own with one false link, for a partner or for yourself tomorrow.\nWhich measurement in the sea would test one of your arrows?",
+   "watch": [
+    {
+     "see": "If you judged only the end of the chain:",
+     "means": "A false chain can end in something true.",
+     "next": "Go arrow by arrow."
+    },
+    {
+     "see": "If you found a false link in a chain where all hold:",
+     "means": "A link is false only if something else would follow.",
+     "next": "Read it again with light on top and dense below."
+    },
+    {
+     "see": "If you wrote that warm water lets things through because it is thinner:",
+     "means": "What counts is that it is lighter.",
+     "next": "Say which water lies on which."
+    },
+    {
+     "see": "When you ask about real seas where algae do not decrease:",
+     "means": "Light and currents matter as well, so one chain is never the whole sea.",
+     "next": "Add one more link."
+    }
+   ],
+   "values": {
+    "The surface warms. It gets denser. It sinks. More nutrients come up.": "“The surface warms.”\n“It gets denser.”\n“It sinks.”\n“More nutrients come up.”",
+    "Rain and melted ice make the top less salty. It gets lighter. Mixing weakens. Less oxygen gets down.": "“Rain and melted ice make the top less salty.”\n“It gets lighter.”\n“Mixing weakens.”\n“Less oxygen gets down.”",
+    "Winter cools the surface. It gets denser. Water sinks and mixes. So there are fewer nutrients on top.": "“Winter cools the surface.”\n“It gets denser.”\n“Water sinks and mixes.”\n“So there are fewer nutrients on top.”",
+    "Water evaporates in a warm, dry sea. It gets saltier. So it must float.": "“Water evaporates in a warm, dry sea.”\n“It gets saltier.”\n“So it must float.”"
+   }
+  },
+  "which-water-sinks": {
+   "title": "Which water sinks?",
+   "about": "This checks that you can use temperature and salt to say which water is denser."
+  },
+  "stronger-or-weaker": {
+   "title": "Stronger or weaker?",
+   "about": "This checks that you can say what an event does to the layering."
+  }
+ },
+ "lines": {
+  "sink.i1": "Both waters are equally salty. Which one ends up below? Tap one. Then tap the check mark.",
+  "sink.i1.why": "Equal salt, so the colder one is denser: 1,023 against 1,022 kg in a cubic meter.",
+  "sink.i2": "Both waters are equally salty. Which one ends up below? Tap one. Then tap the check mark.",
+  "sink.i2.why": "Equal salt, so the colder one is denser: 1,028 against 1,026 kg in a cubic meter.",
+  "sink.i3": "Both waters are equally salty. Which one ends up below? Tap one. Then tap the check mark.",
+  "sink.i3.why": "Equal salt, so the colder one is denser: 1,027 against 1,028 kg in a cubic meter.",
+  "sink.i4": "Both waters are equally salty. Which one ends up below? Tap one. Then tap the check mark.",
+  "sink.i4.why": "Equal salt, so the colder one is denser: 1,028 against 1,024 kg in a cubic meter.",
+  "sink.i5": "Both waters are equally warm. Which one floats on top? Tap one. Then tap the check mark.",
+  "sink.i5.why": "Equal warmth, so the less salty one is lighter: 1,020 against 1,027 kg in a cubic meter.",
+  "sink.i6": "Both waters are equally warm. Which one floats on top? Tap one. Then tap the check mark.",
+  "sink.i6.why": "Equal warmth, so the less salty one is lighter: 1,003 against 1,009 kg in a cubic meter.",
+  "sink.i7": "Both waters are equally warm. Which one floats on top? Tap one. Then tap the check mark.",
+  "sink.i7.why": "Equal warmth, so the less salty one is lighter: 1,016 against 1,026 kg in a cubic meter.",
+  "sink.i8": "Both waters are equally warm. Which one floats on top? Tap one. Then tap the check mark.",
+  "sink.i8.why": "Equal warmth, so the less salty one is lighter: 1,021 against 1,024 kg in a cubic meter.",
+  "sink.i9": "Three waters settle in layers. What is the order from top to bottom? Tap one. Then tap the check mark.",
+  "sink.i9.why": "Lightest on top: 1,021, then 1,025, then 1,026.",
+  "sink.i10": "Three waters settle in layers. What is the order from top to bottom? Tap one. Then tap the check mark.",
+  "sink.i10.why": "Lightest on top: 1,020, then 1,022, then 1,028.",
+  "sink.i11": "Three waters settle in layers. What is the order from top to bottom? Tap one. Then tap the check mark.",
+  "sink.i11.why": "Lightest on top: 1,021, then 1,023, then 1,027.",
+  "sink.i12": "Three waters settle in layers. What is the order from top to bottom? Tap one. Then tap the check mark.",
+  "sink.i12.why": "Lightest on top: 1,020, then 1,022, then 1,026.",
+  "sink.i13": "One is warmer, but also saltier. A computer gives kg in a cubic meter. Which one sinks under the other, and what decided it? Tap one. Then tap the check mark.",
+  "sink.i13.why": "1,020 is more than 1,017. Its cold outweighs the smaller amount of salt.",
+  "sink.i14": "One is warmer, but also saltier. A computer gives kg in a cubic meter. Which one sinks under the other, and what decided it? Tap one. Then tap the check mark.",
+  "sink.i14.why": "1,019 is more than 1,017. Its cold outweighs the smaller amount of salt.",
+  "sink.i15": "One is warmer, but also saltier. A computer gives kg in a cubic meter. Which one sinks under the other, and what decided it? Tap one. Then tap the check mark.",
+  "sink.i15.why": "1,020 is more than 1,018. Its salt outweighs its warmth.",
+  "sink.i16": "One is warmer, but also saltier. A computer gives kg in a cubic meter. Which one sinks under the other, and what decided it? Tap one. Then tap the check mark.",
+  "sink.i16.why": "1,022 is more than 1,018. Its salt outweighs its warmth.",
+  "sink.i17": "A storm mixes equal amounts of two waters. How salty is the mixture? Tap one. Then tap the check mark.",
+  "sink.i17.why": "Halfway: (20 + 28) ÷ 2 = 24.",
+  "sink.i18": "A storm mixes equal amounts of two waters. How salty is the mixture? Tap one. Then tap the check mark.",
+  "sink.i18.why": "Halfway: (22 + 26) ÷ 2 = 24.",
+  "sink.i19": "A storm mixes equal amounts of two waters. How salty is the mixture? Tap one. Then tap the check mark.",
+  "sink.i19.why": "Halfway: (12 + 22) ÷ 2 = 17.",
+  "sink.i20": "A storm mixes equal amounts of two waters. How salty is the mixture? Tap one. Then tap the check mark.",
+  "sink.i20.why": "Halfway: (10 + 32) ÷ 2 = 21.",
+  "sink.i21": "In a hot lagoon part of the water dries up and the salt stays. How salty is the rest? Tap one. Then tap the check mark.",
+  "sink.i21.why": "The same 24 g are in 3/4 kg now: 24 ÷ 3 × 4 = 32. The rest is denser and may sink.",
+  "sink.i22": "In a hot lagoon part of the water dries up and the salt stays. How salty is the rest? Tap one. Then tap the check mark.",
+  "sink.i22.why": "The same 20 g are in 4/5 kg now: 20 ÷ 4 × 5 = 25. The rest is denser and may sink.",
+  "sink.i23": "In a hot lagoon part of the water dries up and the salt stays. How salty is the rest? Tap one. Then tap the check mark.",
+  "sink.i23.why": "The same 28 g are in 1/2 kg now: 28 ÷ 1 × 2 = 56. The rest is denser and may sink.",
+  "sink.i24": "In a hot lagoon part of the water dries up and the salt stays. How salty is the rest? Tap one. Then tap the check mark.",
+  "sink.i24.why": "The same 20 g are in 1/2 kg now: 20 ÷ 1 × 2 = 40. The rest is denser and may sink.",
+  "layer": "What does this do to the layering of the upper sea? Tap one. Then tap the check mark.",
+  "layer.s": "The top becomes lighter than before, or the water below denser.",
+  "layer.w": "The top becomes denser, or the layers are stirred.",
+  "layer.n": "Neither warmth, nor salt, nor mixing changes.",
+  "layer.r1": "The top warms and nobody stirs it.",
+  "layer.r2": "Fresh water is light and lies on top.",
+  "layer.r3": "Melt water has little salt.",
+  "layer.r4": "Rain thins the salt on top.",
+  "layer.r5": "The gap between top and bottom grows.",
+  "layer.r6": "A fresh, light lid.",
+  "layer.r7": "The lower layer becomes denser.",
+  "layer.r8": "A light layer can form at last.",
+  "layer.r9": "Wind stirs warm and cold together.",
+  "layer.r10": "The top grows denser and sinks.",
+  "layer.r11": "The upper water becomes saltier and denser.",
+  "layer.r12": "The salt stays behind, and evaporating cools.",
+  "layer.r13": "Mixing evens out warmth and salt.",
+  "layer.r14": "It has stirred cold water up.",
+  "layer.r15": "Cooled water sinks and mixes.",
+  "layer.r16": "Breaking stirs the layers there.",
+  "layer.r17": "Moonlight brings no heat worth naming.",
+  "layer.r18": "Neither warmth nor salt changes.",
+  "layer.r19": "Measuring does not stir a sea.",
+  "layer.r20": "Nothing reaches the sea.",
+  "layer.r21": "No difference, nothing to layer.",
+  "layer.r22": "A minute of shade changes the warmth of the water by next to nothing.",
+  "layer.r23": "The water stays as it is.",
+  "layer.r24": "Nothing was mixed, warmed or salted.",
+  "layer.r25": "Fresh water is lighter and stays on top.",
+  "layer.r26": "The top gets warmer and lighter, and nothing stirs it.",
+  "layer.r27": "The wind stirs, and the cooled water sinks.",
+  "layer.r28": "The light top layer is gone and denser water is on top.",
+  "layer.r29": "The beam brings no heat worth naming and moves no water.",
+  "layer.r30": "Nothing happens to the water."
+ }
+}

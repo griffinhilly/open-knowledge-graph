@@ -1,0 +1,783 @@
+{
+ "topic": "oven-temperature-verification-and-adjustment",
+ "learner": "self",
+ "understand": {
+  "offset": "real temperature minus dial = how far the oven is off; the cook moves the dial the other way",
+  "swing": "every oven swings up and down; one reading is not enough: wait, read several times, take the middle",
+  "spots": "top, bottom, back and front differ",
+  "time": "a cooler oven takes longer, so the cook looks later; a hotter one is done sooner, so the cook looks earlier",
+  "safe": "the oven temperature does not show that meat is safe; the food thermometer does",
+  "who": "a grown-up opens, places and reads; you calculate and draw"
+ },
+ "can": {
+  "log": {
+   "claim": "transfer",
+   "does": "reads a series of temperatures and says what the oven does"
+  },
+  "cause": {
+   "claim": "transfer",
+   "does": "finds out from the baking what is behind it"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out how far the oven is off and what to set"
+  },
+  "map": {
+   "claim": "explain",
+   "does": "draws a map of hot spots from a report and plans around it"
+  }
+ },
+ "errors": {
+  "turns-it-the-wrong-way": {
+   "looks": "corrects in the wrong direction",
+   "suggests": "may add when it should be less",
+   "next": "say: too hot, so the dial goes down"
+  },
+  "goes-by-one-reading": {
+   "looks": "trusts one number",
+   "suggests": "may not know that ovens swing",
+   "next": "ask: what did it show five minutes later?"
+  },
+  "blames-the-oven-for-spots": {
+   "looks": "takes a hot corner for a wrong dial",
+   "suggests": "may think the oven has one temperature",
+   "next": "ask: is all of it too dark, or only one side?"
+  },
+  "blames-the-spots-for-the-dial": {
+   "looks": "takes a wrong dial for a hot corner",
+   "suggests": "may look at one tray only",
+   "next": "ask: is it the same everywhere on the tray?"
+  },
+  "doubts-a-good-oven": {
+   "looks": "sees a fault in a normal swing",
+   "suggests": "may expect one steady number",
+   "next": "take the middle of the readings"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-log",
+   "can": "log",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "log",
+    "groups": {
+     "r": "the dial is right",
+     "h": "it runs hot: set the dial lower",
+     "c": "it runs cool: set the dial higher"
+    },
+    "items": [
+     {
+      "t": "340, 360, 345, 355",
+      "g": "r",
+      "e": {
+       "h": "doubts-a-good-oven",
+       "c": "doubts-a-good-oven"
+      }
+     },
+     {
+      "t": "365, 335, 360, 340",
+      "g": "r",
+      "e": {
+       "h": "doubts-a-good-oven",
+       "c": "doubts-a-good-oven"
+      }
+     },
+     {
+      "t": "350, 352, 349, 351",
+      "g": "r",
+      "e": {
+       "h": "doubts-a-good-oven",
+       "c": "doubts-a-good-oven"
+      }
+     },
+     {
+      "t": "330, 370, 335, 365",
+      "g": "r",
+      "e": {
+       "h": "doubts-a-good-oven",
+       "c": "doubts-a-good-oven"
+      }
+     },
+     {
+      "t": "345, 345, 350, 355",
+      "g": "r",
+      "e": {
+       "h": "doubts-a-good-oven",
+       "c": "doubts-a-good-oven"
+      }
+     },
+     {
+      "t": "370, 330, 360, 340",
+      "g": "r",
+      "e": {
+       "h": "doubts-a-good-oven",
+       "c": "doubts-a-good-oven"
+      }
+     },
+     {
+      "t": "355, 350, 345, 360",
+      "g": "r",
+      "e": {
+       "h": "doubts-a-good-oven",
+       "c": "doubts-a-good-oven"
+      }
+     },
+     {
+      "t": "338, 362, 341, 359",
+      "g": "r",
+      "e": {
+       "h": "doubts-a-good-oven",
+       "c": "doubts-a-good-oven"
+      }
+     },
+     {
+      "t": "325, 375, 330, 370",
+      "g": "r",
+      "e": {
+       "h": "doubts-a-good-oven",
+       "c": "doubts-a-good-oven"
+      }
+     },
+     {
+      "t": "344, 356, 348, 352",
+      "g": "r",
+      "e": {
+       "h": "doubts-a-good-oven",
+       "c": "doubts-a-good-oven"
+      }
+     },
+     {
+      "t": "360, 342, 358, 338",
+      "g": "r",
+      "e": {
+       "h": "doubts-a-good-oven",
+       "c": "doubts-a-good-oven"
+      }
+     },
+     {
+      "t": "375, 385, 370, 390",
+      "g": "h",
+      "e": {
+       "r": "goes-by-one-reading",
+       "c": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "350, 390, 365, 395",
+      "g": "h",
+      "e": {
+       "r": "goes-by-one-reading",
+       "c": "turns-it-the-wrong-way"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "400, 380, 395, 385",
+      "g": "h",
+      "e": {
+       "r": "goes-by-one-reading",
+       "c": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "372, 378, 375, 377",
+      "g": "h",
+      "e": {
+       "r": "goes-by-one-reading",
+       "c": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "360, 400, 370, 390",
+      "g": "h",
+      "e": {
+       "r": "goes-by-one-reading",
+       "c": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "390, 350, 385, 375",
+      "g": "h",
+      "e": {
+       "r": "goes-by-one-reading",
+       "c": "turns-it-the-wrong-way"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "410, 390, 405, 395",
+      "g": "h",
+      "e": {
+       "r": "goes-by-one-reading",
+       "c": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "366, 384, 371, 381",
+      "g": "h",
+      "e": {
+       "r": "goes-by-one-reading",
+       "c": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "380, 370, 382, 368",
+      "g": "h",
+      "e": {
+       "r": "goes-by-one-reading",
+       "c": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "355, 395, 380, 390",
+      "g": "h",
+      "e": {
+       "r": "goes-by-one-reading",
+       "c": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "385, 365, 378, 372",
+      "g": "h",
+      "e": {
+       "r": "goes-by-one-reading",
+       "c": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "325, 320, 330, 325",
+      "g": "c",
+      "e": {
+       "r": "goes-by-one-reading",
+       "h": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "350, 310, 335, 305",
+      "g": "c",
+      "e": {
+       "r": "goes-by-one-reading",
+       "h": "turns-it-the-wrong-way"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "300, 320, 305, 315",
+      "g": "c",
+      "e": {
+       "r": "goes-by-one-reading",
+       "h": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "330, 310, 325, 315",
+      "g": "c",
+      "e": {
+       "r": "goes-by-one-reading",
+       "h": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "322, 328, 324, 326",
+      "g": "c",
+      "e": {
+       "r": "goes-by-one-reading",
+       "h": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "340, 310, 330, 320",
+      "g": "c",
+      "e": {
+       "r": "goes-by-one-reading",
+       "h": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "290, 310, 295, 305",
+      "g": "c",
+      "e": {
+       "r": "goes-by-one-reading",
+       "h": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "345, 305, 330, 320",
+      "g": "c",
+      "e": {
+       "r": "goes-by-one-reading",
+       "h": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "318, 332, 321, 329",
+      "g": "c",
+      "e": {
+       "r": "goes-by-one-reading",
+       "h": "turns-it-the-wrong-way"
+      }
+     },
+     {
+      "t": "310, 350, 315, 325",
+      "g": "c",
+      "e": {
+       "r": "goes-by-one-reading",
+       "h": "turns-it-the-wrong-way"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "335, 315, 328, 322",
+      "g": "c",
+      "e": {
+       "r": "goes-by-one-reading",
+       "h": "turns-it-the-wrong-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dial-spot-or-cook",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cause",
+    "groups": {
+     "d": "the dial is off",
+     "p": "hot and cool spots",
+     "k": "something the cook did"
+    },
+    "items": [
+     {
+      "t": "Every recipe needs ten minutes more, whatever it is.",
+      "g": "d",
+      "e": {
+       "p": "blames-the-spots-for-the-dial",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "Cookies, bread and pies are all too dark at the shortest time, evenly.",
+      "g": "d",
+      "e": {
+       "p": "blames-the-spots-for-the-dial",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "Two thermometers show 375°F while the dial says 350°F.",
+      "g": "d",
+      "e": {
+       "p": "blames-the-spots-for-the-dial",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "All cakes brown fast, crack on top and are wet inside, on each rack.",
+      "g": "d",
+      "e": {
+       "p": "blames-the-spots-for-the-dial",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "Since the repair everything comes out pale, corner to corner.",
+      "g": "d",
+      "e": {
+       "p": "blames-the-spots-for-the-dial",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "The neighbor’s oven bakes the same dough right; this one is always late.",
+      "g": "d",
+      "e": {
+       "p": "blames-the-spots-for-the-dial",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "Four trays in a row, turned halfway, evenly too dark.",
+      "g": "d",
+      "e": {
+       "p": "blames-the-spots-for-the-dial",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "At 400°F on the dial the thermometer settles around 370°F, again and again.",
+      "g": "d",
+      "e": {
+       "p": "blames-the-spots-for-the-dial",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "A test tray of bread slices is evenly dark after half the usual time.",
+      "g": "d",
+      "e": {
+       "p": "blames-the-spots-for-the-dial",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "Muffins from three recipes, three days, all flat and pale at the recipe’s time.",
+      "g": "d",
+      "e": {
+       "p": "blames-the-spots-for-the-dial",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "The oven has lagged behind recipes in the same way for years, on all racks.",
+      "g": "d",
+      "e": {
+       "p": "blames-the-spots-for-the-dial",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "The back row is dark, the front row pale.",
+      "g": "p",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "Bread slices on a tray: only the left corner is black.",
+      "g": "p",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "The upper tray is done, the lower one is not.",
+      "g": "p",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "The cake is higher on the right side, each time.",
+      "g": "p",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "Cookies near the fan are brown, the others are not.",
+      "g": "p",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "A pizza is burnt under one edge only.",
+      "g": "p",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "After the tray is turned halfway, all cookies match.",
+      "g": "p",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "The pie on the lowest rack has a dark bottom and a white top.",
+      "g": "p",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "Muffins in the middle are right, those along the wall are dry.",
+      "g": "p",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "Thermometer in front 340°F, in the back 365°F, dial 350°F.",
+      "g": "p",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "One potato of twelve is always hard: the one at the door.",
+      "g": "p",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "The tray went in at the beep, long before the thermometer reached 350°F.",
+      "g": "k",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "p": "blames-the-oven-for-spots"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Somebody opened the door six times to look.",
+      "g": "k",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "p": "blames-the-oven-for-spots"
+      }
+     },
+     {
+      "t": "Two frozen casseroles at once; last week it was one, thawed.",
+      "g": "k",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "p": "blames-the-oven-for-spots"
+      }
+     },
+     {
+      "t": "The dark pan burned the bottom; the light pan did not.",
+      "g": "k",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "p": "blames-the-oven-for-spots"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A sheet of foil covered the whole rack, and the top stayed raw.",
+      "g": "k",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "p": "blames-the-oven-for-spots"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Twice the batter in the same pan: raw in the middle.",
+      "g": "k",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "p": "blames-the-oven-for-spots"
+      }
+     },
+     {
+      "t": "The recipe said 180 degrees; it meant Celsius, and the dial shows Fahrenheit.",
+      "g": "k",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "p": "blames-the-oven-for-spots"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The trays stood so close that air could not pass between them.",
+      "g": "k",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "p": "blames-the-oven-for-spots"
+      }
+     },
+     {
+      "t": "The cake was taken out after 20 minutes; the recipe says 40.",
+      "g": "k",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "p": "blames-the-oven-for-spots"
+      }
+     },
+     {
+      "t": "Only today it is pale: the broiler setting was on, not bake.",
+      "g": "k",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "p": "blames-the-oven-for-spots"
+      }
+     },
+     {
+      "t": "The fan was on, though the recipe says to lower the heat with a fan.",
+      "g": "k",
+      "e": {
+       "d": "blames-the-oven-for-spots",
+       "p": "blames-the-oven-for-spots"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "correct-the-dial",
+   "can": "sum",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "log": "dial 350°F; readings 330, 320, 330, 320; recipe 375°F",
+      "key": "middle 325, 25 too cool; set 400°F"
+     },
+     {
+      "log": "dial 350°F; readings 380, 370, 385, 365; recipe 325°F",
+      "key": "middle 375, 25 too hot; set 300°F"
+     },
+     {
+      "log": "dial 180°C; readings 170, 160, 170, 160; recipe 200°C",
+      "key": "middle 165, 15 too cool; set 215°C"
+     },
+     {
+      "log": "dial 400°F; readings 390, 410, 395, 405; recipe 400°F",
+      "key": "middle 400: nothing to correct; it only swings"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a grown-up measured, you calculate: {log}",
+   "ask": "add the readings and divide by how many there are | how far is that from the dial, and which way? | what should the dial show for the recipe? | does this correction hold at 450°F too? how could you find out? | compare: {key}",
+   "watch": [
+    {
+     "see": "If you moved the dial against the error",
+     "means": "Too cool: dial up; too hot: dial down.",
+     "next": "Check by adding: dial plus error gives the wish."
+    },
+    {
+     "see": "If you used the first reading only",
+     "means": "Ovens swing.",
+     "next": "Do the sum with all four, and see how far off one alone would be."
+    },
+    {
+     "see": "If you doubt that it holds at 450°F",
+     "means": "Good: an oven may be off by another amount up there.",
+     "next": "A second log at 450°F answers it."
+    },
+    {
+     "see": "If the last case confused you",
+     "means": "A swing is normal.",
+     "next": "Correct only when the middle is off."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "map-of-the-oven",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rep": "nine slices of toast in three rows: back row dark, middle row golden, front row pale",
+      "key": "hot in the back; turn the tray halfway; the dial may be right"
+     },
+     {
+      "rep": "two trays of cookies: upper tray dark on top, lower tray dark below",
+      "key": "heat gathers at top and bottom; one tray in the middle, or swap them halfway"
+     },
+     {
+      "rep": "nine slices of toast: all evenly dark after half the time",
+      "key": "no spot: it runs hot; measure and set the dial lower"
+     },
+     {
+      "rep": "a cake that is always higher on the left",
+      "key": "hotter on one side; turn it halfway, but not before it has set"
+     }
+    ]
+   },
+   "materials": "paper and two colors",
+   "setup": "a baker reports: {rep}",
+   "ask": "draw the oven from above and color it | is it a spot, or is the whole oven off? how can you tell? | what will the baker do next time? | which test would show whether you are right? | compare: {key}",
+   "watch": [
+    {
+     "see": "If your plan fits your map",
+     "means": "That is what the map is for.",
+     "next": "Write it on a card for the oven door."
+    },
+    {
+     "see": "If you corrected the dial for a spot",
+     "means": "Then the good places go wrong too.",
+     "next": "Turn the tray first."
+    },
+    {
+     "see": "If you cannot tell spot from dial",
+     "means": "Look at the evenness: all alike means dial.",
+     "next": "Compare the third report with the first."
+    },
+    {
+     "see": "If you would like to do the toast test",
+     "means": "A hot oven and hot trays.",
+     "next": "Ask a grown-up to do it, and color the map from the slices."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "putting a thermometer into a hot oven": "a grown-up does it",
+  "opening the oven to set its inside screw": "gas or current: a repair person",
+  "generator wanted": "dial, readings, recipe: what to set"
+ },
+ "lines": {
+  "log": "dial at 350°F, thermometer on the middle rack, a reading every 10 minutes after the oven was fully hot. what do you conclude?",
+  "log.r": "the readings swing around 350°F, and their middle is within about 10 degrees of it",
+  "log.h": "the middle of the readings is well above 350°F",
+  "log.c": "the middle of the readings is well below 350°F",
+  "log.w1": "one reading is 350, but the middle of all four is 375",
+  "log.w2": "one reading is 350, but the middle of all four is 375",
+  "log.w3": "one reading is 350, but the middle of all four is 325",
+  "log.w4": "one reading is 350, but the middle of all four is 325",
+  "cause": "the baked food tells a story. what is the likeliest cause?",
+  "cause.d": "everything on every tray and every rack is too dark or too pale at the recipe’s time",
+  "cause.p": "one side, one corner or one rack differs from the rest",
+  "cause.k": "the oven is fine; the start, the door, the pan or the amount was different",
+  "cause.w1": "many ovens beep before walls and racks are hot",
+  "cause.w2": "a dark pan takes up more heat",
+  "cause.w3": "the foil kept the hot air from moving",
+  "cause.w4": "180°C is about 355°F"
+ },
+ "sources": [
+  "https://www.americastestkitchen.com/equipment-reviews/1638-oven-thermometers (summary only)",
+  "https://searshomeservices.com/blog/how-to-tell-if-your-oven-is-accurate-and-working-properly (summary only)",
+  "practice/specs/oven-temperature-and-preheating.json",
+  "means of all readings: checked by script"
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "title": "Naming your files",
+ "intro": "You are learning to name files so that you can tell them apart and they sort well.",
+ "errors": {
+  "asks-too-much": {
+   "means": "You may be calling a clear name empty.",
+   "next": "A name need not tell everything. Ask whether you could choose it from a list."
+  },
+  "forbids-too-much": {
+   "means": "You may think a harmless character is forbidden.",
+   "next": "Learn the nine: < > : \" / \\ | ? *"
+  },
+  "knows-it-today": {
+   "means": "You may find an empty name good enough because you still remember it.",
+   "next": "Ask what a stranger would think is in it."
+  },
+  "overlooks-the-sign": {
+   "means": "You may have missed a forbidden character.",
+   "next": "Go through the name character by character."
+  },
+  "reads-numbers-as-wholes": {
+   "means": "You may be sorting by the size of the number, or by time.",
+   "next": "Cover all but the first character that differs."
+  },
+  "trusts-the-word-final": {
+   "means": "You may be taking the word “final” to mean the newest.",
+   "next": "Look at the date or at a number."
+  }
+ },
+ "tasks": {
+  "says-enough": {
+   "title": "Does it say enough?",
+   "about": "This checks that you can judge a file name."
+  },
+  "who-stands-first": {
+   "title": "Who stands first?",
+   "about": "This checks that you can predict how names sort and what a name tells."
+  },
+  "a-rule-for-strangers": {
+   "title": "A rule for strangers",
+   "materials": "paper, a pencil",
+   "setup": "Files: {f}",
+   "say": "Make a naming rule: which parts, in what order, joined how? Write it like date_topic_version. Name every file by it. Sort the names character by character. A partner, or you tomorrow, finds this from the names alone: {s}. One possible name: {b}. Which part did nobody need? Take it out.",
+   "watch": [
+    {
+     "see": "If your pattern has six parts:",
+     "means": "Nobody will keep to it.",
+     "next": "Keep the two or three that tell files apart."
+    },
+    {
+     "see": "If you write dates such as 5-6:",
+     "means": "It may mean May or June, and it sorts badly.",
+     "next": "Write 2026-05-06."
+    },
+    {
+     "see": "If your partner needs to ask:",
+     "means": "The name lacks what tells two files apart.",
+     "next": "Compare the two names and find where they differ."
+    },
+    {
+     "see": "If your order differs from the one here:",
+     "means": "That is fine when what you look for stands first.",
+     "next": "Say why you chose it."
+    }
+   ],
+   "values": {
+    "a photo of a red kite on the beach, May 4, 2026; the same kite on May 6; a drawing of a kite; a receipt for string, April 30": "a photo of a red kite on the beach from May 4, 2026; one of the same kite on May 6; a drawing of a kite; a receipt for string from April 30",
+    "the photo from May 6": "the photo from May 6",
+    "2026-05-06_kite-beach_photo": "2026-05-06_kite-beach_photo",
+    "three drafts of a letter to the town about a crossing, March 2 to March 20, 2027; the answer of the town, April 2": "three drafts of a letter to the town about a crossing, from March 2 to 20, 2027, and the town’s answer of April 2",
+    "the newest draft": "the newest draft",
+    "2027-03-20_crossing-letter_v03": "2027-03-20_crossing-letter_v03",
+    "the parts for drum, flute and voice of a song called River; an older version of the flute part": "the drum, flute and voice parts of a song called River, and an older flute part",
+    "the valid flute part": "the flute part that counts now",
+    "river_flute_v02": "river_flute_v02",
+    "lists of who brings what to a picnic in June, July and August 2026; a map; a weather table": "lists of who brings what to picnics in June, July and August 2026, a map and a weather table",
+    "the July list": "the July list",
+    "2026-07_picnic_list": "2026-07_picnic_list"
+   }
+  },
+  "which-one-counts": {
+   "title": "Which one counts?",
+   "materials": "paper, a pencil",
+   "setup": "These lie in one folder:\n{l}",
+   "say": "Which one counts? Write your guess and how sure you are. Compare: {n}. Rename them so nobody has to guess. One way: {g}. What must a whole team do to keep the numbers true? When is a number not enough, so you need a note on what changed?",
+   "watch": [
+    {
+     "see": "If you trust the word “final”:",
+     "means": "It was true for one evening.",
+     "next": "Ask what the next one will be called."
+    },
+    {
+     "see": "If you want to delete all but one:",
+     "means": "Perhaps later, but not yet.",
+     "next": "Move the older ones into a folder Old, then open the newest."
+    },
+    {
+     "see": "If you use dates and not numbers:",
+     "means": "That works too, but two versions on one day need more.",
+     "next": "Say what you would add."
+    },
+    {
+     "see": "If you say a shared document needs no versions:",
+     "means": "Often right, since it keeps its own history.",
+     "next": "Ask what happens when somebody sends a copy as a file."
+    }
+   ],
+   "values": {
+    "poster.png (Monday), poster_final.png (Tuesday), poster_final2.png (Wednesday), poster_ok.png (Tuesday evening)": "“poster.png” (Monday), “poster_final.png” (Tuesday), “poster_final2.png” (Wednesday), “poster_ok.png” (Tuesday evening)",
+    "poster_final2, if the days are right; ok and final do not tell": "poster_final2, if the days are right, since “ok” and “final” tell nothing",
+    "poster_v01 to poster_v04": "poster_v01 to poster_v04",
+    "speech_Ana.docx (3 pages), speech_Ben.docx (4 pages), speech.docx (3 pages); Ana and Ben each changed the first one": "“speech_Ana.docx” (3 pages), “speech_Ben.docx” (4 pages), “speech.docx” (3 pages). Ana and Ben each changed the first one.",
+    "none: two people changed one text at the same time; the changes must be put together": "none, because two people changed one text at once, and the changes must be joined",
+    "speech_v01, speech_v02-ana, speech_v02-ben, speech_v03": "speech_v01, speech_v02-ana, speech_v02-ben, speech_v03",
+    "list_v1, list_v2, list_v10, list_v9": "list_v1, list_v2, list_v10, list_v9",
+    "list_v10; sorted character by character it stands before v2": "list_v10, although sorting by characters puts it before v2",
+    "list_v01, v02, v09, v10": "list_v01, v02, v09, v10",
+    "budget_2026.xlsx, budget_2026_corrected.xlsx, budget_2026_corrected_old.xlsx": "“budget_2026.xlsx”, “budget_2026_corrected.xlsx”, “budget_2026_corrected_old.xlsx”",
+    "budget_2026_corrected, most likely; ask or open them, since old was added later": "budget_2026_corrected most likely, but open them or ask, since “old” came later",
+    "budget-2026_v01, v02, v03, with a line in the file saying what changed": "budget-2026_v01, v02 and v03, each with a line in the file saying what changed"
+   }
+  }
+ },
+ "lines": {
+  "name": "A name for a file on a Windows computer. What is it? Tap one. Then tap the check mark.",
+  "name.g": "It says what is inside, and every character is allowed.",
+  "name.p": "It is accepted, but in a year you would have to open it.",
+  "name.x": "It holds one of the nine characters that Windows refuses.",
+  "name.w3": "It gives the topic and the version.",
+  "name.w4": "Spaces are allowed, though some older tools stumble over them.",
+  "name.w13": "The word “final” does not say what it is.",
+  "name.w14": "It was new at that time, but new what?",
+  "name.w15": "A camera’s number counts photos and tells nothing about them.",
+  "name.w18": "It says how the file was made, not what it is.",
+  "name.w20": "Which subject and which week? After ten of these it says nothing.",
+  "name.w21": "It does not say what it is right for.",
+  "name.w22": "It gives a day but no topic.",
+  "name.w23": "The colon is not allowed.",
+  "name.w24": "The slash separates folders.",
+  "name.w25": "The question mark is not allowed.",
+  "name.w26": "The asterisk is not allowed.",
+  "name.w27": "Straight quotation marks are not allowed.",
+  "name.w28": "The vertical bar is not allowed.",
+  "name.w29": "The sign for “less than” is not allowed.",
+  "name.w30": "The sign for “more than” is not allowed.",
+  "name.w31": "The colon in the time is not allowed, so write 10-30.",
+  "name.w32": "The backslash separates folders in Windows.",
+  "name.w33": "The slash is not allowed, so write 3-4-time.",
+  "sort.i1": "A program sorts these names character by character. Which stands last? Tap one. Then tap the check mark.",
+  "sort.i1.why": "Character by character, the order is plan1, plan10, plan2.",
+  "sort.i2": "A program sorts these names character by character. Which stands first? Tap one. Then tap the check mark.",
+  "sort.i2.why": "Character by character, the order is song12, song3, song9.",
+  "sort.i3": "A program sorts these names character by character. Which stands last? Tap one. Then tap the check mark.",
+  "sort.i3.why": "Character by character, the order is 1-9-2027, 12-1-2026, 3-5-2026.",
+  "sort.i4": "A program sorts these names character by character. Which stands first? Tap one. Then tap the check mark.",
+  "sort.i4.why": "Character by character, the order is 2026-02-28, 2026-03-05, 2026-11-01.",
+  "sort.i5": "A program sorts these names character by character. Which stands first? Tap one. Then tap the check mark.",
+  "sort.i5.why": "Character by character, the order is 25-1-2026, 4-12-2026, 5-6-2027.",
+  "sort.i6": "A program sorts these names character by character. Which stands first? Tap one. Then tap the check mark.",
+  "sort.i6.why": "Character by character, the order is part03, part10, part11.",
+  "sort.i7": "A program sorts these names character by character. Which stands first? Tap one. Then tap the check mark.",
+  "sort.i7.why": "Character by character, the order is part10, part11, part3.",
+  "sort.i8": "A program sorts these names character by character. Which stands first? Tap one. Then tap the check mark.",
+  "sort.i8.why": "Character by character, the order is april-2027, june-2025, may-2026.",
+  "sort.i9": "A program sorts these names character by character. Which stands last? Tap one. Then tap the check mark.",
+  "sort.i9.why": "Character by character, the order is draft07, draft08, draft60.",
+  "sort.i10": "A program sorts these names character by character. Which stands first? Tap one. Then tap the check mark.",
+  "sort.i10.why": "Character by character, the order is page100, page20, page3.",
+  "sort.i11": "A program sorts these names character by character. Which stands first? Tap one. Then tap the check mark.",
+  "sort.i11.why": "Character by character, the order is friday, monday, tuesday.",
+  "sort.i12": "A program sorts these names character by character. Which stands last? Tap one. Then tap the check mark.",
+  "sort.i12.why": "Character by character, the order is 1-monday, 2-tuesday, 5-friday.",
+  "sort.i13": "Which names stand right in both? Tap one. Then tap the check mark.",
+  "sort.i13.why": "With a zero in front, both ways give the same order.",
+  "sort.i14": "Which one is the newest? Tap one. Then tap the check mark.",
+  "sort.i14.why": "Each was new once, so only the date or the text can tell.",
+  "sort.i15": "Which one is the newest? Tap one. Then tap the check mark.",
+  "sort.i15.why": "A count that always goes up shows the order.",
+  "sort.i16": "Which day is it? Tap one. Then tap the check mark.",
+  "sort.i16.why": "Countries write dates in different orders, but 2026-04-05 reads alike.",
+  "sort.i17": "Which names do it? Tap one. Then tap the check mark.",
+  "sort.i17.why": "The first characters decide the order, so number them. By letters, “bus” or “end” would come first.",
+  "sort.i18": "What is it now? Tap one. Then tap the check mark.",
+  "sort.i18.why": "The ending after the last dot is a label for the kind.",
+  "sort.i19": "What can go? Tap one. Then tap the check mark.",
+  "sort.i19.why": "The name need not repeat the folder, until you send the file away.",
+  "sort.i20": "What helps that person? Tap one. Then tap the check mark.",
+  "sort.i20.why": "The reader has forty files with the same name.",
+  "sort.i21": "What should come first if you mostly look by place? Tap one. Then tap the check mark.",
+  "sort.i21.why": "The first part decides the order, so put your search word there.",
+  "sort.i22": "What is the trouble? Tap one. Then tap the check mark.",
+  "sort.i22.why": "A data office at Harvard advises about 40 to 50 characters.",
+  "sort.i23": "What is sensible? Tap one. Then tap the check mark.",
+  "sort.i23.why": "Renaming 200 files is often not worth it, and a note explains.",
+  "sort.i24": "What usually happens? Tap one. Then tap the check mark.",
+  "sort.i24.why": "Other systems may keep both, so never rely on a capital letter alone."
+ }
+}

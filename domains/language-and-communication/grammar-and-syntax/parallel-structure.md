@@ -26,63 +26,86 @@ status: validated
 # Parallel Structure
 
 ## Core Idea
-Parallel structure means expressing coordinated elements — items in a list, compared alternatives, or paired constructions — in the same grammatical form. "She likes hiking, swimming, and biking" is parallel (three gerunds); "She likes hiking, to swim, and bikes" is not. Parallelism applies to words, phrases, clauses, and even sentences in a series. Correlative conjunctions (both...and, not only...but also, either...or) impose especially strict parallelism requirements, because the element after the first conjunction must match the element after the second in grammatical form.
+When you join things, give them the same form, called parallel structure. “She likes hiking, to swim and she bikes” is not parallel. “She likes hiking, swimming and biking” is parallel. This goes for lists, for both sides of “than,” and for pairs such as “both … and.” The message stays, and only the form changes.
 
 ## How It's Best Learned
-Underline the coordinated elements in sentences and check whether they share the same grammatical form — all nouns, all infinitives, all prepositional phrases. When they do not match, rewrite to make them parallel. Then practice constructing original sentences using correlative conjunctions, verifying that both sides mirror each other.
+1. Ring “and,” “or,” “but,” “than” and the pair words.
+2. Write the joined parts under one another.
+3. Look at the first word of each. Is it “to,” a word with “-ing,” a thing or a small word?
+4. Change the odd one.
+5. With pair words, look at what follows “both” and what follows “and.” If they do not match, move the first one.
+
+You can work alone or with any partner. If you are stuck, say the words before the list in front of each part. “She likes hiking.” “She likes to swim.” “She likes she bikes.” There it breaks.
 
 ## Common Misconceptions
-- Thinking parallelism applies only to lists; it is equally important in comparisons (more X than Y), paired constructions (not only...but also), and compound predicates.
-- Fixing faulty parallelism by changing meaning rather than form; the goal is to express the same ideas in matching grammatical structures, not to alter what is being said.
+- You may think this is only for lists. “To ask is better than guessing” breaks too.
+- You may think the parts must be the same length. Only the form counts.
+- You may mend the form and lose a fact.
+- You may put “both” or “either” too early, as in “She both is a singer and a dancer.” Move it: “She is both a singer and a dancer.”
+- You may think a break is always a mistake. A joke or a speech may break the row on purpose.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following sentences contains faulty parallelism?"
+- question: "Which sentence is not parallel?"
   type: multiple-choice
   options:
-    - "She enjoys hiking, swimming, and cycling on weekends"
-    - "The report was thorough, well-organized, and it contained useful recommendations"
-    - "He is both a skilled negotiator and a patient listener"
-    - "We need to reduce costs, improve efficiency, and retain top talent"
+    - "He would rather walk than ask."
+    - "I like to walk and sleeping late."
+    - "She is quick, calm and hard to fool."
+    - "They came by train and on foot."
   answer: 1
-  explanation: "Option B mixes two adjectives ('thorough,' 'well-organized') with a full predicate clause ('it contained useful recommendations'). The coordinated elements after 'was' should all be the same grammatical form. Fixed version: 'The report was thorough, well-organized, and full of useful recommendations' (three adjective phrases) or 'The report was thorough, was well-organized, and contained useful recommendations' (three predicate phrases). Options A, C, and D are all parallel: A has three gerunds, C has two noun phrases after 'both...and,' D has three infinitive phrases."
+  explanation: "“To walk” stands on one side and “sleeping” on the other. “Hard to fool” is longer than “quick,” but it also tells what she is like."
 
-- question: "A student writes: 'She not only revised the draft but also proofreading the final copy.' What is the error, and how should it be fixed?"
+- question: "“She not only wrote a song but also a play.” How do you mend it with one move?"
   type: multiple-choice
   options:
-    - "The correlative conjunction is wrong — 'not only...but also' cannot coordinate verbs"
-    - "The elements after the two conjunctions don't match: 'revised' (past tense verb) follows 'not only,' but 'proofreading' (participle) follows 'but also.' Fix: 'She not only revised the draft but also proofread the final copy'"
-    - "The sentence needs a comma before 'but also' to be grammatically correct"
-    - "The error is in verb tense: both verbs should be present tense"
-  answer: 1
-  explanation: "With correlative conjunctions like 'not only...but also,' the grammatical form immediately following each conjunction must match. After 'not only' comes 'revised' (simple past verb); after 'but also' should also come a simple past verb. 'Proofreading' is a participle, not a simple past verb — the forms don't match. The fix 'not only revised...but also proofread' makes both elements simple past verbs. This is the strictest parallelism requirement: correlative conjunctions demand exact grammatical symmetry between their two halves."
+    - "Put “not only” after “wrote.”"
+    - "Take “also” away."
+    - "Put a comma after “song.”"
+    - "Change “wrote” to “writes.”"
+  answer: 0
+  explanation: "In “She wrote not only a song but also a play,” a thing follows each pair word. Before, a verb followed the first one."
 
-- question: "Parallelism applies not only to items in a list but also to comparisons, compound predicates, and correlative conjunction constructions."
+- question: "Parallel structure matters in lists, and also on both sides of “than” and after pair words."
   type: true-false
   answer: true
-  explanation: "Parallelism is a broad principle governing any coordinated grammatical elements. It applies whenever two or more elements are joined by a conjunction and must function at the same grammatical level. 'The policy saves time and is cheaper' is faulty parallelism in a compound predicate (not a list). 'More X than Y' comparisons require matching forms on both sides. 'Both...and' and 'not only...but also' constructions are the strictest cases. The misconception that parallelism is a list rule causes writers to miss violations in all these other contexts."
+  explanation: "Whatever “and,” “than” or a pair word joins should have the same form."
 
-- question: "Fixing faulty parallelism usually requires rewriting the entire sentence rather than just changing the non-parallel element."
+- question: "The parts of a list must be of about the same length."
   type: true-false
   answer: false
-  explanation: "In most cases, fixing faulty parallelism requires only changing the non-conforming element to match the form established by the other elements. 'She enjoys hiking, to swim, and cycling' can be fixed by changing only the middle element: 'hiking, swimming, and cycling.' The rest of the sentence stays the same. Only when the existing forms genuinely conflict — and no single form works for all elements — does more extensive rewriting become necessary. The repair is targeted, not wholesale."
+  explanation: "Only the form counts. “It is short, clear and hard to break” is even."
 
-- question: "Explain what 'parallel structure' means in terms of grammatical form, and explain why correlative conjunctions like 'both...and' and 'not only...but also' impose especially strict requirements compared to a simple list."
+- question: "Why does “To ask is better than guessing” sound uneven? Mend it in two ways."
   type: short-answer
-  answer: "Parallel structure means that coordinated elements — items joined by a conjunction — must be expressed in the same grammatical form (all nouns, all infinitives, all prepositional phrases, etc.). In a simple list, the first item establishes the pattern and the rest must follow it. Correlative conjunctions are stricter because they have two separate conjunction words, each introducing one element, and those two elements must mirror each other exactly. More importantly, the placement of the first conjunction determines what grammatical unit follows it, and the second half must match that same unit — so 'both is a doctor and practices law' fails not just in form but in the structural symmetry the correlative construction demands."
-  explanation: "The deeper reason correlative conjunctions are strict is that they create a two-part symmetrical frame: the reader expects the second half to complete the pattern set up by the first. When the two halves don't match grammatically, the sentence creates a structural imbalance that readers feel as awkward even if they can't name the rule. Fixing it often requires repositioning the first conjunction: 'She both is a doctor and practices law' → 'She is both a doctor and a lawyer' (move 'both' so both halves are noun phrases)."
+  answer: "“To ask” and “guessing” are two forms on the two sides of “than.” Write “To ask is better than to guess,” or “Asking is better than guessing.”"
+  explanation: "Both repairs say the same. Choose the one that fits the sentences around it."
 ```
 
 ## Explainer
 
-You already know from sentence structure that sentences combine words into functional units — subjects, verbs, objects, modifiers — and that coordinating conjunctions like *and*, *but*, and *or* join elements of equal grammatical rank. **Parallel structure** is the rule that governs what "equal rank" means in practice: when elements are joined by a conjunction, they must be expressed in the same grammatical form.
+A list on a door says: “Fill the pot. The bean goes in. Watering it.” Each line begins in another way, and you must start thinking anew each time.
 
-The most intuitive case is a simple list. *She enjoys hiking, swimming, and cycling* is parallel because all three items are gerunds (noun-like verb forms ending in *-ing*). Change one and the sentence breaks: *She enjoys hiking, to swim, and cycling.* The meaning is identical, but the form is inconsistent — two gerunds and an infinitive. Your ear already detects this as wrong, even if you can't name the rule. The fix is always to pick one form and apply it consistently: either *hiking, swimming, and cycling* or *to hike, to swim, and to cycle*.
+Joined parts in the same form are called parallel. A reader learns the form once. Then they only have to take in what is new.
 
-The same principle extends to **comparisons** and **compound predicates**, where the elements on either side of the conjunction must match. *The new policy saves time and money* is parallel (two nouns after the verb). *The new policy saves time and is cheaper* is not — one noun and one predicate. To fix it: *The new policy saves time and costs less* (two verbs), or *The new policy is faster and cheaper* (two adjectives). You're not changing what's being said — you're choosing a consistent grammatical lane and staying in it.
+This works for lists: “cold, dark and damp.” It does not work in “cold, dark and it had no window.”
 
-**Correlative conjunctions** — paired conjunctions like *both…and*, *not only…but also*, *either…or*, *neither…nor* — impose the strictest parallelism requirement. Whatever grammatical form immediately follows the first conjunction must be mirrored exactly after the second. *She is both a doctor and a lawyer* is parallel (noun after *both*, noun after *and*). *She both is a doctor and practices law* is not — the *both* is placed before the verb, but *and* is placed before the noun phrase, so the two halves don't match. The fix: *She is both a doctor and a lawyer* (move *both* so both halves are noun phrases) or *She both treats patients and argues cases* (both halves are verb phrases).
+It also works for both sides of “than”: “To ask is better than to guess.”
 
-To edit for parallelism, identify the conjunction, underline everything it connects, and ask: are all these items the same grammatical type — all nouns, all verbs, all adjectives, all prepositional phrases? If not, choose the form that fits best and rewrite the outliers. The goal is never to change the meaning — it is to express the same ideas in grammatically matching structures, making the sentence easier to process and more satisfying to read.
+And it works for pairs: “both … and,” “either … or,” “neither … nor,” “not only … but also.” Put the same form after each word of the pair.
+
+Here is a worked example: “We were told to be quiet, to sit down and that we should wait.”
+
+1. Ring “and.”
+2. Write the parts under one another: “to be quiet,” “to sit down,” “that we should wait.”
+3. Look at the first words: “to,” “to,” “that.” The third is the odd one.
+4. Change it to “to wait.”
+5. Check the message. There are still three orders: “We were told to be quiet, to sit down and to wait.”
+
+A pair word can stand in the wrong place: “She both is a singer and a dancer.” After “both” stands “is,” and after “and” stands “a dancer.” Move “both”: “She is both a singer and a dancer.” In talk, hardly anybody minds.
+
+The parts need not be equally long.
+
+Speakers love three equal parts. A break at the end can make people laugh or listen. “It warms the hands, it warms the face, and it ruins the shirt.”
 

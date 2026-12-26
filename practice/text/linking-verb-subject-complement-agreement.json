@@ -1,0 +1,97 @@
+{
+ "title": "Linking verbs and agreement",
+ "intro": "You are learning verbs that tie a subject to what it is like. You will see which side they agree with.",
+ "errors": {
+  "goes-with-what-follows": {
+   "means": "The word after the verb stands right beside the gap, so it pulls.",
+   "next": "Cover all that comes after the gap."
+  },
+  "name-or-quality": {
+   "means": "Both kinds of word tell about the subject.",
+   "next": "Try “a” or “the” before the word. If it fits, the word names."
+  },
+  "misses-the-link": {
+   "means": "You may know this verb as an action.",
+   "next": "Put “was” in its place. Is the sentence still true?"
+  },
+  "takes-an-object-for-a-link": {
+   "means": "You may know this verb as a link.",
+   "next": "Put “was” in its place. Would “she was the key” make sense?"
+  }
+ },
+ "tasks": {
+  "two-sides-one-verb": {
+   "title": "Two sides, one verb",
+   "about": "This checks that you can choose the verb when the two sides differ in number."
+  },
+  "name-quality-or-object": {
+   "title": "Name, quality or object",
+   "about": "This checks that you can tell a name, a description and an object after the same verb."
+  },
+  "my-lunch-is-the-moon": {
+   "title": "A poem of equals",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write a poem of equals about {t}.",
+   "say": "Write six to eight lines. Each one says that something is something else. Use “is” or “are,” and once “became” or “seems.”\nIn at least three lines, let one side be one thing and the other side many. For example:\n“{x}”\nCheck each verb. Cover all that comes after it. Does it fit what stands before?\nTurn one line round so that it begins with the other side. What happens to the verb, and to the picture?\nRead your poem aloud, or copy it out large.",
+   "watch": [
+    {
+     "see": "If your verb goes with the second half:",
+     "means": "The ear follows the nearest word.",
+     "next": "Cover the second half and read again."
+    },
+    {
+     "see": "If all your lines begin with the same word:",
+     "means": "That makes a drumbeat, which you may want.",
+     "next": "Turn two of them round."
+    },
+    {
+     "see": "If you wrote “like” in each line:",
+     "means": "Those lines are comparisons, which are fine too.",
+     "next": "Take “like” out once and see which line is stronger."
+    },
+    {
+     "see": "If a line sounds bumpy with one side many:",
+     "means": "The rule is kept, but the ear is not pleased.",
+     "next": "Use “became,” “seems” or “needs,” or turn the line round."
+    }
+   ]
+  },
+  "five-verbs-two-lives": {
+   "title": "A verb with two lives",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A verb with two lives: “{v}”",
+   "say": "Here are two sentences:\n1. “{a}”\n2. “{b}”\nPut “was” or “were” in the place of the verb. Which sentence keeps its sense?\nExplain why the test works. What does the verb do in the first, and what in the second?\nTest the test. Does it fail for “He looked well” or “She stayed at home”? What would you add to it?\nWrite two sentences of your own for “keep,” “get” and “run,” one for each life.\nMake a question for a partner, or for yourself tomorrow: a sentence in which one cannot tell at first.",
+   "watch": [
+    {
+     "see": "If the test fits both sentences:",
+     "means": "“Was” can also stand for a new event.",
+     "next": "Ask whether it still speaks of the same thing."
+    },
+    {
+     "see": "If you explained it with “is an action” and “is no action”:",
+     "means": "“Growing dark” is an event as well.",
+     "next": "Say that the verb tells what the subject becomes."
+    },
+    {
+     "see": "If “She stayed at home” puzzles you:",
+     "means": "“At home” tells where, not what she is like, and books sort it in different ways.",
+     "next": "Note it as an open case."
+    },
+    {
+     "see": "When you find a third life, such as “run a race” or “run dry”:",
+     "means": "Some verbs have more than two lives.",
+     "next": "Give it a line of its own."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "agree": "The subject and its complement differ in number: which verb agrees? Tap one. Then tap the check mark.",
+  "agree.i": "The subject is singular; the plural complement does not count.",
+  "agree.a": "The subject is plural; the singular complement does not count.",
+  "kind": "Look at the words in capitals: what is their job after the verb? Tap one. Then tap the check mark.",
+  "kind.n": "A linking verb; the words tell what the subject is.",
+  "kind.q": "A linking verb; the words tell what the subject is like.",
+  "kind.o": "An action verb; the words tell what the action is done to."
+ }
+}

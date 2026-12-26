@@ -26,61 +26,87 @@ status: validated
 # Relative Clauses: Restrictive and Nonrestrictive
 
 ## Core Idea
-A relative clause modifies a noun by providing additional information, introduced by a relative pronoun (who, whom, which, that, whose). Restrictive relative clauses narrow the identity of the noun and are essential to the sentence's meaning (The student who studied passed), while nonrestrictive clauses add parenthetical detail and are set off by commas (Maria, who studied all night, passed easily). The distinction between restrictive and nonrestrictive determines both punctuation and pronoun choice — "that" introduces restrictive clauses, while "which" typically introduces nonrestrictive ones.
+A relative clause tells about somebody or something, as in “the dog that barked.” Some pick out (restrictive): “The dogs that barked were hungry” means only those dogs. Some only add (nonrestrictive): “The dogs, which barked, were hungry” means all of them barked. Your commas show a reader which of the two you mean.
 
 ## How It's Best Learned
-Take sentences with relative clauses and test whether removing the clause changes which person or thing is being identified. If removing it makes the noun ambiguous, the clause is restrictive (no commas); if the noun is already clear, the clause is nonrestrictive (commas required).
+1. Find the part with “who,” “which,” “that,” “whose” or “where.”
+2. Ask: would a reader know which one you mean without it?
+3. If yes, it only adds. Put commas on both sides, or one comma and the period.
+4. If no, it picks out. Use no commas.
+5. Change the facts: one sister or three? The same words change their commas.
+
+You can work alone or with any partner. If you are stuck, put “only those” in front: “Only those guests who came late.” If that is what you mean, use no commas.
 
 ## Common Misconceptions
-- Using "which" and "that" interchangeably; in formal American English, "that" signals a restrictive clause and "which" signals a nonrestrictive clause set off by commas.
-- Omitting commas around nonrestrictive clauses, which makes the sentence read as though the information is essential when it is actually supplementary.
+- You may set commas where you would breathe. The commas say “all of them.”
+- You may open with a comma and forget the second one. “My sister, who lives in Rome is a nurse” needs another comma.
+- You may put commas around a part with “that.” “That” only picks out.
+- You may think “which” without a comma is always wrong. Many American school books ask for “that,” and other good writers use both.
+- You may think names never pick out. Mostly true, but “the Leo who sits by the window” tells one Leo from another.
 
 ## Questions
 
 ```yaml
-- question: "Consider these two sentences: (A) 'The students who failed the exam received extra tutoring.' (B) 'The students, who failed the exam, received extra tutoring.' How do they differ in meaning?"
+- question: "“The guests, who came late, missed the soup.” What does the writer tell us?"
   type: multiple-choice
   options:
-    - "They mean the same thing; the commas in B are optional stylistic choices"
-    - "A refers only to the students who failed; B implies all students failed"
-    - "A is grammatically incorrect; relative clauses always require commas"
-    - "B is grammatically incorrect; 'who' should only be used for nonrestrictive clauses"
+    - "Some guests came late."
+    - "All the guests came late."
+    - "Only late guests got soup."
+    - "Nobody came late."
   answer: 1
-  explanation: "This is the core insight of the restrictive/nonrestrictive distinction: the commas change meaning, not just style. In sentence A, the restrictive clause 'who failed the exam' identifies which students — only those who failed received tutoring. In sentence B, the nonrestrictive clause (set off by commas) implies the noun 'the students' is already identified as a complete group, and all of them failed. The same words produce opposite factual claims."
+  explanation: "The commas show that the part only adds something about all the guests. Without commas it would pick out the late ones."
 
-- question: "In formal American English, which sentence is correctly punctuated?"
+- question: "I have three brothers. Which line fits?"
   type: multiple-choice
   options:
-    - "The report, that I submitted last week, was approved."
-    - "The report which I submitted last week was approved."
-    - "The report that I submitted last week was approved."
-    - "The report, which I submitted last week was approved."
-  answer: 2
-  explanation: "'That' introduces restrictive relative clauses and takes no commas; 'which' introduces nonrestrictive clauses and requires commas. Option C is correct: the clause 'that I submitted last week' restricts which report is meant, so 'that' is correct and no commas appear. Option A incorrectly uses commas with 'that.' Option B uses 'which' without commas, mixing the conventions. Option D correctly uses 'which' but omits the closing comma."
+    - "My brother, who sings, is ill."
+    - "My brother who sings is ill."
+    - "My brother, who sings is ill."
+    - "My brother who sings, is ill."
+  answer: 1
+  explanation: "There are three, so “who sings” picks one out and takes no commas. Two commas would fit somebody with one brother. One comma alone is never right in the middle."
 
-- question: "In the sentence 'Maria, who studied all night, passed the exam,' removing the relative clause changes which person the sentence is about."
+- question: "In “Maria, who studied all night, passed the exam,” taking out the part between commas changes who is meant."
   type: true-false
   answer: false
-  explanation: "This is a nonrestrictive clause: Maria is already uniquely identified by name. The clause 'who studied all night' adds supplementary information but does not change who is being discussed. Remove it and you still have 'Maria passed the exam' — same person, same claim. The commas signal exactly this: the information is parenthetical, not identifying."
+  explanation: "The name already says who is meant, so the part only adds. That is a nonrestrictive clause. “Maria passed the exam” speaks of the same person."
 
-- question: "In formal American English, 'that' can introduce both restrictive and nonrestrictive relative clauses."
+- question: "A part that begins with “that” can stand between two commas if it only adds something."
   type: true-false
   answer: false
-  explanation: "'That' introduces only restrictive relative clauses. Nonrestrictive clauses use 'which' and are set off by commas. This is a convention of formal American English (British English is more flexible). Using 'that' with commas — 'The book, that I read, was excellent' — is a punctuation error, not just a stylistic difference."
+  explanation: "“That” only picks out. For something added, use “which” or “who.” Whether “which” may also pick out is a matter on which guides differ."
 
-- question: "What two-part test can you apply to any relative clause to determine whether it is restrictive or nonrestrictive?"
+- question: "“Members who pay by May get a ticket.” “Members, who pay by May, get a ticket.” Which one would you rather have if you pay in June?"
   type: short-answer
-  answer: "Ask: (1) Is the noun already uniquely identified, or does this clause identify it? (2) Would removing the clause change which person or thing the noun refers to? If the clause is doing identifying work — if the noun would become ambiguous or refer to a different group without it — the clause is restrictive (no commas). If the noun is already pinned down and the clause adds a bonus fact, the clause is nonrestrictive (commas required)."
-  explanation: "This test is more reliable than memorizing rules about 'that' vs 'which' because it connects to the underlying logic: commas signal 'this information is extra,' and the absence of commas signals 'this information is essential to identify what I'm talking about.'"
+  answer: "The second: it says that all members get a ticket. The first gives one only to those who pay by May."
+  explanation: "The second also claims that all members pay by May, which is false for you. A good rule avoids such a quarrel."
 ```
 
 ## Explainer
 
-You've studied noun phrases — the way nouns expand with determiners, adjectives, and other modifiers to form a full nominal unit. And you've studied dependent clauses — subordinate structures that cannot stand alone as sentences. A **relative clause** sits at the intersection of these two concepts: it is a dependent clause that functions as a modifier inside a noun phrase, expanding a noun by providing information about it. The relative clause "who studied all night" in "the student who studied all night" is a dependent clause doing the job of an adjective, modifying *student*.
+A club writes: “Members, who pay by May, get a free ticket.” You pay in June. Do you get one?
 
-The most important distinction in relative clauses is **restrictive** versus **nonrestrictive**. A restrictive relative clause narrows the reference of the noun it modifies — it restricts which member of a class is being identified. "The students *who passed the exam* received certificates." The clause *who passed the exam* is doing real identifying work: without it, we wouldn't know which students. Remove it and the sentence becomes less precise, possibly false. Because the clause is essential to meaning, no commas separate it from the noun. A nonrestrictive clause, by contrast, adds supplementary information about a noun already sufficiently identified. "Maria, *who passed the exam*, received a certificate." Maria is already identified by name; the clause *who passed the exam* adds a fact but does not change which person we're talking about. Remove it and the sentence remains fully accurate. Commas signal this parenthetical status.
+With the commas, the notice says it of all members. Without them, it means only those who pay by May. Two commas can cost money.
 
-The **relative pronouns** do different jobs in these two clause types. *That* introduces restrictive clauses only: "The book *that* I recommended is sold out." *Which* introduces nonrestrictive clauses (in formal American English), always set off by commas: "The book, *which* I recommended last spring, is sold out." *Who* and *whom* refer to people in either type, with commas determining the type. *Whose* indicates possession: "The author *whose* book won the prize." This that/which distinction is a convention rather than a logical necessity — British English treats *which* as acceptable in restrictive clauses — but in formal American academic and professional writing, maintaining the distinction adds clarity and signals command of the conventions.
+The part with “who,” “which,” “that,” “whose” or “where” is called a relative clause. It tells about the word before it. It can pick out, or it can add.
 
-The practical skill is asking a two-part question about any relative clause: (1) Is the noun already uniquely identified, or does the clause identify it? (2) Would removing the clause change which entity the noun refers to? If the clause is doing identifying work — if without it the noun would refer to a different or ambiguous set — it is restrictive and takes no commas. If the noun is already pinned down and the clause adds a bonus fact, it is nonrestrictive and gets commas. Getting this right matters not only for punctuation but for meaning: "The students who failed received extra help" (only those who failed) says something very different from "The students, who failed, received extra help" (all the students failed).
+Here is a worked example: “My sister who lives in Rome is a nurse.”
+
+1. Find the part: “who lives in Rome.”
+2. How many sisters do you have? Say three.
+3. Leave the part out: “My sister is a nurse.” Which one? Your reader does not know.
+4. So the part picks out, and takes no commas.
+
+Now say you have one sister. “My sister is a nurse” is clear. The part only adds: “My sister, who lives in Rome, is a nurse.”
+
+The commas come in pairs, unless the sentence ends there.
+
+“That” only picks out. “Who” does both.
+
+With commas, “which” adds. Without commas, many American school books want “that” instead. British and other good writers use both. Ask what your school wants.
+
+“Whose” goes with things too: “a house whose roof leaks.”
+
+When a lot hangs on it, do not trust a comma. Write “all members,” or “only members who pay by May.”
 

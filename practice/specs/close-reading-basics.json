@@ -1,0 +1,975 @@
+{
+ "topic": "close-reading-basics",
+ "learner": "self",
+ "understand": {
+  "page": "close reading looks at a short passage: which words stand there, in which order, and what they do",
+  "proof": "a claim about a passage needs a word on the page that carries it",
+  "swap": "to see what a word does, put a neighbor in its place",
+  "form": "sentence length, repeated words and what is left out do something too",
+  "limit": "not every word carries a secret; “walked” may just mean walked"
+ },
+ "can": {
+  "word": {
+   "claim": "recognize",
+   "does": "finds the word or phrase in a passage that carries a claim"
+  },
+  "remark": {
+   "claim": "explain",
+   "does": "judges a reader’s remark: does it work with the words, only retell, or go beyond them; finding a faulty remark is the error task"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "reads a short passage three times, each time for one thing"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "swaps one word of an everyday text and says what changes"
+  }
+ },
+ "errors": {
+  "topic-not-tone": {
+   "looks": "chooses a word that names the thing, not the one that does the work",
+   "suggests": "may go by the topic",
+   "next": "take the word out: does the claim still hold?"
+  },
+  "nearby-word": {
+   "looks": "chooses a word that stands near the right one",
+   "suggests": "the feel of the whole sentence was right, the exact word was not",
+   "next": "which single word would you have to change to change the picture?"
+  },
+  "retelling-is-enough": {
+   "looks": "takes a retelling for a remark about the words",
+   "suggests": "may think that understanding the content is the goal",
+   "next": "does the remark name a word or the form of a sentence?"
+  },
+  "any-deep-claim-counts": {
+   "looks": "accepts a claim for which no word stands on the page",
+   "suggests": "it sounds clever, and that is tempting",
+   "next": "ask: which word would you put your finger on?"
+  },
+  "rejects-a-founded-claim": {
+   "looks": "calls a founded remark a retelling or an invention",
+   "suggests": "may distrust every claim about effect",
+   "next": "find the word it names; does it do what the remark says?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "put-your-finger-on-it",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "word",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The children filed into the hall. Miss Ross let her eyes crawl along the row until they stopped at Ned.",
+      "a": "crawl along",
+      "no": {
+       "the row": "nearby-word",
+       "the hall": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "He placed the cup on the shelf, turned its handle to the wall, and stepped back twice.",
+      "a": "stepped back twice",
+      "no": {
+       "on the shelf": "topic-not-tone",
+       "the cup": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The mayor admitted that the bridge had been closed since May.",
+      "a": "admitted",
+      "no": {
+       "closed": "nearby-word",
+       "since May": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“We’ve got Father and Mother, and each other,” said Beth contentedly from her corner. (Louisa May Alcott, Little Women)",
+      "a": "contentedly",
+      "no": {
+       "each other": "topic-not-tone",
+       "from her corner": "nearby-word"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Christmas won’t be Christmas without any presents,” grumbled Jo, lying on the rug. (Louisa May Alcott, Little Women)",
+      "a": "grumbled",
+      "no": {
+       "lying": "nearby-word",
+       "presents": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Hard and sharp as flint, from which no steel had ever struck out generous fire. (Charles Dickens on Scrooge, A Christmas Carol)",
+      "a": "no steel had ever struck out",
+      "no": {
+       "hard and sharp": "nearby-word",
+       "as flint": "nearby-word"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "She was a woman of mean understanding, little information, and uncertain temper. (Jane Austen on Mrs. Bennet, Pride and Prejudice)",
+      "a": "uncertain temper",
+      "no": {
+       "little information": "nearby-word",
+       "mean understanding": "nearby-word"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Tom appeared on the sidewalk with a bucket of whitewash and a long-handled brush. He surveyed the fence, and all gladness left him. (after Mark Twain, Tom Sawyer)",
+      "a": "surveyed",
+      "no": {
+       "appeared": "nearby-word",
+       "a bucket": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "There was no possibility of taking a walk that day. (Charlotte Brontë, Jane Eyre)",
+      "a": "no possibility",
+      "no": {
+       "taking a walk": "topic-not-tone",
+       "that day": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse … (Herman Melville, Moby-Dick)",
+      "a": "Call me",
+      "no": {
+       "Some years ago": "topic-not-tone",
+       "how long precisely": "nearby-word"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "With one hand she held the door. With the other she was already counting the spoons.",
+      "a": "already",
+      "no": {
+       "with one hand": "nearby-word",
+       "held the door": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The dog did not bark at him. It lay down, flat, the way it did when Father shouted.",
+      "a": "the way it did when Father shouted",
+      "no": {
+       "the dog did not bark": "nearby-word",
+       "it lay down": "nearby-word"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "They gave him the room with the good view. Of the prison, as it turned out.",
+      "a": "as it turned out",
+      "no": {
+       "the good view": "nearby-word",
+       "gave him the room": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Grandfather owned a suit. It had been to eleven funerals and one wedding.",
+      "a": "It had been to",
+      "no": {
+       "eleven funerals": "topic-not-tone",
+       "one wedding": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The snow kept falling. It fell on the roofs, it fell on the road, it fell on the boots he had left outside.",
+      "a": "it fell on",
+      "no": {
+       "the boots he had left": "topic-not-tone",
+       "on the roofs": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Of course you may come,” said Aunt Vera, and looked at our shoes.",
+      "a": "and looked at our shoes",
+      "no": {
+       "you may come": "nearby-word",
+       "said Aunt Vera": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The river took the fence first, then the shed, then its time.",
+      "a": "then its time",
+      "no": {
+       "the fence first": "topic-not-tone",
+       "then the shed": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "She had written “Dear Paul,” crossed it out, and written “Paul.”",
+      "a": "crossed it out",
+      "no": {
+       "she had written": "topic-not-tone",
+       "Paul": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "At nine the lamp was lit. At ten it was lit. At midnight somebody turned it down, but not off.",
+      "a": "but not off",
+      "no": {
+       "turned it down": "nearby-word",
+       "at midnight": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Uncle Leo is a careful driver. He has explained this to four policemen.",
+      "a": "to four policemen",
+      "no": {
+       "a careful driver": "topic-not-tone",
+       "he has explained": "nearby-word"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Kofi came home. He came home with one shoe, a stranger’s cap and a goat.",
+      "a": "a goat",
+      "no": {
+       "came home": "topic-not-tone",
+       "a stranger’s cap": "nearby-word"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The house had been painted yellow by people who were trying to be happy.",
+      "a": "trying to be",
+      "no": {
+       "painted yellow": "topic-not-tone",
+       "had been": "nearby-word"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“You will like it here,” the nurse told the window.",
+      "a": "the window",
+      "no": {
+       "the nurse": "topic-not-tone",
+       "will like it": "nearby-word"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Nobody mentioned the empty chair. Nobody mentioned it twice.",
+      "a": "twice",
+      "no": {
+       "nobody": "nearby-word",
+       "the empty chair": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "It was the best of times, it was the worst of times. (Charles Dickens, A Tale of Two Cities)",
+      "a": "worst",
+      "no": {
+       "times": "nearby-word",
+       "it was": "nearby-word"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em. (after L. Frank Baum, The Wonderful Wizard of Oz)",
+      "a": "in the midst of",
+      "no": {
+       "who was a farmer": "topic-not-tone",
+       "with Uncle Henry": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The Mole had been working very hard all the morning, spring-cleaning his little home. (Kenneth Grahame, The Wind in the Willows)",
+      "a": "had been working",
+      "no": {
+       "his little home": "topic-not-tone",
+       "spring-cleaning": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You don’t know about me without you have read a book by the name of The Adventures of Tom Sawyer; but that ain’t no matter. (Mark Twain, Huckleberry Finn)",
+      "a": "that ain’t no matter",
+      "no": {
+       "a book by the name of": "topic-not-tone",
+       "you don’t know about me": "nearby-word"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Dad sang while he looked for the bill. When he had found it, he hummed. Then he turned the page over.",
+      "a": "hummed",
+      "no": {
+       "sang": "nearby-word",
+       "turned the page": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The teacher returned the essays. Mine she laid down, face to the desk.",
+      "a": "face to the desk",
+      "no": {
+       "laid down": "nearby-word",
+       "the essays": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The queen smiled with her mouth.",
+      "a": "with her mouth",
+      "no": {
+       "the queen": "topic-not-tone",
+       "smiled": "nearby-word"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "We were told that lunch would be served. We were told so until four.",
+      "a": "until four",
+      "no": {
+       "would be served": "nearby-word",
+       "that lunch": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "The old clock in the hall did not strike the hour so much as cough it.",
+      "a": "cough",
+      "no": {
+       "strike": "nearby-word",
+       "the hall": "topic-not-tone"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "She gave me her address on a piece of paper that she had clearly cut to size beforehand.",
+      "a": "beforehand",
+      "no": {
+       "her address": "topic-not-tone",
+       "a piece of paper": "topic-not-tone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "on-the-page-or-beyond",
+   "can": "remark",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "remark",
+    "groups": {
+     "w": "it names words and what they do",
+     "r": "it only says again what happens",
+     "b": "it claims more than the words show"
+    },
+    "items": [
+     {
+      "t": "Line: “He walked and walked and walked.”\nReader: “Walked” comes three times, so the way feels long.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Line: “He walked and walked and walked.”\nReader: The man goes on foot.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Line: “He walked and walked and walked.”\nReader: He walks because he hates his father.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Line: “The door sighed shut.”\nReader: “Sighed” makes the door sound tired, as if it were a person.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Line: “The door sighed shut.”\nReader: Somebody or something closes the door.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Line: “The door sighed shut.”\nReader: The house is sorry for a crime long ago.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Line: “She ran. She fell. She ran.”\nReader: Three sentences of two words each: it reads out of breath.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Line: “She ran. She fell. She ran.”\nReader: She falls once and gets up again.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Line: “She ran. She fell. She ran.”\nReader: She is being hunted by soldiers.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Line: “The sea nibbled at the wall.”\nReader: “Nibbled” makes the sea small and patient, like a mouse.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Line: “The sea nibbled at the wall.”\nReader: The waves reach the wall and wear it down.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Line: “The sea nibbled at the wall.”\nReader: The town deserved it.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Line: “Nobody spoke of the boat.”\nReader: “Of the boat” tells me that everybody knows which boat is meant.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Line: “Nobody spoke of the boat.”\nReader: The people do not talk about it.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Line: “Nobody spoke of the boat.”\nReader: The boat was blue, and it sank in a storm.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Line: “He owns two shirts and forty books.”\nReader: “Forty” right after “two” makes the shirts look few and the books look many.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Line: “He owns two shirts and forty books.”\nReader: He has more books than shirts.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Line: “He owns two shirts and forty books.”\nReader: He wrote most of the books himself.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Line: “Fine,” she said. “Fine. Fine.”\nReader: Said three times, the word stops meaning “fine”.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Line: “Fine,” she said. “Fine. Fine.”\nReader: She answers that all is well.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Line: “Fine,” she said. “Fine. Fine.”\nReader: She has decided to move to another country.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Line: “The hotel had once been grand.”\nReader: “Once”, with “had been”, tells me that it is over.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Line: “The hotel had once been grand.”\nReader: The hotel was a fine one in earlier days.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Line: “The hotel had once been grand.”\nReader: The owner gambled his money away.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Line: “At last, at long last, the bell.”\nReader: There is no verb; the bell simply is there, and I hear the relief.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Line: “At last, at long last, the bell.”\nReader: The bell rings after a long time.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Line: “At last, at long last, the bell.”\nReader: The bell stands for death.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Line: “The cat considered the fish.”\nReader: “Considered” is a word for judges, so the cat looks very important.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Line: “The cat considered the fish.”\nReader: A cat looks at a fish.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Line: “The cat considered the fish.”\nReader: The cat reminds the author of an aunt.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Line: “He did not say no.”\nReader: “Did not say no” is weaker than “said yes”; I hear him hesitate.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Line: “He did not say no.”\nReader: The man does not refuse.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Line: “He did not say no.”\nReader: He has been paid to keep silent.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Line: “Rain, rain, and on Sunday, for a change, rain.”\nReader: “For a change” is a joke, because nothing changes.",
+      "g": "w",
+      "e": {
+       "r": "rejects-a-founded-claim",
+       "b": "rejects-a-founded-claim"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Line: “Rain, rain, and on Sunday, for a change, rain.”\nReader: It rains, and on Sunday it rains again.",
+      "g": "r",
+      "e": {
+       "w": "retelling-is-enough",
+       "b": "retelling-is-enough"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Line: “Rain, rain, and on Sunday, for a change, rain.”\nReader: The speaker has lost a friend.",
+      "g": "b",
+      "e": {
+       "w": "any-deep-claim-counts",
+       "r": "any-deep-claim-counts"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-readings",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The Mole had been working very hard all the morning, spring-cleaning his little home. First with brooms, then with dusters; then on ladders and steps and chairs, with a brush and a pail of whitewash; till he had dust in his throat and eyes, and splashes of whitewash all over his black fur, and an aching back and weary arms.",
+      "b": "Kenneth Grahame, The Wind in the Willows, 1908",
+      "k": "the second sentence goes on and on, as the work does, with “then” after “then” and “and” after “and”"
+     },
+     {
+      "x": "She had a little thin face and a little thin body, thin light hair and a sour expression.",
+      "b": "Frances Hodgson Burnett, The Secret Garden, 1911, about Mary Lennox",
+      "k": "“thin” comes three times; “sour” is a taste, used here for a face"
+     },
+     {
+      "x": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness",
+      "b": "the beginning of A Tale of Two Cities by Charles Dickens, 1859",
+      "k": "each pair is built alike and says the opposite"
+     },
+     {
+      "x": "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world.",
+      "b": "the beginning of Moby-Dick by Herman Melville, 1851",
+      "k": "three words, then a long sentence that drifts; “never mind” keeps you at a distance"
+     }
+    ]
+   },
+   "materials": "the passage, written out with space between the lines; three pens or three kinds of line",
+   "setup": "the passage: {x} | from: {b}",
+   "ask": "first reading, for sense: what happens or what is described? one sentence | second reading, for words: underline up to three words that you would not have chosen yourself; for each: what would be the ordinary word? what does this one do? | third reading, for form: long or short sentences, repeated words, what is left out? | one thing others have noticed: {k} | now write two sentences: “The passage makes ... seem ... The words ... and ... do this.” | a partner covers your sentences and tries to say from the marks alone what you saw",
+   "watch": [
+    {
+     "see": "underlines nearly everything",
+     "means": "then nothing stands out",
+     "next": "keep three; which one would you miss most?"
+    },
+    {
+     "see": "the two sentences retell the passage",
+     "means": "the words have dropped out",
+     "next": "begin with a word from the passage in quotation marks"
+    },
+    {
+     "see": "writes: “The author wants to show that ...”",
+     "means": "nobody can look into the author",
+     "next": "write instead: “The word makes it seem ...”"
+    },
+    {
+     "see": "finds nothing special",
+     "means": "plain words can be a choice too",
+     "next": "say what the plainness does: calm, dry, quick?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-word-in-its-place",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a notice in a stairwell: “Residents are reminded that shoes belong inside.”",
+      "w": "reminded",
+      "n": "“asked”, “told”, “begged”"
+     },
+     {
+      "t": "a headline: “Council finally repairs the footbridge”",
+      "w": "finally",
+      "n": "no word at all, “quickly”, “quietly”"
+     },
+     {
+      "t": "a message: “I guess you can come too.”",
+      "w": "I guess",
+      "n": "“of course”, no word at all, “unfortunately”"
+     },
+     {
+      "t": "a label: “A soup made from honest vegetables”",
+      "w": "honest",
+      "n": "“fresh”, “cheap”, no word at all"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an everyday text: {t}",
+   "ask": "look at one word: {w} | put others in its place, one after another: {n} | for each version say: who seems to be speaking? how does the reader feel? | which facts stay the same in all versions? | say it in one sentence: “the word ... makes ...” | find a word of this kind today on a sign, a package or in a message that you may show, and do the same",
+   "watch": [
+    {
+     "see": "says that all versions mean the same",
+     "means": "the facts are the same",
+     "next": "read two of them aloud to somebody who lives in that house"
+    },
+    {
+     "see": "the word is an insult for one and a joke for another",
+     "means": "both may be right; it depends on who speaks to whom",
+     "next": "name the situation for each"
+    },
+    {
+     "see": "wants to delete the word",
+     "means": "a good test",
+     "next": "what is lost when nothing stands there?"
+    },
+    {
+     "see": "finds one in an advertisement",
+     "means": "words are chosen there with care",
+     "next": "which fact does the word stand in for?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a symbol may stand for": "symbolism page",
+  "the attitude of the teller": "tone page",
+  "how a line of verse works": "poetry pages"
+ },
+ "sources": [
+  "https://courses.lumenlearning.com/suny-introliterature/chapter/literary-terms-2/",
+  "https://www.gutenberg.org/ebooks/46",
+  "https://www.gutenberg.org/ebooks/2701",
+  "https://www.gutenberg.org/ebooks/514",
+  "https://www.gutenberg.org/ebooks/113",
+  "https://www.gutenberg.org/ebooks/55",
+  "https://www.gutenberg.org/ebooks/289",
+  "https://www.gutenberg.org/ebooks/1260",
+  "https://www.gutenberg.org/ebooks/1342",
+  "https://www.gutenberg.org/ebooks/74",
+  "https://www.gutenberg.org/ebooks/76",
+  "https://www.gutenberg.org/ebooks/98",
+  "https://srlevine.people.stanford.edu/sites/g/files/sbiybj25166/files/media/file/reading_research_quarterly_2014_levine.pdf (summary only)"
+ ],
+ "lines": {
+  "word.i1": "which words make the look slow and unpleasant?",
+  "word.i1.why": "to crawl is slow, and it feels unpleasant on the skin",
+  "word.i2": "which words show that the cup is more to him than a cup?",
+  "word.i2.why": "to “step back twice” is what one does before something precious or admired",
+  "word.i3": "which word shows that the mayor did not want to say it?",
+  "word.i3.why": "“said” would be neutral; “admitted” means that he would rather not have said it",
+  "word.i4": "which word tells you how Beth feels?",
+  "word.i4.why": "the word tells how she feels about it: she has enough",
+  "word.i5": "which word tells you how it sounds?",
+  "word.i5.why": "“said” would leave it open; “grumbled” is a low, cross way of speaking",
+  "word.i6": "which words say that nobody has managed it, not even once?",
+  "word.i6.why": "“ever”, together with “no”, means not one single time",
+  "word.i7": "which words say that her mood can change at any moment?",
+  "word.i7.why": "“uncertain” means that nobody knows how her mood will be; “mean” is an old word for poor here",
+  "word.i8": "which word makes the fence seem as big as a field?",
+  "word.i8.why": "to survey is to look over a whole field, as a general or a builder does",
+  "word.i9": "which words shut out every chance?",
+  "word.i9.why": "“We did not want to” would leave a door open. “No possibility” shuts it.",
+  "word.i10": "which part leaves it open whether that is his real name?",
+  "word.i10.why": "“My name is” would settle it. “Call me” leaves open whether it is the real name.",
+  "word.i11": "which word shows how quickly her distrust sets in?",
+  "word.i11.why": "“already” says that it is much too soon to count",
+  "word.i12": "which words tell you that the dog is afraid?",
+  "word.i12.why": "lying down alone could be calm; the comparison shows fear",
+  "word.i13": "which words tell you that he found it out too late?",
+  "word.i13.why": "the joke lies in finding it out late",
+  "word.i14": "which words treat the suit as if it were a guest?",
+  "word.i14.why": "normally people go to funerals; here the suit goes",
+  "word.i15": "which words, by coming back, make the snow feel endless?",
+  "word.i15.why": "the same words three times: it does not stop",
+  "word.i16": "which words make the invitation smaller?",
+  "word.i16.why": "the words invite, the look takes it back a little",
+  "word.i17": "which words turn the list into a grim joke?",
+  "word.i17.why": "“Take its time” means to be slow. After fence and shed it comes as a surprise.",
+  "word.i18": "which words let you watch her change her mind?",
+  "word.i18.why": "“Dear” was there and had to go",
+  "word.i19": "which words show that somebody still waits?",
+  "word.i19.why": "“Off” would end the waiting. “Not off” keeps it alive.",
+  "word.i20": "which words make you doubt the first sentence?",
+  "word.i20.why": "whoever drives carefully seldom meets four policemen",
+  "word.i21": "which item was kept for the end because it is the strangest?",
+  "word.i21.why": "the list gets odder and saves the oddest for the end",
+  "word.i22": "which words tell you that they were not happy yet?",
+  "word.i22.why": "whoever has to try is not there yet",
+  "word.i23": "which words show that she does not look at the patient?",
+  "word.i23.why": "she does not look at the person she speaks to",
+  "word.i24": "which word shows that the silence happened again?",
+  "word.i24.why": "“twice” shows that the silence was noticed and went on",
+  "word.i25": "which word turns the second half against the first?",
+  "word.i25.why": "the two halves are built alike; only “best” and “worst” differ, and the second clashes with the first",
+  "word.i26": "which words put flat land on every side of her?",
+  "word.i26.why": "“in the midst” puts the plain all round her",
+  "word.i27": "which words tell you that the work started before the story does?",
+  "word.i27.why": "“had been” says that it began long before this sentence and went on",
+  "word.i28": "which words brush aside what he has just said?",
+  "word.i28.why": "he brushes his own first remark away, in his own way of speaking",
+  "word.i29": "which word shows the first drop in his mood?",
+  "word.i29.why": "from singing to humming: the mood goes down by one step",
+  "word.i30": "which words tell you that the grade is not good?",
+  "word.i30.why": "whoever turns a paper over wants to hide the grade from others",
+  "word.i31": "which words let you guess that the smile is not real?",
+  "word.i31.why": "everybody smiles with the mouth; to say so means that the eyes did not",
+  "word.i32": "which words tell you that there was no lunch at noon?",
+  "word.i32.why": "the promise lasts until four, and the lunch does not come",
+  "word.i33": "which word makes the clock sound old and unwell?",
+  "word.i33.why": "a cough is short, dry and a little ill",
+  "word.i34": "which word gives away that she had planned it?",
+  "word.i34.why": "it was ready before they met: she had hoped to give it",
+  "remark.w1": "the remark names a repeated word and says what it does",
+  "remark.w2": "the remark is right, but it says only what happens",
+  "remark.w3": "the remark brings in a father; the line has none",
+  "remark.w4": "the remark names one word and says what it does",
+  "remark.w5": "the remark tells the event and looks at no word",
+  "remark.w6": "“sighed” may sound sad, but there is no crime in the line",
+  "remark.w7": "the remark looks at the length of the sentences and says what it does",
+  "remark.w8": "the remark tells what happens and looks at no word",
+  "remark.w9": "the remark brings in soldiers; the line names nobody who follows her",
+  "remark.w10": "the remark names one word and explains the picture in it",
+  "remark.w11": "the remark says the same event in other words",
+  "remark.w12": "the remark judges the town; the line does not",
+  "remark.w13": "the remark looks at three small words and says what they tell",
+  "remark.w14": "the remark says the same thing once more",
+  "remark.w15": "the remark brings in a color and a storm; the line has neither",
+  "remark.w16": "the remark looks at how two numbers are put side by side",
+  "remark.w17": "the remark counts the things again",
+  "remark.w18": "the remark speaks of writing; the line says only “owns”",
+  "remark.w19": "the remark looks at the repetition and says what it does",
+  "remark.w20": "the remark tells what she says, and no more",
+  "remark.w21": "the remark brings in a move; nothing in the line points there",
+  "remark.w22": "the remark names small words and says what they tell",
+  "remark.w23": "the remark says the line again in other words",
+  "remark.w24": "the remark brings in an owner and gambling; the line has neither",
+  "remark.w25": "the remark notices what is missing in the line and says what it does",
+  "remark.w26": "the remark tells the event and looks at no word",
+  "remark.w27": "the remark makes a big claim, and no word in the line holds it",
+  "remark.w28": "the remark names one word and says where it is at home",
+  "remark.w29": "the remark tells the event and looks at no word",
+  "remark.w30": "the remark speaks of an aunt; nobody can see that in the line",
+  "remark.w31": "the remark compares the words with others that could have stood there",
+  "remark.w32": "the remark says the same in other words",
+  "remark.w33": "the remark brings in money; the line names none",
+  "remark.w34": "the remark names a phrase and says why it is funny",
+  "remark.w35": "the remark tells the weather and looks at no word",
+  "remark.w36": "the remark brings in a loss; the line complains only about rain",
+  "remark": "a line and what a reader says about it: what kind of remark is it?",
+  "remark.w": "the remark points at a word or at the form, and the word does what is said",
+  "remark.r": "the content is right, but no word is looked at",
+  "remark.b": "no word on the page carries the claim"
+ }
+}

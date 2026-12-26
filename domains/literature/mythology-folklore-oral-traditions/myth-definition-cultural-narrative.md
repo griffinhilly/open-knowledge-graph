@@ -21,63 +21,86 @@ status: draft
 # Myth: Definition and Cultural Function
 
 ## Core Idea
-A myth is a symbolic narrative that encodes a culture's understanding of ultimate reality, values, and meaning. Unlike historical accounts, myths operate on symbolic and metaphorical levels, often explaining cosmic origins, divine relationships, or moral principles. Myths serve cultural functions far beyond literal entertainment—they establish worldviews, justify social hierarchies, and transmit values across generations.
+The word “myth” has two meanings: in everyday speech a false belief, and for scholars a kind of story. In this lesson it is a story that a people tells as true and important, often about gods and how things began. A legend is told as something that happened to people in history, and a folktale is told as made up. People seldom call their own holy stories myths, so use the word with care.
 
 ## How It's Best Learned
-Read myths from multiple cultures alongside anthropological commentary explaining their cultural context. Compare how different cultures address the same human questions through mythic narrative.
+Work alone or with any partner.
+
+1. Read one short myth, for example from a museum page or an old collection.
+2. Ask three questions. Is it held to be true? When does it happen? What is it told for?
+3. Do the same with a legend and a folktale.
+4. Write one sentence with “myth” in each of its two meanings.
+5. Look for the same story in another place. Is it told in the same way there?
+
+If you are stuck, ask only how the listeners take it.
 
 ## Common Misconceptions
-Myths are simply false stories or pre-scientific superstitions. (Actually, mythic truth operates differently from scientific truth, encoding cultural wisdom and meaning.) All myths from a culture express a single coherent worldview. (Cultures often contain competing mythic narratives.)
+- For scholars a “myth” is not a lie: the word says nothing about true or false.
+- Myths are more than bad science. They may give a model, bind a group or mark a feast.
+- Do gods make a story a myth? Gods and ghosts come into legends and folktales too.
+- The three kinds are not fixed. A story can be holy here and a bedtime tale there, and some peoples sort their stories in quite another way.
+- Others are not the only ones with such stories. Ask how believers of each religion would name their own.
 
 ## Questions
 
 ```yaml
-- question: What distinguishes a myth from other narrative forms like history or fiction?
+- question: "Which sentence uses the word “myth” as scholars do?"
   type: multiple-choice
   options:
-  - Myths are longer and more complex than other narratives
-  - Myths encode a culture's ultimate understanding of reality and meaning through symbolic narrative, functioning to establish worldviews and values
-  - Myths always involve superhuman characters, while history and fiction do not
-  - Myths are believed literally by modern audiences, while fiction is known to be invented
+    - "It is a myth that cats have nine lives"
+    - "The myth tells how fire was first stolen"
+    - "The poster lists five myths about homework"
+    - "That he can cook is a myth in our family"
   answer: 1
-  explanation: 'The defining feature of myth is not its content (supernatural beings, cosmic events) but its function: myths work on symbolic and metaphorical levels to encode a culture''s answers to ultimate questions. Myths establish worldviews, justify social structures, and transmit values. This gives myths a different kind of ''truth'' than factual accuracy—mythic truth is about meaning.'
+  explanation: "Here a myth is a story in which something happens; in the other three it is a false belief."
 
-- question: Which of the following best describes what scholars mean by 'mythic truth'?
+- question: "In the poem Enuma Elish, Marduk makes the world and becomes king of the gods in Babylon. What can such a story do for a city?"
   type: multiple-choice
   options:
-  - A story that is scientifically accurate and verifiable
-  - A narrative that is completely fictional and has no basis in reality
-  - Symbolic truth that encodes cultural values, cosmic understanding, and moral wisdom—operating on a different register than factual or scientific truth
-  - A story that all members of a culture believe in literally
-  answer: 2
-  explanation: Mythic truth is not about literal factuality (whether the event happened exactly as described) but about cultural meaning. A myth can be 'true' in transmitting values, establishing a cosmology, or justifying a social practice—even if its events never literally occurred. This is a different mode of truth from scientific explanation.
+    - "It proves how old the city is"
+    - "It lifts the city above others"
+    - "It shows what the weather was like"
+    - "It counts the people of the city"
+  answer: 1
+  explanation: "If its god rules all the others, the city stands above other cities; how old it was must be found in other ways."
 
-- question: Myths should be understood primarily as ancient, pre-scientific attempts to explain natural phenomena that have been superseded by scientific knowledge.
+- question: "When a scholar calls a story a myth, that means the story is false."
   type: true-false
   answer: false
-  explanation: While some myths do address natural phenomena, their primary function is not explanation in the scientific sense. Myths encode cultural values, establish meaning, and justify social structures. Modern societies continue to produce and use myths (national origin stories, heroic narratives) even with scientific knowledge available.
+  explanation: "It means that a people holds it to be true and important; whether it is true is another question."
 
-- question: A single culture's mythology is always internally consistent and expresses a unified worldview.
+- question: "The same story can be a sacred myth in one place and a tale for fun in another."
   type: true-false
-  answer: false
-  explanation: Cultures frequently contain competing, contradictory, or even paradoxical myths. Different myths may emphasize different values or offer different cosmologies. This multiplicity can be intentional—myths allowing a culture to hold multiple perspectives simultaneously.
+  answer: true
+  explanation: "What counts is how it is told and heard; stories change their standing when they travel."
 
-- question: Explain how myths function as tools for justifying social hierarchies and transmitting values, and give an example of how a mythic narrative might serve this function.
+- question: "A story begins “My cousin’s friend saw it, right here at the lake.” Is it a myth, a legend or a folktale? How do you know?"
   type: short-answer
-  answer: "Myths present a social arrangement as part of how the world was made, so it seems natural or divinely ordained rather than chosen by people. For example, the Rigvedic hymn of Purusha describes the four social classes (varnas) emerging from different parts of a primordial cosmic being, which presents social rank as built into creation."
-  explanation: 'Myths establish certain social arrangements as natural, inevitable, or divinely ordained. They do this by embedding social relationships into cosmic narrative. For example, myths about gender often naturalize gender hierarchies: a creation myth in which women are created from men''s bodies (or secondary to men''s creation) encodes a subordination that appears cosmological rather than cultural. Or myths about caste systems in Hindu mythology embed social hierarchy into the cosmic body: different castes are said to have originated from different parts of the divine body, making hierarchy seem like natural order rather than human invention. The power of myth for value-transmission is that it makes chosen arrangements feel inevitable—''this is how the world is''—rather than contingent or chosen.'
+  answer: "A legend: a witness and a place are named, and it is told as something that happened."
+  explanation: "A myth would tell of the first times; a folktale would not claim to be true."
 ```
 
 ## Explainer
 
-Myth is one of humanity's primary meaning-making tools, yet it is often misunderstood. The modern assumption that myth is simply "false story" or "pre-scientific superstition" obscures what myths actually do. A myth is a symbolic narrative through which a culture encodes and transmits its understanding of ultimate reality, its values, its cosmology, and its moral principles. Unlike a scientific explanation, which aims at factual accuracy and predictive power, a myth aims at meaning. And unlike entertainment fiction, which functions primarily to entertain, a myth functions to establish worldviews and cultural identity.
+An advertisement says “Five myths about sugar”, and a museum says “Myths of the Vikings”. It is the same word with two meanings.
 
-Consider the difference: a historical account asks "what actually happened?" A scientific explanation asks "how does this work mechanistically?" A myth asks "what does this mean, and what does it reveal about the nature of reality and our place in it?" A culture's creation myths, for example, are not attempting to describe the actual process of the universe's origin in the way a physicist might. Instead, creation myths establish the culture's understanding of the relationship between cosmos, divinity, and humanity. Is creation an act of intentional design or an accident? Do the gods care about humanity or are they indifferent? Is the cosmos ordered or chaotic? A creation myth answers these questions, and in doing so, it establishes a worldview.
+The everyday meaning is a false belief that many people share. The scholars’ meaning is a story that a people tells as true and important, often about gods and beginnings. For scholars the word says nothing about whether the story is true.
 
-Myths also function to justify social arrangements by embedding them in cosmic narrative. When myths present gender roles, caste distinctions, kingship, or other social hierarchies as divinely ordained or cosmologically necessary, they make these arrangements seem inevitable rather than contingent. This is why myths are powerful tools for cultural transmission: they do not present values as opinions or choices but as fundamental truths about how the world is. A child learns the culture's values not through instruction but through story. The values become invisible—they are simply how things are.
+Many scholars divide three neighbors like this:
+- A “myth” is held to be true, and it is set in the first times.
+- A “legend” is told as true, about people at a time and a place in history.
+- A “folktale” is told as made up.
 
-Because myths encode cultural meaning, the same narrative can function differently in different contexts. The story of a trickster figure might encode the culture's anxiety about boundary-crossing, or it might express a creative principle necessary for transformation, or it might justify a social role for those outside the hierarchy. The myth is multivalent, meaning-rich, capable of holding multiple interpretations.
+**Worked example.** A story is told in Babylon at the New Year feast. The god Marduk beats the sea goddess Tiamat, makes heaven and earth and becomes king of the gods.
 
-Finally, it is important to recognize that cultures rarely contain a single coherent mythology. Instead, mythologies are often internally diverse, even contradictory. Different myths may emphasize different values, offer competing cosmologies, or justify different social arrangements. This internal diversity is not a sign of confusion but of a culture rich enough to hold multiple perspectives. Some myths may dominate in certain periods or for certain audiences, while others recede. But the multiplicity of myths within a tradition reflects the complexity of the culture itself.
+1. Is it told as true? Yes, at a feast.
+2. When does it happen? In the first times.
+3. What is it about? How the world came to be.
+
+So it is a myth. Now, what does it do? It explains the world, it gives the feast its story, and it lifts Babylon above other cities, for Marduk is the god of Babylon. One story can do several things, so be careful with “only”.
+
+**The lines are soft.** A story that is holy in one place can be a bedtime tale in the next. Some peoples sort their stories in quite another way.
+
+**A word on respect.** People seldom call their own holy stories myths, since the word sounds like “false”. You can say “sacred story” or “account of creation”, or use the people’s own word. If you do use “myth”, say that you mean a story and not a mistake.
 
 

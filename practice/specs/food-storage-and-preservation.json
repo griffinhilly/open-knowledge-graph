@@ -1,0 +1,855 @@
+{
+ "topic": "food-storage-and-preservation",
+ "learner": "self",
+ "understand": {
+  "ways": "cold slows germs; drying, salt and much sugar take the water; acid stops many of them; heat in a sealed can kills them and keeps new ones out",
+  "time": "food that spoils is out of the cold for at most 2 hours, 1 hour when it is hotter than 90°F (32°C); refrigerator 40°F (4°C) or below, freezer 0°F (-18°C)",
+  "days": "leftovers 3 to 4 days in the refrigerator; boiled eggs 1 week",
+  "botulism": "without air, in food with little acid, a germ can make botulism poison, and the food may look and smell normal",
+  "dates": "in the US most printed dates speak about quality, set by the maker; infant formula is the exception; in some countries use by is a safety date"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "names what keeps a food from spoiling"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "finds the weak point in a storage plan"
+  },
+  "rota": {
+   "claim": "produce",
+   "does": "plans what is eaten first and writes labels with a last day"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "answers a common saying about stored food with a reason"
+  }
+ },
+ "errors": {
+  "goes-by-the-pack": {
+   "looks": "goes by the container, not by what stops the germs",
+   "suggests": "may think that a lid alone keeps food",
+   "next": "ask what a germ would lack in there: warmth, water, air, or a place without acid"
+  },
+  "mixes-two-ways": {
+   "looks": "mixes acid with drying or salt",
+   "suggests": "may know the food, but not what keeps it",
+   "next": "ask: is it sour, or is there hardly any water?"
+  },
+  "trusts-the-refrigerator": {
+   "looks": "thinks that food in the refrigerator is safe for any time",
+   "suggests": "may think that cold kills germs",
+   "next": "say: cold slows them, it does not kill them; count the days"
+  },
+  "counts-days-only": {
+   "looks": "looks at the days and misses the warm hours",
+   "suggests": "may start the clock in the refrigerator",
+   "next": "ask: when did it come off the heat, or out of the cold?"
+  },
+  "misses-the-sealed-jar": {
+   "looks": "does not see that a sealed jar can be the danger",
+   "suggests": "may think no air means no germs",
+   "next": "say: the botulism germ grows where there is no air"
+  },
+  "sees-danger-everywhere": {
+   "looks": "calls a sound plan unsafe",
+   "suggests": "may count one long time and miss that it was cold",
+   "next": "write the hours out of the cold on one line and the days in the cold on another"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-keeps-it",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "c": "the cold",
+     "d": "too little water for germs",
+     "a": "acid",
+     "h": "heat, then a tight seal"
+    },
+    "items": [
+     {
+      "t": "fresh milk",
+      "g": "c",
+      "e": {
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack",
+       "h": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "frozen peas",
+      "g": "c",
+      "e": {
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack",
+       "h": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "raw fish on ice",
+      "g": "c",
+      "e": {
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack",
+       "h": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "half a melon, cut this morning",
+      "g": "c",
+      "e": {
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack",
+       "h": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "home-made bean stew that will be eaten next month, no jar, no can",
+      "g": "c",
+      "e": {
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack",
+       "h": "goes-by-the-pack"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a ham sandwich beside an ice pack",
+      "g": "c",
+      "e": {
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack",
+       "h": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "fresh pasta from the cooler shelf",
+      "g": "c",
+      "e": {
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack",
+       "h": "goes-by-the-pack"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "cooked rice for tomorrow",
+      "g": "c",
+      "e": {
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack",
+       "h": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "dried beans",
+      "g": "d",
+      "e": {
+       "c": "mixes-two-ways",
+       "a": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "raisins",
+      "g": "d",
+      "e": {
+       "c": "mixes-two-ways",
+       "a": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "dry spaghetti",
+      "g": "d",
+      "e": {
+       "c": "mixes-two-ways",
+       "a": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "dried, salted cod",
+      "g": "d",
+      "e": {
+       "c": "mixes-two-ways",
+       "a": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "crackers",
+      "g": "d",
+      "e": {
+       "c": "mixes-two-ways",
+       "a": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "honey",
+      "g": "d",
+      "e": {
+       "c": "mixes-two-ways",
+       "a": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "milk powder",
+      "g": "d",
+      "e": {
+       "c": "mixes-two-ways",
+       "a": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "dry rice, not cooked yet",
+      "g": "d",
+      "e": {
+       "c": "mixes-two-ways",
+       "a": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "cucumbers in vinegar",
+      "g": "a",
+      "e": {
+       "c": "mixes-two-ways",
+       "d": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "sauerkraut, sour cabbage",
+      "g": "a",
+      "e": {
+       "c": "mixes-two-ways",
+       "d": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "pickled beets",
+      "g": "a",
+      "e": {
+       "c": "mixes-two-ways",
+       "d": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "a bottle of plain vinegar",
+      "g": "a",
+      "e": {
+       "c": "mixes-two-ways",
+       "d": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "kimchi",
+      "g": "a",
+      "e": {
+       "c": "mixes-two-ways",
+       "d": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "onion rings in vinegar",
+      "g": "a",
+      "e": {
+       "c": "mixes-two-ways",
+       "d": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "bottled lemon juice",
+      "g": "a",
+      "e": {
+       "c": "mixes-two-ways",
+       "d": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "hot peppers in vinegar",
+      "g": "a",
+      "e": {
+       "c": "mixes-two-ways",
+       "d": "mixes-two-ways",
+       "h": "mixes-two-ways"
+      }
+     },
+     {
+      "t": "canned tuna",
+      "g": "h",
+      "e": {
+       "c": "goes-by-the-pack",
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "canned corn",
+      "g": "h",
+      "e": {
+       "c": "goes-by-the-pack",
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "milk in a carton that needs no cold until it is opened",
+      "g": "h",
+      "e": {
+       "c": "goes-by-the-pack",
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "canned vegetable soup",
+      "g": "h",
+      "e": {
+       "c": "goes-by-the-pack",
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "baby food in a jar, not opened",
+      "g": "h",
+      "e": {
+       "c": "goes-by-the-pack",
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "canned chickpeas",
+      "g": "h",
+      "e": {
+       "c": "goes-by-the-pack",
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "canned coconut milk",
+      "g": "h",
+      "e": {
+       "c": "goes-by-the-pack",
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack"
+      }
+     },
+     {
+      "t": "canned pumpkin",
+      "g": "h",
+      "e": {
+       "c": "goes-by-the-pack",
+       "d": "goes-by-the-pack",
+       "a": "goes-by-the-pack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-the-plan-sound",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "groups": {
+     "k": "sound",
+     "w": "out of the cold too long",
+     "d": "too many days in the cold",
+     "b": "this jar or can may hold botulism poison"
+    },
+    "items": [
+     {
+      "t": "Stew: off the heat at 6:00, in flat boxes in the refrigerator at 6:45, eaten two days later.",
+      "g": "k",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "b": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Boiled eggs, cooled and put away at once, eaten five days later.",
+      "g": "k",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "b": "sees-danger-everywhere"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Soup frozen on the day it was made, thawed in the refrigerator, eaten hot three weeks later.",
+      "g": "k",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "b": "sees-danger-everywhere"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Hot chili goes straight into shallow boxes and into the refrigerator.",
+      "g": "k",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "b": "sees-danger-everywhere"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Dry pasta, a month past its best-by date, box closed and dry.",
+      "g": "k",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "b": "sees-danger-everywhere"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A picnic at 95°F: chicken salad comes out of the ice box at 1:00 and is eaten by 1:30.",
+      "g": "k",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "b": "sees-danger-everywhere"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Roast chicken: cooked Sunday, in the cold within an hour, last piece on Tuesday.",
+      "g": "k",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "b": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Two open cans of beans: the rest goes into a box with a lid, into the refrigerator, and is gone in two days.",
+      "g": "k",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere",
+       "b": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Fried rice: off the heat at 7:00 in the evening, put away at 7:00 in the morning.",
+      "g": "w",
+      "e": {
+       "k": "counts-days-only",
+       "d": "counts-days-only",
+       "b": "counts-days-only"
+      }
+     },
+     {
+      "t": "Pizza with cheese lies in its box on the table overnight.",
+      "g": "w",
+      "e": {
+       "k": "counts-days-only",
+       "d": "counts-days-only",
+       "b": "counts-days-only"
+      }
+     },
+     {
+      "t": "Chicken salad stands in a hot car for two hours.",
+      "g": "w",
+      "e": {
+       "k": "counts-days-only",
+       "d": "counts-days-only",
+       "b": "counts-days-only"
+      }
+     },
+     {
+      "t": "A big pot of soup cools on the stove until bedtime, five hours later.",
+      "g": "w",
+      "e": {
+       "k": "counts-days-only",
+       "d": "counts-days-only",
+       "b": "counts-days-only"
+      }
+     },
+     {
+      "t": "Milk stands on the counter from breakfast to lunch, then goes back.",
+      "g": "w",
+      "e": {
+       "k": "counts-days-only",
+       "d": "counts-days-only",
+       "b": "counts-days-only"
+      }
+     },
+     {
+      "t": "Cooked beans are forgotten all night and boiled again at noon.",
+      "g": "w",
+      "e": {
+       "k": "counts-days-only",
+       "d": "counts-days-only",
+       "b": "counts-days-only"
+      }
+     },
+     {
+      "t": "Cut melon: on the picnic table at noon, eaten at four.",
+      "g": "w",
+      "e": {
+       "k": "counts-days-only",
+       "d": "counts-days-only",
+       "b": "counts-days-only"
+      }
+     },
+     {
+      "t": "Frozen chicken thaws on the counter while everybody is at school.",
+      "g": "w",
+      "e": {
+       "k": "counts-days-only",
+       "d": "counts-days-only",
+       "b": "counts-days-only"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Cooked chicken, put away at once, eaten nine days later.",
+      "g": "d",
+      "e": {
+       "k": "trusts-the-refrigerator",
+       "w": "trusts-the-refrigerator",
+       "b": "trusts-the-refrigerator"
+      }
+     },
+     {
+      "t": "Lentil soup in the refrigerator: cooked on the 2nd, eaten on the 14th.",
+      "g": "d",
+      "e": {
+       "k": "trusts-the-refrigerator",
+       "w": "trusts-the-refrigerator",
+       "b": "trusts-the-refrigerator"
+      }
+     },
+     {
+      "t": "Boiled eggs from three weeks ago, always kept cold.",
+      "g": "d",
+      "e": {
+       "k": "trusts-the-refrigerator",
+       "w": "trusts-the-refrigerator",
+       "b": "trusts-the-refrigerator"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Rice, chilled within the hour, warmed up a week later.",
+      "g": "d",
+      "e": {
+       "k": "trusts-the-refrigerator",
+       "w": "trusts-the-refrigerator",
+       "b": "trusts-the-refrigerator"
+      }
+     },
+     {
+      "t": "Tuna salad for lunch, made ten days before.",
+      "g": "d",
+      "e": {
+       "k": "trusts-the-refrigerator",
+       "w": "trusts-the-refrigerator",
+       "b": "trusts-the-refrigerator"
+      }
+     },
+     {
+      "t": "A box marked “stew, May 3” comes out on May 12.",
+      "g": "d",
+      "e": {
+       "k": "trusts-the-refrigerator",
+       "w": "trusts-the-refrigerator",
+       "b": "trusts-the-refrigerator"
+      }
+     },
+     {
+      "t": "Half a pan of lasagna is kept cold for two weeks.",
+      "g": "d",
+      "e": {
+       "k": "trusts-the-refrigerator",
+       "w": "trusts-the-refrigerator",
+       "b": "trusts-the-refrigerator"
+      }
+     },
+     {
+      "t": "Cooked vegetables from last month, found behind the milk.",
+      "g": "d",
+      "e": {
+       "k": "trusts-the-refrigerator",
+       "w": "trusts-the-refrigerator",
+       "b": "trusts-the-refrigerator"
+      }
+     },
+     {
+      "t": "A can with bulging ends, found in the cupboard.",
+      "g": "b",
+      "e": {
+       "k": "misses-the-sealed-jar",
+       "w": "misses-the-sealed-jar",
+       "d": "misses-the-sealed-jar"
+      }
+     },
+     {
+      "t": "A jar of home-canned beans spurts when it is opened.",
+      "g": "b",
+      "e": {
+       "k": "misses-the-sealed-jar",
+       "w": "misses-the-sealed-jar",
+       "d": "misses-the-sealed-jar"
+      }
+     },
+     {
+      "t": "Garlic cloves in oil, home-made, on the shelf since last week.",
+      "g": "b",
+      "e": {
+       "k": "misses-the-sealed-jar",
+       "w": "misses-the-sealed-jar",
+       "d": "misses-the-sealed-jar"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Green beans, canned at home in a pot of boiling water.",
+      "g": "b",
+      "e": {
+       "k": "misses-the-sealed-jar",
+       "w": "misses-the-sealed-jar",
+       "d": "misses-the-sealed-jar"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Soup, canned at home in an electric multi-cooker with a canning button.",
+      "g": "b",
+      "e": {
+       "k": "misses-the-sealed-jar",
+       "w": "misses-the-sealed-jar",
+       "d": "misses-the-sealed-jar"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A can of stew leaks at the seam.",
+      "g": "b",
+      "e": {
+       "k": "misses-the-sealed-jar",
+       "w": "misses-the-sealed-jar",
+       "d": "misses-the-sealed-jar"
+      }
+     },
+     {
+      "t": "A jar of meat from a neighbor who cannot say how it was canned.",
+      "g": "b",
+      "e": {
+       "k": "misses-the-sealed-jar",
+       "w": "misses-the-sealed-jar",
+       "d": "misses-the-sealed-jar"
+      }
+     },
+     {
+      "t": "Home-canned corn smells fine, but nobody used a pressure canner.",
+      "g": "b",
+      "e": {
+       "k": "misses-the-sealed-jar",
+       "w": "misses-the-sealed-jar",
+       "d": "misses-the-sealed-jar"
+      },
+      "w": "w11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "run-the-refrigerator",
+   "can": "rota",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "list": "chicken stew, cooked Monday; boiled eggs, cooked Sunday; cut melon, cut Tuesday; two cartons of yogurt, dated the 9th and the 20th",
+      "key": "stew by Friday at the latest, eggs by the next Sunday, melon soon, yogurt of the 9th before the 20th"
+     },
+     {
+      "list": "cooked rice, cooked Tuesday evening; bean soup, cooked Sunday; an open can of corn from Monday; two bags of carrots, one a week older",
+      "key": "rice on Wednesday, soup by Thursday, corn into a box and gone by Friday, older carrots first"
+     },
+     {
+      "list": "roast vegetables, cooked Sunday; tuna salad, made Monday; hard cheese, opened last week; a home-made garlic oil, made Friday",
+      "key": "the garlic oil goes out now, since its fourth day was Tuesday; vegetables by Thursday, tuna salad by Friday, cheese has time"
+     },
+     {
+      "list": "lentil curry, cooked Monday; a pan of baked pasta, cooked Tuesday; milk dated Friday; milk dated the next Tuesday",
+      "key": "curry by Friday, pasta by Saturday, Friday’s milk before the other"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, small slips",
+   "setup": "today is Wednesday morning; this is in the refrigerator: {list}",
+   "ask": "put them in the order in which they should be eaten | write a label for two of them: what it is, the day it was cooked, the last day | what could be frozen today? | one good answer: {key} | why does the older thing go in front?",
+   "watch": [
+    {
+     "see": "If you counted from the day of cooking",
+     "means": "The clock starts there, not today.",
+     "next": "Write the cooking day on every label."
+    },
+    {
+     "see": "If you went by the printed date alone",
+     "means": "The date counts for a closed pack.",
+     "next": "Once a pack is open, count the days since then."
+    },
+    {
+     "see": "If you put everything into the freezer",
+     "means": "That works for stew and soup, less well for boiled eggs or melon.",
+     "next": "Pick the two that freeze best."
+    },
+    {
+     "see": "If two foods share one last day",
+     "means": "There may be more than one good order.",
+     "next": "Say which one spoils first, and why."
+    }
+   ],
+   "safety": "slips of paper only; a real label goes on with whoever cooks | food that is too old is thrown out without tasting"
+  },
+  {
+   "id": "answer-the-saying",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Hot food has to cool on the counter first, or it ruins the refrigerator.",
+      "ans": "the counter is where germs grow; the FDA says hot food does not harm the refrigerator; flat boxes cool fast"
+     },
+     {
+      "claim": "It is past the best-by date, so it is poison.",
+      "ans": "in the US that date is about taste; dry pasta may be fine after it; stew can be unsafe long before any date"
+     },
+     {
+      "claim": "No air gets into the jar, so nothing can grow in it.",
+      "ans": "the germ that makes botulism poison grows without air; that is why food with little acid needs a pressure canner"
+     },
+     {
+      "claim": "The freezer kills the germs.",
+      "ans": "freezing stops them; when the food thaws they grow again, so it thaws in the refrigerator"
+     }
+    ]
+   },
+   "materials": "paper, or a partner who plays the other side",
+   "setup": "somebody says: “{claim}”",
+   "ask": "what is right in it? | what goes wrong if you act on it? | write an answer of three sentences, with a reason and a number or an example | then compare: {ans} | which page could you show this person?",
+   "watch": [
+    {
+     "see": "If you only said that it is wrong",
+     "means": "A person needs the reason.",
+     "next": "Say what the germs do in that time."
+    },
+    {
+     "see": "If you found the true part first",
+     "means": "That makes people listen.",
+     "next": "Then name the point where it fails."
+    },
+    {
+     "see": "If your example fits another food",
+     "means": "Rules differ for dry, sour and moist food.",
+     "next": "Say which food the saying has in mind."
+    },
+    {
+     "see": "If you wrote about a taste test",
+     "means": "Nobody tastes old food to find out.",
+     "next": "Name a clock, a label or a thermometer."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "canning at home": "needs heat, pressure and a tested recipe: only named",
+  "opening the learner’s own refrigerator": "may touch what a family has"
+ },
+ "lines": {
+  "way": "what, above all, keeps the germs from growing in this food?",
+  "way.c": "cold slows germs, and freezing stops them; warm it up and they go on",
+  "way.d": "germs need water; drying takes it out, and much salt or sugar holds it fast",
+  "way.a": "most germs that make people ill do not grow in something this sour",
+  "way.h": "heat killed the germs, and the seal keeps new ones out; once open, it needs the cold",
+  "way.w1": "a cooked stew has water and little acid; only the freezer holds it for a month",
+  "way.w2": "fresh pasta is still moist, so it needs the cold; dried pasta does not",
+  "way.w3": "honey has a little water, but the sugar holds it so fast that germs cannot use it",
+  "way.w4": "harmless bacteria made the acid here, and that acid holds the others back",
+  "way.w5": "it sours as it ferments, and the acid does most of the work; salt and cold help",
+  "way.w6": "this milk was heated very hot and then sealed; ordinary milk needs the cold",
+  "plan": "what do you say to this plan?",
+  "plan.k": "the hours out of the cold are few, and the days in the cold are within the limit",
+  "plan.w": "more than 2 hours out of the cold, or 1 hour above 90°F (32°C); cooking it again does not mend that",
+  "plan.d": "leftovers keep 3 to 4 days in the refrigerator; cold slows germs and does not stop them",
+  "plan.b": "the seal or the method failed; throw it out, and never taste to find out",
+  "plan.w1": "boiled eggs keep one week in the refrigerator",
+  "plan.w2": "frozen at 0°F (-18°C), food stays safe; with time only taste and texture suffer",
+  "plan.w3": "hot food may go into the refrigerator; shallow boxes cool fast",
+  "plan.w4": "on dry pasta this date is about taste, not safety",
+  "plan.w5": "above 90°F (32°C) the limit is one hour, and this was half an hour",
+  "plan.w6": "the outside is warm for hours while the middle is still ice; it thaws in the refrigerator",
+  "plan.w7": "boiled eggs keep one week",
+  "plan.w8": "oil keeps the air out, and garlic has little acid; home-made garlic oil belongs in the refrigerator for 4 days at most",
+  "plan.w9": "boiling water is not hot enough; food with little acid needs a pressure canner",
+  "plan.w10": "the CDC says not to use electric multi-cookers for canning, with or without that button",
+  "plan.w11": "the poison may have no smell; corn has little acid and needs a pressure canner"
+ },
+ "sources": [
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+  "https://www.cdc.gov/botulism/prevention/home-canned-foods.html",
+  "https://www.cdc.gov/botulism/prevention/index.html",
+  "date labels: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating (summary only, page refused)",
+  "https://extension.usu.edu/answers/articles/what-is-botulism (opened)",
+  "https://www.fda.gov/media/74435/download (storage chart, read)"
+ ]
+}

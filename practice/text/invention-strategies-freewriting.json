@@ -1,0 +1,192 @@
+{
+ "title": "Invention Strategies and Freewriting",
+ "intro": "You are learning ways to find something to say. Speakers and writers have long called this invention.",
+ "errors": {
+  "can-be-looked-up": {
+   "means": "This question may be hard to answer, but one look settles it.",
+   "next": "Ask who could tell you the answer in one sentence."
+  },
+  "needs-thought": {
+   "means": "You may have expected that somebody knows the answer already.",
+   "next": "Ask whether two well-informed people would give the same answer."
+  },
+  "misses-the-loaded-word": {
+   "means": "This question has judged already. You may agree with the judgment.",
+   "next": "Try to ask it so that both sides could begin to answer."
+  },
+  "sees-a-trap-where-none-is": {
+   "means": "This question takes nothing for granted. A strong word is not yet a judgment.",
+   "next": "Look for a claim hidden in the question. Is there one?"
+  },
+  "picks-the-moan-about-writing": {
+   "means": "This line is honest, but it is about the writing itself.",
+   "next": "Find a line that is about the world."
+  },
+  "picks-the-plain-fact": {
+   "means": "This line is clear and true, but it is finished.",
+   "next": "Ask whether it makes you wonder why."
+  }
+ },
+ "tasks": {
+  "what-kind-of-question": {
+   "title": "What kind of question?",
+   "about": "You tell three kinds of questions apart."
+  },
+  "the-line-that-can-grow": {
+   "title": "The line that can grow",
+   "about": "You find the line in a freewrite that can start more writing."
+  },
+  "two-rounds-with-a-loop": {
+   "title": "Two rounds with a loop",
+   "materials": "paper and a pencil, or a blank document; a timer",
+   "setup": "Start word: {t}.\nSet the timer to five minutes.",
+   "say": "Write until the timer rings. Do not stop, go back or correct. If nothing comes, write “nothing comes.”\nRest your hand for a minute.\nUnderline one line with a question or a surprise in it.\nPut it at the top of a new sheet and write for five more minutes.\nWhat do you know now that you did not write in round one?\nNow you may cross out, choose and correct.\nNobody has to read it but you.",
+   "watch": [
+    {
+     "see": "If you stop to correct:",
+     "means": "That habit is useful later.",
+     "next": "Cover the screen or the last line and go on."
+    },
+    {
+     "see": "If you write the same word ten times:",
+     "means": "That is allowed, since your hand stays warm.",
+     "next": "Go on until another word comes."
+    },
+    {
+     "see": "If no line has a surprise:",
+     "means": "This happens often.",
+     "next": "Take the line that you would least like to explain."
+    },
+    {
+     "see": "If something heavy comes up:",
+     "means": "You may stop or change the topic at any time.",
+     "next": "Talk to somebody whom you trust if it stays with you."
+    },
+    {
+     "see": "If writing without a pause hurts or is not possible:",
+     "means": "The point is not to judge yet, so another way works too.",
+     "next": "Speak it and record it, or type."
+    }
+   ],
+   "safety": "You decide what to write and who sees it. Stop when your hand hurts."
+  },
+  "three-pairs-of-eyes": {
+   "title": "Three pairs of eyes",
+   "materials": "paper and a pencil",
+   "setup": "The thing: {t}.\nThree pairs of eyes:\n{a}\n{b}\n{c}",
+   "say": "Write two questions that each of them would ask about the thing.\nMark the questions that one can look up.\nWhich have judged already? Turn them into fair ones.\nWhich question would your own eyes never have asked?\nAnswer that one in five sentences.\nDoes another pair of eyes give you facts, or only questions? What would you have to check?",
+   "watch": [
+    {
+     "see": "If all three ask the same:",
+     "means": "You may still be looking with your own eyes.",
+     "next": "Ask what this one must do tomorrow because of the thing."
+    },
+    {
+     "see": "If a question makes fun of somebody:",
+     "means": "That view is not taken seriously yet.",
+     "next": "Ask what this person is good at."
+    },
+    {
+     "see": "If you answer for a group, as in “People like that think ...”:",
+     "means": "Nobody speaks for a whole group.",
+     "next": "Write “This one asks ...” in its place."
+    },
+    {
+     "see": "If you like one question very much:",
+     "means": "That is your topic.",
+     "next": "Ask it who, when and why."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "question.l1": "A plate or a record settles it.",
+  "question.l2": "A book on animals settles it.",
+  "question.l3": "The note under the song settles it.",
+  "question.l4": "A dictionary settles it.",
+  "question.l5": "A list of bridges settles it.",
+  "question.l6": "An atlas settles it.",
+  "question.l7": "The signs on the doors settle it.",
+  "question.l8": "Measuring for one day settles it.",
+  "question.l9": "One old newspaper or ticket settles it.",
+  "question.l10": "A book on bees settles it, though it is hard for a beginner.",
+  "question.l11": "A record or the rings settle it.",
+  "question.l12": "A rule book settles it.",
+  "question.t1": "People could give reasons for the walls and for the rules.",
+  "question.t2": "People could give reasons for “friend” and for “guest.”",
+  "question.t3": "People could give different examples and reasons.",
+  "question.t4": "People could give reasons for quiet hours and against them.",
+  "question.t5": "People could give different examples from both banks.",
+  "question.t6": "People could give reasons for either, since “worse” needs a measure.",
+  "question.t7": "People could give different answers about what is lost.",
+  "question.t8": "People could give several explanations for the habit.",
+  "question.t9": "People could give different reasons for what is “fair.”",
+  "question.t10": "People could give reasons for yes and for no.",
+  "question.t11": "People could give reasons for the tree and for the house.",
+  "question.t12": "People could give examples of games with a loser and without one.",
+  "question.b1": "It takes for granted that old schools are ugly.",
+  "question.b2": "It takes for granted that cats look down on people.",
+  "question.b3": "It takes for granted that sad songs ruined something.",
+  "question.b4": "It takes for granted that the noise is terrible and that somebody allowed it.",
+  "question.b5": "It takes for granted that the bridge is useless.",
+  "question.b6": "It takes for granted that nobody can spell.",
+  "question.b7": "It takes for granted that the shops are greedy.",
+  "question.b8": "It takes for granted that tea is better.",
+  "question.b9": "It takes for granted that the bus is slow and dirty.",
+  "question.b10": "It takes for granted that you used to break every rule.",
+  "question.b11": "It takes for granted that cutting the tree was a mistake.",
+  "question.b12": "It takes for granted that games are only about winning.",
+  "question": "You look for a question to write about. What kind is this one?",
+  "question.l": "One source, one count or one person who was there settles it.",
+  "question.t": "Informed people could answer in different ways, and each would need a because.",
+  "question.b": "A part of the question is a claim that nobody has shown; turn it into a fair question first.",
+  "gem.i1": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i1.why": "It makes you ask: why do they keep the same seats?",
+  "gem.i2": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i2.why": "It makes you ask: what does soup do to him?",
+  "gem.i3": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i3.why": "It makes you ask: who gave this tree a name, and why?",
+  "gem.i4": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i4.why": "It makes you ask: why does she keep the key?",
+  "gem.i5": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i5.why": "It makes you ask: whom are the polished shoes for?",
+  "gem.i6": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i6.why": "It makes you ask: how do people find the stand?",
+  "gem.i7": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i7.why": "It makes you ask: why do they go on helping?",
+  "gem.i8": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i8.why": "It makes you ask: why did he choose this job?",
+  "gem.i9": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i9.why": "It makes you ask: what is in the drawer?",
+  "gem.i10": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i10.why": "It makes you ask: what is in that moment?",
+  "gem.i11": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i11.why": "It makes you ask: why this man?",
+  "gem.i12": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i12.why": "It makes you ask: what does the counting do for the writer?",
+  "gem.i13": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i13.why": "It makes you ask: why the day after, and why alone?",
+  "gem.i14": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i14.why": "It makes you ask: why does nobody set the clock right?",
+  "gem.i15": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i15.why": "It makes you ask: why the river and not the fountain?",
+  "gem.i16": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i16.why": "It makes you ask: which news was good enough?",
+  "gem.i17": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i17.why": "It makes you ask: why does a baker eat no bread?",
+  "gem.i18": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i18.why": "It makes you ask: why wave, and why mention the age?",
+  "gem.i19": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i19.why": "It makes you ask: for whom do they whisper?",
+  "gem.i20": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i20.why": "It makes you ask: why keep a map of mistakes?",
+  "gem.i21": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i21.why": "It makes you ask: why do people wait longer than they need to?",
+  "gem.i22": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i22.why": "It makes you ask: what has rain to do with manners?",
+  "gem.i23": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i23.why": "It makes you ask: why keep something too short to use?",
+  "gem.i24": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i24.why": "It makes you ask: how can losing be better?"
+ }
+}

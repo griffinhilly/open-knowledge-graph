@@ -27,61 +27,84 @@ status: validated
 # Commas with Introductory Dependent Clauses
 
 ## Core Idea
-When a dependent clause comes at the beginning of a sentence (before the independent clause), it must be followed by a comma: 'When she arrived, we started the meeting' and 'Although the weather was cold, the children played outside.' This comma separates the introductory dependent clause from the main clause. However, when the dependent clause comes after the main clause, no comma is needed: 'We started the meeting when she arrived.' The purpose of the comma is to make the sentence structure clear to the reader.
+Some sentences open with a dependent clause, a part that cannot stand alone, as in “When she arrived, we started.” School English asks you to put a comma where that opening part ends. It tells your reader that the main clause begins here. When the dependent clause comes last, you mostly need no comma: “We started when she arrived.”
 
 ## How It's Best Learned
-Start with sentences that end in a dependent clause, such as "We stayed inside because it was raining," and move the clause to the front. Underline the subordinating conjunction and the subject of the main clause; the comma goes right before that subject. Then read "When the dogs attack children are frightened" aloud without a comma to hear the misreading the comma prevents.
+1. Find the main clause. Which piece could stand alone?
+2. Put your finger just before it begins: before its subject, or before the verb of an order.
+3. Look for a small part inside the opening: “If you think that the ice is safe, ask first.”
+4. Test for a subject. Put it in place of the opening. If “When the bus leaves is a secret” still works as “It is a secret,” use no comma.
+5. Let somebody who has not seen your line read it. Where they trip, look for a missing comma. You can also read it again later yourself.
+
+If you are stuck, turn the sentence round. The part that has moved to the end is the opening part.
 
 ## Common Misconceptions
-- The comma goes right after the opening word, as in "Although, the weather was cold, the children played outside." (The comma comes at the end of the whole dependent clause, after "cold." No comma is needed after "although" itself.)
-- An introductory dependent clause can stand as its own sentence: "Because it was raining. We stayed inside." (A dependent clause cut off with a period is a fragment. It needs the main clause, joined with a comma.)
-- Any two clauses can be joined this way, as in "We arrived, the meeting started." (That is a comma splice, because both clauses are independent. The introductory-clause comma applies when the first clause begins with a subordinating word such as "when," "because" or "although.")
+- You may put the comma after “although.” It comes at the end of the whole opening part.
+- You may stop at the first verb. The opening part may hold two.
+- You may put a comma after every opening with “what” or “when.” “What she said was true” has none, because “what she said” is the subject.
+- You may write the opening part as its own sentence: “Because it was raining.” In school writing that is a fragment.
+- You may join any two sentences with a comma, as in “We arrived, the meeting started.” Without a joining word, that is a comma splice.
 
 ## Questions
 
 ```yaml
-- question: "Which sentence is correctly punctuated?"
+- question: "Where does the comma belong? “If you think that the ice is safe ask first.”"
   type: multiple-choice
   options:
-    - "Because it was raining we stayed inside."
-    - "Because it was raining, we stayed inside."
-    - "Because, it was raining we stayed inside."
-    - "We stayed inside, because it was raining."
-  answer: 1
-  explanation: "When a dependent clause introduces a sentence, it must be followed by a comma. 'Because it was raining' is the introductory dependent clause; 'we stayed inside' is the independent clause — a comma is required after 'raining.' Option A omits the required comma. Option C places the comma immediately after the conjunction ('Because,') rather than at the end of the full dependent clause — a common misplacement. Option D inserts an unnecessary comma before a trailing dependent clause, which does not require punctuation when it follows the main clause."
+    - "after “If”"
+    - "after “think”"
+    - "after “safe”"
+    - "after “ask”"
+  answer: 2
+  explanation: "The opening part runs up to “safe,” and “ask first” is the main clause, an order. “Think” is only the first verb inside the opening."
 
-- question: "A writer has the sentence 'The match was postponed because lightning struck the field' and moves the dependent clause to the front. Which version is correctly punctuated?"
+- question: "Which sentence needs no comma at all?"
   type: multiple-choice
   options:
-    - "'Because lightning struck the field the match was postponed.' — no comma needed since the meaning is clear"
-    - "'Because lightning struck the field, the match was postponed.' — comma required after the introductory dependent clause"
-    - "'Because, lightning struck the field, the match was postponed.' — commas surround the opening clause"
-    - "'Because lightning struck the field: the match was postponed.' — a colon separates the setup from the result"
+    - "When the bus leaves we will wave."
+    - "When the bus leaves is a secret."
+    - "When the bus leaves run after it."
+    - "When the bus leaves the street is empty."
   answer: 1
-  explanation: "When the dependent clause moves to the front of the sentence, a comma is required after it. In the original version ('The match was postponed because lightning struck the field'), no comma is needed because the dependent clause follows the independent clause. Reordering changes the punctuation requirement. The comma marks the syntactic boundary between the introductory clause and the main clause — it is not optional even when the meaning is unambiguous."
+  explanation: "Here “when the bus leaves” is the subject, as in “It is a secret.” In the other sentences a main clause follows, so the comma comes after “leaves.”"
 
-- question: "A comma should be placed immediately after the subordinating conjunction that opens a dependent clause — for example: 'Although, the weather was cold, the children played outside.'"
+- question: "A comma goes after the first word of a dependent clause: “Although, the weather was cold, the children played outside.”"
   type: true-false
   answer: false
-  explanation: "The comma comes at the end of the entire dependent clause, not immediately after the subordinating conjunction. 'Although, the weather was cold, the children played outside' is incorrect. The correct version is 'Although the weather was cold, the children played outside' — the comma follows 'cold' (the end of the dependent clause), not 'although' (the opening conjunction). Placing the comma right after the conjunction interrupts the clause before it is complete."
+  explanation: "The comma comes where the whole dependent clause ends, after “cold,” not after “although.”"
 
-- question: "When a dependent clause follows the main clause rather than introducing it, no comma is needed."
+- question: "When the dependent clause comes last, as in “We ate when the bus came,” a comma is mostly not needed."
   type: true-false
   answer: true
-  explanation: "The rule is entirely position-dependent. 'We started the meeting when she arrived' — dependent clause trails the main clause, no comma needed. 'When she arrived, we started the meeting' — dependent clause introduces the sentence, comma required. The meaning is identical; only the order (and therefore the punctuation) differs. A useful editing test: flip the sentence so the independent clause leads — the flipped version needs no comma, confirming that the original introductory version requires one."
+  explanation: "You already have the main clause by then. Before “although” or “whereas” with a strong contrast, a comma is often set."
 
-- question: "Why does the position of a dependent clause — before or after the main clause — determine whether a comma is required?"
+- question: "Why does a reader need the comma more when the dependent clause comes first?"
   type: short-answer
-  answer: "When the dependent clause comes first, readers encounter an incomplete thought before the main point arrives. The comma signals 'the introductory part is finished; here comes the main clause,' managing the reader's processing load and marking the structural boundary. When the dependent clause follows the main clause, the reader already has the main idea and the dependent clause elaborates it — no structural signal is needed, so no comma is required."
-  explanation: "The comma is doing structural work, not stylistic work. This is clearest in cases where omitting it causes momentary misreading: 'When the dogs attack children are frightened' briefly reads 'attack children' as a verb-object unit. The comma ('When the dogs attack, children are frightened') prevents that misreading. The rule exists because of real comprehension risks created by the introductory-clause word order — not as arbitrary convention."
+  answer: "The reader is waiting for the main clause and does not know where it begins. Without the comma, words may join wrongly, as in “While we were eating the cat sat on the shelf.” When the main clause comes first, there is nothing to wait for."
+  explanation: "Try it on somebody. A reader who has to go back has shown you the place."
 ```
 
 ## Explainer
 
-You already know from studying dependent clauses that they cannot stand alone — they need an independent clause to complete their meaning. When a dependent clause opens a sentence, it creates a particular reading challenge: the reader encounters a clause that feels incomplete before the main point has arrived. The comma signals the boundary, telling the reader: "The introductory part is done; here comes the main clause you were waiting for." Without the comma, readers sometimes merge the two clauses in ways that create momentary confusion, even if the meaning eventually becomes clear.
+Read this fast: “While we were eating the cat sat on the shelf.” For a moment, somebody eats the cat.
 
-The position of the dependent clause determines everything. Compare: "When the storm ended, we went outside" versus "We went outside when the storm ended." The meaning is identical, but the punctuation differs. In the first sentence, the dependent clause is introductory — it comes before the independent clause — so a comma is required. In the second, the dependent clause follows the independent clause, and no comma is needed. The rule is really about order: **introductory dependent clause + comma + main clause**, but **main clause + dependent clause** (no comma). A useful test: if you can flip the sentence so the independent clause leads and the meaning holds, the version with the dependent clause first needs the comma.
+The reader took “eating the cat” as one piece. One comma stops that: “While we were eating, the cat sat on the shelf.”
 
-Common subordinating conjunctions — *although*, *because*, *when*, *if*, *since*, *while*, *even though* — are the signal words that typically introduce dependent clauses. When you spot one of these at the very start of a sentence, you're almost certainly looking at an introductory dependent clause that will need a comma. The comma comes at the end of the entire dependent clause, not right after the conjunction: "Although it was raining hard, the game continued" — the comma follows *raining hard*, not *although*. Many writers misplace the comma by inserting it too early, immediately after the subordinating conjunction.
+Here are two names. A clause is a group of words with a subject and a verb. The opening part here is a dependent clause, because it cannot stand without another part. That other part is the main clause, which can stand alone.
 
-The deeper logic behind this rule connects to how punctuation manages **processing load** for readers. When information arrives in an unexpected order (dependent before independent), readers need a clear signal to parse the structure correctly. The comma does that structural work. This is why the rule applies even to short introductory clauses where the "ambiguity" might seem minimal: "If you go, let me know." The comma is a courtesy to the reader, marking the transition from setup to main point. As your writing becomes more complex, this comma will become automatic — a reflexive signal you insert whenever an introductory dependent clause precedes the main idea.
+The comma goes at the end of the whole opening part, just before the main clause. It does not go after “while.”
+
+Here is a worked example: “Although Mia said that she was fine we stayed.”
+
+1. Which piece can stand alone? “We stayed.”
+2. What is its subject? “We.”
+3. Where does the comma go? Just before “we,” so after “fine.”
+4. Check the tempting place after “said.” “Although Mia said, that she was fine we stayed” is no sentence.
+
+Now the other order: “We stayed because Mia was ill.” Mostly you need no comma here. Before a late “although” that shows a strong contrast, guides such as Purdue OWL do set one.
+
+Here is a trap: “When the bus leaves is a secret.” Put “it” in place of the opening: “It is a secret.” So the opening is the subject. A comma would cut the subject from its verb.
+
+After short openings with no verb, such as “By noon,” books of rules differ. Follow the one your school uses.
+
+Last, check one thing. Can a reader who has never seen the line get through it without going back?

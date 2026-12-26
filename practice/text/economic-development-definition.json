@@ -1,0 +1,194 @@
+{
+ "title": "Growth and development",
+ "intro": "You are learning the difference between two things. Economic growth means a country produces more. Development means people's lives get better.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which group it is.",
+   "next": "Ask whether more is produced, life gets better, or neither."
+  },
+  "growth-is-development": {
+   "means": "You took more output for a better life. The two often go together.",
+   "next": "Ask who has it better, and how you know."
+  },
+  "development-is-growth": {
+   "means": "You took a better life for more output. Clinics cost money too.",
+   "next": "Check whether the sentence says that more was produced."
+  },
+  "forgets-the-people": {
+   "means": "You may have left out how many people share. A large total is impressive.",
+   "next": "Divide by the number of people."
+  },
+  "average-is-typical": {
+   "means": "You took the average for what most people have. It may be the only number given.",
+   "next": "Ask what happens if a few get most of it."
+  },
+  "one-number-says-all": {
+   "means": "You let one number settle everything. One number is easy to rank.",
+   "next": "Ask what it leaves out."
+  },
+  "income-does-not-count": {
+   "means": "You may think money does not matter for development. Life is more than money.",
+   "next": "Ask who pays for the clinic."
+  },
+  "time-forgotten": {
+   "means": "You may have overlooked the year, the prices or the source. A figure can look timeless.",
+   "next": "Ask when it is from and in which prices."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "growth-or-development": {
+   "title": "Growth or development?",
+   "about": "This checks that you can tell growth, development and neither apart."
+  },
+  "what-do-the-numbers-say": {
+   "title": "What do the numbers say?",
+   "about": "This checks that you can work with figures and say what they cannot show."
+  },
+  "a-clinic-a-road-a-mine": {
+   "title": "Clinic, road or mine",
+   "materials": "paper with a table of three rows and five columns",
+   "setup": "A made-up country {country} can pay for one of three projects: a clinic, a road or a mine.",
+   "say": "Head the columns: output next year, output in ten years, health, schooling, who gains first.\nFill in “up,” “down” or “not sure.” Give a reason for each “up.”\nThis makes one box count more: {fact}.\nChoose one project and write what you would lose by it.\nWrite the best sentence for one you did not choose.\nWhich number would you check after five years?",
+   "watch": [
+    {
+     "see": "If the mine wins at once:",
+     "means": "Output is the easiest to picture.",
+     "next": "Ask who works there and where the money goes."
+    },
+    {
+     "see": "If the clinic wins at once:",
+     "means": "Health is close to us.",
+     "next": "Ask who pays the nurse in year three."
+    },
+    {
+     "see": "If all boxes say “up”:",
+     "means": "Hope is not a reason.",
+     "next": "Find one box for each project with “down” or “not sure.”"
+    }
+   ]
+  },
+  "your-own-yardstick": {
+   "title": "Your own yardstick",
+   "materials": "paper and pencil",
+   "setup": "You may choose four numbers that show how well people in {place} live.",
+   "say": "Write the four numbers and how somebody could find each.\nGive each a weight. Together they make 100.\nMake up figures for two places, so that they come out differently.\nChange the weights. Does the order turn around?\nWrite what your yardstick cannot see. One hint: {hint}.\nFinish this sentence: “My yardstick says …, because I care about …”",
+   "watch": [
+    {
+     "see": "If one number is happiness, with no way to find it:",
+     "means": "It matters, and it is hard to count.",
+     "next": "Ask on a scale from 0 to 10, and say what that misses."
+    },
+    {
+     "see": "If all four numbers are about money:",
+     "means": "Those are easy to find.",
+     "next": "Add one on health, learning, safety or time."
+    },
+    {
+     "see": "If you say your weights are correct:",
+     "means": "Weights show what you care about.",
+     "next": "Ask who would choose others, and why."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "tell": "What does the sentence tell about the country? Tap one. Then tap the check mark.",
+  "tell.g": "Economic growth: more is produced.",
+  "tell.d": "Development: people's lives get better.",
+  "tell.n": "Neither of the two.",
+  "tell.g1": "More output. Nothing on who gains.",
+  "tell.g2": "GDP counts what is produced.",
+  "tell.g3": "A larger quantity of goods.",
+  "tell.g4": "Output went up.",
+  "tell.g5": "More is produced. Where the money goes is not told.",
+  "tell.g6": "Production of buildings rose.",
+  "tell.g7": "More services were sold.",
+  "tell.g8": "More is produced per worker.",
+  "tell.g9": "This is real GDP growth.",
+  "tell.d1": "A longer life for many.",
+  "tell.d2": "Health and daily life improve.",
+  "tell.d3": "More schooling, more choices.",
+  "tell.d4": "A basic need is met for more people.",
+  "tell.d5": "Care has come within reach.",
+  "tell.d6": "They can do something they could not do before.",
+  "tell.d7": "Long life is part of development.",
+  "tell.d8": "Work has become safer.",
+  "tell.d9": "Daily life got better for those with little.",
+  "tell.n1": "A fact of geography.",
+  "tell.n2": "Neither output nor lives are told.",
+  "tell.n3": "It does not say what this changes.",
+  "tell.n4": "It is a number, but not about output or lives.",
+  "tell.n5": "Talk is not output.",
+  "tell.n6": "Only a way of writing.",
+  "tell.n7": "About rock, not about people.",
+  "tell.n8": "The map is new, the country is not described.",
+  "numbers.i1": "What is its GDP per person? Tap one. Then tap the check mark.",
+  "numbers.i1.why": "$600,000 / 20 = $30,000.\nThe average does not say who gets it.",
+  "numbers.i2": "What is its GDP per person? Tap one. Then tap the check mark.",
+  "numbers.i2.why": "$900,000 / 30 = $30,000.\nThe average does not say who gets it.",
+  "numbers.i3": "What is its GDP per person? Tap one. Then tap the check mark.",
+  "numbers.i3.why": "$800,000 / 16 = $50,000.\nThe average does not say who gets it.",
+  "numbers.i4": "What is its GDP per person? Tap one. Then tap the check mark.",
+  "numbers.i4.why": "$1,200,000 / 60 = $20,000.\nThe average does not say who gets it.",
+  "numbers.i5": "What happens to output per person? Tap one. Then tap the check mark.",
+  "numbers.i5.why": "Both grow alike, so each share stays as large.",
+  "numbers.i6": "What happens to output per person? Tap one. Then tap the check mark.",
+  "numbers.i6.why": "More people share only a little more.",
+  "numbers.i7": "What happens to output per person? Tap one. Then tap the check mark.",
+  "numbers.i7.why": "Output grows faster than the number of people.",
+  "numbers.i8": "What happens to output per person? Tap one. Then tap the check mark.",
+  "numbers.i8.why": "The same output is shared by more people.",
+  "numbers.i9": "What does somebody in the middle of the list earn? Tap one. Then tap the check mark.",
+  "numbers.i9.why": "The average is $10,000, but only one person earns more than $1,000.\nThe middle of the list is called the median.",
+  "numbers.i10": "What does somebody in the middle of the list earn? Tap one. Then tap the check mark.",
+  "numbers.i10.why": "The average is $10,000, but only one person earns more than $5,000.\nThe middle of the list is called the median.",
+  "numbers.i11": "What does somebody in the middle of the list earn? Tap one. Then tap the check mark.",
+  "numbers.i11.why": "The average is $28,000, but only one person earns more than $10,000.\nThe middle of the list is called the median.",
+  "numbers.i12": "What does somebody in the middle of the list earn? Tap one. Then tap the check mark.",
+  "numbers.i12.why": "The average is $9,000, but only one person earns more than $4,000.\nThe middle of the list is called the median.",
+  "numbers.i13": "What do the figures show? Tap one. Then tap the check mark.",
+  "numbers.i13.why": "Two countries with nearly the same income differ by almost 14 years (income measured in dollars of equal buying power).",
+  "numbers.i14": "What do the figures show? Tap one. Then tap the check mark.",
+  "numbers.i14.why": "Income and long life usually rise together, but not step by step.",
+  "numbers.i15": "Which claim goes too far? Tap one. Then tap the check mark.",
+  "numbers.i15.why": "Money can pay for care. History, peace, water and schools count as well.",
+  "numbers.i16": "Which one is more developed? Tap one. Then tap the check mark.",
+  "numbers.i16.why": "Neither is ahead in all three. Say openly what counts how much.",
+  "numbers.i17": "What can you say now? Tap one. Then tap the check mark.",
+  "numbers.i17.why": "Where one side leads on each measure, the weights do not matter.",
+  "numbers.i18": "Which question tests this? Tap one. Then tap the check mark.",
+  "numbers.i18.why": "Growth can reach many or few.",
+  "numbers.i19": "What speaks against it? Tap one. Then tap the check mark.",
+  "numbers.i19.why": "Amartya Sen calls income a means: it matters for what people can do with it.",
+  "numbers.i20": "Which answer is best? Tap one. Then tap the check mark.",
+  "numbers.i20.why": "Length of life, schooling and clean water can each be counted.",
+  "numbers.i21": "What can it not show? Tap one. Then tap the check mark.",
+  "numbers.i21.why": "The United Nations office that makes it says so itself. There are other measures for that.",
+  "numbers.i22": "What happened to what people can buy? Tap one. Then tap the check mark.",
+  "numbers.i22.why": "Compare after inflation. That is called “real” income.",
+  "numbers.i23": "What do you do first? Tap one. Then tap the check mark.",
+  "numbers.i23.why": "Some countries have changed greatly within thirty years.",
+  "numbers.i24": "What is likely? Tap one. Then tap the check mark.",
+  "numbers.i24.why": "Ask who is hired, who is taxed, and what the tax pays for.",
+  "numbers.i25": "What is this? Tap one. Then tap the check mark.",
+  "numbers.i25.why": "Lives improved more than output did.",
+  "numbers.i26": "Which idea speaks against it? Tap one. Then tap the check mark.",
+  "numbers.i26.why": "The effect runs both ways.",
+  "numbers.i27": "What did the visitor not look at? Tap one. Then tap the check mark.",
+  "numbers.i27.why": "One place seen from the street is not a country.",
+  "tell.g10": "More is built. Who gains is not told.",
+  "tell.d10": "They have more schooling and more choices.",
+  "tell.n9": "A fact about the land.",
+  "tell.n10": "A new sign, but nothing about output or lives."
+ },
+ "words": {
+  "World Bank, 2024, in dollars of equal buying power. Equatorial Guinea: about $17,100 GDP per person, life expectancy 63.9 years. Sri Lanka: about $15,700 and 77.7 years.": "World Bank, 2024, in dollars of equal buying power.\nEquatorial Guinea: about $17,100 GDP per person, life expectancy 63.9 years.\nSri Lanka: about $15,700 and 77.7 years.",
+  "World Bank, 2024, in dollars of equal buying power. Costa Rica: about $31,600 GDP per person, life expectancy 81.0 years. United States: about $86,200 and 78.9 years.": "World Bank, 2024, in dollars of equal buying power.\nCosta Rica: about $31,600 GDP per person, life expectancy 81.0 years.\nUnited States: about $86,200 and 78.9 years.",
+  "World Bank, 2024, in dollars of equal buying power. Nigeria: about $9,100 GDP per person, life expectancy 54.6 years. Saudi Arabia: about $71,900 and 79.0 years.": "World Bank, 2024, in dollars of equal buying power.\nNigeria: about $9,100 GDP per person, life expectancy 54.6 years.\nSaudi Arabia: about $71,900 and 79.0 years.",
+  "Country A: income 50, health 40, schooling 90. Country B: income 30, health 80, schooling 85 (points of 100, made up).": "Country A: income 50, health 40, schooling 90.\nCountry B: income 30, health 80, schooling 85 (points of 100, made up)."
+ }
+}

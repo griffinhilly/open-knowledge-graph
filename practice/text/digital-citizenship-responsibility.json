@@ -1,0 +1,160 @@
+{
+ "title": "Being fair online",
+ "intro": "You are learning to treat people and their work fairly online. That covers what you pass on, what you use and how you repair a mistake.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "visible-means-free": {
+   "means": "You may think that what you can see or credit may be used. Copying takes one click.",
+   "next": "Ask: who made it, and what did they allow?"
+  },
+  "asks-without-need": {
+   "means": "You would ask although it is free or already allowed. That is better than the other way round.",
+   "next": "Read the permission once more."
+  },
+  "overlooks-the-harm": {
+   "means": "You took an act for harmless or helpful that adds to the harm. It feels small from the outside.",
+   "next": "Ask: how does it look to the one it is about?"
+  },
+  "overlooks-the-help": {
+   "means": "You did not see that a small act helps. Help is often quiet.",
+   "next": "Ask: is the person less alone now?"
+  }
+ },
+ "tasks": {
+  "may-i-use-it": {
+   "title": "May you use it?",
+   "about": "This checks that you can tell what may be used, and under which condition."
+  },
+  "helps-or-adds": {
+   "title": "Does it help?",
+   "about": "This checks that you can tell which act helps and which adds to the harm."
+  },
+  "three-messages": {
+   "title": "Put it right",
+   "materials": "Paper and a pencil.",
+   "setup": "A made-up case: {r}.\nYou write to {t}.",
+   "say": "First draft: just write.\nThen check: Does it say what happened, without “but” and “only”? Does it say what you do now? Does it ask for nothing in return?\nCut it to four sentences.\nRead it as the other person. Which word stings?\nWhen is a talk better than a message?\nSay what you would do if no answer comes.",
+   "watch": [
+    {
+     "see": "If you wrote “Sorry if you felt hurt.”",
+     "means": "That puts the matter on the other person.",
+     "next": "Write what you did and that it was wrong."
+    },
+    {
+     "see": "If you wrote a long story about yourself.",
+     "means": "An apology is for the other person.",
+     "next": "Keep one sentence about yourself."
+    },
+    {
+     "see": "If nothing in your message puts it right.",
+     "means": "These are words without a step.",
+     "next": "Ask: who else saw it, and what do they need to know?"
+    }
+   ],
+   "safety": "Made-up case; send nothing. Somebody is hurt or in danger for real: tell an adult you trust; it all gets too much: call or text 988 in the US, day or night; danger now: 911.",
+   "values": {
+    "you laughed along in the chat, and in the evening it bothers you": "you laughed along in the chat, and in the evening it bothers you",
+    "the friend, in private": "the friend in private"
+   }
+  },
+  "rules-that-hold": {
+   "title": "Rules that hold",
+   "materials": "Paper and a pencil.",
+   "setup": "You write the rules for {g}.",
+   "say": "Write at most five rules. Each says what one does, not only what is forbidden.\nTest them on this case: {h}.\nWhich rule helps, and which one is missing?\nWhat happens when somebody breaks a rule? Make it fair and small.\nWho may change the rules?\nArgue the other side. A person says, “We need no rules, we are friends.” What is right in that?",
+   "watch": [
+    {
+     "see": "If you wrote only bans.",
+     "means": "That is the usual start.",
+     "next": "Turn one round: “Ask before you post a photo.”"
+    },
+    {
+     "see": "If a rule is as wide as “Be nice”.",
+     "means": "All agree, and nothing follows.",
+     "next": "Ask: what would one see somebody do?"
+    },
+    {
+     "see": "If you want to throw people out at once.",
+     "means": "One mistake is not the end.",
+     "next": "Find a step that comes before that."
+    }
+   ],
+   "safety": "Made-up group.",
+   "values": {
+    "somebody puts in a text from the net as his own": "somebody puts in a text from the net as his own work"
+   }
+  }
+ },
+ "lines": {
+  "use": "You want it on the public page of your club. What holds? Tap one. Then tap the check mark.",
+  "use.f": "It is yours, or nobody has a right to it any more, or it is no work of anybody.",
+  "use.c": "The maker has said yes and named a condition.",
+  "use.a": "The maker has not said yes; that it can be seen changes nothing.",
+  "use.w1": "You are the maker.",
+  "use.w2": "Facts belong to nobody.",
+  "use.w3": "The right has run out long ago.",
+  "use.w4": "You are the maker.",
+  "use.w5": "Free for all, as the sign says.",
+  "use.w6": "Your words are yours.",
+  "use.w7": "A date is a fact.",
+  "use.w8": "Ideas are free, the way they are told is not.",
+  "use.w9": "The condition is the name.",
+  "use.w10": "Put the link there.",
+  "use.w11": "Name the maker; no business use.",
+  "use.w12": "She has said yes, with a condition.",
+  "use.w13": "Leave it as it is.",
+  "use.w14": "Keep the text.",
+  "use.w15": "Write the line.",
+  "use.w16": "Name the site at the bottom.",
+  "use.w17": "No sign does not mean yes.",
+  "use.w18": "The name is honest, but it is no permission.",
+  "use.w19": "Ask the owner; many sites also check for that.",
+  "use.w20": "Ask the classmate.",
+  "use.w21": "You own the book, not the text.",
+  "use.w22": "You took it, but ask your friend; a no is a no.",
+  "use.w23": "Showing is not giving.",
+  "use.w24": "The mark says whom to ask.",
+  "chat": "In the class chat, Kim is laughed at because of a photo. What does this do? Tap one. Then tap the check mark.",
+  "chat.h": "Kim is less alone, or it spreads less.",
+  "chat.a": "It spreads further, or Kim stands more alone.",
+  "chat.w1": "One friendly line counts.",
+  "chat.w2": "The chain ends there.",
+  "chat.w3": "A calm word gives others courage.",
+  "chat.w4": "That is proof, not gossip.",
+  "chat.w5": "Kim decides about Kim.",
+  "chat.w6": "That repairs a part.",
+  "chat.w7": "It takes away the audience.",
+  "chat.w8": "Telling to help is no telling tales.",
+  "chat.w9": "The site can take it down.",
+  "chat.w10": "Being near helps, without big words.",
+  "chat.w11": "He shows that it is not all right.",
+  "chat.w12": "The laughing gets louder by one.",
+  "chat.w13": "That is how it goes round.",
+  "chat.w14": "Kim sees one more name.",
+  "chat.w15": "Now two are hurt.",
+  "chat.w16": "A question that shows Kim up.",
+  "chat.w17": "It makes Kim’s hurt look like a fault.",
+  "chat.w18": "Now it can be used again and again.",
+  "chat.w19": "A game is made of it.",
+  "chat.w20": "A threat is new harm, also for a good cause.",
+  "chat.w21": "Now many more know it.",
+  "chat.w22": "More people see it; words and names are enough as proof.",
+  "use.w25": "You are the maker.",
+  "use.w26": "A number like this is a fact.",
+  "use.w27": "Use it, and do not sell it.",
+  "use.w28": "They have said yes, with a condition.",
+  "use.w29": "The writer has not said yes.",
+  "use.w30": "It is your friend’s voice, so your friend decides.",
+  "chat.w23": "Kim is not alone in the room.",
+  "chat.w24": "Fewer copies are left.",
+  "chat.w25": "Telling is easier with somebody beside you.",
+  "chat.w26": "She does not pass it on, and the site can act.",
+  "chat.w27": "That asks for one more copy.",
+  "chat.w28": "One small sign makes the laughing louder.",
+  "chat.w29": "Now Kim is laughed at and shut out.",
+  "chat.w30": "That puts the blame on Kim."
+ }
+}

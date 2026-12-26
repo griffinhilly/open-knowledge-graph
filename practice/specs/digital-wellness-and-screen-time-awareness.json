@@ -1,0 +1,798 @@
+{
+ "topic": "digital-wellness-and-screen-time-awareness",
+ "learner": "self",
+ "understand": {
+  "ask": "the better question is not only how long, but: what do I do there, how do I feel afterward, and what falls away for it: sleep, moving, friends, work",
+  "no-number": "the American Academy of Pediatrics (doctors for children) gives no hour limit for all teens; there is not enough evidence for one number",
+  "sleep": "screens at bedtime can cost sleep: above all what excites or upsets you, chatting and playing in bed; whether the light itself does much is not settled",
+  "design": "autoplay, endless feeds, streaks and notifications are built to keep you; stopping is hard for everybody, that is no weakness",
+  "guess": "people are poor at guessing their screen time; some guess too low, others too high",
+  "change": "change the place, not only the will: notifications off, charger outside the bedroom, app off the first page",
+  "proof": "much research shows a correlation (two things go together); that alone does not show a cause",
+  "help": "if you cannot stop although it harms you, or you feel low for days, talk to somebody you trust or a doctor"
+ },
+ "can": {
+  "hook": {
+   "claim": "recognize",
+   "does": "sees which design feature keeps people there"
+  },
+  "proof": {
+   "claim": "explain",
+   "does": "says how sure a statement about screens is"
+  },
+  "swap": {
+   "claim": "produce",
+   "does": "plans one change in the surroundings"
+  },
+  "case": {
+   "claim": "transfer",
+   "does": "judges use by what it does, without a number"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor of the right answer",
+   "suggests": "the two may still be one thing for you",
+   "next": "say in one sentence what the one does and the other does not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not know the word yet",
+   "next": "read the meaning on the page once more, then find the word in the clue that decides"
+  },
+  "says-too-much": {
+   "looks": "takes a loose or open finding for a fact",
+   "suggests": "headlines speak that way",
+   "next": "ask: who was compared with whom?"
+  },
+  "says-too-little": {
+   "looks": "doubts something that is well supported",
+   "suggests": "after many false alarms one may doubt all",
+   "next": "ask: did several studies or a large group of experts agree?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-keeps-you-there",
+   "can": "hook",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hook",
+    "pairs": [
+     {
+      "q": "The next episode begins before you find the button.",
+      "a": "autoplay",
+      "near": [
+       "endless feed",
+       "notification"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "You wanted one clip; the player went on by itself for an hour.",
+      "a": "autoplay",
+      "near": [
+       "endless feed",
+       "notification"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "A music video is over; the site has already started one more.",
+      "a": "autoplay",
+      "near": [
+       "endless feed",
+       "notification"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "There is no bottom and no page 2, only more posts.",
+      "a": "endless feed",
+      "near": [
+       "autoplay",
+       "surprise prize"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "You look for the last post of today and never reach it.",
+      "a": "endless feed",
+      "near": [
+       "autoplay",
+       "surprise prize"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "However far your thumb goes, there is more below.",
+      "a": "endless feed",
+      "near": [
+       "autoplay",
+       "surprise prize"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "You practiced 41 days in a row; miss one, and the number is 0.",
+      "a": "streak",
+      "near": [
+       "likes",
+       "countdown"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "Ill in bed, he opens the app only so that the flame does not go out.",
+      "a": "streak",
+      "near": [
+       "likes",
+       "countdown"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "Two friends send a dot each day only to keep a number alive.",
+      "a": "streak",
+      "near": [
+       "likes",
+       "countdown"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "On holiday she asks her brother to play for her, so that day 90 counts.",
+      "a": "streak",
+      "near": [
+       "likes",
+       "countdown"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "A red dot says that something is waiting. It is only an offer.",
+      "a": "notification",
+      "near": [
+       "streak",
+       "likes"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "The phone hums: somebody you may know has joined.",
+      "a": "notification",
+      "near": [
+       "streak",
+       "likes"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "“Come back! Your village misses you,” says the lock screen.",
+      "a": "notification",
+      "near": [
+       "streak",
+       "likes"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "You post a drawing and look every few minutes how many hearts it has.",
+      "a": "likes",
+      "near": [
+       "notification",
+       "streak"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "She deletes a photo because only three people tapped it.",
+      "a": "likes",
+      "near": [
+       "notification",
+       "streak"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "Under each post stands how many people found it good.",
+      "a": "likes",
+      "near": [
+       "notification",
+       "streak"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "You open a box and do not know whether something rare is inside.",
+      "a": "surprise prize",
+      "near": [
+       "countdown",
+       "endless feed"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "The wheel turns; mostly you win nothing, now and then a lot.",
+      "a": "surprise prize",
+      "near": [
+       "countdown",
+       "endless feed"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "A card pack may contain the shining dragon. Mostly it does not.",
+      "a": "surprise prize",
+      "near": [
+       "countdown",
+       "endless feed"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "Only today: the blue armor. Twenty minutes left.",
+      "a": "countdown",
+      "near": [
+       "streak",
+       "surprise prize"
+      ],
+      "w": "w20"
+     },
+     {
+      "q": "“Last chance,” says the shop in the game, as it did yesterday.",
+      "a": "countdown",
+      "near": [
+       "streak",
+       "surprise prize"
+      ],
+      "w": "w21"
+     },
+     {
+      "q": "Beside the offer the seconds run down to zero.",
+      "a": "countdown",
+      "near": [
+       "streak",
+       "surprise prize"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "The event ends at midnight; whoever is not there gets nothing.",
+      "a": "countdown",
+      "near": [
+       "streak",
+       "surprise prize"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "In class a hum in your pocket: a stranger has posted something.",
+      "a": "notification",
+      "near": [
+       "streak",
+       "likes"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "He fell asleep at the first cartoon and woke up at the seventh.",
+      "a": "autoplay",
+      "near": [
+       "endless feed",
+       "notification"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "The page loads new pictures before you reach the last one.",
+      "a": "endless feed",
+      "near": [
+       "autoplay",
+       "surprise prize"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "“Do not break your chain of 200 days!”",
+      "a": "streak",
+      "near": [
+       "likes",
+       "countdown"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "He asks his friends to tap the heart under his photo.",
+      "a": "likes",
+      "near": [
+       "notification",
+       "streak"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "Shake the tree in the game, and perhaps a golden apple falls.",
+      "a": "surprise prize",
+      "near": [
+       "countdown",
+       "endless feed"
+      ],
+      "w": "w29"
+     },
+     {
+      "q": "A small number on the app’s picture says: 3 new.",
+      "a": "notification",
+      "near": [
+       "streak",
+       "likes"
+      ],
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-sure-is-that",
+   "can": "proof",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "sure",
+    "groups": {
+     "w": "well supported",
+     "o": "goes too far"
+    },
+    "items": [
+     {
+      "t": "What young people do on a screen before bed can cost them sleep.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Experts are divided on whether the light of screens harms sleep.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Doctors for children in the US set no hour limit for all teens.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "When people guess their own screen time, many are far off.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Drawing for an hour and quarreling online for an hour can affect you differently.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A teen who sleeps badly may also reach for the phone more often.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "If you still get up at seven, an hour of video after bedtime is an hour less in bed.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Autoplay takes away a moment in which you could decide.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Turning off notifications means that fewer of them interrupt you.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Family rules about balance and content seem to do more good than a bare number of hours.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Studies disagree on whether a silent phone on the desk lowers thinking.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The same app can do one person good and another harm.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "More than two hours a day harms every teenager.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Screens destroy the brain.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Blue light is the reason why teens sleep badly.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Everybody underestimates their screen time by half.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A phone in the room always makes you think worse.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Social media makes all young people unhappy.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Whoever uses screens little is always happier.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "You can tell from the hours alone whether somebody has a problem.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "One week without a phone cures low mood.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Night mode makes it harmless to chat in bed until two.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "If you find it hard to stop, you have a weak character.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Grown-ups never have trouble putting the phone down.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Two people with the same screen time can have spent it very differently.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A study that asks everybody only once cannot show by itself what caused what.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "An hour can be spent only once: what goes to the screen is missing elsewhere.",
+      "g": "w",
+      "e": {
+       "o": "says-too-little"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "If your grades fall, the phone must be the reason.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Learning on a screen never works.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A calm app cannot take away anybody’s sleep.",
+      "g": "o",
+      "e": {
+       "w": "says-too-much"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-one-thing",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "wants to stop at ten, but the next episode starts by itself",
+      "v": "autoplay off; the remote on the shelf"
+     },
+     {
+      "who": "takes the phone to bed only for the alarm and reads until midnight",
+      "v": "a simple alarm clock; the phone charges in the kitchen"
+     },
+     {
+      "who": "looks at the phone at every hum while doing homework",
+      "v": "notifications off except from people; the phone in a bag in the hall for one task"
+     },
+     {
+      "who": "opens the same app whenever there is a gap, without wanting to",
+      "v": "the app off the first page; something else within reach"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a made-up person, Kim, {who}",
+   "ask": "what does Kim like about it? take that seriously | which design feature or which thing in the room helps the habit along? | change one thing in the surroundings, not Kim | one idea: {v} | what else could give Kim the same good feeling? | how will Kim see after a week whether it was worth it? | if you like, do the same for yourself; you need tell nobody",
+   "watch": [
+    {
+     "see": "says: “Kim must just want it”",
+     "means": "the will is tired in the evening",
+     "next": "ask: what could already be done in the afternoon?"
+    },
+    {
+     "see": "forbids the phone",
+     "means": "a big step that often fails",
+     "next": "find the smallest step that helps"
+    },
+    {
+     "see": "forgets what is good about it",
+     "means": "then the plan will not last",
+     "next": "ask: friends, rest, fun: which of them is it?"
+    },
+    {
+     "see": "says: “Kim feels low for days”, or “Kim cannot stop although it hurts”",
+     "means": "more than a habit",
+     "next": "Kim talks to somebody they trust or a doctor | if it all gets too much: call or text 988 in the US, day or night"
+    }
+   ],
+   "safety": "speak about Kim; nobody has to show their own screen time | no shame, no contest"
+  },
+  {
+   "id": "three-questions-instead-of-a-number",
+   "can": "case",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "draws on a tablet for three hours, forgets lunch, is happy, sleeps well",
+      "v": "the drawing does good; lunch is the point to mend"
+     },
+     {
+      "case": "looks at pictures of others for forty minutes and feels worse each time",
+      "v": "short, and still not good: change what is shown, or stop earlier"
+     },
+     {
+      "case": "plays online with a cousin who lives far away, two hours on Saturday",
+      "v": "time with somebody; ask what else Saturday holds"
+     },
+     {
+      "case": "chats in bed until one and is tired at school",
+      "v": "the sleep falls away: that comes first"
+     },
+     {
+      "case": "works on a computer all day and wants to rest with a film",
+      "v": "fine, if the body has moved and the night is long enough"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a made-up person, Kim, {case}",
+   "ask": "answer three questions: what does Kim do there? how does Kim feel afterward? what falls away? | then judge in two sentences, without a number of hours | one view: {v} | invent a case with few hours that is not good, and one with many that is fine | write to somebody who says “two hours are the limit for all”: what is right in it, what is missing?",
+   "watch": [
+    {
+     "see": "asks at once: “How many hours?”",
+     "means": "the most common yardstick",
+     "next": "ask: what would the number tell you, and what not?"
+    },
+    {
+     "see": "says: “Everybody must know for themselves”",
+     "means": "true, but it ends the thinking",
+     "next": "ask: what would you notice in a friend?"
+    },
+    {
+     "see": "compares with their own family",
+     "means": "that is fine to think and need not be said",
+     "next": "go back to Kim"
+    }
+   ],
+   "safety": "made-up cases; nobody has to tell about home"
+  }
+ ],
+ "left_out": {
+  "eyes, neck and light": "screen-ergonomics-eye-care",
+  "comparing oneself in feeds": "social-media-literacy",
+  "a number of hours": "left out: the American Academy of Pediatrics gives none for this age",
+  "games and violence, social media and mood in general": "contested; not scored"
+ },
+ "sources": [
+  "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/screen-time-guidelines/",
+  "https://pure.psu.edu/en/publications/the-impact-of-screen-use-on-sleep-health-across-the-lifespan-a-na/ (summary only: National Sleep Foundation 2024)",
+  "https://www.nature.com/articles/s41562-021-01117-5 (refused; summary only: guesses against logs)",
+  "https://pubmed.ncbi.nlm.nih.gov/36007374/ (summary only: phone on the desk, repeat study)",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10525686/ (summary only: phone on the desk, review)"
+ ],
+ "lines": {
+  "hook": "which design feature is at work here?",
+  "hook.why": "each feature takes away a moment in which you would stop, or gives you a reason to come back",
+  "hook.w1": "you would have to act in order to stop",
+  "hook.w2": "nobody asked you",
+  "hook.w3": "the site presses Play for you",
+  "hook.w4": "the natural end is missing",
+  "hook.w5": "there is no last one",
+  "hook.w6": "no end means no moment to decide",
+  "hook.w7": "you come back so as not to lose the number",
+  "hook.w8": "the fear of losing works more than the lesson",
+  "hook.w9": "the number has become the reason",
+  "hook.w10": "the unbroken row counts, not the game",
+  "hook.w11": "it calls you back when you are gone",
+  "hook.w12": "it reaches you while you do something else",
+  "hook.w13": "it calls you back into the game",
+  "hook.w14": "the number of others becomes the prize",
+  "hook.w15": "the count was taken for its worth",
+  "hook.w16": "we compare numbers without meaning to",
+  "hook.w17": "not knowing makes us try again",
+  "hook.w18": "the rare win keeps us trying",
+  "hook.w19": "the “maybe” is the pull",
+  "hook.w20": "a clock leaves no time to think",
+  "hook.w21": "the last chance comes every day",
+  "hook.w22": "it makes a wish feel urgent",
+  "hook.w23": "it decides for you when you play",
+  "hook.w24": "turn off those that are not from people you know",
+  "sure": "you read this about screens. How well is it supported?",
+  "sure.w": "reviews or groups of experts say so, or it follows from how the thing works",
+  "sure.o": "it says more than anybody has shown, or makes a rule for all out of a finding on some",
+  "sure.w1": "a group of sleep experts agreed on this in 2024",
+  "sure.w2": "the sleep experts voted in 2024 and found no agreement on light",
+  "sure.w3": "their association says that evidence for one number is missing",
+  "sure.w4": "a review of many studies compared guesses with logs",
+  "sure.w5": "what you do counts, not only the time",
+  "sure.w6": "a link can run in both directions",
+  "sure.w7": "that is plain arithmetic",
+  "sure.w8": "that is how it is built",
+  "sure.w9": "that follows from how they work",
+  "sure.w10": "the doctors’ association sums up the research this way",
+  "sure.w11": "one repeat found nothing, and reviews differ",
+  "sure.w12": "studies find both; age, content and situation count",
+  "sure.w13": "no evidence draws such a line",
+  "sure.w14": "no study shows that",
+  "sure.w15": "experts do not agree even on whether light matters here",
+  "sure.w16": "some guess too low, some too high",
+  "sure.w17": "results differ from study to study",
+  "sure.w18": "effects differ from person to person",
+  "sure.w19": "many other things count for happiness",
+  "sure.w20": "one must know what is done and what falls away",
+  "sure.w21": "no study shows such a cure; low mood that stays is a matter for a doctor",
+  "sure.w22": "the color does not give back the hours",
+  "sure.w23": "the apps are built to make stopping hard",
+  "sure.w24": "many know it from themselves",
+  "hook.w25": "The player went on without him.",
+  "hook.w26": "The end keeps moving away.",
+  "hook.w27": "A long row is hard to give up.",
+  "hook.w28": "The count has become the aim.",
+  "hook.w29": "You never know which try will win.",
+  "hook.w30": "It calls you back into the app.",
+  "sure.w25": "A number of hours does not say what was done.",
+  "sure.w26": "It shows two things together, not which came first.",
+  "sure.w27": "A day has 24 hours for everybody.",
+  "sure.w28": "Grades can fall for many reasons.",
+  "sure.w29": "Many people have learned that way.",
+  "sure.w30": "Late hours count, also with a calm app."
+ }
+}

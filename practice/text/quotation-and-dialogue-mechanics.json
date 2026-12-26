@@ -1,0 +1,190 @@
+{
+ "title": "Speech marks and dialogue",
+ "intro": "You are learning how to write dialogue, the words people say. You will place the marks, the capitals and the new lines.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "ends-before-the-tag": {
+   "means": "You put a period before the dialogue tag, the words that say who spoke.",
+   "next": "Cover the spoken words. Can the tag stand alone?"
+  },
+  "treats-an-action-as-a-tag": {
+   "means": "You may think that whatever follows the quotation marks is a tag.",
+   "next": "Ask: can you speak words by sitting down?"
+  },
+  "joins-two-spoken-sentences": {
+   "means": "A new spoken sentence begins after this tag. You may not have checked whether it stands alone.",
+   "next": "Read only the spoken words in one go. Is it one sentence or two?"
+  },
+  "cuts-one-spoken-sentence": {
+   "means": "You put a period inside one spoken sentence. You may take each tag as an end.",
+   "next": "Read only the spoken words in one go."
+  },
+  "misses-the-question": {
+   "means": "You saw no question. You may look only at the spoken words, or only at the frame.",
+   "next": "Ask who is asking: the speaker or the writer?"
+  },
+  "marks-told-speech": {
+   "means": "You put a mark into told speech. You may take each said for a tag.",
+   "next": "Are these the exact words, or a report of them?"
+  },
+  "looks-at-marks-only": {
+   "means": "You may be checking one thing at a time and missing a letter or a line.",
+   "next": "Read once for marks, once for capitals and once for speakers."
+  },
+  "finds-fault-with-a-right-one": {
+   "means": "This line is right. You may know only the simplest pattern.",
+   "next": "Say which rule it would break."
+  }
+ },
+ "tasks": {
+  "what-stands-at-the-joint": {
+   "title": "The mark at the joint",
+   "about": "This checks that you can choose the mark at each joint of a quoted sentence."
+  },
+  "what-would-an-editor-mark": {
+   "title": "What would an editor mark?",
+   "about": "This checks that you can find which rule a line of talk breaks."
+  },
+  "from-report-to-scene": {
+   "title": "From report to scene",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Read this report:\n“{r}”",
+   "say": "Write it as a scene of six to ten lines with each person’s exact words. Use at least one dialogue tag, such as “said Ana.” Put one tag in the middle of a sentence, and add one action. Think about this:\n{n}\nCheck in three rounds: marks, capitals, then a new line for each speaker. Read it aloud in two voices, alone or with a partner. Which line needs no tag, because it is clear who speaks?",
+   "watch": [
+    {
+     "see": "If you put a comma before an action.",
+     "means": "You may take each word after the quotation marks as a tag.",
+     "next": "Ask: can you say words by pointing?"
+    },
+    {
+     "see": "If every line has a tag.",
+     "means": "Your scene is clear but slow to read.",
+     "next": "Cross out half and check you still know who speaks."
+    },
+    {
+     "see": "If you used single marks, or put a comma outside them.",
+     "means": "You are doing what many British books do.",
+     "next": "Keep one way in the whole scene, and check what your school asks."
+    },
+    {
+     "see": "If two people speak on one line.",
+     "means": "A fast quarrel ran together.",
+     "next": "Draw a slash at each change of speaker, then start a new line there."
+    }
+   ],
+   "values": {
+    "the look away: is it a tag or an action?": "The look away: is it a tag or an action?",
+    "the guard answers without a word: does he need marks?": "The guard answers without a word. Does he need marks?",
+    "an hour lies between the two lines: how will the reader know?": "An hour lies between the two lines. How will the reader know?",
+    "who speaks last, and is it a joke or a quarrel?": "Who speaks last, and is it a joke or a quarrel?"
+   }
+  },
+  "move-the-tag": {
+   "title": "Move the tag",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The spoken words:\n“{s}”",
+   "say": "Write them three times, with the tag first, last and in the middle, for example:\n{e}\nThen write them once with an action and no tag. Read all four aloud. Where does your listener have to wait? Choose one for a tense moment and one for a hurried one, and say why. A partner may choose otherwise, so compare your reasons.",
+   "watch": [
+    {
+     "see": "If your tag cuts a small group of words, as between “behind” and “the door.”",
+     "means": "Your listener may stumble there.",
+     "next": "Move the tag so the group stays whole."
+    },
+    {
+     "see": "If you wrote a capital after your middle tag.",
+     "means": "You may think each opening mark brings a capital.",
+     "next": "Read only the spoken words, which make one sentence."
+    },
+    {
+     "see": "If all four seem the same to you.",
+     "means": "The facts match, but the wait differs.",
+     "next": "Read them to somebody and watch their face."
+    },
+    {
+     "see": "If you put “said” last each time.",
+     "means": "You chose the usual place, which is never wrong.",
+     "next": "Try one line where the last word should ring."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mark": "In American school style, which mark belongs at the line? Tap one. Then tap the check mark.",
+  "mark.c": "The spoken sentence and the tag belong together, so a comma joins them.",
+  "mark.p": "One whole sentence ends here.",
+  "mark.q": "Somebody asks a question here.",
+  "mark.n": "The words are only told or built into the sentence, so nothing is cut off here.",
+  "mark.w1": "The same spoken sentence goes on after the tag: “My brother has never been late.”",
+  "mark.w2": "The same spoken sentence goes on after the tag: “If you hurry, you can still catch it.”",
+  "mark.w3": "The same spoken sentence goes on after the tag: “When the lights go out, count to ten.”",
+  "mark.w4": "The same spoken sentence goes on after the tag: “The answer is in the old map.”",
+  "mark.w5": "Sitting down is an action, not a way of speaking. It is a sentence of its own.",
+  "mark.w6": "Pointing is an action, and “The” has a capital, so a new sentence begins.",
+  "mark.w7": "“We can go” is a new spoken sentence, so the first one ends after the tag.",
+  "mark.w8": "“He missed the bus” is a new spoken sentence.",
+  "mark.w9": "Holding up a key is an action, not a way of speaking.",
+  "mark.w10": "A new spoken sentence begins after the tag.",
+  "mark.w11": "Reaching is an action, not a way of speaking.",
+  "mark.w12": "“Go back to sleep” is a new sentence, a command.",
+  "mark.w13": "Blushing is not a way of speaking. It is a sentence of its own.",
+  "mark.w14": "A new spoken sentence begins here.",
+  "mark.w15": "Closing a folder is an action, not a way of speaking.",
+  "mark.w16": "“Look at the river” is a new spoken sentence.",
+  "mark.w17": "The spoken words ask, so a question mark goes there, even before “said.”",
+  "mark.w18": "The spoken words tell and the whole sentence asks, so its mark comes at the very end.",
+  "mark.w19": "The spoken words ask, and the action follows as a new sentence.",
+  "mark.w20": "The quoted line does not ask. The whole sentence does.",
+  "mark.w21": "The spoken sentence ends here, and it is a question.",
+  "mark.w22": "The whole sentence asks whether the guard shouted it.",
+  "mark.w23": "The spoken question ends here.",
+  "mark.w24": "The whole sentence asks, while the spoken words tell.",
+  "mark.w25": "The spoken words ask, and the look at the clock is an action after them.",
+  "mark.w26": "“A bad joke” is built into the sentence. No comma cuts the verb from what was called.",
+  "mark.w27": "The quoted words finish the writer’s own sentence, so nothing is cut.",
+  "mark.w28": "The quoted words finish the writer’s own sentence.",
+  "edit": "What would an editor of an American book mark? Tap one. Then tap the check mark.",
+  "edit.k": "The marks, letters and lines are as school English asks.",
+  "edit.m": "The mark between the spoken words and the rest is the wrong one.",
+  "edit.c": "Use a small letter if the same sentence or the tag goes on. A new spoken sentence starts with a capital.",
+  "edit.l": "Somebody else begins to speak, so a new line begins.",
+  "edit.w1": "The question mark takes the place of the comma, and “asked” stays small.",
+  "edit.w2": "Shutting a book is an action, so the period and the capital are right.",
+  "edit.w3": "There are two spoken sentences, so the period and the capital are right.",
+  "edit.w4": "Three lines show two people taking turns, so no tags are needed.",
+  "edit.w5": "Told speech needs no quotation marks and no question mark.",
+  "edit.w6": "The whole sentence asks, so the question mark stands outside.",
+  "edit.w7": "The exclamation point takes the place of the comma.",
+  "edit.w8": "One speaker with an action in the middle stays on one line.",
+  "edit.w9": "The quoted words are built in, so there is no comma and no capital.",
+  "edit.w10": "“Said Ana” belongs to the spoken sentence, so it needs a comma, not a period.",
+  "edit.w11": "Shutting a book is not a way of speaking. It needs a period, then “She.”",
+  "edit.w12": "There are two spoken sentences, so a period follows “he said.”",
+  "edit.w13": "The spoken words ask, so they need a question mark.",
+  "edit.w14": "The sentence only tells that Leo asked, so it ends with a period.",
+  "edit.w15": "“Complained Kofi” is a tag, so it takes a comma, not a period.",
+  "edit.w16": "This is told speech with “that,” so it takes no comma and no quotation marks.",
+  "edit.w17": "The same spoken sentence goes on, so a comma follows “rained.”",
+  "edit.w18": "Nodding is an action, so a period follows “you.”",
+  "edit.w19": "The whole sentence asks but has no question mark.",
+  "edit.w20": "Opening a door is an action, so a period follows “in.”",
+  "edit.w21": "“Shouted the twins” is a tag, so it takes a comma or an exclamation point.",
+  "edit.w22": "“Asked Ana” is a tag and stays small, even after a question mark.",
+  "edit.w23": "The same spoken sentence goes on, so “is” stays small.",
+  "edit.w24": "A new spoken sentence begins, so “Look” takes a capital.",
+  "edit.w25": "The spoken words are a whole sentence, so “We” takes a capital.",
+  "edit.w26": "“Cried Omar” is a tag and stays small.",
+  "edit.w27": "The same sentence goes on, so “that” stays small.",
+  "edit.w28": "The same sentence goes on, so “we” stays small.",
+  "edit.w29": "The quoted words are built into the writer’s sentence, so “a” stays small.",
+  "edit.w30": "“She whispered” is a tag, so “she” stays small.",
+  "edit.w31": "A new spoken sentence begins, so “Let” takes a capital.",
+  "edit.w32": "The words on the sign are a whole sentence, so “Keep” takes a capital.",
+  "edit.w33": "The same sentence goes on, so “has” stays small.",
+  "edit.w34": "Rosa acts and speaks, so her part begins a new line.",
+  "edit.w35": "Ben is a new speaker.",
+  "edit.w36": "The girl acts and speaks, so her part begins a new line."
+ }
+}

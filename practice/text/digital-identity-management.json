@@ -1,0 +1,157 @@
+{
+ "title": "Your digital identity",
+ "intro": "You are learning what others can put together about you online. Then you can decide what to leave, limit, mend or delete.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two ideas that sit close together may still be one thing for you.",
+   "next": "Say in one sentence what the one does and the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this word yet.",
+   "next": "Read its meaning on the page once more. Then find the word in the clue that decides."
+  },
+  "misses-the-link": {
+   "means": "You did not see what ties the two accounts together. The names look different.",
+   "next": "Ask: what is the same in both? Think of picture, words, friends and story."
+  },
+  "sees-a-link-too-soon": {
+   "means": "You saw a tie that is none. Common things can look like a trace.",
+   "next": "Ask: how many thousand people share this?"
+  }
+ },
+ "tasks": {
+  "same-person": {
+   "title": "The same person?",
+   "about": "This checks that you can see what ties two accounts together."
+  },
+  "which-step-fits": {
+   "title": "Which step fits?",
+   "about": "This checks that you can pick the step that fits an old trace."
+  },
+  "names-that-tell-little": {
+   "title": "Names that tell little",
+   "materials": "Paper and a pencil.",
+   "setup": "A made-up person: {p}.\nThis person needs a user name for {for}.",
+   "say": "Say what is unlucky about this name: {bad}.\nWrite five names that fit the place and tell a stranger nothing about age, town or school.\nCross out those that thousands of others could have too, and those one could be ashamed of in five years.\nShould the person use the same name elsewhere? Give one reason for it and one against.\nWhich picture would you put beside it, if not a photo of the face?",
+   "watch": [
+    {
+     "see": "If you put the birth year in.",
+     "means": "That is the most common habit.",
+     "next": "Ask: what does the number tell?"
+    },
+    {
+     "see": "If you take the same name everywhere.",
+     "means": "It is easy to remember and easy to follow.",
+     "next": "Ask: which two places should not meet?"
+    },
+    {
+     "see": "If you give Ada her real first name.",
+     "means": "For a page about her work, that can be right.",
+     "next": "Do it only with a parent’s yes, and leave out town and school."
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts. Keep the names you really use to yourself."
+  },
+  "what-is-fair-to-conclude": {
+   "title": "What is fair to say?",
+   "materials": "Paper and a pencil.",
+   "setup": "Here is a made-up case. {w} looks for Kim Example, 15, and finds this: {f}.",
+   "say": "What does this person now know for sure? What do they only think?\nWrite the fairest sentence that one can say from it.\nWrite Kim’s side in three sentences.\nIs it right to look people up like this at all? Give one reason for and one against.\nWhat could Kim do this week, and what is not in Kim’s hands?",
+   "watch": [
+    {
+     "see": "If you judge Kim by one picture.",
+     "means": "All of us have that quick habit.",
+     "next": "Ask: how old was Kim? Is it Kim at all?"
+    },
+    {
+     "see": "If you said “Kim should have been careful.”",
+     "means": "That is partly fair, and people change.",
+     "next": "Ask: what would you want for yourself?"
+    },
+    {
+     "see": "If you think that finding nothing is bad.",
+     "means": "Some people believe so, but there is no rule.",
+     "next": "Ask: must everybody be on show?"
+    }
+   ],
+   "safety": "Made-up person; do not look up real people for this.",
+   "values": {
+    "somebody who chooses players for a team": "Somebody who chooses players for a team",
+    "a new classmate": "A new classmate",
+    "a neighbor": "A neighbor",
+    "a person who offers a summer job": "A person who offers a summer job"
+   }
+  }
+ },
+ "lines": {
+  "link": "Here are two accounts. Does this tie them to one person? Tap one. Then tap the check mark.",
+  "link.y": "Hardly anybody else would share this.",
+  "link.n": "Thousands of people share this.",
+  "link.w1": "Such a name is rare.",
+  "link.w2": "A picture can be searched for.",
+  "link.w3": "It was said openly.",
+  "link.w4": "A day and an event are rare together.",
+  "link.w5": "A circle of friends is like a fingerprint.",
+  "link.w6": "An address belongs to one person or family.",
+  "link.w7": "The owner of the second says so.",
+  "link.w8": "There is only one.",
+  "link.w9": "Others can give a tie away.",
+  "link.w10": "Nobody else has it.",
+  "link.w11": "The corner points to one house.",
+  "link.w12": "A voice and a room can be known again.",
+  "link.w13": "Nearly everybody does.",
+  "link.w14": "Millions play it.",
+  "link.w15": "Sunsets are everywhere.",
+  "link.w16": "That is no clue.",
+  "link.w17": "Thousands say so.",
+  "link.w18": "Very common words.",
+  "link.w19": "Many accounts are.",
+  "link.w20": "She has millions of followers.",
+  "link.w21": "It can be an age, a luck number, anything.",
+  "link.w22": "Most people are.",
+  "link.w23": "It is a common setting.",
+  "link.w24": "A very common hobby.",
+  "step": "A made-up person looks at old traces. Which step fits best? Tap one. Then tap the check mark.",
+  "step.why": "Ask who put it there, who can see it, and whether it is still wanted.",
+  "step.w1": "She wrote it herself and no longer wants it.",
+  "step.w2": "A phone number under a video is open to everybody, and he put it there.",
+  "step.w3": "She can take back her own joke; saying sorry comes on top.",
+  "step.w4": "It is his own photo, and it leads to his door.",
+  "step.w5": "She wants to keep them, only for fewer people.",
+  "step.w6": "The list may stay, but not for all to see.",
+  "step.w7": "The family should see them, and strangers should not.",
+  "step.w8": "The page may stay, for friends only.",
+  "step.w9": "It is on the cousin’s page, so the cousin can take it down.",
+  "step.w10": "The teammate posted it and can remove it.",
+  "step.w11": "The club runs the page and can shorten the name.",
+  "step.w12": "The friend wrote it and can change it.",
+  "step.w13": "Somebody pretends to be her, and only the site can close that account.",
+  "step.w14": "He has asked already; now the site must act.",
+  "step.w15": "Nobody can be asked, so the site must act.",
+  "step.w16": "It is a false account, and the site can close it.",
+  "step.w17": "He does not use it, and it still holds his data.",
+  "step.w18": "Removing an app does not close the account.",
+  "step.w19": "The pictures stay there until the account is closed; save them first.",
+  "step.w20": "One of the two is not needed.",
+  "step.w21": "She is proud of it, and it tells little.",
+  "step.w22": "He agreed, and it does no harm.",
+  "step.w23": "Nobody ties them to her, and she likes them.",
+  "step.w24": "It is polite and tells nothing private.",
+  "link.w25": "Nobody else has this cast.",
+  "link.w26": "Two strangers would hardly tell the same day.",
+  "link.w27": "A phone number belongs to one person or family.",
+  "link.w28": "Millions do.",
+  "link.w29": "Snow falls on many people.",
+  "link.w30": "So do countless others.",
+  "step.w25": "He wrote it himself and no longer wants it there.",
+  "step.w26": "She wants to keep it, for fewer eyes.",
+  "step.w27": "It is on her page, and a kind request often works.",
+  "step.w28": "Asking has not helped, so others must act.",
+  "step.w29": "What she does not use need not keep her data.",
+  "step.w30": "Nothing about it bothers him."
+ }
+}

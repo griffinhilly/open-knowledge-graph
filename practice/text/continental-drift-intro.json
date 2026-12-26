@@ -1,0 +1,194 @@
+{
+ "title": "Continental drift",
+ "intro": "You are learning that continents move, what traces show it, and why many experts first doubted it.",
+ "errors": {
+  "mixes-up-the-evidence": {
+   "means": "You may be taking one kind of trace for another, since they turn up in the same places.",
+   "next": "Ask whether it is a living thing, a rock, old weather or a measurement."
+  },
+  "gives-wegener-what-came-later": {
+   "means": "You may be giving Wegener facts that were found after his time.",
+   "next": "Ask whether the sea floor was mapped by 1915."
+  },
+  "thinks-animals-crossed-the-sea": {
+   "means": "You may be letting land animals cross an ocean, as animals do travel today.",
+   "next": "Ask how wide the sea was and what the animal could live on."
+  },
+  "thinks-it-floats-on-lava": {
+   "means": "You may picture continents swimming on melted rock, since volcanoes bring lava up.",
+   "next": "Ask whether the rock below is solid or liquid."
+  },
+  "slips-in-the-numbers": {
+   "means": "A distance or a time has slipped, as centimeters and millions of years are far apart.",
+   "next": "Write the units, and remember that 100,000 centimeters make a kilometer."
+  },
+  "takes-one-trace-for-proof": {
+   "means": "One good trace can feel like the whole proof.",
+   "next": "Ask how else it could have come about."
+  },
+  "takes-doubt-for-stupidity": {
+   "means": "Knowing the end of the story, it is easy to think the doubters were foolish.",
+   "next": "Ask what they knew in 1915."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or a word may be new to you.",
+   "next": "Say in one sentence what makes something belong to each group."
+  }
+ },
+ "tasks": {
+  "what-kind-of-trace": {
+   "title": "What kind of trace?",
+   "about": "This checks that you can sort traces by kind and tell what was known only later."
+  },
+  "was-he-right": {
+   "title": "Was he right?",
+   "about": "This checks that you can weigh traces, work out distance and time, and judge the doubts."
+  },
+  "jury-of-1915": {
+   "title": "The jury of 1915",
+   "materials": "paper and pencil",
+   "setup": "It is 1915. You are {r}.\nWhat weighs with you: {k}.",
+   "say": "1. Write on slips:\ncoasts fit, same land fossils, matching rocks, ice traces in hot lands, no known force, no measured movement.\n2. Sort them for and against, the heaviest on top.\n3. Write a verdict of four sentences in your person's voice.\n4. What would you ask Wegener to look for next?\n5. It is now 1965: the sea floor is youngest at the ridge. Which slips move?",
+   "watch": [
+    {
+     "see": "If your person knows about plates and satellites:",
+     "means": "You know the end of the story, but your person does not.",
+     "next": "Cross out all that came after 1915."
+    },
+    {
+     "see": "If your verdict calls Wegener a fool or a hero:",
+     "means": "That makes a story, not a verdict.",
+     "next": "Name one strong point and one weak point of the idea."
+    },
+    {
+     "see": "If you ask for a measurement or a map of the sea floor:",
+     "means": "You are asking for just what came later.",
+     "next": "Say why it was so hard to get."
+    },
+    {
+     "see": "If one slip outweighs all the others:",
+     "means": "That slip needs a test.",
+     "next": "Ask how else it could have come about."
+    }
+   ],
+   "values": {
+    "a geologist who has mapped rocks in Africa": "a geologist who has mapped rocks in Africa",
+    "the matching layers are striking, but a wrong idea can fit too": "the matching layers are striking, but a wrong idea can fit too",
+    "rock is hard; the forces named are millions of times too weak": "rock is hard, and the forces named are millions of times too weak",
+    "the same land animals on both sides need some explanation; sunken land bridges are the usual one": "the same land animals on both sides need an explanation, and sunken land bridges are the usual one"
+   }
+  },
+  "how-far-by-then": {
+   "title": "How far by then?",
+   "materials": "paper, pencil, a map or globe if there is one",
+   "setup": "{c}: about {v} centimeters a year.",
+   "say": "1. How far since you were born? Draw it as a line in true size, if it fits on your paper.\n2. How far in 1,000 years?\n3. How far in 1 million years? Compare: {a}.\n4. Find two places on the map about that far apart.\n5. Name two things you take for granted when you work it out like this.\n6. Write one sentence for a newsreader, with number and unit.",
+   "watch": [
+    {
+     "see": "If your million-year number is larger than the Earth:",
+     "means": "The units have slipped.",
+     "next": "Use 100 centimeters for a meter and 1,000 meters for a kilometer."
+    },
+    {
+     "see": "If your line since birth is shorter than your arm for a slow plate:",
+     "means": "You have it right.",
+     "next": "Say why nobody feels that."
+    },
+    {
+     "see": "If you write that the speed must have stayed the same:",
+     "means": "You have seen the weak point.",
+     "next": "Ask how one could check it on the sea floor."
+    },
+    {
+     "see": "If you say that they will soon be together again:",
+     "means": "“Soon” has to be put in numbers.",
+     "next": "Write how many million years."
+    }
+   ],
+   "values": {
+    "the Atlantic between Europe and North America": "The Atlantic between Europe and North America",
+    "Australia on its way north": "Australia on its way north",
+    "the two sides of a fast ridge in the Pacific": "The two sides of a fast ridge in the Pacific"
+   }
+  }
+ },
+ "lines": {
+  "trace": "What kind of trace for moving continents is this? Tap one. Then tap the check mark.",
+  "trace.f": "These are remains or prints of old life.",
+  "trace.r": "The edges or the rocks of two lands fit together.",
+  "trace.c": "These are signs of cold or warmth that do not fit the place today.",
+  "trace.m": "This was known only from the 1950s on.",
+  "trace.w1": "These fossil bones are of a land animal that could not swim across oceans.",
+  "trace.w2": "These fossil prints are of a plant whose seeds were too heavy to blow so far.",
+  "trace.w3": "These fossils are of a small swimmer that lived in shallow water.",
+  "trace.w4": "These fossils are of a land animal found on both sides of an ocean.",
+  "trace.w5": "These fossils show that the same old life lived on both lands.",
+  "trace.w6": "These fossils show that animals went separate ways once the lands had parted.",
+  "trace.w7": "The two edges fit like pieces of torn paper.",
+  "trace.w8": "The true edges of the continents, below the sea, fit even better.",
+  "trace.w9": "One chain of old mountains is now cut by an ocean.",
+  "trace.w10": "The rock layers match like lines of print across a tear.",
+  "trace.w11": "A belt of rock of the same age and kind goes on across the ocean.",
+  "trace.w12": "One old belt of mountains is now in two parts, with an ocean between.",
+  "trace.w13": "Marks left by ice show that the land once lay near a pole.",
+  "trace.w14": "Coal shows that it was once warm enough there for forests.",
+  "trace.w15": "Rubble from glaciers shows that it was once cold there.",
+  "trace.w16": "The marks of ice point to one ice sheet on one large land.",
+  "trace.w17": "Coral reefs need warm sea, so this place was once warm.",
+  "trace.w18": "Salt and desert sand show that the land once lay where deserts are.",
+  "trace.w19": "This mountain chain under the sea was mapped in the 1950s.",
+  "trace.w20": "The age of the sea floor was found by drilling in the 1960s.",
+  "trace.w21": "These stripes of magnetism on the sea floor were seen in the 1960s.",
+  "trace.w22": "Satellites now measure this movement to within millimeters.",
+  "trace.w23": "This shows that sea floor is made and later swallowed again, which was found after Wegener.",
+  "trace.w24": "Ships drilled for the age of the ocean bottom from 1968 on.",
+  "drift.i1": "How far is that in 1 million years? Tap one. Then tap the check mark.",
+  "drift.i1.why": "The sum is 3 million centimeters, and 100,000 of them make a kilometer, so it is 30 kilometers.",
+  "drift.i2": "How long did it take? Tap one. Then tap the check mark.",
+  "drift.i2.why": "At 40 kilometers per million years it takes 125 million years. That is close to the 130 million that fossils and sea floor give.",
+  "drift.i3": "What moves about as fast? Tap one. Then tap the check mark.",
+  "drift.i3.why": "Nobody feels such a speed, yet over millions of years it makes an ocean.",
+  "drift.i4": "How far off was he? Tap one. Then tap the check mark.",
+  "drift.i4.why": "He could not measure it well with the tools of 1915.",
+  "drift.i5": "What speaks against this? Tap one. Then tap the check mark.",
+  "drift.i5.why": "A small animal of shallow water that could cross an ocean would turn up on many shores.",
+  "drift.i6": "What made this hard to believe later? Tap one. Then tap the check mark.",
+  "drift.i6.why": "Continents are lighter rock than the sea floor, and no sunken bridges were found.",
+  "drift.i7": "Is this alone enough as proof? Tap one. Then tap the check mark.",
+  "drift.i7.why": "A fit alone could be chance, but with rocks, fossils and ice it becomes strong.",
+  "drift.i8": "What are the lines of print? Tap one. Then tap the check mark.",
+  "drift.i8.why": "Edges can fit by chance, but not ten lines of print as well.",
+  "drift.i9": "What is the simplest reading? Tap one. Then tap the check mark.",
+  "drift.i9.why": "There were warm swamps in the north then, so the whole Earth was not cold.",
+  "drift.i10": "What was their best reason? Tap one. Then tap the check mark.",
+  "drift.i10.why": "The Moon and the turning Earth cannot shove a continent through rock.",
+  "drift.i11": "What is right? Tap one. Then tap the check mark.",
+  "drift.i11.why": "That something happened and how it happened are two different questions.",
+  "drift.i12": "What is wrong with this? Tap one. Then tap the check mark.",
+  "drift.i12.why": "Wegener died in Greenland in 1930, and the ridges were mapped in the 1950s.",
+  "drift.i13": "What does this show? Tap one. Then tap the check mark.",
+  "drift.i13.why": "New floor moves away to both sides, like two moving belts.",
+  "drift.i14": "How fast has it moved away? Tap one. Then tap the check mark.",
+  "drift.i14.why": "The sum is 10 million centimeters divided by 5 million years, which is 2.",
+  "drift.i15": "What is right? Tap one. Then tap the check mark.",
+  "drift.i15.why": "Hot rock creeps very slowly though it is solid, as ice in a glacier does.",
+  "drift.i16": "What do they do? Tap one. Then tap the check mark.",
+  "drift.i16.why": "A plate carries land and sea floor together.",
+  "drift.i17": "Which step does not follow? Tap one. Then tap the check mark.",
+  "drift.i17.why": "Old traces show that the lands were joined, but today's speed must be measured.",
+  "drift.i18": "What is that a year? Tap one. Then tap the check mark.",
+  "drift.i18.why": "The sum is 25 divided by 10, which is 2.5 centimeters.",
+  "drift.i19": "What was there before Pangaea? Tap one. Then tap the check mark.",
+  "drift.i19.why": "Lands have joined and parted several times.",
+  "drift.i20": "What would make this a strong trace? Tap one. Then tap the check mark.",
+  "drift.i20.why": "Without gene tests the worms might only look alike, or people might have carried them in soil.",
+  "drift.i21": "Which two ideas could explain it? Tap one. Then tap the check mark.",
+  "drift.i21.why": "Both played a part, since the land lay farther from the pole and the Earth was warmer.",
+  "drift.i22": "Which find would have hurt Wegener's idea? Tap one. Then tap the check mark.",
+  "drift.i22.why": "If the Atlantic opened late, its floor must be young, and it is.",
+  "drift.i23": "What does this show? Tap one. Then tap the check mark.",
+  "drift.i23.why": "The sea floor gave the evidence that had been missing.",
+  "drift.i24": "What is fair to say? Tap one. Then tap the check mark.",
+  "drift.i24.why": "The movement is sure, and the weight of old, cold plates that sink seems to matter much."
+ }
+}

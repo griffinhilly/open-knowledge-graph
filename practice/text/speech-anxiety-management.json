@@ -1,0 +1,191 @@
+{
+ "title": "Managing Speech Anxiety",
+ "intro": "You are learning what helps when you are nervous before a talk. Many people are, and it is no flaw.",
+ "errors": {
+  "takes-a-prediction-for-a-fact": {
+   "means": "The thought sounds sure, but it has not happened.",
+   "next": "Ask whether it has happened yet."
+  },
+  "takes-a-guess-for-a-fact": {
+   "means": "This is a guess about others, though it may feel like seeing.",
+   "next": "Ask whether somebody said so or you only suppose it."
+  },
+  "misses-the-plan": {
+   "means": "This is something that you can do. Worry can hide that.",
+   "next": "Ask whether you could tick it off a list."
+  },
+  "mixes-prediction-and-guess": {
+   "means": "What will happen and what others think are two things. They often come together.",
+   "next": "Ask whether it is about the future or about somebody’s thoughts."
+  },
+  "avoids-the-talk": {
+   "means": "This is a way out. It helps at once, but the fear comes back next time.",
+   "next": "Find a smaller step in the same direction."
+  },
+  "leaves-it-to-luck": {
+   "means": "This only hopes that the trouble will not come.",
+   "next": "Ask what you will do if it does happen."
+  },
+  "meets-another-worry": {
+   "means": "This is a useful plan for another worry.",
+   "next": "Say the worry again and ask whether it is smaller now."
+  }
+ },
+ "tasks": {
+  "prediction-guess-or-plan": {
+   "title": "Prediction, guess or plan?",
+   "about": "You tell three kinds of thoughts apart."
+  },
+  "which-plan-meets-the-worry": {
+   "title": "Which plan meets the worry?",
+   "about": "You choose a plan that fits one certain worry."
+  },
+  "a-ladder-of-small-steps": {
+   "title": "A ladder of small steps",
+   "materials": "paper, a pencil and a timer",
+   "setup": "A talk of one or two minutes about {t}.",
+   "say": "Draw a ladder with five steps.\nStep 1 is something you would do today, such as saying the talk to a plant.\nThe top step is a talk to a few people you know.\nIn between: record it, then one friend, then two.\nBy each step, write how nervous you expect to be, from 0 to 10.\nDo step 1 twice. Write what really happened.\nGo up only when a step feels easier. Stay for days if you like.\nYou decide who listens.",
+   "watch": [
+    {
+     "see": "If the first step is too high:",
+     "means": "Then it is not the first step.",
+     "next": "Make it smaller: one sentence, alone, with the door shut."
+    },
+    {
+     "see": "If the number stays the same after two times:",
+     "means": "That is normal, and it often takes more.",
+     "next": "Do the same step again tomorrow."
+    },
+    {
+     "see": "If the talk went better than you expected:",
+     "means": "That is worth knowing.",
+     "next": "Write it on the ladder."
+    },
+    {
+     "see": "If it went badly:",
+     "means": "One thing went wrong, hardly everything.",
+     "next": "Name the one thing and make a plan for it."
+    },
+    {
+     "see": "If fear stops you every day, or for weeks:",
+     "means": "That is more than stage fright, and it can be treated.",
+     "next": "If fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help: it can be treated. If you ever think of hurting yourself, call or text 988 in the US, day or night. In danger now: 911."
+    }
+   ],
+   "safety": "Nobody has to do this. Take no dares, and let nobody play tricks on you. If fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help: it can be treated. If you ever think of hurting yourself, call or text 988 in the US, day or night. In danger now: 911."
+  },
+  "the-rescue-card": {
+   "title": "The rescue card",
+   "materials": "one card and a pencil",
+   "setup": "You have a talk soon, a real one or a made-up one.\nWhat if {a}?",
+   "say": "On the front, write the first two sentences of your talk.\nBelow them, write one key word for each part.\nOn the back, write “If {a}, then I ...” Choose an action of under ten seconds.\nAdd a sentence to say aloud, such as “One moment, I will look at my card.”\nStart your talk, stop in the middle on purpose and use the card.\nMake the same help for a friend with another worry.\nDoes the card promise that nothing goes wrong? If not, what does it do?",
+   "watch": [
+    {
+     "see": "If the back says “Stay calm”:",
+     "means": "That is a wish, and one cannot simply do it.",
+     "next": "Write an action or a sentence."
+    },
+    {
+     "see": "If your plan needs a minute:",
+     "means": "It is too long for that moment.",
+     "next": "Cut it to one step."
+    },
+    {
+     "see": "If you want to write the whole talk on the card:",
+     "means": "Then you read, and you lose your place sooner.",
+     "next": "Write key words only."
+    },
+    {
+     "see": "If the worry is still there after you played it:",
+     "means": "It may be, and it need not go away.",
+     "next": "Remember that you now know what to do when it comes."
+    }
+   ],
+   "safety": "Breathe as usual: a few calm breaths, with no holding and no fast deep breathing. Stop if you feel dizzy. Take medicine only as a doctor and your parent or caregiver say. Never take it from friends. If fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help: it can be treated. If you ever think of hurting yourself, call or text 988 in the US, day or night. In danger now: 911."
+  }
+ },
+ "lines": {
+  "sort.f1": "It is about words that are not yet spoken.",
+  "sort.f2": "It is about a line that is still to come.",
+  "sort.f3": "It is about minutes that have not begun.",
+  "sort.f4": "It is about a color that nobody has seen yet.",
+  "sort.f5": "It is about a machine that has not been switched on yet.",
+  "sort.f6": "It is about a time after the talk.",
+  "sort.f7": "It is about the future too, only a pleasant one.",
+  "sort.f8": "It is about a question that nobody has asked yet.",
+  "sort.f9": "It is about a minute that has not come.",
+  "sort.f10": "It is about all the years to come.",
+  "sort.g1": "It is about thoughts that nobody has spoken.",
+  "sort.g2": "It is about his view, and he has not said it.",
+  "sort.g3": "It is about what others notice, and that is often less than one thinks.",
+  "sort.g4": "It is about the reason why they clap.",
+  "sort.g5": "It is about her feelings, and she has not named them.",
+  "sort.g6": "It is about the reason for a laugh.",
+  "sort.g7": "It is about wishes that nobody has asked for.",
+  "sort.g8": "It is about her reason for writing, and she has not named it.",
+  "sort.g9": "It is about a picture in other heads.",
+  "sort.g10": "It is about their feelings too, only a pleasant guess.",
+  "sort.p1": "It is about an action that can be counted.",
+  "sort.p2": "It is about an action that takes a moment.",
+  "sort.p3": "It is about an action that helps if they fall.",
+  "sort.p4": "It is about a question that can be asked.",
+  "sort.p5": "It is about an action for a certain moment.",
+  "sort.p6": "It is about an action with a name and a day.",
+  "sort.p7": "It is about an action that can be done before.",
+  "sort.p8": "It is about an action that can be marked now.",
+  "sort.p9": "It is about a request that can be made before the talk.",
+  "sort.p10": "It is about a check that gives a number.",
+  "sort": "A speaker in a story has this thought. What kind of thought is it?",
+  "sort.f": "It has not happened, and nobody can know it yet.",
+  "sort.g": "Nobody can look into the heads of the listeners.",
+  "sort.p": "One can do it and tick it off.",
+  "meet.i1": "Which plan meets exactly this worry?",
+  "meet.i1.why": "A glance at the next key word brings her back.",
+  "meet.i2": "Which plan meets exactly this worry?",
+  "meet.i2.why": "The numbers put the cards back in order at once.",
+  "meet.i3": "Which plan meets exactly this worry?",
+  "meet.i3.why": "The paper needs no projector.",
+  "meet.i4": "Which plan meets exactly this worry?",
+  "meet.i4.why": "The sentence gives him an honest answer.",
+  "meet.i5": "Which plan meets exactly this worry?",
+  "meet.i5.why": "The practiced start carries her through these seconds.",
+  "meet.i6": "Which plan meets exactly this worry?",
+  "meet.i6.why": "The water helps a dry mouth.",
+  "meet.i7": "Which plan meets exactly this worry?",
+  "meet.i7.why": "The clock tells her whether she has to cut.",
+  "meet.i8": "Which plan meets exactly this worry?",
+  "meet.i8.why": "The visit makes the room familiar.",
+  "meet.i9": "Which plan meets exactly this worry?",
+  "meet.i9.why": "The sign tells her at once whether she is loud enough.",
+  "meet.i10": "Which plan meets exactly this worry?",
+  "meet.i10.why": "The marks slow him down in the middle of the talk.",
+  "meet.i11": "Which plan meets exactly this worry?",
+  "meet.i11.why": "The firm card does not flutter.",
+  "meet.i12": "Which plan meets exactly this worry?",
+  "meet.i12.why": "The tryout shows him what makes them listen.",
+  "meet.i13": "Which plan meets exactly this worry?",
+  "meet.i13.why": "The easier word lets her go on.",
+  "meet.i14": "Which plan meets exactly this worry?",
+  "meet.i14.why": "The sentence tells the listeners what to do, if he chooses to say it.",
+  "meet.i15": "Which plan meets exactly this worry?",
+  "meet.i15.why": "The small routine lets him begin with a fast heart.",
+  "meet.i16": "Which plan meets exactly this worry?",
+  "meet.i16.why": "The small steps show him what really happens.",
+  "meet.i17": "Which plan meets exactly this worry?",
+  "meet.i17.why": "The line reminds him of what studies of nervous speakers found.",
+  "meet.i18": "Which plan meets exactly this worry?",
+  "meet.i18.why": "The list tells each one when to begin.",
+  "meet.i19": "Which plan meets exactly this worry?",
+  "meet.i19.why": "The last sentence tells people when to clap.",
+  "meet.i20": "Which plan meets exactly this worry?",
+  "meet.i20.why": "The chair lets her give the whole talk.",
+  "meet.i21": "Which plan meets exactly this worry?",
+  "meet.i21.why": "The one named thing can be mended.",
+  "meet.i22": "Which plan meets exactly this worry?",
+  "meet.i22.why": "The seat at the side keeps Bo out of his sight.",
+  "meet.i23": "Which plan meets exactly this worry?",
+  "meet.i23.why": "The key words cannot be read off as a text.",
+  "meet.i24": "Which plan meets exactly this worry?",
+  "meet.i24.why": "The grown-up can find a doctor or a counselor, for this is more than stage fright."
+ }
+}

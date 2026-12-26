@@ -21,56 +21,83 @@ status: validated
 # Data Privacy and Personal Information
 
 ## Core Idea
-Personal information includes anything that can identify you: name, address, phone, email, financial details, health records, and behavioral data. Companies collect data for marketing and analysis. Understanding what data you share, with whom, and how it's used enables you to make informed choices. Privacy is about maintaining control over your information, not about having something to hide.
+Personal information is everything that can be tied to you: name, address, picture, voice, places and clicks. Single facts look harmless, but together they can show who you are and when nobody is home. Privacy means that you choose who knows what, and it is not a sign of guilt. For each request ask: who gets it, what for, how long, and what do I get?
 
 ## How It's Best Learned
-Review the privacy policy of a website you use. Check what permissions an app requests on your phone. Search for what information is publicly available about you online.
+1. Write a made-up post with five facts.
+2. Underline each fact that tells who, where or when.
+3. Join two of them with a line and write what they tell together.
+4. Write the post again with less.
+5. Look at one app on a device that is yours. Which permissions, things it is allowed to use, does it have? Ask of each: what for?
+6. Turn off one that it does not need, and see whether it still works. Ask first on a family device.
+
+Work alone or with any partner. Say nothing about real people in the exercise.
+
+Stuck? Ask: what could a stranger do with this and one more fact?
+
+## Common Misconceptions
+- “Whoever has nothing to hide needs no privacy.” Privacy means that you choose who knows what.
+- “Personal data are only names and numbers.” Places, voices, clicks and pictures count too.
+- “Every free service sells your name.” Some live from advertising, gifts or taxes.
+- “It is too late to be careful.” Each piece that you keep is still a gain.
 
 ## Questions
 
 ```yaml
-- question: "A free flashlight app requests permission to access your contacts, location, and microphone. What does this most likely indicate?"
+- question: "A flashlight app asks for your contacts. What can you say for sure?"
   type: multiple-choice
   options:
-    - "The app needs these permissions to function correctly as a flashlight"
-    - "The app is collecting data beyond its functional needs, likely to build user profiles for advertising revenue"
-    - "This is standard practice — all apps require the same permissions"
-    - "The permissions were added by mistake and can be safely ignored"
+    - "It wants to sell them"
+    - "The light does not need them"
+    - "It was made by thieves"
+    - "All apps must ask for this"
   answer: 1
-  explanation: "A flashlight app has no functional need for contacts, location, or a microphone. When apps request disproportionate permissions, it strongly signals they are collecting data for advertising or third-party sale. This is the core business model: the app is 'free' because your data, not your payment, generates revenue. Granting unnecessary permissions hands over personal information with no corresponding benefit."
+  explanation: "You cannot know why it asks. You do know that the light works without them, and that is enough to say no."
 
-- question: "Researchers found that knowing a person's zip code, birthdate, and sex is sufficient to uniquely identify most Americans. Why does this matter for thinking about privacy?"
+- question: "ZIP code, sex and date of birth can point to one single person. What follows?"
   type: multiple-choice
   options:
-    - "Individually non-sensitive data points can combine to identify specific individuals, making seemingly harmless data a privacy risk"
-    - "It shows that government databases are too accessible to outside researchers"
-    - "It proves that zip codes should be treated as secret information like passwords"
-    - "This only applies in rare cases where the person's name is already known"
-  answer: 0
-  explanation: "The combination problem is central to modern data privacy: no single piece of data needs to be sensitive for the combination to be identifying. Zip code, birthdate, and sex each seem innocuous, but together they narrow the population to a single individual in most cases. This is why privacy protection must extend beyond obvious data (SSN, passwords) to include behavioral data, location patterns, and other seemingly minor details."
+    - "Each of them must be kept as secret as a password"
+    - "Harmless facts can say a lot together"
+    - "Only names can point to a person"
+    - "ZIP codes should be done away with"
+  answer: 1
+  explanation: "One study counted that the three single out 87 percent of the people in the US, and a later one 63 percent. So look at the sum, not at the single fact."
 
-- question: "If your personal data contains nothing illegal or embarrassing, you have no meaningful reason to protect your digital privacy."
+- question: "If you have done nothing wrong, you have no reason to protect your personal information."
   type: true-false
   answer: false
-  explanation: "Privacy is about control over your personal information, not about concealing wrongdoing. Even entirely innocent data can be used to manipulate purchasing decisions, enable price discrimination, expose you to targeted scams, or be exposed in a breach. The 'nothing to hide' framing conflates privacy with secrecy rather than recognizing it as a form of autonomy — the ability to control your own information regardless of its content."
+  explanation: "Privacy means that you choose who knows what. Harmless facts can still help a cheat or show when nobody is home."
 
-- question: "When a digital service is offered for free, the company typically earns revenue by collecting user data and using it to enable targeted advertising."
+- question: "If a service costs nothing, it surely sells your name."
   type: true-false
-  answer: true
-  explanation: "The dominant business model for free digital services is data monetization. Platforms collect detailed behavioral data (searches, clicks, viewing history, purchases) to build user profiles, then sell advertisers access to specific audience segments. The user is not the customer in this model — the advertiser is. Understanding this reframes 'free' services: you are exchanging your data, not money, for access."
+  answer: false
+  explanation: "Many free services earn money with advertising, and some also share data. Others live from gifts, taxes or paying customers. Look into the privacy page."
 
-- question: "Why is it important to think carefully about what personal data you share, even when you trust the company collecting it?"
+- question: "You trust a company. Give two reasons to tell it only what it needs all the same."
   type: short-answer
-  answer: "Even trustworthy companies can experience data breaches, be acquired by less trustworthy entities, change their privacy policies, or share data with third-party partners without your knowledge. Data shared today can persist and be used in ways you never anticipated. Additionally, data aggregated across many sources can reveal patterns you never intended to disclose."
-  explanation: "Trust in a company at one moment doesn't guarantee your data will always be handled as you expect. Companies are sold, policies change, breaches happen, and third-party sharing extends your data beyond the original relationship. The practical implication: share the minimum necessary and review privacy settings regularly, rather than assuming that initial trust is permanent protection."
+  answer: "It can be robbed, and it can be sold or change its rules. What it does not have cannot get lost."
+  explanation: "Trust in people is not the same as a safe store."
 ```
 
 ## Explainer
 
-From digital literacy fundamentals, you know how to navigate devices, websites, and apps. What you may not have considered is that every interaction with a digital system leaves a trace. When you search for something, click a link, visit a page, use a map, or buy something online, that action is logged somewhere. Over time these logs accumulate into something surprisingly detailed: a record of your interests, location patterns, social connections, purchases, and habits. This is your **digital footprint**, and understanding it is the first step in understanding privacy.
+Read three harmless posts: “My bus is line 7, from the last stop.” “Ours is the yellow house.” “Two weeks at the sea!” Together they tell where somebody lives, which house it is, and that it is empty.
 
-**Personally identifiable information (PII)** is the formal term for data that can identify you. Some PII is obvious: your name, home address, phone number, email, Social Security number, financial account numbers, health records. But PII also includes things that seem less sensitive in isolation — your IP address, device ID, location data, and browsing history — because these can be combined with other data to identify you precisely. The combination problem is important: knowing someone's zip code, birthdate, and sex is enough to uniquely identify most people in the United States, even without a name.
+Personal information, or personal data, is everything that can be tied to a person: name, address, number and picture. Voice, places and clicks count too. The sum tells more than the parts. In the US, ZIP code, sex and date of birth single out a large part of all people.
 
-The business model of most "free" digital services is data collection. A search engine, social media platform, or free app that doesn't charge money is typically earning revenue by collecting data about users and selling targeted advertising access to that data. Advertisers pay to reach specific audiences (people aged 25–34 who recently searched for hiking gear, for example). To make this targeting possible, the platform needs to build **user profiles** — records of what you've searched, clicked, watched, liked, and bought. You are not the customer; you are the product being refined and sold. Understanding this doesn't require paranoia, but it does inform decisions about which services to use and what to share.
+Who collects it? The service, so that it works. Companies that show advertising. Now and then, thieves. Many free services earn with advertising. They sort people by interest and sell the place on the page. Some share data with others, but not every free service does.
 
-Protecting privacy means exercising control over what you share and with whom. Practical habits include: checking app permissions and denying access that seems disproportionate to the app's function (a flashlight app has no need for your contacts or location); using strong, unique passwords and two-factor authentication to prevent unauthorized access; being selective about what you post publicly, since public posts can be archived and searched indefinitely; and reading privacy settings on platforms you use regularly. Privacy isn't a binary — you don't have to choose between full exposure and complete invisibility. It's a series of small decisions about tradeoffs between convenience and control, and making them consciously puts you in charge of your own information.
+**Worked example.** A drawing app asks for your camera, your place and your contacts. For each, ask: who gets it, what for, how long, and what do I get?
+
+1. Camera: to take a picture as a model. Yes, while you use the app.
+2. Place: drawing works anywhere. No.
+3. Contacts: these belong to other people. No.
+
+The app still draws.
+
+There are laws too. In the US a parent must agree before sites collect data from a child under 13. In some countries and states you can ask to see or delete your data.
+
+Other people’s facts are theirs. Ask before you pass on a friend’s number, photo or story.
+
+You can say less, say it later, or say it to fewer people. Privacy is no sign of guilt: you close the door when you change clothes. Nobody leaves no trace, but each piece that you keep is still a gain.

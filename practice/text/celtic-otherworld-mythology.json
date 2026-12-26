@@ -1,0 +1,186 @@
+{
+ "title": "The Otherworld in Irish and Welsh tales",
+ "intro": "You are learning four old tales from Ireland and Wales about another world beside ours. You will compare them and test rules about them.",
+ "errors": {
+  "thinks-of-bran": {
+   "means": "Two tales have a sea journey and a lost homeland.",
+   "next": "Look for the branch, the crew and the islands."
+  },
+  "thinks-of-connla": {
+   "means": "Two tales have an apple or an apple tree.",
+   "next": "Look for the father, the druid and the crystal ship."
+  },
+  "thinks-of-oisin": {
+   "means": "Two tales warn against touching the ground.",
+   "next": "Look for the horse, and for three and three hundred."
+  },
+  "thinks-of-pwyll": {
+   "means": "Pwyll’s is the tale where the hero meets a king of the Otherworld in a forest.",
+   "next": "Look for the hunt, the swap and the ford."
+  },
+  "makes-a-rule-of-one-tale": {
+   "means": "You may be thinking of one or two tales only.",
+   "next": "Go through the four one by one and look for the one that breaks it."
+  },
+  "gives-up-the-pattern": {
+   "means": "You may expect that nothing is common to all, or that nothing is ruled out.",
+   "next": "Name the tale that breaks it. If you find none, it holds for all."
+  },
+  "misses-the-tale-that-has-it": {
+   "means": "You may have forgotten one of the four tales.",
+   "next": "Go through the four one by one."
+  }
+ },
+ "tasks": {
+  "which-tale": {
+   "title": "Which tale?",
+   "about": "This checks that you can tell the four tales apart."
+  },
+  "all-some-or-none": {
+   "title": "All, some or none?",
+   "about": "This checks that you can test a rule against all four tales."
+  },
+  "one-year-there": {
+   "title": "One year there",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The tale:\n{w}\nThe new rule:\n{r}",
+   "say": "Tell the old tale in four sentences. Put in the new rule, and list everything that can no longer happen. Write the new ending in about 120 words. Think of this question:\n{h}\nThen say in one sentence what the old rule was good for in the story.",
+   "watch": [
+    {
+     "see": "If the ending is the same as before:",
+     "means": "The rule has not done its work yet.",
+     "next": "Ask what each person knows and how old each one is."
+    },
+    {
+     "see": "If your new version is lighter, or sadder:",
+     "means": "The rule of time carries much of the feeling.",
+     "next": "Name the sentence where the feeling turns."
+    },
+    {
+     "see": "If you need a new danger:",
+     "means": "The old one hung on time.",
+     "next": "Look for a promise, a secret or a choice."
+    }
+   ],
+   "values": {
+    "three years there are only three years at home": "Three years there are only three years at home.",
+    "who is still alive, and what would the warning about the ground be for?": "Who is still alive, and what would the warning about the ground be for?",
+    "his year in Annwn was a hundred years at home": "His year in Annwn was a hundred years at home.",
+    "who has ruled all that time, and who remembers him?": "Who has ruled all that time, and who remembers him?",
+    "a hundred years there are one night at home": "A hundred years there are one night at home.",
+    "what does the crew know that nobody at home can believe?": "What does the crew know that nobody at home can believe?",
+    "he may come back one day a year": "He may come back one day a year.",
+    "what does he tell his father, and what does his father ask?": "What does he tell his father, and what does his father ask?"
+   }
+  },
+  "a-tale-from-japan": {
+   "title": "A tale from Japan",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A tale from Japan:\n{p}\nPut it beside the tale of {c}.",
+   "say": "Write down three things that are alike and three that differ. Say what the warning is in each tale, if there is one, and what happens when it is broken. Now check what somebody else concluded:\n{e}\nFind the weak step, then compare your answer with this one:\n{f}\nWrite one sentence about both tales that you can defend.",
+   "watch": [
+    {
+     "see": "If you find only what is alike:",
+     "means": "You read like a collector of matches.",
+     "next": "Ask who invites, why, and what the hero loses."
+    },
+    {
+     "see": "If your sentence has “all” or “always” in it:",
+     "means": "One tale can break it.",
+     "next": "Write “in these two tales”."
+    },
+    {
+     "see": "When you ask which people had the idea first:",
+     "means": "It is a good question, and it needs dates.",
+     "next": "Note what you would have to find out."
+    }
+   ],
+   "values": {
+    "Urashima Tarō saves a turtle, is carried to the Dragon Palace under the sea and stays three days; at home three hundred years have passed; he opens the box he was told to keep shut and is old at once": "Urashima Tarō saves a turtle, is carried to the Dragon Palace under the sea and stays three days; at home three hundred years have passed; he opens the box he was told to keep shut and is old at once.",
+    "similar numbers are a hint, not a proof; you would need dates and a way the tale could travel": "Similar numbers are a hint, not a proof; you would need dates and a way the tale could travel.",
+    "one saved a turtle and the other followed a song; the loss comes with a broken warning or a step on land, not from being bad": "One saved a turtle and the other followed a song; the loss comes with a broken warning or a step on land, not from being bad.",
+    "Pwyll does not; one tale that does not fit is enough to break a claim about all tales": "Pwyll does not; one tale that does not fit is enough to break a claim about all tales."
+   }
+  }
+ },
+ "lines": {
+  "tale": "In which of the four tales does this happen?",
+  "tale.b": "Bran sails out with a crew after a silver branch and a song, and finds home changed when he returns.",
+  "tale.c": "Connla leaves his father the king in a crystal ship, after a month with an apple.",
+  "tale.o": "Oisín rides over the sea with Niamh and loses three hundred years.",
+  "tale.p": "Pwyll trades places with Arawn, king of Annwn, for one year.",
+  "tale.w1": "The branch from an apple tree calls Bran to sail.",
+  "tale.w2": "Only Bran goes with a crew.",
+  "tale.w3": "Bran meets Manannán, god of the sea.",
+  "tale.w4": "Bran has to leave one man on the Island of Joy.",
+  "tale.w5": "So the Land of Women takes in Bran’s boat.",
+  "tale.w6": "It is Nechtán, one of Bran’s crew.",
+  "tale.w7": "Bran has been away for much longer than he thought.",
+  "tale.w8": "Bran writes it down for the people on the shore.",
+  "tale.w9": "The tale of Bran says one year and many years; Oisín counts three.",
+  "tale.w10": "The king and his men cannot see Connla’s visitor.",
+  "tale.w11": "Connla lives on the apple that the woman threw to him.",
+  "tale.w12": "King Conn wants to keep his son Connla.",
+  "tale.w13": "Connla says so before he leaves.",
+  "tale.w14": "Connla’s journey is told only up to the moment when the ship is out of sight.",
+  "tale.w15": "We never hear how Connla fared.",
+  "tale.w16": "An added note in the tale of Connla explains the name of Art.",
+  "tale.w17": "Connla sits there with Conn when the woman comes.",
+  "tale.w18": "Connla’s visitor argues with the druid.",
+  "tale.w19": "Niamh takes Oisín with her on a magic horse.",
+  "tale.w20": "The numbers belong to Oisín.",
+  "tale.w21": "Niamh warns Oisín not to touch the ground.",
+  "tale.w22": "Oisín wants to help; the fall ends the spell.",
+  "tale.w23": "In the telling known today the lost years come to Oisín at once.",
+  "tale.w24": "Niamh is the guide in the tale of Oisín.",
+  "tale.w25": "Oisín is one of them.",
+  "tale.w26": "Oisín rides; Bran sails.",
+  "tale.w27": "Tír na nÓg is the name in the tale of Oisín.",
+  "tale.w28": "So Pwyll offends Arawn, whose hounds they are.",
+  "tale.w29": "Pwyll and Arawn swap for a year.",
+  "tale.w30": "A second blow would give Hafgan his strength back.",
+  "tale.w31": "Arawn has ruled for Pwyll, and the nobles praise that year.",
+  "tale.w32": "Time runs alike in the tale of Pwyll.",
+  "tale.w33": "Pwyll keeps the name after his year there.",
+  "tale.w34": "Pwyll meets Arawn in Glyn Cuch.",
+  "tale.w35": "Pwyll and Arawn do so after the year.",
+  "tale.w36": "The other three tales are Irish.",
+  "rule": "Think of the tales of Bran, Connla, Oisín and Pwyll as the lesson tells them. Is this so in all four, in some, or in none?",
+  "rule.a": "You can go through the four tales and none breaks it.",
+  "rule.s": "At least one tale has it and at least one breaks it.",
+  "rule.n": "Not one of the four tales has it.",
+  "rule.w1": "Nobody has to die: Bran sails, Connla sails, Oisín rides, Pwyll is led.",
+  "rule.w2": "A woman with a branch, a woman with an apple, Niamh, and Arawn.",
+  "rule.w3": "Plenty of food, peace, youth, or the best court of all.",
+  "rule.w4": "Bran, Connla, Oisín and Pwyll are men; it is so in these four, not by a law.",
+  "rule.w5": "No tale sends anybody there for bad deeds.",
+  "rule.w6": "For ever, for years, or for a year.",
+  "rule.w7": "Three are Irish, one is Welsh.",
+  "rule.w8": "Nobody is dragged there; Connla hesitates and then leaps.",
+  "rule.w9": "Nobody recorded the first tellers.",
+  "rule.w10": "The leader of the women, King Bóadag, Niamh, King Arawn.",
+  "rule.w11": "Bran, Connla and Oisín; Pwyll goes through a forest.",
+  "rule.w12": "Bran and Oisín; for Pwyll a year is a year.",
+  "rule.w13": "Three times; Pwyll is asked by a king.",
+  "rule.w14": "Bran’s branch and Connla’s apple; Oisín and Pwyll have none.",
+  "rule.w15": "Only Pwyll does.",
+  "rule.w16": "For Bran’s crew and for Oisín; not for Pwyll.",
+  "rule.w17": "Bran has his crew; Connla leaves with the woman, Oisín with Niamh, Pwyll goes alone.",
+  "rule.w18": "Pwyll fights Hafgan at the ford; Bran’s crew does not fight.",
+  "rule.w19": "Only Pwyll does.",
+  "rule.w20": "Connla’s father does; Pwyll’s people do not even know.",
+  "rule.w21": "Only Oisín rides over the sea.",
+  "rule.w22": "Nechtán and Oisín; Pwyll goes home because the year is over.",
+  "rule.w23": "All four go alive.",
+  "rule.w24": "The tales have no such judge.",
+  "rule.w25": "It is the other way round in Bran and Oisín, and even in Pwyll.",
+  "rule.w26": "Bran wakes at the beginning, but then the voyage is real.",
+  "rule.w27": "Invitations open the way, not money.",
+  "rule.w28": "Other Irish tales have this; these four do not.",
+  "rule.w29": "The place keeps people young; age waits at home.",
+  "rule.w30": "Pwyll kills Arawn’s enemy, not Arawn.",
+  "rule.w31": "No tale tells this.",
+  "rule.w32": "That is a different kind of tale; here somebody calls him.",
+  "rule.w33": "Sea and forest are named, no mountain."
+ }
+}

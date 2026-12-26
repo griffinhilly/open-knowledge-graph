@@ -1,0 +1,127 @@
+{
+ "title": "The right to govern",
+ "intro": "You are learning what gives a government the right to govern. This is called legitimacy, and it is not the same as force or liking.",
+ "errors": {
+  "mixes-the-grounds": {
+   "means": "Speeches often mix several grounds.",
+   "next": "Ask what the speaker points to: a yes, a procedure, a result, the past or a person."
+  },
+  "yes-for-procedure": {
+   "means": "An election has both sides: a yes and a set of rules.",
+   "next": "Ask: does the sentence stress that people said yes, or that the rules were kept?"
+  },
+  "past-for-person": {
+   "means": "Custom and the person of a leader can both sound solemn.",
+   "next": "Ask: would it also hold for a dull heir?"
+  },
+  "liked-for-rightful": {
+   "means": "In daily talk, both are called support.",
+   "next": "Ask: could somebody dislike them and still say that they have the right?"
+  },
+  "force-for-right": {
+   "means": "From outside, obeying looks the same in both cases.",
+   "next": "Ask: why do people obey in this text?"
+  },
+  "force-for-liking": {
+   "means": "You may be looking only at the fact that people do as they are told.",
+   "next": "Look for the word that shows how they feel."
+  }
+ },
+ "tasks": {
+  "why-may-they-rule": {
+   "title": "Why may they rule?",
+   "about": "This checks whether you can name the ground on which a rule is called rightful."
+  },
+  "liked-feared-or-rightful": {
+   "title": "Liked, feared or rightful?",
+   "about": "This checks whether you can tell acceptance, liking and force apart."
+  },
+  "did-you-say-yes": {
+   "title": "Did you say yes?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Is this a real yes? {c}",
+   "say": "Test it with three questions. Did the person know? Could the person say no? Was there an act that means yes?\nWrite “yes,” “no” or “partly,” and why. Some thoughts:\n{x}\nIf it is not yet a clear yes, change one thing so that it becomes one. Then change one thing so that it is no yes at all.\nLast, name two other things that could give a government the right to govern.",
+   "watch": [
+    {
+     "see": "If you say that without a signature there is no yes:",
+     "means": "Acts can speak as well.",
+     "next": "Think of ordering a meal."
+    },
+    {
+     "see": "If you say that whoever stays agrees:",
+     "means": "Locke said something like it, and Hume saw a problem.",
+     "next": "Ask what leaving would cost."
+    },
+    {
+     "see": "If all three questions get a yes and it still feels wrong:",
+     "means": "Perhaps one side had far more power.",
+     "next": "Add a fourth question of your own."
+    },
+    {
+     "see": "If you find that no government ever got a full yes:",
+     "means": "Some thinkers conclude that none has a full right to be obeyed, and others look for another ground.",
+     "next": "Give each side one reason."
+    }
+   ],
+   "values": {
+    "a clear yes; you knew it, you could say no, and you can leave": "A clear yes. You knew it, you could say no, and you can leave.",
+    "no words, but your act says it; everybody knows what ordering means": "No words, but your act says it. Everybody knows what ordering means.",
+    "hardly a yes; you did not know": "Hardly a yes. You did not know.",
+    "Locke: living there and using its roads can be a silent yes; Hume: many cannot simply leave, so staying says little": "Locke: living there and using its roads can be a silent yes. Hume: many cannot simply leave, so staying says little."
+   }
+  },
+  "the-council-in-trouble": {
+   "title": "The council in trouble",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up place: {s}",
+   "say": "Which ground is shaking: the yes of the people, the rules, the results, custom or the person?\nWrite two voices. One says that the rulers still have the right, one says that they have lost it. One view:\n{g}\nWhat would you advise first? One idea:\n{m}\nWhat will happen if the rulers use only force instead?\nWith a partner, one plays the council and one the people.",
+   "watch": [
+    {
+     "see": "If you name several grounds:",
+     "means": "Often more than one shakes.",
+     "next": "Say which would hold the others up."
+    },
+    {
+     "see": "If your advice is only a better speech:",
+     "means": "Words may help, but the ground still shakes.",
+     "next": "Name something that people can see or check."
+    },
+    {
+     "see": "If you say that the rulers are strong and need not care:",
+     "means": "Force costs a lot and lasts as long as the guards do.",
+     "next": "Ask who will pay the guards."
+    },
+    {
+     "see": "If you call the government rightful and a partner does not:",
+     "means": "The word has two uses: what people believe, and what is truly justified.",
+     "next": "Say which one you mean."
+    }
+   ],
+   "values": {
+    "the procedure; people cannot see that the rules were kept": "The procedure. People cannot see that the rules were kept.",
+    "count again in public": "Count again in public.",
+    "the results; the rules were kept, and still people ask what the council is good for": "The results. The rules were kept, and still people ask what the council is good for.",
+    "mend the pipes and show the plan": "Mend the pipes and show the plan.",
+    "consent; a part of the people was never asked": "Consent. A part of the people was never asked.",
+    "give the river people seats and a say": "Give the river people seats and a say.",
+    "the person; what held it together is gone": "The person. What held it together is gone.",
+    "agree on rules for the office, or on an old custom": "Agree on rules for the office, or on an old custom."
+   }
+  }
+ },
+ "lines": {
+  "ground": "On what ground does the speaker call this rule rightful? Tap one. Then tap the check mark.",
+  "ground.c": "The speaker points to a yes of those who are governed. This ground is called consent.",
+  "ground.p": "The speaker points to the correct way the office was filled. This ground is called procedure.",
+  "ground.r": "The speaker points to what the government achieves for people. This ground is good results.",
+  "ground.t": "The speaker points to custom and to those who ruled before. This ground is tradition.",
+  "ground.l": "The speaker points to the gifts of this one person. Weber calls this ground charisma.",
+  "why": "What does this text show about the government of a made-up land? Tap one. Then tap the check mark.",
+  "why.a": "They go along because they hold that it may decide, whether they like it or not.",
+  "why.k": "The text tells of liking or praise. It does not say whether people accept a right to govern.",
+  "why.f": "They go along because they are afraid or cannot do otherwise."
+ },
+ "words": {
+  "The court rules against Ina. She is angry, and she says: they are the ones who have to decide.": "The court rules against Ina. She is angry, and she says: “They are the ones who have to decide.”"
+ }
+}

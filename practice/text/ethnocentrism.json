@@ -1,0 +1,195 @@
+{
+ "title": "Ethnocentrism",
+ "intro": "You are learning to notice ethnocentrism. It means taking the ways of your own group as the measure for all others.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which group it is.",
+   "next": "Ask whether there is a measure in it, and whose it is."
+  },
+  "yardstick-overlooked": {
+   "means": "You may have missed the hidden measure. It agrees with what you are used to.",
+   "next": "Ask who would find this sentence odd."
+  },
+  "difference-taken-for-judgment": {
+   "means": "You heard a judgment in a plain difference. You may expect every comparison to hurt.",
+   "next": "Find a word that says better or worse."
+  },
+  "criticism-forbidden": {
+   "means": "You took a criticism for ethnocentrism. That can come from wanting to be fair.",
+   "next": "Check whether a reason is given that anybody can test."
+  },
+  "criticism-overlooked": {
+   "means": "You took a reasoned criticism for a mere description. It sounds calm.",
+   "next": "Check whether it says that something is wrong, and why."
+  },
+  "only-the-others-do-it": {
+   "means": "You may think only some peoples are ethnocentric. History shows strong examples.",
+   "next": "Ask what small groups say about their neighbors."
+  },
+  "liking-is-looking-down": {
+   "means": "You may think liking your own is already looking down. The two often come together.",
+   "next": "Ask whether you can like your soup and leave others theirs."
+  },
+  "praise-is-no-problem": {
+   "means": "You may think praise cannot be ethnocentric. Praise is friendly.",
+   "next": "Ask whether it still puts the speaker in the middle."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "whose-measure": {
+   "title": "Whose measure?",
+   "about": "This checks that you can tell description, ethnocentrism and reasoned criticism apart."
+  },
+  "find-the-hidden-yardstick": {
+   "title": "Find the hidden yardstick",
+   "about": "This checks that you can find the measure hidden in a remark."
+  },
+  "turn-the-view-around": {
+   "title": "Turn the view around",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "You are a researcher from very far away. You watch {scene} and know nothing about it.",
+   "say": "Write eight sentences on what you see. Use no word that gives away what it is.\nUse one wrong but sensible explanation, for example: {wrong}.\nRead it to somebody, or reread it tomorrow. How long until it is clear?\nMark the sentence that would hurt if somebody wrote it about you.\nRewrite it so that the people in it would nod.",
+   "watch": [
+    {
+     "see": "If your text laughs at the people:",
+     "means": "That is easy to do, and noticing it is the point.",
+     "next": "Find the word that laughs and change it."
+    },
+    {
+     "see": "If you give away what it is:",
+     "means": "The usual name slips in.",
+     "next": "Describe hands, things and sounds."
+    },
+    {
+     "see": "If your explanation is absurd:",
+     "means": "Good researchers make sensible errors.",
+     "next": "Ask what an honest stranger would think."
+    }
+   ]
+  },
+  "rewrite-a-travel-report": {
+   "title": "Rewrite a travel report",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "From an old travel report, made up for this card:\n“{old}”",
+   "say": "Underline each word that measures, such as “no real,” “still,” “strange” or “proper.”\nBeside each, write what it is measured by.\nRewrite the report in four sentences. Say what happens, who does it, what these people might say and what you do not know.\nThen let them describe the traveler in two sentences. Start: “{odd}”\nLast, would you criticize anything here? If so, give a reason that could be tested.",
+   "watch": [
+    {
+     "see": "If your new text is empty:",
+     "means": "The facts went out with the judgments.",
+     "next": "Keep what was seen."
+    },
+    {
+     "see": "If the people now appear perfect:",
+     "means": "Praise is a yardstick too.",
+     "next": "Let them have a quarrel or a dull day."
+    },
+    {
+     "see": "If the traveler becomes a fool:",
+     "means": "Then you only turned the yardstick around.",
+     "next": "Describe, and do not pay back."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "measure": "What does the sentence do? Tap one. Then tap the check mark.",
+  "measure.d": "Description: it says what happens.",
+  "measure.y": "Ethnocentric: our own way is the measure.",
+  "measure.r": "Criticism with a reason that can be tested.",
+  "measure.d1": "It says what happens, no more.",
+  "measure.d2": "Hours are given, nobody is graded.",
+  "measure.d3": "What is worn and what is brought.",
+  "measure.d4": "A fact about a house.",
+  "measure.d5": "The act is named without wonder.",
+  "measure.d6": "A difference from other tables, but no grade.",
+  "measure.d7": "It tells how people get around.",
+  "measure.d8": "Place and way of settling, no more.",
+  "measure.d9": "The rule is described.",
+  "measure.d10": "How it is done, not whether it should be.",
+  "measure.d11": "A difference without a rank.",
+  "measure.y1": "“Real” means like ours.",
+  "measure.y2": "“Still” says that they ought to have stopped.",
+  "measure.y3": "“Wrong” is measured by the speaker's road.",
+  "measure.y4": "Respect may be shown in other ways. “Please” is the speaker's sign.",
+  "measure.y5": "“Proper” is what the speaker is used to.",
+  "measure.y6": "The speaker's clock is used to measure their politeness.",
+  "measure.y7": "Their year is measured by the speaker's feast.",
+  "measure.y8": "Ask “too close” for whom. It is too close for the speaker.",
+  "measure.y9": "Their own speakers say them with ease.",
+  "measure.y10": "Praise, with our kitchen as the finish line.",
+  "measure.y11": "Home is defined by our furniture.",
+  "measure.r1": "Harm is named, and it can be checked.",
+  "measure.r2": "The reason is what it does to people.",
+  "measure.r3": "A rule, its effect, a number.",
+  "measure.r4": "Promise and pay can be compared.",
+  "measure.r5": "Criticism of one's own group, with a reason.",
+  "measure.r6": "What is wrong with it is said and can be counted.",
+  "measure.r7": "Measured by that country's own law.",
+  "measure.r8": "The harm to them is the reason.",
+  "measure.r9": "The reason is that nobody asked those it belonged to.",
+  "measure.r10": "Gain and loss are both named.",
+  "measure.r11": "The criticism comes from inside, with its reason.",
+  "hidden.i1": "What did the traveler not notice? Tap one. Then tap the check mark.",
+  "hidden.i1.why": "Law was measured by courts and paper.",
+  "hidden.i2": "Is this ethnocentrism? Tap one. Then tap the check mark.",
+  "hidden.i2.why": "It would be if she said that whoever does not eat it does not know what food is.",
+  "hidden.i3": "Which case breaks it? Tap one. Then tap the check mark.",
+  "hidden.i3.why": "Many groups near and far have seen themselves as the middle.",
+  "hidden.i4": "Which reply is right? Tap one. Then tap the check mark.",
+  "hidden.i4.why": "Understanding first. Then reasons that can be tested.",
+  "hidden.i5": "Which word brings in the yardstick? Tap one. Then tap the check mark.",
+  "hidden.i5.why": "In Japan many schools do it. There a school without it may look strange.",
+  "hidden.i6": "Which pair of words sets the rank? Tap one. Then tap the check mark.",
+  "hidden.i6.why": "Their knowledge is called belief before anybody has tested it.",
+  "hidden.i7": "What does the pair show? Tap one. Then tap the check mark.",
+  "hidden.i7.why": "“Costume” makes their everyday clothes look like a show.",
+  "hidden.i8": "What is wrong with this praise? Tap one. Then tap the check mark.",
+  "hidden.i8.why": "“As we once were” turns living people into our past.",
+  "hidden.i9": "What does this show? Tap one. Then tap the check mark.",
+  "hidden.i9.why": "What we do can look odd as well.",
+  "hidden.i10": "Which sentence is right? Tap one. Then tap the check mark.",
+  "hidden.i10.why": "Boris Bizumic, a scholar, traced the idea to Ludwig Gumplowicz, among others.",
+  "hidden.i11": "Which thought stood behind it? Tap one. Then tap the check mark.",
+  "hidden.i11.why": "With power behind it, the thought did deep harm that is felt today.",
+  "hidden.i12": "What differs most? Tap one. Then tap the check mark.",
+  "hidden.i12.why": "A like thought, with very different means to act on it.",
+  "hidden.i13": "What is the useful next step? Tap one. Then tap the check mark.",
+  "hidden.i13.why": "The feeling tells you something about where you come from.",
+  "hidden.i14": "What is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i14.why": "Many families eat on a mat. The question would count them as never.",
+  "hidden.i15": "When does it become a problem? Tap one. Then tap the check mark.",
+  "hidden.i15.why": "Any place can be the middle of a round earth.",
+  "hidden.i16": "What does the film teach without saying so? Tap one. Then tap the check mark.",
+  "hidden.i16.why": "A yardstick can sit in who plays whom.",
+  "hidden.i17": "What did the speaker miss? Tap one. Then tap the check mark.",
+  "hidden.i17.why": "No order often means: not the order I know.",
+  "hidden.i18": "What is measured by our own rule? Tap one. Then tap the check mark.",
+  "hidden.i18.why": "For them it may be as plain as a nod.",
+  "hidden.i19": "What does “lack” add? Tap one. Then tap the check mark.",
+  "hidden.i19.why": "“Lack” measures by our living room.",
+  "hidden.i20": "From whose view is this written? Tap one. Then tap the check mark.",
+  "hidden.i20.why": "For those who lived there strangers arrived.",
+  "hidden.i21": "What went wrong first? Tap one. Then tap the check mark.",
+  "hidden.i21.why": "In some groups people lower their eyes before somebody they respect.",
+  "hidden.i22": "Which step fails? Tap one. Then tap the check mark.",
+  "hidden.i22.why": "That many do it is a reason to watch for it.",
+  "hidden.i23": "Which reply is best? Tap one. Then tap the check mark.",
+  "hidden.i23.why": "It sits in habits of thought, not in the list of friends.",
+  "hidden.i24": "Why is this not simply ethnocentric? Tap one. Then tap the check mark.",
+  "hidden.i24.why": "One way to criticize fairly is to ask whether a group keeps its own rules.",
+  "hidden.i25": "What does the plan say? Tap one. Then tap the check mark.",
+  "hidden.i25.why": "The names of rooms can hold a yardstick too.",
+  "hidden.i26": "What got better? Tap one. Then tap the check mark.",
+  "hidden.i26.why": "The reader can now think about it.",
+  "hidden.i27": "Is it better? Tap one. Then tap the check mark.",
+  "hidden.i27.why": "Different from whom? Say what they do.",
+  "hidden.i28": "What does this show? Tap one. Then tap the check mark.",
+  "hidden.i28.why": "The same wind, two measures.",
+  "hidden.i29": "What has happened? Tap one. Then tap the check mark.",
+  "hidden.i29.why": "You see your own glasses once you have worn others."
+ }
+}

@@ -1,0 +1,811 @@
+{
+ "topic": "search-history-and-privacy-settings",
+ "learner": "self",
+ "understand": {
+  "three": "a search can be recorded in three places: in the browser history on this device, in your account activity if you are signed in, and outside: at the search site, in the network, with the internet provider (the company that brings the internet to your home)",
+  "reach": "you can delete in the browser and in the account; the records outside are out of your reach",
+  "apart": "deleting in one place does not delete in the other: the account can keep what the browser has forgotten, and the other way round",
+  "auto": "many accounts offer auto-delete (old activity goes by itself after a time you choose) and pause (nothing new is recorded)",
+  "why": "searches show worries, wishes and plans; it is fair to want them to be yours alone, and you need no excuse",
+  "help": "being private is not being alone: if you search for something that frightens you, you may also tell somebody"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "knows in which of three places a record lies"
+  },
+  "setting": {
+   "claim": "explain",
+   "does": "picks the setting that does what somebody wants"
+  },
+  "trace": {
+   "claim": "produce",
+   "does": "draws the way of one search"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "weighs what a record is good for against what it shows"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor of the right answer",
+   "suggests": "the two may still be one thing for you",
+   "next": "say in one sentence what the one does and the other does not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not know the word yet",
+   "next": "read the meaning on the page once more, then find the word in the clue that decides"
+  },
+  "takes-the-device-for-all": {
+   "looks": "thinks that the record is only on this device",
+   "suggests": "the list in the browser is the only one we see",
+   "next": "ask: would another device of yours show it too?"
+  },
+  "mixes-account-and-outside": {
+   "looks": "mixes up what your account keeps and what others keep",
+   "suggests": "both lie on far computers",
+   "next": "ask: can you open it and delete it yourself?"
+  },
+  "picks-the-neighbor-setting": {
+   "looks": "picks a place or setting that does something similar",
+   "suggests": "the names are close",
+   "next": "say what should be different tomorrow, then look which one does that"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-it-written",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rec",
+    "groups": {
+     "d": "in the browser on this device",
+     "a": "in your account",
+     "o": "outside, with others"
+    },
+    "items": [
+     {
+      "t": "You are signed in nowhere, and the address bar suggests a page from Monday.",
+      "g": "d",
+      "e": {
+       "a": "picks-the-neighbor-setting",
+       "o": "picks-the-neighbor-setting"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Your brother uses the same browser and sees your last pages.",
+      "g": "d",
+      "e": {
+       "a": "picks-the-neighbor-setting",
+       "o": "picks-the-neighbor-setting"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "No account anywhere, and the search box offers your last search words.",
+      "g": "d",
+      "e": {
+       "a": "picks-the-neighbor-setting",
+       "o": "picks-the-neighbor-setting"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The internet is switched off, and the list of visited pages is still there.",
+      "g": "d",
+      "e": {
+       "a": "picks-the-neighbor-setting",
+       "o": "picks-the-neighbor-setting"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The library computer still shows what the last visitor opened.",
+      "g": "d",
+      "e": {
+       "a": "picks-the-neighbor-setting",
+       "o": "picks-the-neighbor-setting"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A file name from last week stands in the browser’s list of downloads.",
+      "g": "d",
+      "e": {
+       "a": "picks-the-neighbor-setting",
+       "o": "picks-the-neighbor-setting"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Links that you have opened look purple on your laptop, without any account.",
+      "g": "d",
+      "e": {
+       "a": "picks-the-neighbor-setting",
+       "o": "picks-the-neighbor-setting"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A borrowed tablet with no account suggests the shop you looked at on it.",
+      "g": "d",
+      "e": {
+       "a": "picks-the-neighbor-setting",
+       "o": "picks-the-neighbor-setting"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "After somebody cleared the browser, the old suggestions are gone for good.",
+      "g": "d",
+      "e": {
+       "a": "picks-the-neighbor-setting",
+       "o": "picks-the-neighbor-setting"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You search on the phone, and at home the laptop suggests the same words.",
+      "g": "a",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "o": "mixes-account-and-outside"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A page called “My Activity” lists your searches with the time.",
+      "g": "a",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "o": "mixes-account-and-outside"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "You clear the browser, sign in again, and old searches are back.",
+      "g": "a",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "o": "mixes-account-and-outside"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "One list shows what you watched on the phone, the tablet and the TV.",
+      "g": "a",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "o": "mixes-account-and-outside"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A new phone knows last year’s searches as soon as you sign in.",
+      "g": "a",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "o": "mixes-account-and-outside"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The map app remembers places that you looked up on your old phone.",
+      "g": "a",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "o": "mixes-account-and-outside"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“Pause history” on the video site works on all your devices at once.",
+      "g": "a",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "o": "mixes-account-and-outside"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Once you sign out, the site no longer shows the list of your searches.",
+      "g": "a",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "o": "mixes-account-and-outside"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Signed in on a new device, the shop shows what you looked at last month.",
+      "g": "a",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "o": "mixes-account-and-outside"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The school can see which sites were opened through its network.",
+      "g": "o",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "a": "mixes-account-and-outside"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Your internet provider knows which sites were reached from your home.",
+      "g": "o",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "a": "mixes-account-and-outside"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A site counts how often a page was opened, by people without accounts.",
+      "g": "o",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "a": "mixes-account-and-outside"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Browser and account are cleared, and a site still has the time of your visit.",
+      "g": "o",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "a": "mixes-account-and-outside"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "An advertiser knows that some browser looked at tents on four sites.",
+      "g": "o",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "a": "mixes-account-and-outside"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A friend has a photo of your screen with the search on it.",
+      "g": "o",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "a": "mixes-account-and-outside"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The sender of a newsletter sees that the mail was opened.",
+      "g": "o",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "a": "mixes-account-and-outside"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The café whose Wi-Fi you used may have a list of sites visited there.",
+      "g": "o",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "a": "mixes-account-and-outside"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A web archive has an old copy of a page that you wrote.",
+      "g": "o",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "a": "mixes-account-and-outside"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You are signed in nowhere. A form offers the town that you typed last week.",
+      "g": "d",
+      "e": {
+       "a": "picks-the-neighbor-setting",
+       "o": "picks-the-neighbor-setting"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "You ask the music site for a copy of your data, and it lists every song you played.",
+      "g": "a",
+      "e": {
+       "d": "takes-the-device-for-all",
+       "o": "mixes-account-and-outside"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A friend took down what you told her about your search.",
+      "g": "o",
+      "e": {
+       "a": "mixes-account-and-outside",
+       "d": "takes-the-device-for-all"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-setting",
+   "can": "setting",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "set",
+    "pairs": [
+     {
+      "q": "A present shows up in the history on the family laptop. The other lines may stay.",
+      "a": "delete one line of the browser history",
+      "near": [
+       "clear the whole browser history",
+       "delete the activity in the account"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "She opened a silly page by mistake and wants only that entry gone.",
+      "a": "delete one line of the browser history",
+      "near": [
+       "clear the whole browser history",
+       "delete the activity in the account"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "Only yesterday’s page about costumes should vanish from the laptop’s list.",
+      "a": "delete one line of the browser history",
+      "near": [
+       "clear the whole browser history",
+       "delete the activity in the account"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "He passes his old laptop on; the list of visited pages should be empty.",
+      "a": "clear the whole browser history",
+      "near": [
+       "delete the activity in the account",
+       "turn on auto-delete in the account"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "The address bar suggests a hundred old pages; she wants a fresh start.",
+      "a": "clear the whole browser history",
+      "near": [
+       "delete the activity in the account",
+       "turn on auto-delete in the account"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "On a shared computer the list of pages should be empty before the next user comes.",
+      "a": "clear the whole browser history",
+      "near": [
+       "delete the activity in the account",
+       "turn on auto-delete in the account"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "The browser is cleared, but “My Activity” still lists her searches.",
+      "a": "delete the activity in the account",
+      "near": [
+       "clear the whole browser history",
+       "pause the history in the account"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "He signs in on a new phone, and last year’s searches appear. They should not.",
+      "a": "delete the activity in the account",
+      "near": [
+       "clear the whole browser history",
+       "pause the history in the account"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "Videos he watched years ago follow him to every device; the old list should go.",
+      "a": "delete the activity in the account",
+      "near": [
+       "clear the whole browser history",
+       "pause the history in the account"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "Nothing older than three months should be kept, without thinking of it.",
+      "a": "turn on auto-delete in the account",
+      "near": [
+       "pause the history in the account",
+       "clear the whole browser history"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "He forgets to tidy up; old searches should go by themselves.",
+      "a": "turn on auto-delete in the account",
+      "near": [
+       "pause the history in the account",
+       "clear the whole browser history"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "She likes good suggestions, but no list that goes back for years.",
+      "a": "turn on auto-delete in the account",
+      "near": [
+       "pause the history in the account",
+       "clear the whole browser history"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "From now on the video site should not record what he watches while signed in.",
+      "a": "pause the history in the account",
+      "near": [
+       "delete the activity in the account",
+       "turn on auto-delete in the account"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "Her cousin will use her account tonight; his videos should not mix with hers.",
+      "a": "pause the history in the account",
+      "near": [
+       "delete the activity in the account",
+       "turn on auto-delete in the account"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "No new searches should be added to “My Activity”; the old ones may stay.",
+      "a": "pause the history in the account",
+      "near": [
+       "delete the activity in the account",
+       "turn on auto-delete in the account"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "He is about to look for a present on the family tablet and wants no line at all.",
+      "a": "open a private window first",
+      "near": [
+       "clear the whole browser history",
+       "pause the history in the account"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "She borrows a laptop for ten minutes and wants to leave no pages in its history.",
+      "a": "open a private window first",
+      "near": [
+       "clear the whole browser history",
+       "pause the history in the account"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "Before looking up the end of a film, he thinks of his sister, who shares the browser.",
+      "a": "open a private window first",
+      "near": [
+       "clear the whole browser history",
+       "pause the history in the account"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "A game wants to know where he is, although it does not need that.",
+      "a": "take the permission from the app",
+      "w": "w19"
+     },
+     {
+      "q": "The flashlight app may read her contacts. She finds that odd.",
+      "a": "take the permission from the app",
+      "w": "w20"
+     },
+     {
+      "q": "A drawing app may use the microphone, and he never records anything.",
+      "a": "take the permission from the app",
+      "w": "w21"
+     },
+     {
+      "q": "Done at the library: his mail is still open there in the browser.",
+      "a": "sign out of the account",
+      "near": [
+       "open a private window first",
+       "delete one line of the browser history"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "She lends her tablet to a friend, who should not see her messages.",
+      "a": "sign out of the account",
+      "near": [
+       "open a private window first",
+       "delete one line of the browser history"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "At school the next user should meet a page that asks for a name.",
+      "a": "sign out of the account",
+      "near": [
+       "open a private window first",
+       "delete one line of the browser history"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "He looked up a riddle on the shared laptop, and only that page should not be seen.",
+      "a": "delete one line of the browser history",
+      "near": [
+       "clear the whole browser history",
+       "delete the activity in the account"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "The family gives its old computer to a neighbor, with no pages left on the list.",
+      "a": "clear the whole browser history",
+      "near": [
+       "delete the activity in the account",
+       "turn on auto-delete in the account"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "She sees on her tablet what she searched on her phone in spring, and wants it gone from both.",
+      "a": "delete the activity in the account",
+      "near": [
+       "clear the whole browser history",
+       "pause the history in the account"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "For the next month, nothing she watches while signed in should be added.",
+      "a": "pause the history in the account",
+      "near": [
+       "delete the activity in the account",
+       "turn on auto-delete in the account"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "A puzzle app can see his photos, and puzzles need none.",
+      "a": "take the permission from the app",
+      "w": "w29"
+     },
+     {
+      "q": "He checked his mail on a friend’s computer and is about to go home.",
+      "a": "sign out of the account",
+      "near": [
+       "open a private window first",
+       "delete one line of the browser history"
+      ],
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-way-of-one-search",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“how to get chewing gum out of hair”",
+      "k": "on a phone, signed in, on the school network"
+     },
+     {
+      "s": "“present for a ten-year-old who likes frogs”",
+      "k": "on the family tablet, signed in to nothing, at home"
+     },
+     {
+      "s": "“bus from the station to the zoo”",
+      "k": "on a library computer, in a private window"
+     },
+     {
+      "s": "“why do I blush so easily”",
+      "k": "on your own laptop, in a private window, without signing in there"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper and a pencil",
+   "setup": "the search: {s} | where: {k}",
+   "ask": "draw device, account, network, internet provider and search site, joined by lines | follow the search with your finger; put a dot wherever a record can remain | circle in one color what you can delete yourself, in another what you cannot | cross out the dots that a private window leaves out | say in two sentences what this drawing taught you",
+   "watch": [
+    {
+     "see": "puts one dot only, on the device",
+     "means": "the list we see hides the others",
+     "next": "ask: how did the answer reach the device?"
+    },
+    {
+     "see": "puts a dot in the account although nobody was signed in",
+     "means": "an account records only for people who are signed in",
+     "next": "read the case again"
+    },
+    {
+     "see": "is worried by the many dots",
+     "means": "natural",
+     "next": "say: you may choose what you give, and much is never read by a person"
+    }
+   ],
+   "safety": "invented searches; you need not tell a partner what you really look for"
+  },
+  {
+   "id": "good-for-whom",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "the search site keeps searches for 18 months",
+      "p": "better suggestions; you find a page again",
+      "c": "it shows worries and plans; it can leak"
+     },
+     {
+      "r": "the browser shares its history between phone and laptop",
+      "p": "you go on reading at home",
+      "c": "whoever uses one device sees the other"
+     },
+     {
+      "r": "the video site records what is watched",
+      "p": "it finds more of what you like",
+      "c": "you see more and more of the same"
+     },
+     {
+      "r": "the map records where the phone was",
+      "p": "you find the good bakery again",
+      "c": "it shows where somebody lives and when they are away"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a record: {r}",
+   "ask": "write the best case for keeping it, in two sentences; one point: {p} | write the best case against it; one point: {c} | is there a middle way: a shorter time, only some of it, a second account? | choose for a made-up person: Kim, 14, shares a tablet with a brother | what would have to change for Kim to choose the other way?",
+   "watch": [
+    {
+     "see": "only finds points against it",
+     "means": "may think privacy means keeping nothing",
+     "next": "ask: what would Kim miss after a week?"
+    },
+    {
+     "see": "says: “I have nothing to hide”",
+     "means": "an honest thought; privacy is about choosing, not about guilt",
+     "next": "ask: would you want each search read aloud on the bus?"
+    },
+    {
+     "see": "finds a middle way",
+     "means": "often the best answer",
+     "next": "write down which setting does that"
+    }
+   ],
+   "safety": "made-up person; speak about Kim, not about your own searches"
+  }
+ ],
+ "left_out": {
+  "what cookies and cache do": "browser-history-and-cache",
+  "limits of a private window": "private-browsing-and-incognito-mode",
+  "who gets facts about you, and why": "data-privacy-personal-information"
+ },
+ "sources": [
+  "https://support.google.com/accounts/answer/465",
+  "https://support.google.com/chrome/answer/95589",
+  "https://support.google.com/chrome/answer/9845881",
+  "https://support.google.com/accounts/answer/1350409",
+  "https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information (opened for digital-privacy-fundamentals)"
+ ],
+ "lines": {
+  "rec": "where does this record lie?",
+  "rec.d": "the browser recorded it here; clear it in the browser",
+  "rec.a": "the account recorded it because you were signed in; look in the settings of the account",
+  "rec.o": "somebody else recorded it; your settings do not reach it",
+  "rec.w1": "the address bar searches the history of this browser",
+  "rec.w2": "he reads the history on this device",
+  "rec.w3": "the browser kept what was typed here",
+  "rec.w4": "the list is on the device",
+  "rec.w5": "the visitor did not clear the browser history",
+  "rec.w6": "the browser keeps that list too",
+  "rec.w7": "the browser compares them with its history",
+  "rec.w8": "it was recorded on the tablet",
+  "rec.w9": "they came from this browser only",
+  "rec.w10": "both devices are signed in to one account",
+  "rec.w11": "the page belongs to your account",
+  "rec.w12": "the account had kept them",
+  "rec.w13": "all three were signed in to one account",
+  "rec.w14": "they came with the account",
+  "rec.w15": "the account carried them over",
+  "rec.w16": "the switch belongs to the account",
+  "rec.w17": "the list hangs on the sign-in",
+  "rec.w18": "your account in the shop kept it",
+  "rec.w19": "the network recorded it",
+  "rec.w20": "the traffic goes through its lines",
+  "rec.w21": "the site keeps its own records",
+  "rec.w22": "its records are its own",
+  "rec.w23": "the advertiser keeps its own list",
+  "rec.w24": "the photo lies on the friend’s phone",
+  "rec.w25": "a picture in the mail was fetched from the sender",
+  "rec.w26": "the network belongs to the café",
+  "rec.w27": "others copied it",
+  "set": "which step does what this person wants?",
+  "set.why": "say what should be different tomorrow; only one step does that",
+  "set.w1": "Only one line is to go, and the others may stay.",
+  "set.w2": "She wants one entry gone, not the whole list.",
+  "set.w3": "One page of one day is one line.",
+  "set.w4": "He passes the device on, so the whole list on it must go.",
+  "set.w5": "All the old suggestions come from this list.",
+  "set.w6": "The next user should find nothing at all on this list.",
+  "set.w7": "The browser is empty; what is left is in the account.",
+  "set.w8": "The searches came with the sign-in, so they are in the account.",
+  "set.w9": "A list that follows him to every device is in the account.",
+  "set.w10": "It deletes by itself what is older than the time she sets.",
+  "set.w11": "It does the tidying that he forgets.",
+  "set.w12": "New lines still help, and old ones go by themselves.",
+  "set.w13": "Pausing stops new lines from now on.",
+  "set.w14": "While it is paused, the cousin’s videos are not recorded.",
+  "set.w15": "Pausing stops the new ones and leaves the old ones.",
+  "set.w16": "What is never recorded need not be deleted.",
+  "set.w17": "The window writes nothing into the friend’s list.",
+  "set.w18": "The page never gets onto the list that his sister sees.",
+  "set.w19": "Without the permission, the game no longer gets the place.",
+  "set.w20": "A light needs no contacts.",
+  "set.w21": "Without the permission, the app cannot use the microphone.",
+  "set.w22": "Signing out closes the mail for the next person.",
+  "set.w23": "Without her sign-in, the friend does not get to her messages.",
+  "set.w24": "After signing out, the page asks for a name again.",
+  "rec.w28": "This browser kept what was typed here.",
+  "rec.w29": "The songs were recorded under your sign-in.",
+  "rec.w30": "The note is hers, not yours.",
+  "set.w25": "One page is to go, and the rest may stay.",
+  "set.w26": "The whole list on this device is to go.",
+  "set.w27": "The list is in the account, so it shows on both.",
+  "set.w28": "Pausing stops new lines and leaves the old ones.",
+  "set.w29": "The app loses what it does not need.",
+  "set.w30": "Otherwise the friend’s next click opens his mail."
+ }
+}

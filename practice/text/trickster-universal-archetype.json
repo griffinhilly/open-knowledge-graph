@@ -1,0 +1,177 @@
+{
+ "title": "Tricksters in four stories",
+ "intro": "You are learning four stories of figures who get on by tricks. Each belongs to its own people, and some are told today.",
+ "errors": {
+  "sees-gain-for-the-trickster": {
+   "means": "The trickster may have it only for a moment.",
+   "next": "Read the last thing that happens."
+  },
+  "sees-the-trick-turn": {
+   "means": "A trickster may be in danger and still come out well.",
+   "next": "Ask whether the trickster is worse off at the end than before."
+  },
+  "sees-gain-for-others": {
+   "means": "Others may be there without getting anything.",
+   "next": "Ask what they have now that they did not have before."
+  },
+  "makes-a-rule-of-one": {
+   "means": "One or two stories may come to mind at once.",
+   "next": "Go through the four and look for the one that breaks it."
+  },
+  "gives-up-the-common-part": {
+   "means": "You may expect no common ground, or no gap.",
+   "next": "Name the story that breaks it. If there is none, it holds for all."
+  },
+  "overlooks-one": {
+   "means": "One of the four may have it.",
+   "next": "Go through the four one by one."
+  }
+ },
+ "tasks": {
+  "who-has-the-gain": {
+   "title": "Who has the gain?",
+   "about": "This checks that you can tell who is better off at the end of a trick."
+  },
+  "all-some-or-none": {
+   "title": "All, some or none?",
+   "about": "This checks that you can test a claim against four stories."
+  },
+  "defend-and-accuse": {
+   "title": "Defend and accuse",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The case:\n{f}",
+   "say": "Write the accusation in 50 words. One point must be this:\n{a}\nWrite the defense in 50 words. One point must be this:\n{d}\nBe the judge: who was harmed, who gained, and what would a fair price be? Say in one sentence why listeners may like the trickster all the same.",
+   "watch": [
+    {
+     "see": "If your judge only says good or bad:",
+     "means": "One half of the figure is lost.",
+     "next": "Use both words in one sentence."
+    },
+    {
+     "see": "If you call the story silly:",
+     "means": "You forgot whose it is.",
+     "next": "Begin with “The Tsimshian tell” or “In a Greek hymn”."
+    },
+    {
+     "see": "If your defense says that everybody does it:",
+     "means": "It is an excuse, not a reason.",
+     "next": "Name what would have happened without the trick."
+    }
+   ],
+   "safety": "Raven stories can belong to a clan. Here only a printed one is used, in short. Do not make a play or a mask of it.",
+   "values": {
+    "Raven, as the Tsimshian writer Henry W. Tate wrote it down: a chief kept the daylight in his house; Raven let himself be born there as a child, cried for the box of daylight and flew away with it": "Raven, as the Tsimshian writer Henry W. Tate wrote it down: a chief kept the daylight in his house. Raven let himself be born there as a child, cried for the box of daylight and flew away with it.",
+    "he deceived a family that loved him": "He deceived a family that loved him.",
+    "the whole world was dark": "The whole world was dark.",
+    "Hermes, in a Greek hymn: one day old, he stole Apollo’s cattle, made them walk backward so that the tracks were wrong, and denied everything": "Hermes, in a Greek hymn: one day old, he stole Apollo’s cattle, made them walk backward so that the tracks were wrong, and denied everything.",
+    "he stole and lied": "He stole and lied.",
+    "he was a younger son with nothing; he made peace with a gift, the lyre": "He was a younger son with nothing, and he made peace with a gift, the lyre.",
+    "Anansi, as Akan people in Ghana tell it: he caught a python, hornets, a leopard and a dwarf by tricks, to pay for Nyame’s stories": "Anansi, as Akan people in Ghana tell it: he caught a python, hornets, a leopard and a dwarf by tricks, to pay for the stories of the god Nyame.",
+    "the creatures had done nothing to him": "The creatures had done nothing to him.",
+    "he was small, he kept the bargain, and all people have the stories": "He was small, he kept the bargain, and all people have the stories.",
+    "Loki, in the Edda: he advised the gods to accept a builder’s bargain; when the builder was about to win, he lured the horse away": "Loki, in the Edda: he advised the gods to accept a bargain with a builder. When the builder was about to win, Loki lured the horse away.",
+    "he helped to break a promise": "He helped to break a promise.",
+    "the gods had threatened him, and the price would have been the sun, the moon and Freyja": "The gods had threatened him, and the price would have been the sun, the moon and Freyja."
+   }
+  },
+  "test-the-label": {
+   "title": "Test the label",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Choose:\n{w}",
+   "say": "Write three marks of a trickster in your own words. Test your figure on each: yes, no or only half. Write what the label helps you see. Write what it hides: what is special about this figure? Somebody says this:\n“{c}”\nWhat is the mistake? Compare:\n{k}",
+   "watch": [
+    {
+     "see": "If each mark is a yes at once:",
+     "means": "Your marks may be too wide.",
+     "next": "Test them on a figure who is surely no trickster."
+    },
+    {
+     "see": "If your figure fits only half:",
+     "means": "The label has edges.",
+     "next": "Keep the half and say so."
+    },
+    {
+     "see": "If you wrote “like all tricksters”:",
+     "means": "Four figures have become all.",
+     "next": "Name the ones that you know."
+    }
+   ],
+   "values": {
+    "jokes are not tricks; ask whether he breaks a rule and gets on by it": "Jokes are not tricks. Ask whether the figure breaks a rule and gets on by it.",
+    "that is a claim; you may also find that the label does not fit": "That is a claim. You may also find that the label does not fit.",
+    "a cheat who harms people is a cheat; tricksters live in stories, where nobody is really hurt": "A cheat who harms people is a cheat. Tricksters live in stories, where nobody is really hurt.",
+    "perhaps some do; that needs dates and names, not just ears": "Perhaps some do. That needs dates and names, not just ears."
+   }
+  }
+ },
+ "lines": {
+  "gain": "Who has the gain at the end of this trick?",
+  "gain.t": "The trickster ends up better off, and nobody else is said to gain.",
+  "gain.b": "The trickster ends up worse off than before.",
+  "gain.o": "People have something new or good afterward.",
+  "gain.w1": "The fox has the cheese; she has nothing.",
+  "gain.w2": "He is free, as he had planned.",
+  "gain.w3": "He comes out of it with cattle and honor.",
+  "gain.w4": "He has saved his own skin.",
+  "gain.w5": "He needs the hornets for his bargain, and now he has them.",
+  "gain.w6": "He keeps what he wanted to keep.",
+  "gain.w7": "He is fed, and the innkeeper has a stone.",
+  "gain.w8": "He is safe through his trick.",
+  "gain.w9": "The house is hers now.",
+  "gain.w10": "He loses the meal and is ashamed.",
+  "gain.w11": "He gets his own trick back.",
+  "gain.w12": "The plan is ruined, and he looks foolish.",
+  "gain.w13": "The trick costs him his freedom.",
+  "gain.w14": "The voice gives it away, and it is driven off.",
+  "gain.w15": "The family pays for the trick.",
+  "gain.w16": "He has a bench and no ice cream, which he wanted most.",
+  "gain.w17": "The howl gives him away, and he must flee.",
+  "gain.w18": "His own trick makes him wet and easy to catch.",
+  "gain.w19": "So the Tsimshian tell it: the light is there for all.",
+  "gain.w20": "People have more daylight.",
+  "gain.w21": "From then on people have fire.",
+  "gain.w22": "Everybody has a share now.",
+  "gain.w23": "The whole village keeps its food.",
+  "gain.w24": "Forty people have their freedom.",
+  "gain.w25": "The village has water.",
+  "gain.w26": "Two countries have peace.",
+  "gain.w27": "The people in the valley have sun now.",
+  "rule": "Think of the four stories in the lesson: Anansi and the stories, Raven and the light, Hermes and the cattle, Loki and the wall. Is this so in all four, in some, or in none?",
+  "rule.a": "You can go through the four stories and none breaks it.",
+  "rule.s": "At least one story has it and at least one does not.",
+  "rule.n": "Not one of the four stories has it.",
+  "rule.w1": "The creatures, the chief, Apollo, and the builder.",
+  "rule.w2": "Spider, baby, newborn; and Loki against a giant.",
+  "rule.w3": "All four are told as he; that is so in these four, not everywhere.",
+  "rule.w4": "None of them wins by force.",
+  "rule.w5": "A sky god, a light in a box, gods on Olympus, giants.",
+  "rule.w6": "Voices carried all four before somebody wrote them down.",
+  "rule.w7": "Each of them gets through with it.",
+  "rule.w8": "The stories, the light, the cattle, his own safety.",
+  "rule.w9": "He catches, turns himself, drives cattle, lures a horse.",
+  "rule.w10": "Hermes is one, and Loki lives among the gods; Anansi is a spider, Raven a being of his own kind.",
+  "rule.w11": "Raven becomes a cedar leaf and then a child; Anansi needs no such change.",
+  "rule.w12": "Anansi brings what Nyame asks for; Raven simply flies off.",
+  "rule.w13": "Hermes is, and so is Raven for a while; Anansi and Loki are not.",
+  "rule.w14": "Light and stories; Hermes keeps his gain.",
+  "rule.w15": "Only with Hermes, who has made a lyre.",
+  "rule.w16": "Loki does: the gods blame him for the bargain.",
+  "rule.w17": "Raven and Hermes do; Anansi earns his prize by the four captures.",
+  "rule.w18": "Anansi’s wife Aso does; Hermes acts alone.",
+  "rule.w19": "Only in the story of Loki and the wall.",
+  "rule.w20": "None of the four does so.",
+  "rule.w21": "Not in these four; there are such figures elsewhere.",
+  "rule.w22": "Wit decides, not weapons.",
+  "rule.w23": "No first teller is known.",
+  "rule.w24": "Each of them goes on.",
+  "rule.w25": "Nobody sends or teaches him.",
+  "rule.w26": "Then it could not work.",
+  "rule.w27": "No story ends in this way.",
+  "rule.w28": "A warning would spoil the trick.",
+  "gain.w28": "He has the money, and the buyer has only a mirror.",
+  "gain.w29": "His own lie drives him off, hungry.",
+  "gain.w30": "The whole harbor can fish.",
+  "rule.w29": "Apollo is one; the python and the builder are not.",
+  "rule.w30": "Each works alone or with very little help."
+ }
+}

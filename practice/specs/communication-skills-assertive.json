@@ -1,0 +1,765 @@
+{
+ "topic": "communication-skills-assertive",
+ "learner": "self",
+ "understand": {
+  "three": "three ways to deal with a wish: hide it (passive), force it (aggressive), say it plainly and leave the other room (assertive)",
+  "sentence": "they are ways of speaking in one moment, not kinds of people",
+  "four": "a clear message can hold: what happened (a camera would show it), how it was for me, what I ask for",
+  "trap": "I feel that you are selfish is no feeling; it is a judgment with I feel in front",
+  "way": "plain does not mean loud or blunt; in many families and languages a softer or more indirect form is the clear and polite one",
+  "no": "asking plainly gives you no right to a yes",
+  "limit": "if somebody threatens or hurts you, or has power over you and uses it, a good sentence is not the tool: get away and tell a grown-up; staying silent to stay safe is wise and no fault"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells hiding, attacking and plain speech apart"
+  },
+  "piece": {
+   "claim": "recognize",
+   "does": "tells event, feeling, request and judgment apart"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "turns a hidden or an attacking line into a plain one"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "decides whether speaking up is the right tool"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-plain-for-rude": {
+   "looks": "takes a plain sentence for an attack",
+   "suggests": "may have learned that wishes are rude",
+   "next": "ask: is the other person put down anywhere in it?"
+  },
+  "takes-hiding-for-nice": {
+   "looks": "takes a hidden wish for a plain one",
+   "suggests": "may think that the other will guess",
+   "next": "ask: could a stranger tell from this line what the speaker wants?"
+  },
+  "takes-attack-for-honest": {
+   "looks": "takes an attack for plain speech",
+   "suggests": "may think that blunt is honest",
+   "next": "ask: does it speak about a thing or against a person?"
+  },
+  "is-fooled-by-i-feel": {
+   "looks": "takes a judgment for a feeling or a fact",
+   "suggests": "may go by the first words",
+   "next": "cross out “I feel that”; if a claim about the other person is left, it is a judgment"
+  },
+  "mixes-event-and-feeling": {
+   "looks": "mixes up what happened and how it was",
+   "suggests": "the two come together in life",
+   "next": "ask: could a camera show it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hidden-attack-or-plain",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "way",
+    "groups": {
+     "h": "passive: hides it",
+     "a": "aggressive: attacks the other person",
+     "p": "assertive: says it plainly"
+    },
+    "items": [
+     {
+      "t": "It is fine. Do whatever you want.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      }
+     },
+     {
+      "t": "Oh, I did not need that seat anyway.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      }
+     },
+     {
+      "t": "Somebody might be cold in here, I guess.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Forget that I said anything.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      }
+     },
+     {
+      "t": "I can wash up again. I am used to it.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      }
+     },
+     {
+      "t": "Never mind, it is not important.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      }
+     },
+     {
+      "t": "Nice that some people have time to rest.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "I suppose I can wait. Again.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      }
+     },
+     {
+      "t": "It does not matter what I would like.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      }
+     },
+     {
+      "t": "Well, if nobody else wants to say it, no, nothing.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      }
+     },
+     {
+      "t": "I just thought ... no, it is all right.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      }
+     },
+     {
+      "t": "You will know yourself what is missing here.",
+      "g": "h",
+      "e": {
+       "p": "takes-hiding-for-nice"
+      }
+     },
+     {
+      "t": "Give me that, you idiot.",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      }
+     },
+     {
+      "t": "You think of nobody but yourself.",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      }
+     },
+     {
+      "t": "Shut up and listen for once.",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      }
+     },
+     {
+      "t": "What is wrong with you?",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      }
+     },
+     {
+      "t": "Only a fool would plan it like that.",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      }
+     },
+     {
+      "t": "Move, or you will be sorry.",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      }
+     },
+     {
+      "t": "You are hopeless; I will do it myself.",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      }
+     },
+     {
+      "t": "Nobody asked for your opinion.",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      }
+     },
+     {
+      "t": "You always ruin everything.",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      }
+     },
+     {
+      "t": "Say no, and I tell everyone your secret.",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "That is the dumbest idea I have ever heard.",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      }
+     },
+     {
+      "t": "Even my little brother gets that, and you do not?",
+      "g": "a",
+      "e": {
+       "p": "takes-attack-for-honest"
+      }
+     },
+     {
+      "t": "I am cold. May I shut the window?",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      }
+     },
+     {
+      "t": "Please give the pen back; it is still in use.",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      }
+     },
+     {
+      "t": "Not this time; my bike stays with me.",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "I see it differently; I would begin with the map.",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      }
+     },
+     {
+      "t": "Ten more minutes, please, and then it is yours.",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      }
+     },
+     {
+      "t": "Please call me Sam, not Sammy.",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      }
+     },
+     {
+      "t": "That joke hurt me. Please do not tell it again.",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Friday does not work for me.",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      }
+     },
+     {
+      "t": "No, thank you.",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "I washed up twice; please take today.",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      }
+     },
+     {
+      "t": "Let me finish my sentence, please.",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      }
+     },
+     {
+      "t": "Stop. I do not like that.",
+      "g": "p",
+      "e": {
+       "a": "takes-plain-for-rude"
+      },
+      "w": "w7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "seen-felt-asked-or-judged",
+   "can": "piece",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "piece",
+    "groups": {
+     "s": "something a camera would show",
+     "f": "a feeling",
+     "r": "a request",
+     "j": "a judgment about the other"
+    },
+    "items": [
+     {
+      "t": "You came at 3:40; we had said three.",
+      "g": "s",
+      "e": {
+       "f": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "The bowl was empty when I got home.",
+      "g": "s",
+      "e": {
+       "f": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "You spoke while I was still speaking.",
+      "g": "s",
+      "e": {
+       "f": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "My jacket is on the floor.",
+      "g": "s",
+      "e": {
+       "f": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "You have borrowed it three times this month.",
+      "g": "s",
+      "e": {
+       "f": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "Yesterday you told Ben what I had told you.",
+      "g": "s",
+      "e": {
+       "f": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "There are two chairs and three of us.",
+      "g": "s",
+      "e": {
+       "f": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "The music was on until midnight.",
+      "g": "s",
+      "e": {
+       "f": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "My name was not on the list.",
+      "g": "s",
+      "e": {
+       "f": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "I was embarrassed.",
+      "g": "f",
+      "e": {
+       "s": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "I am worried about tomorrow.",
+      "g": "f",
+      "e": {
+       "s": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "That made me sad.",
+      "g": "f",
+      "e": {
+       "s": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "Anger, for a whole hour.",
+      "g": "f",
+      "e": {
+       "s": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "It hurt me.",
+      "g": "f",
+      "e": {
+       "s": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "I am disappointed.",
+      "g": "f",
+      "e": {
+       "s": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "I get nervous before such talks.",
+      "g": "f",
+      "e": {
+       "s": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "I felt alone.",
+      "g": "f",
+      "e": {
+       "s": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "What a relief for me that you ask.",
+      "g": "f",
+      "e": {
+       "s": "mixes-event-and-feeling"
+      }
+     },
+     {
+      "t": "Please knock before you come in.",
+      "g": "r"
+     },
+     {
+      "t": "Could you turn it down after ten?",
+      "g": "r"
+     },
+     {
+      "t": "I would like to have it back by Friday.",
+      "g": "r"
+     },
+     {
+      "t": "Please ask me first.",
+      "g": "r"
+     },
+     {
+      "t": "Let me finish, please.",
+      "g": "r"
+     },
+     {
+      "t": "Can we take turns with the chair?",
+      "g": "r"
+     },
+     {
+      "t": "Please put me on the list.",
+      "g": "r"
+     },
+     {
+      "t": "Will you tell Ben that it was private?",
+      "g": "r"
+     },
+     {
+      "t": "Please tell me if you will be late.",
+      "g": "r"
+     },
+     {
+      "t": "I feel that you are selfish.",
+      "g": "j",
+      "e": {
+       "s": "is-fooled-by-i-feel",
+       "f": "is-fooled-by-i-feel",
+       "r": "is-fooled-by-i-feel"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You do it on purpose.",
+      "g": "j",
+      "e": {
+       "s": "is-fooled-by-i-feel",
+       "f": "is-fooled-by-i-feel",
+       "r": "is-fooled-by-i-feel"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You do not care about me at all.",
+      "g": "j",
+      "e": {
+       "s": "is-fooled-by-i-feel",
+       "f": "is-fooled-by-i-feel",
+       "r": "is-fooled-by-i-feel"
+      }
+     },
+     {
+      "t": "You are so lazy.",
+      "g": "j",
+      "e": {
+       "s": "is-fooled-by-i-feel",
+       "f": "is-fooled-by-i-feel",
+       "r": "is-fooled-by-i-feel"
+      }
+     },
+     {
+      "t": "I feel like you think I am stupid.",
+      "g": "j",
+      "e": {
+       "s": "is-fooled-by-i-feel",
+       "f": "is-fooled-by-i-feel",
+       "r": "is-fooled-by-i-feel"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "You only want to annoy me.",
+      "g": "j",
+      "e": {
+       "s": "is-fooled-by-i-feel",
+       "f": "is-fooled-by-i-feel",
+       "r": "is-fooled-by-i-feel"
+      }
+     },
+     {
+      "t": "That is typical of you.",
+      "g": "j",
+      "e": {
+       "s": "is-fooled-by-i-feel",
+       "f": "is-fooled-by-i-feel",
+       "r": "is-fooled-by-i-feel"
+      }
+     },
+     {
+      "t": "You never listen.",
+      "g": "j",
+      "e": {
+       "s": "is-fooled-by-i-feel",
+       "f": "is-fooled-by-i-feel",
+       "r": "is-fooled-by-i-feel"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You just want to show off.",
+      "g": "j",
+      "e": {
+       "s": "is-fooled-by-i-feel",
+       "f": "is-fooled-by-i-feel",
+       "r": "is-fooled-by-i-feel"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-what-is-meant",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“You always hog the computer!”",
+      "one": "You have had it since four. I need it for my homework. Could I have it at five?"
+     },
+     {
+      "l": "“No, no, take it. I will manage without a jacket.”",
+      "one": "I need my jacket today. Please bring it back at noon."
+     },
+     {
+      "l": "“I feel that you do not want me in the group.”",
+      "one": "You met yesterday, and nobody told me. That hurt. Please write to me too next time."
+     },
+     {
+      "l": "“Some people here never help.”",
+      "one": "I have cleared the table since Monday. Lee, would you do it today?"
+     }
+    ]
+   },
+   "materials": "none; paper if you like",
+   "setup": "somebody says: {l}",
+   "ask": "find out what this person wants; there may be several answers | say it plainly in two or three short sentences: what happened, how it was, what you ask for; not all three are always needed | one way: “{one}” | now say it again as it would sound polite in your family or language; it may be softer or come in a roundabout way | does the other still know what is wanted? then it is clear | last, answer as the other person: no, that does not suit me; what now?",
+   "watch": [
+    {
+     "see": "a stranger could tell from your line what is wanted",
+     "means": "it is plain",
+     "next": "next, take away one sentence; does it still work?"
+    },
+    {
+     "see": "always, never or typical slipped in",
+     "means": "the judge is back",
+     "next": "next, put a number or a day in its place"
+    },
+    {
+     "see": "your line is longer than the quarrel",
+     "means": "explaining can hide the wish again",
+     "next": "next, begin with the request"
+    },
+    {
+     "see": "you think that a plain wish must be granted",
+     "means": "asking is your part; the answer is theirs",
+     "next": "next, practice a second step: when would suit you? or: all right, then not"
+    }
+   ],
+   "safety": "invented lines; you need not say them to a real person"
+  },
+  {
+   "id": "is-a-sentence-the-right-tool",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Ana’s friend forgets every time to give her pen back.",
+      "a": "say it plainly; little can go wrong"
+     },
+     {
+      "c": "Older boys push Raj against the wall and want his money.",
+      "a": "get away, give what they want if he must, and tell a grown-up at once; no sentence has to win here"
+     },
+     {
+      "c": "Mei’s teacher says her name wrong every day.",
+      "a": "say it, or write a note, or take a friend along; more than one way is good"
+     },
+     {
+      "c": "Somebody at home shouts for hours, and it gets worse when Omar answers.",
+      "a": "staying quiet to stay safe is wise; tell a grown-up outside; it is not his job to find the right words"
+     },
+     {
+      "c": "Kim is asked to a party and does not want to go.",
+      "a": "no, thank you is enough; she may give a reason, and need not"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "an invented case: {c}",
+   "ask": "choose: say it plainly; say it with somebody beside me or in writing; let it go; get away and tell a grown-up | give a reason: what could happen? who has more power? | one answer: {a} | argue against yourself: when would your choice be wrong? | last, finish: speaking up is a good tool when ..., and the wrong tool when ...",
+   "watch": [
+    {
+     "see": "you asked about danger and power before you looked for words",
+     "means": "that is the right order",
+     "next": "next, change one detail of the case so that your answer changes"
+    },
+    {
+     "see": "you found a perfect sentence for every case",
+     "means": "some cases do not need a sentence",
+     "next": "next, look at the case with the wall again"
+    },
+    {
+     "see": "you think that somebody who stays silent has failed",
+     "means": "silence can be a way to stay safe",
+     "next": "next, say who else has the job of stopping it"
+    },
+    {
+     "see": "this makes you think of somebody who hurts, threatens or touches you, at home or anywhere",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented cases; nobody has to face a person who hurts them"
+  }
+ ],
+ "left_out": {
+  "which style you are": "no type test: people speak in all three ways",
+  "setting limits about touch": "personal-boundaries has it",
+  "whole quarrels": "conflict-resolution-skills follows"
+ },
+ "sources": [
+  "https://www.mayoclinic.org/healthy-lifestyle/stress-management/in-depth/assertive/art-20044644 (page refused the fetch; not read)",
+  "https://www.childhelphotline.org/",
+  "the three ways of speaking and the message in parts: from memory, common teaching"
+ ],
+ "lines": {
+  "way": "how does this sentence deal with the speaker’s wish?",
+  "way.h": "the other has to guess what the speaker wants",
+  "way.w1": "the other has to guess what the speaker wants | the speaker is cold and does not say so; in some families this would be understood at once",
+  "way.w2": "the other has to guess what the speaker wants | it stings, and still does not say what is wanted",
+  "way.a": "it goes against a person, not about a thing",
+  "way.w3": "it goes against a person, not about a thing | the wish is clear, but it comes with a threat",
+  "way.p": "the wish or the limit is clear, and nobody is put down",
+  "way.w4": "the wish or the limit is clear, and nobody is put down | a no with nobody put down",
+  "way.w5": "the wish or the limit is clear, and nobody is put down | it names the joke, not the person",
+  "way.w6": "the wish or the limit is clear, and nobody is put down | short and complete",
+  "way.w7": "the wish or the limit is clear, and nobody is put down | firm is not the same as rude",
+  "piece": "one piece of a message. what is it?",
+  "piece.s": "anybody who was there could agree on it",
+  "piece.f": "it tells how it is for the speaker; nobody can say that it is wrong",
+  "piece.r": "it says what the other could do; the answer may still be no",
+  "piece.j": "it says what the other is or means; most people defend themselves then",
+  "piece.w1": "it says what the other is or means; most people defend themselves then | I feel stands in front, but the rest says what the other is",
+  "piece.w2": "it says what the other is or means; most people defend themselves then | nobody can see a purpose; it is a guess",
+  "piece.w3": "it says what the other is or means; most people defend themselves then | it says what the other thinks, not what the speaker feels",
+  "piece.w4": "it says what the other is or means; most people defend themselves then | never turns one moment into what the other is like"
+ }
+}

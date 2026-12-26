@@ -1,0 +1,892 @@
+{
+ "topic": "file-management-and-organization",
+ "learner": "self",
+ "understand": {
+  "home": "each file has one obvious home: the folder where you would look first",
+  "group": "one level of a tree sorts by one question: by subject, or by year, not both mixed",
+  "few": "some folders with some files each; too many levels hide as well as none",
+  "clean": "cleaning up means deciding: keep, put away, or delete; look before you delete, and only touch what is yours",
+  "why": "the computer finds a file anywhere; the order is for people: finding, sharing and copying a whole topic"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "tells a harmless cleaning step from one that needs a look or loses something"
+  },
+  "tree": {
+   "claim": "transfer",
+   "does": "finds the home of a file and the fault in a tree"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "builds a small tree and tests it"
+  },
+  "mix": {
+   "claim": "explain",
+   "does": "shows why two sorting questions on one level clash"
+  }
+ },
+ "errors": {
+  "afraid-of-moving": {
+   "looks": "thinks a harmless step loses something",
+   "suggests": "moving, copying and new folders delete nothing",
+   "next": "ask: is the file still there afterward, and where?"
+  },
+  "skips-the-look": {
+   "looks": "does not see that a look is needed first",
+   "suggests": "the name alone does not say what is inside",
+   "next": "ask: how do you know what is in it?"
+  },
+  "deletes-too-fast": {
+   "looks": "calls a losing step harmless",
+   "suggests": "may think of the trash or of a copy that nobody has checked",
+   "next": "ask: where is the second one, and have you opened it?"
+  },
+  "any-place-will-do": {
+   "looks": "takes the first folder that is not wrong",
+   "suggests": "a file can fit loosely in many places",
+   "next": "ask: where would you look first in a year?"
+  },
+  "makes-a-box-for-everything": {
+   "looks": "makes a new folder for a single file, or one called Misc",
+   "suggests": "boxes for all and boxes for one both hide things",
+   "next": "ask: what else will come into it?"
+  },
+  "sorts-by-kind-only": {
+   "looks": "sorts by the kind of file instead of by the topic",
+   "suggests": "then the parts of one project lie in three places",
+   "next": "ask: what will you need together?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "harmless-look-or-lost",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "groups": {
+     "h": "harmless: nothing is lost",
+     "c": "look first: you cannot know yet",
+     "l": "something is lost"
+    },
+    "items": [
+     {
+      "t": "You move the essay from the desktop to the folder School.",
+      "g": "h",
+      "e": {
+       "c": "afraid-of-moving",
+       "l": "afraid-of-moving"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You make a new, empty folder called Trips.",
+      "g": "h",
+      "e": {
+       "c": "afraid-of-moving",
+       "l": "afraid-of-moving"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You copy all photos of May to a USB drive.",
+      "g": "h",
+      "e": {
+       "c": "afraid-of-moving",
+       "l": "afraid-of-moving"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "You rename scan3.pdf to 2027-02_club-form.pdf.",
+      "g": "h",
+      "e": {
+       "c": "afraid-of-moving",
+       "l": "afraid-of-moving"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You put the finished project into a folder called Archive.",
+      "g": "h",
+      "e": {
+       "c": "afraid-of-moving",
+       "l": "afraid-of-moving"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You sort the list by date instead of by name.",
+      "g": "h",
+      "e": {
+       "c": "afraid-of-moving",
+       "l": "afraid-of-moving"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You drag three folders into one new folder.",
+      "g": "h",
+      "e": {
+       "c": "afraid-of-moving",
+       "l": "afraid-of-moving"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You search for all files with the word plan in the name.",
+      "g": "h",
+      "e": {
+       "c": "afraid-of-moving",
+       "l": "afraid-of-moving"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "You open an old file, read it and close it without changing anything.",
+      "g": "h",
+      "e": {
+       "c": "afraid-of-moving",
+       "l": "afraid-of-moving"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You move a photo from Pictures/2025 to Pictures/2025/Lake.",
+      "g": "h",
+      "e": {
+       "c": "afraid-of-moving",
+       "l": "afraid-of-moving"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "You give the folder New the name 2026-garden.",
+      "g": "h",
+      "e": {
+       "c": "afraid-of-moving",
+       "l": "afraid-of-moving"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Two files are called essay.docx and essay (1).docx. You want to delete the second one.",
+      "g": "c",
+      "e": {
+       "h": "skips-the-look",
+       "l": "skips-the-look"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A file is called old.txt. You want to delete it.",
+      "g": "c",
+      "e": {
+       "h": "skips-the-look",
+       "l": "skips-the-look"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "You find a file that you do not know in your folder. You want to delete it.",
+      "g": "c",
+      "e": {
+       "h": "skips-the-look",
+       "l": "skips-the-look"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Two photos look alike in the small picture. You want to keep only one.",
+      "g": "c",
+      "e": {
+       "h": "skips-the-look",
+       "l": "skips-the-look"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A folder is called copy of project. You want to delete it.",
+      "g": "c",
+      "e": {
+       "h": "skips-the-look",
+       "l": "skips-the-look"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The folder Archive is large. You want to throw away what is older than two years.",
+      "g": "c",
+      "e": {
+       "h": "skips-the-look",
+       "l": "skips-the-look"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A file has not been opened for a year. You want to delete it.",
+      "g": "c",
+      "e": {
+       "h": "skips-the-look",
+       "l": "skips-the-look"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A friend says: “You can delete all files that end in 2.”",
+      "g": "c",
+      "e": {
+       "h": "skips-the-look",
+       "l": "skips-the-look"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Your brother’s files lie in the same folder. You want to tidy them too.",
+      "g": "c",
+      "e": {
+       "h": "skips-the-look",
+       "l": "skips-the-look"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The program says: “40 duplicates found. Remove?”",
+      "g": "c",
+      "e": {
+       "h": "skips-the-look",
+       "l": "skips-the-look"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "You think your essay is also on the USB drive. You want to delete the one on the laptop.",
+      "g": "c",
+      "e": {
+       "h": "skips-the-look",
+       "l": "skips-the-look"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "You empty the trash. The only copy of your drum recording lies in it.",
+      "g": "l",
+      "e": {
+       "h": "deletes-too-fast",
+       "c": "deletes-too-fast"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "You save an empty page under the name of your finished story, and there is no older version.",
+      "g": "l",
+      "e": {
+       "h": "deletes-too-fast",
+       "c": "deletes-too-fast"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "You delete a folder with its 30 files and empty the trash at once. There is no copy.",
+      "g": "l",
+      "e": {
+       "h": "deletes-too-fast",
+       "c": "deletes-too-fast"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "You replace the file song.txt with another song.txt. The first one was nowhere else.",
+      "g": "l",
+      "e": {
+       "h": "deletes-too-fast",
+       "c": "deletes-too-fast"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "You wipe a USB drive that held the only photos of a trip.",
+      "g": "l",
+      "e": {
+       "h": "deletes-too-fast",
+       "c": "deletes-too-fast"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You cut a page out of a text, copy something else and save. There is no older version.",
+      "g": "l",
+      "e": {
+       "h": "deletes-too-fast",
+       "c": "deletes-too-fast"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "You delete the original drawing and keep only the small preview.",
+      "g": "l",
+      "e": {
+       "h": "deletes-too-fast",
+       "c": "deletes-too-fast"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "You save a layered drawing as a flat picture and delete the drawing file.",
+      "g": "l",
+      "e": {
+       "h": "deletes-too-fast",
+       "c": "deletes-too-fast"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "You turn a table into a picture of the table and delete the table.",
+      "g": "l",
+      "e": {
+       "h": "deletes-too-fast",
+       "c": "deletes-too-fast"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "You put a newer list over an older one. The older one had two names that the newer one lacks, and there is no copy.",
+      "g": "l",
+      "e": {
+       "h": "deletes-too-fast",
+       "c": "deletes-too-fast"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-its-home",
+   "can": "tree",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "home",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Folders: School/Biology, School/History, Music, Photos. File: notes on the heart.",
+      "a": "School/Biology",
+      "no": {
+       "School": "any-place-will-do",
+       "a new folder Heart, beside Music": "makes-a-box-for-everything"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Folders: Pictures, Texts, Sounds. Your film project has a script, twelve photos and a song.",
+      "a": "one project lies in three places",
+      "no": {
+       "photos are too large for a folder": "any-place-will-do",
+       "a script is not a text": "sorts-by-kind-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Your film project has a script, twelve photos and a song. You often work on it.",
+      "a": "Film-project, with all three in it",
+      "no": {
+       "Pictures, Texts and Sounds, one kind in each": "sorts-by-kind-only",
+       "three folders on the desktop": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Top folders: School, 2026, Photos, Important.",
+      "a": "it fits into all four",
+      "no": {
+       "it fits into none": "any-place-will-do",
+       "the names are too short": "makes-a-box-for-everything"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Tree: School / Year 7 / Term 1 / Math / Homework / Week 3 / Monday / one file.",
+      "a": "fewer levels",
+      "no": {
+       "one more level for the hour": "makes-a-box-for-everything",
+       "nothing, deeper is always better": "makes-a-box-for-everything"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A folder called Misc holds 340 of your 400 files.",
+      "a": "the other folders do not fit what you have",
+      "no": {
+       "Misc is a good name": "makes-a-box-for-everything",
+       "you have too few files": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You run a club. Files: list of members, plan for June, plan for July, poster June, poster July.",
+      "a": "June, July, Members",
+      "no": {
+       "Plans, Posters, Lists": "sorts-by-kind-only",
+       "one folder for each of the five files": "makes-a-box-for-everything"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You run a club. Files: list of members, twelve plans, twelve posters. A printer needs all posters at once each year.",
+      "a": "Posters",
+      "no": {
+       "June": "any-place-will-do",
+       "Members": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A file: receipt for the bicycle. Folders: Bicycle, Receipts.",
+      "a": "in one of them, always the same way",
+      "no": {
+       "one copy in each, both changed later": "any-place-will-do",
+       "on the desktop until it breaks": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Folder Recipes: 6 files. You want folders for soup, cake, bread, salad, tea and eggs.",
+      "a": "not yet: six files can be seen at a glance",
+      "no": {
+       "yes, each file should have its folder": "makes-a-box-for-everything",
+       "yes, or the files get lost": "makes-a-box-for-everything"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Folder Recipes: 260 files, no folders.",
+      "a": "five or six groups",
+      "no": {
+       "a second folder called Recipes 2": "makes-a-box-for-everything",
+       "260 folders with one recipe in each": "makes-a-box-for-everything"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mara keeps all files in one place and uses search. She must hand all files of the garden project to a partner.",
+      "a": "a folder that holds just these",
+      "no": {
+       "a faster computer": "any-place-will-do",
+       "longer file names in capitals": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Mara looks for a file. She remembers a rare word in its name, but not the folder.",
+      "a": "search",
+      "no": {
+       "opening each folder in turn": "any-place-will-do",
+       "making new folders": "makes-a-box-for-everything"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You finished the volcano project. You will hardly need it, but you want to keep it.",
+      "a": "Archive/2026-volcano",
+      "no": {
+       "the trash, for safety": "any-place-will-do",
+       "it stays in the middle of the desktop": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "On a shared school computer your files lie on the desktop. The next class uses it too.",
+      "a": "others can see, change or delete them",
+      "no": {
+       "the desktop has too few colors": "any-place-will-do",
+       "nothing, the desktop belongs to you": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Folders: Trips, Trip photos, Holiday, Vacation 2025.",
+      "a": "four names for almost one thing",
+      "no": {
+       "too few folders": "makes-a-box-for-everything",
+       "the names are in the wrong order": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Each month you copy the folder School to a drive. Your essay lies in Downloads.",
+      "a": "it is not on the drive",
+      "no": {
+       "it was copied with the rest": "any-place-will-do",
+       "it moves into School by itself": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Folder Songs: a.mp3, b.mp3, new.mp3, new2.mp3, final.mp3.",
+      "a": "better names",
+      "no": {
+       "a folder for each letter": "makes-a-box-for-everything",
+       "putting them on the desktop": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "On a phone, an app shows Photos, Downloads, Documents and Recents.",
+      "a": "Recents",
+      "no": {
+       "Downloads": "any-place-will-do",
+       "Documents": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two people share one tree. Ola looks for the map under Trip, Finn under Maps.",
+      "a": "agree on one rule",
+      "no": {
+       "each make a tree of their own and copy all changes over": "makes-a-box-for-everything",
+       "leave it to search": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Folder School: Math, History, Math old, Math new, Test.",
+      "a": "School/History",
+      "no": {
+       "School/Test": "sorts-by-kind-only",
+       "School/Math new": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You sort 300 files. You have ten minutes a day.",
+      "a": "with the folder you use most",
+      "no": {
+       "with the oldest files of all": "any-place-will-do",
+       "with an empty tree of fifty folders": "makes-a-box-for-everything"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A tree has Year first: 2024, 2025, 2026, each with School and Photos.",
+      "a": "you must look into each year",
+      "no": {
+       "the poem is lost": "any-place-will-do",
+       "only the photos can be found": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A tree has Topic first: Poems, Photos, Bicycle. You know that it was a poem.",
+      "a": "one",
+      "no": {
+       "three, just to be sure": "any-place-will-do",
+       "none, topics cannot be found": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Jo’s rule: “A file goes home on the day it is made.”",
+      "a": "a pile that nobody knows any more",
+      "no": {
+       "files that are too large": "any-place-will-do",
+       "typing mistakes in the text": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Folder Bicycle: receipt.pdf, map.jpg, repair.txt. A new file: song-about-rain.mp3.",
+      "a": "no",
+      "no": {
+       "yes, there is still room in it": "any-place-will-do",
+       "yes, you can hear it on the bicycle": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The program asks: “A file with this name already exists. Replace, or keep both?”",
+      "a": "keep both, then compare",
+      "no": {
+       "Replace, the new one is always better": "any-place-will-do",
+       "Replace, and look afterward": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Folder Letters holds 45 letters from 2019 to 2026 with the date in front of each name.",
+      "a": "no, the names sort them already",
+      "no": {
+       "yes, a list may not mix years": "makes-a-box-for-everything",
+       "yes, and one for each month and week": "makes-a-box-for-everything"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You build a tree for a friend’s files without asking.",
+      "a": "your friend looks in other places first",
+      "no": {
+       "the files become smaller": "any-place-will-do",
+       "a tree works only for its maker’s computer": "any-place-will-do"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Folder A in folder B, folder B in folder C, and in each only the next folder. The file lies in A.",
+      "a": "only more clicks",
+      "no": {
+       "more safety for the file": "makes-a-box-for-everything",
+       "more room on the drive": "makes-a-box-for-everything"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-tree-of-slips",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "somebody who plays in a band",
+      "f": "song texts, two recordings, a list of who has which drum, a poster, dates of concerts, a photo of the band, a receipt for strings, notes from a rehearsal",
+      "q": "the poster of the last concert; all that the new singer needs; the receipt"
+     },
+     {
+      "w": "somebody who cares for a garden with neighbors",
+      "f": "a plan of the beds, a watering list, photos from May and June, a list of seeds, a letter to the town, a recipe for soup, a receipt for a hose, minutes of a meeting",
+      "q": "who waters on Sunday; what stood in the letter; all from June"
+     },
+     {
+      "w": "somebody who does a school project on bridges",
+      "f": "a first and a second draft, five photos, a list of books, a drawing, a film, notes from a talk with an engineer, the task, a feedback sheet",
+      "q": "the newest draft; the source of a photo; what the teacher asked for"
+     },
+     {
+      "w": "somebody who collects family recipes",
+      "f": "cakes, soups, a scan of an old card, a recording of a grandmother, photos of dishes, a shopping list, a menu for a feast, a list of who is allergic to what",
+      "q": "the soup from the old card; the allergy list, fast; everything for the feast"
+     }
+    ]
+   },
+   "materials": "about 15 small slips of paper, pencil",
+   "setup": "for: {w} | write each file on a slip of its own: {f} | make up some more until you have twelve to fifteen",
+   "ask": "lay them in groups, without thinking of a computer | give each group a name: that is a folder | is one group too large to look over? split it. does one hold a single slip? put it with another | test: find these with your finger: {q} | with a partner: they search, you keep still | where did the finger go to the wrong heap first? rename or move | say the question that sorts your top level: by topic, by time, by person?",
+   "watch": [
+    {
+     "see": "groups by kind: photos, texts, sounds",
+     "means": "it works until you need one topic whole",
+     "next": "try the test with: all that the new person needs"
+    },
+    {
+     "see": "a heap called Other",
+     "means": "one small one is fine",
+     "next": "if it grows, look for a group in it"
+    },
+    {
+     "see": "one slip fits into two groups",
+     "means": "normal",
+     "next": "make a rule and write it down: receipts always go with the thing"
+    },
+    {
+     "see": "the tree looks different from what a friend would do",
+     "means": "there is no single right tree",
+     "next": "only the test counts: is it found at the first try?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-questions-on-one-level",
+   "can": "mix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "School, 2026, Photos, Important",
+      "a": "a photo from a school trip in 2026",
+      "m": "topic, year, kind, rank"
+     },
+     {
+      "t": "Math, Homework, Tests, History",
+      "a": "a history test",
+      "m": "subject and kind"
+     },
+     {
+      "t": "Trips, Summer, From Dad, Films",
+      "a": "a film that Dad made on a summer trip",
+      "m": "topic, season, person, kind"
+     },
+     {
+      "t": "Recipes, To do, Grandma, Christmas",
+      "a": "Grandma’s recipe for a feast that you still want to try",
+      "m": "kind, state, person, occasion"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "top folders: {t} | file: {a}",
+   "ask": "in how many of the four could the file lie? say why for each | which question does each folder answer? compare: {m} | choose one question for the top level and write four folders that all answer it | put the file in again: is there only one place now? | find a file that has two places in your new tree as well: every tree has one | what rule would settle it?",
+   "watch": [
+    {
+     "see": "says: put a copy in each",
+     "means": "then a change in one is missing in the others",
+     "next": "ask which copy is the valid one next month"
+    },
+    {
+     "see": "the new tree has one question and still a clash",
+     "means": "true for every tree",
+     "next": "add a rule, not a folder"
+    },
+    {
+     "see": "keeps Important",
+     "means": "what is important changes from week to week",
+     "next": "ask where it goes when it is no longer important"
+    },
+    {
+     "see": "finds that both questions are useful",
+     "means": "good: one on the top, the other one level below",
+     "next": "try both orders and say which one you would remember"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names for files": "file-naming-and-organization-practices",
+  "folders and paths": "file-system-basics",
+  "photos": "photo-and-video-organization",
+  "copies against loss": "backup-and-data-protection"
+ },
+ "jobs": {
+  "counterexample": "two-questions-on-one-level: a file with two places in any tree",
+  "find the error": "where-is-its-home",
+  "new use": "where-is-its-home",
+  "produce": "a-tree-of-slips"
+ },
+ "sources": [
+  "https://datamanagement.hms.harvard.edu/plan-design/file-naming-conventions",
+  "https://support.google.com/chrome/answer/95759?hl=en&co=GENIE.Platform%3DDesktop"
+ ],
+ "lines": {
+  "step": "you clean up your own folders. what is this step?",
+  "step.h": "every file is still there afterward",
+  "step.c": "the name or the date alone does not say enough",
+  "step.l": "nothing brings it back unless there is another copy",
+  "step.w1": "moving changes the place, not the text",
+  "step.w2": "an empty folder takes nothing away",
+  "step.w3": "copying leaves the first ones where they are",
+  "step.w4": "a new name, the same content",
+  "step.w5": "it only stands farther away",
+  "step.w6": "sorting changes what you see, not the files",
+  "step.w7": "they lie one level deeper",
+  "step.w8": "searching only shows them",
+  "step.w9": "reading changes nothing in it",
+  "step.w10": "one level deeper, still there",
+  "step.w11": "the files inside do not change",
+  "step.w12": "the (1) only says that the name was taken; the text may be newer",
+  "step.w13": "old is what somebody thought once",
+  "step.w14": "find out what it is and whether a program or a person needs it",
+  "step.w15": "one may be sharper or larger",
+  "step.w16": "it may hold changes that the project lacks",
+  "step.w17": "age does not say whether you need it",
+  "step.w18": "papers are often needed after a long time",
+  "step.w19": "your friend does not know what is in them",
+  "step.w20": "they are not yours: ask",
+  "step.w21": "look at a few pairs before you trust it",
+  "step.w22": "open the one on the drive before you decide",
+  "step.w23": "the trash was its last place",
+  "step.w24": "the new content has taken the place of the old one",
+  "step.w25": "a folder goes with all that is in it",
+  "step.w26": "Replace writes over it",
+  "step.w27": "to wipe means to delete all",
+  "step.w28": "the cut page was only in the clipboard, and that has been overwritten",
+  "step.w29": "the fine detail is not in the preview",
+  "step.w30": "the layers are gone; only the look is left",
+  "step.w31": "you can still read it, but the program can no longer calculate with it",
+  "step.w32": "the two names went with the older list",
+  "home.i1": "where would you look first in a year?",
+  "home.i1.why": "the most exact folder that fits",
+  "home.i2": "what is the trouble?",
+  "home.i2.why": "sorted by kind, what belongs together is torn apart",
+  "home.i3": "which tree helps most?",
+  "home.i3.why": "what you need together lies together",
+  "home.i4": "why is it hard to file a school photo from 2026?",
+  "home.i4.why": "subject, year, kind and rank are four different questions on one level",
+  "home.i5": "what would you change?",
+  "home.i5.why": "seven steps for one file; Math with good file names would do",
+  "home.i6": "what does that show?",
+  "home.i6.why": "look into it: which three groups come up most? make folders for them",
+  "home.i7": "you always need the plan and poster of one month together. which folders?",
+  "home.i7.why": "what is used together decides",
+  "home.i8": "for that day, which folder is handy?",
+  "home.i8.why": "another use asks for another order; no tree is best for everything",
+  "home.i9": "the shop wants the receipt if the bicycle breaks. where?",
+  "home.i9.why": "both can be right; what counts is that you do it alike each time",
+  "home.i10": "is it worth it?",
+  "home.i10.why": "make folders when a list gets too long to look over",
+  "home.i11": "what helps first?",
+  "home.i11.why": "some groups that you would name yourself: soup, bread, cake",
+  "home.i12": "what does she lack?",
+  "home.i12.why": "search finds one file by its name; it does not know what belongs to a project",
+  "home.i13": "what is fastest?",
+  "home.i13.why": "order and search help each other",
+  "home.i14": "where to?",
+  "home.i14.why": "out of the way, and still to be found",
+  "home.i15": "what is wrong with this home?",
+  "home.i15.why": "use the place that your school gives you",
+  "home.i16": "what is the trouble?",
+  "home.i16.why": "choose one word and put the four together",
+  "home.i17": "the laptop breaks. what about the essay?",
+  "home.i17.why": "a copy of a folder holds only what is in it",
+  "home.i18": "what would help more than new folders?",
+  "home.i18.why": "a folder says roughly what is in it; the name says which one",
+  "home.i19": "which of them is only a view and not a home?",
+  "home.i19.why": "Recents lists what you opened last; tomorrow others stand there",
+  "home.i20": "what should they do?",
+  "home.i20.why": "a rule that both know is better than the finest tree",
+  "home.i21": "the test is on history. where does it belong?",
+  "home.i21.why": "Math and History sort by subject; Test sorts by kind",
+  "home.i22": "where would you begin?",
+  "home.i22.why": "there you gain something from the first day",
+  "home.i23": "you look for a poem and have forgotten the year. what now?",
+  "home.i23.why": "year first helps only if you remember the year",
+  "home.i24": "how many top folders do you open?",
+  "home.i24.why": "you remember what it was more easily than when it was",
+  "home.i25": "what does that prevent?",
+  "home.i25.why": "today you know what scan7 is; in a month you do not",
+  "home.i26": "does it belong there?",
+  "home.i26.why": "ask where you would look first for the song",
+  "home.i27": "you do not know which one is newer. what do you choose?",
+  "home.i27.why": "after Replace there is nothing left to compare",
+  "home.i28": "do you need a folder for each year?",
+  "home.i28.why": "good names can take the place of folders",
+  "home.i29": "what is likely to go wrong?",
+  "home.i29.why": "a home is obvious to somebody; ask that person",
+  "home.i30": "what does this tree give you?",
+  "home.i30.why": "a level that sorts nothing can go"
+ }
+}

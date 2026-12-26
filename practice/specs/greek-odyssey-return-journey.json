@@ -1,0 +1,694 @@
+{
+ "topic": "greek-odyssey-return-journey",
+ "learner": "self",
+ "jobs": {
+  "what-got-them-on": "tell what helps and what harms, on new scenes",
+  "told-or-happened": "order of events against order of telling",
+  "the-other-side": "argue from another view",
+  "your-own-return": "produce: plan a story that starts near the end"
+ },
+ "understand": {
+  "plot": "Odysseus needs ten years to get home from Troy to Ithaca; at home his wife Penelope and his son Telemachus are beset by suitors",
+  "order": "the poem does not tell the events in order: it begins near the end, and Odysseus tells the older adventures himself at a feast",
+  "means": "he gets on by cunning, by self-control and by the help of others; pride and disobedience cost years",
+  "home": "coming home is more than arriving: he has to be recognized, by one after another",
+  "voice": "the poem comes from a tradition of singing and is called Homer’s; who Homer was, nobody knows"
+ },
+ "can": {
+  "means": {
+   "claim": "recognize",
+   "does": "tells what moves the journey on and what holds it back"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "tells the order of events from the order in which a story is told"
+  },
+  "view": {
+   "claim": "explain",
+   "does": "tells an event from the view of somebody who is not the hero"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "plans a story that begins near the end"
+  }
+ },
+ "errors": {
+  "sees-cunning": {
+   "looks": "sees a trick",
+   "suggests": "somebody may be clever without a trick being used",
+   "next": "ask: is anybody deceived or outwitted here?"
+  },
+  "sees-self-control": {
+   "looks": "sees self-control",
+   "suggests": "it is hard, but is a wish held back?",
+   "next": "ask: what would he like to do and does not do?"
+  },
+  "sees-help": {
+   "looks": "sees help from others",
+   "suggests": "others may be there without helping",
+   "next": "ask: who gives something that he could not get alone?"
+  },
+  "sees-own-mistake": {
+   "looks": "sees a mistake of his own or of the crew",
+   "suggests": "things may go wrong without anybody’s fault",
+   "next": "ask: what could they have done otherwise?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in the opposite order",
+   "suggests": "may read the question as from last to first",
+   "next": "say which step could not happen without the other two"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may know the parts but not the link between them",
+   "next": "ask of each pair: which one makes the other possible?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-got-them-on",
+   "can": "means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "means",
+    "groups": {
+     "c": "a trick",
+     "s": "self-control",
+     "h": "help from others",
+     "m": "a mistake of their own"
+    },
+    "items": [
+     {
+      "t": "Odysseus tells the giant that his name is Noman, so the giant cries that “Noman” is hurting him.",
+      "g": "c",
+      "e": {
+       "s": "sees-self-control",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The men hang under the bellies of the sheep, and the blind giant strokes only their backs.",
+      "g": "c",
+      "e": {
+       "s": "sees-self-control",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "By day Penelope weaves, by night she undoes it: the suitors must wait until the cloth is done.",
+      "g": "c",
+      "e": {
+       "s": "sees-self-control",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The best soldiers of the Greeks sit inside a wooden horse that looks like a gift.",
+      "g": "c",
+      "e": {
+       "s": "sees-self-control",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "He comes to his own house as a beggar, so that nobody is on guard against him.",
+      "g": "c",
+      "e": {
+       "s": "sees-self-control",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Penelope says that the bed should be moved; only her husband can know that this is impossible.",
+      "g": "c",
+      "e": {
+       "s": "sees-self-control",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“We are only moving the weapons out of the smoke,” says Telemachus. In truth he is hiding them.",
+      "g": "c",
+      "e": {
+       "s": "sees-self-control",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The scout tells the guards that his ship is lost, although it lies behind the next rock.",
+      "g": "c",
+      "e": {
+       "s": "sees-self-control",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "To hide the bow from the enemy, the girl wraps it like a baby and carries it through the gate.",
+      "g": "c",
+      "e": {
+       "s": "sees-self-control",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Odysseus could kill the giant in his sleep, but then nobody could move the stone. He waits.",
+      "g": "s",
+      "e": {
+       "c": "sees-cunning",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "He lets a suitor throw a stool at him and says nothing.",
+      "g": "s",
+      "e": {
+       "c": "sees-cunning",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“Tie me to the mast, and if I beg, tie me tighter.”",
+      "g": "s",
+      "e": {
+       "c": "sees-cunning",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "His old dog knows him. He wipes away a tear so that nobody sees it.",
+      "g": "s",
+      "e": {
+       "c": "sees-cunning",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A goddess offers him a life without death. He thanks her and still wants to go home.",
+      "g": "s",
+      "e": {
+       "c": "sees-cunning",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "She has waited twenty years, and still she does not run to him: first she wants to be sure.",
+      "g": "s",
+      "e": {
+       "c": "sees-cunning",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The boy is told that his father has come. He must not tell even his mother, and he does not.",
+      "g": "s",
+      "e": {
+       "c": "sees-cunning",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Hungry as she is, the traveler does not touch the bread on the altar.",
+      "g": "s",
+      "e": {
+       "c": "sees-cunning",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "He knows the insult is meant for him. He counts the ships in the harbor until his hands are calm.",
+      "g": "s",
+      "e": {
+       "c": "sees-cunning",
+       "h": "sees-help",
+       "m": "sees-own-mistake"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The king of the winds ties up every bad wind in a bag, so that they can sail home.",
+      "g": "h",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "m": "sees-own-mistake"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A god gives Odysseus a plant that protects him against Circe’s magic.",
+      "g": "h",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "m": "sees-own-mistake"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The Phaeacians put the sleeping man on a ship and row him to Ithaca.",
+      "g": "h",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "m": "sees-own-mistake"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Circe tells him where the danger lies and how to get past it.",
+      "g": "h",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "m": "sees-own-mistake"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The swineherd gives a ragged stranger food and his own cloak.",
+      "g": "h",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "m": "sees-own-mistake"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A princess finds a shipwrecked man on the beach and shows him the way to the palace.",
+      "g": "h",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "m": "sees-own-mistake"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Athena speaks to Telemachus in the shape of an old friend and gives him courage to set out.",
+      "g": "h",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "m": "sees-own-mistake"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The storm has taken the oars; a fishing boat throws them a rope.",
+      "g": "h",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "m": "sees-own-mistake"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Two herdsmen stand beside him when the fight in the hall begins.",
+      "g": "h",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "m": "sees-own-mistake"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Safe on his ship, he shouts his real name back to the giant.",
+      "g": "m",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "h": "sees-help"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Ithaca is in sight; the crew think there is gold in the bag and open it.",
+      "g": "m",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "h": "sees-help"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "They have been told not to touch the cattle of the sun god. They are hungry and do it.",
+      "g": "m",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "h": "sees-help"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "After a raid the men drink on the beach instead of leaving, and the enemy returns.",
+      "g": "m",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "h": "sees-help"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "“Let us wait for the owner of the cave; perhaps he has gifts for us,” says Odysseus.",
+      "g": "m",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "h": "sees-help"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "One man sleeps on the roof, forgets the ladder in the morning and steps into the air.",
+      "g": "m",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "h": "sees-help"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "The captain has a map and does not look at it, since he feels sure.",
+      "g": "m",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "h": "sees-help"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Told to keep the fire going, the guard goes to look at the dancers.",
+      "g": "m",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "h": "sees-help"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "For seven days nobody checks the water barrels; on the eighth they are empty.",
+      "g": "m",
+      "e": {
+       "c": "sees-cunning",
+       "s": "sees-self-control",
+       "h": "sees-help"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "told-or-happened",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "stepOrder",
+   "items": 7,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "the ships leave Troy",
+       "the men taste the lotus and forget home",
+       "the giant Polyphemus shuts them in his cave",
+       "Aeolus gives them the bag of winds",
+       "giants on a coast smash all ships but one",
+       "the last ship reaches Circe’s island"
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "they stay with Circe for a year",
+       "Odysseus visits the land of the dead",
+       "they row past the Sirens",
+       "they pass between Scylla and Charybdis",
+       "the crew eat the cattle of the sun god",
+       "Odysseus drifts alone to Calypso’s island"
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "Telemachus sets out to ask for news of his father",
+       "Calypso has to let Odysseus go",
+       "Odysseus is washed ashore among the Phaeacians",
+       "at a feast he tells of the giant and the Sirens",
+       "he wakes up on Ithaca",
+       "he strings the great bow in his own hall"
+      ]
+     },
+     {
+      "id": "order4",
+      "steps": [
+       "he shows himself to his son Telemachus",
+       "his old dog Argos knows him",
+       "the nurse Eurycleia knows him by a scar",
+       "he tells the two herdsmen who he is",
+       "Penelope tests him with the bed",
+       "he goes out to his old father Laertes"
+      ]
+     },
+     {
+      "id": "order5",
+      "steps": [
+       "the giant rolls a huge stone before the door",
+       "Odysseus gives him strong wine",
+       "he says that his name is Noman",
+       "the giant is blinded in his sleep",
+       "the men leave under the sheep",
+       "Odysseus shouts his real name from the ship"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-other-side",
+   "can": "view",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Polyphemus, the giant",
+      "e": "strangers sit in your cave and eat your cheese before you come home",
+      "q": "who broke the rules of guests first, and who worse?"
+     },
+     {
+      "w": "one of the crew on the ship with the bag of winds",
+      "e": "your captain holds a bag for nine days and does not tell anybody what is in it",
+      "q": "who is to blame, the one who opens it or the one who is silent?"
+     },
+     {
+      "w": "Penelope",
+      "e": "after twenty years a stranger says that he is your husband",
+      "q": "what proof would be enough?"
+     },
+     {
+      "w": "Telemachus",
+      "e": "you have never known your father, and everybody tells you how great he is",
+      "q": "what do you want from him, and what do you fear?"
+     },
+     {
+      "w": "Calypso",
+      "e": "you saved a man from the sea, and the gods order you to let him go",
+      "q": "is it love to keep somebody who wants to leave?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "you are {w} | what you know: {e}",
+   "ask": "write 120 words as I; use only what this person can know | let the person ask or answer this: {q} | then write three sentences as yourself: what does Odysseus’s own account leave out? | check one point in a translation, for example Samuel Butler’s, which is free at Project Gutenberg",
+   "watch": [
+    {
+     "see": "your person knows things from other scenes",
+     "means": "that means you slipped into the teller",
+     "next": "next, cross out what the person cannot know"
+    },
+    {
+     "see": "your person only hates Odysseus",
+     "means": "that means it is a poster, not a voice",
+     "next": "next, add one thing the person admires or needs"
+    },
+    {
+     "see": "you notice that Odysseus tells the adventures himself",
+     "means": "that means you ask who is speaking",
+     "next": "next, ask what he gains by telling it so"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "your-own-return",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "a boy comes back to his town after three years at sea",
+      "s": "a song that only one person knows"
+     },
+     {
+      "h": "an astronaut lands after a journey that took longer for the earth than for her",
+      "s": "a scar"
+     },
+     {
+      "h": "a lost cat finds the way home after a winter",
+      "s": "the way it scratches at one door"
+     },
+     {
+      "h": "a player returns to her old team and nobody knows her any more",
+      "s": "one move that she invented"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "who comes home: {h} | the sign by which one person knows them: {s}",
+   "ask": "write six events in the order in which they happen | now number them anew: begin the story with event five | choose who tells the older events, to whom and why | write the scene in which the traveler is recognized, 120 to 150 words | say in one line what has changed, in the traveler or at home",
+   "watch": [
+    {
+     "see": "the reader is lost in time",
+     "means": "that means a signpost is missing",
+     "next": "next, add a phrase such as “three winters before”"
+    },
+    {
+     "see": "everybody recognizes the traveler at once",
+     "means": "that means there is no doubt and no joy",
+     "next": "next, let one person be wrong first"
+    },
+    {
+     "see": "nothing has changed",
+     "means": "that means the journey left no mark",
+     "next": "next, change one thing at home"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how the suitors and maids are punished": "cruel; the lesson says only that there is a fight",
+  "where the places lie on a map": "nobody knows",
+  "whether Odysseus becomes a better man": "readers differ; asked on a card, not scored"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/1727",
+  "https://en.wikipedia.org/wiki/Odyssey",
+  "https://en.wikipedia.org/wiki/Homer"
+ ],
+ "lines": {
+  "means": "what decides this moment?",
+  "means.c": "somebody is outwitted",
+  "means.s": "a strong wish is held back",
+  "means.h": "somebody gives what the traveler could not get alone",
+  "means.m": "they could have done otherwise, and it costs them",
+  "means.w1": "the other giants think that nobody is there",
+  "means.w2": "he does not notice who leaves with the sheep",
+  "means.w3": "she wins years without saying no",
+  "means.w4": "the people of Troy pull the danger into the city",
+  "means.w5": "the rags hide who he is",
+  "means.w6": "she tests him by a false remark",
+  "means.w7": "the suitors must not notice the plan",
+  "means.w8": "the guards believe that he is alone and harmless",
+  "means.w9": "the guards see a baby, not a bow",
+  "means.w10": "anger is held back until there is a way out",
+  "means.w11": "he would like to strike and does not, not yet",
+  "means.w12": "he makes sure that his later wish cannot win",
+  "means.w13": "he would like to greet the dog and keeps still",
+  "means.w14": "the great offer does not move him from his goal",
+  "means.w15": "Penelope holds back joy until there is proof",
+  "means.w16": "the news burns, and he keeps it in",
+  "means.w17": "hunger is strong, and she holds it back",
+  "means.w18": "the anger is there and does not take over",
+  "means.w19": "without the gift they could not sail straight home",
+  "means.w20": "without Hermes he would not know the plant",
+  "means.w21": "they bring him the last stretch",
+  "means.w22": "the knowledge comes from her",
+  "means.w23": "he shares although he has little",
+  "means.w24": "Nausicaa opens the door for him",
+  "means.w25": "the push comes from the goddess",
+  "means.w26": "the rope comes from others",
+  "means.w27": "he does not have to stand alone",
+  "means.w28": "now the giant can curse him by name, and Poseidon hears it",
+  "means.w29": "the winds blow them all the way back",
+  "means.w30": "the ship is lost, and all of them but Odysseus",
+  "means.w31": "so the stop at the Cicones costs many lives",
+  "means.w32": "his men wanted to leave in time",
+  "means.w33": "so Elpenor dies on Circe’s island",
+  "means.w34": "the rocks were on the map",
+  "means.w35": "nobody forced him to leave",
+  "means.w36": "checking would have been easy",
+  "order1": "The first adventures: in which order do they HAPPEN?",
+  "order1.why": "from Troy he drifts from one coast to the next; the bag of winds comes after the giant",
+  "order2": "The later adventures: in which order do they HAPPEN?",
+  "order2.why": "Circe warns them of what comes, and after the cattle Odysseus is alone",
+  "order3": "The poem from the first book on: in which order is it TOLD?",
+  "order3.why": "the poem starts near the end; the giant and the Sirens come later, told by Odysseus at a feast",
+  "order4": "Who knows him? In which order is he recognized on Ithaca?",
+  "order4.why": "the circle grows from the son to the wife and the father; some find out by themselves",
+  "order5": "In the giant’s cave: in which order does it happen?",
+  "order5.why": "the false name must come before the wound, and the real name comes too soon"
+ }
+}

@@ -1,0 +1,905 @@
+{
+ "topic": "flashback-and-memory",
+ "learner": "self",
+ "understand": {
+  "what": "a flashback leaves the now of the story and shows an earlier moment as a scene",
+  "doors": "it needs a way in and a way back: a thing, a smell, a word, a change of tense, a gap on the page",
+  "had": "English often uses “had” for the first step back and then goes on in the plain past",
+  "told": "a line that only mentions the past is not a scene: “She had once been a nurse”",
+  "job": "a flashback answers or raises a question about the now; ask why it stands just here",
+  "memory": "when a character remembers, the scene shows what that character holds to be true; it can be wrong"
+ },
+ "can": {
+  "door": {
+   "claim": "recognize",
+   "does": "finds the words that lead into the past or back to the now"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "tells a scene from the past from a mere mention, and both from the now"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a way in, a scene and a way back"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "tries a past scene at three places and says what the reader knows at each"
+  }
+ },
+ "errors": {
+  "any-past-tense": {
+   "looks": "takes any verb in the past for a step back in time",
+   "suggests": "most stories tell the now in the past tense",
+   "next": "which moment is the now of this story? what lies before it?"
+  },
+  "wrong-door": {
+   "looks": "mixes up the way in and the way back",
+   "suggests": "may have found the change but not its direction",
+   "next": "where are we before these words, and where after them?"
+  },
+  "inside-the-scene": {
+   "looks": "chooses words from the middle of one time",
+   "suggests": "the scene is vivid there",
+   "next": "did the time change just here?"
+  },
+  "mention-is-a-scene": {
+   "looks": "calls a mention of the past a scene, or the other way round",
+   "suggests": "may look only at the time, not at how it is told",
+   "next": "can you see and hear a single moment, step by step?"
+  },
+  "now-is-past": {
+   "looks": "takes something in the now for the past, or the other way round",
+   "suggests": "the past tense may mislead",
+   "next": "does it happen before the moment in which the story stands?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "doors-in-time",
+   "can": "door",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "door",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Lena picked up the shell. She was six again, on the pier, and her uncle was calling. A wave took her hat.",
+      "a": "She was six again",
+      "no": {
+       "picked up the shell": "any-past-tense",
+       "her uncle was calling": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The bus was late. Omar kicked a can. Two winters ago he had stood here with Sami. “Race you,” Sami had said.",
+      "a": "Two winters ago",
+      "no": {
+       "was late": "any-past-tense",
+       "“Race you,” Sami had said": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“More tea?” asked the nurse. The spoon rang against the glass. It had rung like that in the kitchen on Mill Street, the night the river came.",
+      "a": "It had rung like that",
+      "no": {
+       "asked the nurse": "any-past-tense",
+       "the river came": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "He signed the form. The pen was green. His first teacher had owned one like it, and now she stood before the class and held it up.",
+      "a": "His first teacher had owned",
+      "no": {
+       "He signed the form. The pen was green": "any-past-tense",
+       "held it up": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Mina, seven years old, ran up the hill with the kite. “Mina?” said the doctor. “Can you hear me?” She opened her eyes.",
+      "a": "said the doctor",
+      "no": {
+       "ran up the hill": "inside-the-scene",
+       "seven years old": "wrong-door"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "They were dancing, all of them, in the yard, and Grandpa beat the drum. The kettle whistled. Rosa took it off the stove and wiped her face.",
+      "a": "The kettle whistled",
+      "no": {
+       "Grandpa beat the drum": "inside-the-scene",
+       "They were dancing, all of them": "wrong-door"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The guard shouted and the boys ran for the wall. That was forty years ago. The wall is a flower bed today.",
+      "a": "That was forty years ago",
+      "no": {
+       "the boys ran for the wall": "inside-the-scene",
+       "The guard shouted": "wrong-door"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Hold still,” her mother was saying, a pin between her lips. Then the door of the shop opened, and Vera was forty-three, and a customer wanted buttons.",
+      "a": "the door of the shop opened",
+      "no": {
+       "a pin between her lips": "inside-the-scene",
+       "“Hold still,” her mother was saying": "wrong-door"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Karl looked at the gate. It used to be higher. He had needed three tries. On the third his shirt tore, and Ida laughed until she had to sit down.",
+      "a": "He had needed three tries",
+      "no": {
+       "looked at the gate": "any-past-tense",
+       "Ida laughed": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The train stopped in a field. No one spoke. It had been just as quiet that morning when the letter lay on the mat and Father stepped over it.",
+      "a": "It had been just as quiet",
+      "no": {
+       "No one spoke": "any-past-tense",
+       "Father stepped over it": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "She tried the key. It stuck. “Lift, then turn,” said her grandmother, and there was the old hall again, and the smell of wax.",
+      "a": "there was the old hall again",
+      "no": {
+       "She tried the key": "any-past-tense",
+       "the smell of wax": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The judge read the names. At the fourth he stopped. A boy with that name had once shared an orange with him, on the back step, half and half, in the summer of the strike.",
+      "a": "A boy with that name had once",
+      "no": {
+       "The judge read the names. At the fourth he stopped": "any-past-tense",
+       "half and half": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "We were nine. We had one bicycle and four rules. Rule one was: nobody tells. I put the photo down. My coffee was cold.",
+      "a": "I put the photo down",
+      "no": {
+       "nobody tells": "inside-the-scene",
+       "We had one bicycle and four rules": "wrong-door"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Snow. The sledge. His brother’s red ears. “Sir, you have to get off here,” said the driver.",
+      "a": "said the driver",
+      "no": {
+       "Snow. The sledge": "wrong-door",
+       "his brother’s red ears": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Paul bit into the plum and closed his eyes. The ladder shook. Up there, eight years old, he could see the whole valley.",
+      "a": "The ladder shook",
+      "no": {
+       "bit into the plum": "any-past-tense",
+       "the whole valley": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The phone rang and rang. She let it. That is what she should have done on that evening in June: she had picked it up, and a voice she did not know had said her name.",
+      "a": "on that evening in June",
+      "no": {
+       "The phone rang and rang. She let it": "any-past-tense",
+       "had said her name": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The singer lifted the microphone. The hall went dark. In her first year they had given her a wooden spoon to sing into, and she had bowed to eleven chairs.",
+      "a": "In her first year",
+      "no": {
+       "The hall went dark": "any-past-tense",
+       "she had bowed to eleven chairs": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Iris had the brush in her hand. She painted the fence blue, plank by plank, while Father sang. “It is brown under there,” said the new owner, scratching. “No,” said Iris, “blue.”",
+      "a": "said the new owner",
+      "no": {
+       "She painted the fence blue": "inside-the-scene",
+       "while Father sang": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Grandfather stopped in front of the shop window. A ship, no longer than a hand. He had carved one like it in the camp, with a nail, at night.",
+      "a": "He had carved one like it",
+      "no": {
+       "stopped in front of the shop": "any-past-tense",
+       "at night": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Tariq felt in his pocket for the ticket. The hand he remembered was bigger than his, warm, and it did not let go until the whistle. “Tickets, please!”",
+      "a": "“Tickets, please!”",
+      "no": {
+       "it did not let go until the whistle": "inside-the-scene",
+       "The hand he remembered": "wrong-door"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "They were shelling peas when it began to thunder. It had thundered on the day of the race too. Lu stood at the start and could not find her left shoe.",
+      "a": "on the day of the race too",
+      "no": {
+       "They were shelling peas": "any-past-tense",
+       "could not find her left shoe": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The rope went tight. “Pull!” Six of them were pulling, and the calf came out of the ditch. All that is left of the ditch is a green line in the meadow, thought Hana, and she went on.",
+      "a": "All that is left of the ditch",
+      "no": {
+       "the rope went tight": "wrong-door",
+       "the calf came out of the ditch": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ben counted the stairs, as always. Eleven, twelve. On the twelfth he had sat that night, in his pajamas, and listened to them argue about the farm.",
+      "a": "he had sat that night",
+      "no": {
+       "Ben counted the stairs": "any-past-tense",
+       "argue about the farm": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Smile!” said the photographer. Ana smiled. They had said that then, too, and she had stood between her two cousins with a frog in her sleeve.",
+      "a": "They had said that then, too",
+      "no": {
+       "said the photographer": "any-past-tense",
+       "between her two cousins with a frog in her sleeve": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Somebody was burning leaves. Jo stopped. The whole street had smelled like that when he came home from the hospital with his arm in a sling, and every child had wanted to write on it.",
+      "a": "The whole street had smelled like that",
+      "no": {
+       "Somebody was burning leaves": "any-past-tense",
+       "his arm in a sling": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The band played the last song, and he asked her, and she said, “Ask me again when it stops.” It stopped. — The record had been over for some time. Elsa lifted the needle.",
+      "a": "The record had been over",
+      "no": {
+       "he asked her": "inside-the-scene",
+       "The band played the last song": "wrong-door"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Noah had lost his place in the speech. The faces waited. In third grade the faces had waited, too, and Miss Bell had simply begun to clap.",
+      "a": "In third grade",
+      "no": {
+       "The faces waited": "any-past-tense",
+       "had simply begun to clap": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The old dog lifted its head. For a moment it was the year of the long summer, and it ran beside the bicycle, all ears. Then its head sank back on the blanket.",
+      "a": "its head sank back",
+      "no": {
+       "it ran beside the bicycle": "inside-the-scene",
+       "the year of the long summer": "wrong-door"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Salma tasted the soup. Too much salt. “Too much salt,” her father had said, too, the first time, and had eaten three plates of it.",
+      "a": "her father had said, too",
+      "no": {
+       "Salma tasted the soup": "any-past-tense",
+       "three plates of it": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "At the border they had to wait. He looked at the clouds. On the other border, the first one, there had been no clouds, only a man with a lamp who asked for their names.",
+      "a": "On the other border",
+      "no": {
+       "they had to wait": "any-past-tense",
+       "a man with a lamp who asked for their names": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "“One, two, three, and turn!” The floor shone. Her knees did not hurt. The nurse knocked. “Mrs. Lind? Lunch.”",
+      "a": "The nurse knocked",
+      "no": {
+       "“One, two, three, and turn!”": "inside-the-scene",
+       "Her knees did not hurt": "inside-the-scene"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "I remember him as if it were yesterday, as he came plodding to the inn door, his sea-chest following behind him in a hand-barrow. (Robert Louis Stevenson, Treasure Island)",
+      "a": "I remember him",
+      "no": {
+       "plodding to the inn door": "inside-the-scene",
+       "following behind him": "inside-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "scene-mention-or-now",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "time",
+    "groups": {
+     "s": "a scene from an earlier time",
+     "m": "the past in one line, no scene",
+     "o": "the now of the story"
+    },
+    "items": [
+     {
+      "t": "That spring she had found the boat. It lay on its side. She put her hand on the wood, and something inside knocked back.",
+      "g": "s",
+      "e": {
+       "m": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "He was eight, and the tree was higher than the church. “Jump!” they called. He looked at his shoes.",
+      "g": "s",
+      "e": {
+       "m": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "On his first day the foreman had handed him a broom. “Know what this is?” “No,” he had said, and the whole hall laughed.",
+      "g": "s",
+      "e": {
+       "m": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The summer before, the two of them had sat on this step. She peeled an orange in one piece and hung it on his ear.",
+      "g": "s",
+      "e": {
+       "m": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Years ago, in the same kitchen: his mother opens the letter. She reads it standing. She turns the gas off and reads it again.",
+      "g": "s",
+      "e": {
+       "m": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“Say it,” his grandfather had told him, down at the pier. “Say it to the water.” And he had said it, very softly, and a gull had answered.",
+      "g": "s",
+      "e": {
+       "m": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The day of the flood came back to her. The piano was floating in the yard. A hen sat on it and looked insulted.",
+      "g": "s",
+      "e": {
+       "m": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "It had been snowing when she left. She stood at the gate, went back for the lamp, and stood at the gate again.",
+      "g": "s",
+      "e": {
+       "m": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "In the old school there was a bell with a crack. That morning Rafi rang it, and the rope came down on his head.",
+      "g": "s",
+      "e": {
+       "m": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "They had been sixteen. She held the ladder. He climbed, he slipped, and the bucket of paint decided the matter.",
+      "g": "s",
+      "e": {
+       "m": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Long before the storm, one night in May, somebody had knocked. She had opened with a pan in her hand. It was only the moon and a goat.",
+      "g": "s",
+      "e": {
+       "m": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "She had been a sailor once.",
+      "g": "m",
+      "e": {
+       "s": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "They had not spoken since the wedding.",
+      "g": "m",
+      "e": {
+       "s": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "As a child he had been ill a lot.",
+      "g": "m",
+      "e": {
+       "s": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The house had belonged to three families before them.",
+      "g": "m",
+      "e": {
+       "s": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "He had driven that road for thirty years.",
+      "g": "m",
+      "e": {
+       "s": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Her brother had taught her to swim.",
+      "g": "m",
+      "e": {
+       "s": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Every summer they had gone to the lake.",
+      "g": "m",
+      "e": {
+       "s": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "There had been a quarrel about money, long ago.",
+      "g": "m",
+      "e": {
+       "s": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "It was the coat in which his father had come over the border.",
+      "g": "m",
+      "e": {
+       "s": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "He had tried everything already: teas, doctors, prayers.",
+      "g": "m",
+      "e": {
+       "s": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Before the war the café had been famous for its cakes.",
+      "g": "m",
+      "e": {
+       "s": "mention-is-a-scene",
+       "o": "now-is-past"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The wind took the first tile at six. Rafi counted: one, two.",
+      "g": "o",
+      "e": {
+       "s": "now-is-past",
+       "m": "now-is-past"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "She lit the lamp, and the lamp went out. She lit it again.",
+      "g": "o",
+      "e": {
+       "s": "now-is-past",
+       "m": "now-is-past"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“Where is the dog?” said Hana. Nobody answered. The shutters banged.",
+      "g": "o",
+      "e": {
+       "s": "now-is-past",
+       "m": "now-is-past"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "He held the door with his back and thought of nothing at all.",
+      "g": "o",
+      "e": {
+       "s": "now-is-past",
+       "m": "now-is-past"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Water ran down the inside of the wall. They moved the beds.",
+      "g": "o",
+      "e": {
+       "s": "now-is-past",
+       "m": "now-is-past"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "She looked for the photo of the lake and put it into her blouse.",
+      "g": "o",
+      "e": {
+       "s": "now-is-past",
+       "m": "now-is-past"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "At eight the lights in the whole valley went out.",
+      "g": "o",
+      "e": {
+       "s": "now-is-past",
+       "m": "now-is-past"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“My father would have laughed at this,” he said, and pulled the rope tight.",
+      "g": "o",
+      "e": {
+       "s": "now-is-past",
+       "m": "now-is-past"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The roof held. Around midnight it became quiet, and they heard the river.",
+      "g": "o",
+      "e": {
+       "s": "now-is-past",
+       "m": "now-is-past"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "He remembered that the ladder was still outside, and swore.",
+      "g": "o",
+      "e": {
+       "s": "now-is-past",
+       "m": "now-is-past"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The old clock struck, although nobody had wound it.",
+      "g": "o",
+      "e": {
+       "s": "now-is-past",
+       "m": "now-is-past"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "door-in-door-out",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a woman stands in line at the post office with a parcel that is too light",
+      "d": "the smell of string and glue"
+     },
+     {
+      "n": "a boy looks for a coin under the seat of an old car",
+      "d": "a button that he finds instead"
+     },
+     {
+      "n": "a cook cracks an egg, and it has two yolks",
+      "d": "a sentence that somebody always said about it"
+     },
+     {
+      "n": "two old men wait for a ferry that is late",
+      "d": "the way one of them ties his shoe"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the now of the story: {n} | the way into the past: {d}",
+   "ask": "write three sentences in the now | let the door open: the thing, the smell or the sentence is in both times | write the earlier moment as a scene, five to eight sentences: one place, one moment, somebody says something | use “had” for the first step or two, then go on in the plain past | now the way back: a sound, a voice or a movement from the now | last sentence: what does the person do differently because of what came back? | invent the person; nothing from your own life has to go into this",
+   "watch": [
+    {
+     "see": "“had” stands in every sentence",
+     "means": "grammar allows it, but it gets heavy",
+     "next": "keep it in the first two and strike the rest; is it still clear?"
+    },
+    {
+     "see": "the past is told in one line",
+     "means": "that is a mention, not a scene",
+     "next": "choose one minute of it and stay there"
+    },
+    {
+     "see": "a reader does not notice the way back",
+     "means": "both times look alike there",
+     "next": "name a thing that exists only in the now"
+    },
+    {
+     "see": "the last sentence could stand there without the scene",
+     "means": "the look back has no effect yet",
+     "next": "which question about the person does it answer?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-places-for-one-scene",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "1 A man refuses to get into a boat. 2 His friends laugh and row off. 3 A child calls for help from the water. 4 He gets into the boat.",
+      "f": "as a boy he let go of an oar, and his brother drifted out for a whole night; he came back safe"
+     },
+     {
+      "m": "1 A girl returns a prize. 2 The school asks why. 3 She keeps silent. 4 She writes a letter to a boy in another town.",
+      "f": "on the day of the contest she had seen his answer sheet lying on the floor"
+     },
+     {
+      "m": "1 A baker opens at midnight. 2 One guest comes each time. 3 One night he stays away. 4 The baker carries the bread to him.",
+      "f": "years ago the guest had left a loaf at his door every morning"
+     },
+     {
+      "m": "1 A woman buys back an ugly lamp. 2 Her daughter cannot believe it. 3 The lamp breaks. 4 The daughter glues it.",
+      "f": "the lamp stood in the window on the night when the woman first came to this town"
+     }
+    ]
+   },
+   "materials": "four cards for the parts, one in another color for the scene from the past",
+   "setup": "the story: {m} | the scene from the past: {f}",
+   "ask": "lay the four cards in a row | put the colored card before 1: what does the reader know from the start? what does nobody wonder about any more? | put it between 2 and 3: what does the reader now think of the laughing, asking or doubting people? | put it at the very end: what did the reader believe up to there? | leave it out: does the story still work? what stays a riddle? | choose a place and give your reason in two sentences | with a partner: argue for the place that you did not choose",
+   "watch": [
+    {
+     "see": "says that early is always clearer",
+     "means": "clear, yes; but the question that pulls the reader on is gone",
+     "next": "what would you wonder about without the card?"
+    },
+    {
+     "see": "puts it at the end every time",
+     "means": "a surprise at the end is one effect among several",
+     "next": "which sentence before it would a reader misunderstand? is that wanted?"
+    },
+    {
+     "see": "wants to leave it out",
+     "means": "a serious choice",
+     "next": "check whether part 4 can still be understood"
+    },
+    {
+     "see": "the scene explains everything",
+     "means": "then it may do too much",
+     "next": "let it show and not explain; cut its last sentence"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which event came first": "the page on story and narrative asks for the order; here it is about the way in and out",
+  "severe fear after a disaster or cruelty in childhood": "the old questions used it; the same idea can be shown with milder events",
+  "scenes from the future": "named only in the text"
+ },
+ "sources": [
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/106.html",
+  "https://www.gutenberg.org/ebooks/120"
+ ],
+ "lines": {
+  "door.i1": "which words take us back into the past?",
+  "door.i1.why": "up to the shell we are in the now; with these words the other time begins",
+  "door.i2": "which words take us back into the past?",
+  "door.i2.why": "the time is named, and from there on we are with Sami",
+  "door.i3": "which words take us back into the past?",
+  "door.i3.why": "The spoon sounds the same in both times, and the sound carries us over.",
+  "door.i4": "which words take us back into the past?",
+  "door.i4.why": "with “had” the step back begins; then the scene goes on",
+  "door.i5": "which words bring us back to the now?",
+  "door.i5.why": "the voice belongs to the now and calls her back",
+  "door.i6": "which words bring us back to the now?",
+  "door.i6.why": "the kettle stands in the kitchen of today",
+  "door.i7": "which words bring us back to the now?",
+  "door.i7.why": "this sentence looks at the scene from a distance and leads back",
+  "door.i8": "which words bring us back to the now?",
+  "door.i8.why": "the door belongs to the shop in which she works today",
+  "door.i9": "which words take us back into the past?",
+  "door.i9.why": "with “had needed” we are at the day of the climb",
+  "door.i10": "which words take us back into the past?",
+  "door.i10.why": "the quiet of now leads to the quiet of then",
+  "door.i11": "which words take us back into the past?",
+  "door.i11.why": "the grandmother speaks out of the past, and with “again” we stand in it",
+  "door.i12": "which words take us back into the past?",
+  "door.i12.why": "the name opens the door to the back step",
+  "door.i13": "which words bring us back to the now?",
+  "door.i13.why": "the photo is in the hand today; the bicycle was then",
+  "door.i14": "which words bring us back to the now?",
+  "door.i14.why": "the driver stands in the bus of today",
+  "door.i15": "which words take us back into the past?",
+  "door.i15.why": "in the now there is no ladder; with it the other time begins",
+  "door.i16": "which words take us back into the past?",
+  "door.i16.why": "the evening is named; then we hear the voice",
+  "door.i17": "which words take us back into the past?",
+  "door.i17.why": "the first year is named, and the spoon follows",
+  "door.i18": "which words bring us back to the now?",
+  "door.i18.why": "the owner scratches at the fence of today",
+  "door.i19": "which words take us back into the past?",
+  "door.i19.why": "the ship in the window leads to the ship of then",
+  "door.i20": "which words bring us back to the now?",
+  "door.i20.why": "the call belongs to the train of today",
+  "door.i21": "which words take us back into the past?",
+  "door.i21.why": "“too” joins the two thunders, and we go over to the older one",
+  "door.i22": "which words bring us back to the now?",
+  "door.i22.why": "“All that is left” is what Hana sees today.",
+  "door.i23": "which words take us back into the past?",
+  "door.i23.why": "the twelfth stair is the same; “had sat” brings the older night",
+  "door.i24": "which words take us back into the past?",
+  "door.i24.why": "“then, too” leads from this photo to the older one",
+  "door.i25": "which words take us back into the past?",
+  "door.i25.why": "the smell is in both times and joins them",
+  "door.i26": "which words bring us back to the now?",
+  "door.i26.why": "the band was then; the record turns in the room of today",
+  "door.i27": "which words take us back into the past?",
+  "door.i27.why": "the grade names the time, and the waiting is the same",
+  "door.i28": "which words bring us back to the now?",
+  "door.i28.why": "the blanket is in the now",
+  "door.i29": "which words take us back into the past?",
+  "door.i29.why": "the same words, spoken by somebody else at another time",
+  "door.i30": "which words take us back into the past?",
+  "door.i30.why": "“The first one” is the border that lies further back.",
+  "door.i31": "which words bring us back to the now?",
+  "door.i31.why": "with the knock the dance is over; it was long ago",
+  "door.i32": "which words take us back into the past?",
+  "door.i32.why": "the teller sits and writes today; with these words he turns to the old days",
+  "time.w1": "one spring day, step by step: the hand, the knock",
+  "time.w2": "an earlier moment with voices and a look",
+  "time.w3": "a talk on that first day, word by word",
+  "time.w4": "we see what she did with the orange",
+  "time.w5": "told in the present tense, but it is years ago",
+  "time.w6": "one moment at the pier with words and an answer",
+  "time.w7": "the picture of one moment on that day",
+  "time.w8": "step by step, on the day she left",
+  "time.w9": "“That morning” is a school morning, long before the storm.",
+  "time.w10": "one moment with ladder and bucket",
+  "time.w11": "we stand at the door on that night in May",
+  "time.w12": "one fact about earlier years; no moment is shown",
+  "time.w13": "the past counts here, but no moment of it is shown",
+  "time.w14": "many years go by in one line, and no moment is shown",
+  "time.w15": "a piece of history in one sentence, and no moment is shown",
+  "time.w16": "Thirty years of trips are named, and not one of them is shown.",
+  "time.w17": "we learn it, but we see no lesson",
+  "time.w18": "“Every summer” tells of a habit, not of one moment.",
+  "time.w19": "the quarrel is named, not shown",
+  "time.w20": "a line about the coat, no scene at the border",
+  "time.w21": "a list of what has been, and no moment is shown",
+  "time.w22": "how it used to be, in one line",
+  "time.w23": "the tile falls on this evening",
+  "time.w24": "past tense, but it is the evening of the storm",
+  "time.w25": "the talk is going on while the shutters bang",
+  "time.w26": "he stands there now, in the storm",
+  "time.w27": "it happens before our eyes on this evening",
+  "time.w28": "the photo shows the past, but she takes it now",
+  "time.w29": "eight o’clock belongs to this evening, so to the now",
+  "time.w30": "he speaks of his father, but he speaks now",
+  "time.w31": "it is the end of the same night, so still the now",
+  "time.w32": "remembering is something he does now; no earlier scene follows",
+  "time.w33": "“had” points back, but the striking happens now",
+  "time": "the story stands on the evening of the storm; what is this passage?",
+  "time.s": "we are in one earlier moment and see it step by step",
+  "time.m": "we are told that something was so, but we are not there",
+  "time.o": "it happens on the evening of the storm"
+ }
+}

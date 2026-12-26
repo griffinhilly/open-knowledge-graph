@@ -21,61 +21,83 @@ status: draft
 # Inference and Prediction: Reading Ahead
 
 ## Core Idea
-Inference is drawing conclusions based on textual evidence that isn't explicitly stated. Prediction is using inference and story conventions to anticipate what might happen next. Both skills involve actively engaging with a story, using clues and knowledge of narrative patterns to construct meaning.
+An inference is a conclusion that the text does not state: you join a clue with something you know. Some conclusions must be so, some are likely and some are only possible, so say which. A prediction is an inference about what comes next. A line that speaks against your idea counts more than how much you like it.
 
 ## How It's Best Learned
-Pause while reading a story and predict what might happen next. Use evidence—what clues do the characters have? What have similar stories done? Then continue reading and see if your prediction was correct. Discuss what led you astray or why you guessed correctly.
+You can do this alone or with any partner.
+
+1. Stop where the text leaves something open.
+2. Write the clue in the words of the text.
+3. Add what you know: “When …, then usually …”
+4. Draw the conclusion.
+5. Test it. Could the clue be true and the conclusion false? How easily?
+6. Say how sure you are: it must be, probably or maybe.
+7. Read on. Look for a line that supports it or brings it down.
+
+If you are stuck, ask what somebody from far away would not understand here. That is the knowledge that you added.
 
 ## Common Misconceptions
-- Thinking predictions must be right to be valuable; wrong predictions that are well-reasoned show engaged reading.
-- Confusing inference with guessing; inference is evidence-based reasoning.
-- Assuming inferences are subjective and therefore debatable; strong inferences are grounded in textual evidence.
+- An inference is not a bare guess. It stands on a clue and on knowledge that you can name.
+- You go too far. Two plates show a guest, not a wedding.
+- You repeat the text and call it an inference. Say what you added.
+- “A prediction that fails was bad.” Look at the reasons before you say so.
+- Two readers need not agree. They may bring different knowledge, but the text can rule one out.
 
 ## Questions
 
 ```yaml
-- question: A character in a story receives a mysterious letter from a stranger. The character shows anxiety and avoids discussing it, changes the subject when asked, and later tries to destroy the letter. The text never explicitly states the character's feelings. What inference can a reader make?
+- question: "“Two plates in the sink. Lena lives alone.” Which conclusion goes as far as the clues, and no farther?"
   type: multiple-choice
   options:
-  - The character definitely knows the letter-writer
-  - The character probably feels fear, shame, or guilt about something connected to the letter. The avoidance and attempt to destroy it are evidence of strong negative emotion. A reader can infer emotional state from behavior, even without explicit statements
-  - The reader can't know anything about the character
-  - The letter is definitely important
+  - "Lena has fallen in love with somebody."
+  - "Lena probably had a guest."
+  - "Lena never washes up."
+  - "Lena has moved out."
   answer: 1
-  explanation: 'Inference is drawing conclusions from textual evidence that isn''t directly stated. Here, the evidence is the character''s behavior: anxiety, avoidance, and destruction. These behaviors logically suggest strong negative emotion. This is inference, not guessing—it''s reasoning from evidence.'
+  explanation: "Two plates make a guest likely. Who it was and what they mean to each other is not in the text."
 
-- question: 'A reader making predictions about a story thinks: ''The protagonist has been kind and selfless to everyone. The antagonist has been cruel and manipulative. The story is almost over. I predict the antagonist will be punished and the protagonist will succeed.'' Is this a valid prediction? Why or why not?'
+- question: "A reader predicts that two rivals will race to the line and one will win. Both stop, and a third girl wins. What can you say about the prediction?"
   type: multiple-choice
   options:
-  - No, predictions must be original and surprising
-  - Yes, it's valid because it's based on story conventions the reader knows. In many traditional stories, good characters are rewarded and bad characters are punished. The reader is using knowledge of narrative patterns to make a reasoned prediction. However, a skilled author might subvert this expectation, so the prediction could still be wrong
-  - All predictions are equally valid
-  - Predictions can't use story conventions
+  - "It was a bad guess, since it failed."
+  - "It had good reasons and still failed."
+  - "It should have named the third girl."
+  - "It was not a prediction at all."
   answer: 1
-  explanation: Good predictions use knowledge of narrative patterns and textual evidence. The reader is making an informed guess based on (1) character development shown in the text and (2) common story structures. This is valid prediction-making. The prediction might be wrong—that's fine. What makes it valid is the reasoning, not whether it's correct.
+  explanation: "The clues and the way such stories go spoke for it. The story played with just that."
 
-- question: 'True or False: A prediction is only valuable if it turns out to be correct.'
+- question: "If a clue is true, every conclusion you draw from it is true as well."
   type: true-false
   answer: false
-  explanation: A well-reasoned prediction that turns out wrong is valuable because it shows engaged, active reading. The reader was paying attention, making connections, and using evidence to anticipate. Being wrong doesn't diminish this value. In fact, analyzing why a prediction was wrong is deeply rewarding—it often reveals the author's craft or foreshadowing the reader missed.
+  explanation: "A clue can fit several conclusions. Ask how easily the clue could be true and your conclusion false."
 
-- question: 'True or False: Inference requires that all readers reach the same conclusion.'
+- question: "Two readers can draw different conclusions from one text, and the text may still rule out a third one."
   type: true-false
-  answer: false
-  explanation: Different readers can make different inferences from the same textual evidence, and both can be valid as long as they're grounded in the text. However, an inference that contradicts textual evidence or ignores relevant details is weak. Valid inferences differ; baseless guesses do not.
+  answer: true
+  explanation: "They may bring different knowledge. A line that speaks against a conclusion still brings it down."
 
-- question: A character says 'I'm fine' while clenching their jaw, avoiding eye contact, and sitting rigidly. The text doesn't explicitly state their emotional state. What inference might a reader make, and how confident should they be in it?
+- question: "“The bread was still warm. The baker could not be far.” Which knowledge joins the two sentences? How sure is the conclusion?"
   type: short-answer
-  answer: A reader might infer the character is not fine—they're upset, angry, anxious, or hurt. The physical evidence (clenched jaw, avoided eye contact, rigid posture) contradicts the verbal statement. The reader should be fairly confident in the inference that something is wrong, because the physical evidence is strong. However, they should remain open to what specifically is wrong—the character could be angry, afraid, embarrassed, or struggling with something they're trying to hide. Confidence should be proportional to the evidence.
-  explanation: This tests understanding that inferences vary in strength depending on evidence quality. A strong inference is well-grounded in textual evidence. A weaker inference might fit the evidence but have alternatives. Good readers assess their confidence based on evidence, not certainty.
+  answer: "Bread cools down within a few hours, so it has just been baked. The conclusion is likely, but the baker could have left at once in a fast car."
+  explanation: "The knowledge is not in the text. Once you name it, you can test it."
 ```
 
 ## Explainer
 
-Inference and prediction transform reading from passive reception to active engagement. Rather than waiting for an author to spell out everything, readers actively construct meaning by drawing conclusions from evidence. An author doesn't need to state "the character is angry"—they can show clenched fists, sharp dialogue, and avoidance, and readers infer anger. This active construction is what makes reading powerful. It requires readers to think, to notice evidence, to reason.
+Read this: “Two plates in the sink. Lena lives alone.” Nobody tells you that there was a guest, and you know it all the same. That is an inference, a conclusion that the text does not state.
 
-Inference works through pattern recognition and logic. A reader observes patterns in textual evidence and draws conclusions. A character repeatedly avoids a topic—inference: the topic is sensitive. A character is described as moving carefully, watching others cautiously—inference: they've learned to be alert to danger. These aren't guesses; they're reasoned conclusions from observed patterns. Strong inferences are grounded in multiple pieces of evidence; weak inferences might rest on a single detail that could be coincidental.
+It is built like this: clue plus knowledge gives conclusion. The clue is the two plates. The knowledge is that one person mostly uses one plate. How sure are you? Lena may not have washed up yesterday. So the word is “probably”.
 
-Prediction extends inference into the future. A reader uses what they've learned from the text (character motivations, story setup, narrative patterns) to anticipate what might happen next. Will a character who's been secretly helping others reveal themselves? Will a relationship that's been building throughout the story culminate in a key moment? Predictions are often wrong, and that's fine—in fact, being wrong is valuable. When a prediction doesn't come true, readers learn about the story they're reading and the author's choices.
+Try one example: “I have never been here,” says the guest. He ducks under the low beam in the dark hallway.
 
-Inference and prediction are skills that develop through practice and meta-awareness. Readers who pause and predict before continuing build stronger engagement. Readers who notice when they're wrong and analyze why develop deeper understanding of narrative. Over time, readers develop intuition about story patterns—they begin to sense when something is being foreshadowed, or when a character is unreliable, or when a setup is moving toward reversal. This intuition is not magical; it's the result of accumulated practice in evidence-based reasoning about narrative.
+First, take the clue: he ducks in the dark. Next, add the knowledge: whoever does not know about a beam bumps into it. So he probably knows the house.
+
+Now test it. Could he have seen the beam by light from the door? Then your conclusion would fall. But the text says that the hallway is dark.
+
+Then ask how far the clue goes. It does not show that he grew up here, or that he is a thief.
+
+A prediction is an inference about what comes next. It uses one more thing: what such stories often do. When two rivals reach the last ten yards side by side, we expect one of them to win. Stories know that you think so, and some use it.
+
+A good reason can go with a wrong result. Then look for the word that you read past.
+
+In studies, readers got better at this when they practiced naming the clue and the knowledge.

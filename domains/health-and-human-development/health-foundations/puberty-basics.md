@@ -22,52 +22,78 @@ status: validated
 
 ## Core Idea
 
-Puberty is the period of physical development when a child's body matures into an adult body capable of reproduction. It is triggered by hormones -- chemical messengers released by the brain that signal the body to begin changing. In girls, puberty typically starts between ages 8-13; in boys, between ages 9-14. Changes include growth spurts, development of secondary sex characteristics (body hair, breast development, voice deepening), increased oil and sweat production, and the beginning of reproductive capability. Puberty is a normal, universal biological process -- everyone goes through it, though the timing and sequence vary from person to person.
+Puberty is the time in which a child’s body becomes a grown-up body. It begins in your brain, which sends out hormones, messengers in the blood. First signs usually come between 8 and 13 in girls and between 9 and 14 in boys. It all takes several years, and the order, pace and look differ between people. If something worries you, a doctor or nurse can help, and you can ask to talk alone.
 
 ## How It's Best Learned
 
-Normalize the experience first: emphasize that everyone goes through puberty and that wide variation in timing is completely normal. Use a timeline showing the general sequence of changes (growth spurt, body hair, etc.) without attaching rigid ages. Separate discussions by assigned sex when covering specific changes, but also discuss shared changes (acne, body odor, growth spurts, emotional shifts) together. Frame hormones as the "switches" the brain flips to start each change.
+1. Learn the changes nearly everybody has first: growing, hair, sweat and skin.
+2. Then learn the changes with ovaries, and then those with testicles. Read both, whatever your body is.
+3. Draw a time band, not a date.
+4. For each change, ask: what is it, is it usual, and when would somebody ask a doctor?
+5. Write down a question for a nurse. You need not say that it is yours.
+
+If you are stuck or ashamed, write it down and hand over the note. Take no pictures of bodies, not of yourself and not of others.
+
+Do not wait with pain, very heavy bleeding, or a touch that you do not want or must keep secret: tell a grown-up. If somebody hurts you, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. If there is danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
 
-- Thinking something is wrong if puberty starts earlier or later than peers -- the normal range spans several years, and early or late onset is usually just normal variation.
-- Believing puberty happens all at once -- it's a gradual process that typically takes 2-5 years to complete.
-- Thinking only physical changes occur during puberty -- hormonal changes also significantly affect emotions, moods, and social behavior.
+- “There is a right age.” There is a band of years.
+- “Early or late means ill.” Most often it does not; before 8 or 9, or with nothing by 13 or 14, a doctor looks at it.
+- “Puberty happens all at once.” It takes years.
+- “Swelling of the chest in a boy is wrong.” It is common and usually goes away.
+- “Spots and sweat are dirt.” They come from hormones.
+- “A period stops you from doing things.” You may swim, run or rest, as you like.
+- “Each bad mood is hormones.” Moods have many reasons; if one lasts for two weeks, tell somebody.
 
 ## Questions
 
 ```yaml
-- question: "What triggers the start of puberty?"
+- question: "Where does puberty begin?"
   type: multiple-choice
   options:
-    - "Eating enough food to reach a certain weight"
-    - "Hormones released by the brain signal the body to begin changing"
-    - "A specific birthday or age"
-    - "Physical exercise and activity levels"
+    - "In the skin, with the first spots"
+    - "In the brain, with a hormone"
+    - "In the muscles, through sport"
+    - "In the bones, with a growth spurt"
   answer: 1
-  explanation: "Puberty begins when the hypothalamus (a part of the brain) starts releasing a hormone called GnRH, which triggers a cascade of other hormones. These hormones signal the body to begin the physical changes of puberty. While nutrition and body weight can influence timing, the trigger is hormonal, not a specific food, age, or activity. This is why puberty starts at different ages for different people -- the brain's timing signal varies."
+  explanation: "A part of the brain sends out a hormone. Then ovaries or testicles make hormones of their own. Spots and the growth spurt come from these hormones. Sport does not start puberty."
 
-- question: "If two friends are the same age but one has started puberty and the other hasn't, something is probably wrong with the one who hasn't started yet."
+- question: "Omar is 13 and has no signs of puberty. His friend began at 10. Both can be healthy."
   type: true-false
-  answer: false
-  explanation: "The normal age range for puberty to begin spans several years (roughly 8-13 for girls, 9-14 for boys). Two kids the same age can be at completely different stages and both be perfectly normal. Puberty timing is influenced by genetics, nutrition, and other factors. Being early or late relative to peers is usually just normal variation, not a sign of a problem."
+  answer: true
+  explanation: "First signs in boys usually come between 9 and 14, so both lie in the band. If nothing has come by 14, a doctor can check. Most are only late."
 
-- question: "Why does puberty cause increased body odor and acne, even though these aren't related to reproductive development?"
+- question: "An invented boy of 12 writes: “I have spots and I sweat, so I must be dirty.” Answer him with the reason."
   type: short-answer
-  answer: "The same hormones that trigger reproductive development also stimulate increased oil production in the skin (leading to acne) and increased sweat production from new types of sweat glands (leading to body odor when bacteria break down the sweat). These are side effects of the hormonal changes driving puberty, not directly related to reproduction but caused by the same hormonal surge."
-  explanation: "Puberty hormones (especially androgens) affect many body systems beyond reproduction. They stimulate sebaceous (oil) glands in the skin, producing more oil that can clog pores and cause acne. They also activate apocrine sweat glands (concentrated in the armpits and groin), which produce a thicker sweat that skin bacteria break down into odor-causing compounds. These are normal parts of puberty that require new hygiene habits."
+  answer: "You are not dirty. Hormones make your skin oilier, and sweat glands under your arms begin to work. Bacteria on the skin turn this sweat into a smell. Washing helps against the smell, but spots do not come from dirt."
+  explanation: "A good answer names hormones as the reason and does not shame him. If the spots hurt or are many, a doctor can help."
 ```
 
 ## Explainer
 
-You've learned about how your body systems work together. Now you're going to learn about the biggest change those systems will go through during your lifetime (other than being born): **puberty**.
+**Puberty** is the time in which a child’s body becomes a grown-up body. It takes several years.
 
-Puberty is the process by which your body transforms from a child's body into an adult body. It doesn't happen overnight -- it unfolds gradually over 2-5 years, driven by **hormones**. Hormones are chemical messengers that travel through your blood and tell different parts of your body what to do. The process starts when a small region of your brain called the **hypothalamus** begins releasing a hormone that triggers a cascade: the pituitary gland (also in the brain) responds by sending hormones to the ovaries (in females) or testes (in males), which then produce the sex hormones -- estrogen and progesterone in females, testosterone in males -- that drive the physical changes.
+It starts in the brain, which sends out **hormones**, messengers in the blood. The ovaries or testicles answer with hormones of their own: mostly estrogen or mostly testosterone. Everybody has some of both.
 
-Some changes are shared by everyone: **growth spurts** (rapid increases in height), increased **body hair** (underarms, legs, pubic area), more active **sweat glands** (leading to body odor), increased **oil production** in the skin (leading to acne), and emotional changes as the brain responds to fluctuating hormone levels. Other changes differ: females develop breasts and begin menstruation (monthly periods), while males experience voice deepening, facial hair growth, and broadening shoulders.
+Nearly everybody grows fast for a while and gets hair under the arms and between the legs. Sweat gets a new smell, and there is oily skin and spots.
 
-The timing of puberty varies widely, and this variation is completely normal. Some girls begin as early as age 8; others not until 13. Some boys begin at 9; others at 14. Genetics is the biggest factor -- if your parents went through puberty early or late, you likely will too. Nutrition, overall health, and body composition also play roles. If you're the first or last in your friend group to experience changes, that says nothing about your health -- it's just your body's individual timeline.
+With **ovaries and a womb**, breasts grow, often one faster than the other, and a whitish discharge appears. About two years after the first signs, sooner or later in many, comes the first **period**, a monthly bleeding from the womb. On average that is between 12 and 13. Periods are often irregular at first.
 
-One thing many people don't expect is how much puberty affects **emotions**. Hormone fluctuations can intensify feelings, making you more easily frustrated, sad, anxious, or excited than before. These emotional shifts are as biological as the physical changes -- they're not a sign of weakness or immaturity. Understanding that hormone-driven mood changes are a normal part of this process can make them less confusing and easier to manage. You'll explore emotional changes in more depth in a later topic.
+With **testicles**, these grow first. Then come a larger penis, a deeper voice and hair on the face. Erections come without a reason, and **wet dreams** happen: semen comes out during sleep. Many have a small swelling of the chest for a while. All of this is usual.
 
-Puberty also brings new hygiene needs. Increased sweating and oil production mean daily showering, deodorant use, and face-washing become more important than they were before. These aren't optional extras -- they're practical responses to the biological changes happening in your body.
+**Example: reading a band.** Omar is 13 and sees no sign. The band for boys is 9 to 14. He lies in it, near the end, so this is usual and no illness. If nothing has come by 14, he asks a doctor, who most often finds that he is only late. Ana is 7, and breasts begin to grow. The band for girls begins at 8. She lies before it, so a doctor looks for the reason, and there is help.
+
+Early or late is mostly a matter of family, and health and food play a part. Some bodies develop in another way from birth. Some need medical help to start. Some people feel that the changes do not fit who they are. A doctor and a grown-up they trust can listen, and nobody is alone with it.
+
+Wash with water and mild soap when you sweat, and use a deodorant if you like. For spots, use gentle soap and do not squeeze. If they hurt or are many, see a doctor. With pads, tampons or cups, follow the paper in the box and change them in time. Change a tampon after 4 to 8 hours, and never leave one in for longer than 8. A school nurse often has some.
+
+Ask a doctor within days about very painful periods, a new pad needed every hour or two, or bleeding longer than 7 days. If you soak a pad every hour for several hours, ask the same day. Ask also about itching, a bad smell, no period by 15, or none for three months after they have begun.
+
+Get help now for sudden strong pain in a testicle, also at night: go to the emergency room, because hours count. Get help now for fainting, or for strong belly pain that gets worse. Get help now for heavy bleeding if you are pale, dizzy, weak or faint. Get help now if you cannot pass water and it hurts a lot. If somebody does not wake up, call 911. For a high fever with a rash while using a tampon, take it out and call 911.
+
+Moods have many reasons, and hormones are one part. If you feel low for two weeks, tell somebody. You may tell sooner.
+
+Your body belongs to you. If somebody touches you in a way you do not want, wants a touch kept secret, hurts you or asks for pictures of your body, that is wrong. It is not your fault. You may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence. Call 911 if there is danger now. Tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does. To find the number of child-protection services or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof.
+
+If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. If there is danger now, call 911.

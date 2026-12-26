@@ -1,0 +1,152 @@
+{
+ "title": "Gilgamesh: the king and death",
+ "intro": "You are learning one of the oldest long poems we have. In it a king loses a friend and asks what a person can do, since all die.",
+ "errors": {
+  "hears-a-fight": {
+   "means": "Somebody may be afraid without looking for a way out.",
+   "next": "Ask whether the person tries to get round death."
+  },
+  "hears-the-day": {
+   "means": "Food or a feast may be named for another reason.",
+   "next": "Ask whether today itself is the answer."
+  },
+  "hears-a-work": {
+   "means": "A building or a song may be named for somebody else’s sake.",
+   "next": "Ask whether it is to last longer than its maker."
+  },
+  "hears-remembering": {
+   "means": "A loved one may be named without being the point.",
+   "next": "Ask whether it is about keeping hold of another person."
+  },
+  "starts-at-the-end": {
+   "means": "You may be reading the question from last to first.",
+   "next": "Say which step could not happen without the other two."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the parts but not the link between them.",
+   "next": "Ask of each pair which one makes the other possible."
+  }
+ },
+ "tasks": {
+  "which-answer": {
+   "title": "Which answer?",
+   "about": "This checks that you can tell four answers to death apart."
+  },
+  "what-comes-first": {
+   "title": "What comes first?",
+   "about": "This checks that you know the order of the story and of how it reached us."
+  },
+  "the-last-page": {
+   "title": "The last page",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The passage, in short:\n{p}\nA reader writes:\n“{c}”",
+   "say": "Underline what the passage really shows. What did the reader add? Find a second reading that fits the passage as well. Then compare:\n{k}\nWrite a sentence that begins with “I read the ending as” or “I read this as”, and give your reason.",
+   "watch": [
+    {
+     "see": "If you wrote “The author wants to say”:",
+     "means": "You speak for somebody whom nobody can ask.",
+     "next": "Write “The passage shows”."
+    },
+    {
+     "see": "If your second reading is the opposite of the first:",
+     "means": "The passage is open.",
+     "next": "Look for a word that speaks for one of them."
+    },
+    {
+     "see": "If you say that anything goes:",
+     "means": "The passage has dropped out.",
+     "next": "Name a reading that it does not allow."
+    }
+   ],
+   "safety": "This story is about losing somebody. You may choose another passage, stop, or talk with somebody you trust. You do not have to write about your own life.",
+   "values": {
+    "it shows him pointing at the wall; that he is at peace is a reading, and a good one; he could also be proud, or tired": "It shows the king pointing at the wall. That he is at peace is a reading, and a good one. He could also be proud, or tired.",
+    "one voice says so; the king hears it and goes on; clothes, child and family are more than fun": "One voice says so, and the king hears it and goes on. Clothes, a young child and family are more than fun.",
+    "nothing in the line says evil; it explains why a snake can shed its skin and look young again": "Nothing in the line says “evil”. It explains why a snake can shed its skin and look young again.",
+    "he has crossed the whole world; whoever cannot beat sleep cannot beat death: that is how many read it": "He has crossed the whole world. Whoever cannot beat sleep cannot beat death: that is how many read it."
+   }
+  },
+  "a-letter-from-the-walls": {
+   "title": "A letter from the walls",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "You write as {v}.\nTo:\n{t}",
+   "say": "Write 120 to 150 words. Bring in one thing that can be touched, such as bread, brick, an oar or clay. Let the letter say this:\n{s}\nLet it answer the question of what stays, without the word “death”. Read it aloud and cross out one sentence that explains too much.",
+   "watch": [
+    {
+     "see": "If your letter gives advice in every line:",
+     "means": "It preaches.",
+     "next": "Tell a small thing that happened."
+    },
+    {
+     "see": "If all voices sound like you:",
+     "means": "You do not yet know what this person does all day.",
+     "next": "Begin with the work."
+    },
+    {
+     "see": "If you are surprised by your own answer:",
+     "means": "The voice has begun to live.",
+     "next": "Keep that sentence."
+    }
+   ],
+   "values": {
+    "the king who has just left without taking her advice": "The king who has just left without taking her advice.",
+    "why she still sets out bread for the next guest": "Why she still sets out bread for the next guest.",
+    "his old master on the far shore": "His old master on the far shore.",
+    "what he sees when he walks along the wall of Uruk": "What he sees when he walks along the wall of Uruk.",
+    "the king": "The king.",
+    "whose hands made the wall": "Whose hands made the wall.",
+    "a reader in four thousand years": "A reader in four thousand years.",
+    "what he hopes will not break off": "What he hopes will not break off."
+   }
+  }
+ },
+ "lines": {
+  "answer": "All people die. Which answer does this line give?",
+  "answer.f": "The person tries not to die, or not to grow old.",
+  "answer.d": "Today itself is the answer.",
+  "answer.w": "A work or a name is to outlive its maker.",
+  "answer.m": "The point is another person, who must not be forgotten.",
+  "answer.w1": "He wants to learn how to escape death.",
+  "answer.w2": "The plant would undo his age.",
+  "answer.w3": "The ships are to find a way out.",
+  "answer.w4": "He takes a test to win life without end.",
+  "answer.w5": "He pays in order not to age.",
+  "answer.w6": "She hopes to come back.",
+  "answer.w7": "He sets out to find a way round.",
+  "answer.w8": "So Siduri speaks in the older version.",
+  "answer.w9": "The strawberry of today is enough.",
+  "answer.w10": "The summer that is here counts.",
+  "answer.w11": "Small good things of each day are the share.",
+  "answer.w12": "The evening itself is what matters.",
+  "answer.w13": "Today is all that she needs.",
+  "answer.w14": "The afternoon is the treasure.",
+  "answer.w15": "The wall will still stand when the king is gone.",
+  "answer.w16": "The name is to live on.",
+  "answer.w17": "The trees will outlive her.",
+  "answer.w18": "The sign will stay when he has gone.",
+  "answer.w19": "The bridge is what remains of the work.",
+  "answer.w20": "Clay lasts longer than a voice.",
+  "answer.w21": "The knowledge is to go on without him.",
+  "answer.w22": "All shall know who Enkidu was.",
+  "answer.w23": "The statue is for the friend, not for his own name.",
+  "answer.w24": "The soup brings him to the table.",
+  "answer.w25": "The empty number speaks of him.",
+  "answer.w26": "The story keeps him close.",
+  "answer.w27": "He holds on to her.",
+  "answer.w28": "Each name is one person who is not forgotten.",
+  "order1": "Think of how the king finds a friend. In which order does it happen?",
+  "order1.why": "The complaint of the people is the reason for Enkidu, and the fight comes before the friendship.",
+  "order2": "Think of the way from triumph to loss. In which order does it happen?",
+  "order2.why": "The two great deeds are the reason that the gods give for Enkidu’s death.",
+  "order3": "Think of the way to Utnapishtim. In which order does it happen?",
+  "order3.why": "Grief drives him out, and only the ferryman can take him over the last water.",
+  "order4": "Think of the end of the world. In which order does it happen?",
+  "order4.why": "He gets the plant only after he has failed the test, and loses it on the way home.",
+  "order5": "Think of how the poem came to us. In which order does it happen?",
+  "order5.why": "The tablets had to be made, buried and found before anybody could read them again.",
+  "answer.w29": "She looks for a way not to grow old.",
+  "answer.w30": "Tonight is enough for him.",
+  "answer.w31": "The picture is to outlive her.",
+  "answer.w32": "The point is who he was."
+ }
+}

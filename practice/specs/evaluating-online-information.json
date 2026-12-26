@@ -1,0 +1,791 @@
+{
+ "topic": "evaluating-online-information",
+ "learner": "self",
+ "understand": {
+  "lateral": "lateral reading: leave the page, open a new tab and look what others say about the site, the writer or the claim",
+  "three": "three questions: who is behind it? what is the evidence? what do others say?",
+  "inside": "looks, a serious tone, “About us”, .org, many likes: all this can be made by anybody; it proves little",
+  "indep": "independent sources found it out by themselves; twenty copies of one page are one source",
+  "origin": "go back to the origin: the study, the full speech, the first photo",
+  "interest": "an interest (money, a cause) is a reason to look twice, not a proof that it is false",
+  "open": "not found out is a fair result: “I do not know yet”",
+  "fair": "check what you like as strictly as what you dislike"
+ },
+ "can": {
+  "weigh": {
+   "claim": "recognize",
+   "does": "tells good reasons for trust from empty ones"
+  },
+  "move": {
+   "claim": "explain",
+   "does": "chooses the next step in checking"
+  },
+  "note": {
+   "claim": "produce",
+   "does": "writes a short verdict with reasons and gaps"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "checks a claim that one would like to be true"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor of the right answer",
+   "suggests": "the two may still be one thing for you",
+   "next": "say in one sentence what the one does and the other does not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not know the word yet",
+   "next": "read the meaning on the page once more, then find the word in the clue that decides"
+  },
+  "goes-by-looks": {
+   "looks": "takes something for a good reason that anybody can make",
+   "suggests": "it looks like care or like knowledge",
+   "next": "ask: what would it cost a cheat to add this?"
+  },
+  "doubts-good-evidence": {
+   "looks": "passes over a reason that counts",
+   "suggests": "may have learned that nothing can be trusted",
+   "next": "ask: could the makers of the page control this?"
+  },
+  "stays-on-the-page": {
+   "looks": "looks for the answer on the page itself",
+   "suggests": "school teaches to read closely",
+   "next": "ask: who else knows something about it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-count",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "count",
+    "groups": {
+     "y": "yes, it counts",
+     "n": "no, it proves little"
+    },
+    "items": [
+     {
+      "t": "Two teams measured it separately and got nearly the same.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "It links to the study, and the study really says so.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "An encyclopedia names the institute behind the site.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The writer names what is not yet known.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Last month they printed: “We were wrong about the date; it was 1911.”",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A university’s own page lists the writer as an expert on it.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Even a group that would like the opposite reports the same number.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The full speech has the sentence, with the same meaning.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "It says how many people were asked, and how they were chosen.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The photo’s first use is found: same place, same day as claimed.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Three reporters were there and tell the same story.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Somebody else worked it out again from the same table.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The page looks neat and has no spelling mistakes.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The address ends in .org, not in .com.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“About us” says: “We are the most trusted site on this topic.”",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Forty thousand people pressed “Like” within two days.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The same text stands word for word on twenty other sites.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The man in the picture wears a white coat and looks serious.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "It stands first in the search, above all the others.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A famous singer says so, and it is about medicine.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "It has eleven footnotes; you have opened none.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "You have always thought so yourself, and so has your family.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A friend you trust sent it on with three exclamation marks.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The number in the headline is very exact: 73.4 percent.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The museum named in the text confirms it on its own site.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The page gives the date of the measurement and the tool that was used.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Two witnesses who do not know each other describe the same thing.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-evidence"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The page has a gold seal: “100% verified”.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The writer uses many difficult words.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The video has sad music and a serious voice.",
+      "g": "n",
+      "e": {
+       "y": "goes-by-looks"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-next-step",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "pairs": [
+     {
+      "q": "You have never heard of the site “Moss Health Today”.",
+      "a": "look up the site in a new tab",
+      "near": [
+       "find a second source that did not copy",
+       "look for the date and a newer version"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "“Institute for Better Sleep” sounds good; it might belong to a maker of beds.",
+      "a": "look up the site in a new tab",
+      "near": [
+       "find a second source that did not copy",
+       "look for the date and a newer version"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "Before you read a long article, you want to know in a minute who is behind it.",
+      "a": "look up the site in a new tab",
+      "near": [
+       "find a second source that did not copy",
+       "look for the date and a newer version"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "“The mayor said that children are lazy.” Only this half sentence is quoted.",
+      "a": "find the full speech or text",
+      "near": [
+       "search for the picture’s first use",
+       "look up the site in a new tab"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "A post quotes four words from a book in quotation marks.",
+      "a": "find the full speech or text",
+      "near": [
+       "search for the picture’s first use",
+       "look up the site in a new tab"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "“Scientist: chocolate is healthy,” says the headline; the interview is linked.",
+      "a": "find the full speech or text",
+      "near": [
+       "search for the picture’s first use",
+       "look up the site in a new tab"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "A photo of a shark on a flooded street goes round after each storm.",
+      "a": "search for the picture’s first use",
+      "near": [
+       "look for the date and a newer version",
+       "find the full speech or text"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "The picture is said to show yesterday’s fire, but the trees have no leaves, and it is July.",
+      "a": "search for the picture’s first use",
+      "near": [
+       "look for the date and a newer version",
+       "find the full speech or text"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "Somebody posts a drawing as “found in an old grave”.",
+      "a": "search for the picture’s first use",
+      "near": [
+       "look for the date and a newer version",
+       "find the full speech or text"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "“Nine out of ten dentists recommend it.”",
+      "a": "ask how it was counted",
+      "near": [
+       "find the full speech or text",
+       "look for the date and a newer version"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "“Crime has doubled!” It went from one case to two.",
+      "a": "ask how it was counted",
+      "near": [
+       "find the full speech or text",
+       "look for the date and a newer version"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "A poll says 80 percent; only visitors of a fan page could vote.",
+      "a": "ask how it was counted",
+      "near": [
+       "find the full speech or text",
+       "look for the date and a newer version"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "A list of bus prices, without any year.",
+      "a": "look for the date and a newer version",
+      "near": [
+       "ask how it was counted",
+       "look up the site in a new tab"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "“The tallest building in the world” stands in an article from 1995.",
+      "a": "look for the date and a newer version",
+      "near": [
+       "ask how it was counted",
+       "look up the site in a new tab"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "The advice on car seats is from your grandmother’s days.",
+      "a": "look for the date and a newer version",
+      "near": [
+       "ask how it was counted",
+       "look up the site in a new tab"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "Ten sites report it, and each names the same blog.",
+      "a": "find a second source that did not copy",
+      "near": [
+       "look up the site in a new tab",
+       "ask how it was counted"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "One neighbor’s post is the only trace of the big news.",
+      "a": "find a second source that did not copy",
+      "near": [
+       "look up the site in a new tab",
+       "ask how it was counted"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "Two articles agree word for word, even in a spelling mistake.",
+      "a": "find a second source that did not copy",
+      "near": [
+       "look up the site in a new tab",
+       "ask how it was counted"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "A page called “City News 24” looks like a newspaper, but you have never seen it in your city.",
+      "a": "look up the site in a new tab",
+      "near": [
+       "find a second source that did not copy",
+       "look for the date and a newer version"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "You want to know whether “Friends of Clean Water” is a group of neighbors or a company.",
+      "a": "look up the site in a new tab",
+      "near": [
+       "find a second source that did not copy",
+       "look for the date and a newer version"
+      ],
+      "w": "w20"
+     },
+     {
+      "q": "“The report says: ‘It failed.’” Two words, and the report is long.",
+      "a": "find the full speech or text",
+      "near": [
+       "search for the picture’s first use",
+       "look up the site in a new tab"
+      ],
+      "w": "w21"
+     },
+     {
+      "q": "A clip of nine seconds shows a singer saying: “I hate music.”",
+      "a": "find the full speech or text",
+      "near": [
+       "search for the picture’s first use",
+       "look up the site in a new tab"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "A photo of a huge crowd is said to be from today’s match, but all wear winter coats in August.",
+      "a": "search for the picture’s first use",
+      "near": [
+       "look for the date and a newer version",
+       "find the full speech or text"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "The same photo of a lost dog is said to come from three different towns.",
+      "a": "search for the picture’s first use",
+      "near": [
+       "look for the date and a newer version",
+       "find the full speech or text"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "“Students read twice as much as before.”",
+      "a": "ask how it was counted",
+      "near": [
+       "find the full speech or text",
+       "look for the date and a newer version"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "“This toothpaste makes teeth 50 percent whiter.”",
+      "a": "ask how it was counted",
+      "near": [
+       "find the full speech or text",
+       "look for the date and a newer version"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "A page lists the planets and counts nine.",
+      "a": "look for the date and a newer version",
+      "near": [
+       "ask how it was counted",
+       "look up the site in a new tab"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "A page on camp rules has a note at the top: “Draft”.",
+      "a": "look for the date and a newer version",
+      "near": [
+       "ask how it was counted",
+       "look up the site in a new tab"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "A single blog says that the school will close; it names nobody.",
+      "a": "find a second source that did not copy",
+      "near": [
+       "look up the site in a new tab",
+       "ask how it was counted"
+      ],
+      "w": "w29"
+     },
+     {
+      "q": "Five videos tell the story, and all five show the same post.",
+      "a": "find a second source that did not copy",
+      "near": [
+       "look up the site in a new tab",
+       "ask how it was counted"
+      ],
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-verdict-in-five-lines",
+   "can": "note",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“Listening to music makes plants grow twice as fast,” says a shop for loudspeakers",
+      "f": "the shop names a school experiment with four plants; two plant books say light and water matter most and do not mention music"
+     },
+     {
+      "c": "“The old mill burned down in 1911,” says a page on the town’s history",
+      "f": "a newspaper from 1911 reports the fire; the town museum gives the same year; the page itself names no source"
+     },
+     {
+      "c": "“Our river is the cleanest in the country,” says the town’s tourist office",
+      "f": "no measurement is named; a list by the water office shows it in place 14 of 60"
+     },
+     {
+      "c": "“People blink less at screens,” says an eye doctor in an interview",
+      "f": "several studies found that; how much less differs from one to the other"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a made-up claim: {c} | what you found in new tabs: {f}",
+   "ask": "write a verdict in five lines: the claim in your words; who says it, and what they gain; the best evidence for; the best evidence against, or what is missing; how sure you are, from 1 to 5 | what would change your number by two steps? | read it as somebody who would like the claim to be true: is it fair? | shorten it to one sentence for a friend",
+   "watch": [
+    {
+     "see": "writes only “true” or “false”",
+     "means": "the number and the gap say more",
+     "next": "add “since” and “but”"
+    },
+    {
+     "see": "says it is false, since the shop wants to sell",
+     "means": "an interest is a reason to look twice",
+     "next": "ask: what does the evidence say?"
+    },
+    {
+     "see": "gives a 5 or a 1 each time",
+     "means": "much lies between",
+     "next": "what would a 3 look like?"
+    }
+   ],
+   "safety": "made-up claims; for a real question about your health ask a parent, a doctor or a pharmacist"
+  },
+  {
+   "id": "the-claim-you-like",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "students learn better if school starts later",
+      "w": "a student who likes to sleep"
+     },
+     {
+      "l": "video games make you quicker",
+      "w": "somebody who plays a lot"
+     },
+     {
+      "l": "homework is useless",
+      "w": "somebody with a pile of it"
+     },
+     {
+      "l": "dogs are smarter than cats",
+      "w": "the owner of a dog"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; a device if you like",
+   "setup": "the claim: {l} | you are {w}, and you would love it to be true",
+   "ask": "write what would be good evidence, before you look: who would have to measure what? | write a query that looks for the claim, and one that looks for the opposite | if you search: open three pages in new tabs; find out first who is behind each | which one would you have believed at once, had you not looked? | is the claim too wide? make it smaller, so that evidence can fit it: for whom, how much, at what age? | did you check the pages you liked as strictly as the others?",
+   "watch": [
+    {
+     "see": "searches only for the claim",
+     "means": "one finds what one asks for",
+     "next": "add: “studies against” or ask the opposite"
+    },
+    {
+     "see": "ends with “it depends”",
+     "means": "often true, but not yet an answer",
+     "next": "say on what it depends"
+    },
+    {
+     "see": "finds good reasons on both sides",
+     "means": "then that is the result",
+     "next": "write both, and which is stronger"
+    }
+   ],
+   "safety": "harmless topics; no party and no news outlet is graded here"
+  }
+ ],
+ "left_out": {
+  "signs of a false message": "phishing-and-scams",
+  "finding pages": "basic-web-searching and using-google-search",
+  "outlets or parties as good or bad": "not scored, on purpose; all sites are invented"
+ },
+ "sources": [
+  "https://ed.stanford.edu (summary only: fact checkers leave the page and open new tabs) ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8012470/ (summary only)",
+  "https://cor.inquirygroup.org (opened; gave no text)",
+  "examples of claims: invented; that people blink less at screens: https://www.aao.org (refused; summary only)"
+ ],
+ "lines": {
+  "count": "a page makes a claim. Is this a good reason to trust it more?",
+  "count.y": "it comes from outside the page, or it can be checked",
+  "count.n": "anybody can make it or buy it, or it has nothing to do with the claim",
+  "count.w1": "they did not copy from each other",
+  "count.w2": "you can check it at the origin",
+  "count.w3": "others say so, not the page itself",
+  "count.w4": "honest about the gaps, and you can check them",
+  "count.w5": "they correct mistakes in the open",
+  "count.w6": "knowledge of the subject, confirmed elsewhere",
+  "count.w7": "it goes against its own interest",
+  "count.w8": "checked at the origin",
+  "count.w9": "you can judge the method",
+  "count.w10": "the origin fits",
+  "count.w11": "three pairs of eyes",
+  "count.w12": "it was tested from outside",
+  "count.w13": "care with looks is cheap",
+  "count.w14": "nearly anybody can get .org",
+  "count.w15": "they say so themselves",
+  "count.w16": "people like what they enjoy, true or not",
+  "count.w17": "twenty copies are one source",
+  "count.w18": "a coat can be bought",
+  "count.w19": "a program guessed that it fits",
+  "count.w20": "fame in one field is no knowledge in another",
+  "count.w21": "they may lead nowhere, or say something else",
+  "count.w22": "a good feeling is no evidence",
+  "count.w23": "your friend may not have checked it either",
+  "count.w24": "exact is not the same as right",
+  "next": "which step checks this best?",
+  "next.why": "ask what is in doubt: the maker, the words, the picture, the number, or the age",
+  "next.w1": "who runs it, and what do others say about it?",
+  "next.w2": "others may tell who pays",
+  "next.w3": "that is lateral reading",
+  "next.w4": "the other half may turn it round",
+  "next.w5": "read the sentences before and after",
+  "next.w6": "perhaps the scientist said “in small amounts”",
+  "next.w7": "it may be from another year, or put together",
+  "next.w8": "find where it stood first",
+  "next.w9": "perhaps an artist made it last year",
+  "next.w10": "how many were asked, and what exactly?",
+  "next.w11": "from how many to how many?",
+  "next.w12": "who was asked decides what it means",
+  "next.w13": "prices change",
+  "next.w14": "something taller may have been built since",
+  "next.w15": "rules have changed since then",
+  "next.w16": "ten times one is one",
+  "next.w17": "big news leaves more than one trace",
+  "next.w18": "one was copied from the other",
+  "count.w25": "You checked it with the one who should know.",
+  "count.w26": "Others can check it or measure again.",
+  "count.w27": "They could not agree on it beforehand.",
+  "count.w28": "Anybody can draw a seal.",
+  "count.w29": "Hard words can hide a weak reason.",
+  "count.w30": "Music moves you and proves nothing.",
+  "next.w19": "Others can tell you whether it is a real newspaper.",
+  "next.w20": "The page itself may not tell you.",
+  "next.w21": "What failed? The sentence around it tells you.",
+  "next.w22": "Perhaps the next sentence was: “... said nobody ever.”",
+  "next.w23": "It may be from another day or another place.",
+  "next.w24": "Its first use shows where it belongs.",
+  "next.w25": "Before what, and who counted the books?",
+  "next.w26": "Whiter than what, and measured by whom?",
+  "next.w27": "Since 2006 astronomers have counted eight.",
+  "next.w28": "There may be a finished version.",
+  "next.w29": "Big news should be found somewhere else too.",
+  "next.w30": "Five videos about one post are one source."
+ }
+}

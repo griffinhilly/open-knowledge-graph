@@ -1,0 +1,947 @@
+{
+ "topic": "what-is-an-argument",
+ "learner": "self",
+ "understand": {
+  "what": "an argument gives at least one reason (a premise) for a claim (the conclusion)",
+  "calm": "in logic the word has nothing to do with a quarrel",
+  "test": "put therefore between two parts: does it make sense in one direction? then the part after it is the conclusion",
+  "place": "the conclusion can stand first, in the middle or last",
+  "words": "so, therefore, because, since often mark the parts; but since can also tell time, and many arguments use no such word",
+  "if": "an if-then sentence alone claims only the link; it does not say that either half is true"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells an argument from bare claims and from a lone if-then sentence"
+  },
+  "point": {
+   "claim": "recognize",
+   "does": "points to the conclusion wherever it stands"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "writes a talk in premise-conclusion form"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds an argument in logic or math and finds which premise it cannot do without"
+  }
+ },
+ "errors": {
+  "topic-is-enough": {
+   "looks": "calls claims on one topic an argument",
+   "suggests": "they belong together, but none gives a reason for another",
+   "next": "put “therefore” between them: does it make sense?"
+  },
+  "trusts-the-signal-word": {
+   "looks": "sees so, since or because and decides by it",
+   "suggests": "these words have other jobs too",
+   "next": "ask what the word does here: time, amount, or reason?"
+  },
+  "misses-the-quiet-argument": {
+   "looks": "overlooks an argument with no signal word",
+   "suggests": "may wait for because or therefore",
+   "next": "try “therefore” between the parts, both ways round"
+  },
+  "takes-if-then-for-an-argument": {
+   "looks": "calls a lone if-then sentence an argument",
+   "suggests": "it links two things and claims neither",
+   "next": "ask: does the speaker say that the if-part is true?"
+  },
+  "overlooks-the-second-step": {
+   "looks": "takes an argument for a lone if-then sentence",
+   "suggests": "there is a second sentence that says the if-part is true, or the then-part false",
+   "next": "read on to the end"
+  },
+  "takes-a-reason-for-the-conclusion": {
+   "looks": "points to a reason",
+   "suggests": "may have gone by the place or by the strongest words",
+   "next": "ask of each sentence: is it backed up, or does it back up?"
+  },
+  "takes-the-last-sentence": {
+   "looks": "points to the last sentence",
+   "suggests": "the conclusion often stands there, but not always",
+   "next": "put “therefore” in front of it and read the rest first"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "argument-claims-or-only-if",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "arg": "an argument: a premise supports a conclusion",
+     "cl": "only claims: none supports another",
+     "if": "only a conditional: one if-then claim"
+    },
+    "items": [
+     {
+      "t": "All squares have four sides. This shape is a square. So it has four sides.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "17 is not even: it leaves a remainder of 1 when you divide it by 2.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The number ends in 5. It can be divided by 5.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Either the key is in the drawer or it is in the coat. It is not in the drawer. It must be in the coat.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "All birds have feathers. This animal has none. It is not a bird.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "If it is a whole number that ends in 0, it is even. 340 ends in 0. So 340 is even.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "If the lamp were on, we would see light under the door. We see none. The lamp is off.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "You can trust the scale. I put a 1-kilogram weight on it, and it showed 1 kilogram.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The library must be open, since the lights are on and people are walking out with books.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Mia cannot have been at the pool. She was on the stage at that hour, and forty people saw her.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The two angles add up to 180 degrees, and one is 70. The other is 110.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Nobody but Omar has the code. The door was opened with the code. Omar opened it, or he gave the code away.",
+      "g": "arg",
+      "e": {
+       "cl": "misses-the-quiet-argument",
+       "if": "overlooks-the-second-step"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The soup is salty. The bread is fresh. The table is round.",
+      "g": "cl",
+      "e": {
+       "arg": "topic-is-enough"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The library has been open since 2019.",
+      "g": "cl",
+      "e": {
+       "arg": "trusts-the-signal-word"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A triangle has three sides. A square has four. A pentagon has five.",
+      "g": "cl",
+      "e": {
+       "arg": "topic-is-enough"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It was so cold that the lake froze.",
+      "g": "cl",
+      "e": {
+       "arg": "trusts-the-signal-word"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "My brother likes chess, and my sister likes judo.",
+      "g": "cl",
+      "e": {
+       "arg": "topic-is-enough"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "I think cats are better than dogs. I have always thought so.",
+      "g": "cl",
+      "e": {
+       "arg": "topic-is-enough"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The train left at six. Then it began to rain.",
+      "g": "cl",
+      "e": {
+       "arg": "topic-is-enough"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Everybody is wrong about this, and you most of all!",
+      "g": "cl",
+      "e": {
+       "arg": "topic-is-enough"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Seven is a prime number. So is eleven.",
+      "g": "cl",
+      "e": {
+       "arg": "trusts-the-signal-word"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The museum is closed on Mondays. It has two floors.",
+      "g": "cl",
+      "e": {
+       "arg": "topic-is-enough"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The recipe needs three eggs. Beat them so that they foam.",
+      "g": "cl",
+      "e": {
+       "arg": "trusts-the-signal-word"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Some people say the bridge is safe. Some people say it is not.",
+      "g": "cl",
+      "e": {
+       "arg": "topic-is-enough"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "She has practiced every day since May, and he has not.",
+      "g": "cl",
+      "e": {
+       "arg": "trusts-the-signal-word"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The match will be moved if it rains.",
+      "g": "if",
+      "e": {
+       "arg": "takes-if-then-for-an-argument"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Whenever a number can be divided by 6, it can be divided by 3.",
+      "g": "if",
+      "e": {
+       "arg": "takes-if-then-for-an-argument"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "If Lena had the ticket, she would be inside by now.",
+      "g": "if",
+      "e": {
+       "arg": "takes-if-then-for-an-argument"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Should we win on Friday, we play again on Sunday.",
+      "g": "if",
+      "e": {
+       "arg": "takes-if-then-for-an-argument"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Unless the shop is open, we will eat at home.",
+      "g": "if",
+      "e": {
+       "arg": "takes-if-then-for-an-argument"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Suppose the battery is empty: then the clock stops.",
+      "g": "if",
+      "e": {
+       "arg": "takes-if-then-for-an-argument"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Only if you have a ticket can you go in.",
+      "g": "if",
+      "e": {
+       "arg": "takes-if-then-for-an-argument"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "If tomorrow is Friday, then today is Thursday.",
+      "g": "if",
+      "e": {
+       "arg": "takes-if-then-for-an-argument"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "If all the lights go green at once, something is broken.",
+      "g": "if",
+      "e": {
+       "arg": "takes-if-then-for-an-argument"
+      },
+      "w": "r34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-conclusion",
+   "can": "point",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "concl",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The road is wet everywhere. It must have rained during the night. The street cleaner does not come on Sundays.",
+      "a": "It must have rained during the night.",
+      "no": {
+       "The road is wet everywhere.": "takes-a-reason-for-the-conclusion",
+       "The street cleaner does not come on Sundays.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You should take the stairs. The elevator is being repaired. The office is only on the second floor.",
+      "a": "You should take the stairs.",
+      "no": {
+       "The elevator is being repaired.": "takes-a-reason-for-the-conclusion",
+       "The office is only on the second floor.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "All even numbers can be divided by 2. 58 is even. 58 can be divided by 2.",
+      "a": "58 can be divided by 2.",
+      "no": {
+       "All even numbers can be divided by 2.": "takes-a-reason-for-the-conclusion",
+       "58 is even.": "takes-a-reason-for-the-conclusion"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "This is not a rectangle. One of its angles is 80 degrees. All angles of a rectangle are 90 degrees.",
+      "a": "This is not a rectangle.",
+      "no": {
+       "One of its angles is 80 degrees.": "takes-a-reason-for-the-conclusion",
+       "All angles of a rectangle are 90 degrees.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Every ticket has a number. This paper has no number. So this paper is not a ticket at all.",
+      "a": "So this paper is not a ticket at all.",
+      "no": {
+       "Every ticket has a number.": "takes-a-reason-for-the-conclusion",
+       "This paper has no number.": "takes-a-reason-for-the-conclusion"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The cake was cut before noon. Aunt Rosa is not the one who cut it. She only came at three.",
+      "a": "Aunt Rosa is not the one who cut it.",
+      "no": {
+       "The cake was cut before noon.": "takes-a-reason-for-the-conclusion",
+       "She only came at three.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Bats feed their young with milk. Only mammals do that. So a bat is a mammal.",
+      "a": "So a bat is a mammal.",
+      "no": {
+       "Bats feed their young with milk.": "takes-a-reason-for-the-conclusion",
+       "Only mammals do that.": "takes-a-reason-for-the-conclusion"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The two triangles have the same area. They have the same base. They also have the same height.",
+      "a": "The two triangles have the same area.",
+      "no": {
+       "They have the same base.": "takes-a-reason-for-the-conclusion",
+       "They also have the same height.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Nobody was home at four. The parcel is with a neighbor. The van came at four, and it never leaves parcels at the door.",
+      "a": "The parcel is with a neighbor.",
+      "no": {
+       "Nobody was home at four.": "takes-a-reason-for-the-conclusion",
+       "The van came at four, and it never leaves parcels at the door.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "We need a bigger pot. Twelve people are coming. This pot is enough for five.",
+      "a": "We need a bigger pot.",
+      "no": {
+       "Twelve people are coming.": "takes-a-reason-for-the-conclusion",
+       "This pot is enough for five.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The number 91 can be divided by 7. It is not a prime number, then. 91 is larger than 7.",
+      "a": "It is not a prime number, then.",
+      "no": {
+       "The number 91 can be divided by 7.": "takes-a-reason-for-the-conclusion",
+       "91 is larger than 7.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The lamp works in the kitchen. It does not work in the hall. The outlet in the hall is the trouble, not the lamp.",
+      "a": "The outlet in the hall is the trouble, not the lamp.",
+      "no": {
+       "The lamp works in the kitchen.": "takes-a-reason-for-the-conclusion",
+       "It does not work in the hall.": "takes-a-reason-for-the-conclusion"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "We should close the window. The papers are flying off the table. We need them in order.",
+      "a": "We should close the window.",
+      "no": {
+       "The papers are flying off the table.": "takes-a-reason-for-the-conclusion",
+       "We need them in order.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Any whole number ends in 0, 2, 4, 6 or 8 if it is even. The number 7,413 is odd. It ends in 3.",
+      "a": "The number 7,413 is odd.",
+      "no": {
+       "Any whole number ends in 0, 2, 4, 6 or 8 if it is even.": "takes-a-reason-for-the-conclusion",
+       "It ends in 3.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The first page is missing. The story starts in the middle of a sentence. The pages are numbered from 2.",
+      "a": "The first page is missing.",
+      "no": {
+       "The story starts in the middle of a sentence.": "takes-a-reason-for-the-conclusion",
+       "The pages are numbered from 2.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The coin says 1985. Coins carry the year in which they were struck. It was not lost before 1985.",
+      "a": "It was not lost before 1985.",
+      "no": {
+       "The coin says 1985.": "takes-a-reason-for-the-conclusion",
+       "Coins carry the year in which they were struck.": "takes-a-reason-for-the-conclusion"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "No one under twelve may ride alone. Finn needs somebody with him. He is ten.",
+      "a": "Finn needs somebody with him.",
+      "no": {
+       "No one under twelve may ride alone.": "takes-a-reason-for-the-conclusion",
+       "He is ten.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The bridge can carry the truck. It is built for 20 tons. The truck weighs 14 tons with its load.",
+      "a": "The bridge can carry the truck.",
+      "no": {
+       "It is built for 20 tons.": "takes-a-reason-for-the-conclusion",
+       "The truck weighs 14 tons with its load.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The plant by the window grew. The one in the closet got the same water and did not grow. The light made the difference.",
+      "a": "The light made the difference.",
+      "no": {
+       "The plant by the window grew.": "takes-a-reason-for-the-conclusion",
+       "The one in the closet got the same water and did not grow.": "takes-a-reason-for-the-conclusion"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Three of the five judges voted for Ada. Three is more than half of five. So Ada has a majority of the judges.",
+      "a": "So Ada has a majority of the judges.",
+      "no": {
+       "Three of the five judges voted for Ada.": "takes-a-reason-for-the-conclusion",
+       "Three is more than half of five.": "takes-a-reason-for-the-conclusion"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Both keys fit this lock. They have the same shape. The lock opens for one shape only.",
+      "a": "They have the same shape.",
+      "no": {
+       "Both keys fit this lock.": "takes-a-reason-for-the-conclusion",
+       "The lock opens for one shape only.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "There is somebody in the house. The curtain moved. All windows are shut, and there is no pet.",
+      "a": "There is somebody in the house.",
+      "no": {
+       "The curtain moved.": "takes-a-reason-for-the-conclusion",
+       "All windows are shut, and there is no pet.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The angles of a triangle add up to 180 degrees. The third angle is 60 degrees. The first two add up to 120 degrees.",
+      "a": "The third angle is 60 degrees.",
+      "no": {
+       "The angles of a triangle add up to 180 degrees.": "takes-a-reason-for-the-conclusion",
+       "The first two add up to 120 degrees.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Half of the class has read the book. We should not talk about the ending yet. The other half would like to be surprised.",
+      "a": "We should not talk about the ending yet.",
+      "no": {
+       "Half of the class has read the book.": "takes-a-reason-for-the-conclusion",
+       "The other half would like to be surprised.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The map must be more than sixty years old. It shows a railroad that was taken away in 1960. New maps do not show it.",
+      "a": "The map must be more than sixty years old.",
+      "no": {
+       "It shows a railroad that was taken away in 1960.": "takes-a-reason-for-the-conclusion",
+       "New maps do not show it.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Each of the 5 boxes holds 12 pencils. No box has been opened. There are 60 pencils in the boxes.",
+      "a": "There are 60 pencils in the boxes.",
+      "no": {
+       "Each of the 5 boxes holds 12 pencils.": "takes-a-reason-for-the-conclusion",
+       "No box has been opened.": "takes-a-reason-for-the-conclusion"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "She has read the letter. She knew the date of the visit. Only the letter named the date.",
+      "a": "She has read the letter.",
+      "no": {
+       "She knew the date of the visit.": "takes-a-reason-for-the-conclusion",
+       "Only the letter named the date.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The shop on the corner sells no stamps. We have to go to the post office. We need stamps today.",
+      "a": "We have to go to the post office.",
+      "no": {
+       "The shop on the corner sells no stamps.": "takes-a-reason-for-the-conclusion",
+       "We need stamps today.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "x + 3 = 10. Take away 3 on both sides and the sides stay equal. So x can only be 7.",
+      "a": "So x can only be 7.",
+      "no": {
+       "x + 3 = 10.": "takes-a-reason-for-the-conclusion",
+       "Take away 3 on both sides and the sides stay equal.": "takes-a-reason-for-the-conclusion"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The rope is too short to reach the water. The well is 15 meters deep. The rope is 12 meters long.",
+      "a": "The rope is too short to reach the water.",
+      "no": {
+       "The well is 15 meters deep.": "takes-a-reason-for-the-conclusion",
+       "The rope is 12 meters long.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The poem was not written by Li Bai. It mentions a town that was founded in 1100. Li Bai died in the 8th century.",
+      "a": "The poem was not written by Li Bai.",
+      "no": {
+       "It mentions a town that was founded in 1100.": "takes-a-reason-for-the-conclusion",
+       "Li Bai died in the 8th century.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "All the old pages have a stamp. Page 9 has none. Somebody has put in a new page 9.",
+      "a": "Somebody has put in a new page 9.",
+      "no": {
+       "All the old pages have a stamp.": "takes-a-reason-for-the-conclusion",
+       "Page 9 has none.": "takes-a-reason-for-the-conclusion"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "The test was not fair. One group had an hour. The other group had only half an hour.",
+      "a": "The test was not fair.",
+      "no": {
+       "One group had an hour.": "takes-a-reason-for-the-conclusion",
+       "The other group had only half an hour.": "takes-the-last-sentence"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "The 4:10 bus is always full on Fridays. We should take the 3:50. Today is Friday, and we have four large bags.",
+      "a": "We should take the 3:50.",
+      "no": {
+       "The 4:10 bus is always full on Fridays.": "takes-a-reason-for-the-conclusion",
+       "Today is Friday, and we have four large bags.": "takes-the-last-sentence"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-a-talk-apart",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Of course we should paint the shed green. You can hardly see green between the trees, and Dad wanted it not to stand out. And green paint is what we have.",
+      "p": "1 Green is hard to see between the trees. 2 The shed should not stand out. 3 We have green paint.",
+      "c": "We should paint the shed green.",
+      "n": "sentence 1 without 2 says little: why should it be hard to see?"
+     },
+     {
+      "s": "The number cannot be 36, can it? It is odd, she told us. Besides, it is under 30.",
+      "p": "1 The number is odd. 2 It is under 30.",
+      "c": "The number is not 36.",
+      "n": "each of the two is enough by itself: 36 is even, and it is over 30"
+     },
+     {
+      "s": "Let us meet on Tuesday. Monday is a holiday, Wednesday Ravi is away, and later in the week is too late.",
+      "p": "1 Monday is a holiday. 2 Ravi is away on Wednesday. 3 Later in the week is too late.",
+      "c": "We should meet on Tuesday.",
+      "n": "take one away and another day is open"
+     },
+     {
+      "s": "Somebody has fed the fish. The food can was full this morning and now it is half empty, and the fish are not begging.",
+      "p": "1 The can was full this morning. 2 It is half empty now. 3 The fish are not begging.",
+      "c": "Somebody has fed the fish.",
+      "n": "1 and 2 work only together; 3 is a small extra"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read this aloud: “{s}”",
+   "ask": "underline what the speaker wants you to believe or do | write it in this form: Premise 1, Premise 2, ..., Conclusion; each line a full sentence that can stand alone | compare: premises: {p} conclusion: {c} | cover one premise after the other: does the conclusion still have support? | compare: {n} | now do it with three sentences that you heard or wrote today",
+   "watch": [
+    {
+     "see": "copies words such as of course and besides",
+     "means": "they color the talk but claim nothing",
+     "next": "strike them and see whether anything is lost"
+    },
+    {
+     "see": "the conclusion on your sheet is one of the reasons",
+     "means": "ask which sentence the others serve",
+     "next": "read: ... , therefore ...; try both ways round"
+    },
+    {
+     "see": "your premises have other words than the card",
+     "means": "fine, if they say the same",
+     "next": "check that you added nothing"
+    },
+    {
+     "see": "finds a gap that nobody has said",
+     "means": "good eye: most everyday arguments leave something unsaid",
+     "next": "write it down in brackets"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "build-one-that-holds",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the sum of two odd numbers is even",
+      "h": "an odd number is pairs and one left over",
+      "a": "1 Every odd number is a number of pairs and one more. 2 Two single ones make a pair. So the sum is pairs only: it is even.",
+      "k": "without premise 2 two ones would be left over"
+     },
+     {
+      "c": "among 13 people at least two have their birthday in the same month",
+      "h": "how many months are there?",
+      "a": "1 There are 12 months. 2 There are 13 people, and each has one birth month. If all were different, 13 months would be needed. So two share a month.",
+      "k": "with 12 people the argument falls"
+     },
+     {
+      "c": "a triangle cannot have two right angles",
+      "h": "what do its angles add up to?",
+      "a": "1 The angles add up to 180 degrees. 2 Two right angles are 180 degrees already. Then nothing is left for the third. So it cannot have two.",
+      "k": "on a ball, premise 1 is false, and there a triangle can have two right angles"
+     },
+     {
+      "c": "the last digit of a square number is never 7",
+      "h": "only the last digit of the number matters",
+      "a": "1 The last digit of n × n depends only on the last digit of n. 2 The squares of 0 to 9 end in 0, 1, 4, 9, 6, 5, 6, 9, 4, 1. No 7 among them. So it never ends in 7.",
+      "k": "without premise 1 the ten squares would say nothing about 14 or 127"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "claim: {c}",
+   "ask": "try three cases first: does it hold? | three cases are no proof; find premises that carry all cases | hint: {h} | write premises and conclusion, one line each | one way: {a} | now attack it: which premise can it not do without? {k} | tell it to somebody, or say it aloud, without looking at the paper",
+   "watch": [
+    {
+     "see": "gives ten examples",
+     "means": "they make it likely and prove nothing for all numbers",
+     "next": "ask what the ten have in common"
+    },
+    {
+     "see": "the conclusion stands among the premises in other words",
+     "means": "that is a circle",
+     "next": "cross out each premise that a doubter of the claim would doubt as well"
+    },
+    {
+     "see": "finds another argument",
+     "means": "there are often several",
+     "next": "check: is each premise surely true? does the claim have to follow?"
+    },
+    {
+     "see": "cannot find a premise that breaks it",
+     "means": "then try to change the claim a little",
+     "next": "what would still hold, what not?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "reason why something is so (explanation)": "arguments-premises-and-conclusions has the game",
+  "unspoken premises": "the same page",
+  "valid and sound": "later topics; here only: does the conclusion have support?",
+  "commands as conclusions": "some logic books allow only statements; so the games use you should ..., not bare commands"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/logic-informal/",
+  "https://plato.stanford.edu/entries/argument/"
+ ],
+ "lines": {
+  "kind": "what have you got here?",
+  "kind.arg": "an argument: a premise supports a conclusion",
+  "kind.cl": "only claims: none supports another",
+  "kind.if": "only a conditional: one if-then claim",
+  "kind.r1": "the last sentence rests on the first two",
+  "kind.r2": "the remainder of 1 is the reason; no signal word is needed",
+  "kind.r3": "the ending is a reason for the second sentence; “therefore” fits between them",
+  "kind.r4": "two premises shut out every other place",
+  "kind.r5": "the first two sentences carry the third",
+  "kind.r6": "the if-then sentence is one premise; the second says that its first half is true",
+  "kind.r7": "the second sentence denies the then-part, and the conclusion follows",
+  "kind.r8": "the test is the reason for trusting the scale",
+  "kind.r9": "“since” gives reasons here",
+  "kind.r10": "the first sentence is the conclusion",
+  "kind.r11": "the last sentence follows from the numbers before it",
+  "kind.r12": "the last sentence is what the first two leave open",
+  "kind.r13": "three claims; none is a reason for another",
+  "kind.r14": "“since” tells time here, not a reason",
+  "kind.r15": "a row of facts; none is there to back up another",
+  "kind.r16": "“so cold” tells how cold; the sentence reports two facts",
+  "kind.r17": "“and” joins two reports",
+  "kind.r18": "it says twice what the speaker thinks and gives no reason",
+  "kind.r19": "one thing after the other; neither is a reason",
+  "kind.r20": "loud, but there is no reason in it",
+  "kind.r21": "“so is” means “also” here",
+  "kind.r22": "two facts about one place; neither supports the other",
+  "kind.r23": "a fact and an instruction; “so that” tells how",
+  "kind.r24": "it reports two views and gives no reason for either",
+  "kind.r25": "“since May” tells time; the sentence compares two people",
+  "kind.r26": "it does not say that it will rain, nor that the match will be moved",
+  "kind.r27": "a true link, but no number is named and nothing is concluded",
+  "kind.r28": "only the link is said; whether she is inside is left open",
+  "kind.r29": "nobody says that we win",
+  "kind.r30": "it leaves open whether the shop is open",
+  "kind.r31": "suppose claims nothing; the clock may be running",
+  "kind.r32": "it names a condition; whether you have a ticket is not said",
+  "kind.r33": "true on every day of the week; it does not tell you what today is",
+  "kind.r34": "it does not say that they went green",
+  "concl.i1": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i1.why": "wet everywhere and no street cleaner: both back up the rain; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i2": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i2.why": "both facts are reasons for the advice; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i3": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i3.why": "the general rule and the case give the result; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i4": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i4.why": "the angle and the rule back up the first sentence; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i5": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i5.why": "the third sentence is what the first two leave; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i6": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i6.why": "both times are reasons why it cannot have been Rosa; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i7": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i7.why": "the milk and the rule lead to mammal; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i8": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i8.why": "base and height settle the area; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i9": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i9.why": "both reports lead to the neighbor; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i10": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i10.why": "twelve and five are the reasons; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i11": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i11.why": "a divisor between 1 and the number shows that it is not prime; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i12": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i12.why": "the two tries lead to the outlet; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i13": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i13.why": "a conclusion can say what we should do; the rest says why; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i14": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i14.why": "the rule and the ending settle it; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i15": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i15.why": "both facts speak for a missing page; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i16": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i16.why": "the year sets a limit; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i17": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i17.why": "the rule and his age give it; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i18": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i18.why": "the two weights are the reasons; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i19": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i19.why": "the comparison leads to the light; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i20": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i20.why": "the vote and the count give the majority; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i21": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i21.why": "both fit, and only one shape fits: so the shapes agree; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i22": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i22.why": "the curtain and the shut windows are the reasons; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i23": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i23.why": "180 minus 120 is 60; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i24": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i24.why": "the two halves are the reason for waiting; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i25": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i25.why": "the railroad and the new maps back up the first sentence; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i26": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i26.why": "5 times 12 is 60, and nothing was taken out; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i27": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i27.why": "only the letter could have told her; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i28": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i28.why": "the need and the shop lead to the post office; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i29": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i29.why": "the equation and the rule give x; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i30": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i30.why": "the two lengths are the reasons; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i31": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i31.why": "the dates shut it out; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i32": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i32.why": "the missing stamp points to a new page; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i33": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i33.why": "the two times are the reasons; try it: put “therefore” in front of the conclusion and read the other two first",
+  "concl.i34": "which sentence is the conclusion, the one that the others back up?",
+  "concl.i34.why": "the full bus and the bags speak for the earlier one; try it: put “therefore” in front of the conclusion and read the other two first"
+ }
+}

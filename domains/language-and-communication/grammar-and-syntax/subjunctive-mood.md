@@ -22,60 +22,89 @@ status: validated
 # The Subjunctive Mood
 
 ## Core Idea
-The subjunctive mood expresses wishes, hypotheticals, demands, and suggestions — situations that are contrary to fact or not yet real. The past subjunctive uses "were" for all subjects in hypothetical conditionals (If I were taller; If she were here), while the present subjunctive uses the bare infinitive after verbs of demand or recommendation (The teacher insisted that he study; I recommend that she be promoted). Though the subjunctive has faded in casual speech, it remains standard in formal writing and in fixed expressions like "if need be" and "come what may."
+Verbs can show that something is not a fact but a wish, a demand or a dream. After words such as “insist” or “ask,” formal English uses the base form of the verb. This is called the subjunctive: “We ask that he be on time.” In “If I had wings,” the past form “had” does not speak of the past. It says that you have none. Formal English writes “if I were you,” while many people say “if I was,” and both are understood.
 
 ## How It's Best Learned
-Identify subjunctive triggers — verbs like insist, recommend, suggest, demand, and the conjunction "if" in hypothetical conditions — and practice writing sentences with each. Compare "If I was rich" (indicative, treating the condition as possibly true) with "If I were rich" (subjunctive, treating it as contrary to fact) to internalize the distinction.
+1. Look at the clause after “that.” Is it a fact, or does somebody want it?
+2. If somebody wants it, try “he” or “she” with the base form: “that he go,” “that she be.”
+3. Compare “She insists that he go” with “She insists that he went.” Say what each one means.
+4. Look at the clause after “if.” Is it open (“if I have time”), or only imagined (“if I had wings”)?
+5. Write three rules for a club and three dreams about today.
+6. For a formal text, choose “if I were.” When you speak, use what is usual where you are.
+
+If you are stuck, put “must” into your head: “she insists that he (must) go.”
 
 ## Common Misconceptions
-- Believing "If I were" is simply an old-fashioned alternative to "If I was"; the subjunctive signals that the condition is counterfactual, while the indicative treats it as a real possibility.
-- Overcorrecting by using "were" in every "if" clause; "if" clauses that describe real or likely conditions use the indicative (If she was late, we'll wait).
+- You think that a past form always speaks of the past. “If I had wings” speaks of now.
+- You write “We ask that he comes.” Formal English has “that he come.” British writers often use “should come.”
+- You use the base form after each “insist.” “She insists that he was there” tells what she says is so.
+- You put “were” after each “if.” “If she was here yesterday, she left a note” is right: nobody knows, and it may be so.
+- You think that somebody who says “if I was you” makes a mistake. It is a common way of speaking, though formal texts prefer “were.”
 
 ## Questions
 
 ```yaml
-- question: "A speaker says 'If I were president, I would cancel all student debt.' What does the choice of 'were' instead of 'was' signal?"
+- question: "Mei says: “If I had a boat, I would sail to the island now.” What do we learn?"
   type: multiple-choice
   options:
-    - "The speaker is using an old-fashioned or formal style with no meaningful semantic difference from 'was'"
-    - "The speaker is uncertain whether they will ever become president"
-    - "The speaker is signaling that the condition is contrary to fact — they are not the president and know it"
-    - "The sentence is grammatically incorrect and should use 'would be' in the if-clause"
-  answer: 2
-  explanation: "The subjunctive 'were' encodes the speaker's stance that the condition is counterfactual — contrary to actual reality. Compare: 'If I was rude at dinner, I apologize' — here 'was' (indicative) treats the condition as a genuine uncertainty; the speaker doesn't know if they were rude. 'If I were rude' would signal the speaker knows they were NOT rude, speaking purely hypothetically. This is not stylistic variation; it carries real semantic content about how the speaker assesses the reality of the condition."
+    - "She had a boat once."
+    - "She has no boat."
+    - "She may have a boat."
+    - "She sold her boat today."
+  answer: 1
+  explanation: "The past form “had” speaks of now here and shows a dream. For something open she might say “If I have a boat by then, I will sail.”"
 
-- question: "Which of the following correctly uses the present subjunctive?"
+- question: "The committee wants the witness to leave. Which sentence says so in formal English?"
   type: multiple-choice
   options:
-    - "The committee insisted that the witness leaves the room immediately."
-    - "The committee insisted that the witness left the room immediately."
-    - "The committee insisted that the witness leave the room immediately."
-    - "The committee insisted that the witness should leaving the room immediately."
+    - "The committee insists that the witness left."
+    - "The committee insists that the witness leaves early every day."
+    - "The committee insists that the witness leave."
+    - "The committee insists that the witness was leaving."
   answer: 2
-  explanation: "The present subjunctive uses the bare infinitive — the base form of the verb, uninflected — in clauses following verbs of demand, command, and recommendation: insist, demand, require, suggest, recommend. 'Leave' is the bare infinitive with no -s ending, no -ing, no auxiliary. Option A ('leaves') uses the indicative third-person inflection, which is wrong after a verb of insistence. Recognizing the trigger verbs and applying the bare infinitive pattern is the core skill for the present subjunctive."
+  explanation: "“Leave” is the base form, so it is wanted, not reported. The other three tell what the committee claims to be so. British writers may also say “should leave.”"
 
-- question: "The sentence 'If she was the director, the project probably would have succeeded' uses the indicative correctly — the speaker is treating the condition as a genuine uncertainty, not as contrary to fact."
-  type: true-false
-  answer: true
-  explanation: "The indicative 'was' in an if-clause signals that the speaker treats the condition as a real possibility — perhaps the speaker doesn't know for certain whether she was actually the director. This is the correct use of the indicative. If the speaker knew she was NOT the director and was speaking hypothetically, the subjunctive 'were' would be appropriate. The choice between 'was' and 'were' after 'if' is not a formality preference — it encodes the speaker's epistemic stance toward the condition's reality."
-
-- question: "The subjunctive mood has completely disappeared from modern standard English and survives only as an error in overly formal writing."
+- question: "“If she was here yesterday, she left a note.” The speaker knows that she was not here."
   type: true-false
   answer: false
-  explanation: "The subjunctive is alive in modern formal English in two main contexts: (1) the past subjunctive — 'If I were you,' 'If he were here' — in counterfactual conditionals; and (2) the present subjunctive — 'I insist that she be present,' 'The rules require that students submit by Friday' — after verbs of demand and recommendation. It has retreated from casual speech but remains standard in formal writing and persists in fixed expressions: 'if need be,' 'come what may,' 'so be it.'"
+  explanation: "The speaker does not know, and the sentence leaves it open. Suppose the speaker knows that she was not here. Then English says “If she had been here yesterday, she would have left a note.”"
 
-- question: "Explain the semantic difference between 'If I was the manager' and 'If I were the manager' in a context where the speaker is not currently the manager."
+- question: "The only difference between “She insists that he go” and “She insists that he went” is the time."
+  type: true-false
+  answer: false
+  explanation: "The first tells what she wants. The second tells what she says is a fact. The base form “go” makes the difference."
+
+- question: "Explain the difference: “If I have time, I will help.” “If I had time, I would help.”"
   type: short-answer
-  answer: "'If I was the manager' uses the indicative, treating the condition as possibly real or genuinely uncertain — appropriate if there's some chance the speaker might be or become the manager. 'If I were the manager' uses the subjunctive and marks the condition as contrary to fact: the speaker definitively is not the manager and is speaking purely hypothetically. The choice encodes the speaker's epistemic stance on the reality of the condition."
-  explanation: "This distinction matters because it changes meaning, not just style. A speaker who says 'If I was the manager' in a job interview may be hedging about a real possibility. A speaker who says 'If I were the manager' in the same context is clearly in a hypothetical register, signaling they don't expect to actually be the manager. Using the indicative in a clearly counterfactual context can create unintended ambiguity about whether the speaker believes the condition might actually hold."
+  answer: "The first leaves it open: perhaps I will have time. The second says that I have no time now, and the help is only imagined."
+  explanation: "“Had” looks like a form of the past, but the sentence speaks of now. That is how English marks something unreal."
 ```
 
 ## Explainer
 
-**Mood** is the grammatical category that encodes a speaker's relationship to the reality of what they're saying. You already know verb tense (past, present, future) and modal auxiliaries (can, could, might, should) — mood sits alongside these as another dimension of verb meaning. The **indicative mood** is the default: it makes statements about facts or asks questions about what is real. The **subjunctive mood** signals a departure from the real: a wish, a hypothetical, a demand, a recommendation — anything the speaker marks as not (yet) actual.
+Read two sentences.
 
-English has two distinct subjunctive constructions. The **past subjunctive** uses "were" for all subjects in hypothetical conditional sentences. "If I were rich, I would donate half." The subject is "I," and the indicative past would normally be "was" — but "were" is the signal that the condition is contrary to fact. The speaker is not rich and knows it. Compare: "If I was rude, I apologize" — here "was" is the indicative, treating the condition as a real possibility the speaker is uncertain about. The choice of "were" versus "was" after "if" is not arbitrary elegance; it carries real semantic content about how likely or real the speaker believes the condition to be.
+“She insists that he goes to bed at eight.” “She insists that he go to bed at eight.” Two letters are missing in the second, and the sense is another.
 
-The **present subjunctive** appears in clauses following verbs of demand, recommendation, and requirement: *insist, demand, require, suggest, recommend, ask, mandate*. The structure uses the bare infinitive — the verb without any inflection — regardless of subject. "The committee demands that he **appear** before them" (not "appears"). "I recommend that she **be** promoted" (not "is"). "The rules require that all students **submit** assignments by Friday" (not "submits"). Modal auxiliaries like "should" can often substitute in informal register ("I recommend that she should be promoted"), which is why the present subjunctive sounds formal. Recognizing the trigger verbs is the key skill — when you see *insist, demand, require, suggest, recommend*, expect a bare infinitive in the clause that follows.
+In American school English, the first reports what he does. The second demands it.
 
-Understanding the subjunctive connects directly to your knowledge of modality. Modal verbs like "might," "could," and "should" also mark degrees of non-actuality — possibility, permission, obligation. The subjunctive is essentially the same semantic territory handled by verb morphology instead of a separate auxiliary word. In many languages, this subjunctive territory is far more extensive and prominent than in modern English, where it has retreated largely to formal registers and fixed expressions. Knowing when English uses the subjunctive — and why — gives you command over a nuanced formal register marker that most speakers use only by feel, if at all.
+Some words ask for something: “ask,” “insist,” “demand,” “suggest,” “recommend,” “it is vital that.” After them, formal English uses the **base form**, the plain verb: “be,” “go,” “stay,” “not wait.” Grammar books call it the **subjunctive**, a form for what is wanted or imagined.
+
+British writers often say it with “should”: “that he should go.”
+
+Work through this example.
+
+“The crumbs suggest that the boy ___ something.” “The nurse suggests that the boy ___ something.” Fill each gap with “eat.”
+
+1. Who wants what? Crumbs want nothing. They show that something is so.
+2. So use the usual form: “that the boy ate something.”
+3. The nurse wants it to happen.
+4. So use the base form: “that the boy eat something.”
+
+The second use is for dreams about now. In “If I had wings,” the word “had” looks like the past. But the sentence speaks of today and says that I have none. Compare “If I have time.” That one is open.
+
+Formal English writes “If I were you” and “If she were here” for dreams. Many people say “was.” Use “were” in a formal text, and do not correct your friends.
+
+For a real question about yesterday, “was” is right everywhere: “If she was here, she left a note.”
+
+Some old phrases have kept the base form: “so be it,” “come what may,” “if need be.”

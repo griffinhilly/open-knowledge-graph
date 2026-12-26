@@ -1,0 +1,160 @@
+{
+ "title": "Reflecting and journaling",
+ "intro": "You are learning when thinking back helps, when to stop, and when to tell somebody.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say the reason for each one aloud."
+  },
+  "takes-a-circle-for-depth": {
+   "means": "A thought that turns in a circle was taken for a finding. Long and dark need not mean deep.",
+   "next": "Ask what you know after this line that you did not know before."
+  },
+  "sees-more-than-is-there": {
+   "means": "A finding was read into a plain report. The rest may have been filled in.",
+   "next": "Ask whether the line says what it means, or only what happened."
+  },
+  "leaves-it-to-the-page": {
+   "means": "This person needs help, and writing does not mend everything.",
+   "next": "Ask who could stop this. The page cannot."
+  },
+  "raises-the-alarm-early": {
+   "means": "Asking is never wrong, but here a pause is enough.",
+   "next": "Ask what an hour outside would do."
+  },
+  "stops-what-helps": {
+   "means": "This writing is doing good. It need not be neat, long or daily.",
+   "next": "Ask whether this person gets anything from it."
+  }
+ },
+ "tasks": {
+  "report-circle-or-finding": {
+   "title": "Report, circle or finding?",
+   "about": "This checks that you can tell a report, a circle and a finding apart."
+  },
+  "write-on-stop-or-tell": {
+   "title": "Write on, stop or tell?",
+   "about": "This checks that you can decide when to write on, stop or tell somebody."
+  },
+  "from-across-the-room": {
+   "title": "From across the room",
+   "materials": "paper and pencil",
+   "setup": "A line from an invented journal:\n“{line}”",
+   "say": "Write the same scene as if you had watched it from across the room. Use “he” or “she”, not “I”, and only what could be seen. One way:\n{other}\nCompare the two. Which words have gone? Then write one sentence for the person: a link, a question to ask or a next step.\nLast, is the first version wrong? No, the feeling was real. It was only not the whole scene.",
+   "watch": [
+    {
+     "see": "If “all”, “never” and “worst” have disappeared:",
+     "means": "You kept to what could be seen.",
+     "next": "See whether the feeling still has a place, and say it once, plainly."
+    },
+    {
+     "see": "If your version is cold, as if nothing had hurt:",
+     "means": "Stepping back is not denying.",
+     "next": "Add “And that hurt.”"
+    },
+    {
+     "see": "If your version still judges, as in “a clumsy boy”:",
+     "means": "The judge has come along.",
+     "next": "Ask what a camera would show."
+    },
+    {
+     "see": "If it does not help you:",
+     "means": "It helps many people, not all.",
+     "next": "Try the other door: what would you say to a friend?"
+    },
+    {
+     "see": "If a scene of your own comes up, and it keeps turning:",
+     "means": "That happens.",
+     "next": "Stop, stand up and do something with your hands. If it stays for days, tell somebody you trust."
+    },
+    {
+     "see": "If this makes you think of somebody who hurts, threatens or touches you, at home or anywhere:",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault. You may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence. Call 911 if there is danger now. Tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does. To find the number of child-protection services or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more:",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now. If you swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe. Go where another person is, away from anything that could hurt you. Call or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough. Then tell a grown-up you trust today. Outside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "The scenes are invented, and nobody asks for yours.",
+   "values": {
+    "I dropped the tray and everybody clapped. I will never go in there again.": "I dropped the tray and everybody clapped. I will never go in there again.",
+    "I told Ben his song was boring. I am the worst friend in the world.": "I told Ben his song was boring. I am the worst friend in the world.",
+    "They planned the trip and nobody asked me. Of course not.": "They planned the trip and nobody asked me. Of course not.",
+    "I froze in the middle of the poem. Everybody will remember it forever.": "I froze in the middle of the poem. Everybody will remember it forever.",
+    "A boy dropped a tray in a loud hall. Some people clapped; most went on eating. He picked it up with a girl who helped.": "A boy dropped a tray in a loud hall. Some people clapped, and most went on eating. He picked it up with a girl who helped.",
+    "Two friends listened to a song. One said something careless. The other went quiet. Nobody has talked about it yet.": "Two friends listened to a song. One said something careless. The other went quiet. Nobody has talked about it yet.",
+    "Four people planned a trip in a chat. A fifth was not in that chat. Nobody knows yet whether they forgot or meant it.": "Four people planned a trip in a chat. A fifth was not in that chat. Nobody knows yet whether they forgot or meant it.",
+    "A girl stopped after the second verse, breathed, looked at her sheet and read on. The next one was called.": "A girl stopped after the second verse, breathed, looked at her sheet and read on. The next one was called."
+   }
+  },
+  "which-form-and-who-may-read-it": {
+   "title": "Which form, and who reads?",
+   "materials": "paper and pencil",
+   "setup": "An invented person:\n{who}",
+   "say": "Choose a form: a list, a drawing, a letter, three words, talking aloud or nothing at all. Say why it fits this purpose. One idea:\n{one}\nThen ask who could read it, and what would happen then. Change your plan if you must. Make a sample of three lines for this person.",
+   "watch": [
+    {
+     "see": "If your form fits the purpose, not the fashion:",
+     "means": "You see writing as a tool.",
+     "next": "Find a purpose for which writing is the wrong tool."
+    },
+    {
+     "see": "If you chose a diary for everybody:",
+     "means": "It is the best-known form.",
+     "next": "Ask what this person wants to have at the end."
+    },
+    {
+     "see": "If you forgot who may read it:",
+     "means": "Most people do.",
+     "next": "Picture the page on the kitchen table and take out what has to go."
+    },
+    {
+     "see": "If you think that hiding a page is lying:",
+     "means": "Keeping something private is all right. Only a secret about somebody being hurt has to be told.",
+     "next": "Say the difference in your own words."
+    }
+   ],
+   "safety": "An app or a shared account is not private, so use paper or your head. Put no real names of others in your sample.",
+   "values": {
+    "Omar wants to get angry thoughts out and is afraid that his brother reads everything": "Omar wants to get angry thoughts out and is afraid that his brother reads everything.",
+    "Mei wants to find out why some afternoons go wrong": "Mei wants to find out why some afternoons go wrong.",
+    "Raj does not like writing and wants to remember a good summer": "Raj does not like writing and wants to remember a good summer.",
+    "Ana has to decide between two clubs": "Ana has to decide between two clubs.",
+    "write it, read it once, tear it up; or say it aloud on a walk": "Write it, read it once and tear it up, or say it aloud on a walk.",
+    "a list with four columns: day, sleep, what happened, how it was; two weeks": "A list with four columns, for two weeks: day, sleep, what happened, how it was.",
+    "one drawing or one object a day in a box, with a date": "One drawing or one object a day in a box, with a date.",
+    "two columns, or a letter from herself in a year": "Two columns, or a letter from herself in a year."
+   }
+  }
+ },
+ "lines": {
+  "kind": "This line is from an invented journal. What does it do? Tap one. Then tap the check mark.",
+  "kind.r": "It tells what could be seen or heard, or how a body felt, which is a good place to begin.",
+  "kind.w1": "It tells what could be seen or heard, or how a body felt, which is a good place to begin. What it means is not said yet.",
+  "kind.c": "The thought turns and brings nothing new, so a pause or a talk helps more than another line.",
+  "kind.w2": "The thought turns and brings nothing new, so a pause or a talk helps more than another line. “Nothing” and “ever” leave no way out.",
+  "kind.w3": "The thought turns and brings nothing new, so a pause or a talk helps more than another line. It guesses the same dark thing about all people at once.",
+  "kind.w4": "The thought turns and brings nothing new, so a pause or a talk helps more than another line. “All” and “always” leave nothing to look at.",
+  "kind.f": "After this line the writer knows something new or can do something.",
+  "kind.w5": "After this line the writer knows something new or can do something. It links two things.",
+  "kind.w6": "After this line the writer knows something new or can do something. It sees what two days have in common.",
+  "kind.w7": "After this line the writer knows something new or can do something. Looking at it as a friend would changes the picture.",
+  "next": "An invented person writes a journal. What is best now? Tap one. Then tap the check mark.",
+  "next.o": "It does this person good, and there is no rule about how it must look.",
+  "next.w1": "It does this person good, and there is no rule about how it must look. Drawing is a way of thinking too.",
+  "next.w2": "It does this person good, and there is no rule about how it must look. Nobody marks it.",
+  "next.w3": "It does this person good, and there is no rule about how it must look. Three words are enough.",
+  "next.w4": "It does this person good, and there is no rule about how it must look. It need not reach anybody.",
+  "next.w5": "It does this person good, and there is no rule about how it must look. Leaving things out is wise, not cowardly.",
+  "next.s": "Nothing new comes, or the body has had enough, so the page can wait.",
+  "next.w6": "Nothing new comes, or the body has had enough, so the page can wait. Nobody has to write every day.",
+  "next.t": "A page cannot help with this alone, so tell a grown-up you trust today. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number.",
+  "next.w7": "A page cannot help with this alone, so tell a grown-up you trust today. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. The person did nothing wrong, should send nothing and tell a grown-up today. For pictures, call 1-800-843-5678, day and night, or go to report.cybertip.org.",
+  "next.w8": "A page cannot help with this alone, so tell a grown-up you trust today. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. A grown-up and a doctor can help with that, and it need not be an emergency.",
+  "next.w9": "A page cannot help with this alone, so tell a grown-up you trust today. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. A grown-up has to know now.",
+  "next.w10": "A page cannot help with this alone, so tell a grown-up you trust today. Call 911 if there is danger now, or somebody has hurt themselves badly. If somebody thinks of ending their life or of hurting themselves, or it is all too much, call or text 988 in the US, day or night. If somebody hurts or touches somebody, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. Such a secret is to be told, whatever was promised."
+ }
+}

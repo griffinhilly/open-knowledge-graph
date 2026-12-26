@@ -1,0 +1,828 @@
+{
+ "topic": "gravity-and-orbits-intro",
+ "learner": "self",
+ "understand": {
+  "pull": "everything with mass pulls on everything else; more mass, more pull; twice the distance (from center to center), a quarter of the pull",
+  "orbit": "an orbit is falling and missing: the body moves sideways so fast that the ground curves away as quickly as it falls",
+  "no-push": "nothing pushes it forward: without air there is nothing to slow it; without gravity it would go straight on",
+  "floating": "on the space station gravity is almost nine tenths as strong as on the ground; people float because they and the station fall together",
+  "far-slow": "farther planets are pulled less and move more slowly on a longer path, so their year is much longer",
+  "mass": "without air, light and heavy things fall alike"
+ },
+ "can": {
+  "pull": {
+   "claim": "recognize",
+   "does": "says what changes the pull and what does not"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains orbits, reckons with distance and time, and finds the wrong step"
+  },
+  "cannon": {
+   "claim": "explain",
+   "does": "works out whether a ball lands, circles or climbs"
+  },
+  "float": {
+   "claim": "transfer",
+   "does": "answers a common claim about space and tests the answer on a new case"
+  }
+ },
+ "errors": {
+  "thinks-no-gravity-in-space": {
+   "looks": "says that there is no gravity in space",
+   "suggests": "floating looks like it",
+   "next": "ask: what bends the path of the station?"
+  },
+  "thinks-it-needs-a-push": {
+   "looks": "looks for something that pushes the body along",
+   "suggests": "on Earth everything stops without a push",
+   "next": "ask: what would slow it down up there?"
+  },
+  "thinks-heavy-falls-faster": {
+   "looks": "expects the heavy thing to fall faster",
+   "suggests": "air makes a leaf slow",
+   "next": "ask: and without air?"
+  },
+  "mixes-up-stronger-and-weaker": {
+   "looks": "turns the effect of distance, mass or speed round",
+   "suggests": "may have read too fast",
+   "next": "ask: closer or farther? more or less mass?"
+  },
+  "sees-a-change-where-none-is": {
+   "looks": "thinks that something else changes the pull",
+   "suggests": "it sounds important",
+   "next": "only mass and distance count"
+  },
+  "thinks-it-flies-outward": {
+   "looks": "expects the body to fly outward or in a curve when the pull ends",
+   "suggests": "one feels pushed out in a turning car",
+   "next": "ask: which way was it moving at that moment?"
+  },
+  "slips-in-the-numbers": {
+   "looks": "gets the sum wrong",
+   "suggests": "may have forgotten to square",
+   "next": "twice as far: 2 × 2, so a quarter"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "stronger-weaker-or-same",
+   "can": "pull",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "pull",
+    "groups": {
+     "s": "it gets stronger",
+     "w": "it gets weaker",
+     "n": "it stays the same"
+    },
+    "items": [
+     {
+      "t": "The Moon comes from the far to the near part of its path round the Earth.",
+      "g": "s",
+      "e": {
+       "w": "mixes-up-stronger-and-weaker",
+       "n": "mixes-up-stronger-and-weaker"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A comet dives toward the Sun.",
+      "g": "s",
+      "e": {
+       "w": "mixes-up-stronger-and-weaker",
+       "n": "mixes-up-stronger-and-weaker"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A capsule comes home to the Earth.",
+      "g": "s",
+      "e": {
+       "w": "mixes-up-stronger-and-weaker",
+       "n": "mixes-up-stronger-and-weaker"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Gas falls on a star and adds to its mass. How does it pull on its planet now?",
+      "g": "s",
+      "e": {
+       "w": "mixes-up-stronger-and-weaker",
+       "n": "mixes-up-stronger-and-weaker"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You put on a heavy backpack. You and the pack count as one thing pulled by the Earth.",
+      "g": "s",
+      "e": {
+       "w": "mixes-up-stronger-and-weaker",
+       "n": "mixes-up-stronger-and-weaker"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Jupiter grows larger and larger in the window of a probe.",
+      "g": "s",
+      "e": {
+       "w": "mixes-up-stronger-and-weaker",
+       "n": "mixes-up-stronger-and-weaker"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "In January the Earth is about 3 percent nearer to the Sun than in July. From July to January:",
+      "g": "s",
+      "e": {
+       "w": "mixes-up-stronger-and-weaker",
+       "n": "mixes-up-stronger-and-weaker"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Two clouds of dust in space creep toward each other.",
+      "g": "s",
+      "e": {
+       "w": "mixes-up-stronger-and-weaker",
+       "n": "mixes-up-stronger-and-weaker"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A probe is on its way from the Earth to Mars. How does the Earth pull on it?",
+      "g": "w",
+      "e": {
+       "s": "mixes-up-stronger-and-weaker",
+       "n": "thinks-no-gravity-in-space"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A rocket has burned most of its fuel and hangs at the same height as before.",
+      "g": "w",
+      "e": {
+       "s": "mixes-up-stronger-and-weaker",
+       "n": "thinks-no-gravity-in-space"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Each year the Moon is about an inch and a half farther from the Earth.",
+      "g": "w",
+      "e": {
+       "s": "mixes-up-stronger-and-weaker",
+       "n": "thinks-no-gravity-in-space"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A climber goes from the beach to a high peak.",
+      "g": "w",
+      "e": {
+       "s": "mixes-up-stronger-and-weaker",
+       "n": "thinks-no-gravity-in-space"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "An astronaut rides from the ground up to the space station.",
+      "g": "w",
+      "e": {
+       "s": "mixes-up-stronger-and-weaker",
+       "n": "thinks-no-gravity-in-space"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The Sun loses gas and light, year after year. How does it pull on the Earth?",
+      "g": "w",
+      "e": {
+       "s": "mixes-up-stronger-and-weaker",
+       "n": "thinks-no-gravity-in-space"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Engines lift a satellite to a higher path.",
+      "g": "w",
+      "e": {
+       "s": "mixes-up-stronger-and-weaker",
+       "n": "thinks-no-gravity-in-space"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Oil is pumped out of a tanker. How does the Earth pull on the ship?",
+      "g": "w",
+      "e": {
+       "s": "mixes-up-stronger-and-weaker",
+       "n": "thinks-no-gravity-in-space"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The air is pumped out of a hall in which a feather lies.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-change-where-none-is",
+       "w": "sees-a-change-where-none-is"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "At new moon we see nothing of it, two weeks later it is full. The distance is the same.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-change-where-none-is",
+       "w": "sees-a-change-where-none-is"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A cloud moves in front of the Sun.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-change-where-none-is",
+       "w": "sees-a-change-where-none-is"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "You carry a stone from the yard into the cellar next to it, on the same level.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-change-where-none-is",
+       "w": "sees-a-change-where-none-is"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A satellite turns its solar panels toward the Sun.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-change-where-none-is",
+       "w": "sees-a-change-where-none-is"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Somebody takes a strong magnet away from beside a wooden block.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-change-where-none-is",
+       "w": "sees-a-change-where-none-is"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A ball that lay still begins to roll along a level floor.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-change-where-none-is",
+       "w": "sees-a-change-where-none-is"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A sealed bottle of water freezes on the table.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-change-where-none-is",
+       "w": "sees-a-change-where-none-is"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A stone from far space comes toward the Earth.",
+      "g": "s",
+      "e": {
+       "w": "mixes-up-stronger-and-weaker",
+       "n": "mixes-up-stronger-and-weaker"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "An empty tank is filled with water. How does the Earth pull on it?",
+      "g": "s",
+      "e": {
+       "w": "mixes-up-stronger-and-weaker",
+       "n": "mixes-up-stronger-and-weaker"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A comet has passed the Sun and heads out again.",
+      "g": "w",
+      "e": {
+       "s": "mixes-up-stronger-and-weaker",
+       "n": "thinks-no-gravity-in-space"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The Moon goes from the near to the far part of its path round the Earth.",
+      "g": "w",
+      "e": {
+       "s": "mixes-up-stronger-and-weaker",
+       "n": "thinks-no-gravity-in-space"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A steel plate is pushed under a hanging ball. How does the Earth pull on the ball?",
+      "g": "n",
+      "e": {
+       "s": "sees-a-change-where-none-is",
+       "w": "sees-a-change-where-none-is"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The Sun sets over a field. How does the Earth pull on a rock there?",
+      "g": "n",
+      "e": {
+       "s": "sees-a-change-where-none-is",
+       "w": "sees-a-change-where-none-is"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "falling-and-missing",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "orb",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The Moon is pulled toward the Earth all the time.",
+      "a": "It moves sideways fast enough.",
+      "no": {
+       "The Sun holds it back.": "thinks-it-needs-a-push",
+       "It is too light to fall.": "thinks-heavy-falls-faster"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Imagine that the pull of the Earth on the Moon stops at this moment.",
+      "a": "straight on",
+      "no": {
+       "outward, away from the Earth": "thinks-it-flies-outward",
+       "on round the empty place": "thinks-it-needs-a-push"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A ball rolls round inside a hoop that lies flat. The hoop has a gap.",
+      "a": "It rolls straight on.",
+      "no": {
+       "It goes on in a circle.": "thinks-it-needs-a-push",
+       "It bends outward.": "thinks-it-flies-outward"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“The station has engines that push it round the Earth.”",
+      "a": "It needs no push to go on.",
+      "no": {
+       "They burn day and night.": "thinks-it-needs-a-push",
+       "Sunlight does the pushing.": "thinks-it-needs-a-push"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "At the height of the station the pull is 89 percent of that on the ground.",
+      "a": "They and the station fall together.",
+      "no": {
+       "The other 11 percent lift them.": "slips-in-the-numbers",
+       "The pull is too weak there.": "thinks-no-gravity-in-space"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In a tall tower scientists drop a closed box with a candle and a camera. While it falls, things in the box float.",
+      "a": "Everything in it falls together.",
+      "no": {
+       "It is far from the Earth.": "thinks-no-gravity-in-space",
+       "It is free of gravity.": "thinks-no-gravity-in-space"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You are twice as far from the center of a planet as before.",
+      "a": "a quarter",
+      "no": {
+       "a half": "slips-in-the-numbers",
+       "twice as strong": "mixes-up-stronger-and-weaker"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The Moon is about 60 times as far from the center of the Earth as you are.",
+      "a": "3,600 times",
+      "no": {
+       "60 times": "slips-in-the-numbers",
+       "120 times": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A hammer and a feather are let go on the Moon, where there is almost no air.",
+      "a": "both together",
+      "no": {
+       "the hammer": "thinks-heavy-falls-faster",
+       "the feather": "mixes-up-stronger-and-weaker"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A stone with twice the mass is pulled twice as hard.",
+      "a": "It is twice as hard to move.",
+      "no": {
+       "Air helps the light stone.": "thinks-heavy-falls-faster",
+       "It is pulled for half as long.": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Omar: 1 Astronauts float. 2 Things float only where there is no gravity. 3 So there is no gravity up there.",
+      "a": "step 2",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 3": "thinks-no-gravity-in-space"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Without air there is no gravity.”",
+      "a": "On the airless Moon things fall.",
+      "no": {
+       "The Moon is smaller than us.": "sees-a-change-where-none-is",
+       "Birds fly only in air.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A ball is thrown sideways and falls 5 meters in the first second. Air is left out.",
+      "a": "It falls 5 meters too.",
+      "no": {
+       "It falls 10 meters.": "slips-in-the-numbers",
+       "It falls farther than that.": "thinks-heavy-falls-faster"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Over 8 kilometers the ground curves away by about 5 meters. A ball falls 5 meters in the first second.",
+      "a": "8 km in a second",
+      "no": {
+       "5 km in a second": "slips-in-the-numbers",
+       "40 km in a second": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The station takes about 90 minutes for one round.",
+      "a": "16",
+      "no": {
+       "9": "slips-in-the-numbers",
+       "36": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Mercury moves 47 kilometers a second, Earth 30, Neptune 5.",
+      "a": "farther out, slower",
+      "no": {
+       "farther out, faster": "mixes-up-stronger-and-weaker",
+       "larger planet, faster": "thinks-heavy-falls-faster"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Neptune is about 30 times as far from the Sun as the Earth and needs 165 years for a round.",
+      "a": "It also moves more slowly.",
+      "no": {
+       "It is much heavier.": "thinks-heavy-falls-faster",
+       "It has no push out there.": "thinks-it-needs-a-push"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“The Moon stays up because the pulls of Earth and Sun cancel out.”",
+      "a": "go straight on",
+      "no": {
+       "stand still in space": "thinks-it-needs-a-push",
+       "circle as it does now": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A satellite, a plane and a bird all go round above a town.",
+      "a": "the satellite",
+      "no": {
+       "the plane, if it is fast": "thinks-it-needs-a-push",
+       "all three of them": "thinks-it-needs-a-push"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The Earth pulls on the Moon.",
+      "a": "Yes, just as hard.",
+      "no": {
+       "No, it is far too small.": "mixes-up-stronger-and-weaker",
+       "Yes, but only at high tide.": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On the Moon a backpack weighs about a sixth of what it weighs here.",
+      "a": "It stays the same.",
+      "no": {
+       "It is a sixth as well.": "sees-a-change-where-none-is",
+       "It is zero there.": "thinks-no-gravity-in-space"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A capsule fires its engine against the way it is going, so it gets slower.",
+      "a": "It drops lower.",
+      "no": {
+       "It climbs higher.": "mixes-up-stronger-and-weaker",
+       "It stays just the same.": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You and a friend sit three feet apart. Both of you have mass.",
+      "a": "It is far too small to notice.",
+      "no": {
+       "The Earth cancels it.": "sees-a-change-where-none-is",
+       "It acts only in space.": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Tariq: 1 A satellite falls. 2 Whatever falls hits the ground. 3 So satellites hit the ground.",
+      "a": "step 2",
+      "no": {
+       "step 1": "thinks-no-gravity-in-space",
+       "step 3": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A comet has a long, narrow path round the Sun.",
+      "a": "near the Sun",
+      "no": {
+       "far from the Sun": "mixes-up-stronger-and-weaker",
+       "equally fast everywhere": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In a museum, coins circle in a wide funnel and slowly sink to the hole.",
+      "a": "Hardly any rubbing.",
+      "no": {
+       "No pull toward the middle.": "thinks-no-gravity-in-space",
+       "A steady push from behind.": "thinks-it-needs-a-push"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "newtons-mountain",
+   "can": "cannon",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "4",
+      "g": "1.3",
+      "e": "it has fallen 5 meters, the ground has dropped 1.3: it lands"
+     },
+     {
+      "v": "8",
+      "g": "5",
+      "e": "both 5 meters: it keeps its height, it circles"
+     },
+     {
+      "v": "10",
+      "g": "7.8",
+      "e": "the ground has dropped more than the ball: it climbs, on a long path that brings it back"
+     }
+    ]
+   },
+   "materials": "paper, pencil, something round to draw a circle with",
+   "setup": "a mountain higher than the air; a ball leaves it sideways with {v} kilometers a second",
+   "ask": "draw a large circle with a small mountain on top | after one second the ball has gone {v} kilometers and has fallen 5 meters, whatever its speed | the ground there has curved away by about {g} meters | compare the two numbers: does the ball get closer to the ground, stay as high, or get higher? | draw its path as far as you can guess; compare: {e} | now write the sentence: an orbit is ... , and it needs no push, because ... | what have we left out that matters on the real Earth?",
+   "watch": [
+    {
+     "see": "your ball stops falling when it is fast",
+     "means": "that means speed seems to beat gravity",
+     "next": "next, look: it falls 5 meters each time"
+    },
+    {
+     "see": "you give it an engine",
+     "means": "that means it seems to need a push",
+     "next": "next, ask what slows it where there is no air"
+    },
+    {
+     "see": "you name the air and the mountains",
+     "means": "that means you know the limits of the picture",
+     "next": "next, say why real satellites fly above 100 miles"
+    },
+    {
+     "see": "the drawing is far off scale",
+     "means": "that means it has to be",
+     "next": "next, write that beside it"
+    }
+   ],
+   "safety": "on paper only: nothing is thrown, shot or whirled on a string"
+  },
+  {
+   "id": "explain-the-floating",
+   "can": "float",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "There is no gravity in space.",
+      "n": "the Moon is a thousand times farther away than the station, and the Earth still holds it"
+     },
+     {
+      "c": "Astronauts float because they are so far away.",
+      "n": "the station is about 250 miles up: a morning of driving, if one could drive upward"
+     },
+     {
+      "c": "A satellite stays up because all pulls on it are in balance.",
+      "n": "if all pulls canceled out, it would fly straight on and not in a curve"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{c}”",
+   "ask": "write why it sounds right; what have people seen that makes them say it? | use this: {n} | write two or three sentences that explain the floating; the words “fall” and “together” must be in them | draw the station with an arrow for the pull and an arrow for the motion | test your explanation: does a cup float in a plane that flies level? in a car that stands still? in a roller coaster at the top of a hill, for a moment? | say what your explanation leaves out",
+   "watch": [
+    {
+     "see": "you write: gravity is weaker there",
+     "means": "that means a true thing that does not explain it",
+     "next": "next, ask: is nine tenths weak?"
+    },
+    {
+     "see": "your arrow for the pull points outward",
+     "means": "that means the turning-car feeling",
+     "next": "next, turn it toward the center of the Earth"
+    },
+    {
+     "see": "you say: no, no, yes for a moment",
+     "means": "that means your explanation holds",
+     "next": "next, find a fourth case yourself"
+    },
+    {
+     "see": "the listener still says: no gravity",
+     "means": "that means one try is seldom enough",
+     "next": "next, ask them what bends the path of the station"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whirling something on a string": "dangerous: it hits faces and can go round a neck; the hoop with a gap shows the same",
+  "laws of Kepler with squares and cubes": "kepler-laws-planetary-orbits",
+  "jumping or dropping from a height": "no live hazard"
+ },
+ "jobs": {
+  "why always": "ask game: why nothing has to push",
+  "find the error": "ask game: worked arguments",
+  "new use": "card explain-the-floating"
+ },
+ "sources": [
+  "https://nssdc.gsfc.nasa.gov/planetary/factsheet/ (opened: year and speed of each planet)",
+  "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html (opened: gravity on the Moon 1.62, on Earth 9.80; speed of the Moon 1.022 kilometers a second; 27.3 days)",
+  "NASA Glenn page on microgravity (opened: 88.8 percent of the pull at the height of the station; station and crew fall together)",
+  "NASA facts page on the space station (opened: 5 miles a second, about 90 minutes for a round, 16 a day)",
+  "own calculation: something falls about 5 meters in the first second; over 8 kilometers the Earth curves away by about 5 meters; so about 8 kilometers a second near the ground, without air",
+  "from memory: the cannon on the mountain is Newton's; hammer and feather on the Moon, Apollo 15, 1971; about 11 kilometers a second to leave the Earth; Earth has 81 times the mass of the Moon"
+ ],
+ "lines": {
+  "pull": "what happens to the pull of gravity between the two?",
+  "pull.s": "more mass or less distance",
+  "pull.w": "less mass or more distance",
+  "pull.n": "neither the masses nor the distance change",
+  "pull.w1": "less distance",
+  "pull.w2": "less distance, and it speeds up as well",
+  "pull.w3": "the distance to the center shrinks",
+  "pull.w4": "more mass",
+  "pull.w5": "more mass is pulled",
+  "pull.w6": "the probe is getting closer",
+  "pull.w7": "less distance",
+  "pull.w8": "the distance gets less",
+  "pull.w9": "more distance, but never zero",
+  "pull.w10": "less mass in the rocket",
+  "pull.w11": "a tiny bit more distance",
+  "pull.w12": "a little farther from the center of the Earth",
+  "pull.w13": "about nine tenths are left",
+  "pull.w14": "a very small loss of mass",
+  "pull.w15": "more distance",
+  "pull.w16": "less mass",
+  "pull.w17": "air is not what pulls",
+  "pull.w18": "light and shadow do not pull",
+  "pull.w19": "a cloud blocks light, not gravity",
+  "pull.w20": "nothing shields from gravity",
+  "pull.w21": "mass and distance are the same",
+  "pull.w22": "magnetism is another force",
+  "pull.w23": "speed does not change the pull",
+  "pull.w24": "the same water, the same mass",
+  "orb.i1": "Why does it not hit us?",
+  "orb.i1.why": "it falls all the time and misses all the time",
+  "orb.i2": "Which way does the Moon go?",
+  "orb.i2.why": "in the direction in which it was moving just then",
+  "orb.i3": "What does the ball do at the gap?",
+  "orb.i3.why": "the hoop had pushed it inward; without it nothing bends the path",
+  "orb.i4": "What is right?",
+  "orb.i4.why": "small engines lift it now and then, since very thin air slows it a little",
+  "orb.i5": "Why do people float in it?",
+  "orb.i5.why": "station, people and cups all fall at the same rate",
+  "orb.i6": "What does the box have in common with the station?",
+  "orb.i6.why": "floating does not need space; it needs falling together",
+  "orb.i7": "How strong is its pull on you now?",
+  "orb.i7.why": "2 times 2 is 4",
+  "orb.i8": "How much weaker is the pull on each pound of Moon?",
+  "orb.i8.why": "60 times 60; Newton checked his idea with this",
+  "orb.i9": "Which one lands first?",
+  "orb.i9.why": "an astronaut showed it in 1971",
+  "orb.i10": "Why does it not fall faster?",
+  "orb.i10.why": "double pull on double mass gives the same speeding up",
+  "orb.i11": "Which step is wrong?",
+  "orb.i11.why": "things also float when all fall together; without step 2, step 3 no longer follows",
+  "orb.i12": "Which fact speaks against this?",
+  "orb.i12.why": "the Moon has almost no air, and a hammer falls there",
+  "orb.i13": "What if it is only let go?",
+  "orb.i13.why": "sideways motion and falling do not disturb each other",
+  "orb.i14": "How fast must it go to stay at the same height?",
+  "orb.i14.why": "then the ground drops away as fast as the ball; mountains and air are left out",
+  "orb.i15": "How many rounds are that in 24 hours?",
+  "orb.i15.why": "1,440 minutes divided by 90",
+  "orb.i16": "Which rule fits?",
+  "orb.i16.why": "the pull of the Sun is weaker out there, so a slower speed is enough",
+  "orb.i17": "Why not 30 years?",
+  "orb.i17.why": "30 times the path at less than a fifth of the speed",
+  "orb.i18": "What would the Moon do if they really did?",
+  "orb.i18.why": "a curved path needs a pull to one side",
+  "orb.i19": "Which one is in an orbit?",
+  "orb.i19.why": "plane and bird are held up by air; the satellite falls and misses",
+  "orb.i20": "Does the Moon pull on the Earth?",
+  "orb.i20.why": "the pull goes both ways; the Earth moves less since it has 81 times the mass",
+  "orb.i21": "What about the mass of the backpack?",
+  "orb.i21.why": "Mass is how much matter there is, while weight is how hard it is pulled.",
+  "orb.i22": "What happens to its path?",
+  "orb.i22.why": "that is how a capsule comes home",
+  "orb.i23": "Why do you not feel the pull between you?",
+  "orb.i23.why": "The pull is there, but more than a billion times weaker than the pull of the Earth.",
+  "orb.i24": "Which step is wrong?",
+  "orb.i24.why": "what falls and moves sideways fast enough misses the ground",
+  "orb.i25": "Where is it fastest?",
+  "orb.i25.why": "it has fallen in and gained speed",
+  "orb.i26": "What is different in a real orbit?",
+  "orb.i26.why": "the coin is slowed by the funnel; the Moon has nothing that slows it like that",
+  "pull.w25": "The distance gets less, so the pull grows.",
+  "pull.w26": "The full tank has more mass, so the pull grows.",
+  "pull.w27": "The distance to the Sun grows, so the pull gets weaker.",
+  "pull.w28": "The distance grows, so the pull gets weaker.",
+  "pull.w29": "Mass and distance stay the same, since nothing shields from gravity.",
+  "pull.w30": "Mass and distance stay the same, since darkness does not change gravity."
+ }
+}

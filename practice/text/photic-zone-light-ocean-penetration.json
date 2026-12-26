@@ -1,0 +1,209 @@
+{
+ "title": "Light in the sea",
+ "intro": "You are learning how light fades in water, how deep algae can live on it and why the open sea looks blue.",
+ "errors": {
+  "takes-the-same-amount-away": {
+   "means": "You may picture the light falling in a straight line.",
+   "next": "Take half of what is left, each time."
+  },
+  "one-half-too-many": {
+   "means": "You may have gone one step too far.",
+   "next": "Count how many steps there are."
+  },
+  "one-half-too-few": {
+   "means": "You may have stopped one step early.",
+   "next": "Count how many steps there are."
+  },
+  "multiplies-by-the-fraction": {
+   "means": "A share such as 1/8 is three halvings, not eight.",
+   "next": "Halve until you get there."
+  },
+  "takes-the-disk-depth-itself": {
+   "means": "You gave the depth of the disk, but light goes deeper than your eye can follow it.",
+   "next": "Use the rule."
+  },
+  "divides-instead": {
+   "means": "You may have turned the rule round.",
+   "next": "The answer lies deeper, not shallower."
+  },
+  "adds-instead": {
+   "means": "You may have added, but the rule means times.",
+   "next": "Read the rule aloud."
+  },
+  "turns-it-round": {
+   "means": "You may have multiplied out of habit.",
+   "next": "More light is lost in each meter, so the zone is shallower."
+  },
+  "thinks-the-depth-is-fixed": {
+   "means": "You may have learned 200 m as a fixed number.",
+   "next": "Ask what has changed in the water."
+  },
+  "mixes-up-the-zones": {
+   "means": "You may think that light goes farther or less far.",
+   "next": "In clear water the borders are at 200 m and 1,000 m."
+  },
+  "subtracts-the-depths": {
+   "means": "You may have taken one depth away from the other.",
+   "next": "Ask how many times the depth of bay A fits into that of bay B."
+  },
+  "swaps-the-bays": {
+   "means": "You may have swapped the two bays.",
+   "next": "Ask in which bay the light gets farther down."
+  }
+ },
+ "tasks": {
+  "sixteen-coins": {
+   "title": "Throw the chips",
+   "materials": "a cup, paper, a pencil and {n}",
+   "setup": "Each chip is a bit of light. Each throw is one layer of water.\nYour water is {w}.",
+   "say": "Throw all the chips. Those with the mark up are swallowed, so take them out.\nCount the rest, write the number down and throw them again.\nGo on until none is left.\nExpected: {r}.\nDraw the layers downward and the count across. Is it a straight line?\nHow many halvings lead to about 1 percent? Work it out: 100, 50, 25 and so on.\nSo where does the photic zone, where algae can live on light, end here? Check: {z}.",
+   "watch": [
+    {
+     "see": "If you expected all chips to be gone after two throws:",
+     "means": "Half and then half is not all, since the second half is half of the rest.",
+     "next": "Work out half of 32, then half again."
+    },
+    {
+     "see": "If your numbers are not exactly half:",
+     "means": "That is chance.",
+     "next": "Do it three times and add up."
+    },
+    {
+     "see": "If one chip lasts very long:",
+     "means": "Some light does get far, and 1 percent is no sharp edge.",
+     "next": "Note the throw at which it went."
+    },
+    {
+     "see": "If you drew a straight line:",
+     "means": "The layers take equal shares but unequal amounts.",
+     "next": "Compare the first step with the last."
+    }
+   ],
+   "safety": "Use paper chips, not coins, if small children are near.",
+   "values": {
+    "clear water: each layer is 20 m thick": "clear water, where each layer is 20 m thick",
+    "murky water: each layer is 2 m thick": "murky water, where each layer is 2 m thick"
+   }
+  },
+  "mend-the-dive-guide": {
+   "title": "Mend the dive guide",
+   "materials": "paper and pencil",
+   "setup": "A guide for divers says:\n“{x}”",
+   "say": "What is wrong, and what is right about it?\nMend it in one sentence.\nCompare: {e}.\nDraw a picture that would keep a reader from making the mistake.\nWhich measurement would convince somebody who does not believe you?",
+   "watch": [
+    {
+     "see": "If you changed the number and left the reason:",
+     "means": "A new number is no explanation.",
+     "next": "Say what happens to the light on its way down."
+    },
+    {
+     "see": "If you wrote “it depends” and stopped:",
+     "means": "A mended sentence says what it depends on.",
+     "next": "Name mud, algae or the color."
+    },
+    {
+     "see": "If you doubt the blue sea on a gray day:",
+     "means": "The surface does look duller then.",
+     "next": "Say what a diver would see."
+    },
+    {
+     "see": "When you ask about muddy green bays:",
+     "means": "There blue is swallowed too and green gets deepest, so the color tells what is in the water.",
+     "next": "Add that to your picture."
+    }
+   ]
+  },
+  "light-that-is-left": {
+   "title": "Light that is left",
+   "about": "This checks that you can work out how much light reaches a depth."
+  },
+  "which-zone": {
+   "title": "Which zone?",
+   "about": "This checks that you can place a report in the sunlight, twilight or dark zone."
+  }
+ },
+ "lines": {
+  "light.i1": "How much of the surface light is left there? Tap one. Then tap the check mark.",
+  "light.i1.why": "2 halvings: 100 → 50 → 25.",
+  "light.i2": "How much of the surface light is left there? Tap one. Then tap the check mark.",
+  "light.i2.why": "3 halvings: 100 → 50 → 25 → 12.5.",
+  "light.i3": "How much of the surface light is left there? Tap one. Then tap the check mark.",
+  "light.i3.why": "4 halvings: 100 → 50 → 25 → 12.5 → 6.25.",
+  "light.i4": "How much of the surface light is left there? Tap one. Then tap the check mark.",
+  "light.i4.why": "3 halvings: 100 → 50 → 25 → 12.5.",
+  "light.i5": "At what depth is only 1/16 of the light left? Tap one. Then tap the check mark.",
+  "light.i5.why": "1/16 is 4 halvings: 4 × 13 = 52.",
+  "light.i6": "At what depth is only 1/4 of the light left? Tap one. Then tap the check mark.",
+  "light.i6.why": "1/4 is 2 halvings: 2 × 18 = 36.",
+  "light.i7": "At what depth is only 1/16 of the light left? Tap one. Then tap the check mark.",
+  "light.i7.why": "1/16 is 4 halvings: 4 × 12 = 48.",
+  "light.i8": "At what depth is only 1/8 of the light left? Tap one. Then tap the check mark.",
+  "light.i8.why": "1/8 is 3 halvings: 3 × 13 = 39.",
+  "light.i9": "About how deep is the sunlit zone in this water? Tap one. Then tap the check mark.",
+  "light.i9.why": "2.7 × 6 = 16.2.",
+  "light.i10": "About how deep is the sunlit zone in this water? Tap one. Then tap the check mark.",
+  "light.i10.why": "2.7 × 5 = 13.5.",
+  "light.i11": "About how deep is the sunlit zone in this water? Tap one. Then tap the check mark.",
+  "light.i11.why": "2.7 × 30 = 81.0.",
+  "light.i12": "About how deep is the sunlit zone in this water? Tap one. Then tap the check mark.",
+  "light.i12.why": "2.7 × 10 = 27.0.",
+  "light.i13": "A bloom makes the water murky. How deep is the 1 percent line now? Tap one. Then tap the check mark.",
+  "light.i13.why": "The same loss needs only 1/3 of the way: 120 ÷ 3 = 40.",
+  "light.i14": "A bloom makes the water murky. How deep is the 1 percent line now? Tap one. Then tap the check mark.",
+  "light.i14.why": "The same loss needs only 1/2 of the way: 80 ÷ 2 = 40.",
+  "light.i15": "A bloom makes the water murky. How deep is the 1 percent line now? Tap one. Then tap the check mark.",
+  "light.i15.why": "The same loss needs only 1/2 of the way: 50 ÷ 2 = 25.",
+  "light.i16": "A bloom makes the water murky. How deep is the 1 percent line now? Tap one. Then tap the check mark.",
+  "light.i16.why": "The same loss needs only 1/4 of the way: 60 ÷ 4 = 15.",
+  "light.i17": "Where would a camera without a lamp show nothing but the glow of animals? Tap one. Then tap the check mark.",
+  "light.i17.why": "No sunlight gets below about 1,000 m.",
+  "light.i18": "Where would fresh green algae that need light thrive? Tap one. Then tap the check mark.",
+  "light.i18.why": "Only in the upper water is there light enough to live on it.",
+  "light.i19": "Where would a red fish that looks black to its hunters be hard to see? Tap one. Then tap the check mark.",
+  "light.i19.why": "The red light is gone long before that depth, blue shows no red.",
+  "light.i20": "Where would a diver without a lamp see a red cloth still bright red? Tap one. Then tap the check mark.",
+  "light.i20.why": "Red light is swallowed first.",
+  "light.i21": "The same algae live in both bays. How deep can they live in bay B, compared with bay A? Tap one. Then tap the check mark.",
+  "light.i21.why": "Every share of light lies 2 times as deep: 14 ÷ 7.",
+  "light.i22": "The same algae live in both bays. How deep can they live in bay B, compared with bay A? Tap one. Then tap the check mark.",
+  "light.i22.why": "Every share of light lies 2 times as deep: 6 ÷ 3.",
+  "light.i23": "The same algae live in both bays. How deep can they live in bay B, compared with bay A? Tap one. Then tap the check mark.",
+  "light.i23.why": "Every share of light lies 5 times as deep: 15 ÷ 3.",
+  "light.i24": "The same algae live in both bays. How deep can they live in bay B, compared with bay A? Tap one. Then tap the check mark.",
+  "light.i24.why": "Every share of light lies 5 times as deep: 35 ÷ 7.",
+  "zone": "Clear open sea: from which zone does this report come? Tap one. Then tap the check mark.",
+  "zone.s": "Light enough for algae to live on.",
+  "zone.t": "Some faint light, too little for algae.",
+  "zone.d": "No sunlight at all.",
+  "zone.r1": "That needs at least about 1 percent of the light.",
+  "zone.r2": "It lives on light.",
+  "zone.r3": "Grass grows only where light is plentiful.",
+  "zone.r4": "The algae feed it with the help of light.",
+  "zone.r5": "Far above 1 percent.",
+  "zone.r6": "A bloom needs light.",
+  "zone.r7": "Plenty of light, shallow water.",
+  "zone.r8": "Algae at work.",
+  "zone.r9": "Light to see by, not to live on.",
+  "zone.r10": "There must be some light for shadows.",
+  "zone.r11": "Below 1 percent, above nothing.",
+  "zone.r12": "Dim by day, and not too far down.",
+  "zone.r13": "That trick needs light from above.",
+  "zone.r14": "The sun still counts, faintly.",
+  "zone.r15": "Between 200 and 1,000.",
+  "zone.r16": "They cannot live here any longer.",
+  "zone.r17": "No sunlight gets here.",
+  "zone.r18": "No trace of the sun.",
+  "zone.r19": "Far below the last daylight.",
+  "zone.r20": "Food without the sun.",
+  "zone.r21": "Black all round.",
+  "zone.r22": "The plain lies thousands of meters down.",
+  "zone.r23": "Eyes are of no use there.",
+  "zone.r24": "Below the last trace of light.",
+  "zone.r25": "It lives on light.",
+  "zone.r26": "Far above 1 percent.",
+  "zone.r27": "Some daylight arrives, but too little for algae.",
+  "zone.r28": "There is faint blue light and no red.",
+  "zone.r29": "No daylight gets that deep.",
+  "zone.r30": "Far below the last daylight."
+ }
+}

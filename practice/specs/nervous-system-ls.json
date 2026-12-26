@@ -1,0 +1,916 @@
+{
+ "topic": "nervous-system-ls",
+ "learner": "self",
+ "understand": {
+  "parts": "brain and spinal cord are the center; nerves link the center with the rest of the body",
+  "cells": "a nerve cell takes in signals with short branches (dendrites) and sends its own down a long thread (axon); at the gap to the next cell (synapse) chemicals carry it on",
+  "brain": "cerebrum: seeing, feeling, thinking, speaking, willed movement; cerebellum: smooth movement and balance; brain stem: breathing, heartbeat, swallowing, sneezing; most tasks need several parts",
+  "reflex": "in a pull-away reflex the spinal cord gives the order; news also goes to the brain, which feels it a little later",
+  "time": "signals run at about half a meter to 120 meters a second, depending on the nerve; seeing, deciding and moving take about a fifth to a quarter of a second or more",
+  "learn": "practice changes the links between nerve cells; that is why a skill gets easier"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "names the part that takes the lead in a job"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "follows a signal, reckons with its speed, and finds the wrong step"
+  },
+  "road": {
+   "claim": "transfer",
+   "does": "uses reaction time to work out a distance and draws a rule from it"
+  },
+  "learn": {
+   "claim": "explain",
+   "does": "measures how practice changes a skill and explains it with nerve cells"
+  }
+ },
+ "errors": {
+  "mixes-up-brain-parts": {
+   "looks": "gives the job to another part of the brain",
+   "suggests": "the names sound alike",
+   "next": "ask: thinking, smoothing or keeping alive?"
+  },
+  "thinks-the-brain-does-every-order": {
+   "looks": "sends every order through thinking",
+   "suggests": "the brain is called the boss",
+   "next": "ask: is there time to think?"
+  },
+  "thinks-the-brain-hears-nothing-of-it": {
+   "looks": "says that the brain learns nothing of a reflex",
+   "suggests": "has read: skips the brain",
+   "next": "ask: do you feel it afterwards?"
+  },
+  "thinks-signals-take-no-time": {
+   "looks": "says that signals arrive at once",
+   "suggests": "it feels like at once",
+   "next": "ask: why can you not catch it at the same moment?"
+  },
+  "slips-in-the-numbers": {
+   "looks": "gets time or distance wrong",
+   "suggests": "may have multiplied where to divide",
+   "next": "distance = speed × time"
+  },
+  "mixes-up-in-and-out": {
+   "looks": "mixes up signals to the center and away from it",
+   "suggests": "both run in nerves",
+   "next": "ask: news or order?"
+  },
+  "thinks-ability-is-fixed": {
+   "looks": "says that a brain cannot change by practice",
+   "suggests": "may have heard it said",
+   "next": "compare try 1 and try 10"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-leads",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "c": "cerebrum",
+     "k": "cerebellum",
+     "s": "brain stem",
+     "r": "spinal cord"
+    },
+    "items": [
+     {
+      "t": "You work out 17 times 6 in your head.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You decide to raise your left hand.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You know your aunt by her face.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "You look for the right word and find it.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You understand a joke.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You remember where you left the keys.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You notice that the soup tastes of salt.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You plan tomorrow's route.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Your steps on a narrow beam get steadier.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Your finger lands on your nose without a zigzag.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A drummer's strokes come evenly.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "You ride a bike without thinking of each muscle.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Handwriting gets smooth after much practice.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A dancer lands softly and stands.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "You carry a full cup, and small sways are evened out.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A throw is a little too long; the next one is better aimed.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "s": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Breathing goes on in deep sleep.",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "k": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The heart beats faster on the stairs.",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "k": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A crumb in the windpipe makes you cough.",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "k": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Pepper in the nose makes you sneeze.",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "k": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A swallow runs by itself once it has begun.",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "k": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Bright light makes the pupils narrow.",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "k": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Blood pressure is kept up when you stand.",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "k": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The eyes blink when a speck of dust touches one.",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-brain-parts",
+       "k": "mixes-up-brain-parts",
+       "r": "mixes-up-brain-parts"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A hand jerks back from a thorn.",
+      "g": "r",
+      "e": {
+       "c": "thinks-the-brain-does-every-order",
+       "k": "thinks-the-brain-does-every-order",
+       "s": "thinks-the-brain-does-every-order"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A tap below the knee makes the leg kick.",
+      "g": "r",
+      "e": {
+       "c": "thinks-the-brain-does-every-order",
+       "k": "thinks-the-brain-does-every-order",
+       "s": "thinks-the-brain-does-every-order"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A bare foot lifts from a sharp stone.",
+      "g": "r",
+      "e": {
+       "c": "thinks-the-brain-does-every-order",
+       "k": "thinks-the-brain-does-every-order",
+       "s": "thinks-the-brain-does-every-order"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "While one foot jerks up, the other leg stiffens to hold you.",
+      "g": "r",
+      "e": {
+       "c": "thinks-the-brain-does-every-order",
+       "k": "thinks-the-brain-does-every-order",
+       "s": "thinks-the-brain-does-every-order"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A finger pulls away from a hot cup in a flash.",
+      "g": "r",
+      "e": {
+       "c": "thinks-the-brain-does-every-order",
+       "k": "thinks-the-brain-does-every-order",
+       "s": "thinks-the-brain-does-every-order"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A sudden pull on a muscle makes it tighten.",
+      "g": "r",
+      "e": {
+       "c": "thinks-the-brain-does-every-order",
+       "k": "thinks-the-brain-does-every-order",
+       "s": "thinks-the-brain-does-every-order"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A foot jerks up from a hot paving stone.",
+      "g": "r",
+      "e": {
+       "c": "thinks-the-brain-does-every-order",
+       "k": "thinks-the-brain-does-every-order",
+       "s": "thinks-the-brain-does-every-order"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "An arm pulls back when a wasp stings the hand.",
+      "g": "r",
+      "e": {
+       "c": "thinks-the-brain-does-every-order",
+       "k": "thinks-the-brain-does-every-order",
+       "s": "thinks-the-brain-does-every-order"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-fast-and-which-way",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "nerve",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A signal runs 60 meters a second. The way from foot to spinal cord is 1.2 meters.",
+      "a": "0.02 seconds",
+      "no": {
+       "0.2 seconds": "slips-in-the-numbers",
+       "72 seconds": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A slow pain signal runs 1 meter a second along 1.5 meters.",
+      "a": "after 1.5 seconds",
+      "no": {
+       "at the same moment": "thinks-signals-take-no-time",
+       "after 15 seconds": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A stubbed toe hurts twice: first sharp, then dull.",
+      "a": "Two kinds of nerve threads.",
+      "no": {
+       "The toe swells a second time.": "picks-an-odd-reason",
+       "The brain feels each pain twice.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A ball comes at 20 meters a second. You need 0.25 seconds to react.",
+      "a": "5 meters",
+      "no": {
+       "80 meters": "slips-in-the-numbers",
+       "0 meters": "thinks-signals-take-no-time"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A car goes 14 meters a second, about 30 miles an hour. The driver needs 1 second to notice and brake.",
+      "a": "14 meters",
+      "no": {
+       "30 meters": "slips-in-the-numbers",
+       "1 meter": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The same driver looks at a phone for 2 more seconds.",
+      "a": "42 meters",
+      "no": {
+       "17 meters": "slips-in-the-numbers",
+       "14 meters": "thinks-signals-take-no-time"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Lena: “In a reflex the brain learns nothing.”",
+      "a": "You feel it a bit later.",
+      "no": {
+       "You feel nothing at all.": "thinks-the-brain-hears-nothing-of-it",
+       "You have forgotten it.": "thinks-the-brain-hears-nothing-of-it"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Hand on a thorn: 1 skin notices, 2 signal to the spinal cord, 3 the cord asks the brain and waits, 4 the arm pulls back.",
+      "a": "step 3",
+      "no": {
+       "step 1": "mixes-up-in-and-out",
+       "step 2": "mixes-up-in-and-out"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You want to pick up a pin.",
+      "a": "You decide to do it.",
+      "no": {
+       "It uses only a few muscles.": "picks-an-odd-reason",
+       "The brain gets no news of it.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A nerve carries the message “the water is cold” from the hand.",
+      "a": "toward the center",
+      "no": {
+       "away from the center": "mixes-up-in-and-out",
+       "from muscle to muscle": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A thread runs from the spinal cord to a muscle in the calf.",
+      "a": "orders",
+      "no": {
+       "news about taste": "mixes-up-in-and-out",
+       "news about pain": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two nerve cells do not quite touch.",
+      "a": "by a chemical",
+      "no": {
+       "by a spark through the air": "picks-an-odd-reason",
+       "through a tiny blood vessel": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Threads with a fatty wrapping carry signals much faster.",
+      "a": "those for quick movements",
+      "no": {
+       "those that carry a dull ache": "picks-an-odd-reason",
+       "none in the whole body": "thinks-signals-take-no-time"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Noor writes with her other hand. Line 1 takes 40 seconds, line 20 takes 22.",
+      "a": "links between nerve cells",
+      "no": {
+       "the muscles of the hand": "picks-an-odd-reason",
+       "the width of each nerve": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Tariq: 1 A signal runs up to 120 meters a second. 2 My arm is 1 meter long. 3 So I react in 1/120 of a second.",
+      "a": "the time to see and decide",
+      "no": {
+       "that nerves run in curves": "picks-an-odd-reason",
+       "that signals take no time": "thinks-signals-take-no-time"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You press a button when a light goes on: 0.23, 0.26, 0.21, 0.24, 0.26 seconds.",
+      "a": "0.24 seconds",
+      "no": {
+       "0.26 seconds": "slips-in-the-numbers",
+       "1.20 seconds": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In a second test you press only if the light is green, not if it is red. The times get longer.",
+      "a": "There is a choice to make.",
+      "no": {
+       "Green light travels slowly.": "thinks-signals-take-no-time",
+       "The signal has a longer way.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A runner starts 0.05 seconds after the gun. The judges call it a false start.",
+      "a": "Nobody can hear that fast.",
+      "no": {
+       "The runner was too slow.": "slips-in-the-numbers",
+       "Sound travels faster than light.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One brain has about 86 billion nerve cells.",
+      "a": "9",
+      "no": {
+       "6": "slips-in-the-numbers",
+       "12": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The right half of the cerebrum moves the left side of the body.",
+      "a": "the left half",
+      "no": {
+       "the right half": "mixes-up-brain-parts",
+       "neither half": "thinks-the-brain-does-every-order"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You read a word aloud.",
+      "a": "eye, brain, mouth",
+      "no": {
+       "mouth, brain, eye": "mixes-up-in-and-out",
+       "brain, eye, mouth": "mixes-up-in-and-out"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“We use only 10 percent of our brain.”",
+      "a": "All parts are used in a day.",
+      "no": {
+       "Nine tenths are empty.": "thinks-ability-is-fixed",
+       "Nine tenths are a reserve.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“People have five senses.”",
+      "a": "the sense of balance",
+      "no": {
+       "the sense of smell": "picks-an-odd-reason",
+       "the sense of touch": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Close your eyes and touch your two forefingers together.",
+      "a": "the sense of position",
+      "no": {
+       "the sense of smell": "picks-an-odd-reason",
+       "the sense of balance": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A nerve is compared with a cable.",
+      "a": "A nerve is made of cells.",
+      "no": {
+       "A cable is long.": "picks-an-odd-reason",
+       "Both carry signals.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Backbone and spinal cord: Pia uses both words for the same thing.",
+      "a": "Bone outside, nerves inside.",
+      "no": {
+       "Bone inside, nerves outside.": "picks-an-odd-reason",
+       "They are the same.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You step out of a merry-go-round and the world still turns.",
+      "a": "the brain",
+      "no": {
+       "the ears": "picks-an-odd-reason",
+       "the eyes": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Omar: 1 A reflex is quick. 2 Pulling back from a thorn is a reflex. 3 So everything quick is a reflex.",
+      "a": "step 3",
+      "no": {
+       "step 2": "thinks-the-brain-does-every-order",
+       "step 1": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "After one night without enough sleep the times in a light test get longer.",
+      "a": "You notice danger later.",
+      "no": {
+       "You notice it earlier.": "slips-in-the-numbers",
+       "You see less far than before.": "picks-an-odd-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "seconds-on-the-road",
+   "can": "road",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "5",
+      "w": "a bike ride on a flat path",
+      "a": "1.25",
+      "b": "5"
+     },
+     {
+      "v": "14",
+      "w": "a car in a town, about 30 miles an hour",
+      "a": "3.5",
+      "b": "14"
+     },
+     {
+      "v": "30",
+      "w": "a car on a highway, about 67 miles an hour",
+      "a": "7.5",
+      "b": "30"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a ruler",
+   "setup": "{w}: {v} meters in one second",
+   "ask": "work out how far it goes in 0.25 seconds, the time a waiting person needs to press a button: {a} meters | and in 1 second, which is more like the time to notice a surprise and brake: {b} meters | draw both as lines, 1 centimeter for 1 meter; tape sheets together if you have to | now add braking: the stopping distance is longer still; you need not work it out | what makes the time longer? list three things: tired, a phone, a second task | write a rule for somebody who wants to cross a street, with your number in it",
+   "watch": [
+    {
+     "see": "your number is larger than the speed",
+     "means": "that means you may have divided",
+     "next": "next, less than one second must give less than {v}"
+    },
+    {
+     "see": "you wrote: a quick person needs no time",
+     "means": "that means the idea of a signal on its way is missing",
+     "next": "next, list the stops: eye, brain, arm"
+    },
+    {
+     "see": "you compare your own times with those of others",
+     "means": "that means it turns into a contest",
+     "next": "next, compare try 1 and try 10 of the same person"
+    },
+    {
+     "see": "your rule has a reason in it",
+     "means": "that means others are more likely to keep it",
+     "next": "next, tell it to someone"
+    }
+   ],
+   "safety": "this is a drawing on a table: no tests on a street, on a bike or in a car"
+  },
+  {
+   "id": "teach-the-other-hand",
+   "can": "learn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "write the word lighthouse with the hand you seldom write with",
+      "m": "seconds per try, and how many letters you can read"
+     },
+     {
+      "k": "draw a five-pointed star while you look only at its picture in a mirror that stands on the table",
+      "m": "seconds per try, and how often you leave the line"
+     },
+     {
+      "k": "tap the rhythm long, short, short, long with one hand and an even beat with the other",
+      "m": "how many rounds you get before it falls apart"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a clock with seconds; for the star a mirror that stands safely by itself",
+   "setup": "the skill: {k}",
+   "ask": "guess first: how much better will try 10 be than try 1? | do it ten times, with a pause after the fifth; write down: {m} | draw the ten results as dots, and look at the line they make | write three sentences: what went into the center, what came out, and what may have changed between the cells | try again tomorrow: did all of it stay?",
+   "watch": [
+    {
+     "see": "try 6 is worse than try 5",
+     "means": "that means tired, or you tried something new",
+     "next": "next, go on; look at the whole line"
+    },
+    {
+     "see": "nothing changes in ten tries",
+     "means": "that means it needs more time, or an easier start",
+     "next": "next, make it half as long"
+    },
+    {
+     "see": "you write: my hand has learned",
+     "means": "that means everyone says so; the hand has the same muscles as before",
+     "next": "next, add where the change is"
+    },
+    {
+     "see": "one hand or your eyes work differently",
+     "means": "that means choose the skill that suits you; any new movement will do",
+     "next": "next, compare only with yourself"
+    }
+   ],
+   "safety": "a mirror of glass: a grown-up sets it up so that it cannot fall; stop when you are annoyed or your hand hurts"
+  }
+ ],
+ "left_out": {
+  "catching a falling ruler": "brain-and-nerves has it",
+  "numb or paralyzed limbs": "not used as a riddle",
+  "testing reflexes on the own body, touching hot or sharp things": "no live hazard; told in words"
+ },
+ "jobs": {
+  "why always": "ask game: why a signal always takes time",
+  "find the error": "ask game: worked sums and arguments",
+  "new use": "card seconds-on-the-road"
+ },
+ "sources": [
+  "https://openstax.org/books/biology-2e/pages/35-1-neurons-and-glial-cells (opened: about 86 billion nerve cells, dendrites, axon, myelin)",
+  "https://en.wikipedia.org/wiki/Nerve_conduction_velocity (opened: 0.5 to 2 meters a second for slow pain and warmth, 80 to 120 for the fastest)",
+  "https://en.wikipedia.org/wiki/Withdrawal_reflex (opened: path through the spinal cord, within half a second)",
+  "from memory: jobs of cerebrum, cerebellum and brain stem; usual reaction time to light about 0.2 to 0.25 seconds, to sound a little shorter; knee reflex; right half of the brain moves the left side"
+ ],
+ "lines": {
+  "part": "which part takes the lead here?",
+  "part.c": "the large folded part: seeing, feeling, thinking, speaking and willed movement",
+  "part.k": "the small part at the back: it makes movements smooth and keeps balance",
+  "part.s": "the stalk below the brain: it keeps breathing, heartbeat, swallowing and sneezing going",
+  "part.r": "it gives the order for the quickest reflexes by itself",
+  "part.w1": "thinking and holding numbers",
+  "part.w2": "a willed movement begins here",
+  "part.w3": "seeing and remembering",
+  "part.w4": "language",
+  "part.w5": "language and thinking",
+  "part.w6": "memory",
+  "part.w7": "taste is noticed here",
+  "part.w8": "planning",
+  "part.w9": "balance and fine correction",
+  "part.w10": "it smooths the movement on the way",
+  "part.w11": "timing of movements",
+  "part.w12": "many muscles tuned to each other",
+  "part.w13": "learned fine movement",
+  "part.w14": "balance after a jump",
+  "part.w15": "constant small corrections",
+  "part.w16": "it learns from the error",
+  "part.w17": "nobody has to think of it",
+  "part.w18": "the pace is set here, and by hormones",
+  "part.w19": "coughing is steered from here",
+  "part.w20": "a reflex of the brain stem",
+  "part.w21": "many muscles in fixed order",
+  "part.w22": "a reflex of the brain stem",
+  "part.w23": "vessels and heart are adjusted from here",
+  "part.w24": "a reflex over the brain stem",
+  "part.w25": "the order comes before you feel the pain",
+  "part.w26": "one of the shortest paths there are",
+  "part.w27": "out of danger first, news to the brain after",
+  "part.w28": "even this is ordered here",
+  "part.w29": "too quick for a decision",
+  "part.w30": "the stretch reflex",
+  "part.w31": "the pull-away reflex, this time in the leg",
+  "part.w32": "the pull-away reflex",
+  "nerve.i1": "How long does it take?",
+  "nerve.i1.why": "1.2 divided by 60",
+  "nerve.i2": "When does it arrive?",
+  "nerve.i2.why": "that is why a dull ache can come well after the first sharp sting",
+  "nerve.i3": "Which reason fits?",
+  "nerve.i3.why": "one kind runs many meters a second, the other about one",
+  "nerve.i4": "How far does it fly before you begin to move?",
+  "nerve.i4.why": "20 times 0.25",
+  "nerve.i5": "How far does it roll before braking begins?",
+  "nerve.i5.why": "that is why it is never safe to step out close in front of a car",
+  "nerve.i6": "How far does the car go in 3 seconds?",
+  "nerve.i6.why": "14 times 3",
+  "nerve.i7": "What do you notice after you have jerked back?",
+  "nerve.i7.why": "the news goes on up to the brain while the arm is already moving",
+  "nerve.i8": "Which step is wrong?",
+  "nerve.i8.why": "the cord does not wait; the brain gets a copy",
+  "nerve.i9": "Why is this no reflex?",
+  "nerve.i9.why": "a reflex runs without a decision",
+  "nerve.i10": "Which way does it run?",
+  "nerve.i10.why": "news comes in, orders go out",
+  "nerve.i11": "What does it carry?",
+  "nerve.i11.why": "when its signal comes, the muscle shortens",
+  "nerve.i12": "How does the signal get across the gap?",
+  "nerve.i12.why": "the first cell sets the chemical free, the next one answers to it",
+  "nerve.i13": "Which threads would you expect to be wrapped?",
+  "nerve.i13.why": "speed matters most there",
+  "nerve.i14": "What has changed most?",
+  "nerve.i14.why": "practice makes some links stronger",
+  "nerve.i15": "What did he forget?",
+  "nerve.i15.why": "the way is short; most of the time passes in eye and brain",
+  "nerve.i16": "What is the average?",
+  "nerve.i16.why": "the sum is 1.20; divided by 5 it is 0.24",
+  "nerve.i17": "Why?",
+  "nerve.i17.why": "deciding takes time of its own",
+  "nerve.i18": "What is their reason?",
+  "nerve.i18.why": "hearing and starting take at least about 0.1 seconds, so the runner had guessed",
+  "nerve.i19": "How many zeros has 86 billion?",
+  "nerve.i19.why": "86,000,000,000",
+  "nerve.i20": "Which half starts a wave with the right hand?",
+  "nerve.i20.why": "most of the threads cross on their way down",
+  "nerve.i21": "Which list has the right order?",
+  "nerve.i21.why": "news in, thinking, order out",
+  "nerve.i22": "What do pictures of working brains show?",
+  "nerve.i22.why": "not all at once, but no part lies idle",
+  "nerve.i23": "Which sense does this leave out?",
+  "nerve.i23.why": "also warmth, pain, and where your limbs are",
+  "nerve.i24": "Which sense helps you?",
+  "nerve.i24.why": "sensors in muscles and joints tell where the arms are",
+  "nerve.i25": "Where does the picture fail?",
+  "nerve.i25.why": "and in a nerve the signal is passed on step by step, not as a stream in a wire",
+  "nerve.i26": "How would you put it right?",
+  "nerve.i26.why": "the bones guard the cord that runs through them",
+  "nerve.i27": "Which part got news that did not fit?",
+  "nerve.i27.why": "the balance organ in the ear says turning, the eyes say standing still",
+  "nerve.i28": "Which step is wrong?",
+  "nerve.i28.why": "a practiced catch is quick too, and it is learned",
+  "nerve.i29": "What follows for a bike ride in traffic?",
+  "nerve.i29.why": "tired people react later, and often do not feel how much"
+ }
+}

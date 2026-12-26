@@ -1,0 +1,826 @@
+{
+ "topic": "writer-voice-development",
+ "learner": "self",
+ "understand": {
+  "what": "voice is the sum of habits by which one can recognize a writer: sentence length, favorite moves, what they notice",
+  "tone": "tone changes with the occasion, voice goes along: a person sounds different at a party and at a desk, and is still the same person",
+  "find": "you find your habits by laying several of your own texts side by side",
+  "try": "trying on somebody else’s habit shows you what fits you; sign it as an exercise, never as your own idea or theirs",
+  "edit": "correcting mistakes does not kill a voice; making every sentence smooth can",
+  "more": "dialects and home languages are voices too, not mistakes"
+ },
+ "can": {
+  "habit": {
+   "claim": "recognize",
+   "does": "recognizes a writer by a habit"
+  },
+  "edit": {
+   "claim": "explain",
+   "does": "tells what an edit did to a text: slip, voice or message"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "writes the same scene in three habits"
+  },
+  "self": {
+   "claim": "transfer",
+   "does": "finds two habits in their own texts"
+  }
+ },
+ "errors": {
+  "overlooks-the-comparison": {
+   "looks": "overlooks a comparison",
+   "suggests": "small words such as “like” or “as if” hide it",
+   "next": "is one thing seen as another?"
+  },
+  "overlooks-the-second-thought": {
+   "looks": "overlooks that the writer corrects themselves",
+   "suggests": "it sounds like a stumble",
+   "next": "does the sentence take something back?"
+  },
+  "overlooks-the-exact-detail": {
+   "looks": "overlooks the exact number or name",
+   "suggests": "it looks like plain information",
+   "next": "could it have been said less exactly?"
+  },
+  "takes-a-repair-for-a-loss": {
+   "looks": "takes a repaired slip for a loss of voice",
+   "suggests": "may believe that every edit harms",
+   "next": "is anything gone that belonged to the writer?"
+  },
+  "misses-the-flattening": {
+   "looks": "does not see that a habit was smoothed away",
+   "suggests": "the new line is correct and polite",
+   "next": "what could one recognize the writer by before, and now?"
+  },
+  "misses-the-new-message": {
+   "looks": "does not see that something else is said now",
+   "suggests": "the change is small",
+   "next": "would both sentences be true on the same day?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-wrote-this",
+   "can": "habit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "habit",
+    "groups": {
+     "x": "Ines: she counts and names things exactly",
+     "l": "Jonah: he sees one thing as another",
+     "b": "Sefa: she corrects herself"
+    },
+    "items": [
+     {
+      "t": "It rained for nineteen minutes, from the gate to the third lamp.",
+      "g": "x",
+      "w": "x1",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "On the sill stood a blue cup, a dead wasp and half a lemon.",
+      "g": "x",
+      "w": "x2",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "My uncle owns four hats and wears the brown one.",
+      "g": "x",
+      "w": "x3",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "The bus left at 7:12 with one glove on the back seat.",
+      "g": "x",
+      "w": "x4",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "She walked the 212 steps up to the castle and sat down on the 213th.",
+      "g": "x",
+      "w": "x5",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "Inside the drum we found two buttons, a coin from Peru and a ticket for row F.",
+      "g": "x",
+      "w": "x6",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "The oak drops its leaves on our side, and I raked eleven bags.",
+      "g": "x",
+      "w": "x7",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "There were six of us, and Mr. Oduya had brought five chairs.",
+      "g": "x",
+      "w": "x8",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "The soup had three carrots, one leek and a pinch of pepper too many.",
+      "g": "x",
+      "w": "x9",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "Our street has nine houses, and eight of them have a dog.",
+      "g": "x",
+      "w": "x10",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "He slept through two alarms and the bell of Saint Anne’s.",
+      "g": "x",
+      "w": "x11",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "The letter was one page long and had been folded three times.",
+      "g": "x",
+      "w": "x12",
+      "e": {
+       "l": "overlooks-the-exact-detail",
+       "b": "overlooks-the-exact-detail"
+      }
+     },
+     {
+      "t": "The rain ran down the street like children let out of school.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "His beard was a hedge that nobody had cut since spring.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "The old bus coughed, sighed and gave up.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "Between the two sisters, silence stood like a piece of furniture.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "The castle steps were a ladder for giants.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "She opened the drum as if it were a sleeping animal.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "The oak is our grandfather; it mutters and stays where it is.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "The meeting was a soup with too many cooks and no salt.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "Her laugh went up like a kite.",
+      "g": "l",
+      "w": "l9",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "The town at night is a drawer of spoons, all glitter and clatter.",
+      "g": "l",
+      "w": "l10",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "The alarm clock is a small, cruel rooster made of tin.",
+      "g": "l",
+      "w": "l11",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "His letter smelled of haste, and the words leaned like men in the wind.",
+      "g": "l",
+      "w": "l12",
+      "e": {
+       "x": "overlooks-the-comparison",
+       "b": "overlooks-the-comparison"
+      }
+     },
+     {
+      "t": "It rained all day, or no, it only threatened to.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     },
+     {
+      "t": "I hated that hat. Well, I hated that he wore it better.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     },
+     {
+      "t": "The bus was late, if ten past is late, and I think it is not.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     },
+     {
+      "t": "There were hundreds of steps. There were at least a lot.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     },
+     {
+      "t": "My uncle never smiles; I should say, he never lets you catch him.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     },
+     {
+      "t": "The drum was empty. Almost.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     },
+     {
+      "t": "I like our oak, though like is not the word; I count on it.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     },
+     {
+      "t": "We won, or rather, the others stopped playing.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     },
+     {
+      "t": "Nobody spoke at dinner, unless you count the spoons.",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     },
+     {
+      "t": "The town is dull. No, that is unfair; I was dull that week.",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     },
+     {
+      "t": "I woke early, by which I mean before noon.",
+      "g": "b",
+      "w": "b11",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     },
+     {
+      "t": "His letter made me angry, then not angry, then sorry that I had been.",
+      "g": "b",
+      "w": "b12",
+      "e": {
+       "x": "overlooks-the-second-thought",
+       "l": "overlooks-the-second-thought"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-did-the-edit-do",
+   "can": "edit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "edit",
+    "groups": {
+     "r": "It repaired a slip; the voice stays",
+     "f": "It smoothed the voice away",
+     "m": "It changed the message"
+    },
+    "items": [
+     {
+      "t": "“Fog sat on they’re roof like a cat.” → “Fog sat on their roof like a cat.”",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "f": "takes-a-repair-for-a-loss",
+       "m": "takes-a-repair-for-a-loss"
+      }
+     },
+     {
+      "t": "“I hated that hat. Well, almots.” → “I hated that hat. Well, almost.”",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "f": "takes-a-repair-for-a-loss",
+       "m": "takes-a-repair-for-a-loss"
+      }
+     },
+     {
+      "t": "“Eleven bags of leafs. My back counted them.” → “Eleven bags of leaves. My back counted them.”",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "f": "takes-a-repair-for-a-loss",
+       "m": "takes-a-repair-for-a-loss"
+      }
+     },
+     {
+      "t": "“The bus coughed, and than it died.” → “The bus coughed, and then it died.”",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "f": "takes-a-repair-for-a-loss",
+       "m": "takes-a-repair-for-a-loss"
+      }
+     },
+     {
+      "t": "“She laughs like a gate that need oil.” → “She laughs like a gate that needs oil.”",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "f": "takes-a-repair-for-a-loss",
+       "m": "takes-a-repair-for-a-loss"
+      }
+     },
+     {
+      "t": "“Grandpa hums. Always the same too notes.” → “Grandpa hums. Always the same two notes.”",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "f": "takes-a-repair-for-a-loss",
+       "m": "takes-a-repair-for-a-loss"
+      }
+     },
+     {
+      "t": "“Our town? One street, one goat, no secrets” → “Our town? One street, one goat, no secrets.”",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "f": "takes-a-repair-for-a-loss",
+       "m": "takes-a-repair-for-a-loss"
+      }
+     },
+     {
+      "t": "“The moon looked lost, so I waved at at it.” → “The moon looked lost, so I waved at it.”",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "f": "takes-a-repair-for-a-loss",
+       "m": "takes-a-repair-for-a-loss"
+      }
+     },
+     {
+      "t": "“Fog sat on the roof like a cat.” → “There was fog above the roof.”",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "r": "misses-the-flattening",
+       "m": "misses-the-flattening"
+      }
+     },
+     {
+      "t": "“I hated that hat. Well, almost.” → “I did not like the hat very much.”",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "r": "misses-the-flattening",
+       "m": "misses-the-flattening"
+      }
+     },
+     {
+      "t": "“Eleven bags of leaves. My back counted them.” → “I raked eleven bags of leaves, which was tiring.”",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "r": "misses-the-flattening",
+       "m": "misses-the-flattening"
+      }
+     },
+     {
+      "t": "“The bus coughed, and then it died.” → “The bus made a noise and then stopped working.”",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "r": "misses-the-flattening",
+       "m": "misses-the-flattening"
+      }
+     },
+     {
+      "t": "“She laughs like a gate that needs oil.” → “She has an unusual laugh.”",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "r": "misses-the-flattening",
+       "m": "misses-the-flattening"
+      }
+     },
+     {
+      "t": "“Grandpa hums. Always the same two notes.” → “Grandpa always hums the same two notes.”",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "r": "misses-the-flattening",
+       "m": "misses-the-flattening"
+      }
+     },
+     {
+      "t": "“Our town? One street, one goat, no secrets.” → “Our town is very small, and nobody there can keep a secret.”",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "r": "misses-the-flattening",
+       "m": "misses-the-flattening"
+      }
+     },
+     {
+      "t": "“The moon looked lost, so I waved at it.” → “I looked at the moon and waved.”",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "r": "misses-the-flattening",
+       "m": "misses-the-flattening"
+      }
+     },
+     {
+      "t": "“Fog sat on the roof like a cat.” → “Smoke sat on the roof like a cat.”",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "r": "misses-the-new-message",
+       "f": "misses-the-new-message"
+      }
+     },
+     {
+      "t": "“I hated that hat. Well, almost.” → “I loved that hat. Well, almost.”",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "r": "misses-the-new-message",
+       "f": "misses-the-new-message"
+      }
+     },
+     {
+      "t": "“Eleven bags of leaves. My back counted them.” → “Seven bags of leaves. My back counted them.”",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "r": "misses-the-new-message",
+       "f": "misses-the-new-message"
+      }
+     },
+     {
+      "t": "“The bus coughed, and then it died.” → “The bus coughed, and then it drove on.”",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "r": "misses-the-new-message",
+       "f": "misses-the-new-message"
+      }
+     },
+     {
+      "t": "“She laughs like a gate that needs oil.” → “She sings like a gate that needs oil.”",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "r": "misses-the-new-message",
+       "f": "misses-the-new-message"
+      }
+     },
+     {
+      "t": "“Grandpa hums. Always the same two notes.” → “Grandpa hums. Never the same two notes.”",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "r": "misses-the-new-message",
+       "f": "misses-the-new-message"
+      }
+     },
+     {
+      "t": "“Our town? One street, one goat, no secrets.” → “Our town? One street, one goat, many secrets.”",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "r": "misses-the-new-message",
+       "f": "misses-the-new-message"
+      }
+     },
+     {
+      "t": "“The moon looked lost, so I waved at it.” → “The boy looked lost, so I waved at him.”",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "r": "misses-the-new-message",
+       "f": "misses-the-new-message"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-scene-three-habits",
+   "can": "try",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "somebody waits for a bus that does not come"
+     },
+     {
+      "s": "a cake falls on the floor"
+     },
+     {
+      "s": "the lights go out in a full room"
+     },
+     {
+      "s": "a dog walks into a classroom"
+     }
+    ]
+   },
+   "materials": "paper or a blank document",
+   "setup": "the scene: {s}",
+   "ask": "write it in four or five sentences, just as it comes | write it again with the first habit: count and name things exactly | again with the second: see one thing as another | again with the third: say something, then correct it | which version felt like your own, and which like a borrowed coat? | keep one sentence from each borrowed version that you would like to use again | write one more habit that you know from a book, and try it for two sentences",
+   "watch": [
+    {
+     "see": "all versions sound alike",
+     "means": "the habit is only used once",
+     "next": "use it three times, even if it is too much"
+    },
+    {
+     "see": "one version feels wrong",
+     "means": "that tells you something about your own habits",
+     "next": "say what you would never write"
+    },
+    {
+     "see": "it turns into a parody",
+     "means": "good practice",
+     "next": "now use half as much"
+    },
+    {
+     "see": "you copy sentences from a book",
+     "means": "the habit may be borrowed, the sentences may not",
+     "next": "close the book and make your own"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "find-your-own-habits",
+   "can": "self",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a message, a school text and a note to yourself"
+     },
+     {
+      "a": "three school texts from different months"
+     },
+     {
+      "a": "a story, a letter and an explanation of something you know well"
+     }
+    ]
+   },
+   "materials": "three texts of your own; a pencil",
+   "setup": "lay side by side: {a}. no texts at hand? write for five minutes each on three small things",
+   "ask": "count the words in ten sentences: mostly short, mostly long, mixed? | underline words that you use often | ring comparisons, numbers, questions, jokes, second thoughts | write two sentences: “I often ...” and “I hardly ever ...” | is it still there in the most formal of the three? that part is voice; what changed is tone | choose one habit to keep and one to try less often | is a habit always good? find a place where yours gets in the way of the reader",
+   "watch": [
+    {
+     "see": "you find only mistakes",
+     "means": "you read like a corrector",
+     "next": "put the pencil down and ask: who is talking?"
+    },
+    {
+     "see": "you find nothing special",
+     "means": "the usual is hard to see",
+     "next": "ask a friend which line sounds like you"
+    },
+    {
+     "see": "the formal text has no trace of you",
+     "means": "perhaps a rule of the class, perhaps fear of mistakes",
+     "next": "put back one habit that does no harm"
+    },
+    {
+     "see": "you do not like your habits",
+     "means": "many writers say that",
+     "next": "habits can be changed; try another one for a week"
+    }
+   ],
+   "safety": "choose texts that you do not mind reading again; nobody else has to see them"
+  }
+ ],
+ "left_out": {
+  "which voice is good": "a matter of taste; not scored",
+  "imitating living authors by name": "left out; the three writers are invented",
+  "tone and register": "tone-and-register-in-writing",
+  "speaking voice": "public speaking pages"
+ },
+ "sources": [
+  "https://www.wheaton.edu/academics/services/writing-center/writing-resources/style-diction-tone-and-voice/ (summary only; the page refused the fetch)",
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/prewriting/index.html",
+  "https://rwc.byu.edu/writinghelp/voice (opened: counts tone as a part of voice, so guides differ)"
+ ],
+ "lines": {
+  "habit.x1": "The exact details are “nineteen minutes” and “the third lamp.”",
+  "habit.x2": "The exact details are the blue cup, the dead wasp and half a lemon.",
+  "habit.x3": "The exact details are “four hats” and “the brown one.”",
+  "habit.x4": "The exact details are “7:12” and “one glove.”",
+  "habit.x5": "The exact details are the 212 steps and the 213th.",
+  "habit.x6": "The exact details are two buttons, a coin from Peru and row F.",
+  "habit.x7": "The exact detail is “eleven bags,” where others would say “many.”",
+  "habit.x8": "The exact details are six people and five chairs.",
+  "habit.x9": "The exact details are three carrots, one leek and the pinch of pepper.",
+  "habit.x10": "The exact details are nine houses and eight with a dog.",
+  "habit.x11": "The exact details are two alarms and the name of the bell.",
+  "habit.x12": "The exact details are one page and three folds.",
+  "habit.l1": "The rain is seen as children running out of school.",
+  "habit.l2": "The beard is seen as a hedge, without the word “like.”",
+  "habit.l3": "The bus is seen as a tired person who coughs and sighs.",
+  "habit.l4": "The silence is seen as a piece of furniture.",
+  "habit.l5": "The steps are seen as a ladder for giants.",
+  "habit.l6": "The drum is seen as a sleeping animal.",
+  "habit.l7": "The oak is seen as a grandfather who mutters.",
+  "habit.l8": "The meeting is seen as a soup.",
+  "habit.l9": "The laugh is seen as a kite.",
+  "habit.l10": "The town is seen as a drawer of spoons.",
+  "habit.l11": "The alarm clock is seen as a rooster.",
+  "habit.l12": "The words are seen as men who lean in the wind.",
+  "habit.b1": "“Or no” takes back the rain.",
+  "habit.b2": "“Well” takes back a part of the hate.",
+  "habit.b3": "“If ten past is late” takes back the word “late.”",
+  "habit.b4": "“At least a lot” takes back the hundreds.",
+  "habit.b5": "“I should say” takes back the word “never.”",
+  "habit.b6": "“Almost” takes back a part of “empty.”",
+  "habit.b7": "“Though like is not the word” takes back “like.”",
+  "habit.b8": "“Or rather” takes back the winning.",
+  "habit.b9": "“Unless” takes back a part of “nobody.”",
+  "habit.b10": "“No, that is unfair” takes back the judgment on the town.",
+  "habit.b11": "“By which I mean” takes back a part of “early.”",
+  "habit.b12": "“Then not angry” takes back the anger, and the next step takes back more.",
+  "habit": "Three writers, three habits. Who wrote this line?",
+  "habit.x": "an exact number, name or measure stands where most people would say some or a lot",
+  "habit.l": "something is compared with something quite different",
+  "habit.b": "she says something, then takes a part of it back",
+  "edit.r1": "Only “they’re” became “their,” and the cat stays.",
+  "edit.r2": "Only a typing slip is gone, and the second thought stays.",
+  "edit.r3": "Only “leafs” became “leaves,” and the joke about the back stays.",
+  "edit.r4": "Only “than” became “then,” and the cough stays.",
+  "edit.r5": "Only “need” became “needs,” and the gate stays.",
+  "edit.r6": "Only “too” became “two,” and the short pieces stay.",
+  "edit.r7": "Only a period was added, and the question and the goat stay.",
+  "edit.r8": "Only a doubled “at” is gone, and the lost moon stays.",
+  "edit.f1": "The fog is still there, but the cat is gone.",
+  "edit.f2": "The dislike is still there, but the second thought is gone.",
+  "edit.f3": "The eleven bags are still there, but the joke about the back is gone.",
+  "edit.f4": "The broken bus is still there, but the cough is gone.",
+  "edit.f5": "The laugh is still there, but the gate is gone.",
+  "edit.f6": "The two notes are still there, but the pause between two short pieces is gone.",
+  "edit.f7": "The small town is still there, but the question and the goat are gone.",
+  "edit.f8": "The moon is still there, but its lost look is gone.",
+  "edit.m1": "Fog became smoke, and that is another event.",
+  "edit.m2": "“Hated” became “loved,” and that is another feeling.",
+  "edit.m3": "Eleven became seven, and that is another number.",
+  "edit.m4": "“Died” became “drove on,” and that is another end.",
+  "edit.m5": "“Laughs” became “sings,” and that is another action.",
+  "edit.m6": "“Always” became “never,” and that is the reverse.",
+  "edit.m7": "“No” became “many,” and that is the reverse.",
+  "edit.m8": "The moon became a boy, and that is another scene.",
+  "edit": "Before → after. What did the edit do?",
+  "edit.r": "Only a slip in spelling, word form or punctuation is gone; you can still recognize the writer.",
+  "edit.f": "the facts stay, but the habit by which one knew the writer is gone",
+  "edit.m": "the new line says something else about the world"
+ }
+}

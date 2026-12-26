@@ -1,0 +1,874 @@
+{
+ "topic": "bases-properties-and-examples",
+ "learner": "self",
+ "understand": {
+  "what": "a base makes hydroxide ions, OH⁻, when it is in water; some contain them, others, such as ammonia, take an H⁺ from water and leave OH⁻ behind",
+  "signs": "base solutions turn red litmus blue and conduct electricity; pH above 7",
+  "where": "soap, baking soda, ammonia water, antacid tablets, bleach, drain cleaner",
+  "meet": "H⁺ and OH⁻ pair up to water: an acid and a base cancel one another as far as the numbers match; a salt stays in the water",
+  "word": "basic here does not mean simple",
+  "danger": "strong bases such as lye burn skin and eyes as badly as strong acids; bleach and ammonia are never mixed with anything"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "uses pH, litmus and ions to place a solution"
+  },
+  "pairs": {
+   "claim": "produce",
+   "does": "works out what is left when an acid meets a base"
+  },
+  "ions": {
+   "claim": "explain",
+   "does": "plays neutralizing with paper and says what is left"
+  },
+  "leaflet": {
+   "claim": "transfer",
+   "does": "finds a dangerous or false sentence and writes a true one"
+  }
+ },
+ "errors": {
+  "takes-away-instead-of-adding": {
+   "looks": "subtracts",
+   "suggests": "the partners found were H⁺ too",
+   "next": "how many had a partner, how many had none?"
+  },
+  "forgets-the-two": {
+   "looks": "counts one OH⁻ for each unit",
+   "suggests": "may have missed the word two",
+   "next": "draw one unit with its two OH⁻"
+  },
+  "forgets-the-other-drops": {
+   "looks": "does not count all the drops",
+   "suggests": "may have stopped after some",
+   "next": "how many OH⁻ come in altogether?"
+  },
+  "takes-the-wrong-ion": {
+   "looks": "names the ion that has run out",
+   "suggests": "may have looked at the smaller number",
+   "next": "which one had no partner?"
+  },
+  "adds-instead-of-pairing": {
+   "looks": "adds both numbers",
+   "suggests": "may miss that they cancel",
+   "next": "cross them out two by two"
+  },
+  "gives-the-pairs": {
+   "looks": "gives the number of pairs",
+   "suggests": "that is the water, not what is left",
+   "next": "what has found no partner?"
+  },
+  "counts-the-larger-side": {
+   "looks": "takes the larger number",
+   "suggests": "may think that every ion finds a partner",
+   "next": "which side runs out first?"
+  },
+  "takes-two-for-each-water": {
+   "looks": "uses two H⁺ for each water",
+   "suggests": "the formula H₂O shows two H, but one of them comes with the OH⁻",
+   "next": "write H and OH side by side and count"
+  },
+  "gives-what-is-left": {
+   "looks": "gives what is left over",
+   "suggests": "read again: the question is about the pairs",
+   "next": "how many times could you cross out one of each?"
+  },
+  "forgets-what-is-paired": {
+   "looks": "gives the number from the start",
+   "suggests": "some have been paired already",
+   "next": "take those away first"
+  },
+  "takes-it-for-an-acid": {
+   "looks": "calls it an acid",
+   "suggests": "may take every burning or bubbling thing for one",
+   "next": "which ion, which pH, which color?"
+  },
+  "takes-it-for-a-base": {
+   "looks": "calls it a base",
+   "suggests": "may take the opposite of what you see",
+   "next": "which ion, which pH, which color?"
+  },
+  "takes-it-for-neutral": {
+   "looks": "calls it neutral",
+   "suggests": "may think that harmless or clear means neutral",
+   "next": "look for the pH, the ion or the litmus"
+  },
+  "multiplies-instead-of-sharing": {
+   "looks": "gives twice the number of H⁺",
+   "suggests": "saw the two and multiplied",
+   "next": "one unit takes care of two H⁺, so fewer units than H⁺ are needed"
+  }
+ },
+ "tasks": [
+  {
+   "id": "acid-base-or-neither",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "a": "acidic",
+     "b": "basic",
+     "n": "neutral"
+    },
+    "items": [
+     {
+      "t": "sea water, pH about 8",
+      "g": "b",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "bleach from the shop, pH about 12.5",
+      "g": "b",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "ammonia water: it has no OH in its formula but makes OH⁻ in water",
+      "g": "b",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "human blood, pH about 7.4",
+      "g": "b",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a solution that turns red litmus blue",
+      "g": "b",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "water with some soap in it, pH 9",
+      "g": "b",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "drain cleaner made with lye, pH near 14",
+      "g": "b",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "a drop with 500 OH⁻ and 20 H⁺",
+      "g": "b",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "a drop with 8 H⁺ and 75 OH⁻",
+      "g": "b",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "a liquid 100 times as rich in OH⁻ as pure water",
+      "g": "b",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "an acid to which more OH⁻ were added than it had H⁺",
+      "g": "b",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "black coffee, pH about 5",
+      "g": "a",
+      "e": {
+       "b": "takes-it-for-a-base",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "ordinary rain, pH about 5.6",
+      "g": "a",
+      "e": {
+       "b": "takes-it-for-a-base",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "milk, pH about 6.6",
+      "g": "a",
+      "e": {
+       "b": "takes-it-for-a-base",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "vinegar, pH between 2 and 3",
+      "g": "a",
+      "e": {
+       "b": "takes-it-for-a-base",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "a solution that turns blue litmus red",
+      "g": "a",
+      "e": {
+       "b": "takes-it-for-a-base",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "juice from the stomach, pH 1 to 1.5",
+      "g": "a",
+      "e": {
+       "b": "takes-it-for-a-base",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "a drop with 90 H⁺ and 30 OH⁻",
+      "g": "a",
+      "e": {
+       "b": "takes-it-for-a-base",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "a base to which more H⁺ were added than it had OH⁻",
+      "g": "a",
+      "e": {
+       "b": "takes-it-for-a-base",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "a liquid of pH 6.2",
+      "g": "a",
+      "e": {
+       "b": "takes-it-for-a-base",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "lemon juice, pH about 2",
+      "g": "a",
+      "e": {
+       "b": "takes-it-for-a-base",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "a liquid ten times as rich in H⁺ as pure water",
+      "g": "a",
+      "e": {
+       "b": "takes-it-for-a-base",
+       "n": "takes-it-for-neutral"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "pure water at room temperature",
+      "g": "n",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "b": "takes-it-for-a-base"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "a drop with 40 H⁺ and 40 OH⁻",
+      "g": "n",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "b": "takes-it-for-a-base"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "salt from the shaker in pure water: it gives neither H⁺ nor OH⁻",
+      "g": "n",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "b": "takes-it-for-a-base"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "sugar in pure water: its molecules stay whole and give off no H⁺",
+      "g": "n",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "b": "takes-it-for-a-base"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "a strong acid and a strong base, exactly paired off, at room temperature",
+      "g": "n",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "b": "takes-it-for-a-base"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "a solution of pH 7.0 at room temperature",
+      "g": "n",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "b": "takes-it-for-a-base"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "a drop in which each H⁺ has exactly one OH⁻",
+      "g": "n",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "b": "takes-it-for-a-base"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "60 H⁺ met 60 OH⁻, and the pairs became water",
+      "g": "n",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "b": "takes-it-for-a-base"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "water with 3 H⁺ and 3 OH⁻ in a tiny speck",
+      "g": "n",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "b": "takes-it-for-a-base"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "a liquid that leaves red litmus red and blue litmus blue, pH 7",
+      "g": "n",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "b": "takes-it-for-a-base"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "the 25 OH⁻ missing from a drop with 25 extra H⁺ have been added",
+      "g": "n",
+      "e": {
+       "a": "takes-it-for-an-acid",
+       "b": "takes-it-for-a-base"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pair-them-up",
+   "can": "pairs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pairs",
+    "items": [
+     {
+      "id": "i1",
+      "a": "32 H⁺",
+      "no": {
+       "32 OH⁻": "takes-the-wrong-ion",
+       "23 H⁺": "gives-the-pairs"
+      },
+      "show": "55 H⁺ and 23 OH⁻"
+     },
+     {
+      "id": "i2",
+      "a": "14 H⁺",
+      "no": {
+       "14 OH⁻": "takes-the-wrong-ion",
+       "52 H⁺": "adds-instead-of-pairing"
+      },
+      "show": "33 H⁺ and 19 OH⁻"
+     },
+     {
+      "id": "i3",
+      "a": "38 OH⁻",
+      "no": {
+       "48 OH⁻": "adds-instead-of-pairing",
+       "5 OH⁻": "gives-the-pairs"
+      },
+      "show": "5 H⁺ and 43 OH⁻"
+     },
+     {
+      "id": "i4",
+      "a": "16 H⁺",
+      "no": {
+       "30 H⁺": "adds-instead-of-pairing",
+       "7 H⁺": "gives-the-pairs"
+      },
+      "show": "23 H⁺ and 7 OH⁻"
+     },
+     {
+      "id": "i5",
+      "a": "32",
+      "no": {
+       "23": "takes-two-for-each-water",
+       "46": "counts-the-larger-side"
+      },
+      "show": "The acid gives 46 H⁺, the base 32 OH⁻."
+     },
+     {
+      "id": "i6",
+      "a": "26",
+      "no": {
+       "13": "gives-what-is-left",
+       "39": "counts-the-larger-side"
+      },
+      "show": "The acid gives 39 H⁺, the base 26 OH⁻."
+     },
+     {
+      "id": "i7",
+      "a": "17",
+      "no": {
+       "23": "takes-two-for-each-water",
+       "29": "gives-what-is-left"
+      },
+      "show": "The acid gives 46 H⁺, the base 17 OH⁻."
+     },
+     {
+      "id": "i8",
+      "a": "10",
+      "no": {
+       "5": "takes-two-for-each-water",
+       "52": "counts-the-larger-side"
+      },
+      "show": "The acid gives 10 H⁺, the base 52 OH⁻."
+     },
+     {
+      "id": "i9",
+      "a": "35",
+      "no": {
+       "6": "gives-the-pairs",
+       "47": "adds-instead-of-pairing"
+      },
+      "show": "It held 41 H⁺. 6 OH⁻ have gone in so far."
+     },
+     {
+      "id": "i10",
+      "a": "8",
+      "no": {
+       "4": "gives-the-pairs",
+       "16": "adds-instead-of-pairing"
+      },
+      "show": "It held 12 H⁺. 4 OH⁻ have gone in so far."
+     },
+     {
+      "id": "i11",
+      "a": "8",
+      "no": {
+       "49": "gives-the-pairs",
+       "106": "adds-instead-of-pairing"
+      },
+      "show": "It held 57 H⁺. 49 OH⁻ have gone in so far."
+     },
+     {
+      "id": "i12",
+      "a": "5",
+      "no": {
+       "17": "forgets-what-is-paired",
+       "29": "adds-instead-of-pairing"
+      },
+      "show": "It held 17 H⁺. 12 OH⁻ have gone in so far."
+     },
+     {
+      "id": "i13",
+      "a": "58",
+      "no": {
+       "28": "gives-the-pairs",
+       "86": "takes-two-for-each-water"
+      },
+      "show": "After 28 OH⁻ had been added, 30 H⁺ were still without a partner."
+     },
+     {
+      "id": "i14",
+      "a": "61",
+      "no": {
+       "15": "takes-away-instead-of-adding",
+       "23": "gives-what-is-left"
+      },
+      "show": "After 38 OH⁻ had been added, 23 H⁺ were still without a partner."
+     },
+     {
+      "id": "i15",
+      "a": "41",
+      "no": {
+       "13": "gives-the-pairs",
+       "28": "gives-what-is-left"
+      },
+      "show": "After 13 OH⁻ had been added, 28 H⁺ were still without a partner."
+     },
+     {
+      "id": "i16",
+      "a": "32",
+      "no": {
+       "10": "gives-the-pairs",
+       "22": "gives-what-is-left"
+      },
+      "show": "After 10 OH⁻ had been added, 22 H⁺ were still without a partner."
+     },
+     {
+      "id": "i17",
+      "a": "7",
+      "no": {
+       "14": "forgets-the-two",
+       "28": "multiplies-instead-of-sharing"
+      },
+      "show": "14 H⁺"
+     },
+     {
+      "id": "i18",
+      "a": "25",
+      "no": {
+       "50": "forgets-the-two",
+       "100": "multiplies-instead-of-sharing"
+      },
+      "show": "50 H⁺"
+     },
+     {
+      "id": "i19",
+      "a": "6",
+      "no": {
+       "12": "forgets-the-two",
+       "3": "takes-two-for-each-water"
+      },
+      "show": "12 H⁺"
+     },
+     {
+      "id": "i20",
+      "a": "22",
+      "no": {
+       "44": "forgets-the-two",
+       "11": "takes-two-for-each-water"
+      },
+      "show": "44 H⁺"
+     },
+     {
+      "id": "i21",
+      "a": "6",
+      "no": {
+       "16": "forgets-the-other-drops",
+       "50": "gives-the-pairs"
+      },
+      "show": "Acid: 56 H⁺. Base: 5 drops with 10 OH⁻ each."
+     },
+     {
+      "id": "i22",
+      "a": "24",
+      "no": {
+       "28": "forgets-the-other-drops",
+       "32": "forgets-the-other-drops"
+      },
+      "show": "Acid: 36 H⁺. Base: 3 drops with 4 OH⁻ each."
+     },
+     {
+      "id": "i23",
+      "a": "17",
+      "no": {
+       "8": "gives-the-pairs",
+       "33": "adds-instead-of-pairing"
+      },
+      "show": "Acid: 25 H⁺. Base: 2 drops with 4 OH⁻ each."
+     },
+     {
+      "id": "i24",
+      "a": "20",
+      "no": {
+       "24": "forgets-the-other-drops",
+       "36": "adds-instead-of-pairing"
+      },
+      "show": "Acid: 28 H⁺. Base: 2 drops with 4 OH⁻ each."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ions-on-the-table",
+   "can": "ions",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "10",
+      "b": "6",
+      "r": "6 waters and 4 H⁺: still acidic",
+      "s": "add 4 more OH⁻"
+     },
+     {
+      "a": "7",
+      "b": "12",
+      "r": "7 waters and 5 OH⁻: now basic",
+      "s": "add 5 H⁺"
+     },
+     {
+      "a": "9",
+      "b": "9",
+      "r": "9 waters and nothing over: neutral",
+      "s": "nothing: it is there already"
+     }
+    ]
+   },
+   "materials": "paper cut into slips of two colors: 14 with H⁺ and 14 with OH⁻",
+   "setup": "lay out {a} slips H⁺ and {b} slips OH⁻",
+   "ask": "say first what you expect: acidic, basic or neutral? | pair them, one H⁺ with one OH⁻, and turn each pair over: write H₂O on it | what is left over? check: {r} | what would make it neutral? {s} | where do the partner ions go? they stay in the water and make a salt | why do people say that acid and base cancel out, and what is wrong with saying that they vanish?",
+   "watch": [
+    {
+     "see": "you pair two H⁺ with one OH⁻",
+     "means": "water is H₂O, and one of its H is already in the OH⁻",
+     "next": "count the letters: H and OH make H₂O"
+    },
+    {
+     "see": "you say that it is neutral once a base has been added",
+     "means": "only when the numbers match",
+     "next": "look at what is left over"
+    },
+    {
+     "see": "you say the acid is gone",
+     "means": "its H⁺ are in the water now, its partner ions still float about",
+     "next": "draw them in"
+    },
+    {
+     "see": "you ask how anybody counts them in real life",
+     "means": "with a dye that changes color, or a meter, in a lab",
+     "next": "which dye do you know?"
+    }
+   ],
+   "safety": "words, paper and food labels only: test nothing, mix nothing, taste nothing, sniff nothing for this"
+  },
+  {
+   "id": "mend-the-leaflet",
+   "can": "leaflet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "This cleaner is a base, not an acid, so it cannot burn you.",
+      "e": "strong bases burn skin and eyes as badly as strong acids; some at once"
+     },
+     {
+      "x": "Two cleaners together clean twice as well.",
+      "e": "never mix cleaners: bleach with an acid or with ammonia makes poison gas"
+     },
+     {
+      "x": "Acid splashed on your hand? Put a strong base on it.",
+      "e": "no: that adds a second burn; rinse at once with running water for at least 20 minutes, and call a grown-up and Poison Help 1-800-222-1222"
+     },
+     {
+      "x": "It is called a basic solution because it is simple.",
+      "e": "basic means that it has more OH⁻ than H⁺"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a leaflet says: “{x}”",
+   "ask": "what is wrong, and who could get hurt? | write a sentence that is true and as short | check with: {e} | add a picture or a sign that also works for somebody who cannot read | who in a home should keep such bottles, and where?",
+   "watch": [
+    {
+     "see": "you soften the sentence with maybe or a little",
+     "means": "a warning has to be clear",
+     "next": "write: never, at once, call"
+    },
+    {
+     "see": "you say that the opposite of an acid must be safe",
+     "means": "opposite in the ions, not in the danger",
+     "next": "name one weak and one strong base"
+    },
+    {
+     "see": "you write a long text",
+     "means": "nobody reads that in a hurry",
+     "next": "cut it to one line"
+    },
+    {
+     "see": "you add what to do after a splash",
+     "means": "that is what helps most",
+     "next": "check it: water at once, at least 20 minutes, then Poison Help 1-800-222-1222"
+    }
+   ],
+   "safety": "words, paper and food labels only: test nothing, mix nothing, taste nothing, sniff nothing for this | strong cleaners are for grown-ups, locked up, in their own bottle"
+  }
+ ],
+ "jobs": {
+  "number": "pair-them-up",
+  "new place": "acid-base-or-neither",
+  "counterexample": "rows on ammonia and salt water in acid-base-or-neither",
+  "find the error": "mend-the-leaflet"
+ },
+ "left_out": {
+  "soap on your hands, baking soda in water": "in the lesson only as things you know",
+  "handling bases, test papers": "left out: no household chemicals for a reader who may be alone",
+  "pH steps of ten": "acids-properties-and-examples",
+  "salts": "a later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Base_(chemistry)",
+  "https://en.wikipedia.org/wiki/PH",
+  "https://www.poison.org/articles/caution-with-caustics",
+  "https://edu.rsc.org/resources/students-thinking-about-acids-bases-and-neutralisation-beyond-appearances/4017804.article",
+  "https://www.usgs.gov/special-topics/water-science-school/science/ph-and-water"
+ ],
+ "lines": {
+  "kind": "what is it?",
+  "kind.a": "more H⁺ than OH⁻",
+  "kind.b": "more OH⁻ than H⁺",
+  "kind.n": "as many H⁺ as OH⁻",
+  "kind.r1": "a little above 7",
+  "kind.r2": "far above 7",
+  "kind.r3": "what it does in water counts, not what the formula shows",
+  "kind.r4": "slightly above 7",
+  "kind.r5": "the sign of a base",
+  "kind.r6": "soaps are weak bases",
+  "kind.r7": "the far end of the scale: it burns skin and eyes",
+  "kind.r8": "OH⁻ are in the majority",
+  "kind.r9": "many more OH⁻ than H⁺",
+  "kind.r10": "above 7 by two steps",
+  "kind.r11": "the surplus is OH⁻",
+  "kind.r12": "below 7",
+  "kind.r13": "below 7, from the carbon dioxide of the air",
+  "kind.r14": "only a little below 7, but below",
+  "kind.r15": "far below 7",
+  "kind.r16": "the sign of an acid",
+  "kind.r17": "hydrochloric acid",
+  "kind.r18": "H⁺ are in the majority",
+  "kind.r19": "the surplus is H⁺",
+  "kind.r20": "a small step below 7 is enough",
+  "kind.r21": "far below 7",
+  "kind.r22": "one step below 7",
+  "kind.r23": "its pH is 7",
+  "kind.r24": "equal numbers",
+  "kind.r25": "its ions leave the balance as it is",
+  "kind.r26": "the balance of the water stays",
+  "kind.r27": "only water and a dissolved salt are left",
+  "kind.r28": "the middle of the scale",
+  "kind.r29": "equal numbers",
+  "kind.r30": "nothing is left over",
+  "kind.r31": "few or many, equal is what counts",
+  "kind.r32": "neither sign shows",
+  "kind.r33": "now the numbers match",
+  "pairs.i1": "they meet in one drop and pair up; what is left over?",
+  "pairs.i1.why": "23 pairs become water; 55 − 23 = 32 H⁺ remain",
+  "pairs.i2": "they meet in one drop and pair up; what is left over?",
+  "pairs.i2.why": "19 pairs become water; 33 − 19 = 14 H⁺ remain",
+  "pairs.i3": "they meet in one drop and pair up; what is left over?",
+  "pairs.i3.why": "5 pairs become water; 43 − 5 = 38 OH⁻ remain",
+  "pairs.i4": "they meet in one drop and pair up; what is left over?",
+  "pairs.i4.why": "7 pairs become water; 23 − 7 = 16 H⁺ remain",
+  "pairs.i5": "an acid is neutralized as far as it goes; how many new water molecules form?",
+  "pairs.i5.why": "one of each per water; the smaller number, 32, runs out first",
+  "pairs.i6": "an acid is neutralized as far as it goes; how many new water molecules form?",
+  "pairs.i6.why": "one of each per water; the smaller number, 26, runs out first",
+  "pairs.i7": "an acid is neutralized as far as it goes; how many new water molecules form?",
+  "pairs.i7.why": "one of each per water; the smaller number, 17, runs out first",
+  "pairs.i8": "an acid is neutralized as far as it goes; how many new water molecules form?",
+  "pairs.i8.why": "one of each per water; the smaller number, 10, runs out first",
+  "pairs.i9": "how many more OH⁻ are needed to make the drop neutral?",
+  "pairs.i9.why": "6 H⁺ are paired already; 41 − 6 = 35",
+  "pairs.i10": "how many more OH⁻ are needed to make the drop neutral?",
+  "pairs.i10.why": "4 H⁺ are paired already; 12 − 4 = 8",
+  "pairs.i11": "how many more OH⁻ are needed to make the drop neutral?",
+  "pairs.i11.why": "49 H⁺ are paired already; 57 − 49 = 8",
+  "pairs.i12": "how many more OH⁻ are needed to make the drop neutral?",
+  "pairs.i12.why": "12 H⁺ are paired already; 17 − 12 = 5",
+  "pairs.i13": "how many H⁺ were there at the start?",
+  "pairs.i13.why": "28 found a partner, 30 did not: 58",
+  "pairs.i14": "how many H⁺ were there at the start?",
+  "pairs.i14.why": "38 found a partner, 23 did not: 61",
+  "pairs.i15": "how many H⁺ were there at the start?",
+  "pairs.i15.why": "13 found a partner, 28 did not: 41",
+  "pairs.i16": "how many H⁺ were there at the start?",
+  "pairs.i16.why": "10 found a partner, 22 did not: 32",
+  "pairs.i17": "an antacid is made of units that bring two OH⁻ each; how many units neutralize this acid?",
+  "pairs.i17.why": "two H⁺ for each unit: 14 ÷ 2 = 7",
+  "pairs.i18": "an antacid is made of units that bring two OH⁻ each; how many units neutralize this acid?",
+  "pairs.i18.why": "two H⁺ for each unit: 50 ÷ 2 = 25",
+  "pairs.i19": "an antacid is made of units that bring two OH⁻ each; how many units neutralize this acid?",
+  "pairs.i19.why": "two H⁺ for each unit: 12 ÷ 2 = 6",
+  "pairs.i20": "an antacid is made of units that bring two OH⁻ each; how many units neutralize this acid?",
+  "pairs.i20.why": "two H⁺ for each unit: 44 ÷ 2 = 22",
+  "pairs.i21": "several equal drops of a base fall into an acid; how many H⁺ are left?",
+  "pairs.i21.why": "5 × 10 = 50 are paired; 56 − 50 = 6",
+  "pairs.i22": "several equal drops of a base fall into an acid; how many H⁺ are left?",
+  "pairs.i22.why": "3 × 4 = 12 are paired; 36 − 12 = 24",
+  "pairs.i23": "several equal drops of a base fall into an acid; how many H⁺ are left?",
+  "pairs.i23.why": "2 × 4 = 8 are paired; 25 − 8 = 17",
+  "pairs.i24": "several equal drops of a base fall into an acid; how many H⁺ are left?",
+  "pairs.i24.why": "2 × 4 = 8 are paired; 28 − 8 = 20"
+ }
+}

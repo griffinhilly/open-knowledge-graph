@@ -1,0 +1,975 @@
+{
+ "topic": "celtic-otherworld-mythology",
+ "learner": "self",
+ "jobs": {
+  "which-tale": "know the four tales apart",
+  "all-some-or-none": "counterexample: which tale breaks the rule",
+  "one-year-there": "new use: change the rule of time and follow it",
+  "a-tale-from-japan": "new use on another tradition, with a wrong conclusion to find"
+ },
+ "understand": {
+  "place": "old Irish and Welsh tales tell of a world beside ours, reached alive: over the sea, through a mound or a cave, in a mist, or by the word of somebody who lives there",
+  "names": "it has many names: Mag Mell, Tír na nÓg, Emain Ablach in Irish, Annwn in Welsh",
+  "time": "in some tales a short stay is hundreds of years at home; in others time runs as usual",
+  "differ": "each tale has its own rules; a statement about the Celtic Otherworld must hold for more than one tale",
+  "sources": "we know the tales from medieval manuscripts written by Christians; what people believed before that is partly guesswork"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells four Otherworld tales apart by their details"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "tests a general statement against four tales"
+  },
+  "retell": {
+   "claim": "transfer",
+   "does": "changes the rule of time in a tale and follows what must change with it"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares an Otherworld tale with one from far away and says what follows"
+  }
+ },
+ "errors": {
+  "thinks-of-bran": {
+   "looks": "gives the voyage of Bran",
+   "suggests": "two tales have a sea journey and a lost homeland",
+   "next": "look for the branch, the crew and the islands"
+  },
+  "thinks-of-connla": {
+   "looks": "gives the tale of Connla",
+   "suggests": "two tales have an apple tree or an apple",
+   "next": "look for the father, the druid and the crystal ship"
+  },
+  "thinks-of-oisin": {
+   "looks": "gives the tale of Oisín",
+   "suggests": "two tales warn against touching the ground",
+   "next": "look for the horse, and for three and three hundred"
+  },
+  "thinks-of-pwyll": {
+   "looks": "gives the tale of Pwyll",
+   "suggests": "it is the one with a king of the Otherworld whom the hero meets in a forest",
+   "next": "look for the hunt, the swap and the ford"
+  },
+  "makes-a-rule-of-one-tale": {
+   "looks": "says it holds for all four",
+   "suggests": "may think of one or two tales only",
+   "next": "go through the four one by one and look for the one that breaks it"
+  },
+  "gives-up-the-pattern": {
+   "looks": "says it holds for some only",
+   "suggests": "may expect that nothing is common to all, or nothing is excluded",
+   "next": "name the tale that breaks it; if you find none, it holds for all"
+  },
+  "misses-the-tale-that-has-it": {
+   "looks": "says no tale has it",
+   "suggests": "may have forgotten one of the four",
+   "next": "go through the four one by one"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-tale",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tale",
+    "groups": {
+     "b": "Bran",
+     "c": "Connla",
+     "o": "Oisín",
+     "p": "Pwyll"
+    },
+    "items": [
+     {
+      "t": "He wakes from a sleep that music brought and finds a silver branch with white blossoms.",
+      "g": "b",
+      "e": {
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Three companies of nine men put out to sea.",
+      "g": "b",
+      "e": {
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A god drives a chariot over the waves and says that to him the sea is a flowery plain.",
+      "g": "b",
+      "e": {
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "On one island everybody only laughs, and a man who lands there laughs too.",
+      "g": "b",
+      "e": {
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A ball of yarn sticks to the leader’s hand and pulls his boat to the Land of Women.",
+      "g": "b",
+      "e": {
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "One man grows homesick, jumps ashore in Ireland and turns to ashes.",
+      "g": "b",
+      "e": {
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "He calls out his name from the boat; the people know it only from old stories.",
+      "g": "b",
+      "e": {
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Before he sails off for good, he leaves his story in ogham letters.",
+      "g": "b",
+      "e": {
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "What seems like one year on the island was a very long time at home.",
+      "g": "b",
+      "e": {
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A woman comes whom only the king’s son can see.",
+      "g": "c",
+      "e": {
+       "b": "thinks-of-bran",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "For a month he eats nothing but one apple, and it stays whole.",
+      "g": "c",
+      "e": {
+       "b": "thinks-of-bran",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A king asks his druid to sing against a woman’s call.",
+      "g": "c",
+      "e": {
+       "b": "thinks-of-bran",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "He says he is torn between love of his people and longing for the stranger.",
+      "g": "c",
+      "e": {
+       "b": "thinks-of-bran",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "He goes away in a ship of crystal.",
+      "g": "c",
+      "e": {
+       "b": "thinks-of-bran",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The tale ends on the shore; the hero is not seen again.",
+      "g": "c",
+      "e": {
+       "b": "thinks-of-bran",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "His brother is called the Solitary, because he is now the king’s only son.",
+      "g": "c",
+      "e": {
+       "b": "thinks-of-bran",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "It begins on the hill of Uisneach, beside his father the king.",
+      "g": "c",
+      "e": {
+       "b": "thinks-of-bran",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The woman says that the druid’s spells will lose their power.",
+      "g": "c",
+      "e": {
+       "b": "thinks-of-bran",
+       "o": "thinks-of-oisin",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "They cross the sea on the back of one horse.",
+      "g": "o",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "He believes he has been away for three years, but three hundred have passed.",
+      "g": "o",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "He may go home for a visit, as long as he does not get off the horse.",
+      "g": "o",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "He bends down to help some men with a heavy stone, and falls.",
+      "g": "o",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The moment he touches the earth he is a very old man.",
+      "g": "o",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A woman called Niamh loves him and comes to fetch him.",
+      "g": "o",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "He belonged to the Fianna, a band of warriors in Ireland.",
+      "g": "o",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "He is given a horse, and with it the way back to Ireland.",
+      "g": "o",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The place he goes to is known as the Land of the Young.",
+      "g": "o",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "p": "thinks-of-pwyll"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "He drives strange hounds from a stag and feeds it to his own.",
+      "g": "p",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Two rulers take each other’s shape.",
+      "g": "p",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "He must strike his enemy once and not a second time.",
+      "g": "p",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "While he is away, a stranger rules his land better than he did.",
+      "g": "p",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "He comes home after a year, and at home it has been a year too.",
+      "g": "p",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "He gets a new title: Head of Annwn.",
+      "g": "p",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "He meets the king of the Otherworld while hunting in a forest.",
+      "g": "p",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "The two men stay friends and send each other horses and hawks.",
+      "g": "p",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "The tale is Welsh, and the other country in it is called Annwn.",
+      "g": "p",
+      "e": {
+       "b": "thinks-of-bran",
+       "c": "thinks-of-connla",
+       "o": "thinks-of-oisin"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "all-some-or-none",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "groups": {
+     "a": "in all four",
+     "s": "in some, not in all",
+     "n": "in none"
+    },
+    "items": [
+     {
+      "t": "The traveler sets out alive.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-pattern",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Somebody from the other world comes into ours and speaks to him.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-pattern",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The other world is a fine place to be in.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-pattern",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The hero of the tale is a man.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-pattern",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The place is not described as a punishment.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-pattern",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The stay is meant to last much longer than a day.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-pattern",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The tale comes from Ireland or Wales.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-pattern",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The traveler agrees to go.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-pattern",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "We know the tale because somebody put it into writing.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-pattern",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Somebody rules, leads or calls in the other world.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-pattern",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The way leads over the sea.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Time runs faster at home than there.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A woman calls him.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "An apple or an apple branch comes from there.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "He comes back and lives on at home as before.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Touching the ground is dangerous for a man who has been there.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "He travels with companions.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "There is a fight.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "He takes on another man’s looks.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Somebody at home tries to hold him back.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A horse carries him there.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Homesickness brings somebody back.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "n": "misses-the-tale-that-has-it"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "He dies first, and then his soul goes there.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "s": "gives-up-the-pattern"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A judge weighs his good and bad deeds at the entrance.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "s": "gives-up-the-pattern"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Ages pass for him there, and at home it was only a minute.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "s": "gives-up-the-pattern"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "In the end he wakes up, and it was a dream.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "s": "gives-up-the-pattern"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "He pays the way with gold coins.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "s": "gives-up-the-pattern"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "He enters through a mound.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "s": "gives-up-the-pattern"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "He grows old faster there than at home.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "s": "gives-up-the-pattern"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "He kills the ruler of the other world who invited him.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "s": "gives-up-the-pattern"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "He brings back food that ends a famine in his village.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "s": "gives-up-the-pattern"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "He goes there to look for a friend who has died.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "s": "gives-up-the-pattern"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The place lies at the top of a high mountain.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one-tale",
+       "s": "gives-up-the-pattern"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-year-there",
+   "can": "retell",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Oisín",
+      "r": "three years there are only three years at home",
+      "h": "who is still alive, and what would the warning about the ground be for?"
+     },
+     {
+      "w": "Pwyll",
+      "r": "his year in Annwn was a hundred years at home",
+      "h": "who has ruled all that time, and who remembers him?"
+     },
+     {
+      "w": "Bran",
+      "r": "a hundred years there are one night at home",
+      "h": "what does the crew know that nobody at home can believe?"
+     },
+     {
+      "w": "Connla",
+      "r": "he may come back one day a year",
+      "h": "what does he tell his father, and what does his father ask?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the tale: {w} | the new rule: {r}",
+   "ask": "tell the old tale in four sentences | put in the new rule and list everything that can no longer happen | write the new ending in about 120 words; think of this: {h} | say in one sentence what the old rule was good for in the story",
+   "watch": [
+    {
+     "see": "the ending is the same as before",
+     "means": "that means the rule has not done its work yet",
+     "next": "next, ask what each person knows and how old each one is"
+    },
+    {
+     "see": "your new version is lighter, or sadder",
+     "means": "that means the rule of time carries much of the feeling",
+     "next": "next, name the sentence where it turns"
+    },
+    {
+     "see": "you need a new danger",
+     "means": "that means the old one hung on time",
+     "next": "next, look for a promise, a secret or a choice"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-tale-from-japan",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Urashima Tarō saves a turtle, is carried to the Dragon Palace under the sea and stays three days; at home three hundred years have passed; he opens the box he was told to keep shut and is old at once",
+      "c": "Oisín",
+      "e": "Both tales have three and three hundred, so one must be copied from the other.",
+      "f": "similar numbers are a hint, not a proof; you would need dates and a way the tale could travel"
+     },
+     {
+      "p": "Urashima Tarō saves a turtle, is carried to the Dragon Palace under the sea and stays three days; at home three hundred years have passed; he opens the box he was told to keep shut and is old at once",
+      "c": "Bran",
+      "e": "Both men are punished because they did something bad.",
+      "f": "one saved a turtle and the other followed a song; the loss comes with a broken warning or a step on land, not from being bad"
+     },
+     {
+      "p": "Urashima Tarō saves a turtle, is carried to the Dragon Palace under the sea and stays three days; at home three hundred years have passed; he opens the box he was told to keep shut and is old at once",
+      "c": "Pwyll",
+      "e": "In all tales of another world the hero loses his time.",
+      "f": "Pwyll does not; one tale that does not fit is enough to break a claim about all tales"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a tale from Japan: {p} | put it beside the tale of {c}",
+   "ask": "write down three things that are alike and three that differ | say what the warning is in each tale, if there is one, and what happens when it is broken | now check what somebody else concluded: {e} | find the weak step, then compare: {f} | write one sentence about both tales that you can defend",
+   "watch": [
+    {
+     "see": "you find only what is alike",
+     "means": "that means you read like a collector of matches",
+     "next": "next, ask who invites, why, and what the hero loses"
+    },
+    {
+     "see": "your sentence has “all” or “always” in it",
+     "means": "that means one tale can break it",
+     "next": "next, write “in these two tales”"
+    },
+    {
+     "see": "you ask which people had the idea first",
+     "means": "that means a good question that needs dates",
+     "next": "next, note what you would have to find out"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what the ancient Celts believed": "the sources are medieval and Christian; the lesson says so, no game asks it",
+  "fairies and Halloween customs": "another subject",
+  "the dead in the Otherworld": "tales and scholars differ; not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/The_Voyage_of_Bran",
+  "https://en.wikipedia.org/wiki/Echtra_Condla",
+  "https://en.wikipedia.org/wiki/T%C3%ADr_na_n%C3%93g",
+  "https://www.gutenberg.org/cache/epub/5160/pg5160.txt",
+  "https://en.wikipedia.org/wiki/Celtic_Otherworld",
+  "https://en.wikipedia.org/wiki/Urashima_Tar%C5%8D"
+ ],
+ "lines": {
+  "tale": "in which of the four tales does this happen?",
+  "tale.b": "Bran sails out with a crew after a silver branch and a song, and finds home changed when he returns",
+  "tale.c": "Connla leaves his father the king in a crystal ship, after a month with an apple",
+  "tale.o": "Oisín rides over the sea with Niamh and loses three hundred years",
+  "tale.p": "Pwyll trades places with Arawn, king of Annwn, for one year",
+  "tale.w1": "the branch from an apple tree calls Bran to sail",
+  "tale.w2": "only Bran goes with a crew",
+  "tale.w3": "Bran meets Manannán, god of the sea",
+  "tale.w4": "Bran has to leave one man on the Island of Joy",
+  "tale.w5": "so the Land of Women takes in Bran’s boat",
+  "tale.w6": "it is Nechtán, one of Bran’s crew",
+  "tale.w7": "Bran has been away for much longer than he thought",
+  "tale.w8": "Bran writes it down for the people on the shore",
+  "tale.w9": "the tale of Bran says one year and many years; Oisín counts three",
+  "tale.w10": "the king and his men cannot see Connla’s visitor",
+  "tale.w11": "Connla lives on the apple that the woman threw to him",
+  "tale.w12": "King Conn wants to keep his son Connla",
+  "tale.w13": "Connla says so before he leaves",
+  "tale.w14": "Connla’s journey is told only up to the moment when the ship is out of sight",
+  "tale.w15": "we never hear how Connla fared",
+  "tale.w16": "an added note in the tale of Connla explains the name of Art",
+  "tale.w17": "Connla sits there with Conn when the woman comes",
+  "tale.w18": "Connla’s visitor argues with the druid",
+  "tale.w19": "Niamh takes Oisín with her on a magic horse",
+  "tale.w20": "the numbers belong to Oisín",
+  "tale.w21": "Niamh warns Oisín not to touch the ground",
+  "tale.w22": "Oisín wants to help; the fall ends the spell",
+  "tale.w23": "in the telling known today the lost years come to Oisín at once",
+  "tale.w24": "Niamh is the guide in the tale of Oisín",
+  "tale.w25": "Oisín is one of them",
+  "tale.w26": "Oisín rides; Bran sails",
+  "tale.w27": "Tír na nÓg is the name in the tale of Oisín",
+  "tale.w28": "so Pwyll offends Arawn, whose hounds they are",
+  "tale.w29": "Pwyll and Arawn swap for a year",
+  "tale.w30": "a second blow would give Hafgan his strength back",
+  "tale.w31": "Arawn has ruled for Pwyll, and the nobles praise that year",
+  "tale.w32": "time runs alike in the tale of Pwyll",
+  "tale.w33": "Pwyll keeps the name after his year there",
+  "tale.w34": "Pwyll meets Arawn in Glyn Cuch",
+  "tale.w35": "Pwyll and Arawn do so after the year",
+  "tale.w36": "the other three tales are Irish",
+  "rule": "think of the tales of Bran, Connla, Oisín and Pwyll as the lesson tells them: is this so in all four, in some, or in none?",
+  "rule.a": "you can go through the four tales and none breaks it",
+  "rule.s": "at least one tale has it and at least one breaks it",
+  "rule.n": "not one of the four tales has it",
+  "rule.w1": "nobody has to die: Bran sails, Connla sails, Oisín rides, Pwyll is led",
+  "rule.w2": "a woman with a branch, a woman with an apple, Niamh, and Arawn",
+  "rule.w3": "plenty of food, peace, youth, or the best court of all",
+  "rule.w4": "Bran, Connla, Oisín and Pwyll are men; it is so in these four, not by a law",
+  "rule.w5": "no tale sends anybody there for bad deeds",
+  "rule.w6": "for ever, for years, or for a year",
+  "rule.w7": "three are Irish, one is Welsh",
+  "rule.w8": "nobody is dragged there; Connla hesitates and then leaps",
+  "rule.w9": "nobody recorded the first tellers",
+  "rule.w10": "the leader of the women, King Bóadag, Niamh, King Arawn",
+  "rule.w11": "Bran, Connla and Oisín; Pwyll goes through a forest",
+  "rule.w12": "Bran and Oisín; for Pwyll a year is a year",
+  "rule.w13": "three times; Pwyll is asked by a king",
+  "rule.w14": "Bran’s branch and Connla’s apple; Oisín and Pwyll have none",
+  "rule.w15": "only Pwyll does",
+  "rule.w16": "for Bran’s crew and for Oisín; not for Pwyll",
+  "rule.w17": "Bran has his crew; Connla leaves with the woman, Oisín with Niamh, Pwyll goes alone",
+  "rule.w18": "Pwyll fights Hafgan at the ford; Bran’s crew does not fight",
+  "rule.w19": "only Pwyll does",
+  "rule.w20": "Connla’s father does; Pwyll’s people do not even know",
+  "rule.w21": "only Oisín rides over the sea",
+  "rule.w22": "Nechtán and Oisín; Pwyll goes home because the year is over",
+  "rule.w23": "all four go alive",
+  "rule.w24": "the tales have no such judge",
+  "rule.w25": "it is the other way round in Bran and Oisín, and even in Pwyll",
+  "rule.w26": "Bran wakes at the beginning, but then the voyage is real",
+  "rule.w27": "invitations open the way, not money",
+  "rule.w28": "other Irish tales have this; these four do not",
+  "rule.w29": "the place keeps people young; age waits at home",
+  "rule.w30": "Pwyll kills Arawn’s enemy, not Arawn",
+  "rule.w31": "no tale tells this",
+  "rule.w32": "that is a different kind of tale; here somebody calls him",
+  "rule.w33": "sea and forest are named, no mountain"
+ }
+}

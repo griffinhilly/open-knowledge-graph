@@ -1,0 +1,185 @@
+{
+ "title": "Kept by voice and memory",
+ "intro": "You are learning how stories, songs and sacred texts are kept by voice. Some traditions build anew each time; others keep every word.",
+ "errors": {
+  "takes-it-for-a-stock-phrase": {
+   "means": "The words may be well known, but look at what the line tells about.",
+   "next": "Ask whether a few words come back unchanged."
+  },
+  "takes-it-for-a-pattern": {
+   "means": "Something may come back, but perhaps only words.",
+   "next": "Ask whether it is the order of events that repeats."
+  },
+  "takes-it-for-a-check": {
+   "means": "Somebody may correct or repeat for another reason.",
+   "next": "Ask whether a changed word would count as a mistake here."
+  },
+  "takes-it-for-a-change": {
+   "means": "The line may only tell how somebody remembers.",
+   "next": "Ask whether this telling is different from the last one."
+  },
+  "thinks-of-the-singer": {
+   "means": "Both kinds use memory and voice.",
+   "next": "Ask whether the words may differ next time."
+  },
+  "thinks-of-the-reciter": {
+   "means": "Both kinds need years of practice.",
+   "next": "Ask whether a changed word is a mistake."
+  },
+  "makes-it-true-of-both": {
+   "means": "It may be true of one kind only.",
+   "next": "Try to say it about the other kind."
+  }
+ },
+ "tasks": {
+  "which-tool": {
+   "title": "Which tool?",
+   "about": "This checks that you can tell what helps a teller in one line."
+  },
+  "singer-or-reciter": {
+   "title": "Singer or reciter?",
+   "about": "This checks that you can tell two arts of the voice apart."
+  },
+  "three-days-three-tellings": {
+   "title": "Three days, three tellings",
+   "materials": "a phone or another device that records sound, or paper to note key words; both can be deleted afterward",
+   "setup": "The story:\n{s}",
+   "say": "Tell it aloud today without notes and record it, or write down key words right after. Tell it again tomorrow, and once more a day later, without listening to the first one. Compare the three: which words are the same, which events, which order? Look at these points:\n{k}\nChoose one passage and learn it word for word. Say what you had to do that you did not do before.",
+   "watch": [
+    {
+     "see": "If the events stay and the words change:",
+     "means": "You kept the story like a singer.",
+     "next": "Mark the few phrases that did stay."
+    },
+    {
+     "see": "If one phrase comes back each time:",
+     "means": "You made yourself a formula, a ready phrase.",
+     "next": "Say where it helped you go on."
+    },
+    {
+     "see": "If the third telling is shorter and better:",
+     "means": "Telling polishes a story.",
+     "next": "Write what fell out, and whether you miss it."
+    },
+    {
+     "see": "If learning word for word took far longer:",
+     "means": "Exact keeping needs a method.",
+     "next": "Try to say it in pairs of words."
+    }
+   ],
+   "safety": "Keep the recording to yourself and delete it when you are done.",
+   "values": {
+    "the race, the nap, who wins": "The race, the nap, who wins.",
+    "the false calls, the true call, nobody comes": "The false calls, the true call, nobody comes.",
+    "who wants what, what is in the way, how it ends": "Who wants what, what is in the way, how it ends.",
+    "who was there, what went wrong, the last line": "Who was there, what went wrong, the last line."
+   }
+  },
+  "build-with-formulas": {
+   "title": "Build with formulas",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Your building set.\nFor the morning or the night:\n“{f}”\nFor speaking or for the road:\n“{g}”\nA pattern:\n{p}",
+   "say": "Make up a small tale with these three parts, and note only five key words. Tell it aloud in two minutes. Tell it again for other listeners, such as small children or tired travelers. Say what the phrases did for you while you were thinking. Somebody says this:\n“{e}”\nAnswer in two sentences, from your own trial.",
+   "watch": [
+    {
+     "see": "If you stop and search for words:",
+     "means": "This is the place for a stock phrase.",
+     "next": "Put one in and go on."
+    },
+    {
+     "see": "If both tellings are the same length:",
+     "means": "You told a text, not a situation.",
+     "next": "Cut one scene or stretch one."
+    },
+    {
+     "see": "If your answer uses the word “always”:",
+     "means": "One other tradition can break it.",
+     "next": "Think of those who keep every word."
+    }
+   ],
+   "values": {
+    "three doors, at each one a question": "Three doors, at each one a question.",
+    "three brothers try, the last one wins": "Three brothers try, the last one wins.",
+    "a guest comes, eats, and then tells who she is": "A guest comes, eats, and then tells who she is."
+   }
+  }
+ },
+ "lines": {
+  "tool": "What is at work in this line?",
+  "tool.f": "A few words come back in the same form and fill a place in the line.",
+  "tool.s": "The order of events repeats, so that teller and listener know what comes.",
+  "tool.x": "The aim is that nothing changes, and there is a way to notice it.",
+  "tool.c": "The teller does something else than last time, on purpose.",
+  "tool.w1": "The same words stand ready for every morning.",
+  "tool.w2": "Two words that fit the beat.",
+  "tool.w3": "The phrase fits the verse, not the moment.",
+  "tool.w4": "A ready beginning.",
+  "tool.w5": "Ready phrases for each place in the beat.",
+  "tool.w6": "A ready ending.",
+  "tool.w7": "The words come back.",
+  "tool.w8": "The name gets the phrase that fits.",
+  "tool.w9": "The same few words for the same moment.",
+  "tool.w10": "Three tries in a fixed order.",
+  "tool.w11": "The scene always runs in this order.",
+  "tool.w12": "The scene repeats.",
+  "tool.w13": "The scene of welcome has a set order.",
+  "tool.w14": "Listeners know what comes next.",
+  "tool.w15": "The list comes back in the same order.",
+  "tool.w16": "The way back mirrors the way out.",
+  "tool.w17": "A frame that can hold any feast.",
+  "tool.w18": "One scene, seven times.",
+  "tool.w19": "Several ways of saying it show up any slip.",
+  "tool.w20": "A changed syllable counts as a mistake.",
+  "tool.w21": "Sound and words must stay.",
+  "tool.w22": "The method worked.",
+  "tool.w23": "The beat gives the slip away.",
+  "tool.w24": "The order is tested from both sides.",
+  "tool.w25": "The witnesses are the check.",
+  "tool.w26": "Nothing may be left out.",
+  "tool.w27": "Sameness is the aim.",
+  "tool.w28": "Other listeners, other tale.",
+  "tool.w29": "He fits the song to the hosts.",
+  "tool.w30": "The evening decides the length.",
+  "tool.w31": "The hero fits the place.",
+  "tool.w32": "The audience shapes the telling.",
+  "tool.w33": "The listeners have just lived through it.",
+  "tool.w34": "Today comes into the tale.",
+  "tool.w35": "The teller fits the hero to the listeners.",
+  "tool.w36": "An addition for these listeners.",
+  "who": "For whom is this true: the singer who builds the tale anew, the reciter who keeps every word, or both?",
+  "who.s": "The words may differ from one evening to the next.",
+  "who.r": "A changed word is a mistake here.",
+  "who.b": "It follows from working with voice and memory, whatever the aim.",
+  "who.w1": "He may stretch and shorten.",
+  "who.w2": "He rebuilds it each time.",
+  "who.w3": "He watches the listeners.",
+  "who.w4": "“The same” means the same story to him, not the same words.",
+  "who.w5": "He makes the verse as he goes.",
+  "who.w6": "He takes over the story, not the text.",
+  "who.w7": "Adding is part of his art.",
+  "who.w8": "Each evening is a version of its own.",
+  "who.w9": "They learned there how long songs are made without writing.",
+  "who.w10": "The exact wording is not kept.",
+  "who.w11": "The text itself is the thing to keep.",
+  "who.w12": "The cross-check protects each word.",
+  "who.w13": "He does not swap them for easy ones.",
+  "who.w14": "Nothing is added.",
+  "who.w15": "They were composed and passed on without writing.",
+  "who.w16": "The teacher’s text is the measure.",
+  "who.w17": "The aim is a text without a gap.",
+  "who.w18": "Exact keeping makes that possible.",
+  "who.w19": "The whole text counts.",
+  "who.w20": "Said of the Vedic texts.",
+  "who.w21": "Both arts go from person to person.",
+  "who.w22": "Neither comes by itself.",
+  "who.w23": "Voice and memory do the work.",
+  "who.w24": "A beat carries words in both cases.",
+  "who.w25": "Both live only as long as people pass them on.",
+  "who.w26": "That holds for every spoken art.",
+  "who.w27": "Both are trained.",
+  "who.w28": "Oral does not mean without books.",
+  "who.w29": "Long epics and long hymn collections were both kept by voice.",
+  "who.w30": "Both need a trained mind.",
+  "who.w31": "A tradition needs a next person."
+ }
+}

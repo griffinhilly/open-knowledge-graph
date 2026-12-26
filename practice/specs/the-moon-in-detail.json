@@ -1,0 +1,852 @@
+{
+ "topic": "the-moon-in-detail",
+ "learner": "self",
+ "understand": {
+  "size": "about 3,475 kilometers across, a little over a quarter of the Earth; about 384,400 kilometers away: 30 Earths in a row",
+  "surface": "bright old highlands full of craters, dark younger plains of lava called maria; hardly any air, so nothing blows or washes traces away",
+  "water": "no liquid water on it, but ice in cold places near the poles",
+  "face": "it turns once on its axis for each trip round the Earth (27.3 days), so we always see the same side; the far side gets just as much sunlight",
+  "tides": "its pull is stronger on the near side of the Earth than on the far side; that stretches the sea into two bulges; the Sun does the same, a little less than half as strongly",
+  "origin": "the best-supported idea: about 4.5 billion years ago a body the size of Mars struck the young Earth, and the Moon formed from the debris; details are still open"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "links a feature of the Moon or of the tides to its cause"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains the same side, the tides and the origin, with numbers, and finds wrong steps"
+  },
+  "side": {
+   "claim": "explain",
+   "does": "shows with a cup why one side always faces us and that the Moon turns all the same"
+  },
+  "scale": {
+   "claim": "produce",
+   "does": "builds sizes and distances to scale and corrects a usual picture"
+  }
+ },
+ "errors": {
+  "mixes-up-the-causes": {
+   "looks": "names another cause",
+   "suggests": "all of them have shaped the Moon",
+   "next": "ask: a hit, lava, missing air, or gravity?"
+  },
+  "thinks-it-does-not-turn": {
+   "looks": "says that the Moon does not turn",
+   "suggests": "we always see the same side",
+   "next": "walk a marked cup round a plate and watch the mark"
+  },
+  "thinks-the-far-side-is-dark": {
+   "looks": "says that the far side is always dark",
+   "suggests": "the phrase dark side is common",
+   "next": "ask: where is the Sun at new moon?"
+  },
+  "thinks-tides-need-the-near-side-only": {
+   "looks": "expects one bulge only",
+   "suggests": "pull seems to work only toward the Moon",
+   "next": "ask: which part is pulled least?"
+  },
+  "mixes-up-tides-and-water": {
+   "looks": "gives tides another cause",
+   "suggests": "waves and wind move the sea too",
+   "next": "ask: what comes twice a day, and 50 minutes later each day?"
+  },
+  "slips-in-the-numbers": {
+   "looks": "gets size, distance or time wrong",
+   "suggests": "the numbers are far beyond daily life",
+   "next": "count in Earths"
+  },
+  "says-more-than-is-known": {
+   "looks": "takes a strong idea for a finished one, or a weak one for equal",
+   "suggests": "wants a clear story",
+   "next": "ask: what does it explain, and what not?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-made-it-so",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "mooncause",
+    "groups": {
+     "h": "hits from space",
+     "l": "lava",
+     "a": "almost no air",
+     "g": "gravity between Earth and Moon"
+    },
+    "items": [
+     {
+      "t": "The highlands are covered with round pits.",
+      "g": "h",
+      "e": {
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Bright rays spread from the crater Tycho.",
+      "g": "h",
+      "e": {
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A layer of dust and broken stone covers nearly the whole ground.",
+      "g": "h",
+      "e": {
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "One crater has a smaller one on its rim.",
+      "g": "h",
+      "e": {
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Some craters have a peak in the middle.",
+      "g": "h",
+      "e": {
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Tiny glass beads made in a flash of heat lie in the soil around young craters.",
+      "g": "h",
+      "e": {
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Dark, smooth plains look like seas.",
+      "g": "l",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The dark plains have fewer craters than the bright ground around them.",
+      "g": "l",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Rock from the plains is dark and heavy, like rock from Iceland.",
+      "g": "l",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Long winding channels run across the dark ground.",
+      "g": "l",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A crater is filled to the rim with level, dark rock.",
+      "g": "l",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The near side, where the crust is thinner, has most of the dark plains.",
+      "g": "l",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Footprints from 1969 are still there.",
+      "g": "a",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The sky is black there even in sunshine.",
+      "g": "a",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A hammer and a feather land together.",
+      "g": "a",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "It is about 127 degrees Celsius by day and -173 by night.",
+      "g": "a",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Two people side by side could not hear each other shout without radio.",
+      "g": "a",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Even tiny stones from space reach the ground.",
+      "g": "a",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The sea at most coasts rises and falls twice a day.",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "We always see the same side.",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The Moon does not fly off into space.",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Each year it is a tiny bit farther away.",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The days on Earth get longer, by a very little in 100 years.",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "On the Earth, the solid ground rises and sinks by a few inches each day.",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A round basin on the far side is about 2,500 kilometers wide.",
+      "g": "h",
+      "e": {
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Many stones there are made of broken pieces pressed together.",
+      "g": "h",
+      "e": {
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Low round domes with a small pit on top stand on dark ground.",
+      "g": "l",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "An empty tunnel runs under a dark plain.",
+      "g": "l",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A flag there needs a rod along its top, or it would hang down.",
+      "g": "a",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Water poured out there would boil away at once in the sun.",
+      "g": "a",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "g": "mixes-up-the-causes"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The body of the Moon is stretched a little toward the Earth.",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Once a month the Earth swings round a point inside itself.",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-the-causes",
+       "l": "mixes-up-the-causes",
+       "a": "mixes-up-the-causes"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "explain-the-moon",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "moon",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The Earth is about 12,756 kilometers across, the Moon about 384,400 kilometers away.",
+      "a": "about 30",
+      "no": {
+       "about 3": "slips-in-the-numbers",
+       "about 300": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In a drawing the Earth is 4 centimeters across.",
+      "a": "about 120 centimeters",
+      "no": {
+       "about 12 centimeters": "slips-in-the-numbers",
+       "about 30 centimeters": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Side by side the seven other planets measure about 388,000 kilometers. The Moon is 357,000 to 407,000 away.",
+      "a": "only when it is far away",
+      "no": {
+       "yes, at every time": "slips-in-the-numbers",
+       "no, never at all": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“We always see the same side, so the Moon does not turn.”",
+      "a": "It turns once in each round.",
+      "no": {
+       "It turns once in each day.": "slips-in-the-numbers",
+       "It stands still in space.": "thinks-it-does-not-turn"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Suppose the Moon turned twice during each trip round the Earth.",
+      "a": "all of its sides in turn",
+      "no": {
+       "the same side as today": "thinks-it-does-not-turn",
+       "the far side only": "thinks-the-far-side-is-dark"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "At new moon the side toward us is dark.",
+      "a": "It is in full sunshine.",
+      "no": {
+       "It is dark as well.": "thinks-the-far-side-is-dark",
+       "It is lit by the Earth.": "thinks-the-far-side-is-dark"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A visitor stands on the near side of the Moon for a whole month.",
+      "a": "It stays in nearly one place.",
+      "no": {
+       "It rises and sets each day.": "thinks-it-does-not-turn",
+       "It is never to be seen.": "thinks-the-far-side-is-dark"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "High tide is at noon today.",
+      "a": "shortly after midnight",
+      "no": {
+       "tomorrow at noon": "thinks-tides-need-the-near-side-only",
+       "at six in the evening": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "High tide came at 1:00 this afternoon.",
+      "a": "at 1:50",
+      "no": {
+       "at 1:00": "slips-in-the-numbers",
+       "at 12:10": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "There is a bulge of the sea on the side away from the Moon too.",
+      "a": "That water is pulled least.",
+      "no": {
+       "The Sun always stands there.": "mixes-up-tides-and-water",
+       "The Moon pushes it away.": "thinks-tides-need-the-near-side-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "At full moon and at new moon, high tides are higher than usual.",
+      "a": "Sun and Moon pull in one line.",
+      "no": {
+       "The Moon is brighter or darker.": "mixes-up-tides-and-water",
+       "The Moon has more mass then.": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The Sun is far heavier than the Moon, but its effect on the tides is a little less than half as large.",
+      "a": "It is very much farther away.",
+      "no": {
+       "It is made of gas only.": "mixes-up-the-causes",
+       "It shines only by day.": "mixes-up-tides-and-water"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Someone uses a bowl of water and a magnet to show the tides.",
+      "a": "Magnets do not work like gravity.",
+      "no": {
+       "The bowl should hold salt water.": "mixes-up-tides-and-water",
+       "The magnet should be much larger.": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Highlands have many more craters than the maria.",
+      "a": "The highlands are older.",
+      "no": {
+       "The highlands are younger.": "mixes-up-the-causes",
+       "Both are the same age.": "mixes-up-the-causes"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A ray of crater A lies on top of crater B.",
+      "a": "crater A",
+      "no": {
+       "crater B": "mixes-up-the-causes",
+       "the larger one": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Rain, wind and rivers wear craters on the Earth away.",
+      "a": "It has almost no air or rain.",
+      "no": {
+       "It was struck far more often.": "mixes-up-the-causes",
+       "Its rock is much harder.": "mixes-up-the-causes"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“There is no water on the Moon.”",
+      "a": "no liquid water, but some ice",
+      "no": {
+       "no water of any kind at all": "says-more-than-is-known",
+       "seas of water under the dust": "says-more-than-is-known"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The Moon moves away from us by about an inch and a half each year.",
+      "a": "about 125 feet",
+      "no": {
+       "about 1,500 feet": "slips-in-the-numbers",
+       "about 12 feet": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "On the Moon a stone weighs about a sixth of what it weighs here. It weighs 30 pounds here.",
+      "a": "5 pounds",
+      "no": {
+       "24 pounds": "slips-in-the-numbers",
+       "180 pounds": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Moon rock is like the outer rock of the Earth, and the Moon has only a small iron core.",
+      "a": "It formed from debris of a crash.",
+      "no": {
+       "It flew past and was caught whole.": "says-more-than-is-known",
+       "It is a comet made of ice.": "says-more-than-is-known"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Nobody saw the crash, so any other idea is just as good.”",
+      "a": "Ideas are tested by traces.",
+      "no": {
+       "Then nobody can know a thing.": "says-more-than-is-known",
+       "The crash is proved in full.": "says-more-than-is-known"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Omar: 1 The Moon pulls on the sea. 2 The Moon pulls on lakes too. 3 So a pond has a high tide you can see.",
+      "a": "step 3",
+      "no": {
+       "step 1": "mixes-up-tides-and-water",
+       "step 2": "mixes-up-tides-and-water"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The Sun rises over a crater on the Moon.",
+      "a": "after about a month",
+      "no": {
+       "after about a day": "slips-in-the-numbers",
+       "never, it stands still": "thinks-it-does-not-turn"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "From new moon to new moon it takes 29.5 days, but one trip round the Earth only 27.3.",
+      "a": "The Earth has moved on too.",
+      "no": {
+       "The Moon stops for two days.": "thinks-it-does-not-turn",
+       "One of the numbers is wrong.": "slips-in-the-numbers"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-side-model",
+   "can": "side",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "the mark always looks at the plate",
+      "s": "the mark points in turn to all four walls: one turn in one round; from the plate one sees one side only"
+     },
+     {
+      "m": "the mark always looks at the same wall",
+      "s": "no turn at all; from the plate one sees all sides, one after the other"
+     },
+     {
+      "m": "the cup turns twice in one round",
+      "s": "from the plate one sees all sides"
+     }
+    ]
+   },
+   "materials": "a plate, a cup, a strip of tape or a sticker, a table",
+   "setup": "the plate is the Earth, the cup the Moon; put a mark on one side of the cup",
+   "ask": "guess first: does the Moon turn? | move the cup slowly round the plate; this time {m} | stop at four places; write each time which wall of the room the mark looks at | how often has the cup turned? what would somebody on the plate have seen? | compare: {s} | which way of moving fits what we really see? | a lamp in the room is the Sun, but you only think of it: when is the far side lit?",
+   "watch": [
+    {
+     "see": "you say: the mark looks at the plate, so the cup did not turn",
+     "means": "that means you look from the plate",
+     "next": "next, look from the wall: where did the mark point at each stop?"
+    },
+    {
+     "see": "you turn the cup faster than you move it",
+     "means": "that means another case; note it",
+     "next": "next, try once round, once turned"
+    },
+    {
+     "see": "you find a moment in which the far side is lit",
+     "means": "that means the word dark side has lost its magic",
+     "next": "next, explain it to somebody"
+    },
+    {
+     "see": "you miss the tides in this model",
+     "means": "that means you see its limits",
+     "next": "next, name two more things it leaves out"
+    }
+   ],
+   "safety": "never look at the Sun, not through dark glasses, binoculars or a telescope either; the model does not need it"
+  },
+  {
+   "id": "true-to-scale",
+   "can": "scale",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "2 centimeters",
+      "m": "half a centimeter",
+      "d": "60 centimeters",
+      "s": "the Sun would be about 2 meters wide and 235 meters away"
+     },
+     {
+      "e": "4 centimeters",
+      "m": "a little over 1 centimeter",
+      "d": "1 meter 20",
+      "s": "the Sun would be a little over 4 meters wide and 470 meters away"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler, tape",
+   "setup": "the Earth is a circle of {e}",
+   "ask": "guess: how large is the Moon, and how far away? mark your guess on a strip of paper | draw the Moon: {m}; put it at the right distance: {d} | how far was your guess off? | the space station flies about 400 kilometers up; the Earth is about 12,756 across: how thin is that gap in your model? | find or remember a picture of Earth and Moon in a book; what did it change, and why might it have done so? | write a caption for your model: true sizes, true distance; add that {s}",
+   "watch": [
+    {
+     "see": "your guess was much too near",
+     "means": "that means the pictures in books have taught you so",
+     "next": "next, count: 30 Earths in a row"
+    },
+    {
+     "see": "you say the book is wrong",
+     "means": "that means half true; it had to fit on a page",
+     "next": "next, write what a fair caption would say"
+    },
+    {
+     "see": "the gap for the space station is about as thin as a thick pencil line",
+     "means": "that means you have it",
+     "next": "next, compare it with the way to the Moon"
+    },
+    {
+     "see": "you ask how long a trip takes",
+     "means": "that means a good question: Apollo needed about three days",
+     "next": "next, work out the average speed"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "phases and eclipses": "moon-and-its-phases has them",
+  "did people land there?": "not made a contest: rocks, mirrors and photos from several countries show it; the page says 1969",
+  "looking at the Sun": "never; no card asks for a look at the sky"
+ },
+ "jobs": {
+  "why always": "ask game: why always the same side, why two bulges",
+  "find the error": "ask game: worked arguments",
+  "new use": "card same-side-model"
+ },
+ "sources": [
+  "https://science.nasa.gov/moon/facts/ (opened: size, distance, 30 Earths, an inch a year farther, 127 and -173 degrees Celsius, thin exosphere, ice, lava 4.2 to 1.2 billion years ago, origin)",
+  "https://science.nasa.gov/moon/tides/ (opened: two bulges; Sun a little less than half; spring and neap tides; 50 minutes later each day)",
+  "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html (opened: radius 1737.4 km, gravity 1.62, 27.3217 days, distance 357,000 to 407,000 km)",
+  "https://nssdc.gsfc.nasa.gov/planetary/factsheet/ (opened: sizes of the planets; own sum of the seven other planets at the equator: about 388,000 km)",
+  "https://en.wikipedia.org/wiki/Moon (opened: 29.53 days from new moon to new moon; thinner crust on the near side; path tilted 5.1 degrees to that of the Earth, 18 to 29 degrees to the equator)",
+  "from memory: it moves away by 3.8 centimeters, an inch and a half, a year (the NASA page rounds to an inch); moon rocks are like the rocks of the Earth in many ways; small iron core; Apollo 11 in 1969"
+ ],
+ "lines": {
+  "mooncause": "what is the main cause of this?",
+  "mooncause.h": "stones from space struck, large and small",
+  "mooncause.l": "molten rock came up and hardened",
+  "mooncause.a": "nothing to blow, burn, carry sound or keep warm",
+  "mooncause.g": "they pull on each other",
+  "mooncause.w1": "craters, billions of years old",
+  "mooncause.w2": "stuff thrown out when it was struck",
+  "mooncause.w3": "ground up by countless small hits",
+  "mooncause.w4": "a second hit, later than the first",
+  "mooncause.w5": "the ground sprang back after a very hard hit",
+  "mooncause.w6": "stone melted by the blow",
+  "mooncause.w7": "maria: old lava",
+  "mooncause.w8": "the lava covered older ones; the surface is younger",
+  "mooncause.w9": "basalt, from molten rock",
+  "mooncause.w10": "once streams of lava",
+  "mooncause.w11": "flooded from below",
+  "mooncause.w12": "molten rock got through more easily there",
+  "mooncause.w13": "no wind, no rain",
+  "mooncause.w14": "no air that could spread the light",
+  "mooncause.w15": "nothing slows the feather",
+  "mooncause.w16": "no blanket that evens it out; also a day there is very long",
+  "mooncause.w17": "sound needs air",
+  "mooncause.w18": "they do not burn up on the way",
+  "mooncause.w19": "tides",
+  "mooncause.w20": "it was slowed until one turn took as long as one round",
+  "mooncause.w21": "the Earth holds it in its orbit",
+  "mooncause.w22": "the bulges of the sea pull it forward a little",
+  "mooncause.w23": "tides slow the turning Earth",
+  "mooncause.w24": "even rock is stretched a little",
+  "moon.i1": "How many Earths fit in a row between them?",
+  "moon.i1.why": "384,400 divided by 12,756; in most drawings the Moon is far too near",
+  "moon.i2": "How far away must the Moon be?",
+  "moon.i2.why": "30 times 4",
+  "moon.i3": "Do they fit in between?",
+  "moon.i3.why": "the often-told “they all fit” is true only for part of the month",
+  "moon.i4": "What is right?",
+  "moon.i4.why": "without turning it would show us all its sides during a month",
+  "moon.i5": "What would we see?",
+  "moon.i5.why": "only one turn for each round keeps one side toward us",
+  "moon.i6": "What about the far side then?",
+  "moon.i6.why": "the Sun is behind the Moon then, seen from here",
+  "moon.i7": "What does the Earth do in the sky there?",
+  "moon.i7.why": "the same side always looks at the Earth; the Sun does rise and set there, about once in 29.5 days",
+  "moon.i8": "When is the next one, at most coasts?",
+  "moon.i8.why": "a little over 12 hours later: two bulges, so two high tides a day",
+  "moon.i9": "When about will the matching one come tomorrow?",
+  "moon.i9.why": "the Moon has moved on, and the Earth needs about 50 minutes more to catch up",
+  "moon.i10": "Why?",
+  "moon.i10.why": "the solid Earth is pulled more than the water on its far side, so that water is left a little behind",
+  "moon.i11": "What is the reason?",
+  "moon.i11.why": "these are spring tides, whatever the season; at half moon the two work across each other: neap tides",
+  "moon.i12": "Why?",
+  "moon.i12.why": "tides come from the difference between near and far side, and that fades quickly with distance",
+  "moon.i13": "What is wrong with this model?",
+  "moon.i13.why": "gravity pulls on all matter, a magnet hardly on water; and the second bulge would be missing",
+  "moon.i14": "What follows about their ages?",
+  "moon.i14.why": "a surface that has lain open longer has been struck more often",
+  "moon.i15": "Which crater is younger?",
+  "moon.i15.why": "what lies on top came later",
+  "moon.i16": "Why has the Moon kept so many?",
+  "moon.i16.why": "for its size the Earth was struck too; here the traces are gone",
+  "moon.i17": "How should this be put today?",
+  "moon.i17.why": "probes found ice in cold places near the poles",
+  "moon.i18": "How far is that in 1,000 years?",
+  "moon.i18.why": "1,500 inches, divided by 12",
+  "moon.i19": "What does it weigh there?",
+  "moon.i19.why": "30 divided by 6; the amount of stone is the same",
+  "moon.i20": "Which idea fits both facts?",
+  "moon.i20.why": "the outer parts, poor in iron, were thrown out; the iron stayed mostly with the Earth",
+  "moon.i21": "What is the best reply?",
+  "moon.i21.why": "the crash explains more of the traces than its rivals; some details do not fit yet, and people work on them",
+  "moon.i22": "Which step goes wrong?",
+  "moon.i22.why": "a pond is so small that the pull is nearly the same at both ends",
+  "moon.i23": "When is the next sunrise there?",
+  "moon.i23.why": "the Moon turns slowly: about two weeks of sunshine, then two weeks of night",
+  "moon.i24": "Where do the other two days come from?",
+  "moon.i24.why": "the Sun stands in another direction by then, so the Moon has to go a little farther to be in line again",
+  "mooncause.w25": "A very large body struck there long ago and left this basin.",
+  "mooncause.w26": "Hits broke the rock, and their force and heat joined the pieces.",
+  "mooncause.w27": "Melted rock came up slowly here and built the domes.",
+  "mooncause.w28": "A stream of lava ran out from under its hard crust and left the tunnel.",
+  "mooncause.w29": "With no wind, nothing can spread a flag.",
+  "mooncause.w30": "With almost no air pressing on it, water cannot stay liquid.",
+  "mooncause.w31": "The Earth pulls harder on the near side than on the far side.",
+  "mooncause.w32": "The Moon pulls on the Earth too, so both circle one shared point."
+ }
+}

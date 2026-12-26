@@ -1,0 +1,798 @@
+{
+ "topic": "egg-cooking-techniques",
+ "learner": "self",
+ "understand": {
+  "net": "heat makes egg proteins unfold and join into a net that holds water; too much heat pulls the net tight and presses the water out",
+  "gentle": "gentle heat gives time; high heat leaves seconds",
+  "cool": "an egg goes on cooking until it is cooled",
+  "ring": "the green ring comes from too much heat; it is harmless",
+  "safe": "the FDA says: cook until white and yolk are firm; egg dishes 160°F (71°C); runny only with pasteurized eggs; out of the cold for 2 hours at most"
+ },
+ "can": {
+  "judge": {
+   "claim": "recognize",
+   "does": "tells a flaw in looks from a risk to health"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the change that would mend an egg dish"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "explains with a drawing what heat does to the net of proteins"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "mends egg instructions that are vague or unsafe"
+  }
+ },
+ "errors": {
+  "takes-ugly-for-unsafe": {
+   "looks": "takes a flaw of looks or texture for a danger",
+   "suggests": "may link strange looks with illness",
+   "next": "ask: what made it look like that: heat, or germs?"
+  },
+  "takes-pretty-for-safe": {
+   "looks": "misses a real risk because it looks good",
+   "suggests": "may have seen it on pictures of food",
+   "next": "ask: are white and yolk firm, or were the eggs pasteurized?"
+  },
+  "thinks-hotter-is-quicker": {
+   "looks": "wants more heat",
+   "suggests": "may think heat only saves time",
+   "next": "ask: what does the outside do while the middle warms up?"
+  },
+  "blames-the-egg": {
+   "looks": "looks for the fault in the egg",
+   "suggests": "may not see what the heat did",
+   "next": "say: the same egg, less heat; what changes?"
+  },
+  "forgets-the-carry": {
+   "looks": "forgets that a hot egg goes on cooking",
+   "suggests": "may think cooking ends with the burner",
+   "next": "ask: how hot is the middle when it leaves the water?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "flaw-or-risk",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "judge",
+    "groups": {
+     "f": "only a flaw, safe to eat",
+     "r": "a risk to health",
+     "g": "as it should be"
+    },
+    "items": [
+     {
+      "t": "A boiled egg with a gray-green ring around the yolk.",
+      "g": "f",
+      "e": {
+       "r": "takes-ugly-for-unsafe",
+       "g": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Scrambled eggs, dry and crumbly, in a little puddle of water.",
+      "g": "f",
+      "e": {
+       "r": "takes-ugly-for-unsafe",
+       "g": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A fried egg with a hard brown lace, yolk firm.",
+      "g": "f",
+      "e": {
+       "r": "takes-ugly-for-unsafe",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "A boiled egg, peeled badly, full of dents, fresh from the pot.",
+      "g": "f",
+      "e": {
+       "r": "takes-ugly-for-unsafe",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "An omelet that tore when it was folded, set all through.",
+      "g": "f",
+      "e": {
+       "r": "takes-ugly-for-unsafe",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "Rubbery whites on an egg that boiled for 25 minutes.",
+      "g": "f",
+      "e": {
+       "r": "takes-ugly-for-unsafe",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "A boiled egg whose yolk sits at one side.",
+      "g": "f",
+      "e": {
+       "r": "takes-ugly-for-unsafe",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "Firm scrambled eggs with one brown patch.",
+      "g": "f",
+      "e": {
+       "r": "takes-ugly-for-unsafe",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "A poached egg with long white threads, yolk hard.",
+      "g": "f",
+      "e": {
+       "r": "takes-ugly-for-unsafe",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "A frittata that sank after baking, 163°F inside.",
+      "g": "f",
+      "e": {
+       "r": "takes-ugly-for-unsafe",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "A boiled egg that smells of sulfur; it was cooked an hour ago.",
+      "g": "f",
+      "e": {
+       "r": "takes-ugly-for-unsafe",
+       "g": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A fried egg, sunny side up, the yolk runs over the toast.",
+      "g": "r",
+      "e": {
+       "f": "takes-pretty-for-safe",
+       "g": "takes-pretty-for-safe"
+      }
+     },
+     {
+      "t": "Soft scrambled eggs, shiny and still flowing.",
+      "g": "r",
+      "e": {
+       "f": "takes-pretty-for-safe",
+       "g": "takes-pretty-for-safe"
+      }
+     },
+     {
+      "t": "A boiled egg, five hours in a warm lunch bag.",
+      "g": "r",
+      "e": {
+       "f": "takes-pretty-for-safe",
+       "g": "takes-pretty-for-safe"
+      }
+     },
+     {
+      "t": "Home-made mayonnaise with raw yolks.",
+      "g": "r",
+      "e": {
+       "f": "takes-pretty-for-safe",
+       "g": "takes-pretty-for-safe"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A raw egg from the carton with a crack in the shell; nobody knows since when.",
+      "g": "r",
+      "e": {
+       "f": "takes-pretty-for-safe",
+       "g": "takes-pretty-for-safe"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Cookie dough with raw egg, tasted from the spoon.",
+      "g": "r",
+      "e": {
+       "f": "takes-pretty-for-safe",
+       "g": "takes-pretty-for-safe"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Egg salad on a picnic table at 94°F for 90 minutes.",
+      "g": "r",
+      "e": {
+       "f": "takes-pretty-for-safe",
+       "g": "takes-pretty-for-safe"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A thick omelet, golden outside, liquid in the middle.",
+      "g": "r",
+      "e": {
+       "f": "takes-pretty-for-safe",
+       "g": "takes-pretty-for-safe"
+      }
+     },
+     {
+      "t": "A soft-boiled egg with a yolk like honey.",
+      "g": "r",
+      "e": {
+       "f": "takes-pretty-for-safe",
+       "g": "takes-pretty-for-safe"
+      }
+     },
+     {
+      "t": "Quiche, brown on top, 135°F in the center.",
+      "g": "r",
+      "e": {
+       "f": "takes-pretty-for-safe",
+       "g": "takes-pretty-for-safe"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Boiled eggs, painted, lying in the garden since yesterday.",
+      "g": "r",
+      "e": {
+       "f": "takes-pretty-for-safe",
+       "g": "takes-pretty-for-safe"
+      }
+     },
+     {
+      "t": "A boiled egg, yellow yolk, firm all through, cooled in ice water.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "r": "takes-ugly-for-unsafe"
+      }
+     },
+     {
+      "t": "Scrambled eggs in soft, moist lumps, nothing flows.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "r": "takes-ugly-for-unsafe"
+      }
+     },
+     {
+      "t": "Fried egg, turned over, yolk set.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "r": "takes-ugly-for-unsafe"
+      }
+     },
+     {
+      "t": "Quiche with 161°F in the center.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "r": "takes-ugly-for-unsafe"
+      }
+     },
+     {
+      "t": "A sauce with raw yolks from a carton marked pasteurized.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "r": "takes-ugly-for-unsafe"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Boiled eggs, in the refrigerator since the day before yesterday.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "r": "takes-ugly-for-unsafe"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A thin omelet, pale yellow, no liquid in the fold.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "r": "takes-ugly-for-unsafe"
+      }
+     },
+     {
+      "t": "A poached egg, white and yolk both firm.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "r": "takes-ugly-for-unsafe"
+      }
+     },
+     {
+      "t": "French toast, golden outside, no wet spot in the middle, 161°F.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "r": "takes-ugly-for-unsafe"
+      }
+     },
+     {
+      "t": "A brown egg and a white egg, boiled side by side, both firm.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "r": "takes-ugly-for-unsafe"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Egg drop soup: thin threads, all of them solid, the soup still boiling.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "r": "takes-ugly-for-unsafe"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-help",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "groups": {
+     "l": "less heat",
+     "t": "more time",
+     "c": "cool it sooner"
+    },
+    "items": [
+     {
+      "t": "The omelet is dark brown below and liquid on top.",
+      "g": "l",
+      "e": {
+       "t": "thinks-hotter-is-quicker",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "Scrambled eggs turned to dry crumbs within twenty seconds.",
+      "g": "l",
+      "e": {
+       "t": "thinks-hotter-is-quicker",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "The edge of the fried egg is hard as paper, the white near the yolk is still clear.",
+      "g": "l",
+      "e": {
+       "t": "thinks-hotter-is-quicker",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "Butter smokes, the egg spits and tears.",
+      "g": "l",
+      "e": {
+       "t": "thinks-hotter-is-quicker",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "The custard has lumps like scrambled egg; the flame was high.",
+      "g": "l",
+      "e": {
+       "t": "thinks-hotter-is-quicker",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "Eggs jumped about in wildly boiling water and cracked.",
+      "g": "l",
+      "e": {
+       "t": "thinks-hotter-is-quicker",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "A frittata: burnt bottom, raw middle.",
+      "g": "l",
+      "e": {
+       "t": "thinks-hotter-is-quicker",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "Scrambled eggs weep: water runs out as they fry on high.",
+      "g": "l",
+      "e": {
+       "t": "thinks-hotter-is-quicker",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "The poached egg was torn to threads by big bubbles.",
+      "g": "l",
+      "e": {
+       "t": "thinks-hotter-is-quicker",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "French toast, black spots outside, wet inside.",
+      "g": "l",
+      "e": {
+       "t": "thinks-hotter-is-quicker",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "An egg pancake is leathery below before the top has set.",
+      "g": "l",
+      "e": {
+       "t": "thinks-hotter-is-quicker",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "A boiled egg after 5 minutes in gentle water: the yolk still runs.",
+      "g": "t",
+      "e": {
+       "l": "blames-the-egg",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "The quiche is pale; 140°F in the center; the oven is right.",
+      "g": "t",
+      "e": {
+       "l": "blames-the-egg",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "Scrambled eggs on low, taken off while they still flow.",
+      "g": "t",
+      "e": {
+       "l": "blames-the-egg",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "A gentle poached egg: the white is firm, the yolk liquid.",
+      "g": "t",
+      "e": {
+       "l": "blames-the-egg",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "A big goose egg was cooked as long as a hen’s egg: soft inside.",
+      "g": "t",
+      "e": {
+       "l": "blames-the-egg",
+       "c": "blames-the-egg"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The egg casserole wobbles in the center; the edge is just set, not brown.",
+      "g": "t",
+      "e": {
+       "l": "blames-the-egg",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "An egg from the refrigerator got the minutes of a recipe for a warm egg: the yolk is soft.",
+      "g": "t",
+      "e": {
+       "l": "blames-the-egg",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "An egg muffin, 150°F inside, light yellow.",
+      "g": "t",
+      "e": {
+       "l": "blames-the-egg",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "High in the mountains an egg boiled 10 minutes is not firm.",
+      "g": "t",
+      "e": {
+       "l": "blames-the-egg",
+       "c": "blames-the-egg"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The omelet, on low heat, was folded while the top was still wet.",
+      "g": "t",
+      "e": {
+       "l": "blames-the-egg",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "Twelve eggs at once cooled the water; after the usual minutes the yolks are soft.",
+      "g": "t",
+      "e": {
+       "l": "blames-the-egg",
+       "c": "blames-the-egg"
+      }
+     },
+     {
+      "t": "Boiled eggs, right time, left in the hot water during a phone call: green ring.",
+      "g": "c",
+      "e": {
+       "l": "forgets-the-carry",
+       "t": "forgets-the-carry"
+      }
+     },
+     {
+      "t": "Scrambled eggs were soft in the pan and dry after ten minutes in the hot pan, burner off.",
+      "g": "c",
+      "e": {
+       "l": "forgets-the-carry",
+       "t": "forgets-the-carry"
+      }
+     },
+     {
+      "t": "Eggs came out of the pot at minute 10 and lay in a warm bowl; the yolks are chalky.",
+      "g": "c",
+      "e": {
+       "l": "forgets-the-carry",
+       "t": "forgets-the-carry"
+      }
+     },
+     {
+      "t": "The custard was smooth when it left the stove, and lumpy when it was poured from the hot pot later.",
+      "g": "c",
+      "e": {
+       "l": "forgets-the-carry",
+       "t": "forgets-the-carry"
+      }
+     },
+     {
+      "t": "A fried egg waits on the switched-off burner; the yolk turns powdery.",
+      "g": "c",
+      "e": {
+       "l": "forgets-the-carry",
+       "t": "forgets-the-carry"
+      }
+     },
+     {
+      "t": "Two eggs, same pot, same minutes: one went into ice water, the other not; the other has a gray ring.",
+      "g": "c",
+      "e": {
+       "l": "forgets-the-carry",
+       "t": "forgets-the-carry"
+      }
+     },
+     {
+      "t": "The egg timer was right, the ice was forgotten; the peel sticks, and the yolk is dull green.",
+      "g": "c",
+      "e": {
+       "l": "forgets-the-carry",
+       "t": "forgets-the-carry"
+      }
+     },
+     {
+      "t": "Scrambled eggs, moist when done, kept under a hot lid for the last guest: rubber.",
+      "g": "c",
+      "e": {
+       "l": "forgets-the-carry",
+       "t": "forgets-the-carry"
+      }
+     },
+     {
+      "t": "The boiled eggs were stacked in a pot without water, still hot; the inner ones are overdone.",
+      "g": "c",
+      "e": {
+       "l": "forgets-the-carry",
+       "t": "forgets-the-carry"
+      }
+     },
+     {
+      "t": "An omelet was perfect, then stayed in the heavy hot pan while the table was set.",
+      "g": "c",
+      "e": {
+       "l": "forgets-the-carry",
+       "t": "forgets-the-carry"
+      }
+     },
+     {
+      "t": "Egg curd for a cake: silky at the stove, grainy after it stood in the hot pan.",
+      "g": "c",
+      "e": {
+       "l": "forgets-the-carry",
+       "t": "forgets-the-carry"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-pans",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "scrambled eggs on low heat, stirred slowly",
+      "two": "scrambled eggs on high heat",
+      "key": "a loose net full of water; a tight net and a puddle beside it"
+     },
+     {
+      "one": "a boiled egg, cooled in ice water",
+      "two": "the same egg left in the hot water",
+      "key": "yellow yolk; gray-green ring and dry yolk"
+     },
+     {
+      "one": "a custard, warmed gently",
+      "two": "a custard, brought to a wild boil",
+      "key": "one smooth net; lumps swimming in thin liquid"
+     },
+     {
+      "one": "an egg fried under a lid on low heat",
+      "two": "an egg fried on high without a lid",
+      "key": "white and yolk set at about the same time; hard lace outside, wet white in the middle"
+     }
+    ]
+   },
+   "materials": "paper and two colors",
+   "setup": "draw two pictures: {one} and beside it: {two}",
+   "ask": "draw the proteins as threads and the water as dots | where are the dots in each picture? | write one sentence under each: the net is ..., so the egg is ... | why can nobody turn the second into the first? | compare: {key}",
+   "watch": [
+    {
+     "see": "If the dots sit inside a loose net",
+     "means": "You have drawn why it is moist.",
+     "next": "Use the drawing for cheese or meat: what is alike?"
+    },
+    {
+     "see": "If you drew only brown and yellow",
+     "means": "Color is the result.",
+     "next": "Ask what the threads did."
+    },
+    {
+     "see": "If you wrote that the water dried up",
+     "means": "Some does, but much is pressed out and lies in the pan.",
+     "next": "Draw it beside the net."
+    },
+    {
+     "see": "If you wrote that cooling turns it back",
+     "means": "A cooked net does not come apart in the cold.",
+     "next": "Compare it with melted butter, which does turn back."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "mend-the-instructions",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "“Boil eggs for a while, then peel.”",
+      "key": "a number of minutes from the moment the water simmers, then ice water; a firm yolk"
+     },
+     {
+      "line": "“Fry on the highest heat, so it goes fast.”",
+      "key": "medium-low heat, a lid, until white and yolk are firm"
+     },
+     {
+      "line": "“Bake the egg dish until golden.”",
+      "key": "until a thermometer shows 160°F (71°C) in the center"
+     },
+     {
+      "line": "“Whisk three raw yolks into the cold sauce.”",
+      "key": "use pasteurized eggs, or cook the sauce to 160°F (71°C)"
+     },
+     {
+      "line": "“Leave the boiled eggs in a basket on the table for the weekend.”",
+      "key": "out for 2 hours at most, then into the refrigerator, eaten within a week"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a family cookbook says: {line}",
+   "ask": "what is missing or wrong? | write it anew: heat, sign, what comes after | is your change about taste or about safety? say so | compare: {key}",
+   "watch": [
+    {
+     "see": "If your line has a sign, not only minutes",
+     "means": "Pans and eggs differ.",
+     "next": "Keep both: when to look and what to see."
+    },
+    {
+     "see": "If you left the runny yolk in",
+     "means": "A runny yolk can hold germs. The FDA advises firm yolks or pasteurized eggs.",
+     "next": "Write the safe line: white and yolk firm."
+    },
+    {
+     "see": "If you changed the taste only",
+     "means": "Look again for safety.",
+     "next": "Is everything firm, and how long is it out?"
+    },
+    {
+     "see": "If you do not eat eggs",
+     "means": "You can still mend the line.",
+     "next": "Write what a cook could use in place of the egg."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "cracking and cooking eggs": "raw egg and heat: with a grown-up",
+  "one-handed cracking": "a trick, not a skill anybody needs"
+ },
+ "lines": {
+  "judge": "what is this? the eggs are ordinary ones, not pasteurized, unless the text says so",
+  "judge.f": "too much heat or a clumsy hand spoiled the look or the bite, but the egg is firm and was kept cold",
+  "judge.r": "part of the egg is still liquid, or it was out of the cold too long, or the shell was broken: germs may live in it",
+  "judge.g": "white and yolk are firm, or the eggs were pasteurized, and it was kept cold",
+  "judge.w1": "iron and sulfur from the egg made the color; it is harmless",
+  "judge.w2": "too much heat pressed the water out",
+  "judge.w3": "long heat sets free a little sulfur; a rotten egg smells far stronger, also raw",
+  "judge.w4": "the yolks are never heated; with pasteurized eggs it would be fine",
+  "judge.w5": "germs can get in through a crack",
+  "judge.w6": "raw flour can carry germs too",
+  "judge.w7": "above 90°F (32°C) the limit is one hour",
+  "judge.w8": "egg dishes need 160°F (71°C)",
+  "judge.w9": "pasteurized eggs were heated just enough to kill germs",
+  "judge.w10": "boiled eggs keep one week in the cold",
+  "judge.w11": "the color of the shell depends on the hen, not on the food inside",
+  "mend": "next time, which change helps most?",
+  "mend.l": "the outside was done long before the middle; gentle heat lets both keep pace",
+  "mend.t": "the heat was fine, but the middle had not set yet",
+  "mend.c": "the egg was hot when it left the pan or the pot, and it went on cooking",
+  "mend.w1": "a bigger egg has a longer way to the middle",
+  "mend.w2": "water boils at a lower temperature up there"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "proteins, sulfur ring: page and general knowledge, from memory"
+ ]
+}

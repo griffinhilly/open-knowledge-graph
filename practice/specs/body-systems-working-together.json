@@ -1,0 +1,906 @@
+{
+ "topic": "body-systems-working-together",
+ "learner": "self",
+ "understand": {
+  "chain": "no system does its job alone: what one puts out, another takes in",
+  "blood": "the blood links them all: it carries oxygen, sugar, water, heat, waste, hormones and white cells",
+  "control": "the nervous system and hormones match the systems to one another, mostly without your noticing",
+  "balance": "homeostasis: some things, such as temperature and sugar in the blood, are kept within limits; a sensor notices, a control center compares, something acts against the change",
+  "numbers": "a resting heart moves about 5 liters of blood a minute (4 to 8), in hard exercise about 20; breathing rises along with it",
+  "change": "when one part changes, others change too, and some of the change can be made up for by the body, by training, or by aids and medicine"
+ },
+ "can": {
+  "link": {
+   "claim": "recognize",
+   "does": "tells carrying, controlling and working or taking in apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "follows a change from system to system, reckons with it, and finds a wrong step"
+  },
+  "trace": {
+   "claim": "explain",
+   "does": "tells an ordinary hour as a chain of hand-overs between systems"
+  },
+  "loop": {
+   "claim": "transfer",
+   "does": "draws a control loop and uses the same loop for a machine"
+  }
+ },
+ "errors": {
+  "names-the-wrong-system": {
+   "looks": "gives the job to another system",
+   "suggests": "the systems sit close together",
+   "next": "ask: what goes in there, and what comes out?"
+  },
+  "thinks-systems-work-alone": {
+   "looks": "sees one system only",
+   "suggests": "has learned them one by one",
+   "next": "ask: where did it get that from?"
+  },
+  "thinks-only-of-exercise": {
+   "looks": "thinks that systems work together only in sport",
+   "suggests": "most examples are about running",
+   "next": "ask: what goes on in sleep?"
+  },
+  "turns-the-feedback-round": {
+   "looks": "expects the body to push a change further",
+   "suggests": "the arrows are easy to turn round",
+   "next": "ask: too much or too little? what brings it back?"
+  },
+  "expects-an-exact-number": {
+   "looks": "thinks that the body keeps one exact number",
+   "suggests": "books print one number",
+   "next": "ask: what range is usual?"
+  },
+  "slips-in-the-numbers": {
+   "looks": "gets the sum wrong",
+   "suggests": "may mix up beats and liters",
+   "next": "write the units beside each number"
+  },
+  "thinks-one-loss-stops-all": {
+   "looks": "thinks that one change stops the whole body",
+   "suggests": "the chain looks like dominoes",
+   "next": "ask: who can take over a part of it?"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-link-is-this",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "link",
+    "groups": {
+     "c": "carrying by the blood",
+     "s": "a signal that controls",
+     "x": "a trade with the outside"
+    },
+    "items": [
+     {
+      "t": "Oxygen gets from the lungs to the toes.",
+      "g": "c",
+      "e": {
+       "s": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Sugar gets from the gut to the brain.",
+      "g": "c",
+      "e": {
+       "s": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Heat from working muscles reaches the skin.",
+      "g": "c",
+      "e": {
+       "s": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Carbon dioxide gets from the muscles to the lungs.",
+      "g": "c",
+      "e": {
+       "s": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "White cells from the marrow reach a cut finger.",
+      "g": "c",
+      "e": {
+       "s": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Waste from the liver gets to the kidneys.",
+      "g": "c",
+      "e": {
+       "s": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Calcium from cheese gets from the gut to the bones.",
+      "g": "c",
+      "e": {
+       "s": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Water gets from the gut to the sweat glands.",
+      "g": "c",
+      "e": {
+       "s": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A pill that dissolved in the gut works in the head.",
+      "g": "c",
+      "e": {
+       "s": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "New red cells leave the marrow and pass the heart.",
+      "g": "c",
+      "e": {
+       "s": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Fatty acids get from the belly to a hungry muscle.",
+      "g": "c",
+      "e": {
+       "s": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The brain makes the heart beat faster before a race.",
+      "g": "s",
+      "e": {
+       "c": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A hormone tells cells to take up sugar.",
+      "g": "s",
+      "e": {
+       "c": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A nerve makes the thigh muscle shorten.",
+      "g": "s",
+      "e": {
+       "c": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The brain stem sets how fast you breathe in sleep.",
+      "g": "s",
+      "e": {
+       "c": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The gut tells the brain that it is full.",
+      "g": "s",
+      "e": {
+       "c": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Fright makes the pupils wider.",
+      "g": "s",
+      "e": {
+       "c": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The brain orders the skin to sweat.",
+      "g": "s",
+      "e": {
+       "c": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The brain makes the kidneys keep water back.",
+      "g": "s",
+      "e": {
+       "c": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Skin that feels cold makes muscles shiver.",
+      "g": "s",
+      "e": {
+       "c": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A hormone from a gland below the brain makes long bones grow.",
+      "g": "s",
+      "e": {
+       "c": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Nerves in the foot report a pebble in the shoe.",
+      "g": "s",
+      "e": {
+       "c": "names-the-wrong-system",
+       "x": "names-the-wrong-system"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Air streams into the lungs.",
+      "g": "x",
+      "e": {
+       "c": "names-the-wrong-system",
+       "s": "names-the-wrong-system"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Sweat dries on the skin and takes heat along.",
+      "g": "x",
+      "e": {
+       "c": "names-the-wrong-system",
+       "s": "names-the-wrong-system"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The kidneys make urine, and it leaves.",
+      "g": "x",
+      "e": {
+       "c": "names-the-wrong-system",
+       "s": "names-the-wrong-system"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A bite of rice goes into the mouth.",
+      "g": "x",
+      "e": {
+       "c": "names-the-wrong-system",
+       "s": "names-the-wrong-system"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Breath on a cold window turns to fog.",
+      "g": "x",
+      "e": {
+       "c": "names-the-wrong-system",
+       "s": "names-the-wrong-system"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Fiber leaves at the end of the gut.",
+      "g": "x",
+      "e": {
+       "c": "names-the-wrong-system",
+       "s": "names-the-wrong-system"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "You drink a glass of water.",
+      "g": "x",
+      "e": {
+       "c": "names-the-wrong-system",
+       "s": "names-the-wrong-system"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Carbon dioxide leaves with the breath.",
+      "g": "x",
+      "e": {
+       "c": "names-the-wrong-system",
+       "s": "names-the-wrong-system"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Skin on a cold day gives off warmth to the air.",
+      "g": "x",
+      "e": {
+       "c": "names-the-wrong-system",
+       "s": "names-the-wrong-system"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Tears run down the cheek.",
+      "g": "x",
+      "e": {
+       "c": "names-the-wrong-system",
+       "s": "names-the-wrong-system"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Milk goes from a mother to her baby.",
+      "g": "x",
+      "e": {
+       "c": "names-the-wrong-system",
+       "s": "names-the-wrong-system"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-other-one-do",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "team",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A resting heart beats 70 times a minute and moves 70 milliliters each time.",
+      "a": "4.9 liters",
+      "no": {
+       "0.14 liters": "slips-in-the-numbers",
+       "49 liters": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In a hard run a heart beats 150 times a minute and moves 130 milliliters each time.",
+      "a": "19.5 liters",
+      "no": {
+       "1.95 liters": "slips-in-the-numbers",
+       "0.28 liters": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In a run the muscles need more oxygen. Breathing gets faster, but suppose the heart did not.",
+      "a": "Oxygen would wait in the lungs.",
+      "no": {
+       "Muscles would breathe alone.": "thinks-systems-work-alone",
+       "Nothing at all.": "thinks-systems-work-alone"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A person sleeps.",
+      "a": "nearly all of them",
+      "no": {
+       "none before morning": "thinks-only-of-exercise",
+       "the brain and nothing else": "thinks-systems-work-alone"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "It is hot. Body temperature begins to rise.",
+      "a": "It sweats.",
+      "no": {
+       "It shivers.": "turns-the-feedback-round",
+       "It heats up more.": "turns-the-feedback-round"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "It is cold. Body temperature begins to fall.",
+      "a": "It shivers.",
+      "no": {
+       "It sweats.": "turns-the-feedback-round",
+       "It cools the core.": "turns-the-feedback-round"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "After a meal there is more sugar in the blood.",
+      "a": "It helps cells take it up.",
+      "no": {
+       "It adds still more sugar.": "turns-the-feedback-round",
+       "It sends sugar to the gut.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Hours after a meal the sugar in the blood falls.",
+      "a": "from the liver",
+      "no": {
+       "from the lungs": "names-the-wrong-system",
+       "from the bone marrow": "names-the-wrong-system"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Tom: “The body keeps the temperature at exactly 98.6 at all times.”",
+      "a": "It moves within a range.",
+      "no": {
+       "It is kept at 50 degrees.": "expects-an-exact-number",
+       "Nothing keeps it at all.": "turns-the-feedback-round"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ada: 1 The lungs bring in oxygen. 2 Muscles need oxygen. 3 So lungs and muscles need nothing else between them.",
+      "a": "the blood that carries it",
+      "no": {
+       "a second pair of lungs": "thinks-systems-work-alone",
+       "a larger stomach": "names-the-wrong-system"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Marrow makes red cells, lungs load them, the heart moves them, the spleen takes out old ones.",
+      "a": "One cell needs many systems.",
+      "no": {
+       "Bones do all of the work.": "thinks-systems-work-alone",
+       "The heart makes the red cells.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You sweat a lot and do not drink.",
+      "a": "They keep water back.",
+      "no": {
+       "They make more urine.": "turns-the-feedback-round",
+       "They make the sweat.": "names-the-wrong-system"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Somebody stands up quickly and feels dizzy for a second.",
+      "a": "sending blood upward",
+      "no": {
+       "letting the legs rest": "picks-an-odd-reason",
+       "digesting the last meal": "names-the-wrong-system"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A thermostat turns the heating on when it is cold and off when it is warm.",
+      "a": "a sensor in the skin",
+      "no": {
+       "a sweat gland that opens": "names-the-wrong-system",
+       "a shivering muscle": "names-the-wrong-system"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In the same picture, what is the heater?",
+      "a": "a shivering muscle",
+      "no": {
+       "a sensor in the skin": "names-the-wrong-system",
+       "the center in the brain": "names-the-wrong-system"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Before a test the heart beats faster, though nobody runs.",
+      "a": "the nervous system",
+      "no": {
+       "the muscles of the legs": "names-the-wrong-system",
+       "the bones": "names-the-wrong-system"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A bone is broken. Marrow, blood, defense and nerves all take part in mending it.",
+      "a": "Pain keeps it still.",
+      "no": {
+       "They glue the bone.": "names-the-wrong-system",
+       "They bring the calcium.": "names-the-wrong-system"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Sunlight on the skin helps to make vitamin D. The gut needs it to take up calcium.",
+      "a": "the bones",
+      "no": {
+       "the lungs": "names-the-wrong-system",
+       "the hair": "names-the-wrong-system"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "High in the mountains the air holds less oxygen. After some weeks there the marrow has made more red cells.",
+      "a": "carrying more oxygen",
+      "no": {
+       "breathing thinner air out": "names-the-wrong-system",
+       "making the bones lighter": "names-the-wrong-system"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You sleep all night and eat nothing. The brain gets sugar all the same.",
+      "a": "The liver has a store.",
+      "no": {
+       "The brain eats by itself.": "thinks-systems-work-alone",
+       "The gut must have stopped it.": "thinks-one-loss-stops-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Lena: 1 In a race the muscles need more blood. 2 The gut gets less then. 3 So the gut is not needed.",
+      "a": "step 3",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 2": "thinks-systems-work-alone"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“The nervous system is only for moving.”",
+      "a": "You breathe in sleep.",
+      "no": {
+       "You kick a ball into a goal.": "thinks-only-of-exercise",
+       "You wave to a friend.": "thinks-only-of-exercise"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A tent has poles, a cloth and ropes. Take out one pole, and all parts shift.",
+      "a": "One change moves the others.",
+      "no": {
+       "Each part stands by itself.": "picks-an-odd-reason",
+       "Bodies fall down at once.": "thinks-one-loss-stops-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "On a hot day the skin gets red.",
+      "a": "bringing heat to the outside",
+      "no": {
+       "bringing cold into the body": "turns-the-feedback-round",
+       "making new red cells": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "With a cold you feel tired and not hungry.",
+      "a": "using its energy to defend",
+      "no": {
+       "resting all of its systems": "thinks-systems-work-alone",
+       "storing food in the lungs": "names-the-wrong-system"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Blood sugar high → insulin → blood sugar lower → less insulin.",
+      "a": "The signal gets weaker too.",
+      "no": {
+       "Insulin turns into sugar.": "turns-the-feedback-round",
+       "The sugar never moves.": "expects-an-exact-number"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A loop that pushes a change further is rare. In birth, each push makes a hormone that brings a stronger push.",
+      "a": "The baby is born.",
+      "no": {
+       "The hormone runs out halfway.": "picks-an-odd-reason",
+       "It can never end.": "turns-the-feedback-round"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "5 liters a minute flow at rest. The body holds about 5 liters of blood.",
+      "a": "one minute",
+      "no": {
+       "one hour": "slips-in-the-numbers",
+       "one second": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "At rest about 1 of the 5 liters a minute goes to the muscles. In a hard run about 16 of 20 do.",
+      "a": "16 times",
+      "no": {
+       "4 times": "slips-in-the-numbers",
+       "80 times": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Four systems: digestive, nervous, circulatory (heart and blood) and respiratory (lungs).",
+      "a": "none of the four",
+      "no": {
+       "the digestive system": "thinks-systems-work-alone",
+       "the nervous system": "thinks-systems-work-alone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-hour-many-systems",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "you eat an apple and then draw for a while",
+      "s": "teeth and gut, blood, brain, hand muscles, eyes"
+     },
+     {
+      "h": "you wait outside on a cold morning",
+      "s": "skin, nerves, brain, muscles that shiver, blood vessels, food as fuel"
+     },
+     {
+      "h": "you sleep after a long day",
+      "s": "brain stem, lungs, heart, gut, kidneys, defense, growing bones"
+     },
+     {
+      "h": "you sing a long song",
+      "s": "lungs, voice, ears, brain, blood, muscles of the ribs"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the hour: {h}",
+   "ask": "draw one box for each system that takes part; look for at least five; some that belong: {s} | draw arrows between them; write on each arrow what is handed over: oxygen, sugar, heat, a signal | which box has the most arrows? why? | cover one box with your hand: which arrows end nowhere? what could take over, if anything? | tell it as a story in one minute, beginning with a cell in your little finger",
+   "watch": [
+    {
+     "see": "your arrows have no words",
+     "means": "that means you know that they work together, not yet how",
+     "next": "next, write a thing or a signal on each"
+    },
+    {
+     "see": "all arrows go through the blood",
+     "means": "that means you have found the road; there is a second one",
+     "next": "next, add what goes by nerve"
+    },
+    {
+     "see": "your story is about the muscles only",
+     "means": "that means moving is what one sees",
+     "next": "next, add one system nobody notices"
+    },
+    {
+     "see": "a box in your body works in another way, or with help",
+     "means": "that means the drawing can show that too, if you like",
+     "next": "next, draw the aid or the medicine as a box of its own; nobody has to"
+    }
+   ],
+   "safety": "this is thinking and drawing; no race and no measuring of bodies"
+  },
+  {
+   "id": "draw-the-loop",
+   "can": "loop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "body temperature on a hot day",
+      "s": "sensors in skin and brain",
+      "a": "sweat glands, wider vessels in the skin",
+      "m": "the heating in a house with a thermostat"
+     },
+     {
+      "b": "water in the body after salty food",
+      "s": "sensors in the brain",
+      "a": "thirst, kidneys that keep water back",
+      "m": "the tank of a toilet with a float"
+     },
+     {
+      "b": "light in the eye when a lamp goes on",
+      "s": "cells at the back of the eye",
+      "a": "a small muscle that makes the pupil narrower",
+      "m": "a camera that makes its opening smaller when too much light gets in"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the case: {b}",
+   "ask": "draw a circle of four boxes: what changes, who notices, who compares, who acts | fill them; the sensor: {s}; those who act: {a} | write on the last arrow: this makes the first change smaller | now draw the same circle for {m} | what does the machine have that the body has not, and the other way round? | break the loop at one arrow: what happens to the value?",
+   "watch": [
+    {
+     "see": "your last arrow makes the change larger",
+     "means": "that means the loop is turned round",
+     "next": "next, say aloud: too warm, so cooler"
+    },
+    {
+     "see": "the sensor also does the work",
+     "means": "that means two boxes have melted into one",
+     "next": "next, ask: who only notices?"
+    },
+    {
+     "see": "you write one exact number",
+     "means": "that means books do so too",
+     "next": "next, write a range"
+    },
+    {
+     "see": "your loop fits the machine without a change",
+     "means": "that means you have seen the pattern",
+     "next": "next, find a loop at home"
+    }
+   ],
+   "safety": "do not look into a lamp or the sun to see your pupils move; drawing is enough"
+  }
+ ],
+ "left_out": {
+  "each system for itself": "on its own page",
+  "measuring the own pulse in a race": "no contest and no comparing of bodies",
+  "illness and handicap as a riddle": "left out on purpose; where a body works differently, the page says what helps"
+ },
+ "jobs": {
+  "why always": "ask game: why no system can be left out",
+  "find the error": "ask game: worked arguments",
+  "new use": "card draw-the-loop with a thermostat"
+ },
+ "sources": [
+  "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology (opened: 75 beats, 70 milliliters, 5.25 liters a minute, usual 4 to 8; exercise 150 beats, 130 milliliters, 19.5 liters)",
+  "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis (opened: sensor, control center, effector; sweating)",
+  "from memory: insulin and glucagon, kidneys and water, red cells made in marrow, vitamin D and calcium, share of blood to muscles in hard exercise (about 80 percent) and at rest (about 20 percent)"
+ ],
+ "lines": {
+  "link": "which part of the teamwork is this?",
+  "link.c": "the blood takes something from one place to another",
+  "link.s": "a nerve or a hormone tells another part what to do",
+  "link.x": "something comes into the body or leaves it",
+  "link.w1": "red blood cells take it along",
+  "link.w2": "the blood is the only road that goes everywhere",
+  "link.w3": "warm blood takes it there",
+  "link.w4": "it rides in the blood, and leaves later",
+  "link.w5": "they travel in the blood",
+  "link.w6": "the blood brings it, the kidneys take it out",
+  "link.w7": "through the blood to the bone cells",
+  "link.w8": "water is a large part of the blood",
+  "link.w9": "the blood brings it there",
+  "link.w10": "made in the bone, used everywhere",
+  "link.w11": "from store to user by blood",
+  "link.w12": "a nerve signal, before the legs move",
+  "link.w13": "insulin; hormones are messages",
+  "link.w14": "without the signal the muscle rests",
+  "link.w15": "nobody has to think of it",
+  "link.w16": "by nerves and hormones",
+  "link.w17": "nerves, faster than thought",
+  "link.w18": "an order; the sweat itself comes after",
+  "link.w19": "by a hormone, when water is short",
+  "link.w20": "a report goes in, an order comes out",
+  "link.w21": "growth hormone",
+  "link.w22": "a report that will lead to an order",
+  "link.w23": "oxygen comes in with it",
+  "link.w24": "heat and water leave the body",
+  "link.w25": "water and waste go out",
+  "link.w26": "food comes in",
+  "link.w27": "water leaves with each breath",
+  "link.w28": "it was never really inside",
+  "link.w29": "water comes in",
+  "link.w30": "the last step of its way",
+  "link.w31": "heat goes out",
+  "link.w32": "water and salt leave",
+  "link.w33": "food leaves one body and enters another",
+  "team.i1": "How much blood is that in a minute?",
+  "team.i1.why": "70 times 70 is 4,900 milliliters",
+  "team.i2": "How much is that in a minute?",
+  "team.i2.why": "150 times 130 is 19,500 milliliters, about four times as much as at rest",
+  "team.i3": "What would go wrong?",
+  "team.i3.why": "without faster blood the extra air is of little use",
+  "team.i4": "Which systems work together now?",
+  "team.i4.why": "heart, lungs, gut, kidneys, defense and brain go on; bones and muscles are repaired",
+  "team.i5": "What does the body do next?",
+  "team.i5.why": "the answer works against the change",
+  "team.i6": "What does the body do?",
+  "team.i6.why": "shivering muscles make heat, and less blood goes to the skin",
+  "team.i7": "What does the hormone insulin do?",
+  "team.i7.why": "sugar goes back into its usual range",
+  "team.i8": "Where does new sugar come from?",
+  "team.i8.why": "another hormone, glucagon, gives the sign",
+  "team.i9": "What is wrong?",
+  "team.i9.why": "lower in the early morning, higher in the evening; people differ too",
+  "team.i10": "What is missing?",
+  "team.i10.why": "the heart and the vessels are the road",
+  "team.i11": "What does this show?",
+  "team.i11.why": "bone, lungs, heart and spleen serve one small cell",
+  "team.i12": "What do the kidneys do?",
+  "team.i12.why": "the urine gets darker and less; a hormone from the brain gives the sign",
+  "team.i13": "What did the body need a moment for?",
+  "team.i13.why": "sensors notice, vessels tighten, the heart speeds up; whoever feels dizzy often or falls asks a doctor",
+  "team.i14": "Which part of the body's control is like the thermometer in it?",
+  "team.i14.why": "the sensor only notices; the muscle and the gland act",
+  "team.i15": "Choose the part of the body.",
+  "team.i15.why": "the one that acts against the cold",
+  "team.i16": "Which system started it?",
+  "team.i16.why": "a thought is enough; with hormones it takes a little longer to fade",
+  "team.i17": "What do the nerves do?",
+  "team.i17.why": "the blood brings cells and minerals, the defense clears up, bone cells build",
+  "team.i18": "Which part gains in the end?",
+  "team.i18.why": "skin, gut, blood and bone in one chain",
+  "team.i19": "What do they help with?",
+  "team.i19.why": "the bone marrow helps where the lungs find less",
+  "team.i20": "How can that be?",
+  "team.i20.why": "bodies have reserves; that is why one gap does not stop everything",
+  "team.i21": "Which step goes wrong?",
+  "team.i21.why": "less for a while is not never; after a meal it gets more again",
+  "team.i22": "Which case breaks this rule?",
+  "team.i22.why": "nobody moves on purpose there, and the brain stem still gives the orders",
+  "team.i23": "What is the picture good for?",
+  "team.i23.why": "it fails too: a tent cannot heal or adjust",
+  "team.i24": "What is the blood doing there?",
+  "team.i24.why": "near the skin it can give heat to the air; dark skin does the same, though it shows less",
+  "team.i25": "What may the body be doing?",
+  "team.i25.why": "signals from white cells reach the brain",
+  "team.i26": "Why does it not fall and fall?",
+  "team.i26.why": "the loop turns itself down; that is feedback",
+  "team.i27": "What ends this loop?",
+  "team.i27.why": "such loops need an end from outside",
+  "team.i28": "About how long does one round take on average?",
+  "team.i28.why": "5 liters divided by 5 liters a minute",
+  "team.i29": "How many times as much do the muscles get?",
+  "team.i29.why": "from 1 to 16; the whole flow grew only four times, the rest comes from other parts that get less for a while",
+  "team.i30": "Choose.",
+  "team.i30.why": "each gives something the others need; medicine can take over some of the jobs, such as the cleaning done by the kidneys"
+ }
+}

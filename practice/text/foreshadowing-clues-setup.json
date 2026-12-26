@@ -1,0 +1,215 @@
+{
+ "title": "Foreshadowing: hints given early",
+ "intro": "You are learning about foreshadowing: a hint, given early, at something that comes later. You often see it only once you know the end.",
+ "errors": {
+  "loudest-detail": {
+   "means": "You may think that a hint must sound dark.",
+   "next": "Which detail would have to be there for this event to happen?"
+  },
+  "nearest-detail": {
+   "means": "The detail stands close by, or shares a word with the event.",
+   "next": "Ask whether it makes the event possible or likelier."
+  },
+  "false-trail-for-hint": {
+   "means": "You may be looking at what the detail promises, not at what comes.",
+   "next": "Compare the promise with the end. Was it kept?"
+  },
+  "everything-is-a-hint": {
+   "means": "You may think that nothing is in a story without a secret purpose.",
+   "next": "What does the end do with this detail? If nothing, it may only show the place."
+  },
+  "misses-the-promise": {
+   "means": "You may have forgotten the detail by the time you reached the end.",
+   "next": "Ask what you expected when you read it."
+  }
+ },
+ "tasks": {
+  "which-detail-prepared-it": {
+   "title": "Which detail prepared it?",
+   "about": "This checks that you can find the early detail that leads to a later event."
+  },
+  "kept-turned-or-plain": {
+   "title": "Hint, false trail or plain?",
+   "about": "This checks that you can tell a hint from a false trail and from a plain detail."
+  },
+  "plant-it-three-times": {
+   "title": "Plant it three times",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The ending is fixed:\n{e}",
+   "say": "Write the last three sentences first.\nNow plant three hints: one far off, one nearer and one close to the end. One idea:\n{x}\nPut each hint in a sentence that is also about something else.\nWrite a page of story around them.\nLet a partner stop before the end and say what will happen, and why.\nAlone, leave it for a day, read it and cross out the loudest hint.",
+   "watch": [
+    {
+     "see": "If your reader knows the end after the first hint:",
+     "means": "The hint says too much, or stands alone.",
+     "next": "Put it in the middle of a sentence, between two other things."
+    },
+    {
+     "see": "If your reader says “That came out of nowhere”:",
+     "means": "The hints were too faint.",
+     "next": "Make the second one longer, or repeat it."
+    },
+    {
+     "see": "If your reader is surprised and then says “Of course!”:",
+     "means": "That is what hints can do.",
+     "next": "Ask which hint came back to mind."
+    },
+    {
+     "see": "If your reader guesses something quite different:",
+     "means": "You have laid a false trail.",
+     "next": "Decide whether you want to keep it."
+    }
+   ],
+   "values": {
+    "the quiet cousin turns out to be the best driver of all and gets them over the mountain": "The quiet cousin turns out to be the best driver of all and gets them over the mountain.",
+    "far off: a toy car on a shelf; nearer: she tells by the sound what is wrong with the bus; close: she asks who has the key": "Far off: a toy car on a shelf; nearer: she tells by the sound what is wrong with the bus; close: she asks who has the key.",
+    "the bridge is gone, and they cross the river on the door of the old barn": "The bridge is gone, and they cross the river on the door of the old barn.",
+    "far off: the barn door hangs by one hinge; nearer: rain for four days; close: the ferryman carries his things uphill": "Far off: the barn door hangs by one hinge; nearer: rain for four days; close: the ferryman carries his things uphill.",
+    "the man who sells umbrellas is the king in disguise": "The man who sells umbrellas is the king in disguise.",
+    "far off: he does not know what bread costs; nearer: the guard looks away too quickly; close: he signs with one name only": "Far off: he does not know what bread costs; nearer: the guard looks away too quickly; close: he signs with one name only.",
+    "the choir sings without its leader, and it goes well": "The choir sings without its leader, and it goes well.",
+    "far off: the girl at the back always breathes in first; nearer: the leader misses a train once; close: everybody looks at the girl": "Far off: the girl at the back always breathes in first; nearer: the leader misses a train once; close: everybody looks at the girl."
+   }
+  },
+  "cut-the-hint": {
+   "title": "Cut the hint",
+   "materials": "this short text, paper and pencil",
+   "setup": "Read:\n{t}\nThe hint:\n{h}",
+   "say": "Read the text without the hint. What happens to the ending? Does it feel like chance?\nPut in a stronger hint, one that nearly gives the end away. What is lost now?\nAdd a false trail too: one sentence that makes the reader wait for something else.\nWhich version would you print, and why?\nNow take the first page of a story whose end you know. Look for one sentence that you read past the first time.",
+   "watch": [
+    {
+     "see": "If the ending works without the hint too:",
+     "means": "The hint is then there for the pleasure of finding it.",
+     "next": "Say what kind of surprise you get now."
+    },
+    {
+     "see": "If you find ten hints on one page:",
+     "means": "Some of them may be plain details.",
+     "next": "Ask of each what the end does with it."
+    },
+    {
+     "see": "If you think the author cannot have meant that:",
+     "means": "Nobody can look into the author’s head.",
+     "next": "Show that the detail prepares the end, since that is enough."
+    },
+    {
+     "see": "If your false trail annoys the reader:",
+     "means": "A trick that explains nothing can do that.",
+     "next": "Give the false trail a harmless reason at the end."
+    }
+   ],
+   "values": {
+    "afraid of moths and slept with the window shut": "“afraid of moths and slept with the window shut”",
+    "Lio was afraid of moths and slept with the window shut. His sister laughed at him. When the smoke came up from the street at night, theirs was the only room without any.": "“Lio was afraid of moths and slept with the window shut. His sister laughed at him. When the smoke came up from the street at night, theirs was the only room without any.”",
+    "counted everything: steps, spoons, buttons": "“counted everything: steps, spoons, buttons”",
+    "The new boy counted everything: steps, spoons, buttons. On the way back from the island he said quietly, “We are one too few.”": "“The new boy counted everything: steps, spoons, buttons. On the way back from the island he said quietly, ‘We are one too few.’”",
+    "salted twice, because she forgot the first time": "“salted twice, because she forgot the first time”",
+    "Grandmother salted twice, because she forgot the first time. The general took one spoonful, ran for water, and so he was not in the tent when it fell.": "“Grandmother salted twice, because she forgot the first time. The general took one spoonful, ran for water, and so he was not in the tent when it fell.”",
+    "shied at anything red": "“shied at anything red”",
+    "Aro’s horse shied at anything red. The next day the messenger came over the hill, waving a letter with a red seal as big as a plate.": "“Aro’s horse shied at anything red. The next day the messenger came over the hill, waving a letter with a red seal as big as a plate.”"
+   }
+  }
+ },
+ "lines": {
+  "link.i1": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i1.why": "The step gives him away; the crow only sounds dark.",
+  "link.i2": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i2.why": "The dog knows him because he fed it.",
+  "link.i3": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i3.why": "The sign tells how much the bridge can bear.",
+  "link.i4": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i4.why": "Through glass she can only see the words.",
+  "link.i5": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i5.why": "By that clock they still had time.",
+  "link.i6": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i6.why": "He recognizes the voice.",
+  "link.i7": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i7.why": "The useless keys turn out to be of use.",
+  "link.i8": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i8.why": "Only low water lets the bell show.",
+  "link.i9": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i9.why": "The rich man gives no name, but only the shared bread explains why he would pay.",
+  "link.i10": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i10.why": "What is hidden early is shown later.",
+  "link.i11": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i11.why": "You already know that he can reach the shore.",
+  "link.i12": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i12.why": "Something was wrong with the food.",
+  "link.i13": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i13.why": "“Only one match left” tells you to keep an eye on it.",
+  "link.i14": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i14.why": "Somebody only plays at living there.",
+  "link.i15": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i15.why": "The proof stands in the notebook that he always carries.",
+  "link.i16": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i16.why": "The baby always laughed at the real Uncle Jo, so its crying means that this is somebody else.",
+  "link.i17": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i17.why": "The tapping showed that some stones are loose.",
+  "link.i18": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i18.why": "The second rose means something because there was always one.",
+  "link.i19": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i19.why": "He can find the way without seeing it.",
+  "link.i20": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i20.why": "The words make sense when there is a left chest.",
+  "link.i21": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i21.why": "You have seen that she does not see well.",
+  "link.i22": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i22.why": "Whoever gives a goat a name will not want to sell it.",
+  "link.i23": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i23.why": "The walker already had a suspicion.",
+  "link.i24": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i24.why": "The street has grown used to the smell.",
+  "link.i25": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i25.why": "What he has kept is what they need.",
+  "link.i26": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i26.why": "Somebody who wears two has thought of this.",
+  "link.i27": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i27.why": "The text says that the string can hold more than a kite.",
+  "link.i28": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i28.why": "One bell too many: there must be another room.",
+  "link.i29": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i29.why": "Clean boots show that he was never down there.",
+  "link.i30": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i30.why": "Only somebody who knows the signal of the twins can be at the door.",
+  "link.i31": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i31.why": "Without the snail it is not by her.",
+  "link.i32": "You know the later event; which early detail prepared it? Tap one. Then tap the check mark.",
+  "link.i32.why": "One shoe holds, the other does not.",
+  "kind.w1": "The thin place makes the break likely.",
+  "kind.w2": "The coat makes you suspect the butler, and he is not guilty.",
+  "kind.w3": "Color and smell play no part.",
+  "kind.w4": "The skill you saw is needed at the end.",
+  "kind.w5": "The whispers promise a ghost, and there is none.",
+  "kind.w6": "The sparrow only shows the window.",
+  "kind.w7": "The fear you know makes the choice hard.",
+  "kind.w8": "Scar and bank make you think of a robbery by him.",
+  "kind.w9": "The chimneys show what the ship looks like, and no more.",
+  "kind.w10": "The sentence of the teacher comes true.",
+  "kind.w11": "You were made to think of a poisoning.",
+  "kind.w12": "The place is given, and that is all.",
+  "kind.w13": "The sentence makes sure that you know who is there.",
+  "kind.w14": "His pale face points to guilt, and there is none.",
+  "kind.w15": "The suit only shows what he looks like.",
+  "kind.w16": "Because the habit was told, the change says something.",
+  "kind.w17": "The car looks like danger, and it is love.",
+  "kind.w18": "The trees do nothing in the story.",
+  "kind.w19": "The laugh pointed to her.",
+  "kind.w20": "The cross promises a place, and the place is empty.",
+  "kind.w21": "The cover plays no part.",
+  "kind.w22": "The stopping has been prepared.",
+  "kind.w23": "You suspect a spy, and there is none.",
+  "kind.w24": "The town by the sea leads nowhere, and it promises nothing.",
+  "kind.w25": "The groaning showed how weak it was.",
+  "kind.w26": "The hand without a name promises danger.",
+  "kind.w27": "The paint has nothing to do with the race.",
+  "kind.w28": "The coat makes the mix-up possible.",
+  "kind.w29": "You expect the coach to fall ill.",
+  "kind.w30": "Neither the hand nor the pears matter for the end.",
+  "kind.w31": "“To the letter” is just what traps them in the end.",
+  "kind.w32": "You wait for a storm, and the danger is on the ship.",
+  "kind.w33": "It gives a time of day, and no more.",
+  "kind": "You know the detail and the end: what did the detail do? Tap one. Then tap the check mark.",
+  "kind.h": "The end keeps what the detail promised.",
+  "kind.f": "The detail made you expect one thing, and another came.",
+  "kind.p": "The detail shows a place or a person, and the end does not take it up."
+ }
+}

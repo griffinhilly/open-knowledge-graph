@@ -24,59 +24,94 @@ status: validated
 # Moral Emotions and Sentiment
 
 ## Core Idea
-Moral emotions—guilt, shame, indignation, compassion, gratitude—are not separate from moral judgment but central to it. They direct our attention to morally salient features and provide motivation to act morally. Ethics is not purely rational; emotion and sentiment inform what we recognize as right and wrong and why we care.
+Some feelings are about right and wrong: guilt, shame, anger at a wrong, compassion and thankfulness. They can let you notice something, and they can get you to act. They can also lead you astray. Thinkers disagree on whether feeling or reason tells us what is right.
 
 ## How It's Best Learned
-Notice how moral emotions guide your judgments: guilt when you violate your values, indignation at injustice, compassion toward suffering. Reflect on how those without normal moral emotions struggle with ethics even when they can reason well.
+You can do this alone or with any partner. You never have to tell anybody about feelings of your own.
+
+1. Take a scene from a story or a made-up one.
+2. Name the feeling and say what it is about: my act, myself, another’s wrong, a need or a good turn.
+3. Ask what the feeling has noticed.
+4. Test it. Swap the people. Would you feel the same?
+5. Find out one fact that could change the feeling.
+6. Then decide.
+
+If you get stuck, finish the sentence “This feeling says that ...”.
 
 ## Common Misconceptions
-- Assuming emotions cloud moral judgment rather than enable it (emotions can be unreliable guides, but they are also necessary for recognizing moral salience). - Thinking moral emotions are universal and identical across cultures (emotions have universal elements but are shaped by culture and upbringing). - Conflating emotional motivation with mere selfishness (moral emotions can motivate us toward others' genuine interests).
+- “A feeling never shows you anything.” It can point to something that a list leaves out.
+- “I feel it strongly, so it must be right.” It may only be close to home.
+- Guilt and shame are easily mixed up. Guilt looks at what I did, shame at how I appear as a whole.
+- “I feel bad, so I did wrong.” People feel guilty about things that nobody could help.
+- “Everybody feels and shows the same.” People and cultures differ.
 
 ## Questions
 
 ```yaml
-- question: "A person can reason flawlessly about ethical cases — correctly identifying duties, calculating consequences, and explaining moral rules. Yet they feel nothing when witnessing cruelty or injustice. According to the sentimentalist tradition, this person:"
+- question: "Hume and thinkers in the line of Kant answer one question differently. Which one?"
   type: multiple-choice
   options:
-    - "Has complete moral knowledge and simply lacks the motivation to act on it"
-    - "Lacks full moral understanding, because emotional response is constitutive of grasping moral salience — not separate from it"
-    - "Is a model rational moral agent, unaffected by the biases that distort emotional reasoners"
-    - "Would make better moral decisions than emotionally responsive people, since reason alone guides them"
-  answer: 1
-  explanation: "Hume's sentimentalist tradition holds that reason alone cannot produce motivation — only sentiment can move an agent. Someone who reasons correctly about ethics but feels nothing when confronted with cruelty doesn't merely lack a motivational add-on; they are missing the felt recognition that something *matters*, which is part of what moral understanding means. The 'sociopathic calculator' is not a successful moral reasoner — they represent a failure of moral cognition."
+    - "whether people have feelings"
+    - "whether lying harms a town"
+    - "how we can know what is wrong"
+    - "whether we should be kind"
+  answer: 2
+  explanation: "Hume says that in the end feeling tells us. The others say that thinking can show it. Both hold that people should treat each other well."
 
-- question: "Someone argues: 'Emotions should be excluded from ethical reasoning because they cause bias and cloud judgment.' What is the strongest response to this view?"
+- question: "Nia thinks: what I said was unfair, I want to make up for it. Which feeling is that?"
   type: multiple-choice
   options:
-    - "The view is correct — pure reason is sufficient for ethics and emotions only introduce error"
-    - "While emotions can distort (in-group bias, vivid-case sensitivity), they also direct attention to morally relevant features and motivate action; eliminating them would leave moral salience invisible"
-    - "Emotions are always reliable moral guides and should always override rational analysis"
-    - "Emotions only matter within virtue ethics; deontology and consequentialism can proceed without them"
-  answer: 1
-  explanation: "The insight is that emotions are not merely interference — they perform essential cognitive work, highlighting what matters morally and providing the motivational force behind moral behavior. Research on people with emotion-processing damage shows they can reason about cases but systematically fail to make normal moral decisions. The goal is not to eliminate emotion but to cultivate accurate, well-calibrated moral emotions through critical reflection."
+    - "shame"
+    - "indignation"
+    - "compassion"
+    - "guilt"
+  answer: 3
+  explanation: "She looks at one thing that she did and wants to mend it. Shame would look at how she appears as a whole. Indignation is about a wrong by others."
 
-- question: "According to the sentimentalist tradition, someone who reasons about ethics correctly but feels no guilt, indignation, or compassion is missing something essential to full moral understanding."
+- question: "A feeling can show you something that you had not noticed."
   type: true-false
   answer: true
-  explanation: "This is the core sentimentalist claim: moral emotions are not mere accompaniments to moral reasoning but part of what constitutes moral understanding. Understanding that cruelty is wrong, in the morally significant sense, involves being *moved* by cruelty — not merely representing it correctly as a proposition. The emotionless calculator understands ethics the way a colorblind person understands wavelength tables: technically accurate but missing the thing itself."
+  explanation: "A small sting at a joke may tell you that it was at somebody’s cost. You can then check whether that is so."
 
-- question: "Because moral emotions like compassion and indignation can be biased (flowing more toward in-group members, triggered by vivid cases), they should be eliminated from moral reasoning entirely."
+- question: "Feelings sometimes favor people who are close to us. That alone proves that every feeling is wrong."
   type: true-false
   answer: false
-  explanation: "The appropriate response to emotional bias is not elimination but cultivation and correction. A mature moral psychology requires both the emotional responsiveness that makes morality motivationally alive *and* the critical reflection that corrects distortions. Eliminating emotion would remove the very faculty that makes moral salience visible, leaving only calculation with no felt sense of what matters."
+  explanation: "Some is not every. One can test and correct a feeling: swap the people and ask for facts. Whether judgment should do without feeling is argued."
 
-- question: "Why, according to the sentimentalist view, is a person who reasons flawlessly about ethics but feels nothing morally different from someone with full moral understanding?"
+- question: "One sad face on a poster gets a thousand gifts. A list of a hundred names gets three. What does the feeling do well here, and where does it lead astray?"
   type: short-answer
-  answer: "Because moral emotions are not just motivational add-ons to reasoning — they constitute part of the moral cognition itself. They direct attention to morally salient features, encode moral judgments (guilt tracks one's own failure, indignation tracks others' wrongdoing), and provide the motivation that reason alone cannot supply. Without appropriate emotional responses, the person lacks the felt recognition that something matters, which is what makes moral understanding genuinely moral."
-  explanation: "Hume's point is that reason can determine what is true and what follows from what, but it cannot by itself generate care or motivation. Moral emotions do the work of making things matter — they are the difference between knowing abstractly that cruelty causes harm and actually being troubled by cruelty. The emotionless person has moral information but not full moral understanding."
+  answer: "Well: it gets people to give. Astray: the hundred need help just as much, but a list does not move us."
+  explanation: "Feeling gives the push. Thinking about numbers corrects the direction."
 ```
 
 ## Explainer
 
-You have already encountered virtue ethics' emphasis on character and the importance of intentions in moral evaluation. Both of those frameworks implicitly rely on moral emotions — the virtuous person not only acts correctly but feels appropriately, and intentions are partly constituted by emotional states like care, resentment, and compassion. This topic makes that implicit role explicit and examines what moral emotions are, how they function in moral cognition, and why a purely rationalist ethics misses something essential.
+At lunch, somebody tells a joke. All laugh. Mia feels a small sting. A moment later she sees why: the joke made fun of the new boy.
 
-Start with what moral emotions do cognitively. **Guilt** arises when you recognize that you have violated a moral standard you hold. It is not merely discomfort — it specifically directs your attention to a failure in your own agency and motivates repair: apology, compensation, changed behavior. **Shame** is related but different: it involves a judgment about your whole self rather than a specific act, and it typically motivates concealment or withdrawal rather than repair. **Indignation** tracks wrongdoing by *others* — it signals that someone has been treated unjustly and motivates protest or redress. **Compassion** responds to suffering and motivates assistance. **Gratitude** tracks benefit received and motivates reciprocity. Each of these emotions is *about* something morally relevant; they have what philosophers call **intentional content**, and that content encodes a moral judgment.
+Some feelings are about right and wrong. They are called **moral emotions**. Each one looks at something.
 
-This is why moral emotions are not merely accompaniments to moral reasoning — they are part of the reasoning itself. David Hume's sentimentalist tradition argued that emotion is prior to reason in ethics: reason can tell us what is true and what follows from what, but it cannot by itself produce motivation. Only sentiment — the felt sense that something matters — can move an agent to act. On this view, someone who reasons correctly about what morality requires but feels nothing — the sociopathic calculator — does not actually have full moral understanding. Understanding that cruelty is wrong, in the morally significant sense, involves being moved by cruelty, not merely representing it correctly.
+- **Guilt** looks at what I did.
+- **Shame** looks at how I appear as a whole, to others or to myself.
+- **Indignation** is anger at a wrong that others did.
+- **Compassion** looks at somebody’s need.
+- **Gratitude** is thankfulness for a good turn.
 
-Contemporary moral psychology supports this picture. Research on individuals with damage to emotion-processing areas of the brain shows that they can reason about moral cases but systematically fail to make normal moral decisions and lack the ordinary moral motivations. At the same time, emotions are fallible. **In-group bias** means compassion flows more readily toward people who resemble us; indignation is triggered more strongly by vivid cases than by statistical harm. A mature moral psychology requires both the emotional responsiveness that makes morality motivationally alive and the critical reflection that corrects for emotional distortions. The goal is not to eliminate emotion from ethics but to cultivate the right emotions — those that accurately track moral salience — as part of good moral character.
+Guilt and shame are easily mixed up. Guilt says, “That was unfair, I will mend it.” Shame says, “What must they think of me now?” and wants to hide. It can feel as if one act were all of you. It is not. In daily speech, people often use one word for both.
+
+Such feelings can do three things. They let you notice, they get you to act, and they can bend your judgment.
+
+Try it from start to end. Two pupils come late. Sam is angry with one and shrugs at the other. First, name the feeling: anger. Next, what is it about? Being late. Now swap the two pupils. Would Sam still be angry with the same one? He would, because he dislikes him. So the anger is not about being late. Sam should treat both alike.
+
+We also feel more for one face than for a hundred names. Thinking about numbers helps here.
+
+Do feelings tell us what is wrong? David Hume, a Scottish thinker, said that reason tells what is so, but only feeling makes it matter and moves us. He added that we correct our feelings by looking from a common point of view.
+
+Thinkers in the line of Kant give another answer. Thinking can show that nobody may be used as a mere tool, whatever I feel today. Respect for that can move me.
+
+In ancient China, Mencius said that everybody has the beginnings of goodness in feelings such as compassion. They must be tended like sprouts.
+
+Many people hold a mix: feelings notice, and thinking checks.
+
+People feel and show their feelings in very different ways. A calm face does not tell you how much somebody cares.
+
+If a heavy feeling about yourself stays, tell somebody who can help: a parent, another grown-up you trust, a teacher or a school counselor. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. If there is danger now, call 911. A mistake is something you did, not who you are.

@@ -1,0 +1,758 @@
+{
+ "topic": "private-browsing-and-incognito-mode",
+ "learner": "self",
+ "understand": {
+  "forgets": "when all private windows are closed, the browser forgets on this device: pages visited, cookies, what you typed into forms",
+  "stays": "downloads and bookmarks stay; so do an account activity, if you signed in, and everything you sent",
+  "others": "the site, the owner of the network (school, home, work) and the internet company can still see visits; programs on the device can too",
+  "not": "it is no disguise, no lock and no shield against harmful programs",
+  "good": "good for: a borrowed or shared device, a second sign-in, a look without your old cookies, a surprise present",
+  "safe": "you need no hiding place to ask for help; if something online frightens you, tell somebody"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "knows who can still see a visit from a private window"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "says whether a private window does the job somebody wants"
+  },
+  "story": {
+   "claim": "produce",
+   "does": "explains the limits with a comparison of their own"
+  },
+  "shared": {
+   "claim": "transfer",
+   "does": "leaves a shared computer clean"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "thinks-it-hides-all": {
+   "looks": "believes that a private window hides the visit from everybody",
+   "suggests": "the word private promises too much",
+   "next": "ask: where is the record, on this device or somewhere else?"
+  },
+  "thinks-it-does-nothing": {
+   "looks": "believes that nothing is forgotten",
+   "suggests": "may have heard only of the limits",
+   "next": "ask: what would the next person at this device find in the history?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "gone-or-still-there",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "gone",
+    "groups": {
+     "g": "gone from this device",
+     "s": "still there, or still known"
+    },
+    "items": [
+     {
+      "t": "the list of pages in the history",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the cookies that the sites set in that window",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "your sign-in on the library page, for the next person here",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "form entries, as suggestions for next time",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "the page about a present, in the suggestions of the address bar",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a choice of language stored in a cookie",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "a cart kept in a cookie, without an account",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "copies of pictures in the cache",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "the private tabs, as a list to open again",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "the cookie that says “was here before”",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "a page you opened by mistake, in the list under Ctrl+H",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "your sign-in to a game, for the next player",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "the times of your visits, in the history of this browser",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "the search words, in this browser’s own list",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "the state: signed in, on a borrowed laptop",
+      "g": "g",
+      "e": {
+       "s": "thinks-it-does-nothing"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "a timetable that you printed",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "a page that you saved as a bookmark in the private window",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "the line about your visit in the records of the site",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "your visit, for the people who run the school network",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "your visit, for the internet provider of your home",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "a message that you sent to a friend from that window",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "the comment that you posted under a video",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "searches made while signed in to an account, if the account keeps them",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "a harmful program that you downloaded and opened",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "a photo of your screen that somebody took",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "what a program that watches the device has written down",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "the T-shirt that a parent ordered with you in that window",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "a screenshot of the page that you saved on the device",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "the newsletter that you signed up for",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "the friend request that you sent on a site for photos",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "a password that you typed into a false page",
+      "g": "s",
+      "e": {
+       "g": "thinks-it-hides-all"
+      },
+      "w": "w31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "right-tool-or-not",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "groups": {
+     "y": "yes, that is what it is for",
+     "n": "no, it does not do that"
+    },
+    "items": [
+     {
+      "t": "The search for Dad’s present should not show in the history of the family tablet.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "At the library, the browser should forget a sign-in afterward.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "How does a page look to somebody who has never been there?",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "One site, two accounts, both open at once.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A page behaves oddly; perhaps an old cookie is to blame.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "On a friend’s laptop, Kim does not want to fill the friend’s list.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "No odd suggestions in the address bar after looking for a costume!",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A guest reads mail on your computer, and you stay signed in.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Form entries should not be offered to the next user.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Ben reads how the film ends, and his brother should not stumble on it in the history.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Before showing a page to the class, Aya wants a window without her sign-ins.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Can people who are not signed in read my page? Tom wants to test it.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The school network should not know which site was opened.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Protection from harmful downloads is what Mia hopes for.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“Then the site cannot tell that somebody from my home is there.”",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A false shop should have no chance.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Signed in, but posting without a name.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The video account should not remember what was watched while signed in.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "An hour ago Leo sent a message; now he wants it back.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Is this site honest? Lin hopes the window will tell.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "There is a virus on the computer already.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The family’s internet provider should see nothing.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "An order was placed by mistake; closing the window should cancel it.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Last week’s history should be erased.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "On the shared tablet, a page about party games should not show up when somebody types “p”.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Nora wants to see the shop’s page without the cart she filled yesterday.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "For ten minutes, Sam wants to use a second mail account beside the first.",
+      "g": "y",
+      "e": {
+       "n": "thinks-it-does-nothing"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A program on the device writes down every key. Kim hopes that the window stops it.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The shop should not know what was ordered.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Pages should load without any advertising.",
+      "g": "n",
+      "e": {
+       "y": "thinks-it-hides-all"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-picture-that-explains",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a cousin who thinks that a private window makes them invisible",
+      "pic": "you wipe your footprints from your own hall; the people in the street still saw you pass"
+     },
+     {
+      "who": "a neighbor who thinks that a private window protects against viruses",
+      "pic": "you throw away the shopping list, but you eat the bad apple all the same"
+     },
+     {
+      "who": "a classmate who thinks that private windows are only for bad things",
+      "pic": "you put a present in a bag: nobody is harmed"
+     },
+     {
+      "who": "an uncle who signs in to his account in a private window and thinks that no list is kept",
+      "pic": "you leave no note at home, but you signed the guest book there"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "explain it to {who}",
+   "ask": "find a comparison from everyday life; first your own, then compare with this one: {pic} | say where your comparison is right | then say where it limps: every comparison does | end with one sentence that begins: “It forgets ..., but ...” | write that sentence for the start page of a library computer, in 15 words or fewer",
+   "watch": [
+    {
+     "see": "says: “It hides you”",
+     "means": "the most common mistake",
+     "next": "ask: hides what, from whom?"
+    },
+    {
+     "see": "says: “Then it is useless”",
+     "means": "the other end",
+     "next": "name two people whom it does help"
+    },
+    {
+     "see": "cannot find where the picture limps",
+     "means": "hard, and worth it",
+     "next": "ask: who else sees something in the real case but not in your picture?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "leave-it-as-you-found-it",
+   "can": "shared",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a computer in a library",
+      "x": "others wait and look on"
+     },
+     {
+      "place": "a laptop of a friend",
+      "x": "the friend wants it back in ten minutes"
+     },
+     {
+      "place": "the family tablet",
+      "x": "your little brother takes it next"
+     },
+     {
+      "place": "a computer in a hotel lobby",
+      "x": "you do not know who looks after it"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "you may use {place} | {x} | you only want to look something up and print it",
+   "ask": "write a list of five short lines: what you do before, during and after | a good list has: a private window; nothing saved in the browser; sign out; delete the download and empty the trash; close all private windows | mark which line helps against the next user and which against somebody who runs the device | which things would you not do there at all? passwords for mail or money: better on your own device | give the list to a partner, or try it dry with a sheet of paper as the screen",
+   "watch": [
+    {
+     "see": "forgets the download",
+     "means": "it is outside the window",
+     "next": "ask: where did the file go?"
+    },
+    {
+     "see": "only closes the tab",
+     "means": "other private windows may keep the sign-in alive",
+     "next": "add: all private windows"
+    },
+    {
+     "see": "trusts the private window with a bank password",
+     "means": "a program on the device could still note it",
+     "next": "say: not on a device that is not mine"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts"
+  }
+ ],
+ "left_out": {
+  "history, cache and cookies in detail": "browser-history-and-cache",
+  "records in an account": "search-history-and-privacy-settings",
+  "ways round a filter at school or home": "left out on purpose"
+ },
+ "sources": [
+  "https://support.google.com/chrome/answer/9845881",
+  "https://support.google.com/accounts/answer/465",
+  "https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information (opened for digital-privacy-fundamentals)"
+ ],
+ "lines": {
+  "gone": "you used a private window, then closed all private windows. What about this?",
+  "gone.g": "the browser does not keep it after the last private window is closed",
+  "gone.s": "it was saved on purpose, or it lies with somebody else",
+  "gone.w1": "a private window writes nothing into it",
+  "gone.w2": "they are thrown away at the end",
+  "gone.w3": "without the cookie the page asks for a password again",
+  "gone.w4": "the browser does not keep it",
+  "gone.w5": "the bar suggests from the history, and it is not there",
+  "gone.w6": "the cookie is gone",
+  "gone.w7": "the cookie is gone",
+  "gone.w8": "they go with the window",
+  "gone.w9": "private tabs cannot be brought back later",
+  "gone.w10": "next time it finds no cookie",
+  "gone.w11": "it was never written there",
+  "gone.w12": "she must sign in herself",
+  "gone.w13": "no line, so no time",
+  "gone.w14": "they were not written down here",
+  "gone.w15": "it ends when the last private window is closed",
+  "gone.w16": "The paper lies in the printer or in your hand.",
+  "gone.w17": "the browser keeps it, as you asked",
+  "gone.w18": "the site is not on your device",
+  "gone.w19": "they see which sites are visited",
+  "gone.w20": "the traffic goes through its lines",
+  "gone.w21": "it lies with the person who got it",
+  "gone.w22": "it stands on the site",
+  "gone.w23": "the account writes them down, not the browser",
+  "gone.w24": "the window does not clean the device",
+  "gone.w25": "it is on another device",
+  "gone.w26": "it sits beside the browser, not in it",
+  "gone.w27": "the shop has it",
+  "gone.w28": "it is a picture file like any other",
+  "gone.w29": "the sender has your address",
+  "gone.w30": "it lies on the site",
+  "gone.w31": "the cheat has it; change it on the real site",
+  "fit": "somebody opens a private window for this. Does it do the job?",
+  "fit.y": "the wish is about traces on this device or about old cookies",
+  "fit.n": "the wish is about people and machines outside this device, or about safety",
+  "fit.w1": "history on this device is just what it leaves out",
+  "fit.w2": "it forgets when the last private window closes; still sign out first",
+  "fit.w3": "the site finds no old cookies",
+  "fit.w4": "the private window has its own cookies",
+  "fit.w5": "a clean start is one of its uses",
+  "fit.w6": "nothing is written into it",
+  "fit.w7": "the bar learns nothing from it",
+  "fit.w8": "your own sign-in is not touched",
+  "fit.w9": "the entries are not kept",
+  "fit.w10": "no line in the history",
+  "fit.w11": "it starts without them",
+  "fit.w12": "there he is not signed in",
+  "fit.w13": "the network carries the visit and sees it",
+  "fit.w14": "the window does not check files",
+  "fit.w15": "it still gets the number of the connection",
+  "fit.w16": "a cheat works in any window",
+  "fit.w17": "the account name stands on the posts",
+  "fit.w18": "the account can keep it",
+  "fit.w19": "it has arrived",
+  "fit.w20": "the window judges nobody",
+  "fit.w21": "get help from somebody who knows the device",
+  "fit.w22": "the traffic goes through its lines",
+  "fit.w23": "The shop has the order; write to the shop.",
+  "fit.w24": "it only leaves out what you do now; delete the old list in the settings",
+  "fit.w25": "The address bar gets no line from this window.",
+  "fit.w26": "The old cookie is not used there.",
+  "fit.w27": "The private window has its own sign-ins.",
+  "fit.w28": "The program sits outside the browser; a safer device helps.",
+  "fit.w29": "The shop needs the order and keeps it.",
+  "fit.w30": "The window has no such task; advertising can still appear."
+ }
+}

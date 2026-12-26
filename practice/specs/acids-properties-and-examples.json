@@ -1,0 +1,1147 @@
+{
+ "topic": "acids-properties-and-examples",
+ "learner": "self",
+ "understand": {
+  "what": "an acid gives off hydrogen ions, H⁺, when it is in water",
+  "signs": "dissolved acids turn blue litmus red, conduct electricity, and many react with metals such as zinc or magnesium and give hydrogen gas",
+  "where": "citric acid in lemons, acetic acid in vinegar, hydrochloric acid in the stomach",
+  "scale": "pH below 7 is acid; each step down means ten times as many free H⁺",
+  "strong": "strong or weak: how large a share of the molecules splits; concentrated or dilute: how much was put into the water",
+  "danger": "food acids are harmless in food; other acids can burn; an unknown liquid is never tasted, touched or sniffed"
+ },
+ "can": {
+  "ph": {
+   "claim": "produce",
+   "does": "uses the steps of ten on the pH scale"
+  },
+  "box": {
+   "claim": "explain",
+   "does": "keeps the strength and the concentration of an acid apart"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests a claim about acids with cases"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws strength and amount as two different things"
+  },
+  "label": {
+   "claim": "transfer",
+   "does": "finds acids on food labels and says what they are for"
+  }
+ },
+ "errors": {
+  "takes-the-difference": {
+   "looks": "gives the number of steps",
+   "suggests": "may read the scale like a ruler",
+   "next": "each step is ten times, not one more"
+  },
+  "ten-for-each-step-added": {
+   "looks": "adds ten for each step",
+   "suggests": "may multiply 10 by the number of steps",
+   "next": "ten times ten is a hundred"
+  },
+  "one-step-off": {
+   "looks": "is one step of ten off",
+   "suggests": "may have counted the numbers, not the steps between them",
+   "next": "count the jumps from one pH to the other"
+  },
+  "moves-the-wrong-way": {
+   "looks": "moves the pH the wrong way",
+   "suggests": "may think that more acid means a higher number",
+   "next": "more H⁺, lower pH"
+  },
+  "thinks-water-makes-it-neutral": {
+   "looks": "says 7",
+   "suggests": "may think that water takes the acid away",
+   "next": "the H⁺ are still there, only farther apart"
+  },
+  "mixes-strong-with-much": {
+   "looks": "says strong because there is a lot, or weak because there is little",
+   "suggests": "everyday speech mixes the two",
+   "next": "which share has split?"
+  },
+  "misjudges-the-amount": {
+   "looks": "says it is about the amount",
+   "suggests": "may take every number for an amount",
+   "next": "does it tell how much is in the water, or what the molecules do?"
+  },
+  "reads-too-much-into-it": {
+   "looks": "does not see what the sentence tells",
+   "suggests": "may want a number",
+   "next": "does it speak of a share, or of an amount?"
+  },
+  "calls-it-always-true": {
+   "looks": "calls a claim always true when a case breaks it",
+   "suggests": "may have tried one fitting example only",
+   "next": "look for a case that breaks it"
+  },
+  "sees-only-some-cases": {
+   "looks": "says some cases only, though it holds always or never",
+   "suggests": "may not trust the rule, or thinks of another meaning of a word",
+   "next": "say the rule, then try the oddest case you can think of"
+  },
+  "rejects-a-true-claim": {
+   "looks": "calls a claim never true though a case fits",
+   "suggests": "may have tried one breaking example only",
+   "next": "look for one case where it does hold"
+  }
+ },
+ "tasks": [
+  {
+   "id": "steps-of-ten",
+   "can": "ph",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ph",
+    "items": [
+     {
+      "id": "i1",
+      "a": "10 times",
+      "no": {
+       "1 time": "takes-the-difference",
+       "100 times": "one-step-off"
+      },
+      "show": "A: pH 1. B: pH 2."
+     },
+     {
+      "id": "i2",
+      "a": "10,000 times",
+      "no": {
+       "1,000 times": "one-step-off",
+       "4 times": "takes-the-difference"
+      },
+      "show": "A: pH 3. B: pH 7."
+     },
+     {
+      "id": "i3",
+      "a": "1,000 times",
+      "no": {
+       "30 times": "ten-for-each-step-added",
+       "3 times": "takes-the-difference"
+      },
+      "show": "A: pH 2. B: pH 5."
+     },
+     {
+      "id": "i4",
+      "a": "10,000 times",
+      "no": {
+       "1,000 times": "one-step-off",
+       "4 times": "takes-the-difference"
+      },
+      "show": "A: pH 1. B: pH 5."
+     },
+     {
+      "id": "i5",
+      "a": "4",
+      "no": {
+       "5": "one-step-off",
+       "6": "one-step-off"
+      },
+      "show": "Before: pH 2. It now fills 100 times the volume."
+     },
+     {
+      "id": "i6",
+      "a": "2",
+      "no": {
+       "3": "one-step-off",
+       "7": "thinks-water-makes-it-neutral"
+      },
+      "show": "Before: pH 1. It now fills 10 times the volume."
+     },
+     {
+      "id": "i7",
+      "a": "5",
+      "no": {
+       "1": "moves-the-wrong-way",
+       "7": "thinks-water-makes-it-neutral"
+      },
+      "show": "Before: pH 3. It now fills 100 times the volume."
+     },
+     {
+      "id": "i8",
+      "a": "4",
+      "no": {
+       "5": "one-step-off",
+       "7": "thinks-water-makes-it-neutral"
+      },
+      "show": "Before: pH 3. It now fills 10 times the volume."
+     },
+     {
+      "id": "i9",
+      "a": "3",
+      "no": {
+       "2": "one-step-off",
+       "4": "one-step-off"
+      },
+      "show": "First sample: pH 5. Second sample: 100 times as many H⁺ in each drop."
+     },
+     {
+      "id": "i10",
+      "a": "2",
+      "no": {
+       "3": "one-step-off",
+       "4": "moves-the-wrong-way"
+      },
+      "show": "First sample: pH 3. Second sample: 10 times as many H⁺ in each drop."
+     },
+     {
+      "id": "i11",
+      "a": "3",
+      "no": {
+       "2": "one-step-off",
+       "5": "one-step-off"
+      },
+      "show": "First sample: pH 6. Second sample: 1,000 times as many H⁺ in each drop."
+     },
+     {
+      "id": "i12",
+      "a": "1",
+      "no": {
+       "2": "one-step-off",
+       "3": "one-step-off"
+      },
+      "show": "First sample: pH 4. Second sample: 1,000 times as many H⁺ in each drop."
+     },
+     {
+      "id": "i13",
+      "a": "70",
+      "no": {
+       "700,000": "moves-the-wrong-way",
+       "5,000": "takes-the-difference"
+      },
+      "show": "Droplet of pH 5: 7,000 H⁺. The other liquid has pH 7."
+     },
+     {
+      "id": "i14",
+      "a": "200",
+      "no": {
+       "20,000": "moves-the-wrong-way",
+       "1,000": "takes-the-difference"
+      },
+      "show": "Droplet of pH 4: 2,000 H⁺. The other liquid has pH 5."
+     },
+     {
+      "id": "i15",
+      "a": "300",
+      "no": {
+       "30": "one-step-off",
+       "2,000": "takes-the-difference"
+      },
+      "show": "Droplet of pH 5: 3,000 H⁺. The other liquid has pH 6."
+     },
+     {
+      "id": "i16",
+      "a": "6",
+      "no": {
+       "60": "one-step-off",
+       "6,000,000": "moves-the-wrong-way"
+      },
+      "show": "Droplet of pH 2: 6,000 H⁺. The other liquid has pH 5."
+     },
+     {
+      "id": "i17",
+      "a": "6",
+      "no": {
+       "2": "moves-the-wrong-way",
+       "8": "one-step-off"
+      },
+      "show": "Years ago: pH 4. Today only 1/100 of those H⁺ are left in each drop."
+     },
+     {
+      "id": "i18",
+      "a": "3",
+      "no": {
+       "1": "moves-the-wrong-way",
+       "4": "one-step-off"
+      },
+      "show": "Years ago: pH 2. Today only 1/10 of those H⁺ are left in each drop."
+     },
+     {
+      "id": "i19",
+      "a": "5",
+      "no": {
+       "4": "one-step-off",
+       "8": "one-step-off"
+      },
+      "show": "Years ago: pH 2. Today only 1/1,000 of those H⁺ are left in each drop."
+     },
+     {
+      "id": "i20",
+      "a": "7",
+      "no": {
+       "1": "moves-the-wrong-way",
+       "6": "one-step-off"
+      },
+      "show": "Years ago: pH 4. Today only 1/1,000 of those H⁺ are left in each drop."
+     },
+     {
+      "id": "i21",
+      "a": "10 times",
+      "no": {
+       "100 times": "one-step-off",
+       "1 time": "takes-the-difference"
+      },
+      "show": "Now pH 1, wanted pH 2."
+     },
+     {
+      "id": "i22",
+      "a": "1,000 times",
+      "no": {
+       "30 times": "ten-for-each-step-added",
+       "100 times": "one-step-off"
+      },
+      "show": "Now pH 2, wanted pH 5."
+     },
+     {
+      "id": "i23",
+      "a": "100 times",
+      "no": {
+       "20 times": "ten-for-each-step-added",
+       "2 times": "takes-the-difference"
+      },
+      "show": "Now pH 2, wanted pH 4."
+     },
+     {
+      "id": "i24",
+      "a": "10 times",
+      "no": {
+       "100 times": "one-step-off",
+       "1 time": "takes-the-difference"
+      },
+      "show": "Now pH 4, wanted pH 5."
+     }
+    ]
+   }
+  },
+  {
+   "id": "strong-or-just-a-lot",
+   "can": "box",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "box",
+    "groups": {
+     "s": "strength: the share that splits",
+     "c": "concentration: the amount in the water",
+     "n": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "Of 1,000 molecules, 998 have split.",
+      "g": "s",
+      "e": {
+       "c": "misjudges-the-amount",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "In vinegar only one acetic acid molecule in some two hundred has let go of its H⁺.",
+      "g": "s",
+      "e": {
+       "c": "misjudges-the-amount",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Hydrochloric acid hardly has a whole molecule left in water.",
+      "g": "s",
+      "e": {
+       "c": "misjudges-the-amount",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A drawing shows 20 joined pairs and 1 separated one.",
+      "g": "s",
+      "e": {
+       "c": "misjudges-the-amount",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Citric acid keeps most of its H⁺ to itself.",
+      "g": "s",
+      "e": {
+       "c": "misjudges-the-amount",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "However much water you add, every molecule of this acid stays split.",
+      "g": "s",
+      "e": {
+       "c": "misjudges-the-amount",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Two acids, equal amounts, equal volumes; A gives far more H⁺ than B.",
+      "g": "s",
+      "e": {
+       "c": "misjudges-the-amount",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A textbook lists nitric acid among those that split completely.",
+      "g": "s",
+      "e": {
+       "c": "misjudges-the-amount",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A liter holds 2 grams of the acid, no matter what the grams do in the water.",
+      "g": "c",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A tanker brings acid that is thinned tenfold before use.",
+      "g": "c",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The label says: 5 percent acetic acid.",
+      "g": "c",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Half of the water has dried up, and all the acid is still there.",
+      "g": "c",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "In a factory, one beaker of acid goes into a large tank of water.",
+      "g": "c",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "In a drawing, beaker B has twice as many acid molecules as beaker A, split or not.",
+      "g": "c",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Pickle makers use vinegar with 7 grams of acid in 100 instead of 5.",
+      "g": "c",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Two bottles of the same acid: one is written up as dilute.",
+      "g": "c",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The liquid is as clear as water.",
+      "g": "n",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "c": "misjudges-the-amount"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The liquid has a pH of 3, and nothing else is known.",
+      "g": "n",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "c": "misjudges-the-amount"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The bottle holds half a liter.",
+      "g": "n",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "c": "misjudges-the-amount"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "It turns blue litmus red.",
+      "g": "n",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "c": "misjudges-the-amount"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The acid was first made in the Middle Ages.",
+      "g": "n",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "c": "misjudges-the-amount"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The molecule contains two oxygen atoms.",
+      "g": "n",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "c": "misjudges-the-amount"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The acid is a white powder in its jar.",
+      "g": "n",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "c": "misjudges-the-amount"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "It smells sharp.",
+      "g": "n",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "c": "misjudges-the-amount"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "In a drawing of beaker A, every molecule has come apart into H⁺ and a partner ion.",
+      "g": "s",
+      "e": {
+       "c": "misjudges-the-amount",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Carbonic acid in fizzy water: hardly any of its molecules let go of an H⁺.",
+      "g": "s",
+      "e": {
+       "c": "misjudges-the-amount",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A lab worker puts ten times as much of the same acid into the same volume of water.",
+      "g": "c",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The label of a second jar gives 10 grams of acid in 100 grams, not 5.",
+      "g": "c",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "n": "reads-too-much-into-it"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The acid is found in the bodies of ants.",
+      "g": "n",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "c": "misjudges-the-amount"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The bottle has a blue cap and stands on the left.",
+      "g": "n",
+      "e": {
+       "s": "mixes-strong-with-much",
+       "c": "misjudges-the-amount"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "always-sometimes-never",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "groups": {
+     "always": "always true",
+     "some": "true in some cases only",
+     "never": "never true"
+    },
+    "items": [
+     {
+      "t": "An acid dissolved in water gives off H⁺.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A liquid of pH 3 has more free H⁺ in a drop than one of pH 4.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "At room temperature, water with a pH of 2 is acidic.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "An acid solution turns blue litmus paper red, if it is acidic enough for the paper to show it.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A hydrogen ion is a hydrogen atom without its electron.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A strong acid splits almost completely in water.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Adding water to an acid leaves fewer H⁺ in each drop.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The H⁺ in lemon juice are the same kind as those in vinegar.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "An unknown liquid must not be tasted to see whether it is an acid.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A dissolved acid lets some electric current pass.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "An acid burns the skin.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "An acid is a liquid.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A weak acid is harmless.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "An acid can be eaten.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A metal bubbles when it is put into an acid.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A strong acid has a lower pH than a weak one.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A molecule of an acid contains carbon.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A thing that contains hydrogen is an acid.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Rain is acidic enough to be called acid rain.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A solution of pH 3 comes from a strong acid.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The higher the pH, the more acidic the liquid.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "pH 4 is twice as acidic as pH 2.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Acids are made by people only.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Concentrated means the same as strong.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Thinning a strong acid with water turns it into a weak acid.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "An acid turns red litmus paper blue.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The stomach contains no acid when a person is well.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The step from pH 5 to pH 4 adds just one H⁺ to the liquid.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Gloves and goggles make it safe to try out unknown acids alone.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "An acid solution has no charged particles in it.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-two-beakers",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a strong acid, dilute",
+      "b": "a weak acid, concentrated",
+      "h": "5 molecules put in, all 5 split",
+      "i": "40 molecules put in, 2 of them split"
+     },
+     {
+      "a": "a weak acid, dilute",
+      "b": "a weak acid, concentrated",
+      "h": "20 molecules put in, 1 of them split",
+      "i": "40 molecules put in, 2 of them split; real acids split a somewhat larger share when they are dilute"
+     }
+    ]
+   },
+   "materials": "paper, two colored pencils",
+   "setup": "draw two equal beakers of water; H⁺ as a small filled dot, its partner as an open ring, an unsplit molecule as dot and ring joined | beaker 1: {a} | beaker 2: {b}",
+   "ask": "check with: beaker 1: {h}; beaker 2: {i} | in which beaker is the share larger? in which the amount? | in which are there more free H⁺? that one has the lower pH | write a sentence for a friend who says that strong means a lot | what would you see in beaker 1 after pouring in much more water?",
+   "watch": [
+    {
+     "see": "you draw more molecules for strong",
+     "means": "that is the amount",
+     "next": "leave the number, change how many split"
+    },
+    {
+     "see": "you draw H⁺ without partners",
+     "means": "the partner ion floats there too, and the beaker as a whole is neutral",
+     "next": "count: as many dots as rings"
+    },
+    {
+     "see": "the strong acid in your drawing has more free H⁺ than the weak one, or fewer: both can be",
+     "means": "that is the point: strength alone does not fix the pH",
+     "next": "make a drawing for each case"
+    },
+    {
+     "see": "you say: more water makes it weaker",
+     "means": "in chemistry it becomes more dilute",
+     "next": "say what stays the same: every molecule is split"
+    }
+   ],
+   "safety": "words, paper and food labels only: test nothing, mix nothing, taste nothing, sniff nothing for this"
+  },
+  {
+   "id": "read-the-labels",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "three drinks",
+      "h": "often citric, phosphoric or malic acid; fizzy ones have carbonic acid from the carbon dioxide"
+     },
+     {
+      "w": "three jars or cans from the kitchen shelf",
+      "h": "often acetic acid, that is vinegar, or citric or lactic acid"
+     },
+     {
+      "w": "three kinds of sweets",
+      "h": "sour ones often have citric, malic or tartaric acid"
+     }
+    ]
+   },
+   "materials": "closed packages with their lists of ingredients, or pictures of them; paper",
+   "setup": "choose {w}",
+   "ask": "read the lists and write down every word with acid; some lists say vinegar or lemon juice instead | what you may find: {h} | what is each one for: taste, keeping it longer, or both? guess and give a reason | sort: which are named after a food? | why does nobody burn the tongue on them? use the words dilute and weak | why is a food label no proof about a bottle from the cleaning shelf?",
+   "watch": [
+    {
+     "see": "you find no acid at all",
+     "means": "good: some foods have none on the list",
+     "next": "read the label of a pickled food or of a lemon drink"
+    },
+    {
+     "see": "you think a word such as amino acid must be sour",
+     "means": "the name fits a large family",
+     "next": "say what makes the drink sour"
+    },
+    {
+     "see": "you say acids are bad for you",
+     "means": "many are part of ordinary food",
+     "next": "which acid has your own body in the stomach?"
+    },
+    {
+     "see": "you want to test it with your tongue",
+     "means": "a tongue is no test for chemicals; food that is meant for you is another matter",
+     "next": "name a safe test: litmus or pH paper"
+    }
+   ],
+   "safety": "food packages only, not the shelf with cleaners; leave them closed | taste nothing as a test"
+  }
+ ],
+ "jobs": {
+  "number": "steps-of-ten",
+  "counterexample": "always-sometimes-never",
+  "new place": "read-the-labels",
+  "find the error": "strong-or-just-a-lot and draw-the-two-beakers"
+ },
+ "left_out": {
+  "handling acids, test papers and metals": "left out: no household chemicals for a reader who may be alone",
+  "neutralizing": "bases-properties-and-examples",
+  "pH as a formula": "a later topic; no generator with a spoken line exists for steps of ten"
+ },
+ "sources": [
+  "https://www.usgs.gov/special-topics/water-science-school/science/ph-and-water",
+  "https://en.wikipedia.org/wiki/PH",
+  "https://edu.rsc.org/resources/students-thinking-about-acids-bases-and-neutralisation-beyond-appearances/4017804.article",
+  "https://www.poison.org/articles/caution-with-caustics",
+  "https://edu.rsc.org/cpd/acids-and-bases-creating-solutions/2000001.article (summary only)"
+ ],
+ "lines": {
+  "ph.i1": "how many times as many free H⁺ as B does A have in each drop?",
+  "ph.i1.why": "one step: ten times",
+  "ph.i2": "how many times as many free H⁺ as B does A have in each drop?",
+  "ph.i2.why": "4 steps of ten times: 10 × 10 × 10 × 10 = 10,000",
+  "ph.i3": "how many times as many free H⁺ as B does A have in each drop?",
+  "ph.i3.why": "3 steps of ten times: 10 × 10 × 10 = 1,000",
+  "ph.i4": "how many times as many free H⁺ as B does A have in each drop?",
+  "ph.i4.why": "4 steps of ten times: 10 × 10 × 10 × 10 = 10,000",
+  "ph.i5": "in a lab a strong acid is thinned with pure water; what is its pH then?",
+  "ph.i5.why": "100 times fewer H⁺ in each drop: 2 steps up",
+  "ph.i6": "in a lab a strong acid is thinned with pure water; what is its pH then?",
+  "ph.i6.why": "10 times fewer H⁺ in each drop: 1 step up",
+  "ph.i7": "in a lab a strong acid is thinned with pure water; what is its pH then?",
+  "ph.i7.why": "100 times fewer H⁺ in each drop: 2 steps up",
+  "ph.i8": "in a lab a strong acid is thinned with pure water; what is its pH then?",
+  "ph.i8.why": "10 times fewer H⁺ in each drop: 1 step up",
+  "ph.i9": "the second sample is richer in H⁺; what is its pH?",
+  "ph.i9.why": "more H⁺, lower pH; 100 is 2 steps of ten: 5 − 2 = 3",
+  "ph.i10": "the second sample is richer in H⁺; what is its pH?",
+  "ph.i10.why": "more H⁺, lower pH; 10 is 1 step of ten: 3 − 1 = 2",
+  "ph.i11": "the second sample is richer in H⁺; what is its pH?",
+  "ph.i11.why": "more H⁺, lower pH; 1,000 is 3 steps of ten: 6 − 3 = 3",
+  "ph.i12": "the second sample is richer in H⁺; what is its pH?",
+  "ph.i12.why": "more H⁺, lower pH; 1,000 is 3 steps of ten: 4 − 3 = 1",
+  "ph.i13": "how many free H⁺ are in an equally small droplet of the other liquid?",
+  "ph.i13.why": "2 steps up means 100 times fewer: 70",
+  "ph.i14": "how many free H⁺ are in an equally small droplet of the other liquid?",
+  "ph.i14.why": "1 step up means 10 times fewer: 200",
+  "ph.i15": "how many free H⁺ are in an equally small droplet of the other liquid?",
+  "ph.i15.why": "1 step up means 10 times fewer: 300",
+  "ph.i16": "how many free H⁺ are in an equally small droplet of the other liquid?",
+  "ph.i16.why": "3 steps up means 1,000 times fewer: 6",
+  "ph.i17": "a pond beside an old mine recovers from acid water; what does the meter show now?",
+  "ph.i17.why": "fewer H⁺, higher pH: 4 + 2 = 6",
+  "ph.i18": "a pond beside an old mine recovers from acid water; what does the meter show now?",
+  "ph.i18.why": "fewer H⁺, higher pH: 2 + 1 = 3",
+  "ph.i19": "a pond beside an old mine recovers from acid water; what does the meter show now?",
+  "ph.i19.why": "fewer H⁺, higher pH: 2 + 3 = 5",
+  "ph.i20": "a pond beside an old mine recovers from acid water; what does the meter show now?",
+  "ph.i20.why": "fewer H⁺, higher pH: 4 + 3 = 7",
+  "ph.i21": "a chemist wants a strong acid at a higher pH; how many times the volume must it fill?",
+  "ph.i21.why": "each step up needs ten times the volume",
+  "ph.i22": "a chemist wants a strong acid at a higher pH; how many times the volume must it fill?",
+  "ph.i22.why": "each step up needs ten times the volume: 10 × 10 × 10 = 1,000",
+  "ph.i23": "a chemist wants a strong acid at a higher pH; how many times the volume must it fill?",
+  "ph.i23.why": "each step up needs ten times the volume: 10 × 10 = 100",
+  "ph.i24": "a chemist wants a strong acid at a higher pH; how many times the volume must it fill?",
+  "ph.i24.why": "each step up needs ten times the volume",
+  "box": "what does this tell you about?",
+  "box.s": "it says how large a share of the molecules gives off H⁺",
+  "box.c": "it says how much acid there is in a given volume",
+  "box.n": "it leaves both open",
+  "box.r1": "nearly all: a strong acid",
+  "box.r2": "a small share: weak",
+  "box.r3": "nearly all split",
+  "box.r4": "few of them have split",
+  "box.r5": "a small share splits: weak",
+  "box.r6": "that is a property of the kind of acid",
+  "box.r7": "with equal amounts the share makes the difference",
+  "box.r8": "complete splitting means strong",
+  "box.r9": "amount for each liter",
+  "box.r10": "the same acid, spread out more",
+  "box.r11": "5 grams in every 100",
+  "box.r12": "the same amount in less water",
+  "box.r13": "more room for the same amount",
+  "box.r14": "the number put in",
+  "box.r15": "more of the same acid",
+  "box.r16": "the word for little acid in much water",
+  "box.r17": "many acids look the same, strong, weak, much or little",
+  "box.r18": "a little of a strong acid or more of a weak one can give it",
+  "box.r19": "size of the bottle, nothing about what is in it",
+  "box.r20": "it is acidic; the paper does not tell why",
+  "box.r21": "its history says nothing of its share or amount",
+  "box.r22": "acids of both kinds do",
+  "box.r23": "strength shows only in water",
+  "box.r24": "the nose tells neither share nor amount, and nobody sniffs at unknown liquids",
+  "claim": "is this claim always true, true in some cases only, or never true?",
+  "claim.always": "it holds in every case",
+  "claim.some": "one case fits and another breaks it",
+  "claim.never": "no case fits",
+  "claim.r1": "that is what the word means here",
+  "claim.r2": "ten times as many",
+  "claim.r3": "anything below 7 is",
+  "claim.r4": "the dye answers to H⁺",
+  "claim.r5": "what is left is one proton, or very rarely a proton with a neutron",
+  "claim.r6": "that is the meaning of strong",
+  "claim.r7": "the same acid is spread through more water",
+  "claim.r8": "an H⁺ keeps no trace of where it came from",
+  "claim.r9": "it could burn or poison, and there are test papers",
+  "claim.r10": "its ions carry the charge",
+  "claim.r11": "concentrated sulfuric acid does; the acid of an orange on your hand does not",
+  "claim.r12": "citric acid and vitamin C are solids; hydrogen chloride is a gas",
+  "claim.r13": "acetic acid in vinegar is mild; hydrofluoric acid is weak and very dangerous",
+  "claim.r14": "citric acid in fruit yes, battery acid never",
+  "claim.r15": "zinc does; gold does not",
+  "claim.r16": "with equal amounts yes; a tiny amount of a strong acid can have a higher pH",
+  "claim.r17": "citric acid does; hydrochloric acid does not",
+  "claim.r18": "vinegar has it and is one; sugar has it and is none",
+  "claim.r19": "ordinary rain has a pH of about 5.6; polluted rain can be lower",
+  "claim.r20": "a little strong acid can give it, and so can more of a weak one",
+  "claim.r21": "it is the other way round",
+  "claim.r22": "it has a hundredth of the free H⁺",
+  "claim.r23": "lemons, ants and your stomach make them",
+  "claim.r24": "one is the amount, the other the share that splits",
+  "claim.r25": "all of it is still split; it is now dilute",
+  "claim.r26": "a base does that",
+  "claim.r27": "hydrochloric acid there helps to digest food",
+  "claim.r28": "it makes ten times as many",
+  "claim.r29": "they protect a trained person who knows the liquid",
+  "claim.r30": "H⁺ and its partner ions are charged",
+  "box.r25": "all have split: a strong acid",
+  "box.r26": "a small share splits: weak",
+  "box.r27": "more acid in each liter",
+  "box.r28": "twice the amount in the same mass",
+  "box.r29": "where it comes from tells neither share nor amount",
+  "box.r30": "a cap says nothing about what the molecules do"
+ }
+}

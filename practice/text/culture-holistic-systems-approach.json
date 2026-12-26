@@ -1,0 +1,202 @@
+{
+ "title": "How parts of a culture connect",
+ "intro": "You are learning to follow a change through a way of life, link by link. Work, family, belief and power are joined like the threads of a net.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which part of life it is.",
+   "next": "Ask what the sentence is about: getting a living, family, belief, or who decides."
+  },
+  "stops-at-the-first-part": {
+   "means": "You named the part where the change began. You may have looked at the thing, not at what it did.",
+   "next": "Ask who does something differently now."
+  },
+  "mixes-up-family-and-power": {
+   "means": "You mixed up family ties and who decides. In many groups the two lie close together.",
+   "next": "Ask whether it is about being related, or about who has the say."
+  },
+  "after-so-because": {
+   "means": "You took “after” for “because.” One thing followed the other.",
+   "next": "Ask what else happened at the time."
+  },
+  "no-link-needed": {
+   "means": "You may think things stay in their own box. You may see only the tool.",
+   "next": "Ask who made it, owned it or lent it."
+  },
+  "all-is-one-cause": {
+   "means": "You explained everything by one cause. One strong story is easy to keep.",
+   "next": "Name a second reason."
+  },
+  "must-be-harmony": {
+   "means": "You may think a linked culture has no quarrels. The word “system” can sound like peace.",
+   "next": "Ask who loses by it."
+  },
+  "must-fall-apart": {
+   "means": "You may think any change destroys a culture. Big words such as “ruin” come easily.",
+   "next": "Ask what people kept, changed or invented."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "who-feels-it": {
+   "title": "Who feels it?",
+   "about": "This checks that you can see which part of life a change reaches."
+  },
+  "is-the-link-shown": {
+   "title": "Is the link shown?",
+   "about": "This checks that you can tell whether a link between two changes has a reason."
+  },
+  "trace-a-change": {
+   "title": "Trace a change",
+   "materials": "paper and pencil",
+   "setup": "A made-up island village has something new: {change}.",
+   "say": "Write the change in the middle.\nDraw four arrows outward: work, family, belief and feasts, and who decides.\nOn each arrow write the step in between, beginning with “because.”\nMark each arrow: sure, likely, or a guess.\nNow go one step further from one of them. One idea: {step}.\nCross out the weakest arrow. Say what you would ask the villagers to test it.",
+   "watch": [
+    {
+     "see": "If an arrow has no “because”:",
+     "means": "It may be only a feeling.",
+     "next": "Say who does what differently now."
+    },
+    {
+     "see": "If every arrow is a loss:",
+     "means": "Change often has two sides.",
+     "next": "Find one person who gains."
+    },
+    {
+     "see": "If all arrows start from the thing:",
+     "means": "Later effects start from people.",
+     "next": "Ask what the first effect leads to."
+    },
+    {
+     "see": "If you are sure of everything:",
+     "means": "The village is made up, so you cannot be.",
+     "next": "Turn one “sure” into “likely.”"
+    }
+   ]
+  },
+  "two-voices": {
+   "title": "Two voices",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "One change, two people: {pair}.",
+   "say": "Write five lines for each, starting from “I.”\nBoth may be right, and neither is a fool.\nEach names one thing that has become easier and one that is gone.\nLet both mention the same object, for example {thing}.\nRead them one after the other. What do they agree on without noticing?",
+   "watch": [
+    {
+     "see": "If one voice is clearly the good one:",
+     "means": "You may lean to that side.",
+     "next": "Give the other the better reason."
+    },
+    {
+     "see": "If they talk only of the thing:",
+     "means": "The thing stands for ties between people.",
+     "next": "Let each name a person."
+    },
+    {
+     "see": "If both sound like a textbook:",
+     "means": "Nobody talks in school terms.",
+     "next": "Take out words such as “system” and “culture.”"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "part": "A new road reaches a mountain village (made up). Which part of life does this sentence show changing? Tap one. Then tap the check mark.",
+  "part.w": "Work and goods.",
+  "part.f": "Family ties.",
+  "part.b": "Belief and feasts.",
+  "part.d": "Who decides.",
+  "part.w1": "There is a new way to trade goods.",
+  "part.w2": "A craft no longer brings a living.",
+  "part.w3": "There is a new way to earn.",
+  "part.w4": "Which land is worked has changed.",
+  "part.w5": "A task at home has become a purchase.",
+  "part.w6": "This is a new kind of job.",
+  "part.w7": "Price changes what people raise.",
+  "part.w8": "The goods are the same, the buyers are new.",
+  "part.f1": "Who can become kin has widened.",
+  "part.f2": "Who cares for whom has changed.",
+  "part.f3": "Ties stretch over a distance.",
+  "part.f4": "Who lives with whom has changed.",
+  "part.f5": "The household has split into smaller ones.",
+  "part.f6": "A duty among relatives has passed to somebody else.",
+  "part.f7": "The ties between families change.",
+  "part.f8": "The money is new, and the tie is between son and parents.",
+  "part.b1": "The day of a feast has changed.",
+  "part.b2": "A sacred place has new visitors.",
+  "part.b3": "People disagree about what it means now.",
+  "part.b4": "This is a new community of belief.",
+  "part.b5": "The old story takes in the new road.",
+  "part.b6": "The change is given a meaning.",
+  "part.b7": "What is handed on has changed.",
+  "part.b8": "A new custom grows from an old kind of prayer.",
+  "part.d1": "Who sits in council has changed.",
+  "part.d2": "A skill has become influence.",
+  "part.d3": "The power to judge has moved.",
+  "part.d4": "Wealth has turned into a say.",
+  "part.d5": "A new voice joins the decisions.",
+  "part.d6": "A rule now comes from outside.",
+  "part.d7": "Who is asked shows who decides.",
+  "part.d8": "The way of choosing has changed.",
+  "link.i1": "What is shown? Tap one. Then tap the check mark.",
+  "link.i1.why": "The road may be the reason. A bad harvest or an illness may be it too. Ask those who stayed away.",
+  "link.i2": "What is shown now? Tap one. Then tap the check mark.",
+  "link.i2.why": "The people themselves name the step in between.",
+  "link.i3": "Why did more change than the cutting? Tap one. Then tap the check mark.",
+  "link.i3.why": "Borrowing an axe meant asking an elder. Now nobody had to ask.",
+  "link.i4": "Which sentence would be false? Tap one. Then tap the check mark.",
+  "link.i4.why": "Much was lost, and the people are still there.",
+  "link.i5": "Which reply is best? Tap one. Then tap the check mark.",
+  "link.i5.why": "A single object is a good place to start, not the whole story.",
+  "link.i6": "Which step links the two? Tap one. Then tap the check mark.",
+  "link.i6.why": "The well was a place for water and for news.",
+  "link.i7": "Which question would test the link? Tap one. Then tap the check mark.",
+  "link.i7.why": "If they learned them on walks in school hours, there is a link.",
+  "link.i8": "What goes wrong? Tap one. Then tap the check mark.",
+  "link.i8.why": "You need to show the way from song to bread.",
+  "link.i9": "Which case breaks it? Tap one. Then tap the check mark.",
+  "link.i9.why": "Parts can be linked and still pull in different directions.",
+  "link.i10": "What does the case show? Tap one. Then tap the check mark.",
+  "link.i10.why": "Always ask: for whom?",
+  "link.i11": "Which claim does this break? Tap one. Then tap the check mark.",
+  "link.i11.why": "One case is enough to break always.",
+  "link.i12": "Which link should you check first? Tap one. Then tap the check mark.",
+  "link.i12.why": "The boat was tied to marriage by the rule.",
+  "link.i13": "What does this show? Tap one. Then tap the check mark.",
+  "link.i13.why": "The song may now tell of a loss, or teach how it was.",
+  "link.i14": "What is the report still missing? Tap one. Then tap the check mark.",
+  "link.i14.why": "A list is not yet a chain.",
+  "link.i15": "What else may go? Tap one. Then tap the check mark.",
+  "link.i15.why": "The task was also a meeting.",
+  "link.i16": "What does the case show? Tap one. Then tap the check mark.",
+  "link.i16.why": "Who left, who came, and what the feast was for may differ.",
+  "link.i17": "What should the visitor ask first? Tap one. Then tap the check mark.",
+  "link.i17.why": "Milk, dung, a gift, a standing in the village: the ox may do five jobs.",
+  "link.i18": "What is this an example of? Tap one. Then tap the check mark.",
+  "link.i18.why": "The market day was a knot where many threads met.",
+  "link.i19": "Which end fits with a reason? Tap one. Then tap the check mark.",
+  "link.i19.why": "Each step makes the next one possible.",
+  "link.i20": "Where does the chain break? Tap one. Then tap the check mark.",
+  "link.i20.why": "Nothing joins weavers and rain.",
+  "link.i21": "Which step should be tested most? Tap one. Then tap the check mark.",
+  "link.i21.why": "The first two are plain. The last may have other reasons.",
+  "link.i22": "What makes a second reason likely? Tap one. Then tap the check mark.",
+  "link.i22.why": "If it also ended where the cause was missing, look further.",
+  "link.i23": "What would show that it did? Tap one. Then tap the check mark.",
+  "link.i23.why": "If only those who joined changed, the link is strong.",
+  "link.i24": "What may follow? Tap one. Then tap the check mark.",
+  "link.i24.why": "A faster tool can tie people to shops and prices.",
+  "link.i25": "What should the planner find out? Tap one. Then tap the check mark.",
+  "link.i25.why": "It may settle ties, savings and care. Knowing this is not the same as approving it.",
+  "link.i26": "What is wrong? Tap one. Then tap the check mark.",
+  "link.i26.why": "A still and perfect past is a wish, not a finding.",
+  "link.i27": "What is the likely step in between? Tap one. Then tap the check mark.",
+  "link.i27.why": "Look for one step that reaches all three.",
+  "link.i28": "What does it show? Tap one. Then tap the check mark.",
+  "link.i28.why": "A part is lost, a part takes a new form.",
+  "link.i29": "Why does B find more? Tap one. Then tap the check mark.",
+  "link.i29.why": "Ask those whose work, time or say has changed.",
+  "link.i30": "How could the drawing say more? Tap one. Then tap the check mark.",
+  "link.i30.why": "An arrow without a reason is only a line."
+ }
+}

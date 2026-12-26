@@ -1,0 +1,214 @@
+{
+ "title": "Biases and critical thinking",
+ "intro": "You are learning about biases, tilts that push the judgments of many people in one direction. You also learn steps that help you check yourself.",
+ "errors": {
+  "mixes-the-pulls": {
+   "means": "Several pulls can seem to fit. You named another one.",
+   "next": "Ask: is there a first number, an easy memory, a belief being fed or a guess about others?"
+  },
+  "tests-what-it-expects": {
+   "means": "It feels natural to look for a yes. The guess already says yes to this row, so nothing new is learned.",
+   "next": "Ask what the guess says about this row. Only a surprise shows something."
+  },
+  "fits-the-guess": {
+   "means": "This result is what the guess or idea foretold, so it cannot speak against it.",
+   "next": "Say what the guess expects, then look for the opposite."
+  },
+  "mixes-wide-and-narrow": {
+   "means": "This result would also show the guess wrong, but in the other direction.",
+   "next": "A yes to a forbidden row means the rule is wider. A no to an allowed row means it is narrower."
+  },
+  "beside-the-idea": {
+   "means": "This case may sound like the opposite, but the idea says nothing about it.",
+   "next": "Read the idea again. About which days, people or things does it speak?"
+  }
+ },
+ "tasks": {
+  "which-pull-is-at-work": {
+   "title": "Which pull is at work?",
+   "about": "This checks that you can name the pull that is at work in a described scene."
+  },
+  "which-test-could-prove-you-wrong": {
+   "title": "What would show it wrong?",
+   "about": "This checks that you can choose the test or case that could show a guess or idea to be wrong."
+  },
+  "two-groups-one-question": {
+   "title": "Two groups, one question",
+   "materials": "paper slips, a bag for the lots, and six or more people you know who agree to take part.\nAlone, you can read the results of the big study and draw them as two columns",
+   "setup": "You run a trial about {k}. Use this:\n{p}",
+   "say": "Say beforehand what you expect, and what result would speak against it.\n{d}\nCollect the answers without names.\n{m}\nThen tell everybody what the trial was about. Anyone who does not want their answer used gets it back.\nCompare with the big study:\n{r}\nWrite two sentences: what your numbers show, and what so few people cannot show.",
+   "watch": [
+    {
+     "see": "If there is no difference between your groups:",
+     "means": "This is common with six or ten people.",
+     "next": "Write it down all the same, since hiding it would be collecting only what fits."
+    },
+    {
+     "see": "If there is a big difference:",
+     "means": "It fits the big study, but with so few people chance can do that too.",
+     "next": "Say “My trial points the same way.”"
+    },
+    {
+     "see": "If somebody knows the true height or distance:",
+     "means": "A number that one knows cannot be pulled much.",
+     "next": "Note it and choose another question for that person."
+    },
+    {
+     "see": "If somebody feels tricked:",
+     "means": "Being pulled is no sign of being stupid, and it happens to most people.",
+     "next": "Say so, and let them run the trial with you."
+    }
+   ],
+   "safety": "Ask only people you know, and only with their yes. Put no names on the slips. Ask no questions about body, money, family or faith.",
+   "values": {
+    "a first number": "a first number",
+    "write two slips. Slip 1: Is Mount Everest higher or lower than 2,000 feet? How high do you think it is? Slip 2: the same with 45,500 feet": "Write two slips.\nSlip 1: “Is Mount Everest higher or lower than 2,000 feet? How high do you think it is?”\nSlip 2: the same with 45,500 feet.",
+    "half of the people get slip 1, half slip 2, by drawing lots; nobody sees that there are two": "Draw lots, so that half of the people get slip 1 and half get slip 2. Nobody sees that there are two.",
+    "compare the middle guess of each group": "Compare the middle guess of each group.",
+    "with several thousand people the averages were about 12,000 and 35,000 feet; the mountain is about 29,000 feet high": "With several thousand people, the averages were about 12,000 and 35,000 feet. The mountain is about 29,000 feet high.",
+    "a guess about others": "a guess about others",
+    "ask each person: a shop offers you 5 dollars off if it may film you while you shop; would you agree? how many of 100 people would agree?": "Ask each person: “A shop offers you 5 dollars off if it may film you while you shop. Would you agree? How many of 100 people would agree?”",
+    "everybody writes both answers down before anybody speaks": "Everybody writes both answers down before anybody speaks.",
+    "compare the guesses of the yes people with those of the no people": "Compare the guesses of the “yes” people with those of the “no” people.",
+    "with 7,205 people and a like story, those who agreed guessed 69 in 100, the others 43": "With 7,205 people and a like story, those who agreed guessed 69 in 100. The others guessed 43 in 100.",
+    "a number in the question": "a number in the question",
+    "write two slips. Slip 1: Is it farther or less far than 1,500 miles from San Francisco to New York? How far? Slip 2: the same with 6,000 miles": "Write two slips.\nSlip 1: “Is it farther or less far than 1,500 miles from San Francisco to New York? How far?”\nSlip 2: the same with 6,000 miles.",
+    "draw lots who gets which slip": "Draw lots for who gets which slip.",
+    "in the big study the averages were about 2,900 and 4,000 miles; by air it is about 2,600": "In the big study the averages were about 2,900 and 4,000 miles. By air it is about 2,600."
+   }
+  },
+  "impression-or-count": {
+   "title": "Guess, then count",
+   "materials": "one printed page of a book or a long article, paper and pencil",
+   "setup": "The letter is {l}. Are there more words that begin with {l}, or more with {l} as the third letter?",
+   "say": "Write your guess in five seconds.\nFind as many of each kind as you can in one minute. Which kind came more easily?\nNow count on the page, only words of three letters or more. Words that begin with {l} are like these: {w}. Words with {l} as third letter are like these: {x}.\nCompare the count with your guess.\nSay in one sentence why the one kind comes to mind more easily.\nThen choose something else you believe is always so or never so, and plan how you would count it for a week.",
+   "watch": [
+    {
+     "see": "If the count goes against your guess:",
+     "means": "This is the usual result for these letters.",
+     "next": "Ask which you trusted while guessing: the number, or the ease."
+    },
+    {
+     "see": "If the count agrees with your guess:",
+     "means": "One page can do that.",
+     "next": "Count a second page from another book."
+    },
+    {
+     "see": "If both counts are tiny:",
+     "means": "The page is too short for a rare letter.",
+     "next": "Take three pages, or put your counts together with a partner."
+    },
+    {
+     "see": "If one of your own “always” turns out to be “sometimes”:",
+     "means": "The memory kept the striking days.",
+     "next": "Say the number from now on, not “always”."
+    }
+   ],
+   "values": {
+    "R": "R",
+    "N": "N",
+    "L": "L",
+    "V": "V",
+    "red, road, run": "“red”, “road”, “run”",
+    "car, for, more, part": "“car”, “for”, “more”, “part”",
+    "now, new, night": "“now”, “new”, “night”",
+    "can, hand, line, want": "“can”, “hand”, “line”, “want”",
+    "long, let, love": "“long”, “let”, “love”",
+    "all, tell, only, help": "“all”, “tell”, “only”, “help”",
+    "very, voice, visit": "“very”, “voice”, “visit”",
+    "give, have, live, seven": "“give”, “have”, “live”, “seven”"
+   }
+  }
+ },
+ "lines": {
+  "pull": "What pulls the judgment off here? Tap one. Then tap the check mark.",
+  "pull.num": "A first number sets the start. So this is anchoring.",
+  "pull.easy": "What comes to mind easily seems frequent. So this is availability.",
+  "pull.feed": "Only what fits is collected. So this is confirmation bias.",
+  "pull.like": "Others are taken to be like oneself. So this is false consensus.",
+  "pull.r1": "The first number heard set where the thinking started. So this is anchoring.",
+  "pull.r2": "The number in the question pulled the estimates. So this is anchoring.",
+  "pull.r3": "The 900 was no information, but her guess moved to it. So this is anchoring.",
+  "pull.r4": "The number that stands there is the starting point. So this is anchoring.",
+  "pull.r5": "The first small products pulled the estimate down. So this is anchoring.",
+  "pull.r6": "The 9 pulled her number up. So this is anchoring.",
+  "pull.r7": "He moved a little from the first number and stopped. So this is anchoring.",
+  "pull.r8": "The year in the question became the center of the guesses. So this is anchoring.",
+  "pull.r9": "She measures against the first number, not against the average. So this is anchoring.",
+  "pull.r10": "What was quick to find seemed more frequent. So this is availability.",
+  "pull.r11": "Two fresh cases came to mind and stood in for a count. So this is availability.",
+  "pull.r12": "Your own work comes to mind more easily. So this is availability.",
+  "pull.r13": "The players are the ones she hears and remembers. So this is availability.",
+  "pull.r14": "Red cars stick in the mind and gray ones do not. So this is availability.",
+  "pull.r15": "The striking trip came to mind first and seemed typical. So this is availability.",
+  "pull.r16": "Unforgettable goals seemed to be frequent ones. So this is availability.",
+  "pull.r17": "Loud entrances are easy to recall. So this is availability.",
+  "pull.r18": "The trouble made the word easy to recall. So this is availability.",
+  "pull.r19": "He collects only the nights that fit. So this is confirmation bias.",
+  "pull.r20": "Even the greeting is read so that it fits the belief. So this is confirmation bias.",
+  "pull.r21": "The search can only bring one side. So this is confirmation bias.",
+  "pull.r22": "She looks harder at what she does not like. So this is confirmation bias.",
+  "pull.r23": "He tested only what his idea allows. So this is confirmation bias.",
+  "pull.r24": "Her question can turn up only one name. So this is confirmation bias.",
+  "pull.r25": "The case that does not fit is thrown out. So this is confirmation bias.",
+  "pull.r26": "He feeds the view that he already has. So this is confirmation bias.",
+  "pull.r27": "Both results are read as support. So this is confirmation bias.",
+  "pull.r28": "He took his own choice as a sign of what others choose. So this is false consensus.",
+  "pull.r29": "Each side takes its own answer for the usual one. So this is false consensus.",
+  "pull.r30": "What she does herself seems to her what all do. So this is false consensus.",
+  "pull.r31": "Each guess leans toward what that person would do. So this is false consensus.",
+  "pull.r32": "She takes her own taste for the taste of all. So this is false consensus.",
+  "pull.r33": "He guessed from his own wish. So this is false consensus.",
+  "pull.r34": "Each guess is like the person who makes it. So this is false consensus.",
+  "pull.r35": "She took her own way for the usual one. So this is false consensus.",
+  "pull.r36": "He judged the others by himself. So this is false consensus.",
+  "rule.i1": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i1.why": "The guess forbids 25, 38, 52, and the rule allows it. So the rule is wider than the guess.",
+  "rule.i2": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i2.why": "The guess allows 28, 60, 14, and the rule forbids it. So the rule is narrower than the guess.",
+  "rule.i3": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i3.why": "The guess allows 14, 9, 4, and the rule forbids it. So the rule is narrower than the guess.",
+  "rule.i4": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i4.why": "The guess forbids 13, 15, 46, and the rule allows it. So the rule is wider than the guess.",
+  "rule.i5": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i5.why": "The guess allows 25, 45, 75, and the rule forbids it. So the rule is narrower than the guess.",
+  "rule.i6": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i6.why": "The guess forbids 7, 43, 27, and the rule allows it. So the rule is wider than the guess.",
+  "rule.i9": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i9.why": "The guess allows 21, 33, 45, and the rule forbids it. So the rule is narrower than the guess.",
+  "rule.i11": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i11.why": "The guess allows 15, 35, 50, and the rule forbids it. So the rule is narrower than the guess.",
+  "rule.i12": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i12.why": "The guess allows 6, 27, 60, and the rule forbids it. So the rule is narrower than the guess.",
+  "rule.i13": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i13.why": "The guess forbids 10, 26, 55, and the rule allows it. So the rule is wider than the guess.",
+  "rule.i14": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i14.why": "The guess forbids 34, 10, 25, and the rule allows it. So the rule is wider than the guess.",
+  "rule.i15": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i15.why": "The guess forbids 11, 25, 56, and the rule allows it. So the rule is wider than the guess.",
+  "rule.i16": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i16.why": "The guess allows 15, 48, 77, and the rule forbids it. So the rule is narrower than the guess.",
+  "rule.i18": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i18.why": "The guess forbids 40, 6, 5, and the rule allows it. So the rule is wider than the guess.",
+  "rule.i21": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i21.why": "The guess allows 13, 26, 52, and the rule forbids it. So the rule is narrower than the guess.",
+  "rule.i23": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it? Tap one. Then tap the check mark.",
+  "rule.i23.why": "The guess forbids 6, 20, 38, and the rule allows it. So the rule is wider than the guess.",
+  "rule.i41": "Which case would show that the idea is wrong? Tap one. Then tap the check mark.",
+  "rule.i41.why": "The idea speaks of Mondays and says closed. An open Monday breaks it.",
+  "rule.i42": "Which case would show that the idea is wrong? Tap one. Then tap the check mark.",
+  "rule.i42.why": "The idea speaks of days with the umbrella. Rain on such a day breaks it.",
+  "rule.i43": "Which case would show that the idea is wrong? Tap one. Then tap the check mark.",
+  "rule.i43.why": "The idea speaks of swans. One that is not white breaks it.",
+  "rule.i44": "Which case would show that the idea is wrong? Tap one. Then tap the check mark.",
+  "rule.i44.why": "The idea speaks of bus 12 and says always. One time on time breaks it.",
+  "rule.i45": "Which case would show that the idea is wrong? Tap one. Then tap the check mark.",
+  "rule.i45.why": "The idea says never. One answer on the same day breaks it.",
+  "rule.i46": "Which case would show that the idea is wrong? Tap one. Then tap the check mark.",
+  "rule.i46.why": "The idea speaks of numbers that 4 divides. 12 is one and ends in 2.",
+  "rule.i47": "Which case would show that the idea is wrong? Tap one. Then tap the check mark.",
+  "rule.i47.why": "The idea speaks of people in the club. One drummer among them breaks it.",
+  "rule.i48": "Which case would show that the idea is wrong? Tap one. Then tap the check mark.",
+  "rule.i48.why": "The idea compares height with and without. Equal height speaks against it."
+ }
+}

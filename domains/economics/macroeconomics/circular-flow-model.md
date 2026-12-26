@@ -23,61 +23,98 @@ status: validated
 # The Circular Flow Model
 
 ## Core Idea
-The circular flow model depicts how money, goods, and resources move between households and firms in an economy. Households supply factors of production (labor, capital, land) to firms in factor markets and receive income in return. Firms use those inputs to produce goods and services, which households purchase in product markets. Extended versions include the government and foreign sectors, adding injections (government spending, exports, investment) and leakages (taxes, imports, saving).
+The circular flow model shows how money and things move between households and firms. In the factor market, households give work, land and capital to firms. They get income: wages, rent, interest and profit. In the product market, they spend this income on goods and services. So what one side spends is what the other side earns. A larger version adds leakages (saving, taxes, imports) and injections (investment, government spending, exports).
 
 ## How It's Best Learned
-Draw the two-sector version first, labeling every arrow with what flows in which direction. Then add the government sector (taxes and spending) and verify that total injections equal total leakages in equilibrium. Real national accounts data bring the model to life.
+1. Draw a box for households and a box for firms.
+2. Take one color for money. Wages go to households, and spending goes to firms.
+3. Take a second color for real things, always the other way. Work goes to firms, and bread goes to households.
+4. Write amounts: firms pay $800, and households spend $800.
+5. Now let households save $100 and pay $50 in taxes. What do firms receive? Check your answer: $650.
+6. Add an injection: the government buys something for $50.
+
+If you are stuck, ask of each arrow: who gives, who gets, and is it money? You can draw the money clockwise or the other way. That is only a custom.
 
 ## Common Misconceptions
-- Students often confuse the factor market and product market flows, reversing what households buy vs. sell.
-- The circular flow shows money flows AND real flows (goods/services); confusing the two distorts meaning.
-- Adding government does not mean the economy is always in balance — deficits and surpluses are possible.
+- “Households buy in the factor market.” They sell work there, and they buy goods in the product market.
+- “Money and goods move the same way.” They move in opposite directions.
+- “Money is gone once I spend it.” It is now somebody's income.
+- Injections and leakages need not be equal. When more leaves than enters, the simple model says the loop shrinks.
+- “The diagram shows everything.” It leaves much out so that you see the main thing.
 
 ## Questions
 
 ```yaml
-- question: "A government increases spending on infrastructure without raising taxes. In the circular flow model, this is best described as:"
+- question: "A foreign airline buys engines that are made in our country. What is this in the circular flow?"
   type: multiple-choice
   options:
-    - "A leakage that reduces household income available for consumption"
-    - "An injection that adds spending to the circular flow from outside household income"
-    - "A product market transaction that raises the prices households pay for goods"
-    - "A factor market event in which households receive additional wages from the government"
+    - "A leakage, for the engines leave the country"
+    - "An injection, for money comes into the loop"
+    - "Household spending in the product market"
+    - "A payment in the factor market"
   answer: 1
-  explanation: "Government spending is one of three injections in the extended circular flow (along with investment and exports). Injections are flows of spending that enter the economy from outside household income earned in the current period. This distinguishes them from leakages — saving, taxes, and imports — which are flows that exit the circuit before being spent on domestic output. A tax cut would affect a leakage; new spending adds an injection."
+  explanation: "Exports bring in money from outside. Look at where the money goes, not the engines."
 
-- question: "Why does measuring GDP as total output, total income, and total spending produce the same number?"
+- question: "Households earn $900. They save $90, pay $150 in taxes and spend $60 on imports. How much do they spend at firms in the country?"
   type: multiple-choice
   options:
-    - "Economists choose the most convenient method and round figures to match the others"
-    - "In the circular flow, every sale generates equivalent income which households then spend on output — the three methods trace the same flow of value at different points in the loop"
-    - "All three methods use the same price index, so inflation adjustments cancel any differences"
-    - "National statisticians reconcile discrepancies after collecting data from each source separately"
+    - "$300"
+    - "$600"
+    - "$660"
+    - "$900"
   answer: 1
-  explanation: "The circular flow reveals why the three approaches are equivalent: firms' revenue equals households' income equals households' spending equals the value of output. These are not three different economic quantities — they are the same circular flow measured at different points. Output, income, and expenditure approaches must converge because they trace the same value moving around the same loop."
+  explanation: "900 − 90 − 150 − 60 = 600. 300 is what leaks out, 660 forgets the imports."
 
-- question: "In the circular flow model, households purchase goods and services in factor markets and sell their labor in product markets."
-  type: true-false
-  answer: false
-  explanation: "This reverses the model. Households supply factors of production (labor, land, capital) in factor markets and receive income (wages, rent, interest, profit) in return. They then spend that income buying goods and services in product markets. Firms are on the other side of each market: they hire factors from households in factor markets and sell output to households in product markets. Confusing these directions is the most common error students make with this model."
-
-- question: "Adding the government sector to the circular flow means deficits and surpluses become possible — the economy does not automatically achieve balance between injections and leakages."
+- question: "When a family buys bread, the bread and the money move in opposite directions."
   type: true-false
   answer: true
-  explanation: "The equilibrium condition S + T + M = I + G + X is a condition, not an identity that is always satisfied. When total injections exceed total leakages, income and output expand; when leakages exceed injections, income contracts. A government deficit (spending more than it collects in taxes) represents an injection that may or may not be matched by other leakages. The model describes what must hold in equilibrium, not what always holds."
+  explanation: "The bread goes to the household, the money to the firm. It is so on every side of the diagram."
 
-- question: "Why do the output, income, and expenditure approaches to measuring GDP produce the same result, and what does the circular flow model reveal about why this must be so?"
+- question: "Money that a household spends at a local shop has left the circular flow."
+  type: true-false
+  answer: false
+  explanation: "It is now the shop's income and is paid out again as wages, rent or profit. Saving, taxes and imports are leakages."
+
+- question: "Name two things that the simple diagram with households and firms leaves out. Why can it still be useful?"
   type: short-answer
-  answer: "They produce the same result because they measure the same circular flow of value at different points in the loop. Firms sell output (output approach), which generates revenue that becomes household income (income approach), which households spend on goods and services (expenditure approach). In the basic two-sector model these are identical. The circular flow makes this visible: there is only one flow; the three methods are three different observation points along it."
-  explanation: "Students sometimes treat the three GDP measurement approaches as three separate estimation methods that happen to agree. The circular flow clarifies why they must agree in principle: they describe the same economic circuit. Discrepancies in practice arise from data collection challenges, not from conceptual differences between the approaches."
+  answer: "For example banks and saving, the government and taxes, trade with other countries. It still shows that one side's spending is the other side's income."
+  explanation: "A model leaves things out on purpose, as a subway map does."
 ```
 
 ## Explainer
 
-Start with the two-actor economy you have already studied through scarcity and opportunity cost: households and firms. Households own the economy's productive resources — labor, land, physical capital, entrepreneurial ability. Firms use those resources to produce goods and services. The circular flow model is simply a map of how value moves between these two actors across two sets of markets. In **factor markets**, households supply their resources to firms and receive income in return (wages for labor, rent for land, interest for capital, profit for entrepreneurship). In **product markets**, households use that income to buy the goods and services firms produce. Money flows clockwise; real resources and goods flow counter-clockwise. The economy sustains itself because each actor's expenditure is the other's income.
+Ana earns $20 in a bakery and buys a book. The bookshop pays its clerk. The clerk buys bread at the bakery, and the money is back.
 
-This circular logic is not a coincidence — it is the foundation of national income accounting. Every dollar of GDP can be measured three equivalent ways: as the total value of output produced (output approach), as the total income earned in production (income approach), or as the total spending on final goods and services (expenditure approach). The circular flow shows *why* these three measures must be equal: in the basic two-sector model, household income equals household spending equals firm revenue equals the value of output. These are not three different things — they are the same circular flow of value measured at different points in the loop.
+The model has two groups. Households are people who live and spend together. Firms are businesses.
 
-The model becomes more realistic and more powerful when you add **injections** and **leakages**. A leakage is income that exits the circular flow rather than being spent on domestic output: **saving** (income set aside rather than spent), **taxes** (income transferred to government), and **imports** (spending that flows to foreign producers). An injection is spending that enters the flow from outside household income: **investment** (firms spending on capital), **government spending** (public expenditure on goods and services), and **exports** (foreign spending on domestic output). In equilibrium, total injections equal total leakages: S + T + M = I + G + X. This is not an accounting identity about balances — it is an equilibrium condition. When it fails to hold, the economy adjusts through changes in income and output.
+It has two markets. In the factor market, households give work, land and capital (such as savings lent to a firm) to firms. They get wages, rent, interest and profit. In the product market, households pay firms for goods and services.
 
-The circular flow is ultimately a conceptual scaffold, not a precise model — it will not give you numerical predictions. Its value is that it forces clarity about what GDP measures, where income comes from, and how different sectors of the economy are linked. When you later study the components of GDP, the multiplier effect, or current account deficits, you are working with elaborations of this same diagram. Every policy question about fiscal stimulus, trade balances, or savings rates is, at its core, a question about what is happening to the injections and leakages in the circular flow.
+So money goes one way, and real things go the other. Which way the arrows turn on paper is only a custom.
+
+Here is one month on an island.
+
+1. Firms pay these amounts:
+wages $500
+rent $120
+interest $30
+profit $150
+Households now have $800.
+2. Households spend all $800. Firms receive $800 and can pay the same again.
+3. Now households do other things with part of their money:
+they save $80
+they pay $120 in taxes
+they buy imports for $40
+So $240 leaks out. Firms receive $560.
+4. Money also comes in from outside household spending:
+the government buys a bridge for $120
+a firm invests $80 (it buys things to produce with)
+a foreign buyer pays $40
+So $240 comes in.
+5. Firms again receive $800. The loop is in balance.
+6. Suppose households save $180 instead of $80, and nothing else changes. Firms receive $100 less, and the loop shrinks.
+
+Money that leaves the loop is a leakage: saving, taxes and imports. Spending that enters it is an injection: investment, government spending and exports.
+
+The model shows that one side's spending is the other side's income. That is why total output, total income and total spending can be measured as one amount.
+
+A model leaves things out. This one does not show work without pay at home, or nature. It does not show who gets how much.

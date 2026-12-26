@@ -1,0 +1,238 @@
+{
+ "title": "What dialogue does",
+ "intro": "You are learning what dialogue, the talk in a story, does. After it, something is known, decided or different between the people.",
+ "errors": {
+  "said-is-done": {
+   "means": "You may have looked for the topic of the talk, not for the change.",
+   "next": "Compare before and after: who knows, wants or has promised something new?"
+  },
+  "goes-too-far": {
+   "means": "You may have told the story on in your head.",
+   "next": "Has it happened by the last line?"
+  },
+  "not-new": {
+   "means": "It is new to you as a reader, which can be confusing.",
+   "next": "Did this person know it at the start of the talk?"
+  },
+  "long-line-is-the-dump": {
+   "means": "A line full of facts sounds like explaining, but it may be news.",
+   "next": "Does the listener know this already?"
+  },
+  "odd-line-is-the-dump": {
+   "means": "You may have looked for bad style, such as a short or rude line.",
+   "next": "Ask of each line: whom does it tell something?"
+  }
+ },
+ "tasks": {
+  "before-and-after": {
+   "title": "Before and after",
+   "about": "This checks that you can say what has changed when a talk is over."
+  },
+  "the-line-for-the-reader": {
+   "title": "The line for the reader",
+   "about": "This checks that you can find a line that tells the listener nothing new."
+  },
+  "cut-it-by-half": {
+   "title": "Cut it by half",
+   "materials": "the talk written out, and a pen",
+   "setup": "The talk:\n{t}\nIts work:\n{j}",
+   "say": "Read it aloud, with a partner or in two voices.\nStrike everything without which the work is still done. Aim for half.\nA greeting may do something, so test it by reading without it.\nKeep the last line.\nWhat is faster now? What did the slow start do?\nPut back at most two lines, and say why.\nNow do the same with a talk from a story of your own choice.",
+   "watch": [
+    {
+     "see": "If only the news is left:",
+     "means": "The talk is short, but the people are gone.",
+     "next": "Put back one line in which somebody dodges."
+    },
+    {
+     "see": "If you think that nothing can go:",
+     "means": "Testing it will show you.",
+     "next": "Read it without the first four lines and see what you miss."
+    },
+    {
+     "see": "If you say “But people really talk like that”:",
+     "means": "That is true, but a page is not a recording.",
+     "next": "Keep one “um” where it shows fear."
+    },
+    {
+     "see": "If small talk such as the weather stays in:",
+     "means": "It can be a way of putting off the bad news.",
+     "next": "Keep it if you can say what it puts off."
+    }
+   ],
+   "values": {
+    "the owner learns, slowly, that the tent is ruined; the other is afraid to say it": "The owner learns, slowly, that the tent is ruined; the other is afraid to say it.",
+    "she lets him feel safe, and then he is caught": "She lets him feel safe, and then he is caught.",
+    "a stranger’s coat turns out to have a history": "A stranger’s coat turns out to have a history.",
+    "a surprise; the reader goes to the window together with the listener": "A surprise; the reader goes to the window together with the listener."
+   }
+  },
+  "news-by-the-way": {
+   "title": "News by the way",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The reader has to find out:\n{n}\nSpeaker A {a}\nSpeaker B {b}",
+   "say": "Write a talk of twelve lines at most.\nNobody says the news straight out to somebody who already knows it.\nEach of the two wants something and does not get it at once.\nA reader may guess the news after line four. By the last line it is clear.\nAdd two or three movements. What do their hands do?\nCover the names. Can you still tell who is speaking?\nAsk a partner what they found out and at which line, or underline the line yourself.",
+   "watch": [
+    {
+     "see": "If a line begins with “As you know”:",
+     "means": "That line is for the reader only.",
+     "next": "Let one of them get it wrong, and the other put it right."
+    },
+    {
+     "see": "If both speak alike:",
+     "means": "Their wishes may be clear, but their voices are not.",
+     "next": "Let one only ask questions, or never finish a sentence."
+    },
+    {
+     "see": "If the news never becomes clear:",
+     "means": "It is hidden too well.",
+     "next": "Give speaker B an object that shows it."
+    },
+    {
+     "see": "If your quarrel is about one thing and really about another:",
+     "means": "This is how talk gets two floors.",
+     "next": "Leave it unexplained."
+    }
+   ],
+   "values": {
+    "the family has to move by the end of the month": "The family has to move by the end of the month.",
+    "wants to paint the room": "wants to paint the room.",
+    "keeps finding reasons to wait": "keeps finding reasons to wait.",
+    "the two speakers were once a famous pair of acrobats": "The two speakers were once a famous pair of acrobats.",
+    "wants to change a light bulb": "wants to change a light bulb.",
+    "will not hold the ladder": "will not hold the ladder.",
+    "the village has had no rain for a year": "The village has had no rain for a year.",
+    "wants to wash the car": "wants to wash the car.",
+    "stands in front of the tap": "stands in front of the tap.",
+    "one of the two has read the other’s diary": "One of the two has read the other’s diary.",
+    "wants help with a letter": "wants help with a letter.",
+    "knows a word too many": "knows a word too many."
+   }
+  }
+ },
+ "lines": {
+  "after.i1": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i1.why": "The pool was closed, and the “Oh” admits it.",
+  "after.i2": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i2.why": "“Letters” is the news. Going up and reading them is still to come.",
+  "after.i3": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i3.why": "He asked only about the soup, so he did not ask about her.",
+  "after.i4": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i4.why": "The last word settles the matter.",
+  "after.i5": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i5.why": "The last line opens what had not been spoken of.",
+  "after.i6": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i6.why": "The third “Name” says no without saying it.",
+  "after.i7": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i7.why": "“Done” accepts the last offer, and that was eight.",
+  "after.i8": "How do things stand when the talk is over? Tap one. Then tap the check mark.",
+  "after.i8.why": "He denies it, she points at the plate, and then she lets it be.",
+  "after.i9": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i9.why": "The question was about a bone, the answer is about the speech.",
+  "after.i10": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i10.why": "Three keys, one is far away, and he looks at the other holder.",
+  "after.i11": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i11.why": "“Come in” shows that the innkeeper gives way.",
+  "after.i12": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i12.why": "Both of them fed the goats, and now both know it. So hunger did not bring them into the garden.",
+  "after.i13": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i13.why": "That is all she wanted; the salt was there.",
+  "after.i14": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i14.why": "“I wrote them” makes him the writer of the play.",
+  "after.i15": "How do things stand when the talk is over? Tap one. Then tap the check mark.",
+  "after.i15.why": "He was about to, and is stopped.",
+  "after.i16": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i16.why": "The eyes gave the other way away.",
+  "after.i17": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i17.why": "“From the front to the back” is much more than the “only a scratch” he began with.",
+  "after.i18": "How do things stand when the talk is over? Tap one. Then tap the check mark.",
+  "after.i18.why": "She puts her answer off, and she is willing to wait.",
+  "after.i19": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i19.why": "The armband is Lu’s answer.",
+  "after.i20": "How do things stand when the talk is over? Tap one. Then tap the check mark.",
+  "after.i20.why": "His answer shuts the door.",
+  "after.i21": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i21.why": "“She would say it” gives him away: the doctor has not said it.",
+  "after.i22": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i22.why": "“The one under your cup” tells them both where the book is.",
+  "after.i23": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i23.why": "The last two words are the promise.",
+  "after.i24": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i24.why": "Mr. Adu has called, so “Fine” no longer helps the child.",
+  "after.i25": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i25.why": "Whoever knows that the dog gets cold easily knows the dog.",
+  "after.i26": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i26.why": "First it was to be after supper, and now it is after breakfast.",
+  "after.i27": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i27.why": "“This morning” is the news: he was alive then.",
+  "after.i28": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i28.why": "No mouse carries off a board, so the thief must be bigger.",
+  "after.i29": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i29.why": "He does not sign blindly.",
+  "after.i30": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i30.why": "The foot was only a way to get his attention.",
+  "after.i31": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i31.why": "“Tomorrow at five” is a time to try out, not yet a yes.",
+  "after.i32": "What has changed when the talk is over? Tap one. Then tap the check mark.",
+  "after.i32.why": "He usually wants something; this time he does not.",
+  "dump.i1": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i1.why": "Her sister cannot have missed that.",
+  "dump.i2": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i2.why": "The captain knows his ship and its course.",
+  "dump.i3": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i3.why": "Nobody tells a boy his own name.",
+  "dump.i4": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i4.why": "The guard is news; that they are thieves is not.",
+  "dump.i5": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i5.why": "The patient has come to see the doctor; the pain is news to the doctor.",
+  "dump.i6": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i6.why": "Both were there; the sign is the news.",
+  "dump.i7": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i7.why": "The brother knows his own family.",
+  "dump.i8": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i8.why": "Both know what they teach.",
+  "dump.i9": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i9.why": "That is why she calls; the ceiling is news to him.",
+  "dump.i10": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i10.why": "Both planned it, and both are there.",
+  "dump.i11": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i11.why": "They both see that it is night.",
+  "dump.i12": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i12.why": "The team knows its own shirts.",
+  "dump.i13": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i13.why": "The partner has been there all week.",
+  "dump.i14": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i14.why": "Both of them know that they are married. Your mother at the door is the news.",
+  "dump.i15": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i15.why": "Nobody has to tell an astronaut that.",
+  "dump.i16": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i16.why": "The boy knows that he asked; that the bus does not run is news.",
+  "dump.i17": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i17.why": "The eleven guests are news, the kitchen is not.",
+  "dump.i18": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i18.why": "The cook knows who the queen is.",
+  "dump.i19": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i19.why": "Twins know such a thing about each other.",
+  "dump.i20": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i20.why": "The cook knows where he is and what he does; the lost flour is news.",
+  "dump.i21": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i21.why": "They are standing at the fence between them.",
+  "dump.i22": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i22.why": "The clerk works there and knows it.",
+  "dump.i23": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i23.why": "She can see that for herself.",
+  "dump.i24": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i24.why": "The password is news; the job is not.",
+  "dump.i25": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i25.why": "A baker does not need to hear it.",
+  "dump.i26": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i26.why": "The friend is there because of it.",
+  "dump.i27": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i27.why": "The letter is news to him; the two years are not news to the guard.",
+  "dump.i28": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i28.why": "They printed the poster themselves.",
+  "dump.i29": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i29.why": "Here the longest line is the news.",
+  "dump.i30": "Which line tells the listener only what the listener already knows? Tap one. Then tap the check mark.",
+  "dump.i30.why": "The lake is news to the owner; the trade is not."
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "title": "Studying the ocean",
+ "intro": "You are learning how four sciences study the sea together, and why the sea matters for the weather.",
+ "errors": {
+  "says-physics": {
+   "means": "You may take anything that moves for physics.",
+   "next": "Ask whether the question is about how water moves or warms."
+  },
+  "says-chemistry": {
+   "means": "You may take anything measured in a sample for chemistry.",
+   "next": "Ask whether the question is about what is dissolved."
+  },
+  "says-biology": {
+   "means": "The sea makes many people think of fish first.",
+   "next": "Ask whether it is about living things themselves."
+  },
+  "says-geology": {
+   "means": "You may take anything deep down for geology.",
+   "next": "Ask whether it is about the sea floor."
+  },
+  "skips-a-link": {
+   "means": "You may know both ends of the chain but not yet the middle.",
+   "next": "Ask what comes between the two."
+  },
+  "turns-the-cause-round": {
+   "means": "You may have taken the result for the cause.",
+   "next": "Ask which was there first."
+  },
+  "thinks-water-warms-fast": {
+   "means": "You may be picturing a puddle.",
+   "next": "Ask which needs more heat for one degree, water or land."
+  },
+  "takes-warm-water-for-rich": {
+   "means": "Tropical reefs are famous, so warm water seems full of life.",
+   "next": "Ask where the nutrients come from."
+  },
+  "misreads-the-size": {
+   "means": "The size of the sea is hard to picture.",
+   "next": "It covers 71 of 100 parts of the surface and holds 97 of 100 parts of the water."
+  }
+ },
+ "tasks": {
+  "one-scene-four-ways": {
+   "title": "One scene, four ways",
+   "materials": "a large sheet of paper and four colors",
+   "setup": "{s}",
+   "say": "Write one or two sentences for each of the four sciences before you look.\nCompare.\nPhysics: {p}.\nChemistry: {c}.\nBiology: {b}.\nGeology: {g}.\nDraw arrows: which leads to which?\nTake one arrow away. What would no longer happen?\nWrite one question that a single science cannot answer.",
+   "watch": [
+    {
+     "see": "If three corners are full and one is empty:",
+     "means": "The sea floor is often forgotten.",
+     "next": "Ask what sinks down and what lies there."
+    },
+    {
+     "see": "If all your arrows start at the living things:",
+     "means": "The chain begins with what drives it, such as wind, heat or rivers.",
+     "next": "Start there, then follow the food."
+    },
+    {
+     "see": "If you named the sciences but no causes:",
+     "means": "Each sentence needs a “because”.",
+     "next": "Say why this place differs from others."
+    },
+    {
+     "see": "When you find a link that is not in the list:",
+     "means": "It can count if you can give a reason.",
+     "next": "Say how a ship could test it."
+    }
+   ],
+   "values": {
+    "without living corals the reef is worn down and grows no more": "if the corals die, the reef is worn down. Bleached corals can recover when the water cools soon"
+   }
+  },
+  "coast-or-inland": {
+   "title": "Coast or inland?",
+   "materials": "paper, a pencil and, if you can get one, a table of monthly mean temperatures for your town",
+   "setup": "Two made-up towns at the same latitude, the same distance from the equator.\nTown A: {a}.\nTown B: {b}.",
+   "say": "Work out the gap between coldest and warmest month for each.\nWhich one lies by the sea? Check: {w}.\nExplain in three steps: what does the sea do in summer, what in winter, and why so slowly?\nSomebody explains it like this:\n“The sea is always warmer than the land.”\nWhat is wrong?\nIn which month would you expect the warmest day in each town?",
+   "watch": [
+    {
+     "see": "If you went by the warmer summer:",
+     "means": "The gap counts, not one month.",
+     "next": "Subtract the coldest month from the warmest."
+    },
+    {
+     "see": "If you wrote that water keeps the coast warm:",
+     "means": "That is so in winter, but in summer it keeps the coast cooler.",
+     "next": "Write one sentence for each season."
+    },
+    {
+     "see": "When you ask why some coasts still have cold winters:",
+     "means": "If the wind comes mostly from the land, the sea helps little.",
+     "next": "Find out which way the wind usually blows."
+    },
+    {
+     "see": "If you brought in height or cloud:",
+     "means": "Both matter too.",
+     "next": "Say how you would choose two towns for a fair comparison."
+    }
+   ],
+   "values": {
+    "coldest month 10 °C, warmest 17": "coldest month 10 °C, warmest month 17 °C",
+    "coldest month −2 °C, warmest 25": "coldest month −2 °C, warmest month 25 °C",
+    "coldest month −9 °C, warmest 22": "coldest month −9 °C, warmest month 22 °C",
+    "coldest month 4 °C, warmest 16": "coldest month 4 °C, warmest month 16 °C"
+   }
+  },
+  "which-branch": {
+   "title": "Which science?",
+   "about": "This checks that you can tell the four ocean sciences apart."
+  },
+  "what-follows-from-what": {
+   "title": "What follows from what?",
+   "about": "This checks that you can follow causes from one science to the next."
+  }
+ },
+ "lines": {
+  "branch": "Which branch does this question belong to first? Tap one. Then tap the check mark.",
+  "branch.p": "It asks how water moves, warms or carries waves.",
+  "branch.c": "It asks what is dissolved in the water.",
+  "branch.b": "It asks about living things.",
+  "branch.g": "It asks about the sea floor.",
+  "branch.r1": "Waves and wind.",
+  "branch.r2": "The path of a current.",
+  "branch.r3": "Heat in water.",
+  "branch.r4": "Tides are a motion of water.",
+  "branch.r5": "Sound is a wave in water.",
+  "branch.r6": "Sinking is a motion, driven by density.",
+  "branch.r7": "Drift with wind and currents.",
+  "branch.r8": "Dissolved salt.",
+  "branch.r9": "A dissolved gas.",
+  "branch.r10": "What a gas does once dissolved.",
+  "branch.r11": "Nitrate is a dissolved nutrient.",
+  "branch.r12": "A trace of a dissolved metal.",
+  "branch.r13": "Sodium and chloride, to begin with.",
+  "branch.r14": "Nearly all of it.",
+  "branch.r15": "Food of an animal.",
+  "branch.r16": "Counting living things.",
+  "branch.r17": "Behavior of animals.",
+  "branch.r18": "They lose the algae that live in them.",
+  "branch.r19": "Living things in the dark.",
+  "branch.r20": "Growth of living things.",
+  "branch.r21": "Animals, though on the bottom.",
+  "branch.r22": "The age of the sea floor.",
+  "branch.r23": "What has settled there.",
+  "branch.r24": "Shape and motion of the floor.",
+  "branch.r25": "Layers of sediment.",
+  "branch.r26": "An old volcano, mostly.",
+  "branch.r27": "The shape of the floor.",
+  "branch.r28": "The origin of a sediment.",
+  "chain.i1": "Wind pushes surface water away from a coast. What comes up in its place? Tap one. Then tap the check mark.",
+  "chain.i1.why": "This is called upwelling.",
+  "chain.i2": "Why do tiny algae grow so well where deep water wells up? Tap one. Then tap the check mark.",
+  "chain.i2.why": "Dead matter has sunk and been broken down below.",
+  "chain.i3": "Off Peru the wind that drives the upwelling dies down for months. What do the fishers notice? Tap one. Then tap the check mark.",
+  "chain.i3.why": "Less upwelling, fewer nutrients, fewer algae, less food.",
+  "chain.i4": "Put into order: fish, wind, nutrients, algae. Tap one. Then tap the check mark.",
+  "chain.i4.why": "Wind moves water, water carries nutrients, algae use them, fish eat along the chain.",
+  "chain.i5": "Which branch explains only the last step from algae to fish? Tap one. Then tap the check mark.",
+  "chain.i5.why": "Who eats whom is biology.",
+  "chain.i6": "The water of a tropical sea is clear and blue. What does it tell? Tap one. Then tap the check mark.",
+  "chain.i6.why": "Algae make water green and murky. Clear water is poor in them.",
+  "chain.i7": "San Francisco lies by the sea, another city at the same latitude far inland. Which has the larger gap between summer and winter? Tap one. Then tap the check mark.",
+  "chain.i7.why": "The sea warms and cools slowly.",
+  "chain.i8": "Equal heat goes into equal masses of water and rock. Which gets warmer? Tap one. Then tap the check mark.",
+  "chain.i8.why": "4,184 ÷ 790 is about 5.3.",
+  "chain.i9": "In which month is a northern sea usually warmest at its surface? Tap one. Then tap the check mark.",
+  "chain.i9.why": "It goes on taking in heat after the longest day.",
+  "chain.i10": "Why does the sea warm more slowly than land, apart from needing more heat per kilogram? Tap one. Then tap the check mark.",
+  "chain.i10.why": "On land only a thin layer warms in a day.",
+  "chain.i11": "The air grows warmer over decades. Why does the sea lag behind? Tap one. Then tap the check mark.",
+  "chain.i11.why": "Large mass, much heat for each degree.",
+  "chain.i12": "Out of 100 liters of water on Earth, how many are in the ocean? Tap one. Then tap the check mark.",
+  "chain.i12.why": "71 is the share of the surface.",
+  "chain.i13": "The ocean is 3.7 km deep on average. How thin is that beside the Earth's radius of 6,371 km? Tap one. Then tap the check mark.",
+  "chain.i13.why": "3.7 ÷ 6,371 is about 0.0006: like a film of water on a ball.",
+  "chain.i14": "A survey finds shells of tiny algae in deep mud. What has geology learned from biology? Tap one. Then tap the check mark.",
+  "chain.i14.why": "The shells sank and were buried.",
+  "chain.i15": "A drill core shows more dust from land in one layer. What might it say about the past? Tap one. Then tap the check mark.",
+  "chain.i15.why": "Wind carries dust out to sea. So mud tells of climate.",
+  "chain.i16": "Carbon dioxide dissolves in the sea. Who should study what it does to shells? Tap one. Then tap the check mark.",
+  "chain.i16.why": "The water changes, and living things build shells in it.",
+  "chain.i17": "The same net, used in the same way, brings few fish in summer and many in winter. What should be looked at first? Tap one. Then tap the check mark.",
+  "chain.i17.why": "Fish follow food and water.",
+  "chain.i18": "River water full of fertilizer reaches a bay. Algae bloom, die and rot. What becomes scarce? Tap one. Then tap the check mark.",
+  "chain.i18.why": "Rotting uses up oxygen.",
+  "chain.i19": "And what do the fish of that bay do? Tap one. Then tap the check mark.",
+  "chain.i19.why": "That is why such a place is called a dead zone.",
+  "chain.i20": "A sea of ice melts in a warmer summer. The water is now darker than the ice was. What follows? Tap one. Then tap the check mark.",
+  "chain.i20.why": "And so it warms further.",
+  "chain.i21": "A class wants to know why a beach loses sand every winter. What do they need? Tap one. Then tap the check mark.",
+  "chain.i21.why": "Physics and geology meet here.",
+  "chain.i22": "A ship measures only temperature, all the way down. Which question can it answer? Tap one. Then tap the check mark.",
+  "chain.i22.why": "Oxygen and life need instruments of their own.",
+  "chain.i23": "Somebody says that oceanography is the study of sea animals. What is missing? Tap one. Then tap the check mark.",
+  "chain.i23.why": "Marine biology is one branch of four.",
+  "chain.i24": "Why do many good fishing grounds lie along coasts with cold water? Tap one. Then tap the check mark.",
+  "chain.i24.why": "Cold at the surface is a sign of upwelling.",
+  "branch.r29": "Phosphate is a dissolved nutrient.",
+  "branch.r30": "Mixing is a motion of water."
+ }
+}

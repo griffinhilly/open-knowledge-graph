@@ -24,30 +24,39 @@ status: validated
 # Thermal Energy Transfer: Conduction, Convection, and Radiation
 
 ## Core Idea
-Thermal energy moves from hotter regions to cooler regions through three mechanisms. Conduction transfers heat through direct contact between particles — like a metal spoon getting hot in soup. Convection transfers heat through the movement of fluids (liquids or gases) — like warm air rising from a heater. Radiation transfers heat through electromagnetic waves — like the warmth you feel from the Sun. All three can occur simultaneously.
+Heat goes from the warmer thing to the cooler one. It can go by touch, which is conduction, as in a spoon in soup. It can go by flow, which is convection, as in warm air that rises. It can go by waves, which is radiation, as in sunlight, and needs nothing in between. Often all three work together.
 
 ## How It's Best Learned
-Stand a metal spoon in a mug of warm tap water, not hot, and after a minute feel the handle (conduction). Put a drop of food coloring in a clear plastic cup of warm tap water and another in one of cold water, and compare; nothing is heated (convection). Hold your hand about a foot from a lamp that is on, or stand in a patch of sunlight with your back to the sun; never touch the bulb (radiation). Compare how different materials conduct heat at different rates.
+Do these steps alone or with a partner.
+
+1. Touch: stand a metal spoon and a plastic spoon in a mug of lukewarm tap water. After a minute, compare the handles.
+2. Flow: put a drop of food coloring in a clear plastic cup of lukewarm water and one in cold water. Look and do not stir. In the warmer cup it spreads faster, partly because the water moves.
+3. Waves: let sunlight from a window fall on the back of your hand, then hold cardboard between. Never look at the sun. The warmth goes at once, so it came as waves.
+4. For each, say what touches, what flows and what crosses a gap.
+5. If you are stuck, ask whether it would still work with nothing at all in between.
+
+Heat no water for this, and wipe up spills.
 
 ## Common Misconceptions
-- Heat only travels by one method at a time. (In most real situations, two or three methods operate simultaneously. A campfire heats you by radiation and heats the air by convection.)
-- Convection works in solids. (Convection requires fluid flow — it only occurs in liquids and gases, not in solids.)
-- Radiation requires a medium to travel through. (Radiation travels through empty space — this is how the Sun's energy reaches Earth across the vacuum of space.)
-- Cold flows into warm objects. (Heat always flows from hot to cold. A cold drink does not "send cold" into your hand — your hand sends heat into the drink.)
+- “Heat rises.” Warmed air and warmed water rise, but in an iron bar energy runs every way.
+- “Cold moves into your hand.” Your hand loses energy to the cooler thing.
+- It is easy to believe that a blanket makes warmth. It slows the loss of your own.
+- “Waves need air.” They cross empty space from the sun.
+- “Only one way is at work at a time.” Around a campfire you find all three.
 
 ## Questions
 
 ```yaml
-- question: "How does the Sun's heat reach Earth?"
+- question: "Between the sun and Earth there is almost nothing. How does the energy get here?"
   type: multiple-choice
-  options: ["Conduction through space", "Convection through space", "Radiation through space", "All three equally"]
+  options: ["Warm gas streams across", "The particles in between pass it on", "As waves, which need nothing in between", "The cold of space draws it out"]
   answer: 2
-  explanation: "Space is a vacuum with no matter for conduction or convection. The Sun's energy reaches Earth as electromagnetic radiation, which does not need a medium."
+  explanation: "Flow and touch both need stuff, and cold draws nothing. Light and infrared cross empty space."
 
-- question: "When you stir hot soup with a metal spoon, heat reaches your hand through conduction."
+- question: "Heat runs up a metal spoon because hot metal particles climb up the handle."
   type: true-false
-  answer: true
-  explanation: "Heat transfers through the metal spoon by conduction — vibrating particles in the hot end pass energy to neighboring particles, working up the spoon to your hand."
+  answer: false
+  explanation: "The particles stay where they are and pass their shaking on to their neighbors. That is conduction."
 
 - question: "Why does warm air rise above a heater?"
   type: short-answer
@@ -56,12 +65,24 @@ Stand a metal spoon in a mug of warm tap water, not hot, and after a minute feel
 ```
 
 ## Explainer
-Heat always flows from warmer regions to cooler ones — never the other way around. But how does it get there? Nature has three different mechanisms, each with its own way of transferring thermal energy.
+A warm mug stands in a cool room. Where does its energy go, and how?
 
-**Conduction** is heat transfer through direct contact. When you touch a hot pan, the rapidly vibrating metal atoms collide with the atoms in your skin, transferring kinetic energy. Metals are excellent conductors because their electrons can move freely and carry energy quickly. Materials like wood, plastic, and air are poor conductors (good **insulators**), which is why pot handles are often made of plastic and winter jackets trap air to keep you warm.
+One rule gives the direction. Left alone, heat goes from the warmer thing to the cooler one.
 
-**Convection** is heat transfer through the movement of fluids — liquids or gases. When a heater warms the air near the floor, that air expands, becomes less dense, and rises. Cooler, denser air flows in to take its place, gets heated, and rises too. This creates a circular flow called a **convection current**. Convection is why the upper floors of a house are warmer, why ocean currents circulate heat around the globe, and why boiling water churns with rolling motion.
+**Conduction** goes by touch. Fast-shaking particles bump their neighbors, and the stuff stays where it is. Metals are quick, because some of their electrons are free to move. Wood, plastic and still air are slow.
 
-**Radiation** is heat transfer through electromagnetic waves, and it is fundamentally different from the other two because it requires no matter at all. Every warm object emits infrared radiation — the hotter it is, the more it emits. This is how the Sun heats Earth across 150 million kilometers of empty space. You feel radiation when you stand near a campfire; the heat on your face arrives as invisible infrared waves traveling at the speed of light, not through heated air.
+**Convection** happens only in liquids and gases, which together are called fluids. A warmed fluid expands and becomes less dense. The denser fluid around it pushes it up. Cooler fluid flows in, and a circle forms.
 
-In most real-world situations, all three mechanisms work together. A pot of water on a stove illustrates this beautifully. The stove flame heats the bottom of the pot by radiation and conduction. Heat conducts through the metal pot to the water. The heated water at the bottom becomes less dense and rises, creating convection currents that distribute heat throughout the pot. Meanwhile, the pot radiates infrared heat into the kitchen air. Understanding which mechanism dominates in a given situation is key to designing everything from insulated buildings to spacecraft thermal protection systems.
+**Radiation** goes by waves. Every thing sends them out, warmer things more. Most of these waves are **infrared**, which we cannot see. They need nothing in between.
+
+**Worked example.** A bottle with a double wall keeps tea warm.
+
+1. Touch: the gap between the walls is almost empty, so hardly any particles pass energy on.
+2. Flow: nothing in the gap can circle, and the stopper keeps warm air in.
+3. Waves: the shiny walls send most of them back.
+
+What is left? The stopper and the neck still conduct a little, so the tea cools in the end.
+
+To stop heat, ask first which way it takes.
+
+The same bottle keeps ice water cold, since it slows heat in both directions.

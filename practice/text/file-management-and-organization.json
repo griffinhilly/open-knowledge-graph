@@ -1,0 +1,222 @@
+{
+ "title": "Organizing your files",
+ "intro": "You are learning to give each file a home where you would look for it first.",
+ "errors": {
+  "afraid-of-moving": {
+   "means": "You may think a harmless step loses something.",
+   "next": "Ask whether the file is still there afterwards, and where."
+  },
+  "skips-the-look": {
+   "means": "You may not see that you need to look first.",
+   "next": "Ask how you know what is in it."
+  },
+  "deletes-too-fast": {
+   "means": "You may be calling a step that loses something harmless.",
+   "next": "Ask where the second copy is, and whether you have opened it."
+  },
+  "any-place-will-do": {
+   "means": "You may be taking the first folder that is not wrong.",
+   "next": "Ask where you would look first in a year."
+  },
+  "makes-a-box-for-everything": {
+   "means": "You may be making a folder for one file, or one called Misc.",
+   "next": "Ask what else will go into it."
+  },
+  "sorts-by-kind-only": {
+   "means": "You may be sorting by kind of file instead of by topic.",
+   "next": "Ask what you will need together."
+  }
+ },
+ "tasks": {
+  "harmless-look-or-lost": {
+   "title": "Harmless, look first or lost?",
+   "about": "This checks that you can tell which clean-up steps can lose something."
+  },
+  "where-is-its-home": {
+   "title": "Where is its home?",
+   "about": "This checks that you can choose a home for a file and judge a folder tree."
+  },
+  "a-tree-of-slips": {
+   "title": "A tree of slips",
+   "materials": "about 15 small slips of paper, a pencil",
+   "setup": "For: {w}\nWrite each file on its own slip:\n{f}\nAdd more until you have 12 to 15.",
+   "say": "Lay the slips in groups and name each group. That is a folder. Split a group too big to look over. Join a single slip to another group. Now find these with your finger:\n{q}\nA partner can search while you stay silent. Alone, try them again later. Where did you go wrong first? Rename or move. What question sorts your top folders?",
+   "watch": [
+    {
+     "see": "If you group by kind, such as photos and texts:",
+     "means": "It works until you need one whole topic.",
+     "next": "Test it with all that a new person needs."
+    },
+    {
+     "see": "If you make a heap called “Other”:",
+     "means": "One small one is fine.",
+     "next": "When it grows, look for a group inside it."
+    },
+    {
+     "see": "If one slip fits into two groups:",
+     "means": "That is normal.",
+     "next": "Make a rule and write it down, such as for receipts."
+    },
+    {
+     "see": "If your tree differs from a friend’s:",
+     "means": "There is no single right tree.",
+     "next": "Test whether you find it at the first try."
+    }
+   ],
+   "values": {
+    "somebody who plays in a band": "somebody who plays in a band",
+    "song texts, two recordings, a list of who has which drum, a poster, dates of concerts, a photo of the band, a receipt for strings, notes from a rehearsal": "song texts, two recordings, a list of who has which drum, a poster, concert dates, a band photo, a receipt for strings, rehearsal notes",
+    "the poster of the last concert; all that the new singer needs; the receipt": "the last concert’s poster, all the new singer needs and the receipt",
+    "somebody who cares for a garden with neighbors": "somebody who cares for a garden with neighbors",
+    "a plan of the beds, a watering list, photos from May and June, a list of seeds, a letter to the town, a recipe for soup, a receipt for a hose, minutes of a meeting": "a plan of the beds, a watering list, photos from May and June, a seed list, a letter to the town, a soup recipe, a receipt for a hose, meeting notes",
+    "who waters on Sunday; what stood in the letter; all from June": "who waters on Sunday, what the letter said and everything from June",
+    "somebody who does a school project on bridges": "somebody who does a school project on bridges",
+    "a first and a second draft, five photos, a list of books, a drawing, a film, notes from a talk with an engineer, the task, a feedback sheet": "a first and second draft, five photos, a book list, a drawing, a film, notes from talking with an engineer, the task, a feedback sheet",
+    "the newest draft; the source of a photo; what the teacher asked for": "the newest draft, the source of a photo and what the teacher asked for",
+    "somebody who collects family recipes": "somebody who collects family recipes",
+    "cakes, soups, a scan of an old card, a recording of a grandmother, photos of dishes, a shopping list, a menu for a feast, a list of who is allergic to what": "cake and soup recipes, a scan of an old card, a recording of a grandmother, dish photos, a shopping list, a feast menu, an allergy list",
+    "the soup from the old card; the allergy list, fast; everything for the feast": "the soup from the old card, the allergy list fast and everything for the feast"
+   }
+  },
+  "two-questions-on-one-level": {
+   "title": "Two questions on one level",
+   "materials": "paper, a pencil",
+   "setup": "Top folders: {t}\nFile: {a}",
+   "say": "In how many of the four could the file lie? Say why for each. Which question does each folder answer? Compare: {m}. Choose one question and make four folders that all answer it. Put the file in again. Is there only one place now? Find a file with two places in your new tree. What rule would settle it?",
+   "watch": [
+    {
+     "see": "If you say to put a copy in each:",
+     "means": "Then a change in one is missing in the others.",
+     "next": "Ask which copy will count next month."
+    },
+    {
+     "see": "If your new tree still has a clash:",
+     "means": "That happens in every tree.",
+     "next": "Add a rule, not a folder."
+    },
+    {
+     "see": "If you keep a folder called “Important”:",
+     "means": "What is important changes from week to week.",
+     "next": "Ask where a file goes once it stops being important."
+    },
+    {
+     "see": "If you find that both questions are useful:",
+     "means": "Put one on top and the other one level below.",
+     "next": "Try both orders and say which you would remember."
+    }
+   ],
+   "values": {
+    "School, 2026, Photos, Important": "School, 2026, Photos, Important",
+    "a photo from a school trip in 2026": "a photo from a school trip in 2026",
+    "topic, year, kind, rank": "topic, year, kind and rank",
+    "Math, Homework, Tests, History": "Math, Homework, Tests, History",
+    "a history test": "a history test",
+    "subject and kind": "subject and kind",
+    "Trips, Summer, From Dad, Films": "Trips, Summer, From Dad, Films",
+    "a film that Dad made on a summer trip": "a film that Dad made on a summer trip",
+    "topic, season, person, kind": "topic, season, person and kind",
+    "Recipes, To do, Grandma, Christmas": "Recipes, To do, Grandma, Christmas",
+    "Grandma’s recipe for a feast that you still want to try": "Grandma’s recipe for a feast, which you still want to try",
+    "kind, state, person, occasion": "kind, state, person and occasion"
+   }
+  }
+ },
+ "lines": {
+  "step": "You are cleaning up your own folders. What is this step? Tap one. Then tap the check mark.",
+  "step.h": "Every file is still there afterwards.",
+  "step.c": "The name or date alone does not say enough.",
+  "step.l": "Nothing brings it back unless there is another copy.",
+  "step.w1": "Moving changes the place, not the text.",
+  "step.w2": "An empty folder takes nothing away.",
+  "step.w3": "Copying leaves the first photos where they are.",
+  "step.w4": "The name is new, and the content is the same.",
+  "step.w5": "The project only stands farther away.",
+  "step.w6": "Sorting changes what you see, not the files.",
+  "step.w7": "The three folders just lie one level deeper.",
+  "step.w8": "Searching only shows the files.",
+  "step.w9": "Reading changes nothing in it.",
+  "step.w10": "The photo lies one level deeper and is still there.",
+  "step.w11": "The files inside do not change.",
+  "step.w12": "The (1) only says the name was taken, so it may be newer.",
+  "step.w13": "The word “old” is only what somebody once thought.",
+  "step.w14": "Find out what it is and whether something needs it.",
+  "step.w15": "One may be sharper or larger.",
+  "step.w16": "The copy may hold changes that the project lacks.",
+  "step.w17": "Age does not say whether you need it.",
+  "step.w18": "Some files are needed after a long time.",
+  "step.w19": "Your friend does not know what is in them.",
+  "step.w20": "They are not yours, so ask your brother.",
+  "step.w21": "Look at a few pairs before you trust the list.",
+  "step.w22": "Open the one on the drive before you decide.",
+  "step.w23": "The trash was the recording’s last place.",
+  "step.w24": "The new content has taken the place of the old.",
+  "step.w25": "A folder goes with all that is in it.",
+  "step.w26": "“Replace” writes over the first file.",
+  "step.w27": "To wipe means to delete everything.",
+  "step.w28": "The cut page was only in the clipboard, which was overwritten.",
+  "step.w29": "The fine detail is not in the preview.",
+  "step.w30": "The layers are gone, and only the look is left.",
+  "step.w31": "You can still read it, but no program can calculate with it.",
+  "step.w32": "The two names went with the older list.",
+  "home.i1": "Where would you look first in a year? Tap one. Then tap the check mark.",
+  "home.i1.why": "It is the most exact folder that fits.",
+  "home.i2": "What is the trouble? Tap one. Then tap the check mark.",
+  "home.i2.why": "Sorting by kind tears apart what belongs together.",
+  "home.i3": "Which tree helps most? Tap one. Then tap the check mark.",
+  "home.i3.why": "What you need together lies together.",
+  "home.i4": "Why is it hard to file a school photo from 2026? Tap one. Then tap the check mark.",
+  "home.i4.why": "Subject, year, kind and rank are four different questions on one level.",
+  "home.i5": "What would you change? Tap one. Then tap the check mark.",
+  "home.i5.why": "Seven steps for one file is too many when good names would do.",
+  "home.i6": "What does that show? Tap one. Then tap the check mark.",
+  "home.i6.why": "Look inside and make folders for the three groups that come up most.",
+  "home.i7": "You always need one month’s plan and poster together. Which folders? Tap one. Then tap the check mark.",
+  "home.i7.why": "What you use together decides.",
+  "home.i8": "For that day, which folder is handy? Tap one. Then tap the check mark.",
+  "home.i8.why": "Another use asks for another order, and no tree suits everything.",
+  "home.i9": "The shop wants the receipt if the bicycle breaks. Where is it? Tap one. Then tap the check mark.",
+  "home.i9.why": "Both places can be right if you do it the same way each time.",
+  "home.i10": "Is it worth it? Tap one. Then tap the check mark.",
+  "home.i10.why": "Make folders when a list gets too long to look over.",
+  "home.i11": "What helps first? Tap one. Then tap the check mark.",
+  "home.i11.why": "Make a few groups that you would name yourself, such as soup or bread.",
+  "home.i12": "What does Mara lack? Tap one. Then tap the check mark.",
+  "home.i12.why": "Search finds a file by its words, not what belongs to a project.",
+  "home.i13": "What is fastest? Tap one. Then tap the check mark.",
+  "home.i13.why": "Order and search help each other.",
+  "home.i14": "Where does it go? Tap one. Then tap the check mark.",
+  "home.i14.why": "It is out of the way and can still be found.",
+  "home.i15": "What is wrong with this home? Tap one. Then tap the check mark.",
+  "home.i15.why": "Use the place that your school gives you.",
+  "home.i16": "What is the trouble? Tap one. Then tap the check mark.",
+  "home.i16.why": "Choose one word and put the four together.",
+  "home.i17": "The laptop breaks. What about the essay? Tap one. Then tap the check mark.",
+  "home.i17.why": "A copy of a folder holds only what is in it.",
+  "home.i18": "What would help more than new folders? Tap one. Then tap the check mark.",
+  "home.i18.why": "A folder says roughly what is inside, and the name says which file.",
+  "home.i19": "Which of them is only a view, not a home? Tap one. Then tap the check mark.",
+  "home.i19.why": "“Recents” lists what you opened lately, and tomorrow the list differs.",
+  "home.i20": "What should they do? Tap one. Then tap the check mark.",
+  "home.i20.why": "A rule that both know is better than the finest tree.",
+  "home.i21": "The test is on history. Where does it belong? Tap one. Then tap the check mark.",
+  "home.i21.why": "Math and History sort by subject, while Test sorts by kind.",
+  "home.i22": "Where would you begin? Tap one. Then tap the check mark.",
+  "home.i22.why": "You gain something there from the first day.",
+  "home.i23": "You look for a poem and have forgotten the year. What now? Tap one. Then tap the check mark.",
+  "home.i23.why": "Sorting by year first helps only if you remember the year.",
+  "home.i24": "How many top folders do you open? Tap one. Then tap the check mark.",
+  "home.i24.why": "You remember what something was more easily than when it was.",
+  "home.i25": "What does that rule prevent? Tap one. Then tap the check mark.",
+  "home.i25.why": "Today you know what scan7 is, and in a month you do not.",
+  "home.i26": "Does it belong there? Tap one. Then tap the check mark.",
+  "home.i26.why": "Ask where you would look first for the song.",
+  "home.i27": "You do not know which one is newer. What do you choose? Tap one. Then tap the check mark.",
+  "home.i27.why": "After “Replace” there is nothing left to compare.",
+  "home.i28": "Do you need a folder for each year? Tap one. Then tap the check mark.",
+  "home.i28.why": "Good names can take the place of folders.",
+  "home.i29": "What is likely to go wrong? Tap one. Then tap the check mark.",
+  "home.i29.why": "What is obvious to you may not be to your friend, so ask.",
+  "home.i30": "What does this tree give you? Tap one. Then tap the check mark.",
+  "home.i30.why": "A level that sorts nothing can go."
+ }
+}

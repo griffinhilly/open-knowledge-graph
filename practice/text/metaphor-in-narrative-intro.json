@@ -1,0 +1,216 @@
+{
+ "title": "Metaphor in stories",
+ "intro": "You are learning to notice a metaphor, which speaks of one thing as if it were another. You also learn to tell what the picture carries over.",
+ "errors": {
+  "like-means-simile": {
+   "means": "The rule “look for like” is simple and often works, but it can mislead you.",
+   "next": "Ask whether two unlike things are compared. Leave out “like” and see what is left."
+  },
+  "misses-the-hidden-picture": {
+   "means": "The picture may stand in a verb, or be so common that you passed over it.",
+   "next": "Could it happen exactly as it is said?"
+  },
+  "odd-means-metaphor": {
+   "means": "You may be going by a feeling that the sentence is strange or lovely.",
+   "next": "Can it be true word for word in this story?"
+  },
+  "simile-metaphor-swap": {
+   "means": "Both compare, so they are easy to mix up.",
+   "next": "Is the comparison said openly, or is one thing simply called the other?"
+  },
+  "true-but-not-here": {
+   "means": "You may be thinking of the thing and not of the passage.",
+   "next": "Read which words after the picture go on with it."
+  },
+  "takes-it-literally": {
+   "means": "You may have lost sight of what is being talked about.",
+   "next": "Ask who or what is meant. Would that be possible?"
+  }
+ },
+ "tasks": {
+  "metaphor-simile-or-plain": {
+   "title": "Metaphor, simile or plain?",
+   "about": "This checks that you can tell a metaphor from a simile and from a plain sentence."
+  },
+  "what-the-picture-carries": {
+   "title": "What does the picture carry?",
+   "about": "This checks that you can find the likeness that a passage uses."
+  },
+  "stretch-it-till-it-breaks": {
+   "title": "Stretch it till it breaks",
+   "materials": "paper with two columns: “it fits” and “it does not fit”",
+   "setup": "A common metaphor:\n{m}",
+   "say": "In the left column, write at least four things that fit. For a start:\n{f}\nIn the right column, write at least three that do not fit. One idea:\n{x}\nCircle the point where the picture leads you wrong. What would somebody do who takes it too seriously?\nFind another picture that gets right what this one gets wrong.\nComplete this: “… is a …, as long as you mean … But …”\nIf you have a partner, one defends the old picture and one the new.",
+   "watch": [
+    {
+     "see": "If your right column stays empty:",
+     "means": "The picture is so common that it is hard to see.",
+     "next": "Take it at its word and ask what would have to be there, such as a ticket or a wound."
+    },
+    {
+     "see": "If you throw the metaphor out because it breaks:",
+     "means": "Every metaphor breaks somewhere.",
+     "next": "Find what it is still good for."
+    },
+    {
+     "see": "If your new picture says the same as the old:",
+     "means": "It may come from the same corner.",
+     "next": "Choose something from a kitchen, a garden or a game."
+    },
+    {
+     "see": "If you notice that people talk like this without thinking:",
+     "means": "You are right: “spend time” and “win an argument” are examples.",
+     "next": "Listen for three more today."
+    }
+   ],
+   "values": {
+    "Life is a journey": "“Life is a journey.”",
+    "on a journey you know the destination and can go back": "“On a journey you know the destination and can go back.”",
+    "there are crossroads, companions, detours": "“There are crossroads, companions, detours.”",
+    "The brain is a computer": "“The brain is a computer.”",
+    "nobody has to eat, sleep or be glad to keep a computer running": "“Nobody has to eat, sleep or be glad to keep a computer running.”",
+    "both store things and work things out": "“Both store things and work things out.”",
+    "Time is money": "“Time is money.”",
+    "you cannot save it up for next year, and nobody can pay it back": "“You cannot save it up for next year, and nobody can pay it back.”",
+    "you can spend it, waste it, give it to somebody": "“You can spend it, waste it, give it to somebody.”",
+    "An argument is a fight": "“An argument is a fight.”",
+    "after a good argument both can know more than before": "“After a good argument both can know more than before.”",
+    "there are attack and defense, winners and losers": "“There are attack and defense, winners and losers.”"
+   }
+  },
+  "two-pictures-one-moment": {
+   "title": "Two pictures, one moment",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The moment:\n{s}",
+   "say": "Write four sentences with this picture:\n{a}\nLet it run through: at least three words come from it, and one is a verb. Do not use “like” or “as”.\nNow write the same moment with this picture:\n{b}\nCompare them. What is hopeful, dangerous or funny in one and not the other?\nWhich would you put into a story, and what would happen next?\nRead both aloud. A partner can say what will happen after each one.",
+   "watch": [
+    {
+     "see": "If a net, a ship and a fire all turn up in one text:",
+     "means": "Mixed pictures get in each other’s way.",
+     "next": "Choose one and strike the words from the others."
+    },
+    {
+     "see": "If you explain the picture, as in “that means she was nervous”:",
+     "means": "The picture has already said it.",
+     "next": "Strike the explanation and read it again."
+    },
+    {
+     "see": "If only your first sentence has the picture:",
+     "means": "The picture has stopped there.",
+     "next": "Ask what else belongs to the picture: a floor, a sound or a person."
+    },
+    {
+     "see": "If both versions feel the same:",
+     "means": "The verbs may be the same.",
+     "next": "Change the verbs first."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind.w1": "A room is not a beehive; no word says that it is compared.",
+  "kind.w2": "News has no wings; the picture sits in the verb.",
+  "kind.w3": "Nobody has a stone in the chest.",
+  "kind.w4": "Words do not cut skin.",
+  "kind.w5": "The moon has no lantern; its light is called one.",
+  "kind.w6": "He is called a part of a car.",
+  "kind.w7": "A road does not move; the verb brings in the snake.",
+  "kind.w8": "No wall can stand there; the distance is meant.",
+  "kind.w9": "A bus has no lungs and no life.",
+  "kind.w10": "An exam is not made of rock.",
+  "kind.w11": "Grief is no guest; it is spoken of as one.",
+  "kind.w12": "A city has no eyes.",
+  "kind.w13": "Lake and table are compared with “as.”",
+  "kind.w14": "A boy and a wolf are compared with “like.”",
+  "kind.w15": "A sound and a door are compared with “like.”",
+  "kind.w16": "Clouds and sheets are compared with “like.”",
+  "kind.w17": "Hands and a fish are compared with “than.”",
+  "kind.w18": "A crowd and a zipper are compared with “as if.”",
+  "kind.w19": "Secret and coin are compared with “like”.",
+  "kind.w20": "A person and a shoe are compared with “as.”",
+  "kind.w21": "A voice and gravel are compared with “like.”",
+  "kind.w22": "A train and a day are compared with “as.”",
+  "kind.w23": "Thoughts and chickens are compared with “like.”",
+  "kind.w24": "Snow and boots are compared with “like.”",
+  "kind.w25": "Two people are really alike; nothing is spoken of in a picture.",
+  "kind.w26": "The word “like” is a verb here and means to enjoy.",
+  "kind.w27": "The word “as” names the job he really had.",
+  "kind.w28": "Nothing stands for something else; it can be exactly so.",
+  "kind.w29": "The wall is a real wall, made of stone.",
+  "kind.w30": "The word “as” means while here.",
+  "kind.w31": "Two people measured against each other, word for word.",
+  "kind.w32": "Odd, but parrots do say such things.",
+  "kind.w33": "The word “like” introduces an example here.",
+  "kind.w34": "There are many of them, but they can really be there.",
+  "kind.w35": "The color can really be seen.",
+  "kind.w36": "The word “than” compares two real lengths of time.",
+  "kind": "How is this sentence meant? Tap one. Then tap the check mark.",
+  "kind.m": "Two unlike things are joined, and no word says that it is a comparison.",
+  "kind.s": "Two unlike things are compared openly, with “like”, “as” or “than”.",
+  "kind.p": "It can be true word for word, or it compares things of one kind.",
+  "share.i1": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i1.why": "Street and river both take you along, “whether you want to or not”.",
+  "share.i2": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i2.why": "The phrase “opens, answers, and closes again” fits the man and the book.",
+  "share.i3": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i3.why": "“Nobody was allowed to touch” is the rule in both places.",
+  "share.i4": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i4.why": "He is against the bridge as soon as the mayor has come, so he turns as the wind blows.",
+  "share.i5": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i5.why": "The phrase “only a little left” fits the patience and the candle.",
+  "share.i6": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i6.why": "Behind the glass the mouths move, but no sound gets through.",
+  "share.i7": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i7.why": "The suitcase “wants to go the other way”, as if it had a donkey’s will.",
+  "share.i8": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i8.why": "“Comes in, tired, and ties up” makes ships of the family.",
+  "share.i9": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i9.why": "“As big as a house” shows how much it has grown on the way.",
+  "share.i10": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i10.why": "Uncle and umbrella both open “only when things go badly”.",
+  "share.i11": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i11.why": "The big ones swim through and the small ones go unnoticed, so almost nobody is caught.",
+  "share.i12": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i12.why": "For each page that is finished, two more appear, like the heads.",
+  "share.i13": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i13.why": "The words “stay in it” and “run through” sort big things from names.",
+  "share.i14": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i14.why": "The phrase “everything hurt” fits the feet and the day.",
+  "share.i15": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i15.why": "“The crack was still there” says that nothing was mended.",
+  "share.i16": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i16.why": "Many singers breathe in together, as one body does.",
+  "share.i17": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i17.why": "“Always the same spot” fits the bird and the ringing.",
+  "share.i18": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i18.why": "Ice melts by noon, and the friendship would end just as soon.",
+  "share.i19": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i19.why": "The librarian chooses “exactly one book” for you, as one chooses a medicine.",
+  "share.i20": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i20.why": "The debt “barked” at night, so that was when it gave him no peace.",
+  "share.i21": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i21.why": "The phrase “nobody could find it” fits a drawer in a mess and a team without order.",
+  "share.i22": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i22.why": "Without stations a train does not stop, and nobody can get off.",
+  "share.i23": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i23.why": "“At six he switches it off” ties the smile to the opening hours.",
+  "share.i24": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i24.why": "Whoever gets between two blades is cut, and so it is with the sisters.",
+  "share.i25": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i25.why": "One small wheel is gone, and then the whole watch stands still.",
+  "share.i26": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i26.why": "The more a cat is called, the farther it may go, and so did sleep.",
+  "share.i27": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i27.why": "The phrase “until you need it” fits the tire and the advice.",
+  "share.i28": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i28.why": "The phrase “got off where we had got on” says that they only went round.",
+  "share.i29": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i29.why": "“Ten minutes later” all was over, the rain and the anger.",
+  "share.i30": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i30.why": "After the last match there is no other, so nobody wants to waste it.",
+  "share.i31": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i31.why": "His back was bent, so he had the shape of the mark.",
+  "share.i32": "Which likeness do the words of the passage bring out? Tap one. Then tap the check mark.",
+  "share.i32.why": "“Until the boat came” tells that the waiting was tense and then ended."
+ }
+}

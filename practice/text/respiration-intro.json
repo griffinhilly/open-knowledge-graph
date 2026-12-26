@@ -1,0 +1,216 @@
+{
+ "title": "Cellular respiration",
+ "intro": "You are learning how cells take sugar apart with oxygen to make its energy usable. This is called cellular respiration, and it is not the same as breathing.",
+ "errors": {
+  "mixes-up-breathing-and-respiration": {
+   "means": "You may be mixing up moving air with the work of the cells, since books call both respiration.",
+   "next": "Ask whether air is moved or sugar is taken apart."
+  },
+  "mixes-up-with-photosynthesis": {
+   "means": "You may be turning round building sugar and using it, since the two lines look alike.",
+   "next": "Ask whether light goes in or energy comes out."
+  },
+  "thinks-plants-do-not": {
+   "means": "You may think plants do not respire, since they are known for making oxygen.",
+   "next": "Ask how a root in the dark gets energy."
+  },
+  "thinks-energy-is-made": {
+   "means": "Daily talk says that energy is made or used up.",
+   "next": "Ask where it was before and where it is afterwards."
+  },
+  "loses-atoms": {
+   "means": "Matter may seem to vanish or appear, since gases cannot be seen.",
+   "next": "Count the carbon on both sides."
+  },
+  "slips-in-the-numbers": {
+   "means": "A count has slipped, perhaps by missing the number in front.",
+   "next": "Remember that the number in front counts for the whole molecule."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or a word may be new to you.",
+   "next": "Say in one sentence what makes something belong to each group."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "air-cells-or-light": {
+   "title": "Air, cells or light?",
+   "about": "This checks that you can tell breathing, cellular respiration and photosynthesis apart."
+  },
+  "count-it-and-reason": {
+   "title": "Count it and reason",
+   "about": "This checks that you can count atoms, follow energy and find a wrong step."
+  },
+  "build-it-and-count": {
+   "title": "Build it and count",
+   "materials": "paper in three colors, or three signs C, H and O, and a pencil",
+   "setup": "Sugars to take apart: {n}.\nOne sugar is 6 C, 12 H and 6 O. One oxygen molecule is two O.",
+   "say": "1. Lay out the sugar and enough oxygen. Find how much by trying.\n2. Rebuild all into carbon dioxide (one C, two O) and water (two H, one O).\n3. Count oxygen molecules used ({o}), carbon dioxide ({c}) and water ({w}).\n4. Before and after you should have {t}.\n5. Where is the energy? Write it beside the arrow.\n6. Turn the arrow round. What would you add, and who can do that?",
+   "watch": [
+    {
+     "see": "If some oxygen atoms are left over:",
+     "means": "You took more than was needed.",
+     "next": "Count how many each C and each pair of H wants."
+    },
+    {
+     "see": "If you run out of oxygen:",
+     "means": "The sugar brings some O along, but not enough.",
+     "next": "Add two O at a time."
+    },
+    {
+     "see": "If you make a piece called energy:",
+     "means": "Energy is not one of the things.",
+     "next": "Look for it in how the pieces are joined, and later in heat and ATP."
+    },
+    {
+     "see": "If you say that turned round it needs light:",
+     "means": "You have found photosynthesis.",
+     "next": "Tell somebody the difference in one sentence."
+    }
+   ],
+   "safety": "If you use scissors, sit down and cut away from yourself. Use blunt ones.",
+   "values": {
+    "6 carbon, 12 hydrogen, 18 oxygen": "6 carbon, 12 hydrogen and 18 oxygen",
+    "12 carbon, 24 hydrogen, 36 oxygen": "12 carbon, 24 hydrogen and 36 oxygen"
+   }
+  },
+  "where-did-the-weight-go": {
+   "title": "Where did it go?",
+   "materials": "paper and pencil",
+   "setup": "The case: {s}.",
+   "say": "1. Write two guesses: it turned into energy, or it went into the ground.\n2. What speaks against each?\n3. Draw a path for carbon and one for energy, starting with sunlight.\n4. Compare:\n{k}.\n5. Write three sentences for a younger reader. Explain “respiration.”\n6. Where could the carbon be ten years later?",
+   "watch": [
+    {
+     "see": "If you write that it turned into energy:",
+     "means": "Matter has got lost on the way.",
+     "next": "Ask where each carbon atom is now."
+    },
+    {
+     "see": "If energy goes round in a circle in your drawing:",
+     "means": "It has been mixed up with matter.",
+     "next": "Let the heat arrow leave the page."
+    },
+    {
+     "see": "If you write that the food or fat was breathed out as a gas:",
+     "means": "It sounds odd, but it is mostly right.",
+     "next": "Add the water."
+    },
+    {
+     "see": "If you ask whether a seed or a fungus breathes:",
+     "means": "That is a good question, since they need oxygen but no lungs.",
+     "next": "Look for a sentence that uses both “breathe” and “respire” rightly."
+    }
+   ],
+   "values": {
+    "a pumpkin seed sprouts in a dark cupboard for ten days; dried, it weighs less than before": "a pumpkin seed sprouts in a dark cupboard for ten days, and dried it weighs less than before",
+    "stored food was taken apart; carbon dioxide and water went off; no light, so nothing was built": "stored food was taken apart and carbon dioxide and water went off, and with no light nothing was built",
+    "a bear sleeps all winter without eating and is lighter in spring": "a bear sleeps all winter without eating and is lighter in spring",
+    "fat was taken apart with oxygen; its carbon left as carbon dioxide, its hydrogen as water; the heat kept the bear warm": "fat was taken apart with oxygen, its carbon left as carbon dioxide and its hydrogen as water, and the heat kept the bear warm",
+    "a fallen tree in a wood is almost gone after sixty years": "a fallen tree in a wood is almost gone after sixty years",
+    "fungi and bacteria lived on it; most of its carbon went back into the air": "fungi and bacteria lived on it, and most of its carbon went back into the air"
+   }
+  }
+ },
+ "lines": {
+  "which": "Which one is it? Tap one. Then tap the check mark.",
+  "which.b": "Air or water is moved in and out, and nothing is taken apart yet.",
+  "which.r": "Sugar or other food is taken apart, and energy becomes usable.",
+  "which.p": "Light is used to build sugar.",
+  "which.w1": "Only air is moved, so this is breathing.",
+  "which.w2": "The frog only pumps air, so this is breathing.",
+  "which.w3": "The diaphragm only makes room for air, so this is breathing.",
+  "which.w4": "Water is only moved past the gills, so this is breathing.",
+  "which.w5": "A yawn only moves air, so this is breathing.",
+  "which.w6": "Air is only moved past the voice box, so this is breathing.",
+  "which.w7": "The whale only swaps old air for new, so this is breathing.",
+  "which.w8": "The ribs only make room for air, so this is breathing.",
+  "which.w9": "The bird only pumps air, so this is breathing.",
+  "which.w10": "Air is only pushed out, so this is breathing.",
+  "which.w11": "The insect only moves air, so this is breathing.",
+  "which.w12": "The cell takes sugar apart for energy, so this is respiration.",
+  "which.w13": "The root takes its stored food apart without light, so this is respiration.",
+  "which.w14": "The seeds release heat as food is taken apart, so this is respiration.",
+  "which.w15": "These are leftovers of sugar taken apart, so this is respiration.",
+  "which.w16": "The mushroom takes food apart with oxygen, so this is respiration.",
+  "which.w17": "The cell takes sugar apart without any flame, so this is respiration.",
+  "which.w18": "The oak takes its own sugar apart at night, so this is respiration.",
+  "which.w19": "The yeast takes sugar apart all the way, so this is respiration.",
+  "which.w20": "The sugar is taken apart into a gas, so this is respiration.",
+  "which.w21": "The bacterium takes food apart for energy, so this is respiration.",
+  "which.w22": "The cell takes energy from sugar into ATP, so this is respiration.",
+  "which.w23": "The carbon goes into sugar with light, so this is photosynthesis.",
+  "which.w24": "The plant sets oxygen free with light, so this is photosynthesis.",
+  "which.w25": "These green grains, chloroplasts, catch light, so this is photosynthesis.",
+  "which.w26": "The algae build sugar with light, so this is photosynthesis.",
+  "which.w27": "Water is split in the leaf with light, so this is photosynthesis.",
+  "which.w28": "The grass builds sugar in sunlight, so this is photosynthesis.",
+  "which.w29": "The plant builds sugar with lamp light, so this is photosynthesis.",
+  "which.w30": "The moss builds its food with light, so this is photosynthesis.",
+  "which.w31": "Energy is stored in sugar rather than set free, so this is photosynthesis.",
+  "which.w32": "Carbon from the air is built into sugar and starch, so this is photosynthesis.",
+  "which.w33": "The kelp makes oxygen with light, so this is photosynthesis.",
+  "resp.i1": "How many carbon atoms are on the right? Tap one. Then tap the check mark.",
+  "resp.i1.why": "Each of the 6 carbon dioxide molecules has one carbon atom.",
+  "resp.i2": "How many oxygen atoms are on the left? Tap one. Then tap the check mark.",
+  "resp.i2.why": "There are 6 in the sugar and 6 times 2 in the oxygen.",
+  "resp.i3": "How many oxygen atoms are on the right? Tap one. Then tap the check mark.",
+  "resp.i3.why": "There are 6 times 2 in the carbon dioxide and 6 in the water.",
+  "resp.i4": "How many molecules of oxygen does it need? Tap one. Then tap the check mark.",
+  "resp.i4.why": "Each sugar needs 6, so 3 sugars need 18.",
+  "resp.i5": "How many sugars has it taken apart? Tap one. Then tap the check mark.",
+  "resp.i5.why": "Each sugar gives 6, and 24 divided by 6 is 4.",
+  "resp.i6": "How can you see that something is missing? Tap one. Then tap the check mark.",
+  "resp.i6.why": "Atoms do not vanish, so numbers in front must make both sides equal.",
+  "resp.i7": "What is left out? Tap one. Then tap the check mark.",
+  "resp.i7.why": "In light a tree makes more oxygen than it uses, but it uses some all the time.",
+  "resp.i8": "What happens to the carbon dioxide in the box? Tap one. Then tap the check mark.",
+  "resp.i8.why": "Without light no sugar is built, while respiration goes on.",
+  "resp.i9": "What happens to the carbon dioxide now? Tap one. Then tap the check mark.",
+  "resp.i9.why": "In bright light the plant builds more sugar than it uses.",
+  "resp.i10": "Why are boiled peas used for comparison? Tap one. Then tap the check mark.",
+  "resp.i10.why": "They are the same peas without living cells, so the warmth must come from life.",
+  "resp.i11": "Where are the other 66? Tap one. Then tap the check mark.",
+  "resp.i11.why": "Energy does not vanish, and the heat keeps you warm.",
+  "resp.i12": "How should it be said? Tap one. Then tap the check mark.",
+  "resp.i12.why": "The energy was in the food before, and in sunlight before that.",
+  "resp.i13": "What is the best reason? Tap one. Then tap the check mark.",
+  "resp.i13.why": "Where much energy is used, much sugar is taken apart.",
+  "resp.i14": "What follows for the sentence “every cell has them”? Tap one. Then tap the check mark.",
+  "resp.i14.why": "Red blood cells carry oxygen and do not use it themselves.",
+  "resp.i15": "Where does it happen in them? Tap one. Then tap the check mark.",
+  "resp.i15.why": "Their membrane does the work that a folded membrane does in mitochondria.",
+  "resp.i16": "Which chain is right? Tap one. Then tap the check mark.",
+  "resp.i16.why": "The brain matches breathing to the work of the muscles, so more oxygen comes in and more carbon dioxide goes out.",
+  "resp.i17": "What is true? Tap one. Then tap the check mark.",
+  "resp.i17.why": "About 5 of the 21 parts stay in the body, and the rest goes out again.",
+  "resp.i18": "What has left its body? Tap one. Then tap the check mark.",
+  "resp.i18.why": "Both leave with the breath, and some water leaves through the skin.",
+  "resp.i19": "Which step is wrong? Tap one. Then tap the check mark.",
+  "resp.i19.why": "Stored food feeds nobody until it is taken apart.",
+  "resp.i20": "Which gas makes the bubbles? Tap one. Then tap the check mark.",
+  "resp.i20.why": "Yeast takes sugar apart and gives off carbon dioxide.",
+  "resp.i21": "How does it get energy? Tap one. Then tap the check mark.",
+  "resp.i21.why": "Without oxygen it gets much less energy from each sugar.",
+  "resp.i22": "How many sugars must be fermented to get the same? Tap one. Then tap the check mark.",
+  "resp.i22.why": "The sum is 30 divided by 2, so without oxygen sugar goes quickly.",
+  "resp.i23": "Where does the comparison fail? Tap one. Then tap the check mark.",
+  "resp.i23.why": "A cell does it in many small steps, at body temperature.",
+  "resp.i24": "Does the one cancel the other in a leaf? Tap one. Then tap the check mark.",
+  "resp.i24.why": "If they canceled out, no plant could grow.",
+  "resp.i25": "Why? Tap one. Then tap the check mark.",
+  "resp.i25.why": "Carbon left as carbon dioxide, and nothing was built without light.",
+  "resp.i26": "What does the snail add to the water? Tap one. Then tap the check mark.",
+  "resp.i26.why": "Animals respire, and the plant can use the gas they give off.",
+  "resp.i27": "Which word does he mean? Tap one. Then tap the check mark.",
+  "resp.i27.why": "Cells respire all the time, not so many times a minute.",
+  "resp.i28": "Choose one. Tap one. Then tap the check mark.",
+  "resp.i28.why": "A plant took the carbon from the air before you ate it.",
+  "resp.i29": "What does the short equation with sugar leave out? Tap one. Then tap the check mark.",
+  "resp.i29.why": "Sugar is only the simplest example.",
+  "resp.i30": "What can you conclude? Tap one. Then tap the check mark.",
+  "resp.i30.why": "Respiration needs neither light nor lungs."
+ }
+}

@@ -1,0 +1,934 @@
+{
+ "topic": "sacred-time-mythic-eternal",
+ "learner": "self",
+ "jobs": {
+  "line-circle-or-now": "three ways to speak of time",
+  "eliade-or-his-critics": "know a theory and what was said against it",
+  "one-day-two-drawings": "produce: draw one feast as a wheel and as a line",
+  "answer-the-professor": "counterexample, and argue the other side"
+ },
+ "understand": {
+  "eliade": "Mircea Eliade, a historian of religions, said that many people know two kinds of time: ordinary time, which runs on, and sacred time, the time of beginnings, which a ritual can make present",
+  "shapes": "time can be told as a line, as a circle, or as a beginning that is present again",
+  "mix": "one people, one religion and one person can use all three; it is wrong to call a whole culture cyclical or linear",
+  "critics": "critics said that he made one rule out of some cases: many myths are not about beginnings",
+  "use": "feasts are a good place to look: they come round each year, tell of an event, and are lived now"
+ },
+ "can": {
+  "shape": {
+   "claim": "recognize",
+   "does": "tells how a sentence pictures time"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "tells a theory from the points made against it"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws one feast both as a wheel and as a line and says what each shows"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "defends a theory and then breaks it with a case"
+  }
+ },
+ "errors": {
+  "sees-a-line": {
+   "looks": "sees a line",
+   "suggests": "a date may be named, but perhaps it comes round",
+   "next": "ask: will it happen again?"
+  },
+  "sees-a-circle": {
+   "looks": "sees a circle",
+   "suggests": "many feasts are yearly, but look at what this sentence says",
+   "next": "ask: is the coming round the point?"
+  },
+  "sees-a-present": {
+   "looks": "sees a beginning made present",
+   "suggests": "the sentence may only tell of something long ago or yearly",
+   "next": "ask: does it say that people are in it now?"
+  },
+  "gives-it-to-eliade": {
+   "looks": "gives it to Eliade",
+   "suggests": "it may be about his theory, but against it",
+   "next": "ask: does it build the rule or limit it?"
+  },
+  "gives-it-to-the-critics": {
+   "looks": "gives it to his critics",
+   "suggests": "it may sound careful",
+   "next": "ask: does it name something his rule does not cover?"
+  },
+  "gives-it-to-nobody": {
+   "looks": "thinks that nobody says it",
+   "suggests": "it may be put in other words",
+   "next": "look at the lesson: which side would say so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "line-circle-or-now",
+   "can": "shape",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "time",
+    "groups": {
+     "l": "as a line: it does not come back",
+     "c": "as a circle: it comes round",
+     "p": "as a beginning that is now"
+    },
+    "items": [
+     {
+      "t": "The bridge was built in 1902 and fell down in 1950.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "I will never be twelve again.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "First came the railway, then the factory, then the town.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The library burned down, and its books are lost.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "History is moving toward a goal, he said.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "My great-grandmother was born before there were airplanes.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "On this day the new law began, and the old one was over.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The last wolf in the valley was seen in 1840.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The world was made once and will end once, says this text.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Each king in the list is the son of the one before.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "They count the years from the founding of the city.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "After that war nothing was as before.",
+      "g": "l",
+      "e": {
+       "c": "sees-a-circle",
+       "p": "sees-a-present"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "After winter comes spring, as it did last year.",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "In Hindu texts four ages follow each other, and then the first begins again.",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The moon is full again after twenty-nine or thirty days.",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "On the seventh day we rest, week after week.",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The rains came back in June, as always.",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The festival of lights falls in autumn every year.",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "In the story the world is burned, drowned and made anew again and again.",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Monday again!",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The herds go north in summer and south in winter.",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "At New Year the old calendar comes down and a new one goes up.",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The tide goes out and comes in twice a day.",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Every four years the games are held again.",
+      "g": "c",
+      "e": {
+       "l": "sees-a-line",
+       "p": "sees-a-present"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "At the Passover meal people are to see themselves as if they had come out of Egypt.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "When the priest tells how the world was made, the world is being made, she said.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "In the dance the first hunters are not remembered; they are here.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Tonight is the night of the birth, the choir sings: today he is born.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "While the play lasts, the boy is Rama, and people bow to him.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "We do not speak about the beginning, we stand in it, said the singer.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "This water is the first water, the prayer says, and I step out new.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "On this day, they say, the gods are fighting for the world once more, and we help them.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "He drinks from the cup, and for him it is that same evening.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "The gate we walk through today is the gate of the first day.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "As she lights the fire, the first fire is burning, so the tale goes.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "For those who are in the ceremony, the long ago is now.",
+      "g": "p",
+      "e": {
+       "l": "sees-a-line",
+       "c": "sees-a-circle"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "eliade-or-his-critics",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "groups": {
+     "e": "Eliade",
+     "k": "his critics",
+     "n": "neither of them"
+    },
+    "items": [
+     {
+      "t": "In a ritual, people step out of ordinary time.",
+      "g": "e",
+      "e": {
+       "k": "gives-it-to-the-critics",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Myths tell of the time when the world got its form.",
+      "g": "e",
+      "e": {
+       "k": "gives-it-to-the-critics",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "What happened in the beginning is the model for what people do now.",
+      "g": "e",
+      "e": {
+       "k": "gives-it-to-the-critics",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Sacred time can be reached again and again.",
+      "g": "e",
+      "e": {
+       "k": "gives-it-to-the-critics",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "For a religious person not all hours are alike.",
+      "g": "e",
+      "e": {
+       "k": "gives-it-to-the-critics",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "At New Year many peoples make the world new.",
+      "g": "e",
+      "e": {
+       "k": "gives-it-to-the-critics",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Modern people find it hard to bear that history has no pattern.",
+      "g": "e",
+      "e": {
+       "k": "gives-it-to-the-critics",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "In that time, in Latin in illo tempore, the gods made things.",
+      "g": "e",
+      "e": {
+       "k": "gives-it-to-the-critics",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Holy space has a center, holy time a beginning.",
+      "g": "e",
+      "e": {
+       "k": "gives-it-to-the-critics",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Repeating the first act gives meaning to the act of today.",
+      "g": "e",
+      "e": {
+       "k": "gives-it-to-the-critics",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Ordinary time by itself has little worth in traditional societies.",
+      "g": "e",
+      "e": {
+       "k": "gives-it-to-the-critics",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Many Greek myths are not about the beginning of the world.",
+      "g": "k",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "You cannot make a rule for all peoples from the Dreaming in Australia.",
+      "g": "k",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Many Native American tales are practical and do not long for a first age.",
+      "g": "k",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Not every people divides the world into holy and ordinary.",
+      "g": "k",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The return to the beginning fits many rituals, but not all.",
+      "g": "k",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "He found one meaning in rites that may have had several.",
+      "g": "k",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "He speaks of what early people thought, though they left no word for it.",
+      "g": "k",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A rite may be done to heal a sick person, not to return to a first time.",
+      "g": "k",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Some festivals recall an event in history, not the making of the world.",
+      "g": "k",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "One big theory should not replace the study of each people.",
+      "g": "k",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "We should ask the people who hold the feast what it is for.",
+      "g": "k",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "n": "gives-it-to-nobody"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Clocks run more slowly in a temple.",
+      "g": "n",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "k": "gives-it-to-the-critics"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Early people could not count the days.",
+      "g": "n",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "k": "gives-it-to-the-critics"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Whoever forgets a feast grows old faster.",
+      "g": "n",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "k": "gives-it-to-the-critics"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Time travel will be possible one day.",
+      "g": "n",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "k": "gives-it-to-the-critics"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Only people without religion have history.",
+      "g": "n",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "k": "gives-it-to-the-critics"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The Greeks invented time.",
+      "g": "n",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "k": "gives-it-to-the-critics"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Every culture has exactly one way to see time.",
+      "g": "n",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "k": "gives-it-to-the-critics"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A year is longer in hot countries.",
+      "g": "n",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "k": "gives-it-to-the-critics"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A ritual works only if a scholar explains it.",
+      "g": "n",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "k": "gives-it-to-the-critics"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Rites are a waste of time and should end.",
+      "g": "n",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "k": "gives-it-to-the-critics"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "All calendars in the world begin with the same day.",
+      "g": "n",
+      "e": {
+       "e": "gives-it-to-eliade",
+       "k": "gives-it-to-the-critics"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-day-two-drawings",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "New Year",
+      "h": "wheel: it comes each year; line: the number of the year grows; now: many people say that they begin anew"
+     },
+     {
+      "f": "Passover",
+      "h": "wheel: each spring; line: it tells of leaving Egypt, once; now: people are to see themselves as if they had left"
+     },
+     {
+      "f": "a birthday",
+      "h": "wheel: each year on the same day; line: the age grows by one; now: hardly, unless somebody tells the story of the day"
+     },
+     {
+      "f": "a national holiday of a country you know",
+      "h": "wheel: each year; line: it recalls a date; now: speeches may say we are still those people"
+     },
+     {
+      "f": "Ramlila, the plays about Rama in northern India",
+      "h": "wheel: each autumn; line: from Rama’s birth to his return; now: for many who watch, Rama is present"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the day: {f}",
+   "ask": "draw a circle for the year and put the day on it | draw a line and put on it what the day tells of, or what changes from year to year | write what people say or do on that day that makes the first event present; none is a fair answer | compare with this: {h} | say which of the drawings shows best why the day matters, and what the other one adds",
+   "watch": [
+    {
+     "see": "you wrote “this people sees time as a circle”",
+     "means": "that means one feast has become a whole people",
+     "next": "next, write “this feast comes round”"
+    },
+    {
+     "see": "the line stays empty",
+     "means": "that means the day may only mark a season",
+     "next": "next, write “season” and leave the line"
+    },
+    {
+     "see": "you know the day only from outside",
+     "means": "that means you can tell what is done, not what it feels like",
+     "next": "next, write “people say that”"
+    }
+   ],
+   "safety": "choose any day from the list. You do not have to tell what your family believes or keeps."
+  },
+  {
+   "id": "answer-the-professor",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A story tells how a clever man fooled a king and got home rich.",
+      "a": "it still sets a model for clever people",
+      "b": "no beginning of the world, no gods, no ritual; it is a good tale"
+     },
+     {
+      "c": "Each year a town walks to the river where a flood stopped in 1784.",
+      "a": "the walk makes that day present",
+      "b": "it is a date in history, not the time when the world was made"
+     },
+     {
+      "c": "A family sets a chair at the table for everyone who is on a journey.",
+      "a": "the act is repeated and holds the family together",
+      "b": "nobody says it copies an act of the gods"
+     },
+     {
+      "c": "A healer sings the story of the first illness over a sick person.",
+      "a": "the first cure is made present; this fits very well",
+      "b": "ask the healer: perhaps the point is the person, not the first time"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Eliade’s rule: myths tell of beginnings, and rituals make the beginning present | the case: {c}",
+   "ask": "speak for Eliade: how could he say that the case fits? write 40 words | speak for a critic: what does not fit? write 40 words | compare: for him {a}; against him {b} | decide: does the case fit, half fit or break the rule? | write a better rule that begins with “In many cases”",
+   "watch": [
+    {
+     "see": "Eliade can always find a way",
+     "means": "that means the rule may be so wide that nothing breaks it",
+     "next": "next, ask what he would accept as a no"
+    },
+    {
+     "see": "one case and you throw the theory away",
+     "means": "that means you lose what it does explain",
+     "next": "next, write where it helps"
+    },
+    {
+     "see": "your new rule has the word “all” in it",
+     "means": "that means it can break in the same way",
+     "next": "next, say how many cases you know"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what time really is": "a question for physics and philosophy",
+  "which religion is right about the end of the world": "faith; never asked",
+  "whole cultures as cyclical or linear": "wrong as a rule; the lesson says why"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eternal_return_(Eliade)",
+  "https://en.wikipedia.org/wiki/Hindu_units_of_time",
+  "https://en.wikipedia.org/wiki/Yuga",
+  "https://en.wikipedia.org/wiki/Passover_Seder",
+  "https://en.wikipedia.org/wiki/Akitu",
+  "https://en.wikipedia.org/wiki/Ramlila"
+ ],
+ "lines": {
+  "time": "how does this sentence picture time?",
+  "time.l": "one thing follows another, and each happens once",
+  "time.c": "the same thing returns after a while",
+  "time.p": "a first event is said to be here again, and people are in it",
+  "time.w1": "two dates, once each",
+  "time.w2": "a birthday returns, the age does not",
+  "time.w3": "step after step",
+  "time.w4": "it cannot be undone",
+  "time.w5": "a goal lies at the end of a line",
+  "time.w6": "before and after on one line",
+  "time.w7": "a before and an after",
+  "time.w8": "last means that it did not come again",
+  "time.w9": "once and once: a beginning and an end",
+  "time.w10": "the list goes on and does not turn back",
+  "time.w11": "the number grows each year",
+  "time.w12": "a turn without a way back",
+  "time.w13": "the seasons return",
+  "time.w14": "the row starts anew",
+  "time.w15": "it returns",
+  "time.w16": "the week turns",
+  "time.w17": "“as always” means a return",
+  "time.w18": "the coming round is what is said here",
+  "time.w19": "again and again: a cycle",
+  "time.w20": "the week has turned",
+  "time.w21": "a yearly round",
+  "time.w22": "the year starts over",
+  "time.w23": "it returns twice daily",
+  "time.w24": "they come round",
+  "time.w25": "the text says: in every generation; you are in it",
+  "time.w26": "telling and making are one here",
+  "time.w27": "here, not long ago",
+  "time.w28": "“today”, not “then”",
+  "time.w29": "the first event is present in the play",
+  "time.w30": "stand in it: now",
+  "time.w31": "the first water is here",
+  "time.w32": "the first fight is now",
+  "time.w33": "the same evening, not one like it",
+  "time.w34": "the first day is here",
+  "time.w35": "the first one, not a copy",
+  "time.w36": "long ago and now are one",
+  "who": "who would say this: Eliade, his critics, or neither of them?",
+  "who.e": "it is part of his picture of sacred and ordinary time",
+  "who.k": "it limits his rule or names cases that do not fit",
+  "who.n": "it is not in the theory and not in the answers to it",
+  "who.w1": "the heart of his theory",
+  "who.w2": "for him myth is about beginnings",
+  "who.w3": "the first act is the pattern",
+  "who.w4": "he calls it the eternal return",
+  "who.w5": "sacred and ordinary time differ",
+  "who.w6": "one of his main examples",
+  "who.w7": "he calls it the terror of history",
+  "who.w8": "his phrase for the time of beginnings",
+  "who.w9": "he sees both in one way",
+  "who.w10": "an act counts because it repeats the first one",
+  "who.w11": "he says so of traditional people as a whole",
+  "who.w12": "Geoffrey Kirk named them as cases that do not fit",
+  "who.w13": "Kirk said the pattern was stretched too far",
+  "who.w14": "another of Kirk’s points",
+  "who.w15": "Jack Goody doubted that the division is found everywhere",
+  "who.w16": "Wendy Doniger puts the limit there",
+  "who.w17": "the rule may hide the differences",
+  "who.w18": "Kirk doubted that they had such ideas",
+  "who.w19": "a case that his rule does not cover",
+  "who.w20": "a feast can look back on a date",
+  "who.w21": "critics ask for the single case",
+  "who.w22": "the answer may differ from the theory",
+  "who.w23": "he speaks of how time is lived, not of clocks",
+  "who.w24": "many had fine calendars; nobody here denies it",
+  "who.w25": "no scholar says so",
+  "who.w26": "this is another subject",
+  "who.w27": "neither side claims that",
+  "who.w28": "nobody in this debate says so",
+  "who.w29": "Eliade sees two in each; his critics see even more variety",
+  "who.w30": "wrong, and not part of the debate",
+  "who.w31": "nobody says that",
+  "who.w32": "both sides study them; neither calls for that",
+  "who.w33": "they do not, and nobody here says so"
+ }
+}

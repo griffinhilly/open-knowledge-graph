@@ -1,0 +1,217 @@
+{
+ "title": "Bases and their properties",
+ "intro": "You are learning what a base does in water and what happens when it meets an acid. Some bases burn as badly as strong acids.",
+ "errors": {
+  "takes-away-instead-of-adding": {
+   "means": "You may have subtracted although both numbers were H⁺.",
+   "next": "Count those with a partner and those without, then add them."
+  },
+  "forgets-the-two": {
+   "means": "You may have missed that each unit brings two OH⁻.",
+   "next": "Draw one unit with its two OH⁻."
+  },
+  "forgets-the-other-drops": {
+   "means": "You may have stopped before counting every drop.",
+   "next": "Work out how many OH⁻ come in altogether."
+  },
+  "takes-the-wrong-ion": {
+   "means": "You may have looked at the smaller number.",
+   "next": "Find the ion that was left without a partner."
+  },
+  "adds-instead-of-pairing": {
+   "means": "You may have missed that H⁺ and OH⁻ cancel one another.",
+   "next": "Cross them out two by two."
+  },
+  "gives-the-pairs": {
+   "means": "You gave the number of pairs, which tells how much water forms.",
+   "next": "Find what has found no partner."
+  },
+  "counts-the-larger-side": {
+   "means": "You may think that every ion finds a partner.",
+   "next": "Check which side runs out first."
+  },
+  "takes-two-for-each-water": {
+   "means": "The formula H₂O shows two H, but one of them comes with the OH⁻.",
+   "next": "Write H and OH side by side and count."
+  },
+  "multiplies-instead-of-sharing": {
+   "means": "You gave twice the number of H⁺, perhaps because you saw the “two” and multiplied.",
+   "next": "One unit takes care of two H⁺, so you need fewer units than there are H⁺."
+  },
+  "gives-what-is-left": {
+   "means": "You gave what is left over, but the question asks about the pairs.",
+   "next": "Count how many times you can cross out one of each."
+  },
+  "forgets-what-is-paired": {
+   "means": "You may have missed that some ions are paired already.",
+   "next": "Take those away first."
+  },
+  "takes-it-for-an-acid": {
+   "means": "You may take everything that burns or bubbles to be an acid.",
+   "next": "Ask which ion, which pH and which color."
+  },
+  "takes-it-for-a-base": {
+   "means": "You may have picked the opposite of what the clue shows.",
+   "next": "Ask which ion, which pH and which color."
+  },
+  "takes-it-for-neutral": {
+   "means": "You may think that harmless or clear means neutral.",
+   "next": "Look for the pH, the ion or the litmus color."
+  }
+ },
+ "tasks": {
+  "ions-on-the-table": {
+   "title": "Ions on the table",
+   "materials": "paper cut into slips of two colors: 14 marked H⁺ and 14 marked OH⁻",
+   "setup": "Lay out {a} slips of H⁺ and {b} slips of OH⁻.",
+   "say": "First say what you expect: acidic, basic or neutral?\nPair them, one H⁺ with one OH⁻. Turn each pair over and write H₂O on it.\nWhat is left over? Check: {r}.\nWhat would make it neutral? Check: {s}.\nThe partner ions stay in the water and make a salt.\nWhy do people say that acid and base cancel out? What is wrong with saying that they vanish?",
+   "watch": [
+    {
+     "see": "If you paired two H⁺ with one OH⁻:",
+     "means": "Water is H₂O, and one of its H is already in the OH⁻.",
+     "next": "Count the letters: H and OH make H₂O."
+    },
+    {
+     "see": "If you said “neutral” as soon as a base was added:",
+     "means": "It is neutral only when the numbers match.",
+     "next": "Look at what is left over."
+    },
+    {
+     "see": "If you said that the acid is gone:",
+     "means": "Its H⁺ are in water molecules now, and its partner ions still float about.",
+     "next": "Draw the partner ions in."
+    },
+    {
+     "see": "If you wonder how anybody counts ions in real life:",
+     "means": "A lab uses a dye that changes color, or a meter.",
+     "next": "Name a dye that you know."
+    }
+   ],
+   "safety": "Use words, paper and food labels only. Test nothing, mix nothing, taste nothing and sniff nothing for this."
+  },
+  "mend-the-leaflet": {
+   "title": "Mend the leaflet",
+   "materials": "paper and pencil",
+   "setup": "A leaflet says:\n“{x}”",
+   "say": "What is wrong, and who could get hurt?\nWrite a sentence that is true and as short.\nCheck with: {e}.\nAdd a picture or a sign that also works for somebody who cannot read.\nWho in a home should keep such bottles, and where?",
+   "watch": [
+    {
+     "see": "If you softened the sentence with “maybe” or “a little”:",
+     "means": "A warning has to be clear.",
+     "next": "Write “never”, “at once” or “call”."
+    },
+    {
+     "see": "If you wrote that the opposite of an acid must be safe:",
+     "means": "The ions are opposite, but the danger is not.",
+     "next": "Name one weak base and one strong base."
+    },
+    {
+     "see": "If your text is long:",
+     "means": "Nobody reads a long text in a hurry.",
+     "next": "Cut it to one line."
+    },
+    {
+     "see": "If you added what to do after a splash:",
+     "means": "That line helps the most.",
+     "next": "Check it: water at once, at least 20 minutes, then Poison Help 1-800-222-1222."
+    }
+   ],
+   "safety": "Use words, paper and food labels only. Test nothing, mix nothing, taste nothing and sniff nothing for this. Strong cleaners are for grown-ups, locked up, in their own bottle."
+  },
+  "acid-base-or-neither": {
+   "title": "Acidic, basic or neutral?",
+   "about": "This checks that you can read the clue: a pH, an ion or a litmus color."
+  },
+  "pair-them-up": {
+   "title": "Pair them up",
+   "about": "This checks that you can work out what is left when H⁺ and OH⁻ make water."
+  }
+ },
+ "lines": {
+  "kind": "What is it? Tap one. Then tap the check mark.",
+  "kind.a": "More H⁺ than OH⁻.",
+  "kind.b": "More OH⁻ than H⁺.",
+  "kind.n": "As many H⁺ as OH⁻.",
+  "kind.r1": "A little above 7.",
+  "kind.r2": "Far above 7.",
+  "kind.r3": "What it does in water counts, not what the formula shows.",
+  "kind.r4": "Slightly above 7.",
+  "kind.r5": "The sign of a base.",
+  "kind.r6": "Soaps are weak bases.",
+  "kind.r7": "The far end of the scale: it burns skin and eyes.",
+  "kind.r8": "OH⁻ are in the majority.",
+  "kind.r9": "Many more OH⁻ than H⁺.",
+  "kind.r10": "Above 7 by two steps.",
+  "kind.r11": "The surplus is OH⁻.",
+  "kind.r12": "Below 7.",
+  "kind.r13": "Below 7, from the carbon dioxide of the air.",
+  "kind.r14": "Only a little below 7, but below.",
+  "kind.r15": "Far below 7.",
+  "kind.r16": "The sign of an acid.",
+  "kind.r17": "Hydrochloric acid.",
+  "kind.r18": "H⁺ are in the majority.",
+  "kind.r19": "The surplus is H⁺.",
+  "kind.r20": "A small step below 7 is enough.",
+  "kind.r21": "Far below 7.",
+  "kind.r22": "One step below 7.",
+  "kind.r23": "Its pH is 7.",
+  "kind.r24": "Equal numbers.",
+  "kind.r25": "Its ions leave the balance as it is.",
+  "kind.r26": "The balance of the water stays.",
+  "kind.r27": "Only water and a dissolved salt are left.",
+  "kind.r28": "The middle of the scale.",
+  "kind.r29": "Equal numbers.",
+  "kind.r30": "Nothing is left over.",
+  "kind.r31": "Few or many, equal is what counts.",
+  "kind.r32": "Neither sign shows.",
+  "kind.r33": "Now the numbers match.",
+  "pairs.i1": "They meet in one drop and pair up. What is left over? Tap one. Then tap the check mark.",
+  "pairs.i1.why": "23 pairs become water. 55 − 23 = 32 H⁺ remain.",
+  "pairs.i2": "They meet in one drop and pair up. What is left over? Tap one. Then tap the check mark.",
+  "pairs.i2.why": "19 pairs become water. 33 − 19 = 14 H⁺ remain.",
+  "pairs.i3": "They meet in one drop and pair up. What is left over? Tap one. Then tap the check mark.",
+  "pairs.i3.why": "5 pairs become water. 43 − 5 = 38 OH⁻ remain.",
+  "pairs.i4": "They meet in one drop and pair up. What is left over? Tap one. Then tap the check mark.",
+  "pairs.i4.why": "7 pairs become water. 23 − 7 = 16 H⁺ remain.",
+  "pairs.i5": "An acid is neutralized as far as it goes. How many new water molecules form? Tap one. Then tap the check mark.",
+  "pairs.i5.why": "One of each per water. The smaller number, 32, runs out first.",
+  "pairs.i6": "An acid is neutralized as far as it goes. How many new water molecules form? Tap one. Then tap the check mark.",
+  "pairs.i6.why": "One of each per water. The smaller number, 26, runs out first.",
+  "pairs.i7": "An acid is neutralized as far as it goes. How many new water molecules form? Tap one. Then tap the check mark.",
+  "pairs.i7.why": "One of each per water. The smaller number, 17, runs out first.",
+  "pairs.i8": "An acid is neutralized as far as it goes. How many new water molecules form? Tap one. Then tap the check mark.",
+  "pairs.i8.why": "One of each per water. The smaller number, 10, runs out first.",
+  "pairs.i9": "How many more OH⁻ are needed to make the drop neutral? Tap one. Then tap the check mark.",
+  "pairs.i9.why": "6 H⁺ are paired already. 41 − 6 = 35.",
+  "pairs.i10": "How many more OH⁻ are needed to make the drop neutral? Tap one. Then tap the check mark.",
+  "pairs.i10.why": "4 H⁺ are paired already. 12 − 4 = 8.",
+  "pairs.i11": "How many more OH⁻ are needed to make the drop neutral? Tap one. Then tap the check mark.",
+  "pairs.i11.why": "49 H⁺ are paired already. 57 − 49 = 8.",
+  "pairs.i12": "How many more OH⁻ are needed to make the drop neutral? Tap one. Then tap the check mark.",
+  "pairs.i12.why": "12 H⁺ are paired already. 17 − 12 = 5.",
+  "pairs.i13": "How many H⁺ were there at the start? Tap one. Then tap the check mark.",
+  "pairs.i13.why": "28 found a partner, 30 did not: 58.",
+  "pairs.i14": "How many H⁺ were there at the start? Tap one. Then tap the check mark.",
+  "pairs.i14.why": "38 found a partner, 23 did not: 61.",
+  "pairs.i15": "How many H⁺ were there at the start? Tap one. Then tap the check mark.",
+  "pairs.i15.why": "13 found a partner, 28 did not: 41.",
+  "pairs.i16": "How many H⁺ were there at the start? Tap one. Then tap the check mark.",
+  "pairs.i16.why": "10 found a partner, 22 did not: 32.",
+  "pairs.i17": "An antacid is made of units that bring two OH⁻ each. How many units neutralize this acid? Tap one. Then tap the check mark.",
+  "pairs.i17.why": "Two H⁺ for each unit: 14 ÷ 2 = 7.",
+  "pairs.i18": "An antacid is made of units that bring two OH⁻ each. How many units neutralize this acid? Tap one. Then tap the check mark.",
+  "pairs.i18.why": "Two H⁺ for each unit: 50 ÷ 2 = 25.",
+  "pairs.i19": "An antacid is made of units that bring two OH⁻ each. How many units neutralize this acid? Tap one. Then tap the check mark.",
+  "pairs.i19.why": "Two H⁺ for each unit: 12 ÷ 2 = 6.",
+  "pairs.i20": "An antacid is made of units that bring two OH⁻ each. How many units neutralize this acid? Tap one. Then tap the check mark.",
+  "pairs.i20.why": "Two H⁺ for each unit: 44 ÷ 2 = 22.",
+  "pairs.i21": "Several equal drops of a base fall into an acid. How many H⁺ are left? Tap one. Then tap the check mark.",
+  "pairs.i21.why": "5 × 10 = 50 are paired. 56 − 50 = 6.",
+  "pairs.i22": "Several equal drops of a base fall into an acid. How many H⁺ are left? Tap one. Then tap the check mark.",
+  "pairs.i22.why": "3 × 4 = 12 are paired. 36 − 12 = 24.",
+  "pairs.i23": "Several equal drops of a base fall into an acid. How many H⁺ are left? Tap one. Then tap the check mark.",
+  "pairs.i23.why": "2 × 4 = 8 are paired. 25 − 8 = 17.",
+  "pairs.i24": "Several equal drops of a base fall into an acid. How many H⁺ are left? Tap one. Then tap the check mark.",
+  "pairs.i24.why": "2 × 4 = 8 are paired. 28 − 8 = 20."
+ }
+}

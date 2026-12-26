@@ -1,0 +1,847 @@
+{
+ "topic": "intentions-in-moral-evaluation",
+ "learner": "self",
+ "understand": {
+  "aim": "an intention is what a person is trying to do; the reason behind it (a motive) is why they want it; a wish alone is not yet a plan",
+  "side": "a side effect can be expected without being aimed at; the dentist expects pain but does not aim at it",
+  "three": "the same harm can be meant, careless (a known risk ignored) or an accident",
+  "evidence": "we cannot see into a mind; plans, words and habits give evidence, and we can be wrong",
+  "views": "views differ on how much the aim counts: Kant holds that the will behind an act gives it moral worth; many consequentialists use the aim to judge the person and the results to judge the act; many Buddhist texts tie the weight of a deed to the motive; a well known saying in Islam holds that deeds are judged by intentions",
+  "after": "an accident may still leave something to do: help, say sorry, repair"
+ },
+ "can": {
+  "tell": {
+   "claim": "explain",
+   "does": "tells meant, careless and accidental apart by what the text shows"
+  },
+  "parts": {
+   "claim": "explain",
+   "does": "tells an aim from the reason behind it and from an expected side effect"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "changes only the mind behind an act and sees what follows"
+  },
+  "weigh": {
+   "claim": "transfer",
+   "does": "finds the case that breaks a claim about intentions and mends the claim"
+  }
+ },
+ "errors": {
+  "accident-taken-for-aim": {
+   "looks": "says it was meant, though the text shows no such aim",
+   "suggests": "may read the aim off the result",
+   "next": "ask: what was the person trying to do just then?"
+  },
+  "aim-taken-for-accident": {
+   "looks": "says it was not meant, though the text shows an aim",
+   "suggests": "may look only at how it turned out",
+   "next": "look for a word that shows a plan: so that, in order to, waited until"
+  },
+  "misses-the-known-risk": {
+   "looks": "calls it a pure accident, though the person knew the risk",
+   "suggests": "may think that not meant is the end of the matter",
+   "next": "ask: what did they know or notice before?"
+  },
+  "sees-a-risk-nobody-could-know": {
+   "looks": "calls it careless, though nothing gave a warning",
+   "suggests": "may judge by the result",
+   "next": "ask: which sign could they have seen?"
+  },
+  "mixes-aim-and-reason": {
+   "looks": "mixes up what somebody aims at and why they want it",
+   "suggests": "the two often stand in one sentence",
+   "next": "ask first: trying to do what? then: why that?"
+  },
+  "mixes-aim-and-side-effect": {
+   "looks": "takes an expected side effect for the aim, or the other way round",
+   "suggests": "may think that whoever expects a thing also aims at it",
+   "next": "ask: if this part did not happen, would the plan have failed?"
+  },
+  "mixes-reason-and-side-effect": {
+   "looks": "takes a side effect for the reason, or the other way round",
+   "suggests": "may see both as something behind the act",
+   "next": "ask: did this get the person going, or does it only come along?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "meant-careless-or-accident",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "m": "it was meant",
+     "c": "not meant, but careless (negligent or reckless)",
+     "a": "an accident"
+    },
+    "items": [
+     {
+      "t": "Ravi moves the sign so that the other team takes the wrong path. They get lost.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      }
+     },
+     {
+      "t": "Lena wants her brother to miss the bus. She sets his clock back, and he misses it.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      }
+     },
+     {
+      "t": "Omar hides the scissors so that Kai cannot finish the poster in time.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      }
+     },
+     {
+      "t": "Tess tells the coach a false story in order to keep Mia off the team.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      }
+     },
+     {
+      "t": "Jon waits until the hall is quiet, then slams the door to spoil the song.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      }
+     },
+     {
+      "t": "Ana loosens the lid of the salt so that it falls into the next guest's soup.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      }
+     },
+     {
+      "t": "Bo gives the visitor the wrong room number, hoping for a laugh when they walk in.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      }
+     },
+     {
+      "t": "Nils unplugs the freezer. He wants the ice cream to melt before the party.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      }
+     },
+     {
+      "t": "Two boys pour water on the clay models. They want the other class to start again.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      }
+     },
+     {
+      "t": "Ida leaves a name off the list on purpose. She does not want that person to come.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      }
+     },
+     {
+      "t": "Finn wants to break the vase. He throws a ball at it, misses, and throws again. It breaks.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Sara smiles and says sorry. She had planned for a week to spill ink on the map.",
+      "g": "m",
+      "e": {
+       "c": "aim-taken-for-accident",
+       "a": "aim-taken-for-accident"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The sign says WET FLOOR. Leo runs all the same and knocks a tray over.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      }
+     },
+     {
+      "t": "Kim was told twice that the shelf is loose. She puts the big plant on it. It falls.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      }
+     },
+     {
+      "t": "Pat reads messages while pushing the cart and runs into a stack of jars.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Amir only wants to help. He skips the label and washes the wool sweater hot. It shrinks.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Rosa lends out her friend's book without asking and does not note to whom. It is lost.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      }
+     },
+     {
+      "t": "The guide knows that the path floods. He hopes for a dry day and takes the group there. They get soaked.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      }
+     },
+     {
+      "t": "In a hurry, Mateo leaves the gate open, though he knows the goats. They get out and eat the neighbor's beans.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      }
+     },
+     {
+      "t": "Yuki mixes the paints without closing the lids. Last week that ended in a mess too.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      }
+     },
+     {
+      "t": "Dan is sure he will be fine. He carries nine plates at once, and six break.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Eva cooks for guests. One said that nuts make him ill. She forgets to check the sauce, and he falls ill.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Sam wants to cheer everybody up. He plays loud music beside a door with the sign QUIET, TEST. Nobody inside can think.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The captain hears the storm warning, laughs, and sails out. The cargo gets wet.",
+      "g": "c",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "a": "misses-the-known-risk"
+      }
+     },
+     {
+      "t": "A new chair breaks under Mia. Nothing about it looked wrong.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      }
+     },
+     {
+      "t": "Tom slows down for the bend. A branch falls, and he swerves into the fence.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      }
+     },
+     {
+      "t": "Noor checks the soup for nuts, as the guest had asked. The label on the tin was wrong.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A bird startles Ben. He drops the cup that he was drying.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      }
+     },
+     {
+      "t": "Lin passes the ball as she always does. The wind takes it through a window.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      }
+     },
+     {
+      "t": "Asha follows the map with care. The map was printed wrong, and the group arrives late.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      }
+     },
+     {
+      "t": "The rope was tested that morning. It snaps, and the banner falls on the cake.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      }
+     },
+     {
+      "t": "Hugo sneezes, and his brush makes a line across his sister's picture.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      }
+     },
+     {
+      "t": "Nia turns the key as on every day. This time it breaks in the lock.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      }
+     },
+     {
+      "t": "Otto dislikes the lamp. A gust of wind blows the curtain, and the lamp falls.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Zoe walks round the corner slowly. A cat runs between her feet, and she drops the eggs.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      }
+     },
+     {
+      "t": "Ivan gives away a coat from the box marked FREE. Somebody had put it there by mistake.",
+      "g": "a",
+      "e": {
+       "m": "accident-taken-for-aim",
+       "c": "sees-a-risk-nobody-could-know"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "aim-reason-or-side-effect",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "parts",
+    "groups": {
+     "i": "the aim (the intention)",
+     "r": "the reason behind the aim (the motive)",
+     "s": "a side effect that was expected"
+    },
+    "items": [
+     {
+      "t": "Mei practices every night TO WIN A PLACE IN THE CHOIR.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      }
+     },
+     {
+      "t": "Out of pity, Jan tries TO FREE THE BIRD FROM THE NET.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      }
+     },
+     {
+      "t": "The crew cuts down one tree SO THAT THE FIRE STOPS. They are sorry about the tree.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      }
+     },
+     {
+      "t": "Leo is tired and wants to sleep, but he sets out TO FINISH THE FENCE.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Because she loves her town, Ada writes to everybody. Her plan: THE TOWN GETS A PARK.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      }
+     },
+     {
+      "t": "The dentist drills TO SAVE THE TOOTH, though it will hurt for a while.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      }
+     },
+     {
+      "t": "Kofi is jealous. THE COUSIN IS MEANT TO LOOK SILLY, and the note is written for that.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      }
+     },
+     {
+      "t": "The city is after A SAFE BRIDGE, so it closes the old one for repairs. Many people will be late.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      }
+     },
+     {
+      "t": "Nora feels guilty, so she sets out TO PAY THE MONEY BACK.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      }
+     },
+     {
+      "t": "The nurse turns on the bright light TO FIND THE SPLINTER. It wakes the next patient.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      }
+     },
+     {
+      "t": "What Sam works for in his speech is ALL TEN POINTS SAID IN TIME. He talks fast, and some listeners lose the thread.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      }
+     },
+     {
+      "t": "Proud of the old boat, the club works TO MAKE IT FLOAT AGAIN.",
+      "g": "i",
+      "e": {
+       "r": "mixes-aim-and-reason",
+       "s": "mixes-aim-and-side-effect"
+      }
+     },
+     {
+      "t": "Mei wants a place in the choir BECAUSE SINGING MAKES HER HAPPY.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "OUT OF PITY, Jan tries to free the bird from the net.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "BECAUSE SHE LOVES HER TOWN, Ada works to get a park built.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "Kofi writes the note to make his cousin look silly. HE IS JEALOUS.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "Nora sets out to pay the money back BECAUSE SHE FEELS GUILTY.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "PROUD OF THE OLD BOAT, the club works to make it float again.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "Rosa learns sign language. SHE IS FOND OF HER DEAF NEIGHBOR.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Tarek returns the wallet. HE THINKS OF HOW HE WOULD FEEL WITHOUT HIS.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "FEAR OF LOOKING FOOLISH makes Ben hide his mistake.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "Lea gives half her stall to a newcomer, FOR SHE REMEMBERS HER OWN FIRST DAY.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "MOVED BY HER FAITH, Ruth cooks for forty strangers each week.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "What makes Ivo check every bolt twice is THE THOUGHT OF THE PEOPLE WHO WILL CROSS.",
+      "g": "r",
+      "e": {
+       "i": "mixes-aim-and-reason",
+       "s": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "The crew cuts a gap to stop the fire. They know THAT ONE OLD TREE WILL BE LOST.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "The dentist drills to save the tooth. The drilling is sure TO HURT FOR A WHILE, she says.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "The city repairs the bridge. It knows THAT PEOPLE WILL BE LATE FOR A MONTH.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "Mei practices each night to win a place. She knows THAT THE NEIGHBORS HEAR EVERY NOTE.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "The nurse needs light to find a splinter. The lamp is bound TO WAKE THE NEXT PATIENT, as she sees.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "The baker starts at four to have bread by six. THE STREET SMELLS OF IT, as he knew it would.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "Lin votes for the cheaper roof to save money. She expects THAT IT WILL LOOK PLAIN.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "The judge sends the case back to correct a mistake. She knows IT WILL DISAPPOINT BOTH SIDES.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "To keep her promise, Ana goes to the play. SHE WILL MISS THE GAME, and she knows it.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "The town salts the road to melt the ice. This is known TO LEAVE WHITE MARKS ON SHOES.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "Omar tells the truth to clear his friend. He expects THAT SOMEBODY ELSE WILL BE ANGRY.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     },
+     {
+      "t": "To save water, the school turns off the fountain. THE YARD WILL BE LESS PRETTY, all agree.",
+      "g": "s",
+      "e": {
+       "i": "mixes-aim-and-side-effect",
+       "r": "mixes-reason-and-side-effect"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-act-other-mind",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "A door shuts in somebody's face.",
+      "x": "meant: she sees him and lets go to annoy him; careless: she never looks back at a busy door; accident: a gust tears it from her hand"
+     },
+     {
+      "a": "A secret gets out.",
+      "x": "meant: he tells it to hurt; careless: he talks about it on a full bus; accident: somebody finds the letter that he had locked away"
+     },
+     {
+      "a": "A plant dies while its owner is away.",
+      "x": "meant: the neighbor wants it gone and gives no water; careless: he forgets the date that he wrote down; accident: he waters it, and it had a hidden disease"
+     },
+     {
+      "a": "A joke makes a listener sad.",
+      "x": "meant: she picks the one joke that will sting; careless: she was asked before to leave that subject; accident: nobody could know about it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "one act, and the result stays the same: {a}",
+   "ask": "write the act three times: once meant, once careless, once a pure accident; change only what the person aims at, knows or could have noticed | one way: {x} | mark the words that carry the difference | for each: what does the person still owe afterward, such as a sorry, a repair or a change? | then take the other side: write two sentences for somebody who says that only the result counts | with a partner: read one aloud; they say which of the three it is",
+   "watch": [
+    {
+     "see": "you changed what happens, not what the person knew",
+     "means": "then two things differ, and you cannot see which one matters",
+     "next": "put the result back and change only the mind"
+    },
+    {
+     "see": "your careless one reads like an accident",
+     "means": "the warning is missing",
+     "next": "add one thing the person was told or saw"
+    },
+    {
+     "see": "you owe nothing after an accident",
+     "means": "some see it so; many say that you still help and say sorry",
+     "next": "ask what the other person needs now, whoever is to blame"
+    },
+    {
+     "see": "all three are told apart by one or two words",
+     "means": "you have found what a judge, a teacher or a friend looks for",
+     "next": "try an act that turned out well, with a bad aim"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "find-the-weak-step",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "I meant well, so nobody may blame me.",
+      "b": "Amir meant well, but he skipped the label, and the sweater shrank.",
+      "r": "a good aim counts for you; whether you took care counts too"
+     },
+     {
+      "c": "Nobody can ever know what another person meant.",
+      "b": "She set the clock back, hid the key and laughed about it at lunch.",
+      "r": "we cannot look inside, and we can be wrong; still, plans, words and habits give evidence"
+     },
+     {
+      "c": "It turned out fine, so it was a fine thing to do.",
+      "b": "He tried to spoil the show, and by luck the noise made it better.",
+      "r": "the result was good; whether the act was right is a second question, and thinkers differ on how much the result decides"
+     },
+     {
+      "c": "You saw it coming, so you wanted it.",
+      "b": "The dentist knows that it will hurt and would be glad if it did not.",
+      "r": "to expect a thing is not to aim at it; you may still have to answer for what you expected"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody says: “{c}”",
+   "ask": "say what is right in it | find a case that makes trouble for it before you read on | one case: {b} | say it again so that it is more careful: {r} | now be fair to the first speaker: what would they answer to your case? write two sentences | with a partner: change sides",
+   "watch": [
+    {
+     "see": "you only say that it is wrong",
+     "means": "a case shows more than a no",
+     "next": "tell a short story in which the claim sounds odd"
+    },
+    {
+     "see": "your case also proves the claim",
+     "means": "that happens; the story lacks the one thing that counts",
+     "next": "ask which word in the claim is too strong: nobody, ever, so"
+    },
+    {
+     "see": "your new sentence says always or never",
+     "means": "it may be too strong as well",
+     "next": "look for a case against your own sentence"
+    },
+    {
+     "see": "you find a good answer for the first speaker",
+     "means": "that is what a fair thinker does",
+     "next": "keep both, and say what would settle it for you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how much intentions count against results": "thoughtful people differ, so it is told and argued, never scored",
+  "by accident or on purpose, first look": "right-and-wrong",
+  "law": "courts have their own words and rules; left to a law topic"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/moral-luck/",
+  "https://plato.stanford.edu/entries/double-effect/",
+  "https://plato.stanford.edu/entries/ethics-indian-buddhism/",
+  "https://dorar.net/en/ahadith/45 (summary only)",
+  "https://plato.stanford.edu/entries/kant-moral/"
+ ],
+ "lines": {
+  "tell": "what does the text show about the harm?",
+  "tell.m": "the text shows a plan: the person did it so that this would happen",
+  "tell.w1": "he tried twice; the first miss changes nothing about his aim",
+  "tell.w2": "the sorry does not undo the plan that the text tells",
+  "tell.c": "nobody aimed at the harm; but the person knew of the risk, had been told, or could easily have seen it, and went on",
+  "tell.w3": "looking away while pushing a cart is a risk that Pat could see",
+  "tell.w4": "his aim was good; the label would have warned him",
+  "tell.w5": "he had no bad aim; anybody can see that nine plates are too many",
+  "tell.w6": "the guest had told her; she knew of the danger and did not check",
+  "tell.w7": "a kind aim, but one look at the door would have told him",
+  "tell.a": "nobody aimed at it, and the text shows no warning that anybody could have seen",
+  "tell.w8": "she did check; the mistake was printed on the tin",
+  "tell.w9": "he disliked it, but a dislike is not a plan; the wind did it",
+  "parts": "look at the part in capitals: what is it in this act?",
+  "parts.i": "this is what the person sets out to bring about; if it failed, the plan would have failed",
+  "parts.w1": "wishing for sleep is one thing; the fence is what he is set on doing",
+  "parts.r": "this is what makes the person want it: a feeling, a hope or a belief",
+  "parts.w2": "the fondness is what makes her want it; learning to sign is what she sets out to do",
+  "parts.s": "the person sees it coming but does not try for it; the plan would work without it"
+ }
+}

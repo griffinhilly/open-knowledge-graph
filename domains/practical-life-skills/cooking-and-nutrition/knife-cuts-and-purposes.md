@@ -22,59 +22,83 @@ status: validated
 # Common Knife Cuts and When to Use Them
 
 ## Core Idea
-Different knife cuts (julienne: thin matchsticks; brunoise: tiny cubes; chiffonade: thin ribbons; mince: fine pieces) serve different purposes beyond aesthetics. Smaller, more uniform cuts cook faster and more evenly, hold sauce better, and feel better in the mouth. Large chunks cook slowly and unevenly. Matching cut size to cooking method and ingredient ensures even doneness.
+Heat goes into food from the outside, so a thick piece needs longer. Pieces of one size are done together. Julienne means thin sticks, brunoise tiny cubes, and dice cubes. Chiffonade means ribbons of leaves, and mince means cut very fine. Choose the size by the time the dish cooks.
 
 ## How It's Best Learned
-Cut a carrot into thick chunks, thin sticks, and small cubes. Cook each by the same method (boiling or roasting) and notice how the time to tenderness and final texture differ based on size and shape.
+You can do these steps alone or with a partner. Steps 1 to 4 need no knife.
+
+1. Draw a 2 cm cube and cut it on paper into 1 cm cubes. Count the cubes and the outside.
+2. Draw the five cuts in real size with a ruler.
+3. Look at a soup, a salad and a stew. Which cut is in it, and why?
+4. Write a cutting order with sizes for a dish of 10 minutes and one of 45 minutes.
+5. With a grown-up beside you who stays, they cut a carrot in three sizes and cook it. You time each until a fork slides in.
+
+If you are stuck, ask: how many minutes does the dish have?
+
+Cut: Put down what you hold, press a clean cloth on the cut and shout for a grown-up. If it bleeds heavily, call 911 at once, keep pressing, do not lift the cloth to look, and put more cloth on top.
 
 ## Common Misconceptions
-- Knife cuts are only for fancy plating; they don't affect how food cooks. - All knife cuts are interchangeable; it doesn't matter which cut you use.
+- "Cuts are only for looks." Thickness sets the cooking time.
+- "Smaller is better." Tiny pieces burn or melt away in a long dish.
+- "One size is right for everything in one pan." Hard things are cut smaller, or start earlier.
+- "Smaller pieces are more food." They only have more outside.
+- "Speed shows skill." Even pieces do.
 
 ## Questions
 
 ```yaml
-- question: "You're making a stew that simmers for 45 minutes. Some of your carrots are cut into 2cm chunks and some into 5mm slices, mixed together. What will happen?"
+- question: "A stew cooks for 45 minutes. In it are carrot cubes of 2 cm and slices of 5 mm. How will they come out?"
   type: multiple-choice
   options:
-    - "Both sizes will finish cooking at the same time since they're in the same liquid at the same temperature"
-    - "The chunks will cook faster because they retain more heat in their larger mass"
-    - "The slices will become overcooked and mushy before the chunks have finished cooking through"
-    - "Cut size only affects presentation, not doneness"
-  answer: 2
-  explanation: "Heat moves through food from the outside in. Smaller pieces have more surface area relative to their volume, so heat reaches the center much faster. The 5mm slices will be tender (and then overcooked) in a few minutes; the 2cm chunks may need 20+ minutes. Mixing both sizes in the same pot means one will be mushy before the other is done. This is why matching cut size to cooking method is a functional requirement — it determines whether your dish cooks evenly."
-
-- question: "A recipe calls for brunoise shallots (3mm cubes) for a pan sauce that reduces quickly. A cook substitutes a rough chop of the same shallots, reasoning they'll 'melt down eventually.' What functional difference does this create?"
-  type: multiple-choice
-  options:
-    - "No difference — shallots dissolve completely in any sauce regardless of cut size"
-    - "The rough-chopped shallots will cook unevenly, leaving larger pieces that create concentrated flavor pockets instead of uniform flavor distribution throughout the sauce"
-    - "The substitution is equivalent because flavor compounds are identical at any cut size"
-    - "The rough chop will produce more intense flavor because the larger pieces release more aromatics"
+    - "All soft at the same moment"
+    - "The slices are mush, the cubes are right"
+    - "The cubes are mush, the slices are still hard"
+    - "All hard in the middle"
   answer: 1
-  explanation: "Brunoise is used for quick-reducing sauces precisely because the tiny pieces soften and nearly dissolve into the liquid in the short cooking time available, distributing flavor evenly throughout. Rough-chopped shallots won't fully cook in the same time window, leaving larger pieces with varying degrees of doneness and localized flavor concentration. The cut is a functional choice tied to the cooking method — it's not just aesthetics."
+  explanation: "The way to the middle of a thin slice is short. It is soft in minutes, and the pot goes on."
+
+- question: "A sauce is ready in five minutes. The cook uses big onion wedges and not tiny cubes. What happens?"
+  type: multiple-choice
+  options:
+    - "The sauce gets too thin"
+    - "The wedges burn black at once"
+    - "The wedges stay hard inside"
+    - "Nothing changes"
+  answer: 2
+  explanation: "Five minutes are too short for the heat to reach the middle of a thick piece. Tiny cubes are soft in that time."
 
 - question: "Knife cuts are primarily aesthetic choices that affect plating and presentation but have no significant impact on how food actually cooks."
   type: true-false
   answer: false
-  explanation: "Cut size directly controls cooking time and evenness. Heat penetrates food from the outside in, so piece size determines how long it takes for heat to reach the center. A large dice of carrot may take 20 minutes to tenderize; the same carrot in brunoise takes 3–4 minutes. Beyond timing, cut size affects texture, sauce adhesion, and mouthfeel. The statement reflects the most common misconception about knife cuts — that they're decorative rather than functional."
+  explanation: "Heat comes from outside, so size decides how long the middle takes. A big carrot cube needs many minutes, and a tiny one is soft in a few. Size also changes the bite and how much sauce sticks."
 
-- question: "Uniformity of cut size — all pieces being the same dimensions — matters more for cooking outcomes than which specific cut style (julienne, dice, brunoise) you choose."
+- question: "If hard beets and soft squash share one tray, it helps to cut the beets smaller."
   type: true-false
   answer: true
-  explanation: "Whether you cut into large dice or medium dice is less important than ensuring all pieces are the same size. Uniform pieces finish cooking at the same moment; uneven pieces produce a range of doneness from raw to overcooked in the same pot. This is why professional knife skills emphasize consistency over speed — an even cut is the functional requirement, and speed develops with practice. Mixing sizes, regardless of which cut style you use, is always worse than choosing any one cut and executing it consistently."
+  explanation: "Beets need longer. A shorter way to the middle makes up for it. You can also start them earlier."
 
-- question: "Why does surface area matter so much in cooking, and how does cut size change the relationship between a piece of food's surface and its interior?"
+- question: "A 2 cm cube of potato is cut into cubes of 1 cm. What happens to the amount, the outside and the cooking time? Say why."
   type: short-answer
-  answer: "Heat transfers into food through surface contact, so a piece of food cooks from the outside in. The surface is where Maillard browning and caramelization occur, where flavors from oil, spices, and cooking liquid are absorbed, and where moisture evaporates. Smaller cuts have a higher ratio of surface area to volume — a 3mm brunoise cube has dramatically more surface area relative to its mass than a 2cm dice cube of the same total weight. This means smaller pieces cook faster (heat reaches the center sooner), develop more browning (more exposed surface), hold sauce better (more surface to cling to), and have a more tender texture. The cut is essentially a decision about how much of the ingredient's interior is left unexposed to the cooking environment."
-  explanation: "Surface area to volume ratio is the underlying physics principle behind all knife cut choices. Understanding it lets you predict how any cut will behave in any cooking method, rather than just following rules by rote."
+  answer: "The amount stays the same. The outside doubles, from 24 to 48 square centimeters. The way to the middle is half as long, so it cooks much faster."
+  explanation: "Eight cubes, each with 6 square centimeters: 48. More outside also means faster browning and faster drying."
 ```
 
 ## Explainer
 
-The way you cut an ingredient is a cooking decision, not just a presentation decision. Heat moves through food from the outside in, so the size and shape of a piece directly controls how long it takes to cook and how evenly it cooks throughout. A large dice of carrot (roughly 2 cm cubes) in a stew might take 20 minutes to become tender at its center; the same carrot cut into a small brunoise (3 mm cubes) becomes tender in 3–4 minutes. If you mix large and small pieces in the same pot, some will be mushy before others are done. This is why matching your cut to your cooking method is a functional requirement, not an aesthetic preference.
+A cut is a decision about time. Heat comes from outside, so the middle is last.
 
-The standard cuts form a logical size hierarchy, and most derive from the same starting shapes. Begin by squaring off a vegetable into a uniform plank. **Julienne** cuts those planks into thin matchsticks (typically 3 mm × 3 mm × 5 cm). Stack the julienne sticks and cut across them to produce **brunoise** — tiny 3 mm cubes with enormous surface area, ideal for sauces, fine garnishes, or anything where you want the ingredient to nearly dissolve into the dish. Larger versions of the same logic produce medium and large **dices** (6 mm and 2 cm cubes). **Chiffonade** applies specifically to leafy ingredients: stack the leaves, roll them tightly, and slice across the roll into thin ribbons — used for basil, spinach, or cabbage where you want shreds rather than chunks. **Mincing** produces the finest possible pieces, used for garlic, shallots, herbs, or chili, where you want the flavor distributed throughout rather than localized in bites.
+**One example.** A potato cube has edges of 2 cm. It has six sides of 4 square cm each, so its outside is 24 square cm. Now cut each edge in two. You get 8 small cubes, each with 6 square cm of outside. Together that is 48. It is the same potato with twice the outside. The way to the middle is half as long.
 
-Each cut has specific functional advantages. Julienne cuts are ideal for quick stir-fries and raw salads where you want maximum surface contact with heat or dressing. Brunoise appears in refined sauces (a classic mirepoix uses medium dice for long braises but finer cuts for pan sauces that reduce quickly). Chiffonade releases the aromatic oils from leafy herbs through the cut edges while keeping a pleasant texture. Minced aromatics release flavor into fat or oil more completely than larger cuts because there's far more cut surface exposed.
+Here are the cuts, each with a use.
 
-**Uniformity** is the underlying principle behind all of them. It does not matter much whether you cut a carrot into large dice or medium dice — what matters is that all the pieces are the same size, so they all finish cooking at the same moment. This is why professional knife skills emphasize consistent, even cuts above speed. Speed comes with practice, but evenness is a discipline you can apply from the first time you pick up a knife. One practical exercise: cut a vegetable three ways — rough and uneven, large uniform dice, and small uniform dice — cook all three identically, and taste them side by side. The difference in doneness, texture, and how they hold up to saucing will make the principle concrete and unforgettable.
+- Large dice: cubes of about 2 cm, for a stew.
+- Julienne: sticks about 3 mm thick, for a quick pan or a salad.
+- Brunoise: cubes of about 3 mm, for a quick sauce.
+- Chiffonade: leaves rolled and cut across, for the top at the end.
+- Mince: cut as fine as possible, for garlic and herbs.
+
+Pieces of even size are done together. Mixed sizes in one pan give some mush and some stones. With mixed vegetables, the hard ones are cut smaller, or they go into the pan earlier.
+
+Cooks cut a flat side first, so the food lies still. Their fingertips curl in like a claw. Using a sharp knife is learned beside a grown-up who stays. A page cannot teach it.
+
+Cooking is for doing with a grown-up in the kitchen. The grown-up handles the heat and the blade. On your own, you plan, read and judge on paper.

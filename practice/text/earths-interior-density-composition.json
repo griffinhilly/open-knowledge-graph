@@ -1,0 +1,156 @@
+{
+ "title": "Inside the Earth",
+ "intro": "You are learning what the layers inside the Earth are made of, why it gets denser toward the middle and how anybody can know.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "You typed a number from the question before working anything out.",
+   "next": "Ask how much one cubic centimeter has."
+  },
+  "goes-the-wrong-way": {
+   "means": "You may have multiplied because both numbers were there.",
+   "next": "Ask whether one cubic centimeter can hold more grams than the whole lump."
+  },
+  "adds-or-takes-instead": {
+   "means": "You may see two numbers and not yet what they mean.",
+   "next": "Share the grams out over the cubic centimeters."
+  },
+  "one-off": {
+   "means": "This looks like a slip in the times table.",
+   "next": "Check that your answer times the second number gives the first."
+  },
+  "goes-by-one-number": {
+   "means": "You may have looked at the mass only.",
+   "next": "Work out one cubic centimeter of each lump."
+  },
+  "mixes-up-the-two-numbers": {
+   "means": "You may have divided the wrong way round.",
+   "next": "Divide the grams by the cubic centimeters."
+  },
+  "calls-them-equal": {
+   "means": "You may not have worked out both lumps.",
+   "next": "Write down both results."
+  },
+  "takes-it-for-other-stuff": {
+   "means": "You may think that denser always means other atoms.",
+   "next": "Ask whether the recipe changed, or only the packing."
+  },
+  "takes-it-for-packing": {
+   "means": "You may think that pressure explains every difference.",
+   "next": "Ask whether there is rock on both sides."
+  },
+  "takes-it-for-state": {
+   "means": "You may be mixing up the state, solid or liquid, with the material.",
+   "next": "Ask whether the text tells if it flows, or how dense it is."
+  }
+ },
+ "tasks": {
+  "weigh-the-core": {
+   "title": "Weigh the core",
+   "materials": "paper, a pencil and a calculator",
+   "setup": "The whole Earth: {a}.\n{m}.",
+   "say": "Rock you can pick up has about 2.7 to 3 grams in a cubic centimeter. What does the average of 5.5 tell you at once?\nWork out the mantle. Check: {r}.\nWhat is left for the core, together with the thin crust? Check: {c}.\nIron on a table has about 7.9. Why is the core denser still?\nNobody has been down there. Write down which three numbers you have trusted.",
+   "watch": [
+    {
+     "see": "If you averaged 3 and 11 and wondered why you did not get 5.5:",
+     "means": "The parts are not equally large.",
+     "next": "Compare how much room the mantle and the core take up."
+    },
+    {
+     "see": "If you divided volume by mass:",
+     "means": "Then dense stuff gets a small number.",
+     "next": "Put mass first, to get grams in one cubic centimeter."
+    },
+    {
+     "see": "If your result differs a little:",
+     "means": "The shares are rounded, so a small difference is fine.",
+     "next": "Check that your core is still far denser than rock."
+    },
+    {
+     "see": "If you wrote that the core must be gold or lead because it is so dense:",
+     "means": "Squeezed iron fits, and iron is common in meteorites.",
+     "next": "Add one more clue, such as how waves run through the core."
+    }
+   ],
+   "values": {
+    "mass 100 units, volume 100 units: average 1; that stands for 5.5 grams in a cubic centimeter": "call its volume 100 parts and its mass 100 parts. An average of 1 then stands for 5.5 grams in a cubic centimeter",
+    "the mantle takes 84 of the 100 parts of volume and has 67 of the 100 parts of mass": "The mantle takes 84 of the 100 parts of volume and has 67 of the 100 parts of mass"
+   }
+  },
+  "claim-and-evidence": {
+   "title": "Claim and evidence",
+   "materials": "paper and pencil",
+   "setup": "Claim:\n“{x}”\nEvidence: {e}.",
+   "say": "Does the evidence fit the claim?\nSay the step between them: “If the claim were true, then we should see …”\nDraw the Earth cut in half and mark the place the claim is about.\nRewrite the claim so that it fits the evidence.\nCompare:\n“{b}”\nWhat else would have to be measured to make you surer?",
+   "watch": [
+    {
+     "see": "If you only repeated the evidence:",
+     "means": "The step between claim and evidence is the point.",
+     "next": "Begin with “If it were true, then”."
+    },
+    {
+     "see": "If you drew the crust thick:",
+     "means": "On average it is less than 1 part in 100 of the way to the middle.",
+     "next": "Draw it as a single pencil line."
+    },
+    {
+     "see": "If you wrote that creeping means liquid:",
+     "means": "Glaciers are solid and creep too.",
+     "next": "Ask what the S waves show."
+    },
+    {
+     "see": "When you wonder who measured 5.5:",
+     "means": "The size of the Earth and its pull give its mass, and mass and volume give the average.",
+     "next": "Write those two steps in your own words."
+    }
+   ]
+  },
+  "grams-in-one": {
+   "title": "Grams in one",
+   "about": "This checks that you can find the mass of one cubic centimeter."
+  },
+  "which-is-denser": {
+   "title": "Which is denser?",
+   "about": "This checks that you can compare two lumps by mass and size together."
+  },
+  "why-denser-here": {
+   "title": "What is this about?",
+   "about": "This checks that you can tell material, packing and state apart."
+  }
+ },
+ "lines": {
+  "why": "What is this about? Tap one. Then tap the check mark.",
+  "why.m": "The kinds of atoms differ.",
+  "why.p": "Pressure brings the same atoms closer together.",
+  "why.s": "It is about whether the stuff can flow or shake sideways.",
+  "why.r1": "Silicate rock above, metal below.",
+  "why.r2": "The recipe differs: 3.0 against 2.7.",
+  "why.r3": "One is metal, the other rock: other atoms.",
+  "why.r4": "The materials sorted themselves.",
+  "why.r5": "Nickel is another kind of atom, so this is about the recipe.",
+  "why.r6": "Above and below that depth there are different elements.",
+  "why.r7": "Granite and basalt are made of different minerals.",
+  "why.r8": "Something with lighter atoms must be mixed into the iron.",
+  "why.r9": "Other atoms, lower density.",
+  "why.r10": "Pressure is the same, so only the material differs.",
+  "why.r11": "The same atoms in a new order.",
+  "why.r12": "Same recipe, denser crystals.",
+  "why.r13": "More weight presses from above.",
+  "why.r14": "The squeeze is gone, the atoms stay the same.",
+  "why.r15": "The same metal under enormous pressure.",
+  "why.r16": "Nothing new is added. It is squeezed.",
+  "why.r17": "Only the order of the atoms changes.",
+  "why.r18": "Nothing was added. The same atoms have moved closer.",
+  "why.r19": "One is the squeezed form of the other.",
+  "why.r20": "It is rock on both sides.",
+  "why.r21": "Sideways shaking dies out in a liquid.",
+  "why.r22": "The pressure is so high there.",
+  "why.r23": "It must be able to flow.",
+  "why.r24": "Only a solid lets them pass.",
+  "why.r25": "The same metal, solid and liquid.",
+  "why.r26": "Melted against solid rock.",
+  "why.r27": "Nearly the same material on both sides.",
+  "why.r28": "Solid things can creep.",
+  "why.r29": "The two waves together tell it.",
+  "why.r30": "Liquid becomes solid."
+ }
+}

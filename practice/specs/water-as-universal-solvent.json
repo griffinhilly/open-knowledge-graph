@@ -1,0 +1,837 @@
+{
+ "topic": "water-as-universal-solvent",
+ "learner": "self",
+ "understand": {
+  "polar": "a water molecule is bent; its oxygen end is slightly minus, its hydrogen ends are slightly plus: it is polar",
+  "ions": "it surrounds ions: the oxygen end turns to plus ions, the hydrogen ends to minus ions, and pulls them out of the crystal",
+  "molecules": "it also takes up molecules with charged ends of their own, such as sugar; these stay whole",
+  "not": "oil, wax and many plastics have no such ends; water molecules hold on to one another and leave them out",
+  "limit": "universal is an exaggeration: water dissolves more substances than any other common liquid, not all, and never any amount; some ion solids such as chalk hardly dissolve",
+  "other": "like dissolves like is a rule of thumb: oil takes up wax and grease"
+ },
+ "can": {
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason in the particles for what dissolves"
+  },
+  "end": {
+   "claim": "explain",
+   "does": "explains dissolving with the two ends of water, and finds the wrong step"
+  },
+  "like": {
+   "claim": "transfer",
+   "does": "plans a comparison of water and oil and explains it"
+  },
+  "model": {
+   "claim": "produce",
+   "does": "shows with paper how a crystal comes apart"
+  }
+ },
+ "errors": {
+  "takes-it-for-ions": {
+   "looks": "says ions",
+   "suggests": "may think of salt with everything that dissolves",
+   "next": "does it split into charged bits, or stay whole?"
+  },
+  "takes-it-for-molecules": {
+   "looks": "says molecules with charged ends",
+   "suggests": "may not think of metal and nonmetal joined as ions",
+   "next": "is it a salt?"
+  },
+  "says-it-stays-out": {
+   "looks": "says that it hardly dissolves",
+   "suggests": "may go by looks",
+   "next": "what would you find in the water after filtering?"
+  },
+  "turns-the-ends-round": {
+   "looks": "swaps the two ends of the water molecule",
+   "suggests": "may think that like goes to like in charge as well",
+   "next": "unlike charges pull"
+  },
+  "breaks-the-molecule": {
+   "looks": "lets molecules break up",
+   "suggests": "may think that dissolving destroys",
+   "next": "after drying the same stuff is there again"
+  },
+  "mixes-with-melting": {
+   "looks": "takes dissolving for melting",
+   "suggests": "both make a solid go out of sight",
+   "next": "is heat needed, or a second substance?"
+  },
+  "thinks-water-takes-all": {
+   "looks": "thinks that water dissolves everything",
+   "suggests": "the nickname says so",
+   "next": "what are cups and boats made of?"
+  },
+  "pushes-oil-away": {
+   "looks": "thinks that oil is pushed off",
+   "suggests": "it looks as if they hated each other",
+   "next": "water holds on to water more strongly"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-does-it-dissolve",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "groups": {
+     "i": "it dissolves as separate ions",
+     "m": "it dissolves as whole molecules",
+     "n": "next to nothing dissolves"
+    },
+    "items": [
+     {
+      "t": "table salt: Na⁺ and Cl⁻",
+      "g": "i",
+      "e": {
+       "m": "takes-it-for-molecules",
+       "n": "says-it-stays-out"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "potassium chloride, a salt: K⁺ and Cl⁻",
+      "g": "i",
+      "e": {
+       "m": "takes-it-for-molecules",
+       "n": "says-it-stays-out"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "baking soda: Na⁺ and HCO₃⁻",
+      "g": "i",
+      "e": {
+       "m": "takes-it-for-molecules",
+       "n": "says-it-stays-out"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Epsom salt: Mg²⁺ and SO₄²⁻",
+      "g": "i",
+      "e": {
+       "m": "takes-it-for-molecules",
+       "n": "says-it-stays-out"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "washing soda: Na⁺ and CO₃²⁻",
+      "g": "i",
+      "e": {
+       "m": "takes-it-for-molecules",
+       "n": "says-it-stays-out"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "calcium chloride, for icy roads: Ca²⁺ and Cl⁻",
+      "g": "i",
+      "e": {
+       "m": "takes-it-for-molecules",
+       "n": "says-it-stays-out"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "potassium nitrate: K⁺ and NO₃⁻",
+      "g": "i",
+      "e": {
+       "m": "takes-it-for-molecules",
+       "n": "says-it-stays-out"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "sodium fluoride: Na⁺ and F⁻",
+      "g": "i",
+      "e": {
+       "m": "takes-it-for-molecules",
+       "n": "says-it-stays-out"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "copper sulfate, blue: Cu²⁺ and SO₄²⁻",
+      "g": "i",
+      "e": {
+       "m": "takes-it-for-molecules",
+       "n": "says-it-stays-out"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "ammonium chloride: NH₄⁺ and Cl⁻",
+      "g": "i",
+      "e": {
+       "m": "takes-it-for-molecules",
+       "n": "says-it-stays-out"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "table sugar",
+      "g": "m",
+      "e": {
+       "i": "takes-it-for-ions",
+       "n": "says-it-stays-out"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "grape sugar",
+      "g": "m",
+      "e": {
+       "i": "takes-it-for-ions",
+       "n": "says-it-stays-out"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "rubbing alcohol",
+      "g": "m",
+      "e": {
+       "i": "takes-it-for-ions",
+       "n": "says-it-stays-out"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "vitamin C",
+      "g": "m",
+      "e": {
+       "i": "takes-it-for-ions",
+       "n": "says-it-stays-out"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "urea, a fertilizer",
+      "g": "m",
+      "e": {
+       "i": "takes-it-for-ions",
+       "n": "says-it-stays-out"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "the sweetener xylitol",
+      "g": "m",
+      "e": {
+       "i": "takes-it-for-ions",
+       "n": "says-it-stays-out"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "glycerin, a thick liquid in skin cream",
+      "g": "m",
+      "e": {
+       "i": "takes-it-for-ions",
+       "n": "says-it-stays-out"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "acetone, a nail polish remover",
+      "g": "m",
+      "e": {
+       "i": "takes-it-for-ions",
+       "n": "says-it-stays-out"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "antifreeze for cars, a molecule with two OH places",
+      "g": "m",
+      "e": {
+       "i": "takes-it-for-ions",
+       "n": "says-it-stays-out"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "fruit sugar",
+      "g": "m",
+      "e": {
+       "i": "takes-it-for-ions",
+       "n": "says-it-stays-out"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "cooking oil",
+      "g": "n",
+      "e": {
+       "i": "thinks-water-takes-all",
+       "m": "thinks-water-takes-all"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "candle wax",
+      "g": "n",
+      "e": {
+       "i": "thinks-water-takes-all",
+       "m": "thinks-water-takes-all"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "sand, that is quartz",
+      "g": "n",
+      "e": {
+       "i": "thinks-water-takes-all",
+       "m": "thinks-water-takes-all"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "chalk: Ca²⁺ and CO₃²⁻",
+      "g": "n",
+      "e": {
+       "i": "thinks-water-takes-all",
+       "m": "thinks-water-takes-all"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "silver chloride: Ag⁺ and Cl⁻",
+      "g": "n",
+      "e": {
+       "i": "thinks-water-takes-all",
+       "m": "thinks-water-takes-all"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "crumbs of a plastic bag",
+      "g": "n",
+      "e": {
+       "i": "thinks-water-takes-all",
+       "m": "thinks-water-takes-all"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "iron nails",
+      "g": "n",
+      "e": {
+       "i": "thinks-water-takes-all",
+       "m": "thinks-water-takes-all"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "gold leaf",
+      "g": "n",
+      "e": {
+       "i": "thinks-water-takes-all",
+       "m": "thinks-water-takes-all"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "gasoline",
+      "g": "n",
+      "e": {
+       "i": "thinks-water-takes-all",
+       "m": "thinks-water-takes-all"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "window glass, crushed",
+      "g": "n",
+      "e": {
+       "i": "thinks-water-takes-all",
+       "m": "thinks-water-takes-all"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-end-and-why",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "end",
+    "items": [
+     {
+      "id": "i1",
+      "a": "the oxygen end",
+      "no": {
+       "the hydrogen ends": "turns-the-ends-round",
+       "any end will do": "turns-the-ends-round"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "the hydrogen ends",
+      "no": {
+       "the oxygen end": "turns-the-ends-round",
+       "any end will do": "turns-the-ends-round"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "the oxygen end",
+      "no": {
+       "the hydrogen ends": "turns-the-ends-round",
+       "none, it is a metal": "says-it-stays-out"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "it stays whole and is surrounded by water",
+      "no": {
+       "it falls apart into carbon and water, bit by bit": "breaks-the-molecule",
+       "it turns liquid like hot sugar": "mixes-with-melting"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "the same sugar is left",
+      "no": {
+       "nothing is left": "breaks-the-molecule",
+       "a new stuff is left": "breaks-the-molecule"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "the salt dissolved",
+      "no": {
+       "the salt burned up": "breaks-the-molecule",
+       "the salt turned soft and ran": "mixes-with-melting"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "water molecules hold on to one another",
+      "no": {
+       "oil and water push each other off": "pushes-oil-away",
+       "oil is too heavy to get in between them": "thinks-water-takes-all"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "it is less dense than water",
+      "no": {
+       "it is lighter however much there is": "pushes-oil-away",
+       "water pushes away what it hates": "pushes-oil-away"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "no, it would lie below",
+      "no": {
+       "yes, all oils and such float": "pushes-oil-away",
+       "it would dissolve in the end": "thinks-water-takes-all"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "into warm oil",
+      "no": {
+       "into salt water": "thinks-water-takes-all",
+       "into cold tea": "thinks-water-takes-all"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "it lies on the bottom",
+      "no": {
+       "it is gone after stirring": "thinks-water-takes-all",
+       "it floats up as a layer": "pushes-oil-away"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "one end holds grease, one holds water",
+      "no": {
+       "it melts the grease with its warmth": "mixes-with-melting",
+       "it turns the grease into plain water": "breaks-the-molecule"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "let the water dry up and look",
+      "no": {
+       "hold it against the light": "says-it-stays-out",
+       "pour it through a paper filter and look": "says-it-stays-out"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "salt gives charged particles, sugar does not",
+      "no": {
+       "salt is a metal, and metals conduct": "takes-it-for-molecules",
+       "sugar is not dissolved at all, it hides": "says-it-stays-out"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "the glass that holds it",
+      "no": {
+       "the salt shaker": "thinks-water-takes-all",
+       "the honey jar with its honey": "thinks-water-takes-all"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "all ion solids dissolve",
+      "no": {
+       "like charges push apart": "turns-the-ends-round",
+       "oil floats on water": "pushes-oil-away"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "the solvent",
+      "no": {
+       "the solute": "takes-it-for-ions",
+       "the solution": "mixes-with-melting"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "yes, fish live on dissolved oxygen",
+      "no": {
+       "no, it would always bubble out again": "says-it-stays-out",
+       "only if it is melted first": "mixes-with-melting"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "warm water holds less gas",
+      "no": {
+       "gas melts in the cold liquid": "mixes-with-melting",
+       "cold water has no charged ends": "turns-the-ends-round"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "how fast it goes, and how much fits",
+      "no": {
+       "only in hot tea does it dissolve at all": "mixes-with-melting",
+       "in hot tea the sugar is destroyed": "breaks-the-molecule"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "some stays on the bottom",
+      "no": {
+       "it always goes in": "thinks-water-takes-all",
+       "the water turns into salt": "breaks-the-molecule"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "it is bent, and oxygen pulls the electrons more",
+      "no": {
+       "it has lost an electron": "takes-it-for-ions",
+       "its atoms are plus and minus ions held together": "takes-it-for-ions"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "its two ends would be alike",
+      "no": {
+       "it would be an ion": "takes-it-for-ions",
+       "nothing at all": "thinks-water-takes-all"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "it only parts the ions from one another",
+      "no": {
+       "it breaks the sulfur into small bits": "breaks-the-molecule",
+       "it melts the sulfur out": "mixes-with-melting"
+      }
+     },
+     {
+      "id": "i25",
+      "a": "hardly soluble is not the same as never",
+      "no": {
+       "limestone melts slowly in warm rain": "mixes-with-melting",
+       "rain dissolves all kinds of rock equally well": "thinks-water-takes-all"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "many needed substances travel dissolved in it",
+      "no": {
+       "water dissolves the body slowly from within": "thinks-water-takes-all",
+       "water makes new sugar": "breaks-the-molecule"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "the one with the oily chains",
+      "no": {
+       "the one with the many OH places": "takes-it-for-molecules",
+       "neither, water takes all": "thinks-water-takes-all"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "water finds nothing to hold on to",
+      "no": {
+       "the oil has melted in": "mixes-with-melting",
+       "the oil has turned into ions there": "takes-it-for-ions"
+      }
+     },
+     {
+      "id": "i29",
+      "a": "no, tiny fat drops float in it",
+      "no": {
+       "yes, white is simply the color of it": "thinks-water-takes-all",
+       "no, the milk sugar lies on the bottom": "says-it-stays-out"
+      }
+     },
+     {
+      "id": "i30",
+      "a": "the water molecules, which never rest",
+      "no": {
+       "the ink, which swims by itself": "breaks-the-molecule",
+       "the cold of the water around it": "mixes-with-melting"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "like-dissolves-like",
+   "can": "like",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "half a teaspoon of sugar",
+      "r": "in water it goes out of sight; in oil it stays on the bottom",
+      "w": "sugar molecules have charged places; oil has none to hold them"
+     },
+     {
+      "a": "half a teaspoon of salt",
+      "r": "in water it goes out of sight; in oil the grains stay as they are",
+      "w": "only water has ends that can pull the ions out"
+     },
+     {
+      "a": "two drops of food coloring",
+      "r": "in water it spreads; in oil it hangs as small balls and sinks",
+      "w": "food coloring is mostly water with dye; it stays apart from the oil"
+     }
+    ]
+   },
+   "materials": "two small clear plastic cups, cold water, a little cooking oil, two teaspoons, and {a} for each cup",
+   "setup": "cup 1: water two fingers high | cup 2: oil two fingers high",
+   "ask": "say what you expect in each cup | put {a} into each and stir equally, or leave the coloring unstirred | usual result: {r} | draw why with plus and minus ends: {w} | what must be equal in both cups for a fair test? | which stain needs soap, and which goes with plain water?",
+   "watch": [
+    {
+     "see": "some sugar stays in the water too",
+     "means": "perhaps it was not stirred long enough",
+     "next": "stir on, or take less"
+    },
+    {
+     "see": "you say the oil is too thick for it",
+     "means": "a good second guess",
+     "next": "thin oils do not dissolve sugar either: no charged places there"
+    },
+    {
+     "see": "you say it melted",
+     "means": "nothing was warmed",
+     "next": "say who took it in"
+    },
+    {
+     "see": "you name plus and minus ends",
+     "means": "then you can predict new cases",
+     "next": "salt, candle wax, honey: which cup?"
+    }
+   ],
+   "safety": "kitchen things only, no cleaners; nothing is heated and nobody tastes a test | wipe up oil at once, it is slippery | oil does not go down the drain: soak it up with paper and put it in the trash | food coloring stains"
+  },
+  {
+   "id": "water-and-the-crystal",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "table salt: 8 slips Na⁺ and 8 slips Cl⁻, laid like a chessboard",
+      "t": "the O end to Na⁺, the H ends to Cl⁻",
+      "q": "what would water have to do with sand, where all atoms are tied in one net?"
+     },
+     {
+      "c": "sugar: 9 large slips, each with several small plus and minus marks on its edge",
+      "t": "the O end to a plus mark, an H end to a minus mark",
+      "q": "what stays whole here that came apart in salt?"
+     }
+    ]
+   },
+   "materials": "paper, scissors, pencil; about 20 bent water molecules cut out, O marked slightly minus, each H slightly plus",
+   "setup": "lay out {c}",
+   "ask": "let water come to a corner first: which end goes where? | check: {t} | take one slip out, with four to six waters around it, and go on as long as your water lasts (20 waters are enough for three to five slips) | why do corners and edges go first? | {q} | tell it aloud as a story in five sentences, without the words melt and vanish",
+   "watch": [
+    {
+     "see": "the waters all lie the same way round",
+     "means": "the ends matter",
+     "next": "look at the sign of the slip first"
+    },
+    {
+     "see": "one water is enough for one ion in your model",
+     "means": "a single one pulls too weakly",
+     "next": "surround it"
+    },
+    {
+     "see": "you say why small grains dissolve faster",
+     "means": "more corners and edges at once",
+     "next": "cut a crystal into two and count the edges"
+    },
+    {
+     "see": "you run out of water before all the slips are free",
+     "means": "so does real water at some point",
+     "next": "what lies on the bottom then?"
+    }
+   ],
+   "safety": "scissors: sit down to cut"
+  }
+ ],
+ "jobs": {
+  "why it dissolves": "why-does-it-dissolve",
+  "counterexample": "rows on chalk, sand and silver chloride",
+  "new place": "like-dissolves-like",
+  "find the error": "which-end-and-why"
+ },
+ "left_out": {
+  "which kitchen things dissolve": "dissolving-and-solutions, for ages 7 to 11",
+  "how much dissolves": "saturation-and-dissolving-limits",
+  "bonds as such": "later topics"
+ },
+ "sources": [
+  "https://www.usgs.gov/special-topics/water-science-school/science/water-universal-solvent",
+  "https://en.wikipedia.org/wiki/Solubility"
+ ],
+ "lines": {
+  "why": "in a lab, a little of it is stirred into water at room temperature; what happens, and why?",
+  "why.i": "plus and minus ions leave the crystal, each one surrounded by water",
+  "why.m": "molecules with slightly charged places are taken in between the water molecules",
+  "why.n": "the water cannot pull its particles away",
+  "why.r1": "sodium turns to the oxygen ends, chloride to the hydrogen ends",
+  "why.r2": "built like table salt",
+  "why.r3": "HCO₃⁻ stays together as one ion",
+  "why.r4": "the inner bonds of SO₄²⁻ hold; only the ions part",
+  "why.r5": "sodium salts dissolve well",
+  "why.r6": "two Cl⁻ for each Ca²⁺",
+  "why.r7": "nitrates dissolve well",
+  "why.r8": "a salt that parts in water",
+  "why.r9": "the blue color spreads with the copper ions",
+  "why.r10": "NH₄⁺ goes into the water as one piece",
+  "why.r11": "many OH places on each molecule hold on to water",
+  "why.r12": "small molecules with many OH places",
+  "why.r13": "its OH end fits in among the water",
+  "why.r14": "a molecule with several OH places; hardly any of it splits",
+  "why.r15": "molecules with charged ends, which stay whole",
+  "why.r16": "much like a sugar in its OH places",
+  "why.r17": "three OH places on a small molecule",
+  "why.r18": "its oxygen end is slightly minus",
+  "why.r19": "it mixes with water in any amount",
+  "why.r20": "another small molecule with many OH places",
+  "why.r21": "long chains with no charged places; water holds on to water",
+  "why.r22": "chains as in oil, only longer",
+  "why.r23": "its atoms are tied to each other in one great net",
+  "why.r24": "the ions hold each other too tightly, although it is made of ions",
+  "why.r25": "an ion solid that water can hardly part",
+  "why.r26": "very long chains with no charged places",
+  "why.r27": "metal atoms hold together; rust would be a new substance, not dissolved iron",
+  "why.r28": "the atoms hold on to one another",
+  "why.r29": "small chains, no charged places",
+  "why.r30": "one great net, as in sand",
+  "end.i1": "which part of the water molecules turns toward a sodium ion, Na⁺?",
+  "end.i1.why": "the oxygen end is slightly minus, and unlike charges pull",
+  "end.i2": "which part of the water molecules turns toward a chloride ion, Cl⁻?",
+  "end.i2.why": "the hydrogen ends are slightly plus",
+  "end.i3": "and toward a magnesium ion, Mg²⁺?",
+  "end.i3.why": "a plus ion again, here even twice plus",
+  "end.i4": "what happens to a sugar molecule when sugar dissolves?",
+  "end.i4.why": "only the molecules part from one another",
+  "end.i5": "and when the water dries up?",
+  "end.i5.why": "nothing in it was changed",
+  "end.i6": "somebody writes: the salt melted in the water. what fits better?",
+  "end.i6.why": "no heat was needed, but a second substance was; salt melts only when it is extremely hot",
+  "end.i7": "why does oil not go into water?",
+  "end.i7.why": "oil has no charged places that could take part",
+  "end.i8": "why does oil lie on top?",
+  "end.i8.why": "that it stays apart and that it floats are two different things",
+  "end.i9": "would a liquid that does not mix and is denser than water also lie on top?",
+  "end.i9.why": "density decides the place, not whether it mixes",
+  "end.i10": "wax does not go into water. where is it more likely to go?",
+  "end.i10.why": "like dissolves like: chains among chains",
+  "end.i11": "sugar in cooking oil: what do you expect?",
+  "end.i11.why": "sugar has charged places, oil has none to hold on to them",
+  "end.i12": "how does soap help greasy hands?",
+  "end.i12.why": "with soap around it, the grease goes off with the water",
+  "end.i13": "a salt solution is as clear as water. how do you show that something is in it, with no tasting?",
+  "end.i13.why": "the ions pass any paper filter and cannot be seen",
+  "end.i14": "why can salt water pass an electric current and sugar water hardly?",
+  "end.i14.why": "ions can carry charge; whole sugar molecules have none to spare",
+  "end.i15": "water is called the universal solvent. which thing in your kitchen shows best that this is too much?",
+  "end.i15.why": "a liquid that dissolved everything could not be kept in anything",
+  "end.i16": "chalk is made of ions and hardly dissolves. which rule does that break?",
+  "end.i16.why": "in chalk the ions hold each other too tightly",
+  "end.i17": "what do you call the water in salt water?",
+  "end.i17.why": "the solvent takes in, the solute is taken in, both together are the solution",
+  "end.i18": "can a gas dissolve in water?",
+  "end.i18.why": "a little oxygen fits in among the water molecules",
+  "end.i19": "cold drinks keep their fizz longer than warm ones. what does that show?",
+  "end.i19.why": "for most gases, warmer means less is held",
+  "end.i20": "a spoon of sugar in cold tea and one in hot tea: what differs?",
+  "end.i20.why": "heat helps, but it is no condition",
+  "end.i21": "you go on adding salt and stirring. what happens at last?",
+  "end.i21.why": "at some point the water holds no more",
+  "end.i22": "why is a water molecule polar?",
+  "end.i22.why": "the shared electrons are more often near the oxygen; as a whole it is neutral",
+  "end.i23": "if water were straight, with the oxygen in the middle, what would change?",
+  "end.i23.why": "the pulls to both sides would cancel, and it would dissolve salt badly",
+  "end.i24": "a note says: water breaks the bonds inside SO₄²⁻. what is right?",
+  "end.i24.why": "SO₄²⁻ swims off as one piece",
+  "end.i25": "rain water runs over limestone for thousands of years, and caves form. what does that show?",
+  "end.i25.why": "rain also holds a little acid, which helps",
+  "end.i26": "why are blood and plant sap mostly water?",
+  "end.i26.why": "sugar, salts and some oxygen go along; fats need carriers",
+  "end.i27": "which vitamin needs some fat to be taken up well: one with many OH places, or one with long oily chains?",
+  "end.i27.why": "like dissolves like",
+  "end.i28": "an oil stain on a paper bag stays when you dab it with water. why?",
+  "end.i28.why": "oil has no charged places",
+  "end.i29": "milk looks white. is all of it dissolved?",
+  "end.i29.why": "a solution is clear; the drops send light in all directions",
+  "end.i30": "one drop of ink in still water spreads without stirring. who moves it?",
+  "end.i30.why": "they bump it to and fro until it is everywhere"
+ }
+}

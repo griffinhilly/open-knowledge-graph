@@ -1,0 +1,818 @@
+{
+ "topic": "vagueness-sorites-paradox",
+ "learner": "self",
+ "understand": {
+  "vague": "a vague word has clear cases, clear non-cases and borderline cases, where even somebody who sees everything and knows the word hesitates",
+  "not_two": "vague is not ambiguous: “bank” has two meanings; “heap” has one, without a sharp edge",
+  "not_general": "a word can be wide and still precise: “more than 3” covers endlessly many numbers and has a sharp edge",
+  "puzzle": "a million grains are a heap; one grain less never makes the difference; step by step: one grain is a heap; each step looks right, the end is wrong: the sorites paradox",
+  "open": "the puzzle goes back to Eubulides, 4th century BC; no answer is accepted by all; each one has a price",
+  "useful": "vague words are handy; where much depends on it, people draw a sharp line by agreement"
+ },
+ "can": {
+  "soft": {
+   "claim": "recognize",
+   "does": "tells vague from ambiguous and from precise"
+  },
+  "voice": {
+   "claim": "explain",
+   "does": "recognizes which answer to the puzzle a sentence belongs to"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "builds a chain of small steps and sees where trouble begins"
+  },
+  "law": {
+   "claim": "transfer",
+   "does": "says why rules draw sharp lines and what that costs"
+  }
+ },
+ "errors": {
+  "takes-vague-for-ambiguous": {
+   "looks": "calls a vague word ambiguous",
+   "suggests": "both make one ask back",
+   "next": "can you give two different explanations of the word? if not, it is one meaning without a sharp edge"
+  },
+  "takes-ambiguous-for-vague": {
+   "looks": "calls an ambiguous sentence vague",
+   "suggests": "both can be unclear",
+   "next": "say which two things could be meant"
+  },
+  "takes-wide-for-vague": {
+   "looks": "calls a precise word vague",
+   "suggests": "it covers many things, or you do not know the answer yourself",
+   "next": "could one in principle settle each case by counting or looking it up?"
+  },
+  "overlooks-the-middle": {
+   "looks": "calls a vague word precise",
+   "suggests": "the clear cases come to mind first",
+   "next": "think of cases between: is there a last one?"
+  },
+  "mixes-the-voices": {
+   "looks": "gives the sentence to another view",
+   "suggests": "two of the views sound alike",
+   "next": "ask: is there a line? if so, is it hidden or does it move? if not, is there a gap or a slope?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "vague-ambiguous-or-precise",
+   "can": "soft",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "edge",
+    "groups": {
+     "two": "ambiguous: two meanings",
+     "soft": "vague: no sharp edge",
+     "exact": "precise: a sharp edge"
+    },
+    "items": [
+     {
+      "t": "We met at the bank.",
+      "g": "two",
+      "e": {
+       "soft": "takes-ambiguous-for-vague",
+       "exact": "takes-ambiguous-for-vague"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "He saw her duck.",
+      "g": "two",
+      "e": {
+       "soft": "takes-ambiguous-for-vague",
+       "exact": "takes-ambiguous-for-vague"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "They sold wooden chairs and tables.",
+      "g": "two",
+      "e": {
+       "soft": "takes-ambiguous-for-vague",
+       "exact": "takes-ambiguous-for-vague"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The chicken is ready to eat.",
+      "g": "two",
+      "e": {
+       "soft": "takes-ambiguous-for-vague",
+       "exact": "takes-ambiguous-for-vague"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "I saw the man with the telescope.",
+      "g": "two",
+      "e": {
+       "soft": "takes-ambiguous-for-vague",
+       "exact": "takes-ambiguous-for-vague"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "They have lost their pitcher.",
+      "g": "two",
+      "e": {
+       "soft": "takes-ambiguous-for-vague",
+       "exact": "takes-ambiguous-for-vague"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Visiting relatives can cost money.",
+      "g": "two",
+      "e": {
+       "soft": "takes-ambiguous-for-vague",
+       "exact": "takes-ambiguous-for-vague"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The bat was in the garage.",
+      "g": "two",
+      "e": {
+       "soft": "takes-ambiguous-for-vague",
+       "exact": "takes-ambiguous-for-vague"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "She could not read the letter.",
+      "g": "two",
+      "e": {
+       "soft": "takes-ambiguous-for-vague",
+       "exact": "takes-ambiguous-for-vague"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "There was a heap of sand in the yard.",
+      "g": "soft",
+      "e": {
+       "two": "takes-vague-for-ambiguous",
+       "exact": "overlooks-the-middle"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The bath water is hot.",
+      "g": "soft",
+      "e": {
+       "two": "takes-vague-for-ambiguous",
+       "exact": "overlooks-the-middle"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "She lives near the school.",
+      "g": "soft",
+      "e": {
+       "two": "takes-vague-for-ambiguous",
+       "exact": "overlooks-the-middle"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "It happened in the evening.",
+      "g": "soft",
+      "e": {
+       "two": "takes-vague-for-ambiguous",
+       "exact": "overlooks-the-middle"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "He waited for a long time.",
+      "g": "soft",
+      "e": {
+       "two": "takes-vague-for-ambiguous",
+       "exact": "overlooks-the-middle"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A crowd stood at the gate.",
+      "g": "soft",
+      "e": {
+       "two": "takes-vague-for-ambiguous",
+       "exact": "overlooks-the-middle"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "They painted the wall blue.",
+      "g": "soft",
+      "e": {
+       "two": "takes-vague-for-ambiguous",
+       "exact": "overlooks-the-middle"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "What a steep path!",
+      "g": "soft",
+      "e": {
+       "two": "takes-vague-for-ambiguous",
+       "exact": "overlooks-the-middle"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "An old coin lay in the grass.",
+      "g": "soft",
+      "e": {
+       "two": "takes-vague-for-ambiguous",
+       "exact": "overlooks-the-middle"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The bag weighs more than 20 pounds.",
+      "g": "exact",
+      "e": {
+       "soft": "takes-wide-for-vague",
+       "two": "takes-wide-for-vague"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "There are at least three chairs in the room.",
+      "g": "exact",
+      "e": {
+       "soft": "takes-wide-for-vague",
+       "two": "takes-wide-for-vague"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The train is due at 6:14.",
+      "g": "exact",
+      "e": {
+       "soft": "takes-wide-for-vague",
+       "two": "takes-wide-for-vague"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "She was born in March.",
+      "g": "exact",
+      "e": {
+       "soft": "takes-wide-for-vague",
+       "two": "takes-wide-for-vague"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The number of stars in our galaxy is even.",
+      "g": "exact",
+      "e": {
+       "soft": "takes-wide-for-vague",
+       "two": "takes-wide-for-vague"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Our team scored more goals than last year.",
+      "g": "exact",
+      "e": {
+       "soft": "takes-wide-for-vague",
+       "two": "takes-wide-for-vague"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "All the lamps in the hall are on.",
+      "g": "exact",
+      "e": {
+       "soft": "takes-wide-for-vague",
+       "two": "takes-wide-for-vague"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Seventeen can be divided by three with no remainder.",
+      "g": "exact",
+      "e": {
+       "soft": "takes-wide-for-vague",
+       "two": "takes-wide-for-vague"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "No word on this page has more than nine letters.",
+      "g": "exact",
+      "e": {
+       "soft": "takes-wide-for-vague",
+       "two": "takes-wide-for-vague"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "He waited beside the crane.",
+      "g": "two",
+      "e": {
+       "soft": "takes-ambiguous-for-vague",
+       "exact": "takes-ambiguous-for-vague"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The tea has gone cold.",
+      "g": "soft",
+      "e": {
+       "two": "takes-vague-for-ambiguous",
+       "exact": "overlooks-the-middle"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The word “level” reads the same from both ends.",
+      "g": "exact",
+      "e": {
+       "soft": "takes-wide-for-vague",
+       "two": "takes-wide-for-vague"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "whose-answer-is-this",
+   "can": "voice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 12,
+   "params": {
+    "silent": true,
+    "ask": "voice",
+    "groups": {
+     "hid": "a sharp line exists, unknowable (epistemicism)",
+     "gap": "the word leaves the middle open (indeterminacy)",
+     "slope": "more or less true (degree theory)",
+     "ctx": "the line moves with the situation (contextualism)"
+    },
+    "items": [
+     {
+      "t": "One grain really does make the difference. We will never find out which.",
+      "g": "hid",
+      "e": {
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Your doubt about the middle cases is in you, not in the word.",
+      "g": "hid",
+      "e": {
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A last hot degree exists, just as the number of stars exists although nobody has counted.",
+      "g": "hid",
+      "e": {
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "One of the steps in the chain is false. Which one, no one can say.",
+      "g": "hid",
+      "e": {
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Every pile is a heap or it is not, even if we cannot tell.",
+      "g": "hid",
+      "e": {
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Where I hesitate, there is a right answer that I cannot get at.",
+      "g": "hid",
+      "e": {
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "For the middle cases there is nothing to know: our use of the word has left them open.",
+      "g": "gap",
+      "e": {
+       "hid": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Of a middle pile it is neither true nor false that it is a heap.",
+      "g": "gap",
+      "e": {
+       "hid": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "One could draw the line here or there. Both would respect the word, and none is the right one.",
+      "g": "gap",
+      "e": {
+       "hid": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Even somebody who knew everything could not say yes or no in the middle.",
+      "g": "gap",
+      "e": {
+       "hid": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The word is unfinished, like a map with a white patch.",
+      "g": "gap",
+      "e": {
+       "hid": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Do not look for the edge: nobody has ever made one there.",
+      "g": "gap",
+      "e": {
+       "hid": "mixes-the-voices",
+       "slope": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "This pile is a heap to 70 parts in 100.",
+      "g": "slope",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "With each grain it becomes a tiny bit less true that this is a heap.",
+      "g": "slope",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "True and false are the two ends of a scale, with much in between.",
+      "g": "slope",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Each step in the chain is almost quite true. A thousand times “almost” adds up.",
+      "g": "slope",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Why only yes and no? Half true is also an answer.",
+      "g": "slope",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "To say “red” of this color is truer than to say it of that one.",
+      "g": "slope",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "ctx": "mixes-the-voices"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "In a doll's house forty grains are a heap, on a building site they are not.",
+      "g": "ctx",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "As we walk along the row, what we mean by “red” shifts with us.",
+      "g": "ctx",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Whichever pair you look at, the line is never there, but always somewhere else.",
+      "g": "ctx",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Ask me tomorrow in other company, and I will rightly draw the line elsewhere.",
+      "g": "ctx",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "“Hot” sets one standard for soup and another for a summer day.",
+      "g": "ctx",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Each time you ask “is this one still a heap?”, your question makes a new standard.",
+      "g": "ctx",
+      "e": {
+       "hid": "mixes-the-voices",
+       "gap": "mixes-the-voices",
+       "slope": "mixes-the-voices"
+      },
+      "w": "r24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-step-at-a-time",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "“a heap”",
+      "m": "40 paper clips or dry beans on a plate",
+      "s": "take one away each time",
+      "a": "“heap”",
+      "k": "one clip: too little to matter"
+     },
+     {
+      "w": "“blue”",
+      "m": "two pencils, blue and green, or a drawing program: a strip of 20 fields, each a touch greener than the last",
+      "s": "go one field on each time",
+      "a": "“blue”",
+      "k": "neighbors look the same to the eye"
+     },
+     {
+      "w": "“a long word”",
+      "m": "a list of 15 words with 15, 14, 13 letters and so on down to 1",
+      "s": "take the next shorter one each time",
+      "a": "“long”",
+      "k": "one letter less hardly shows"
+     },
+     {
+      "w": "“early in the morning”",
+      "m": "a strip with the times from 5:00 to 12:00 in steps of 10 minutes",
+      "s": "go ten minutes on each time",
+      "a": "“early”",
+      "k": "ten minutes: who would argue about that?"
+     }
+    ]
+   },
+   "materials": "{m}; paper and pencil",
+   "setup": "you want to find the edge of {w}",
+   "ask": "start where it is quite clear and say aloud: this is {a} | {s} and ask again: still {a}? | note where you hesitate for the first time, and where it is surely over | now go back from the other end: do you switch at the same place? | do it again tomorrow, or let somebody else do it: compare the places | write the chain as an argument: Premise 1: the first one is {a}. Premise 2: if one is {a}, so is the next. Conclusion: the last one is {a}. Which line would you strike, and what does that cost you? | the reason why premise 2 looks so good: {k}",
+   "watch": [
+    {
+     "see": "switches at another place on the way back",
+     "means": "that happens to many",
+     "next": "was one of the two wrong? what would settle it?"
+    },
+    {
+     "see": "names an exact place and stays with it",
+     "means": "one can; then a tiny step makes the whole difference",
+     "next": "why there and not one step before?"
+    },
+    {
+     "see": "says that everything is relative then",
+     "means": "the two ends are quite clear",
+     "next": "show a case that nobody would dispute"
+    },
+    {
+     "see": "strikes the conclusion",
+     "means": "it follows from the premises",
+     "next": "if you will not have it, a premise has to go, or the way of drawing conclusions"
+    }
+   ],
+   "safety": "use words for things and times, not for how people look"
+  },
+  {
+   "id": "where-a-line-must-be",
+   "can": "law",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a town wants to forbid “loud music at night”",
+      "l": "nothing louder than 45 decibels at the window from 10 p.m. to 6 a.m.",
+      "p": "one can measure it; everybody knows where they stand",
+      "c": "44 decibels of drumming all night are allowed, 46 for one minute are not"
+     },
+     {
+      "r": "a park wants to keep “big dogs” on the leash",
+      "l": "every dog over 40 pounds",
+      "p": "a scale settles it",
+      "c": "a wild dog of 39 pounds may run, a calm one of 41 may not"
+     },
+     {
+      "r": "a library wants to lend free of charge to “young readers”",
+      "l": "everybody under 16",
+      "p": "a birth date is enough",
+      "c": "one day makes the whole difference"
+     },
+     {
+      "r": "a contest is for “short stories”",
+      "l": "up to 1,500 words",
+      "p": "a computer counts them",
+      "c": "word 1,501 throws a good story out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a rule is needed: {r}",
+   "ask": "which word in it is vague? | draw a sharp line yourself: number and unit | compare: {l} | what does the line give? {p} | whom does it treat oddly? {c} | write a second rule without a number, such as “when it disturbs others”; who decides then? | which would you choose, and for what reason? the other one has good reasons too",
+   "watch": [
+    {
+     "see": "looks for the one right number",
+     "means": "near it many numbers would do; one has to be agreed on",
+     "next": "what would speak against one more, or one less?"
+    },
+    {
+     "see": "wants no numbers at all",
+     "means": "then somebody has to judge each case",
+     "next": "who? and what if two people judge differently?"
+    },
+    {
+     "see": "combines both",
+     "means": "many rules do: a number and a clause for hard cases",
+     "next": "write the clause"
+    },
+    {
+     "see": "says that the number is unfair",
+     "means": "at the edge it is a little unfair to somebody",
+     "next": "would a vague rule be fairer to all?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which answer is right": "no scored item; philosophers disagree",
+  "hair, body and health as examples": "the page used baldness and cancer patients; heaps, colors and times do the job",
+  "fuzzy logic, supervaluation, higher-order vagueness": "college matter"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/sorites-paradox/",
+  "https://plato.stanford.edu/entries/vagueness/"
+ ],
+ "lines": {
+  "edge": "why might one ask back here, or need one not?",
+  "edge.two": "ambiguous: two meanings",
+  "edge.soft": "vague: no sharp edge",
+  "edge.exact": "precise: a sharp edge",
+  "edge.r1": "“bank” can mean a place for money or the side of a river",
+  "edge.r2": "“duck” can be a bird or a quick move down",
+  "edge.r3": "“wooden” can go with the chairs only or with both",
+  "edge.r4": "the chicken can be the eater or the meal",
+  "edge.r5": "the telescope can be his or mine",
+  "edge.r6": "“pitcher” can mean a jug or a player",
+  "edge.r7": "the relatives can be the guests or the hosts",
+  "edge.r8": "“bat” can mean an animal or a stick for a ball game",
+  "edge.r9": "“letter” can mean a sign such as Q or a message",
+  "edge.r10": "nobody can name the smallest “heap”",
+  "edge.r11": "nobody can name the last “hot” degree",
+  "edge.r12": "nobody can name the last house that is “near”",
+  "edge.r13": "nobody can name the first minute of “evening”",
+  "edge.r14": "nobody can name the shortest “long” wait",
+  "edge.r15": "nobody can name the smallest “crowd”",
+  "edge.r16": "nobody can name the last “blue” before green",
+  "edge.r17": "nobody can name the least slope that is “steep”",
+  "edge.r18": "nobody can name the day on which a coin turns “old”",
+  "edge.r19": "a scale can settle it: “more than 20” has a sharp edge",
+  "edge.r20": "counting can settle it: “at least three” has a sharp edge",
+  "edge.r21": "the timetable can settle it to the minute",
+  "edge.r22": "a birth record can settle it: March has a first and a last day",
+  "edge.r23": "nobody knows it, but “even” has a sharp edge",
+  "edge.r24": "two numbers can settle it",
+  "edge.r25": "a look can settle it: one dark lamp makes it false",
+  "edge.r26": "a division can settle it: it is false, and sharply so",
+  "edge.r27": "counting can settle it word by word",
+  "voice": "philosophers have given several answers to the heap puzzle, and none has won. Which one speaks here?",
+  "voice.hid": "a sharp line exists, unknowable (epistemicism)",
+  "voice.gap": "the word leaves the middle open (indeterminacy)",
+  "voice.slope": "more or less true (degree theory)",
+  "voice.ctx": "the line moves with the situation (contextualism)",
+  "voice.r1": "a line exists, and nobody can know it",
+  "voice.r2": "the doubt is a lack of knowledge",
+  "voice.r3": "the line is compared with an unknown fact",
+  "voice.r4": "one step is false, and it stays hidden",
+  "voice.r5": "yes or no holds everywhere, only we do not know",
+  "voice.r6": "a right answer exists, out of reach",
+  "voice.r7": "the meaning has a gap, not our knowledge",
+  "voice.r8": "neither answer holds in the middle",
+  "voice.r9": "several lines are allowed, none is fixed",
+  "voice.r10": "full knowledge would not close the gap",
+  "voice.r11": "the white patch stands for the gap",
+  "voice.r12": "no line exists, because nothing fixed one",
+  "voice.r13": "being a heap comes in degrees",
+  "voice.r14": "truth sinks in small steps",
+  "voice.r15": "truth is a scale instead of two boxes",
+  "voice.r16": "small losses of truth add up",
+  "voice.r17": "values between yes and no are allowed",
+  "voice.r18": "truth has a more and a less",
+  "voice.r19": "the place decides where the line is",
+  "voice.r20": "the line moves during the talk",
+  "voice.r21": "looking at a pair moves the line away",
+  "voice.r22": "other company brings another standard",
+  "voice.r23": "the standard depends on what is spoken about",
+  "voice.r24": "the question itself shifts the line",
+  "edge.r28": "“crane” can mean a bird or a machine",
+  "edge.r29": "nobody can name the first “cold” degree",
+  "edge.r30": "comparing the letters settles it"
+ }
+}

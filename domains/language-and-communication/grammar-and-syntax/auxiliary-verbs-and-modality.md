@@ -23,60 +23,88 @@ status: validated
 # Auxiliary Verbs and Modal Meaning
 
 ## Core Idea
-Auxiliary (helping) verbs combine with main verbs to express tense, aspect, voice, and mood. The primary auxiliaries — be, have, and do — build progressive tenses (is running), perfect tenses (has eaten), questions (Do you agree?), and emphasis (I do understand). Modal auxiliaries — can, could, may, might, shall, should, will, would, must — add layers of meaning about ability, permission, possibility, obligation, and necessity. Modals never take -s, -ed, or -ing endings and are always followed by a bare infinitive.
+A helping verb stands before another verb, as in “is singing,” “has eaten” or “does not know.” Nine of them, the modal verbs, add a shade: “can, could, may, might, must, shall, should, will, would.” They tell what somebody is able to do, what is allowed or required, or how sure you are. One word can do more than one job.
+
+“He must be home by ten.” “The light is on, so he must be home.” After them comes the base form: “she can swim,” not “she cans” or “can to swim.”
 
 ## How It's Best Learned
-Sort modal verbs by the type of meaning they express (ability, permission, obligation) and practice substituting one modal for another to see how the sentence's meaning shifts. Then analyze how the same modal can carry different meanings in different contexts — "can" for ability versus "can" for permission.
+1. Find the helping verb. Say the sentence in other words: “is able to,” “is allowed to,” “has to” or “probably.”
+2. Which one fits? Look for the clue: a rule, a skill or a reason to believe it.
+3. Put a new scene around the same words. “You can leave now” can be said by a guard, or by a doctor to someone with a mended leg.
+4. Learn the pair that is mixed up most: “must not” means forbidden, and “do not have to” means not needed.
+5. Order them by strength: “might, may, should, must.”
+6. Look back in time: “must have been,” “may have been,” “cannot have been.”
+
+If you are stuck, ask who decides: a rule, a skill or your own guess?
 
 ## Common Misconceptions
-- Confusing modal meanings: "may" can express either permission (You may leave) or possibility (It may rain), and context determines which.
-- Using "must" and "have to" as perfect synonyms; "must" often carries the speaker's personal authority, while "have to" implies an external requirement.
+- One word can have two senses. “May” gives permission (“You may go”) or makes a guess (“It may rain”).
+- You read “you do not have to” as forbidden. It only takes away the duty.
+- You write “she can to swim” or “she cans swim.” The base form follows, and nothing changes for “she.”
+- You write “must of.” It sounds so in quick talk, but it is “must have.”
+- “Must” and “have to” are not far apart. Often both fit, and the difference is slight. But “must not” and “do not have to” are miles apart.
+- “Must” does not always order. “You must be tired” is a guess with a good reason.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following sentences contains a grammatical error in modal usage?"
+- question: "Which sentence has a mistake with a modal verb?"
   type: multiple-choice
   options:
-    - "She might arrive late tonight."
-    - "They must to submit the form by Friday."
+    - "She might arrive rather late."
+    - "They must to bring the form in."
     - "He could help you if you asked."
     - "We should leave before the storm."
   answer: 1
-  explanation: "'Must to submit' is ungrammatical. Modal auxiliaries are always followed by a bare infinitive — the plain verb form without 'to'. The correct sentence is 'They must submit the form by Friday.' This distinguishes modals from semi-modals like 'have to' and 'be going to', which do require 'to'. The morphological invariance of modals — no -s, no -ed, no -ing, no 'to' — is their defining formal property."
+  explanation: "After a modal verb such as “must” comes the base form, with no “to.” So it is “They must bring the form in.” But “have to” keeps its “to.”"
 
-- question: "The sentence 'You can leave now' is ambiguous. What are the two possible readings?"
+- question: "“The light is on, so she must be home.” What does “must” tell us?"
   type: multiple-choice
   options:
-    - "A past capability and a present capability"
-    - "A deontic reading (you have permission) and an epistemic reading (you are able)"
-    - "An obligation and a prohibition"
-    - "A question and a command"
-  answer: 1
-  explanation: "Modal verbs often carry both epistemic and deontic readings. Epistemic modality concerns what the speaker believes is possible or probable; deontic modality concerns permission, obligation, or necessity. 'Can' covers both: 'You can leave' might mean 'you have permission to leave' (deontic) or 'you are physically/logistically able to leave' (epistemic ability). Context — who is speaking to whom, and in what situation — resolves the ambiguity."
+    - "that she has to stay home"
+    - "that she is able to be home"
+    - "that somebody ordered it"
+    - "that the speaker feels sure"
+  answer: 3
+  explanation: "The light is a clue, and the speaker draws a conclusion. In “She must be home by ten,” the same words give a rule."
 
-- question: "Modal verbs like 'must' and 'can' can take an -ed ending to form past tenses, just like the primary auxiliaries 'be' and 'have'."
+- question: "“You do not have to wait” means the same as “You must not wait.”"
   type: true-false
   answer: false
-  explanation: "This is a defining property of modals: they are morphologically invariant. You cannot say 'she musted' or 'he canned.' Modals have no -s in third-person singular, no -ed past tense, no -ing progressive, and no bare infinitive 'to'. This distinguishes them from primary auxiliaries (be, have, do), which do inflect. For past or hypothetical meaning, modals pair with a past infinitive: 'she could have left' rather than 'she could-ed leave.'"
+  explanation: "The first takes away a duty, so you may still wait. The second forbids it."
 
-- question: "'You must submit your assignment by Friday' and 'You have to submit your assignment by Friday' are completely interchangeable — they convey identical meaning in all contexts."
+- question: "In “He may know the answer” and in “You may go now,” the word “may” does the same job."
   type: true-false
   answer: false
-  explanation: "'Must' typically carries the speaker's personal authority — it is the speaker imposing the requirement. 'Have to' points to an external obligation or rule that exists independently of the speaker. 'You must be quiet' is a personal command; 'You have to show your ID' invokes an institutional rule. The social texture differs even when the factual content is nearly the same: substituting one for the other can sound presumptuous or impersonal depending on context."
+  explanation: "In the first, the speaker guesses. In the second, somebody gives permission. Try “perhaps” and “are allowed to.”"
 
-- question: "What is the difference between epistemic and deontic modality? Give an example of a single modal sentence where context would determine which reading applies."
+- question: "Write two scenes in which somebody says “You can go now,” one about a rule and one about being able."
   type: short-answer
-  answer: "Epistemic modality expresses the speaker's judgment about possibility, probability, or certainty ('It might rain' = I think this is possible). Deontic modality expresses permission, obligation, or necessity ('You might leave' in an older/formal register = you have permission). A sentence like 'You can use my computer' illustrates the ambiguity: in a practical context it likely means ability (epistemic), but from a supervisor or host it likely means permission (deontic). Context — especially the relationship between speaker and listener — resolves which reading applies."
-  explanation: "The epistemic/deontic distinction captures the two main jobs modal verbs do: describing the world (how certain, how probable) versus regulating behavior (what is allowed, required, or necessary). Recognizing which job a modal is doing in context is essential for both accurate comprehension and natural production of the language."
+  answer: "For example: a guard has checked the bag and says “You can go now,” which is permission. A mechanic has mended the bike and says “You can go now”: it works again, so you are able to."
+  explanation: "Any two scenes are fine if other words fit: “you are allowed to” and “you are able to.”"
 ```
 
 ## Explainer
 
-You already know that verbs carry the action or state in a sentence, and that verb phrases can be more complex than a single word. Auxiliary verbs are the machinery that makes this complexity work. Think of the **main verb** as the engine of a sentence — it carries the core meaning — and **auxiliary verbs** as the controls that let you steer it through time, aspect, voice, and attitude. English grammar would grind to a halt without them.
+Somebody says: “He must be home.” Is that an order or a guess? You cannot know until you see the scene.
 
-The **primary auxiliaries** — *be*, *have*, and *do* — are workhorses. *Be* creates progressive forms (*she is running*, *they were sleeping*) to mark ongoing action, and passive voice (*the book was written*) to shift focus from agent to recipient. *Have* builds perfect tenses (*he has finished*, *I had already left*), which situate an event relative to another time. *Do* handles questions (*Do you know her?*), negation (*I do not agree*), and emphatic statements (*I do understand*). Notice that these auxiliaries carry grammatical meaning — tense, aspect, voice — but don't contribute to the content of what's being said. That job belongs to the main verb.
+A **helping verb** stands before another verb. “Be,” “have” and “do” build forms: “is singing,” “has sung,” “did not sing.”
 
-**Modal auxiliaries** — *can*, *could*, *may*, *might*, *shall*, *should*, *will*, *would*, *must* — do something different: they layer in the speaker's epistemic or deontic stance. **Epistemic modality** concerns what the speaker believes is possible, probable, or certain (*it might rain* = I think this is possible). **Deontic modality** concerns permission, obligation, and necessity (*you must submit by Friday* = this is required of you). A single modal often carries both readings: *you can leave* means either *you are able to leave* (epistemic capability) or *you have permission to leave* (deontic permission). Context resolves the ambiguity.
+Nine others add a shade of meaning: “can, could, may, might, must, shall, should, will, would.” Grammar books call them **modal verbs**.
 
-The defining formal property of modals is that they are morphologically invariant: no *-s* in third-person singular (*she can*, not *she cans*), no past tense *-ed*, no progressive *-ing*, and no infinitive *to*. They are always followed by a **bare infinitive** (the plain verb form without *to*): *you must go*, not *you must to go*. This distinguishes modals from semi-modals like *have to* and *be going to*, which do inflect and require *to*. The distinction between *must* (speaker authority) and *have to* (external obligation) is real: "You must be quiet" is a personal command; "You have to show your ID" points to a rule that exists independently of the speaker. Swapping them changes the social texture of the utterance even when the content is similar.
+They do three jobs. The first is **ability**, what somebody can do: “She can swim.” The second is **permission or obligation**, what is allowed or required: “You may go,” “You must pay.” The third is **probability**, how sure you are: “It may rain,” “She must be tired.”
+
+Work through this example: “The bus left at noon, so it should be here soon.”
+
+1. Try “is able to.” The bus is able to be here soon? That is not the point.
+2. Try “has a duty to.” That sounds odd.
+3. Try “probably.” It will probably be here soon. That fits.
+4. Find the clue: the bus left at noon. So “should” tells how sure the speaker is.
+
+The form is easy. The **base form**, the plain verb, follows: “she can swim,” “they must pay.” There is no “-s” and no “to.” But “have to” and “ought to” keep their “to.”
+
+Watch out for one trap. “You must not feed the seals” means that it is forbidden. “You do not have to feed the seals” means that nobody makes you, but you may.
+
+You can also look back. “It must have rained” fits a wet street. “It cannot have rained” fits a dry one. Write “have,” though quick talk sounds like “of.”
+
+Strength matters: “might, may, should, must.” Many speakers hear little difference between “might” and “may.” A rule with “should” is advice. A guess with “must” needs a good clue.

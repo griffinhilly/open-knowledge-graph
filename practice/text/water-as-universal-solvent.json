@@ -1,0 +1,202 @@
+{
+ "title": "Water as a solvent",
+ "intro": "You are learning why water dissolves so many things, and why it does not dissolve everything.",
+ "errors": {
+  "takes-it-for-ions": {
+   "means": "You may think of salt with everything that dissolves.",
+   "next": "Ask whether it splits into charged bits or stays whole."
+  },
+  "takes-it-for-molecules": {
+   "means": "You may not have seen that a metal and a nonmetal are joined here as ions.",
+   "next": "Ask whether it is a salt."
+  },
+  "says-it-stays-out": {
+   "means": "You may be going by looks.",
+   "next": "Ask what you would find in the water after filtering."
+  },
+  "turns-the-ends-round": {
+   "means": "You may think that like goes to like in charge as well.",
+   "next": "Unlike charges pull."
+  },
+  "breaks-the-molecule": {
+   "means": "You may think that dissolving destroys.",
+   "next": "After drying, the same stuff is there again."
+  },
+  "mixes-with-melting": {
+   "means": "Both make a solid go out of sight, so they are easy to mix up.",
+   "next": "Ask whether heat is needed, or a second substance."
+  },
+  "thinks-water-takes-all": {
+   "means": "The nickname suggests that water dissolves everything.",
+   "next": "Ask what cups and boats are made of."
+  },
+  "pushes-oil-away": {
+   "means": "It looks as if oil is pushed off.",
+   "next": "Water holds on to water more strongly than to oil."
+  }
+ },
+ "tasks": {
+  "like-dissolves-like": {
+   "title": "Like dissolves like",
+   "materials": "two small clear plastic cups, cold water, a little cooking oil, two teaspoons, and {a} for each cup",
+   "setup": "Cup 1: water two fingers high.\nCup 2: oil two fingers high.",
+   "say": "Say what you expect in each cup.\nPut {a} into each. Stir both equally, or leave food coloring unstirred.\nThe usual result: {r}.\nDraw why with plus and minus ends. Check: {w}.\nWhat must be equal in both cups for a fair test?\nWhich stain needs soap, and which goes with plain water?",
+   "watch": [
+    {
+     "see": "If some sugar stayed in the water too:",
+     "means": "Perhaps it was not stirred long enough.",
+     "next": "Stir on, or take less."
+    },
+    {
+     "see": "If you wrote that the oil is too thick to take it in:",
+     "means": "Thin oils do not dissolve sugar either, since they have no charged places.",
+     "next": "Look for charged places instead."
+    },
+    {
+     "see": "If you wrote that it melted:",
+     "means": "Nothing was warmed.",
+     "next": "Say which liquid took it in."
+    },
+    {
+     "see": "If you named plus and minus ends:",
+     "means": "Now you can predict new cases.",
+     "next": "Choose a cup for salt, for candle wax and for honey."
+    }
+   ],
+   "safety": "Use kitchen things only, no cleaners. Heat nothing, and taste nothing in a test. Wipe up oil at once, because it is slippery. Oil does not go down the drain: soak it up with paper and put it in the trash. Food coloring stains."
+  },
+  "water-and-the-crystal": {
+   "title": "Water and the crystal",
+   "materials": "paper, scissors, a pencil and about 20 cut-out bent water molecules, with O marked slightly minus and each H slightly plus",
+   "setup": "Lay out {c}.",
+   "say": "Let water come to a corner first. Which end goes where?\nCheck: {t}.\nTake one slip out, with four to six water molecules around it, and go on as long as your water lasts. 20 water molecules are enough for three to five slips.\nWhy do corners and edges go first?\nThen ask yourself: {q}\nTell it aloud as a story in five sentences, without the words “melt” and “vanish”.",
+   "watch": [
+    {
+     "see": "If your water molecules all lie the same way round:",
+     "means": "The ends matter.",
+     "next": "Look at the sign on the slip first."
+    },
+    {
+     "see": "If one water molecule was enough for one ion in your model:",
+     "means": "A single one pulls too weakly.",
+     "next": "Surround the ion."
+    },
+    {
+     "see": "When you wonder why small grains dissolve faster:",
+     "means": "They have more corners and edges at once.",
+     "next": "Cut a crystal into two and count the edges."
+    },
+    {
+     "see": "If you run out of water before all the slips are free:",
+     "means": "Real water reaches such a point too.",
+     "next": "Say what then lies on the bottom."
+    }
+   ],
+   "safety": "Sit down to cut with scissors."
+  },
+  "why-does-it-dissolve": {
+   "title": "Does it dissolve, and how?",
+   "about": "This checks that you can say what goes into water and in what form."
+  },
+  "which-end-and-why": {
+   "title": "Which end, and why?",
+   "about": "This checks that you can explain dissolving with charged ends."
+  }
+ },
+ "lines": {
+  "why": "In a lab, a little of it is stirred into water at room temperature. What happens, and why? Tap one. Then tap the check mark.",
+  "why.i": "Plus and minus ions leave the crystal, each one surrounded by water.",
+  "why.m": "Molecules with slightly charged places are taken in between the water molecules.",
+  "why.n": "The water cannot pull its particles away.",
+  "why.r1": "Sodium turns to the oxygen ends, chloride to the hydrogen ends.",
+  "why.r2": "Built like table salt.",
+  "why.r3": "HCO₃⁻ stays together as one ion.",
+  "why.r4": "The inner bonds of SO₄²⁻ hold. Only the ions part.",
+  "why.r5": "Sodium salts dissolve well.",
+  "why.r6": "Two Cl⁻ for each Ca²⁺.",
+  "why.r7": "Nitrates dissolve well.",
+  "why.r8": "A salt that parts in water.",
+  "why.r9": "The blue color spreads with the copper ions.",
+  "why.r10": "NH₄⁺ goes into the water as one piece.",
+  "why.r11": "Many OH places on each molecule hold on to water.",
+  "why.r12": "Small molecules with many OH places.",
+  "why.r13": "Its OH end fits in among the water.",
+  "why.r14": "A molecule with several OH places. Hardly any of it splits.",
+  "why.r15": "Molecules with charged ends, which stay whole.",
+  "why.r16": "Much like a sugar in its OH places.",
+  "why.r17": "Three OH places on a small molecule.",
+  "why.r18": "Its oxygen end is slightly minus.",
+  "why.r19": "It mixes with water in any amount.",
+  "why.r20": "Another small molecule with many OH places.",
+  "why.r21": "Long chains with no charged places. Water holds on to water.",
+  "why.r22": "Chains as in oil, only longer.",
+  "why.r23": "Its atoms are tied to each other in one great net.",
+  "why.r24": "The ions hold each other too tightly, although it is made of ions.",
+  "why.r25": "An ion solid that water can hardly part.",
+  "why.r26": "Very long chains with no charged places.",
+  "why.r27": "Metal atoms hold together. Rust would be a new substance, not dissolved iron.",
+  "why.r28": "The atoms hold on to one another.",
+  "why.r29": "Small chains, no charged places.",
+  "why.r30": "One great net, as in sand.",
+  "end.i1": "Which part of the water molecules turns toward a sodium ion, Na⁺? Tap one. Then tap the check mark.",
+  "end.i1.why": "The oxygen end is slightly minus, and unlike charges pull.",
+  "end.i2": "Which part of the water molecules turns toward a chloride ion, Cl⁻? Tap one. Then tap the check mark.",
+  "end.i2.why": "The hydrogen ends are slightly plus.",
+  "end.i3": "And toward a magnesium ion, Mg²⁺? Tap one. Then tap the check mark.",
+  "end.i3.why": "A plus ion again, here even twice plus.",
+  "end.i4": "What happens to a sugar molecule when sugar dissolves? Tap one. Then tap the check mark.",
+  "end.i4.why": "Only the molecules part from one another.",
+  "end.i5": "And when the water dries up? Tap one. Then tap the check mark.",
+  "end.i5.why": "Nothing in it was changed.",
+  "end.i6": "Somebody writes: the salt melted in the water. What fits better? Tap one. Then tap the check mark.",
+  "end.i6.why": "No heat was needed, but a second substance was. Salt melts only when it is extremely hot.",
+  "end.i7": "Why does oil not go into water? Tap one. Then tap the check mark.",
+  "end.i7.why": "Oil has no charged places that could take part.",
+  "end.i8": "Why does oil lie on top? Tap one. Then tap the check mark.",
+  "end.i8.why": "That it stays apart and that it floats are two different things.",
+  "end.i9": "Would a liquid that does not mix and is denser than water also lie on top? Tap one. Then tap the check mark.",
+  "end.i9.why": "Density decides the place, not whether it mixes.",
+  "end.i10": "Wax does not go into water. Where is it more likely to go? Tap one. Then tap the check mark.",
+  "end.i10.why": "Like dissolves like: chains among chains.",
+  "end.i11": "Sugar in cooking oil: what do you expect? Tap one. Then tap the check mark.",
+  "end.i11.why": "Sugar has charged places, oil has none to hold on to them.",
+  "end.i12": "How does soap help greasy hands? Tap one. Then tap the check mark.",
+  "end.i12.why": "With soap around it, the grease goes off with the water.",
+  "end.i13": "A salt solution is as clear as water. How do you show that something is in it, with no tasting? Tap one. Then tap the check mark.",
+  "end.i13.why": "The ions pass any paper filter and cannot be seen.",
+  "end.i14": "Why can salt water pass an electric current and sugar water hardly? Tap one. Then tap the check mark.",
+  "end.i14.why": "Ions can carry charge. Whole sugar molecules have none to spare.",
+  "end.i15": "Water is called the universal solvent. Which thing in your kitchen shows best that this is too much? Tap one. Then tap the check mark.",
+  "end.i15.why": "A liquid that dissolved everything could not be kept in anything.",
+  "end.i16": "Chalk is made of ions and hardly dissolves. Which rule does that break? Tap one. Then tap the check mark.",
+  "end.i16.why": "In chalk the ions hold each other too tightly.",
+  "end.i17": "What do you call the water in salt water? Tap one. Then tap the check mark.",
+  "end.i17.why": "The solvent takes in, the solute is taken in, both together are the solution.",
+  "end.i18": "Can a gas dissolve in water? Tap one. Then tap the check mark.",
+  "end.i18.why": "A little oxygen fits in among the water molecules.",
+  "end.i19": "Cold drinks keep their fizz longer than warm ones. What does that show? Tap one. Then tap the check mark.",
+  "end.i19.why": "For most gases, warmer means less is held.",
+  "end.i20": "A spoon of sugar in cold tea and one in hot tea: what differs? Tap one. Then tap the check mark.",
+  "end.i20.why": "Heat helps, but it is no condition.",
+  "end.i21": "You go on adding salt and stirring. What happens at last? Tap one. Then tap the check mark.",
+  "end.i21.why": "At some point the water holds no more.",
+  "end.i22": "Why is a water molecule polar? Tap one. Then tap the check mark.",
+  "end.i22.why": "The shared electrons are more often near the oxygen. As a whole it is neutral.",
+  "end.i23": "If water were straight, with the oxygen in the middle, what would change? Tap one. Then tap the check mark.",
+  "end.i23.why": "The pulls to both sides would cancel, and it would dissolve salt badly.",
+  "end.i24": "A note says: water breaks the bonds inside SO₄²⁻. What is right? Tap one. Then tap the check mark.",
+  "end.i24.why": "SO₄²⁻ swims off as one piece.",
+  "end.i25": "Rain water runs over limestone for thousands of years, and caves form. What does that show? Tap one. Then tap the check mark.",
+  "end.i25.why": "Rain also holds a little acid, which helps.",
+  "end.i26": "Why are blood and plant sap mostly water? Tap one. Then tap the check mark.",
+  "end.i26.why": "Sugar, salts and some oxygen go along. Fats need carriers.",
+  "end.i27": "Which vitamin needs some fat to be taken up well: one with many OH places, or one with long oily chains? Tap one. Then tap the check mark.",
+  "end.i27.why": "Like dissolves like.",
+  "end.i28": "An oil stain on a paper bag stays when you dab it with water. Why? Tap one. Then tap the check mark.",
+  "end.i28.why": "Oil has no charged places.",
+  "end.i29": "Milk looks white. Is all of it dissolved? Tap one. Then tap the check mark.",
+  "end.i29.why": "A solution is clear. The drops send light in all directions.",
+  "end.i30": "One drop of ink in still water spreads without stirring. Who moves it? Tap one. Then tap the check mark.",
+  "end.i30.why": "They bump it to and fro until it is everywhere."
+ }
+}

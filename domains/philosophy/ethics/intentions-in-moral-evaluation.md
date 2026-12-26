@@ -21,59 +21,86 @@ status: validated
 # Intentions and Moral Evaluation
 
 ## Core Idea
-An agent's intentions—what they aim at or intend to bring about—are central to whether an action is morally right or wrong, and how blameworthy or praiseworthy an agent is. Two identical physical acts differ morally if one is intentional and the other accidental, revealing that morality cares about the agent's mind, not just outcomes.
+Your intention is what you are trying to do. The same act can be meant, careless or an accident, even with the same result. Most people judge these three differently. Many people therefore look at three things: aim, knowledge and result. Thinkers differ on how much each counts, and some let only the result judge the act.
 
 ## How It's Best Learned
-Consider cases: a surgeon who intends to save a life and does so is praiseworthy; someone who accidentally saves a life while robbing a hospital has done something good but is not praiseworthy. This shows intention and action must be evaluated together.
+You can do this alone or with any partner.
+
+1. Take one small harm, such as a broken cup.
+2. Tell it three times: meant, careless and accident. Keep the result the same.
+3. Underline the words that make the difference: what was tried, known or noticed.
+4. Ask three questions of each story. What was the aim? What could the person have known? What came of it?
+5. Split the aim from the reason. Trying to do what? Why that?
+6. Test an expected side effect. If it had not happened, would the plan have failed? “No” means it was not the aim.
+
+If you get stuck, write the sentence “She did it in order to ...” and see whether the harm fits in the gap.
 
 ## Common Misconceptions
-- Assuming only good intentions matter (a well-intentioned action with terrible consequences raises complex moral questions). - Thinking intentions are purely subjective or unknowable (we can infer them from patterns of behavior and context). - Conflating intention with mere desire (I might intend to finish a project but desire dessert more strongly in the moment).
+- “Whoever means well cannot be careless.” Amir meant well and skipped the label.
+- “Nobody can know an aim.” Plans, words and habits are evidence, though not proof.
+- A wish and an intention are easily mixed up. You can wish for dessert and be set on finishing your work.
+- “She saw it coming, so she wanted it.” A dentist expects pain and does not aim at it.
+- “It was an accident, so there is nothing left to do.” Blame is one thing and help another. You can still help and say sorry.
 
 ## Questions
 
 ```yaml
-- question: "Two surgeons perform the exact same operation. Surgeon A intends to save the patient's life. Surgeon B intends to harm the patient but was deceived about which patient was on the table. Both operations succeed. How should we evaluate them morally?"
+- question: "Two people each drop a glass, and both glasses break. Ana wants to scare the cat. Bo slips on a step that nobody knew was loose. What is different?"
   type: multiple-choice
   options:
-    - "Both are equally praiseworthy — only outcomes matter morally, and both achieved the same outcome"
-    - "Surgeon A is praiseworthy; Surgeon B is not, because the identical outcome reflects opposite intentions"
-    - "Surgeon B deserves some credit because the patient benefited regardless of intent"
-    - "Neither can be fully evaluated without knowing what happened to the patient afterward"
-  answer: 1
-  explanation: "This case is designed to isolate intention as the morally relevant variable. The physical outcome is identical; only the intention differs. If moral evaluation tracked only outcomes, both surgeons would be equally praiseworthy — but that conclusion violates strong moral intuitions. Surgeon B had a harmful intention and simply failed to act on it due to external deception. The intention (not the outcome) is what makes the action blameworthy or praiseworthy. Option C is the common misconception: that beneficial outcomes generate moral credit regardless of intent."
+    - "the aim of the person"
+    - "the result of the drop"
+    - "the kind of glass"
+    - "the sound it made"
+  answer: 0
+  explanation: "Both glasses break, so the result is the same. Ana tried to make a noise, and Bo tried nothing of the kind. What follows from that is what people argue about."
 
-- question: "A person carrying a bag of groceries accidentally knocks a stranger down the stairs. The stranger is unharmed but shaken. How does moral philosophy typically evaluate this?"
+- question: "Kim was told that the shelf is loose. She puts a heavy plant on it, and it falls. Which word fits best?"
   type: multiple-choice
   options:
-    - "The person is fully blameworthy — they caused the harm, so they are responsible for it"
-    - "The person bears no moral responsibility whatsoever since they had no bad intention"
-    - "The action is not a wrongdoing in the full sense, though the person may have obligations to apologize and help"
-    - "Intent is irrelevant; the harm caused is the only morally relevant fact"
-  answer: 2
-  explanation: "A genuine accident — an action performed without relevant intention — is not a wrongdoing in the full moral sense. The person did not aim at harm; there was no mens rea. However, 'not fully blameworthy' is not the same as 'no responsibility at all' — there may still be obligations to repair the situation, apologize, or help. Option A is the common misconception that conflates causation with moral responsibility. Option B overstates: even accidental harm can generate remedial obligations."
+    - "planned"
+    - "accidental"
+    - "harmless"
+    - "careless"
+  answer: 3
+  explanation: "She did not aim at the fall, so it was not planned. She had been warned, so it was more than an accident. And the plant is broken, so it was not harmless."
 
-- question: "If an agent acts with good intentions but causes serious harm through reckless disregard for obvious risks, they may still bear moral responsibility despite the good intention."
+- question: "Somebody can mean well and still be careless."
   type: true-false
   answer: true
-  explanation: "Good intentions do not provide blanket moral immunity. Negligence — a failure of due care — is itself a form of culpability that attaches not to a specific bad intention but to a failure to take reasonable precautions. If someone genuinely intends to help but acts recklessly and causes predictable harm, the good intention mitigates but does not erase responsibility. Moral evaluation includes not just what you aimed at but whether your deliberation and care met a reasonable standard."
+  explanation: "Amir wanted to help and washed the wool hot without reading the label. His aim was good, and the label would have warned him."
 
-- question: "Good intentions are sufficient to make any action morally praiseworthy, regardless of the consequences."
+- question: "If you expect something to happen, you must be aiming at it."
   type: true-false
   answer: false
-  explanation: "Good intentions are necessary but not sufficient for full moral praiseworthiness. A person who intends well but causes serious harm through negligence, or who intends well based on wildly false beliefs they could have checked, is not fully praiseworthy. Consequences, foreseeability, and the quality of deliberation all contribute to complete moral evaluation. The claim that intentions are sufficient is a version of the 'road to hell is paved with good intentions' problem that moral philosophy directly addresses."
+  explanation: "A dentist expects the drill to hurt. If it did not hurt, the plan would still work. So the pain is expected and not aimed at."
 
-- question: "Why can't morality track outcomes alone, ignoring the agent's intentions entirely?"
+- question: "One person says that only results count. Another says that the aim counts too. Give each of them one good reason."
   type: short-answer
-  answer: "Because identical physical acts differ morally based on what the agent was trying to bring about. Two surgeons who perform the same operation — one aiming to save, one aiming to harm — cannot receive the same moral evaluation just because the outcome was the same. The agent's mind is part of the moral picture: intentional harm, accidental harm, and well-intentioned harm call for different responses. Legal systems recognize this through the requirement for both actus reus (guilty act) and mens rea (guilty mind) for full criminal liability."
-  explanation: "This question targets the key insight: morality is not purely outcome-tracking. The agent's perspective — what they aimed at, what they intended — is morally relevant in its own right. Without attending to intentions, we would have to evaluate a murderer whose bullet happened to miss as morally equivalent to someone who never tried to harm anyone, which is clearly wrong. Intentions explain why some harms are wrongdoings and others are tragic accidents."
+  answer: "Results: harm is harm, and the person who was hurt is hurt either way. The aim: we treat a planned harm and a pure accident differently, and the aim tells us what the person may do next."
+  explanation: "Both are serious views. A common middle way uses results to judge the act and the aim to judge the person."
 ```
 
 ## Explainer
 
-When we ask whether an action was right or wrong, and when we ask how blameworthy or praiseworthy the agent was, we are asking two subtly different questions — and **intentions** are central to both. An **intention** is what an agent aims at: it is the purpose or goal that organizes and explains the action from the inside. Intentions are not the same as desires (you can intend to do something you have no strong desire to do) and not the same as motives (which explain *why* you formed the intention, not what the intention was). Understanding this tripartite distinction — desire, motive, intention — is the first step toward precise moral analysis.
+A cup lies broken on the floor. You hear three stories about it.
 
-Consider the clearest kind of case: two surgeons perform identical operations. One is trying to save the patient's life. The other is trying to harm the patient and is performing the same procedure only because they have been deceived about which patient is on the table. If both operations succeed, the physical outcome is identical. But our moral evaluation diverges sharply: the first surgeon is praiseworthy; the second is not, regardless of the outcome. If both operations fail and the patient dies, the moral evaluation diverges even more sharply: the first surgeon faces tragic failure; the second faces moral culpability. The only variable that explains this asymmetry is intention. This is why morality cannot be exclusively outcome-tracking; the agent's mind is part of the moral picture.
+In the first, Nina threw it to frighten her brother. She meant it.
 
-Intentionality matters in the other direction too: an action performed without any relevant intention is typically excused. If you accidentally knock over a vase while reaching for something else, we do not hold you responsible for the damage in the same way we would if you had smashed it deliberately. Legal systems recognize this distinction through the concepts of mens rea (guilty mind) and actus reus (guilty act): both are required for full criminal liability. Moral philosophy tracks the same intuition. An **accident** is not a wrongdoing in the full sense, though it may still create obligations to repair harm.
+In the second, she was juggling with it, although it had slipped twice. She did not mean to break it, but she knew the risk. That is careless. Lawyers say **reckless** if somebody knew the risk, and **negligent** if they should have seen it.
 
-The most contested cases are those where good intentions combine with bad consequences, or bad intentions with good consequences. A person who genuinely tries to help but causes serious harm through negligence sits in a morally complex space: the intention was good, but was the agent taking reasonable precautions? If not, there may be negligence, a kind of culpability that attaches not to a specific bad intention but to a failure of due care. Conversely, a person who acts with bad intentions but accidentally produces a good outcome is still morally criticizable — we do not acquit someone of attempted murder simply because the bullet missed. These hard cases show that intentions are necessary but not always sufficient for complete moral evaluation; consequences, foreseeability, and the quality of deliberation all contribute to the full picture.
+In the third, the handle came off in her hand. That is an accident.
+
+The floor looks the same in all three. What differs is in her mind: what she tried to do, and what she knew.
+
+What a person is trying to do is their **intention**, or aim. The reason behind it is their **motive**. In the first story, Nina wanted to frighten him (the aim) because she was angry (the motive).
+
+Something you expect but do not aim at is a **side effect**. Test it like this: if it had not happened, would the plan have failed? A dentist’s plan does not fail when nothing hurts.
+
+Try it from start to end. The city closes a bridge to repair it, and people are late. The aim is repair. The motive is care for those who cross. The late people are an expected side effect. If nobody were late, would the plan have failed? No. So lateness was not the aim. The city must still answer for it, for example with signs and a detour.
+
+How much does the aim count? Thinkers differ. Kant held that the will behind an act gives it its moral worth. Many who judge by results say: use results to judge the act, and the aim to judge the person. Many Buddhist texts tie the weight of a deed to the intention behind it. A well known saying in Islam holds that deeds are judged by intentions.
+
+We cannot see into a mind. Plans, words and habits are evidence, so judge with care, and ask.
+
+Even after a pure accident, something may be left to do: help, say sorry, repair.

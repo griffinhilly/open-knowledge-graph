@@ -1,0 +1,589 @@
+{
+ "topic": "earths-interior-density-composition",
+ "learner": "self",
+ "understand": {
+  "layers": "crust of light rock, mantle of denser rock, core mostly of iron with some nickel; outer core liquid, inner core solid",
+  "dens": "density rises on the way down, with jumps at some depths",
+  "two": "two reasons: other material (rock to iron), and the same material packed tighter by pressure",
+  "mean": "the whole Earth has 5.5 grams in a cubic centimeter, rock at the surface 2.7 to 3: so the inside must be denser",
+  "waves": "earthquake waves show the inside: S waves do not pass the liquid outer core",
+  "mantle": "the mantle is nearly all solid, though it creeps slowly"
+ },
+ "can": {
+  "one": {
+   "claim": "produce",
+   "does": "works out grams in one cubic centimeter"
+  },
+  "denser": {
+   "claim": "transfer",
+   "does": "compares two densities, not two weights"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "tells apart other material, tighter packing, and solid or liquid"
+  },
+  "core": {
+   "claim": "transfer",
+   "does": "finds the density of the core with shares and division"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests a claim about the inside of the Earth with evidence"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "types a number from the question",
+   "suggests": "nothing worked out yet",
+   "next": "how much for one cubic centimeter?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies",
+   "suggests": "both numbers are there",
+   "next": "should one cubic centimeter have more grams than the whole lump?"
+  },
+  "adds-or-takes-instead": {
+   "looks": "takes one number from the other",
+   "suggests": "may see two numbers and no meaning",
+   "next": "share the grams out over the cubic centimeters"
+  },
+  "one-off": {
+   "looks": "is one off",
+   "suggests": "a slip in the times table",
+   "next": "check: answer times the second number"
+  },
+  "goes-by-one-number": {
+   "looks": "takes the heavier lump",
+   "suggests": "looks at mass only",
+   "next": "work out one cubic centimeter of each"
+  },
+  "mixes-up-the-two-numbers": {
+   "looks": "picks the wrong one with nothing to tempt",
+   "suggests": "may have divided the wrong way",
+   "next": "grams divided by cubic centimeters"
+  },
+  "calls-them-equal": {
+   "looks": "says they are the same",
+   "suggests": "may not have worked out both",
+   "next": "write down both results"
+  },
+  "takes-it-for-other-stuff": {
+   "looks": "says other material",
+   "suggests": "may think that denser always means heavier atoms",
+   "next": "has the recipe changed, or only the packing?"
+  },
+  "takes-it-for-packing": {
+   "looks": "says tighter packing",
+   "suggests": "may think that pressure explains all",
+   "next": "is it rock on both sides?"
+  },
+  "takes-it-for-state": {
+   "looks": "says solid or liquid",
+   "suggests": "may mix up state and material",
+   "next": "does the text tell whether it flows, or how dense it is?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "grams-in-one",
+   "can": "one",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "perOne",
+   "items": 6,
+   "params": {
+    "kind": "density",
+    "per": [
+     2,
+     13
+    ],
+    "many": [
+     3,
+     12
+    ]
+   }
+  },
+  {
+   "id": "which-is-denser",
+   "can": "denser",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "perOneMore",
+   "items": 8,
+   "params": {
+    "kind": "density",
+    "per": [
+     2,
+     13
+    ],
+    "many": [
+     3,
+     12
+    ]
+   }
+  },
+  {
+   "id": "why-denser-here",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "groups": {
+     "m": "other material",
+     "p": "the same material, packed tighter",
+     "s": "solid or liquid"
+    },
+    "items": [
+     {
+      "t": "Below the mantle, rock ends and iron begins.",
+      "g": "m",
+      "e": {
+       "p": "takes-it-for-packing",
+       "s": "takes-it-for-state"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Rock under the oceans has more iron and magnesium than rock under the continents.",
+      "g": "m",
+      "e": {
+       "p": "takes-it-for-packing",
+       "s": "takes-it-for-state"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A meteorite of iron is about twice as heavy as a stone one of equal size.",
+      "g": "m",
+      "e": {
+       "p": "takes-it-for-packing",
+       "s": "takes-it-for-state"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Early on, iron sank to the middle, and lighter rock stayed above.",
+      "g": "m",
+      "e": {
+       "p": "takes-it-for-packing",
+       "s": "takes-it-for-state"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The core has about 5 percent nickel in its iron.",
+      "g": "m",
+      "e": {
+       "p": "takes-it-for-packing",
+       "s": "takes-it-for-state"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "At 2,890 kilometers, oxygen and silicon give way to iron.",
+      "g": "m",
+      "e": {
+       "p": "takes-it-for-packing",
+       "s": "takes-it-for-state"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Granite on land and basalt of the sea floor weigh different amounts per cubic centimeter.",
+      "g": "m",
+      "e": {
+       "p": "takes-it-for-packing",
+       "s": "takes-it-for-state"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The core is somewhat lighter than pure iron would be there, so other elements are mixed in.",
+      "g": "m",
+      "e": {
+       "p": "takes-it-for-packing",
+       "s": "takes-it-for-state"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The crust floats on the mantle; it has more of the light elements.",
+      "g": "m",
+      "e": {
+       "p": "takes-it-for-packing",
+       "s": "takes-it-for-state"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Two lumps at the surface, equal in size and pressure: one of iron, one of rock.",
+      "g": "m",
+      "e": {
+       "p": "takes-it-for-packing",
+       "s": "takes-it-for-state"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "At 410 kilometers the mineral olivine changes into a tighter form.",
+      "g": "p",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "s": "takes-it-for-state"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "At 660 kilometers the same elements form minerals that take less room.",
+      "g": "p",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "s": "takes-it-for-state"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The same mantle rock is denser at 2,000 kilometers than at 200.",
+      "g": "p",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "s": "takes-it-for-state"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A lump of mantle rock would swell a little if it were brought up.",
+      "g": "p",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "s": "takes-it-for-state"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Iron in the middle of the Earth is denser than iron on your table.",
+      "g": "p",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "s": "takes-it-for-state"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Within one layer, density creeps up with depth.",
+      "g": "p",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "s": "takes-it-for-state"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Carbon as graphite becomes diamond deep down.",
+      "g": "p",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "s": "takes-it-for-state"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A lab squeezes a grain of olivine until it takes less room.",
+      "g": "p",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "s": "takes-it-for-state"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Ringwoodite and olivine have one recipe but not one density.",
+      "g": "p",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "s": "takes-it-for-state"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The jump at 660 kilometers comes without a change from rock to metal.",
+      "g": "p",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "s": "takes-it-for-state"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "S waves from an earthquake do not get through the outer core.",
+      "g": "s",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "p": "takes-it-for-packing"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The inner core is hotter than the outer one and yet does not melt.",
+      "g": "s",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "p": "takes-it-for-packing"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "In the outer core, metal streams and makes the magnetic field.",
+      "g": "s",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "p": "takes-it-for-packing"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "S waves cross the mantle, so it is not a sea of magma.",
+      "g": "s",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "p": "takes-it-for-packing"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The inner and the outer core are both mostly iron, but only one of them streams.",
+      "g": "s",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "p": "takes-it-for-packing"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Lava comes from places where a little rock has melted, not from a layer of melted rock.",
+      "g": "s",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "p": "takes-it-for-packing"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "At 5,150 kilometers, streaming iron meets firm iron.",
+      "g": "s",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "p": "takes-it-for-packing"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The mantle creeps very slowly, like stiff putty, without being melted.",
+      "g": "s",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "p": "takes-it-for-packing"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "P waves pass everywhere, S waves only where nothing flows freely.",
+      "g": "s",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "p": "takes-it-for-packing"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "As the Earth cools, the inner core grows: iron freezes onto it.",
+      "g": "s",
+      "e": {
+       "m": "takes-it-for-other-stuff",
+       "p": "takes-it-for-packing"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "weigh-the-core",
+   "can": "core",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "mass 100 units, volume 100 units: average 1; that stands for 5.5 grams in a cubic centimeter",
+      "m": "the mantle takes 84 of the 100 parts of volume and has 67 of the 100 parts of mass",
+      "r": "67 ÷ 84 is about 0.8; 0.8 × 5.5 is about 4.4 grams in a cubic centimeter",
+      "c": "crust and core together: 16 parts of volume, 33 parts of mass; 33 ÷ 16 is about 2.1; 2.1 × 5.5 is about 11"
+     }
+    ]
+   },
+   "materials": "paper, pencil, calculator",
+   "setup": "the whole Earth: {a} | {m}",
+   "ask": "rock you can pick up has about 2.7 to 3 grams in a cubic centimeter: what does the average of 5.5 tell you at once? | work out the mantle | check: {r} | what is left for the core, with the thin crust? | check: {c} | iron on your table has about 7.9: why is the core denser still? | nobody has been down there; write down which three numbers you have trusted",
+   "watch": [
+    {
+     "see": "you take the average of 3 and 11 and wonder that it is not 5.5",
+     "means": "the parts are not equally large",
+     "next": "there is far more mantle than core"
+    },
+    {
+     "see": "you divide volume by mass",
+     "means": "then dense stuff gets a small number",
+     "next": "mass goes first: grams in one cubic centimeter"
+    },
+    {
+     "see": "your result differs a little",
+     "means": "fine, the shares are rounded",
+     "next": "does it still say: far denser than rock?"
+    },
+    {
+     "see": "you say the core must be of gold or lead, since it is so dense",
+     "means": "squeezed iron fits, and iron is common in meteorites",
+     "next": "what else would you need to know? how waves run through it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "claim-and-evidence",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Under the crust there is a sea of melted rock.",
+      "e": "S waves pass through the mantle; so it is solid nearly everywhere",
+      "b": "The mantle is solid rock that creeps slowly."
+     },
+     {
+      "x": "The whole Earth is made of rock like that in the mountains.",
+      "e": "mountain rock has about 2.7 grams in a cubic centimeter, the whole Earth 5.5",
+      "b": "Deep inside there is something much denser than rock."
+     },
+     {
+      "x": "The inner core is the coldest part, because it is solid.",
+      "e": "it is about 5,700 kelvin hot; the pressure keeps it solid",
+      "b": "The inner core is hot and solid, since the pressure is so high."
+     },
+     {
+      "x": "Lava comes up from the core.",
+      "e": "the core is iron, and lava is melted rock; it forms in the upper mantle and in the crust",
+      "b": "Lava comes from places far above the core where rock melts."
+     },
+     {
+      "x": "Drills have brought up pieces of the core.",
+      "e": "the deepest hole goes down about 12 kilometers; the core begins at about 2,900",
+      "b": "We know the core only from earthquake waves, gravity and the magnetic field."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "claim: “{x}” | evidence: {e}",
+   "ask": "does the evidence fit the claim? | say the step between them: if the claim were true, then we should see what? | draw the Earth in cross-section and mark the place it is about | write the claim anew so that it fits | compare: “{b}” | what else would have to be measured to be surer?",
+   "watch": [
+    {
+     "see": "you repeat the evidence and leave out the step",
+     "means": "the step is the point",
+     "next": "begin with: if it were liquid, then"
+    },
+    {
+     "see": "you draw the crust thick",
+     "means": "it is thin: less than 1 part in 100 of the way to the middle on average",
+     "next": "a pencil line is enough"
+    },
+    {
+     "see": "you say that creeping means liquid",
+     "means": "glaciers are solid and creep",
+     "next": "what do S waves say?"
+    },
+    {
+     "see": "you ask who measured 5.5",
+     "means": "good question",
+     "next": "size and pull of the Earth give its mass; mass and volume give the average"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "grams-in-one and which-is-denser",
+  "definition": "why-denser-here",
+  "new place": "weigh-the-core",
+  "find the error": "claim-and-evidence"
+ },
+ "left_out": {
+  "waves and their paths in detail": "seismic topics",
+  "names of all the zones": "left out",
+  "densities inside each layer": "no opened page gave a table; so worked out from shares of mass and volume"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Internal_structure_of_Earth",
+  "https://en.wikipedia.org/wiki/Earth%27s_mantle",
+  "https://en.wikipedia.org/wiki/Earth%27s_inner_core",
+  "https://en.wikipedia.org/wiki/Earth%27s_outer_core",
+  "https://en.wikipedia.org/wiki/Oceanic_crust",
+  "https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html",
+  "https://en.wikipedia.org/wiki/Iron (7.874 at 20 °C, opened)",
+  "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole (12,262 m, opened)"
+ ],
+ "lines": {
+  "why": "what is this about?",
+  "why.m": "the kinds of atoms differ",
+  "why.p": "pressure brings the same atoms closer together",
+  "why.s": "it is about whether the stuff can flow or shake sideways",
+  "why.r1": "silicate rock above, metal below",
+  "why.r2": "the recipe differs: 3.0 against 2.7",
+  "why.r3": "one is metal, the other rock: other atoms",
+  "why.r4": "the materials sorted themselves",
+  "why.r5": "nickel is another kind of atom, so this is about the recipe",
+  "why.r6": "above and below that depth there are different elements",
+  "why.r7": "granite and basalt are made of different minerals",
+  "why.r8": "something with lighter atoms must be mixed into the iron",
+  "why.r9": "other atoms, lower density",
+  "why.r10": "pressure is the same, so only the material differs",
+  "why.r11": "the same atoms in a new order",
+  "why.r12": "same recipe, denser crystals",
+  "why.r13": "more weight presses from above",
+  "why.r14": "the squeeze is gone, the atoms stay the same",
+  "why.r15": "the same metal under enormous pressure",
+  "why.r16": "nothing new is added; it is squeezed",
+  "why.r17": "only the order of the atoms changes",
+  "why.r18": "nothing was added; the same atoms have moved closer",
+  "why.r19": "one is the squeezed form of the other",
+  "why.r20": "it is rock on both sides",
+  "why.r21": "sideways shaking dies out in a liquid",
+  "why.r22": "the pressure is so high there",
+  "why.r23": "it must be able to flow",
+  "why.r24": "only a solid lets them pass",
+  "why.r25": "the same metal, solid and liquid",
+  "why.r26": "melted against solid rock",
+  "why.r27": "nearly the same material on both sides",
+  "why.r28": "solid things can creep",
+  "why.r29": "the two waves together tell it",
+  "why.r30": "liquid becomes solid"
+ }
+}

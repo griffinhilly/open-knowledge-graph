@@ -1,0 +1,930 @@
+{
+ "topic": "play-leisure-cultural-meaning",
+ "learner": "self",
+ "understand": {
+  "play": "play = something people choose to do for its own sake, with its own place, time and rules (after Johan Huizinga, 1938)",
+  "shows": "how people play can show what they care about: winning, fairness, skill, luck, beauty, being together",
+  "careful": "one game does not show a whole nation; ask players what it means to them",
+  "changes": "games travel and are changed: the Trobriand Islands got cricket in 1903 and made it their own",
+  "learn": "in play people practice roles, rules and skills; that is not the only reason to play",
+  "leisure": "leisure = time that is one's own; how much people have, and what counts as a good use of it, differs by place, time and person"
+ },
+ "can": {
+  "value": {
+   "claim": "explain",
+   "does": "reads from a rule what a game puts first"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "says how much a game can show about people, and where the claim goes too far"
+  },
+  "rules": {
+   "claim": "transfer",
+   "does": "changes one rule and sees what the game is about then"
+  },
+  "invent": {
+   "claim": "produce",
+   "does": "invents a game that puts a chosen thing first"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "names another thing, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "what does this very rule reward?"
+  },
+  "only-winning": {
+   "looks": "thinks every game is about winning",
+   "suggests": "many known games are",
+   "next": "who gains by this rule, and what if nobody won?"
+  },
+  "luck-taken-for-skill": {
+   "looks": "mixes up luck and skill",
+   "suggests": "both decide who wins",
+   "next": "does practice help with this rule?"
+  },
+  "names-the-topic-not-the-rule": {
+   "looks": "looks at the ball or the board, not at the rule",
+   "suggests": "the thing is easy to see",
+   "next": "cover the name of the game; read only the rule"
+  },
+  "one-game-one-nation": {
+   "looks": "takes one game for a whole people",
+   "suggests": "travel books talk like that",
+   "next": "who there does not play it, or plays it in another way?"
+  },
+  "play-is-useless": {
+   "looks": "thinks play means nothing",
+   "suggests": "it is not work",
+   "next": "what do players learn, show or share?"
+  },
+  "play-is-a-lesson": {
+   "looks": "thinks play is only for learning",
+   "suggests": "school likes to say so",
+   "next": "why do players go on when they know it all?"
+  },
+  "true-form": {
+   "looks": "thinks a game has one true form",
+   "suggests": "the rule book looks final",
+   "next": "who wrote it, and what was before?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-game-about",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "value",
+    "groups": {
+     "s": "skill and practice",
+     "l": "luck",
+     "t": "being together",
+     "f": "a fair chance for all"
+    },
+    "items": [
+     {
+      "t": "The harder the figure on the skateboard, the more points it gets.",
+      "g": "s",
+      "e": {
+       "l": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "s1"
+     },
+     {
+      "t": "Whoever keeps the ball in the air longest goes on.",
+      "g": "s",
+      "e": {
+       "l": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "s2"
+     },
+     {
+      "t": "A judge looks at how cleanly the kite turns.",
+      "g": "s",
+      "e": {
+       "l": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "s3"
+     },
+     {
+      "t": "No dice, no cards: whoever thinks more moves ahead wins.",
+      "g": "s",
+      "e": {
+       "l": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "s4"
+     },
+     {
+      "t": "The archer has one arrow and must hit from fifty steps.",
+      "g": "s",
+      "e": {
+       "l": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "s5"
+     },
+     {
+      "t": "The singer who knows most verses by heart stays in.",
+      "g": "s",
+      "e": {
+       "l": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "s6"
+     },
+     {
+      "t": "To pass the level you must repeat the pattern without a slip.",
+      "g": "s",
+      "e": {
+       "l": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "s7"
+     },
+     {
+      "t": "The stone must slide and stop exactly on the line.",
+      "g": "s",
+      "e": {
+       "l": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "s8"
+     },
+     {
+      "t": "Roll the die; at six you jump to the end.",
+      "g": "l",
+      "e": {
+       "s": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "l1"
+     },
+     {
+      "t": "The card on top decides who starts and who sits out.",
+      "g": "l",
+      "e": {
+       "s": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "l2"
+     },
+     {
+      "t": "Spin the wheel to find out how far you go.",
+      "g": "l",
+      "e": {
+       "s": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "l3"
+     },
+     {
+      "t": "Whoever finds the bean in the cake is king for a day.",
+      "g": "l",
+      "e": {
+       "s": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "l4"
+     },
+     {
+      "t": "Toss a coin: heads moves you on, tails sends you back.",
+      "g": "l",
+      "e": {
+       "s": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "l5"
+     },
+     {
+      "t": "Draw a straw; the short one loses.",
+      "g": "l",
+      "e": {
+       "s": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "l6"
+     },
+     {
+      "t": "A dealt hand must be played as it is.",
+      "g": "l",
+      "e": {
+       "s": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "l7"
+     },
+     {
+      "t": "The snake on the board sends you back when you land on it.",
+      "g": "l",
+      "e": {
+       "s": "luck-taken-for-skill",
+       "t": "names-the-topic-not-the-rule",
+       "f": "wrong-group"
+      },
+      "w": "l8"
+     },
+     {
+      "t": "Nobody is out, and the ring grows with each round.",
+      "g": "t",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "f": "wrong-group"
+      },
+      "w": "t1"
+     },
+     {
+      "t": "The dance ends only when all have danced with all.",
+      "g": "t",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "f": "wrong-group"
+      },
+      "w": "t2"
+     },
+     {
+      "t": "The home side cooks for the guests after each match.",
+      "g": "t",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "f": "wrong-group"
+      },
+      "w": "t3"
+     },
+     {
+      "t": "Everyone sings the next line of the song in turn.",
+      "g": "t",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "f": "wrong-group"
+      },
+      "w": "t4"
+     },
+     {
+      "t": "Two crews build one raft, and it counts only if both are on it.",
+      "g": "t",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "f": "wrong-group"
+      },
+      "w": "t5"
+     },
+     {
+      "t": "The game goes on until the last walker has come in.",
+      "g": "t",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "f": "wrong-group"
+      },
+      "w": "t6"
+     },
+     {
+      "t": "There is no score; players try to keep the rope moving.",
+      "g": "t",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "f": "wrong-group"
+      },
+      "w": "t7"
+     },
+     {
+      "t": "Each guest adds a sentence to the same story.",
+      "g": "t",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "f": "wrong-group"
+      },
+      "w": "t8"
+     },
+     {
+      "t": "The better player starts with fewer pieces.",
+      "g": "f",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "t": "wrong-group"
+      },
+      "w": "f1"
+     },
+     {
+      "t": "After half the time the sides change ends, so that both have the sun in their eyes.",
+      "g": "f",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "t": "wrong-group"
+      },
+      "w": "f2"
+     },
+     {
+      "t": "One cuts the cake, the other chooses first.",
+      "g": "f",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "t": "wrong-group"
+      },
+      "w": "f3"
+     },
+     {
+      "t": "Small players start ten steps ahead of tall ones.",
+      "g": "f",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "t": "wrong-group"
+      },
+      "w": "f4"
+     },
+     {
+      "t": "The side that is behind gets the next throw.",
+      "g": "f",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "t": "wrong-group"
+      },
+      "w": "f5"
+     },
+     {
+      "t": "Boats are measured, and slower types get minutes back.",
+      "g": "f",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "t": "wrong-group"
+      },
+      "w": "f6"
+     },
+     {
+      "t": "Both sides may see the hidden cards once.",
+      "g": "f",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "t": "wrong-group"
+      },
+      "w": "f7"
+     },
+     {
+      "t": "Each player calls their own faults, and doubts are settled by a replay.",
+      "g": "f",
+      "e": {
+       "s": "only-winning",
+       "l": "wrong-group",
+       "t": "wrong-group"
+      },
+      "w": "f8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-much-does-it-show",
+   "can": "show",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "show",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In 1903 a missionary brought cricket to the Trobriand Islands. Islanders changed it: teams of any size, dances, and a feast after it.",
+      "a": "People can make a borrowed game their own.",
+      "no": {
+       "They did not understand the real rules.": "true-form",
+       "A game always stays the same wherever it goes.": "true-form"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In Trobriand cricket the home side always wins.",
+      "a": "hosting, honor and a great show",
+      "no": {
+       "nothing at all, since the winner is known": "play-is-useless",
+       "a mistake in counting": "true-form"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A travel book: “They love bullriding there, so they are a wild people.”",
+      "a": "from one sport to a whole people",
+      "no": {
+       "from bullriding to one sport in general": "goes-beyond-the-text",
+       "from love to a hobby": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A text: “Chess shows that people in this country are calm thinkers.”",
+      "a": "Chess is loved in very different countries.",
+      "no": {
+       "Chess has sixty-four squares.": "goes-beyond-the-text",
+       "Chess is played sitting down.": "names-the-topic-not-the-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Capoeira joins fight, dance and music. In Brazil it was a crime from 1890 and was allowed again in the 1930s. In 2014 UNESCO honored the capoeira circle.",
+      "a": "how the state judged it",
+      "no": {
+       "that it had music": "goes-beyond-the-text",
+       "that people moved in it": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A guide says: “Capoeira was a fight disguised as a dance, that is certain.”",
+      "a": "“certain”",
+      "no": {
+       "“a fight”": "goes-beyond-the-text",
+       "“a dance”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "For many players the capoeira circle keeps alive the memory of resisting slavery.",
+      "a": "carry a memory",
+      "no": {
+       "end all injustice": "goes-beyond-the-text",
+       "replace books and schools": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Girls in a yard play shop and argue: “No, the seller has to say hello first!”",
+      "a": "a rule for how people deal with each other",
+      "no": {
+       "the correct price of bread": "goes-beyond-the-text",
+       "a rule that is found only in games": "play-is-useless"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A professor says: “Play exists to train children for work.”",
+      "a": "A retired pilot who flies kites every day",
+      "no": {
+       "A boy who builds a small bridge": "play-is-a-lesson",
+       "A girl who plays at being a doctor": "play-is-a-lesson"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Huizinga wrote in 1938: play is free, it is not ordinary life, and it has its own time and place.",
+      "a": "a match somebody is forced to play",
+      "no": {
+       "a card game on a rainy day": "goes-beyond-the-text",
+       "hide and seek until dinner": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A player is paid millions to play soccer.",
+      "a": "for its own sake",
+      "no": {
+       "with its own rules": "goes-beyond-the-text",
+       "at its own time and place": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In one town, sitting in a cafe for hours counts as good company. In the next it counts as laziness.",
+      "a": "the judgment, not the sitting",
+      "no": {
+       "the sitting, not the judgment": "goes-beyond-the-text",
+       "the number of chairs": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A study: women in a town have three hours of free time a day, men five.",
+      "a": "Who does the cooking and the care?",
+      "no": {
+       "Do men there sleep less than women do?": "goes-beyond-the-text",
+       "Which hobby is the best?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A text: “People in the past worked all day and never had free time.”",
+      "a": "calendars with many feast days",
+      "no": {
+       "old tools made of iron": "goes-beyond-the-text",
+       "long days in summer": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A text: “Free time is the same thing everywhere.”",
+      "a": "herders who sing and carve while they watch",
+      "no": {
+       "workers who go home at five": "goes-beyond-the-text",
+       "pupils who have a day off": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Rule: “The loser chooses the next game.”",
+      "a": "It makes losing less bitter.",
+      "no": {
+       "It makes the winner stronger.": "only-winning",
+       "It ends the evening too early.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Rule: “You may talk an opponent out of a move.”",
+      "a": "persuading",
+      "no": {
+       "running fast": "names-the-topic-not-the-rule",
+       "counting": "names-the-topic-not-the-rule"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In one school all want to win at tag. In another the runners slow down so that small ones can catch them.",
+      "a": "The same game can be played for different things.",
+      "no": {
+       "The second school does not know the rules.": "true-form",
+       "The first school has faster runners.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A reporter watches one match and writes about the soul of a nation.",
+      "a": "talks with players, and more than one match",
+      "no": {
+       "a much better seat, and more than one photo": "goes-beyond-the-text",
+       "a list of all goals ever scored": "only-winning"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A board game from 1904 was meant to show how landlords grow rich. A later version was sold as fun with money.",
+      "a": "The same kind of board can carry two messages.",
+      "no": {
+       "Board games never carry a message.": "play-is-useless",
+       "The first version was no real game.": "true-form"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Fans of a small club sing through a game that they lose.",
+      "a": "belonging",
+      "no": {
+       "winning the cup": "only-winning",
+       "some exercise": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A text: “Play has nothing to do with real life.”",
+      "a": "Two villages settle an old rivalry by a race.",
+      "no": {
+       "Two friends play cards at home when it rains.": "goes-beyond-the-text",
+       "A player forgets the time while playing.": "play-is-useless"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A pupil: “If a game has a meaning, then every player must know it.”",
+      "a": "Players can share a custom without explaining it.",
+      "no": {
+       "No game has any meaning at all.": "play-is-useless",
+       "Only players know what a game means.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A game is played only at funerals in one place, with jokes and riddles.",
+      "a": "They do not mourn.",
+      "no": {
+       "They play at funerals.": "goes-beyond-the-text",
+       "They know many riddles.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A city builds skate parks. Older people say it is wasted money, young people say it is their square.",
+      "a": "what counts as a good use of the city",
+      "no": {
+       "how fast a skateboard can go": "names-the-topic-not-the-rule",
+       "who invented the skateboard": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Mancala is played in many parts of Africa and Asia, with seeds in rows of holes. The rules differ from place to place.",
+      "a": "There are many mancala games.",
+      "no": {
+       "There is only one true mancala.": "true-form",
+       "The others play it wrong.": "true-form"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A board game lets you win only if you help another player.",
+      "a": "helping",
+      "no": {
+       "speed alone": "only-winning",
+       "luck": "luck-taken-for-skill"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A coach shouts: “It is only a game!” Then the coach benches a player for smiling after a loss.",
+      "a": "the act: here losing is serious",
+      "no": {
+       "the words: here nothing really matters": "play-is-useless",
+       "neither, for coaches never matter": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A text: “In that land people love games of luck, so they do not believe in work.”",
+      "a": "from games of luck to work",
+      "no": {
+       "from that land to its people": "goes-beyond-the-text",
+       "from love to games": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A museum shows a doll and writes: toy. The people who made it say: teacher of the young.",
+      "a": "say what the makers call it",
+      "no": {
+       "keep to toy, for it looks like one": "names-the-topic-not-the-rule",
+       "leave the doll out of the museum": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "change-the-rules",
+   "can": "rules",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "game": "tag",
+      "aim": "being together"
+     },
+     {
+      "game": "rock, paper, scissors",
+      "aim": "skill"
+     },
+     {
+      "game": "a race to the wall",
+      "aim": "a fair chance for all"
+     },
+     {
+      "game": "a memory game with cards",
+      "aim": "luck"
+     }
+    ]
+   },
+   "materials": "what the game needs, or only paper to plan it",
+   "setup": "take {game}; you change one rule",
+   "ask": "say what the game puts first now: skill, luck, being together, a fair chance, or something else | change one rule so that it puts {aim} first | play it, or play it in your head for five rounds | what happens to the player who was always best? | write the old rule and the new one side by side, and what each says about what matters",
+   "watch": [
+    {
+     "see": "the new rule changes the topic only",
+     "means": "another ball or board does not change what counts",
+     "next": "ask what brings the win now"
+    },
+    {
+     "see": "the game stops working",
+     "means": "that happens; makers of games try many times",
+     "next": "take half of the change back"
+    },
+    {
+     "see": "you want to change three rules",
+     "means": "then you cannot tell what did it",
+     "next": "one rule, then play"
+    },
+    {
+     "see": "players quarrel about the new rule",
+     "means": "they care, so it matters to them",
+     "next": "let each say what the rule should protect"
+    }
+   ],
+   "safety": "a clear floor for running games; no pushing"
+  },
+  {
+   "id": "invent-a-game",
+   "can": "invent",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "prize": "a good memory",
+      "false": "they talk all the time because they cannot sit still"
+     },
+     {
+      "prize": "patience",
+      "false": "they are too slow to win"
+     },
+     {
+      "prize": "keeping a promise",
+      "false": "the leader is weak because she waits"
+     },
+     {
+      "prize": "making others laugh",
+      "false": "nothing is serious to them"
+     }
+    ]
+   },
+   "materials": "paper, pencil, small things such as buttons or stones",
+   "setup": "a group that you make up prizes this above all: {prize}; which game would they play?",
+   "ask": "write the rules in at most seven lines: players, goal, turns, end | the prized thing must bring the win, or make winning unimportant | add one custom around the game: a greeting, a song, a meal | add how the young learn it | a visitor sees only one round and draws a false conclusion: which one? one idea: {false}",
+   "watch": [
+    {
+     "see": "the rules only talk about the prize",
+     "means": "nobody has to do it",
+     "next": "build it into a move"
+    },
+    {
+     "see": "the visitor's mistake is silly",
+     "means": "real mistakes sound sensible",
+     "next": "let the visitor see a part and take it for the whole"
+    },
+    {
+     "see": "it looks like a game you know",
+     "means": "most games grow from others",
+     "next": "say what you took over and what is new"
+    }
+   ],
+   "safety": "small things: keep them away from children under 3 and from anybody who puts things in the mouth"
+  }
+ ],
+ "jobs": {
+  "definition or rule": "what-is-the-game-about",
+  "counterexample": "how-much-does-it-show",
+  "find the error": "how-much-does-it-show",
+  "new use": "change-the-rules",
+  "makes something": "invent-a-game"
+ },
+ "left_out": {
+  "which pastime is good or bad": "a value question; the game asks only what the judgment shows",
+  "gambling": "only named, as something whose rules differ; nobody plays for money",
+  "what a national sport says about a national character": "guesswork; used as an error to find"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Trobriand_cricket",
+  "https://en.wikipedia.org/wiki/Homo_Ludens",
+  "https://ich.unesco.org/en/RL/capoeira-circle-00892",
+  "https://en.wikipedia.org/wiki/Capoeira",
+  "https://en.wikipedia.org/wiki/Leisure"
+ ],
+ "lines": {
+  "value": "what does this rule put first?",
+  "value.s": "skill and practice",
+  "value.l": "luck",
+  "value.t": "being together",
+  "value.f": "a fair chance for all",
+  "value.s1": "points for difficulty reward practice",
+  "value.s2": "staying power comes with training",
+  "value.s3": "clean turns are learned",
+  "value.s4": "Nothing is left to luck, so thinking ahead decides",
+  "value.s5": "one shot asks for a trained hand",
+  "value.s6": "knowing by heart takes work",
+  "value.s7": "only practice helps here",
+  "value.s8": "the hand has to learn the right push",
+  "value.l1": "nobody can practice a six",
+  "value.l2": "the pile decides, not the player",
+  "value.l3": "the wheel does not know who is good",
+  "value.l4": "the bean could be in any piece",
+  "value.l5": "heads or tails, whatever you know",
+  "value.l6": "the straws look alike",
+  "value.l7": "what you get is chance",
+  "value.l8": "where you land comes from the die",
+  "value.t1": "the ring is the point; nobody leaves it",
+  "value.t2": "everybody meets everybody",
+  "value.t3": "the meal belongs to the game",
+  "value.t4": "the song needs all of them",
+  "value.t5": "the rule makes two crews one",
+  "value.t6": "those who are first wait",
+  "value.t7": "they keep something going with one another",
+  "value.t8": "the story belongs to all",
+  "value.f1": "the start is made harder for the stronger one",
+  "value.f2": "the same trouble for both",
+  "value.f3": "the cutter gains nothing by cutting unevenly",
+  "value.f4": "a head start evens out the race",
+  "value.f5": "help for whoever is behind",
+  "value.f6": "time is given to even out the boats",
+  "value.f7": "nobody knows more than the other",
+  "value.f8": "a doubtful point favors nobody",
+  "show.i1": "what does the case show?",
+  "show.i1.why": "the new rules fit what a match was for there: rivalry without war, and hosting guests",
+  "show.i2": "what may the match be about, if not the result?",
+  "show.i2.why": "the guests win when they are the hosts; the dances and the feast matter",
+  "show.i3": "what goes too far?",
+  "show.i3.why": "many there never ride, and riders may be careful people",
+  "show.i4": "which case weakens it?",
+  "show.i4.why": "if the same game is loved everywhere, it cannot mark one people",
+  "show.i5": "what changed?",
+  "show.i5.why": "the same play can be banned and then celebrated",
+  "show.i6": "which word goes too far?",
+  "show.i6.why": "it is often told so; scholars disagree about how it began",
+  "show.i7": "what does the text say play can do?",
+  "show.i7.why": "a game can hold a story that people do not want to lose",
+  "show.i8": "what are they practicing?",
+  "show.i8.why": "in play they correct each other as people do in shops",
+  "show.i9": "which case is hard to explain that way?",
+  "show.i9.why": "the pilot needs no training; he plays for the joy of it",
+  "show.i10": "which case fits least?",
+  "show.i10.why": "forced play loses the first mark: free",
+  "show.i11": "which mark of play is in doubt?",
+  "show.i11.why": "it may be work and play at the same time; that is why people argue about it",
+  "show.i12": "what differs?",
+  "show.i12.why": "what counts as a good use of free time is learned",
+  "show.i13": "what would you ask first?",
+  "show.i13.why": "free time depends on how work at home is shared",
+  "show.i14": "what breaks the claim?",
+  "show.i14.why": "work and rest were mixed in other ways; the free weekend for many is newer",
+  "show.i15": "which case breaks it?",
+  "show.i15.why": "for the herders work and pastime are not two blocks of the day",
+  "show.i16": "what does the rule do?",
+  "show.i16.why": "a small rule can protect the group from quarrels",
+  "show.i17": "what does the game train?",
+  "show.i17.why": "the rule rewards words",
+  "show.i18": "what does it show?",
+  "show.i18.why": "watch how it is played, not only the rule book",
+  "show.i19": "what should come before such a claim?",
+  "show.i19.why": "one match shows one match",
+  "show.i20": "what does the case show?",
+  "show.i20.why": "makers and players give a game its meaning",
+  "show.i21": "what may matter more than the result?",
+  "show.i21.why": "they came to be part of something",
+  "show.i22": "which case breaks it?",
+  "show.i22.why": "there the game does a job in real life",
+  "show.i23": "what is wrong?",
+  "show.i23.why": "ask several people; answers may differ",
+  "show.i24": "which hasty judgment should you avoid?",
+  "show.i24.why": "play can comfort and keep people awake through the night",
+  "show.i25": "what is the quarrel about?",
+  "show.i25.why": "it is about whose pastime deserves a place",
+  "show.i26": "which sentence is right?",
+  "show.i26.why": "no one version is the real one",
+  "show.i27": "what does the rule put first?",
+  "show.i27.why": "what brings the win shows what the game puts first",
+  "show.i28": "what do you believe more, words or act?",
+  "show.i28.why": "look at what is rewarded and punished",
+  "show.i29": "which step fails?",
+  "show.i29.why": "one can work hard all week and enjoy a roll of the dice",
+  "show.i30": "what should the label do?",
+  "show.i30.why": "what it is depends on what people do with it"
+ }
+}

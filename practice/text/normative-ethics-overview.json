@@ -1,0 +1,151 @@
+{
+ "title": "The main views in ethics",
+ "intro": "You are learning the main answers to what one should do and what kind of person to be.",
+ "errors": {
+  "takes-another-view": {
+   "means": "You may be going by whether the reason is good, not by whose it is.",
+   "next": "Ask what the reason looks at: results, a duty or right, or the kind of person."
+  },
+  "one-case-for-a-theory": {
+   "means": "Both kinds of question ask for what is right.",
+   "next": "Ask: does it name a place, a thing or a job? Or does it ask what makes any act right?"
+  },
+  "what-people-do-for-what-is-right": {
+   "means": "You may be passing over words such as “how many” or “do most people.”",
+   "next": "Ask: could a count or a survey answer it?"
+  }
+ },
+ "tasks": {
+  "which-kind-of-question": {
+   "title": "Which kind of question?",
+   "about": "This checks whether you can tell a general question, a practical one and a factual one apart."
+  },
+  "whose-reason-is-it": {
+   "title": "Whose reason is it?",
+   "about": "This checks whether you can find the reason that a given view would offer."
+  },
+  "same-case-four-voices": {
+   "title": "One case, four voices",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The case: {c}",
+   "say": "Take four voices, one after another, with two sentences each: results, duty, character and care. Speak each as if it were your own.\nSome thoughts:\n{x}\nMark where two voices say the same for different reasons.\nWhich voice was hardest to do well? Give it one more sentence.\nYou need not say which voice is yours.",
+   "watch": [
+    {
+     "see": "If one voice sounds silly:",
+     "means": "You may not agree with it, and it shows.",
+     "next": "Ask: what does it see that the others miss?"
+    },
+    {
+     "see": "If results and character say the same thing:",
+     "means": "That is common, since the reasons differ.",
+     "next": "Change the case until the two voices part."
+    },
+    {
+     "see": "If a voice says “it depends”:",
+     "means": "That is fair, but it has to say on what.",
+     "next": "Finish the sentence “It depends on whether ...”."
+    },
+    {
+     "see": "If you know a voice that is missing, such as a faith or a saying from home:",
+     "means": "There are more than four.",
+     "next": "Give it two sentences too, if you like."
+    }
+   ],
+   "values": {
+    "results: who makes the shop and its customers better off? duty: did she promise all a fair chance? character: what would a fair and loyal person do? care: who depends on her, and what does the tie to her nephew ask?": "Results: Who makes the shop and its customers better off?\nDuty: Did she promise all a fair chance?\nCharacter: What would a fair and loyal person do?\nCare: Who depends on her, and what does the tie to her nephew ask?",
+    "results: what helps him and his next song? duty: he asked for your view, and you must not deceive him; character: honest and kind at once; care: how is he today, and what does he need from you?": "Results: What helps him and his next song?\nDuty: He asked for your view, and you must not deceive him.\nCharacter: Honest and kind at once.\nCare: How is he today, and what does he need from you?",
+    "results: how much is there, and who needs it most? duty: do all people have a claim to water? character: what is generous, and what is wasteful? care: guests and neighbors both need an answer": "Results: How much is there, and who needs it most?\nDuty: Do all people have a claim to water?\nCharacter: What is generous, and what is wasteful?\nCare: Guests and neighbors both need an answer.",
+    "results: what comes of speaking up, and of silence? duty: do the others have a right to the prize? character: what do honest players do? care: how can it be told without shaming the judge?": "Results: What comes of speaking up, and of silence?\nDuty: Do the others have a right to the prize?\nCharacter: What do honest players do?\nCare: How can it be told without shaming the judge?"
+   }
+  },
+  "mend-the-summary": {
+   "title": "Mend the summary",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A poor summary of a view:\n“{s}”",
+   "say": "Would somebody who holds the view sign it? Find the word that spoils it. Write it again, so that a holder would nod. One way:\n{m}\nThen add one real difficulty of the view. Results: far effects are hard to know. Duty: two duties can collide. Character: good people may still differ. Care: what about strangers?\nWith a partner, let them judge only whether your summary is fair.",
+   "watch": [
+    {
+     "see": "If your summary has a hidden insult:",
+     "means": "You are arguing already.",
+     "next": "First tell the view, and argue afterward."
+    },
+    {
+     "see": "If your summary is so polite that it says nothing:",
+     "means": "Then nobody could disagree with it.",
+     "next": "Name what the view says that others deny."
+    },
+    {
+     "see": "If you found a difficulty that holds for every view:",
+     "means": "That is also worth knowing.",
+     "next": "Say how each view deals with it."
+    },
+    {
+     "see": "If your partner signs it without knowing the view:",
+     "means": "A yes is easy to get.",
+     "next": "Let your partner say it back in other words."
+    }
+   ],
+   "values": {
+    "they do care: broken promises have bad results; many also keep firm rules because rules turn out well": "They do care: broken promises have bad results. Many also keep firm rules because rules turn out well.",
+    "most do care about results; they add that some things may not be done even for a good result": "Most do care about results. They add that some things may not be done even for a good result.",
+    "it asks what a brave, just, honest and wise person would do here; that can be hard and not nice at all": "It asks what a brave, just, honest and wise person would do here. That can be hard and not nice at all.",
+    "it says that ties, needs and depending on each other matter for everybody; everybody is cared for, and everybody can care": "It says that ties, needs and depending on each other matter for everybody. Everybody is cared for, and everybody can care."
+   }
+  }
+ },
+ "lines": {
+  "kind": "What kind of question is this? Tap one. Then tap the check mark.",
+  "kind.t": "It asks what makes acts right or people good, whatever the case.",
+  "kind.c": "It asks what should be done about one thing, place or job. This is applied ethics.",
+  "kind.f": "It asks for what a count, a survey or a look into history could answer.",
+  "kind.w1": "It asks for causes that a survey could find, not for what would be right.",
+  "view.i1": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i1.why": "This reason looks at what will come of the act. The other two answer another question.",
+  "view.i2": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i2.why": "This reason looks at a duty, a right or an agreement, whatever comes of the act. The other two answer another question.",
+  "view.i3": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i3.why": "This reason looks at a duty, a right or an agreement, whatever comes of the act. The other two answer another question.",
+  "view.i4": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i4.why": "This reason looks at what kind of person acts this way. The other two answer another question.",
+  "view.i5": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i5.why": "This reason looks at what kind of person acts this way. The other two answer another question.",
+  "view.i6": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i6.why": "This reason looks at what will come of the act. The other two answer another question.",
+  "view.i7": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i7.why": "This reason looks at what will come of the act. The other two answer another question.",
+  "view.i8": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i8.why": "This reason looks at a duty, a right or an agreement, whatever comes of the act. The other two answer another question.",
+  "view.i9": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i9.why": "This reason looks at a duty, a right or an agreement, whatever comes of the act. The other two answer another question.",
+  "view.i10": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i10.why": "This reason looks at what kind of person acts this way. The other two answer another question.",
+  "view.i11": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i11.why": "This reason looks at what kind of person acts this way. The other two answer another question.",
+  "view.i12": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i12.why": "This reason looks at what will come of the act. The other two answer another question.",
+  "view.i13": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i13.why": "This reason looks at what will come of the act. The other two answer another question.",
+  "view.i14": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i14.why": "This reason looks at a duty, a right or an agreement, whatever comes of the act. The other two answer another question.",
+  "view.i15": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i15.why": "This reason looks at a duty, a right or an agreement, whatever comes of the act. The other two answer another question.",
+  "view.i16": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i16.why": "This reason looks at what kind of person acts this way. The other two answer another question.",
+  "view.i17": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i17.why": "This reason looks at what kind of person acts this way. The other two answer another question.",
+  "view.i18": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i18.why": "This reason looks at what will come of the act. The other two answer another question.",
+  "view.i19": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i19.why": "This reason looks at what will come of the act. The other two answer another question.",
+  "view.i20": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i20.why": "This reason looks at a duty, a right or an agreement, whatever comes of the act. The other two answer another question.",
+  "view.i21": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i21.why": "This reason looks at a duty, a right or an agreement, whatever comes of the act. The other two answer another question.",
+  "view.i22": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i22.why": "This reason looks at what kind of person acts this way. The other two answer another question.",
+  "view.i23": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i23.why": "This reason looks at what kind of person acts this way. The other two answer another question.",
+  "view.i24": "Which reason would this thinker give? Tap one. Then tap the check mark.",
+  "view.i24.why": "This reason looks at what will come of the act. The other two answer another question."
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "title": "Sharing documents",
+ "intro": "You are learning who can do what in a shared document, and how to work in one together.",
+ "errors": {
+  "mixes-look-and-edit": {
+   "means": "You may be mixing up what a person may do.",
+   "next": "Ask whether the text itself changes."
+  },
+  "link-means-chosen-people": {
+   "means": "You may think only the people you sent the link to can open it.",
+   "next": "Ask what the sixth person would need."
+  },
+  "name-beats-everything": {
+   "means": "You may be missing what the name or the link allows.",
+   "next": "Take the name’s setting, then the link’s. The wider one counts."
+  },
+  "old-version-saves-all": {
+   "means": "You may think going back costs nothing.",
+   "next": "Ask what good things came after that version."
+  },
+  "program-will-settle-it": {
+   "means": "You may be leaving an argument to the program.",
+   "next": "Ask who has to talk with whom."
+  },
+  "deletes-instead-of-asking": {
+   "means": "You may be changing others’ words without asking.",
+   "next": "Try a comment or a suggestion."
+  }
+ },
+ "tasks": {
+  "what-can-this-person-do": {
+   "title": "What can this person do?",
+   "about": "This checks that you can read the sharing settings of a document."
+  },
+  "who-changed-what": {
+   "title": "Who changed what?",
+   "about": "This checks that you can use the history and handle shared work sensibly."
+  },
+  "before-the-first-word": {
+   "title": "Before the first word",
+   "materials": "paper, a pencil",
+   "setup": "The group and its work:\n{g}",
+   "say": "Plan it: the finished look, parts, names, days, who opens the document for whom, and what they may do. Draw the page with headings and names. Write three rules for changing others’ words. A catch: {k}. If one does not do their share, how do you ask kindly? When is the link closed, and by whom?",
+   "watch": [
+    {
+     "see": "If each gets a part and nobody reads the whole:",
+     "means": "Then it sounds like four texts.",
+     "next": "Name who reads it through at the end."
+    },
+    {
+     "see": "If everybody may edit everything:",
+     "means": "It is quick, and arguments come easily.",
+     "next": "Say what people outside the group need."
+    },
+    {
+     "see": "If your plan leaves out the person without a device:",
+     "means": "Ask them what they want to do.",
+     "next": "Find the shares that can be done on paper."
+    },
+    {
+     "see": "If you write that you will tell the teacher:",
+     "means": "Perhaps later, but first ask what is the matter.",
+     "next": "Write the first sentence kindly."
+    }
+   ],
+   "values": {
+    "four people, a poster about bees, one week; one has no device at home; one writes fast and likes to decide": "Four people make a poster about bees in one week. One has no device at home, and one writes fast and likes to decide.",
+    "the fast one gets the last reading, not all the writing; paper work counts as much": "the fast writer takes the last reading, not all the writing, and paper work counts as much",
+    "three cousins in two countries, a family book for a birthday in a month; the birthday child must not see it": "Three cousins in two countries make a family book for a birthday in a month. The one having the birthday must not see it.",
+    "only named people; the family’s shared tablet may be logged in and give it away": "share with named people only, since the family tablet may be logged in and give it away",
+    "twelve people, a list for a school party: who brings what; parents should be able to look at it": "Twelve people make a list for a school party of who brings what. Parents should be able to look at it.",
+    "the twelve edit, the parents read; no phone numbers in it": "the twelve edit, the parents only read, and no phone numbers go in it",
+    "two friends, a story in turns; both want to change the sentences of the other": "Two friends write a story in turns, and both want to change the other’s sentences.",
+    "a rule: suggest in the other one’s part, change freely in your own": "make a rule: suggest in the other’s part, and change freely in your own"
+   }
+  },
+  "a-change-one-can-accept": {
+   "title": "A change one can accept",
+   "materials": "paper, two colored pencils",
+   "setup": "A sentence from somebody else’s part:\n“{t}”",
+   "say": "Do not change it. Comment on the place, the trouble and an idea. Then suggest a change: strike out in one color, write in the other, so the old words stay readable. Compare the trouble:\n{w}\nWould you accept it as the writer? Which word stings? Rewrite your comment. Write a refusal with a good reason.",
+   "watch": [
+    {
+     "see": "If your comment only says “better, please”:",
+     "means": "Nobody can begin with that.",
+     "next": "Point at one word."
+    },
+    {
+     "see": "If your new sentence is quite another one:",
+     "means": "Then it is your text, not theirs.",
+     "next": "Keep as many of their words as you can."
+    },
+    {
+     "see": "If you only praise:",
+     "means": "That is kind, but the slip stays.",
+     "next": "Name one thing that works and one that does not yet."
+    },
+    {
+     "see": "If the writer refuses with a reason:",
+     "means": "That is allowed, since a suggestion is an offer.",
+     "next": "Say what the group does now."
+    }
+   ],
+   "values": {
+    "Bees are very very important insects that are important for many important things in nature.": "Bees are very very important insects that are important for many important things in nature.",
+    "three times important, twice very; what do they do?": "“Important” comes three times and “very” twice. What do bees actually do?",
+    "The bridge was built in 1932 or so and it is probably the biggest in the area I think.": "The bridge was built in 1932 or so and it is probably the biggest in the area I think.",
+    "two guesses in one sentence: look them up or say who says so": "There are two guesses in one sentence. Look them up, or say who says so.",
+    "Some people say recycling is good but everybody knows that it does not help at all.": "Some people say recycling is good but everybody knows that it does not help at all.",
+    "everybody knows is no reason; what exactly does not help, and where from?": "“Everybody knows” is no reason. What exactly does not help, and how do you know?",
+    "Firstly you take the flour. Before that you must have washed the bowl. In the end the eggs, but at the start.": "Firstly you take the flour. Before that you must have washed the bowl. In the end the eggs, but at the start.",
+    "the order is upside down": "The order is upside down."
+   }
+  }
+ },
+ "lines": {
+  "acc": "By these settings, what can this person do? Tap one. Then tap the check mark.",
+  "acc.e": "The widest right that reaches this person is editing.",
+  "acc.l": "The widest right that reaches this person stops before editing.",
+  "acc.x": "Neither the list of names nor the link lets this person in.",
+  "acc.w1": "Ada is on the list with editing.",
+  "acc.w2": "Whoever has the link counts.",
+  "acc.w3": "Both settings hold for Cem, and the wider one counts.",
+  "acc.w4": "Dina belongs to the class.",
+  "acc.w5": "The link does not ask how it was passed on.",
+  "acc.w6": "What counts is the setting now.",
+  "acc.w7": "The owner can always get in.",
+  "acc.w8": "Gül’s name still counts, by whichever door she comes.",
+  "acc.w10": "The link lets the neighbor in, but only to read.",
+  "acc.w11": "Ida can write a note beside the slip.",
+  "acc.w13": "The setting of today counts.",
+  "acc.w15": "The wider of the two settings is commenting.",
+  "acc.w16": "It is another device with the same right.",
+  "acc.w17": "With this setting, a link alone opens nothing.",
+  "acc.w18": "The list does not know the other account, so ask or switch.",
+  "acc.w19": "The door has been closed since noon.",
+  "acc.w21": "The link holds only for accounts of the school.",
+  "acc.w22": "There is nothing left to open.",
+  "acc.w23": "The list was made last year.",
+  "acc.w24": "A title opens nothing.",
+  "hist.i1": "What is missing now? Tap one. Then tap the check mark.",
+  "hist.i1.why": "The old version did not know the ending, so copy only the paragraph.",
+  "hist.i2": "What do you do? Tap one. Then tap the check mark.",
+  "hist.i2.why": "Take what is missing from the old version and add it to the newest.",
+  "hist.i3": "What does the program do with it? Tap one. Then tap the check mark.",
+  "hist.i3.why": "The program joins everybody’s keystrokes.",
+  "hist.i4": "What can stand there afterwards? Tap one. Then tap the check mark.",
+  "hist.i4.why": "Letters get joined but not meaning, so talk about the number.",
+  "hist.i5": "Where do you see who changed it, and when? Tap one. Then tap the check mark.",
+  "hist.i5.why": "Then ask the person, who may have a good reason.",
+  "hist.i6": "Why can Ben not find it? Tap one. Then tap the check mark.",
+  "hist.i6.why": "Google’s help for Docs says so, so ask somebody who edits.",
+  "hist.i7": "What may have happened? Tap one. Then tap the check mark.",
+  "hist.i7.why": "Google’s help says so, and naming a version helps.",
+  "hist.i8": "What helps? Tap one. Then tap the check mark.",
+  "hist.i8.why": "A name such as “before the shortening” is easy to find again.",
+  "hist.i9": "What is fair? Tap one. Then tap the check mark.",
+  "hist.i9.why": "Leo sees the idea and decides.",
+  "hist.i10": "What does the writer lack? Tap one. Then tap the check mark.",
+  "hist.i10.why": "Name the place, the trouble and an idea.",
+  "hist.i11": "What comes first? Tap one. Then tap the check mark.",
+  "hist.i11.why": "Close the door first, then clean up with the history.",
+  "hist.i12": "What do the settings not stop? Tap one. Then tap the check mark.",
+  "hist.i12.why": "Whoever can read it can pass it on, so think before sharing.",
+  "hist.i13": "May Ada do that? Tap one. Then tap the check mark.",
+  "hist.i13.why": "In Google Drive, editors can share unless the owner changes that.",
+  "hist.i14": "What is a good last step? Tap one. Then tap the check mark.",
+  "hist.i14.why": "You will not remember it in a year.",
+  "hist.i15": "What was missing? Tap one. Then tap the check mark.",
+  "hist.i15.why": "Writing names beside the headings takes two minutes.",
+  "hist.i16": "What is a fair way? Tap one. Then tap the check mark.",
+  "hist.i16.why": "Drawings or interviews are options, so ask the person.",
+  "hist.i17": "What is wrong first of all? Tap one. Then tap the check mark.",
+  "hist.i17.why": "Take them out, or keep them for named people only.",
+  "hist.i18": "What do you check when you are online again? Tap one. Then tap the check mark.",
+  "hist.i18.why": "The program may join both, so reading it is up to you.",
+  "hist.i19": "What fits? Tap one. Then tap the check mark.",
+  "hist.i19.why": "Show the result and let the group decide.",
+  "hist.i20": "What would a shared document save? Tap one. Then tap the check mark.",
+  "hist.i20.why": "The talking is still needed.",
+  "hist.i21": "What does the history not tell Ben? Tap one. Then tap the check mark.",
+  "hist.i21.why": "The history shows typing, not thinking, so ask before judging.",
+  "hist.i22": "What have you said by that? Tap one. Then tap the check mark.",
+  "hist.i22.why": "So click it when the point is done, not to be rid.",
+  "hist.i23": "What do you do? Tap one. Then tap the check mark.",
+  "hist.i23.why": "False invitations want your password, and real ones show in the service.",
+  "hist.i24": "What will the history show? Tap one. Then tap the check mark.",
+  "hist.i24.why": "Write a line at the end saying who did what.",
+  "acc.x1": "Zoe’s school account is what this link asks for.",
+  "acc.x2": "The right goes to the group, and Ines is in it now.",
+  "acc.x3": "The link alone lets Raul comment, and no more.",
+  "acc.x4": "The right belongs to the account, not to the seat.",
+  "acc.x5": "Her account is not on the list.",
+  "acc.x6": "As long as nothing is shared, only the owner gets in."
+ }
+}

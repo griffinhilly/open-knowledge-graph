@@ -21,44 +21,70 @@ status: validated
 # Elastic Potential Energy
 
 ## Core Idea
-Elastic potential energy is energy stored in an object when it is stretched, compressed, or deformed from its natural shape. Springs, rubber bands, and bungee cords all store elastic potential energy when you stretch or compress them. The more you deform the object, the more energy it stores. When released, this stored energy converts into kinetic energy or other forms of energy.
+A thing that is stretched, squeezed, bent or twisted and can spring back stores energy. This is elastic potential energy. The energy comes from whoever changed the shape. Let go, and it turns into motion, warmth and sound. For a simple spring, twice the squeeze stores four times the energy.
 
 ## How It's Best Learned
-A grown-up is beside the child and stays, and fixes a wide rubber band between two heavy chair legs near the floor. A toy car is pushed back against the band a little, then further, and let go along the floor: measure how far it rolls each time. Nothing is shot through the air; nobody's face is near the band; look at the band for cracks first. Put it away after. With a spring toy, press a pop-up toy down on the floor, a little and then fully, with the face well back.
+Do these steps alone or with a partner.
+
+1. Press a dry sponge together and let it open slowly in your hand. Where did you feel the push?
+2. Squeeze a clothespin open a little, then fully. When does it push back harder?
+3. Draw it: squeeze to the right, force upward. Shade the triangle under the line.
+4. Double the squeeze and shade again. Count the squares: there are four times as many.
+5. Pick three things that spring back. Say who put the energy in and where it goes.
+6. If you are stuck, ask first who did the work.
+
+Stretch no rubber bands and let no springs fly. They can hit an eye.
 
 ## Common Misconceptions
-- Only springs store elastic potential energy. (Rubber bands, trampolines, bows, bungee cords, and even compressed air store elastic potential energy.)
-- The energy is created when the spring is released. (The energy was stored during the stretching or compressing. Releasing it just converts stored energy into motion.)
-- Stretching a spring twice as far stores twice as much energy. (Energy stored in a spring depends on the square of the deformation — double the stretch stores four times the energy.)
-- A broken or permanently bent spring still has elastic potential energy. (Once permanently deformed, the material has lost its elasticity and the energy has been converted to heat and deformation, not stored for recovery.)
+- “Letting go makes the energy.” It was put in before, by work.
+- “Twice as far stores twice as much.” It stores four times as much, since the force grows too.
+- It is easy to believe that only springs store this energy. A bent board, a squeezed ball and a trampoline do too.
+- “A longer spring stores more.” At rest, a spring of any length stores nothing.
+- “A bent-open paper clip still stores the work.” It does not spring back, and most of the work has warmed the wire.
 
 ## Questions
 
 ```yaml
-- question: "A spring is compressed 2 cm and stores 4 J of elastic potential energy. If compressed to 4 cm, approximately how much energy does it store?"
+- question: "A spring stores 3 J when it is squeezed by 2 cm. How much does it store at 6 cm?"
   type: multiple-choice
-  options: ["8 J", "16 J", "2 J", "4 J"]
-  answer: 1
-  explanation: "Elastic PE depends on the square of the compression. Doubling the compression from 2 cm to 4 cm means 2² = 4 times the energy: 4 × 4 = 16 J."
+  options: ["6 J", "9 J", "27 J", "54 J"]
+  answer: 2
+  explanation: "6 cm is 3 times 2 cm, and 3 × 3 = 9, so it stores 9 × 3 J = 27 J. You get 9 J if you multiply only once, and 6 J if you double."
 
-- question: "A stretched rubber band stores elastic potential energy."
+- question: "A long spring that lies loose on the table stores more elastic energy than a short one that is squeezed."
   type: true-false
-  answer: true
-  explanation: "When you stretch a rubber band from its natural shape, you do work on it, and that energy is stored as elastic potential energy until the band is released."
+  answer: false
+  explanation: "“Loose” means at its resting shape, and there a spring stores nothing, however long it is."
 
-- question: "Where does the energy come from when a compressed spring launches a ball?"
+- question: "A squeezed spring shoots a ball away. Where did the energy come from?"
   type: short-answer
-  answer: "The energy comes from the elastic potential energy stored in the compressed spring. Work was done to compress the spring, and that stored energy converts to the ball's kinetic energy when released."
-  explanation: "Energy is conserved. The work you did compressing the spring was stored as elastic PE, which converts to the ball's KE upon release."
+  answer: "From whoever squeezed the spring. Their work was stored in it and then became motion of the ball"
+  explanation: "Letting go makes no energy. It only turns the stored energy into motion."
 ```
 
 ## Explainer
-Think about pulling back a bow to shoot an arrow. As you draw the string back, your muscles do work against the bow's resistance. That work does not disappear — it gets stored in the bent bow as **elastic potential energy**. The instant you release the string, all that stored energy transfers to the arrow as kinetic energy, launching it forward at high speed.
+Press a clothespin open, and it pushes back. Hold it there, and energy waits in the little spring.
 
-**Elastic potential energy** is stored in any material that can be deformed and then return to its original shape. Springs are the classic example: compress a spring and it pushes back, stretch it and it pulls back. Rubber bands, trampolines, pole vault poles, and even the bouncy material in a basketball all store elastic potential energy when deformed.
+Who put it in? Your muscles did. A force that moves along a way does **work**, and work hands over energy.
 
-The amount of energy stored depends on two things: how stiff the material is and how far it has been deformed. A stiff spring stores more energy than a loose one for the same amount of compression. And here is the key: the energy depends on the **square** of the deformation. Pull a rubber band back twice as far and it stores not twice but four times as much energy. This squared relationship is similar to what we saw with kinetic energy and speed — small increases in deformation lead to large increases in stored energy.
+A thing is **elastic** if it goes back to its shape. A mattress, a diving board, a trampoline and a ball are elastic. The energy stored in their changed shape is **elastic potential energy**.
 
-In physics, the ideal spring follows a rule called **Hooke's Law**: the force needed to stretch or compress the spring is proportional to the distance it is deformed (F = kx, where k is the spring constant). The energy stored is PE = ½kx². The ½ appears for the same mathematical reason it appears in the kinetic energy formula. A stiffer spring (larger k) stores more energy, and stretching it farther (larger x) stores much more energy because of the squared term.
+Two things decide how much is stored: how stiff the thing is, and how far it is from its resting shape.
 
-Elastic potential energy plays a role in countless real-world applications. Car bumpers are designed to compress and absorb elastic PE during minor collisions, protecting the car and passengers. Pogo sticks work by converting your downward kinetic energy into elastic PE in the spring, then converting it back to kinetic energy to launch you upward. Even the arches in your feet store and release elastic energy with each step, making walking more efficient than it would otherwise be.
+Take a simple spring. Squeeze it twice as far, and you need twice the force at the end. So you go twice as long a way and also push harder. The energy is 2 × 2 = 4 times as large.
+
+In letters: energy = ½ × k × x × x. Here k is the stiffness and x is how far the spring is squeezed. Energy is counted in joules, written J. Force is counted in newtons, written N.
+
+**Worked example.** A spring has k = 200 N for each meter.
+
+Squeeze it 0.1 m:
+½ × 200 × 0.1 × 0.1 = 1 J
+
+Squeeze it 0.2 m:
+½ × 200 × 0.2 × 0.2 = 4 J
+
+Twice as far stores four times as much.
+
+After you let go, the energy turns into motion, and later into warmth and sound. Nothing is made and nothing vanishes.
+
+There is a limit. A paper clip that is bent too far stays bent. The rule no longer holds there, and the work has warmed the wire.

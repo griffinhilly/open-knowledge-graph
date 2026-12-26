@@ -1,0 +1,702 @@
+{
+ "topic": "knife-maintenance-sharpening",
+ "learner": "self",
+ "understand": {
+  "edge": "two sides of the blade meet in a thin edge; use bends, wears and chips it",
+  "hone": "a honing steel or ceramic rod touches up the edge; it takes off very little metal; how much it bends back and how much it scrapes is still argued",
+  "sharpen": "a stone or a machine grinds away metal and makes a new edge",
+  "angle": "a smaller angle cuts more easily and is more delicate; a larger one is sturdier",
+  "care": "wood or plastic board, wash by hand, dry, store with the edge covered",
+  "who": "honing and sharpening are done by a trained grown-up or a sharpening service; nobody tests an edge with a finger"
+ },
+ "can": {
+  "care": {
+   "claim": "transfer",
+   "does": "finds out what a dull knife needs"
+  },
+  "angle": {
+   "claim": "explain",
+   "does": "connects the angle of an edge with what it can do"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "builds two paper edges and explains what an angle does"
+  },
+  "report": {
+   "claim": "produce",
+   "does": "writes a clear order for a sharpening service"
+  }
+ },
+ "errors": {
+  "hones-for-everything": {
+   "looks": "thinks a honing rod mends every edge",
+   "suggests": "may take honing for sharpening",
+   "next": "ask: is there still an edge to touch up?"
+  },
+  "grinds-for-everything": {
+   "looks": "calls for sharpening at once",
+   "suggests": "may think dull always means worn away",
+   "next": "say: the grown-up tries the lighter step first, then tests the edge on paper"
+  },
+  "overlooks-the-habit": {
+   "looks": "does not see the habit that dulls the blade",
+   "suggests": "may look at the blade, not at its day",
+   "next": "ask: what did the edge touch today?"
+  },
+  "swaps-the-angles": {
+   "looks": "mixes up what a small and a large angle do",
+   "suggests": "may think larger means sharper",
+   "next": "fold two paper wedges and look at the tips"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hone-sharpen-habit",
+   "can": "care",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "care",
+    "groups": {
+     "h": "a few strokes on the honing rod",
+     "s": "sharpening",
+     "c": "another habit"
+    },
+    "items": [
+     {
+      "t": "Sharpened last month, used daily; since yesterday it drags a little on tomatoes.",
+      "g": "h",
+      "e": {
+       "s": "grinds-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "It cuts well after the rod each time, and a week later it needs the rod again.",
+      "g": "h",
+      "e": {
+       "s": "grinds-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "A cook’s knife before the evening work, still good, just not at its best.",
+      "g": "h",
+      "e": {
+       "s": "grinds-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "It slid through paper on Monday and catches a bit on Friday.",
+      "g": "h",
+      "e": {
+       "s": "grinds-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "A new knife after two weeks of vegetables; no nicks, slightly tired.",
+      "g": "h",
+      "e": {
+       "s": "grinds-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "It cuts onions well, but the skin of a ripe tomato bends before it gives way; sharpened three weeks ago.",
+      "g": "h",
+      "e": {
+       "s": "grinds-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "Back from the sharpening service ten days ago; the first cuts of the day feel a little dull.",
+      "g": "h",
+      "e": {
+       "s": "grinds-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "Used all afternoon for a party, sharp this morning, a bit slow now.",
+      "g": "h",
+      "e": {
+       "s": "grinds-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "It cuts carrots cleanly but slips a little on pepper skin; last month it was freshly ground.",
+      "g": "h",
+      "e": {
+       "s": "grinds-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "The edge looks even in the light, without nicks; it has lost only its bite since the weekend.",
+      "g": "h",
+      "e": {
+       "s": "grinds-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "After the rod it is as dull as before.",
+      "g": "s",
+      "e": {
+       "h": "hones-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "There is a nick in the blade that you can see.",
+      "g": "s",
+      "e": {
+       "h": "hones-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "Five years in the drawer of a vacation house, never sharpened, daily use every summer.",
+      "g": "s",
+      "e": {
+       "h": "hones-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "The edge shines like a thin white line along the whole blade.",
+      "g": "s",
+      "e": {
+       "h": "hones-for-everything",
+       "c": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The tip has broken off.",
+      "g": "s",
+      "e": {
+       "h": "hones-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "It crushes bread and tomatoes, although a cook uses the rod every week.",
+      "g": "s",
+      "e": {
+       "h": "hones-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "The blade has a wave in it from years of wear at one spot.",
+      "g": "s",
+      "e": {
+       "h": "hones-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "It was used on a stone counter once, and now the edge is rough all along.",
+      "g": "s",
+      "e": {
+       "h": "hones-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "The rod has helped a little less each month; now it does nothing.",
+      "g": "s",
+      "e": {
+       "h": "hones-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "A cook has to lean on it to get through a carrot; the rod makes no difference.",
+      "g": "s",
+      "e": {
+       "h": "hones-for-everything",
+       "c": "wrong-group"
+      }
+     },
+     {
+      "t": "Sharp on Sunday, dull on Tuesday, every week: it goes through the dishwasher.",
+      "g": "c",
+      "e": {
+       "h": "overlooks-the-habit",
+       "s": "overlooks-the-habit"
+      }
+     },
+     {
+      "t": "It lies loose in a drawer with spoons and openers.",
+      "g": "c",
+      "e": {
+       "h": "overlooks-the-habit",
+       "s": "overlooks-the-habit"
+      }
+     },
+     {
+      "t": "The board is made of glass, and the edge never lasts.",
+      "g": "c",
+      "e": {
+       "h": "overlooks-the-habit",
+       "s": "overlooks-the-habit"
+      }
+     },
+     {
+      "t": "Somebody opens cans and boxes with it.",
+      "g": "c",
+      "e": {
+       "h": "overlooks-the-habit",
+       "s": "overlooks-the-habit"
+      }
+     },
+     {
+      "t": "It is scraped sideways over the board to push the onions into the pan.",
+      "g": "c",
+      "e": {
+       "h": "overlooks-the-habit",
+       "s": "overlooks-the-habit"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "It soaks in the sink overnight and gets rust spots.",
+      "g": "c",
+      "e": {
+       "h": "overlooks-the-habit",
+       "s": "overlooks-the-habit"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Frozen meat is chopped with a thin kitchen knife.",
+      "g": "c",
+      "e": {
+       "h": "overlooks-the-habit",
+       "s": "overlooks-the-habit"
+      }
+     },
+     {
+      "t": "It is put away wet after each meal.",
+      "g": "c",
+      "e": {
+       "h": "overlooks-the-habit",
+       "s": "overlooks-the-habit"
+      }
+     },
+     {
+      "t": "The family cuts pizza with it on a china plate.",
+      "g": "c",
+      "e": {
+       "h": "overlooks-the-habit",
+       "s": "overlooks-the-habit"
+      }
+     },
+     {
+      "t": "Freshly ground each month, and each month there are new nicks: it is used on bones.",
+      "g": "c",
+      "e": {
+       "h": "overlooks-the-habit",
+       "s": "overlooks-the-habit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "small-or-large-angle",
+   "can": "angle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "angle",
+    "groups": {
+     "n": "the smaller angle, 15 degrees",
+     "w": "the larger angle, 20 degrees"
+    },
+    "items": [
+     {
+      "t": "slides through a tomato with almost no push",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "paper-thin slices of raw fish",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "chips when it hits a bone",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "the two sides together make 30 degrees",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "needs hard steel, or it bends",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "thin ribbons of basil without a bruise",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "the folded paper tip looks like a needle",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "many Japanese kitchen knives are ground like this",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "the edge a cook would keep away from frozen food",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "less metal stands behind the edge",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "cuts most easily when fresh, loses its bite sooner in rough work",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "thin slices of cucumber that you can see through",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "the wedge with the sharper point when you lay both on the table",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "goes into an onion with little pressure and few torn cells",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "a twist in hard pumpkin would harm this one first",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "the slimmer of the two wedges",
+      "g": "n",
+      "e": {
+       "w": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "chopping pumpkin and hard roots",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "the two sides together make 40 degrees",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "stands up to rough daily use",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "many European chef’s knives were ground like this",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "needs a firmer push through a carrot",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "the paper wedge that is hard to crumple at its tip",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "softer steel holds this edge better",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "the choice for a knife that several people share",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "more metal stands behind the edge",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "parts the food like a thicker splitting wedge",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "forgives a hard board better",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "stays useful longer between two sharpenings in rough work",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "the one for cutting through a hard squash rind",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "the blunter of the two when both are freshly ground",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "it pushes the two halves of a carrot farther apart",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     },
+     {
+      "t": "the sturdier shape for a camp kitchen",
+      "g": "w",
+      "e": {
+       "n": "swaps-the-angles"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-wedges",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "15 and 20 degrees on each side",
+      "ask2": "which tip bends first when you press it on the table?",
+      "key": "the 30 degree wedge bends first; the 40 degree wedge holds; that is the price of an easy cut"
+     },
+     {
+      "pair": "10 and 25 degrees on each side",
+      "ask2": "which one would you give to a cook who chops pumpkins?",
+      "key": "the one of 50 degrees in all; the thin one of 20 degrees folds up"
+     },
+     {
+      "pair": "15 degrees on both sides, and 15 on one side with 0 on the other",
+      "ask2": "which one is slimmer?",
+      "key": "the one-sided wedge has 15 degrees in all, half of the other; some Japanese knives are made that way"
+     }
+    ]
+   },
+   "materials": "stiff paper, a protractor, a pencil, tape, modeling clay from a shop",
+   "setup": "no knife: you fold paper wedges with {pair}",
+   "ask": "measure the whole angle at the tip: how much is it for each? | press each into the clay with the same light push: which goes deeper? | {ask2} | write one sentence: a smaller angle gives ..., and costs ... | compare: {key}",
+   "watch": [
+    {
+     "see": "If you added both sides",
+     "means": "The angle of the edge is the two together.",
+     "next": "Check with the protractor."
+    },
+    {
+     "see": "If both went in equally deep",
+     "means": "Paper is soft; the push may have differed.",
+     "next": "Lay the same book on each."
+    },
+    {
+     "see": "If your sentence names a gain and a cost",
+     "means": "That is how a tool maker thinks.",
+     "next": "Find another tool with the same trade: scissors, an axe, a chisel."
+    },
+    {
+     "see": "If you want to try a real edge",
+     "means": "Not with a finger, never.",
+     "next": "A grown-up tests a blade on a sheet of paper."
+    }
+   ],
+   "safety": "paper, clay and a protractor only; no knife is needed or fetched"
+  },
+  {
+   "id": "order-for-the-sharpener",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "a chef’s knife, dull for a year, a small nick near the tip, washed in the dishwasher",
+      "key": "grind out the nick, new edge, 20 degrees; from now on a grown-up washes it by hand"
+     },
+     {
+      "case": "a Japanese vegetable knife, chipped in two places after it was used on frozen food",
+      "key": "grind out the chips, 15 degrees, not on a pull-through device; keep it off frozen food"
+     },
+     {
+      "case": "a bread knife with waves, crushes the loaf",
+      "key": "ask whether they sharpen waved blades; many do not; it needs its own tool"
+     },
+     {
+      "case": "a paring knife, dull, its handle is loose",
+      "key": "first the handle: a loose handle is a danger; perhaps a new knife is cheaper"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "write an order to a sharpening service for {case}",
+   "ask": "what is the knife for? | what is wrong, and where? | what do you want done? | what do you ask them? | then one line for the family: how will it stay sharp? | who packs it, and how? (a grown-up, the edge in cardboard and tape) | compare: {key}",
+   "watch": [
+    {
+     "see": "If a stranger could work from your order",
+     "means": "That is the test.",
+     "next": "Read it once without the first line."
+    },
+    {
+     "see": "If you wrote only “make it sharp”",
+     "means": "Sharp for what?",
+     "next": "Add the job and the damage."
+    },
+    {
+     "see": "If the family line is missing",
+     "means": "The knife will be back in a month.",
+     "next": "Name one habit to change."
+    },
+    {
+     "see": "If you know the angle",
+     "means": "Tell them, but let them check.",
+     "next": "They measure it on the blade."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "honing and sharpening": "a blade in the hand: only for a trained grown-up or a service",
+  "watching from arm’s length": "the page said so; a video does the same without a blade near"
+ },
+ "lines": {
+  "care": "what does this knife need, above all? a grown-up does the work",
+  "care.h": "the edge is still there and only a little tired; that is what the rod is for",
+  "care.s": "metal is missing or the edge is round; only grinding makes a new one",
+  "care.c": "something in its daily use ruins the edge again and again",
+  "care.w1": "a sharp edge is too thin to reflect light; the line is a flat, worn edge",
+  "care.w2": "the back of the blade can do that",
+  "care.w3": "and nobody sees it under the foam",
+  "angle": "think of two paper wedges, 15 and 20 degrees on each side. which edge does this fit?",
+  "angle.n": "a narrow wedge parts the food easily, but thin metal bends and chips sooner",
+  "angle.w": "a wide wedge has more metal behind the edge: it needs more push, but it lasts"
+ },
+ "sources": [
+  "https://scienceofsharp.com/2018/08/22/what-does-steeling-do-part-1",
+  "https://www.americastestkitchen.com/lessons/articles/1491-honing-versus-sharpening?classId=366 (summary only)",
+  "practice/HAZARD-RULE.md",
+  "angles of 15 and 20 degrees: makers differ, page and general knowledge, from memory",
+  "https://www.americastestkitchen.com/cookscountry/how_tos/11873-what-angle-to-get-your-knives-sharpened-to (opened by the second reader: Western 20, Asian 15, many newer Western ones 15)",
+  "https://www.sharpeningsupplies.com/Detailed-Discussion-on-Knife-Sharpening-Angles-W28.aspx (opened by the second reader: 15 to 17 degrees a side for many Japanese knives, most Western ones about 20; a lower angle cuts more easily and lasts less; some Asian knives have one bevel)"
+ ]
+}

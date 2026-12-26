@@ -1,0 +1,1005 @@
+{
+ "topic": "dangling-modifier-repair",
+ "learner": "self",
+ "understand": {
+  "what": "an opening such as Walking home names no doer; the reader takes the subject of the main clause: Walking home, the rain began: the rain walks",
+  "two": "two repairs: name the doer as the subject (Walking home, I felt the first rain), or give the opening its own subject (While I was walking home, the rain began)",
+  "not": "moving the opening to the end does not help: the doer is still missing",
+  "own": "an opening with its own subject does not dangle: The film over, we went home",
+  "fixed": "fixed openings such as generally speaking, judging by, considering need no doer",
+  "guides": "Using a ruler, the line was measured is common in science reports; some guides accept it, others do not"
+ },
+ "can": {
+  "judge": {
+   "claim": "explain",
+   "does": "checks if a repair works and keeps the facts"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a dangling opening from two kinds that do not dangle"
+  },
+  "choose": {
+   "claim": "produce",
+   "does": "makes both repairs and chooses one for the text around it"
+  },
+  "joke": {
+   "claim": "transfer",
+   "does": "writes a dangling opening for fun and the serious version beside it"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "reads-what-is-meant": {
+   "looks": "sees no fault",
+   "suggests": "knows what is meant, as nearly every reader does",
+   "next": "who does it? is that one the subject after the comma?"
+  },
+  "trusts-any-change": {
+   "looks": "calls it mended because something was changed or moved",
+   "suggests": "may look at the new words only",
+   "next": "ask again: who does it, and who is the subject now?"
+  },
+  "overlooks-a-new-fact": {
+   "looks": "does not see that another person now does it",
+   "suggests": "may check the grammar only",
+   "next": "compare: who did what before, who does it now?"
+  },
+  "suspects-each-opening": {
+   "looks": "finds fault with a right one",
+   "suggests": "may distrust all such openings now",
+   "next": "who does it? that one stands right after the comma"
+  },
+  "sees-a-change-of-facts": {
+   "looks": "thinks the facts have changed though they have not",
+   "suggests": "may take each new word for a new fact",
+   "next": "list who does what in both versions"
+  },
+  "overlooks-its-own-subject": {
+   "looks": "does not see that the opening has a subject of its own",
+   "suggests": "may take each part without a full verb as dangling",
+   "next": "look inside the opening: is somebody or something named that does or is it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "did-the-repair-work",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "judge",
+    "groups": {
+     "y": "mended: it says who does it",
+     "n": "it still dangles",
+     "s": "mended, but the facts have changed"
+    },
+    "items": [
+     {
+      "t": "“Walking home, the rain surprised me.”\nbecomes\n“Walking home, I was surprised by the rain.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Running for the bus, my hat fell off.”\nbecomes\n“As I ran for the bus, my hat fell off.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Reading in bed, the lamp went out on Mei.”\nbecomes\n“While Mei was reading in bed, the lamp went out.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Having eaten too much, the couch looked good to Leo.”\nbecomes\n“Having eaten too much, Leo liked the look of the couch.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Tired from the climb, the bench was a gift to us.”\nbecomes\n“Tired from the climb, we saw the bench as a gift.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Opening the box, a moth flew at Omar.”\nbecomes\n“When Omar opened the box, a moth flew at him.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“To win the race, new shoes were needed by Ana.”\nbecomes\n“To win the race, Ana needed new shoes.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“At six, my father taught me chess.”\nbecomes\n“When I was six, my father taught me chess.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Washing the cups, one of them broke in my hand.”\nbecomes\n“While I was washing the cups, one of them broke in my hand.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Driving through the woods, an owl looked at us.”\nbecomes\n“Driving through the woods, we saw an owl looking at us.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Lost in the fog, the bell led the sailors home.”\nbecomes\n“Lost in the fog, the sailors were led home by the bell.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“After painting the door, the brush was thrown away by Zara.”\nbecomes\n“After painting the door, Zara threw the brush away.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Without a map, the lake was hard for us to find.”\nbecomes\n“Without a map, we had trouble finding the lake.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Looking up, the stars seemed near to Kofi.”\nbecomes\n“When Kofi looked up, the stars seemed near.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Singing at the top of his voice, the glass cracked before Leo.”\nbecomes\n“As Leo sang at the top of his voice, the glass cracked before him.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-opening",
+       "s": "sees-a-change-of-facts"
+      }
+     },
+     {
+      "t": "“Walking home, the rain surprised me.”\nbecomes\n“The rain, walking home, surprised me.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Running for the bus, my hat fell off.”\nbecomes\n“Running fast for the last bus, my hat fell off.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Reading in bed, the lamp went out.”\nbecomes\n“While reading in bed, the lamp went out.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Having eaten too much, the couch looked good.”\nbecomes\n“After having eaten too much, the couch looked very good.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Tired from the climb, the bench was a gift.”\nbecomes\n“Being tired from the climb, the bench was a gift to us.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Opening the box, a moth flew out.”\nbecomes\n“On opening the box, a brown moth flew out.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“To win the race, new shoes were needed.”\nbecomes\n“In order to win the race, new shoes were needed.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Washing the cups, one broke.”\nbecomes\n“When washing the cups, one of them broke.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Driving through the woods, an owl looked at us.”\nbecomes\n“While driving through the woods, the owl looked straight at us.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“After painting the door, the brush was thrown away.”\nbecomes\n“Having painted the door, the brush was thrown away.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Without a map, the lake was hard to find.”\nbecomes\n“Being without a map, the lake was hard to find.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Looking up, the stars seemed near.”\nbecomes\n“Looking up, the stars seemed near to Kofi.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Waiting for the train, the clock seemed to stop.”\nbecomes\n“Waiting for the train, our clock seemed to stop.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Digging in the garden, a coin turned up.”\nbecomes\n“Digging deep in our garden, an old coin turned up.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Hungry as a wolf, the bread was gone in a minute.”\nbecomes\n“As hungry as a wolf, Omar’s bread was gone in a minute.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-any-change",
+       "s": "trusts-any-change"
+      }
+     },
+     {
+      "t": "“Walking home, the rain surprised me.”\nbecomes\n“Walking home, my aunt was surprised by the rain.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“Running for the bus, my hat fell off.”\nbecomes\n“As my hat ran for the bus, I fell off.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“Reading in bed, the lamp went out on Mei.”\nbecomes\n“Reading in bed, Mei put out the lamp.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“Having eaten too much, the couch looked good to Leo.”\nbecomes\n“Having eaten too much, Leo sold the couch.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“Tired from the climb, the bench was a gift to us.”\nbecomes\n“Tired from the climb, we gave them a bench.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“Opening the box, a moth flew at Omar.”\nbecomes\n“When the moth opened the box, it flew at Omar.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“To win the race, new shoes were needed by Ana.”\nbecomes\n“To win new shoes, Ana needed a race.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“At six, my father taught me chess.”\nbecomes\n“When my father was six, he learned chess.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“Driving through the woods, an owl looked at us.”\nbecomes\n“While the owl was driving, we looked at the woods.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“Lost in the fog, the bell led the sailors home.”\nbecomes\n“Because the bell was lost in the fog, the sailors went home.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“After painting the door, the brush was thrown away by Zara.”\nbecomes\n“After throwing the brush away, Zara painted the door.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“Without a map, the lake was hard for us to find.”\nbecomes\n“Without a lake, we could not use the map.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“Looking up, the stars seemed near to Kofi.”\nbecomes\n“Looking up, Kofi saw no stars.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“Washing the cups, one of them broke in my hand.”\nbecomes\n“While my cousin was washing the cups, she broke one.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     },
+     {
+      "t": "“Waiting for the train, the clock seemed to stop for me.”\nbecomes\n“While I was waiting for the clock, the train stopped.”",
+      "g": "s",
+      "e": {
+       "y": "overlooks-a-new-fact",
+       "n": "suspects-each-opening"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-hang",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "h": "it dangles: the doer is not the subject",
+     "t": "it is tied: the subject does it",
+     "o": "it needs no doer from outside"
+    },
+    "items": [
+     {
+      "t": "Hoping to finish early, the hall was swept by noon.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "Having studied all night, the test felt easy.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "Crossing the bridge, the old mill came into view.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "Born in Peru, her first language was Quechua.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "Peeling onions, tears ran down his face.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "While cooking dinner, the phone rang.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "Too short to reach the shelf, a chair was fetched.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "As a child, the attic frightened me.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "After ten hours on the road, the hotel was closed.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "Covered in flour, the doorbell rang at the worst moment.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "Without saying a word, the letter was torn up.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "Sailing north, the nights grew shorter.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "To hear the owl, the engine must be off.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "Afraid of the dark, the lamp stayed on all night.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "Bored by the speech, my shoes became interesting.",
+      "g": "h",
+      "e": {
+       "t": "reads-what-is-meant",
+       "o": "reads-what-is-meant"
+      }
+     },
+     {
+      "t": "Hoping to finish early, the twins swept the hall by noon.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Having studied all night, Noor found the test easy.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Crossing the bridge, we saw the old mill.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Born in Peru, she spoke Quechua first.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Peeling onions, he wept.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "While cooking dinner, Dad missed three calls.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Too short to reach the shelf, Leo fetched a chair.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "As a child, I was afraid of the attic.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "After ten hours on the road, the drivers were tired.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Covered in flour, the baker opened the door.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Without saying a word, Rosa tore up the letter.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Sailing north, the crew had shorter nights.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "To hear the owl, switch the engine off.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Afraid of the dark, my brother left the lamp on.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Swinging in the wind, the sign kept us awake.",
+      "g": "t",
+      "e": {
+       "h": "suspects-each-opening",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "The film over, we looked for our coats.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Generally speaking, goats eat nearly everything.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Her hands in her pockets, Mei whistled a song.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Judging by the noise, the party is a success.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The bridge being closed, we took the ferry.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Considering its age, the clock keeps good time.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "His work done, Kofi fell asleep.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "To be honest, the soup was awful.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The sun having set, the bats came out.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "According to Omar, the train is late.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Weather permitting, the match begins at two.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Strictly speaking, a tomato is a fruit.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Both arms full of books, Ana kicked at the door.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "To make a long story short, the goat won.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "All things considered, the trip was a success.",
+      "g": "o",
+      "e": {
+       "h": "overlooks-its-own-subject",
+       "t": "overlooks-its-own-subject"
+      },
+      "w": "w16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-repairs-one-text",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Walking home, the rain began. We had no umbrella.",
+      "a": "Walking home, we felt the first rain.",
+      "b": "While we were walking home, the rain began.",
+      "n": "the first keeps us at the center; the second gives the rain its entrance"
+     },
+     {
+      "l": "Having studied all night, the test felt easy. Noor was the first to finish.",
+      "a": "Having studied all night, Noor found the test easy.",
+      "b": "Because Noor had studied all night, the test felt easy.",
+      "n": "the second says that one is the reason for the other; is that known?"
+     },
+     {
+      "l": "Hoping to finish early, the hall was swept by noon. The twins went swimming.",
+      "a": "Hoping to finish early, the twins swept the hall by noon.",
+      "b": "Because the twins hoped to finish early, the hall was swept by noon.",
+      "n": "the first tells who swept; the second still hides it a little"
+     },
+     {
+      "l": "Opening the box, a moth flew out. Omar jumped back.",
+      "a": "Opening the box, Omar saw a moth fly out.",
+      "b": "When Omar opened the box, a moth flew out.",
+      "n": "the second keeps the surprise short"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two lines from a story: {l}",
+   "ask": "mend the first line in both ways | the doer becomes the subject: {a} | the opening gets its own subject: {b} | a thought: {n} | read each one together with the line that follows; which fits better, and why? | then try to break your repair: move the opening to the end; does it still say who does it? | in a science report you may meet: Using a ruler, the line was measured; some guides accept that, others do not: which reader could be puzzled?",
+   "watch": [
+    {
+     "see": "only moves the opening",
+     "means": "the doer is still missing",
+     "next": "ask: who does it?"
+    },
+    {
+     "see": "adds because without knowing",
+     "means": "a claim has crept in",
+     "next": "ask: do we know that it was the reason?"
+    },
+    {
+     "see": "both repairs sound fine",
+     "means": "they mostly are",
+     "next": "let the next line decide"
+    },
+    {
+     "see": "says that everybody understands the first version",
+     "means": "mostly true; a reader still stumbles or laughs",
+     "next": "ask where a laugh would hurt: in an application, in a report of an accident"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-hanging-news",
+   "can": "joke",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a village fair",
+      "x": "Wearing a paper crown, the mayor’s cow won first prize.",
+      "s": "The mayor, who wore a paper crown, saw his cow win first prize."
+     },
+     {
+      "t": "a lost suitcase",
+      "x": "Packed with socks, the owner opened his suitcase in tears.",
+      "s": "In tears, the owner opened his suitcase, which was packed with socks."
+     },
+     {
+      "t": "a concert in the park",
+      "x": "Playing the last song, the rain drowned the band.",
+      "s": "While the band was playing the last song, the rain drowned it out."
+     },
+     {
+      "t": "a school play",
+      "x": "Dressed as a tree, the audience cheered for Leo.",
+      "s": "The audience cheered for Leo, who was dressed as a tree."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write a page of news about: {t}",
+   "ask": "write three headlines or first sentences with an opening that dangles and makes a silly picture, for example: {x} | under each one print the correction: {s} | draw one of the pictures | with a partner: they read the silly line aloud with a serious face and say who does what | alone: put them away for a day and see which ones still make you laugh | last: why is the joke only funny when the grammar is taken at its word?",
+   "watch": [
+    {
+     "see": "the line is silly but does not dangle",
+     "means": "the subject really does it, as in a tale",
+     "next": "ask: who does the opening speak of?"
+    },
+    {
+     "see": "the correction still dangles",
+     "means": "the same opening in new words",
+     "next": "name the doer"
+    },
+    {
+     "see": "nobody sees the silly picture",
+     "means": "the sense was too strong",
+     "next": "choose a subject that could never do it"
+    },
+    {
+     "see": "makes fun of a real person",
+     "means": "not needed for the joke",
+     "next": "take a cow, a chair or a cloud"
+    }
+   ],
+   "safety": "made-up people only"
+  }
+ ],
+ "left_out": {
+  "finding the word an opening is tied to; parts in the wrong place": "misplaced-modifiers",
+  "openings with being in science reports": "guides differ; told in the card, not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/mechanics/dangling_modifiers_and_how_to_correct_them.html",
+  "https://en.wikipedia.org/wiki/Dangling_modifier (opened by an earlier batch, not by this one)"
+ ],
+ "lines": {
+  "judge": "somebody mended the sentence: did it work?",
+  "judge.y": "the doer is named, in the opening or right after the comma, and the facts are kept",
+  "judge.n": "the one who does it is still not the subject; a thing or somebody else stands there",
+  "judge.s": "the grammar is right now, but another one does it, or something else happens",
+  "kind": "look at the opening: does it dangle?",
+  "kind.h": "the one who does it is not the one named right after the comma",
+  "kind.t": "the one named right after the comma does what the opening says, or is like that",
+  "kind.o": "the opening has its own subject, or it is a fixed way of speaking",
+  "kind.w1": "in an order the subject is you, and you want to hear the owl",
+  "kind.w2": "the film is the subject inside the opening",
+  "kind.w3": "generally speaking is a fixed way of speaking",
+  "kind.w4": "her hands is named inside the opening",
+  "kind.w5": "judging by is a fixed way of speaking",
+  "kind.w6": "the bridge is the subject inside the opening",
+  "kind.w7": "considering is used like a small word here",
+  "kind.w8": "his work is the subject inside the opening",
+  "kind.w9": "to be honest is a fixed way of speaking",
+  "kind.w10": "the sun is the subject inside the opening",
+  "kind.w11": "according to works like a small word",
+  "kind.w12": "weather is the subject inside a fixed phrase",
+  "kind.w13": "strictly speaking is a fixed way of speaking",
+  "kind.w14": "both arms is named inside the opening",
+  "kind.w15": "a fixed way of speaking",
+  "kind.w16": "all things is the subject inside a fixed phrase"
+ }
+}

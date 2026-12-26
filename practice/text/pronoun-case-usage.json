@@ -1,0 +1,155 @@
+{
+ "title": "I or me, who or whom",
+ "intro": "You are learning when a pronoun takes its subject form, such as “I,” and its object form, such as “me.”",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "follows-the-preposition": {
+   "means": "You may be looking at the word before the gap, such as “about,” or at “I think.”",
+   "next": "Lift out “I think” or “they say,” and cover all up to the gap. Who does the next verb?"
+  },
+  "drops-whom": {
+   "means": "Formal English has “whom” here. Most people never use “whom” in talk.",
+   "next": "Put “him” in: “to him,” so “to whom.”"
+  },
+  "trusts-the-reason": {
+   "means": "You accepted a right word with a false reason. You may have checked only the word.",
+   "next": "Try the same reason on another sentence. Does it still work?"
+  },
+  "trusts-the-sound": {
+   "means": "You accepted a word that sounds fine or polite. You may be going by the sound of the pair.",
+   "next": "Leave the other person out and listen."
+  },
+  "doubts-a-right-word": {
+   "means": "This word is right. You may think that “I” or “whom” is always finer.",
+   "next": "Leave the other person out and listen."
+  }
+ },
+ "tasks": {
+  "who-in-its-own-part": {
+   "title": "Who or whom?",
+   "about": "This checks that you can choose “who” or “whom” by its job in its own part."
+  },
+  "right-word-right-reason": {
+   "title": "Right word, right reason",
+   "about": "This checks both the word and the reason somebody gives."
+  },
+  "two-ends-one-start": {
+   "title": "Two ends, one start",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Read this:\n“{s}”",
+   "say": "Find two things it can mean and write each in full. One is:\n“{a}”\nThe other is:\n“{b}”\nDraw a small arrow for each to show who does it, to whom. Strict school books keep “than me” for the first and ask for “than I” for the second. In talk most people say “than me” for both, and many guides accept it. So finish the sentence in writing. Then write a message that could cause a quarrel this way, and mend it.",
+   "watch": [
+    {
+     "see": "If you found only one meaning.",
+     "means": "The likely one hid the other.",
+     "next": "Ask: who could be jealous here?"
+    },
+    {
+     "see": "If you wrote that “than me” is always wrong.",
+     "means": "You follow an old school rule that many guides do not share.",
+     "next": "Test whether a reader can tell what you mean."
+    },
+    {
+     "see": "If you wrote “than I” and stopped.",
+     "means": "You are right for a strict school book, though it sounds stiff to many.",
+     "next": "Add “am” or “do,” as in “more than I do.”"
+    },
+    {
+     "see": "If you cannot tell which one the writer meant.",
+     "means": "You found the point, which is that nobody can know.",
+     "next": "Ask the writer, or finish the sentence for them."
+    }
+   ]
+  },
+  "whom-is-not-a-tie": {
+   "title": "“Whom” is not a tie",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A friend wrote this in a formal letter:\n“{l}”",
+   "say": "Your friend says:\n“Whom is like a tie. You put it on when it is formal.”\nWrite a short message on what is right in that and what is not. Your proof:\n{g}\nSo here it must be “{m}.” Give a test that works each time: put “he” or “him” in its place. Write one formal sentence where “whom” is right, after “to,” “for” or “with.” Say too when you would write “who” there, as nearly everybody does in a message to a friend.",
+   "watch": [
+    {
+     "see": "If you told your friend that “whom” is dead.",
+     "means": "You are nearly right for talk, but formal writing keeps it after “to,” “for” and “with.”",
+     "next": "Find one sentence in a law, a speech or an old song."
+    },
+    {
+     "see": "If you put “he” or “him” in the wrong part.",
+     "means": "You may have taken the whole sentence.",
+     "next": "Cut out only the part that begins with “who.”"
+    },
+    {
+     "see": "If your message laughs at your friend.",
+     "means": "You forgot that this mistake comes from care.",
+     "next": "Begin with what your friend got right."
+    },
+    {
+     "see": "If the test fails with “she” and “her.”",
+     "means": "“Her” can be two things.",
+     "next": "Use “he” and “him,” or “they” and “them.”"
+    }
+   ],
+   "values": {
+    "who is the subject of is calling": "“Who” is the subject of “is calling.”",
+    "lift out I think: who will win": "Lift out “I think”: “who will win.”",
+    "whoever is the subject of comes": "“Whoever” is the subject of “comes.”",
+    "who is the subject of sold": "“Who” is the subject of “sold.”"
+   }
+  }
+ },
+ "lines": {
+  "who": "Which one does formal school English ask for? Tap one. Then tap the check mark.",
+  "who.o": "It is the subject of the verb in its own part. “He” or “they” would fit there.",
+  "who.m": "It is the object of the preposition, the small word before it. “Him” or “them” would fit there.",
+  "who.w1": "“About” belongs to the whole part. Inside it, “who” is the subject of “should pay.”",
+  "who.w2": "Inside its own part, “who” is the subject of “had won.”",
+  "who.w3": "Inside its own part, “who” is the subject of “gets.”",
+  "who.w4": "Lift out “I think,” and you have “who will win.”",
+  "who.w5": "Lift out “they say,” and you have “who found the ring.”",
+  "who.w6": "Lift out “we know,” and you have “who speaks Arabic.”",
+  "who.w7": "Inside its own part, “who” is the subject of “comes.”",
+  "who.w8": "Lift out “everybody hoped,” and you have “who would sing.”",
+  "who.w9": "Inside its own part, “who” is the subject of “turned up.”",
+  "who.w10": "Lift out “you believe,” and you have “who saw it.”",
+  "who.w11": "Inside its own part, “who” is the subject of “will read.”",
+  "who.w12": "Lift out “the coach said,” and you have “who were ready.”",
+  "who.w13": "Inside its own part, “who” is the subject of “broke.”",
+  "who.w14": "Lift out “my aunt thinks,” and you have “who is so polite.”",
+  "who.w15": "Inside its own part, “who” is the subject of “owns.”",
+  "who.w16": "Lift out “I am sure,” and you have “who knows the way.”",
+  "reason": "Somebody explains the word in capitals, for a formal text. What do you say? Tap one. Then tap the check mark.",
+  "reason.a": "Leave the other person out, or finish the sentence. The word fits, and the reason names its job.",
+  "reason.r": "The word fits, but the reason would fail in another sentence.",
+  "reason.w": "Leave the other person out. The other form is needed.",
+  "reason.w1": "The word is right because it follows “between.” Modesty decides nothing.",
+  "reason.w2": "The word is right because “I” is a subject here. After “to,” you would write “to Sam and me.”",
+  "reason.w3": "The word is right because “him” is the object of “invited.” The place in the pair decides nothing.",
+  "reason.w4": "The word is right because “we” is the subject. “Us” is also for more than one.",
+  "reason.w5": "The word is right because it follows “to.” “Whom left?” would be wrong, however polite.",
+  "reason.w6": "The word is right because “she” is a subject. In “I saw him and her,” both change together.",
+  "reason.w7": "The word is right because of “to.” In “Leo and I sing,” “I” follows “and.”",
+  "reason.w8": "The word is right because “who” is the subject. “Whom” can stand first too: “Whom did she call?”",
+  "reason.w9": "The word is right because “him” is the object of “near.” Nearness decides nothing.",
+  "reason.w10": "The word is right because “they” is the subject of “agree.”",
+  "reason.w11": "The word is right as the object of “drove.” In “I was driven,” you do nothing either, and “I” is right.",
+  "reason.w12": "The word is right because it follows “for.” Owning decides nothing.",
+  "reason.w13": "The word is right because “I” is the subject of “am.”",
+  "reason.w14": "The word is right because it follows “to.” “We” is for a group too.",
+  "reason.w15": "“Between” takes an object, so write “between you and me.”",
+  "reason.w16": "Alone it is “to me,” so write “to Ana and me.”",
+  "reason.w17": "Alone it is “he left.”",
+  "reason.w18": "Without “runners” it is “we were cold.”",
+  "reason.w19": "Alone it is “saw her.”",
+  "reason.w20": "The word is the subject of “called.” “He called,” so use “who.”",
+  "reason.w21": "The order is fine. Alone it is “for me.”",
+  "reason.w22": "Inside its own part it is the subject of “knows,” so use “whoever.”",
+  "reason.w23": "Alone it is “she sings.”",
+  "reason.w24": "Alone it is “from them.”",
+  "reason.w25": "Lift out “I think,” and you have “who won.”",
+  "reason.w26": "“A goat” is the subject. “Behind” takes an object, as in “behind him.”",
+  "reason.w27": "A formal report uses “I,” since alone it is “I built it.” In talk many people say “me.”",
+  "reason.w28": "Alone it is “let me in.”"
+ }
+}

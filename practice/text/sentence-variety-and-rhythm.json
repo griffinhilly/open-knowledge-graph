@@ -1,0 +1,126 @@
+{
+ "title": "Sentence beat",
+ "intro": "You are learning to change how sentences open and how long they are. The aim is to make what matters stand out.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "takes-each-first-word-for-the-subject": {
+   "means": "You took the first words for the subject. You may not be looking for the verb yet.",
+   "next": "Ask who or what does it. Is that what stands first?"
+  },
+  "mixes-leaning-part-and-place": {
+   "means": "You mixed a dependent clause with a time or a place. Both can tell when.",
+   "next": "Does the opening have its own subject and verb?"
+  },
+  "mixes-doing-and-leaning": {
+   "means": "You mixed two openings that both stand before a comma.",
+   "next": "Is somebody named inside the opening?"
+  },
+  "overlooks-a-fact": {
+   "means": "A fact has changed here. You may be listening to the sound only.",
+   "next": "Tick off who, what, when and why."
+  },
+  "sees-a-new-opening": {
+   "means": "The first words are the same here. Something else has changed.",
+   "next": "Compare only the first two words."
+  },
+  "sees-a-changed-fact": {
+   "means": "All the facts are there. The new order may feel like a change.",
+   "next": "Tick off who, what, when and why."
+  }
+ },
+ "tasks": {
+  "how-does-it-open": {
+   "title": "How does it open?",
+   "about": "This checks that you can tell how a sentence opens."
+  },
+  "new-opening-same-facts": {
+   "title": "New opening, same facts?",
+   "about": "This checks that you can test a new opening against the facts."
+  },
+  "draw-the-beat": {
+   "title": "Draw the beat",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write or paste this:\n“{t}”",
+   "say": "Count the words in each sentence and draw one bar for each:\n{c}\nRead it aloud, or let a device read it. Where does it hop, run or stop? Change it so one sentence stands out. One idea:\n{w}\nDraw the new bars beside the old ones. Do the same with your own page and half a page by a writer you like. Which bar is short or long for a reason?",
+   "watch": [
+    {
+     "see": "If you made every bar different by force.",
+     "means": "Your variety has no reason yet.",
+     "next": "Ask which thought deserves the short one."
+    },
+    {
+     "see": "If your longest sentence is hard to follow.",
+     "means": "The reader may lose the thread, though long is fine otherwise.",
+     "next": "Read it to somebody once and ask what happened."
+    },
+    {
+     "see": "If you like the even version better.",
+     "means": "It may suit a list, a chant or a tense moment.",
+     "next": "Ask what it does to the listener."
+    },
+    {
+     "see": "If your counts differ by one.",
+     "means": "Names or numbers were counted another way.",
+     "next": "Carry on, since the picture stays the same."
+    }
+   ],
+   "values": {
+    "5, 4, 4, 3, 4, 4": "5, 4, 4, 3, 4, 4",
+    "one sentence of 41 words": "It is one sentence of 41 words.",
+    "join two or three of the middle ones, and leave A goat came by short": "Join two or three of the middle ones, and leave “A goat came by.” short.",
+    "cut it before the goat, and let the goat have a short sentence": "Cut it before the goat, and let the goat have a short sentence.",
+    "it already moves from long to short; try the other way round and listen": "It already moves from long to short. Try the other way round and listen."
+   }
+  },
+  "one-scene-two-speeds": {
+   "title": "One scene, two speeds",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The scene:\n{s}",
+   "say": "Write it twice, in about 40 to 60 words each: once mostly short, once with one or two long sentences. Beginnings:\n“{a}”\nOr:\n“{b}”\nKeep the facts and change the speed. Read both to a partner or record them. How does each feel? Then write one that changes rhythm at the moment that matters. Which would you keep, and for whom?",
+   "watch": [
+    {
+     "see": "If your short version has only fragments.",
+     "means": "They can work here.",
+     "next": "Mix in a whole sentence and see which one carries the scene."
+    },
+    {
+     "see": "If your long one loses its thread.",
+     "means": "Too much hangs on one verb.",
+     "next": "Read it in one breath, then cut it once."
+    },
+    {
+     "see": "If both versions feel the same.",
+     "means": "Your words may do more than the length.",
+     "next": "Keep the words and change only the periods."
+    },
+    {
+     "see": "If listeners feel different things.",
+     "means": "Rhythm is a hint, not a command.",
+     "next": "Collect their answers without picking a winner."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "open": "How does the sentence open? Tap one. Then tap the check mark.",
+  "open.s": "The first words name who or what the sentence is about, and its verb follows.",
+  "open.p": "The first words tell when or where, and have no verb of their own.",
+  "open.l": "The first part is a dependent clause, with its own subject and verb, that cannot stand alone.",
+  "open.d": "The first part names nobody. It tells what the subject after the comma does, feels or is like.",
+  "open.w1": "“Swimming” is the subject. What makes me hungry?",
+  "open.w2": "“What she said” is the subject, so put it in that group.",
+  "open.w3": "“This morning” is the subject here, since it was the coldest.",
+  "open.w4": "A place can be the subject: “under the bed is a good place.”",
+  "open.w5": "“Running a shop” is the subject. What takes patience?",
+  "open.w6": "The place comes first. The subject, “an old oak,” comes after the verb.",
+  "open.w7": "“After the storm” has no verb, so it is not a dependent clause.",
+  "open.w8": "“Before dinner” has no verb, so it is not a dependent clause.",
+  "turn": "Somebody wanted a new opening that keeps the facts. Did it work? Tap one. Then tap the check mark.",
+  "turn.y": "Other words stand first, and who, what, when and why are all kept.",
+  "turn.n": "The first words are the same, and something else was changed.",
+  "turn.f": "The opening is new, but a fact such as who, what, when or why has changed."
+ }
+}

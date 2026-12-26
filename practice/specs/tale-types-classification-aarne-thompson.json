@@ -1,0 +1,1045 @@
+{
+ "topic": "tale-types-classification-aarne-thompson",
+ "learner": "self",
+ "jobs": {
+  "type-motif-or-telling": "the definition",
+  "which-shelf": "use on new tales",
+  "three-tellings-one-type": "new use: compare real tellings",
+  "your-own-index": "counterexample: find what breaks a class; find the error in a rule"
+ },
+ "understand": {
+  "type": "a tale type is a whole plot that is told again and again, with other names and details",
+  "motif": "a motif is one small element, such as a shoe that fits one person only; it can turn up in many plots",
+  "variant": "a variant is one telling of a type, from one place, person or book",
+  "number": "the index gives each type a number: Aarne 1910, Thompson 1928 and 1961, Uther 2004; today people write ATU before the number",
+  "limit": "a number says which plot it is; it does not say which telling is first, best or true, nor how the tale traveled",
+  "gaps": "the index knows Europe best and other parts of the world less well"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells a whole plot from one element and from one telling"
+  },
+  "shelf": {
+   "claim": "transfer",
+   "does": "puts a new tale on the right shelf of the index"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares three tellings of one type and says what the differences may show"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds an index for stories they know and finds the story that breaks it"
+  }
+ },
+ "errors": {
+  "takes-one-piece-for-the-plot": {
+   "looks": "calls one element, or one telling, the type",
+   "suggests": "may stop at the most striking piece",
+   "next": "ask: does it have a beginning, a trouble and an end?"
+  },
+  "takes-the-plot-for-a-piece": {
+   "looks": "calls it a motif though it is more than one element",
+   "suggests": "may think of the best known object in the tale",
+   "next": "ask: could I put this into quite another tale?"
+  },
+  "takes-the-general-for-one-telling": {
+   "looks": "sees one telling where no place, book or teller is named",
+   "suggests": "may know one version very well",
+   "next": "look for a name, a date or a country in the line"
+  },
+  "shelves-by-the-animals": {
+   "looks": "calls it an animal tale",
+   "suggests": "animals may play in it, but look at who carries the plot",
+   "next": "ask: is the whole tale among animals, or do people meet one?"
+  },
+  "shelves-by-the-wonder": {
+   "looks": "calls it a tale of magic",
+   "suggests": "something odd happens, but perhaps nobody uses magic",
+   "next": "ask: is there a spell, a magic helper or a magic thing?"
+  },
+  "shelves-by-the-joke": {
+   "looks": "calls it a joke",
+   "suggests": "it may be funny, but look at how it is built",
+   "next": "ask: does the fun lie in a fool or a trick, or in the repeating?"
+  },
+  "shelves-by-the-repeating": {
+   "looks": "calls it a chain tale",
+   "suggests": "something may happen three times; a chain tale grows by one link each time",
+   "next": "ask: could you leave out the middle without breaking the game?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "type-motif-or-telling",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "t": "a whole plot (tale type)",
+     "m": "one element (motif)",
+     "v": "one telling (variant)"
+    },
+    "items": [
+     {
+      "t": "A girl treated badly at home gets magic help, and a lost shoe leads a prince to her.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A wolf hides in a grandmother’s bed and deceives the girl who comes to visit.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Children left in a forest fall into the hands of an ogre and get away by a trick.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Old farm animals leave home together and scare robbers out of a house.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A helper does an impossible job for a price and loses it when his name is found out.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A sister works in silence until her brothers, turned into birds, are human again.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A caught fish grants wishes until the fisherman’s wife asks for too much.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A kind girl is rewarded by a strange old woman, and her unkind sister is not.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A girl shut in a tower lets a visitor climb up, loses him and finds him again.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A young woman lives with a beast, leaves him, comes back and frees him from a spell.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A healer has Death for a godfather and one day tries to cheat him.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A boy climbs to a giant’s home, takes his treasure and gets down alive.",
+      "g": "t",
+      "e": {
+       "m": "takes-the-plot-for-a-piece",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A shoe fits only one person.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "On the wall hangs a mirror, and it answers questions.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Somebody is turned into a bird.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "They sleep for a hundred years.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Walls and roof of the house are made of food.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Whoever wears the cloak cannot be seen.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "You may make three wishes.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The stepmother is cruel.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "From a tree a bird calls out the truth.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "One room in the castle must stay locked.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The horse can speak and gives advice.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "By morning a huge heap of grain must be sorted.",
+      "g": "m",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "v": "takes-the-general-for-one-telling"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Katie Woodencloak is told in Norway: a bull helps the girl, and a gold shoe finds her.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "In a Chinese book of about 850, Ye Xian gets her wishes from the bones of a fish.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Perrault printed a Cinderella with glass slippers in France in 1697.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "In the Grimms’ Cinderella, pigeons show the prince that he has the wrong bride.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A black ewe gives the girl a magic rod in Ashey Pelt, from Ireland.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Perrault’s tale of the red hood stops when the wolf has eaten the girl.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The Grimms printed a Little Red Cap in which a huntsman cuts the sleeping wolf open.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "In a French telling written down about 1870, the girl ties a thread to a tree and runs home.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "A version from the Alps, printed in 1867, has an ogre where others have a wolf.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Strabo, a Greek writer, tells how an eagle dropped a sandal in the lap of the king of Egypt.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "In the Irish Fair, Brown and Trembling, a whale carries the heroine back to shore.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "A schoolbook collection from Galway in the 1930s has the wolf eat Red Riding Hood.",
+      "g": "v",
+      "e": {
+       "t": "takes-one-piece-for-the-plot",
+       "m": "takes-the-plot-for-a-piece"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-shelf",
+   "can": "shelf",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shelf",
+    "groups": {
+     "a": "animal tales (1 to 299)",
+     "m": "tales of magic (300 to 749)",
+     "j": "jokes and anecdotes (1200 to 1999)",
+     "c": "formula tales (2000 to 2399)"
+    },
+    "items": [
+     {
+      "t": "A fox praises a crow’s voice so that she sings and drops her cheese.",
+      "g": "a",
+      "e": {
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A cat knows one trick, a fox knows a hundred; when the dogs come, the cat is safe in a tree.",
+      "g": "a",
+      "e": {
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A country mouse visits a town mouse and goes home to plain food and peace.",
+      "g": "a",
+      "e": {
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A wolf makes his voice soft so that seven young goats open the door.",
+      "g": "a",
+      "e": {
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "An old lion says he is ill, and the fox notices that all tracks lead into the cave.",
+      "g": "a",
+      "e": {
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A grasshopper sings all summer and asks the ants for food in winter.",
+      "g": "a",
+      "e": {
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Two frogs fall into a pail of milk; one gives up, one kicks until there is butter.",
+      "g": "a",
+      "e": {
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A monkey saves himself by saying that he left his heart at home in a tree.",
+      "g": "a",
+      "e": {
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A donkey, a dog, a cat and a rooster scare robbers out of a house.",
+      "g": "a",
+      "e": {
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A small animal begs the wolf to wait until it is fatter, and so gets away.",
+      "g": "a",
+      "e": {
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A princess keeps a promise to a frog, and he turns into a king’s son.",
+      "g": "m",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A girl pricks her finger and sleeps until the spell ends.",
+      "g": "m",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A queen asks her magic mirror who is the fairest in the land.",
+      "g": "m",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Everyone who touches a golden goose sticks to it.",
+      "g": "m",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A soldier lights a blue lamp, and a spirit comes to serve him.",
+      "g": "m",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Kind and unkind girls work for Mother Holle, whose shaken feather bed makes snow.",
+      "g": "m",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A man marries a woman who was an animal under a spell.",
+      "g": "m",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A lazy boy’s wishes all come true after he spares a fish.",
+      "g": "m",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A beanstalk grows into the sky in one night, and a giant lives at the top.",
+      "g": "m",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Straw is spun into gold by a little man who wants a child as his pay.",
+      "g": "m",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "j": "shelves-by-the-joke",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A father, his son and a donkey try to please everyone they meet, and please no one.",
+      "g": "j",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Twelve men count their group and each time forget to count the one who counts.",
+      "g": "j",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A man looks for his donkey while he is sitting on it.",
+      "g": "j",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A man is told that a pumpkin is a mare’s egg and tries to hatch it.",
+      "g": "j",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Somebody sees the moon in a well and tries to pull it out.",
+      "g": "j",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A ruler walks out in clothes that nobody can see, because nobody dares to say so.",
+      "g": "j",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A husband swaps work with his wife for a day, and the house falls into chaos.",
+      "g": "j",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A cook eats the roast chicken herself and talks her way out of it.",
+      "g": "j",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A poor man plays the wise doctor and guesses right by luck.",
+      "g": "j",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A tailor who killed seven flies at one blow lets people think they were seven men.",
+      "g": "j",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A woman dreams of all she will buy for her milk, and spills it.",
+      "g": "j",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "c": "shelves-by-the-repeating"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A pancake rolls away from one animal after another and calls out the whole list each time.",
+      "g": "c",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "An old woman’s pig will not jump the stile, so she asks a dog, a stick, a fire and so on.",
+      "g": "c",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "This is the cat that caught the rat that ate the malt that lay in the house that Jack built.",
+      "g": "c",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "A mouse is to marry the sun; but the cloud is stronger, the wind stronger still, and so on.",
+      "g": "c",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "A goat will not go home, and the stick, the fire and the water are called one by one.",
+      "g": "c",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "Somebody mourns, so the door creaks, so the broom sweeps, so the tree shakes, and so on.",
+      "g": "c",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "A bird has lost a grain and asks one after another for help, each time from the start.",
+      "g": "c",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "One child says what is in the cart, and the next answer must repeat the rest.",
+      "g": "c",
+      "e": {
+       "a": "shelves-by-the-animals",
+       "m": "shelves-by-the-wonder",
+       "j": "shelves-by-the-joke"
+      },
+      "w": "w39"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-tellings-one-type",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Cinderella, type 510A",
+      "a": "France, Perrault 1697: a fairy godmother; glass slippers; she forgives her sisters",
+      "b": "Germany, the Grimms 1812: a tree on her mother’s grave and birds; a golden slipper; the sisters are shamed",
+      "c": "China, about 850: the bones of a fish; a tiny golden slipper; a king finds her"
+     },
+     {
+      "t": "Red Riding Hood, type 333",
+      "a": "France, Perrault 1697: the wolf eats the girl; a rhyme warns of smooth talkers",
+      "b": "Germany, the Grimms 1812: a huntsman frees her; she promises to stay on the path",
+      "c": "France, written down about 1870: no rescuer; she tricks the wolf and runs home"
+     },
+     {
+      "t": "Cinderella, type 510A, three helpers",
+      "a": "Norway, Katie Woodencloak: a bull gives her food and later magic things",
+      "b": "Ireland, Ashey Pelt: a black ewe gives her a rod",
+      "c": "Europe, retold by Joseph Jacobs: a little bird in a tree on her mother’s grave"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the tale: {t} | first telling: {a} | second telling: {b} | third telling: {c}",
+   "ask": "make a table with one row for each telling: who helps, what is the sign, how does it end | mark what is the same in all three: that is close to the type | mark what only one of them has | choose one difference and write two sentences: what might it have mattered for the people who told it so? begin with “It may be that” | write one question that the three tellings alone cannot answer",
+   "watch": [
+    {
+     "see": "you ask which telling is the real one",
+     "means": "that means you look for one source; the index does not name one",
+     "next": "next, ask what each telling is good at"
+    },
+    {
+     "see": "your reason says “all people of that country think so”",
+     "means": "that means one telling has become a whole people",
+     "next": "next, write “this telling shows” instead"
+    },
+    {
+     "see": "the same row is empty for one telling",
+     "means": "that means the short summary does not say it; it is no mistake",
+     "next": "next, write “not told here”"
+    },
+    {
+     "see": "you find a detail that changes and a job that stays",
+     "means": "that means you see the type behind the telling",
+     "next": "next, name the job: helper, sign, rescuer"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "your-own-index",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "ten films or books that you know",
+      "x": "All stories with a journey go on one shelf",
+      "y": "nearly every story has some journey, so the shelf holds everything"
+     },
+     {
+      "w": "ten jokes that you know",
+      "x": "All jokes about animals go on one shelf",
+      "y": "two jokes with the same trick land far apart when one has a dog and one a teacher"
+     },
+     {
+      "w": "ten episodes of series that you know",
+      "x": "All stories with a happy end go on one shelf",
+      "y": "one new ending moves the same plot to another shelf"
+     },
+     {
+      "w": "ten computer games that tell a story",
+      "x": "All stories with a hero and a villain go on one shelf",
+      "y": "the rule names the people, not what happens"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "your material: {w}",
+   "ask": "write each plot in one sentence without any names | put plots that are alike together and give each group a number and a title | find one that fits two groups or none; change your rule, or say why you leave it | now check a rule that somebody else proposed: {x} | say what goes wrong with it, then compare: {y}",
+   "watch": [
+    {
+     "see": "your one sentence needs a name to make sense",
+     "means": "that means the plot is not bare yet",
+     "next": "next, write “a girl”, “a friend” or “a thief” instead of the name"
+    },
+    {
+     "see": "every story gets a group of its own",
+     "means": "that means your rule is too narrow",
+     "next": "next, drop one detail and look again"
+    },
+    {
+     "see": "one story fits nowhere",
+     "means": "that means what happens in the real index too",
+     "next": "next, keep it on a list called “open”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which telling is the oldest": "the index does not say; fairy-tale-oral-literary-roots looks at dates",
+  "what a tale means": "opinion; talked about on the card, never scored",
+  "groups 750 to 1199": "religious tales, realistic tales and tales of the stupid ogre are named in the lesson; their borders are hard to see from one line"
+ },
+ "sources": [
+  "https://guides.library.harvard.edu/folk_and_myth/indices",
+  "https://sites.pitt.edu/~dash/folktexts.html",
+  "https://sites.pitt.edu/~dash/grimmtales.html",
+  "https://sites.pitt.edu/~dash/type0510a.html",
+  "https://sites.pitt.edu/~dash/type0333.html",
+  "https://en.wikipedia.org/wiki/Aarne%E2%80%93Thompson%E2%80%93Uther_Index",
+  "https://en.wikipedia.org/wiki/Ye_Xian"
+ ],
+ "lines": {
+  "kind": "what does the line give you: a whole plot, one element, or one telling?",
+  "kind.t": "it runs from a trouble to an end, and names no place, book or teller",
+  "kind.m": "it is a single thing, person or event that could stand in many plots",
+  "kind.v": "it names the place, the time or the book of this telling",
+  "kind.w1": "a whole plot, number 510A in the index",
+  "kind.w2": "a whole plot, number 333",
+  "kind.w3": "a whole plot, number 327A",
+  "kind.w4": "a whole plot, number 130",
+  "kind.w5": "a whole plot, number 500",
+  "kind.w6": "a whole plot, number 451",
+  "kind.w7": "a whole plot, number 555",
+  "kind.w8": "a whole plot, number 480",
+  "kind.w9": "a whole plot, number 310",
+  "kind.w10": "a whole plot, number 425C",
+  "kind.w11": "a whole plot, number 332",
+  "kind.w12": "a whole plot, number 328",
+  "kind.w13": "one thing; what happens before and after is open",
+  "kind.w14": "one thing; it could stand in a king’s hall or in a joke",
+  "kind.w15": "one event; you do not learn why, or how it ends",
+  "kind.w16": "one event; who sleeps, and why, is not said",
+  "kind.w17": "one place; nobody has done anything yet",
+  "kind.w18": "one thing; thieves, heroes and fools can all wear it",
+  "kind.w19": "one pattern; the plot begins when somebody uses them badly or well",
+  "kind.w20": "one person; many different plots have her",
+  "kind.w21": "one helper; the plot around it can be anything",
+  "kind.w22": "one ban; the plot starts when somebody opens it",
+  "kind.w23": "one helper; it carries no plot of its own",
+  "kind.w24": "one trouble; how it is solved is still missing",
+  "kind.w25": "one Norwegian telling of type 510A",
+  "kind.w26": "one telling, with its place and time; the plot is close to Cinderella",
+  "kind.w27": "one telling, with writer, country and year",
+  "kind.w28": "one telling, from one German book",
+  "kind.w29": "one telling from Ireland; the helper is its own",
+  "kind.w30": "one telling; others of type 333 end differently",
+  "kind.w31": "one telling, from one German book",
+  "kind.w32": "one telling, with country and date",
+  "kind.w33": "one telling; the villain has changed, the plot has not",
+  "kind.w34": "one telling, with its writer",
+  "kind.w35": "one telling; the whale is not part of the general plot",
+  "kind.w36": "one telling, with place and time",
+  "shelf": "on which shelf of the tale type index does this tale stand?",
+  "shelf.a": "animals act among themselves and carry the plot",
+  "shelf.m": "a spell, a magic helper or a magic thing drives the plot",
+  "shelf.j": "people are foolish or sly, and no magic is needed",
+  "shelf.c": "the fun is in a chain: each step adds one link or repeats the last",
+  "shelf.w1": "type 57: only animals act",
+  "shelf.w2": "type 105: the plot is among animals",
+  "shelf.w3": "type 112: the plot is among animals",
+  "shelf.w4": "type 123: the animals speak, but nobody casts a spell",
+  "shelf.w5": "type 50A: the plot is among animals",
+  "shelf.w6": "type 280A: insects count as animals here",
+  "shelf.w7": "only the two frogs act, and nobody casts a spell",
+  "shelf.w8": "type 91: a trick between animals",
+  "shelf.w9": "type 130: people appear, but the animals carry the plot",
+  "shelf.w10": "type 122F: a trick between animals",
+  "shelf.w11": "type 440: a spell is broken",
+  "shelf.w12": "type 410: a spell drives the plot",
+  "shelf.w13": "type 709: a magic thing sets the plot going",
+  "shelf.w14": "type 571: funny too, but a magic thing makes it happen",
+  "shelf.w15": "type 562: a magic helper",
+  "shelf.w16": "type 480: a magic world under the well",
+  "shelf.w17": "type 402: animals appear, but a spell drives the plot",
+  "shelf.w18": "type 675: the fish gives him magic power",
+  "shelf.w19": "type 328: the wonder drives the plot",
+  "shelf.w20": "type 500: a magic helper with a price",
+  "shelf.w21": "type 1215: the donkey does not act; people are foolish",
+  "shelf.w22": "type 1287: foolish counting, no magic",
+  "shelf.w23": "type 1288A: a fool, not an animal hero",
+  "shelf.w24": "type 1319: no wonder happens; he is simply fooled",
+  "shelf.w25": "type 1335A: a mistake, not magic",
+  "shelf.w26": "type 1620: there is no magic cloth, only a trick",
+  "shelf.w27": "type 1408: everyday people, no magic",
+  "shelf.w28": "type 1741: a sly person, no magic",
+  "shelf.w29": "type 1641: luck, not magic",
+  "shelf.w30": "type 1640: big talk and tricks, no magic of his own",
+  "shelf.w31": "type 1430: a daydream, not a spell",
+  "shelf.w32": "type 2025: animals appear, but the growing list is the game",
+  "shelf.w33": "type 2030: each helper waits for the next one",
+  "shelf.w34": "type 2035: each line keeps all the lines before it",
+  "shelf.w35": "type 2031C: a chain that leads back to a mouse",
+  "shelf.w36": "type 2015: each step calls on the next one",
+  "shelf.w37": "type 2022: grief is passed down a chain",
+  "shelf.w38": "type 2034D: the list of refusals grows",
+  "shelf.w39": "an answer chain: the building of the list is what counts"
+ }
+}

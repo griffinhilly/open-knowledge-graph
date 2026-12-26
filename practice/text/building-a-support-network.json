@@ -1,0 +1,162 @@
+{
+ "title": "Building a support network",
+ "intro": "You are learning who can help with what, and how to ask.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say the reason for each one aloud."
+  },
+  "takes-advice-for-comfort": {
+   "means": "Knowing something and being there are both done with words, so they are easy to mix up.",
+   "next": "Ask whether the person learns something or is less alone."
+  },
+  "overlooks-hands": {
+   "means": "Help done with the hands counts too. You may be thinking that help is talk.",
+   "next": "Ask what is different in the room afterward."
+  },
+  "waits-with-an-emergency": {
+   "means": "Something urgent cannot be left to friends or to later.",
+   "next": "Call also when you are not sure. They would rather be called once too often."
+  },
+  "leaves-it-to-friends": {
+   "means": "Something long or heavy is too much for a friend alone.",
+   "next": "Ask how long it has gone on and what the person can no longer do."
+  },
+  "calls-too-high": {
+   "means": "This is an everyday thing, so an office or emergency line is more than it needs.",
+   "next": "Ask who near this person could do it today."
+  }
+ },
+ "tasks": {
+  "which-kind-of-help": {
+   "title": "Which kind of help?",
+   "about": "This checks that you can tell listening, doing and knowing apart."
+  },
+  "who-comes-first": {
+   "title": "Who comes first?",
+   "about": "This checks that you can choose whom a problem needs first."
+  },
+  "find-the-gap": {
+   "title": "Find the gap",
+   "materials": "paper and pencil",
+   "setup": "An invented person:\n{p}\nDraw three circles: “is there and listens”, “does or lends” and “knows”.",
+   "say": "Put the people into the circles. One person can be in two. Where is the gap? What would happen if the most important person were away for a month? Think of a small first step for this week.\nOne idea:\n{g}",
+   "watch": [
+    {
+     "see": "If you found a small step with a place and a time:",
+     "means": "Networks grow by meeting again.",
+     "next": "Plan what happens if the first try comes to nothing."
+    },
+    {
+     "see": "If your plan is “find a best friend”:",
+     "means": "Nobody can plan that.",
+     "next": "Plan only where this person will meet the same people twice."
+    },
+    {
+     "see": "If you put one person in all the circles:",
+     "means": "That is a lot for one.",
+     "next": "Move one job to somebody else."
+    },
+    {
+     "see": "If you thought of your own circles and found them empty:",
+     "means": "That is hard and common, and it is not your fault.",
+     "next": "Begin with one person: a teacher, a nurse, a coach or a librarian. If you have nobody to talk to today, call or text 988 in the US, day or night. You need not be in danger to do so."
+    },
+    {
+     "see": "If this makes you think of somebody who hurts, threatens or touches you, at home or anywhere:",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault. You may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence. Call 911 if there is danger now. Tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does. To find the number of child-protection services or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "The people are invented. Your own circles are nobody’s business, and nobody asks for them.",
+   "values": {
+    "Mina moved here in March. She writes with two old friends each evening. Her mother works nights.": "Mina moved here in March. She writes with two old friends each evening. Her mother works nights.",
+    "Tom has a big, warm family and tells them everything. One day the trouble is at home.": "Tom has a big, warm family and tells them everything. One day the trouble is at home.",
+    "Ravi lives in a foster family. He has a caseworker, a coach, and a friend who moves away.": "Ravi lives in a foster family. He has a caseworker, a coach, and a friend who moves away.",
+    "Lea has fifty contacts in a game and nobody she has ever met.": "Lea has fifty contacts in a game and nobody she has ever met.",
+    "nobody near who could come or lend something; first step: one place where the same people meet each week": "There is nobody near who could come or lend something. A first step is one place where the same people meet each week.",
+    "nobody outside the family; first step: one grown-up at school whom he greets by name": "There is nobody outside the family. A first step is one grown-up at school whom he greets by name.",
+    "somebody of his own age, and somebody who stays; first step: ask the coach who else likes chess": "He could use somebody of his own age, and somebody who stays. A first step is to ask the coach who else likes chess.",
+    "nobody who knows her in life; first step: one person from class or the library; she keeps the game, and does not go to meet anybody from it": "Nobody knows her in life. A first step is one person from class or the library. She keeps the game, and does not go to meet anybody from it."
+   }
+  },
+  "the-first-two-sentences": {
+   "title": "The first two sentences",
+   "materials": "paper and pencil",
+   "setup": "An invented person:\n{who}",
+   "say": "Write two sentences: what is the matter, and what I need. One way:\n{w}\nRead them aloud. Could a busy person miss that it is serious? Write a second version for a note or a text message.\nNow the hard part. The first person says, “That will pass.” What now? The person goes to the next one, until somebody helps. With a partner, play the busy one once, then the one who listens.",
+   "watch": [
+    {
+     "see": "If your first sentence says that it matters:",
+     "means": "It stops a busy person.",
+     "next": "Add when: now, today or this week."
+    },
+    {
+     "see": "If you began with “it is probably nothing”:",
+     "means": "Many people do, and then it is easy to miss.",
+     "next": "Cut that sentence."
+    },
+    {
+     "see": "If you think Ben must keep his word:",
+     "means": "A promise does not hold when somebody could die.",
+     "next": "Say what Ben can tell his friend: “I told somebody, because I want you to live.”"
+    },
+    {
+     "see": "If you think one must have proof or the right words:",
+     "means": "Nobody needs them.",
+     "next": "Say it in five words."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more:",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now. If you swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe. Go where another person is, away from anything that could hurt you. Call or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough. Then tell a grown-up you trust today. Outside the US, call your country’s emergency number."
+    },
+    {
+     "see": "If this makes you think of somebody who hurts, threatens or touches you, at home or anywhere:",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault. You may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence. Call 911 if there is danger now. Tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does. To find the number of child-protection services or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If a friend has told you something like this:",
+     "means": "Your friend trusts you, and it is too big for one friend.",
+     "next": "You do not have to carry it alone. Tell a grown-up today, also if your friend asked for silence: an angry friend is better than a friend in danger. Call 911 if there is danger now, and stay with your friend if that is safe for you. Call or text 988 in the US, day or night, for advice, also when it is about somebody else. If somebody hurts your friend, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "The people are invented. A report is right even if somebody asked for silence.",
+   "values": {
+    "Raj wants to tell the school counselor that he has slept badly for a month": "Raj wants to tell the school counselor that he has slept badly for a month.",
+    "Mei wants to tell her aunt that somebody hurts her": "Mei wants to tell her aunt that somebody hurts her.",
+    "A friend said to Ben: “I do not want to live any more. Tell nobody.”": "A friend said to Ben:\n“I do not want to live any more. Tell nobody.”",
+    "Ines wants to ask a teacher for help with money for food": "Ines wants to ask a teacher for help with money for food.",
+    "I would like to talk to you. I have slept badly for a month. Do you have time today or tomorrow?": "“I would like to talk to you. I have slept badly for a month. Do you have time today or tomorrow?”",
+    "I need help. Somebody is hurting me. Please do not send me back without a plan.": "“I need help. Somebody is hurting me. Please do not send me back without a plan.”",
+    "My friend said that he does not want to live. I am afraid. We need help now. | Ben says this to a grown-up today; call or text 988 for advice, 911 if there is danger now": "“My friend said that he does not want to live. I am afraid. We need help now.”\nBen tells a grown-up today. Call or text 988 for advice.",
+    "I have a question that is hard for me. We do not have enough to eat this month. Whom can I ask?": "“I have a question that is hard for me. We do not have enough to eat this month. Whom can I ask?”"
+   }
+  }
+ },
+ "lines": {
+  "kind": "Somebody helps an invented person. What kind of help is it? Tap one. Then tap the check mark.",
+  "kind.b": "The person is less alone with it, and nothing had to be solved.",
+  "kind.d": "Afterward something is done, carried or at hand.",
+  "kind.k": "Afterward the person knows something new.",
+  "whom": "An invented person has a problem. Whom do they need first? Tap one. Then tap the check mark.",
+  "whom.k": "Somebody you know, such as a friend, relative or teacher, can do this. If it grows or lasts, a trained person can be asked.",
+  "whom.t": "A school counselor, doctor or nurse can do more here than a friend. A grown-up you trust can help you to get there.",
+  "whom.w1": "A school counselor, doctor or nurse can do more here than a friend. A doctor finds out what it is, since worry and illness can both do that.",
+  "whom.w2": "A school counselor, doctor or nurse can do more here than a friend. Ask the doctor or pharmacist today, and never stop or change a medicine alone. Passing out or struggling for air means 911.",
+  "whom.w3": "A school counselor, doctor or nurse can do more here than a friend. A school counselor or nurse knows where families get food, and nobody has to be ashamed.",
+  "whom.n": "Call at once, also when you are not sure, and then tell a grown-up.",
+  "whom.w4": "Call at once, also when you are not sure, and then tell a grown-up. Call 911 now and say where the friend is. 988, by call or text, gives advice.",
+  "whom.w5": "Call at once, also when you are not sure, and then tell a grown-up. Call 911 and do not step between them. A neighbor can help you to call.",
+  "whom.w6": "Call at once, also when you are not sure, and then tell a grown-up. Somebody who cannot be woken needs 911.",
+  "whom.w7": "Call at once, also when you are not sure, and then tell a grown-up. Hard to wake means 911 now. Never make somebody throw up. For somebody who is awake and looks well, call Poison Help at 1-800-222-1222 at once.",
+  "whom.w8": "Call at once, also when you are not sure, and then tell a grown-up. Call or text 988, day or night, and 911 if there is danger now. Go where another person is.",
+  "whom.w9": "Call at once, also when you are not sure, and then tell a grown-up. Struggling for each breath needs 911.",
+  "whom.w10": "Call at once, also when you are not sure, and then tell a grown-up. It may be a stroke, so call 911 at once.",
+  "whom.w11": "Get out at once, shut doors behind you and call 911 from outside. If smoke or heat blocks the way out, stay behind the shut door, call 911 and signal at the window.",
+  "whom.w12": "Call at once, also when you are not sure, and then tell a grown-up. Call 911 and do not wait to see whether it is meant.",
+  "whom.w13": "Call at once, also when you are not sure, and then tell a grown-up. Call or text 988, day or night. It need not be about dying.",
+  "whom.w14": "Call at once, also when you are not sure, and then tell a grown-up. Call 911 and shout for a grown-up. Press a clean cloth on the cut and keep pressing. Do not lift it to look, and put more cloth on top."
+ }
+}

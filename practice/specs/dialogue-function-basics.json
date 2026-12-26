@@ -1,0 +1,900 @@
+{
+ "topic": "dialogue-function-basics",
+ "learner": "self",
+ "understand": {
+  "work": "talk in a story works: after it, something is known, decided or different between the people",
+  "many": "one line can do several jobs at once",
+  "dump": "people do not tell each other what both know; a line that does so is there only for the reader",
+  "real": "talk on the page is not a recording; the ums, repeats and greetings are mostly cut",
+  "small": "small talk can stay if it shows how two people are with each other",
+  "tell": "talk is not always best: a journey of a week fits into one sentence of telling"
+ },
+ "can": {
+  "after": {
+   "claim": "recognize",
+   "does": "says what has changed when a talk is over"
+  },
+  "dump": {
+   "claim": "explain",
+   "does": "finds the line that is spoken only for the reader: the error task"
+  },
+  "half": {
+   "claim": "transfer",
+   "does": "cuts a talk by half and keeps its work"
+  },
+  "quarrel": {
+   "claim": "produce",
+   "does": "lets news come out in a talk in which each wants something"
+  }
+ },
+ "errors": {
+  "said-is-done": {
+   "looks": "takes what somebody says for what has changed",
+   "suggests": "may look for the topic of the talk",
+   "next": "compare before and after: who knows, wants or has promised something new?"
+  },
+  "goes-too-far": {
+   "looks": "names a change that is only possible later",
+   "suggests": "may tell the story on in thought",
+   "next": "has it happened by the last line?"
+  },
+  "not-new": {
+   "looks": "calls something new that both knew before",
+   "suggests": "it is new to the reader, and that is confusing",
+   "next": "did this person know it at the start of the talk?"
+  },
+  "long-line-is-the-dump": {
+   "looks": "chooses the longest or most factual line, though it is news to the listener",
+   "suggests": "facts sound like explaining",
+   "next": "does the listener know this already?"
+  },
+  "odd-line-is-the-dump": {
+   "looks": "chooses a line because it is short, rude or strange",
+   "suggests": "may look for bad style",
+   "next": "ask of each line: whom does it tell something?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "before-and-after",
+   "can": "after",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "after",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Where were you at six?”\n“At the pool.”\n“The pool is closed on Mondays.”\n“Oh.”",
+      "a": "the first speaker knows that it was a lie",
+      "no": {
+       "they have agreed to go swimming on the next Monday": "goes-too-far",
+       "the pool has been closed for good": "not-new"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Will you hold the ladder?”\n“If you tell me what is up there.”\n“Fine. Letters.”\n“Go on, then. I have got it.”",
+      "a": "the helper knows what is up there",
+      "no": {
+       "the letters have been read by both of them on the roof": "goes-too-far",
+       "the ladder has fallen over with a crash": "goes-too-far"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Did he say anything about me?”\n“No.”\n“Nothing at all?”\n“He asked whether the soup was hot.”",
+      "a": "she knows that he did not ask about her",
+      "no": {
+       "he has fallen out with her": "goes-too-far",
+       "the soup has become cold": "said-is-done"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“The boat leaves at five.”\n“Then I will come at four.”\n“Come at three. I do not trust that clock.”\n“Three.”",
+      "a": "the time has been agreed: three",
+      "no": {
+       "the boat has left": "goes-too-far",
+       "the clock has been set right": "said-is-done"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“You can have my room.”\n“And you?”\n“I am hardly ever here.”\n“That is what I wanted to talk about.”",
+      "a": "a hidden matter has come up",
+      "no": {
+       "she has moved into the room with her things": "goes-too-far",
+       "he has bought a house near the sea": "said-is-done"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Name?”\n“Do you not know me?”\n“Name.”\n“We went to school together, Karl.”\n“Name.”",
+      "a": "it is clear that Karl will not know him",
+      "no": {
+       "Karl has forgotten his school and everyone in it": "said-is-done",
+       "he has given his name": "goes-too-far"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“How much?”\n“Nine.”\n“Six.”\n“Eight, and I will carry it to your door.”\n“Done.”",
+      "a": "a price has been agreed: eight",
+      "no": {
+       "it has been carried home": "goes-too-far",
+       "the price has stayed at nine": "said-is-done"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“I am not angry.”\n“You have washed that plate three times.”\n“It was dirty.”\n“All right.”",
+      "a": "nothing has been settled",
+      "no": {
+       "he has said that he is sorry": "goes-too-far",
+       "he has admitted that he is angry": "goes-too-far"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Is it broken?”\n“Can you move your fingers?”\n“Yes.”\n“Then you can write your speech yourself.”",
+      "a": "he has lost his excuse",
+      "no": {
+       "his arm is being bandaged by the friend who asks": "goes-too-far",
+       "the speech is finished": "goes-too-far"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Who else has a key?”\n“You, me and Aunt Vera.”\n“Aunt Vera is in Lima.”\n“Yes,” he said, and looked at me.",
+      "a": "suspicion falls on the one who tells",
+      "no": {
+       "Aunt Vera has come back to the house without telling anyone": "said-is-done",
+       "the thief has been found and has owned up": "goes-too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“We are full.”\n“I can sleep in the stable.”\n“There is a horse in it.”\n“Does it snore?”\n“Come in.”",
+      "a": "she has a place for the night",
+      "no": {
+       "the horse has been moved": "goes-too-far",
+       "the inn has a free room": "said-is-done"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Did you feed the goats?”\n“Twice.”\n“I fed them, too.”\n“Then why are they in the garden?”",
+      "a": "both know that the goats were not hungry",
+      "no": {
+       "the goats have been shut in again": "said-is-done",
+       "the garden has been eaten bare": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Pass the salt.”\n“Say please.”\n“Please.”\n“It was next to you the whole time.”",
+      "a": "he has been made to say please",
+      "no": {
+       "the salt was moved to him by the other one": "said-is-done",
+       "they have finished their meal": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“You were good tonight.”\n“I forgot four lines.”\n“I know. I wrote them.”",
+      "a": "the actor knows who is speaking",
+      "no": {
+       "the play has a new ending since this evening": "said-is-done",
+       "the four lines have been cut from the play for good": "goes-too-far"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“I have never told anybody this.”\n“Then do not start now. The walls are thin.”",
+      "a": "the secret has not come out",
+      "no": {
+       "the neighbors have heard it all": "goes-too-far",
+       "he has told his secret": "said-is-done"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Which way did they go?”\n“Left.”\n“You looked right.”\n“Did I?”\n“Thank you.”",
+      "a": "the pursuer knows the way",
+      "no": {
+       "the others have been caught by the river": "goes-too-far",
+       "the answer was a kind one and an honest one": "said-is-done"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“It is only a scratch.”\n“It goes from the front to the back.”\n“A long scratch.”\n“My father’s car!”",
+      "a": "she knows how bad the damage is",
+      "no": {
+       "her father has seen the car": "goes-too-far",
+       "the scratch has been painted over in the workshop already": "said-is-done"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Marry me.”\n“Ask me on a day when you have not lost at cards.”\n“That may take a while.”\n“I can wait.”",
+      "a": "she has neither said yes nor said no",
+      "no": {
+       "they are engaged now": "goes-too-far",
+       "he has stopped playing cards": "said-is-done"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“You will be captain on Saturday.”\n“And Lu?”\n“Lu knows.”\n“What did she say?”\n“She gave me this for you.” It was the armband.",
+      "a": "he is captain, and Lu agrees",
+      "no": {
+       "Lu has left the team because she is angry with him": "said-is-done",
+       "the match has been won": "goes-too-far"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Can you keep a secret?”\n“Yes.”\n“So can I.”",
+      "a": "she has learned nothing",
+      "no": {
+       "she knows the secret": "goes-too-far",
+       "he has lost her trust for good by asking": "said-is-done"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A patient and a nurse.\n“The doctor says that I may get up tomorrow.”\n“The doctor was not here today.”\n“I mean, she would say it.”",
+      "a": "the nurse knows that he made it up",
+      "no": {
+       "the doctor has allowed it": "said-is-done",
+       "he has got up by himself and walked down the hall": "goes-too-far"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Do you still have my book?”\n“Which book?”\n“The one under your cup.”\n“Ah. That is a good book.”",
+      "a": "it is plain where the book is",
+      "no": {
+       "the book has been given back to its owner": "goes-too-far",
+       "the book has been read twice by the one with the cup": "said-is-done"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“If I win, you do the dishes for a week.”\n“And if I win?”\n“You will not.”\n“Then you can promise me two weeks.”\n“Two weeks.”",
+      "a": "the bet stands",
+      "no": {
+       "he has done the dishes every evening of the week": "goes-too-far",
+       "she has won the bet": "said-is-done"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“How was school?”\n“Fine.”\n“Mr. Adu called.”\n“Then why do you ask?”",
+      "a": "the child knows that they know",
+      "no": {
+       "the child has been punished for lying about the day": "goes-too-far",
+       "the school has been closed": "said-is-done"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Is that your dog?”\n“No.”\n“It is wearing your scarf.”\n“It gets cold easily.”",
+      "a": "nobody believes his “no” any more",
+      "no": {
+       "he has bought a new dog": "goes-too-far",
+       "the dog has caught a cold": "said-is-done"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“I will tell her myself.”\n“When?”\n“After supper.”\n“It is after supper.”\n“After breakfast, then.”",
+      "a": "he has put it off once more",
+      "no": {
+       "she has heard it from him": "goes-too-far",
+       "they have eaten breakfast together without a word about it": "said-is-done"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“He is dead, then.”\n“Who says so?”\n“You have his watch.”\n“He gave it to me. This morning.”",
+      "a": "she knows that he was alive today",
+      "no": {
+       "the watch has turned out to be stolen": "said-is-done",
+       "he has come in at the door": "goes-too-far"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“There is a mouse in the kitchen.”\n“How big?”\n“It took the cheese.”\n“All of it?”\n“And the board.”",
+      "a": "it is plain that this was no mouse",
+      "no": {
+       "the mouse has been caught": "goes-too-far",
+       "the cheese has turned out to be too old to eat": "said-is-done"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Sign here.”\n“What does it say?”\n“That you have read it.”\n“But I have not.”\n“Then read it.”",
+      "a": "the signature is put off until he reads",
+      "no": {
+       "the paper has been signed": "goes-too-far",
+       "the paper has been torn up by one of them": "said-is-done"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“You are standing on my foot.”\n“I know. Look behind you, slowly.”",
+      "a": "he knows that something is behind him",
+      "no": {
+       "the danger is over": "goes-too-far",
+       "his foot has been hurt badly": "said-is-done"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "“We need a drummer.”\n“I play the triangle.”\n“Loud?”\n“Try me.”\n“Tomorrow at five.”",
+      "a": "she gets a chance to show it",
+      "no": {
+       "she is a member of the band from now on": "goes-too-far",
+       "the band has found a drummer at last": "said-is-done"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "“Your brother wrote.”\n“What does he want?”\n“Nothing. That is why I am worried.”",
+      "a": "something may be wrong with the brother",
+      "no": {
+       "the brother is on his way home and will be there tonight": "goes-too-far",
+       "the brother asked for money": "said-is-done"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-line-for-the-reader",
+   "can": "dump",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "dump",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two sisters at the stove.\n1. “The milk is off.”\n2. “As you know, we have been sisters for thirty years.”\n3. “I will go and buy some.”",
+      "a": "line 2",
+      "no": {
+       "line 1": "odd-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A captain and his first mate.\n1. “Fog ahead.”\n2. “Our ship, the Marta, which left Oslo on Monday, is heading south.”\n3. “Then half speed.”",
+      "a": "line 2",
+      "no": {
+       "line 3": "odd-line-is-the-dump",
+       "line 1": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A mother and her son at breakfast.\n1. “You are ten years old, and your name is Ravi.”\n2. “There is a wasp in the jam.”\n3. “Sit still.”",
+      "a": "line 1",
+      "no": {
+       "line 2": "odd-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two thieves in the dark.\n1. “The guard changes at two; I heard it today.”\n2. “Then we wait.”\n3. “We are thieves, and we are in the bank.”",
+      "a": "line 3",
+      "no": {
+       "line 1": "long-line-is-the-dump",
+       "line 2": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A doctor and a new patient.\n1. “It has hurt since Sunday, here, when I climb stairs.”\n2. “I am a doctor, and you are sitting in my office.”\n3. “Show me.”",
+      "a": "line 2",
+      "no": {
+       "line 1": "long-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two old friends on a bench.\n1. “They are tearing down the cinema. I saw the sign this morning.”\n2. “No!”\n3. “That is where we both worked for twenty years.”",
+      "a": "line 3",
+      "no": {
+       "line 1": "long-line-is-the-dump",
+       "line 2": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A king and his brother.\n1. “Our father, the old king, had two sons, us.”\n2. “The bridge is taken.”\n3. “By whom?”",
+      "a": "line 1",
+      "no": {
+       "line 2": "odd-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A teacher and a colleague.\n1. “Room four has no chairs.”\n2. “You teach music here, and I teach sport.”\n3. “Then they can dance.”",
+      "a": "line 2",
+      "no": {
+       "line 1": "odd-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A woman phones the plumber.\n1. “The water is coming through the ceiling, right above the piano, since an hour ago.”\n2. “I repair pipes for a living.”\n3. “Hurry!”",
+      "a": "line 2",
+      "no": {
+       "line 1": "long-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two climbers.\n1. “My left hand is numb.”\n2. “We are on a mountain, at nine thousand feet, as we planned in May.”\n3. “Take my glove.”",
+      "a": "line 2",
+      "no": {
+       "line 1": "odd-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A girl and her grandfather.\n1. “It is night now, and we are outside.”\n2. “I sold the red goat.”\n3. “You promised not to!”",
+      "a": "line 1",
+      "no": {
+       "line 2": "odd-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A coach at half time.\n1. “Their number nine goes left every time; I have counted.”\n2. “What do we do?”\n3. “This is a soccer match, and we are the team in blue.”",
+      "a": "line 3",
+      "no": {
+       "line 1": "long-line-is-the-dump",
+       "line 2": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A detective and her partner.\n1. “The window was opened from inside.”\n2. “We are looking for the thief, as we have been all week.”\n3. “So he had a key.”",
+      "a": "line 2",
+      "no": {
+       "line 1": "long-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Husband and wife.\n1. “Your mother is at the door.”\n2. “Already?”\n3. “We are married, and have been for eleven years.”",
+      "a": "line 3",
+      "no": {
+       "line 1": "odd-line-is-the-dump",
+       "line 2": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two astronauts.\n1. “The left panel is dead.”\n2. “How long do we have?”\n3. “We are in space, where there is no air.”",
+      "a": "line 3",
+      "no": {
+       "line 1": "odd-line-is-the-dump",
+       "line 2": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A boy and a stranger at the bus stop.\n1. “Is this the bus to the lake?”\n2. “It does not run in winter.”\n3. “You asked me a question just now.”",
+      "a": "line 3",
+      "no": {
+       "line 2": "long-line-is-the-dump",
+       "line 1": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two cooks.\n1. “You and I work in this kitchen.”\n2. “The guests from table six have walked out. All eleven of them.”\n3. “Did they pay?”",
+      "a": "line 1",
+      "no": {
+       "line 2": "long-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A queen and her cook.\n1. “I rule this land from this castle.”\n2. “The salt is gone.”\n3. “Since when?”",
+      "a": "line 1",
+      "no": {
+       "line 2": "odd-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Twins on the phone.\n1. “We were born on the same day, you know.”\n2. “I got the job.”\n3. “When do you start?”",
+      "a": "line 1",
+      "no": {
+       "line 2": "odd-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A sailor and the cook.\n1. “We are at sea, and you are the cook.”\n2. “The storm took the flour and both barrels of beans.”\n3. “What is left?”",
+      "a": "line 1",
+      "no": {
+       "line 2": "long-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two neighbors at the fence.\n1. “Your chimney is smoking on the wrong side.”\n2. “We live next door to each other.”\n3. “Call somebody.”",
+      "a": "line 2",
+      "no": {
+       "line 1": "long-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A judge and a clerk.\n1. “The witness has not come.”\n2. “Try her sister’s number.”\n3. “This is a court, in which cases are heard.”",
+      "a": "line 3",
+      "no": {
+       "line 1": "odd-line-is-the-dump",
+       "line 2": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A father and his daughter in the car.\n1. “I am driving, and you are sitting beside me.”\n2. “The map ends here.”\n3. “Then we ask.”",
+      "a": "line 1",
+      "no": {
+       "line 2": "odd-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A spy and her boss.\n1. “They know the old password. Somebody has sold it, and there are only three of us.”\n2. “You are a spy, and I am your boss.”\n3. “Which three?”",
+      "a": "line 2",
+      "no": {
+       "line 1": "long-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two bakers at four in the morning.\n1. “We bake bread, which people eat.”\n2. “The oven is cold.”\n3. “Who had the late shift?”",
+      "a": "line 1",
+      "no": {
+       "line 2": "odd-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A bride and her best friend.\n1. “I cannot find the ring.”\n2. “Look in your shoe.”\n3. “Today is my wedding, as you know from the invitation.”",
+      "a": "line 3",
+      "no": {
+       "line 1": "odd-line-is-the-dump",
+       "line 2": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A guard and a prisoner.\n1. “Your letter was sent back unopened.”\n2. “You are my guard, and I have been here for two years.”\n3. “I am sorry.”",
+      "a": "line 2",
+      "no": {
+       "line 1": "long-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two musicians backstage.\n1. “A string has snapped.”\n2. “This is our last concert before the summer, as it says on the poster we printed.”\n3. “Play it on three.”",
+      "a": "line 2",
+      "no": {
+       "line 1": "odd-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A man and his dentist.\n1. “I ate a nut on Friday, and since then it hurts when I drink something cold.”\n2. “Open wide.”\n3. “You are my dentist.”",
+      "a": "line 3",
+      "no": {
+       "line 1": "long-line-is-the-dump",
+       "line 2": "odd-line-is-the-dump"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two farmers.\n1. “They have found water under your field, a whole lake of it, says the man from the city.”\n2. “We are farmers.”\n3. “Under mine?”",
+      "a": "line 2",
+      "no": {
+       "line 1": "long-line-is-the-dump",
+       "line 3": "odd-line-is-the-dump"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-it-by-half",
+   "can": "half",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“Hi.”\n“Hi.”\n“How are you?”\n“Fine. And you?”\n“Fine. So, um, I wanted to ask you something.”\n“OK.”\n“It is about the tent.”\n“The tent that I lent you?”\n“Yes, the tent that you lent me in June.”\n“What about it?”\n“It is fine. Mostly.”\n“Mostly?”\n“There was a cow.”",
+      "j": "the owner learns, slowly, that the tent is ruined; the other is afraid to say it"
+     },
+     {
+      "t": "“Good morning, Ms. Lee.”\n“Good morning, Pablo. Please sit down.”\n“Thank you.”\n“It is raining again.”\n“Yes, it is.”\n“I have read your story.”\n“Oh. Good.”\n“It is my story, Pablo.”\n“Pardon?”\n“I wrote it. Eleven years ago.”",
+      "j": "she lets him feel safe, and then he is caught"
+     },
+     {
+      "t": "“Is anybody sitting here?”\n“No.”\n“May I?”\n“Yes, of course.”\n“Thank you.”\n“You are welcome.”\n“Nice weather.”\n“Very nice.”\n“You are wearing my father’s coat.”\n“Pardon?”\n“There is a burn on the left sleeve. I made it.”",
+      "j": "a stranger’s coat turns out to have a history"
+     },
+     {
+      "t": "“Hello?”\n“Hello, it is me.”\n“Who is me?”\n“Me, Sana.”\n“Ah, Sana. Hello.”\n“Hello. Are you at home?”\n“Yes, I am at home.”\n“In the kitchen?”\n“Yes, why?”\n“Go to the window.”\n“Why?”\n“Just go.”\n“Sana. There are forty people in the yard.”",
+      "j": "a surprise; the reader goes to the window together with the listener"
+     }
+    ]
+   },
+   "materials": "the talk, written out; a pen",
+   "setup": "the talk: {t} | its work: {j}",
+   "ask": "read it aloud, with a partner or in two voices | strike everything without which the work is still done; aim for half | careful: a greeting may do something; test it by reading without it | keep the last line | compare: what is faster now? what did the slow start do? | put back at most two lines, and say why | now take a talk of your own from a story and do the same",
+   "watch": [
+    {
+     "see": "only the news is left",
+     "means": "short, but the people are gone",
+     "next": "put back one line in which somebody dodges"
+    },
+    {
+     "see": "nothing can go",
+     "means": "try it",
+     "next": "read it without the first four lines: what do you miss?"
+    },
+    {
+     "see": "says: “but people really talk like that”",
+     "means": "true; a page is not a recording",
+     "next": "keep one “um” where it shows fear"
+    },
+    {
+     "see": "small talk such as the weather stays in",
+     "means": "it can be a way of putting off the bad news",
+     "next": "good, if you can say so"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "news-by-the-way",
+   "can": "quarrel",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "the family has to move by the end of the month",
+      "a": "wants to paint the room",
+      "b": "keeps finding reasons to wait"
+     },
+     {
+      "n": "the two speakers were once a famous pair of acrobats",
+      "a": "wants to change a light bulb",
+      "b": "will not hold the ladder"
+     },
+     {
+      "n": "the village has had no rain for a year",
+      "a": "wants to wash the car",
+      "b": "stands in front of the tap"
+     },
+     {
+      "n": "one of the two has read the other’s diary",
+      "a": "wants help with a letter",
+      "b": "knows a word too many"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "what the reader has to find out: {n} | A {a} | B {b}",
+   "ask": "write a talk of twelve lines at most | nobody says the news straight out to somebody who knows it already | each of the two wants something and does not get it at once | after line four a reader may guess it, by the last line it is clear | add two or three movements: what do their hands do? | cover the names: can you still tell who is speaking? | read it to a partner and ask: what did you find out, and at which line? | alone: underline the line where it becomes clear",
+   "watch": [
+    {
+     "see": "a line begins with “as you know”",
+     "means": "that is for the reader only",
+     "next": "let one of them get it wrong, and the other put it right"
+    },
+    {
+     "see": "both speak alike",
+     "means": "the wants may be clear, but the voices are not",
+     "next": "let one ask only questions, or never finish a sentence"
+    },
+    {
+     "see": "the news never becomes clear",
+     "means": "too well hidden",
+     "next": "give B an object that shows it"
+    },
+    {
+     "see": "the quarrel is about the bulb and really about something else",
+     "means": "that is how talk gets two floors",
+     "next": "do not explain it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a voice tells about a character": "page on dialogue and characterization",
+  "what is meant but not said": "subtext page",
+  "quotation marks and commas": "page on quotation and dialogue mechanics; the dashes between lines here only save space"
+ },
+ "sources": [
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/47.html",
+  "https://www.gutenberg.org/ebooks/514"
+ ],
+ "lines": {
+  "after.i1": "what has changed when the talk is over?",
+  "after.i1.why": "The pool was closed, and the “Oh” admits it.",
+  "after.i2": "what has changed when the talk is over?",
+  "after.i2.why": "“Letters” is the news. Going up and reading them is still to come.",
+  "after.i3": "what has changed when the talk is over?",
+  "after.i3.why": "He asked only about the soup, so he did not ask about her.",
+  "after.i4": "what has changed when the talk is over?",
+  "after.i4.why": "the last word settles the matter",
+  "after.i5": "what has changed when the talk is over?",
+  "after.i5.why": "the last line opens what had not been spoken of",
+  "after.i6": "what has changed when the talk is over?",
+  "after.i6.why": "the third Name says no without saying it",
+  "after.i7": "what has changed when the talk is over?",
+  "after.i7.why": "“Done” accepts the last offer, and that was eight.",
+  "after.i8": "how do things stand when the talk is over?",
+  "after.i8.why": "He denies it, she points at the plate, and then she lets it be.",
+  "after.i9": "what has changed when the talk is over?",
+  "after.i9.why": "the question was about a bone, the answer is about the speech",
+  "after.i10": "what has changed when the talk is over?",
+  "after.i10.why": "three keys, one is far away, and he looks at the other holder",
+  "after.i11": "what has changed when the talk is over?",
+  "after.i11.why": "“Come in” shows that the innkeeper gives way.",
+  "after.i12": "what has changed when the talk is over?",
+  "after.i12.why": "Both of them fed the goats, and now both know it. So hunger did not bring them into the garden.",
+  "after.i13": "what has changed when the talk is over?",
+  "after.i13.why": "that is all she wanted; the salt was there",
+  "after.i14": "what has changed when the talk is over?",
+  "after.i14.why": "“I wrote them” makes him the writer of the play",
+  "after.i15": "how do things stand when the talk is over?",
+  "after.i15.why": "he was about to, and is stopped",
+  "after.i16": "what has changed when the talk is over?",
+  "after.i16.why": "the eyes gave the other way away",
+  "after.i17": "what has changed when the talk is over?",
+  "after.i17.why": "“From the front to the back” is much more than the “only a scratch” he began with.",
+  "after.i18": "how do things stand when the talk is over?",
+  "after.i18.why": "She puts her answer off, and she is willing to wait.",
+  "after.i19": "what has changed when the talk is over?",
+  "after.i19.why": "the armband is Lu’s answer",
+  "after.i20": "how do things stand when the talk is over?",
+  "after.i20.why": "his answer shuts the door",
+  "after.i21": "what has changed when the talk is over?",
+  "after.i21.why": "“She would say it” gives him away: the doctor has not said it.",
+  "after.i22": "what has changed when the talk is over?",
+  "after.i22.why": "“The one under your cup” tells them both where the book is.",
+  "after.i23": "what has changed when the talk is over?",
+  "after.i23.why": "the last two words are the promise",
+  "after.i24": "what has changed when the talk is over?",
+  "after.i24.why": "Mr. Adu has called, so “Fine” no longer helps the child.",
+  "after.i25": "what has changed when the talk is over?",
+  "after.i25.why": "Whoever knows that the dog gets cold easily knows the dog.",
+  "after.i26": "what has changed when the talk is over?",
+  "after.i26.why": "First it was to be after supper, and now it is after breakfast.",
+  "after.i27": "what has changed when the talk is over?",
+  "after.i27.why": "“This morning” is the news: he was alive then.",
+  "after.i28": "what has changed when the talk is over?",
+  "after.i28.why": "No mouse carries off a board, so the thief must be bigger.",
+  "after.i29": "what has changed when the talk is over?",
+  "after.i29.why": "he does not sign blindly",
+  "after.i30": "what has changed when the talk is over?",
+  "after.i30.why": "the foot was only a way to get his attention",
+  "after.i31": "what has changed when the talk is over?",
+  "after.i31.why": "“Tomorrow at five” is a time to try out, not yet a yes.",
+  "after.i32": "what has changed when the talk is over?",
+  "after.i32.why": "he usually wants something; this time he does not",
+  "dump.i1": "which line tells the listener only what the listener already knows?",
+  "dump.i1.why": "her sister cannot have missed that",
+  "dump.i2": "which line tells the listener only what the listener already knows?",
+  "dump.i2.why": "the captain knows his ship and its course",
+  "dump.i3": "which line tells the listener only what the listener already knows?",
+  "dump.i3.why": "nobody tells a boy his own name",
+  "dump.i4": "which line tells the listener only what the listener already knows?",
+  "dump.i4.why": "the guard is news; that they are thieves is not",
+  "dump.i5": "which line tells the listener only what the listener already knows?",
+  "dump.i5.why": "the patient has come to see the doctor; the pain is news to the doctor",
+  "dump.i6": "which line tells the listener only what the listener already knows?",
+  "dump.i6.why": "both were there; the sign is the news",
+  "dump.i7": "which line tells the listener only what the listener already knows?",
+  "dump.i7.why": "the brother knows his own family",
+  "dump.i8": "which line tells the listener only what the listener already knows?",
+  "dump.i8.why": "both know what they teach",
+  "dump.i9": "which line tells the listener only what the listener already knows?",
+  "dump.i9.why": "that is why she calls; the ceiling is news to him",
+  "dump.i10": "which line tells the listener only what the listener already knows?",
+  "dump.i10.why": "both planned it, and both are there",
+  "dump.i11": "which line tells the listener only what the listener already knows?",
+  "dump.i11.why": "they both see that it is night",
+  "dump.i12": "which line tells the listener only what the listener already knows?",
+  "dump.i12.why": "the team knows its own shirts",
+  "dump.i13": "which line tells the listener only what the listener already knows?",
+  "dump.i13.why": "the partner has been there all week",
+  "dump.i14": "which line tells the listener only what the listener already knows?",
+  "dump.i14.why": "Both of them know that they are married. Your mother at the door is the news.",
+  "dump.i15": "which line tells the listener only what the listener already knows?",
+  "dump.i15.why": "nobody has to tell an astronaut that",
+  "dump.i16": "which line tells the listener only what the listener already knows?",
+  "dump.i16.why": "the boy knows that he asked; that the bus does not run is news",
+  "dump.i17": "which line tells the listener only what the listener already knows?",
+  "dump.i17.why": "the eleven guests are news, the kitchen is not",
+  "dump.i18": "which line tells the listener only what the listener already knows?",
+  "dump.i18.why": "the cook knows who the queen is",
+  "dump.i19": "which line tells the listener only what the listener already knows?",
+  "dump.i19.why": "twins know such a thing about each other",
+  "dump.i20": "which line tells the listener only what the listener already knows?",
+  "dump.i20.why": "the cook knows where he is and what he does; the lost flour is news",
+  "dump.i21": "which line tells the listener only what the listener already knows?",
+  "dump.i21.why": "they are standing at the fence between them",
+  "dump.i22": "which line tells the listener only what the listener already knows?",
+  "dump.i22.why": "the clerk works there and knows it",
+  "dump.i23": "which line tells the listener only what the listener already knows?",
+  "dump.i23.why": "she can see that for herself",
+  "dump.i24": "which line tells the listener only what the listener already knows?",
+  "dump.i24.why": "the password is news; the job is not",
+  "dump.i25": "which line tells the listener only what the listener already knows?",
+  "dump.i25.why": "a baker does not need to hear it",
+  "dump.i26": "which line tells the listener only what the listener already knows?",
+  "dump.i26.why": "the friend is there because of it",
+  "dump.i27": "which line tells the listener only what the listener already knows?",
+  "dump.i27.why": "the letter is news to him; the two years are not news to the guard",
+  "dump.i28": "which line tells the listener only what the listener already knows?",
+  "dump.i28.why": "they printed the poster themselves",
+  "dump.i29": "which line tells the listener only what the listener already knows?",
+  "dump.i29.why": "here the longest line is the news",
+  "dump.i30": "which line tells the listener only what the listener already knows?",
+  "dump.i30.why": "the lake is news to the owner; the trade is not"
+ }
+}

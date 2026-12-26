@@ -1,0 +1,133 @@
+{
+ "title": "Checking an oven",
+ "intro": "You are learning how to find out whether an oven runs hot or cool, and what to do about it.",
+ "errors": {
+  "turns-it-the-wrong-way": {
+   "means": "You may add when it should be less.",
+   "next": "Tell yourself: too hot, so the dial goes down."
+  },
+  "goes-by-one-reading": {
+   "means": "You may not know that ovens swing.",
+   "next": "Ask yourself: what did it show five minutes later?"
+  },
+  "blames-the-oven-for-spots": {
+   "means": "You may think the oven has one temperature.",
+   "next": "Ask yourself: is all of it too dark, or only one side?"
+  },
+  "blames-the-spots-for-the-dial": {
+   "means": "You may look at one tray only.",
+   "next": "Ask yourself: is it the same everywhere on the tray?"
+  },
+  "doubts-a-good-oven": {
+   "means": "You may expect one steady number.",
+   "next": "Take the middle of the readings."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "read-the-log": {
+   "title": "Read the log",
+   "about": "This checks that you can find the middle of several readings and correct the dial."
+  },
+  "dial-spot-or-cook": {
+   "title": "Dial, spot or cook?",
+   "about": "This checks that you can tell a wrong dial from a hot spot or a slip by the cook."
+  },
+  "correct-the-dial": {
+   "title": "Correct the dial",
+   "materials": "Paper and a pencil",
+   "setup": "A grown-up measured, and you calculate:\n{log}",
+   "say": "Add the readings and divide by how many there are. How far is that from the dial, and which way? What should the dial show for the recipe? Does this correction hold at 450°F (232°C) too? How could you find out? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you moved the dial against the error:",
+     "means": "Too cool: dial up. Too hot: dial down.",
+     "next": "Check by adding: dial plus error gives the wish."
+    },
+    {
+     "see": "If you used the first reading only:",
+     "means": "Ovens swing.",
+     "next": "Do the sum with all four, and see how far off one alone would be."
+    },
+    {
+     "see": "If you doubt that it holds at 450°F:",
+     "means": "Good: an oven may be off by another amount up there.",
+     "next": "A second log at 450°F answers it."
+    },
+    {
+     "see": "If the last case confused you:",
+     "means": "A swing is normal.",
+     "next": "Correct only when the middle is off."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "dial 350°F; readings 330, 320, 330, 320; recipe 375°F": "Dial 350°F.\nReadings 330, 320, 330, 320.\nRecipe 375°F.",
+    "middle 325, 25 too cool; set 400°F": "Middle 325, 25 too cool.\nSet 400°F.",
+    "dial 350°F; readings 380, 370, 385, 365; recipe 325°F": "Dial 350°F.\nReadings 380, 370, 385, 365.\nRecipe 325°F.",
+    "middle 375, 25 too hot; set 300°F": "Middle 375, 25 too hot.\nSet 300°F.",
+    "dial 180°C; readings 170, 160, 170, 160; recipe 200°C": "Dial 180°C.\nReadings 170, 160, 170, 160.\nRecipe 200°C.",
+    "middle 165, 15 too cool; set 215°C": "Middle 165, 15 too cool.\nSet 215°C.",
+    "dial 400°F; readings 390, 410, 395, 405; recipe 400°F": "Dial 400°F.\nReadings 390, 410, 395, 405.\nRecipe 400°F.",
+    "middle 400: nothing to correct; it only swings": "Middle 400: nothing to correct.\nIt only swings."
+   }
+  },
+  "map-of-the-oven": {
+   "title": "Map of the oven",
+   "materials": "Paper and two colors",
+   "setup": "A baker reports:\n{rep}",
+   "say": "Draw the oven from above and color it. Is it a spot, or is the whole oven off? How can you tell? What will the baker do next time? Which test would show whether you are right? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your plan fits your map:",
+     "means": "That is what the map is for.",
+     "next": "Write it on a card for the oven door."
+    },
+    {
+     "see": "If you corrected the dial for a spot:",
+     "means": "Then the good places go wrong too.",
+     "next": "Turn the tray first."
+    },
+    {
+     "see": "If you cannot tell spot from dial:",
+     "means": "Look at the evenness: all alike means dial.",
+     "next": "Compare the third report with the first."
+    },
+    {
+     "see": "If you would like to do the toast test:",
+     "means": "A hot oven and hot trays.",
+     "next": "Ask a grown-up to do it, and color the map from the slices."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "nine slices of toast in three rows: back row dark, middle row golden, front row pale": "Nine slices of toast in three rows: back row dark, middle row golden, front row pale.",
+    "hot in the back; turn the tray halfway; the dial may be right": "Hot in the back.\nTurn the tray halfway.\nThe dial may be right.",
+    "heat gathers at top and bottom; one tray in the middle, or swap them halfway": "Heat gathers at top and bottom.\nOne tray in the middle, or swap them halfway.",
+    "no spot: it runs hot; measure and set the dial lower": "No spot: it runs hot.\nMeasure and set the dial lower.",
+    "hotter on one side; turn it halfway, but not before it has set": "Hotter on one side.\nTurn it halfway, but not before it has set."
+   }
+  }
+ },
+ "lines": {
+  "log": "The dial is at 350°F (177°C). A thermometer on the middle rack is read every 10 minutes, after the oven is fully hot. What do you conclude? Tap one. Then tap the check mark.",
+  "cause": "The baked food tells a story. What is the likeliest cause? Tap one. Then tap the check mark.",
+  "log.r": "The readings swing around 350°F, and their middle is within about 10 degrees of it.",
+  "log.h": "The middle of the readings is well above 350°F.",
+  "log.c": "The middle of the readings is well below 350°F.",
+  "log.w1": "One reading is 350, but the middle of all four is 375.",
+  "log.w2": "One reading is 350, but the middle of all four is 375.",
+  "log.w3": "One reading is 350, but the middle of all four is 325.",
+  "log.w4": "One reading is 350, but the middle of all four is 325.",
+  "cause.d": "Everything on every tray and every rack is too dark or too pale at the recipe’s time.",
+  "cause.p": "One side, one corner or one rack differs from the rest.",
+  "cause.k": "The oven is fine. The start, the door, the pan or the amount was different.",
+  "cause.w1": "Many ovens beep before walls and racks are hot.",
+  "cause.w2": "A dark pan takes up more heat.",
+  "cause.w3": "The foil kept the hot air from moving.",
+  "cause.w4": "The recipe meant Celsius. 180°C is about 355°F."
+ }
+}

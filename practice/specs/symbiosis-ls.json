@@ -1,0 +1,905 @@
+{
+ "topic": "symbiosis-ls",
+ "learner": "self",
+ "understand": {
+  "what": "symbiosis: two kinds live in close touch for a long time; the word says nothing about who gains",
+  "kinds": "mutualism: both gain (+ +); commensalism: one gains, the other feels next to nothing (+ 0); parasitism: one gains, the other is harmed (+ -)",
+  "test": "ask it twice, once for each partner: what changes for this one if the other is gone?",
+  "not": "a quick meeting, such as a hunt or a visit of a bee, is not symbiosis in the strict sense; some books count flower and bee all the same",
+  "gray": "the sign can change with time and place, and + 0 is hard to prove",
+  "no-plan": "no partner is kind or mean; what each does helped its own young"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "finds the sign for each partner"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "decides from notes what kind of partnership it is, what would change it, and where an argument breaks"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "works out both signs from notes and says how sure each one is"
+  },
+  "flip": {
+   "claim": "transfer",
+   "does": "tells how the same pair can move from one sign to another"
+  }
+ },
+ "errors": {
+  "thinks-symbiosis-is-friendship": {
+   "looks": "gives both a gain where one is harmed",
+   "suggests": "often hears symbiosis for good teamwork",
+   "next": "ask the second partner: better or worse off?"
+  },
+  "overlooks-the-second-gain": {
+   "looks": "sees a gain for one side only",
+   "suggests": "may stop after the first partner",
+   "next": "ask: what does the other one get?"
+  },
+  "overlooks-the-harm": {
+   "looks": "calls a harmed host untouched",
+   "suggests": "small harm is easy to miss",
+   "next": "ask: what does the host lose?"
+  },
+  "thinks-using-is-harming": {
+   "looks": "calls it harm because one uses the other",
+   "suggests": "using sounds like taking",
+   "next": "ask: what exactly does the other lose?"
+  },
+  "takes-a-meal-for-symbiosis": {
+   "looks": "calls a hunt a parasite or a partnership",
+   "suggests": "one gains, one is harmed, as with parasites",
+   "next": "ask: do they live together for long?"
+  },
+  "thinks-animals-make-a-plan": {
+   "looks": "says that they agreed on it or want to help",
+   "suggests": "it looks like a deal",
+   "next": "ask: how does it help its own young?"
+  },
+  "claims-more-than-was-seen": {
+   "looks": "says more than the notes show",
+   "suggests": "the story sounds good",
+   "next": "ask: what was counted or measured?"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "plus-zero-or-minus",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "sign",
+    "groups": {
+     "pp": "mutualism: both gain",
+     "po": "commensalism: one gains, the other hardly notices",
+     "pm": "parasitism: one gains, the other is harmed"
+    },
+    "items": [
+     {
+      "t": "A clownfish hides among stinging tentacles and chases off fish that bite them.",
+      "g": "pp",
+      "e": {
+       "po": "overlooks-the-second-gain",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Algae live inside a coral, feed it sugar and get shelter.",
+      "g": "pp",
+      "e": {
+       "po": "overlooks-the-second-gain",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A termite eats wood, and tiny creatures in its gut break it down.",
+      "g": "pp",
+      "e": {
+       "po": "overlooks-the-second-gain",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A lichen: the fungus holds water, the alga makes sugar.",
+      "g": "pp",
+      "e": {
+       "po": "overlooks-the-second-gain",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Root bacteria give clover nitrogen, and clover gives them sugar.",
+      "g": "pp",
+      "e": {
+       "po": "overlooks-the-second-gain",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Ants guard a thorn tree that gives them nectar and hollow thorns.",
+      "g": "pp",
+      "e": {
+       "po": "overlooks-the-second-gain",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A small fish picks parasites off a large one.",
+      "g": "pp",
+      "e": {
+       "po": "overlooks-the-second-gain",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Fungus threads bring water to a tree root and get sugar.",
+      "g": "pp",
+      "e": {
+       "po": "overlooks-the-second-gain",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Ants protect aphids and drink the sweet drops they leave.",
+      "g": "pp",
+      "e": {
+       "po": "overlooks-the-second-gain",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A wasp grows up in a fig and carries its pollen to the next.",
+      "g": "pp",
+      "e": {
+       "po": "overlooks-the-second-gain",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Bacteria in your gut make vitamin K and live on your leftovers.",
+      "g": "pp",
+      "e": {
+       "po": "overlooks-the-second-gain",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "An orchid sits high on a branch for light and takes nothing from it.",
+      "g": "po",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A bird builds its nest in the fork of an oak.",
+      "g": "po",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A tiny crab lives in the long tube that a sea worm has built.",
+      "g": "po",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "White egrets walk behind cattle and catch the insects they stir up.",
+      "g": "po",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Moss grows on the bark of an old tree, and only on the outside.",
+      "g": "po",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A fern grows in the fork of a tall tree, in old leaves that gathered there.",
+      "g": "po",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A spider uses a tall grass stem to hang its web.",
+      "g": "po",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Mites ride on a beetle to fresh dung and get off there.",
+      "g": "po",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "An owl moves into a hole that a woodpecker has left.",
+      "g": "po",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Barn swallows nest under a roof above calm horses.",
+      "g": "po",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Seeds with hooks travel in the fur of a fox and drop off.",
+      "g": "po",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "pm": "thinks-using-is-harming"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A tick drinks blood from a dog.",
+      "g": "pm",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "po": "overlooks-the-harm"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A tapeworm lives in a cow and takes up its food.",
+      "g": "pm",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "po": "overlooks-the-harm"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Fleas live in the fur of a cat.",
+      "g": "pm",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "po": "overlooks-the-harm"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Mistletoe pushes into a branch and takes water and minerals.",
+      "g": "pm",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "po": "overlooks-the-harm"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A cuckoo chick is fed by small birds whose own eggs it threw out.",
+      "g": "pm",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "po": "overlooks-the-harm"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A fungus grows between toes and makes the skin crack.",
+      "g": "pm",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "po": "overlooks-the-harm"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Lice live on the feathers of a hen and chew them.",
+      "g": "pm",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "po": "overlooks-the-harm"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "An orange vine without leaves sucks sap from clover.",
+      "g": "pm",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "po": "overlooks-the-harm"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Malaria parasites grow inside red blood cells.",
+      "g": "pm",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "po": "overlooks-the-harm"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A worm lives in the gut of a fish, and the fish stays thin.",
+      "g": "pm",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "po": "overlooks-the-harm"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Wasp larvae grow inside a living caterpillar.",
+      "g": "pm",
+      "e": {
+       "pp": "thinks-symbiosis-is-friendship",
+       "po": "overlooks-the-harm"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-notes-on-two-partners",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "pairs",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Lena says: “It is symbiosis, so both must gain.”",
+      "a": "tick and dog",
+      "no": {
+       "coral and algae": "thinks-symbiosis-is-friendship",
+       "clover and root bacteria": "thinks-symbiosis-is-friendship"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A fox catches a hare and eats it.",
+      "a": "They do not live together.",
+      "no": {
+       "The hare gains from it too.": "thinks-symbiosis-is-friendship",
+       "The fox is not harmed.": "takes-a-meal-for-symbiosis"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Cleaner fish are taken away from a reef. After some months the large fish have many more parasites.",
+      "a": "Large fish did gain.",
+      "no": {
+       "Large fish lost nothing.": "overlooks-the-second-gain",
+       "The cleaners had brought them.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An orchid sits on a branch. So many orchids grow there that the branch breaks.",
+      "a": "a minus",
+      "no": {
+       "a plus": "thinks-symbiosis-is-friendship",
+       "still a zero": "overlooks-the-harm"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Most parasites do not kill quickly.",
+      "a": "A dead host feeds nobody.",
+      "no": {
+       "They feel sorry for it.": "thinks-animals-make-a-plan",
+       "Their hosts always heal in time.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Some parasites do kill their host, for example when they have already moved on to the next one.",
+      "a": "“Never kills” is too strong.",
+      "no": {
+       "They are not parasites.": "claims-more-than-was-seen",
+       "They wanted revenge.": "thinks-animals-make-a-plan"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Warm water makes corals lose their algae. The corals turn white. Many starve.",
+      "a": "The algae were feeding them.",
+      "no": {
+       "The algae were parasites.": "thinks-using-is-harming",
+       "Corals feed on warm water.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Omar: 1 The bird sits on the ox and eats ticks. 2 It also pecks at wounds and drinks blood. 3 So it is only a helper.",
+      "a": "step 3",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 2": "overlooks-the-harm"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two fields of clover: one with its root bacteria, one without. Soil is poor. Clover with them grows twice as tall.",
+      "a": "clover with and without them",
+      "no": {
+       "poor soil and rich soil": "claims-more-than-was-seen",
+       "two kinds of clover": "claims-more-than-was-seen"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The same test in rich soil: both fields grow alike.",
+      "a": "Clover needs the help less.",
+      "no": {
+       "The bacteria became kind.": "thinks-animals-make-a-plan",
+       "The bacteria never help.": "claims-more-than-was-seen"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A note says: “The whale does not seem to mind the barnacles.”",
+      "a": "Not very; nobody measured.",
+      "no": {
+       "Quite sure; it looked calm.": "claims-more-than-was-seen",
+       "Quite sure; whales are big.": "claims-more-than-was-seen"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A plant has green leaves and also taps a tree for water.",
+      "a": "Yes, the tree loses water.",
+      "no": {
+       "No, green plants cannot be.": "overlooks-the-harm",
+       "No, it makes sugar itself.": "overlooks-the-harm"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ants on a thorn tree bite a goat that nibbles on it.",
+      "a": "It guards their own home.",
+      "no": {
+       "They love the tree.": "thinks-animals-make-a-plan",
+       "The tree gave an order.": "thinks-animals-make-a-plan"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ants are taken off some thorn trees. Those trees lose more leaves to insects than the others.",
+      "a": "protection",
+      "no": {
+       "water": "picks-an-odd-reason",
+       "nothing": "overlooks-the-second-gain"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Goats and elephants are fenced out for ten years. The tree makes less nectar, and the ants move out.",
+      "a": "The gain needs an enemy.",
+      "no": {
+       "Ants had harmed the tree.": "thinks-using-is-harming",
+       "Nectar harms the ants.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A mushroom threads itself around a root. The root gets water, the fungus sugar.",
+      "a": "+ +",
+      "no": {
+       "+ 0": "overlooks-the-second-gain",
+       "+ -": "thinks-using-is-harming"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A worm lives in a sheep. The sheep eats more than others but stays thin.",
+      "a": "+ -",
+      "no": {
+       "+ 0": "overlooks-the-harm",
+       "+ +": "thinks-symbiosis-is-friendship"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A barnacle on a stone.",
+      "a": "A stone is not alive.",
+      "no": {
+       "The stone is harmed.": "thinks-using-is-harming",
+       "The stone gains cover.": "overlooks-the-second-gain"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two robins feed their young together.",
+      "a": "Both are of one kind.",
+      "no": {
+       "Only one of them gains.": "overlooks-the-second-gain",
+       "They do not live closely.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A bee visits a flower for five seconds and leaves with nectar and pollen.",
+      "a": "Both gain from the visit.",
+      "no": {
+       "The flower is harmed.": "thinks-using-is-harming",
+       "The bee gains nothing.": "overlooks-the-second-gain"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Medicine kills most bacteria in a gut. For a while the person has trouble with digestion.",
+      "a": "Some of them had helped.",
+      "no": {
+       "All bacteria are harmful.": "thinks-using-is-harming",
+       "Bacteria never touch the food.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A fig wasp vanishes from a valley. The fig trees stay healthy.",
+      "a": "ripe seeds",
+      "no": {
+       "green leaves": "picks-an-odd-reason",
+       "nothing at all": "overlooks-the-second-gain"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“The alga in a lichen is a prisoner, because it could live alone and the fungus could not.”",
+      "a": "One needs it more.",
+      "no": {
+       "Both need it equally.": "thinks-symbiosis-is-friendship",
+       "The fungus gains nothing.": "overlooks-the-second-gain"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A louse lives on one kind of parrot only. The last parrot dies.",
+      "a": "It dies out as well.",
+      "no": {
+       "It moves to any other bird.": "picks-an-odd-reason",
+       "It was never a parasite.": "claims-more-than-was-seen"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Crabs carry sea anemones on their shells. Octopuses avoid such crabs, and the anemones get scraps.",
+      "a": "crab and anemone",
+      "no": {
+       "only the crab": "overlooks-the-second-gain",
+       "only the anemone": "overlooks-the-second-gain"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“They help each other because they are friends.”",
+      "a": "Each gains for its own young.",
+      "no": {
+       "They signed an agreement.": "thinks-animals-make-a-plan",
+       "They are too kind to fight.": "thinks-animals-make-a-plan"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Remoras hold on to a shark. In one study they also ate small parasites off its skin.",
+      "a": "a small plus",
+      "no": {
+       "a large minus": "thinks-using-is-harming",
+       "no sign at all": "claims-more-than-was-seen"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Ada finds green dots inside a pond animal.",
+      "a": "what each does for the other",
+      "no": {
+       "how many dots there are in it": "picks-an-odd-reason",
+       "whether they are old friends": "thinks-animals-make-a-plan"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Tariq writes: “+ 0 means that the second partner loses a little.”",
+      "a": "0 means no known effect.",
+      "no": {
+       "0 means it loses a lot.": "overlooks-the-harm",
+       "0 means that it dies.": "overlooks-the-harm"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Head lice are found in a class.",
+      "a": "Anybody can get them.",
+      "no": {
+       "Only dirty hair gets them.": "claims-more-than-was-seen",
+       "They help the hair.": "thinks-symbiosis-is-friendship"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask-both-partners",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a shrimp and a fish share one burrow",
+      "n": "the shrimp digs and keeps the burrow open; it sees badly; the fish stands at the door and darts in when danger comes, and then the shrimp stays in too",
+      "s": "fish +, shrimp +"
+     },
+     {
+      "p": "a small slim fish hides inside a sea cucumber",
+      "n": "by day the fish slips into the back end of the sea cucumber; at night it goes out to feed; most sea cucumbers show no wounds; some kinds of this fish nibble at their host",
+      "s": "fish +, sea cucumber 0, or - where it nibbles"
+     },
+     {
+      "p": "a yellow vine on nettles",
+      "n": "the vine has no green leaves; its small pegs grow into the stems of the nettles; nettles under it are shorter and make fewer seeds",
+      "s": "vine +, nettles -"
+     },
+     {
+      "p": "a honeyguide bird and people in parts of Africa",
+      "n": "the bird calls and flies ahead to wild bee nests; people open the nest and take honey; the bird eats the wax that is left",
+      "s": "both +; since they meet only for a while, not all would call it symbiosis"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the pair: {p} | notes: {n}",
+   "ask": "write two lines: with the partner this one gets ... , and it pays ... ; one line for each | give each a sign: +, 0 or - | give each sign a mark for how sure you are, from 1 to 5, and say what made you take away points | compare: {s} | plan a test: take one partner away, and count or measure what? name one thing that must stay the same",
+   "watch": [
+    {
+     "see": "you wrote a sign for one side only",
+     "means": "that means you stopped halfway",
+     "next": "next, tell the story again as the other partner"
+    },
+    {
+     "see": "you gave a 0 with 5 points",
+     "means": "that means you trust a calm look",
+     "next": "next, ask who measured it"
+    },
+    {
+     "see": "you wrote: it wants to help",
+     "means": "that means you gave it a plan",
+     "next": "next, say what its own young get from it"
+    },
+    {
+     "see": "your sign differs from ours, with a good reason from the notes",
+     "means": "that means it may be a gray case",
+     "next": "next, write down what new fact would settle it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "when-the-sign-flips",
+   "can": "flip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "ants and a tree that feeds them; leaf eaters are common",
+      "c": "the leaf eaters are gone for twenty years",
+      "h": "the guard is not needed, but the food still costs the tree sugar"
+     },
+     {
+      "p": "one orchid on a strong branch",
+      "c": "there are three hundred of them, full of rain water",
+      "h": "weight and shade begin to matter"
+     },
+     {
+      "p": "bacteria that live on healthy skin and do no harm",
+      "c": "some get into a deep cut",
+      "h": "in the wrong place a harmless guest can make a person ill"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the pair: {p}",
+   "ask": "write the two signs as things stand | now something changes: {c} | write the signs again; a hint: {h} | draw it as a line with - on the left, 0 in the middle and + on the right, and move a dot for each partner | write a rule in one sentence: the sign belongs not only to the pair, but also to ... | find an example of your own, from nature, not from people you know",
+   "watch": [
+    {
+     "see": "your dots do not move",
+     "means": "that means you look at the pair only",
+     "next": "next, ask what the change does to the cost"
+    },
+    {
+     "see": "your sentence ends with: the place, the time or the number",
+     "means": "that means you have the rule",
+     "next": "next, tell it to somebody with your own example"
+    },
+    {
+     "see": "both dots move to the right each time",
+     "means": "that means you hope for a good end",
+     "next": "next, look for the partner that pays"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "bees and flowers": "in the page as an example of both gaining, with the note that a visit is short; not scored as symbiosis",
+  "whale barnacles": "not scored: slowed swimming is likely but was hardly measured",
+  "oxpeckers": "used only in a question about evidence"
+ },
+ "jobs": {
+  "where does it fail": "ask game: when the sign changes",
+  "find the error": "ask game: worked answers",
+  "new use": "card ask-both-partners with unknown pairs"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Symbiosis (opened: meaning, kinds, clownfish, whale barnacles, corals, lichens)",
+  "https://openstax.org/books/biology-2e/pages/45-6-community-ecology (opened: termites, lichens, nests, tapeworm, malaria)",
+  "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems (opened: corals and algae)",
+  "https://en.wikipedia.org/wiki/Mistletoe (opened: takes water and minerals, most make some sugar of their own)",
+  "https://en.wikipedia.org/wiki/Oxpecker (opened: helper or parasite is debated)",
+  "from memory: figs and fig wasps, ants and acacias, aphids and ants, clover and root bacteria, cleaner fish, cuckoos, dodder, fleas, lice, remoras, orchids on branches, cattle egrets, pearlfish"
+ ],
+ "lines": {
+  "sign": "what is it for the two partners?",
+  "sign.pp": "each is better off with the other",
+  "sign.po": "one is better off, and no real cost or gain is known for the other",
+  "sign.pm": "one lives at the cost of the other",
+  "sign.w1": "shelter for one, protection for the other",
+  "sign.w2": "food for the coral, a home for the algae",
+  "sign.w3": "alone, neither could live on wood",
+  "sign.w4": "water and shelter for one, sugar for the other",
+  "sign.w5": "each hands over what the other cannot make",
+  "sign.w6": "room and food against a guard",
+  "sign.w7": "one gets a meal, one gets rid of pests",
+  "sign.w8": "most land plants live like this",
+  "sign.w9": "sweet food against protection",
+  "sign.w10": "the fig cannot make seeds without its wasp",
+  "sign.w11": "vitamins for you, warmth and food for them",
+  "sign.w12": "light for one; the branch hardly notices",
+  "sign.w13": "a safe place for one, no known cost for the oak",
+  "sign.w14": "The crab gets a safe tunnel, and the worm seems to lose nothing.",
+  "sign.w15": "more insects for the bird, nothing lost for the cow",
+  "sign.w16": "a place in the damp; the bark stays whole",
+  "sign.w17": "The fern gets a place in the light, and the tree loses nothing.",
+  "sign.w18": "a pole for one, no loss for the stem",
+  "sign.w19": "a free ride, and the beetle flies on as before",
+  "sign.w20": "a home for one; the first owner is gone",
+  "sign.w21": "dry room for one, nothing for the horse",
+  "sign.w22": "a ride for the seed; the fox hardly feels it",
+  "sign.w23": "blood is lost, and the bite may carry illness",
+  "sign.w24": "the cow eats, and the worm is fed",
+  "sign.w25": "bites, itching and lost blood",
+  "sign.w26": "it makes sugar of its own, but the tree pays for the water",
+  "sign.w27": "the foster parents lose their young",
+  "sign.w28": "athlete's foot: food for one, sore skin for the other",
+  "sign.w29": "the coat gets thin, and the hen scratches",
+  "sign.w30": "dodder: it lives on the sugar of others",
+  "sign.w31": "the cells burst, and the person falls ill",
+  "sign.w32": "staying thin is the cost",
+  "sign.w33": "they end by killing it, as few parasites do",
+  "pairs.i1": "Which pair shows that she is wrong?",
+  "pairs.i1.why": "the word only says: living closely together",
+  "pairs.i2": "Why is this not called parasitism?",
+  "pairs.i2.why": "a parasite stays on or in its host; the hunt is over in a minute",
+  "pairs.i3": "What does this show?",
+  "pairs.i3.why": "taking one partner away shows what it did for the other",
+  "pairs.i4": "What has the 0 turned into?",
+  "pairs.i4.why": "the sign can change with numbers",
+  "pairs.i5": "Which reason fits best?",
+  "pairs.i5.why": "those that kept a living host had more time to spread their young",
+  "pairs.i6": "What follows?",
+  "pairs.i6.why": "what counts is whether enough young reach a new host",
+  "pairs.i7": "What does that show?",
+  "pairs.i7.why": "with the algae goes most of the food; corals can recover if the heat ends soon",
+  "pairs.i8": "Which step does not fit the notes?",
+  "pairs.i8.why": "oxpeckers do both; scientists still argue whether the ox gains or loses in the end",
+  "pairs.i9": "What did the test compare?",
+  "pairs.i9.why": "only one thing differed, so it is a fair test of the partner",
+  "pairs.i10": "What has changed?",
+  "pairs.i10.why": "where nitrogen is plentiful, the sugar for the bacteria buys little",
+  "pairs.i11": "How sure is the zero?",
+  "pairs.i11.why": "no complaint is not the same as no cost; heavy barnacles may slow a whale",
+  "pairs.i12": "Is it a parasite?",
+  "pairs.i12.why": "mistletoe does both; making some food does not undo the taking",
+  "pairs.i13": "Why do the ants do that?",
+  "pairs.i13.why": "ants that defended the place kept food and room for their own young",
+  "pairs.i14": "What did the ants give the tree?",
+  "pairs.i14.why": "with the guards gone, the leaves are eaten",
+  "pairs.i15": "What does that tell us?",
+  "pairs.i15.why": "without leaf eaters the guard is worth less; the partnership hangs on its surroundings",
+  "pairs.i16": "What would you write?",
+  "pairs.i16.why": "both get what they lack",
+  "pairs.i17": "What would you write?",
+  "pairs.i17.why": "food goes to the worm",
+  "pairs.i18": "Why is this no symbiosis at all?",
+  "pairs.i18.why": "it takes two living kinds",
+  "pairs.i19": "Why is this no symbiosis?",
+  "pairs.i19.why": "symbiosis is between different kinds",
+  "pairs.i20": "What is beyond dispute?",
+  "pairs.i20.why": "books differ on whether such short visits count as symbiosis; that both gain is clear",
+  "pairs.i21": "What does that hint at?",
+  "pairs.i21.why": "it is a hint, not a proof; the medicine can also act by itself",
+  "pairs.i22": "What will the trees lack?",
+  "pairs.i22.why": "only the wasp carries its pollen",
+  "pairs.i23": "What does the first half of the notes show?",
+  "pairs.i23.why": "many algae of lichens can live alone, the fungus as a rule cannot; prisoner is a picture, not a finding",
+  "pairs.i24": "What happens to that louse?",
+  "pairs.i24.why": "a host is a world; when it is gone, so is all that lives only there",
+  "pairs.i25": "Who gains?",
+  "pairs.i25.why": "protection for one, rides and food for the other",
+  "pairs.i26": "What is a better sentence?",
+  "pairs.i26.why": "those whose ways fitted a partner had more young; that is all it takes",
+  "pairs.i27": "What might the 0 of the shark become?",
+  "pairs.i27.why": "new facts can move a pair to another group",
+  "pairs.i28": "What must she find out before calling it + +?",
+  "pairs.i28.why": "living inside is only the closeness; the signs need proof",
+  "pairs.i29": "What should he correct?",
+  "pairs.i29.why": "a small loss would already be a minus",
+  "pairs.i30": "Which sentence is true?",
+  "pairs.i30.why": "they walk from hair to hair and do not care how clean it is; nobody has to be ashamed"
+ }
+}

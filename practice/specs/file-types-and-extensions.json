@@ -1,0 +1,869 @@
+{
+ "topic": "file-types-and-extensions",
+ "learner": "self",
+ "understand": {
+  "label": "the extension, the part after the last dot, is a label: it tells people and programs what to expect",
+  "inside": "the format is how the data are ordered inside; a new label does not change it",
+  "convert": "to convert, a program reads the old format and writes a new file; something can be lost",
+  "last": "only the last extension counts: photo.jpg.exe is a program",
+  "choose": "choose by use: to edit, to print, to send, to calculate"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "says what a file most likely is from its name"
+  },
+  "label": {
+   "claim": "explain",
+   "does": "tells renaming from converting"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a format for a use and says what gets lost"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "finds out why a file does not open"
+  }
+ },
+ "errors": {
+  "mixes-the-kinds": {
+   "looks": "puts it with another kind of file",
+   "suggests": "there are many extensions; nobody knows them all",
+   "next": "learn five that you meet often, and look up the others"
+  },
+  "reads-the-first-ending": {
+   "looks": "goes by the first ending or by a word in the name",
+   "suggests": "the name was made so that you do",
+   "next": "cover all before the last dot"
+  },
+  "renaming-converts": {
+   "looks": "thinks a new extension makes a new kind of file",
+   "suggests": "on the screen the picture beside the name does change",
+   "next": "ask: who has rewritten the data?"
+  },
+  "thinks-it-is-destroyed": {
+   "looks": "thinks a wrong label destroys the content",
+   "suggests": "it no longer opens, and looks broken",
+   "next": "put the old extension back"
+  },
+  "forgets-the-loss": {
+   "looks": "does not see what conversion loses",
+   "suggests": "the new file looks the same at first",
+   "next": "ask: what can you no longer do with it?"
+  },
+  "any-format-will-do": {
+   "looks": "chooses by habit",
+   "suggests": "each format is made for a use",
+   "next": "ask: what will the other person do with it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-most-likely",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "t": "text, page or table",
+     "m": "picture, sound or film",
+     "r": "it runs or installs a program",
+     "z": "a bundle: other files inside"
+    },
+    "items": [
+     {
+      "t": "essay.docx",
+      "g": "t",
+      "e": {
+       "m": "mixes-the-kinds",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "notes.txt",
+      "g": "t",
+      "e": {
+       "m": "mixes-the-kinds",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "bus-plan.pdf",
+      "g": "t",
+      "e": {
+       "m": "mixes-the-kinds",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "temperatures.csv",
+      "g": "t",
+      "e": {
+       "m": "mixes-the-kinds",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "song.mp3.txt",
+      "g": "t",
+      "e": {
+       "m": "reads-the-first-ending",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "photo-list.xlsx",
+      "g": "t",
+      "e": {
+       "m": "reads-the-first-ending",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "zip-codes.pdf",
+      "g": "t",
+      "e": {
+       "m": "mixes-the-kinds",
+       "r": "mixes-the-kinds",
+       "z": "reads-the-first-ending"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "program-of-the-concert.pdf",
+      "g": "t",
+      "e": {
+       "m": "mixes-the-kinds",
+       "r": "reads-the-first-ending",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "lake.jpg",
+      "g": "m",
+      "e": {
+       "t": "mixes-the-kinds",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "drum.wav",
+      "g": "m",
+      "e": {
+       "t": "mixes-the-kinds",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "jump.mp4",
+      "g": "m",
+      "e": {
+       "t": "mixes-the-kinds",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "drawing.png",
+      "g": "m",
+      "e": {
+       "t": "mixes-the-kinds",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "letter.jpg",
+      "g": "m",
+      "e": {
+       "t": "reads-the-first-ending",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "text-on-a-wall.png",
+      "g": "m",
+      "e": {
+       "t": "reads-the-first-ending",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "waving-cat.gif",
+      "g": "m",
+      "e": {
+       "t": "mixes-the-kinds",
+       "r": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "setup-of-the-stage.mp4",
+      "g": "m",
+      "e": {
+       "t": "mixes-the-kinds",
+       "r": "reads-the-first-ending",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "game.exe",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "holiday.jpg.exe",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "reads-the-first-ending",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "invoice.pdf.bat",
+      "g": "r",
+      "e": {
+       "t": "reads-the-first-ending",
+       "m": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "player_setup.msi",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "song_free.mp3.msi",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "reads-the-first-ending",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "weather-app.apk",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "read-me-first.exe",
+      "g": "r",
+      "e": {
+       "t": "reads-the-first-ending",
+       "m": "mixes-the-kinds",
+       "z": "mixes-the-kinds"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "photos.zip.exe",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "mixes-the-kinds",
+       "z": "reads-the-first-ending"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "trip.zip",
+      "g": "z",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "mixes-the-kinds",
+       "r": "mixes-the-kinds"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "old-letters.7z",
+      "g": "z",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "mixes-the-kinds",
+       "r": "mixes-the-kinds"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "scans.rar",
+      "g": "z",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "mixes-the-kinds",
+       "r": "mixes-the-kinds"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "essay.docx.zip",
+      "g": "z",
+      "e": {
+       "t": "reads-the-first-ending",
+       "m": "mixes-the-kinds",
+       "r": "mixes-the-kinds"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "songs_mp3.zip",
+      "g": "z",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "reads-the-first-ending",
+       "r": "mixes-the-kinds"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "game-files.tar",
+      "g": "z",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "mixes-the-kinds",
+       "r": "mixes-the-kinds"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "pictures.jpg.zip",
+      "g": "z",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "reads-the-first-ending",
+       "r": "mixes-the-kinds"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "setup.zip",
+      "g": "z",
+      "e": {
+       "t": "mixes-the-kinds",
+       "m": "mixes-the-kinds",
+       "r": "reads-the-first-ending"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "label-or-content",
+   "can": "label",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "label",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You rename lake.jpg to lake.txt and open it.",
+      "a": "a jumble of characters",
+      "no": {
+       "a text that describes the lake in a few lines": "renaming-converts",
+       "nothing, the photo has been deleted": "thinks-it-is-destroyed"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You renamed lake.jpg to lake.txt. It looks broken.",
+      "a": "name it lake.jpg again",
+      "no": {
+       "it cannot be brought back": "thinks-it-is-destroyed",
+       "convert it with an online service": "renaming-converts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A text program saves your letter as a PDF.",
+      "a": "two: the letter and the PDF",
+      "no": {
+       "one: the letter has turned into a PDF": "renaming-converts",
+       "none, until you print": "thinks-it-is-destroyed"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You have only the PDF of a poster and want to move three pictures in it.",
+      "a": "the file in which it was made",
+      "no": {
+       "the same PDF with another name": "renaming-converts",
+       "a photo of the PDF": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A small table for a friend who will go on calculating with it.",
+      "a": ".xlsx or .csv",
+      "no": {
+       ".jpg, a photo of the table": "forgets-the-loss",
+       ".pdf, so that it looks good": "any-format-will-do"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A finished poster for a print shop that must look the same everywhere.",
+      "a": ".pdf",
+      "no": {
+       ".docx, since everybody can change it": "any-format-will-do",
+       ".txt, because it is small and simple": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A drawing with sharp lines and few colors. It should stay exactly as it is.",
+      "a": ".png",
+      "no": {
+       ".jpg": "forgets-the-loss",
+       ".mp3": "mixes-the-kinds"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A photo with many colors that should be small enough to send.",
+      "a": ".jpg",
+      "no": {
+       ".txt": "mixes-the-kinds",
+       ".wav": "mixes-the-kinds"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You save a letter with bold words and a picture as .txt.",
+      "a": "the bold words and the picture",
+      "no": {
+       "only the title": "forgets-the-loss",
+       "nothing, a letter is a letter": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You save a photo as .jpg, open it, save it again as .jpg, and do that thirty times.",
+      "a": "small faults that slowly grow",
+      "no": {
+       "a photo that gets sharper and sharper each time": "forgets-the-loss",
+       "a text": "renaming-converts"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You turn a blurred .jpg into a .png.",
+      "a": "no, lost detail does not come back",
+      "no": {
+       "yes, PNG is without loss": "forgets-the-loss",
+       "yes, but only the colors": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A file is called homework, with no extension. A double-click asks which program to use.",
+      "a": "the label",
+      "no": {
+       "the content": "thinks-it-is-destroyed",
+       "the author’s permission": "mixes-the-kinds"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "On many Windows computers extensions are hidden. You see “photo.jpg”, but the full name is photo.jpg.exe.",
+      "a": "you take a program for a photo",
+      "no": {
+       "the photo gets smaller": "mixes-the-kinds",
+       "the photo can no longer be sent to anybody": "thinks-it-is-destroyed"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Your friend cannot open plan.pages, made with a program for Apple devices.",
+      "a": "a PDF, if it is only to be read",
+      "no": {
+       "the same file, called plan.docx": "renaming-converts",
+       "the same file once more": "any-format-will-do"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A website wants a PDF. You rename essay.docx to essay.pdf and upload it.",
+      "a": "an error, or nothing",
+      "no": {
+       "a proper PDF": "renaming-converts",
+       "a PDF with a smaller font": "renaming-converts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Double-clicking a .png opens a drawing program. You would rather have a viewer.",
+      "a": "which program opens .png",
+      "no": {
+       "the extension": "renaming-converts",
+       "every single picture, by drawing it again": "thinks-it-is-destroyed"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two people double-click the same .mp3. Different players start.",
+      "a": "the setting on each device",
+      "no": {
+       "the song": "mixes-the-kinds",
+       "the extension: one of them must be false": "mixes-the-kinds"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You turn a song from .wav into .mp3. 40 MB become 4 MB.",
+      "a": "sounds you hardly hear were left out",
+      "no": {
+       "the second half of the song was cut off": "forgets-the-loss",
+       "nowhere, only the name is shorter": "renaming-converts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "An “online converter” wants your scanned passport to make a PDF of it.",
+      "a": "a stranger’s computer gets a copy",
+      "no": {
+       "passports cannot be PDFs": "any-format-will-do",
+       "a PDF would be larger than the scan": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Windows warns when you change an extension: the file might become unusable.",
+      "a": "it may not open by itself any more",
+      "no": {
+       "the data will be deleted when you say yes": "thinks-it-is-destroyed",
+       "a virus was found": "mixes-the-kinds"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A teacher wants to write remarks into your essay.",
+      "a": ".docx",
+      "no": {
+       ".jpg": "any-format-will-do",
+       ".mp4": "mixes-the-kinds"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A .csv with 1,000 temperatures opens in a text program as lines with commas.",
+      "a": "no, that is how it is stored",
+      "no": {
+       "yes, a table needs lines and boxes": "thinks-it-is-destroyed",
+       "yes, it must be a picture": "mixes-the-kinds"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A friend says: “.docx files are always harmless, .exe files are always evil.”",
+      "a": "it depends on where a file comes from",
+      "no": {
+       "it is the other way round": "mixes-the-kinds",
+       "nothing, the extension tells it all": "reads-the-first-ending"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The file is called scan.pdf and has 0 KB.",
+      "a": "there is nothing in it",
+      "no": {
+       "PDFs are always that small": "forgets-the-loss",
+       "it needs another extension": "renaming-converts"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You scan a printed letter and get letter.pdf. The search does not find the word “bridge” in it, though you can read it.",
+      "a": "the page is a picture of text",
+      "no": {
+       "the word is spelled wrong": "any-format-will-do",
+       "PDFs can never be searched by any program": "mixes-the-kinds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-friends-five-formats",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a poster for a play: text, two photos, a drawn frame",
+      "p": "a print shop; a friend who still corrects the text; a phone chat; your own archive",
+      "v": "print shop: PDF; friend: the text document; chat: JPG or PNG; archive: the file it was made in, and a PDF"
+     },
+     {
+      "w": "a song that you recorded",
+      "p": "a friend who wants to mix it; a phone with little room; a page where people only listen",
+      "v": "mixing: WAV; phone: MP3; page: MP3 or what the page asks for"
+     },
+     {
+      "w": "a table with rain in twelve months",
+      "p": "somebody who calculates on; a printed school paper; a slide in a talk",
+      "v": "calculating: XLSX or CSV; paper: PDF; slide: a chart as PNG"
+     },
+     {
+      "w": "a recipe with a photo",
+      "p": "a grandparent who prints it; a cousin who changes it; somebody whose program only reads plain text",
+      "v": "printing: PDF; changing: a text document; plain: TXT, the photo separately"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "you have made: {w} | people want it: {p}",
+   "ask": "for each person: what will they do with it: read, print, change, calculate, listen? | write a format beside each, and what gets lost on the way | compare: {v} | from which file could you make all the others? that is your original: never delete it | which conversion cannot be undone? why? | if you do not know what somebody can open: write the question that you would ask",
+   "watch": [
+    {
+     "see": "sends the same PDF to everybody",
+     "means": "fine for reading and printing, useless for changing",
+     "next": "ask what the friend who corrects would have to do"
+    },
+    {
+     "see": "has another format than the card",
+     "means": "often right too; programs and habits differ",
+     "next": "does it do the job, and is nothing lost that they need?"
+    },
+    {
+     "see": "changes only the ending of the name",
+     "means": "that is a new label on the old thing",
+     "next": "say who rewrites the data"
+    },
+    {
+     "see": "forgets to keep the original",
+     "means": "the most common loss",
+     "next": "mark it with a star on your sheet"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "it-will-not-open",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "song.txt, 4 MB; opened as text it shows a jumble",
+      "t": "a text of 4 MB would be thicker than a novel",
+      "a": "most likely a song with a wrong label; try .mp3 on a copy"
+     },
+     {
+      "c": "essay.pdf, 0 KB",
+      "t": "nothing in it",
+      "a": "the saving or the download failed; get it again; no new name helps"
+     },
+     {
+      "c": "plan.odt; your phone says: no app can open it",
+      "t": "the label may be right",
+      "a": "the device lacks a program; ask for a PDF, or open it on another device"
+     },
+     {
+      "c": "photo.heic from an iPhone; an old computer does not show it",
+      "t": "a newer picture format",
+      "a": "export it as JPG on the phone; renaming does not help"
+     }
+    ]
+   },
+   "materials": "pencil",
+   "setup": "case: {c}",
+   "ask": "there are four suspects: wrong label, missing program, empty or half file, a format from another device | which one would you ask first, and which clue speaks for it? | a clue: {t} | write the next step, and the step after that if the first one fails | compare: {a} | why should you try a new extension only on a copy? | make a case of your own for a partner, with one clue in it",
+   "watch": [
+    {
+     "see": "begins with: rename it",
+     "means": "helps in one of the four cases",
+     "next": "ask what the size of the file tells you"
+    },
+    {
+     "see": "says: the file is broken, delete it",
+     "means": "three of the four are whole",
+     "next": "which clue would show that it is really broken?"
+    },
+    {
+     "see": "wants to use an online converter",
+     "means": "possible for things that are not private",
+     "next": "ask who gets a copy"
+    },
+    {
+     "see": "knows the extension by heart",
+     "means": "good; then explain the clue to somebody who does not",
+     "next": "how would they find it out?"
+    }
+   ],
+   "safety": "cases on paper; no strange file is opened"
+  }
+ ],
+ "left_out": {
+  "archives inside": "file-compression-and-archives",
+  "names": "file-naming-and-organization-practices",
+  "Save and Save as": "creating-saving-and-opening-files"
+ },
+ "jobs": {
+  "counterexample": "what-is-it-most-likely: names that fool",
+  "find the error": "it-will-not-open",
+  "new use": "five-friends-five-formats",
+  "produce": "five-friends-five-formats"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/common-file-name-extensions-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01"
+ ],
+ "lines": {
+  "kind": "go by the name alone. what is this file most likely?",
+  "kind.t": "the extension stands for writing or numbers",
+  "kind.m": "the extension stands for something to look at or listen to",
+  "kind.r": "the extension stands for a program or an installer",
+  "kind.z": "the extension stands for an archive that holds files",
+  "kind.w1": ".docx is a Word document",
+  "kind.w2": ".txt is plain text without any layout",
+  "kind.w3": ".pdf is a page with a fixed layout",
+  "kind.w4": ".csv is a table: values with commas between them",
+  "kind.w5": ".txt stands last: a text, perhaps the words of the song",
+  "kind.w6": ".xlsx is a table; the word photo is only the name",
+  "kind.w7": ".pdf is a page; zip belongs to the name",
+  "kind.w8": ".pdf is a page; program means the plan of the evening",
+  "kind.w9": ".jpg is a photo",
+  "kind.w10": ".wav is sound",
+  "kind.w11": ".mp4 is a film",
+  "kind.w12": ".png is a picture",
+  "kind.w13": ".jpg is a picture, here perhaps of a letter",
+  "kind.w14": ".png is a picture, whatever it shows",
+  "kind.w15": ".gif is a picture, often a moving one",
+  "kind.w16": ".mp4 is a film; setup is only a word in the name",
+  "kind.w17": ".exe is a program for Windows",
+  "kind.w18": ".exe stands last: a program with the name of a photo",
+  "kind.w19": ".bat stands last: a list of commands that the computer carries out",
+  "kind.w20": ".msi is an installer for Windows",
+  "kind.w21": ".msi stands last: an installer, not a song",
+  "kind.w22": ".apk is an app package for Android",
+  "kind.w23": ".exe is a program, though the name sounds like a text",
+  "kind.w24": ".exe stands last: a program, not an archive",
+  "kind.w25": ".zip is an archive",
+  "kind.w26": ".7z is an archive",
+  "kind.w27": ".rar is an archive",
+  "kind.w28": ".zip stands last: an archive with an essay in it",
+  "kind.w29": ".zip is an archive; mp3 belongs to the name",
+  "kind.w30": ".tar is an archive",
+  "kind.w31": ".zip stands last: an archive with pictures",
+  "kind.w32": ".zip is an archive; what is in it, you only see inside",
+  "label.i1": "what do you see?",
+  "label.i1.why": "the text program shows the data of a photo as letters",
+  "label.i2": "how do you get the photo back?",
+  "label.i2.why": "the data were never changed",
+  "label.i3": "how many files are there now?",
+  "label.i3.why": "converting writes a new file",
+  "label.i4": "what would have been easier?",
+  "label.i4.why": "a PDF fixes the look; it is made to be read and printed",
+  "label.i5": "in which format?",
+  "label.i5.why": "a picture or a fixed page holds no numbers that a program can calculate with",
+  "label.i6": "in which format?",
+  "label.i6.why": "the layout is fixed in a PDF",
+  "label.i7": "which picture format?",
+  "label.i7.why": "PNG keeps every point; JPG drops some detail to save room",
+  "label.i8": "which format is common?",
+  "label.i8.why": "JPG was made for photos: much smaller, with a loss that is hard to see",
+  "label.i9": "what is lost?",
+  "label.i9.why": ".txt holds bare characters",
+  "label.i10": "what may you see?",
+  "label.i10.why": "each saving as JPG can drop a little; keep the first file",
+  "label.i11": "does it get sharper?",
+  "label.i11.why": "PNG keeps exactly what it is given, the blur as well",
+  "label.i12": "what is missing?",
+  "label.i12.why": "the data may be fine; find out from the maker what it was",
+  "label.i13": "why is that risky?",
+  "label.i13.why": "let the extensions be shown: Windows 11, File Explorer, View, Show, File name extensions",
+  "label.i14": "what do you send?",
+  "label.i14.why": "export writes a new format; a new name does not",
+  "label.i15": "what will the reader see?",
+  "label.i15.why": "use Save as or Export in the text program",
+  "label.i16": "what do you change?",
+  "label.i16.why": "the link between extension and program is a setting",
+  "label.i17": "what is different?",
+  "label.i17.why": "the file is the same; each device has its own table of programs",
+  "label.i18": "where did the rest go?",
+  "label.i18.why": "MP3 is lossy: small, and good enough for most ears; keep the .wav if you want to work on it",
+  "label.i19": "what is the trouble?",
+  "label.i19.why": "private papers are converted on your own device or not at all",
+  "label.i20": "what does that mean?",
+  "label.i20.why": "the label would be wrong; put it right and it opens again",
+  "label.i21": "which file helps most?",
+  "label.i21.why": "in a text document one can write and comment",
+  "label.i22": "is it broken?",
+  "label.i22.why": "a table program puts the same values into boxes",
+  "label.i23": "what is wrong with that?",
+  "label.i23.why": "many programs you use are .exe files; and a document can hold a trap link",
+  "label.i24": "what do you conclude?",
+  "label.i24.why": "no label can help an empty file; make the scan again",
+  "label.i25": "why?",
+  "label.i25.why": "one label, two kinds of content; some programs can read the letters out of the picture"
+ }
+}

@@ -1,0 +1,872 @@
+{
+ "topic": "thermal-energy-transfer-mechanisms",
+ "learner": "self",
+ "understand": {
+  "way": "left alone, energy goes as heat from the warmer thing to the cooler one, never on balance the other way",
+  "cond": "conduction: passed on from particle to particle by touch; the stuff itself stays where it is",
+  "conv": "convection: a liquid or a gas moves and carries the energy with it; warmed fluid expands, becomes less dense and is pushed up by the denser fluid around it",
+  "rad": "radiation: carried by waves, mostly infrared we cannot see; needs nothing in between; every thing sends it out, warmer things more",
+  "all": "most real cases mix two or three ways",
+  "block": "to stop heat, ask which way it takes: trapped air stops flow, a poor conductor slows touch, a shiny surface turns waves back, an empty gap stops the first two"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "names the main way in which heat travels in a scene"
+  },
+  "block": {
+   "claim": "transfer",
+   "does": "chooses what really stops the heat, and finds the wrong step in a reason"
+  },
+  "ice": {
+   "claim": "produce",
+   "does": "designs a wrap that blocks heat, and tests it fairly"
+  },
+  "trace": {
+   "claim": "explain",
+   "does": "traces the path of the energy through a thing and mends a wrong label"
+  }
+ },
+ "errors": {
+  "says-conduction": {
+   "looks": "chooses touch",
+   "suggests": "may see that two things meet, but not that stuff flows or that there is a gap",
+   "next": "does the warm stuff itself move? is there a gap?"
+  },
+  "says-convection": {
+   "looks": "chooses flow",
+   "suggests": "may think warm air is behind everything",
+   "next": "is a liquid or gas moving from the warm place to the cool one?"
+  },
+  "says-radiation": {
+   "looks": "chooses waves",
+   "suggests": "may use the word for anything that gets warm",
+   "next": "would it still work with a sheet of cardboard in between?"
+  },
+  "sends-the-cold": {
+   "looks": "lets cold travel",
+   "suggests": "cold is a lack of warmth, no stuff",
+   "next": "say it again beginning with the warmer thing"
+  },
+  "blocks-another-way": {
+   "looks": "stops a way that is not at work here",
+   "suggests": "may know one trick for every case",
+   "next": "name first how the heat travels, then what stops that"
+  },
+  "warmth-from-the-blanket": {
+   "looks": "thinks that wool or foil makes warmth",
+   "suggests": "may go by how it feels",
+   "next": "wrap a thing that is as cool as the room: does it warm up?"
+  },
+  "mixes-up-the-reason": {
+   "looks": "gives a reason from another case",
+   "suggests": "may guess by a word",
+   "next": "tell the path of the energy step by step"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-does-it-travel",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "c": "by touch, from particle to particle",
+     "v": "by a liquid or gas that moves along",
+     "r": "by waves, with no need of stuff between"
+    },
+    "items": [
+     {
+      "t": "The handle of a metal spoon in warm soup warms up.",
+      "g": "c",
+      "e": {
+       "v": "says-convection",
+       "r": "says-radiation"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Bare feet cool down on a stone floor.",
+      "g": "c",
+      "e": {
+       "v": "says-convection",
+       "r": "says-radiation"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The outside of a cup of warm tea warms your palm.",
+      "g": "c",
+      "e": {
+       "v": "says-convection",
+       "r": "says-radiation"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Warmth creeps through a brick wall.",
+      "g": "c",
+      "e": {
+       "v": "says-convection",
+       "r": "says-radiation"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A thermometer held under the tongue warms up.",
+      "g": "c",
+      "e": {
+       "v": "says-convection",
+       "r": "says-radiation"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "An ice cube melts faster on a metal tray than on wood.",
+      "g": "c",
+      "e": {
+       "v": "says-convection",
+       "r": "says-radiation"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The far end of a copper rod warms after the near end.",
+      "g": "c",
+      "e": {
+       "v": "says-convection",
+       "r": "says-radiation"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A chair seat is warm after somebody has sat there.",
+      "g": "c",
+      "e": {
+       "v": "says-convection",
+       "r": "says-radiation"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Warm sand heats the towel lying on it.",
+      "g": "c",
+      "e": {
+       "v": "says-convection",
+       "r": "says-radiation"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A warm phone warms the pocket cloth pressed against it.",
+      "g": "c",
+      "e": {
+       "v": "says-convection",
+       "r": "says-radiation"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A cold key takes warmth from your fingers.",
+      "g": "c",
+      "e": {
+       "v": "says-convection",
+       "r": "says-radiation"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The air under a ceiling is warmer than near the floor.",
+      "g": "v",
+      "e": {
+       "c": "says-conduction",
+       "r": "says-radiation"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Smoke above a fire goes up.",
+      "g": "v",
+      "e": {
+       "c": "says-conduction",
+       "r": "says-radiation"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Sea breeze: air over warm land rises and sea air moves in.",
+      "g": "v",
+      "e": {
+       "c": "says-conduction",
+       "r": "says-radiation"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A drop of dye in warming water circles up and down.",
+      "g": "v",
+      "e": {
+       "c": "says-conduction",
+       "r": "says-radiation"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Warm currents carry heat from the tropics toward the poles.",
+      "g": "v",
+      "e": {
+       "c": "says-conduction",
+       "r": "says-radiation"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A hair dryer dries hair from a distance.",
+      "g": "v",
+      "e": {
+       "c": "says-conduction",
+       "r": "says-radiation"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A bird circles upward in a column of warm air.",
+      "g": "v",
+      "e": {
+       "c": "says-conduction",
+       "r": "says-radiation"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Pumped water brings heat from the boiler to upstairs rooms.",
+      "g": "v",
+      "e": {
+       "c": "says-conduction",
+       "r": "says-radiation"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Wind cools a warm, dry stone wall.",
+      "g": "v",
+      "e": {
+       "c": "says-conduction",
+       "r": "says-radiation"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A heater near the bottom of an aquarium warms the water at the top too.",
+      "g": "v",
+      "e": {
+       "c": "says-conduction",
+       "r": "says-radiation"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A fan spreads the warmth of one corner through the room.",
+      "g": "v",
+      "e": {
+       "c": "says-conduction",
+       "r": "says-radiation"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The sun warms Earth.",
+      "g": "r",
+      "e": {
+       "c": "says-conduction",
+       "v": "says-convection"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "One cheek feels a campfire, the other stays cool.",
+      "g": "r",
+      "e": {
+       "c": "says-conduction",
+       "v": "says-convection"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A heat lamp in a barn warms the backs of the chicks below it.",
+      "g": "r",
+      "e": {
+       "c": "says-conduction",
+       "v": "says-convection"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A heat camera shows a person in the dark.",
+      "g": "r",
+      "e": {
+       "c": "says-conduction",
+       "v": "says-convection"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A car in the shade stays cooler than one in sunlight.",
+      "g": "r",
+      "e": {
+       "c": "says-conduction",
+       "v": "says-convection"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A dish glows orange in a kiln seen through a window.",
+      "g": "r",
+      "e": {
+       "c": "says-conduction",
+       "v": "says-convection"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A spacecraft gets rid of its extra heat in empty space.",
+      "g": "r",
+      "e": {
+       "c": "says-conduction",
+       "v": "says-convection"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "On a clear night the ground cools under the open sky.",
+      "g": "r",
+      "e": {
+       "c": "says-conduction",
+       "v": "says-convection"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A black shirt warms more in sunlight than a white one.",
+      "g": "r",
+      "e": {
+       "c": "says-conduction",
+       "v": "says-convection"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The warmth of a tiled stove across the room stops when somebody walks past in between.",
+      "g": "r",
+      "e": {
+       "c": "says-conduction",
+       "v": "says-convection"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Frost stays in the shadow of a fence and melts beside it.",
+      "g": "r",
+      "e": {
+       "c": "says-conduction",
+       "v": "says-convection"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "block-the-right-way",
+   "can": "block",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "block",
+    "items": [
+     {
+      "id": "i1",
+      "a": "nothing in the gap can touch or flow",
+      "no": {
+       "the gap is filled with cold, which keeps heat out": "sends-the-cold",
+       "the empty gap makes a little warmth of its own": "warmth-from-the-blanket"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "it turns waves back",
+      "no": {
+       "it stops air from rising": "blocks-another-way",
+       "it makes the glass thicker and stronger": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "it keeps warm air and steam from leaving",
+      "no": {
+       "it sends the cold back into the room": "sends-the-cold",
+       "it stops the light from getting in and out": "blocks-another-way"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "its feathers hold air still",
+      "no": {
+       "feathers give off warmth of their own": "warmth-from-the-blanket",
+       "cold cannot climb over so many feathers": "sends-the-cold"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "less air is trapped, so more heat gets out",
+      "no": {
+       "the water makes warmth in the feathers, so less is lost": "warmth-from-the-blanket",
+       "nothing changes, all the feathers are still there": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "in a wide gap the air would start to circle",
+      "no": {
+       "in a wide gap the cold would gather and hide": "sends-the-cold",
+       "a wide gap would let far less light through": "blocks-another-way"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "it sends waves back into the room",
+      "no": {
+       "it makes the radiator itself hotter": "warmth-from-the-blanket",
+       "it keeps the cold shut up in the wall": "sends-the-cold"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "to the side of it",
+      "no": {
+       "above it": "says-convection",
+       "anywhere, it is the same": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "they pass heat on slowly",
+      "no": {
+       "they are cold by nature, everywhere": "sends-the-cold",
+       "they reflect the waves of the stove away": "blocks-another-way"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "sunlight crossing space",
+      "no": {
+       "a spoon standing in warm soup": "says-conduction",
+       "warm air above a road": "says-convection"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "a warm iron bar",
+      "no": {
+       "warm milk": "says-convection",
+       "warm air": "says-convection"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "neither",
+      "no": {
+       "the wooden one, it feels warmer": "warmth-from-the-blanket",
+       "the steel one, metal holds more warmth": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "it takes heat from your hand faster",
+      "no": {
+       "cold flows out of it into your hand": "sends-the-cold",
+       "it has a lower temperature than the wood": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "high on the wall",
+      "no": {
+       "low on the floor": "says-convection",
+       "it does not matter": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "low, near the floor",
+      "no": {
+       "high, near the ceiling": "says-convection",
+       "inside the wall": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "it melts more slowly than a bare one",
+      "no": {
+       "it melts faster, because wool is warm": "warmth-from-the-blanket",
+       "the sock gets colder than the ice": "sends-the-cold"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "energy leaves with the warm air",
+      "no": {
+       "cold energy enters from outside": "sends-the-cold",
+       "nothing, air has no energy": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "cooled water is denser and goes down",
+      "no": {
+       "dye is drawn toward the cold at the bottom": "sends-the-cold",
+       "the ice pushes it with waves": "says-radiation"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "stay cool for a long time",
+      "no": {
+       "get warm first": "says-convection",
+       "warm up as fast as the top": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "by waves into space, and into the ground",
+      "no": {
+       "by the wind that blows there": "says-convection",
+       "not at all, it stays warm": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "waves from the sun",
+      "no": {
+       "air that rises from the patch": "says-convection",
+       "cold leaving the fur": "sends-the-cold"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "warmed air cannot rise away",
+      "no": {
+       "glass makes warmth": "warmth-from-the-blanket",
+       "glass keeps the light out": "blocks-another-way"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "clouds send some infrared back down",
+      "no": {
+       "clouds are made of warm water and heat the air": "warmth-from-the-blanket",
+       "cold falls down from the stars": "sends-the-cold"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "a thicker wall",
+      "no": {
+       "a fan inside": "blocks-another-way",
+       "a darker paint inside": "blocks-another-way"
+      }
+     },
+     {
+      "id": "i25",
+      "a": "an outside shade",
+      "no": {
+       "a warmer curtain": "warmth-from-the-blanket",
+       "a pump for the cold": "sends-the-cold"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "the particles stay, the shaking is passed on",
+      "no": {
+       "nothing climbs, for the spoon was hot before that": "mixes-up-the-reason",
+       "it was the cold particles that left it": "sends-the-cold"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "warmed liquid or gas rises",
+      "no": {
+       "cold sinks into heat": "sends-the-cold",
+       "heat always rises, also in iron": "says-convection"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "the same temperature, but metal feels colder",
+      "no": {
+       "the metal is much colder than the plastic": "mixes-up-the-reason",
+       "the plastic makes some warmth of its own": "warmth-from-the-blanket"
+      }
+     },
+     {
+      "id": "i29",
+      "a": "touch, then flow, and some waves",
+      "no": {
+       "waves only, from the plate to the top": "says-radiation",
+       "touch only, from drop to drop to the top": "says-conduction"
+      }
+     },
+     {
+      "id": "i30",
+      "a": "on balance energy goes from warmer to cooler",
+      "no": {
+       "the larger one always gives energy to the smaller": "mixes-up-the-reason",
+       "the cooler one sends its cold over to the warmer": "sends-the-cold"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "save-the-ice",
+   "can": "ice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "loosely crumpled paper all around",
+      "r": "it slows the melting: the air between the folds is held still",
+      "c": "the same paper pressed flat"
+     },
+     {
+      "w": "one layer of kitchen foil, shiny side out",
+      "r": "in a dim room it helps little: foil turns waves back, but it conducts well and traps no air",
+      "c": "a dry wool sock"
+     },
+     {
+      "w": "a dry sock",
+      "r": "it slows the melting, though a sock feels warm: it holds air still",
+      "c": "the same kind of sock, wet with cold water"
+     }
+    ]
+   },
+   "materials": "three ice cubes of the same size, three small plastic cups, paper, foil or socks as named, a clock, a towel",
+   "setup": "cup 1: ice with {w} | cup 2: ice with {c} | cup 3: bare ice | all three side by side, out of the sun",
+   "ask": "write down your order: which one will be gone last? | look every ten minutes, touch the wraps as little as you can | usual result for cup 1: {r} | which of the three ways did each wrap block? | what stayed the same in all cups, and why does that matter? | improve the best wrap by one change and say what the change should block",
+   "watch": [
+    {
+     "see": "you say the wool will melt the ice",
+     "means": "wool feels warm because it keeps your own heat in",
+     "next": "ask: what is the source of warmth in cup 1?"
+    },
+    {
+     "see": "the bare ice wins",
+     "means": "perhaps your cups were not alike or the wrap was damp",
+     "next": "repeat with equal cubes and dry wraps"
+    },
+    {
+     "see": "you name touch, flow and waves for one wrap",
+     "means": "now you think like an engineer",
+     "next": "which of the three is still open?"
+    },
+    {
+     "see": "you compare two wraps that differ in two ways",
+     "means": "then you cannot tell what did it",
+     "next": "change one thing only"
+    }
+   ],
+   "safety": "take ice from the freezer with a dry cloth or a spoon, not with a wet hand; do not hold it for long | ice cubes away from small children: choking | wipe up melt water at once | foil edges can cut: fold them over"
+  },
+  {
+   "id": "trace-it-on-the-drawing",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a mug of tea on a wooden table, a lid on it",
+      "l": "cold goes from the table into the tea",
+      "e": "energy goes from the tea through the mug into the table, by touch; also into the air by flow, and in all directions by waves"
+     },
+     {
+      "s": "a house in winter with a warm room and an attic",
+      "l": "the heat goes only upward, since heat rises",
+      "e": "warmed air rises, but energy also goes through walls and floor by touch, and leaves the outside by waves and wind"
+     },
+     {
+      "s": "a person in a coat outdoors on a windy day",
+      "l": "the coat makes warmth",
+      "e": "the body makes the warmth; the coat holds air still, and a tight outer layer keeps the wind from taking it"
+     },
+     {
+      "s": "a spacecraft with people inside, in sunlight",
+      "l": "it is cold in space, so the ship cools by wind",
+      "e": "there is no wind in space; it gains energy by waves from the sun and loses it by waves"
+     }
+    ]
+   },
+   "materials": "paper, three colored pencils",
+   "setup": "draw: {s} | one color for touch, one for flow, one for waves",
+   "ask": "draw every path you can find as an arrow from warmer to cooler | somebody wrote on the drawing: “{l}” | what is wrong with it? | check with: {e} | choose one arrow: what could you change to make it thinner? | explain the drawing to a partner, or aloud, without the word cold",
+   "watch": [
+    {
+     "see": "an arrow begins at the cooler thing",
+     "means": "that would be cold on the move",
+     "next": "turn it round and say what the energy does"
+    },
+    {
+     "see": "you draw flow inside wood or metal",
+     "means": "solids do not flow",
+     "next": "change its color to touch"
+    },
+    {
+     "see": "you draw only one way",
+     "means": "often a second one is there",
+     "next": "does a warm surface face an open space?"
+    },
+    {
+     "see": "you find that two arrows depend on one another",
+     "means": "for example touch first, then flow",
+     "next": "number them in order"
+    }
+   ],
+   "safety": "drawing only: heat nothing for this"
+  }
+ ],
+ "jobs": {
+  "which way": "which-way-does-it-travel",
+  "counterexample and new place": "block-the-right-way",
+  "find the error": "block-the-right-way and trace-it-on-the-drawing"
+ },
+ "left_out": {
+  "how fast metals and wood conduct": "heat-conduction-basics",
+  "heat and temperature": "temperature-vs-heat",
+  "numbers for heat flow": "a later topic"
+ },
+ "sources": [
+  "https://www.noaa.gov/jetstream/atmosphere/transfer-of-heat-energy",
+  "https://waps.cfa.harvard.edu/mosart/misconceptions.php (summary only)",
+  "https://www3.hbcse.tifr.res.in/research-development/physics-ed/students-misconceptions-about-heat-transfer-mechanisms-and-elementary-kinetic-theory.pdf (summary only)"
+ ],
+ "lines": {
+  "way": "how does the heat mainly get there in this case?",
+  "way.c": "the things touch, and the stuff itself stays in place",
+  "way.v": "warm stuff flows from one place to the other",
+  "way.r": "it crosses the gap as waves",
+  "way.r1": "the metal stays; the shaking of its particles is passed on",
+  "way.r2": "skin and stone touch; the energy goes into the stone",
+  "way.r3": "tea to cup wall to skin, each touching the next",
+  "way.r4": "bricks do not flow; it is passed on inside them",
+  "way.r5": "skin and thermometer touch",
+  "way.r6": "the metal passes the energy to the ice faster",
+  "way.r7": "it runs along the solid rod",
+  "way.r8": "body and seat touched",
+  "way.r9": "sand and towel touch",
+  "way.r10": "phone and cloth touch",
+  "way.r11": "fingers and key touch; the energy goes into the key",
+  "way.r12": "warmed air is less dense and is pushed up",
+  "way.r13": "hot gas rises and carries the smoke",
+  "way.r14": "the air itself moves",
+  "way.r15": "the water moves and takes the dye along",
+  "way.r16": "the water travels",
+  "way.r17": "the fan drives warm air to the hair",
+  "way.r18": "the warmed air rises",
+  "way.r19": "the water moves through the pipes",
+  "way.r20": "air streams past and takes the energy along",
+  "way.r21": "the warmed water is less dense and is pushed up",
+  "way.r22": "the moved air carries it",
+  "way.r23": "there is nearly empty space between",
+  "way.r24": "the waves come straight from the fire to the side that faces it",
+  "way.r25": "Warmed air would rise away from the chicks.",
+  "way.r26": "the camera catches the infrared that the body sends out",
+  "way.r27": "shade keeps the waves of the sun away",
+  "way.r28": "the glow crosses the gap as light",
+  "way.r29": "nothing touches it and no air flows there",
+  "way.r30": "it sends infrared up; clouds would send some back",
+  "way.r31": "it takes in more of the arriving waves",
+  "way.r32": "The person throws a shadow for the waves.",
+  "way.r33": "sunlight reaches only the open ground",
+  "block.i1": "why does a bottle with an empty gap in its double wall keep tea warm?",
+  "block.i1.why": "no particles: no touch and no flow; only waves can cross",
+  "block.i2": "the double wall of the bottle is shiny inside. what is that for?",
+  "block.i2.why": "waves would still cross an empty gap; the shine sends most of them back",
+  "block.i3": "what does the stopper of the bottle mainly do?",
+  "block.i3.why": "the open top would let warm air and steam rise out",
+  "block.i4": "why is a down jacket warm?",
+  "block.i4.why": "still air is a poor conductor, and it cannot flow away",
+  "block.i5": "what happens if the down gets wet and flat?",
+  "block.i5.why": "the trapped air did the work",
+  "block.i6": "two window panes stand close together, with air between. why not far apart?",
+  "block.i6.why": "circling air carries heat across by flow",
+  "block.i7": "a thin shiny sheet is put behind a warm radiator, a little way from the wall. what for?",
+  "block.i7.why": "otherwise the wall would take in the waves and pass the heat outside",
+  "block.i8": "A sensor is to feel only the waves of a warm stove, no rising air. Where does it belong?",
+  "block.i8.why": "warm air goes up, waves go in every direction",
+  "block.i9": "why are pan handles often made of wood or plastic?",
+  "block.i9.why": "they are poor conductors; at the same time in a warm room they are as warm as the rest",
+  "block.i10": "heat needs stuff to travel through. which case breaks this claim?",
+  "block.i10.why": "nearly nothing is between the sun and Earth",
+  "block.i11": "convection happens in everything that is warm. which case breaks this claim?",
+  "block.i11.why": "the particles of a solid stay in place",
+  "block.i12": "a spoon of steel and one of wood lie in the same drawer. which is warmer?",
+  "block.i12.why": "both have the temperature of the drawer; steel takes heat from the hand faster",
+  "block.i13": "why does the steel spoon feel colder then?",
+  "block.i13.why": "steel is the better conductor",
+  "block.i14": "where in a room does an old-style cooling unit do best if air is to circle?",
+  "block.i14.why": "cooled air is denser and sinks, warm air goes up and is cooled in turn",
+  "block.i15": "and a heater?",
+  "block.i15.why": "warmed air rises from there through the room",
+  "block.i16": "an ice cube is wrapped in a wool sock. what happens?",
+  "block.i16.why": "wool slows heat in both directions",
+  "block.i17": "somebody writes: close the door, you are letting the cold in. what goes on by way of energy?",
+  "block.i17.why": "cooler air does move in, but what is lost is the energy of the warm air that leaves",
+  "block.i18": "dye sinks in a glass that is cooled from above by ice. why?",
+  "block.i18.why": "the flow also works from above, by sinking",
+  "block.i19": "water in a tall tube is warmed only at the top. what will the bottom do?",
+  "block.i19.why": "the warm water already floats on top, so nothing circles",
+  "block.i20": "on the Moon there is no air. how can a rock there lose heat at night?",
+  "block.i20.why": "no air, no flow; but waves need nothing",
+  "block.i21": "a cat seeks the patch of sunlight on the floor in a cool room. which path warms the cat most?",
+  "block.i21.why": "the light passes the window and is taken in by the fur",
+  "block.i22": "why do glass houses for plants get warm in sunlight? one reason is:",
+  "block.i22.why": "light comes in and warms the ground; the roof holds the warmed air",
+  "block.i23": "why does a clear night often get colder than a cloudy one?",
+  "block.i23.why": "the ground radiates on both nights",
+  "block.i24": "which change slows heat that goes through a solid wall?",
+  "block.i24.why": "the longer the path through poor conductors, the slower",
+  "block.i25": "which change slows heat from sunlight falling on a window?",
+  "block.i25.why": "the waves are stopped before they get in",
+  "block.i26": "your notes say: the spoon got hot because hot particles climbed up the handle. what is wrong?",
+  "block.i26.why": "in conduction only energy moves along",
+  "block.i27": "your notes say: heat rises. what would be more exact?",
+  "block.i27.why": "in a solid bar energy runs up, down and sideways alike",
+  "block.i28": "you touch a metal slide in winter, then a plastic one, both outdoors all day. how do they compare?",
+  "block.i28.why": "the metal takes your heat faster",
+  "block.i29": "a pot of water stands on a stove. which ways are at work between the hot plate and the top of the water?",
+  "block.i29.why": "touch through the pot, flow in the water, waves from every warm surface",
+  "block.i30": "which sentence is true of any two things left alone together?",
+  "block.i30.why": "size does not decide; only the two temperatures do"
+ }
+}

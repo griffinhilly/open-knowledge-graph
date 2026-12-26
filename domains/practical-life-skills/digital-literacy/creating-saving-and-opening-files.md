@@ -23,61 +23,84 @@ status: validated
 # Creating, Saving & Opening Files
 
 ## Core Idea
-Creating a file and saving it stores your work with a name and location. Opening a saved file brings it back so you can continue working. Saving regularly prevents losing work.
+While you write, your words are in the open window. The computer holds them in its working memory. Saving copies them into a file, which stays when the program is closed. A file needs a name and a place. Later changes are not in the file until you save again, unless the program does that itself.
 
 ## How It's Best Learned
-Open a word processor, create a document, type text, and save with a clear name. Close and reopen the file. Experiment with saving in different locations.
+1. Lay a sheet of paper on the table. It is your window. An envelope is your storage.
+2. Write a word on the sheet. Copy it onto a second sheet and put that one into the envelope. That is saving.
+3. Write a second word on the first sheet. Say what is in the envelope now, then look.
+4. Play “Save as”: give a new sheet a new name. Copy everything onto it and put it into the envelope.
+5. On a device you may use, open a text program. Write three words and save. Find the file and open it again.
+6. Find out whether your program saves by itself. Which words does it show about saving, and where?
+
+If you get stuck, ask when the file was last made equal to the window. A partner can give you the orders, but you can do every step alone.
 
 ## Common Misconceptions
-- Saving is only needed once. (Save frequently as you work to protect important content.)
-- Closing a file is the same as saving it. (Closing without saving means changes are lost.)
-- Changes are automatic after the first save. (You must save again after each change you want to keep.)
+- “What I see is saved.” It may be only in the window.
+- “A crash takes everything.” It takes what came after the last saving.
+- “Every program saves by itself.” Word does it for files online, and some programs not at all.
+- “Automatic saving protects me from mistakes.” It saves the mistakes too.
+- After “Save as” you are no longer in the old file. You go on in the new one.
 
 ## Questions
 
 ```yaml
-- question: "You spend two hours typing a report in a word processor. Before saving, your computer crashes. What happens to your work?"
+- question: "This program does not save by itself and keeps no rescue copies. You saved at 3:00. It crashes at 3:25. What is in the file?"
   type: multiple-choice
   options:
-    - "It is automatically recovered the next time you open the application"
-    - "Everything you typed is lost, because it existed only in RAM and was never written to disk"
-    - "Only the last few minutes of work are lost; the rest was preserved periodically"
-    - "The file is stored temporarily and recoverable within 24 hours"
-  answer: 1
-  explanation: "Until you explicitly save, your work lives only in RAM — a fast, temporary workspace erased when the computer loses power or the program closes. Without a save, nothing was ever written to disk. Some applications have autosave features, but these cannot be relied upon universally, especially after a crash. The only guaranteed protection is saving manually and frequently."
+    - "Nothing at all"
+    - "All you wrote until 3:25"
+    - "All you wrote until 3:00"
+    - "Only what you wrote after 3:00"
+  answer: 2
+  explanation: "The crash takes the window, not the file. The file is as it was at the last saving. A program with rescue copies might have saved more."
 
-- question: "You open a document, make extensive edits, then use 'Save As' with a new filename in the same folder. What is the state of the original file?"
+- question: "You open song.txt, add a verse, and use Save as: song2.txt. What about song.txt?"
   type: multiple-choice
   options:
-    - "It is deleted and replaced by the new file"
-    - "It is unchanged — 'Save As' creates a new copy with the new name, leaving the original untouched"
-    - "It is merged with the new file into a combined document"
-    - "It is moved to the Recycle Bin automatically"
+    - "It has the new verse too"
+    - "It is as it was before"
+    - "It has been deleted"
+    - "It holds only the new verse"
   answer: 1
-  explanation: "'Save As' saves a copy of the current state of the document under a new name or location, leaving the original file unchanged at its original name and location. This is useful for creating variations without overwriting your current version. Only a direct 'Save' (Ctrl+S) overwrites the file you opened."
+  explanation: "Save as writes a second file and does not touch the one you opened. From now on you work in song2.txt."
 
-- question: "Once you save a file for the first time, all future changes are automatically preserved each time you close the program."
-  type: true-false
-  answer: false
-  explanation: "The first save establishes the file's name and location on disk. But every change you make afterward exists only in RAM until you save again. Closing the program or losing power after making changes — without saving again — discards all changes made since the last save. You must explicitly save after every significant change you want to keep."
-
-- question: "Work stored in RAM is temporary: it will be lost if the computer loses power before the file is saved to disk."
+- question: "A program that saves everything by itself also saves your mistakes."
   type: true-false
   answer: true
-  explanation: "RAM (random access memory) is a fast but volatile workspace — it holds the data you are currently working with, but it is erased the moment power is interrupted or the program closes. Saving copies that data from RAM to permanent storage (hard drive, SSD, or cloud), where it persists after power loss. This is the fundamental reason saving frequently matters."
+  explanation: "It makes the file equal to the window every few seconds, right or wrong. Undo or the version history can bring the older text back."
 
-- question: "Why does saving a file repeatedly throughout a work session matter, even after you've already saved it once?"
+- question: "Work that you have not saved can be lost if the computer loses power."
+  type: true-false
+  answer: true
+  explanation: "It is in the working memory, often called RAM, which needs power. Saving puts it into storage, where it stays."
+
+- question: "You work for two hours and want to lose at most five minutes, whatever happens to the program. What is your rule, and what does it not protect you from?"
   type: short-answer
-  answer: "Each save writes the current state of the document to disk. Any changes made after the last save exist only in RAM and will be lost if the program crashes or the computer loses power. Saving frequently ensures that the amount of work you could lose at any moment is small."
-  explanation: "The file on disk only ever reflects the state it was in at your last save. If you saved once at the beginning of a 2-hour session and then the power goes out, you lose nearly all of your work. Frequent saves reduce that window of vulnerability to seconds or minutes rather than hours."
+  answer: "Save at least every five minutes, or after each paragraph if that is often enough. This does not help if the drive breaks or the device is lost. For that you need a copy in another place."
+  explanation: "At most you lose what came after the last saving."
 ```
 
 ## Explainer
 
-When you type into a word processor or any other application, your work initially exists only in the computer's **RAM (random access memory)** — a fast, temporary workspace that is erased the moment the program closes or the computer loses power. Saving a file is the act of copying that temporary work from RAM to permanent storage — your hard drive, SSD, or a cloud service. Until you save, your work is one power outage or crash away from being gone forever. This is why saving frequently is a fundamental habit, not a minor courtesy.
+When you write on a computer, there are two versions of your work side by side. One is the window you write in. The other is the file in storage.
 
-**Creating a file** starts a new blank document in an application and adds it to RAM. At this point, it has no location on disk and no name. When you first save with File → Save (or Ctrl/Cmd+S), the application asks you to choose a name and a location — a specific folder on your computer or in the cloud. From this point forward, that name and location define where your file lives on disk. The **file extension** (the part after the dot: .docx, .pdf, .xlsx) signals what kind of data the file contains and which applications can open it — knowledge you bring from understanding file types.
+The window is held in working memory, also called RAM. That memory empties when the power is gone. Storage is the part that keeps its content without power.
 
-**Opening a file** is the reverse process: the application reads the data from the file on disk and loads it into RAM so you can work with it. You can open the same file in multiple sessions — each time, the stored version on disk is loaded fresh into memory. The crucial implication is that changes you make after opening don't automatically flow back to disk; you have to save again explicitly to update the stored file. The file on disk only ever reflects the state it was in at your last save.
+Saving makes the file equal to the window. The first time, the program asks for a name and a place. Opening goes the other way: a copy of the file comes into the window.
 
-Keyboard shortcuts make saving fast enough that you can do it reflexively. **Ctrl+S (Windows) or Cmd+S (Mac)** saves immediately with no dialog if the file already has a name and location. **Ctrl+Shift+S / File → Save As** saves a new copy under a different name or location, leaving the original unchanged — useful when you want to make a variation without overwriting your current version. Many applications now include autosave (Microsoft 365, Google Docs), which saves to the cloud every few seconds automatically, but even these have limits: autosave may not capture your last few keystrokes after a crash, and it requires an internet connection to function. Building the habit of manual Ctrl+S saves protects you even in applications without autosave.
+Here is an example. A file called trip.txt holds one word: “tent”.
+
+1. You open it. The window holds “tent”, and so does the file.
+2. You add “rope”. The window holds “tent, rope”. The file still holds “tent”.
+3. You press Save. Both hold “tent, rope”.
+4. You add “lamp”. Then the power fails.
+5. What is left? The file, with “tent, rope”. “Lamp” was only in the window.
+
+“Save as” makes a second file with a new name. The first file stays as it was at its last saving. You go on working in the new one.
+
+Some programs save by themselves. Online text programs do it all the time. Word does it for files in OneDrive or SharePoint, which are Microsoft’s online storage. Word can also keep a rescue copy every few minutes. That is a spare copy for use after a crash. Its help page still advises you to press Save often.
+
+Automatic saving keeps your mistakes as well. “Undo” takes back your latest steps. The version history is a list of older states of a file.
+
+The rule is short. At most, you lose what came after the last saving. So save after each paragraph: press Ctrl and S, or Command and S on a Mac.

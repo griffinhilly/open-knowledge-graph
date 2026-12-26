@@ -1,0 +1,795 @@
+{
+ "topic": "grilling-basics",
+ "learner": "self",
+ "understand": {
+  "outside": "a grill stands outdoors only, at least 10 feet (3 meters) from any building, never in a garage, on a porch, under a roof or in a tent: carbon monoxide and fire",
+  "who": "a grown-up lights it, stays with it and does everything at it; you plan, and stay away from it",
+  "zones": "a hot side to brown, a cooler side to cook through",
+  "numbers": "safe inside temperatures, food thermometer in the thickest part, away from bone, while the food is still on the heat: poultry, also ground, 165°F (74°C); leftovers and casseroles 165°F (74°C); ground beef and pork 160°F (71°C); egg dishes 160°F (71°C); fish 145°F (63°C) or until it is opaque and flakes; whole cuts of beef, pork, veal and lamb 145°F (63°C), then 3 minutes of rest",
+  "clean": "clean plate and clean tongs for cooked food; marinade from raw meat is boiled or thrown out",
+  "hours": "food that spoils is out of the cold for at most 2 hours, 1 hour when it is hotter than 90°F (32°C); refrigerator 40°F (4°C) or below, freezer 0°F (-18°C)",
+  "coals": "coals can stay hot overnight and longer and give off carbon monoxide until they are cold: closed grill outdoors, two days"
+ },
+ "can": {
+  "zone": {
+   "claim": "transfer",
+   "does": "plans the place on the grill by thickness"
+  },
+  "inspect": {
+   "claim": "transfer",
+   "does": "finds the danger in a scene at the grill"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws a safe plan for a barbecue"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains to somebody why two zones beat one hot fire"
+  }
+ },
+ "errors": {
+  "brings-it-under-a-roof": {
+   "looks": "finds a place near a wall or under a roof good enough",
+   "suggests": "may think that an open door is enough air",
+   "next": "say: 10 feet from any building, nothing above"
+  },
+  "forgets-the-raw-plate": {
+   "looks": "overlooks the plate, tongs or sauce that touched raw meat",
+   "suggests": "may think fire cleans all",
+   "next": "follow the raw juice with your finger on the plan"
+  },
+  "one-heat-for-all": {
+   "looks": "puts everything over the strongest heat",
+   "suggests": "may think grilling is only high heat",
+   "next": "ask: is it done inside before it is black outside?"
+  },
+  "too-careful": {
+   "looks": "sends quick food to the cool side or calls a safe thing unsafe",
+   "suggests": "may see only the danger",
+   "next": "ask: how thick is it?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hot-side-cool-side",
+   "can": "zone",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "zone",
+    "groups": {
+     "h": "hot side only, a few minutes",
+     "t": "brown on the hot side, then finish on the cool side",
+     "k": "cool side from start to end"
+    },
+    "items": [
+     {
+      "t": "asparagus",
+      "g": "h",
+      "e": {
+       "t": "too-careful",
+       "k": "too-careful"
+      }
+     },
+     {
+      "t": "thin zucchini slices",
+      "g": "h",
+      "e": {
+       "t": "too-careful",
+       "k": "too-careful"
+      }
+     },
+     {
+      "t": "shrimp on sticks",
+      "g": "h",
+      "e": {
+       "t": "too-careful",
+       "k": "too-careful"
+      }
+     },
+     {
+      "t": "corn tortillas, just to warm them",
+      "g": "h",
+      "e": {
+       "t": "too-careful",
+       "k": "too-careful"
+      }
+     },
+     {
+      "t": "flat burgers, half an inch thick",
+      "g": "h",
+      "e": {
+       "t": "too-careful",
+       "k": "too-careful"
+      }
+     },
+     {
+      "t": "sliced bread for toast",
+      "g": "h",
+      "e": {
+       "t": "too-careful",
+       "k": "too-careful"
+      }
+     },
+     {
+      "t": "peach halves",
+      "g": "h",
+      "e": {
+       "t": "too-careful",
+       "k": "too-careful"
+      }
+     },
+     {
+      "t": "thin lamb cutlets",
+      "g": "h",
+      "e": {
+       "t": "too-careful",
+       "k": "too-careful"
+      }
+     },
+     {
+      "t": "firm cheese slices made for grilling",
+      "g": "h",
+      "e": {
+       "t": "too-careful",
+       "k": "too-careful"
+      }
+     },
+     {
+      "t": "spring onions",
+      "g": "h",
+      "e": {
+       "t": "too-careful",
+       "k": "too-careful"
+      }
+     },
+     {
+      "t": "bone-in chicken thighs",
+      "g": "t",
+      "e": {
+       "h": "one-heat-for-all",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "a pork chop two inches thick",
+      "g": "t",
+      "e": {
+       "h": "one-heat-for-all",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "a thick beef steak",
+      "g": "t",
+      "e": {
+       "h": "one-heat-for-all",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "chicken drumsticks",
+      "g": "t",
+      "e": {
+       "h": "one-heat-for-all",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "a thick swordfish steak",
+      "g": "t",
+      "e": {
+       "h": "one-heat-for-all",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "stuffed burgers, thick as a fist",
+      "g": "t",
+      "e": {
+       "h": "one-heat-for-all",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "duck legs",
+      "g": "t",
+      "e": {
+       "h": "one-heat-for-all",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "a lamb leg, opened flat but still thick",
+      "g": "t",
+      "e": {
+       "h": "one-heat-for-all",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "a thick turkey breast half",
+      "g": "t",
+      "e": {
+       "h": "one-heat-for-all",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "big cauliflower steaks",
+      "g": "t",
+      "e": {
+       "h": "one-heat-for-all",
+       "k": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a whole chicken, two hours",
+      "g": "k",
+      "e": {
+       "h": "one-heat-for-all",
+       "t": "one-heat-for-all"
+      }
+     },
+     {
+      "t": "a pork shoulder for the whole afternoon",
+      "g": "k",
+      "e": {
+       "h": "one-heat-for-all",
+       "t": "one-heat-for-all"
+      }
+     },
+     {
+      "t": "whole potatoes with foil around them",
+      "g": "k",
+      "e": {
+       "h": "one-heat-for-all",
+       "t": "one-heat-for-all"
+      }
+     },
+     {
+      "t": "chicken with a sweet, sticky sauce already on it",
+      "g": "k",
+      "e": {
+       "h": "one-heat-for-all",
+       "t": "one-heat-for-all"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "a whole pumpkin, filled with rice",
+      "g": "k",
+      "e": {
+       "h": "one-heat-for-all",
+       "t": "one-heat-for-all"
+      }
+     },
+     {
+      "t": "a rack of ribs, four hours",
+      "g": "k",
+      "e": {
+       "h": "one-heat-for-all",
+       "t": "one-heat-for-all"
+      }
+     },
+     {
+      "t": "a pan of baked beans",
+      "g": "k",
+      "e": {
+       "h": "one-heat-for-all",
+       "t": "one-heat-for-all"
+      }
+     },
+     {
+      "t": "an apple crisp in an iron pan",
+      "g": "k",
+      "e": {
+       "h": "one-heat-for-all",
+       "t": "one-heat-for-all"
+      }
+     },
+     {
+      "t": "a whole turkey",
+      "g": "k",
+      "e": {
+       "h": "one-heat-for-all",
+       "t": "one-heat-for-all"
+      }
+     },
+     {
+      "t": "a big beef brisket",
+      "g": "k",
+      "e": {
+       "h": "one-heat-for-all",
+       "t": "one-heat-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "grill-inspector",
+   "can": "inspect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "inspect",
+    "groups": {
+     "o": "the place",
+     "g": "the way the food is handled",
+     "w": "who is at the grill, and how",
+     "n": "nothing"
+    },
+    "items": [
+     {
+      "t": "It rains, so the charcoal grill moves into the open garage.",
+      "g": "o",
+      "e": {
+       "g": "brings-it-under-a-roof",
+       "w": "brings-it-under-a-roof",
+       "n": "brings-it-under-a-roof"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The power is out. A family cooks on a charcoal grill in the living room, windows open.",
+      "g": "o",
+      "e": {
+       "g": "brings-it-under-a-roof",
+       "w": "brings-it-under-a-roof",
+       "n": "brings-it-under-a-roof"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A small camping grill warms the tent after dinner.",
+      "g": "o",
+      "e": {
+       "g": "brings-it-under-a-roof",
+       "w": "brings-it-under-a-roof",
+       "n": "brings-it-under-a-roof"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The gas grill stands under the porch roof, beside the wall.",
+      "g": "o",
+      "e": {
+       "g": "brings-it-under-a-roof",
+       "w": "brings-it-under-a-roof",
+       "n": "brings-it-under-a-roof"
+      }
+     },
+     {
+      "t": "The grill smokes on a balcony with a roof above.",
+      "g": "o",
+      "e": {
+       "g": "brings-it-under-a-roof",
+       "w": "brings-it-under-a-roof",
+       "n": "brings-it-under-a-roof"
+      }
+     },
+     {
+      "t": "Three feet from the grill hangs a dry hedge over the fence, beside the shed.",
+      "g": "o",
+      "e": {
+       "g": "brings-it-under-a-roof",
+       "w": "brings-it-under-a-roof",
+       "n": "brings-it-under-a-roof"
+      }
+     },
+     {
+      "t": "The coals look dead, so the grill is rolled into the hall for the night.",
+      "g": "o",
+      "e": {
+       "g": "brings-it-under-a-roof",
+       "w": "brings-it-under-a-roof",
+       "n": "brings-it-under-a-roof"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A grill in the back of a van, doors open, on a wet beach day.",
+      "g": "o",
+      "e": {
+       "g": "brings-it-under-a-roof",
+       "w": "brings-it-under-a-roof",
+       "n": "brings-it-under-a-roof"
+      }
+     },
+     {
+      "t": "Cooked burgers go back on the platter that held the raw ones.",
+      "g": "g",
+      "e": {
+       "o": "forgets-the-raw-plate",
+       "w": "forgets-the-raw-plate",
+       "n": "forgets-the-raw-plate"
+      }
+     },
+     {
+      "t": "The brush goes from the raw chicken’s marinade to the finished vegetables.",
+      "g": "g",
+      "e": {
+       "o": "forgets-the-raw-plate",
+       "w": "forgets-the-raw-plate",
+       "n": "forgets-the-raw-plate"
+      }
+     },
+     {
+      "t": "Potato salad: two hours in the sun, 95°F.",
+      "g": "g",
+      "e": {
+       "o": "forgets-the-raw-plate",
+       "w": "forgets-the-raw-plate",
+       "n": "forgets-the-raw-plate"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The chicken is grilled halfway at noon and finished at six.",
+      "g": "g",
+      "e": {
+       "o": "forgets-the-raw-plate",
+       "w": "forgets-the-raw-plate",
+       "n": "forgets-the-raw-plate"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Burgers come off when they are brown: 148°F inside.",
+      "g": "g",
+      "e": {
+       "o": "forgets-the-raw-plate",
+       "w": "forgets-the-raw-plate",
+       "n": "forgets-the-raw-plate"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Raw kebabs thaw on the garden table all morning.",
+      "g": "g",
+      "e": {
+       "o": "forgets-the-raw-plate",
+       "w": "forgets-the-raw-plate",
+       "n": "forgets-the-raw-plate"
+      }
+     },
+     {
+      "t": "One fork turns raw sausages and then hands round the bread.",
+      "g": "g",
+      "e": {
+       "o": "forgets-the-raw-plate",
+       "w": "forgets-the-raw-plate",
+       "n": "forgets-the-raw-plate"
+      }
+     },
+     {
+      "t": "Drumsticks, black outside, 140°F at the thickest spot.",
+      "g": "g",
+      "e": {
+       "o": "forgets-the-raw-plate",
+       "w": "forgets-the-raw-plate",
+       "n": "forgets-the-raw-plate"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A girl of eight turns the sausages, and the grown-ups sit at the table.",
+      "g": "w",
+      "e": {
+       "o": "wrong-group",
+       "g": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The cook leaves to fetch drinks from the shop; the burners are on.",
+      "g": "w",
+      "e": {
+       "o": "wrong-group",
+       "g": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Somebody squirts lighter fluid on coals that already glow.",
+      "g": "w",
+      "e": {
+       "o": "wrong-group",
+       "g": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Two boys play ball beside the hot grill.",
+      "g": "w",
+      "e": {
+       "o": "wrong-group",
+       "g": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A teenager lights the gas with the lid shut.",
+      "g": "w",
+      "e": {
+       "o": "wrong-group",
+       "g": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The cook’s long scarf hangs over the flames.",
+      "g": "w",
+      "e": {
+       "o": "wrong-group",
+       "g": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Water is thrown on burning fat to put it out.",
+      "g": "w",
+      "e": {
+       "o": "wrong-group",
+       "g": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The next morning a child empties the ash into a paper bag with bare hands.",
+      "g": "w",
+      "e": {
+       "o": "wrong-group",
+       "g": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Grill on flat ground in the yard, 15 feet from the house, a grown-up beside it.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "g": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "Vegetables and chicken lie on two boards, and there are two pairs of tongs.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "g": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "The chicken shows 166°F, a bit pink at the bone, and comes to a clean plate.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "g": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "Halal sausages have a grate and tongs of their own.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "g": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "The small ones play on the other side of the yard, and one grown-up watches them.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "g": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "Marinade was set aside in a clean bowl before the meat went into the rest.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "g": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "The potato salad stands in a bowl of ice until all sit down.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "g": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "After dinner the closed grill stays outside, away from the house, for two days.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "g": "too-careful",
+       "w": "too-careful"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-yard",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "yard": "a yard of 40 by 30 feet, house on one side, a shed, a tree with low branches, six guests, two toddlers",
+      "key": "grill at least 10 feet from house and shed, not under the tree; play corner on the far side; table between"
+     },
+     {
+      "yard": "a park with tables, trees and a fixed grill, eight guests, a cooler, no tap",
+      "key": "two coolers, one for raw meat; hand wipes and water in a can; clean plate packed on top"
+     },
+     {
+      "yard": "a flat with a roofed balcony, four guests, a small charcoal grill",
+      "key": "no grill here: a roof and walls hold gas and heat; oven or pan inside with a grown-up, or a public grill place"
+     },
+     {
+      "yard": "a yard at 96°F, ten guests, chicken, corn, potato salad, a guest who eats no meat",
+      "key": "cold food on ice, one hour at most; corn on a clean grate or foil before the chicken; own tongs"
+     }
+    ]
+   },
+   "materials": "paper, a ruler and a pencil",
+   "setup": "plan this one: {yard}",
+   "ask": "draw it to scale: where does the grill stand, where do people sit, where do small ones play? | mark the way of the raw food in red and of the cooked food in blue: do they cross? | who stays at the grill the whole time? | what is the plan if it rains? | compare: {key}",
+   "watch": [
+    {
+     "see": "If the grill stands 10 feet from everything",
+     "means": "You used the main rule.",
+     "next": "Now look up: is there a branch or a roof?"
+    },
+    {
+     "see": "If red and blue cross",
+     "means": "Raw juice meets cooked food there.",
+     "next": "Second plate, second tongs."
+    },
+    {
+     "see": "If your rain plan is the garage",
+     "means": "People have died that way: the gas has no smell.",
+     "next": "A grown-up cooks inside on the stove, or you all wait for another day."
+    },
+    {
+     "see": "If you gave yourself a job at the grill",
+     "means": "Your jobs are the plan, the cold food and the table.",
+     "next": "A grown-up works at the fire."
+    }
+   ],
+   "safety": "paper only; nobody goes near a grill for this"
+  },
+  {
+   "id": "explain-the-two-zones",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "log": "chicken thigh over the hot side: after 5 minutes brown and 70°F inside; after 15 minutes black and 120°F inside",
+      "key": "the outside runs ahead; after browning it belongs on the cool side, lid shut, until 165°F"
+     },
+     {
+      "log": "thin zucchini on the cool side: after 5 minutes pale; after 15 minutes limp and gray",
+      "key": "it is thin: the hot side browns it before it goes limp"
+     },
+     {
+      "log": "a thick chop, hot side 3 minutes a turn, then cool side with lid: 12 minutes later 146°F, brown",
+      "key": "just right: color first, then the middle; 145°F and 3 minutes of rest"
+     },
+     {
+      "log": "chicken with sweet sauce over the hot side: black after 4 minutes, 60°F inside",
+      "key": "sugar burns early; cool side first, sauce at the end"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a cook’s log: {log}",
+   "ask": "draw two lines over time: outside and inside | when is it safe, when is it burnt? do the lines leave a gap in which it is good? | what does the cool side do to the two lines? | write two sentences for the cook | compare: {key}",
+   "watch": [
+    {
+     "see": "If your two lines run apart",
+     "means": "That is the trouble with thick food.",
+     "next": "Show how the cool side brings them together."
+    },
+    {
+     "see": "If you called it done because it is black",
+     "means": "Color is the outside.",
+     "next": "Look at the inside line and at the number."
+    },
+    {
+     "see": "If you would only lower the flame",
+     "means": "It works, but then nothing browns.",
+     "next": "Two zones give both."
+    },
+    {
+     "see": "If you eat no meat",
+     "means": "Take a thick slab of squash: brown outside, hard inside.",
+     "next": "The lines look the same."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "lighting, turning, measuring at a grill": "fire and gas: a grown-up only",
+  "how to test hoses or change a tank": "a grown-up with the booklet"
+ },
+ "lines": {
+  "zone": "a grill with a hot side and a cooler side with a lid. what is the cook’s plan for this food?",
+  "zone.h": "it is thin or tender, so the middle is done before the outside burns",
+  "zone.t": "it is thick: over strong heat alone it would be black outside and raw inside",
+  "zone.k": "it needs long, or it would burn, melt or dry out over strong heat",
+  "zone.w1": "browned first, then they soften inside where it is cooler",
+  "zone.w2": "sugar burns before the chicken is done; other cooks add the sauce at the very end",
+  "inspect": "you read a report about a barbecue. what must change?",
+  "inspect.o": "a grill needs open air on all sides, at least 10 feet (3 meters) from any building: its gas can kill, and its heat can set things on fire",
+  "inspect.g": "raw juices, or hours in the warm, bring germs to food that nobody cooks again",
+  "inspect.w": "a grown-up stays with a hot grill, and nobody else comes near; it stays hot long after the meal",
+  "inspect.n": "the place, the food and the people are as they should be",
+  "inspect.w1": "an open garage door does not let enough of the gas out",
+  "inspect.w2": "open windows are not enough; carbon monoxide has no smell",
+  "inspect.w3": "charcoal gives off carbon monoxide as long as it glows, and the gas can kill people in their sleep",
+  "inspect.w4": "coals give off carbon monoxide until they are quite cold",
+  "inspect.w5": "above 90°F (32°C) the limit is one hour",
+  "inspect.w6": "half-cooked meat stays warm for hours; food that is cooked in two steps goes from one straight to the other",
+  "inspect.w7": "ground beef needs 160°F (71°C); brown proves nothing",
+  "inspect.w8": "poultry needs 165°F (74°C)",
+  "inspect.w9": "the flame can jump back along the stream",
+  "inspect.w10": "gas collects under a shut lid and can blow up",
+  "inspect.w11": "water makes burning fat spray; the grown-up shuts the lid and the burners if that is safe",
+  "inspect.w12": "coals can glow inside the ash overnight and longer: a grown-up leaves them two days"
+ },
+ "sources": [
+  "https://www.cpsc.gov/s3fs-public/GasGrill_factsheet_2013.pdf (read)",
+  "https://www.cdc.gov/carbon-monoxide/about/index.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/handling-food-safely-while-eating-outdoors",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://charleston-sc.gov/705/Grilling-Safety",
+  "glowing coals for a day, lighter fluid, lid open when lighting: search summaries and general knowledge",
+  "https://www.kingsford.com/grill-basics/how-to-put-out-charcoal-grill (opened: at least two days)"
+ ]
+}

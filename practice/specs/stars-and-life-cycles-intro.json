@@ -1,0 +1,817 @@
+{
+ "topic": "stars-and-life-cycles-intro",
+ "learner": "self",
+ "understand": {
+  "what": "a star is a ball of hot gas held together by its own gravity; in its core hydrogen is fused into helium, and that sets energy free",
+  "balance": "gravity pulls inward, the hot gas presses outward; for most of its life the two are even",
+  "mass": "the mass decides: a heavy star has more fuel but uses it up far faster, so it lives a much shorter time",
+  "ends": "a star like the Sun swells to a red giant, sheds its outer layers and leaves a white dwarf; from about 7 or 8 Sun masses on a star ends as a supernova and leaves a neutron star or a black hole",
+  "color": "blue stars are hotter than red ones",
+  "stuff": "most of the carbon, oxygen and iron in us was made in stars or when stars exploded; the hydrogen is from the beginning of the universe",
+  "know": "nobody watches one star grow old; people compare many stars of all ages"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a small red star, one like the Sun and a heavy blue star apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains lives and ends of stars with mass, fuel and balance, and finds wrong steps"
+  },
+  "trees": {
+   "claim": "transfer",
+   "does": "puts single pictures in order by reasons, as astronomers do"
+  },
+  "strip": {
+   "claim": "explain",
+   "does": "draws the life of stars to scale and explains the difference"
+  }
+ },
+ "errors": {
+  "thinks-more-fuel-lasts-longer": {
+   "looks": "expects the heavy star to live longer",
+   "suggests": "a larger tank lasts longer in daily life",
+   "next": "ask: and how much does it use each second?"
+  },
+  "thinks-stars-burn-like-fire": {
+   "looks": "takes fusion for a fire",
+   "suggests": "people say that stars burn",
+   "next": "ask: where would the oxygen come from?"
+  },
+  "mixes-up-the-colors": {
+   "looks": "takes red for hot and blue for cool",
+   "suggests": "taps are marked that way",
+   "next": "think of iron: it glows red first, then yellow, then white"
+  },
+  "mixes-up-the-ends": {
+   "looks": "gives a star the end of another kind of star",
+   "suggests": "the names are new",
+   "next": "ask first: how heavy is it?"
+  },
+  "mixes-up-the-order": {
+   "looks": "puts the stages in the wrong order",
+   "suggests": "may have learned the names without the reasons",
+   "next": "ask: what is it using up at this stage?"
+  },
+  "slips-in-the-numbers": {
+   "looks": "gets the numbers wrong",
+   "suggests": "millions and billions sound alike",
+   "next": "a billion is a thousand millions"
+  },
+  "says-more-than-is-known": {
+   "looks": "says more than the facts give",
+   "suggests": "the story is so good",
+   "next": "ask: all of it, or most of it?"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-star-is-meant",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "star",
+    "groups": {
+     "r": "a small red star (red dwarf)",
+     "s": "a star like the Sun",
+     "b": "a heavy blue star"
+    },
+    "items": [
+     {
+      "t": "About three of four stars in our galaxy are of this kind.",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-ends",
+       "b": "thinks-more-fuel-lasts-longer"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "None of them has died of old age yet; the universe is too young for that.",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-ends",
+       "b": "thinks-more-fuel-lasts-longer"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "It has a tenth of the mass of the Sun and glows at under 3,000 degrees Celsius.",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-ends",
+       "b": "thinks-more-fuel-lasts-longer"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "It uses its fuel so slowly that it outlives all the others.",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-ends",
+       "b": "thinks-more-fuel-lasts-longer"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The star nearest to us after the Sun is one, and you cannot see it without a telescope.",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-ends",
+       "b": "thinks-more-fuel-lasts-longer"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Of the three it has the least mass and the least light.",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-ends",
+       "b": "thinks-more-fuel-lasts-longer"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A planet would have to circle very close to it to be warm.",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-ends",
+       "b": "thinks-more-fuel-lasts-longer"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "It is still in its first long stage after 100 billion years.",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-ends",
+       "b": "thinks-more-fuel-lasts-longer"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "It shines steadily for about 10 billion years in all.",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-ends",
+       "b": "mixes-up-the-ends"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "In about 5 billion years it will swell into a red giant.",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-ends",
+       "b": "mixes-up-the-ends"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "It ends as a white dwarf, about as large as the Earth.",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-ends",
+       "b": "mixes-up-the-ends"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Its surface is about 5,500 degrees Celsius.",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-ends",
+       "b": "mixes-up-the-ends"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "About 6 in 100 stars in our galaxy are of its kind.",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-ends",
+       "b": "mixes-up-the-ends"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "When it dies, it sheds a glowing shell of gas, called a planetary nebula.",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-ends",
+       "b": "mixes-up-the-ends"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "It is brighter than most stars, but far from the brightest.",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-ends",
+       "b": "mixes-up-the-ends"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "It is the only one of the three kinds beside which we know of life.",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-ends",
+       "b": "mixes-up-the-ends"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "It uses up its fuel within a few million years.",
+      "g": "b",
+      "e": {
+       "r": "thinks-more-fuel-lasts-longer",
+       "s": "mixes-up-the-ends"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "It ends in a supernova.",
+      "g": "b",
+      "e": {
+       "r": "thinks-more-fuel-lasts-longer",
+       "s": "mixes-up-the-ends"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Its core can become a black hole.",
+      "g": "b",
+      "e": {
+       "r": "thinks-more-fuel-lasts-longer",
+       "s": "mixes-up-the-ends"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Its surface is over 25,000 degrees Celsius.",
+      "g": "b",
+      "e": {
+       "r": "thinks-more-fuel-lasts-longer",
+       "s": "mixes-up-the-ends"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "It is found near the cloud in which it was born; it has no time to go far.",
+      "g": "b",
+      "e": {
+       "r": "thinks-more-fuel-lasts-longer",
+       "s": "mixes-up-the-ends"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Thousands of times brighter than the Sun, it can be seen from very far away.",
+      "g": "b",
+      "e": {
+       "r": "thinks-more-fuel-lasts-longer",
+       "s": "mixes-up-the-ends"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "In its core heavier and heavier elements are fused, up to iron.",
+      "g": "b",
+      "e": {
+       "r": "thinks-more-fuel-lasts-longer",
+       "s": "mixes-up-the-ends"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "It leaves a neutron star that is as wide as a city.",
+      "g": "b",
+      "e": {
+       "r": "thinks-more-fuel-lasts-longer",
+       "s": "mixes-up-the-ends"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Its gas is stirred all through, so it can use nearly all of its hydrogen.",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-ends",
+       "b": "thinks-more-fuel-lasts-longer"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Even close by, it would look dim and deep orange.",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-ends",
+       "b": "thinks-more-fuel-lasts-longer"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "When it becomes a red giant, it will swallow its nearest planets.",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-ends",
+       "b": "mixes-up-the-ends"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Of the three, its surface is neither the hottest nor the coolest.",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-ends",
+       "b": "mixes-up-the-ends"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "It is the rarest of the three kinds.",
+      "g": "b",
+      "e": {
+       "r": "thinks-more-fuel-lasts-longer",
+       "s": "mixes-up-the-ends"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "When it dies, it can shine like a whole galaxy for some weeks.",
+      "g": "b",
+      "e": {
+       "r": "thinks-more-fuel-lasts-longer",
+       "s": "mixes-up-the-ends"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-does-the-star-do-that",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "starwhy",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Star A has 10 times the fuel of the Sun and uses it up 3,000 times as fast. The Sun lasts 10 billion years.",
+      "a": "about 30 million years",
+      "no": {
+       "about 100 billion years": "thinks-more-fuel-lasts-longer",
+       "about 30 billion years": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Car A has a tank of 100 gallons and uses 50 an hour. Car B has 10 gallons and uses 1 an hour.",
+      "a": "car B",
+      "no": {
+       "car A, it has the larger tank": "thinks-more-fuel-lasts-longer",
+       "both the same time": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The Sun burns like a campfire.”",
+      "a": "It fuses hydrogen, with no oxygen.",
+      "no": {
+       "It has burned out long ago.": "says-more-than-is-known",
+       "It is not hot enough to burn.": "thinks-stars-burn-like-fire"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A star has shone steadily for billions of years.",
+      "a": "Its hot gas presses outward.",
+      "no": {
+       "It has a hard shell of rock.": "says-more-than-is-known",
+       "It has no gravity of its own.": "says-more-than-is-known"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A star like the Sun has used up the hydrogen in its core.",
+      "a": "It swells up to a red giant.",
+      "no": {
+       "It explodes as a supernova.": "mixes-up-the-ends",
+       "It becomes a cloud at once.": "mixes-up-the-order"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The Sun will end in a supernova.”",
+      "a": "It has too little mass.",
+      "no": {
+       "It has too much helium.": "mixes-up-the-ends",
+       "It has too many planets.": "says-more-than-is-known"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In the core of a heavy star, fusion has reached iron.",
+      "a": "Fusing iron sets no energy free.",
+      "no": {
+       "Iron is a metal and too heavy.": "mixes-up-the-ends",
+       "The iron cools and turns to rock.": "thinks-stars-burn-like-fire"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "One star looks blue-white, another reddish.",
+      "a": "how hot the surface is",
+      "no": {
+       "how far away the star is": "mixes-up-the-colors",
+       "how large the star is": "mixes-up-the-colors"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A poker in a forge glows red, then orange, then yellow-white.",
+      "a": "a white one",
+      "no": {
+       "a red one": "mixes-up-the-colors",
+       "an orange one": "mixes-up-the-colors"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A red giant is cooler at its surface than the Sun, but gives off far more light.",
+      "a": "Its surface is truly enormous.",
+      "no": {
+       "Red light is the strongest.": "mixes-up-the-colors",
+       "It is the hottest of all.": "mixes-up-the-colors"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Nobody has watched one star from birth to death.",
+      "a": "from many stars of all ages",
+      "no": {
+       "from old drawings of one star": "says-more-than-is-known",
+       "from waiting for the next one": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "All stars of a cluster were born at about the same time. The blue ones are missing.",
+      "a": "The cluster is rather old.",
+      "no": {
+       "The cluster is very young.": "thinks-more-fuel-lasts-longer",
+       "It never had heavy stars.": "says-more-than-is-known"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A second cluster still has many bright blue stars.",
+      "a": "It is young.",
+      "no": {
+       "It is very old.": "thinks-more-fuel-lasts-longer",
+       "It is close to us.": "mixes-up-the-colors"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Every atom in your body was made in a star that exploded.”",
+      "a": "Much of it, but by no means all.",
+      "no": {
+       "All of it, down to each atom.": "says-more-than-is-known",
+       "None of it, stars are too hot.": "says-more-than-is-known"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A star is 500 light-years away.",
+      "a": "500 years ago",
+      "no": {
+       "last night at sunset": "slips-in-the-numbers",
+       "5 million years ago": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“That star may be long dead, though we see it.” It has some millions of years left and is 500 light-years away.",
+      "a": "not very likely",
+      "no": {
+       "nearly certain": "says-more-than-is-known",
+       "completely impossible": "says-more-than-is-known"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The Sun is about 4.6 billion years old and lasts about 10 in its main stage.",
+      "a": "about 5 billion years",
+      "no": {
+       "about 5 million years": "slips-in-the-numbers",
+       "about 15 billion years": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A white dwarf no longer fuses anything.",
+      "a": "It is still hot from before.",
+      "no": {
+       "It is lit by other stars.": "says-more-than-is-known",
+       "It burns its own ashes.": "thinks-stars-burn-like-fire"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A white dwarf has about half the mass of the Sun and the size of the Earth.",
+      "a": "It is packed very tightly.",
+      "no": {
+       "It is as thin as mist.": "slips-in-the-numbers",
+       "It is ordinary rock.": "thinks-stars-burn-like-fire"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Lena: 1 Planetary nebulas look round. 2 Planets are round. 3 So planetary nebulas are made of planets.",
+      "a": "step 3",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 2": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Put in order: red giant, cloud of gas, white dwarf, steady star.",
+      "a": "red giant",
+      "no": {
+       "steady star": "mixes-up-the-order",
+       "white dwarf": "mixes-up-the-order"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A cloud of gas shrinks under its own gravity.",
+      "a": "It gets hotter and hotter.",
+      "no": {
+       "It gets colder and freezes.": "mixes-up-the-order",
+       "It gets empty like a ring.": "mixes-up-the-order"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A clump of gas has only a hundredth of the mass of the Sun.",
+      "a": "no true star",
+      "no": {
+       "a supernova": "mixes-up-the-ends",
+       "a blue star": "thinks-more-fuel-lasts-longer"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In 1054 people in China wrote of a new star that shone by day for weeks. At that place there is a growing cloud now.",
+      "a": "the end of a star",
+      "no": {
+       "the birth of a star": "mixes-up-the-order",
+       "a passing comet": "says-more-than-is-known"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The Sun is a small, ordinary star.”",
+      "a": "It outshines most stars.",
+      "no": {
+       "It is the largest of all.": "says-more-than-is-known",
+       "It is the smallest kind.": "mixes-up-the-ends"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "many-trees-one-hour",
+   "can": "trees",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a cloud of gas; a small steady yellow-white star; a swollen red one; a round shell of gas with a tiny hot point in it; a lone white dwarf",
+      "k": "in just this order: a star like the Sun"
+     },
+     {
+      "s": "a cloud of gas; a bright blue star; a huge red one; a sudden flash; a ragged cloud with a tiny fast-turning star in it",
+      "k": "in just this order: a heavy star, a supernova, a neutron star"
+     }
+    ]
+   },
+   "materials": "paper, pencil, five slips",
+   "setup": "write or draw each on a slip of its own: {s}",
+   "ask": "shuffle the slips and lay them face up | imagine a visitor who has one hour in a forest: how could they find out how trees grow, without waiting? | order the slips in the same way; write between them why one follows from the other: what is used up? what gives way? | compare: {k} | how long is each stage? mark the longest one with a long line | which stage will you find most often when you look at many stars? why?",
+   "watch": [
+    {
+     "see": "your order is right but the reasons are missing",
+     "means": "that means you remember a picture",
+     "next": "next, write for each step: gravity or pressure, who is winning?"
+    },
+    {
+     "see": "the red star comes first",
+     "means": "that means it looks young or cool",
+     "next": "next, ask what must be used up before a star swells"
+    },
+    {
+     "see": "you say: the longest stage is seen most often",
+     "means": "that means you think like an astronomer",
+     "next": "next, use it for a street: which age of people do you meet most?"
+    },
+    {
+     "see": "both kinds of star end the same way",
+     "means": "that means the mass is missing",
+     "next": "next, write the mass beside each star"
+    }
+   ],
+   "safety": "the pictures are in your head or in a book; never look at the Sun, not through dark glasses, binoculars or a telescope either"
+  },
+  {
+   "id": "life-on-a-strip",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "the Sun",
+      "l": "10 billion years",
+      "c": "1 meter",
+      "x": "today is at 46 centimeters"
+     },
+     {
+      "t": "a star of 10 Sun masses",
+      "l": "about 30 million years",
+      "c": "3 millimeters",
+      "x": "the last dinosaurs lived about 66 million years ago: longer than its whole life"
+     },
+     {
+      "t": "a small red star",
+      "l": "over 1,000 billion years",
+      "c": "over 100 meters",
+      "x": "the universe so far would be only 1 meter 38"
+     }
+    ]
+   },
+   "materials": "strips of paper, ruler, pencil",
+   "setup": "scale: 1 centimeter for 100 million years | the star: {t}; it lasts {l}",
+   "ask": "work out how long its strip must be; compare: {c} | make the strip, or, if it is too long, say what in your street or home is about that long | mark something on it: {x} | the heavy star has more fuel; write two sentences on why its strip is the shortest | which star would you choose for a planet on which life needs 4 billion years? why not the others? | explain it to somebody with two cars: large tank, small tank",
+   "watch": [
+    {
+     "see": "your strip for the heavy star is the longest",
+     "means": "that means more fuel seemed to win",
+     "next": "next, ask how much it uses in a second"
+    },
+    {
+     "see": "millions and billions got mixed up",
+     "means": "that means it happens to nearly everybody",
+     "next": "next, write the zeros one below the other"
+    },
+    {
+     "see": "you leave out the red star because planets near it may get flares",
+     "means": "that means you know more than the card",
+     "next": "next, write it down as an open question"
+    },
+    {
+     "see": "your car story has numbers in it",
+     "means": "that means it can be checked",
+     "next": "next, let the other one work it out"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "constellations": "stars-and-constellations",
+  "the chart of color against brightness": "hertzsprung-russell-diagram",
+  "the limit between the two ends": "the topic page says 8 Sun masses, a NASA page about 7: no question asks for a star between them",
+  "looking at the Sun": "never; no card needs the sky"
+ },
+ "jobs": {
+  "why always": "ask game: why heavy stars die young",
+  "find the error": "ask game: worked arguments",
+  "new use": "card many-trees-one-hour"
+ },
+ "sources": [
+  "https://science.nasa.gov/universe/stars/ (opened: lives from a few million to trillions of years; stages; white dwarf about as large as the Earth; iron core)",
+  "https://science.nasa.gov/sun/facts/ (opened: 4.6 billion years old, about 5 billion to go; core 15 million, surface 5,500 degrees Celsius; will swallow Mercury and Venus, perhaps the Earth)",
+  "https://science.nasa.gov/exoplanets/stars/ (opened: colors, lifetimes; red dwarfs 73 percent, orange 13, like the Sun 6)",
+  "https://imagine.gsfc.nasa.gov/science/objects/stars1.html (opened: more than about 7 Sun masses: supernova; Sun about 10 billion years in the main stage)",
+  "from memory: brightness rises with about the 3.5th power of the mass; iron glows red, then yellow, then white; carbon and nitrogen come in large part from stars that did not explode; nearest star after the Sun about 4.2 light-years; Betelgeuse a red supergiant; supernova of 1054 and the Crab Nebula"
+ ],
+ "lines": {
+  "star": "which star does this fit?",
+  "star.r": "light, cool, thrifty: it lives for trillions of years",
+  "star.s": "in between: about 10 billion years, then a white dwarf",
+  "star.b": "at least ten Sun masses: hot, bright, short-lived",
+  "star.w1": "many, and too faint to see with the naked eye",
+  "star.w2": "trillions of years against 13.8 billion",
+  "star.w3": "cool for a star",
+  "star.w4": "little fuel, far less use",
+  "star.w5": "Proxima Centauri",
+  "star.w6": "the smallest kind of true star",
+  "star.w7": "it gives off little heat",
+  "star.w8": "none of the others would be",
+  "star.w9": "the main stage",
+  "star.w10": "this one is about halfway",
+  "star.w11": "the hot core is left",
+  "star.w12": "between red and blue",
+  "star.w13": "not so common as one thinks",
+  "star.w14": "it has nothing to do with planets",
+  "star.w15": "most are small and red",
+  "star.w16": "the only known life is beside the Sun",
+  "star.w17": "much fuel, far greater use",
+  "star.w18": "its core falls in",
+  "star.w19": "only the heaviest leave one",
+  "star.w20": "the hottest of the three",
+  "star.w21": "it dies young",
+  "star.w22": "rare, and still easy to see",
+  "star.w23": "only such stars get hot enough",
+  "star.w24": "what is left of the core",
+  "starwhy.i1": "How long does star A last?",
+  "starwhy.i1.why": "10 divided by 3,000 is 1/300; 10 billion divided by 300",
+  "starwhy.i2": "Which drives longer?",
+  "starwhy.i2.why": "2 hours against 10; stars behave in the same way",
+  "starwhy.i3": "What is wrong with that?",
+  "starwhy.i3.why": "nuclei of hydrogen are fused; a fire of that size would have gone out after some thousands of years",
+  "starwhy.i4": "Why does it not fall in on itself?",
+  "starwhy.i4.why": "pressure outward and gravity inward are even",
+  "starwhy.i5": "What happens next?",
+  "starwhy.i5.why": "the core shrinks and gets hotter, and the outer layers swell",
+  "starwhy.i6": "Why not?",
+  "starwhy.i6.why": "it would take about 7 or 8 times its mass",
+  "starwhy.i7": "Why does the star collapse now?",
+  "starwhy.i7.why": "nothing holds against gravity any more; the core falls in within a second or so",
+  "starwhy.i8": "What does the color tell you?",
+  "starwhy.i8.why": "blue-white is hotter",
+  "starwhy.i9": "Which star is like the poker at its hottest?",
+  "starwhy.i9.why": "even hotter things shine blue-white",
+  "starwhy.i10": "How can that be?",
+  "starwhy.i10.why": "each patch gives less, but there are thousands of times as many patches",
+  "starwhy.i11": "How do we know the order of stages?",
+  "starwhy.i11.why": "as one can learn in a single day in a forest how trees grow",
+  "starwhy.i12": "What does that tell you?",
+  "starwhy.i12.why": "the heavy blue ones die first",
+  "starwhy.i13": "What do you conclude?",
+  "starwhy.i13.why": "they last only some million years",
+  "starwhy.i14": "What is right?",
+  "starwhy.i14.why": "hydrogen is from the beginning of the universe; much carbon came from stars that did not explode",
+  "starwhy.i15": "When did the light that we see tonight set out?",
+  "starwhy.i15.why": "a light-year is the way light goes in one year",
+  "starwhy.i16": "How likely is that?",
+  "starwhy.i16.why": "500 years are a tiny part of its life",
+  "starwhy.i17": "How much is left?",
+  "starwhy.i17.why": "10 minus 4.6; so nobody has to worry about it",
+  "starwhy.i18": "Why does it still shine?",
+  "starwhy.i18.why": "it cools for billions of years, like an iron taken from the fire",
+  "starwhy.i19": "What follows about its matter?",
+  "starwhy.i19.why": "a teaspoon of it would weigh tons on Earth",
+  "starwhy.i20": "Which step is wrong?",
+  "starwhy.i20.why": "it is the gas that an old star has shed; the name is an old mistake",
+  "starwhy.i21": "What comes third?",
+  "starwhy.i21.why": "cloud, steady star, red giant, white dwarf",
+  "starwhy.i22": "What happens in its middle?",
+  "starwhy.i22.why": "squeezed gas heats up; at about 10 million degrees fusion begins",
+  "starwhy.i23": "What will it become?",
+  "starwhy.i23.why": "its core never gets hot enough to fuse ordinary hydrogen; that takes about a twelfth of the mass of the Sun",
+  "starwhy.i24": "What had they seen?",
+  "starwhy.i24.why": "a supernova; the cloud is the Crab Nebula, still flying apart",
+  "starwhy.i25": "What is a fairer sentence?",
+  "starwhy.i25.why": "about three of four are small, faint red ones; a few are far larger",
+  "star.w25": "A small red star is stirred right down to its core, which helps it last so long.",
+  "star.w26": "A small red star has a cool surface, so its light is faint and reddish.",
+  "star.w27": "A star like the Sun swells into a red giant, and ours will take in Mercury and Venus.",
+  "star.w28": "A star like the Sun lies between the small red one and the heavy blue one.",
+  "star.w29": "Few heavy stars are born, and each lives only a short time.",
+  "star.w30": "Only a heavy star ends in a supernova as bright as that."
+ }
+}

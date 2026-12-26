@@ -1,0 +1,193 @@
+{
+ "title": "Parallel structure",
+ "intro": "You are learning parallel structure: giving joined things the same form. That helps your reader see what belongs together.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "changes-the-form": {
+   "means": "You chose a part in another form. You may be listening to the sense only.",
+   "next": "Put the parts under one another and look at their first words."
+  },
+  "adds-a-whole-sentence": {
+   "means": "You added a whole sentence to a row of parts. You may have begun a new thought.",
+   "next": "Which word do all the parts hang on? Say it before each one."
+  },
+  "overlooks-the-break": {
+   "means": "This row is broken. The sense is clear, so the break is easy to miss.",
+   "next": "Write the parts under one another."
+  },
+  "overlooks-the-pair-word": {
+   "means": "You may be looking at the parts only, not at where the pair word stands.",
+   "next": "What follows the first pair word? What follows the second?"
+  },
+  "finds-a-break-in-an-even-row": {
+   "means": "This row is parallel. You may think the parts must be the same length.",
+   "next": "Only the form must match, not the length."
+  }
+ },
+ "tasks": {
+  "finish-the-row": {
+   "title": "Finish the row",
+   "about": "This checks that you can finish a row in its own form."
+  },
+  "where-does-the-row-break": {
+   "title": "Where does it break?",
+   "about": "This checks that you can spot a row that is not parallel, or a pair word in the wrong place."
+  },
+  "mend-the-steps": {
+   "title": "Mend the steps",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A list made in a hurry, about {t}:\n{l}",
+   "say": "Read only the first word of each line. What do you notice? Give all lines one form, for example:\n{g}\nThen try a second form, with “to” or with “-ing.” Which is best when the list is in one hand and the work in the other? Write five lines for something you know how to do. Let a partner follow them exactly, or try it yourself tomorrow. Note where you stumble.",
+   "watch": [
+    {
+     "see": "If a line has lost a fact.",
+     "means": "It slipped out when you made it short.",
+     "next": "Compare it with the first list."
+    },
+    {
+     "see": "If your lines match in length but not in form.",
+     "means": "Length does not matter here.",
+     "next": "Look at the first words."
+    },
+    {
+     "see": "If you mixed orders and descriptions.",
+     "means": "Both can be right, but not in one list.",
+     "next": "Ask: do you tell somebody what to do, or what there is?"
+    },
+    {
+     "see": "If the even list seems boring.",
+     "means": "It does its job, since that is a strength in a list.",
+     "next": "Keep the surprise for a story."
+    }
+   ],
+   "safety": "Choose something harmless for your own list: no stove and no sharp tools. Wash your hands after touching soil.",
+   "values": {
+    "1 Fill the pot with soil. 2 The bean goes one inch deep. 3 Watering it. 4 You should wait a week.": "1. “Fill the pot with soil.”\n2. “The bean goes one inch deep.”\n3. “Watering it.”\n4. “You should wait a week.”",
+    "1 Finding the shelf. 2 Take the book to the desk. 3 Your card is needed. 4 To bring it back in time.": "1. “Finding the shelf.”\n2. “Take the book to the desk.”\n3. “Your card is needed.”\n4. “To bring it back in time.”",
+    "1 patience 2 that they listen 3 being on time 4 knows the rules": "1. “patience”\n2. “that they listen”\n3. “being on time”\n4. “knows the rules”",
+    "1 to feed them 2 closing the gate 3 clean water 4 you never leave hats around": "1. “to feed them”\n2. “closing the gate”\n3. “clean water”\n4. “you never leave hats around”",
+    "Fill the pot. Plant the bean one inch deep. Water it. Wait a week.": "“Fill the pot.”\n“Plant the bean one inch deep.”\n“Water it.”\n“Wait a week.”",
+    "Find the shelf. Take the book to the desk. Show your card. Bring it back in time.": "“Find the shelf.”\n“Take the book to the desk.”\n“Show your card.”\n“Bring it back in time.”",
+    "patience, good ears, a sense of time, knowledge of the rules": "“patience”\n“good ears”\n“a sense of time”\n“knowledge of the rules”",
+    "feed them, close the gate, change the water, hide all hats": "“feed them”\n“close the gate”\n“change the water”\n“hide all hats”"
+   }
+  },
+  "three-beats-and-a-break": {
+   "title": "Three beats and a break",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Choose {t}, or something of your own.",
+   "say": "Write one line in three parts, all in the same form. For example:\n“{x}”\nRead it aloud and tap the beat. Now write it again and break the third part on purpose:\n“{y}”\nWhat does the break do: a joke, a stop or a sting? Listen for such threes in a speech, a song or an ad, and write one down. Use your line to start or end a talk of one minute.",
+   "watch": [
+    {
+     "see": "If the parts match in length but not in form.",
+     "means": "The ear will catch it a little later.",
+     "next": "Write them under one another."
+    },
+    {
+     "see": "If your break looks like a slip.",
+     "means": "It needs a clear row before it.",
+     "next": "Make the first two parts still more alike."
+    },
+    {
+     "see": "If every sentence in your talk has three parts.",
+     "means": "It will soon sound like a poster.",
+     "next": "Keep one."
+    },
+    {
+     "see": "When you find a famous three.",
+     "means": "You found what many speeches have.",
+     "next": "Say who said it and where you found it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "finish.i1": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i1.why": "The row has “to” and a verb three times.",
+  "finish.i2": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i2.why": "The row has three words with “-ing.”",
+  "finish.i3": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i3.why": "All three parts tell how the guide spoke.",
+  "finish.i4": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i4.why": "All three parts tell what the room was like.",
+  "finish.i5": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i5.why": "Each part names a place and starts with its small word.",
+  "finish.i6": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i6.why": "The row has “to” and a verb three times.",
+  "finish.i7": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i7.why": "After “to” come three plain verbs.",
+  "finish.i8": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i8.why": "All three are verbs in the past, and Mei does them all.",
+  "finish.i9": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i9.why": "All three name things that the job needs.",
+  "finish.i10": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i10.why": "Each small part begins with a question word.",
+  "finish.i11": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i11.why": "“To begin” stands on one side, so “to stop” stands on the other.",
+  "finish.i12": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i12.why": "Both sides of “than” have a word with “-ing.”",
+  "finish.i13": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i13.why": "Both sides name a person.",
+  "finish.i14": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i14.why": "Each side has an adjective that tells what she is like.",
+  "finish.i15": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i15.why": "Both sides are orders.",
+  "finish.i16": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i16.why": "Each side has a small word and a thing.",
+  "finish.i17": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i17.why": "Both sides name a thing.",
+  "finish.i18": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i18.why": "All three parts tell what the law is like.",
+  "finish.i19": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i19.why": "The row has “to” and a verb three times.",
+  "finish.i20": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i20.why": "All three tell how they came, each with its small word.",
+  "finish.i21": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i21.why": "All three name things that the goat ate.",
+  "finish.i22": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i22.why": "All three parts begin with “before you.”",
+  "finish.i23": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i23.why": "Both sides have “too” and “to.”",
+  "finish.i24": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i24.why": "All three verbs go with her plan.",
+  "finish.i25": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i25.why": "All three parts begin with “that.”",
+  "finish.i26": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i26.why": "Both sides of “than” have a plain verb.",
+  "finish.i27": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i27.why": "Both sides of “than” begin with “being.”",
+  "finish.i28": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i28.why": "All three name kinds of things in the box.",
+  "finish.i29": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i29.why": "All three parts tell what the streets are like.",
+  "finish.i30": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i30.why": "All three are things that he did.",
+  "finish.i31": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i31.why": "Each side has “the,” a naming word and “of.”",
+  "finish.i32": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i32.why": "All three have a small word and a time.",
+  "finish.i33": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i33.why": "Each small part begins with a question word.",
+  "finish.i34": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i34.why": "Both sides of “would be” have “to” and a verb.",
+  "finish.i35": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i35.why": "All three are small words with a place.",
+  "finish.i36": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i36.why": "All three parts tell what the film is like.",
+  "finish.i37": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i37.why": "Both sides are small parts that begin with a question word.",
+  "finish.i38": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i38.why": "The row has three words with “-ing.”",
+  "finish.i39": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i39.why": "All three parts are orders.",
+  "finish.i40": "Which ending keeps the form of the row? Tap one. Then tap the check mark.",
+  "finish.i40.why": "A thing follows both “than” and “as.”",
+  "find": "Look at the form of the joined parts. Is the row even? Tap one. Then tap the check mark.",
+  "find.k": "Put the parts under one another. They begin in the same form.",
+  "find.l": "One part of the list or comparison begins in another form than the rest.",
+  "find.p": "What follows the first pair word does not match what follows the second. Move the first one."
+ }
+}

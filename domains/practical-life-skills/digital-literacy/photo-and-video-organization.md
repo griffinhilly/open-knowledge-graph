@@ -21,61 +21,86 @@ status: validated
 # Photo and Video Organization
 
 ## Core Idea
-Most people accumulate thousands of photos and videos with no organizational system, making it nearly impossible to find specific memories or ensure nothing is lost. Effective media organization combines a consistent folder structure (by date, event, or project), meaningful file naming, and use of metadata — the hidden information embedded in every photo, including date taken, location, and camera settings. Deciding between cloud-based libraries (Google Photos, iCloud) and local storage involves tradeoffs of convenience, privacy, cost, and long-term control over your own files.
+Thousands of photos in one heap are hard to use. Sort them by year and event, and keep the best few. A photo file can carry the date and the place inside, and you add who and why. Many photo apps keep phone and internet the same. What you delete in one place then goes in the other too.
 
 ## How It's Best Learned
-Pick one month of photos on your phone or computer. Create a folder structure organized by event or date, move the photos into it, and delete obvious duplicates. Then explore the metadata of a photo (right-click > Properties on Windows, Get Info on Mac) to see what information is embedded. Set up automatic cloud backup for one device.
+1. Take one event, not all of them, such as a trip or a feast. On paper, you can write 20 made-up pictures on slips.
+2. Lay the blurred and the double ones aside.
+3. Choose up to ten that tell what happened.
+4. Write a line for each: who, where and what one cannot see.
+5. Name the folder, such as 2026-06_lake.
+6. With whoever owns the account, look up whether the app matches phone and internet. Until you know, delete nothing.
+
+If you get stuck, ask which picture you would show first. A partner can talk it over, but you can also do each step alone.
 
 ## Common Misconceptions
-- Cloud photo services like Google Photos are not permanent free storage — they have storage limits, and photos may be compressed or reduced in quality unless you pay for original-quality storage.
-- Deleting a photo from your phone after it syncs to the cloud often deletes it from the cloud too, because most services treat them as the same copy.
-- Screenshots, downloaded memes, and WhatsApp images clutter your photo library just as much as real photos — periodic cleanup of these low-value files is what keeps a library manageable.
+- “Online means safe.” Most apps match both places, so a deleted photo goes in both, after some days in the trash.
+- “Free storage has no end.” Google’s ended in June 2021, and new pictures count.
+- A photo shows more than you see. The file can hold the place and the time.
+- “The file knows everything.” An old photo that you scan carries the day of the scan.
+- “More pictures make a better album.” Choosing makes it.
 
 ## Questions
 
 ```yaml
-- question: "You've used Google Photos for years, assuming all your photos are stored permanently at full quality for free. What is wrong with this assumption?"
+- question: "A photo app keeps phone and internet the same. You press Delete on the phone. What happens online?"
   type: multiple-choice
   options:
-    - "Google Photos never backs up videos, only photos"
-    - "Google Photos requires a desktop app to back up at full quality"
-    - "Free Google Photos storage compresses originals and has storage limits, so you may lose quality or run out of space"
-    - "Photos are only backed up when you are connected to Wi-Fi"
-  answer: 2
-  explanation: "Free Google Photos accounts compress images (unless you pay for original-quality storage) and count toward your Google account's storage limit. This is one of the most common misconceptions about cloud photo services — users assume 'synced' means 'safely preserved at original quality forever,' but the free tier trades storage space for compression and is not unlimited."
-
-- question: "You confirm that a photo has synced to Google Photos, then delete it from your phone's camera roll. What most likely happens?"
-  type: multiple-choice
-  options:
-    - "The photo remains in Google Photos because the cloud copy is independent of the device"
-    - "The photo is deleted from Google Photos too, because cloud services mirror your device"
-    - "The photo moves to a 'Recently Deleted' folder only on your device and stays in Google Photos"
-    - "Nothing happens — you cannot delete synced photos from a phone"
+    - "Nothing, because the online photo is always kept safe"
+    - "It is deleted there too, after some days in the trash"
+    - "A second copy is made there"
+    - "The app asks your friends"
   answer: 1
-  explanation: "Most cloud photo services treat the device and cloud as synchronized mirrors, not independent copies. Deleting from one propagates to the other. This surprises many users who believe the cloud copy is a separate, protected backup. The distinction matters: syncing is not the same as backing up. A true backup is a copy you control independently — the 3-2-1 rule (local + cloud + offline) addresses this."
+  explanation: "The app matches both places. Google Photos and iCloud keep it in a trash for 30 days. To take it off the phone only, there is another button, such as Delete from device."
 
-- question: "EXIF metadata embedded in a photo file includes information like the date taken, GPS coordinates, and camera settings, independently of the filename or folder it's stored in."
+- question: "You scan a photo of your grandmother from 1962. Which date does the new file carry by itself?"
+  type: multiple-choice
+  options:
+    - "1962"
+    - "The day your grandmother was born"
+    - "The day of the scan"
+    - "No file has a date"
+  answer: 2
+  explanation: "The scanner writes what its clock says, since it cannot know what is in the picture. Put 1962 into the name, or add it by hand."
+
+- question: "A photo file can hold the date and the place inside, whatever its name or folder."
   type: true-false
   answer: true
-  explanation: "EXIF (Exchangeable Image File Format) data is a standardized block embedded inside the photo file itself, written by the camera or phone at capture time. It persists regardless of what you name the file or where you put it, which is why apps like Google Photos can sort unsorted archives by date and show photos on a map without relying on folder structure. This metadata layer is what makes intelligent photo organization possible."
+  explanation: "These facts, called EXIF metadata, are written into the file itself. Renaming or moving the file leaves them there."
 
-- question: "Cloud photo services like iCloud and Google Photos guarantee that your original-quality photos are stored permanently at no cost."
+- question: "You remove the stored location from a photo. After that nobody can find out where it was taken."
   type: true-false
   answer: false
-  explanation: "Both iCloud and Google Photos offer limited free storage and compress originals unless you pay for premium plans. Google Photos ended its unlimited free original-quality storage in 2021. 'Unlimited free storage' offers typically involve compression. For permanent, original-quality preservation, you need either paid cloud storage or local copies — ideally both, following the 3-2-1 backup principle."
+  explanation: "A street sign, a school name or a view can tell it. Look at the picture itself."
 
-- question: "Why does understanding EXIF metadata matter for long-term photo management, beyond just organizing by date?"
+- question: "A photo file knows some things by itself, and some only you know. Name two of each."
   type: short-answer
-  answer: "EXIF metadata allows software and you to sort, search, and recover photos without relying on filenames or folder structure. It enables map views, timeline sorting, and deduplication tools to work on unsorted archives. When migrating between platforms — say, from Google Photos to iCloud — understanding that the metadata travels with the file means you can preserve date and location information regardless of how the files are named. Without understanding metadata, you become locked into whichever app originally managed your library."
-  explanation: "The deeper point is that metadata separates passive users of photo apps from people who control their own archive. If your photo app shuts down, changes pricing, or corrupts its database, your photos are only recoverable if you understand that the organizing information is embedded in the files themselves — not just in the app's database."
+  answer: "By itself: date and time, kind of camera, often the place. Only you: who is in it, what the event was, why it matters."
+  explanation: "The camera writes what it can measure. The rest belongs in the name, the album or a line below."
 ```
 
 ## Explainer
 
-From your work on file system basics, you know that files live in a hierarchical directory structure — folders nested within folders, each file identified by a path. You also understand that file organization is a design problem: the structure you choose determines how easily you can find things later. Photo and video organization applies these principles to one of the most personal and rapidly-growing collections of digital files most people manage.
+A phone makes it easy to take 30 pictures a day, and hard to find one again. Two things help: an order and a choice.
 
-The challenge with media files is scale and entropy. A smartphone shooting 10 photos a day generates 3,650 files a year — thousands of identically-named images like IMG_7843.jpg living in a single flat directory. Without a system, retrieval depends on endless scrolling and memory. With a system, it depends on structure. The most common organizing dimensions are **chronological** (by year/month or year/event) and **thematic** (by project, person, or occasion). Many people use a hybrid: a top-level year folder with event subfolders beneath it — e.g., `2024/2024-06-Wedding-Rome/`. The exact scheme matters less than its consistency: you must be able to predict where a photo lives without searching.
+The order is the year on top, then the event: 2026/2026-06_lake. The file itself knows the day, and you know the event.
 
-**Metadata** is the hidden layer that makes media files machine-readable without opening them. Every photo taken with a modern camera or phone embeds **EXIF data** — a standardized block of information that includes the date and time of capture, GPS coordinates, camera model, aperture, shutter speed, and ISO. This is why software like Google Photos can display photos on a map or sort an unsorted archive without relying on filenames at all. Understanding EXIF data separates a passive user of photo apps from someone who can migrate libraries between platforms, recover unsorted archives, and build custom workflows.
+Inside the file are metadata, often called EXIF data. That means facts about the picture: date, time, camera and often the place. An app sorts by them and draws a map. A wrong camera clock gives wrong dates.
 
-The cloud vs. local tradeoff from your backup-and-data-protection prerequisite applies directly here. Cloud photo services offer convenience and automatic organization, but introduce dependency on a company's continued service and pricing model — and most compress originals unless you pay for premium storage. Local storage gives full control and privacy but requires your own backup discipline. The most robust approach follows the **3-2-1 rule**: keep organized local copies as the canonical library, with cloud backup as a redundant copy and an offline backup as a third. When you understand both the folder structure and the metadata layer, migrating between platforms or recovering from an accidental mass deletion becomes tractable instead of catastrophic.
+Then comes the choice. Here is an example: a day at a lake, with 30 pictures.
+
+1. Lay aside the blurred ones: nine.
+2. Then the doubles: eleven.
+3. Ten are left. Which part of the day has none? The storm. Note that for next time.
+4. Write a line for each: who and where.
+5. Make the folder 2026-06_lake, with names 01 to 10.
+
+Now the mirror. With Google Photos or iCloud Photos switched on, Delete works in both places. The photo waits in a trash for 30 days. Google has a separate button that takes it off the phone only.
+
+So such an app is no safe against your own mistakes. A copy on a drive or computer that does not match by itself is.
+
+Before you send a picture, ask four things. What can be seen? What is stored in it? Who is in it, and were they asked?
+
+Somebody may ask for pictures of your body, or threaten you with one. Send nothing more, pay nothing and keep the messages. Report the account to the site, then block it. Tell a grown-up you trust today. If the first one does not help, tell another. It is never your fault, also when you have sent something. In the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org. Free help to take pictures down without uploading them: takeitdown.ncmec.org.
+
+Free space ends some day, and videos take the most of it.

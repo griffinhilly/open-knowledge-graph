@@ -1,0 +1,203 @@
+{
+ "title": "People and their environment",
+ "intro": "You are learning how people live with what a place gives and limits. You also learn how people change the place in turn.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which group it is.",
+   "next": "Ask who or what acts in the sentence: the place, or people."
+  },
+  "nature-writes-the-plan": {
+   "means": "You may think a climate leaves one way only. A human answer is not given by the place.",
+   "next": "Ask whether people there could do it another way."
+  },
+  "choice-taken-for-limit": {
+   "means": "You saw a choice where the place sets a limit. You may look for people in every sentence.",
+   "next": "Ask what stays so, whatever people decide."
+  },
+  "misses-the-loop": {
+   "means": "You may not have seen that people changed the place. Land can seem fixed.",
+   "next": "Ask whether it was like this before people did something."
+  },
+  "place-does-not-matter": {
+   "means": "You may think the place plays no part. It is easy to push back too hard.",
+   "next": "Ask what nobody could do there without help from outside."
+  },
+  "best-possible": {
+   "means": "You took “working” for “best.” Customs can seem always perfect.",
+   "next": "Ask whether another way could work as well."
+  },
+  "useful-so-that-is-why": {
+   "means": "You took a use for the origin. The story sounds good.",
+   "next": "Ask what would show that it began for this."
+  },
+  "stuck-in-the-past": {
+   "means": "You placed living peoples in the past. You may know them from old pictures.",
+   "next": "Find out what people there do today."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "limit-choice-or-loop": {
+   "title": "Limit, answer or change?",
+   "about": "This checks that you can tell what a place sets, how people answer and how people changed it."
+  },
+  "too-strong-or-fair": {
+   "title": "Too strong or fair?",
+   "about": "This checks that you can test a claim about people and places."
+  },
+  "same-place-two-plans": {
+   "title": "Same place, two plans",
+   "materials": "paper with two halves and a pencil",
+   "setup": "On paper, imagine {place}. You have no electricity and no shop there.",
+   "say": "List what the place sets: two limits and two chances.\nMake plan A and plan B truly different. Give each food, water, shelter and one rule for sharing.\nFor each plan, what goes wrong in a bad year?\nSay why the place did not choose the plan for you.\nIf you have only one plan, here is a hint: {hint}.",
+   "safety": "Make your plan on paper only. Do not try out fire, wells or water.",
+   "watch": [
+    {
+     "see": "If both plans are nearly the same:",
+     "means": "You may still think that the place decides.",
+     "next": "Change what you eat first, and let the rest follow."
+    },
+    {
+     "see": "If a plan ignores a limit:",
+     "means": "Wishes are strong.",
+     "next": "Point to the limit and say how people get past it."
+    },
+    {
+     "see": "If you call one plan better:",
+     "means": "Better depends on what for: old people, a dry year or trade.",
+     "next": "Name one good side of the other."
+    },
+    {
+     "see": "If plan B is to move away:",
+     "means": "Many people have done that, so it is an answer.",
+     "next": "Say who can go and who cannot."
+    }
+   ]
+  },
+  "draw-the-loop": {
+   "title": "Draw the loop",
+   "materials": "paper and pencil",
+   "setup": "Start with this: {start}.",
+   "say": "Draw a circle of boxes and arrows. Show what the place was like, what people did, how it changed and what they must do now.\nGo around at least once more.\nMark one arrow that nobody planned.\nWrite one sentence: who gained, and who had more work?\nIf you are stuck, one second box could be: {box}.",
+   "watch": [
+    {
+     "see": "If the arrows run in a line:",
+     "means": "The way back is missing.",
+     "next": "Ask what the changed place asks of people."
+    },
+    {
+     "see": "If every box is bad news:",
+     "means": "Many changes also helped.",
+     "next": "Add one gain."
+    },
+    {
+     "see": "If no person is in it:",
+     "means": "The loop needs a doer.",
+     "next": "Write who did it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "Does the sentence show what the place sets, how people answer, or how people changed the place? Tap one. Then tap the check mark.",
+  "kind.l": "The place sets a limit or a chance.",
+  "kind.c": "People answer it in their way.",
+  "kind.p": "People have changed the place.",
+  "kind.l1": "Rain is set by the climate. Nobody has acted yet.",
+  "kind.l2": "Frozen ground is a fact of the place.",
+  "kind.l3": "A chance that the place offers. Using it would be the answer.",
+  "kind.l4": "The shape of the land, before anybody builds.",
+  "kind.l5": "A condition people have to deal with.",
+  "kind.l6": "Height sets this, for everybody.",
+  "kind.l7": "A gift of the place. No person made it.",
+  "kind.l8": "What is missing is a limit too.",
+  "kind.l9": "The season comes whatever people decide.",
+  "kind.l10": "It limits farming and offers food for animals.",
+  "kind.l11": "The flood is given. Walls or stilts would be answers.",
+  "kind.c1": "Moving is their answer to thin grass.",
+  "kind.c2": "Both face the same dry sky and give two answers.",
+  "kind.c3": "A way to make summer food last.",
+  "kind.c4": "They fit the day to the heat.",
+  "kind.c5": "A rule that people made for sharing.",
+  "kind.c6": "An answer to the flood. A wall would be another.",
+  "kind.c7": "Sharing helps when luck changes from day to day.",
+  "kind.c8": "This takes skill and a choice of material.",
+  "kind.c9": "They spread the risk.",
+  "kind.c10": "Trade brings what the place lacks.",
+  "kind.c11": "A rule for care, made by people.",
+  "kind.p1": "Watering caused it. Now there is a new task.",
+  "kind.p2": "The hill has a new shape, made by hands.",
+  "kind.p3": "The river itself now acts in another way.",
+  "kind.p4": "Without the fires, trees would grow here.",
+  "kind.p5": "It looks wild, but people helped to shape it.",
+  "kind.p6": "Herds that people keep have changed the hill.",
+  "kind.p7": "Draining made the ground sink.",
+  "kind.p8": "Roofs and roads store heat.",
+  "kind.p9": "People made soil over many years.",
+  "kind.p10": "Use has changed what the place offers.",
+  "kind.p11": "People made the lake. Now the place sets a new task.",
+  "claim.i1": "What breaks this claim? Tap one. Then tap the check mark.",
+  "claim.i1.why": "The claim was once used to excuse ruling over others. It does not fit what people do.",
+  "claim.i2": "Which case breaks it? Tap one. Then tap the check mark.",
+  "claim.i2.why": "Two working ways in the same place are enough to break only one.",
+  "claim.i3": "Which case breaks it? Tap one. Then tap the check mark.",
+  "claim.i3.why": "The place sets limits that wishing does not move.",
+  "claim.i4": "Which word goes too far? Tap one. Then tap the check mark.",
+  "claim.i4.why": "Lasting shows that it worked well enough, not that nothing works better.",
+  "claim.i5": "What is missing? Tap one. Then tap the check mark.",
+  "claim.i5.why": "A use today does not show the first reason.",
+  "claim.i6": "What is wrong? Tap one. Then tap the check mark.",
+  "claim.i6.why": "Every people has as long a past as every other.",
+  "claim.i7": "What does the story show? Tap one. Then tap the check mark.",
+  "claim.i7.why": "That is the loop: people change the place, and the place sets a new task.",
+  "claim.i8": "What follows? Tap one. Then tap the check mark.",
+  "claim.i8.why": "History, trade, skill and taste play a part.",
+  "claim.i9": "What would a careful researcher ask next? Tap one. Then tap the check mark.",
+  "claim.i9.why": "Cattle can be milk, savings, a gift at weddings and an honor.",
+  "claim.i10": "What does the visitor miss? Tap one. Then tap the check mark.",
+  "claim.i10.why": "Home need not be one house.",
+  "claim.i11": "What makes it false? Tap one. Then tap the check mark.",
+  "claim.i11.why": "Inuit in parts of Arctic Canada once spent the winter in snow houses. Many other peoples of the north never built them.",
+  "claim.i12": "Which idea does this support? Tap one. Then tap the check mark.",
+  "claim.i12.why": "This is niche construction: living things change the place they live in.",
+  "claim.i13": "Which case breaks it? Tap one. Then tap the check mark.",
+  "claim.i13.why": "A slope invites many answers: herds, trees, steps, or leaving it alone.",
+  "claim.i14": "What is the same for all three? Tap one. Then tap the check mark.",
+  "claim.i14.why": "There is one limit and three answers.",
+  "claim.i15": "What goes wrong? Tap one. Then tap the check mark.",
+  "claim.i15.why": "Inside each group people argue about what to keep.",
+  "claim.i16": "What should the expert ask first? Tap one. Then tap the check mark.",
+  "claim.i16.why": "Small nets may spare young fish, or cost less. Ask before you advise.",
+  "claim.i17": "Which fact speaks against it? Tap one. Then tap the check mark.",
+  "claim.i17.why": "Crowded living with animals helped germs to spread.",
+  "claim.i18": "Which case speaks against this? Tap one. Then tap the check mark.",
+  "claim.i18.why": "Planned small fires shape what grows and which animals come.",
+  "claim.i19": "What does this show? Tap one. Then tap the check mark.",
+  "claim.i19.why": "The limit is the same, the answer is new.",
+  "claim.i20": "Which word hides the trouble? Tap one. Then tap the check mark.",
+  "claim.i20.why": "Being able to answer does not make the answer cheap or fair.",
+  "claim.i21": "What may you conclude? Tap one. Then tap the check mark.",
+  "claim.i21.why": "A changed place has to be kept up.",
+  "claim.i22": "What is hidden in it? Tap one. Then tap the check mark.",
+  "claim.i22.why": "Ask what they know that the speaker does not.",
+  "claim.i23": "What is this good for in a dry land? Tap one. Then tap the check mark.",
+  "claim.i23.why": "One family's bad year does not ruin it.",
+  "claim.i24": "Which case speaks against “because”? Tap one. Then tap the check mark.",
+  "claim.i24.why": "Trade, laws and history matter as well as soil.",
+  "claim.i25": "What does the critic want? Tap one. Then tap the check mark.",
+  "claim.i25.why": "A story made up afterward always fits.",
+  "claim.i26": "Which pattern is this? Tap one. Then tap the check mark.",
+  "claim.i26.why": "People changed the place, and the place answered.",
+  "claim.i27": "Which case breaks it? Tap one. Then tap the check mark.",
+  "claim.i27.why": "Everybody lives somewhere. Heating and sea walls are answers too.",
+  "claim.i28": "What does the case show? Tap one. Then tap the check mark.",
+  "claim.i28.why": "Milk and wool go down, grain goes up.",
+  "claim.i29": "What should you look at next? Tap one. Then tap the check mark.",
+  "claim.i29.why": "A feast may bring helpers, peace or honor.",
+  "claim.i30": "Which question belongs to the loop? Tap one. Then tap the check mark.",
+  "claim.i30.why": "People changed the place. Now they must answer again."
+ }
+}

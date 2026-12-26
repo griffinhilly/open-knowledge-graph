@@ -1,0 +1,797 @@
+{
+ "topic": "fable-moral-instruction",
+ "learner": "self",
+ "jobs": {
+  "which-moral": "find the moral a collector printed",
+  "does-the-plot-carry-it": "counterexample: test a moral against the plot",
+  "write-one": "produce",
+  "one-plot-two-morals": "new use, with an error to find"
+ },
+ "understand": {
+  "what": "a fable is a very short story, often with animals that talk, that is told to make a point; the point is called the moral",
+  "fit": "a moral must follow from what happens in the story; it is a claim, and you can test it",
+  "added": "the printed moral was often added later; collections give the same plot different morals, or none",
+  "types": "the animals stand for kinds of behavior; in the next fable the same animal may act otherwise",
+  "where": "fables come from many places: those under the name of Aesop from Greece, the Panchatantra from India"
+ },
+ "can": {
+  "match": {
+   "claim": "recognize",
+   "does": "finds the moral that fits what happens"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests whether a moral follows from the plot"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a fable whose plot carries its moral"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "gives one plot two morals and says what each makes you look at"
+  }
+ },
+ "errors": {
+  "takes-it-as-shown": {
+   "looks": "says the plot shows the moral",
+   "suggests": "the sentence may be wise and still not come from this story",
+   "next": "name the event in the plot that proves it"
+  },
+  "takes-it-as-denied": {
+   "looks": "says the plot shows the opposite",
+   "suggests": "the moral may only be about something else",
+   "next": "ask: does an event speak against it?"
+  },
+  "takes-it-as-off-topic": {
+   "looks": "says the plot does not deal with it",
+   "suggests": "the moral may use other words than the story",
+   "next": "say the moral in the words of the story"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have read only half of the clue",
+   "next": "say in one line what sets the two apart"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that belongs to something else",
+   "suggests": "may be guessing",
+   "next": "read the lesson part again and say it in your own words"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-moral",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "moral",
+    "pairs": [
+     {
+      "q": "A mouse gnaws through the net in which a lion is caught; he had once let it go.",
+      "a": "Little friends may prove great friends.",
+      "w": "w1",
+      "near": [
+       "Gratitude and greed go not together.",
+       "It is easy to propose impossible remedies."
+      ]
+     },
+     {
+      "q": "A dog sees its reflection in the water, snaps at the meat there, and its own piece falls in.",
+      "a": "Beware lest you lose the substance by grasping at the shadow.",
+      "w": "w2",
+      "near": [
+       "Better one safe way than a hundred on which you cannot reckon.",
+       "Wealth unused might as well not exist."
+      ]
+     },
+     {
+      "q": "A mouse goes home from the rich table in town, where dogs burst in during the meal.",
+      "a": "Better beans and bacon in peace than cakes and ale in fear.",
+      "w": "w3",
+      "near": [
+       "Better starve free than be a fat slave.",
+       "Fine clothes may disguise, but silly words will disclose a fool."
+      ]
+     },
+     {
+      "q": "A fox praises a crow until she opens her beak to sing. The cheese drops.",
+      "a": "Do not trust flatterers.",
+      "w": "w4",
+      "near": [
+       "Distrust interested advice.",
+       "Appearances are deceptive."
+      ]
+     },
+     {
+      "q": "A thirsty crow drops pebble after pebble into a pitcher until the water rises.",
+      "a": "Little by little does the trick.",
+      "w": "w5",
+      "near": [
+       "Kindness effects more than severity.",
+       "It is easy to propose impossible remedies."
+      ]
+     },
+     {
+      "q": "A fox jumps for grapes, does not reach them, and says that they are sour anyway.",
+      "a": "It is easy to despise what you cannot get.",
+      "w": "w6",
+      "near": [
+       "Distrust interested advice.",
+       "Plodding wins the race."
+      ]
+     },
+     {
+      "q": "A boy cries “Wolf!” for fun. When the wolf comes, nobody runs to help.",
+      "a": "A liar will not be believed, even when he speaks the truth.",
+      "w": "w7",
+      "near": [
+       "Appearances are deceptive.",
+       "Plodding wins the race."
+      ]
+     },
+     {
+      "q": "Mice decide that a bell must hang round the cat’s neck. Then one asks who will do it.",
+      "a": "It is easy to propose impossible remedies.",
+      "w": "w8",
+      "near": [
+       "Distrust interested advice.",
+       "Plodding wins the race."
+      ]
+     },
+     {
+      "q": "Wind and sun wager who can get a man out of his cloak. The storm fails; warmth does it.",
+      "a": "Kindness effects more than severity.",
+      "w": "w9",
+      "near": [
+       "Little by little does the trick.",
+       "Example is the best precept."
+      ]
+     },
+     {
+      "q": "A man kills the bird that gives him one golden egg a day, to get all the gold at once.",
+      "a": "Greed oft o’er reaches itself.",
+      "w": "w10",
+      "near": [
+       "Wealth unused might as well not exist.",
+       "Do not trust flatterers."
+      ]
+     },
+     {
+      "q": "A crab tells its child to walk straight. “Show me how, Mother,” says the child.",
+      "a": "Example is the best precept.",
+      "w": "w11",
+      "near": [
+       "Distrust interested advice.",
+       "Appearances are deceptive."
+      ]
+     },
+     {
+      "q": "A girl plans what she will buy for her milk, tosses her head, and the pail falls.",
+      "a": "Do not count your chickens before they are hatched.",
+      "w": "w12",
+      "near": [
+       "It is easy to propose impossible remedies.",
+       "It is easy to despise what you cannot get."
+      ]
+     },
+     {
+      "q": "A father hands his sons a tied bundle. Nobody can break it; one stick alone is easy.",
+      "a": "Union gives strength.",
+      "w": "w13",
+      "near": [
+       "Little friends may prove great friends.",
+       "Plodding wins the race."
+      ]
+     },
+     {
+      "q": "A quick runner lies down for a nap. A slow one passes him, step by step.",
+      "a": "Plodding wins the race.",
+      "w": "w14",
+      "near": [
+       "It is best to prepare for the days of necessity.",
+       "Appearances are deceptive."
+      ]
+     },
+     {
+      "q": "A donkey goes about in a lion’s skin, and all run away. Then it opens its mouth.",
+      "a": "Fine clothes may disguise, but silly words will disclose a fool.",
+      "w": "w15",
+      "near": [
+       "Do not trust flatterers.",
+       "Example is the best precept."
+      ]
+     },
+     {
+      "q": "A fox serves soup in a flat dish to a stork. The stork invites him back, with a tall jar.",
+      "a": "One bad turn deserves another.",
+      "w": "w16",
+      "near": [
+       "Kindness effects more than severity.",
+       "Gratitude and greed go not together."
+      ]
+     },
+     {
+      "q": "A fox who lost his tail in a trap tells the others how fine it is to have none.",
+      "a": "Distrust interested advice.",
+      "w": "w17",
+      "near": [
+       "Do not trust flatterers.",
+       "It is easy to despise what you cannot get."
+      ]
+     },
+     {
+      "q": "A grasshopper sings all summer. In winter it has nothing, and the ants have corn.",
+      "a": "It is best to prepare for the days of necessity.",
+      "w": "w18",
+      "near": [
+       "Fine clothes may disguise, but silly words will disclose a fool.",
+       "Wealth unused might as well not exist."
+      ]
+     },
+     {
+      "q": "A crane pulls a bone from a wolf’s throat and asks for the promised reward. The wolf laughs.",
+      "a": "Gratitude and greed go not together.",
+      "w": "w19",
+      "near": [
+       "Little friends may prove great friends.",
+       "Plodding wins the race."
+      ]
+     },
+     {
+      "q": "A father and son listen to every passer-by about who should ride. In the end the donkey is lost.",
+      "a": "Please all, and you will please none.",
+      "w": "w20",
+      "near": [
+       "It is best to prepare for the days of necessity.",
+       "Distrust interested advice."
+      ]
+     },
+     {
+      "q": "A wolf puts on a sheepskin and walks among the flock without being noticed.",
+      "a": "Appearances are deceptive.",
+      "w": "w21",
+      "near": [
+       "Fine clothes may disguise, but silly words will disclose a fool.",
+       "Do not trust flatterers."
+      ]
+     },
+     {
+      "q": "A man buries his gold and looks at it each week. A thief leaves an empty hole.",
+      "a": "Wealth unused might as well not exist.",
+      "w": "w22",
+      "near": [
+       "A little thing in hand is worth more than a great thing in prospect.",
+       "Appearances are deceptive."
+      ]
+     },
+     {
+      "q": "A thin wolf sees the mark that the collar left on a well-fed dog, and goes back to the woods.",
+      "a": "Better starve free than be a fat slave.",
+      "w": "w23",
+      "near": [
+       "Better beans and bacon in peace than cakes and ale in fear.",
+       "Plodding wins the race."
+      ]
+     },
+     {
+      "q": "A cart is stuck in the mud. The driver prays. “Put your shoulder to the wheel,” says Hercules.",
+      "a": "The gods help them that help themselves.",
+      "w": "w24",
+      "near": [
+       "Little by little does the trick.",
+       "It is best to prepare for the days of necessity."
+      ]
+     },
+     {
+      "q": "A cat has one trick, a fox a hundred. When the dogs come, the fox is still choosing.",
+      "a": "Better one safe way than a hundred on which you cannot reckon.",
+      "w": "w25",
+      "near": [
+       "Plodding wins the race.",
+       "It is easy to propose impossible remedies."
+      ]
+     },
+     {
+      "q": "A fisher will not throw back the little fish that promises to come again when it is big.",
+      "a": "A little thing in hand is worth more than a great thing in prospect.",
+      "w": "w26",
+      "near": [
+       "Kindness effects more than severity.",
+       "Little friends may prove great friends."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-plot-carry-it",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "test",
+    "groups": {
+     "y": "yes, the plot shows it",
+     "n": "no, the plot shows the opposite",
+     "o": "neither: the plot is about something else"
+    },
+    "items": [
+     {
+      "t": "Two travelers meet a bear. One climbs a tree and leaves the other alone.\n“In danger you see who is a friend.”",
+      "g": "y",
+      "e": {
+       "n": "takes-it-as-denied",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "An oak stands stiff in the storm and falls. The reeds bend and live.\n“Giving way can save you.”",
+      "g": "y",
+      "e": {
+       "n": "takes-it-as-denied",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A frog blows itself up to be as big as an ox, and bursts.\n“Trying to look bigger than you are can ruin you.”",
+      "g": "y",
+      "e": {
+       "n": "takes-it-as-denied",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Four oxen stand tail to tail, and the lion cannot get at them. They quarrel, and he takes them singly.\n“Friends who quarrel are easy to beat.”",
+      "g": "y",
+      "e": {
+       "n": "takes-it-as-denied",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A stag is proud of his antlers and ashamed of his thin legs. The antlers get caught in a wood.\n“What you are proud of may harm you.”",
+      "g": "y",
+      "e": {
+       "n": "takes-it-as-denied",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Hares want to drown themselves out of fear. Frogs jump away from them in terror.\n“Somebody is always worse off than you.”",
+      "g": "y",
+      "e": {
+       "n": "takes-it-as-denied",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A boy in the river calls for help. A man on the bank scolds him first.\n“Help first, talk later.”",
+      "g": "y",
+      "e": {
+       "n": "takes-it-as-denied",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A lion spares a mouse, and the mouse later frees him.\n“A kind act may come back to you.”",
+      "g": "y",
+      "e": {
+       "n": "takes-it-as-denied",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A wolf by the stream finds one reason after another to blame a lamb, and seizes it.\n“Whoever wants to do wrong will find an excuse.”",
+      "g": "y",
+      "e": {
+       "n": "takes-it-as-denied",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A tortoise begs an eagle to teach it to fly, is let go and falls.\n“Not every wish is good for the one who has it.”",
+      "g": "y",
+      "e": {
+       "n": "takes-it-as-denied",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A crow drops stones into a jar until she can drink.\n“Whoever cannot get something at once should give up.”",
+      "g": "n",
+      "e": {
+       "y": "takes-it-as-shown",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The tortoise walks on while the hare sleeps, and wins.\n“The fastest always wins.”",
+      "g": "n",
+      "e": {
+       "y": "takes-it-as-shown",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A boy lies about the wolf twice; the third time it is true, and nobody comes.\n“Lies do no harm as long as you tell the truth in the end.”",
+      "g": "n",
+      "e": {
+       "y": "takes-it-as-shown",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A mouse frees a lion from a net.\n“The strong never need the weak.”",
+      "g": "n",
+      "e": {
+       "y": "takes-it-as-shown",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Sons cannot break the bundle, but they break each stick alone.\n“Each of you is stronger alone.”",
+      "g": "n",
+      "e": {
+       "y": "takes-it-as-shown",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The sun gets the cloak off, and the wind does not.\n“Only force gets things done.”",
+      "g": "n",
+      "e": {
+       "y": "takes-it-as-shown",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A man kills the bird with the golden eggs and finds nothing in it.\n“The one who grabs everything ends up with the most.”",
+      "g": "n",
+      "e": {
+       "y": "takes-it-as-shown",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A town mouse is chased by dogs during dinner. The country mouse goes home content.\n“The richest table is the happiest one.”",
+      "g": "n",
+      "e": {
+       "y": "takes-it-as-shown",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A crow sings to please a fox and loses her cheese.\n“Whoever praises you wants the best for you.”",
+      "g": "n",
+      "e": {
+       "y": "takes-it-as-shown",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Nobody among the mice will put the bell on the cat.\n“A clever plan is as good as done.”",
+      "g": "n",
+      "e": {
+       "y": "takes-it-as-shown",
+       "o": "takes-it-as-off-topic"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A fox cannot reach the grapes and calls them sour.\n“Share your food with your friends.”",
+      "g": "o",
+      "e": {
+       "y": "takes-it-as-shown",
+       "n": "takes-it-as-denied"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A dog drops its meat into the water.\n“Many hands make light work.”",
+      "g": "o",
+      "e": {
+       "y": "takes-it-as-shown",
+       "n": "takes-it-as-denied"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A milkmaid spills the milk while she is dreaming.\n“Old friends are the best.”",
+      "g": "o",
+      "e": {
+       "y": "takes-it-as-shown",
+       "n": "takes-it-as-denied"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A donkey in a lion’s skin is found out by its voice.\n“Early to bed, early to rise.”",
+      "g": "o",
+      "e": {
+       "y": "takes-it-as-shown",
+       "n": "takes-it-as-denied"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A crab cannot walk straight itself.\n“Money does not make you happy.”",
+      "g": "o",
+      "e": {
+       "y": "takes-it-as-shown",
+       "n": "takes-it-as-denied"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A cat with one trick gets away; a fox with a hundred is caught.\n“Be kind to strangers.”",
+      "g": "o",
+      "e": {
+       "y": "takes-it-as-shown",
+       "n": "takes-it-as-denied"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A stork is served soup in a flat dish.\n“Practice makes perfect.”",
+      "g": "o",
+      "e": {
+       "y": "takes-it-as-shown",
+       "n": "takes-it-as-denied"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A cart is stuck, and the driver must push.\n“A liar is not believed.”",
+      "g": "o",
+      "e": {
+       "y": "takes-it-as-shown",
+       "n": "takes-it-as-denied"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A miser loses the gold that he has buried.\n“Haste makes waste.”",
+      "g": "o",
+      "e": {
+       "y": "takes-it-as-shown",
+       "n": "takes-it-as-denied"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "An old lion says that he is ill; a fox sees that all tracks lead only into the cave.\n“Beauty lies within.”",
+      "g": "o",
+      "e": {
+       "y": "takes-it-as-shown",
+       "n": "takes-it-as-denied"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-one",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "Asking twice is better than getting lost once.",
+      "a": "a goose and a mole",
+      "p": "under the city"
+     },
+     {
+      "m": "Whoever wants to be first in everything is alone at the end.",
+      "a": "a squirrel and a snail",
+      "p": "in an empty swimming pool"
+     },
+     {
+      "m": "A borrowed voice does not carry far.",
+      "a": "a parrot and a toad",
+      "p": "at a contest for singers"
+     },
+     {
+      "m": "You can be right and still be of no help.",
+      "a": "an owl and a hedgehog",
+      "p": "beside a road at night"
+     },
+     {
+      "m": "A gift with a string is no gift.",
+      "a": "a spider and a moth",
+      "p": "in a theater"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the moral, for you only: “{m}” | the animals: {a} | the place: {p}",
+   "ask": "write a fable of 80 to 130 words, without the moral | one wish, one choice, one consequence | let the end come from the choice, not from chance | show it to somebody or read it again tomorrow: which moral would a reader write under it? | if it is another moral, change the plot, not the sentence",
+   "watch": [
+    {
+     "see": "an animal says the moral aloud",
+     "means": "that means the plot does not carry it yet",
+     "next": "next, cross the sentence out and let something happen"
+    },
+    {
+     "see": "the bad one is struck by lightning",
+     "means": "that means chance does the work",
+     "next": "next, let its own act bring the end"
+    },
+    {
+     "see": "a reader finds another moral that fits",
+     "means": "that means your fable is richer than you planned",
+     "next": "next, decide which one you want and sharpen one event"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-plot-two-morals",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "A wolf stands upstream of a lamb and says that the lamb is making his water dirty. The lamb shows that this cannot be so. The wolf finds another reason, and another, and then he takes the lamb.",
+      "x": "The moral is that you should not argue.",
+      "k": "one collection says “Any excuse will serve a tyrant”, another prints no moral at all; the plot does not blame the lamb for arguing"
+     },
+     {
+      "f": "Grasshopper sings all summer. In winter she asks the ants for food. The ants say: “Then dance now.”",
+      "x": "The ants are the good ones; Aesop says so.",
+      "k": "nobody knows what Aesop said; the usual moral praises foresight, but you can also ask why the ants do not share"
+     },
+     {
+      "f": "A crow drops pebbles into a jar until the water rises and she can drink.",
+      "x": "There is only one right moral, the printed one.",
+      "k": "one collection prints “Little by little does the trick”, two others “Necessity is the mother of invention”: one looks at patience, the other at the idea"
+     },
+     {
+      "f": "A hare laughs at a tortoise, races it and lies down for a nap. The tortoise wins.",
+      "x": "The fable proves that slow people always win.",
+      "k": "it shows one race with a nap in it; one moral praises going on, another could warn against being too sure"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the plot: {f}",
+   "ask": "write a moral that looks at one figure | write a second one that looks at another figure or at another moment | test both: which event carries each of them? | somebody writes: “{x}” what is wrong with that? | compare: {k} | say which moral you would print and for which readers",
+   "watch": [
+    {
+     "see": "both morals say the same in other words",
+     "means": "that means you looked at one figure twice",
+     "next": "next, ask who else makes a choice"
+    },
+    {
+     "see": "your moral is good advice but no event carries it",
+     "means": "that means it was brought in from outside",
+     "next": "next, put your finger on the event"
+    },
+    {
+     "see": "you agree with the grasshopper, or with the wolf’s critic",
+     "means": "that means a fable can be argued with",
+     "next": "next, write one sentence to the collector"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether Aesop lived": "old writers date him to about 620 to 564 BCE; nobody can be sure",
+  "La Fontaine and later fables in verse": "one line in the lesson",
+  "fables as secret criticism": "a good topic, but many claims are guesses"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/28",
+  "https://www.gutenberg.org/ebooks/21",
+  "https://www.gutenberg.org/ebooks/11339",
+  "https://en.wikipedia.org/wiki/Fable",
+  "https://en.wikipedia.org/wiki/Aesop%27s_Fables",
+  "https://en.wikipedia.org/wiki/Panchatantra"
+ ],
+ "lines": {
+  "moral": "Joseph Jacobs printed a moral under each fable. Which one belongs to this plot?",
+  "moral.why": "the moral says in general what happens here to one animal or person",
+  "moral.w1": "the small one saves the big one",
+  "moral.w2": "it loses the real thing for a picture",
+  "moral.w3": "plain food without danger is worth more to it",
+  "moral.w4": "the praise was only a means",
+  "moral.w5": "each pebble helps a bit",
+  "moral.w6": "he runs down what he would have liked",
+  "moral.w7": "the old lies spoil the true call",
+  "moral.w8": "the plan is fine, but nobody can carry it out",
+  "moral.w9": "the gentle way works, the hard one does not",
+  "moral.w10": "he wants more and has nothing left",
+  "moral.w11": "showing would teach more than telling",
+  "moral.w12": "she has spent what she does not have yet",
+  "moral.w13": "together the sticks hold",
+  "moral.w14": "the slow one does not stop",
+  "moral.w15": "the voice gives it away",
+  "moral.w16": "the guest pays back in kind",
+  "moral.w17": "he wants company in his bad luck",
+  "moral.w18": "the ants thought of winter in time",
+  "moral.w19": "the greedy one does not think of thanks",
+  "moral.w20": "they follow everybody and lose what they had",
+  "moral.w21": "he looks like something he is not",
+  "moral.w22": "the hole does him as much good as the gold did",
+  "moral.w23": "the food would cost the wolf its freedom",
+  "moral.w24": "first he must do his own part",
+  "moral.w25": "one sure thing is enough",
+  "moral.w26": "he keeps what he has",
+  "test": "under the plot stands a moral in quotation marks: does the plot carry it?",
+  "test.y": "an event in the plot is a case of the moral",
+  "test.n": "an event in the plot speaks against the moral",
+  "test.o": "the sentence may be true, but nothing in this plot speaks for or against it",
+  "test.w1": "the danger shows what the one is like",
+  "test.w2": "the reeds live because they bend",
+  "test.w3": "the frog is ruined by it",
+  "test.w4": "the quarrel opens the way for the lion",
+  "test.w5": "the antlers hold him fast",
+  "test.w6": "the frogs fear even the hares",
+  "test.w7": "the scolding does not get him out of the water",
+  "test.w8": "his mercy saves him",
+  "test.w9": "each false reason is an excuse",
+  "test.w10": "the wish leads to the fall",
+  "test.w11": "she goes on and gets her drink",
+  "test.w12": "the fastest loses here",
+  "test.w13": "the true call comes too late because of the lies",
+  "test.w14": "the lion needs the mouse",
+  "test.w15": "alone the sticks break",
+  "test.w16": "force fails here",
+  "test.w17": "he ends up with nothing",
+  "test.w18": "the rich table brings fear",
+  "test.w19": "he wanted the cheese",
+  "test.w20": "the plan stays undone",
+  "test.w21": "nobody asks him to share",
+  "test.w22": "the dog is alone; no work is shared",
+  "test.w23": "there is no friend in the story",
+  "test.w24": "sleep plays no part",
+  "test.w25": "there is no talk of money",
+  "test.w26": "no stranger asks for kindness",
+  "test.w27": "nobody practices anything",
+  "test.w28": "nobody lies",
+  "test.w29": "he is not in a hurry",
+  "test.w30": "looks are not the subject"
+ }
+}

@@ -1,0 +1,1119 @@
+{
+ "topic": "interrogative-sentences",
+ "learner": "self",
+ "understand": {
+  "move": "most questions put a helping verb before the subject: She can swim; Can she swim? With no helper, do, does or did comes in, and the main verb goes back to its plain form: Does she swim?",
+  "subject": "when the question word asks for the subject, nothing moves: Who called Mia? but Who did Mia call?",
+  "inside": "a question inside a statement keeps the order of a statement in school English: I wonder where she is",
+  "kinds": "yes or no questions; questions with who, what, when, where, why, how; choice questions: tea or milk?; a small question at the end: It is cold, isn’t it?",
+  "hidden": "a question can take something for granted: When did you stop cheating? says that you cheated",
+  "ways": "You are coming? with a rising voice is a question too; some kinds of English leave the order as it is: What you are doing? They are full ways of speaking; school writing moves the helper"
+ },
+ "can": {
+  "form": {
+   "claim": "produce",
+   "does": "builds the question that asks for one part of a sentence"
+  },
+  "hidden": {
+   "claim": "explain",
+   "does": "finds what a question takes for granted"
+  },
+  "open": {
+   "claim": "transfer",
+   "does": "writes questions that make somebody tell more"
+  },
+  "fair": {
+   "claim": "produce",
+   "does": "turns a loaded question into a fair one"
+  }
+ },
+ "errors": {
+  "asks-for-the-other-one": {
+   "looks": "chooses the question that asks for another part",
+   "suggests": "may mix up who does it and who it is done to",
+   "next": "answer the question in one word: is it the part in capitals?"
+  },
+  "keeps-the-order-of-a-statement": {
+   "looks": "leaves the subject before the verb in a question",
+   "suggests": "may speak this way at home, or may know it from another language",
+   "next": "say: in many kinds of English this is right; school writing puts the helper first"
+  },
+  "two-marks-of-time": {
+   "looks": "uses did together with a past form",
+   "suggests": "may mark the past twice",
+   "next": "did has the past already; the other verb stays plain"
+  },
+  "moves-inside-a-statement": {
+   "looks": "turns the order round inside a statement",
+   "suggests": "may treat each where or what as the start of a question",
+   "next": "ask: is the whole line a question, or does it tell something?"
+  },
+  "takes-the-question-itself": {
+   "looks": "chooses the thing that the question asks",
+   "suggests": "may mix up what is asked and what is already taken as known",
+   "next": "ask: what must be true before anybody can answer?"
+  },
+  "adds-a-guess": {
+   "looks": "chooses something likely that is not in the words",
+   "suggests": "may fill in the story",
+   "next": "ask: which word in the question says so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ask-for-that-part",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "form",
+    "items": [
+     {
+      "id": "i1",
+      "show": "LEO called Mia.",
+      "a": "Who called Mia?",
+      "no": {
+       "Who did Mia call?": "asks-for-the-other-one",
+       "Who did called Mia?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Leo called MIA.",
+      "a": "Who did Leo call?",
+      "no": {
+       "Who called Leo?": "asks-for-the-other-one",
+       "Who Leo called?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "THE STORM broke the mast.",
+      "a": "What broke the mast?",
+      "no": {
+       "What did the storm break?": "asks-for-the-other-one",
+       "What did broke the mast?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The storm broke THE MAST.",
+      "a": "What did the storm break?",
+      "no": {
+       "What broke the storm?": "asks-for-the-other-one",
+       "What the storm broke?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "NOOR taught the twins.",
+      "a": "Who taught the twins?",
+      "no": {
+       "Who did the twins teach?": "asks-for-the-other-one",
+       "Who did taught the twins?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Noor taught THE TWINS.",
+      "a": "Who did Noor teach?",
+      "no": {
+       "Who taught Noor?": "asks-for-the-other-one",
+       "Who Noor taught?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "THE GOAT follows the farmer.",
+      "a": "Who or what follows the farmer?",
+      "no": {
+       "Who does the goat follow?": "asks-for-the-other-one",
+       "Who or what does follows him?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The goat follows THE FARMER.",
+      "a": "Who does the goat follow?",
+      "no": {
+       "Who follows the goat?": "asks-for-the-other-one",
+       "Who the goat follows?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Rosa has hidden THE KEY.",
+      "a": "What has Rosa hidden?",
+      "no": {
+       "Who has hidden Rosa?": "asks-for-the-other-one",
+       "What Rosa has hidden?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "ROSA has hidden the key.",
+      "a": "Who has hidden the key?",
+      "no": {
+       "What has Rosa hidden?": "asks-for-the-other-one",
+       "Who has hide the key?": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "They will meet AT THE BRIDGE.",
+      "a": "Where will they meet?",
+      "no": {
+       "When will they meet?": "asks-for-the-other-one",
+       "Where they will meet?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "They will meet AT NOON.",
+      "a": "When will they meet?",
+      "no": {
+       "Where will they meet?": "asks-for-the-other-one",
+       "When they will meet?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The trip lasted THREE DAYS.",
+      "a": "How long did the trip last?",
+      "no": {
+       "When did the trip start?": "asks-for-the-other-one",
+       "How long did the trip lasted?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The film begins AT EIGHT.",
+      "a": "When does the film begin?",
+      "no": {
+       "How long does the film last?": "asks-for-the-other-one",
+       "When does the film begins?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Kofi walks to work BECAUSE HE LIKES IT.",
+      "a": "Why does Kofi walk to work?",
+      "no": {
+       "How does Kofi get to work?": "asks-for-the-other-one",
+       "Why does Kofi walks to work?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Kofi goes to work ON FOOT.",
+      "a": "How does Kofi go to work?",
+      "no": {
+       "Why does Kofi go on foot?": "asks-for-the-other-one",
+       "How Kofi goes to work?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The museum bought TWO MAPS.",
+      "a": "What did the museum buy?",
+      "no": {
+       "Who bought the museum?": "asks-for-the-other-one",
+       "What did the museum bought?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "THE MUSEUM bought two maps.",
+      "a": "Who bought the two maps?",
+      "no": {
+       "What did the museum buy?": "asks-for-the-other-one",
+       "Who did bought the maps?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Mei borrowed SAM’S bike.",
+      "a": "Whose bike did Mei borrow?",
+      "no": {
+       "Which bike is Mei’s?": "asks-for-the-other-one",
+       "Whose bike Mei borrowed?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The bus is late BECAUSE OF THE SNOW.",
+      "a": "Why is the bus late?",
+      "no": {
+       "How late is the bus?": "asks-for-the-other-one",
+       "Why the bus is late?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The bus is TEN MINUTES late.",
+      "a": "How late is the bus?",
+      "no": {
+       "Why is the bus late?": "asks-for-the-other-one",
+       "How late the bus is?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ana is waiting for HER COUSIN.",
+      "a": "Who is Ana waiting for?",
+      "no": {
+       "Who is waiting for Ana?": "asks-for-the-other-one",
+       "Who Ana is waiting for?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "ANA is waiting for her cousin.",
+      "a": "Who is waiting for her cousin?",
+      "no": {
+       "Who is Ana waiting for?": "asks-for-the-other-one",
+       "Who does waiting for her cousin?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Omar gave the ring TO ZARA.",
+      "a": "Who did Omar give the ring to?",
+      "no": {
+       "Who gave the ring to Omar?": "asks-for-the-other-one",
+       "Who did Omar gave the ring to?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The bell woke THE BABY.",
+      "a": "Who did the bell wake?",
+      "no": {
+       "What woke the bell?": "asks-for-the-other-one",
+       "Who did the bell woke?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "THE BELL woke the baby.",
+      "a": "What woke the baby?",
+      "no": {
+       "Who did the bell wake?": "asks-for-the-other-one",
+       "What did woke the baby?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Tell your friend: Where is the key? You do not know it.",
+      "a": "I wonder where the key is.",
+      "no": {
+       "I wonder where is the key.": "moves-inside-a-statement",
+       "I wonder where the key does be.": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Pass it on: What does she want? You have no idea.",
+      "a": "I have no idea what she wants.",
+      "no": {
+       "I have no idea what does she want.": "moves-inside-a-statement",
+       "I have no idea what she want does.": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Pass it on: When does the shop open? Ask politely.",
+      "a": "Do you know when the shop opens?",
+      "no": {
+       "Do you know when does the shop open?": "moves-inside-a-statement",
+       "Do you know when the shop does opens?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Pass it on: Why did they leave? Nobody told us.",
+      "a": "Nobody told us why they left.",
+      "no": {
+       "Nobody told us why did they leave.": "moves-inside-a-statement",
+       "Nobody told us why they did left.": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Pass it on: Is the ice safe? You want to find out.",
+      "a": "Find out whether the ice is safe.",
+      "no": {
+       "Find out whether is the ice safe.": "moves-inside-a-statement",
+       "Find out whether the ice does safe.": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Pass it on: How much does it cost? Ask politely.",
+      "a": "Can you tell me how much it costs?",
+      "no": {
+       "Can you tell me how much does it cost?": "moves-inside-a-statement",
+       "Can you tell me how much it does costs?": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Pass it on: Who is that man? You cannot remember.",
+      "a": "I cannot remember who that man is.",
+      "no": {
+       "I cannot remember who is he that man.": "moves-inside-a-statement",
+       "I cannot remember who that man does.": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Pass it on: Where did I put my glasses? You forgot.",
+      "a": "I forgot where I put my glasses.",
+      "no": {
+       "I forgot where did I put my glasses.": "moves-inside-a-statement",
+       "I forgot where I did putted them.": "two-marks-of-time"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A small question at the end: The soup is hot, ___",
+      "a": "isn’t it?",
+      "no": {
+       "doesn’t it?": "asks-for-the-other-one",
+       "it isn’t?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "A small question at the end: You play the drum, ___",
+      "a": "don’t you?",
+      "no": {
+       "aren’t you?": "asks-for-the-other-one",
+       "you don’t?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "A small question at the end: She has not eaten, ___",
+      "a": "has she?",
+      "no": {
+       "hasn’t she?": "asks-for-the-other-one",
+       "she has?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "A small question at the end: They left early, ___",
+      "a": "didn’t they?",
+      "no": {
+       "weren’t they?": "asks-for-the-other-one",
+       "they didn’t?": "keeps-the-order-of-a-statement"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Turn it into a yes or no question: Zara plays chess.",
+      "a": "Does Zara play chess?",
+      "no": {
+       "Does Zara plays chess?": "two-marks-of-time",
+       "Is Zara play chess?": "asks-for-the-other-one"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Turn it into a yes or no question: The boats came back.",
+      "a": "Did the boats come back?",
+      "no": {
+       "Did the boats came back?": "two-marks-of-time",
+       "Were the boats come back?": "asks-for-the-other-one"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Turn it into a yes or no question: Leo should have waited.",
+      "a": "Should Leo have waited?",
+      "no": {
+       "Should have Leo waited?": "keeps-the-order-of-a-statement",
+       "Did Leo should have waited?": "two-marks-of-time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-taken-for-granted",
+   "can": "hidden",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hidden",
+    "items": [
+     {
+      "id": "i1",
+      "show": "When did you stop chewing your pencils?",
+      "a": "You used to chew them.",
+      "no": {
+       "You still chew them today.": "takes-the-question-itself",
+       "You chew them when you are nervous.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Why is the new bridge so ugly?",
+      "a": "The bridge is ugly.",
+      "no": {
+       "It cost a lot.": "adds-a-guess",
+       "There is a reason to tear it down.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Who broke the lamp?",
+      "a": "At some time somebody broke the lamp.",
+      "no": {
+       "Leo broke it.": "adds-a-guess",
+       "It was broken on purpose.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Where did you hide the letter?",
+      "a": "You put the letter in a hiding place.",
+      "no": {
+       "It is a secret letter.": "adds-a-guess",
+       "It lies in your room.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Have you fed the cat again?",
+      "a": "You fed it before.",
+      "no": {
+       "The cat is hungry.": "adds-a-guess",
+       "You fed it just now.": "takes-the-question-itself"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "How long have you known about the plan?",
+      "a": "You do know something about it.",
+      "no": {
+       "You made it.": "adds-a-guess",
+       "You told others.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "When will you finally clean your bike?",
+      "a": "It should have been done by now.",
+      "no": {
+       "You will do it tonight.": "takes-the-question-itself",
+       "You have never cleaned it.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Which of your brothers plays the drum?",
+      "a": "You have more than one brother.",
+      "no": {
+       "You have two sisters as well.": "adds-a-guess",
+       "You play it too.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Why did the town cut down the old tree?",
+      "a": "The tree was cut down by the town.",
+      "no": {
+       "The tree was sick.": "adds-a-guess",
+       "People were angry.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Did you notice that the door was open?",
+      "a": "The door was open.",
+      "no": {
+       "You noticed it.": "takes-the-question-itself",
+       "Somebody had come in.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Do you regret that you sold the boat?",
+      "a": "You sold the boat.",
+      "no": {
+       "You are sorry about it.": "takes-the-question-itself",
+       "You sold it too cheaply.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Would you like another piece of cake?",
+      "a": "You have had a piece.",
+      "no": {
+       "You like the cake.": "adds-a-guess",
+       "You are still hungry.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "What did Mei say when she got the news?",
+      "a": "She got the news.",
+      "no": {
+       "She was happy.": "adds-a-guess",
+       "It was bad news.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Why do cats hate all dogs?",
+      "a": "Cats hate all dogs.",
+      "no": {
+       "Dogs are louder than cats.": "adds-a-guess",
+       "Dogs hate cats too.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Who else knows the code?",
+      "a": "At least one person knows it.",
+      "no": {
+       "Nobody else knows it.": "takes-the-question-itself",
+       "The code is unsafe now.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "When did the shop begin to cheat its customers?",
+      "a": "It cheats, or it did.",
+      "no": {
+       "It has just opened.": "adds-a-guess",
+       "The customers have complained.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Has the noise in the attic started again?",
+      "a": "There was such a noise before.",
+      "no": {
+       "There is such a noise now.": "takes-the-question-itself",
+       "There are mice in the attic.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "How did you manage to open the safe?",
+      "a": "The safe was opened, and by you.",
+      "no": {
+       "You had no permission.": "adds-a-guess",
+       "You had the code with you.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Why did nobody help the old man?",
+      "a": "Nobody helped him.",
+      "no": {
+       "He had asked for help.": "adds-a-guess",
+       "They were all afraid.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Is your second novel as good as the first?",
+      "a": "You wrote at least two.",
+      "no": {
+       "The first one was better.": "takes-the-question-itself",
+       "You are writing a third.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "What made you change your mind?",
+      "a": "You changed your mind.",
+      "no": {
+       "You were wrong before.": "adds-a-guess",
+       "Somebody talked to you.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Where does your sister work now?",
+      "a": "You have a sister who works.",
+      "no": {
+       "She has lost her old job.": "adds-a-guess",
+       "She works in this town.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Were you surprised that the team lost?",
+      "a": "The team lost.",
+      "no": {
+       "You were surprised.": "takes-the-question-itself",
+       "The team played badly.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Which part of the film bored you most?",
+      "a": "Parts of it bored you.",
+      "no": {
+       "You left before the end.": "adds-a-guess",
+       "The film was long.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Why is everybody leaving our town?",
+      "a": "Everybody is leaving.",
+      "no": {
+       "There is no work.": "adds-a-guess",
+       "You want to leave too.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Did Ana remember to lock the gate?",
+      "a": "She was supposed to lock it.",
+      "no": {
+       "She locked it.": "takes-the-question-itself",
+       "She often forgets it.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "How many of the stolen coins were found?",
+      "a": "Coins were stolen.",
+      "no": {
+       "Some of them were found.": "takes-the-question-itself",
+       "They were gold.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "When did you learn that he was the winner?",
+      "a": "He was the winner.",
+      "no": {
+       "He told you.": "adds-a-guess",
+       "You were at the race.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Are you still afraid of the dark?",
+      "a": "You were afraid of it before.",
+      "no": {
+       "You are afraid of it now.": "takes-the-question-itself",
+       "You sleep with a lamp on.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Who is going to pay for your mistake?",
+      "a": "You made a mistake.",
+      "no": {
+       "It will be expensive.": "adds-a-guess",
+       "You will pay for it.": "takes-the-question-itself"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "What will you do with the money you won?",
+      "a": "You won money.",
+      "no": {
+       "It was a lot.": "adds-a-guess",
+       "You won it in a race.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Why was the report kept secret?",
+      "a": "It was kept secret.",
+      "no": {
+       "It had mistakes.": "adds-a-guess",
+       "Somebody will publish it.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Has your cousin come back from Peru?",
+      "a": "Your cousin was in Peru.",
+      "no": {
+       "Your cousin is back home.": "takes-the-question-itself",
+       "Your cousin liked it there.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Which is worse, his singing or his jokes?",
+      "a": "Both are bad.",
+      "no": {
+       "The jokes are worse.": "takes-the-question-itself",
+       "He sings all day long.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "How often do you lie to your friends?",
+      "a": "You do lie to them.",
+      "no": {
+       "You lie to them every day.": "takes-the-question-itself",
+       "Your friends have found out.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Do you know who won the race?",
+      "a": "Somebody won.",
+      "no": {
+       "You know the winner.": "takes-the-question-itself",
+       "The race was close.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Was it Sam who found the key?",
+      "a": "Somebody found it.",
+      "no": {
+       "Sam found it.": "takes-the-question-itself",
+       "Sam had lost it.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "When will prices return to normal?",
+      "a": "They are not normal now.",
+      "no": {
+       "They will fall next year.": "takes-the-question-itself",
+       "They were always too high.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Why did you wait so long before you called?",
+      "a": "You waited, and then you called.",
+      "no": {
+       "You had lost the number.": "adds-a-guess",
+       "The matter was not urgent.": "adds-a-guess"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Who taught you to skate so well?",
+      "a": "You skate well.",
+      "no": {
+       "Your parents taught you.": "adds-a-guess",
+       "You skate every day.": "adds-a-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "questions-that-open-a-door",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a job that somebody does",
+      "c": "Do you like your job?",
+      "o": "What does a good day at work look like?"
+     },
+     {
+      "t": "something that somebody makes or repairs",
+      "c": "Is it hard to make?",
+      "o": "What goes wrong most often, and what do you do then?"
+     },
+     {
+      "t": "a game or a sport that somebody plays",
+      "c": "Do you often win?",
+      "o": "How do you decide what to do next in a game?"
+     },
+     {
+      "t": "a place that somebody knows well",
+      "c": "Is it a nice place?",
+      "o": "What would you show me first there, and why?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "plan a short talk with a partner about: {t} | write five questions that a yes or a no could answer, such as: {c}",
+   "ask": "turn each one into a question that needs a story or a reason, for example: {o} | ask two of the first kind and two of the second kind; count the words of each answer or note how long it is | what did each kind bring? | write a rule: when is a yes or no question the better one? (to check a fact, or in a hurry) | alone: answer them yourself in writing | your partner may skip any question",
+   "watch": [
+    {
+     "see": "a yes or no question brings a long answer",
+     "means": "friendly people often tell more than was asked",
+     "next": "ask the same of somebody who is in a hurry"
+    },
+    {
+     "see": "a why question makes the partner defend themselves",
+     "means": "why can sound like blame",
+     "next": "try what led to it, or how did it come about"
+    },
+    {
+     "see": "two questions stand in one",
+     "means": "the partner will answer only the last one",
+     "next": "cut it in two"
+    },
+    {
+     "see": "the partner does not want to answer",
+     "means": "that is their right",
+     "next": "thank them and take another question"
+    }
+   ],
+   "safety": "talk with somebody you know; private things stay private"
+  },
+  {
+   "id": "fair-question",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Why are the new school lunches so bad?",
+      "g": "that they are bad",
+      "f": "What do you think of the new school lunches?"
+     },
+     {
+      "q": "Do you agree that this wonderful park must be saved?",
+      "g": "that it is wonderful and that it is in danger",
+      "f": "Should the park stay as it is, or should something else be built there?"
+     },
+     {
+      "q": "How much better do you feel since you gave up your phone?",
+      "g": "that you feel better",
+      "f": "Has anything changed for you since you gave up your phone? If so, what?"
+     },
+     {
+      "q": "When will the town finally repair our dangerous road?",
+      "g": "that the road is dangerous and that the town is late",
+      "f": "How safe do you find the road? What, if anything, should be done?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "this stands in a survey: {q}",
+   "ask": "write down what it takes for granted: {g} | write a fair question for the same thing: somebody who thinks yes and somebody who thinks no must both be able to answer it | for example: {f} | write the unfair twin that pushes the other way | read all three to a partner without saying which is which; ask what the asker seems to think",
+   "watch": [
+    {
+     "see": "the new question still holds a word of praise or blame",
+     "means": "such words are easy to miss",
+     "next": "cross out each word that somebody might argue with"
+    },
+    {
+     "see": "the new question is so wide that nobody knows what to say",
+     "means": "fair is not the same as vague",
+     "next": "name the thing and offer room for each answer"
+    },
+    {
+     "see": "says that a loaded question is a lie",
+     "means": "it is a way of pushing; it may even be meant well",
+     "next": "ask: could someone who disagrees answer it at all?"
+    },
+    {
+     "see": "finds something else that is taken for granted",
+     "means": "there is often more than one thing",
+     "next": "add it to the list"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "four kinds of sentences": "sentence-types has the game",
+  "what a speaker wants with a question": "sentence-types",
+  "whom": "pronoun-case-usage",
+  "loaded or neutral as a score": "people can disagree, so it is a card"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/questions-negatives",
+  "https://en.wikipedia.org/wiki/Presupposition"
+ ],
+ "lines": {
+  "form.i1": "which question asks for the part in capitals?",
+  "form.i1.why": "Leo is the subject, so nothing moves",
+  "form.i2": "which question asks for the part in capitals?",
+  "form.i2.why": "Mia is called; did comes before Leo",
+  "form.i3": "which question asks for the part in capitals?",
+  "form.i3.why": "the storm is the subject, so no did is needed",
+  "form.i4": "which question asks for the part in capitals?",
+  "form.i4.why": "the mast is what was broken; did takes the past, break stays plain",
+  "form.i5": "which question asks for the part in capitals?",
+  "form.i5.why": "Noor is the subject, so the order stays",
+  "form.i6": "which question asks for the part in capitals?",
+  "form.i6.why": "the twins were taught; did comes in before Noor",
+  "form.i7": "which question asks for the part in capitals?",
+  "form.i7.why": "the goat is the subject; follows keeps its ending",
+  "form.i8": "which question asks for the part in capitals?",
+  "form.i8.why": "does takes the ending; follow stays plain",
+  "form.i9": "which question asks for the part in capitals?",
+  "form.i9.why": "has is the helper and moves before Rosa",
+  "form.i10": "which question asks for the part in capitals?",
+  "form.i10.why": "Rosa is the subject; nothing moves",
+  "form.i11": "which question asks for the part in capitals?",
+  "form.i11.why": "a place: where; will moves before they",
+  "form.i12": "which question asks for the part in capitals?",
+  "form.i12.why": "a time: when; will moves before they",
+  "form.i13": "which question asks for the part in capitals?",
+  "form.i13.why": "did has the past; last stays plain",
+  "form.i14": "which question asks for the part in capitals?",
+  "form.i14.why": "does has the ending; begin stays plain",
+  "form.i15": "which question asks for the part in capitals?",
+  "form.i15.why": "a reason: why; walk stays plain",
+  "form.i16": "which question asks for the part in capitals?",
+  "form.i16.why": "the way he goes: how; does comes before Kofi",
+  "form.i17": "which question asks for the part in capitals?",
+  "form.i17.why": "did has the past; buy stays plain",
+  "form.i18": "which question asks for the part in capitals?",
+  "form.i18.why": "the museum is the buyer and the subject; nothing moves",
+  "form.i19": "which question asks for the part in capitals?",
+  "form.i19.why": "whose asks for the owner; did comes before Mei",
+  "form.i20": "which question asks for the part in capitals?",
+  "form.i20.why": "is moves before the bus",
+  "form.i21": "which question asks for the part in capitals?",
+  "form.i21.why": "how late asks for the ten minutes; is moves",
+  "form.i22": "which question asks for the part in capitals?",
+  "form.i22.why": "the cousin is waited for; is moves before Ana",
+  "form.i23": "which question asks for the part in capitals?",
+  "form.i23.why": "Ana is the subject; nothing moves",
+  "form.i24": "which question asks for the part in capitals?",
+  "form.i24.why": "Zara got it; did has the past, give stays plain",
+  "form.i25": "which question asks for the part in capitals?",
+  "form.i25.why": "the baby was woken; wake stays plain after did",
+  "form.i26": "which question asks for the part in capitals?",
+  "form.i26.why": "the bell is the subject; no did",
+  "form.i27": "which line fits school English?",
+  "form.i27.why": "the whole line tells that you wonder; so the order is that of a statement",
+  "form.i28": "which line fits school English?",
+  "form.i28.why": "I have no idea is a statement; so she comes before wants, and does goes away",
+  "form.i29": "which line fits school English?",
+  "form.i29.why": "the first part, Do you know, is already the question; the rest keeps its order",
+  "form.i30": "which line fits school English?",
+  "form.i30.why": "the line tells something; so they comes first, and left has the past",
+  "form.i31": "which line fits school English?",
+  "form.i31.why": "whether takes the place of the turned order",
+  "form.i32": "which line fits school English?",
+  "form.i32.why": "Can you is already turned; the rest keeps the order of a statement",
+  "form.i33": "which line fits school English?",
+  "form.i33.why": "the line tells something; so that man comes before is",
+  "form.i34": "which line fits school English?",
+  "form.i34.why": "I forgot is a statement; put is the past here",
+  "form.i35": "which end fits?",
+  "form.i35.why": "the verb here is “is”, so the end takes it too, turned round and with not",
+  "form.i36": "which end fits?",
+  "form.i36.why": "there is no helper in you play; so do comes in",
+  "form.i37": "which end fits?",
+  "form.i37.why": "the first part says not; so the end goes without it",
+  "form.i38": "which end fits?",
+  "form.i38.why": "left is a past form with no helper; so did comes in",
+  "form.i39": "which question fits?",
+  "form.i39.why": "does has the ending; play stays plain",
+  "form.i40": "which question fits?",
+  "form.i40.why": "did has the past; come stays plain",
+  "form.i41": "which question fits?",
+  "form.i41.why": "of two helpers only the first one moves",
+  "hidden.i1": "what does the question already take for granted?",
+  "hidden.i1.why": "nobody can stop what they never did",
+  "hidden.i2": "what does the question already take for granted?",
+  "hidden.i2.why": "why asks only for the reason; the ugliness is taken as a fact",
+  "hidden.i3": "what does the question already take for granted?",
+  "hidden.i3.why": "who asks for a name; that somebody did it is taken as known",
+  "hidden.i4": "what does the question already take for granted?",
+  "hidden.i4.why": "where asks for the place; the hiding is taken as a fact",
+  "hidden.i5": "what does the question already take for granted?",
+  "hidden.i5.why": "again says that it happened at least once before",
+  "hidden.i6": "what does the question already take for granted?",
+  "hidden.i6.why": "how long asks for the time; the knowing is taken as a fact",
+  "hidden.i7": "what does the question already take for granted?",
+  "hidden.i7.why": "finally says that it is overdue",
+  "hidden.i8": "what does the question already take for granted?",
+  "hidden.i8.why": "which of your brothers makes sense only with two or more",
+  "hidden.i9": "what does the question already take for granted?",
+  "hidden.i9.why": "why asks for the reason; the cutting is taken as a fact",
+  "hidden.i10": "what does the question already take for granted?",
+  "hidden.i10.why": "the question is about noticing; the open door is told as a fact",
+  "hidden.i11": "what does the question already take for granted?",
+  "hidden.i11.why": "the question is about the regret; the sale is told as a fact",
+  "hidden.i12": "what does the question already take for granted?",
+  "hidden.i12.why": "another means one more than before",
+  "hidden.i13": "what does the question already take for granted?",
+  "hidden.i13.why": "the when part tells its content as a fact",
+  "hidden.i14": "what does the question already take for granted?",
+  "hidden.i14.why": "why asks for the reason; the big claim slips in as a fact, and it is not even true",
+  "hidden.i15": "what does the question already take for granted?",
+  "hidden.i15.why": "else means: besides the one we know of",
+  "hidden.i16": "what does the question already take for granted?",
+  "hidden.i16.why": "when asks for the date; the cheating is taken as a fact",
+  "hidden.i17": "what does the question already take for granted?",
+  "hidden.i17.why": "again looks back to an earlier time",
+  "hidden.i18": "what does the question already take for granted?",
+  "hidden.i18.why": "how asks for the way; the opening is taken as a fact",
+  "hidden.i19": "what does the question already take for granted?",
+  "hidden.i19.why": "why asks for the reason only",
+  "hidden.i20": "what does the question already take for granted?",
+  "hidden.i20.why": "a second one needs a first one; how good they are is the question",
+  "hidden.i21": "what does the question already take for granted?",
+  "hidden.i21.why": "what asks for the cause; the change is taken as a fact",
+  "hidden.i22": "what does the question already take for granted?",
+  "hidden.i22.why": "where asks for the place; the sister and her work are taken as known",
+  "hidden.i23": "what does the question already take for granted?",
+  "hidden.i23.why": "the question is about the surprise; the loss is told as a fact",
+  "hidden.i24": "what does the question already take for granted?",
+  "hidden.i24.why": "most makes sense only if something bored you",
+  "hidden.i25": "what does the question already take for granted?",
+  "hidden.i25.why": "a big claim slips in; before you answer, ask if it is true",
+  "hidden.i26": "what does the question already take for granted?",
+  "hidden.i26.why": "you can only remember to do what you were going to do or should do",
+  "hidden.i27": "what does the question already take for granted?",
+  "hidden.i27.why": "the word stolen tells the theft as a fact; the answer could be none",
+  "hidden.i28": "what does the question already take for granted?",
+  "hidden.i28.why": "learn that tells what follows as a fact",
+  "hidden.i29": "what does the question already take for granted?",
+  "hidden.i29.why": "still looks back: it was so earlier",
+  "hidden.i30": "what does the question already take for granted?",
+  "hidden.i30.why": "your mistake is told as if it were known",
+  "hidden.i31": "what does the question already take for granted?",
+  "hidden.i31.why": "what asks for the plan; the win is taken as a fact",
+  "hidden.i32": "what does the question already take for granted?",
+  "hidden.i32.why": "why asks for the reason only",
+  "hidden.i33": "what does the question already take for granted?",
+  "hidden.i33.why": "you can only come back from a place where you were",
+  "hidden.i34": "what does the question already take for granted?",
+  "hidden.i34.why": "asked like this, worse suggests that both are bad",
+  "hidden.i35": "what does the question already take for granted?",
+  "hidden.i35.why": "how often asks for the number of times; the lying is slipped in",
+  "hidden.i36": "what does the question already take for granted?",
+  "hidden.i36.why": "who won takes for granted that there was a winner",
+  "hidden.i37": "what does the question already take for granted?",
+  "hidden.i37.why": "it was ... who asks for the person; the finding is taken as known",
+  "hidden.i38": "what does the question already take for granted?",
+  "hidden.i38.why": "“Return” means going back to an earlier state, so prices have left it.",
+  "hidden.i39": "what does the question already take for granted?",
+  "hidden.i39.why": "why asks for the reason; the waiting and the call are taken as facts",
+  "hidden.i40": "what does the question already take for granted?",
+  "hidden.i40.why": "a question can slip in praise too"
+ }
+}

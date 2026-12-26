@@ -1,0 +1,123 @@
+{
+ "title": "Knife cuts",
+ "intro": "You are learning what the cuts are called, and why the size of a piece decides its cooking time.",
+ "errors": {
+  "mixes-two-cuts": {
+   "means": "You may know the word, not the shape.",
+   "next": "Draw both and write the size beside them."
+  },
+  "small-is-always-better": {
+   "means": "You may think quicker is better.",
+   "next": "Ask yourself: how long does the dish cook, and should the piece still be there?"
+  },
+  "goes-by-looks": {
+   "means": "You may think of the plate only.",
+   "next": "Ask yourself: when will the middle be soft?"
+  },
+  "blames-the-heat": {
+   "means": "You may not think of the size.",
+   "next": "Ask yourself: were the pieces alike?"
+  }
+ },
+ "tasks": {
+  "which-cut-is-it": {
+   "title": "Which cut is it?",
+   "about": "This checks that you can name a cut from its shape and size."
+  },
+  "fits-the-dish": {
+   "title": "Does the cut fit?",
+   "about": "This checks that you can match the size of the pieces to the cooking time."
+  },
+  "cut-the-cube-on-paper": {
+   "title": "Cut the cube on paper",
+   "materials": "Paper and a pencil",
+   "setup": "You need no knife. Draw this:\n{cube}",
+   "say": "How many small cubes are there? How big is the outside of the large cube? And of all the small ones together? Is there more food now? How far is it from the outside to the middle, before and after? Which rule do you see? “Cut each edge into n parts, and the outside grows by ...” Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your outside grew by the number of parts on an edge:",
+     "means": "That is the rule: n times.",
+     "next": "Prove it: n times n times n cubes, each with an outside n times n times smaller."
+    },
+    {
+     "see": "If you counted only the cubes:",
+     "means": "Many cubes do not yet mean much outside.",
+     "next": "Work out one small cube: six sides."
+    },
+    {
+     "see": "If you think there is more food:",
+     "means": "Weight stays the same. Only new outside appears.",
+     "next": "That is why it browns and dries faster."
+    },
+    {
+     "see": "If the distance surprised you:",
+     "means": "Half the edge, half the way for the heat.",
+     "next": "Use it: which piece will be soft first?"
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "a cube of 2 cm, cut into cubes of 1 cm": "A cube of 2 cm, cut into cubes of 1 cm.",
+    "8 cubes; outside before 24 square cm, after 48: twice as much": "8 cubes.\nOutside before 24 square cm, after 48: twice as much.",
+    "a cube of 3 cm, cut into cubes of 1 cm": "A cube of 3 cm, cut into cubes of 1 cm.",
+    "27 cubes; outside before 54 square cm, after 162: three times as much": "27 cubes.\nOutside before 54 square cm, after 162: three times as much.",
+    "a cube of 4 cm, cut into cubes of 2 cm": "A cube of 4 cm, cut into cubes of 2 cm.",
+    "8 cubes; outside before 96 square cm, after 192: twice as much": "8 cubes.\nOutside before 96 square cm, after 192: twice as much.",
+    "a cube of 4 cm, cut into cubes of 1 cm": "A cube of 4 cm, cut into cubes of 1 cm.",
+    "64 cubes; outside before 96 square cm, after 384: four times as much": "64 cubes.\nOutside before 96 square cm, after 384: four times as much."
+   }
+  },
+  "order-to-the-kitchen": {
+   "title": "Order to the kitchen",
+   "materials": "Paper and a pencil",
+   "setup": "You plan, and a cook will cut:\n{dish}",
+   "say": "For each vegetable, write the shape, the size in mm or cm, and why. Hard ones and soft ones share one pan. How do you make them ready together? Read your order aloud. Could two cooks understand it in two ways? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If hard things are smaller than soft ones:",
+     "means": "Then they finish together.",
+     "next": "Say it as a rule."
+    },
+    {
+     "see": "If you wrote “small” or “thin”:",
+     "means": "Each cook hears something else.",
+     "next": "Put a number on it."
+    },
+    {
+     "see": "If all pieces have one size:",
+     "means": "Good for one vegetable. A mix needs more thought.",
+     "next": "Which is hardest? Make it smaller, or start it earlier."
+    },
+    {
+     "see": "If you are itching to cut:",
+     "means": "With a grown-up beside you who stays, and the knife and food they choose.",
+     "next": "Today the paper is the work."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "a vegetable stew, 45 minutes: carrots, potatoes, onions": "A vegetable stew, 45 minutes: carrots, potatoes, onions.",
+    "carrots and potatoes in cubes of about 2 cm, onions smaller since they may melt away": "Carrots and potatoes in cubes of about 2 cm, onions smaller since they may melt away.",
+    "a quick pan, 4 minutes: peppers, carrots, cabbage": "A quick pan, 4 minutes: peppers, carrots, cabbage.",
+    "peppers and carrots in sticks of about 3 mm, cabbage in ribbons": "Peppers and carrots in sticks of about 3 mm, cabbage in ribbons.",
+    "a raw salad: cucumber, kale, apple": "A raw salad: cucumber, kale, apple.",
+    "cucumber in thin sticks, kale in ribbons, apple in small cubes, cut last because it turns brown": "Cucumber in thin sticks, kale in ribbons, apple in small cubes, cut last because it turns brown.",
+    "a tray from the oven, 30 minutes: squash, beets, onions": "A tray from the oven, 30 minutes: squash, beets, onions.",
+    "beets in 1.5 cm cubes because they are hard, squash in 2.5 cm cubes, onions in thick wedges": "Beets in 1.5 cm cubes because they are hard, squash in 2.5 cm cubes, onions in thick wedges."
+   }
+  }
+ },
+ "lines": {
+  "name": "Which cut is this? Tap one. Then tap the check mark.",
+  "fit": "Does the cut fit the dish? Tap one. Then tap the check mark.",
+  "name.j": "Long, thin sticks, about 3 mm thick.",
+  "name.b": "Julienne sticks cut across: cubes of about 3 mm.",
+  "name.c": "Leaves are stacked, rolled up and cut across.",
+  "name.l": "Cubes of about 2 cm, for a long time in the pot.",
+  "fit.y": "The size matches the time: the middle is done when the outside is right.",
+  "fit.s": "Thin pieces are done in minutes, and the dish goes on much longer.",
+  "fit.b": "The heat does not reach the middle in this short time.",
+  "fit.u": "Thick and thin pieces need different times in the same pan.",
+  "fit.w1": "Tiny garlic burns within a minute or two and turns bitter."
+ }
+}

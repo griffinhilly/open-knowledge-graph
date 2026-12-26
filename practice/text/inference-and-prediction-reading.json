@@ -1,0 +1,210 @@
+{
+ "title": "Inference and prediction",
+ "intro": "You are learning to draw conclusions that a text does not state, and to guess what comes next. You also learn how sure you may be.",
+ "errors": {
+  "goes-too-far": {
+   "means": "The strongest claim can sound the smartest, although it says more than the clues.",
+   "next": "Could the clues be true and this still be false? How easily?"
+  },
+  "against-the-text": {
+   "means": "You may have missed a small word that shuts this out.",
+   "next": "Read once more. Which line does not fit?"
+  },
+  "only-repeats": {
+   "means": "The knowledge needed here is so ordinary that it can go unnoticed.",
+   "next": "Ask what somebody from another planet would not understand here."
+  },
+  "true-but-no-bridge": {
+   "means": "This is true and on the same topic, but it does not lead to the conclusion.",
+   "next": "Say: “clue, and because …, therefore …” Does it work?"
+  }
+ },
+ "tasks": {
+  "as-far-as-the-clues-go": {
+   "title": "As far as the clues go",
+   "about": "This checks that you can choose the conclusion that the clues carry."
+  },
+  "the-hidden-bridge": {
+   "title": "The hidden bridge",
+   "about": "This checks that you can name the knowledge that joins a clue to a conclusion."
+  },
+  "sure-likely-possible": {
+   "title": "Sure, likely, possible",
+   "materials": "paper with three steps drawn like a ladder: “sure”, “likely”, “possible”",
+   "setup": "Read this twice:\n{t}",
+   "say": "Write at least two conclusions on each step. Beside each one, write its clue and the knowledge that joins them.\nNow add this line:\n{u}\nWhich conclusions go up a step, go down or fall off?\nTake this line instead:\n{d}\nWhat changes now?\nWrite a line of your own that would make your favorite conclusion fall.\nWith a partner, compare ladders. Where do you differ by a step, and why?",
+   "watch": [
+    {
+     "see": "If all your conclusions stand on “sure”:",
+     "means": "The word is being used too quickly.",
+     "next": "Try to think of a case where the clues are true and the conclusion false."
+    },
+    {
+     "see": "If nothing stands on “sure”:",
+     "means": "That is careful, but some things have to be so.",
+     "next": "Look for what the text says outright."
+    },
+    {
+     "see": "If you have an idea with no clue:",
+     "means": "It is a guess, which suits a story but not the ladder.",
+     "next": "Put it beside the ladder and wait for a clue."
+    },
+    {
+     "see": "If two readers have different steps:",
+     "means": "They may bring different knowledge.",
+     "next": "Say the piece of knowledge aloud and check it."
+    }
+   ],
+   "values": {
+    "On the kitchen table: a train ticket for one, half a sandwich, a note that says only “Sorry.” The cat has been fed.": "“On the kitchen table: a train ticket for one, half a sandwich, a note that says only ‘Sorry.’ The cat has been fed.”",
+    "the ticket is from last year": "“The ticket is from last year.”",
+    "the ticket is for today, and the train left an hour ago": "“The ticket is for today, and the train left an hour ago.”",
+    "The principal walks through the yard with a stranger. The stranger measures the old oak with his arms and writes something down. The caretaker looks away.": "“The principal walks through the yard with a stranger. The stranger measures the old oak with his arms and writes something down. The caretaker looks away.”",
+    "the stranger wears a jacket that says “Tree Doctor”": "“The stranger wears a jacket that says ‘Tree Doctor.’”",
+    "the stranger has a price list for firewood": "“The stranger has a price list for firewood.”",
+    "Mr. Silva comes to the dance in his work clothes. He stands by the door until the third song. Then he puts a chair in front of the piano and sits down.": "“Mr. Silva comes to the dance in his work clothes. He stands by the door until the third song. Then he puts a chair in front of the piano and sits down.”",
+    "he opens the lid and shuts it again": "“He opens the lid and shuts it again.”",
+    "there is tape on the piano: “Do not use”": "“There is tape on the piano: ‘Do not use.’”",
+    "The phone rings each evening at eight. Grandpa says nothing, listens, says “Thank you” and hangs up. On Thursday it does not ring, and he puts on his coat.": "“The phone rings each evening at eight. Grandpa says nothing, listens, says ‘Thank you’ and hangs up. On Thursday it does not ring, and he puts on his coat.”",
+    "on his way out he takes a lantern": "“On his way out he takes a lantern.”",
+    "he has told nobody that his phone was broken": "“He has told nobody that his phone was broken.”"
+   }
+  },
+  "the-good-guess-that-failed": {
+   "title": "The good guess that failed",
+   "materials": "paper and pencil, and something to cover the ending",
+   "setup": "Read up to here:\n{t}",
+   "say": "Write what will probably happen, with two reasons: one clue from the text and one thing that such stories often do.\nNow uncover the ending:\n{e}\nIf you guessed right, which clue was strongest?\nIf not, was your reasoning bad, or did the story use what you expected?\nLook for the word that you had read past.\nWrite another ending that keeps all the clues and would surprise somebody else.\nWith a partner, one writes the ending and the other guesses.",
+   "watch": [
+    {
+     "see": "If you strike out your wrong guess:",
+     "means": "The wrong guess is the useful part.",
+     "next": "Leave it, and write beside it: “right clue, other turn”."
+    },
+    {
+     "see": "If you say “Nobody could have known that”:",
+     "means": "That may be so, but it needs checking.",
+     "next": "Look for a line that does fit the ending after all."
+    },
+    {
+     "see": "If your only reason is “It is always like that”:",
+     "means": "Knowing what such stories do is half of a prediction.",
+     "next": "Add a clue from this text."
+    },
+    {
+     "see": "If your new ending needs a person who was not there:",
+     "means": "That surprises, but it feels unfair.",
+     "next": "Use only what is already on the page."
+    }
+   ],
+   "values": {
+    "Every night somebody took one apple from old Hana’s tree. She sat down in the dark with a stick, a lamp and a bell. At two o’clock there was a rustling.": "“Every night somebody took one apple from old Hana’s tree. She sat down in the dark with a stick, a lamp and a bell. At two o’clock there was a rustling.”",
+    "It was her neighbor. He was tying apples back on the branches, bought ones, because his goat had eaten hers.": "“It was her neighbor. He was tying apples back on the branches, bought ones, because his goat had eaten hers.”",
+    "The two best swimmers of the school had not spoken for a year. In the final they lay in lanes four and five. Ten yards before the end both were level.": "“The two best swimmers of the school had not spoken for a year. In the final they lay in lanes four and five. Ten yards before the end both were level.”",
+    "Both stopped to let the other win, and the girl in lane one came first.": "“Both stopped to let the other win, and the girl in lane one came first.”",
+    "The king promised half his land to whoever could make him laugh. Clowns came, and jugglers, and a man with a singing pig. The king yawned. In the end a kitchen boy walked in with a tray.": "“The king promised half his land to whoever could make him laugh. Clowns came, and jugglers, and a man with a singing pig. The king yawned. In the end a kitchen boy walked in with a tray.”",
+    "The boy put the tray down, looked at the row of clowns, and yawned as well. The king laughed until he fell off his chair.": "“The boy put the tray down, looked at the row of clowns, and yawned as well. The king laughed until he fell off his chair.”",
+    "All week Paul had saved for the big blue kite. On Saturday he ran to the shop. The window was empty. His brother stood outside with his hands behind his back.": "“All week Paul had saved for the big blue kite. On Saturday he ran to the shop. The window was empty. His brother stood outside with his hands behind his back.”",
+    "His brother had bought the kite to sell it to him for twice the price. Then the wind took it.": "“His brother had bought the kite to sell it to him for twice the price. Then the wind took it.”"
+   }
+  }
+ },
+ "lines": {
+  "far.i1": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i1.why": "Two of everything and a woman who lives alone: a guest is likely, but not who it was.",
+  "far.i2": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i2.why": "Arm’s length and “whatever it is” point to the eyes; how bad they are stays open.",
+  "far.i3": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i3.why": "The search begins just at that word; what the others think, we are not told.",
+  "far.i4": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i4.why": "Smooth snow means no steps; the house may still have people in it.",
+  "far.i5": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i5.why": "Unread paper and a pen held wrong show a busy mind, but not what she signs.",
+  "far.i6": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i6.why": "He takes back both sentences; the reason stays open.",
+  "far.i7": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i7.why": "One wet shoe carries one wet foot, and rain is shut out.",
+  "far.i8": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i8.why": "Nose to the gap: something out there matters more than food.",
+  "far.i9": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i9.why": "In the dark one ducks only if one knows; for how long he has known it stays open.",
+  "far.i10": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i10.why": "He owns the clocks and still asks; it says nothing about his whole life.",
+  "far.i11": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i11.why": "The coins decide it at the till; about home we learn nothing.",
+  "far.i12": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i12.why": "The car brings about the change; which rules there are is not said.",
+  "far.i13": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i13.why": "“Sir” is cold and “loving” is warm; for how long and why, the text does not say.",
+  "far.i14": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i14.why": "Walking last and counting is watching over; an accident is only one possible reason.",
+  "far.i15": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i15.why": "They hang there, and he is wet; a fourth one on the bus would be invented.",
+  "far.i16": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i16.why": "The hands do what the face hides; how the evening goes is open.",
+  "far.i17": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i17.why": "A look shows where the mind is, for one moment.",
+  "far.i18": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i18.why": "A nod goes to somebody one knows; what is in the suitcase nobody has seen.",
+  "far.i19": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i19.why": "The coat says the opposite of the words.",
+  "far.i20": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i20.why": "The soup is with the plant; about other soups we know nothing.",
+  "far.i21": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i21.why": "Names have to come from somewhere, perhaps from the mailboxes; more is not in it.",
+  "far.i22": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i22.why": "Away and out again fits the guest’s visit; who is in it is not said.",
+  "far.i23": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i23.why": "The look back shows worry, although nobody is there.",
+  "far.i24": "Which conclusion do the clues carry best? Tap one. Then tap the check mark.",
+  "far.i24.why": "Five tries show trouble with the writing; the reason stays open.",
+  "bridge.i1": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i1.why": "With frost inside, the room itself has to be that cold.",
+  "bridge.i2": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i2.why": "Only burning turns the lost inch into time.",
+  "bridge.i3": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i3.why": "Shoes are put away when they no longer fit.",
+  "bridge.i4": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i4.why": "The sleeve kept the sun away from the arm.",
+  "bridge.i5": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i5.why": "Unbroken moss means that no feet have been there.",
+  "bridge.i6": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i6.why": "The order alone proves little; the usual way of people makes it likely.",
+  "bridge.i7": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i7.why": "Rain is shut out by the dry road, so it is sweat.",
+  "bridge.i8": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i8.why": "No dust means that a hand was there.",
+  "bridge.i9": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i9.why": "Whoever is at home takes the bottle in.",
+  "bridge.i10": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i10.why": "Whoever does not have to ask knows it already.",
+  "bridge.i11": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i11.why": "Warm bread means a short time, and a short time a short way.",
+  "bridge.i12": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i12.why": "A full glass becomes a sign only through this knowledge.",
+  "bridge.i13": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i13.why": "An animal cannot vanish; its tracks can.",
+  "bridge.i14": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i14.why": "Her answer proves that she knew it before.",
+  "bridge.i15": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i15.why": "The wrong stamp cannot have paid for the mail.",
+  "bridge.i16": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i16.why": "A shadow points away from the sun.",
+  "bridge.i17": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i17.why": "A dry towel speaks against the shower.",
+  "bridge.i18": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i18.why": "An egg thief could also leave shells; so the conclusion is likely, not sure.",
+  "bridge.i19": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i19.why": "Setting a table that way is hard, so there must be a reason.",
+  "bridge.i20": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i20.why": "One small spot fits one drop, not rain.",
+  "bridge.i21": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i21.why": "Meat keeps a dog awake, so this sleep is probably not a natural one.",
+  "bridge.i22": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i22.why": "The line shows where the surface used to be.",
+  "bridge.i23": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i23.why": "Without the need for water the two halves would look alike.",
+  "bridge.i24": "Which piece of knowledge leads from the clue to the conclusion? Tap one. Then tap the check mark.",
+  "bridge.i24.why": "Looks show what they think, not what happened."
+ }
+}

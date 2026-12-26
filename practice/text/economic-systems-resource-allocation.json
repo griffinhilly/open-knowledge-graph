@@ -1,0 +1,182 @@
+{
+ "title": "Who decides what is made?",
+ "intro": "You are learning how societies decide what to produce, how to produce it and for whom. Custom, a central office and prices are three ways.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which way of deciding it is.",
+   "next": "Ask whether custom, an office, or buyers and sellers decide."
+  },
+  "law-is-command": {
+   "means": "You may have taken every government rule for a command economy. The state does appear in it.",
+   "next": "Ask whether it sets a frame, or says who makes how much."
+  },
+  "money-is-market": {
+   "means": "You took a payment for a market. Money is used in all systems.",
+   "next": "Ask who set the price and the amount."
+  },
+  "old-is-traditional": {
+   "means": "You took something old or rural for a traditional economy. Custom sounds like the past.",
+   "next": "Ask what decides: habit, or price."
+  },
+  "pure-systems": {
+   "means": "You may think a country is all of one kind. Names in books are clear-cut.",
+   "next": "Find one part that works otherwise."
+  },
+  "one-side-only": {
+   "means": "You may see only the good or only the bad of a system. One example is strong.",
+   "next": "Ask what its best critic, or its best friend, would say."
+  },
+  "planners-are-fools": {
+   "means": "You may think planning has trouble only because of bad planners. Stories blame persons.",
+   "next": "Ask how the best planner would know what you want."
+  },
+  "markets-see-all": {
+   "means": "You may think a price contains everything. Prices do carry much.",
+   "next": "Ask who is harmed and gets nothing, and who cannot pay."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "who-answers": {
+   "title": "Who decides here?",
+   "about": "This checks that you can tell custom, command and market apart."
+  },
+  "weigh-the-argument": {
+   "title": "Weigh the argument",
+   "about": "This checks that you can test an argument about how to decide."
+  },
+  "bread-for-an-island": {
+   "title": "Bread for an island",
+   "materials": "paper folded into three",
+   "setup": "An island has 100 people and {fact}. Who gets how much bread?",
+   "say": "Column 1: custom decides. Invent an old rule.\nColumn 2: an office decides. Write its plan for a week.\nColumn 3: buyers and sellers decide. Choose a price and see who buys.\nIn each column, say what is made, how and for whom.\nNow {event}. What happens in each column, and how fast?\nIn each, name one person who does well and one who does badly.",
+   "watch": [
+    {
+     "see": "If one column has only winners:",
+     "means": "You may like it best.",
+     "next": "Ask who has no money, no vote or no old right."
+    },
+    {
+     "see": "If the office knows all by itself:",
+     "means": "It is a person at a desk.",
+     "next": "Say how that person found out what people want."
+    },
+    {
+     "see": "If the price jumps at once and all is well:",
+     "means": "Some still get no bread.",
+     "next": "Ask what they do that day."
+    }
+   ]
+  },
+  "two-honest-letters": {
+   "title": "Two honest letters",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A town must settle this: {q}.",
+   "say": "Letter A comes from somebody who wants prices to settle it. Give two good reasons and an example.\nLetter B comes from somebody who wants the town to settle it. Do the same.\nEach letter names one weak point of its own idea.\nWould a supporter of each side sign it?\nWrite a proposal that takes something from both. A hint: {hint}.\nYour own view may come last, or stay with you.",
+   "watch": [
+    {
+     "see": "If one letter is silly:",
+     "means": "You wrote it as its opponent.",
+     "next": "Ask what a kind and clever person would see in it."
+    },
+    {
+     "see": "If the letters call the others bad:",
+     "means": "That saves giving reasons.",
+     "next": "Cross out every word about the people and keep the matter."
+    },
+    {
+     "see": "If your proposal is only A or only B:",
+     "means": "The two can be mixed.",
+     "next": "Ask who sets the frame and who chooses within it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "who": "What decides here? Tap one. Then tap the check mark.",
+  "who.t": "Custom (traditional).",
+  "who.c": "A central office (command).",
+  "who.m": "Prices, buyers and sellers (market).",
+  "who.t1": "The role is handed down.",
+  "who.t2": "A known rule says who gets what.",
+  "who.t3": "Habit answers what to grow.",
+  "who.t4": "An old right settles it.",
+  "who.t5": "The how comes from custom.",
+  "who.t6": "Custom settles for whom.",
+  "who.t7": "An old agreement, not a price.",
+  "who.t8": "Birth and habit decide who works where.",
+  "who.t9": "Help follows custom.",
+  "who.c1": "A plan sets the amount.",
+  "who.c2": "The price is ordered, not formed.",
+  "who.c3": "An office answers what to make.",
+  "who.c4": "Targets come from above.",
+  "who.c5": "An office settles who gets how much.",
+  "who.c6": "An office says who works where.",
+  "who.c7": "The how is ordered for all.",
+  "who.c8": "A list, not a price or a custom.",
+  "who.c9": "Inside this organization there is a command.",
+  "who.m1": "Buyers show what they want.",
+  "who.m2": "A price makes somebody act.",
+  "who.m3": "Price and demand decide.",
+  "who.m4": "Prices answer what to grow.",
+  "who.m5": "Sellers react to buyers.",
+  "who.m6": "A price changes the how.",
+  "who.m7": "Old and rural, and still a market.",
+  "who.m8": "Buyers have decided.",
+  "who.m9": "A wage is a price for work.",
+  "who.m10": "The price settles for whom.",
+  "weigh.i1": "What kind of economy is this? Tap one. Then tap the check mark.",
+  "weigh.i1.why": "Three ways of deciding live side by side, as in nearly all countries.",
+  "weigh.i2": "Which fact breaks this? Tap one. Then tap the check mark.",
+  "weigh.i2.why": "Without property rights and contracts few would dare to trade.",
+  "weigh.i3": "What does this overlook? Tap one. Then tap the check mark.",
+  "weigh.i3.why": "Wants and costs are spread over millions of heads. Friedrich Hayek wrote about this in 1945.",
+  "weigh.i4": "What is missing in the factory's price? Tap one. Then tap the check mark.",
+  "weigh.i4.why": "Economists call this an externality, a cost that falls on others.",
+  "weigh.i5": "Which weakness of markets does this show? Tap one. Then tap the check mark.",
+  "weigh.i5.why": "Need and ability to pay are two things.",
+  "weigh.i6": "Which sentence is fair? Tap one. Then tap the check mark.",
+  "weigh.i6.why": "Planning can push one goal. Ask what was given up, and by whom.",
+  "weigh.i7": "What does the story show? Tap one. Then tap the check mark.",
+  "weigh.i7.why": "An old joke with a serious point: a number is not the same as a want.",
+  "weigh.i8": "Which part of a working market is gone? Tap one. Then tap the check mark.",
+  "weigh.i8.why": "Without competition a high price no longer draws in others. Many countries have laws on this.",
+  "weigh.i9": "Which reply is fair? Tap one. Then tap the check mark.",
+  "weigh.i9.why": "Some groups have shared water or pasture well for centuries. Roles fixed by birth can also hold people back.",
+  "weigh.i10": "Is this a command economy? Tap one. Then tap the check mark.",
+  "weigh.i10.why": "A frame for all is not a plan for each firm.",
+  "weigh.i11": "Is it a market because of that? Tap one. Then tap the check mark.",
+  "weigh.i11.why": "Ask who decides, not how it is paid.",
+  "weigh.i12": "What do you find here? Tap one. Then tap the check mark.",
+  "weigh.i12.why": "Both ways of deciding can meet at one gate.",
+  "weigh.i13": "What may a defender of markets say? Tap one. Then tap the check mark.",
+  "weigh.i13.why": "The argument is that a price brings sellers from far away.",
+  "weigh.i14": "What may a defender of the mayor's plan say? Tap one. Then tap the check mark.",
+  "weigh.i14.why": "The argument is that in need each person counts alike. People weigh the two reasons differently.",
+  "weigh.i15": "What do the three ways share? Tap one. Then tap the check mark.",
+  "weigh.i15.why": "Scarcity stays. Only the way of choosing changes.",
+  "weigh.i16": "What is wrong? Tap one. Then tap the check mark.",
+  "weigh.i16.why": "Look at how most things are decided.",
+  "weigh.i17": "Which question belongs here? Tap one. Then tap the check mark.",
+  "weigh.i17.why": "Land, war, trade, schooling and time differ as well.",
+  "weigh.i18": "What did the price do? Tap one. Then tap the check mark.",
+  "weigh.i18.why": "This is the point that friends of markets make most often.",
+  "weigh.i19": "What does this show? Tap one. Then tap the check mark.",
+  "weigh.i19.why": "Economists call such things public goods. There were also lighthouses paid by harbor fees.",
+  "weigh.i20": "Which weak side of custom may this show? Tap one. Then tap the check mark.",
+  "weigh.i20.why": "Its strong side: everybody knows the rule, and few quarrel.",
+  "weigh.i21": "What is wrong? Tap one. Then tap the check mark.",
+  "weigh.i21.why": "People argue in elections about how the mix should look.",
+  "weigh.i22": "What does this show about market countries? Tap one. Then tap the check mark.",
+  "weigh.i22.why": "Home, clubs and volunteers follow other rules.",
+  "weigh.i23": "How can that be? Tap one. Then tap the check mark.",
+  "weigh.i23.why": "Figures tell what follows. What is worth more is a question of values.",
+  "weigh.i24": "Which question is still open? Tap one. Then tap the check mark.",
+  "weigh.i24.why": "People argue about this today. Data help, and changing wishes stay hard to know.",
+  "who.t10": "Old habit settles who does the work.",
+  "who.c10": "An office settles who gets how many."
+ }
+}

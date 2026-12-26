@@ -21,65 +21,93 @@ status: draft
 # Norse Cosmology: The Eddas and Creation Myths
 
 ## Core Idea
-The Norse Eddas preserve Scandinavian creation myths, depicting a cosmos structured around the World Tree Yggdrasil, with nine realms, and forces of order in constant tension with chaos. Creation emerges from the void and primordial forces; the cosmos is inherently unstable and destined to end in Ragnarok. Norse cosmology emphasizes struggle, cyclical destruction-and-renewal, and a more pessimistic tone than Mediterranean mythologies.
+Most Norse myths are known from two books written in Iceland in the 13th century: the “Poetic Edda” and the “Prose Edda”. They tell how the world was made from the body of a giant, how an ash tree joins the worlds and how gods die at “Ragnarök”. After the end a green earth rises again. The writers were Christians, so we do not hear the older tellers directly.
 
 ## How It's Best Learned
-Read selections from the Eddas and study the cosmographic model. Compare Norse cosmology to other Indo-European myths to identify both universals and Norse particularity.
+Work alone or with any partner.
+
+1. Read about the creation in the Explainer.
+2. Draw five pictures: “gap”, “giant”, “earth”, “tree” and “end”.
+3. Write under each one which source tells it.
+4. Read a few verses of the first poem, “Völuspá”, in a translation.
+5. Take a film or a game and note three things that it adds.
+
+If you are stuck, begin with the body: the skull is the sky, and the blood is the sea.
 
 ## Common Misconceptions
-Norse gods are creators and maintain stable order. (The Aesir are themselves created; they maintain order against entropy but cannot prevent destruction.) The Eddas represent unchanged ancient traditions. (The Eddas were compiled in medieval Iceland by Christian scribes who may have altered older oral traditions.)
+- The Vikings did not write the Eddas. Christians wrote them down in the 13th century.
+- Nine worlds are named, but they are not listed.
+- Is “Ragnarök” the end of everything? A new earth rises.
+- Gods can die, and many do.
+- Films pick the old names and add stories of their own.
+- That cold winters explain the dark end is only a guess.
 
 ## Questions
 
 ```yaml
-- question: In Norse cosmology, what role do the gods (Aesir) play in relation to cosmic order and destruction?
+- question: "From what do Odin and his brothers make the earth?"
   type: multiple-choice
   options:
-  - The gods created the cosmos and maintain perfect, eternal order
-  - The gods are themselves created beings who actively maintain order against forces of chaos and entropy, but ultimately cannot prevent cosmic destruction
-  - The gods are indifferent to cosmic order and do not intervene in worldly affairs
-  - The gods represent chaos and disorder rather than order
+    - "From nothing but a spoken word"
+    - "From the body of the giant Ymir"
+    - "From clay that they mix with water"
+    - "From the trunk of a fallen ash"
   answer: 1
-  explanation: Norse cosmology presents a cosmos in tension. The Aesir themselves emerge from primordial forces and must actively work to maintain order. They fight giants, manage cosmic forces, and struggle against entropy. Yet their efforts are not permanent—Ragnarok will come, the cosmos will end, and they know it. This is fundamentally different from a cosmology where gods maintain eternal, stable order.
+  explanation: "His flesh is the earth, his blood the sea, his skull the sky; from trees they made the first people."
 
-- question: What is the primary function of Yggdrasil (the World Tree) in Norse cosmology?
+- question: "What does the poem tell about the time after Ragnarök?"
   type: multiple-choice
   options:
-  - It is a decoration with no cosmological significance
-  - It serves as the central structure connecting and supporting the nine realms, embodying the interconnection of cosmic domains and the continuity of existence
-  - It is a symbol of the gods' power over nature
-  - It represents the boundary between the gods and humans
-  answer: 1
-  explanation: Yggdrasil is not merely a symbol but a structural principle. The World Tree connects the nine realms—from the underworld (Niflheim) to the realm of humans (Midgard) to the realm of gods (Asgard). Creatures traverse its branches and roots; it shakes as cosmic forces move. It embodies the Norse understanding of reality as interconnected, unstable, and held together by a dynamic structure rather than static order.
+    - "The world stays dark and empty"
+    - "The giants rule it for ever"
+    - "A green earth rises from the sea"
+    - "The gods move to a land far away"
+  answer: 2
+  explanation: "The seeress sees the earth come up a second time; some gods meet again on the plain."
 
-- question: Norse mythology presents a vision of the cosmos as eternally stable, where the gods' power ensures permanent order and harmony.
+- question: "The Eddas were written down in Iceland after the country had become Christian."
+  type: true-false
+  answer: true
+  explanation: "The texts are from the 13th century; the poems may be older, and that has to be shown case by case."
+
+- question: "The Eddas give a list of the nine worlds."
   type: true-false
   answer: false
-  explanation: Norse cosmology is fundamentally cyclical and pessimistic by comparison to some other mythologies. The cosmos will end in Ragnarok; order is always threatened; stability is temporary. The gods maintain order through constant struggle, not through inherent authority.
+  explanation: "Nine worlds are mentioned; the lists of today are put together by later readers."
 
-- question: The Poetic Edda and Prose Edda are believed to represent unchanged recordings of ancient pre-Christian Norse oral traditions.
-  type: true-false
-  answer: false
-  explanation: The Eddas were compiled in medieval Iceland (13th century) by Christian scribes preserving what remained of older oral traditions. The texts we have may have been altered, interpreted, or influenced by Christian worldviews. They represent a mediated rather than direct transmission of ancient tradition.
-
-- question: Explain how Norse cosmology differs fundamentally from cosmologies that present the gods as eternal maintainers of cosmic order.
+- question: "Somebody says: “The Norse had dark myths because their winters were dark.” Why is that only a guess?"
   type: short-answer
-  answer: "In Norse cosmology the gods are themselves born from earlier primordial forces and hold order together only by constant effort against giants and chaos. They know through prophecy that Ragnarok will kill many of them and destroy their world, so the myths stress courage in a losing struggle rather than the security of an eternal divine order."
-  explanation: Norse cosmology presents cosmic order as inherently unstable and destined to fail. The Aesir are not divine architects maintaining a perfect cosmos but struggling warriors holding back entropy. They know, from prophecy, that Ragnarok will come—the cosmos will burn, the stars will vanish, the earth will sink into the sea, and the gods themselves will be destroyed. This creates a fundamentally different tone and philosophy. Rather than asking 'how does the divine maintain eternal order?' Norse mythology asks 'how do we struggle and find meaning knowing destruction is inevitable?' This reflects a cultural worldview shaped by harsh climates, unpredictable natural forces, and the precariousness of settlement in Scandinavia—a view where survival requires constant struggle against forces that ultimately cannot be defeated.
+  answer: "The texts do not say so; the myths also have a green new earth; and other peoples in warm lands tell of the end of the world too."
+  explanation: "A good answer names what would be needed: old statements, or a comparison with other peoples."
 ```
 
 ## Explainer
 
-Norse cosmology, preserved primarily in the Poetic Edda and Prose Edda (compiled in medieval Iceland), presents a radically different vision of the cosmos than many Mediterranean or Near Eastern mythologies. Rather than a cosmos created in perfection and maintained by divine will, Norse cosmology depicts a cosmos born from primordial chaos, structured precariously by divine effort, and destined for apocalyptic destruction. This vision is fundamentally cyclical and contains within it the inevitability of its own ending.
+Where do you find the old stories of Thor, Odin and Loki? Not carved in stone, but in books from Iceland.
 
-The Norse cosmos begins in the void (Ginnungagap) from which emerge contradictory forces: the fire realm (Muspelheim) and the ice realm (Niflheim). Where these meet, creation begins—not through intention but through collision. Giants emerge first; only later do the gods (Aesir) come into being. The cosmos is then structured around Yggdrasil, the World Tree, whose branches and roots connect nine realms. This is not a static structure but a dynamic one: creatures traverse the tree, its branches tremble, it carries the whole cosmos.
+**Two books.** The “Prose Edda” is by Snorri Sturluson, from about 1220, a handbook for poets. The “Poetic Edda” holds old poems by unknown poets, kept above all in one manuscript of the 13th century. A manuscript is a book written by hand. Iceland had long been Christian. In his preface Snorri explains the gods as men of old who were taken for gods.
 
-The gods do not rule a stable cosmos from outside but must actively maintain order within it. Odin achieves wisdom through sacrifice. The Aesir build walls and create structures to contain chaos. Yet their efforts are always temporary, always threatened. The giants constantly press against cosmic boundaries; the forces of fire, ice, and chaos are ever-present threats. The gods maintain order not through inherent authority but through constant struggle. And even this struggle will fail.
+**Creation, told in order.** In the north there is cold, in the south fire, and between them the gap “Ginnungagap”. Ice melts, and the giant Ymir comes to be. The cow Audhumla licks Búri out of the ice. His grandsons Odin, Vili and Vé kill Ymir.
 
-This brings us to Ragnarok—the twilight or destruction of the gods. In a prophetic vision, the seer tells what will come: The world will shake, stars will vanish, the earth will sink into the sea, and the gods will be destroyed. Odin will be killed by the wolf Fenrir; Thor will battle the serpent Jörmungandr; Heimdall and Loki will kill each other. Yet after destruction, something will emerge: the earth will rise again from the waters, greener and more fertile. A new sun will be born. Some gods and humans will survive. The cycle renews.
+**Worked example: build the world from Ymir.**
 
-This cyclical vision—creation, struggle, destruction, renewal—reflects a very different worldview than cosmologies that emphasize eternal divine order. It expresses a philosophy shaped by harsh climates and precarious survival: the world is not ultimately stable; struggle is the human condition; destruction and renewal are natural processes, not apocalyptic disasters. For a culture surviving in Scandinavia, this worldview made cultural sense. Nature was powerful, threatening, always capable of destroying human settlements. The only appropriate response was not to expect permanence but to struggle bravely, knowing the struggle would ultimately fail, yet meaningful nonetheless.
+1. His flesh is the earth.
+2. His blood is the sea.
+3. His bones are the rocks.
+4. His skull is the sky.
+5. His brain is the clouds.
+6. His eyebrows are the wall round Midgard, the land of people.
 
-The Eddas we possess, however, must be understood as medieval compilations made by Christian scribes. The older oral traditions on which they are based were influenced by contact with Christian cosmology (which emphasizes linear time, divine creation, and eternal consequences). The Eddas we read represent a synthesis or intersection of pre-Christian Norse tradition and medieval Christian understanding. Scholars debate how much the surviving texts reflect ancient belief versus medieval reinterpretation, but the texts themselves, as we have them, provide a distinctive and coherent cosmological vision quite different from other major world mythologies.
+Then the brothers find two trees on the shore and make from them Ask and Embla, the first people. Which parts stand in the poems, and which in Snorri? Most stand in both.
+
+**The wall.** A stranger offers to build the gods a wall in one winter. As his price he asks for the sun, the moon and the goddess Freyja. The gods agree, and let him use his horse. Three days before summer only the gate is missing. Then Loki lures the horse away, and the wall is not finished in time.
+
+**The tree.** The ash Yggdrasil has three roots and three wells. An eagle sits above, the serpent Nidhogg gnaws below, and the squirrel Ratatosk carries insults between them. The texts speak of nine worlds, but they never list them. The pictures with nine disks are modern.
+
+**The end.** At “Ragnarök” gods and giants fight, Odin and Thor fall, and the earth sinks into the sea. Then it rises again, green. Some gods meet, and two people have lived through it.
+
+There are three kinds of statement: it is in the text, somebody guesses, or the text says otherwise. “The dark myths come from dark winters” is a guess.
+
+Today some people honor the old gods again, and many films use their names.
 
 

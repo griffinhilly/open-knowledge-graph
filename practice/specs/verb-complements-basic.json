@@ -1,0 +1,880 @@
+{
+ "topic": "verb-complements-basic",
+ "learner": "self",
+ "understand": {
+  "need": "many verbs need something after them to be complete: She resembles ... whom? He put the box ... where?",
+  "object": "an object names who or what is reached: She thanked the cook",
+  "two": "give, send, show, tell can have two: She gave the cook a flower",
+  "result": "call, make, elect, paint, find can take an object and a word that tells about the object: They made the cook captain; They painted the door red",
+  "subject": "after be, become, seem, stay the word is a subject complement: it tells about the subject: The cook became captain",
+  "pattern": "each verb has its own patterns: tell me the story, but explain the story to me; these patterns are learned verb by verb"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells which of three things the last words do"
+  },
+  "verb": {
+   "claim": "produce",
+   "does": "chooses the verb that fits the pattern"
+  },
+  "joke": {
+   "claim": "explain",
+   "does": "explains a joke that rests on two patterns"
+  },
+  "atlas": {
+   "claim": "transfer",
+   "does": "collects the patterns of a verb from real texts"
+  }
+ },
+ "errors": {
+  "object-and-result-mixed-up": {
+   "looks": "takes a thing that is given for a word about the object",
+   "suggests": "both stand after the object",
+   "next": "put “is” between them: the cook is a cake? the cook is captain?"
+  },
+  "sees-a-link": {
+   "looks": "thinks the words tell about the subject",
+   "suggests": "may look at the last word only",
+   "next": "is there another person or thing between the verb and the last words?"
+  },
+  "result-read-as-gift": {
+   "looks": "takes a word about the object for something given",
+   "suggests": "may look for a getter",
+   "next": "put to be between them: they called him to be a hero"
+  },
+  "misses-the-link": {
+   "looks": "does not see that the words tell about the subject",
+   "suggests": "may take each noun after a verb as an object",
+   "next": "put “is” in the place of the verb: is it still true?"
+  },
+  "sense-without-pattern": {
+   "looks": "chooses a verb that fits the sense, but not the pattern",
+   "suggests": "each verb goes its own way, and other languages go other ways",
+   "next": "say it with me and it: does your verb allow that?"
+  },
+  "pattern-without-sense": {
+   "looks": "chooses a verb that fits the pattern, but not the sense",
+   "suggests": "may listen to the sound only",
+   "next": "what happens in the scene?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-do-the-last-words-do",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "g": "direct object: the thing somebody gets",
+     "r": "object complement: it tells about the object",
+     "s": "subject complement: it tells about the subject"
+    },
+    "items": [
+     {
+      "t": "Dad made the twins A PIE.",
+      "g": "g",
+      "e": {
+       "r": "object-and-result-mixed-up",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "Who gave the cook A GOLD SPOON?",
+      "g": "g",
+      "e": {
+       "r": "object-and-result-mixed-up",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "Please pass Rosa THE SALT.",
+      "g": "g",
+      "e": {
+       "r": "object-and-result-mixed-up",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "I got Grandpa A TAXI, and off he went.",
+      "g": "g",
+      "e": {
+       "r": "object-and-result-mixed-up",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "Did the bank lend your aunt THE MONEY?",
+      "g": "g",
+      "e": {
+       "r": "object-and-result-mixed-up",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "Do not tell the guard JOKES.",
+      "g": "g",
+      "e": {
+       "r": "object-and-result-mixed-up",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "When I found my brother A HAT, he laughed.",
+      "g": "g",
+      "e": {
+       "r": "object-and-result-mixed-up",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "What a day: the queen sent me A LETTER!",
+      "g": "g",
+      "e": {
+       "r": "object-and-result-mixed-up",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "It takes years to teach a parrot A SONG.",
+      "g": "g",
+      "e": {
+       "r": "object-and-result-mixed-up",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "Could you lend me A PENCIL?",
+      "g": "g",
+      "e": {
+       "r": "object-and-result-mixed-up",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "They made the twins CAPTAINS.",
+      "g": "r",
+      "e": {
+       "g": "result-read-as-gift",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "Who left the gate OPEN?",
+      "g": "r",
+      "e": {
+       "g": "result-read-as-gift",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "Please keep the soup WARM.",
+      "g": "r",
+      "e": {
+       "g": "result-read-as-gift",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "We called the dog BISCUIT, and he came.",
+      "g": "r",
+      "e": {
+       "g": "result-read-as-gift",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "Did the club elect your aunt PRESIDENT?",
+      "g": "r",
+      "e": {
+       "g": "result-read-as-gift",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "Do not paint the door GREEN.",
+      "g": "r",
+      "e": {
+       "g": "result-read-as-gift",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "When the joke made the guard HAPPY, we ran.",
+      "g": "r",
+      "e": {
+       "g": "result-read-as-gift",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "What a day: the judges declared Kofi THE WINNER!",
+      "g": "r",
+      "e": {
+       "g": "result-read-as-gift",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "It takes nerve to call a king A FOOL.",
+      "g": "r",
+      "e": {
+       "g": "result-read-as-gift",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "The sun turned the grass BROWN.",
+      "g": "r",
+      "e": {
+       "g": "result-read-as-gift",
+       "s": "sees-a-link"
+      }
+     },
+     {
+      "t": "The twins became CAPTAINS.",
+      "g": "s",
+      "e": {
+       "g": "misses-the-link",
+       "r": "misses-the-link"
+      }
+     },
+     {
+      "t": "Who became THE COOK?",
+      "g": "s",
+      "e": {
+       "g": "misses-the-link",
+       "r": "misses-the-link"
+      }
+     },
+     {
+      "t": "Please stay CALM.",
+      "g": "s",
+      "e": {
+       "g": "misses-the-link",
+       "r": "misses-the-link"
+      }
+     },
+     {
+      "t": "The soup smelled STRANGE, and we ran.",
+      "g": "s",
+      "e": {
+       "g": "misses-the-link",
+       "r": "misses-the-link"
+      }
+     },
+     {
+      "t": "Did your aunt remain PRESIDENT?",
+      "g": "s",
+      "e": {
+       "g": "misses-the-link",
+       "r": "misses-the-link"
+      }
+     },
+     {
+      "t": "Do not look so SAD.",
+      "g": "s",
+      "e": {
+       "g": "misses-the-link",
+       "r": "misses-the-link"
+      }
+     },
+     {
+      "t": "When the leaves turned YELLOW, we left.",
+      "g": "s",
+      "e": {
+       "g": "misses-the-link",
+       "r": "misses-the-link"
+      }
+     },
+     {
+      "t": "What a day: my uncle is A FATHER!",
+      "g": "s",
+      "e": {
+       "g": "misses-the-link",
+       "r": "misses-the-link"
+      }
+     },
+     {
+      "t": "It takes work to become A PILOT.",
+      "g": "s",
+      "e": {
+       "g": "misses-the-link",
+       "r": "misses-the-link"
+      }
+     },
+     {
+      "t": "Your idea sounds CLEVER.",
+      "g": "s",
+      "e": {
+       "g": "misses-the-link",
+       "r": "misses-the-link"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-verb-lets-you",
+   "can": "verb",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "verb",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Please ___ me the whole story.",
+      "a": "tell",
+      "no": {
+       "explain": "sense-without-pattern",
+       "throw": "pattern-without-sense"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Please ___ the whole story to me.",
+      "a": "explain",
+      "no": {
+       "inform": "sense-without-pattern",
+       "remind": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "She ___ it on the shelf.",
+      "a": "put",
+      "no": {
+       "gave": "sense-without-pattern",
+       "thanked": "pattern-without-sense"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "She ___ the box with old shoes.",
+      "a": "filled",
+      "no": {
+       "poured": "sense-without-pattern",
+       "asked": "pattern-without-sense"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "He ___ us that the bus was late.",
+      "a": "told",
+      "no": {
+       "said": "sense-without-pattern",
+       "gave": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "He ___ that the bus was late.",
+      "a": "said",
+      "no": {
+       "told": "sense-without-pattern",
+       "spoke": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "They ___ him captain.",
+      "a": "made",
+      "no": {
+       "gave": "sense-without-pattern",
+       "did": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "We ___ Ana for the prize.",
+      "a": "thanked",
+      "no": {
+       "said thanks": "sense-without-pattern",
+       "gave": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "We ___ Ana the prize.",
+      "a": "gave",
+      "no": {
+       "thanked": "sense-without-pattern",
+       "rewarded": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The noise ___ me jump.",
+      "a": "made",
+      "no": {
+       "caused": "sense-without-pattern",
+       "let": "pattern-without-sense"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The noise ___ me to jump.",
+      "a": "caused",
+      "no": {
+       "made": "sense-without-pattern",
+       "let": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "My aunt ___ me ring the old bell.",
+      "a": "let",
+      "no": {
+       "allowed": "sense-without-pattern",
+       "wanted": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "My aunt ___ me to come early.",
+      "a": "asked",
+      "no": {
+       "let": "sense-without-pattern",
+       "said": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "I ___ to your plan.",
+      "a": "agree",
+      "no": {
+       "accept": "sense-without-pattern",
+       "like": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "I ___ your plan.",
+      "a": "accept",
+      "no": {
+       "consent": "sense-without-pattern",
+       "object": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The twins ___ each other.",
+      "a": "resemble",
+      "no": {
+       "look": "sense-without-pattern",
+       "seem": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The twins ___ alike.",
+      "a": "look",
+      "no": {
+       "resemble": "sense-without-pattern",
+       "copy": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "He ___ his friend of the trick.",
+      "a": "warned",
+      "no": {
+       "explained": "sense-without-pattern",
+       "showed": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "He ___ the trick to his friend.",
+      "a": "showed",
+      "no": {
+       "warned": "sense-without-pattern",
+       "helped": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The guide ___ us of the danger.",
+      "a": "reminded",
+      "no": {
+       "mentioned": "sense-without-pattern",
+       "said": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The guide ___ the danger to us.",
+      "a": "mentioned",
+      "no": {
+       "reminded": "sense-without-pattern",
+       "warned": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "We ___ your answer.",
+      "a": "await",
+      "no": {
+       "wait": "sense-without-pattern",
+       "hope": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "We ___ for the bus in the rain.",
+      "a": "waited",
+      "no": {
+       "awaited": "sense-without-pattern",
+       "expected": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The soup ___ of garlic.",
+      "a": "smells",
+      "no": {
+       "seems": "sense-without-pattern",
+       "thinks": "pattern-without-sense"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "They ___ the thief of his hat.",
+      "a": "robbed",
+      "no": {
+       "stole": "sense-without-pattern",
+       "took": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "They ___ the hat from the thief.",
+      "a": "stole",
+      "no": {
+       "robbed": "sense-without-pattern",
+       "gave": "pattern-without-sense"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "My brother ___ on the window.",
+      "a": "tapped",
+      "no": {
+       "touched": "sense-without-pattern",
+       "broke": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "My brother ___ the window.",
+      "a": "touched",
+      "no": {
+       "listened": "sense-without-pattern",
+       "looked": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "She ___ me a favor.",
+      "a": "did",
+      "no": {
+       "made": "sense-without-pattern",
+       "helped": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "She ___ me a cake.",
+      "a": "baked",
+      "no": {
+       "thanked": "sense-without-pattern",
+       "helped": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The team ___ Leo as its captain.",
+      "a": "chose",
+      "no": {
+       "called": "sense-without-pattern",
+       "became": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The team ___ Leo its hero.",
+      "a": "called",
+      "no": {
+       "regarded": "sense-without-pattern",
+       "saw": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "I ___ you will win.",
+      "a": "hope",
+      "no": {
+       "want": "sense-without-pattern",
+       "wish for": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "I ___ you to win.",
+      "a": "want",
+      "no": {
+       "hope": "sense-without-pattern",
+       "say": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "The rain ___ us from playing.",
+      "a": "kept",
+      "no": {
+       "told": "sense-without-pattern",
+       "let": "sense-without-pattern"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "The rule ___ us to play here.",
+      "a": "forbids",
+      "no": {
+       "keeps": "sense-without-pattern",
+       "prevents": "sense-without-pattern"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "call-me-a-taxi",
+   "can": "joke",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "Call me a taxi!\nAll right: you are a taxi.",
+      "w": "get a taxi for me; or: use “taxi” as my name",
+      "n": "Make me a sandwich!"
+     },
+     {
+      "j": "I found my cat a friend.\nHow nice! And does your friend purr?",
+      "w": "found a friend for the cat; or: discovered that the cat is a friend",
+      "n": "She found the clown a hat."
+     },
+     {
+      "j": "My dog has no nose.\nHow does he smell?\nAwful!",
+      "w": "how he uses a nose; or: what others smell when he is near",
+      "n": "How does the soup taste?"
+     },
+     {
+      "j": "I will make you a star.\nBut I am already a person!",
+      "w": "turn you into a star; or: cut out a paper star for you",
+      "n": "They made the king a horse."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an old kind of joke: “{j}”",
+   "ask": "tell it to a partner, or say both voices aloud | write the two senses in plain words: {w} | in which one does somebody get something? in which one do the last words tell what somebody is? | draw both pictures | now build your own joke on this line: “{n}” | explain in two sentences why the joke works on paper only with verbs such as “call”, “make” or “find”",
+   "watch": [
+    {
+     "see": "laughs, but cannot say why",
+     "means": "the ear is quicker than the explanation",
+     "next": "put “is” between the last two words: “you are a taxi”"
+    },
+    {
+     "see": "thinks one of the senses is wrong grammar",
+     "means": "both are right: that is why it works",
+     "next": "write a scene in which the silly one is meant"
+    },
+    {
+     "see": "the new joke needs a long explanation",
+     "means": "the second sense lies too far away",
+     "next": "try a thing that could also be a name"
+    },
+    {
+     "see": "nobody laughs",
+     "means": "hard to test on paper",
+     "next": "change the answer, not the question"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "atlas-of-one-verb",
+   "can": "atlas",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "make",
+      "p": "“make a cake”; “make her a cake”; “make her happy”; “make her laugh”; “make a good captain.”"
+     },
+     {
+      "v": "find",
+      "p": "“find a key”; “find me a key”; “find the film boring”; “find that it rains”; “find him asleep.”"
+     },
+     {
+      "v": "leave",
+      "p": "“leave the room”; “leave me a slice”; “leave the door open”; “leave for Rome”; “leave it to me.”"
+     },
+     {
+      "v": "keep",
+      "p": "“keep a secret”; “keep me a seat”; “keep the soup warm”; “keep still”; “keep me from falling.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a verb with many lives: {v}",
+   "ask": "collect sentences with “{v}” for one day: from a book, a sign, a song, a talk; aim at eight | sort them by what follows the verb: nothing, one thing, two things, an object and an object complement (a word about it), something else | compare your groups: {p} | give each group a short name and a tiny drawing | which group did you never notice before? which one would puzzle somebody who learns English, and why? | write one sentence that fits into two of your groups, or explain why there is none",
+   "watch": [
+    {
+     "see": "sorts by the sense only",
+     "means": "that is another good atlas",
+     "next": "cover the words and look at the order: verb, thing, word about it"
+    },
+    {
+     "see": "finds a group that is not in the list",
+     "means": "very likely right: such verbs have more",
+     "next": "name it and look it up"
+    },
+    {
+     "see": "most finds belong to one group",
+     "means": "normal: one use is the everyday one",
+     "next": "look in a dictionary: its examples are often in groups"
+    },
+    {
+     "see": "takes “make up” or “leave out” into the list",
+     "means": "with a particle it is another verb",
+     "next": "put them on a page of their own"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "it is I or it is me": "both are English; formal and everyday; not scored",
+  "finding the direct and the indirect object": "direct-and-indirect-objects",
+  "with or without an object": "transitive-and-intransitive-verbs"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Object_complement",
+  "https://en.wikipedia.org/wiki/Subject_complement",
+  "https://www.ldoceonline.com/dictionary/agree",
+  "https://www.ldoceonline.com/dictionary/consent",
+  "https://www.ldoceonline.com/dictionary/do",
+  "https://www.ldoceonline.com/dictionary/rob",
+  "https://www.ldoceonline.com/dictionary/wait",
+  "https://www.ldoceonline.com/dictionary/cause",
+  "https://www.ldoceonline.com/dictionary/remind",
+  "https://www.ldoceonline.com/dictionary/mention",
+  "https://www.ldoceonline.com/dictionary/choose",
+  "https://www.ldoceonline.com/dictionary/regard",
+  "https://www.ldoceonline.com/dictionary/forbid",
+  "https://www.ldoceonline.com/dictionary/prevent"
+ ],
+ "lines": {
+  "kind": "look at the words in capitals: what is their job in the sentence?",
+  "kind.g": "the verb has two objects: an indirect one, who gets something, and this direct one, what they get",
+  "kind.r": "the verb has an object, and these words tell what that object is, is called or becomes",
+  "kind.s": "the verb links, as “be” does, and these words tell what the subject is, is like or becomes",
+  "verb.i1": "which verb fits the sense and the pattern in school English?",
+  "verb.i1.why": "“tell somebody something”; “explain something to somebody”",
+  "verb.i2": "which verb fits the sense and the pattern in school English?",
+  "verb.i2.why": "“explain something to somebody”; “inform somebody of something”",
+  "verb.i3": "which verb fits the sense and the pattern in school English?",
+  "verb.i3.why": "“put something somewhere”; “give somebody something”; “thank somebody”",
+  "verb.i4": "which verb fits the sense and the pattern in school English?",
+  "verb.i4.why": "“Fill something with something”; “pour something into something.”",
+  "verb.i5": "which verb fits the sense and the pattern in school English?",
+  "verb.i5.why": "“tell somebody that”; “say that, or say to somebody that”",
+  "verb.i6": "which verb fits the sense and the pattern in school English?",
+  "verb.i6.why": "“say that”; “tell somebody that”; “speak to somebody”",
+  "verb.i7": "which verb fits the sense and the pattern in school English?",
+  "verb.i7.why": "“make somebody something”",
+  "verb.i8": "which verb fits the sense and the pattern in school English?",
+  "verb.i8.why": "“thank somebody for something”",
+  "verb.i9": "which verb fits the sense and the pattern in school English?",
+  "verb.i9.why": "“give somebody something”",
+  "verb.i10": "which verb fits the sense and the pattern in school English?",
+  "verb.i10.why": "“make somebody do”; “cause somebody to do”",
+  "verb.i11": "which verb fits the sense and the pattern in school English?",
+  "verb.i11.why": "“cause somebody to do”; “make somebody do, without to”",
+  "verb.i12": "which verb fits the sense and the pattern in school English?",
+  "verb.i12.why": "“let somebody do”; “allow somebody to do”",
+  "verb.i13": "which verb fits the sense and the pattern in school English?",
+  "verb.i13.why": "“ask somebody to do”; “let somebody do, without to”",
+  "verb.i14": "which verb fits the sense and the pattern in school English?",
+  "verb.i14.why": "“agree to a plan”; “accept a plan”",
+  "verb.i15": "which verb fits the sense and the pattern in school English?",
+  "verb.i15.why": "“Accept something”; “consent to it”; “object to it.”",
+  "verb.i16": "which verb fits the sense and the pattern in school English?",
+  "verb.i16.why": "“resemble somebody”; “look like somebody”",
+  "verb.i17": "which verb fits the sense and the pattern in school English?",
+  "verb.i17.why": "“look alike”; “resemble somebody”; “copy somebody”",
+  "verb.i18": "which verb fits the sense and the pattern in school English?",
+  "verb.i18.why": "“warn somebody of something”; “explain something to somebody”",
+  "verb.i19": "which verb fits the sense and the pattern in school English?",
+  "verb.i19.why": "“show something to somebody”; “warn somebody of something”",
+  "verb.i20": "which verb fits the sense and the pattern in school English?",
+  "verb.i20.why": "“remind somebody of something”; “mention something to somebody”",
+  "verb.i21": "which verb fits the sense and the pattern in school English?",
+  "verb.i21.why": "“mention something to somebody”; “remind somebody of something”",
+  "verb.i22": "which verb fits the sense and the pattern in school English?",
+  "verb.i22.why": "“await something”; “wait for something”; “hope for something”",
+  "verb.i23": "which verb fits the sense and the pattern in school English?",
+  "verb.i23.why": "“wait for something”; “await something”; “expect something”",
+  "verb.i24": "which verb fits the sense and the pattern in school English?",
+  "verb.i24.why": "“smell of something”",
+  "verb.i25": "which verb fits the sense and the pattern in school English?",
+  "verb.i25.why": "“rob somebody of something”; “steal something from somebody”",
+  "verb.i26": "which verb fits the sense and the pattern in school English?",
+  "verb.i26.why": "“steal something from somebody”; “rob somebody of something”",
+  "verb.i27": "which verb fits the sense and the pattern in school English?",
+  "verb.i27.why": "“tap on something”; “touch something”; “break something”",
+  "verb.i28": "which verb fits the sense and the pattern in school English?",
+  "verb.i28.why": "“touch something”; “listen at it”; “look at it”",
+  "verb.i29": "which verb fits the sense and the pattern in school English?",
+  "verb.i29.why": "“do somebody a favor”; “make somebody a cake”",
+  "verb.i30": "which verb fits the sense and the pattern in school English?",
+  "verb.i30.why": "“Bake somebody something”; “thank somebody”; “help somebody.”",
+  "verb.i31": "which verb fits the sense and the pattern in school English?",
+  "verb.i31.why": "“choose somebody as something”; “call somebody something”",
+  "verb.i32": "which verb fits the sense and the pattern in school English?",
+  "verb.i32.why": "“call somebody something”; “regard or see somebody as something”",
+  "verb.i33": "which verb fits the sense and the pattern in school English?",
+  "verb.i33.why": "“hope that you will”; “want you to win”",
+  "verb.i34": "which verb fits the sense and the pattern in school English?",
+  "verb.i34.why": "“want somebody to do”; “hope that somebody will”",
+  "verb.i35": "which verb fits the sense and the pattern in school English?",
+  "verb.i35.why": "“keep somebody from doing”; “tell somebody to do”; “let somebody do”",
+  "verb.i36": "which verb fits the sense and the pattern in school English?",
+  "verb.i36.why": "“forbid somebody to do”; “keep or prevent somebody from doing”"
+ }
+}

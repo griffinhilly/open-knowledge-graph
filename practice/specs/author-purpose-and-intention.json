@@ -1,0 +1,951 @@
+{
+ "topic": "author-purpose-and-intention",
+ "learner": "self",
+ "understand": {
+  "aim": "the author’s purpose is what a text sets out to do with a reader: make laugh, warn, honor, explain, move to act, puzzle; at school often sorted as to inform, to persuade, to entertain",
+  "three": "keep three things apart: what the author says the purpose was, what the text does, what you felt or found",
+  "signs": "signs of a purpose: what gets much space, what is left out, who comes off well, how it ends, to whom it speaks",
+  "many": "a story can have more than one purpose",
+  "limit": "you cannot look into an author’s head; say the text seems to, and show where",
+  "joke": "authors also joke about their purpose"
+ },
+ "can": {
+  "aim": {
+   "claim": "recognize",
+   "does": "names the purpose that a short text shows most clearly"
+  },
+  "apart": {
+   "claim": "explain",
+   "does": "tells a statement of purpose from a summary and from a reader’s response"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "tells the same event for three different purposes"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "compares what an author said about a book with what the text does"
+  }
+ },
+ "errors": {
+  "topic-for-aim": {
+   "looks": "names what the text is about or one thing in it, not what it is for",
+   "suggests": "purpose and topic lie close together",
+   "next": "the same topic could serve another purpose; what does this text do with it?"
+  },
+  "usual-aim": {
+   "looks": "chooses the purpose that such texts often have",
+   "suggests": "goes by the kind of text",
+   "next": "which words in this one show it?"
+  },
+  "summary-for-aim": {
+   "looks": "takes a summary for something else",
+   "suggests": "all three kinds speak about the book",
+   "next": "does it say what happens, what it is for, or what it did to a reader?"
+  },
+  "my-feeling-is-the-aim": {
+   "looks": "takes a reader’s response for the author’s purpose or for a summary",
+   "suggests": "I laughed, so it was meant to be funny: often right, not always",
+   "next": "whose view is it: the one who wrote or the one who read?"
+  },
+  "aim-overlooked": {
+   "looks": "does not notice that somebody states a purpose",
+   "suggests": "the words I wanted or so that may be hidden",
+   "next": "look for to, so that, in order to, I wished"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-for",
+   "can": "aim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "aim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The old bridge stood for ninety years. It carried our grandparents to school and their coffins to the hill. On Friday it goes. Come and walk over it once more.",
+      "a": "to say goodbye to it",
+      "no": {
+       "to explain how it was built": "usual-aim",
+       "to complain about the price of it": "usual-aim"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The bridge has three holes that you can put a foot through. Children cross it twice a day. Sign here, before one of them falls.",
+      "a": "to get people to sign",
+      "no": {
+       "to tell of a long friendship": "usual-aim",
+       "to describe the river": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The bridge hangs from two cables. The cables pull at the towers, the towers press on the ground. Take a string and two chairs, and you can feel it.",
+      "a": "to show how it holds itself up",
+      "no": {
+       "to get people to repair it": "usual-aim",
+       "to praise the builder": "usual-aim"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The mayor opened the new bridge, then the umbrella, then his mouth. Only the umbrella worked.",
+      "a": "to make fun of the mayor",
+      "no": {
+       "to report on the weather": "topic-for-aim",
+       "to explain how to open a new bridge": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Nobody knows who built the bridge. Each night one stone more lies on it. This morning it had reached our bank.",
+      "a": "to make you uneasy",
+      "no": {
+       "to teach about stones": "topic-for-aim",
+       "to thank the builders": "usual-aim"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Hana Okoro mended this bridge with her own hands after each flood, for thirty years, and never sent a bill.",
+      "a": "to honor somebody for her work",
+      "no": {
+       "to ask for some money": "usual-aim",
+       "to warn about floods": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Turn left after the bridge. Count four gates. At the fourth, do not ring; knock twice.",
+      "a": "to get you to a place",
+      "no": {
+       "to praise the four gates": "topic-for-aim",
+       "to amuse you on the way": "usual-aim"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "On Tuesday the two villages argued about which of them owned the bridge. By Thursday each had proved that it belonged to the other, for it had to be paid for.",
+      "a": "to make you smile at both",
+      "no": {
+       "to settle who is right about it": "topic-for-aim",
+       "to explain what bridges cost": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "I was seven when the river took the bridge. I write this down because my children asked, and because soon nobody will be left who heard it.",
+      "a": "to keep a memory alive",
+      "no": {
+       "to find out who was guilty": "usual-aim",
+       "to frighten small children": "usual-aim"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Look at the bridge as a cat sees it: a long gray back that never moves, and warm in the middle, exactly there.",
+      "a": "to let you see it in a new way",
+      "no": {
+       "to sell it to a cat owner": "usual-aim",
+       "to prove that cats are clever": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The hare laughed at the turtle, slept, and lost. Whoever trusts in speed alone should count the steps that others take meanwhile.",
+      "a": "to give a piece of advice",
+      "no": {
+       "to describe two animals": "topic-for-aim",
+       "to report on a sports event": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“One more spoon,” said the giant, “and I will burst.” He did. It rained soup in three countries.",
+      "a": "to amuse with some nonsense",
+      "no": {
+       "to warn against eating": "topic-for-aim",
+       "to explain where rain comes from": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Four people had a key. Two were at sea, one was dead, and I am telling you this.",
+      "a": "to set you a riddle",
+      "no": {
+       "to list the owners of keys": "topic-for-aim",
+       "to teach you to lock doors": "usual-aim"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "They worked fourteen hours a day, the smallest under the machines, because they fitted there. The owner’s house had forty windows. You may count them.",
+      "a": "to make you angry at an injustice",
+      "no": {
+       "to describe a fine house": "topic-for-aim",
+       "to explain how the machines work": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Dear Grandma, the socks fit. The left one especially. Both of them, that is, because both are left ones. I wear them every day.",
+      "a": "to thank with a smile",
+      "no": {
+       "to order a new pair": "usual-aim",
+       "to explain how to knit": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "What would you have done? There were nine in the boat, and it was built for eight. Nobody said a word, and all of them looked at the dog.",
+      "a": "to make you think it over",
+      "no": {
+       "to explain how to build a boat": "topic-for-aim",
+       "to entertain you with a joke": "usual-aim"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In my land we say: the guest is a letter from far away. So we opened the door, although we had one bed and five pillows.",
+      "a": "to show how a people sees its guests",
+      "no": {
+       "to complain about a small bed": "topic-for-aim",
+       "to teach how to write letters": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Rub the pan with half an onion. Wait until it smells sweet. Only then the batter: thin, thinner, too thin. Now it is right.",
+      "a": "to teach you how to do it",
+      "no": {
+       "to tell a sad story": "usual-aim",
+       "to warn you about onions": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You say that dragons are extinct. Have you asked one?",
+      "a": "to tease the reader",
+      "no": {
+       "to give news about animals": "topic-for-aim",
+       "to calm you down": "usual-aim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "She put the light out and lay still. The step on the stairs lay still, too.",
+      "a": "to give you a fright",
+      "no": {
+       "to describe a staircase": "topic-for-aim",
+       "to help you to fall asleep": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "We were called the slow class. Of the thirty of us, eleven teach today. If you are sitting in such a room now: look around you.",
+      "a": "to give courage",
+      "no": {
+       "to make fun of slow pupils": "topic-for-aim",
+       "to look for new teachers": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "No knight in this story is brave, no princess is saved, and the dragon has a cold. Shall we begin?",
+      "a": "to play with what you expect",
+      "no": {
+       "to teach some history": "usual-aim",
+       "to praise real knights": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The snow melts at the edges first. Watch: the stone gets warm, and round it a ring opens. That is why the first flowers stand beside stones.",
+      "a": "to explain something in nature",
+      "no": {
+       "to say how lonely winter is": "usual-aim",
+       "to sell some flowers": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "O bus, you red and rattling king of Mill Street, late as all kings are!",
+      "a": "to praise it in fun",
+      "no": {
+       "to complain to the company": "usual-aim",
+       "to give the times of the bus": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "He gave the beggar a coin and looked round to see who had seen it.",
+      "a": "to show up a vain man",
+      "no": {
+       "to praise his good deed": "topic-for-aim",
+       "to ask for a coin": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "If the bees go, the plums go; if the plums go, my uncle’s jam goes. Now do I have your attention? Then plant something that flowers.",
+      "a": "to get you to do something",
+      "no": {
+       "to tell about an uncle": "topic-for-aim",
+       "to explain how jam is made": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Everyone is somebody’s stranger,” wrote the boy on the wall. Underneath, in another hand: “Come in.”",
+      "a": "to say a word for kindness",
+      "no": {
+       "to complain about dirty walls": "topic-for-aim",
+       "to teach how to write": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Once there was a letter that nobody wanted to open. It lay there for so long that it began to open itself, quite slowly, at one corner.",
+      "a": "to make you curious",
+      "no": {
+       "to explain how the mail works": "topic-for-aim",
+       "to remind you to answer letters": "usual-aim"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Grandfather called the war “that weather.” More he never said. I am writing down the word because it was all he gave us.",
+      "a": "to keep what little was said",
+      "no": {
+       "to report on the weather": "topic-for-aim",
+       "to explain how it began": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Rule one: be on time. Rule two: rule one is not for the boss. Rule three: do not talk about rule two.",
+      "a": "to mock how the rules are used",
+      "no": {
+       "to teach people to be on time": "topic-for-aim",
+       "to thank the boss": "topic-for-aim"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "You will find no villain here. I looked for one for three hundred pages. There were only tired people and a door that somebody forgot to lock.",
+      "a": "to show that no one is simply bad",
+      "no": {
+       "to explain how to lock a door": "topic-for-aim",
+       "to praise a villain": "usual-aim"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "My sister claims that this story is about her. It is not. The girl in it is called Ida, she snores, and she lives with a brother who writes.",
+      "a": "to tease a sister",
+      "no": {
+       "to tell about a stranger": "topic-for-aim",
+       "to give advice on snoring": "topic-for-aim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "said-told-or-felt",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "apart",
+    "groups": {
+     "a": "the author states a purpose",
+     "s": "it says what happens in the book",
+     "r": "a reader says what it did to them"
+    },
+    "items": [
+     {
+      "t": "I wanted to write a book in which nobody is saved by a prince.",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The story of “The Wonderful Wizard of Oz” was written solely to please children of today. (L. Frank Baum, 1900)",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "I have endeavoured in this Ghostly little book, to raise the Ghost of an Idea. (Charles Dickens, 1843)",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "My grandchildren should know the names of the streets; so I sat down and wrote.",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "With the last chapter I meant to leave the door open.",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "These poems should be read aloud, on a train if possible; that is what I made them for.",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "It was my aim to give the losers of that war a voice.",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Why a joke on page one? Because tired people were to stay awake over my book.",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "I tried to describe the sea for somebody who has never seen it.",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "My mystery has no solution. I wished to annoy you a little.",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "This tale of mine is meant as a warning, not as a map.",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "I made up the uncle to have somebody whom I could say no to.",
+      "g": "a",
+      "e": {
+       "s": "aim-overlooked",
+       "r": "aim-overlooked"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A girl walks across a frozen land to bring back her brother’s boots.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "In the second chapter the lighthouse burns down.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The hero wants to warn the village, but nobody opens the door.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Three thieves try to give back what they stole.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "At the end the two sisters sit in the same boat and row in circles.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The narrator says that she wants to tell the truth.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "It is about a town in which all the clocks have been forbidden.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A teacher finds a letter that was meant for somebody else.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The king has a wall built in order to keep out the wind.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "For ninety pages two old men wait for a bus.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The boy tries to make his mother laugh, and she cries.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The book begins with a funeral and ends with a wedding.",
+      "g": "s",
+      "e": {
+       "a": "summary-for-aim",
+       "r": "summary-for-aim"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "I had to put it away twice because I was laughing so hard.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "After the last page I called my brother.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "For me it is a book about courage, whatever else it may be.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "I did not believe a word of it, and still I read until three.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The chapter about the dog made me angry.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "I understood my aunt better after that.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "It reminded me of the smell of our old stairs.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Bored until page fifty; from there on, my bus stop went by unnoticed every day.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "It was as if the narrator were sitting beside me.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "My class argued about the ending for a whole hour.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "What became of the goat? I should have liked to know.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "To me the king was the saddest person in it, though nobody in the book says so.",
+      "g": "r",
+      "e": {
+       "a": "my-feeling-is-the-aim",
+       "s": "my-feeling-is-the-aim"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-event-three-aims",
+   "can": "three",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "a cow walks into a bank, stays for an hour and leaves again",
+      "a": "to amuse",
+      "b": "to warn",
+      "c": "to honor somebody"
+     },
+     {
+      "e": "a power cut in a large house lasts one whole evening",
+      "a": "to frighten a little",
+      "b": "to show how neighbors help one another",
+      "c": "to explain how something works"
+     },
+     {
+      "e": "an old tree is felled to make room for a parking lot",
+      "a": "to say goodbye",
+      "b": "to move people to act",
+      "c": "to make fun of a plan"
+     },
+     {
+      "e": "a team loses twelve to nothing and sings on the way home",
+      "a": "to give courage",
+      "b": "to tease",
+      "c": "to set a riddle: why did they sing?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the event: {e}",
+   "ask": "write it three times, four sentences each: first {a}, then {b}, then {c} | the event stays the same; choose anew what gets space, what is left out, and how it ends | write the purpose on the back of each sheet | mix them; a partner says for each what it sets out to do, and from which words | alone: read them the next day and check whether you can tell them apart without the back | which purpose changed the most, and where: beginning, middle or end?",
+   "watch": [
+    {
+     "see": "the purpose is stated: “This story is meant to warn you”",
+     "means": "that is one way",
+     "next": "try it once without that sentence: does it still work?"
+    },
+    {
+     "see": "a partner names another purpose, and can show why",
+     "means": "the text does more than you had planned",
+     "next": "keep both, or change one sentence so that it leans one way"
+    },
+    {
+     "see": "all three are funny",
+     "means": "the first purpose has got into the others",
+     "next": "change the last sentence first"
+    },
+    {
+     "see": "the event has been changed",
+     "means": "easily done",
+     "next": "go back to it: the purpose must do it with the same event"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-the-author-said",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Mark Twain, at the front of “Adventures of Huckleberry Finn”",
+      "q": "Persons attempting to find a motive in this narrative will be prosecuted; persons attempting to find a moral in it will be banished; persons attempting to find a plot in it will be shot.",
+      "t": "is this meant seriously? what does it do to you as a reader: do you look for a moral now, or not?"
+     },
+     {
+      "w": "Mark Twain, in the preface to “The Adventures of Tom Sawyer”",
+      "q": "Most of the adventures recorded in this book really occurred; one or two were experiences of my own, the rest those of boys who were schoolmates of mine.",
+      "t": "what does he want you to believe before you start? how could you check it, and does it change the story?"
+     },
+     {
+      "w": "L. Frank Baum, in the introduction to “The Wonderful Wizard of Oz”",
+      "q": "It aspires to being a modernized fairy tale, in which the wonderment and joy are retained and the heartaches and nightmares are left out.",
+      "t": "if you know the story, in the book or a film: is there really no fright in it?"
+     },
+     {
+      "w": "Charles Dickens, in the preface to “A Christmas Carol”",
+      "q": "I have endeavoured in this Ghostly little book, to raise the Ghost of an Idea, which shall not put my readers out of humour with themselves, with each other, with the season, or with me.",
+      "t": "he speaks of an idea and does not name it; what could it be, going by what you know of Scrooge?"
+     }
+    ]
+   },
+   "materials": "the sentence on paper; if you like, the first page of the book, which is free to read at gutenberg.org",
+   "setup": "{w}: “{q}”",
+   "ask": "say in your own words what the author claims to want | think about this: {t} | make three columns: the author says; the text does; I found | fill in each with what you know; an empty column stays empty | if two columns do not agree: is one of them wrong? or do they speak about different things? | write one sentence that begins: “The author says ..., but the text also ...” | with a partner: one takes the side of the author, one that of the text",
+   "watch": [
+    {
+     "see": "takes a joke at its word, such as Twain’s threat about shooting",
+     "means": "it is a joke in the voice of an official notice",
+     "next": "what would a real notice look like? compare"
+    },
+    {
+     "see": "says: “Only the author can know”",
+     "means": "about the plan, yes; about what the text does, readers can look for themselves",
+     "next": "find a place where the text does something the author does not mention"
+    },
+    {
+     "see": "says: “What the author wanted does not matter”",
+     "means": "a view that some readers and scholars hold; others disagree",
+     "next": "what would you miss if you did not know the sentence?"
+    },
+    {
+     "see": "the third column is full, the second empty",
+     "means": "your response is there, the text is not yet",
+     "next": "which sentence of the book set it off?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether the author’s purpose or the reader’s view counts more": "argued among scholars; the card gives both sides",
+  "the main idea of a story": "theme page",
+  "advertising and persuasion": "media and writing pages"
+ },
+ "sources": [
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/58.html",
+  "https://www.gutenberg.org/ebooks/46",
+  "https://www.gutenberg.org/ebooks/55",
+  "https://www.gutenberg.org/ebooks/74",
+  "https://www.gutenberg.org/ebooks/76",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5547909/"
+ ],
+ "lines": {
+  "aim.i1": "what does this text most clearly set out to do?",
+  "aim.i1.why": "“once more” and the look back over ninety years make it a goodbye",
+  "aim.i2": "what does this text most clearly set out to do?",
+  "aim.i2.why": "“Sign here” tells the reader what to do",
+  "aim.i3": "what does this text most clearly set out to do?",
+  "aim.i3.why": "“pull” and “press” explain it, and the string lets you try it",
+  "aim.i4": "what does this text most clearly set out to do?",
+  "aim.i4.why": "“Only the umbrella worked” is a joke about his speech",
+  "aim.i5": "what does this text most clearly set out to do?",
+  "aim.i5.why": "“Nobody knows” and “each night” leave you with something that comes nearer",
+  "aim.i6": "what does this text most clearly set out to do?",
+  "aim.i6.why": "“Never sent a bill” puts what she gave in the center.",
+  "aim.i7": "what does this text most clearly set out to do?",
+  "aim.i7.why": "“Turn”, “count” and “knock” are orders that lead somewhere",
+  "aim.i8": "what does this text most clearly set out to do?",
+  "aim.i8.why": "“For it had to be paid for” turns the whole quarrel round.",
+  "aim.i9": "what does this text most clearly set out to do?",
+  "aim.i9.why": "“soon nobody will be left” says why it is written down",
+  "aim.i10": "what does this text most clearly set out to do?",
+  "aim.i10.why": "“as a cat sees it” asks you to change your view",
+  "aim.i11": "what does this text most clearly set out to do?",
+  "aim.i11.why": "“Whoever” and “should” make it a rule for everybody",
+  "aim.i12": "what does this text most clearly set out to do?",
+  "aim.i12.why": "Nobody is asked to believe that it rained soup. It is there for the fun.",
+  "aim.i13": "what does this text most clearly set out to do?",
+  "aim.i13.why": "“I am telling you this” makes you count who is left.",
+  "aim.i14": "what does this text most clearly set out to do?",
+  "aim.i14.why": "“the smallest” stands beside “forty windows”, and you are told to count",
+  "aim.i15": "what does this text most clearly set out to do?",
+  "aim.i15.why": "“I wear them every day” is the thanks, “both are left ones” the smile",
+  "aim.i16": "what does this text most clearly set out to do?",
+  "aim.i16.why": "“What would you have done?” hands the question to you",
+  "aim.i17": "what does this text most clearly set out to do?",
+  "aim.i17.why": "“In my land we say” explains why the door was opened",
+  "aim.i18": "what does this text most clearly set out to do?",
+  "aim.i18.why": "“Rub”, “wait” and “only then” are steps to follow",
+  "aim.i19": "what does this text most clearly set out to do?",
+  "aim.i19.why": "“Have you asked one?” is a question that nobody can answer",
+  "aim.i20": "what does this text most clearly set out to do?",
+  "aim.i20.why": "A step cannot lie still, so somebody is standing on the stairs.",
+  "aim.i21": "what does this text most clearly set out to do?",
+  "aim.i21.why": "“If you are sitting in such a room now” speaks to those who need it",
+  "aim.i22": "what does this text most clearly set out to do?",
+  "aim.i22.why": "“No knight” and “no princess” turn round what such stories often have",
+  "aim.i23": "what does this text most clearly set out to do?",
+  "aim.i23.why": "“That is why” gives the reason for what you can watch",
+  "aim.i24": "what does this text most clearly set out to do?",
+  "aim.i24.why": "“O” and “king” belong to solemn songs, and here they are for a bus",
+  "aim.i25": "what does this text most clearly set out to do?",
+  "aim.i25.why": "“to see who had seen it” takes the kindness out of the gift",
+  "aim.i26": "what does this text most clearly set out to do?",
+  "aim.i26.why": "“Then plant something” is where it leads",
+  "aim.i27": "what does this text most clearly set out to do?",
+  "aim.i27.why": "“Come in” answers the first line with a welcome",
+  "aim.i28": "what does this text most clearly set out to do?",
+  "aim.i28.why": "It stops just when something is about to come out of the letter.",
+  "aim.i29": "what does this text most clearly set out to do?",
+  "aim.i29.why": "“because it was all he gave us” says why it is written down",
+  "aim.i30": "what does this text most clearly set out to do?",
+  "aim.i30.why": "“not for the boss” and “do not talk” show what is wrong with the rules",
+  "aim.i31": "what does this text most clearly set out to do?",
+  "aim.i31.why": "“Only tired people” stands where you expected a villain.",
+  "aim.i32": "what does this text most clearly set out to do?",
+  "aim.i32.why": "The brother who writes is the writer himself, so Ida is the sister.",
+  "apart.w1": "“I wanted to write” names the plan of the writer",
+  "apart.w2": "“written solely to” says what it is for",
+  "apart.w3": "“endeavoured” means tried; he says what he tried to do",
+  "apart.w4": "“so” joins the wish and the writing",
+  "apart.w5": "“I meant to” names a plan of the writer",
+  "apart.w6": "“what I made them for” says it outright",
+  "apart.w7": "“my aim” is another word for purpose",
+  "apart.w8": "“Because” gives the purpose of one part",
+  "apart.w9": "“I tried to” and “for somebody” say what and for whom",
+  "apart.w10": "“I wished to” gives the plan behind it",
+  "apart.w11": "“meant as” says how the author wants it to be taken",
+  "apart.w12": "“to have somebody” is the purpose of one character, told by the inventor",
+  "apart.w13": "Bringing back the boots is what the girl wants, not the author.",
+  "apart.w14": "the burning is an event in the book",
+  "apart.w15": "“Wants to” names the hero’s aim, not the author’s.",
+  "apart.w16": "Giving it back is the plan of the thieves in the story.",
+  "apart.w17": "this is the last scene",
+  "apart.w18": "the narrator is a person in the book, not the author",
+  "apart.w19": "“about” gives the topic",
+  "apart.w20": "“meant for” is said of a letter in the story",
+  "apart.w21": "“in order to” gives the king’s aim",
+  "apart.w22": "the waiting is what happens in the book",
+  "apart.w23": "“tries to” is the aim of a character",
+  "apart.w24": "this tells how it is built, not what for",
+  "apart.w25": "the laughing is what it did to one reader",
+  "apart.w26": "the call is what the book moved this reader to do",
+  "apart.w27": "“For me” marks a reader’s view",
+  "apart.w28": "the reading until three is what it did to somebody",
+  "apart.w29": "“made me” names the effect on one reader",
+  "apart.w30": "The reader took something away from the book.",
+  "apart.w31": "“reminded me” brings in the reader’s own memory",
+  "apart.w32": "first bored, then lost in it: a reader’s ride",
+  "apart.w33": "“beside me” tells how it felt to read it",
+  "apart.w34": "The book set off an argument among its readers.",
+  "apart.w35": "The reader is left with a question about the goat.",
+  "apart.w36": "“To me” marks a reader’s finding",
+  "apart": "somebody speaks about a book: what kind of sentence is this?",
+  "apart.a": "the person who wrote it says what it was for",
+  "apart.s": "events and people of the book, no word on what it is for",
+  "apart.r": "it comes from the one who read, and tells of an effect"
+ }
+}

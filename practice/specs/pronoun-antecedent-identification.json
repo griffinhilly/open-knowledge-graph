@@ -1,0 +1,1073 @@
+{
+ "topic": "pronoun-antecedent-identification",
+ "learner": "self",
+ "understand": {
+  "points": "a pronoun mostly points to somebody or something named; that word is called its antecedent",
+  "not_near": "the nearest noun is only a guess: number and sense decide",
+  "ahead": "it can point ahead: When she came in, Rosa was wet",
+  "idea": "this, that, it and which can point to a whole event: He sold the boat. This surprised us.",
+  "empty": "it can point to nothing: It is raining; It is late",
+  "they": "they can mean one person: Somebody left their hat; and a person who uses they",
+  "noun": "this with a noun behind it leaves less to guess: this sale surprised us"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells what kind of thing a pronoun points to"
+  },
+  "chain": {
+   "claim": "recognize",
+   "does": "follows a pronoun through a short text"
+  },
+  "noun": {
+   "claim": "produce",
+   "does": "gives a floating this a noun"
+  },
+  "secret": {
+   "claim": "transfer",
+   "does": "uses a pronoun that points ahead, to make a reader wait"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-the-nearest": {
+   "looks": "takes the noun that stands nearest",
+   "suggests": "a good first guess that often fails",
+   "next": "put the noun in the pronoun’s place and read it again"
+  },
+  "takes-the-first": {
+   "looks": "takes the one that was named first, or the main person",
+   "suggests": "may follow the hero of the story",
+   "next": "put the noun in its place and read it again"
+  },
+  "overlooks-the-number": {
+   "looks": "takes a word that does not fit in number",
+   "suggests": "may not look at it or they",
+   "next": "one or many? they can also be one person"
+  },
+  "looks-for-a-noun-only": {
+   "looks": "chooses a noun although a whole event is meant",
+   "suggests": "may have learned that a pronoun always stands for a noun",
+   "next": "put the noun in: does it make sense?"
+  },
+  "misses-the-one-ahead": {
+   "looks": "does not look ahead",
+   "suggests": "may think that the word always comes before",
+   "next": "read on to the end of the sentence"
+  },
+  "fills-the-empty-it": {
+   "looks": "finds something for an it that points to nothing",
+   "suggests": "may think each it must stand for something",
+   "next": "ask: what rains? there is no answer"
+  },
+  "sees-an-idea-everywhere": {
+   "looks": "thinks of a whole event though one thing is meant",
+   "suggests": "may have just learned about it",
+   "next": "put the thing in the pronoun’s place: does it fit?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-point-to",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "b": "somebody or something named before",
+     "a": "somebody or something named only after it",
+     "i": "a whole event or idea",
+     "n": "nothing: it only fills the place"
+    },
+    "items": [
+     {
+      "t": "The key was under the mat. IT was rusty.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "t": "Omar washed the cups and dried THEM.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "t": "Somebody called, but THEY left no name.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The boat leaked, so we sold IT.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "t": "My aunts live in Peru. THEY write every month.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "t": "Leo found a drum, and he plays IT all day.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "t": "The town has a bridge. IT was built in 1902.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "t": "Take these plums; THEY are ripe.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "t": "Mei lost her scarf, but a guard found IT.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "t": "The dogs barked until the baker fed THEM.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "t": "I read the letter twice and then lost IT.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "t": "Kim uses the pronoun “they.” THEY paint boats for a living.",
+      "g": "b",
+      "e": {
+       "i": "sees-an-idea-everywhere"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "When SHE came in, Rosa was wet to the skin.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "Although THEY were tired, the runners smiled.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "Before HE could speak, Grandpa had to sit down.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "If you want IT, take the last plum.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "Because THEY had no map, the twins asked a farmer.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "After IT had eaten my hat, the goat lay down.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "With HIS shoes in his hand, Omar crossed the hall.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "As soon as THEY hear the bell, the horses run.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "Until SHE was ninety, my great-aunt skated.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "While IT was still warm, we cut the bread.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "Near HER tent, Noor found an old coin.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "Even when THEY are full, the buses stop here.",
+      "g": "a",
+      "e": {
+       "b": "misses-the-one-ahead",
+       "i": "misses-the-one-ahead",
+       "n": "misses-the-one-ahead"
+      }
+     },
+     {
+      "t": "He sold the boat. THIS surprised us all.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "The bridge fell down in the night. Nobody had expected IT.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "She never says sorry. THAT makes me angry.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "The train was three hours late, WHICH ruined our plan.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "Kofi learned the whole poem in a day. I could not do THAT.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "The town cut down forty trees. IT caused a loud quarrel.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "We won by one point. THIS is hard to believe.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "They laughed at the new boy. I did not like IT.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "Ana can walk on her hands. THAT took years.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "The lights went out during the song. IT made the crowd sing louder.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "Prices doubled within a year. THIS hurt small shops most.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "The guard fell asleep, WHICH explains the open gate.",
+      "g": "i",
+      "e": {
+       "b": "looks-for-a-noun-only"
+      }
+     },
+     {
+      "t": "Take a coat. IT is raining again.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     },
+     {
+      "t": "The bell rang. IT was half past nine.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     },
+     {
+      "t": "We should start now. IT is a long way to the coast.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     },
+     {
+      "t": "The roads stayed white. IT snowed all through March.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     },
+     {
+      "t": "Light the lamps. IT is getting dark.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     },
+     {
+      "t": "Nobody was in the shop. IT was Monday morning.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     },
+     {
+      "t": "IT is much too hot in July.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     },
+     {
+      "t": "Kofi held his hat. IT was very windy on the bridge.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     },
+     {
+      "t": "Go to bed. IT is almost midnight.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     },
+     {
+      "t": "The dogs hid. IT thundered twice.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     },
+     {
+      "t": "The first birds are back. IT will soon be spring.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     },
+     {
+      "t": "The boats stayed in. IT was foggy at the harbor.",
+      "g": "n",
+      "e": {
+       "b": "fills-the-empty-it",
+       "a": "fills-the-empty-it",
+       "i": "fills-the-empty-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-thread",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "chain",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The movers put the piano on the truck, but IT was too heavy and broke one of the wheels.",
+      "a": "the piano",
+      "no": {
+       "the truck": "takes-the-nearest",
+       "the movers": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The movers put the piano on the truck, but IT was too small.",
+      "a": "the truck",
+      "no": {
+       "the piano": "takes-the-first",
+       "the movers": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ana asked the guides about the bears. THEY had lived in the valley as children and knew each path.",
+      "a": "the guides",
+      "no": {
+       "the bears": "takes-the-nearest",
+       "Ana and the bears": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ana asked the guides about the bears. THEY sleep in the caves all winter, she was told.",
+      "a": "the bears",
+      "no": {
+       "the guides": "takes-the-first",
+       "the caves": "takes-the-nearest"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The cup fell on the glass table. IT cracked from end to end, but the cup was fine.",
+      "a": "the table",
+      "no": {
+       "the cup": "takes-the-first",
+       "the end": "takes-the-nearest"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The cup fell on the stone floor. IT lost its handle.",
+      "a": "the cup",
+      "no": {
+       "the floor": "takes-the-nearest",
+       "the stone": "takes-the-nearest"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Leo’s sister has a parrot. She taught IT to count.",
+      "a": "the parrot",
+      "no": {
+       "her brother": "takes-the-first",
+       "the counting": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The bakers sold their ovens to the cooks because THEY wanted to retire.",
+      "a": "the bakers",
+      "no": {
+       "the cooks": "takes-the-nearest",
+       "the ovens": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The bakers sold their ovens to the cooks because THEY needed new ones.",
+      "a": "the cooks",
+      "no": {
+       "the bakers": "takes-the-first",
+       "the ovens": "takes-the-nearest"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The snow covered the tracks, so we could not follow THEM.",
+      "a": "the tracks",
+      "no": {
+       "the snow": "takes-the-first",
+       "the snow and the tracks": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A letter lay between the pages of the old book. IT was signed by a queen, and the ink had stained the pages.",
+      "a": "the letter",
+      "no": {
+       "the book": "takes-the-nearest",
+       "the pages": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The lamp stood too close to the curtain, and IT caught fire. The lamp was saved.",
+      "a": "the curtain",
+      "no": {
+       "the lamp": "takes-the-first",
+       "the lamp and the curtain": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "We took the tents out of the bags because THEY were wet and had to dry in the sun. The bags stayed in the car.",
+      "a": "the tents",
+      "no": {
+       "the bags": "takes-the-nearest",
+       "the car": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The farmer chased the goat around the barn until IT jumped over the gate.",
+      "a": "the goat",
+      "no": {
+       "the barn": "takes-the-nearest",
+       "the farmer": "takes-the-first"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "My cousins gave the twins their old bikes. THEY said thank you and rode away.",
+      "a": "the twins",
+      "no": {
+       "my cousins": "takes-the-first",
+       "the bikes": "takes-the-nearest"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "My cousins gave the twins their old bikes. THEY had grown too tall for them.",
+      "a": "my cousins",
+      "no": {
+       "the twins": "takes-the-nearest",
+       "the bikes": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The wind blew the hat into the river, and IT floated away.",
+      "a": "the hat",
+      "no": {
+       "the river": "takes-the-nearest",
+       "the wind": "takes-the-first"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The museum bought the ship although IT had no room for anything so large.",
+      "a": "the museum",
+      "no": {
+       "the ship": "takes-the-nearest",
+       "the room": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The museum bought the ship although IT had three holes.",
+      "a": "the ship",
+      "no": {
+       "the museum": "takes-the-first",
+       "the three holes": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The players shook hands with the judges, and THEY gave them the cup.",
+      "a": "the judges",
+      "no": {
+       "the players": "takes-the-first",
+       "the hands": "takes-the-nearest"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Somebody left an umbrella in the hall. THEY can fetch it at the desk.",
+      "a": "the owner",
+      "no": {
+       "the umbrellas": "takes-the-nearest",
+       "the people at the desk": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The nurse told Kim that THEY would be home by Friday. Kim uses the pronoun “they.”",
+      "a": "Kim",
+      "no": {
+       "the nurses": "overlooks-the-number",
+       "everybody at home": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The stairs lead to a small door. Push IT hard.",
+      "a": "the door",
+      "no": {
+       "the stairs": "overlooks-the-number",
+       "the wall": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The trees in front of the house are so tall that THEY hide the roof.",
+      "a": "the trees",
+      "no": {
+       "the house": "takes-the-nearest",
+       "the roof": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The box of old photos is heavy. Put IT on the shelf.",
+      "a": "the box",
+      "no": {
+       "the photos": "takes-the-nearest",
+       "the shelf": "takes-the-nearest"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The photos in the old box are faded. Put THEM in a book.",
+      "a": "the photos",
+      "no": {
+       "the box": "takes-the-nearest",
+       "the book": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Our neighbors have two cats and a drum. THEY play it at night, and the cats run off.",
+      "a": "the neighbors",
+      "no": {
+       "the cats": "takes-the-nearest",
+       "the drums": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The ferry passed the lighthouse as IT turned toward the harbor.",
+      "a": "the ferry",
+      "no": {
+       "the lighthouse": "takes-the-nearest",
+       "the harbor": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The bus could not pass the truck because IT blocked the whole road.",
+      "a": "the truck",
+      "no": {
+       "the bus": "takes-the-first",
+       "the road": "takes-the-nearest"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The bus could not pass the truck because IT was too slow.",
+      "a": "the bus",
+      "no": {
+       "the truck": "takes-the-nearest",
+       "the road": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Take the bread out of the oven when IT is brown.",
+      "a": "the bread",
+      "no": {
+       "the oven": "takes-the-nearest",
+       "the bread and the oven": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The sailors saw the islands long before THEY could land.",
+      "a": "the sailors",
+      "no": {
+       "the islands": "takes-the-nearest",
+       "the boats": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "When IT finally came, the bus was full of goats.",
+      "a": "the bus",
+      "no": {
+       "the goat": "takes-the-nearest",
+       "the time": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Because THEY are blind at birth, kittens stay close to their mother.",
+      "a": "the kittens",
+      "no": {
+       "the mother": "takes-the-nearest",
+       "the eyes": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "The teacher praised the songs of the girls, and THEY blushed.",
+      "a": "the girls",
+      "no": {
+       "the songs": "takes-the-first",
+       "the teacher and the songs": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "The knives lay beside the spoons. THEY were for the soup.",
+      "a": "the spoons",
+      "no": {
+       "the knives": "takes-the-first",
+       "the knives and the spoons": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "The roof of the barn leaks, so the farmer covered IT with a sheet.",
+      "a": "the roof",
+      "no": {
+       "the farmer": "takes-the-nearest",
+       "the sheet": "takes-the-nearest"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "The visitors fed the ducks until THEY had no bread left.",
+      "a": "the visitors",
+      "no": {
+       "the ducks": "takes-the-nearest",
+       "the bread": "overlooks-the-number"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "The visitors fed the ducks until THEY could eat no more.",
+      "a": "the ducks",
+      "no": {
+       "the visitors": "takes-the-first",
+       "the crumbs": "sees-an-idea-everywhere"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "The storm tore the sail from the mast, but IT still stood.",
+      "a": "the mast",
+      "no": {
+       "the sail": "takes-the-first",
+       "the storm": "takes-the-first"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "this-what",
+   "can": "noun",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "The town raised the bus fare and closed two stops. This made people angry.",
+      "q": "the higher fare, the closed stops, or both?",
+      "a": "This double blow made people angry. / These closed stops made people angry."
+     },
+     {
+      "l": "Mei missed the rehearsal and sent a drawing instead. That was typical.",
+      "q": "the missing, or the drawing?",
+      "a": "Such a drawing was typical. / Her absence was typical."
+     },
+     {
+      "l": "The river rose, the bridge closed and the shop lost its customers. It lasted until May.",
+      "q": "the flood, the closing, or the loss?",
+      "a": "The closing lasted until May. / The flood lasted until May."
+     },
+     {
+      "l": "Our class sold plums and gave the money to the library. This took a month.",
+      "q": "the selling, or all of it?",
+      "a": "This sale took a month. / The whole plan took a month."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "read: {l}",
+   "ask": "ask: this what? that what? it what? | what could be meant: {q} | choose one meaning and put in a noun that says it: {a} | then choose another one | try three nouns for the same event, for example change, step, mistake: what does each one make the reader think? | look through a text of your own: circle each this that stands alone, and give half of them a noun",
+   "watch": [
+    {
+     "see": "says that everybody knows what is meant",
+     "means": "often true with one event; here there are two or three",
+     "next": "ask two people and compare"
+    },
+    {
+     "see": "the noun judges: this stupid step",
+     "means": "a noun can slip in an opinion",
+     "next": "ask if you want that here"
+    },
+    {
+     "see": "puts a noun after each this",
+     "means": "not always needed",
+     "next": "leave those where only one event was told"
+    },
+    {
+     "see": "writes the whole event again",
+     "means": "clear but heavy",
+     "next": "look for one noun that holds it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "keep-them-waiting",
+   "can": "secret",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "an animal",
+      "x": "It had waited behind the door since noon. It knew the sound of each shoe. When the last pair came, the goat charged."
+     },
+     {
+      "w": "a thing in a pocket",
+      "x": "He had carried it for forty years. He touched it when he was afraid. It was a button."
+     },
+     {
+      "w": "the weather",
+      "x": "She came without knocking. She took the hats first, then the roof. By morning the storm had a name."
+     },
+     {
+      "w": "a person in a crowd",
+      "x": "They had not slept for two days. They smiled anyway and shook every hand. Nobody in the hall knew the winner yet."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "think of: {w}",
+   "ask": "write a beginning of three to five sentences in which only it, he, she or they is used | the last sentence names what it is | one that does: {x} | each clue must fit your secret and at least one other thing | read it aloud and stop before the last sentence: what does your listener expect? | alone: write two different last sentences for the same beginning | then the question: why is this fine in a story and a nuisance in a report?",
+   "watch": [
+    {
+     "see": "the listener knows it after one sentence",
+     "means": "a clue was too clear",
+     "next": "swap it for one that fits two things"
+    },
+    {
+     "see": "nobody understands it even at the end",
+     "means": "too little fits",
+     "next": "add one clue that only fits when you know the answer"
+    },
+    {
+     "see": "two different pronouns for one thing",
+     "means": "the reader may see two",
+     "next": "stay with one"
+    },
+    {
+     "see": "uses they for one person",
+     "means": "right, and it hides more",
+     "next": "good trick"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sentences that nobody can decide": "pronoun-reference-clarity has the game and the card",
+  "which form fits (its, their)": "pronoun-agreement",
+  "it in It is hard to swim": "grammar books see it in two ways; not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Antecedent_(grammar)",
+  "https://en.wikipedia.org/wiki/English_personal_pronouns"
+ ],
+ "lines": {
+  "kind": "what does the word in capitals point to?",
+  "kind.b": "put the word from before in its place: the sentence still works",
+  "kind.a": "the word it points to comes later in the sentence",
+  "kind.i": "no single word fits in its place; it stands for all that was just told",
+  "kind.n": "nobody can say what it is; the sentence just needs a word there",
+  "kind.w1": "they points to somebody: one person whom we do not know",
+  "kind.w2": "they points to Kim, one person",
+  "chain.i1": "who or what is meant by the word in capitals?",
+  "chain.i1.why": "the thing that is too heavy breaks the wheel of the truck",
+  "chain.i2": "who or what is meant by the word in capitals?",
+  "chain.i2.why": "what must hold something can be too small for it",
+  "chain.i3": "who or what is meant by the word in capitals?",
+  "chain.i3.why": "only people were children there and know the paths",
+  "chain.i4": "who or what is meant by the word in capitals?",
+  "chain.i4.why": "she was told this about the bears",
+  "chain.i5": "who or what is meant by the word in capitals?",
+  "chain.i5.why": "the cup was fine, so the table cracked",
+  "chain.i6": "who or what is meant by the word in capitals?",
+  "chain.i6.why": "a floor has no handle",
+  "chain.i7": "who or what is meant by the word in capitals?",
+  "chain.i7.why": "it is not used for her brother, and the parrot is the one who learns",
+  "chain.i8": "who or what is meant by the word in capitals?",
+  "chain.i8.why": "those who retire sell what they no longer need",
+  "chain.i9": "who or what is meant by the word in capitals?",
+  "chain.i9.why": "those who need something buy it",
+  "chain.i10": "who or what is meant by the word in capitals?",
+  "chain.i10.why": "tracks can be followed; the snow is what hides them",
+  "chain.i11": "who or what is meant by the word in capitals?",
+  "chain.i11.why": "the ink came from what was signed",
+  "chain.i12": "who or what is meant by the word in capitals?",
+  "chain.i12.why": "the lamp was saved, so the curtain burned",
+  "chain.i13": "who or what is meant by the word in capitals?",
+  "chain.i13.why": "the bags stayed in the car, so the tents dried",
+  "chain.i14": "who or what is meant by the word in capitals?",
+  "chain.i14.why": "a barn does not jump, and it is not used for the farmer",
+  "chain.i15": "who or what is meant by the word in capitals?",
+  "chain.i15.why": "whoever gets something says thank you",
+  "chain.i16": "who or what is meant by the word in capitals?",
+  "chain.i16.why": "whoever is too tall gives the bike away",
+  "chain.i17": "who or what is meant by the word in capitals?",
+  "chain.i17.why": "a hat can float away",
+  "chain.i18": "who or what is meant by the word in capitals?",
+  "chain.i18.why": "the ship is the large thing; the museum has no room",
+  "chain.i19": "who or what is meant by the word in capitals?",
+  "chain.i19.why": "holes matter in a ship that is to be bought",
+  "chain.i20": "who or what is meant by the word in capitals?",
+  "chain.i20.why": "judges give the cup away",
+  "chain.i21": "who or what is meant by the word in capitals?",
+  "chain.i21.why": "they points to somebody, one person we do not know",
+  "chain.i22": "who or what is meant by the word in capitals?",
+  "chain.i22.why": "for a person who uses they, the word means that one person",
+  "chain.i23": "who or what is meant by the word in capitals?",
+  "chain.i23.why": "a door can be pushed; stairs would be them",
+  "chain.i24": "who or what is meant by the word in capitals?",
+  "chain.i24.why": "they are many and tall",
+  "chain.i25": "who or what is meant by the word in capitals?",
+  "chain.i25.why": "the box is one; the photos would be them",
+  "chain.i26": "who or what is meant by the word in capitals?",
+  "chain.i26.why": "the photos are many; the box would be it",
+  "chain.i27": "who or what is meant by the word in capitals?",
+  "chain.i27.why": "the cats run off, so the neighbors play",
+  "chain.i28": "who or what is meant by the word in capitals?",
+  "chain.i28.why": "a lighthouse stays where it is",
+  "chain.i29": "who or what is meant by the word in capitals?",
+  "chain.i29.why": "what blocks the road cannot be passed",
+  "chain.i30": "who or what is meant by the word in capitals?",
+  "chain.i30.why": "whoever is too slow cannot pass",
+  "chain.i31": "who or what is meant by the word in capitals?",
+  "chain.i31.why": "bread turns brown",
+  "chain.i32": "who or what is meant by the word in capitals?",
+  "chain.i32.why": "islands do not land",
+  "chain.i33": "who or what is meant by the word in capitals?",
+  "chain.i33.why": "it points ahead to the bus",
+  "chain.i34": "who or what is meant by the word in capitals?",
+  "chain.i34.why": "they points ahead to kittens",
+  "chain.i35": "who or what is meant by the word in capitals?",
+  "chain.i35.why": "songs cannot blush",
+  "chain.i36": "who or what is meant by the word in capitals?",
+  "chain.i36.why": "soup is eaten with spoons",
+  "chain.i37": "who or what is meant by the word in capitals?",
+  "chain.i37.why": "the leaking part gets the sheet",
+  "chain.i38": "who or what is meant by the word in capitals?",
+  "chain.i38.why": "the visitors had the bread",
+  "chain.i39": "who or what is meant by the word in capitals?",
+  "chain.i39.why": "those who are fed have had enough",
+  "chain.i40": "who or what is meant by the word in capitals?",
+  "chain.i40.why": "a mast stands; the sail was torn off"
+ }
+}

@@ -1,0 +1,1073 @@
+{
+ "topic": "story-and-narrative-basics",
+ "learner": "self",
+ "understand": {
+  "joined": "a narrative is events that are joined: one thing leads to another, or answers another",
+  "two": "two orders: the order in which things happened, and the order in which they are told",
+  "small": "length does not matter: two sentences can hold a story, a long list may hold none",
+  "teller": "the narrator is the voice that tells; the author is the person who made that voice",
+  "words": "books use the words story and plot in different ways, so say what you mean: the events, or the telling"
+ },
+ "can": {
+  "joined": {
+   "claim": "explain",
+   "does": "tells joined events from a mere row of events and from a description; the counterexamples stand in this game"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "works out the order of events when the telling has another order"
+  },
+  "tellings": {
+   "claim": "produce",
+   "does": "tells the same events in three orders and says what each order does"
+  },
+  "smallest": {
+   "claim": "transfer",
+   "does": "writes the shortest text that is still a story and finds what breaks it"
+  }
+ },
+ "errors": {
+  "time-is-enough": {
+   "looks": "takes a row of events for joined events",
+   "suggests": "may think that “and then” is all a story needs",
+   "next": "ask why the second thing happened; does the text say so?"
+  },
+  "misses-the-link": {
+   "looks": "does not see that one event leads to the other",
+   "suggests": "the joining word may be missing, and the cause stands in the sense",
+   "next": "take the first event away: would the second still happen?"
+  },
+  "state-for-event": {
+   "looks": "takes a description for something that happens, or the other way round",
+   "suggests": "may go by the mood of the text",
+   "next": "ask: what is different at the end?"
+  },
+  "told-first-is-first": {
+   "looks": "takes the thing told first for the thing that happened first",
+   "suggests": "most tellings do go in order",
+   "next": "look for “had”, “before”, “earlier”, “after”, “by then”"
+  },
+  "jumps-where-there-is-no-jump": {
+   "looks": "chooses a later event although the telling goes in order",
+   "suggests": "may expect a trick",
+   "next": "is there a “had” or a “before”? if not, the order of telling is the order of events"
+  },
+  "lost-in-the-middle": {
+   "looks": "chooses an event from the middle",
+   "suggests": "may have followed only one of the time words",
+   "next": "write the events on a line, one after another"
+  }
+ },
+ "tasks": [
+  {
+   "id": "joined-or-only-in-a-row",
+   "can": "joined",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "joined",
+    "groups": {
+     "c": "one event leads to another",
+     "r": "events in a row, no link shown",
+     "d": "nothing happens: it describes"
+    },
+    "items": [
+     {
+      "t": "The ice cracked. Omar crawled back to the bank.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Nobody watered the beans in July. In August there were none to pick.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "She laughed at his hat. He never wore it again.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The bus broke down, so forty strangers shared six sandwiches.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The king taxed salt. By spring half the town had moved away.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Lena lied about the vase. That night she could not sleep.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A dog stole the map. The two captains had to ask each other the way.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "He practiced one song for a year. When the lights went out on stage, his fingers knew the way.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The letter came a day late. The ship had left without her.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Ravi gave away his umbrella and came home wet, with a new friend.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The bell rang by mistake. Everyone ran out, and that is how they saw the comet.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "They cut down the last tree. Then the well dried up, and the herds went elsewhere.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Mina won the race. Her brother stopped speaking to her.",
+      "g": "c",
+      "e": {
+       "r": "misses-the-link",
+       "d": "state-for-event"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The mayor sneezed. Later the clock struck nine.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "On Monday it rained. On Tuesday Ana bought a stamp.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A plane passed over. Then a woman closed her book.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "We had soup. Afterward my uncle sang.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "First a truck went by, then a cyclist, then two nuns.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "He tied his shoe. A ship docked in Peru.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "At six the baker opened. At seven the school bus came.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "She was born in May. That same year a bridge was finished.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The cat yawned, and after that the phone rang.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "In 1902 a hotel burned down. In 1903 the town got a new flag.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Tom washed a plum. Across the street a door opened.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The king died, and then the queen died.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "We passed a lake. Then we passed a church. After that we passed a mill.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A bell rang twice. Soon afterward somebody sold a goat.",
+      "g": "r",
+      "e": {
+       "c": "time-is-enough",
+       "d": "state-for-event"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The house has nine windows, and the paint is coming off.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "My aunt is tall, loud and never late.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The valley is quiet. Snow lies on every roof.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Kiran’s coat has one green button and four black ones.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "It is a narrow street with a smell of bread.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The captain is afraid of birds, and everyone on board knows it.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "There are three keys on the hook, and none of them is labeled.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "The desert is red in the evening and gray at noon.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Old Mr. Park owns eleven clocks. No two of them agree.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "The room is cold, the lamp is dim, and the walls are bare.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "Her brother speaks four languages and is silent in all of them.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "The river is wide here, with an island in the middle.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "This is a story of love, war and revenge.",
+      "g": "d",
+      "e": {
+       "c": "state-for-event",
+       "r": "state-for-event"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-happened-first",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "order",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Dana missed the bus and walked. On the bridge she found a dog, and it followed her into the classroom.",
+      "a": "she misses the bus",
+      "no": {
+       "she finds a dog": "jumps-where-there-is-no-jump",
+       "the dog comes to class": "jumps-where-there-is-no-jump"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The baker overslept. The bread came out at ten, and by then the soldiers had marched on without breakfast.",
+      "a": "the baker sleeps too long",
+      "no": {
+       "the bread is done": "jumps-where-there-is-no-jump",
+       "the soldiers march on": "jumps-where-there-is-no-jump"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Leo drew a map of the attic. His cousin copied it wrong. They dug for an hour in the wrong corner.",
+      "a": "Leo draws a map",
+      "no": {
+       "his cousin copies the map": "jumps-where-there-is-no-jump",
+       "they dig in a corner": "jumps-where-there-is-no-jump"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rain filled the boat. She baled with her hat until it fell apart, and then she sang to be heard.",
+      "a": "rain fills the boat",
+      "no": {
+       "the hat falls apart": "jumps-where-there-is-no-jump",
+       "she sings aloud": "jumps-where-there-is-no-jump"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "He whistled on the stairs. A parrot on the third floor learned the tune, and years later it gave him away.",
+      "a": "he whistles a tune",
+      "no": {
+       "a parrot learns it": "jumps-where-there-is-no-jump",
+       "the parrot gives him away": "jumps-where-there-is-no-jump"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The two sisters flipped a coin. The younger one got the farm, and before the year was out she had sold it.",
+      "a": "a coin is flipped",
+      "no": {
+       "the farm is sold": "jumps-where-there-is-no-jump",
+       "the younger one gets the farm": "jumps-where-there-is-no-jump"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Nadia read the sign too fast. She turned left, and the road ended in a field of sunflowers.",
+      "a": "she misreads a sign",
+      "no": {
+       "she turns left": "jumps-where-there-is-no-jump",
+       "the road comes to an end": "jumps-where-there-is-no-jump"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "They painted the boat red. In the fog a ferry saw it just in time, and the captain sent them a crate of oranges.",
+      "a": "the boat gets red paint",
+      "no": {
+       "a ferry sees the boat": "jumps-where-there-is-no-jump",
+       "oranges are sent": "jumps-where-there-is-no-jump"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ida opened the door, still wet from the lake. Before she went swimming, she had promised to be home by noon.",
+      "a": "she makes a promise",
+      "no": {
+       "she opens the door": "told-first-is-first",
+       "she gets wet in the lake": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The trial lasted a week. It was about a horse that vanished after the fair.",
+      "a": "the fair takes place",
+      "no": {
+       "the trial begins": "told-first-is-first",
+       "the horse vanishes": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "We buried the box under the oak. Before that we had filled it with letters, and before that we had written them.",
+      "a": "they write letters",
+      "no": {
+       "they bury the box": "told-first-is-first",
+       "they fill the box": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Kofi limped onto the field. He had fallen on the stairs while running from a wasp.",
+      "a": "a wasp chases him",
+      "no": {
+       "he limps to the field": "told-first-is-first",
+       "he falls on the stairs": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“You are late,” said the judge. The train had stood still for an hour because of a cow on the line.",
+      "a": "a cow stands on the line",
+      "no": {
+       "the judge speaks": "told-first-is-first",
+       "the train stands still for an hour": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The shop is a bakery now. It was a bank until the robbery.",
+      "a": "there is a bank in it",
+      "no": {
+       "a baker moves in": "told-first-is-first",
+       "the bank is robbed": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Mei tore up the ticket. The night before, she had read the last page of her grandfather’s diary.",
+      "a": "he writes the diary",
+      "no": {
+       "she tears up the ticket": "told-first-is-first",
+       "she reads the diary": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "By the time the doctor came, the fever had gone. Aunt Rosa had sat by the bed all night.",
+      "a": "the fever starts",
+      "no": {
+       "the doctor comes": "told-first-is-first",
+       "Aunt Rosa sits by the bed": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The bridge was opened by the same man who had once been refused a job there, when it was only a drawing.",
+      "a": "the bridge is drawn",
+      "no": {
+       "the bridge is opened": "told-first-is-first",
+       "the bridge is built": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Everyone clapped. Nobody knew that the singer had lost her voice at breakfast and that her sister stood behind the curtain.",
+      "a": "the singer loses her voice",
+      "no": {
+       "everyone claps": "told-first-is-first",
+       "the sister goes behind the curtain": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "He found the ring in a fish. Sixty years earlier a bride had thrown it off a pier after a quarrel.",
+      "a": "two people quarrel",
+      "no": {
+       "he finds the ring": "told-first-is-first",
+       "a ring flies off a pier": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The goats were in the kitchen. Someone had left the gate open after feeding them.",
+      "a": "someone feeds the goats",
+      "no": {
+       "the goats are in the kitchen": "told-first-is-first",
+       "the gate stays open": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two old men shook hands. They had not spoken since the race that one of them had won by cheating.",
+      "a": "one of them cheats",
+      "no": {
+       "they shake hands": "told-first-is-first",
+       "they stop speaking": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The village drinks from a new well. The old one went bad after the mine was opened.",
+      "a": "the mine opens",
+      "no": {
+       "they get a new well": "told-first-is-first",
+       "the old well goes bad": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "She sold the car on Friday. On Thursday it had failed on the hill, one day after the repair.",
+      "a": "the car is repaired",
+      "no": {
+       "the car is sold": "told-first-is-first",
+       "the car fails on the hill": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The crew cheered as land came in sight. For three weeks they had eaten nothing but beans, since the storm took the rest.",
+      "a": "a storm takes food",
+      "no": {
+       "land comes in sight": "told-first-is-first",
+       "they eat only beans": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“I never got your letter,” said Noor. Sam looked at the postman’s dog, which wore a collar of chewed paper.",
+      "a": "Sam writes a letter",
+      "no": {
+       "Noor says she never got it": "told-first-is-first",
+       "the dog chews paper": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The painting hangs upside down. It has done so since the move, and the artist came to see it last year and said nothing.",
+      "a": "there is a move",
+      "no": {
+       "the artist comes to see it": "lost-in-the-middle",
+       "the artist says nothing": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "When the lights came on, the cake was gone. Bea had blown the fuse at eight; the guests had come at seven.",
+      "a": "the guests come",
+      "no": {
+       "the lights come on": "told-first-is-first",
+       "the fuse blows": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "He signed his name with his left hand. The right one had been in plaster since the match.",
+      "a": "a match is played",
+      "no": {
+       "he signs his name": "told-first-is-first",
+       "his hand is put in plaster": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The team won in the last minute. That morning their coach had resigned, after a call at midnight.",
+      "a": "a phone rings",
+      "no": {
+       "the team wins": "told-first-is-first",
+       "the coach resigns": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The statue has no nose. Boys used it as a target, until one of them grew up and became mayor.",
+      "a": "boys throw things",
+      "no": {
+       "one boy becomes mayor": "lost-in-the-middle",
+       "a mayor protects the statue": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Tara burned the soup because she was reading. The book had come that day from a friend she had not seen for years.",
+      "a": "she loses sight of a friend",
+      "no": {
+       "she burns the soup": "told-first-is-first",
+       "a book comes in the mail": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The lock was new. After the second burglary the landlord had changed it, though he had only laughed at the first.",
+      "a": "the landlord laughs",
+      "no": {
+       "he changes the lock": "told-first-is-first",
+       "there is a second burglary": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "At last the plane took off. The pilot had waited for the snow to stop, and then for the men who cleared the wings.",
+      "a": "it snows",
+      "no": {
+       "the plane takes off": "told-first-is-first",
+       "men clear the wings": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Juan bowed to the empty hall. An hour ago it had been full, and at noon there had been a line around the block.",
+      "a": "people stand in line",
+      "no": {
+       "Juan bows": "told-first-is-first",
+       "the hall is full": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "The coat was too big. It had been his father’s, who had bought it for a journey he never made.",
+      "a": "his father plans a journey",
+      "no": {
+       "he wears the coat": "told-first-is-first",
+       "his father buys the coat": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "“That is my seat,” said the woman. Elif had moved there when the sun came round to her side.",
+      "a": "the sun comes round",
+      "no": {
+       "the woman speaks": "told-first-is-first",
+       "Elif changes seats": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "The dam held. They had raised it in May, because old Hana remembered the flood of her childhood.",
+      "a": "there is a flood",
+      "no": {
+       "the dam holds": "told-first-is-first",
+       "they raise the dam": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Lina handed back the medal. It turned out that the clock had been started late, and a boy from Lima had been faster.",
+      "a": "the clock starts late",
+      "no": {
+       "Lina gives it back": "told-first-is-first",
+       "the mistake is found": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "I got home at ten with a stranger’s bag. Mine was on its way to Oslo; the two had changed places at the coffee stand.",
+      "a": "the bags are mixed up",
+      "no": {
+       "I get home": "told-first-is-first",
+       "my bag travels to Oslo": "lost-in-the-middle"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "The play was a success. Only the cook knew that the hero had learned his lines in her kitchen after being thrown out of his room.",
+      "a": "he loses his room",
+      "no": {
+       "the play is a success": "told-first-is-first",
+       "he learns his lines": "lost-in-the-middle"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "six-strips-three-tellings",
+   "can": "tellings",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a lost key",
+      "e": "1 Mara lends her key to a neighbor. 2 The neighbor leaves for the sea. 3 Mara stands before her locked door. 4 She climbs into the wrong apartment. 5 An old man there offers her tea. 6 They are friends to this day.",
+      "n": "start with 5: who is this woman, and why is she drinking his tea?"
+     },
+     {
+      "s": "a broken drum",
+      "e": "1 Two brothers build a drum. 2 They quarrel about whose it is. 3 The drum gets a hole. 4 Neither will say who did it. 5 Rain drips through the hole and plays a rhythm. 6 They play along.",
+      "n": "start with 4: a silence that needs a reason"
+     },
+     {
+      "s": "a wrong train",
+      "e": "1 Yusuf falls asleep on the platform. 2 He runs for the first train he sees. 3 It goes north, not south. 4 He helps a woman carry a cello. 5 She is short of a page turner. 6 He sits on a stage that evening.",
+      "n": "start with 6: how did he get there?"
+     },
+     {
+      "s": "a garden wall",
+      "e": "1 A family builds a high wall. 2 The neighbor’s plum tree stays outside. 3 The shade kills their beans. 4 They take out one stone. 5 Plums roll through the hole. 6 The wall comes down, stone by stone.",
+      "n": "start with 5: plums come out of a wall"
+     }
+    ]
+   },
+   "materials": "paper cut into six strips, a pen",
+   "setup": "the events of {s}, in the order in which they happened: {e}",
+   "ask": "write one event on each strip | lay them in order of time and tell the story aloud in that order | now choose another strip as the start, and lay the rest so that a listener can still follow | one idea: {n} | tell it a third time, from the end | after each telling say what a listener wonders about while listening: what will happen? or: how did it come to this? | which words did you need when the order changed: “had”, “earlier”, “before that”?",
+   "watch": [
+    {
+     "see": "in the second telling the listener is lost",
+     "means": "a time word may be missing",
+     "next": "add “had” or “the day before” where the telling jumps back"
+    },
+    {
+     "see": "the events themselves change",
+     "means": "that makes another story",
+     "next": "keep the six events; change only the order and the words between them"
+    },
+    {
+     "see": "the telling in order of time turns out best",
+     "means": "that can be so; jumping is not better in itself",
+     "next": "say what the plain order does for this story"
+    },
+    {
+     "see": "the strip in the middle becomes the start and the question is clear at once",
+     "means": "you have found where the telling pulls",
+     "next": "write the first two sentences down"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-smallest-story",
+   "can": "smallest",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a door, a mistake, an apology",
+      "b": "“The door was open. By mistake there was an apology.”"
+     },
+     {
+      "t": "a bet, a bridge, a hat",
+      "b": "“There was a bet. There was a bridge. There was a hat.”"
+     },
+     {
+      "t": "a singer, a cold, a stranger",
+      "b": "“The singer had a cold and the stranger had a coat.”"
+     },
+     {
+      "t": "a recipe, a grandmother, a missing word",
+      "b": "“The recipe is old, and one word is missing.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "three things: {t}",
+   "ask": "write a story with all three in it, in at most three sentences | test it: does one event lead to another? is something different at the end? | compare: {b} Why is this not a story yet? | now cross out one word or sentence of yours so that it stops being a story: which one held it together? | who tells it? write it once more with a narrator who is not like you: older, or on the other side, or wrong about something | alone: read it tomorrow as if somebody else had written it; or let a partner say what led to what",
+   "watch": [
+    {
+     "see": "it is a list of three things",
+     "means": "the link is missing",
+     "next": "let the first thing cause trouble for the second"
+    },
+    {
+     "see": "the change is only in a thought: “she understood”",
+     "means": "that counts, if something brought it about",
+     "next": "say what made the person understand"
+    },
+    {
+     "see": "the narrator says something you would never say",
+     "means": "good: the voice is made, and it is not you",
+     "next": "find the word in which it shows most"
+    },
+    {
+     "see": "it needs seven sentences",
+     "means": "much of it may be description",
+     "next": "keep only what makes the next sentence happen"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "beginning, middle, end": "the page on the narrative arc",
+  "why a scene from the past is put in": "flashback page",
+  "cause and effect as a chain": "finished page for younger readers; here only the test whether there is a link",
+  "story and plot as fixed terms": "books use them in different ways; the game asks about events and telling instead"
+ },
+ "sources": [
+  "https://standardebooks.org/ebooks/e-m-forster/aspects-of-the-novel/text/chapter-5",
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/106.html",
+  "https://courses.lumenlearning.com/suny-introliterature/chapter/literary-terms-2/"
+ ],
+ "lines": {
+  "joined.w1": "he turns back “because” the ice cracked",
+  "joined.w2": "without water there was no crop",
+  "joined.w3": "her laugh is why the hat stays at home",
+  "joined.w4": "the breakdown makes them share",
+  "joined.w5": "the tax drives people out; the link is clear without the word “because”",
+  "joined.w6": "the lie keeps her awake",
+  "joined.w7": "without the map they must talk",
+  "joined.w8": "the year of practice lets him play in the dark",
+  "joined.w9": "the late letter costs her the ship",
+  "joined.w10": "giving the umbrella away brings both the rain and the friend",
+  "joined.w11": "the wrong bell brings them outside",
+  "joined.w12": "no water left, so the herds leave",
+  "joined.w13": "her win is what he answers with silence",
+  "joined.w14": "nothing says that the sneeze has to do with the clock",
+  "joined.w15": "two days, two events, no link",
+  "joined.w16": "“then” gives the order, not a reason",
+  "joined.w17": "“afterward” tells when, not why",
+  "joined.w18": "three things pass one after another; none has to do with the next",
+  "joined.w19": "the same moment is not a link",
+  "joined.w20": "two times on a clock, and nothing that ties them",
+  "joined.w21": "“the same year” is a time they share, not a cause",
+  "joined.w22": "“after that” is only time",
+  "joined.w23": "nothing in the text ties the flag to the fire",
+  "joined.w24": "near in place, but not joined",
+  "joined.w25": "E. M. Forster’s example: only the order in time is given",
+  "joined.w26": "“then” and “after that” make a list of a trip",
+  "joined.w27": "“soon afterward” may sound like a link, but it is only time",
+  "joined.w28": "the house is described; nothing happens to it",
+  "joined.w29": "it tells what the aunt is like, and no event",
+  "joined.w30": "a picture of a valley that stands still",
+  "joined.w31": "it tells what the coat looks like, and no event",
+  "joined.w32": "a street is described; nobody does anything in it",
+  "joined.w33": "a fact about the captain that holds all the time",
+  "joined.w34": "something odd, but nothing happens yet",
+  "joined.w35": "the colors come back each day; no single event is told",
+  "joined.w36": "funny and full of promise, but still a description",
+  "joined.w37": "cold, dim and bare make a mood, but no event",
+  "joined.w38": "it tells what the brother is like, and no event",
+  "joined.w39": "the river stays as it is; nothing happens on it",
+  "joined.w40": "it promises a story, but no event is told",
+  "joined": "what holds these sentences together?",
+  "joined.c": "one event brings about or answers the other",
+  "joined.r": "the text gives only the order in time",
+  "joined.d": "at the end everything is as it was at the start",
+  "order.i1": "which of these happened first?",
+  "order.i1.why": "no word points back, so the telling follows the time",
+  "order.i2": "which of these happened first?",
+  "order.i2.why": "“had marched on” is earlier than ten, but the long sleep comes before both",
+  "order.i3": "which of these happened first?",
+  "order.i3.why": "first the map, then the copy, then the digging",
+  "order.i4": "which of these happened first?",
+  "order.i4.why": "no word points back, so the first thing told is the first that happened",
+  "order.i5": "which of these happened first?",
+  "order.i5.why": "“learned”, and “years later”: straight on in time",
+  "order.i6": "which of these happened first?",
+  "order.i6.why": "“had sold” is earlier than the end of that year, not earlier than the coin",
+  "order.i7": "which of these happened first?",
+  "order.i7.why": "sign, turn, field: they are told in the order in which they happened",
+  "order.i8": "which of these happened first?",
+  "order.i8.why": "the paint is why the ferry sees them",
+  "order.i9": "which of these happened first?",
+  "order.i9.why": "The promise came before the swim, and the door comes last.",
+  "order.i10": "which of these happened first?",
+  "order.i10.why": "the horse vanished after the fair, and the trial is about the horse",
+  "order.i11": "which of these happened first?",
+  "order.i11.why": "each “before that” goes one step further back",
+  "order.i12": "which of these happened first?",
+  "order.i12.why": "he ran from the wasp, and so he fell",
+  "order.i13": "which of these happened first?",
+  "order.i13.why": "the cow stops the train, the train makes them late",
+  "order.i14": "which of these happened first?",
+  "order.i14.why": "“until” says that the bank was there up to the robbery",
+  "order.i15": "which of these happened first?",
+  "order.i15.why": "a diary has to be written before anybody reads it",
+  "order.i16": "which of these happened first?",
+  "order.i16.why": "she sits there because of the fever, so the fever is earlier",
+  "order.i17": "which of these happened first?",
+  "order.i17.why": "first the drawing, then the building, then the opening",
+  "order.i18": "which of these happened first?",
+  "order.i18.why": "the sister takes over because the voice is gone",
+  "order.i19": "which of these happened first?",
+  "order.i19.why": "she threw it after the quarrel",
+  "order.i20": "which of these happened first?",
+  "order.i20.why": "the gate was left open after the feeding",
+  "order.i21": "which of these happened first?",
+  "order.i21.why": "the cheating is the reason for the silence, and the silence ends with the handshake",
+  "order.i22": "which of these happened first?",
+  "order.i22.why": "“after the mine” puts the mine first",
+  "order.i23": "which of these happened first?",
+  "order.i23.why": "the days give the order: repair Wednesday, hill Thursday, sale Friday",
+  "order.i24": "which of these happened first?",
+  "order.i24.why": "“since the storm” lets the beans begin after it",
+  "order.i25": "which of these happened first?",
+  "order.i25.why": "the letter had to be written before the dog could get it",
+  "order.i26": "which of these happened first?",
+  "order.i26.why": "“since the move” names the earliest point",
+  "order.i27": "which of these happened first?",
+  "order.i27.why": "the clock gives the order: seven is before eight",
+  "order.i28": "which of these happened first?",
+  "order.i28.why": "“since the match” says that the hand was hurt there",
+  "order.i29": "which of these happened first?",
+  "order.i29.why": "the call at midnight comes before the morning",
+  "order.i30": "which of these happened first?",
+  "order.i30.why": "the throwing goes on until he is mayor; that he protects it is only a guess",
+  "order.i31": "which of these happened first?",
+  "order.i31.why": "the years apart begin before the book is sent",
+  "order.i32": "which of these happened first?",
+  "order.i32.why": "he laughed at the first burglary",
+  "order.i33": "which of these happened first?",
+  "order.i33.why": "the wings are cleared once the snow has stopped",
+  "order.i34": "which of these happened first?",
+  "order.i34.why": "noon, then the full hall, then the empty one",
+  "order.i35": "which of these happened first?",
+  "order.i35.why": "he bought it for the journey, so the plan was there before",
+  "order.i36": "which of these happened first?",
+  "order.i36.why": "she moved when the sun came",
+  "order.i37": "which of these happened first?",
+  "order.i37.why": "the flood of her childhood is the oldest event",
+  "order.i38": "which of these happened first?",
+  "order.i38.why": "the mistake is made before it turns out",
+  "order.i39": "which of these happened first?",
+  "order.i39.why": "they changed places at the stand, and then each went its way",
+  "order.i40": "which of these happened first?",
+  "order.i40.why": "“after being thrown out” is why he is in the kitchen"
+ }
+}

@@ -1,0 +1,799 @@
+{
+ "topic": "periodization-and-historical-division",
+ "learner": "self",
+ "understand": {
+  "made": "people lay lines through time, mostly long afterwards; nobody woke up in a new age",
+  "cut": "a line is good or bad for a question: rulers, tools, art and daily life change at different speeds and on different dates",
+  "names": "a name carries a view: Dark Ages scolds, Golden Age praises, Industrial Revolution puts machines first",
+  "place": "a label belongs to a place: Edo period says something about Japan, nothing about Peru",
+  "useful": "made does not mean useless: without periods nobody could compare anything",
+  "case": "Stone, Bronze and Iron Age: a museum keeper in Copenhagen sorted finds that way about 1820; for much of Africa and America the three do not fit"
+ },
+ "can": {
+  "basis": {
+   "claim": "recognize",
+   "does": "sees what a period name goes by"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "chooses the dividing line that fits a question"
+  },
+  "strips": {
+   "claim": "produce",
+   "does": "divides one stretch of time in three ways"
+  },
+  "later": {
+   "claim": "transfer",
+   "does": "gives a period a name and hears the judgment in it"
+  }
+ },
+ "errors": {
+  "mixes-the-basis": {
+   "looks": "takes the name for another kind",
+   "suggests": "the name tells of one thing, the age had many",
+   "next": "what must one know to say when it began: a ruler, a tool or a style?"
+  },
+  "takes-the-loudest-date": {
+   "looks": "chooses the most striking event",
+   "suggests": "wars and rulers look like natural lines",
+   "next": "did this event change what the question asks about?"
+  },
+  "takes-any-change": {
+   "looks": "chooses a change that has nothing to do with the question",
+   "suggests": "each change is a possible line, but for another question",
+   "next": "read the question again: what is to be different before and after?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-name-go-by",
+   "can": "basis",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 12,
+   "params": {
+    "silent": true,
+    "ask": "lab",
+    "groups": {
+     "rule": "who ruled",
+     "work": "tools, materials and work",
+     "art": "art, music or ideas"
+    },
+    "items": [
+     {
+      "t": "The Tang dynasty",
+      "g": "rule",
+      "e": {
+       "work": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The Edo period",
+      "g": "rule",
+      "e": {
+       "work": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The Victorian age",
+      "g": "rule",
+      "e": {
+       "work": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The Old Kingdom of Egypt",
+      "g": "rule",
+      "e": {
+       "work": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The Weimar Republic",
+      "g": "rule",
+      "e": {
+       "work": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The Ottoman period in Cairo",
+      "g": "rule",
+      "e": {
+       "work": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The years of independence",
+      "g": "rule",
+      "e": {
+       "work": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The reign of Mansa Musa",
+      "g": "rule",
+      "e": {
+       "work": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The Stone Age",
+      "g": "work",
+      "e": {
+       "rule": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The Bronze Age",
+      "g": "work",
+      "e": {
+       "rule": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The Iron Age",
+      "g": "work",
+      "e": {
+       "rule": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The Industrial Revolution",
+      "g": "work",
+      "e": {
+       "rule": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The time before farming",
+      "g": "work",
+      "e": {
+       "rule": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The years of the first railroads",
+      "g": "work",
+      "e": {
+       "rule": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The time of hand looms",
+      "g": "work",
+      "e": {
+       "rule": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The Baroque",
+      "g": "art",
+      "e": {
+       "rule": "mixes-the-basis",
+       "work": "mixes-the-basis"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The Romantic era in music",
+      "g": "art",
+      "e": {
+       "rule": "mixes-the-basis",
+       "work": "mixes-the-basis"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The Enlightenment",
+      "g": "art",
+      "e": {
+       "rule": "mixes-the-basis",
+       "work": "mixes-the-basis"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The Harlem Renaissance",
+      "g": "art",
+      "e": {
+       "rule": "mixes-the-basis",
+       "work": "mixes-the-basis"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The time of the Gothic cathedrals",
+      "g": "art",
+      "e": {
+       "rule": "mixes-the-basis",
+       "work": "mixes-the-basis"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The time of Impressionism",
+      "g": "art",
+      "e": {
+       "rule": "mixes-the-basis",
+       "work": "mixes-the-basis"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The Renaissance",
+      "g": "art",
+      "e": {
+       "rule": "mixes-the-basis",
+       "work": "mixes-the-basis"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The time of the epic singers",
+      "g": "art",
+      "e": {
+       "rule": "mixes-the-basis",
+       "work": "mixes-the-basis"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The Mughal period in India",
+      "g": "rule",
+      "e": {
+       "work": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The time of the pharaohs",
+      "g": "rule",
+      "e": {
+       "work": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The age of steam",
+      "g": "work",
+      "e": {
+       "rule": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The age of sail",
+      "g": "work",
+      "e": {
+       "rule": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The computer age",
+      "g": "work",
+      "e": {
+       "rule": "mixes-the-basis",
+       "art": "mixes-the-basis"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The Jazz Age",
+      "g": "art",
+      "e": {
+       "rule": "mixes-the-basis",
+       "work": "mixes-the-basis"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The Classical period in music",
+      "g": "art",
+      "e": {
+       "rule": "mixes-the-basis",
+       "work": "mixes-the-basis"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-line-fits-the-question",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "line",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Harbor town: 1810 a new governor. 1842 the first steam ferry. 1860 a famous poet dies.",
+      "a": "1842",
+      "no": {
+       "1810": "takes-the-loudest-date",
+       "1860": "takes-any-change"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Hill village: 1701 a war is won. 1733 the potato is planted. 1750 the church gets a tower.",
+      "a": "1733",
+      "no": {
+       "1701": "takes-the-loudest-date",
+       "1750": "takes-any-change"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Hill village: 1701 a war is won. 1764 all children have to go to school. 1790 a new road.",
+      "a": "1764",
+      "no": {
+       "1701": "takes-the-loudest-date",
+       "1790": "takes-any-change"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "River city: 1520 the king dies and his line ends. 1531 the first printing shop. 1544 a flood.",
+      "a": "1520",
+      "no": {
+       "1531": "takes-any-change",
+       "1544": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Mill town: 1829 the first spinning mill. 1848 a revolt in the capital. 1861 a new flag.",
+      "a": "1829",
+      "no": {
+       "1848": "takes-the-loudest-date",
+       "1861": "takes-any-change"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Oasis: 900 a new ruling house. 960 a second well. 1010 a poet writes in the local tongue.",
+      "a": "960",
+      "no": {
+       "900": "takes-the-loudest-date",
+       "1010": "takes-any-change"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Oasis: 900 a new ruling house. 960 a second well. 1010 the first poem is written in the local tongue.",
+      "a": "1010",
+      "no": {
+       "900": "takes-the-loudest-date",
+       "960": "takes-any-change"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Island: 1300 the first people land. 1450 a volcano erupts. 1600 a new chief.",
+      "a": "1300",
+      "no": {
+       "1450": "takes-the-loudest-date",
+       "1600": "takes-any-change"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Mining town: 1882 the mine opens. 1914 a war begins. 1926 electric lamps replace open flames.",
+      "a": "1926",
+      "no": {
+       "1882": "takes-any-change",
+       "1914": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Capital: 1789 a revolution. 1799 a new system of measures. 1804 the ruler crowns himself.",
+      "a": "1799",
+      "no": {
+       "1789": "takes-the-loudest-date",
+       "1804": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Capital: 1789 a revolution. 1799 a new system of measures. 1812 a cold winter.",
+      "a": "1789",
+      "no": {
+       "1799": "takes-any-change",
+       "1812": "takes-any-change"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Farm valley: 1890 the railroad. 1901 a queen dies. 1920 women get the vote.",
+      "a": "1920",
+      "no": {
+       "1890": "takes-any-change",
+       "1901": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Farm valley: 1890 the railroad. 1901 a queen dies. 1920 women get the vote.",
+      "a": "1890",
+      "no": {
+       "1901": "takes-the-loudest-date",
+       "1920": "takes-any-change"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Coast: 1210 the first glass window. 1250 a sea wall. 1280 the prince is murdered.",
+      "a": "1210",
+      "no": {
+       "1250": "takes-any-change",
+       "1280": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "School: 1950 a new roof. 1968 girls and boys in one class. 1980 the head retires.",
+      "a": "1968",
+      "no": {
+       "1950": "takes-any-change",
+       "1980": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "School: 1950 a new roof. 1968 girls and boys in one class. 1999 the first computers.",
+      "a": "1999",
+      "no": {
+       "1950": "takes-any-change",
+       "1968": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "City: 1665 a plague. 1666 a great fire. 1667 only stone and brick may be used.",
+      "a": "1667",
+      "no": {
+       "1665": "takes-the-loudest-date",
+       "1666": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "City: 1905 a new city hall. 1912 the first streetcar line. 1919 a strike.",
+      "a": "1912",
+      "no": {
+       "1905": "takes-any-change",
+       "1919": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Kingdom: 1400 paper arrives. 1450 a battle is lost and half the land with it. 1480 a palace is built.",
+      "a": "1450",
+      "no": {
+       "1400": "takes-any-change",
+       "1480": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Steppe: 700 the stirrup comes into use. 740 a khan is crowned. 780 a comet.",
+      "a": "700",
+      "no": {
+       "740": "takes-the-loudest-date",
+       "780": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Steppe: 700 the stirrup comes into use. 740 the tribes join under one khan. 780 a comet.",
+      "a": "740",
+      "no": {
+       "700": "takes-any-change",
+       "780": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Music hall: 1880 opening. 1927 sound comes to the movies. 1935 a new owner.",
+      "a": "1927",
+      "no": {
+       "1880": "takes-any-change",
+       "1935": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Music hall: 1880 opening. 1927 sound comes to the movies. 1935 a new owner lowers the prices by half.",
+      "a": "1935",
+      "no": {
+       "1880": "takes-any-change",
+       "1927": "takes-the-loudest-date"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Forest: 1500 a duke claims it. 1620 the last wolf is shot. 1705 a sawmill starts up.",
+      "a": "1705",
+      "no": {
+       "1500": "takes-the-loudest-date",
+       "1620": "takes-any-change"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-strips-for-one-stretch",
+   "can": "strips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "your school, from its opening until today",
+      "a": "heads or owners",
+      "b": "things used in class: slates, chalk, projectors, tablets",
+      "c": "who came: only boys, only girls, children from other places"
+     },
+     {
+      "w": "Japan from 1600 to 1950",
+      "a": "shoguns in Edo until 1868, then the emperors Meiji, Taisho and Showa",
+      "b": "work: mostly farming by hand; railroads from 1872; many factories by 1900",
+      "c": "contact: trade with few outsiders until the 1850s, then with many"
+     },
+     {
+      "w": "England from 1700 to 1900",
+      "a": "kings and queens: from 1837 Victoria",
+      "b": "work: spinning at home, mostly by women; then mills, from about 1770",
+      "c": "news: papers for few; from 1855 cheap papers for many"
+     },
+     {
+      "w": "music at home in the last 120 years",
+      "a": "who chose it: the player, the radio station, the listener",
+      "b": "the machine: piano, record, radio, cassette, disc, stream",
+      "c": "styles that your oldest and youngest neighbor name"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, ruler, three colors; for dates a book or a trusted website",
+   "setup": "your stretch of time: {w}",
+   "ask": "draw three strips under one another, all to the same scale | divide the first by: {a} | the second by: {b} | the third by: {c} | draw one line down through all three: where do two strips change together, where only one? | choose the strip that suits the question: how did an ordinary day change? say why | what does each strip hide?",
+   "watch": [
+    {
+     "see": "the lines do not match",
+     "means": "that is the finding: things change at different times",
+     "next": "which changed first? could it have brought on another?"
+    },
+    {
+     "see": "gives a slow change one exact year",
+     "means": "machines do not reach every house in one year",
+     "next": "draw a sloping edge instead of a line"
+    },
+    {
+     "see": "one strip has only one long piece",
+     "means": "little changed there, or you know too little",
+     "next": "write a question mark and look for one date"
+    },
+    {
+     "see": "all the lines are wars and rulers",
+     "means": "these are easiest to find",
+     "next": "what changed at table?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-will-they-call-it",
+   "can": "later",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the years since you were born",
+      "x": "the age of screens",
+      "y": "the years of the big storms",
+      "z": "a tool; the weather"
+     },
+     {
+      "w": "the life so far of somebody you know well who agrees to it",
+      "x": "before the move, after the move",
+      "y": "the years of the old dog, the years of the young dog",
+      "z": "a place; an animal"
+     },
+     {
+      "w": "the 1500s in Mexico",
+      "x": "the age of discovery",
+      "y": "the age of the invasion",
+      "z": "the view of those who came; the view of those who were there"
+     },
+     {
+      "w": "the years 500 to 1000 in Western Europe",
+      "x": "the Dark Ages",
+      "y": "the early Middle Ages",
+      "z": "a scolding; a place in a row"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the time: {w}. Two names: “{x}” and “{y}”",
+   "ask": "say what each name puts first; compare: {z} | does a name praise, scold, or only point? | who would like it, who would object? | invent a third name that goes by something else | write two sentences: when it begins, when it ends, and why just there | name one group of people for whom your line means nothing",
+   "watch": [
+    {
+     "see": "looks for the one right name",
+     "means": "there is none; there are fitting ones",
+     "next": "fitting for which question?"
+    },
+    {
+     "see": "the name only praises",
+     "means": "golden for whom?",
+     "next": "think of somebody who had a hard time then"
+    },
+    {
+     "see": "finds that any name leaves something out",
+     "means": "just so",
+     "next": "say what yours leaves out"
+    },
+    {
+     "see": "says that names do not matter then",
+     "means": "they steer what people look for",
+     "next": "what would a reader of Dark Ages not even look for?"
+    }
+   ],
+   "safety": "for a person's life take only what this person likes to tell"
+  }
+ ],
+ "left_out": {
+  "the Middle Ages in detail": "medieval-world-definition-periodization",
+  "generational periods": "loose; dropped from the text",
+  "whether the Industrial Revolution was a revolution": "economic historians found slow growth; one line in the Explainer"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Periodization",
+  "https://en.wikipedia.org/wiki/Three-age_system",
+  "https://en.wikipedia.org/wiki/Industrial_Revolution",
+  "https://en.wikipedia.org/wiki/Middle_Ages",
+  "https://en.wikipedia.org/wiki/Cromford_Mill",
+  "https://en.wikipedia.org/wiki/Taxes_on_knowledge",
+  "https://en.wikipedia.org/wiki/Rail_transport_in_Japan",
+  "https://en.wikipedia.org/wiki/Mughal_Empire"
+ ],
+ "lines": {
+  "lab": "what does this name go by?",
+  "lab.rule": "who ruled",
+  "lab.work": "tools, materials and work",
+  "lab.art": "art, music or ideas",
+  "lab.r1": "a ruling family of China, 618 to 907",
+  "lab.r2": "Japan under the shoguns who ruled from Edo, until 1868",
+  "lab.r3": "named after Queen Victoria",
+  "lab.r4": "a time when kings ruled the whole land",
+  "lab.r5": "a form of state in Germany, 1919 to 1933",
+  "lab.r6": "it goes by who governed the city",
+  "lab.r7": "it begins when a country governs itself",
+  "lab.r8": "one ruler of Mali",
+  "lab.r9": "it goes by what most tools were made of",
+  "lab.r10": "a metal for tools and weapons",
+  "lab.r11": "again a metal",
+  "lab.r12": "it goes by machines and factories",
+  "lab.r13": "it goes by how people got their food",
+  "lab.r14": "a way to travel sets the beginning",
+  "lab.r15": "a tool and a way of working",
+  "lab.r16": "a style in building, painting and music",
+  "lab.r17": "it goes by what composers were after",
+  "lab.r18": "it goes by ideas about reason",
+  "lab.r19": "writers, musicians and artists give the name",
+  "lab.r20": "a style of building",
+  "lab.r21": "a way of painting",
+  "lab.r22": "the name means rebirth and speaks of art and learning",
+  "lab.r23": "it goes by an art of telling",
+  "line.i1": "all places here are invented; you want to know: how did people cross the bay? which year is the best dividing line?",
+  "line.i1.why": "the ferry changed the crossing itself",
+  "line.i2": "all places here are invented; you want to know: what did people eat? which year is the best dividing line?",
+  "line.i2.why": "the new plant changed the meals, not the war",
+  "line.i3": "all places here are invented; you want to know: who could read? which year is the best dividing line?",
+  "line.i3.why": "with school for all, more people learn to read",
+  "line.i4": "all places here are invented; you want to know: which family ruled? which year is the best dividing line?",
+  "line.i4.why": "here the death is the line that counts",
+  "line.i5": "all places here are invented; you want to know: where was yarn spun: at home or in a factory? which year is the best dividing line?",
+  "line.i5.why": "the mill moves the work out of the houses",
+  "line.i6": "all places here are invented; you want to know: how many people could live there? which year is the best dividing line?",
+  "line.i6.why": "water sets the limit",
+  "line.i7": "all places here are invented; you want to know: in which language did people write poems? which year is the best dividing line?",
+  "line.i7.why": "the poem marks the change of language",
+  "line.i8": "all places here are invented; you want to know: since when have people lived here? which year is the best dividing line?",
+  "line.i8.why": "the landing is the beginning",
+  "line.i9": "all places here are invented; you want to know: how safe was the work below ground? which year is the best dividing line?",
+  "line.i9.why": "the lamps lowered the danger of fire",
+  "line.i10": "all places here are invented; you want to know: how did people measure cloth? which year is the best dividing line?",
+  "line.i10.why": "for the shops the new measures are the line",
+  "line.i11": "all places here are invented; you want to know: who made the laws? which year is the best dividing line?",
+  "line.i11.why": "the revolution changed who governed",
+  "line.i12": "all places here are invented; you want to know: who was counted at elections? which year is the best dividing line?",
+  "line.i12.why": "from then on about twice as many could vote",
+  "line.i13": "all places here are invented; you want to know: how far away could milk be sold? which year is the best dividing line?",
+  "line.i13.why": "the train carries milk before it turns sour",
+  "line.i14": "all places here are invented; you want to know: how light were the houses? which year is the best dividing line?",
+  "line.i14.why": "glass lets light in and keeps wind out",
+  "line.i15": "all places here are invented; you want to know: who sat beside whom? which year is the best dividing line?",
+  "line.i15.why": "only that changed who shared a room",
+  "line.i16": "all places here are invented; you want to know: how did pupils look things up? which year is the best dividing line?",
+  "line.i16.why": "with the computers a new way was open",
+  "line.i17": "all places here are invented; you want to know: what were houses made of? which year is the best dividing line?",
+  "line.i17.why": "the fire was the occasion; the rule changed the material",
+  "line.i18": "all places here are invented; you want to know: how far from work could people live? which year is the best dividing line?",
+  "line.i18.why": "with the streetcar people can live farther out",
+  "line.i19": "all places here are invented; you want to know: how large was the kingdom? which year is the best dividing line?",
+  "line.i19.why": "here the battle is the right line",
+  "line.i20": "all places here are invented; you want to know: how did people fight on horseback? which year is the best dividing line?",
+  "line.i20.why": "with stirrups a rider sits more firmly",
+  "line.i21": "all places here are invented; you want to know: who decided about war and peace? which year is the best dividing line?",
+  "line.i21.why": "from then on one khan had the say",
+  "line.i22": "all places here are invented; you want to know: did musicians still play during the films? which year is the best dividing line?",
+  "line.i22.why": "films with sound need no band in the hall",
+  "line.i23": "all places here are invented; you want to know: who could afford a ticket? which year is the best dividing line?",
+  "line.i23.why": "half the price lets in more people",
+  "line.i24": "all places here are invented; you want to know: how many trees were cut each year? which year is the best dividing line?",
+  "line.i24.why": "a mill needs a steady supply of trunks",
+  "lab.r24": "a family of emperors ruled much of India",
+  "lab.r25": "the name tells of the kings of Egypt",
+  "lab.r26": "an engine and what drives it give the name",
+  "lab.r27": "a way to move ships gives the name",
+  "lab.r28": "a machine gives the name",
+  "lab.r29": "a kind of music gives the name",
+  "lab.r30": "a style of composing gives the name"
+ }
+}

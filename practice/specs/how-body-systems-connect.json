@@ -1,0 +1,728 @@
+{
+ "topic": "how-body-systems-connect",
+ "learner": "self",
+ "understand": {
+  "hand": "systems hand things on: air to blood, gut to blood, blood to cells, nerve to muscle, muscle to bone",
+  "loop": "keeping steady: something disturbs a value, a sensor notices, an answer works against it; that is homeostasis",
+  "range": "steady means within a range, not one exact number; about 37 degrees Celsius (98.6 Fahrenheit) is a mean, and it moves with the hour and the person",
+  "some_air": "muscles can work for a short time with too little oxygen, but not for long",
+  "more": "there are more systems than the seven on the page: hormones, defense, kidneys",
+  "ill": "if one part is weak, others often step in; that is why people can live well with an illness, a pump or a machine that does part of the work"
+ },
+ "can": {
+  "hand": {
+   "claim": "recognize",
+   "does": "finds the place where two systems meet"
+  },
+  "loop": {
+   "claim": "recognize",
+   "does": "tells disturbance, sensor and answer apart"
+  },
+  "out": {
+   "claim": "explain",
+   "does": "follows what one missing step does to the others"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "compares a room heater with the body and finds the limits"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-lungs-and-gut": {
+   "looks": "swaps what comes in by the lungs and what comes in by the gut",
+   "suggests": "both end up in the blood",
+   "next": "ask: is it a gas or was it eaten?"
+  },
+  "mixes-nerve-and-tendon": {
+   "looks": "mixes up the order and the pull",
+   "suggests": "both make a part move",
+   "next": "ask: is a message passed on, or a force?"
+  },
+  "takes-the-answer-for-the-cause": {
+   "looks": "takes the answer of the body for the disturbance",
+   "suggests": "both are changes",
+   "next": "ask: does it move the value away, or back?"
+  },
+  "overlooks-the-sensor": {
+   "looks": "does not see that something has to notice first",
+   "suggests": "the noticing is not felt",
+   "next": "ask: how would the body know?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-do-two-systems-meet",
+   "can": "hand",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "hand",
+    "groups": {
+     "a": "air and blood, in the lungs",
+     "g": "gut and blood",
+     "n": "nerve and muscle",
+     "m": "muscle and bone"
+    },
+    "items": [
+     {
+      "t": "Oxygen crosses into tiny vessels in the chest.",
+      "g": "a",
+      "e": {
+       "g": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "Carbon dioxide leaves with each breath out.",
+      "g": "a",
+      "e": {
+       "g": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "Red blood cells pick up their oxygen.",
+      "g": "a",
+      "e": {
+       "g": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "Dark red blood comes back bright red.",
+      "g": "a",
+      "e": {
+       "g": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "The air you breathe out holds less oxygen than the air you breathe in.",
+      "g": "a",
+      "e": {
+       "g": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "Air sacs lie in a net of the thinnest vessels.",
+      "g": "a",
+      "e": {
+       "g": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "High up on a mountain less oxygen gets in with each breath.",
+      "g": "a",
+      "e": {
+       "g": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "A gas passes through a wall thinner than paper.",
+      "g": "a",
+      "e": {
+       "g": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "Walls of air sacs are swollen, and less oxygen gets through.",
+      "g": "a",
+      "e": {
+       "g": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "Glucose from bread passes through the wall of the small intestine.",
+      "g": "g",
+      "e": {
+       "a": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "Amino acids from beans get into the vessels.",
+      "g": "g",
+      "e": {
+       "a": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "Water from the soup is taken up.",
+      "g": "g",
+      "e": {
+       "a": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "Tiny folds take up vitamins.",
+      "g": "g",
+      "e": {
+       "a": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "After a meal the sugar in the blood rises for a while.",
+      "g": "g",
+      "e": {
+       "a": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "A large vein carries what was taken up to the liver.",
+      "g": "g",
+      "e": {
+       "a": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "Salt from lunch is on its way through the body.",
+      "g": "g",
+      "e": {
+       "a": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "A swallowed pill for a headache reaches the head.",
+      "g": "g",
+      "e": {
+       "a": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "Iron from lentils is on its way to the bone marrow.",
+      "g": "g",
+      "e": {
+       "a": "mixes-lungs-and-gut"
+      }
+     },
+     {
+      "t": "The biceps shortens because it gets a signal.",
+      "g": "n",
+      "e": {
+       "m": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "The lids close as something flies at the eye.",
+      "g": "n",
+      "e": {
+       "m": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "The diaphragm gets its beat from the brain stem.",
+      "g": "n",
+      "e": {
+       "m": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "The lower leg jumps after a tap at the knee.",
+      "g": "n",
+      "e": {
+       "m": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "The fingers press the strings when the brain says so.",
+      "g": "n",
+      "e": {
+       "m": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "You shiver, because the brain has noticed the cold.",
+      "g": "n",
+      "e": {
+       "m": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "The tongue shapes a word that you have planned.",
+      "g": "n",
+      "e": {
+       "m": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "A pressed nerve makes the hand weak.",
+      "g": "n",
+      "e": {
+       "m": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "The eyes follow a bird.",
+      "g": "n",
+      "e": {
+       "m": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "A tendon pulls the heel up.",
+      "g": "m",
+      "e": {
+       "n": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "The forearm is bent by a pull just below the elbow.",
+      "g": "m",
+      "e": {
+       "n": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "The jaw is pulled shut to bite.",
+      "g": "m",
+      "e": {
+       "n": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "Ribs are lifted for a breath in.",
+      "g": "m",
+      "e": {
+       "n": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "The knee is straightened by the front of the thigh.",
+      "g": "m",
+      "e": {
+       "n": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "The spine is held upright from both sides.",
+      "g": "m",
+      "e": {
+       "n": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "Fingers bend by cords that come from the forearm.",
+      "g": "m",
+      "e": {
+       "n": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "One pulls, the other is the lever.",
+      "g": "m",
+      "e": {
+       "n": "mixes-nerve-and-tendon"
+      }
+     },
+     {
+      "t": "The shoulder blade is held in place from several sides.",
+      "g": "m",
+      "e": {
+       "n": "mixes-nerve-and-tendon"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "disturbed-noticed-answered",
+   "can": "loop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "loop",
+    "groups": {
+     "d": "the disturbance (stimulus)",
+     "s": "the sensor notices (receptor)",
+     "r": "the answer (response)"
+    },
+    "items": [
+     {
+      "t": "The sun heats your skin at noon.",
+      "g": "d",
+      "e": {
+       "r": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "You run for the bus and your muscles give off heat.",
+      "g": "d",
+      "e": {
+       "r": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "A sweet drink sends sugar into the blood.",
+      "g": "d",
+      "e": {
+       "r": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "An icy wind cools you.",
+      "g": "d",
+      "e": {
+       "r": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "You have sweated out much water.",
+      "g": "d",
+      "e": {
+       "r": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "On a high mountain the air holds less oxygen.",
+      "g": "d",
+      "e": {
+       "r": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "A cut lets blood out.",
+      "g": "d",
+      "e": {
+       "r": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "You have eaten nothing all night.",
+      "g": "d",
+      "e": {
+       "r": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "You stand up fast, and blood sinks into the legs.",
+      "g": "d",
+      "e": {
+       "r": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "Very salty soup makes the blood saltier.",
+      "g": "d",
+      "e": {
+       "r": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "Hard work fills the blood with carbon dioxide.",
+      "g": "d",
+      "e": {
+       "r": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "Nerve ends in the skin report cold.",
+      "g": "s",
+      "e": {
+       "d": "overlooks-the-sensor",
+       "r": "overlooks-the-sensor"
+      }
+     },
+     {
+      "t": "The pancreas registers more sugar.",
+      "g": "s",
+      "e": {
+       "d": "overlooks-the-sensor",
+       "r": "overlooks-the-sensor"
+      }
+     },
+     {
+      "t": "Cells in the brain measure how warm the blood is.",
+      "g": "s",
+      "e": {
+       "d": "overlooks-the-sensor",
+       "r": "overlooks-the-sensor"
+      }
+     },
+     {
+      "t": "Sensors in the neck artery register falling pressure.",
+      "g": "s",
+      "e": {
+       "d": "overlooks-the-sensor",
+       "r": "overlooks-the-sensor"
+      }
+     },
+     {
+      "t": "The brain stem registers more carbon dioxide.",
+      "g": "s",
+      "e": {
+       "d": "overlooks-the-sensor",
+       "r": "overlooks-the-sensor"
+      }
+     },
+     {
+      "t": "Cells in the brain notice that the blood is too salty.",
+      "g": "s",
+      "e": {
+       "d": "overlooks-the-sensor",
+       "r": "overlooks-the-sensor"
+      }
+     },
+     {
+      "t": "Nerve ends in the skin report heat.",
+      "g": "s",
+      "e": {
+       "d": "overlooks-the-sensor",
+       "r": "overlooks-the-sensor"
+      }
+     },
+     {
+      "t": "Cells in the kidney register too little oxygen.",
+      "g": "s",
+      "e": {
+       "d": "overlooks-the-sensor",
+       "r": "overlooks-the-sensor"
+      }
+     },
+     {
+      "t": "The pancreas registers that sugar is falling.",
+      "g": "s",
+      "e": {
+       "d": "overlooks-the-sensor",
+       "r": "overlooks-the-sensor"
+      }
+     },
+     {
+      "t": "Sensors in the large artery report higher pressure.",
+      "g": "s",
+      "e": {
+       "d": "overlooks-the-sensor",
+       "r": "overlooks-the-sensor"
+      }
+     },
+     {
+      "t": "Sensors in the neck report low oxygen.",
+      "g": "s",
+      "e": {
+       "d": "overlooks-the-sensor",
+       "r": "overlooks-the-sensor"
+      }
+     },
+     {
+      "t": "Sweat glands give off water.",
+      "g": "r",
+      "e": {
+       "d": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "Muscles shiver.",
+      "g": "r",
+      "e": {
+       "d": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "Insulin lets cells take in sugar.",
+      "g": "r",
+      "e": {
+       "d": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "Vessels in the skin get narrow.",
+      "g": "r",
+      "e": {
+       "d": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "You breathe more deeply.",
+      "g": "r",
+      "e": {
+       "d": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "The kidneys hold water back.",
+      "g": "r",
+      "e": {
+       "d": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "The heart beats faster.",
+      "g": "r",
+      "e": {
+       "d": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "Vessels in the skin widen and the face gets red.",
+      "g": "r",
+      "e": {
+       "d": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "The liver lets out sugar.",
+      "g": "r",
+      "e": {
+       "d": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "Within weeks more red blood cells are made.",
+      "g": "r",
+      "e": {
+       "d": "takes-the-answer-for-the-cause"
+      }
+     },
+     {
+      "t": "You get thirsty.",
+      "g": "r",
+      "e": {
+       "d": "takes-the-answer-for-the-cause"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-one-step-out",
+   "can": "out",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the blood holds too few red cells",
+      "f": "less oxygen reaches all cells: legs tire, the heart beats faster, breath gets short; the gut and the nerves are not broken, only badly supplied"
+     },
+     {
+      "x": "the gut takes up too little",
+      "f": "fuel and building stuff are missing after some time; stores help for a while; lungs work as before"
+     },
+     {
+      "x": "the nerves to one leg are blocked",
+      "f": "the leg does not move, though muscle and bone are whole; heart and gut work on"
+     },
+     {
+      "x": "the kidneys clean too little",
+      "f": "waste and water stay in the blood; heart, head and gut feel it; a machine can do part of the work: dialysis"
+     }
+    ]
+   },
+   "materials": "eight slips of paper, a pencil",
+   "setup": "write on slips: lungs, blood, heart, gut, nerves, muscles, bones, skin | lay them out as somebody runs, and lay arrows: who hands what to whom? | now this happens: {x}",
+   "ask": "follow the arrows: what is changed first, what next? what goes on as before? | compare: {f} | what in the body could step in and make up for a part of it? | then judge the sentence: “If one system fails, all fail”. find what is right and what is wrong in it | alone: say the chain aloud, each step with because",
+   "watch": [
+    {
+     "see": "you followed one arrow after the other",
+     "means": "you explain, not only list",
+     "next": "next, find a second way that leads to the same sign"
+    },
+    {
+     "see": "all your slips stopped at once",
+     "means": "bodies are not that brittle: stores and other parts help",
+     "next": "next, find one part that hardly notices it at first"
+    },
+    {
+     "see": "you left out the skin or the nerves",
+     "means": "they are easy to forget when one runs",
+     "next": "next, ask: who tells the heart to beat faster, and where does the heat go?"
+    },
+    {
+     "see": "you or somebody you love has such an illness",
+     "means": "a card says little about a person; many people live long and well with it",
+     "next": "skip it if you like; bring your question to the doctor or nurse; no question is silly"
+    }
+   ],
+   "safety": "an invented case; nobody has to run | nobody finds out from this card what they have"
+  },
+  {
+   "id": "a-heater-and-a-body",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "the body gets too warm",
+      "l": "disturbance: sun; sensor: skin and brain; answer: sweat, wide vessels"
+     },
+     {
+      "v": "the body gets too cold",
+      "l": "disturbance: wind; sensor: skin and brain; answer: shivering, narrow vessels"
+     },
+     {
+      "v": "too much sugar in the blood",
+      "l": "disturbance: a sweet drink; sensor: pancreas; answer: insulin, cells take sugar in"
+     },
+     {
+      "v": "too little water in the blood",
+      "l": "disturbance: sweating; sensor: cells in the brain; answer: thirst, kidneys hold water back"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a loop for a room: the room cools, the thermostat notices, the heater goes on, the room gets warm, the heater goes off | beside it draw the loop for: {v}",
+   "ask": "name the disturbance, the sensor and the answer | one way: {l} | where does the loop close: what turns the answer off again? | then find two places where the picture of the heater is wrong for the body | ideas: the body has several answers at once; its range moves, higher in the evening and in a fever; the sensor and the answer can sit far apart | last: what would happen if an answer pushed the value further away instead of back?",
+   "watch": [
+    {
+     "see": "your loop closes",
+     "means": "you show why it ends by itself",
+     "next": "next, let the sensor fail; what happens then?"
+    },
+    {
+     "see": "you drew a line, not a loop",
+     "means": "the return is missing",
+     "next": "next, ask: when does the sweating stop, and who says so?"
+    },
+    {
+     "see": "you wrote 37 degrees as the only right number",
+     "means": "it is about right as a mean; healthy people lie a little above or below it",
+     "next": "next, draw a band in place of a line"
+    },
+    {
+     "see": "you have diabetes or another illness in which a loop needs help",
+     "means": "then you know more about it than this card",
+     "next": "keep to your own plan from the doctor; nothing here changes it"
+    }
+   ],
+   "safety": "paper only; nobody gets hot, cold, hungry or thirsty for this"
+  }
+ ],
+ "left_out": {
+  "each system by itself": "the pages on lungs, blood, gut, bones, muscles, nerves and skin have them",
+  "diagnosis": "signs have many causes; a doctor finds out",
+  "running a race": "the page used it; not everybody runs, and the thinking works on paper"
+ },
+ "sources": [
+  "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+  "https://medlineplus.gov/carbohydrates.html",
+  "hand-overs, sensors and answers: textbook knowledge, from memory; the National Geographic page on homeostasis was not found",
+  "please check: sensors in neck and large artery, kidney and red cells"
+ ],
+ "lines": {
+  "hand": "where does this happen: which two meet here?",
+  "hand.a": "a gas changes over between the air sacs and the blood",
+  "hand.g": "something that was eaten or drunk gets into the blood",
+  "hand.n": "a message makes a muscle work",
+  "hand.m": "a pull moves or holds a part of the skeleton",
+  "loop": "the body keeps itself steady. which part of the loop is this?",
+  "loop.d": "it moves a value away from its usual range",
+  "loop.s": "a value is measured and reported; nothing has been put right yet",
+  "loop.r": "it works against the change; that is called negative feedback"
+ }
+}

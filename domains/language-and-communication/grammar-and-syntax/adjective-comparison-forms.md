@@ -19,60 +19,84 @@ status: validated
 # Adjective Comparison: Comparative and Superlative Forms
 
 ## Core Idea
-Adjectives change form to show degrees of comparison. The comparative form compares two items (taller, more interesting), and the superlative compares three or more (tallest, most interesting). Short adjectives typically add -er/-est (big, bigger, biggest), while longer adjectives use more/most. A few common adjectives are irregular (good/better/best, bad/worse/worst). Writers must also avoid double comparisons — "more better" applies both mechanisms at once, which is redundant and nonstandard.
+To compare two things, use the comparative, the form with “-er” or “more.” It mostly comes with “than,” as in “louder than” or “more careful than.” To name the end of a whole row, use the superlative, with “-est” or “most,” mostly after “the”: “the loudest.” Short words take “-er” and “-est,” and long words take “more” and “most.” “Good” and “bad” have forms of their own. School English marks a comparison once, “louder” and not “more louder,” and compares like with like.
 
 ## How It's Best Learned
-Sort a list of adjectives by syllable count and predict whether each takes -er/-est or more/most, then check against a reference. Practice writing sentences that compare two things (comparative) and three or more things (superlative), paying attention to irregular forms.
+1. Count the syllables, or beats, of the word. With one, mostly add “-er.” With three or more, use “more.”
+2. With two syllables, a word ending in “-y” mostly takes “-er.” For other words, say both forms aloud. Then look the word up.
+3. Write out both sides of “than.” For soup, that may be “my soup” and “Grandma’s soup.”
+4. Ask whether the first one is part of the second group. If it is, add “other” or “else.”
+5. For more strength, add “much” or “far,” as in “much louder.”
+
+You can do this alone or with any partner. If you are stuck, draw two boxes with “than” between them. Put one thing in each box, and check that they are the same kind of thing.
 
 ## Common Misconceptions
-- Using "more" with an adjective that already takes -er (more happier), creating a nonstandard double comparative.
-- Using the superlative when only two items are compared ("the best of the two" should be "the better of the two").
+- You may think marking twice makes it stronger, as in “more louder.” School writing says “much louder.” Shakespeare and some kinds of English do mark it twice.
+- You may compare a thing with a person: “My soup is saltier than Grandma.” Compare soup with soup: “than Grandma’s.”
+- You may forget “other.” “Taller than any girl in her class” would include the girl herself.
+- You may think each word of two syllables follows one rule. “Quieter” and “more quiet” both exist.
+- You may think “the best of two” is always wrong. School books often ask for “the better,” but everyday English has both.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following sentences uses the correct comparative or superlative form?"
+- question: "Which sentence compares like with like?"
   type: multiple-choice
   options:
-    - "'This route is more longer than the highway.' (emphasizing greater length)"
-    - "'She is the most tall player on the team.' (one player stands out)"
-    - "'The second proposal is more efficient than the first.' (comparing two proposals)"
-    - "'That was the interestingest lecture of the semester.' (one lecture stood out)"
+    - "My soup is a lot saltier than Grandma."
+    - "Our winters are much colder than Peru."
+    - "His voice is deeper than that of his father."
+    - "The rents here are much lower than the city."
   answer: 2
-  explanation: "'More efficient' is correct: 'efficient' is a three-syllable adjective and takes the periphrastic form (more/most), not the inflectional suffix. Options A and B use double-marking errors: 'more longer' applies both 'more' and '-er' to a one-syllable adjective; 'most tall' applies 'most' to a short adjective that takes '-est.' Option D attaches '-est' to a four-syllable adjective ('interesting'), which requires 'most interesting' instead."
+  explanation: "The word “that” stands for the voice, so voice meets voice. The other sentences set a soup beside a person, winters beside a country and rents beside a city."
 
-- question: "A coach is choosing between exactly two players for a starting position and says, 'Marcus is the best of the two.' A grammar-conscious colleague suggests she rephrase this. What correction is needed, and why?"
+- question: "“The second hill is ___ than the first, and the third is the ___ of all.”"
   type: multiple-choice
   options:
-    - "Change to 'Marcus is the better of the two' — the superlative is reserved for ranking within a group of three or more; the comparative compares exactly two"
-    - "Change to 'Marcus is the more good of the two' — 'best' is not the correct irregular superlative form"
-    - "Change to 'Marcus is the most better of the two' — superlative requires 'most' before the comparative form"
-    - "No change needed — 'best' is always correct when expressing a clear preference"
+    - "steeper … steepest"
+    - "steepest … steeper"
+    - "more steeper … steepest"
+    - "steeper … most steepest"
   answer: 0
-  explanation: "Comparative (better) compares two things; superlative (best) ranks within a group of three or more. Using the superlative when only two items are being compared is a scope mismatch: 'the best of the two' implies a ranking across a larger set that doesn't exist. 'The better of the two' correctly signals that exactly two alternatives are being weighed."
+  explanation: "“Than” needs the comparative “steeper,” and the end of the row needs the superlative “steepest.” School English marks each once."
 
-- question: "The form 'more happier' is grammatically acceptable as an informal intensifier in casual speech."
+- question: "“More louder” has never been good English for anybody."
   type: true-false
   answer: false
-  explanation: "'More happier' is a double comparative — it applies both the '-er' suffix and 'more,' which are both comparative markers performing the same grammatical function. Using both is redundant, like saying 'the same identical.' It's not a matter of formality: the construction is logically incoherent regardless of register, applying one comparative operation twice. The correct form is either 'happier' (inflectional, preferred for two-syllable -y adjectives) or 'more happy' (periphrastic)."
+  explanation: "Shakespeare used such double forms, and some kinds of English use them today. School writing asks for “louder” or “much louder.”"
 
-- question: "The rule for choosing between the '-er/-est' and 'more/most' forms of comparison is primarily based on the number of syllables in the adjective."
+- question: "Ana is in class 7. “Ana is taller than anyone in class 7.” Taken exactly, that works."
   type: true-false
-  answer: true
-  explanation: "Syllable count is the primary determinant: one-syllable adjectives and most two-syllable adjectives take '-er/-est'; adjectives of three or more syllables take 'more/most.' Two-syllable adjectives ending in '-y' (happy → happier) are the main subgroup that takes suffixes despite having two syllables. The logic is phonological: long words resist suffixation ('intelligenter' is unwieldy), while short words accept it naturally."
+  answer: false
+  explanation: "Ana is in class 7, and nobody is taller than themself. Write “taller than anyone else in class 7.”"
 
-- question: "Why is 'more taller' considered an error rather than just an informal way to emphasize a large degree of tallness?"
+- question: "An advertisement says: “Now 30 percent fresher!” What must you ask before you believe it?"
   type: short-answer
-  answer: "'More' and '-er' are both comparative markers — they perform the same grammatical function of expressing a higher degree. Using both simultaneously is logically redundant: you are applying the same comparison operation twice, like saying 'completely finished' or 'the same identical.' Standard English requires choosing one mechanism based on syllable count, never both. The construction is incoherent, not just informal."
-  explanation: "The reason this matters is that English comparison has two parallel systems that evolved for phonological reasons — short words take suffixes, long words take auxiliaries — and mixing them produces a grammatical contradiction. Informality doesn't excuse logical redundancy in the grammar itself. Contrast this with 'ain't' or 'gonna,' which are informal but grammatically consistent; 'more taller' applies the same operation twice, which has no grammatical justification at any register."
+  answer: "“Fresher than what? How was it measured, and by whom?”"
+  explanation: "Without its second half, a comparison can hardly be false. It also says hardly anything."
 ```
 
 ## Explainer
 
-You already know from your study of adjectives and adverbs that adjectives describe or modify nouns — they tell us something about a person, place, or thing. Comparison forms extend this function: instead of simply describing something, they describe it *in relation to other things*. This is a small grammatical step but a major communicative one, because most interesting language involves comparison — things are better or worse, closer or farther, more or less interesting than alternatives.
+A sign says: “Our soup is better!” Better than what? A comparison has two sides, and here one is missing.
 
-The English comparison system works through two parallel mechanisms, and knowing which to apply comes down to a single practical rule: **syllable count**. Short adjectives — one syllable, and most two-syllable adjectives — take **inflectional endings**: *-er* for comparative, *-est* for superlative. *Tall* becomes *taller* and *tallest*. *Bright* becomes *brighter* and *brightest*. *Happy* (two syllables ending in -y) drops the -y and becomes *happier* and *happiest*. Longer adjectives — most two-syllable adjectives that don't end in -y, and all adjectives of three or more syllables — take **periphrastic forms**: *more* and *most* placed before the adjective. *Interesting* becomes *more interesting* and *most interesting*. *Beautiful* becomes *more beautiful* and *most beautiful*.
+First, the forms. A form is the shape a word takes. Short words change their ending: “loud,” “louder,” “the loudest.” Long words take a helper: “careful,” “more careful,” “the most careful.” Words with two syllables, or beats, vary: “happier,” “more famous,” and either “quieter” or “more quiet.” A dictionary helps.
 
-The logic behind this split is phonological: it would be cumbersome to say *intelligenter* or *incrediblest*. Long words resist suffixation; short words accept it naturally. Notice that the rule also prevents doubling: because *more* and *-er* are both comparative markers, using them together (*more taller*) is redundant — the grammatical equivalent of saying "the same identical" or "completely finished." One mechanism or the other; never both.
+Three of the forms are special: “good,” “better,” “best.” So are “bad,” “worse,” “worst.”
 
-The **irregular forms** are short and common enough that you need to simply memorize them. *Good/better/best*, *bad/worse/worst*, *little/less/least*, and *far/farther/farthest* (or *further/furthest*) all replace their base form entirely rather than adding to it. These irregular forms are so frequent in English that they create a false sense that comparison is more complicated than it is — in reality, the vast majority of English adjectives follow the syllable-count rule mechanically. Finally, remember that comparison implies a scope: the **comparative** explicitly or implicitly names two things (*taller than her sister*), while the **superlative** claims a ranking across a group of three or more (*the tallest player on the team*). Mixing them — calling something "the best of the two" — applies superlative logic to a comparative situation, a mismatch that careful writers avoid.
+In school writing, mark a comparison once. For more strength, say “much louder,” not “more louder.” Shakespeare did mark it twice, and some kinds of English still do.
+
+Now check the sense. Here is a worked example: “My soup is saltier than Grandma.”
+
+1. What stands on the left? “My soup.”
+2. What stands on the right? “Grandma,” a person.
+3. Did you mean that? No, you meant her soup.
+4. Mend it: “My soup is saltier than Grandma’s.” You can also write “than that of Grandma.”
+
+Readers mostly guess what you mean. In a report, they should not have to.
+
+There is a second trap: “Ana is taller than anyone in her class.” Ana is in the class herself, so the sentence includes her. Write “taller than anyone else in her class.”
+
+People differ on one point. Some say “the better of two,” and others say “the best of two.” School books often ask for “better.”
+
+Last, take a question to each advertisement you meet. “Than what? Measured how, and by whom?”

@@ -1,0 +1,216 @@
+{
+ "title": "The nervous system",
+ "intro": "You are learning how your brain, spinal cord and nerves take in news and send orders.",
+ "errors": {
+  "mixes-up-brain-parts": {
+   "means": "You may be giving the job to another part of the brain, since the names sound alike.",
+   "next": "Ask whether the job is thinking, smoothing movement or keeping you alive."
+  },
+  "thinks-the-brain-does-every-order": {
+   "means": "You may be sending every order through thinking, since the brain is often called the boss.",
+   "next": "Ask whether there is time to think."
+  },
+  "thinks-the-brain-hears-nothing-of-it": {
+   "means": "You may think the brain learns nothing of a reflex.",
+   "next": "Ask whether you feel it afterwards."
+  },
+  "thinks-signals-take-no-time": {
+   "means": "Signals may seem to arrive at once, since it feels that way.",
+   "next": "Ask why you cannot catch a falling thing at the very moment it drops."
+  },
+  "slips-in-the-numbers": {
+   "means": "A time or a distance has slipped, perhaps by multiplying where you should divide.",
+   "next": "Remember that distance is speed times time."
+  },
+  "mixes-up-in-and-out": {
+   "means": "You may be mixing up signals to the center with signals away from it, since both run in nerves.",
+   "next": "Ask whether it is news or an order."
+  },
+  "thinks-ability-is-fixed": {
+   "means": "You may have heard that a brain cannot change by practice.",
+   "next": "Compare try 1 with try 10."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "which-part-leads": {
+   "title": "Which part leads?",
+   "about": "This checks that you can name the part that takes the lead in a job."
+  },
+  "how-fast-and-which-way": {
+   "title": "How fast, which way?",
+   "about": "This checks that you can follow a signal, work with its speed and find a wrong step."
+  },
+  "seconds-on-the-road": {
+   "title": "Seconds on the road",
+   "materials": "paper, pencil, a ruler",
+   "setup": "{w}: {v} meters in one second.",
+   "say": "1. How far does it go in 0.25 seconds, the time to press a button? ({a} meters)\n2. And in 1 second, more like the time to notice a surprise and brake? ({b} meters)\n3. Draw both as lines, 1 centimeter for 1 meter. Tape sheets together if you need to.\n4. Braking adds even more distance.\n5. Name three things that make the time longer: tired, a phone, a second task.\n6. Write a street-crossing rule with your number.",
+   "watch": [
+    {
+     "see": "If your number is larger than the speed:",
+     "means": "You may have divided.",
+     "next": "Check that less than one second gives less than {v}."
+    },
+    {
+     "see": "If you wrote that a quick person needs no time:",
+     "means": "The idea of a signal on its way is missing.",
+     "next": "List the stops: eye, brain, arm."
+    },
+    {
+     "see": "If you compare your own times with other people's:",
+     "means": "The task turns into a contest.",
+     "next": "Compare try 1 and try 10 of the same person."
+    },
+    {
+     "see": "If your rule has a reason in it:",
+     "means": "Others are more likely to keep it.",
+     "next": "Tell it to someone."
+    }
+   ],
+   "safety": "This is a drawing on a table. Do no tests on a street, on a bike or in a car.",
+   "values": {
+    "a bike ride on a flat path": "A bike ride on a flat path",
+    "a car in a town, about 30 miles an hour": "A car in a town, about 30 miles an hour",
+    "a car on a highway, about 67 miles an hour": "A car on a highway, about 67 miles an hour"
+   }
+  },
+  "teach-the-other-hand": {
+   "title": "Teach your hand",
+   "materials": "paper, pencil, a clock with seconds, and for the star a mirror that stands safely by itself",
+   "setup": "The skill: {k}.",
+   "say": "1. Guess how much better try 10 will be than try 1.\n2. Try ten times, resting after the fifth. Write down {m}.\n3. Draw the results as dots and look at the line.\n4. Write three sentences: what went in, what came out and what may have changed between the cells.\n5. Try again tomorrow. Did it all stay?",
+   "watch": [
+    {
+     "see": "If try 6 is worse than try 5:",
+     "means": "You may be tired, or you tried something new.",
+     "next": "Go on and look at the whole line."
+    },
+    {
+     "see": "If nothing changes in ten tries:",
+     "means": "It needs more time, or an easier start.",
+     "next": "Make the task half as long."
+    },
+    {
+     "see": "If you write that your hand has learned:",
+     "means": "People often say so, but the hand has the same muscles as before.",
+     "next": "Add where the change is."
+    },
+    {
+     "see": "If one hand or your eyes work differently:",
+     "means": "Any new movement will do.",
+     "next": "Choose a skill that suits you, and compare only with yourself."
+    }
+   ],
+   "safety": "If you use a glass mirror, a grown-up sets it up so that it cannot fall. Stop when you are annoyed or your hand hurts.",
+   "values": {
+    "write the word lighthouse with the hand you seldom write with": "write the word “lighthouse” with the hand you seldom write with",
+    "seconds per try, and how many letters you can read": "the seconds for each try, and how many letters you can read",
+    "draw a five-pointed star while you look only at its picture in a mirror that stands on the table": "draw a five-pointed star while you look only at its picture in a mirror that stands on the table",
+    "seconds per try, and how often you leave the line": "the seconds for each try, and how often you leave the line",
+    "tap the rhythm long, short, short, long with one hand and an even beat with the other": "tap the rhythm long, short, short, long with one hand and an even beat with the other",
+    "how many rounds you get before it falls apart": "how many rounds you get before it falls apart"
+   }
+  }
+ },
+ "lines": {
+  "part": "Which part takes the lead here? Tap one. Then tap the check mark.",
+  "part.c": "It sees, feels, thinks, speaks and starts movements you choose.",
+  "part.k": "It makes movements smooth and keeps balance.",
+  "part.s": "It keeps breathing, heartbeat, swallowing and sneezing going.",
+  "part.r": "It gives the order for the quickest reflexes by itself.",
+  "part.w1": "The cerebrum does thinking and holds numbers.",
+  "part.w2": "The cerebrum starts a movement that you choose.",
+  "part.w3": "The cerebrum does seeing and remembering.",
+  "part.w4": "The cerebrum handles words and language.",
+  "part.w5": "The cerebrum handles language and thinking.",
+  "part.w6": "The cerebrum does remembering.",
+  "part.w7": "The cerebrum is where taste is noticed.",
+  "part.w8": "The cerebrum does planning.",
+  "part.w9": "The cerebellum keeps balance and makes fine corrections.",
+  "part.w10": "The cerebellum smooths a movement on the way.",
+  "part.w11": "The cerebellum keeps the timing of movements.",
+  "part.w12": "The cerebellum tunes many muscles to one another.",
+  "part.w13": "The cerebellum learns fine movements with practice.",
+  "part.w14": "The cerebellum keeps balance after a jump.",
+  "part.w15": "The cerebellum makes constant small corrections.",
+  "part.w16": "The cerebellum learns from the error.",
+  "part.w17": "The brain stem keeps breathing going while nobody thinks of it.",
+  "part.w18": "The brain stem helps set the pace of the heart, as hormones also do.",
+  "part.w19": "The brain stem steers coughing.",
+  "part.w20": "The brain stem runs the sneeze, which is a reflex.",
+  "part.w21": "The brain stem runs a swallow, with many muscles in a fixed order.",
+  "part.w22": "The brain stem narrows the pupils by reflex.",
+  "part.w23": "The brain stem adjusts blood vessels and heart.",
+  "part.w24": "The brain stem runs the blink reflex.",
+  "part.w25": "The spinal cord orders the pull before you feel the pain.",
+  "part.w26": "The spinal cord runs one of the shortest reflex paths there are.",
+  "part.w27": "The spinal cord gets you out of danger first and sends news to the brain after.",
+  "part.w28": "The spinal cord even orders the other leg to hold you.",
+  "part.w29": "The spinal cord acts too quickly for any decision.",
+  "part.w30": "The spinal cord runs the stretch reflex.",
+  "part.w31": "The spinal cord runs the pull-away reflex in the leg.",
+  "part.w32": "The spinal cord runs the pull-away reflex in the arm.",
+  "nerve.i1": "How long does it take? Tap one. Then tap the check mark.",
+  "nerve.i1.why": "The sum is 1.2 divided by 60, which is 0.02 seconds.",
+  "nerve.i2": "When does it arrive? Tap one. Then tap the check mark.",
+  "nerve.i2.why": "A slow signal is why a dull ache can come well after the first sharp sting.",
+  "nerve.i3": "Which reason fits? Tap one. Then tap the check mark.",
+  "nerve.i3.why": "One kind of thread runs many meters a second, and the other about one.",
+  "nerve.i4": "How far does it fly before you begin to move? Tap one. Then tap the check mark.",
+  "nerve.i4.why": "The sum is 20 times 0.25, which is 5 meters.",
+  "nerve.i5": "How far does it roll before braking begins? Tap one. Then tap the check mark.",
+  "nerve.i5.why": "A car rolls on while the driver notices, so never step out close in front of one.",
+  "nerve.i6": "How far does the car go in 3 seconds? Tap one. Then tap the check mark.",
+  "nerve.i6.why": "The sum is 14 times 3, which is 42 meters.",
+  "nerve.i7": "What do you notice after you have jerked back? Tap one. Then tap the check mark.",
+  "nerve.i7.why": "The news goes on up to the brain while the arm is already moving.",
+  "nerve.i8": "Which step is wrong? Tap one. Then tap the check mark.",
+  "nerve.i8.why": "The spinal cord does not wait, and the brain gets a copy.",
+  "nerve.i9": "Why is this no reflex? Tap one. Then tap the check mark.",
+  "nerve.i9.why": "A reflex runs without a decision.",
+  "nerve.i10": "Which way does it run? Tap one. Then tap the check mark.",
+  "nerve.i10.why": "News comes in toward the center, and orders go out.",
+  "nerve.i11": "What does it carry? Tap one. Then tap the check mark.",
+  "nerve.i11.why": "When its signal comes, the muscle shortens.",
+  "nerve.i12": "How does the signal get across the gap? Tap one. Then tap the check mark.",
+  "nerve.i12.why": "The first cell sets a chemical free, and the next one answers to it.",
+  "nerve.i13": "Which threads would you expect to be wrapped? Tap one. Then tap the check mark.",
+  "nerve.i13.why": "Speed matters most for quick movements.",
+  "nerve.i14": "What has changed most? Tap one. Then tap the check mark.",
+  "nerve.i14.why": "Practice makes some links between nerve cells stronger.",
+  "nerve.i15": "What did he forget? Tap one. Then tap the check mark.",
+  "nerve.i15.why": "The way is short, and most of the time passes in eye and brain.",
+  "nerve.i16": "What is the average? Tap one. Then tap the check mark.",
+  "nerve.i16.why": "The sum is 1.20, and 1.20 divided by 5 is 0.24.",
+  "nerve.i17": "Why? Tap one. Then tap the check mark.",
+  "nerve.i17.why": "Deciding takes time of its own.",
+  "nerve.i18": "What is their reason? Tap one. Then tap the check mark.",
+  "nerve.i18.why": "Hearing and starting take at least about 0.1 seconds, so the runner had guessed.",
+  "nerve.i19": "How many zeros has 86 billion? Tap one. Then tap the check mark.",
+  "nerve.i19.why": "Written out, it is 86,000,000,000.",
+  "nerve.i20": "Which half starts a wave with the right hand? Tap one. Then tap the check mark.",
+  "nerve.i20.why": "Most of the threads cross over on their way down.",
+  "nerve.i21": "Which list has the right order? Tap one. Then tap the check mark.",
+  "nerve.i21.why": "News comes in, thinking follows and the order goes out.",
+  "nerve.i22": "What do pictures of working brains show? Tap one. Then tap the check mark.",
+  "nerve.i22.why": "Not all parts work at once, but no part lies idle.",
+  "nerve.i23": "Which sense does this leave out? Tap one. Then tap the check mark.",
+  "nerve.i23.why": "There are also warmth, pain and the sense of where your limbs are.",
+  "nerve.i24": "Which sense helps you? Tap one. Then tap the check mark.",
+  "nerve.i24.why": "Sensors in muscles and joints tell where your arms are.",
+  "nerve.i25": "Where does the picture fail? Tap one. Then tap the check mark.",
+  "nerve.i25.why": "A nerve signal is passed on step by step, not as a stream in a wire.",
+  "nerve.i26": "How would you put it right? Tap one. Then tap the check mark.",
+  "nerve.i26.why": "The bones of the backbone guard the cord that runs through them.",
+  "nerve.i27": "Which part got news that did not fit? Tap one. Then tap the check mark.",
+  "nerve.i27.why": "The balance organ in the ear says turning, while the eyes say standing still.",
+  "nerve.i28": "Which step is wrong? Tap one. Then tap the check mark.",
+  "nerve.i28.why": "A practiced catch is quick too, and it is learned.",
+  "nerve.i29": "What follows for a bike ride in traffic? Tap one. Then tap the check mark.",
+  "nerve.i29.why": "Tired people react later, and often do not feel how much."
+ }
+}

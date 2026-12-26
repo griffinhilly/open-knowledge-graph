@@ -1,0 +1,207 @@
+{
+ "title": "How heat travels",
+ "intro": "You are learning the three ways heat travels, by touch, by flow and by waves, and how to slow each one.",
+ "errors": {
+  "says-conduction": {
+   "means": "You may see that two things meet, but miss that stuff flows or that there is a gap.",
+   "next": "Ask whether the warm stuff itself moves and whether there is a gap."
+  },
+  "says-convection": {
+   "means": "You may think that warm air is behind every case.",
+   "next": "Ask whether a liquid or gas is moving from the warm place to the cool one."
+  },
+  "says-radiation": {
+   "means": "You may use this word for anything that gets warm.",
+   "next": "Ask whether it would still work with cardboard in between."
+  },
+  "sends-the-cold": {
+   "means": "Cold is a lack of warmth, not a stuff that travels.",
+   "next": "Say it again, beginning with the warmer thing."
+  },
+  "blocks-another-way": {
+   "means": "You may know one trick and use it for every case.",
+   "next": "Name first how the heat travels, then what stops that."
+  },
+  "warmth-from-the-blanket": {
+   "means": "You may be going by how wool or foil feels.",
+   "next": "Ask whether a thing as cool as the room warms up when you wrap it."
+  },
+  "mixes-up-the-reason": {
+   "means": "You may have picked a reason from another case by one word.",
+   "next": "Tell the path of the energy step by step."
+  }
+ },
+ "tasks": {
+  "save-the-ice": {
+   "title": "Save the ice",
+   "materials": "three ice cubes of the same size, three small plastic cups, paper, foil or socks as named, a clock and a towel",
+   "setup": "Cup 1: ice with {w}.\nCup 2: ice with {c}.\nCup 3: bare ice.\nPut all three side by side, out of the sun.",
+   "say": "Write down your order: which cube will be gone last?\nLook every ten minutes and touch the wraps as little as you can.\nThe usual result for cup 1: {r}.\nWhich of the three ways did each wrap block?\nWhat stayed the same in all cups, and why does that matter?\nImprove the best wrap by one change and say what the change should block.",
+   "watch": [
+    {
+     "see": "If you expected the wool to melt the ice:",
+     "means": "Wool feels warm because it keeps your own heat in.",
+     "next": "Ask what the source of warmth is in cup 1."
+    },
+    {
+     "see": "If the bare ice lasts longest:",
+     "means": "Perhaps the cubes were not alike or a wrap was damp.",
+     "next": "Repeat with equal cubes and dry wraps."
+    },
+    {
+     "see": "If you named touch, flow and waves for one wrap:",
+     "means": "Now you think like an engineer.",
+     "next": "Say which of the three is still open."
+    },
+    {
+     "see": "If you compared two wraps that differ in two ways:",
+     "means": "Then you cannot tell which change did it.",
+     "next": "Change one thing only."
+    }
+   ],
+   "safety": "Take ice from the freezer with a dry cloth or a spoon, not with a wet hand, and do not hold it for long. Keep ice cubes away from small children, who can choke on them. Wipe up melt water at once. Foil edges can cut, so fold them over."
+  },
+  "trace-it-on-the-drawing": {
+   "title": "Trace the heat",
+   "materials": "paper and three colored pencils",
+   "setup": "Draw {s}.\nUse one color for touch, one for flow and one for waves.",
+   "say": "Draw every path you can find as an arrow from warmer to cooler.\nSomebody wrote on the drawing:\n“{l}”\nWhat is wrong with it?\nCheck with: {e}.\nChoose one arrow. What could you change to make it thinner?\nExplain the drawing to a partner, or aloud, without the word “cold”.",
+   "watch": [
+    {
+     "see": "If an arrow begins at the cooler thing:",
+     "means": "That would be cold on the move.",
+     "next": "Turn it round and say what the energy does."
+    },
+    {
+     "see": "If you drew flow inside wood or metal:",
+     "means": "Solids do not flow.",
+     "next": "Change its color to the one for touch."
+    },
+    {
+     "see": "If you drew only one way:",
+     "means": "A second one is often there.",
+     "next": "Check whether a warm surface faces an open space."
+    },
+    {
+     "see": "When two arrows depend on one another, such as touch first and then flow:",
+     "means": "You found a chain of steps.",
+     "next": "Number the arrows in order."
+    }
+   ],
+   "safety": "This is drawing only. Heat nothing for it.",
+   "values": {
+    "cold goes from the table into the tea": "Cold goes from the table into the tea",
+    "the heat goes only upward, since heat rises": "The heat goes only upward, since heat rises",
+    "the coat makes warmth": "The coat makes warmth",
+    "it is cold in space, so the ship cools by wind": "It is cold in space, so the ship cools by wind"
+   }
+  },
+  "which-way-does-it-travel": {
+   "title": "Which way does it travel?",
+   "about": "This checks that you can tell conduction, convection and radiation apart."
+  },
+  "block-the-right-way": {
+   "title": "Block the right way",
+   "about": "This checks that you can give the reason why something slows or speeds heat."
+  }
+ },
+ "lines": {
+  "way": "How does the heat mainly get there in this case? Tap one. Then tap the check mark.",
+  "way.c": "The things touch, and the stuff itself stays in place.",
+  "way.v": "Warm stuff flows from one place to the other.",
+  "way.r": "It crosses the gap as waves.",
+  "way.r1": "The metal stays. The shaking of its particles is passed on.",
+  "way.r2": "Skin and stone touch. The energy goes into the stone.",
+  "way.r3": "Tea to cup wall to skin, each touching the next.",
+  "way.r4": "Bricks do not flow. It is passed on inside them.",
+  "way.r5": "Skin and thermometer touch.",
+  "way.r6": "The metal passes the energy to the ice faster.",
+  "way.r7": "It runs along the solid rod.",
+  "way.r8": "Body and seat touched.",
+  "way.r9": "Sand and towel touch.",
+  "way.r10": "Phone and cloth touch.",
+  "way.r11": "Fingers and key touch. The energy goes into the key.",
+  "way.r12": "Warmed air is less dense and is pushed up.",
+  "way.r13": "Hot gas rises and carries the smoke.",
+  "way.r14": "The air itself moves.",
+  "way.r15": "The water moves and takes the dye along.",
+  "way.r16": "The water travels.",
+  "way.r17": "The fan drives warm air to the hair.",
+  "way.r18": "The warmed air rises.",
+  "way.r19": "The water moves through the pipes.",
+  "way.r20": "Air streams past and takes the energy along.",
+  "way.r21": "The warmed water is less dense and is pushed up.",
+  "way.r22": "The moved air carries it.",
+  "way.r23": "There is nearly empty space between.",
+  "way.r24": "The waves come straight from the fire to the side that faces it.",
+  "way.r25": "Warmed air would rise away from the chicks.",
+  "way.r26": "The camera catches the infrared that the body sends out.",
+  "way.r27": "Shade keeps the waves of the sun away.",
+  "way.r28": "The glow crosses the gap as light.",
+  "way.r29": "Nothing touches it and no air flows there.",
+  "way.r30": "It sends infrared up. Clouds would send some back.",
+  "way.r31": "It takes in more of the arriving waves.",
+  "way.r32": "The person throws a shadow for the waves.",
+  "way.r33": "Sunlight reaches only the open ground.",
+  "block.i1": "Why does a bottle with an empty gap in its double wall keep tea warm? Tap one. Then tap the check mark.",
+  "block.i1.why": "No particles: no touch and no flow. Only waves can cross.",
+  "block.i2": "The double wall of the bottle is shiny inside. What is that for? Tap one. Then tap the check mark.",
+  "block.i2.why": "Waves would still cross an empty gap. The shine sends most of them back.",
+  "block.i3": "What does the stopper of the bottle mainly do? Tap one. Then tap the check mark.",
+  "block.i3.why": "The open top would let warm air and steam rise out.",
+  "block.i4": "Why is a down jacket warm? Tap one. Then tap the check mark.",
+  "block.i4.why": "Still air is a poor conductor, and it cannot flow away.",
+  "block.i5": "What happens if the down gets wet and flat? Tap one. Then tap the check mark.",
+  "block.i5.why": "The trapped air did the work.",
+  "block.i6": "Two window panes stand close together, with air between. Why not far apart? Tap one. Then tap the check mark.",
+  "block.i6.why": "Circling air carries heat across by flow.",
+  "block.i7": "A thin shiny sheet is put behind a warm radiator, a little way from the wall. What for? Tap one. Then tap the check mark.",
+  "block.i7.why": "Otherwise the wall would take in the waves and pass the heat outside.",
+  "block.i8": "A sensor is to feel only the waves of a warm stove, no rising air. Where does it belong? Tap one. Then tap the check mark.",
+  "block.i8.why": "Warm air goes up, waves go in every direction.",
+  "block.i9": "Why are pan handles often made of wood or plastic? Tap one. Then tap the check mark.",
+  "block.i9.why": "They are poor conductors. At the same time in a warm room they are as warm as the rest.",
+  "block.i10": "Heat needs stuff to travel through. Which case breaks this claim? Tap one. Then tap the check mark.",
+  "block.i10.why": "Nearly nothing is between the sun and Earth.",
+  "block.i11": "Convection happens in everything that is warm. Which case breaks this claim? Tap one. Then tap the check mark.",
+  "block.i11.why": "The particles of a solid stay in place.",
+  "block.i12": "A spoon of steel and one of wood lie in the same drawer. Which is warmer? Tap one. Then tap the check mark.",
+  "block.i12.why": "Both have the temperature of the drawer. Steel takes heat from the hand faster.",
+  "block.i13": "Why does the steel spoon feel colder then? Tap one. Then tap the check mark.",
+  "block.i13.why": "Steel is the better conductor.",
+  "block.i14": "Where in a room does an old-style cooling unit do best if air is to circle? Tap one. Then tap the check mark.",
+  "block.i14.why": "Cooled air is denser and sinks, warm air goes up and is cooled in turn.",
+  "block.i15": "And a heater? Tap one. Then tap the check mark.",
+  "block.i15.why": "Warmed air rises from there through the room.",
+  "block.i16": "An ice cube is wrapped in a wool sock. What happens? Tap one. Then tap the check mark.",
+  "block.i16.why": "Wool slows heat in both directions.",
+  "block.i17": "Somebody writes: close the door, you are letting the cold in. What goes on by way of energy? Tap one. Then tap the check mark.",
+  "block.i17.why": "Cooler air does move in, but what is lost is the energy of the warm air that leaves.",
+  "block.i18": "Dye sinks in a glass that is cooled from above by ice. Why? Tap one. Then tap the check mark.",
+  "block.i18.why": "The flow also works from above, by sinking.",
+  "block.i19": "Water in a tall tube is warmed only at the top. What will the bottom do? Tap one. Then tap the check mark.",
+  "block.i19.why": "The warm water already floats on top, so nothing circles.",
+  "block.i20": "On the Moon there is no air. How can a rock there lose heat at night? Tap one. Then tap the check mark.",
+  "block.i20.why": "No air, no flow. But waves need nothing.",
+  "block.i21": "A cat seeks the patch of sunlight on the floor in a cool room. Which path warms the cat most? Tap one. Then tap the check mark.",
+  "block.i21.why": "The light passes the window and is taken in by the fur.",
+  "block.i22": "Why do glass houses for plants get warm in sunlight? Choose one reason. Tap one. Then tap the check mark.",
+  "block.i22.why": "Light comes in and warms the ground. The roof holds the warmed air.",
+  "block.i23": "Why does a clear night often get colder than a cloudy one? Tap one. Then tap the check mark.",
+  "block.i23.why": "The ground radiates on both nights.",
+  "block.i24": "Which change slows heat that goes through a solid wall? Tap one. Then tap the check mark.",
+  "block.i24.why": "The longer the path through poor conductors, the slower.",
+  "block.i25": "Which change slows heat from sunlight falling on a window? Tap one. Then tap the check mark.",
+  "block.i25.why": "The waves are stopped before they get in.",
+  "block.i26": "Your notes say: the spoon got hot because hot particles climbed up the handle. What is wrong? Tap one. Then tap the check mark.",
+  "block.i26.why": "In conduction only energy moves along.",
+  "block.i27": "Your notes say: heat rises. What would be more exact? Tap one. Then tap the check mark.",
+  "block.i27.why": "In a solid bar energy runs up, down and sideways alike.",
+  "block.i28": "You touch a metal slide in winter, then a plastic one, both outdoors all day. How do they compare? Tap one. Then tap the check mark.",
+  "block.i28.why": "The metal takes your heat faster.",
+  "block.i29": "A pot of water stands on a stove. Which ways are at work between the hot plate and the top of the water? Tap one. Then tap the check mark.",
+  "block.i29.why": "Touch through the pot, flow in the water, waves from every warm surface.",
+  "block.i30": "Which sentence is true of any two things left alone together? Tap one. Then tap the check mark.",
+  "block.i30.why": "Size does not decide. Only the two temperatures do."
+ }
+}

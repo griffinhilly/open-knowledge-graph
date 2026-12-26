@@ -1,0 +1,131 @@
+{
+ "title": "Why people disagree about right and wrong",
+ "intro": "You are learning to find where two people part. It may be the facts, a word, or what matters more.",
+ "errors": {
+  "facts-overlooked": {
+   "means": "You may think that every moral dispute is about values.",
+   "next": "Ask: is there something that they could look up, count or test?"
+  },
+  "word-overlooked": {
+   "means": "You may hear the same word and think of the same thing.",
+   "next": "Let each speaker finish the sentence “By this word I mean ...”."
+  },
+  "value-overlooked": {
+   "means": "You may hope that more facts settle every dispute.",
+   "next": "Ask: suppose they agreed on all the facts. Would they still differ?"
+  },
+  "too-quick-to-settle": {
+   "means": "You may be stopping at the first shared point.",
+   "next": "Read what each of them said would decide it."
+  },
+  "settled-overlooked": {
+   "means": "You may think that moral disputes never end.",
+   "next": "Read again. On what condition did they both agree?"
+  },
+  "news-that-does-not-bear": {
+   "means": "Any news on the subject may look important.",
+   "next": "Ask: which sentence of the two does this news make true or false?"
+  }
+ },
+ "tasks": {
+  "facts-words-or-values": {
+   "title": "Facts, words or values?",
+   "about": "This checks whether you can find where two speakers part."
+  },
+  "what-does-the-news-change": {
+   "title": "What does the news change?",
+   "about": "This checks whether you can tell what a new fact does to a dispute."
+  },
+  "three-questions-for-a-quarrel": {
+   "title": "Three questions for a quarrel",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "People disagree: {d}",
+   "say": "Write two short voices that disagree. Then ask three questions. Is there something they could find out? Do they use a word in two ways? Do they rank two good things differently?\nSome thoughts:\n{x}\nMark the main place where they part, and write the next step for it: look it up, say what the word means, or say what each would give up.\nThen write one thing on which both voices agree.",
+   "watch": [
+    {
+     "see": "If you find all three:",
+     "means": "That is usual in real disputes.",
+     "next": "Say which one would be left if the other two were settled."
+    },
+    {
+     "see": "If one voice is stupid:",
+     "means": "Then nobody learns from the talk.",
+     "next": "Give that voice the best reason you can find."
+    },
+    {
+     "see": "If you find no fact that matters:",
+     "means": "Most disputes hold one.",
+     "next": "Ask what each voice expects to happen."
+    },
+    {
+     "see": "If you know at once who is right:",
+     "means": "You may be right, and the task is still to see where they part.",
+     "next": "Write what the other one would need to see."
+    }
+   ],
+   "values": {
+    "facts: do people talk less with phones? words: what counts as using a phone? values: being free or being together?": "Facts: Do people talk less with phones?\nWords: What counts as using a phone?\nValues: Being free or being together?",
+    "facts: is the tree sick, who would use the bus? words: what is a public good? values: the tree or the time of the riders?": "Facts: Is the tree sick? Who would use the bus?\nWords: What is a public good?\nValues: The tree or the time of the riders?",
+    "facts: did she ask, who earned from it? words: what is stealing, what is sharing? values: free art or the wishes of those who made it?": "Facts: Did she ask? Who earned from it?\nWords: What is stealing? What is sharing?\nValues: Free art or the wishes of those who made it?",
+    "facts: do prizes make people try harder? words: what does best mean? values: doing well or sticking together?": "Facts: Do prizes make people try harder?\nWords: What does “best” mean?\nValues: Doing well or sticking together?"
+   }
+  },
+  "does-it-prove-that": {
+   "title": "Does it prove that?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody concludes:\n“{s}”",
+   "say": "Does the second half follow? Look for a case that breaks it. One case:\n{h}\nBe fair. What is still strong in the argument? One point:\n{g}\nWrite a more careful conclusion in one sentence.\nWith a partner, defend the first version for one minute, however hard it is.",
+   "watch": [
+    {
+     "see": "If you conclude the reverse, that there is one truth:",
+     "means": "That does not follow either.",
+     "next": "Say what the case shows and what it leaves open."
+    },
+    {
+     "see": "If your careful sentence is so careful that it says nothing:",
+     "means": "It has to rule something out.",
+     "next": "Write what would count against it."
+    },
+    {
+     "see": "If you say that it is all a matter of opinion:",
+     "means": "Some opinions may be better backed than others.",
+     "next": "Compare one that has a reason with one that has none."
+    },
+    {
+     "see": "If you say that thinkers still argue about this:",
+     "means": "They do, on both sides.",
+     "next": "Name one reason for each side."
+    }
+   ],
+   "values": {
+    "people disagreed about the shape of the earth too, and some were right": "People disagreed about the shape of the earth too, and some were right.",
+    "here the quarrels go on even among people who know all the facts; that is the harder point for whoever believes in moral truths": "Here the quarrels go on even among people who know all the facts. That is the harder point for whoever believes in moral truths.",
+    "one people keeps food for guests, another shares it at once: both may prize welcome": "One people keeps food for guests, another shares it at once: both may prize welcome.",
+    "some differences may go all the way down; one has to look": "Some differences may go all the way down. One has to look.",
+    "the baker says bread is good for you; he profits, and it may still be true": "The baker says bread is good for you; he profits, and it may still be true.",
+    "profit is a reason to look twice at his evidence": "Profit is a reason to look twice at his evidence.",
+    "whole towns have agreed on things that they later regretted": "Whole towns have agreed on things that they later regretted.",
+    "agreement after open talk, with all sides heard, counts for more than silence": "Agreement after open talk, with all sides heard, counts for more than silence."
+   }
+  }
+ },
+ "lines": {
+  "src": "Where do these two part? Tap one. Then tap the check mark.",
+  "src.f": "They want the same thing and use words alike. They differ on what is so or what would happen.",
+  "src.w": "They use the same word and mean different things by it. That is where they part.",
+  "src.w1": "They both know it was false and that he believed it. They differ on what counts as a lie.",
+  "src.v": "They see the same facts and use words alike. They rank two good things differently.",
+  "news": "Then news comes in. What follows for the dispute? Tap one. Then tap the check mark.",
+  "news.e": "Both had said what would decide it, and now they know it. Nothing else was in dispute.",
+  "news.p": "One point is now clear. But at least one of them had a further reason.",
+  "news.n": "The news tells them what both knew, or something beside the point. What they disagree about stays."
+ },
+ "words": {
+  "Both say: close the path if it harms the frogs, and leave it open if not. They differ on whether it does. NEWS: a careful count shows that it does.": "Both say: “Close the path if it harms the frogs, and leave it open if not.” They differ on whether it does. NEWS: a careful count shows that it does.",
+  "Both say: whoever wrote the note must say sorry. They differ on who did. NEWS: Leo shows that he wrote it.": "Both say: “Whoever wrote the note must say sorry.” They differ on who did. NEWS: Leo shows that he wrote it.",
+  "Both say: the rule stays only if it stops the noise. NEWS: measured for a month, the noise is just as loud.": "Both say: “The rule stays only if it stops the noise.” NEWS: measured for a month, the noise is just as loud.",
+  "Both say: it must be fair. Kim means the same for all; Leo means by need. NEWS: there are nine cakes, as both knew.": "Both say: “It must be fair.” Kim means the same for all; Leo means by need. NEWS: there are nine cakes, as both knew.",
+  "Both say: if she asks, somebody must answer. Tom puts honesty first, Eva kindness. NEWS: she will ask tomorrow.": "Both say: “If she asks, somebody must answer.” Tom puts honesty first, Eva kindness. NEWS: she will ask tomorrow.",
+  "Both say: if the bridge holds ten tons, the bus may cross; if not, it may not. They differ on what it holds. NEWS: a test shows twelve tons.": "Both say: “If the bridge holds ten tons, the bus may cross; if not, it may not.” They differ on what it holds. NEWS: a test shows twelve tons."
+ }
+}

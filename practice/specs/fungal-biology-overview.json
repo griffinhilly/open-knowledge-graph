@@ -1,0 +1,913 @@
+{
+ "topic": "fungal-biology-overview",
+ "learner": "self",
+ "understand": {
+  "own": "fungi are a kingdom of their own; they are closer relatives of animals than of plants",
+  "eat": "they feed by soaking up: they give off juices that break food down outside, then take in the small parts",
+  "body": "most are a net of fine threads (mycelium) hidden in soil or wood; the mushroom is only the part that makes spores; yeasts are single cells",
+  "wall": "their cells have a nucleus and a wall of chitin, the stuff that also stiffens insect shells",
+  "spores": "spores are single cells that travel and start new fungi; there are very many, and few succeed",
+  "roles": "they break down dead wood and leaves, live with the roots of most plants, make food and medicine, and some cause illness in plants, animals and people",
+  "safety": "nobody can tell by a rule of thumb whether a wild mushroom is poisonous"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells fungi from plants and animals by how they live"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains how fungi feed, spread and matter, and finds wrong steps"
+  },
+  "without": {
+   "claim": "transfer",
+   "does": "thinks a change through over time and checks each step"
+  },
+  "berg": {
+   "claim": "explain",
+   "does": "draws a fungus above and below the ground and explains it to a younger person"
+  }
+ },
+ "errors": {
+  "thinks-fungi-are-plants": {
+   "looks": "counts fungi among plants",
+   "suggests": "they stand still and grow from the ground",
+   "next": "ask: where does its food come from?"
+  },
+  "thinks-fungi-are-bacteria": {
+   "looks": "counts yeast or mold among bacteria",
+   "suggests": "all are small and grow on food",
+   "next": "ask: is there a nucleus?"
+  },
+  "takes-the-mushroom-for-the-whole": {
+   "looks": "takes the mushroom for the whole fungus",
+   "suggests": "it is the part one sees",
+   "next": "ask: what is an apple to an apple tree?"
+  },
+  "takes-spores-for-seeds": {
+   "looks": "takes spores for seeds",
+   "suggests": "both spread",
+   "next": "a seed has a small plant and food in it, a spore is one cell"
+  },
+  "thinks-all-fungi-harm": {
+   "looks": "thinks fungi only harm",
+   "suggests": "mold and poison come to mind first",
+   "next": "ask: what would a wood look like without them?"
+  },
+  "trusts-a-rule-of-thumb": {
+   "looks": "trusts a rule for wild mushrooms",
+   "suggests": "such rules are passed on in many places",
+   "next": "there is no such rule"
+  },
+  "slips-in-the-numbers": {
+   "looks": "gets the number wrong",
+   "suggests": "may have mixed up named and estimated kinds",
+   "next": "ask: counted or estimated?"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or a word is new",
+   "next": "say in one sentence what makes something belong to each group"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fungus-plant-or-animal",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "fungus",
+    "groups": {
+     "f": "a fungus",
+     "p": "a plant",
+     "a": "an animal"
+    },
+    "items": [
+     {
+      "t": "The yeast that makes bread rise",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The white fur on an old strawberry",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A truffle under an oak",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The shelf that grows from a dead trunk",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The orange rust on a wheat leaf",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The blue veins in some cheese",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "What makes the skin between toes itch in athlete's foot",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A puffball in a meadow",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Fine white threads under damp leaves",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "What once gave us penicillin",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The threads that bring minerals to tree roots",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The partner in a lichen that holds water",
+      "g": "f",
+      "e": {
+       "p": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Moss on a stone",
+      "g": "p",
+      "e": {
+       "f": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A fern with brown dots under its leaves",
+      "g": "p",
+      "e": {
+       "f": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A cactus",
+      "g": "p",
+      "e": {
+       "f": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Mistletoe on an apple tree",
+      "g": "p",
+      "e": {
+       "f": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A horsetail by a ditch",
+      "g": "p",
+      "e": {
+       "f": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Duckweed on a pond",
+      "g": "p",
+      "e": {
+       "f": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A Venus flytrap",
+      "g": "p",
+      "e": {
+       "f": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "An onion under the ground",
+      "g": "p",
+      "e": {
+       "f": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A pine that loses no needles in winter",
+      "g": "p",
+      "e": {
+       "f": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A carrot",
+      "g": "p",
+      "e": {
+       "f": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A white flower without green, tapping the roots of a tree through a fungus",
+      "g": "p",
+      "e": {
+       "f": "thinks-fungi-are-plants",
+       "a": "wrong-group"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A coral",
+      "g": "a",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A sponge in the sea",
+      "g": "a",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A sea anemone",
+      "g": "a",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "An earthworm",
+      "g": "a",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A barnacle on a rock",
+      "g": "a",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A flea",
+      "g": "a",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A mussel",
+      "g": "a",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A maggot in an apple",
+      "g": "a",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A sea cucumber",
+      "g": "a",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "A tapeworm",
+      "g": "a",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "A dust mite",
+      "g": "a",
+      "e": {
+       "f": "wrong-group",
+       "p": "wrong-group"
+      },
+      "w": "w34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-does-a-fungus-live",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "fun",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A mushroom stands in a dark cellar on straw.",
+      "a": "from the straw",
+      "no": {
+       "from the light": "thinks-fungi-are-plants",
+       "from the air": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You eat, then digest. A fungus does it the other way round.",
+      "a": "It digests outside itself.",
+      "no": {
+       "It takes in whole crumbs of food.": "picks-an-odd-reason",
+       "It waits for the sun.": "thinks-fungi-are-plants"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Omar: “Fungi stand still and grow from the ground, so they are plants.”",
+      "a": "They make no food.",
+      "no": {
+       "They are a kind of animal.": "picks-an-odd-reason",
+       "True, they are pale plants.": "thinks-fungi-are-plants"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Someone picks one mushroom in a wood.",
+      "a": "the net of threads",
+      "no": {
+       "nothing of it": "takes-the-mushroom-for-the-whole",
+       "a seed": "takes-spores-for-seeds"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A fungus in Oregon covers more than 2,000 acres.",
+      "a": "the threads in the soil",
+      "no": {
+       "one giant cap above the wood": "takes-the-mushroom-for-the-whole",
+       "its leaves": "thinks-fungi-are-plants"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A puffball lets out trillions of spores. The meadow is not full of puffballs.",
+      "a": "Few find a good place.",
+      "no": {
+       "Most spores are only dust.": "takes-spores-for-seeds",
+       "Most of them are eaten by cows.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A bean seed and a mushroom spore lie side by side.",
+      "a": "a small plant with food",
+      "no": {
+       "the plan for a new being": "takes-spores-for-seeds",
+       "a way to travel": "takes-spores-for-seeds"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Lena: 1 Ferns have spores. 2 Fungi have spores. 3 So ferns are fungi.",
+      "a": "step 3",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 2": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Yeast is one cell.",
+      "a": "It has a nucleus.",
+      "no": {
+       "It is useful.": "thinks-fungi-are-bacteria",
+       "It lives on sugar.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A penicillin pill stops bacteria from building their wall.",
+      "a": "No, its wall is different.",
+      "no": {
+       "Yes, all cell walls are alike.": "thinks-fungi-are-bacteria",
+       "Yes, it is for skin.": "thinks-fungi-are-bacteria"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Why are medicines against fungi harder to find than those against bacteria?",
+      "a": "Their cells are like ours.",
+      "no": {
+       "Nobody has looked for any.": "picks-an-odd-reason",
+       "Fungi have no cells at all.": "thinks-fungi-are-bacteria"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Animals eat it too, so this wild mushroom is safe.”",
+      "a": "That proves nothing for people.",
+      "no": {
+       "Deer are careful testers.": "trusts-a-rule-of-thumb",
+       "It is safe if snails like it.": "trusts-a-rule-of-thumb"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“A silver spoon turns black in poison.”",
+      "a": "It fails.",
+      "no": {
+       "It works for white ones.": "trusts-a-rule-of-thumb",
+       "It works if boiled.": "trusts-a-rule-of-thumb"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A small brother has put a piece of a garden mushroom into his mouth. He seems fine.",
+      "a": "Call Poison Help at once.",
+      "no": {
+       "Wait and see whether he feels ill.": "trusts-a-rule-of-thumb",
+       "Make him throw up.": "trusts-a-rule-of-thumb"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Leaves fall in a wood each autumn. After a thousand years they do not reach the treetops.",
+      "a": "fungi and bacteria",
+      "no": {
+       "the autumn wind": "picks-an-odd-reason",
+       "the roots of the trees": "thinks-fungi-are-plants"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Wood is very hard to break down.",
+      "a": "fungi",
+      "no": {
+       "grasses": "thinks-fungi-are-plants",
+       "birds": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A young tree in clean new soil grows badly. With a little old forest soil it grows well.",
+      "a": "root fungi",
+      "no": {
+       "green light": "thinks-fungi-are-plants",
+       "tree seeds": "takes-spores-for-seeds"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "How would you test whether it was the fungi?",
+      "a": "old soil, and old soil heated dead",
+      "no": {
+       "old soil, and no soil at all": "picks-an-odd-reason",
+       "a tall tree and a small tree": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Bread rises because yeast gives off a gas.",
+      "a": "carbon dioxide",
+      "no": {
+       "oxygen": "thinks-fungi-are-plants",
+       "nitrogen": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In 1928 Fleming found a mold in a dish with bacteria. Around it no bacteria grew.",
+      "a": "The mold makes something.",
+      "no": {
+       "The mold eats bacteria.": "picks-an-odd-reason",
+       "The dish was too dry there.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A slice of bread has one green spot of mold.",
+      "a": "Threads grow farther.",
+      "no": {
+       "The spot will move back.": "takes-the-mushroom-for-the-whole",
+       "The knife spreads the color.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "About 150,000 kinds of fungi have names. Experts estimate 2 to 4 million in all.",
+      "a": "Most have no name yet.",
+      "no": {
+       "Most are already known.": "slips-in-the-numbers",
+       "There are 4 million names.": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "150,000 are named, and suppose there are 3 million.",
+      "a": "5 of 100",
+      "no": {
+       "50 of 100": "slips-in-the-numbers",
+       "20 of 100": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Fungi store sugar as glycogen, like animals, and have chitin, like insects.",
+      "a": "They are near to animals.",
+      "no": {
+       "They are hidden plants.": "thinks-fungi-are-plants",
+       "They are very large bacteria.": "thinks-fungi-are-bacteria"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A fungus kills many frogs in some countries.",
+      "a": "Clean and dry their boots.",
+      "no": {
+       "Carry the frogs to a new pond.": "picks-an-odd-reason",
+       "Keep out of the wood by day.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A mushroom cap has thin gills below.",
+      "a": "much room for spores",
+      "no": {
+       "breathing like a fish": "picks-an-odd-reason",
+       "catching sunlight": "thinks-fungi-are-plants"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A mushroom shoots up in one night.",
+      "a": "Water fills its cells.",
+      "no": {
+       "It grows new threads all night.": "picks-an-odd-reason",
+       "It was planted full size.": "takes-spores-for-seeds"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Tariq: 1 Some molds are poisonous. 2 Blue cheese has mold. 3 So blue cheese is poisonous.",
+      "a": "step 3",
+      "no": {
+       "step 1": "thinks-all-fungi-harm",
+       "step 2": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Spores are in the air of nearly every room.",
+      "a": "Most things are too dry.",
+      "no": {
+       "The air is too thin for mold.": "picks-an-odd-reason",
+       "Rooms are too bright.": "thinks-fungi-are-plants"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A friend shows you a phone app that names mushrooms.",
+      "a": "for learning names, not eating",
+      "no": {
+       "for picking a dinner": "trusts-a-rule-of-thumb",
+       "for telling poison by color": "trusts-a-rule-of-thumb"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-wood-without-fungi",
+   "can": "without",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a wood",
+      "n": "dead wood and leaves pile up; minerals stay locked in them; most trees lose their root fungi and get less water and minerals"
+     },
+     {
+      "p": "a kitchen",
+      "n": "no bread that rises with yeast, no blue cheese, no mushrooms, no soy sauce; and no bread mold either"
+     },
+     {
+      "p": "a hospital",
+      "n": "no fungal illness; but penicillin came from a mold, and so did a medicine that helps after transplants"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "imagine {p} from which all fungi vanish overnight",
+   "ask": "write down what is different after one day, one year, a hundred years | beside each line write how sure you are: sure, likely, a guess | compare: {n} | who else could take over a part of the work? think of bacteria, insects, people | somebody says: good riddance, they only cause mold and illness; answer in three sentences, and grant what is true in it",
+   "watch": [
+    {
+     "see": "nothing has changed after one day",
+     "means": "that means you may be right",
+     "next": "next, look at the hundred years"
+    },
+    {
+     "see": "all lines are marked sure",
+     "means": "that means some are guesses all the same",
+     "next": "next, ask what you would have to measure"
+    },
+    {
+     "see": "you name only harm",
+     "means": "that means mold and poison come first to mind",
+     "next": "next, ask who takes a dead tree apart"
+    },
+    {
+     "see": "your answer grants something and then turns it",
+     "means": "that means people will listen",
+     "next": "next, read it to somebody"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "explain-the-iceberg",
+   "can": "berg",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a honey mushroom in a wood",
+      "z": "caps as wide as a hand; the threads of one can fill more than 2,000 acres of soil"
+     },
+     {
+      "f": "mold on a strawberry",
+      "z": "a gray fur a few millimeters high; the threads have gone deep into the soft fruit"
+     },
+     {
+      "f": "a shelf fungus on a beech",
+      "z": "a hard shelf as wide as a plate; the threads run through yards of wood"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the fungus: {f}",
+   "ask": "draw a line for the surface; draw above it what one sees, and below or inside what one does not see | write in: {z} | mark where it feeds, where the juices go out, where the spores leave | write four sentences for somebody of eight years; the words “threads” and “spores” must be in it | read it aloud: which question would an eight-year-old ask? answer that too | find one point in which the iceberg is a bad picture for a fungus",
+   "watch": [
+    {
+     "see": "you draw roots",
+     "means": "that means the plant picture is at work",
+     "next": "next, write: these are threads, and they feed"
+    },
+    {
+     "see": "the mushroom is the largest thing in your drawing",
+     "means": "that means it is what one sees",
+     "next": "next, make the threads ten times as wide"
+    },
+    {
+     "see": "you say: ice does not eat its water",
+     "means": "that means you have tested the picture",
+     "next": "next, find a better one"
+    },
+    {
+     "see": "someone wants to go and pick some",
+     "means": "that means a good time for the rule",
+     "next": "next, say: looking is fine, touching and tasting not"
+    }
+   ],
+   "safety": "drawing only: do not grow mold, do not open or sniff a moldy box, pick or taste no wild mushroom; if somebody has eaten one, call Poison Help at once, 1-800-222-1222, also when nothing hurts; never make them throw up; 911 if they collapse, have a seizure, have trouble breathing or cannot be woken"
+  }
+ ],
+ "left_out": {
+  "growing mold or mushrooms, tasting wild ones": "never on a card",
+  "drug names, classes of spores": "college",
+  "warming yeast in a glass": "single-celled-organisms has it"
+ },
+ "jobs": {
+  "where does it fail": "ask game: rules of thumb for mushrooms",
+  "find the error": "ask game: worked arguments",
+  "new use": "card a-wood-without-fungi"
+ },
+ "sources": [
+  "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi (opened: chitin, glycogen, more than 2,000 acres and at least 2,400 years in Oregon, puffball with trillions of spores, closer to animals)",
+  "https://openstax.org/books/microbiology/pages/5-3-fungi (opened: yeasts, hyphae, ergosterol, illnesses, penicillin)",
+  "https://en.wikipedia.org/wiki/Fungus (opened: about 148,000 kinds named by 2020; estimate 2.2 to 3.8 million; over 90 percent of plants with root fungi)",
+  "from memory: penicillin found in 1928, death cap, bread mold, athlete's foot, rust on wheat, chytrid fungus in frogs, truffles, zombie-ant fungus"
+ ],
+ "lines": {
+  "fungus": "what kind of living thing is this?",
+  "fungus.f": "it soaks up food through its cell walls and spreads by spores",
+  "fungus.p": "it makes its own food with light, or is close kin to those that do",
+  "fungus.a": "it eats other living things and has no cell walls",
+  "fungus.w1": "single cells, and still a fungus",
+  "fungus.w2": "mold: threads and spores",
+  "fungus.w3": "the spore body of a root fungus, under the ground",
+  "fungus.w4": "the threads are in the wood",
+  "fungus.w5": "a fungus that lives on the wheat",
+  "fungus.w6": "a harmless mold put in on purpose",
+  "fungus.w7": "a fungus that feeds on dead skin",
+  "fungus.w8": "full of spores",
+  "fungus.w9": "mycelium",
+  "fungus.w10": "a green mold",
+  "fungus.w11": "root fungi",
+  "fungus.w12": "the fungus; the other partner is an alga",
+  "fungus.w13": "green, makes sugar with light",
+  "fungus.w14": "it spreads by spores, and yet it is green and makes its own food",
+  "fungus.w15": "green stem, spines for leaves",
+  "fungus.w16": "green, though it takes water from the tree",
+  "fungus.w17": "makes spores and makes sugar",
+  "fungus.w18": "tiny green leaves that float",
+  "fungus.w19": "catches flies, but makes its sugar with light",
+  "fungus.w20": "a store of a green plant",
+  "fungus.w21": "green all year",
+  "fungus.w22": "a root that stores sugar from the leaves",
+  "fungus.w23": "ghost pipe: a flowering plant that has given up green",
+  "fungus.w24": "tiny animals that catch food",
+  "fungus.w25": "it strains food out of water, cell by cell",
+  "fungus.w26": "looks like a flower and eats fish",
+  "fungus.w27": "it swallows soil and leaves",
+  "fungus.w28": "a relative of crabs",
+  "fungus.w29": "six legs and a thirst for blood",
+  "fungus.w30": "it filters the water",
+  "fungus.w31": "the young of an insect",
+  "fungus.w32": "it crawls and eats mud",
+  "fungus.w33": "no mouth, but an animal that soaks up food in a gut",
+  "fungus.w34": "a tiny relative of spiders",
+  "fun.i1": "Where does its food come from?",
+  "fun.i1.why": "the threads break the straw down and soak it up",
+  "fun.i2": "What does it do first?",
+  "fun.i2.why": "juices go out, small parts come in",
+  "fun.i3": "What is the best reply?",
+  "fun.i3.why": "standing still is not what makes a plant; corals stand still too",
+  "fun.i4": "What is left in the ground?",
+  "fun.i4.why": "like an apple tree after one apple is picked",
+  "fun.i5": "What of it is so large?",
+  "fun.i5.why": "small honey-colored mushrooms show up here and there; it is thought to be at least 2,400 years old",
+  "fun.i6": "Why not?",
+  "fun.i6.why": "huge numbers make up for tiny chances",
+  "fun.i7": "Choose one.",
+  "fun.i7.why": "a spore is a single cell with hardly any store",
+  "fun.i8": "Which step is wrong?",
+  "fun.i8.why": "one shared feature is not enough; ferns are green and make their own food",
+  "fun.i9": "Why is it still not a bacterium?",
+  "fun.i9.why": "useful bacteria exist too; the nucleus decides",
+  "fun.i10": "Does it stop athlete's foot?",
+  "fun.i10.why": "walls of fungi are made of chitin; a doctor or pharmacist knows what helps",
+  "fun.i11": "Choose the best reason.",
+  "fun.i11.why": "what hits them can easily hit us; so doctors use small differences, for example in the membrane",
+  "fun.i12": "What is right?",
+  "fun.i12.why": "some animals can bear poisons that kill people",
+  "fun.i13": "What is true of this rule?",
+  "fun.i13.why": "deadly mushrooms do not blacken silver; cooking does not make them safe",
+  "fun.i14": "What is right?",
+  "fun.i14.why": "1-800-222-1222, day or night; some poisons show only after many hours, when much harm is done; 911 if he collapses, has a seizure, has trouble breathing or cannot be woken",
+  "fun.i15": "Who does most to stop that?",
+  "fun.i15.why": "they break leaves and wood down to gas, water and minerals",
+  "fun.i16": "Which living things do most of that work?",
+  "fun.i16.why": "few others can take apart the stuff that makes wood hard",
+  "fun.i17": "What may the old soil have brought?",
+  "fun.i17.why": "they pass on water and minerals and get sugar; it may also have brought minerals: a fair test would sort that out",
+  "fun.i18": "Choose the fair comparison.",
+  "fun.i18.why": "the same minerals in both, living fungi in only one",
+  "fun.i19": "Which gas is it?",
+  "fun.i19.why": "yeast takes sugar apart; it does not build it with light",
+  "fun.i20": "What was his clever thought?",
+  "fun.i20.why": "this led to penicillin; others needed over ten years to make a medicine of it",
+  "fun.i21": "Why is cutting off the spot not enough?",
+  "fun.i21.why": "you see the spores, not the net inside; soft moldy food goes into the trash whole, and nobody sniffs at it",
+  "fun.i22": "What follows?",
+  "fun.i22.why": "at most about one in thirteen has a name",
+  "fun.i23": "What share is named?",
+  "fun.i23.why": "150,000 divided by 3,000,000 is 0.05",
+  "fun.i24": "What do these facts fit with?",
+  "fun.i24.why": "comparing genes shows the same",
+  "fun.i25": "What can hikers do?",
+  "fun.i25.why": "wet mud can carry spores from pond to pond",
+  "fun.i26": "What are the gills good for?",
+  "fun.i26.why": "folds give much surface in little space",
+  "fun.i27": "How can it be so quick?",
+  "fun.i27.why": "the small button was ready below; it swells after rain",
+  "fun.i28": "Which step does not follow?",
+  "fun.i28.why": "some is not all; the mold in the cheese is a chosen, harmless one; mold on old bread is not",
+  "fun.i29": "Why does not everything go moldy?",
+  "fun.i29.why": "mold needs water; that is why airing and drying helps",
+  "fun.i30": "What is it good for?",
+  "fun.i30.why": "such apps make mistakes, and one mistake can kill"
+ }
+}

@@ -1,0 +1,835 @@
+{
+ "topic": "intro-to-sociology",
+ "learner": "self",
+ "understand": {
+  "what": "sociology = the systematic study of groups and societies, and of how people act on each other in them",
+  "pattern": "it looks for patterns that do not show in one life: what many people do, and how that differs by time, place and group",
+  "levels": "micro: a few people face to face; macro: whole societies and their institutions (school, family, law, work)",
+  "imagination": "sociological imagination (C. Wright Mills): seeing how a life and the wider society are connected",
+  "both": "structure and agency: rules and conditions shape what people do, and people can change rules and conditions; sociologists disagree on how much weight each has",
+  "evidence": "it checks claims with surveys, interviews, observation and records; a pattern among many says nothing certain about one person"
+ },
+ "can": {
+  "level": {
+   "claim": "recognize",
+   "does": "tells a question about one person from a micro and a macro question in sociology"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "checks whether the evidence supports a claim about people in groups"
+  },
+  "rule": {
+   "claim": "transfer",
+   "does": "finds an unwritten rule by watching"
+  },
+  "survey": {
+   "claim": "produce",
+   "does": "plans a small fair survey"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "names another level, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "one person, a few together, or a whole society?"
+  },
+  "person-for-pattern": {
+   "looks": "explains or asks about one person where a group is meant",
+   "suggests": "persons are easier to picture",
+   "next": "does it speak of one person or of many?"
+  },
+  "micro-macro-mix": {
+   "looks": "mixes up face to face and society-wide",
+   "suggests": "both are about groups",
+   "next": "could you watch it in one room?"
+  },
+  "one-case-is-enough": {
+   "looks": "lets one example prove or break a pattern",
+   "suggests": "one story is vivid",
+   "next": "how many cases, and how chosen?"
+  },
+  "pattern-fits-everyone": {
+   "looks": "thinks each member must fit the pattern",
+   "suggests": "an average sounds like a rule",
+   "next": "could someone be an exception?"
+  },
+  "together-means-because": {
+   "looks": "takes two things that go together for cause and effect",
+   "suggests": "they do appear together",
+   "next": "what third thing could be behind both?"
+  },
+  "society-decides-all": {
+   "looks": "leaves no room for choice",
+   "suggests": "the forces are real",
+   "next": "who did otherwise, and what changed?"
+  },
+  "only-choice-counts": {
+   "looks": "leaves no room for conditions",
+   "suggests": "choices are easy to see",
+   "next": "who had which choices?"
+  },
+  "opinion-as-finding": {
+   "looks": "takes a judgment for a finding",
+   "suggests": "it is said firmly",
+   "next": "could you count or observe it?"
+  },
+  "question-pushes": {
+   "looks": "does not notice that a question or a sample tilts the answer",
+   "suggests": "the numbers look exact",
+   "next": "who was asked, and in which words?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-wide-is-the-question",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "level",
+    "groups": {
+     "o": "about one person's mind",
+     "i": "micro sociology: a few people face to face",
+     "a": "macro sociology: a whole society"
+    },
+    "items": [
+     {
+      "t": "Why is Kim afraid of dogs?",
+      "g": "o",
+      "e": {
+       "i": "wrong-group",
+       "a": "wrong-group"
+      },
+      "w": "o1"
+     },
+     {
+      "t": "What helps Omar to remember names?",
+      "g": "o",
+      "e": {
+       "i": "wrong-group",
+       "a": "wrong-group"
+      },
+      "w": "o2"
+     },
+     {
+      "t": "Why did Lea change her mind last night?",
+      "g": "o",
+      "e": {
+       "i": "wrong-group",
+       "a": "wrong-group"
+      },
+      "w": "o3"
+     },
+     {
+      "t": "Does Ben learn better with music?",
+      "g": "o",
+      "e": {
+       "i": "wrong-group",
+       "a": "wrong-group"
+      },
+      "w": "o4"
+     },
+     {
+      "t": "What does Ruth dream about before a trip?",
+      "g": "o",
+      "e": {
+       "i": "wrong-group",
+       "a": "wrong-group"
+      },
+      "w": "o5"
+     },
+     {
+      "t": "Why does Paul get angry so fast?",
+      "g": "o",
+      "e": {
+       "i": "wrong-group",
+       "a": "wrong-group"
+      },
+      "w": "o6"
+     },
+     {
+      "t": "How long can Mia pay attention to a puzzle?",
+      "g": "o",
+      "e": {
+       "i": "wrong-group",
+       "a": "wrong-group"
+      },
+      "w": "o7"
+     },
+     {
+      "t": "Which color calms Theo down?",
+      "g": "o",
+      "e": {
+       "i": "wrong-group",
+       "a": "wrong-group"
+      },
+      "w": "o8"
+     },
+     {
+      "t": "Why can one pupil not sleep before a test?",
+      "g": "o",
+      "e": {
+       "i": "wrong-group",
+       "a": "wrong-group"
+      },
+      "w": "o9"
+     },
+     {
+      "t": "What goes through a pilot's head while landing?",
+      "g": "o",
+      "e": {
+       "i": "wrong-group",
+       "a": "wrong-group"
+      },
+      "w": "o10"
+     },
+     {
+      "t": "How do strangers in an elevator decide where to stand?",
+      "g": "i",
+      "e": {
+       "o": "person-for-pattern",
+       "a": "micro-macro-mix"
+      },
+      "w": "i1"
+     },
+     {
+      "t": "Who speaks first when four friends meet?",
+      "g": "i",
+      "e": {
+       "o": "person-for-pattern",
+       "a": "micro-macro-mix"
+      },
+      "w": "i2"
+     },
+     {
+      "t": "How does a team show a new player what is not done?",
+      "g": "i",
+      "e": {
+       "o": "person-for-pattern",
+       "a": "micro-macro-mix"
+      },
+      "w": "i3"
+     },
+     {
+      "t": "What happens at a table when somebody checks a phone?",
+      "g": "i",
+      "e": {
+       "o": "person-for-pattern",
+       "a": "micro-macro-mix"
+      },
+      "w": "i4"
+     },
+     {
+      "t": "How do a doctor and a patient end their talk?",
+      "g": "i",
+      "e": {
+       "o": "person-for-pattern",
+       "a": "micro-macro-mix"
+      },
+      "w": "i5"
+     },
+     {
+      "t": "In a park game without a referee, how is a quarrel settled?",
+      "g": "i",
+      "e": {
+       "o": "person-for-pattern",
+       "a": "micro-macro-mix"
+      },
+      "w": "i6"
+     },
+     {
+      "t": "What do people do when somebody jumps the line?",
+      "g": "i",
+      "e": {
+       "o": "person-for-pattern",
+       "a": "micro-macro-mix"
+      },
+      "w": "i7"
+     },
+     {
+      "t": "How do two shoppers pass each other in a narrow aisle?",
+      "g": "i",
+      "e": {
+       "o": "person-for-pattern",
+       "a": "micro-macro-mix"
+      },
+      "w": "i8"
+     },
+     {
+      "t": "How does a group of pupils show who is joking?",
+      "g": "i",
+      "e": {
+       "o": "person-for-pattern",
+       "a": "micro-macro-mix"
+      },
+      "w": "i9"
+     },
+     {
+      "t": "How do two chess players show each other that the game is over?",
+      "g": "i",
+      "e": {
+       "o": "person-for-pattern",
+       "a": "micro-macro-mix"
+      },
+      "w": "i10"
+     },
+     {
+      "t": "Why do people marry later today than in 1960?",
+      "g": "a",
+      "e": {
+       "o": "person-for-pattern",
+       "i": "micro-macro-mix"
+      },
+      "w": "a1"
+     },
+     {
+      "t": "How does the number of years in school differ between countries?",
+      "g": "a",
+      "e": {
+       "o": "person-for-pattern",
+       "i": "micro-macro-mix"
+      },
+      "w": "a2"
+     },
+     {
+      "t": "What happened to family size as people moved to cities?",
+      "g": "a",
+      "e": {
+       "o": "person-for-pattern",
+       "i": "micro-macro-mix"
+      },
+      "w": "a3"
+     },
+     {
+      "t": "How do laws on parental leave change who stays home?",
+      "g": "a",
+      "e": {
+       "o": "person-for-pattern",
+       "i": "micro-macro-mix"
+      },
+      "w": "a4"
+     },
+     {
+      "t": "Why do some regions lose their young people?",
+      "g": "a",
+      "e": {
+       "o": "person-for-pattern",
+       "i": "micro-macro-mix"
+      },
+      "w": "a5"
+     },
+     {
+      "t": "How has the internet changed the way a nation gets its news?",
+      "g": "a",
+      "e": {
+       "o": "person-for-pattern",
+       "i": "micro-macro-mix"
+      },
+      "w": "a6"
+     },
+     {
+      "t": "Do children of doctors become doctors more often than others?",
+      "g": "a",
+      "e": {
+       "o": "person-for-pattern",
+       "i": "micro-macro-mix"
+      },
+      "w": "a7"
+     },
+     {
+      "t": "How does the share of people living alone differ between town and country?",
+      "g": "a",
+      "e": {
+       "o": "person-for-pattern",
+       "i": "micro-macro-mix"
+      },
+      "w": "a8"
+     },
+     {
+      "t": "What changed in working life when factories came?",
+      "g": "a",
+      "e": {
+       "o": "person-for-pattern",
+       "i": "micro-macro-mix"
+      },
+      "w": "a9"
+     },
+     {
+      "t": "How has the share of farmers in the country changed in a hundred years?",
+      "g": "a",
+      "e": {
+       "o": "person-for-pattern",
+       "i": "micro-macro-mix"
+      },
+      "w": "a10"
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-the-claim-supported",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In the United States the median age at first marriage for men was 22.8 in 1960 and 30.5 in 2026.",
+      "a": "What changed between then and now?",
+      "no": {
+       "Which man waited the longest?": "person-for-pattern",
+       "At what age should a man get married?": "opinion-as-finding"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“My uncle married at 19, so people do not marry later today.”",
+      "a": "One case cannot undo a pattern.",
+      "no": {
+       "The uncle is a bad example of a person.": "goes-beyond-the-text",
+       "Nothing, for one true case is enough.": "one-case-is-enough"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“People marry at 30 on average. So Jo will marry at about 30.”",
+      "a": "A pattern does not fix one person's life.",
+      "no": {
+       "Jo must be younger than 30.": "goes-beyond-the-text",
+       "Nothing, for the average holds for each person.": "pattern-fits-everyone"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Towns with more ice cream shops have more swimming accidents.",
+      "a": "Hot places have more of both.",
+      "no": {
+       "Ice cream makes people swim badly.": "together-means-because",
+       "Accidents make people want ice cream.": "together-means-because"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Pupils who eat breakfast have better grades. A headline: “Breakfast makes you clever.”",
+      "a": "proof that breakfast is the cause",
+      "no": {
+       "proof that the pupils eat": "goes-beyond-the-text",
+       "a picture of a really good breakfast": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Everybody chooses freely, so conditions do not matter.” In one village the only school closed, and most pupils stopped at 14.",
+      "a": "What is offered shapes what people choose.",
+      "no": {
+       "The pupils there were lazy.": "only-choice-counts",
+       "Nobody there wanted to learn.": "only-choice-counts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Society decides everything we do.” In a town where nobody recycled, five neighbors began, and now most do.",
+      "a": "People can change what is usual.",
+      "no": {
+       "The five were not part of the town.": "society-decides-all",
+       "Towns never influence anybody at all.": "only-choice-counts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A survey asks: “Don't you agree that the wonderful old park must be saved?” 90 percent say yes.",
+      "a": "The question pushes toward yes.",
+      "no": {
+       "90 percent is too few.": "question-pushes",
+       "Parks cannot be studied.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A survey on bus service is taken at a parking garage.",
+      "a": "Bus riders are hardly asked.",
+      "no": {
+       "Drivers always lie in surveys.": "goes-beyond-the-text",
+       "Garages are too loud.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "50 pupils out of 1,000 are drawn by lot and asked. A friend asks 200 fans at a game.",
+      "a": "the 50 drawn by lot",
+      "no": {
+       "the 200 fans, for there are more": "question-pushes",
+       "both tell exactly the same": "question-pushes"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Cities are ugly.”",
+      "a": "It is a judgment, not something checked.",
+      "no": {
+       "Cities are too large to be studied.": "goes-beyond-the-text",
+       "It would have to say towns.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Sociology is common sense with long words.”",
+      "a": "It tests common sense, and sometimes it fails.",
+      "no": {
+       "Yes, everybody knows all of it already.": "opinion-as-finding",
+       "No, it never studies everyday things.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A sociologist holds strong views on taxes and publishes a study on taxes.",
+      "a": "the data and the method",
+      "no": {
+       "only the name of the party": "opinion-as-finding",
+       "nothing, for views spoil every study": "opinion-as-finding"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In an empty bus a stranger sits down right next to Sam. Sam feels odd.",
+      "a": "an unwritten rule, a norm",
+      "no": {
+       "a written law about buses": "goes-beyond-the-text",
+       "an illness that Sam has": "person-for-pattern"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A school has two groups that never mix at lunch.",
+      "a": "Bus times put them at different tables early on.",
+      "no": {
+       "Lena is shy by nature.": "person-for-pattern",
+       "Each of them had a bad day.": "person-for-pattern"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In one country new fathers take long leave, in the next hardly any do.",
+      "a": "at laws, pay and customs",
+      "no": {
+       "at the hobbies of single fathers": "person-for-pattern",
+       "at the babies' names": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A student watches a playground for one hour on one rainy day and writes a rule for all children.",
+      "a": "one place, one hour, odd weather",
+      "no": {
+       "watching is never allowed": "goes-beyond-the-text",
+       "children have no rules": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A company that sells beds pays for a study: new beds make happy families.",
+      "a": "look closely at how it was done",
+      "no": {
+       "believe it, for it is a real study": "question-pushes",
+       "throw it away unread": "question-pushes"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“The government wants us to buy more cars.”",
+      "a": "who exactly does what",
+      "no": {
+       "how fast the new cars are": "goes-beyond-the-text",
+       "whether cars are good": "opinion-as-finding"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a study, people say that they always wash their hands. A counter at the washroom shows that two of three do.",
+      "a": "What people say and do can differ.",
+      "no": {
+       "Everybody in the study lied on purpose.": "goes-beyond-the-text",
+       "Counters are always wrong.": "question-pushes"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Your question: “How does it feel to be new in a town?”",
+      "a": "long talks with some newcomers",
+      "no": {
+       "a count of moving vans": "wrong-group",
+       "a map of all houses": "wrong-group"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Your question: “Do more people live alone than fifty years ago?”",
+      "a": "census numbers from both times",
+      "no": {
+       "one long talk with an old neighbor": "one-case-is-enough",
+       "a day in one apartment house": "one-case-is-enough"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Jobs were lost all over a region when mines closed. Mr. Ray, out of work, says: “It is all my own fault.”",
+      "a": "His trouble is part of a wider change.",
+      "no": {
+       "He should not feel anything.": "goes-beyond-the-text",
+       "He could have kept the mine open.": "only-choice-counts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“In our town girls do better at school, so every girl does better than every boy.”",
+      "a": "“every”",
+      "no": {
+       "“school”": "goes-beyond-the-text",
+       "“our town”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A researcher wants to publish what pupils told in private, with their names.",
+      "a": "They were promised privacy and could be hurt.",
+      "no": {
+       "Names make a text too long.": "goes-beyond-the-text",
+       "Pupils never tell the truth.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two sociologists look at one school. One counts grades by district, one sits in a class for weeks.",
+      "a": "the pattern and how it comes about",
+      "no": {
+       "the same thing twice": "micro-macro-mix",
+       "two results, of which one must be false": "micro-macro-mix"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "watch-an-unwritten-rule",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a line at a counter",
+      "start": "how large is the gap between people?"
+     },
+     {
+      "place": "a bus or a waiting room",
+      "start": "which seats fill first?"
+     },
+     {
+      "place": "a stairway or a hall",
+      "start": "who gives way?"
+     },
+     {
+      "place": "a crowd scene in a film",
+      "start": "who may speak loudly?"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a watch",
+   "setup": "watch {place} for ten minutes; nobody told you the rule in writing",
+   "ask": "write what people do, not why: how close, who first, how long, how loud | mark what nearly everyone does: this may be a norm | did somebody break it? what did the others do? | guess what the norm is good for; one start: {start} | write how a visitor from far away could learn it | what would you have to see to drop your guess?",
+   "watch": [
+    {
+     "see": "you write what people think",
+     "means": "thoughts cannot be seen",
+     "next": "write hands, steps, looks, words"
+    },
+    {
+     "see": "you explain by one person's character",
+     "means": "that is close at hand",
+     "next": "would another person do it there too?"
+    },
+    {
+     "see": "nothing seems to happen",
+     "means": "norms look like nothing",
+     "next": "imagine that somebody did the opposite"
+    }
+   ],
+   "safety": "watch only from places where you may be anyway; take no names, photos or recordings; do not break the rule to test it"
+  },
+  {
+   "id": "a-small-survey",
+   "can": "survey",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "how pupils get to school, and why that way",
+      "bad": "Don't you think buses are too slow?"
+     },
+     {
+      "q": "how long people wait before they answer a message",
+      "bad": "Do you also hate slow answers?"
+     },
+     {
+      "q": "what people do in the first ten minutes at home",
+      "bad": "Do you do something useful at once?"
+     },
+     {
+      "q": "which games are played in the breaks",
+      "bad": "Soccer is the most popular game, isn't it?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "you want to know: {q}",
+   "ask": "write the group you want to know about | write how you would choose 20 of them so that all have a like chance | write three questions; none may push toward an answer; for example, not: “{bad}” | write the answers that people can tick, with a place for “something else” | write what you expect, before you ask | which result would prove you wrong? | asking real people is extra; try it on people you know, and only if they like",
+   "watch": [
+    {
+     "see": "you ask your friends only",
+     "means": "they are easy to reach",
+     "next": "then it is a survey about your friends; say so"
+    },
+    {
+     "see": "a question holds two questions",
+     "means": "it saves space",
+     "next": "split it at the word and"
+    },
+    {
+     "see": "every answer would fit your guess",
+     "means": "then the survey cannot teach you anything",
+     "next": "write one result that would surprise you"
+    }
+   ],
+   "safety": "ask nothing about money, health, faith or family; write no names; do not stop strangers"
+  }
+ ],
+ "jobs": {
+  "definition or rule": "how-wide-is-the-question",
+  "counterexample": "is-the-claim-supported",
+  "find the error": "is-the-claim-supported",
+  "new use": "watch-an-unwritten-rule",
+  "makes something": "a-small-survey"
+ },
+ "left_out": {
+  "suicide statistics (Durkheim)": "taken off the page for this age; the age at marriage shows the same idea",
+  "theory schools": "next pages",
+  "which policy is right": "values; not scored",
+  "the learner's own family, income or faith": "never asked for"
+ },
+ "sources": [
+  "https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology",
+  "https://datahub.io/core/us-age-at-first-marriage"
+ ],
+ "lines": {
+  "level": "what kind of question is it?",
+  "level.o": "about one person's mind",
+  "level.i": "micro sociology: a few people face to face",
+  "level.a": "macro sociology: a whole society",
+  "level.o1": "one person and one fear",
+  "level.o2": "how one memory works",
+  "level.o3": "one decision in one head",
+  "level.o4": "one learner is tested",
+  "level.o5": "what goes on in one person",
+  "level.o6": "one person's temper",
+  "level.o7": "one person's attention",
+  "level.o8": "one person's feeling",
+  "level.i1": "a few people, one small room",
+  "level.i2": "turns among friends can be watched",
+  "level.i3": "a rule is passed on face to face",
+  "level.i4": "one act and the answers to it",
+  "level.i5": "two people, one situation",
+  "level.i6": "rules made on the spot",
+  "level.i7": "glances and words in one line",
+  "level.i8": "small signs between two people",
+  "level.i9": "signs that only work face to face",
+  "level.a1": "a change across a country and many years",
+  "level.a2": "whole countries are compared",
+  "level.a3": "a long change in many places",
+  "level.a4": "an institution and a whole population",
+  "level.a5": "movement of thousands",
+  "level.a6": "a whole nation's habits",
+  "level.a7": "a pattern across generations",
+  "level.a8": "shares in large populations",
+  "level.a9": "a new institution changed a society",
+  "claim.i1": "which question would a sociologist ask?",
+  "claim.i1.why": "a change for millions calls for causes such as school, work, housing and customs",
+  "claim.i2": "what is wrong?",
+  "claim.i2.why": "a median is about the middle of many",
+  "claim.i3": "what is wrong?",
+  "claim.i3.why": "some marry at 20, some at 60, many never",
+  "claim.i4": "what is the best explanation?",
+  "claim.i4.why": "a third thing can be behind two others",
+  "claim.i5": "what is missing?",
+  "claim.i5.why": "calm mornings, sleep or money may lie behind both",
+  "claim.i6": "what does the case show?",
+  "claim.i6.why": "the same pupils with a school nearby might have gone on",
+  "claim.i7": "what does the case show?",
+  "claim.i7.why": "structure and agency work on each other",
+  "claim.i8": "what is the trouble?",
+  "claim.i8.why": "ask instead: what should happen to the park? and offer several answers",
+  "claim.i9": "what is the trouble?",
+  "claim.i9.why": "who is asked decides what you can find out",
+  "claim.i10": "which group tells more about the whole school?",
+  "claim.i10.why": "a fair draw beats a large crowd of one kind",
+  "claim.i11": "why is this not yet a finding of sociology?",
+  "claim.i11.why": "you could study how many people move away, or what they say about their city",
+  "claim.i12": "which answer fits?",
+  "claim.i12.why": "“birds of a feather flock together” and “opposites attract” cannot both be the rule",
+  "claim.i13": "what should readers check?",
+  "claim.i13.why": "everybody has views; open methods let others check",
+  "claim.i14": "what does the feeling point to?",
+  "claim.i14.why": "you notice many norms only when they are broken",
+  "claim.i15": "which explanation is a sociological one?",
+  "claim.i15.why": "it looks at a condition that touches many",
+  "claim.i16": "where would a sociologist look first?",
+  "claim.i16.why": "millions of fathers do not differ by chance along a border",
+  "claim.i17": "what is weak?",
+  "claim.i17.why": "more places and times would show what is usual",
+  "claim.i18": "what should you do?",
+  "claim.i18.why": "money is a reason to check, not yet a proof of error",
+  "claim.i19": "what does a sociologist miss in this sentence?",
+  "claim.i19.why": "“the government”, “society” and “the media” are many people and offices; name them",
+  "claim.i20": "what does this show?",
+  "claim.i20.why": "so good studies often use two methods",
+  "claim.i21": "which method fits best?",
+  "claim.i21.why": "feelings and stories need words; counts answer how many",
+  "claim.i22": "which method fits best?",
+  "claim.i22.why": "how many, across a country and over time, needs counts",
+  "claim.i23": "what would the sociological imagination add?",
+  "claim.i23.why": "C. Wright Mills called this the link between private troubles and public issues",
+  "claim.i24": "which word is wrong?",
+  "claim.i24.why": "two groups can differ on average and still overlap widely",
+  "claim.i25": "what stands against it?",
+  "claim.i25.why": "studies of people need consent and care",
+  "claim.i26": "what do they give together?",
+  "claim.i26.why": "macro and micro fit together",
+  "level.o9": "One pupil and one sleepless night",
+  "level.o10": "It asks what goes on in one mind",
+  "level.i10": "Small signs between two players",
+  "level.a10": "A whole population over a long time"
+ }
+}

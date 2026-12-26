@@ -9,7 +9,7 @@
    - `features` exposes the confounds that the property tests balance.
    Design rules and their evidence: practice/research/*.md (no yes/no items, no printed text needed). */
 (function (root, make) {
-  if (typeof module === 'object' && module.exports) { module.exports = make(); require('./numbers.js')(module.exports); require('./drawings.js')(module.exports); require('./charts.js')(module.exports); } else root.PG = make();
+  if (typeof module === 'object' && module.exports) { module.exports = make(); require('./numbers.js')(module.exports); require('./drawings.js')(module.exports); require('./charts.js')(module.exports); for (const f of ['algebra', 'equations', 'figures', 'geometry']) require(`./${f}.js`)(module.exports); } else root.PG = make();
 })(typeof self !== 'undefined' ? self : this, function () {
   function rng(seed) { // mulberry32
     let a = seed >>> 0;

@@ -24,47 +24,83 @@ status: validated
 # Developing a Thesis Statement
 
 ## Core Idea
-A thesis statement is a single, arguable claim that announces the central position of an essay and forecasts how the essay will support it. A strong thesis is specific (not a vague statement of fact), debatable (reasonable people could disagree), and scoped to what the essay can actually demonstrate. The difference between a weak thesis ('Social media has effects on teenagers') and a strong one ('Algorithmic recommendation systems on short-form video platforms intensify adolescent social comparison by rewarding appearance-based content') lies in specificity and intellectual commitment.
+A thesis is one sentence that says what your text will show.
+It is not a topic, such as “dogs.” It is not a fact to look up, such as “Dogs have four legs.”
+It needs reasons, as in “A dog in the office makes people talk to each other.”
+Test it: Could a fair person say no? Can you say “because”? Do your notes cover every word?
+Your thesis may change while you write.
 
 ## How It's Best Learned
-Start from a broad topic, ask 'So what? Why does this matter? What do I actually claim about it?' to narrow toward a position. Practice the stress test: can a reasonable reader disagree with this statement? If not, it's probably a fact, not a thesis.
+1. Write your topic in one word.
+2. Ask it five questions.
+3. Answer the most interesting one in a sentence.
+4. Add “because” and two reasons.
+5. Write what somebody would say against it.
+6. Touch each word and ask whether a note covers it. Cut what has none.
+
+If you are stuck, begin with “People think that ..., but ...”
+You can do this alone. A partner can try to say no to your sentence.
 
 ## Common Misconceptions
-- A thesis must appear in the first sentence of the essay; it typically belongs at the end of the introduction after context is established.
-- Changing your thesis during drafting means you failed; revision of the thesis as understanding deepens is normal and productive.
+- “My topic is my thesis.” A topic says nothing yet.
+- “A wide thesis is a strong one.” It is only harder to show.
+- The thesis need not be the first sentence. In school essays it often stands at the end of the first paragraph, and other texts put it elsewhere.
+- “If my thesis changes, I have failed.” You have learned something while writing.
+- “Every text must pick a quarrel.” A text that explains also has one sentence that says what it will show.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is the strongest thesis statement?"
+- question: "Which sentence is a thesis?"
   type: multiple-choice
   options:
-    - "Social media is popular among teenagers."
-    - "Social media has both positive and negative effects on teenagers."
-    - "TikTok's recommendation algorithm intensifies anxiety in adolescent girls by continuously surfacing appearance-comparison content."
-    - "This essay will discuss how social media affects mental health."
+    - "The history of the umbrella from early times"
+    - "Umbrellas were known in ancient China."
+    - "The umbrella made city streets less friendly."
+    - "In this essay I will write about umbrellas."
   answer: 2
-  explanation: "Option A is a fact — it cannot be argued against. Option B is a both-sides non-position that commits to nothing and therefore cannot be developed into a focused argument. Option D announces a topic rather than staking a claim. Option C is specific (identifies a platform and mechanism), arguable (reasonable people could dispute the causal claim), and scoped to what an essay could actually demonstrate with evidence."
+  explanation: "A fair person could say no, and it needs reasons. The others are a topic, a fact and a plan."
 
-- question: "A thesis statement should typically appear in the first sentence of an essay to immediately orient the reader."
+- question: "A thesis may change while you write."
   type: true-false
-  answer: false
-  explanation: "This is a persistent misconception, often reinforced by formulaic instruction. In academic writing, the thesis typically appears at the end of the introduction — after the writer has established context, defined key terms, and given the reader the background needed to understand why the claim matters. Opening cold with a thesis often leaves the reader without the context to evaluate it."
+  answer: true
+  explanation: "Your notes may lead you somewhere else. Then change the thesis and the beginning, so that they fit the text."
 
-- question: "What does it mean for a thesis to be 'debatable,' and why is this a requirement rather than just a preference?"
+- question: "Somebody writes: “All teenagers spend too much time alone.” Their notes are a survey of 20 classmates. What is wrong, and how would you mend it?"
   type: short-answer
-  answer: "A debatable thesis is one that a reasonable, informed person could disagree with — it staking a position rather than stating a widely accepted fact. This is a requirement because an essay's purpose is to argue: to provide evidence and reasoning that persuades a reader who does not already accept the claim. If there is nothing to argue (e.g., 'climate change is caused by greenhouse gases'), the essay has no rhetorical function."
-  explanation: "The test for debatability is: can a reasonable reader say 'I don't think so, and here's why'? If not, the statement is a fact, a definition, or a tautology — none of which benefit from argumentative support. A strong thesis generates the essay's entire structure: each body paragraph exists to address a reason a skeptical reader might not yet accept the claim."
+  answer: "“All teenagers” is far wider than 20 classmates, and “too much” needs a measure. For example: “In our class, those who have a long way home spend most afternoons alone.”"
+  explanation: "Touch each word and ask for the note that covers it."
 ```
 
 ## Explainer
 
-You have already learned how to build a coherent paragraph — a central idea supported by evidence and explanation. A thesis statement is the same logic scaled up to the whole essay: it is the one sentence that the entire essay exists to support. Everything else — the introduction's context-setting, each body paragraph's evidence, the conclusion's synthesis — serves the thesis.
+Somebody asks: “What is your essay about?” “Bikes.” “And what do you say about them?” Silence. A **thesis**, one sentence that says what your text will show, fills that gap.
 
-The most common failure mode for thesis statements is mistaking a topic for a claim. "The effects of social media on teenagers" is a topic. "Social media intensifies adolescent anxiety by designing for compulsive comparison" is a thesis. The difference is commitment: a thesis takes a position that can be argued for and against. This is why debatability is not optional — an essay that merely describes or reports has no argumentative shape. Ask yourself: could a reasonable, informed person read my thesis and say, "I'm not sure I agree with that"? If not, sharpen the claim.
+**Topic, fact, claim**
 
-Specificity and scope are the other two dimensions of a strong thesis. Specificity means naming the precise mechanism or relationship you are claiming, not gesturing at a general area. "Social media affects mental health" is imprecise — which platform, which users, what mechanism, what aspect of mental health? The more specific you are, the more focused and manageable the supporting argument becomes. Scope means the claim must fit what the essay can actually demonstrate — a 1,000-word essay cannot prove a sweeping historical generalization, but it can examine a particular mechanism in a particular context.
+- A topic: “bikes.”
+- A fact: “A bike has two wheels.”
+- A claim, which needs reasons: “A bike makes a small town larger.”
 
-A useful clarification about placement: the thesis belongs at the end of the introduction, not the opening sentence. The introduction's job is to build context — background, stakes, the problem or question the essay addresses — so that by the time the reader reaches the thesis, they understand why it matters. Placing the thesis in the very first sentence often means the reader lacks the context to evaluate it.
+**Three tests.** Could a fair person say no? Can you say “because”? Which note covers each word?
 
-Finally, resist the idea that your thesis must be final before you start drafting. Many writers discover what they actually believe by writing. It is normal — and productive — to revise your thesis midway through drafting when you realize the evidence points somewhere slightly different than you expected. The draft thesis is a working hypothesis; the final thesis reflects what you actually argued.
+**A worked example**
+
+1. The topic: the school yard.
+2. The question: why does nobody use the back half?
+3. A first answer: “The yard is badly planned.” This is too broad. What is “badly”?
+4. The notes: eleven of fifteen people said that there is no place to sit there. The benches all stand in front.
+5. A second answer: “The back half is empty because all the benches stand in front.”
+6. Test 1: somebody could say that it is the wind.
+7. Test 2: the reasons are the count and the benches.
+8. Test 3: each word has a note.
+
+What would speak against it? The back half staying empty after benches had been put there.
+
+**Wide and narrow.** A narrow thesis that you can show beats a wide one that you cannot.
+
+**Not every thesis is a quarrel.** Purdue University’s writing pages name three kinds of papers. They argue, explain or take something apart. Each has a sentence that says what will be shown.
+
+**Place.** In school essays it often ends the first paragraph, so that the reader knows the question first.
+
+**It may change.** When your notes say something else, follow the notes and change the sentence.

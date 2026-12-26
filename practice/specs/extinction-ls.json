@@ -1,0 +1,911 @@
+{
+ "topic": "extinction-ls",
+ "learner": "self",
+ "understand": {
+  "end": "a kind is extinct when its last member has died; gone from one place only is not extinct",
+  "usual": "nearly all kinds that ever lived are gone (estimates: more than 99 in 100); a kind often lasts about 1 to 10 million years",
+  "why": "a kind dies out when more die than are born, for long enough: the place changes faster than the group can change, a new enemy or illness comes, or there are too few left",
+  "mass": "in a mass extinction at least about three quarters of all kinds vanish in a short time, short for the Earth; five are known in the last 540 million years",
+  "now": "today people cause most losses: land use, hunting and fishing, brought-in animals and plants, pollution, a warming climate; kinds are vanishing far faster than usual",
+  "back": "some kinds have come back from a few animals, because people stopped the cause and helped"
+ },
+ "can": {
+  "state": {
+   "claim": "recognize",
+   "does": "tells extinct, gone from one place, and rare but alive"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why kinds end, reads the numbers and finds the wrong step"
+  },
+  "case": {
+   "claim": "transfer",
+   "does": "sorts several causes of one loss and says which one people could have stopped"
+  },
+  "save": {
+   "claim": "transfer",
+   "does": "makes a rescue plan that begins with the cause and argues about the cost"
+  }
+ },
+ "errors": {
+  "takes-local-for-global": {
+   "looks": "calls a kind extinct that is only gone from one place",
+   "suggests": "may think of its own country",
+   "next": "ask: does one still live anywhere?"
+  },
+  "thinks-rare-is-extinct": {
+   "looks": "calls a rare kind extinct",
+   "suggests": "both sound final",
+   "next": "ask: is one still alive?"
+  },
+  "thinks-it-can-come-back": {
+   "looks": "thinks that a lost kind can come again by itself",
+   "suggests": "similar shapes have come again",
+   "next": "similar is not the same kind"
+  },
+  "blames-only-people": {
+   "looks": "gives people as the cause of every extinction",
+   "suggests": "hears mostly of today",
+   "next": "ask: were there people then?"
+  },
+  "thinks-it-is-always-sudden": {
+   "looks": "expects a disaster in every case",
+   "suggests": "the asteroid is the famous story",
+   "next": "ask: how many years did it take?"
+  },
+  "thinks-animals-adapt-at-will": {
+   "looks": "says that they could simply have adapted",
+   "suggests": "uses adapt as in daily talk",
+   "next": "ask: were there already some that fitted, and time for many generations?"
+  },
+  "thinks-lost-kinds-were-bad": {
+   "looks": "says that lost kinds were weak or badly made",
+   "suggests": "winners write the story",
+   "next": "ask: how long had they lived before that?"
+  },
+  "slips-in-the-numbers": {
+   "looks": "takes the wrong number or the wrong sum",
+   "suggests": "may have read too fast",
+   "next": "write down what is asked before you calculate"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or a word is new",
+   "next": "say in one sentence what makes something belong to each group"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "gone-gone-here-or-still-there",
+   "can": "state",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "state",
+    "groups": {
+     "x": "extinct: none is alive",
+     "h": "gone here, alive elsewhere",
+     "r": "alive there, though few"
+    },
+    "items": [
+     {
+      "t": "The dodo of Mauritius was last seen in the 1600s.",
+      "g": "x",
+      "e": {
+       "h": "wrong-group",
+       "r": "thinks-rare-is-extinct"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The last passenger pigeon died in a zoo in 1914.",
+      "g": "x",
+      "e": {
+       "h": "wrong-group",
+       "r": "thinks-rare-is-extinct"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Trilobites lived in the sea long before the dinosaurs.",
+      "g": "x",
+      "e": {
+       "h": "wrong-group",
+       "r": "thinks-rare-is-extinct"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The great auk, a sea bird, was hunted until the 1840s.",
+      "g": "x",
+      "e": {
+       "h": "wrong-group",
+       "r": "thinks-rare-is-extinct"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Woolly mammoths were last alive some 4,000 years ago.",
+      "g": "x",
+      "e": {
+       "h": "wrong-group",
+       "r": "thinks-rare-is-extinct"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "T. rex vanished 66 million years ago.",
+      "g": "x",
+      "e": {
+       "h": "wrong-group",
+       "r": "thinks-rare-is-extinct"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A snail lived on one island. The last one died in a lab.",
+      "g": "x",
+      "e": {
+       "h": "wrong-group",
+       "r": "thinks-rare-is-extinct"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Steller's sea cow was gone 27 years after sailors wrote about it.",
+      "g": "x",
+      "e": {
+       "h": "wrong-group",
+       "r": "thinks-rare-is-extinct"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A frog lived only in one lake. The lake is gone, and none is kept anywhere.",
+      "g": "x",
+      "e": {
+       "h": "wrong-group",
+       "r": "thinks-rare-is-extinct"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A huge flightless bird, the moa, was eaten by the first settlers of New Zealand.",
+      "g": "x",
+      "e": {
+       "h": "wrong-group",
+       "r": "thinks-rare-is-extinct"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Saber-toothed cats of the ice age left bones, but no living ones.",
+      "g": "x",
+      "e": {
+       "h": "wrong-group",
+       "r": "thinks-rare-is-extinct"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Wolves were killed off in Britain but live in Poland.",
+      "g": "h",
+      "e": {
+       "x": "takes-local-for-global",
+       "r": "wrong-group"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Lions once lived in Greece. Today they live in Africa and India.",
+      "g": "h",
+      "e": {
+       "x": "takes-local-for-global",
+       "r": "wrong-group"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A butterfly has left one valley but flies in the next.",
+      "g": "h",
+      "e": {
+       "x": "takes-local-for-global",
+       "r": "wrong-group"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Elk vanished from one state and are common in another.",
+      "g": "h",
+      "e": {
+       "x": "takes-local-for-global",
+       "r": "wrong-group"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "No beaver was left in one country. Its neighbors still had some.",
+      "g": "h",
+      "e": {
+       "x": "takes-local-for-global",
+       "r": "wrong-group"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The fish no longer lives in this river, but in three others.",
+      "g": "h",
+      "e": {
+       "x": "takes-local-for-global",
+       "r": "wrong-group"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Wild horses are gone from one plain and roam on another.",
+      "g": "h",
+      "e": {
+       "x": "takes-local-for-global",
+       "r": "wrong-group"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Oysters have died out in one bay and grow in the next.",
+      "g": "h",
+      "e": {
+       "x": "takes-local-for-global",
+       "r": "wrong-group"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The last owl of our island has died. The mainland has many.",
+      "g": "h",
+      "e": {
+       "x": "takes-local-for-global",
+       "r": "wrong-group"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Brown bears no longer live in one mountain range, but live in Alaska.",
+      "g": "h",
+      "e": {
+       "x": "takes-local-for-global",
+       "r": "wrong-group"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "An orchid is gone from one meadow and blooms in twenty others.",
+      "g": "h",
+      "e": {
+       "x": "takes-local-for-global",
+       "r": "wrong-group"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "About 30 birds of this kind are left, all in one forest.",
+      "g": "r",
+      "e": {
+       "x": "thinks-rare-is-extinct",
+       "h": "wrong-group"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "This lake has the last 200 fish of its kind.",
+      "g": "r",
+      "e": {
+       "x": "thinks-rare-is-extinct",
+       "h": "wrong-group"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Fewer than 100 of these rhinos live in one park.",
+      "g": "r",
+      "e": {
+       "x": "thinks-rare-is-extinct",
+       "h": "wrong-group"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "One valley has the last 50 trees of this kind.",
+      "g": "r",
+      "e": {
+       "x": "thinks-rare-is-extinct",
+       "h": "wrong-group"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "In 1982 only 22 condors flew over California.",
+      "g": "r",
+      "e": {
+       "x": "thinks-rare-is-extinct",
+       "h": "wrong-group"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A frog was thought lost, then nine were found in its old stream.",
+      "g": "r",
+      "e": {
+       "x": "thinks-rare-is-extinct",
+       "h": "wrong-group"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A group of fish was known only from fossils. In 1938 one was caught alive.",
+      "g": "r",
+      "e": {
+       "x": "thinks-rare-is-extinct",
+       "h": "wrong-group"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Four hundred of these parrots nest on one island.",
+      "g": "r",
+      "e": {
+       "x": "thinks-rare-is-extinct",
+       "h": "wrong-group"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A few dozen of these cats still hunt in their old hills.",
+      "g": "r",
+      "e": {
+       "x": "thinks-rare-is-extinct",
+       "h": "wrong-group"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Divers count 12 giant clams of one kind in their bay.",
+      "g": "r",
+      "e": {
+       "x": "thinks-rare-is-extinct",
+       "h": "wrong-group"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Eighty of these foxes are left on their island.",
+      "g": "r",
+      "e": {
+       "x": "thinks-rare-is-extinct",
+       "h": "wrong-group"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-did-it-end",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A forest frog is well fitted to warm, wet woods. In thirty years the woods are cut down.",
+      "a": "The change came too fast.",
+      "no": {
+       "It had become lazy.": "thinks-lost-kinds-were-bad",
+       "Fitted animals cannot die out.": "thinks-animals-adapt-at-will"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“The frogs should simply have adapted.”",
+      "a": "One frog cannot change its kind.",
+      "no": {
+       "Frogs never change over time.": "thinks-animals-adapt-at-will",
+       "Nothing; they were careless.": "thinks-lost-kinds-were-bad"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A kind of deer dies out. After a million years a similar animal lives there.",
+      "a": "No, it is another kind.",
+      "no": {
+       "Yes, nature made it again.": "thinks-it-can-come-back",
+       "Yes, if it looks the same.": "thinks-it-can-come-back"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Trilobites vanished about 250 million years ago.",
+      "a": "hunting by people",
+      "no": {
+       "a change in the sea": "blames-only-people",
+       "a change in the climate": "blames-only-people"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The dinosaurs without wings vanished 66 million years ago.",
+      "a": "an asteroid that hit Mexico",
+      "no": {
+       "the first human hunters": "blames-only-people",
+       "their own great weight": "thinks-lost-kinds-were-bad"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A group has 1,000 birds. Each year 80 hatch and grow up, and 100 die.",
+      "a": "It shrinks to nothing.",
+      "no": {
+       "It stays at 1,000.": "slips-in-the-numbers",
+       "It grows by 20 a year.": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Mira says: “Every extinction is a sudden disaster.”",
+      "a": "A kind that fades for ages.",
+      "no": {
+       "A kind hit by an asteroid.": "thinks-it-is-always-sudden",
+       "A kind that still lives.": "thinks-rare-is-extinct"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Passenger pigeons: about 3 billion around 1800, none in 1914.",
+      "a": "Large numbers are no safety.",
+      "no": {
+       "Large numbers never shrink.": "slips-in-the-numbers",
+       "They all flew away.": "takes-local-for-global"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Condors: 22 in the wild in 1982, 561 in all in 2022.",
+      "a": "about 25 times",
+      "no": {
+       "about 5 times": "slips-in-the-numbers",
+       "about 540 times": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Bison: 541 counted in 1889, about 500,000 today, most of them on ranches.",
+      "a": "Saved, but mostly tame.",
+      "no": {
+       "Everything is as before.": "slips-in-the-numbers",
+       "They are still dying out.": "thinks-rare-is-extinct"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A kind of bird is down to six animals, all of them males.",
+      "a": "It has no future as it is.",
+      "no": {
+       "It is already extinct today.": "thinks-rare-is-extinct",
+       "Six are plenty.": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Scientists have not seen a fish for 40 years.",
+      "a": "search its old waters again",
+      "no": {
+       "wait for it to evolve anew": "thinks-it-can-come-back",
+       "ask who was to blame": "blames-only-people"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "End of the Permian: about 96 of 100 kinds in the sea lost. End of the Cretaceous: about 76 of 100 of all kinds.",
+      "a": "the end of the Permian",
+      "no": {
+       "the end of the Cretaceous": "slips-in-the-numbers",
+       "both were the same": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "After the great dinosaurs were gone, small mammals spread into many ways of life.",
+      "a": "Space for new kinds opened.",
+      "no": {
+       "Mammals had beaten them.": "thinks-lost-kinds-were-bad",
+       "Mammals had waited for it.": "thinks-animals-adapt-at-will"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Dinosaurs died out, so they were a failure.” They had lived for more than 160 million years.",
+      "a": "Few groups lasted so long.",
+      "no": {
+       "True, they were too stupid.": "thinks-lost-kinds-were-bad",
+       "True, they never changed.": "thinks-lost-kinds-were-bad"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Rats come ashore on an island where birds nest on the ground.",
+      "a": "Eggs lie open to a new enemy.",
+      "no": {
+       "Rats are larger than the birds.": "picks-an-odd-reason",
+       "Island birds are badly made.": "thinks-lost-kinds-were-bad"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two kinds of beetle: one lives all over three continents, one on a single hill.",
+      "a": "the one on the hill",
+      "no": {
+       "the one that is widespread": "slips-in-the-numbers",
+       "both the same": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Omar: 1 Most kinds that ever lived are extinct. 2 Most vanished before there were people. 3 So people cause no extinctions today.",
+      "a": "step 3",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 2": "blames-only-people"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Lena: 1 The panda is rare. 2 Rare kinds can die out. 3 So the panda is extinct.",
+      "a": "step 3",
+      "no": {
+       "step 2": "thinks-rare-is-extinct",
+       "step 1": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Today kinds vanish at least about 100 times as fast as is usual between disasters.",
+      "a": "Now 100, where 1 was usual.",
+      "no": {
+       "Now 1, where 100 was usual.": "slips-in-the-numbers",
+       "All will be gone in 100 years.": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A mass extinction needs about three quarters of all kinds to go. We are far from that.",
+      "a": "There is still time to act.",
+      "no": {
+       "Losses today do not matter.": "thinks-lost-kinds-were-bad",
+       "It has already happened.": "thinks-rare-is-extinct"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A whale kind is protected from hunting. Its number grows from 450 to 25,000.",
+      "a": "The cause was stopped.",
+      "no": {
+       "It chose to have more young.": "thinks-animals-adapt-at-will",
+       "A new kind took its place.": "thinks-it-can-come-back"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A zoo keeps the last 40 toads. Their pond is still full of poison.",
+      "a": "The pond must be made clean.",
+      "no": {
+       "The toads must grow tougher.": "thinks-animals-adapt-at-will",
+       "The zoo must have 1,000 toads.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A flower can be visited by one kind of moth only. The moth dies out.",
+      "a": "It may follow the moth.",
+      "no": {
+       "It will make a new moth.": "thinks-it-can-come-back",
+       "It will make more seeds.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A horned beetle and a snail vanish in the same dry century. A cactus spreads.",
+      "a": "One change hits kinds unlike.",
+      "no": {
+       "A dry century kills all.": "thinks-it-is-always-sudden",
+       "The cactus drove them out.": "blames-only-people"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Going up through old rock: pollen of many plants, then a thin layer with metal dust from space, then almost only fern spores.",
+      "a": "the time of the impact",
+      "no": {
+       "the first cities": "blames-only-people",
+       "a flood in one valley": "takes-local-for-global"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“A museum has its skeleton, so the kind is not lost.”",
+      "a": "living ones that have young",
+      "no": {
+       "its name on a list of species": "picks-an-odd-reason",
+       "a second skeleton": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A deep-sea fish was once thought extinct. Now it is caught alive.",
+      "a": "No, it was never gone.",
+      "no": {
+       "Yes, it evolved again.": "thinks-it-can-come-back",
+       "Yes, from its fossils.": "thinks-it-can-come-back"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A kind lives on average some millions of years. Ours is about 300,000 years old.",
+      "a": "Our kind is still young.",
+      "no": {
+       "Our kind is very old.": "slips-in-the-numbers",
+       "Our kind is of average age.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two groups of one lizard live on two islands. A volcano kills one group.",
+      "a": "No, one group lives on.",
+      "no": {
+       "Yes, half of it is gone.": "takes-local-for-global",
+       "Yes, one island is empty.": "takes-local-for-global"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-tipped-the-scale",
+   "can": "case",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "the passenger pigeon",
+      "f": "about 3 to 5 billion around 1800; nested in huge crowds; one egg at a time; from about 1850 on trains and the telegraph told hunters where the crowds were; forests were cut for farms; the last wild ones were shot around 1900; the last bird died in 1914",
+      "q": "why did the last few thousand not recover, though hunting them hardly paid any more?"
+     },
+     {
+      "n": "the dodo",
+      "f": "a bird that could not fly, only on Mauritius; no hunters on the island before people came; written about in 1598; sailors ate some; rats, pigs and monkeys came with the ships and ate eggs; forest was cut; last accepted sighting 1662",
+      "q": "if sailors had eaten none, might it still have vanished?"
+     },
+     {
+      "n": "the great dinosaurs",
+      "f": "an asteroid about 10 kilometers wide hit Mexico 66 million years ago; dust and soot dimmed the sun; huge volcanoes in India had been active for a long time; about 76 of 100 kinds vanished; small birds, mammals and crocodiles lived on",
+      "q": "what may small size and little need for food have to do with it?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the case: {n} | what is known: {f}",
+   "ask": "draw a scale; put each cause on one side as a block, large or small, as heavy as you think it was | write under each block: sudden or slow, by nature or by people | take one block away: does the kind survive in your opinion? say why | think about this: {q} | write three sentences for a museum sign: what it was, why it is gone, what is still not certain",
+   "watch": [
+    {
+     "see": "you have one block only",
+     "means": "that means you like a clear story",
+     "next": "next, find a second cause in the facts"
+    },
+    {
+     "see": "you wrote: it was too stupid",
+     "means": "that means you judge from the end",
+     "next": "next, write how long it had lived well before"
+    },
+    {
+     "see": "you wrote: it could not adapt",
+     "means": "that means half of it is said",
+     "next": "next, add how fast the change was, in generations"
+    },
+    {
+     "see": "you are unsure how heavy a block is",
+     "means": "that means you read well; experts differ too",
+     "next": "next, say what find would make it heavier"
+    }
+   ],
+   "safety": "some people find these stories sad; you can choose another case or stop"
+  },
+  {
+   "id": "back-from-the-edge",
+   "can": "save",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a ground-nesting sea bird: 60 pairs left on one island; rats eat the eggs"
+     },
+     {
+      "n": "a river fish: 300 left; a dam blocks the way to the place where it lays eggs"
+     },
+     {
+      "n": "a meadow flower: 40 plants left; the meadow is mown each May, before the seeds are ripe"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "{n}",
+   "ask": "write the cause in one line: what kills them, or what stops the young? | write three steps; the first one must act on the cause, not on the number | which step costs money, and who has to agree? | argue against your plan: say in the best words you can find why somebody would rather spend the money on something else | answer that in two sentences | how will you know after five years whether it works? name one number",
+   "watch": [
+    {
+     "see": "your first step is a zoo or a seed bank",
+     "means": "that means you save time, and the cause is still there",
+     "next": "next, put a step against the cause before it"
+    },
+    {
+     "see": "your counterargument is silly",
+     "means": "that means it is easy to beat",
+     "next": "next, write one that you could be proud of"
+    },
+    {
+     "see": "your number is only how many there are",
+     "means": "that means you will learn late whether it works",
+     "next": "next, count young ones too"
+    },
+    {
+     "see": "you find the plan hopeless",
+     "means": "that means you take it seriously",
+     "next": "next, think of the condors: 22 in the wild in 1982, 561 in all in 2022"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a fossil is": "fossils-as-evidence",
+  "natural selection step by step": "natural-selection-basics",
+  "whether this is the sixth mass extinction": "not scored: experts agree that losses are far above normal, and differ on the name"
+ },
+ "jobs": {
+  "why does it always hold": "ask game: why a lost kind does not come again",
+  "find the error": "ask game: worked answers and numbers",
+  "new use": "card what-tipped-the-scale"
+ },
+ "sources": [
+  "https://ourworldindata.org/mass-extinctions (opened: five events with shares; dates there 444, 360, 250, 200, 65 million years; says we are far from the 75 percent mark)",
+  "https://en.wikipedia.org/wiki/Background_extinction_rate (opened: usual life of a kind 1 to 10 million years; today at least about 100 times the usual rate)",
+  "https://en.wikipedia.org/wiki/Passenger_pigeon (opened: 3 to 5 billion, last one died September 1, 1914)",
+  "https://en.wikipedia.org/wiki/Dodo (opened: written about in 1598, last accepted sighting 1662, hunting, brought-in animals, lost forest)",
+  "https://www.fws.gov/program/california-condor-recovery (opened: 22 in the wild in 1982, all in captivity 1987, 561 in 2022)",
+  "https://en.wikipedia.org/wiki/American_bison (opened: 541 in the United States in 1889, about 31,000 wild and 500,000 in all today)",
+  "https://en.wikipedia.org/wiki/Coelacanth (opened: known only as a fossil until December 1938)",
+  "from memory: more than 99 in 100; humpback whales of the western South Atlantic from about 450 to about 25,000; great auk 1844, Steller's sea cow 1768, thylacine 1936, woolly mammoth about 4,000 years ago, gray wolf gone from Britain, giant panda, black-footed ferret, trilobites; asteroid 66 million years ago (the page above rounds to 65)"
+ ],
+ "lines": {
+  "state": "how do things stand with this kind?",
+  "state.x": "no living one is left anywhere",
+  "state.h": "the kind lives on in another place",
+  "state.r": "some still live there",
+  "state.w1": "the last accepted sighting is from 1662",
+  "state.w2": "the last one had a name, Martha",
+  "state.w3": "no trilobite has lived for about 250 million years",
+  "state.w4": "the last pair known was killed in 1844",
+  "state.w5": "elephants are relatives, not mammoths",
+  "state.w6": "birds are other dinosaurs, not T. rex",
+  "state.w7": "it lived nowhere else, and the last one is dead",
+  "state.w8": "found in 1741, gone by 1768",
+  "state.w9": "no other place, no kept ones: none is left",
+  "state.w10": "no moa has lived for hundreds of years",
+  "state.w11": "today's tigers are not their children",
+  "state.w12": "gone from one country, alive in others",
+  "state.w13": "the kind lost ground, but it is there",
+  "state.w14": "next door it is still there",
+  "state.w15": "gone from one state is not gone from the Earth",
+  "state.w16": "from there they could be brought back",
+  "state.w17": "three rivers still have it",
+  "state.w18": "another plain still has them",
+  "state.w19": "the kind lives on in the next bay",
+  "state.w20": "the mainland still has the kind",
+  "state.w21": "Alaska has thousands",
+  "state.w22": "twenty meadows still have it",
+  "state.w23": "thirty are few, but they live there",
+  "state.w24": "two hundred alive are not none",
+  "state.w25": "the park still has them",
+  "state.w26": "rare, and still growing there",
+  "state.w27": "so few, and yet they came back",
+  "state.w28": "nine in the old stream: alive after all",
+  "state.w29": "It was a coelacanth, so this group, thought gone for 66 million years, still lives.",
+  "state.w30": "four hundred alive in their old home",
+  "state.w31": "a few dozen are left there",
+  "state.w32": "twelve are alive in the bay",
+  "state.w33": "eighty are left where they always lived",
+  "why.i1": "Why does it die out though it was well fitted?",
+  "why.i1.why": "it fitted the old place; thirty years are few generations",
+  "why.i2": "What is wrong with this advice?",
+  "why.i2.why": "a group changes over many generations, and only if some already differ in the right way",
+  "why.i3": "Is the old deer back?",
+  "why.i3.why": "the old line of parents and young has been cut; similar looks do not mend it",
+  "why.i4": "Which cause can be ruled out?",
+  "why.i4.why": "the first people of our kind lived about 300,000 years ago",
+  "why.i5": "What do most scientists give as the main cause?",
+  "why.i5.why": "dust and soot shut out the sunlight, plants died, and the food ran out; great volcanoes may have added to it",
+  "why.i6": "What happens in the long run?",
+  "why.i6.why": "each year 20 are missing; no disaster is needed",
+  "why.i7": "Which case shows that she is wrong?",
+  "why.i7.why": "many kinds shrink slowly over thousands of years",
+  "why.i8": "What does this show?",
+  "why.i8.why": "they nested in huge crowds, so hunters could take millions, and forests were cut",
+  "why.i9": "About how many times as many is that?",
+  "why.i9.why": "561 divided by 22 is a little over 25",
+  "why.i10": "What is the fairest summary?",
+  "why.i10.why": "once there were tens of millions; only about 31,000 live wild today",
+  "why.i11": "What can be said?",
+  "why.i11.why": "while they live the kind is not extinct, but without females no young can come",
+  "why.i12": "What should they do before calling it extinct?",
+  "why.i12.why": "Coelacanths were known only as fossils until one was caught in 1938.",
+  "why.i13": "Which of the two was the harder blow?",
+  "why.i13.why": "four in a hundred were left in the sea; numbers so old are estimates",
+  "why.i14": "What does that show?",
+  "why.i14.why": "mammals and dinosaurs had lived side by side for over 100 million years",
+  "why.i15": "What is the best reply?",
+  "why.i15.why": "our own kind is about 300,000 years old; and one branch of the dinosaurs still flies: the birds",
+  "why.i16": "Why are these birds in special danger?",
+  "why.i16.why": "no hunter had lived there, so nothing in their ways protects the nest",
+  "why.i17": "Which one is in more danger from one bad storm?",
+  "why.i17.why": "a storm can hit a whole hill, but not three continents at once",
+  "why.i18": "Which step does not follow?",
+  "why.i18.why": "a fire can start by lightning, and another by a match",
+  "why.i19": "Which step is wrong?",
+  "why.i19.why": "in danger is not gone; about 1,900 wild pandas were counted",
+  "why.i20": "Which sentence says the same?",
+  "why.i20.why": "it compares speeds; it does not say when all would be gone",
+  "why.i21": "What follows?",
+  "why.i21.why": "far from the mark, but moving faster than usual: both are true",
+  "why.i22": "What made the difference?",
+  "why.i22.why": "that is about the story of the humpbacks in the western South Atlantic: hunting stopped, and they did the rest",
+  "why.i23": "What must happen before they go home?",
+  "why.i23.why": "as long as the cause is there, it will act again",
+  "why.i24": "What may happen to the flower?",
+  "why.i24.why": "without its visitor no seeds are made; one loss can pull another after it",
+  "why.i25": "What does this show?",
+  "why.i25.why": "what is too dry for one is just right for another",
+  "why.i26": "What does the thin layer mark?",
+  "why.i26.why": "the metal iridium is rare on Earth and common in asteroids; the layer is found around the world",
+  "why.i27": "What is missing?",
+  "why.i27.why": "a kind lives on only through its young",
+  "why.i28": "Did the kind come back to life?",
+  "why.i28.why": "nobody had looked in the right place",
+  "why.i29": "What can you say from this?",
+  "why.i29.why": "an average says nothing about the day on which a kind ends",
+  "why.i30": "Has the lizard kind become extinct?",
+  "why.i30.why": "gone from one island, alive on the other"
+ }
+}

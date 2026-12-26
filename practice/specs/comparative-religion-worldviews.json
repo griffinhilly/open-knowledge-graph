@@ -1,0 +1,904 @@
+{
+ "topic": "comparative-religion-worldviews",
+ "learner": "self",
+ "understand": {
+  "worldview": "worldview = the basic picture a person or group has of what the world is, what matters and how to live; it may or may not include gods",
+  "compare": "comparing = putting the same open question to several traditions, not measuring them all against one",
+  "voices": "three kinds of sentence: said from inside as true; reported from outside with its owner named; ranked",
+  "word": "religion as a separate part of life is one way to divide things; in many places the same acts are also family, healing, law or farming",
+  "practice": "for some traditions a creed is central, for others what people do together; neither is the real kind",
+  "inside": "every tradition has members who differ; so write many, some, in this school"
+ },
+ "can": {
+  "voice": {
+   "claim": "explain",
+   "does": "tells a statement of faith, a report and a ranking apart"
+  },
+  "flaw": {
+   "claim": "explain",
+   "does": "finds what a comparison takes for granted"
+  },
+  "question": {
+   "claim": "transfer",
+   "does": "puts one fair question to several traditions"
+  },
+  "label": {
+   "claim": "produce",
+   "does": "rewrites a slanted museum label"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "ask: who holds this, and does the sentence say so?"
+  },
+  "faith-taken-for-report": {
+   "looks": "calls an inside sentence a report",
+   "suggests": "may agree with it, or know it well, so that it sounds like plain fact",
+   "next": "is there a who in it: some hold, for them?"
+  },
+  "report-taken-for-faith": {
+   "looks": "calls a report a statement of faith",
+   "suggests": "may look at the subject, not at the frame",
+   "next": "find the words that name who holds it"
+  },
+  "misses-the-ranking": {
+   "looks": "does not see that a sentence ranks",
+   "suggests": "the ranking may hide in one word",
+   "next": "look for better, still, only, simple, real"
+  },
+  "sees-ranking-in-difference": {
+   "looks": "takes a named difference for a ranking",
+   "suggests": "may think that comparing always means judging",
+   "next": "does it say which one is better?"
+  },
+  "one-tradition-is-the-yardstick": {
+   "looks": "measures by one familiar tradition",
+   "suggests": "may think every religion has the same parts",
+   "next": "would the question make sense to a member?"
+  },
+  "all-members-alike": {
+   "looks": "says something of all members at once",
+   "suggests": "may know one community only",
+   "next": "put many or some in front"
+  },
+  "all-the-same-underneath": {
+   "looks": "says all traditions really teach one thing",
+   "suggests": "may want to be friendly",
+   "next": "what would each member say is special?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add what was heard elsewhere",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-is-speaking",
+   "can": "voice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "voice",
+    "groups": {
+     "i": "said from inside, as true",
+     "o": "a report: it names who holds it",
+     "r": "a ranking of traditions"
+    },
+    "items": [
+     {
+      "t": "God is one, and Muhammad is his messenger.",
+      "g": "i",
+      "e": {
+       "o": "faith-taken-for-report",
+       "r": "wrong-group"
+      },
+      "w": "i1"
+     },
+     {
+      "t": "Jesus rose from the dead on the third day.",
+      "g": "i",
+      "e": {
+       "o": "faith-taken-for-report",
+       "r": "wrong-group"
+      },
+      "w": "i2"
+     },
+     {
+      "t": "The Sabbath is a gift, a day unlike the other six.",
+      "g": "i",
+      "e": {
+       "o": "faith-taken-for-report",
+       "r": "wrong-group"
+      },
+      "w": "i3"
+     },
+     {
+      "t": "Craving is at the root of suffering, and it can end.",
+      "g": "i",
+      "e": {
+       "o": "faith-taken-for-report",
+       "r": "wrong-group"
+      },
+      "w": "i4"
+     },
+     {
+      "t": "The same divine light lives in every being.",
+      "g": "i",
+      "e": {
+       "o": "faith-taken-for-report",
+       "r": "wrong-group"
+      },
+      "w": "i5"
+     },
+     {
+      "t": "Before God there is no high and no low, so all sit on one floor to eat.",
+      "g": "i",
+      "e": {
+       "o": "faith-taken-for-report",
+       "r": "wrong-group"
+      },
+      "w": "i6"
+     },
+     {
+      "t": "The river is our ancestor, and we answer to it.",
+      "g": "i",
+      "e": {
+       "o": "faith-taken-for-report",
+       "r": "wrong-group"
+      },
+      "w": "i7"
+     },
+     {
+      "t": "No living thing may be harmed, however small.",
+      "g": "i",
+      "e": {
+       "o": "faith-taken-for-report",
+       "r": "wrong-group"
+      },
+      "w": "i8"
+     },
+     {
+      "t": "There are no gods, and people can be good without them.",
+      "g": "i",
+      "e": {
+       "o": "faith-taken-for-report",
+       "r": "wrong-group"
+      },
+      "w": "i9"
+     },
+     {
+      "t": "The spirits of this forest must be greeted before a tree is cut.",
+      "g": "i",
+      "e": {
+       "o": "faith-taken-for-report",
+       "r": "wrong-group"
+      },
+      "w": "i10"
+     },
+     {
+      "t": "My grandmother's blessing goes with me on every road.",
+      "g": "i",
+      "e": {
+       "o": "faith-taken-for-report",
+       "r": "wrong-group"
+      },
+      "w": "i11"
+     },
+     {
+      "t": "Muslims hold that God is one and that Muhammad is his messenger.",
+      "g": "o",
+      "e": {
+       "i": "report-taken-for-faith",
+       "r": "sees-ranking-in-difference"
+      },
+      "w": "o1"
+     },
+     {
+      "t": "For Christians, Easter celebrates that Jesus rose from the dead.",
+      "g": "o",
+      "e": {
+       "i": "report-taken-for-faith",
+       "r": "sees-ranking-in-difference"
+      },
+      "w": "o2"
+     },
+     {
+      "t": "Many Jewish families light candles on Friday evening to welcome the Sabbath.",
+      "g": "o",
+      "e": {
+       "i": "report-taken-for-faith",
+       "r": "sees-ranking-in-difference"
+      },
+      "w": "o3"
+     },
+     {
+      "t": "Buddhists teach that craving is at the root of suffering.",
+      "g": "o",
+      "e": {
+       "i": "report-taken-for-faith",
+       "r": "sees-ranking-in-difference"
+      },
+      "w": "o4"
+     },
+     {
+      "t": "In several Hindu traditions, one divine reality has many forms.",
+      "g": "o",
+      "e": {
+       "i": "report-taken-for-faith",
+       "r": "sees-ranking-in-difference"
+      },
+      "w": "o5"
+     },
+     {
+      "t": "At a gurdwara, visitors of any faith are served a free meal.",
+      "g": "o",
+      "e": {
+       "i": "report-taken-for-faith",
+       "r": "sees-ranking-in-difference"
+      },
+      "w": "o6"
+     },
+     {
+      "t": "Some Māori groups speak of a river as an ancestor.",
+      "g": "o",
+      "e": {
+       "i": "report-taken-for-faith",
+       "r": "sees-ranking-in-difference"
+      },
+      "w": "o7"
+     },
+     {
+      "t": "Jains try to avoid harm even to insects.",
+      "g": "o",
+      "e": {
+       "i": "report-taken-for-faith",
+       "r": "sees-ranking-in-difference"
+      },
+      "w": "o8"
+     },
+     {
+      "t": "Humanists base right and wrong on human needs, not on a god.",
+      "g": "o",
+      "e": {
+       "i": "report-taken-for-faith",
+       "r": "sees-ranking-in-difference"
+      },
+      "w": "o9"
+     },
+     {
+      "t": "Buddhism teaches no creator god, and Islam teaches one creator.",
+      "g": "o",
+      "e": {
+       "i": "report-taken-for-faith",
+       "r": "sees-ranking-in-difference"
+      },
+      "w": "o10"
+     },
+     {
+      "t": "In Shinto, people visit a shrine to greet the kami.",
+      "g": "o",
+      "e": {
+       "i": "report-taken-for-faith",
+       "r": "sees-ranking-in-difference"
+      },
+      "w": "o11"
+     },
+     {
+      "t": "A faith with one god is more advanced than a faith with many.",
+      "g": "r",
+      "e": {
+       "i": "misses-the-ranking",
+       "o": "misses-the-ranking"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "They have not yet arrived at a real religion.",
+      "g": "r",
+      "e": {
+       "i": "misses-the-ranking",
+       "o": "misses-the-ranking"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Quiet prayer is a purer form of worship than drums and dance.",
+      "g": "r",
+      "e": {
+       "i": "misses-the-ranking",
+       "o": "misses-the-ranking"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It is only superstition, not a faith like ours.",
+      "g": "r",
+      "e": {
+       "i": "misses-the-ranking",
+       "o": "misses-the-ranking"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Religions with a holy book think more deeply than those without.",
+      "g": "r",
+      "e": {
+       "i": "misses-the-ranking",
+       "o": "misses-the-ranking"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "People who believe in nothing have the most grown-up worldview.",
+      "g": "r",
+      "e": {
+       "i": "misses-the-ranking",
+       "o": "misses-the-ranking"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Their simple beliefs suit a simple life.",
+      "g": "r",
+      "e": {
+       "i": "misses-the-ranking",
+       "o": "misses-the-ranking"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Ancestor customs are what people had before proper religion.",
+      "g": "r",
+      "e": {
+       "i": "misses-the-ranking",
+       "o": "misses-the-ranking"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The oldest religion must be the truest one.",
+      "g": "r",
+      "e": {
+       "i": "misses-the-ranking",
+       "o": "misses-the-ranking"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Sadly they still pray to spirits.",
+      "g": "r",
+      "e": {
+       "i": "misses-the-ranking",
+       "o": "misses-the-ranking"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The East is deep and spiritual, the West is shallow.",
+      "g": "r",
+      "e": {
+       "i": "misses-the-ranking",
+       "o": "misses-the-ranking"
+      },
+      "w": "r11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-goes-wrong",
+   "can": "flaw",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "flaw",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A student asks of every religion: “What is its holy book?”",
+      "a": "that each tradition rests on a written book",
+      "no": {
+       "that books are holy": "goes-beyond-the-text",
+       "that all books say the same thing": "all-the-same-underneath"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A form asks: “Which church do you go to?”",
+      "a": "that the reader's place of worship is a church",
+      "no": {
+       "that all people live near one": "goes-beyond-the-text",
+       "that no reader has any faith": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A guide says: “Hindus believe exactly this.”",
+      "a": "Many Hindus hold this.",
+      "no": {
+       "All Hindus must hold this.": "all-members-alike",
+       "All true Hindus hold this.": "all-members-alike"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Tom says: “All religions teach the same thing in the end.”",
+      "a": "Ask members what they would call their own.",
+      "no": {
+       "Yes, only the clothes and the songs differ.": "all-the-same-underneath",
+       "No, they have nothing in common.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A writer says of a village: “They have no religion, for there is no temple.”",
+      "a": "A building is used as the test.",
+      "no": {
+       "The village must be too poor for a temple.": "goes-beyond-the-text",
+       "Villages never have any religion.": "all-members-alike"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In one town the harvest festival is a prayer, a market and a family meeting.",
+      "a": "Both at once, with family life too.",
+      "no": {
+       "Only religion, for there is a prayer in it.": "one-tradition-is-the-yardstick",
+       "Economy, for things are sold.": "one-tradition-is-the-yardstick"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A film shows one monk and says: “This is what Buddhists are like.”",
+      "a": "One person stands for millions.",
+      "no": {
+       "Monks may not be filmed.": "goes-beyond-the-text",
+       "Buddhists have no monks.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Lea asks: “How will God judge you in Buddhism?”",
+      "a": "An idea taken from another faith.",
+      "no": {
+       "A wish to insult Buddhists.": "goes-beyond-the-text",
+       "Knowledge of every Buddhist school.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A chart has the columns God, Prophet, Bible for all religions.",
+      "a": "Its columns come from one family of faiths.",
+      "no": {
+       "It has too few columns to be neat.": "goes-beyond-the-text",
+       "Its columns should list the true faith first.": "one-tradition-is-the-yardstick"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Sam says: “They only do the ritual, they do not really believe.”",
+      "a": "that belief counts more than doing",
+      "no": {
+       "that rituals are always dull": "goes-beyond-the-text",
+       "that no one can ever be sure of a belief": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An old map in a museum calls some peoples fetishists.",
+      "a": "Whose word that was, and what those peoples say.",
+      "no": {
+       "Nothing, since old maps are always right.": "one-tradition-is-the-yardstick",
+       "A note that such peoples died out.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A family has a home altar for its ancestors. It also goes to a Catholic church.",
+      "a": "One family can draw on more than one tradition.",
+      "no": {
+       "The family does not really understand either of the two.": "one-tradition-is-the-yardstick",
+       "Altars belong to every Catholic home.": "all-members-alike"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Nadia writes: “Muslims fast from dawn to sunset in Ramadan.” Her cousin is ill and does not fast.",
+      "a": "Healthy grown-up Muslims are asked to fast.",
+      "no": {
+       "Muslims do not have to fast.": "goes-beyond-the-text",
+       "Her cousin is no Muslim.": "all-members-alike"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A text says: “Shinto has no founder, so it is unfinished.”",
+      "a": "from no founder to unfinished",
+      "no": {
+       "from Shinto to a religion": "one-tradition-is-the-yardstick",
+       "from no founder to no shrines": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In a story of the Haudenosaunee, a woman falls from the sky and the earth grows on a turtle's back.",
+      "a": "What does the story teach those who tell it?",
+      "no": {
+       "Why did they not know about rockets?": "one-tradition-is-the-yardstick",
+       "Which Bible verse does it copy?": "one-tradition-is-the-yardstick"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A survey counts how often people pray. It finds that Quakers in one town sit in silence for an hour.",
+      "a": "The survey must say what counts as prayer.",
+      "no": {
+       "Silence can never be a prayer.": "one-tradition-is-the-yardstick",
+       "The Quakers did not answer honestly.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two texts: “Christians speak of sin and forgiveness.” “Buddhists speak of suffering and its end.”",
+      "a": "What is seen as the trouble, and what helps?",
+      "no": {
+       "Which of them is right about sin?": "one-tradition-is-the-yardstick",
+       "Why do Buddhists leave out God's forgiveness?": "one-tradition-is-the-yardstick"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A pupil says: “Humanists have no worldview, since they have no god.”",
+      "a": "A worldview need not include a god.",
+      "no": {
+       "Humanists do have a god.": "goes-beyond-the-text",
+       "Without a god, nothing matters to them.": "one-tradition-is-the-yardstick"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A book lists: world religions, and tribal beliefs.",
+      "a": "It puts some in a lower box.",
+      "no": {
+       "It sorts them by their real age.": "goes-beyond-the-text",
+       "It treats all of them alike.": "misses-the-ranking"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Omar says his faith has no images of God. Priya has a picture of Ganesha at home.",
+      "a": "They honor God in different ways.",
+      "no": {
+       "Priya only prays to paper and paint.": "one-tradition-is-the-yardstick",
+       "Omar must care less about his faith.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A healer in a village gives herbs and also asks who has quarreled.",
+      "a": "Healing there includes mending ties.",
+      "no": {
+       "The herbs do not work at all.": "goes-beyond-the-text",
+       "The healer is only curious.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A reporter writes: “Strangely, the men cover their heads to pray.”",
+      "a": "“strangely”",
+      "no": {
+       "“cover their heads”": "goes-beyond-the-text",
+       "“pray”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A teacher says: “To understand a feast, first ask the people who keep it.”",
+      "a": "to learn what it means from inside",
+      "no": {
+       "to prove that the feast is true": "goes-beyond-the-text",
+       "to avoid all questions from outside": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Ines says: “I understand why they fast, so I must fast too.”",
+      "a": "understanding and joining",
+      "no": {
+       "fasting and eating": "goes-beyond-the-text",
+       "feasts and fasts": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A text: “In both groups people wash before prayer. So one group copied the other.”",
+      "a": "any sign that they met",
+      "no": {
+       "any sign that they wash": "goes-beyond-the-text",
+       "the name of the better group": "one-tradition-is-the-yardstick"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A website says: “Jews do not eat pork.” Ben is Jewish and eats it.",
+      "a": "Jewish law forbids pork, and Jews differ in keeping it.",
+      "no": {
+       "Ben is not Jewish at all.": "all-members-alike",
+       "No rule about pork exists.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A class compares wedding customs of four faiths and ends with a prize for the best one.",
+      "a": "the prize at the end",
+      "no": {
+       "the number of the faiths": "goes-beyond-the-text",
+       "the topic of weddings": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A traveler asks people in a town for their word for religion. They give a word that means way of life.",
+      "a": "Their word covers more than hers does.",
+      "no": {
+       "They did not understand her question at all.": "one-tradition-is-the-yardstick",
+       "They have no beliefs or customs.": "one-tradition-is-the-yardstick"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A pupil reads one Hindu story of creation and writes: “This is the Hindu story of creation.”",
+      "a": "“the”",
+      "no": {
+       "“reads”": "goes-beyond-the-text",
+       "“story”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A text says: “In the 1700s, writers in Europe sorted religions by how civilized they seemed.”",
+      "a": "Old labels may still carry that ladder.",
+      "no": {
+       "It shows which religions were civilized.": "one-tradition-is-the-yardstick",
+       "It proves that sorting things is never useful.": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-question-three-answers",
+   "can": "question",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "What is a good life?",
+      "ex": "many Jains: harm no living thing"
+     },
+     {
+      "q": "How do people mark the birth of a baby?",
+      "ex": "many Christians: baptism with water"
+     },
+     {
+      "q": "What happens on a special day of the week or year?",
+      "ex": "many Jewish families: candles and a shared meal on Friday evening"
+     },
+     {
+      "q": "How is what matters handed on to the young?",
+      "ex": "in many Aboriginal Australian communities: stories, songs and places, told by those who may tell them"
+     }
+    ]
+   },
+   "materials": "paper with three columns, or a blank document",
+   "setup": "you compare how three traditions answer one open question: {q}; choose three traditions you can read about, on the page or in a library book; your own is never asked for",
+   "ask": "write one sentence for each, in words a member would nod at; begin with “many ...” or “in this tradition ...” | a start: {ex} | underline what two of them share, circle what only one has | test your question: could each tradition answer it, or does it fit one of them best? | write down one thing you would have to ask a member | with a partner: read out a sentence; the partner names the word that would trouble a member",
+   "watch": [
+    {
+     "see": "one column stays empty",
+     "means": "the question may fit the others only",
+     "next": "make it wider: from Which god? to What is honored?"
+    },
+    {
+     "see": "you write all or every",
+     "means": "you may know one group only",
+     "next": "put many or some, and say where"
+    },
+    {
+     "see": "the three answers sound the same",
+     "means": "the words may be too wide",
+     "next": "add one thing that people do"
+    },
+    {
+     "see": "you cannot tell what a member would say",
+     "means": "that is honest; reading has limits",
+     "next": "put a question mark there and note whom you could ask"
+    }
+   ],
+   "safety": "do not write to strangers online to ask about their faith; use a book, a museum page or somebody you know well"
+  },
+  {
+   "id": "rewrite-the-label",
+   "can": "label",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "old": "Crude idol, worshipped by simple villagers.",
+      "gap": "who is shown, and on which days it is brought out"
+     },
+     {
+      "old": "Rattle of a witch doctor, used to fool the sick.",
+      "gap": "what the healer calls it, and how it is used"
+     },
+     {
+      "old": "Strange hat that these people believe God orders them to wear.",
+      "gap": "what covering the head means to those who do it"
+     },
+     {
+      "old": "Gifts for the dead, left by people who do not understand death.",
+      "gap": "what the family says when it brings the gifts"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an old museum label (made up for this card) says: {old}",
+   "ask": "mark each word that ranks or laughs | say what you can still know from the label, and what not | write a new label of two or three sentences: what it is, who uses it, what it means to them, in the present if they still do | leave a gap for what you would have to ask, for example: {gap} | read both aloud: which would you like to see beside something of your own?",
+   "watch": [
+    {
+     "see": "the new label is only shorter",
+     "means": "the slant may be gone, and the meaning too",
+     "next": "add what it is for, as its owners say"
+    },
+    {
+     "see": "it now praises",
+     "means": "praise can be a ranking as well",
+     "next": "tell what it is and let the reader admire"
+    },
+    {
+     "see": "it speaks in the past",
+     "means": "the people may be here today",
+     "next": "change was used to is used, if that is true"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "who-is-speaking",
+  "counterexample and find the error": "what-goes-wrong (loaded questions, all-or-nothing claims)",
+  "new use": "one-question-three-answers",
+  "makes something": "rewrite-the-label"
+ },
+ "left_out": {
+  "which tradition is true": "not a question that comparing can answer; never scored",
+  "the learner's own faith": "nobody has to tell",
+  "numbers of followers": "they differ by source"
+ },
+ "sources": [
+  "https://openstax.org/books/introduction-anthropology/pages/13-1-what-is-religion",
+  "https://en.wikipedia.org/wiki/World_view",
+  "https://en.wikipedia.org/wiki/Emic_and_etic",
+  "https://en.wikipedia.org/wiki/Major_religious_groups"
+ ],
+ "lines": {
+  "voice": "what kind of sentence is this: said from inside, a report, or a ranking?",
+  "voice.i": "said from inside, as true",
+  "voice.o": "a report: it names who holds it",
+  "voice.r": "a ranking of traditions",
+  "voice.i1": "a Muslim says this as true; a report would begin: Muslims hold that",
+  "voice.i2": "a Christian says this as true; nobody is named as the one who holds it",
+  "voice.i3": "said by someone who keeps the day; a report would name who sees it so",
+  "voice.i4": "a Buddhist teaching, spoken as true",
+  "voice.i5": "Taught as true by many Hindus, and by Sikhs too. The sentence itself names nobody",
+  "voice.i6": "a Sikh teaching, given here as the reason itself",
+  "voice.i7": "said by someone who belongs to the river, as some Maori people do",
+  "voice.i8": "a Jain rule, spoken from inside",
+  "voice.i9": "a humanist speaks here; a worldview without gods has an inside too",
+  "voice.i10": "said as a plain duty, by someone who holds it",
+  "voice.i11": "spoken by someone who relies on it",
+  "voice.o1": "the words Muslims hold name whose belief it is",
+  "voice.o2": "for Christians: the writer reports and does not take a side",
+  "voice.o3": "it tells what people do and why, and says many",
+  "voice.o4": "Buddhists teach names the source",
+  "voice.o5": "it says where this is held, and that it is not everywhere",
+  "voice.o6": "it describes what happens there",
+  "voice.o7": "some groups, and speak of: a report",
+  "voice.o8": "it describes an aim and names whose it is",
+  "voice.o9": "it says who thinks so and leaves the question open",
+  "voice.o10": "a difference is named, but neither is called better",
+  "voice.o11": "in Shinto tells where this belongs; kami are the honored spirits or powers",
+  "voice.r1": "more advanced sets up a ladder",
+  "voice.r2": "not yet and real put one kind at the top",
+  "voice.r3": "purer is a ranking, whichever side it favors",
+  "voice.r4": "only takes away its worth, and ours is the yardstick",
+  "voice.r5": "many traditions pass on deep teaching by voice; a book is not a measure",
+  "voice.r6": "this ranks too, only with another winner",
+  "voice.r7": "simple, said twice, looks down",
+  "voice.r8": "before and proper make a ladder; people honor ancestors today",
+  "voice.r9": "age is used as a rank",
+  "voice.r10": "sadly and still say that they ought to have stopped",
+  "voice.r11": "praise for one side ranks as well",
+  "flaw.i1": "what does this question take for granted?",
+  "flaw.i1.why": "many traditions live in stories, songs and acts that are passed on by voice",
+  "flaw.i2": "what does this question take for granted?",
+  "flaw.i2.why": "it may be a mosque, a temple, a home, or no place at all",
+  "flaw.i3": "which change makes the sentence fairer?",
+  "flaw.i3.why": "over a billion people with many schools do not share one list",
+  "flaw.i4": "which reply fits best?",
+  "flaw.i4.why": "there are shared themes, but members often name real differences",
+  "flaw.i5": "what goes wrong?",
+  "flaw.i5.why": "worship can happen at home, in a field or at a spring",
+  "flaw.i6": "is it religion or economy?",
+  "flaw.i6.why": "the split into two boxes may be ours, not theirs",
+  "flaw.i7": "what goes wrong?",
+  "flaw.i7.why": "most Buddhists are not monks or nuns, and schools differ",
+  "flaw.i8": "what is hidden in her question?",
+  "flaw.i8.why": "The question assumes one God who made and judges everybody. Most Buddhists do not speak of such a God. Ask what Buddhists hope for, and how it is reached",
+  "flaw.i9": "what is wrong with the chart?",
+  "flaw.i9.why": "open columns fit more: what is honored, who teaches, how is it passed on",
+  "flaw.i10": "what does Sam take for granted?",
+  "flaw.i10.why": "in many traditions taking part is the heart of it",
+  "flaw.i11": "what should the museum add?",
+  "flaw.i11.why": "outsiders used the word to look down; the peoples are here today",
+  "flaw.i12": "what does this show?",
+  "flaw.i12.why": "clear borders between religions are not found everywhere",
+  "flaw.i13": "what should Nadia write?",
+  "flaw.i13.why": "the rule itself makes room for illness, travel and more",
+  "flaw.i14": "which step fails?",
+  "flaw.i14.why": "a founder is a feature of some traditions, not a sign of being complete",
+  "flaw.i15": "what is the fair first question?",
+  "flaw.i15.why": "first ask what it means to those whose story it is",
+  "flaw.i16": "what is the trouble?",
+  "flaw.i16.why": "for many Quakers the silence is the worship",
+  "flaw.i17": "what does a fair comparison ask?",
+  "flaw.i17.why": "an open question lets each answer in its own words",
+  "flaw.i18": "which reply is right?",
+  "flaw.i18.why": "a worldview is a picture of what is, what matters and how to live",
+  "flaw.i19": "what does the pair of headings do?",
+  "flaw.i19.why": "one side gets the word religion, the other only beliefs",
+  "flaw.i20": "what may you conclude?",
+  "flaw.i20.why": "Many Hindus meet the divine through an image. Many other people honor God without any image",
+  "flaw.i21": "what does this suggest?",
+  "flaw.i21.why": "medicine, family and the spirit world may belong together",
+  "flaw.i22": "which word should go?",
+  "flaw.i22.why": "strange to whom? the word says where the reporter stands",
+  "flaw.i23": "what is this step for?",
+  "flaw.i23.why": "the view from inside comes first; questions from outside may follow",
+  "flaw.i24": "what does she mix up?",
+  "flaw.i24.why": "you can describe a practice fairly without taking it up or giving up your own",
+  "flaw.i25": "what is missing?",
+  "flaw.i25.why": "two groups can come to a similar act on their own",
+  "flaw.i26": "which sentence is fairest?",
+  "flaw.i26.why": "a rule of a tradition and what each member does are two things",
+  "flaw.i27": "what should be changed?",
+  "flaw.i27.why": "comparing shows likeness and difference; a prize turns it into a ranking",
+  "flaw.i28": "what does it suggest?",
+  "flaw.i28.why": "words divide life in different ways",
+  "flaw.i29": "which word is the problem?",
+  "flaw.i29.why": "there are several Hindu accounts, so: a Hindu story",
+  "flaw.i30": "why does this matter today?",
+  "flaw.i30.why": "ask of any label: who made it, and what for?"
+ }
+}

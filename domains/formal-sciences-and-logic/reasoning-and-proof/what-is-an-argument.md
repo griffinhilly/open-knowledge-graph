@@ -20,48 +20,72 @@ status: validated
 # What Is an Argument?
 
 ## Core Idea
-In logic, an argument is not a disagreement or a fight — it is a structured set of statements where some statements (called premises) are offered as reasons to believe another statement (called the conclusion). Every argument has exactly this structure: one or more premises and a single conclusion. Learning to identify and construct arguments is the foundation of all formal reasoning, because it forces you to separate what you believe from why you believe it.
+In logic, an argument is not a quarrel. It is a claim together with at least one reason for it. The reasons are called premises, and the claim they support is the conclusion. “It is odd, so it is not 36” has one premise and one conclusion. To find the conclusion, ask “What am I meant to believe?” and then “Why should I?”
 
 ## How It's Best Learned
-Start with everyday examples: "It's raining, so I should bring an umbrella" has one premise and one conclusion. Have students identify the premise and conclusion in newspaper editorials, sports commentary, and mathematical claims. Then introduce signal words: "because," "since," and "given that" signal premises; "therefore," "so," and "it follows that" signal conclusions. Practice converting informal reasoning into explicit premise-conclusion form.
+You can work alone or with any partner.
+
+1. Look for the claim. What does the speaker want you to believe or do?
+2. Ask why. The answers in the text are the premises, or reasons.
+3. Test with “therefore”: say the premises, then “therefore”, then the conclusion. If it sounds upside down, turn it round.
+4. Look at signal words, but do not trust them. In “open since 2019”, “since” tells time.
+5. Write it line by line:
+   Premise 1
+   Premise 2
+   Conclusion
+6. Cover a premise. Does the conclusion still stand?
+
+If you are stuck, take a very short one: “It is odd, so it is not 36.” Then try a talk of three sentences.
 
 ## Common Misconceptions
-- Confusing the everyday meaning of "argument" (a dispute) with the logical meaning (a structured chain of reasoning). In logic, an argument can be perfectly calm and cooperative.
-- Thinking that having more premises always makes an argument stronger. A single strong premise can outweigh five weak ones.
-- Believing the conclusion must come last. In natural language, the conclusion often appears first ("You should study harder, because the test is tomorrow").
+- An argument is a quarrel. In logic, an argument can be as calm as a proof.
+- More premises make it stronger. One good reason can carry more than five weak ones.
+- The conclusion comes last. “You should take an umbrella, it is raining” begins with it.
+- “So”, “since” and “because” always mark an argument. “Open since 2019” only gives a date.
+- An if-then sentence is an argument. “If it rains, we stay in” says neither that it rains nor that we stay in.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following best describes an argument in logic?"
+- question: "Which of these is an argument in the logical sense?"
   type: multiple-choice
   options:
-    - "A heated disagreement between two people"
-    - "A set of premises offered as reasons to accept a conclusion"
-    - "Any statement that is true"
-    - "A question that requires evidence to answer"
+    - "The bus came at six, and then it began to rain."
+    - "It is odd, so it is not 36."
+    - "If it rains, we will stay in."
+    - "You are completely wrong, and you know it!"
   answer: 1
-  explanation: "In logic, an argument is a structured set of statements: premises (the evidence or reasons) and a conclusion (the claim being supported). It has nothing to do with emotional conflict — a logical argument can be written by one person in complete calm."
+  explanation: "“It is odd, so it is not 36” gives one reason for one claim. The bus sentence tells two events in a row. The if-then sentence says neither that it rains nor that we stay in. The shout gives no reason."
 
-- question: "In the statement 'Since all metals conduct electricity, and copper is a metal, copper must conduct electricity,' the conclusion is 'all metals conduct electricity.'"
+- question: "In “Copper conducts electricity, since it is a metal and all metals do”, the conclusion comes first."
   type: true-false
-  answer: false
-  explanation: "The word 'since' signals a premise, not a conclusion. The two premises are 'all metals conduct electricity' and 'copper is a metal.' The conclusion — signaled by 'must' — is 'copper conducts electricity.' Signal words help you locate which part of an argument is being supported and which parts do the supporting."
+  answer: true
+  explanation: "“Since” brings in the two reasons: copper is a metal, and all metals conduct. They back up the first part."
 
-- question: "Identify the premises and conclusion in this argument: 'The park closes at sunset. Sunset is at 7pm today. Therefore, the park closes at 7pm today.'"
+- question: "Write premises and conclusion: “The library must be closed by now. It closes at six, and it is half past seven.”"
   type: short-answer
-  answer: "Premise 1: The park closes at sunset. Premise 2: Sunset is at 7pm today. Conclusion: The park closes at 7pm today."
-  explanation: "The word 'therefore' directly signals the conclusion. Everything before it provides the reasons (premises) that lead to that conclusion. This argument has two premises that work together — neither alone would be sufficient to reach the conclusion."
+  answer: "Premise 1: The library closes at six. Premise 2: It is half past seven. Conclusion: The library is closed by now."
+  explanation: "The two premises work only together. “Must be” shows that the speaker draws a conclusion."
 ```
 
 ## Explainer
 
-You already know what it means for a statement to be true or false. An argument takes this further: it is a structured attempt to show that one statement (the conclusion) follows from other statements (the premises). The premises are your evidence; the conclusion is what you claim the evidence supports. Every argument you will ever encounter in logic, mathematics, science, or everyday life has this basic architecture.
+Two friends stand at a locked gate. One says, “The park is closed.” The other says, “No, it is not.” So far they only trade claims.
 
-Consider a simple example: "All squares have four sides. This shape is a square. Therefore, this shape has four sides." There are two premises (the general rule about squares, and the specific claim about this shape) and one conclusion (what follows about this shape's sides). The argument works because the conclusion is forced by the premises — if both premises are true, the conclusion cannot be false.
+Then the first one says, “It closes at sunset, and the sun is down.” Now there is an argument, and nobody has to shout. An argument is a claim with at least one reason. A reason is called a premise. The claim it backs is called the conclusion.
 
-The crucial skill is learning to separate the structure of an argument from whether you agree with it. A well-structured argument can have false premises ("All birds can fly; penguins are birds; therefore penguins can fly"). And a poorly structured argument can accidentally reach a true conclusion ("Some animals swim; dogs are animals; therefore some dogs swim" — the conclusion happens to be true, but the premises do not guarantee it). The structure is what logic evaluates, not the real-world truth of individual statements.
+Here is one to take apart: “Do not bother calling Ana. She is in the theater until ten, and her phone is off there.”
 
-Signal words are your best tool for dissecting arguments in natural language. Words like "because," "since," "given that," and "as" introduce premises. Words like "therefore," "so," "thus," "hence," and "it follows that" introduce conclusions. But be careful: everyday speech often omits signal words entirely, and sometimes the conclusion comes first. "You should wear a coat — it is freezing outside" puts the conclusion before the premise. Training yourself to spot the claim-and-evidence structure regardless of word order is fundamental to everything that follows in reasoning and proof.
+Step 1: ask what you are meant to do or believe. You are meant not to call Ana. This is the conclusion, and it stands first.
 
-Once you can reliably identify arguments, you are ready to ask the deeper question: is this argument any good? That question splits into two parts — are the premises true, and does the conclusion actually follow from them? The second question is the domain of logic, and it leads directly to the concepts of validity and soundness that you will study next.
+Step 2: ask why. “She is in the theater until ten.” “Her phone is off there.” These are two premises.
+
+Step 3: test the order. “She is in the theater until ten. Her phone is off there. Therefore there is no use in calling her now.” It runs well.
+
+Step 4: turn it round. “There is no use in calling her, therefore she is in the theater.” That runs badly.
+
+Signal words help. “Because”, “since” and “for” often come before a reason. “So”, “therefore” and “thus” often come before a conclusion. But “open since 2019” gives a date. “It was so cold that the lake froze” reports two facts.
+
+An if-then sentence alone is no argument. Add that the if-part is true, and it becomes one: “If it ends in 0, it is even. 340 ends in 0. So it is even.”
+
+Whether you like the conclusion is another question. First find the parts, then judge. To judge, ask two things. Are the premises true? Do they really support the conclusion? The next pages are about that.

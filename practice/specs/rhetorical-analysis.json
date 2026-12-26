@@ -1,0 +1,788 @@
+{
+ "topic": "rhetorical-analysis",
+ "learner": "self",
+ "understand": {
+  "how": "rhetorical analysis asks how a text works on its readers, not what it says (summary) and not whether it is right (evaluation)",
+  "chain": "three links: these words (evidence), this choice (strategy), this effect on these readers",
+  "alt": "a choice is only visible beside another one: what else could the writer have written here?",
+  "both": "you may find a text well made and wrong, or badly made and right",
+  "three": "three appeals: trust in the speaker (ethos), feeling (pathos), reasons (logos); one sentence can use more than one",
+  "maybe": "you cannot look into every reader; say: may, seems to, invites"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells analysis from summary and from an opinion on the subject"
+  },
+  "choice": {
+   "claim": "explain",
+   "does": "names the rhetorical choice at work in a line"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "writes one sentence with all three links"
+  },
+  "ad": {
+   "claim": "transfer",
+   "does": "analyzes a package or a poster"
+  }
+ },
+ "errors": {
+  "takes-summary-for-analysis": {
+   "looks": "takes a summary for analysis",
+   "suggests": "it is about the text, so it seems right",
+   "next": "does it say what the writer does, or only what the writer says?"
+  },
+  "takes-opinion-for-analysis": {
+   "looks": "takes agreeing or disagreeing for analysis",
+   "suggests": "a strong opinion sounds like an analysis",
+   "next": "is it about the thing or about the words?"
+  },
+  "takes-analysis-for-summary": {
+   "looks": "takes analysis for a summary",
+   "suggests": "it also mentions what the text says",
+   "next": "does it name a choice and an effect?"
+  },
+  "takes-analysis-for-opinion": {
+   "looks": "takes analysis for an opinion on the subject",
+   "suggests": "it judges an effect, not a view",
+   "next": "does it say whether the writer is right?"
+  },
+  "mixes-summary-and-opinion": {
+   "looks": "mixes up summary and opinion",
+   "suggests": "both leave out the how",
+   "next": "does the speaker agree or disagree, or only report?"
+  },
+  "names-a-choice-that-is-not-there": {
+   "looks": "names a choice that the line does not show",
+   "suggests": "the name sounds familiar",
+   "next": "point to the very words that do it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "summary-opinion-or-analysis",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "s": "Summary: it says what the text says",
+     "j": "Opinion: it says who is right about the subject",
+     "h": "Analysis: it says how the text works"
+    },
+    "items": [
+     {
+      "t": "The letter asks the town to keep the old bridge.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "j": "mixes-summary-and-opinion",
+       "h": "takes-summary-for-analysis"
+      }
+     },
+     {
+      "t": "First the speaker tells of her childhood, then of the flood.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "j": "mixes-summary-and-opinion",
+       "h": "takes-summary-for-analysis"
+      }
+     },
+     {
+      "t": "On the poster stands the day when the pool opens: June 1.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "j": "mixes-summary-and-opinion",
+       "h": "takes-summary-for-analysis"
+      }
+     },
+     {
+      "t": "Three reasons why bees are dying are named in the article.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "j": "mixes-summary-and-opinion",
+       "h": "takes-summary-for-analysis"
+      }
+     },
+     {
+      "t": "In the last paragraph the writer thanks her teachers.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "j": "mixes-summary-and-opinion",
+       "h": "takes-summary-for-analysis"
+      }
+     },
+     {
+      "t": "The author believes that zoos should be closed.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "j": "mixes-summary-and-opinion",
+       "h": "takes-summary-for-analysis"
+      }
+     },
+     {
+      "t": "A bus driver saves a child: that is the story of the speech.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "j": "mixes-summary-and-opinion",
+       "h": "takes-summary-for-analysis"
+      }
+     },
+     {
+      "t": "You see a family at breakfast with a yellow box.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "j": "mixes-summary-and-opinion",
+       "h": "takes-summary-for-analysis"
+      }
+     },
+     {
+      "t": "According to the report, half of the wells are dry.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "j": "mixes-summary-and-opinion",
+       "h": "takes-summary-for-analysis"
+      }
+     },
+     {
+      "t": "The writer compares two towns and prefers the smaller one.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "j": "mixes-summary-and-opinion",
+       "h": "takes-summary-for-analysis"
+      }
+     },
+     {
+      "t": "The town should indeed keep the old bridge.",
+      "g": "j",
+      "w": "j1",
+      "e": {
+       "s": "mixes-summary-and-opinion",
+       "h": "takes-opinion-for-analysis"
+      }
+     },
+     {
+      "t": "She is wrong: a flood is no reason to move away.",
+      "g": "j",
+      "w": "j2",
+      "e": {
+       "s": "mixes-summary-and-opinion",
+       "h": "takes-opinion-for-analysis"
+      }
+     },
+     {
+      "t": "June 1 is far too late for a pool to open.",
+      "g": "j",
+      "w": "j3",
+      "e": {
+       "s": "mixes-summary-and-opinion",
+       "h": "takes-opinion-for-analysis"
+      }
+     },
+     {
+      "t": "Bees matter less than the article claims.",
+      "g": "j",
+      "w": "j4",
+      "e": {
+       "s": "mixes-summary-and-opinion",
+       "h": "takes-opinion-for-analysis"
+      }
+     },
+     {
+      "t": "I disagree with the author, for zoos do more good than harm.",
+      "g": "j",
+      "w": "j5",
+      "e": {
+       "s": "mixes-summary-and-opinion",
+       "h": "takes-opinion-for-analysis"
+      }
+     },
+     {
+      "t": "What the driver did was only his duty.",
+      "g": "j",
+      "w": "j6",
+      "e": {
+       "s": "mixes-summary-and-opinion",
+       "h": "takes-opinion-for-analysis"
+      }
+     },
+     {
+      "t": "That cereal has too much salt, whatever the ad says.",
+      "g": "j",
+      "w": "j7",
+      "e": {
+       "s": "mixes-summary-and-opinion",
+       "h": "takes-opinion-for-analysis"
+      }
+     },
+     {
+      "t": "Yes, wells should be checked every year; the report has it right.",
+      "g": "j",
+      "w": "j8",
+      "e": {
+       "s": "mixes-summary-and-opinion",
+       "h": "takes-opinion-for-analysis"
+      }
+     },
+     {
+      "t": "Nobody should go to sea without a radio, as the sailor in the song did.",
+      "g": "j",
+      "w": "j9",
+      "e": {
+       "s": "mixes-summary-and-opinion",
+       "h": "takes-opinion-for-analysis"
+      }
+     },
+     {
+      "t": "Small towns are friendlier, so the writer has a point.",
+      "g": "j",
+      "w": "j10",
+      "e": {
+       "s": "mixes-summary-and-opinion",
+       "h": "takes-opinion-for-analysis"
+      }
+     },
+     {
+      "t": "By calling the bridge “she,” the letter makes it sound like an old friend.",
+      "g": "h",
+      "w": "h1",
+      "e": {
+       "s": "takes-analysis-for-summary",
+       "j": "takes-analysis-for-opinion"
+      }
+     },
+     {
+      "t": "The childhood scene comes first, so that we may like the speaker before the flood arrives.",
+      "g": "h",
+      "w": "h2",
+      "e": {
+       "s": "takes-analysis-for-summary",
+       "j": "takes-analysis-for-opinion"
+      }
+     },
+     {
+      "t": "The date stands in letters as tall as a hand, which catches even people who walk past.",
+      "g": "h",
+      "w": "h3",
+      "e": {
+       "s": "takes-analysis-for-summary",
+       "j": "takes-analysis-for-opinion"
+      }
+     },
+     {
+      "t": "Three short reasons in a row sound like three knocks on a door.",
+      "g": "h",
+      "w": "h4",
+      "e": {
+       "s": "takes-analysis-for-summary",
+       "j": "takes-analysis-for-opinion"
+      }
+     },
+     {
+      "t": "The thanks come last and leave a warm feeling behind the hard demands.",
+      "g": "h",
+      "w": "h5",
+      "e": {
+       "s": "takes-analysis-for-summary",
+       "j": "takes-analysis-for-opinion"
+      }
+     },
+     {
+      "t": "The author lets a zookeeper speak against her and so appears fair.",
+      "g": "h",
+      "w": "h6",
+      "e": {
+       "s": "takes-analysis-for-summary",
+       "j": "takes-analysis-for-opinion"
+      }
+     },
+     {
+      "t": "“A child, a rope, four seconds”: without verbs the scene seems to move faster.",
+      "g": "h",
+      "w": "h7",
+      "e": {
+       "s": "takes-analysis-for-summary",
+       "j": "takes-analysis-for-opinion"
+      }
+     },
+     {
+      "t": "The yellow box is the only bright thing, so the eye may go there first.",
+      "g": "h",
+      "w": "h8",
+      "e": {
+       "s": "takes-analysis-for-summary",
+       "j": "takes-analysis-for-opinion"
+      }
+     },
+     {
+      "t": "“Half of the wells” may hit harder than “47 of 95 wells,” though it is less exact.",
+      "g": "h",
+      "w": "h9",
+      "e": {
+       "s": "takes-analysis-for-summary",
+       "j": "takes-analysis-for-opinion"
+      }
+     },
+     {
+      "t": "The refrain returns each time a little slower, as if the singer feared the end.",
+      "g": "h",
+      "w": "h10",
+      "e": {
+       "s": "takes-analysis-for-summary",
+       "j": "takes-analysis-for-opinion"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-choice-is-at-work",
+   "can": "choice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "choice",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“we cannot dedicate, we cannot consecrate, we cannot hallow this ground” (Abraham Lincoln, 1863)",
+      "a": "repetition: the same beginning three times",
+      "no": {
+       "rhetorical question: no answer is expected": "names-a-choice-that-is-not-there",
+       "statistics: an exact number": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“With malice toward none, with charity for all” (Abraham Lincoln, 1865)",
+      "a": "antithesis: two opposites in the same form",
+      "no": {
+       "anecdote: a small story from the speaker’s life": "names-a-choice-that-is-not-there",
+       "concession: a point for the other side": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The world will little note nor long remember what we say here, but it can never forget what they did here.” (Abraham Lincoln, 1863)",
+      "a": "contrast: their deeds against his words",
+      "no": {
+       "statistics: an exact number": "names-a-choice-that-is-not-there",
+       "personal experience of the speaker": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Do you want your street to be a parking lot?”",
+      "a": "rhetorical question: it expects a no",
+      "no": {
+       "concession: a point for the other side": "names-a-choice-that-is-not-there",
+       "repetition: the same beginning several times": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Yes, the new roof is expensive. It is still cheaper than a wet library.”",
+      "a": "concession: a point for the other side comes first",
+      "no": {
+       "rhetorical question: no answer is expected": "names-a-choice-that-is-not-there",
+       "imagery: a detail for nose or ear": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The hall smelled of wet coats and oranges.”",
+      "a": "imagery: a detail for the senses",
+      "no": {
+       "contrast: then against now, side by side": "names-a-choice-that-is-not-there",
+       "call to action: do this": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“We planted 312 trees. You can count them.”",
+      "a": "exact number: one that can be checked",
+      "no": {
+       "metaphor: one thing is called another": "names-a-choice-that-is-not-there",
+       "concession: a point for the other side": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“I have driven this bus for thirty years.”",
+      "a": "ethos: the speaker’s practice wins trust",
+      "no": {
+       "rhetorical question: no answer is expected from the listeners": "names-a-choice-that-is-not-there",
+       "antithesis: two opposites": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Our town is a coat with one button left.”",
+      "a": "metaphor: one thing is called another",
+      "no": {
+       "statistics: a number from a study": "names-a-choice-that-is-not-there",
+       "call to action: the readers are told what to do": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“First they closed the mill. Then the shop. Then the school.”",
+      "a": "climax: a row that gets heavier",
+      "no": {
+       "concession: a point for the other side": "names-a-choice-that-is-not-there",
+       "metaphor: one thing is called another": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“My neighbor Ida, eighty-one, carries her water up four floors.”",
+      "a": "example: one person stands for many",
+      "no": {
+       "rhetorical question: no answer is expected": "names-a-choice-that-is-not-there",
+       "antithesis: two opposites in the same form": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“We all know how it feels to be left out.”",
+      "a": "inclusive “we”: the readers are drawn in",
+      "no": {
+       "exact number: one that can be checked by anybody": "names-a-choice-that-is-not-there",
+       "anecdote: a story from the speaker’s life": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Some call it a swamp. The herons call it home.”",
+      "a": "word choice: two names for one place",
+      "no": {
+       "ethos: the speaker’s practice wins trust": "names-a-choice-that-is-not-there",
+       "call to action: the readers are told what to do": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“If a child of five can share, so can a city.”",
+      "a": "analogy: from a small case to a large one",
+      "no": {
+       "imagery: a detail for eye, ear or nose": "names-a-choice-that-is-not-there",
+       "exact number: one that can be checked in a record": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“They promised us a bridge. We got a sign that says: bridge.”",
+      "a": "irony: what came mocks what was promised",
+      "no": {
+       "ethos: practice wins trust": "names-a-choice-that-is-not-there",
+       "rhetorical question": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“I was against this plan myself, until I walked the road at night.”",
+      "a": "anecdote: a change of mind is told",
+      "no": {
+       "metaphor: one thing is called another": "names-a-choice-that-is-not-there",
+       "repetition: the same beginning several times": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“It was not a mistake. It was a choice.”",
+      "a": "correction: one word is replaced by another",
+      "no": {
+       "statistics: a number from a study": "names-a-choice-that-is-not-there",
+       "imagery: a detail for the senses": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“The soup is cold, and so is the welcome.”",
+      "a": "wordplay: one word in two senses",
+      "no": {
+       "concession: a point for the other side comes first": "names-a-choice-that-is-not-there",
+       "call to action: do this": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Who fixed the pump? Who opened the gate? Who stayed?”",
+      "a": "repetition: each question opens with the same word",
+      "no": {
+       "concession: a point for the other side": "names-a-choice-that-is-not-there",
+       "exact number: one that can be checked": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Go and see it. Take your shoes off. Then vote.”",
+      "a": "call to action: three short commands",
+      "no": {
+       "metaphor: one thing is called another": "names-a-choice-that-is-not-there",
+       "ethos: the speaker’s practice wins trust": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“You will say that it costs too much. I said that too.”",
+      "a": "counterargument: the objection is named first",
+      "no": {
+       "imagery: a detail for eye, ear or nose in the text": "names-a-choice-that-is-not-there",
+       "climax: a row that gets heavier": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Nobody was hurt. This time.”",
+      "a": "fragment: two last words turn the sense round",
+      "no": {
+       "statistics: an exact number": "names-a-choice-that-is-not-there",
+       "analogy: from a small case to a very large one": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“The old bridge groans when a truck wakes it.”",
+      "a": "personification: a thing acts like a person",
+      "no": {
+       "concession: a point for the other side": "names-a-choice-that-is-not-there",
+       "rhetorical question: no answer is expected": "names-a-choice-that-is-not-there"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“I have told you a thousand times: shut the gate!”",
+      "a": "hyperbole: an exaggeration that nobody takes literally",
+      "no": {
+       "exact number: one that can be checked": "names-a-choice-that-is-not-there",
+       "antithesis: two opposites": "names-a-choice-that-is-not-there"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-links-in-one-sentence",
+   "can": "chain",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“They promised us a bridge. We got a sign that says: bridge.”",
+      "r": "people of a village at a meeting"
+     },
+     {
+      "l": "“I have driven this bus for thirty years.”",
+      "r": "a town council"
+     },
+     {
+      "l": "“Fourscore and seven years ago our fathers brought forth on this continent a new nation”",
+      "r": "the crowd at a soldiers’ cemetery in 1863; “fourscore and seven” means eighty-seven"
+     },
+     {
+      "l": "“Our town is a coat with one button left.”",
+      "r": "readers of a local paper"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the line: {l} it speaks to: {r}",
+   "ask": "link 1, evidence: which words strike you? copy them | link 2, choice: what does the writer do with them? | link 3, effect: what may that do to these readers? | write a plain version of the line and lay it beside the first: what is gone? | now one sentence with all three links: “By ..., the writer ..., so that ...” | somebody writes: “This line uses pathos.” what is missing in this analysis? | name readers on whom the line would fail",
+   "watch": [
+    {
+     "see": "your sentence retells the line",
+     "means": "link 2 is missing",
+     "next": "begin with “By” and a verb"
+    },
+    {
+     "see": "you write: “It makes it interesting.”",
+     "means": "true for anything",
+     "next": "interesting how? what does the reader expect, see or fear?"
+    },
+    {
+     "see": "you say that every reader feels it",
+     "means": "nobody can know that",
+     "next": "write “may,” or name the readers"
+    },
+    {
+     "see": "you say whether the line is right",
+     "means": "that is a second step",
+     "next": "finish the three links first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "take-a-package-apart",
+   "can": "ad",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a food package"
+     },
+     {
+      "o": "a poster for an event"
+     },
+     {
+      "o": "the cover of a book"
+     },
+     {
+      "o": "a flyer that came with the mail"
+     }
+    ]
+   },
+   "materials": "the object, or a photo of it",
+   "setup": "take {o}",
+   "ask": "cover it, then look for three seconds: what did you see first? why that? | find one choice in the words, one in the picture or the color, one in the order | for each: what else could have stood here? what does the choice do? | which appeal does it use: trust (ethos), feeling (pathos), reasons (logos), or several at once? | what does it not tell you? | is it well made? and is it right or good for you? keep these two answers apart | say your analysis in three sentences",
+   "watch": [
+    {
+     "see": "you list: “red, large, funny”",
+     "means": "choices without effects",
+     "next": "add “so that” to each"
+    },
+    {
+     "see": "you find only tricks",
+     "means": "a clear label is a choice too",
+     "next": "name one choice that helps you"
+    },
+    {
+     "see": "you like it, so you call it well made",
+     "means": "liking and working are two things",
+     "next": "for whom would it not work?"
+    },
+    {
+     "see": "you see nothing special",
+     "means": "ask what would strike somebody from another country",
+     "next": "change one thing in your mind and compare"
+    }
+   ],
+   "safety": "look at what you have at home or in the library; no need to buy or to order anything"
+  }
+ ],
+ "left_out": {
+  "living politicians and parties": "none are used",
+  "whether Lincoln was right": "not scored",
+  "sorting lines into ethos, pathos and logos": "they overlap; not scored, only named",
+  "long written essays": "analytical-writing"
+ },
+ "sources": [
+  "https://www.clemson.edu/centers-institutes/writing/writing-resources/writing-resources/rhetorical-analysis.html",
+  "https://avalon.law.yale.edu/19th_century/gettyb.asp",
+  "https://avalon.law.yale.edu/19th_century/lincoln2.asp"
+ ],
+ "lines": {
+  "kind.s1": "it reports the wish of the letter",
+  "kind.s2": "it reports the order of the parts, but no effect",
+  "kind.s3": "it reports a fact from the poster",
+  "kind.s4": "it reports the reasons, but no effect",
+  "kind.s5": "it reports what stands at the end",
+  "kind.s6": "it reports the author’s view and does not answer it",
+  "kind.s7": "it reports the subject of the speech",
+  "kind.s8": "it reports what the ad shows",
+  "kind.s9": "it reports the result",
+  "kind.s10": "it reports the preference and does not answer it",
+  "kind.j1": "it answers the question of the bridge itself",
+  "kind.j2": "it disputes the matter of the flood",
+  "kind.j3": "it judges the date",
+  "kind.j4": "it doubts the claim about bees",
+  "kind.j5": "it takes a side on zoos",
+  "kind.j6": "it judges the deed",
+  "kind.j7": "it judges the food, not the ad",
+  "kind.j8": "it agrees on the matter of the wells",
+  "kind.j9": "it judges the sailor’s decision",
+  "kind.j10": "it takes a side on towns",
+  "kind.h1": "it names a word and its effect",
+  "kind.h2": "it names an order and its effect",
+  "kind.h3": "it names a size and its effect",
+  "kind.h4": "it names a row of three and its effect",
+  "kind.h5": "it names a place in the text and its effect",
+  "kind.h6": "It names a concession, a point that is granted, and its effect.",
+  "kind.h7": "it names a missing part and its effect",
+  "kind.h8": "it names a color and its effect",
+  "kind.h9": "it names a wording and its effect",
+  "kind.h10": "it names a change of speed and its effect",
+  "kind": "Somebody writes about a text. What does this sentence do?",
+  "kind.s": "you learn what stands in the text, not how it works",
+  "kind.j": "it answers the text and speaks about the matter itself",
+  "kind.h": "it names a choice of the writer and what the choice does",
+  "choice.i1": "Which rhetorical choice is at work in this line?",
+  "choice.i1.why": "the words “we cannot” open each part",
+  "choice.i2": "Which rhetorical choice is at work in this line?",
+  "choice.i2.why": "the words “malice” and “none” stand against “charity” and “all”",
+  "choice.i3": "Which rhetorical choice is at work in this line?",
+  "choice.i3.why": "the words “what we say here” stand against “what they did here”",
+  "choice.i4": "Which rhetorical choice is at work in this line?",
+  "choice.i4.why": "the words “do you want” leave only one easy answer",
+  "choice.i5": "Which rhetorical choice is at work in this line?",
+  "choice.i5.why": "the word “yes” grants the price before the answer comes",
+  "choice.i6": "Which rhetorical choice is at work in this line?",
+  "choice.i6.why": "the words “wet coats and oranges” speak to the nose",
+  "choice.i7": "Which rhetorical choice is at work in this line?",
+  "choice.i7.why": "the number “312” is exact, and “you can count them” offers a test",
+  "choice.i8": "Which rhetorical choice is at work in this line?",
+  "choice.i8.why": "the words “for thirty years” show practice",
+  "choice.i9": "Which rhetorical choice is at work in this line?",
+  "choice.i9.why": "the words “a coat” are said of a town",
+  "choice.i10": "Which rhetorical choice is at work in this line?",
+  "choice.i10.why": "the row “mill,” “shop,” “school” comes closer to the children",
+  "choice.i11": "Which rhetorical choice is at work in this line?",
+  "choice.i11.why": "the name “Ida” gives a problem of many people a face",
+  "choice.i12": "Which rhetorical choice is at work in this line?",
+  "choice.i12.why": "the words “we all” count the reader in",
+  "choice.i13": "Which rhetorical choice is at work in this line?",
+  "choice.i13.why": "the word “swamp” stands against “home”",
+  "choice.i14": "Which rhetorical choice is at work in this line?",
+  "choice.i14.why": "the words “so can” carry the case from the child to the city",
+  "choice.i15": "Which rhetorical choice is at work in this line?",
+  "choice.i15.why": "the word “bridge” returns, but only on a sign",
+  "choice.i16": "Which rhetorical choice is at work in this line?",
+  "choice.i16.why": "the words “until I walked” begin a small story",
+  "choice.i17": "Which rhetorical choice is at work in this line?",
+  "choice.i17.why": "the word “choice” takes the place of “mistake”",
+  "choice.i18": "Which rhetorical choice is at work in this line?",
+  "choice.i18.why": "the word “cold” is said of soup and of a welcome",
+  "choice.i19": "Which rhetorical choice is at work in this line?",
+  "choice.i19.why": "the word “who” opens each question",
+  "choice.i20": "Which rhetorical choice is at work in this line?",
+  "choice.i20.why": "the verbs “go,” “take” and “vote” tell the reader what to do",
+  "choice.i21": "Which rhetorical choice is at work in this line?",
+  "choice.i21.why": "the words “you will say” speak the reader’s objection",
+  "choice.i22": "Which rhetorical choice is at work in this line?",
+  "choice.i22.why": "the words “this time” stand alone and take back the calm",
+  "choice.i23": "Which rhetorical choice is at work in this line?",
+  "choice.i23.why": "the words “groans” and “wakes” treat a bridge like a person",
+  "choice.i24": "Which rhetorical choice is at work in this line?",
+  "choice.i24.why": "the words “a thousand times” are not a count"
+ }
+}

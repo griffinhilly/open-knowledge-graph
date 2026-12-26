@@ -1,0 +1,154 @@
+{
+ "title": "Tabs and windows",
+ "intro": "You are learning to sort your tabs and windows by task. That helps you find the page you need.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two ideas that sit close together may still be one thing for you.",
+   "next": "Say in one sentence what the one does and the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this word yet.",
+   "next": "Read its meaning on the page once more. Then find the word in the clue that decides."
+  },
+  "keeps-to-be-safe": {
+   "means": "You kept a page open that is done or needed much later. You may fear to lose it.",
+   "next": "Ask: how would you find it again tomorrow?"
+  },
+  "closes-too-soon": {
+   "means": "You closed a page that is still needed. You may want a clean row at any price.",
+   "next": "Ask: what will you do in the next ten minutes?"
+  },
+  "saves-everything": {
+   "means": "You saved a page that nobody will need again. That moves the mess into the bookmarks.",
+   "next": "Ask: when exactly will you open it?"
+  }
+ },
+ "tasks": {
+  "which-keys": {
+   "title": "Which keys?",
+   "about": "This checks that you know which keyboard shortcut does a task."
+  },
+  "keep-save-close": {
+   "title": "Keep, save or close?",
+   "about": "This checks that you can choose what to do with a tab, for a reason."
+  },
+  "windows-on-paper": {
+   "title": "Windows on paper",
+   "materials": "Ten slips of paper, two sheets and a pencil.",
+   "setup": "The sheets are windows, and the slips are tabs.\nThe work: {job}.\nAlso open: {also}.",
+   "say": "Write on slips the pages you would open.\nLay them onto the sheets, one sheet for each task.\nThen compare with this plan: {v}.\nSay for each slip: now, later or done.\nTake away until each slip can be read at a glance.\nA new question comes up in the middle. Where does its slip go?\nWhat would you do at the end of the sitting?",
+   "watch": [
+    {
+     "see": "If you put everything on one sheet.",
+     "means": "That works with five pages, hardly with fifteen.",
+     "next": "Add five more slips and look for one."
+    },
+    {
+     "see": "If you took a sheet for each page.",
+     "means": "Then the windows become the mess.",
+     "next": "Ask: which pages belong to one task?"
+    },
+    {
+     "see": "If you forgot the end of the sitting.",
+     "means": "Open tabs are a to-do list without words.",
+     "next": "Ask: which slips do you save, and which go?"
+    }
+   ]
+  },
+  "advice-for-a-tab-collector": {
+   "title": "Advice for Lin",
+   "materials": "Paper and a pencil.",
+   "setup": "Lin is a made-up person. Lin {p}.",
+   "say": "First say what is good about it, since Lin has a reason.\nThen name what it costs Lin on one afternoon.\nGive one change, only one, small enough to begin today.\nThen compare with this view: {v}.\nHow will Lin notice after a week that it helped?\nArgue against your own advice. For whom would it be wrong?",
+   "watch": [
+    {
+     "see": "If you laughed at Lin.",
+     "means": "Most people know this habit from themselves.",
+     "next": "Ask: which reason does Lin have?"
+    },
+    {
+     "see": "If you gave five rules.",
+     "means": "Nobody keeps five at once.",
+     "next": "Choose the one that saves the most."
+    },
+    {
+     "see": "If you named an exact number of tabs.",
+     "means": "No number is proven.",
+     "next": "Say how one notices that there are too many."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "keys": "On Windows or a Chromebook, with Chrome or Edge: which shortcut? Tap one. Then tap the check mark.",
+  "keys.why": "T stands for tab, N for new window and W closes. Shift often turns something round.",
+  "keys.w1": "T for tab.",
+  "keys.w2": "Open a new tab, then type the address there.",
+  "keys.w3": "A new tab for the new search.",
+  "keys.w4": "W closes only the tab in front.",
+  "keys.w5": "W closes only the tab in front.",
+  "keys.w6": "It brings the last closed tab back.",
+  "keys.w7": "Each press brings one back.",
+  "keys.w8": "Tab walks to the right.",
+  "keys.w9": "Each press goes one farther.",
+  "keys.w10": "Shift turns the direction round.",
+  "keys.w11": "Shift turns the direction round.",
+  "keys.w12": "The number is the place in the row.",
+  "keys.w13": "Numbers jump, Tab walks.",
+  "keys.w14": "9 always means the last, however many there are.",
+  "keys.w15": "9 is the last, not the ninth.",
+  "keys.w16": "N for new window.",
+  "keys.w17": "One window for each task.",
+  "keys.w18": "F for find.",
+  "keys.w19": "F searches only the page in front.",
+  "keys.w20": "F for find.",
+  "keys.w21": "D makes a bookmark.",
+  "keys.w22": "Save first, then close.",
+  "keys.w23": "H for history.",
+  "keys.w24": "The history lists it with the time.",
+  "tab": "You clean up your tabs. What fits this one best? Tap one. Then tap the check mark.",
+  "tab.k": "It is needed in what you are doing right now.",
+  "tab.s": "It will be needed, but not in this sitting.",
+  "tab.c": "It is done, or found again in a moment.",
+  "tab.w1": "You work in it.",
+  "tab.w2": "You look at it every minute.",
+  "tab.w3": "Closing may lose what you typed.",
+  "tab.w4": "You go back to it all the time.",
+  "tab.w5": "You still need it for some minutes.",
+  "tab.w6": "It runs beside your work.",
+  "tab.w7": "Closing loses the place.",
+  "tab.w8": "Closing may lose it.",
+  "tab.w9": "You need both side by side.",
+  "tab.w10": "Closing may stop it.",
+  "tab.w11": "You need it, but later.",
+  "tab.w12": "You will open them many times.",
+  "tab.w13": "It need not wait open for days.",
+  "tab.w14": "A bookmark is always one click away.",
+  "tab.w15": "You will be back.",
+  "tab.w16": "Tomorrow you must find it again.",
+  "tab.w17": "It is not needed until then.",
+  "tab.w18": "They are needed later, and hard to find again.",
+  "tab.w19": "The address is enough until then.",
+  "tab.w20": "A regular visit deserves a bookmark.",
+  "tab.w21": "It did its job.",
+  "tab.w22": "Tomorrow it will be out of date.",
+  "tab.w23": "The answer is found in a second.",
+  "tab.w24": "Nobody asked for it.",
+  "tab.w25": "There is nothing in it.",
+  "tab.w26": "One is enough.",
+  "tab.w27": "It has done its job.",
+  "tab.w28": "They are read.",
+  "tab.w29": "It was never needed.",
+  "tab.w30": "It holds nothing.",
+  "keys.w25": "T for tab.",
+  "keys.w26": "W closes only the tab in front.",
+  "keys.w27": "It brings the last closed tab back.",
+  "keys.w28": "F finds the word on the page in front.",
+  "keys.w29": "D makes a bookmark.",
+  "keys.w30": "The history lists pages by day."
+ }
+}

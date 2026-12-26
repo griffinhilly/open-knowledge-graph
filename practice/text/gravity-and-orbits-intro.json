@@ -1,0 +1,206 @@
+{
+ "title": "Gravity and orbits",
+ "intro": "You are learning how gravity, the pull between all things with mass, keeps moons, planets and satellites on their paths.",
+ "errors": {
+  "thinks-no-gravity-in-space": {
+   "means": "You may think there is no gravity in space, since floating looks like it.",
+   "next": "Ask what bends the path of the space station."
+  },
+  "thinks-it-needs-a-push": {
+   "means": "You may be looking for something that pushes the body along, as things on Earth stop without a push.",
+   "next": "Ask what would slow it down up there."
+  },
+  "thinks-heavy-falls-faster": {
+   "means": "You may expect the heavy thing to fall faster, since air makes a leaf slow.",
+   "next": "Ask what happens without air."
+  },
+  "mixes-up-stronger-and-weaker": {
+   "means": "The effect of distance, mass or speed may have turned round.",
+   "next": "Ask whether it is closer or farther, with more mass or less."
+  },
+  "sees-a-change-where-none-is": {
+   "means": "Something else may seem to change the pull because it sounds important.",
+   "next": "Remember that only mass and distance count."
+  },
+  "thinks-it-flies-outward": {
+   "means": "You may expect the body to fly outward when the pull ends, as in a turning car.",
+   "next": "Ask which way it was moving at that moment."
+  },
+  "slips-in-the-numbers": {
+   "means": "A sum has slipped, perhaps without squaring.",
+   "next": "Twice as far means 2 × 2, so a quarter of the pull."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "stronger-weaker-or-same": {
+   "title": "Stronger, weaker or same?",
+   "about": "This checks that you can tell what changes the pull of gravity and what does not."
+  },
+  "falling-and-missing": {
+   "title": "Falling and missing",
+   "about": "This checks that you can explain orbits, work with distance and time, and find a wrong step."
+  },
+  "newtons-mountain": {
+   "title": "Newton's mountain",
+   "materials": "paper, pencil, something round to draw a circle with",
+   "setup": "Picture a mountain higher than the air. A ball leaves it sideways at {v} kilometers a second.",
+   "say": "1. Draw a large circle with a small mountain on top.\n2. After one second the ball has gone {v} kilometers and fallen 5 meters.\n3. The ground there has curved away by about {g} meters.\n4. Does the ball get lower, stay as high or get higher?\n5. Draw its path, then compare: {e}.\n6. Finish: “An orbit is … and needs no push, because …”\n7. What have we left out about the real Earth?",
+   "watch": [
+    {
+     "see": "If your ball stops falling when it is fast:",
+     "means": "Speed seems to beat gravity in your drawing.",
+     "next": "Look again, since it falls 5 meters each time."
+    },
+    {
+     "see": "If you give it an engine:",
+     "means": "It seems to need a push.",
+     "next": "Ask what slows it where there is no air."
+    },
+    {
+     "see": "If you name the air and the mountains:",
+     "means": "You know the limits of the picture.",
+     "next": "Say why real satellites fly more than 100 miles up."
+    },
+    {
+     "see": "If the drawing is far off scale:",
+     "means": "It has to be, or nothing would show.",
+     "next": "Write that beside it."
+    }
+   ],
+   "safety": "Do this on paper only. Do not throw, shoot or whirl anything on a string.",
+   "values": {
+    "it has fallen 5 meters, the ground has dropped 1.3: it lands": "the ball has fallen 5 meters and the ground has dropped 1.3, so it lands",
+    "both 5 meters: it keeps its height, it circles": "both drop 5 meters, so it keeps its height and circles",
+    "the ground has dropped more than the ball: it climbs, on a long path that brings it back": "the ground has dropped more than the ball, so it climbs on a long path that brings it back"
+   }
+  },
+  "explain-the-floating": {
+   "title": "Explain the floating",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{c}”",
+   "say": "1. Why does it sound right? What have people seen that makes them say it?\n2. Use this: {n}.\n3. Explain the floating in two or three sentences, with “fall” and “together.”\n4. Draw the station with arrows for pull and motion.\n5. Does a cup float in a level plane, in a still car, at the top of a roller coaster hill?\n6. What does your explanation leave out?",
+   "watch": [
+    {
+     "see": "If you write that gravity is weaker there:",
+     "means": "That is true, but it does not explain the floating.",
+     "next": "Ask whether nine tenths is weak."
+    },
+    {
+     "see": "If your arrow for the pull points outward:",
+     "means": "The feeling of a turning car is at work.",
+     "next": "Turn the arrow toward the center of the Earth."
+    },
+    {
+     "see": "If you say no, no, and yes for a moment:",
+     "means": "Your explanation holds.",
+     "next": "Find a fourth case yourself."
+    },
+    {
+     "see": "If the listener still says there is no gravity:",
+     "means": "One try is seldom enough.",
+     "next": "Ask them what bends the path of the station."
+    }
+   ],
+   "values": {
+    "There is no gravity in space.": "There is no gravity in space.",
+    "Astronauts float because they are so far away.": "Astronauts float because they are so far away.",
+    "A satellite stays up because all pulls on it are in balance.": "A satellite stays up because all pulls on it are in balance.",
+    "the Moon is a thousand times farther away than the station, and the Earth still holds it": "the Moon is a thousand times farther away than the station, and the Earth still holds it",
+    "the station is about 250 miles up: a morning of driving, if one could drive upward": "the station is about 250 miles up, a morning of driving if one could drive upward",
+    "if all pulls canceled out, it would fly straight on and not in a curve": "if all pulls canceled out, it would fly straight on and not in a curve"
+   }
+  }
+ },
+ "lines": {
+  "pull": "What happens to the pull of gravity between the two? Tap one. Then tap the check mark.",
+  "pull.s": "There is more mass or less distance.",
+  "pull.w": "There is less mass or more distance.",
+  "pull.n": "Neither the masses nor the distance change.",
+  "pull.w1": "The distance gets less, so the pull grows.",
+  "pull.w2": "The distance to the Sun gets less, so the pull grows.",
+  "pull.w3": "The distance to the center of the Earth gets less, so the pull grows.",
+  "pull.w4": "The star has more mass, so the pull grows.",
+  "pull.w5": "You and the pack have more mass, so the pull grows.",
+  "pull.w6": "The probe gets closer to Jupiter, so the pull grows.",
+  "pull.w7": "The Earth gets closer to the Sun, so the pull grows.",
+  "pull.w8": "The clouds get closer, so the pull grows.",
+  "pull.w9": "The distance grows, so the pull gets weaker but never reaches zero.",
+  "pull.w10": "The rocket has less mass, so the pull gets weaker.",
+  "pull.w11": "The distance grows a tiny bit, so the pull gets weaker.",
+  "pull.w12": "The climber is a little farther from the center, so the pull gets weaker.",
+  "pull.w13": "The distance grows, so about nine tenths of the pull are left.",
+  "pull.w14": "The Sun loses a very small amount of mass, so the pull gets weaker.",
+  "pull.w15": "The distance grows, so the pull gets weaker.",
+  "pull.w16": "The tanker has less mass, so the pull gets weaker.",
+  "pull.w17": "Masses and distance stay the same, since air is not what pulls.",
+  "pull.w18": "Masses and distance stay the same, since light and shadow do not pull.",
+  "pull.w19": "Masses and distance stay the same, since a cloud blocks light and not gravity.",
+  "pull.w20": "Masses and distance stay the same, since nothing shields from gravity.",
+  "pull.w21": "Masses and distance stay the same when the panels turn.",
+  "pull.w22": "Masses and distance stay the same, since magnetism is another force.",
+  "pull.w23": "Masses and distance stay the same, since speed does not change the pull.",
+  "pull.w24": "The mass of the water stays the same when it freezes.",
+  "orb.i1": "Why does the Moon not hit us? Tap one. Then tap the check mark.",
+  "orb.i1.why": "It falls all the time and misses all the time.",
+  "orb.i2": "Which way does the Moon go? Tap one. Then tap the check mark.",
+  "orb.i2.why": "It goes on in the direction in which it was moving just then.",
+  "orb.i3": "What does the ball do at the gap? Tap one. Then tap the check mark.",
+  "orb.i3.why": "The hoop had pushed it inward, and without the push nothing bends the path.",
+  "orb.i4": "What is right? Tap one. Then tap the check mark.",
+  "orb.i4.why": "Small engines lift the station now and then, since very thin air slows it a little.",
+  "orb.i5": "Why do people float in it? Tap one. Then tap the check mark.",
+  "orb.i5.why": "The station, people and cups all fall at the same rate.",
+  "orb.i6": "What does the box have in common with the station? Tap one. Then tap the check mark.",
+  "orb.i6.why": "Floating does not need space, only falling together.",
+  "orb.i7": "How strong is its pull on you now? Tap one. Then tap the check mark.",
+  "orb.i7.why": "Twice the distance means 2 times 2, so a quarter of the pull.",
+  "orb.i8": "How much weaker is the pull on each pound of Moon? Tap one. Then tap the check mark.",
+  "orb.i8.why": "The sum is 60 times 60, and Newton checked his idea this way.",
+  "orb.i9": "Which one lands first? Tap one. Then tap the check mark.",
+  "orb.i9.why": "With almost no air both fall alike, as an astronaut showed in 1971.",
+  "orb.i10": "Why does it not fall faster? Tap one. Then tap the check mark.",
+  "orb.i10.why": "Double the pull on double the mass gives the same speeding up.",
+  "orb.i11": "Which step is wrong? Tap one. Then tap the check mark.",
+  "orb.i11.why": "Things also float when all fall together, so step 3 no longer follows.",
+  "orb.i12": "Which fact speaks against this? Tap one. Then tap the check mark.",
+  "orb.i12.why": "The Moon has almost no air, and a hammer still falls there.",
+  "orb.i13": "What if it is only let go? Tap one. Then tap the check mark.",
+  "orb.i13.why": "Moving sideways and falling do not disturb each other.",
+  "orb.i14": "How fast must it go to stay at the same height? Tap one. Then tap the check mark.",
+  "orb.i14.why": "The ground then drops away as fast as the ball falls, if mountains and air are left out.",
+  "orb.i15": "How many rounds are that in 24 hours? Tap one. Then tap the check mark.",
+  "orb.i15.why": "The sum is 1,440 minutes divided by 90, which is 16.",
+  "orb.i16": "Which rule fits? Tap one. Then tap the check mark.",
+  "orb.i16.why": "The pull of the Sun is weaker out there, so a slower speed is enough.",
+  "orb.i17": "Why not 30 years? Tap one. Then tap the check mark.",
+  "orb.i17.why": "It goes 30 times the path at less than a fifth of the speed.",
+  "orb.i18": "What would the Moon do if they really did? Tap one. Then tap the check mark.",
+  "orb.i18.why": "A curved path needs a pull to one side.",
+  "orb.i19": "Which one is in an orbit? Tap one. Then tap the check mark.",
+  "orb.i19.why": "Plane and bird are held up by air, while the satellite falls and misses.",
+  "orb.i20": "Does the Moon pull on the Earth? Tap one. Then tap the check mark.",
+  "orb.i20.why": "The pull goes both ways, and the Earth moves less since it has 81 times the mass.",
+  "orb.i21": "What about the mass of the backpack? Tap one. Then tap the check mark.",
+  "orb.i21.why": "Mass is how much matter there is, while weight is how hard it is pulled.",
+  "orb.i22": "What happens to its path? Tap one. Then tap the check mark.",
+  "orb.i22.why": "A slower capsule drops lower, which is how it comes home.",
+  "orb.i23": "Why do you not feel the pull between you? Tap one. Then tap the check mark.",
+  "orb.i23.why": "The pull is there, but more than a billion times weaker than the pull of the Earth.",
+  "orb.i24": "Which step is wrong? Tap one. Then tap the check mark.",
+  "orb.i24.why": "What falls and moves sideways fast enough misses the ground.",
+  "orb.i25": "Where is it fastest? Tap one. Then tap the check mark.",
+  "orb.i25.why": "Near the Sun it has fallen in and gained speed.",
+  "orb.i26": "What is different in a real orbit? Tap one. Then tap the check mark.",
+  "orb.i26.why": "The funnel slows the coin, but the Moon has nothing that slows it like that.",
+  "pull.w25": "The distance gets less, so the pull grows.",
+  "pull.w26": "The full tank has more mass, so the pull grows.",
+  "pull.w27": "The distance to the Sun grows, so the pull gets weaker.",
+  "pull.w28": "The distance grows, so the pull gets weaker.",
+  "pull.w29": "Mass and distance stay the same, since nothing shields from gravity.",
+  "pull.w30": "Mass and distance stay the same, since darkness does not change gravity."
+ }
+}

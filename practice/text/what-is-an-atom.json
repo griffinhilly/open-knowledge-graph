@@ -1,0 +1,226 @@
+{
+ "title": "What is an atom?",
+ "intro": "You are learning what an atom is, what it is made of and how large its parts are.",
+ "errors": {
+  "gives-the-electrons": {
+   "means": "You gave the electrons, but in an ion the numbers differ.",
+   "next": "A plus charge means that electrons are missing."
+  },
+  "turns-the-sign": {
+   "means": "You may read plus as extra electrons.",
+   "next": "Plus means fewer electrons than protons."
+  },
+  "thinks-isotopes-are-alike": {
+   "means": "Atoms of one element can differ in their neutrons.",
+   "next": "Take the mass number minus the protons."
+  },
+  "takes-the-neutrons": {
+   "means": "Neutrons have no charge.",
+   "next": "Ask which part is plus and what balances it."
+  },
+  "takes-the-protons": {
+   "means": "The question is about the rest of the nucleus.",
+   "next": "Take the total minus the protons."
+  },
+  "adds-protons-and-neutrons": {
+   "means": "You may have counted what is heavy.",
+   "next": "Electrons balance only the plus."
+  },
+  "subtracts-the-wrong-things": {
+   "means": "You may be trying any calculation.",
+   "next": "Ask how many are plus, then give as many minus."
+  },
+  "counts-one-kind-twice": {
+   "means": "You may have counted plus and minus together.",
+   "next": "Count only the electrons."
+  },
+  "adds-instead": {
+   "means": "One of these numbers is already part of the other.",
+   "next": "Take the total minus the protons."
+  },
+  "repeats-the-total": {
+   "means": "The total holds the protons too.",
+   "next": "Take the protons away."
+  },
+  "one-off": {
+   "means": "This looks like a slip in the subtracting.",
+   "next": "Add back and see whether you get the total."
+  },
+  "lets-the-nucleus-change": {
+   "means": "You may think that losing something makes another element.",
+   "next": "Electrons sit outside the nucleus."
+  },
+  "one-step-of-ten-off": {
+   "means": "This looks like a slip with the zeros.",
+   "next": "1,000 mm make 1 m, and 10,000 mm make 10 m."
+  },
+  "forgets-the-millimeters": {
+   "means": "You may have stopped after multiplying.",
+   "next": "Ask how many millimeters make a meter."
+  },
+  "calls-it-always-true": {
+   "means": "You may have tried one example that fits and stopped there.",
+   "next": "Look for a case that breaks the claim."
+  },
+  "sees-only-some-cases": {
+   "means": "You may not trust the rule yet, or you took a word in another sense.",
+   "next": "Say the rule, then try the oddest case you can think of."
+  },
+  "rejects-a-true-claim": {
+   "means": "You may have tried only one example that breaks it.",
+   "next": "Look for one case where the claim does hold."
+  }
+ },
+ "tasks": {
+  "walk-to-the-edge": {
+   "title": "Walk to the edge",
+   "materials": "the thing named, or a drawn dot of that size, a map or a long tape measure, and paper",
+   "setup": "The nucleus is {m}.\nAn atom is about 10,000 times as wide as its nucleus, some even more.",
+   "say": "Work out the width of the whole atom. Check: {w}.\nShow it {o}.\nAn electron is far too small to be shown. What do you say to somebody who asks where it is?\nTake a strip of paper 10 cm long and cut it in half again and again. How many cuts can you do? About 30 would take you to the width of one atom.\nWhat does the drawing in a book get wrong, and why is it drawn that way all the same?",
+   "watch": [
+    {
+     "see": "If you wrote that the rest of the atom is air:",
+     "means": "Air is made of atoms.",
+     "next": "Say that there is no stuff there, only the region where the electrons may be found."
+    },
+    {
+     "see": "If the drawing in the book now seems far from the truth:",
+     "means": "At the true scale the nucleus could not be seen.",
+     "next": "Say what that drawing is still good for."
+    },
+    {
+     "see": "If you got about eight cuts:",
+     "means": "More is hardly possible by hand.",
+     "next": "Work out on paper what 10 cm halved 30 times gives."
+    },
+    {
+     "see": "If you wrote that an electron is on a ring at the edge:",
+     "means": "The ring is only a help for counting.",
+     "next": "Say “likely here, less likely there”."
+    }
+   ],
+   "safety": "Do not walk near a road, or alone where you may not go. Use the map. Keep small things away from small children."
+  },
+  "what-is-wrong-with-the-picture": {
+   "title": "What the picture gets wrong",
+   "materials": "paper and pencil",
+   "setup": "Draw a carbon atom (6 protons, 6 neutrons, 6 electrons) or a water molecule in this way: {p}.",
+   "say": "What is this picture good for?\nWhat does it get wrong?\nCheck. Good for {g}. Wrong: {b}.\nWhich question could you answer with it, and which not?\nChoose the picture you would use to explain why helium is another stuff than carbon, and say why.",
+   "watch": [
+    {
+     "see": "If you called the picture false and threw it away:",
+     "means": "Every model is false somewhere and useful somewhere.",
+     "next": "Say what this one is good for."
+    },
+    {
+     "see": "If you took one picture for the real atom:",
+     "means": "Nobody can draw an atom as it is.",
+     "next": "Compare two pictures of the same atom."
+    },
+    {
+     "see": "If you used the number of protons to explain helium and carbon:",
+     "means": "That is what counts.",
+     "next": "Find a picture that shows protons."
+    },
+    {
+     "see": "When you ask how anybody knows:",
+     "means": "Instruments with a very fine tip feel out atom after atom on a surface.",
+     "next": "Say which of your pictures such a tool could not check."
+    }
+   ]
+  },
+  "count-the-parts": {
+   "title": "Count the parts",
+   "about": "This checks that you can work out protons, neutrons, electrons and a scale model."
+  },
+  "always-sometimes-never": {
+   "title": "Always, sometimes, never",
+   "about": "This checks that you can test a claim about atoms with cases."
+  }
+ },
+ "lines": {
+  "parts.i1": "How many electrons does this neutral atom have? Tap one. Then tap the check mark.",
+  "parts.i1.why": "Neutral: one minus for each plus, so 26.",
+  "parts.i2": "How many electrons does this neutral atom have? Tap one. Then tap the check mark.",
+  "parts.i2.why": "Neutral: one minus for each plus, so 11.",
+  "parts.i3": "How many electrons does this neutral atom have? Tap one. Then tap the check mark.",
+  "parts.i3.why": "Neutral: one minus for each plus, so 29.",
+  "parts.i4": "How many electrons does this neutral atom have? Tap one. Then tap the check mark.",
+  "parts.i4.why": "Neutral: one minus for each plus, so 47.",
+  "parts.i5": "The mass number counts protons and neutrons together. How many neutrons are there? Tap one. Then tap the check mark.",
+  "parts.i5.why": "37 − 17 = 20.",
+  "parts.i6": "The mass number counts protons and neutrons together. How many neutrons are there? Tap one. Then tap the check mark.",
+  "parts.i6.why": "197 − 79 = 118.",
+  "parts.i7": "The mass number counts protons and neutrons together. How many neutrons are there? Tap one. Then tap the check mark.",
+  "parts.i7.why": "63 − 29 = 34.",
+  "parts.i8": "The mass number counts protons and neutrons together. How many neutrons are there? Tap one. Then tap the check mark.",
+  "parts.i8.why": "31 − 15 = 16.",
+  "parts.i9": "Electrons get lost on the way. How many protons does the ion have? Tap one. Then tap the check mark.",
+  "parts.i9.why": "Electrons leave from outside. The nucleus keeps 29, so it is still copper.",
+  "parts.i10": "Electrons get lost on the way. How many protons does the ion have? Tap one. Then tap the check mark.",
+  "parts.i10.why": "Electrons leave from outside. The nucleus keeps 13, so it is still aluminum.",
+  "parts.i11": "Electrons get lost on the way. How many protons does the ion have? Tap one. Then tap the check mark.",
+  "parts.i11.why": "Electrons leave from outside. The nucleus keeps 12, so it is still magnesium.",
+  "parts.i12": "Electrons get lost on the way. How many protons does the ion have? Tap one. Then tap the check mark.",
+  "parts.i12.why": "Electrons leave from outside. The nucleus keeps 26, so it is still iron.",
+  "parts.i13": "An atom is about 10,000 times as wide as its nucleus. How wide is the whole model? Tap one. Then tap the check mark.",
+  "parts.i13.why": "50,000 mm are 50 m.",
+  "parts.i14": "An atom is about 10,000 times as wide as its nucleus. How wide is the whole model? Tap one. Then tap the check mark.",
+  "parts.i14.why": "80,000 mm are 80 m.",
+  "parts.i15": "An atom is about 10,000 times as wide as its nucleus. How wide is the whole model? Tap one. Then tap the check mark.",
+  "parts.i15.why": "40,000 mm are 40 m.",
+  "parts.i16": "An atom is about 10,000 times as wide as its nucleus. How wide is the whole model? Tap one. Then tap the check mark.",
+  "parts.i16.why": "70,000 mm are 70 m.",
+  "parts.i17": "What is its atomic number, that is, its number of protons? Tap one. Then tap the check mark.",
+  "parts.i17.why": "1 more plus than minus: 10 + 1 = 11, which is sodium.",
+  "parts.i18": "What is its atomic number, that is, its number of protons? Tap one. Then tap the check mark.",
+  "parts.i18.why": "2 more plus than minus: 28 + 2 = 30, which is zinc.",
+  "parts.i19": "What is its atomic number, that is, its number of protons? Tap one. Then tap the check mark.",
+  "parts.i19.why": "2 more plus than minus: 18 + 2 = 20, which is calcium.",
+  "parts.i20": "What is its atomic number, that is, its number of protons? Tap one. Then tap the check mark.",
+  "parts.i20.why": "3 more plus than minus: 10 + 3 = 13, which is aluminum.",
+  "parts.i21": "A second atom of the same element is a little heavier. How many neutrons has it? Tap one. Then tap the check mark.",
+  "parts.i21.why": "The protons stay 47: 109 − 47 = 62.",
+  "parts.i22": "A second atom of the same element is a little heavier. How many neutrons has it? Tap one. Then tap the check mark.",
+  "parts.i22.why": "The protons stay 16: 33 − 16 = 17.",
+  "parts.i23": "A second atom of the same element is a little heavier. How many neutrons has it? Tap one. Then tap the check mark.",
+  "parts.i23.why": "The protons stay 6: 14 − 6 = 8.",
+  "parts.i24": "A second atom of the same element is a little heavier. How many neutrons has it? Tap one. Then tap the check mark.",
+  "parts.i24.why": "The protons stay 26: 59 − 26 = 33.",
+  "claim": "Is this claim always true, true in some cases only, or never true? Tap one. Then tap the check mark.",
+  "claim.always": "It holds in every case.",
+  "claim.some": "One case fits and another breaks it.",
+  "claim.never": "No case fits.",
+  "claim.r1": "The number of protons makes it gold.",
+  "claim.r2": "Electrons are nearly two thousand times lighter than a proton.",
+  "claim.r3": "8 is the number of oxygen, whatever else is there.",
+  "claim.r4": "That is what neutral means.",
+  "claim.r5": "At least some thousand times narrower.",
+  "claim.r6": "The number of protons is the name.",
+  "claim.r7": "Light waves are thousands of times longer than an atom is wide.",
+  "claim.r8": "Every drawing is a model.",
+  "claim.r9": "It would have fewer protons.",
+  "claim.r10": "Every one of them, in every atom.",
+  "claim.r11": "Carbon often 6 and 6. Aluminum 13 and 14.",
+  "claim.r12": "Many are. One that has lost or gained an electron is not.",
+  "claim.r13": "Most have 6, some have 8.",
+  "claim.r14": "In water they are. In helium gas each is alone.",
+  "claim.r15": "Nearly all have. The commonest hydrogen has none.",
+  "claim.r16": "With another number of neutrons the mass differs.",
+  "claim.r17": "Copper does. Water does not.",
+  "claim.r18": "Sodium gives one away to chlorine. Helium keeps its two.",
+  "claim.r19": "In pure gold yes, in table salt no.",
+  "claim.r20": "Aluminum has 14 and 13. Helium mostly has 2 and 2.",
+  "claim.r21": "Color and shine come from very many atoms together.",
+  "claim.r22": "They stay as they are and only move past one another.",
+  "claim.r23": "The atoms move more and keep more distance. They do not swell.",
+  "claim.r24": "There are no such paths. One can only say where they are likely to be.",
+  "claim.r25": "The protons decide, and they are all still there.",
+  "claim.r26": "The carbon in a leaf is the same as in soot.",
+  "claim.r27": "There is nothing. Air itself is made of atoms and molecules.",
+  "claim.r28": "It is nearly two thousand times heavier.",
+  "claim.r29": "A proton in gold is the same as one in oxygen.",
+  "claim.r30": "The cloud of its electrons thins out, without an edge."
+ },
+ "words": {}
+}

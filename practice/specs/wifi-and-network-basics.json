@@ -1,0 +1,783 @@
+{
+ "topic": "wifi-and-network-basics",
+ "learner": "self",
+ "understand": {
+  "two": "the local network is what hangs on the router: laptop, phone, printer; the internet begins beyond it",
+  "door": "the router is the gateway: it gives each device a local address and passes the traffic on",
+  "locks": "three locks, three jobs: the Wi-Fi password says who may join; the admin password says who may change the router; HTTPS closes the traffic between your browser and the website",
+  "bars": "bars show the radio signal to the router, not the speed of the internet",
+  "open": "a public Wi-Fi is mostly fine today, since most sites use HTTPS; HTTPS does not tell whether a site is honest"
+ },
+ "can": {
+  "lock": {
+   "claim": "recognize",
+   "does": "says which lock does the job"
+  },
+  "net": {
+   "claim": "explain",
+   "does": "tells local network from internet and explains what happens"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws a home network and finds its weak place"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "judges a strange Wi-Fi case by case"
+  }
+ },
+ "errors": {
+  "mixes-the-two-passwords": {
+   "looks": "mixes up Wi-Fi password and admin password",
+   "suggests": "both belong to the same box",
+   "next": "ask: do you want to join, or to change the box?"
+  },
+  "one-lock-for-all": {
+   "looks": "thinks that one password protects against everything",
+   "suggests": "all of them are called password",
+   "next": "ask: against whom, and where does it stand?"
+  },
+  "wifi-is-the-internet": {
+   "looks": "takes the Wi-Fi for the internet",
+   "suggests": "mostly both work together",
+   "next": "ask: what still works when the line to the outside is cut?"
+  },
+  "bars-are-speed": {
+   "looks": "reads the bars as speed",
+   "suggests": "both look like more is better",
+   "next": "ask: which stretch of the way do they measure?"
+  },
+  "https-means-honest": {
+   "looks": "takes HTTPS for a sign of honesty",
+   "suggests": "people were taught to look for the lock",
+   "next": "ask: closed on the way, yes; but to whom?"
+  },
+  "fears-every-public-net": {
+   "looks": "takes each public Wi-Fi for a trap",
+   "suggests": "old advice says so; it dates from before most sites used HTTPS",
+   "next": "ask: what could somebody see today, and what not?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-lock-does-the-job",
+   "can": "lock",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lock",
+    "groups": {
+     "w": "the Wi-Fi password",
+     "a": "the admin password of the router",
+     "h": "HTTPS"
+    },
+    "items": [
+     {
+      "t": "The neighbor should not use up your internet.",
+      "g": "w",
+      "e": {
+       "a": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      }
+     },
+     {
+      "t": "A visitor asks: “May I use your internet with my phone?”",
+      "g": "w",
+      "e": {
+       "a": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A new printer must be let into the network.",
+      "g": "w",
+      "e": {
+       "a": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      }
+     },
+     {
+      "t": "An old phone was sold; it should not come in again by itself.",
+      "g": "w",
+      "e": {
+       "a": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Somebody sits in a car outside and wants to use your network.",
+      "g": "w",
+      "e": {
+       "a": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      }
+     },
+     {
+      "t": "A former roommate still gets in from the stairs.",
+      "g": "w",
+      "e": {
+       "a": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The guest network should be open only to those who ask.",
+      "g": "w",
+      "e": {
+       "a": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The whole street sees the name of your network. Joining should still not be possible.",
+      "g": "w",
+      "e": {
+       "a": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      }
+     },
+     {
+      "t": "A guest who is already in the Wi-Fi should not be able to rename the network.",
+      "g": "a",
+      "e": {
+       "w": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A cousin wants to switch off the hours at which the internet rests.",
+      "g": "a",
+      "e": {
+       "w": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The box came with “admin” and “admin” printed in the manual that everybody can read online.",
+      "g": "a",
+      "e": {
+       "w": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Nobody should be able to send all devices to false addresses.",
+      "g": "a",
+      "e": {
+       "w": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Somebody wants to look up which devices have joined.",
+      "g": "a",
+      "e": {
+       "w": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The person who looks after the router wants to start its update.",
+      "g": "a",
+      "e": {
+       "w": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      }
+     },
+     {
+      "t": "A guest network is to be set up.",
+      "g": "a",
+      "e": {
+       "w": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A harmful program on a laptop tries to change the settings of the router.",
+      "g": "a",
+      "e": {
+       "w": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "In a café you type a message into a web page. The person at the next table should not read it.",
+      "g": "h",
+      "e": {
+       "w": "one-lock-for-all",
+       "a": "one-lock-for-all"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The library’s Wi-Fi has no password. Your search should stay closed on the way.",
+      "g": "h",
+      "e": {
+       "w": "one-lock-for-all",
+       "a": "one-lock-for-all"
+      }
+     },
+     {
+      "t": "You log in to the school’s page from a train.",
+      "g": "h",
+      "e": {
+       "w": "one-lock-for-all",
+       "a": "one-lock-for-all"
+      }
+     },
+     {
+      "t": "The owner of a hotel’s Wi-Fi should not see which sentences you write on a page.",
+      "g": "h",
+      "e": {
+       "w": "one-lock-for-all",
+       "a": "one-lock-for-all"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A page about an illness: nobody on the way should see which text you read there.",
+      "g": "h",
+      "e": {
+       "w": "one-lock-for-all",
+       "a": "one-lock-for-all"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The provider should not be able to change the text of a news page on the way.",
+      "g": "h",
+      "e": {
+       "w": "one-lock-for-all",
+       "a": "one-lock-for-all"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A form asks for your name; the browser warns: “Not secure”.",
+      "g": "h",
+      "e": {
+       "w": "one-lock-for-all",
+       "a": "one-lock-for-all"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Two people share the same café Wi-Fi and know its password. Their logins should stay apart.",
+      "g": "h",
+      "e": {
+       "w": "one-lock-for-all",
+       "a": "one-lock-for-all"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A friend’s tablet asks for something before it can join your network.",
+      "g": "w",
+      "e": {
+       "a": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "A club wants only its members to get into the Wi-Fi of its room.",
+      "g": "w",
+      "e": {
+       "a": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "The family wants to give the Wi-Fi another name.",
+      "g": "a",
+      "e": {
+       "w": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "The owner wants to look up which version of its software the router has.",
+      "g": "a",
+      "e": {
+       "w": "mixes-the-two-passwords",
+       "h": "one-lock-for-all"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "You send a form to the town office from a hotel. Nobody on the way should read it.",
+      "g": "h",
+      "e": {
+       "w": "one-lock-for-all",
+       "a": "one-lock-for-all"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "You log in to the library at a friend’s home. The friend’s router should not see your password.",
+      "g": "h",
+      "e": {
+       "w": "one-lock-for-all",
+       "a": "one-lock-for-all"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "net-or-internet",
+   "can": "net",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "net",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The provider’s line is cut. The laptop still sends a page to the printer by Wi-Fi.",
+      "a": "both hang on the same router",
+      "no": {
+       "the printer has an internet line of its own": "wifi-is-the-internet",
+       "the page was printed before the line was cut": "wifi-is-the-internet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Four bars, but a film stops every ten seconds. By cable it does so too.",
+      "a": "beyond the Wi-Fi",
+      "no": {
+       "between laptop and router": "bars-are-speed",
+       "in the bars: there should be five": "bars-are-speed"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "One bar in the attic, pages come slowly. Beside the router they come fast.",
+      "a": "the radio stretch",
+      "no": {
+       "the website": "wifi-is-the-internet",
+       "the provider’s line, which ends in the attic": "wifi-is-the-internet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Your laptop has the address 192.168.1.23. So has a laptop in another town.",
+      "a": "such addresses hold only within one home",
+      "no": {
+       "the second one is always switched off": "wifi-is-the-internet",
+       "the website knows both by their color": "wifi-is-the-internet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ten devices in a home, and one public address. A page for the tablet comes back.",
+      "a": "the router",
+      "no": {
+       "the website": "wifi-is-the-internet",
+       "the tablet calls out until it is found": "wifi-is-the-internet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The café’s Wi-Fi has a password; it hangs on the wall.",
+      "a": "it keeps out those who are not in the café",
+      "no": {
+       "it hides each guest’s traffic from the café": "one-lock-for-all",
+       "it makes each website in it honest": "https-means-honest"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A page begins with https:// and offers a phone for one dollar.",
+      "a": "the way to this page is closed",
+      "no": {
+       "the shop is honest": "https-means-honest",
+       "the phone exists": "https-means-honest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You are at an airport. Two networks: “Airport_Free” and “Airport-Free-WiFi”.",
+      "a": "read the sign or ask the staff",
+      "no": {
+       "take the one with more bars": "bars-are-speed",
+       "take the longer name": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A friend says: “Never use Wi-Fi in a café, everybody reads everything.”",
+      "a": "mostly safe, since most sites are encrypted",
+      "no": {
+       "the friend is right, nothing has changed": "fears-every-public-net",
+       "safe only on Sundays and with full bars": "bars-are-speed"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A public Wi-Fi asks for your email password “to log you in”.",
+      "a": "leave this network",
+      "no": {
+       "type it, the page has a lock": "https-means-honest",
+       "type it, for the net is slow otherwise": "bars-are-speed"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A guest wants to use the internet. Your home’s router has a guest network.",
+      "a": "guests get internet, but not your devices",
+      "no": {
+       "guests get a better internet than you have": "bars-are-speed",
+       "guests need no password then": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The Wi-Fi password was changed. The laptop says: “Cannot connect.”",
+      "a": "the new Wi-Fi password",
+      "no": {
+       "the admin password": "mixes-the-two-passwords",
+       "a new internet provider": "wifi-is-the-internet"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In a list of security kinds stand: WEP, WPA2, WPA3.",
+      "a": "WPA3",
+      "no": {
+       "WEP, the shortest and oldest": "one-lock-for-all",
+       "all the same, they only look different": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The router stands behind the TV set, in a metal cupboard, in the corner of the home.",
+      "a": "an open place in the middle",
+      "no": {
+       "a longer Wi-Fi password": "one-lock-for-all",
+       "a second TV": "bars-are-speed"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Your phone shows a sign for mobile data, no Wi-Fi sign. A page opens.",
+      "a": "no, it comes by the phone network",
+      "no": {
+       "yes, all pages come through the router": "wifi-is-the-internet",
+       "yes, but only the pictures": "wifi-is-the-internet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The laptop says: “Connected, no internet.”",
+      "a": "the stretch to the router",
+      "no": {
+       "the stretch to the website": "wifi-is-the-internet",
+       "neither: it is a contradiction": "wifi-is-the-internet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Someone hides the name of the Wi-Fi, and gives it no password.",
+      "a": "poor, it can still be found",
+      "no": {
+       "good, nobody can join what they cannot see": "one-lock-for-all",
+       "better than any password": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The café’s network owner looks at the traffic. You read a page with HTTPS.",
+      "a": "which site you visit, not what you read",
+      "no": {
+       "everything, letter by letter": "fears-every-public-net",
+       "nothing at all, not even that you are there": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A light bulb with Wi-Fi has not had an update for six years.",
+      "a": "it is in the same local network",
+      "no": {
+       "it uses up the bars": "bars-are-speed",
+       "it does not, a bulb is only a bulb": "wifi-is-the-internet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Your provider sells “100 megabits per second”. One speed test shows 40 by Wi-Fi, 97 by cable.",
+      "a": "the line is fine, the Wi-Fi slows it",
+      "no": {
+       "the provider is cheating": "wifi-is-the-internet",
+       "the cable adds speed of its own": "bars-are-speed"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Five people at home: two films, a game, a large update, a homework page.",
+      "a": "they share one line",
+      "no": {
+       "each device takes a bar away": "bars-are-speed",
+       "homework pages are always last": "wifi-is-the-internet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Somebody writes the Wi-Fi password on a poster in the hall window.",
+      "a": "everybody near who can read it",
+      "no": {
+       "only the family, it is their network": "one-lock-for-all",
+       "everybody in the world": "wifi-is-the-internet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You want to look at a photo on your laptop from your phone, both at home. The internet is out.",
+      "a": "yes, through the local network",
+      "no": {
+       "no, pictures need the internet": "wifi-is-the-internet",
+       "no, phones cannot see laptops": "wifi-is-the-internet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Your browser warns on a hotel’s Wi-Fi: “The certificate of this page is not valid.”",
+      "a": "go back, and type nothing in",
+      "no": {
+       "go on, hotels are like that": "https-means-honest",
+       "turn the brightness up": "bars-are-speed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "map-with-three-locks",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "a flat: router in the hall, two laptops, three phones, a printer, a TV; the admin password is still the printed one",
+      "w": "the admin password: whoever is in can change the box; tell the person who looks after it"
+     },
+     {
+      "h": "a small shop: one network for the cash desk and for all customers; the password hangs on the door",
+      "w": "customers and cash desk share one local network: a guest network would keep them apart"
+     },
+     {
+      "h": "a house share: seven people have moved out in three years; the Wi-Fi password was never changed",
+      "w": "nobody knows who can still join: a new Wi-Fi password, given only to those who live there"
+     },
+     {
+      "h": "a home with a camera, a lamp and a loudspeaker on the Wi-Fi; none has had an update since it was bought",
+      "w": "Old small devices are inside the network. The owner can update them, or put them on a guest network."
+     }
+    ]
+   },
+   "materials": "paper, pencil in two colors",
+   "setup": "the case: {h}",
+   "ask": "draw it: the router in the middle, lines to the devices, one line out to the provider | draw the border: what is the local network, what is the internet? | mark the three locks: where does the Wi-Fi password sit, the admin password, HTTPS? | cut the line to the provider: what still works? | where is the weak place? compare: {w} | write a note to the person who looks after the router: what, why, how urgent; no password in it",
+   "watch": [
+    {
+     "see": "draws the Wi-Fi as the internet",
+     "means": "the common mix-up",
+     "next": "ask which lines are left when the outer one is cut"
+    },
+    {
+     "see": "puts HTTPS on the router",
+     "means": "it runs from the browser to the website, right through",
+     "next": "draw it as a tube along the whole way"
+    },
+    {
+     "see": "wants to change the router alone",
+     "means": "one wrong setting puts everybody offline",
+     "next": "write whom to ask, and what"
+    },
+    {
+     "see": "draws your own home",
+     "means": "fine, without passwords or addresses",
+     "next": "throw the sheet away afterward or keep it at home"
+    }
+   ],
+   "safety": "only a drawing; nobody changes a router; no real password on the sheet"
+  },
+  {
+   "id": "may-i-use-this-network",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the library; the name stands on a sign; you want to read the news",
+      "v": "fine: the right network, pages with HTTPS, nothing secret typed in"
+     },
+     {
+      "p": "a square in town; “FREE_WIFI_fast”, no sign anywhere; it wants your birthday and a password",
+      "v": "leave it: nobody knows who runs it, and it asks for things that no network needs"
+     },
+     {
+      "p": "a train; the name is printed on the seat; you must hand in homework on the school’s page today",
+      "v": "fine: type the address yourself, look for a warning of the browser; your own mobile data would do as well"
+     },
+     {
+      "p": "a friend’s home; the friend is about to type the password into your phone",
+      "v": "fine: ask the grown-ups there, use the guest network if there is one"
+     }
+    ]
+   },
+   "materials": "pencil",
+   "setup": "place and plan: {p}",
+   "ask": "who runs this network, and how do you know? | what will you do in it, and what would it cost if somebody saw it? | which of the three locks helps you here? | decide, and give the reason in one sentence | compare: {v} | change one thing in the case so that you would decide otherwise | a friend says: “public Wi-Fi is always dangerous”; what do you answer in two sentences?",
+   "watch": [
+    {
+     "see": "says never to all of them",
+     "means": "the advice was right ten years ago",
+     "next": "ask what has changed: most sites use HTTPS"
+    },
+    {
+     "see": "says: there is a lock, so it is fine",
+     "means": "the lock tells about the way, not about the other end",
+     "next": "who has made the page?"
+    },
+    {
+     "see": "decides by the name of the network",
+     "means": "names are free",
+     "next": "where else could you see the real name?"
+    },
+    {
+     "see": "thinks of mobile data",
+     "means": "a good second way, if the plan has room",
+     "next": "when would you choose it?"
+    }
+   ],
+   "safety": "cases on paper"
+  }
+ ],
+ "left_out": {
+  "finding faults": "diagnosing-and-resolving-internet-problems",
+  "the way of a page": "internet-connectivity-basics",
+  "changing the router": "left to whoever looks after it"
+ },
+ "jobs": {
+  "counterexample": "net-or-internet: printer without internet, internet without Wi-Fi",
+  "find the error": "map-with-three-locks",
+  "new use": "may-i-use-this-network",
+  "produce": "map-with-three-locks"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know",
+  "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
+ ],
+ "lines": {
+  "lock": "which of the three locks matters here?",
+  "lock.w": "it decides who may join the network",
+  "lock.a": "it decides who may change the settings of the box",
+  "lock.h": "it closes the traffic between your browser and the website",
+  "lock.w2": "the visitor wants to join",
+  "lock.w4": "with a new Wi-Fi password all old devices stay out until they get it",
+  "lock.w6": "change it, and give it only to those who live here",
+  "lock.w7": "a guest network has a Wi-Fi password of its own",
+  "lock.w9": "joined is not the same as allowed to change",
+  "lock.w10": "such hours are a setting of the box",
+  "lock.w11": "whoever knows them can change the box",
+  "lock.w12": "where names lead is a setting of the box",
+  "lock.w13": "the list stands in the settings of the box",
+  "lock.w15": "setting it up changes the box",
+  "lock.w16": "it is in the Wi-Fi already, so only the second password stops it",
+  "lock.w17": "closed from your browser to the website",
+  "lock.w20": "the owner can still see which site you visit",
+  "lock.w21": "the name of the site may still be seen",
+  "lock.w22": "what is closed cannot be changed unseen",
+  "lock.w23": "this page is without HTTPS: type nothing in",
+  "lock.w24": "the Wi-Fi password is known to both",
+  "net.i1": "how can that be?",
+  "net.i1.why": "the local network does not need the internet",
+  "net.i2": "where is the narrow place?",
+  "net.i2.why": "the bars show only the radio stretch, and the cable leaves that out",
+  "net.i3": "what is the narrow place?",
+  "net.i3.why": "the same line, the same site: only the distance has changed",
+  "net.i4": "why do the two not get mixed up?",
+  "net.i4.why": "like room 23 in two hotels",
+  "net.i5": "who knows that it is for the tablet?",
+  "net.i5.why": "it keeps a list of who has asked for what; this is called NAT, network address translation",
+  "net.i6": "what does it do?",
+  "net.i6.why": "all guests know the same one; what closes your traffic to the end is HTTPS",
+  "net.i7": "what do you know for sure?",
+  "net.i7.why": "tricksters use HTTPS as well",
+  "net.i8": "how do you find the right one?",
+  "net.i8.why": "anybody can give a network any name",
+  "net.i9": "what does the FTC, a consumer office, say today?",
+  "net.i9.why": "the advice is from the time before most sites used HTTPS",
+  "net.i10": "what do you do?",
+  "net.i10.why": "no Wi-Fi needs the password of your email",
+  "net.i11": "what is the use of it?",
+  "net.i11.why": "a second local network beside the first; so your printer and folders stay apart",
+  "net.i12": "what does the laptop need?",
+  "net.i12.why": "it still knocks with the old one",
+  "net.i13": "which one is the best of them?",
+  "net.i13.why": "the FTC advises WPA3 or WPA2; WEP is long broken",
+  "net.i14": "what will better help the radio?",
+  "net.i14.why": "metal and walls weaken it; whoever looks after the router decides on moving it",
+  "net.i15": "does this page pass your home’s router?",
+  "net.i15.why": "internet without Wi-Fi: another proof that the two differ",
+  "net.i16": "which part works?",
+  "net.i16.why": "joined to the local network, but nothing comes from outside",
+  "net.i17": "how good is this lock?",
+  "net.i17.why": "simple programs show hidden networks; the lock is the password with WPA3 or WPA2",
+  "net.i18": "what can the owner still see?",
+  "net.i18.why": "the way is closed, the address on the envelope is not",
+  "net.i19": "why does it matter to your laptop?",
+  "net.i19.why": "a door on the inside; a guest network can keep such things apart",
+  "net.i20": "what follows?",
+  "net.i20.why": "the cable leaves out the radio stretch",
+  "net.i21": "why is the homework page slow?",
+  "net.i21.why": "an update can wait until night",
+  "net.i22": "who can join now?",
+  "net.i22.why": "one must be within reach of the radio",
+  "net.i23": "is there a way?",
+  "net.i23.why": "if sharing is set up, the two find each other through the router",
+  "net.i24": "what do you do?",
+  "net.i24.why": "the browser cannot confirm who is at the other end",
+  "lock.x1": "Joining is what this password is for.",
+  "lock.x2": "It decides who may join.",
+  "lock.x3": "The name is a setting of the router.",
+  "lock.x4": "The version stands in the router’s settings.",
+  "lock.x5": "The way is closed from your browser to the town’s page.",
+  "lock.x6": "The router passes it on, but cannot read what is closed."
+ }
+}

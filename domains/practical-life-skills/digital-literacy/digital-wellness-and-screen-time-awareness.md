@@ -20,53 +20,84 @@ status: validated
 # Digital Wellness and Screen Time Awareness
 
 ## Core Idea
-Spending too much time on screens can cause eye strain, poor posture, sleep disruption, and reduced physical activity. Digital wellness means being intentional about screen time, taking breaks, maintaining good posture, and balancing online and offline activities. Understanding these effects helps you make healthier choices with technology.
+Screens are for work, friends, learning and fun. Digital wellness means asking what you do there, how you feel afterward and what falls away. No single number of hours is right for everybody your age. Many apps are built to keep you, so finding it hard to stop is no weakness. A small change around you often helps more than a strong will.
+
+## How It's Best Learned
+1. Take a made-up person with one screen habit.
+2. Say what is good about it.
+3. Ask three questions: what do they do there, how do they feel afterward, and what falls away?
+4. Find the design feature or the thing in the room that helps the habit along.
+5. Change one thing around the person, not the person.
+6. If you like, try it yourself for a week. You do not have to show it to anyone.
+
+Work alone or with any partner. No shame and no contest.
+
+## Common Misconceptions
+- “Stopping is easy for anybody with a strong will.” Many apps are built to keep people.
+- “There is one right number of hours.” Doctors for children give none for all teens.
+- “Every hour on a screen is the same.” What you do there counts too.
+- You might think that a night color on the screen fixes bedtime. Chats and exciting things can still cost sleep.
 
 ## Questions
 
 ```yaml
-- question: "Why does using a screen in the hour before bed disrupt sleep, even if the content is relaxing?"
+- question: "What did a group of sleep experts agree on in 2024?"
   type: multiple-choice
   options:
-    - "The mental stimulation of any content keeps the mind too active to transition to sleep"
-    - "Blue-wavelength light emitted by screens suppresses melatonin production, signaling to the brain that it is still daytime and delaying sleep onset"
-    - "The posture required to use a screen raises physical tension that takes hours to dissipate"
-    - "The brightness of screens causes eye fatigue that paradoxically makes falling asleep harder"
+    - "The light of screens keeps everybody awake at night"
+    - "What teens do on screens before bed can cost sleep"
+    - "Night colors make screens harmless in bed"
+    - "Two hours of screen are the limit for all"
   answer: 1
-  explanation: "The mechanism is physiological and specific: blue-wavelength light mimics the light signal of daytime, suppressing melatonin — the hormone that regulates sleep onset. This delay occurs regardless of whether the content is stimulating or relaxing. It is not about mental arousal from content (option A); it is about the light signal itself. This is why the same effect occurs whether you are watching something calming or exciting. The fix (flux software, night mode, screen avoidance before bed) targets the light wavelength, not the content type."
+  explanation: "They agreed about screen use and its content for children and teens. On light they found no agreement. So choose quiet things, and leave the device outside the bed."
 
-- question: "A person spends two hours scrolling social media and afterwards feels inadequate about their daily life compared to their friends'. The most direct explanation, from a digital wellness perspective, is:"
+- question: "Mia looks at holiday pictures of others and thinks her own week was dull. What does she leave out?"
   type: multiple-choice
   options:
-    - "They are experiencing low self-esteem that predates social media use"
-    - "They spent too much time online, which always produces negative emotions regardless of platform"
-    - "They are comparing their unfiltered daily reality to others' curated highlight reels — a systematic measurement artifact, not a genuine assessment of relative wellbeing"
-    - "They need to follow different accounts whose content is more positive"
-  answer: 2
-  explanation: "Social comparison bias on social media is a measurement artifact: you see everyone else's edited, selected, best-moment presentations, and compare them to your own raw, unfiltered experience. The comparison is structurally unfair — you have access to your own ordinary days but only to others' presented highlights. This produces a reliable sense of deficit that does not reflect actual differences in wellbeing. Option D (follow different accounts) might reduce the frequency of specific triggers but doesn't address the structural issue that curated feeds systematically misrepresent others' lives."
+    - "That others show chosen moments"
+    - "That she has too few friends"
+    - "That holidays are always dull for everybody"
+    - "That she should post more herself"
+  answer: 0
+  explanation: "She compares her whole week with the best minutes of others. Whoever sees only the feed does not see the rain."
 
-- question: "Most people significantly underestimate their daily screen time before they measure it with a tracking tool."
-  type: true-false
-  answer: true
-  explanation: "Research consistently shows people underestimate daily screen time by 30–50% before measurement. This is partly because many screen interactions are brief and habitual — checking notifications, glancing at a phone — and don't feel like 'screen time' in the way that watching a movie does. The cumulative total of these small, automatic engagements adds up to far more than intuition suggests. This is why screen time tracking tools are a foundational digital wellness practice: without measurement, people are managing a variable they cannot accurately estimate."
-
-- question: "Digital wellness means using screens as little as possible and is equivalent to recommending that people avoid technology."
+- question: "If you ask people how long they use their phones, their guess is mostly exact."
   type: true-false
   answer: false
-  explanation: "Digital wellness is not a prescription to minimize screen use — it is a framework for intentional use. The goal is that technology use reflects deliberate choices about attention rather than automatic responses to platform-engineered prompts. Intentional heavy use (a programmer working for hours, a researcher reading) is consistent with digital wellness; unintentional light use (reflexive phone checking every two minutes) is not. The distinction is between use that serves the user's goals and use that serves the platform's engagement metrics."
+  explanation: "Reviews that compared guesses with logs found that few are close. Some guess too low, others too high. A log shows it, if you want to know."
 
-- question: "Explain the concept of 'continuous partial attention' as it relates to smartphone use. How does it affect cognitive performance even when you are not actively using your phone?"
+- question: "Digital wellness means that you use screens as little as you can."
+  type: true-false
+  answer: false
+  explanation: "It means that you choose how you use them. A long hour of drawing may be fine. A short look that upsets you may not be."
+
+- question: "A headline says: “Phone on the desk makes you stupid.” One study found something, a repeat found nothing. What may you say, and what can you still try for yourself?"
   type: short-answer
-  answer: "Continuous partial attention is the state in which anticipation of a notification or interruption keeps a portion of working memory occupied even when you are not actively checking your phone. The mere presence of a phone — even face-down — has been shown to reduce available cognitive capacity because part of the brain's attention resources are allocated to monitoring for potential notifications. This makes deep focus harder to sustain even during phone-free work periods, because the habit of interrupted attention has been reinforced so frequently that it operates automatically."
-  explanation: "This is why notification audits (selectively disabling non-essential notifications) improve sustained concentration: they remove the anticipatory monitoring load, not just the interruptions themselves. The effect is not about willpower — it operates at the level of automatic attention allocation that has been trained by repeated variable-reward interruptions. Addressing it requires changing the environment (reducing notifications, leaving the phone in another room) rather than simply trying harder to focus despite the phone's presence."
+  answer: "I may say that it is not settled. I can try a week with the phone in another room and see whether I am disturbed less."
+  explanation: "What helps you is worth trying. That is not the same as evidence for all."
 ```
 
 ## Explainer
 
-Digital wellness starts with understanding that the platforms and apps on your screens are not neutral tools — they are engineered products optimized for sustained engagement. From your knowledge of internet safety basics, you know that online environments can be designed in ways that don't always serve your interests. Notifications, infinite scroll, like counts, and variable-reward content feeds are deliberate design choices that exploit the same psychological mechanisms as slot machines: unpredictable rewards at unpredictable intervals. Awareness of these mechanisms is the foundation of intentional use.
+Kim wanted to watch one clip and looked up an hour later. Was Kim weak?
 
-The **physical effects** of extended screen use are well-documented and begin within hours. **Digital eye strain** (computer vision syndrome) develops when your eyes hold focus at a fixed distance for long periods. The ciliary muscles that adjust your lens stay contracted, leading to fatigue, headaches, and temporary blurred vision when you look away. The **20-20-20 rule** interrupts this: every 20 minutes, focus on something 20 feet away for 20 seconds, allowing your eye muscles to fully relax. Screens also emit blue-wavelength light that your brain interprets as a signal of daytime, suppressing **melatonin** production and delaying sleep onset. Using screens in the hour or two before bed measurably delays when you fall asleep and reduces the proportion of deep sleep — effects that accumulate across weeks. These are physical mechanisms, not metaphors; they operate regardless of whether the content you're viewing is useful or harmful.
+No. Some things are built to keep people: autoplay, where the next one starts by itself. Endless feeds, streaks, notifications, surprise prizes and countdowns do it too. Grown-ups fall for them too.
 
-The **behavioral and psychological effects** are subtler. Social media platforms present a curated highlight reel of others' lives — vacations, achievements, social moments — not a representative sample of daily experience. Extended exposure creates systematic **social comparison bias**: your unfiltered daily reality is measured against everyone else's edited presentation, which reliably makes ordinary life seem deficient. This is a measurement artifact, not a reflection of reality. Notification systems create a state of **continuous partial attention** — the anticipation of a notification keeps a portion of your working memory occupied even when you are not actively checking your phone, fragmenting sustained concentration and making deep focus harder to sustain.
+Ask three questions. What do I do there? How do I feel afterward? What falls away for it?
 
-**Digital wellness** is not a prescription to use screens less; it is a framework for using them intentionally. Practical tools include built-in screen time trackers (iOS Screen Time, Android Digital Wellbeing) that measure actual usage — most people underestimate their daily screen time by 30–50% before they measure it. Notification audits — systematically turning off non-essential app notifications — reduce interruptions without reducing access; you check when you choose to rather than when prompted. Designated offline windows (first 30 minutes of the morning, last hour before bed) protect high-value cognitive and sleep states from automatic screen engagement. The goal is that your technology use reflects deliberate choices about how you spend your attention, rather than defaults optimized for platform engagement metrics.
+The American Academy of Pediatrics, doctors for children, gives no number of hours for all teens. The evidence for one number is missing. It looks at sleep, moving, school and people.
+
+This much is fairly sure: at bedtime, exciting or upsetting things, chat and games can cost sleep. How much the light does is still open. When you read that screens cause something, ask: who was compared, and could it be the other way round? A bad sleeper may reach for the phone. Two things that go together are a correlation, not yet a cause.
+
+**Worked example.** Kim chats in bed until midnight and is tired.
+
+1. What is good about it? Friends.
+2. What falls away? Sleep.
+3. Which thing helps the habit? The phone lies on the pillow, because it is the alarm.
+4. One change: Kim gets an alarm clock, and the phone charges in the kitchen.
+5. What stays: chat after dinner.
+6. After a week Kim looks: less tired? If not, Kim tries something else.
+
+Make one change at a time, and change the place, not the will. Screens can do much good. More hours are not always worse, and fewer are not always better.
+
+Do you feel low for days, or cannot stop although it harms you? Talk to somebody you trust or a doctor. If it all gets too much, call or text 988 in the US, day or night.

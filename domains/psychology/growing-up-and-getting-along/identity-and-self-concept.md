@@ -23,63 +23,86 @@ status: draft
 # Identity and Self-Concept
 
 ## Core Idea
-Your identity is the answer to the question 'Who am I?' — shaped by your values, interests, culture, relationships, and experiences. Self-concept is how you see yourself, which may or may not match how others see you. During adolescence, identity is actively under construction: you try on different ideas, question old beliefs, and figure out what truly fits you versus what you have simply inherited. This process is normal, healthy, and ongoing throughout life.
+Your identity is your answer to “Who am I?” It has many parts: people you belong to, what matters to you, what you like and can do. Self-concept is the picture you have of yourself, and it can fit the facts or miss them. In the teen years many people think about this more; some parts change, and much stays the same. What your family gave you can be fully yours, and so can what you found yourself. There is no deadline, and you decide whom you tell.
 
 ## How It's Best Learned
-Create an 'identity map' that includes your roles (student, sibling, friend), your values, your interests, your cultural background, and things that make you unique. Journal about how your self-concept has changed over the past few years. Discuss how identity is not fixed — you are always growing and your sense of self grows with you.
+1. Invent a person or take one from a book.
+2. Write three ties to others, three things that matter to them, and three things they like or can do.
+3. Write one thing they think about themselves, one that a friend thinks, and one that can be counted. Compare them.
+4. Let the person grow five years older. What changed, and what stayed?
+5. If you like, do it for yourself, on paper that is only yours or in your head.
+
+If you are stuck, begin with what the person would never do. You need not write down anything that could get you into trouble if somebody read it.
+
+If thinking about yourself hurts for days, talk to a grown-up you trust. In the US you can call or text 988, day or night.
 
 ## Common Misconceptions
-- Thinking you should have your identity completely figured out by a certain age; identity development is a lifelong process.
-- Believing your identity must fit neatly into one category or label; most people's identities are complex and multifaceted.
-- Assuming that changing your mind about who you are means you were fake before; growth and change are natural parts of identity development.
+- “Everybody has to have it worked out by a certain age.” There is no deadline.
+- “Somebody who is sure early cannot know.” Some people do know early.
+- “You must fit one label.” Most people have many parts, and a label can also feel right.
+- “Change means you were fake.” You can be honest on both days.
+- “What your family gave you is not your own.” It can be, if you hold to it.
+- “Your picture of yourself is a fact.” Compare it with what can be counted.
 
 ## Questions
 
 ```yaml
-- question: "What is identity?"
+- question: "Which of these is part of somebody’s self-concept?"
   type: multiple-choice
   options:
-    - "Your name"
-    - "The answer to 'Who am I?' — shaped by your values, interests, culture, relationships, and experiences"
-    - "Something you're born with and never changes"
-    - "What you look like on the outside"
-  answer: 1
-  explanation: "Identity is complex and personal — it includes your values, what you care about, your background, your interests, and how you relate to others."
+    - "Priya thinks: “I am bad at math.”"
+    - "Priya solved 14 of 16 problems."
+    - "Priya’s cousin takes her for a math genius."
+    - "Priya’s teacher gave her a new workbook."
+  answer: 0
+  explanation: "Self-concept is the picture a person has of themselves. The 14 of 16 is a count. The cousin’s view is somebody else’s picture, and the workbook is something that happened."
 
-- question: "You should have your entire identity figured out by the time you're 14."
+- question: "There is an age by which everybody has to know who they are."
   type: true-false
   answer: false
-  explanation: "False. Identity development is a lifelong process. Adolescence is when you start *actively* exploring, but it keeps unfolding through adulthood."
+  explanation: "There is no deadline. Some people have long known, some are finding out, and parts can change later in life."
 
-- question: "It's bad if you change your mind about who you are or what you care about."
+- question: "Somebody can keep the faith they grew up with and still have thought it through for themselves."
   type: true-false
-  answer: false
-  explanation: "False. Changing your mind is part of growth. As you learn more about yourself and try new things, your sense of identity naturally evolves."
+  answer: true
+  explanation: "Taking over and choosing can go together. The same holds for somebody who thinks it through and comes to another answer."
 
-- question: "Which of these is an example of exploring your identity in healthy ways?"
+- question: "Leo is lively with his cousins and quiet in class. What follows from that?"
   type: multiple-choice
   options:
-    - "Completely copying another person"
-    - "Trying different activities, asking yourself what you actually value, talking with people about your questions"
-    - "Never trying anything new"
-    - "Only doing what your family expects"
+    - "He is only pretending in one of the two places"
+    - "He can show different parts in different places"
+    - "His cousins know the real Leo, his class does not"
+    - "He has not found his identity yet"
   answer: 1
-  explanation: "Identity exploration means trying things, reflecting on what fits for you, and gradually figuring out who *you* are, not copying someone else."
+  explanation: "People act differently in different places without lying. Nothing tells us that he pretends, or that one side is the real one. Quiet people have an identity too."
 
-- question: "Describe three parts of your identity and how they shape who you are."
+- question: "Invent a person. Give them one tie to others, one thing that matters to them and one thing they can do. How could two of these pull in different directions?"
   type: short-answer
-  answer: "Examples: My cultural background makes me value family; my love of art shapes how I express myself; my friendships are how I show up; my values guide my decisions."
-  explanation: "Good answers show awareness that identity is multifaceted and that different parts of who we are influence our choices and relationships."
+  answer: "For example: Mina is a big sister, she always tells the truth, and she can draw. Her brother asks her to say she broke the lamp. The tie pulls one way, the truth the other."
+  explanation: "A good answer has three different kinds of parts and shows a real pull between two of them."
 ```
 
 ## Explainer
 
-**Your identity is the answer to 'Who am I?'** It's the collection of all the things that make you *you* — your values (what you believe in), your interests (what you care about), your culture (where you come from), your relationships (the people who matter), and your experiences (what you've been through). Unlike your name, which mostly stays the same, your identity is *dynamic*. It grows and changes as you grow and change.
+Who are you? There is no single answer, and you need not give one.
 
-**Adolescence is identity construction time**. Right now, you're actively asking questions you might not have asked before: Do I actually believe what I was taught? What do *I* care about? What do I want to do with my life? What groups do I belong to? These questions are normal and healthy. You're trying on different ideas, noticing what feels like *you* versus what feels like you're just following the script.
+Your **identity** has three kinds of parts: ties to others, what matters to you, and what you like and can do.
 
-**Identity is complex and multifaceted**. You're not *just one thing*. You might be a student, a sibling, an athlete, an artist, an introvert, someone's best friend, a person with a particular cultural background, someone with specific values. All of these are real parts of who you are, and they exist at the same time. You don't have to pick just one. In fact, the people who are most interesting and resilient are the ones who can move between different parts of themselves.
+Your **self-concept** is the picture you have of yourself. Pictures can be out of date or unfair.
 
-**Your identity influences your choices**. When you understand what you value, what you care about, and who you are, decision-making gets easier. You know whether to say yes or no. You know what's worth your time. You know which crowd actually fits you, even if they're not the most popular. Your identity is like a compass — it points you toward choices that feel right for you.
+**Example.** Priya says, “I am bad at math.” Her cousin takes her for a genius. On her last sheet she got 14 of 16 right. That is three views: her own, somebody else’s, and a count.
 
-**Identity is not fixed**. The you at 15 will not be exactly the same as the you at 25 or 45. You'll learn things, try things, have experiences that shift how you see yourself. People you care about will change. Your values might evolve. That's not betrayal or failure — that's being human. Your job is to keep asking 'Who am I right now? What do I actually care about?' and updating your understanding as you learn.
+The count does not say who is right about everything, but “bad at math” does not fit it. She tries a new sentence: “Math makes me nervous, and I solve most of it.” That fits both what she feels and what was counted.
+
+You can do the same three steps. Write the sentence. Look for something that can be counted. Write a sentence that fits both.
+
+Feelings are different. Nobody can count from outside what you feel or who you are. There you are the one who knows.
+
+Studies over years found that some parts change in the teen years and much stays the same. Both are normal.
+
+You may keep what your family, faith or culture gave you, change it, or hold it in your own way. People who love each other can differ here.
+
+You may act differently in different places, and that is not lying. You decide whom you tell. If somebody threatens to tell others about you, that is wrong, and a grown-up you trust can help.
+
+If who you are gets you threatened, hurt or thrown out, that is not your fault. If somebody hurts you, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. If there is danger now, call 911. You can do each of these yourself.

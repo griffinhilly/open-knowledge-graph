@@ -1,0 +1,796 @@
+{
+ "topic": "speech-anxiety-management",
+ "learner": "self",
+ "understand": {
+  "common": "speech anxiety, being nervous before or during a talk, is common and no flaw; in one survey about six of ten college students said that they fear it",
+  "body": "a fast heart, warm face or shaky hands are the body getting ready; unpleasant, and in most cases harmless",
+  "less": "listeners usually notice less of it than the speaker thinks",
+  "thoughts": "a prediction (I will forget everything) and a guess about others (they laugh at me) are not facts; a plan is something that you can do",
+  "small": "small steps, repeated (gradual exposure), help more than one jump, and nobody has to be fearless to speak",
+  "excited": "telling yourself “I am excited” can make you feel more excited; it does not take the fear away, and a new test found no better speeches",
+  "help": "if fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help: it can be treated; if you ever think of hurting yourself, call or text 988 in the US, day or night; in danger now: 911"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells a prediction, a guess about others and a plan apart"
+  },
+  "meet": {
+   "claim": "explain",
+   "does": "finds the plan that meets a certain worry"
+  },
+  "ladder": {
+   "claim": "produce",
+   "does": "builds a ladder of small steps"
+  },
+  "first": {
+   "claim": "transfer",
+   "does": "writes a rescue card for a talk"
+  }
+ },
+ "errors": {
+  "takes-a-prediction-for-a-fact": {
+   "looks": "takes a prediction for something certain or a plan",
+   "suggests": "it is said in a sure voice",
+   "next": "has it happened yet?"
+  },
+  "takes-a-guess-for-a-fact": {
+   "looks": "takes a guess about others for a fact",
+   "suggests": "it feels like seeing it",
+   "next": "did somebody say so, or do you only suppose it?"
+  },
+  "misses-the-plan": {
+   "looks": "does not see that this can be done",
+   "suggests": "worry colors everything",
+   "next": "can you tick it off a list?"
+  },
+  "mixes-prediction-and-guess": {
+   "looks": "mixes up what will happen and what others think",
+   "suggests": "they often come together",
+   "next": "is it about the future, or about somebody’s head?"
+  },
+  "avoids-the-talk": {
+   "looks": "picks a way out",
+   "suggests": "it helps at once, and next time the fear is back",
+   "next": "what would be a smaller step in the same direction?"
+  },
+  "leaves-it-to-luck": {
+   "looks": "hopes that it will not happen",
+   "suggests": "hope is pleasant and needs no work",
+   "next": "what if it does happen?"
+  },
+  "meets-another-worry": {
+   "looks": "picks a good plan for another worry",
+   "suggests": "the plan is useful in general",
+   "next": "say the worry again: would it be smaller now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "prediction-guess-or-plan",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "sort",
+    "groups": {
+     "f": "A prediction: it says what will happen",
+     "g": "A guess about what others think",
+     "p": "A plan: something to do or to check"
+    },
+    "items": [
+     {
+      "t": "“I will forget every single word.”",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "g": "mixes-prediction-and-guess",
+       "p": "takes-a-prediction-for-a-fact"
+      }
+     },
+     {
+      "t": "“My voice is going to break in the first line.”",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "g": "mixes-prediction-and-guess",
+       "p": "takes-a-prediction-for-a-fact"
+      }
+     },
+     {
+      "t": "“This will be the worst five minutes of the year.”",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "g": "mixes-prediction-and-guess",
+       "p": "takes-a-prediction-for-a-fact"
+      }
+     },
+     {
+      "t": "“On Friday I will be as red as a tomato.”",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "g": "mixes-prediction-and-guess",
+       "p": "takes-a-prediction-for-a-fact"
+      }
+     },
+     {
+      "t": "“The projector is sure to fail.”",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "g": "mixes-prediction-and-guess",
+       "p": "takes-a-prediction-for-a-fact"
+      }
+     },
+     {
+      "t": "“After this talk nothing can be as it was.”",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "g": "mixes-prediction-and-guess",
+       "p": "takes-a-prediction-for-a-fact"
+      }
+     },
+     {
+      "t": "“It will go wonderfully, without one mistake.”",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "g": "mixes-prediction-and-guess",
+       "p": "takes-a-prediction-for-a-fact"
+      }
+     },
+     {
+      "t": "“Somebody is bound to ask the one question that I cannot answer.”",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "g": "mixes-prediction-and-guess",
+       "p": "takes-a-prediction-for-a-fact"
+      }
+     },
+     {
+      "t": "“In the third minute my head goes blank, wait and see.”",
+      "g": "f",
+      "w": "f9",
+      "e": {
+       "g": "mixes-prediction-and-guess",
+       "p": "takes-a-prediction-for-a-fact"
+      }
+     },
+     {
+      "t": "“I will never get used to it.”",
+      "g": "f",
+      "w": "f10",
+      "e": {
+       "g": "mixes-prediction-and-guess",
+       "p": "takes-a-prediction-for-a-fact"
+      }
+     },
+     {
+      "t": "“They all think that I am too young for this.”",
+      "g": "g",
+      "w": "g1",
+      "e": {
+       "f": "mixes-prediction-and-guess",
+       "p": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "“The man in the first row finds me boring.”",
+      "g": "g",
+      "w": "g2",
+      "e": {
+       "f": "mixes-prediction-and-guess",
+       "p": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "“Everybody has noticed how my knees shake.”",
+      "g": "g",
+      "w": "g3",
+      "e": {
+       "f": "mixes-prediction-and-guess",
+       "p": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "“They are only being polite.”",
+      "g": "g",
+      "w": "g4",
+      "e": {
+       "f": "mixes-prediction-and-guess",
+       "p": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "“My teacher regrets that she chose me.”",
+      "g": "g",
+      "w": "g5",
+      "e": {
+       "f": "mixes-prediction-and-guess",
+       "p": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "“Those two are laughing at my shoes.”",
+      "g": "g",
+      "w": "g6",
+      "e": {
+       "f": "mixes-prediction-and-guess",
+       "p": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "“Nobody here wants to know anything about snails.”",
+      "g": "g",
+      "w": "g7",
+      "e": {
+       "f": "mixes-prediction-and-guess",
+       "p": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "“She is taking notes because she dislikes my talk.”",
+      "g": "g",
+      "w": "g8",
+      "e": {
+       "f": "mixes-prediction-and-guess",
+       "p": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "“To them I look like a beginner.”",
+      "g": "g",
+      "w": "g9",
+      "e": {
+       "f": "mixes-prediction-and-guess",
+       "p": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "“All of them love me already.”",
+      "g": "g",
+      "w": "g10",
+      "e": {
+       "f": "mixes-prediction-and-guess",
+       "p": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "“I say my first sentence aloud ten times today.”",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "f": "misses-the-plan",
+       "g": "misses-the-plan"
+      }
+     },
+     {
+      "t": "“A glass of water goes beside my cards.”",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "f": "misses-the-plan",
+       "g": "misses-the-plan"
+      }
+     },
+     {
+      "t": "“Number the cards from 1 to 6.”",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "f": "misses-the-plan",
+       "g": "misses-the-plan"
+      }
+     },
+     {
+      "t": "“Who turns on the projector, and when? Ask today.”",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "f": "misses-the-plan",
+       "g": "misses-the-plan"
+      }
+     },
+     {
+      "t": "“If I lose the thread, I read the next card aloud.”",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "f": "misses-the-plan",
+       "g": "misses-the-plan"
+      }
+     },
+     {
+      "t": "“My cousin hears the talk on Sunday.”",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "f": "misses-the-plan",
+       "g": "misses-the-plan"
+      }
+     },
+     {
+      "t": "“The main picture comes along on paper as well.”",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "f": "misses-the-plan",
+       "g": "misses-the-plan"
+      }
+     },
+     {
+      "t": "“Two red marks on the card: there I stop and breathe.”",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "f": "misses-the-plan",
+       "g": "misses-the-plan"
+      }
+     },
+     {
+      "t": "“May I sit while I speak? I will ask the teacher.”",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "f": "misses-the-plan",
+       "g": "misses-the-plan"
+      }
+     },
+     {
+      "t": "“Four minutes, not nine: I will time one run.”",
+      "g": "p",
+      "w": "p10",
+      "e": {
+       "f": "misses-the-plan",
+       "g": "misses-the-plan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-plan-meets-the-worry",
+   "can": "meet",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "meet",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Lena is afraid that she will lose the thread.",
+      "a": "a card with one key word for each part",
+      "no": {
+       "a prettier first slide with a large photo of an owl": "meets-another-worry",
+       "the hope that the thread will hold this time": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Omar can already see his cards on the floor, all mixed up.",
+      "a": "numbers on the cards and a ring through them",
+      "no": {
+       "speaking much more slowly than in the last talk": "meets-another-worry",
+       "leaving the room before it is his turn": "avoids-the-talk"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "What if the projector fails? That is Mia’s worry.",
+      "a": "the main picture on paper as well",
+      "no": {
+       "learning all the jokes in the talk by heart": "meets-another-worry",
+       "trusting it, since it worked last week without any trouble": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Sam dreads a question that he cannot answer.",
+      "a": "a sentence kept ready: “I will find out.”",
+      "no": {
+       "larger letters and brighter colors on every slide": "meets-another-worry",
+       "talking until there is no time left for any questions": "avoids-the-talk"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The first ten seconds are the worst for Aya.",
+      "a": "the first two sentences, practiced aloud many times",
+      "no": {
+       "a longer list of sources at the end of the talk": "meets-another-worry",
+       "asking to skip the talk this time": "avoids-the-talk"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Jun’s mouth gets dry when he talks.",
+      "a": "a glass of water and a pause to drink",
+      "no": {
+       "a new title for the talk": "meets-another-worry",
+       "thinking hard: it will not get dry": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rosa’s talk may be too long; she has never timed it.",
+      "a": "one full run aloud with a clock",
+      "no": {
+       "a louder voice in the back part of the room": "meets-another-worry",
+       "the hope that it will fit somehow in the end": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ben has never been in the room where he will speak.",
+      "a": "a visit there beforehand, with one try aloud",
+      "no": {
+       "one more fact about his topic, in case somebody asks for it": "meets-another-worry",
+       "the hope that it is like his classroom": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Will they hear her in the back? Noor is not sure.",
+      "a": "a friend in the last row who gives a sign",
+      "no": {
+       "a joke in the first minute": "meets-another-worry",
+       "asking whether somebody with a louder voice can do it": "avoids-the-talk"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Kofi speaks too fast when he is excited.",
+      "a": "two pause marks on each card",
+      "no": {
+       "a different picture on the first slide": "meets-another-worry",
+       "getting it over with even faster": "avoids-the-talk"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ida’s hands shake a little, and the sheet of paper shows it.",
+      "a": "the notes on a firm card, or on the desk",
+      "no": {
+       "a better last sentence": "meets-another-worry",
+       "telling her hands to stop": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Tom thinks that snails may bore his class.",
+      "a": "a first question that he tried out on two of them",
+      "no": {
+       "numbers on the backs of all his cards": "meets-another-worry",
+       "the hope that everybody loves snails as much as he does": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Eva speaks in a new language and stumbles over one hard word.",
+      "a": "an easier word that means nearly the same",
+      "no": {
+       "a map of the room with the best place to stand marked on it": "meets-another-worry",
+       "letting a friend give the talk while she turns the pages": "avoids-the-talk"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Luis stutters and would like listeners not to break in.",
+      "a": "telling them at the start: “I stutter, please give me time.”",
+      "no": {
+       "speaking only in one-word answers for the whole talk": "avoids-the-talk",
+       "hoping that they will wait": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Raj’s heart races before he begins.",
+      "a": "a few ordinary breaths, both feet on the floor, then the first line",
+      "no": {
+       "three more slides with pictures of his hero": "meets-another-worry",
+       "waiting outside the room until his heart is quite calm again": "avoids-the-talk"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Max has not spoken before a group for years.",
+      "a": "two minutes to one friend, then to three",
+      "no": {
+       "an hour before two hundred people next week, and good luck": "leaves-it-to-luck",
+       "another year without a talk": "avoids-the-talk"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Finn blushes and hates the thought that people see it.",
+      "a": "a line on the card: listeners often notice less than I think",
+      "no": {
+       "a talk in complete darkness": "avoids-the-talk",
+       "a new first sentence, learned well": "meets-another-worry"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In Uma’s group, two people always speak at once.",
+      "a": "a list of who says what, tried out together",
+      "no": {
+       "a poster in brighter colors than last time": "meets-another-worry",
+       "a look at one another in the moment": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "After the last word there is an awkward silence: Ade knows it.",
+      "a": "a last sentence that says that it is the end",
+      "no": {
+       "a card with a key word for part two": "meets-another-worry",
+       "running out of the room at once, before anybody can clap": "avoids-the-talk"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Vera cannot stand for long.",
+      "a": "asking beforehand for a chair",
+      "no": {
+       "a card with larger letters and fewer lines": "meets-another-worry",
+       "the hope that it will be a short talk on that day": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“My last talk was a disaster,” says Leo. “It will happen again.”",
+      "a": "naming the one thing that went wrong, and a plan for it",
+      "no": {
+       "telling himself every hour that it went well": "leaves-it-to-luck",
+       "asking for a written task in place of every talk": "avoids-the-talk"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Whenever Cem sees Bo, he has to laugh, and Bo will be there.",
+      "a": "asking Bo to sit at the side",
+      "no": {
+       "six more examples in the main part of the talk": "meets-another-worry",
+       "not looking for Bo and hoping": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Hana always ends up reading every word from the sheet.",
+      "a": "key words on the sheet in place of sentences",
+      "no": {
+       "a larger sheet with the same sentences": "meets-another-worry",
+       "the plan to look up now and then": "leaves-it-to-luck"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Gus lies awake for weeks and stays home on days with talks.",
+      "a": "asking a grown-up whom he trusts for help",
+      "no": {
+       "a better title": "meets-another-worry",
+       "staying home for a few more weeks, until it goes away": "avoids-the-talk"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-ladder-of-small-steps",
+   "can": "ladder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "something that you can build or draw"
+     },
+     {
+      "t": "an animal that people underrate"
+     },
+     {
+      "t": "a song that you would like others to hear"
+     },
+     {
+      "t": "why a game is good"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a timer",
+   "setup": "a talk of one or two minutes about {t}",
+   "ask": "draw a ladder with five steps | step 1 is something that you would do today, for example: say it aloud to a plant | the top step is a talk to a small group of people you know; put three steps in between: record it, one friend, two friends | next to each step write a number from 0 to 10: how nervous do you expect to be? | do step 1 now, twice | write down what really happened beside your prediction | go up only when a step has become easier; you may stay on one step for days | who listens is your decision",
+   "watch": [
+    {
+     "see": "the first step is too high",
+     "means": "then it is not the first",
+     "next": "make it smaller: one sentence, alone, with the door shut"
+    },
+    {
+     "see": "the number stays the same after two times",
+     "means": "normal; it often takes more",
+     "next": "do the same step again tomorrow"
+    },
+    {
+     "see": "the talk went better than expected",
+     "means": "that is worth knowing",
+     "next": "write it on the ladder"
+    },
+    {
+     "see": "it went badly",
+     "means": "one thing went wrong, hardly everything",
+     "next": "name the one thing and make a plan for it"
+    },
+    {
+     "see": "fear stops you every day, or for weeks",
+     "means": "more than stage fright, and it can be treated",
+     "next": "if fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help: it can be treated; if you ever think of hurting yourself, call or text 988 in the US, day or night; in danger now: 911"
+    }
+   ],
+   "safety": "nobody has to do this; no dares and no tricks by others; if fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help: it can be treated; if you ever think of hurting yourself, call or text 988 in the US, day or night; in danger now: 911"
+  },
+  {
+   "id": "the-rescue-card",
+   "can": "first",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "I lose the thread"
+     },
+     {
+      "a": "the picture does not appear"
+     },
+     {
+      "a": "somebody asks a question that I cannot answer"
+     },
+     {
+      "a": "my voice shakes"
+     }
+    ]
+   },
+   "materials": "one card, pencil",
+   "setup": "you have a talk soon, a real one or an invented one. what if: {a}?",
+   "ask": "write on the front the first two sentences of the talk | below them: one key word for each part | on the back write: “If {a}, then I ...”; make it something that takes less than ten seconds | add one sentence that you could say aloud, for example: “One moment, I will look at my card.” | play it: say the talk, stop in the middle on purpose and use the card | write the same help for a friend with another worry | does this card promise that nothing goes wrong? no: so what does it do?",
+   "watch": [
+    {
+     "see": "the back says: “stay calm”",
+     "means": "that is a wish; one cannot simply do it",
+     "next": "write an action or a sentence"
+    },
+    {
+     "see": "the plan needs a minute",
+     "means": "too long for the moment",
+     "next": "cut it to one step"
+    },
+    {
+     "see": "you want to write the whole talk on the card",
+     "means": "then you read, and lose the place sooner",
+     "next": "key words only"
+    },
+    {
+     "see": "after playing it, the worry is still there",
+     "means": "it may be; it need not go away",
+     "next": "you now know what you do when it comes"
+    }
+   ],
+   "safety": "breathe as usual: a few calm breaths, no holding and no fast deep breathing; stop if you feel dizzy; medicine only as a doctor and your parent or caregiver say, never from friends; if fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help: it can be treated; if you ever think of hurting yourself, call or text 988 in the US, day or night; in danger now: 911"
+  }
+ ],
+ "left_out": {
+  "the learner’s own fears as a question on the screen": "never asked or scored; the game uses invented speakers",
+  "medicine": "a doctor’s matter",
+  "telling oneself “I am excited” as a sure method": "the test was repeated in 2025: people felt more excited, but observers saw no better talks",
+  "general worry": "managing-anxiety-and-stress"
+ },
+ "sources": [
+  "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness",
+  "https://reference-global.com/article/10.58734/plc-2025-0011",
+  "https://en.wikipedia.org/wiki/Illusion_of_transparency",
+  "https://pubmed.ncbi.nlm.nih.gov/26898522/ (abstract read: 63.9 percent of 1,135 students at a university in Brazil)"
+ ],
+ "lines": {
+  "sort.f1": "it is about words that are not yet spoken",
+  "sort.f2": "it is about a line that is still to come",
+  "sort.f3": "it is about minutes that have not begun",
+  "sort.f4": "it is about a color that nobody has seen yet",
+  "sort.f5": "it is about a machine that has not been switched on yet",
+  "sort.f6": "it is about a time after the talk",
+  "sort.f7": "it is about the future too, only a pleasant one",
+  "sort.f8": "it is about a question that nobody has asked yet",
+  "sort.f9": "it is about a minute that has not come",
+  "sort.f10": "it is about all the years to come",
+  "sort.g1": "it is about thoughts that nobody has spoken",
+  "sort.g2": "it is about his view, and he has not said it",
+  "sort.g3": "It is about what others notice, and that is often less than one thinks.",
+  "sort.g4": "it is about the reason why they clap",
+  "sort.g5": "it is about her feelings, and she has not named them",
+  "sort.g6": "it is about the reason for a laugh",
+  "sort.g7": "it is about wishes that nobody has asked for",
+  "sort.g8": "It is about her reason for writing, and she has not named it.",
+  "sort.g9": "it is about a picture in other heads",
+  "sort.g10": "it is about their feelings too, only a pleasant guess",
+  "sort.p1": "it is about an action that can be counted",
+  "sort.p2": "it is about an action that takes a moment",
+  "sort.p3": "it is about an action that helps if they fall",
+  "sort.p4": "it is about a question that can be asked",
+  "sort.p5": "it is about an action for a certain moment",
+  "sort.p6": "it is about an action with a name and a day",
+  "sort.p7": "it is about an action that can be done before",
+  "sort.p8": "it is about an action that can be marked now",
+  "sort.p9": "It is about a request that can be made before the talk.",
+  "sort.p10": "it is about a check that gives a number",
+  "sort": "A speaker in a story has this thought. What kind of thought is it?",
+  "sort.f": "it has not happened, and nobody can know it yet",
+  "sort.g": "nobody can look into the heads of the listeners",
+  "sort.p": "one can do it and tick it off",
+  "meet.i1": "Which plan meets exactly this worry?",
+  "meet.i1.why": "a glance at the next key word brings her back",
+  "meet.i2": "Which plan meets exactly this worry?",
+  "meet.i2.why": "the numbers put the cards back in order at once",
+  "meet.i3": "Which plan meets exactly this worry?",
+  "meet.i3.why": "the paper needs no projector",
+  "meet.i4": "Which plan meets exactly this worry?",
+  "meet.i4.why": "the sentence gives him an honest answer",
+  "meet.i5": "Which plan meets exactly this worry?",
+  "meet.i5.why": "the practiced start carries her through these seconds",
+  "meet.i6": "Which plan meets exactly this worry?",
+  "meet.i6.why": "the water helps a dry mouth",
+  "meet.i7": "Which plan meets exactly this worry?",
+  "meet.i7.why": "the clock tells her whether she has to cut",
+  "meet.i8": "Which plan meets exactly this worry?",
+  "meet.i8.why": "the visit makes the room familiar",
+  "meet.i9": "Which plan meets exactly this worry?",
+  "meet.i9.why": "the sign tells her at once whether she is loud enough",
+  "meet.i10": "Which plan meets exactly this worry?",
+  "meet.i10.why": "the marks slow him down in the middle of the talk",
+  "meet.i11": "Which plan meets exactly this worry?",
+  "meet.i11.why": "the firm card does not flutter",
+  "meet.i12": "Which plan meets exactly this worry?",
+  "meet.i12.why": "the tryout shows him what makes them listen",
+  "meet.i13": "Which plan meets exactly this worry?",
+  "meet.i13.why": "the easier word lets her go on",
+  "meet.i14": "Which plan meets exactly this worry?",
+  "meet.i14.why": "the sentence tells the listeners what to do, if he chooses to say it",
+  "meet.i15": "Which plan meets exactly this worry?",
+  "meet.i15.why": "the small routine lets him begin with a fast heart",
+  "meet.i16": "Which plan meets exactly this worry?",
+  "meet.i16.why": "the small steps show him what really happens",
+  "meet.i17": "Which plan meets exactly this worry?",
+  "meet.i17.why": "The line reminds him of what studies of nervous speakers found.",
+  "meet.i18": "Which plan meets exactly this worry?",
+  "meet.i18.why": "the list tells each one when to begin",
+  "meet.i19": "Which plan meets exactly this worry?",
+  "meet.i19.why": "the last sentence tells people when to clap",
+  "meet.i20": "Which plan meets exactly this worry?",
+  "meet.i20.why": "the chair lets her give the whole talk",
+  "meet.i21": "Which plan meets exactly this worry?",
+  "meet.i21.why": "the one named thing can be mended",
+  "meet.i22": "Which plan meets exactly this worry?",
+  "meet.i22.why": "the seat at the side keeps Bo out of his sight",
+  "meet.i23": "Which plan meets exactly this worry?",
+  "meet.i23.why": "the key words cannot be read off as a text",
+  "meet.i24": "Which plan meets exactly this worry?",
+  "meet.i24.why": "the grown-up can find a doctor or a counselor, for this is more than stage fright"
+ }
+}

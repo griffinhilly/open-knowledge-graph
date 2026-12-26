@@ -1,0 +1,925 @@
+{
+ "topic": "culture-holistic-systems-approach",
+ "learner": "self",
+ "understand": {
+  "system": "work, family, belief, power, things and play in one group are linked, like the threads of a net",
+  "spread": "change one part, and others move: some soon, some late, some hardly",
+  "trace": "tracing = following a change link by link, with a reason for each link",
+  "evidence": "a link needs a reason or evidence; not everything is linked to everything equally strongly",
+  "tension": "linked does not mean peaceful: the same change helps some and hurts others",
+  "twin": "this page follows a change through a culture; the page Holism and Integrated Cultural Systems takes one practice and asks for all its jobs"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "says which part of life a change has reached"
+  },
+  "link": {
+   "claim": "explain",
+   "does": "tells a shown link from a guess and from a mere sequence"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "follows a change through four links"
+  },
+  "voices": {
+   "claim": "produce",
+   "does": "tells one change from two sides"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "names another part of life, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "what is this sentence about: getting a living, family, belief, or who decides?"
+  },
+  "stops-at-the-first-part": {
+   "looks": "names the part where the change began",
+   "suggests": "may look at the thing, not at what it did",
+   "next": "who does something differently now?"
+  },
+  "mixes-up-family-and-power": {
+   "looks": "mixes up family ties and who decides",
+   "suggests": "in many groups the two lie close together",
+   "next": "is it about being related, or about who has the say?"
+  },
+  "after-so-because": {
+   "looks": "takes after for because",
+   "suggests": "one thing followed the other",
+   "next": "what else happened at the time?"
+  },
+  "no-link-needed": {
+   "looks": "thinks things stay in their own box",
+   "suggests": "may see only the tool",
+   "next": "who made it, owned it, lent it?"
+  },
+  "all-is-one-cause": {
+   "looks": "explains everything by one cause",
+   "suggests": "one strong story is easy to keep",
+   "next": "name a second reason"
+  },
+  "must-be-harmony": {
+   "looks": "thinks a linked culture has no quarrels",
+   "suggests": "system sounds like peace",
+   "next": "who loses by it?"
+  },
+  "must-fall-apart": {
+   "looks": "thinks any change destroys a culture",
+   "suggests": "big words such as ruin come easily",
+   "next": "what did people keep, change or invent?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-feels-it",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "part",
+    "groups": {
+     "w": "work and goods",
+     "f": "family ties",
+     "b": "belief and feasts",
+     "d": "who decides"
+    },
+    "items": [
+     {
+      "t": "Milk is sold in town now, not swapped with neighbors.",
+      "g": "w",
+      "e": {
+       "f": "wrong-group",
+       "b": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The potter gives up; plastic bowls are cheaper.",
+      "g": "w",
+      "e": {
+       "f": "wrong-group",
+       "b": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Three families open a tea stall for drivers.",
+      "g": "w",
+      "e": {
+       "f": "wrong-group",
+       "b": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Fields far from the road lie empty.",
+      "g": "w",
+      "e": {
+       "f": "wrong-group",
+       "b": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "People buy flour and no longer grind their own.",
+      "g": "w",
+      "e": {
+       "f": "wrong-group",
+       "b": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Two young men repair trucks for a living.",
+      "g": "w",
+      "e": {
+       "f": "wrong-group",
+       "b": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Wool is worth more, so the herds grow.",
+      "g": "w",
+      "e": {
+       "f": "wrong-group",
+       "b": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Women who weave now sell to a shop in the city.",
+      "g": "w",
+      "e": {
+       "f": "wrong-group",
+       "b": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "More people marry someone from the valley.",
+      "g": "f",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "b": "wrong-group",
+       "d": "mixes-up-family-and-power"
+      },
+      "w": "f1"
+     },
+     {
+      "t": "Grandparents raise the little ones while parents work in town.",
+      "g": "f",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "b": "wrong-group",
+       "d": "mixes-up-family-and-power"
+      },
+      "w": "f2"
+     },
+     {
+      "t": "Cousins who left come home only once a year.",
+      "g": "f",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "b": "wrong-group",
+       "d": "mixes-up-family-and-power"
+      },
+      "w": "f3"
+     },
+     {
+      "t": "Newly married couples build their own house by the road.",
+      "g": "f",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "b": "wrong-group",
+       "d": "mixes-up-family-and-power"
+      },
+      "w": "f4"
+     },
+     {
+      "t": "Brothers no longer share one house and one purse.",
+      "g": "f",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "b": "wrong-group",
+       "d": "mixes-up-family-and-power"
+      },
+      "w": "f5"
+     },
+     {
+      "t": "Some sisters have moved away, so an aunt now cares for the old mother.",
+      "g": "f",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "b": "wrong-group",
+       "d": "mixes-up-family-and-power"
+      },
+      "w": "f6"
+     },
+     {
+      "t": "Marriages are no longer arranged between just two old families.",
+      "g": "f",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "b": "wrong-group",
+       "d": "mixes-up-family-and-power"
+      },
+      "w": "f7"
+     },
+     {
+      "t": "A son in the city sends money to his parents each month.",
+      "g": "f",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "b": "wrong-group",
+       "d": "mixes-up-family-and-power"
+      },
+      "w": "f8"
+     },
+     {
+      "t": "The spring feast is moved to a Sunday, when the workers are home.",
+      "g": "b",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "b1"
+     },
+     {
+      "t": "Drivers stop to leave flowers at the old shrine.",
+      "g": "b",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "b2"
+     },
+     {
+      "t": "The rain dance is shorter, and some call it a show.",
+      "g": "b",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "b3"
+     },
+     {
+      "t": "A second faith opens a small prayer house.",
+      "g": "b",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "b4"
+     },
+     {
+      "t": "The story of the mountain spirit now has a truck in it.",
+      "g": "b",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "b5"
+     },
+     {
+      "t": "Old people say the spirits dislike the noise.",
+      "g": "b",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "b6"
+     },
+     {
+      "t": "Fewer know the long harvest prayer by heart.",
+      "g": "b",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "b7"
+     },
+     {
+      "t": "A blessing for travelers is said at the bridge.",
+      "g": "b",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "wrong-group",
+       "d": "wrong-group"
+      },
+      "w": "b8"
+     },
+     {
+      "t": "The council of elders now has two young members.",
+      "g": "d",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "mixes-up-family-and-power",
+       "b": "wrong-group"
+      },
+      "w": "d1"
+     },
+     {
+      "t": "The one who speaks the town's language leads the talks.",
+      "g": "d",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "mixes-up-family-and-power",
+       "b": "wrong-group"
+      },
+      "w": "d2"
+     },
+     {
+      "t": "A police officer settles quarrels that elders used to settle.",
+      "g": "d",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "mixes-up-family-and-power",
+       "b": "wrong-group"
+      },
+      "w": "d3"
+     },
+     {
+      "t": "The shop owner's word counts more than before.",
+      "g": "d",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "mixes-up-family-and-power",
+       "b": "wrong-group"
+      },
+      "w": "d4"
+     },
+     {
+      "t": "Women who earn money ask for a vote on the well.",
+      "g": "d",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "mixes-up-family-and-power",
+       "b": "wrong-group"
+      },
+      "w": "d5"
+     },
+     {
+      "t": "The village must follow a law about building.",
+      "g": "d",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "mixes-up-family-and-power",
+       "b": "wrong-group"
+      },
+      "w": "d6"
+     },
+     {
+      "t": "The road builders asked nobody but the chief.",
+      "g": "d",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "mixes-up-family-and-power",
+       "b": "wrong-group"
+      },
+      "w": "d7"
+     },
+     {
+      "t": "A meeting is called to choose who speaks for the village.",
+      "g": "d",
+      "e": {
+       "w": "stops-at-the-first-part",
+       "f": "mixes-up-family-and-power",
+       "b": "wrong-group"
+      },
+      "w": "d8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-the-link-shown",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "link",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In spring the road opened. In fall fewer people came to the feast.",
+      "a": "one thing came after the other",
+      "no": {
+       "the new road emptied the old feast": "after-so-because",
+       "the feast kept the road away": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In spring the road opened. In fall ten people told us they skipped the feast to work in town.",
+      "a": "a link, with a reason",
+      "no": {
+       "only two things in a row": "no-link-needed",
+       "that the new road is bad": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Yir Yoront elders in Australia had got stone axes through trade partners. Then missions gave steel axes to young people too.",
+      "a": "The old axes had tied people together.",
+      "no": {
+       "Steel cuts wood much less well.": "goes-beyond-the-text",
+       "Young people do not need any axes for their work.": "no-link-needed"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The same case: steel axes and the Yir Yoront. Most Yir Yoront people live today in Kowanyama and Pormpuraaw.",
+      "a": "Their culture came to an end with the axe.",
+      "no": {
+       "The axe changed who had to ask whom.": "goes-beyond-the-text",
+       "Missions changed more than tools.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A writer says: “The axe alone explains all that changed in those years.”",
+      "a": "Missions, new goods and lost land worked too.",
+      "no": {
+       "Yes, one cause is always enough.": "all-is-one-cause",
+       "No, tools never change anything.": "no-link-needed"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A village gets a water tap in each house. People see less of each other.",
+      "a": "They used to meet at the well.",
+      "no": {
+       "Tap water tastes different from well water.": "goes-beyond-the-text",
+       "Pipes are made of metal.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A school opens. Later, fewer know the names of plants.",
+      "a": "When did they use to learn the names?",
+      "no": {
+       "What color is the new school?": "goes-beyond-the-text",
+       "Why do plants need to have any names at all?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A text: “Everything is linked, so a new song will change the way bread is baked.”",
+      "a": "Not every link is strong.",
+      "no": {
+       "Songs never touch people's work.": "no-link-needed",
+       "Bread has nothing to do with culture.": "no-link-needed"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A text: “Culture is a system, so it works without quarrels.”",
+      "a": "Old and young dispute a new rule.",
+      "no": {
+       "All agree about the feast day.": "must-be-harmony",
+       "Two villages trade with each other in peace.": "must-be-harmony"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A tractor does the work of ten. The rich farmer is glad, nine helpers have no work.",
+      "a": "One change, two sides.",
+      "no": {
+       "Tractors help everybody alike.": "must-be-harmony",
+       "Tractors ruin every village.": "must-fall-apart"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Phones arrive. Weavers use them to show patterns to buyers, and more young people learn to weave.",
+      "a": "New tools always kill old crafts.",
+      "no": {
+       "New tools can sometimes help an old craft.": "goes-beyond-the-text",
+       "Weavers can learn new things.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A rule says: only married men may own a boat. Now anybody can buy a cheap boat.",
+      "a": "boats and the wish to marry",
+      "no": {
+       "boats and the price of bread": "goes-beyond-the-text",
+       "boats and the color of sails": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Fish run out. The song about the fish is still sung.",
+      "a": "Parts can change at different speeds.",
+      "no": {
+       "The song caused the fish to go.": "after-so-because",
+       "Songs and fish were never linked in any way.": "no-link-needed"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A report lists: new crop, new debts, new quarrels about land.",
+      "a": "the reasons that join the three",
+      "no": {
+       "the names of all the crops grown there": "goes-beyond-the-text",
+       "a fourth new thing": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "People stop building with clay. Clay walls had to be plastered together each spring.",
+      "a": "a yearly day of common work",
+      "no": {
+       "the rain in spring": "goes-beyond-the-text",
+       "the need for any kind of house": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two villages get the same road. In one the feast grows, in the other it shrinks.",
+      "a": "The rest of the system matters too.",
+      "no": {
+       "The roads cannot be the same.": "all-is-one-cause",
+       "Roads have no effect at all.": "no-link-needed"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A visitor says: “They could simply swap the ox for a tractor.”",
+      "a": "What else is the ox for?",
+      "no": {
+       "Is an ox slower than a tractor?": "no-link-needed",
+       "Who invented the tractor?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A town moves its market from Friday to Tuesday. The baker, the bus and the choir change their days.",
+      "a": "a change that spreads",
+      "no": {
+       "one person's private habit": "goes-beyond-the-text",
+       "a culture that ends": "must-fall-apart"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The chain: school bus, so girls can reach the school, so more women read, so ...",
+      "a": "women read contracts themselves",
+      "no": {
+       "the bus is painted yellow": "goes-beyond-the-text",
+       "the school has a flat roof": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The chain: fewer sheep, so less wool, so fewer weavers, so more rain.",
+      "a": "at more rain",
+      "no": {
+       "at the step to less wool": "no-link-needed",
+       "at fewer weavers": "no-link-needed"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The chain: a well dries up, people walk farther, they have less time, the council meets less often.",
+      "a": "less time, so fewer meetings",
+      "no": {
+       "a dry village well, so longer walks": "goes-beyond-the-text",
+       "longer walks, so less free time": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A text: “They gave up the custom because of tourists.”",
+      "a": "Other villages without tourists gave it up too.",
+      "no": {
+       "The tourists liked it.": "goes-beyond-the-text",
+       "It was an old custom.": "after-so-because"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A text: “The new religion changed the food, the calendar and the names.”",
+      "a": "The changes began among those who joined.",
+      "no": {
+       "The changes were large.": "goes-beyond-the-text",
+       "The new food tastes better.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Snowmobiles let herders reach the animals in an hour, not a day. Fuel costs money.",
+      "a": "Herders need cash more than before.",
+      "no": {
+       "The animals need no food.": "goes-beyond-the-text",
+       "Snow is no longer cold.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A planner wants to stop a wedding custom because it is expensive.",
+      "a": "what the custom does for the families",
+      "no": {
+       "how to forbid it by Monday": "no-link-needed",
+       "which color is worn": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A text says: “This tribe was in balance until the outsiders came.”",
+      "a": "Groups had change and quarrels before too.",
+      "no": {
+       "Outsiders never change anything.": "no-link-needed",
+       "Balance is always better.": "must-be-harmony"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A factory closes. The choir, the soccer club and the bakery get smaller.",
+      "a": "Families move away for work.",
+      "no": {
+       "Singing became forbidden.": "goes-beyond-the-text",
+       "The bread of the bakery became worse.": "after-so-because"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Streaming arrives, and a village stops its story evenings. An old teller now records her stories.",
+      "a": "People also answer a change.",
+      "no": {
+       "The stories are lost for good.": "must-fall-apart",
+       "Nothing at all has changed there.": "no-link-needed"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Study A asks only men about the new mill. Study B asks women too, who used to grind.",
+      "a": "The mill changed the women's day most.",
+      "no": {
+       "Women like to talk more.": "goes-beyond-the-text",
+       "Men do not eat any flour.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A pupil draws arrows between all ten parts of a culture.",
+      "a": "Write a reason on each arrow.",
+      "no": {
+       "Add ten more arrows to it.": "all-is-one-cause",
+       "Leave out all of the arrows again.": "no-link-needed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trace-a-change",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "electric light",
+      "step": "work goes on at night, story evenings get shorter"
+     },
+     {
+      "change": "a weekly doctor's boat",
+      "step": "the healer and the doctor must agree who treats what"
+     },
+     {
+      "change": "the ferry stops for good",
+      "step": "old boats are repaired, visitors stay away"
+     },
+     {
+      "change": "a rule that everybody may fish anywhere",
+      "step": "families no longer guard their own bay"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up island village; this is new: {change}",
+   "ask": "write the change in the middle | draw four arrows outward: work, family, belief and feasts, who decides | on each arrow write the step in between, beginning with because | mark each arrow: sure, likely, or a guess | now go one step further from one of them; one idea: {step} | cross out the weakest arrow and say what you would ask the villagers to test it",
+   "watch": [
+    {
+     "see": "an arrow has no because",
+     "means": "it may be only a feeling",
+     "next": "say who does what differently now"
+    },
+    {
+     "see": "every arrow is a loss",
+     "means": "change often has two sides",
+     "next": "find one person who gains"
+    },
+    {
+     "see": "all arrows start from the thing",
+     "means": "later effects start from people",
+     "next": "ask what the first effect leads to"
+    },
+    {
+     "see": "you are sure of everything",
+     "means": "the village is made up, so you cannot be",
+     "next": "turn one sure into likely"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-voices",
+   "can": "voices",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "the last ferryman and a pupil who now takes the bridge",
+      "thing": "the bell on the pier"
+     },
+     {
+      "pair": "a weaver who sells to tourists and her aunt who will not",
+      "thing": "a blue blanket"
+     },
+     {
+      "pair": "a farmer with a new tractor and a helper who has lost the work",
+      "thing": "the old plow"
+     },
+     {
+      "pair": "an elder who kept the well and a mother who now has a tap",
+      "thing": "the bucket"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "one change, two people: {pair}",
+   "ask": "write five lines for each, in the first person | both may be right; neither is a fool | each names one thing that has become easier and one that is gone | let both mention the same object, for example {thing} | read them one after the other: what do they agree on without noticing?",
+   "watch": [
+    {
+     "see": "one voice is clearly the good one",
+     "means": "you may lean to that side",
+     "next": "give the other the better reason"
+    },
+    {
+     "see": "they talk only of the thing",
+     "means": "the thing stands for ties between people",
+     "next": "let each name a person"
+    },
+    {
+     "see": "both sound like a textbook",
+     "means": "nobody talks in terms",
+     "next": "take out words such as “system” and “culture”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "who-feels-it (what counts as a link)",
+  "counterexample and find the error": "is-the-link-shown",
+  "new use": "trace-a-change",
+  "makes something": "two-voices"
+ },
+ "left_out": {
+  "one practice with many jobs, single-cause explanations": "Holism and Integrated Cultural Systems",
+  "whether a change was good": "it depends on whom you ask; card"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Yir-Yoront",
+  "https://openstax.org/books/introduction-anthropology/pages/1-6-cross-cultural-comparison-and-cultural-relativism"
+ ],
+ "lines": {
+  "part": "a new road reaches a mountain village (made up); which part of life does this sentence show changing?",
+  "part.w": "work and goods",
+  "part.f": "family ties",
+  "part.b": "belief and feasts",
+  "part.d": "who decides",
+  "part.w1": "a new way to trade goods",
+  "part.w2": "a craft no longer brings a living",
+  "part.w3": "a new way to earn",
+  "part.w4": "which land is worked has changed",
+  "part.w5": "a task at home has become a purchase",
+  "part.w6": "a new kind of job",
+  "part.w7": "price changes what people raise",
+  "part.w8": "the goods are the same, the buyers are new",
+  "part.f1": "who can become kin has widened",
+  "part.f2": "who cares for whom has changed",
+  "part.f3": "ties stretch over a distance",
+  "part.f4": "who lives with whom has changed",
+  "part.f5": "the household has split into smaller ones",
+  "part.f6": "a duty among relatives has passed to somebody else",
+  "part.f7": "the ties between families change",
+  "part.f8": "the money is new, the tie is between son and parents",
+  "part.b1": "the day of a feast has changed",
+  "part.b2": "a sacred place has new visitors",
+  "part.b3": "people disagree about what it means now",
+  "part.b4": "a new community of belief",
+  "part.b5": "the old story takes in the new road",
+  "part.b6": "the change is given a meaning",
+  "part.b7": "what is handed on has changed",
+  "part.b8": "a new custom grows from an old kind of prayer",
+  "part.d1": "who sits in council has changed",
+  "part.d2": "a skill has become influence",
+  "part.d3": "the power to judge has moved",
+  "part.d4": "wealth has turned into a say",
+  "part.d5": "a new voice in decisions",
+  "part.d6": "a rule now comes from outside",
+  "part.d7": "who is asked shows who decides",
+  "part.d8": "the way of choosing has changed",
+  "link.i1": "what is shown?",
+  "link.i1.why": "The road may be the reason. A bad harvest or an illness may be it too. Ask those who stayed away",
+  "link.i2": "what is shown now?",
+  "link.i2.why": "the people themselves name the step in between",
+  "link.i3": "why did more change than the cutting?",
+  "link.i3.why": "borrowing an axe meant asking an elder; now nobody had to ask",
+  "link.i4": "which sentence would be false?",
+  "link.i4.why": "much was lost, and the people are still there",
+  "link.i5": "which reply is best?",
+  "link.i5.why": "a single object is a good place to start, not the whole story",
+  "link.i6": "which step links the two?",
+  "link.i6.why": "the well was a place for water and for news",
+  "link.i7": "which question would test the link?",
+  "link.i7.why": "if they learned them on walks in school hours, there is a link",
+  "link.i8": "what goes wrong?",
+  "link.i8.why": "you need to show the way from song to bread",
+  "link.i9": "which case breaks it?",
+  "link.i9.why": "parts can be linked and still pull in different directions",
+  "link.i10": "what does the case show?",
+  "link.i10.why": "always ask: for whom?",
+  "link.i11": "which claim does this break?",
+  "link.i11.why": "one case is enough to break always",
+  "link.i12": "which link should you check first?",
+  "link.i12.why": "the boat was tied to marriage by the rule",
+  "link.i13": "what does this show?",
+  "link.i13.why": "the song may now tell of a loss, or teach how it was",
+  "link.i14": "what is the report still missing?",
+  "link.i14.why": "a list is not yet a chain",
+  "link.i15": "what else may go?",
+  "link.i15.why": "the task was also a meeting",
+  "link.i16": "what does the case show?",
+  "link.i16.why": "who left, who came, and what the feast was for may differ",
+  "link.i17": "what should the visitor ask first?",
+  "link.i17.why": "milk, dung, a gift, a standing in the village: the ox may do five jobs",
+  "link.i18": "what is this an example of?",
+  "link.i18.why": "the market day was a knot where many threads met",
+  "link.i19": "which end fits with a reason?",
+  "link.i19.why": "each step makes the next one possible",
+  "link.i20": "where does the chain break?",
+  "link.i20.why": "nothing joins weavers and rain",
+  "link.i21": "which step should be tested most?",
+  "link.i21.why": "the first two are plain; the last may have other reasons",
+  "link.i22": "what makes a second reason likely?",
+  "link.i22.why": "if it also ended where the cause was missing, look further",
+  "link.i23": "what would show that it did?",
+  "link.i23.why": "if only those who joined changed, the link is strong",
+  "link.i24": "what may follow?",
+  "link.i24.why": "a faster tool can tie people to shops and prices",
+  "link.i25": "what should the planner find out?",
+  "link.i25.why": "it may settle ties, savings and care; knowing this is not the same as approving it",
+  "link.i26": "what is wrong?",
+  "link.i26.why": "a still and perfect past is a wish, not a finding",
+  "link.i27": "what is the likely step in between?",
+  "link.i27.why": "look for one step that reaches all three",
+  "link.i28": "what does it show?",
+  "link.i28.why": "a part is lost, a part takes a new form",
+  "link.i29": "why does B find more?",
+  "link.i29.why": "ask those whose work, time or say has changed",
+  "link.i30": "how could the drawing say more?",
+  "link.i30.why": "an arrow without a reason is only a line"
+ }
+}

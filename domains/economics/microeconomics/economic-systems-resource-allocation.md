@@ -25,46 +25,74 @@ status: validated
 # Economic Systems and Resource Allocation
 
 ## Core Idea
-Every society must answer three questions: what to produce, how to produce it, and who gets the output. An economic system is the set of rules and institutions that answers them. In a traditional economy custom decides; in a command economy a central authority decides; in a market economy prices formed by voluntary trade decide. Most modern economies are mixed, relying mainly on markets while government sets rules, provides some goods, and redistributes income.
+There is never enough for all wishes, so every society has to answer three questions. What is produced, how, and for whom? In a traditional economy, custom answers. In a command economy, a central office answers. In a market economy, buyers and sellers answer through prices. Nearly every country today has a mixed economy, and each mix is different. Each way has strong sides and weak sides.
 
 ## How It's Best Learned
-Take one concrete good, such as bread, and trace how each system would decide how much to bake, with what methods, and who eats it. Then compare the information each decision-maker needs. This makes the planner's information problem and the role of price signals visible before students meet supply and demand.
+1. Take one good, such as bread.
+2. Write the three questions: what and how much, how, and for whom.
+3. Answer them by custom, by an office and by prices.
+4. Let something happen: half of the grain gets wet. Who notices, who acts, and how fast?
+5. Write one strong side and one weak side for each way.
+6. Find one example of each way in a country you know.
+
+If you are stuck, do not ask whether money is used. Ask who decides on amount and price. When you argue, put the other side so that its friends would nod.
 
 ## Common Misconceptions
-- Countries are either purely capitalist or purely socialist. (Real economies sit on a spectrum; nearly all combine private markets with public provision, regulation, and taxation.)
-- A market economy has no rules. (Markets depend on government-enforced property rights and contracts to function.)
-- Central planning fails only because planners are dishonest or incompetent. (Even well-meaning planners face a severe information problem: the knowledge about costs and wants is spread across millions of people, and prices gather it in a way a central office cannot easily match.)
+- “A country is purely one kind.” Nearly all are mixed.
+- A market has rules. It needs property, contracts and courts.
+- “Every law makes a command economy.” A frame for all is not a plan for each firm.
+- “Planning has trouble only because of bad planners.” Even good ones lack knowledge that is spread over millions of people.
+- “Prices show everything.” Harm to others and the needs of people without money are not in them.
 
 ## Questions
 
 ```yaml
-- question: "In which type of economic system are the questions of what, how, and for whom answered mainly by prices that emerge from voluntary exchange?"
+- question: "A ministry sets the price of bread and tells each bakery how much to bake. Customers pay with money. What kind of deciding is this?"
   type: multiple-choice
-  options: ["Traditional economy", "Command economy", "Market economy", "Barter-free economy"]
-  answer: 2
-  explanation: "In a market economy, buyers and sellers trading voluntarily set prices, and those prices guide what is produced, how, and for whom. A traditional economy relies on custom, and a command economy relies on central directives."
-- question: "Most present-day national economies are best described as mixed economies."
-  type: true-false
-  answer: true
-  explanation: "Nearly every country combines private markets with government roles such as enforcing contracts, providing public goods, regulating, and redistributing income. The balance differs widely between countries, but pure market or pure command systems are rare."
-- question: "A planning office sets the national output of shoes for next year. Which problem does it face that a market system handles through prices?"
-  type: multiple-choice
-  options: ["It cannot legally own factories", "It must gather dispersed information about consumer wants and production costs that individuals hold", "It cannot collect taxes", "It has no way to measure output in physical units"]
+  options:
+    - "Market, for people pay with money"
+    - "Command, for an office sets price and amount"
+    - "Traditional, for bread is an old food"
+    - "Mixed, for there are both an office and customers"
   answer: 1
-  explanation: "The central difficulty is information. Knowledge about who wants which shoes and what each factory can make cheaply is spread among many people. In a market, prices rise when a good is scarce and fall when it is plentiful, which signals this information without a central office collecting it."
-- question: "Name the three basic questions that every economic system must answer."
+  explanation: "Do not look at the money. Ask who decides on price and amount."
+- question: "A law that all cars must have seat belts turns a country into a command economy."
+  type: true-false
+  answer: false
+  explanation: "The law sets a frame. Firms and buyers still decide how many cars are made and at what price."
+- question: "A factory sells cheaply, and its smoke makes people downwind ill. Which weak side of markets does this show?"
+  type: multiple-choice
+  options:
+    - "Prices may leave out harm to others"
+    - "Markets cannot make goods that are cheap"
+    - "Buyers never look at the price"
+    - "Factories do not follow prices"
+  answer: 0
+  explanation: "The buyers and the factory settle the price. The people downwind bear a cost that is not in it. Planning has weak sides as well, above all missing knowledge."
+- question: "Thirty garden plots, ninety people who want one. Give a way by custom, a way by an office and a way by price."
   type: short-answer
-  answer: "What goods and services to produce, how to produce them, and for whom they are produced (who receives them)."
-  explanation: "Scarcity forces these choices. Economic systems differ in who makes them: custom, a central authority, or market prices."
+  answer: "For example: plots stay with the families who had them before. The town gives them out by need or by lot. The plots go to those who pay the most rent."
+  explanation: "The plots stay scarce in each case. Only the way of choosing changes, and with it who gets one."
 ```
 
 ## Explainer
-Scarcity means a society cannot produce everything everyone wants. So it must choose. Economists group those choices into three questions. What should be produced, and how much of each good? How should it be produced, with which mix of workers, machines, and land? For whom is it produced, meaning who gets to consume the output? An economic system is the set of institutions a society uses to answer these questions.
+A town has thirty garden plots, and ninety people want one. What now?
 
-In a **traditional economy**, custom answers them. People farm the crops their parents farmed, use inherited methods, and share output by long-standing rules. Such systems can be stable, but they change slowly when conditions change.
+Every society asks three questions. What should it produce, and how much? How should it produce it? For whom?
 
-In a **command economy**, a central authority answers them. A planning agency decides how many tractors and how much grain to produce, assigns inputs to factories, and sets prices and wages. The Soviet Union ran its economy this way for decades through its state planning committee. Planning can mobilize resources quickly toward a few goals, such as heavy industry. Its weakness is information. To plan well, the agency must know what millions of consumers want and what thousands of factories can make at what cost. That knowledge is scattered. Friedrich Hayek made this argument in his 1945 essay "The Use of Knowledge in Society."
+In a traditional economy, custom answers. Roles and shares are handed down. Its strong side is that everybody knows the rule. Some groups have shared water or pasture for centuries. Its weak side is that it changes slowly, and birth may fix a role.
 
-In a **market economy**, prices answer the questions. If many people want bread, its price rises, which tells bakers to bake more and draws flour toward bread. Firms choose production methods that keep costs low because they keep the profit. Output goes to those willing and able to pay. Adam Smith, writing in 1776, described how self-interested trade can produce socially useful outcomes, an idea often called the "invisible hand." Markets still need rules: property rights, enforced contracts, and money.
+In a command economy, a central office plans. The Soviet Union did so for decades. Its defenders say all means can turn to one goal, and basic goods can go out by need. The weak side is that no office knows what millions want and can do. Friedrich Hayek wrote about this in 1945. Critics add that people have little say.
 
-In practice, almost every country runs a **mixed economy**. Markets allocate most goods, but government provides national defense and roads, regulates pollution and safety, and taxes some people to support others. Debates between countries mostly concern where to set that balance. The rest of this course studies how markets work, starting with supply and demand, and then where they fall short.
+In a market economy, buyers and sellers decide. Its defenders say prices carry messages and people choose for themselves. In 1776, Adam Smith wrote how trade for one's own gain can serve others. The weak side is that those with little money count little. Harm to others is not in the price. One large seller can end all choice.
+
+Here is one example: bread after a bad harvest.
+
+1. Custom: the elders shorten all shares by an old rule.
+2. Office: each person gets a ration card. Shares are fair, but the office has to know the stocks.
+3. Market: the price rises. People eat more potatoes, and sellers bring grain from far away. Those with little money go short.
+4. Mixed: the price may rise, and the town helps poor families.
+
+Nearly all countries mix these ways. Markets themselves need rules: property, contracts and courts.
+
+People argue over how large each part should be. Facts help, and so does saying what you value.

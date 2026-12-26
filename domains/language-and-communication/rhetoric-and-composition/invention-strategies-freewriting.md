@@ -18,61 +18,98 @@ status: validated
 # Invention Strategies and Freewriting
 
 ## Core Idea
-Invention strategies are techniques for generating ideas before formal writing begins, including freewriting (continuous writing without editing), clustering (mapping ideas visually), asking questions, and role-playing perspectives. These techniques bypass the critical voice that blocks idea generation and help writers discover what they already know or think about a topic.
+Invention is an old word for finding something to say.
+In freewriting you write for a few minutes without stopping and without correcting.
+Then comes the second half. You read it and look for a line with a question or a surprise in it.
+You can also ask questions, or look at your topic with somebody else’s eyes.
 
 ## How It's Best Learned
-Practice multiple invention techniques on the same topic and observe which generates the most useful ideas for you. Freewrite regularly to develop comfort with unedited thinking. Combine techniques—freewrite, then cluster the results, then ask questions about the clusters.
+1. Set a timer to five minutes.
+2. Write without stopping. If nothing comes, write “nothing comes.”
+3. Do not go back and do not correct.
+4. When the timer rings, rest. Then read what you wrote.
+5. Underline the line that makes you ask why.
+6. Write this line at the top of a new sheet and do a second round.
+
+If you are stuck, ask what a stranger, a child or the thing itself would say.
+If writing without a stop is hard for you, speak and record, or type.
 
 ## Common Misconceptions
-- Freewriting should be kept private and never used; it often contains gems worth developing.
-- A single invention technique works for everyone; different writers need different techniques and combinations.
-- Invention is only for people who can't think of ideas; it helps overcome blocks that affect all writers.
+- “A freewrite has to be good.” It only has to go on.
+- “When the timer rings, I am done.” Now you read and choose.
+- Freewriting is for more than people without ideas. It can also shake up somebody who has a fixed one.
+- “Others like it, so it must work for me.” Try it three times, then decide.
+- “Every question makes a topic.” Some can be looked up, and some have judged already.
 
 ## Questions
 
 ```yaml
-- question: "A student starts a ten-minute freewrite, but after two minutes stops to reread and delete what she has written before continuing. Her instructor says this defeats the purpose. Why?"
+- question: "In a freewrite nothing comes to your mind. What do you do?"
   type: multiple-choice
   options:
-    - "Freewriting requires a minimum of ten uninterrupted minutes or the technique has no effect"
-    - "Stopping to evaluate and delete re-engages the internal critical voice that freewriting is specifically designed to bypass, preventing rough but promising ideas from forming"
-    - "The instructor wants higher word-per-minute output, and pausing reduces the quantity of material generated"
-    - "Freewriting only works if the writer never rereads the text at all, even after the session ends"
-  answer: 1
-  explanation: "The psychological mechanism of freewriting is the separation of generation from evaluation. The student's stopping to delete is precisely the editorial judgment that freewriting is meant to suspend. Once the critic is re-engaged mid-session, ideas are being judged before they fully form — exactly the blocking behavior the technique addresses. The critical voice can evaluate later; during freewriting, it must be silenced by the rule of continuous production."
-
-- question: "A writer has been assigned a topic (climate policy) but feels stuck because she agrees with the mainstream view and can't find a distinctive argument. Which invention technique is specifically designed to help her identify what remains genuinely uncertain or contested?"
-  type: multiple-choice
-  options:
-    - "Freewriting — write continuously without stopping to surface unexpected associations"
-    - "Clustering — map ideas visually to discover where her real interest might be hiding"
-    - "Questioning strategies — ask who, what, where, when, why, and how to locate the gap between what is known and what is genuinely uncertain"
-    - "Role-playing perspectives — imagine how a skeptic would challenge the mainstream view she holds"
+    - "Stop the timer and think it over"
+    - "Correct the lines above"
+    - "Write “nothing comes” and go on"
+    - "Begin again on a clean sheet"
   answer: 2
-  explanation: "Questioning strategies are designed precisely for this situation: a writer with a topic but no angle. By systematically asking who, what, why, and how, the writer locates what she doesn't yet know — and that gap is where an argument lives. Freewriting generates material but doesn't target the gap. Clustering maps what she already knows. Role-playing builds counter-arguments, which is useful but a later-stage technique. Questioning targets the exact problem: finding the live controversy within a topic she already understands."
+  explanation: "The only rule is to go on. Stopping, correcting and starting again can wait until the timer rings."
 
-- question: "Freewriting is only useful for inexperienced writers who struggle to think of ideas; skilled writers don't need it because they can think clearly before writing."
-  type: true-false
-  answer: false
-  explanation: "The internal critical voice that freewriting bypasses blocks writers at all skill levels. Experienced writers frequently use freewriting to break through blocks, discover unexpected angles, and externalize thinking before drafting. The misconception arises from conflating 'can generate ideas' with 'generates ideas without interference from the critic.' Even highly experienced writers benefit from separating production from evaluation — it's not a remedial technique."
+- question: "Which question would make the best start for a text of your own thoughts?"
+  type: multiple-choice
+  options:
+    - "When was the bridge over the river first built?"
+    - "What does the bridge change for people on both banks?"
+    - "Why is the bridge over the river so very ugly?"
+    - "How long is the bridge from one bank to the other?"
+  answer: 1
+  explanation: "Two of the others can be looked up. One has already decided that the bridge is ugly."
 
-- question: "The core mechanism of freewriting is that continuous writing forces you to produce text faster than the internal critic can reject each idea."
+- question: "Experienced writers can use freewriting too."
   type: true-false
   answer: true
-  explanation: "The rule that your pen or fingers must keep moving without stopping is the mechanism: it makes evaluation physically impossible in real time. If you must keep producing, you cannot pause to judge and delete. The critic's veto requires a stop; freewriting denies that stop. Ideas that would have been rejected before fully forming instead make it onto the page, where they can be assessed calmly afterward. The critic gets to evaluate the material later — just not during production."
+  explanation: "It is a way to start and to find surprises. Some like it and some do not, at any level."
 
-- question: "Why is it important to separate the generation stage from the evaluation stage in writing, and how does freewriting enforce this separation?"
+- question: "When you freewrite, the reading afterward is as much a part of it as the writing."
+  type: true-false
+  answer: true
+  explanation: "Without the reading, the good line stays buried between the others."
+
+- question: "Why does it help some people to find ideas first and to judge them later?"
   type: short-answer
-  answer: "Generation and evaluation are cognitively incompatible: judging whether an idea is good requires applying standards and slowing down, which kills the flow of production. When writers generate and evaluate simultaneously, the critic rejects rough but promising ideas before they can be fully formed. Freewriting enforces separation mechanically: the rule against stopping to edit makes real-time evaluation impossible, so the writer generates freely and evaluates only afterward when rereading."
-  explanation: "This is the key insight behind all invention strategies: production and judgment are two different mental modes. Mixing them degrades both. The practical payoff is that freewriting regularly surfaces ideas the writer didn't know they had — because those ideas were being blocked by premature evaluation. The critic gets its turn in revision; freewriting is the technique that ensures it doesn't dominate before the material even exists."
+  answer: "A rough idea often looks poor at first. If you cross it out at once, you never see what it could become. Later you can choose with a clear eye."
+  explanation: "This is the thought behind freewriting. It does not hold for everybody, since some people think best when they go slowly."
 ```
 
 ## Explainer
 
-The hardest part of writing is often not the writing itself — it's getting the thinking to the page before the critical voice kicks in and declares every idea inadequate. **Invention strategies** are pre-writing techniques designed to defeat that critic by creating conditions where generating beats judging. You separate production from evaluation, so you can produce freely and evaluate later.
+Your topic is keys. You write “Keys open doors.” Then you think “nonsense,” and you cross it out. After five minutes the sheet is empty.
 
-**Freewriting** is the most direct form: you write continuously for a set time (typically ten minutes) without stopping to edit, correct, or evaluate. The rule is that your pen or fingers must keep moving. You might write "I don't know what to say about this" — and that's fine, because the next sentence will have to be something else, and that something might be useful. The psychological mechanism is important: freewriting bypasses the editorial filter that censors ideas before they can form. The internal critic is demanding, fast, and wrong — it kills ideas that are rough but promising. Freewriting exhausts its veto.
+In 1973 the teacher Peter Elbow made a simple exercise popular: **freewriting**. You write for ten minutes or so and never stop. Spelling, order and sense do not count now. If nothing comes, you write that nothing comes. The thought behind it is this: first find, then judge.
 
-**Clustering** (also called mind-mapping) works spatially rather than linearly. You write a central term, then branch outward with associated ideas, connecting nodes as patterns emerge. Where freewriting captures the flow of thought, clustering captures its shape. Some writers discover through clustering that their real argument is in a branch, not the center — the topic they wrote at the top isn't what they actually care about.
+**A worked example: keys**
 
-Questioning strategies — asking who, what, where, when, why, and how about your topic — work well when you have a subject but no angle. Questions find the gap between what you know and what's genuinely uncertain or contested. That gap is where an argument lives. **Role-playing perspectives** (imagine how a skeptic, an advocate, an outsider, or a historical figure would approach this topic) is especially useful for argumentative writing because it builds the counter-argument thinking you'll need in revision. None of these techniques require prior skill — they require only a willingness to produce without judging for a fixed stretch of time. The useful material will surface if you let yourself generate enough of it.
+Round one:
+“Keys open doors. Nothing comes. I have five keys. Grandma keeps a key to a house that is gone. My hand hurts.”
+
+Now read. Which line makes you ask why? Not the first, because everybody knows that. Not “My hand hurts,” which is about the writing. It is Grandma’s key.
+
+Round two begins with it:
+“Why does she keep it? Perhaps you can lose a house and still have the key.”
+
+Now there is a topic: things that we keep though they are of no use.
+
+**Other ways to find**
+
+Ask questions. There are three kinds.
+
+- One you can look up: “How old is the lock?”
+- One that has judged already: “Why do people keep junk?”
+- One that needs thought: “When is a useless thing worth keeping?”
+
+The third kind makes a text.
+
+Use other eyes. What would a locksmith ask, or a thief in a story, or a child?
+
+**Does it work?** Many writers and teachers like it. Good studies are rare, so try it three times and see. If writing without a stop hurts, speak instead.
+
+What you freewrite belongs to you. Nobody has to read it.

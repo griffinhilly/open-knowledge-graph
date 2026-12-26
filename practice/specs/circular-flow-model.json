@@ -1,0 +1,1081 @@
+{
+ "topic": "circular-flow-model",
+ "learner": "self",
+ "understand": {
+  "two": "two groups: households (people who live and spend together) and firms",
+  "markets": "two markets: product market (goods and services) and factor market (work, land, capital)",
+  "roles": "households buy in the product market and sell in the factor market; firms do the opposite",
+  "opposite": "money and real things move in opposite directions",
+  "circle": "one side's spending is the other side's income",
+  "leaks": "leakages leave the loop: saving, taxes, imports; injections enter it: investment, government spending, exports",
+  "model": "a model leaves things out; the simple loop has no bank, no state, no foreign trade",
+  "drawing": "which way the arrows turn on paper is only a custom"
+ },
+ "can": {
+  "arrow": {
+   "claim": "recognize",
+   "does": "puts a transaction on the right arrow of the diagram"
+  },
+  "loop": {
+   "claim": "explain",
+   "does": "tells leakage, injection and spending inside the loop apart"
+  },
+  "sums": {
+   "claim": "produce",
+   "does": "works out a missing flow and finds slips"
+  },
+  "dollar": {
+   "claim": "transfer",
+   "does": "follows a dollar through several hands"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a small economy with amounts"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "names another arrow, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "who gives, who gets, and is it money?"
+  },
+  "money-and-thing-mixed": {
+   "looks": "takes the money for the thing, or the thing for the money",
+   "suggests": "both belong to one deal",
+   "next": "what is handed over in this sentence?"
+  },
+  "markets-mixed": {
+   "looks": "mixes up product market and factor market",
+   "suggests": "both are places of buying",
+   "next": "is a product sold, or work, land or capital?"
+  },
+  "who-is-who-mixed": {
+   "looks": "mixes up households and firms",
+   "suggests": "people work in firms and live in households",
+   "next": "in this deal, do they act as buyers for themselves or as a firm?"
+  },
+  "leak-and-injection-mixed": {
+   "looks": "mixes up what leaves and what enters",
+   "suggests": "both cross the edge of the loop",
+   "next": "does the money come in or go out?"
+  },
+  "every-payment-leaves": {
+   "looks": "thinks money leaves the loop when it is spent",
+   "suggests": "it leaves the purse",
+   "next": "whose income is it now?"
+  },
+  "forgets-a-flow": {
+   "looks": "leaves out one of the amounts",
+   "suggests": "the list is long",
+   "next": "tick each amount as you use it"
+  },
+  "adds-instead-of-subtracting": {
+   "looks": "adds where something goes off",
+   "suggests": "all numbers belong to one story",
+   "next": "does this amount leave or arrive?"
+  },
+  "model-is-the-world": {
+   "looks": "takes the diagram for all of the economy",
+   "suggests": "it looks complete",
+   "next": "who is not in the picture?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-arrow",
+   "can": "arrow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "arrow",
+    "groups": {
+     "w": "work, land or capital to firms",
+     "i": "income to households",
+     "s": "spending to firms",
+     "p": "goods and services to households"
+    },
+    "items": [
+     {
+      "t": "Ana works eight hours at the bakery.",
+      "g": "w",
+      "e": {
+       "i": "money-and-thing-mixed",
+       "s": "wrong-group",
+       "p": "markets-mixed"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A farmer lets a solar company use a field.",
+      "g": "w",
+      "e": {
+       "i": "money-and-thing-mixed",
+       "s": "wrong-group",
+       "p": "markets-mixed"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A nurse starts the night shift at a private clinic.",
+      "g": "w",
+      "e": {
+       "i": "money-and-thing-mixed",
+       "s": "wrong-group",
+       "p": "markets-mixed"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Mr. Cole lends his savings to a toy maker.",
+      "g": "w",
+      "e": {
+       "i": "money-and-thing-mixed",
+       "s": "wrong-group",
+       "p": "markets-mixed"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A driver brings parcels all day for a delivery firm.",
+      "g": "w",
+      "e": {
+       "i": "money-and-thing-mixed",
+       "s": "wrong-group",
+       "p": "markets-mixed"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Two sisters let a shop use their ground floor.",
+      "g": "w",
+      "e": {
+       "i": "money-and-thing-mixed",
+       "s": "wrong-group",
+       "p": "markets-mixed"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A cook plans next week's menu for the restaurant.",
+      "g": "w",
+      "e": {
+       "i": "money-and-thing-mixed",
+       "s": "wrong-group",
+       "p": "markets-mixed"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The bakery pays Ana her wages.",
+      "g": "i",
+      "e": {
+       "w": "money-and-thing-mixed",
+       "s": "markets-mixed",
+       "p": "wrong-group"
+      },
+      "w": "i1"
+     },
+     {
+      "t": "The solar company pays the farmer rent.",
+      "g": "i",
+      "e": {
+       "w": "money-and-thing-mixed",
+       "s": "markets-mixed",
+       "p": "wrong-group"
+      },
+      "w": "i2"
+     },
+     {
+      "t": "A toy maker pays Mr. Cole interest.",
+      "g": "i",
+      "e": {
+       "w": "money-and-thing-mixed",
+       "s": "markets-mixed",
+       "p": "wrong-group"
+      },
+      "w": "i3"
+     },
+     {
+      "t": "The owners of the bike shop take home the profit.",
+      "g": "i",
+      "e": {
+       "w": "money-and-thing-mixed",
+       "s": "markets-mixed",
+       "p": "wrong-group"
+      },
+      "w": "i4"
+     },
+     {
+      "t": "On Friday the money for the shift is in the nurse's account.",
+      "g": "i",
+      "e": {
+       "w": "money-and-thing-mixed",
+       "s": "markets-mixed",
+       "p": "wrong-group"
+      },
+      "w": "i5"
+     },
+     {
+      "t": "The restaurant sends the cook a paycheck.",
+      "g": "i",
+      "e": {
+       "w": "money-and-thing-mixed",
+       "s": "markets-mixed",
+       "p": "wrong-group"
+      },
+      "w": "i6"
+     },
+     {
+      "t": "A firm pays its shareholders, a retired couple, a dividend.",
+      "g": "i",
+      "e": {
+       "w": "money-and-thing-mixed",
+       "s": "markets-mixed",
+       "p": "wrong-group"
+      },
+      "w": "i7"
+     },
+     {
+      "t": "Ana pays $4 for a loaf.",
+      "g": "s",
+      "e": {
+       "p": "money-and-thing-mixed",
+       "i": "markets-mixed",
+       "w": "wrong-group"
+      },
+      "w": "s1"
+     },
+     {
+      "t": "The Bell family pays the plumber's firm.",
+      "g": "s",
+      "e": {
+       "p": "money-and-thing-mixed",
+       "i": "markets-mixed",
+       "w": "wrong-group"
+      },
+      "w": "s2"
+     },
+     {
+      "t": "Sam's money for the movie ticket goes into the till.",
+      "g": "s",
+      "e": {
+       "p": "money-and-thing-mixed",
+       "i": "markets-mixed",
+       "w": "wrong-group"
+      },
+      "w": "s3"
+     },
+     {
+      "t": "A retired couple pays the train company for two seats.",
+      "g": "s",
+      "e": {
+       "p": "money-and-thing-mixed",
+       "i": "markets-mixed",
+       "w": "wrong-group"
+      },
+      "w": "s4"
+     },
+     {
+      "t": "Lin puts $30 on the counter of the shoe shop.",
+      "g": "s",
+      "e": {
+       "p": "money-and-thing-mixed",
+       "i": "markets-mixed",
+       "w": "wrong-group"
+      },
+      "w": "s5"
+     },
+     {
+      "t": "The family's monthly payment goes to the phone company.",
+      "g": "s",
+      "e": {
+       "p": "money-and-thing-mixed",
+       "i": "markets-mixed",
+       "w": "wrong-group"
+      },
+      "w": "s6"
+     },
+     {
+      "t": "Mr. Cole tips over his purse and pays for a kite.",
+      "g": "s",
+      "e": {
+       "p": "money-and-thing-mixed",
+       "i": "markets-mixed",
+       "w": "wrong-group"
+      },
+      "w": "s7"
+     },
+     {
+      "t": "The baker hands Ana a warm loaf.",
+      "g": "p",
+      "e": {
+       "s": "money-and-thing-mixed",
+       "w": "markets-mixed",
+       "i": "wrong-group"
+      },
+      "w": "p1"
+     },
+     {
+      "t": "The plumber's firm mends the Bell family's sink.",
+      "g": "p",
+      "e": {
+       "s": "money-and-thing-mixed",
+       "w": "markets-mixed",
+       "i": "wrong-group"
+      },
+      "w": "p2"
+     },
+     {
+      "t": "Sam watches the movie in the theater.",
+      "g": "p",
+      "e": {
+       "s": "money-and-thing-mixed",
+       "w": "markets-mixed",
+       "i": "wrong-group"
+      },
+      "w": "p3"
+     },
+     {
+      "t": "The train takes the retired couple to the coast.",
+      "g": "p",
+      "e": {
+       "s": "money-and-thing-mixed",
+       "w": "markets-mixed",
+       "i": "wrong-group"
+      },
+      "w": "p4"
+     },
+     {
+      "t": "Lin walks out in new shoes.",
+      "g": "p",
+      "e": {
+       "s": "money-and-thing-mixed",
+       "w": "markets-mixed",
+       "i": "wrong-group"
+      },
+      "w": "p5"
+     },
+     {
+      "t": "The phone company connects the family's calls.",
+      "g": "p",
+      "e": {
+       "s": "money-and-thing-mixed",
+       "w": "markets-mixed",
+       "i": "wrong-group"
+      },
+      "w": "p6"
+     },
+     {
+      "t": "A kite leaves the toy shop under Mr. Cole's arm.",
+      "g": "p",
+      "e": {
+       "s": "money-and-thing-mixed",
+       "w": "markets-mixed",
+       "i": "wrong-group"
+      },
+      "w": "p7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-or-out-of-the-loop",
+   "can": "loop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "loop",
+    "groups": {
+     "l": "leakage: it leaves the loop",
+     "j": "injection: it enters the loop",
+     "s": "it stays in the loop"
+    },
+    "items": [
+     {
+      "t": "Families put part of their pay into a savings account.",
+      "g": "l",
+      "e": {
+       "j": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "l1"
+     },
+     {
+      "t": "Workers pay income tax.",
+      "g": "l",
+      "e": {
+       "j": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "l2"
+     },
+     {
+      "t": "A family buys a radio that was made abroad.",
+      "g": "l",
+      "e": {
+       "j": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "l3"
+     },
+     {
+      "t": "People from here spend their vacation money in hotels abroad.",
+      "g": "l",
+      "e": {
+       "j": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "l4"
+     },
+     {
+      "t": "Mr. Cole keeps $500 in a jar for later.",
+      "g": "l",
+      "e": {
+       "j": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "l5"
+     },
+     {
+      "t": "Shoppers pay sales tax at the till.",
+      "g": "l",
+      "e": {
+       "j": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "l6"
+     },
+     {
+      "t": "Households buy coffee grown in another country.",
+      "g": "l",
+      "e": {
+       "j": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "l7"
+     },
+     {
+      "t": "A student saves every second paycheck for college.",
+      "g": "l",
+      "e": {
+       "j": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "l8"
+     },
+     {
+      "t": "A foreign airline buys engines made here.",
+      "g": "j",
+      "e": {
+       "l": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "j1"
+     },
+     {
+      "t": "The government pays a local firm to build a bridge.",
+      "g": "j",
+      "e": {
+       "l": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "j2"
+     },
+     {
+      "t": "A bakery takes a loan and buys a new oven made here.",
+      "g": "j",
+      "e": {
+       "l": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "j3"
+     },
+     {
+      "t": "Tourists from abroad pay for hotel rooms here.",
+      "g": "j",
+      "e": {
+       "l": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "j4"
+     },
+     {
+      "t": "The city buys ten buses from a plant in the country.",
+      "g": "j",
+      "e": {
+       "l": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "j5"
+     },
+     {
+      "t": "Farmers here sell apples to a store chain abroad.",
+      "g": "j",
+      "e": {
+       "l": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "j6"
+     },
+     {
+      "t": "A phone company builds new towers with borrowed money.",
+      "g": "j",
+      "e": {
+       "l": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "j7"
+     },
+     {
+      "t": "A studio here sells a film to viewers in other countries.",
+      "g": "j",
+      "e": {
+       "l": "leak-and-injection-mixed",
+       "s": "wrong-group"
+      },
+      "w": "j8"
+     },
+     {
+      "t": "Ana buys bread from the local bakery.",
+      "g": "s",
+      "e": {
+       "l": "every-payment-leaves",
+       "j": "wrong-group"
+      },
+      "w": "s1"
+     },
+     {
+      "t": "A toy maker pays wages to its workers.",
+      "g": "s",
+      "e": {
+       "l": "every-payment-leaves",
+       "j": "wrong-group"
+      },
+      "w": "s2"
+     },
+     {
+      "t": "A family here gets the roof mended by a firm in town.",
+      "g": "s",
+      "e": {
+       "l": "every-payment-leaves",
+       "j": "wrong-group"
+      },
+      "w": "s3"
+     },
+     {
+      "t": "A shop pays rent to the household that owns the building.",
+      "g": "s",
+      "e": {
+       "l": "every-payment-leaves",
+       "j": "wrong-group"
+      },
+      "w": "s4"
+     },
+     {
+      "t": "Two friends eat at the diner around the corner.",
+      "g": "s",
+      "e": {
+       "l": "every-payment-leaves",
+       "j": "wrong-group"
+      },
+      "w": "s5"
+     },
+     {
+      "t": "The cinema around here pays the profit to the owners.",
+      "g": "s",
+      "e": {
+       "l": "every-payment-leaves",
+       "j": "wrong-group"
+      },
+      "w": "s6"
+     },
+     {
+      "t": "A retired teacher pays a local gardener's firm.",
+      "g": "s",
+      "e": {
+       "l": "every-payment-leaves",
+       "j": "wrong-group"
+      },
+      "w": "s7"
+     },
+     {
+      "t": "The clinic in town pays its nurses.",
+      "g": "s",
+      "e": {
+       "l": "every-payment-leaves",
+       "j": "wrong-group"
+      },
+      "w": "s8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-money",
+   "can": "sums",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sums",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In a month firms pay $500 in wages, $120 in rent, $30 in interest and $150 in profit. There are no taxes and no saving.",
+      "a": "$800",
+      "no": {
+       "$650": "forgets-a-flow",
+       "$500": "forgets-a-flow"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In a month firms pay $640 in wages, $80 in rent, $20 in interest and $60 in profit. There are no taxes and no saving.",
+      "a": "$800",
+      "no": {
+       "$740": "forgets-a-flow",
+       "$860": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Firms sell goods for $500. They pay $300 in wages, $90 in rent and $60 in interest. The rest is profit.",
+      "a": "$50",
+      "no": {
+       "$200": "forgets-a-flow",
+       "$110": "forgets-a-flow"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Firms sell goods for $1,000. They pay $720 in wages, $100 in rent and $40 in interest. The rest is profit.",
+      "a": "$140",
+      "no": {
+       "$280": "forgets-a-flow",
+       "$1,720": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Households earn $900. They save $90, pay $150 in taxes and spend $60 on goods from abroad. They spend the rest at firms in the country.",
+      "a": "$600",
+      "no": {
+       "$660": "forgets-a-flow",
+       "$900": "every-payment-leaves"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Households earn $1,200. They save $200, pay $250 in taxes and spend $50 on goods from abroad. They spend the rest at firms in the country.",
+      "a": "$700",
+      "no": {
+       "$750": "forgets-a-flow",
+       "$500": "leak-and-injection-mixed"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Households earn $800. They save $40, pay $160 in taxes and spend $100 on goods from abroad. They spend the rest at firms in the country.",
+      "a": "$500",
+      "no": {
+       "$600": "forgets-a-flow",
+       "$800": "every-payment-leaves"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Households earn $1,500. They save $150, pay $300 in taxes and spend $150 on goods from abroad. They spend the rest at firms in the country.",
+      "a": "$900",
+      "no": {
+       "$1,050": "forgets-a-flow",
+       "$600": "leak-and-injection-mixed"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A country's firms sell goods made there: $600 to households, $100 to firms that invest, $150 to the government and $50 to buyers abroad.",
+      "a": "$300",
+      "no": {
+       "$600": "leak-and-injection-mixed",
+       "$250": "forgets-a-flow"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A country's firms sell goods made there: $850 to households, $60 to firms that invest, $200 to the government and $90 to buyers abroad.",
+      "a": "$350",
+      "no": {
+       "$290": "forgets-a-flow",
+       "$1,200": "leak-and-injection-mixed"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A country's firms sell goods made there: $400 to households, $80 to firms that invest, $90 to the government and $30 to buyers abroad.",
+      "a": "$200",
+      "no": {
+       "$400": "leak-and-injection-mixed",
+       "$170": "forgets-a-flow"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A country's firms sell goods made there: $1,000 to households, $150 to firms that invest, $250 to the government and $100 to buyers abroad.",
+      "a": "$500",
+      "no": {
+       "$350": "forgets-a-flow",
+       "$1,500": "leak-and-injection-mixed"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Out: saving $100, taxes $200, imports $50. In: investment $80, government $180, exports $50.",
+      "a": "The loop shrinks.",
+      "no": {
+       "The loop grows.": "leak-and-injection-mixed",
+       "It stays as it is.": "leak-and-injection-mixed"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Out: saving $60, taxes $150, imports $90. In: investment $100, government $170, exports $80.",
+      "a": "The loop grows.",
+      "no": {
+       "The loop shrinks.": "leak-and-injection-mixed",
+       "It stays as it is.": "leak-and-injection-mixed"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Out: saving $120, taxes $130, imports $50. In: investment $120, government $140, exports $40.",
+      "a": "It stays as it is.",
+      "no": {
+       "The loop shrinks.": "leak-and-injection-mixed",
+       "The loop grows.": "leak-and-injection-mixed"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Out: saving $90, taxes $210, imports $40. In: investment $70, government $200, exports $40.",
+      "a": "The loop shrinks.",
+      "no": {
+       "The loop grows.": "leak-and-injection-mixed",
+       "It stays as it is.": "leak-and-injection-mixed"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "On a diagram the arrow for wages runs from households to firms.",
+      "a": "Wages go to households.",
+      "no": {
+       "Wages are paid in the product market.": "markets-mixed",
+       "Wages are not money.": "money-and-thing-mixed"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On a diagram the arrow for bread and the arrow for the money for bread point the same way.",
+      "a": "They must point opposite ways.",
+      "no": {
+       "Bread belongs in the factor market.": "markets-mixed",
+       "Money for bread is not shown.": "money-and-thing-mixed"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Households buy in the factor market and sell in the product market.”",
+      "a": "The two markets are swapped.",
+      "no": {
+       "Households never sell anything.": "who-is-who-mixed",
+       "Households never buy anything.": "who-is-who-mixed"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“In this diagram money runs clockwise, in my book the other way. One of them is wrong.”",
+      "a": "Both can be right, the turn is a custom.",
+      "no": {
+       "Money must always run clockwise.": "model-is-the-world",
+       "Money should not run at all.": "money-and-thing-mixed"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ms. Orr owns a bakery. At noon she buys flour for the bakery. In the evening she buys a loaf for herself.",
+      "a": "in the evening",
+      "no": {
+       "at noon": "who-is-who-mixed",
+       "both times": "who-is-who-mixed"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“When I spend $10 at the bakery, the $10 is gone from the economy.”",
+      "a": "It is now somebody's income.",
+      "no": {
+       "Yes, spent money is a leakage.": "every-payment-leaves",
+       "Yes, unless it was a coin.": "money-and-thing-mixed"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The simple diagram shows two groups and two markets.",
+      "a": "a family puts money in a bank",
+      "no": {
+       "a family buys shoes": "model-is-the-world",
+       "a firm pays wages": "model-is-the-world"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“The model leaves out so much that it is useless.”",
+      "a": "Leaving out helps you see one thing.",
+      "no": {
+       "A model must show everything.": "model-is-the-world",
+       "This model shows everything.": "model-is-the-world"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-dollar-goes-around",
+   "can": "dollar",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "in the till of a bakery",
+      "twist": "somebody puts it in a savings account"
+     },
+     {
+      "start": "in a paycheck from a garage",
+      "twist": "somebody buys a toy made abroad"
+     },
+     {
+      "start": "with a tourist from abroad",
+      "twist": "part of it is paid as a tax"
+     },
+     {
+      "start": "in the hand of a farmer at the market",
+      "twist": "somebody keeps it in a jar for a year"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a twenty-dollar bill starts {start}",
+   "ask": "write six stops: who has it, whom do they pay, for what? | mark each stop: household or firm | mark each deal: product market or factor market | draw beside each arrow what went the other way | at one stop {twist}: does the bill leave the loop? how could it come back? | add up: how much was sold with this one bill, all stops together?",
+   "watch": [
+    {
+     "see": "two households in a row",
+     "means": "a gift is no market deal",
+     "next": "let the next one buy something from a firm"
+    },
+    {
+     "see": "the bill ends at the shop",
+     "means": "spending looks like an end",
+     "next": "whom does the shop have to pay?"
+    },
+    {
+     "see": "the sum is only $20",
+     "means": "the same bill paid for each deal",
+     "next": "add each sale once"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "draw-a-small-economy",
+   "can": "draw",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "an island",
+      "event": "households begin to save $100 a month"
+     },
+     {
+      "place": "a mountain village",
+      "event": "tourists from abroad spend $200"
+     },
+     {
+      "place": "a space station",
+      "event": "a council takes $150 in taxes and pays for a new air lock"
+     },
+     {
+      "place": "a town of animals",
+      "event": "one firm closes for a month"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper, two colors",
+   "setup": "{place}: five households, three firms; amounts for one month",
+   "ask": "draw households on one side and firms on the other | color 1, money: wages, rent, profit one way, spending the other way | color 2, real things: work and land one way, goods the other way | write an amount on each money arrow so that income equals spending | now {event}: which arrows change first, which ones next? | write below: my drawing leaves out ...",
+   "watch": [
+    {
+     "see": "the sums do not match",
+     "means": "one flow is missing",
+     "next": "add up what households get and what they pay"
+    },
+    {
+     "see": "all arrows have one color",
+     "means": "money and things look like one deal",
+     "next": "ask what is handed over"
+    },
+    {
+     "see": "the change stops after one arrow",
+     "means": "the first effect is the easiest to see",
+     "next": "whose income just changed? what do they do now?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "which-arrow, in-or-out-of-the-loop",
+  "counterexample": "in-or-out-of-the-loop",
+  "find the error": "follow-the-money (slips)",
+  "new use": "one-dollar-goes-around",
+  "makes something": "draw-a-small-economy"
+ },
+ "left_out": {
+  "multiplier": "later page",
+  "whether the state should spend more or less": "a political question; not scored",
+  "GDP by three methods in detail": "GDP and National Income"
+ },
+ "sources": [
+  "https://openstax.org/books/principles-economics-3e/pages/1-3-how-economists-use-theories-and-models-to-understand-economic-issues"
+ ],
+ "lines": {
+  "arrow": "which arrow of the diagram is it?",
+  "arrow.w": "work, land or capital to firms",
+  "arrow.i": "income to households",
+  "arrow.s": "spending to firms",
+  "arrow.p": "goods and services to households",
+  "arrow.w1": "she gives work to a firm",
+  "arrow.w2": "land goes to a firm",
+  "arrow.w3": "work goes to a firm",
+  "arrow.w4": "capital goes to a firm",
+  "arrow.w5": "work is supplied",
+  "arrow.w6": "the use of land and a building goes to a firm",
+  "arrow.w7": "planning is work too",
+  "arrow.i1": "pay for work reaches a household",
+  "arrow.i2": "rent is income from land",
+  "arrow.i3": "interest is income from capital",
+  "arrow.i4": "profit is income of a household",
+  "arrow.i5": "wages arrive",
+  "arrow.i6": "income for work",
+  "arrow.i7": "a share of profit goes to a household",
+  "arrow.s1": "money goes from a household to a firm",
+  "arrow.s2": "a service is paid for",
+  "arrow.s3": "spending reaches the theater",
+  "arrow.s4": "a household spends on a service",
+  "arrow.s5": "money for a product",
+  "arrow.s6": "spending on a service",
+  "arrow.s7": "a household buys, a firm gets the money",
+  "arrow.p1": "a good goes to a household",
+  "arrow.p2": "a service goes to a household",
+  "arrow.p3": "the show is a service that a household receives",
+  "arrow.p4": "a ride is a service",
+  "arrow.p5": "the product reaches a household",
+  "arrow.p6": "a service is delivered",
+  "arrow.p7": "the good goes to the buyer",
+  "loop": "what does this do to the loop of our country's households and firms?",
+  "loop.l": "leakage: it leaves the loop",
+  "loop.j": "injection: it enters the loop",
+  "loop.s": "it stays in the loop",
+  "loop.l1": "saved income is not spent on output now",
+  "loop.l2": "the money goes to the government first",
+  "loop.l3": "an import: the money goes to a foreign maker",
+  "loop.l4": "spending on foreign services is an import",
+  "loop.l5": "what is not spent stops going around",
+  "loop.l6": "the tax part goes to the government",
+  "loop.l7": "the grower abroad gets the money",
+  "loop.l8": "saving leaves the loop for now",
+  "loop.j1": "an export: money comes in from abroad",
+  "loop.j2": "government spending on output",
+  "loop.j3": "investment: spending that does not come from this month's household income",
+  "loop.j4": "a service sold to foreigners is an export",
+  "loop.j5": "government spending reaches a firm",
+  "loop.j6": "foreign money buys our output",
+  "loop.j7": "firms that buy equipment invest",
+  "loop.j8": "a foreign payment for our service",
+  "loop.s1": "household spending becomes a firm's income",
+  "loop.s2": "a firm's payment becomes household income",
+  "loop.s3": "spending on a service made here",
+  "loop.s4": "income for a household",
+  "loop.s5": "their money is now the diner's income",
+  "loop.s6": "profit is household income",
+  "loop.s7": "spending on output of the country",
+  "loop.s8": "wages stay between firm and household",
+  "sums.i1": "How much can households spend?",
+  "sums.i1.why": "500 + 120 + 30 + 150 = 800; all four are income of households",
+  "sums.i2": "How much can households spend?",
+  "sums.i2.why": "640 + 80 + 20 + 60 = 800; all four are income of households",
+  "sums.i3": "How large is the profit?",
+  "sums.i3.why": "500 − 300 − 90 − 60 = 50; profit goes to the owners, so all 500 becomes household income",
+  "sums.i4": "How large is the profit?",
+  "sums.i4.why": "1000 − 720 − 100 − 40 = 140; profit goes to the owners, so all 1000 becomes household income",
+  "sums.i5": "How much do the country's firms receive from them?",
+  "sums.i5.why": "900 − 90 − 150 − 60 = 600; the three leakages make 300",
+  "sums.i6": "How much do the country's firms receive from them?",
+  "sums.i6.why": "1200 − 200 − 250 − 50 = 700; the three leakages make 500",
+  "sums.i7": "How much do the country's firms receive from them?",
+  "sums.i7.why": "800 − 40 − 160 − 100 = 500; the three leakages make 300",
+  "sums.i8": "How much do the country's firms receive from them?",
+  "sums.i8.why": "1500 − 150 − 300 − 150 = 900; the three leakages make 600",
+  "sums.i9": "How much of this came in as injections?",
+  "sums.i9.why": "100 + 150 + 50 = 300: investment, government spending and exports; the $600 went around inside the loop",
+  "sums.i10": "How much of this came in as injections?",
+  "sums.i10.why": "60 + 200 + 90 = 350: investment, government spending and exports; the $850 went around inside the loop",
+  "sums.i11": "How much of this came in as injections?",
+  "sums.i11.why": "80 + 90 + 30 = 200: investment, government spending and exports; the $400 went around inside the loop",
+  "sums.i12": "How much of this came in as injections?",
+  "sums.i12.why": "150 + 250 + 100 = 500: investment, government spending and exports; the $1,000 went around inside the loop",
+  "sums.i13": "What does the simple model expect next?",
+  "sums.i13.why": "out 350, in 310: more leaves than enters",
+  "sums.i14": "What does the simple model expect next?",
+  "sums.i14.why": "out 300, in 350: more enters than leaves",
+  "sums.i15": "What does the simple model expect next?",
+  "sums.i15.why": "out 300, in 300: both are alike, so the loop is in balance",
+  "sums.i16": "What does the simple model expect next?",
+  "sums.i16.why": "out 340, in 310: more leaves than enters",
+  "sums.i17": "What is the slip?",
+  "sums.i17.why": "firms pay for work; the work runs the other way",
+  "sums.i18": "What is the slip?",
+  "sums.i18.why": "the buyer gives money and gets bread",
+  "sums.i19": "What is the slip?",
+  "sums.i19.why": "households sell work in the factor market and buy goods in the product market",
+  "sums.i20": "What is the best reply?",
+  "sums.i20.why": "what counts is who pays whom",
+  "sums.i21": "When does she act as a household?",
+  "sums.i21.why": "one person can act for a firm and for a household",
+  "sums.i22": "What is the best reply?",
+  "sums.i22.why": "the baker pays wages, rent or suppliers with it",
+  "sums.i23": "Which event can it not show?",
+  "sums.i23.why": "banks, government and foreign trade are added in the larger version",
+  "sums.i24": "What is the best reply?",
+  "sums.i24.why": "a subway map leaves out streets and is still useful"
+ }
+}

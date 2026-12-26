@@ -1,0 +1,236 @@
+{
+ "title": "Story and narrative",
+ "intro": "You are learning what makes a story: events that are joined, told by a voice. You also learn that the order of telling can differ from the order of events.",
+ "errors": {
+  "time-is-enough": {
+   "means": "You may think that “and then” is all a story needs.",
+   "next": "Ask why the second thing happened. Does the text say so?"
+  },
+  "misses-the-link": {
+   "means": "A joining word may be missing, so the cause was easy to pass over. It stands in the sense.",
+   "next": "Take the first event away. Would the second still happen?"
+  },
+  "state-for-event": {
+   "means": "You may be going by the mood of the text.",
+   "next": "Ask what is different at the end."
+  },
+  "told-first-is-first": {
+   "means": "You took the thing told first for the earliest. Most tellings do go in order, but not this one.",
+   "next": "Look for “had”, “before”, “earlier”, “after” and “by then”."
+  },
+  "jumps-where-there-is-no-jump": {
+   "means": "You may be expecting a trick in a telling that goes straight on.",
+   "next": "Look for “had” or “before”. Without them, the order of telling is the order of events."
+  },
+  "lost-in-the-middle": {
+   "means": "You may have followed only one of the time words.",
+   "next": "Write the events on a line, one after another."
+  }
+ },
+ "tasks": {
+  "joined-or-only-in-a-row": {
+   "title": "Joined or in a row?",
+   "about": "This checks that you can tell joined events from a row of events and from a description."
+  },
+  "what-happened-first": {
+   "title": "What happened first?",
+   "about": "This checks that you can work out the order of events from the telling."
+  },
+  "six-strips-three-tellings": {
+   "title": "Six strips, three tellings",
+   "materials": "paper cut into six strips, a pen",
+   "setup": "The events of {s}, in the order in which they happened:\n{e}",
+   "say": "Write one event on each strip. Lay them in order of time and tell the story aloud.\nNow start with another strip. Lay the rest so that a listener can still follow. One idea:\n{n}\nTell it a third time, from the end.\nAfter each telling, say what a listener wonders: “What will happen?” or “How did it come to this?”\nWhich words did you need when the order changed: “had”, “earlier”, “before that”?",
+   "watch": [
+    {
+     "see": "If a listener gets lost in your second telling:",
+     "means": "A time word may be missing.",
+     "next": "Add “had” or “the day before” where the telling jumps back."
+    },
+    {
+     "see": "If the events themselves change:",
+     "means": "That makes another story.",
+     "next": "Keep the six events. Change only the order and the words between them."
+    },
+    {
+     "see": "If the telling in order of time turns out best:",
+     "means": "That can be so, since jumping is not better in itself.",
+     "next": "Say what the plain order does for this story."
+    },
+    {
+     "see": "If the middle strip makes a start that raises a question at once:",
+     "means": "You have found where the telling pulls.",
+     "next": "Write the first two sentences down."
+    }
+   ],
+   "values": {
+    "a lost key": "a lost key",
+    "a broken drum": "a broken drum",
+    "a wrong train": "a wrong train",
+    "a garden wall": "a garden wall",
+    "start with 5: who is this woman, and why is she drinking his tea?": "“Start with 5. Who is this woman, and why is she drinking his tea?”",
+    "start with 4: a silence that needs a reason": "“Start with 4, a silence that needs a reason.”",
+    "start with 6: how did he get there?": "“Start with 6. How did he get there?”",
+    "start with 5: plums come out of a wall": "“Start with 5: plums come out of a wall.”",
+    "1 Mara lends her key to a neighbor. 2 The neighbor leaves for the sea. 3 Mara stands before her locked door. 4 She climbs into the wrong apartment. 5 An old man there offers her tea. 6 They are friends to this day.": "1. Mara lends her key to a neighbor.\n2. The neighbor leaves for the sea.\n3. Mara stands before her locked door.\n4. She climbs into the wrong apartment.\n5. An old man there offers her tea.\n6. They are friends to this day.",
+    "1 Two brothers build a drum. 2 They quarrel about whose it is. 3 The drum gets a hole. 4 Neither will say who did it. 5 Rain drips through the hole and plays a rhythm. 6 They play along.": "1. Two brothers build a drum.\n2. They quarrel about whose it is.\n3. The drum gets a hole.\n4. Neither will say who did it.\n5. Rain drips through the hole and plays a rhythm.\n6. They play along.",
+    "1 Yusuf falls asleep on the platform. 2 He runs for the first train he sees. 3 It goes north, not south. 4 He helps a woman carry a cello. 5 She is short of a page turner. 6 He sits on a stage that evening.": "1. Yusuf falls asleep on the platform.\n2. He runs for the first train he sees.\n3. It goes north, not south.\n4. He helps a woman carry a cello.\n5. She is short of a page turner.\n6. He sits on a stage that evening.",
+    "1 A family builds a high wall. 2 The neighbor’s plum tree stays outside. 3 The shade kills their beans. 4 They take out one stone. 5 Plums roll through the hole. 6 The wall comes down, stone by stone.": "1. A family builds a high wall.\n2. The neighbor’s plum tree stays outside.\n3. The shade kills their beans.\n4. They take out one stone.\n5. Plums roll through the hole.\n6. The wall comes down, stone by stone."
+   }
+  },
+  "the-smallest-story": {
+   "title": "The smallest story",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Three things: {t}",
+   "say": "Write a story with all three in it, in at most three sentences.\nTest it. Does one event lead to another? Is something different at the end?\nNow compare this:\n{b}\nWhy is it not a story yet?\nCross out one word or sentence of yours so that yours stops being a story. What held it together?\nWho tells it? Write it once more with a narrator unlike you: older, on the other side, or wrong about something.\nRead it tomorrow as if a stranger wrote it, or let a partner say what led to what.",
+   "watch": [
+    {
+     "see": "If it is a list of three things:",
+     "means": "The link is missing.",
+     "next": "Let the first thing cause trouble for the second."
+    },
+    {
+     "see": "If the only change is in a thought, such as “she understood”:",
+     "means": "That counts, if something brought it about.",
+     "next": "Say what made the person understand."
+    },
+    {
+     "see": "If your narrator says something that you would never say:",
+     "means": "The voice is made, and it is not you.",
+     "next": "Find the word in which that shows most."
+    },
+    {
+     "see": "If your story needs seven sentences:",
+     "means": "Much of it may be description.",
+     "next": "Keep only what makes the next sentence happen."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "joined.w1": "He turns back because the ice cracked.",
+  "joined.w2": "Without water there was no crop.",
+  "joined.w3": "Her laugh is why the hat stays at home.",
+  "joined.w4": "The breakdown makes them share.",
+  "joined.w5": "The tax drives people out, and the link is clear without the word “because”.",
+  "joined.w6": "The lie keeps her awake.",
+  "joined.w7": "Without the map they must talk.",
+  "joined.w8": "The year of practice lets him play in the dark.",
+  "joined.w9": "The late letter costs her the ship.",
+  "joined.w10": "Giving the umbrella away brings both the rain and the friend.",
+  "joined.w11": "The wrong bell brings them outside.",
+  "joined.w12": "No water left, so the herds leave.",
+  "joined.w13": "Her win is what he answers with silence.",
+  "joined.w14": "Nothing says that the sneeze has to do with the clock.",
+  "joined.w15": "Two days, two events, no link.",
+  "joined.w16": "“Then” gives the order, not a reason.",
+  "joined.w17": "“Afterward” tells when, not why.",
+  "joined.w18": "Three things pass one after another; none has to do with the next.",
+  "joined.w19": "The same moment is not a link.",
+  "joined.w20": "Two times on a clock, and nothing that ties them.",
+  "joined.w21": "“The same year” is a time they share, not a cause.",
+  "joined.w22": "“After that” is only time.",
+  "joined.w23": "Nothing in the text ties the flag to the fire.",
+  "joined.w24": "Near in place, but not joined.",
+  "joined.w25": "E. M. Forster’s example: only the order in time is given.",
+  "joined.w26": "“Then” and “after that” make a list of a trip.",
+  "joined.w27": "“Soon afterward” may sound like a link, but it is only time.",
+  "joined.w28": "The house is described; nothing happens to it.",
+  "joined.w29": "It tells what the aunt is like, and no event.",
+  "joined.w30": "A picture of a valley that stands still.",
+  "joined.w31": "It tells what the coat looks like, and no event.",
+  "joined.w32": "A street is described; nobody does anything in it.",
+  "joined.w33": "A fact about the captain that holds all the time.",
+  "joined.w34": "Something odd, but nothing happens yet.",
+  "joined.w35": "The colors come back each day; no single event is told.",
+  "joined.w36": "Funny and full of promise, but still a description.",
+  "joined.w37": "Cold, dim and bare make a mood, but no event.",
+  "joined.w38": "It tells what the brother is like, and no event.",
+  "joined.w39": "The river stays as it is; nothing happens on it.",
+  "joined.w40": "It promises a story, but no event is told.",
+  "joined": "What holds these sentences together? Tap one. Then tap the check mark.",
+  "joined.c": "One event brings about or answers the other.",
+  "joined.r": "The text gives only the order in time.",
+  "joined.d": "At the end everything is as it was at the start.",
+  "order.i1": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i1.why": "No word points back, so the telling follows the time.",
+  "order.i2": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i2.why": "The march is earlier than ten, but the long sleep comes before both.",
+  "order.i3": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i3.why": "First the map, then the copy, then the digging.",
+  "order.i4": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i4.why": "No word points back, so the first thing told is the first that happened.",
+  "order.i5": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i5.why": "“Learned”, and “years later”: straight on in time.",
+  "order.i6": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i6.why": "“Had sold” is earlier than the end of that year, not earlier than the coin.",
+  "order.i7": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i7.why": "Sign, turn, field: they are told in the order in which they happened.",
+  "order.i8": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i8.why": "The paint is why the ferry sees them.",
+  "order.i9": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i9.why": "The promise came before the swim, and the door comes last.",
+  "order.i10": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i10.why": "The horse vanished after the fair, and the trial is about the horse.",
+  "order.i11": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i11.why": "Each “before that” goes one step further back.",
+  "order.i12": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i12.why": "He ran from the wasp, and so he fell.",
+  "order.i13": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i13.why": "The cow stops the train, the train makes them late.",
+  "order.i14": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i14.why": "“Until” says that the bank was there up to the robbery.",
+  "order.i15": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i15.why": "A diary has to be written before anybody reads it.",
+  "order.i16": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i16.why": "She sits there because of the fever, so the fever is earlier.",
+  "order.i17": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i17.why": "First the drawing, then the building, then the opening.",
+  "order.i18": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i18.why": "The sister takes over because the voice is gone.",
+  "order.i19": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i19.why": "She threw it after the quarrel.",
+  "order.i20": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i20.why": "The gate was left open after the feeding.",
+  "order.i21": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i21.why": "The cheating is the reason for the silence, and the silence ends with the handshake.",
+  "order.i22": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i22.why": "“After the mine” puts the mine first.",
+  "order.i23": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i23.why": "The days give the order: repair Wednesday, hill Thursday, sale Friday.",
+  "order.i24": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i24.why": "“Since the storm” lets the beans begin after it.",
+  "order.i25": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i25.why": "The letter had to be written before the dog could get it.",
+  "order.i26": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i26.why": "“Since the move” names the earliest point.",
+  "order.i27": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i27.why": "The clock gives the order: seven is before eight.",
+  "order.i28": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i28.why": "“Since the match” says that the hand was hurt there.",
+  "order.i29": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i29.why": "The call at midnight comes before the morning.",
+  "order.i30": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i30.why": "The throwing goes on until he is mayor; that he protects it is only a guess.",
+  "order.i31": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i31.why": "The years apart begin before the book is sent.",
+  "order.i32": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i32.why": "He laughed at the first burglary.",
+  "order.i33": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i33.why": "The wings are cleared once the snow has stopped.",
+  "order.i34": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i34.why": "Noon, then the full hall, then the empty one.",
+  "order.i35": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i35.why": "He bought it for the journey, so the plan was there before.",
+  "order.i36": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i36.why": "She moved when the sun came.",
+  "order.i37": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i37.why": "The flood of her childhood is the oldest event.",
+  "order.i38": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i38.why": "The mistake is made before it turns out.",
+  "order.i39": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i39.why": "They changed places at the stand, and then each went its way.",
+  "order.i40": "Which of these happened first? Tap one. Then tap the check mark.",
+  "order.i40.why": "“After being thrown out” is why he is in the kitchen."
+ }
+}

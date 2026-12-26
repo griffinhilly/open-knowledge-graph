@@ -1,0 +1,179 @@
+{
+ "title": "Fairy tales by mouth and by book",
+ "intro": "You are learning how tales of wonder passed between tellers and books. You will compare versions and ask what the evidence shows.",
+ "errors": {
+  "thinks-of-perrault": {
+   "means": "The wolf wins in more than one version.",
+   "next": "Look for the rhyme at the end and for the salon, a room where guests met to talk."
+  },
+  "thinks-of-the-grimms": {
+   "means": "The path and the basket are in several versions.",
+   "next": "Look for the huntsman and for the lesson about the path."
+  },
+  "thinks-of-the-oral-one": {
+   "means": "A clever girl fits, but look at who saves her.",
+   "next": "Look for the thread and the plum tree."
+  },
+  "takes-it-as-proven": {
+   "means": "The evidence points the right way, perhaps not all the way.",
+   "next": "Ask whether the claim could be wrong although the evidence is right."
+  },
+  "finds-it-too-weak": {
+   "means": "It may be a careful claim.",
+   "next": "Look for “first”, “all”, “always” or a guess about reasons."
+  },
+  "sees-a-contradiction": {
+   "means": "The evidence may only be too weak.",
+   "next": "Ask whether both can be true at once."
+  }
+ },
+ "tasks": {
+  "which-little-red": {
+   "title": "Which Little Red?",
+   "about": "This checks that you can tell three versions of one tale apart."
+  },
+  "how-far-does-it-go": {
+   "title": "How far does it go?",
+   "about": "This checks that you can weigh a claim against its evidence."
+  },
+  "editor-at-work": {
+   "title": "The editor at work",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Before:\n{a}\nAfter:\n{b}",
+   "say": "Say in one sentence what has changed. Who acts, who is to blame, who is clever? Give the editor a good reason for the change, and then a good reason against it. The editor says this:\n“{r}”\nWhere is the weak point? Then compare:\n{k}\nWrite a third version of the sentence that you would print.",
+   "watch": [
+    {
+     "see": "If you only ask which one is original:",
+     "means": "You may get no answer.",
+     "next": "Ask what each version makes important."
+    },
+    {
+     "see": "If you call the editor stupid:",
+     "means": "You have not seen the reason yet.",
+     "next": "Think of who bought the book."
+    },
+    {
+     "see": "When your third version changes who acts:",
+     "means": "You are an editor now.",
+     "next": "Write down your reason."
+    }
+   ],
+   "values": {
+    "the word saves the picture of the good mother and blames the one from outside; many stepmothers have had to live with it": "The word saves the picture of the good mother and blames the one from outside. Many stepmothers have had to live with that picture.",
+    "the end is still good, but now somebody else is clever; ask what each one teaches a girl": "The end is still good, but now somebody else is clever. Ask what each one teaches a girl.",
+    "what people like shows nothing about age; Perrault has forgiveness, the Grimms have punishment": "What people like shows nothing about age. Perrault has forgiveness, and the Grimms have punishment.",
+    "her answer is lost, and with it her will": "Her answer is lost, and with it her will."
+   }
+  },
+  "write-the-seventh-version": {
+   "title": "Write one more version",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The tale:\n{t}\nYour change:\n{n}\nYour listeners:\n{l}",
+   "say": "Write what must stay so that people still know the tale, in three points. Write the new version in 150 to 200 words. Read it aloud once and change what is hard to say. Under it, write where you know the tale from, what you changed, and why.",
+   "watch": [
+    {
+     "see": "If nobody would know the tale any more:",
+     "means": "One of your three points is gone.",
+     "next": "Bring back a sign such as the slipper or the thread."
+    },
+    {
+     "see": "If it is the old tale with new names:",
+     "means": "The change does not work yet.",
+     "next": "Let it alter the end."
+    },
+    {
+     "see": "When you add words while reading aloud:",
+     "means": "The voice wants its own text.",
+     "next": "Write them in: that is how spoken and written tales meet."
+    }
+   ],
+   "values": {
+    "Little Red Riding Hood": "Little Red Riding Hood.",
+    "told by a grandmother who is nobody’s victim": "Told by a grandmother who is nobody’s victim.",
+    "for listeners who want to laugh": "For listeners who want to laugh.",
+    "Cinderella": "Cinderella.",
+    "without a wedding at the end": "Without a wedding at the end.",
+    "for readers of your age": "For readers of your age.",
+    "Rumpelstiltskin": "Rumpelstiltskin.",
+    "told by the little man": "Told by the little man.",
+    "for people who like to be unsure who is right": "For people who like to be unsure who is right.",
+    "Hansel and Gretel": "Hansel and Gretel.",
+    "in a city, in a dry summer": "In a city, in a dry summer.",
+    "for listeners who know the old one well": "For listeners who know the old one well.",
+    "a tale that you know from another country or language": "A tale that you know from another country or language.",
+    "with one helper more and one wonder less": "With one helper more and one wonder less.",
+    "for people who have never heard it": "For people who have never heard it."
+   }
+  }
+ },
+ "lines": {
+  "red": "Think of the girl with the basket and the wolf. In which of the three versions does this belong?",
+  "red.p": "Printed in France for elegant readers; the wolf wins, and a rhyme gives the warning.",
+  "red.g": "Printed in Germany; a huntsman comes, and the girl learns a lesson about the path.",
+  "red.o": "No rescuer comes; the girl saves herself by a trick.",
+  "red.w1": "Nobody comes to help in Perrault’s print.",
+  "red.w2": "Perrault adds a moral in verse.",
+  "red.w3": "Perrault’s book of 1697.",
+  "red.w4": "He wrote for the elegant world of Paris.",
+  "red.w5": "Printed 115 years before the Grimms.",
+  "red.w6": "The wolf is not punished here.",
+  "red.w7": "That is Charles Perrault.",
+  "red.w8": "The rhyme means people, not animals.",
+  "red.w9": "The huntsman is found with the Grimms.",
+  "red.w10": "The rescue is in the Grimms’ version.",
+  "red.w11": "Here the lesson is to obey the mother.",
+  "red.w12": "The Grimms print this extra piece.",
+  "red.w13": "Their sources were families in Hesse with French forebears.",
+  "red.w14": "The stones are in the Grimms’ version.",
+  "red.w15": "The title of the Grimms’ collection.",
+  "red.w16": "That is “Rotkäppchen.”",
+  "red.w17": "With this trick the girl gets out.",
+  "red.w18": "The wolf pulls at a tree while she runs.",
+  "red.w19": "She is the clever one here.",
+  "red.w20": "It was told by voice before he came.",
+  "red.w21": "The telling may be older than the note.",
+  "red.w22": "She wins the race home.",
+  "red.w23": "The telling praises her wits.",
+  "red.w24": "The hood is not important in this telling.",
+  "far": "First comes the evidence, then under it a claim. How do they fit?",
+  "far.y": "The claim says no more than the evidence shows.",
+  "far.m": "It may be true, but this evidence does not show it.",
+  "far.x": "Both cannot be true together.",
+  "far.w1": "The dates are enough.",
+  "far.w2": "The two editions show it.",
+  "far.w3": "One dated use is enough.",
+  "far.w4": "The date decides.",
+  "far.w5": "The numbers show it.",
+  "far.w6": "One such tale is enough.",
+  "far.w7": "Leaving it out for this reason shows it.",
+  "far.w8": "The tellers are known.",
+  "far.w9": "Print shows the latest possible beginning, not the first telling.",
+  "far.w10": "A likeness alone shows no route.",
+  "far.w11": "The change is there; the reason is a guess.",
+  "far.w12": "One person does not speak for all.",
+  "far.w13": "One telling, and who told it is another question.",
+  "far.w14": "A story ending does not measure parents.",
+  "far.w15": "Age is estimated, the words are lost.",
+  "far.w16": "People can tell of what they do not live through.",
+  "far.w17": "The book itself shows other readers in mind.",
+  "far.w18": "One old version without him is enough.",
+  "far.w19": "Rewriting and not changing cannot both be true.",
+  "far.w20": "A court is no farmhouse.",
+  "far.w21": "That is more than 250 years earlier.",
+  "far.w22": "Adults were there.",
+  "far.w23": "Here a tale goes from print to mouth.",
+  "far.w24": "The two texts differ.",
+  "red.w25": "It is the French print of 1697.",
+  "red.w26": "Cake and butter are in Perrault’s basket.",
+  "red.w27": "The warning at the start prepares the lesson at the end.",
+  "red.w28": "Cake and wine are in the Grimms’ basket.",
+  "red.w29": "The word belongs to the telling from the French countryside.",
+  "red.w30": "No huntsman and no rhyme: she needs only her trick.",
+  "far.w25": "Three countries are more than one.",
+  "far.w26": "The claim only says that it can happen, and here it did.",
+  "far.w27": "The older print is not the first telling.",
+  "far.w28": "A story does not measure what people enjoyed.",
+  "far.w29": "He printed his tales 115 years before theirs.",
+  "far.w30": "They take the speaking cat for granted."
+ }
+}

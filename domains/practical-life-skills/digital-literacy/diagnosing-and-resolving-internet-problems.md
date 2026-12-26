@@ -21,53 +21,88 @@ status: validated
 # Diagnosing and Resolving Internet Connection Problems
 
 ## Core Idea
-Internet problems can originate from your device, your router, your Internet Service Provider, or the website you're accessing. Methodical troubleshooting—checking connection status, restarting devices, testing different networks—helps identify the root cause and solution.
+When no page opens, one link of a chain has failed. The chain is your device, the router, the line and the website. One good test rules out half of it: try another device on the same Wi-Fi. If one thing fails, look at it alone. If all fail, look at what they share. Change one thing at a time.
+
+## How It's Best Learned
+
+1. Draw the chain: device, router, line, website.
+2. Think up a fault and hide it. A partner may ask for one test at a time. Alone, write your tests before you look at the fault.
+3. Before each test, say what you will know if it says yes, and if it says no.
+4. Cross off the links that are ruled out.
+5. At a real failure, try another site. Then try another device on the same Wi-Fi. Then try beside the router.
+6. Write five lines for the person who looks after the router.
+
+Only that person restarts it, after asking who is online just now. If you get stuck, ask what still works.
+
+## Common Misconceptions
+
+- “No page means no internet.” Perhaps it is only this site.
+- “It is always the provider.” Test a second device first.
+- A phone that works does not clear the router, if the phone used mobile data.
+- “A restart finds the fault.” It may only hide it.
+- “A restart and a reset are the same.” A reset wipes the settings.
 
 ## Questions
 
 ```yaml
-- question: "Your laptop cannot reach the internet. Your phone on the same WiFi network works fine. What should you investigate FIRST?"
+- question: "Your laptop opens no page. The phone, on the same Wi-Fi, opens all. Where do you look first?"
   type: multiple-choice
   options:
-    - "Restart your modem and router in the correct sequence"
-    - "Contact your ISP to report an outage"
-    - "Check your laptop's WiFi settings and network connection — the problem is specific to that device"
-    - "Check downdetector.com to see if the website you're visiting is down"
-  answer: 2
-  explanation: "When one device fails but others on the same network work, the failure is isolated to the device — not the router, modem, or ISP. Those shared components serve all devices equally; if they were broken, all devices would fail. Investigating the laptop's WiFi settings, network adapter, and connection status is the correct first step. Restarting the router (option A) would be appropriate if no devices could connect."
+    - "At the router"
+    - "At the laptop"
+    - "At the provider"
+    - "At the websites"
+  answer: 1
+  explanation: "Router, line and sites have just served the phone. What is left is the laptop: Wi-Fi switched off, airplane mode or a wrong password."
 
-- question: "You've restarted your modem and router in the correct sequence. Internet still doesn't work. Downdetector.com shows no widespread outages for any site you try. A speed test shows near-zero speed despite your router showing a successful connection status. What does this most likely indicate?"
+- question: "No page opens on the laptop. Which test tells you most?"
   type: multiple-choice
   options:
-    - "Your WiFi password has changed and your devices are connecting to an unauthenticated network"
-    - "Your DNS server is misconfigured, preventing name resolution"
-    - "Your ISP connection itself may be disrupted — contact your provider with the speed test result as evidence"
-    - "Your router needs to be replaced"
+    - "Restarting the router and the laptop"
+    - "Opening the same page once more"
+    - "Trying a phone on the same Wi-Fi"
+    - "Making the screen brighter"
   answer: 2
-  explanation: "Near-zero speed despite a successful connection status means traffic is not actually flowing through the ISP link. This is distinct from DNS problems (option B), which would cause name resolution failures but normal speeds when connecting by IP address. A speed test near zero with the router showing 'connected' points to the ISP layer — the link is reported up but data isn't moving. Contacting the ISP with specific evidence (speed test numbers) is more productive than vague complaints."
+  explanation: "Whatever comes out, half of the chain is ruled out. Make sure that the phone really uses the Wi-Fi and not mobile data."
 
-- question: "If all devices on a home network lose internet access simultaneously, the problem is upstream of the devices — in the router, modem, or ISP — rather than in any individual device."
+- question: "If no device at home gets online, the fault is probably in something that they all share."
   type: true-false
   answer: true
-  explanation: "This is the core logic of chain-of-failure isolation. Each device connects to the network independently, so a problem affecting all devices simultaneously cannot be in any individual device. The failure must be at a shared component: the WiFi access point, the router, the modem, or the ISP link. Knowing this immediately narrows where to look and what to test next — hardware restart rather than device-specific settings."
+  explanation: "They share the router, the modem and the line, so one device is unlikely to be the cause. Tell the person who looks after the router."
 
-- question: "When restarting network equipment, it is fine to restart the modem and router simultaneously because the order in which they come back online does not affect the result."
+- question: "You changed three settings at once, and now the internet works. So you know what the fault was."
   type: true-false
   answer: false
-  explanation: "The restart sequence matters. The modem must come up first and fully establish its connection to the ISP before the router is powered on, because the router needs to acquire a valid IP address and configuration from the modem (or ISP) at startup. If the router comes up before the modem is ready, it may acquire a stale or invalid configuration and continue to fail even though the hardware is physically running. The correct sequence: modem on → wait 1-2 minutes → router on → wait → reconnect devices."
+  explanation: "Any one of the three can have done it. Change one thing, test, then change the next. Restarting a router is for the person who looks after it, since it takes everybody offline."
 
-- question: "Why is asking 'can multiple devices access the internet?' the best first diagnostic step when troubleshooting a connection problem?"
+- question: "Why is “does another device work on the same Wi-Fi?” such a good first test?"
   type: short-answer
-  answer: "It immediately isolates which segment of the chain has failed. If only one device can't connect, the problem is in that device — not the shared network infrastructure. If no devices can connect, the problem is upstream in the router, modem, or ISP. This single question rules out half the possible failure points before touching any hardware or settings, making every subsequent step more targeted and efficient."
-  explanation: "Good troubleshooting is about narrowing the problem space as quickly as possible. The device-vs-network question is the single most efficient branch point because it divides the entire chain into two distinct halves. Starting here prevents the common mistake of restarting routers and modems when the actual problem is a disabled WiFi adapter on a single laptop — or vice versa, spending time on device settings when the ISP is down."
+  answer: "It halves the chain. If the other device works, router, line and website are fine, and the fault is in the first device. If it fails too, look at what both share."
+  explanation: "A good test tells you something whether it says yes or no."
 ```
 
 ## Explainer
 
-From your understanding of how internet connectivity works — device, router, modem, ISP, and the wider internet — you already know the chain of systems your data travels through. When something breaks, the key insight is that this chain has distinct segments, and each segment can fail independently. **Diagnostic thinking** means isolating which segment is the problem, rather than randomly restarting things and hoping one restart fixes it.
+Between your screen and a website runs a chain. It has your device, the router, the provider’s line and the website. The router is the box that makes your home network. A modem, often in the same box, connects it to the line. The provider is the company that sells the connection. Each link can fail alone.
 
-Start with the simplest test: **can multiple devices access the internet?** If your phone works fine but your laptop cannot connect, the problem is in your device — not your router, not your ISP. Check whether WiFi is enabled, whether you are connected to the right network, and whether your device's network settings have been changed. If no devices can connect, the problem is upstream of all of them. The next question: can you reach your router? Disconnect from WiFi and use an ethernet cable directly from the router to your laptop — if this works, your WiFi is the issue (restart the router). If ethernet also fails, the router itself or your ISP connection is broken.
+Do not guess. Halve the chain: choose the test that rules out most, whatever its result.
 
-The **restart sequence** exists because network devices accumulate state — IP address leases expire, firmware gets into inconsistent states, memory fills up — and powering off clears all of that. The correct sequence matters: turn off your modem first, then router, then devices. Wait 30 seconds for the modem to fully clear. Power on modem first, wait for it to connect to the ISP (usually 1–2 minutes), then power on the router, then reconnect your devices. Restarting in the wrong order, or not waiting between steps, can result in the router acquiring a stale configuration.
+First, try another site. If it opens, the fault was with the first site.
 
-When the hardware restart does not help, **narrow the problem geographically**. Visit a website like downdetector.com (or simply search "[website name] down") to check if the site you're trying to reach is having widespread problems — if so, this is not your issue to fix. Run a speed test to confirm your connection is actually reaching the internet. If speed is near zero despite a successful connection status, your ISP link may be throttled or disrupted — contact your provider with this evidence. If speed is normal but specific sites fail, the problem may be DNS (your device's ability to translate names like "google.com" into IP addresses); switching to a public DNS server (such as 8.8.8.8) is a quick diagnostic test. Each of these steps rules out one layer of the chain, systematically converging on the true cause.
+Second, try another device on the same Wi-Fi. Make sure that it uses the Wi-Fi and not mobile data, which comes over the phone network.
+
+Third, try the same device beside the router, or on another network.
+
+Here is an example: “The laptop opens no page.”
+
+1. Another site is dead too. So it is not the site.
+2. The phone on the same Wi-Fi opens everything. So router and line are fine.
+3. What does the laptop have alone? Its Wi-Fi switch, airplane mode, clock and password.
+4. The small airplane is lit. You switch airplane mode off.
+5. The page opens.
+
+What if all devices fail? Look at the router’s lights from outside the box. Ask a neighbor. Use mobile data to see whether the provider reports a failure. Then tell the person who looks after the router. That person may restart it, after asking who is online. If modem and router are two boxes, the modem goes on first. A reset is something else: it wipes all settings.
+
+A report in five lines can save a second visit. Say since when, what fails, what works, what was tested, and the exact words on the screen.
+
+A page that says “No connection, call this number” is a trick. A page came, so there is a connection. Call nobody, close the page and tell a grown-up. Already called? Hang up, pay no more and tell a grown-up at once. If somebody is in the device, switch it off. It is not your fault.

@@ -1,0 +1,857 @@
+{
+ "topic": "unemployment-measurement",
+ "learner": "self",
+ "understand": {
+  "three": "everyone aged 16 or over is counted in one of three groups: employed, unemployed, not in the labor force",
+  "employed": "employed: any paid work in the week of the survey, even one hour; also people on vacation or sick from a job, and 15 or more hours unpaid in a family business",
+  "unemployed": "unemployed: no job, looked actively in the last four weeks, and could start; also people on temporary layoff who expect to be called back",
+  "out": "not in the labor force: all others, for example many students, retired people, people who care for a home, and those who have stopped looking (some of them are called discouraged workers)",
+  "rate": "unemployment rate = unemployed / labor force; labor force = employed + unemployed",
+  "part": "participation rate = labor force / all people aged 16 or over (not in the armed forces, prison or a nursing home)",
+  "trap": "the rate can fall because people stop looking, so read both rates together"
+ },
+ "can": {
+  "group": {
+   "claim": "recognize",
+   "does": "puts a person into one of the three groups by the rules of the U.S. survey"
+  },
+  "rate": {
+   "claim": "produce",
+   "does": "works out both rates and explains a change"
+  },
+  "village": {
+   "claim": "transfer",
+   "does": "carries out the count for a made-up village"
+  },
+  "head": {
+   "claim": "produce",
+   "does": "writes a fair headline from two rates"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "names another group, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "paid work? if not: looked, and could start?"
+  },
+  "no-job-is-unemployed": {
+   "looks": "counts everybody without a job as unemployed",
+   "suggests": "in daily talk it means that",
+   "next": "did they look in the last four weeks?"
+  },
+  "few-hours-do-not-count": {
+   "looks": "does not count a small job as work",
+   "suggests": "they may want more",
+   "next": "how many hours of paid work are needed? one"
+  },
+  "away-means-no-job": {
+   "looks": "takes people on leave or on strike for jobless",
+   "suggests": "they are not at work this week",
+   "next": "do they have a job to go back to?"
+  },
+  "stopped-looking-overlooked": {
+   "looks": "keeps those who stopped looking among the unemployed",
+   "suggests": "they still have no job",
+   "next": "what did they do to find work in four weeks?"
+  },
+  "wrong-whole": {
+   "looks": "divides by all people, or by the employed",
+   "suggests": "several totals are given",
+   "next": "rate: share of the labor force"
+  },
+  "wrong-part": {
+   "looks": "uses another number on top",
+   "suggests": "the numbers stand close together",
+   "next": "unemployed, or in the labor force?"
+  },
+  "lower-is-better": {
+   "looks": "takes a falling rate for new jobs",
+   "suggests": "lower sounds good",
+   "next": "did the number of employed people rise?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-group",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "group",
+    "groups": {
+     "e": "employed",
+     "u": "unemployed",
+     "n": "not in the labor force"
+    },
+    "items": [
+     {
+      "t": "Rosa worked six hours at a cafe last week and wants more.",
+      "g": "e",
+      "e": {
+       "u": "few-hours-do-not-count",
+       "n": "away-means-no-job"
+      },
+      "w": "e1"
+     },
+     {
+      "t": "Ken is on vacation from his job as a driver.",
+      "g": "e",
+      "e": {
+       "u": "few-hours-do-not-count",
+       "n": "away-means-no-job"
+      },
+      "w": "e2"
+     },
+     {
+      "t": "Mina, 17, goes to school and works Saturdays in a shop.",
+      "g": "e",
+      "e": {
+       "u": "few-hours-do-not-count",
+       "n": "away-means-no-job"
+      },
+      "w": "e3"
+     },
+     {
+      "t": "Mr. Hale was ill all week; the garage keeps his job.",
+      "g": "e",
+      "e": {
+       "u": "few-hours-do-not-count",
+       "n": "away-means-no-job"
+      },
+      "w": "e4"
+     },
+     {
+      "t": "Ada is on strike with the others at her plant.",
+      "g": "e",
+      "e": {
+       "u": "few-hours-do-not-count",
+       "n": "away-means-no-job"
+      },
+      "w": "e5"
+     },
+     {
+      "t": "Leo helped 20 hours on his parents' farm without pay.",
+      "g": "e",
+      "e": {
+       "u": "few-hours-do-not-count",
+       "n": "away-means-no-job"
+      },
+      "w": "e6"
+     },
+     {
+      "t": "Zoe has a job and went to an interview for a better one.",
+      "g": "e",
+      "e": {
+       "u": "few-hours-do-not-count",
+       "n": "away-means-no-job"
+      },
+      "w": "e7"
+     },
+     {
+      "t": "Bo repairs bikes for pay in his own garage.",
+      "g": "e",
+      "e": {
+       "u": "few-hours-do-not-count",
+       "n": "away-means-no-job"
+      },
+      "w": "e8"
+     },
+     {
+      "t": "Tess worked until Thursday of the survey week and then lost her job.",
+      "g": "e",
+      "e": {
+       "u": "few-hours-do-not-count",
+       "n": "away-means-no-job"
+      },
+      "w": "e9"
+     },
+     {
+      "t": "Nora is at home with her new baby and has a job to return to.",
+      "g": "e",
+      "e": {
+       "u": "few-hours-do-not-count",
+       "n": "away-means-no-job"
+      },
+      "w": "e10"
+     },
+     {
+      "t": "Finn has no job and sent out four applications last week.",
+      "g": "u",
+      "e": {
+       "e": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "u1"
+     },
+     {
+      "t": "Ivy was laid off for a month; the plant will call her back.",
+      "g": "u",
+      "e": {
+       "e": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "u2"
+     },
+     {
+      "t": "Carl left his job and has called three firms since.",
+      "g": "u",
+      "e": {
+       "e": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "u3"
+     },
+     {
+      "t": "Ruth, 68, wants to work again and had an interview on Monday.",
+      "g": "u",
+      "e": {
+       "e": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "u4"
+     },
+     {
+      "t": "Dan, a student, has no job and applied at a cinema for evening work.",
+      "g": "u",
+      "e": {
+       "e": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "u5"
+     },
+     {
+      "t": "Pia looked for work for three weeks, then had the flu for days.",
+      "g": "u",
+      "e": {
+       "e": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "u6"
+     },
+     {
+      "t": "Sol has just moved here, has no job and signed up with a job agency last week.",
+      "g": "u",
+      "e": {
+       "e": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "u7"
+     },
+     {
+      "t": "Max has never had a job; since May he has gone from shop to shop asking.",
+      "g": "u",
+      "e": {
+       "e": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "u8"
+     },
+     {
+      "t": "Jean lost a job in March and answered an ad last week.",
+      "g": "u",
+      "e": {
+       "e": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "u9"
+     },
+     {
+      "t": "Gus has no job; last week he asked a friend at a building firm for work.",
+      "g": "u",
+      "e": {
+       "e": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "u10"
+     },
+     {
+      "t": "Mr. Lang is retired and works in his garden.",
+      "g": "n",
+      "e": {
+       "u": "no-job-is-unemployed",
+       "e": "wrong-group"
+      },
+      "w": "n1"
+     },
+     {
+      "t": "Kay studies full time and does not want a job now.",
+      "g": "n",
+      "e": {
+       "u": "no-job-is-unemployed",
+       "e": "wrong-group"
+      },
+      "w": "n2"
+     },
+     {
+      "t": "Tom gave up looking half a year ago; he thinks there is nothing for him.",
+      "g": "n",
+      "e": {
+       "u": "no-job-is-unemployed",
+       "e": "wrong-group"
+      },
+      "w": "n3"
+     },
+     {
+      "t": "Lin takes care of her two small children all day.",
+      "g": "n",
+      "e": {
+       "u": "no-job-is-unemployed",
+       "e": "wrong-group"
+      },
+      "w": "n4"
+     },
+     {
+      "t": "Raj would like a job, but has only read ads so far.",
+      "g": "n",
+      "e": {
+       "u": "no-job-is-unemployed",
+       "e": "wrong-group"
+      },
+      "w": "n5"
+     },
+     {
+      "t": "Bea applied for a summer job in April; she cannot start before June.",
+      "g": "n",
+      "e": {
+       "u": "no-job-is-unemployed",
+       "e": "wrong-group"
+      },
+      "w": "n6"
+     },
+     {
+      "t": "Mr. Dunn is ill for a long time, has no job and is not looking.",
+      "g": "n",
+      "e": {
+       "u": "no-job-is-unemployed",
+       "e": "wrong-group"
+      },
+      "w": "n7"
+     },
+     {
+      "t": "Eve has enough saved and is traveling for a year.",
+      "g": "n",
+      "e": {
+       "u": "no-job-is-unemployed",
+       "e": "wrong-group"
+      },
+      "w": "n8"
+     },
+     {
+      "t": "Jo gives ten hours a week to an animal shelter, unpaid, and wants no job.",
+      "g": "n",
+      "e": {
+       "u": "no-job-is-unemployed",
+       "e": "wrong-group"
+      },
+      "w": "n9"
+     },
+     {
+      "t": "Al is in a course and will look for work once it is over.",
+      "g": "n",
+      "e": {
+       "u": "no-job-is-unemployed",
+       "e": "wrong-group"
+      },
+      "w": "n10"
+     }
+    ]
+   }
+  },
+  {
+   "id": "work-out-the-rate",
+   "can": "rate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rate",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In a town 95 people are employed, 5 are unemployed and 60 are not in the labor force.",
+      "a": "5 percent",
+      "no": {
+       "3 percent": "wrong-whole",
+       "38 percent": "wrong-part"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In a town 92 people are employed, 8 are unemployed and 50 are not in the labor force.",
+      "a": "8 percent",
+      "no": {
+       "5 percent": "wrong-whole",
+       "39 percent": "no-job-is-unemployed"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In a town 188 people are employed, 12 are unemployed and 100 are not in the labor force.",
+      "a": "6 percent",
+      "no": {
+       "4 percent": "wrong-whole",
+       "33 percent": "wrong-part"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In a town 270 people are employed, 30 are unemployed and 100 are not in the labor force.",
+      "a": "10 percent",
+      "no": {
+       "8 percent": "wrong-whole",
+       "32 percent": "no-job-is-unemployed"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "An island has 100 people aged 16 or over: 57 employed, 3 unemployed, 40 neither.",
+      "a": "60 percent",
+      "no": {
+       "57 percent": "wrong-part",
+       "40 percent": "wrong-part"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "An island has 200 people aged 16 or over: 110 employed, 10 unemployed, 80 neither.",
+      "a": "60 percent",
+      "no": {
+       "55 percent": "wrong-part",
+       "92 percent": "wrong-whole"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "An island has 250 people aged 16 or over: 135 employed, 15 unemployed, 100 neither.",
+      "a": "60 percent",
+      "no": {
+       "54 percent": "wrong-part",
+       "40 percent": "wrong-part"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An island has 100 people aged 16 or over: 66 employed, 4 unemployed, 30 neither.",
+      "a": "70 percent",
+      "no": {
+       "66 percent": "wrong-part",
+       "94 percent": "wrong-whole"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "180 people are employed and 20 unemployed. Then 10 of the unemployed stop looking. Nobody finds a job.",
+      "a": "It falls.",
+      "no": {
+       "It rises.": "stopped-looking-overlooked",
+       "It stays the same.": "stopped-looking-overlooked"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "90 people are employed and 10 unemployed. Then 4 of the unemployed stop looking. Nobody finds a job.",
+      "a": "It falls.",
+      "no": {
+       "It rises.": "stopped-looking-overlooked",
+       "It stays the same.": "stopped-looking-overlooked"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "270 people are employed and 30 unemployed. Then 12 of the unemployed stop looking. Nobody finds a job.",
+      "a": "It falls.",
+      "no": {
+       "It rises.": "stopped-looking-overlooked",
+       "It stays the same.": "stopped-looking-overlooked"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "76 people are employed and 4 unemployed. Then 4 of the unemployed stop looking. Nobody finds a job.",
+      "a": "It falls.",
+      "no": {
+       "It rises.": "stopped-looking-overlooked",
+       "It stays the same.": "stopped-looking-overlooked"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The news is good, and 40 people who had stopped looking begin again, so far without a job. Before that, 180 had a job and 20 were looking.",
+      "a": "It rises.",
+      "no": {
+       "It falls.": "lower-is-better",
+       "It stays the same.": "stopped-looking-overlooked"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The news is good, and 10 people who had stopped looking begin again, so far without a job. Before that, 190 had a job and 10 were looking.",
+      "a": "It rises.",
+      "no": {
+       "It falls.": "lower-is-better",
+       "It stays the same.": "stopped-looking-overlooked"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The news is good, and 20 people who had stopped looking begin again, so far without a job. Before that, 150 had a job and 50 were looking.",
+      "a": "It rises.",
+      "no": {
+       "It falls.": "lower-is-better",
+       "It stays the same.": "stopped-looking-overlooked"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "90 people are employed and 10 unemployed. Then 5 employed people retire. Nobody else changes.",
+      "a": "It rises a little.",
+      "no": {
+       "It falls a little.": "wrong-whole",
+       "It stays the same.": "wrong-whole"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "United States, November 2026: labor force 170.5 million, unemployed 6.9 million.",
+      "a": "4 percent",
+      "no": {
+       "7 percent": "wrong-part",
+       "25 percent": "wrong-whole"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "United States, November 2026: 275.8 million people in the count, labor force 170.5 million, employed 163.6 million.",
+      "a": "62 percent",
+      "no": {
+       "59 percent": "wrong-part",
+       "96 percent": "wrong-whole"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In October 2009 the U.S. unemployment rate stood at 10 percent.",
+      "a": "10 of 100 in the labor force were unemployed.",
+      "no": {
+       "10 of 100 inhabitants had no job.": "wrong-whole",
+       "10 of 100 jobs had disappeared.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Year 1: unemployment 8 percent, participation 66 percent. Year 2: unemployment 6 percent, participation 62 percent.",
+      "a": "Many have stopped looking.",
+      "no": {
+       "Many have found a job.": "lower-is-better",
+       "Many have moved here.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Year 1: unemployment 7 percent, participation 61 percent. Year 2: unemployment 5 percent, participation 63 percent.",
+      "a": "More people have a job.",
+      "no": {
+       "Many have stopped looking.": "stopped-looking-overlooked",
+       "The rates contradict each other.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“40 of 100 people in our town have no job, so unemployment is 40 percent.”",
+      "a": "to ask who is looking for work",
+      "no": {
+       "to count those with a job twice": "goes-beyond-the-text",
+       "to add the 60 with a job": "wrong-part"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“She works only five hours a week and needs forty. So she is in the unemployment rate.”",
+      "a": "She counts as employed.",
+      "no": {
+       "She counts as half unemployed.": "few-hours-do-not-count",
+       "She counts in neither group.": "few-hours-do-not-count"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Country A counts people as looking if they took a step in four weeks. Country B asks for one week only.",
+      "a": "They cannot simply be compared.",
+      "no": {
+       "Country B must have more jobs.": "lower-is-better",
+       "Country A must count wrongly.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The survey asks about 60,000 households, not all.",
+      "a": "They are drawn so that all kinds are in it.",
+      "no": {
+       "The others have no job anyway.": "goes-beyond-the-text",
+       "Only people without work are asked.": "no-job-is-unemployed"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A town has 50 unemployed people in May and 50 in June. All 50 of May have found work.",
+      "a": "50 others are now looking.",
+      "no": {
+       "Nobody found work after all.": "goes-beyond-the-text",
+       "The count was never made.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two towns have a rate of 5 percent. In one, most find work in three weeks. In the other, most look for a year.",
+      "a": "how long people look",
+      "no": {
+       "how many of 100 are looking": "goes-beyond-the-text",
+       "which share has a job": "wrong-part"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "People who care for relatives at home all day are not in the labor force.",
+      "a": "They work, but not for pay.",
+      "no": {
+       "They do nothing that is useful.": "no-job-is-unemployed",
+       "They are unemployed and hide it.": "no-job-is-unemployed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-village-survey",
+   "can": "village",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "counts": "72 employed, 8 looking for work, 20 retired",
+      "event": "4 of the 8 stop looking",
+      "check": "10 percent and 80 percent"
+     },
+     {
+      "counts": "57 employed, 3 looking for work, 40 at school or at home",
+      "event": "15 of the 40 begin to look for work",
+      "check": "5 percent and 60 percent"
+     },
+     {
+      "counts": "46 employed, 4 looking for work, 50 retired or at school",
+      "event": "a new shop hires 2 who were looking and 2 who were not",
+      "check": "8 percent and 50 percent"
+     },
+     {
+      "counts": "88 employed, 12 looking for work, 25 not looking",
+      "event": "a mill closes; 10 lose their jobs, and only 4 of them look for new ones",
+      "check": "12 percent and 80 percent"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up village: {counts}; everybody is 16 or older",
+   "ask": "draw three boxes and write the numbers in: employed, unemployed, not in the labor force | work out the labor force, the unemployment rate and the participation rate | now {event}; do it again | which rate moved more? is the village better off? | write two people who are hard to put in a box, and decide by the rule | check your first rates: {check}",
+   "watch": [
+    {
+     "see": "the rate is far too high",
+     "means": "those not looking are among the unemployed",
+     "next": "cross out everybody who did not look in four weeks"
+    },
+    {
+     "see": "you divide by the whole village",
+     "means": "it is the largest number",
+     "next": "the rate asks only about the labor force"
+    },
+    {
+     "see": "the rate falls, and you write good news",
+     "means": "often it is",
+     "next": "did the box of the employed grow?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-headline-that-does-not-mislead",
+   "can": "head",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "Port Lark",
+      "figures": "unemployment 9, then 7 percent; participation 64, then 60 percent",
+      "who": "a mayor before an election"
+     },
+     {
+      "place": "Greenfield",
+      "figures": "unemployment 5, then 6 percent; participation 58, then 62 percent",
+      "who": "somebody who wants to be the next mayor"
+     },
+     {
+      "place": "Stone Island",
+      "figures": "unemployment 4, then 4 percent; participation 66, then 61 percent",
+      "who": "the owner of the only factory"
+     },
+     {
+      "place": "Lake County",
+      "figures": "unemployment 8, then 5 percent; participation 60, then 62 percent",
+      "who": "a job agency"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "made-up figures for {place}, last year and this year: {figures}",
+   "ask": "write a headline that uses the unemployment rate only | write one that uses participation only | which of the two would {who} like? | write a third headline that is fair to both figures, in at most twelve words | add two sentences for readers who do not know the words | write the one figure you still miss",
+   "watch": [
+    {
+     "see": "the headline says why it happened",
+     "means": "figures show what, not why",
+     "next": "take out because, or name a source"
+    },
+    {
+     "see": "the fair headline is dull",
+     "means": "fair may be interesting",
+     "next": "begin with what surprised you"
+    },
+    {
+     "see": "the two sentences are full of new words",
+     "means": "they come from the page",
+     "next": "say it to somebody ten years old"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "which-group",
+  "counterexample": "work-out-the-rate (a falling rate without new jobs)",
+  "find the error": "work-out-the-rate",
+  "new use": "a-village-survey",
+  "makes something": "a-headline-that-does-not-mislead"
+ },
+ "left_out": {
+  "types of unemployment and causes": "next page",
+  "whether zero unemployment is desirable": "a judgment; the page claims it as fact",
+  "U-6 near 17 percent": "not found on an opened page; left out",
+  "the learner's own family": "never asked for"
+ },
+ "sources": [
+  "https://www.bls.gov/cps/cps_htgm.htm",
+  "https://www.bls.gov/news.release/empsit.a.htm",
+  "https://openstax.org/books/principles-economics-3e/pages/21-1-how-economists-define-and-compute-unemployment-rate"
+ ],
+ "lines": {
+  "group": "how does the U.S. survey count this person? (all are 16 or older)",
+  "group.e": "employed",
+  "group.u": "unemployed",
+  "group.n": "not in the labor force",
+  "group.e1": "any paid work counts; wanting more does not change it",
+  "group.e2": "he has a job to go back to",
+  "group.e3": "paid work counts before school",
+  "group.e4": "away from a job is not without a job",
+  "group.e5": "she has a job, though she is not at work",
+  "group.e6": "15 or more unpaid hours in a family business count",
+  "group.e7": "work counts before looking",
+  "group.e8": "working for yourself is work",
+  "group.e9": "she worked for pay in that week",
+  "group.e10": "parental leave from a job",
+  "group.u1": "he looked actively and could start",
+  "group.u2": "on temporary layoff no search is needed",
+  "group.u3": "why he left does not matter; he is looking",
+  "group.u4": "there is no upper age limit",
+  "group.u5": "students are counted like all others",
+  "group.u6": "a short illness does not end the search",
+  "group.u7": "asking an agency is active looking",
+  "group.u8": "a first job counts as well",
+  "group.u9": "she took a step in the last four weeks",
+  "group.n1": "no job, and he is not looking",
+  "group.n2": "neither working nor looking",
+  "group.n3": "no step in four weeks; he is called a discouraged worker",
+  "group.n4": "hard work, but not paid work, and she is not looking",
+  "group.n5": "reading alone is not active looking",
+  "group.n6": "she is not available now",
+  "group.n7": "neither working nor looking",
+  "group.n8": "no job and no search",
+  "group.n9": "volunteer work is not counted as a job here",
+  "group.n10": "he has not looked yet",
+  "rate.i1": "What is the unemployment rate?",
+  "rate.i1.why": "labor force 95 + 5 = 100; 5 of 100 is 5 percent; the 60 others are left out",
+  "rate.i2": "What is the unemployment rate?",
+  "rate.i2.why": "labor force 92 + 8 = 100; 8 of 100 is 8 percent; the 50 others are left out",
+  "rate.i3": "What is the unemployment rate?",
+  "rate.i3.why": "labor force 188 + 12 = 200; 12 of 200 is 6 percent; the 100 others are left out",
+  "rate.i4": "What is the unemployment rate?",
+  "rate.i4.why": "labor force 270 + 30 = 300; 30 of 300 is 10 percent; the 100 others are left out",
+  "rate.i5": "What is the participation rate?",
+  "rate.i5.why": "labor force 57 + 3 = 60; 60 of 100 is 60 percent",
+  "rate.i6": "What is the participation rate?",
+  "rate.i6.why": "labor force 110 + 10 = 120; 120 of 200 is 60 percent",
+  "rate.i7": "What is the participation rate?",
+  "rate.i7.why": "labor force 135 + 15 = 150; 150 of 250 is 60 percent",
+  "rate.i8": "What is the participation rate?",
+  "rate.i8.why": "labor force 66 + 4 = 70; 70 of 100 is 70 percent",
+  "rate.i9": "What happens to the unemployment rate?",
+  "rate.i9.why": "from 10 to 5.3 percent: 10 of 190; there is not one job more",
+  "rate.i10": "What happens to the unemployment rate?",
+  "rate.i10.why": "From 10 to about 6 percent: 6 of 96.\nThere is not one job more",
+  "rate.i11": "What happens to the unemployment rate?",
+  "rate.i11.why": "From 10 to about 6 percent: 18 of 288.\nThere is not one job more",
+  "rate.i12": "What happens to the unemployment rate?",
+  "rate.i12.why": "from 5 to 0 percent: 0 of 76; there is not one job more",
+  "rate.i13": "Which way does the unemployment rate go?",
+  "rate.i13.why": "from 10 to 25 percent: 60 of 240; the rate can rise in a time of hope",
+  "rate.i14": "Which way does the unemployment rate go?",
+  "rate.i14.why": "From 5 to about 9.5 percent: 20 of 210. The rate can rise in a time of hope",
+  "rate.i15": "Which way does the unemployment rate go?",
+  "rate.i15.why": "From 25 to about 32 percent: 70 of 220. The rate can rise in a time of hope",
+  "rate.i16": "What happens to the unemployment rate?",
+  "rate.i16.why": "before, 10 of 100; now 10 of 95, about 10.5 percent; the labor force has become smaller",
+  "rate.i17": "About how high is the unemployment rate?",
+  "rate.i17.why": "6.9 / 170.5 is about 0.04 (Bureau of Labor Statistics)",
+  "rate.i18": "About how high is the participation rate?",
+  "rate.i18.why": "170.5 / 275.8 is about 0.62; 59 percent is the share of the employed (Bureau of Labor Statistics)",
+  "rate.i19": "What does this mean?",
+  "rate.i19.why": "children, retired people and all who were not looking are not in this share",
+  "rate.i20": "What should you suspect?",
+  "rate.i20.why": "a much smaller share takes part; check the number of employed people",
+  "rate.i21": "What is likely?",
+  "rate.i21.why": "a larger share takes part, and fewer of them are without work",
+  "rate.i22": "What was forgotten?",
+  "rate.i22.why": "babies, pupils and retired people have no job and are not unemployed",
+  "rate.i23": "What is right?",
+  "rate.i23.why": "the headline rate does not show too few hours; a wider measure, U-6, does",
+  "rate.i24": "What follows for the two rates?",
+  "rate.i24.why": "another rule gives another number for the same people",
+  "rate.i25": "Why does this work?",
+  "rate.i25.why": "a fairly drawn sample tells much about the whole, with a small margin of error",
+  "rate.i26": "How can that be?",
+  "rate.i26.why": "the same number can hide other people; many move in and out each month",
+  "rate.i27": "What does the rate not show?",
+  "rate.i27.why": "other figures of the survey tell how long",
+  "rate.i28": "Which sentence is fair?",
+  "rate.i28.why": "the count is about paid work; it does not measure how much somebody does",
+  "group.u10": "Asking friends for work is an active step"
+ }
+}

@@ -18,61 +18,86 @@ status: validated
 # Operating System Updates
 
 ## Core Idea
-Operating system updates patch security vulnerabilities, fix bugs, and occasionally introduce new features. Delaying updates leaves known security holes open for attackers to exploit, often within days of a patch being published. Understanding update cycles — the difference between security patches, feature updates, and major version upgrades — helps you balance stability with protection and avoid surprises from changes you did not expect.
+The operating system is the program that runs your device. An update closes security holes, repairs faults and sometimes brings something new. Often it only works after a restart. A real update comes through the settings of the device, never from a web page or a phone call.
 
 ## How It's Best Learned
-Check your current OS version and review the release notes for the most recent update. Enable automatic security updates if they are not already on. Before a major feature update, read a summary of what changes and back up your system first.
+1. Find the notes of an update on a device you may use, or let somebody read you some.
+2. Mark each line: closes a hole, repairs or brings something new.
+3. Say which line you would want today and which can wait.
+4. Find the place in the settings where the version stands. Only look.
+5. Ask the owner: are automatic updates on, and when does the device restart?
+6. Make a plan with an hour when nobody needs the device, plugged in and work saved.
+
+Without a device, use the lines in the game. If you get stuck, ask what somebody could have done before the update. A partner can help, but you can also do each step alone.
 
 ## Common Misconceptions
-- Updates are not just about new features — the majority of OS updates are security patches that fix vulnerabilities already being exploited in the wild.
-- Restarting your computer is often required for updates to take effect; simply downloading the update does not finish the process.
-- Postponing updates indefinitely does not preserve stability — it accumulates technical debt and forces a larger, riskier jump when you eventually do update.
+- “Updates only bring a new look.” Many close security holes.
+- “Downloaded means done.” It often takes a restart.
+- “A web page can know that my system is old.” Look into the settings.
+- A device that runs is not therefore safe. After support ends, new holes stay open.
+- “After an update nothing can happen.” Some holes are attacked before there is a fix.
 
 ## Questions
 
 ```yaml
-- question: "A user downloads an OS security patch but sees 'restart required' and clicks 'remind me later.' Is the vulnerability now patched on their machine?"
+- question: "A laptop says: “Update installed. Restart needed.” You press Later. What is true?"
   type: multiple-choice
   options:
-    - "Yes — the patch files are on disk, so the vulnerability is closed"
-    - "No — the old vulnerable version is still running in memory until the system reboots"
-    - "Partially — the patch applies to new processes but not running ones"
-    - "It depends on whether the vulnerability is in a kernel or user-space component"
+    - "The holes are closed, restart or no restart"
+    - "The old version is mostly still running"
+    - "The update deletes itself"
+    - "The laptop has no version now"
   answer: 1
-  explanation: "The OS cannot replace files it is currently using. Until a reboot occurs, the machine is still running the old, unpatched code from memory. The patch files sitting on disk provide no protection — the dangerous window remains open. This is the most common way a machine appears updated but is not."
+  explanation: "Parts that are in use can only be swapped at the restart. A full bar means fetched, not in force."
 
-- question: "A new software flaw is publicly disclosed on Monday. The OS vendor releases a patch on Tuesday. Which period carries the highest security risk?"
+- question: "A page about cooking shows: “Your system is out of date! Update now!” What do you do?"
   type: multiple-choice
   options:
-    - "The period between initial discovery by researchers and vendor notification"
-    - "The period between vendor notification and patch release"
-    - "The period between patch release and installation on user machines"
-    - "The period after installation while users wait for the next major version"
-  answer: 2
-  explanation: "Once a patch is publicly released, the vulnerability details are effectively public knowledge — attackers can reverse-engineer the patch to understand exactly what was fixed and begin exploiting unpatched machines immediately. The pre-patch period (options A and B) is dangerous too, but the post-release window is when the majority of exploitation occurs because the attack surface is now fully documented."
+    - "Press it, since updates matter for your safety"
+    - "Close the page and look into the settings"
+    - "Call the number in the window"
+    - "Switch updates off"
+  answer: 1
+  explanation: "The page cannot know it, but the device can. Real warnings never ask you to call a number."
 
-- question: "Postponing OS updates indefinitely is a reasonable trade-off because it preserves system stability by avoiding potential update-related breakage."
+- question: "Putting off system updates for ever is a good way to keep your computer working well."
   type: true-false
   answer: false
-  explanation: "Postponing updates accumulates technical debt: each skipped patch widens the gap between your version and current, making the eventual forced update larger, riskier, and more disruptive. Meanwhile, known vulnerabilities remain exploitable the entire time. The stability argument is real for mission-critical systems, but for personal computers the risk of running unpatched software vastly exceeds the risk of a bad update — especially since bad updates are typically pulled quickly and rollback is available."
+  explanation: "An update can cause trouble, but holes that attackers know stay open all that time. Take security fixes soon."
 
-- question: "The majority of OS updates are security patches fixing vulnerabilities that are already being exploited, rather than updates that add new features."
+- question: "Once a device gets no more security updates, it can still run, but new holes stay open."
   type: true-false
   answer: true
-  explanation: "Feature updates are more visible and get more attention from users, but they represent a minority of the total update volume. Most OS updates — especially the frequent 'point' releases and out-of-band updates — are security patches targeting specific CVEs (Common Vulnerabilities and Exposures) that researchers or attackers have identified. Understanding this changes how you prioritize: security patches are urgent, feature updates are schedulable."
+  explanation: "That it runs says nothing about its safety. For Windows 10, the normal support ended on October 14, 2025."
 
-- question: "Why does restarting a computer complete an OS update rather than simply downloading and installing the patch files?"
+- question: "Your friend says: “I never update. An update once broke my sound.” What is right about it, and what is missing?"
   type: short-answer
-  answer: "The operating system cannot replace files it is actively using. When you install an update, the new patch files are written to disk, but the currently running OS code remains loaded in memory from the old version. A restart clears memory and forces the system to load from disk again — this time loading the updated files. Until that swap occurs, the old, vulnerable code is still what's running."
-  explanation: "This is why 'pending restart' is a meaningful security state, not just an inconvenience. The files are staged but the protection is not in effect. Automatic restart policies during off-hours exist precisely to close this window without requiring users to act."
+  answer: "Right: updates can cause trouble. Missing: the other risk, open holes that attackers know, which grows with time. Better: take security fixes soon, and large changes when there is time, with a second copy of the files."
+  explanation: "Compare two risks, not one bad day with nothing."
 ```
 
 ## Explainer
 
-From your work with basic computer troubleshooting, you know that software behaves in unexpected ways and that the fix is often something you can apply yourself. Operating system updates are the manufacturer's ongoing fix list — but the stakes are higher than a single app misbehaving. When security researchers (or attackers) discover a vulnerability in Windows, macOS, or Linux, the race begins: the OS vendor writes a patch, and every unpatched machine becomes a target the moment the vulnerability is publicly disclosed. This is why the delay between "patch available" and "patch installed" is the most dangerous window in your security posture.
+Your operating system is the program that runs your device. It is made of millions of lines, and people make mistakes. Some mistakes are holes, through which somebody can get in.
 
-Not all updates are equal. **Security patches** are urgent — they close specific vulnerabilities that are actively being exploited. **Bug-fix updates** correct behavioral problems but rarely have security urgency. **Feature updates** add new capabilities and are more likely to introduce instability temporarily. **Major version upgrades** (e.g., Windows 10 to 11) change more of the system's architecture and deserve a backup first. Understanding this hierarchy helps you prioritize: auto-install security patches immediately, schedule feature updates for when you have time to troubleshoot, and research major upgrades before committing.
+The maker then sends a repair. A security update is also called a patch.
 
-The reason a restart is required so often is that the OS cannot replace files it is currently using. Updates are staged to disk, but the old version remains in memory until the system reboots and the swap completes. Clicking "update later" installs the files but leaves you running the old, vulnerable version — the protection you think you have is not actually in effect. This is the most common way a machine appears updated but is not.
+There are four kinds of update. Security fixes should go in soon, and so should repairs. New features you can take as you like. A new main version needs time and a second copy of your files.
 
-Automatic updates eliminate most of this complexity. Enable them for security patches at minimum. The argument against automation — "an update might break something" — is a real risk for mission-critical systems, but for personal computers the risk of running unpatched software vastly exceeds the risk of a bad update, especially since bad updates get pulled quickly and you can roll back. Think of automatic security updates as smoke detectors: occasionally annoying, but not something you turn off because the alarm went off once.
+After a fix comes out, attackers can study it and look for devices without it. In 2023, more than half of those holes were attacked within a month, a study by Google says. Others were attacked before there was a fix. So updates help much, but not wholly.
+
+Here is an example. On Friday at four, the family laptop shows “Restart needed”.
+
+1. Is it real? Open the settings yourself. Yes, it says so there.
+2. What is in it? Two security fixes.
+3. Who needs the laptop? Somebody has a report until nine.
+4. So at nine: save, plug in and restart.
+5. Check the sound, the printer and the version number.
+
+An update is fetched, installed and restarted. Only after the last step does the new version run.
+
+Updates from a pop-up or a caller are a trick. Close it or hang up, and tell a grown-up. Have you already paid or let somebody in? Hang up, pay no more and tell a grown-up at once. If somebody is in the device, switch it off. It is not your fault.
+
+Makers stop supporting a system some day. Windows 10 lost its normal support on October 14, 2025. Such a device runs on, but new holes stay open. The owner must decide: a newer system, extra updates for a time or no longer online. For private users, Microsoft names October 12, 2027 as the last day of extra updates.
+
+The owner decides. Your part is not to press “later” for ever.

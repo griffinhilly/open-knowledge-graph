@@ -1,0 +1,201 @@
+{
+ "title": "What folklore is",
+ "intro": "You are learning what folklorists mean by folklore: what groups of people pass on by themselves. You will sort cases and test definitions.",
+ "errors": {
+  "counts-it-as-said": {
+   "means": "Words may go with it, but look at what is passed on.",
+   "next": "Ask whether it is the words, the thing or the act that is handed on."
+  },
+  "counts-it-as-made": {
+   "means": "A thing may be used in it.",
+   "next": "Ask whether it is the making that is learned."
+  },
+  "counts-it-as-done": {
+   "means": "Somebody does something, but perhaps only speaks or builds.",
+   "next": "Ask what a newcomer would have to learn."
+  },
+  "shuts-it-out": {
+   "means": "You may think of folklore as old or from the country.",
+   "next": "Ask whether it is passed on from person to person, with versions."
+  },
+  "lets-the-statement-pass": {
+   "means": "The statement sounds familiar.",
+   "next": "Look for a word about age, about other people or about truth."
+  },
+  "hears-only-old": {
+   "means": "A date may be named without being a condition.",
+   "next": "Ask whether the speaker shuts out new things."
+  },
+  "hears-only-others": {
+   "means": "A group may be named only as an example.",
+   "next": "Ask whether the speaker leaves out city people or people like you."
+  },
+  "hears-false": {
+   "means": "Truth may be mentioned with care.",
+   "next": "Ask whether something is thrown out because it is called folklore."
+  }
+ },
+ "tasks": {
+  "said-made-done": {
+   "title": "Said, made or done?",
+   "about": "This checks that you can sort folklore by what is passed on, and spot what is not folklore."
+  },
+  "four-ideas-of-folklore": {
+   "title": "Four ideas of folklore",
+   "about": "This checks that you can tell which idea stands behind a statement."
+  },
+  "collect-one-piece": {
+   "title": "Collect one piece",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Look for this:\n{w}",
+   "say": "Choose one that you know yourself. You can also ask somebody you know whether you may write theirs down. Write it exactly as it is said, or draw how it is done. Note where and when you learned it, and from whom. Write “friend” or “neighbor”, not a name. Find a second version and answer this question:\n{v}\nWrite three sentences: what stays, what changes, and what it does for the group.",
+   "watch": [
+    {
+     "see": "If you correct the wording:",
+     "means": "The version you heard is lost.",
+     "next": "Write it as you heard it, with its odd words."
+    },
+    {
+     "see": "If you find no second version:",
+     "means": "You may have asked one group only.",
+     "next": "Ask somebody of another age or from another place."
+    },
+    {
+     "see": "If you wrote “It is useless”:",
+     "means": "You judged before you asked.",
+     "next": "Ask what people would miss if it were gone."
+    }
+   ],
+   "safety": "Ask only people you know. Leave out names. Leave out anything that somebody told you in private, or that makes fun of a person or a group.",
+   "values": {
+    "a rhyme, a game rule or a way to choose who starts": "A rhyme, a game rule or a way to choose who starts.",
+    "how did they do it in another school or street?": "How did they do it in another school or street?",
+    "a saying about weather, luck or work": "A saying about weather, luck or work.",
+    "who uses it, and is it meant as a joke?": "Who uses it, and is it meant as a joke?",
+    "a thing that people here learn to make from each other": "A thing that people here learn to make from each other.",
+    "what does each maker do in their own way?": "What does each maker do in their own way?",
+    "a joke or picture that goes round and gets changed": "A joke or picture that goes round and gets changed.",
+    "what changes, and what must stay so that it is still the same joke?": "What changes, and what must stay so that it is still the same joke?",
+    "a small custom before a game, a test or a show": "A small custom before a game, a test or a show.",
+    "what do people say it is for?": "What do people say it is for?"
+   }
+  },
+  "is-this-folklore": {
+   "title": "Is this folklore?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The case:\n{c}\nSomebody’s definition:\n“{d}”",
+   "say": "Say yes or no: is the case folklore? Give one reason. Does the case fit the definition? If not, which of the two would you change? Write a definition of your own in one sentence. Test it on two more cases: a national anthem, and a handshake that two friends invented. Then compare with this:\n{h}",
+   "watch": [
+    {
+     "see": "If your definition says “old” or “traditional”:",
+     "means": "A new case will break it.",
+     "next": "Say how it is passed on."
+    },
+    {
+     "see": "If the case sits on the border:",
+     "means": "Definitions have edges.",
+     "next": "Say what speaks for it and what against."
+    },
+    {
+     "see": "If you change the case to save the definition:",
+     "means": "The definition is in trouble.",
+     "next": "Change the definition."
+    }
+   ],
+   "values": {
+    "a birthday song that was once written by known people and is now sung everywhere with silly words": "A birthday song that was once written by known people and is now sung everywhere with silly words.",
+    "we often do not know who began it, but a known beginning does not shut a thing out; what people do with it counts": "We often do not know who began it, but a known beginning does not shut a thing out. What people do with it counts.",
+    "a tale from an old printed book that a grandmother tells in her own words": "A tale from an old printed book that a grandmother tells in her own words.",
+    "print and telling feed each other; her telling is still passed on by voice": "Print and telling feed each other. Her telling is still passed on by voice.",
+    "a dance that thousands learned from short videos and changed": "A dance that thousands learned from short videos and changed.",
+    "mostly it was; today many folklorists also look at what is passed on online": "Mostly it was. Today many folklorists also look at what is passed on online.",
+    "a remedy for a cold that somebody learned from an aunt": "A remedy for a cold that somebody learned from an aunt.",
+    "it is folklore because of how it is passed on; whether it helps is another question, for a doctor or a pharmacist": "It is folklore because of how it is passed on. Whether it helps is another question, for a doctor or a pharmacist."
+   }
+  }
+ },
+ "lines": {
+  "kind": "What kind of folklore is this, if it is folklore at all?",
+  "kind.s": "Words or a tune go from mouth to ear.",
+  "kind.m": "People learn by watching how a thing is made.",
+  "kind.d": "People learn an act by joining in.",
+  "kind.n": "It is fixed by an office, a firm or one author, and learned from that source.",
+  "kind.w1": "Nobody teaches it in class; it has many versions.",
+  "kind.w2": "Sung from one generation to the next.",
+  "kind.w3": "The story moves, and the place changes with it.",
+  "kind.w4": "A proverb about the weather, passed on by word of mouth.",
+  "kind.w5": "Nobody knows who began it.",
+  "kind.w6": "It lives by being asked again.",
+  "kind.w7": "Learned by ear, for fun.",
+  "kind.w8": "A small group has its own lore.",
+  "kind.w9": "Versions are a mark of folklore.",
+  "kind.w10": "The pattern is learned by watching and helping.",
+  "kind.w11": "A recipe learned by cooking along.",
+  "kind.w12": "The folding is handed on.",
+  "kind.w13": "The craft goes from hand to hand.",
+  "kind.w14": "The knots are learned from friends.",
+  "kind.w15": "The making is passed on.",
+  "kind.w16": "Learned at work, beside somebody who can do it.",
+  "kind.w17": "Even this has a handed-on way.",
+  "kind.w18": "The border tells where the weaver learned.",
+  "kind.w19": "Learned at parties, not at school.",
+  "kind.w20": "An act against bad luck.",
+  "kind.w21": "A custom of one group.",
+  "kind.w22": "People do it because others did.",
+  "kind.w23": "A custom of a trade.",
+  "kind.w24": "Students copy it from older students.",
+  "kind.w25": "Newcomers learn it by joining in.",
+  "kind.w26": "A habit that a group keeps for luck.",
+  "kind.w27": "A seasonal custom.",
+  "kind.w28": "Made by an office and written in a law.",
+  "kind.w29": "One author, one fixed text.",
+  "kind.w30": "Written by the maker.",
+  "kind.w31": "Fixed by a firm.",
+  "kind.w32": "Taught as a course.",
+  "kind.w33": "Made and fixed by a firm; if children change it, that version is folklore.",
+  "kind.w34": "Written down by an organization.",
+  "kind.w35": "Made with instruments by experts.",
+  "kind.w36": "A legal text.",
+  "idea": "What is behind this statement?",
+  "idea.r": "It speaks of passing on, of groups or of versions, and shuts nothing out.",
+  "idea.o": "New things count too, if people pass them on.",
+  "idea.p": "Every group has folklore, yours too.",
+  "idea.f": "Folklore says how something is passed on, not whether it is right.",
+  "idea.w1": "An office is a group like any other.",
+  "idea.w2": "Versions are normal.",
+  "idea.w3": "That is how folklore is learned.",
+  "idea.w4": "Passed on and changed.",
+  "idea.w5": "Truth is a second question.",
+  "idea.w6": "Team, family, class, town.",
+  "idea.w7": "Print does not end the telling.",
+  "idea.w8": "This is a fact about the word.",
+  "idea.w9": "That is a question of the field.",
+  "idea.w10": "A new song counts once it is passed on and changed.",
+  "idea.w11": "People went on telling, making and doing.",
+  "idea.w12": "The way it is passed on counts, not the topic.",
+  "idea.w13": "It also lives in new jokes, games and chats.",
+  "idea.w14": "Age is no condition.",
+  "idea.w15": "They are studied, because people pass them on.",
+  "idea.w16": "It is also made today.",
+  "idea.w17": "Nobody sets such a limit.",
+  "idea.w18": "A new game counts as soon as people pass it on.",
+  "idea.w19": "Cities are full of it.",
+  "idea.w20": "They have sayings, jokes and customs like everybody.",
+  "idea.w21": "Thoms and others thought so in the 19th century; the idea is out of date.",
+  "idea.w22": "That is exactly what it is.",
+  "idea.w23": "The same thing gets two names here.",
+  "idea.w24": "Every trade has its tales.",
+  "idea.w25": "Rich families have customs too.",
+  "idea.w26": "“We always do it like that” is a good sign of folklore.",
+  "idea.w27": "It is also found where you stand.",
+  "idea.w28": "The word does not decide that.",
+  "idea.w29": "It also holds songs, crafts, games and good advice.",
+  "idea.w30": "It stays a saying that people pass on.",
+  "idea.w31": "The word tells how you learned it.",
+  "idea.w32": "The job is to collect them and ask what they do.",
+  "idea.w33": "It may still bind a group together.",
+  "idea.w34": "Most tell what they heard.",
+  "idea.w35": "A saying can be right and still be folklore.",
+  "idea.w36": "A lullaby and a game have nothing to replace."
+ }
+}

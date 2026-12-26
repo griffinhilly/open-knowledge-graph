@@ -1,0 +1,844 @@
+{
+ "topic": "food-webs-ls",
+ "learner": "self",
+ "understand": {
+  "web": "a food web joins all the food chains of a place: most kinds eat several things and are eaten by several",
+  "arrow": "an arrow goes from the food to the eater; it shows where matter and energy go",
+  "paths": "a change runs along the arrows both ways: less food for those above, less danger for those below",
+  "against": "two paths can push one kind in opposite ways; then the web alone does not say what will win",
+  "more": "having several foods can carry an eater through the loss of one; but more links are not always safer, and some kinds matter more than their number shows",
+  "model": "a web is a model: it leaves out how much is eaten, when, and what else happens, such as weather and shelter"
+ },
+ "can": {
+  "effect": {
+   "claim": "transfer",
+   "does": "follows the arrows to the first effect, and sees when two paths pull in opposite ways"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reads a small web, follows a change over several steps, and judges an argument"
+  },
+  "thread": {
+   "claim": "explain",
+   "does": "writes a chain of effects with a sure and an unsure part"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "builds a small web of a real or remembered place and names what it leaves out"
+  }
+ },
+ "errors": {
+  "turns-the-arrow-round": {
+   "looks": "reads the arrow from eater to food",
+   "suggests": "eating feels like an action toward the food",
+   "next": "read it as: is eaten by"
+  },
+  "stops-after-one-step": {
+   "looks": "looks only at the nearest neighbor",
+   "suggests": "chains are read one step at a time",
+   "next": "ask: and who eats that one, or is eaten by it?"
+  },
+  "overlooks-the-second-path": {
+   "looks": "follows one path where there are two",
+   "suggests": "the first path is so clear",
+   "next": "put a finger on the kind and follow every arrow that touches it"
+  },
+  "thinks-less-food-means-more": {
+   "looks": "turns the effect round",
+   "suggests": "may mix up food and enemy",
+   "next": "ask: is it food for this one, or a danger?"
+  },
+  "thinks-one-loss-ends-all": {
+   "looks": "expects all to collapse after any loss",
+   "suggests": "dominoes are a common picture",
+   "next": "ask: what else can it eat?"
+  },
+  "thinks-a-loss-changes-nothing": {
+   "looks": "says that nothing changes",
+   "suggests": "the web looks large",
+   "next": "name one neighbor and ask about it"
+  },
+  "takes-the-web-for-the-whole-truth": {
+   "looks": "trusts the web for things it does not show",
+   "suggests": "a picture looks complete",
+   "next": "ask: does it show how much, or when?"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "more-fewer-or-cannot-tell",
+   "can": "effect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "effect",
+    "groups": {
+     "m": "it becomes more",
+     "f": "it becomes fewer",
+     "c": "the arrows cannot tell"
+    },
+    "items": [
+     {
+      "t": "Grass → rabbit → fox. The foxes leave. Rabbits?",
+      "g": "m",
+      "e": {
+       "f": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "It is a record year for acorns, the main food of the mice in this wood. The mice?",
+      "g": "m",
+      "e": {
+       "f": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Hunters take nearly all sea otters. Otters had kept the sea urchins down. The urchins?",
+      "g": "m",
+      "e": {
+       "f": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“Cats have taken nearly all the small birds,” says a farmer. What about the caterpillars those birds ate?",
+      "g": "m",
+      "e": {
+       "f": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Ships catch most of the tuna. Sardines, which tuna eat?",
+      "g": "m",
+      "e": {
+       "f": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Otters return to a bay. They eat urchins, and urchins eat kelp. The kelp?",
+      "g": "m",
+      "e": {
+       "f": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "An illness strikes the lynx and no other animal. The hares it hunted?",
+      "g": "m",
+      "e": {
+       "f": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Dead leaf → worm → mole. The leaves fall thick this year. Moles?",
+      "g": "m",
+      "e": {
+       "f": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "After months without rain the meadow is brown. The rabbits that graze there?",
+      "g": "f",
+      "e": {
+       "m": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Hardly any acorns this fall. Owls that live on acorn-eating mice?",
+      "g": "f",
+      "e": {
+       "m": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Leaf → caterpillar → bird. The birds are gone. Leaves?",
+      "g": "f",
+      "e": {
+       "m": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Fishing boats empty the sea of sardines. The tuna?",
+      "g": "f",
+      "e": {
+       "m": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Poison kills the voles in a field, and hawks eat the dying ones. The hawks?",
+      "g": "f",
+      "e": {
+       "m": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Mud makes a pond dark, so algae hardly grow. Tadpoles eat algae, herons eat tadpoles. The herons?",
+      "g": "f",
+      "e": {
+       "m": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Somebody rakes away every dead leaf. Worms eat leaves, moles eat worms. The moles?",
+      "g": "f",
+      "e": {
+       "m": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Twice as many sea stars as before creep over a bank of mussels, their food. The mussels?",
+      "g": "f",
+      "e": {
+       "m": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Foxes eat rabbits and mice. The rabbits vanish while the mice double. The foxes?",
+      "g": "c",
+      "e": {
+       "m": "overlooks-the-second-path",
+       "f": "overlooks-the-second-path"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "More flies for the frogs, but also more snakes that eat frogs. The frogs?",
+      "g": "c",
+      "e": {
+       "m": "overlooks-the-second-path",
+       "f": "overlooks-the-second-path"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Hares lose their clover and their lynx in the same year. The hares?",
+      "g": "c",
+      "e": {
+       "m": "overlooks-the-second-path",
+       "f": "overlooks-the-second-path"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Birds eat beetles and spiders, and spiders eat beetles. The birds leave. The beetles?",
+      "g": "c",
+      "e": {
+       "m": "overlooks-the-second-path",
+       "f": "overlooks-the-second-path"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "In a lake web you can see who eats whom. Will the pike live through a very cold winter?",
+      "g": "c",
+      "e": {
+       "m": "overlooks-the-second-path",
+       "f": "overlooks-the-second-path"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The berries fail, but the river is full of salmon. Bears eat both. The bears?",
+      "g": "c",
+      "e": {
+       "m": "overlooks-the-second-path",
+       "f": "overlooks-the-second-path"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The hawks are gone. Hawks had eaten snakes and voles; snakes eat voles. The voles?",
+      "g": "c",
+      "e": {
+       "m": "overlooks-the-second-path",
+       "f": "overlooks-the-second-path"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "One of two flowers that a moth drinks from fades, the other spreads. The moths?",
+      "g": "c",
+      "e": {
+       "m": "overlooks-the-second-path",
+       "f": "overlooks-the-second-path"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Rats ate the eggs of sea birds on an island. The rats are gone now. The sea birds?",
+      "g": "m",
+      "e": {
+       "f": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A pond gets more light, and algae grow thick. Snails there live on algae. The snails?",
+      "g": "m",
+      "e": {
+       "f": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Mink, new hunters, come to a river and eat the water voles. The water voles?",
+      "g": "f",
+      "e": {
+       "m": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Seed → sparrow → hawk. A hard frost spoils the seeds. The hawks?",
+      "g": "f",
+      "e": {
+       "m": "thinks-less-food-means-more",
+       "c": "stops-after-one-step"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Minnows find more water fleas, but more herons come to eat minnows. The minnows?",
+      "g": "c",
+      "e": {
+       "m": "overlooks-the-second-path",
+       "f": "overlooks-the-second-path"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A fire runs through a wood. Its web shows who eats whom. How many deer get away?",
+      "g": "c",
+      "e": {
+       "m": "overlooks-the-second-path",
+       "f": "overlooks-the-second-path"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "trace-it-through-the-web",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "web",
+    "items": [
+     {
+      "id": "i1",
+      "show": "grass → vole → owl",
+      "a": "Voles eat grass.",
+      "no": {
+       "Grass eats voles.": "turns-the-arrow-round",
+       "Owls eat grass.": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Sun → algae → krill → penguin → seal",
+      "a": "krill",
+      "no": {
+       "the penguin": "stops-after-one-step",
+       "the sun": "turns-the-arrow-round"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Clover → rabbit → fox. Clover → bee. Fox numbers fall.",
+      "a": "less clover",
+      "no": {
+       "more clover": "stops-after-one-step",
+       "more foxes": "thinks-less-food-means-more"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Omar: “Bees and foxes have no arrow between them, so foxes do not matter to bees.” Both hang on the clover through the rabbit.",
+      "a": "the longer path",
+      "no": {
+       "the color of the bee": "takes-the-web-for-the-whole-truth",
+       "the size of the fox": "takes-the-web-for-the-whole-truth"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two islands. On A the hawk eats only mice. On B it eats mice, lizards and large insects. Mice die out on both.",
+      "a": "the hawk on B",
+      "no": {
+       "the hawk on A": "thinks-less-food-means-more",
+       "both the same": "thinks-a-loss-changes-nothing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“A web with more links can never be shaken.”",
+      "a": "All plants die at once.",
+      "no": {
+       "One of ten foods is lost.": "thinks-one-loss-ends-all",
+       "One eater finds a new food.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A fox eats mice, voles, berries and beetles. The mice vanish, and the voles are eaten up soon after.",
+      "a": "The second food ran out too.",
+      "no": {
+       "Foxes cannot eat voles.": "turns-the-arrow-round",
+       "Foxes need no food.": "thinks-a-loss-changes-nothing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Off a rocky coast sea stars eat mussels. A scientist keeps the sea stars away from one rock.",
+      "a": "almost only mussels",
+      "no": {
+       "many more kinds": "thinks-less-food-means-more",
+       "bare stone": "thinks-one-loss-ends-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The sea stars were not many, but their loss changed the whole rock.",
+      "a": "Few can matter a lot.",
+      "no": {
+       "Many always matter more.": "takes-the-web-for-the-whole-truth",
+       "Few never matter.": "thinks-a-loss-changes-nothing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In Yellowstone about 17,000 elk were counted in the north in 1995, when wolves came back, and 3,915 in 2013. Hunting, bears, cougars and drought also changed.",
+      "a": "Wolves were one cause.",
+      "no": {
+       "Wolves did it all alone.": "overlooks-the-second-path",
+       "Wolves did nothing.": "thinks-a-loss-changes-nothing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In the same park willows grew taller in some places after 1995, in others not.",
+      "a": "It helped in some places.",
+      "no": {
+       "All rivers were healed.": "takes-the-web-for-the-whole-truth",
+       "Nothing has changed there.": "thinks-a-loss-changes-nothing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "100 units of energy are in the grass that voles eat. About 10 end up in the bodies of voles.",
+      "a": "about 1",
+      "no": {
+       "about 10": "stops-after-one-step",
+       "about 110": "thinks-less-food-means-more"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Why are there few owls and many voles?",
+      "a": "Most energy is used on the way.",
+      "no": {
+       "Voles live longer than owls.": "picks-an-odd-reason",
+       "Owls are eaten by voles.": "turns-the-arrow-round"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Lena draws an arrow from the owl to the vole, “because the owl flies to it”.",
+      "a": "Turn the arrow round.",
+      "no": {
+       "Make it thicker.": "turns-the-arrow-round",
+       "Draw it both ways.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A poison that does not break down gets into plankton. Small fish eat much plankton, large fish eat many small fish.",
+      "a": "the large fish",
+      "no": {
+       "the plankton": "turns-the-arrow-round",
+       "all the same": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two students draw the web of one pond. One has 8 kinds, the other 40.",
+      "a": "Both left something out.",
+      "no": {
+       "The smaller web is wrong.": "picks-an-odd-reason",
+       "The pond has 48 kinds.": "takes-the-web-for-the-whole-truth"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A farmer kills all snakes. The next year mice eat much more grain.",
+      "a": "grain → mouse → snake",
+      "no": {
+       "snake → mouse → grain": "turns-the-arrow-round",
+       "grain → snake → mouse": "turns-the-arrow-round"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ada: 1 Rabbits are gone. 2 Foxes ate rabbits. 3 So all foxes must die.",
+      "a": "step 3",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 2": "turns-the-arrow-round"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Tariq: 1 Otters eat urchins. 2 Urchins eat kelp. 3 So otters are bad for kelp.",
+      "a": "step 3",
+      "no": {
+       "step 1": "turns-the-arrow-round",
+       "step 2": "turns-the-arrow-round"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A few kelp forests do well without any otters.",
+      "a": "True often, not everywhere.",
+      "no": {
+       "It is a fairy tale.": "thinks-a-loss-changes-nothing",
+       "Otters eat kelp after all.": "turns-the-arrow-round"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Only one insect eats a new weed. It is set free, and the weed gets rare.",
+      "a": "whether it eats other plants",
+      "no": {
+       "whether it likes the climate only": "stops-after-one-step",
+       "how quickly it can fly": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A web shows five foods for the badger.",
+      "a": "which one it eats most",
+      "no": {
+       "that worms are among them": "turns-the-arrow-round",
+       "that it eats several": "overlooks-the-second-path"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In June a bird eats caterpillars, in January seeds.",
+      "a": "two webs, one per season",
+      "no": {
+       "one arrow for the seeds": "picks-an-odd-reason",
+       "one arrow for the caterpillars": "overlooks-the-second-path"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Grass → locust → stork. Farmers spray the locusts; storks eat the sprayed ones.",
+      "a": "two: hunger and poison",
+      "no": {
+       "none: storks are birds": "thinks-a-loss-changes-nothing",
+       "one: the smell": "overlooks-the-second-path"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A sick tree feeds bark beetles, these feed woodpeckers, whose old holes house owls.",
+      "a": "fewer nest holes",
+      "no": {
+       "more old holes": "picks-an-odd-reason",
+       "nothing at all": "thinks-a-loss-changes-nothing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Top hunters are the most important.”",
+      "a": "Without plants none would live.",
+      "no": {
+       "Yes, all food begins with them.": "picks-an-odd-reason",
+       "No, hunters do nothing.": "thinks-a-loss-changes-nothing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A pond has 6 kinds that eat algae and one that eats the 6.",
+      "a": "all six eaters",
+      "no": {
+       "one of the six": "stops-after-one-step",
+       "none of these losses": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A web of an old wood is compared with that of a corn field.",
+      "a": "many other ways to feed",
+      "no": {
+       "decomposers in the soil": "picks-an-odd-reason",
+       "any kind of eater": "thinks-one-loss-ends-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pull-one-thread",
+   "can": "thread",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "oak → caterpillar → tit → sparrowhawk; oak → jay; caterpillar → jay; jay → sparrowhawk",
+      "c": "the caterpillars freeze in a late frost",
+      "h": "tits lose food; jays still have acorns; the hawk may turn to jays"
+     },
+     {
+      "w": "algae → water flea → minnow → perch; algae → snail → perch; perch → heron",
+      "c": "the perch are fished out",
+      "h": "minnows and snails gain; water fleas are eaten more; algae: two paths"
+     },
+     {
+      "w": "grass → vole → fox; grass → rabbit → fox; vole → owl; rabbit → buzzard",
+      "c": "an illness kills most rabbits",
+      "h": "more grass for voles, but foxes hunt voles more; owls: two paths"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw this web with the producers at the bottom: {w}",
+   "ask": "the change: {c} | follow every arrow that touches it; write + or - beside each neighbor | go one step farther, then one more | mark with a question mark each kind that gets both a + and a - | compare: {h} | write two sentences: this I am fairly sure of ... ; this the web cannot tell me, because ... | what would you count in the field to find out?",
+   "watch": [
+    {
+     "see": "you have no question mark",
+     "means": "that means a path may be missing",
+     "next": "next, look for a kind that two arrows reach"
+    },
+    {
+     "see": "your arrows run from hunter to prey",
+     "means": "that means they show the chase, not the food",
+     "next": "next, read each one as: is eaten by"
+    },
+    {
+     "see": "you write: everything dies",
+     "means": "that means the domino picture has taken over",
+     "next": "next, ask each eater: what else is there?"
+    },
+    {
+     "see": "your question marks differ from ours",
+     "means": "that means you may have found a path we did not name",
+     "next": "next, say the path aloud step by step"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-web-for-your-place",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a park or a schoolyard",
+      "e": "grass, tree leaves, caterpillars, sparrows, pigeons, a cat"
+     },
+     {
+      "p": "the edge of a pond",
+      "e": "algae, reeds, tadpoles, dragonflies, ducks, a heron"
+     },
+     {
+      "p": "a farm field",
+      "e": "wheat, weeds, mice, ladybugs, aphids, a hawk"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "choose {p}, or a place that you know from a book",
+   "ask": "write down six to ten living things; for a start: {e} | find for each at least one food; look up two of them, and note where you found it | draw the arrows from food to eater | add who breaks down the dead | circle the kind with the most arrows and the kind with one arrow only: which one would have a harder time after a change? | write below: this web leaves out ... ; name three things",
+   "watch": [
+    {
+     "see": "a kind has no arrow going in",
+     "means": "that means it is a producer, or its food is missing",
+     "next": "next, ask: does it make its own food?"
+    },
+    {
+     "see": "you have guessed an arrow",
+     "means": "that means you should mark it",
+     "next": "next, draw it dotted until you have looked it up"
+    },
+    {
+     "see": "nothing is missing in your opinion",
+     "means": "that means the web looks more complete than it is",
+     "next": "next, ask: how much? when? in winter?"
+    }
+   ],
+   "safety": "look, do not touch: no wild animals, no nests, no unknown plants or mushrooms; at a pond stay on the path and go with a grown-up; a drawing from memory is just as good"
+  }
+ ],
+ "left_out": {
+  "arrows in a single chain": "food-chains",
+  "energy pyramid": "energy-flow page",
+  "that wolves alone saved Yellowstone": "not said: the park itself lists several causes, and scientists still argue"
+ },
+ "jobs": {
+  "where does it fail": "sort game: cases the web cannot decide",
+  "find the error": "ask game: worked arguments",
+  "new use": "card a-web-for-your-place"
+ },
+ "sources": [
+  "https://education.nationalgeographic.org/resource/food-web (opened: levels, less mass at each level, otters, desert example)",
+  "https://en.wikipedia.org/wiki/Sea_otter (opened: otter, urchin, kelp; some kelp forests do well without otters)",
+  "https://www.nps.gov/yell/learn/nature/elk.htm (opened: about 17,000 elk counted in 1995, 3,915 in 2013, 6,673 in 2022; causes: predators, hunting, drought; plants recover in some places; research goes on)",
+  "https://openstax.org/books/biology-2e/pages/45-6-community-ecology (opened: sea star and mussels)",
+  "from memory: about 10 percent of the energy passed on, with a range of about 5 to 20; owls, voles and lemmings; krill"
+ ],
+ "lines": {
+  "effect": "only what is told here counts. What happens first to the kind in question?",
+  "effect.m": "more food or less danger",
+  "effect.f": "less food or more danger",
+  "effect.c": "one path pushes up, another pushes down, or no arrow reaches it",
+  "effect.w1": "less danger, as much grass",
+  "effect.w2": "more food comes first",
+  "effect.w3": "nobody eats them now",
+  "effect.w4": "the danger is gone",
+  "effect.w5": "fewer enemies",
+  "effect.w6": "fewer urchins, so less kelp is eaten",
+  "effect.w7": "less danger",
+  "effect.w8": "more worms, so more food for moles",
+  "effect.w9": "less food",
+  "effect.w10": "fewer mice, so less food for owls",
+  "effect.w11": "more caterpillars eat them",
+  "effect.w12": "their main food is gone",
+  "effect.w13": "less prey, and poisoned prey",
+  "effect.w14": "fewer algae, fewer tadpoles, fewer herons",
+  "effect.w15": "fewer worms, so less food for moles",
+  "effect.w16": "more are eaten",
+  "effect.w17": "less of one food, more of another",
+  "effect.w18": "more food, and more danger too",
+  "effect.w19": "less food and less danger at once",
+  "effect.w20": "one enemy is gone, another one grows in number",
+  "effect.w21": "the arrows say nothing about cold",
+  "effect.w22": "the web does not say how much each food matters",
+  "effect.w23": "one enemy less, but more of the other",
+  "effect.w24": "a loss and a gain; how large, the arrows do not say",
+  "web.i1": "What does the first arrow say?",
+  "web.i1.why": "read it as: is eaten by",
+  "web.i2": "Which kind feeds on algae?",
+  "web.i2.why": "the arrow leads from algae to krill",
+  "web.i3": "What may the bees notice in the end?",
+  "web.i3.why": "more rabbits eat more clover",
+  "web.i4": "What did he overlook?",
+  "web.i4.why": "effects can run over several arrows",
+  "web.i5": "Which hawk is better off?",
+  "web.i5.why": "it has other foods, if there are enough of them",
+  "web.i6": "Which case shows that this is wrong?",
+  "web.i6.why": "every path begins with something that makes its own food",
+  "web.i7": "What went wrong with “it simply switches”?",
+  "web.i7.why": "when all hunt the rest, the rest shrinks as well",
+  "web.i8": "What did the rock look like after some years?",
+  "web.i8.why": "mussels took the space of nearly all others; the sea star had kept room open",
+  "web.i9": "What do we learn?",
+  "web.i9.why": "such a kind is called a keystone species",
+  "web.i10": "What may you say?",
+  "web.i10.why": "the park names several causes; how large each was is still being studied",
+  "web.i11": "Which sentence is fair?",
+  "web.i11.why": "a good story is often simpler than the counts",
+  "web.i12": "About how many might reach the owls?",
+  "web.i12.why": "about a tenth each time; real values range from about 5 to 20 in 100",
+  "web.i13": "Choose the best reason.",
+  "web.i13.why": "the voles have used it for moving and keeping warm",
+  "web.i14": "What should she do?",
+  "web.i14.why": "the arrow follows the food, not the movement",
+  "web.i15": "Who ends up with most of it per pound?",
+  "web.i15.why": "it stays in the body, and each eater takes in all that its prey had gathered",
+  "web.i16": "What follows?",
+  "web.i16.why": "nobody draws all; you choose what serves the question",
+  "web.i17": "Which chain did the farmer overlook?",
+  "web.i17.why": "the snake stood at the end and kept the mice down",
+  "web.i18": "Which step goes too far?",
+  "web.i18.why": "it depends on what else they eat, and how much of it there is",
+  "web.i19": "Where does he go wrong?",
+  "web.i19.why": "the enemy of the eater helps the eaten",
+  "web.i20": "What does that tell you about the otter story?",
+  "web.i20.why": "there other things, such as fish or storms, may keep the urchins few",
+  "web.i21": "What should have been tested before?",
+  "web.i21.why": "it might get new arrows in the web that nobody wanted",
+  "web.i22": "What does it not show?",
+  "web.i22.why": "arrows say who, not how much",
+  "web.i23": "What is a fair way to draw it?",
+  "web.i23.why": "webs change through the year",
+  "web.i24": "In how many ways does the spray reach the stork?",
+  "web.i24.why": "one path goes over the number, one through the body",
+  "web.i25": "What happens to owls if all sick trees are cut?",
+  "web.i25.why": "not every link in nature is food; the web would not have shown it",
+  "web.i26": "What is the best answer?",
+  "web.i26.why": "both can matter much; but all food begins with the producers",
+  "web.i27": "Which loss changes the algae most surely?",
+  "web.i27.why": "if one goes, the other five may eat its share",
+  "web.i28": "What does the corn field lack?",
+  "web.i28.why": "one plant, few eaters, few alternatives: one pest can do much",
+  "effect.w25": "The sea birds have lost a danger, so they become more.",
+  "effect.w26": "The snails have more food, so they become more.",
+  "effect.w27": "The water voles have a new enemy, so they become fewer.",
+  "effect.w28": "Less seed means fewer sparrows, so the hawks become fewer.",
+  "effect.w29": "The minnows get more food and more danger, so the arrows cannot tell.",
+  "effect.w30": "No arrow says anything about fire, so the arrows cannot tell."
+ }
+}

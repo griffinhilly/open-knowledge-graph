@@ -1,0 +1,167 @@
+{
+ "title": "Parts of a web page and links",
+ "intro": "You are learning the plan of a web page and what a click can do. That tells you where to look and when to stop first.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "looks-in-the-wrong-part": {
+   "means": "You looked for it in another part of the page. You may be searching by chance, not by plan.",
+   "next": "Ask: is it the same on every page of the site, or only here?"
+  },
+  "back-undoes-all": {
+   "means": "You may believe that Back takes everything back. Pages often say that a click is never final.",
+   "next": "Ask: did something leave your device, or arrive on it?"
+  },
+  "fears-each-click": {
+   "means": "You may believe that looking at a page changes something. You may have been warned about clicking.",
+   "next": "Ask: what was sent? Only the wish to see a page."
+  }
+ },
+ "tasks": {
+  "where-on-the-page": {
+   "title": "Where on the page?",
+   "about": "This checks that you know in which part of a page to look."
+  },
+  "does-back-undo-it": {
+   "title": "Does Back undo it?",
+   "about": "This checks that you can tell which clicks Back can undo."
+  },
+  "plan-of-a-page": {
+   "title": "Plan a page",
+   "materials": "Three sheets of paper and a pencil.",
+   "setup": "You design the first page of a site for {site}.\nYour visitor needs to find out {find}.",
+   "say": "Draw top, middle and bottom.\nWrite in each part what stands there. Every link gets a short name that says where it leads, never “click here”.\nHand it to a partner, or put it away and take it out an hour later.\nThe task for the reader: point to where you would click for each of the three things.\nCount the wrong turns, then mend the plan.\nCompare with a real site of this kind that you know. What did they put elsewhere?",
+   "watch": [
+    {
+     "see": "If everything stands in the middle.",
+     "means": "You may be planning by importance and not by use.",
+     "next": "Ask what must be in reach on every page, and move that up."
+    },
+    {
+     "see": "If a link is called “more” or “click here”.",
+     "means": "The writer knows where it leads, but the reader does not.",
+     "next": "Read only the links aloud. Can you choose?"
+    },
+    {
+     "see": "When the reader clicks somewhere else.",
+     "means": "That is news about the plan, not about the reader.",
+     "next": "Rename the link or move it."
+    }
+   ],
+   "safety": "On paper; the made-up site has no real names, addresses or phone numbers.",
+   "values": {
+    "whether it is open on Sunday; how to write to it; who runs the site": "whether it is open on Sunday, how to write to it and who runs the site",
+    "the last bus; what a ticket costs; whom to ask about a lost bag": "when the last bus goes, what a ticket costs and whom to ask about a lost bag",
+    "the price for your age; the rules; the date of the last change": "the price for your age, the rules and the date of the last change",
+    "when it meets; who leads it; how to join": "when it meets, who leads it and how to join"
+   }
+  },
+  "before-you-open-it": {
+   "title": "Before you open it",
+   "materials": "Paper and a pencil.",
+   "setup": "You read a page on a computer. What you see: {link}.",
+   "say": "Say what you know before opening. Where does it lead, who owns that place and what may happen there?\nDecide: open it, or not.\nThen compare with this view: {v}.\nSay how you would find out on a phone, where no mouse can rest. Go to the site your own way, or ask.\nWrite a rule for a younger reader in two sentences.",
+   "watch": [
+    {
+     "see": "If you go only by the words.",
+     "means": "Anybody can write any words.",
+     "next": "Ask: what is the address behind them?"
+    },
+    {
+     "see": "If you trust the hand shape.",
+     "means": "The hand shows that something can be clicked, not that it is safe.",
+     "next": "Ask: would the hand also appear on a false button?"
+    },
+    {
+     "see": "If you avoid all links out.",
+     "means": "Most of the web lives by them.",
+     "next": "Ask: who owns the next place, and do I want to be there?"
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts. Open no strange link to test it.",
+   "values": {
+    "words and address agree; fine to open": "words and address agree, so it is fine to open",
+    "the words name one site and the address another; do not open it": "the words name one site and the address another, so do not open it",
+    "it is an advertisement; the real link is often smaller; ask or leave": "it is an advertisement, and the real link is often smaller, so ask or leave",
+    "it leads out of the site; that may be fine, but another owner speaks there": "it leads out of the site, which may be fine, but another owner speaks there"
+   }
+  }
+ },
+ "lines": {
+  "part": "On most sites, where do you look for this first? Tap one. Then tap the check mark.",
+  "part.t": "The top is the same on each page and helps you move about.",
+  "part.m": "The middle changes from page to page: it is what you came for.",
+  "part.b": "The bottom holds what few people need, but what an honest site should say.",
+  "part.w1": "It stands at the top, and a click on it mostly leads to the first page.",
+  "part.w2": "It is the table of contents, so it stands where you begin.",
+  "part.w3": "It must be in reach on each page.",
+  "part.w4": "Most sites put it at the top right.",
+  "part.w5": "It follows you from page to page at the top.",
+  "part.w6": "On small screens the menu is folded up there.",
+  "part.w7": "This row is the main menu.",
+  "part.w8": "It belongs to the tools for the whole site.",
+  "part.w9": "It stays in view beside your sign-in.",
+  "part.w10": "Click the name or logo at the top.",
+  "part.w11": "It opens the list of sections.",
+  "part.w12": "They form the menu.",
+  "part.w13": "This is what the page is about.",
+  "part.w14": "It changes from page to page.",
+  "part.w15": "It stands with its text.",
+  "part.w16": "They are the content of this page.",
+  "part.w17": "It belongs to this page only.",
+  "part.w18": "They belong to this one story.",
+  "part.w19": "It mostly stands under the headline.",
+  "part.w20": "It belongs to the text around it.",
+  "part.w21": "Here they are the topic.",
+  "part.w22": "It is what you came for.",
+  "part.w23": "It is the content.",
+  "part.w24": "The page exists for it.",
+  "part.w25": "It is mostly the last line.",
+  "part.w26": "Sites put it at the very end of each page.",
+  "part.w27": "Few people read them daily, so they stand at the end.",
+  "part.w28": "Look at the end of the page.",
+  "part.w29": "The end of the page is the usual place.",
+  "part.w30": "It is a tool for rare cases.",
+  "part.w31": "It stands with the copyright line.",
+  "part.w32": "It stands with the other statements.",
+  "part.w33": "It stands beside the privacy policy.",
+  "part.w34": "Look beside the privacy policy.",
+  "part.w35": "They are for few visitors.",
+  "part.w36": "It stands in the small print.",
+  "back": "You press Back. Is everything as it was before? Tap one. Then tap the check mark.",
+  "back.y": "A page was fetched and shown; nothing else happened.",
+  "back.n": "Something was sent, saved, bought or changed, and Back only changes the view.",
+  "back.w1": "A page was shown, nothing sent.",
+  "back.w2": "You only moved inside the site.",
+  "back.w3": "Only the view changed.",
+  "back.w4": "You went to another site, no more.",
+  "back.w5": "Back shows page 1.",
+  "back.w6": "Looking orders nothing.",
+  "back.w7": "You only moved.",
+  "back.w8": "The page is missing; you broke nothing.",
+  "back.w9": "Reading leaves no comment.",
+  "back.w10": "The times are the same for everyone.",
+  "back.w11": "The map itself is not changed.",
+  "back.w12": "A long page, but only a page.",
+  "back.w13": "It has arrived; write to the site if it was a mistake.",
+  "back.w14": "It stays there until you delete it.",
+  "back.w15": "The order stands; look for “Cancel”, and tell the person who pays.",
+  "back.w16": "Others can already see it; delete it on the page.",
+  "back.w17": "The cheat has it; change it on the real site at once.",
+  "back.w18": "The permission stays until you turn it off in the settings.",
+  "back.w19": "Back may show an old picture of the page, but you are signed out.",
+  "back.w20": "The change stays; change it once more.",
+  "back.w21": "It was counted.",
+  "back.w22": "Your address is there; use “Unsubscribe”.",
+  "back.w23": "It was delivered; withdraw it on the site.",
+  "back.w24": "It stays until you remove it.",
+  "back.w25": "You only read a page.",
+  "back.w26": "Scrolling sends nothing that lasts for others.",
+  "back.w27": "A page was shown, no more.",
+  "back.w28": "The stars are counted; change them on the page.",
+  "back.w29": "The others have the message.",
+  "back.w30": "Back does not bring it back; look in the album’s trash."
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "title": "Food webs",
+ "intro": "You are learning how the food chains of a place join into a food web. You learn how a change runs through it.",
+ "errors": {
+  "turns-the-arrow-round": {
+   "means": "You may be reading the arrow from eater to food, since eating feels like an action toward the food.",
+   "next": "Read each arrow as “is eaten by.”"
+  },
+  "stops-after-one-step": {
+   "means": "You may be looking only at the nearest neighbor.",
+   "next": "Ask who eats that one, or is eaten by it."
+  },
+  "overlooks-the-second-path": {
+   "means": "You may be following one path where there are two.",
+   "next": "Put a finger on the kind and follow every arrow that touches it."
+  },
+  "thinks-less-food-means-more": {
+   "means": "The effect may have turned round, perhaps by mixing up food and enemy.",
+   "next": "Ask whether it is food for this one or a danger."
+  },
+  "thinks-one-loss-ends-all": {
+   "means": "It may seem that any loss brings the whole web down, like dominoes.",
+   "next": "Ask what else it can eat."
+  },
+  "thinks-a-loss-changes-nothing": {
+   "means": "The web looks large, so one loss may seem to change nothing.",
+   "next": "Name one neighbor and ask about it."
+  },
+  "takes-the-web-for-the-whole-truth": {
+   "means": "You may be trusting the web for things it does not show.",
+   "next": "Ask whether it shows how much, or when."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "more-fewer-or-cannot-tell": {
+   "title": "More, fewer or unclear?",
+   "about": "This checks that you can follow the arrows and spot two paths that pull in opposite ways."
+  },
+  "trace-it-through-the-web": {
+   "title": "Trace it through",
+   "about": "This checks that you can follow a change over several steps and judge an argument."
+  },
+  "pull-one-thread": {
+   "title": "Pull one thread",
+   "materials": "paper and pencil",
+   "setup": "Draw this web with the producers, which make their own food, at the bottom:\n{w}",
+   "say": "1. The change: {c}.\n2. Follow every arrow that touches it. Write + or - beside each neighbor.\n3. Go one step farther, then one more.\n4. Put a question mark on each kind that gets both + and -.\n5. Compare: {h}.\n6. Write two sentences: “I am fairly sure that …” and “The web cannot tell me …”\n7. What would you count in the field to find out?",
+   "watch": [
+    {
+     "see": "If you have no question mark:",
+     "means": "A path may be missing.",
+     "next": "Look for a kind that two arrows reach."
+    },
+    {
+     "see": "If your arrows run from hunter to prey:",
+     "means": "They show the chase, not where the food goes.",
+     "next": "Read each one as “is eaten by.”"
+    },
+    {
+     "see": "If you wrote that everything dies:",
+     "means": "The picture of dominoes has taken over.",
+     "next": "Ask each eater what else there is to eat."
+    },
+    {
+     "see": "If your question marks differ from the ones in the comparison:",
+     "means": "You may have found a path it did not name.",
+     "next": "Say the path aloud, step by step."
+    }
+   ],
+   "values": {
+    "oak → caterpillar → tit → sparrowhawk; oak → jay; caterpillar → jay; jay → sparrowhawk": "oak → caterpillar → tit → sparrowhawk\noak → jay\ncaterpillar → jay\njay → sparrowhawk",
+    "the caterpillars freeze in a late frost": "the caterpillars freeze in a late frost",
+    "tits lose food; jays still have acorns; the hawk may turn to jays": "tits lose food, jays still have acorns and the hawk may turn to jays",
+    "algae → water flea → minnow → perch; algae → snail → perch; perch → heron": "algae → water flea → minnow → perch\nalgae → snail → perch\nperch → heron",
+    "the perch are fished out": "the perch are fished out",
+    "minnows and snails gain; water fleas are eaten more; algae: two paths": "minnows and snails gain, water fleas are eaten more, and the algae are reached by two paths",
+    "grass → vole → fox; grass → rabbit → fox; vole → owl; rabbit → buzzard": "grass → vole → fox\ngrass → rabbit → fox\nvole → owl\nrabbit → buzzard",
+    "an illness kills most rabbits": "an illness kills most rabbits",
+    "more grass for voles, but foxes hunt voles more; owls: two paths": "voles get more grass, but foxes hunt them more, so the owls are reached by two paths"
+   }
+  },
+  "a-web-for-your-place": {
+   "title": "A web for your place",
+   "materials": "paper and pencil",
+   "setup": "Choose {p}, or a place that you know from a book.",
+   "say": "1. Write down six to ten living things. For a start: {e}.\n2. Find at least one food for each. Look two of them up and note where.\n3. Draw the arrows from food to eater.\n4. Add who breaks down the dead.\n5. Circle the kind with most arrows and one with a single arrow. Which would have a harder time after a change?\n6. Name three things this web leaves out.",
+   "watch": [
+    {
+     "see": "If a kind has no arrow going in:",
+     "means": "It is a producer, or its food is missing.",
+     "next": "Ask whether it makes its own food."
+    },
+    {
+     "see": "If you have guessed an arrow:",
+     "means": "A guess should be marked.",
+     "next": "Draw it dotted until you have looked it up."
+    },
+    {
+     "see": "If you think nothing is missing:",
+     "means": "The web looks more complete than it is.",
+     "next": "Ask how much, when, and what happens in winter."
+    }
+   ],
+   "safety": "Look, but do not touch. Leave wild animals, nests and unknown plants or mushrooms alone. At a pond, stay on the path and go with a grown-up. A drawing from memory is just as good.",
+   "values": {
+    "a park or a schoolyard": "a park or a schoolyard",
+    "grass, tree leaves, caterpillars, sparrows, pigeons, a cat": "grass, tree leaves, caterpillars, sparrows, pigeons and a cat",
+    "the edge of a pond": "the edge of a pond",
+    "algae, reeds, tadpoles, dragonflies, ducks, a heron": "algae, reeds, tadpoles, dragonflies, ducks and a heron",
+    "a farm field": "a farm field",
+    "wheat, weeds, mice, ladybugs, aphids, a hawk": "wheat, weeds, mice, ladybugs, aphids and a hawk"
+   }
+  }
+ },
+ "lines": {
+  "effect": "Only what is told here counts. What happens first to the kind in question? Tap one. Then tap the check mark.",
+  "effect.m": "It has more food or less danger.",
+  "effect.f": "It has less food or more danger.",
+  "effect.c": "One path pushes up and another down, or no arrow reaches it.",
+  "effect.w1": "The rabbits have less danger and as much grass, so they become more.",
+  "effect.w2": "The mice have more food first, so they become more.",
+  "effect.w3": "Nobody eats the urchins now, so they become more.",
+  "effect.w4": "The danger to the caterpillars is gone, so they become more.",
+  "effect.w5": "The sardines have fewer enemies, so they become more.",
+  "effect.w6": "Fewer urchins eat the kelp, so there is more kelp.",
+  "effect.w7": "The hares have less danger, so they become more.",
+  "effect.w8": "The moles have more worms to eat, so they become more.",
+  "effect.w9": "The rabbits have less food, so they become fewer.",
+  "effect.w10": "The owls have fewer mice to eat, so they become fewer.",
+  "effect.w11": "More caterpillars eat the leaves, so there are fewer leaves.",
+  "effect.w12": "The main food of the tuna is gone, so they become fewer.",
+  "effect.w13": "The hawks have less prey and poisoned prey, so they become fewer.",
+  "effect.w14": "Fewer algae mean fewer tadpoles, so the herons become fewer.",
+  "effect.w15": "The moles have fewer worms to eat, so they become fewer.",
+  "effect.w16": "More sea stars eat the mussels, so there are fewer mussels.",
+  "effect.w17": "The foxes lose one food and gain another, so the arrows cannot tell.",
+  "effect.w18": "The frogs get more food and more danger, so the arrows cannot tell.",
+  "effect.w19": "The hares lose food and danger at once, so the arrows cannot tell.",
+  "effect.w20": "The beetles lose one enemy while another grows, so the arrows cannot tell.",
+  "effect.w21": "No arrow says anything about cold, so the arrows cannot tell.",
+  "effect.w22": "The web does not say how much each food matters, so the arrows cannot tell.",
+  "effect.w23": "The voles lose one enemy but get more of another, so the arrows cannot tell.",
+  "effect.w24": "The moths lose one flower and gain another, so the arrows cannot tell.",
+  "web.i1": "What does the first arrow say? Tap one. Then tap the check mark.",
+  "web.i1.why": "Read the arrow as “grass is eaten by vole.”",
+  "web.i2": "Which kind feeds on algae? Tap one. Then tap the check mark.",
+  "web.i2.why": "The arrow leads from algae to krill.",
+  "web.i3": "What may the bees notice in the end? Tap one. Then tap the check mark.",
+  "web.i3.why": "With fewer foxes, more rabbits eat more clover.",
+  "web.i4": "What did he overlook? Tap one. Then tap the check mark.",
+  "web.i4.why": "Effects can run over several arrows.",
+  "web.i5": "Which hawk is better off? Tap one. Then tap the check mark.",
+  "web.i5.why": "It has other foods, if there are enough of them.",
+  "web.i6": "Which case shows that this is wrong? Tap one. Then tap the check mark.",
+  "web.i6.why": "Every path begins with something that makes its own food.",
+  "web.i7": "What went wrong with “it simply switches”? Tap one. Then tap the check mark.",
+  "web.i7.why": "When all hunters turn to the rest, the rest shrinks too.",
+  "web.i8": "What did the rock look like after some years? Tap one. Then tap the check mark.",
+  "web.i8.why": "Mussels took the space of nearly all others, which the sea star had kept open.",
+  "web.i9": "What do we learn? Tap one. Then tap the check mark.",
+  "web.i9.why": "A kind that matters far more than its numbers show is called a keystone species.",
+  "web.i10": "What may you say? Tap one. Then tap the check mark.",
+  "web.i10.why": "The park names several causes, and how large each was is still being studied.",
+  "web.i11": "Which sentence is fair? Tap one. Then tap the check mark.",
+  "web.i11.why": "A good story is often simpler than the counts.",
+  "web.i12": "About how many might reach the owls? Tap one. Then tap the check mark.",
+  "web.i12.why": "About a tenth passes on each time, though real values range from about 5 to 20 in 100.",
+  "web.i13": "Choose the best reason. Tap one. Then tap the check mark.",
+  "web.i13.why": "The voles have used most of the energy for moving and keeping warm.",
+  "web.i14": "What should she do? Tap one. Then tap the check mark.",
+  "web.i14.why": "The arrow follows the food, not the movement.",
+  "web.i15": "Who ends up with most of it per pound? Tap one. Then tap the check mark.",
+  "web.i15.why": "It stays in the body, and each eater takes in all that its prey had gathered.",
+  "web.i16": "What follows? Tap one. Then tap the check mark.",
+  "web.i16.why": "Nobody draws everything, so you choose what serves the question.",
+  "web.i17": "Which chain did the farmer overlook? Tap one. Then tap the check mark.",
+  "web.i17.why": "The snake stood at the end and kept the number of mice down.",
+  "web.i18": "Which step goes too far? Tap one. Then tap the check mark.",
+  "web.i18.why": "It depends on what else they eat, and how much of it there is.",
+  "web.i19": "Where does he go wrong? Tap one. Then tap the check mark.",
+  "web.i19.why": "The enemy of the eater helps the thing that is eaten.",
+  "web.i20": "What does that tell you about the otter story? Tap one. Then tap the check mark.",
+  "web.i20.why": "In some places other things, such as fish or storms, may keep the urchins few.",
+  "web.i21": "What should have been tested before? Tap one. Then tap the check mark.",
+  "web.i21.why": "It might get new arrows in the web that nobody wanted.",
+  "web.i22": "What does the web not show? Tap one. Then tap the check mark.",
+  "web.i22.why": "Arrows say who eats whom, not how much.",
+  "web.i23": "What is a fair way to draw it? Tap one. Then tap the check mark.",
+  "web.i23.why": "Food webs change through the year.",
+  "web.i24": "In how many ways does the spray reach the stork? Tap one. Then tap the check mark.",
+  "web.i24.why": "One path goes through the number of locusts and one through the stork's body.",
+  "web.i25": "What happens to owls if all sick trees are cut? Tap one. Then tap the check mark.",
+  "web.i25.why": "Not every link in nature is food, and the web would not have shown this one.",
+  "web.i26": "What is the best answer? Tap one. Then tap the check mark.",
+  "web.i26.why": "Both can matter much, but all food begins with the producers.",
+  "web.i27": "Which loss changes the algae most surely? Tap one. Then tap the check mark.",
+  "web.i27.why": "If one kind goes, the other five may eat its share.",
+  "web.i28": "What does the corn field lack? Tap one. Then tap the check mark.",
+  "web.i28.why": "With one plant and few eaters there are few other ways to feed, so one pest can do much.",
+  "effect.w25": "The sea birds have lost a danger, so they become more.",
+  "effect.w26": "The snails have more food, so they become more.",
+  "effect.w27": "The water voles have a new enemy, so they become fewer.",
+  "effect.w28": "Less seed means fewer sparrows, so the hawks become fewer.",
+  "effect.w29": "The minnows get more food and more danger, so the arrows cannot tell.",
+  "effect.w30": "No arrow says anything about fire, so the arrows cannot tell."
+ }
+}

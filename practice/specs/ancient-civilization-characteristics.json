@@ -1,0 +1,904 @@
+{
+ "topic": "ancient-civilization-characteristics",
+ "learner": "self",
+ "understand": {
+  "word": "civilization is a contested word: it was long used to rank peoples and to excuse conquest; here it stands only for large societies with cities, special jobs and some power over many people",
+  "traits": "usual signs: dense settlement; people who do not farm; stored surplus; large buildings; records; unequal rank; long-distance trade",
+  "not_a_test": "it is no entrance exam: the Inca governed millions without writing; Indus cities show no sure palace; Caral had big mounds and no pottery",
+  "why": "why the signs often come together is argued about: trade, farming, war, belief and water works all have their supporters; states in several places are older than large canals",
+  "traces": "say what the finds show, and what is only a guess: signs that nobody can read, a building that may be a palace",
+  "others": "people who herd, hunt or live in small villages have knowledge, art and law too; not having cities is not a lower step"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "says what a find can speak for"
+  },
+  "break": {
+   "claim": "explain",
+   "does": "finds the case that knocks down a general claim"
+  },
+  "table": {
+   "claim": "produce",
+   "does": "compares three societies without ranking them"
+  },
+  "word": {
+   "claim": "transfer",
+   "does": "hears the ranking in a sentence and rewrites it"
+  }
+ },
+ "errors": {
+  "reads-too-much": {
+   "looks": "reads something else out of the find",
+   "suggests": "a find can hint at several things, one of them most directly",
+   "next": "what must have been there for this thing to exist at all?"
+  },
+  "takes-a-fitting-case": {
+   "looks": "chooses a case that fits the claim",
+   "suggests": "fitting cases do not harm it",
+   "next": "look for a place that has the first part and not the second"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-find-speak-for",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sign",
+    "groups": {
+     "live": "many people living close together",
+     "job": "people with a special trade",
+     "rec": "a way to keep records",
+     "pow": "the power to organize many people"
+    },
+    "items": [
+     {
+      "t": "Hundreds of house floors, wall against wall",
+      "g": "live",
+      "e": {
+       "job": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Wells every few houses along narrow lanes",
+      "g": "live",
+      "e": {
+       "job": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A layer of kitchen waste ten feet deep under the whole hill",
+      "g": "live",
+      "e": {
+       "job": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Narrow lanes with a house door every few steps",
+      "g": "live",
+      "e": {
+       "job": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Rows of small apartments around shared yards",
+      "g": "live",
+      "e": {
+       "job": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Traces of 600 hearths from the same years",
+      "g": "live",
+      "e": {
+       "job": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Streets with homes packed tightly on both sides",
+      "g": "live",
+      "e": {
+       "job": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "So many graves from one century that thousands must have lived there",
+      "g": "live",
+      "e": {
+       "job": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "House after house rebuilt on the walls of the last one, over 40 streets",
+      "g": "live",
+      "e": {
+       "job": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A kiln with 300 bowls of one size, all spoiled in one firing",
+      "g": "job",
+      "e": {
+       "live": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A yard full of stone chips and unfinished beads",
+      "g": "job",
+      "e": {
+       "live": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Molds for casting the same ax 50 times",
+      "g": "job",
+      "e": {
+       "live": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A quarter where almost every house has a loom",
+      "g": "job",
+      "e": {
+       "live": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Heaps of murex shells beside dye pots",
+      "g": "job",
+      "e": {
+       "live": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A grave with a full set of a goldsmith's tools",
+      "g": "job",
+      "e": {
+       "live": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A workshop with eight potter's wheels side by side",
+      "g": "job",
+      "e": {
+       "live": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A house with 40 needles, scraps of leather and wooden feet",
+      "g": "job",
+      "e": {
+       "live": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Ovens that baked ten times more bread than one house could eat",
+      "g": "job",
+      "e": {
+       "live": "reads-too-much",
+       "rec": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Knotted cords in fixed colors and distances",
+      "g": "rec",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A clay tablet with signs for barley and strokes beside them",
+      "g": "rec",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Seal marks pressed into the clay on jar lids",
+      "g": "rec",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Cattle bones with questions and dates scratched into them",
+      "g": "rec",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A carved stone that gives the day, month and year of a battle",
+      "g": "rec",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Rows of notches on a tally stick, split in two halves",
+      "g": "rec",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A clay board with a row of strokes for each kind of grain",
+      "g": "rec",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A calendar board with holes and a peg for each day",
+      "g": "rec",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Little clay tokens shut in a marked ball",
+      "g": "rec",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "pow": "reads-too-much"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A wall of six miles, built in one go by one plan",
+      "g": "pow",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "rec": "reads-too-much"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Straight roads through three valleys, with a storehouse at each day's march",
+      "g": "pow",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "rec": "reads-too-much"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "One set of weights used in towns 400 miles apart",
+      "g": "pow",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "rec": "reads-too-much"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A hill of earth as high as a ten-story house, heaped up by the basket",
+      "g": "pow",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "rec": "reads-too-much"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A canal of 30 miles that waters the fields of 20 villages",
+      "g": "pow",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "rec": "reads-too-much"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "The same coat of arms on the gates of eleven towns",
+      "g": "pow",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "rec": "reads-too-much"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Storehouses with room for the grain of a whole province",
+      "g": "pow",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "rec": "reads-too-much"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "Stone blocks of 20 tons, brought from 50 miles away",
+      "g": "pow",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "rec": "reads-too-much"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "A row of forts, each within sight of the next",
+      "g": "pow",
+      "e": {
+       "live": "reads-too-much",
+       "job": "reads-too-much",
+       "rec": "reads-too-much"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-case-breaks-the-claim",
+   "can": "break",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "brk",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: no large empire can be run without writing. Inca Empire, 1500: millions of people under one ruler; cords with knots, no writing / Uruk, 3100 BC: one great city; writing / Shang China, 1200 BC: kings over many towns; writing",
+      "a": "Inca Empire, 1500",
+      "no": {
+       "Shang China, 1200 BC": "takes-a-fitting-case",
+       "Uruk, 3100 BC": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: great buildings of early times are made of stone. Great Zimbabwe, 1300: high walls of stone / Caral, 2600 BC: large mounds with stone walls / Cahokia, 1100: about 120 mounds of earth",
+      "a": "Cahokia, 1100",
+      "no": {
+       "Great Zimbabwe, 1300": "takes-a-fitting-case",
+       "Caral, 2600 BC": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: people make pottery long before they put up great buildings. Shang China, 1200 BC: palaces; pottery / Caral, 2600 BC: large mounds; no pottery / Inca Empire, 1500: stone cities; pottery",
+      "a": "Caral, 2600 BC",
+      "no": {
+       "Shang China, 1200 BC": "takes-a-fitting-case",
+       "Inca Empire, 1500": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: where many thousands live together, we find signs of a king. Egypt, 2500 BC: many people; kings in writing and pictures / Indus cities, 2300 BC: tens of thousands of people; no sure palace, no known ruler / Inca Empire, 1500: millions of people; a ruler with a palace",
+      "a": "Indus cities, 2300 BC",
+      "no": {
+       "Egypt, 2500 BC": "takes-a-fitting-case",
+       "Inca Empire, 1500": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: nobody can put up great buildings without writing. Uruk, 3100 BC: large temples; writing on clay / Maya cities, 700: pyramids; carved writing / Caral, 2600 BC: large mounds; no writing known",
+      "a": "Caral, 2600 BC",
+      "no": {
+       "Uruk, 3100 BC": "takes-a-fitting-case",
+       "Maya cities, 700": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: great building works arise only beside a big river. Cahokia, 1100: earth mounds; near the Mississippi / Uruk, 3100 BC: temples; near the Euphrates / Great Zimbabwe, 1300: high stone walls; on a high plain",
+      "a": "Great Zimbabwe, 1300",
+      "no": {
+       "Uruk, 3100 BC": "takes-a-fitting-case",
+       "Cahokia, 1100": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: people make pottery long before they put up great buildings. Uruk, 3100 BC: large temples; pottery / Cahokia, 1100: earth mounds; pottery / Göbekli Tepe, 9000 BC: great stone pillars; no pottery",
+      "a": "Göbekli Tepe, 9000 BC",
+      "no": {
+       "Uruk, 3100 BC": "takes-a-fitting-case",
+       "Cahokia, 1100": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: great stone buildings need metal tools. Inca Empire, 1500: stone cities; bronze tools / Egypt, 2500 BC: pyramids; copper tools / Maya cities, 700: stone pyramids; tools of stone",
+      "a": "Maya cities, 700",
+      "no": {
+       "Egypt, 2500 BC": "takes-a-fitting-case",
+       "Inca Empire, 1500": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: great buildings of early times are made of stone. Great Zimbabwe, 1300: high walls of stone / Uruk, 3100 BC: large temples of mud brick / Caral, 2600 BC: large mounds with stone walls",
+      "a": "Uruk, 3100 BC",
+      "no": {
+       "Great Zimbabwe, 1300": "takes-a-fitting-case",
+       "Caral, 2600 BC": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: large cities need carts with wheels. Shang China, 1200 BC: a large capital; chariots / Inca Empire, 1500: large cities; no carts, loads went by llama and on people's backs / Uruk, 3100 BC: a large city; wagons in its picture signs",
+      "a": "Inca Empire, 1500",
+      "no": {
+       "Uruk, 3100 BC": "takes-a-fitting-case",
+       "Shang China, 1200 BC": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: nobody can put up great buildings without writing. Cahokia, 1100: about 120 earth mounds; no writing / Egypt, 2500 BC: pyramids; writing / Maya cities, 700: pyramids; carved writing",
+      "a": "Cahokia, 1100",
+      "no": {
+       "Egypt, 2500 BC": "takes-a-fitting-case",
+       "Maya cities, 700": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: nobody can put up great buildings without writing. Inca Empire, 1500: great stone buildings; knotted cords, no writing / Egypt, 2500 BC: pyramids; writing / Uruk, 3100 BC: large temples; writing on clay",
+      "a": "Inca Empire, 1500",
+      "no": {
+       "Uruk, 3100 BC": "takes-a-fitting-case",
+       "Egypt, 2500 BC": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: where people left signs, we can read them today. Greeks on Crete, 1400 BC: signs on clay tablets; read since 1952 / Egypt, 2500 BC: picture signs; can be read / Indus cities, 2300 BC: short rows of signs on seals; nobody can read them so far",
+      "a": "Indus cities, 2300 BC",
+      "no": {
+       "Egypt, 2500 BC": "takes-a-fitting-case",
+       "Greeks on Crete, 1400 BC": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: where many thousands live together, we find signs of a king. Inca Empire, 1500: millions of people; a ruler with a palace / Teotihuacan, 400: tens of thousands of people; no king surely shown / Shang China, 1200 BC: a large capital; graves of kings",
+      "a": "Teotihuacan, 400",
+      "no": {
+       "Shang China, 1200 BC": "takes-a-fitting-case",
+       "Inca Empire, 1500": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: large cities need carts with wheels. Shang China, 1200 BC: a large capital; chariots / Uruk, 3100 BC: a large city; wagons in its picture signs / Maya cities, 700: large cities; no carts",
+      "a": "Maya cities, 700",
+      "no": {
+       "Uruk, 3100 BC": "takes-a-fitting-case",
+       "Shang China, 1200 BC": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: great building works arise only beside a big river. Egypt, 2500 BC: pyramids; beside the Nile / Göbekli Tepe, 9000 BC: great stone pillars; on a dry ridge / Cahokia, 1100: earth mounds; near the Mississippi",
+      "a": "Göbekli Tepe, 9000 BC",
+      "no": {
+       "Egypt, 2500 BC": "takes-a-fitting-case",
+       "Cahokia, 1100": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: great stone buildings need metal tools. Göbekli Tepe, 9000 BC: stone pillars; tools of flint / Egypt, 2500 BC: pyramids; copper tools / Great Zimbabwe, 1300: stone walls; iron tools",
+      "a": "Göbekli Tepe, 9000 BC",
+      "no": {
+       "Egypt, 2500 BC": "takes-a-fitting-case",
+       "Great Zimbabwe, 1300": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: only farmers can put up great stone works. Great Zimbabwe, 1300: stone walls; fields and cattle / Maya cities, 700: pyramids; fields of maize / Göbekli Tepe, 9000 BC: great stone pillars; people hunted and gathered, with no sure sign of fields",
+      "a": "Göbekli Tepe, 9000 BC",
+      "no": {
+       "Great Zimbabwe, 1300": "takes-a-fitting-case",
+       "Maya cities, 700": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Claim: where there is no writing, nobody keeps accounts. Inca Empire, 1500: no writing; accounts kept in knotted cords / Cahokia, 1100: no writing; no accounts known / Göbekli Tepe, 9000 BC: no writing; no accounts known",
+      "a": "Inca Empire, 1500",
+      "no": {
+       "Cahokia, 1100": "takes-a-fitting-case",
+       "Göbekli Tepe, 9000 BC": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Claim: large cities grew up only in Asia. Uruk, 3100 BC: a large city; in Iraq / Teotihuacan, 400: tens of thousands of people; in Mexico / Shang China, 1200 BC: a large capital; in China",
+      "a": "Teotihuacan, 400",
+      "no": {
+       "Uruk, 3100 BC": "takes-a-fitting-case",
+       "Shang China, 1200 BC": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Claim: a large old city never dies out. Athens, 500 BC: a large city; people live there to this day / Damascus, 700: a large city; people live there to this day / Uruk, 3100 BC: a large city; empty ruins today",
+      "a": "Uruk, 3100 BC",
+      "no": {
+       "Athens, 500 BC": "takes-a-fitting-case",
+       "Damascus, 700": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Claim: the oldest texts of a people are lists of goods. Uruk, 3100 BC: oldest tablets; mostly accounts / Shang China, 1200 BC: oldest long texts; questions to ancestors / Greeks on Crete, 1400 BC: oldest tablets; lists of goods",
+      "a": "Shang China, 1200 BC",
+      "no": {
+       "Uruk, 3100 BC": "takes-a-fitting-case",
+       "Greeks on Crete, 1400 BC": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "Claim: where many houses stand close together, there are streets between them. Indus cities, 2300 BC: blocks of houses; straight streets / Teotihuacan, 400: apartment houses; a wide avenue / Çatalhöyük in Turkey, 7000 BC: houses wall against wall; no streets, people walked over the roofs",
+      "a": "Çatalhöyük, 7000 BC",
+      "no": {
+       "Indus cities, 2300 BC": "takes-a-fitting-case",
+       "Teotihuacan, 400": "takes-a-fitting-case"
+      }
+     },
+     {
+      "id": "i43",
+      "show": "Claim: high stone walls stand only with mortar. Rome, 300: high city walls; mortar / Great Zimbabwe, 1300: walls 36 feet high; no mortar / Constantinople, 500: high city walls; mortar",
+      "a": "Great Zimbabwe, 1300",
+      "no": {
+       "Rome, 300": "takes-a-fitting-case",
+       "Constantinople, 500": "takes-a-fitting-case"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-places-one-table",
+   "can": "table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Uruk about 3100 BC",
+      "af": "perhaps 40,000 people; temples; clay tablets with accounts of grain; rulers shown in pictures",
+      "b": "the Indus cities about 2300 BC",
+      "bf": "perhaps 30,000 to 60,000 people in the largest; brick drains; the same weights in many towns; signs nobody can read; no sure palace",
+      "c": "the Inca Empire about 1500",
+      "cf": "millions of people; roads, storehouses, work owed to the state; knotted cords, no writing; no carts"
+     },
+     {
+      "a": "Great Zimbabwe about 1300",
+      "af": "up to about 10,000 people; stone walls without mortar; cattle; gold trade, bowls from China; no writing of its own",
+      "b": "Cahokia about 1100",
+      "bf": "perhaps 15,000 people; about 120 mounds; a wide open square; shells from the far coast; no writing",
+      "c": "Shang China about 1200 BC",
+      "cf": "a large capital; bronze casting; kings; writing on bones; chariots"
+     },
+     {
+      "a": "Caral about 2600 BC",
+      "af": "nobody knows how many people; large mounds; cotton and fish traded between coast and valley; no pottery",
+      "b": "Teotihuacan about 400",
+      "bf": "25,000 to 250,000 people, by different estimates; pyramids; apartment houses; workshops for sharp stone blades; no king surely shown",
+      "c": "Egypt about 2500 BC",
+      "cf": "kings; pyramids; writing; most people farmed along the river"
+     }
+    ]
+   },
+   "materials": "paper, ruler and pencil",
+   "setup": "you compare {a}, {b} and {c}",
+   "ask": "draw a table with three columns; rows: living close together, special trades, large works, records, rulers, trade | fill it in from these notes. {a}: {af}. {b}: {bf}. {c}: {cf} | write yes, no, or not known; leave no cell empty | find one row in which they differ, and one in which all agree | write two sentences that compare without better, higher or further | what would you have to dig up to replace one not known?",
+   "watch": [
+    {
+     "see": "writes no where the notes say nothing",
+     "means": "not found is not the same as not there",
+     "next": "change it to not known"
+    },
+    {
+     "see": "adds up the yeses and names a winner",
+     "means": "the table is no contest; the rows were chosen by us",
+     "next": "which row would these people themselves have put in?"
+    },
+    {
+     "see": "takes the numbers of people as counted",
+     "means": "they are estimates from houses and area; books differ widely",
+     "next": "write about before each number"
+    },
+    {
+     "see": "all three have large works",
+     "means": "that is why we know them so well",
+     "next": "who leaves no such traces and is easily overlooked?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-word-with-a-past",
+   "can": "word",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "The Inca were highly civilized although they could not write.",
+      "h": "although makes writing the measure",
+      "r": "The Inca governed millions of people and kept accounts with knotted cords."
+     },
+     {
+      "s": "Around 3000 BC, mankind rose from savagery to civilization in Egypt.",
+      "h": "rose puts all others below; savagery is an insult",
+      "r": "Around 3000 BC, a state with kings, writing and large works took shape in Egypt."
+     },
+     {
+      "s": "Great Zimbabwe is so well built that outsiders must have helped.",
+      "h": "it denies the builders their work; colonial rulers said so for decades",
+      "r": "Great Zimbabwe was built by ancestors of the Shona, who laid the stones without mortar."
+     },
+     {
+      "s": "The herders of the steppe never reached the stage of civilization.",
+      "h": "stage draws a ladder that all have to climb",
+      "r": "The herders of the steppe lived without cities, moved with their animals and linked far-off lands by trade."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a sentence as it could stand in an old book: “{s}”",
+   "ask": "which word ranks people? compare: {h} | what does the sentence claim as a fact, apart from the ranking? | rewrite it so that a descendant of these people could read it aloud; one way: {r} | what has your sentence gained in information? | now decide for yourself: would you go on using the word civilization? give one reason for and one against; there are historians on both sides",
+   "watch": [
+    {
+     "see": "only swaps the word for complex society",
+     "means": "that can hide the same ladder",
+     "next": "say what was there: cities, taxes, roads"
+    },
+    {
+     "see": "makes the new sentence full of praise",
+     "means": "that ranks as well, only the other way",
+     "next": "praise out, facts in"
+    },
+    {
+     "see": "wants to forbid the word",
+     "means": "one can; many books and course titles still use it",
+     "next": "how would you tell a reader what you mean by it?"
+    },
+    {
+     "see": "keeps the word and explains it",
+     "means": "also a careful way",
+     "next": "does your explanation shut out the Inca? on purpose?"
+    }
+   ],
+   "safety": "speak about books and sentences, not about where somebody in the room comes from"
+  }
+ ],
+ "left_out": {
+  "scoring whether a place is a civilization": "no scored item: the answer depends on the definition",
+  "population numbers in games": "estimates differ by a factor of two and more",
+  "why states arose": "argued about; only named in the lesson",
+  "wheels in the Americas": "small toys with wheels are known from Mexico; the game says carts"
+ },
+ "sources": [
+  "https://faculty.washington.edu/plape/citiesaut11/readings/Childe-urban%20revolution%201950.pdf",
+  "https://en.wikipedia.org/wiki/Civilization",
+  "https://en.wikipedia.org/wiki/Inca_Empire",
+  "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+  "https://en.wikipedia.org/wiki/Caral%E2%80%93Supe_civilization",
+  "https://en.wikipedia.org/wiki/Cahokia",
+  "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+  "https://en.wikipedia.org/wiki/Teotihuacan",
+  "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+  "https://en.wikipedia.org/wiki/Yinxu",
+  "https://en.wikipedia.org/wiki/Uruk",
+  "https://en.wikipedia.org/wiki/Maya_civilization",
+  "https://en.wikipedia.org/wiki/Wheel",
+  "https://en.wikipedia.org/wiki/Shang_dynasty",
+  "https://en.wikipedia.org/wiki/Linear_B",
+  "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk",
+  "https://en.wikipedia.org/wiki/Athens",
+  "https://en.wikipedia.org/wiki/Damascus",
+  "https://en.wikipedia.org/wiki/Maya_architecture",
+  "https://en.wikipedia.org/wiki/Aurelian_Walls",
+  "https://en.wikipedia.org/wiki/Servian_Wall",
+  "https://en.wikipedia.org/wiki/Walls_of_Constantinople",
+  "https://en.wikipedia.org/wiki/Oracle_bone_script"
+ ],
+ "lines": {
+  "sign": "what does this find speak for most directly?",
+  "sign.live": "many people living close together",
+  "sign.job": "people with a special trade",
+  "sign.rec": "a way to keep records",
+  "sign.pow": "the power to organize many people",
+  "sign.r1": "many people lived close together",
+  "sign.r2": "water for many households in little space",
+  "sign.r3": "many people for a long time",
+  "sign.r4": "Door stood beside door along the lanes. So it speaks for people living close together.",
+  "sign.r5": "hundreds lived door to door",
+  "sign.r6": "each hearth stands for a household",
+  "sign.r7": "dense living in one place",
+  "sign.r8": "the number of dead speaks for the number of living",
+  "sign.r9": "a large place, lived in without a break",
+  "sign.r10": "somebody made bowls for many others",
+  "sign.r11": "a workshop for one product",
+  "sign.r12": "a metalworker's shop",
+  "sign.r13": "weavers worked there",
+  "sign.r14": "dyers at work",
+  "sign.r15": "this person had a trade",
+  "sign.r16": "eight people shaped pots in one room",
+  "sign.r17": "a shoemaker's place",
+  "sign.r18": "bakers worked for others",
+  "sign.r19": "the Inca kept numbers in cords called quipu",
+  "sign.r20": "an account of goods",
+  "sign.r21": "they note whose goods these are",
+  "sign.r22": "Shang kings had questions to their ancestors written down",
+  "sign.r23": "the Maya fixed events in writing",
+  "sign.r24": "each side keeps the same count",
+  "sign.r25": "the strokes count the grain, kind by kind",
+  "sign.r26": "it keeps the days",
+  "sign.r27": "they kept count before there was writing on tablets",
+  "sign.r28": "thousands had to be brought together, fed and directed",
+  "sign.r29": "somebody planned and kept them up across many places",
+  "sign.r30": "a common rule held over a wide area",
+  "sign.r31": "many hands and somebody who called them together",
+  "sign.r32": "villages had to agree or obey",
+  "sign.r33": "one power claimed them all",
+  "sign.r34": "somebody collected it there",
+  "sign.r35": "hundreds had to pull together on one plan",
+  "sign.r36": "one plan for a whole border",
+  "brk.i1": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i1.why": "The Inca ruled millions of people with knotted cords and no writing. So a large empire can be run without it.",
+  "brk.i2": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i2.why": "The mounds of Cahokia are great buildings made of earth. So not all great buildings of early times are of stone.",
+  "brk.i3": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i3.why": "Caral had large mounds before it had pottery. So pottery need not come first.",
+  "brk.i4": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i4.why": "Tens of thousands lived in the Indus cities, and no sign of a king is sure. So the two need not go together.",
+  "brk.i5": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i5.why": "Caral has large mounds, and no writing is known from there. So great buildings are possible without writing.",
+  "brk.i6": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i6.why": "Great Zimbabwe stands on a high plain and not beside a big river. So a big river is not needed.",
+  "brk.i7": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i7.why": "The pillars of Göbekli Tepe stood before there was pottery there. So pottery need not come first.",
+  "brk.i8": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i8.why": "The Maya cut stone for their pyramids with tools of stone. So metal tools are not needed.",
+  "brk.i9": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i9.why": "The temples of Uruk were great buildings of mud brick. So not all great buildings of early times are of stone.",
+  "brk.i10": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i10.why": "The Inca had large cities, and llamas and people carried the loads. So carts are not needed.",
+  "brk.i13": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i13.why": "The people of Cahokia put up about 120 mounds and had no writing. So great buildings are possible without it.",
+  "brk.i15": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i15.why": "The Inca built in stone on a great scale and had no writing. So great buildings are possible without it.",
+  "brk.i16": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i16.why": "The people of the Indus cities left signs, and nobody can read them so far. So signs alone are not enough.",
+  "brk.i17": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i17.why": "Tens of thousands lived in Teotihuacan, and no king is surely shown. So the two need not go together.",
+  "brk.i24": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i24.why": "Maya cities were large and had no carts. So carts are not needed.",
+  "brk.i26": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i26.why": "Göbekli Tepe stands on a dry ridge and not beside a big river. So a big river is not needed.",
+  "brk.i28": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i28.why": "The pillars of Göbekli Tepe were cut with tools of flint. So metal tools are not needed.",
+  "brk.i30": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i30.why": "The builders of Göbekli Tepe hunted and gathered. So people without sure signs of farming can put up great stone works.",
+  "brk.i38": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i38.why": "The Inca kept accounts in knotted cords and had no writing. The other two cases show no accounts, so they do not break the claim.",
+  "brk.i39": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i39.why": "Teotihuacan was a large city in Mexico. So large cities grew up outside Asia too.",
+  "brk.i40": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i40.why": "Uruk was a large city and is empty today. So a large old city can die out.",
+  "brk.i41": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i41.why": "The oldest long texts of Shang China are questions to ancestors. So the oldest texts need not be lists of goods.",
+  "brk.i42": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i42.why": "In Çatalhöyük the houses stood wall against wall, and people walked over the roofs. So close houses need no streets.",
+  "brk.i43": "which case knocks down the claim? (all dates are rounded)",
+  "brk.i43.why": "The walls of Great Zimbabwe are 36 feet high and have no mortar. So high walls can stand without it."
+ }
+}

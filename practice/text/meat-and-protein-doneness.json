@@ -1,0 +1,154 @@
+{
+ "title": "Meat and protein doneness",
+ "intro": "You are learning how hot meat, eggs and fish must get inside to be safe, and why the numbers differ.",
+ "errors": {
+  "whole-for-ground": {
+   "means": "You may think of the kind of animal only.",
+   "next": "Ask yourself: where are the outside germs now?"
+  },
+  "forgets-the-bird": {
+   "means": "You may go by whole or ground only.",
+   "next": "First ask yourself: is it a bird?"
+  },
+  "too-strict": {
+   "means": "You may use the highest number for all.",
+   "next": "Fine for safety. Now find the number that is enough."
+  },
+  "counts-the-rise": {
+   "means": "You may have learned about carryover in cooking tips.",
+   "next": "Tell yourself: the number counts while it is still on the heat."
+  },
+  "trusts-the-look": {
+   "means": "You may have seen cooks do it.",
+   "next": "Ask yourself: what does the thermometer say?"
+  },
+  "misreads-the-spot": {
+   "means": "You may trust any number.",
+   "next": "Ask yourself: where did the tip sit?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "which-number": {
+   "title": "Which number?",
+   "about": "This checks that you can give the safe inside temperature for a food."
+  },
+  "what-now": {
+   "title": "What does the cook do?",
+   "about": "This checks that you can judge a reading and say what happens next."
+  },
+  "why-not-one-number": {
+   "title": "Why not one number?",
+   "materials": "Paper, two pencils of different colors",
+   "setup": "Draw two shapes side by side:\n{a}\nand\n{b}\nPut small dots where germs from outside can be.",
+   "say": "Where do the dots go? Color how far the heat must reach in each shape. Write one sentence that starts: “The second needs more heat inside, because ...” Compare your drawing with this:\n{key}\nThen try a harder one. Why does a chicken breast, one whole piece, still need 165°F (74°C)?",
+   "watch": [
+    {
+     "see": "If your dots follow the old outside:",
+     "means": "You have found the reason behind the numbers.",
+     "next": "Use it for a food that is not in the table."
+    },
+    {
+     "see": "If you explained it with the thickness:",
+     "means": "Thickness changes the time, not the number.",
+     "next": "Ask where the germs are."
+    },
+    {
+     "see": "If the chicken question stopped you:",
+     "means": "The rule for birds is stricter: germs can sit deeper in a bird.",
+     "next": "Note it as a rule of its own."
+    },
+    {
+     "see": "If you drew dots inside the steak:",
+     "means": "That is right for a steak that was pierced by needles in the shop. A label says so.",
+     "next": "Then it follows the label."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "dots only around the steak; dots all through the burger": "Dots only around the steak.\nDots all through the burger.",
+    "dots around the chop; dots all through the sausage": "Dots around the chop.\nDots all through the sausage.",
+    "dots around the first; in the second the outside has been rolled into the middle": "Dots around the first.\nIn the second the outside has been rolled into the middle.",
+    "dots around the chop; dots all through the kebab": "Dots around the chop.\nDots all through the kebab."
+   }
+  },
+  "repair-the-recipe": {
+   "title": "Repair the recipe",
+   "materials": "Paper and a pencil",
+   "setup": "A recipe has this line:\n{line}",
+   "say": "What could go wrong? Write the line anew, so that a cook can follow it without guessing. Read it as a cook in a hurry. Is there only one way to understand it? Here is one good line:\n{fix}",
+   "watch": [
+    {
+     "see": "If your line has a number and a place:",
+     "means": "A cook can check both.",
+     "next": "Add who measures and when."
+    },
+    {
+     "see": "If your line says “until done”:",
+     "means": "Done looks different to everybody.",
+     "next": "Put in the number."
+    },
+    {
+     "see": "If you changed the whole recipe:",
+     "means": "One line was the trouble.",
+     "next": "Keep the rest and mend that line."
+    },
+    {
+     "see": "If you doubt the number:",
+     "means": "Doubt is good here.",
+     "next": "Look at the table of the FDA or the CDC, not at a video."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "“Take the chicken off at 160°F; it climbs to 165°F on the plate.”": "“Take the chicken off at 160°F (71°C); it climbs to 165°F (74°C) on the plate.”",
+    "leave it on until the thermometer shows 165°F": "Leave it on until the thermometer shows 165°F (74°C).",
+    "until 160°F in the middle, tip in from the side; pink or not": "Cook until 160°F (71°C) in the middle, with the tip in from the side, pink or not.",
+    "do not wash it: water splashes germs about; cooking to 165°F kills them": "Do not wash the chicken. Water splashes germs about, and cooking to 165°F (74°C) kills them.",
+    "on a clean plate: the first one held raw meat": "Put them on a clean plate. The first plate held raw meat.",
+    "set some aside before the chicken goes in, or boil the used one first": "Set some marinade aside before the chicken goes in, or boil the used one first."
+   }
+  }
+ },
+ "lines": {
+  "number": "How hot must the thickest part of this be, at the least? Tap one. Then tap the check mark.",
+  "now": "A grown-up cooks, and you read the report. What does the cook do now? Tap one. Then tap the check mark.",
+  "number.a": "On one whole piece of beef, pork, veal or lamb, germs sit outside. So 145°F (63°C) inside and 3 minutes of rest are enough.",
+  "number.b": "Grinding carries germs from the outside into the middle, so the middle needs 160°F (71°C).",
+  "number.c": "Every bird, whole, in pieces or ground, needs 165°F (74°C).",
+  "number.w1": "Pork needs no more than beef: 145°F (63°C) and 3 minutes of rest.",
+  "number.w2": "Fish needs 145°F (63°C), or it is done when it is opaque and flakes.",
+  "number.w3": "Fish needs 145°F (63°C), or it is done when it is opaque and flakes.",
+  "number.w4": "Fish needs 145°F (63°C), or it is done when it is opaque and flakes.",
+  "number.w5": "Raw ham is a whole cut of pork: 145°F (63°C) and 3 minutes of rest.",
+  "number.w6": "Sausage is ground meat in a skin.",
+  "number.w7": "Egg dishes need 160°F (71°C), with or without meat.",
+  "number.w8": "Egg dishes need 160°F (71°C), with or without meat.",
+  "number.w9": "Egg dishes need 160°F (71°C), with or without meat.",
+  "number.w10": "Ground, but above all a bird: 165°F (74°C).",
+  "number.w11": "Sausage from a bird follows the bird: 165°F (74°C).",
+  "number.w12": "Leftovers need 165°F (74°C), whatever is in them.",
+  "number.w13": "Stuffing touches raw juices and needs 165°F (74°C).",
+  "number.w14": "Leftovers need 165°F (74°C), also without meat.",
+  "number.w15": "Casseroles need 165°F (74°C).",
+  "now.e": "The right number was read in the thickest part while the food was on the heat.",
+  "now.m": "The number for this food has not been reached, and a later rise does not count.",
+  "now.r": "There is no number yet, or the tip was in the wrong place.",
+  "now.w1": "165°F (74°C) is reached. Pink at the bone proves nothing.",
+  "now.w2": "A whole cut is safe at 145°F (63°C) and 3 minutes of rest, rosy or not.",
+  "now.w3": "A bird needs 165°F (74°C), ground or not.",
+  "now.w4": "145°F (63°C) is for whole cuts. Ground meat needs 160°F (71°C).",
+  "now.w5": "The lowest reading decides, and the thigh is under 165°F (74°C).",
+  "now.w6": "Kofta is ground meat and needs 160°F (71°C).",
+  "now.w7": "Sausage from a bird needs 165°F (74°C).",
+  "now.w8": "Bone can be hotter or cooler than the meat around it.",
+  "now.w9": "It measured the pan, not the meat.",
+  "now.w10": "Near the crust it is hotter than in the middle.",
+  "now.w11": "The biggest one takes longest.",
+  "now.w12": "A pop-up button sits in one place only. A food thermometer checks the thickest parts.",
+  "now.w13": "The packet says the goal. Nobody has measured yet."
+ }
+}

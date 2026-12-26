@@ -1,0 +1,218 @@
+{
+ "title": "What questions take for granted",
+ "intro": "You are learning to see what a question takes for granted. This hidden part is called a presupposition.",
+ "errors": {
+  "names-what-is-asked": {
+   "means": "You chose what the question asks. That part is open, and the hidden part is not.",
+   "next": "Answer yes, then no. What stays true both times?"
+  },
+  "goes-too-far": {
+   "means": "You chose something the question does not need. It may be likely, but the question works without it.",
+   "next": "Imagine that it were false. Could one still answer?"
+  },
+  "calls-a-fair-question-loaded": {
+   "means": "Every question takes something for granted. Here the hidden point is settled.",
+   "next": "Look into the scene. Do both know it already?"
+  },
+  "lets-it-slip-in": {
+   "means": "The question sounds as if everyone knew the hidden point.",
+   "next": "Look into the scene. Who has said so, and has it been shown?"
+  }
+ },
+ "tasks": {
+  "what-stays-true": {
+   "title": "What stays true?",
+   "about": "This checks that you can find what a question takes for granted."
+  },
+  "settled-or-slipped-in": {
+   "title": "Settled or slipped in?",
+   "about": "This checks that you can judge by the scene whether the hidden point is settled."
+  },
+  "take-the-load-off": {
+   "title": "Take the load off",
+   "materials": "paper and pencil",
+   "setup": "Think of {o}. It contains the question:\n“{q}”",
+   "say": "Answer it once with something and once with nothing. What do you admit each time?\nWrite down everything it takes for granted. Compare:\n{h}\nCross out what is surely settled.\nRewrite the question so that the rest is asked and not slipped in. One way:\n“{n}”\nWrite three questions of your own for {o}. Then test each one: could somebody of any opinion answer it honestly?",
+   "watch": [
+    {
+     "see": "If your new question is dull:",
+     "means": "It may be, and you will still learn more from it.",
+     "next": "Keep the lively words for the headline."
+    },
+    {
+     "see": "If you struck out everything that is taken for granted:",
+     "means": "Then no question is left.",
+     "next": "Keep what both sides know."
+    },
+    {
+     "see": "If your new question leans the other way:",
+     "means": "It is loaded too, only on the other side.",
+     "next": "Read it to somebody who disagrees with you."
+    },
+    {
+     "see": "If your question leaves no place for “I do not know”:",
+     "means": "People then have to invent an answer.",
+     "next": "Add it as a choice."
+    }
+   ],
+   "values": {
+    "How much did you enjoy the exciting trip?": "How much did you enjoy the exciting trip?",
+    "you were on the trip, enjoyed it, and it was exciting": "You were on the trip.\nYou enjoyed it.\nThe trip was exciting.",
+    "Were you on the trip? If so, how was it for you?": "Were you on the trip? If so, how was it for you?",
+    "a school survey about the trip": "a school survey about the trip",
+    "Why do young people not read any more?": "Why do young people not read any more?",
+    "they used to read, and now they do not": "Young people used to read, and now they do not.",
+    "How much do young people read today, and how much did they read twenty years ago?": "How much do young people read today, and how much did they read twenty years ago?",
+    "an interview for the school paper": "an interview for the school paper",
+    "When will the town finally repair the dangerous crossing?": "When will the town finally repair the dangerous crossing?",
+    "the crossing is dangerous, and the town has put it off": "The crossing is dangerous.\nThe town has put off the repair.",
+    "How many accidents were there at the crossing? Is a repair planned?": "How many accidents were there at the crossing? Is a repair planned?",
+    "a letter to the town hall": "a letter to the town hall",
+    "Which of these great ideas do you like best?": "Which of these great ideas do you like best?",
+    "the ideas are great, and you like at least one": "The ideas are great.\nYou like at least one of them.",
+    "What do you think of each idea: good, bad, or not sure?": "What do you think of each idea: good, bad, or not sure?",
+    "a vote in a club": "a vote in a club"
+   }
+  },
+  "answer-what-is-behind-it": {
+   "title": "Answer what is behind it",
+   "materials": "paper and pencil, and a partner or a mirror",
+   "setup": "Somebody asks you:\n“{q}”\nNothing of the kind is true.",
+   "say": "Try “yes” and try “no”. What do you admit each time?\nSay what is hidden: the question takes for granted that {b}.\nAnswer in two short sentences: first the hidden point, then what is true. For example:\n“{a}”\nSay it again, calmly, as if it were an honest mistake. It often is.\nNow the other way round: the hidden point is true. What is an honest answer then?\nFind such a question in an interview. Did the person answer the question, or what was behind it?",
+   "watch": [
+    {
+     "see": "If you only said “No”:",
+     "means": "A bare “no” admits the hidden point.",
+     "next": "Say first what is not true."
+    },
+    {
+     "see": "If you answered with an attack:",
+     "means": "Nobody hears the answer then.",
+     "next": "Say one sentence about the matter, and none about the person."
+    },
+    {
+     "see": "If you use this way of answering to dodge a fair question:",
+     "means": "A settled point makes it only a trick.",
+     "next": "If it is true, say so."
+    },
+    {
+     "see": "If you have nothing to say on the spot:",
+     "means": "Most people need a moment.",
+     "next": "Learn this by heart: “Your question assumes something. Let us look at that first.”"
+    }
+   ],
+   "safety": "You do not have to answer a question just because somebody asks it. If somebody presses you with questions about your body, your home or secrets, or a question frightens you, you may leave, and you tell an adult you trust.",
+   "values": {
+    "Have you stopped copying your homework?": "Have you stopped copying your homework?",
+    "you copied it": "you copied it",
+    "I have never copied it. What makes you think so?": "I have never copied it. What makes you think so?",
+    "Why are you always against everything?": "Why are you always against everything?",
+    "you are against everything, always": "you are against everything, always",
+    "I was for the trip and the new rules. I am against this one plan, because it costs too much.": "I was for the trip and the new rules. I am against this one plan, because it costs too much.",
+    "Are you still afraid of the big slide?": "Are you still afraid of the big slide?",
+    "you were afraid of it": "you were afraid of it",
+    "I was never afraid of it. I just like the swings better.": "I was never afraid of it. I just like the swings better.",
+    "Who told you to say that?": "Who told you to say that?",
+    "somebody told you to": "somebody told you to",
+    "Nobody. I thought about it myself; shall I tell you my reasons?": "Nobody. I thought about it myself. Shall I tell you my reasons?"
+   }
+  }
+ },
+ "lines": {
+  "pre.i1": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i1.why": "Any date you give admits that you moved here. So the question takes it for granted.",
+  "pre.i2": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i2.why": "Both “yes” and “no” mean that it was raining. So the question takes it for granted.",
+  "pre.i3": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i3.why": "Every reason you give admits that it is closed. So the question takes it for granted.",
+  "pre.i4": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i4.why": "The word “again” stays true in both answers. So the question takes it for granted.",
+  "pre.i5": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i5.why": "The word “still” points back to an earlier time with a brother. So the question takes it for granted.",
+  "pre.i6": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i6.why": "The word “which” chooses among two, so it was one of them. So the question takes it for granted.",
+  "pre.i7": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i7.why": "Only your knowing is open, and the closing is not. So the question takes it for granted.",
+  "pre.i8": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i8.why": "Only something that exists can come to an end. So the question takes it for granted.",
+  "pre.i9": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i9.why": "Won or not, there has to be a daughter. So the question takes it for granted.",
+  "pre.i10": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i10.why": "The word “else” needs a first one, and a second one is asked about. So the question takes it for granted.",
+  "pre.i11": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i11.why": "A change needs something that was there before. So the question takes it for granted.",
+  "pre.i12": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i12.why": "Finished or not, he has begun. So the question takes it for granted.",
+  "pre.i13": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i13.why": "Any place you name admits the hiding. So the question takes it for granted.",
+  "pre.i14": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i14.why": "The word “again” points back without saying how often. So the question takes it for granted.",
+  "pre.i15": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i15.why": "Every way in admits that they got into a locked room. So the question takes it for granted.",
+  "pre.i16": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i16.why": "Noticed or not, the clock was wrong. So the question takes it for granted.",
+  "pre.i17": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i17.why": "The old one has to exist or to have existed. So the question takes it for granted.",
+  "pre.i18": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i18.why": "The word “stop” points to the pain and “after” to the rest. So the question takes it for granted.",
+  "pre.i19": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i19.why": "Any number you name admits a largest one, though the primes never end. So the question takes it for granted.",
+  "pre.i20": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i20.why": "Any reason you give admits the tenth, though people use all of their brain. So the question takes it for granted.",
+  "pre.i21": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i21.why": "Regret it or not, the boat was sold. So the question takes it for granted.",
+  "pre.i22": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i22.why": "Asking “how much more” needs a “more”. So the question takes it for granted.",
+  "pre.i23": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i23.why": "Told or not, the sister and the prize have to exist. So the question takes it for granted.",
+  "pre.i24": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i24.why": "Any length of time you give admits that you can do it. So the question takes it for granted.",
+  "pre.i25": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i25.why": "The word “besides” takes Lena for settled. So the question takes it for granted.",
+  "pre.i26": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i26.why": "Any train you name admits that one was missed. So the question takes it for granted.",
+  "pre.i27": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i27.why": "Without a red car and its owner nobody could be meant. So the question takes it for granted.",
+  "pre.i28": "What does the question presuppose, that is, take for granted? Tap one. Then tap the check mark.",
+  "pre.i28.why": "The words “as well” need something lost before. So the question takes it for granted.",
+  "slip": "Is the hidden point settled between them? Tap one. Then tap the check mark.",
+  "slip.ok": "The hidden point is settled. So the question is fair.",
+  "slip.slip": "The hidden point is not settled. So the question is loaded.",
+  "slip.r1": "Mia said herself that she has moved. So the question is fair.",
+  "slip.r2": "Boxes can mean many things, and nobody said that she is moving. So the question is loaded.",
+  "slip.r3": "Both of you saw it fall. So the question is fair.",
+  "slip.r4": "Nobody has shown that he had it or hid it. So the question is loaded.",
+  "slip.r5": "It takes for granted that you like the menu and that it is wonderful. So the question is loaded.",
+  "slip.r6": "Every view has a place, and only the new menu is taken for granted. So the question is fair.",
+  "slip.r7": "All have read that the money is missing. So the question is fair.",
+  "slip.r8": "It slips in that money is missing and that the person knew. So the question is loaded.",
+  "slip.r9": "Omar told you that he did it before. So the question is fair.",
+  "slip.r10": "Both answers admit something that nobody has said. So the question is loaded.",
+  "slip.r11": "Everyone saw the loss, and the question looks for reasons. So the question is fair.",
+  "slip.r12": "The match has not been played. So the question is loaded.",
+  "slip.r13": "This witness has not said that they saw any car. So the question is loaded.",
+  "slip.r14": "The witness brought up the car. So the question is fair.",
+  "slip.r15": "It slips in that your phone is slow and old. So the question is loaded.",
+  "slip.r16": "Both of you saw how slow the phone is. So the question is fair.",
+  "slip.r17": "The absence is on the list, and Kai can still say that the list is wrong. So the question is fair.",
+  "slip.r18": "Quiet is not the same as angry. So the question is loaded.",
+  "slip.r19": "Your friend said it. So the question is fair.",
+  "slip.r20": "Both of you know of the plan. So the question is fair.",
+  "slip.r21": "It makes a closing sound decided when nothing is. So the question is loaded.",
+  "slip.r22": "A tire can go flat without anybody doing it. So the question is loaded.",
+  "slip.r23": "The film shows that somebody did it. So the question is fair.",
+  "slip.r24": "Nobody has said that a king built the bridge. So the question is loaded.",
+  "slip.r25": "The class knows about the four planets. So the question is fair.",
+  "slip.r26": "Nobody said that they want less safe streets. So the question is loaded.",
+  "slip.r27": "The wish was said aloud. So the question is fair.",
+  "slip.r28": "The box names the country. So the question is fair.",
+  "slip.r29": "An accent does not show where somebody was born. So the question is loaded.",
+  "slip.r30": "Lin told you that she came. So the question is fair.",
+  "slip.r31": "The scene leaves only the cat and the hour. So the question is fair.",
+  "slip.r32": "The wind could have done it, and nothing shows that one of you did. So the question is loaded.",
+  "slip.r33": "One can write 0, so nothing slips in. So the question is fair.",
+  "slip.r34": "It takes for granted that each person has children. So the question is loaded.",
+  "slip.r35": "The picture settles the break, and only the way is asked. So the question is fair.",
+  "slip.r36": "Calling it sad is one reading, given out as settled. So the question is loaded."
+ }
+}

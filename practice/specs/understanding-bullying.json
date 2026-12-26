@@ -1,0 +1,782 @@
+{
+ "topic": "understanding-bullying",
+ "learner": "self",
+ "understand": {
+  "three": "bullying has three parts: it is meant to hurt, the other side has more power, and it goes on or is likely to go on",
+  "power": "power is not only size: numbers, age, being popular, running the chat, knowing a secret, staying unknown online",
+  "help_first": "the word does not decide who gets help: whoever is hurt or afraid gets help after one time too",
+  "fault": "it is never the fault of the one who is hurt, and it is not their job to stop it alone",
+  "near": "those who stand near can bring help, stay beside somebody, or feed it by laughing, watching and passing on; staying frozen out of fear is common and no crime",
+  "doer": "bullying is something a person does, not what a person is; it can stop, and the one who does it needs help with that too",
+  "both": "some people are hurt in one place and hurt others in another; both need help"
+ },
+ "can": {
+  "parts": {
+   "claim": "recognize",
+   "does": "finds which part of the definition a detail shows"
+  },
+  "act": {
+   "claim": "recognize",
+   "does": "tells what an act by somebody nearby does"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests the definition with cases that nearly fit"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "plans how somebody stops hurting others and puts it right"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "sees-only-size": {
+   "looks": "misses power that is not about strength",
+   "suggests": "may think that power means being bigger",
+   "next": "ask: who could stop this with one word, and who could not?"
+  },
+  "overlooks-the-aim": {
+   "looks": "does not see that it was done to hurt",
+   "suggests": "may take the wink or the plan for a side matter",
+   "next": "ask: what in this line shows that it was no accident?"
+  },
+  "overlooks-the-pattern": {
+   "looks": "does not see that it goes on",
+   "suggests": "may look at one moment only",
+   "next": "look for a word of time or a threat about later"
+  },
+  "takes-watching-for-help": {
+   "looks": "takes laughing, passing on or advice to be tougher for help",
+   "suggests": "may go by the friendly tone",
+   "next": "ask: what is different for the one who is hurt, after this?"
+  },
+  "thinks-telling-harms": {
+   "looks": "takes telling a grown-up for something that makes it worse",
+   "suggests": "may have heard that telling is betrayal",
+   "next": "telling to get somebody out of trouble is not the same as getting somebody into trouble"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-does-it-show",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "parts",
+    "groups": {
+     "p": "one side has more power",
+     "g": "it goes on, or is likely to",
+     "m": "it is meant to hurt"
+    },
+    "items": [
+     {
+      "t": "Four of them stand around one.",
+      "g": "p",
+      "e": {
+       "g": "sees-only-size",
+       "m": "sees-only-size"
+      }
+     },
+     {
+      "t": "He is two years older and a head taller.",
+      "g": "p",
+      "e": {
+       "g": "sees-only-size",
+       "m": "sees-only-size"
+      }
+     },
+     {
+      "t": "She runs the group chat and can throw anybody out.",
+      "g": "p",
+      "e": {
+       "g": "sees-only-size",
+       "m": "sees-only-size"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "He is new and knows nobody; they are a group of friends.",
+      "g": "p",
+      "e": {
+       "g": "sees-only-size",
+       "m": "sees-only-size"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The whole team listens to him, and nobody listens to Ravi.",
+      "g": "p",
+      "e": {
+       "g": "sees-only-size",
+       "m": "sees-only-size"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "They know a secret that she does not want told.",
+      "g": "p",
+      "e": {
+       "g": "sees-only-size",
+       "m": "sees-only-size"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "His brother is the captain and picks the players.",
+      "g": "p",
+      "e": {
+       "g": "sees-only-size",
+       "m": "sees-only-size"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "They stand on the only ramp, and he uses a wheelchair.",
+      "g": "p",
+      "e": {
+       "g": "sees-only-size",
+       "m": "sees-only-size"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "They know who he is; he does not know who writes.",
+      "g": "p",
+      "e": {
+       "g": "sees-only-size",
+       "m": "sees-only-size"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "She alone decides who may sit at the table.",
+      "g": "p",
+      "e": {
+       "g": "sees-only-size",
+       "m": "sees-only-size"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Everybody laughs with Dana; Kim stands alone.",
+      "g": "p",
+      "e": {
+       "g": "sees-only-size",
+       "m": "sees-only-size"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "It was Monday, then Wednesday, then every day.",
+      "g": "g",
+      "e": {
+       "p": "overlooks-the-pattern",
+       "m": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "They say: “See you tomorrow, same place.”",
+      "g": "g",
+      "e": {
+       "p": "overlooks-the-pattern",
+       "m": "overlooks-the-pattern"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The messages have come each evening since May.",
+      "g": "g",
+      "e": {
+       "p": "overlooks-the-pattern",
+       "m": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "It is the third time this month.",
+      "g": "g",
+      "e": {
+       "p": "overlooks-the-pattern",
+       "m": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "He writes: “This was only the beginning.”",
+      "g": "g",
+      "e": {
+       "p": "overlooks-the-pattern",
+       "m": "overlooks-the-pattern"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The post is still up, and new people see it daily.",
+      "g": "g",
+      "e": {
+       "p": "overlooks-the-pattern",
+       "m": "overlooks-the-pattern"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Every gym lesson it starts over.",
+      "g": "g",
+      "e": {
+       "p": "overlooks-the-pattern",
+       "m": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "She changed her way home twice, and they were there again.",
+      "g": "g",
+      "e": {
+       "p": "overlooks-the-pattern",
+       "m": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "Last year it was the same two.",
+      "g": "g",
+      "e": {
+       "p": "overlooks-the-pattern",
+       "m": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "The nickname began in the fall and is still used in spring.",
+      "g": "g",
+      "e": {
+       "p": "overlooks-the-pattern",
+       "m": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "They tell him: “Every Friday from now on.”",
+      "g": "g",
+      "e": {
+       "p": "overlooks-the-pattern",
+       "m": "overlooks-the-pattern"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "They looked to see if she would cry.",
+      "g": "m",
+      "e": {
+       "p": "overlooks-the-aim",
+       "g": "overlooks-the-aim"
+      }
+     },
+     {
+      "t": "They whispered: “Watch his face when he sees it.”",
+      "g": "m",
+      "e": {
+       "p": "overlooks-the-aim",
+       "g": "overlooks-the-aim"
+      }
+     },
+     {
+      "t": "They planned it in a chat the night before.",
+      "g": "m",
+      "e": {
+       "p": "overlooks-the-aim",
+       "g": "overlooks-the-aim"
+      }
+     },
+     {
+      "t": "She says: “I wanted him to feel small.”",
+      "g": "m",
+      "e": {
+       "p": "overlooks-the-aim",
+       "g": "overlooks-the-aim"
+      }
+     },
+     {
+      "t": "They checked that no teacher was near, then pushed.",
+      "g": "m",
+      "e": {
+       "p": "overlooks-the-aim",
+       "g": "overlooks-the-aim"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "He picked the one word that he knew would hurt her.",
+      "g": "m",
+      "e": {
+       "p": "overlooks-the-aim",
+       "g": "overlooks-the-aim"
+      }
+     },
+     {
+      "t": "They spread the story, knowing that it was false.",
+      "g": "m",
+      "e": {
+       "p": "overlooks-the-aim",
+       "g": "overlooks-the-aim"
+      }
+     },
+     {
+      "t": "They passed the picture round to make him look silly.",
+      "g": "m",
+      "e": {
+       "p": "overlooks-the-aim",
+       "g": "overlooks-the-aim"
+      }
+     },
+     {
+      "t": "She knocked the tray down and took a bow.",
+      "g": "m",
+      "e": {
+       "p": "overlooks-the-aim",
+       "g": "overlooks-the-aim"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "He hid the glasses and watched her search for them.",
+      "g": "m",
+      "e": {
+       "p": "overlooks-the-aim",
+       "g": "overlooks-the-aim"
+      }
+     },
+     {
+      "t": "They agreed to act as if she were not there.",
+      "g": "m",
+      "e": {
+       "p": "overlooks-the-aim",
+       "g": "overlooks-the-aim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-do",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "act",
+    "groups": {
+     "h": "brings help",
+     "b": "leaves them less alone",
+     "f": "feeds it"
+    },
+    "items": [
+     {
+      "t": "Omar tells the counselor what he saw.",
+      "g": "h",
+      "e": {
+       "f": "thinks-telling-harms"
+      }
+     },
+     {
+      "t": "Lin shows the messages, with dates, to her aunt.",
+      "g": "h",
+      "e": {
+       "f": "thinks-telling-harms"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Ana tells a second teacher, since the first did nothing.",
+      "g": "h",
+      "e": {
+       "f": "thinks-telling-harms"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Kofi writes an email to the principal.",
+      "g": "h",
+      "e": {
+       "f": "thinks-telling-harms"
+      }
+     },
+     {
+      "t": "Priya fills in the school’s report form without a name.",
+      "g": "h",
+      "e": {
+       "f": "thinks-telling-harms"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Bea tells her coach, though Mia begged her not to.",
+      "g": "h",
+      "e": {
+       "f": "thinks-telling-harms"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Nils asks the bus driver to look at the back seats.",
+      "g": "h",
+      "e": {
+       "f": "thinks-telling-harms"
+      }
+     },
+     {
+      "t": "Jo, who joined in before, tells the counselor about it.",
+      "g": "h",
+      "e": {
+       "f": "thinks-telling-harms"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A cruel post is going round, and Eva shows it to the teacher.",
+      "g": "h",
+      "e": {
+       "f": "thinks-telling-harms"
+      }
+     },
+     {
+      "t": "Tom calls his mother and says what happened at the pool.",
+      "g": "h",
+      "e": {
+       "f": "thinks-telling-harms"
+      }
+     },
+     {
+      "t": "Kim says that she cannot go on, and Sam texts 988 together with her.",
+      "g": "h",
+      "e": {
+       "f": "thinks-telling-harms"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Kim says: “Come and sit with us.”",
+      "g": "b"
+     },
+     {
+      "t": "Raj gets a message: “That was mean, I am on your side.”",
+      "g": "b"
+     },
+     {
+      "t": "Zoe walks to class beside the boy they mock.",
+      "g": "b"
+     },
+     {
+      "t": "Ben saves her a seat every day.",
+      "g": "b"
+     },
+     {
+      "t": "Ines asks: “Do you want company at lunch?”",
+      "g": "b"
+     },
+     {
+      "t": "After others mocked Leo, Tom picks him first.",
+      "g": "b"
+     },
+     {
+      "t": "Lin says afterward: “You did not deserve that.”",
+      "g": "b"
+     },
+     {
+      "t": "Omar stays beside her until the bus comes.",
+      "g": "b"
+     },
+     {
+      "t": "Mei invites him to the film night.",
+      "g": "b"
+     },
+     {
+      "t": "Kofi learns to say her name right after others mocked it.",
+      "g": "b",
+      "w": "w7"
+     },
+     {
+      "t": "Ana asks: “What would help you now?”",
+      "g": "b"
+     },
+     {
+      "t": "Leo laughs along, so that nobody turns on him.",
+      "g": "f",
+      "e": {
+       "h": "takes-watching-for-help",
+       "b": "takes-watching-for-help"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Mia puts a heart under the cruel post.",
+      "g": "f",
+      "e": {
+       "h": "takes-watching-for-help",
+       "b": "takes-watching-for-help"
+      }
+     },
+     {
+      "t": "Ben sends it to one friend, only to show how bad it is.",
+      "g": "f",
+      "e": {
+       "h": "takes-watching-for-help",
+       "b": "takes-watching-for-help"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Tom films it and posts it.",
+      "g": "f",
+      "e": {
+       "h": "takes-watching-for-help",
+       "b": "takes-watching-for-help"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“Do not take it so hard,” says Zoe to him.",
+      "g": "f",
+      "e": {
+       "h": "takes-watching-for-help",
+       "b": "takes-watching-for-help"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Raj asks her: “What did you do to them?”",
+      "g": "f",
+      "e": {
+       "h": "takes-watching-for-help",
+       "b": "takes-watching-for-help"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Kim starts a page that mocks the one who began it.",
+      "g": "f",
+      "e": {
+       "h": "takes-watching-for-help",
+       "b": "takes-watching-for-help"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Omar passes the rumor on with: “I only heard it.”",
+      "g": "f",
+      "e": {
+       "h": "takes-watching-for-help",
+       "b": "takes-watching-for-help"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Ines votes in the poll for the worst hair.",
+      "g": "f",
+      "e": {
+       "h": "takes-watching-for-help",
+       "b": "takes-watching-for-help"
+      }
+     },
+     {
+      "t": "Nils moves his chair away with the others.",
+      "g": "f",
+      "e": {
+       "h": "takes-watching-for-help",
+       "b": "takes-watching-for-help"
+      }
+     },
+     {
+      "t": "Eva holds the door shut for them.",
+      "g": "f",
+      "e": {
+       "h": "takes-watching-for-help",
+       "b": "takes-watching-for-help"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-word-fit",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "Once, a boy much older than Ana holds her against a wall and says: next time it will be worse.",
+      "fit": "all three parts: power, meant to hurt, and likely to go on, though it happened once"
+     },
+     {
+      "case": "Raj and Tom are equally strong and equally liked. They insult each other every day.",
+      "fit": "it goes on and is meant to hurt, but no side has more power: a hard quarrel; both need help to end it"
+     },
+     {
+      "case": "Friends call Leo “Turtle.” They think he likes it. He hates it and has never said so.",
+      "fit": "it goes on; they do not mean to hurt; once they know and go on, it changes; Leo may tell them or have somebody tell them"
+     },
+     {
+      "case": "One afternoon somebody posts a cruel lie about Mei. She never finds out who.",
+      "fit": "one post, but it stays up and spreads; the hidden writer has more power; meant to hurt"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "invented case: {case} | write three questions: meant to hurt? more power on one side? does it go on, or is it likely to?",
+   "ask": "answer each question with a word from the case | then decide: does the word bullying fit? which part is missing or hidden? | one careful answer: {fit} | now the question that matters more: does somebody here need help? | yes, in every one of the four cases: the word is for understanding; help does not wait for it | with a partner: one argues that it fits, the other that it does not",
+   "watch": [
+    {
+     "see": "you answer each question with something from the case",
+     "means": "you use the definition as a tool",
+     "next": "next, change one detail so that your answer flips"
+    },
+    {
+     "see": "you decided by how angry the case made you",
+     "means": "that is natural, and it shows that something is wrong",
+     "next": "next, go back to the three questions; both can be true: not bullying, and still not all right"
+    },
+    {
+     "see": "you think that without the word nobody will help",
+     "means": "some people do act that way",
+     "next": "next, say what happened and what it does to you; that is enough"
+    },
+    {
+     "see": "your answer differs from the one given",
+     "means": "cases near the edge can be read in two ways",
+     "next": "next, check which detail you read differently"
+    },
+    {
+     "see": "you know this from your own life",
+     "means": "you are not in an exercise any more; it is not your fault",
+     "next": "write down what, when, where and who saw it, or keep the messages | tell a grown-up you trust today; if the first does not help, tell the next, until somebody does | somebody hurts you: Childhelp 1-800-422-4453, call day or night, or text GO; it all gets too much or you think of hurting yourself: call or text 988 in the US, day or night; danger now: 911; you can do each of these yourself"
+    }
+   ],
+   "safety": "invented cases only; you need not think of anything from your own life | nobody has to talk to the one who bullies in order to make it stop"
+  },
+  {
+   "id": "how-it-stops-from-the-other-side",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Dana has mocked how a boy in her class speaks, for weeks, and the others laugh.",
+      "trap": "“It was only a joke, and he is so sensitive.”"
+     },
+     {
+      "who": "Kai keeps a younger boy off the soccer field every break.",
+      "trap": "“Sorry, but he is really annoying.”"
+     },
+     {
+      "who": "Lou has sent cruel messages, and is being bullied by an older cousin at the same time.",
+      "trap": "“I did it because somebody does it to me.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person wants to stop: {who} | a first try at saying sorry: {trap}",
+   "ask": "find what is wrong with the first try: whom does it blame? | plan four steps for this person: stop today; say what I did, without but; put right what can be put right; get a grown-up who helps me to keep to it | write the sentence that names the act, two lines at most | then check: does it ask to be forgiven? the other person owes nothing, may want no contact, and may never answer | a letter goes through a grown-up or stays in the drawer if the other person does not want one | argue the other side: why should somebody help the one who bullied? one answer: because then it stops",
+   "watch": [
+    {
+     "see": "your sentence names the act and stops there",
+     "means": "that is the hard part",
+     "next": "next, add what this person will do differently on Monday"
+    },
+    {
+     "see": "you wrote but, if or maybe",
+     "means": "the sentence slips away from the act",
+     "next": "next, cut everything from that word on and read it again"
+    },
+    {
+     "see": "you wrote: “I am a terrible person”",
+     "means": "then the other one has to comfort",
+     "next": "next, change what I am into what I did"
+    },
+    {
+     "see": "you found a reason, such as being hurt too",
+     "means": "a reason can be true and still be no excuse",
+     "next": "next, plan help for that as well: this person needs a grown-up for it"
+    },
+    {
+     "see": "you have done something like this",
+     "means": "many people have, and you can stop",
+     "next": "stop today; tell a grown-up you trust what happened and ask for help with putting it right; what you did is not all that you are"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented people | do not send anything to a real person from this card"
+  }
+ ],
+ "left_out": {
+  "kinds of bullying and first steps": "bullying-awareness has the games for them",
+  "acting out the bullying": "nobody plays the one who hurts or the one who is hurt",
+  "whether it happens to you": "never asked; the help stands on the card and the page"
+ },
+ "sources": [
+  "https://www.cdc.gov/youth-violence/about/about-bullying.html",
+  "https://www.nemours.org/kidshealth/teens/articles/bullies.html",
+  "https://www.childhelphotline.org/",
+  "https://988lifeline.org/faq/",
+  "https://www.stopbullying.gov/resources/teens (page refused the fetch; not read)",
+  "https://greatergood.berkeley.edu/article/item/playground_heroes (summary only: about 57 percent of the times peers stepped in, it stopped within seconds)"
+ ],
+ "lines": {
+  "parts": "a detail from an invented report. which part of the word bullying does it show best?",
+  "parts.p": "more people, more say, more knowledge or a better place: that is power",
+  "parts.w1": "more people, more say, more knowledge or a better place: that is power | she decides who may be there; that is power without any strength",
+  "parts.w2": "more people, more say, more knowledge or a better place: that is power | numbers and friends on one side only",
+  "parts.w3": "more people, more say, more knowledge or a better place: that is power | being listened to is power",
+  "parts.w4": "more people, more say, more knowledge or a better place: that is power | who holds a secret can press",
+  "parts.w5": "more people, more say, more knowledge or a better place: that is power | he can use somebody else’s say",
+  "parts.w6": "more people, more say, more knowledge or a better place: that is power | they can block his way, and he cannot block theirs",
+  "parts.w7": "more people, more say, more knowledge or a better place: that is power | hiding online is power too",
+  "parts.w8": "more people, more say, more knowledge or a better place: that is power | a say over the others is power",
+  "parts.w9": "more people, more say, more knowledge or a better place: that is power | being popular is power",
+  "parts.g": "a time word or a threat about later shows a pattern",
+  "parts.w10": "a time word or a threat about later shows a pattern | a threat about tomorrow: it is likely to go on",
+  "parts.w11": "a time word or a threat about later shows a pattern | it has happened once, but more is announced",
+  "parts.w12": "a time word or a threat about later shows a pattern | one post can hurt again each day",
+  "parts.w13": "a time word or a threat about later shows a pattern | it has only begun, but a pattern is announced",
+  "parts.m": "they knew that it would hurt, and did it for that",
+  "parts.w14": "they knew that it would hurt, and did it for that | who hides it knows that it is not all right",
+  "parts.w15": "they knew that it would hurt, and did it for that | a bow does not go with an accident",
+  "act": "somebody is being bullied. what does this act by a person nearby do?",
+  "act.h": "somebody who can stop it now knows",
+  "act.w1": "somebody who can stop it now knows | dates and messages help a grown-up to act",
+  "act.w2": "somebody who can stop it now knows | going on until somebody acts is right",
+  "act.w3": "somebody who can stop it now knows | where a school has such a form, it is a real way to report",
+  "act.w4": "somebody who can stop it now knows | a report is right even if somebody asked for silence; Bea can say it to Mia openly",
+  "act.w5": "somebody who can stop it now knows | whoever took part can still bring help",
+  "act.w6": "somebody who can stop it now knows | 988 is for that, by call or text, day or night; a grown-up should know too",
+  "act.b": "it does not end the bullying, but somebody is there; a grown-up should hear about it as well",
+  "act.w7": "it does not end the bullying, but somebody is there; a grown-up should hear about it as well | a small act that says: you count",
+  "act.f": "the one who is hurt stands more alone after this, and the others feel backed",
+  "act.w8": "the one who is hurt stands more alone after this, and the others feel backed | the fear is easy to understand; the laughing still hurts",
+  "act.w9": "the one who is hurt stands more alone after this, and the others feel backed | each time it is passed on, it hurts again; show it to a grown-up instead",
+  "act.w10": "the one who is hurt stands more alone after this, and the others feel backed | more people watch, and it stays online",
+  "act.w11": "the one who is hurt stands more alone after this, and the others feel backed | it makes the hurt his problem",
+  "act.w12": "the one who is hurt stands more alone after this, and the others feel backed | it looks for the fault in the wrong person",
+  "act.w13": "the one who is hurt stands more alone after this, and the others feel backed | now two people are hurt, and it grows",
+  "act.w14": "the one who is hurt stands more alone after this, and the others feel backed | a rumor lives from being passed on"
+ }
+}

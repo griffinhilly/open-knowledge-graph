@@ -17,63 +17,76 @@ status: draft
 # Author's Purpose: Why Stories Are Told
 
 ## Core Idea
-Author's purpose is the reason an author writes a particular story—to entertain, explore a theme, critique society, preserve a cultural memory, examine psychology, etc. Understanding purpose means asking: Why did the author choose to tell this story, with these characters, in this way? What do they seem to want readers to think or feel?
+The author’s purpose is what a text sets out to do, such as make you laugh or warn you. It may also honor somebody, puzzle you or move you to act. You work it out from what gets space, what is left out and how it ends. Keep apart what the author said, what the text does and what you felt. A story can have several purposes at once.
 
 ## How It's Best Learned
-Select a story and consider: What might the author be trying to accomplish? What does the author seem to care about based on what's emphasized? Who is the intended audience? What effect does the author seem to be aiming for?
+You can do this alone or with any partner.
+
+1. Say in one sentence what the text is about. This is the topic.
+2. Now say what it does: “… in order to …”
+3. Look for signs. What gets much space? Who comes off well? What is missing? How does it end?
+4. Test it. Could the same topic serve another purpose? What would have to change?
+5. If there is a preface or an interview, read it now, not before.
+6. Compare. Does the text do what the author says?
+
+If you are stuck, write down whom the text speaks to. What is that person to do, think or feel afterward?
 
 ## Common Misconceptions
-- Thinking purpose is always obvious or stated; readers must infer it from choices the author made.
-- Confusing author's intention with your personal interpretation; while meanings vary, authors do have intentions.
-- Assuming purpose must be serious; authors write for entertainment, to play with language, and for many purposes.
+- Topic and purpose are not the same. A text about a bridge can say goodbye, warn or joke.
+- You think: “I laughed, so it was meant to be funny.” Perhaps, but look for a sign.
+- A character’s aim is not the author’s. The hero wants revenge, and the book may show what revenge costs.
+- “A purpose must be serious.” It need not be, for nonsense is a purpose too.
+- You think the author’s word settles everything. Authors joke, forget and change their minds.
 
 ## Questions
 
 ```yaml
-- question: An author writes a historical novel set during a war where the protagonist is a spy gathering intelligence. The story emphasizes the emotional toll of deception and the moral complexity of wartime choices. What purpose does this author most likely have?
+- question: "“They worked fourteen hours a day. The owner’s house had forty windows. You may count them.” What is the purpose of this text?"
   type: multiple-choice
   options:
-  - To entertain readers with exciting spy action and plot twists
-  - To explore the psychological and moral dimensions of a character in conflict, not just to provide excitement
-  - To teach readers historical facts about the war
-  - To prove that wars are always unjustified
+  - "To describe one very beautiful house"
+  - "To make you angry at an injustice"
+  - "To explain how such factories work"
+  - "To teach you how to count windows"
   answer: 1
-  explanation: The author's emphasis on emotional toll and moral complexity suggests the purpose is exploring character psychology and ethical questions, not just entertainment through action. Purpose can be inferred from what the author chooses to emphasize.
+  explanation: "The long hours stand beside the many windows. How the factory works is not said."
 
-- question: A children's author writes picture books where animals face challenges and learn lessons through experience. Each story shows a character making mistakes, feeling sad or frustrated, and eventually finding a solution. What purpose might this author have?
+- question: "Which sentence states an author’s purpose?"
   type: multiple-choice
   options:
-  - To entertain children with silly animal characters
-  - To help children understand that mistakes and difficult feelings are part of learning and growth
-  - To teach children facts about animal behavior
-  - To show that adults always know better than children
+  - "The hero wants to save his village."
+  - "I wrote it to save the old names."
+  - "I cried at the end of chapter nine."
+  - "It is about a village by the sea."
   answer: 1
-  explanation: The pattern of mistakes leading to growth suggests the author's purpose includes helping children process emotions and understand resilience. This is a broader purpose than just entertainment, though entertainment is part of it.
+  explanation: "The one who wrote says “I wrote it to”. The others are a character’s aim, a reader’s response and the topic."
 
-- question: 'True or False: An author''s purpose can be inferred from the choices they make about what to include, emphasize, or omit in a story.'
-  type: true-false
-  answer: true
-  explanation: Authors' purposes are revealed through their narrative choices—what events matter, which characters' perspectives are shown, what themes repeat, what is treated seriously versus humorously. Readers must infer purpose from these choices.
-
-- question: 'True or False: The author''s stated purpose is always the only valid interpretation of why they wrote a story.'
+- question: "If a character wants revenge, the author wants to praise revenge."
   type: true-false
   answer: false
-  explanation: While authors have intentions, stories often contain meanings and purposes that go beyond what authors consciously intended or stated. Readers may discover purposes the author didn't explicitly claim. Both author intention and reader interpretation are valid.
+  explanation: "A character’s aim is part of the story. The book may show what revenge costs."
 
-- question: Imagine an author writes a short story about a character who works hard their entire life but never achieves their biggest dream, and the story ends with them finding unexpected meaning in small, everyday moments. What might be this author's purpose? What evidence from the plot supports this inference?
+- question: "You felt sad while reading. That alone proves that the author wanted to make you sad."
+  type: true-false
+  answer: false
+  explanation: "It may be so, but you need a sign in the text. The sadness could come from your own memory."
+
+- question: "“On Friday the old bridge goes. Come and walk over it once more.” What is the topic, what is the purpose, and which words show it?"
   type: short-answer
-  answer: 'The author''s purpose seems to be exploring ideas about success, ambition, and meaning in life. The author might be questioning whether our society''s definition of success (achieving big dreams) is the only source of fulfillment, and suggesting that meaning can be found in smaller, overlooked moments. Evidence: the author chose to show a character who ''fails'' at their obvious goal but finds value anyway, suggesting the author wants readers to reconsider what counts as a meaningful life.'
-  explanation: This tests whether students can infer purpose from narrative structure and emphasis. Students should recognize that purpose emerges from what events the author includes and what they seem to value (hard work, seeking meaning, finding peace without external achievement).
+  answer: "The topic is a bridge that is taken down. The purpose is to say goodbye together, shown by “come” and “once more”."
+  explanation: "The same topic could serve a protest. Then it would say: “Do not let them do it.”"
 ```
 
 ## Explainer
 
-An author's purpose is the 'why' behind a story. It's not always obvious or directly stated, but it's always there in the choices an author makes. Every story is written for reasons: to entertain, to explore an idea, to express emotion, to challenge thinking, to preserve a story worth remembering. Sometimes an author has multiple purposes layered together.
+Here are three texts about the same bridge. “On Friday it goes. Come and walk over it once more.” “Sign here, before one of them falls.” “The mayor opened the bridge, then his umbrella, then his mouth. Only the umbrella worked.” There is one topic and there are three purposes: a goodbye, a call to act and a joke.
 
-Understanding purpose requires inference and attention to emphasis. If an author devotes significant page space and emotional weight to a character's internal struggle, the purpose likely involves exploring psychology or emotion. If an author repeatedly shows systems or rules causing harm, the purpose might be social critique. If an author plays with language and structure in unusual ways, the purpose might be artistic experimentation or questioning how stories are told.
+The author’s purpose means what a text sets out to do with its reader. School lists often say: to inform, to persuade or to entertain. Many texts do more than one.
 
-Purpose is not the same as plot. The plot might be "a hero defeats a villain," but the author's purpose could be exploring what makes someone become a villain, or showing how violence affects even the victor, or entertaining readers with a thrilling battle. The same plot can serve very different purposes depending on what the author emphasizes and explores.
+Try one example: “They worked fourteen hours a day, the smallest under the machines, because they fitted there. The owner’s house had forty windows. You may count them.”
 
-An important distinction: author's purpose and reader's interpretation are not the same thing, but they're related. An author writes a story with certain intentions and purposes, and readers interact with it, often discovering meanings the author didn't consciously intend. Both are valid. A reader might find themes and purposes in a story that go beyond what the author explicitly intended, and that's part of the richness of literature. Your job as a reader is to ask: What does this author seem to care about? Why might they have chosen these characters, this conflict, this ending? What are they trying to explore or express?
+First, name the topic: a factory. Next, see what gets space: the hours, the smallest and the windows. What the factory makes is left out. It ends with an order to the reader. So it seems to want to make you angry at an injustice. Say “seems”, for nobody can look into a head.
 
-Understanding author's purpose deepens your reading because it shifts you from passive consumption ("what happens next?") to active interpretation ("why did the author choose to show this?"). It connects you to the author's voice and intentions, even when you disagree with them. Some of the most meaningful reading experiences come from understanding what an author was trying to do, even if you ultimately rejected their purpose or found different meaning in the work.
+Sometimes the author tells you. L. Frank Baum wrote that “The Wonderful Wizard of Oz” was written “solely to please children of today”. Sometimes the author plays. Mark Twain warns that anybody who looks for a plot in “Huckleberry Finn” will be shot.
+
+A book may hold more than the author planned. Then say “I found”, not “The author wanted”. Scholars argue about how much the author’s plan should count, and you will meet both views.

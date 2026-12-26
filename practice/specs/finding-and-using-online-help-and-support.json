@@ -1,0 +1,790 @@
+{
+ "topic": "finding-and-using-online-help-and-support",
+ "learner": "self",
+ "understand": {
+  "source": "three kinds of pages: the maker’s own help, advice by others that you must check, and traps that look like help",
+  "query": "a good search has the exact message, the name of the program, the system",
+  "fit": "an answer fits if program, version, system and fault are the same as yours",
+  "safe": "before you follow a tip: do I understand it, can I undo it, whose device is it?",
+  "ask": "a good question tells what you wanted, did, expected and got; writing it often solves it"
+ },
+ "can": {
+  "page": {
+   "claim": "recognize",
+   "does": "sorts search results into maker, advice and trap"
+  },
+  "search": {
+   "claim": "transfer",
+   "does": "chooses search words and checks whether an answer fits"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "writes a question that others can answer"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "judges a tip before following it"
+  }
+ },
+ "errors": {
+  "takes-the-logo-for-the-maker": {
+   "looks": "trusts logo and color",
+   "suggests": "they are easily copied",
+   "next": "read the address from the right: which name stands before the ending?"
+  },
+  "throws-out-good-advice": {
+   "looks": "throws out all that is not from the maker",
+   "suggests": "after so many warnings",
+   "next": "advice may be good: check it"
+  },
+  "first-is-best": {
+   "looks": "takes the first result",
+   "suggests": "it stands on top",
+   "next": "look at the address, and for the word Sponsored"
+  },
+  "searches-too-wide": {
+   "looks": "searches with words that fit a thousand faults",
+   "suggests": "one writes as one feels",
+   "next": "add the exact message"
+  },
+  "does-not-check-the-fit": {
+   "looks": "follows an answer to another case",
+   "suggests": "the title sounded right",
+   "next": "compare version, system and message"
+  },
+  "follows-blindly": {
+   "looks": "does what stands there without understanding it",
+   "suggests": "it helped somebody",
+   "next": "ask: what does this step do, can I undo it?"
+  },
+  "puts-private-things-in": {
+   "looks": "puts private things into the search or the question",
+   "suggests": "it belongs to the case, one thinks",
+   "next": "ask: does the fault depend on my name?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-page",
+   "can": "page",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "page",
+    "groups": {
+     "m": "the maker’s own help",
+     "a": "advice: check it",
+     "f": "a trap"
+    },
+    "items": [
+     {
+      "t": "help.paintly.example: “Layers do not show”",
+      "g": "m",
+      "e": {
+       "a": "takes-the-logo-for-the-maker",
+       "f": "throws-out-good-advice"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The menu Help in the program itself, then “Search”",
+      "g": "m",
+      "e": {
+       "a": "takes-the-logo-for-the-maker",
+       "f": "throws-out-good-advice"
+      }
+     },
+     {
+      "t": "paintly.example/support, typed by yourself",
+      "g": "m",
+      "e": {
+       "a": "takes-the-logo-for-the-maker",
+       "f": "throws-out-good-advice"
+      }
+     },
+     {
+      "t": "The printed booklet from the box of the program",
+      "g": "m",
+      "e": {
+       "a": "takes-the-logo-for-the-maker",
+       "f": "throws-out-good-advice"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "paintly.example/community: an answer marked “Paintly staff”",
+      "g": "m",
+      "e": {
+       "a": "takes-the-logo-for-the-maker",
+       "f": "throws-out-good-advice"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The maker’s status page: status.paintly.example, “All systems run”",
+      "g": "m",
+      "e": {
+       "a": "takes-the-logo-for-the-maker",
+       "f": "throws-out-good-advice"
+      }
+     },
+     {
+      "t": "A tip that appears when you rest the pointer on a button in Paintly",
+      "g": "m",
+      "e": {
+       "a": "takes-the-logo-for-the-maker",
+       "f": "throws-out-good-advice"
+      }
+     },
+     {
+      "t": "paintly.example/release-notes: what is new in version 8",
+      "g": "m",
+      "e": {
+       "a": "takes-the-logo-for-the-maker",
+       "f": "throws-out-good-advice"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A forum for drawing: “Had the same in version 7, this helped me”, 41 thanks",
+      "g": "a",
+      "e": {
+       "m": "first-is-best",
+       "f": "throws-out-good-advice"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A video by an art teacher: “Paintly for beginners”",
+      "g": "a",
+      "e": {
+       "m": "first-is-best",
+       "f": "throws-out-good-advice"
+      }
+     },
+     {
+      "t": "A blog from 2016: “My ten best Paintly tricks”",
+      "g": "a",
+      "e": {
+       "m": "first-is-best",
+       "f": "throws-out-good-advice"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Your aunt, who has worked with it for years",
+      "g": "a",
+      "e": {
+       "m": "first-is-best",
+       "f": "throws-out-good-advice"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The library’s sheet: “First steps in Paintly”",
+      "g": "a",
+      "e": {
+       "m": "first-is-best",
+       "f": "throws-out-good-advice"
+      }
+     },
+     {
+      "t": "An answer by an AI helper: “Go to Menu, Layers, Repair”",
+      "g": "a",
+      "e": {
+       "m": "first-is-best",
+       "f": "throws-out-good-advice"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "An encyclopedia page about Paintly",
+      "g": "a",
+      "e": {
+       "m": "first-is-best",
+       "f": "throws-out-good-advice"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A question in a forum with two answers that contradict each other",
+      "g": "a",
+      "e": {
+       "m": "first-is-best",
+       "f": "throws-out-good-advice"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“Sponsored: Paintly Support 24/7, call 1-800-...”, address: paintly-help-line.example",
+      "g": "f",
+      "e": {
+       "m": "takes-the-logo-for-the-maker",
+       "a": "first-is-best"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "paintly.example.fix-now.example: “Log in to repair your pictures”",
+      "g": "f",
+      "e": {
+       "m": "takes-the-logo-for-the-maker",
+       "a": "first-is-best"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A window jumps up: “Paintly has found 14 viruses. Press OK.”",
+      "g": "f",
+      "e": {
+       "m": "takes-the-logo-for-the-maker",
+       "a": "first-is-best"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A forum answer: “Write me privately, I will repair it, 20 dollars in gift cards”",
+      "g": "f",
+      "e": {
+       "m": "takes-the-logo-for-the-maker",
+       "a": "first-is-best"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A page: “To prove you are human, press the Windows key and R, paste, Enter”",
+      "g": "f",
+      "e": {
+       "m": "takes-the-logo-for-the-maker",
+       "a": "first-is-best"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A call: “This is Paintly. We saw your error. Give me access to your screen.”",
+      "g": "f",
+      "e": {
+       "m": "takes-the-logo-for-the-maker",
+       "a": "first-is-best"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "palntly.example with the logo of Paintly: “Download the repair tool”",
+      "g": "f",
+      "e": {
+       "m": "takes-the-logo-for-the-maker",
+       "a": "first-is-best"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "An email: “Your Paintly account closes today. Password here, please.”",
+      "g": "f",
+      "e": {
+       "m": "takes-the-logo-for-the-maker",
+       "a": "first-is-best"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "docs.paintly.example: the manual for version 8, page by page",
+      "g": "m",
+      "e": {
+       "a": "takes-the-logo-for-the-maker",
+       "f": "throws-out-good-advice"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "The window “About” in Paintly, with the version and the maker’s address",
+      "g": "m",
+      "e": {
+       "a": "takes-the-logo-for-the-maker",
+       "f": "throws-out-good-advice"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "A page by an art class: “How we solved it”",
+      "g": "a",
+      "e": {
+       "m": "first-is-best",
+       "f": "throws-out-good-advice"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "A library book: “Paintly step by step”, for version 6",
+      "g": "a",
+      "e": {
+       "m": "first-is-best",
+       "f": "throws-out-good-advice"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "A page: “Install our remote control, then we will look at your Paintly together.”",
+      "g": "f",
+      "e": {
+       "m": "takes-the-logo-for-the-maker",
+       "a": "first-is-best"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "A message from “Paintly Team”: “You won a free year! Send us the code we just texted you.”",
+      "g": "f",
+      "e": {
+       "m": "takes-the-logo-for-the-maker",
+       "a": "first-is-best"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "search-and-fit",
+   "can": "search",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Paintly 8 on Windows 11 shows: “Error 212: brush file missing”.",
+      "a": "Paintly 8 “Error 212: brush file missing”",
+      "no": {
+       "drawing program broken what now": "searches-too-wide",
+       "why do I always have such bad luck with computers": "searches-too-wide"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The message says: “Cannot open C:\\Users\\Mara-Lind\\cat.pnt”.",
+      "a": "the part with the name",
+      "no": {
+       "the words “Cannot open”": "searches-too-wide",
+       "the name of the program": "searches-too-wide"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "No results for the whole message in quotation marks.",
+      "a": "without the marks, or only its core",
+      "no": {
+       "the same search again": "searches-too-wide",
+       "the first advertisement": "first-is-best"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A fix for “Paintly 5 on Mac”. You have Paintly 8 on Windows.",
+      "a": "an idea at best; look for your version",
+      "no": {
+       "it is the solution, Paintly is Paintly": "does-not-check-the-fit",
+       "a proof that yours cannot be repaired": "does-not-check-the-fit"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two pages: one from 2015 with 900 thanks, one from last month with 12. The program changed much in 2022.",
+      "a": "the one from last month",
+      "no": {
+       "the one with 900 thanks": "first-is-best",
+       "neither, both are by strangers": "throws-out-good-advice"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A tip: “Delete the folder System.” It has 30 thanks.",
+      "a": "what is in it, and can I undo it?",
+      "no": {
+       "whether 30 thanks are enough": "first-is-best",
+       "how fast it goes": "follows-blindly"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A tip: “Menu View, then Show brushes.”",
+      "a": "it only shows something and can be undone",
+      "no": {
+       "it stands in a forum": "first-is-best",
+       "it is short": "follows-blindly"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A line to paste into a black window for commands. You do not understand it.",
+      "a": "do not paste it",
+      "no": {
+       "paste it, it is only text": "follows-blindly",
+       "paste it twice, to be sure": "follows-blindly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "An AI helper gives five steps. Step two names a menu that does not exist in your program.",
+      "a": "the answer may be made up or for another version",
+      "no": {
+       "your program is damaged": "follows-blindly",
+       "you must install the menu": "follows-blindly"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You write in a forum: “Paintly does not work. Help!”",
+      "a": "a question: what exactly?",
+      "no": {
+       "the solution": "searches-too-wide",
+       "your password": "puts-private-things-in"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Your screenshot for a forum shows the fault, and at the edge your mail and your name.",
+      "a": "cut it down to the fault",
+      "no": {
+       "send it as it is, the more the better": "puts-private-things-in",
+       "add your address, so that they can write": "puts-private-things-in"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "While you write down what you did, step by step, you notice: “I never pressed Save.”",
+      "a": "the writing itself",
+      "no": {
+       "the forum": "first-is-best",
+       "chance, it had nothing to do with it": "throws-out-good-advice"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Your account is locked. A forum says: “Tell me your user name, I know someone there.”",
+      "a": "the maker’s support",
+      "no": {
+       "the kind person": "follows-blindly",
+       "anybody with 900 thanks": "first-is-best"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You look for the phone number of a maker. The search shows a number in an advertisement.",
+      "a": "at the maker’s own address or in the papers",
+      "no": {
+       "in the advertisement, they paid for it": "first-is-best",
+       "in the comments below a video": "first-is-best"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Someone from “support” wants to be paid with gift cards.",
+      "a": "it is a cheat",
+      "no": {
+       "it is a modern way to pay": "follows-blindly",
+       "the repair is a present": "follows-blindly"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The help page says: “Settings, Brushes, Reset.” Your program is in Spanish.",
+      "a": "look for the same symbols and order",
+      "no": {
+       "change the help page into a video": "follows-blindly",
+       "give up, it is another program": "does-not-check-the-fit"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You have tried three tips. The third helped.",
+      "a": "a line in the forum: what helped, which version",
+      "no": {
+       "nothing, one should search oneself": "searches-too-wide",
+       "all your files, for comparison": "puts-private-things-in"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Search: Paintly brush missing. 2 million results, the first ten for another program called Paintly Kids.",
+      "a": "a word that only your case has",
+      "no": {
+       "more words such as please and urgent": "searches-too-wide",
+       "nothing, open all ten": "first-is-best"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A page wants you to switch off the virus protection “for a minute”.",
+      "a": "a reason to leave the page",
+      "no": {
+       "a normal step": "follows-blindly",
+       "a proof that the tool is strong": "follows-blindly"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Help inside the program, without internet: a question mark in the corner.",
+      "a": "when you want to know what a button does",
+      "no": {
+       "when your account is locked": "does-not-check-the-fit",
+       "when the maker’s server is down for everybody": "does-not-check-the-fit"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You have no internet at home and Paintly shows a fault.",
+      "a": "note the message and look it up at the library",
+      "no": {
+       "wait until it goes away": "searches-too-wide",
+       "call the number in a pop-up": "first-is-best"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two answers: “Reset the program” (settings are lost) and “Switch layer 1 on” (one click).",
+      "a": "the click",
+      "no": {
+       "the reset, it is more thorough": "follows-blindly",
+       "both together": "follows-blindly"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The answer begins: “I had the same message, but on a phone.” You use a laptop.",
+      "a": "the idea, not the steps",
+      "no": {
+       "each step as it stands": "does-not-check-the-fit",
+       "nothing, phones are different": "throws-out-good-advice"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The support chat of the maker asks for your password.",
+      "a": "nothing: real support does not need it",
+      "no": {
+       "the password, it is the maker": "puts-private-things-in",
+       "half of it": "puts-private-things-in"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-question-one-can-answer",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "you drew a cat for an hour; now the picture is white, but the file is still 4 MB; the program is Paintly 8 on a tablet; you had tapped on something with an eye",
+      "h": "perhaps the drawing is only hidden: the eye switches a layer off"
+     },
+     {
+      "c": "the music program plays, but each note comes half a second late; only with the wireless headphones",
+      "h": "the sound travels by radio, and that takes time: try it with a cable"
+     },
+     {
+      "c": "in a table the sum of 2, 3 and 5 is 5; the 2 and the 3 stand at the left edge of their boxes, the 5 at the right",
+      "h": "two of the numbers are stored as text, and the sum leaves them out"
+     },
+     {
+      "c": "the text jumps to a new page after each heading; it began when you chose another pattern for headings",
+      "h": "the pattern has “new page before” switched on"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "what happened: {c}",
+   "ask": "write a question for people who have never seen your screen: what I wanted, what I did, what I expected, what came, program and system | a title of ten words at most, with the core of the fault | strike out what gives you away and what only complains | read it to a partner, or to a toy: did you notice something while reading? | a likely answer: {h}; could somebody have found it from your text? what was the decisive detail? | turn the title into three search words",
+   "watch": [
+    {
+     "see": "the title is: Help, urgent!",
+     "means": "nobody knows whether they can help",
+     "next": "put the fault itself into it"
+    },
+    {
+     "see": "forgets what was expected",
+     "means": "then the others do not see what is wrong",
+     "next": "finish: I thought that ..."
+    },
+    {
+     "see": "writes half a page",
+     "means": "all of it true, the core drowned",
+     "next": "underline the three facts that matter"
+    },
+    {
+     "see": "finds the answer while writing",
+     "means": "this happens often, and is a good result",
+     "next": "write the answer below it"
+    }
+   ],
+   "safety": "the question stays on paper; nothing is posted"
+  },
+  {
+   "id": "should-i-follow-this",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "forum, last month, your version: “Close Paintly, rename the folder brushes to brushes-old, start Paintly again; it makes a new one.”",
+      "v": "a good tip: the old folder is still there, so it can be undone; ask the owner of the device"
+     },
+     {
+      "t": "video, 3 million views: “This secret command makes every PC twice as fast. Copy it from below.”",
+      "v": "no: nobody says what it does, and it promises too much"
+     },
+     {
+      "t": "the maker’s help: “Reset to factory settings. Your drawings are deleted.”",
+      "v": "right, but dear: first copy the drawings, and try all that is smaller"
+     },
+     {
+      "t": "an AI helper: “Press Ctrl and Alt and B, this repairs brushes.” You find these keys nowhere in the maker’s help.",
+      "v": "ask back or look it up: it can be made up; the keys may do something else"
+     }
+    ]
+   },
+   "materials": "pencil",
+   "setup": "your fault: in the drawing program the brushes are gone | a tip: {t}",
+   "ask": "who says it, and how do they know? | does it fit your version, system and fault? | what does each step do? explain it in your own words; where can you not? | can it be undone? what would be lost at worst? | decide: do it, do it after ..., or leave it | compare: {v} | write a rule in one sentence that would have led you to the right decision in all four cases",
+   "watch": [
+    {
+     "see": "goes by the number of views",
+     "means": "many have seen it; did it help them?",
+     "next": "who gains if you paste it?"
+    },
+    {
+     "see": "trusts the maker blindly",
+     "means": "the tip is right and still costs the drawings",
+     "next": "read the second sentence once more"
+    },
+    {
+     "see": "refuses all four",
+     "means": "then the brushes stay gone",
+     "next": "which of them can be undone?"
+    },
+    {
+     "see": "the rule is: ask before you delete",
+     "means": "a good beginning",
+     "next": "does it hold for commands as well?"
+    }
+   ],
+   "safety": "tips are judged on paper, not carried out"
+  }
+ ],
+ "left_out": {
+  "finding the fault": "getting-help-troubleshooting",
+  "judging websites in general": "evaluating sources"
+ },
+ "jobs": {
+  "counterexample": "should-i-follow-this: the maker’s tip that deletes",
+  "find the error": "what-kind-of-page",
+  "new use": "search-and-fit",
+  "produce": "a-question-one-can-answer"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams",
+  "https://support.microsoft.com/en-us/windows/protect-yourself-from-tech-support-scams-2ebf91bd-f94c-2a8a-e541-f5c800d18435",
+  "https://oit.utk.edu/?p=50925"
+ ],
+ "lines": {
+  "page": "the program is Paintly; its maker’s address is paintly.example. what kind of help is this?",
+  "page.m": "it stands at the maker’s address or in the program itself",
+  "page.a": "somebody else wrote it; it can be good or out of date",
+  "page.f": "it wants money, access, a call, or a command run",
+  "page.w1": "help stands in front, the maker’s name before the ending",
+  "page.w4": "help does not need to be online",
+  "page.w5": "at the maker’s address, by the maker’s people",
+  "page.w8": "good for seeing whether a fault is known",
+  "page.w9": "an equal who had the fault; look at the version",
+  "page.w11": "old, perhaps still right",
+  "page.w12": "she knows much; the version may be another one",
+  "page.w14": "sounds sure; look whether this menu exists",
+  "page.w15": "good for what it is, less for your fault",
+  "page.w16": "look for which one fits your version",
+  "page.w17": "paid place, other address, a number to call",
+  "page.w18": "the name before the ending is fix-now, not Paintly",
+  "page.w19": "a drawing program does not look for viruses",
+  "page.w20": "gift cards are what cheats ask for",
+  "page.w21": "you would run a stranger’s command",
+  "page.w22": "makers do not call because of an error",
+  "page.w23": "an l in place of the i",
+  "page.w24": "hurry and password: the two signs",
+  "fit.i1": "which search is best?",
+  "fit.i1.why": "name, version and the exact words",
+  "fit.i2": "what do you leave out of the search?",
+  "fit.i2.why": "it finds nothing with it, and it gives away who you are",
+  "fit.i3": "what do you try next?",
+  "fit.i3.why": "marks mean: exactly these words in this order; often a number or name in it is only yours",
+  "fit.i4": "what is it worth to you?",
+  "fit.i4.why": "menus and causes change with version and system",
+  "fit.i5": "which one do you read first?",
+  "fit.i5.why": "thanks from 2015 are for the old version",
+  "fit.i6": "what do you ask before anything?",
+  "fit.i6.why": "thirty people can be wrong, or joking",
+  "fit.i7": "why can one try this without worry?",
+  "fit.i7.why": "try it, look, and set it back",
+  "fit.i8": "what do you do?",
+  "fit.i8.why": "a command runs with your rights; ask somebody who can read it",
+  "fit.i9": "what do you conclude?",
+  "fit.i9.why": "check with the maker’s help; an answer that sounds sure can be wrong",
+  "fit.i10": "what will the first answer be?",
+  "fit.i10.why": "a day lost; put it in at the beginning",
+  "fit.i11": "what do you do with it?",
+  "fit.i11.why": "The edge shows who you are. Many forums are closed under 13, so ask through a grown-up.",
+  "fit.i12": "what has just helped?",
+  "fit.i12.why": "to explain it, one has to look at each step",
+  "fit.i13": "who alone can open it?",
+  "fit.i13.why": "accounts are for the official help; go there by typing the address yourself",
+  "fit.i14": "where do you find the real one?",
+  "fit.i14.why": "the FTC warns: false support numbers stand in search results",
+  "fit.i15": "what does that tell you?",
+  "fit.i15.why": "no honest support does that; stop, tell a grown-up",
+  "fit.i16": "how do you find the place?",
+  "fit.i16.why": "or switch the help page to Spanish: many have a choice of language at the bottom",
+  "fit.i17": "what do you owe the next person with this fault?",
+  "fit.i17.why": "so your own search gets shorter next time, too",
+  "fit.i18": "what do you add?",
+  "fit.i18.why": "Add the version or the error number. In many search engines, -kids leaves out pages with “kids.”",
+  "fit.i19": "what do you make of it?",
+  "fit.i19.why": "who sends the guard away has a reason",
+  "fit.i20": "when is this the fastest?",
+  "fit.i20.why": "what belongs to your version stands in your version",
+  "fit.i21": "what is a way?",
+  "fit.i21.why": "with the exact words you need only five minutes there; or ask somebody by phone",
+  "fit.i22": "which one first?",
+  "fit.i22.why": "first what costs little and can be undone",
+  "fit.i23": "what do you take from it?",
+  "fit.i23.why": "the cause can be the same, the menus are others",
+  "fit.i24": "what do you answer?",
+  "fit.i24.why": "close the chat and look whether the address really is the maker’s",
+  "page.x1": "The maker’s name stands just before the ending.",
+  "page.x2": "It is part of the program, and it tells you your version.",
+  "page.x3": "Other users wrote it, so check that it fits.",
+  "page.x4": "It may be good, but it is two versions old, so menus may differ.",
+  "page.x5": "Whoever controls your screen can do anything that you can.",
+  "page.x6": "The code opens your account, and it is for you alone."
+ }
+}

@@ -1,0 +1,897 @@
+{
+ "topic": "climate-classification-systems-koppen",
+ "learner": "self",
+ "understand": {
+  "what": "the Köppen system sorts climates by monthly temperature and rain into letters",
+  "five": "A tropical, B dry, C temperate, D continental, E polar",
+  "lines": "coldest month 18 °C or more: A; coldest month between 0 and 18: C; coldest below 0 and warmest above 10: D; warmest below 10: E",
+  "dry": "B is tested first for most places: the rain is compared with a limit that rises with warmth",
+  "second": "the second letter tells about dry seasons (f none, s dry summer, w dry winter), or W desert and S steppe",
+  "third": "the third letter tells how warm: a hot summer, b warm, c short and cool; h hot, k cold for dry places",
+  "model": "the lines are chosen by people to fit plant cover; some maps use −3 °C instead of 0 for C and D"
+ },
+ "can": {
+  "station": {
+   "claim": "produce",
+   "does": "reads letters and limits from the numbers of a station"
+  },
+  "uses": {
+   "claim": "recognize",
+   "does": "knows which numbers each letter is made from"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "finds the whole code of a place from its numbers"
+  },
+  "border": {
+   "claim": "explain",
+   "does": "argues about a border case and says what a system can and cannot do"
+  }
+ },
+ "errors": {
+  "forgets-the-coldest-month": {
+   "looks": "goes by the warm month only",
+   "suggests": "may think of summer",
+   "next": "what is the coldest month like?"
+  },
+  "forgets-the-warmest-month": {
+   "looks": "goes by the cold month only",
+   "suggests": "may think that very cold means polar",
+   "next": "does any month get above 10 °C?"
+  },
+  "reads-the-wrong-line": {
+   "looks": "uses another line",
+   "suggests": "may have mixed up 0, 10 and 18",
+   "next": "write the three lines beside a thermometer"
+  },
+  "leaves-out-the-140": {
+   "looks": "leaves out the 140",
+   "suggests": "may have stopped after multiplying",
+   "next": "even at 0 °C some water dries up"
+  },
+  "adds-before-multiplying": {
+   "looks": "adds first",
+   "suggests": "may have read from left to right",
+   "next": "multiply first"
+  },
+  "adds-it-twice": {
+   "looks": "adds 140 twice",
+   "suggests": "that is the rule for rain in the warm half of the year",
+   "next": "280 only if most rain falls in the warm months"
+  },
+  "takes-half-the-limit": {
+   "looks": "uses the line for steppe and desert",
+   "suggests": "may have mixed up the two lines",
+   "next": "above the limit: not dry; below half: desert"
+  },
+  "thinks-any-little-rain-is-desert": {
+   "looks": "says desert too early",
+   "suggests": "the number looks small",
+   "next": "compare it with half the limit"
+  },
+  "misses-the-dryness": {
+   "looks": "says not dry",
+   "suggests": "the number looks large",
+   "next": "compare it with the limit of this place"
+  },
+  "gives-the-line-itself": {
+   "looks": "gives the line, not the way to it",
+   "suggests": "may have read too quickly",
+   "next": "how far is it from here to there?"
+  },
+  "one-off": {
+   "looks": "is one off",
+   "suggests": "a slip",
+   "next": "count up again"
+  },
+  "mixes-up-the-letters": {
+   "looks": "takes a letter for another",
+   "suggests": "there are many",
+   "next": "make a list of the letters you need"
+  },
+  "takes-it-for-heat": {
+   "looks": "thinks temperature decides",
+   "suggests": "may think of climate as warm or cold",
+   "next": "is a number for rain needed?"
+  },
+  "takes-it-for-rain": {
+   "looks": "thinks rain decides",
+   "suggests": "may think of climate as wet or dry",
+   "next": "would the letter change with more rain?"
+  },
+  "thinks-it-is-used": {
+   "looks": "thinks Köppen uses it",
+   "suggests": "it does matter for how weather feels",
+   "next": "the system uses monthly temperature and rain only"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-station",
+   "can": "station",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "station",
+    "items": [
+     {
+      "id": "i1",
+      "a": "E, polar",
+      "no": {
+       "D, continental": "forgets-the-warmest-month",
+       "C, temperate": "reads-the-wrong-line"
+      },
+      "show": "Coldest month −16 °C, warmest month 8 °C."
+     },
+     {
+      "id": "i2",
+      "a": "D, continental",
+      "no": {
+       "E, polar": "forgets-the-warmest-month",
+       "C, temperate": "forgets-the-coldest-month"
+      },
+      "show": "Coldest month −17 °C, warmest month 24 °C."
+     },
+     {
+      "id": "i3",
+      "a": "C, temperate",
+      "no": {
+       "D, continental": "reads-the-wrong-line",
+       "A, tropical": "forgets-the-coldest-month"
+      },
+      "show": "Coldest month 14 °C, warmest month 23 °C."
+     },
+     {
+      "id": "i4",
+      "a": "A, tropical",
+      "no": {
+       "D, continental": "reads-the-wrong-line",
+       "C, temperate": "forgets-the-coldest-month"
+      },
+      "show": "Coldest month 22 °C, warmest month 24 °C."
+     },
+     {
+      "id": "i5",
+      "a": "460 mm",
+      "no": {
+       "230 mm": "takes-half-the-limit",
+       "320 mm": "leaves-out-the-140"
+      },
+      "show": "Mean for the year: 16 °C. Rule: 20 × the mean + 140."
+     },
+     {
+      "id": "i6",
+      "a": "380 mm",
+      "no": {
+       "240 mm": "leaves-out-the-140",
+       "190 mm": "takes-half-the-limit"
+      },
+      "show": "Mean for the year: 12 °C. Rule: 20 × the mean + 140."
+     },
+     {
+      "id": "i7",
+      "a": "480 mm",
+      "no": {
+       "3,140 mm": "adds-before-multiplying",
+       "620 mm": "adds-it-twice"
+      },
+      "show": "Mean for the year: 17 °C. Rule: 20 × the mean + 140."
+     },
+     {
+      "id": "i8",
+      "a": "520 mm",
+      "no": {
+       "380 mm": "leaves-out-the-140",
+       "260 mm": "takes-half-the-limit"
+      },
+      "show": "Mean for the year: 19 °C. Rule: 20 × the mean + 140."
+     },
+     {
+      "id": "i9",
+      "a": "not a dry climate",
+      "no": {
+       "BW, desert": "thinks-any-little-rain-is-desert",
+       "BS, steppe": "takes-half-the-limit"
+      },
+      "show": "Limit for this place: 380 mm. Rain in a year: 670 mm."
+     },
+     {
+      "id": "i10",
+      "a": "BW, desert",
+      "no": {
+       "not a dry climate": "misses-the-dryness",
+       "BS, steppe": "takes-half-the-limit"
+      },
+      "show": "Limit for this place: 280 mm. Rain in a year: 70 mm."
+     },
+     {
+      "id": "i11",
+      "a": "BS, steppe",
+      "no": {
+       "BW, desert": "thinks-any-little-rain-is-desert",
+       "not a dry climate": "misses-the-dryness"
+      },
+      "show": "Limit for this place: 280 mm. Rain in a year: 220 mm."
+     },
+     {
+      "id": "i12",
+      "a": "not a dry climate",
+      "no": {
+       "BS, steppe": "takes-half-the-limit",
+       "BW, desert": "thinks-any-little-rain-is-desert"
+      },
+      "show": "Limit for this place: 580 mm. Rain in a year: 810 mm."
+     },
+     {
+      "id": "i13",
+      "a": "9 degrees",
+      "no": {
+       "10 degrees": "gives-the-line-itself",
+       "17 degrees": "reads-the-wrong-line"
+      },
+      "show": "Now: coldest month −18 °C, warmest month 1 °C."
+     },
+     {
+      "id": "i14",
+      "a": "6 degrees",
+      "no": {
+       "7 degrees": "one-off",
+       "14 degrees": "reads-the-wrong-line"
+      },
+      "show": "Now: coldest month −31 °C, warmest month 4 °C."
+     },
+     {
+      "id": "i15",
+      "a": "3 degrees",
+      "no": {
+       "11 degrees": "reads-the-wrong-line",
+       "4 degrees": "one-off"
+      },
+      "show": "Now: coldest month −27 °C, warmest month 7 °C."
+     },
+     {
+      "id": "i16",
+      "a": "8 degrees",
+      "no": {
+       "10 degrees": "gives-the-line-itself",
+       "9 degrees": "one-off"
+      },
+      "show": "Now: coldest month −31 °C, warmest month 2 °C."
+     },
+     {
+      "id": "i17",
+      "a": "Cfa",
+      "no": {
+       "Cfb": "mixes-up-the-letters",
+       "Dfa": "reads-the-wrong-line"
+      },
+      "show": "Coldest month 4 °C, warmest 25 °C."
+     },
+     {
+      "id": "i18",
+      "a": "Cfb",
+      "no": {
+       "Cfa": "mixes-up-the-letters",
+       "ET": "forgets-the-warmest-month"
+      },
+      "show": "Coldest month 5 °C, warmest 17 °C, six months above 10 °C."
+     },
+     {
+      "id": "i19",
+      "a": "Dfc",
+      "no": {
+       "Cfc": "reads-the-wrong-line",
+       "ET": "forgets-the-warmest-month"
+      },
+      "show": "Coldest month −20 °C, warmest 14 °C, three months above 10 °C."
+     },
+     {
+      "id": "i20",
+      "a": "Dfa",
+      "no": {
+       "Cfa": "forgets-the-coldest-month",
+       "Dfc": "mixes-up-the-letters"
+      },
+      "show": "Coldest month −8 °C, warmest 24 °C."
+     },
+     {
+      "id": "i21",
+      "a": "the summers are dry and hot",
+      "no": {
+       "the winters are dry and cold": "mixes-up-the-letters",
+       "it is a desert with sand": "takes-it-for-rain"
+      },
+      "show": "Csa"
+     },
+     {
+      "id": "i22",
+      "a": "the winters are cold and dry",
+      "no": {
+       "the summers are hot and dry": "mixes-up-the-letters",
+       "rain falls evenly all year": "mixes-up-the-letters"
+      },
+      "show": "Dwb"
+     },
+     {
+      "id": "i23",
+      "a": "a desert that is cold on average",
+      "no": {
+       "a steppe that is cold on average": "mixes-up-the-letters",
+       "a mild place with dry winters": "mixes-up-the-letters"
+      },
+      "show": "BWk"
+     },
+     {
+      "id": "i24",
+      "a": "warm in every month and never dry",
+      "no": {
+       "warm in every month with a dry winter": "mixes-up-the-letters",
+       "hot summers and frosty winters": "forgets-the-coldest-month"
+      },
+      "show": "Af"
+     },
+     {
+      "id": "i25",
+      "a": "only P is dry in this system",
+      "no": {
+       "both are dry, since the rain is equal": "takes-it-for-rain",
+       "only Q is dry, since cold air is dry": "takes-it-for-heat"
+      },
+      "show": "Place P: mean 22 °C, limit 580 mm. Place Q: mean 6 °C, limit 260 mm."
+     },
+     {
+      "id": "i26",
+      "a": "more water evaporates where it is warm",
+      "no": {
+       "warm places are always deserts": "takes-it-for-heat",
+       "warm rain weighs less than cold rain": "takes-it-for-rain"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "no, its limit is 140 mm",
+      "no": {
+       "yes, 200 mm is very little": "thinks-any-little-rain-is-desert",
+       "yes, its limit is 280 mm": "adds-it-twice"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "they draw the line at −3 and at 0 °C",
+      "no": {
+       "one of them measured the rain wrongly": "takes-it-for-rain",
+       "one map shows summer, one winter": "forgets-the-coldest-month"
+      },
+      "show": "Its coldest month has −1.5 °C."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-numbers-decide",
+   "can": "uses",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "uses",
+    "groups": {
+     "t": "temperature only",
+     "r": "rain too",
+     "n": "the system does not ask for it"
+    },
+    "items": [
+     {
+      "t": "Is a rainy place A or C?",
+      "g": "t",
+      "e": {
+       "r": "takes-it-for-rain",
+       "n": "takes-it-for-rain"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Does a snowy place belong to D or E?",
+      "g": "t",
+      "e": {
+       "r": "takes-it-for-rain",
+       "n": "takes-it-for-rain"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Is the summer hot enough for an a at the end?",
+      "g": "t",
+      "e": {
+       "r": "takes-it-for-rain",
+       "n": "takes-it-for-rain"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Should a desert get an h or a k?",
+      "g": "t",
+      "e": {
+       "r": "takes-it-for-rain",
+       "n": "takes-it-for-rain"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Is an icy place ET or EF?",
+      "g": "t",
+      "e": {
+       "r": "takes-it-for-rain",
+       "n": "takes-it-for-rain"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Has a D climate only one to three months above 10 °C?",
+      "g": "t",
+      "e": {
+       "r": "takes-it-for-rain",
+       "n": "takes-it-for-rain"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Is a rainy place with warm summers C or D?",
+      "g": "t",
+      "e": {
+       "r": "takes-it-for-rain",
+       "n": "takes-it-for-rain"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Is there a month without frost on average, at a polar station?",
+      "g": "t",
+      "e": {
+       "r": "takes-it-for-rain",
+       "n": "takes-it-for-rain"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Is a hot place desert or tropical forest?",
+      "g": "r",
+      "e": {
+       "t": "takes-it-for-heat",
+       "n": "takes-it-for-heat"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Is a dry place BW or BS?",
+      "g": "r",
+      "e": {
+       "t": "takes-it-for-heat",
+       "n": "takes-it-for-heat"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Does a mild place get s or f as its second letter?",
+      "g": "r",
+      "e": {
+       "t": "takes-it-for-heat",
+       "n": "takes-it-for-heat"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Is a tropical place Af or Aw?",
+      "g": "r",
+      "e": {
+       "t": "takes-it-for-heat",
+       "n": "takes-it-for-heat"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Is winter the dry season, so that w is right?",
+      "g": "r",
+      "e": {
+       "t": "takes-it-for-heat",
+       "n": "takes-it-for-heat"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Does a warm grassland still count as dry?",
+      "g": "r",
+      "e": {
+       "t": "takes-it-for-heat",
+       "n": "takes-it-for-heat"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Is a place dry enough to leave the row A, C, D altogether?",
+      "g": "r",
+      "e": {
+       "t": "takes-it-for-heat",
+       "n": "takes-it-for-heat"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Does a monsoon place get the letter m?",
+      "g": "r",
+      "e": {
+       "t": "takes-it-for-heat",
+       "n": "takes-it-for-heat"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "How strong is the wind on most days?",
+      "g": "n",
+      "e": {
+       "t": "thinks-it-is-used",
+       "r": "thinks-it-is-used"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "How many people live there?",
+      "g": "n",
+      "e": {
+       "t": "thinks-it-is-used",
+       "r": "thinks-it-is-used"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "How damp does the air feel in the evening?",
+      "g": "n",
+      "e": {
+       "t": "thinks-it-is-used",
+       "r": "thinks-it-is-used"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Which was the hottest day ever measured?",
+      "g": "n",
+      "e": {
+       "t": "thinks-it-is-used",
+       "r": "thinks-it-is-used"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "How many hours does the sun shine in June?",
+      "g": "n",
+      "e": {
+       "t": "thinks-it-is-used",
+       "r": "thinks-it-is-used"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "How high above the sea does the station lie?",
+      "g": "n",
+      "e": {
+       "t": "thinks-it-is-used",
+       "r": "thinks-it-is-used"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "How often is there lightning?",
+      "g": "n",
+      "e": {
+       "t": "thinks-it-is-used",
+       "r": "thinks-it-is-used"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Which plants grow there now?",
+      "g": "n",
+      "e": {
+       "t": "thinks-it-is-used",
+       "r": "thinks-it-is-used"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Is a rainy place warm enough all year for group A?",
+      "g": "t",
+      "e": {
+       "r": "takes-it-for-rain",
+       "n": "takes-it-for-rain"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Does a rainy place with a mild winter get a b or a c at the end?",
+      "g": "t",
+      "e": {
+       "r": "takes-it-for-rain",
+       "n": "takes-it-for-rain"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Is a cold place with little rain a steppe or not dry at all?",
+      "g": "r",
+      "e": {
+       "t": "takes-it-for-heat",
+       "n": "takes-it-for-heat"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Which number do you add in the rule for B: 280, 140 or 0?",
+      "g": "r",
+      "e": {
+       "t": "takes-it-for-heat",
+       "n": "takes-it-for-heat"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "How far is it to the nearest sea?",
+      "g": "n",
+      "e": {
+       "t": "thinks-it-is-used",
+       "r": "thinks-it-is-used"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Which way does the wind blow in winter?",
+      "g": "n",
+      "e": {
+       "t": "thinks-it-is-used",
+       "r": "thinks-it-is-used"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "classify-a-place",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "mean 13 °C, coldest month 2, warmest 24; 1,000 mm of rain, evenly spread",
+      "l": "limit 20 × 13 + 140 = 400 mm",
+      "s": "Cfa: not dry; coldest month between 0 and 18; no dry season; warmest above 22"
+     },
+     {
+      "p": "mean 22 °C, coldest month 13, warmest 30; 120 mm of rain, evenly spread",
+      "l": "limit 20 × 22 + 140 = 580 mm, half of it 290",
+      "s": "BWh: below half the limit; mean above 18"
+     },
+     {
+      "p": "mean 1 °C, coldest month −18, warmest 18, four months above 10; 600 mm, evenly spread",
+      "l": "limit 20 × 1 + 140 = 160 mm",
+      "s": "Dfb: not dry; coldest below 0; no dry season; warmest below 22, four months above 10"
+     },
+     {
+      "p": "mean 9 °C, coldest month −4, warmest 22; 200 mm, evenly spread",
+      "l": "limit 20 × 9 + 140 = 320 mm, half of it 160",
+      "s": "BSk: between half and the limit; mean below 18"
+     },
+     {
+      "p": "mean −9 °C, coldest month −26, warmest 6; 250 mm, evenly spread",
+      "l": "warmest month below 10: group E comes first",
+      "s": "ET: warmest month between 0 and 10"
+     }
+    ]
+   },
+   "materials": "paper, pencil; the lines: A coldest month 18 or more; C coldest 0 to 18 (this card puts the line between C and D at 0 °C; some maps use −3); D coldest below 0, warmest above 10; E warmest below 10; B rain below 20 × mean + 140 (even rain), desert below half of that; a warmest above 22, b below with four months above 10; h mean 18 or more, k less",
+   "setup": "a made-up place: {p}",
+   "ask": "first look: is every month below 10 °C? then E | otherwise test for B: work out the limit; check: {l} | then the first letter from coldest and warmest month | then the second and third letter | check: {s} | which single number would you have to change a little to get another code? | look up the monthly numbers of the place where you live and do the same",
+   "watch": [
+    {
+     "see": "you begin with the temperature of a hot dry place and get A or C",
+     "means": "the test for B comes before A, C and D",
+     "next": "work out the limit first"
+    },
+    {
+     "see": "you get h although summers are hot and winters are cold",
+     "means": "h and k go by the mean for the year",
+     "next": "what is 18 here?"
+    },
+    {
+     "see": "rain in your place falls mostly in summer",
+     "means": "then the rule is + 280; mostly in winter: + 0",
+     "next": "say which one you used"
+    },
+    {
+     "see": "the code surprises you",
+     "means": "climate is not weather: one snowy week does not make a D",
+     "next": "which months decide?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-border-case",
+   "can": "border",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The coldest month has −1 °C. Is it C or D?",
+      "p": "C: with the line at −3 °C; winters are mild, snow does not stay long",
+      "q": "D: with the line at 0 °C; there is frost in an average winter month",
+      "e": "both lines are in use; say which one your map uses"
+     },
+     {
+      "c": "A warm place gets 10 mm less rain than its limit. Is it dry?",
+      "p": "yes: the rule is the rule, and rules make maps comparable",
+      "q": "hardly: a single wet year would move it to the other side",
+      "e": "by the rule it is BS; the average of 30 years is used so that one year does not decide"
+     },
+     {
+      "c": "Two valleys have the same code but one is foggy and windy. Is the code wrong?",
+      "p": "no: the system does not ask for fog and wind",
+      "q": "it leaves out something that people and plants there notice",
+      "e": "right by the rule, and yet not the whole truth: every system leaves things out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "{c}",
+   "ask": "write the best reason for each side | side 1: {p} | side 2: {q} | which reason uses the rule, which one criticizes the rule? | compare: {e} | say in two sentences what the system is good for, and for which question you would want another one",
+   "watch": [
+    {
+     "see": "you look for the one true answer",
+     "means": "the lines were drawn by people",
+     "next": "ask: what is the line for?"
+    },
+    {
+     "see": "you say then all of it is useless",
+     "means": "most places do not lie near a line",
+     "next": "what does the map show at one glance?"
+    },
+    {
+     "see": "you argue with one hot week you remember",
+     "means": "a system of climate uses averages of many years",
+     "next": "what number would you need?"
+    },
+    {
+     "see": "you find a third reason",
+     "means": "good",
+     "next": "does it use temperature, rain or something the system leaves out?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "read-the-station",
+  "definition": "which-numbers-decide",
+  "new place": "classify-a-place",
+  "counterexample": "the-border-case"
+ },
+ "left_out": {
+  "letters Am, As, d and the rules for uneven rain": "named, not trained",
+  "other systems": "one sentence",
+  "maps of the world": "no map in this game kit"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification",
+  "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals (30-year averages, opened)"
+ ],
+ "lines": {
+  "station.i1": "there is plenty of rain, so it is not group B; the line between C and D is at 0 °C here; which group is it?",
+  "station.i1.why": "no month reaches 10 °C",
+  "station.i2": "there is plenty of rain, so it is not group B; the line between C and D is at 0 °C here; which group is it?",
+  "station.i2.why": "the coldest month is below 0 °C, the warmest above 10",
+  "station.i3": "there is plenty of rain, so it is not group B; the line between C and D is at 0 °C here; which group is it?",
+  "station.i3.why": "the coldest month lies between 0 and 18 °C, the warmest above 10",
+  "station.i4": "there is plenty of rain, so it is not group B; the line between C and D is at 0 °C here; which group is it?",
+  "station.i4.why": "every month is at 18 °C or more",
+  "station.i5": "rain falls evenly through the year; below how much rain does group B begin here?",
+  "station.i5.why": "20 × 16 = 320; + 140 = 460 mm",
+  "station.i6": "rain falls evenly through the year; below how much rain does group B begin here?",
+  "station.i6.why": "20 × 12 = 240; + 140 = 380 mm",
+  "station.i7": "rain falls evenly through the year; below how much rain does group B begin here?",
+  "station.i7.why": "20 × 17 = 340; + 140 = 480 mm",
+  "station.i8": "rain falls evenly through the year; below how much rain does group B begin here?",
+  "station.i8.why": "20 × 19 = 380; + 140 = 520 mm",
+  "station.i9": "compare the rain with the limit: what do you get?",
+  "station.i9.why": "half the limit is 190 mm; 670 is above the limit",
+  "station.i10": "compare the rain with the limit: what do you get?",
+  "station.i10.why": "half the limit is 140 mm; 70 is below half",
+  "station.i11": "compare the rain with the limit: what do you get?",
+  "station.i11.why": "half the limit is 140 mm; 220 is between half and the limit",
+  "station.i12": "compare the rain with the limit: what do you get?",
+  "station.i12.why": "half the limit is 290 mm; 810 is above the limit",
+  "station.i13": "by how many degrees must its warmest month warm up to reach the line between E and D?",
+  "station.i13.why": "the line lies at 10 °C for the warmest month: 10 − 1 = 9",
+  "station.i14": "by how many degrees must its warmest month warm up to reach the line between E and D?",
+  "station.i14.why": "the line lies at 10 °C for the warmest month: 10 − 4 = 6",
+  "station.i15": "by how many degrees must its warmest month warm up to reach the line between E and D?",
+  "station.i15.why": "the line lies at 10 °C for the warmest month: 10 − 7 = 3",
+  "station.i16": "by how many degrees must its warmest month warm up to reach the line between E and D?",
+  "station.i16.why": "the line lies at 10 °C for the warmest month: 10 − 2 = 8",
+  "station.i17": "all of these have rain all year; which code fits?",
+  "station.i17.why": "C from the coldest month, f for rain all year, a since the warmest month is above 22 °C",
+  "station.i18": "all of these have rain all year; which code fits?",
+  "station.i18.why": "warmest month below 22 °C, but at least four months above 10: b",
+  "station.i19": "all of these have rain all year; which code fits?",
+  "station.i19.why": "D from the coldest month; only one to three months above 10 °C: c",
+  "station.i20": "all of these have rain all year; which code fits?",
+  "station.i20.why": "D from the coldest month, a since the warmest is above 22 °C",
+  "station.i21": "what does the code tell about the year?",
+  "station.i21.why": "s: dry summer; a: hot summer; C: mild winter",
+  "station.i22": "what does the code tell about the year?",
+  "station.i22.why": "D: cold winter; w: dry winter; b: warm summer",
+  "station.i23": "what does the code tell about the year?",
+  "station.i23.why": "BW: desert; k: mean for the year below 18 °C",
+  "station.i24": "what does the code tell about the year?",
+  "station.i24.why": "A: every month 18 °C or more; f: each month at least 60 mm",
+  "station.i25": "two places get the same 400 mm of rain, spread evenly. what follows?",
+  "station.i25.why": "400 lies below 580 and above 260",
+  "station.i26": "why does the limit for dry climates rise with the mean temperature?",
+  "station.i26.why": "the same rain leaves less for plants",
+  "station.i27": "a cold place at 0 °C mean gets 200 mm, evenly. is it dry, by the rule 20 × mean + 140?",
+  "station.i27.why": "little water evaporates there, so little rain is enough",
+  "station.i28": "one map puts a city in C, another in D. how can both be right?",
+  "station.i28.why": "both lines are in use; a good map says which",
+  "uses": "which numbers do you need for that, in the Köppen system?",
+  "uses.t": "the letter follows from the months’ temperatures",
+  "uses.r": "you must know how much falls, or when",
+  "uses.n": "only monthly temperature and rain are used",
+  "uses.r1": "look at the coldest month: 18 °C or more, or less",
+  "uses.r2": "only the warmest month decides: above 10 °C is D, below is E",
+  "uses.r3": "warmest month above 22 °C",
+  "uses.r4": "mean for the year: 18 °C or more, or less",
+  "uses.r5": "only the warmest month decides: above 0 °C is ET, below is EF",
+  "uses.r6": "then the last letter is c, or d with extreme cold",
+  "uses.r7": "only the coldest month decides: above the line at 0 °C (some maps: −3 °C) is C, below is D",
+  "uses.r8": "monthly means tell it",
+  "uses.r9": "both are hot; the rain parts them",
+  "uses.r10": "below half the limit, or above",
+  "uses.r11": "it depends on how dry the summer is",
+  "uses.r12": "the rain of the driest month decides",
+  "uses.r13": "compare driest winter month and wettest summer month",
+  "uses.r14": "compare the year with the limit",
+  "uses.r15": "the test for B",
+  "uses.r16": "driest month and total for the year",
+  "uses.r17": "wind is not asked for",
+  "uses.r18": "nothing to do with climate letters",
+  "uses.r19": "air humidity is not asked for",
+  "uses.r20": "monthly means are used, no records",
+  "uses.r21": "sunshine is not asked for",
+  "uses.r22": "height acts only through temperature and rain",
+  "uses.r23": "storms are not counted",
+  "uses.r24": "the lines were chosen with plants in mind, but you do not count plants",
+  "uses.r25": "every month must be at 18 °C or more",
+  "uses.r26": "at least four months above 10 °C, or only one to three",
+  "uses.r27": "compare the rain of the year with the limit",
+  "uses.r28": "it depends on the season in which most of the rain falls",
+  "uses.r29": "distance is not asked for; it acts only through temperature and rain",
+  "uses.r30": "wind is not asked for"
+ }
+}

@@ -1,0 +1,772 @@
+{
+ "topic": "continental-drift-intro",
+ "learner": "self",
+ "understand": {
+  "idea": "the continents were once joined in one large land, Pangaea, and have moved apart; they still move, a few centimeters a year",
+  "evidence": "Wegener (talk in 1912, book in 1915) joined separate traces: matching shapes, fossils of the same land and freshwater life, matching rocks, traces of ice in lands that are hot today",
+  "why-doubted": "many experts doubted it: the forces he named were far too weak, and his speed was far too high; his traces were good all the same",
+  "later": "in the 1950s and 1960s the sea floor was mapped: new floor forms at ridges and gets older away from them; that led to plate tectonics; today satellites measure the movement",
+  "how": "the continents ride on plates of stiff rock over hot, solid rock that creeps very slowly; what drives the plates most is still being studied",
+  "science": "one trace can have many causes; several independent traces that point the same way are strong"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "sorts traces by kind and tells what was known only later"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "weighs traces, reckons distance and time, and judges the doubts of the time"
+  },
+  "jury": {
+   "claim": "explain",
+   "does": "weighs traces as people could in 1915 and says what would have convinced them"
+  },
+  "far": {
+   "claim": "transfer",
+   "does": "reckons a movement forward or back and says where the sum may fail"
+  }
+ },
+ "errors": {
+  "mixes-up-the-evidence": {
+   "looks": "takes one kind of trace for another",
+   "suggests": "they were found in the same places",
+   "next": "ask: a living thing, a rock, old weather, or a measurement?"
+  },
+  "gives-wegener-what-came-later": {
+   "looks": "gives Wegener facts that were found after his time",
+   "suggests": "books tell it all in one go",
+   "next": "ask: was the sea floor mapped by 1915?"
+  },
+  "thinks-animals-crossed-the-sea": {
+   "looks": "lets land animals cross the ocean",
+   "suggests": "animals travel today too",
+   "next": "ask: how wide was the sea, and what did it live on?"
+  },
+  "thinks-it-floats-on-lava": {
+   "looks": "lets continents swim on molten rock",
+   "suggests": "volcanoes bring lava up",
+   "next": "ask: is the rock below solid or liquid?"
+  },
+  "slips-in-the-numbers": {
+   "looks": "gets the distance or the time wrong",
+   "suggests": "centimeters and millions are far apart",
+   "next": "write the units; 100,000 centimeters are a kilometer"
+  },
+  "takes-one-trace-for-proof": {
+   "looks": "takes a single trace for the whole proof",
+   "suggests": "one good trace feels like enough",
+   "next": "ask: how else could this have come about?"
+  },
+  "takes-doubt-for-stupidity": {
+   "looks": "says that the doubters were stupid or the idea was baseless",
+   "suggests": "we know the end of the story",
+   "next": "ask: what did they know in 1915?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or a word is new",
+   "next": "say in one sentence what makes something belong to each group"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-trace",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "trace",
+    "groups": {
+     "f": "fossils",
+     "r": "shape and rock",
+     "c": "old climate",
+     "m": "sea floor or measuring, after Wegener"
+    },
+    "items": [
+     {
+      "t": "Bones of Lystrosaurus, a land animal, lie in Africa, India and Antarctica.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Prints of the same seed fern, Glossopteris, are found on five southern lands.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Mesosaurus, about as long as an arm, is known only from southern Africa and South America.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Cynognathus, with teeth like a dog, is found in Brazil and in South Africa.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The same kinds of old land life lie in layers of the same age in India and Australia.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "After a certain time the old animals on two lands become more and more different.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The bulge of Brazil fits into the bend of West Africa.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The fit is even better if one takes the edge of the shelf below the sea.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Old mountains of eastern North America go on in Scotland and Norway.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Layers of rock in Brazil are the same as layers in South Africa.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A belt of very old rock ends at the coast of Ghana and begins again in Brazil.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A belt of folded mountains in South Africa goes on in Argentina.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "c": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Scratches made by ice cross bare rock in hot parts of India.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "r": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Coal, made of swamp plants, lies under Antarctica.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "r": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Rubble left by glaciers lies in the Sahara.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "r": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "On a map of today the scratches point from the sea onto the land; put together, they spread from one center.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "r": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Remains of coral reefs lie in the far north.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "r": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Thick salt and desert sand of old times lie under rainy England.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-the-evidence",
+       "r": "mixes-up-the-evidence",
+       "m": "wrong-group"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A long mountain chain runs down the middle of the Atlantic, under water.",
+      "g": "m",
+      "e": {
+       "f": "gives-wegener-what-came-later",
+       "r": "gives-wegener-what-came-later",
+       "c": "gives-wegener-what-came-later"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The sea floor is youngest at the ridge and older on both sides.",
+      "g": "m",
+      "e": {
+       "f": "gives-wegener-what-came-later",
+       "r": "gives-wegener-what-came-later",
+       "c": "gives-wegener-what-came-later"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Stripes in the magnetism of the sea floor are mirror images on both sides of a ridge.",
+      "g": "m",
+      "e": {
+       "f": "gives-wegener-what-came-later",
+       "r": "gives-wegener-what-came-later",
+       "c": "gives-wegener-what-came-later"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Satellites show that New York and London move apart by about an inch a year.",
+      "g": "m",
+      "e": {
+       "f": "gives-wegener-what-came-later",
+       "r": "gives-wegener-what-came-later",
+       "c": "gives-wegener-what-came-later"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Hardly any sea floor is older than about 200 million years, while land can be 4 billion.",
+      "g": "m",
+      "e": {
+       "f": "gives-wegener-what-came-later",
+       "r": "gives-wegener-what-came-later",
+       "c": "gives-wegener-what-came-later"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Deep holes were drilled from a ship to find the age of the ocean bottom.",
+      "g": "m",
+      "e": {
+       "f": "gives-wegener-what-came-later",
+       "r": "gives-wegener-what-came-later",
+       "c": "gives-wegener-what-came-later"
+      },
+      "w": "w24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "was-he-right",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "drift",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two lands move apart by 3 centimeters a year.",
+      "a": "30 kilometers",
+      "no": {
+       "3 kilometers": "slips-in-the-numbers",
+       "300 kilometers": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Africa and South America lie about 5,000 kilometers apart. Take 4 centimeters a year.",
+      "a": "125 million years",
+      "no": {
+       "1.25 million years": "slips-in-the-numbers",
+       "20 billion years": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Your fingernails grow about 3 centimeters a year.",
+      "a": "many continents",
+      "no": {
+       "a garden snail": "slips-in-the-numbers",
+       "high clouds": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Wegener guessed a speed of over 250 centimeters a year. Satellites today measure 2 to 5 in the Atlantic.",
+      "a": "50 to 125 times",
+      "no": {
+       "only about twice": "slips-in-the-numbers",
+       "hardly at all": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Mesosaurus swam across, that is why it is on both sides.”",
+      "a": "No other lands have it.",
+      "no": {
+       "It had no fins or feet.": "mixes-up-the-evidence",
+       "The ocean was full of ice.": "mixes-up-the-evidence"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Some experts thought that land bridges had once linked the continents and then sunk.",
+      "a": "Light land floats up.",
+      "no": {
+       "Animals fear bridges.": "thinks-animals-crossed-the-sea",
+       "Bridges need builders.": "takes-doubt-for-stupidity"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The coasts of two lands fit together well.",
+      "a": "No, it could be chance.",
+      "no": {
+       "Yes, a fit cannot be chance.": "takes-one-trace-for-proof",
+       "Yes, if both are large lands.": "takes-one-trace-for-proof"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Wegener compared it with a torn newspaper. The edges fit, and the lines of print run across.",
+      "a": "rock layers and fossils",
+      "no": {
+       "the coasts of today": "mixes-up-the-evidence",
+       "the waves of the sea": "mixes-up-the-evidence"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Scratches of old ice are found in India, Africa, South America and Australia.",
+      "a": "They lay near a pole.",
+      "no": {
+       "The whole Earth was frozen.": "takes-one-trace-for-proof",
+       "Ice slid across the oceans.": "thinks-animals-crossed-the-sea"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Many experts of 1915 did not believe him.",
+      "a": "His forces were far too weak.",
+      "no": {
+       "He had not one single trace.": "takes-doubt-for-stupidity",
+       "He was not born in America.": "takes-doubt-for-stupidity"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“He could not say what moved them, so his traces were worthless.”",
+      "a": "The traces were still good.",
+      "no": {
+       "Traces need no explanation.": "takes-one-trace-for-proof",
+       "Without a cause it was false.": "takes-doubt-for-stupidity"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Milo writes: “Wegener found that new sea floor forms at ridges.”",
+      "a": "That was found after his death.",
+      "no": {
+       "He found it on land instead.": "gives-wegener-what-came-later",
+       "He knew it but hid it.": "gives-wegener-what-came-later"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The sea floor is young at the ridge and older the farther away one goes.",
+      "a": "New floor forms at the ridge.",
+      "no": {
+       "Old floor sinks at the ridge.": "slips-in-the-numbers",
+       "Rain has washed the ridge.": "mixes-up-the-evidence"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Floor 100 kilometers from a ridge is 5 million years old.",
+      "a": "2 centimeters a year",
+      "no": {
+       "20 centimeters a year": "slips-in-the-numbers",
+       "50 centimeters a year": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“The continents swim on a sea of lava.”",
+      "a": "The rock below is hot and solid.",
+      "no": {
+       "The sea below is salt water.": "thinks-it-floats-on-lava",
+       "The lava is cold by now.": "thinks-it-floats-on-lava"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Continents do not plow through the sea floor.",
+      "a": "They ride along on plates.",
+      "no": {
+       "They roll on loose stones.": "thinks-it-floats-on-lava",
+       "They drift as ships do.": "thinks-it-floats-on-lava"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Omar: 1 Fossils match in Brazil and Africa. 2 Rocks match there too. 3 So the lands move apart today at 3 centimeters a year.",
+      "a": "step 3",
+      "no": {
+       "step 1": "mixes-up-the-evidence",
+       "step 2": "mixes-up-the-evidence"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two teams measure how far London is from New York, ten years apart. The second result is 25 centimeters more.",
+      "a": "2.5 centimeters",
+      "no": {
+       "25 centimeters": "slips-in-the-numbers",
+       "250 centimeters": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Pangaea was one land about 300 million years ago. The Earth is about 4,500 million years old.",
+      "a": "other lands, other places",
+      "no": {
+       "one Pangaea from the start": "takes-one-trace-for-proof",
+       "no land at all before": "takes-one-trace-for-proof"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A kind of earthworm lives in Africa and South America. Worms cannot cross salt water.",
+      "a": "gene tests that show old kinship",
+      "no": {
+       "a drawing of both worms side by side": "takes-one-trace-for-proof",
+       "a worm that likes both soils": "mixes-up-the-evidence"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Coal lies under the ice of Antarctica.",
+      "a": "moved land, warmer Earth",
+      "no": {
+       "moved coal, colder Earth": "mixes-up-the-evidence",
+       "sunken ship, frozen sea": "thinks-animals-crossed-the-sea"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A hypothesis is strong if it could have failed.",
+      "a": "old sea floor all over the Atlantic",
+      "no": {
+       "more matching fossils in both lands": "takes-one-trace-for-proof",
+       "a longer matching mountain chain": "takes-one-trace-for-proof"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In the 1960s most experts changed their minds within a few years.",
+      "a": "New traces can turn a debate.",
+      "no": {
+       "Experts follow any fashion.": "takes-doubt-for-stupidity",
+       "Wegener had been asked again.": "gives-wegener-what-came-later"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "We know that plates move. What pushes or pulls most is still studied.",
+      "a": "The fact is sure, details are open.",
+      "no": {
+       "Nothing at all is sure here.": "takes-doubt-for-stupidity",
+       "All of it was solved in 1912.": "gives-wegener-what-came-later"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "jury-of-1915",
+   "can": "jury",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a geologist who has mapped rocks in Africa",
+      "k": "the matching layers are striking, but a wrong idea can fit too"
+     },
+     {
+      "r": "a physicist",
+      "k": "rock is hard; the forces named are millions of times too weak"
+     },
+     {
+      "r": "a collector of fossils",
+      "k": "the same land animals on both sides need some explanation; sunken land bridges are the usual one"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "it is 1915; you are {r}; what weighs with you: {k}",
+   "ask": "write each of these on a slip: coasts fit; the same land fossils; matching rocks; traces of ice in hot lands; no known force; no measured movement | lay them on two sides, for and against, and put the heaviest on top | write your verdict of four sentences in the voice of your person | what would you ask Wegener to look for next? | now jump to 1965: the floor of the sea is young, and youngest at the ridge; which slips change their place?",
+   "watch": [
+    {
+     "see": "your person knows about plates and satellites",
+     "means": "that means you know the end of the story",
+     "next": "next, cross out all that came after 1915"
+    },
+    {
+     "see": "your verdict calls Wegener a fool or a hero",
+     "means": "that means a story, not a verdict",
+     "next": "next, name one strong and one weak point of the idea"
+    },
+    {
+     "see": "you ask for a measurement or a map of the sea floor",
+     "means": "that means you ask for just what came later",
+     "next": "next, say why it was so hard to get"
+    },
+    {
+     "see": "one slip outweighs all the others",
+     "means": "that means test it",
+     "next": "next, ask how else it could have come about"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-far-by-then",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the Atlantic between Europe and North America",
+      "v": "2.5",
+      "a": "25 kilometers"
+     },
+     {
+      "c": "Australia on its way north",
+      "v": "7",
+      "a": "70 kilometers"
+     },
+     {
+      "c": "the two sides of a fast ridge in the Pacific",
+      "v": "15",
+      "a": "150 kilometers"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a map or globe if there is one",
+   "setup": "{c}: about {v} centimeters a year",
+   "ask": "how far since you were born? draw it as a line in true size, if it fits on the sheet or on a few taped together | how far in 1,000 years? | how far in 1 million years? compare: {a} | find something on the map that is about that far apart | what do you take for granted when you reckon like this? name two things | write one sentence that a news reader could say, with number and unit",
+   "watch": [
+    {
+     "see": "your million-year number is larger than the Earth",
+     "means": "that means the units slipped",
+     "next": "next, 100 centimeters are a meter, 1,000 meters a kilometer"
+    },
+    {
+     "see": "your line since birth is shorter than your arm for a slow plate",
+     "means": "that means you have it",
+     "next": "next, say why nobody feels that"
+    },
+    {
+     "see": "you write: the speed must have stayed the same",
+     "means": "that means you have seen the weak point",
+     "next": "next, ask how one could check it on the sea floor"
+    },
+    {
+     "see": "you say: soon they will be together again",
+     "means": "that means soon has to be put in numbers",
+     "next": "next, write how many million years"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "plate edges, earthquakes, mountains": "plate-tectonics",
+  "did Mesosaurus live in fresh or salty water?": "the opened pages differ; the point holds for both: it was small and lived near the shore; not scored",
+  "layers of the Earth": "earths-layers"
+ },
+ "jobs": {
+  "why always": "ask game: why several traces beat one",
+  "find the error": "ask game: worked sums and arguments",
+  "new use": "card jury-of-1915"
+ },
+ "sources": [
+  "https://ucmp.berkeley.edu/history/wegener.html (opened: book 1915; forces far too weak; his guess of over 250 centimeters a year; accepted in the late 1960s)",
+  "https://science.nasa.gov/earth/earth-observatory/alfred-wegener (opened: talk on January 6, 1912; Mesosaurus, Cynognathus, Lystrosaurus, Glossopteris; traces of ice; the driving force still debated)",
+  "https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move (opened: about as fast as fingernails grow; measured with GPS)",
+  "https://oceanexplorer.noaa.gov/facts/mid-ocean-ridge.html (opened: Mid-Atlantic Ridge 2 to 5 centimeters a year, East Pacific Rise 6 to 16)",
+  "https://en.wikipedia.org/wiki/Mesosaurus (opened: about 275 million years old, mostly about 70 centimeters long, shallow coastal and salty water; the NASA page says freshwater)",
+  "from memory: South America and Africa began to part about 130 million years ago; Atlantic there about 5,000 kilometers wide; oldest sea floor about 180 to 200 million years, oldest rocks on land about 4 billion; Marie Tharp drew the map of the ridge in the 1950s"
+ ],
+ "lines": {
+  "trace": "what kind of trace for moving continents is this?",
+  "trace.f": "remains or prints of old life",
+  "trace.r": "the edges or the rocks fit together",
+  "trace.c": "signs of cold or warmth that do not fit the place today",
+  "trace.m": "known only from the 1950s on",
+  "trace.w1": "it could not swim over oceans",
+  "trace.w2": "its seeds were too heavy to be blown so far",
+  "trace.w3": "a small swimmer of shallow water",
+  "trace.w4": "a land animal on both sides",
+  "trace.w5": "they lived on one land",
+  "trace.w6": "they went separate ways once the lands had parted",
+  "trace.w7": "like two torn pieces of paper",
+  "trace.w8": "the true edge of the continent",
+  "trace.w9": "one chain, now cut by an ocean",
+  "trace.w10": "like lines of print across a tear",
+  "trace.w11": "the same age and kind on both sides",
+  "trace.w12": "one old mountain belt, now in two parts",
+  "trace.w13": "the land once lay near the pole",
+  "trace.w14": "it was once warm enough for forests",
+  "trace.w15": "it was cold there once",
+  "trace.w16": "one ice sheet on one land",
+  "trace.w17": "reefs need warm sea",
+  "trace.w18": "it once lay where deserts are",
+  "trace.w19": "mapped in the 1950s",
+  "trace.w20": "found by drilling in the 1960s",
+  "trace.w21": "seen in the 1960s",
+  "trace.w22": "measured to millimeters",
+  "trace.w23": "floor is made and swallowed again",
+  "trace.w24": "from 1968 on",
+  "drift.i1": "How far is that in 1 million years?",
+  "drift.i1.why": "3 million centimeters; 100,000 of them are a kilometer",
+  "drift.i2": "How long did it take?",
+  "drift.i2.why": "40 kilometers in a million years; fossils and sea floor say about 130 million, which fits well",
+  "drift.i3": "What moves about as fast?",
+  "drift.i3.why": "so nobody feels it, and over millions of years it makes an ocean",
+  "drift.i4": "How far off was he?",
+  "drift.i4.why": "he could not measure it well with the tools of 1915",
+  "drift.i5": "What speaks against this?",
+  "drift.i5.why": "whoever can cross an ocean turns up on many shores; it was small and lived in shallow water",
+  "drift.i6": "What made this hard to believe later?",
+  "drift.i6.why": "continents are of lighter rock than the sea floor, and no sunken bridges were found",
+  "drift.i7": "Is this alone enough as proof?",
+  "drift.i7.why": "together with rocks, fossils and ice it becomes strong",
+  "drift.i8": "What are the lines of print?",
+  "drift.i8.why": "edges can fit by chance, but not ten lines of print as well",
+  "drift.i9": "What is the simplest reading?",
+  "drift.i9.why": "in the north there were warm swamps at that time, so it was not cold everywhere",
+  "drift.i10": "What was their best reason?",
+  "drift.i10.why": "the Moon and the turning Earth cannot shove a continent through rock",
+  "drift.i11": "What is right?",
+  "drift.i11.why": "that something happened and how it happened are two questions",
+  "drift.i12": "What is wrong with this?",
+  "drift.i12.why": "he died in Greenland in 1930; the ridges were mapped in the 1950s",
+  "drift.i13": "What does this show?",
+  "drift.i13.why": "it moves away to both sides, like two belts",
+  "drift.i14": "How fast has it moved away?",
+  "drift.i14.why": "10 million centimeters divided by 5 million years",
+  "drift.i15": "What is right?",
+  "drift.i15.why": "it creeps very slowly, as ice in a glacier does, though it is solid",
+  "drift.i16": "What do they do?",
+  "drift.i16.why": "a plate carries land and sea floor together",
+  "drift.i17": "Which step does not follow?",
+  "drift.i17.why": "old traces show that they were joined; the speed of today must be measured",
+  "drift.i18": "What is that a year?",
+  "drift.i18.why": "25 divided by 10",
+  "drift.i19": "What was there before Pangaea?",
+  "drift.i19.why": "lands have joined and parted several times",
+  "drift.i20": "What would make this a strong trace?",
+  "drift.i20.why": "they might also just look alike, or have been carried in soil by people",
+  "drift.i21": "Which two ideas could explain it?",
+  "drift.i21.why": "both played a part: it lay farther from the pole, and the Earth was warmer",
+  "drift.i22": "Which find would have hurt Wegener's idea?",
+  "drift.i22.why": "if the Atlantic opened late, its floor must be young; it is",
+  "drift.i23": "What does this show?",
+  "drift.i23.why": "the sea floor gave what had been missing",
+  "drift.i24": "What is fair to say?",
+  "drift.i24.why": "the weight of old, cold plates that sink seems to matter much"
+ }
+}

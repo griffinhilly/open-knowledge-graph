@@ -1,0 +1,888 @@
+{
+ "topic": "ethnocentrism",
+ "learner": "self",
+ "understand": {
+  "what": "ethnocentrism = taking the ways of one's own group as the measure for all others",
+  "feel": "it seldom feels like a prejudice; it feels like plain sense",
+  "signs": "signs: “normal”, “still”, “strange”, “no real ...”, “they have no ...”, “proper”",
+  "everyone": "it is found in many groups, weak and strong; to like one's own food is not yet a judgment on others",
+  "harm": "joined with power it has been used to justify taking land, rule over others and taking children from their families",
+  "after": "way out: describe first, ask what it means to those who do it (cultural relativism), turn the view around; after that you may still judge, with reasons that can be tested"
+ },
+ "can": {
+  "measure": {
+   "claim": "explain",
+   "does": "tells a description, an ethnocentric sentence and a reasoned criticism apart"
+  },
+  "hidden": {
+   "claim": "explain",
+   "does": "finds the word or step that brings the yardstick in"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "describes something familiar as a stranger might"
+  },
+  "rewrite": {
+   "claim": "produce",
+   "does": "rewrites a slanted report"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "is there a measure in it, and whose?"
+  },
+  "yardstick-overlooked": {
+   "looks": "does not notice the hidden measure",
+   "suggests": "it agrees with what one is used to",
+   "next": "who would find this sentence odd?"
+  },
+  "difference-taken-for-judgment": {
+   "looks": "hears a judgment in a plain difference",
+   "suggests": "may expect every comparison to hurt",
+   "next": "which word says better or worse?"
+  },
+  "criticism-forbidden": {
+   "looks": "takes every criticism for ethnocentrism",
+   "suggests": "wants to be fair",
+   "next": "is a reason given that anybody can test?"
+  },
+  "criticism-overlooked": {
+   "looks": "takes a reasoned criticism for a mere description",
+   "suggests": "it sounds calm",
+   "next": "does it say that something is wrong, and why?"
+  },
+  "only-the-others-do-it": {
+   "looks": "thinks only some peoples are ethnocentric",
+   "suggests": "history shows strong examples",
+   "next": "what do small groups say about their neighbors?"
+  },
+  "liking-is-looking-down": {
+   "looks": "thinks liking your own is already looking down",
+   "suggests": "the two often come together",
+   "next": "can you like your soup and leave others theirs?"
+  },
+  "praise-is-no-problem": {
+   "looks": "thinks praise cannot be ethnocentric",
+   "suggests": "praise is friendly",
+   "next": "does it still put the speaker in the middle?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-measure",
+   "can": "measure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "measure",
+    "groups": {
+     "d": "description: it says what happens",
+     "y": "ethnocentric: our own way is the measure",
+     "r": "criticism with a reason that can be tested"
+    },
+    "items": [
+     {
+      "t": "People here eat with the right hand and keep the left on the lap.",
+      "g": "d",
+      "e": {
+       "y": "difference-taken-for-judgment",
+       "r": "wrong-group"
+      },
+      "w": "d1"
+     },
+     {
+      "t": "In this town shops close from one to four.",
+      "g": "d",
+      "e": {
+       "y": "difference-taken-for-judgment",
+       "r": "wrong-group"
+      },
+      "w": "d2"
+     },
+     {
+      "t": "The bride wears red, and guests bring envelopes with money.",
+      "g": "d",
+      "e": {
+       "y": "difference-taken-for-judgment",
+       "r": "wrong-group"
+      },
+      "w": "d3"
+     },
+     {
+      "t": "Three generations sleep in one large room.",
+      "g": "d",
+      "e": {
+       "y": "difference-taken-for-judgment",
+       "r": "wrong-group"
+      },
+      "w": "d4"
+     },
+     {
+      "t": "They greet by touching noses.",
+      "g": "d",
+      "e": {
+       "y": "difference-taken-for-judgment",
+       "r": "wrong-group"
+      },
+      "w": "d5"
+     },
+     {
+      "t": "At the table everyone starts at once, without a word.",
+      "g": "d",
+      "e": {
+       "y": "difference-taken-for-judgment",
+       "r": "wrong-group"
+      },
+      "w": "d6"
+     },
+     {
+      "t": "Most families here own no car and take the tram.",
+      "g": "d",
+      "e": {
+       "y": "difference-taken-for-judgment",
+       "r": "wrong-group"
+      },
+      "w": "d7"
+     },
+     {
+      "t": "Disputes are settled at a meeting under the big tree.",
+      "g": "d",
+      "e": {
+       "y": "difference-taken-for-judgment",
+       "r": "wrong-group"
+      },
+      "w": "d8"
+     },
+     {
+      "t": "Guests refuse twice and accept the third time.",
+      "g": "d",
+      "e": {
+       "y": "difference-taken-for-judgment",
+       "r": "wrong-group"
+      },
+      "w": "d9"
+     },
+     {
+      "t": "Babies are carried on the back until they walk.",
+      "g": "d",
+      "e": {
+       "y": "difference-taken-for-judgment",
+       "r": "wrong-group"
+      },
+      "w": "d10"
+     },
+     {
+      "t": "The two villages pray on different days.",
+      "g": "d",
+      "e": {
+       "y": "difference-taken-for-judgment",
+       "r": "wrong-group"
+      },
+      "w": "d11"
+     },
+     {
+      "t": "They have no real breakfast, only soup.",
+      "g": "y",
+      "e": {
+       "d": "yardstick-overlooked",
+       "r": "yardstick-overlooked"
+      },
+      "w": "y1"
+     },
+     {
+      "t": "People there still eat with their hands.",
+      "g": "y",
+      "e": {
+       "d": "yardstick-overlooked",
+       "r": "yardstick-overlooked"
+      },
+      "w": "y2"
+     },
+     {
+      "t": "He drives on the wrong side of the road, like all of them over there.",
+      "g": "y",
+      "e": {
+       "d": "yardstick-overlooked",
+       "r": "yardstick-overlooked"
+      },
+      "w": "y3"
+     },
+     {
+      "t": "They have no manners: nobody says please.",
+      "g": "y",
+      "e": {
+       "d": "yardstick-overlooked",
+       "r": "yardstick-overlooked"
+      },
+      "w": "y4"
+     },
+     {
+      "t": "Their music has no proper tune.",
+      "g": "y",
+      "e": {
+       "d": "yardstick-overlooked",
+       "r": "yardstick-overlooked"
+      },
+      "w": "y5"
+     },
+     {
+      "t": "A late guest is a lazy guest, whatever they say over there.",
+      "g": "y",
+      "e": {
+       "d": "yardstick-overlooked",
+       "r": "yardstick-overlooked"
+      },
+      "w": "y6"
+     },
+     {
+      "t": "How sad that they have no Christmas.",
+      "g": "y",
+      "e": {
+       "d": "yardstick-overlooked",
+       "r": "yardstick-overlooked"
+      },
+      "w": "y7"
+     },
+     {
+      "t": "People in that country talk far too close to each other.",
+      "g": "y",
+      "e": {
+       "d": "yardstick-overlooked",
+       "r": "yardstick-overlooked"
+      },
+      "w": "y8"
+     },
+     {
+      "t": "The names there are impossible to say.",
+      "g": "y",
+      "e": {
+       "d": "yardstick-overlooked",
+       "r": "yardstick-overlooked"
+      },
+      "w": "y9"
+     },
+     {
+      "t": "They are quite advanced: they already use our kind of kitchen.",
+      "g": "y",
+      "e": {
+       "d": "yardstick-overlooked",
+       "r": "yardstick-overlooked"
+      },
+      "w": "y10"
+     },
+     {
+      "t": "A house without a table is not a home.",
+      "g": "y",
+      "e": {
+       "d": "yardstick-overlooked",
+       "r": "yardstick-overlooked"
+      },
+      "w": "y11"
+     },
+     {
+      "t": "The factory should stop pouring waste into the river: children downstream fall ill.",
+      "g": "r",
+      "e": {
+       "d": "criticism-overlooked",
+       "y": "criticism-forbidden"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "It harms daughters that only sons may go to school there: they cannot read their own contracts.",
+      "g": "r",
+      "e": {
+       "d": "criticism-overlooked",
+       "y": "criticism-forbidden"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "This law is harsh: it lets the owner evict families without notice, and forty lost their homes.",
+      "g": "r",
+      "e": {
+       "d": "criticism-overlooked",
+       "y": "criticism-forbidden"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The company cheats its workers: they get half of the pay it promised them.",
+      "g": "r",
+      "e": {
+       "d": "criticism-overlooked",
+       "y": "criticism-forbidden"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Our school feast is too dear: some pupils stay at home because of the cost.",
+      "g": "r",
+      "e": {
+       "d": "criticism-overlooked",
+       "y": "criticism-forbidden"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "It is unfair that the council meets in a language that a third of the town does not speak.",
+      "g": "r",
+      "e": {
+       "d": "criticism-overlooked",
+       "y": "criticism-forbidden"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Prisoners are held for years without a trial, against the country's own law.",
+      "g": "r",
+      "e": {
+       "d": "criticism-overlooked",
+       "y": "criticism-forbidden"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The old custom is hard on widows: they lose the house they built.",
+      "g": "r",
+      "e": {
+       "d": "criticism-overlooked",
+       "y": "criticism-forbidden"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Our town was wrong to dig up a graveyard, for nobody had asked the families.",
+      "g": "r",
+      "e": {
+       "d": "criticism-overlooked",
+       "y": "criticism-forbidden"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The dam gives us power, but at too high a price: six villages have lost their water.",
+      "g": "r",
+      "e": {
+       "d": "criticism-overlooked",
+       "y": "criticism-forbidden"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Members there say it themselves: the fee keeps the poor out.",
+      "g": "r",
+      "e": {
+       "d": "criticism-overlooked",
+       "y": "criticism-forbidden"
+      },
+      "w": "r11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-hidden-yardstick",
+   "can": "hidden",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "hidden",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A traveler in 1850 (made up) writes: “They have no laws, only meetings where all talk until they agree.”",
+      "a": "The meetings are how law works there.",
+      "no": {
+       "The meetings are a kind of play.": "yardstick-overlooked",
+       "The people had lost their old law books.": "yardstick-overlooked"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“I like my grandmother's soup best.”",
+      "a": "No, it is a liking and measures nobody.",
+      "no": {
+       "Yes, for the speaker puts her own food first.": "liking-is-looking-down",
+       "Yes, for soup is part of a culture.": "liking-is-looking-down"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Only Europeans were ever ethnocentric.”",
+      "a": "peoples elsewhere whose own name means the true people",
+      "no": {
+       "Europeans who learned other languages": "only-the-others-do-it",
+       "Europeans who stayed at home": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“To avoid ethnocentrism you may never criticize another group.”",
+      "a": "You may, once you understand it and give reasons.",
+      "no": {
+       "Right, every criticism is a prejudice.": "criticism-forbidden",
+       "Wrong, for our own ways are the best.": "yardstick-overlooked"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“This school is strange: pupils sweep the rooms themselves.”",
+      "a": "“strange”",
+      "no": {
+       "“sweep”": "goes-beyond-the-text",
+       "“pupils”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The villagers believe that plants can heal. Our doctors know better.”",
+      "a": "“believe” and “know”",
+      "no": {
+       "“plants” and “doctors”": "goes-beyond-the-text",
+       "“villagers” and “our”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“They wear costumes. We wear clothes.”",
+      "a": "the same thing under two names",
+      "no": {
+       "two kinds of cloth": "yardstick-overlooked",
+       "two kinds of weather": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“They are wonderful, simple people, as we once were.”",
+      "a": "It puts them behind us on a road.",
+      "no": {
+       "It is praise, so nothing is wrong.": "praise-is-no-problem",
+       "It says that they are not wonderful.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A child who grew up with chopsticks sees a fork for the first time: “They stab their food!”",
+      "a": "The view works in every direction.",
+      "no": {
+       "Forks are really dangerous.": "goes-beyond-the-text",
+       "The child has bad manners.": "yardstick-overlooked"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In 1906 William Graham Sumner wrote about ethnocentrism. Others had used the idea some decades before.",
+      "a": "He made the word widely known.",
+      "no": {
+       "He was the first person to think of it.": "goes-beyond-the-text",
+       "He was the first ethnocentric person.": "only-the-others-do-it"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A government once took children from Indigenous families and put them in schools to make them like the majority.",
+      "a": "Our way of life is the only good one.",
+      "no": {
+       "Every way of life deserves the same respect.": "goes-beyond-the-text",
+       "All families need more free time.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "One town laughs at how the next town speaks. An empire forbids a language.",
+      "a": "the power behind the thought",
+      "no": {
+       "the thought that ours is best": "goes-beyond-the-text",
+       "the number of words": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A researcher feels disgust at a dish.",
+      "a": "note it, then ask what the dish means there",
+      "no": {
+       "hide it and write that all is well": "criticism-forbidden",
+       "write that the dish is disgusting": "yardstick-overlooked"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A survey asks in all countries: “How often do you eat at the table with your family?”",
+      "a": "that people eat at tables",
+      "no": {
+       "that people eat": "goes-beyond-the-text",
+       "that people have ever been asked": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "On a school map the writer's own country lies in the middle.",
+      "a": "when people think the middle is a fact",
+      "no": {
+       "when the map is larger than a page": "goes-beyond-the-text",
+       "when another map uses other colors": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In a film all heroes speak as we do, and all villains have an accent.",
+      "a": "that our speech is the good one",
+      "no": {
+       "that villains can learn languages": "goes-beyond-the-text",
+       "that films need sound": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Nobody queues here. People have no order.” In fact each newcomer asks who came last.",
+      "a": "an order that is heard, not seen",
+      "no": {
+       "a hurry that everybody there was in": "goes-beyond-the-text",
+       "a line that was very long": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“They kiss when they greet, so they are warmer than we are.”",
+      "a": "what a kiss means",
+      "no": {
+       "how often they greet": "goes-beyond-the-text",
+       "how warm the day is": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One report says: “Their houses have no chairs.” Another says: “Their houses lack chairs.”",
+      "a": "that chairs ought to be there",
+      "no": {
+       "that chairs are expensive": "goes-beyond-the-text",
+       "that chairs were stolen": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Columbus discovered America.”",
+      "a": "from the view of people in Europe",
+      "no": {
+       "from the view of the people who lived there": "yardstick-overlooked",
+       "from no view at all": "yardstick-overlooked"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A nurse notes that a patient refuses to look at her. The patient's friend explains: “That is how we show respect.”",
+      "a": "A sign was read by the nurse's rule.",
+      "no": {
+       "The patient was being rude to the nurse.": "yardstick-overlooked",
+       "The friend had no right to speak.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“We are all ethnocentric, so it does not matter.”",
+      "a": "from “all” to “does not matter”",
+      "no": {
+       "from “we” to “all ethnocentric”": "only-the-others-do-it",
+       "from “ethnocentric” to “all”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“I have friends from many countries, so I cannot be ethnocentric.”",
+      "a": "You can still take your own way as the measure.",
+      "no": {
+       "Right, friends make it impossible.": "yardstick-overlooked",
+       "Then your friends must be ethnocentric.": "only-the-others-do-it"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A judge from abroad says: “By your own law this man should have had a trial.”",
+      "a": "It uses their own rule as the measure.",
+      "no": {
+       "Judges cannot be ethnocentric.": "goes-beyond-the-text",
+       "It is said in a calm voice.": "yardstick-overlooked"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A museum has a room called History, for our country, and a room called Peoples, for all others.",
+      "a": "We have a history, they have customs.",
+      "no": {
+       "We have many peoples, they have history.": "goes-beyond-the-text",
+       "All have the same share of rooms.": "yardstick-overlooked"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Old: “They waste time with long greetings.” New: “Greetings are long; people ask after the whole family.”",
+      "a": "The act is told, the grade is gone.",
+      "no": {
+       "The greeting has become shorter.": "goes-beyond-the-text",
+       "The bad grade has become a good one.": "praise-is-no-problem"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Old: “They are backward.” New: “They are different from normal people.”",
+      "a": "No, “normal” is the yardstick now.",
+      "no": {
+       "Yes, “different” is a neutral word.": "yardstick-overlooked",
+       "Yes, “normal” is a friendly word.": "praise-is-no-problem"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Farmers call the wind that brings rain the good wind. Their neighbors, who dry fish, call it the bad wind.",
+      "a": "Good and bad here depend on what you need.",
+      "no": {
+       "One of the two has it wrong.": "yardstick-overlooked",
+       "Wind can be neither felt nor named.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "After a year abroad a student finds the greeting at home odd.",
+      "a": "The home way has become visible.",
+      "no": {
+       "The home way has changed.": "goes-beyond-the-text",
+       "The student has lost all culture.": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-the-view-around",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "a soccer match",
+      "wrong": "the ball must be holy, for only two people may touch it with their hands"
+     },
+     {
+      "scene": "people at a bus stop who look at their phones",
+      "wrong": "they ask a small mirror for advice"
+     },
+     {
+      "scene": "a birthday with a cake",
+      "wrong": "the group sings so that the small fires go out"
+     },
+     {
+      "scene": "a morning in a gym",
+      "wrong": "people run without getting anywhere, as a punishment"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "you are a researcher from very far away; you watch {scene} and know nothing about it",
+   "ask": "write eight sentences on what you see; no word may give away what it is | use one wrong but sensible explanation, for example: {wrong} | then read it to somebody, or read it again yourself tomorrow: how long until the thing is clear? | mark the sentence that would hurt if somebody wrote it about you | rewrite that sentence so that the people in it would nod",
+   "watch": [
+    {
+     "see": "the text laughs at the people",
+     "means": "that is easy, and it is the point",
+     "next": "which word laughs? change it"
+    },
+    {
+     "see": "you give away what it is",
+     "means": "the usual name slips in",
+     "next": "describe hands, things and sounds"
+    },
+    {
+     "see": "your explanation is absurd",
+     "means": "good researchers' errors are sensible",
+     "next": "ask what an honest stranger would think"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "rewrite-a-travel-report",
+   "can": "rewrite",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "old": "They have no real houses, they still live in tents, and they do not know what a door is.",
+      "odd": "He knocks on the air before he comes in."
+     },
+     {
+      "old": "They cannot cook; everything is eaten raw or cold.",
+      "odd": "She burns her food until it is brown and calls it done."
+     },
+     {
+      "old": "They sit in silence for an hour and call that a meeting.",
+      "odd": "He speaks before the last speaker has finished breathing."
+     },
+     {
+      "old": "They have no proper names; everybody is called after an animal.",
+      "odd": "She is called Baker and cannot bake."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "from an old travel report (made up for this card): “{old}”",
+   "ask": "underline each word that measures: “no real”, “still”, “strange”, “proper” | write next to it: measured by what? | write the report again in four sentences: what happens, who does it, what the people might say about it, what you do not know | then two sentences in which the people describe the traveler: “{odd}” | last: is there anything here you would criticize? if so, give a reason that could be tested",
+   "watch": [
+    {
+     "see": "the new text is empty",
+     "means": "the facts went out with the judgments",
+     "next": "keep what was seen"
+    },
+    {
+     "see": "the people now appear perfect",
+     "means": "praise is a yardstick too",
+     "next": "let them have a quarrel or a dull day"
+    },
+    {
+     "see": "the traveler becomes a fool",
+     "means": "then you only turned the yardstick around",
+     "next": "describe, do not pay back"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "whose-measure",
+  "counterexample": "find-the-hidden-yardstick (liking your own is not yet ethnocentrism)",
+  "find the error": "find-the-hidden-yardstick",
+  "new use": "turn-the-view-around",
+  "makes something": "rewrite-a-travel-report"
+ },
+ "left_out": {
+  "cultural relativism in full": "next page",
+  "which practices are wrong": "people argue; the game only asks whether a reason is given",
+  "events of persecution in detail": "history pages; named in one sentence here"
+ },
+ "sources": [
+  "https://openstax.org/books/introduction-anthropology/pages/1-3-overcoming-ethnocentrism",
+  "https://openstax.org/books/introduction-anthropology/pages/1-6-cross-cultural-comparison-and-cultural-relativism",
+  "https://dx.doi.org/10.5964/jspp.v2i1.264 (summary only)"
+ ],
+ "lines": {
+  "measure": "what does the sentence do?",
+  "measure.d": "description: it says what happens",
+  "measure.y": "ethnocentric: our own way is the measure",
+  "measure.r": "criticism with a reason that can be tested",
+  "measure.d1": "it says what happens, no more",
+  "measure.d2": "hours are given, nobody is graded",
+  "measure.d3": "what is worn and what is brought",
+  "measure.d4": "a fact about a house",
+  "measure.d5": "the act is named without wonder",
+  "measure.d6": "a difference from other tables, but no grade",
+  "measure.d7": "it tells how people get around",
+  "measure.d8": "place and way of settling, no more",
+  "measure.d9": "the rule is described",
+  "measure.d10": "how it is done, not whether it should be",
+  "measure.d11": "a difference without a rank",
+  "measure.y1": "“real” means like ours",
+  "measure.y2": "“still” says that they ought to have stopped",
+  "measure.y3": "“wrong” is measured by the speaker's road",
+  "measure.y4": "Respect may be shown in other ways. “Please” is the speaker's sign",
+  "measure.y5": "“proper” is what the speaker is used to",
+  "measure.y6": "The speaker's clock is used to measure their politeness",
+  "measure.y7": "Their year is measured by the speaker's feast",
+  "measure.y8": "“too close” for whom? for the speaker",
+  "measure.y9": "their own speakers say them with ease",
+  "measure.y10": "praise, with our kitchen as the finish line",
+  "measure.y11": "home is defined by our furniture",
+  "measure.r1": "harm is named, and it can be checked",
+  "measure.r2": "the reason is what it does to people",
+  "measure.r3": "a rule, its effect, a number",
+  "measure.r4": "promise and pay can be compared",
+  "measure.r5": "criticism of one's own group, with a reason",
+  "measure.r6": "what is wrong with it is said and can be counted",
+  "measure.r7": "measured by that country's own law",
+  "measure.r8": "the harm to them is the reason",
+  "measure.r9": "the reason: nobody asked those it belonged to",
+  "measure.r10": "gain and loss are both named",
+  "measure.r11": "the criticism comes from inside, with its reason",
+  "hidden.i1": "what did the traveler not notice?",
+  "hidden.i1.why": "law was measured by courts and paper",
+  "hidden.i2": "is this ethnocentrism?",
+  "hidden.i2.why": "it would be if she said that whoever does not eat it does not know what food is",
+  "hidden.i3": "which case breaks it?",
+  "hidden.i3.why": "many groups near and far have seen themselves as the middle",
+  "hidden.i4": "which reply is right?",
+  "hidden.i4.why": "understanding first; then reasons that can be tested",
+  "hidden.i5": "which word brings in the yardstick?",
+  "hidden.i5.why": "in Japan many schools do it; there a school without it may look strange",
+  "hidden.i6": "which pair of words sets the rank?",
+  "hidden.i6.why": "their knowledge is called belief before anybody has tested it",
+  "hidden.i7": "what does the pair show?",
+  "hidden.i7.why": "“costume” makes their everyday clothes look like a show",
+  "hidden.i8": "what is wrong with this praise?",
+  "hidden.i8.why": "“as we once were” turns living people into our past",
+  "hidden.i9": "what does this show?",
+  "hidden.i9.why": "what we do can look odd as well",
+  "hidden.i10": "which sentence is right?",
+  "hidden.i10.why": "Boris Bizumic, a scholar, traced the idea to Ludwig Gumplowicz, among others",
+  "hidden.i11": "which thought stood behind it?",
+  "hidden.i11.why": "with power behind it, the thought did deep harm that is felt today",
+  "hidden.i12": "what differs most?",
+  "hidden.i12.why": "a like thought, with very different means to act on it",
+  "hidden.i13": "what is the useful next step?",
+  "hidden.i13.why": "the feeling tells you something about where you come from",
+  "hidden.i14": "what is hidden in the question?",
+  "hidden.i14.why": "many families eat on a mat; the question would count them as never",
+  "hidden.i15": "when does it become a problem?",
+  "hidden.i15.why": "any place can be the middle of a round earth",
+  "hidden.i16": "what does the film teach without saying so?",
+  "hidden.i16.why": "a yardstick can sit in who plays whom",
+  "hidden.i17": "what did the speaker miss?",
+  "hidden.i17.why": "no order often means: not the order I know",
+  "hidden.i18": "what is measured by our own rule?",
+  "hidden.i18.why": "for them it may be as plain as a nod",
+  "hidden.i19": "what does “lack” add?",
+  "hidden.i19.why": "“lack” measures by our living room",
+  "hidden.i20": "from whose view is this written?",
+  "hidden.i20.why": "for those who lived there strangers arrived",
+  "hidden.i21": "what went wrong first?",
+  "hidden.i21.why": "in some groups people lower their eyes before somebody they respect",
+  "hidden.i22": "which step fails?",
+  "hidden.i22.why": "that many do it is a reason to watch for it",
+  "hidden.i23": "which reply is best?",
+  "hidden.i23.why": "it sits in habits of thought, not in the list of friends",
+  "hidden.i24": "why is this not simply ethnocentric?",
+  "hidden.i24.why": "one way to criticize fairly is to ask whether a group keeps its own rules",
+  "hidden.i25": "what does the plan say?",
+  "hidden.i25.why": "the names of rooms can hold a yardstick too",
+  "hidden.i26": "what got better?",
+  "hidden.i26.why": "the reader can now think about it",
+  "hidden.i27": "is it better?",
+  "hidden.i27.why": "different from whom? say what they do",
+  "hidden.i28": "what does this show?",
+  "hidden.i28.why": "the same wind, two measures",
+  "hidden.i29": "what has happened?",
+  "hidden.i29.why": "you see your own glasses once you have worn others"
+ }
+}

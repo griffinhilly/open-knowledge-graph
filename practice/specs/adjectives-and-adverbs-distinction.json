@@ -1,0 +1,1117 @@
+{
+ "topic": "adjectives-and-adverbs-distinction",
+ "learner": "self",
+ "understand": {
+  "job": "ask what the word tells about: a person or thing: adjective; a verb, an adjective, another adverb or a whole sentence: adverb",
+  "link": "after a verb that links (is, seems, sounds, tastes, feels, looks, grew, turned) the word tells about the subject: adjective",
+  "two": "the same verb can link or act: the cook looked angry; the cook looked angrily at the pan",
+  "ending": "the ending proves nothing: friendly and lonely are adjectives; fast, hard, late and well can be adverbs",
+  "pairs": "some pairs are not twins: hard and hardly, late and lately, near and nearly",
+  "guides": "drive slow and shine bright are old, normal English; many school books ask for slowly; I feel good and I feel well are both right"
+ },
+ "can": {
+  "two": {
+   "claim": "produce",
+   "does": "chooses both forms in one sentence"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "checks the reason, not only the word"
+  },
+  "scene": {
+   "claim": "transfer",
+   "does": "shows a feeling with the one form and an action with the other"
+  },
+  "defend": {
+   "claim": "explain",
+   "does": "finds the sentence that breaks a false rule"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "ly-after-a-link": {
+   "looks": "uses the form with -ly after a verb that links",
+   "suggests": "may have learned that verbs take adverbs",
+   "next": "put is in its place: the soup is wonderful"
+  },
+  "plain-form-after-an-action": {
+   "looks": "uses the short form for how somebody does something",
+   "suggests": "normal in some ways of speaking",
+   "next": "school writing mostly asks for the other form: how does she do it?"
+  },
+  "both-turned-round": {
+   "looks": "turns both round",
+   "suggests": "may be guessing, or may go by the sound",
+   "next": "do one half at a time"
+  },
+  "trusts-the-reason": {
+   "looks": "accepts a right answer with a false reason",
+   "suggests": "may check the answer only",
+   "next": "use the same reason on friendly dog and on run fast"
+  },
+  "goes-by-the-ending": {
+   "looks": "goes by -ly",
+   "suggests": "the ending is right very often",
+   "next": "ask: what does the word tell about?"
+  },
+  "doubts-a-right-answer": {
+   "looks": "rejects a right answer",
+   "suggests": "may miss the ending -ly",
+   "next": "ask: what does the word tell about?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-gaps-two-forms",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "two",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The soup smelled ___, so Dad stirred it ___.",
+      "a": "wonderful … carefully",
+      "no": {
+       "wonderfully … carefully": "ly-after-a-link",
+       "wonderful … careful": "plain-form-after-an-action",
+       "wonderfully … careful": "both-turned-round"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The crowd was ___, but it moved ___.",
+      "a": "nervous … slowly",
+      "no": {
+       "nervously … slowly": "ly-after-a-link",
+       "nervous … slow": "plain-form-after-an-action",
+       "nervously … slow": "both-turned-round"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ana seemed ___ and answered ___.",
+      "a": "calm … politely",
+      "no": {
+       "calmly … politely": "ly-after-a-link",
+       "calm … polite": "plain-form-after-an-action",
+       "calmly … polite": "both-turned-round"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The bread looked ___, yet it sold ___.",
+      "a": "strange … quickly",
+      "no": {
+       "strangely … quickly": "ly-after-a-link",
+       "strange … quick": "plain-form-after-an-action",
+       "strangely … quick": "both-turned-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The room grew ___ as she spoke ___.",
+      "a": "silent … sadly",
+      "no": {
+       "silently … sadly": "ly-after-a-link",
+       "silent … sad": "plain-form-after-an-action",
+       "silently … sad": "both-turned-round"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The cloth feels ___; it was woven ___.",
+      "a": "soft … skillfully",
+      "no": {
+       "softly … skillfully": "ly-after-a-link",
+       "soft … skillful": "plain-form-after-an-action",
+       "softly … skillful": "both-turned-round"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The guide sounded ___ and pointed ___ at the map.",
+      "a": "angry … wildly",
+      "no": {
+       "angrily … wildly": "ly-after-a-link",
+       "angry … wild": "plain-form-after-an-action",
+       "angrily … wild": "both-turned-round"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The plums tasted ___, so we chewed ___.",
+      "a": "bitter … cautiously",
+      "no": {
+       "bitterly … cautiously": "ly-after-a-link",
+       "bitter … cautious": "plain-form-after-an-action",
+       "bitterly … cautious": "both-turned-round"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The sky turned ___, and we ran home ___.",
+      "a": "dark … immediately",
+      "no": {
+       "darkly … immediately": "ly-after-a-link",
+       "dark … immediate": "plain-form-after-an-action",
+       "darkly … immediate": "both-turned-round"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Kofi was ___ and counted ___.",
+      "a": "patient … loudly",
+      "no": {
+       "patiently … loudly": "ly-after-a-link",
+       "patient … loud": "plain-form-after-an-action",
+       "patiently … loud": "both-turned-round"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "She looked ___ at the lock; it was ___.",
+      "a": "closely … rusty",
+      "no": {
+       "close … rusty": "plain-form-after-an-action",
+       "closely … rustily": "ly-after-a-link",
+       "close … rustily": "both-turned-round"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The judge spoke ___, for the case was ___.",
+      "a": "seriously … terrible",
+      "no": {
+       "serious … terrible": "plain-form-after-an-action",
+       "seriously … terribly": "ly-after-a-link",
+       "serious … terribly": "both-turned-round"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "He tasted the sauce ___; it seemed ___.",
+      "a": "carefully … perfect",
+      "no": {
+       "careful … perfect": "plain-form-after-an-action",
+       "carefully … perfectly": "ly-after-a-link",
+       "careful … perfectly": "both-turned-round"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The bell rang ___ and the hall became ___.",
+      "a": "suddenly … empty",
+      "no": {
+       "sudden … empty": "plain-form-after-an-action",
+       "suddenly … emptily": "ly-after-a-link",
+       "sudden … emptily": "both-turned-round"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "We felt ___ for the switch; the wall was ___.",
+      "a": "blindly … wet",
+      "no": {
+       "blind … wet": "plain-form-after-an-action",
+       "blindly … wetly": "ly-after-a-link",
+       "blind … wetly": "both-turned-round"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The dog sniffed ___ at the shoe; it smelled ___.",
+      "a": "curiously … awful",
+      "no": {
+       "curious … awful": "plain-form-after-an-action",
+       "curiously … awfully": "ly-after-a-link",
+       "curious … awfully": "both-turned-round"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Mei plays ___, but her drum sounds ___.",
+      "a": "beautifully … odd",
+      "no": {
+       "beautiful … odd": "plain-form-after-an-action",
+       "beautifully … oddly": "ly-after-a-link",
+       "beautiful … oddly": "both-turned-round"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The nurse smiled ___, and I felt ___.",
+      "a": "warmly … safe",
+      "no": {
+       "warm … safe": "plain-form-after-an-action",
+       "warmly … safely": "ly-after-a-link",
+       "warm … safely": "both-turned-round"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Leo turned the page ___; the ending was ___.",
+      "a": "nervously … happy",
+      "no": {
+       "nervous … happy": "plain-form-after-an-action",
+       "nervously … happily": "ly-after-a-link",
+       "nervous … happily": "both-turned-round"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "They argued ___ until everybody was ___.",
+      "a": "bitterly … tired",
+      "no": {
+       "bitter … tired": "plain-form-after-an-action",
+       "bitterly … tiredly": "ly-after-a-link",
+       "bitter … tiredly": "both-turned-round"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The lake looked ___, but the water was ___.",
+      "a": "peaceful … icy",
+      "no": {
+       "peacefully … icy": "ly-after-a-link",
+       "peaceful … icily": "ly-after-a-link",
+       "peacefully … icily": "both-turned-round"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The song is ___, and it sounds ___.",
+      "a": "simple … cheerful",
+      "no": {
+       "simply … cheerful": "ly-after-a-link",
+       "simple … cheerfully": "ly-after-a-link",
+       "simply … cheerfully": "both-turned-round"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The milk smelled ___ and tasted ___.",
+      "a": "sour … horrible",
+      "no": {
+       "sourly … horrible": "ly-after-a-link",
+       "sour … horribly": "ly-after-a-link",
+       "sourly … horribly": "both-turned-round"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The players felt ___ and seemed ___.",
+      "a": "proud … calm",
+      "no": {
+       "proudly … calm": "ly-after-a-link",
+       "proud … calmly": "ly-after-a-link",
+       "proudly … calmly": "both-turned-round"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Our street became ___ when the bus grew ___.",
+      "a": "quiet … rare",
+      "no": {
+       "quietly … rare": "ly-after-a-link",
+       "quiet … rarely": "ly-after-a-link",
+       "quietly … rarely": "both-turned-round"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The wall is ___, but it feels ___.",
+      "a": "rough … warm",
+      "no": {
+       "roughly … warm": "ly-after-a-link",
+       "rough … warmly": "ly-after-a-link",
+       "roughly … warmly": "both-turned-round"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Her answer sounded ___; her face stayed ___.",
+      "a": "honest … serious",
+      "no": {
+       "honestly … serious": "ly-after-a-link",
+       "honest … seriously": "ly-after-a-link",
+       "honestly … seriously": "both-turned-round"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The cave was ___, and the air tasted ___.",
+      "a": "narrow … strange",
+      "no": {
+       "narrowly … strange": "ly-after-a-link",
+       "narrow … strangely": "ly-after-a-link",
+       "narrowly … strangely": "both-turned-round"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The old king seemed ___ and was ___.",
+      "a": "weak … bitter",
+      "no": {
+       "weakly … bitter": "ly-after-a-link",
+       "weak … bitterly": "ly-after-a-link",
+       "weakly … bitterly": "both-turned-round"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The dough feels ___ and smells ___.",
+      "a": "heavy … fresh",
+      "no": {
+       "heavily … fresh": "ly-after-a-link",
+       "heavy … freshly": "ly-after-a-link",
+       "heavily … freshly": "both-turned-round"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "She packed ___ and locked the door ___.",
+      "a": "hastily … silently",
+      "no": {
+       "hasty … silently": "plain-form-after-an-action",
+       "hastily … silent": "plain-form-after-an-action",
+       "hasty … silent": "both-turned-round"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The owl turned its head ___ and blinked ___.",
+      "a": "slowly … wisely",
+      "no": {
+       "slow … wisely": "plain-form-after-an-action",
+       "slowly … wise": "plain-form-after-an-action",
+       "slow … wise": "both-turned-round"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "He looked ___ at the bill and paid ___.",
+      "a": "angrily … quickly",
+      "no": {
+       "angry … quickly": "plain-form-after-an-action",
+       "angrily … quick": "plain-form-after-an-action",
+       "angry … quick": "both-turned-round"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "The choir sang ___, and we clapped ___.",
+      "a": "bravely … wildly",
+      "no": {
+       "brave … wildly": "plain-form-after-an-action",
+       "bravely … wild": "plain-form-after-an-action",
+       "brave … wild": "both-turned-round"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Read it ___ and answer ___.",
+      "a": "thoroughly … honestly",
+      "no": {
+       "thorough … honestly": "plain-form-after-an-action",
+       "thoroughly … honest": "plain-form-after-an-action",
+       "thorough … honest": "both-turned-round"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "The cook tasted the stew ___ and nodded ___.",
+      "a": "cautiously … happily",
+      "no": {
+       "cautious … happily": "plain-form-after-an-action",
+       "cautiously … happy": "plain-form-after-an-action",
+       "cautious … happy": "both-turned-round"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "The guard felt ___ in his pockets and sighed ___.",
+      "a": "nervously … heavily",
+      "no": {
+       "nervous … heavily": "plain-form-after-an-action",
+       "nervously … heavy": "plain-form-after-an-action",
+       "nervous … heavy": "both-turned-round"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "The ice broke ___ and melted ___.",
+      "a": "suddenly … rapidly",
+      "no": {
+       "sudden … rapidly": "plain-form-after-an-action",
+       "suddenly … rapid": "plain-form-after-an-action",
+       "sudden … rapid": "both-turned-round"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Zara grew the plums ___ and sold them ___.",
+      "a": "patiently … proudly",
+      "no": {
+       "patient … proudly": "plain-form-after-an-action",
+       "patiently … proud": "plain-form-after-an-action",
+       "patient … proud": "both-turned-round"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "They dug ___ and whispered ___.",
+      "a": "secretly … excitedly",
+      "no": {
+       "secret … excitedly": "plain-form-after-an-action",
+       "secretly … excited": "plain-form-after-an-action",
+       "secret … excited": "both-turned-round"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-the-reason-good",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reason",
+    "groups": {
+     "a": "answer and reason are right",
+     "r": "right answer, wrong reason",
+     "w": "the answer is wrong"
+    },
+    "items": [
+     {
+      "t": "“The dog is FRIENDLY.”\nAn adjective, because it tells about the dog.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“She runs FAST.”\nAn adverb, because it tells how she runs.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“A FAST train”\nAn adjective, because it tells about the train.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“The soup tastes GOOD.”\nAn adjective, because it tells about the soup.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“He works HARD.”\nAn adverb, because it tells how he works.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“A VERY old map”\nAn adverb, because it tells how old.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“The LATE bus”\nAn adjective, because it tells about the bus.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“The bus came LATE.”\nAn adverb, because it tells when it came.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“A LONELY island”\nAn adjective, because it tells about the island.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“LUCKILY, nobody fell.”\nAn adverb, because it tells about the whole sentence.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“She sings WELL.”\nAn adverb, because it tells how she sings.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“The leaves turned YELLOW.”\nAn adjective, because it tells about the leaves.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“He looked ANGRILY at us.”\nAn adverb, because it tells how he looked at us.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“An ELDERLY man”\nAn adjective, because it tells about the man.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-answer"
+      }
+     },
+     {
+      "t": "“She sings BEAUTIFULLY.”\nAn adverb, because all words with “-ly” are.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“The dog is HUNGRY.”\nAn adjective, because it has no “-ly.”",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“A COLD lake”\nAn adjective, because it stands before another word.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“He spoke QUIETLY.”\nAn adverb, because it stands last.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“The bread smells FRESH.”\nAn adjective, because it is short.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“SUDDENLY it rained.”\nAn adverb, because it stands first.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“They came SOON.”\nAn adverb, because “soon” is a short word.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“The boy seems HAPPY.”\nAn adjective, because it names a feeling.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“We walked SLOWLY.”\nAn adverb, because walking is slow.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“A QUIET street”\nAn adjective, because streets are things you see.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“She OFTEN calls.”\nAn adverb, because it follows “she.”",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“The cloth feels SOFT.”\nAn adjective, because you touch cloth.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“He ran home QUICKLY.”\nAn adverb, because it follows “home.”",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“The clock is LOUD.”\nAn adjective, because the verb is short.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-answer"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“The dog is FRIENDLY.”\nAn adverb, because of “-ly.”",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“She runs FAST.”\nAn adjective, because it tells what a runner she is.",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“The soup tastes GOOD.”\nAn adverb, because it tells how the soup tastes.",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“A LIVELY street”\nAn adverb, because of “-ly.”",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“He works HARD.”\nAn adjective, because hard work is work.",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“A VERY old map”\nAn adjective, because it stands before “old map.”",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“The bus came LATE.”\nAn adjective, because it tells about the bus.",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“The leaves turned YELLOW.”\nAn adverb, because it follows “turned.”",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“An UGLY hat”\nAn adverb, because of “-ly.”",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“She sings WELL.”\nAn adjective, because it has no “-ly.”",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“We get up EARLY.”\nAn adjective, because it tells about us.",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“The music sounds STRANGE.”\nAn adverb, because it tells how it sounds.",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“He jumped HIGH.”\nAn adjective, because it tells about him.",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“A SILLY joke”\nAn adverb, because of “-ly.”",
+      "g": "w",
+      "e": {
+       "a": "goes-by-the-ending",
+       "r": "goes-by-the-ending"
+      },
+      "w": "w28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "looked-angry-looked-angrily",
+   "can": "scene",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Leo looked angry.",
+      "b": "Leo looked angrily at the lock.",
+      "d": "a face; an action with the eyes"
+     },
+     {
+      "a": "The nurse felt careful.",
+      "b": "The nurse felt carefully for the switch.",
+      "d": "what she was like; how her hand moved"
+     },
+     {
+      "a": "The bear smelled bad.",
+      "b": "The bear smelled badly.",
+      "d": "nobody wants to be near it; its nose does not work well"
+     },
+     {
+      "a": "Mei hardly worked.",
+      "b": "Mei worked hard.",
+      "d": "almost not at all; a great deal"
+     },
+     {
+      "a": "They came late.",
+      "b": "They came lately.",
+      "d": "after the time; in these last days"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two lines: 1 {a} | 2 {b}",
+   "ask": "what is the difference? act both, or draw both | answer: {d} | now write a tiny scene of four to six lines in which both words appear and each one is needed | swap them: what does the scene say now? | read it to a partner, with the two words covered; which one would they put where?",
+   "watch": [
+    {
+     "see": "finds both lines the same",
+     "means": "the difference is one ending",
+     "next": "ask: is it about the person, or about something they do?"
+    },
+    {
+     "see": "the scene works with the words swapped",
+     "means": "then it does not need them yet",
+     "next": "add what the person does next"
+    },
+    {
+     "see": "says that people say it with the short form",
+     "means": "many do: he looked at me real angry; it is normal in some ways of speaking",
+     "next": "ask which form a school report would have"
+    },
+    {
+     "see": "thinks hardly means with much effort",
+     "means": "the two words have grown apart",
+     "next": "say: I hardly slept"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "rule-on-trial",
+   "can": "defend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Words with -ly are adverbs.",
+      "b": "a friendly dog, a lonely island",
+      "r": "many are; ask what the word tells about"
+     },
+     {
+      "c": "After a verb you need an adverb.",
+      "b": "The soup tastes good",
+      "r": "after a verb that links, the word tells about the subject"
+     },
+     {
+      "c": "Drive slow is no English.",
+      "b": "road signs, songs and dictionaries have it",
+      "r": "slow has long been used as an adverb, and dictionaries list it; many school books still prefer slowly"
+     },
+     {
+      "c": "You must say I feel well, never I feel good.",
+      "b": "I feel good is what many people say when they are happy",
+      "r": "both are right; well often speaks of health"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the rule on trial: {c}",
+   "ask": "one side defends the rule, the other attacks it; alone, write three lines for each side | the attacker brings sentences, for example: {b} | the defender says what is useful in the rule | the verdict: {r} | look up one of the words in a dictionary: which kinds of word does it name? | write the rule again in one sentence that you would sign",
+   "watch": [
+    {
+     "see": "the defender gives up at once",
+     "means": "most false rules hold a piece of truth",
+     "next": "ask: how often does it help?"
+    },
+    {
+     "see": "says that a dictionary allows everything",
+     "means": "it reports what people write and says where it is informal",
+     "next": "look for a mark such as informal"
+    },
+    {
+     "see": "brings only one example against",
+     "means": "one is enough against always",
+     "next": "ask how strong the rule is without the word always"
+    },
+    {
+     "see": "thinks home speech is wrong",
+     "means": "other kinds of English have their own rules here",
+     "next": "ask which readers expect which form"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one gap at a time": "adjectives-and-adverbs has the game",
+  "drive slow; feel good or well": "guides differ; card, not scored",
+  "link or not": "copular-and-linking-verbs"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/grammar/adjective_or_adverb/index.html"
+ ],
+ "lines": {
+  "two.i1": "which pair fits, in school English?",
+  "two.i1.why": "smelled tells what the soup is like; stirred is something he does, so how",
+  "two.i2": "which pair fits, in school English?",
+  "two.i2.why": "was links to what the crowd is like; moved needs how",
+  "two.i3": "which pair fits, in school English?",
+  "two.i3.why": "seemed links; answered needs how",
+  "two.i4": "which pair fits, in school English?",
+  "two.i4.why": "looked tells what the bread is like; sold needs how",
+  "two.i5": "which pair fits, in school English?",
+  "two.i5.why": "grew means became here; spoke needs how",
+  "two.i6": "which pair fits, in school English?",
+  "two.i6.why": "feels tells what the cloth is like; woven needs how",
+  "two.i7": "which pair fits, in school English?",
+  "two.i7.why": "sounded tells what the guide is like; pointed needs how",
+  "two.i8": "which pair fits, in school English?",
+  "two.i8.why": "tasted tells what the plums are like; chewed needs how",
+  "two.i9": "which pair fits, in school English?",
+  "two.i9.why": "turned means became here; ran home needs when",
+  "two.i10": "which pair fits, in school English?",
+  "two.i10.why": "was links to what Kofi is like; counted needs a word for how",
+  "two.i11": "which pair fits, in school English?",
+  "two.i11.why": "here she does the looking, so how; was links to what the lock is like",
+  "two.i12": "which pair fits, in school English?",
+  "two.i12.why": "spoke needs how; was links",
+  "two.i13": "which pair fits, in school English?",
+  "two.i13.why": "here he does the tasting, so how; seemed links",
+  "two.i14": "which pair fits, in school English?",
+  "two.i14.why": "rang needs how; became links",
+  "two.i15": "which pair fits, in school English?",
+  "two.i15.why": "here feeling is done with the hands, so how; was links",
+  "two.i16": "which pair fits, in school English?",
+  "two.i16.why": "sniffed needs how; the shoe is described after smelled",
+  "two.i17": "which pair fits, in school English?",
+  "two.i17.why": "plays needs how; sounds tells what the drum is like",
+  "two.i18": "which pair fits, in school English?",
+  "two.i18.why": "smiled needs how; I felt tells what I was like",
+  "two.i19": "which pair fits, in school English?",
+  "two.i19.why": "here he does the turning, so how; was links",
+  "two.i20": "which pair fits, in school English?",
+  "two.i20.why": "argued needs how; was links",
+  "two.i21": "which pair fits, in school English?",
+  "two.i21.why": "both verbs link to what a thing is like",
+  "two.i22": "which pair fits, in school English?",
+  "two.i22.why": "is and sounds both link",
+  "two.i23": "which pair fits, in school English?",
+  "two.i23.why": "both verbs tell what the milk is like",
+  "two.i24": "which pair fits, in school English?",
+  "two.i24.why": "felt and seemed both link here",
+  "two.i25": "which pair fits, in school English?",
+  "two.i25.why": "became and grew both mean a change of what something is like",
+  "two.i26": "which pair fits, in school English?",
+  "two.i26.why": "is and feels both link",
+  "two.i27": "which pair fits, in school English?",
+  "two.i27.why": "sounded and stayed both link",
+  "two.i28": "which pair fits, in school English?",
+  "two.i28.why": "was and tasted both link",
+  "two.i29": "which pair fits, in school English?",
+  "two.i29.why": "seemed and was both link to what the king is like",
+  "two.i30": "which pair fits, in school English?",
+  "two.i30.why": "both verbs tell what the dough is like",
+  "two.i31": "which pair fits, in school English?",
+  "two.i31.why": "she does the packing and the locking, so both words tell how",
+  "two.i32": "which pair fits, in school English?",
+  "two.i32.why": "the owl does both, so how, twice",
+  "two.i33": "which pair fits, in school English?",
+  "two.i33.why": "here he does the looking; both need how",
+  "two.i34": "which pair fits, in school English?",
+  "two.i34.why": "sang and clapped both need how",
+  "two.i35": "which pair fits, in school English?",
+  "two.i35.why": "two things to do, so how, twice",
+  "two.i36": "which pair fits, in school English?",
+  "two.i36.why": "the cook does both, so how, twice",
+  "two.i37": "which pair fits, in school English?",
+  "two.i37.why": "here he feels with his hands; both need how",
+  "two.i38": "which pair fits, in school English?",
+  "two.i38.why": "broke and melted both need a word for how",
+  "two.i39": "which pair fits, in school English?",
+  "two.i39.why": "here she does the growing; both need how",
+  "two.i40": "which pair fits, in school English?",
+  "two.i40.why": "dug and whispered both need how",
+  "reason": "somebody explains the word in capitals: what do you say?",
+  "reason.a": "the reason says which word it tells about; that decides",
+  "reason.r": "the answer is right, but the reason would fail with another word",
+  "reason.w": "ask what the word tells about: a person or thing, or something else",
+  "reason.w1": "right, because it tells how she sings; friendly has -ly and is an adjective",
+  "reason.w2": "right, because it tells about the dog; fast has no -ly and can be an adverb",
+  "reason.w3": "right, because it tells about the lake; very stands before another word too and is an adverb",
+  "reason.w4": "right, because it tells how he spoke; in He is quiet the adjective stands last",
+  "reason.w5": "right, because it tells about the bread; well is short and is an adverb",
+  "reason.w6": "right, because it tells how it came; in Cold rain fell an adjective stands first",
+  "reason.w7": "right, because it tells when they came; length decides nothing",
+  "reason.w8": "right, because it tells about the boy; happily names a feeling too",
+  "reason.w9": "right, because it tells how we walked; a slow walk has an adjective",
+  "reason.w10": "right, because it tells about the street, seen or not; a quiet thought too",
+  "reason.w11": "right, because it tells how often she calls; the place decides nothing",
+  "reason.w12": "right, because it tells about the cloth; He touched it softly is about touching too",
+  "reason.w13": "right, because it tells how he ran; the word before it decides nothing",
+  "reason.w14": "right, because it tells about the clock, and is links; the length of the verb decides nothing",
+  "reason.w15": "it tells about the dog, so it is an adjective",
+  "reason.w16": "it tells how she runs, so it is an adverb",
+  "reason.w17": "it tells about the soup, so it is an adjective; tastes links",
+  "reason.w18": "it tells about the street, so it is an adjective",
+  "reason.w19": "it tells how he works, so it is an adverb here",
+  "reason.w20": "it tells how old, so it is an adverb",
+  "reason.w21": "it tells when the bus came, so it is an adverb",
+  "reason.w22": "it tells about the leaves, so it is an adjective; turned links",
+  "reason.w23": "it tells about the hat, so it is an adjective",
+  "reason.w24": "it tells how she sings, so it is an adverb",
+  "reason.w25": "it tells when we get up, so it is an adverb",
+  "reason.w26": "it tells about the music, so it is an adjective; sounds links",
+  "reason.w27": "it tells where or how far he jumped, so it is an adverb",
+  "reason.w28": "it tells about the joke, so it is an adjective"
+ }
+}

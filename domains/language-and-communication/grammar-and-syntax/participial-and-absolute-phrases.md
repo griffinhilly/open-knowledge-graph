@@ -22,60 +22,90 @@ status: validated
 # Participial and Absolute Phrases
 
 ## Core Idea
-A participial phrase uses a present participle (-ing) or past participle (-ed/-en) as the head of a modifier that describes a noun: "Exhausted from the hike, the hikers collapsed." It must be placed so that the noun it modifies is clear. An absolute phrase modifies the entire sentence rather than a single noun and consists of a noun plus a participle (or other modifier): "The sun having set, we lit the campfire." Absolute phrases add descriptive context or scene-setting detail and are set off by commas. Together, these phrase types give writers tools for adding layered detail without creating new independent clauses.
+You can hang extra facts on a sentence without starting a new full sentence. A participial phrase describes a noun in the main clause, as in “Covered in mud, the dog shook itself.” An absolute phrase brings a noun of its own and paints the scene: “Her hands shaking, she opened the letter.” To test one, ask who does that, or who is like that. Is the answer inside the phrase or in the main clause?
 
 ## How It's Best Learned
-Identify participial phrases in published writing and test whether each one modifies a specific noun or the whole sentence. Then practice combining pairs of simple sentences into one sentence using a participial or absolute phrase, noting which type fits each situation.
+1. Cover the main clause and read the phrase alone. Who does that, or who is like that?
+2. If the noun is inside the phrase (“her hands shaking”), the phrase can stand with any main clause.
+3. If there is no noun inside (“holding a lamp”), the doer must be the subject right after the comma.
+4. Take two short sentences and join them. Ask first: is there one doer, or are there two?
+5. With one doer, drop the name: “Seeing the snow, Leo ran outside.” With two, name both: “The bell having rung, the children ran home.”
+6. Check the commas: one for a phrase at the front or end, two in the middle.
+
+If you are stuck, write the phrase as a full sentence, then take out “is,” “was” or “were.”
 
 ## Common Misconceptions
-- Confusing participial phrases with gerund phrases; a gerund phrase functions as a noun (Running is fun), while a participial phrase functions as an adjective modifying a noun.
-- Treating absolute phrases as sentence fragments because they look incomplete; they are grammatically correct modifiers of the whole sentence, set off by commas.
+- You think that an -ing phrase is always an extra. In “Swimming in the lake is fun,” it is the subject and cannot go.
+- You think that a phrase such as “her hands shaking” is a broken sentence. Alone it would be, but here it depends on a main clause.
+- You write “The sun had set, we lit a fire.” Two full sentences need more than a comma. Write “The sun having set, we lit a fire.”
+- You leave out the noun when there are two doers. “Being late, we played cards” says that we were late, not the train.
+- You hang five phrases on one sentence. Two or three are mostly enough.
 
 ## Questions
 
 ```yaml
-- question: "Identify the phrase type in this sentence: 'Her hands trembling, she tore open the envelope.'"
+- question: "“Her hands shaking, Mei opened the letter.” Who or what shakes, and where is it named?"
   type: multiple-choice
   options:
-    - "A participial phrase modifying 'she'"
-    - "A gerund phrase functioning as the subject"
-    - "An absolute phrase modifying the entire sentence"
-    - "A prepositional phrase indicating manner"
+    - "Mei, named after the comma"
+    - "the letter, named at the end"
+    - "the hands, inside the phrase"
+    - "nobody is named"
   answer: 2
-  explanation: "'Her hands trembling' has its own internal subject ('her hands') paired with a participle ('trembling'). It does not modify 'she' — you cannot ask 'which she is trembling?' because the trembling belongs to the hands, not to she. Instead, it establishes the contextual circumstances for the whole action of tearing open the envelope. This is the defining feature of an absolute phrase: a noun + participle (or modifier) unit that modifies the entire main clause rather than a single noun within it."
+  explanation: "The phrase brings its own noun, “her hands.” So it could stand with another main clause, too: “Her hands shaking, the letter fell to the floor.”"
 
-- question: "'Running to catch the bus, the wallet fell from his pocket.' This sentence contains a grammatical error because:"
+- question: "“Running to catch the bus, the wallet fell from his pocket.” What is wrong here?"
   type: multiple-choice
   options:
-    - "'Running' should be 'having run' to indicate a completed action before the fall"
-    - "The participial phrase 'Running to catch the bus' creates a dangling modifier — the wallet cannot be running"
-    - "Participial phrases must come at the end of sentences, not the beginning"
-    - "'Running to catch the bus' is an absolute phrase and is grammatically correct because it modifies the whole sentence"
+    - "“Running” should be “having run” here"
+    - "It says that the wallet was running"
+    - "The phrase has to stand at the end"
+    - "The phrase must always have its own noun"
   answer: 1
-  explanation: "A participial phrase at the start of a sentence must modify the sentence's subject — the first noun the reader encounters in the main clause. Here, 'Running to catch the bus' sits immediately before 'the wallet,' making it appear to modify the wallet. But wallets don't run for buses — the phrase dangles. Option D is tempting but wrong: this is NOT an absolute phrase because it lacks its own internal subject (compare 'His legs pumping, he ran for the bus,' which is absolute). The fix: rewrite so the correct subject follows — 'Running to catch the bus, he felt his wallet fall from his pocket.'"
+  explanation: "The phrase at the front is tied to the subject after the comma, here “the wallet.” Wallets do not run. Better: “Running to catch the bus, he dropped his wallet.” There “he” does both, so the phrase needs no noun of its own."
 
-- question: "An absolute phrase is grammatically incorrect because it lacks a finite verb, making it a sentence fragment."
-  type: true-false
-  answer: false
-  explanation: "Absolute phrases are grammatically correct modifiers, not fragments. They consist of a noun (or pronoun) plus a participle or other modifier, which gives them an internal subject-predicate-like structure even without a finite verb. 'The sun having set' is complete as a modifier — 'the sun' is the noun, 'having set' is the participial element. Set off by commas and attached to a main clause, an absolute phrase is a sophisticated grammatical tool. Fragments lack both the internal structure and the main clause attachment that absolute phrases have."
-
-- question: "A participial phrase placed at the beginning of a sentence must modify the subject of the main clause that follows it."
+- question: "In “The meal over, we washed the plates,” the first three words are fine, although they have no verb."
   type: true-false
   answer: true
-  explanation: "This is the rule that prevents dangling modifiers. Because readers naturally connect an opening participial phrase to the first noun they encounter in the main clause (the subject), the subject of the main clause must be the noun the phrase actually modifies. If the phrase describes something other than the subject — as in 'Driven by hunger, the sandwich disappeared quickly' — the modifier dangles comically. The participial phrase must be placed adjacent to its noun, and in initial position, that noun must be the sentence's subject."
+  explanation: "They depend on the main clause and tell when, and the noun “meal” is named inside. Alone, as a sentence, they would not do."
 
-- question: "What is the key structural difference between a participial phrase and an absolute phrase, and how does that difference determine where each can be placed in a sentence?"
+- question: "In “Folding a map is harder than it looks,” the first three words can be left out like an extra."
+  type: true-false
+  answer: false
+  explanation: "“Folding a map” is the subject: it is what is harder, and without it no sentence is left. In “Folding a map, Leo whistled,” those words can go."
+
+- question: "Join each pair into one sentence without “and”: “The train was late. We played cards.” and “Leo saw the snow. He ran outside.” Why does one need a noun in the first part?"
   type: short-answer
-  answer: "A participial phrase modifies a specific noun and must be placed close to that noun (or it dangles). An absolute phrase has its own internal noun-participle pair and modifies the entire sentence — not any single noun — so it can be placed anywhere (beginning, middle, end) without dangling risk."
-  explanation: "The structural distinction is internal subject: an absolute phrase contains its own noun ('the sun having set'), while a participial phrase borrows its subject from the main clause. Because an absolute phrase doesn't need to 'attach' to any particular noun in the main clause, its placement is flexible. A participial phrase, lacking its own subject, depends entirely on correct placement near its noun for the reader to understand what it modifies. This is why participial phrases can dangle and absolute phrases cannot."
+  answer: "“The train being late, we played cards.” “Seeing the snow, Leo ran outside.” In the first there are two doers: the train is late and we play, so the train must be named. In the second Leo does both."
+  explanation: "Other good answers begin like this: “Because the train was late …” The point is who does what."
 ```
 
 ## Explainer
 
-From your work with verb phrases and prepositional phrases, you know that phrases are multi-word units that function as a single grammatical element. Participial and absolute phrases extend that toolkit into modifier territory — they let you layer descriptive information into a sentence without creating a new independent clause. The payoff is prose that feels compact and sophisticated rather than choppy.
+A film shows many things at once: a woman at a table, her hands shaking, a lamp swinging. How can a sentence do that?
 
-A **participial phrase** takes a present participle (-ing form) or past participle (-ed/-en form) and uses it to modify a noun, functioning like an extended adjective. "Exhausted from the hike, the hikers collapsed" — here, "Exhausted from the hike" modifies "the hikers." Notice that the phrase borrows heavily from verb phrase structure: "exhausted" still carries its verb-like sense of an action or state, and it can take its own modifiers ("from the hike"). The crucial rule is placement: a participial phrase must sit as close as possible to the noun it modifies, or you risk a **dangling modifier** — the comic error of "Running down the street, the bus passed me by," where the bus appears to be running.
+The part that could stand alone as a sentence is the **main clause**. A **phrase** is a group of words that works as one part. You can hang small phrases on one main clause:
 
-An **absolute phrase** looks similar but behaves differently in one key way: it modifies the entire sentence rather than a single noun. The structural signature is a noun (or pronoun) paired with a participle or modifier — "The sun having set, we lit the campfire." Here "The sun" is not the subject of the main sentence; it has its own mini-subject-verb relationship within the absolute phrase. Think of it as a subordinate clause with its finite verb stripped away. This is why absolute phrases can coexist with any subject in the main clause — they stand apart from it.
+“Her hands shaking, the lamp swinging above her, she opened the letter.”
 
-The practical tool for telling them apart: ask "what does this phrase modify?" If the answer is a specific noun in the main clause, it's participial. If the answer is the whole situation or event described by the main clause, it's absolute. Try it: "Her hands trembling, she opened the letter." Can you point to a single noun being modified? No — "her hands trembling" gives the context for the entire action of opening. That's an absolute phrase. Both types are grammatically set off by commas and can appear at the beginning, middle, or end of a sentence, giving you flexible rhythmic options for varying your prose.
+The first kind of phrase describes a noun of the main clause: “Covered in mud, the dog shook itself.” Who is covered? The dog, right after the comma.
+
+The second kind brings its own noun: “The sun having set, we lit a fire.” What has set? The sun, inside the phrase.
+
+Forms such as “covered” and “holding” are called **participles**. So some books call the first kind a **participial phrase**. The second they call an **absolute phrase**, since it is not tied to a noun in the main clause.
+
+Work through this example: “The guests had left. We ate the last cake.”
+
+1. Who left? The guests. Who ate? We. That makes two doers.
+2. So the phrase must name its own noun, “the guests.”
+3. Change “had left” into “having left”: “The guests having left.”
+4. Add a comma and the main clause: “The guests having left, we ate the last cake.”
+5. Check it. “Having left, we ate the last cake” would say that we left.
+
+With one doer, the name goes. “Leo saw the snow. He ran outside” becomes “Seeing the snow, Leo ran outside.”
+
+Sometimes no “-ing” is needed: “The meal over, we washed the plates.”
+
+Here is a lookalike: “Folding a map is hard.” Here the “-ing” words work as a noun, so they make a **gerund phrase**. It is the subject and cannot be left out.
+
+Use these phrases with care. A small phrase shows what goes on around the main thing, and the main clause holds the news.

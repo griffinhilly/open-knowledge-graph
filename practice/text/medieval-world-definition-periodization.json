@@ -1,0 +1,210 @@
+{
+ "title": "What does medieval mean?",
+ "intro": "You are learning what “medieval” stands for and where its dividing lines fit. You also learn where they cut through the middle of a history.",
+ "errors": {
+  "before-or-after": {
+   "means": "The strip you chose ends before that year or begins after it. You may have read only one of the two dates.",
+   "next": "Check: is the year larger than the first number and smaller than the second?"
+  },
+  "europe-as-the-measure": {
+   "means": "You chose the line that is best known in Europe. It can feel like the natural end.",
+   "next": "Ask what happened in the place that the chapter is about."
+  },
+  "another-place": {
+   "means": "This line is a big event, but it belongs to another place.",
+   "next": "Read the name of the place once more."
+  },
+  "too-wide-passes": {
+   "means": "The sentence is true somewhere, so it may sound right. It says too much.",
+   "next": "Put “everywhere” or “always” to the test. Name one place where it fails."
+  },
+  "fair-seems-wrong": {
+   "means": "A fair sentence can go against a familiar picture.",
+   "next": "Ask which word would have to be false."
+  },
+  "wrong-or-wide": {
+   "means": "A false sentence and a sentence that is too wide fail for different reasons.",
+   "next": "Add “in Western Europe”. If it is then true, it was too wide."
+  }
+ },
+ "tasks": {
+  "where-does-the-line-fall": {
+   "title": "Where does it fall?",
+   "about": "This checks that you can see which histories a dividing line cuts through."
+  },
+  "fair-too-wide-or-false": {
+   "title": "Fair, too wide or false?",
+   "about": "This checks that you can tell a fair sentence about the period from one that is too wide or wrong."
+  },
+  "four-strips-two-lines": {
+   "title": "Four strips, two lines",
+   "materials": "a long strip of paper, ruler, pencil and scissors",
+   "setup": "Make four strips from 400 to 1600, all to one scale: an inch for a hundred years.\nA. {a}\nB. {b}\nC. {c}\nD. {d}",
+   "say": "Draw the four strips under one another and enter the dates. Draw one line down at 500 and one at 1500.\nSay for each strip what the two lines cut through.\nIn each strip, color the stretch that belongs together best, in your view. Give each stretch a name that says something about the place.\nWould one pair of lines suit all four? Write your answer, with two dates as reasons.",
+   "watch": [
+    {
+     "see": "If the colored stretches do not match:",
+     "means": "This is what the strips show.",
+     "next": "Find where two of them do match, and ask whether there is a link."
+    },
+    {
+     "see": "If a strip looks empty:",
+     "means": "It shows what was written down here, not all that happened.",
+     "next": "Find one more date for it in a book."
+    },
+    {
+     "see": "If you called the stretch in China medieval too:",
+     "means": "Some historians do and say why, and others do not.",
+     "next": "Ask what would be in the middle between what."
+    },
+    {
+     "see": "If the Mongols turn up in two strips:",
+     "means": "You found a link between regions.",
+     "next": "Follow it: in which years, from where to where?"
+    }
+   ],
+   "values": {
+    "Western Europe: 476 last emperor in Rome; 800 Charlemagne crowned; 1088 first university; 1348 plague; 1517 Luther": "Western Europe:\n476 last emperor in Rome\n800 Charlemagne crowned\n1088 first university\n1348 plague\n1517 Luther",
+    "China: 618 Tang; 907 end of the Tang; 960 Song; 1279 Mongol rule; 1368 Ming": "China:\n618 Tang\n907 end of the Tang\n960 Song\n1279 Mongol rule\n1368 Ming",
+    "Baghdad and Cairo: 762 Baghdad founded; about 820 the book on algebra; 1258 Mongols take Baghdad; 1517 Ottomans take Cairo": "Baghdad and Cairo:\n762 Baghdad founded\nabout 820 the book on algebra\n1258 Mongols take Baghdad\n1517 Ottomans take Cairo",
+    "West Africa: about 1235 Mali; 1324 Mansa Musa's journey; about 1352 Ibn Battuta's visit; about 1610 end of Mali": "West Africa:\nabout 1235 Mali\n1324 Mansa Musa's journey\nabout 1352 Ibn Battuta's visit\nabout 1610 end of Mali",
+    "Constantinople: 537 the great church of Hagia Sophia; 1204 plundered by crusaders; 1453 Ottoman conquest": "Constantinople:\n537 the great church of Hagia Sophia\n1204 plundered by crusaders\n1453 Ottoman conquest",
+    "Japan: 794 Heian; about 1008 the Tale of Genji; 1185 rule by shoguns begins": "Japan:\n794 Heian\nabout 1008 the Tale of Genji\n1185 rule by shoguns begins",
+    "Mexico: about 550 Teotihuacan declines; about 900 end of many Maya cities; about 1325 the Aztec capital is founded; 1521 it falls": "Mexico:\nabout 550 Teotihuacan declines\nabout 900 end of many Maya cities\nabout 1325 the Aztec capital is founded\n1521 it falls",
+    "Spain: 711 Muslim conquest; 1085 Toledo changes hands; 1492 Granada falls": "Spain:\n711 Muslim conquest\n1085 Toledo changes hands\n1492 Granada falls"
+   }
+  },
+  "ended-where-for-whom": {
+   "title": "Where, and for whom?",
+   "materials": "paper and pencil",
+   "setup": "A sentence from an old schoolbook:\n“{s}”",
+   "say": "Ask: where? For whom? Who is missing? Compare:\n{w}\nRewrite it in two or three sentences that hold. One way:\n“{r}”\nDid your text become longer? Which words can go again?\nFind a sentence of this kind on a poster, in a film or in a book, and do the same.",
+   "watch": [
+    {
+     "see": "If you struck the sentence out altogether:",
+     "means": "Most such sentences have a true core.",
+     "next": "Ask what is true, and where."
+    },
+    {
+     "see": "If you wrote “maybe” and “perhaps” everywhere:",
+     "means": "The text then says nothing any more.",
+     "next": "Name place and time, and then you can be firm."
+    },
+    {
+     "see": "If you blamed the writer:",
+     "means": "Each time asks its own questions.",
+     "next": "Ask what the writer wanted to know."
+    },
+    {
+     "see": "If you think that our own names will look odd one day:",
+     "means": "This is very likely.",
+     "next": "Pick the one you would bet on."
+    }
+   ],
+   "values": {
+    "The Middle Ages ended in 1500.": "The Middle Ages ended in 1500.",
+    "Western Europe; people who study states, trade by sea and the church": "It fits Western Europe, for people who study states, trade by sea and the church.",
+    "In Western Europe much changed around 1500: printed books, voyages across the Atlantic, a split in the church. In China the Ming ruled on.": "In Western Europe much changed around 1500: printed books, voyages across the Atlantic, a split in the church. In China the Ming ruled on.",
+    "In the Dark Ages knowledge was lost.": "In the Dark Ages knowledge was lost.",
+    "parts of the old western empire in the first centuries after 476": "It fits parts of the old western empire in the first centuries after 476.",
+    "In parts of Western Europe fewer people could read after 500. In Constantinople the old books went on being copied, and from the 700s on many were put into Arabic in Baghdad.": "In parts of Western Europe fewer people could read after 500. In Constantinople the old books went on being copied, and from the 700s on many were put into Arabic in Baghdad.",
+    "In 1492 the New World was discovered.": "In 1492 the New World was discovered.",
+    "Europeans; not the people who lived there": "It speaks for Europeans, not for the people who lived there.",
+    "In 1492 Columbus reached islands where people had lived for thousands of years. For them a time of invasion and disease began.": "In 1492 Columbus reached islands where people had lived for thousands of years. For them a time of invasion and disease began.",
+    "Medieval man lived in a small world.": "Medieval man lived in a small world.",
+    "many villagers, women and men, in many lands": "It fits many villagers, women and men, in many lands.",
+    "Many villagers rarely went far. Traders, pilgrims and envoys did: Ibn Battuta from Morocco saw Mali, India and China.": "Many villagers rarely went far. Traders, pilgrims and envoys did: Ibn Battuta from Morocco saw Mali, India and China."
+   }
+  }
+ },
+ "lines": {
+  "cut.i1": "Which of these had not yet begun in the year 1400? Tap one. Then tap the check mark.",
+  "cut.i1.why": "It begins only in 1438, after 1400. So it had not yet begun.",
+  "cut.i2": "Which event ended the rule of the Song in China? Tap one. Then tap the check mark.",
+  "cut.i2.why": "The Song dynasty ends in 1279. So this is the event asked for.",
+  "cut.i3": "A line at the year 1500: which of these three does it cut in two? Tap one. Then tap the check mark.",
+  "cut.i3.why": "The year 1438 is before 1500 and 1533 is after it. So the line cuts this history.",
+  "cut.i4": "Which of these had not yet begun in the year 1050? Tap one. Then tap the check mark.",
+  "cut.i4.why": "It begins only in 1299, after 1050. So it had not yet begun.",
+  "cut.i5": "Which of these was already over in the year 1220? Tap one. Then tap the check mark.",
+  "cut.i5.why": "It ends in 907, before 1220. So it was already over.",
+  "cut.i6": "A line at the year 500: which of these three does it cut in two? Tap one. Then tap the check mark.",
+  "cut.i6.why": "The year 250 is before 500 and 900 is after it. So the line cuts this history.",
+  "cut.i7": "Which of these had not yet begun in the year 750? Tap one. Then tap the check mark.",
+  "cut.i7.why": "It begins only in 794, after 750. So it had not yet begun.",
+  "cut.i8": "A line at the year 1453: which of these three does it cut in two? Tap one. Then tap the check mark.",
+  "cut.i8.why": "The year 711 is before 1453 and 1492 is after it. So the line cuts this history.",
+  "cut.i9": "Which of these was already over in the year 1300? Tap one. Then tap the check mark.",
+  "cut.i9.why": "It ends in 1279, before 1300. So it was already over.",
+  "cut.i10": "A merchant sets out in the year 850. Which of these could the merchant still find? Tap one. Then tap the check mark.",
+  "cut.i10.why": "The years 618 to 907 take in the year 850. So the merchant could still find it.",
+  "cut.i11": "You write a chapter on Muslim states in Spain: where does it end best? Tap one. Then tap the check mark.",
+  "cut.i11.why": "In 1492 Granada, the last Muslim state in Spain, falls. So the chapter ends well there.",
+  "cut.i12": "A merchant sets out in the year 1100. Which of these could the merchant still find? Tap one. Then tap the check mark.",
+  "cut.i12.why": "The years 960 to 1279 take in the year 1100. So the merchant could still find it.",
+  "cut.i13": "You write a chapter on the Aztec state: where does it end best? Tap one. Then tap the check mark.",
+  "cut.i13.why": "In 1521 the Aztec capital falls to the Spanish and their allies. So the chapter ends well there.",
+  "cut.i14": "A merchant sets out in the year 1250. Which of these could the merchant still find? Tap one. Then tap the check mark.",
+  "cut.i14.why": "The years 1235 to 1610 take in the year 1250. So the merchant could still find it.",
+  "cut.i15": "You write a chapter on Japan under the shoguns: where does it end best? Tap one. Then tap the check mark.",
+  "cut.i15.why": "In 1868 the last shogun of Japan loses power. So the chapter ends well there.",
+  "cut.i16": "Which event ended the Inca state in Peru? Tap one. Then tap the check mark.",
+  "cut.i16.why": "The Spanish take the Inca capital in 1533. So this is the event asked for.",
+  "cut.i17": "A line at the year 1000: which of these three does it cut in two? Tap one. Then tap the check mark.",
+  "cut.i17.why": "The year 762 is before 1000 and 1258 is after it. So the line cuts this history.",
+  "cut.i18": "Which of these was already over in the year 1550? Tap one. Then tap the check mark.",
+  "cut.i18.why": "It ends in 1492, before 1550. So it was already over.",
+  "cut.i19": "Which of these had not yet begun in the year 1200? Tap one. Then tap the check mark.",
+  "cut.i19.why": "It begins only in 1206, after 1200. So it had not yet begun.",
+  "cut.i20": "Which event ended the state that called itself Roman and ruled from Constantinople? Tap one. Then tap the check mark.",
+  "cut.i20.why": "The Ottomans take Constantinople in 1453. So this is the event asked for.",
+  "cut.i21": "You write a chapter on the caliphs in Baghdad: where does it end best? Tap one. Then tap the check mark.",
+  "cut.i21.why": "In 1258 Mongols take Baghdad. So the chapter ends well there.",
+  "cut.i22": "Which event began the split between Catholics and Protestants? Tap one. Then tap the check mark.",
+  "cut.i22.why": "Luther's protest begins in 1517. So this is the event asked for.",
+  "cut.i23": "A merchant sets out in the year 1350. Which of these could the merchant still find? Tap one. Then tap the check mark.",
+  "cut.i23.why": "The years 1206 to 1368 take in the year 1350. So the merchant could still find it.",
+  "cut.i24": "Which of these was already over in the year 950? Tap one. Then tap the check mark.",
+  "cut.i24.why": "It ends in 900, before 950. So it was already over.",
+  "fair": "How does this sentence hold up? Tap one. Then tap the check mark.",
+  "fair.fair": "It says no more than it can. So the sentence is fair.",
+  "fair.wide": "It is true for some places and said of all. So the sentence is too wide.",
+  "fair.false": "It is not true anywhere. So the sentence is false.",
+  "fair.r1": "Place and time are named, and it holds. So the sentence is fair.",
+  "fair.r2": "Bologna is usually dated 1088, Paris about 1150 and Oxford 1167. So the sentence is fair.",
+  "fair.r3": "Eyeglasses turn up there about 1290. So the sentence is fair.",
+  "fair.r4": "The book is the Diamond Sutra of 868. So the sentence is fair.",
+  "fair.r5": "Arabic writers of that century report the journey. So the sentence is fair.",
+  "fair.r6": "The name “Byzantine” came only later. So the sentence is fair.",
+  "fair.r7": "The first name like it is from 1469. So the sentence is fair.",
+  "fair.r8": "The Mongols defeated the Song in that year. So the sentence is fair.",
+  "fair.r9": "The flat-earth story was spread only in the 19th century. So the sentence is fair.",
+  "fair.r10": "Song China did, centuries before Europe. So the sentence is fair.",
+  "fair.r11": "Al-Khwarizmi's book has “al-jabr” in its title. So the sentence is fair.",
+  "fair.r12": "All of these dates are in use. So the sentence is fair.",
+  "fair.r13": "It holds for parts of Europe, while Song China was run by officials who had passed exams. So the sentence is too wide.",
+  "fair.r14": "It holds in parts of the West, but not in Constantinople. So the sentence is too wide.",
+  "fair.r15": "It holds for the Atlantic coasts, while many places saw no change that year. So the sentence is too wide.",
+  "fair.r16": "It holds in much of Europe, but not in Baghdad, Mali or China. So the sentence is too wide.",
+  "fair.r17": "It holds in much of the West, while Chang'an in Tang China was huge. So the sentence is too wide.",
+  "fair.r18": "It holds mostly in Europe, while China had been printing for centuries. So the sentence is too wide.",
+  "fair.r19": "It holds for most Europeans, but not for the people who lived in America. So the sentence is too wide.",
+  "fair.r20": "It holds for many villages, while gold from Mali went very far. So the sentence is too wide.",
+  "fair.r21": "It holds in parts of Europe, while elsewhere caliphs, khans or councils ruled. So the sentence is too wide.",
+  "fair.r22": "It holds for some buildings in Europe, but not for temples in Mexico. So the sentence is too wide.",
+  "fair.r23": "It holds in the western church, but not for Muslims or Buddhists. So the sentence is too wide.",
+  "fair.r24": "It holds for many villages in Western Europe, but not in China or Mexico. So the sentence is too wide.",
+  "fair.r25": "Nobody knew the name then, which is about 1,000 years younger. So the sentence is false.",
+  "fair.r26": "Scholars who admired old Rome shaped the name. So the sentence is false.",
+  "fair.r27": "The Ottomans took the city. So the sentence is false.",
+  "fair.r28": "The Song ruled in China. So the sentence is false.",
+  "fair.r29": "A caliph founded the city in 762. So the sentence is false.",
+  "fair.r30": "Mansa Musa ruled Mali in West Africa. So the sentence is false.",
+  "fair.r31": "The earth is not flat, and educated people knew it. So the sentence is false.",
+  "fair.r32": "Printing with blocks is older and comes from East Asia. So the sentence is false.",
+  "fair.r33": "The Inca state only began to grow about 1438. So the sentence is false.",
+  "fair.r34": "Petrarch used the word to complain. So the sentence is false.",
+  "fair.r35": "The empire lasted until 1922. So the sentence is false.",
+  "fair.r36": "The university is about 400 years older. So the sentence is false."
+ }
+}

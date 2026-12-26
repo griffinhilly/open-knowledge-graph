@@ -26,63 +26,87 @@ status: validated
 # Account Creation and Security
 
 ## Core Idea
-Creating secure online accounts is your first defense against unauthorized access. Key practices include using strong, unique passwords; enabling two-factor authentication when available; carefully reviewing permission requests; and regularly updating security information. Understanding account recovery options prevents permanent lockouts.
+Before you open an account, ask: do I need it, is this the real site, and am I old enough? Many accounts are for people from 13 on, in some countries 16. Under that age, a parent sets it up with you. Give the account a password of its own and only the facts that are required. Then turn on a second step, and set up a way back in case you lose your phone.
 
 ## How It's Best Learned
-Create a new account and notice all the security questions and options. Audit your existing accounts and identify weak passwords shared across sites. Enable two-factor authentication on one account.
+1. On paper, draw the sign-up page of a made-up game.
+2. Mark what is required and what only says “optional”.
+3. Pick a service you know and look up its minimum age. Many services write it in the help pages.
+4. Draw three boxes: “before”, “while” and “after”.
+5. Put these in the right box: second step, real address, backup codes, own password, privacy settings.
+6. With a parent, turn on the second step for one account that you already have. Begin with the mail.
+
+Work alone or with any partner. Open no new account just to practice.
+
+Stuck? Ask: what would go wrong if I left this step out?
 
 ## Common Misconceptions
-- Strong passwords need to be complex but easy to remember.
-- If you never plan to change your password, you don't need to secure it.
-- Security questions can be answered with easily guessed personal information.
+- “Every box must be filled in.” Optional boxes may stay empty.
+- “A wrong birthday is harmless.” You may lose the account and the protection made for young people.
+- “Security questions protect me.” Others can find out your pet or your street, so use a made-up answer.
+- You think a second step is only for banks. Your mail needs it most.
+- “I can always get back in.” That works only if you set up a way back before.
 
 ## Questions
 
 ```yaml
-- question: "A user creates an account with a complex 8-character password ('P@ss!123') and reuses it across 15 different websites. A hacker breaches one site and obtains the password. What is the attacker's most likely next move?"
+- question: "A game says “from 13”. Zoe is 12 and wants to play. What is right?"
   type: multiple-choice
   options:
-    - "Attempt to guess new passwords for the user's other accounts based on patterns"
-    - "Try the same stolen password on all the user's other accounts — a technique called credential stuffing"
-    - "Call the user pretending to be the breached website to obtain updated credentials"
-    - "Nothing — the password was complex enough that it won't work on other sites"
-  answer: 1
-  explanation: "Password reuse is the critical vulnerability here. When attackers obtain a breached password list, they immediately run it against other major services (email, banking, shopping) in automated attacks called credential stuffing. The complexity of the original password is irrelevant — they already have it. Unique passwords per site prevent one breach from cascading. A password manager solves this by generating and storing a different random password for every site."
+    - "Enter a birthday one year earlier"
+    - "Use the account of an older friend"
+    - "Ask a parent about it, or choose another game"
+    - "Leave the birthday out and look what happens"
+  answer: 2
+  explanation: "The rule is there because sites treat the data of young people differently. With a false birthday Zoe loses that protection, and the account can be closed."
 
-- question: "A security advisor says: 'Of all your accounts, your email account most urgently needs two-factor authentication.' Why is this specifically true?"
+- question: "Which account needs a second step first?"
   type: multiple-choice
   options:
-    - "Email accounts store more sensitive personal information than any other account type"
-    - "Email controls password resets for most other accounts — access to email means access to nearly everything else"
-    - "Email providers have weaker authentication infrastructure than banks or financial services"
-    - "Email passwords are more likely to be stolen because they are transmitted in plain text"
+    - "The game played most often"
+    - "The mail account"
+    - "The music service"
+    - "The newest account"
   answer: 1
-  explanation: "Email is the 'master key' of your digital life because most account recovery flows send reset links to your email address. If an attacker gains access to your email, they can click 'Forgot password' on every other service you use — banking, social media, shopping — and take over those accounts as well. This is why email should be the first account protected with 2FA and a strong unique password."
+  explanation: "Messages to reset other passwords go to the mail. Whoever has the mail can open the rest."
 
-- question: "A 16-character password made of four random common words is stronger against brute-force attacks than an 8-character password containing uppercase letters, numbers, and symbols."
+- question: "You lose your phone. The backup codes that you printed can still let you in."
   type: true-false
   answer: true
-  explanation: "Length is the dominant factor in password strength against automated attacks. Password cracking tools try billions of combinations per second, and the number of possible combinations grows exponentially with length. A 16-character password — even if made of recognizable words — has a vastly larger search space than an 8-character password. The symbol-and-number 8-character password feels 'strong' but is relatively short; the longer passphrase resists brute force far better."
+  explanation: "Each code works once in place of the second step. So print them on the first day and keep them at home, not in the phone case."
 
-- question: "Security questions like 'What was your first pet's name?' provide strong account protection because that information is private and personal."
+- question: "A question such as “What was your first pet called?” protects an account well, because only you know the answer."
   type: true-false
   answer: false
-  explanation: "Security questions are often the weakest link in account security. The 'secret' answers — mother's maiden name, first car, childhood street — are frequently discoverable through social media profiles, public records, or social engineering. The professional approach is to treat security question answers like passwords: enter a random nonsense string for each answer (and store it in a password manager). This ensures that even if someone knows your real personal history, they cannot use it to reset your account."
+  explanation: "Friends may know it, and old posts may show it. Make up an answer and keep it in your password manager."
 
-- question: "Why should security question answers be treated like passwords — entered as random nonsense and stored in a password manager — rather than answered honestly?"
+- question: "A site insists on the question “In which street did you grow up?” How do you answer, and why?"
   type: short-answer
-  answer: "Because the information security questions ask for — mother's maiden name, first pet, childhood address, first car — is often publicly available or discoverable through social media, public records, or casual conversation. An attacker who learns your real answers through social engineering or research can bypass your password entirely and reset the account. Using random nonsense answers that only you (and your password manager) know ensures the second factor cannot be defeated by someone who researches your background."
-  explanation: "This flips the common intuition: people assume 'personal' information is private, but in practice it is often the most publicly accessible kind. Security questions were designed for an era before social media; today they are a weak link that adversaries specifically target. Treating them like passwords — opaque, random, stored securely — closes this vulnerability without sacrificing account recovery capability."
+  answer: "With something made up, such as three drawn words, kept in the password manager. The real street can be found out by others."
+  explanation: "The site only compares. It does not check whether the answer is true. Use another answer on each site."
 ```
 
 ## Explainer
 
-From digital literacy fundamentals, you know that your online accounts are essentially doors into your digital life — email, banking, shopping, social media. Account creation is the moment you install the lock on that door. The strength of the lock depends almost entirely on two things: the quality of your password and whether you have a second factor of authentication. Getting these right at account creation is far easier than recovering from a compromised account later.
+A new game wants an account. The button is large and the small print is small. Before you tap, ask three questions. Do I need it? Many sites work without one. Is it the real site? Read the address. Am I old enough?
 
-A **strong password** has three characteristics: it is long (at least 12 characters), it is unique to that account, and it is unpredictable. Length matters most — a 16-character password made of random words is far harder to crack than an 8-character mix of symbols and numbers, because attackers often use automated tools that try billions of combinations per second. The unpredictability requirement means avoiding real words alone, names, birthdates, or anything that could be guessed from your social media profile. The uniqueness requirement is equally critical: if you use the same password everywhere and one site is breached (which happens constantly to large services), attackers try that same password on every other site — this is called **credential stuffing**. A password manager solves both problems at once: it generates long, random, unique passwords for every site and stores them securely so you only need to remember one master password.
+The minimum age is often 13 in the US and 14 to 16 in some countries. US law gives children under 13 special protection, and a parent must agree. A false birthday takes that protection away.
 
-**Two-factor authentication (2FA)** adds a second lock. Even if an attacker has your password, they cannot get in without also controlling your second factor — usually your phone (via SMS code or authenticator app), a physical security key, or biometrics. SMS-based 2FA is better than no 2FA but is weaker than an authenticator app because phone numbers can be hijacked. When setting up an account, enable 2FA before logging out, and save the backup codes the site provides — these let you recover access if you lose your phone. The accounts that most need 2FA are your email (which controls password resets for everything else) and your financial accounts.
+While you sign up, let a password manager, a program that stores passwords, draw the password. Give only what is required. Allow no camera, contacts or place unless the job needs it. Such an allowance is called a permission.
 
-**Security questions** are often the weakest link because the "secret" answers — your mother's maiden name, your first pet, the street you grew up on — are frequently findable through social media or public records. The professional approach is to treat security question answers like passwords: generate a random nonsense string for each answer (e.g., "What was your first car?" → "purple-carpet-14") and store it in your password manager alongside the password. This ensures that even if someone knows your real answers from social engineering, they cannot use that information to reset your account. Finally, when creating accounts, review permissions carefully — mobile apps and websites often request access to contacts, location, or camera beyond what they strictly need, and you can almost always decline these requests without losing the core functionality.
+Afterward, turn on the second step, a second proof at sign-in. A password can be stolen, but then the thief still lacks the second proof. A code by text message is better than none. An authenticator app, which makes codes on your device, is safer. A security key, a small device, is the strongest. A passkey takes the place of the password: your device signs you in, and only on the real site.
+
+**Worked example.** Zoe, 13, joins a drawing site.
+
+1. She types the address herself.
+2. It says “from 13”, so she fits. Her parents know.
+3. She picks the nickname “foxglove9”, not her name.
+4. The manager draws the password.
+5. The phone number is optional, so she leaves it empty.
+6. The site asks for her contacts. She says no.
+7. For the second step she picks the app. Ten backup codes go into a drawer.
+8. In the settings, only friends may write to her.
+
+If a site asks security questions, give made-up answers and keep them in the manager. Close an account that you no longer need. If something is odd, such as a wish for your picture or for silence at home, leave. Then tell an adult you trust, also if you already sent something. It is not your fault.
 
 

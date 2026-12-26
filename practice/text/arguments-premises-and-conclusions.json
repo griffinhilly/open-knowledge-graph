@@ -1,0 +1,219 @@
+{
+ "title": "Premises and conclusions",
+ "intro": "You are learning what premises, the reasons, and conclusions, the claims, do in an argument. You also learn to find the premise that nobody said.",
+ "errors": {
+  "takes-because-for-proof": {
+   "means": "“Because” stands in arguments and in explanations. You may have gone by the word.",
+   "next": "Ask: does anybody doubt the main statement? If not, the “because” tells how it came about."
+  },
+  "takes-a-reason-for-a-cause": {
+   "means": "A reason shows that something is so. It does not make it so.",
+   "next": "Ask: did this bring it about, or does it let us know?"
+  },
+  "asks-too-much": {
+   "means": "You chose a premise that says much more than is needed. A claim about all is easy to knock down.",
+   "next": "Look for a smaller claim that would also close the gap."
+  },
+  "says-it-again": {
+   "means": "You chose something already said, or the conclusion itself. The gap is what nobody has said.",
+   "next": "Read the reason, then the conclusion. What joins them?"
+  },
+  "off-the-track": {
+   "means": "Your sentence does not join the reason to the conclusion. It may be true and still not help.",
+   "next": "Put it between the two and read all three."
+  }
+ },
+ "tasks": {
+  "shown-or-caused": {
+   "title": "Shown or caused?",
+   "about": "This checks that you can tell a reason for believing from a cause of a known fact."
+  },
+  "the-premise-nobody-said": {
+   "title": "The unsaid premise",
+   "about": "This checks that you can find the premise an everyday argument needs and does not say."
+  },
+  "arrows-from-reasons": {
+   "title": "Arrows from reasons",
+   "materials": "paper and pencil",
+   "setup": "Read:\n“{a}”",
+   "say": "Write each claim into a box of its own. Draw arrows from reason to conclusion. Put a plus between reasons that work only together. A reason is also called a premise.\nNow compare:\n{d}\nSomething changes:\n{q}\nLast, choose a letter to the editor or an advertisement and draw its arrows. Which box has no arrow going into it and none going out?",
+   "watch": [
+    {
+     "see": "If you drew an arrow both ways:",
+     "means": "Each would then prove the other, which goes in a circle.",
+     "next": "Ask which of the two a doubter would accept first."
+    },
+    {
+     "see": "If you gave every reason its own arrow:",
+     "means": "This is right if each one helps alone.",
+     "next": "Cover one and see whether the other still says anything."
+    },
+    {
+     "see": "If you found a box without any arrow:",
+     "means": "It may be decoration: a joke, praise or a picture.",
+     "next": "Strike it and see whether the case changes."
+    },
+    {
+     "see": "If your drawing differs from the one described:",
+     "means": "Texts can be read in more than one way.",
+     "next": "Say in one sentence why you drew it so."
+    }
+   ],
+   "values": {
+    "We should buy the used bike. It costs half as much as a new one, and a mechanic has checked it. Besides, we would keep a good bike out of the trash.": "We should buy the used bike. It costs half as much as a new one, and a mechanic has checked it. Besides, we would keep a good bike out of the trash.",
+    "cheap and checked: each speaks for it, and stronger together; out of the trash is a reason of its own: a second arrow": "“Cheap” and “checked” each speak for it, and they are stronger together.\n“Out of the trash” is a reason of its own, with a second arrow.",
+    "the mechanic was the seller's brother: which arrow becomes weaker, which one stays?": "The mechanic turns out to be the seller's brother. Which arrow becomes weaker, and which one stays?",
+    "The recording cannot be from 1920. You can hear a jet plane in it, and jet planes did not fly before 1939.": "The recording cannot be from 1920. You can hear a jet plane in it, and jet planes did not fly before 1939.",
+    "the plane and the year only work together: draw a plus between them and one arrow": "The plane and the year only work together. Draw a plus between them and one arrow.",
+    "it was not a jet but thunder: what is left of the argument?": "It was not a jet but thunder. What is left of the argument?",
+    "Homework should be shorter on Fridays. Many students have matches on Saturday, some work at the weekend, and most teachers do not read it before Tuesday anyway.": "Homework should be shorter on Fridays. Many students have matches on Saturday, some work at the weekend, and most teachers do not read it before Tuesday anyway.",
+    "three reasons, three arrows: each speaks for it without the others": "Three reasons, three arrows: each speaks for it without the others.",
+    "the matches are moved to Sunday: how many arrows are left?": "The matches are moved to Sunday. How many arrows are left?",
+    "The lake is safe to drink from only if it was tested. Nobody has tested it. So we do not drink from it, and we have to carry water.": "The lake is safe to drink from only if it was tested. Nobody has tested it. So we do not drink from it, and we have to carry water.",
+    "a chain: the first two together give do not drink; that conclusion is a premise for the last: carry water": "This is a chain. The first two together give “we do not drink from it”.\nThat conclusion is a premise for the last one: “we have to carry water”.",
+    "a ranger has tested it yesterday: which links of the chain fall?": "A ranger tested it yesterday. Which links of the chain fall?"
+   }
+  },
+  "the-other-side-at-its-best": {
+   "title": "The other side at its best",
+   "materials": "paper and pencil",
+   "setup": "The claim:\n“{c}”",
+   "say": "First note which side you are nearer to. Keep it to yourself if you like. Then write the best argument for the other side: two premises and a conclusion, in words its own people would use. A premise is a reason.\nIf you are for the claim, the other side is:\n“{o}”\nReasons its people give:\n{g}\nWrite the premise that your argument leaves unsaid. Read it as somebody of that side. Would they nod?\nLast: which single premise would you have to doubt to stay with your own view?",
+   "watch": [
+    {
+     "see": "If the other side sounds foolish:",
+     "means": "You built a straw figure, which is easy to push over.",
+     "next": "Use the reason that gives you the most trouble."
+    },
+    {
+     "see": "If you only wrote “No, because it is wrong.”:",
+     "means": "This is the conclusion once more.",
+     "next": "Add one premise with a fact in it."
+    },
+    {
+     "see": "If you changed your mind a little:",
+     "means": "A good argument can do that, and it is no defeat.",
+     "next": "Write down what moved you."
+    },
+    {
+     "see": "If you keep your view and know the best reason against it:",
+     "means": "Your view now stands more firmly.",
+     "next": "Name what would have to be true for you to give it up."
+    }
+   ],
+   "values": {
+    "school should start an hour later": "School should start an hour later.",
+    "it should stay as it is": "School should start when it starts now.",
+    "families have to leave for work; the afternoon would end in the dark; clubs and matches would move": "Families have to leave for work.\nThe afternoon would end in the dark.\nClubs and matches would move.",
+    "the park should be closed to bikes": "The park should be closed to bikes.",
+    "bikes should stay allowed": "Bikes should stay allowed.",
+    "for many it is the only safe way to school; most ride slowly; a painted lane could solve the trouble": "For many it is the only safe way to school.\nMost ride slowly.\nA painted lane could solve the trouble.",
+    "zoos should be closed": "Zoos should be closed.",
+    "zoos should stay": "Zoos should stay.",
+    "some kinds are bred there that have died out in the wild; people learn to care; the animals there could not live free": "Some kinds that have died out in the wild are bred there.\nPeople learn to care.\nThe animals there could not live free.",
+    "every pupil should learn an instrument": "Every pupil should learn an instrument.",
+    "it should be a free choice": "It should be a free choice.",
+    "who has to play often stops for good; the hours are missing elsewhere; other arts count too": "People who have to play often stop for good.\nThe hours are missing elsewhere.\nOther arts count too."
+   }
+  }
+ },
+ "lines": {
+  "bec": "What does the part after “because” do here? Tap one. Then tap the check mark.",
+  "bec.show": "It is a reason to believe the claim, so this is an argument.",
+  "bec.cause": "It tells how a known fact came about, so this is an explanation.",
+  "bec.r1": "The bike does not bring Kim home but lets us know, so it is a reason to believe the claim.",
+  "bec.r2": "That Kim is home is known and the canceled class brought it about, so it tells how the fact came about.",
+  "bec.r3": "Nobody doubts that the glass broke and the cat is the cause, so it tells how the fact came about.",
+  "bec.r4": "The fur did not bring the cat but is a sign of it, so it is a reason to believe the claim.",
+  "bec.r5": "The digit sum is something that can convince a doubter, so it is a reason to believe the claim.",
+  "bec.r6": "That you came by train is clear and the reason tells why, so it tells how the fact came about.",
+  "bec.r7": "The coins did not bring the Romans but are evidence of them, so it is a reason to believe the claim.",
+  "bec.r8": "The yellow color is plain to see and the breakdown is what causes it, so it tells how the fact came about.",
+  "bec.r9": "The barking is what makes us believe in a dog, so it is a reason to believe the claim.",
+  "bec.r10": "Everybody hears the barking and the mail sets it off, so it tells how the fact came about.",
+  "bec.r11": "The speed of Venus is a sign that its path is nearer, so it is a reason to believe the claim.",
+  "bec.r12": "The late start is known and the traffic brought it about, so it tells how the fact came about.",
+  "bec.r13": "The shut doors are signs that the show has begun, so it is a reason to believe the claim.",
+  "bec.r14": "The machine did not make the letter late but shows that it is, so it is a reason to believe the claim.",
+  "bec.r15": "Everybody sees the lean and the softer ground causes it, so it tells how the fact came about.",
+  "bec.r16": "The watered garden speaks for somebody living there, so it is a reason to believe the claim.",
+  "bec.r17": "The number 2 proves that the general claim is false, so it is a reason to believe the claim.",
+  "bec.r18": "The win is settled and the training is offered as what led to it, so it tells how the fact came about.",
+  "bec.r19": "The win is still open and the earlier games support a guess, so it is a reason to believe the claim.",
+  "bec.r20": "That the answer is wrong is settled and the slip made it so, so it tells how the fact came about.",
+  "bec.r21": "The rule about even numbers can convince a doubter, so it is a reason to believe the claim.",
+  "bec.r22": "The low lake is known and the lack of snow brought it about, so it tells how the fact came about.",
+  "bec.r23": "Everybody sees that the clock stands still and the battery is the cause, so it tells how the fact came about.",
+  "bec.r24": "The new battery is a trial that shows where the trouble was, so it is a reason to believe the claim.",
+  "gap.i1": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i1.why": "Without it, paper would be no reason to fear the rain.",
+  "gap.i2": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i2.why": "Without it, a long life in Cairo would not make him the one to ask.",
+  "gap.i3": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i3.why": "Without it, a recipe in Portuguese would be no reason to need Paula.",
+  "gap.i4": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i4.why": "Without it, the day would tell nothing about this bank.",
+  "gap.i5": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i5.why": "Without it, no wave would be no sign of anger; ask first whether he saw you.",
+  "gap.i6": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i6.why": "Without it, the size alone would tell nothing about Noor.",
+  "gap.i7": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i7.why": "Without it, a key would prove little; she could have found or borrowed it.",
+  "gap.i8": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i8.why": "Without it, the colors would tell nothing about the age; “most” also shows the weak point.",
+  "gap.i9": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i9.why": "Without it, a steep path would not count against the stroller.",
+  "gap.i10": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i10.why": "Without it, even would not lead to not prime; a number with a divisor between 1 and itself is not prime.",
+  "gap.i11": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i11.why": "Without it, a stranger could still be from here; in a big city the step would fail.",
+  "gap.i12": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i12.why": "Without it, three and four would be no reason to need another tent.",
+  "gap.i13": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i13.why": "Without it, the loaf could be mere decoration.",
+  "gap.i14": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i14.why": "Without it, the cast would be no reason to use the left hand.",
+  "gap.i15": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i15.why": "Without it, May 40 could be a real date.",
+  "gap.i16": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i16.why": "Without it, the silence would tell nothing about the visitor.",
+  "gap.i17": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i17.why": "Without it, speed would be no sign of an exciting book; she may have had to finish it for school.",
+  "gap.i18": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i18.why": "Without it, mammal would not lead to warm-blooded; “only mammals” says more, and it is false, since birds are warm-blooded too.",
+  "gap.i19": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i19.why": "Without it, the year would be no reason to inspect the bridge.",
+  "gap.i20": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i20.why": "Without it, training with the team would not make her the one to ask.",
+  "gap.i21": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i21.why": "Without it, Sam alone at home would prove little; the dog could have had them.",
+  "gap.i22": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i22.why": "Without it, free entry would not mean that no money is needed; the bus may cost something.",
+  "gap.i23": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i23.why": "Without it, two lawyers could still want very different things; that is where the step is weak.",
+  "gap.i24": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i24.why": "Without it, a month without water would not mean dead; a cactus could still live.",
+  "gap.i25": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i25.why": "Without it, he could have watched a recording; that is where the step is weak.",
+  "gap.i26": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i26.why": "Without it, 360 degrees would not rule out a triangle.",
+  "gap.i27": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i27.why": "Without it, half the price would still be money spent for nothing.",
+  "gap.i28": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i28.why": "Without it, one uncle would show nothing about smoking; and it is plainly false, since studies of very many people show that smoking does great harm.",
+  "gap.i29": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i29.why": "Without it, five wins would tell nothing about today; another opponent may be stronger.",
+  "gap.i30": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i30.why": "Without it, the thief could have left by a third way, such as the cellar.",
+  "gap.i31": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i31.why": "Without it, an accent would tell nothing about how long she has been here; and it is plainly false, since many people keep an accent for life.",
+  "gap.i32": "Which unsaid premise does this argument need? Tap one. Then tap the check mark.",
+  "gap.i32.why": "Without it, tomorrow would have nothing to do with free.",
+  "bec.r25": "The boots do not bring Ben back but are a sign that he is, so it is a reason to believe the claim.",
+  "bec.r26": "The full buckets did not make the rain but show that it fell, so it is a reason to believe the claim.",
+  "bec.r27": "The paint can convince somebody who believes the seller, so it is a reason to believe the claim.",
+  "bec.r28": "The hard bread is plain to feel and the open air dried it, so it tells how the fact came about.",
+  "bec.r29": "The closing is known and the cable is what led to it, so it tells how the fact came about.",
+  "bec.r30": "The canceled match is known and the water brought it about, so it tells how the fact came about."
+ }
+}

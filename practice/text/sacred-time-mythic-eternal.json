@@ -1,0 +1,184 @@
+{
+ "title": "Sacred time: lines, circles and now",
+ "intro": "You are learning ways of picturing time in feasts and stories. You will test a theory by the scholar Mircea Eliade against what critics say.",
+ "errors": {
+  "sees-a-line": {
+   "means": "A date may be named, but perhaps it comes round.",
+   "next": "Ask whether it will happen again."
+  },
+  "sees-a-circle": {
+   "means": "Many feasts are yearly, but look at what this sentence says.",
+   "next": "Ask whether the coming round is the point."
+  },
+  "sees-a-present": {
+   "means": "The sentence may only tell of something long ago or yearly.",
+   "next": "Ask whether it says that people are in it now."
+  },
+  "gives-it-to-eliade": {
+   "means": "It may be about his theory, but against it.",
+   "next": "Ask whether it builds the rule or limits it."
+  },
+  "gives-it-to-the-critics": {
+   "means": "It may sound careful.",
+   "next": "Ask whether it names something that his rule does not cover."
+  },
+  "gives-it-to-nobody": {
+   "means": "It may be put in other words.",
+   "next": "Look at the lesson: which side would say so?"
+  }
+ },
+ "tasks": {
+  "line-circle-or-now": {
+   "title": "Line, circle or now?",
+   "about": "This checks that you can tell how a sentence pictures time."
+  },
+  "eliade-or-his-critics": {
+   "title": "Eliade or his critics?",
+   "about": "This checks that you know which side would say what."
+  },
+  "one-day-two-drawings": {
+   "title": "One day, two drawings",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The day:\n{f}",
+   "say": "Draw a circle for the year and put the day on it. Draw a line and put on it what the day tells of, or what changes from year to year. Write what people say or do on that day that makes the first event present; “none” is a fair answer. Compare with this:\n{h}\nSay which of the drawings shows best why the day matters, and what the other one adds.",
+   "watch": [
+    {
+     "see": "If you wrote “This people sees time as a circle”:",
+     "means": "One feast has become a whole people.",
+     "next": "Write “This feast comes round”."
+    },
+    {
+     "see": "If the line stays empty:",
+     "means": "The day may only mark a season.",
+     "next": "Write “season” and leave the line."
+    },
+    {
+     "see": "If you know the day only from outside:",
+     "means": "You can tell what is done, not what it feels like.",
+     "next": "Write “People say that”."
+    }
+   ],
+   "safety": "Choose any day from the list. You do not have to tell what your family believes or keeps.",
+   "values": {
+    "wheel: it comes each year; line: the number of the year grows; now: many people say that they begin anew": "Circle: it comes each year.\nLine: the number of the year grows.\nNow: many people say that they begin anew.",
+    "wheel: each spring; line: it tells of leaving Egypt, once; now: people are to see themselves as if they had left": "Circle: each spring.\nLine: it tells of leaving Egypt, once.\nNow: people are to see themselves as if they had left.",
+    "wheel: each year on the same day; line: the age grows by one; now: hardly, unless somebody tells the story of the day": "Circle: each year on the same day.\nLine: the age grows by one.\nNow: hardly, unless somebody tells the story of the day.",
+    "wheel: each year; line: it recalls a date; now: speeches may say we are still those people": "Circle: each year.\nLine: it recalls a date.\nNow: speeches may say “We are still those people”.",
+    "Ramlila, the plays about Rama in northern India": "“Ramlila”, the plays about Rama in northern India",
+    "wheel: each autumn; line: from Rama’s birth to his return; now: for many who watch, Rama is present": "Circle: each autumn.\nLine: from Rama’s birth to his return.\nNow: for many who watch, Rama is present."
+   }
+  },
+  "answer-the-professor": {
+   "title": "Answer the professor",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Eliade’s rule: myths tell of beginnings, and rituals make the beginning present.\nThe case:\n{c}",
+   "say": "Speak for Eliade: how could he say that the case fits? Write 40 words. Speak for a critic: what does not fit? Write 40 words. Compare with these.\nFor him:\n{a}\nAgainst him:\n{b}\nDecide: does the case fit, half fit or break the rule? Write a better rule that begins with “In many cases”.",
+   "watch": [
+    {
+     "see": "If Eliade can always find a way:",
+     "means": "The rule may be so wide that nothing breaks it.",
+     "next": "Ask what he would accept as a no."
+    },
+    {
+     "see": "If one case makes you throw the theory away:",
+     "means": "You lose what it does explain.",
+     "next": "Write where it helps."
+    },
+    {
+     "see": "If your new rule has the word “all” in it:",
+     "means": "It can break in the same way.",
+     "next": "Say how many cases you know."
+    }
+   ],
+   "values": {
+    "it still sets a model for clever people": "It still sets a model for clever people.",
+    "no beginning of the world, no gods, no ritual; it is a good tale": "It has no beginning of the world, no gods and no ritual. It is a good tale.",
+    "the walk makes that day present": "The walk makes that day present.",
+    "it is a date in history, not the time when the world was made": "It is a date in history, not the time when the world was made.",
+    "the act is repeated and holds the family together": "The act is repeated and holds the family together.",
+    "nobody says it copies an act of the gods": "Nobody says that it copies an act of the gods.",
+    "the first cure is made present; this fits very well": "The first cure is made present. This fits very well.",
+    "ask the healer: perhaps the point is the person, not the first time": "Ask the healer: perhaps the point is the person, not the first time."
+   }
+  }
+ },
+ "lines": {
+  "time": "How does this sentence picture time?",
+  "time.l": "One thing follows another, and each happens once.",
+  "time.c": "The same thing returns after a while.",
+  "time.p": "A first event is said to be here again, and people are in it.",
+  "time.w1": "Two dates, once each.",
+  "time.w2": "A birthday returns, the age does not.",
+  "time.w3": "Step after step.",
+  "time.w4": "It cannot be undone.",
+  "time.w5": "A goal lies at the end of a line.",
+  "time.w6": "Before and after on one line.",
+  "time.w7": "A before and an after.",
+  "time.w8": "Last means that it did not come again.",
+  "time.w9": "Once and once: a beginning and an end.",
+  "time.w10": "The list goes on and does not turn back.",
+  "time.w11": "The number grows each year.",
+  "time.w12": "A turn without a way back.",
+  "time.w13": "The seasons return.",
+  "time.w14": "The row starts anew.",
+  "time.w15": "It returns.",
+  "time.w16": "The week turns.",
+  "time.w17": "“As always” means a return.",
+  "time.w18": "The coming round is what is said here.",
+  "time.w19": "Again and again: a cycle.",
+  "time.w20": "The week has turned.",
+  "time.w21": "A yearly round.",
+  "time.w22": "The year starts over.",
+  "time.w23": "It returns twice daily.",
+  "time.w24": "They come round.",
+  "time.w25": "The text says: in every generation; you are in it.",
+  "time.w26": "Telling and making are one here.",
+  "time.w27": "Here, not long ago.",
+  "time.w28": "“Today”, not “then.”",
+  "time.w29": "The first event is present in the play.",
+  "time.w30": "Stand in it: now.",
+  "time.w31": "The first water is here.",
+  "time.w32": "The first fight is now.",
+  "time.w33": "The same evening, not one like it.",
+  "time.w34": "The first day is here.",
+  "time.w35": "The first one, not a copy.",
+  "time.w36": "Long ago and now are one.",
+  "who": "Who would say this: Eliade, his critics, or neither of them?",
+  "who.e": "It is part of his picture of sacred and ordinary time.",
+  "who.k": "It limits his rule or names cases that do not fit.",
+  "who.n": "It is not in the theory and not in the answers to it.",
+  "who.w1": "The heart of his theory.",
+  "who.w2": "For him myth is about beginnings.",
+  "who.w3": "The first act is the pattern.",
+  "who.w4": "He calls it the eternal return.",
+  "who.w5": "Sacred and ordinary time differ.",
+  "who.w6": "One of his main examples.",
+  "who.w7": "He calls it the terror of history.",
+  "who.w8": "His phrase for the time of beginnings.",
+  "who.w9": "He sees both in one way.",
+  "who.w10": "An act counts because it repeats the first one.",
+  "who.w11": "He says so of traditional people as a whole.",
+  "who.w12": "Geoffrey Kirk named them as cases that do not fit.",
+  "who.w13": "Kirk said the pattern was stretched too far.",
+  "who.w14": "Another of Kirk’s points.",
+  "who.w15": "Jack Goody doubted that the division is found everywhere.",
+  "who.w16": "Wendy Doniger puts the limit there.",
+  "who.w17": "The rule may hide the differences.",
+  "who.w18": "Kirk doubted that they had such ideas.",
+  "who.w19": "A case that his rule does not cover.",
+  "who.w20": "A feast can look back on a date.",
+  "who.w21": "Critics ask for the single case.",
+  "who.w22": "The answer may differ from the theory.",
+  "who.w23": "He speaks of how time is lived, not of clocks.",
+  "who.w24": "Many had fine calendars; nobody here denies it.",
+  "who.w25": "No scholar says so.",
+  "who.w26": "This is another subject.",
+  "who.w27": "Neither side claims that.",
+  "who.w28": "Nobody in this debate says so.",
+  "who.w29": "Eliade sees two in each; his critics see even more variety.",
+  "who.w30": "Wrong, and not part of the debate.",
+  "who.w31": "Nobody says that.",
+  "who.w32": "Both sides study them; neither calls for that.",
+  "who.w33": "They do not, and nobody here says so."
+ }
+}

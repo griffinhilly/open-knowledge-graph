@@ -1,0 +1,135 @@
+{
+ "title": "Preparing vegetables",
+ "intro": "You are learning how to wash, check and size vegetables, and why wet ones turn soggy.",
+ "errors": {
+  "peels-without-washing": {
+   "means": "You may think only the inside counts.",
+   "next": "Ask yourself: what touches the inside when the peeler or the knife goes through?"
+  },
+  "washes-everything-again": {
+   "means": "You may think more is safer.",
+   "next": "Ask yourself: what in the sink could get onto the leaves?"
+  },
+  "throws-too-much": {
+   "means": "You may link a spot with danger.",
+   "next": "Ask yourself: is it only a look, or is it rot, mold or a green potato?"
+  },
+  "keeps-too-much": {
+   "means": "You may want to waste nothing.",
+   "next": "Ask yourself: does cutting away take out all of it?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "wash-it-how": {
+   "title": "Wash it how?",
+   "about": "This checks that you can say what comes before cutting or eating."
+  },
+  "use-cut-away-or-out": {
+   "title": "Use, cut away or out?",
+   "about": "This checks that you can tell a matter of looks from a reason to throw food out."
+  },
+  "five-on-the-list": {
+   "title": "Five on the list",
+   "materials": "Paper and a pencil",
+   "setup": "You plan, and a grown-up uses the knife and stove:\n{list}",
+   "say": "For each, write: wash how, peel or not, which size, dry it? Put the jobs in order. What needs time to dry, what turns brown, and what must not touch the raw meat board? Who does which job? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If washing comes before peeling and cutting:",
+     "means": "The blade carries what is on the skin.",
+     "next": "Do the same for a melon."
+    },
+    {
+     "see": "If you planned to peel everything:",
+     "means": "Most skins can stay on.",
+     "next": "Say for each why it goes or stays."
+    },
+    {
+     "see": "If you gave yourself the washing and drying:",
+     "means": "That is a real part of the work.",
+     "next": "Write down where the clean things lie."
+    },
+    {
+     "see": "If you put soap on the list:",
+     "means": "Food soaks it up.",
+     "next": "Water, hands, a clean brush."
+    }
+   ],
+   "safety": "Paper only. The plan can be cooked with a grown-up, who does the cutting and the heat.",
+   "values": {
+    "a soup and a salad: potatoes, carrots, lettuce, a cucumber, parsley": "A soup and a salad: potatoes, carrots, lettuce, a cucumber, parsley.",
+    "brush potatoes, carrots and cucumber; rinse and dry the lettuce and parsley; the salad is cut first on a clean board": "Brush potatoes, carrots and cucumber.\nRinse and dry the lettuce and parsley.\nThe salad is cut first on a clean board.",
+    "a quick pan of greens: spinach, peppers, mushrooms, an onion, a bag of bean sprouts": "A quick pan of greens: spinach, peppers, mushrooms, an onion, a bag of bean sprouts.",
+    "spinach early, so that it dries; sprouts only cooked until steaming hot; onion first into the pan, spinach last": "Spinach early, so that it dries.\nSprouts only cooked until steaming hot.\nOnion first into the pan, spinach last.",
+    "a tray for the oven: beets, sweet potatoes, a squash, garlic, one green potato": "A tray for the oven: beets, sweet potatoes, a squash, garlic, one green potato.",
+    "brush all, also the squash that is not eaten with its rind; the green potato goes out; beets smaller, since they are hard": "Brush all, also the squash that is not eaten with its rind.\nThe green potato goes out.\nBeets smaller, since they are hard.",
+    "a raw plate for guests: baby carrots marked ready to eat, celery, tomatoes, a melon, radishes": "A raw plate for guests: baby carrots marked ready to eat, celery, tomatoes, a melon, radishes.",
+    "carrots stay as they are; brush the melon and radishes; after cutting, on ice or in the cold within 2 hours": "Carrots stay as they are.\nBrush the melon and radishes.\nAfter cutting, on ice or in the cold within 2 hours."
+   }
+  },
+  "why-is-it-soggy": {
+   "title": "Why is it soggy?",
+   "materials": "Paper and a pencil",
+   "setup": "Somebody shows you this:\n{case}",
+   "say": "Where did the water come from? What does the heat do first: brown the food or boil the water? Which one change would help most? Write the rule in one sentence. Then name a dish in which steam is just what you want. Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your rule speaks of water and heat:",
+     "means": "It fits many dishes.",
+     "next": "Try it on toast and on dumplings."
+    },
+    {
+     "see": "If you wanted only more heat:",
+     "means": "It helps a little. The water is still there.",
+     "next": "Take away the water first."
+    },
+    {
+     "see": "If you blamed the vegetable:",
+     "means": "The same one comes out crisp when it is dry and has room.",
+     "next": "Draw both pans."
+    },
+    {
+     "see": "If you would test it at the stove:",
+     "means": "Water in hot oil spits.",
+     "next": "That is a grown-up’s job. You dry the vegetables."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "spinach, washed and straight into the pan: a green puddle": "Spinach, washed and straight into the pan: a green puddle.",
+    "the water has to steam off first, and that takes the heat away; dry the leaves": "The water has to steam off first, and that takes the heat away.\nDry the leaves.",
+    "potato cubes, two layers deep on the tray: pale and soft": "Potato cubes, two layers deep on the tray: pale and soft.",
+    "they steam each other; one layer with gaps": "They steam each other.\nOne layer with gaps.",
+    "mushrooms, a full pan, on low heat: gray and wet": "Mushrooms, a full pan, on low heat: gray and wet.",
+    "their own water collects; fewer at a time, more heat": "Their own water collects.\nFewer at a time, more heat.",
+    "frozen vegetables, half thawed in their bag, into the pan with the water: limp": "Frozen vegetables, half thawed in their bag, into the pan with the water: limp.",
+    "pour the water away, or put them in frozen and a few at a time": "Pour the water away, or put them in frozen and a few at a time."
+   }
+  }
+ },
+ "lines": {
+  "wash": "What comes before cutting or eating this? Tap one. Then tap the check mark.",
+  "state": "What do you do with it? Tap one. Then tap the check mark.",
+  "wash.r": "Soft or leafy things are rubbed under running water. Soap and other cleaners can soak in.",
+  "wash.b": "A firm skin stands a brush, and dirt sits in its dents. Also when it will be peeled.",
+  "wash.n": "The pack says washed or ready to eat, or it was cooked and sealed. A second wash can bring germs from the sink.",
+  "wash.w1": "Home-grown food has soil and bird dirt on it too.",
+  "wash.w2": "The peeler carries dirt from the skin to the inside.",
+  "wash.w3": "The knife pulls germs from the rough rind into the fruit.",
+  "wash.w4": "The knife goes through the rind and on into the inside.",
+  "wash.w5": "The knife goes through the rind and on into the red part.",
+  "state.u": "This is only a matter of looks.",
+  "state.a": "The bad spot is small and the rest is firm.",
+  "state.o": "Rot, slime or a poison is not only where you can see it.",
+  "state.w1": "Cold weather gives it this color.",
+  "state.w2": "A dry scar is like bark. It grew over long ago.",
+  "state.w3": "Brush or rinse them, then use them.",
+  "state.w4": "The poison is not only in the green part, and cooking does not remove it.",
+  "state.w5": "Sprouting potatoes hold more of the same poison as green ones.",
+  "state.w6": "In soft food mold runs deeper than you can see."
+ }
+}

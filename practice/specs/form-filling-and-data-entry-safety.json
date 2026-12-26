@@ -1,0 +1,766 @@
+{
+ "topic": "form-filling-and-data-entry-safety",
+ "learner": "self",
+ "understand": {
+  "three": "three questions: whose form is it? what is it for? what does it need for that?",
+  "star": "a star (*) means the site requires it; that does not mean it needs it: you may ask, or leave",
+  "min": "data minimization: give what the purpose needs, nothing more",
+  "open": "the form of a stranger’s message is never filled in; open the site your own way",
+  "before": "before Send: read it over, look for boxes that are already ticked, keep a copy or the number of the order",
+  "adult": "under 18: a parent is there before you send a form with your name, address, birthday or money",
+  "auto": "autofill (the browser fills in for you) can put in more than you see: read every field before Send"
+ },
+ "can": {
+  "need": {
+   "claim": "explain",
+   "does": "tells what a purpose needs from what it does not"
+  },
+  "sign": {
+   "claim": "recognize",
+   "does": "sees which signs on a form are normal and which mean stop"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "mends a form that asks too much"
+  },
+  "proof": {
+   "claim": "transfer",
+   "does": "finds slips in a filled-in form before it is sent"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "gives-too-much": {
+   "looks": "would give something that the purpose does not need",
+   "suggests": "a box wants to be filled",
+   "next": "ask: what could they not do without it?"
+  },
+  "gives-too-little": {
+   "looks": "would refuse something without which it cannot work",
+   "suggests": "caution without a measure",
+   "next": "ask: how would the parcel find you?"
+  },
+  "overlooks-the-stop": {
+   "looks": "takes a warning sign for normal",
+   "suggests": "forms make us obedient",
+   "next": "ask: who would want this, and for what?"
+  },
+  "stops-at-everything": {
+   "looks": "takes a normal part of a form for a warning",
+   "suggests": "may have read many warnings",
+   "next": "ask: does it serve the purpose?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-the-purpose-need-it",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "need",
+    "groups": {
+     "y": "yes, it cannot work without it",
+     "n": "no, the purpose works without it"
+    },
+    "items": [
+     {
+      "t": "a newsletter by mail: an email address",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "sending a parcel: the address of the house",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "a haircut on Friday: the time you want",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "borrowing library books: the number of the library card",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "a swimming course: the age group, as groups go by age",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "ordering a T-shirt: the size",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "a lunch order for a class trip: food allergies",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“Write to us, we answer”: a way to reach you",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "a table for tonight: the number of people",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "a train ticket: from where to where",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "a lost-and-found form: what the lost thing looks like",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "a vote on the club’s new name: your choice",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "a sign-up for a chess match: whether you can come on Saturday",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "a newsletter by mail: your birthday",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "a quiz “Which owl are you?”: your school",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "a recipe site: your phone number",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "a flashlight app: your contacts",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "a poll about ice cream: your home address",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "downloading a coloring page: your last name",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "a weather page: the names of your family",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "a contest for drawings, results shown online: the password of your mail",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "a free puzzle: your parents’ jobs",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "a song list: what your house is worth",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "a page with bus times: a photo of you",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "a comment under a video: your full date of birth",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "a question to the zoo about owls: the number of your health insurance",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "hiring a bike for a day: the date",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "a birthday cake with a name on it: the name",
+      "g": "y",
+      "e": {
+       "n": "gives-too-little"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "borrowing a board game: your favorite singer",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "a sign-up for the chess club: how much your parents earn",
+      "g": "n",
+      "e": {
+       "y": "gives-too-much"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "normal-or-stop",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "form",
+    "groups": {
+     "n": "normal",
+     "s": "a reason to stop"
+    },
+    "items": [
+     {
+      "t": "Beside some boxes stands a star, and below: “* required”.",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Optional” stands behind the box for a phone number.",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Before sending you see everything once more.",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“Please enter the date as MM/DD/YYYY.”",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A red line says: “The email address has no @.”",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Links to the privacy policy and to the owner stand at the bottom.",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "After sending, a page shows a number for your request.",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The password box shows dots instead of letters, on the page you opened yourself.",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“Are you a robot? Tap all pictures with a bridge.”",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You came from your bookmark, and the address is the usual one.",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The box for a message says: “Up to 500 characters.”",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“Fill in within 5 minutes or your account is deleted.”",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Between name and town it asks for the password of your mail.",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The form came as a link in a message from a number you do not know.",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The address says “schooI-office.example”, with a capital i for the l.",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A gift card number is asked for as proof that you are real.",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The browser writes “Not secure” beside the address, and the form wants your name.",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“Do not show this form to your parents.”",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Nowhere can you find out who made the form.",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "You have won a contest that you never entered; only your address is missing.",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "To see a video you must type in the code that was just sent to your phone.",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Send a photo of your student card and of your face.”",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A small question mark beside a box explains what to write there.",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The form asks you to choose a day from a calendar.",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A button says “Back”, so that you can change something.",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The ZIP code box takes only five digits.",
+      "g": "n",
+      "e": {
+       "s": "stops-at-everything"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A quiz about dogs wants the number of a bank card “to show your result”.",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The form says: “Answer for your friends too, with their addresses.”",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Behind the form a voice says: “Hurry, do not ask anyone.”",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "You wanted to read a story, and the page asks for your parents’ passwords.",
+      "g": "s",
+      "e": {
+       "n": "overlooks-the-stop"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-form",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the drawing club wants to know who comes on Tuesday",
+      "f": "full name, birthday, address, phone, school, parents’ jobs, favorite color",
+      "v": "first name or nickname, whether you come; for an emergency a parent’s number, asked by the club leader and not online"
+     },
+     {
+      "p": "a site sends one knitting pattern by mail each month",
+      "f": "name, email, phone, age, town, a photo",
+      "v": "email; a name only if you like"
+     },
+     {
+      "p": "the zoo lets people vote on a name for the young owl",
+      "f": "name, email, address, birthday, income, vote",
+      "v": "the vote; perhaps an email so that nobody votes twice"
+     },
+     {
+      "p": "a bakery takes orders for bread on Saturday",
+      "f": "name, phone, address, birthday, bread, how many, when",
+      "v": "a name for the bag, the bread, how many, when; a phone number in case the bread burns"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the purpose: {p} | the form asks for: {f}",
+   "ask": "cross out all that the purpose does not need | for each thing that stays, write behind it what it is for | one view: {v} | is there a field on which one can argue? give both sides | draw the new form; mark required and optional | what should stand at the bottom, so that people know who asks and when the data are deleted?",
+   "watch": [
+    {
+     "see": "leaves everything in, “just in case”",
+     "means": "most forms grow that way",
+     "next": "ask: who is harmed if this list is stolen?"
+    },
+    {
+     "see": "crosses out everything",
+     "means": "then the bread has no name",
+     "next": "ask: what goes wrong on Saturday?"
+    },
+    {
+     "see": "makes the phone number optional",
+     "means": "a good middle way",
+     "next": "write beside it what it would be used for"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts"
+  },
+  {
+   "id": "last-look-before-send",
+   "can": "proof",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "Name: Kim Example. Town: 90210. ZIP: Springfield. Date wanted: 31/04. Newsletter: already ticked",
+      "v": "town and ZIP changed places; April has 30 days; the ticked box was not Kim’s wish"
+     },
+     {
+      "f": "Email: kim.example.com. Repeat email: kim.example.com. Size: 38 or L?. Number of shirts: 11",
+      "v": "the @ is missing twice, since the second was copied; the size is not decided; is 11 meant to be 1?"
+     },
+     {
+      "f": "Name: example kim. Street, filled in by the browser: the old street. Delivery: today, 25:00",
+      "v": "autofill used old data; there is no 25 o’clock"
+     },
+     {
+      "f": "Arrival: July 9. Departure: July 6. People: 2. Message: “My password is …”",
+      "v": "departure before arrival; a password does not belong in any message"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "Kim is about to send this made-up form: {f}",
+   "ask": "find each slip | the slips: {v} | sort them: which would the form notice by itself, which only a person? | write a short checklist, four lines, for the moment before Send | what should Kim keep after sending? a copy or the number | which of these slips would be costly, which only funny?",
+   "watch": [
+    {
+     "see": "finds only the wrong shapes",
+     "means": "these are what programs find too",
+     "next": "ask: is the shape right but the sense wrong?"
+    },
+    {
+     "see": "trusts what the browser filled in",
+     "means": "it may be old, or in the wrong box",
+     "next": "read each field aloud"
+    },
+    {
+     "see": "finds a slip that is not on the list",
+     "means": "good eyes",
+     "next": "add it to the checklist"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts | under 18: a parent is there before you send a real form with your name, address, birthday or money"
+  }
+ ],
+ "left_out": {
+  "signing up for accounts": "account-creation-security",
+  "what companies do with data": "data-privacy-personal-information",
+  "reading addresses": "understanding-urls-web-addresses",
+  "paying online": "left to an adult"
+ },
+ "sources": [
+  "https://support.google.com/chrome/answer/95617",
+  "https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information (opened for digital-privacy-fundamentals)",
+  "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online",
+  "https://consumer.ftc.gov/articles/creating-strong-passwords-and-other-ways-protect-your-accounts"
+ ],
+ "lines": {
+  "need": "does this form need that for its purpose?",
+  "need.y": "the purpose fails if this is missing",
+  "need.n": "it serves something else, such as advertising or curiosity",
+  "need.w1": "the letter must arrive somewhere",
+  "need.w2": "the driver must find it",
+  "need.w3": "without a time there is no appointment",
+  "need.w4": "the library must know who has the book",
+  "need.w5": "it decides which group fits",
+  "need.w6": "one shirt does not fit all",
+  "need.w7": "the kitchen must know what to leave out",
+  "need.w8": "no answer without an address",
+  "need.w9": "the table must be large enough",
+  "need.w10": "the price hangs on it",
+  "need.w11": "how else would they know it?",
+  "need.w12": "that is the vote",
+  "need.w13": "the pairs are made for that day",
+  "need.w14": "letters arrive without it",
+  "need.w15": "the owl does not depend on it",
+  "need.w16": "soup needs no phone",
+  "need.w17": "light needs no names",
+  "need.w18": "the flavor is enough",
+  "need.w19": "the file is the same for all",
+  "need.w20": "rain falls on everybody",
+  "need.w21": "no form ever needs that",
+  "need.w22": "that is for advertisers",
+  "need.w23": "music needs no money facts",
+  "need.w24": "buses run without it",
+  "need.w25": "a nickname is enough",
+  "need.w26": "the owl keeper needs only the question",
+  "form": "you see this on a form. Normal, or a reason to stop?",
+  "form.n": "it helps to fill in the form or to know who asks",
+  "form.s": "it hides who asks, hurries you, or wants what nobody should get",
+  "form.w1": "it tells you what may stay empty",
+  "form.w2": "you may skip it",
+  "form.w3": "you can still mend slips",
+  "form.w4": "it avoids a mix-up",
+  "form.w5": "the form checks the shape only",
+  "form.w6": "you can see who asks",
+  "form.w7": "note it, in case you must ask again",
+  "form.w8": "nobody behind you can read along",
+  "form.w9": "it keeps programs out",
+  "form.w10": "you came your own way",
+  "form.w11": "that is a limit on length",
+  "form.w12": "hurry is meant to stop you from thinking",
+  "form.w13": "no other site needs it",
+  "form.w14": "go to the site your own way",
+  "form.w15": "somebody imitates a name",
+  "form.w16": "a gift card is money",
+  "form.w17": "others on the way could read it",
+  "form.w18": "whoever wants secrecy has a reason",
+  "form.w19": "you would not know who gets your data",
+  "form.w20": "the prize is bait",
+  "form.w21": "the code opens one of your accounts",
+  "form.w22": "with both, somebody could pretend to be you",
+  "need.w27": "The bike must be ready on that day.",
+  "need.w28": "The baker must know what to write.",
+  "need.w29": "The game comes without it.",
+  "need.w30": "Chess does not depend on money.",
+  "form.w23": "It helps you to fill in the box.",
+  "form.w24": "That avoids mistakes with dates.",
+  "form.w25": "You can mend a slip before you send it.",
+  "form.w26": "A US ZIP code has five digits, so the form checks that.",
+  "form.w27": "A quiz needs no card.",
+  "form.w28": "Their addresses are not yours to give.",
+  "form.w29": "Hurry and secrecy together are a clear stop sign.",
+  "form.w30": "No story needs a password of your parents."
+ }
+}

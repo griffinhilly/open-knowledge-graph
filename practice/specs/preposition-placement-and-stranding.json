@@ -1,0 +1,705 @@
+{
+ "topic": "preposition-placement-and-stranding",
+ "learner": "self",
+ "understand": {
+  "what": "in What are you looking at? the preposition at belongs to what, which has gone to the front; at has stayed behind",
+  "fine": "that is good English, in talk and in writing, and it has been so since the oldest English texts",
+  "front": "the preposition can also go to the front: the town in which we live; it sounds more formal; then no second “on”e stays at the end",
+  "tale": "the rule against it became known in 1672, when the poet John Dryden blamed an older writer for it; most guides today do not share it",
+  "stay": "some prepositions are particles: they belong to the verb: The plane took off; What did you make up?; they cannot go to the front",
+  "choice": "choose by the setting and by the ear; a sentence bent out of shape to keep the rule is worse than a preposition at the end"
+ },
+ "can": {
+  "last": {
+   "claim": "recognize",
+   "does": "says why a preposition stands at the end"
+  },
+  "move": {
+   "claim": "produce",
+   "does": "moves the preposition to the front without losing or doubling it"
+  },
+  "three": {
+   "claim": "transfer",
+   "does": "chooses a form for each of three settings"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "checks a rule and a quotation against evidence"
+  }
+ },
+ "errors": {
+  "no-noun-looked-for": {
+   "looks": "does not see that the preposition belongs to a word further up",
+   "suggests": "may look only at the end",
+   "next": "ask: at what? in what? is the answer in the sentence?"
+  },
+  "adds-a-noun": {
+   "looks": "looks for a noun where the preposition belongs to the verb",
+   "suggests": "may treat all prepositions alike",
+   "next": "take off, give up, sit down: one sense together; off what? there is no answer"
+  },
+  "doubles-the-small-word": {
+   "looks": "has the preposition twice",
+   "suggests": "very common while a sentence is rebuilt; good writers do it, too",
+   "next": "cross out one of the two and read aloud"
+  },
+  "takes-another-small-word": {
+   "looks": "has changed the preposition",
+   "suggests": "may go by the sound",
+   "next": "go back to the first version: which word was it?"
+  },
+  "loses-the-small-word": {
+   "looks": "has lost the preposition",
+   "suggests": "may take it for a leftover",
+   "next": "put the parts together again: we live the town?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-is-it-at-the-end",
+   "can": "last",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "last",
+    "groups": {
+     "p": "a preposition; its object stands further up",
+     "v": "a particle; it belongs to the verb"
+    },
+    "items": [
+     {
+      "t": "What are you looking at?",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "This is the town we live in.",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "Who did you give the key to?",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "Which bus are you waiting for?",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "I know the song everybody is listening to.",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "Nobody knew the girl he danced with.",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "What is this knife made of?",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "The bed had not been slept in.",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "Whose team do you play for?",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "There is nothing to be afraid of.",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "Which country does this stamp come from?",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "He is hard to talk to.",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "I need a pen to write with.",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "Who is this letter from?",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "That is a day I often think of.",
+      "g": "p",
+      "e": {
+       "v": "no-noun-looked-for"
+      }
+     },
+     {
+      "t": "At noon the plane took off.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "After ten tries she gave up.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "Please come in and sit down.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "The old car broke down.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "When the bell rang, the cat woke up.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "The lights went out.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "Hold on!",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "Forty guests turned up.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "The twins never grew up.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "We were tired, so we slept in.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The noise of the crowd died down.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "All our plans fell through.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "The soldiers ran away and never came back.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "A loud voice told us to move on.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     },
+     {
+      "t": "The meeting dragged on.",
+      "g": "v",
+      "e": {
+       "p": "adds-a-noun"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-it-to-the-front",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "move",
+    "items": [
+     {
+      "id": "i1",
+      "show": "This is the town we live in.",
+      "a": "This is the town in which we live.",
+      "no": {
+       "This is the town in which we live in.": "doubles-the-small-word",
+       "This is the town beside which we live.": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The chair she sat on broke.",
+      "a": "The chair on which she sat broke.",
+      "no": {
+       "The chair on which she sat on broke.": "doubles-the-small-word",
+       "The chair at which she sat broke.": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "I found the drawer it fell out of.",
+      "a": "I found the drawer out of which it fell.",
+      "no": {
+       "I found the drawer out of which it fell out.": "doubles-the-small-word",
+       "I found the drawer into which it fell.": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "We lost the rope we climbed down by.",
+      "a": "We lost the rope by which we climbed down.",
+      "no": {
+       "We lost the rope which we climbed down.": "loses-the-small-word",
+       "We lost the rope by which we climbed down by.": "doubles-the-small-word"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "What is it made of?",
+      "a": "Of what is it made?",
+      "no": {
+       "Of what is it made of?": "doubles-the-small-word",
+       "From where is it made?": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Which book is it in?",
+      "a": "In which book is it?",
+      "no": {
+       "In which book is it in?": "doubles-the-small-word",
+       "On which book is it?": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Whose side are you on?",
+      "a": "On whose side are you?",
+      "no": {
+       "On whose side are you on?": "doubles-the-small-word",
+       "Of whose side are you?": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "How many people did he sing for?",
+      "a": "For how many people did he sing?",
+      "no": {
+       "How many people did he sing?": "loses-the-small-word",
+       "For how many people did he sing to?": "doubles-the-small-word"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Who did she talk to?",
+      "a": "To whom did she talk?",
+      "no": {
+       "To whom did she talk to?": "doubles-the-small-word",
+       "Whom did she talk?": "loses-the-small-word"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The friends I travel with are loud.",
+      "a": "The friends with whom I travel are loud.",
+      "no": {
+       "The friends with whom I travel with are loud.": "doubles-the-small-word",
+       "The friends without whom I travel are loud.": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "She is somebody I look up to.",
+      "a": "She is somebody to whom I look up.",
+      "no": {
+       "She is somebody whom I look up.": "loses-the-small-word",
+       "She is somebody up whom I look to.": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The people we heard from were glad.",
+      "a": "The people from whom we heard were glad.",
+      "no": {
+       "The people of whom we heard were glad.": "takes-another-small-word",
+       "The people from whom we heard from were glad.": "doubles-the-small-word"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "I wonder what it depends on.",
+      "a": "I wonder on what it depends.",
+      "no": {
+       "I wonder on what it depends on.": "doubles-the-small-word",
+       "I wonder what it depends.": "loses-the-small-word"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Nobody knows which door he came through.",
+      "a": "Nobody knows through which door he came.",
+      "no": {
+       "Nobody knows which door he came.": "loses-the-small-word",
+       "Nobody knows to which door he came.": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Tell me who the letter is from.",
+      "a": "Tell me from whom the letter is.",
+      "no": {
+       "Tell me whom the letter is.": "loses-the-small-word",
+       "Tell me for whom the letter is.": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "He asked what we were laughing at.",
+      "a": "He asked at what we were laughing.",
+      "no": {
+       "He asked at what we were laughing at.": "doubles-the-small-word",
+       "He asked with what we were laughing.": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "I need a pen to write with.",
+      "a": "I need a pen with which to write.",
+      "no": {
+       "I need a pen which to write.": "loses-the-small-word",
+       "I need a pen with which to write with.": "doubles-the-small-word"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "There is nothing to be afraid of.",
+      "a": "There is nothing of which to be afraid.",
+      "no": {
+       "There is nothing which to be afraid.": "loses-the-small-word",
+       "There is nothing from which to be afraid.": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "We looked for a wall to hide behind.",
+      "a": "We looked for a wall behind which to hide.",
+      "no": {
+       "We looked for a wall which to hide.": "loses-the-small-word",
+       "We looked for a wall in which to hide.": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "It was the longest war he wrote about.",
+      "a": "It was the longest war about which he wrote.",
+      "no": {
+       "It was the longest war in which he wrote.": "takes-another-small-word",
+       "It was the longest war which he wrote.": "loses-the-small-word"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Is that the team she played against?",
+      "a": "Is that the team against which she played?",
+      "no": {
+       "Is that the team for which she played?": "takes-another-small-word",
+       "Is that the team against which she played against?": "doubles-the-small-word"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "There were two rules, one of which he argued against.",
+      "a": "There were two rules, against one of which he argued.",
+      "no": {
+       "There were two rules, one of which he argued.": "loses-the-small-word",
+       "There were two rules, for one of which he argued.": "takes-another-small-word"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Under the bridge we stopped at, a boat lay.",
+      "a": "Under the bridge at which we stopped, a boat lay.",
+      "no": {
+       "Under the bridge which we stopped, a boat lay.": "loses-the-small-word",
+       "Under the bridge at which we stopped at, a boat lay.": "doubles-the-small-word"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "What a storm to be out in!",
+      "a": "What a storm in which to be out!",
+      "no": {
+       "What a storm which to be out!": "loses-the-small-word",
+       "What a storm in which to be out in!": "doubles-the-small-word"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-line-three-readers",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Who should I give this to?",
+      "f": "To whom should I give this?",
+      "o": "Who gets this?"
+     },
+     {
+      "l": "That is the rule we argued about.",
+      "f": "That is the rule about which we argued.",
+      "o": "We argued about that rule."
+     },
+     {
+      "l": "Is there a shelf I can put it on?",
+      "f": "Is there a shelf on which I can put it?",
+      "o": "Is there room for it on a shelf?"
+     },
+     {
+      "l": "These are the results we are proud of.",
+      "f": "These are the results of which we are proud.",
+      "o": "We are proud of these results."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a line: “{l}”",
+   "ask": "write it for three readers: a friend, a school paper, a letter to a judge | the preposition at the front: “{f}”; a third way, built anew: “{o}” | read all three aloud; where does your tongue stop? where would the reader smile? | decide for each reader and give your reason in one line | then try it with “What did you make that up for?”: move all three prepositions to the front; what goes wrong, and why?",
+   "watch": [
+    {
+     "see": "gives the judge the version with the preposition at the front",
+     "means": "a fair choice: it sounds formal",
+     "next": "ask: would the third version do as well?"
+    },
+    {
+     "see": "changes all three because the end is forbidden",
+     "means": "an old school rule, not a rule of English",
+     "next": "look in a newspaper of today for a sentence with “to” or “for” at the end"
+    },
+    {
+     "see": "writes a preposition twice",
+     "means": "it slips in while rebuilding",
+     "next": "read the end once more"
+    },
+    {
+     "see": "moves “up” to the front in “make up”",
+     "means": "“up” belongs to the verb",
+     "next": "say “make up” as one word: “invent”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-said-that",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Churchill said, ‘This is something up with which I will not put.’",
+      "h": "a website that traces quotations found the joke first in 1941, told of a schoolmaster; it was tied to Churchill only later, newspapers did so from 1943 on, and that story is doubtful",
+      "q": "who told the story first, and when?"
+     },
+     {
+      "c": "English never had prepositions at the end until people became careless.",
+      "h": "language experts find them in English from its earliest times",
+      "q": "which old text shows one?"
+     },
+     {
+      "c": "The rule comes from Latin.",
+      "h": "Latin has no such sentences; Dryden, who blamed the habit in 1672, liked to test his English by Latin; but he did not write down this reason, so it is a good guess",
+      "q": "what is known, and what is guessed?"
+     },
+     {
+      "c": "Good newspapers never end a sentence with a preposition.",
+      "h": "you can test it yourself in an hour",
+      "q": "how many do you find in five articles?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a claim: “{c}”",
+   "ask": "write down what would prove it and what would break it | search for evidence for twenty minutes; begin with the question: {q} | note for each source: who says so, when, and how do they know? | compare with this: {h} | write a fair verdict in three sentences: what is known, what is likely, what nobody knows | last: does the joke still work if Churchill never said it?",
+   "watch": [
+    {
+     "see": "the first page that is found is believed",
+     "means": "many pages copy each other",
+     "next": "look for the oldest one with a date"
+    },
+    {
+     "see": "finds many pages that say Churchill",
+     "means": "a hundred copies are still one claim",
+     "next": "ask: where did he say it?"
+    },
+    {
+     "see": "says that nobody can know anything",
+     "means": "some things are well shown, others not",
+     "next": "sort them into three heaps"
+    },
+    {
+     "see": "finds a preposition at the end that belongs to the verb",
+     "means": "it does not count for this rule",
+     "next": "ask: “up what?”"
+    }
+   ],
+   "safety": "open websites only; no sign-up is needed"
+  }
+ ],
+ "left_out": {
+  "which form is better": "the setting decides; both are right; cards",
+  "who or whom": "pronoun-case-usage; here only one version of each is on offer",
+  "where is it at": "normal in some kinds of English; not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Preposition_stranding",
+  "https://quoteinvestigator.com/2012/07/04/churchill-preposition/"
+ ],
+ "lines": {
+  "last": "look at the last word: is it a stranded preposition or the particle of a phrasal verb?",
+  "last.p": "it has an object, and that object stands earlier in the sentence",
+  "last.v": "it has no object; verb and particle share one sense",
+  "last.w1": "it has no object; “sleep in” means to sleep late",
+  "move.i1": "move the preposition to stand before its object: which version is right?",
+  "move.i1.why": "“in” goes to the front and leaves the end",
+  "move.i2": "move the preposition to stand before its object: which version is right?",
+  "move.i2.why": "“on” moves, and nothing stays behind",
+  "move.i3": "move the preposition to stand before its object: which version is right?",
+  "move.i3.why": "“out of” is one preposition of two words; both move",
+  "move.i4": "move the preposition to stand before its object: which version is right?",
+  "move.i4.why": "only “by” has the rope as its object; “down” stays",
+  "move.i5": "move the preposition to stand before its object: which version is right?",
+  "move.i5.why": "“of” moves together with “what”",
+  "move.i6": "move the preposition to stand before its object: which version is right?",
+  "move.i6.why": "“in” stands before “which book”",
+  "move.i7": "move the preposition to stand before its object: which version is right?",
+  "move.i7.why": "“on” stands before “whose side”",
+  "move.i8": "move the preposition to stand before its object: which version is right?",
+  "move.i8.why": "“for” stands before “how many people”",
+  "move.i9": "move the preposition to stand before its object: which version is right?",
+  "move.i9.why": "“to” stands before its object; in this formal style the object is “whom”",
+  "move.i10": "move the preposition to stand before its object: which version is right?",
+  "move.i10.why": "“with” stands before “whom”",
+  "move.i11": "move the preposition to stand before its object: which version is right?",
+  "move.i11.why": "“to” is the preposition and moves; the particle “up” stays with the verb",
+  "move.i12": "move the preposition to stand before its object: which version is right?",
+  "move.i12.why": "they wrote to us; “of whom” would mean that somebody spoke about them",
+  "move.i13": "move the preposition to stand before its object: which version is right?",
+  "move.i13.why": "the same move works inside a longer sentence",
+  "move.i14": "move the preposition to stand before its object: which version is right?",
+  "move.i14.why": "“through” stands before “which door”",
+  "move.i15": "move the preposition to stand before its object: which version is right?",
+  "move.i15.why": "“from” tells who sent it; “for” would tell who gets it",
+  "move.i16": "move the preposition to stand before its object: which version is right?",
+  "move.i16.why": "the result is correct but stiff; most writers would keep the first version",
+  "move.i17": "move the preposition to stand before its object: which version is right?",
+  "move.i17.why": "“with” can also move before an infinitive",
+  "move.i18": "move the preposition to stand before its object: which version is right?",
+  "move.i18.why": "“of” goes with “afraid”, so it must not get lost",
+  "move.i19": "move the preposition to stand before its object: which version is right?",
+  "move.i19.why": "“behind” tells the place and must stay the same",
+  "move.i20": "move the preposition to stand before its object: which version is right?",
+  "move.i20.why": "the war is his subject, not his place",
+  "move.i21": "move the preposition to stand before its object: which version is right?",
+  "move.i21.why": "“against” tells whose opponent she was",
+  "move.i22": "move the preposition to stand before its object: which version is right?",
+  "move.i22.why": "“against” stands before the whole object, “one of which”",
+  "move.i23": "move the preposition to stand before its object: which version is right?",
+  "move.i23.why": "“at” has “the bridge” as its object",
+  "move.i24": "move the preposition to stand before its object: which version is right?",
+  "move.i24.why": "“in” moves; “out” belongs to “be out”"
+ }
+}

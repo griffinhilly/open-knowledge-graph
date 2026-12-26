@@ -1,0 +1,113 @@
+{
+ "title": "The subjunctive",
+ "intro": "You are learning how verbs show that something is wanted or imagined, and not a fact.",
+ "errors": {
+  "demand-read-as-report": {
+   "means": "You may be looking at the verb only.",
+   "next": "Ask: is it a fact already, or does somebody want it?"
+  },
+  "report-read-as-demand": {
+   "means": "You may have learned that “insist” always takes the base form.",
+   "next": "Ask whether you could answer “that is true” or “that is not true.”"
+  },
+  "misses-the-no": {
+   "means": "You may be reading “if” as “perhaps” each time.",
+   "next": "Ask: has she wings? Does he live here?"
+  },
+  "open-read-as-unreal": {
+   "means": "You may know “if I were you” best.",
+   "next": "Does the speaker know the answer? “If I have time” means perhaps."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "since-read-as-if": {
+   "means": "You may be reading the second half only.",
+   "next": "Look at the first word. “Since” and “because” claim that it is so."
+  }
+ },
+ "tasks": {
+  "wanted-or-reported": {
+   "title": "Wanted or reported?",
+   "about": "This checks that you can tell a wish or demand from a report."
+  },
+  "what-does-the-speaker-believe": {
+   "title": "What does the speaker believe?",
+   "about": "This checks that you can say what a speaker takes to be so."
+  },
+  "rules-of-the-house-of-owls": {
+   "title": "Rules for a place that is not there",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A place that does not exist: {c}.",
+   "say": "Write five rules for it. Begin with “We ask that,” “We insist that,” “It is vital that” or “We recommend that.”\nAfter “that,” use “he,” “she,” “nobody” or “each guest.” Then the base form can be seen: “each guest bring,” not “each guest brings.” For example:\n“{x}”\nWrite one rule with “not,” such as “We ask that he not sing.”\nTurn two rules into the way you would say them to a friend: “You have to …”\nRead both lists. Which sounds like a letter from an office, and why?",
+   "watch": [
+    {
+     "see": "If you wrote “each guest brings”:",
+     "means": "Then it sounds like a report of what they do.",
+     "next": "Ask: is it so already, or do we want it?"
+    },
+    {
+     "see": "If you wrote “each guest should bring”:",
+     "means": "That is good English, very common in Britain.",
+     "next": "Write it once without “should” and compare."
+    },
+    {
+     "see": "If all your rules use “they” or “you”:",
+     "means": "Then the base form cannot be seen.",
+     "next": "Change one to “he” or “she.”"
+    },
+    {
+     "see": "If your rules sound stiff:",
+     "means": "This form lives mostly in formal texts.",
+     "next": "Say where such a tone would help."
+    }
+   ]
+  },
+  "were-was-and-so-be-it": {
+   "title": "Were, was and so be it",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two forms: {q}",
+   "say": "Ask three people, or yourself on three days. Which one would you say, and which would you write to an office? Note the answers. Do not tell anybody that they are wrong, because you are collecting.\nLook for one example of each in a book, a song or a newspaper, and note where you found it.\nCompare with what is known. {f}\nHere is an old phrase that has kept the base form: “{p}.” What does it mean, and which word shows the old form?\nWrite three sentences: who uses which form, and which one will you use where?",
+   "watch": [
+    {
+     "see": "If everybody you asked says the same:",
+     "means": "It is a small group, or one place.",
+     "next": "Say how many people you asked."
+    },
+    {
+     "see": "If you said that “was” is wrong here:",
+     "means": "Formal school English prefers “were,” and millions of good speakers say “was.”",
+     "next": "Ask: in which setting?"
+    },
+    {
+     "see": "If you used “were” in “if she were late yesterday, she missed the bus”:",
+     "means": "The speaker does not know, so nothing there is unreal.",
+     "next": "Ask: does the speaker know the answer?"
+    },
+    {
+     "see": "If you cannot find an example:",
+     "means": "Some forms are rare in print.",
+     "next": "Try songs and speeches."
+    }
+   ],
+   "safety": "Ask people you know. Write down no names.",
+   "values": {
+    "“were” is the form of formal English for something unreal; “was” is widely heard and also printed": "Formal English uses “were” for something unreal. You also hear “was” widely, and see it printed.",
+    "for a dream of now, formal texts prefer “were”; for a real question about the past only “was” fits: “If she was here yesterday, she left a note”": "For a dream of now, formal texts prefer “were.” For a real question about the past only “was” fits: “If she was here yesterday, she left a note.”",
+    "the first is usual in America; the second is common in Britain": "The first is usual in America. The second is common in Britain.",
+    "both are common; formal texts prefer “were”": "Both are common, and formal texts prefer “were.”"
+   }
+  }
+ },
+ "lines": {
+  "ask": "Look at the clause after “that”: does it say what somebody wants, or what somebody says is so? Tap one. Then tap the check mark.",
+  "ask.p": "Somebody asks for it; the verb has its base form, as in “be,” “go,” “stay.”",
+  "ask.r": "Somebody states it; the verb has its usual form for present or past, as in “is,” “goes,” “stayed.”",
+  "real": "Look at the words in capitals: what does the speaker take to be so? Tap one. Then tap the check mark.",
+  "real.n": "Unreal: a past form, or “were,” speaks about now, so the speaker only imagines it.",
+  "real.o": "Open: the sentence does not say which it is. Look at “if,” “unless,” “whether,” “as long as” or “should” with a present or base form.",
+  "real.y": "A fact: “since,” “because” or “now that” takes it for true. So do “glad that,” “a pity that” and “know that.”",
+  "real.w1": "A fact: “although” states something that the speaker takes for true, against what one expects."
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "title": "Consequences and moral judgment",
+ "intro": "You are learning to weigh consequences, what comes of an act. What did happen and what could be expected are not the same.",
+ "errors": {
+  "result-taken-for-forecast": {
+   "means": "You may know the ending and be reading it back into the start.",
+   "next": "Ask: could they have said this before they acted?"
+  },
+  "forecast-taken-for-result": {
+   "means": "You may be skipping words such as “likely,” “risk” or “would.”",
+   "next": "Look at the verb. Has it happened yet?"
+  },
+  "rule-taken-for-result": {
+   "means": "You may think that every reason is about what comes of an act.",
+   "next": "Ask: would this reason still stand if the outcome were the same either way?"
+  },
+  "result-taken-for-rule": {
+   "means": "A word such as “promise” or “rule” may be leading you.",
+   "next": "Ask: what does the speaker say will come of it, or did come of it?"
+  },
+  "counts-only-heads": {
+   "means": "You may be counting heads where the rule asks for something else.",
+   "next": "Read the rule again. What exactly is counted?"
+  },
+  "counts-only-amounts": {
+   "means": "You may be looking at the bigger amount where the rule asks for something else.",
+   "next": "Read the rule again. What exactly is counted?"
+  },
+  "looks-only-at-the-worst-off": {
+   "means": "You may find that helping the worst off is fairest, and pass over the rule given.",
+   "next": "Read the rule again. The question is only what this rule chooses."
+  },
+  "no-clear-rule": {
+   "means": "You may be guessing, or you may have swapped the letters.",
+   "next": "Write down one number for each plan, then compare."
+  },
+  "misses-the-tie": {
+   "means": "You may be stopping before both sides are worked out.",
+   "next": "Write down one number for each plan."
+  }
+ },
+ "tasks": {
+  "what-does-the-reason-use": {
+   "title": "What is the reason?",
+   "about": "This checks whether you can tell a result, a forecast and another kind of reason apart."
+  },
+  "what-gets-counted": {
+   "title": "What gets counted?",
+   "about": "This checks whether you can apply one way of counting to two plans."
+  },
+  "who-is-on-your-list": {
+   "title": "Who is on your list?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A plan: {p}",
+   "say": "List everybody whom the plan touches. Add those who come later and those who cannot speak up. Then check for these, which are easy to miss: {q}.\nFor three of them, write one good and one bad result. Mark each “certain,” “likely” or “a guess.”\nAnswer twice: once by adding everything up, once by asking who is worst off afterward. Do the answers agree?\nLast, name one reason that is not about results, such as a promise or a right.",
+   "watch": [
+    {
+     "see": "If your list has only people who gain:",
+     "means": "You may like the plan already.",
+     "next": "Ask who would write a letter against it."
+    },
+    {
+     "see": "If everything on your list is certain:",
+     "means": "Few results are.",
+     "next": "Mark one that could go the other way."
+    },
+    {
+     "see": "If your two answers differ:",
+     "means": "That is common, since what you count changes the answer.",
+     "next": "Say in one sentence what each way of counting leaves out."
+    },
+    {
+     "see": "If you count animals or people not yet born, and a partner does not:",
+     "means": "Thinkers differ on this too.",
+     "next": "Let each of you give one reason."
+    }
+   ]
+  },
+  "lucky-or-wise": {
+   "title": "Lucky or wise?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "{a}",
+   "say": "Somebody concludes:\n{w}\nFind the step that does not hold before you read on.\nThe point: {x}\nNow give the strongest answer of somebody who thinks the result still matters. One such answer: whoever causes harm has something to make good, even without blame.\nWrite what you would say to each of the two people. With a partner, one defends judging by the result, the other by what could be known.",
+   "watch": [
+    {
+     "see": "If you say that results do not matter at all:",
+     "means": "That goes further than the example shows.",
+     "next": "Keep the harm in view, and ask what it says about the person."
+    },
+    {
+     "see": "If you treat both people in exactly the same way:",
+     "means": "Many thinkers agree with you.",
+     "next": "Ask whether one of them has something to repair."
+    },
+    {
+     "see": "If you feel angrier at the one with the bad ending:",
+     "means": "Most people do, and thinkers argue about whether that is fair.",
+     "next": "Name what differs besides luck."
+    },
+    {
+     "see": "If you find a third case where the two did not know the same:",
+     "means": "Then it is no longer only luck.",
+     "next": "Say which one could have known more."
+    }
+   ],
+   "values": {
+    "the hiker in the sun chose well, for nothing happened": "“The hiker in the sun chose well, for nothing happened.”",
+    "both knew the same and did the same; only the weather differs": "Both knew the same and did the same. Only the weather differs.",
+    "the second cook was careless, for a guest fell ill": "“The second cook was careless, for a guest fell ill.”",
+    "both checked; the mistake was printed on the tin": "Both checked. The mistake was printed on the tin.",
+    "the second friend should have known better": "“The second friend should have known better.”",
+    "both had the same good reason to trust him": "Both had the same good reason to trust him.",
+    "the first pilot did nothing wrong, for the plane landed": "“The first pilot did nothing wrong, for the plane landed.”",
+    "both took the same risk; one was lucky": "Both took the same risk. One was lucky."
+   }
+  }
+ },
+ "lines": {
+  "tell": "What does the speaker’s reason use? Tap one. Then tap the check mark.",
+  "tell.r": "The speaker points to what did happen in the end. It could be known only afterward.",
+  "tell.w1": "The speaker names a promise, but the reason is that nobody was hurt. That is what happened.",
+  "tell.w2": "The speaker names a rule, but the reason is how the garden looks now. That is what happened.",
+  "tell.f": "The speaker points to what was likely, or to a risk. It could be seen before the act.",
+  "tell.w3": "The speaker names a promise, but the reason is what would probably follow. That is a forecast.",
+  "tell.n": "The speaker points to a promise, a right, a rule or a kind of person. The reason stands whatever came of it.",
+  "tell.w4": "The speaker says “whatever comes of it” and sets results aside. The reason is something else.",
+  "count": "Which one does this rule choose, A or B? Tap one. Then tap the check mark.",
+  "count.A": "Work out one number for each plan, as the rule says. A comes out ahead.",
+  "count.B": "Work out one number for each plan, as the rule says. B comes out ahead.",
+  "count.T": "Work out one number for each plan, as the rule says. Both come out the same.",
+  "count.w1": "A helps 10 and B helps 9. This rule does not ask how much each one gains.",
+  "count.w5": "A helps 7 and B helps 5. This rule does not ask how much each one gains.",
+  "count.w7": "A helps 7 and B helps 3. This rule does not ask how much each one gains.",
+  "count.w12": "A helps 3 and B helps 5. This rule does not ask how much each one gains.",
+  "count.w17": "A helps 5 and B helps 7. This rule does not ask how much each one gains.",
+  "count.w18": "A helps 2 and B helps 9. This rule does not ask how much each one gains.",
+  "count.w4": "A helps the person who is worst off now. This rule does not add up minutes or people.",
+  "count.w6": "A helps the person who is worst off now. This rule does not add up minutes or people.",
+  "count.w8": "A helps the person who is worst off now. This rule does not add up minutes or people.",
+  "count.w14": "B helps the person who is worst off now. This rule does not add up minutes or people.",
+  "count.w15": "B helps the person who is worst off now. This rule does not add up minutes or people.",
+  "count.w16": "B helps the person who is worst off now. This rule does not add up minutes or people.",
+  "count.w2": "12 times 35 is 420, and 5 times 10 is 50. This rule adds up all the minutes.",
+  "count.w3": "5 times 35 is 175, and 2 times 5 is 10. This rule adds up all the minutes.",
+  "count.w9": "3 times 35 is 105, and 10 times 5 is 50. This rule adds up all the minutes.",
+  "count.w10": "4 times 10 is 40, and 10 times 35 is 350. This rule adds up all the minutes.",
+  "count.w11": "11 times 20 is 220, and 9 times 35 is 315. This rule adds up all the minutes.",
+  "count.w13": "10 times 5 is 50, and 2 times 35 is 70. This rule adds up all the minutes.",
+  "count.w19": "6 times 5 is 30, and 2 times 15 is 30. The two sums are the same.",
+  "count.w21": "8 times 30 is 240, and 6 times 40 is 240. The two sums are the same.",
+  "count.w24": "6 times 10 is 60, and 2 times 30 is 60. The two sums are the same.",
+  "count.w20": "A and B each help 6 people. This rule leaves both open.",
+  "count.w22": "A and B each help 10 people. This rule leaves both open.",
+  "count.w23": "A and B each help 5 people. This rule leaves both open."
+ }
+}

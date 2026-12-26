@@ -1,0 +1,202 @@
+{
+ "title": "Tale types: one plot, many tellings",
+ "intro": "You are learning how folklorists sort tales by their plots. You will tell a plot, one element and one telling apart.",
+ "errors": {
+  "takes-one-piece-for-the-plot": {
+   "means": "You may be stopping at the most striking piece.",
+   "next": "Ask whether it has a beginning, a trouble and an end."
+  },
+  "takes-the-plot-for-a-piece": {
+   "means": "You may be thinking of the best known object in the tale.",
+   "next": "Ask whether you could put this into quite another tale."
+  },
+  "takes-the-general-for-one-telling": {
+   "means": "You may know one version very well.",
+   "next": "Look for a name, a date or a country in the line."
+  },
+  "shelves-by-the-animals": {
+   "means": "Animals may play in it, but look at who carries the plot.",
+   "next": "Ask whether the whole tale is among animals, or whether people meet one."
+  },
+  "shelves-by-the-wonder": {
+   "means": "Something odd happens, but perhaps nobody uses magic.",
+   "next": "Ask whether there is a spell, a magic helper or a magic thing."
+  },
+  "shelves-by-the-joke": {
+   "means": "It may be funny, but look at how it is built.",
+   "next": "Ask whether the fun lies in a fool or a trick, or in the repeating."
+  },
+  "shelves-by-the-repeating": {
+   "means": "Something may happen three times, while a chain tale grows link by link.",
+   "next": "Ask whether you could leave out the middle without breaking the game."
+  }
+ },
+ "tasks": {
+  "type-motif-or-telling": {
+   "title": "Plot, element or telling?",
+   "about": "This checks that you can tell a tale type, a motif and a variant apart."
+  },
+  "which-shelf": {
+   "title": "Which shelf?",
+   "about": "This checks that you can place a plot in the tale type index."
+  },
+  "three-tellings-one-type": {
+   "title": "Three tellings, one type",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The tale:\n{t}\nFirst telling:\n{a}\nSecond telling:\n{b}\nThird telling:\n{c}",
+   "say": "Make a table with one row for each telling: who helps, what is the sign, how does it end. Mark what is the same in all three; that is close to the type. Mark what only one of them has. Choose one difference and write two sentences on why it might have mattered to those who told it so. Begin with “It may be that”. Write one question that the three tellings alone cannot answer.",
+   "watch": [
+    {
+     "see": "If you ask which telling is the real one:",
+     "means": "You look for one source, and the index does not name one.",
+     "next": "Ask what each telling is good at."
+    },
+    {
+     "see": "If your reason says “All people of that country think so”:",
+     "means": "One telling has become a whole people.",
+     "next": "Write “This telling shows” instead."
+    },
+    {
+     "see": "If the same row is empty for one telling:",
+     "means": "The short summary does not say it, and that is no mistake.",
+     "next": "Write “not told here”."
+    },
+    {
+     "see": "When you find a detail that changes and a job that stays:",
+     "means": "You see the type behind the telling.",
+     "next": "Name the job: helper, sign or rescuer."
+    }
+   ],
+   "values": {
+    "France, Perrault 1697: a fairy godmother; glass slippers; she forgives her sisters": "France, Perrault, 1697: a fairy godmother, glass slippers. She forgives her sisters.",
+    "Germany, the Grimms 1812: a tree on her mother’s grave and birds; a golden slipper; the sisters are shamed": "Germany, the Grimms, 1812: a tree on her mother’s grave, birds and a golden slipper. The sisters are shamed.",
+    "China, about 850: the bones of a fish; a tiny golden slipper; a king finds her": "China, about 850: the bones of a fish and a tiny golden slipper. A king finds her.",
+    "France, Perrault 1697: the wolf eats the girl; a rhyme warns of smooth talkers": "France, Perrault, 1697: the wolf eats the girl. A rhyme warns of smooth talkers.",
+    "Germany, the Grimms 1812: a huntsman frees her; she promises to stay on the path": "Germany, the Grimms, 1812: a huntsman frees her. She promises to stay on the path.",
+    "France, written down about 1870: no rescuer; she tricks the wolf and runs home": "France, written down about 1870: no rescuer. She tricks the wolf and runs home.",
+    "Norway, Katie Woodencloak: a bull gives her food and later magic things": "Norway, “Katie Woodencloak”: a bull gives her food and later magic things.",
+    "Ireland, Ashey Pelt: a black ewe gives her a rod": "Ireland, “Ashey Pelt”: a black ewe gives her a rod.",
+    "Europe, retold by Joseph Jacobs: a little bird in a tree on her mother’s grave": "Europe, retold by Joseph Jacobs: a little bird in a tree on her mother’s grave."
+   }
+  },
+  "your-own-index": {
+   "title": "Your own index",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Your material:\n{w}",
+   "say": "Write each plot in one sentence without any names. Put plots that are alike together, and give each group a number and a title. Find one that fits two groups or none. Change your rule, or say why you leave it. Now check a rule that somebody else proposed:\n“{x}”\nSay what goes wrong with it, then compare:\n{y}",
+   "watch": [
+    {
+     "see": "If your sentence needs a name to make sense:",
+     "means": "The plot is not bare yet.",
+     "next": "Write “a girl”, “a friend” or “a thief” instead of the name."
+    },
+    {
+     "see": "If every story gets a group of its own:",
+     "means": "Your rule is too narrow.",
+     "next": "Drop one detail and look again."
+    },
+    {
+     "see": "If one story fits nowhere:",
+     "means": "That happens in the real index too.",
+     "next": "Keep the story on a list called “open”."
+    }
+   ],
+   "values": {
+    "All stories with a journey go on one shelf": "All stories with a journey go on one shelf.",
+    "nearly every story has some journey, so the shelf holds everything": "Nearly every story has some journey, so the shelf holds everything.",
+    "All jokes about animals go on one shelf": "All jokes about animals go on one shelf.",
+    "two jokes with the same trick land far apart when one has a dog and one a teacher": "Two jokes with the same trick land far apart when one has a dog and one a teacher.",
+    "All stories with a happy end go on one shelf": "All stories with a happy end go on one shelf.",
+    "one new ending moves the same plot to another shelf": "One new ending moves the same plot to another shelf.",
+    "All stories with a hero and a villain go on one shelf": "All stories with a hero and a villain go on one shelf.",
+    "the rule names the people, not what happens": "The rule names the people, not what happens."
+   }
+  }
+ },
+ "lines": {
+  "kind": "What does the line give you: a whole plot, one element, or one telling?",
+  "kind.t": "It runs from a trouble to an end, and names no place, book or teller.",
+  "kind.m": "It is a single thing, person or event that could stand in many plots.",
+  "kind.v": "It names the place, the time or the book of this telling.",
+  "kind.w1": "A whole plot, number 510A in the index.",
+  "kind.w2": "A whole plot, number 333.",
+  "kind.w3": "A whole plot, number 327A.",
+  "kind.w4": "A whole plot, number 130.",
+  "kind.w5": "A whole plot, number 500.",
+  "kind.w6": "A whole plot, number 451.",
+  "kind.w7": "A whole plot, number 555.",
+  "kind.w8": "A whole plot, number 480.",
+  "kind.w9": "A whole plot, number 310.",
+  "kind.w10": "A whole plot, number 425C.",
+  "kind.w11": "A whole plot, number 332.",
+  "kind.w12": "A whole plot, number 328.",
+  "kind.w13": "One thing; what happens before and after is open.",
+  "kind.w14": "One thing; it could stand in a king’s hall or in a joke.",
+  "kind.w15": "One event; you do not learn why, or how it ends.",
+  "kind.w16": "One event; who sleeps, and why, is not said.",
+  "kind.w17": "One place; nobody has done anything yet.",
+  "kind.w18": "One thing; thieves, heroes and fools can all wear it.",
+  "kind.w19": "One pattern; the plot begins when somebody uses them badly or well.",
+  "kind.w20": "One person; many different plots have her.",
+  "kind.w21": "One helper; the plot around it can be anything.",
+  "kind.w22": "One ban; the plot starts when somebody opens it.",
+  "kind.w23": "One helper; it carries no plot of its own.",
+  "kind.w24": "One trouble; how it is solved is still missing.",
+  "kind.w25": "One Norwegian telling of type 510A.",
+  "kind.w26": "One telling, with its place and time; the plot is close to Cinderella.",
+  "kind.w27": "One telling, with writer, country and year.",
+  "kind.w28": "One telling, from one German book.",
+  "kind.w29": "One telling from Ireland; the helper is its own.",
+  "kind.w30": "One telling; others of type 333 end differently.",
+  "kind.w31": "One telling, from one German book.",
+  "kind.w32": "One telling, with country and date.",
+  "kind.w33": "One telling; the villain has changed, the plot has not.",
+  "kind.w34": "One telling, with its writer.",
+  "kind.w35": "One telling; the whale is not part of the general plot.",
+  "kind.w36": "One telling, with place and time.",
+  "shelf": "On which shelf of the tale type index does this tale stand?",
+  "shelf.a": "Animals act among themselves and carry the plot.",
+  "shelf.m": "A spell, a magic helper or a magic thing drives the plot.",
+  "shelf.j": "People are foolish or sly, and no magic is needed.",
+  "shelf.c": "The fun is in a chain: each step adds one link or repeats the last.",
+  "shelf.w1": "Type 57: only animals act.",
+  "shelf.w2": "Type 105: the plot is among animals.",
+  "shelf.w3": "Type 112: the plot is among animals.",
+  "shelf.w4": "Type 123: the animals speak, but nobody casts a spell.",
+  "shelf.w5": "The plot is among animals.",
+  "shelf.w6": "Type 280A: insects count as animals here.",
+  "shelf.w7": "Only the two frogs act, and nobody casts a spell.",
+  "shelf.w8": "Type 91: a trick between animals.",
+  "shelf.w9": "Type 130: people appear, but the animals carry the plot.",
+  "shelf.w10": "Type 122F: a trick between animals.",
+  "shelf.w11": "Type 440: a spell is broken.",
+  "shelf.w12": "Type 410: a spell drives the plot.",
+  "shelf.w13": "Type 709: a magic thing sets the plot going.",
+  "shelf.w14": "Type 571: funny too, but a magic thing makes it happen.",
+  "shelf.w15": "Type 562: a magic helper.",
+  "shelf.w16": "Type 480: a magic world under the well.",
+  "shelf.w17": "Type 402: animals appear, but a spell drives the plot.",
+  "shelf.w18": "Type 675: the fish gives him magic power.",
+  "shelf.w19": "Type 328: the wonder drives the plot.",
+  "shelf.w20": "Type 500: a magic helper with a price.",
+  "shelf.w21": "Type 1215: the donkey does not act; people are foolish.",
+  "shelf.w22": "Type 1287: foolish counting, no magic.",
+  "shelf.w23": "Type 1288A: a fool, not an animal hero.",
+  "shelf.w24": "Type 1319: no wonder happens; he is simply fooled.",
+  "shelf.w25": "Type 1335A: a mistake, not magic.",
+  "shelf.w26": "Type 1620: there is no magic cloth, only a trick.",
+  "shelf.w27": "Type 1408: everyday people, no magic.",
+  "shelf.w28": "Type 1741: a sly person, no magic.",
+  "shelf.w29": "Type 1641: luck, not magic.",
+  "shelf.w30": "Type 1640: big talk and tricks, no magic of his own.",
+  "shelf.w31": "Type 1430: a daydream, not a spell.",
+  "shelf.w32": "Type 2025: animals appear, but the growing list is the game.",
+  "shelf.w33": "Type 2030: each helper waits for the next one.",
+  "shelf.w34": "Type 2035: each line keeps all the lines before it.",
+  "shelf.w35": "Type 2031C: a chain that leads back to a mouse.",
+  "shelf.w36": "Type 2015: each step calls on the next one.",
+  "shelf.w37": "Type 2022: grief is passed down a chain.",
+  "shelf.w38": "Type 2034D: the list of refusals grows.",
+  "shelf.w39": "An answer chain: the building of the list is what counts."
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "title": "Checking what you read online",
+ "intro": "You are learning to check a claim by leaving the page and asking what others say. That helps you decide what to believe and pass on.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two ideas that sit close together may still be one thing for you.",
+   "next": "Say in one sentence what the one does and the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this word yet.",
+   "next": "Read its meaning on the page once more. Then find the word in the clue that decides."
+  },
+  "goes-by-looks": {
+   "means": "You took something for a good reason that anybody can make. It looks like care or like knowledge.",
+   "next": "Ask: what would it cost a cheat to add this?"
+  },
+  "doubts-good-evidence": {
+   "means": "You passed over a reason that counts. You may have learned that nothing can be trusted.",
+   "next": "Ask: could the makers of the page control this?"
+  },
+  "stays-on-the-page": {
+   "means": "You looked for the answer on the page itself. School teaches close reading.",
+   "next": "Ask: who else knows something about it?"
+  }
+ },
+ "tasks": {
+  "does-it-count": {
+   "title": "Does it count?",
+   "about": "This checks that you can tell good reasons for trust from empty ones."
+  },
+  "what-is-the-next-step": {
+   "title": "What is the next step?",
+   "about": "This checks that you can choose the next step in checking a claim."
+  },
+  "a-verdict-in-five-lines": {
+   "title": "A verdict in five lines",
+   "materials": "Paper and a pencil.",
+   "setup": "A made-up claim:\n{c}\nWhat you found in new tabs: {f}.",
+   "say": "Write a verdict in five lines.\n1. The claim in your own words.\n2. Who says it, and what they gain.\n3. The best evidence for it.\n4. The best evidence against it, or what is missing.\n5. How sure you are, from 1 to 5.\nWhat would change your number by two steps?\nRead it as somebody who would like the claim to be true. Is it fair?\nShorten it to one sentence for a friend.",
+   "watch": [
+    {
+     "see": "If you wrote only “true” or “false”.",
+     "means": "The number and the gap say more.",
+     "next": "Add the words “since” and “but”."
+    },
+    {
+     "see": "If you say it is false because the shop wants to sell.",
+     "means": "An interest is a reason to look twice.",
+     "next": "Ask: what does the evidence say?"
+    },
+    {
+     "see": "If you give a 5 or a 1 each time.",
+     "means": "Much lies between the two.",
+     "next": "Ask: what would a 3 look like?"
+    }
+   ],
+   "safety": "Made-up claims; for a real question about your health ask a parent, a doctor or a pharmacist."
+  },
+  "the-claim-you-like": {
+   "title": "The claim you like",
+   "materials": "Paper and a pencil. A device if you like.",
+   "setup": "The claim: “{l}”.\nYou are {w}, and you would love it to be true.",
+   "say": "Before you look, write what would be good evidence. Who would have to measure what?\nWrite a query, a search line, that looks for the claim, and one that looks for the opposite.\nIf you search, open three pages in new tabs. First find out who is behind each.\nWhich one would you have believed at once, had you not looked?\nIs the claim too wide? Make it smaller, so that evidence can fit it: for whom, how much, at what age?\nDid you check the pages you liked as strictly as the others?",
+   "watch": [
+    {
+     "see": "If you search only for the claim.",
+     "means": "One finds what one asks for.",
+     "next": "Add “studies against”, or ask the opposite."
+    },
+    {
+     "see": "If you end with “it depends”.",
+     "means": "That is often true, but it is not yet an answer.",
+     "next": "Say what it depends on."
+    },
+    {
+     "see": "If you find good reasons on both sides.",
+     "means": "Then that is the result.",
+     "next": "Write both, and say which is stronger."
+    }
+   ],
+   "safety": "Harmless topics; no party and no news outlet is graded here."
+  }
+ },
+ "lines": {
+  "count": "A page makes a claim. Is this a good reason to trust it more? Tap one. Then tap the check mark.",
+  "count.y": "It comes from outside the page, or it can be checked.",
+  "count.n": "Anybody can make it or buy it, or it has nothing to do with the claim.",
+  "count.w1": "They did not copy from each other.",
+  "count.w2": "You can check it at the origin.",
+  "count.w3": "Others say so, not the page itself.",
+  "count.w4": "Honest about the gaps, and you can check them.",
+  "count.w5": "They correct mistakes in the open.",
+  "count.w6": "Knowledge of the subject, confirmed elsewhere.",
+  "count.w7": "It goes against its own interest.",
+  "count.w8": "Checked at the origin.",
+  "count.w9": "You can judge the method.",
+  "count.w10": "The origin fits.",
+  "count.w11": "Three pairs of eyes.",
+  "count.w12": "It was tested from outside.",
+  "count.w13": "Care with looks is cheap.",
+  "count.w14": "Nearly anybody can get .org.",
+  "count.w15": "They say so themselves.",
+  "count.w16": "People like what they enjoy, true or not.",
+  "count.w17": "Twenty copies are one source.",
+  "count.w18": "A coat can be bought.",
+  "count.w19": "A program guessed that it fits.",
+  "count.w20": "Fame in one field is no knowledge in another.",
+  "count.w21": "They may lead nowhere, or say something else.",
+  "count.w22": "A good feeling is no evidence.",
+  "count.w23": "Your friend may not have checked it either.",
+  "count.w24": "Exact is not the same as right.",
+  "next": "Which step checks this best? Tap one. Then tap the check mark.",
+  "next.why": "Ask what is in doubt: the maker, the words, the picture, the number or the age.",
+  "next.w1": "Who runs it, and what do others say about it?",
+  "next.w2": "Others may tell who pays.",
+  "next.w3": "That is lateral reading.",
+  "next.w4": "The other half may turn it round.",
+  "next.w5": "Read the sentences before and after.",
+  "next.w6": "Perhaps the scientist said “in small amounts”.",
+  "next.w7": "It may be from another year, or put together.",
+  "next.w8": "Find where it stood first.",
+  "next.w9": "Perhaps an artist made it last year.",
+  "next.w10": "How many were asked, and what exactly?",
+  "next.w11": "From how many to how many?",
+  "next.w12": "Who was asked decides what it means.",
+  "next.w13": "Prices change.",
+  "next.w14": "Something taller may have been built since.",
+  "next.w15": "Rules have changed since then.",
+  "next.w16": "Ten times one is one.",
+  "next.w17": "Big news leaves more than one trace.",
+  "next.w18": "One was copied from the other.",
+  "count.w25": "You checked it with the one who should know.",
+  "count.w26": "Others can check it or measure again.",
+  "count.w27": "They could not agree on it beforehand.",
+  "count.w28": "Anybody can draw a seal.",
+  "count.w29": "Hard words can hide a weak reason.",
+  "count.w30": "Music moves you and proves nothing.",
+  "next.w19": "Others can tell you whether it is a real newspaper.",
+  "next.w20": "The page itself may not tell you.",
+  "next.w21": "What failed? The sentence around it tells you.",
+  "next.w22": "Perhaps the next sentence was: “... said nobody ever.”",
+  "next.w23": "It may be from another day or another place.",
+  "next.w24": "Its first use shows where it belongs.",
+  "next.w25": "Before what, and who counted the books?",
+  "next.w26": "Whiter than what, and measured by whom?",
+  "next.w27": "Since 2006 astronomers have counted eight.",
+  "next.w28": "There may be a finished version.",
+  "next.w29": "Big news should be found somewhere else too.",
+  "next.w30": "Five videos about one post are one source."
+ }
+}

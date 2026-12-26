@@ -21,63 +21,92 @@ status: validated
 # Rhetorical Analysis
 
 ## Core Idea
-Rhetorical analysis is the practice of examining how writers and speakers use language, strategies, and appeals to persuade audiences. Rather than evaluating whether an argument is right or wrong, it asks how the argument works—what choices the author made, which appeals they leveraged, and how effective those choices are. This skill forms the foundation for understanding what makes persuasive communication effective.
+In a rhetorical analysis you ask how a text works on its readers.
+You do not only say what it says, a summary, and you do not ask first whether it is right.
+Look for a choice of the writer, such as a word or a picture. Say what it does.
+This helps you to see when somebody wants to persuade you, and to write better yourself.
 
 ## How It's Best Learned
-Begin by reading short persuasive texts (advertisements, speeches, opinion pieces) and identifying what appeals and strategies the author uses. Practice labeling rhetorical moves before assessing their effectiveness. Progress to analyzing longer, more complex texts and writing formal rhetorical analyses that explain how specific choices create meaning.
+1. Take a short text: a poster, a package or a few lines of a speech.
+2. Say in one sentence what it wants, and from whom.
+3. Mark one place that strikes you.
+4. Write a plain version of this place beside it.
+5. Ask what the first version does that the plain one does not.
+6. Join it in one sentence: “By ..., the writer ..., so that ...”
+
+If you are stuck, change one word and read again. What is lost?
+You can do this alone. A partner can look at the same text and name another choice.
 
 ## Common Misconceptions
-- Rhetorical analysis evaluates whether an argument is right or wrong; it actually focuses on how the argument works regardless of truth.
-- Analyzing rhetoric means finding flaws; it's actually a neutral examination of how language creates effect.
-- Rhetorical appeals are straightforward categories; they actually overlap and reinforce each other.
+- “Analysis means finding faults.” It means showing how something works, for good or ill.
+- You do not have to agree or disagree yet. Keep that for a second step.
+- “If I name the device, I am done.” A device is a tool of writing. “It uses repetition” says nothing until you say what the repetition does.
+- “Each line belongs in one box.” One line can use ethos (trust), pathos (feeling) and logos (reasons) together.
 
 ## Questions
 
 ```yaml
-- question: "A student reads a persuasive op-ed and writes: 'The argument is invalid because the statistics it cites are misleading.' Is this rhetorical analysis?"
+- question: "Which sentence is a rhetorical analysis?"
   type: multiple-choice
   options:
-    - "Yes — identifying weak evidence is a core component of rhetorical analysis"
-    - "No — this evaluates whether the argument is factually correct, not how it works; rhetorical analysis examines the effectiveness of strategies regardless of their truth"
-    - "Yes — if the logos of an argument fails, that is a legitimate rhetorical judgment"
-    - "No — rhetorical analysis never examines the use of evidence"
-  answer: 1
-  explanation: "Rhetorical analysis asks 'how does this argument work?' not 'is this argument right?' Evaluating whether statistics are accurate is fact-checking — a valuable skill, but not rhetorical analysis. A rhetorically sophisticated analyst might note that the author *uses* statistics to project authority and objectivity (a logos-based strategy), regardless of whether those statistics are accurate. The analytical question is about the mechanism of persuasion, not the validity of the claims."
-
-- question: "Which of the following is the strongest example of rhetorical analysis?"
-  type: multiple-choice
-  options:
-    - "'This speech uses pathos, ethos, and logos.'"
-    - "'The argument would be more persuasive if it included more statistics.'"
-    - "'By placing the survivor's testimony before any data, the author establishes emotional resonance that makes the subsequent statistics feel personally urgent rather than abstractly bureaucratic.'"
-    - "'The speaker is credible because she is a recognized expert in the field.'"
+    - "The letter asks for a new roof."
+    - "A new roof is really too expensive."
+    - "By granting the price first, the letter seems fair."
+    - "I like letters that are short, clear and friendly."
   answer: 2
-  explanation: "Strong rhetorical analysis connects specific textual evidence (placement of testimony before data) to a named strategy (sequencing pathos before logos) to an intended effect on the audience (making abstract policy feel personal). Option A merely labels appeals without explanation. Option B offers a recommendation rather than analysis. Option D identifies a credential but doesn't explain how it functions rhetorically — how does the credibility shape the audience's reception of the argument?"
+  explanation: "It names a choice, granting a point, and what that does. The others are a summary, an opinion on the roof and a matter of taste."
 
-- question: "A statement presented as plain fact in a persuasive text is a neutral choice that falls outside the scope of rhetorical analysis."
-  type: true-false
-  answer: false
-  explanation: "Presenting something as plain, indisputable fact is itself a rhetorical strategy. It signals authority, projects objectivity, and forecloses counterargument by removing the claim from the realm of debate. A rhetorician notices this choice and asks: why did the author frame this as settled rather than contested? What does the appearance of neutrality accomplish for the audience? Everything in a persuasive text is a choice, and rhetorical analysis treats all choices as meaningful."
+- question: "“The poster uses the color red.” What is missing in this analysis?"
+  type: multiple-choice
+  options:
+    - "The name of the painter"
+    - "The effect of the red"
+    - "Whether the poster is right"
+    - "How much the poster cost"
+  answer: 1
+  explanation: "An analysis links evidence, choice and effect. Here the third link is missing."
 
-- question: "Rhetorical appeals frequently overlap: a personal anecdote can simultaneously build ethos, create pathos, and function as an implicit logos argument."
+- question: "A plain sentence such as “The pool closes at six” holds choices too."
   type: true-false
   answer: true
-  explanation: "The three appeals are analytical categories, not mutually exclusive moves. A cancer survivor describing their treatment builds pathos (emotional identification), contributes to ethos (lived authority), and functions as logos (the anecdote serves as a representative case for a broader claim). Rhetorical analysis requires tracing these overlaps rather than forcing every move into a single category. Recognizing overlap is a sign of sophistication; insisting on purity is a sign of misunderstanding the framework."
+  explanation: "The writer could have said “You can swim until six.” The same fact would sound friendlier."
 
-- question: "What distinguishes weak rhetorical analysis from strong rhetorical analysis, and why does the distinction matter for producing a persuasive written analysis?"
+- question: "You can find a speech well made and still disagree with it."
+  type: true-false
+  answer: true
+  explanation: "How a speech works and whether it is right are two questions."
+
+- question: "Analyze the line “Nobody was hurt. This time.” Name the evidence, the choice and the effect."
   type: short-answer
-  answer: "Weak analysis identifies appeals in isolation without explanation ('uses pathos'). Strong analysis connects specific textual evidence to a named strategy to its intended effect on the audience. The chain — evidence → strategy → effect — is what turns observation into argument. It matters for written analysis because a list of labeled appeals doesn't argue anything; it describes. A strong rhetorical analysis makes a claim about *how* the text achieves its effects and supports that claim with textual evidence, producing an argument that can be agreed with, challenged, or built upon."
-  explanation: "The explicit formula from the explainer is the test: can you state the specific evidence (what the text says), the strategy (what rhetorical move it represents), and the effect (what it does to the audience)? If you can only state one or two of the three, the analysis is incomplete. The three-part chain is what makes the analysis interpretive rather than merely descriptive."
+  answer: "The evidence is “This time.” The choice is that these two words stand alone after a calm sentence, as a fragment. The effect is that the comfort is taken back, and the reader may think of the next time."
+  explanation: "Compare the plain version, “Nobody was hurt this time.” The pause is gone, and with it most of the warning."
 ```
 
 ## Explainer
 
-From your work on the rhetorical triangle, you already understand that persuasion operates through three channels: **ethos** (credibility), **pathos** (emotional appeal), and **logos** (logical reasoning). Rhetorical analysis uses these categories not to judge whether an argument is correct but to describe and evaluate *how* it works. The shift in question is crucial: you are not a fact-checker deciding if the argument is true, but an analyst describing the mechanisms by which it persuades.
+Two signs stand at a pond. One says “Private garden.” The other says “The frogs live here. You are a guest.” Both want the same. Which one stays with you? You have just begun an analysis.
 
-From the rhetorical situation, you know that every act of communication takes place in a context that shapes what appeals will be effective: the speaker's relationship to the audience, the occasion, the medium, the constraints on what can be said. Rhetorical analysis integrates all of this. When you analyze a text rhetorically, you are asking: given this speaker, this audience, this occasion, and these constraints — what choices did the author make, and how do those choices work together to produce an effect?
+**Three questions about a text**
 
-The core move in rhetorical analysis is connecting *specific textual evidence* to a *named strategy* to an *intended effect*. Weak rhetorical analysis identifies appeals in isolation ("This uses pathos"). Strong rhetorical analysis explains how a specific choice functions: "By describing the flooding victim's face in visceral sensory detail before presenting any statistics, the author establishes an emotional baseline that makes the subsequent policy argument feel personally urgent rather than abstractly bureaucratic." The evidence (sensory detail before statistics), the strategy (sequencing pathos before logos), and the effect (making abstract policy feel personal) are all explicit.
+- What does it say? That is a **summary**.
+- Is it right? That is your **opinion**.
+- How does it work? That is **analysis**.
 
-A recurring challenge is that rhetorical appeals are rarely pure. A personal anecdote from a survivor builds pathos, but it also contributes to ethos (the speaker shows lived experience), and it can serve as implicit logos (the anecdote functions as a representative case). Rhetorical analysis requires you to trace these overlaps rather than forcing every move into a single category. Similarly, what appears to be a neutral, factual statement is always a rhetorical choice — the decision to present something as plain fact is itself a strategy, one that signals authority and forecloses counterargument.
+**Three links:** evidence, the words you point to; choice, what the writer does; effect, what that does to readers.
 
-The final product of rhetorical analysis — a written analysis — should have its own argumentative structure. You are arguing a specific claim about how the text achieves its effects, not producing a list of features. A strong thesis might be: "While the op-ed employs statistical evidence extensively, its persuasive force ultimately depends on an ethos built through the author's first-person authority, which frames every statistic as the finding of a trusted expert rather than an impersonal number." That thesis orients every subsequent paragraph toward a coherent argument about *how* the text works.
+**A worked example.** In 1863 Abraham Lincoln spoke at a cemetery for soldiers:
+“The world will little note nor long remember what we say here, but it can never forget what they did here.”
+
+1. The evidence: “what we say here” and “what they did here.”
+2. The choice: **contrast**. He sets his own speech against the deed of the soldiers, in the same form.
+3. A plain version: “Their deeds matter more than my speech.” What is gone? The two halves that answer each other.
+4. The effect: he makes himself small, and the deed looks larger.
+5. One sentence: “By setting ‘what we say’ against ‘what they did,’ Lincoln makes his own words small, so that the deed stands out.”
+
+On one point he was wrong: people do remember what he said.
+
+**Three appeals.** An appeal is a way to reach the reader. Ethos is trust in the speaker, pathos is feeling and logos is reasons. They often work together.
+
+**Careful words.** Write “may” or “seems to,” because you cannot look into every reader.
+
+Only then comes the second step: Do I agree?

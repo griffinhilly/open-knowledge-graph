@@ -1,0 +1,123 @@
+{
+ "title": "How people learn to act well",
+ "intro": "You are learning how people come to act well: by seeing, by doing and by thinking. Many thinkers say that to know what is good is not yet to do it.",
+ "errors": {
+  "watching-for-doing": {
+   "means": "Learning by watching and learning by doing often go together.",
+   "next": "Ask: who acts in the text, the learner or somebody else?"
+  },
+  "talking-for-doing": {
+   "means": "You may think that whoever talks about an act also practices it.",
+   "next": "Ask: is it done, or is it thought through?"
+  },
+  "watching-for-talking": {
+   "means": "You may be looking only at the fact that two people are there.",
+   "next": "Ask: are reasons exchanged, or is somebody just seen?"
+  },
+  "gain-for-rules": {
+   "means": "Both kinds of reason can end in the same act.",
+   "next": "Ask what the speaker looks at: what I get, what is expected, or what is right for all."
+  },
+  "rules-for-principle": {
+   "means": "Both kinds of reason may name laws.",
+   "next": "Ask: could this reason also be used against a bad rule?"
+  },
+  "goes-by-the-act": {
+   "means": "You may be judging the act. The same act can have each kind of reason.",
+   "next": "Cover the act and read only the reason."
+  }
+ },
+ "tasks": {
+  "how-is-it-learned": {
+   "title": "How is it learned?",
+   "about": "This checks whether you can tell learning from an example, by doing and by thinking apart."
+  },
+  "what-does-the-reason-lean-on": {
+   "title": "What does the reason lean on?",
+   "about": "This checks whether you can sort reasons as Kohlberg did."
+  },
+  "question-the-ladder": {
+   "title": "Question the ladder",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Lawrence Kohlberg asked people about story puzzles. He sorted their reasons into six steps on three levels. A fact about his work: {k}",
+   "say": "Why could that be a problem? Write it before you read on. One criticism:\n{a}\nWhat is left of his idea all the same? One answer:\n{l}\nDesign a better study in three sentences. Whom would you ask, and what would you watch besides words?\nLast, write why his steps sort reasons and should not be used to rank people.",
+   "watch": [
+    {
+     "see": "If you say that the whole idea is worthless:",
+     "means": "The criticism hits only a part.",
+     "next": "Name the part that it does not hit."
+    },
+    {
+     "see": "If your study asks only people like you:",
+     "means": "That is the same trouble again.",
+     "next": "Add two groups who might answer differently."
+    },
+    {
+     "see": "If you want to find the step a friend stands on:",
+     "means": "The steps were made for answers, not for labeling people.",
+     "next": "Sort three reasons for one act instead."
+    },
+    {
+     "see": "If you think that care belongs on the ladder too:",
+     "means": "Gilligan had a related thought, that care is another voice and not a lower step.",
+     "next": "Write a reason from care for handing in a wallet."
+    }
+   ],
+   "values": {
+    "whoever leaves out half of the people may take one voice for the voice of all; Carol Gilligan listened to girls and women and heard much about care and keeping ties": "Whoever leaves out half of the people may take one voice for the voice of all. Carol Gilligan listened to girls and women and heard much about care and keeping ties.",
+    "later studies tested women as well; how big the difference is remained disputed": "Later studies tested women as well. How big the difference is remained disputed.",
+    "in many places duties to family, elders or community count as ripe thinking, not as a step on the way": "In many places duties to family, elders or community count as ripe thinking, not as a step on the way.",
+    "studies in other countries found the lower steps in many places, the highest ones much less often": "Studies in other countries found the lower steps in many places, the highest ones much less often.",
+    "to talk well about a story is not yet to act well": "To talk well about a story is not yet to act well.",
+    "reasons and deeds may still have something to do with each other; how much is disputed": "Reasons and deeds may still have something to do with each other. How much is disputed.",
+    "the same person may give a high reason in one case and a low one in another": "The same person may give a high reason in one case and a low one in another.",
+    "the kinds of reasons can still be told apart, as in the game": "The kinds of reasons can still be told apart, as in the game."
+   }
+  },
+  "teach-it-three-ways": {
+   "title": "Teach it three ways",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A club wants its members to get better at this: {q}",
+   "say": "Plan three small things: one to see, one to do often, one to think or talk about. Some ideas:\n{x}\nWhich would work even if nobody explained why? Which would fail without a reason?\nThink of a bad model. What would it teach without meaning to?\nHow would you know after two months that something has changed, without asking people to praise themselves?\nA partner can look for the weakest part.",
+   "watch": [
+    {
+     "see": "If all three things are talks:",
+     "means": "Knowing about it is only one part.",
+     "next": "Add something that is done with the hands or the feet."
+    },
+    {
+     "see": "If your plan works by rewards only:",
+     "means": "The act may stop when the rewards stop.",
+     "next": "Add a reason that would still hold without them."
+    },
+    {
+     "see": "If your plan tells people what to feel:",
+     "means": "Feelings cannot be ordered.",
+     "next": "Plan the act and leave room for the feeling."
+    },
+    {
+     "see": "If your plan needs a perfect model:",
+     "means": "Nobody is one, and a person who mends a mistake is a good model too.",
+     "next": "Show somebody who makes a mistake and mends it."
+    }
+   ],
+   "values": {
+    "see: a story or a person who owns up; do: small true sentences each day; talk: when is silence honest, when is it not?": "See: A story or a person who owns up.\nDo: Small true sentences each day.\nTalk: When is silence honest, when is it not?",
+    "see: how somebody serves the others first; do: be the one who hands out; talk: the same for all, or by need?": "See: How somebody serves the others first.\nDo: Be the one who hands out.\nTalk: The same for all, or by need?",
+    "see: how a good referee speaks; do: count to five, again and again; talk: what was each one afraid of losing?": "See: How a good referee speaks.\nDo: Count to five, again and again.\nTalk: What was each one afraid of losing?",
+    "see: who goes over first, and how; do: learn one name each week; talk: what would I want on a first day?": "See: Who goes over first, and how.\nDo: Learn one name each week.\nTalk: What would I want on a first day?"
+   }
+  }
+ },
+ "lines": {
+  "way": "How does the person in the text learn it? Tap one. Then tap the check mark.",
+  "way.w": "Somebody else acts, and the learner takes it in.",
+  "way.w1": "Somebody else acts, and the learner takes it in, even if it was not meant to teach.",
+  "way.d": "The learner does the act, first with effort and later more easily.",
+  "way.t": "The learner asks for reasons, gives them or weighs them.",
+  "reason": "What does this person’s reason lean on? Tap one. Then tap the check mark.",
+  "reason.g": "The reason looks at what happens to the speaker. Kohlberg called this level “pre-conventional.”",
+  "reason.r": "The reason looks at what others expect or at keeping order. Kohlberg called this level “conventional.”",
+  "reason.p": "The reason looks at what could also be used to judge a rule. Kohlberg called this level “post-conventional.”"
+ }
+}

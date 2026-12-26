@@ -1,0 +1,740 @@
+{
+ "topic": "periodic-sentence-structure",
+ "learner": "self",
+ "understand": {
+  "main": "every full sentence has a main clause (independent clause): the part that could stand alone",
+  "hold": "a periodic sentence holds the main clause back until the end; a loose (cumulative) sentence gives it first and adds to it",
+  "test": "cover the end with your hand: could you put a period before it? then the main clause has already come",
+  "effect": "what comes last tends to stay in the ear; waiting can build tension, and it can tire",
+  "rare": "it works by contrast with plain sentences around it",
+  "fragment": "an opening part that cannot stand alone is a fragment, however long it is"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "finds where the main clause stands"
+  },
+  "turn": {
+   "claim": "explain",
+   "does": "chooses the periodic version that keeps the message"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a long wait and a short end"
+  },
+  "decide": {
+   "claim": "transfer",
+   "does": "decides in a text of their own where a wait is worth it"
+  }
+ },
+ "errors": {
+  "misses-the-early-clause": {
+   "looks": "does not see that the sentence could already end",
+   "suggests": "a long tail draws the eye",
+   "next": "try a period after the first words that make sense"
+  },
+  "takes-an-opening-for-the-main-clause": {
+   "looks": "takes an opening part for the main clause",
+   "suggests": "it may have a verb of its own",
+   "next": "say it alone: does it leave you waiting?"
+  },
+  "misses-the-split": {
+   "looks": "does not see that an insertion splits the main clause",
+   "suggests": "subject and verb stand far apart",
+   "next": "lift out what stands between the commas or dashes"
+  },
+  "sees-a-split-that-is-not-there": {
+   "looks": "sees a split where there is none",
+   "suggests": "commas look alike",
+   "next": "is a part of the main clause on both sides?"
+  },
+  "still-gives-it-first": {
+   "looks": "chooses a version that gives the main clause first",
+   "suggests": "it is a good sentence, but it does not wait",
+   "next": "where could you stop?"
+  },
+  "changes-the-message": {
+   "looks": "chooses a version that says something else",
+   "suggests": "the form is right, so it tempts",
+   "next": "compare the facts one by one"
+  },
+  "leaves-a-fragment": {
+   "looks": "chooses a version with no main clause",
+   "suggests": "the wait is there, but nothing arrives",
+   "next": "who does what in the end?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-main-clause",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "where",
+    "groups": {
+     "z": "At the end: you have to wait for it",
+     "a": "At the start: the rest is added",
+     "s": "Split: something stands in its middle"
+    },
+    "items": [
+     {
+      "t": "After the rain, after the mud, after two flat tires, we saw the sea.",
+      "g": "z",
+      "w": "z1",
+      "e": {
+       "a": "takes-an-opening-for-the-main-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "Because the key was gone and the window was high, she knocked.",
+      "g": "z",
+      "w": "z2",
+      "e": {
+       "a": "takes-an-opening-for-the-main-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "If you hear a bell under the water, row home.",
+      "g": "z",
+      "w": "z3",
+      "e": {
+       "a": "takes-an-opening-for-the-main-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "With one shoe, no map and a very loud goose, he reached the village.",
+      "g": "z",
+      "w": "z4",
+      "e": {
+       "a": "takes-an-opening-for-the-main-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "While the others slept, Noor packed the boat.",
+      "g": "z",
+      "w": "z5",
+      "e": {
+       "a": "takes-an-opening-for-the-main-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "Quietly, without a look back, the dog left the party.",
+      "g": "z",
+      "w": "z6",
+      "e": {
+       "a": "takes-an-opening-for-the-main-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "Though the soup was cold and the bread was hard, nobody complained.",
+      "g": "z",
+      "w": "z7",
+      "e": {
+       "a": "takes-an-opening-for-the-main-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "Tired, wet and very proud, the choir climbed off the bus.",
+      "g": "z",
+      "w": "z8",
+      "e": {
+       "a": "takes-an-opening-for-the-main-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "She knocked twice, because the window was too high for her.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "z": "misses-the-early-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "Row home if the wind turns to the north.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "z": "misses-the-early-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "There was a road where the old mill had stood.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "z": "misses-the-early-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "The dog came back at noon, muddy, limping and pleased with itself.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "z": "misses-the-early-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "Nobody complained, though the show began an hour late.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "z": "misses-the-early-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "They sang so loudly that the owls left the barn.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "z": "misses-the-early-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "A mouse lives behind the piano, in a nest of old tickets.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "z": "misses-the-early-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "Noor kept the letter for years without ever opening it.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "z": "misses-the-early-clause",
+       "s": "sees-a-split-that-is-not-there"
+      }
+     },
+     {
+      "t": "The sea, after all that rain and mud, was gray.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "z": "misses-the-split",
+       "a": "misses-the-split"
+      }
+     },
+     {
+      "t": "The window, which was high and narrow, stayed shut.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "z": "misses-the-split",
+       "a": "misses-the-split"
+      }
+     },
+     {
+      "t": "That bell, if you believe the fishermen, rings on foggy nights.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "z": "misses-the-split",
+       "a": "misses-the-split"
+      }
+     },
+     {
+      "t": "His goose, louder than any horn, followed him into the village.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "z": "misses-the-split",
+       "a": "misses-the-split"
+      }
+     },
+     {
+      "t": "Our road – it had once been a river – shone in the heat.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "z": "misses-the-split",
+       "a": "misses-the-split"
+      }
+     },
+     {
+      "t": "Two of them, with one oar broken, came in first.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "z": "misses-the-split",
+       "a": "misses-the-split"
+      }
+     },
+     {
+      "t": "Hard bread, though nobody likes it, keeps for weeks.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "z": "misses-the-split",
+       "a": "misses-the-split"
+      }
+     },
+     {
+      "t": "Mr. Oduya, my old neighbor, has never owned a watch.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "z": "misses-the-split",
+       "a": "misses-the-split"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-it-wait",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "turn",
+    "items": [
+     {
+      "id": "i1",
+      "show": "He opened the letter after three days, with cold hands.",
+      "a": "After three days, with cold hands, he opened the letter.",
+      "no": {
+       "He opened, after three days, the letter, with cold hands.": "still-gives-it-first",
+       "After three days, with his cold hands.": "leaves-a-fragment"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The boat sank, although everyone bailed.",
+      "a": "Although everyone bailed, the boat sank.",
+      "no": {
+       "Although the boat sank, everyone bailed.": "changes-the-message",
+       "The boat, although everyone bailed.": "leaves-a-fragment"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "She sang when the lights failed.",
+      "a": "When the lights failed, she sang.",
+      "no": {
+       "When she sang, the lights failed.": "changes-the-message",
+       "She sang at the moment when the lights in the hall failed.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "I will come if the bridge holds.",
+      "a": "If the bridge holds, I will come.",
+      "no": {
+       "I will come, that is, if the bridge holds.": "still-gives-it-first",
+       "If I come, then the bridge will hold.": "changes-the-message"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The fox waited behind the shed, in the snow, without a sound.",
+      "a": "Behind the shed, in the snow, without a sound, the fox waited.",
+      "no": {
+       "Behind the shed, in the snow, without a sound.": "leaves-a-fragment",
+       "The fox waited without a sound in the snow behind the shed.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "We won because nobody gave up.",
+      "a": "Because nobody gave up, we won.",
+      "no": {
+       "Because we won in the end, nobody gave up.": "changes-the-message",
+       "We won, and the reason is that nobody gave up.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "She kept the coin through two moves, a flood and a fire.",
+      "a": "Through two moves, a flood and a fire, she kept the coin.",
+      "no": {
+       "Through two moves, a flood and a fire, she lost the coin.": "changes-the-message",
+       "She kept, through it all, the coin.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Nobody laughed when the king slipped on the ice.",
+      "a": "When the king slipped on the ice, nobody laughed.",
+      "no": {
+       "When nobody in the hall laughed, the king slipped on the ice.": "changes-the-message",
+       "Nobody laughed, not even when the king slipped on the ice.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "They found the well by following an old song.",
+      "a": "By following an old song, they found the well.",
+      "no": {
+       "By following an old song, and then the well.": "leaves-a-fragment",
+       "They found the well, and they did it by following a song.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "He said yes, though his knees shook.",
+      "a": "Though his knees shook, he said yes.",
+      "no": {
+       "Though he said yes to us, both his knees shook.": "changes-the-message",
+       "He said yes, and yet his knees shook all the while.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The town woke up slowly, house by house.",
+      "a": "Slowly, house by house, the town woke up.",
+      "no": {
+       "The town, slowly, house by house.": "leaves-a-fragment",
+       "The town woke up house by house.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You need courage to tell a friend the truth.",
+      "a": "To tell a friend the truth, you need courage.",
+      "no": {
+       "You need courage, above all to tell a friend the truth.": "still-gives-it-first",
+       "To need courage, you tell a friend the truth.": "changes-the-message"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The bird returned after a whole winter of silence.",
+      "a": "After a whole winter of silence, the bird returned.",
+      "no": {
+       "After the bird returned, a whole winter of silence.": "leaves-a-fragment",
+       "After the return of the bird, there was a winter of silence.": "changes-the-message"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The door opened just as I turned to go.",
+      "a": "Just as I turned to go, the door opened.",
+      "no": {
+       "Just as the door opened wide, I turned to go.": "changes-the-message",
+       "The door opened just then, as I turned to go.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "She wrote the book at night, in the kitchen, on the backs of bills.",
+      "a": "At night, in the kitchen, on the backs of bills, she wrote the book.",
+      "no": {
+       "At night, in the kitchen, on the backs of bills, the book.": "leaves-a-fragment",
+       "She wrote it at night in the kitchen, and on the backs of bills.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The team stayed calm even when the roof began to leak.",
+      "a": "Even when the roof began to leak, the team stayed calm.",
+      "no": {
+       "Even when the team stayed calm, the roof began to leak.": "changes-the-message",
+       "The team, even when the roof began to leak.": "leaves-a-fragment"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "We heard the drums before we saw the town.",
+      "a": "Before we saw the town, we heard the drums.",
+      "no": {
+       "Before we heard the drums, we saw the town below.": "changes-the-message",
+       "We heard the drums first, that is, before we saw the town.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The lamp burned all night for a guest who never came.",
+      "a": "For a guest who never came, the lamp burned all night.",
+      "no": {
+       "For a guest who never came, all night long, the lamp.": "leaves-a-fragment",
+       "The lamp burned all night for a guest.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "He was happy, against all reason.",
+      "a": "Against all reason, he was happy.",
+      "no": {
+       "Against all reason, he was unhappy.": "changes-the-message",
+       "He was happy, and that against all reason.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Her answer was no after all those letters.",
+      "a": "After all those letters, her answer was no.",
+      "no": {
+       "After all those letters, her answer.": "leaves-a-fragment",
+       "Her answer was no, after the letters.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The smell of bread led us through the fog.",
+      "a": "Through the fog, the smell of bread led us.",
+      "no": {
+       "Through the smell of bread, the fog led us.": "changes-the-message",
+       "The smell of bread led us safely through all that fog.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The old horse won, to everybody’s surprise.",
+      "a": "To everybody’s surprise, the old horse won.",
+      "no": {
+       "The old horse, to everybody’s surprise.": "leaves-a-fragment",
+       "The old horse won, quite a surprise.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The match ended without a goal, a card or a cheer.",
+      "a": "Without a goal, a card or a cheer, the match ended.",
+      "no": {
+       "Without a goal, a card, a cheer or an end.": "leaves-a-fragment",
+       "The match ended without goal or cheer.": "still-gives-it-first"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The path is safe unless it rains.",
+      "a": "Unless it rains, the path is safe.",
+      "no": {
+       "Unless the path is safe, it rains.": "changes-the-message",
+       "The path is safe as long as it stays dry.": "still-gives-it-first"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-long-wait-and-a-short-end",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "she laughed.",
+      "p": "after ..., after ..., after ..."
+     },
+     {
+      "e": "the door was open.",
+      "p": "though ..., though ..."
+     },
+     {
+      "e": "nobody came.",
+      "p": "when ..., and when ..."
+     },
+     {
+      "e": "it was a duck.",
+      "p": "if ..., if ..., if ..."
+     }
+    ]
+   },
+   "materials": "paper or a blank document",
+   "setup": "build a periodic sentence. its main clause: “{e}”",
+   "ask": "write what comes before it, in this pattern: “{p}” | nothing before the end may stand alone: test it with your hand | read it aloud: at the commas the voice often stays up, at the end it falls | add two more parts: when does the wait begin to tire you? | turn it round, main clause first: what is lost, and what gets easier? | write one plain sentence before it and one after it, and read all three",
+   "watch": [
+    {
+     "see": "the first part could stand alone",
+     "means": "then the main clause came too early",
+     "next": "begin with “after,” “though,” “if” or “when”"
+    },
+    {
+     "see": "the end is the longest part",
+     "means": "the wait leads to a crowd",
+     "next": "cut the end to five words or fewer"
+    },
+    {
+     "see": "the end is not worth the wait",
+     "means": "it can be funny on purpose",
+     "next": "choose: a joke, or a stronger end"
+    },
+    {
+     "see": "you lose track of your own sentence",
+     "means": "your reader will too",
+     "next": "two parts are enough"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-it-worth-the-wait",
+   "can": "decide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Turn off the water before you open the tap.",
+      "b": "Before you open the tap, turn off the water.",
+      "w": "instructions for a repair by a grown-up"
+     },
+     {
+      "a": "The winner is Rosa, after six rounds and two ties.",
+      "b": "After six rounds and two ties, the winner is Rosa.",
+      "w": "the end of a contest"
+     },
+     {
+      "a": "The trip is canceled because of the storm.",
+      "b": "Because of the storm, the trip is canceled.",
+      "w": "a message to parents at six in the morning"
+     },
+     {
+      "a": "I found him behind the stage, under a coat, asleep.",
+      "b": "Behind the stage, under a coat, asleep, I found him.",
+      "w": "a story about a lost cat"
+     }
+    ]
+   },
+   "materials": "a text of your own of about one page; pencil",
+   "setup": "two versions: “{a}” and “{b}” the place: {w}",
+   "ask": "which version serves this reader better, and why? there may be two good answers | who gains by waiting, who has no time to wait? | somebody claims: “A periodic sentence is always stronger.” which case breaks this rule? | now take your own text: find one sentence whose end deserves more weight and turn it round | leave its neighbors plain | read the paragraph aloud before and after and choose",
+   "watch": [
+    {
+     "see": "you turn every sentence round",
+     "means": "then nothing stands out",
+     "next": "keep the best one"
+    },
+    {
+     "see": "the opening now describes the wrong person",
+     "means": "a dangling modifier: the opening hangs on whoever comes next",
+     "next": "put the right name straight after the comma"
+    },
+    {
+     "see": "you find no sentence worth it",
+     "means": "possible; plain is good",
+     "next": "say why the text needs none"
+    },
+    {
+     "see": "both versions seem equal",
+     "means": "listen to the last word of each",
+     "next": "which word should stay in the ear?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether a split main clause counts as periodic": "books differ; the game asks only where the main clause stands",
+  "commas after an opening": "commas-with-introductory-dependent-clauses",
+  "openings that describe the wrong person": "dangling-modifier-repair",
+  "more items": "24 in each game: more would repeat the same sentence frames"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Periodic_sentence",
+  "https://www.kumc.edu/documents/counseling/Sentence%20Development%2025.pdf (summary only)"
+ ],
+ "lines": {
+  "where.z1": "the main clause is “we saw the sea”",
+  "where.z2": "the main clause is “she knocked”",
+  "where.z3": "the main clause is “row home”",
+  "where.z4": "the main clause is “he reached the village”",
+  "where.z5": "the main clause is “Noor packed the boat”",
+  "where.z6": "the main clause is “the dog left the party”",
+  "where.z7": "the main clause is “nobody complained”",
+  "where.z8": "the main clause is “the choir climbed off the bus”",
+  "where.a1": "the main clause is “She knocked twice”",
+  "where.a2": "the main clause is “Row home”",
+  "where.a3": "the main clause is “There was a road”",
+  "where.a4": "the main clause is “The dog came back at noon”",
+  "where.a5": "the main clause is “Nobody complained”",
+  "where.a6": "the main clause begins with “They sang”",
+  "where.a7": "the main clause is “A mouse lives behind the piano”",
+  "where.a8": "the main clause is “Noor kept the letter”",
+  "where.s1": "the main clause is “The sea was gray”",
+  "where.s2": "the main clause is “The window stayed shut”",
+  "where.s3": "the main clause is “That bell rings on foggy nights”",
+  "where.s4": "the main clause is “His goose followed him into the village”",
+  "where.s5": "the main clause is “Our road shone in the heat”",
+  "where.s6": "the main clause is “Two of them came in first”",
+  "where.s7": "the main clause is “Hard bread keeps for weeks”",
+  "where.s8": "the main clause is “Mr. Oduya has never owned a watch”",
+  "where": "Where does the main clause of this sentence stand? The main clause is the part that could stand alone.",
+  "where.z": "nothing before the last part could stand alone",
+  "where.a": "you could put a period early and still have a full sentence",
+  "where.s": "lift out the insertion, and the two halves join",
+  "turn.i1": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i1.why": "the main clause “he opened the letter” comes last, and no fact is lost",
+  "turn.i2": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i2.why": "the main clause “the boat sank” comes last, and “although” stays with the bailing",
+  "turn.i3": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i3.why": "the main clause “she sang” comes last, and “when” stays with the lights",
+  "turn.i4": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i4.why": "the main clause “I will come” comes last, and “if” stays with the bridge",
+  "turn.i5": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i5.why": "the main clause “the fox waited” comes last, and all three additions are kept",
+  "turn.i6": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i6.why": "the main clause “we won” comes last, and cause and result keep their places",
+  "turn.i7": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i7.why": "the main clause “she kept the coin” comes last, and no danger is left out",
+  "turn.i8": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i8.why": "the main clause “nobody laughed” comes last, and “when” stays with the fall",
+  "turn.i9": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i9.why": "the main clause “they found the well” comes last, and the way to it is kept",
+  "turn.i10": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i10.why": "the main clause “he said yes” comes last, and “though” stays with the knees",
+  "turn.i11": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i11.why": "the main clause “the town woke up” comes last, and both additions are kept",
+  "turn.i12": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i12.why": "the main clause “you need courage” comes last, and the task stays the same",
+  "turn.i13": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i13.why": "the main clause “the bird returned” comes last, and the silence still comes before it",
+  "turn.i14": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i14.why": "the main clause “the door opened” comes last, and “just as” stays with the turning",
+  "turn.i15": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i15.why": "the main clause “she wrote the book” comes last, and all three additions are kept",
+  "turn.i16": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i16.why": "the main clause “the team stayed calm” comes last, and “even when” stays with the leak",
+  "turn.i17": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i17.why": "the main clause “we heard the drums” comes last, and the order in time is kept",
+  "turn.i18": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i18.why": "the main clause “the lamp burned all night” comes last, and the guest is kept",
+  "turn.i19": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i19.why": "the main clause “he was happy” comes last, and the feeling stays the same",
+  "turn.i20": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i20.why": "the main clause “her answer was no” comes last, and the letters are kept",
+  "turn.i21": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i21.why": "the main clause “the smell of bread led us” comes last, and the bread still leads",
+  "turn.i22": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i22.why": "the main clause “the old horse won” comes last, and the surprise is kept",
+  "turn.i23": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i23.why": "the main clause “the match ended” comes last, and all that was missing is named",
+  "turn.i24": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i24.why": "the main clause “the path is safe” comes last, and “unless” stays with the rain"
+ }
+}

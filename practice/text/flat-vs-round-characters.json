@@ -1,0 +1,196 @@
+{
+ "title": "Flat and round characters",
+ "intro": "You are learning to tell flat characters from round ones: how many sides somebody has in a story.",
+ "errors": {
+  "details-make-round": {
+   "means": "Much is told about the figure, which can look like depth.",
+   "next": "Does any of it say what the person is like, or wants?"
+  },
+  "strong-trait-is-round": {
+   "means": "The figure is lively and easy to remember, although it may have one side.",
+   "next": "Is there anything that pulls against the strong trait?"
+  },
+  "second-side-missed": {
+   "means": "The first trait may be so loud that you passed over the second side.",
+   "next": "Look for “but”, “only”, “and yet” or an act that does not fit."
+  },
+  "trait-missed": {
+   "means": "The trait is shown here and not named.",
+   "next": "What do all the actions have in common?"
+  },
+  "more-of-the-same": {
+   "means": "The sentence is lively and fits well, but it may only repeat the trait.",
+   "next": "Does it add a side or only volume?"
+  },
+  "only-outside": {
+   "means": "The sentence is new and about the character, which can seem like enough.",
+   "next": "What does it tell about the inside?"
+  }
+ },
+ "tasks": {
+  "one-side-two-sides-or-open": {
+   "title": "One side, two sides or open?",
+   "about": "This checks that you can tell one trait from two sides and from mere outside facts."
+  },
+  "the-sentence-that-adds-a-side": {
+   "title": "The sentence that adds a side",
+   "about": "This checks that you can choose a sentence that gives a character a second side."
+  },
+  "the-one-sentence-test": {
+   "title": "The one-sentence test",
+   "materials": "paper and pencil, and the book if you like (older ones are free at gutenberg.org)",
+   "setup": "The character:\n{w}\nOne sentence:\n“{q}”\nNote:\n{n}",
+   "say": "Does this one sentence cover all that you know of the character?\nList three things that the character does. Check each one that the sentence explains.\nIf something is not explained, is it a second side or only a detail?\nThe novelist E. M. Forster asked whether a character can surprise you believably. Answer with a scene.\nPut the character on a line from flat to round and write why.\nCompare marks with a partner. If you do not know the book, say what you would read to decide.",
+   "watch": [
+    {
+     "see": "If you say “This character is flat, so it is badly written”:",
+     "means": "Flat names a way of building, not a mark.",
+     "next": "Ask what the story would lose without this figure."
+    },
+    {
+     "see": "If you say “The character changes, so it is a round one”:",
+     "means": "Change is another question, called static or dynamic.",
+     "next": "Ask whether there was a second side before the change."
+    },
+    {
+     "see": "If two people set the mark in different places:",
+     "means": "This is normal, since many characters lie in between.",
+     "next": "Ask which scene each of you thought of."
+    },
+    {
+     "see": "If you judge from the one sentence alone:",
+     "means": "One sentence is the test, not the evidence.",
+     "next": "List the scenes that you know."
+    }
+   ],
+   "values": {
+    "solace means comfort": "Solace means comfort.",
+    "near the end he calls out: “I am as light as a feather, I am as happy as an angel”": "Near the end he calls out: “I am as light as a feather, I am as happy as an angel.”",
+    "Watson says so; is he right about his friend?": "Watson says so; is he right about his friend?",
+    "choose somebody you have known for a long time": "Choose somebody you have known for a long time."
+   }
+  },
+  "behind-the-door": {
+   "title": "Behind the door",
+   "materials": "a sheet of paper folded in half like a door",
+   "setup": "A flat figure:\n{c}\nA place where nobody is watching:\n{p}",
+   "say": "On the outside of the door, write three sentences in which only the known trait shows.\nInside, write a scene of six to eight sentences in that place.\nLet something come to light that pulls against the trait and still fits the same person. Do not name it. Show it by an act, an object or a broken sentence.\nRead outside, then inside. Is it the same person?\nLet a partner guess from the outside first, or reread it the next day.\nWould your story be better with the door shut?",
+   "watch": [
+    {
+     "see": "If inside is the plain opposite, and the grumpy one is really merry:",
+     "means": "That is a turn, but a cheap one.",
+     "next": "Find something that could make both true at once."
+    },
+    {
+     "see": "If inside is a sad past that explains everything:",
+     "means": "Writers often use this.",
+     "next": "Try it with a wish instead of a wound."
+    },
+    {
+     "see": "If the trait has gone altogether:",
+     "means": "You then have a new figure.",
+     "next": "Let one word of the old trait stay in the scene."
+    },
+    {
+     "see": "If the door is better shut:",
+     "means": "This is a good find, since not every figure needs an inside.",
+     "next": "Say what the flat figure does for the story."
+    }
+   ],
+   "values": {
+    "the grumpy bus driver, who is always grumpy": "The grumpy bus driver, who is always grumpy.",
+    "the last stop, late at night, when the bus is empty": "The last stop, late at night, when the bus is empty.",
+    "the perfect sister, who does everything right": "The perfect sister, who does everything right.",
+    "the kitchen, five minutes after a phone call": "The kitchen, five minutes after a phone call.",
+    "the talkative neighbor, who never stops": "The talkative neighbor, who never stops.",
+    "a waiting room where nobody answers": "A waiting room where nobody answers.",
+    "the brave knight, who fears nothing": "The brave knight, who fears nothing.",
+    "the evening before, while the armor is being polished": "The evening before, while the armor is being polished."
+   }
+  }
+ },
+ "lines": {
+  "sign.w1": "Price, cost and counting are all about money.",
+  "sign.w2": "The lost roof and “some air” show the same cheer as ever.",
+  "sign.w3": "Three times “no”, to three quite different guests.",
+  "sign.w4": "Bridge, soup and cake meet the same caution.",
+  "sign.w5": "Each meeting ends with the same love of his own tale.",
+  "sign.w6": "Menu, priest and dreams all meet the same urge to correct.",
+  "sign.w7": "Hat and glasses both show how forgetful he is.",
+  "sign.w8": "The secret, the street and the trimmings all show the gossip.",
+  "sign.w9": "Teacher, car and mirror all show a man who flatters.",
+  "sign.w10": "He is rough to others, and gentle where it is secret.",
+  "sign.w11": "The wish to win pulls against her fairness.",
+  "sign.w12": "Lying comes easily, and yet for one person he does without.",
+  "sign.w13": "The hard sentence by day and the names at night do not rest easily together.",
+  "sign.w14": "He cheers others, and hides that he needs it himself.",
+  "sign.w15": "The open hand pulls against the exact memory.",
+  "sign.w16": "What she says and what she paints pull apart.",
+  "sign.w17": "He is brave at sea and afraid at night, and he hides the second.",
+  "sign.w18": "He wants to go, he is glad not to, and neither lasts.",
+  "sign.w19": "Age, coat and case are outside; nothing says what he is like.",
+  "sign.w20": "A city and a room tell us where, not who.",
+  "sign.w21": "A place in a photo and a hat give no trait.",
+  "sign.w22": "Job, sons and car are facts about a life, not a character.",
+  "sign.w23": "The words belong to the job; anybody would say them.",
+  "sign.w24": "Height and newspapers do not say what they are like.",
+  "sign.w25": "Dates and hair, and not one act of her own.",
+  "sign.w26": "Height and birthday are outside.",
+  "sign.w27": "A voice and one everyday act: no trait can be read from it.",
+  "sign": "What do these lines show of the character? Tap one. Then tap the check mark.",
+  "sign.f": "Each act or word points to the same trait.",
+  "sign.r": "Two things in the same person pull in different ways.",
+  "sign.o": "Looks, job, age or place, but nothing about what the person is like.",
+  "side.i1": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i1.why": "The secret rent pulls against the tea bags.",
+  "side.i2": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i2.why": "The unopened letter shows something that she does fear.",
+  "side.i3": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i3.why": "The dream of stamping pulls against the tiptoes.",
+  "side.i4": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i4.why": "The drawings show a fondness that she does not let them see.",
+  "side.i5": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i5.why": "Staying without a joke is another Ben.",
+  "side.i6": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i6.why": "The house key is trust, and it does not fit the coffee.",
+  "side.i7": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i7.why": "The scar speaks against the vanity.",
+  "side.i8": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i8.why": "The sudden silence shows something under the cheer.",
+  "side.i9": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i9.why": "The story of the cat is a lie told out of care.",
+  "side.i10": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i10.why": "The second of waiting hints at a will of its own.",
+  "side.i11": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i11.why": "Five in the morning does not fit the laziness, but the love explains it.",
+  "side.i12": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i12.why": "Listening to the children shows a longing.",
+  "side.i13": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i13.why": "The roar comes out of the same shy girl.",
+  "side.i14": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i14.why": "The hour by the river is what the hurry hides.",
+  "side.i15": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i15.why": "The list of orders pulls against the loyalty.",
+  "side.i16": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i16.why": "The question shows what she does not know.",
+  "side.i17": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i17.why": "The medal and the note show a limit.",
+  "side.i18": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i18.why": "The soft voice is as true as the loud one.",
+  "side.i19": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i19.why": "Fear and pity meet at the cat’s bowl.",
+  "side.i20": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i20.why": "The second cup waits for somebody.",
+  "side.i21": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i21.why": "The pawn shows that one game still moves him.",
+  "side.i22": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i22.why": "The empty list shows a wish that pulls the other way.",
+  "side.i23": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i23.why": "The wild corner is the other side of the ranks.",
+  "side.i24": "Which added sentence gives this character a second side? Tap one. Then tap the check mark.",
+  "side.i24.why": "A man who boasts keeps quiet about a true deed, which surprises and still fits him.",
+  "sign.w28": "Concert, dentist and party all bring out the same know-it-all.",
+  "sign.w29": "What she tells her guests and what the clock tells pull apart.",
+  "sign.w30": "Mustache, tie and dog are outside, and no act shows what he is like."
+ }
+}

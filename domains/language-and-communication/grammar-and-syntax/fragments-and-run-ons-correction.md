@@ -18,62 +18,86 @@ status: validated
 # Sentence Fragments and Run-ons: Identification and Correction
 
 ## Core Idea
-A sentence fragment is an incomplete sentence missing a subject, a verb, or a complete thought, while a run-on sentence incorrectly joins two or more independent clauses without proper punctuation or conjunctions. Identifying and correcting these errors is essential for writing clear, grammatically complete prose.
+A fragment is a piece written as if it were a sentence, such as “Because the bus was late.” It lacks a subject, a full verb or the main clause it waits for. A run-on is the opposite: two whole sentences with too little between them. In your own text, a fragment mostly belongs to its neighbor, so join it there.
 
 ## How It's Best Learned
-Practice identifying fragments and run-ons in texts. Revise them by adding missing elements (for fragments) or breaking them into separate sentences or using correct punctuation (for run-ons).
+1. Read your text from the last sentence to the first, one at a time.
+2. Ask of each: who or what? Does or is what? Does its first word make it wait?
+3. If you find a piece, read it with the sentence before, then with the one after. Join it where the sense is.
+4. If a sentence goes on and on, look for a second subject with its own verb. Cut there.
+5. Read everything once more in the right order.
+
+You can work alone or with any partner. If you are stuck, put “I believe that” in front. This works for statements only, not for questions or orders. “I believe that the man with the green hat …” still waits, so it is a piece.
 
 ## Common Misconceptions
-- All short sentences are fragments; fragments are determined by grammar, not length.
-- All run-ons are created by commas; they can also be created by missing punctuation or conjunctions (fused sentences).
+- You may think short means unfinished. “Nobody moved” is whole.
+- You may take “running” or “broken” for a full verb. “The children running in the yard” is a piece.
+- You may think no sentence may begin with “because.” It may, if the main clause follows.
+- You may mend a fragment by making it longer. Instead, join it or give it what it lacks.
+- You may think every fragment is a mistake. Stories, ads and talk use them on purpose, and a school report is another kind of text.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is a sentence fragment?"
+- question: "Which one is a fragment?"
   type: multiple-choice
   options:
-    - "She ran."
-    - "Running through the park every morning before sunrise and arriving home exhausted."
-    - "Although the report was long, it covered every relevant detail."
-    - "He arrived late; she had already left."
+    - "Nobody moved."
+    - "The girl waving from the train."
+    - "Because it is loud, he plays outside."
+    - "Who took my hat?"
   answer: 1
-  explanation: "Option B is a fragment: it contains a long participial phrase ('Running through the park...') but no main subject performing a main verb — there is no one 'running' in a grammatically complete sense, and no complete thought. Its length is irrelevant. Option A is complete (subject: 'she', verb: 'ran'). Option C is complete despite beginning with a subordinating conjunction — the main clause 'it covered every relevant detail' is present. Option D is a correctly punctuated compound sentence. Length is the classic red herring: fragments can be quite long."
+  explanation: "“Waving” is no full verb alone, so you learn nothing about what she does or is. The sentence with “because” is whole, since its main clause follows."
 
-- question: "A student writes: 'The experiment produced unexpected results, the team was surprised.' What error is this, and what is the best correction?"
+- question: "“The song is old. When the lights went out. Everybody sang it.” What is the best repair?"
   type: multiple-choice
   options:
-    - "Fragment — the second clause is incomplete and needs a subject added"
-    - "Comma splice — a comma cannot join two independent clauses; fix by using a period, a semicolon, or a coordinating conjunction with the comma"
-    - "No error — a comma correctly signals a pause between two closely related ideas"
-    - "Run-on — both clauses must be deleted and rewritten as a single clause"
+    - "Join the piece to the sentence before."
+    - "Join the piece to the sentence after."
+    - "Cross the piece out of the text for good."
+    - "Leave it: it has a subject and a verb."
   answer: 1
-  explanation: "This is a comma splice: two independent clauses ('The experiment produced unexpected results' and 'the team was surprised') joined with only a comma. A comma signals a pause; it cannot substitute for the division between complete sentences. Correct fixes include: a period ('...results. The team...'), a semicolon ('...results; the team...'), or a comma + coordinating conjunction ('...results, so the team...'). Option C is the most tempting wrong answer — it reflects the common misconception that comma splices are acceptable when the ideas are related."
+  explanation: "“When the lights went out, everybody sang it.” The piece does have a subject and a verb, but “when” makes it wait. “The song is old when the lights went out” makes no sense."
 
-- question: "A sentence fragment is always short, while a run-on sentence is always long."
+- question: "A fragment is always short, while a run-on is always long."
   type: true-false
   answer: false
-  explanation: "Fragment and run-on status are determined by grammatical structure, not length. A fragment can be quite long ('Hoping against all odds that the committee would eventually reverse its controversial decision after months of deliberation') while a run-on can be very short ('She ran he fell'). The diagnostic tests are structural: does the sentence have a subject, verb, and complete thought? (fragment test) Can you insert a period between the halves? (run-on test) Length is irrelevant to both."
+  explanation: "Length decides nothing. A long piece can still wait for a main clause. A run-on can be very short, as in “She ran he fell.”"
 
-- question: "A fused sentence — two independent clauses written with no punctuation between them — is a type of run-on error."
+- question: "“She smiled” is too short to be a sentence."
   type: true-false
-  answer: true
-  explanation: "Run-on is the category; comma splice and fused sentence are its two main types. A comma splice uses a comma where a stronger mark is needed; a fused sentence omits any punctuation between the clauses entirely. Both stem from the same underlying misunderstanding: failing to recognize where one complete thought ends and another begins. 'She arrived early he was already there' is a fused sentence — and is just as much a run-on error as a comma splice."
+  answer: false
+  explanation: "“She” is the subject, “smiled” is a full verb, and nothing makes it wait."
 
-- question: "What are the two diagnostic questions you can use to identify fragments and run-ons? Explain what each question reveals."
+- question: "Give three questions that find a fragment, and use them on: “A letter written in blue ink.”"
   type: short-answer
-  answer: "For suspected fragments: 'Can this group of words stand alone and fully answer who did what?' If no, it is a fragment — something is missing (subject, verb, or complete thought). For suspected run-ons: 'Can I insert a period and a capital letter between the two halves without changing meaning?' If yes, it is likely a run-on — two independent clauses are being incorrectly joined."
-  explanation: "These questions work because they test the underlying grammatical facts directly rather than relying on length or instinct. The fragment test checks for completeness; the run-on test checks for improper joining. Together they cover the two fundamental sentence-boundary errors. Building fluency with these diagnostics develops the sentence-level awareness that underlies all clear prose writing."
+  answer: "Who or what? “A letter.” Does or is what? Nothing is said, since “written” alone is no full verb. Does the first word make it wait? No. So the full verb is missing: “A letter written in blue ink lay on the step.”"
+  explanation: "Other endings are right too, as long as they bring a full verb."
 ```
 
 ## Explainer
 
-A complete sentence requires three things: a subject (who or what), a verb (what it does or is), and a complete thought (the idea finishes). A **sentence fragment** fails on at least one of these counts. It might be a phrase with no verb ("Running through the park"), a dependent clause that waits for a main clause to complete it ("Because she left early"), or even a clause with both subject and verb that still doesn't constitute a full thought ("Which surprised everyone"). The test is not length — a fragment can be quite long — but completeness.
+Read this: “We stayed in. Because the road was flooded. Dinner was soup.” The middle one feels fine when you read all three. Alone, it does not.
 
-**Run-on sentences** are the inverse error: instead of too little, there is too much joined incorrectly. A **comma splice** joins two independent clauses with only a comma: "She left early, everyone was surprised." A **fused sentence** omits punctuation entirely: "She left early everyone was surprised." Both errors arise from the same misunderstanding — that a comma can do the work of a full stop or a conjunction. It cannot. A comma is a pause, not a division.
+That is why writers miss their own fragments: the neighbor helps out. A fragment is a piece that is written as if it were a sentence.
 
-The correction strategies map directly onto the two error types. For fragments, the fix is addition: add the missing element (supply the subject, add a verb, or attach the fragment to an adjacent sentence it depends on). For run-ons, the fix is division or connection: break into two sentences with a period; join with a semicolon if the ideas are closely related; use a coordinating conjunction (for, and, nor, but, or, yet, so — the FANBOYS) after a comma; or subordinate one clause to the other with a subordinating conjunction, making one idea dependent.
+Ask three questions. Who or what? Does or is what? Does the first word make it wait?
 
-A useful diagnostic for suspected run-ons: can you insert a period and a capital letter between the two halves without changing the meaning? If yes, you likely have a run-on. For suspected fragments: can the group of words stand alone and answer "who did what?" completely? If not, it is a fragment. These two questions catch the vast majority of errors you will encounter in revision.
+A whole sentence needs a subject, which names who or what. It needs a full verb, which tells what that one does or is. A main clause is a part that can stand alone. Each of these can be missing: “Was late again” has no subject. “The children running in the yard” has no full verb. “Because the road was flooded” has no main clause.
 
-The deeper skill this topic builds is sentence-level awareness — the ability to feel where a complete thought ends and another begins. This awareness pays forward into every sentence you write, because controlling sentence boundaries is the foundation of clear, reader-friendly prose. Writers who cannot reliably identify their own fragments and run-ons cannot reliably control their own sentences.
+Watch words such as “running” and “written.” Alone they are no full verb. “Were running” and “was written” are.
+
+Here is a worked example: “Rosa has a key. Running for the bus. She dropped it.”
+
+1. Read the middle part alone. Who runs? Nobody is named, and “running” is no full verb. It is a piece.
+2. Try it with the sentence before: “Rosa has a key running for the bus.” That is silly.
+3. Try it with the one after: “Running for the bus, she dropped it.” That is good.
+4. Write it that way, with a comma.
+
+A run-on is the opposite slip: “We walked it took an hour.” There are two subjects and two full verbs with nothing between. Cut after “walked.”
+
+Short sentences are fine: “Nobody moved.”
+
+Fragments can be fine too: “Midnight. Not a sound.” In a story they set the pace. In a report, the reader expects whole sentences.
+
+Once you know how to mend them, you may also choose them.

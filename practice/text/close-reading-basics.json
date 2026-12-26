@@ -1,0 +1,218 @@
+{
+ "title": "Close reading",
+ "intro": "You are learning close reading: looking very exactly at a short passage. You ask which words stand there and what they do.",
+ "errors": {
+  "topic-not-tone": {
+   "means": "You may have gone by the topic.",
+   "next": "Take the word out. Does the claim still hold?"
+  },
+  "nearby-word": {
+   "means": "You may have had the right feel for the sentence but not the exact word.",
+   "next": "Which single word would you have to change to change the picture?"
+  },
+  "retelling-is-enough": {
+   "means": "It can seem that understanding what happens is the whole goal.",
+   "next": "Ask whether the remark names a word or the form of a sentence."
+  },
+  "any-deep-claim-counts": {
+   "means": "A clever-sounding claim is tempting, even with no word on the page for it.",
+   "next": "Ask which word you would put your finger on."
+  },
+  "rejects-a-founded-claim": {
+   "means": "You may distrust any claim about an effect.",
+   "next": "Find the word it names. Does it do what the remark says?"
+  }
+ },
+ "tasks": {
+  "put-your-finger-on-it": {
+   "title": "Put your finger on it",
+   "about": "This checks that you can find the words that carry an effect."
+  },
+  "on-the-page-or-beyond": {
+   "title": "On the page or beyond?",
+   "about": "This checks that you can tell a remark about words from a retelling and from a claim with no proof."
+  },
+  "three-readings": {
+   "title": "Three readings",
+   "materials": "the passage written out with space between the lines, and three pens or three kinds of line",
+   "setup": "The passage:\n{x}\nFrom: {b}",
+   "say": "First reading, for sense: say in one sentence what happens or what is described.\nSecond reading, for words: underline up to three words that you would not have chosen. What would the ordinary word be, and what does this one do?\nThird reading, for form: look at long or short sentences, repeated words and what is left out.\nOne thing that others have noticed:\n{k}\nWrite two sentences: “The passage makes … seem … The words … and … do this.”\nA partner covers your sentences and tries to say from your marks what you saw.",
+   "watch": [
+    {
+     "see": "If you underline nearly everything:",
+     "means": "Nothing then stands out.",
+     "next": "Keep three, and ask which one you would miss most."
+    },
+    {
+     "see": "If your two sentences retell the passage:",
+     "means": "The words have dropped out.",
+     "next": "Begin with a word from the passage in quotation marks."
+    },
+    {
+     "see": "If you write “The author wants to show that …”:",
+     "means": "Nobody can look into the author.",
+     "next": "Write instead: “The word makes it seem …”"
+    },
+    {
+     "see": "If you find nothing special:",
+     "means": "Plain words can be a choice too.",
+     "next": "Say what the plainness does: is it calm, dry or quick?"
+    }
+   ],
+   "values": {
+    "The Mole had been working very hard all the morning, spring-cleaning his little home. First with brooms, then with dusters; then on ladders and steps and chairs, with a brush and a pail of whitewash; till he had dust in his throat and eyes, and splashes of whitewash all over his black fur, and an aching back and weary arms.": "“The Mole had been working very hard all the morning, spring-cleaning his little home. First with brooms, then with dusters; then on ladders and steps and chairs, with a brush and a pail of whitewash; till he had dust in his throat and eyes, and splashes of whitewash all over his black fur, and an aching back and weary arms.”",
+    "She had a little thin face and a little thin body, thin light hair and a sour expression.": "“She had a little thin face and a little thin body, thin light hair and a sour expression.”",
+    "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness": "“It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness”",
+    "each pair is built alike and says the opposite": "Each pair is built alike and says the opposite.",
+    "Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world.": "“Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world.”",
+    "the second sentence goes on and on, as the work does, with “then” after “then” and “and” after “and”": "The second sentence goes on and on, as the work does, with “then” after “then” and “and” after “and”.",
+    "“thin” comes three times; “sour” is a taste, used here for a face": "“thin” comes three times; “sour” is a taste, used here for a face.",
+    "three words, then a long sentence that drifts; “never mind” keeps you at a distance": "Three words, then a long sentence that drifts; “never mind” keeps you at a distance."
+   }
+  },
+  "one-word-in-its-place": {
+   "title": "One word in its place",
+   "materials": "paper and pencil",
+   "setup": "An everyday text:\n{t}",
+   "say": "Look at one word:\n{w}\nPut others in its place, one after another:\n{n}\nFor each version, say who seems to be speaking and how the reader feels.\nWhich facts stay the same in all versions?\nFinish this: “The word … makes …”\nFind a word of this kind today on a sign, a package or a message that you may show. Do the same with it.",
+   "watch": [
+    {
+     "see": "If you say that all versions mean the same:",
+     "means": "The facts are the same.",
+     "next": "Read two of them aloud to somebody, as if to the people the text is meant for."
+    },
+    {
+     "see": "If the word is an insult for one person and a joke for another:",
+     "means": "Both may be right, since it depends on who speaks to whom.",
+     "next": "Name the situation for each."
+    },
+    {
+     "see": "If you want to delete the word:",
+     "means": "That is a good test.",
+     "next": "Ask what is lost when nothing stands there."
+    },
+    {
+     "see": "If you find such a word in an advertisement:",
+     "means": "Words are chosen there with care.",
+     "next": "Ask which fact the word stands in for."
+    }
+   ],
+   "values": {
+    "reminded": "“reminded”",
+    "finally": "“finally”",
+    "I guess": "“I guess”",
+    "honest": "“honest”"
+   }
+  }
+ },
+ "lines": {
+  "word.i1": "Which words make the look slow and unpleasant? Tap one. Then tap the check mark.",
+  "word.i1.why": "To crawl is slow, and it feels unpleasant on the skin.",
+  "word.i2": "Which words show that the cup is more to him than a cup? Tap one. Then tap the check mark.",
+  "word.i2.why": "To “step back twice” is what one does before something precious or admired.",
+  "word.i3": "Which word shows that the mayor did not want to say it? Tap one. Then tap the check mark.",
+  "word.i3.why": "The word “said” would be neutral; “admitted” means that he would rather not have said it.",
+  "word.i4": "Which word tells you how Beth feels? Tap one. Then tap the check mark.",
+  "word.i4.why": "The word tells how she feels about it: she has enough.",
+  "word.i5": "Which word tells you how it sounds? Tap one. Then tap the check mark.",
+  "word.i5.why": "The word “said” would leave it open; “grumbled” is a low, cross way of speaking.",
+  "word.i6": "Which words say that nobody has managed it, not even once? Tap one. Then tap the check mark.",
+  "word.i6.why": "The word “ever”, together with “no”, means not one single time.",
+  "word.i7": "Which words say that her mood can change at any moment? Tap one. Then tap the check mark.",
+  "word.i7.why": "The word “uncertain” means that nobody knows how her mood will be; “mean” is an old word for poor here.",
+  "word.i8": "Which word makes the fence seem as big as a field? Tap one. Then tap the check mark.",
+  "word.i8.why": "To survey is to look over a whole field, as a general or a builder does.",
+  "word.i9": "Which words shut out every chance? Tap one. Then tap the check mark.",
+  "word.i9.why": "“We did not want to” would leave a door open. “No possibility” shuts it.",
+  "word.i10": "Which part leaves it open whether that is his real name? Tap one. Then tap the check mark.",
+  "word.i10.why": "“My name is” would settle it. “Call me” leaves open whether it is the real name.",
+  "word.i11": "Which word shows how quickly her distrust sets in? Tap one. Then tap the check mark.",
+  "word.i11.why": "The word “already” says that it is much too soon to count.",
+  "word.i12": "Which words tell you that the dog is afraid? Tap one. Then tap the check mark.",
+  "word.i12.why": "Lying down alone could be calm; the comparison shows fear.",
+  "word.i13": "Which words tell you that he found it out too late? Tap one. Then tap the check mark.",
+  "word.i13.why": "The joke lies in finding it out late.",
+  "word.i14": "Which words treat the suit as if it were a guest? Tap one. Then tap the check mark.",
+  "word.i14.why": "Normally people go to funerals; here the suit goes.",
+  "word.i15": "Which words, by coming back, make the snow feel endless? Tap one. Then tap the check mark.",
+  "word.i15.why": "The same words three times: it does not stop.",
+  "word.i16": "Which words make the invitation smaller? Tap one. Then tap the check mark.",
+  "word.i16.why": "The words invite, the look takes it back a little.",
+  "word.i17": "Which words turn the list into a grim joke? Tap one. Then tap the check mark.",
+  "word.i17.why": "“Take its time” means to be slow. After fence and shed it comes as a surprise.",
+  "word.i18": "Which words let you watch her change her mind? Tap one. Then tap the check mark.",
+  "word.i18.why": "“Dear” was there and had to go.",
+  "word.i19": "Which words show that somebody still waits? Tap one. Then tap the check mark.",
+  "word.i19.why": "“Off” would end the waiting. “Not off” keeps it alive.",
+  "word.i20": "Which words make you doubt the first sentence? Tap one. Then tap the check mark.",
+  "word.i20.why": "Whoever drives carefully seldom meets four policemen.",
+  "word.i21": "Which item was kept for the end because it is the strangest? Tap one. Then tap the check mark.",
+  "word.i21.why": "The list gets odder and saves the oddest for the end.",
+  "word.i22": "Which words tell you that they were not happy yet? Tap one. Then tap the check mark.",
+  "word.i22.why": "Whoever has to try is not there yet.",
+  "word.i23": "Which words show that she does not look at the patient? Tap one. Then tap the check mark.",
+  "word.i23.why": "She does not look at the person she speaks to.",
+  "word.i24": "Which word shows that the silence happened again? Tap one. Then tap the check mark.",
+  "word.i24.why": "The word “twice” shows that the silence was noticed and went on.",
+  "word.i25": "Which word turns the second half against the first? Tap one. Then tap the check mark.",
+  "word.i25.why": "The two halves are built alike; only “best” and “worst” differ, and the second clashes with the first.",
+  "word.i26": "Which words put flat land on every side of her? Tap one. Then tap the check mark.",
+  "word.i26.why": "The phrase “in the midst” puts the plain all round her.",
+  "word.i27": "Which words tell you that the work started before the story does? Tap one. Then tap the check mark.",
+  "word.i27.why": "The phrase “had been” says that it began long before this sentence and went on.",
+  "word.i28": "Which words brush aside what he has just said? Tap one. Then tap the check mark.",
+  "word.i28.why": "He brushes his own first remark away, in his own way of speaking.",
+  "word.i29": "Which word shows the first drop in his mood? Tap one. Then tap the check mark.",
+  "word.i29.why": "From singing to humming: the mood goes down by one step.",
+  "word.i30": "Which words tell you that the grade is not good? Tap one. Then tap the check mark.",
+  "word.i30.why": "Whoever turns a paper over wants to hide the grade from others.",
+  "word.i31": "Which words let you guess that the smile is not real? Tap one. Then tap the check mark.",
+  "word.i31.why": "Everybody smiles with the mouth; to say so means that the eyes did not.",
+  "word.i32": "Which words tell you that there was no lunch at noon? Tap one. Then tap the check mark.",
+  "word.i32.why": "The promise lasts until four, and the lunch does not come.",
+  "word.i33": "Which word makes the clock sound old and unwell? Tap one. Then tap the check mark.",
+  "word.i33.why": "A cough is short, dry and a little ill.",
+  "word.i34": "Which word gives away that she had planned it? Tap one. Then tap the check mark.",
+  "word.i34.why": "It was ready before they met: she had hoped to give it.",
+  "remark.w1": "The remark names a repeated word and says what it does.",
+  "remark.w2": "The remark is right, but it says only what happens.",
+  "remark.w3": "The remark brings in a father; the line has none.",
+  "remark.w4": "The remark names one word and says what it does.",
+  "remark.w5": "The remark tells the event and looks at no word.",
+  "remark.w6": "The word “sighed” may sound sad, but there is no crime in the line.",
+  "remark.w7": "The remark looks at the length of the sentences and says what it does.",
+  "remark.w8": "The remark tells what happens and looks at no word.",
+  "remark.w9": "The remark brings in soldiers; the line names nobody who follows her.",
+  "remark.w10": "The remark names one word and explains the picture in it.",
+  "remark.w11": "The remark says the same event in other words.",
+  "remark.w12": "The remark judges the town; the line does not.",
+  "remark.w13": "The remark looks at three small words and says what they tell.",
+  "remark.w14": "The remark says the same thing once more.",
+  "remark.w15": "The remark brings in a color and a storm; the line has neither.",
+  "remark.w16": "The remark looks at how two numbers are put side by side.",
+  "remark.w17": "The remark counts the things again.",
+  "remark.w18": "The remark speaks of writing; the line says only “owns.”",
+  "remark.w19": "The remark looks at the repetition and says what it does.",
+  "remark.w20": "The remark tells what she says, and no more.",
+  "remark.w21": "The remark brings in a move; nothing in the line points there.",
+  "remark.w22": "The remark names small words and says what they tell.",
+  "remark.w23": "The remark says the line again in other words.",
+  "remark.w24": "The remark brings in an owner and gambling; the line has neither.",
+  "remark.w25": "The remark notices what is missing in the line and says what it does.",
+  "remark.w26": "The remark tells the event and looks at no word.",
+  "remark.w27": "The remark makes a big claim, and no word in the line holds it.",
+  "remark.w28": "The remark names one word and says where it is at home.",
+  "remark.w29": "The remark tells the event and looks at no word.",
+  "remark.w30": "The remark speaks of an aunt; nobody can see that in the line.",
+  "remark.w31": "The remark compares the words with others that could have stood there.",
+  "remark.w32": "The remark says the same in other words.",
+  "remark.w33": "The remark brings in money; the line names none.",
+  "remark.w34": "The remark names a phrase and says why it is funny.",
+  "remark.w35": "The remark tells the weather and looks at no word.",
+  "remark.w36": "The remark brings in a loss; the line complains only about rain.",
+  "remark": "A line and what a reader says about it: what kind of remark is it? Tap one. Then tap the check mark.",
+  "remark.w": "The remark points at a word or at the form, and the word does what is said.",
+  "remark.r": "The content is right, but no word is looked at.",
+  "remark.b": "No word on the page carries the claim."
+ }
+}

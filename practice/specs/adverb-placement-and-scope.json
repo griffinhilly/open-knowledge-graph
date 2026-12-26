@@ -1,0 +1,726 @@
+{
+ "topic": "adverb-placement-and-scope",
+ "learner": "self",
+ "understand": {
+  "scope": "some adverbs reach only as far as their place lets them: Only Mei fed the goat; Mei fed only the goat",
+  "small": "only, even, almost, nearly, just, not: right before the word they are about, the sense is safe",
+  "talk": "in talk and in much good writing only stands before the verb, and voice or sense tells the rest: I only have two dollars; that is no mistake",
+  "whole": "at the front, with a comma, an adverb is often a sentence adverb and comments on the whole sentence: Sadly, he sang; at the end it tells how: He sang sadly",
+  "often": "always, often, never: before one verb (she often sings), after the first helping verb (she has often sung), after is (she is often late); other places are possible for weight: She always has been kind",
+  "split": "to slowly open is fine; it is an old school rule that forbids it; often it is the clearest place"
+ },
+ "can": {
+  "reach": {
+   "claim": "explain",
+   "does": "says what follows from the place of a small adverb"
+  },
+  "whole": {
+   "claim": "recognize",
+   "does": "tells a comment on the whole from how something is done"
+  },
+  "travel": {
+   "claim": "produce",
+   "does": "moves one adverb through a sentence and says what changes"
+  },
+  "sign": {
+   "claim": "transfer",
+   "does": "mends a sign or a rule that can be read in two ways"
+  }
+ },
+ "errors": {
+  "moves-it-to-another-word": {
+   "looks": "ties the adverb to another part",
+   "suggests": "may remember the words but not their order",
+   "next": "read it aloud and stress the word right after it"
+  },
+  "reads-only-too-widely": {
+   "looks": "lets the adverb reach further than it does",
+   "suggests": "in talk it often does reach further",
+   "next": "what stands right after it? that is what it is about"
+  },
+  "takes-almost-as-done": {
+   "looks": "takes almost or nearly as done, or as not begun",
+   "suggests": "may skip the adverb",
+   "next": "draw it: how much happened?"
+  },
+  "comment-read-as-how": {
+   "looks": "takes a comment for the way it is done",
+   "suggests": "may know the word in that use only",
+   "next": "try: it is sad that he sang; or: he sang in a sad way"
+  },
+  "how-read-as-comment": {
+   "looks": "takes the way it is done for a comment",
+   "suggests": "may go by the word and not by the place",
+   "next": "ask: how did he do it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-far-does-it-reach",
+   "can": "reach",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reach",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Only Mei fed the goat on Monday.",
+      "a": "Nobody else fed it on Monday.",
+      "no": {
+       "Mei fed no other animal on Monday.": "moves-it-to-another-word",
+       "Mei fed it on no other day.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Mei fed only the goat on Monday.",
+      "a": "She fed no other animal on Monday.",
+      "no": {
+       "Nobody else fed the goat on Monday.": "moves-it-to-another-word",
+       "She did nothing but feed the goat.": "reads-only-too-widely"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Mei fed the goat only on Monday.",
+      "a": "On other days she did not feed it.",
+      "no": {
+       "On Monday nobody else fed it.": "moves-it-to-another-word",
+       "On Monday she fed nothing else.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Even the king laughed.",
+      "a": "One would not expect it of a king.",
+      "no": {
+       "The king did nothing but laugh.": "reads-only-too-widely",
+       "The king laughed twice as loud as usual.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The king even laughed.",
+      "a": "He did more than one expected.",
+      "no": {
+       "Nobody but the king laughed.": "moves-it-to-another-word",
+       "The king laughed all day long.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Almost all the eggs broke.",
+      "a": "A few eggs are still whole.",
+      "no": {
+       "No egg broke, but it was close.": "takes-almost-as-done",
+       "All eggs broke.": "takes-almost-as-done"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "All the eggs almost broke.",
+      "a": "It was close, but no egg broke.",
+      "no": {
+       "Most of the eggs broke.": "moves-it-to-another-word",
+       "All eggs broke.": "takes-almost-as-done"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Not all the lamps were lit.",
+      "a": "Some were lit, some were not.",
+      "no": {
+       "No lamp was lit.": "reads-only-too-widely",
+       "All lamps were lit.": "takes-almost-as-done"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "At six, the lamps were not all lit.",
+      "a": "At six, some lamps were still dark.",
+      "no": {
+       "At six, every lamp was dark.": "reads-only-too-widely",
+       "At six, every lamp was lit.": "takes-almost-as-done"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Just two people came to the first show.",
+      "a": "It was a small crowd.",
+      "no": {
+       "The two people came a moment ago.": "moves-it-to-another-word",
+       "Two fair people came.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two people have just come in.",
+      "a": "They came a moment ago.",
+      "no": {
+       "No more than two people will ever come.": "moves-it-to-another-word",
+       "The two came in for no reason.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Only on Sundays does the baker sing.",
+      "a": "On weekdays he does not sing.",
+      "no": {
+       "On Sundays he does nothing but sing.": "moves-it-to-another-word",
+       "On Sundays nobody else sings.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ana nearly won three prizes.",
+      "a": "She was close to three, but did not get them.",
+      "no": {
+       "She won two prizes or a little more.": "moves-it-to-another-word",
+       "She won three prizes.": "takes-almost-as-done"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ana won nearly every prize.",
+      "a": "She missed just a few.",
+      "no": {
+       "She came close and won nothing.": "moves-it-to-another-word",
+       "She won every prize.": "takes-almost-as-done"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Even on Sunday the shop is open.",
+      "a": "It is open on the other days as well.",
+      "no": {
+       "It is open on Sunday and never else.": "moves-it-to-another-word",
+       "It is open for just a short time on Sunday.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "She did not come because of the rain, but because of the cake.",
+      "a": "She came for the cake.",
+      "no": {
+       "She stayed at home because of the rain.": "reads-only-too-widely",
+       "She did not come at all.": "reads-only-too-widely"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Not one guest thanked the cook.",
+      "a": "The cook got no thanks.",
+      "no": {
+       "All but one guest thanked the cook.": "moves-it-to-another-word",
+       "One guest thanked the cook, the others did not.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "One guest did not thank the cook.",
+      "a": "There is one who gave no thanks.",
+      "no": {
+       "No guest thanked the cook.": "reads-only-too-widely",
+       "The cook did not thank one guest.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Leo can play even the harp.",
+      "a": "The harp is the surprise.",
+      "no": {
+       "He can play nothing but the harp.": "reads-only-too-widely",
+       "Nobody but Leo can play the harp.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Hardly anybody saw the comet.",
+      "a": "Very few people saw it.",
+      "no": {
+       "Everybody saw it, but only with effort.": "moves-it-to-another-word",
+       "Nobody saw it.": "takes-almost-as-done"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Everybody could hardly see the comet.",
+      "a": "They saw it, but badly.",
+      "no": {
+       "Hardly anybody saw it.": "moves-it-to-another-word",
+       "Nobody saw it at all.": "takes-almost-as-done"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "He often forgets to lock the door.",
+      "a": "Many times the door stays unlocked.",
+      "no": {
+       "He locks the door many times each day.": "moves-it-to-another-word",
+       "He once forgot to lock it.": "takes-almost-as-done"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "He does not lock the door often enough.",
+      "a": "He should lock it more times.",
+      "no": {
+       "He never locks it.": "reads-only-too-widely",
+       "He is always locking it.": "takes-almost-as-done"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "I told Omar only yesterday.",
+      "a": "I did not tell him before yesterday.",
+      "no": {
+       "I told nobody but Omar.": "moves-it-to-another-word",
+       "I told Omar one thing.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "She quickly decided to leave.",
+      "a": "She did not think for long.",
+      "no": {
+       "She left in a hurry.": "moves-it-to-another-word",
+       "She left after long thought.": "moves-it-to-another-word"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "She decided to leave quickly.",
+      "a": "Her plan was a fast departure.",
+      "no": {
+       "She made up her mind in a second.": "moves-it-to-another-word",
+       "She has left already.": "takes-almost-as-done"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "comment-or-manner",
+   "can": "whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "whole",
+    "groups": {
+     "c": "the whole sentence: a comment",
+     "h": "the verb: the manner"
+    },
+    "items": [
+     {
+      "t": "The old cinema has SADLY closed for good.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "HONESTLY, I have no idea who did it.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "The vase LUCKILY fell on the bed.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "FRANKLY, your plan is too expensive.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "NATURALLY, the cat wanted the best chair.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "She WISELY kept a second key.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "The letter, CURIOUSLY, had no stamp.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "HAPPILY, nobody was hurt.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "The door was OBVIOUSLY locked.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "He had FOOLISHLY left the window open all winter.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "He had, SURPRISINGLY, never seen snow.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "STRANGELY, the park was closed at noon.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "PERSONALLY, I like the green one.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "The bus will PROBABLY be late.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "The ring has APPARENTLY been stolen.",
+      "g": "c",
+      "e": {
+       "h": "comment-read-as-how"
+      }
+     },
+     {
+      "t": "He looked SADLY at the closed cinema.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "Please write your name CLEARLY.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "She answered each question HONESTLY.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "They sang HAPPILY all the way home.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "He spoke FRANKLY about his mistake.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "Try to breathe NATURALLY when you play the flute.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "She spent her money WISELY.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "The puppy looked CURIOUSLY into the bucket.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "He behaved FOOLISHLY at the party.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "The mayor OFFICIALLY opened the bridge with a pair of scissors.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "She thanked each guest PERSONALLY.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "CALMLY, the nurse spoke to the crowd.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "The choir sang BEAUTIFULLY last night.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "POLITELY, the clerk shook her head.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     },
+     {
+      "t": "The king ANGRILY left the hall.",
+      "g": "h",
+      "e": {
+       "c": "how-read-as-comment"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-word-on-a-journey",
+   "can": "travel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "She told him that she loved the song",
+      "w": "only",
+      "x": "“Only she told him that ...”: nobody else did; “She told only him that ...”: nobody else heard it; “... that only she loved the song”: nobody else did"
+     },
+     {
+      "s": "They decided to open the old box",
+      "w": "slowly",
+      "x": "“They slowly decided to open it”: the deciding took long; “They decided to slowly open it”: the opening will take long"
+     },
+     {
+      "s": "My brother ate the last ten plums",
+      "w": "even",
+      "x": "“Even my brother ate them”: a surprise, since he hates plums; “My brother even ate them”: a surprise after all he had eaten; “... even the last ten plums”: none was left"
+     },
+     {
+      "s": "Not all of us heard the bell ring",
+      "w": "just",
+      "x": "“Not all of us just heard ...”: some did more than hear it; “... heard just the bell ring”: nothing else rang; “... heard the bell just ring”: it did nothing but ring"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a sentence: “{s}”. An adverb: “{w}”",
+   "ask": "write the word on a slip of paper and push it through the sentence, gap by gap | at each stop read aloud: is it English? what does it say now? | compare a few stops: {x} | draw two of the versions that differ most | the old school rule says: do not split an infinitive: put nothing between “to” and the verb; try “to slowly open”; is there a clearer place for it? good modern guides allow it | write the one version you would choose, and a sentence before it that makes its sense plain",
+   "watch": [
+    {
+     "see": "two places seem to say the same",
+     "means": "that happens, above all before the verb",
+     "next": "say it aloud with two different stresses"
+    },
+    {
+     "see": "a place sounds wrong",
+     "means": "not each gap is open",
+     "next": "note it: that is a find as well"
+    },
+    {
+     "see": "moves the word but not the sense",
+     "means": "the sense follows the word right after it",
+     "next": "cover all that stands before the adverb"
+    },
+    {
+     "see": "says that “to slowly open” is wrong",
+     "means": "many people were taught so; writers have done it for centuries",
+     "next": "try each other place and compare"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "signs-with-two-readings",
+   "can": "sign",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Pupils only eat in the hall.",
+      "r": "pupils do nothing but eat there; or only pupils eat there; or pupils eat nowhere else",
+      "m": "“Pupils may eat only in the hall.” Or: “Only pupils may eat in the hall.”"
+     },
+     {
+      "s": "All tickets are not valid on Sunday.",
+      "r": "no ticket is valid; or some are not",
+      "m": "“No ticket is valid on Sunday.” Or: “Some tickets are not valid on Sunday.”"
+     },
+     {
+      "s": "Members who visit often get a gift.",
+      "r": "those who visit many times get one; or those who visit get one many times",
+      "m": "“Members who come many times get a gift.” Or: “Members get a gift on many of their visits.”"
+     },
+     {
+      "s": "Doors that close slowly need oil.",
+      "r": "doors that are slow to close need oil; or doors that close will, little by little, need oil",
+      "m": "“Oil any door that is slow to close.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a sign says: “{s}”",
+   "ask": "find two ways to read it; act or draw both, then compare: {r} | who could be angry because of the second reading? | mend it so that only one reading is left: {m} | test: ask what a stubborn visitor could still say | invent a sign with “only”, “not all” or “often” that has two readings, and hang its mended twin beside it | one line: in talk, what do we use instead of the right place?",
+   "watch": [
+    {
+     "see": "sees only one reading",
+     "means": "the sense is strong; the second one hides",
+     "next": "stress another word when you read it aloud"
+    },
+    {
+     "see": "the mended sign is twice as long",
+     "means": "often a new order is enough",
+     "next": "move the adverb before you add words"
+    },
+    {
+     "see": "says that nobody would misread it",
+     "means": "mostly true; a sign has no voice to help",
+     "next": "ask: what if money depends on it?"
+    },
+    {
+     "see": "the new sign has three readings",
+     "means": "well done",
+     "next": "which one would a lawyer choose?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "only before the verb": "good writers do it; where two readings are possible the item is left out",
+  "hopefully": "some readers dislike it as a comment; card and lesson do not score it",
+  "almost dropped or dropped almost": "misplaced-modifiers has the card"
+ },
+ "sources": [
+  "https://www.grammarphobia.com/blog/2011/08/only.html",
+  "https://en.wikipedia.org/wiki/Split_infinitive",
+  "https://en.wikipedia.org/wiki/Adverb"
+ ],
+ "lines": {
+  "reach.i1": "what does the sentence tell you?",
+  "reach.i1.why": "“only” stands before “Mei”: nobody but Mei",
+  "reach.i2": "what does the sentence tell you?",
+  "reach.i2.why": "“only” stands before “the goat”: no other animal",
+  "reach.i3": "what does the sentence tell you?",
+  "reach.i3.why": "“only” stands before “on Monday”: no other day",
+  "reach.i4": "what does the sentence tell you?",
+  "reach.i4.why": "“even” points to the one after it as a surprise",
+  "reach.i5": "what does the sentence tell you?",
+  "reach.i5.why": "“even” stands before “laughed”: laughing is the surprise",
+  "reach.i6": "what does the sentence tell you?",
+  "reach.i6.why": "“almost” stands before “all”: not quite all",
+  "reach.i7": "what does the sentence tell you?",
+  "reach.i7.why": "“almost” stands before “broke”: the breaking did not happen",
+  "reach.i8": "what does the sentence tell you?",
+  "reach.i8.why": "“not” stands before “all”: it says no to “all” and leaves some",
+  "reach.i9": "what does the sentence tell you?",
+  "reach.i9.why": "“Not” stands before “all”: some were lit, but not every one",
+  "reach.i10": "what does the sentence tell you?",
+  "reach.i10.why": "“just” stands before “two”: two and no more",
+  "reach.i11": "what does the sentence tell you?",
+  "reach.i11.why": "“just” stands before “come in”: a moment ago",
+  "reach.i12": "what does the sentence tell you?",
+  "reach.i12.why": "“only” stands before “on Sundays”: no other day",
+  "reach.i13": "what does the sentence tell you?",
+  "reach.i13.why": "“Nearly” stands before “won”: she did not reach three",
+  "reach.i14": "what does the sentence tell you?",
+  "reach.i14.why": "“nearly” stands before “every”: not quite every one",
+  "reach.i15": "what does the sentence tell you?",
+  "reach.i15.why": "“even”: Sunday is the day on which one would not expect it",
+  "reach.i16": "what does the sentence tell you?",
+  "reach.i16.why": "“not” denies the reason, not the coming",
+  "reach.i17": "what does the sentence tell you?",
+  "reach.i17.why": "“not one”: zero",
+  "reach.i18": "what does the sentence tell you?",
+  "reach.i18.why": "“not” belongs to “thank”, and the guest is one",
+  "reach.i19": "what does the sentence tell you?",
+  "reach.i19.why": "“even” stands before “the harp”: one would not expect that one",
+  "reach.i20": "what does the sentence tell you?",
+  "reach.i20.why": "“hardly anybody”: almost nobody",
+  "reach.i21": "what does the sentence tell you?",
+  "reach.i21.why": "“hardly” stands before “see”: seeing was hard for all",
+  "reach.i22": "what does the sentence tell you?",
+  "reach.i22.why": "“often” stands before “forgets”: the forgetting happens many times",
+  "reach.i23": "what does the sentence tell you?",
+  "reach.i23.why": "“not” says no to “often enough”: he locks it, but too seldom",
+  "reach.i24": "what does the sentence tell you?",
+  "reach.i24.why": "“only” stands before “yesterday”: not earlier than that",
+  "reach.i25": "what does the sentence tell you?",
+  "reach.i25.why": "“quickly” stands before “decided”: the deciding was quick",
+  "reach.i26": "what does the sentence tell you?",
+  "reach.i26.why": "“quickly” belongs to “leave”",
+  "whole": "what does the adverb in capitals modify?",
+  "whole.c": "a sentence adverb: it gives the speaker’s view of the whole statement, as in “it is sad that” or “to be honest”",
+  "whole.h": "an adverb of manner: it tells in what way the verb is done, as in “in a sad way” or “in a clear way”"
+ }
+}

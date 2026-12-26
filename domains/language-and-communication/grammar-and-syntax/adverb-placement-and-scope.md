@@ -19,62 +19,86 @@ status: validated
 # Adverb Placement and Scope
 
 ## Core Idea
-Where an adverb sits in a sentence determines what it modifies and, consequently, what the sentence means. "Only she told him the truth" (no one else told him) differs sharply from "She told him only the truth" (she told nothing but truth). Adverbs of frequency (always, never, often) typically go before the main verb but after auxiliary verbs. Limiting adverbs (only, nearly, almost, just) should be placed directly before the word they modify. Moving an adverb even one position can shift emphasis, introduce ambiguity, or change meaning entirely.
+The place of an adverb can change the sense. “Only Mei fed the goat” is not “Mei fed only the goat.” Adverbs such as “only,” “almost” and “even” are clearest right before the word they are about. At the front, an adverb is often a sentence adverb, one that comments on the whole sentence: “Sadly, he sang.” At the end it tells how he sang: “He sang sadly.” In talk your voice shows what belongs together, but on paper the place has to do it.
 
 ## How It's Best Learned
-Take a single adverb and move it to every possible position in a sentence, writing out each version and noting how the meaning changes. Then identify the version where the adverb unambiguously modifies its intended target.
+1. Take a sentence and an adverb, such as “only.”
+2. Push the word through each gap and read aloud.
+3. After each stop, finish this line: “so nobody else,” “so nothing else” or “so no other day.”
+4. With an adverb such as “sadly,” try the front, with a comma, and the end. Say it in other words: “it is sad that” or “in a sad way.”
+5. Choose the place that leaves only one reading.
+6. Words for how often go before one verb: “she often sings.” They go after the first helping verb: “she has often sung.” They follow “is”: “she is often late.”
+
+If you are stuck, read aloud and stress the word right after the adverb. Is that what you mean?
 
 ## Common Misconceptions
-- Placing "only" at the beginning of a clause out of habit rather than next to the word it limits, creating unintended readings.
-- Assuming adverbs must come right before or after the verb; many adverbs (especially sentence adverbs like "unfortunately" or "clearly") can open a sentence and modify the entire clause.
+- You think that “only” must always stand right before its word. In “I only have two dollars,” everybody understands you. Move it when two readings are possible.
+- “Almost ten broke” and “ten almost broke” differ. In the second, nothing broke.
+- An adverb does not always tell how. In “Luckily, the vase fell on the bed,” the vase did not fall in a lucky way.
+- Something may stand between “to” and a verb (a split infinitive). “To slowly open” is good English, and often the clearest place.
+- “Always” has no one fixed place. “She has always been kind” is usual, and “She always has been kind” gives it more weight.
 
 ## Questions
 
 ```yaml
-- question: "Which sentence means 'she told him nothing besides the truth — she withheld nothing'?"
+- question: "Which sentence says that Mei fed no other animal?"
   type: multiple-choice
   options:
-    - "Only she told him the truth"
-    - "She only told him the truth"
-    - "She told him only the truth"
-    - "She told only him the truth"
+    - "Only Mei fed the goat."
+    - "Mei fed the goat only once."
+    - "Mei fed only the goat."
+    - "Even Mei fed the goat."
   answer: 2
-  explanation: "'Only' takes scope over the element it immediately precedes. In option C, 'only' precedes 'the truth,' restricting what was told — she told nothing else. In option A, 'only' precedes 'she,' meaning no one else told him. In option B, 'only told' restricts the action — she did nothing to him besides tell. In option D, 'only him' restricts the audience. Same words, four distinct claims — placement alone determines meaning."
+  explanation: "“Only” stands right before “the goat.” “Only Mei” means that nobody else fed it. “Only once” means one time. “Even” marks a surprise."
 
-- question: "Which sentence correctly places the frequency adverb 'always'?"
+- question: "Where does “often” usually stand in this line: “She is late, and she has missed the bus”?"
   type: multiple-choice
   options:
-    - "She always has been reliable"
-    - "She has always been reliable"
-    - "Always she has been reliable"
-    - "She has been always reliable"
-  answer: 1
-  explanation: "Frequency adverbs (always, never, often, usually) go before the main verb but after auxiliary verbs. 'Has' is the auxiliary; 'been' is the main verb form. So 'always' goes after 'has' and before 'been': 'She has always been reliable.' Option A incorrectly places 'always' before the auxiliary 'has.' Option D places it after the main verb, which is also wrong."
+    - "She often is late, and she often has missed the bus."
+    - "She is late often, and she has missed often the bus."
+    - "She is often late, and she has often missed the bus."
+    - "Often is she late, and she has missed the bus often times."
+  answer: 2
+  explanation: "The usual place is after “is,” and after the first helping verb “has.” “She often is late” is possible when somebody wants to insist. “Has missed often the bus” is no English order."
 
-- question: "Misplacing 'only' in a sentence does not merely sound awkward — it can change the sentence's meaning entirely, producing a statement that says something different from what the writer intended."
-  type: true-false
-  answer: true
-  explanation: "'Only she told him' (no one else did), 'She only told him' (she did nothing else to him), and 'She told him only the truth' (she withheld nothing) are three distinct propositions. The words are identical; placement alone produces completely different meanings. This is why rules about limiting adverb placement are semantically significant, not merely stylistic preferences."
-
-- question: "Opening a sentence with a sentence adverb like 'clearly' or 'unfortunately' is grammatically incorrect because adverbs must attach to a specific verb, not the entire clause."
+- question: "“All the eggs almost broke” tells you that most of the eggs are broken."
   type: true-false
   answer: false
-  explanation: "Sentence adverbs form a legitimate grammatical category. 'Clearly, she understood the problem' uses 'clearly' to scope over the entire proposition — it comments on the obviousness of the whole claim, not any single verb. This is grammatically correct and stylistically useful for signaling the writer's attitude toward a statement. The error to avoid is letting sentence adverbs drift mid-clause where they can attach ambiguously."
+  explanation: "“Almost” stands before “broke.” It was close, but no egg broke. “Almost all the eggs broke” would leave only a few whole ones."
 
-- question: "Explain what 'scope' means in the context of adverb placement, using 'only' as your example."
+- question: "In “Luckily, the vase fell on the bed,” the word “luckily” tells how the vase fell."
+  type: true-false
+  answer: false
+  explanation: "It comments on the whole event: the speaker is glad. Try “it was lucky that.” A word at the front with a comma often does this."
+
+- question: "Write three sentences with the words “only,” “Omar,” “played,” “chess” and “on Friday,” and put “only” in three places. Say what each one tells."
   type: short-answer
-  answer: "Scope refers to what a modifier takes as its target — the element it applies to and restricts. 'Only' takes scope over what it immediately precedes. In 'Only she told him,' 'only' scopes over 'she' — no one else told him. In 'She told him only the truth,' 'only' scopes over 'the truth' — she told nothing else. Moving 'only' one word changes which element is restricted, producing a different proposition. Scope is determined by position, which is why correct placement is semantic necessity, not stylistic preference."
-  explanation: "The concept of scope explains why adverb placement rules exist at all. An adverb doesn't just 'describe' something loosely — it takes a specific target and quantifies or limits it. Understanding scope lets writers place adverbs precisely and recognize when a sentence is inadvertently ambiguous."
+  answer: "“Only Omar played chess on Friday”: nobody else did. “Omar played only chess on Friday”: no other game. “Omar played chess only on Friday”: on no other day."
+  explanation: "“Omar only played chess on Friday” is good English as well. It can be read in more than one way, so on paper it needs help from the text around it."
 ```
 
 ## Explainer
 
-You already know that adverbs modify verbs, adjectives, or other adverbs — but placement determines *which* element they actually modify, and moving an adverb even one word can produce a completely different sentence. The technical term for this is **scope**: an adverb takes scope over the element it immediately precedes (or, in some cases, follows). Position is meaning.
+Three doors have three signs: “Only dogs sleep here.” “Dogs only sleep here.” “Dogs sleep only here.” Each sign has the same four words. Do they say the same?
 
-The clearest demonstration is with **limiting adverbs** — words like *only*, *nearly*, *just*, *almost*, and *even*. Compare: "Only I told him the truth" (no one else did), "I only told him the truth" (I did nothing else to him), and "I told him only the truth" (I withheld nothing). Same words, three distinct claims. In speech, intonation covers up misplacement; in writing, you have only word order. The rule is mechanical: place the limiting adverb directly before the word or phrase it restricts.
+No. In the first, nobody else sleeps there. In the third, dogs sleep nowhere else. The second can be read in several ways.
 
-**Adverbs of frequency** (always, never, often, usually, sometimes) follow a different positional rule: they go *before* the main verb but *after* an auxiliary verb. "She always runs" but "She has always run." This pattern is consistent enough to memorize as a positional formula. The logic is that frequency modifies the habitual nature of the main action, so it attaches as close to the main verb as the auxiliary structure allows.
+A word such as “only” is an **adverb**. Its reach, the part it is about, is called its **scope**.
 
-**Sentence adverbs** (unfortunately, clearly, frankly, obviously) are a third category that can open an entire clause. When you write "Clearly, she understood the problem," *clearly* scopes over the whole proposition — it comments on the obviousness of the entire claim. This is grammatically legitimate and stylistically powerful for signaling your attitude toward a statement. But be careful not to let sentence adverbs drift mid-clause where they can attach ambiguously to a specific verb rather than the whole sentence.
+Words such as “only,” “even,” “almost,” “just” and “not” are clearest right before the word they are about.
 
-The unifying principle is intentionality: every adverb you place is making a claim about what it modifies. Before finalizing any sentence with an adverb, ask: what is this word actually attached to, and is that the attachment I intend? If moving the adverb one position left or right would change the meaning, you have found the only correct placement — put it there.
+Work through this example: “Ana nearly won three prizes” and “Ana won nearly every prize.”
+
+1. In the first, what stands after “nearly”? The word “won.” So the winning is not quite reached: she did not get to three.
+2. In the second, “nearly” stands before “every.” So she got not quite every prize, but most of them.
+3. Draw it: one shelf may be empty, and the other is nearly full.
+
+In talk we say “I only have two dollars,” and nobody is puzzled. The voice and the sense help, and many good writers do it. Move the word when a reader could take it in two ways.
+
+Some adverbs, called **sentence adverbs**, speak about the whole sentence. “Sadly, he sang” means that I am sorry he did. “He sang sadly” tells the way he sang. The comma at the front is a sign.
+
+“Often,” “always” and “never” have a usual place: “she often sings,” “she has often sung,” “she is often late.”
+
+What about “to slowly open”? An old school rule forbids it, but good writers and most modern guides allow it. Compare “They slowly decided to open the box” with “They decided to slowly open the box.” Only the second makes the opening slow.
+
+Ask one question about each adverb: what is it about, and can your reader see that?

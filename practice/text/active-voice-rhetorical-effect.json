@@ -1,0 +1,160 @@
+{
+ "title": "Active and passive voice",
+ "intro": "You are learning what changes when a sentence is told from the other side. Then you can choose the voice that fits.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "subject-taken-for-doer": {
+   "means": "You may be taking the subject for the one who does it. That is right in many sentences, not in all.",
+   "next": "Ask: does the window do anything?"
+  },
+  "overlooks-by": {
+   "means": "You may have skipped the phrase with “by.” It is easy to miss.",
+   "next": "Read to the end and ask: by whom?"
+  },
+  "adds-a-doer": {
+   "means": "You may know or guess who did it, though the sentence does not say.",
+   "next": "Put your finger on the name in the sentence."
+  },
+  "misses-the-doer-rule": {
+   "means": "You may have stopped after the first half of the note.",
+   "next": "Read the note once more. Name the agent, or leave them out?"
+  },
+  "misses-the-first-place": {
+   "means": "You may be looking at the facts only, not at their order.",
+   "next": "What does the note want at the front?"
+  },
+  "changes-the-event": {
+   "means": "You may be seeing the known words, not who did what.",
+   "next": "Ask: who did what to whom?"
+  }
+ },
+ "tasks": {
+  "where-is-the-doer": {
+   "title": "Where is the agent?",
+   "about": "This checks that you can find where a sentence names the one who did it."
+  },
+  "do-what-the-note-asks": {
+   "title": "Do what the note asks",
+   "about": "This checks that you can choose the version that does what a note asks for."
+  },
+  "two-reports-of-one-morning": {
+   "title": "Two reports of one event",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two reports about {e}:\n1. “{a}”\n2. “{b}”",
+   "say": "Say what the second report tells that the first leaves out. Who would like the first one better, and who the second? Is the first one a lie? Find words for what it does.\nNow argue the other side. Give two fair reasons for writing the first one. For example, nobody knows yet, or the reader does not need the name.\nWrite a third report that is fair to all. Which agents do you name, and which do you leave out? Why?",
+   "watch": [
+    {
+     "see": "If you said that the first report is always dishonest:",
+     "means": "It leaves something out, and the reason may be good.",
+     "next": "Ask: did the writer know? Did the reader need it?"
+    },
+    {
+     "see": "If you said that the second report is always better:",
+     "means": "It may blame somebody in public.",
+     "next": "Ask: would you print the name of a child?"
+    },
+    {
+     "see": "If the two reports name different facts:",
+     "means": "Then they differ in more than the voice.",
+     "next": "Compare them line by line."
+    },
+    {
+     "see": "If your third report has no reason for its choices:",
+     "means": "A choice without a reason is only a habit.",
+     "next": "Add a line with “because.”"
+    }
+   ]
+  },
+  "sorry-with-a-subject": {
+   "title": "Sorry, with a subject",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "What happened: {s}. A weak apology: “{v}”",
+   "say": "Say what is missing in it. Find the agent, if you can.\nWrite an apology in three sentences: who did what, what it meant for the other one, and what happens next. Begin the first sentence with “I” or “We.” For example:\n“{x}”\nRead both apologies aloud to a partner, or to yourself in the role of the other one. Which one would you accept?\nWrite one sentence on when an apology may leave the agent out.",
+   "watch": [
+    {
+     "see": "If your apology begins with “I” but blames the thing, as in “I am sorry that the pond was there”:",
+     "means": "The sentence does not yet say what you did.",
+     "next": "Ask: what did you do?"
+    },
+    {
+     "see": "If you wrote “sorry” three times and no fact:",
+     "means": "The feeling is there, but the event is not.",
+     "next": "Add who did what."
+    },
+    {
+     "see": "If your second sentence is about you:",
+     "means": "That is easy to do.",
+     "next": "Ask: what was it like for the other one?"
+    },
+    {
+     "see": "If the apology is longer than the event:",
+     "means": "A short apology is stronger.",
+     "next": "Cut it to three sentences."
+    }
+   ],
+   "safety": "The events here are made up. Nobody has to tell a story of their own."
+  }
+ },
+ "lines": {
+  "where": "The agent is the one who does it or causes it: where does the sentence name it? Tap one. Then tap the check mark.",
+  "where.s": "The subject is the agent: it does or causes the event.",
+  "where.l": "The subject receives the action; the agent follows in a phrase with “by.”",
+  "where.n": "The subject receives or undergoes the event; the agent is left out.",
+  "where.w1": "“Fell” and “broke” are active, but the vase undergoes the event; the agent is left out.",
+  "where.w2": "“Opened” is active, but the gate is only what moved; the agent is left out.",
+  "where.w3": "“By the river” tells the place; the agent is left out.",
+  "where.w4": "“By noon” tells the time; the agent is left out.",
+  "where.w5": "“Disappeared” is active, but nobody is named who took it; the agent is left out.",
+  "task.i1": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i1.why": "Passive: the bridge first, the sisters after “by.”",
+  "task.i2": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i2.why": "Without a phrase with “by,” the agent stays out.",
+  "task.i3": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i3.why": "The agent as the subject, then what he did.",
+  "task.i4": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i4.why": "The agent is unknown and can stay out.",
+  "task.i5": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i5.why": "The committee becomes the subject.",
+  "task.i6": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i6.why": "The story’s main figure takes the first place.",
+  "task.i7": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i7.why": "“We” as the subject takes the blame.",
+  "task.i8": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i8.why": "The last word is the surprise.",
+  "task.i9": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i9.why": "Ana speaks, so “I” is the subject and the agent.",
+  "task.i10": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i10.why": "Passive: the news first, the finder after “by.”",
+  "task.i11": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i11.why": "“They” tells nothing here, so it can go.",
+  "task.i12": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i12.why": "Rosa gets the prize and stands first.",
+  "task.i13": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i13.why": "Passive: the soup first, and no “by.”",
+  "task.i14": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i14.why": "The first version was right already: she is the agent and the subject.",
+  "task.i15": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i15.why": "The unknown “someone” can go.",
+  "task.i16": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i16.why": "“I” at the front names the agent at once.",
+  "task.i17": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i17.why": "The tower stays first, and the name comes after “by.”",
+  "task.i18": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i18.why": "A rule for everybody needs no agent.",
+  "task.i19": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i19.why": "The neighbors are the agents and go to the front.",
+  "task.i20": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i20.why": "The page is about people, so the inventor stands first.",
+  "task.i21": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i21.why": "The page is about machines, so the machine stands first.",
+  "task.i22": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i22.why": "Passive: letters first, no “by.”",
+  "task.i23": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i23.why": "Passive: “I” at the front, the aunt after “by.”",
+  "task.i24": "An editor leaves a note: which version does what it asks? Tap one. Then tap the check mark.",
+  "task.i24.why": "The rock is what did it, so it goes to the front."
+ }
+}

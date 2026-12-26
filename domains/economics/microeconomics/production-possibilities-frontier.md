@@ -21,60 +21,98 @@ status: validated
 # Production Possibilities Frontier
 
 ## Core Idea
-The production possibilities frontier (PPF) is a curve showing the maximum combinations of two goods an economy can produce given its resources and technology. Points on the frontier are efficient; points inside it reflect unused resources; points outside are unattainable. The slope of the PPF represents the opportunity cost of producing one good in terms of the other. A bowed-out (concave) PPF reflects increasing opportunity costs as resources are reallocated.
+Think of a workshop that makes bread and cakes. The production possibilities frontier (PPF) is the line of the most it can make with all its hands and ovens. On the line nothing is wasted, inside it something is idle, and outside is not possible now. Along the line, more cake costs some bread. This is the opportunity cost, and the slope of the line shows it. If each further cake costs more bread than the last, the line is bowed outward.
 
 ## How It's Best Learned
-Draw PPFs by hand for simple two-good economies and practice identifying efficient, inefficient, and unattainable points. Explore what shifts the frontier outward (technological improvement, more resources) vs. movement along it.
+1. A workshop can make 60 loaves or 20 cakes. Each cake takes the time of 3 loaves.
+2. Make a table:
+0 cakes and 60 loaves
+5 cakes and 45 loaves
+10 cakes and 30 loaves
+15 cakes and 15 loaves
+20 cakes and 0 loaves
+3. Draw the points on squared paper and join them. The line is straight, for each cake costs 3 loaves.
+4. Mark 10 cakes with 20 loaves: it is inside.
+5. Mark 10 cakes with 40 loaves: it is outside.
+6. Now make the line bowed. Let the first 5 cakes cost 5 loaves, the next 5 cost 10, then 15, then 30.
+7. Cost of one cake = loaves given up / cakes gained.
+
+If you are stuck, ask first: does the line move, or only the point?
 
 ## Common Misconceptions
-- Students confuse movement *along* the PPF (reallocation of resources) with a *shift* of the PPF (change in capacity).
-- A straight-line PPF implies constant opportunity costs, not zero — the distinction matters.
+- “More people found work, so the line moved.” The point moved toward the line.
+- A move along the line is not growth. You pay for more of one good with the other.
+- “A straight line means no cost.” It means the same cost each time.
+- “We can make both maximums at once.” You cannot use the same hours twice.
+- “The line shows the best mix.” It shows what is possible, and people must choose.
 
 ## Questions
 
 ```yaml
-- question: "An economy is producing at a point inside its PPF. The government introduces policies that eliminate unemployment and reallocate idle workers into productive roles. Where does the economy end up, and what kind of change is this?"
+- question: "In a country many people are out of work. Then they find jobs in the factories that are already there. What happens in the diagram?"
   type: multiple-choice
   options:
-    - "Outside the PPF — eliminating unemployment expands productive capacity beyond the frontier"
-    - "On the PPF — the economy moves from an inefficient interior point to a productively efficient point on the frontier"
-    - "On a new, outward-shifted PPF — better resource use shifts the frontier"
-    - "Still inside the PPF — moving workers takes time and the economy cannot reach the frontier quickly"
+    - "The line shifts outward"
+    - "The point moves from inside toward the line"
+    - "The point moves along the line to a new mix"
+    - "The line shifts inward"
   answer: 1
-  explanation: "A point inside the PPF represents productive inefficiency — unused or misallocated resources. Eliminating unemployment uses those idle resources, moving the economy to the frontier. This is a movement TO the frontier, not an outward shift OF the frontier. An outward shift would require new technology, capital accumulation, or a larger workforce — a genuine increase in productive capacity, not just better use of what already exists. Confusing these two is one of the core misconceptions."
+  explanation: "They could have made this much before. Only new means, such as machines or skills, shift the line."
 
-- question: "A straight-line PPF (rather than a bowed-out curve) would imply which of the following?"
+- question: "On a frontier 90 wheat goes with 10 steel, and 60 wheat with 20 steel. What does one more steel cost on this stretch?"
   type: multiple-choice
   options:
-    - "Zero opportunity cost — you can produce both goods without giving up either"
-    - "Constant opportunity costs — each additional unit of one good costs a fixed amount of the other, regardless of how much is already being produced"
-    - "Resources are highly specialized and cannot easily move between industries"
-    - "The economy cannot achieve productive efficiency at any point on the line"
+    - "One third of a wheat"
+    - "3 wheat"
+    - "10 wheat"
+    - "30 wheat"
   answer: 1
-  explanation: "A straight-line PPF has a constant slope throughout, meaning the opportunity cost of producing one more unit of good X in terms of good Y is the same no matter how much X you are already producing. This would require that all resources are equally productive in both industries — farmers are just as efficient as mechanics, and vice versa. In reality, resources are specialized, so shifting more and more of them into one industry means using increasingly unsuitable resources, raising the opportunity cost. This is what produces the bowed-out shape. A straight-line PPF is not impossible — it is a simplifying assumption — but it does not imply zero opportunity cost."
+  explanation: "30 wheat are given up for 10 steel, so 3 each. 30 is the cost of all ten, one third is the cost turned around."
 
-- question: "A point outside the PPF represents the maximum output the economy could achieve if it eliminated all inefficiency and put every resource to work."
+- question: "A straight frontier means that one more unit costs nothing."
   type: true-false
   answer: false
-  explanation: "A point outside the PPF is currently unattainable — it is beyond the economy's productive capacity given existing resources and technology. Eliminating inefficiency moves the economy from inside the frontier TO the frontier, not outside it. Points outside the frontier only become reachable through genuine growth: new technology, capital accumulation, population growth, or improved education that shifts the entire frontier outward."
+  explanation: "It means that each unit costs the same. You still give something up at each step."
 
-- question: "Technological improvement in one industry can shift the PPF outward without necessarily shifting it equally in both directions."
+- question: "A better oven for cakes can shift the frontier at the cake end and leave the bread end where it is."
   type: true-false
   answer: true
-  explanation: "The PPF shifts outward when productive capacity increases, but the shape of the shift depends on where the improvement occurs. Technology that boosts only car manufacturing will expand the frontier more along the car axis than the wheat axis — the economy can now produce much more cars at the same wheat output, but the maximum wheat output is unchanged. This asymmetric shift reflects that the capacity gain is sector-specific."
+  explanation: "With bread alone nothing has changed. The line turns outward on the cake side."
 
-- question: "Why is the PPF typically bowed outward (concave to the origin) rather than a straight line, and what does this shape reveal about resources?"
+- question: "A workshop can make 60 loaves or 20 cakes a day, each cake takes the time of 3 loaves. It makes 5 cakes and 30 loaves. Is this on the line? How do you know?"
   type: short-answer
-  answer: "The bowed-out shape reflects increasing opportunity costs as resources are reallocated between industries. Resources are specialized — some workers and machines are better suited to one industry than another. When you first pull resources from wheat to car production, you reassign the workers least productive at farming. But as you keep shifting more, you must pull increasingly productive farmers, losing more and more wheat per additional car. Each successive unit of cars costs more wheat than the last. On the PPF, this shows up as a steepening slope (rising opportunity cost) as you move along the curve toward more cars. A straight-line PPF would require all resources to be equally productive in both uses, which is unrealistic."
-  explanation: "The law of increasing opportunity costs follows directly from resource specialization. This is why the slope of the PPF represents opportunity cost — and why that slope changes. At the wheat-heavy end, cars are cheap to produce in terms of wheat forgone. At the car-heavy end, each additional car is very expensive because you're pulling highly specialized farmers away from wheat."
+  answer: "No, inside: 5 cakes use the time of 15 loaves, so 45 loaves would be possible."
+  explanation: "Somebody or something is idle. The workshop could make 15 more loaves without giving up a cake."
 ```
 
 ## Explainer
 
-The **production possibilities frontier** (PPF) is a direct visual consequence of the concept you already know: scarcity and opportunity cost. An economy has a fixed stock of resources — labor, capital, land, technology — at any given moment. If you commit all of them to producing one good, you get the maximum possible quantity of that good. If you want any of the other good, you must pull resources away from the first. The PPF traces every efficient combination — every point where you can't get more of one good without giving up some of the other.
+You have one hour for math and music. More of one means less of the other. A country has the same trouble with its workers, land and machines.
 
-The most important geometric feature is the **slope** of the PPF, which represents the opportunity cost of producing one more unit of good X measured in units of good Y sacrificed. On a straight-line PPF, this slope is constant: every additional unit of X costs the same amount of Y. That would mean all resources are equally productive in both industries — farmers are just as good at building cars as mechanics, and mechanics just as good at growing wheat as farmers. Reality is different: resources are specialized. The first farmers pulled into auto manufacturing are the ones least suited to farming; as you draw in more, you lose increasingly productive farmers and gain workers who are poor mechanics. This causes the PPF to bow outward — the **law of increasing opportunity costs** — so the slope steepens as you produce more X, reflecting a rising cost of each additional unit.
+The production possibilities frontier, or PPF, is the line of the most that can be made of two goods. It uses all means and today's know-how. On the line nothing is wasted, which is called productively efficient. Inside, something is idle or in the wrong place. Outside is not possible now.
 
-Understanding the three zones is the core practical skill. A point **on** the frontier is **productively efficient**: no resources are wasted, and you cannot get more of one good without sacrificing the other. A point **inside** the frontier is **inefficient** — there is unemployment, idle capital, or misallocated resources; you could produce more of both goods by using resources better. A point **outside** the frontier is currently **unattainable** given existing resources and technology. The distinction between moving along the frontier (reallocating existing resources between industries) and shifting the frontier outward (growth through new technology, capital accumulation, or population increase) maps directly onto the macroeconomic distinction between short-run output gaps and long-run potential growth.
+Here is one example. A workshop can make 60 loaves or 20 cakes.
 
-The PPF also sets up **comparative advantage**, which you'll study next. Two countries that each have their own PPFs for two goods will both gain from trade if each specializes in the good where its opportunity cost is lower — its comparative advantage — even if one country is absolutely more productive at both goods. The PPF makes this intuitive: specialization and exchange allow both economies to consume outside their individual production frontiers, effectively expanding the attainable set beyond what either could reach in isolation. The opportunity cost slope of the PPF is precisely the quantity that defines comparative advantage.
+1. The table, as cakes and loaves:
+0 and 60
+5 and 45
+10 and 30
+15 and 15
+20 and 0
+2. From 5 to 10 cakes, you give up 15 loaves for 5 cakes. That is 3 loaves a cake.
+3. 10 cakes and 20 loaves is inside.
+4. 10 cakes and 40 loaves is outside.
+
+A line can be bowed. Here is a country with rice and cloth, as rice and cloth:
+100 and 0
+90 and 10
+70 and 20
+40 and 30
+0 and 40
+The first 10 cloth cost 10 rice, and the last 10 cost 40. Why? Those who are poor at growing rice and good at weaving go first. The best rice farmers go last. This is called increasing opportunity cost.
+
+Watch whether the point or the line moves. If idle people find work, the point moves. A new machine or more skilled people move the line outward. A flood moves it inward. A machine for one good only moves only one end.
+
+The line does not say which point is best. That depends on what people want, and they may disagree.
+
+This model has only two goods. You can take one good and everything else.

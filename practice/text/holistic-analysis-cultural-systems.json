@@ -1,0 +1,208 @@
+{
+ "title": "Looking at the whole",
+ "intro": "You are learning holism: to understand a practice, look at everything it is tied to before you explain it.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which group it is.",
+   "next": "Count the reasons. Then look for a word that praises or blames."
+  },
+  "one-cause-sounds-complete": {
+   "means": "You took a single cause for the whole. A short answer feels finished.",
+   "next": "Cross out “just,” “only” or “nothing but.” Is it still true?"
+  },
+  "judging-taken-for-explaining": {
+   "means": "You took a judgment for an explanation. It tells what somebody feels about it.",
+   "next": "Ask whether it says what the practice does."
+  },
+  "list-taken-for-judging": {
+   "means": "You took a list of jobs for praise. Many uses can sound like a defense.",
+   "next": "Look for a word such as “good,” “wise” or “wrong.”"
+  },
+  "holism-means-harmony": {
+   "means": "You may think the whole has no quarrels. “Whole” can sound like “peaceful.”",
+   "next": "Ask who in the group would like it to end."
+  },
+  "holism-means-approval": {
+   "means": "You may think understanding means approving. Listening can feel like agreeing.",
+   "next": "Ask whether you can describe a war without liking it."
+  },
+  "holism-means-closed": {
+   "means": "You treated a group as cut off from others. Maps can show it as an island.",
+   "next": "Ask what came in from outside and what went out."
+  },
+  "one-tie-only": {
+   "means": "You saw one job and stopped. The first job was easy to see.",
+   "next": "Ask who would miss it, and for what."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "which-kind-of-explanation": {
+   "title": "Which kind of answer?",
+   "about": "This checks that you can tell a single cause, a set of ties and a judgment apart."
+  },
+  "what-holism-does-not-say": {
+   "title": "What holism does not say",
+   "about": "This checks that you can test what looking at the whole does and does not claim."
+  },
+  "five-jobs-of-one-thing": {
+   "title": "Five jobs, one thing",
+   "materials": "paper and pencil",
+   "setup": "Take {thing}.",
+   "say": "Draw it in the middle. Find at least five jobs it does for people.\nUse these helpers: living, friends and family, rank, belief or thanks, rules, joy.\nFor each job, who would miss it if the thing were gone?\nFind somebody for whom it is a burden.\nWrite this one-cause sentence: “{one}.” Then say what it leaves out.",
+   "watch": [
+    {
+     "see": "If you find two jobs and stop:",
+     "means": "The first ones are easy to see.",
+     "next": "Ask who earns, who is honored and who is left out."
+    },
+    {
+     "see": "If all jobs are good:",
+     "means": "A thing can also hurt or cost.",
+     "next": "Ask who would be glad if it ended."
+    },
+    {
+     "see": "If two jobs are the same in other words:",
+     "means": "They have one job between them.",
+     "next": "Sort them by who gains, join them and look for a new one."
+    },
+    {
+     "see": "If you say it is only a custom:",
+     "means": "That is where the question begins.",
+     "next": "Ask what happens when somebody does not take part."
+    }
+   ],
+   "values": {
+    "it is for exercise": "It is for exercise",
+    "it is for shopping": "It is for shopping",
+    "it is for the couple": "It is for the couple",
+    "it is for hair": "It is for hair"
+   }
+  },
+  "advice-to-a-planner": {
+   "title": "Advice to a planner",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up town office has this plan: {plan}. Write the office a letter of ten lines.",
+   "say": "Say first what the plan would do well.\nName two jobs of the old thing that the office may not see. One could be this: {job}.\nName somebody who would gain and somebody who would lose.\nPropose one change to the plan, or a way to ask people first.\nEnd with your own view: go on, change it or stop. This is where you may judge.",
+   "watch": [
+    {
+     "see": "If your letter only says no:",
+     "means": "The plan may have good reasons.",
+     "next": "Give it its best reason, then your point."
+    },
+    {
+     "see": "If it says the old thing is good because it is old:",
+     "means": "Age is not a job.",
+     "next": "Name what it does."
+    },
+    {
+     "see": "If your view comes first:",
+     "means": "The office may stop reading.",
+     "next": "Show the ties, then judge."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "Is this a single cause, a set of ties, or a judgment? Tap one. Then tap the check mark.",
+  "kind.s": "One cause is made the whole reason.",
+  "kind.w": "Several ties are shown.",
+  "kind.j": "A judgment, no explanation.",
+  "kind.s1": "Food may play a part. Guests, honor and thanks are left out.",
+  "kind.s2": "One motive stands for all.",
+  "kind.s3": "They may also show family, courage or a promise.",
+  "kind.s4": "One job is picked. Mourning and meeting are gone.",
+  "kind.s5": "True perhaps, and also for joy, memory and news.",
+  "kind.s6": "People also meet, court and settle disputes there.",
+  "kind.s7": "Cheap may be one reason next to skill, faith and beauty.",
+  "kind.s8": "The word simply closes the case. It also ties two families.",
+  "kind.s9": "It says itself that nothing more is needed.",
+  "kind.s10": "One use is given for a thing with many.",
+  "kind.s11": "Every rule, one cause: that is too small.",
+  "kind.w1": "Food, faith and family in one act.",
+  "kind.w2": "Friendship, duty and honor at once.",
+  "kind.w3": "Grief, property and law meet.",
+  "kind.w4": "Rhythm, memory and a safe way to complain.",
+  "kind.w5": "Goods, marriage and talk.",
+  "kind.w6": "Food, money and family ties.",
+  "kind.w7": "One building joins welcome, faith and work.",
+  "kind.w8": "Skill, order and joy.",
+  "kind.w9": "A thing and a meeting place.",
+  "kind.w10": "Kin, rank and ritual.",
+  "kind.w11": "Faith, care and membership.",
+  "kind.j1": "It tells what the speaker thinks, not what the custom does.",
+  "kind.j2": "Praise is a judgment too.",
+  "kind.j3": "A view one can argue for. It does not explain the custom.",
+  "kind.j4": "Admiration, but no reason.",
+  "kind.j5": "Silly to whom? Nothing is explained.",
+  "kind.j6": "Wise is the speaker's measure.",
+  "kind.j7": "“Too” is a sign of judging.",
+  "kind.j8": "“Finest” ranks.",
+  "kind.j9": "A feeling of the visitor.",
+  "kind.j10": "That may be so. What the funerals do is not said.",
+  "kind.j11": "It may well be. That is a judgment, and it can be argued for.",
+  "limit.i1": "What does buying leave out? Tap one. Then tap the check mark.",
+  "limit.i1.why": "In many places cattle go back if the marriage ends, and the two families owe each other help.",
+  "limit.i2": "What does holism say? Tap one. Then tap the check mark.",
+  "limit.i2.why": "The whole includes those who disagree.",
+  "limit.i3": "Which case breaks this? Tap one. Then tap the check mark.",
+  "limit.i3.why": "You can know why something happens and still be against it.",
+  "limit.i4": "What would make you doubt it? Tap one. Then tap the check mark.",
+  "limit.i4.why": "Perfect fit is a claim that one quarrel can break.",
+  "limit.i5": "Which fact breaks it? Tap one. Then tap the check mark.",
+  "limit.i5.why": "Beads traveled along trade routes. Groups are rarely closed.",
+  "limit.i6": "What did Marcel Mauss find in this? Tap one. Then tap the check mark.",
+  "limit.i6.why": "To give, to accept, to give back: three duties that tie people.",
+  "limit.i7": "Which ties can one gift hold? Tap one. Then tap the check mark.",
+  "limit.i7.why": "The same gift can do several jobs at once.",
+  "limit.i8": "What did he mean? Tap one. Then tap the check mark.",
+  "limit.i8.why": "Economy, honor, friendship and faith in one act.",
+  "limit.i9": "What is better about B? Tap one. Then tap the check mark.",
+  "limit.i9.why": "A may be true for some. It is only too small.",
+  "limit.i10": "What did the planner miss? Tap one. Then tap the check mark.",
+  "limit.i10.why": "A job of the feast that could not be seen in the bill.",
+  "limit.i11": "Which step fails? Tap one. Then tap the check mark.",
+  "limit.i11.why": "A harmful thing can have many uses too.",
+  "limit.i12": "What may be missed? Tap one. Then tap the check mark.",
+  "limit.i12.why": "A label for one box hides the other jobs.",
+  "limit.i13": "What follows? Tap one. Then tap the check mark.",
+  "limit.i13.why": "Look at the ties in each place, not only at the act.",
+  "limit.i14": "What is missing from the whole? Tap one. Then tap the check mark.",
+  "limit.i14.why": "A whole picture includes the present.",
+  "limit.i15": "What should a researcher do next? Tap one. Then tap the check mark.",
+  "limit.i15.why": "People need not know all the jobs of their own custom.",
+  "limit.i16": "Who is right? Tap one. Then tap the check mark.",
+  "limit.i16.why": "It can be both. The two answers do not shut each other out.",
+  "limit.i17": "What is the list missing? Tap one. Then tap the check mark.",
+  "limit.i17.why": "The whole has a shadow side too.",
+  "limit.i18": "Where does the picture fail? Tap one. Then tap the check mark.",
+  "limit.i18.why": "Trees do not hold meetings. Every comparison has a limit.",
+  "limit.i19": "Which part of the whole is likely missing? Tap one. Then tap the check mark.",
+  "limit.i19.why": "Women, the young, the poor and newcomers may see the custom in another way.",
+  "limit.i20": "What would you add? Tap one. Then tap the check mark.",
+  "limit.i20.why": "Ownership, skill and ceremony are tied to the boat.",
+  "limit.i21": "What is the way out? Tap one. Then tap the check mark.",
+  "limit.i21.why": "Nobody sees the whole. You say what you looked at and what not.",
+  "limit.i22": "Which question comes too late? Tap one. Then tap the check mark.",
+  "limit.i22.why": "They talked, helped each other and kept an eye on the old.",
+  "limit.i23": "What can a holistic view say? Tap one. Then tap the check mark.",
+  "limit.i23.why": "Ties can run in both directions.",
+  "limit.i24": "What could a fuller note add? Tap one. Then tap the check mark.",
+  "limit.i24.why": "It may call a council, honor a chief or open a rite.",
+  "limit.i25": "What may the greeting do that he misses? Tap one. Then tap the check mark.",
+  "limit.i25.why": "A long greeting can also carry news and settle who is who.",
+  "limit.i26": "Which words go too far? Tap one. Then tap the check mark.",
+  "limit.i26.why": "A custom may serve a few and harm others.",
+  "limit.i27": "Which answer looks at more of the whole? Tap one. Then tap the check mark.",
+  "limit.i27.why": "The same kind of look works close to home.",
+  "limit.i28": "What is the best answer? Tap one. Then tap the check mark.",
+  "limit.i28.why": "If people can meet elsewhere, the custom may change without loss.",
+  "limit.i29": "Which question should come first? Tap one. Then tap the check mark.",
+  "limit.i29.why": "The people who live with a custom are the first to ask.",
+  "limit.i30": "What does this do to the first answer? Tap one. Then tap the check mark.",
+  "limit.i30.why": "An explanation by ties can grow. A single cause cannot."
+ }
+}

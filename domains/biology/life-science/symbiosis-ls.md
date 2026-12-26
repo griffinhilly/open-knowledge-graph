@@ -26,42 +26,63 @@ status: validated
 # Symbiosis
 
 ## Core Idea
-Symbiosis describes a close, long-term relationship between two different species living together. There are three main types: mutualism (both species benefit), commensalism (one benefits, the other is unaffected), and parasitism (one benefits at the other's expense). A classic example of mutualism is bees and flowers — bees get food (nectar) while pollinating the flowers. Commensalism includes barnacles attaching to whales — the barnacles get free transportation while the whale is unaffected. Parasitism includes ticks feeding on a dog — the tick benefits while the dog is harmed. Symbiotic relationships shape communities and drive evolution.
+Symbiosis means that two different kinds live closely together for a long time. Both may gain, as corals and the algae inside them do. One may gain while the other hardly notices, as with a bird nest in an oak. One may gain and harm the other, as a tick does on a dog. So the word alone does not tell you who gains, and you must ask it for each partner.
 
 ## How It's Best Learned
-Present the three types using a simple framework: who benefits and who is harmed (or unaffected)? Use a +/+, +/0, +/- notation: mutualism is +/+, commensalism is +/0, parasitism is +/-. Give vivid, memorable examples for each type and have students classify new examples. Role-playing activities work well — students act out symbiotic pairs and the class guesses which type. Emphasize that these relationships are not just interesting trivia — they shape populations, communities, and evolution.
+1. Choose a pair of different kinds that live closely together.
+2. Draw two boxes, one for each partner.
+3. In each box write what it gets and what it pays.
+4. Give each a sign: + better off, 0 no known effect, - worse off.
+5. Ask how you know. Best is a test in which one partner was taken away.
+6. Change the place or the number and look again.
+
+If you get stuck, imagine the other one is gone tomorrow. Is this one better or worse off? You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Thinking "symbiosis" only means mutualism — symbiosis includes all three types (mutualism, commensalism, parasitism); it just means "living together."
-- Believing parasites always kill their host — most parasites benefit from keeping the host alive; killing the host would destroy the parasite's food source.
-- Assuming commensalism has no effect on the second organism — by definition, the second organism is unaffected, though in practice the line between commensalism and mutualism can be blurry.
+- “Symbiosis means that both gain.” It only means living closely together.
+- “A parasite always kills its host.” Most do not, since a dead host feeds nobody, though a few do.
+- “A hunt is parasitism.” The hunter does not live with its prey.
+- “A 0 is proved when nobody complains.” Often nobody has measured it.
+- “Partners are friends.” Each does what helped its own young.
 
 ## Questions
 
 ```yaml
-- question: "Clownfish live among the stinging tentacles of sea anemones. The anemone's stings protect the clownfish from predators, and the clownfish drives away fish that would eat the anemone. What type of symbiosis is this?"
+- question: "Algae live inside a coral. They feed it sugar and get shelter and raw materials. What is this called?"
   type: multiple-choice
   options: ["Parasitism", "Commensalism", "Mutualism", "Competition"]
   answer: 2
-  explanation: "This is mutualism because both species benefit. The clownfish gets protection from predators (the anemone's tentacles don't harm it due to a special mucus coating), and the anemone gets protection from its own predators plus nutrients from the clownfish's waste. Both organisms are better off together than apart."
+  explanation: "Both are better off, with food for the coral and shelter for the algae, which is mutualism. When heat drives the algae out, corals turn white and may starve."
 
-- question: "Symbiosis means the same thing as mutualism."
+- question: "If two kinds live in symbiosis, both must gain from it."
   type: true-false
   answer: false
-  explanation: "Symbiosis is the broader term — it refers to any close, long-term relationship between two different species. Mutualism is one type of symbiosis (both benefit), but parasitism (one benefits, one is harmed) and commensalism (one benefits, one is unaffected) are also forms of symbiosis."
+  explanation: "A tick and a dog live closely together too, and the dog pays. Symbiosis only says close and long, and who gains is a second question."
 
-- question: "Why do most parasites NOT kill their host?"
+- question: "Why do most parasites not kill their host quickly?"
   type: short-answer
-  answer: "A parasite depends on its host for food, shelter, or other resources. If the parasite kills the host, it loses its own source of survival and must find a new host — which may not be possible. Parasites that keep their host alive can feed for a longer time, so natural selection tends to favor parasites that harm but do not kill."
-  explanation: "This is an example of evolutionary logic. A parasite that kills quickly would be less successful than one that keeps its host alive, because the slow-killing parasite gets more total resources. Over many generations, this dynamic selects for moderate virulence — a concept important in disease ecology."
+  answer: "They live on it, and a dead host gives no more food and no way to spread their young."
+  explanation: "Parasites that kept a living host had more young, so this became common. It is no kindness. A few parasites do kill, often after they have moved on."
 ```
 
 ## Explainer
 
-In nature, species do not live in isolation — they interact constantly. Some of the most fascinating interactions are symbiotic relationships: close, long-term partnerships between two different species. The word "symbiosis" comes from Greek and means "living together." These relationships are everywhere, and they come in three flavors depending on who benefits and who does not.
+The word “symbiosis” is Greek for living together. It means two different kinds, close together, for a long time. A hunt is too short, and books differ about bees and flowers.
 
-Mutualism is a win-win. Both species benefit from the relationship. One of the best-known examples is the partnership between bees and flowering plants. Bees visit flowers to collect nectar (their food), and in the process, they pick up pollen and carry it to other flowers, enabling the plants to reproduce. Both species get something essential. Another example: certain bacteria living in your intestines help you digest food and produce vitamins you need, while you provide them with a warm, nutrient-rich environment. You benefit; they benefit.
+The partner that another lives on or in is called the host.
 
-Commensalism is a win-neutral: one species benefits, and the other is neither helped nor harmed. Birds that build nests in trees are one example — the bird gets a home, and the tree is unaffected. Barnacles that hitch a ride on a whale's skin get free transportation through plankton-rich waters, while the whale does not seem to notice. Commensalism can be hard to distinguish from mutualism because it is difficult to prove that the second organism is truly unaffected — there may be subtle benefits or costs that are hard to measure.
+There are three main cases. When both gain, it is mutualism, as with coral and algae. When one gains and the other hardly notices, it is commensalism, as with an orchid on a branch. When one gains and the other is harmed, it is parasitism, as with a tapeworm in a cow.
 
-Parasitism is a win-lose. The parasite benefits at the expense of the host. Ticks feed on the blood of mammals, gaining nutrition while the host loses blood and may contract diseases the tick carries. Tapeworms live in the intestines of animals and absorb nutrients from the host's digested food. Mistletoe — despite its holiday reputation — is a parasitic plant that penetrates a tree's branches and steals water and minerals. An important nuance: most parasites do not kill their hosts. A dead host is a lost food source, so natural selection tends to favor parasites that take enough to survive but not so much that the host dies. These three types of symbiosis — mutualism, commensalism, and parasitism — are not just curiosities. They drive population dynamics, shape communities, and have been powerful forces in the evolution of life.
+Worked example: ants on a thorn tree in Africa.
+
+1. The ants live in hollow thorns and drink nectar, so they get a +.
+2. Does the tree only pay?
+3. Scientists took the ants off some trees, and insects ate more of the leaves there. So the tree gains a guard, another +.
+4. The result is + +.
+5. When large leaf eaters were fenced out for ten years, trees made less nectar and many ants moved out. The gain depends on the surroundings.
+
+The zero is the hardest to show. No loss seen is not no loss. Whale barnacles are often called harmless, but few people have measured it.
+
+Most parasites do not kill quickly, since a dead host feeds nobody, but some do. Mistletoe is green and makes sugar, and still takes water from its tree. So it is a parasite in part.
+
+Nobody is kind or mean here. Whatever helped a living thing's own young became common.

@@ -1,0 +1,131 @@
+{
+ "title": "Eggs and protein basics",
+ "intro": "You are learning what is in an egg, what it does in a dish, and what can replace it.",
+ "errors": {
+  "mixes-two-jobs": {
+   "means": "You may think eggs just belong in recipes.",
+   "next": "Ask yourself: what would fall apart, sink or separate without it?"
+  },
+  "thinks-of-taste-only": {
+   "means": "You may think of eating only.",
+   "next": "Ask what holds, lifts or joins here."
+  },
+  "calls-all-change-lasting": {
+   "means": "You may think each change by heat is for good.",
+   "next": "Ask yourself: cool it down; does the old thing come back?"
+  },
+  "calls-setting-reversible": {
+   "means": "You may compare it with melting.",
+   "next": "Ask yourself: have you ever seen a cooked egg run again?"
+  }
+ },
+ "tasks": {
+  "what-is-its-job": {
+   "title": "What is its job?",
+   "about": "This checks that you can name the job an egg does in a dish."
+  },
+  "one-way-or-back": {
+   "title": "One way or back?",
+   "about": "This checks that you can tell a lasting change from one that can be undone."
+  },
+  "do-it-without": {
+   "title": "Do it without egg",
+   "materials": "Paper and a pencil",
+   "setup": "Plan this:\n{dish}",
+   "say": "First, what is the egg’s job in this dish? Then, what else can do that job? What will be different in taste or color? What must you ask the person before you cook? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you named the job first:",
+     "means": "Then the swap almost finds itself.",
+     "next": "Try the same dish with a second swap."
+    },
+    {
+     "see": "If you left the egg out and put nothing in:",
+     "means": "Sometimes that works. Here something falls apart or splits.",
+     "next": "Say which."
+    },
+    {
+     "see": "If you found another swap than the one given:",
+     "means": "There are many.",
+     "next": "Check that it does the same job."
+    },
+    {
+     "see": "If you forgot to ask about allergies:",
+     "means": "Flax, mustard, milk and soy can also be a problem.",
+     "next": "Write the question you would ask."
+    }
+   ],
+   "safety": "Paper only. Food for a person with an allergy is planned with a grown-up, and every label is read. If there is swelling, a tight throat or hard breathing after eating, tell a grown-up at once. Use the epinephrine if it is there, and call 911.",
+   "values": {
+    "vegetable patties for a friend who is allergic to eggs": "Vegetable patties for a friend who is allergic to eggs.",
+    "job: hold together; mashed potato, or ground flax seed stirred with water": "Job: hold together.\nMashed potato, or ground flax seed stirred with water.",
+    "a creamy salad dressing for someone who eats no animal foods": "A creamy salad dressing for someone who eats no animal foods.",
+    "job: keep oil and water mixed; mustard, or the thick water from a can of chickpeas": "Job: keep oil and water mixed.\nMustard, or the thick water from a can of chickpeas.",
+    "light pancakes when the egg carton is empty": "Light pancakes when the egg carton is empty.",
+    "job: lift; baking powder and a little vinegar in the milk": "Job: lift.\nBaking powder and a little vinegar in the milk.",
+    "a thick vanilla sauce without eggs": "A thick vanilla sauce without eggs.",
+    "job: thicken; cornstarch, stirred into cold milk first": "Job: thicken.\nCornstarch, stirred into cold milk first."
+   }
+  },
+  "soft-white-hard-white": {
+   "title": "Which part sets first?",
+   "materials": "Paper and a pencil",
+   "setup": "Draw this egg cut through the middle:\n{case}",
+   "say": "Where does the heat come from? Draw arrows. Which part is reached last? Does distance explain it all, or also what each part is made of? What would you change to test your answer? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your arrows start outside:",
+     "means": "That is where heat enters.",
+     "next": "Mark the last spot they reach."
+    },
+    {
+     "see": "If you said yolk is liquid because it is fat:",
+     "means": "Yolk has proteins too, and they set.",
+     "next": "Think of a boiled egg with a firm yolk."
+    },
+    {
+     "see": "If you kept both causes:",
+     "means": "Good: distance and the kind of protein.",
+     "next": "Find a case in which only one can count."
+    },
+    {
+     "see": "If you would now like to test it:",
+     "means": "A grown-up cooks.",
+     "next": "Eggs to eat are cooked until white and yolk are firm."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "an egg boiled 6 minutes: firm white, liquid yolk": "An egg boiled 6 minutes: firm white, liquid yolk.",
+    "the heat comes from outside, and the yolk sits in the middle; and yolk sets at a somewhat higher temperature": "The heat comes from outside, and the yolk sits in the middle.\nAnd yolk sets at a somewhat higher temperature.",
+    "an egg in a warm bath of 149°F (65°C) for an hour: thick yolk, white still loose": "An egg in a warm bath of 149°F (65°C) for an hour: thick yolk, white still loose.",
+    "after an hour every part has the same temperature; part of the white needs much more heat to turn firm, so distance is not the whole story": "After an hour every part has the same temperature.\nPart of the white needs much more heat to turn firm, so distance is not the whole story.",
+    "a fried egg: white firm below, clear jelly near the yolk": "A fried egg: white firm below, clear jelly near the yolk.",
+    "heat comes only from below, and the thick white near the yolk is reached last": "Heat comes only from below, and the thick white near the yolk is reached last.",
+    "a yolk without its white, dropped into hot water: firm in two minutes": "A yolk without its white, dropped into hot water: firm in two minutes.",
+    "nothing shields it now, so the heat gets in at once": "Nothing shields it now, so the heat gets in at once."
+   }
+  }
+ },
+ "lines": {
+  "job": "What is the egg doing here, above all? Tap one. Then tap the check mark.",
+  "change": "Can this change be undone by warming, cooling, or adding or drying up water? Tap one. Then tap the check mark.",
+  "job.b": "The proteins set and glue the pieces to one another.",
+  "job.s": "The proteins set all through the liquid and turn it soft or firm.",
+  "job.f": "Beaten egg traps bubbles. They grow in the heat and lift the food.",
+  "job.j": "Lecithin in the yolk holds on to oil on one side and water on the other.",
+  "job.w1": "The thin egg layer sets and glues the seeds on. It also shines.",
+  "job.w2": "The egg sets in tiny threads all through the soup. The cook stirs, or it curdles.",
+  "job.w3": "The air was stirred out, and with it the lift.",
+  "change.l": "New bonds have formed or old stuff has turned into new stuff. The old one does not come back.",
+  "change.u": "The stuff stayed the same and only changed its form or its place.",
+  "change.w1": "Acid can set proteins too, not only heat.",
+  "change.w2": "Melting alone would turn back. Browning makes new stuff.",
+  "change.w3": "Its cell walls have come loose and do not grow back.",
+  "change.w4": "Its starch has swollen and burst. Dried again, it is not the old grain.",
+  "change.w5": "It sets again when it cools. It may look dull, but it is still chocolate.",
+  "change.w6": "Warm it, and it runs again. Gelatin joins weakly, but egg protein does not.",
+  "change.w7": "Frozen again it is less fluffy, since air is lost, but it is the same stuff.",
+  "change.w8": "Gentle warming makes it flow again."
+ }
+}

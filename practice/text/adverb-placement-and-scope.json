@@ -1,0 +1,149 @@
+{
+ "title": "Where the adverb goes",
+ "intro": "You are learning how the place of an adverb can change a sentence. An adverb tells how, when or how far.",
+ "errors": {
+  "moves-it-to-another-word": {
+   "means": "You may remember the words but not their order.",
+   "next": "Read it aloud and stress the word right after the adverb."
+  },
+  "reads-only-too-widely": {
+   "means": "In talk, the word often does reach further.",
+   "next": "Look at what stands right after it. That is what it is about."
+  },
+  "takes-almost-as-done": {
+   "means": "You may have skipped the adverb.",
+   "next": "Draw it. How much happened?"
+  },
+  "comment-read-as-how": {
+   "means": "You may know the word in that use only.",
+   "next": "Try “it is sad that he sang” and “he sang in a sad way.” Which fits?"
+  },
+  "how-read-as-comment": {
+   "means": "You may be going by the word, not by its place.",
+   "next": "Ask: how did he do it?"
+  }
+ },
+ "tasks": {
+  "how-far-does-it-reach": {
+   "title": "How far does it reach?",
+   "about": "This checks that you can say what follows from the place of a small adverb."
+  },
+  "comment-or-manner": {
+   "title": "Comment or manner?",
+   "about": "This checks that you can tell a comment on the whole sentence from the way something is done."
+  },
+  "one-word-on-a-journey": {
+   "title": "One word on a journey",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A sentence: “{s}”\nAn adverb: “{w}”",
+   "say": "Write the adverb on a slip of paper and push it through the sentence, gap by gap. At each stop, read aloud. Is it English? What does it say now?\nCompare a few stops:\n{x}.\nDraw two of the versions that differ most.\nAn old school rule says not to split an infinitive, that is, to put nothing between “to” and the verb. Try “to slowly open.” Is there a clearer place? Good modern guides allow it.\nWrite the version you would choose, with a sentence before it that makes its sense plain.",
+   "watch": [
+    {
+     "see": "If two places seem to say the same:",
+     "means": "That happens, above all before the verb.",
+     "next": "Say it aloud with two different stresses."
+    },
+    {
+     "see": "If a place sounds wrong:",
+     "means": "Not every gap is open to the word.",
+     "next": "Note it, since that is a find as well."
+    },
+    {
+     "see": "If you move the word but the sense stays for you:",
+     "means": "The sense follows the word right after the adverb.",
+     "next": "Cover all that stands before the adverb."
+    },
+    {
+     "see": "If you said that “to slowly open” is wrong:",
+     "means": "Many people were taught so, but writers have done it for centuries.",
+     "next": "Try each other place and compare."
+    }
+   ]
+  },
+  "signs-with-two-readings": {
+   "title": "Signs with two readings",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A sign says: “{s}”",
+   "say": "Find two ways to read it. Act or draw both, then compare: {r}.\nWho could be angry because of the second reading?\nMend the sign so that only one reading is left:\n{m}\nAsk what a stubborn visitor could still say.\nInvent a sign with “only,” “not all” or “often” that has two readings. Hang its mended twin beside it.\nWrite one line: in talk, what do we use instead of the right place?",
+   "watch": [
+    {
+     "see": "If you see only one reading:",
+     "means": "The sense is strong, and the second reading hides.",
+     "next": "Stress another word when you read it aloud."
+    },
+    {
+     "see": "If your mended sign is twice as long:",
+     "means": "Often a new order is enough.",
+     "next": "Move the adverb before you add words."
+    },
+    {
+     "see": "If you think that nobody would misread it:",
+     "means": "That is mostly true, but a sign has no voice to help.",
+     "next": "Ask: what if money depends on it?"
+    },
+    {
+     "see": "If your new sign has three readings:",
+     "means": "That is a sign rich in traps.",
+     "next": "Ask which one a lawyer would choose."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "reach.i1": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i1.why": "“Only” stands before “Mei”: nobody but Mei.",
+  "reach.i2": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i2.why": "“Only” stands before “the goat”: no other animal.",
+  "reach.i3": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i3.why": "“Only” stands before “on Monday”: no other day.",
+  "reach.i4": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i4.why": "“Even” points to the one after it as a surprise.",
+  "reach.i5": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i5.why": "“Even” stands before “laughed”: laughing is the surprise.",
+  "reach.i6": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i6.why": "“Almost” stands before “all”: not quite all.",
+  "reach.i7": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i7.why": "“Almost” stands before “broke”: the breaking did not happen.",
+  "reach.i8": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i8.why": "“Not” stands before “all”: it says no to “all” and leaves some.",
+  "reach.i9": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i9.why": "“Not” stands before “all”: some were lit, but not every one.",
+  "reach.i10": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i10.why": "“Just” stands before “two”: two and no more.",
+  "reach.i11": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i11.why": "“Just” stands before “come in”: a moment ago.",
+  "reach.i12": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i12.why": "“Only” stands before “on Sundays”: no other day.",
+  "reach.i13": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i13.why": "“Nearly” stands before “won”: she did not reach three.",
+  "reach.i14": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i14.why": "“Nearly” stands before “every”: not quite every one.",
+  "reach.i15": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i15.why": "“Even”: Sunday is the day on which one would not expect it.",
+  "reach.i16": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i16.why": "“Not” denies the reason, not the coming.",
+  "reach.i17": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i17.why": "“Not one”: zero.",
+  "reach.i18": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i18.why": "“Not” belongs to “thank,” and the guest is one.",
+  "reach.i19": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i19.why": "“Even” stands before “the harp”: one would not expect that one.",
+  "reach.i20": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i20.why": "“Hardly anybody”: almost nobody.",
+  "reach.i21": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i21.why": "“Hardly” stands before “see”: seeing was hard for all.",
+  "reach.i22": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i22.why": "“Often” stands before “forgets”: the forgetting happens many times.",
+  "reach.i23": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i23.why": "“Not” says no to “often enough”: he locks it, but too seldom.",
+  "reach.i24": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i24.why": "“Only” stands before “yesterday”: not earlier than that.",
+  "reach.i25": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i25.why": "“Quickly” stands before “decided”: the deciding was quick.",
+  "reach.i26": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "reach.i26.why": "“Quickly” belongs to “leave.”",
+  "whole": "What does the adverb in capitals modify? Tap one. Then tap the check mark.",
+  "whole.c": "A sentence adverb: it gives the speaker’s view of the whole sentence, as in “it is sad that.”",
+  "whole.h": "An adverb of manner: it tells how the verb is done, as in “in a sad way.”"
+ }
+}

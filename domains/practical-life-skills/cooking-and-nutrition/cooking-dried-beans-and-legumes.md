@@ -25,63 +25,86 @@ status: validated
 # Cooking Dried Beans and Legumes
 
 ## Core Idea
-Dried beans are soaked, boiled hard first, then simmered until fully soft. Dry kidney beans, red or white (cannellini), hold a natural poison (a lectin). Soak them at least 5 hours, throw that water away, then boil them hard in fresh water for 30 minutes (FDA). Only then simmer until soft. Never cook dry kidney beans from raw in a slow cooker: it does not get hot enough. As few as four or five undercooked beans can make a person very sick. Canned beans are already cooked. Understanding proper technique prevents mushy or undercooked beans and reduces cooking time and digestive discomfort.
+A grown-up cooks dry beans, and you can plan it. The beans are soaked, boiled hard, then simmered until soft. Dry kidney beans, red or white, need soaking, fresh water and 30 minutes of hard boiling. Then they simmer on the stove. They never go into a slow cooker. For that, take canned beans. Tomatoes, vinegar and lemon come in late, because acid keeps beans firm.
 
 ## How It's Best Learned
-Start with black beans or lentils, not kidney beans. An adult cooks. Soak two batches, one overnight and one by the quick method, drain, boil in fresh water, then simmer; compare how evenly they cook. Test softness by pressing a cooled bean with a fork. Taste only when it is soft all the way through.
+You can do these steps alone or with a partner.
 
-Dry kidney beans, red or white (cannellini), hold a natural poison (a lectin). Soak them at least 5 hours, throw that water away, then boil them hard in fresh water for 30 minutes (FDA). Only then simmer until soft. Never cook dry kidney beans from raw in a slow cooker: it does not get hot enough. As few as four or five undercooked beans can make a person very sick. Canned beans are already cooked.
+1. Look at a bag or can of beans in a shop or a kitchen. Which kind is it, dry or canned?
+2. Plan a meal backward: serve, simmer, hard boil, fresh water, soak.
+3. Mark the step that takes out the poison.
+4. Put the sour things at the end.
+5. Lay ten dry black beans in a bowl of cold water and put it into the refrigerator overnight. In the morning, compare size and skin with dry ones. Then throw them all away.
+6. A grown-up cooks. Begin with lentils or canned beans.
+
+Dry kidney beans, red or white, need soaking, fresh water and 30 minutes of hard boiling. Then they simmer on the stove. They never go into a slow cooker. For that, take canned beans.
+
+Dry beans are a choking danger for a child under 3 or one who mouths things. If you are stuck, ask: dry or canned?
 
 ## Common Misconceptions
-- Salt makes beans tough (salt added during cooking actually helps them cook evenly and stay intact)
-- Beans must soak overnight (many beans can be quick-soaked in an hour; not kidney beans: at least 5 hours, then a hard boil for 30 minutes in fresh water)
-- Adding baking soda is always necessary (only needed for hard water or to reduce gas)
+- "Soaking makes kidney beans safe." Only the hard boil does.
+- "A slow cooker cooks everything." It does not get hot enough for this poison.
+- "Soft means safe." The pot must have boiled.
+- "Salt makes beans tough." Acid does.
+- "All beans need a night of soaking." Lentils and split peas need none, and canned beans are cooked.
 
 ## Questions
 
 ```yaml
-- question: "You are making a tomato-based bean stew. You add the canned tomatoes at the start of cooking along with the soaked beans. After two hours of simmering, the beans are still firm and slightly chalky. What is the most likely cause?"
+- question: "Soaked beans simmered for two hours in tomato sauce. They are still firm. What is the likeliest reason?"
   type: multiple-choice
   options:
-    - "The beans were not soaked long enough — overnight soaking is required to achieve proper tenderness"
-    - "The acid in the tomatoes inhibited the softening of pectin in the beans' cell walls, preventing them from becoming tender"
-    - "The simmering temperature was too low — beans require a rolling boil to cook through"
-    - "Salt was added to the cooking water, which toughened the beans' skins"
-  answer: 1
-  explanation: "This is the key insight about acidic ingredients: tomatoes, vinegar, citrus juice, and wine inhibit the softening of pectin in bean cell walls, dramatically slowing (or preventing) the beans from becoming tender. The fix is to cook beans until nearly done before adding any acidic ingredients. Option D is the common misconception this topic directly refutes — salt actually helps beans cook evenly and does not toughen them when added moderately during cooking. Option C is also wrong: these beans were simmered for two hours, so heat is not the cause. (Kidney beans do need a hard boil for 30 minutes at the start, for safety; after that a simmer is right.)"
+    - "The beans were soaked too long"
+    - "The salt in the water made their skins tough"
+    - "The acid of the tomatoes kept them firm"
+    - "They needed a wild boil to the end"
+  answer: 2
+  explanation: "Acid keeps the cell walls firm. Tomatoes go in when the beans are soft. Salt does not do this. A wild boil breaks beans."
 
-- question: "What is the purpose of the quick-soak method (boiling beans for 2 minutes, then resting for 1 hour), and what should you do with the soaking water afterward?"
+- question: "You find dry red kidney beans in the cupboard. Which plan is safe?"
   type: multiple-choice
   options:
-    - "Quick-soaking partially cooks the beans, so the soaking water contains dissolved starch that enriches the final dish — keep it for cooking"
-    - "Quick-soaking speeds water absorption through the seed coat; the soaking water contains oligosaccharides that cause digestive discomfort, so drain and rinse the beans and start cooking in fresh water"
-    - "Quick-soaking replaces the need for any further cooking; beans are edible after the one-hour rest"
-    - "The soaking water must be discarded only if you are sensitive to legumes — others can cook in it without issue"
-  answer: 1
-  explanation: "The quick-soak method uses heat to accelerate water penetration through the seed coat, achieving in one hour what overnight soaking does slowly. The soaking water should be discarded because it contains oligosaccharides — complex sugars that human digestive enzymes cannot break down — which are released from the beans during soaking and contribute to gas and digestive discomfort. Starting in fresh water removes these compounds. This principle applies to both overnight soaking and quick soaking. Kidney beans are the exception: soak at least 5 hours, new water, hard boil 30 minutes. The 2-minute boil of the quick method does not destroy their poison."
+    - "Slow cooker, 8 hours on low"
+    - "Soak 12 hours, then simmer gently"
+    - "Boil 2 minutes, rest 1 hour, slow cooker for 8 hours"
+    - "Soak 5 hours, new water, boil 30 minutes, simmer"
+  answer: 3
+  explanation: "Only the hard boil destroys the poison. Soaking, simmering and slow cookers do not. Two minutes are too short."
 
-- question: "Adding salt to bean cooking water at the beginning of cooking will toughen the beans' skins and should be avoided until the beans are fully tender."
+- question: "Beans that came soft out of a slow cooker are safe, whatever kind they are."
   type: true-false
   answer: false
-  explanation: "This is a persistent cooking myth that modern testing has refuted. Salting the cooking water moderately — as you would pasta water — actually seasons the beans throughout and helps them cook evenly, producing better-tasting beans. What genuinely toughens beans is acidic ingredients (tomatoes, vinegar, citrus, wine), which inhibit pectin softening in the cell walls. Salt and acid have opposite effects on bean texture, and confusing the two leads to both under-seasoned beans and incorrectly sequenced additions."
+  explanation: "Soft is not the sign. Dry kidney beans need the stove, with 30 minutes of hard boiling. Only canned beans go into a slow cooker."
 
 - question: "Once beans have had their first hard boil, a gentle simmer cooks them more evenly than a rolling boil and keeps the skins whole."
   type: true-false
   answer: true
-  explanation: "A rolling boil agitates beans violently, causing them to knock against each other and break apart — producing blown-out, mushy results with broken skins. A gentle, steady simmer maintains enough heat to cook the beans through while keeping them intact. So: hard boil first (kidney beans 30 minutes, for safety), then simmer. In a slow cooker only beans that were boiled first, or canned beans. The goal is beans that yield completely when bitten but hold their shape in the pot."
+  explanation: "A wild boil knocks the beans together and breaks them. A gentle simmer keeps them whole. Dry kidney beans first boil hard for 30 minutes, then simmer on the stove. A slow cooker is for canned beans."
 
-- question: "Why do soaked beans cook more evenly than unsoaked beans, and what physical process does soaking enable?"
+- question: "Why do soaked beans cook more evenly than beans that were not soaked?"
   type: short-answer
-  answer: "Soaking allows water to slowly penetrate the hard outer seed coat and begin hydrating the interior before cooking starts. Without soaking, the outer layers of the bean absorb water much faster during cooking than the dense interior can, resulting in beans that are mushy or blown-out on the outside before the center has cooked through. Soaking equalizes moisture throughout the bean so that the interior and exterior soften at a similar rate during cooking, producing even texture from edge to center."
-  explanation: "Understanding this physical mechanism also explains why you should discard soaking water (some oligosaccharides and surface compounds dissolve into it) and why quick-soaking works: heat simply accelerates the water absorption that overnight soaking achieves slowly. The biology of a dried seed — dehydrated for preservation — determines the technique needed to reverse that process."
+  answer: "Water goes into a dry bean slowly. Soaking lets it reach the middle before cooking starts. Then the outside and the middle get soft together."
+  explanation: "Without soaking, the outside can turn to mush while the middle is still hard. Pour the soaking water away and cook in fresh water."
 ```
 
 ## Explainer
 
-Dried beans are living seeds that have been dehydrated for storage. When you cook them, you're essentially reversing that process: rehydrating the starches and proteins inside while softening the cell walls enough to make them edible. The two-phase approach — soaking, then cooking — mirrors this biology. Soaking lets water slowly penetrate the hard outer seed coat and begin hydrating the interior. Without soaking, the outer layers absorb water unevenly, and you often end up with beans that are mushy on the outside before the center has cooked through.
+A dry bean is a seed with hardly any water. Cooking gives the water back and makes it soft.
 
-**Soaking** gives you two practical options. The overnight soak simply covers the beans with cold water and leaves them for 8–12 hours. The **quick-soak method** boils the beans in water for 2 minutes, then turns off the heat and lets them sit for 1 hour — the heat speeds up water absorption and achieves a similar result in far less time. Kidney beans always get the long soak, at least 5 hours. For all beans: drain and rinse afterward (the soaking water contains some of the oligosaccharides that cause digestive discomfort) and start cooking in fresh water. The resulting cooking time is shorter and the beans cook more evenly.
+The steps go in order. Sort out stones and rinse. Soak the beans. Pour the water away and add fresh water. Then a grown-up boils them hard and lets them simmer, which means cook in small bubbles. Sour things go in last.
 
-First comes a hard boil: 30 minutes for kidney beans in fresh water (FDA), because it destroys a natural poison that soaking and simmering leave behind. Never cook dry kidney beans from raw in a slow cooker. After that the goal is a **gentle, steady simmer**. A boil agitates the beans violently, causing them to knock against each other and break apart, leaving you with blown-out, mushy results. Maintaining a low simmer keeps the skins intact while the interior gradually becomes tender. Testing doneness is simple: after the full cooking time take one out, let it cool and press it with a fork; taste it only when it is soft all the way through. It should yield completely with no chalky or grainy center. Depending on bean type and age, this takes anywhere from 45 minutes (lentils) to 2+ hours (chickpeas, older dried beans).
+Dry kidney beans, red or white (cannellini), hold a natural poison (a lectin). They are soaked for at least 5 hours, and that water is thrown away. A grown-up boils them hard in fresh water for 30 minutes, as the FDA says. Then they simmer on the stove until soft. The FDA says not to use a slow cooker for these beans or for dishes with them. For a slow cooker, take canned beans, which are already cooked. As few as four or five raw beans can make a person very sick.
 
-**Salt timing** is widely misunderstood. The old advice — never add salt until the beans are done — was based on the idea that salt toughens the skins. Modern testing shows the opposite: salting the cooking water moderately (like you would pasta water) actually seasons the beans throughout and helps them cook evenly. What genuinely toughens beans is **acidic ingredients** — tomatoes, vinegar, citrus juice, wine. Acid inhibits the softening of pectin in the cell walls, so the beans take dramatically longer to become tender and may never fully soften if the acid is added too early. Always cook beans until they're nearly done before adding tomatoes or other acidic ingredients.
+Other dry beans hold less of this poison. A hard boil at the start is a good habit for all of them. The quick soak is 2 minutes of boiling and 1 hour of rest. It is for black, pinto or navy beans, never for kidney beans.
+
+**One example.** Chili is planned for 6:00. The evening before, the beans go into plenty of water in the refrigerator. The next day a grown-up drains and rinses them. In fresh water, they boil hard from 4:10 to 4:40. Then they simmer until about 5:45. The tomatoes go in once the beans are soft. The grown-up presses a bean with a fork, lets it cool, then tastes it.
+
+After soaking, black beans take roughly 1 to 1 1/2 hours. Chickpeas take 1 1/2 to 2 hours. Lentils need no soaking and take 20 to 30 minutes. Salting early is fine.
+
+Cooked beans go into flat boxes and into the cold within 2 hours, or 1 hour above 90°F (32°C). They keep 3 to 4 days.
+
+Beans feed people of every faith and diet, also those who eat no meat.
+
+Undercooked beans can make you vomit within 1 to 3 hours. Tell a grown-up and call Poison Help, 1-800-222-1222.
+
+Cooking is for doing with a grown-up in the kitchen. The grown-up handles the heat and the blade. On your own, you plan, read and judge on paper.

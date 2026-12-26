@@ -1,0 +1,859 @@
+{
+ "topic": "genre-awareness-intro",
+ "learner": "self",
+ "understand": {
+  "what": "a genre is a group of stories that share habits, called conventions, and so raise the same expectations",
+  "signals": "the first lines often signal the genre: a riddle, a spell, an invention, a date from the past",
+  "border": "fantasy explains the impossible by magic or not at all; science fiction by science or inventions, real or made up",
+  "past": "historical fiction is set in a real past time; the people may be invented",
+  "blend": "many stories blend genres; labels are used by readers, shops and libraries, and they do not always agree",
+  "play": "an author can keep a convention, bend it or break it on purpose; a break works only for a reader who had the expectation",
+  "parody": "a parody imitates a genre and exaggerates its conventions for fun"
+ },
+ "can": {
+  "signal": {
+   "claim": "recognize",
+   "does": "names the genre that an opening signals, by what the words show"
+  },
+  "broken": {
+   "claim": "explain",
+   "does": "names the convention that a story breaks; the kept conventions are the counterexamples"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "writes a story that keeps two conventions and breaks one"
+  },
+  "blurb": {
+   "claim": "transfer",
+   "does": "writes two blurbs for the same story and finds what each one promises"
+  }
+ },
+ "errors": {
+  "prop-for-genre": {
+   "looks": "goes by a thing: a ship, a castle, a lamp",
+   "suggests": "some things are often seen in one genre",
+   "next": "would the genre change if this thing were another?"
+  },
+  "magic-or-invention": {
+   "looks": "mixes up fantasy and science fiction",
+   "suggests": "in both of them things happen that are not possible today",
+   "next": "how does the text explain it: by a spell, or by a machine or a science?"
+  },
+  "misses-the-riddle": {
+   "looks": "does not see that a question drives the opening",
+   "suggests": "time or place may have drawn the eye",
+   "next": "what do you want to find out?"
+  },
+  "old-means-fantasy": {
+   "looks": "takes a real past time for a fairy-tale time",
+   "suggests": "both seem far away",
+   "next": "is there a date, a real place or a real event?"
+  },
+  "names-a-kept-one": {
+   "looks": "names a convention that the story keeps",
+   "suggests": "it is the most familiar one",
+   "next": "check it against the text: does it happen or not?"
+  },
+  "names-no-convention": {
+   "looks": "names something that the genre does not require",
+   "suggests": "may know it from one single story",
+   "next": "is it in the list of conventions given in the text?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-the-opening-signals",
+   "can": "signal",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "genre",
+    "groups": {
+     "m": "mystery",
+     "f": "fantasy",
+     "s": "science fiction",
+     "h": "historical fiction"
+    },
+    "items": [
+     {
+      "t": "The safe was locked from the inside. In it sat a cat, and no diamond.",
+      "g": "m",
+      "e": {
+       "f": "misses-the-riddle",
+       "s": "misses-the-riddle",
+       "h": "misses-the-riddle"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“None of you will leave the ship before I know who rang the bell,” said the captain.",
+      "g": "m",
+      "e": {
+       "f": "misses-the-riddle",
+       "s": "misses-the-riddle",
+       "h": "misses-the-riddle"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Eleven guests, eleven alibis. Inspector Diaz put her pencil down. One of them was too good.",
+      "g": "m",
+      "e": {
+       "f": "misses-the-riddle",
+       "s": "misses-the-riddle",
+       "h": "misses-the-riddle"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The anonymous letters were always mailed on a Tuesday, and always with a stamp upside down.",
+      "g": "m",
+      "e": {
+       "f": "misses-the-riddle",
+       "s": "misses-the-riddle",
+       "h": "misses-the-riddle"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Someone had swept the snow. Not the path, only the spot under the window. Lin took out her tape measure.",
+      "g": "m",
+      "e": {
+       "f": "misses-the-riddle",
+       "s": "misses-the-riddle",
+       "h": "misses-the-riddle"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The painting had been back for a week before anyone noticed that the signature was on the wrong side.",
+      "g": "m",
+      "e": {
+       "f": "misses-the-riddle",
+       "s": "misses-the-riddle",
+       "h": "misses-the-riddle"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "My grandfather left me his house, his debts and a list of nine names, eight of them crossed out.",
+      "g": "m",
+      "e": {
+       "f": "misses-the-riddle",
+       "s": "misses-the-riddle",
+       "h": "misses-the-riddle"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The river had been insulted, and until somebody apologized, it would flow uphill.",
+      "g": "f",
+      "e": {
+       "m": "prop-for-genre",
+       "s": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "On her twelfth birthday every girl in the valley was given a shadow of her own choice.",
+      "g": "f",
+      "e": {
+       "m": "prop-for-genre",
+       "s": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Never lend a troll your umbrella. Mother had said so, and Mother was half a troll herself.",
+      "g": "f",
+      "e": {
+       "m": "prop-for-genre",
+       "s": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The key fit no door in the house, so the house grew one.",
+      "g": "f",
+      "e": {
+       "m": "prop-for-genre",
+       "s": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "He had three wishes left, and a frog in his pocket who had views on all of them.",
+      "g": "f",
+      "e": {
+       "m": "prop-for-genre",
+       "s": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "At the market behind the moon you could trade a laugh for a loaf of bread.",
+      "g": "f",
+      "e": {
+       "m": "prop-for-genre",
+       "s": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The sword chose the cook. The knights read the inscription again, slowly.",
+      "g": "f",
+      "e": {
+       "m": "prop-for-genre",
+       "s": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The elevator to the space station took nine days. By the third, everybody hated the music.",
+      "g": "s",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Since the last update, the kitchen had begun to ask how he felt.",
+      "g": "s",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Mars had two post offices now, and a quarrel about the zip code.",
+      "g": "s",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Dr. Amadi switched the field on. The mouse arrived a second before she had sent it.",
+      "g": "s",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The translator in her ear knew four hundred languages. The visitors spoke the four hundred and first.",
+      "g": "s",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "They had grown the forest in a tank, for a world that had forgotten rain.",
+      "g": "s",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“Your memory backup is from Monday,” said the nurse. “Do you want to know what you did on Tuesday?”",
+      "g": "s",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "magic-or-invention",
+       "h": "prop-for-genre"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Boston, 1773. The tea had been lying in the harbor for a week, and Nat’s father talked of nothing else.",
+      "g": "h",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "old-means-fantasy",
+       "s": "prop-for-genre"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The first trains frightened the cows. My mistress said that they would frighten the kings next.",
+      "g": "h",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "old-means-fantasy",
+       "s": "prop-for-genre"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "In the spring of 1912 Elin’s brother sent two tickets for a ship that could not sink.",
+      "g": "h",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "old-means-fantasy",
+       "s": "prop-for-genre"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The telegram boy had learned which doors to knock at softly. It was the third year of the war.",
+      "g": "h",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "old-means-fantasy",
+       "s": "prop-for-genre"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Pharaoh’s tomb needed blue. Meru ground the stone until his hands had the color of evening.",
+      "g": "h",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "old-means-fantasy",
+       "s": "prop-for-genre"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Father had dug for gold since 1849. So far he had found a boot.",
+      "g": "h",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "old-means-fantasy",
+       "s": "prop-for-genre"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "At the mill we were paid in coins that only the mill store took. That was before the strike.",
+      "g": "h",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "old-means-fantasy",
+       "s": "prop-for-genre"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“That is my handwriting,” said Professor Klein, “but I did not write this letter.”",
+      "g": "m",
+      "w": "w29",
+      "e": {
+       "f": "misses-the-riddle",
+       "s": "misses-the-riddle",
+       "h": "misses-the-riddle"
+      }
+     },
+     {
+      "t": "The baker’s bread made people tell the truth, so the mayor bought his rolls elsewhere.",
+      "g": "f",
+      "w": "w30",
+      "e": {
+       "m": "prop-for-genre",
+       "s": "magic-or-invention",
+       "h": "prop-for-genre"
+      }
+     },
+     {
+      "t": "The robot had been told to wait at the gate. That was ninety years ago, and its battery was still good.",
+      "g": "s",
+      "w": "w31",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "magic-or-invention",
+       "h": "prop-for-genre"
+      }
+     },
+     {
+      "t": "London, 1851. The glass palace was so large that the trees had been left standing inside it.",
+      "g": "h",
+      "w": "w32",
+      "e": {
+       "m": "prop-for-genre",
+       "f": "old-means-fantasy",
+       "s": "prop-for-genre"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-convention-is-broken",
+   "can": "broken",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "broken",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Many mysteries: there is a crime, there are clues, at the end the culprit is found.\nThis one: the vase is stolen, there are prints everywhere, and on the last page the detective shrugs.",
+      "a": "At the end the culprit is found.",
+      "no": {
+       "There is a crime at the beginning.": "names-a-kept-one",
+       "There are clues to follow.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Many fairy tales: three tries, the third one works, the youngest wins.\nThis one: two brothers fail, the youngest fails as well, and the horse does it.",
+      "a": "The youngest wins.",
+      "no": {
+       "There are three tries.": "names-a-kept-one",
+       "There is a wedding.": "names-no-convention"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Many adventure stories: somebody sets out, meets danger, comes home changed.\nThis one: Ole sets out, fights off pirates, comes home, and hangs up his hat as if nothing had been.",
+      "a": "The hero comes home changed.",
+      "no": {
+       "The hero sets out from home.": "names-a-kept-one",
+       "The hero meets with danger.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Many ghost stories: an old house, a noise at night, the living are afraid.\nThis one: in the old house it creaks at midnight, and the ghost hides under the bed.",
+      "a": "The living are the ones who are afraid.",
+      "no": {
+       "It takes place in an old house.": "names-a-kept-one",
+       "There is a noise in the night.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Many superhero stories: a secret identity, a great power, a villain.\nThis one: Moth Girl can stop trains, Dr. Null hates her, and her name is on her mailbox.",
+      "a": "The identity is secret.",
+      "no": {
+       "The hero has a power of a rare kind.": "names-a-kept-one",
+       "There is a villain who hates the hero.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Many romances: two people meet, something stands between them, they find each other.\nThis one: they meet on a train, his family is against it, and in the end they become very good neighbors.",
+      "a": "They find each other as a couple.",
+      "no": {
+       "Two people meet each other.": "names-no-convention",
+       "Something stands between them.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Many science fiction stories about robots: a robot is built, it becomes cleverer than people, it takes over.\nThis one: Unit 9 is built, soon understands everything, and asks for a garden.",
+      "a": "It takes over.",
+      "no": {
+       "It is built by people.": "names-a-kept-one",
+       "It becomes cleverer.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Many fables: animals speak, something goes wrong, a moral stands at the end.\nThis one: the fox and the crow talk, the cheese falls, and the last line says, “Make of it what you like.”",
+      "a": "A moral stands at the end.",
+      "no": {
+       "The animals can speak like people.": "names-a-kept-one",
+       "Something goes wrong for one of them.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Many quest stories: a map, helpers on the way, a treasure at the end.\nThis one: with the map and two friends Ivo reaches the cave, and in it lies a note: “Too late. Greetings.”",
+      "a": "There is a treasure at the end.",
+      "no": {
+       "There are helpers on the way.": "names-a-kept-one",
+       "There is a map to follow.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Many school stories: a new pupil, a cruel clique, a friendship that saves the day.\nThis one: Tara is new, the clique laughs at her, and she gets through the year alone, rather well.",
+      "a": "A friendship saves the day.",
+      "no": {
+       "There is a new pupil.": "names-a-kept-one",
+       "There is a cruel clique.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Many Westerns: a stranger rides into town, there is trouble, at sunset he rides away.\nThis one: the stranger comes, throws out the bandits, and opens a bakery on Main Street.",
+      "a": "The stranger rides away at the end.",
+      "no": {
+       "A stranger comes into the town.": "names-a-kept-one",
+       "There is some trouble in town.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Many tales of dragons: the dragon guards gold, a knight comes, they fight.\nThis one: Sir Bel finds the dragon on its gold and helps it to count.",
+      "a": "They fight.",
+      "no": {
+       "A knight comes.": "names-a-kept-one",
+       "It guards gold.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Many detective stories: a brilliant detective, a slower helper, the detective explains it all.\nThis one: the great Orlo looks at the ashes and is puzzled, and his helper explains it to him.",
+      "a": "It is the detective who explains it all.",
+      "no": {
+       "There is a helper at the detective’s side.": "names-a-kept-one",
+       "There are at least two murders.": "names-no-convention"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Many time travel stories: a machine, a trip to the past, one small act changes everything.\nThis one: in 1820 Ada steps on a beetle, travels home, and everything is just as before.",
+      "a": "One small act changes everything.",
+      "no": {
+       "The traveler goes to the past.": "names-a-kept-one",
+       "The traveler meets herself.": "names-no-convention"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Many sports stories: a weak team, hard training, the big win.\nThis one: the Snails train until they drop, reach the final, and lose it nine to nothing, singing.",
+      "a": "There is a big win at the end.",
+      "no": {
+       "The team trains hard for the final.": "names-a-kept-one",
+       "The coach used to be a star in the city team.": "names-no-convention"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Many horror stories: a warning, nobody listens, one after another disappears.\nThis one: “Do not go into the cellar,” says the old man. They all nod and go out for pizza.",
+      "a": "Nobody listens to the warning.",
+      "no": {
+       "Somebody gives them a warning in good time.": "names-a-kept-one",
+       "It takes place on an island far out at sea.": "names-no-convention"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Many myths: the gods are mighty, a human defies them, the human is punished.\nThis one: Neri steals the sea god’s trumpet, and he asks her for lessons.",
+      "a": "The human is punished for it.",
+      "no": {
+       "A human defies a god on purpose.": "names-a-kept-one",
+       "The gods have great power over the humans.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Many diaries in novels: “I” writes, day follows day, the diary is secret.\nThis one: “Monday. Dear diary, and hello, Mother, I know that you are reading this.”",
+      "a": "The diary is kept secret.",
+      "no": {
+       "The diary goes day by day.": "names-a-kept-one",
+       "It is written as “I”.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Many Cinderella tales: a poor girl, a ball, a shoe that fits only her.\nThis one: the shoe fits half of the town, and Ella is glad, for she did not like the prince.",
+      "a": "The shoe fits only her.",
+      "no": {
+       "There is a prince.": "names-a-kept-one",
+       "There is a pumpkin that turns into a coach.": "names-no-convention"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Many survival stories: alone in the wild, little to eat, rescue at the last moment.\nThis one: after forty days on roots a ship comes, and Juno waves it on.",
+      "a": "She is rescued at the last moment.",
+      "no": {
+       "She is quite alone in the wild.": "names-a-kept-one",
+       "She has very little to eat.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Many spy stories: a false name, a secret order, a traitor in one’s own ranks.\nThis one: Agent Fern has nine names and an order in code, and all her colleagues are as honest as bread.",
+      "a": "There is a traitor in the ranks.",
+      "no": {
+       "The spy has a false name, or several of them.": "names-a-kept-one",
+       "There is a secret order.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Many tall tales: a hero larger than life, wild exaggeration, told with a straight face.\nThis one: Big Nell drank the lake, and the teller giggles so much that he has to stop.",
+      "a": "It is told with a straight face.",
+      "no": {
+       "The hero is larger than life.": "names-a-kept-one",
+       "There is wild exaggeration.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Many pirate stories: a ship, a treasure, a captain whom all fear.\nThis one: the “Black Tooth” is loaded with gold, and Captain Moll asks everybody whether they have slept well.",
+      "a": "All of them fear the captain.",
+      "no": {
+       "There is a pirate ship.": "names-a-kept-one",
+       "There is a treasure.": "names-a-kept-one"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Many stories of the chosen one: a prophecy, a child nobody notices, the child saves the world.\nThis one: the prophecy names Tim from the last row. Tim reads it, says “No, thanks,” and his aunt saves the world.",
+      "a": "The chosen child saves the world.",
+      "no": {
+       "There is a prophecy about it.": "names-a-kept-one",
+       "At first nobody notices the child.": "names-a-kept-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-two-break-one",
+   "can": "turn",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "mystery",
+      "a": "something has disappeared",
+      "b": "there are clues",
+      "c": "the detective is clever"
+     },
+     {
+      "g": "fairy tale",
+      "a": "it begins with “Once upon a time”",
+      "b": "somebody has to pass three tests",
+      "c": "good is rewarded"
+     },
+     {
+      "g": "science fiction",
+      "a": "there is an invention that does not exist today",
+      "b": "it changes everyday life",
+      "c": "the inventor is proud of it"
+     },
+     {
+      "g": "ghost story",
+      "a": "it is night, and the place is old",
+      "b": "something moves that should not",
+      "c": "somebody is frightened"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "genre: {g} | three conventions: 1 {a}; 2 {b}; 3 {c}",
+   "ask": "choose which of the three you are going to break, and keep the other two | write twelve sentences at most; the first two should make your reader sure of the genre | let the break come late, for it needs the expectation | after it, two more sentences: what becomes of the story now? | a partner says at which word the expectation broke; alone: mark the word yourself | then ask: does the break mean something, or is it only a joke? both are allowed",
+   "watch": [
+    {
+     "see": "breaks all three at once",
+     "means": "then nobody expects anything",
+     "next": "put two back"
+    },
+    {
+     "see": "the break comes in the first sentence",
+     "means": "the reader had no time to expect",
+     "next": "build the genre up first, with things that are typical"
+    },
+    {
+     "see": "the story ends with the break",
+     "means": "a joke can do so",
+     "next": "try two more sentences: who has to live with it?"
+    },
+    {
+     "see": "the reader does not notice the break",
+     "means": "the convention was perhaps unknown",
+     "next": "let the text show what would be usual"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-covers-one-story",
+   "can": "blurb",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A girl finds out that her grandmother’s recipe book is written in code. The recipes lead to an island. There lives the sister whom Grandmother never mentioned.",
+      "g": "mystery, realistic family story"
+     },
+     {
+      "s": "A boy repairs an old radio and hears the news of tomorrow. He warns his town of a flood. Nobody believes him but the girl who cannot stand him.",
+      "g": "science fiction, romance"
+     },
+     {
+      "s": "Two cooks have to serve the king a dish that he has never tasted. One of them can talk with the fire. The king is dying of boredom.",
+      "g": "fantasy, comedy"
+     },
+     {
+      "s": "In 1890 a teacher travels alone to a school in the mountains. The last three teachers left without a word. The children are too polite.",
+      "g": "historical fiction, horror"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, one for each cover",
+   "setup": "the story: {s} | two genres: {g}",
+   "ask": "write a blurb, the short text on the back of a book, of three to five sentences for each of the two genres | both have to be true to the story; you may only choose what to show and what to leave out | give each one a title | show them to somebody: what do they expect from each of the two books? alone: write a list of what each blurb promises | which reader would be disappointed, and by what? | look at a real book or film: which genre does its cover promise?",
+   "watch": [
+    {
+     "see": "one of the blurbs invents something",
+     "means": "then it lies about the book",
+     "next": "back to the story; only choose"
+    },
+    {
+     "see": "both sound alike",
+     "means": "the words of the genre are missing",
+     "next": "collect five words each that belong to the genre"
+    },
+    {
+     "see": "the blurb gives away the ending",
+     "means": "it tells too much",
+     "next": "stop at the question"
+    },
+    {
+     "see": "says: “But it is really a ...”",
+     "means": "one can argue about that; many stories blend genres",
+     "next": "what takes up most of the space?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "two genres in one story, scored": "finished page for younger readers",
+  "which genre a real book belongs to": "shops, libraries and readers differ",
+  "poetry, drama, prose as genres": "other pages; one sentence in the text"
+ },
+ "sources": [
+  "https://courses.lumenlearning.com/suny-introliterature/chapter/literary-terms-2/",
+  "https://www.gutenberg.org/ebooks/35",
+  "https://www.gutenberg.org/ebooks/244",
+  "https://www.gutenberg.org/ebooks/345",
+  "https://www.gutenberg.org/ebooks/55",
+  "https://en.wikipedia.org/wiki/The_Crystal_Palace"
+ ],
+ "lines": {
+  "genre.w1": "“locked from the inside” makes a riddle, and the diamond is gone",
+  "genre.w2": "the captain wants to know “who”, and all are suspects",
+  "genre.w3": "“alibis” and an inspector point to a case",
+  "genre.w4": "The writer of the letters hides, and the stamp is a clue.",
+  "genre.w5": "the swept spot is a clue, and Lin begins to search",
+  "genre.w6": "a false painting raises the question who exchanged it",
+  "genre.w7": "the ninth name is a question that has to be answered",
+  "genre.w8": "a river that is offended is magic, and no machine explains it",
+  "genre.w9": "choosing a shadow is a wonder that all there take for granted",
+  "genre.w10": "trolls are simply part of the family there",
+  "genre.w11": "a house that grows a door does so by magic",
+  "genre.w12": "wishes and a frog with opinions belong to magic",
+  "genre.w13": "the market “behind the moon” follows magic rules",
+  "genre.w14": "a sword that chooses has magic in it",
+  "genre.w15": "an elevator into space is an invention not yet built",
+  "genre.w16": "“Update” makes a program out of the talking kitchen.",
+  "genre.w17": "a settled Mars is a future world",
+  "genre.w18": "a “field” in a laboratory, not a spell, turns time round",
+  "genre.w19": "the device in the ear and the visitors are the science in it",
+  "genre.w20": "a forest from a tank answers a future without rain",
+  "genre.w21": "A “memory backup” is a technology that somebody might invent one day.",
+  "genre.w22": "year, city and tea point to a real event, the Boston Tea Party",
+  "genre.w23": "the first trains fix a real time in the past",
+  "genre.w24": "the year and the ship fit the real “Titanic”",
+  "genre.w25": "telegrams and a long war set it in a real past",
+  "genre.w26": "a workshop in ancient Egypt, and nothing magic in it",
+  "genre.w27": "the year belongs to the gold rush in California",
+  "genre.w28": "such pay and the strike belong to the early factories",
+  "genre": "which genre does this opening signal most clearly?",
+  "genre.m": "a riddle or a crime is set up, and somebody wants to solve it",
+  "genre.f": "magic or a magical being is simply there",
+  "genre.s": "an invention, a science or a future world makes it possible",
+  "genre.h": "a real time in the past is the ground on which it stands",
+  "broken.i1": "which convention does this story break?",
+  "broken.i1.why": "the shrug on the last page leaves the case open",
+  "broken.i2": "which convention does this story break?",
+  "broken.i2.why": "All three brothers fail, and the horse wins instead of the youngest.",
+  "broken.i3": "which convention does this story break?",
+  "broken.i3.why": "“as if nothing had been” says that he is the same",
+  "broken.i4": "which convention does this story break?",
+  "broken.i4.why": "here it is the ghost that is afraid",
+  "broken.i5": "which convention does this story break?",
+  "broken.i5.why": "the name on the mailbox gives everything away",
+  "broken.i6": "which convention does this story break?",
+  "broken.i6.why": "“very good neighbors” takes the place of the happy couple",
+  "broken.i7": "which convention does this story break?",
+  "broken.i7.why": "the garden stands where one expects the takeover",
+  "broken.i8": "which convention does this story break?",
+  "broken.i8.why": "“Make of it what you like” refuses to give the moral",
+  "broken.i9": "which convention does this story break?",
+  "broken.i9.why": "the note lies where the treasure should be",
+  "broken.i10": "which convention does this story break?",
+  "broken.i10.why": "Tara manages “alone, rather well”, so no friendship is needed.",
+  "broken.i11": "which convention does this story break?",
+  "broken.i11.why": "whoever opens a bakery stays",
+  "broken.i12": "which convention does this story break?",
+  "broken.i12.why": "counting together takes the place of the fight",
+  "broken.i13": "which convention does this story break?",
+  "broken.i13.why": "here the helper explains and the great one listens",
+  "broken.i14": "which convention does this story break?",
+  "broken.i14.why": "the beetle dies, and nothing changes",
+  "broken.i15": "which convention does this story break?",
+  "broken.i15.why": "nine to nothing is the opposite of the big win",
+  "broken.i16": "which convention does this story break?",
+  "broken.i16.why": "they do listen, and so nobody disappears",
+  "broken.i17": "which convention does this story break?",
+  "broken.i17.why": "lessons instead of a punishment",
+  "broken.i18": "which convention does this story break?",
+  "broken.i18.why": "“hello, Mother” shows that somebody reads along",
+  "broken.i19": "which convention does this story break?",
+  "broken.i19.why": "half of the town can wear it",
+  "broken.i20": "which convention does this story break?",
+  "broken.i20.why": "the ship is there, but she does not want the rescue",
+  "broken.i21": "which convention does this story break?",
+  "broken.i21.why": "“as honest as bread” shuts out the traitor",
+  "broken.i22": "which convention does this story break?",
+  "broken.i22.why": "the giggling teller spoils the straight face",
+  "broken.i23": "which convention does this story break?",
+  "broken.i23.why": "a captain who asks how one has slept is not feared",
+  "broken.i24": "which convention does this story break?",
+  "broken.i24.why": "the world is saved, but by the aunt",
+  "genre.w29": "A letter that nobody admits to writing sets a riddle.",
+  "genre.w30": "Bread that makes people tell the truth is magic, and no science explains it.",
+  "genre.w31": "The robot and its battery belong to an invented technology.",
+  "genre.w32": "Year, city and glass hall point to a real event, the Great Exhibition."
+ }
+}

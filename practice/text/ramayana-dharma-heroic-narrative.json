@@ -1,0 +1,154 @@
+{
+ "title": "The Ramayana: what is right to do",
+ "intro": "You are learning the story of Rama and Sita, holy to many Hindus and told today in many ways. You will ask what reason stands behind an act.",
+ "errors": {
+  "hears-a-promise": {
+   "means": "A promise may be near by, but look at what the line gives as the reason.",
+   "next": "Underline the part after “because”, “for” or the colon."
+  },
+  "hears-a-bond": {
+   "means": "The two people may be close without that being the reason.",
+   "next": "Ask whether the same reason would hold for a stranger."
+  },
+  "hears-an-office": {
+   "means": "The person may hold an office that is not the point here.",
+   "next": "Ask whether the reason would vanish if the job did."
+  },
+  "hears-a-need": {
+   "means": "Somebody may be in trouble without being the reason.",
+   "next": "Ask whether the trouble of the other one is what moves the person."
+  },
+  "starts-at-the-end": {
+   "means": "You may be reading the question from last to first.",
+   "next": "Say which step could not happen without the other two."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the parts but not the link between them.",
+   "next": "Ask of each pair which one makes the other possible."
+  }
+ },
+ "tasks": {
+  "which-reason": {
+   "title": "Which reason?",
+   "about": "This checks that you can tell which reason a line gives for an act."
+  },
+  "what-came-before": {
+   "title": "What came before?",
+   "about": "This checks that you know the order of the story."
+  },
+  "two-voices": {
+   "title": "Two voices",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The choice:\n{s}",
+   "say": "Write 60 words in the voice of this person:\n{a}\nWrite 60 words in the voice of this person:\n{b}\nBoth must be right in some way; nobody is a fool. Underline the reason in each: a word given, a close person, an office or somebody in need. Say in one sentence of your own which duty weighs more for you here, and what would change your mind.",
+   "watch": [
+    {
+     "see": "If one voice only scolds the other:",
+     "means": "It has no reason of its own yet.",
+     "next": "Let it say what it fears to lose."
+    },
+    {
+     "see": "If both voices use the same kind of reason:",
+     "means": "The clash is not clear.",
+     "next": "Give one of them another kind."
+    },
+    {
+     "see": "If your last sentence judges a whole religion:",
+     "means": "You went from one scene to millions of people.",
+     "next": "Speak of this choice only."
+    }
+   ],
+   "safety": "Rama and Sita are holy to many people. You may disagree with a choice in the story. Write so that somebody who prays to them could read it."
+  },
+  "one-story-many-tellings": {
+   "title": "One story, many tellings",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Beside the old Sanskrit poem of Valmiki put this one:\n{o}\nWhat is different:\n{d}",
+   "say": "Write three things that you would expect to be the same, then check in the Explainer which ones Valmiki has. Say what the difference could be good for: what does this telling want to show? Somebody writes this:\n“{c}”\nFind what goes too far. Correct the sentence, then compare:\n{f}\nWrite a rule for yourself: how will you begin a sentence about the Ramayana from now on?",
+   "watch": [
+    {
+     "see": "If you ask which version is right:",
+     "means": "You are looking for one author.",
+     "next": "Ask for whom each one was made."
+    },
+    {
+     "see": "If you call one telling a mistake or a copy:",
+     "means": "You measure it by another.",
+     "next": "Name what it does that the other does not."
+    },
+    {
+     "see": "If your rule names the version:",
+     "means": "You can now be exact.",
+     "next": "Use it in one sentence about Sita or Hanuman."
+    }
+   ],
+   "values": {
+    "a Jain telling, the Paumachariya": "a Jain telling, the “Paumachariya”",
+    "Rama does not kill; it is Lakshmana who kills Ravana": "Rama does not kill; it is Lakshmana who kills Ravana.",
+    "in Valmiki’s he does; in this Jain telling he does not, since for Jains a man so far on his way does not kill": "In the poem by Valmiki he does. In this Jain telling he does not, since for Jains a man so far on his way does not kill.",
+    "a Buddhist telling, the Dasaratha Jataka": "a Buddhist telling, the “Dasaratha Jataka”",
+    "Rama is a former life of the Buddha; the exile lasts twelve years, and nobody carries Sita off": "Rama is a former life of the Buddha; the exile lasts twelve years, and nobody carries Sita off.",
+    "this one tells of Rama without him; here the calm of Rama at his father’s death is the point": "This one tells of Rama without Ravana. Here the calm of Rama at his father’s death is the point.",
+    "Tulsidas, who began to write in northern India in 1574": "Tulsidas, who began to write in northern India in 1574.",
+    "he writes in Awadhi, a language of the people, and sings of Rama as God": "He writes in Awadhi, a language of the people, and sings of Rama as God.",
+    "he told it anew, for people who love and worship Rama": "Tulsidas told it anew, for people who love and worship Rama.",
+    "the Ramakien of Thailand": "the “Ramakien” of Thailand",
+    "it is the national epic of Thailand, a Buddhist country, and is danced with masks": "It is the national epic of Thailand, a Buddhist country, and is danced with masks.",
+    "it began in India and is holy to Hindus; other peoples have made it their own as well": "It began in India and is holy to Hindus. Other peoples have made it their own as well."
+   }
+  }
+ },
+ "lines": {
+  "reason": "Which reason does this line give for the act?",
+  "reason.w": "A promise has been made, and it is to be kept.",
+  "reason.b": "The bond between these two is what counts.",
+  "reason.o": "The task that a person holds asks for it.",
+  "reason.n": "The trouble of another moves the person to act.",
+  "reason.w1": "The king had granted two wishes, and Rama makes them good.",
+  "reason.w2": "The old yes binds him.",
+  "reason.w3": "He has agreed to the years and will not cut them short.",
+  "reason.w4": "He goes because of what he told them.",
+  "reason.w5": "The handshake counts as a given word.",
+  "reason.w6": "She swore, and that binds her.",
+  "reason.w7": "He has signed, and a signature is a given word.",
+  "reason.w8": "The two had made an agreement.",
+  "reason.w9": "What was announced is to be kept.",
+  "reason.w10": "She speaks of the bond between the two.",
+  "reason.w11": "The love between the brothers moves him.",
+  "reason.w12": "The friendship is the reason.",
+  "reason.w13": "He stands by his brother, not by the cause.",
+  "reason.w14": "She names the bond, and nothing else.",
+  "reason.w15": "She stays because of what the two are to each other.",
+  "reason.w16": "He acts out of love and respect for his brother.",
+  "reason.w17": "She covers for one person only.",
+  "reason.w18": "The partnership comes first.",
+  "reason.w19": "Somebody has to hold the office, and it is his now.",
+  "reason.w20": "The reason lies in being king.",
+  "reason.w21": "The office of a referee asks for it.",
+  "reason.w22": "The rule belongs to the office.",
+  "reason.w23": "The watch is his task.",
+  "reason.w24": "The role asks for it, not his taste.",
+  "reason.w25": "He gives his duty as king as the reason.",
+  "reason.w26": "The job sets the measure.",
+  "reason.w27": "Being in charge is the reason.",
+  "reason.w28": "The cry moves him.",
+  "reason.w29": "They know nothing of him but his trouble.",
+  "reason.w30": "The danger of the people on the raft decides.",
+  "reason.w31": "Rama says that nobody who asks for shelter is sent away.",
+  "reason.w32": "Hunger is the reason.",
+  "reason.w33": "She acts on the guest’s trouble, though she is off duty.",
+  "reason.w34": "The animal’s trouble is enough.",
+  "reason.w35": "Their danger is what moves him here.",
+  "reason.w36": "The need of the forty decides.",
+  "order1": "Think of how Rama loses his throne. In which order does it happen?",
+  "order1.why": "An old promise is used at the worst moment, and the king cannot take it back.",
+  "order2": "Think of the two brothers and one throne. In which order does it happen?",
+  "order2.why": "Bharata can refuse only what he has been offered, and can bring the sandals only after he has met Rama.",
+  "order3": "Think of how Sita is taken. In which order does it happen?",
+  "order3.why": "Each step clears the way for the next: nobody could come near Sita before both brothers were gone.",
+  "order4": "Think of how Hanuman finds Sita. In which order does it happen?",
+  "order4.why": "He needs the ring before he goes, and Rama can plan only after he is back.",
+  "order5": "Think of the war for Sita. In which order does it happen?",
+  "order5.why": "Without the bridge no army can cross, and without the victory nobody comes home."
+ }
+}

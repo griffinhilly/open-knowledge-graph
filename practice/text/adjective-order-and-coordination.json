@@ -1,0 +1,143 @@
+{
+ "title": "Adjective order and commas",
+ "intro": "You are learning the usual order of adjectives before a noun, and when a comma goes between two of them.",
+ "errors": {
+  "near-word-too-far": {
+   "means": "You may be listing the words as they come to mind.",
+   "next": "Ask which word says what kind of thing it is. That one stays beside the noun."
+  },
+  "opinion-too-late": {
+   "means": "You may be starting with what can be seen.",
+   "next": "Say it aloud. Which version have you heard before?"
+  },
+  "no-comma-between-equals": {
+   "means": "You may hear no stop between the two words.",
+   "next": "Try “and” between them. If it works, a comma may stand there."
+  },
+  "comma-by-habit": {
+   "means": "You may be using a rule that two adjectives need one comma.",
+   "next": "Try “and” between them, then change their places."
+  }
+ },
+ "tasks": {
+  "the-order-most-people-use": {
+   "title": "The usual order",
+   "about": "This checks that you can choose the order most speakers use."
+  },
+  "comma-between-them": {
+   "title": "Comma or no comma?",
+   "about": "This checks that you can decide about a comma with two tests."
+  },
+  "the-other-way-round": {
+   "title": "The other way round",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two orders:\n“{a}”\n“{b}”",
+   "say": "What does each one say? Draw them, or tell a tiny story for each. Then compare with this: {d}.\nWrite a line of talk in which the second order is just what is needed.\nNow find a pair of your own in which the order makes a difference, or in which it makes none.\nSay in one sentence when a speaker may break the usual order.",
+   "watch": [
+    {
+     "see": "If you find no difference:",
+     "means": "Some pairs differ only in which word is stressed.",
+     "next": "Read the second one aloud with a loud first word."
+    },
+    {
+     "see": "If you said that the second order is always wrong:",
+     "means": "It is rarer, but it is not wrong.",
+     "next": "Ask what question it could answer: “Which one?”"
+    },
+    {
+     "see": "If your drawing is the same for both:",
+     "means": "The words can also sort a group.",
+     "next": "Draw all the things from which one is chosen."
+    },
+    {
+     "see": "When you find a new pair:",
+     "means": "That is a good find.",
+     "next": "Test whether another reader sees the same difference."
+    }
+   ]
+  },
+  "for-the-catalog": {
+   "title": "For the catalog",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write the catalog text for {t}.",
+   "say": "List ten words that describe it: opinion, size, age, color, origin (where from), material (made of) and purpose (what kind).\nChoose three for the place before the noun. Put them in the order that sounds usual.\nPut one more fact after the noun, with “with,” “that” or “for.” For example:\n“{x}”\nCheck each pair of adjectives. If “and” fits between them, think about a comma.\nWrite a second text with all ten words before the noun. Read both aloud. Which one sells the thing?",
+   "watch": [
+    {
+     "see": "If you have five adjectives in a row:",
+     "means": "That may be right, but it is heavy.",
+     "next": "Move two of them behind the noun."
+    },
+    {
+     "see": "If all your words are opinions:",
+     "means": "The reader still cannot see the thing.",
+     "next": "Trade two of them for facts."
+    },
+    {
+     "see": "If you put a comma right before the noun:",
+     "means": "The last adjective goes straight on to the noun.",
+     "next": "Cover the noun and see that the comma has nothing to divide."
+    },
+    {
+     "see": "If you are unsure about a comma:",
+     "means": "With some pairs, good writers differ.",
+     "next": "Use the two tests and write down what they say."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "order.i1": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i1.why": "Opinion, color, material.",
+  "order.i2": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i2.why": "Opinion, age, origin.",
+  "order.i3": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i3.why": "Number, size, material.",
+  "order.i4": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i4.why": "Opinion, size, color.",
+  "order.i5": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i5.why": "Number, size, material.",
+  "order.i6": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i6.why": "Opinion, age, color.",
+  "order.i7": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i7.why": "Size, color, material.",
+  "order.i8": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i8.why": "Quality, color, material.",
+  "order.i9": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i9.why": "Opinion, color, material.",
+  "order.i10": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i10.why": "Opinion, length, origin.",
+  "order.i11": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i11.why": "Number, weight, material, purpose.",
+  "order.i12": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i12.why": "Opinion, color, material.",
+  "order.i13": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i13.why": "Opinion, color, purpose.",
+  "order.i14": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i14.why": "Size, color, origin.",
+  "order.i15": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i15.why": "Opinion, size, purpose.",
+  "order.i16": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i16.why": "Number, thickness, material.",
+  "order.i17": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i17.why": "Opinion, age, type.",
+  "order.i18": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i18.why": "Size, color, material.",
+  "order.i19": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i19.why": "Whose, opinion, color, purpose.",
+  "order.i20": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i20.why": "Opinion, size, origin.",
+  "order.i21": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i21.why": "Opinion, color, material.",
+  "order.i22": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i22.why": "Weight, material, purpose.",
+  "order.i23": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i23.why": "Number, length, how made, type.",
+  "order.i24": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i24.why": "Opinion, size, origin.",
+  "order.i25": "Which order of the adjectives would most speakers of English use? Tap one. Then tap the check mark.",
+  "order.i25.why": "Price, color, material.",
+  "comma": "Put “and” between the two adjectives, then swap them: does a comma belong between them? Tap one. Then tap the check mark.",
+  "comma.c": "Coordinate adjectives: each describes the noun by itself, so “and” fits between them and they can swap places.",
+  "comma.n": "Cumulative adjectives: the second forms a unit with the noun, so “and” does not fit and they cannot swap places."
+ }
+}

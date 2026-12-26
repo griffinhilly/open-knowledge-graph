@@ -21,15 +21,26 @@ status: validated
 # Meat and Protein Doneness
 
 ## Core Idea
-Doneness in meat is determined by internal temperature, which dictates both safety and texture. An instant-read thermometer is the only reliable tool — visual cues like color and juice clarity are inconsistent indicators. Key safety thresholds exist: poultry, also ground, must reach 165°F (74°C), other ground meat 160°F (71°C), and whole cuts of beef and pork are safe at 145°F (63°C) with a three-minute rest. Carryover cooking — the continued rise in internal temperature after removing meat from heat, typically 5-10°F — means that a large cut ends up hotter than when it left the heat. The safe temperature is measured while the meat is still on the heat; the later rise is not counted for safety. So: poultry (also ground) stays on until 165°F (74°C), ground meat until 160°F (71°C), whole cuts until 145°F (63°C), then 3 minutes of rest. Pulling early is only for a target above that, for example a roast wanted at 155°F (68°C) and pulled at 148°F (64°C). Resting allows juices to redistribute; cutting immediately causes moisture loss.
+Only a food thermometer shows whether meat is safe. Every bird, also ground, and all leftovers need 165°F (74°C). Other ground meat needs 160°F (71°C). Whole cuts need 145°F (63°C), then 3 minutes of rest. Read the number in the thickest part while the meat is still on the heat. Color and juice prove nothing, and a later rise does not count.
 
 ## How It's Best Learned
-The learner reads the thermometer aloud and writes a table: food, thickness, time, temperature on the heat, temperature after the rest. An adult cooks and puts the thermometer in. The safe temperature is measured while the meat is still on the heat; the later rise is not counted for safety. So: poultry (also ground) stays on until 165°F (74°C), ground meat until 160°F (71°C), whole cuts until 145°F (63°C), then 3 minutes of rest. Pulling early is only for a target above that, for example a roast wanted at 155°F (68°C) and pulled at 148°F (64°C). Nobody tastes undercooked meat, poultry or egg. Hands, board and thermometer are washed after raw meat. Compare two chicken breasts, one cooked to 165°F and one to 180°F, for juiciness.
+You can do these steps alone or with a partner. Cooking is for doing with a grown-up in the kitchen. The grown-up handles the heat, the blade, the raw meat and the raw egg. Nobody tastes undercooked meat, poultry or egg.
+
+1. Draw a whole piece and a ground one. Put dots where germs can be.
+2. Learn the three numbers from the drawing: 145°F (63°C), 160°F (71°C) and 165°F (74°C).
+3. Cover the page and give the number for ten foods.
+4. Find the unsafe line in a recipe and mend it.
+5. When a grown-up cooks meat, ask them: which number, which spot? They hold the thermometer and the meat. You write a table: food, number, where.
+
+If you do not eat meat, use egg dishes, fish or leftovers. The thinking is the same. If you are stuck, ask: is it a bird? Is it ground? Is it one whole piece?
 
 ## Common Misconceptions
-- Pink chicken is always undercooked — color can be affected by pH, myoglobin, and bone marrow; temperature is the only reliable safety indicator.
-- Cutting into meat to check doneness is a good method — this releases juices and gives unreliable information; a thermometer is faster and more accurate.
-- Resting meat is optional — skipping the rest causes significant juice loss (up to 40% more than rested meat) and whole cuts at 145°F need the 3 minutes of rest to be safe.
+- "Pink chicken is always raw." At 165°F (74°C) it can still be pink at the bone.
+- "Brown means done." A burger can be brown at 150°F (66°C).
+- "The rise on the plate counts." It does not count for safety.
+- "The rest is only for taste." Whole cuts at 145°F (63°C) need the 3 minutes to be safe.
+- "Searing seals in the juice." Tests found that seared meat loses as much.
+- "Wash chicken first." Raw chicken is not washed: cooking kills the germs, while water splashes them about.
 
 ## Questions
 
@@ -44,38 +55,53 @@ The learner reads the thermometer aloud and writes a table: food, thickness, tim
   answer: 1
   explanation: "Color does not show safety, in either direction. The thermometer shows 162°F, so the thighs stay on until 165°F. A small piece may not rise 3°F after it leaves the heat, so nobody counts on it."
 
-- question: "An adult takes a thick steak off a hot cast iron pan when it reads 146°F inside. After five minutes of rest it reads 153°F. What explains this 7°F rise?"
+- question: "A grown-up takes a roast out of the oven at 148°F. Ten minutes later it reads 155°F. Where did the heat come from?"
   type: multiple-choice
   options:
-    - "The cutting board conducted heat into the steak from the warm kitchen surface"
-    - "The thermometer was inaccurate during cooking and has self-corrected"
-    - "Carryover cooking: the hot exterior layers continued transferring heat into the cooler interior after the steak left the heat source"
-    - "Myosin proteins released stored heat as they finished denaturing"
-  answer: 2
-  explanation: "Carryover cooking occurs because of the thermal gradient between the hot exterior and cooler interior. When the steak was on the pan, the exterior surface was 400°F+ while the center was 146°F. Removing it from heat stops adding energy from outside, but the already-hot exterior layers continue conducting heat inward until temperatures equalize. This is predictable and useful: knowing a steak will gain 5–10°F during rest lets you plan the final temperature. The safe temperature is measured while the meat is still on the heat; the later rise is not counted for safety. So: poultry (also ground) stays on until 165°F (74°C), ground meat until 160°F (71°C), whole cuts until 145°F (63°C), then 3 minutes of rest. Pulling early is only for a target above that, for example a roast wanted at 155°F (68°C) and pulled at 148°F (64°C)."
+    - "From the thermometer, which was cold"
+    - "From the warm plate below it"
+    - "From the proteins, which give off heat as they set"
+    - "From the hot outer layers of the roast"
+  answer: 3
+  explanation: "The outside was much hotter than the middle, and heat flows on inward. This rise is handy for taste, not for safety: 145°F (63°C) had been read in the oven."
 
-- question: "A whole pork tenderloin can be safely served at 145°F internal temperature, but ground pork must reach 160°F."
+- question: "A whole pork tenderloin can be safely served at 145°F after 3 minutes of rest, but ground pork must reach 160°F."
   type: true-false
   answer: true
-  explanation: "True, and the reason reveals the underlying food safety principle. Whole muscle cuts start with sterile interiors — bacteria contaminate only the surface, which far exceeds 145°F during cooking. The 3-minute rest at 145°F is part of the rule: the heat goes on killing germs. Ground meat is different: grinding distributes surface bacteria throughout the entire mass, including the center. The interior of a ground meat patty was once an exterior surface, so the entire mass must reach a kill temperature — hence the higher 160°F requirement."
+  explanation: "On a whole cut the germs sit outside, where it gets hottest. The 3 minutes of rest are part of the rule. Grinding carries germs into the middle, so ground pork needs 160°F (71°C)."
 
-- question: "If chicken looks pink near the bone, it is definitely undercooked and unsafe to eat."
+- question: "A burger that is brown to the middle has reached 160°F."
   type: true-false
   answer: false
-  explanation: "False. Pink color in cooked chicken, particularly near bones, can result from several factors unrelated to doneness: bone marrow (which is dark and can leach into surrounding meat), the myoglobin chemistry of the particular bird, or even chemical reactions with certain cooking environments. Chickens raised free-range, fed specific diets, or processed in certain ways can remain pink at safe temperatures. The only reliable safety indicator is internal temperature reaching 165°F — not color."
+  explanation: "Meat can turn brown well below that. Only the thermometer shows it. It works the other way too: chicken can be pink at the bone and be safe at 165°F (74°C)."
 
-- question: "Why does carryover cooking happen, and how does it affect when you should pull meat from the heat source?"
+- question: "Why does meat get hotter after it leaves the heat, and when should it come off?"
   type: short-answer
-  answer: "Carryover cooking happens because of the thermal gradient between the hot exterior and cooler interior of the meat. The exterior reaches very high temperatures during cooking while the center lags behind. When you remove the meat from heat, that gradient still exists — the hot outer layers continue conducting heat inward until temperatures equalize. The practical implication: when the target lies above the safe temperature, a large cut may come off a few degrees early, never below 145°F (whole cuts), 160°F (ground) or 165°F (poultry). The margin depends on the size of the cut: larger cuts have larger gradients and more carryover (10–15°F for a roast vs. 5–7°F for a steak)."
-  explanation: "Understanding the physical mechanism makes the rule memorable and generalizable. It's not an arbitrary rule to 'pull early' — it follows directly from basic heat transfer. The same principle explains why you should rest meat after cooking: during rest, carryover finishes and proteins relax, allowing the pressure-driven moisture redistribution that keeps the meat juicy when cut."
+  answer: "The outside is hotter than the middle, so heat keeps moving inward. A big roast can rise 5 to 10°F, a steak less. Meat comes off early only for a target above the safe number, never below it."
+  explanation: "The safe number is read on the heat. Birds need 165°F (74°C) and ground meat 160°F (71°C). Whole cuts need 145°F (63°C), then 3 minutes of rest."
 ```
 
 ## Explainer
 
-When you apply heat to meat, you are causing proteins to **denature** — their tightly coiled molecular structures unfold and then bond together in new configurations. This is a one-way, temperature-driven transformation. At low temperatures, muscle proteins remain flexible and the meat stays tender and juicy. As temperature rises, progressively more proteins denature: myosin (the primary muscle protein) begins to firm up around 120–130°F, while collagen (connective tissue) starts converting to gelatin around 160–170°F during slow cooking. The texture changes you experience as doneness — rare, medium, well-done — directly correspond to how much of this protein denaturation has occurred. This is why internal temperature, not color or time, is the only reliable doneness indicator: color depends on myoglobin chemistry and pH, which vary by animal breed, feed, and handling. Temperature tells you exactly how far the protein transformation has progressed.
+Three questions give you the number. Is it a bird? Is it ground? Is it one whole piece?
 
-From your roasting experience, you know that heat penetrates meat from the outside in. The exterior is always hotter than the center during cooking. **Carryover cooking** exploits this gradient: when you pull meat off the heat source, the exterior is much hotter than the interior. Heat continues flowing inward from the hot outer layers to the cooler center even after the pan is turned off. A thick steak taken off at 146°F will typically reach 151–156°F during a five-minute rest — a 5 to 10°F rise. For a large roast, carryover can add 10–15°F. The practical lesson: The safe temperature is measured while the meat is still on the heat; the later rise is not counted for safety. So: poultry (also ground) stays on until 165°F (74°C), ground meat until 160°F (71°C), whole cuts until 145°F (63°C), then 3 minutes of rest. Pulling early is only for a target above that, for example a roast wanted at 155°F (68°C) and pulled at 148°F (64°C). The rise depends on the size of the cut: bigger cuts have larger thermal gradients and therefore more carryover.
+A food thermometer goes into the thickest part, away from bone, while the food is still on the heat.
 
-Resting is not optional, and understanding why makes the rule stick. During cooking, the proteins near the surface contract tightly and squeeze moisture toward the center, creating a pressure gradient. The interior of a just-cooked steak is under positive pressure — it wants to expel its juices. Resting allows those contracted proteins to relax partially, and the pressure gradient to equalize. If you cut immediately, the juices pour out onto the board. After a five-minute rest, the same cut loses dramatically less moisture. Resting also completes carryover cooking — the temperature is still rising during this period, so resting and reaching final doneness happen simultaneously.
+- Poultry (birds), also ground, and leftovers and casseroles: 165°F (74°C).
+- Ground beef and pork, and egg dishes: 160°F (71°C).
+- Fish: 145°F (63°C), or until it is opaque (no longer glassy) and flakes.
+- Whole cuts of beef, pork, veal and lamb: 145°F (63°C), then 3 minutes of rest.
 
-The safety thresholds are not arbitrary: they are the temperatures at which specific pathogens are destroyed reliably in a defined time window. Poultry must reach 165°F because Salmonella and Campylobacter, which contaminate birds most commonly, require that temperature for instant kill. Ground meat must reach 160°F because grinding distributes surface bacteria throughout the interior, requiring the entire mass to reach a kill temperature. Whole cuts of beef and pork can be served at 145°F (medium) because their interiors start sterile — only surface contamination matters, and the exterior far exceeds 145°F during cooking. The three-minute rest at 145°F is part of the rule: during it the heat goes on killing germs. Learning these thresholds is not memorization for its own sake: it is understanding the microbiology well enough to make safe decisions when cooking unusual cuts or unfamiliar proteins.
+Here is why they differ. On one whole piece, germs sit on the outside, where it is hottest. Grinding mixes the outside into the middle. For birds the rule is stricter.
+
+**One example.** A meat loaf is made of pork and beef. It is not a bird. It is ground. So it needs 160°F (71°C). The cook reads 146°F in the center. A steak would be done, but the loaf is not. It goes back into the oven. The next reading in the thickest part is 161°F, so it is done. A turkey loaf would need 165°F (74°C).
+
+Heat keeps moving inward after the oven. This is called carryover cooking. A big roast can rise 5 to 10°F. That is nice for taste, but it does not count for safety. The safe number is read on the heat. Taking meat out early only makes sense for a target above the safe number. A roast wanted at 155°F (68°C) can come out at 148°F (64°C).
+
+Whole cuts at 145°F need 3 minutes of rest, because the heat goes on killing germs. Cooks also find that a rested roast loses less juice on the board. Tests do not all agree on that.
+
+The tip goes into the thickest part, not against the bone and not through to the pan. Thin patties are measured from the side. The lowest reading decides.
+
+After raw meat, the thermometer, the board and hands are washed. Cooked meat goes on a clean plate. Raw chicken is not washed: cooking kills the germs, while water splashes them about.
+
+Cooking is for doing with a grown-up in the kitchen. The grown-up handles the heat, the blade, the raw meat and the raw egg. On your own, you plan, read and judge on paper.

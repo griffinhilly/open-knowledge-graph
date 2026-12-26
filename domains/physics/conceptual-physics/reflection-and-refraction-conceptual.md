@@ -23,30 +23,39 @@ status: validated
 # Reflection and Refraction
 
 ## Core Idea
-When a wave hits a boundary between two materials, two things can happen: reflection (the wave bounces back) and refraction (the wave passes through but changes direction). The law of reflection says the angle of incidence equals the angle of reflection. Refraction occurs because waves change speed when entering a new medium — the change in speed causes the wave to bend. Both phenomena apply to light, sound, and water waves.
+At the edge between two stuffs a wave can turn back. This is reflection, and the angle out equals the angle in, measured from the normal, a line at right angles to the surface. The wave can also go on. This is refraction: its speed changes, and at a slant it changes direction. Mostly both happen at once, with light, sound and sea waves.
 
 ## How It's Best Learned
-Shine a flashlight at a mirror at various angles, never into anybody's eyes, and trace the incoming and reflected beams. Place a pencil in a glass of water and observe how it appears bent at the surface. Use a flashlight with a slit card, lying on paper, and a semicircular clear plastic block to trace and measure both angles. Use no laser, also no laser pointer or laser toy: the beam can harm an eye for good, also when it bounces off something shiny.
+Do these steps alone or with a partner.
+
+1. Tape a coin to the bottom of a cup you cannot see through. Move back until the rim hides it. Pour in cold water, or let somebody pour. The coin comes into sight.
+2. Put a straw at a slant into a clear plastic cup of water and look from the side.
+3. Lean a small mirror with smooth edges against a book, on paper, and put a pencil in front of it. Look along the paper at the picture of the pencil. Draw the line of sight, the normal and the line to the pencil, and compare the angles.
+4. For each drawing, write: slower or faster? Toward the normal or away?
+5. If you are stuck, draw the normal first.
+
+Use no laser, not even a laser pointer or laser toy. The beam can harm an eye for good, also when it bounces off something shiny. Let no sunlight fall on the mirror, and shine no flashlight into eyes.
 
 ## Common Misconceptions
-- Light always travels in perfectly straight lines. (Light bends when it passes from one medium to another, like from air to water. It travels in straight lines only within a single uniform medium.)
-- Refraction changes the color of light. (Refraction changes the direction. It can separate colors because different wavelengths bend by different amounts, but it does not change the light's color.)
-- Reflection only happens with mirrors. (Every surface reflects some light. Mirrors are special because they reflect light in an organized way rather than scattering it.)
-- Waves always bend toward the denser material. (Waves bend toward the normal when entering a slower medium and away from the normal when entering a faster medium. Density is often correlated with speed but is not the direct cause.)
+- “Angles are measured from the mirror.” Everybody agrees to measure from the normal.
+- “Only mirrors reflect.” Every wall you can see sends light back, just in many directions.
+- It is easy to believe that light bends toward the denser stuff. Speed decides: slower means toward the normal.
+- “Light bends at every edge.” Head-on it goes straight, whether slower or faster.
+- “Refraction paints light.” It only turns the colors by different amounts, so they come apart.
 
 ## Questions
 
 ```yaml
-- question: "A light ray hits a mirror at a 30° angle to the normal. At what angle does it reflect?"
+- question: "A ray meets a flat mirror. Between the ray and the glass there are 30°. At what angle to the normal does it leave?"
   type: multiple-choice
-  options: ["15°", "30°", "60°", "90°"]
-  answer: 1
-  explanation: "The law of reflection states that the angle of reflection equals the angle of incidence. If the incoming angle is 30° to the normal, the reflected angle is also 30°."
+  options: ["15°", "30°", "60°", "120°"]
+  answer: 2
+  explanation: "Glass and normal make 90°, so the angle in is 90 − 30 = 60°, and the angle out equals it. 30° is the angle to the glass."
 
-- question: "A pencil placed in a glass of water appears bent at the surface because of refraction."
+- question: "Light that meets a window pane head-on, along the normal, bends as it goes in."
   type: true-false
-  answer: true
-  explanation: "Light from the submerged part of the pencil changes direction (refracts) as it passes from water to air. Your brain traces the light back in a straight line, making the pencil appear bent."
+  answer: false
+  explanation: "It gets slower, but head-on both sides of the beam slow down at once, so it goes straight on."
 
 - question: "Why does light bend when it enters water from air?"
   type: short-answer
@@ -55,12 +64,26 @@ Shine a flashlight at a mirror at various angles, never into anybody's eyes, and
 ```
 
 ## Explainer
-When a basketball bounces off a wall, it comes back at a predictable angle. Light behaves the same way. When a light ray hits a smooth surface like a mirror, it bounces off in a specific direction governed by the **law of reflection**: the angle of incidence (incoming angle measured from the perpendicular, called the **normal**) equals the angle of reflection (outgoing angle measured from the same normal). This is why mirrors form clear images — they reflect all incoming rays in an orderly, predictable way.
+A straw in water seems to have a kink, and a calm lake shows the trees. Two things happen at the water.
 
-But not every surface is a mirror. Rough surfaces also reflect light, but they scatter it in many random directions. This is called **diffuse reflection**, and it is why you can see most objects: they reflect light toward your eyes from every part of their surface, not just at one specific angle. The law of reflection still applies to each individual ray hitting a tiny patch of the surface — but because the surface is uneven, the normals point in different directions.
+The **normal** is a line at right angles to the surface. Angles are measured from it.
 
-**Refraction** is what happens when a wave passes from one medium into another and changes speed. Light travels at about 300,000 km/s in air but slows to about 225,000 km/s in water. When a light beam enters water at an angle, one side of the beam hits the water and slows down before the other side does. This causes the beam to pivot and change direction — bending toward the normal as it enters the slower medium.
+**Reflection** means that a wave turns back. The angle out equals the angle in. A wall is rough. Each tiny spot obeys the rule, but the normals point every way. So there is no picture, and you can see the wall from everywhere.
 
-This bending explains many familiar phenomena. A straw in a glass of water appears broken or shifted at the surface because light from the submerged portion refracts as it exits the water, reaching your eyes from a different direction than expected. A rainbow forms because sunlight entering a raindrop refracts, reflects off the back of the drop, and refracts again upon exiting — and different colors (wavelengths) refract by slightly different amounts, separating white light into its component colors.
+**Refraction** means that a wave goes on into another stuff and changes speed. Light covers about 300,000 km in a second in air, about 225,000 in water and about 200,000 in glass.
 
-Reflection and refraction are not just about light. Sound waves reflect off walls (creating echoes) and refract when passing through layers of air at different temperatures (which is why sounds can seem to carry farther over a lake on a calm evening — the temperature gradient bends sound waves downward). Water waves reflect off harbor walls and refract when moving from deep to shallow water. These wave behaviors are universal, and mastering them for light opens the door to understanding lenses, fiber optics, cameras, and the entire field of optics.
+Why does slower mean a turn? Think of a row of walkers side by side, going at a slant from a path onto sand. The first ones on the sand slow down while the others still walk fast. So the row swings round.
+
+The rule: slower, toward the normal. Faster, away from it. Head-on, no turn.
+
+**Worked example: a coin in water.**
+
+1. Light leaves the coin, going up at a slant.
+2. At the surface it comes into air and gets faster.
+3. It bends away from the normal, so it leaves flatter.
+4. Your eye takes light to come straight, so you follow the flat line back.
+5. You see the coin higher than it is.
+
+In a raindrop violet light is turned more than red, so the colors come apart.
+
+Sea waves turn toward the beach, since they are slower in shallow water. Sound turns too, where the air is warmer or cooler.

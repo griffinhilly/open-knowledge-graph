@@ -1,0 +1,169 @@
+{
+ "title": "One subject or two",
+ "intro": "You are learning what “he” or “she” does after a name. You will see how school English names a subject once.",
+ "errors": {
+  "overlooks-the-second-name": {
+   "means": "You may use this form in talk, as many people do.",
+   "next": "Count the verbs and the subjects in the sentence."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "flags-each-pronoun": {
+   "means": "You may have stopped at the pronoun and not read on.",
+   "next": "Give each verb its own subject, as in “my sister called” and “she left.”"
+  },
+  "takes-self-for-a-subject": {
+   "means": "You may be looking at the place of the word only.",
+   "next": "Leave the word out. Is the sentence still whole, with the same sense?"
+  },
+  "leaves-a-comma-behind": {
+   "means": "This is very easy to do.",
+   "next": "Let nothing but a pair of commas stand between a subject and its verb."
+  },
+  "drops-a-fact": {
+   "means": "You may think that shorter is always better.",
+   "next": "Compare with the first line: who, what, where, when?"
+  },
+  "keeps-both": {
+   "means": "Both names sound right in talk.",
+   "next": "For school English, cross out one of the two."
+  },
+  "loses-the-verb": {
+   "means": "You may have taken out too much, or changed the verb.",
+   "next": "Read your sentence alone. Does it say something?"
+  }
+ },
+ "tasks": {
+  "what-does-the-pronoun-do": {
+   "title": "What does the pronoun do?",
+   "about": "This checks that you can say what job a pronoun has in a sentence."
+  },
+  "edit-for-the-school-paper": {
+   "title": "Edit for the school paper",
+   "about": "This checks that you can edit for school English and keep the facts."
+  },
+  "told-and-reported": {
+   "title": "Told and reported",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A story: {t}.",
+   "say": "Tell it first as somebody with a big circle of listeners. Where you bring in somebody new, name them twice, two or three times in all. For example:\n“{a}”\nSay it aloud. What does the little stop after the name do?\nNow write four sentences on the same event for the school paper, as in:\n“{b}”\nIn the report, cross out each second name and each comma that is left alone.\nWhat does the told version have that the report does not, and the other way round?\nWhich would you use in a play, a science report, a song or a town letter? Write one line.",
+   "watch": [
+    {
+     "see": "If you used two names in each line of the story:",
+     "means": "The effect wears off.",
+     "next": "Keep it for the entrance of somebody important."
+    },
+    {
+     "see": "If your report still has a comma after the subject:",
+     "means": "It is easy to leave behind.",
+     "next": "Read from the subject straight to the verb."
+    },
+    {
+     "see": "If you said that the told version is wrong:",
+     "means": "It belongs to a different setting with its own habits.",
+     "next": "Ask: would a play be better without it?"
+    },
+    {
+     "see": "If your report has lost the fun:",
+     "means": "That may be fine for a report.",
+     "next": "Ask what its reader needs."
+    }
+   ]
+  },
+  "where-does-it-live": {
+   "title": "Where does the form live?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A place to look: {w}",
+   "say": "Be a researcher. Look or listen for lines in which somebody is named twice, as in “My father, he was a sailor.”\nNote five of them with their place. If you find none, note that, and how long you looked.\nWhat does the form do there? Does it bring somebody in, set one against another, give a stop or keep the beat?\nThen compare with what is known. {f}\nLanguage experts have found it even in Old English. In formal writing it has become rare.\nWrite three sentences: where it lives, what it does and why a school editor takes it out.",
+   "watch": [
+    {
+     "see": "If you found lines such as “he said that he sang”:",
+     "means": "There each “he” has a verb of its own.",
+     "next": "Ask: are these two names for one verb?"
+    },
+    {
+     "see": "If you find none:",
+     "means": "That is a result too.",
+     "next": "Write down where and how long you looked, then try a song."
+    },
+    {
+     "see": "If you said that only careless people talk so:",
+     "means": "Many people do this in talk.",
+     "next": "Ask what the form does for the listener."
+    },
+    {
+     "see": "If you find it in a book:",
+     "means": "It is often in the speech of a person in the story.",
+     "next": "Look for the quotation marks."
+    }
+   ],
+   "safety": "Use songs, plays, films or videos that are open to all. Do not record people without asking them.",
+   "values": {
+    "singers use it often; the short word can also help the beat": "Singers use it often; the short word can also help the beat.",
+    "it brings a person in and gives the speaker a moment": "It brings a person in and gives the speaker a moment.",
+    "the name comes first, so listeners know at once who is meant": "The name comes first, so listeners know at once who is meant.",
+    "in everyday spoken French this is very common; formal writing uses it less": "In everyday spoken French this is very common; formal writing uses it less."
+   }
+  }
+ },
+ "lines": {
+  "job": "Look at the pronoun in capitals: what is its job? Tap one. Then tap the check mark.",
+  "job.t": "A double subject: a pronoun and another phrase both name it. Usual in talk and songs, not in edited school English.",
+  "job.o": "A subject pronoun: it is the only subject of its verb. Usual in all English.",
+  "job.s": "An intensive pronoun: “-self” or “-selves” stresses a noun or another pronoun. The subject is named once. Usual in all English.",
+  "edit.i1": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i1.why": "The subject is named once, and no comma parts it from its verb.",
+  "edit.i2": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i2.why": "Without the comma, “they” is still a second subject.",
+  "edit.i3": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i3.why": "“Omar” is the subject of “can whistle.”",
+  "edit.i4": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i4.why": "“With the drums” is part of the subject and stays.",
+  "edit.i5": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i5.why": "“Noise” is the subject of “woke.”",
+  "edit.i6": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i6.why": "“In Texas” is part of the subject; no comma follows it.",
+  "edit.i7": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i7.why": "The long subject ends at “house”; its verb “called” follows at once.",
+  "edit.i8": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i8.why": "Here both commas stay: they enclose the extra clause “who hates rain.”",
+  "edit.i9": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i9.why": "The subject is “the soup you made.”",
+  "edit.i10": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i10.why": "The subject is “anyone who is late.”",
+  "edit.i11": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i11.why": "A gerund phrase, “learning to swim,” is the whole subject.",
+  "edit.i12": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i12.why": "A whole clause, “what she said,” can be the subject.",
+  "edit.i13": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i13.why": "The clause “that the key was lost” is the subject of “bothered.”",
+  "edit.i14": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i14.why": "The pair “my mom and I” is one compound subject.",
+  "edit.i15": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i15.why": "The pair with “neither” and “nor” is already the subject.",
+  "edit.i16": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i16.why": "One subject can have two verbs: “plays” and “sings.”",
+  "edit.i17": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i17.why": "The comma before “and” joins two clauses and stays.",
+  "edit.i18": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i18.why": "The subject of the inner clause is “your dog.”",
+  "edit.i19": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i19.why": "The comma after “ill” ends the opening clause and stays.",
+  "edit.i20": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i20.why": "“Yesterday” tells the time; “lights” is the subject.",
+  "edit.i21": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i21.why": "In a question the noun takes the place of “they,” after “do.”",
+  "edit.i22": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i22.why": "“Rosa” moves to the place of “she.”",
+  "edit.i23": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i23.why": "Here the doubled part is an object: it goes back to its place after “in.”",
+  "edit.i24": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i24.why": "Here the doubled part is the object of “knows.”",
+  "edit.i25": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i25.why": "The name was added at the end; it takes the place of “she.”",
+  "edit.i26": "Which version fits edited school English and keeps the facts? Tap one. Then tap the check mark.",
+  "edit.i26.why": "“These boots” takes the place of “they.”"
+ }
+}

@@ -1,0 +1,775 @@
+{
+ "topic": "notification-management",
+ "learner": "self",
+ "understand": {
+  "three": "for each notification there are three places: at once with sound, later in a bundle, or not at all",
+  "test": "the test: what would happen if I saw it three hours later?",
+  "who": "somebody sends it: a person who needs you, or an app that wants you back",
+  "exceptions": "quiet with exceptions: a few people and alarms always get through; keep these open",
+  "evidence": "a study with 237 people: three bundles a day were good for them; none at all made some more anxious"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "uses a given rule to sort notifications"
+  },
+  "know": {
+   "claim": "explain",
+   "does": "knows what settings do and what the evidence shows"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "makes a plan for a day, with exceptions"
+  },
+  "measure": {
+   "claim": "transfer",
+   "does": "tests a claim about notifications on numbers"
+  }
+ },
+ "errors": {
+  "bundles-what-cannot-wait": {
+   "looks": "puts off something with a clock on it",
+   "suggests": "it looks small",
+   "next": "ask: when does it become useless?"
+  },
+  "silences-people": {
+   "looks": "also shuts out people who need you",
+   "suggests": "off is so quiet",
+   "next": "ask: who must be able to reach you tonight?"
+  },
+  "loud-means-urgent": {
+   "looks": "takes loud words for urgent",
+   "suggests": "they are written so",
+   "next": "ask: what happens if you see it in three hours?"
+  },
+  "all-or-nothing": {
+   "looks": "knows only on and off",
+   "suggests": "the switch looks like that",
+   "next": "look for bundle, silent, badge, hours"
+  },
+  "mixes-off-with-gone": {
+   "looks": "thinks that the message is gone when the sound is off",
+   "suggests": "one hears nothing of it",
+   "next": "ask: where does it lie now?"
+  },
+  "reads-more-than-stands-there": {
+   "looks": "makes a law of one study or one number",
+   "suggests": "numbers sound final",
+   "next": "ask: who was studied, how long, compared with what?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "use-this-rule",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "groups": {
+     "n": "at once",
+     "b": "in the bundle",
+     "o": "off"
+    },
+    "items": [
+     {
+      "t": "Your brother: “I am at the door and have no key.”",
+      "g": "n",
+      "e": {
+       "b": "bundles-what-cannot-wait",
+       "o": "silences-people"
+      }
+     },
+     {
+      "t": "Bus app: “Your line 12 leaves ten minutes early today, at 3:10.” It is 2:40.",
+      "g": "n",
+      "e": {
+       "b": "bundles-what-cannot-wait",
+       "o": "silences-people"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Weather service: “Flood warning for your town, from now on.”",
+      "g": "n",
+      "e": {
+       "b": "bundles-what-cannot-wait",
+       "o": "silences-people"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Alarm: “Take the medicine, 4 o’clock.” It is four.",
+      "g": "n",
+      "e": {
+       "b": "bundles-what-cannot-wait",
+       "o": "silences-people"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Coach at 1:00: “Practice moved to 3:00, not 5:00.”",
+      "g": "n",
+      "e": {
+       "b": "bundles-what-cannot-wait",
+       "o": "silences-people"
+      }
+     },
+     {
+      "t": "Grandfather: “Can you call me? I do not find the switch for the heating.”",
+      "g": "n",
+      "e": {
+       "b": "bundles-what-cannot-wait",
+       "o": "silences-people"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Timer: “Oven, 20 minutes are over.”",
+      "g": "n",
+      "e": {
+       "b": "bundles-what-cannot-wait",
+       "o": "silences-people"
+      }
+     },
+     {
+      "t": "Door camera: “Somebody has been ringing for one minute.”",
+      "g": "n",
+      "e": {
+       "b": "bundles-what-cannot-wait",
+       "o": "silences-people"
+      }
+     },
+     {
+      "t": "The library: “Your book is due on Friday.” Today is Monday.",
+      "g": "b",
+      "e": {
+       "n": "loud-means-urgent",
+       "o": "all-or-nothing"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A friend: “Look at this photo of the sea from last summer.”",
+      "g": "b",
+      "e": {
+       "n": "loud-means-urgent",
+       "o": "all-or-nothing"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The class group: twelve messages on who brings what on Saturday week.",
+      "g": "b",
+      "e": {
+       "n": "loud-means-urgent",
+       "o": "all-or-nothing"
+      }
+     },
+     {
+      "t": "School: “The menu for next month is online.”",
+      "g": "b",
+      "e": {
+       "n": "loud-means-urgent",
+       "o": "all-or-nothing"
+      }
+     },
+     {
+      "t": "A video channel that you follow has a new part.",
+      "g": "b",
+      "e": {
+       "n": "loud-means-urgent",
+       "o": "all-or-nothing"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The parcel: “It will come tomorrow between two and four.”",
+      "g": "b",
+      "e": {
+       "n": "loud-means-urgent",
+       "o": "all-or-nothing"
+      }
+     },
+     {
+      "t": "The bank’s app to its owner: “Your monthly statement is ready.”",
+      "g": "b",
+      "e": {
+       "n": "loud-means-urgent",
+       "o": "all-or-nothing"
+      }
+     },
+     {
+      "t": "Your aunt: “Tell me some time this week what you would like to eat on Sunday.”",
+      "g": "b",
+      "e": {
+       "n": "loud-means-urgent",
+       "o": "all-or-nothing"
+      }
+     },
+     {
+      "t": "A game: “Your village misses you! Come back NOW!”",
+      "g": "o",
+      "e": {
+       "n": "loud-means-urgent",
+       "b": "loud-means-urgent"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A shop: “LAST CHANCE! Only today: 5 percent!” The same came yesterday.",
+      "g": "o",
+      "e": {
+       "n": "loud-means-urgent",
+       "b": "loud-means-urgent"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A photo app: “It has been a while. See what others are doing.”",
+      "g": "o",
+      "e": {
+       "n": "loud-means-urgent",
+       "b": "loud-means-urgent"
+      }
+     },
+     {
+      "t": "A video app: “Jo, whom you may know, has joined.”",
+      "g": "o",
+      "e": {
+       "n": "loud-means-urgent",
+       "b": "loud-means-urgent"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A language app: “These reminders do not seem to work. We are sad.”",
+      "g": "o",
+      "e": {
+       "n": "loud-means-urgent",
+       "b": "loud-means-urgent"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A game: “Your free chest opens in 1:59 ...”",
+      "g": "o",
+      "e": {
+       "n": "loud-means-urgent",
+       "b": "loud-means-urgent"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A news app: “You will not believe what happened to this singer.”",
+      "g": "o",
+      "e": {
+       "n": "loud-means-urgent",
+       "b": "loud-means-urgent"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A music app: “Rate us! Only one minute.”",
+      "g": "o",
+      "e": {
+       "n": "loud-means-urgent",
+       "b": "loud-means-urgent"
+      }
+     },
+     {
+      "t": "A neighbor: “Your cat is stuck on our balcony. Can you come?”",
+      "g": "n",
+      "e": {
+       "b": "bundles-what-cannot-wait",
+       "o": "silences-people"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "School, at 7:10: “No classes today, stay at home.” You leave at 7:30.",
+      "g": "n",
+      "e": {
+       "b": "bundles-what-cannot-wait",
+       "o": "silences-people"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "A cousin: “How was your trip? Tell me when you have time.”",
+      "g": "b",
+      "e": {
+       "n": "loud-means-urgent",
+       "o": "all-or-nothing"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "The dentist: “Your visit is in nine days.”",
+      "g": "b",
+      "e": {
+       "n": "loud-means-urgent",
+       "o": "all-or-nothing"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "A quiz app: “Your friends are ahead of you! Play now!”",
+      "g": "o",
+      "e": {
+       "n": "loud-means-urgent",
+       "b": "loud-means-urgent"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "A video app: “We picked 12 new clips for you.”",
+      "g": "o",
+      "e": {
+       "n": "loud-means-urgent",
+       "b": "loud-means-urgent"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "settings-and-evidence",
+   "can": "know",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "study",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You set a chat to “silent”.",
+      "a": "they arrive, without a sound",
+      "no": {
+       "they are not sent to you any longer": "mixes-off-with-gone",
+       "they go back to the sender": "mixes-off-with-gone"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You switch off all notifications of an app.",
+      "a": "everything is there when you open it",
+      "no": {
+       "new messages are deleted after a day": "mixes-off-with-gone",
+       "your account is closed": "mixes-off-with-gone"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Do Not Disturb on an Android phone. Repeat callers are allowed.",
+      "a": "who calls again within 15 minutes",
+      "no": {
+       "who called often last year": "all-or-nothing",
+       "nobody, Do Not Disturb is absolute": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Do Not Disturb is on at night. You need the alarm at six.",
+      "a": "whether alarms are an exception",
+      "no": {
+       "whether the phone lies with its face down": "all-or-nothing",
+       "nothing, an alarm always rings": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Your mother is on night duty and may need you.",
+      "a": "quiet, with her as an exception",
+      "no": {
+       "quiet for all, she will manage": "silences-people",
+       "everything on, so that nothing is missed": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A red dot with a 7 stands on an app. There is no sound.",
+      "a": "a badge; it can be switched off",
+      "no": {
+       "a virus; it must be scanned": "reads-more-than-stands-there",
+       "an alarm; it belongs to the phone": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In a study, 237 people got their notifications in different ways for two weeks: as usual, in bundles, or not at all.",
+      "a": "three bundles a day",
+      "no": {
+       "none at all": "all-or-nothing",
+       "as usual, since one misses nothing": "reads-more-than-stands-there"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In the same study some people got no notifications at all.",
+      "a": "more worry about missing something",
+      "no": {
+       "the best mood of all groups": "reads-more-than-stands-there",
+       "that nothing at all had changed for them": "reads-more-than-stands-there"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The study with 237 people lasted two weeks.",
+      "a": "what helps you, over a year",
+      "no": {
+       "whether there were 237 people": "reads-more-than-stands-there",
+       "whether bundles were tried": "reads-more-than-stands-there"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A page says: “Science has proved: after each message you need 23 minutes to think again.”",
+      "a": "who was studied, and at what work",
+      "no": {
+       "nothing, a number is a proof": "reads-more-than-stands-there",
+       "whether 23 is an odd number": "reads-more-than-stands-there"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You count: 90 notifications a day, and 6 of them from people who needed you.",
+      "a": "one in fifteen",
+      "no": {
+       "one in six": "reads-more-than-stands-there",
+       "six in ten": "reads-more-than-stands-there"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Each notification takes four seconds to read, 90 a day. “That is only six minutes”, says a friend.",
+      "a": "finding back into what you were doing",
+      "no": {
+       "the seconds in a minute": "reads-more-than-stands-there",
+       "nothing, the sum is complete as it stands": "reads-more-than-stands-there"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A new app asks: “Allow notifications?” You do not know yet.",
+      "a": "both",
+      "no": {
+       "only yes": "all-or-nothing",
+       "neither, one is asked only once": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The bundle comes at eight, one and six. A message at 1:05 says: “Meet at three?”",
+      "a": "a way for people to reach you faster",
+      "no": {
+       "a fourth bundle at 1:06": "bundles-what-cannot-wait",
+       "no change, friends should plan their days better": "silences-people"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A chat group of 40 people writes all day. Twice a week something concerns you.",
+      "a": "only when your name is mentioned",
+      "no": {
+       "loud for each message, since it may concern you": "all-or-nothing",
+       "leave the group without a word": "silences-people"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Your phone lies on the desk without a sound. You still pick it up every few minutes.",
+      "a": "the habit",
+      "no": {
+       "the battery": "all-or-nothing",
+       "the volume": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A shop writes: “Only 2 left!” each day for a month.",
+      "a": "the words are made to hurry you",
+      "no": {
+       "the shop is very small and nearly sold out": "loud-means-urgent",
+       "one should buy quickly": "loud-means-urgent"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Why do many apps want to be allowed to send notifications?",
+      "a": "some serve you, some want you back in the app",
+      "no": {
+       "all of them want to harm you and your friends": "reads-more-than-stands-there",
+       "they must by law": "loud-means-urgent"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The phone puts official emergency alerts through, even in Do Not Disturb.",
+      "a": "no, they are for danger near you",
+      "no": {
+       "yes, quiet is quiet": "all-or-nothing",
+       "yes, they are advertisements": "loud-means-urgent"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You use a school laptop: a window at the edge shows each new mail during a talk.",
+      "a": "quiet mode before the talk",
+      "no": {
+       "cover the screen with paper": "all-or-nothing",
+       "ask everybody to send no mail that day": "silences-people"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You have no phone. Your friends share one tablet with you.",
+      "a": "those of each account that is logged in",
+      "no": {
+       "only your own, since it knows who holds it": "reads-more-than-stands-there",
+       "none, tablets are silent": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "On the lock screen stands: “Doctor: your result is ...”",
+      "a": "show no content while locked",
+      "no": {
+       "a louder ring": "loud-means-urgent",
+       "a longer screen time": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "After a week with the new plan you missed one thing: a changed practice.",
+      "a": "let the coach through, keep the rest",
+      "no": {
+       "switch everything on again, for good": "all-or-nothing",
+       "drop the practice": "silences-people"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two friends compare: Ali wants each football result at once, Bea wants none.",
+      "a": "each for themselves",
+      "no": {
+       "Bea, off is always better": "all-or-nothing",
+       "Ali, results have a clock": "loud-means-urgent"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-plan-for-one-day",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "Noor, 14: school until three, violin at five, a small brother who comes home alone at one; bus app, class group, two games, a shop, family chat",
+      "t": "the brother can reach Noor at school only as the school allows: ask the parents for a second person"
+     },
+     {
+      "d": "Timo, 13: ill in bed, bored, friends in a game chat, a grandmother who calls in the afternoon; medicine at eight and at four",
+      "t": "the medicine alarm must break through any quiet; friends may be welcome today"
+     },
+     {
+      "d": "Ayo, 15: exam on Friday, football team, a phone that is also the alarm clock; three chat groups, news, videos",
+      "t": "the alarm is an exception; the team’s group perhaps only with a mention of the name"
+     },
+     {
+      "d": "a grandfather with a new phone: 60 notifications a day, he reads each; he waits for calls from the clinic",
+      "t": "an unknown number can be the clinic: so do not shut out unknown callers this week"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "this person: {d}",
+   "ask": "make three columns: at once, bundle, off; put each source into one | choose the hours of the bundles, three at most | write the exceptions: who and what always gets through? | think of the worst thing that could be missed: does your plan let it through? | a catch: {t} | what must the person tell others, so that nobody waits in vain? | write one sentence that asks the person whether the plan suits them",
+   "watch": [
+    {
+     "see": "everything goes to off",
+     "means": "quiet, and somebody waits outside the door",
+     "next": "who must get through?"
+    },
+    {
+     "see": "everything goes to at once",
+     "means": "nothing has changed then",
+     "next": "take one source: what would happen in three hours?"
+    },
+    {
+     "see": "plans for the person without asking",
+     "means": "their day, their choice",
+     "next": "write two questions for them"
+    },
+    {
+     "see": "asks what the school allows",
+     "means": "good: its rules come first",
+     "next": "add them as a line in the plan"
+    }
+   ],
+   "safety": "emergency alerts and medicine alarms stay on in every plan"
+  },
+  {
+   "id": "is-it-true-for-me",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "an interruption costs only the seconds it takes",
+      "w": "copy a page of text, ten minutes; in one round a partner or a timer interrupts five times with a question; count the lines and the slips"
+     },
+     {
+      "c": "I notice each time I pick up a phone",
+      "w": "write a guess in the morning; make a mark each time; or let somebody count for an hour"
+     },
+     {
+      "c": "most of my notifications come from people",
+      "w": "write down the next 20: person or app? no phone: count 20 on the phone of somebody who agrees, without reading them"
+     },
+     {
+      "c": "music with words does not disturb me when I read",
+      "w": "two texts of the same length, one with and one without; five questions about each, made by a partner"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a clock",
+   "setup": "claim: “{c}”",
+   "ask": "write first: true, partly true, or false for me? | plan a small test; one way: {w} | what must stay the same in both rounds? what comes first, and does this make a difference? | do it and write the numbers down | what do they show, what not? one person, one day | what would you change in your notifications because of it, if anything? | how would you test it with a whole class?",
+   "watch": [
+    {
+     "see": "only looks for what fits the guess",
+     "means": "we all do",
+     "next": "write before the test which number would show you wrong"
+    },
+    {
+     "see": "the second round is better",
+     "means": "perhaps practice",
+     "next": "do a third round in the first way"
+    },
+    {
+     "see": "makes a law of it",
+     "means": "one test with one person",
+     "next": "say: for me, today, with this task"
+    },
+    {
+     "see": "finds no difference",
+     "means": "a result too",
+     "next": "was the task hard enough?"
+    }
+   ],
+   "safety": "nobody reads another person’s messages"
+  }
+ ],
+ "left_out": {
+  "time on screens": "other topics",
+  "how to write in chats": "instant-messaging-and-chat-etiquette"
+ },
+ "jobs": {
+  "counterexample": "settings-and-evidence: off made some more anxious",
+  "find the error": "a-plan-for-one-day: the catch",
+  "new use": "is-it-true-for-me",
+  "produce": "a-plan-for-one-day"
+ },
+ "sources": [
+  "https://scholars.duke.edu/publication/1402953",
+  "https://support.google.com/android/answer/9069335",
+  "https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx"
+ ],
+ "lines": {
+  "rule": "the rule: at once = a person needs you within three hours, or a clock runs; bundle = useful, but it can wait; off = it only wants you to open an app. what does this rule say?",
+  "rule.n": "a person needs you soon, or it is useless in three hours",
+  "rule.b": "useful, and as good in three hours",
+  "rule.o": "nobody needs you; it wants you to open the app",
+  "rule.w2": "at six it is useless",
+  "rule.w3": "a clock runs; such warnings stay on",
+  "rule.w4": "a clock runs",
+  "rule.w6": "a person needs you soon",
+  "rule.w9": "useful, and there are four days",
+  "rule.w10": "nice, and as nice tonight",
+  "rule.w13": "you want it, but it does not run away",
+  "rule.w17": "the village is a program",
+  "rule.w18": "last chance each day",
+  "rule.w20": "it does not come from Jo",
+  "rule.w21": "an app has no feelings; it wants to be opened",
+  "rule.w22": "the clock was invented by the game; nothing in your life hangs on it",
+  "rule.w23": "it hides what it is about, so that you open it",
+  "study.i1": "where do its messages go?",
+  "study.i1.why": "you see them when you look",
+  "study.i2": "what happens inside the app?",
+  "study.i2.why": "only the call to come is gone",
+  "study.i3": "who gets through?",
+  "study.i3.why": "so stands it in Google’s help; good for emergencies",
+  "study.i4": "what do you check before?",
+  "study.i4.why": "mostly they are, but it is a setting; try it once",
+  "study.i5": "what fits better than leaving everything on?",
+  "study.i5.why": "the exceptions make the quiet possible",
+  "study.i6": "what is it called, and can it go?",
+  "study.i6.why": "sound, banner and badge are separate switches in most systems",
+  "study.i7": "which group reported better attention and mood?",
+  "study.i7.why": "Fitz and others, 2019",
+  "study.i8": "what did they report?",
+  "study.i8.why": "off is not always calmer; so the bundle is worth a try",
+  "study.i9": "what can it not tell you?",
+  "study.i9.why": "an average of others for a short time: a reason to try, no proof for you",
+  "study.i10": "what would you ask?",
+  "study.i10.why": "Researchers followed 36 office workers for three days and took an average, not every message.",
+  "study.i11": "what part is that?",
+  "study.i11.why": "90 divided by 6 is 15",
+  "study.i12": "what does this sum leave out?",
+  "study.i12.why": "how long that takes differs by person and task; measure it for yourself",
+  "study.i13": "which answer is easy to change later?",
+  "study.i13.why": "the settings keep the switch; no is a calm beginning",
+  "study.i14": "what does the plan need?",
+  "study.i14.why": "for instance: people come at once, apps in the bundle; or tell friends to call when it is urgent",
+  "study.i15": "which setting may fit?",
+  "study.i15.why": "many chat apps offer it, often under Mentions",
+  "study.i16": "what do the settings not reach?",
+  "study.i16.why": "try another place for the phone, or a fixed time for looking",
+  "study.i17": "what do you conclude?",
+  "study.i17.why": "the same last chance each day is not the last",
+  "study.i18": "what is a fair answer?",
+  "study.i18.why": "the alarm and the bus app serve you; for many others your time is their income",
+  "study.i19": "is it a good idea to switch them off?",
+  "study.i19.why": "they are rare; keep them",
+  "study.i20": "what can be done without touching the school’s settings?",
+  "study.i20.why": "most systems have one: Do Not Disturb or Focus; some switch it on by themselves while a screen is shared",
+  "study.i21": "whose notifications does it show?",
+  "study.i21.why": "others can read previews on the lock screen; one can hide the text",
+  "study.i22": "which setting helps?",
+  "study.i22.why": "then it says only: one new message",
+  "study.i23": "what is a good next step?",
+  "study.i23.why": "one miss, one change",
+  "study.i24": "who is right?",
+  "study.i24.why": "the rule is a tool; what matters to you, you decide",
+  "rule.x1": "A person needs you now.",
+  "rule.x2": "After 7:30 it would be too late.",
+  "rule.x3": "A person asks, but not for an answer within three hours.",
+  "rule.x4": "It is useful, and nine days are left.",
+  "rule.x5": "The app uses your friends to bring you back.",
+  "rule.x6": "Nobody needs you, and the clips are there whenever you look."
+ }
+}

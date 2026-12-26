@@ -1,0 +1,792 @@
+{
+ "topic": "digital-accessibility-tools",
+ "learner": "self",
+ "understand": {
+  "tools": "people use the same page in different ways: by ear, in braille, with keys, by voice, enlarged",
+  "code": "a screen reader reads what is written in the page: text, headings, labels, the text for a picture; not what one sees",
+  "maker": "the tool can only give what the maker has put in: so three repairs count: words for pictures, words for sound, a real structure",
+  "habit": "people who use a tool daily are fast with it; a beginner’s first try does not show what it is like",
+  "ask": "needs differ: ask the person, and do not guess"
+ },
+ "can": {
+  "repair": {
+   "claim": "recognize",
+   "does": "finds which repair a page needs"
+  },
+  "how": {
+   "claim": "explain",
+   "does": "says how the tools work and what hinders them"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "writes captions, alternative text and a structure"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "plans with users instead of for them"
+  }
+ },
+ "errors": {
+  "mixes-the-repairs": {
+   "looks": "mixes up which repair helps",
+   "suggests": "all of them are called accessible",
+   "next": "ask: what does the person not get: picture, sound, or the way through?"
+  },
+  "thinks-the-tool-sees": {
+   "looks": "thinks that a screen reader looks at the picture",
+   "suggests": "people do",
+   "next": "ask: what is written in the page about it?"
+  },
+  "one-tool-for-all": {
+   "looks": "takes one tool for the solution for all",
+   "suggests": "one has heard of it first",
+   "next": "ask: which way in does this person use?"
+  },
+  "automatic-is-enough": {
+   "looks": "trusts what was made automatically",
+   "suggests": "most of it is right",
+   "next": "look for the word that turns the meaning round"
+  },
+  "pity-instead-of-asking": {
+   "looks": "decides for the person",
+   "suggests": "well meant",
+   "next": "ask: what does the person say?"
+  },
+  "only-for-few": {
+   "looks": "thinks that this concerns hardly anybody",
+   "suggests": "one does not see it",
+   "next": "think of a broken arm, bright sun, a loud train"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-repair-does-it-need",
+   "can": "repair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "repair",
+    "groups": {
+     "t": "words for a picture",
+     "c": "words for sound",
+     "s": "a real structure"
+    },
+    "items": [
+     {
+      "t": "A blind reader hears of the map only: “image”.",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The timetable is a photo of a sheet of paper. The screen reader says nothing about the times.",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A chart shows in color which team won. The text says: “See the chart.”",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A button is only a picture of a house, and the picture has no text. The screen reader says: “button”.",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A recipe shows step 4 only as a picture.",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      }
+     },
+     {
+      "t": "The invitation is one large picture with nice letters.",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Which of these birds is it?” Four photos, named img1 to img4.",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A cartoon in the school paper; the joke is in the drawing.",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      }
+     },
+     {
+      "t": "A deaf pupil sees the teacher’s video: lips move, no words appear.",
+      "g": "c",
+      "e": {
+       "t": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      }
+     },
+     {
+      "t": "An interview as a sound file, 20 minutes, without a line of text.",
+      "g": "c",
+      "e": {
+       "t": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "In a film the door creaks behind the hero. The written words leave it out.",
+      "g": "c",
+      "e": {
+       "t": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The automatic words say: “You can touch it.” The speaker said: “You can’t touch it.”",
+      "g": "c",
+      "e": {
+       "t": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A video explains by voice what to do in case of fire.",
+      "g": "c",
+      "e": {
+       "t": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      }
+     },
+     {
+      "t": "The podcast of the class can only be heard.",
+      "g": "c",
+      "e": {
+       "t": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      }
+     },
+     {
+      "t": "Two people talk in a video; the words below do not say who is speaking.",
+      "g": "c",
+      "e": {
+       "t": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A language course: “Repeat what you hear.” No text anywhere.",
+      "g": "c",
+      "e": {
+       "t": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      }
+     },
+     {
+      "t": "A form: the boxes have no names; the screen reader says: “edit, edit, edit”.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-repairs",
+       "c": "mixes-the-repairs"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "With the Tab key you get into the menu, and never out again.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-repairs",
+       "c": "mixes-the-repairs"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A page of 3,000 words, headings only in bold type. Jumping from heading to heading finds nothing.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-repairs",
+       "c": "mixes-the-repairs"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Someone who uses a switch instead of a mouse cannot reach the button: it answers only to a mouse.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-repairs",
+       "c": "mixes-the-repairs"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The list of links reads: “here, here, here, here”.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-repairs",
+       "c": "mixes-the-repairs"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The tool reads the columns across: half a sentence from the left one, half from the right one.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-repairs",
+       "c": "mixes-the-repairs"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "By voice somebody says “click Send”, but nothing happens: the button has another name in the page.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-repairs",
+       "c": "mixes-the-repairs"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A table was built with spaces. The tool reads: “Monday three Tuesday five swim run”.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-repairs",
+       "c": "mixes-the-repairs"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A joke in the class blog is written inside a picture. The screen reader says only: “image”.",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "The weather page shows a drawn cloud with drops, and no word.",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "The head of the school speaks live over the internet. There is only sound.",
+      "g": "c",
+      "e": {
+       "t": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "In a quiz video the answers are only spoken, never shown.",
+      "g": "c",
+      "e": {
+       "t": "mixes-the-repairs",
+       "s": "mixes-the-repairs"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "A small window opens over the page. The Tab key never reaches its Close button.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-repairs",
+       "c": "mixes-the-repairs"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "A long page has headings, but their levels jump about: 1, 4, 2, 5.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-repairs",
+       "c": "mixes-the-repairs"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-the-tool-works",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tool",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A picture has the alternative text “photo”.",
+      "a": "that there is a photo, not of what",
+      "no": {
+       "what the photo shows, in a few words": "thinks-the-tool-sees",
+       "nothing, not even that it is there": "thinks-the-tool-sees"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A curly line decorates the page. It carries no meaning.",
+      "a": "an empty one: the tool skips it",
+      "no": {
+       "“blue curly line, 3 cm, drawn by a computer”": "thinks-the-tool-sees",
+       "“please ignore this”": "thinks-the-tool-sees"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Kira is blind. She opens a long page and wants the opening hours.",
+      "a": "she jumps from heading to heading",
+      "no": {
+       "she listens from the first word to the last each time": "one-tool-for-all",
+       "she asks the screen reader to look at the photo": "thinks-the-tool-sees"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A person who sees a little uses a magnifier: a quarter of the screen fills all of it.",
+      "a": "a message at the far edge",
+      "no": {
+       "the words in the middle of the screen": "one-tool-for-all",
+       "the sound": "mixes-the-repairs"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Omar speaks to his computer: “Open browser. Scroll down. Click Tickets.”",
+      "a": "voice control",
+      "no": {
+       "a screen reader": "mixes-the-repairs",
+       "captions": "mixes-the-repairs"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The voice access of Windows 11 is set up. The internet fails.",
+      "a": "it goes on working",
+      "no": {
+       "it stops until the internet is back": "automatic-is-enough",
+       "it changes into a screen reader": "mixes-the-repairs"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Captions and transcript of the same interview.",
+      "a": "the captions",
+      "no": {
+       "the transcript": "mixes-the-repairs",
+       "neither of the two": "mixes-the-repairs"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In some countries both kinds of words under a film are called subtitles.",
+      "a": "whether sounds and speakers are in them",
+      "no": {
+       "the color and the size of the letters used": "mixes-the-repairs",
+       "which country the film is from": "mixes-the-repairs"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Somebody tries a screen reader for five minutes and says: “It is awful to live like that.”",
+      "a": "it shows a first try, not daily use",
+      "no": {
+       "nothing, one has now felt what it is like": "pity-instead-of-asking",
+       "screen readers are only for computers": "one-tool-for-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A keyboard, a joystick for the chin, a switch for the foot: all of them move the frame from field to field.",
+      "a": "a way through by keys alone",
+      "no": {
+       "a picture of each device": "thinks-the-tool-sees",
+       "a page of its own for each": "one-tool-for-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You want to turn on a screen reader on a phone, just to try it.",
+      "a": "how it is turned off",
+      "no": {
+       "how it was made": "one-tool-for-all",
+       "how much it costs": "only-for-few"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "High contrast: white letters on black.",
+      "a": "for some; others read worse with it",
+      "no": {
+       "for all people who see badly, without exception": "one-tool-for-all",
+       "for nobody, black is sad": "only-for-few"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A broken wrist, bright sun on the screen, a sleeping baby in the room.",
+      "a": "for a while one needs another way in",
+      "no": {
+       "none of them has anything to do with accessibility": "only-for-few",
+       "they need a doctor’s note for the settings": "only-for-few"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The automatic captions: “The dose is fifteen drops.” Said was: “fifty”.",
+      "a": "one wrong word turns the meaning",
+      "no": {
+       "numbers are never spoken in films": "automatic-is-enough",
+       "it is a trifle, the rest was right": "automatic-is-enough"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A braille display shows a line of dots that one feels.",
+      "a": "from the screen reader",
+      "no": {
+       "from a camera above the screen": "thinks-the-tool-sees",
+       "from the printer": "mixes-the-repairs"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A page plays music as soon as it opens.",
+      "a": "who listens to a screen reader",
+      "no": {
+       "who has the sound of the device turned off": "mixes-the-repairs",
+       "who reads captions": "mixes-the-repairs"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Fill in the red boxes.”",
+      "a": "a second sign, such as a word or a star",
+      "no": {
+       "a brighter red with a thicker line round each box": "mixes-the-repairs",
+       "more red boxes": "mixes-the-repairs"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Text to speech and screen reader both speak.",
+      "a": "lead through buttons, menus and headings",
+      "no": {
+       "see the photos": "thinks-the-tool-sees",
+       "translate each language of the world": "one-tool-for-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A classmate who has a hard time reading uses text to speech. Somebody says: “That is cheating.”",
+      "a": "it is a way to the text; the thinking stays",
+      "no": {
+       "true, reading means looking": "only-for-few",
+       "true, but teachers allow it out of pity for him": "pity-instead-of-asking"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You see a person with a white cane before a ticket machine.",
+      "a": "ask whether you can help, and how",
+      "no": {
+       "take the person by the arm": "pity-instead-of-asking",
+       "press the buttons for the person, that is quicker": "pity-instead-of-asking"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On a poster a square code leads to a video. The poster itself says nothing more.",
+      "a": "who sees little, or has no phone",
+      "no": {
+       "only those who are in a hurry": "only-for-few",
+       "nobody, all have phones": "only-for-few"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A game wants ten quick taps with two fingers.",
+      "a": "let one long press count instead",
+      "no": {
+       "make the player practice more": "pity-instead-of-asking",
+       "turn on the captions": "mixes-the-repairs"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A page has perfect alternative texts, but nothing can be reached by keys.",
+      "a": "for some people yes, for others no",
+      "no": {
+       "yes, one repair is enough": "one-tool-for-all",
+       "no, for nobody at all": "one-tool-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A test program says: “0 faults.” A blind user says: “I cannot buy the ticket.”",
+      "a": "the user",
+      "no": {
+       "the program, it is neutral": "automatic-is-enough",
+       "neither, more programs are needed": "automatic-is-enough"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-these-captions",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a woman in the kitchen; behind her a kettle begins to whistle. she says: “I can’t come now.” from the hall a boy calls: “Then I’ll go alone!” a door slams",
+      "w": "“I can come now then I’ll go alone”",
+      "x": "can’t; two speakers; the kettle; the door"
+     },
+     {
+      "s": "a teacher at a table with a glass. she says quietly: “Don’t mix the two.” it fizzes. she laughs: “Too late.”",
+      "w": "“Mix the two Two late”",
+      "x": "the not; too, not two; it fizzes; quietly; she laughs"
+     },
+     {
+      "s": "a sports field, noise of a crowd. a reporter: “Fifteen seconds to go!” a whistle. silence. then cheering",
+      "w": "“Fifty seconds to go”",
+      "x": "the number; the whistle; the silence; the cheering"
+     },
+     {
+      "s": "two brothers in the dark. one whispers: “Did you hear that?” steps come nearer. the other: “It’s only the cat.” a deep growl",
+      "w": "“Did you hear that It’s only the cat”",
+      "x": "who speaks; whispering; the steps; the growl"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the scene: {s} | the automatic captions: {w}",
+   "ask": "read only the captions: what would somebody think who does not hear? | mark what is wrong and what is missing | write new captions: short lines, who speaks, sounds in square brackets, such as [door slams] | compare with: {x} | which sounds did you leave out, and why? | in a second task write an alternative text of 25 words at most for the first moment of the scene as a photo | test: somebody who does not know the scene reads your captions and tells the story",
+   "watch": [
+    {
+     "see": "writes down each noise",
+     "means": "then nobody can read so fast",
+     "next": "which sound changes the story?"
+    },
+    {
+     "see": "mends only the words",
+     "means": "the whistle is the turning point",
+     "next": "what does the hearing person know that the reader does not?"
+    },
+    {
+     "see": "tells what will come: [the cat turns out to be a dog]",
+     "means": "the caption says what one hears, not what it means",
+     "next": "write only the sound"
+    },
+    {
+     "see": "works by phone with a real video",
+     "means": "fine, if the video is your own",
+     "next": "read the automatic captions through first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ask-do-not-guess",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a quiz evening at school; Jonas is deaf and signs and reads; Ella uses a wheelchair and is the best at history",
+      "q": "the questions in writing too; does he want an interpreter? is the stage on one level? put them in one team only if they want it"
+     },
+     {
+      "p": "a website for the youth club; one member is blind, two read with effort, many have only a phone",
+      "q": "headings, real text, short sentences, alternative texts; let the three try it before it opens"
+     },
+     {
+      "p": "a film night; a girl who gets migraine from flicker, a grandfather who hears badly, a boy who cannot sit still for long",
+      "q": "captions on for all; say beforehand where it flickers; a door that may be used; the light not quite off"
+     },
+     {
+      "p": "an online meeting of a group; one person speaks slowly with a talker, a device that speaks what one types",
+      "q": "send the points the day before; wait; do not finish the sentence for the person"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the plan: {p}",
+   "ask": "write your first idea for each person | then turn each idea into a question to the person: what do you need, what do you use, what has gone wrong elsewhere? | mark what you have only assumed | some points: {q} | which change helps others in the room as well? | whom would you ask to test it, and what would you do if they say that it does not work? | write one sentence that asks and does not pity",
+   "watch": [
+    {
+     "see": "decides everything for the four",
+     "means": "well meant, and perhaps quite wrong",
+     "next": "which of these does the person know better?"
+    },
+    {
+     "see": "asks: what is wrong with you?",
+     "means": "it hurts, and does not help the plan",
+     "next": "ask: what do you need so that it goes well?"
+    },
+    {
+     "see": "finds that captions help half the room",
+     "means": "right: many repairs do",
+     "next": "who else gains, and by what?"
+    },
+    {
+     "see": "knows somebody and speaks from experience",
+     "means": "good; and no two people are alike",
+     "next": "ask this one as well"
+    }
+   ],
+   "safety": "made-up people; do not write about a real person’s disability without their yes"
+  }
+ ],
+ "left_out": {
+  "which feature helps whom": "digital-accessibility-basics (younger page)",
+  "a first try with a screen reader": "digital-accessibility-basics: a-page-by-ear"
+ },
+ "jobs": {
+  "counterexample": "how-the-tool-works: high contrast is not good for all",
+  "find the error": "mend-these-captions",
+  "new use": "ask-do-not-guess",
+  "produce": "mend-these-captions"
+ },
+ "sources": [
+  "https://www.w3.org/WAI/media/av/captions/",
+  "https://www.w3.org/WAI/people-use-web/tools-techniques/",
+  "https://webaim.org/techniques/screenreader/",
+  "https://webaim.org/techniques/alttext/",
+  "https://webaim.org/projects/screenreadersurvey10/",
+  "https://support.microsoft.com/en-us/topic/set-up-voice-access-4dcd23ee-f1b9-4fd1-bacc-862ab611f55d"
+ ],
+ "lines": {
+  "repair": "which repair does this page need?",
+  "repair.t": "something is only to be seen; it needs an alternative text",
+  "repair.c": "something is only to be heard; it needs captions or a transcript",
+  "repair.s": "headings, labels, order or keys are missing; the tool finds no way through",
+  "repair.w1": "the map has no text of its own",
+  "repair.w2": "for the tool a photo holds no words",
+  "repair.w3": "the result must stand in words too",
+  "repair.w4": "the drawing needs the word: Home",
+  "repair.w6": "date and place must be there as text",
+  "repair.w7": "the names tell nothing; the texts should describe, and not give the answer away",
+  "repair.w10": "a transcript: all that is said, in writing",
+  "repair.w11": "sounds that matter belong in the captions",
+  "repair.w12": "they must be read through and mended",
+  "repair.w15": "names or dashes help",
+  "repair.w17": "each box needs a label",
+  "repair.w18": "keys must lead in and out",
+  "repair.w19": "bold is a look; the heading must be marked as one",
+  "repair.w20": "all must work by keys",
+  "repair.w21": "a link needs a name that stands alone",
+  "repair.w22": "the order in the page is wrong",
+  "repair.w23": "the name that one sees should be the one that is stored",
+  "repair.w24": "a real table has rows and headings",
+  "tool.i1": "what does a listener learn?",
+  "tool.i1.why": "write what matters for this page",
+  "tool.i2": "which alternative text fits?",
+  "tool.i2.why": "WebAIM, a group for accessible pages, advises just that for decoration",
+  "tool.i3": "how does she most likely find them?",
+  "tool.i3.why": "in a survey about seven of ten screen reader users named headings as their first way on long pages",
+  "tool.i4": "what gets easily overlooked?",
+  "tool.i4.why": "so a message should appear beside what one is doing",
+  "tool.i5": "what is the tool called?",
+  "tool.i5.why": "one speaks, the other listens; Windows 11 calls it voice access, Apple voice control",
+  "tool.i6": "what does Microsoft’s help say?",
+  "tool.i6.why": "the speech is recognized on the device itself",
+  "tool.i7": "which one runs along with the picture?",
+  "tool.i7.why": "a transcript is one text that can be read, searched and turned into braille",
+  "tool.i8": "what must you look at, then?",
+  "tool.i8.why": "for somebody who does not hear, [doorbell] counts; the name of the kind does not",
+  "tool.i9": "what is wrong with the conclusion?",
+  "tool.i9.why": "practiced users listen at a speed that beginners cannot follow; ask one of them",
+  "tool.i10": "what must a page have for all of them?",
+  "tool.i10.why": "one repair serves many tools",
+  "tool.i11": "what must you know first?",
+  "tool.i11.why": "the touches work differently then: a tap only reads, a double tap opens; ask the owner of the phone",
+  "tool.i12": "for whom is it good?",
+  "tool.i12.why": "people with the same eye disease may want opposite things: let them choose",
+  "tool.i13": "what do the three have in common?",
+  "tool.i13.why": "the settings are open to all; those who need them every day depend on them",
+  "tool.i14": "why is that not a trifle?",
+  "tool.i14.why": "automatic captions are a first draft",
+  "tool.i15": "where does its text come from?",
+  "tool.i15.why": "the same text can be spoken or felt",
+  "tool.i16": "whom does it hinder most?",
+  "tool.i16.why": "two voices at once; and all who sit in a quiet room",
+  "tool.i17": "what is missing for somebody who cannot tell red from green?",
+  "tool.i17.why": "and a screen reader says nothing of the color either",
+  "tool.i18": "what can the screen reader do besides?",
+  "tool.i18.why": "text to speech reads a text aloud, good also for people who read with effort",
+  "tool.i19": "what is a fair answer?",
+  "tool.i19.why": "glasses help one to read as well",
+  "tool.i20": "what is the best first step?",
+  "tool.i20.why": "the person knows best what is needed, perhaps nothing",
+  "tool.i21": "who is left out?",
+  "tool.i21.why": "write the main thing in large words too",
+  "tool.i22": "what can a setting do for a player whose hand trembles?",
+  "tool.i22.why": "phones and some games have such settings for touch",
+  "tool.i23": "is it accessible?",
+  "tool.i23.why": "each repair opens another door",
+  "tool.i24": "whom do you believe about the ticket?",
+  "tool.i24.why": "a program finds a missing text, not a senseless one; people must try it out",
+  "repair.x1": "Words inside a picture are part of the picture, so write them out as text.",
+  "repair.x2": "The drawing needs the word “rain.”",
+  "repair.x3": "What is said needs live captions, or a transcript afterwards.",
+  "repair.x4": "The answers must stand in writing too.",
+  "repair.x5": "The keys must lead into the small window and out again.",
+  "repair.x6": "The levels should show which part belongs under which."
+ }
+}

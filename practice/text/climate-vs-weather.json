@@ -1,0 +1,204 @@
+{
+ "title": "Climate and weather",
+ "intro": "You are learning the difference between weather, the air at one time, and climate. Climate is the pattern of weather over many years.",
+ "errors": {
+  "takes-a-day-for-the-pattern": {
+   "means": "You may be taking one day or one storm for the climate, since a strong day is easy to remember.",
+   "next": "Ask how many years the sentence covers."
+  },
+  "takes-the-pattern-for-a-day": {
+   "means": "You may be reading a climate sentence as a promise about one day.",
+   "next": "Ask which day it names."
+  },
+  "takes-the-usual-for-a-change": {
+   "means": "You may be seeing a change where only the usual pattern is told.",
+   "next": "Ask whether two long spans of time are compared."
+  },
+  "overlooks-the-change": {
+   "means": "Two long spans may be compared here, and one of them may have slipped past.",
+   "next": "Look for a “then” and a “now.”"
+  },
+  "says-more-than-the-data": {
+   "means": "The answer says more than the numbers show.",
+   "next": "Ask what exactly was measured, and for how long."
+  },
+  "slips-in-the-numbers": {
+   "means": "A sum has slipped, perhaps by adding without dividing.",
+   "next": "Write the sum, then divide by how many numbers there are."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "weather-climate-or-change": {
+   "title": "Weather, climate or change?",
+   "about": "This checks that you can tell weather, climate and a change of climate apart."
+  },
+  "what-can-you-conclude": {
+   "title": "What can you conclude?",
+   "about": "This checks that you can say what one day, one year and thirty years can show."
+  },
+  "the-shifted-die": {
+   "title": "The shifted die",
+   "materials": "one die, paper and pencil",
+   "setup": "Each roll is one summer: 1 is very cool, 6 is very hot.",
+   "say": "1. Roll 30 times and note each number. That is the old climate.\n2. Find the average. A fair die gives about 3.5 in the long run.\n3. New rule: {r}. Roll 30 more and average. Expect about {m} in the long run.\n4. Draw both sets as dots, one above the other.\n5. After how many rolls could you see the change?\n6. The model shows that {s}. Real climates shift slowly.",
+   "watch": [
+    {
+     "see": "If your averages are not 3.5 and {m}:",
+     "means": "Chance does that, since 30 rolls are few.",
+     "next": "Put your numbers together with somebody else's."
+    },
+    {
+     "see": "If you say that a 2 came, so nothing has changed:",
+     "means": "One roll has taken over.",
+     "next": "Count how often each number comes instead."
+    },
+    {
+     "see": "If the two sets look alike:",
+     "means": "It takes more rolls to see the change.",
+     "next": "Add 30 rolls to each and look again."
+    },
+    {
+     "see": "When you can say why climate uses 30 years and not 3:",
+     "means": "You have carried the idea from dice to climate.",
+     "next": "Explain it in two sentences to somebody."
+    }
+   ],
+   "values": {
+    "a 1 counts as a 6": "a 1 counts as a 6",
+    "a 1 counts as a 3 and a 2 counts as a 6": "a 1 counts as a 3 and a 2 counts as a 6",
+    "sixes come twice as often as before": "sixes come twice as often as before",
+    "ones and twos never come; threes and sixes come twice as often": "ones and twos never come, while threes and sixes come twice as often",
+    "ones come twice as often, sixes never: a shift to the cold side": "ones come twice as often and sixes never, a shift to the cold side"
+   }
+  },
+  "answer-fairly": {
+   "title": "Answer fairly",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{c}”",
+   "say": "1. Write what is true in it. A start: {t}.\n2. Which question does it mix up: one day or many years, one place or the Earth?\n3. Use the facts:\n{f}\n4. Answer in three or four sentences: first what is true, then what is missing.\n5. Underline words that claim too much, such as “always” or “proves.”\n6. Read it aloud. Would you keep listening?",
+   "watch": [
+    {
+     "see": "If you begin with “wrong!”:",
+     "means": "The other person stops listening.",
+     "next": "Begin with the true part."
+    },
+    {
+     "see": "If you prove warming with one hot day:",
+     "means": "That is the same slip in the other direction.",
+     "next": "Take a long row of years."
+    },
+    {
+     "see": "If you say what people should do about it:",
+     "means": "You have left the question of facts.",
+     "next": "Mark that sentence, “This is what I value.”"
+    },
+    {
+     "see": "If the topic makes you sad or afraid:",
+     "means": "You are not alone with that feeling.",
+     "next": "Talk about it with someone you trust."
+    }
+   ],
+   "values": {
+    "It was freezing in Texas in February. So much for warming.": "It was freezing in Texas in February. So much for warming.",
+    "This storm was caused by climate change, full stop.": "This storm was caused by climate change, full stop.",
+    "The climate has always changed.": "The climate has always changed.",
+    "cold spells are real and can be dangerous": "cold spells are real and can be dangerous",
+    "warmer air can hold more water, so heavy rain can get heavier": "warmer air can hold more water, so heavy rain can get heavier",
+    "right: ice ages came and went": "ice ages did come and go",
+    "storms came before too; for one storm scientists work out how much likelier or stronger it has become": "Storms came before too. For one storm, scientists work out how much likelier or stronger it has become.",
+    "those changes had causes too, and mostly took thousands of years; today the main cause is the gases people add, and it goes much faster": "Those changes had causes too, and mostly took thousands of years. Today the main cause is gases that people add, and the change is much faster.",
+    "one spell is weather; over the whole Earth all of the ten warmest years from 1880 to 2025 came after 2014": "One cold spell is weather. Over the whole Earth, all of the ten warmest years from 1880 to 2025 came after 2014."
+   }
+  }
+ },
+ "lines": {
+  "clim": "What does this sentence speak about? Tap one. Then tap the check mark.",
+  "clim.w": "It speaks of one time and one place, for hours or days.",
+  "clim.c": "It speaks of what is usual over many years.",
+  "clim.x": "It compares the pattern of one long span with another.",
+  "clim.w1": "It tells what is happening now, in one place.",
+  "clim.w2": "It tells of one day in the past, which is still weather.",
+  "clim.w3": "It tells of the next few hours.",
+  "clim.w4": "It tells of one unusual day.",
+  "clim.w5": "It tells of one morning.",
+  "clim.w6": "It tells of nine days, which is long for weather but still only days.",
+  "clim.w7": "It tells of one night, which does not make a climate.",
+  "clim.w8": "It tells of one storm, however famous.",
+  "clim.w9": "It tells of a forecast for one night.",
+  "clim.w10": "It tells of one day, even though it set a record.",
+  "clim.w11": "It tells what is usual in that place.",
+  "clim.w12": "It tells what was counted over many years.",
+  "clim.w13": "It tells what happens in most years, which is a pattern.",
+  "clim.w14": "It tells of a pattern that comes back each year.",
+  "clim.w15": "It tells what happens in the same months again and again.",
+  "clim.w16": "It tells an average over 30 years, the usual span.",
+  "clim.w17": "It tells how often something happens over many years.",
+  "clim.w18": "It tells how hot the hottest days usually get.",
+  "clim.w19": "It tells when storms happen most often over many years.",
+  "clim.w20": "It tells what is usual, not what is certain.",
+  "clim.w21": "It compares two spans of 30 years.",
+  "clim.w22": "It compares a time long ago with today.",
+  "clim.w23": "It compares how often the lake froze then and now.",
+  "clim.w24": "It says that the pattern long ago was a different one.",
+  "clim.w25": "It tells of a shift over a long time.",
+  "clim.w26": "It compares recent years with many earlier ones, all over the Earth.",
+  "clim.w27": "It compares bloom dates across many hundred years.",
+  "clim.w28": "It compares ice now with ice long ago, and ice sums up many years.",
+  "clim.w29": "It compares how often heat waves come, then and now.",
+  "clim.w30": "It tells of natural changes in the pattern over a very long time.",
+  "concl.i1": "What is wrong with that? Tap one. Then tap the check mark.",
+  "concl.i1.why": "Cold days still come in a warmer climate, only less often.",
+  "concl.i2": "What is wrong with that? Tap one. Then tap the check mark.",
+  "concl.i2.why": "One day proves neither side, though many such days over many years are another matter.",
+  "concl.i3": "What helps you most? Tap one. Then tap the check mark.",
+  "concl.i3.why": "Nobody can forecast a single day three months ahead, but July is usually hot in Cairo.",
+  "concl.i4": "What is the average? Tap one. Then tap the check mark.",
+  "concl.i4.why": "The sum is 10, and 10 divided by 5 is 2.",
+  "concl.i5": "What does the average hide? Tap one. Then tap the check mark.",
+  "concl.i5.why": "Climate is more than an average, because it also tells how far temperatures swing.",
+  "concl.i6": "What would you tell a farmer? Tap one. Then tap the check mark.",
+  "concl.i6.why": "The average is 10 and still misleads, so you must say how often.",
+  "concl.i7": "How good is a forecast for 10 days? Tap one. Then tap the check mark.",
+  "concl.i7.why": "Being right about 50 times in 100 is like a coin, so the usual climate is a better guide.",
+  "concl.i8": "What is the best reply? Tap one. Then tap the check mark.",
+  "concl.i8.why": "On which day it rains is one question, and how often it rains is another.",
+  "concl.i9": "What can you say about 6,000 rolls? Tap one. Then tap the check mark.",
+  "concl.i9.why": "Single cases are open, but large numbers have a pattern.",
+  "concl.i10": "Which step is wrong? Tap one. Then tap the check mark.",
+  "concl.i10.why": "The seasons are part of the climate, since they come back every year.",
+  "concl.i11": "Where is the gap? Tap one. Then tap the check mark.",
+  "concl.i11.why": "Old changes had their causes, and today's change can have a new one.",
+  "concl.i12": "What is the best way? Tap one. Then tap the check mark.",
+  "concl.i12.why": "The Sun, volcanoes and natural swings do not explain it, but the added greenhouse gases do.",
+  "concl.i13": "What does that speak against? Tap one. Then tap the check mark.",
+  "concl.i13.why": "Different causes leave different traces.",
+  "concl.i14": "What does the number describe? Tap one. Then tap the check mark.",
+  "concl.i14.why": "It is an average for the whole Earth, so some places warmed more and some less.",
+  "concl.i15": "What does that tell you? Tap one. Then tap the check mark.",
+  "concl.i15.why": "Single years jump up and down around the long rise.",
+  "concl.i16": "By how much did it change? Tap one. Then tap the check mark.",
+  "concl.i16.why": "The difference is 9.2 minus 8.0, which is 1.2 degrees.",
+  "concl.i17": "How can you check whether the region warmed too? Tap one. Then tap the check mark.",
+  "concl.i17.why": "Such checks were made, and land far from cities, and the sea, have warmed too.",
+  "concl.i18": "Why so long? Tap one. Then tap the check mark.",
+  "concl.i18.why": "Thirty years is an agreed span, long enough for a steady picture.",
+  "concl.i19": "What may you say for sure? Tap one. Then tap the check mark.",
+  "concl.i19.why": "Three winters are few, so wait or look at more places.",
+  "concl.i20": "What does this show by itself? Tap one. Then tap the check mark.",
+  "concl.i20.why": "Chance can do that, and many rivers over many years would tell more.",
+  "concl.i21": "What happens to very hot days? Tap one. Then tap the check mark.",
+  "concl.i21.why": "A small shift of the middle changes the edges a lot.",
+  "concl.i22": "What does this show? Tap one. Then tap the check mark.",
+  "concl.i22.why": "Counted over many stations and years, single days do make a pattern.",
+  "concl.i23": "What can they tell us? Tap one. Then tap the check mark.",
+  "concl.i23.why": "Each layer keeps a trace of a warm or cold, wet or dry year.",
+  "concl.i24": "What stands out today? Tap one. Then tap the check mark.",
+  "concl.i24.why": "The climate changed before, but mostly much more slowly.",
+  "concl.i25": "What are they unsure about? Tap one. Then tap the check mark.",
+  "concl.i25.why": "A doubt about one part is not a doubt about the whole."
+ }
+}

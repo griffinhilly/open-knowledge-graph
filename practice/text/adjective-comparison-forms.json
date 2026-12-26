@@ -1,0 +1,167 @@
+{
+ "title": "Comparing with -er, -est, more and most",
+ "intro": "You are learning how words change to compare things. You are also learning to check what is set beside what.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "mixes-two-and-many": {
+   "means": "You swapped the comparative and the superlative. You may not have looked for “than.”",
+   "next": "With “than,” one thing stands beside another. With “the,” you usually need the end of the row."
+  },
+  "marks-it-twice": {
+   "means": "You marked the comparison twice, perhaps to make it stronger. Some kinds of English do that.",
+   "next": "School writing marks it once. For more strength, write “much louder.”"
+  },
+  "builds-a-form-of-its-own": {
+   "means": "You may be using the rule for short words on a word that does not take it.",
+   "next": "Count the syllables, or beats. Three or more take “more” and “most.” “Good” and “bad” have their own forms."
+  },
+  "knows-what-is-meant": {
+   "means": "You may be reading what the writer meant, as most readers do.",
+   "next": "Write out both sides. What stands on the left, and what on the right?"
+  },
+  "overlooks-other": {
+   "means": "You may have missed that something is compared with itself. The word “other” is small.",
+   "next": "Ask: is the first one a member of the group on the right?"
+  },
+  "sees-a-fault-in-a-right-one": {
+   "means": "This comparison works. You may be wary of “each” and “than.”",
+   "next": "Write out both sides before you decide."
+  },
+  "mixes-the-two-faults": {
+   "means": "You saw that something is wrong, but it is the other kind of fault.",
+   "next": "Ask: is the first thing part of the second?"
+  }
+ },
+ "tasks": {
+  "one-row-two-forms": {
+   "title": "Two forms, one row",
+   "about": "This checks that you can build the comparative and the superlative and put each in its place."
+  },
+  "what-is-set-beside-what": {
+   "title": "What is beside what",
+   "about": "This checks that you can spot a comparison that does not work."
+  },
+  "than-what": {
+   "title": "Than what?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "An advertisement says:\n“{a}”",
+   "say": "Write down what is missing. Ask:\n“{q}”\nThen write what may be true at the least:\n“{h}”\nWrite an honest version with “than,” a number and the way it was measured. Make up the facts, and say that you did. Next, find two comparisons on a package, a poster or in a newspaper. Ask the same questions. Was the first version false, or only incomplete? Write two sentences, or discuss it with a partner.",
+   "watch": [
+    {
+     "see": "If you wrote “Advertisements always lie.”",
+     "means": "Often nothing is false, and one half is missing.",
+     "next": "Ask which sentence you could prove wrong."
+    },
+    {
+     "see": "If your honest version still has no “than.”",
+     "means": "You left the usual gap.",
+     "next": "Ask: beside what?"
+    },
+    {
+     "see": "If “50 percent quieter” seems easy to measure.",
+     "means": "Loudness is hard to put in percent.",
+     "next": "Ask how you would measure it."
+    },
+    {
+     "see": "When you find a comparison that is complete.",
+     "means": "You made a good find.",
+     "next": "Ask who measured it."
+    }
+   ],
+   "safety": "Use packages and posters that are at hand. Buy nothing for this."
+  },
+  "two-beats-two-ways": {
+   "title": "Words of two syllables",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Five words of two syllables, or beats:\n{w}",
+   "say": "First write what you would say for each. Then ask three people, or find the words in things you read. When you ask, use:\n“This one is … than that one.”\nDo not say what you expect. Look each word up in a dictionary. What is known:\n{n}\nWrite a rule that says “mostly,” and name one word that breaks it. Also collect whether people say “the best of two” or “the better of two.” School books often ask for “better.” Everyday English often has “best,” and both are old.",
+   "watch": [
+    {
+     "see": "When people give different answers.",
+     "means": "You have a result, not a failure.",
+     "next": "Write down how many said each."
+    },
+    {
+     "see": "If somebody says “more quieter.”",
+     "means": "They mark it twice, which some kinds of English do for weight.",
+     "next": "Note it as you heard it, and do not correct them."
+    },
+    {
+     "see": "If your rule has no exception.",
+     "means": "Your list needs another look.",
+     "next": "Try “clever,” “stupid” and “tired.”"
+    },
+    {
+     "see": "When you meet a word nobody would compare, such as “wooden” or “weekly.”",
+     "means": "You found a new kind of word.",
+     "next": "Ask why nobody compares it."
+    }
+   ],
+   "values": {
+    "quiet, clever, narrow, simple, polite": "“quiet”\n“clever”\n“narrow”\n“simple”\n“polite”",
+    "happy, noisy, ugly, early, lazy": "“happy”\n“noisy”\n“ugly”\n“early”\n“lazy”",
+    "careful, useful, boring, famous, modern": "“careful”\n“useful”\n“boring”\n“famous”\n“modern”",
+    "both ways are in good dictionaries: quieter and more quiet, politer and more polite": "Both ways are in good dictionaries:\n“quieter” and “more quiet”\n“politer” and “more polite”",
+    "words in -y mostly take -er: happier; more happy is rarer but it exists": "Words in “-y” mostly take “-er,” as in “happier.”\n“More happy” is rarer, but it exists.",
+    "these mostly take more: more careful, more boring": "These mostly take “more”:\n“more careful”\n“more boring”"
+   }
+  }
+ },
+ "lines": {
+  "row.i1": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i2": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i3": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i4": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i5": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i6": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i7": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i8": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i9": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i10": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i11": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i12": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i13": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i14": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i15": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i16": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i17": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i18": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i19": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i20": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i21": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i22": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i23": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "row.i24": "Which two forms fit the gaps, in school English? Tap one. Then tap the check mark.",
+  "like": "Take each word exactly: does the comparison work? Tap one. Then tap the check mark.",
+  "like.k": "It works. Both sides are the same kind of thing, and nothing is compared with itself.",
+  "like.u": "Write out both sides. A part, a sound or a price stands against a whole person, place or thing.",
+  "like.s": "The first one belongs to the group on the right. The word “other” or “else” is missing.",
+  "row.i1.why": "“Than” sets one hill beside another: “steeper.” “Of all” asks for the end of the row: “best.”",
+  "row.i2.why": "Ana stands at the end of a row of five: “youngest.” Then “than” sets her beside one person: “taller.”",
+  "row.i3.why": "“Than” stands behind both gaps, so both take the comparative.",
+  "row.i4.why": "Both gaps name the end of a row, one of jokes and one of guests.",
+  "row.i5.why": "Two bags are compared: “heavier.” One book is picked out of a whole library: “thickest.”",
+  "row.i6.why": "Two months stand side by side: “colder.” One day stands out from all: “windiest.”",
+  "row.i7.why": "“Than Omar” asks for “lower.” “Of us all” asks for “clearest.”",
+  "row.i8.why": "“Than that one” compares two puzzles: “easier.” “Of all” names the end of the row: “longest.”",
+  "row.i9.why": "One street is picked out of all, both times. “Dangerous” is long, so it takes “most.”",
+  "row.i10.why": "Two maps are compared twice. “Old” takes “-er,” and “useful” mostly takes “more.”",
+  "row.i11.why": "“I have ever seen” takes in all films: “most boring.” “Even” sets the book beside the film: “worse.”",
+  "row.i12.why": "Two speeches are compared first: “shorter.” Then one is picked out of a whole year: “most convincing.”",
+  "row.i13.why": "“Than this one” asks for “thinner.” “Of all” asks for “strongest.”",
+  "row.i14.why": "Three plans make a row, and each gap names one end of it. “Bad” has a form of its own: “worst.”",
+  "row.i15.why": "Each gap has its own “than,” so both take the comparative.",
+  "row.i16.why": "“Of all the players” asks for “fastest.” “Than everybody thinks” asks for “more nervous.”",
+  "row.i17.why": "Chair and sofa are two: “more comfortable.” The whole shop is a row: “cheapest.”",
+  "row.i18.why": "Now is set beside last year: “neater.” Zara’s stands out from a whole school: “most beautiful.”",
+  "row.i19.why": "Six goats and all the shares are two rows. Each gap names the end of one.",
+  "row.i20.why": "Story and title are two things: “more interesting.” The chapters are a row: “best.”",
+  "row.i21.why": "Two hats are compared first: “uglier.” Then one is picked out of the whole shop: “most expensive.”",
+  "row.i22.why": "Two roads stand side by side: “longer.” The bends are a row, and these stand at its end: “sharpest.”",
+  "row.i23.why": "This year is set beside last year: “sweeter.” Ten years make a row: “worst.”",
+  "row.i24.why": "One hour is picked out of a whole trip: “most difficult.” “Even” sets the food beside it: “worse.”"
+ }
+}

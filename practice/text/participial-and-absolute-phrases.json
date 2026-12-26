@@ -1,0 +1,154 @@
+{
+ "title": "Participial and absolute phrases",
+ "intro": "You are learning how to hang extra facts on a sentence, and how to tell who does what in them.",
+ "errors": {
+  "sees-a-noun-of-its-own": {
+   "means": "You may be taking the object for the subject of the phrase.",
+   "next": "In “Holding a lamp,” ask who holds. The lamp does not."
+  },
+  "takes-the-extra-for-the-subject": {
+   "means": "You may not have looked for the real subject.",
+   "next": "Find the words that stand right before the main verb."
+  },
+  "overlooks-the-noun-inside": {
+   "means": "You may be looking at the “-ing” form only.",
+   "next": "Ask who or what does that. Is it named inside the phrase?"
+  },
+  "takes-the-subject-for-an-extra": {
+   "means": "An “-ing” word at the front can look like an extra.",
+   "next": "Leave the phrase out. Is a sentence left?"
+  },
+  "two-sentences-one-comma": {
+   "means": "This is easy to do when both parts belong together.",
+   "next": "Check whether each side has a full verb of its own."
+  },
+  "tied-to-the-wrong-one": {
+   "means": "You know what is meant, so you may not hear the slip.",
+   "next": "Ask who does it. Is that the subject after the comma?"
+  },
+  "turns-the-facts": {
+   "means": "You may be looking at the form only.",
+   "next": "Ask what came first, and who did what."
+  }
+ },
+ "tasks": {
+  "whose-words-are-these": {
+   "title": "Three kinds of phrase",
+   "about": "This checks that you can tell which of three jobs a phrase does."
+  },
+  "two-sentences-into-one": {
+   "title": "Two sentences into one",
+   "about": "This checks that you can join two sentences with a phrase and keep the facts."
+  },
+  "a-person-in-one-breath": {
+   "title": "A person in one breath",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A person in one sentence: {w}.",
+   "say": "Write the main clause first, five or six words on who did what.\nAdd two phrases with a noun of their own. Take a hand, eye, shoe or voice, and say what it is like.\nAdd one phrase with an “-ing” form that tells what the person does. For example:\n“{x}”\nRead it in one breath. If you need two, take one phrase out.\nNow write the same portrait in four short sentences. Which version stands still, and which one moves?\nDraw what the reader sees first, second and third.",
+   "watch": [
+    {
+     "see": "If a phrase has grown a full verb, as in “her phone was in her hands”:",
+     "means": "Then it is a sentence of its own.",
+     "next": "Take out “was.”"
+    },
+    {
+     "see": "If nobody can tell who hums or waits:",
+     "means": "The “-ing” phrase stands too far from the person.",
+     "next": "Put it nearer, or name the person again."
+    },
+    {
+     "see": "If all your phrases say the same thing, such as sad eyes and a sad mouth:",
+     "means": "The picture does not grow.",
+     "next": "Trade two of them for a thing one can touch."
+    },
+    {
+     "see": "If you like the four short sentences better:",
+     "means": "Sometimes they are better.",
+     "next": "Say what kind of scene wants which."
+    }
+   ]
+  },
+  "what-gets-the-main-part": {
+   "title": "What gets the main clause?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Three facts: {f}.",
+   "say": "Here are two ways to join them:\n1. “{a}”\n2. “{b}”\nWhat is the news in the first, and what is only around it? And in the second?\nWrite a third way, with the last fact in the main clause.\nWhich sentence could stand at the end of a story, and which at its beginning?\nTell a partner, or write two lines: what does a writer decide by choosing the main clause?\nThen test your claim on a sentence from a book. Turn it round and say what has changed.",
+   "watch": [
+    {
+     "see": "If you said that all versions mean the same:",
+     "means": "The facts are the same, but the weight is not.",
+     "next": "Ask: what is the headline?"
+    },
+    {
+     "see": "If you called the phrases incomplete sentences:",
+     "means": "Alone they would be, but here they depend on a main clause.",
+     "next": "Cover the main clause and read what is left."
+    },
+    {
+     "see": "If the phrase with “-ing” seems to say why:",
+     "means": "It often does, without a word such as “because.”",
+     "next": "Ask: is it a reason, or only the same time?"
+    },
+    {
+     "see": "If you find the second version odd:",
+     "means": "It makes a small thing the news.",
+     "next": "Write the line that could follow it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "Look at the phrase in capitals: what is it? Tap one. Then tap the check mark.",
+  "kind.p": "It describes a noun of the main clause; that noun stands outside the phrase.",
+  "kind.a": "It brings a noun of its own; that noun stands inside the phrase and is described there.",
+  "kind.g": "It does the job of a noun; it is the subject or object, and the clause needs it.",
+  "join.i1": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i1.why": "The sun sets, so it must be named inside the phrase.",
+  "join.i2": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i2.why": "Leo sees and Leo runs; so the phrase needs no noun of its own.",
+  "join.i3": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i3.why": "The bell rang; the children did not ring it.",
+  "join.i4": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i4.why": "The eyes are closed, not Ana; so they must be named.",
+  "join.i5": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i5.why": "The dog is tired and the dog sleeps.",
+  "join.i6": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i6.why": "Mei does both.",
+  "join.i7": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i7.why": "The ice was on the road, not on the bus.",
+  "join.i8": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i8.why": "First the map was lost, then he asked.",
+  "join.i9": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i9.why": "The vase was broken and the vase lay there.",
+  "join.i10": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i10.why": "The arms are full, not the door.",
+  "join.i11": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i11.why": "Rosa is the one who does not know.",
+  "join.i12": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i12.why": "The wind rises; the sailors come down.",
+  "join.i13": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i13.why": "Tunde smiles and gives.",
+  "join.i14": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i14.why": "First the hail, then the leak.",
+  "join.i15": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i15.why": "The hair is wet, not the stage.",
+  "join.i16": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i16.why": "The judge does both.",
+  "join.i17": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i17.why": "The horse is afraid and stands still.",
+  "join.i18": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i18.why": "The tent is up; so it is named in the phrase.",
+  "join.i19": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i19.why": "Kofi has not eaten, and Kofi looks pale.",
+  "join.i20": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i20.why": "First the paint, then the new look.",
+  "join.i21": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i21.why": "The match is won; the team dances.",
+  "join.i22": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i22.why": "The baby sleeps; we whisper.",
+  "join.i23": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i23.why": "My aunt lives there, and my aunt knows the winds.",
+  "join.i24": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i24.why": "The door stands open, not the cat."
+ }
+}

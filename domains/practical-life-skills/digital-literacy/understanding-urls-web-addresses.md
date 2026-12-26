@@ -21,61 +21,87 @@ status: validated
 # Understanding URLs and Web Addresses
 
 ## Core Idea
-A URL (Uniform Resource Locator) is the web address that tells your browser which page to load. URLs consist of a protocol (http or https), a domain name, and a path. The 'https' protocol with a padlock icon indicates a secure connection. Understanding URL structure helps you identify legitimate websites, spot phishing attempts, and navigate the web more effectively.
+A web address, or URL, tells your browser how to fetch a page and from where. “https” at the front means that nobody on the way can read along, not that the owner is honest. The domain name, the site’s name, stands before the first single slash, and its end shows the owner. The owner can choose all other words, so a known name in the wrong place proves nothing.
 
 ## How It's Best Learned
-Visit several websites and examine the URLs in the address bar. Notice the difference between http and https. Try typing a URL directly instead of using search.
+1. On paper, write three made-up addresses with names that end in .example.
+2. Skip https:// and draw a line at the first single slash.
+3. Underline the last two parts before the line. That is the owner.
+4. Put a known name in front, then behind the slash. See that the owner stays the same.
+5. On a site you know well, read the address bar as you move. What changes and what stays? Some browsers hide https or www until you click on the bar.
+6. Learn that a few endings have two parts, such as .co.uk.
+
+Work alone or with any partner.
+
+Stuck? Cover everything after the first single slash with your thumb.
 
 ## Common Misconceptions
-- The domain name is always the website owner's legal company name.
-- http and https are interchangeable.
-- A professional-looking domain guarantees legitimacy.
+- “The padlock means that the site is honest.” It means a private connection, and cheats have it too.
+- “A known name anywhere in the address is enough.” Only the last parts before the first single slash count.
+- You think the name must be that of the company. Owners may choose any free name.
+- “.org is only for good causes.” Nearly anybody can get it.
+- “http and https are the same.” With http, others on the way can read and change what is sent.
 
 ## Questions
 
 ```yaml
-- question: "You receive an email with a link to 'paypal.com.account-verify.ru/login'. Is this a link to PayPal's official website?"
+- question: "A message links to bluebird.example.account-check.example/login. Who owns that site?"
   type: multiple-choice
   options:
-    - "Yes — it contains 'paypal.com' in the address, confirming it is PayPal's domain"
-    - "No — the actual registered domain is 'account-verify.ru'; 'paypal.com' is just a subdomain name designed to deceive"
-    - "Yes — only the path after the domain matters for identifying the site"
-    - "No — PayPal only uses secure .com addresses, and this one ends in .ru"
+    - "bluebird.example, as it stands first"
+    - "account-check.example"
+    - "login, as it stands last"
+    - "both names own it together"
   answer: 1
-  explanation: "The critical rule: the real domain owner is identified by the name directly to the left of the top-level domain (.com, .ru, .net, etc.). In 'account-verify.ru', the registered domain is 'account-verify' and the TLD is '.ru' — meaning someone registered account-verify.ru, not PayPal. 'paypal.com' appears as a subdomain prefix, which anyone can add to any domain they own. This is one of the most common phishing techniques. Option D is a tempting distraction — the .ru extension is suspicious, but the real issue is domain structure, not country code."
+  explanation: "Cut at the first single slash. The last two parts are account-check.example. The owner put bluebird.example in front to fool you, and what stands behind the slash is only a page."
 
-- question: "What does the padlock icon and 'https' actually guarantee about a website?"
+- question: "What does https tell you about a site?"
   type: multiple-choice
   options:
-    - "The website is legitimate, safe, and owned by a verified, reputable organization"
-    - "The website has passed a government security audit"
-    - "Data traveling between your browser and the website is encrypted so eavesdroppers cannot read it"
-    - "The website's content has been checked for malware by your browser"
-  answer: 2
-  explanation: "HTTPS encrypts the *connection*, not the website itself. A scam site can have a valid HTTPS certificate and padlock — in fact, most phishing sites now do, because free certificates are easy to obtain. The padlock means your data is encrypted in transit; it says nothing about whether the site itself is trustworthy. Always check the domain identity separately from the padlock."
+    - "That the owner has been checked and found to be honest"
+    - "That nobody on the way can read what you send"
+    - "That the browser found no harmful files on it"
+    - "That the page is true and up to date"
+  answer: 1
+  explanation: "It protects the way, not the end of the way. A cheat can have https too, so what you type may go safely to the wrong person."
 
-- question: "A website with a professional-looking design, a recognizable brand name in the URL, and an https padlock is guaranteed to be a legitimate, safe site."
+- question: "A page has https, a known logo and the known name behind the first slash. That shows it is the real site."
   type: true-false
   answer: false
-  explanation: "None of these individually or together guarantee legitimacy. Professional design is easy to copy; a brand name can appear as a subdomain on a malicious domain (see paypal.com.scam-site.net); HTTPS certificates are freely available to anyone. Safety requires checking the actual registered domain — the part directly before the TLD — and confirming it matches the organization you expect. A site can fake all three trust signals while still being a phishing site."
+  explanation: "Anybody can have https and a logo. Behind the slash the owner can write any word. Only the name before the first single slash counts."
 
-- question: "In the URL 'https://store.example.com/products/shoes', the registered domain owner controls 'example.com', not 'store', 'products', or 'shoes'."
+- question: "In https://store.example.com/products/shoes, the owner of example.com decides what “store” and “shoes” stand for."
   type: true-false
   answer: true
-  explanation: "'store' is a subdomain (a subdivision example.com created for itself), and '/products/shoes' is a path (a folder structure within the site). Only 'example.com' is the registered domain — the name someone paid to register. The domain owner controls what subdomains and paths exist. This is why you must read the part just before the TLD to identify who owns a site."
+  explanation: "The name before the first single slash that was registered is example.com. “store” is a part that its owner added in front, and “shoes” names a page."
 
-- question: "How do scammers use URL structure to make a malicious link look like it belongs to a trusted website? What should you look for to detect this trick?"
+- question: "Kim says: “I look for .com and take the word before it.” Show with a made-up address where this rule fails, and give a better one."
   type: short-answer
-  answer: "Scammers register a domain like 'account-verify.net' and then create a subdomain using a trusted brand name, producing a URL like 'bankofamerica.com.account-verify.net'. The trusted name appears first, making casual readers think they're on the real site. To detect it: always identify the registered domain by finding the TLD (.com, .net, .org, etc.) and reading the word immediately to its left — that is the actual owner. Anything before that is just a subdomain the owner created."
-  explanation: "This trick exploits the way humans read left-to-right — we see the trusted name first and stop reading. Trained URL readers read right-to-left from the TLD to find the actual domain owner. Practicing this habit makes phishing URLs immediately obvious."
+  answer: "For example bluebird.com.account-check.example/login. Kim finds bluebird, but the owner is account-check.example. Better: cut at the first single slash, then read the last two parts from the right."
+  explanation: "The false name stands in front on purpose, as we read from the left. Some endings, such as .co.uk, have two parts, and then you take one part more."
 ```
 
 ## Explainer
 
-Now that you know how to navigate with a browser, it's worth understanding exactly what you're typing into the address bar and what each piece means. A **URL** (Uniform Resource Locator) is a structured address that tells your browser three things: what communication method to use, which server to contact, and where on that server the specific page lives. Breaking down a URL like `https://www.bbc.com/news/world` reveals: `https` is the **protocol**, `www.bbc.com` is the **domain**, and `/news/world` is the **path** to a specific page within that domain.
+A message says that your library card ends today and gives a link. One look at the address can save you.
 
-The **protocol** — `http` or `https` — specifies how your browser and the website communicate. The `s` in `https` stands for "secure": it means all data traveling between your browser and the website is encrypted, so no one watching the network connection can read it. Your browser signals this with a padlock icon in the address bar. This matters enormously when you're entering passwords, payment information, or any sensitive data — always verify the padlock is present before submitting a form. On an `http` site, that information travels as readable text.
+An address has parts. “https://” says how to fetch the page. Then comes the name. After the first single slash comes the page.
 
-The **domain name** is the most important piece for evaluating trust. Domains are hierarchical: reading from right to left, you move from general to specific. In `bbc.com`, `.com` is the **top-level domain** (TLD), and `bbc` is the registered name. The critical rule is that the real owner of a site is identified by the name directly to the left of the TLD. Scammers exploit this by creating addresses like `bbc.com.account-update.net` — where the actual domain is `account-update.net`, not `bbc.com`. The `bbc.com` part is just a subdirectory name designed to fool you. Always check what appears just before `.com`, `.org`, `.net`, or the country code at the end.
+Https puts what you send into secret code on the way. Without it, others may read or change it, and browsers warn “Not secure”. Browsers show https with a padlock or another small sign beside the address. It speaks about the way, not about the people.
 
-The **path** is everything after the domain — it tells the server which specific page, image, or file you want. Paths look like file folders on a computer because they work the same way: `/news/world` means "go into the `news` folder and find the `world` page." You rarely need to type paths manually; clicking links fills them in automatically. But reading a path can tell you a lot about a page's structure — a URL ending in `/login` or `/checkout` tells you exactly where you are in a website's flow, which is useful for catching redirects to unexpected locations.
+**Worked example:** https://bluebird.example.card-renew.example/library/login
+
+1. Skip https://.
+2. Cut at the first single slash. Left is bluebird.example.card-renew.example.
+3. Go from right to left and take two parts: card-renew.example. That is the owner.
+4. Compare it with the name you know, bluebird.example. It is not the same, so close the page.
+
+Why does the trick work? Whoever registers a name may put any words in front of it with dots, and any words behind the slash.
+
+A part in front is called a subdomain, and it can be honest too: shop.bluebird.example belongs to bluebird.example.
+
+The rule has a limit. Some endings have two parts, such as .co.uk, and there you take three parts.
+
+Behind the slash stands the path to the page. It looks like folders, but today it is often only a label. After “?” come notes for the site, and after “#” a place in the page.
+
+The address cannot tell you whether a shop is honest or an article true. For that, look elsewhere. The safest address is one you typed yourself or saved earlier, not one that was sent to you.

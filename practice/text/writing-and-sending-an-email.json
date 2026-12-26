@@ -1,0 +1,211 @@
+{
+ "title": "Writing an email",
+ "intro": "You are learning to address an email exactly, give it a clear subject and write what the reader needs.",
+ "errors": {
+  "suspects-a-right-one": {
+   "means": "You may be seeing a slip where there is none.",
+   "next": "Put the two under each other and touch each sign."
+  },
+  "overlooks-the-slip": {
+   "means": "You may be reading the address as whole words.",
+   "next": "Compare it from the end to the start, sign by sign."
+  },
+  "mixes-slip-and-impossible": {
+   "means": "You may be mixing up a wrong address with one that cannot be sent.",
+   "next": "Ask: one @, a dot after it, no spaces?"
+  },
+  "believes-in-calling-back": {
+   "means": "You may think a sent email can still be changed or fetched.",
+   "next": "Ask where the email is now."
+  },
+  "trusts-the-program": {
+   "means": "You may think the program notices the mistake.",
+   "next": "Ask how it could know whom you meant."
+  },
+  "misses-the-gap": {
+   "means": "You may not see what the reader lacks.",
+   "next": "Read it as somebody who knows nothing."
+  },
+  "asks-for-too-much": {
+   "means": "You may be wanting something the reader does not need.",
+   "next": "Ask what the reader will do with it."
+  }
+ },
+ "tasks": {
+  "right-slip-or-impossible": {
+   "title": "Same, slip or impossible?",
+   "about": "This checks that you can spot a wrong or broken address."
+  },
+  "what-now": {
+   "title": "What now?",
+   "about": "This checks that you know what happens after Send and what readers need."
+  },
+  "an-email-on-paper": {
+   "title": "An email on paper",
+   "materials": "paper, a pencil",
+   "setup": "Case: {c}\nReader: {r}\nDraw boxes for To, Subject and text. No device or real address; invent one ending in .example.",
+   "say": "Write text first, then subject, then address. Read it aloud as a stranger to you. Mark where they would ask back. Compare what they need:\n{m}\nMend it. Then shorten it by a third, losing nothing. A partner, if you have one, answers only what it makes clear.",
+   "safety": "Send nothing. Put no real address, number or password on the sheet.",
+   "watch": [
+    {
+     "see": "If your wish is in the last line:",
+     "means": "The reader has to dig for it.",
+     "next": "Move it to the first or second sentence."
+    },
+    {
+     "see": "If you put no name at the end:",
+     "means": "The reader sees only an address.",
+     "next": "Add your name, and your group if it matters."
+    },
+    {
+     "see": "If you write more about you than the reader needs:",
+     "means": "Home address, birthday and photos do not belong in a first email.",
+     "next": "Cross out what the reader will not use."
+    },
+    {
+     "see": "If your order or greeting differs from the card:",
+     "means": "That is fine, since greetings differ between families and countries.",
+     "next": "Check only whether anything is missing."
+    }
+   ],
+   "values": {
+    "you want to know whether a chess club takes beginners": "you want to know whether a chess club takes beginners",
+    "club office": "the club office",
+    "who you are, that you are a beginner, day and cost, whom to answer": "who you are, that you are a beginner, the day and cost, and whom to answer",
+    "you left a blue bag in the sports hall": "you left a blue bag in the sports hall",
+    "the caretaker": "the caretaker",
+    "what, where, when, what is special about it, when you can fetch it": "what, where, when, what is special about it and when you can fetch it",
+    "you cannot come to a group meeting, and you have the poster": "you cannot come to a group meeting, and you have the poster",
+    "your group": "your group",
+    "that you are missing, where the poster is, who can fetch it and until when": "that you will miss it, where the poster is, who can fetch it and until when",
+    "you would like one more week to return a library book": "you would like one more week to return a library book",
+    "the library": "the library",
+    "title, the day it is due, the day you ask for, your name": "the title, the due day, the day you ask for and your name"
+   }
+  },
+  "the-last-look": {
+   "title": "The last look",
+   "materials": "paper, a pencil",
+   "setup": "Read this draft:\n{d}",
+   "say": "You have half a minute before it goes. Look in this order: address, subject, day and time, file, name. Write what you would change. Compare:\n{f}\nWhich faults could the program notice, and why not the others? Write your own five looks in five words.",
+   "watch": [
+    {
+     "see": "If you find a fault where there is none:",
+     "means": "You may expect one every time.",
+     "next": "Ask what goes wrong without each change."
+    },
+    {
+     "see": "If you read only the text:",
+     "means": "Most costly slips stand above it.",
+     "next": "Begin at the address."
+    },
+    {
+     "see": "If you say the program will warn you:",
+     "means": "It knows the form of an address, not your friend.",
+     "next": "Ask what it would have to know."
+    },
+    {
+     "see": "If your list is longer than five:",
+     "means": "A long list does not get used.",
+     "next": "Keep the looks that would have caught something."
+    }
+   ],
+   "values": {
+    "To: coach.dee@lakeclub.example (the real one: coach.dee@lake-club.example)\nSubject: Hi\nText: I can not come on Saturday. I have attached the form. Bo\nno file is attached": "To: coach.dee@lakeclub.example (the real one is coach.dee@lake-club.example)\nSubject: Hi\nText: I can not come on Saturday. I have attached the form. Bo\nNo file is attached.",
+    "address: the hyphen is missing; subject says nothing; the form is not attached": "The hyphen is missing in the address, the subject says nothing and the form is not attached.",
+    "To: (three friends)\nSubject: Film night\nText: Film night is on Friday the 13th at my place. Bring a pillow!\nthe 13th is a Saturday, and there is no name": "To: (three friends)\nSubject: Film night\nText: Film night is on Friday the 13th at my place. Bring a pillow!\nThe 13th is a Saturday, and there is no name.",
+    "day and date do not fit; no time; no name": "Day and date do not fit, and there is no time or name.",
+    "To: info@museum.example\nSubject: Visit of class 7c on May 9\nText: Dear Sir or Madam, we are 24 people. Is a tour possible at ten? What does it cost? Thank you, Ines Brandt, class 7c": "To: info@museum.example\nSubject: Visit of class 7c on May 9\nText: Dear Sir or Madam, we are 24 people. Is a tour possible at ten? What does it cost? Thank you, Ines Brandt, class 7c",
+    "no fault: it can go off as it is": "There is no fault, and it can go as it is.",
+    "To: nadia@home.example\nSubject: Re: Re: Fwd: cake\nText: ok but not the other one, he is allergic": "To: nadia@home.example\nSubject: Re: Re: Fwd: cake\nText: ok but not the other one, he is allergic",
+    "which one? who is allergic, and to what? for food this must be exact: write it out in full": "Which one? Who is allergic, and to what? Food must be exact, so write it out in full."
+   }
+  }
+ },
+ "lines": {
+  "addr": "The arrow shows whom you mean and what was typed. What happens to it? Tap one. Then tap the check mark.",
+  "addr.r": "Every sign is the same.",
+  "addr.s": "It has the form of an address, but not the one you mean.",
+  "addr.n": "An address needs a name, one @, a dotted place and no spaces.",
+  "addr.w9": "An underscore is not a hyphen.",
+  "addr.w10": "The hyphen is missing.",
+  "addr.w11": "The 7 has become a 1.",
+  "addr.w12": "Two digits have changed places.",
+  "addr.w13": "An “r” is missing in “library”.",
+  "addr.w14": "The “e” and “i” have changed places.",
+  "addr.w15": "Two letters “l” stand in for the two ones.",
+  "addr.w16": "A letter “O” stands in for the zero.",
+  "addr.w17": "There is no @.",
+  "addr.w18": "No place comes after the @.",
+  "addr.w19": "There are two @ signs.",
+  "addr.w20": "A space stands where the dot should be.",
+  "addr.w21": "People write “(at)” to hide addresses from machines, but you type @.",
+  "addr.w22": "A name is not an address; a program only offers a stored one.",
+  "addr.w23": "A comma stands where the dot should be.",
+  "addr.w24": "This has the form of a web address.",
+  "now.i1": "What can you do? Tap one. Then tap the check mark.",
+  "now.i1.why": "Within the ten seconds it has not left yet.",
+  "now.i2": "What can you do? Tap one. Then tap the check mark.",
+  "now.i2.why": "The ten seconds are over, and the other person has it.",
+  "now.i3": "What happens to the copy the other person has? Tap one. Then tap the check mark.",
+  "now.i3.why": "You delete your own copy, not the one in their mailbox.",
+  "now.i4": "Where does your email go? Tap one. Then tap the check mark.",
+  "now.i4.why": "The program checks the address form, not whom you mean.",
+  "now.i5": "What do you usually see next? Tap one. Then tap the check mark.",
+  "now.i5.why": "Many mail systems send such a notice, so read it first.",
+  "now.i6": "What do you check before you send? Tap one. Then tap the check mark.",
+  "now.i6.why": "The offer is a guess from the first letters.",
+  "now.i7": "What must the reader ask back? Tap one. Then tap the check mark.",
+  "now.i7.why": "Eli knows what to bring and forgot that you do not.",
+  "now.i8": "What is missing? Tap one. Then tap the check mark.",
+  "now.i8.why": "The library cannot look up a card without a name.",
+  "now.i9": "What must the reader ask back? Tap one. Then tap the check mark.",
+  "now.i9.why": "“Same time” answers when, and the reason is not needed to come.",
+  "now.i10": "What would you mend first? Tap one. Then tap the check mark.",
+  "now.i10.why": "Without a subject the reader sees no topic in the list.",
+  "now.i11": "Which part helps the reader least? Tap one. Then tap the check mark.",
+  "now.i11.why": "“Question” could mean anything, unlike “Map: one day more?”.",
+  "now.i12": "What will people ask back? Tap one. Then tap the check mark.",
+  "now.i12.why": "A meeting needs a day, a time and a place.",
+  "now.i13": "What does the reader get? Tap one. Then tap the check mark.",
+  "now.i13.why": "Some programs warn you, but add the file before writing about it.",
+  "now.i14": "What would have prevented this? Tap one. Then tap the check mark.",
+  "now.i14.why": "Without an address the program cannot send it.",
+  "now.i15": "What does the shop need? Tap one. Then tap the check mark.",
+  "now.i15.why": "They cannot call without a number, so give no more.",
+  "now.i16": "Why can you see your own address? Tap one. Then tap the check mark.",
+  "now.i16.why": "The sender’s address travels with each email.",
+  "now.i17": "What is best now? Tap one. Then tap the check mark.",
+  "now.i17.why": "A sent email cannot be corrected, but a new one can help.",
+  "now.i18": "What does the reader know from the subject alone? Tap one. Then tap the check mark.",
+  "now.i18.why": "Line, day and thing are there, and the rest is in the text.",
+  "now.i19": "For whom does it fail? Tap one. Then tap the check mark.",
+  "now.i19.why": "A line clear to one reader can be useless to another.",
+  "now.i20": "Does Recall fetch it back? Tap one. Then tap the check mark.",
+  "now.i20.why": "That program’s help says it works inside one organization, usually unopened.",
+  "now.i21": "Which question can the reader answer from it? Tap one. Then tap the check mark.",
+  "now.i21.why": "“Me”, “the thing” and “the other way” point to things unseen.",
+  "now.i22": "What does Ada want? Tap one. Then tap the check mark.",
+  "now.i22.why": "The question and the rule are both in the text.",
+  "now.i23": "What does that tell you? Tap one. Then tap the check mark.",
+  "now.i23.why": "Make two sentences of it.",
+  "now.i24": "Who can read it? Tap one. Then tap the check mark.",
+  "now.i24.why": "A draft has not been sent.",
+  "now.i25": "What is a good next step? Tap one. Then tap the check mark.",
+  "now.i25.why": "A second email is for wrong facts, not for one letter.",
+  "now.i26": "What happens? Tap one. Then tap the check mark.",
+  "now.i26.why": "The address decides, not the name in front of it.",
+  "now.i27": "Which subject would fit better? Tap one. Then tap the check mark.",
+  "now.i27.why": "It says what and where, without frightening anybody.",
+  "now.i28": "What would you change next time? Tap one. Then tap the check mark.",
+  "now.i28.why": "Numbers show there are four, and the reader can answer each.",
+  "now.i29": "Where is the email? Tap one. Then tap the check mark.",
+  "now.i29.why": "Most programs keep it in the Outbox and send it later.",
+  "now.i30": "What does Mr. Cho have to do? Tap one. Then tap the check mark.",
+  "now.i30.why": "Not every email asks for something.",
+  "addr.x1": "The “i” and the “n” have changed places.",
+  "addr.x2": "Something was added at the end, so it is another place.",
+  "addr.x3": "There is a space in front of the @.",
+  "addr.x4": "The name in front of the @ is missing."
+ }
+}

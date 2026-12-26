@@ -24,61 +24,95 @@ status: validated
 # Forensic Rhetoric and Judicial Argument
 
 ## Core Idea
-Forensic rhetoric is the genre of judicial or legal argument focused on past actions and judgment. It includes courtroom arguments, legal briefs, and any rhetoric making judgments about what happened and whether it was right or wrong. Forensic rhetoric relies heavily on evidence about past events, witness credibility, and careful interpretation of those events.
+Forensic argument looks back: What happened, and was it just or unjust?
+You meet it in court, and also when two people ask who left the gate open.
+Nobody can watch the past, so you have traces and people who tell.
+Ask of each sentence: Was it seen, was it concluded, or did somebody else tell it?
+Today “forensic” makes people think of laboratories, but the old meaning is “belonging to the court.”
 
 ## How It's Best Learned
-Study courtroom arguments and legal briefs to observe forensic rhetoric strategies. Analyze how competing interpretations of the same evidence lead to different judgments. Write a brief arguing for a particular interpretation of a past event, focusing on evidence and its interpretation.
+1. Take a small made-up case, such as a broken vase or an empty jar.
+2. Write down only the traces, the things that are left behind. Put one on each line.
+3. Write a story that uses all of them.
+4. Write a second story that uses all of them and accuses nobody.
+5. Underline what no trace carries.
+6. Look for a question that would part the two stories.
+
+If you are stuck, imagine a camera in the corner. What would it show, and what would it never show?
+You can do this alone. A partner can check your stories against the traces.
 
 ## Common Misconceptions
-- Forensic rhetoric is just presenting facts; forensic rhetoric interprets facts and constructs narratives about what happened.
-- The evidence determines the judgment; the same evidence supports different judgments depending on interpretation and values.
-- Forensic arguments focus only on what happened; they also address what it means and whether it was justified.
+- “The facts speak for themselves.” Somebody has to say what they mean, and that step can be wrong.
+- “A sure witness is a right witness.” People can be sure and wrong.
+- Argument about the past asks more than what happened. It also asks what to call it and whether it was right.
+- “Facts can be read in two ways, so any story will do.” A story has to fit all the traces, and some stories do not.
 
 ## Questions
 
 ```yaml
-- question: "Two lawyers in a trial work with the same evidence. Lawyer A wins. Which explanation best captures what forensic rhetoric predicts about why?"
+- question: "Two people look at the same traces and tell two stories. What helps most to choose between them?"
   type: multiple-choice
   options:
-    - "Lawyer A had access to additional evidence that Lawyer B could not obtain"
-    - "Lawyer A offered a more persuasive interpretive framework for reading the shared evidence"
-    - "Lawyer A spoke more confidently and at greater length, projecting stronger ethos"
-    - "Lawyer A's client happened to be objectively innocent, which the evidence transparently revealed"
-  answer: 1
-  explanation: "Forensic rhetoric's central insight is that evidence does not speak for itself — it must be interpreted. The same evidence supports multiple narratives, and the forensic rhetorician wins by constructing the more credible, consistent, and compelling framework for reading it. Option D assumes facts 'determine' judgment automatically, which is exactly the misconception the topic attacks. Option C conflates ethos (credibility) with volume or confidence, missing the interpretive function of forensic argument."
-
-- question: "A defense attorney argues that their client did perform the action in question, but that the circumstances made it legally justified self-defense. Which stasis is being invoked?"
-  type: multiple-choice
-  options:
-    - "Fact — disputing whether the event occurred"
-    - "Definition — disputing whether the action fits the legal category of assault"
-    - "Quality — accepting the facts and definition, but arguing the action was justified given the circumstances"
-    - "Jurisdiction — challenging whether this court has authority to hear the case"
+    - "Asking who speaks with more confidence"
+    - "Taking the story that is more exciting"
+    - "Finding a trace that fits only one of them"
+    - "Taking the story that was told first"
   answer: 2
-  explanation: "Stasis of quality accepts the facts (yes, my client did this) and the classification (yes, it constitutes physical force against another person) but argues that the quality of the act — its moral or legal valence — is different from how the prosecution characterizes it. Self-defense is a quality argument: the same act is legally and morally different depending on the circumstances that motivated it. Locating the correct stasis is critical because arguing facts doesn't help if the jury already accepts the facts and the real dispute is about justification."
+  explanation: "A trace that only one story explains counts. Confidence, thrill and order have nothing to do with what happened."
 
-- question: "Stasis theory helps forensic rhetoricians identify the exact point of genuine disagreement, preventing wasted effort arguing at the wrong level."
-  type: true-false
-  answer: true
-  explanation: "Stasis theory — identifying whether the dispute is about fact, definition, quality, or jurisdiction — is a diagnostic tool that directs rhetorical effort efficiently. If the jury doesn't believe the defendant was at the scene, arguing about the defendant's motivation is irrelevant. If everyone agrees on the facts and classification, debating whether the event occurred wastes time. The right stasis is the level where the audience is actually undecided — and concentrating argument there is the strategic move stasis theory enables."
+- question: "“Yes, I took the boat. I took it to pull a man out of the lake.” What does the speaker argue?"
+  type: multiple-choice
+  options:
+    - "The boat was never taken."
+    - "Somebody else took that boat."
+    - "It was the right thing to do."
+    - "Nobody saw it."
+  answer: 2
+  explanation: "The speaker admits the deed and gives a reason why it was right. The other answers would deny the deed or doubt the proof."
 
-- question: "Once the facts of a case are established in court, the judgment follows automatically without requiring further interpretation."
+- question: "“She ran because she felt guilty” is something that a witness can see."
   type: true-false
   answer: false
-  explanation: "This is the foundational misconception that forensic rhetoric corrects. Established facts still require interpretation: What do they mean? What category do they fall into? Were they justified by circumstances? These are the stasis levels of definition and quality, and they are all interpretive questions that reasonable people can answer differently given the same factual record. Two lawyers sharing identical facts can construct narratives that lead a reasonable jury toward opposite conclusions. Forensic rhetoric is the art of making one's interpretive framework more compelling than the opposing one."
+  explanation: "A witness can see the running. The feeling and the “because” are an inference, a thought that the witness adds."
 
-- question: "Explain why forensic rhetoric is described as 'fundamentally interpretive.' Why doesn't evidence speak for itself in a courtroom context?"
+- question: "Once all the facts are known, everybody must come to the same judgment."
+  type: true-false
+  answer: false
+  explanation: "People can agree on every fact and still differ on what to call the deed or whether it was right. But no judgment may contradict the facts."
+
+- question: "A lamp is warm, and a window is open. Somebody says: “The thief has just left.” What is seen, what is concluded, and what would you ask?"
   type: short-answer
-  answer: "Forensic rhetoric is interpretive because the past cannot be directly witnessed by the audience — a courtroom constructs a narrative from evidence rather than replaying events. Evidence (witnesses, documents, physical artifacts) does not come with its own interpretation attached. The forensic rhetorician must argue that one reading of the evidence is more credible, consistent, and just than competing readings. Two opposing lawyers share the same evidence but construct different narratives from it; the better rhetorician wins not by having superior facts but by providing a superior framework for understanding them."
-  explanation: "This connects to stasis theory: even after facts are agreed upon, disputes about definition (does this count as fraud or negligence?) and quality (was it justified?) require interpretive argument. The facts are the raw material; the interpretation is what determines the verdict. Understanding this prevents the naive view that 'the evidence determines the outcome,' which ignores the adversarial interpretive contest at the heart of all legal argument."
+  answer: "Seen are a warm lamp and an open window. Concluded are a thief and that he has just left. A good question is who else was here in the last hour, and whether anything is missing."
+  explanation: "The traces also fit somebody who read for a while, let in some air and went to bed."
 ```
 
 ## Explainer
 
-Aristotle divided rhetoric into three genres based on their audience and time-orientation. **Deliberative rhetoric** addresses assemblies and argues about the future (what should we do?). **Epideictic rhetoric** is ceremonial, addressed to observers at occasions of praise or blame (who deserves honor or censure?). **Forensic rhetoric** addresses courts and argues about the past: what happened, and was it right or wrong? You've already worked with the rhetorical triangle — the interplay of speaker, audience, and subject — and forensic rhetoric applies that triangle to one of the most demanding contexts: the legal judgment of past events under adversarial conditions.
+A jar is empty, there is jam on the door handle, and your little cousin smiles. You know what happened, or do you?
 
-The central challenge of forensic argument is that the past cannot be directly witnessed by the audience. A courtroom doesn't replay events; it constructs narratives *from* evidence. This means forensic rhetoric is fundamentally interpretive. The evidence you already know how to evaluate — witnesses, documents, physical artifacts — does not speak for itself. The forensic rhetorician's task is to argue that one interpretation of that evidence is more credible, consistent, and just than competing interpretations. Two opposing lawyers share the same evidence; the better forensic rhetorician wins not by having better facts, but by offering a more persuasive framework for reading them.
+Argument about the past is as old as courts. Aristotle, a thinker in ancient Greece, called it one of three kinds of public speech. It looks at the past and asks what was just or unjust. The word **forensic** comes from the Latin word for the public square where cases were heard.
 
-This interpretive contest makes **stasis theory** a critical diagnostic tool. Stasis identifies the exact point of genuine disagreement. Is the dispute about *fact* (did the defendant do it)? About *definition* (does this action count as fraud, or merely negligence)? About *quality* (was it justified, given the circumstances)? About *jurisdiction* (is this the right forum to decide at all)? Locating the stasis matters because arguing at the wrong level wastes effort — addressing motivation doesn't help if the jury doesn't yet accept the basic facts. Forensic arguments that win identify the actual contested ground and concentrate rhetorical force there.
+Nobody can go back and look. There are only traces and people who tell.
 
-**Credibility** — ethos — plays an outsized role in forensic contexts, for the same reason that the past is inaccessible: the audience must rely on the testimony of people who claim to know what happened. The forensic rhetorician must establish the credibility of favorable witnesses (consistency, competence, absence of obvious motive to lie) while attacking the credibility of unfavorable ones. A useful analogy: forensic rhetoric is to legal argument what close reading is to literary analysis — both involve a trained interpreter bringing evidence to bear on a contested interpretation, making explicit the reasoning that connects detail to conclusion, and persuading a specific audience that this interpretation best accounts for what's there.
+**Three kinds of sentences from a witness**
+
+- “I saw jam on the handle.” This was seen: it is direct evidence.
+- “She wanted to hide it.” This was concluded: it is an **inference**.
+- “My brother says that she was in the kitchen.” Somebody else told it: it is **hearsay**.
+
+All three may be true, but they are not equally strong. You test each in another way.
+
+**A worked example: the vase.** The traces are a broken vase, an open window, cat hair on the sill and wind that afternoon.
+
+1. List the traces.
+2. Story one: the cat jumped.
+3. Story two: the wind pushed the curtain.
+4. What does each story add? A jump or a push, and nobody saw either.
+5. Ask questions that part them. Where does the vase lie, below the sill or across the room? Is the curtain long enough?
+6. Only now say “probably,” and say why.
+
+Facts do not speak alone, but they do set limits. A story that contradicts a trace is out.
+
+After what happened come two more questions. What do we call it, and was it right?
+
+**Fairness.** Hear both sides. Being accused is not the same as being guilty.

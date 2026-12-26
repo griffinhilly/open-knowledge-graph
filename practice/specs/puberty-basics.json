@@ -1,0 +1,780 @@
+{
+ "topic": "puberty-basics",
+ "learner": "self",
+ "understand": {
+  "start": "puberty begins when the brain sends out hormones, messengers in the blood; ovaries or testicles then make hormones of their own",
+  "spread": "first signs usually come between 8 and 13 in girls and between 9 and 14 in boys; it takes several years; the order and the pace differ",
+  "shared": "in nearly everybody: a growth spurt, hair under the arms and between the legs, more sweat with a new smell, oilier skin, often spots",
+  "ovaries": "with ovaries and a womb: breasts, whitish discharge, a first period, on average between 12 and 13, about two to two and a half years after the first signs; the cycle is often irregular in the first years",
+  "testes": "with testicles: testicles and penis grow, sperm, erections without a reason, wet dreams, a deeper voice, hair on the face; many have a little breast swelling for a while",
+  "odd": "often asked and usually normal: one breast grows faster, a voice that breaks, one friend years ahead",
+  "ask": "a doctor or nurse is there for: signs before 8 (girls) or 9 (boys); none by 13 (girls) or 14 (boys); no period by 15; bleeding that is very heavy; pain; anything that worries you",
+  "differ": "some bodies develop in another way from birth, some need medical help to start, and some people feel that these changes do not fit who they are; all of them can ask a doctor and are not alone",
+  "mood": "moods can swing; hormones are one part, school, sleep and people are others; low for two weeks: get help"
+ },
+ "can": {
+  "whose": {
+   "claim": "recognize",
+   "does": "knows which changes most people have and which belong to one kind of body"
+  },
+  "when": {
+   "claim": "transfer",
+   "does": "tells the normal spread from a reason to ask"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "reads a time band and finds what it cannot tell"
+  },
+  "letter": {
+   "claim": "produce",
+   "does": "answers an invented question plainly and kindly"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "gives-it-to-one-kind": {
+   "looks": "thinks a shared change belongs to one kind of body only",
+   "suggests": "may have heard of it only there",
+   "next": "ask: which hormones make skin, sweat and hair change? everybody has some"
+  },
+  "mixes-the-two-kinds": {
+   "looks": "mixes up changes with ovaries and changes with testicles",
+   "suggests": "the words are new",
+   "next": "ask: which organ is needed for it?"
+  },
+  "worries-about-the-spread": {
+   "looks": "sends somebody to the doctor for normal differences",
+   "suggests": "asking is never wrong, but here nothing is amiss",
+   "next": "look at the age band once more: it is several years wide"
+  },
+  "waits-too-long": {
+   "looks": "leaves alone what a doctor should see",
+   "suggests": "may be ashamed of it",
+   "next": "doctors and nurses hear this every day"
+  },
+  "waits-with-an-emergency": {
+   "looks": "puts off what cannot wait",
+   "suggests": "may not know that hours count",
+   "next": "sudden strong pain, fainting, or somebody who hurts you: help now"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-change-is-it",
+   "can": "whose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "whose",
+    "groups": {
+     "a": "in nearly everybody",
+     "o": "in bodies with ovaries and a womb",
+     "t": "in bodies with testicles"
+    },
+    "items": [
+     {
+      "t": "The body grows fast for a while.",
+      "g": "a",
+      "e": {
+       "o": "gives-it-to-one-kind",
+       "t": "gives-it-to-one-kind"
+      }
+     },
+     {
+      "t": "Hair grows under the arms.",
+      "g": "a",
+      "e": {
+       "o": "gives-it-to-one-kind",
+       "t": "gives-it-to-one-kind"
+      }
+     },
+     {
+      "t": "Sweat gets a new smell.",
+      "g": "a",
+      "e": {
+       "o": "gives-it-to-one-kind",
+       "t": "gives-it-to-one-kind"
+      }
+     },
+     {
+      "t": "The skin gets oilier.",
+      "g": "a",
+      "e": {
+       "o": "gives-it-to-one-kind",
+       "t": "gives-it-to-one-kind"
+      }
+     },
+     {
+      "t": "Spots come on the face or back.",
+      "g": "a",
+      "e": {
+       "o": "gives-it-to-one-kind",
+       "t": "gives-it-to-one-kind"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Hair grows between the legs.",
+      "g": "a",
+      "e": {
+       "o": "gives-it-to-one-kind",
+       "t": "gives-it-to-one-kind"
+      }
+     },
+     {
+      "t": "Feet often grow before the legs do.",
+      "g": "a",
+      "e": {
+       "o": "gives-it-to-one-kind",
+       "t": "gives-it-to-one-kind"
+      }
+     },
+     {
+      "t": "Many get tired later in the evening.",
+      "g": "a",
+      "e": {
+       "o": "gives-it-to-one-kind",
+       "t": "gives-it-to-one-kind"
+      }
+     },
+     {
+      "t": "Moods change faster than before.",
+      "g": "a",
+      "e": {
+       "o": "gives-it-to-one-kind",
+       "t": "gives-it-to-one-kind"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Bones get longer and stronger.",
+      "g": "a",
+      "e": {
+       "o": "gives-it-to-one-kind",
+       "t": "gives-it-to-one-kind"
+      }
+     },
+     {
+      "t": "An egg cell ripens about once a month.",
+      "g": "o",
+      "e": {
+       "t": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "The womb sheds its lining, which is called a period.",
+      "g": "o",
+      "e": {
+       "t": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Small firm lumps form under the nipples, and then breasts.",
+      "g": "o",
+      "e": {
+       "t": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Whitish discharge appears some months before the first bleeding.",
+      "g": "o",
+      "e": {
+       "t": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "The womb grows.",
+      "g": "o",
+      "e": {
+       "t": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Cramps low in the belly can come with bleeding.",
+      "g": "o",
+      "e": {
+       "t": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "The time between two bleedings varies much at first.",
+      "g": "o",
+      "e": {
+       "t": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "The hips get wider.",
+      "g": "o",
+      "e": {
+       "t": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "A pad, a cup or period underwear is used some days a month.",
+      "g": "o",
+      "e": {
+       "t": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Estrogen is made in large amounts.",
+      "g": "o",
+      "e": {
+       "t": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Sperm are made.",
+      "g": "t",
+      "e": {
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "The voice drops by a lot, and it breaks on the way.",
+      "g": "t",
+      "e": {
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Semen comes out in sleep, which is called a wet dream.",
+      "g": "t",
+      "e": {
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "The testicles get larger; it is often the first sign.",
+      "g": "t",
+      "e": {
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "An erection comes without a reason.",
+      "g": "t",
+      "e": {
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "A beard slowly grows.",
+      "g": "t",
+      "e": {
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "The Adam’s apple stands out more.",
+      "g": "t",
+      "e": {
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "Testosterone is made in large amounts.",
+      "g": "t",
+      "e": {
+       "o": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "The chest swells a little for a while and then goes back.",
+      "g": "t",
+      "e": {
+       "o": "mixes-the-two-kinds"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The skin of the scrotum gets thinner and redder.",
+      "g": "t",
+      "e": {
+       "o": "mixes-the-two-kinds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "normal-ask-or-now",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "when",
+    "groups": {
+     "n": "normal spread",
+     "d": "ask a doctor or nurse",
+     "h": "get help now"
+    },
+    "items": [
+     {
+      "t": "Ana is 9 and has small lumps under her nipples.",
+      "g": "n",
+      "e": {
+       "d": "worries-about-the-spread",
+       "h": "worries-about-the-spread"
+      }
+     },
+     {
+      "t": "Omar, a boy of 13, sees no signs yet.",
+      "g": "n",
+      "e": {
+       "d": "worries-about-the-spread",
+       "h": "worries-about-the-spread"
+      }
+     },
+     {
+      "t": "Mei had her first period at 11, her friend at 14.",
+      "g": "n",
+      "e": {
+       "d": "worries-about-the-spread",
+       "h": "worries-about-the-spread"
+      }
+     },
+     {
+      "t": "One of Kim’s breasts grows faster than the other.",
+      "g": "n",
+      "e": {
+       "d": "worries-about-the-spread",
+       "h": "worries-about-the-spread"
+      }
+     },
+     {
+      "t": "Raj’s voice jumps in the middle of a word.",
+      "g": "n",
+      "e": {
+       "d": "worries-about-the-spread",
+       "h": "worries-about-the-spread"
+      }
+     },
+     {
+      "t": "Leo, 13, has a small sore swelling under one nipple.",
+      "g": "n",
+      "e": {
+       "d": "worries-about-the-spread",
+       "h": "worries-about-the-spread"
+      }
+     },
+     {
+      "t": "Zoe’s periods are new; one gap was four weeks, the next six.",
+      "g": "n",
+      "e": {
+       "d": "worries-about-the-spread",
+       "h": "worries-about-the-spread"
+      }
+     },
+     {
+      "t": "Ben has had a wet dream.",
+      "g": "n",
+      "e": {
+       "d": "worries-about-the-spread",
+       "h": "worries-about-the-spread"
+      }
+     },
+     {
+      "t": "Ines has whitish discharge that does not itch; no period yet.",
+      "g": "n",
+      "e": {
+       "d": "worries-about-the-spread",
+       "h": "worries-about-the-spread"
+      }
+     },
+     {
+      "t": "Tom is the shortest in class, and his voice has begun to change.",
+      "g": "n",
+      "e": {
+       "d": "worries-about-the-spread",
+       "h": "worries-about-the-spread"
+      }
+     },
+     {
+      "t": "Lin has some spots on her chin.",
+      "g": "n",
+      "e": {
+       "d": "worries-about-the-spread",
+       "h": "worries-about-the-spread"
+      }
+     },
+     {
+      "t": "Breasts begin to grow, and Ana is only 7.",
+      "g": "d",
+      "e": {
+       "n": "waits-too-long"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "At 14 and a half, Omar has no signs yet.",
+      "g": "d",
+      "e": {
+       "n": "waits-too-long"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Nothing has changed yet, and Mei, a girl, is almost 14.",
+      "g": "d",
+      "e": {
+       "n": "waits-too-long"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "No period has come so far, and Kim is 15.",
+      "g": "d",
+      "e": {
+       "n": "waits-too-long"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Raj is 8 and his voice is breaking.",
+      "g": "d",
+      "e": {
+       "n": "waits-too-long"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Zoe’s cramps keep her in bed every month.",
+      "g": "d",
+      "e": {
+       "n": "waits-too-long"
+      }
+     },
+     {
+      "t": "Ines has to change her pad every hour or two.",
+      "g": "d",
+      "e": {
+       "n": "waits-too-long"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Ines’s discharge smells bad and itches.",
+      "g": "d",
+      "e": {
+       "n": "waits-too-long"
+      }
+     },
+     {
+      "t": "Ben’s puberty began and has stood still for a long time.",
+      "g": "d",
+      "e": {
+       "n": "waits-too-long"
+      }
+     },
+     {
+      "t": "Lin’s spots are deep and hurt.",
+      "g": "d",
+      "e": {
+       "n": "waits-too-long"
+      }
+     },
+     {
+      "t": "Tom has been low for more than two weeks.",
+      "g": "d",
+      "e": {
+       "n": "waits-too-long"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Leo suddenly has strong pain in one testicle.",
+      "g": "h",
+      "e": {
+       "n": "waits-with-an-emergency",
+       "d": "waits-with-an-emergency"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Ben’s testicle hurts, and he throws up.",
+      "g": "h",
+      "e": {
+       "n": "waits-with-an-emergency",
+       "d": "waits-with-an-emergency"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Raj was hit between the legs an hour ago, and it still hurts badly.",
+      "g": "h",
+      "e": {
+       "n": "waits-with-an-emergency",
+       "d": "waits-with-an-emergency"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Zoe bleeds so heavily that she nearly faints.",
+      "g": "h",
+      "e": {
+       "n": "waits-with-an-emergency",
+       "d": "waits-with-an-emergency"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Mei uses a tampon and has a sudden high fever, a rash and is confused.",
+      "g": "h",
+      "e": {
+       "n": "waits-with-an-emergency",
+       "d": "waits-with-an-emergency"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Ines has strong belly pain that gets worse and worse.",
+      "g": "h",
+      "e": {
+       "n": "waits-with-an-emergency",
+       "d": "waits-with-an-emergency"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Omar cannot pass any water and is in great pain.",
+      "g": "h",
+      "e": {
+       "n": "waits-with-an-emergency",
+       "d": "waits-with-an-emergency"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Tom thinks of ending his life.",
+      "g": "h",
+      "e": {
+       "n": "waits-with-an-emergency",
+       "d": "waits-with-an-emergency"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Somebody has touched Lin between the legs and told her to keep quiet.",
+      "g": "h",
+      "e": {
+       "n": "waits-with-an-emergency",
+       "d": "waits-with-an-emergency"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Kim gets pale, dizzy and weak during a heavy period.",
+      "g": "h",
+      "e": {
+       "n": "waits-with-an-emergency",
+       "d": "waits-with-an-emergency"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Ana passes out and does not wake up.",
+      "g": "h",
+      "e": {
+       "n": "waits-with-an-emergency",
+       "d": "waits-with-an-emergency"
+      },
+      "w": "w18"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-band-and-not-a-date",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "first signs in girls: 8 to 13",
+      "p": "Ana, 9, has begun; Mei, 12, has not",
+      "a": "both lie in the band; by 13 without a sign Mei would ask a doctor"
+     },
+     {
+      "b": "first signs in boys: 9 to 14",
+      "p": "Omar, 13, has not begun; Raj, 10, has",
+      "a": "both lie in the band; by 14 without a sign Omar would ask a doctor"
+     },
+     {
+      "b": "first period: most between 11 and 14, on average between 12 and 13",
+      "p": "Kim got hers at 11, Lin is 14 and waits",
+      "a": "both are normal; at 15 without one Lin would ask a doctor"
+     },
+     {
+      "b": "fastest growing: about one year after the first signs in girls, about two years after in boys",
+      "p": "Zoe is taller than Ben this year",
+      "a": "girls often grow earlier; it says nothing about who will be taller later"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a line from 7 to 17 years and color this band: {b} | two invented people: {p}",
+   "ask": "mark both of them on the line | what does the band tell about each? what does it not tell? | compare: {a} | then explain to somebody why average does not mean right: how many people lie exactly on the average? | last: find a mistake in this sentence: “He is late, so something is wrong with him”",
+   "watch": [
+    {
+     "see": "you say: “Inside the band both are normal”",
+     "means": "you read it as a spread, not as a goal",
+     "next": "next, say what the edge of the band is good for"
+    },
+    {
+     "see": "you took the middle for the right age",
+     "means": "many tables look like that",
+     "next": "next, invent five people who are all normal and none of them at the middle"
+    },
+    {
+     "see": "you looked for yourself on the line",
+     "means": "most people do",
+     "next": "that is private; if you are near or past an edge, or worried, ask a doctor or nurse; you can ask to talk alone"
+    },
+    {
+     "see": "your body goes another way than both bands",
+     "means": "some bodies do, from birth or for another reason, or with medical help",
+     "next": "you are not alone; a doctor can explain what holds for you, and you decide whom you tell"
+    }
+   ],
+   "safety": "invented people; nobody measures, compares or shows a body"
+  },
+  {
+   "id": "answer-a-letter",
+   "can": "letter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“All my friends have started. I look like a child, and they laugh.” (a boy, 13)",
+      "f": "between 9 and 14 is usual; laughing about bodies is not all right; if nothing has begun by 14, a doctor can check"
+     },
+     {
+      "l": "“There was blood in my underwear and I thought I was ill. Nobody had told me.” (a girl, 10)",
+      "f": "it is most likely her first period, and not an illness; a pad helps; a grown-up, a school nurse or a relative can show how; some start at 10"
+     },
+     {
+      "l": "“My father brings me up alone and I cannot ask him about pads.” (12)",
+      "f": "a school nurse, an aunt, a doctor or a pharmacist hears this every day; a note to the father works too: please buy pads"
+     },
+     {
+      "l": "“I am trans, and everything that changes feels wrong.” (13)",
+      "f": "others feel that too; it is no fault and nothing to be ashamed of; a grown-up you trust and a doctor who knows about it can listen; nobody has to decide anything today; too much to bear: call or text 988"
+     },
+     {
+      "l": "“I woke up with a sticky wet spot on the sheet. Did I do something bad?” (12)",
+      "f": "most likely a wet dream; the body does it by itself, asleep, and nobody chooses it; put the sheet in the wash; if it was urine, that is no fault either, and a doctor or nurse can help"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented letter: {l}",
+   "ask": "answer in four or five sentences: say first that it is good to ask; then the fact; then what can be done, and who can help | facts you may use: {f} | cross out words such as embarrassing, gross or finally | read it with the eyes of the letter writer: do you feel laughed at, or taken seriously? | last: which sentence of yours would you also like to hear from a doctor?",
+   "watch": [
+    {
+     "see": "your answer has a fact and a person to go to",
+     "means": "that helps most",
+     "next": "next, make it shorter by one sentence"
+    },
+    {
+     "see": "you wrote: “Do not worry”",
+     "means": "it is meant well, but it stops nobody from worrying",
+     "next": "next, put a fact in its place"
+    },
+    {
+     "see": "you are not sure of a fact",
+     "means": "then do not guess about bodies",
+     "next": "next, write: “Ask a nurse or a doctor”"
+    },
+    {
+     "see": "one of the letters could be yours",
+     "means": "many people have written the same",
+     "next": "ask a doctor, a nurse or a grown-up you trust; you can say: “I would like to ask something about my body, alone”"
+    },
+    {
+     "see": "this makes you think of somebody who hurts, threatens or touches you, at home or anywhere",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented letters | no pictures of bodies, not of yourself and not of others; if somebody asks you for one: send nothing, it is not your fault, tell a grown-up; 1-800-843-5678, day and night, or report.cybertip.org"
+  }
+ ],
+ "left_out": {
+  "sex and having children": "reproductive-system-basics follows",
+  "feelings in detail": "emotional-changes-in-adolescence has them",
+  "pictures and tasks on one’s own body": "none, on purpose",
+  "weight": "left out; a doctor speaks about it with one person at a time"
+ },
+ "sources": [
+  "https://www.healthychildren.org/English/ages-stages/gradeschool/puberty/Pages/Physical-Development-of-School-Age-Children.aspx",
+  "https://www.nhs.uk/conditions/early-or-delayed-puberty/",
+  "https://www.nemours.org/kidshealth/teens/articles/puberty.html",
+  "https://www.nhs.uk/conditions/testicle-pain/",
+  "https://www.nhs.uk/conditions/toxic-shock-syndrome/",
+  "https://kidshealth.org/en/kids/puberty.html (summary only: discharge, uneven breasts, swelling in boys, wet dreams, first period at 12 or 13)",
+  "https://www.healthychildren.org/English/health-issues/conditions/genitourinary-tract/Pages/Menstrual-Disorders.aspx (summary only: a change of pad every 1 to 2 hours, longer than 7 days)",
+  "https://www.merckmanuals.com/home/quick-facts-children-s-health-issues/hormonal-disorders-in-children/delayed-puberty (summary only: 13, 14 and 15 years)",
+  "https://www.childhelphotline.org/",
+  "first period: most between 11 and 14; later evening tiredness; feet first; hip width: from memory"
+ ],
+ "lines": {
+  "whose": "a change in puberty. in which bodies does it come?",
+  "whose.a": "the hormones of puberty act on skin, hair, bones and brain in all bodies",
+  "whose.w1": "the hormones of puberty act on skin, hair, bones and brain in all bodies | nearly everybody has some; it is not dirt",
+  "whose.w2": "the hormones of puberty act on skin, hair, bones and brain in all bodies | hormones are one reason among several",
+  "whose.o": "it needs these organs or the hormones that they make in large amounts",
+  "whose.t": "it needs these organs or the hormones that they make in large amounts",
+  "whose.w3": "it needs these organs or the hormones that they make in large amounts | it comes from the changing hormones and usually goes away within months to a few years",
+  "when": "an invented person wonders. what fits?",
+  "when.n": "it is common; whoever is worried may still ask",
+  "when.d": "it can wait some days, not months; it is often harmless or can be treated",
+  "when.w1": "it can wait some days, not months; it is often harmless or can be treated | before 8 in girls: a doctor looks for the reason",
+  "when.w2": "it can wait some days, not months; it is often harmless or can be treated | none by 14 in boys: a doctor checks; most are only late",
+  "when.w3": "it can wait some days, not months; it is often harmless or can be treated | none by 13 in girls: a doctor checks; most are only late",
+  "when.w4": "it can wait some days, not months; it is often harmless or can be treated | none by 15: time to ask",
+  "when.w5": "it can wait some days, not months; it is often harmless or can be treated | before 9 in boys: a doctor looks for the reason",
+  "when.w6": "it can wait some days, not months; it is often harmless or can be treated | that is heavy; if she is dizzy, faint or very pale as well: help now",
+  "when.w7": "two weeks is long enough: tell a grown-up you trust today and ask a doctor, nurse or counselor this week; it can be treated | if it is too much to bear, or he thinks of hurting himself: call or text 988 in the US, day or night; danger now: 911",
+  "when.h": "tell a grown-up at once and go to the emergency room, or call 911",
+  "when.w8": "tell a grown-up at once and go to the emergency room, or call 911 | it may be twisted; hours count: emergency room at once, also at night",
+  "when.w9": "tell a grown-up at once and go to the emergency room, or call 911 | it may be twisted; hours count: emergency room at once",
+  "when.w10": "tell a grown-up at once and go to the emergency room, or call 911 | emergency room now",
+  "when.w11": "tell a grown-up at once and go to the emergency room, or call 911 | 911 or the emergency room now",
+  "when.w12": "tell a grown-up at once and go to the emergency room, or call 911 | it may be toxic shock, which is rare: take the tampon out if she can, 911",
+  "when.w13": "tell a grown-up at once and go to the emergency room, or call 911 | emergency room now; it can be many things, and one of them is the appendix",
+  "when.w14": "tell a grown-up at once and go to the emergency room, or call 911 | emergency room now",
+  "when.w15": "call or text 988, day or night; 911 if he is in danger now; he should not be alone",
+  "when.w16": "it is not your fault, also if you froze or said yes out of fear; a report is right even if somebody asked for silence; 911 if there is danger now; Childhelp 1-800-422-4453, call day or night, or text GO; a doctor can help soon, also when nothing hurts; tell a grown-up you trust",
+  "when.w17": "tell a grown-up at once and go to the emergency room, or call 911 | pale, dizzy and weak can mean that too much blood is lost; 911 if she passes out",
+  "when.w18": "call 911 at once and shout for a grown-up; somebody who does not wake up cannot wait"
+ }
+}

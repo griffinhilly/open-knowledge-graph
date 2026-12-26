@@ -1,0 +1,175 @@
+{
+ "title": "System updates",
+ "intro": "You are learning what updates change, when they take effect and which ones are real.",
+ "errors": {
+  "takes-repair-for-hole": {
+   "means": "You may be taking a repair for a security fix, or the reverse.",
+   "next": "Ask whether it only annoys you or lets somebody in."
+  },
+  "takes-new-for-safe": {
+   "means": "You may be taking a new feature for a safety fix.",
+   "next": "Ask what somebody could have done before."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  },
+  "thinks-fetched-is-done": {
+   "means": "You may think a downloaded update protects you already.",
+   "next": "Ask whether the old program is still running."
+  },
+  "fears-each-update": {
+   "means": "You may think updates only do harm.",
+   "next": "Ask which risk grows with each week of waiting."
+  },
+  "follows-the-loud-window": {
+   "means": "You may be taking an update from a web page or a caller.",
+   "next": "Open the settings yourself. Does it say the same there?"
+  },
+  "waits-for-ever": {
+   "means": "You may be putting it off without a date.",
+   "next": "Choose an hour when nobody needs the device."
+  }
+ },
+ "tasks": {
+  "what-kind-of-change": {
+   "title": "What kind of change?",
+   "about": "This checks that you can tell security fixes, repairs and new features apart."
+  },
+  "is-it-in-force": {
+   "title": "Is it in force?",
+   "about": "This checks that you know when an update works and which notices are real."
+  },
+  "an-hour-that-suits": {
+   "title": "An hour that suits",
+   "materials": "paper, a pencil",
+   "setup": "The case: {h}",
+   "say": "Plan it: whom to ask, what to save, power, room, Wi-Fi and hour. Name three checks for afterwards. One plan:\n{g}\nWhat if it goes wrong: who can help, and where is the second copy? Write a ten-word note for the device. How does your plan change if the notes say the hole is already being used?",
+   "safety": "This is a plan on paper. Nobody updates a device without its owner.",
+   "watch": [
+    {
+     "see": "If the hour suits only you:",
+     "means": "Then somebody else presses “later.”",
+     "next": "Ask who uses it before breakfast."
+    },
+    {
+     "see": "If you forget the restart:",
+     "means": "Then the old version still runs.",
+     "next": "Make it a step of its own in the plan."
+    },
+    {
+     "see": "If you want to do it behind the owner’s back:",
+     "means": "You mean well, but it is not your device.",
+     "next": "Write what you would say to the person."
+    },
+    {
+     "see": "If your plan has no check at the end:",
+     "means": "Then you only trust the progress bar.",
+     "next": "Name what would hurt most if it failed, such as the alarm."
+    }
+   ],
+   "values": {
+    "a laptop for three people: a school report until nine in the evening, a parent’s shift plan at six in the morning, films on Sunday": "A laptop for three people. A school report is due until nine at night, a parent needs shift plans at six in the morning, and Sunday is for films.",
+    "at night on a weekday after nine, plugged in; the report saved; done before six": "On a weekday after nine at night, plugged in, with the report saved, done before six.",
+    "a phone that is also the alarm clock, with 2 GB of room left": "A phone that is also the alarm clock, with 2 GB of room left.",
+    "in the afternoon, not at night; make room first; check the alarm afterward": "In the afternoon, not at night. Make room first, and check the alarm afterwards.",
+    "a library with ten public computers, open from ten to six": "A library with ten public computers, open from ten to six.",
+    "before ten; one computer first, the others when it works": "Before ten. Update one computer first, and the others once it works.",
+    "a tablet with which a grandmother reads the news; it asks for a restart every day, and she always presses “later”": "A grandmother reads the news on a tablet. It asks for a restart every day, and she always presses “later.”",
+    "choose a fixed hour with her; show where the real notice stands; she keeps control": "Choose a fixed hour with her and show where the real notice appears. She stays in charge."
+   }
+  },
+  "now-or-later": {
+   "title": "Now or later?",
+   "materials": "two sheets of paper, a pencil",
+   "setup": "The update: {u}",
+   "say": "Sheet one: three reasons to install now. Sheet two: three reasons to wait. Argue both well, aloud or with a partner, and swap sides after two minutes. Which reason survives if the other side is right? Give your call and a last day. Compare:\n{a}\nWhat news would turn your call round?",
+   "watch": [
+    {
+     "see": "If one sheet stays empty:",
+     "means": "Then you know only your own side.",
+     "next": "Think of somebody with an exam tomorrow, or somebody with stolen data."
+    },
+    {
+     "see": "If you say “later” without a day:",
+     "means": "“Later” is not a plan.",
+     "next": "Write a date."
+    },
+    {
+     "see": "If you treat all updates alike:",
+     "means": "They differ in hurry and in risk.",
+     "next": "Find which of the three kinds are in the package."
+    },
+    {
+     "see": "If you say makers only want to sell new devices:",
+     "means": "That is a fair question, but it closes no hole.",
+     "next": "Check which updates this holds for."
+    }
+   ],
+   "values": {
+    "a small package: “closes two security holes”": "A small package that “closes two security holes.”",
+    "little can go wrong, and the hole is open meanwhile: at once, or tonight": "Little can go wrong, and the hole stays open meanwhile. Do it at once, or tonight.",
+    "a new main version, out for three days; the old one still gets fixes": "A new main version, out for three days. The old one still gets fixes.",
+    "waiting some weeks costs little; first a second copy of the files": "Waiting a few weeks costs little. Make a second copy of your files first.",
+    "a new main version; for the old one the fixes end next month": "A new main version, and the old one gets no fixes after next month.",
+    "plan it within the month: copy, a free afternoon, somebody to help": "Plan it within the month: a copy, a free afternoon and somebody to help.",
+    "a package with a new look and one closed hole, together": "A package with a new look and one closed hole together.",
+    "the hole decides: take it; one gets used to the look": "The hole decides it, so take it. You get used to the look."
+   }
+  }
+ },
+ "lines": {
+  "note": "A line from an update’s notes. What kind of change is it? Tap one. Then tap the check mark.",
+  "note.s": "Somebody could have got in, read or changed something without permission.",
+  "note.r": "Something did not work right, but nobody could get in by it.",
+  "note.n": "The device now does or shows something that it did not before.",
+  "force.i1": "Which version runs during this week? Tap one. Then tap the check mark.",
+  "force.i1.why": "Parts that are in use can only be swapped at a restart.",
+  "force.i2": "What is done? Tap one. Then tap the check mark.",
+  "force.i2.why": "An update goes through three steps: fetch, install and restart.",
+  "force.i3": "What do you do? Tap one. Then tap the check mark.",
+  "force.i3.why": "The device itself knows whether it needs an update.",
+  "force.i4": "What is right? Tap one. Then tap the check mark.",
+  "force.i4.why": "Microsoft and the FTC, a US consumer agency, call such calls tricks.",
+  "force.i5": "How soon do you do it? Tap one. Then tap the check mark.",
+  "force.i5.why": "Somebody is already trying the door.",
+  "force.i6": "What is sensible? Tap one. Then tap the check mark.",
+  "force.i6.why": "The large change can wait until you have time and a second copy.",
+  "force.i7": "Who is worse off from that day on? Tap one. Then tap the check mark.",
+  "force.i7.why": "The fix also shows attackers where the hole was.",
+  "force.i8": "What is true? Tap one. Then tap the check mark.",
+  "force.i8.why": "That it runs says nothing about holes.",
+  "force.i9": "What does that mean for a computer with it? Tap one. Then tap the check mark.",
+  "force.i9.why": "Microsoft offers extra updates for a time or a newer Windows; the owner decides.",
+  "force.i10": "What comes first? Tap one. Then tap the check mark.",
+  "force.i10.why": "Ask its owner before you move films elsewhere.",
+  "force.i11": "What is needed at once? Tap one. Then tap the check mark.",
+  "force.i11.why": "Power lost in the middle can stop the device from starting.",
+  "force.i12": "Is it up to date? Tap one. Then tap the check mark.",
+  "force.i12.why": "After a long rest, let it update first.",
+  "force.i13": "What is a good next step? Tap one. Then tap the check mark.",
+  "force.i13.why": "Fix the one fault, because without updates the holes stay open.",
+  "force.i14": "What is weak in this argument? Tap one. Then tap the check mark.",
+  "force.i14.why": "Luck so far does not close a hole.",
+  "force.i15": "What is missing? Tap one. Then tap the check mark.",
+  "force.i15.why": "One bad case does not show how often, or what the other side costs.",
+  "force.i16": "Does the browser matter too? Tap one. Then tap the check mark.",
+  "force.i16.why": "Programs have their own updates.",
+  "force.i17": "Does it need updates? Tap one. Then tap the check mark.",
+  "force.i17.why": "Tell the person who looks after it; the maker’s page says how.",
+  "force.i18": "What is your part? Tap one. Then tap the check mark.",
+  "force.i18.why": "The school chooses, but without the restart the update does not work.",
+  "force.i19": "What is most likely in it? Tap one. Then tap the check mark.",
+  "force.i19.why": "Many makers use the last number for small steps; the notes say more.",
+  "force.i20": "What follows for you? Tap one. Then tap the check mark.",
+  "force.i20.why": "The other 41 came after the fix, so updates help against those.",
+  "force.i21": "Which habit fits best? Tap one. Then tap the check mark.",
+  "force.i21.why": "A month is already too long.",
+  "force.i22": "What is best? Tap one. Then tap the check mark.",
+  "force.i22.why": "A fixed hour beats “later,” so save your work and plug in.",
+  "force.i23": "How can you find out? Tap one. Then tap the check mark.",
+  "force.i23.why": "A window cannot fake the way you go yourself.",
+  "force.i24": "Must you use it? Tap one. Then tap the check mark.",
+  "force.i24.why": "New features can mostly be refused, and the fixes come anyway."
+ }
+}

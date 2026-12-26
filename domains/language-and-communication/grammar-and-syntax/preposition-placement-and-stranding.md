@@ -20,60 +20,86 @@ status: validated
 # Preposition Placement and Sentence-Final Prepositions
 
 ## Core Idea
-The prescriptive rule "don't end sentences with prepositions" is often taught, but linguistically, English grammar naturally allows prepositions at the end of sentences: "What are you looking for?" (not the awkward "For what are you looking?"). Preposition stranding is grammatically correct in modern English, especially in questions and relative clauses.
+In “What are you looking at?” the preposition “at” stays at the end, and its object “what” stands at the front. This is called preposition stranding. It is good English, spoken and written, and very old. You can also say “the town in which we live,” which sounds more formal than “the town we live in.” Choose by your reader, since a natural sentence is better than one bent to keep an old school rule.
 
 ## How It's Best Learned
-Recognize that ending sentences with prepositions is acceptable in modern English, especially in informal contexts and questions. When writing formally, be aware of this traditional rule but understand that following it sometimes creates unnatural constructions.
+1. Find the preposition at the end and ask what it belongs to: “at what?” or “in what?”
+2. If the answer is further up in the sentence, the preposition can move: “the chair on which she sat.”
+3. If there is no answer, it is a particle and belongs to the verb, as in “The plane took off.” Leave it alone.
+4. When you move a preposition, take it away from the end. Do not write “the town in which we live in.”
+5. Read both versions aloud and think of your reader.
+6. If both sound odd, build the sentence anew: “We are proud of these results.”
+
+If you are stuck, make it a plain sentence: “we live in the town.”
 
 ## Common Misconceptions
-- Accepting prescriptive rules about prepositions without understanding that modern English allows them at sentence ends.
-- Overcorrecting sentences to avoid ending with prepositions, making them sound awkward or unnatural.
+- You think that a sentence must not end with a preposition such as “to” or “for.” Good writers have always done it.
+- You move it to the front but also leave it behind: “the town in which we live in.”
+- You drop it: “the town which we live.”
+- You move a particle, which belongs to the verb. “Up with which I will not put” is a joke on that.
+- You think that the formal version is the better one. It is better for some readers only.
 
 ## Questions
 
 ```yaml
-- question: "A student revises 'Who are you talking to?' into 'To whom are you talking?' to avoid ending with a preposition. Which statement best describes this revision?"
+- question: "Which version of “the town we live in” has something wrong with it?"
   type: multiple-choice
   options:
-    - "It corrects a grammatical error that makes the original sentence technically wrong"
-    - "It changes the register from informal to formal, but both sentences are grammatically correct"
-    - "It introduces an error by using 'whom' in a position where 'who' is required"
-    - "It is required in written English but acceptable to skip in speech"
-  answer: 1
-  explanation: "Both sentences are grammatically correct. Preposition stranding is a natural feature of English syntax, not an error. The revision changes register — from casual/conversational to formal — but does not fix a grammatical problem. The choice between the two forms is rhetorical: what audience, what context, what degree of formality is appropriate? Conflating register with grammar is the core confusion this topic addresses."
+    - "the town that we live in"
+    - "the town in which we live"
+    - "the town in which we live in"
+    - "the town where we live"
+  answer: 2
+  explanation: "In that one, “in” stands there twice, and one of the two must go. The other three are good, and they differ only in tone."
 
-- question: "The rule against ending sentences with prepositions was modeled on Latin. The most accurate explanation of why this creates a problem for English is:"
+- question: "The poet Dryden blamed an older writer for a preposition at the end. When was that, and what followed?"
   type: multiple-choice
   options:
-    - "Latin is a dead language whose grammar conventions no longer apply"
-    - "Latin cannot strand prepositions because of its case-based structure, but English grammar has always worked differently and naturally produces stranded prepositions"
-    - "The rule only applied to formal written Latin, not to spoken registers that more closely resemble English"
-    - "English borrowed too much vocabulary from Latin for the grammatical rule to transfer cleanly"
+    - "In 1066; English changed at once and for good."
+    - "In 1672; many school books took it up as a rule."
+    - "In 1941; Churchill made a joke of it on the radio."
+    - "In 1800; it was made a law."
   answer: 1
-  explanation: "Latin's case system handles grammatical relationships differently — word endings mark the role of each word, so prepositions don't need to stay near their objects for the sentence to parse. English has no such case system; it relies on word order, and preposition stranding is a natural consequence of English syntax. Importing the Latin constraint produces constructions nobody would naturally say. Preposition stranding has existed in English since Old English — the prescriptive rule is the newcomer."
+  explanation: "The habit is much older than the rule: it is found in English from the earliest times. Most guides today do not share the rule."
 
-- question: "Preposition stranding is grammatically natural in English questions ('What are you waiting for?') and relative clauses ('the policy he argued against')."
+- question: "“What are you waiting for?” and “the plan he argued against” are both natural English."
   type: true-false
   answer: true
-  explanation: "True. These constructions are not errors — they are standard English syntax in which the object of a preposition has moved to the front of the clause, leaving the preposition in its natural position at the end. Native speakers produce these automatically. The prescriptive rule is an artificial 17th-century imposition that conflicts with how English has always worked."
+  explanation: "In both, the preposition stands at the end, and its object is further up. This is good English, and it is very old. Most guides today do not share the rule against it."
 
-- question: "In formal academic writing, ending a sentence with a preposition is always a grammatical error that must be corrected."
+- question: "In “At noon the plane took off,” the word “off” could be moved to the front with “which.”"
   type: true-false
   answer: false
-  explanation: "False. Formal contexts often call for avoiding terminal prepositions as a matter of register and audience expectation — but not because stranding is grammatically wrong. The decision is rhetorical: will the terminal preposition distract this audience? Can I rephrase naturally? If the 'corrected' pied-piped version sounds contorted, the stranded form may be preferable even in formal writing. Grammar and style are different concerns."
+  explanation: "“Off” is a particle and belongs to the verb: “take off” means leave the ground. No word further up goes with it. Compare “the roof it fell off,” which can become “the roof off which it fell.”"
 
-- question: "What is the difference between descriptive and prescriptive grammar, and why does this distinction matter for evaluating the rule against terminal prepositions?"
+- question: "Your friend changes “What are you waiting for?” into “For what are you waiting?” in a story. What do you say?"
   type: short-answer
-  answer: "Descriptive grammar describes how speakers actually use language; prescriptive grammar dictates how some authority says they should. The no-terminal-preposition rule is prescriptive — invented to match Latin norms — while descriptively, English allows and naturally produces preposition stranding."
-  explanation: "The distinction matters because it reveals the rule's actual status: a stylistic preference tied to formal registers, not a fact about English grammar. Knowing this frees writers to make deliberate choices — following the rule in formal contexts where audiences expect it, ignoring it where the 'corrected' version would sound stilted and unnatural. The goal is rhetorical calibration, not obedience to authority."
+  answer: "Both are English. The first is what people say, so it fits a story. The second sounds stiff. It may fit if the person in the story likes to talk like that."
+  explanation: "A good answer speaks of the reader or the speaker, not of a mistake."
 ```
 
 ## Explainer
 
-You already know that **prepositional phrases** attach to nouns or verbs to add information about location, direction, time, or relationships: "She talked *to the manager*," "He looked *at the painting*." In these examples, the preposition and its object stay together as a unit. **Preposition stranding** is what happens when the object of the preposition moves elsewhere in the sentence — to the front, or out entirely — leaving the preposition behind at the end: "Who did she talk *to*?" "That's the painting he looked *at*."
+An old joke tells of a man who was told never to end a sentence with a preposition. He answered: “That is something up with which I will not put.”
 
-The rule against ending sentences with prepositions is one of the most famous prescriptive rules in English — and one of the least grounded in how English actually works. It was invented in the 17th century by grammarians like John Dryden, who modeled their prescriptions on Latin. Latin cannot strand prepositions because its grammar is structured differently; but English is not Latin, and borrowing that constraint produces sentences nobody would naturally say. The alleged correction of "Who are you going with?" into "With whom are you going?" is grammatically possible but stylistically unnatural in most contexts. Winston Churchill is often (possibly apocryphally) credited with the retort: "This is the sort of arrant pedantry up with which I will not put."
+People say it was Churchill. But the oldest version anybody has found, from 1941, tells it of a schoolmaster. So it is a good joke with an unknown inventor.
 
-Understanding this distinction — between **descriptive** and **prescriptive** grammar — is the deeper lesson here. Descriptive grammar describes how speakers actually use language; prescriptive grammar prescribes how some authority thinks they should. Neither is simply "correct." Formal writing contexts — academic papers, legal documents, professional correspondence — often call for avoiding terminal prepositions as a matter of register and audience expectation, not because stranding is grammatically wrong. Informal speech and writing rarely calls for the contortion.
+What is the rule about? Words such as “at,” “in,” “to,” “for” and “with” are called **prepositions**. Mostly they stand before their **object**, the word they point to: “at the picture.”
 
-The practical skill is calibration: know that preposition stranding is a natural feature of English syntax in questions ("What are you waiting *for*?") and relative clauses ("the policy he argued *against*"), and also know that certain audiences and contexts expect the traditional pied-piped form ("the policy *against* which he argued"). Choosing between them is a rhetorical decision, not a grammatical one. The goal is not to blindly obey the prescriptive rule or to reflexively reject it, but to deploy the form that serves your purpose and audience without creating constructions so awkward they distract from your meaning.
+In a question the object goes to the front: “What are you looking at?” The word “at” stays behind. The same happens with “which,” or with nothing at all: “the picture we looked at.”
+
+Is that wrong? No. It is found in English from the earliest times. The rule against it became known when the poet John Dryden blamed an older writer for it in 1672. School books passed it on, and most guides today do not share it.
+
+The other form is good, too: “the town in which we live.” It sounds more formal.
+
+Work through this example: move “on” to the front in “the ladder she stood on.”
+
+1. Make a plain sentence: “she stood on the ladder.”
+2. Let “which” take the place of the ladder: “on which.”
+3. Keep the rest: “she stood.”
+4. Put it together: “the ladder on which she stood.”
+5. Check the end. There is no second “on.”
+
+Some small words cannot move. In “The plane took off” and “What did you make up?” the words “off” and “up” belong to the verb. Such a word is called a **particle**. That is why the joke is so crooked: “put up with” is one verb of three words.
+
+So listen. Which version would your reader not even notice? That one is mostly right.

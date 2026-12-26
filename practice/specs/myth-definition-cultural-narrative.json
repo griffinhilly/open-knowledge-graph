@@ -1,0 +1,800 @@
+{
+ "topic": "myth-definition-cultural-narrative",
+ "learner": "self",
+ "jobs": {
+  "how-is-it-told": "the definition by the way of telling",
+  "two-meanings": "tell the two meanings of one word apart",
+  "what-the-story-does": "new use: ask what a myth does, and find the claim that goes too far",
+  "a-myth-for-today": "produce, with a counterexample to test"
+ },
+ "understand": {
+  "scholar": "for scholars a myth is a story that a people tells as true and important, often about gods and beginnings",
+  "everyday": "in everyday speech “myth” means a false belief; the two meanings must not be mixed",
+  "three": "many scholars set myth beside legend and folktale: a myth is held to be true and set in the first times, a legend is told as true about people in history, a folktale is told as fiction",
+  "limits": "not every people draws these lines; the same story can be holy in one place and a tale in another",
+  "does": "a myth may explain, give a model, bind a group, or support a ruler; one myth can do several of these",
+  "respect": "people seldom call their own holy stories myths; say how you use the word"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells myth, legend and folktale apart by how they are told"
+  },
+  "word": {
+   "claim": "explain",
+   "does": "tells which meaning the word “myth” has in a sentence"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "asks what a myth does and corrects a claim that goes too far"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "writes a short origin story and tests it against the definition"
+  }
+ },
+ "errors": {
+  "takes-it-for-myth": {
+   "looks": "calls it a myth",
+   "suggests": "gods or wonders may appear in all three",
+   "next": "ask: is it held to be true, and does it tell how the world came to be as it is?"
+  },
+  "takes-it-for-legend": {
+   "looks": "calls it a legend",
+   "suggests": "a place or a name may appear without a claim",
+   "next": "ask: does the teller say that it happened to people, at a place, in history?"
+  },
+  "takes-it-for-folktale": {
+   "looks": "calls it a folktale",
+   "suggests": "it may sound like one",
+   "next": "ask: do teller and listeners know that it is made up?"
+  },
+  "reads-story": {
+   "looks": "reads “myth” as a story of a people",
+   "suggests": "the word stands near something old",
+   "next": "try to put “false belief” in its place; does it fit?"
+  },
+  "reads-false-belief": {
+   "looks": "reads “myth” as a false belief",
+   "suggests": "the sentence may speak of truth in passing",
+   "next": "try to put “old sacred story” in its place; does it fit?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-is-it-told",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "told",
+    "groups": {
+     "m": "a myth",
+     "l": "a legend",
+     "f": "a folktale"
+    },
+    "items": [
+     {
+      "t": "At the feast the priest tells how the god made the first people. Nobody doubts it.",
+      "g": "m",
+      "e": {
+       "l": "takes-it-for-legend",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "They say that since that day the sea has been salty, and they thank the god for it.",
+      "g": "m",
+      "e": {
+       "l": "takes-it-for-legend",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Before there was sun or moon, two gods parted earth and heaven, the elders teach.",
+      "g": "m",
+      "e": {
+       "l": "takes-it-for-legend",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The story tells why people must die. It is told at burials, with great care.",
+      "g": "m",
+      "e": {
+       "l": "takes-it-for-legend",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "In Babylon a poem told how the god Marduk made the world and became king of the gods.",
+      "g": "m",
+      "e": {
+       "l": "takes-it-for-legend",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“That is how the first fire came to us,” ends the singer, and all bow their heads.",
+      "g": "m",
+      "e": {
+       "l": "takes-it-for-legend",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The holy song tells where the river came from, and only trained people may sing it.",
+      "g": "m",
+      "e": {
+       "l": "takes-it-for-legend",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Each year the people act out how their first mother came out of the earth.",
+      "g": "m",
+      "e": {
+       "l": "takes-it-for-legend",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "In the first days, the elders teach, a god parted the one language that animals and people shared.",
+      "g": "m",
+      "e": {
+       "l": "takes-it-for-legend",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A goddess gave the first seeds. For that reason the first grain is brought to her.",
+      "g": "m",
+      "e": {
+       "l": "takes-it-for-legend",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“My uncle’s neighbor saw her at the bridge, in the winter of 1962.”",
+      "g": "l",
+      "e": {
+       "m": "takes-it-for-myth",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "They still show you the stone on which the saint is said to have rested.",
+      "g": "l",
+      "e": {
+       "m": "takes-it-for-myth",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "In this harbor the captain is said to have buried his gold before he was caught.",
+      "g": "l",
+      "e": {
+       "m": "takes-it-for-myth",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Some believe that the old general sleeps in that mountain and will come back.",
+      "g": "l",
+      "e": {
+       "m": "takes-it-for-myth",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The guide tells which window the lady jumped from, and half of the visitors believe it.",
+      "g": "l",
+      "e": {
+       "m": "takes-it-for-myth",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“It is true, it was in the next town,” says the boy about the driver and his strange guest.",
+      "g": "l",
+      "e": {
+       "m": "takes-it-for-myth",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A shepherd found the spring there, people say, when the plague was in the land.",
+      "g": "l",
+      "e": {
+       "m": "takes-it-for-myth",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The town got its name when the duke shot a bear here, so the chronicle claims.",
+      "g": "l",
+      "e": {
+       "m": "takes-it-for-myth",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Sailors swear that a ship without a crew was seen off this cape.",
+      "g": "l",
+      "e": {
+       "m": "takes-it-for-myth",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "In the year of the great flood a bell is said to have rung by itself in our church.",
+      "g": "l",
+      "e": {
+       "m": "takes-it-for-myth",
+       "f": "takes-it-for-folktale"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Once upon a time there was a king who had three daughters and no luck.",
+      "g": "f",
+      "e": {
+       "m": "takes-it-for-myth",
+       "l": "takes-it-for-legend"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Shall I tell you a true one or a good one?” “A good one!” And she began with the talking pot.",
+      "g": "f",
+      "e": {
+       "m": "takes-it-for-myth",
+       "l": "takes-it-for-legend"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A fox and a bear plant turnips together, and the children laugh before the end.",
+      "g": "f",
+      "e": {
+       "m": "takes-it-for-myth",
+       "l": "takes-it-for-legend"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "In a land beyond seven seas lived a boy no bigger than a thumb.",
+      "g": "f",
+      "e": {
+       "m": "takes-it-for-myth",
+       "l": "takes-it-for-legend"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“And if they have not died, they are living still.” Then the light goes out.",
+      "g": "f",
+      "e": {
+       "m": "takes-it-for-myth",
+       "l": "takes-it-for-legend"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A soldier fools the devil three times, each time worse, and the inn roars with laughter.",
+      "g": "f",
+      "e": {
+       "m": "takes-it-for-myth",
+       "l": "takes-it-for-legend"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The youngest brother marries the princess, as you knew he would.",
+      "g": "f",
+      "e": {
+       "m": "takes-it-for-myth",
+       "l": "takes-it-for-legend"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "She changes the ending each night, since the little ones want the wolf to be nice.",
+      "g": "f",
+      "e": {
+       "m": "takes-it-for-myth",
+       "l": "takes-it-for-legend"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A clever girl answers the king’s riddles; which king it was, nobody knows or asks.",
+      "g": "f",
+      "e": {
+       "m": "takes-it-for-myth",
+       "l": "takes-it-for-legend"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“It is only a tale,” says the grandfather, “but listen to how the donkey sang.”",
+      "g": "f",
+      "e": {
+       "m": "takes-it-for-myth",
+       "l": "takes-it-for-legend"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-meanings",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "word",
+    "groups": {
+     "s": "a story that matters to a people",
+     "b": "a belief that is false"
+    },
+    "items": [
+     {
+      "t": "The myth tells how the first people came out of the earth.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "On the vase you can see a scene from the myth of Persephone.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "She compares two creation myths from West Africa.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "In this myth the raven brings the light.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Which myth was sung at the New Year feast in Babylon?",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The poet took the myth and gave it a new ending.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A myth can be holy to people today.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "He studies how myths hold a community together.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "There are several versions of the myth of the great flood.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The temple was built where, in the myth, the goddess touched the ground.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Scholars ask who told a myth, to whom and on what day.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "For its people the myth is true, says the museum label.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The dancers show the part of the myth in which the sea is made.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A myth about the first corn is told when the fields are planted.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The name of this month comes from a god in an old myth.",
+      "g": "s",
+      "e": {
+       "b": "reads-false-belief"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "It is a myth that you use only ten percent of your brain.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“Bulls hate red” is a myth; they do not see that color well.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The doctor cleared up five myths about colds.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Do not fall for the myth that lightning never strikes twice.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The myth of the lazy student does not fit this class at all.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "That goldfish forget everything in three seconds is a myth.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Myth or fact? Take our quiz about sugar.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The report ends the myth that the town has no debts.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "It turned out to be a myth that the shop was closing.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "One stubborn myth says that you can see the Great Wall from the moon.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Sadly, the free lunch for everybody was a myth.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Teachers know the myth that some children just cannot do math.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "It is a myth that all deserts are hot; Antarctica is one.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "That our school was once a prison is a myth; the plans show a farm.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The poster lists myths about bicycle helmets, each with a correction.",
+      "g": "b",
+      "e": {
+       "s": "reads-story"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-story-does",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "Babylon, the poem Enuma Elish: the god Marduk beats the sea goddess Tiamat, makes heaven and earth, and the other gods build him a house in Babylon and make him their king",
+      "c": "The poem was made only to give power to the kings of Babylon.",
+      "f": "it does raise the god of Babylon, and so the city; it also tells how the world was made and was part of a feast; “only” goes too far"
+     },
+     {
+      "m": "Greece, Demeter and Persephone: the daughter of the harvest goddess must live under the earth for a part of each year, and in that time nothing grows",
+      "c": "The Greeks told it because they did not know why there is winter.",
+      "f": "it does speak of the barren season; it was also at the heart of a feast that gave people hope for life after death; one reason is seldom all"
+     },
+     {
+      "m": "the Eddas of Iceland: the first people, Ask and Embla, were made from two trees that the gods found on the shore",
+      "c": "This proves that the Norse worshiped trees.",
+      "f": "the story links people and trees; what people worshiped must be shown by other evidence"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the story: {m}",
+   "ask": "write what the story explains | write what it gives as a model or a rule, if there is one | write whom it binds together or lifts up | now read a claim: “{c}” underline the word that goes too far | correct it, then compare: {f} | write one question that you would ask the people who told it",
+   "watch": [
+    {
+     "see": "you filled in only the first line",
+     "means": "that means myth looks like bad science to you",
+     "next": "next, ask who told it, on what day, and what they did then"
+    },
+    {
+     "see": "you wrote “they believed it because they did not know better”",
+     "means": "that means you look down on them",
+     "next": "next, write what the story gave them"
+    },
+    {
+     "see": "you found nothing for one line",
+     "means": "that means not every myth does everything",
+     "next": "next, leave it empty"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-myth-for-today",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "why people sleep",
+      "x": "the true story of how your school was founded"
+     },
+     {
+      "t": "why no two voices are alike",
+      "x": "a film about superheroes that millions of people love"
+     },
+     {
+      "t": "why cats do not come when they are called",
+      "x": "a story that a firm tells about its founder in a garage"
+     },
+     {
+      "t": "why there is silence after snow",
+      "x": "the story of a nation’s first leader as it is told on a holiday"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "your subject: {t}",
+   "ask": "write an origin story of 120 to 150 words: first times, somebody acts, and since then it has been so | write in earnest, without winking at the reader | check it: what makes it like a myth, and what is missing? think of who holds it to be true | now test the definition on this case: {x} | write whether you would call it a myth, and in which meaning of the word",
+   "watch": [
+    {
+     "see": "it reads like a joke",
+     "means": "that means it is closer to a folktale",
+     "next": "next, take out one wink"
+    },
+    {
+     "see": "you say that yours is a real myth",
+     "means": "that means the people who believe and hand it on were forgotten",
+     "next": "next, write “in the style of a myth”"
+    },
+    {
+     "see": "the test case fits half",
+     "means": "that means the definition has soft edges",
+     "next": "next, write what speaks for it and what against"
+    }
+   ],
+   "safety": "make up your own beings. Do not use the gods or holy figures of a living religion as characters."
+  }
+ ],
+ "left_out": {
+  "whether a holy story is true": "faith; never asked",
+  "grand theories of myth": "archetype-universal-pattern and sacred-time-mythic-eternal take up two of them",
+  "the caste hymn on the old page": "taken out: a holy text of a living religion used as the example of oppression"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Myth",
+  "https://en.wikipedia.org/wiki/En%C5%ABma_Eli%C5%A1",
+  "https://en.wikipedia.org/wiki/Folklore",
+  "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm",
+  "https://pubmed.ncbi.nlm.nih.gov/11352156/ (cattle and color, summary only)",
+  "https://www.livescience.com/goldfish-memory.html (summary only)",
+  "https://en.wikipedia.org/wiki/Legend (a note quotes W. Bascom, The Forms of Folklore, 1965)"
+ ],
+ "lines": {
+  "told": "myth, legend or folktale: how is this story told and heard?",
+  "told.m": "it is held to be true, and it tells of the first times and of how things came to be",
+  "told.l": "it is told as something that happened to people, at a time or a place that you can name",
+  "told.f": "teller and listeners take it as made up",
+  "told.w1": "it is held to be true and tells of the first people",
+  "told.w2": "it says how the sea became as it is, and it is believed",
+  "told.w3": "the first times, taught as true",
+  "told.w4": "it gives the reason for a law of life, in earnest",
+  "told.w5": "gods and the making of the world, told as true",
+  "told.w6": "a beginning, heard with respect",
+  "told.w7": "a beginning, and a song that is sacred",
+  "told.w8": "a first beginning that is held to be true",
+  "told.w9": "the first times, told as true",
+  "told.w10": "the story explains a custom that people keep",
+  "told.w11": "a place, a year and a witness are named",
+  "told.w12": "a person and a place, told as true",
+  "told.w13": "it is told as history about a known place",
+  "told.w14": "a man of history and a real mountain",
+  "told.w15": "place and person are named; the claim is that it happened",
+  "told.w16": "he claims that it happened, not long ago",
+  "told.w17": "people, a place and a time in history",
+  "told.w18": "a duke and a town, told as history",
+  "told.w19": "witnesses and a real cape",
+  "told.w20": "year and place are given",
+  "told.w21": "the opening says: now comes a made-up story",
+  "told.w22": "both know that it is made up",
+  "told.w23": "nobody thinks that it happened",
+  "told.w24": "no place that you can find, no claim",
+  "told.w25": "a playful end; nobody asks for proof",
+  "told.w26": "told for fun, no name and no year",
+  "told.w27": "the listeners know the game",
+  "told.w28": "nobody minds, for it is fiction",
+  "told.w29": "no name, no claim",
+  "told.w30": "the teller himself says that it is made up",
+  "word": "what does the word “myth” mean in this line?",
+  "word.s": "you could put “old sacred story” in its place",
+  "word.b": "you could put “mistake that many people believe” in its place",
+  "word.w1": "it tells something; a mistake does not tell a story",
+  "word.w2": "a scene comes from a story",
+  "word.w3": "stories of how the world began",
+  "word.w4": "something happens in it",
+  "word.w5": "a story that is sung at a feast",
+  "word.w6": "only a story has an ending",
+  "word.w7": "what is holy here is a story",
+  "word.w8": "shared stories bind people",
+  "word.w9": "stories have versions",
+  "word.w10": "the place belongs to a story",
+  "word.w11": "telling belongs to a story",
+  "word.w12": "the label speaks of a story that is believed",
+  "word.w13": "a false claim that many people repeat",
+  "word.w14": "a claim, and it is wrong",
+  "word.w15": "she cleared up mistakes",
+  "word.w16": "it does strike twice",
+  "word.w17": "a false picture of students",
+  "word.w18": "tests show that they remember for weeks",
+  "word.w19": "here “myth” is set against “fact”",
+  "word.w20": "a false claim about money",
+  "word.w21": "a rumor that was not true",
+  "word.w22": "a claim about sight, and it is false",
+  "word.w23": "it did not exist",
+  "word.w24": "a harmful mistake, not a story",
+  "word.w25": "a dance can show a story",
+  "word.w26": "a story with a day of its own",
+  "word.w27": "a god acts in a story",
+  "word.w28": "a claim, and a cold desert shows that it is false",
+  "word.w29": "a false claim about a building",
+  "word.w30": "what gets a correction is a mistake"
+ }
+}

@@ -1,0 +1,855 @@
+{
+ "topic": "elastic-potential-energy",
+ "learner": "self",
+ "understand": {
+  "what": "elastic potential energy: energy stored in a thing that is stretched, squeezed, bent or twisted and can spring back",
+  "from": "it comes from the work of whoever stretched it; letting go only changes it into motion, warmth and sound",
+  "square": "for a spring that obeys the simple rule, twice the squeeze stores four times the energy: the way is twice as long and the force along it is twice as large",
+  "stiff": "twice as stiff, squeezed as far: twice the energy",
+  "shape": "what counts is the distance from the resting shape, not the length",
+  "limit": "bent or pulled too far, a thing stays deformed; the simple rule fails and part of the work ends as warmth"
+ },
+ "can": {
+  "joule": {
+   "claim": "produce",
+   "does": "works out stored energy with the square of the squeeze"
+  },
+  "store": {
+   "claim": "transfer",
+   "does": "names the store at one frozen moment"
+  },
+  "graph": {
+   "claim": "explain",
+   "does": "shows on squared paper why twice the squeeze stores four times as much"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the wrong step in an explanation"
+  }
+ },
+ "errors": {
+  "counts-the-start-again": {
+   "looks": "gives all that is stored at the end",
+   "suggests": "may have missed the word more",
+   "next": "what was in it already?"
+  },
+  "forgets-the-square": {
+   "looks": "multiplies by the factor once",
+   "suggests": "may take twice as far for twice as much",
+   "next": "the force grows along the way too: 2 × 2"
+  },
+  "goes-one-power-too-far": {
+   "looks": "multiplies once too often",
+   "suggests": "may have squared the wrong number",
+   "next": "square the factor, then multiply once"
+  },
+  "adds-instead-of-multiplying": {
+   "looks": "adds or takes away",
+   "suggests": "may miss that it is about how many times",
+   "next": "how many times as far?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "makes it larger when it gets smaller, or the other way round",
+   "suggests": "may have swapped the two cases",
+   "next": "is the spring now squeezed more or less?"
+  },
+  "squares-the-stiffness-too": {
+   "looks": "squares the stiffness as well",
+   "suggests": "may square everything",
+   "next": "only the distance is squared"
+  },
+  "leaves-the-stiffness-out": {
+   "looks": "gives both springs the same energy",
+   "suggests": "may look at the distance only",
+   "next": "a stiffer spring pushes harder all the way"
+  },
+  "takes-it-for-elastic": {
+   "looks": "sees stretch energy where there is none",
+   "suggests": "may take every waiting thing for a spring",
+   "next": "what has changed its shape and would spring back?"
+  },
+  "takes-it-for-height": {
+   "looks": "chooses height",
+   "suggests": "may think of all stored energy as height",
+   "next": "would it fall, or would it spring back?"
+  },
+  "takes-it-for-motion": {
+   "looks": "chooses motion",
+   "suggests": "may think of what comes next",
+   "next": "freeze the picture: is anything moving now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-much-is-in-the-spring",
+   "can": "joule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "joule",
+    "items": [
+     {
+      "id": "i1",
+      "a": "32 J",
+      "no": {
+       "128 J": "goes-one-power-too-far",
+       "18 J": "adds-instead-of-multiplying"
+      },
+      "show": "Squeezed by 3 cm: 2 J. Now: 12 cm."
+     },
+     {
+      "id": "i2",
+      "a": "28 J",
+      "no": {
+       "56 J": "goes-one-power-too-far",
+       "11 J": "adds-instead-of-multiplying"
+      },
+      "show": "Squeezed by 4 cm: 7 J. Now: 8 cm."
+     },
+     {
+      "id": "i3",
+      "a": "112 J",
+      "no": {
+       "23 J": "adds-instead-of-multiplying",
+       "28 J": "forgets-the-square"
+      },
+      "show": "Squeezed by 3 cm: 7 J. Now: 12 cm."
+     },
+     {
+      "id": "i4",
+      "a": "175 J",
+      "no": {
+       "875 J": "goes-one-power-too-far",
+       "35 J": "forgets-the-square"
+      },
+      "show": "Squeezed by 4 cm: 7 J. Now: 20 cm."
+     },
+     {
+      "id": "i5",
+      "a": "1 J",
+      "no": {
+       "3 J": "forgets-the-square",
+       "27 J": "goes-the-wrong-way"
+      },
+      "show": "At 9 cm of squeeze it held 9 J. It is stopped at 3 cm."
+     },
+     {
+      "id": "i6",
+      "a": "2 J",
+      "no": {
+       "54 J": "goes-the-wrong-way",
+       "15 J": "adds-instead-of-multiplying"
+      },
+      "show": "At 3 cm of squeeze it held 18 J. It is stopped at 1 cm."
+     },
+     {
+      "id": "i7",
+      "a": "6 J",
+      "no": {
+       "384 J": "goes-the-wrong-way",
+       "92 J": "adds-instead-of-multiplying"
+      },
+      "show": "At 16 cm of squeeze it held 96 J. It is stopped at 4 cm."
+     },
+     {
+      "id": "i8",
+      "a": "6 J",
+      "no": {
+       "384 J": "goes-the-wrong-way",
+       "92 J": "adds-instead-of-multiplying"
+      },
+      "show": "At 8 cm of squeeze it held 96 J. It is stopped at 2 cm."
+     },
+     {
+      "id": "i9",
+      "a": "8 J",
+      "no": {
+       "4 J": "leaves-the-stiffness-out",
+       "6 J": "adds-instead-of-multiplying"
+      },
+      "show": "Both are squeezed by 5 cm. A stores 4 J. B is 2 times as stiff."
+     },
+     {
+      "id": "i10",
+      "a": "32 J",
+      "no": {
+       "12 J": "adds-instead-of-multiplying",
+       "8 J": "leaves-the-stiffness-out"
+      },
+      "show": "Both are squeezed by 6 cm. A stores 8 J. B is 4 times as stiff."
+     },
+     {
+      "id": "i11",
+      "a": "128 J",
+      "no": {
+       "8 J": "goes-the-wrong-way",
+       "32 J": "leaves-the-stiffness-out"
+      },
+      "show": "Both are squeezed by 8 cm. A stores 32 J. B is 4 times as stiff."
+     },
+     {
+      "id": "i12",
+      "a": "9 J",
+      "no": {
+       "1 J": "goes-the-wrong-way",
+       "3 J": "leaves-the-stiffness-out"
+      },
+      "show": "Both are squeezed by 6 cm. A stores 3 J. B is 3 times as stiff."
+     },
+     {
+      "id": "i13",
+      "a": "12 cm",
+      "no": {
+       "36 cm": "forgets-the-square",
+       "13 cm": "adds-instead-of-multiplying"
+      },
+      "show": "A squeeze of 4 cm stores 6 J. Wanted: 54 J."
+     },
+     {
+      "id": "i14",
+      "a": "4 cm",
+      "no": {
+       "5 cm": "adds-instead-of-multiplying",
+       "16 cm": "forgets-the-square"
+      },
+      "show": "A squeeze of 1 cm stores 1 J. Wanted: 16 J."
+     },
+     {
+      "id": "i15",
+      "a": "6 cm",
+      "no": {
+       "12 cm": "forgets-the-square",
+       "7 cm": "adds-instead-of-multiplying"
+      },
+      "show": "A squeeze of 3 cm stores 2 J. Wanted: 8 J."
+     },
+     {
+      "id": "i16",
+      "a": "4 cm",
+      "no": {
+       "6 cm": "adds-instead-of-multiplying",
+       "8 cm": "forgets-the-square"
+      },
+      "show": "A squeeze of 2 cm stores 6 J. Wanted: 24 J."
+     },
+     {
+      "id": "i17",
+      "a": "30 J",
+      "no": {
+       "6 J": "forgets-the-square",
+       "32 J": "counts-the-start-again"
+      },
+      "show": "You have reached 5 cm and put in 2 J. You go on to 20 cm."
+     },
+     {
+      "id": "i18",
+      "a": "12 J",
+      "no": {
+       "4 J": "forgets-the-square",
+       "8 J": "forgets-the-square"
+      },
+      "show": "You have reached 5 cm and put in 4 J. You go on to 10 cm."
+     },
+     {
+      "id": "i19",
+      "a": "12 J",
+      "no": {
+       "16 J": "counts-the-start-again",
+       "4 J": "forgets-the-square"
+      },
+      "show": "You have reached 3 cm and put in 4 J. You go on to 6 cm."
+     },
+     {
+      "id": "i20",
+      "a": "16 J",
+      "no": {
+       "4 J": "forgets-the-square",
+       "6 J": "forgets-the-square"
+      },
+      "show": "You have reached 3 cm and put in 2 J. You go on to 9 cm."
+     },
+     {
+      "id": "i21",
+      "a": "81 J",
+      "no": {
+       "27 J": "forgets-the-square",
+       "243 J": "squares-the-stiffness-too"
+      },
+      "show": "Old spring: 3 J. New one: 3 times as stiff, squeezed 3 times as far."
+     },
+     {
+      "id": "i22",
+      "a": "72 J",
+      "no": {
+       "288 J": "squares-the-stiffness-too",
+       "24 J": "forgets-the-square"
+      },
+      "show": "Old spring: 2 J. New one: 4 times as stiff, squeezed 3 times as far."
+     },
+     {
+      "id": "i23",
+      "a": "72 J",
+      "no": {
+       "144 J": "squares-the-stiffness-too",
+       "24 J": "forgets-the-square"
+      },
+      "show": "Old spring: 4 J. New one: 2 times as stiff, squeezed 3 times as far."
+     },
+     {
+      "id": "i24",
+      "a": "54 J",
+      "no": {
+       "18 J": "forgets-the-square",
+       "27 J": "leaves-the-stiffness-out"
+      },
+      "show": "Old spring: 3 J. New one: 2 times as stiff, squeezed 3 times as far."
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-energy",
+   "can": "store",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "store",
+    "groups": {
+     "el": "in a changed shape that can spring back",
+     "hi": "in a raised position",
+     "mo": "in motion"
+    },
+    "items": [
+     {
+      "t": "a trampoline bed at its lowest point, the jumper just at rest",
+      "g": "el",
+      "e": {
+       "hi": "takes-it-for-height",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "a diving board bent down as far as it goes",
+      "g": "el",
+      "e": {
+       "hi": "takes-it-for-height",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "a mattress spring under a sleeper",
+      "g": "el",
+      "e": {
+       "hi": "takes-it-for-height",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "the wound-up spring inside a music box, key held still",
+      "g": "el",
+      "e": {
+       "hi": "takes-it-for-height",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a clothespin held open",
+      "g": "el",
+      "e": {
+       "hi": "takes-it-for-height",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "a drawn bow, the archer waiting",
+      "g": "el",
+      "e": {
+       "hi": "takes-it-for-height",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "a tennis ball pressed flat against the racket, for an instant at rest",
+      "g": "el",
+      "e": {
+       "hi": "takes-it-for-height",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "a pole for vaulting, bent deep in a test bench and held still",
+      "g": "el",
+      "e": {
+       "hi": "takes-it-for-height",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "a jack-in-the-box with its lid shut",
+      "g": "el",
+      "e": {
+       "hi": "takes-it-for-height",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "the squeezed foam of a shoe sole under a runner",
+      "g": "el",
+      "e": {
+       "hi": "takes-it-for-height",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "a stapler pressed halfway down and held",
+      "g": "el",
+      "e": {
+       "hi": "takes-it-for-height",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "a jumper at the very top above a trampoline",
+      "g": "hi",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "a rock at the edge of a cliff",
+      "g": "hi",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "water behind a high dam",
+      "g": "hi",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "the weight of an old clock, just pulled up",
+      "g": "hi",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "a roller coaster car crawling over the highest point",
+      "g": "hi",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "a sled waiting at the top of a hill",
+      "g": "hi",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "a book on the top shelf",
+      "g": "hi",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "a pendulum at its turning point",
+      "g": "hi",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "snow resting on a steep roof",
+      "g": "hi",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "a vaulter gliding slowly over the bar, pole let go",
+      "g": "hi",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "a full bucket hung on a hook up on the wall",
+      "g": "hi",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "mo": "takes-it-for-motion"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "a ball rolling along a level lane",
+      "g": "mo",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "hi": "takes-it-for-height"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "an arrow just after it has left the bow",
+      "g": "mo",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "hi": "takes-it-for-height"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "a diver speeding into the water",
+      "g": "mo",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "hi": "takes-it-for-height"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "wind blowing over flat land",
+      "g": "mo",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "hi": "takes-it-for-height"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "a pendulum racing through its lowest point",
+      "g": "mo",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "hi": "takes-it-for-height"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "a skater gliding over level ice",
+      "g": "mo",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "hi": "takes-it-for-height"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "a spinning top on the floor",
+      "g": "mo",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "hi": "takes-it-for-height"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "a train at full speed on a level track",
+      "g": "mo",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "hi": "takes-it-for-height"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "a jumper leaving the trampoline bed at top speed",
+      "g": "mo",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "hi": "takes-it-for-height"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "a toy car just let go by its unwound spring",
+      "g": "mo",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "hi": "takes-it-for-height"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "a river rushing across a plain",
+      "g": "mo",
+      "e": {
+       "el": "takes-it-for-elastic",
+       "hi": "takes-it-for-height"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-the-squares",
+   "can": "graph",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "spring A pushes back with 1 square of force for each square of squeeze",
+      "a": "2",
+      "b": "4",
+      "r": "2 squares and 8 squares: four times as much"
+     },
+     {
+      "s": "spring A pushes back with 1 square of force for each square of squeeze",
+      "a": "2",
+      "b": "6",
+      "r": "2 squares and 18 squares: nine times as much"
+     },
+     {
+      "s": "spring B is stiffer: 2 squares of force for each square of squeeze",
+      "a": "2",
+      "b": "4",
+      "r": "4 squares and 16 squares: four times as much, and twice as much as for spring A each time"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, ruler",
+   "setup": "draw two axes: squeeze to the right, force upward | {s} | draw the straight line from the corner",
+   "ask": "mark a squeeze of {a} squares and shade the triangle under the line up to there | count its squares, putting halves together | do the same for {b} | result: {r} | force times distance is work, so the shaded squares stand for the energy put in | explain to a partner, or aloud to yourself: which two things have both grown? | where would the picture go wrong? think of a paper clip that stays bent",
+   "watch": [
+    {
+     "see": "you count only along the bottom",
+     "means": "that is the distance, not the energy",
+     "next": "shade what lies under the line"
+    },
+    {
+     "see": "you say the triangle is wider and also higher",
+     "means": "that is the whole reason for the square",
+     "next": "try three times the squeeze and guess the count first"
+    },
+    {
+     "see": "you cannot count the slanted halves",
+     "means": "two halves make one square",
+     "next": "or take width times height, then half of it"
+    },
+    {
+     "see": "you say: the paper clip has no straight line any more",
+     "means": "right, past its limit the simple rule fails",
+     "next": "say where the lost work goes: it warms the wire a little"
+    }
+   ],
+   "safety": "paper only: stretch no bands and let no springs fly, they can hit an eye"
+  },
+  {
+   "id": "mend-the-explanation",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A spring is squeezed by 3 cm and stores 2 J. At 6 cm it stores 4 J, because 6 is twice 3.",
+      "e": "the factor 2 must be squared: 2 × 4 = 8 J"
+     },
+     {
+      "x": "Letting go of a squeezed spring makes energy.",
+      "e": "the energy was put in by whoever squeezed it; letting go only turns it into motion"
+     },
+     {
+      "x": "A long spring stores more than a short one, because it is longer.",
+      "e": "a long spring at rest stores nothing; what counts is how far it is from its resting shape, and how stiff it is"
+     },
+     {
+      "x": "A paper clip that was bent open still holds all the energy of the bending.",
+      "e": "it does not spring back; most of the work has warmed the wire"
+     },
+     {
+      "x": "A trampoline throws you higher each time without any work of yours.",
+      "e": "each bounce loses some energy as warmth and sound; you go higher only if your legs push"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody wrote: “{x}”",
+   "ask": "put your finger on the word where it goes wrong | write it so that it is true | check with: {e} | make up a wrong explanation of your own about something that springs back, and let a partner mend it, or mend it yourself tomorrow",
+   "watch": [
+    {
+     "see": "you change the answer but not the reason",
+     "means": "the same mistake will come back",
+     "next": "write the rule that was broken"
+    },
+    {
+     "see": "you say: the energy comes from the hand, the leg, the motor",
+     "means": "you follow it back to where it began",
+     "next": "go one step further back: food, a power station, the sun"
+    },
+    {
+     "see": "you find it right as it stands",
+     "means": "look at one case with numbers",
+     "next": "squeeze 1 cm and 2 cm: how much in each?"
+    },
+    {
+     "see": "you say that energy got lost",
+     "means": "it is still somewhere",
+     "next": "name the place: warmth, sound, motion"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "how-much-is-in-the-spring",
+  "counterexample": "the limit rows in where-is-the-energy, and the card count-the-squares",
+  "new place": "where-is-the-energy",
+  "find the error": "mend-the-explanation"
+ },
+ "left_out": {
+  "F = kx and ½kx² as formulas to calculate with": "the explainer shows them; the game needs only how many times; no number generator for a square exists that has a spoken line",
+  "spring balances": "a later topic",
+  "stretching real bands": "left out for safety"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hooke%27s_law",
+  "https://www.open.edu/openlearncreate/mod/page/view.php?id=187627 (summary only)",
+  "https://www.thenational.academy/teachers/programmes/physics-secondary-ks4-higher-aqa/units/energy-of-moving-objects/lessons/calculating-the-energy-of-springs-ee-equals-1-2-ke (summary only)"
+ ],
+ "lines": {
+  "joule.i1": "the same spring is squeezed farther; how much energy does it store now?",
+  "joule.i1.why": "4 times as far means 4 × 4 = 16 times the energy: 2 × 16 = 32",
+  "joule.i2": "the same spring is squeezed farther; how much energy does it store now?",
+  "joule.i2.why": "2 times as far means 2 × 2 = 4 times the energy: 7 × 4 = 28",
+  "joule.i3": "the same spring is squeezed farther; how much energy does it store now?",
+  "joule.i3.why": "4 times as far means 4 × 4 = 16 times the energy: 7 × 16 = 112",
+  "joule.i4": "the same spring is squeezed farther; how much energy does it store now?",
+  "joule.i4.why": "5 times as far means 5 × 5 = 25 times the energy: 7 × 25 = 175",
+  "joule.i5": "the spring is let out slowly, part of the way; how much energy is left in it?",
+  "joule.i5.why": "1/3 of the squeeze means 1/9 of the energy: 9 ÷ 9 = 1",
+  "joule.i6": "the spring is let out slowly, part of the way; how much energy is left in it?",
+  "joule.i6.why": "1/3 of the squeeze means 1/9 of the energy: 18 ÷ 9 = 2",
+  "joule.i7": "the spring is let out slowly, part of the way; how much energy is left in it?",
+  "joule.i7.why": "1/4 of the squeeze means 1/16 of the energy: 96 ÷ 16 = 6",
+  "joule.i8": "the spring is let out slowly, part of the way; how much energy is left in it?",
+  "joule.i8.why": "1/4 of the squeeze means 1/16 of the energy: 96 ÷ 16 = 6",
+  "joule.i9": "spring B is stiffer than spring A; how much does B store?",
+  "joule.i9.why": "the stiffness counts once, not squared: 4 × 2 = 8",
+  "joule.i10": "spring B is stiffer than spring A; how much does B store?",
+  "joule.i10.why": "the stiffness counts once, not squared: 8 × 4 = 32",
+  "joule.i11": "spring B is stiffer than spring A; how much does B store?",
+  "joule.i11.why": "the stiffness counts once, not squared: 32 × 4 = 128",
+  "joule.i12": "spring B is stiffer than spring A; how much does B store?",
+  "joule.i12.why": "the stiffness counts once, not squared: 3 × 3 = 9",
+  "joule.i13": "how far must you squeeze this spring to reach the larger amount?",
+  "joule.i13.why": "9 times the energy, and 3 × 3 = 9: so 3 times as far",
+  "joule.i14": "how far must you squeeze this spring to reach the larger amount?",
+  "joule.i14.why": "16 times the energy, and 4 × 4 = 16: so 4 times as far",
+  "joule.i15": "how far must you squeeze this spring to reach the larger amount?",
+  "joule.i15.why": "4 times the energy, and 2 × 2 = 4: so 2 times as far",
+  "joule.i16": "how far must you squeeze this spring to reach the larger amount?",
+  "joule.i16.why": "4 times the energy, and 2 × 2 = 4: so 2 times as far",
+  "joule.i17": "How much more energy must be put in to go on squeezing?",
+  "joule.i17.why": "at the end 2 × 16 = 32 J are stored; 2 J were there already",
+  "joule.i18": "How much more energy must be put in to go on squeezing?",
+  "joule.i18.why": "at the end 4 × 4 = 16 J are stored; 4 J were there already",
+  "joule.i19": "How much more energy must be put in to go on squeezing?",
+  "joule.i19.why": "at the end 4 × 4 = 16 J are stored; 4 J were there already",
+  "joule.i20": "How much more energy must be put in to go on squeezing?",
+  "joule.i20.why": "at the end 2 × 9 = 18 J are stored; 2 J were there already",
+  "joule.i21": "a pinball machine gets a stiffer spring, and it is squeezed farther too; how much is stored?",
+  "joule.i21.why": "stiffness once, distance squared: 3 × 3 × 3 × 3 = 81",
+  "joule.i22": "a pinball machine gets a stiffer spring, and it is squeezed farther too; how much is stored?",
+  "joule.i22.why": "stiffness once, distance squared: 2 × 4 × 3 × 3 = 72",
+  "joule.i23": "a pinball machine gets a stiffer spring, and it is squeezed farther too; how much is stored?",
+  "joule.i23.why": "stiffness once, distance squared: 4 × 2 × 3 × 3 = 72",
+  "joule.i24": "a pinball machine gets a stiffer spring, and it is squeezed farther too; how much is stored?",
+  "joule.i24.why": "stiffness once, distance squared: 3 × 2 × 3 × 3 = 54",
+  "store": "freeze this moment: where is most of the energy that the story is about?",
+  "store.el": "something is stretched, squeezed, bent or twisted",
+  "store.hi": "something could fall or run down",
+  "store.mo": "something is moving fast right now",
+  "store.r1": "the bed is stretched to the utmost; nobody moves or is high up",
+  "store.r2": "the board is bent and about to swing back",
+  "store.r3": "it is squeezed and would push back",
+  "store.r4": "the spring is coiled tighter than it likes",
+  "store.r5": "its little spring is twisted",
+  "store.r6": "the bent bow holds the energy; the arrow is still",
+  "store.r7": "ball and strings are deformed",
+  "store.r8": "the pole is bent and would spring back; nothing moves",
+  "store.r9": "the spring is squeezed under the lid",
+  "store.r10": "the foam is pressed together and springs back",
+  "store.r11": "the spring inside is squeezed",
+  "store.r12": "for an instant at rest, high above the bed",
+  "store.r13": "it could fall; its shape is as always",
+  "store.r14": "it could run down through the pipes",
+  "store.r15": "it sinks slowly and drives the clock",
+  "store.r16": "it is slow, but high",
+  "store.r17": "it could run down",
+  "store.r18": "it could fall; the shelf hardly bends",
+  "store.r19": "for an instant at rest, at its highest place",
+  "store.r20": "it could slide down",
+  "store.r21": "the run has turned into height",
+  "store.r22": "it could fall",
+  "store.r23": "it moves, and it is neither raised nor deformed",
+  "store.r24": "the bow has given its energy to the arrow",
+  "store.r25": "the height is nearly used up; now it is speed",
+  "store.r26": "it is moving air",
+  "store.r27": "lowest place, highest speed",
+  "store.r28": "moving, and not changing height",
+  "store.r29": "it turns fast",
+  "store.r30": "it moves; nothing is raised or bent",
+  "store.r31": "the bed is flat again; its energy is now speed",
+  "store.r32": "the spring is empty, the car is fast",
+  "store.r33": "the water moves on nearly level ground"
+ }
+}

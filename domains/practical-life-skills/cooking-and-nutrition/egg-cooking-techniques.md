@@ -25,60 +25,79 @@ status: validated
 # Egg Cooking Techniques
 
 ## Core Idea
-Eggs are among the most versatile and nutritious foods, and learning to cook them well teaches core temperature-control skills applicable across cooking. Scrambled eggs coagulate proteins best over low heat with gentle stirring; fried eggs require a medium pan and fat; hard-boiling involves precise timing followed by an ice bath to stop cooking. Overcooking eggs causes rubbery texture and, in hard-boiled eggs, a green-gray ring around the yolk from hydrogen sulfide reaction.
+Heat joins the proteins of an egg into a net that holds water. Gentle heat keeps the net loose and the egg tender, while too much heat presses the water out. An egg goes on cooking until it is cooled, so boiled eggs go into ice water. The FDA, a US food agency, advises: cook until white and yolk are firm, and egg dishes to 160°F (71°C).
 
 ## How It's Best Learned
-Cook one egg in each style (scrambled, fried, hard-boiled, soft-boiled) back to back in a single session. For scrambled eggs, try the low-and-slow French method vs. high-heat American style and compare results. Practice cracking eggs one-handed into a bowl to check for shells before adding to a dish.
+You can do these steps alone or with a partner. Cooking is for doing with a grown-up.
+
+1. Draw the protein net: loose, right and too tight.
+2. Learn three flaws and their cause: a puddle, brown lace and a green ring.
+3. Ask of each flaw: more heat, less heat, more time, or cool sooner?
+4. With a grown-up at the stove, ask for two small portions of scrambled egg. One is cooked on low and one on higher heat, both until firm. Compare them.
+5. Change one thing at a time.
+
+After raw egg, wash hands, bowl and counter with soap. With an egg allergy, or no eggs at home, do the drawing and the flaw game. Nothing has to be eaten. If you are stuck, ask: is the outside done and the middle not? Then use less heat.
 
 ## Common Misconceptions
-- Adding water to scrambled eggs makes them fluffier — milk or cream adds richness; water produces steam but evaporates quickly.
-- Brown eggs are more nutritious than white — shell color reflects the hen's breed, not the egg's nutritional profile.
+- "A green ring means the egg is bad." It means too much heat.
+- "High heat saves time." It leaves you only seconds.
+- "Brown eggs are better food." The shell color depends on the hen.
+- "A cooked egg stops cooking when the burner is off." It is still hot inside.
+- "A runny yolk is only a matter of taste." It is also a matter of germs: the FDA advises firm yolks, or pasteurized eggs.
 
 ## Questions
 
 ```yaml
-- question: "You remove perfectly timed hard-boiled eggs from the hot water and immediately plunge them into a bowl of ice water. What is the primary reason for this step?"
+- question: "Why do boiled eggs go into ice water when their time is up?"
   type: multiple-choice
   options:
-    - "The cold shock separates the egg membrane from the shell, making peeling easier by preventing adhesion"
-    - "Rapid cooling halts carryover cooking, since protein denaturation continues as long as the egg remains above the setting temperature"
-    - "The ice bath washes out hydrogen sulfide from the white, preventing the green ring from forming around the yolk"
-    - "Cold water firms the white proteins to a better texture than air-cooling alone"
+    - "It washes germs off the shell"
+    - "It stops the egg from cooking on"
+    - "It turns the yolk yellow again"
+    - "It makes the white grow"
   answer: 1
-  explanation: "Protein denaturation is a kinetic process — it continues happening as long as the egg's temperature stays above the threshold. A hard-boiled egg removed from hot water is still very hot inside; without intervention, the proteins keep bonding and the egg keeps 'cooking' even off the heat (carryover cooking). The ice bath drives the temperature below the denaturation threshold rapidly, stopping the process at the moment of correct doneness. Option C is wrong — the ice bath doesn't remove hydrogen sulfide; it prevents the extended cooking time that causes the sulfide reaction in the first place."
+  explanation: "The egg is hot to its middle and would go on cooking. That gives a dry yolk and a green ring."
 
-- question: "Scrambled eggs cooked over high heat come out drier and more granular than those cooked over low heat. The molecular explanation is:"
+- question: "Scrambled eggs lie in a puddle of water. What happened?"
   type: multiple-choice
   options:
-    - "High heat evaporates more water from the egg mixture before the proteins set, leaving less moisture in the final product"
-    - "Low heat activates more fat molecules from the yolk, which coats the proteins and retains moisture better"
-    - "Rapid high-heat denaturation forms a tight, dense protein network that contracts and expels water (syneresis), while slow low-heat denaturation forms a looser network that retains moisture"
-    - "High heat breaks down lecithin in the yolk, which normally acts as an emulsifier keeping the eggs moist"
-  answer: 2
-  explanation: "This is syneresis — when a protein network is driven to form too quickly and too densely, it contracts and squeezes out the water it was holding, just like wringing out a sponge. High heat causes rapid, tight bonding between egg proteins. Low heat allows slow, gentle denaturation that forms a looser, more open network with more space for water to stay entrapped. Adding fat (butter, cream) further lubricates the network, keeping the texture silky. The same protein chemistry explains why overcooked scrambled eggs sit in a puddle of liquid on the plate."
+    - "The eggs were too old"
+    - "Too much heat pressed the water out"
+    - "Too much salt drew the water in from the air"
+    - "The pan was too cold"
+  answer: 1
+  explanation: "High heat pulls the protein net tight, and it lets go of its water. Gentle heat keeps the net loose."
 
-- question: "Adding water to scrambled eggs is the best technique for making them fluffier, because the water turns to steam during cooking and aerates the mixture."
+- question: "Whipped egg whites or a sauce with raw yolks are safe as long as the eggs are fresh."
   type: true-false
   answer: false
-  explanation: "Water does turn to steam, but the steam escapes quickly and doesn't meaningfully aerate the eggs or improve the final texture. Milk or cream is a better addition because the fat coats the egg proteins and physically lubricates the network as it forms, keeping the curds tender and rich rather than dry. The water misconception is plausible — steam is aeration, after all — but the effect is too brief and the steam escapes rather than incorporating into the egg structure. The fat in dairy actually stays in the protein matrix and has a lasting effect on texture."
+  explanation: "A fresh egg can carry germs too. For dishes that stay raw the FDA advises pasteurized eggs."
 
 - question: "The green-gray ring that forms around the yolk of an overcooked hard-boiled egg indicates bacterial contamination and means the egg should be discarded."
   type: true-false
   answer: false
-  explanation: "The green ring is a purely chemical reaction with no safety implications. When eggs cook too long or remain hot after cooking, sulfur compounds in the egg white release hydrogen sulfide gas, which migrates inward to the yolk. There, it reacts with iron in the yolk to form iron(II) sulfide — the grayish-green compound visible as the ring. It is completely harmless. The ring is a sign of overcooking or inadequate cooling, not contamination. The fix is precise timing and an immediate ice bath to halt carryover cooking."
+  explanation: "The ring is harmless. Sulfur from the white meets iron from the yolk and makes the color. It shows that the egg was cooked too long or cooled too slowly. Ice water at the end helps. What counts for safety is a firm white, a firm yolk and the hours out of the cold."
 
-- question: "Why is temperature control the fundamental skill in all egg cooking, and what happens at the molecular level when eggs are overcooked?"
+- question: "A cook says: I use high heat, it is the same egg, only faster. What do you answer?"
   type: short-answer
-  answer: "Egg cooking is fundamentally the management of protein denaturation — the process by which heat unfolds egg proteins and causes them to bond together into a solid network. The texture of the result depends entirely on how fast and how completely this bonding occurs. Overcooking drives the protein network to form too densely: the tight network contracts (syneresis) and expels water, leaving rubbery, dry eggs. In hard-boiled eggs, extended heat also triggers the hydrogen sulfide reaction that creates the green ring. Controlling temperature precisely determines whether you get silky or rubbery results."
-  explanation: "Egg proteins begin denaturing at relatively low temperatures (whites at ~60°C, yolks slightly higher), which is why eggs respond so dramatically to small temperature differences. The window between 'just right' and 'overcooked' can be a matter of degrees and seconds. This is why low-and-slow methods (French scrambled eggs, sous vide) give the most controlled results — they keep the temperature near the lower boundary of denaturation, allowing a slow, loose network to form. High heat compresses the same process into seconds, leaving less margin for error and producing a denser, tougher network."
+  answer: "It is not the same egg. High heat pulls the proteins into a tight net that presses the water out. The outside is done before the middle. Gentle heat gives the middle time and keeps the water in."
+  explanation: "A full answer names the net, the water, and outside against middle. Safe and tender go together: gentle heat until white and yolk are firm."
 ```
 
 ## Explainer
 
-Eggs are mostly protein and fat, and understanding how those components react to heat explains why technique matters so much. Egg proteins — primarily albumin in the white and lipoproteins in the yolk — are normally coiled into loose globular shapes. When heated, they **denature**: they unfold and then bond to each other, forming a solid network. The temperature at which this happens, and how dense the resulting network becomes, determines whether your eggs are silky or rubbery. Egg whites begin setting around 60–65°C (140–150°F); yolks set at slightly higher temperatures. This narrow window is the reason all egg cooking is fundamentally temperature-control work.
+An egg is mostly water, with proteins and fat. A protein is a long, folded chain. Heat unfolds these chains, and they join into a net. A loose net holds water, so the egg is tender. A tight net makes the egg rubbery, with a puddle beside it.
 
-For **scrambled eggs**, the goal is a tender, creamy curd — a loose protein network that retains moisture. Low heat and constant gentle stirring keep the protein bonds from forming too tightly and squeezing out liquid. The French method (very low heat, continuous stirring with a spatula, removed from the burner periodically) produces soft, almost saucy curds because denaturation is slow and gentle. The American diner method (high heat, minimal stirring) sets the protein quickly into larger, drier curds. Neither is wrong — they're different textures for different preferences — but both work by manipulating the same protein chemistry. Adding fat (butter or cream) coats the proteins and lubricates the network, keeping the final texture richer and softer.
+Scrambled eggs need low heat and slow stirring. They come off when nothing flows, and they go on cooking on the plate. Fried eggs need medium-low heat and a lid, so the top sets before the bottom burns. Boiled eggs cook in gently bubbling water until the yolk is firm. Then they go into ice water.
 
-**Fried eggs** work differently because the goal is often to set the white while leaving the yolk either runny (sunny-side up, over easy) or fully set (over hard). Medium heat and fat (butter or oil) transfer heat gently through the white while the air above the yolk insulates it, letting you run the white protein network to completion while the yolk stays liquid — its proteins just above the threshold of denaturation. Covering the pan briefly steams the top of the white and firms it without flipping. **Hard-boiling** takes this further: submerging the egg in simmering (not boiling) water keeps temperature consistent, and removing the egg into an ice bath the moment it reaches the target time halts carryover cooking immediately. The ice bath works because protein denaturation is a kinetic process — it continues as long as the temperature stays above the setting threshold, so you need to drive the temperature down quickly to stop it exactly where you want it.
+**One example.** An omelet is brown below and wet on top. What went wrong? The pan was too hot. Next time the cook uses lower heat and a lid. Now both sides set, and no liquid is left in the fold.
 
-The green ring around a hard-boiled yolk is a temperature lesson. When eggs cook too long or stay hot too long after cooking, the sulfur compounds in the white release hydrogen sulfide gas, which migrates inward and reacts with iron in the yolk to form iron(II) sulfide — a grayish-green compound. It's harmless but unpleasant. The fix is precise timing and immediate cooling. The same logic explains why overcooked scrambled eggs become watery: overcooked protein networks contract and expel the water they were holding, a process called **syneresis**. Every common egg failure has a protein-chemistry explanation, and knowing the underlying mechanism tells you exactly how to fix it.
+A green ring forms when iron from the yolk meets sulfur from the white. It is ugly but harmless.
+
+For safety, eggs are cooked until white and yolk are firm. Egg dishes need 160°F (71°C). Dishes that stay raw or runny are made only with pasteurized eggs. Those were heated just enough to kill germs. Eggs stay in the refrigerator. Cooked eggs are out for at most 2 hours, or 1 hour above 90°F (32°C). Boiled eggs are eaten within a week.
+
+Wash your hands with soap after raw egg.
+
+Cooking is for doing with a grown-up in the kitchen. The grown-up handles the heat and the blade. On your own, you plan, read and judge on paper.
+
+Fire in a pan or in the oven: Get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside.

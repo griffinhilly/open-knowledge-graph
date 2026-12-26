@@ -1,0 +1,185 @@
+{
+ "title": "Stasis Theory",
+ "intro": "You are learning to find the one question on which two people really differ. The old name for this is stasis theory.",
+ "errors": {
+  "stops-at-an-earlier-question": {
+   "means": "This question is earlier than the open one. Both speakers may accept it already.",
+   "next": "First say what both accept; the open question comes after it."
+  },
+  "jumps-to-a-later-question": {
+   "means": "This question comes later than the open one. You may have answered with your own view of what should follow.",
+   "next": "Ask which sentence the other one would say no to."
+  },
+  "answers-another-question": {
+   "means": "This reply may sound strong, but it meets a point that nobody doubts.",
+   "next": "Say the open question aloud, then ask whether the reply answers it."
+  },
+  "attacks-the-person": {
+   "means": "This reply is about the speaker, not about the point.",
+   "next": "Cross out every word about the person and see what is left."
+  }
+ },
+ "tasks": {
+  "where-do-they-differ": {
+   "title": "Where do they differ?",
+   "about": "You name the open question between two people."
+  },
+  "which-reply-meets-it": {
+   "title": "Which reply meets it?",
+   "about": "You choose the reply that answers the open question."
+  },
+  "draw-the-map-of-a-quarrel": {
+   "title": "Draw the map of a quarrel",
+   "materials": "paper and a pencil",
+   "setup": "The quarrel: {t}.\n{s}",
+   "say": "Write four questions under one another: Did it happen? What do we call it? How serious is it? What now?\nAfter each, note what both sides accept, or write “open.”\nRing the first open question.\nWrite one sentence that speaks to it.\nSay why a clever reply on a later question would not help yet.\nWhat can the four questions not tell you? Say it in one sentence.",
+   "watch": [
+    {
+     "see": "If you find two open questions:",
+     "means": "That is common in quarrels.",
+     "next": "Begin with the earlier one."
+    },
+    {
+     "see": "If you decided who is right before the map was done:",
+     "means": "This happens easily, but the map comes first.",
+     "next": "Cover your answer and finish the four lines."
+    },
+    {
+     "see": "If all four look open:",
+     "means": "You may be guessing what they think.",
+     "next": "Go back to the text and find what each one admits."
+    },
+    {
+     "see": "If your sentence speaks to a point that both accept:",
+     "means": "It is true, but it moves nothing.",
+     "next": "Read the ringed question aloud and write again."
+    }
+   ],
+   "safety": "Use the made-up quarrels. You need not write about a quarrel of your own."
+  },
+  "one-quarrel-four-times": {
+   "title": "One quarrel, four times",
+   "materials": "paper, or a blank document",
+   "setup": "Write the same quarrel four times, two lines each time.\nThe theme: {t}.",
+   "say": "Round 1 is on the fact, for example:\n“{f}”\nRound 2: both accept the fact, and now they differ on the word.\nRound 3: both accept the word, and now they differ on how bad or good it is.\nRound 4: both accept that, and now they differ on what to do.\nRead the four rounds aloud, with a partner or in two voices.\nWhich round was hardest to keep apart from the one before it?",
+   "watch": [
+    {
+     "see": "If round 2 still doubts the fact:",
+     "means": "The earlier question was not closed.",
+     "next": "Let the second speaker begin with “Yes, but.”"
+    },
+    {
+     "see": "If rounds 2 and 3 sound alike:",
+     "means": "They are close neighbors.",
+     "next": "Ask for the name in round 2 and for the weight in round 3."
+    },
+    {
+     "see": "If it gets funny:",
+     "means": "That is fine.",
+     "next": "Keep the four questions in order."
+    }
+   ],
+   "values": {
+    "You ate it. / I did not.": "You ate it.”\n“I did not.",
+    "You played after ten. / I stopped at nine.": "You played after ten.”\n“I stopped at nine.",
+    "You painted it. / It was like that.": "You painted it.”\n“It was like that.",
+    "You let it in. / It came by itself.": "You let it in.”\n“It came by itself."
+   }
+  }
+ },
+ "lines": {
+  "open.f1": "They differ on whether the gate was open.",
+  "open.f2": "They differ on whether the bus was late.",
+  "open.f3": "They differ on whether anybody read the diary.",
+  "open.f4": "They differ on whether the lamp uses less power.",
+  "open.f5": "They differ on whether the water is lower.",
+  "open.f6": "They differ on whether she ever saw the drawing.",
+  "open.f7": "They differ on how many skipped lunch.",
+  "open.f8": "They differ on whether the dog bit him.",
+  "open.f9": "They differ on whether a crane was used.",
+  "open.f10": "They differ on whether the words were spoken.",
+  "open.d1": "They agree on what happened to the bike and differ on the word “stealing.”",
+  "open.d2": "They agree on the pie and differ on the word “cake.”",
+  "open.d3": "They agree on what he does and differ on the word “bullying.”",
+  "open.d4": "They agree on how chess is played and differ on the word “sport.”",
+  "open.d5": "They agree on what was left out and differ on the word “lie.”",
+  "open.d6": "They agree on the shed and the bed and differ on the word “house.”",
+  "open.d7": "They agree on how the picture was made and differ on the word “art.”",
+  "open.d8": "They agree on who did what and differ on the word “co-authors.”",
+  "open.d9": "They agree on the evening and differ on the word “party.”",
+  "open.d10": "They agree on the cars and differ on the word “road.”",
+  "open.q1": "They agree on the delay and differ on how much it matters.",
+  "open.q2": "They agree on the broken rule and differ on whether it was right.",
+  "open.q3": "They agree on the word “lie” and differ on how bad it was.",
+  "open.q4": "They agree on which song it is and differ on how good it is.",
+  "open.q5": "They agree on the leak and differ on how serious it is.",
+  "open.q6": "They agree that the trees are gone and differ on whether it was worth it.",
+  "open.q7": "They agree that she told and differ on whether it was right.",
+  "open.q8": "They agree on the word “theft” and differ on how bad it was.",
+  "open.q9": "They agree on the noise and differ on whether it is good.",
+  "open.q10": "They agree on the word “accident” and differ on how serious it was.",
+  "open.p1": "They agree on the flood and differ on what to build.",
+  "open.p2": "They agree on the wish and differ on the first step.",
+  "open.p3": "They agree that the rabbit is ill and differ on what to do now.",
+  "open.p4": "They agree that the song is too long and differ on what to cut.",
+  "open.p5": "They agree that nobody reads it and differ on what to do.",
+  "open.p6": "They agree that he was wrong and differ on what he should do.",
+  "open.p7": "They agree on the danger and differ on what to change.",
+  "open.p8": "They agree on the dirt and differ on what to do this summer.",
+  "open.p9": "They agree on the gap and differ on how to fill it.",
+  "open.p10": "They agree on the disturbance and differ on the rule.",
+  "open": "What is the open question between these two?",
+  "open.f": "One says it is so, the other says it is not; looking, counting or asking a witness would help.",
+  "open.d": "Both accept what happened; they differ on which word fits.",
+  "open.q": "Both accept what it was; they differ on how much it matters or whether it was right.",
+  "open.p": "Both accept the problem; they differ on the next step.",
+  "reply.i1": "Which reply meets the point that is still open?",
+  "reply.i1.why": "Open is whether it was fair; a reason about fairness meets it.",
+  "reply.i2": "Which reply meets the point that is still open?",
+  "reply.i2.why": "Open is when it broke; the photo speaks to that.",
+  "reply.i3": "Which reply meets the point that is still open?",
+  "reply.i3.why": "The crowd is agreed; open is the remedy.",
+  "reply.i4": "Which reply meets the point that is still open?",
+  "reply.i4.why": "He admits the look; open is what it is called.",
+  "reply.i5": "Which reply meets the point that is still open?",
+  "reply.i5.why": "She denies the fact, so a trace of the fact is needed.",
+  "reply.i6": "Which reply meets the point that is still open?",
+  "reply.i6.why": "Open is how bad; the result shows the weight.",
+  "reply.i7": "Which reply meets the point that is still open?",
+  "reply.i7.why": "The injuries are agreed; open is what to do.",
+  "reply.i8": "Which reply meets the point that is still open?",
+  "reply.i8.why": "The word is open; a feature of the thing meets it.",
+  "reply.i9": "Which reply meets the point that is still open?",
+  "reply.i9.why": "Open is whether he was told.",
+  "reply.i10": "Which reply meets the point that is still open?",
+  "reply.i10.why": "Open is its worth.",
+  "reply.i11": "Which reply meets the point that is still open?",
+  "reply.i11.why": "The cost is agreed; open is which plan to take.",
+  "reply.i12": "Which reply meets the point that is still open?",
+  "reply.i12.why": "Open is whether it counts as a lie; what she claimed decides that.",
+  "reply.i13": "Which reply meets the point that is still open?",
+  "reply.i13.why": "Open is a fact; the sign speaks to it.",
+  "reply.i14": "Which reply meets the point that is still open?",
+  "reply.i14.why": "Open is whether shouting is good.",
+  "reply.i15": "Which reply meets the point that is still open?",
+  "reply.i15.why": "Open is the step to take.",
+  "reply.i16": "Which reply meets the point that is still open?",
+  "reply.i16.why": "Open is the word; a rule for the word meets it.",
+  "reply.i17": "Which reply meets the point that is still open?",
+  "reply.i17.why": "Open is a number; a count meets it.",
+  "reply.i18": "Which reply meets the point that is still open?",
+  "reply.i18.why": "The mistake is agreed; open is its weight.",
+  "reply.i19": "Which reply meets the point that is still open?",
+  "reply.i19.why": "Open is whether second counts as losing; with two teams it does.",
+  "reply.i20": "Which reply meets the point that is still open?",
+  "reply.i20.why": "Open is whether it was all right.",
+  "reply.i21": "Which reply meets the point that is still open?",
+  "reply.i21.why": "Open is what to do.",
+  "reply.i22": "Which reply meets the point that is still open?",
+  "reply.i22.why": "Open is what was in the soup.",
+  "reply.i23": "Which reply meets the point that is still open?",
+  "reply.i23.why": "Open is whether it was too short.",
+  "reply.i24": "Which reply meets the point that is still open?",
+  "reply.i24.why": "Open is the name, and this reply tests it, here in his favor."
+ }
+}

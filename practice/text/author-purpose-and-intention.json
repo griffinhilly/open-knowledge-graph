@@ -1,0 +1,204 @@
+{
+ "title": "The author’s purpose",
+ "intro": "You are learning to ask what a text sets out to do with a reader. You work that out from the signs in the text.",
+ "errors": {
+  "topic-for-aim": {
+   "means": "The topic and the purpose lie close together and are easy to swap.",
+   "next": "The same topic could serve another purpose. What does this text do with it?"
+  },
+  "usual-aim": {
+   "means": "You may be going by the kind of text.",
+   "next": "Which words in this one show it?"
+  },
+  "summary-for-aim": {
+   "means": "All three kinds of sentence speak about the book, which makes them easy to mix.",
+   "next": "Ask whether it says what happens, what it is for or what it did to a reader."
+  },
+  "my-feeling-is-the-aim": {
+   "means": "Your own response may be right about the purpose, but not always.",
+   "next": "Whose view is it: the writer’s or the reader’s?"
+  },
+  "aim-overlooked": {
+   "means": "Words such as “I wanted” or “so that” can be easy to pass over.",
+   "next": "Look for “to”, “so that”, “in order to” and “I wished”."
+  }
+ },
+ "tasks": {
+  "what-is-it-for": {
+   "title": "What is it for?",
+   "about": "This checks that you can name what a short text sets out to do."
+  },
+  "said-told-or-felt": {
+   "title": "Said, told or felt?",
+   "about": "This checks that you can tell a stated purpose from a summary and from a reader’s response."
+  },
+  "one-event-three-aims": {
+   "title": "One event, three purposes",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The event:\n{e}",
+   "say": "Write it three times, four sentences each. The three purposes, in order:\n{a}\n{b}\n{c}\nThe event stays the same. Choose anew what gets space, what is left out and how it ends.\nWrite the purpose on the back of each sheet, then mix them.\nLet a partner say what each sets out to do, and from which words. Or read them the next day without looking at the back.\nWhich purpose changed the most: the beginning, middle or end?",
+   "watch": [
+    {
+     "see": "If you state the purpose, as in “This story is meant to warn you”:",
+     "means": "That is one way to do it.",
+     "next": "Try it once without that sentence and see if it still works."
+    },
+    {
+     "see": "If a partner names another purpose and can show why:",
+     "means": "The text does more than you had planned.",
+     "next": "Keep both, or change one sentence so that it leans one way."
+    },
+    {
+     "see": "If all three are funny:",
+     "means": "The first purpose has got into the others.",
+     "next": "Change the last sentence first."
+    },
+    {
+     "see": "If the event has changed:",
+     "means": "This happens easily.",
+     "next": "Go back to the event and let the purpose work with it."
+    }
+   ]
+  },
+  "what-the-author-said": {
+   "title": "What the author said",
+   "materials": "the sentence on paper, and the book’s first page if you like (free at gutenberg.org)",
+   "setup": "{w}:\n“{q}”",
+   "say": "Say in your own words what the author claims to want.\nThink about this:\n{t}\nMake three columns: “the author says”, “the text does” and “I found”.\nFill in what you know. An empty column stays empty.\nIf two columns do not agree, is one wrong, or do they speak about different things?\nWrite one sentence: “The author says …, but the text also …”\nWith a partner, one takes the author’s side and one the text’s.",
+   "watch": [
+    {
+     "see": "If you take a joke at its word, such as Twain’s threat about shooting:",
+     "means": "A joke can speak in the voice of an official notice.",
+     "next": "Look at how the sentence is built before you believe it."
+    },
+    {
+     "see": "If you say “Only the author can know”:",
+     "means": "That is true of the plan, but readers can see for themselves what the text does.",
+     "next": "Find a place where the text does something the author does not mention."
+    },
+    {
+     "see": "If you say “What the author wanted does not matter”:",
+     "means": "Some readers and scholars hold that view, and others disagree.",
+     "next": "Ask what you would miss if you did not know the sentence."
+    },
+    {
+     "see": "If your third column is full and your second empty:",
+     "means": "Your response is there, but the text is not yet.",
+     "next": "Find the sentence of the book that set it off."
+    }
+   ],
+   "values": {
+    "is this meant seriously? what does it do to you as a reader: do you look for a moral now, or not?": "Is this meant seriously? What does it do to you as a reader: do you look for a moral now, or not?",
+    "what does he want you to believe before you start? how could you check it, and does it change the story?": "What does he want you to believe before you start? How could you check it, and does it change the story?",
+    "if you know the story, in the book or a film: is there really no fright in it?": "If you know the story, in the book or a film: is there really no fright in it?",
+    "he speaks of an idea and does not name it; what could it be, going by what you know of Scrooge?": "He speaks of an idea and does not name it; what could it be, going by what you know of Scrooge?"
+   }
+  }
+ },
+ "lines": {
+  "aim.i1": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i1.why": "The phrase “once more” and the look back over ninety years make it a goodbye.",
+  "aim.i2": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i2.why": "“Sign here” tells the reader what to do.",
+  "aim.i3": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i3.why": "The words “pull” and “press” explain it, and the string lets you try it.",
+  "aim.i4": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i4.why": "“Only the umbrella worked” is a joke about his speech.",
+  "aim.i5": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i5.why": "“Nobody knows” and “each night” leave you with something that comes nearer.",
+  "aim.i6": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i6.why": "“Never sent a bill” puts what she gave in the center.",
+  "aim.i7": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i7.why": "“Turn”, “count” and “knock” are orders that lead somewhere.",
+  "aim.i8": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i8.why": "“For it had to be paid for” turns the whole quarrel round.",
+  "aim.i9": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i9.why": "The phrase “soon nobody will be left” says why it is written down.",
+  "aim.i10": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i10.why": "The phrase “as a cat sees it” asks you to change your view.",
+  "aim.i11": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i11.why": "“Whoever” and “should” make it a rule for everybody.",
+  "aim.i12": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i12.why": "Nobody is asked to believe that it rained soup. It is there for the fun.",
+  "aim.i13": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i13.why": "“I am telling you this” makes you count who is left.",
+  "aim.i14": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i14.why": "The phrase “the smallest” stands beside “forty windows”, and you are told to count.",
+  "aim.i15": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i15.why": "“I wear them every day” is the thanks, “both are left ones” the smile.",
+  "aim.i16": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i16.why": "“What would you have done?” hands the question to you.",
+  "aim.i17": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i17.why": "“In my land we say” explains why the door was opened.",
+  "aim.i18": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i18.why": "“Rub”, “wait” and “only then” are steps to follow.",
+  "aim.i19": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i19.why": "“Have you asked one?” is a question that nobody can answer.",
+  "aim.i20": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i20.why": "A step cannot lie still, so somebody is standing on the stairs.",
+  "aim.i21": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i21.why": "“If you are sitting in such a room now” speaks to those who need it.",
+  "aim.i22": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i22.why": "“No knight” and “no princess” turn round what such stories often have.",
+  "aim.i23": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i23.why": "“That is why” gives the reason for what you can watch.",
+  "aim.i24": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i24.why": "“O” and “king” belong to solemn songs, and here they are for a bus.",
+  "aim.i25": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i25.why": "The phrase “to see who had seen it” takes the kindness out of the gift.",
+  "aim.i26": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i26.why": "“Then plant something” is where it leads.",
+  "aim.i27": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i27.why": "“Come in” answers the first line with a welcome.",
+  "aim.i28": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i28.why": "It stops just when something is about to come out of the letter.",
+  "aim.i29": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i29.why": "The phrase “because it was all he gave us” says why it is written down.",
+  "aim.i30": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i30.why": "The words “not for the boss” and “do not talk” show what is wrong with the rules.",
+  "aim.i31": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i31.why": "“Only tired people” stands where you expected a villain.",
+  "aim.i32": "What does this text most clearly set out to do? Tap one. Then tap the check mark.",
+  "aim.i32.why": "The brother who writes is the writer himself, so Ida is the sister.",
+  "apart.w1": "“I wanted to write” names the plan of the writer.",
+  "apart.w2": "The phrase “written solely to” says what it is for.",
+  "apart.w3": "The word “endeavoured” means tried; he says what he tried to do.",
+  "apart.w4": "The word “so” joins the wish and the writing.",
+  "apart.w5": "“I meant to” names a plan of the writer.",
+  "apart.w6": "The phrase “what I made them for” says it outright.",
+  "apart.w7": "The phrase “my aim” is another word for purpose.",
+  "apart.w8": "“Because” gives the purpose of one part.",
+  "apart.w9": "“I tried to” and “for somebody” say what and for whom.",
+  "apart.w10": "“I wished to” gives the plan behind it.",
+  "apart.w11": "The phrase “meant as” says how the author wants it to be taken.",
+  "apart.w12": "The phrase “to have somebody” is the purpose of one character, told by the inventor.",
+  "apart.w13": "Bringing back the boots is what the girl wants, not the author.",
+  "apart.w14": "The burning is an event in the book.",
+  "apart.w15": "“Wants to” names the hero’s aim, not the author’s.",
+  "apart.w16": "Giving it back is the plan of the thieves in the story.",
+  "apart.w17": "This is the last scene.",
+  "apart.w18": "The narrator is a person in the book, not the author.",
+  "apart.w19": "The word “about” gives the topic.",
+  "apart.w20": "The phrase “meant for” is said of a letter in the story.",
+  "apart.w21": "The phrase “in order to” gives the king’s aim.",
+  "apart.w22": "The waiting is what happens in the book.",
+  "apart.w23": "The phrase “tries to” is the aim of a character.",
+  "apart.w24": "This tells how it is built, not what for.",
+  "apart.w25": "The laughing is what it did to one reader.",
+  "apart.w26": "The call is what the book moved this reader to do.",
+  "apart.w27": "“For me” marks a reader’s view.",
+  "apart.w28": "The reading until three is what it did to somebody.",
+  "apart.w29": "The phrase “made me” names the effect on one reader.",
+  "apart.w30": "The reader took something away from the book.",
+  "apart.w31": "The phrase “reminded me” brings in the reader’s own memory.",
+  "apart.w32": "First bored, then lost in it: a reader’s ride.",
+  "apart.w33": "The phrase “beside me” tells how it felt to read it.",
+  "apart.w34": "The book set off an argument among its readers.",
+  "apart.w35": "The reader is left with a question about the goat.",
+  "apart.w36": "“To me” marks a reader’s finding.",
+  "apart": "Somebody speaks about a book: what kind of sentence is this? Tap one. Then tap the check mark.",
+  "apart.a": "The person who wrote it says what it was for.",
+  "apart.s": "Events and people of the book, no word on what it is for.",
+  "apart.r": "It comes from the one who read, and tells of an effect."
+ }
+}

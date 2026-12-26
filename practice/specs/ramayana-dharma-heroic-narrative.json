@@ -1,0 +1,701 @@
+{
+ "topic": "ramayana-dharma-heroic-narrative",
+ "learner": "self",
+ "jobs": {
+  "which-reason": "name the reason that a character gives, also in new everyday scenes",
+  "what-came-before": "the chain of cause and effect",
+  "two-voices": "argue two sides of a choice",
+  "one-story-many-tellings": "compare versions; counterexample to “the Ramayana says”; find the error"
+ },
+ "understand": {
+  "plot": "Rama gives up his throne to keep his father’s word, lives in the forest for fourteen years, loses Sita to Ravana, finds her with the help of Hanuman and others, and comes home as king",
+  "dharma": "dharma is what is right for a person to do: as a son, a wife, a brother, a king, a friend",
+  "clash": "the story is strong where two duties pull in different directions, and tellers and listeners have argued about it ever since",
+  "living": "for many Hindus Rama is the god Vishnu living on earth, and the story is sacred history; people read it, sing it and play it every year",
+  "versions": "tradition names Valmiki as the poet; there are hundreds of other tellings, also Jain, Buddhist and Southeast Asian ones, and they differ"
+ },
+ "can": {
+  "reason": {
+   "claim": "recognize",
+   "does": "names the reason that somebody gives for a hard choice"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "puts the events in order by what makes the next one possible"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "gives two good reasons on opposite sides of one choice"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "compares tellings and corrects a sentence that speaks for all of them"
+  }
+ },
+ "errors": {
+  "hears-a-promise": {
+   "looks": "hears a promise as the reason",
+   "suggests": "a promise may be near by, but look at what the line gives as the reason",
+   "next": "underline the part after “because”, “for” or the colon"
+  },
+  "hears-a-bond": {
+   "looks": "hears love or loyalty to one person as the reason",
+   "suggests": "the two people may be close",
+   "next": "ask: would the same reason hold for a stranger?"
+  },
+  "hears-an-office": {
+   "looks": "hears the duty of an office as the reason",
+   "suggests": "the person may hold an office that is not the point here",
+   "next": "ask: would the reason vanish if the job did?"
+  },
+  "hears-a-need": {
+   "looks": "hears help for somebody in need as the reason",
+   "suggests": "somebody may be in trouble without being the reason",
+   "next": "ask: is the trouble of the other one what moves the person?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in the opposite order",
+   "suggests": "may read the question as from last to first",
+   "next": "say which step could not happen without the other two"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may know the parts but not the link between them",
+   "next": "ask of each pair: which one makes the other possible?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-reason",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reason",
+    "groups": {
+     "w": "a word that was given",
+     "b": "loyalty to one close person",
+     "o": "the duty of an office",
+     "n": "somebody is in need"
+    },
+    "items": [
+     {
+      "t": "Rama leaves for the forest so that what his father once promised comes true.",
+      "g": "w",
+      "e": {
+       "b": "hears-a-bond",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Dasaratha grants the queen her two wishes, though it breaks his heart: he had said yes long ago.",
+      "g": "w",
+      "e": {
+       "b": "hears-a-bond",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Rama will not come home before the fourteen years are over: he has said that he will stay away.",
+      "g": "w",
+      "e": {
+       "b": "hears-a-bond",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“I do not feel like it any more, but I told them I would come,” says Ben.",
+      "g": "w",
+      "e": {
+       "b": "hears-a-bond",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The buyer offers more money. The farmer shakes his head: he has shaken hands with another.",
+      "g": "w",
+      "e": {
+       "b": "hears-a-bond",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Mira tells nobody about the surprise party, since she swore that she would not.",
+      "g": "w",
+      "e": {
+       "b": "hears-a-bond",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A captain could stay on land, but the contract with his name on it says he sails in May.",
+      "g": "w",
+      "e": {
+       "b": "hears-a-bond",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Sugriva sends out his search parties: he had agreed to look for Sita if he got his throne back.",
+      "g": "w",
+      "e": {
+       "b": "hears-a-bond",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The old singer performs in the rain. On the poster it says that he will.",
+      "g": "w",
+      "e": {
+       "b": "hears-a-bond",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Sita goes to the forest too: a wife’s place, she says, is at her husband’s side.",
+      "g": "b",
+      "e": {
+       "w": "hears-a-promise",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Lakshmana leaves palace and comfort, for he does not want to be parted from his brother.",
+      "g": "b",
+      "e": {
+       "w": "hears-a-promise",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“If he is out of the team, I am out as well. We have been friends since kindergarten.”",
+      "g": "b",
+      "e": {
+       "w": "hears-a-promise",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Kumbhakarna thinks that Ravana is wrong, and still fights beside him, for they are brothers.",
+      "g": "b",
+      "e": {
+       "w": "hears-a-promise",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Whatever you have done, says the grandmother, you are my grandson, and there is a bed for you.",
+      "g": "b",
+      "e": {
+       "w": "hears-a-promise",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Nobody else may touch the old dog. Lena sits up with him all night: he is hers.",
+      "g": "b",
+      "e": {
+       "w": "hears-a-promise",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Bharata walks to the forest to bring Rama back, for he will not take a brother’s place.",
+      "g": "b",
+      "e": {
+       "w": "hears-a-promise",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "She takes the blame for the broken window, because her twin did it.",
+      "g": "b",
+      "e": {
+       "w": "hears-a-promise",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The two climbers go down together. One could reach the top, but not without the other.",
+      "g": "b",
+      "e": {
+       "w": "hears-a-promise",
+       "o": "hears-an-office",
+       "n": "hears-a-need"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Bharata looks after the kingdom, for a land without a ruler falls apart.",
+      "g": "o",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "n": "hears-a-need"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A king must hear every complaint, says the counselor, even one that comes at midnight.",
+      "g": "o",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "n": "hears-a-need"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The referee sends off his favorite player. A referee may not have favorites.",
+      "g": "o",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "n": "hears-a-need"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A judge steps down from the case, as the rules for judges require when a relative is involved.",
+      "g": "o",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "n": "hears-a-need"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The guard does not leave the gate, though he hears music from the feast: he is on watch.",
+      "g": "o",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "n": "hears-a-need"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "As class speaker, Jonas must pass on even the complaints that he finds silly.",
+      "g": "o",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "n": "hears-a-need"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "In the last book Rama as king puts the talk of his people above his own wish.",
+      "g": "o",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "n": "hears-a-need"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The teacher marks the test of her own nephew like all the others; that is her job.",
+      "g": "o",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "n": "hears-a-need"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“I would rather sleep, but the ship is in my charge,” says the officer of the night.",
+      "g": "o",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "n": "hears-a-need"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The bird Jatayu is old, yet he flies at Ravana when he hears Sita cry for help.",
+      "g": "n",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "o": "hears-an-office"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A stranger slips on the ice, and three people run to help him up.",
+      "g": "n",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "o": "hears-an-office"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The boat turns round: somebody is waving from the sinking raft.",
+      "g": "n",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "o": "hears-an-office"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Rama takes in Vibhishana, who comes from the enemy’s side and has nowhere to go.",
+      "g": "n",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "o": "hears-an-office"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Tim gives his lunch to a boy whom he has never seen, because the boy has none.",
+      "g": "n",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "o": "hears-an-office"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The doctor on vacation gets up from her table: a guest at the next one cannot breathe.",
+      "g": "n",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "o": "hears-an-office"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "He does not know whose cat it is. It sits in the rain and cries, so he asks at every door until he finds its home.",
+      "g": "n",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "o": "hears-an-office"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "In the forest the holy men are attacked again and again; Rama hears it and takes up his bow.",
+      "g": "n",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "o": "hears-an-office"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "The neighbors open the school hall, since forty people have lost their homes in the fire.",
+      "g": "n",
+      "e": {
+       "w": "hears-a-promise",
+       "b": "hears-a-bond",
+       "o": "hears-an-office"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-came-before",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "King Dasaratha owes Queen Kaikeyi two wishes",
+       "he decides to make his eldest son the next ruler",
+       "a servant warns Kaikeyi, and she makes up her mind",
+       "she asks for the throne for Bharata and exile for Rama",
+       "Rama, Sita and Lakshmana walk out of the city",
+       "the old king dies of grief"
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "Bharata comes home and hears what his mother has done",
+       "he refuses to rule",
+       "he goes to the forest and begs Rama to come back",
+       "Rama says that he will keep his father’s word",
+       "Bharata asks for Rama’s sandals",
+       "the sandals stand on the throne until the exile is over"
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "a golden deer appears near the hut",
+       "Rama goes after it",
+       "a cry sounds that seems to come from him",
+       "Lakshmana leaves Sita to help him",
+       "Ravana comes to the hut and carries her off",
+       "the bird Jatayu tries to stop him and is badly hurt",
+       "the brothers find Jatayu and learn who did it"
+      ]
+     },
+     {
+      "id": "order4",
+      "steps": [
+       "Rama and Sugriva promise to help each other",
+       "Hanuman gets Rama’s ring to show to Sita",
+       "he leaps across the sea to Lanka",
+       "he sees Sita in a garden under guard",
+       "he gives her the ring",
+       "he brings Rama the news that she is alive"
+      ]
+     },
+     {
+      "id": "order5",
+      "steps": [
+       "the army reaches the shore",
+       "a bridge of rocks and trees is built over the sea",
+       "the army stands before the city of Lanka",
+       "Ravana falls in the fight with Rama",
+       "Sita is free",
+       "Rama is crowned at home in Ayodhya"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-voices",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Rama could stay: the people want him, and his father hopes that he will disobey. He goes.",
+      "a": "a son who keeps his father’s word",
+      "b": "a citizen of Ayodhya who loses the best king"
+     },
+     {
+      "s": "Bharata is offered the throne, as the king’s promise says. He puts Rama’s sandals on it and rules in his name.",
+      "a": "Bharata, who will not gain from a wrong",
+      "b": "a counselor who says that a land needs a real king"
+     },
+     {
+      "s": "Vibhishana tells his brother Ravana to give Sita back. Ravana laughs at him. He goes over to Rama.",
+      "a": "Vibhishana, who will not help a wrong",
+      "b": "a brother who says that you do not leave your family in a war"
+     },
+     {
+      "s": "Lakshmana was told to guard Sita. He hears a cry that sounds like Rama, and Sita begs him to go.",
+      "a": "Lakshmana, who stays at first because of the order",
+      "b": "Sita, who thinks that Rama is dying"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the choice: {s}",
+   "ask": "write 60 words in the voice of the first person: {a} | write 60 words in the voice of the second person: {b} | both must be right in some way; nobody is a fool | underline the reason in each: a word given, a close person, an office, or somebody in need | say in one sentence of your own which duty weighs more for you here, and what would change your mind",
+   "watch": [
+    {
+     "see": "one voice only scolds the other",
+     "means": "that means it has no reason of its own yet",
+     "next": "next, let it say what it fears to lose"
+    },
+    {
+     "see": "both voices use the same kind of reason",
+     "means": "that means the clash is not clear",
+     "next": "next, give one of them another kind"
+    },
+    {
+     "see": "your last sentence judges a whole religion",
+     "means": "that means you went from one scene to millions of people",
+     "next": "next, speak of this choice only"
+    }
+   ],
+   "safety": "Rama and Sita are holy to many people. You may disagree with a choice in the story; write so that somebody who prays to them could read it."
+  },
+  {
+   "id": "one-story-many-tellings",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a Jain telling, the Paumachariya",
+      "d": "Rama does not kill; it is Lakshmana who kills Ravana",
+      "c": "In the Ramayana Rama kills Ravana, in every version.",
+      "f": "in Valmiki’s he does; in this Jain telling he does not, since for Jains a man so far on his way does not kill"
+     },
+     {
+      "o": "a Buddhist telling, the Dasaratha Jataka",
+      "d": "Rama is a former life of the Buddha; the exile lasts twelve years, and nobody carries Sita off",
+      "c": "Without Ravana there is no story of Rama.",
+      "f": "this one tells of Rama without him; here the calm of Rama at his father’s death is the point"
+     },
+     {
+      "o": "Tulsidas, who began to write in northern India in 1574",
+      "d": "he writes in Awadhi, a language of the people, and sings of Rama as God",
+      "c": "Tulsidas only translated the old poem from Sanskrit.",
+      "f": "he told it anew, for people who love and worship Rama"
+     },
+     {
+      "o": "the Ramakien of Thailand",
+      "d": "it is the national epic of Thailand, a Buddhist country, and is danced with masks",
+      "c": "The story belongs to India and to Hindus only.",
+      "f": "it began in India and is holy to Hindus; other peoples have made it their own as well"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "beside the old Sanskrit poem of Valmiki put this one: {o} | what is different: {d}",
+   "ask": "write three things that you would expect to be the same, then check in the Explainer which ones Valmiki has | say what the difference could be good for: what does this telling want to show? | somebody writes: “{c}” find what goes too far | correct the sentence, then compare: {f} | write a rule for yourself: how will you begin a sentence about the Ramayana from now on?",
+   "watch": [
+    {
+     "see": "you ask which version is right",
+     "means": "that means you look for one author",
+     "next": "next, ask for whom each one was made"
+    },
+    {
+     "see": "you call one telling a mistake or a copy",
+     "means": "that means you measure it by another",
+     "next": "next, name what it does that the other does not"
+    },
+    {
+     "see": "your rule names the version",
+     "means": "that means you can now be exact",
+     "next": "next, use it in one sentence about Sita or Hanuman"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Sita’s trials after the war": "told in Valmiki’s poem and much argued about; the lesson says that the last book sends her away, without scoring it",
+  "whether Rama lived": "faith and politics; not asked",
+  "the date of the poem": "scholars differ by centuries; the range is given"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ramayana",
+  "https://www.gutenberg.org/ebooks/24869",
+  "https://en.wikipedia.org/wiki/Dasaratha_Jataka",
+  "https://en.wikipedia.org/wiki/Paumachariyam",
+  "https://en.wikipedia.org/wiki/Ramcharitmanas",
+  "https://en.wikipedia.org/wiki/Ramakien"
+ ],
+ "lines": {
+  "reason": "which reason does this line give for the act?",
+  "reason.w": "a promise has been made, and it is to be kept",
+  "reason.b": "the bond between these two is what counts",
+  "reason.o": "the task that a person holds asks for it",
+  "reason.n": "the trouble of another moves the person to act",
+  "reason.w1": "the king had granted two wishes, and Rama makes them good",
+  "reason.w2": "the old yes binds him",
+  "reason.w3": "he has agreed to the years and will not cut them short",
+  "reason.w4": "he goes because of what he told them",
+  "reason.w5": "the handshake counts as a given word",
+  "reason.w6": "she swore, and that binds her",
+  "reason.w7": "he has signed, and a signature is a given word",
+  "reason.w8": "the two had made an agreement",
+  "reason.w9": "what was announced is to be kept",
+  "reason.w10": "she speaks of the bond between the two",
+  "reason.w11": "the love between the brothers moves him",
+  "reason.w12": "the friendship is the reason",
+  "reason.w13": "he stands by his brother, not by the cause",
+  "reason.w14": "she names the bond, and nothing else",
+  "reason.w15": "she stays because of what the two are to each other",
+  "reason.w16": "he acts out of love and respect for his brother",
+  "reason.w17": "she covers for one person only",
+  "reason.w18": "the partnership comes first",
+  "reason.w19": "somebody has to hold the office, and it is his now",
+  "reason.w20": "the reason lies in being king",
+  "reason.w21": "the office of a referee asks for it",
+  "reason.w22": "the rule belongs to the office",
+  "reason.w23": "the watch is his task",
+  "reason.w24": "the role asks for it, not his taste",
+  "reason.w25": "he gives his duty as king as the reason",
+  "reason.w26": "the job sets the measure",
+  "reason.w27": "being in charge is the reason",
+  "reason.w28": "the cry moves him",
+  "reason.w29": "they know nothing of him but his trouble",
+  "reason.w30": "the danger of the people on the raft decides",
+  "reason.w31": "Rama says that nobody who asks for shelter is sent away",
+  "reason.w32": "hunger is the reason",
+  "reason.w33": "she acts on the guest’s trouble, though she is off duty",
+  "reason.w34": "the animal’s trouble is enough",
+  "reason.w35": "their danger is what moves him here",
+  "reason.w36": "the need of the forty decides",
+  "order1": "Rama loses his throne: in which order does it happen?",
+  "order1.why": "an old promise is used at the worst moment, and the king cannot take it back",
+  "order2": "Two brothers and one throne: in which order does it happen?",
+  "order2.why": "Bharata can refuse only what he has been offered, and can bring the sandals only after he has met Rama",
+  "order3": "Sita is taken: in which order does it happen?",
+  "order3.why": "each step clears the way for the next: nobody could come near Sita before both brothers were gone",
+  "order4": "Hanuman finds Sita: in which order does it happen?",
+  "order4.why": "he needs the ring before he goes, and Rama can plan only after he is back",
+  "order5": "The war for Sita: in which order does it happen?",
+  "order5.why": "without the bridge no army can cross, and without the victory nobody comes home"
+ }
+}

@@ -1,0 +1,832 @@
+{
+ "topic": "gerunds-and-infinitives",
+ "learner": "self",
+ "understand": {
+  "ing": "an -ing form can do the job of a noun: Swimming is fun; She enjoys swimming; good at swimming; grammar books call it a gerund",
+  "to": "to and a verb can do it, too: To swim is her dream; She wants to swim; it can also tell the purpose: She ran to catch the bus; it is called an infinitive",
+  "verb": "the verb before it decides: enjoy, finish, avoid, keep take -ing; want, hope, decide, promise take to; begin, like, start take both",
+  "sense": "with some verbs the sense changes: remember locking (it was done, and I know it); remember to lock (do not forget it)",
+  "after": "after a preposition such as at, of, without, before stands the -ing form: without looking",
+  "place": "some verbs differ between countries and speakers; a dictionary shows the pattern"
+ },
+ "can": {
+  "which": {
+   "claim": "produce",
+   "does": "chooses -ing, to, or both after a verb"
+  },
+  "sense": {
+   "claim": "explain",
+   "does": "says what happened, from the form alone"
+  },
+  "diary": {
+   "claim": "transfer",
+   "does": "uses pairs with two senses in a small story"
+  },
+  "trend": {
+   "claim": "explain",
+   "does": "tests a rule of thumb and finds where it fails"
+  }
+ },
+ "errors": {
+  "to-after-an-ing-verb": {
+   "looks": "uses to after a verb or a preposition that takes -ing",
+   "suggests": "want to and hope to are so common that they pull others along",
+   "next": "say three in a row: enjoy swimming, finish painting, avoid talking"
+  },
+  "leaves-both-open": {
+   "looks": "thinks both forms are fine where only one is",
+   "suggests": "a verb such as like allows both",
+   "next": "try the other form aloud in this sentence"
+  },
+  "ing-after-a-to-verb": {
+   "looks": "uses -ing after a verb that takes to",
+   "suggests": "may follow enjoy or like",
+   "next": "ask: is it still to come? then try to"
+  },
+  "shuts-one-door": {
+   "looks": "thinks only one form is right where both are",
+   "suggests": "may know one of them better",
+   "next": "try the other one aloud with the same verb"
+  },
+  "turns-the-two-senses-round": {
+   "looks": "takes the one sense for the other",
+   "suggests": "the forms look alike",
+   "next": "ask: what comes first, this verb or the other one?"
+  },
+  "misses-the-sense": {
+   "looks": "chooses something the sentence does not say",
+   "suggests": "may go by the words only",
+   "next": "who does what, and when?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ing-or-to",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "i": "only the gerund, with “-ing”",
+     "t": "only the infinitive, with “to”",
+     "b": "either one, with nearly the same sense"
+    },
+    "items": [
+     {
+      "t": "She enjoys ___ in the lake. (swim)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "Have you finished ___ the fence? (paint)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "He avoids ___ to the boss. (talk)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "They keep ___ me the same thing. (ask)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "Do you mind ___ the door? (close)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "We practiced ___ on one foot. (stand)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "The clerk denied ___ the key. (take)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "My aunt suggested ___ earlier. (leave)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "Omar is good at ___ secrets. (keep)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "She left without ___ a word. (say)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "Before ___ the bell, wipe your shoes. (ring)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "I miss ___ to my grandmother. (talk)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "He gave up ___ the piano. (play)",
+      "g": "i",
+      "e": {
+       "t": "to-after-an-ing-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "She wants ___ in the lake. (swim)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "They decided ___ the fence. (paint)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "He refused ___ to the boss. (talk)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "We hope ___ you soon. (see)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "I promise ___ the door. (close)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "She learned ___ on one foot. (stand)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "The clerk offered ___ for the key. (look)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "My aunt plans ___ earlier. (leave)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "He pretended ___ asleep. (be)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "They agreed ___ nothing about it. (say)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "The team expects ___ on Friday. (win)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "We cannot afford ___ a week. (wait)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      }
+     },
+     {
+      "t": "Nobody dared ___ the bell. (ring)",
+      "g": "t",
+      "e": {
+       "i": "ing-after-a-to-verb",
+       "b": "leaves-both-open"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "It began ___ at noon. (rain)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "She likes ___ in the lake. (swim)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "He started ___ the fence. (paint)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "They continued ___ all night. (sing)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "The twins love ___ on one foot. (stand)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "I hate ___ at the bus stop. (wait)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "The snow started ___ in March. (melt)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "The baby began ___ again. (cry)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "My uncle loves ___ old clocks. (mend)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "She hates ___ late. (be)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "The leaves started ___ early this year. (fall)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "We like ___ outside in summer. (eat)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     },
+     {
+      "t": "The band continued ___ in the rain. (play)",
+      "g": "b",
+      "e": {
+       "i": "shuts-one-door",
+       "t": "shuts-one-door"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-really-happened",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sense",
+    "items": [
+     {
+      "id": "i1",
+      "show": "He stopped to eat.",
+      "a": "He took a break and had food.",
+      "no": {
+       "He ate no more.": "turns-the-two-senses-round",
+       "He ate while he walked on.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "He stopped eating.",
+      "a": "He ate no more.",
+      "no": {
+       "He made a halt for a meal.": "turns-the-two-senses-round",
+       "He had not eaten at all.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "She remembered to lock the door.",
+      "a": "She thought of it and did it.",
+      "no": {
+       "She had a picture of it in her mind.": "turns-the-two-senses-round",
+       "She forgot the key.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "She remembers locking the door.",
+      "a": "She did it, and she knows it.",
+      "no": {
+       "She must not forget to do it.": "turns-the-two-senses-round",
+       "She locks it each day.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "I forgot to call Grandpa.",
+      "a": "I did not call him.",
+      "no": {
+       "I called him, but it has slipped my mind.": "turns-the-two-senses-round",
+       "I called the wrong person.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "I will never forget calling Grandpa from the tower.",
+      "a": "I called him, and I know it still.",
+      "no": {
+       "I must call him from the tower one day.": "turns-the-two-senses-round",
+       "I never called him.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "He tried to open the window, but it was stuck.",
+      "a": "He made an effort and failed.",
+      "no": {
+       "He opened it to see if fresh air would help.": "turns-the-two-senses-round",
+       "He did not touch it.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "He tried opening the window, but the room stayed hot.",
+      "a": "He opened it as a test.",
+      "no": {
+       "He could not get it open.": "turns-the-two-senses-round",
+       "He forgot to open it.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "We regret to tell you that the show is off.",
+      "a": "We are telling you now, and we are sorry.",
+      "no": {
+       "We told you before and wish we had not.": "turns-the-two-senses-round",
+       "We are glad that it is off.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "We regret telling you the end of the film.",
+      "a": "We told you, and we wish we had not.",
+      "no": {
+       "We will tell you the end now, sadly.": "turns-the-two-senses-round",
+       "We did not tell you the end.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "After the soup she went on to talk about dessert.",
+      "a": "Dessert was her next subject.",
+      "no": {
+       "She had been talking about dessert all the time.": "turns-the-two-senses-round",
+       "She ate her dessert in silence.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "She went on talking about soup.",
+      "a": "She did not stop.",
+      "no": {
+       "Soup was her next subject.": "turns-the-two-senses-round",
+       "She went away and talked.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The guide stopped to look at the map.",
+      "a": "The guide stood still and looked at it.",
+      "no": {
+       "The guide did not look at the map any more.": "turns-the-two-senses-round",
+       "The guide had no map.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The guide stopped looking at the map.",
+      "a": "The guide put an end to it.",
+      "no": {
+       "The guide stood still to look at it.": "turns-the-two-senses-round",
+       "The guide never looked at it.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Did you remember to feed the fish?",
+      "a": "Has the fish been fed?",
+      "no": {
+       "Do you still know how you fed the fish once?": "turns-the-two-senses-round",
+       "Do you like fish?": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Do you remember feeding the seals in Maine?",
+      "a": "Do you still know how it was?",
+      "no": {
+       "Did you think of giving them food today?": "turns-the-two-senses-round",
+       "Do you want to feed them?": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Leo forgot to bring the drum.",
+      "a": "The drum is not here.",
+      "no": {
+       "The drum is here, but Leo does not know how.": "turns-the-two-senses-round",
+       "Leo brought something else on purpose.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Leo remembers bringing the drum.",
+      "a": "He brought it, and he still knows that.",
+      "no": {
+       "He must not forget to bring it.": "turns-the-two-senses-round",
+       "He never had a drum.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "I did not mean to wake you.",
+      "a": "I woke you, but not on purpose.",
+      "no": {
+       "Waking you would not be the result.": "turns-the-two-senses-round",
+       "I am glad that you are awake.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The early bus means getting up at five.",
+      "a": "With that bus one has to get up at five.",
+      "no": {
+       "The bus wants to get up at five on purpose.": "turns-the-two-senses-round",
+       "The bus comes at six.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Rosa tried to whistle with two fingers.",
+      "a": "It was hard, and perhaps nothing came out.",
+      "no": {
+       "She whistled to see if the dog would come.": "turns-the-two-senses-round",
+       "She did not want to whistle.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rosa tried whistling, but the dog did not come.",
+      "a": "She whistled to see if it helped.",
+      "no": {
+       "She could not get a sound out.": "turns-the-two-senses-round",
+       "She whistled for fun.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The judge went on to read the second letter.",
+      "a": "The first letter was done.",
+      "no": {
+       "The judge read the same letter all the time.": "turns-the-two-senses-round",
+       "The judge went home.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The judge went on reading the letter in spite of the noise.",
+      "a": "The judge did not let it stop her.",
+      "no": {
+       "The noise made her take up another letter.": "turns-the-two-senses-round",
+       "She read it in the street.": "misses-the-sense"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Tunde regrets selling the boat.",
+      "a": "The boat is sold.",
+      "no": {
+       "The boat will be sold, and he says so sadly.": "turns-the-two-senses-round",
+       "Tunde never had a boat.": "misses-the-sense"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-diary-with-two-gaps",
+   "can": "diary",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "stop",
+      "x": "I stopped to tie my shoe. The others did not stop walking. When I looked up, the road was empty."
+     },
+     {
+      "v": "remember",
+      "x": "I remembered to lock the door. I do not remember putting the key in the soup."
+     },
+     {
+      "v": "try",
+      "x": "First I tried to push the piano. Then I tried asking it nicely."
+     },
+     {
+      "v": "go on",
+      "x": "She went on singing for an hour. Then she went on to explain the song."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a verb with two senses: “{v}”",
+   "ask": "write a tiny diary page in which it stands twice: once with a gerund, once with an infinitive; example: “{x}” | both must be needed: if you swap them, the story breaks | draw a line for each sentence and mark which comes first: this verb or the other one | swap the forms and read again: what has happened now? | give your page to a partner with two gaps; alone: read it again tomorrow with a finger on the endings",
+   "watch": [
+    {
+     "see": "the story survives the swap",
+     "means": "then the two senses were not needed",
+     "next": "add what follows from each one"
+    },
+    {
+     "see": "both sentences have the same form",
+     "means": "the one you know better",
+     "next": "say the other sense in plain words first"
+    },
+    {
+     "see": "the line has both at the same time",
+     "means": "“go on” and “stop” touch the other thing at its edge",
+     "next": "mark the edge"
+    },
+    {
+     "see": "the story is one sentence long",
+     "means": "enough, if both forms are in it",
+     "next": "add what somebody else says"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "does-to-look-ahead",
+   "can": "trend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "Verbs with an infinitive look ahead: want, hope, plan, decide.",
+      "h": "“promise,” “agree,” “expect.”",
+      "b": "“manage”: when I managed to open it, it was open; and with a gerund: “suggest going” and “consider moving” look ahead, too."
+     },
+     {
+      "r": "Verbs with a gerund look back: remember, regret, admit, deny.",
+      "h": "“miss,” “forget” (“I will never forget seeing it”).",
+      "b": "“enjoy,” “avoid,” “imagine,” “put off”: none of them looks back."
+     },
+     {
+      "r": "After the word ‘to’ there is always a base form.",
+      "h": "“want to go,” “hope to win.”",
+      "b": "“look forward to seeing you”; “I am used to waiting”: this “to” is the one of “to the lake,” not of “to swim.”"
+     },
+     {
+      "r": "If one form is right, the other is wrong.",
+      "h": "“enjoy swimming,” not “enjoy to swim.”",
+      "b": "“begin,” “start,” “like,” “continue” take both."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a rule of thumb: “{r}”",
+   "ask": "collect ten verbs that are followed by another verb: from a book, a song, a talk | sort them: with an infinitive, with a gerund, with both | where does the rule help? you may find: {h} | where does it fail? compare: {b} | write the rule again so that it is true: with “often”, “mostly”, or a list | how sure would you be about a verb you have never seen? say where you would look",
+   "watch": [
+    {
+     "see": "one exception, and the rule is thrown away",
+     "means": "a rule of thumb may fail and still help",
+     "next": "count both sides"
+    },
+    {
+     "see": "all ten verbs fit",
+     "means": "a lucky or a careful choice",
+     "next": "look for the enemy: try “suggest”, “manage”, “enjoy”"
+    },
+    {
+     "see": "puts “look forward to” with the “to” verbs",
+     "means": "the trap: this “to” is a preposition like “at”",
+     "next": "try it with a noun: “look forward to the lake”"
+    },
+    {
+     "see": "finds a verb with a third pattern, such as “let him go”",
+     "means": "a good find: neither “to” nor “-ing”",
+     "next": "give it a heap of its own"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "is an -ing form a noun or a describing word": "participial-and-absolute-phrases",
+  "try to or try and": "differs by setting",
+  "help to do or help do": "both are fine; not scored",
+  "love, hate, prefer with would": "lesson only"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/mechanics/gerunds_participles_and_infinitives/index.html",
+  "https://owl.purdue.edu/owl/general_writing/mechanics/gerunds_participles_and_infinitives/comparing_gerunds_participles_and_infinitives.html",
+  "https://www.ldoceonline.com/dictionary/enjoy",
+  "https://www.ldoceonline.com/dictionary/avoid",
+  "https://www.ldoceonline.com/dictionary/deny",
+  "https://www.ldoceonline.com/dictionary/suggest",
+  "https://www.ldoceonline.com/dictionary/miss",
+  "https://www.ldoceonline.com/dictionary/practise",
+  "https://www.ldoceonline.com/dictionary/dare",
+  "https://www.ldoceonline.com/dictionary/expect",
+  "https://www.ldoceonline.com/dictionary/afford",
+  "https://www.ldoceonline.com/dictionary/try"
+ ],
+ "lines": {
+  "which": "put the verb in parentheses into the gap: gerund (“swimming”) or infinitive (“to swim”)?",
+  "which.i": "the word before the gap takes a gerund, as in “enjoy swimming” or “good at swimming”",
+  "which.t": "the word before the gap takes an infinitive, as in “want to swim”",
+  "which.b": "the verb takes both: “begin swimming” and “begin to swim” say nearly the same",
+  "which.w1": "the word before the gap takes an infinitive; “dared ring”, without “to”, is English as well",
+  "sense.i1": "what does the sentence tell you?",
+  "sense.i1.why": "“to eat” tells why he stopped",
+  "sense.i2": "what does the sentence tell you?",
+  "sense.i2.why": "eating is what came to an end",
+  "sense.i3": "what does the sentence tell you?",
+  "sense.i3.why": "first she thinks of it, then she does it",
+  "sense.i4": "what does the sentence tell you?",
+  "sense.i4.why": "first the door was locked, now she thinks back",
+  "sense.i5": "what does the sentence tell you?",
+  "sense.i5.why": "the call never happened",
+  "sense.i6": "what does the sentence tell you?",
+  "sense.i6.why": "the call lies in the past and is remembered",
+  "sense.i7": "what does the sentence tell you?",
+  "sense.i7.why": "“try to do”: make an effort",
+  "sense.i8": "what does the sentence tell you?",
+  "sense.i8.why": "“try doing”: do it and see if it helps",
+  "sense.i9": "what does the sentence tell you?",
+  "sense.i9.why": "the telling happens in this very sentence",
+  "sense.i10": "what does the sentence tell you?",
+  "sense.i10.why": "the telling is over",
+  "sense.i11": "what does the sentence tell you?",
+  "sense.i11.why": "“go on to do”: do the next thing",
+  "sense.i12": "what does the sentence tell you?",
+  "sense.i12.why": "“go on doing”: do the same thing longer",
+  "sense.i13": "what does the sentence tell you?",
+  "sense.i13.why": "“to look” tells why",
+  "sense.i14": "what does the sentence tell you?",
+  "sense.i14.why": "the looking came to an end",
+  "sense.i15": "what does the sentence tell you?",
+  "sense.i15.why": "the question is about a duty",
+  "sense.i16": "what does the sentence tell you?",
+  "sense.i16.why": "the question is about an old day",
+  "sense.i17": "what does the sentence tell you?",
+  "sense.i17.why": "he did not think of it, so it did not happen",
+  "sense.i18": "what does the sentence tell you?",
+  "sense.i18.why": "first he brought it, now he thinks back",
+  "sense.i19": "what does the sentence tell you?",
+  "sense.i19.why": "“mean to do”: do on purpose",
+  "sense.i20": "what does the sentence tell you?",
+  "sense.i20.why": "“mean doing”: have it as a result",
+  "sense.i21": "what does the sentence tell you?",
+  "sense.i21.why": "“try to do”: an effort; we do not learn if it worked",
+  "sense.i22": "what does the sentence tell you?",
+  "sense.i22.why": "“try doing”: a test; the whistling happened",
+  "sense.i23": "what does the sentence tell you?",
+  "sense.i23.why": "“go on to do”: take the next thing",
+  "sense.i24": "what does the sentence tell you?",
+  "sense.i24.why": "“go on doing”: the same thing longer",
+  "sense.i25": "what does the sentence tell you?",
+  "sense.i25.why": "“regret doing”: be sorry for what one did"
+ }
+}

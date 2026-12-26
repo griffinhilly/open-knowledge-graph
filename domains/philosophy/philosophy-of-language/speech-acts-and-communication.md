@@ -23,53 +23,87 @@ status: validated
 # Speech Acts and the Nature of Communication
 
 ## Core Idea
-Communication through language fundamentally involves performing acts—making requests, sharing information, expressing emotions, committing to positions. Understanding communication requires analyzing the acts speakers perform through utterances, not just the propositions they express. This act-based framework unifies diverse phenomena: irony, politeness, indirect requests, and presupposition all become intelligible when viewed through the lens of what a speaker is doing with words.
+When you speak, you often do something: you promise, ask, warn or thank. What is done with the words is called a speech act. The same words can do different things, since “The door is open” can invite or warn. So look at three things: the words, what is done with them, and what comes of it. If you are not sure what somebody wants, ask.
 
 ## Explainer
 
-From your study of Austin's speech act theory, you know that utterances are not merely vehicles for expressing propositions — they perform actions. Saying "I promise" creates a commitment; saying "I apologize" performs an apology; saying "I sentence you" imposes a legal consequence. The topic of speech acts and the nature of communication extends this insight beyond the special case of explicit performatives to a general theory of what communication is: not the transmission of propositions from one mind to another, but the performance of acts that coordinate, commit, request, warn, and persuade.
+“It is ten o'clock,” says your aunt. You answer “Thank you,” and she sighs. She wanted the guests to go home.
 
-The central claim is that every utterance has multiple dimensions. The **locutionary act** is the propositional content — what is literally said. The **illocutionary act** is what the speaker is doing with the utterance — asserting, requesting, warning, promising, questioning. The **perlocutionary act** is the effect the speaker intends to produce in the hearer — convincing, reassuring, intimidating, amusing. A purely propositional analysis captures only the first dimension and misses the other two. When a dinner guest says "it's quite chilly in here" while glancing at an open window, the locutionary content is a temperature report, but the illocutionary force is an indirect request to close the window, and the intended perlocutionary effect is that the host closes it. Understanding the communication requires identifying the act being performed, not just parsing the proposition expressed.
+With words people do things. What is done in this way is called a speech act. The philosopher J. L. Austin made this idea famous.
 
-**Indirect speech acts** make the gap between propositional content and illocutionary force especially vivid. "Can you pass the salt?" is grammatically a question about ability, but communicatively a request. "It would be nice if someone took out the trash" is grammatically a hypothetical observation, but communicatively a directive. These are not failures of language — they are a systematic feature of how communication works. Speakers rely on shared context, social conventions, and mutual knowledge to convey illocutionary force that the literal content does not encode. Listeners routinely interpret utterances at the level of intended act rather than literal proposition. This is why context is so central to meaning: the same sentence — "the door is open" — can be a report, an invitation, a warning, or a complaint depending on who says it, to whom, and in what situation.
+Look at three things.
 
-The speech-act framework unifies phenomena that seem unrelated under a purely propositional view of language. Irony, politeness strategies, presupposition, and conversational implicature all become intelligible when we recognize that speakers are doing things with words, not just encoding information. A polite refusal ("I'm afraid I have other plans") performs the act of declining while minimizing social friction — its propositional content is almost irrelevant to its communicative function. An ironic remark ("great weather we're having" during a storm) performs an act of complaint or bonding precisely by saying something whose literal content is false. Understanding communication as action — as speakers performing acts and hearers recognizing those acts — is the foundation on which Grice's theory of conversational implicature and the broader pragmatics-semantics boundary are built.
+The words: what is said, with its plain meaning. This is called the locution.
+The act: what is done in saying it, such as warning, asking, promising or thanking. This is called the illocution.
+The effect: what comes of it in the hearer, wanted or not. This is called the perlocution.
+
+Here is one to work through. Lena calls to her neighbor: “There is ice on the stairs.”
+
+The words are a sentence about ice. The act is a warning. How do we know? He is about to go down, and she calls loudly. The effect may be that he holds on to the rail. Or he laughs and slips. The warning was given in both cases.
+
+Now change the scene. The same sentence in a letter to the landlord is a complaint.
+
+Some acts work only in the right setting. If the umpire calls “Out!”, the player is out. If you call it from the stands, nothing happens.
+
+A promise binds even if it was not meant. That is why breaking it is unfair.
+
+Then there are hints. “Can you reach the salt?” is a request in the shape of a question, called an indirect speech act. Hints get lost, and nobody is foolish for missing one.
+
+So you may ask, “Do you want me to do something?” And you may say it straight: “Please open the window.”
+
+## How It's Best Learned
+You can work alone or with any partner.
+
+1. Pick a short sentence, such as “It is cold in here.”
+2. Think of three scenes in which somebody says it.
+3. For each scene, write the words, what is done with them, and what may come of it.
+4. Listen for one hint at home or at school, such as a question that is really a request.
+5. Say the same request straight, and notice how it sounds.
+6. Change the speaker in one scene, for example from an umpire to somebody in the stands. See whether the act still works.
+
+If you are stuck, ask two things apart: “What was the speaker doing?” and “What happened to the hearer?” The first is the act, and the second is the effect.
+
+## Common Misconceptions
+- The words alone tell you what was done. One sentence can warn, invite or complain, depending on the scene.
+- “If nobody did anything, the warning was not given.” It was given; it only lacked the effect the speaker wanted.
+- A promise made without meaning it is no promise. The speaker is still bound by it.
+- People who miss a hint are slow. Hints get lost easily, and asking is a good way out.
 
 ## Questions
 
 ```yaml
-- question: "A guest at a dinner party looks pointedly at an open window and says, 'It's quite chilly in here.' The host closes the window. What does speech act theory reveal about this exchange that a purely propositional analysis would miss?"
+- question: "A visitor says “There is a draft in here.” The host shuts the window. What did the visitor do with the words?"
   type: multiple-choice
   options:
-    - "The statement was false, so the communication technically failed"
-    - "The utterance performed an indirect request — its illocutionary force was to get the window closed, even though its literal content stated a temperature fact"
-    - "The host misunderstood the guest, since the utterance only expressed a proposition about room temperature"
-    - "The guest's act was impolite because it did not directly state what was wanted"
+    - "Only described the air"
+    - "Asked for the window to be shut"
+    - "Promised to shut the window soon"
+    - "Made a mistake in choosing the words"
   answer: 1
-  explanation: "Speech act theory distinguishes what is literally said (the locutionary act) from what the speaker is doing with the utterance (the illocutionary act). The guest stated a fact, but the illocutionary force was a request to close the window. A purely propositional analysis — focused only on whether 'it is cold' is true — would miss the communicative purpose entirely. The host understood not just the proposition but the act being performed. This is exactly why the act-based framework is necessary: many communicative purposes cannot be read off from propositional content alone."
+  explanation: "In form it is a report. The host understood it as an indirect request. Had the host only said “yes”, the request would have failed, and the report would still be true."
 
-- question: "Why does speech act theory claim that understanding communication requires analyzing what speakers do with words, not just what propositions they express?"
+- question: "Which sentence is a declaration, one that makes something so when the right person says it?"
   type: multiple-choice
   options:
-    - "Because propositions are always ambiguous and cannot reliably convey meaning"
-    - "Because many communicative acts — promises, requests, warnings, apologies — perform actions in the world rather than merely describing states of affairs"
-    - "Because grammar rules determine utterance meaning more precisely than propositional content"
-    - "Because speakers always use words to do exactly what they literally say"
+    - "The meeting was boring."
+    - "The meeting is closed."
+    - "The meeting began at nine."
+    - "The meeting lasts too long."
   answer: 1
-  explanation: "When someone says 'I promise to return your book,' the utterance is not just describing a state of affairs — it is creating a commitment. Asking whether the sentence is true or false misses the point. Promises, warnings, apologies, and requests do things in the world rather than picture it. Speech act theory shows that propositional content is one layer of meaning; the illocutionary force (what act is being performed) is often what actually matters. The same proposition can serve completely different communicative purposes depending on context."
+  explanation: "When the person in charge says it, the meeting is over. The other three can be true or false, but saying them makes nothing so."
 
-- question: "According to speech act theory, the full meaning of an utterance is captured by determining whether the proposition it expresses is true or false."
+- question: "Whoever knows that “The dog is off the leash” is true also knows what the speaker wants to do with it."
   type: true-false
   answer: false
-  explanation: "Propositional truth is only one dimension of utterance meaning. Speech act theory identifies at least two additional dimensions: the illocutionary act (what the speaker is doing — requesting, promising, warning, asserting) and the perlocutionary effect (what the speaker intends to bring about in the listener). The same true proposition can perform completely different illocutionary acts: 'The door is open' can be a report, an indirect request to close it, a warning, or a hint — and knowing its truth value tells you nothing about which act was performed."
+  explanation: "It can be a warning to a visitor, joy at the lake or a complaint in the park. The truth is the same each time."
 
-- question: "A promise, a warning, and a sincere apology are all examples of illocutionary acts — things done through words rather than merely described by them."
+- question: "A promise that is not meant honestly does not count as a promise."
   type: true-false
-  answer: true
-  explanation: "Illocutionary acts are actions performed in the very act of speaking: promising, warning, apologizing, asserting, questioning, commanding. These are not descriptions of actions taken elsewhere — the words themselves constitute the action. When someone says 'I apologize,' they are not reporting that an apology exists somewhere; they are performing it. Austin's key insight was that many utterances are not truth-apt descriptions at all but performatives that change the social world when uttered in the right context."
+  answer: false
+  explanation: "The speaker is bound, and the other may rely on it. What is wrong is that the speaker did not mean it."
 
-- question: "Why does understanding communication require analyzing what a speaker is doing with words, rather than only what proposition they are expressing?"
+- question: "Lena calls “Ice on the stairs!” Her neighbor laughs and slips. Name the words, the act and the effect. Did the warning fail?"
   type: short-answer
-  answer: "Because the same words can perform entirely different communicative acts depending on context, and because many acts — promising, requesting, warning, apologizing — cannot be captured by propositional truth conditions. Language is not just a system for encoding facts; it is a tool for doing things: creating commitments, regulating behavior, expressing attitudes, and coordinating action. Without analyzing the act being performed (the illocutionary force), phenomena like irony, indirect requests, and polite refusals become unintelligible."
-  explanation: "Consider: 'Can you pass the salt?' is grammatically a question about ability, but communicatively a request. Analyzing only its propositional content (does the person have the physical ability to pass salt?) would make the exchange bizarre. Listeners routinely interpret utterances at the level of illocutionary force, not just propositional content. This is also why context is so central to meaning — the same sentence performs different acts in different situations, and a theory of communication must explain how speakers and listeners coordinate on the intended act."
+  answer: "Words: “Ice on the stairs!” Act: a warning. Effect: the neighbor laughed and slipped. The warning was given. It only did not have the effect that Lena wanted."
+  explanation: "Act and effect are two things. Whether you warn is up to you. Whether the other takes care is up to them."
 ```

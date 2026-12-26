@@ -1,0 +1,1193 @@
+{
+ "topic": "subject-verb-agreement-complex",
+ "learner": "self",
+ "understand": {
+  "head": "the verb goes with the word the sentence is about, not with the word that happens to stand next to it: The list of names is long",
+  "after": "the subject can stand after the verb: Under the bridge are two boats; There are two boats",
+  "extra": "along with, as well as, like and not add nobody to the subject: The coach, along with two players, is late",
+  "one": "each, everyone, nobody, neither of them count as one in school English",
+  "slip": "nearly everybody slips here, also in print; the longer the words in between, the easier it is",
+  "guides": "the team is or are, none is or are, one of those who sing or sings: careful writers differ; choose one and stay with it"
+ },
+ "can": {
+  "two": {
+   "claim": "produce",
+   "does": "keeps two verbs right in one long sentence"
+  },
+  "cause": {
+   "claim": "explain",
+   "does": "finds how a slip came about"
+  },
+  "tower": {
+   "claim": "produce",
+   "does": "builds a long subject and keeps hold of its main word"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "proves or breaks a claim about agreement"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "first-verb-slips": {
+   "looks": "the first verb does not fit",
+   "suggests": "may have gone by the word next to it",
+   "next": "cross out all that begins with of, in, behind or who, then read again"
+  },
+  "second-verb-slips": {
+   "looks": "the second verb does not fit",
+   "suggests": "may stop checking after the first one",
+   "next": "ask for each verb again: who or what?"
+  },
+  "both-verbs-slip": {
+   "looks": "both verbs do not fit",
+   "suggests": "may be guessing, or may go by the nearest word",
+   "next": "do one half at a time and cover the other"
+  },
+  "goes-by-the-neighbor": {
+   "looks": "gives another cause for a slip with the nearest word",
+   "suggests": "may not yet see which word pulled the verb",
+   "next": "point to the word just before the verb"
+  },
+  "overlooks-the-turned-order": {
+   "looks": "does not see that the subject comes later",
+   "suggests": "may take the first noun as the subject",
+   "next": "ask: what is there? who stands there?"
+  },
+  "counts-many-heads": {
+   "looks": "does not see that each or everyone made the trouble",
+   "suggests": "may think of many people",
+   "next": "look for each, every, nobody or neither"
+  },
+  "sees-a-slip-where-none-is": {
+   "looks": "marks a right sentence",
+   "suggests": "may trust the ear, which hears the nearest word",
+   "next": "cross out the words in between and read again"
+  },
+  "overlooks-the-slip": {
+   "looks": "calls a wrong sentence right",
+   "suggests": "the ear hears the nearest word, as with most readers",
+   "next": "find the verb, ask who or what"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-verbs-to-watch",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "two",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The keys to the old shed ___ rusty, but the lock ___ new.",
+      "a": "are … is",
+      "no": {
+       "is … is": "first-verb-slips",
+       "are … are": "second-verb-slips",
+       "is … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The box of old maps ___ heavy, and there ___ two more upstairs.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "One of my teeth ___ loose, and my gums ___ sore.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Under the bridge ___ two boats that nobody ___ using.",
+      "a": "are … is",
+      "no": {
+       "is … is": "first-verb-slips",
+       "are … are": "second-verb-slips",
+       "is … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The noise of the trucks ___ awful, yet everyone ___ asleep.",
+      "a": "is … is",
+      "no": {
+       "are … is": "first-verb-slips",
+       "is … are": "second-verb-slips",
+       "are … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Behind the curtains ___ a cat, and its eyes ___ green.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The windows of this house ___ small, and so ___ the doors.",
+      "a": "are … are",
+      "no": {
+       "is … are": "first-verb-slips",
+       "are … is": "second-verb-slips",
+       "is … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The girl who feeds the goats ___ ill, so the goats ___ loud.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Each of the songs ___ short, and each of the singers ___ young.",
+      "a": "is … is",
+      "no": {
+       "are … is": "first-verb-slips",
+       "is … are": "second-verb-slips",
+       "are … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "There ___ three roads, but only one of them ___ open.",
+      "a": "are … is",
+      "no": {
+       "is … is": "first-verb-slips",
+       "are … are": "second-verb-slips",
+       "is … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The players on the bench ___ cold, and there ___ no blankets.",
+      "a": "are … are",
+      "no": {
+       "is … are": "first-verb-slips",
+       "are … is": "second-verb-slips",
+       "is … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The smell of onions ___ strong, and nobody ___ cooking.",
+      "a": "is … is",
+      "no": {
+       "are … is": "first-verb-slips",
+       "is … are": "second-verb-slips",
+       "are … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The children of my aunt ___ loud, but my aunt ___ patient.",
+      "a": "are … is",
+      "no": {
+       "is … is": "first-verb-slips",
+       "are … are": "second-verb-slips",
+       "is … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Here ___ the scissors, and there ___ the glue.",
+      "a": "are … is",
+      "no": {
+       "is … is": "first-verb-slips",
+       "are … are": "second-verb-slips",
+       "is … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The shoes under that chair ___ wet, and so ___ my socks.",
+      "a": "are … are",
+      "no": {
+       "is … are": "first-verb-slips",
+       "are … is": "second-verb-slips",
+       "is … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The price of the tickets ___ high, and the seats ___ hard.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The leader of the climbers ___ tired, but nobody ___ hurt.",
+      "a": "is … is",
+      "no": {
+       "are … is": "first-verb-slips",
+       "is … are": "second-verb-slips",
+       "are … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "At the top of the stairs ___ two doors; both ___ locked.",
+      "a": "are … are",
+      "no": {
+       "is … are": "first-verb-slips",
+       "are … is": "second-verb-slips",
+       "is … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The news from the islands ___ good, and the phones ___ working.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The stories that she told us ___ funny, but the last one ___ sad.",
+      "a": "are … is",
+      "no": {
+       "is … is": "first-verb-slips",
+       "are … are": "second-verb-slips",
+       "is … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The color of the walls ___ odd, and the ceiling ___ worse.",
+      "a": "is … is",
+      "no": {
+       "are … is": "first-verb-slips",
+       "is … are": "second-verb-slips",
+       "are … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Neither of the lamps ___ on, and the candles ___ gone.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The birds in the old tree ___ awake, and the owl ___ hungry.",
+      "a": "are … is",
+      "no": {
+       "is … is": "first-verb-slips",
+       "are … are": "second-verb-slips",
+       "is … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "On the wall ___ a list of names; most names ___ crossed out.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The rules of the game ___ simple, and all of them ___ on the lid.",
+      "a": "are … are",
+      "no": {
+       "is … are": "first-verb-slips",
+       "are … is": "second-verb-slips",
+       "is … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A basket of plums ___ on the step, but the plums ___ green.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The roof, like the walls, ___ damp, and there ___ a hole in it.",
+      "a": "is … is",
+      "no": {
+       "are … is": "first-verb-slips",
+       "is … are": "second-verb-slips",
+       "are … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The twins, not their brother, ___ in the choir; he ___ too shy.",
+      "a": "are … is",
+      "no": {
+       "is … is": "first-verb-slips",
+       "are … are": "second-verb-slips",
+       "is … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The coach, along with two players, ___ late, but the others ___ here.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The letters from my cousin in Peru ___ long, and all ___ handwritten.",
+      "a": "are … are",
+      "no": {
+       "is … are": "first-verb-slips",
+       "are … is": "second-verb-slips",
+       "is … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Where ___ the maps? There ___ only one map here.",
+      "a": "are … is",
+      "no": {
+       "is … is": "first-verb-slips",
+       "are … are": "second-verb-slips",
+       "is … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A pair of gloves ___ on the chair; the gloves ___ Omar’s.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "What he sells ___ honey, and his bees ___ famous.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "The dogs behind the fence ___ calm, but there ___ goats outside.",
+      "a": "are … are",
+      "no": {
+       "is … are": "first-verb-slips",
+       "are … is": "second-verb-slips",
+       "is … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "The air above the mountains ___ thin, and the sky ___ clear.",
+      "a": "is … is",
+      "no": {
+       "are … is": "first-verb-slips",
+       "is … are": "second-verb-slips",
+       "are … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "In this drawer ___ the spoons, and beside them ___ the big knife.",
+      "a": "are … is",
+      "no": {
+       "is … is": "first-verb-slips",
+       "are … are": "second-verb-slips",
+       "is … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Everyone in the back rows ___ whispering; the actors ___ angry.",
+      "a": "is … are",
+      "no": {
+       "are … are": "first-verb-slips",
+       "is … is": "second-verb-slips",
+       "are … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "The three boys from the first floor ___ out, but the baby ___ in.",
+      "a": "are … is",
+      "no": {
+       "is … is": "first-verb-slips",
+       "are … are": "second-verb-slips",
+       "is … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Among the guests ___ a famous cook, and with her ___ a parrot.",
+      "a": "is … is",
+      "no": {
+       "are … is": "first-verb-slips",
+       "is … are": "second-verb-slips",
+       "are … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "The answers to the last question ___ long, but few ___ clear.",
+      "a": "are … are",
+      "no": {
+       "is … are": "first-verb-slips",
+       "are … is": "second-verb-slips",
+       "is … is": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "The idea behind these rules ___ good, though it ___ old.",
+      "a": "is … is",
+      "no": {
+       "are … is": "first-verb-slips",
+       "is … are": "second-verb-slips",
+       "are … are": "both-verbs-slip"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "There ___ no trains today, and the streets ___ empty.",
+      "a": "are … are",
+      "no": {
+       "is … are": "first-verb-slips",
+       "are … is": "second-verb-slips",
+       "is … is": "both-verbs-slip"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-did-it-happen",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cause",
+    "groups": {
+     "n": "a slip: words stand between a noun and its verb",
+     "t": "a slip: the subject comes after the verb",
+     "e": "a slip: the subject is “each,” “everyone” or the like",
+     "k": "no slip"
+    },
+    "items": [
+     {
+      "t": "The list of names are on the door.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "The keys to the shed is lost.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "The sound of the bells wake the baby.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "The boys next to the wall is laughing.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "A bag of old coins were found in the attic.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "The pictures in this book has faded.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "The price of these shoes have gone up.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "The girl with the two dogs run every day.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "The branches of the tree touches the roof.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "The owner of the boats live in Rome.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "The letters from my aunt makes me laugh.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "The aim of the new rules are clear.",
+      "g": "n",
+      "e": {
+       "k": "overlooks-the-slip",
+       "t": "goes-by-the-neighbor",
+       "e": "goes-by-the-neighbor"
+      }
+     },
+     {
+      "t": "There is seven eggs in the basket.",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "Under the stairs lives two bats.",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "Behind the houses begin a dark wood.",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "There was forty people in one bus.",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "In the corner stands three brooms.",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "Here comes the dancers!",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "Where is my gloves?",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "On the roof sit a white owl.",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "There has been many storms this year.",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "Above the door hangs two old swords.",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "What is the reasons for the delay?",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "Between the pages were a dried flower.",
+      "g": "t",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "overlooks-the-turned-order",
+       "e": "overlooks-the-turned-order"
+      }
+     },
+     {
+      "t": "Everyone in the choir sing by heart.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "Each of the twins have a key.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "Nobody on the ships know the way.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "Neither of the answers are right.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "Every one of the plates have a crack.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "Somebody in the back rows are snoring.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "Each of these doors lead to a garden.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "Everybody in the pictures wear a hat.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "Anyone with old shoes are welcome.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "No one in our two teams own a ball.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "Either of the roads lead to the lake.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "Everything on the lower shelves belong to Leo.",
+      "g": "e",
+      "e": {
+       "k": "overlooks-the-slip",
+       "n": "counts-many-heads",
+       "t": "counts-many-heads"
+      }
+     },
+     {
+      "t": "The list of names is on the door.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     },
+     {
+      "t": "The keys to the shed are lost.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     },
+     {
+      "t": "There are seven eggs in the basket.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     },
+     {
+      "t": "Under the stairs live two bats.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     },
+     {
+      "t": "Everyone in the choir sings by heart.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     },
+     {
+      "t": "Each of the twins has a key.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     },
+     {
+      "t": "The coach, along with two players, is late.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     },
+     {
+      "t": "The branches of the tree touch the roof.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     },
+     {
+      "t": "What makes the dogs bark is the bell.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     },
+     {
+      "t": "Behind the houses begins a dark wood.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     },
+     {
+      "t": "The pictures in this book have faded.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     },
+     {
+      "t": "Nobody on the ships knows the way.",
+      "g": "k",
+      "e": {
+       "n": "sees-a-slip-where-none-is",
+       "t": "sees-a-slip-where-none-is",
+       "e": "sees-a-slip-where-none-is"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "noun-tower",
+   "can": "tower",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "The key",
+      "x": "The key to the box behind the books in the rooms of my cousins",
+      "v": "is lost"
+     },
+     {
+      "s": "The stories",
+      "x": "The stories about the king of the island behind the last mountain",
+      "v": "are true"
+     },
+     {
+      "s": "The dog",
+      "x": "The dog that belongs to the twins from the houses near the lakes",
+      "v": "sleeps"
+     },
+     {
+      "s": "The lamps",
+      "x": "The lamps in the window of the shop beside the station",
+      "v": "are blue"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "begin with: {s}",
+   "ask": "add pieces between it and its verb, one at a time, with of, in, behind, with, that; take turns with a partner, or go on alone | each round read the whole tower aloud and end it with: {v} | one tower: {x} ... {v} | go on until somebody slips or gives up; count the pieces | then cross the pieces out from the end: what is left? | write down what made the slip likely: which word stood just before the verb?",
+   "watch": [
+    {
+     "see": "somebody slips although they know the rule",
+     "means": "nearly everybody does when the tower is high",
+     "next": "note the neighbor of the verb: was it many when the subject was one?"
+    },
+    {
+     "see": "the tower leaves its road: a new sentence begins",
+     "means": "a new subject has crept in",
+     "next": "begin again with of or with"
+    },
+    {
+     "see": "pieces are joined with and",
+     "means": "then the subject may really grow",
+     "next": "use of, in, behind or that"
+    },
+    {
+     "see": "nobody slips",
+     "means": "short pieces are easy",
+     "next": "put a word for many just before a singular verb"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "prove-it-or-break-it",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Take away the part with of, and the verb stays right.",
+      "v": "mostly true",
+      "p": "The list (of names) is long; but Most of the soup is gone and Most of the plums are gone: with most, all and some the word after of decides"
+     },
+     {
+      "c": "The subject always stands before the verb.",
+      "v": "false",
+      "p": "Under the bridge are two boats"
+     },
+     {
+      "c": "The word with an s in the subject brings a verb without an s.",
+      "v": "false",
+      "p": "The news is good; the children sing"
+     },
+     {
+      "c": "The team are winning is a mistake.",
+      "v": "depends",
+      "p": "normal in Britain, unusual in American school English; both are English"
+     },
+     {
+      "c": "Along with means the same as and, so it brings the plural.",
+      "v": "false in school English",
+      "p": "The coach, along with two players, is late; the coach alone is the subject"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the claim: {c}",
+   "ask": "decide: always true, sometimes, or never? | look for a sentence that breaks it; if you find none after five tries, write why it must hold | the verdict: {v} | the proof: {p} | write the claim again so that nobody can break it | a partner may play the judge: they accept only a sentence, not an opinion",
+   "watch": [
+    {
+     "see": "finds a sentence that sounds odd but fits",
+     "means": "the ear is no judge here",
+     "next": "cross out the words in between and read again"
+    },
+    {
+     "see": "says that people talk like that",
+     "means": "true: in talk many of these slips pass, and other kinds of English have other rules",
+     "next": "ask which reader this text is for"
+    },
+    {
+     "see": "breaks the claim with a sentence nobody would say",
+     "means": "still a valid break",
+     "next": "look for an everyday one as well"
+    },
+    {
+     "see": "the new claim has three exceptions",
+     "means": "grammar is like that",
+     "next": "put the most useful part first"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "and, or, nor": "subject-agreement-and-or-connectors",
+  "team is or are; none is or are; one of those who": "careful writers differ; told, not scored",
+  "tapping the deciding word": "subject-verb-agreement has the game"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html"
+ ],
+ "lines": {
+  "two.i1": "which two verbs belong in the gaps, in school English?",
+  "two.i1.why": "the keys are many; the lock is one",
+  "two.i2": "which two verbs belong in the gaps, in school English?",
+  "two.i2.why": "the box is one; two more follow the second verb",
+  "two.i3": "which two verbs belong in the gaps, in school English?",
+  "two.i3.why": "one of them, so one; my gums are many",
+  "two.i4": "which two verbs belong in the gaps, in school English?",
+  "two.i4.why": "two boats follow the first verb; nobody is one",
+  "two.i5": "which two verbs belong in the gaps, in school English?",
+  "two.i5.why": "the noise is one; everyone counts as one in school English",
+  "two.i6": "which two verbs belong in the gaps, in school English?",
+  "two.i6.why": "a cat follows the first verb; its eyes are many",
+  "two.i7": "which two verbs belong in the gaps, in school English?",
+  "two.i7.why": "the windows are many; the doors follow the second verb",
+  "two.i8": "which two verbs belong in the gaps, in school English?",
+  "two.i8.why": "the girl is one; the goats are many",
+  "two.i9": "which two verbs belong in the gaps, in school English?",
+  "two.i9.why": "each looks at one at a time, both times",
+  "two.i10": "which two verbs belong in the gaps, in school English?",
+  "two.i10.why": "three roads follow the first verb; one of them is one",
+  "two.i11": "which two verbs belong in the gaps, in school English?",
+  "two.i11.why": "the players are many; blankets follow the second verb",
+  "two.i12": "which two verbs belong in the gaps, in school English?",
+  "two.i12.why": "the smell is one; nobody is one",
+  "two.i13": "which two verbs belong in the gaps, in school English?",
+  "two.i13.why": "the children are many; my aunt is one",
+  "two.i14": "which two verbs belong in the gaps, in school English?",
+  "two.i14.why": "scissors take the plural; the glue is one",
+  "two.i15": "which two verbs belong in the gaps, in school English?",
+  "two.i15.why": "the shoes are many; my socks follow the second verb",
+  "two.i16": "which two verbs belong in the gaps, in school English?",
+  "two.i16.why": "the price is one; the seats are many",
+  "two.i17": "which two verbs belong in the gaps, in school English?",
+  "two.i17.why": "the leader is one; nobody is one",
+  "two.i18": "which two verbs belong in the gaps, in school English?",
+  "two.i18.why": "two doors follow the first verb; both are two",
+  "two.i19": "which two verbs belong in the gaps, in school English?",
+  "two.i19.why": "news takes the singular; the phones are many",
+  "two.i20": "which two verbs belong in the gaps, in school English?",
+  "two.i20.why": "the stories are many; the last one is one",
+  "two.i21": "which two verbs belong in the gaps, in school English?",
+  "two.i21.why": "the color is one; the ceiling is one",
+  "two.i22": "which two verbs belong in the gaps, in school English?",
+  "two.i22.why": "neither of them: school English counts one; the candles are many",
+  "two.i23": "which two verbs belong in the gaps, in school English?",
+  "two.i23.why": "the birds are many; the owl is one",
+  "two.i24": "which two verbs belong in the gaps, in school English?",
+  "two.i24.why": "a list follows the first verb; most names are many",
+  "two.i25": "which two verbs belong in the gaps, in school English?",
+  "two.i25.why": "the rules are many; all of them are many",
+  "two.i26": "which two verbs belong in the gaps, in school English?",
+  "two.i26.why": "the basket is one; the plums are many",
+  "two.i27": "which two verbs belong in the gaps, in school English?",
+  "two.i27.why": "the roof is one; a hole follows the second verb",
+  "two.i28": "which two verbs belong in the gaps, in school English?",
+  "two.i28.why": "the twins are two; he is one",
+  "two.i29": "which two verbs belong in the gaps, in school English?",
+  "two.i29.why": "along with adds nobody to the subject; the others are many",
+  "two.i30": "which two verbs belong in the gaps, in school English?",
+  "two.i30.why": "the letters are many; all of them are many",
+  "two.i31": "which two verbs belong in the gaps, in school English?",
+  "two.i31.why": "the maps follow the first verb; one map follows the second",
+  "two.i32": "which two verbs belong in the gaps, in school English?",
+  "two.i32.why": "a pair is one; the gloves are many",
+  "two.i33": "which two verbs belong in the gaps, in school English?",
+  "two.i33.why": "what he sells counts as one; his bees are many",
+  "two.i34": "which two verbs belong in the gaps, in school English?",
+  "two.i34.why": "the dogs are many; goats follow the second verb",
+  "two.i35": "which two verbs belong in the gaps, in school English?",
+  "two.i35.why": "“The air” is one, and “the sky” is one.",
+  "two.i36": "which two verbs belong in the gaps, in school English?",
+  "two.i36.why": "the spoons follow the first verb; the knife follows the second",
+  "two.i37": "which two verbs belong in the gaps, in school English?",
+  "two.i37.why": "everyone counts as one in school English; the actors are many",
+  "two.i38": "which two verbs belong in the gaps, in school English?",
+  "two.i38.why": "the boys are three; the baby is one",
+  "two.i39": "which two verbs belong in the gaps, in school English?",
+  "two.i39.why": "a cook follows the first verb; a parrot follows the second",
+  "two.i40": "which two verbs belong in the gaps, in school English?",
+  "two.i40.why": "the answers are many; few are many",
+  "two.i41": "which two verbs belong in the gaps, in school English?",
+  "two.i41.why": "the idea is one; it stands for the idea",
+  "two.i42": "which two verbs belong in the gaps, in school English?",
+  "two.i42.why": "trains follow the first verb; the streets are many",
+  "cause": "a writer in a hurry wrote this; is there a slip in school English, and where does it come from?",
+  "cause.n": "the subject is a plain noun at the front; the words in between drew the verb away from it",
+  "cause.t": "the writer had not reached the subject yet; it stands behind the verb",
+  "cause.e": "the writer thought of many; school English counts one",
+  "cause.k": "cross out what stands in between: subject and verb fit"
+ }
+}

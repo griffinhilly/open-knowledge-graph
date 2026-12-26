@@ -1,0 +1,777 @@
+{
+ "topic": "moral-education-development",
+ "learner": "self",
+ "understand": {
+  "ways": "people learn to act well by seeing others, by doing it again and again, and by thinking and talking it through; each does something that the others do not",
+  "gap": "to know what is good and to do it are two things; Aristotle: we become just by doing just things, and need good sense as well",
+  "never": "it goes on through life and can also go backward",
+  "other": "Mencius: the beginnings of goodness are in everybody and need tending like sprouts; in many African traditions one becomes a person in the full sense by acting well among others",
+  "steps": "Lawrence Kohlberg sorted reasons into three levels: gain or trouble; being well thought of and keeping the rules; principles that can judge the rules",
+  "critics": "critics: at first only boys and young men; care for others was undervalued (Carol Gilligan); the top steps fit some cultures better than others; to reason well is not to act well; one person gives different kinds of reasons",
+  "use": "the steps sort reasons, not people"
+ },
+ "can": {
+  "way": {
+   "claim": "explain",
+   "does": "tells learning by seeing, by doing and by thinking apart"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "sorts reasons by what they lean on, as Kohlberg did"
+  },
+  "question": {
+   "claim": "transfer",
+   "does": "tests a famous theory: what is weak in it and what is left"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans three ways to learn one good habit"
+  }
+ },
+ "errors": {
+  "watching-for-doing": {
+   "looks": "mixes up learning by watching others and by doing it oneself",
+   "suggests": "the two often go together",
+   "next": "ask: who acts in the text, the learner or somebody else?"
+  },
+  "talking-for-doing": {
+   "looks": "mixes up learning by thinking or talking and by practice",
+   "suggests": "may think that whoever talks about it also practices it",
+   "next": "ask: is it done, or is it thought through?"
+  },
+  "watching-for-talking": {
+   "looks": "mixes up watching and talking it over",
+   "suggests": "may look only at the fact that two people are there",
+   "next": "ask: are reasons exchanged, or is somebody just seen?"
+  },
+  "gain-for-rules": {
+   "looks": "mixes up a reason about one's own gain or trouble and one about others' opinion or the rules",
+   "suggests": "both can end in the same act",
+   "next": "ask: what does the speaker look at: what I get, what is expected, or what is right for all?"
+  },
+  "rules-for-principle": {
+   "looks": "mixes up keeping a rule because it is the rule and judging the rule itself",
+   "suggests": "both may name laws",
+   "next": "ask: could this reason also be used against a bad rule?"
+  },
+  "goes-by-the-act": {
+   "looks": "goes by whether the act is good, not by the reason",
+   "suggests": "the same act can have each kind of reason",
+   "next": "cover the act and read only the reason"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-is-it-learned",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "w": "from an example: somebody else does it",
+     "d": "by doing it again and again",
+     "t": "by thinking or talking it through"
+    },
+    "items": [
+     {
+      "t": "Mia never heard a speech about honesty. She saw her aunt go back to the shop with the extra change.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      }
+     },
+     {
+      "t": "The new player looks at how the captain treats the losers, and soon he does it too.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      }
+     },
+     {
+      "t": "At table the grandfather always serves the guest first. Nobody explains it; all the grandchildren do so now.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      }
+     },
+     {
+      "t": "Leo notices that his coach thanks the driver after every trip. Now Leo does it too.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      }
+     },
+     {
+      "t": "In the workshop nobody spoke about care. The apprentice saw the old man sweep the floor every night.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      }
+     },
+     {
+      "t": "A film about a brave nurse stays with Kim. She wants to be like her.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      }
+     },
+     {
+      "t": "Omar's big brother says sorry first. Omar has seen it often, and it no longer looks weak to him.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      }
+     },
+     {
+      "t": "What she remembers of her teacher is not what he said but how he listened.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      }
+     },
+     {
+      "t": "The whole street helps after the storm. Little Jan stands at the window and takes it all in.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      }
+     },
+     {
+      "t": "He was told to be polite, but he saw how the others made fun of the waiter, and that is what stayed.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Nia reads about a woman who told the truth to a king. She thinks of her when it gets hard.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      }
+     },
+     {
+      "t": "Three weeks beside a patient carpenter changed how Ben looks at slow work.",
+      "g": "w",
+      "e": {
+       "d": "watching-for-doing",
+       "t": "watching-for-talking"
+      }
+     },
+     {
+      "t": "At first it cost Ada an effort to thank the driver. After a month she does it without thinking.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Every evening Paul writes down one thing he did for somebody. By spring he looks for chances.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Rosa speaks up in the small group, then in class, then in the hall. It gets easier.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Finn has the job of feeding the hens. After a hundred mornings nobody needs to remind him.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "She tells the truth about small things, week after week. When a big thing comes, it is almost natural.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "The team shakes hands after each game, also when it hurts. After a year they mean it.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Kai was the one to share out the bread all winter. By now he sees at once who has less.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Lin counts to five before she answers in anger. The fiftieth time she hardly has to count.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Each Friday Eva visits the old neighbor. At first it was a duty; now she misses it when she is away.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "He made himself say “I was wrong” once a week. The words come more easily now.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "By tending the garden for three summers Ivo grew patient.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "As a helper in the kitchen Sana learned to be on time: she was, day after day.",
+      "g": "d",
+      "e": {
+       "w": "watching-for-doing",
+       "t": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Leo asks why he must keep a promise that nobody remembers. He and his mother go through it from all sides.",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     },
+     {
+      "t": "The class puts two unfair rules side by side and asks what makes them unfair.",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     },
+     {
+      "t": "After the quarrel Ana asks herself: what would I say if I were in his place?",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Two friends disagree about a story: was the thief to blame? Each has to give reasons.",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Omar writes in his notebook what went wrong and what he would do another time.",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Grandmother tells a tale and stops before the end. “What should the king do, and why?”",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Kim used to think that fair means the same for all. A question from her cousin made her think again.",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     },
+     {
+      "t": "In the circle each says what the rule is for. By the end they have changed a word in it.",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Mei reads what Confucius and Aristotle wrote about friends and compares it with what she thinks.",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     },
+     {
+      "t": "“Would you want everybody to do that?” The question will not leave Tom alone.",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     },
+     {
+      "t": "The players look at the foul on film and argue about what would have been right.",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     },
+     {
+      "t": "Before he votes, Jan makes a list of reasons on both sides and crosses out the weak ones.",
+      "g": "t",
+      "e": {
+       "w": "watching-for-talking",
+       "d": "talking-for-doing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-reason-lean-on",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reason",
+    "groups": {
+     "g": "it brings a gain or avoids trouble (pre-conventional)",
+     "r": "it is expected, or it is the rule (conventional)",
+     "p": "it would be right even without the rule (post-conventional)"
+    },
+    "items": [
+     {
+      "t": "I hand the wallet in, because there may be a reward.",
+      "g": "g",
+      "e": {
+       "r": "gain-for-rules",
+       "p": "goes-by-the-act"
+      }
+     },
+     {
+      "t": "I could be caught. That is why I do not copy.",
+      "g": "g",
+      "e": {
+       "r": "gain-for-rules",
+       "p": "goes-by-the-act"
+      }
+     },
+     {
+      "t": "The act: I help you today. The reason: then you will help me on Friday.",
+      "g": "g",
+      "e": {
+       "r": "gain-for-rules",
+       "p": "goes-by-the-act"
+      }
+     },
+     {
+      "t": "“I say sorry,” says Mia. “After all, otherwise there is no dessert.”",
+      "g": "g",
+      "e": {
+       "r": "gain-for-rules",
+       "p": "goes-by-the-act"
+      }
+     },
+     {
+      "t": "Leo explains: “The fine costs more, so I pay for the ticket.”",
+      "g": "g",
+      "e": {
+       "r": "gain-for-rules",
+       "p": "goes-by-the-act"
+      }
+     },
+     {
+      "t": "My thought was this: she knows a secret of mine too. So I keep the secret.",
+      "g": "g",
+      "e": {
+       "r": "gain-for-rules",
+       "p": "goes-by-the-act"
+      }
+     },
+     {
+      "t": "I share my lunch, because he always shares the good things in his.",
+      "g": "g",
+      "e": {
+       "r": "gain-for-rules",
+       "p": "goes-by-the-act"
+      }
+     },
+     {
+      "t": "A lie would only get me into deeper trouble. That is why I tell the truth.",
+      "g": "g",
+      "e": {
+       "r": "gain-for-rules",
+       "p": "goes-by-the-act"
+      }
+     },
+     {
+      "t": "The act: I hand the wallet in. The reason: that is what a good neighbor is expected to do.",
+      "g": "r",
+      "e": {
+       "g": "gain-for-rules",
+       "p": "rules-for-principle"
+      }
+     },
+     {
+      "t": "“I do not copy,” says Mia. “After all, it is against the rules, and rules are rules.”",
+      "g": "r",
+      "e": {
+       "g": "gain-for-rules",
+       "p": "rules-for-principle"
+      }
+     },
+     {
+      "t": "Leo explains: “In our family we all do, so I help.”",
+      "g": "r",
+      "e": {
+       "g": "gain-for-rules",
+       "p": "rules-for-principle"
+      }
+     },
+     {
+      "t": "My thought was this: the law says so, and laws have to be kept. So I pay for the ticket.",
+      "g": "r",
+      "e": {
+       "g": "gain-for-rules",
+       "p": "rules-for-principle"
+      }
+     },
+     {
+      "t": "I keep the secret, because my friends would think badly of me.",
+      "g": "r",
+      "e": {
+       "g": "gain-for-rules",
+       "p": "rules-for-principle"
+      }
+     },
+     {
+      "t": "It is the custom here, and I keep to it. That is why I wait in line.",
+      "g": "r",
+      "e": {
+       "g": "gain-for-rules",
+       "p": "rules-for-principle"
+      }
+     },
+     {
+      "t": "The act: I say sorry. The reason: my teacher should not be disappointed in me.",
+      "g": "r",
+      "e": {
+       "g": "gain-for-rules",
+       "p": "rules-for-principle"
+      }
+     },
+     {
+      "t": "“I came to the meeting,” says Mia. “After all, a member has to come.”",
+      "g": "r",
+      "e": {
+       "g": "gain-for-rules",
+       "p": "rules-for-principle"
+      }
+     },
+     {
+      "t": "Leo explains: “I would want anybody, friend or stranger, to do so for anybody, so I hand the wallet in.”",
+      "g": "p",
+      "e": {
+       "g": "goes-by-the-act",
+       "r": "rules-for-principle"
+      }
+     },
+     {
+      "t": "My thought was this: it treats two people differently for no good reason. So I speak against the rule.",
+      "g": "p",
+      "e": {
+       "g": "goes-by-the-act",
+       "r": "rules-for-principle"
+      }
+     },
+     {
+      "t": "I kept my word, though no rule asked for it, because others must be able to build on it.",
+      "g": "p",
+      "e": {
+       "g": "goes-by-the-act",
+       "r": "rules-for-principle"
+      }
+     },
+     {
+      "t": "Everybody has a dignity that no majority can vote away. That is why I will not laugh along.",
+      "g": "p",
+      "e": {
+       "g": "goes-by-the-act",
+       "r": "rules-for-principle"
+      }
+     },
+     {
+      "t": "The act: I broke the silence, though it was forbidden. The reason: people had a right to know of the danger.",
+      "g": "p",
+      "e": {
+       "g": "goes-by-the-act",
+       "r": "rules-for-principle"
+      }
+     },
+     {
+      "t": "“I share the water,” says Mia. “After all, need gives a claim, whatever the custom says.”",
+      "g": "p",
+      "e": {
+       "g": "goes-by-the-act",
+       "r": "rules-for-principle"
+      }
+     },
+     {
+      "t": "Leo explains: “I could agree to it even if I did not know which side I would be on, so I obey this law.”",
+      "g": "p",
+      "e": {
+       "g": "goes-by-the-act",
+       "r": "rules-for-principle"
+      }
+     },
+     {
+      "t": "My thought was this: nobody may decide over others without hearing them, rule or no rule. So I ask them first.",
+      "g": "p",
+      "e": {
+       "g": "goes-by-the-act",
+       "r": "rules-for-principle"
+      }
+     },
+     {
+      "t": "I let the others go first, because then they let me play longer.",
+      "g": "g",
+      "e": {
+       "r": "gain-for-rules",
+       "p": "goes-by-the-act"
+      }
+     },
+     {
+      "t": "“I water the plants,” says Mia. “After all, I get paid for it.”",
+      "g": "g",
+      "e": {
+       "r": "gain-for-rules",
+       "p": "goes-by-the-act"
+      }
+     },
+     {
+      "t": "I lower my voice, because that is what one does in a library.",
+      "g": "r",
+      "e": {
+       "g": "gain-for-rules",
+       "p": "rules-for-principle"
+      }
+     },
+     {
+      "t": "Leo explains: “My team expects it of me, so I shake hands.”",
+      "g": "r",
+      "e": {
+       "g": "gain-for-rules",
+       "p": "rules-for-principle"
+      }
+     },
+     {
+      "t": "I speak up for him, because whoever is blamed has a claim to be heard, whatever the club rules say.",
+      "g": "p",
+      "e": {
+       "g": "goes-by-the-act",
+       "r": "rules-for-principle"
+      }
+     },
+     {
+      "t": "Leo explains: “A rule should be fair to those it hits hardest, and this one is not, so I vote to change it.”",
+      "g": "p",
+      "e": {
+       "g": "goes-by-the-act",
+       "r": "rules-for-principle"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "question-the-ladder",
+   "can": "question",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "At first he studied only boys and young men.",
+      "a": "whoever leaves out half of the people may take one voice for the voice of all; Carol Gilligan listened to girls and women and heard much about care and keeping ties",
+      "l": "later studies tested women as well; how big the difference is remained disputed"
+     },
+     {
+      "k": "His top steps speak of rights and laws that people would agree to.",
+      "a": "in many places duties to family, elders or community count as ripe thinking, not as a step on the way",
+      "l": "studies in other countries found the lower steps in many places, the highest ones much less often"
+     },
+     {
+      "k": "He asked people what somebody in a story should do.",
+      "a": "to talk well about a story is not yet to act well",
+      "l": "reasons and deeds may still have something to do with each other; how much is disputed"
+     },
+     {
+      "k": "He put each person on one step.",
+      "a": "the same person may give a high reason in one case and a low one in another",
+      "l": "the kinds of reasons can still be told apart, as in the game"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Lawrence Kohlberg asked people about story puzzles and sorted their reasons into six steps on three levels. a fact about his work: {k}",
+   "ask": "why could that be a problem? write it before you read on | one criticism: {a} | what is left of his idea all the same? | one answer: {l} | design a better study in three sentences: whom would you ask, and what would you watch besides words? | last: write one sentence on why his steps sort reasons and should not be used to rank people",
+   "watch": [
+    {
+     "see": "you say that the whole idea is worthless",
+     "means": "the criticism hits a part",
+     "next": "name the part that it does not hit"
+    },
+    {
+     "see": "your study asks only people like you",
+     "means": "the same trouble again",
+     "next": "add two groups who might answer differently"
+    },
+    {
+     "see": "you want to find out on which step a friend stands",
+     "means": "the steps were made for answers, not for labels",
+     "next": "sort three reasons for one act instead"
+    },
+    {
+     "see": "you think that care belongs on the ladder too",
+     "means": "Gilligan had a similar thought: care is another voice, not a lower step",
+     "next": "write a reason from care for handing in a wallet"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "teach-it-three-ways",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "telling the truth when it is awkward",
+      "x": "see: a story or a person who owns up; do: small true sentences each day; talk: when is silence honest, when is it not?"
+     },
+     {
+      "q": "sharing fairly",
+      "x": "see: how somebody serves the others first; do: be the one who hands out; talk: the same for all, or by need?"
+     },
+     {
+      "q": "staying calm in a quarrel",
+      "x": "see: how a good referee speaks; do: count to five, again and again; talk: what was each one afraid of losing?"
+     },
+     {
+      "q": "welcoming somebody new",
+      "x": "see: who goes over first, and how; do: learn one name each week; talk: what would I want on a first day?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a club wants its members to get better at this: {q}",
+   "ask": "plan three small things: one to see, one to do often, one to think or talk about | some ideas: {x} | which would work even if nobody explained why? which would fail without a reason? | think of a bad model: what would it teach without meaning to? | last: how would you know after two months that something has changed, without asking people to praise themselves? | a partner looks for the weakest part of the plan",
+   "watch": [
+    {
+     "see": "all three things are talks",
+     "means": "knowing about it is only one part",
+     "next": "add something that is done with the hands or the feet"
+    },
+    {
+     "see": "the plan works by rewards only",
+     "means": "then the act may stop when the rewards stop",
+     "next": "add a reason that would still hold without them"
+    },
+    {
+     "see": "the plan tells people what to feel",
+     "means": "feelings cannot be ordered",
+     "next": "plan the act and leave room for the feeling"
+    },
+    {
+     "see": "it needs a perfect model",
+     "means": "nobody is one",
+     "next": "a person who makes a mistake and mends it is a good model too"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "on which step the reader stands": "never asked: the steps sort reasons, not people",
+  "the story of the man who steals a medicine": "not needed; everyday reasons show the same",
+  "what a virtue is": "virtue-and-character-foundations"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/aristotle-ethics/",
+  "https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development",
+  "https://plato.stanford.edu/entries/feminism-ethics/",
+  "https://plato.stanford.edu/entries/ethics-chinese/",
+  "https://plato.stanford.edu/entries/african-ethics/",
+  "https://open.maricopa.edu/culturepsychology/chapter/cultural-considerations-of-kohlbergs-theory/ (summary only)",
+  "https://plato.stanford.edu/entries/weakness-will/"
+ ],
+ "lines": {
+  "way": "how does the person in the text learn it?",
+  "way.w": "somebody else acts, and the learner takes it in",
+  "way.w1": "people also take in what was not meant to teach",
+  "way.d": "the learner does it, first with effort, later more easily",
+  "way.t": "reasons are asked for, given or weighed",
+  "reason": "what does this person's reason lean on?",
+  "reason.g": "the reason looks at what happens to the speaker; Kohlberg called this level pre-conventional",
+  "reason.r": "the reason looks at what others think or at keeping the order; Kohlberg called this level conventional",
+  "reason.p": "the reason could also be used to judge a rule; Kohlberg called this level post-conventional"
+ }
+}

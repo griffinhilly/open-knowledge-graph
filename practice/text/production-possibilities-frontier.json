@@ -1,0 +1,197 @@
+{
+ "title": "The production possibilities frontier",
+ "intro": "You are learning the production possibilities frontier. It shows the most of two goods you can make with what you have.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which change it is.",
+   "next": "Ask whether the line moves, or the point."
+  },
+  "idle-is-growth": {
+   "means": "You took the use of idle hands for a shift of the line. More is made in both cases.",
+   "next": "Ask whether they could have made this much before."
+  },
+  "trade-off-is-growth": {
+   "means": "You took a move along the line for growth. More of one good is made.",
+   "next": "Ask what they gave up."
+  },
+  "growth-is-choice": {
+   "means": "You took a shift for a mere choice. The amounts change in both.",
+   "next": "Ask whether they now have more hands, tools or know-how."
+  },
+  "cost-upside-down": {
+   "means": "You may have put the cost the wrong way round. The same two numbers are used.",
+   "next": "Put what is given up on top."
+  },
+  "total-for-each": {
+   "means": "You gave the whole loss instead of the cost of one. That number stands in the table.",
+   "next": "Divide by the number you gained."
+  },
+  "adds-the-maximums": {
+   "means": "You may think both maximums are possible at once. Each is possible alone.",
+   "next": "Ask where the hours come from."
+  },
+  "inside-is-impossible": {
+   "means": "You may think a point inside cannot be reached. It is not on the line.",
+   "next": "Ask whether one can make less than the most."
+  },
+  "straight-is-free": {
+   "means": "You may think a straight line means no cost. Nothing seems to change.",
+   "next": "Ask whether something is given up at each step."
+  },
+  "best-is-on-paper": {
+   "means": "You may think the line shows the best mix. All points on it waste nothing.",
+   "next": "Ask who decides what is wanted."
+  }
+ },
+ "tasks": {
+  "point-or-line": {
+   "title": "Point or line?",
+   "about": "This checks that you can tell a move of the point from a shift of the line."
+  },
+  "read-the-table": {
+   "title": "Read the table",
+   "about": "This checks that you can work out costs and points from a frontier."
+  },
+  "your-own-frontier": {
+   "title": "Your own frontier",
+   "materials": "paper with squares, a pencil and a clock",
+   "setup": "Take two things you can count and do: {pair}. You have ten minutes in all.",
+   "say": "Guess first: how many of each could you make alone?\nTry each for two minutes and multiply by five.\nMake a table with five rows, from all of one to all of the other.\nPut the points on squared paper and join them.\nWhat does one more of the second cost? Here, {ask}.\nMark a point inside and say what you did in that time.\nWhat would move your whole line outward?",
+   "watch": [
+    {
+     "see": "If your line is straight:",
+     "means": "You took the same speed all the time.",
+     "next": "Ask whether you get tired or better, and try once more."
+    },
+    {
+     "see": "If you add both maximums:",
+     "means": "Each one alone looked possible.",
+     "next": "Ask whose ten minutes they are."
+    },
+    {
+     "see": "If the point inside looks like a mistake:",
+     "means": "It is a day like many.",
+     "next": "Ask what stood idle."
+    }
+   ]
+  },
+  "draw-a-frontier-with-a-story": {
+   "title": "A frontier with a story",
+   "materials": "squared paper, a pencil and a second color",
+   "setup": "Imagine {place}. It makes only two goods: {goods}.",
+   "say": "Choose the most of each if all work on it.\nDraw a bowed line between the two ends and mark five points with numbers.\nWrite the cost of one more unit at each end.\nMark a point inside and say in two sentences what is idle.\nThis happens: {event}. Draw the new line in the second color.\nWrite what the people chose, who wanted another point, and why.",
+   "watch": [
+    {
+     "see": "If your line is bowed inward:",
+     "means": "The ends were joined freehand.",
+     "next": "Check that each step costs more than the one before."
+    },
+    {
+     "see": "If the event moves the point only:",
+     "means": "Point and line look alike.",
+     "next": "Ask whether they have more or fewer means now."
+    },
+    {
+     "see": "If your story ends with the right point:",
+     "means": "The line does not know it.",
+     "next": "Let two people argue for two points."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "move": "What happens in the diagram? Tap one. Then tap the check mark.",
+  "move.a": "A move along the line.",
+  "move.i": "From inside toward the line.",
+  "move.o": "The line shifts outward.",
+  "move.s": "The line shifts inward.",
+  "move.a1": "More cake, less bread, same hands.",
+  "move.a2": "One good is given up for the other.",
+  "move.a3": "Same land, other mix.",
+  "move.a4": "The time is the same.",
+  "move.a5": "The price is 10 chairs.",
+  "move.a6": "More of one care, less of the other.",
+  "move.a7": "One is given up for the other.",
+  "move.i1": "The mill was there before. Now it is used.",
+  "move.i2": "Idle hands are now used.",
+  "move.i3": "Nobody new, but each at the right place.",
+  "move.i4": "The old possibilities are used again.",
+  "move.i5": "Tools that were there are used.",
+  "move.i6": "Waste ends, the means stay the same.",
+  "move.i7": "Unused time is used.",
+  "move.o1": "The same hands can now make more.",
+  "move.o2": "More hands than before.",
+  "move.o3": "Know-how grows.",
+  "move.o4": "More tools, more possibilities.",
+  "move.o5": "The same steel goes further.",
+  "move.o6": "Skill makes more possible.",
+  "move.o7": "More usable land.",
+  "move.s1": "Less land, fewer possibilities.",
+  "move.s2": "Tools and buildings are lost.",
+  "move.s3": "Fewer hands.",
+  "move.s4": "A resource is lost.",
+  "move.s5": "Less raw material.",
+  "move.s6": "The means to produce are gone.",
+  "move.s7": "Fewer means than before.",
+  "table.i1": "It makes 5 cakes. How many loaves are still possible? Tap one. Then tap the check mark.",
+  "table.i1.why": "5 cakes use the time of 3 × 5 = 15 loaves.\n60 − 15 = 45.",
+  "table.i2": "It makes 8 coats. How many shirts are still possible? Tap one. Then tap the check mark.",
+  "table.i2.why": "8 coats use the time of 4 × 8 = 32 shirts.\n80 − 32 = 48.",
+  "table.i3": "It makes 6 tables. How many chairs are still possible? Tap one. Then tap the check mark.",
+  "table.i3.why": "6 tables use the time of 2 × 6 = 12 chairs.\n40 − 12 = 28.",
+  "table.i4": "It makes 12 boats. How many kites are still possible? Tap one. Then tap the check mark.",
+  "table.i4.why": "12 boats use the time of 5 × 12 = 60 kites.\n100 − 60 = 40.",
+  "table.i5": "Going from the first to the second, what does one more unit of steel cost? Tap one. Then tap the check mark.",
+  "table.i5.why": "Given up 90 − 60 = 30, gained 20 − 10 = 10.\n30 / 10 = 3.",
+  "table.i6": "Going from the first to the second, what does one more unit of baskets cost? Tap one. Then tap the check mark.",
+  "table.i6.why": "Given up 50 − 30 = 20, gained 14 − 4 = 10.\n20 / 10 = 2.",
+  "table.i7": "Going from the first to the second, what does one more unit of lamps cost? Tap one. Then tap the check mark.",
+  "table.i7.why": "Given up 120 − 72 = 48, gained 18 − 6 = 12.\n48 / 12 = 4.",
+  "table.i8": "Going from the first to the second, what does one more unit of nets cost? Tap one. Then tap the check mark.",
+  "table.i8.why": "Given up 70 − 42 = 28, gained 17 − 10 = 7.\n28 / 7 = 4.",
+  "table.i9": "What about 60 rice and 20 cloth? Tap one. Then tap the check mark.",
+  "table.i9.why": "With 20 cloth the most is 70 rice. 60 is less, so the point lies inside.",
+  "table.i10": "What about 30 beans and 10 bricks? Tap one. Then tap the check mark.",
+  "table.i10.why": "With 10 bricks the most is 30 beans. 30 is just that, so the point lies on the line.",
+  "table.i11": "What about 48 maize and 10 radios? Tap one. Then tap the check mark.",
+  "table.i11.why": "With 10 radios the most is 42 maize. 48 is more, so the point lies outside.",
+  "table.i12": "What about 40 milk and 4 pots? Tap one. Then tap the check mark.",
+  "table.i12.why": "With 4 pots the most is 60 milk. 40 is less, so the point lies inside.",
+  "table.i13": "What shape has the frontier? Tap one. Then tap the check mark.",
+  "table.i13.why": "Each step gives 10 more cloth and costs 10, 20, 30, 40 rice: more each time.",
+  "table.i14": "What shape has the frontier? Tap one. Then tap the check mark.",
+  "table.i14.why": "Each step gives 5 more bricks and costs 15, 15, 15, 15 beans: always the same.",
+  "table.i15": "What shape has the frontier? Tap one. Then tap the check mark.",
+  "table.i15.why": "Each step gives 5 more radios and costs 2, 6, 12, 30 maize: more each time.",
+  "table.i16": "What shape has the frontier? Tap one. Then tap the check mark.",
+  "table.i16.why": "Each step gives 4 more pots and costs 20, 20, 20, 20 milk: always the same.",
+  "table.i17": "What is the slip? Tap one. Then tap the check mark.",
+  "table.i17.why": "Each maximum needs all the time there is.",
+  "table.i18": "What is right? Tap one. Then tap the check mark.",
+  "table.i18.why": "A straight line falls at a steady rate. No cost would be a flat line.",
+  "table.i19": "What was forgotten? Tap one. Then tap the check mark.",
+  "table.i19.why": "A land full of bread without any shoes may waste nothing and still please nobody.",
+  "table.i20": "What is right? Tap one. Then tap the check mark.",
+  "table.i20.why": "These people were part of the possibilities before.",
+  "table.i21": "How does the line move? Tap one. Then tap the check mark.",
+  "table.i21.why": "With wheat alone the most is as before.",
+  "table.i22": "What does this explain? Tap one. Then tap the check mark.",
+  "table.i22.why": "People and tools suit some work better than other work. So the line is bowed.",
+  "table.i23": "What is likely in ten years? Tap one. Then tap the check mark.",
+  "table.i23.why": "Machines are means to produce. The price was fewer sweets today.",
+  "table.i24": "What is the best reply? Tap one. Then tap the check mark.",
+  "table.i24.why": "A model leaves things out. You can take one good and everything else.",
+  "move.a8": "Same presses, other mix.",
+  "move.i8": "The buses were there before. Now they are used."
+ },
+ "words": {
+  "The most a country can make, rice and cloth: 100 and 0, 90 and 10, 70 and 20, 40 and 30, 0 and 40.": "The most a country can make, rice and cloth:\n100 and 0\n90 and 10\n70 and 20\n40 and 30\n0 and 40",
+  "The most a country can make, beans and bricks: 60 and 0, 45 and 5, 30 and 10, 15 and 15, 0 and 20.": "The most a country can make, beans and bricks:\n60 and 0\n45 and 5\n30 and 10\n15 and 15\n0 and 20",
+  "The most a country can make, maize and radios: 50 and 0, 48 and 5, 42 and 10, 30 and 15, 0 and 20.": "The most a country can make, maize and radios:\n50 and 0\n48 and 5\n42 and 10\n30 and 15\n0 and 20",
+  "The most a country can make, milk and pots: 80 and 0, 60 and 4, 40 and 8, 20 and 12, 0 and 16.": "The most a country can make, milk and pots:\n80 and 0\n60 and 4\n40 and 8\n20 and 12\n0 and 16",
+  "Points on a frontier, rice / cloth: 100 / 0, 90 / 10, 70 / 20, 40 / 30, 0 / 40.": "Points on a frontier, rice and cloth:\n100 and 0\n90 and 10\n70 and 20\n40 and 30\n0 and 40",
+  "Points on a frontier, beans / bricks: 60 / 0, 45 / 5, 30 / 10, 15 / 15, 0 / 20.": "Points on a frontier, beans and bricks:\n60 and 0\n45 and 5\n30 and 10\n15 and 15\n0 and 20",
+  "Points on a frontier, maize / radios: 50 / 0, 48 / 5, 42 / 10, 30 / 15, 0 / 20.": "Points on a frontier, maize and radios:\n50 and 0\n48 and 5\n42 and 10\n30 and 15\n0 and 20",
+  "Points on a frontier, milk / pots: 80 / 0, 60 / 4, 40 / 8, 20 / 12, 0 / 16.": "Points on a frontier, milk and pots:\n80 and 0\n60 and 4\n40 and 8\n20 and 12\n0 and 16"
+ }
+}

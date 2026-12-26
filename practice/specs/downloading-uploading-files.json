@@ -1,0 +1,804 @@
+{
+ "topic": "downloading-uploading-files",
+ "learner": "self",
+ "understand": {
+  "copy": "a download brings a copy to your device; an upload sends a copy away; the first one stays where it was",
+  "view": "reading a page or streaming a film loads parts for a while, but leaves you no file to keep",
+  "out": "what you upload lies on somebody else’s computer; you no longer decide alone who sees it",
+  "inside": "a file can carry more than you see: metadata such as the author, the location of a photo, comments, older versions",
+  "ask": "before you open a download: did I ask for it, from whom is it, does it run a program?"
+ },
+ "can": {
+  "dir": {
+   "claim": "recognize",
+   "does": "tells download, upload and neither"
+  },
+  "result": {
+   "claim": "explain",
+   "does": "says where copies lie after a step, and what can go wrong"
+  },
+  "give": {
+   "claim": "transfer",
+   "does": "finds what an upload gives away"
+  },
+  "open": {
+   "claim": "transfer",
+   "does": "decides whether a downloaded file should be opened"
+  }
+ },
+ "errors": {
+  "turns-the-direction": {
+   "looks": "takes up for down",
+   "suggests": "the words are easy to swap",
+   "next": "ask: on which side does the new copy lie?"
+  },
+  "overlooks-the-transfer": {
+   "looks": "does not see that a file moves",
+   "suggests": "it happens behind another word: attach, hand in, save to phone",
+   "next": "ask: is there a copy in a new place?"
+  },
+  "counts-each-loading": {
+   "looks": "calls it a download though no file stays",
+   "suggests": "the device does load something, but it does not keep a file for you",
+   "next": "ask: could you open it tomorrow without internet?"
+  },
+  "thinks-it-moves": {
+   "looks": "thinks the first file is gone",
+   "suggests": "on a desk a thing can lie in one place only",
+   "next": "a download can be made a thousand times: from what?"
+  },
+  "overlooks-the-hidden-part": {
+   "looks": "sees only what stands on the screen",
+   "suggests": "metadata, comments and the background go along",
+   "next": "ask: what does the file know about me?"
+  },
+  "trusts-the-sender": {
+   "looks": "trusts a file because of the name of the sender",
+   "suggests": "an account can be taken over, and names can be typed by anybody",
+   "next": "ask in another way: did you send me this?"
+  },
+  "fears-every-file": {
+   "looks": "takes any file for dangerous",
+   "suggests": "most are harmless; the question is where it comes from and what it does",
+   "next": "ask: did I look for it, at the real place?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "down-up-or-neither",
+   "can": "dir",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "dir",
+    "groups": {
+     "d": "a download: a copy comes to your device",
+     "u": "an upload: a copy leaves your device",
+     "n": "neither: no file is kept or sent"
+    },
+    "items": [
+     {
+      "t": "You save a map from a park’s website, to use it without internet.",
+      "g": "d",
+      "e": {
+       "u": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      }
+     },
+     {
+      "t": "You attach an essay to an email and send it.",
+      "g": "u",
+      "e": {
+       "d": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You read the news in a browser.",
+      "g": "n",
+      "e": {
+       "d": "counts-each-loading",
+       "u": "counts-each-loading"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The library app stores a talking book, so that you can hear it on a trip.",
+      "g": "d",
+      "e": {
+       "u": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You hand in a drawing on the school’s page.",
+      "g": "u",
+      "e": {
+       "d": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You move a photo from one folder to another on your phone.",
+      "g": "n",
+      "e": {
+       "d": "counts-each-loading",
+       "u": "counts-each-loading"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You get a new app from the official store.",
+      "g": "d",
+      "e": {
+       "u": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You choose a new profile picture from your photos.",
+      "g": "u",
+      "e": {
+       "d": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "You stream a song, and the player says that nothing is stored.",
+      "g": "n",
+      "e": {
+       "d": "counts-each-loading",
+       "u": "counts-each-loading"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You open an attachment and press Save.",
+      "g": "d",
+      "e": {
+       "u": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Your phone saves its photos online every night.",
+      "g": "u",
+      "e": {
+       "d": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "You rename a file.",
+      "g": "n",
+      "e": {
+       "d": "counts-each-loading",
+       "u": "counts-each-loading"
+      }
+     },
+     {
+      "t": "You save a recipe from a website as a PDF on your laptop.",
+      "g": "d",
+      "e": {
+       "u": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      }
+     },
+     {
+      "t": "You send a voice message in a chat.",
+      "g": "u",
+      "e": {
+       "d": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "You print a letter with a cable to the printer.",
+      "g": "n",
+      "e": {
+       "d": "counts-each-loading",
+       "u": "counts-each-loading"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The device fetches the newest system update.",
+      "g": "d",
+      "e": {
+       "u": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "You put a film for your group into the shared online folder.",
+      "g": "u",
+      "e": {
+       "d": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      }
+     },
+     {
+      "t": "You close a program without saving.",
+      "g": "n",
+      "e": {
+       "d": "counts-each-loading",
+       "u": "counts-each-loading"
+      }
+     },
+     {
+      "t": "You fetch the film from the shared online folder to work on it on the train.",
+      "g": "d",
+      "e": {
+       "u": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "You add a photo to an advertisement for your old bicycle.",
+      "g": "u",
+      "e": {
+       "d": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      }
+     },
+     {
+      "t": "You type a word into a search box.",
+      "g": "n",
+      "e": {
+       "d": "counts-each-loading",
+       "u": "counts-each-loading"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "You save a friend’s picture from a chat to your photos.",
+      "g": "d",
+      "e": {
+       "u": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      }
+     },
+     {
+      "t": "You scan a form with your phone, and the app sends it to an office.",
+      "g": "u",
+      "e": {
+       "d": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "You take a photo while the phone is in airplane mode.",
+      "g": "n",
+      "e": {
+       "d": "counts-each-loading",
+       "u": "counts-each-loading"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A game console fetches a new level of a game overnight.",
+      "g": "d",
+      "e": {
+       "u": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "You save the sheet with the club’s dates from the club’s page.",
+      "g": "d",
+      "e": {
+       "u": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "You record a film in an app, and it goes straight to your channel.",
+      "g": "u",
+      "e": {
+       "d": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "You add your own song to a list that friends can hear online.",
+      "g": "u",
+      "e": {
+       "d": "turns-the-direction",
+       "n": "overlooks-the-transfer"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "You look at a map in the browser and zoom in.",
+      "g": "n",
+      "e": {
+       "d": "counts-each-loading",
+       "u": "counts-each-loading"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "You delete an old photo from your laptop.",
+      "g": "n",
+      "e": {
+       "d": "counts-each-loading",
+       "u": "counts-each-loading"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-where-now",
+   "can": "result",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "after",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You download a poster from a museum’s page. Tomorrow the museum takes it off its page.",
+      "a": "it stays on your device",
+      "no": {
+       "it disappears from your device at the same time": "thinks-it-moves",
+       "it turns into an empty file": "thinks-it-moves"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "3,000 people download the same song sheet.",
+      "a": "the one that was there",
+      "no": {
+       "none, the last person took it": "thinks-it-moves",
+       "3,000, one for each of them": "thinks-it-moves"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You upload a drawing to a contest. Then you delete the drawing on your laptop.",
+      "a": "still its copy",
+      "no": {
+       "nothing": "thinks-it-moves",
+       "an empty frame with your name on it": "thinks-it-moves"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You uploaded a photo to a public page and take it down after two days.",
+      "a": "whoever saved it",
+      "no": {
+       "nobody": "thinks-it-moves",
+       "only the people who run the page": "overlooks-the-hidden-part"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "An email from your cousin says only: “Look at this!!!” with a file “photo.jpg.exe”. Your cousin never writes like that.",
+      "a": "ask your cousin in another way first",
+      "no": {
+       "open it, you know the sender well": "trusts-the-sender",
+       "answer the email and ask there": "trusts-the-sender"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Your teacher said in class: the task comes tonight as a PDF. Tonight a PDF with the task comes from the school’s page.",
+      "a": "you expected it, and it is from the right place",
+      "no": {
+       "nothing, every file is dangerous": "fears-every-file",
+       "the name of the file is long": "trusts-the-sender"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A page says: “Your player is out of date. Download the new one here.” You only wanted to see a film.",
+      "a": "a trick to make you run a program",
+      "no": {
+       "a friendly tip from the film": "trusts-the-sender",
+       "a rule that every film page must follow": "trusts-the-sender"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A text document from the internet opens with a bar: “Macros have been blocked.”",
+      "a": "small programs inside a document",
+      "no": {
+       "pictures that are too large": "overlooks-the-hidden-part",
+       "spelling mistakes that were found in the text": "overlooks-the-hidden-part"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You upload an essay. In the file’s properties stands: “Author: Family Berger, computer in the kitchen”.",
+      "a": "the metadata of the file",
+      "no": {
+       "the length of the essay": "overlooks-the-hidden-part",
+       "the paper size": "overlooks-the-hidden-part"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You upload a text in which you crossed out three sentences with a black bar drawn over them.",
+      "a": "the words can still lie under the bar",
+      "no": {
+       "the bar becomes white": "fears-every-file",
+       "the file can no longer be opened by anybody": "fears-every-file"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You upload the same photo to a chat and to a public page.",
+      "a": "the one on the public page",
+      "no": {
+       "the one in the chat": "overlooks-the-hidden-part",
+       "neither, a photo of yours always obeys you": "thinks-it-moves"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Your download stops at 60 percent. The Wi-Fi was gone for a moment.",
+      "a": "a part that will not open properly",
+      "no": {
+       "60 percent of the film, ready to be watched": "counts-each-loading",
+       "the whole film, only smaller": "counts-each-loading"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You wait for an upload of a 200 MB film. It is slower than a download of the same size.",
+      "a": "many home connections send more slowly than they fetch",
+      "no": {
+       "uploads are checked by a person": "overlooks-the-hidden-part",
+       "a film grows when it goes up": "thinks-it-moves"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You close the browser window while an essay is being uploaded: 40 percent.",
+      "a": "most likely nothing usable",
+      "no": {
+       "the first 40 percent of your grade": "counts-each-loading",
+       "the whole essay, it was on its way": "thinks-it-moves"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The school’s page says: “Received: essay.docx, 14:02.”",
+      "a": "it shows that and when it arrived",
+      "no": {
+       "it makes the upload faster": "counts-each-loading",
+       "it hides your name": "overlooks-the-hidden-part"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Free music page: ten green buttons say “Download”. One is real.",
+      "a": "advertisements",
+      "no": {
+       "the same song in other languages": "trusts-the-sender",
+       "older versions of the song": "trusts-the-sender"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You want a photo for a talk. A site offers it under a free license with the name of the photographer.",
+      "a": "the name and the license",
+      "no": {
+       "nothing, free is free": "overlooks-the-hidden-part",
+       "your own name, you downloaded it": "thinks-it-moves"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A friend asks you to upload her poem to a contest. She has not told you whether her full name may stand there.",
+      "a": "ask her",
+      "no": {
+       "use a name that you make up for her": "overlooks-the-hidden-part",
+       "put it in, contests need names": "overlooks-the-hidden-part"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A form asks you to upload a photo of your student card, for a “free game”.",
+      "a": "name, school, face, number",
+      "no": {
+       "only that you go to school": "overlooks-the-hidden-part",
+       "nothing, if it is a little unclear": "overlooks-the-hidden-part"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You uploaded a file into the wrong group. The page has a button “Remove”.",
+      "a": "remove it at once and tell the group",
+      "no": {
+       "change its name on your laptop": "thinks-it-moves",
+       "wait, it will be overlooked": "overlooks-the-hidden-part"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The same file lies in your Downloads three times: plan.pdf, plan (1).pdf, plan (2).pdf.",
+      "a": "you downloaded it three times",
+      "no": {
+       "the server keeps sending it by itself": "thinks-it-moves",
+       "a virus copies it": "fears-every-file"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Your phone uses mobile data. You are about to download a film of 2 GB. Your plan has 3 GB a month.",
+      "a": "1 GB",
+      "no": {
+       "3 GB, downloads are free": "counts-each-loading",
+       "5 GB, it is added": "turns-the-direction"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A page wants to know how old a tree is. You may type a number or upload a photo with the location in it.",
+      "a": "type the number",
+      "no": {
+       "upload the photo, a tree has no address": "overlooks-the-hidden-part",
+       "upload it twice, to be safe": "overlooks-the-hidden-part"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A well-known site sends you a download that you did not press.",
+      "a": "leave it closed and delete it",
+      "no": {
+       "open it to see what it is": "trusts-the-sender",
+       "keep it, for the site is well known": "trusts-the-sender"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two files with the same poem: a .txt of 2 KB and a .pdf of 900 KB with a painted border.",
+      "a": "it holds far more data",
+      "no": {
+       "a poem in a PDF is older": "counts-each-loading",
+       "the server likes short names": "counts-each-loading"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pack-it-before-it-goes",
+   "can": "give",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a photo of your sold skateboard, taken at your front door",
+      "w": "a public page with advertisements",
+      "g": "the door, the house number, the location in the metadata; perhaps your face in a window"
+     },
+     {
+      "f": "an essay with comments by a friend at the side: “ha, that is so wrong”",
+      "w": "the page where you hand in homework",
+      "g": "the comments, your friend’s name, the older versions in the history"
+     },
+     {
+      "f": "a screenshot of a funny chat",
+      "w": "a group of 60 people",
+      "g": "names and pictures of the others, the time, other messages at the edge, how full your battery is"
+     },
+     {
+      "f": "a scan of a certificate from a swimming course",
+      "w": "an application for a summer job",
+      "g": "birthday, perhaps address and signature; the office needs only the name and the course"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "file: {f} | it should go to: {w} | draw it as a big rectangle, with everything one can see in it",
+   "ask": "mark in the drawing what the reader needs | mark in another way what gives away more | write round the rectangle what is in the file unseen | compare: {g} | how can the rest be taken out: cut, cover, make a new picture, ask somebody? | write one line: I send this, because ... needs ... | with a partner: they play the stranger who wants to know as much as possible from it",
+   "watch": [
+    {
+     "see": "finds only what one sees",
+     "means": "metadata and history are hidden",
+     "next": "ask what the file knows about its maker"
+    },
+    {
+     "see": "wants to send nothing at all",
+     "means": "safe, but then the skateboard is not sold",
+     "next": "look for the smallest change that is enough"
+    },
+    {
+     "see": "draws a bar over the text",
+     "means": "in some files the words stay under it",
+     "next": "cut it off, or make a new picture of what may be seen"
+    },
+    {
+     "see": "thinks of others in the picture",
+     "means": "good",
+     "next": "ask them before it goes off"
+    }
+   ],
+   "safety": "made-up files only; nothing is uploaded"
+  },
+  {
+   "id": "three-questions-before-opening",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "choir-plan.pdf\nfrom the choir’s own page\nyou went there to fetch it",
+      "v": "open: you looked for it, at the real place, and it is a document"
+     },
+     {
+      "s": "invoice_4471.zip\nemail from a shop that you do not know\n“pay today”",
+      "v": "leave it closed; it was not expected, it hurries you, and a ZIP hides what is in it; tell a grown-up"
+     },
+     {
+      "s": "free-skins-setup.exe\nlink under a video\n“switch off your virus protection first”",
+      "v": "leave it: it runs a program, and it wants the guard sent away"
+     },
+     {
+      "s": "trip-photos.zip\nfrom your aunt, who told you on the phone that she would send it",
+      "v": "open: expected, and confirmed on the phone; look at what is inside before you open the single files"
+     }
+    ]
+   },
+   "materials": "pencil",
+   "setup": "a file has arrived:\n{s}",
+   "ask": "answer aloud: did I ask for it? from whom is it, and how do I know? is it a document, or does it run something? | decide: open, ask first, or delete | compare: {v} | change one thing in the case so that your answer turns round | which of the three questions did the work? | write the three questions on a slip in your own words",
+   "watch": [
+    {
+     "see": "decides by the name of the sender alone",
+     "means": "names can be typed",
+     "next": "ask how you could check it without answering that message"
+    },
+    {
+     "see": "says no to all four",
+     "means": "then you never get the plan of the choir",
+     "next": "what would be enough for you to trust one?"
+    },
+    {
+     "see": "says: the virus scanner will find it",
+     "means": "it finds much, not everything",
+     "next": "ask why you would open it at all"
+    },
+    {
+     "see": "is unsure in one case",
+     "means": "then ask first is a good answer",
+     "next": "say whom you would ask, and how"
+    }
+   ],
+   "safety": "no real file is opened"
+  }
+ ],
+ "left_out": {
+  "where the file lands": "download-location-and-file-retrieval",
+  "how to check a source": "safe-downloads-and-source-verification",
+  "programs": "software-installation-management"
+ },
+ "jobs": {
+  "counterexample": "three-questions-before-opening: change one thing so that the answer turns round",
+  "find the error": "what-is-where-now",
+  "new use": "pack-it-before-it-goes",
+  "produce": "pack-it-before-it-goes"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/malware-how-protect-against-detect-and-remove-it",
+  "https://learn.microsoft.com/en-us/microsoft-365-apps/security/internet-macros-blocked",
+  "https://support.microsoft.com/en-us/windows/common-file-name-extensions-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01"
+ ],
+ "lines": {
+  "dir": "look at your own device. what is this?",
+  "dir.d": "a file from elsewhere is kept on your device now",
+  "dir.u": "a file of yours is sent to another computer",
+  "dir.n": "nothing is stored as a file in a new place over the internet",
+  "dir.w2": "attaching puts a copy into the email, and it leaves",
+  "dir.w3": "the page is shown; no file is kept for you",
+  "dir.w4": "store for offline is a download by another name",
+  "dir.w5": "handing in is sending a copy",
+  "dir.w6": "it stays on the same device",
+  "dir.w7": "the app comes as files to your device",
+  "dir.w8": "the service needs its own copy",
+  "dir.w9": "parts are loaded, played and thrown away",
+  "dir.w10": "it lay on the mail server; now your device has it as well",
+  "dir.w11": "nobody presses a button, but copies leave",
+  "dir.w14": "the recording is a file that goes to the service",
+  "dir.w15": "nothing goes over the internet, and no file is kept",
+  "dir.w16": "an update is a large file that comes in",
+  "dir.w19": "the same folder, the other direction",
+  "dir.w21": "some letters are sent, but no file",
+  "dir.w23": "The scan leaves your phone for another computer.",
+  "dir.w24": "it is made on the device itself",
+  "after.i1": "what about yours?",
+  "after.i1.why": "yours is a separate copy",
+  "after.i2": "how many are left on the server?",
+  "after.i2.why": "copies are sent; the first file is not used up",
+  "after.i3": "what does the contest have?",
+  "after.i3.why": "you deleted your own copy",
+  "after.i4": "who may still have it?",
+  "after.i4.why": "two days are enough for a copy or a screenshot",
+  "after.i5": "what is wise?",
+  "after.i5.why": "the account may be in other hands, and those hands would answer; the last ending, .exe, runs a program",
+  "after.i6": "what speaks for opening it?",
+  "after.i6.why": "expected, right place, right kind",
+  "after.i7": "what is it most likely?",
+  "after.i7.why": "updates come through the device or the app itself, not from a page about something else",
+  "after.i8": "what are macros?",
+  "after.i8.why": "they can do harm; Office on Windows blocks them in files from the internet; leave it so",
+  "after.i9": "what did you not think of?",
+  "after.i9.why": "metadata are facts about a file that travel in it",
+  "after.i10": "what can go wrong?",
+  "after.i10.why": "a bar covers and does not delete; take the words out",
+  "after.i11": "over which one do you have less say?",
+  "after.i11.why": "a chat is not a safe either, but a public page is open to everybody",
+  "after.i12": "what do you have?",
+  "after.i12.why": "start it again; many browsers offer Resume",
+  "after.i13": "why is that common?",
+  "after.i13.why": "most homes fetch far more than they send, and the lines are built for that",
+  "after.i14": "what does the school have?",
+  "after.i14.why": "wait for the message that says it has arrived",
+  "after.i15": "why is that line worth a screenshot?",
+  "after.i15.why": "if something is lost, you can show when you sent it",
+  "after.i16": "what are the others most likely?",
+  "after.i16.why": "a button can say anything; the page earns money with them",
+  "after.i17": "what belongs under it?",
+  "after.i17.why": "most free licenses ask for the name; downloading does not make it yours",
+  "after.i18": "what first?",
+  "after.i18.why": "it is her poem and her name",
+  "after.i19": "what does the photo give away?",
+  "after.i19.why": "no game needs that; do not send it, and tell a grown-up you trust",
+  "after.i20": "what do you do?",
+  "after.i20.why": "fast removing helps most; your laptop’s copy has nothing to do with it",
+  "after.i21": "how did that happen?",
+  "after.i21.why": "every download makes a new copy, and the name was taken",
+  "after.i22": "what is left after it, about?",
+  "after.i22.why": "three minus two; on Wi-Fi the plan is not touched",
+  "after.i23": "you do not want to show where you live. which way?",
+  "after.i23.why": "give what is needed and not more",
+  "after.i24": "what do you do with it?",
+  "after.i24.why": "you did not ask for it; to look means to open",
+  "after.i25": "why does one take longer to load?",
+  "after.i25.why": "time depends on size and on the speed of the line",
+  "dir.x1": "The level comes from another computer and stays on the console.",
+  "dir.x2": "The club keeps its file, and you now have one too.",
+  "dir.x3": "The film leaves your device, and the service keeps it.",
+  "dir.x4": "Your friends hear a copy that lies on the service.",
+  "dir.x5": "Pieces of the map are loaded to be shown, and no file is kept for you.",
+  "dir.x6": "Deleting fetches nothing and sends nothing."
+ }
+}

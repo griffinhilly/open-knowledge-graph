@@ -1,0 +1,847 @@
+{
+ "topic": "gravity-waves-wind-ocean-surface",
+ "learner": "self",
+ "understand": {
+  "gravity": "wind raises the water, gravity pulls it back: so most sea waves are gravity waves; the tiniest ripples are held by surface tension",
+  "stay": "the water circles about its place; what travels is the shape and the energy",
+  "three": "how large waves get depends on wind speed, on how long it blows and on the fetch, the open water it blows over; the smallest of the three sets the limit",
+  "speed": "in deep water the speed depends on the period: about 1.56 × the period in meters a second; not on the height",
+  "sort": "long waves run ahead of short ones: this sorting is called dispersion, and far away it makes even swell",
+  "deep": "motion fades with depth: nearly gone at half a wavelength",
+  "shore": "near the shore waves slow down, grow steep and break"
+ },
+ "can": {
+  "reckon": {
+   "claim": "produce",
+   "does": "works out speed, period, depth and arrival of waves"
+  },
+  "limit": {
+   "claim": "explain",
+   "does": "finds which of the three factors limits the waves"
+  },
+  "cork": {
+   "claim": "explain",
+   "does": "shows that the wave travels and the water stays"
+  },
+  "swell": {
+   "claim": "transfer",
+   "does": "works out when swells of a storm arrive"
+  }
+ },
+ "errors": {
+  "takes-the-rule-for-length": {
+   "looks": "multiplies by the period twice",
+   "suggests": "that gives the wavelength",
+   "next": "speed: once times the period"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "may have turned the rule round",
+   "next": "longer period, faster wave"
+  },
+  "adds-instead": {
+   "looks": "adds or subtracts",
+   "suggests": "may be looking for any sum",
+   "next": "read the rule aloud"
+  },
+  "takes-the-whole-wavelength": {
+   "looks": "gives the whole wavelength",
+   "suggests": "motion is nearly gone earlier",
+   "next": "half of it"
+  },
+  "doubles-it": {
+   "looks": "doubles it",
+   "suggests": "may have turned half into twice",
+   "next": "shallower, not deeper"
+  },
+  "thinks-waves-are-skin-deep": {
+   "looks": "gives a very small depth",
+   "suggests": "may think that waves are only on top",
+   "next": "long waves reach deep"
+  },
+  "gives-the-count": {
+   "looks": "gives the number of waves",
+   "suggests": "may have stopped early",
+   "next": "how long for one?"
+  },
+  "gives-the-whole-time": {
+   "looks": "gives the time for all waves",
+   "suggests": "may have stopped early",
+   "next": "how long for one?"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies by 0.8",
+   "suggests": "the depth must be larger than the wave is high",
+   "next": "divide"
+  },
+  "takes-the-height-itself": {
+   "looks": "takes the height for the depth",
+   "suggests": "it breaks a little earlier",
+   "next": "height is 0.8 of the depth"
+  },
+  "forgets-the-square": {
+   "looks": "doubles once",
+   "suggests": "may take length and period to grow alike",
+   "next": "2 × 2"
+  },
+  "thinks-length-is-fixed": {
+   "looks": "keeps the length",
+   "suggests": "another period means another wave",
+   "next": "speed and time both grow"
+  },
+  "goes-one-power-too-far": {
+   "looks": "doubles three times",
+   "suggests": "squared means twice times itself",
+   "next": "2 × 2"
+  },
+  "goes-by-height": {
+   "looks": "takes the height to decide",
+   "suggests": "tall waves look strong",
+   "next": "which has the longest period?"
+  },
+  "blames-the-wind-speed": {
+   "looks": "names the wind speed",
+   "suggests": "it is the best known of the three",
+   "next": "is the wind weak in this story?"
+  },
+  "blames-the-time": {
+   "looks": "names the time",
+   "suggests": "may have missed the hours",
+   "next": "has it blown long enough?"
+  },
+  "blames-the-fetch": {
+   "looks": "names the fetch",
+   "suggests": "may have missed the distance",
+   "next": "how much open water lies in the way of the wind?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "reckon-with-waves",
+   "can": "reckon",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reckon",
+    "items": [
+     {
+      "id": "i1",
+      "a": "25.0",
+      "no": {
+       "399.4": "takes-the-rule-for-length",
+       "10.3": "divides-instead"
+      },
+      "show": "Period 16 seconds. Rule: 1.56 × the period."
+     },
+     {
+      "id": "i2",
+      "a": "21.8",
+      "no": {
+       "9.0": "divides-instead",
+       "15.6": "adds-instead"
+      },
+      "show": "Period 14 seconds. Rule: 1.56 × the period."
+     },
+     {
+      "id": "i3",
+      "a": "10.9",
+      "no": {
+       "76.4": "takes-the-rule-for-length",
+       "8.6": "adds-instead"
+      },
+      "show": "Period 7 seconds. Rule: 1.56 × the period."
+     },
+     {
+      "id": "i4",
+      "a": "12.5",
+      "no": {
+       "5.1": "divides-instead",
+       "9.6": "adds-instead"
+      },
+      "show": "Period 8 seconds. Rule: 1.56 × the period."
+     },
+     {
+      "id": "i5",
+      "a": "70 m",
+      "no": {
+       "280 m": "doubles-it",
+       "140 m": "takes-the-whole-wavelength"
+      },
+      "show": "From crest to crest there are 140 m."
+     },
+     {
+      "id": "i6",
+      "a": "105 m",
+      "no": {
+       "21 m": "thinks-waves-are-skin-deep",
+       "210 m": "takes-the-whole-wavelength"
+      },
+      "show": "From crest to crest there are 210 m."
+     },
+     {
+      "id": "i7",
+      "a": "35 m",
+      "no": {
+       "70 m": "takes-the-whole-wavelength",
+       "140 m": "doubles-it"
+      },
+      "show": "From crest to crest there are 70 m."
+     },
+     {
+      "id": "i8",
+      "a": "25 m",
+      "no": {
+       "100 m": "doubles-it",
+       "50 m": "takes-the-whole-wavelength"
+      },
+      "show": "From crest to crest there are 50 m."
+     },
+     {
+      "id": "i9",
+      "a": "12 seconds",
+      "no": {
+       "13 seconds": "gives-the-count",
+       "156 seconds": "gives-the-whole-time"
+      },
+      "show": "A float bobs up 13 times in 156 seconds."
+     },
+     {
+      "id": "i10",
+      "a": "14 seconds",
+      "no": {
+       "143 seconds": "adds-instead",
+       "154 seconds": "gives-the-whole-time"
+      },
+      "show": "A float bobs up 11 times in 154 seconds."
+     },
+     {
+      "id": "i11",
+      "a": "12 seconds",
+      "no": {
+       "120 seconds": "gives-the-whole-time",
+       "110 seconds": "adds-instead"
+      },
+      "show": "A float bobs up 10 times in 120 seconds."
+     },
+     {
+      "id": "i12",
+      "a": "10 seconds",
+      "no": {
+       "5 seconds": "gives-the-count",
+       "50 seconds": "gives-the-whole-time"
+      },
+      "show": "A float bobs up 5 times in 50 seconds."
+     },
+     {
+      "id": "i13",
+      "a": "5.0 m",
+      "no": {
+       "4.8 m": "adds-instead",
+       "3.2 m": "multiplies-instead"
+      },
+      "show": "Height near the shore: 4.0 m. It breaks when its height is about 0.8 of the depth."
+     },
+     {
+      "id": "i14",
+      "a": "1.0 m",
+      "no": {
+       "0.8 m": "takes-the-height-itself",
+       "0.6 m": "multiplies-instead"
+      },
+      "show": "Height near the shore: 0.8 m. It breaks when its height is about 0.8 of the depth."
+     },
+     {
+      "id": "i15",
+      "a": "6.0 m",
+      "no": {
+       "5.6 m": "adds-instead",
+       "4.8 m": "takes-the-height-itself"
+      },
+      "show": "Height near the shore: 4.8 m. It breaks when its height is about 0.8 of the depth."
+     },
+     {
+      "id": "i16",
+      "a": "3.0 m",
+      "no": {
+       "3.2 m": "adds-instead",
+       "1.9 m": "multiplies-instead"
+      },
+      "show": "Height near the shore: 2.4 m. It breaks when its height is about 0.8 of the depth."
+     },
+     {
+      "id": "i17",
+      "a": "56 m",
+      "no": {
+       "18 m": "adds-instead",
+       "28 m": "forgets-the-square"
+      },
+      "show": "Before: 3 seconds and 14 m. In deep water the length grows with the square of the period."
+     },
+     {
+      "id": "i18",
+      "a": "400 m",
+      "no": {
+       "104 m": "adds-instead",
+       "200 m": "forgets-the-square"
+      },
+      "show": "Before: 8 seconds and 100 m. In deep water the length grows with the square of the period."
+     },
+     {
+      "id": "i19",
+      "a": "224 m",
+      "no": {
+       "56 m": "thinks-length-is-fixed",
+       "448 m": "goes-one-power-too-far"
+      },
+      "show": "Before: 6 seconds and 56 m. In deep water the length grows with the square of the period."
+     },
+     {
+      "id": "i20",
+      "a": "100 m",
+      "no": {
+       "200 m": "goes-one-power-too-far",
+       "29 m": "adds-instead"
+      },
+      "show": "Before: 4 seconds and 25 m. In deep water the length grows with the square of the period."
+     },
+     {
+      "id": "i21",
+      "a": "C",
+      "no": {
+       "B": "goes-by-height",
+       "A": "goes-by-height"
+      },
+      "show": "A: 3 m high, period 5 s. B: 3 m high, period 9 s. C: 2 m high, period 18 s."
+     },
+     {
+      "id": "i22",
+      "a": "A",
+      "no": {
+       "B": "goes-by-height",
+       "C": "goes-by-height"
+      },
+      "show": "A: 1 m high, period 13 s. B: 6 m high, period 6 s. C: 3 m high, period 10 s."
+     },
+     {
+      "id": "i23",
+      "a": "A",
+      "no": {
+       "B": "goes-by-height",
+       "C": "goes-by-height"
+      },
+      "show": "A: 4 m high, period 13 s. B: 6 m high, period 5 s. C: 2 m high, period 11 s."
+     },
+     {
+      "id": "i24",
+      "a": "B",
+      "no": {
+       "A": "goes-by-height",
+       "C": "goes-by-height"
+      },
+      "show": "A: 3 m high, period 11 s. B: 6 m high, period 16 s. C: 2 m high, period 5 s."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-holds-the-waves-down",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "limit",
+    "groups": {
+     "w": "wind speed",
+     "t": "time",
+     "f": "fetch"
+    },
+    "items": [
+     {
+      "t": "A light breeze crosses the open Pacific for a week.",
+      "g": "w",
+      "e": {
+       "t": "blames-the-time",
+       "f": "blames-the-fetch"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "For six days air has barely moved over the wide Atlantic.",
+      "g": "w",
+      "e": {
+       "t": "blames-the-time",
+       "f": "blames-the-fetch"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Steady wind of 3 meters a second, 2,000 km of sea, five days.",
+      "g": "w",
+      "e": {
+       "t": "blames-the-time",
+       "f": "blames-the-fetch"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "In the calm belt near the equator sailors wait on a glassy ocean for days.",
+      "g": "w",
+      "e": {
+       "t": "blames-the-time",
+       "f": "blames-the-fetch"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A gentle trade wind day follows many others, far from any land.",
+      "g": "w",
+      "e": {
+       "t": "blames-the-time",
+       "f": "blames-the-fetch"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A weak wind blows from Africa to Brazil for two weeks.",
+      "g": "w",
+      "e": {
+       "t": "blames-the-time",
+       "f": "blames-the-fetch"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Between two storms, a faint wind lasts for days on the Southern Ocean.",
+      "g": "w",
+      "e": {
+       "t": "blames-the-time",
+       "f": "blames-the-fetch"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A breath of air that hardly moves a flag crosses 3,000 km of sea all week.",
+      "g": "w",
+      "e": {
+       "t": "blames-the-time",
+       "f": "blames-the-fetch"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A gale over the open Atlantic dies after twenty minutes.",
+      "g": "t",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "f": "blames-the-fetch"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A squall line rushes over the wide ocean and is gone in half an hour.",
+      "g": "t",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "f": "blames-the-fetch"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The storm has just broken out over the North Pacific.",
+      "g": "t",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "f": "blames-the-fetch"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "At noon a strong wind sets in over 1,500 km of sea; you measure at half past twelve.",
+      "g": "t",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "f": "blames-the-fetch"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A hurricane-force gust passes a buoy in mid-ocean within one minute.",
+      "g": "t",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "f": "blames-the-fetch"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Storm wind over a wide sea, but it turns to another direction every hour.",
+      "g": "t",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "f": "blames-the-fetch"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A strong front crosses the open sea so fast that no place has wind for long.",
+      "g": "t",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "f": "blames-the-fetch"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "First hour of a great storm, 800 km from the nearest coast.",
+      "g": "t",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "f": "blames-the-fetch"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A storm rages all day over a lake 3 km wide.",
+      "g": "f",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "t": "blames-the-time"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A gale blows from the land out to sea. A camera on the beach shows flat water.",
+      "g": "f",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "t": "blames-the-time"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "For two days a storm blows across a harbor basin.",
+      "g": "f",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "t": "blames-the-time"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A storm of ten hours blows across a narrow fjord, from wall to wall.",
+      "g": "f",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "t": "blames-the-time"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Behind a long island the water stays low, though the storm has lasted since yesterday.",
+      "g": "f",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "t": "blames-the-time"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Strong wind for a whole day on a canal, blowing from bank to bank.",
+      "g": "f",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "t": "blames-the-time"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "All night a gale crosses a strait 5 km wide.",
+      "g": "f",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "t": "blames-the-time"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A bay is open only on one side; the storm comes from the land side for two days.",
+      "g": "f",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "t": "blames-the-time"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "For ten days a soft breeze blows over the wide Indian Ocean, always from the same side.",
+      "g": "w",
+      "e": {
+       "t": "blames-the-time",
+       "f": "blames-the-fetch"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Air creeps along at walking pace over 4,000 km of open sea, day after day.",
+      "g": "w",
+      "e": {
+       "t": "blames-the-time",
+       "f": "blames-the-fetch"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Far out at sea a storm wind starts at six; the ship measures the waves at a quarter past six.",
+      "g": "t",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "f": "blames-the-fetch"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A thunderstorm in mid-ocean blows hard for ten minutes and is over.",
+      "g": "t",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "f": "blames-the-fetch"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A two-day storm blows over a reservoir 2 km long.",
+      "g": "f",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "t": "blames-the-time"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "All day a gale blows between two islands that lie 4 km apart, from one to the other.",
+      "g": "f",
+      "e": {
+       "w": "blames-the-wind-speed",
+       "t": "blames-the-time"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-cork",
+   "can": "cork",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a cork in the middle",
+      "e": "it goes up and down and a little to and fro; it does not travel along with the crests",
+      "q": "what does reach the far wall?"
+     },
+     {
+      "t": "three bits of cork: one near your hand, one in the middle, one near the far side",
+      "e": "they start one after the other, and each stays about in its place",
+      "q": "how long does the wave need from the first to the last?"
+     }
+    ]
+   },
+   "materials": "a wide plastic tub with cold water about 5 cm deep, on a towel; cork or small bits of it",
+   "setup": "let the water come to rest; put in {t}",
+   "ask": "say what you expect | press a flat hand gently down and up at one end, once | watch the cork, not the crest | what you may see: {e} | {q} | do it five times: does the cork slowly drift after all? where might that come from? | a surfer does travel with the wave: what is different there?",
+   "watch": [
+    {
+     "see": "the cork is carried to the side",
+     "means": "waves come back from the wall, or your hand pushed the water along",
+     "next": "wait for rest, press straight down, gently"
+    },
+    {
+     "see": "you say the water moves over there",
+     "means": "follow the cork",
+     "next": "what arrives there: water, or motion?"
+    },
+    {
+     "see": "the cork creeps on a little with many waves",
+     "means": "true at sea as well: the circles do not quite close",
+     "next": "small beside the speed of the crests"
+    },
+    {
+     "see": "you say the surfer proves it wrong",
+     "means": "the board slides down the front of a breaking wave",
+     "next": "in deep water, before it breaks, what would a duck do?"
+    }
+   ],
+   "safety": "stay with the tub; empty it right away, no water left standing where small children are | wipe up spills | cork bits away from small children"
+  },
+  {
+   "id": "the-swell-report",
+   "can": "swell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "18 seconds",
+      "b": "9 seconds",
+      "r": "groups at about 14 and 7 meters a second, that is about 1,200 and 600 km a day",
+      "d": "2,400 km",
+      "z": "after about 2 days and 4 days"
+     },
+     {
+      "a": "16 seconds",
+      "b": "12 seconds",
+      "r": "groups at about 12.5 and 9.4 meters a second, that is about 1,080 and 810 km a day",
+      "d": "3,240 km",
+      "z": "after about 3 days and 4 days"
+     }
+    ]
+   },
+   "materials": "paper, pencil, calculator",
+   "setup": "a storm {d} away sends out swell with periods of {a} and {b} | single crests run at 1.56 × the period, in meters a second; but a whole group of waves moves on at half of that",
+   "ask": "work out the speed of the group for both, and the way in a day (86,400 seconds) | check: {r} | when does each reach your beach? | check: {z} | draw time to the right and distance upward: two straight lines from one corner | what happens to the gap between them if the storm is twice as far away? | how could you tell from the gap how far away a storm was?",
+   "watch": [
+    {
+     "see": "you take the speed of the crests",
+     "means": "then the swell comes twice too early",
+     "next": "crests run through the group and die out at its front"
+    },
+    {
+     "see": "you think that the higher swell arrives first",
+     "means": "height is not in the rule",
+     "next": "look for the period"
+    },
+    {
+     "see": "your numbers differ a little",
+     "means": "rounding",
+     "next": "are the days right?"
+    },
+    {
+     "see": "you see that the gap grows with the way",
+     "means": "that is dispersion",
+     "next": "near the storm: all mixed; far away: long ones first, neat and even"
+    }
+   ],
+   "safety": "a reckoning for the desk; long swell can reach high up a beach without warning: look at real surf from well back"
+  }
+ ],
+ "jobs": {
+  "number": "reckon-with-waves",
+  "cause and limit": "what-holds-the-waves-down",
+  "new place": "the-swell-report",
+  "counterexample": "the-cork"
+ },
+ "left_out": {
+  "waves in shallow water": "only slowing and breaking",
+  "tsunami": "left out: another cause and another rule",
+  "tides": "other topics"
+ },
+ "sources": [
+  "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal1.html",
+  "https://en.wikipedia.org/wiki/Wind_wave",
+  "https://en.wikipedia.org/wiki/Dispersion_(water_waves)"
+ ],
+ "lines": {
+  "reckon.i1": "how fast does a single crest run in deep water, in meters a second?",
+  "reckon.i1.why": "1.56 × 16 = 25.0",
+  "reckon.i2": "how fast does a single crest run in deep water, in meters a second?",
+  "reckon.i2.why": "1.56 × 14 = 21.8",
+  "reckon.i3": "how fast does a single crest run in deep water, in meters a second?",
+  "reckon.i3.why": "1.56 × 7 = 10.9",
+  "reckon.i4": "how fast does a single crest run in deep water, in meters a second?",
+  "reckon.i4.why": "1.56 × 8 = 12.5",
+  "reckon.i5": "at about what depth does a diver hardly feel this swell any more?",
+  "reckon.i5.why": "half the wavelength: 140 ÷ 2 = 70",
+  "reckon.i6": "at about what depth does a diver hardly feel this swell any more?",
+  "reckon.i6.why": "half the wavelength: 210 ÷ 2 = 105",
+  "reckon.i7": "at about what depth does a diver hardly feel this swell any more?",
+  "reckon.i7.why": "half the wavelength: 70 ÷ 2 = 35",
+  "reckon.i8": "at about what depth does a diver hardly feel this swell any more?",
+  "reckon.i8.why": "half the wavelength: 50 ÷ 2 = 25",
+  "reckon.i9": "what is the period of these waves?",
+  "reckon.i9.why": "156 ÷ 13 = 12",
+  "reckon.i10": "what is the period of these waves?",
+  "reckon.i10.why": "154 ÷ 11 = 14",
+  "reckon.i11": "what is the period of these waves?",
+  "reckon.i11.why": "120 ÷ 10 = 12",
+  "reckon.i12": "what is the period of these waves?",
+  "reckon.i12.why": "50 ÷ 5 = 10",
+  "reckon.i13": "at about what depth of water does this wave break?",
+  "reckon.i13.why": "4.0 ÷ 0.8 = 5",
+  "reckon.i14": "at about what depth of water does this wave break?",
+  "reckon.i14.why": "0.8 ÷ 0.8 = 1",
+  "reckon.i15": "at about what depth of water does this wave break?",
+  "reckon.i15.why": "4.8 ÷ 0.8 = 6",
+  "reckon.i16": "at about what depth of water does this wave break?",
+  "reckon.i16.why": "2.4 ÷ 0.8 = 3",
+  "reckon.i17": "the period doubles; how long is the wave now?",
+  "reckon.i17.why": "2 × 2 = 4 times as long: 14 × 4 = 56",
+  "reckon.i18": "the period doubles; how long is the wave now?",
+  "reckon.i18.why": "2 × 2 = 4 times as long: 100 × 4 = 400",
+  "reckon.i19": "the period doubles; how long is the wave now?",
+  "reckon.i19.why": "2 × 2 = 4 times as long: 56 × 4 = 224",
+  "reckon.i20": "the period doubles; how long is the wave now?",
+  "reckon.i20.why": "2 × 2 = 4 times as long: 25 × 4 = 100",
+  "reckon.i21": "three swells leave one storm together; which one reaches a far shore first?",
+  "reckon.i21.why": "the longest period runs fastest, crests and whole groups alike; height does not decide",
+  "reckon.i22": "three swells leave one storm together; which one reaches a far shore first?",
+  "reckon.i22.why": "the longest period runs fastest, crests and whole groups alike; height does not decide",
+  "reckon.i23": "three swells leave one storm together; which one reaches a far shore first?",
+  "reckon.i23.why": "the longest period runs fastest, crests and whole groups alike; height does not decide",
+  "reckon.i24": "three swells leave one storm together; which one reaches a far shore first?",
+  "reckon.i24.why": "the longest period runs fastest, crests and whole groups alike; height does not decide",
+  "limit": "the waves stay smaller than they could be; what is lacking most?",
+  "limit.w": "the wind is weak, though it has time and room",
+  "limit.t": "the wind has not blown long enough",
+  "limit.f": "there is too little open water in the way of the wind",
+  "limit.r1": "room and time in plenty",
+  "limit.r2": "time and room, but no push",
+  "limit.r3": "only the speed is small",
+  "limit.r4": "a wide sea without wind",
+  "limit.r5": "long and wide, but gentle",
+  "limit.r6": "a whole ocean of room",
+  "limit.r7": "nowhere is there more room",
+  "limit.r8": "too weak",
+  "limit.r9": "strong and wide, but short",
+  "limit.r10": "no time to build waves",
+  "limit.r11": "in ten hours the waves will be far higher",
+  "limit.r12": "half an hour is little",
+  "limit.r13": "a minute raises ripples and spray",
+  "limit.r14": "it never pushes the same waves for long",
+  "limit.r15": "each spot gets little time",
+  "limit.r16": "waves are still growing",
+  "limit.r17": "the far shore comes too soon",
+  "limit.r18": "right at the shore the fetch is nearly nothing",
+  "limit.r19": "a few hundred meters",
+  "limit.r20": "across it there is no room",
+  "limit.r21": "the island cuts the way short",
+  "limit.r22": "a few meters of water",
+  "limit.r23": "soon there is land again",
+  "limit.r24": "the wind has only the bay itself",
+  "limit.r25": "time and room, but a soft push",
+  "limit.r26": "only the speed is missing",
+  "limit.r27": "a quarter of an hour is not enough",
+  "limit.r28": "room and force, but only minutes",
+  "limit.r29": "after 2 km the water ends",
+  "limit.r30": "only 4 km of water lie in its way"
+ }
+}

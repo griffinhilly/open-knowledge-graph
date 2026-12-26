@@ -1,0 +1,187 @@
+{
+ "title": "Yōkai: strange beings of Japan",
+ "intro": "You are learning about yōkai, the strange beings and happenings that people in Japan tell of, draw and study.",
+ "errors": {
+  "sees-an-animal": {
+   "means": "An animal may be blamed without being the point.",
+   "next": "Ask whether a fox, a tanuki or a cat takes another shape."
+  },
+  "sees-a-thing": {
+   "means": "A tool may be used by somebody else.",
+   "next": "Ask whether the thing itself is alive."
+  },
+  "sees-a-being-of-a-place": {
+   "means": "A place may only be where it happens.",
+   "next": "Ask whether there is a body that lives there."
+  },
+  "sees-a-happening": {
+   "means": "Something strange occurs in all of them.",
+   "next": "Ask whether there is only a sound, a light or a wall, and nobody to be seen."
+  },
+  "takes-it-as-told": {
+   "means": "It may sound old.",
+   "next": "Look for a collector, a village, or “people there say”."
+  },
+  "takes-it-as-invented": {
+   "means": "An artist may have drawn what was told before.",
+   "next": "Ask whether the line says that the idea is the artist’s own."
+  },
+  "takes-it-as-an-explanation": {
+   "means": "The word “because” may be in a tale too.",
+   "next": "Ask whether somebody speaks about yōkai from outside."
+  }
+ },
+ "tasks": {
+  "what-kind-of-yokai": {
+   "title": "What kind of yōkai?",
+   "about": "This checks that you can sort yōkai into four kinds."
+  },
+  "told-drawn-or-explained": {
+   "title": "Told, drawn or explained?",
+   "about": "This checks that you can say where a piece of knowledge comes from."
+  },
+  "invent-and-label": {
+   "title": "Invent one, and label it",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The place or time:\n{w}\nWhat is odd there:\n{m}",
+   "say": "Make up a being or a happening for it, with a name, a look or a sound, and a habit. Give it one rule: what must you do, and what must you not do? Draw it, or write 100 words as a person who has met it. Write this label under it:\n“Invented by me, today, in the style of a yōkai.”\nSay in one sentence what it tells about the place or the hour.",
+   "watch": [
+    {
+     "see": "If your being can do everything:",
+     "means": "It scares nobody.",
+     "next": "Give it one small rule, like the bow of the kappa."
+    },
+    {
+     "see": "If you took over a figure from a game:",
+     "means": "The maker is somebody else.",
+     "next": "Name the source, or change the figure until it is yours."
+    },
+    {
+     "see": "If the label feels like a pity:",
+     "means": "The figure could pass for real.",
+     "next": "Leave the label on: others will thank you."
+    }
+   ],
+   "safety": "Do not use a figure that people worship, such as Inari. Do not make a being out of a real person.",
+   "values": {
+    "the last bus at night": "The last bus at night.",
+    "a sound that nobody can place": "A sound that nobody can place.",
+    "a drawer full of old chargers": "A drawer full of old chargers.",
+    "things that are always there when you do not need them": "Things that are always there when you do not need them.",
+    "the school hallway in the vacation": "The school hallway in the vacation.",
+    "a door that was closed a moment ago": "A door that was closed a moment ago.",
+    "the group chat at two in the morning": "The group chat at two in the morning.",
+    "a message that disappears before you can read it": "A message that disappears before you can read it.",
+    "the hour before a thunderstorm": "The hour before a thunderstorm.",
+    "the silence of the birds": "The silence of the birds."
+   }
+  },
+  "a-sound-at-night": {
+   "title": "A sound at night",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "What was noticed:\n{h}\nWhat was told:\n{y}",
+   "say": "Write what a person could hear, see or feel, without any being. Name two possible causes, and say how you would test one of them. Write what the story gives that the cause does not. Somebody writes this:\n“{x}”\nSay what goes too far. Then compare:\n{k}",
+   "watch": [
+    {
+     "see": "If your first line already has a ghost in it:",
+     "means": "Noticing and telling are mixed.",
+     "next": "Use only words for hearing, seeing and feeling."
+    },
+    {
+     "see": "If you have one cause and are sure of it:",
+     "means": "You have not tested it.",
+     "next": "Write what would speak against it."
+    },
+    {
+     "see": "If you find the story better than the cause:",
+     "means": "You can enjoy both.",
+     "next": "Say what each is good for."
+    }
+   ],
+   "safety": "Think it through at home. Do not go to a river or out onto a road at night for it.",
+   "values": {
+    "yanari: little beings shake the house": "Yanari: little beings shake the house.",
+    "they noticed something real and gave it a name; wood that moves with the weather is one likely cause today": "They noticed something real and gave it a name. Today, wood that moves with the weather is one likely cause.",
+    "a spirit of the trees or the mountain answers": "A spirit of the trees or the mountain answers.",
+    "the cause and the story do two different jobs; the story still says how the place feels": "The cause and the story do two different jobs. The story still says how the place feels.",
+    "nurikabe: a wall that you cannot see; sweep low with a stick": "Nurikabe: a wall that you cannot see; sweep low with a stick.",
+    "it shows that people had this feeling; a tired walker who stops and does something calm may well get on again": "It shows that people had this feeling. A tired walker who stops and does something calm may well get on again.",
+    "azukiarai: go near and you will fall in": "Azukiarai: go near and you will fall in.",
+    "it may have kept children from the water; that somebody made it up for this is a guess": "It may have kept children from the water. That somebody made it up for this is a guess."
+   }
+  }
+ },
+ "lines": {
+  "kind": "What kind of yōkai does this line tell about?",
+  "kind.a": "A fox, a tanuki or a cat is behind it.",
+  "kind.t": "A tool or a household object has a spirit of its own.",
+  "kind.p": "It has a body and a home, such as a river, a mountain or a parlor.",
+  "kind.h": "Something is heard, seen or felt, and nobody is there to be seen.",
+  "kind.w1": "A kitsune has worn a human shape.",
+  "kind.w2": "The saying is about animals that change.",
+  "kind.w3": "The kettle was a disguise, not a living tool.",
+  "kind.w4": "A cat that has grown strange with age.",
+  "kind.w5": "Dogs know a fox in any shape.",
+  "kind.w6": "The animal shows through while he sleeps.",
+  "kind.w7": "Such false money is a joke of foxes and tanuki.",
+  "kind.w8": "That is the idea of tsukumogami.",
+  "kind.w9": "The sandal itself is alive.",
+  "kind.w10": "The old household goods act by themselves.",
+  "kind.w11": "The umbrella is the being.",
+  "kind.w12": "The lantern itself has come alive.",
+  "kind.w13": "They fear the spirit in the old things.",
+  "kind.w14": "The broom moves of its own will.",
+  "kind.w15": "The kappa belongs to the river.",
+  "kind.w16": "The zashiki-warashi belongs to the house and brings it luck.",
+  "kind.w17": "The tengu is at home in the mountains.",
+  "kind.w18": "The yuki-onna belongs to snow and cold.",
+  "kind.w19": "The polite kappa of the rivers.",
+  "kind.w20": "A kodama lives in the tree.",
+  "kind.w21": "The amabie said that it lived in the open sea.",
+  "kind.w22": "The nurikabe is a wall that is felt, not seen.",
+  "kind.w23": "The sound is called azukiarai.",
+  "kind.w24": "That is called yanari, house creaking.",
+  "kind.w25": "People said that a spirit was answering.",
+  "kind.w26": "People heard them in old Edo.",
+  "kind.w27": "Only lights are seen, no body.",
+  "kind.w28": "Nobody was seen; people gave the happening a name.",
+  "source": "Where does this come from?",
+  "source.c": "Somebody asked people and wrote down what they said.",
+  "source.i": "The idea or the look comes from one maker.",
+  "source.s": "Somebody asks from outside what yōkai are, or why people tell of them.",
+  "source.w1": "He wrote down what was said there.",
+  "source.w2": "From Yanagita’s collection of tales.",
+  "source.w3": "A teller, a place and somebody who writes it down.",
+  "source.w4": "Such lists come from asking people.",
+  "source.w5": "The answers are told lore.",
+  "source.w6": "A teller speaks from hearsay.",
+  "source.w7": "Versions are a mark of told tales.",
+  "source.w8": "A saying, heard and noted.",
+  "source.w9": "One maker thought them up.",
+  "source.w10": "They are his.",
+  "source.w11": "It lives in pictures, not in reports.",
+  "source.w12": "Wordplay by one person.",
+  "source.w13": "It is designed for the game.",
+  "source.w14": "Sekien’s pictures fixed the look.",
+  "source.w15": "The look is the artist’s own.",
+  "source.w16": "Made by one person for one purpose.",
+  "source.w17": "A guess about its use.",
+  "source.w18": "A rule that sorts beings.",
+  "source.w19": "His theory about their origin.",
+  "source.w20": "He looked for natural causes.",
+  "source.w21": "A reason why people name such things.",
+  "source.w22": "A natural cause for the happening.",
+  "source.w23": "One theory among several.",
+  "source.w24": "A view on how the picture changed.",
+  "kind.w29": "The shadow shows the animal.",
+  "kind.w30": "The lute itself has come alive.",
+  "kind.w31": "The yamauba is at home in the mountains.",
+  "kind.w32": "Only steps are heard, no body.",
+  "source.w25": "A teller, a place and a note.",
+  "source.w26": "It was gathered by asking.",
+  "source.w27": "One writer thought it up.",
+  "source.w28": "The look is his own joke.",
+  "source.w29": "A guess about why people tell.",
+  "source.w30": "A question from outside the tales."
+ }
+}

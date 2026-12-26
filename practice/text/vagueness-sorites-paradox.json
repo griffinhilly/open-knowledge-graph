@@ -1,0 +1,197 @@
+{
+ "title": "Vague words and the heap puzzle",
+ "intro": "You are learning about vague words, which have no sharp edge, and the old puzzle of the heap.",
+ "errors": {
+  "takes-vague-for-ambiguous": {
+   "means": "Both can make one ask back. You called a vague word ambiguous.",
+   "next": "Can you give two different explanations of the word? If not, it has one meaning without a sharp edge."
+  },
+  "takes-ambiguous-for-vague": {
+   "means": "Both can be unclear. You called an ambiguous sentence vague.",
+   "next": "Say which two things could be meant."
+  },
+  "takes-wide-for-vague": {
+   "means": "A word can cover many things, or leave you unsure, and still be precise.",
+   "next": "Could one in principle settle each case by counting or looking it up?"
+  },
+  "overlooks-the-middle": {
+   "means": "The clear cases come to mind first.",
+   "next": "Think of cases in between. Is there a last one?"
+  },
+  "mixes-the-voices": {
+   "means": "Two of the views sound alike. You gave the sentence to another one.",
+   "next": "Ask: is there a line? If so, is it hidden or does it move? If not, is there a gap or a slope?"
+  }
+ },
+ "tasks": {
+  "vague-ambiguous-or-precise": {
+   "title": "Vague, ambiguous or precise?",
+   "about": "This checks that you can tell a vague word, with no sharp edge, from an ambiguous and a precise one."
+  },
+  "whose-answer-is-this": {
+   "title": "Whose answer is this?",
+   "about": "This checks that you can see which answer to the puzzle a sentence belongs to."
+  },
+  "one-step-at-a-time": {
+   "title": "One step at a time",
+   "materials": "Get this ready: {m}. You also need paper and pencil",
+   "setup": "You want to find the edge of {w}.",
+   "say": "Start where it is quite clear and say aloud: “This is {a}.”\nNow {s} and ask again: “Is it still {a}?”\nNote where you hesitate for the first time, and where it is surely over.\nGo back from the other end. Do you switch at the same place?\nDo it again tomorrow, or let somebody else do it, and compare the places.\nWrite the chain as an argument, with its premises, or reasons:\nPremise 1: the first one is {a}.\nPremise 2: if one is {a}, so is the next.\nConclusion: the last one is {a}.\nWhich line would you strike, and what does that cost you?\nOne reason why premise 2 looks so good: {k}.",
+   "watch": [
+    {
+     "see": "If you switch at another place on the way back:",
+     "means": "This happens to many people.",
+     "next": "Ask whether one of the two places was wrong, and what would settle it."
+    },
+    {
+     "see": "If you name an exact place and stay with it:",
+     "means": "One can, and then a tiny step makes the whole difference.",
+     "next": "Say why it is there and not one step before."
+    },
+    {
+     "see": "If you think that everything is relative then:",
+     "means": "The two ends are quite clear.",
+     "next": "Show a case that nobody would dispute."
+    },
+    {
+     "see": "If you strike the conclusion:",
+     "means": "The conclusion follows from the premises.",
+     "next": "To reject it, drop a premise or change the way of drawing conclusions."
+    }
+   ],
+   "safety": "Use words for things and times, not for how people look.",
+   "values": {
+    "“a heap”": "“a heap”",
+    "40 paper clips or dry beans on a plate": "40 paper clips or dry beans on a plate",
+    "take one away each time": "take one away",
+    "“heap”": "“a heap”",
+    "one clip: too little to matter": "one clip is too little to matter",
+    "“blue”": "“blue”",
+    "two pencils, blue and green, or a drawing program: a strip of 20 fields, each a touch greener than the last": "a strip of 20 fields, each a touch greener than the last, made with a blue and a green pencil or with a drawing program",
+    "go one field on each time": "go one field on",
+    "neighbors look the same to the eye": "neighbors look the same to the eye",
+    "“a long word”": "“a long word”",
+    "a list of 15 words with 15, 14, 13 letters and so on down to 1": "a list of 15 words with 15, 14, 13 letters and so on down to 1",
+    "take the next shorter one each time": "take the next shorter word",
+    "“long”": "“long”",
+    "one letter less hardly shows": "one letter less hardly shows",
+    "“early in the morning”": "“early in the morning”",
+    "a strip with the times from 5:00 to 12:00 in steps of 10 minutes": "a strip with the times from 5:00 to 12:00 in steps of 10 minutes",
+    "go ten minutes on each time": "go ten minutes on",
+    "“early”": "“early”",
+    "ten minutes: who would argue about that?": "nobody argues about ten minutes"
+   }
+  },
+  "where-a-line-must-be": {
+   "title": "Where a line must be",
+   "materials": "paper and pencil",
+   "setup": "A rule is needed, because {r}.",
+   "say": "Which word in it is vague, with no sharp edge?\nDraw a sharp line yourself, with a number and a unit.\nCompare:\n“{l}”\nWhat does the line give? {p}.\nWhom does it treat oddly? {c}.\nWrite a second rule without a number, such as “when it disturbs others”. Who decides then?\nWhich would you choose, and for what reason? The other one has good reasons too.",
+   "watch": [
+    {
+     "see": "If you look for the one right number:",
+     "means": "Many numbers near it would do, and one has to be agreed on.",
+     "next": "Ask what would speak against one more, or one less."
+    },
+    {
+     "see": "If you want no numbers at all:",
+     "means": "Somebody then has to judge each case.",
+     "next": "Say who, and what happens if two people judge differently."
+    },
+    {
+     "see": "If you combine both:",
+     "means": "Many rules do: a number and a clause for hard cases.",
+     "next": "Write the clause."
+    },
+    {
+     "see": "If you think that the number is unfair:",
+     "means": "At the edge it is a little unfair to somebody.",
+     "next": "Ask whether a vague rule would be fairer to all."
+    }
+   ],
+   "values": {
+    "a town wants to forbid “loud music at night”": "a town wants to forbid “loud music at night”",
+    "nothing louder than 45 decibels at the window from 10 p.m. to 6 a.m.": "Nothing louder than 45 decibels at the window from 10 p.m. to 6 a.m.",
+    "one can measure it; everybody knows where they stand": "One can measure it, and everybody knows where they stand",
+    "44 decibels of drumming all night are allowed, 46 for one minute are not": "Drumming at 44 decibels all night is allowed, and 46 for one minute is not",
+    "a park wants to keep “big dogs” on the leash": "a park wants to keep “big dogs” on the leash",
+    "every dog over 40 pounds": "Every dog over 40 pounds.",
+    "a scale settles it": "A scale settles it",
+    "a wild dog of 39 pounds may run, a calm one of 41 may not": "A wild dog of 39 pounds may run, and a calm one of 41 may not",
+    "a library wants to lend free of charge to “young readers”": "a library wants to lend free of charge to “young readers”",
+    "everybody under 16": "Everybody under 16.",
+    "a birth date is enough": "A birth date is enough",
+    "one day makes the whole difference": "One day makes the whole difference",
+    "a contest is for “short stories”": "a contest is for “short stories”",
+    "up to 1,500 words": "Up to 1,500 words.",
+    "a computer counts them": "A computer counts the words",
+    "word 1,501 throws a good story out": "Word 1,501 throws a good story out"
+   }
+  }
+ },
+ "lines": {
+  "edge": "Why might one ask back here, or need one not? Tap one. Then tap the check mark.",
+  "edge.two": "Two meanings could be meant. So it is ambiguous.",
+  "edge.soft": "One meaning has no sharp edge. So it is vague.",
+  "edge.exact": "The meaning has a sharp edge. So it is precise.",
+  "edge.r1": "“Bank” can mean a place for money or a river's side. So it is ambiguous.",
+  "edge.r2": "“Duck” can be a bird or a quick move down. So it is ambiguous.",
+  "edge.r3": "“Wooden” can go with the chairs only or with both. So it is ambiguous.",
+  "edge.r4": "The chicken can be the eater or the meal. So it is ambiguous.",
+  "edge.r5": "The telescope can be his or mine. So it is ambiguous.",
+  "edge.r6": "“Pitcher” can mean a jug or a player. So it is ambiguous.",
+  "edge.r7": "The relatives can be the guests or the hosts. So it is ambiguous.",
+  "edge.r8": "“Bat” can mean an animal or a stick for a ball game. So it is ambiguous.",
+  "edge.r9": "“Letter” can mean a sign such as Q or a message. So it is ambiguous.",
+  "edge.r10": "Nobody can name the smallest “heap”. So it is vague.",
+  "edge.r11": "Nobody can name the last “hot” degree. So it is vague.",
+  "edge.r12": "Nobody can name the last house that is “near”. So it is vague.",
+  "edge.r13": "Nobody can name the first minute of “evening”. So it is vague.",
+  "edge.r14": "Nobody can name the shortest “long” wait. So it is vague.",
+  "edge.r15": "Nobody can name the smallest “crowd”. So it is vague.",
+  "edge.r16": "Nobody can name the last “blue” before green. So it is vague.",
+  "edge.r17": "Nobody can name the least slope that is “steep”. So it is vague.",
+  "edge.r18": "Nobody can name the day on which a coin turns “old”. So it is vague.",
+  "edge.r19": "A scale can settle “more than 20”. So it is precise.",
+  "edge.r20": "Counting can settle “at least three”. So it is precise.",
+  "edge.r21": "The timetable can settle it to the minute. So it is precise.",
+  "edge.r22": "A birth record can settle it, since March has sharp ends. So it is precise.",
+  "edge.r23": "Nobody knows the answer, but “even” has a sharp edge. So it is precise.",
+  "edge.r24": "Two numbers can settle it. So it is precise.",
+  "edge.r25": "One dark lamp would make it false. So it is precise.",
+  "edge.r26": "A division settles that it is false. So it is precise.",
+  "edge.r27": "Counting can settle it word by word. So it is precise.",
+  "voice": "Philosophers have given several answers to the heap puzzle, and none has won. Which one speaks here? Tap one. Then tap the check mark.",
+  "voice.hid": "A sharp line exists and cannot be known. So this is epistemicism.",
+  "voice.gap": "The word leaves the middle open. So this is indeterminacy.",
+  "voice.slope": "A claim can be more or less true. So this is degree theory.",
+  "voice.ctx": "The line moves with the situation. So this is contextualism.",
+  "voice.r1": "A line exists, and nobody can know it. So this is epistemicism.",
+  "voice.r2": "The doubt is a lack of knowledge in us. So this is epistemicism.",
+  "voice.r3": "The line is like a fact that nobody has found out. So this is epistemicism.",
+  "voice.r4": "One step is false, and it stays hidden. So this is epistemicism.",
+  "voice.r5": "Yes or no holds everywhere, though we cannot tell. So this is epistemicism.",
+  "voice.r6": "A right answer exists and is out of reach. So this is epistemicism.",
+  "voice.r7": "The gap is in the meaning, not in our knowledge. So this is indeterminacy.",
+  "voice.r8": "Neither answer holds in the middle. So this is indeterminacy.",
+  "voice.r9": "Several lines are allowed and none is fixed. So this is indeterminacy.",
+  "voice.r10": "Full knowledge would not close the gap. So this is indeterminacy.",
+  "voice.r11": "The white patch stands for a gap in the word. So this is indeterminacy.",
+  "voice.r12": "No line exists, because nothing fixed one. So this is indeterminacy.",
+  "voice.r13": "Being a heap comes in degrees. So this is degree theory.",
+  "voice.r14": "Truth sinks in small steps. So this is degree theory.",
+  "voice.r15": "Truth is a scale instead of two boxes. So this is degree theory.",
+  "voice.r16": "Small losses of truth add up. So this is degree theory.",
+  "voice.r17": "Values between yes and no are allowed. So this is degree theory.",
+  "voice.r18": "Truth has a more and a less. So this is degree theory.",
+  "voice.r19": "The place decides where the line is. So this is contextualism.",
+  "voice.r20": "The line moves during the talk. So this is contextualism.",
+  "voice.r21": "Looking at a pair moves the line away. So this is contextualism.",
+  "voice.r22": "Other company brings another standard. So this is contextualism.",
+  "voice.r23": "The standard depends on what is spoken about. So this is contextualism.",
+  "voice.r24": "The question itself shifts the line. So this is contextualism.",
+  "edge.r28": "“Crane” can mean a bird or a machine. So it is ambiguous.",
+  "edge.r29": "Nobody can name the first “cold” degree. So it is vague.",
+  "edge.r30": "Comparing the letters settles it. So it is precise."
+ }
+}

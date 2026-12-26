@@ -25,47 +25,65 @@ status: validated
 # Climate vs. Weather
 
 ## Core Idea
-Weather is what is happening in the atmosphere right now (or in the next few days) at a specific place — today's temperature, whether it is raining, how windy it is. Climate is the average pattern of weather in a place over a long period (typically 30 years or more). Weather changes from hour to hour; climate describes what you can generally expect. The saying "climate is what you expect, weather is what you get" captures the difference. Phoenix has a hot, dry climate, but it can still have a cold, rainy day — that is weather, and it does not change the climate. Understanding this distinction is essential for talking about climate change.
+Weather is what the air is doing at one place now or in the next days. Climate is the pattern of the weather there over many years, mostly 30. The pattern is more than an average. It also tells how far the weather swings and how often extremes come. A cold, rainy day in Phoenix is weather and does not change its hot, dry climate. Only a shift over many years is a change of climate.
 
 ## How It's Best Learned
-Compare daily weather data for a week (changing temperatures, some rain) with a climate graph showing monthly averages over decades (consistent patterns). Ask students: "What clothes would you pack for a week in Miami in July?" (climate thinking) vs. "Do you need an umbrella this afternoon?" (weather thinking). Track local weather daily for a month, then compare to historical climate data for the same month. The distinction between short-term variability and long-term patterns becomes clear through data.
+1. Look up the average high of this month for your town, and the span of years it comes from.
+2. Write down the high of each day for a week, from a forecast page.
+3. Draw the days as dots, and the average as a line across.
+4. Count the dots above and below. How far are they from the line?
+5. Look up the average of an older span of 30 years, and draw it as a second line.
+6. Write one sentence about the weather, one about the climate and one about the change.
+
+If you get stuck, ask of every sentence: “Which day?” or “How often?” You can do this alone or with a partner.
 
 ## Common Misconceptions
-- A cold winter day disproves global warming. A single weather event says nothing about long-term climate trends. Climate is about averages over decades, not individual days.
-- Climate never changes naturally. Climate has always changed naturally (ice ages, warm periods), but the current rate of change is unprecedented and driven by human activities.
-- Climate and weather are the same thing at different scales. They are fundamentally different concepts — weather is a state, climate is a statistical pattern.
+- “A cold day disproves warming, or a hot day proves it.” One day does neither.
+- “Climate is a long forecast.” It says how often, not which day.
+- “Climate is only an average.” Swings and extremes belong to it.
+- “Climate never changed before.” It did, by natural causes, mostly much more slowly. The warming since the late 1800s is mainly caused by people.
+- “Summer and winter are changes of climate.” They are part of it.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is an example of climate rather than weather?"
+- question: "Which sentence speaks about climate?"
   type: multiple-choice
-  options:
-    - "It is raining in Chicago right now"
-    - "Tomorrow's high temperature will be 28 degrees Celsius"
-    - "The Sahara Desert receives less than 25 cm of rain per year on average"
-    - "A thunderstorm is approaching from the west"
+  options: ["A record 41 degrees Celsius was measured in Rome on Monday.", "A storm will reach the coast before noon tomorrow.", "Snow falls here in about two winters out of ten.", "It has been raining in Chicago since six."]
   answer: 2
-  explanation: "Climate describes average conditions over long periods. The Sahara's average annual rainfall is a climate fact — it describes the typical pattern over many years. The other three options describe specific weather events or forecasts (what is happening now or in the near future at a specific time and place)."
+  explanation: "It tells what is usual over many years. One day, one storm and a few hours are weather, however strong."
 
-- question: "If someone says 'It snowed in April, so global warming must not be real,' what is wrong with their reasoning?"
+- question: "Somebody says: “It snowed in April, so the Earth is not warming.” What is wrong with it, and what would you have to look at?"
   type: short-answer
-  answer: "They are confusing weather with climate. A single snow event in April is a weather observation — a short-term event at one location. Climate change refers to long-term shifts in average temperature and weather patterns over decades across the entire globe. Individual weather events cannot confirm or disprove climate trends, just as one coin flip cannot tell you whether a coin is fair."
-  explanation: "This is one of the most common and important misconceptions about climate change. The analogy of a single coin flip versus thousands of flips captures it well — you need the long-term pattern, not individual data points. A warming climate can still produce cold days, just as a loaded coin can still land on tails sometimes."
+  answer: "One snowfall is weather at one place. For the climate you compare averages, and how often things happen, over decades and in many places."
+  explanation: "The same holds the other way: one hot day proves nothing. Like rolls of a die, single cases stay open, and the pattern shows in many."
 
-- question: "Climate is simply the average weather over a long period of time."
+- question: "Two towns with the same average temperature must have the same climate."
   type: true-false
-  answer: true
-  explanation: "Climate is indeed the statistical summary of weather — including averages, ranges, and extremes of temperature, precipitation, humidity, wind, and other atmospheric variables — typically calculated over a 30-year period. This means climate is derived from weather data, but it describes a pattern rather than a state."
+  answer: false
+  explanation: "One can be mild all year, and the other icy in winter and hot in summer. Climate is also the swing, the rain and how often extremes come."
 ```
 
 ## Explainer
-People often use "weather" and "climate" as if they mean the same thing, but they describe fundamentally different things. Getting this distinction clear is one of the most important ideas in earth science — especially when it comes to understanding climate change.
+You look out of the window to see the weather. You pack for a trip in half a year by the climate.
 
-**Weather** is what the atmosphere is doing right now, at a specific place. It includes temperature, humidity, precipitation, wind, cloud cover, and atmospheric pressure. Weather changes constantly — it can be sunny in the morning and stormy by afternoon. Weather forecasts try to predict what will happen over the next few hours to days, and they become less reliable the further out you go. Beyond about 10 days, weather becomes essentially unpredictable.
+Weather is the state of the air at one place, for hours to days. Climate is the pattern over many years, mostly 30, so that odd years even out. An average of 30 years is called a climate normal.
 
-**Climate** is the average pattern of weather in a place over a long period — typically at least 30 years. If weather is your mood on a given day, climate is your personality. You might have an unusually grumpy day (a cold snap in a warm climate), but that does not change your overall personality. Climate tells you what to **expect**: Miami is warm and humid, Phoenix is hot and dry, Seattle is mild and rainy. These descriptions hold true even though any of these cities can have days that defy the pattern.
+Climate is more than an average. Two towns with 15 degrees Celsius on average can be quite different. How much the weather swings is called variability. A rare, very strong event, such as a great heat wave, is an extreme.
 
-The distinction matters enormously for understanding **climate change**. When someone points to a cold winter day and says "Where's global warming?", they are confusing weather with climate. A cold day in January is a weather event. Climate change refers to shifts in the long-term averages — and the data clearly show that global average temperatures have risen significantly over the past century. A warming climate does not mean every day will be warmer than it used to be. It means the **average** shifts upward — hotter summers, shorter winters, more extreme events — even while individual cold days still occur.
+Worked example, with made-up numbers: is my town getting warmer?
 
-Think of it like rolling dice. If you load a die so that 6 comes up more often, you will still roll 1s and 2s sometimes. But over hundreds of rolls, the average will be noticeably higher. Climate change is like loading the weather dice — individual outcomes still vary, but the long-term pattern shifts. This is why climatologists work with data spanning decades to centuries, not individual events, and why the distinction between weather and climate is not just academic — it is essential for making sense of how our planet is changing.
+1. The average of 1901 to 1930 is 8.0 degrees Celsius.
+2. The average of 1991 to 2020 is 9.2 degrees.
+3. The difference is 1.2 degrees.
+4. Check: was the station moved, or did a city grow around it? Compare with other stations.
+5. One cool year in between changes nothing.
+6. Now you may say that the climate of this place has become warmer.
+
+A long rise or fall like this is a trend, and a shift of the whole pattern is climate change.
+
+For the whole Earth, such work has been done with thousands of stations, ships and satellites. It shows more than 1 degree Celsius of warming since the late 1800s. All of the ten warmest years from 1880 to 2025 came after 2014.
+
+Scientists tested the causes one by one. The main one is gases that people add, mostly from burning coal, oil and gas. Climates changed before too, by natural causes, but mostly over thousands of years.
+
+A forecast is right about 9 times in 10 five days ahead, and about half the time at ten days. Climate asks another question: how often? One roll of a die is open, but 6,000 rolls have a pattern, and that pattern can shift.

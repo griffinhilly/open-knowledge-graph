@@ -1,0 +1,915 @@
+{
+ "topic": "relative-clauses",
+ "learner": "self",
+ "understand": {
+  "pick": "a part with who, that or which can pick out: The students who were ill stayed home: only those",
+  "add": "or it can add: The students, who were ill, stayed home: all of them were ill",
+  "commas": "two commas (or one and the period) show that it only adds; no commas show that it picks out",
+  "test": "ask: does the reader need it to know which one is meant? For somebody with one brother: My brother, who sings; with three: My brother who sings",
+  "that": "that only picks out; who can do both",
+  "guides": "which without commas: many American school books ask for that; British and much other good writing uses both; linguists do not share the rule"
+ },
+ "can": {
+  "all": {
+   "claim": "explain",
+   "does": "says what the commas claim about the group"
+  },
+  "commas": {
+   "claim": "produce",
+   "does": "sets commas from what the reader already knows"
+  },
+  "notice": {
+   "claim": "transfer",
+   "does": "writes a rule so that nobody can read it another way"
+  },
+  "guide": {
+   "claim": "explain",
+   "does": "finds out if real writers follow a rule"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "misses-the-commas": {
+   "looks": "reads a part between commas as if it picked out",
+   "suggests": "may take commas as a pause only",
+   "next": "lift the part out: is it still said of the whole group?"
+  },
+  "adds-what-is-not-said": {
+   "looks": "reads a part without commas as if it spoke of all",
+   "suggests": "may skip the small part when reading",
+   "next": "ask: were there others, too?"
+  },
+  "commas-by-habit": {
+   "looks": "sets commas although the part picks out",
+   "suggests": "may set them where the voice stops",
+   "next": "leave the part out: does the reader still know which one?"
+  },
+  "leaves-commas-out": {
+   "looks": "sets no commas although the reader knows already who is meant",
+   "suggests": "may think that commas are decoration",
+   "next": "count: how many are there?"
+  },
+  "closes-only-one-side": {
+   "looks": "sees the wrong number of commas",
+   "suggests": "may not see where the sentence ends",
+   "next": "does the sentence go on after the part?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "all-or-only-some",
+   "can": "all",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "all",
+    "groups": {
+     "a": "of all of them",
+     "s": "it picks some out"
+    },
+    "items": [
+     {
+      "t": "The dogs, which had barked all night, were hungry.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "My cousins, who live in Peru, sing well.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The windows, which face the street, are dirty.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The players, who had trained hard, were tired.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "Her novels, which nobody bought, are good.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The bridges, which are made of wood, will be replaced.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The guests, who arrived late, missed the soup.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "His jokes, which he tells twice, make us yawn.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The islands, where nobody lives, belong to the town.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The children, whose shoes were wet, sat by the stove.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The letters, which were never opened, lay in a box.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The bakers, who get up at three, sleep at noon.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The apples, which came from our tree, were sour.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The tourists, who had no map, got lost.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The old houses, which have no heating, are cheap.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The nurses, whom everybody praised, asked for more pay.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The songs, which she wrote in one week, are sad.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The clocks, which were all wrong, amused the guests.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The swimmers, who had seen the storm, turned back.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The teachers, who wanted a shorter day, wrote to the mayor.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The new laws, which few people know, begin in May.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The goats, which had found the gate open, ate the roses.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-commas"
+      }
+     },
+     {
+      "t": "The dogs that had barked all night were hungry.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "My cousins who live in Peru sing well.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The windows that face the street are dirty.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The players who had trained hard were tired.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "Her novels that nobody bought are good.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The bridges that are made of wood will be replaced.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The guests who arrived late missed the soup.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The jokes that he tells twice make us yawn.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The islands where nobody lives belong to the town.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The children whose shoes were wet sat by the stove.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The letters that were never opened lay in a box.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "Bakers who get up at three sleep at noon.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The apples that came from our tree were sour.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "Tourists who have no map get lost.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "Old houses that have no heating are cheap.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The nurses whom everybody praised asked for more pay.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The songs that she wrote in one week are sad.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The clocks that were wrong amused the guests.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The swimmers who had seen the storm turned back.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The teachers who wanted a shorter day wrote to the mayor.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "Laws that few people know are of little use.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     },
+     {
+      "t": "The goats that had found the gate open ate the roses.",
+      "g": "s",
+      "e": {
+       "a": "adds-what-is-not-said"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-many-commas",
+   "can": "commas",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "commas",
+    "groups": {
+     "t": "two",
+     "o": "one",
+     "n": "none"
+    },
+    "items": [
+     {
+      "t": "I have one sister. My sister who lives in Rome is a nurse.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "There is only one lake here. The lake which is very deep never freezes.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "We have a single key. The key which is made of brass hangs by the door.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "Rosa is my aunt. Rosa who hates boats lives on an island.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "The town has one doctor. The doctor who is eighty still works.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "This is our only map. The map which my uncle drew has no names.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "Leo is ill. Leo who never complains went home early.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "They keep one goat. The goat which loves hats ate mine.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "Peru has a famous old city. Machu Picchu which lies in the mountains draws many visitors.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "The play has just one villain. The villain who never speaks scared everybody.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "Our street has one tree. The tree which is an oak will be cut down.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "There was only one witness. The witness who wore a red hat saw nothing.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "We own one boat. The boat which leaks stays on land.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "My mother is a cook. My mother who can make anything never uses a book.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "The band has one drummer. The drummer who is deaf in one ear plays best.",
+      "g": "t",
+      "e": {
+       "n": "leaves-commas-out",
+       "o": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "I have one sister. I wrote to my sister who lives in Rome.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "There is only one lake here. We swam in the lake which is very deep.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "We have a single key. Do not lose the key which is made of brass.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "Rosa is my aunt. We visited Rosa who lives on an island.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "The town has one doctor. We called the doctor who came at once.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "This is our only map. Look at the map which my uncle drew.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "Leo is ill. I sat next to Leo who never complains.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "They keep one goat. I fed the goat which loves hats.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "Our school is old. We are proud of our school which was built in 1902.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "The play has just one villain. She plays the villain who never speaks.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "Our street has one tree. They want to cut down the tree which is an oak.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "There was only one witness. The judge heard the witness who wore a red hat.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "We own one boat. We sold the boat which leaks.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "Grandpa is ninety. I learned chess from Grandpa who never lets me win.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "The band has one drummer. The crowd cheered the drummer who bowed twice.",
+      "g": "o",
+      "e": {
+       "n": "leaves-commas-out",
+       "t": "closes-only-one-side"
+      }
+     },
+     {
+      "t": "I have three sisters. My sister who lives in Rome is a nurse.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "There are nine lakes here. The lake that lies behind the hill never freezes.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "We have a box of keys. The key that opens the shed is made of brass.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "Two of my aunts sing. The aunt who lives on an island hates boats.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "The town has four doctors. The doctor who is eighty still works.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "We found several maps. The map that my uncle drew has no names.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "Many people were there. The people who sat in front got wet.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "They keep twenty goats. The goat that ate my hat is called Biscuit.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "We visited six schools. I liked the school that has a garden.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "The play has two villains. She plays the villain who never speaks.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "Our street has forty trees. They cut down the tree that was sick.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "There were five witnesses. The judge heard only the witness who wore a red hat.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "We own two boats. We sold the boat that leaked.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "Four neighbors play chess. I learned it from the neighbor who never lets me win.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     },
+     {
+      "t": "The band has three drummers. The crowd cheered the drummer who bowed twice.",
+      "g": "n",
+      "e": {
+       "t": "commas-by-habit",
+       "o": "commas-by-habit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-rule-with-no-way-out",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Members who pay by May get a free ticket.",
+      "a": "only those who pay by May get one",
+      "b": "Members, who pay by May, get a free ticket.",
+      "c": "all members get one, and it is said that all pay by May"
+     },
+     {
+      "l": "The rooms which have no windows will not be rented.",
+      "a": "only the rooms with no windows are closed",
+      "b": "The rooms, which have no windows, will not be rented.",
+      "c": "none of the rooms has a window, and none is rented"
+     },
+     {
+      "l": "Players who are under twelve need a signature.",
+      "a": "only the younger players need one",
+      "b": "Players, who are under twelve, need a signature.",
+      "c": "all players are under twelve, and all need one"
+     },
+     {
+      "l": "Bikes that stand by the gate will be removed.",
+      "a": "only the bikes by the gate",
+      "b": "The bikes, which stand by the gate, will be removed.",
+      "c": "all the bikes; they happen to stand by the gate"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a notice says: {l}",
+   "ask": "say who is meant: {a} | now with commas: {b} | who is meant now: {c} | play somebody who wants a ticket or wants to keep a bike: how would you argue with each version? your partner is the club | then write a rule for a club you make up that nobody can read in two ways; without a comma puzzle if you can, for example with only or all | give it to somebody who tries to find a way out",
+   "watch": [
+    {
+     "see": "both versions sound the same when read aloud",
+     "means": "the voice can show it with two small stops",
+     "next": "read the second one with the added part lower"
+    },
+    {
+     "see": "says that nobody reads commas like that",
+     "means": "in a quarrel about money people do",
+     "next": "ask what a judge would go by"
+    },
+    {
+     "see": "the new rule has another hole",
+     "means": "nearly all rules have",
+     "next": "mend it and test it again"
+    },
+    {
+     "see": "uses that with commas",
+     "means": "that only picks out, so the two signs quarrel",
+     "next": "choose: which with commas, or that without"
+    }
+   ],
+   "safety": "a made-up club; no names of real people"
+  },
+  {
+   "id": "do-writers-obey",
+   "can": "guide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "For things that are picked out, write that and never which.",
+      "w": "which without a comma before it, where that would fit too",
+      "f": "many American guides ask for it; much good writing, British above all, uses both; language experts do not find it in older good writing"
+     },
+     {
+      "r": "Whose is only for people.",
+      "w": "whose after a thing: a car whose battery was dead",
+      "f": "whose has long been used for things; of which is often clumsy"
+     },
+     {
+      "r": "Never leave that out.",
+      "w": "places where that is missing: the book I read",
+      "f": "it may go when it is not the subject: the book (that) I read; but the book that fell"
+     },
+     {
+      "r": "Who is for people, that is not.",
+      "w": "that after a person: the man that called",
+      "f": "both have been used for people for centuries; many guides prefer who"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a book of rules says: {r}",
+   "ask": "be a researcher: take two printed or online texts by good writers, if you can one American and one British | look for: {w} | read at least ten pages or five articles; note each find with its sentence and its place | how often is the rule kept, how often not? | what is known: {f} | write three sentences: what you found, in how much text, and whether you will follow the rule in a school paper",
+   "watch": [
+    {
+     "see": "finds nothing in ten pages",
+     "means": "a find of its own: write down none in ten pages",
+     "next": "take another kind of text"
+    },
+    {
+     "see": "counts what does not belong, such as that in I know that",
+     "means": "another that",
+     "next": "the word must tell about a thing named just before"
+    },
+    {
+     "see": "says: so the rule is nonsense",
+     "means": "your school may still ask for it",
+     "next": "ask who will read the text"
+    },
+    {
+     "see": "finds one break and is done",
+     "means": "one find shows that it happens, not how often",
+     "next": "count both sides"
+    }
+   ],
+   "safety": "use books, newspapers or school sites; no sign-up is needed"
+  }
+ ],
+ "left_out": {
+  "that or which without commas": "style guides differ; card, not scored",
+  "who or whom": "pronoun-case-usage",
+  "finding a thing by describing it": "dependent-clauses has the card"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_relative_clauses",
+  "https://owl.purdue.edu/owl/general_writing/punctuation/commas/extended_rules_for_commas.html"
+ ],
+ "lines": {
+  "all": "does the sentence say it of all of them, or does it pick some out?",
+  "all.a": "the part between commas is added to a group that is already clear, so it is said of all",
+  "all.s": "without commas the part tells which ones are meant; others may be different",
+  "commas": "read both sentences: how many commas does the second one need?",
+  "commas.t": "the reader knows already which one is meant; the part only adds, and the sentence goes on after it",
+  "commas.o": "the part only adds, and it stands at the end: one comma before it, then the period",
+  "commas.n": "the first sentence names several; the part tells which one, so no commas"
+ }
+}

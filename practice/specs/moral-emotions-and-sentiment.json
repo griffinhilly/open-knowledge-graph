@@ -1,0 +1,940 @@
+{
+ "topic": "moral-emotions-and-sentiment",
+ "learner": "self",
+ "understand": {
+  "about": "moral feelings are about something: guilt about what I did, shame about how I appear as a whole, indignation about a wrong by others, compassion about need, gratitude about a good turn; people do not always use guilt and shame so strictly",
+  "jobs": "a feeling can let you notice something, can get you to act, and can bend your judgment",
+  "bend": "we feel more for those close to us or like us, and for one face more than for a hundred names; so test a feeling: swap the people, ask for the facts",
+  "views": "Hume: feeling, not reason alone, tells right from wrong and moves us; in the line of Kant: thinking can show duties, and respect for them can move us; many hold a mix",
+  "people": "people feel and show feelings in very different ways; a calm face says nothing about how good somebody is",
+  "help": "shame can feel as if one slip were all of you, and it is not; if a heavy feeling stays, tell a parent, another grown-up you trust, a teacher or a school counselor; if it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night"
+ },
+ "can": {
+  "name": {
+   "claim": "explain",
+   "does": "names the feeling by what it is about"
+  },
+  "job": {
+   "claim": "explain",
+   "does": "tells what a feeling does: notice, move or bend"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "tests a feeling in a made-up scene and gives advice"
+  },
+  "sides": {
+   "claim": "produce",
+   "does": "puts both sides of a dispute about feeling and reason strongly"
+  }
+ },
+ "errors": {
+  "guilt-for-shame": {
+   "looks": "mixes up guilt and shame",
+   "suggests": "many people use the two words for the same thing",
+   "next": "ask: is it about what I did, or about what I am?"
+  },
+  "whose-act-is-it": {
+   "looks": "names a feeling about somebody else's act where it is about one's own, or the other way round",
+   "suggests": "may look at the wrong only and not at who did it",
+   "next": "ask: who did it, and who feels it?"
+  },
+  "pity-for-anger": {
+   "looks": "mixes up feeling with somebody who suffers and anger at a wrong",
+   "suggests": "the two often come together",
+   "next": "ask: does the feeling look at the person in need or at the one who did wrong?"
+  },
+  "thanks-for-something-else": {
+   "looks": "overlooks that something good was received, or sees it where nothing was",
+   "suggests": "may go by the friendly tone",
+   "next": "ask: did somebody do this person a good turn?"
+  },
+  "noticing-for-pushing": {
+   "looks": "mixes up what a feeling shows and what it makes somebody do",
+   "suggests": "a feeling often does both",
+   "next": "ask: is the text about seeing something, or about getting up and acting?"
+  },
+  "overlooks-the-tilt": {
+   "looks": "overlooks that the feeling leads the judgment off the track",
+   "suggests": "may trust every strong feeling",
+   "next": "ask: would the person judge the same with another face or another mood?"
+  },
+  "sees-a-tilt": {
+   "looks": "sees an error where the text shows none",
+   "suggests": "may think that feelings always blur",
+   "next": "name the mistake that the feeling is said to cause; is there one in the text?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-feeling-is-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "name",
+    "groups": {
+     "g": "guilt",
+     "s": "shame",
+     "i": "indignation",
+     "c": "compassion",
+     "t": "gratitude"
+    },
+    "items": [
+     {
+      "t": "“I forgot to feed his cat. I must go and tell him,” thinks Leo.",
+      "g": "g",
+      "e": {
+       "s": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Nia took the credit for a shared idea. It bothers her until she writes to the team.",
+      "g": "g",
+      "e": {
+       "s": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "The driver splashed a walker. He stops, goes back and offers a towel.",
+      "g": "g",
+      "e": {
+       "s": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "“What I said to her was unfair. I want to make up for it.”",
+      "g": "g",
+      "e": {
+       "s": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Paul was too lazy to call. Now he thinks of that one evening and picks up the phone.",
+      "g": "g",
+      "e": {
+       "s": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Ines keeps thinking of the vase that she broke and hid. She saves up for a new one.",
+      "g": "g",
+      "e": {
+       "s": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "The baker sold old bread as fresh. Tonight he plans how to pay it back.",
+      "g": "g",
+      "e": {
+       "s": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "“It was my turn to lock up, and I did not. I will pay for the lost ball.”",
+      "g": "g",
+      "e": {
+       "s": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Olaf boasted, and it came out. “Now they take me for a show-off.” He pulls his hood over his face.",
+      "g": "s",
+      "e": {
+       "g": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "After the fib came out, Vera feels small and wants the floor to open.",
+      "g": "s",
+      "e": {
+       "g": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "“Now I look like somebody who cheats.” He leaves the card game by the back door.",
+      "g": "s",
+      "e": {
+       "g": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "It is not only the broken promise. Ines feels that all of her is on show, and she hides behind a book.",
+      "g": "s",
+      "e": {
+       "g": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "His excuse was made up, and now all know it. He turns red and looks down. If only nobody could see him.",
+      "g": "s",
+      "e": {
+       "g": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "The singer only moved her lips to a recording. “What must they think of me?” She avoids every eye.",
+      "g": "s",
+      "e": {
+       "g": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Tom does not think of the cup that he broke and hid, but of how he looks to everybody. He slips away.",
+      "g": "s",
+      "e": {
+       "g": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "She copied the poem, and the class found out. She would like to be invisible until they have forgotten her.",
+      "g": "s",
+      "e": {
+       "g": "guilt-for-shame",
+       "i": "whose-act-is-it",
+       "c": "whose-act-is-it",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "The clerk makes the old man wait on purpose. Mia, next in line, is furious.",
+      "g": "i",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "c": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "“They promised the workers a break and took it away. That is an outrage!”",
+      "g": "i",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "c": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Ben reads that a company poisoned a river, and he bangs on the table.",
+      "g": "i",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "c": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Rosa was not even in the race. Still, the cheating makes her blood boil.",
+      "g": "i",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "c": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "“How dare he open her letter!” says Kai.",
+      "g": "i",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "c": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "The judge took a gift from one side. The whole town is up in arms.",
+      "g": "i",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "c": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Lin hears that the newcomer was tricked out of her pay. She writes a sharp letter to the boss.",
+      "g": "i",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "c": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "“One rule for his friends and another for us. I will not stand for it!”",
+      "g": "i",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "c": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "A woman is lost in the rain. Omar feels it with her and walks her to the station.",
+      "g": "c",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "i": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "The rival lies on the grass with a cramp. Sue forgets the score and kneels beside her.",
+      "g": "c",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "i": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "He hears the new boy cough all night and brings him tea.",
+      "g": "c",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "i": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Nobody is to blame for the flood. Ada sees the wet beds and cannot sit still.",
+      "g": "c",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "i": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "The dog limps. Kim slows down for it, and it hurts her to watch.",
+      "g": "c",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "i": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "“She must be so tired.” Jan takes the baby for an hour.",
+      "g": "c",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "i": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "The clown drops his last ball and looks sad. A girl in the first row feels for him.",
+      "g": "c",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "i": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Mr. Ito, a stranger, sits alone with bad news. Pia feels for him and moves her chair closer.",
+      "g": "c",
+      "e": {
+       "g": "whose-act-is-it",
+       "s": "whose-act-is-it",
+       "i": "pity-for-anger",
+       "t": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Years later Finn still thinks of the teacher who stayed late for him, and he writes to her.",
+      "g": "t",
+      "e": {
+       "g": "thanks-for-something-else",
+       "s": "thanks-for-something-else",
+       "i": "thanks-for-something-else",
+       "c": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "“You did not have to do that,” says Eva, warm all over.",
+      "g": "t",
+      "e": {
+       "g": "thanks-for-something-else",
+       "s": "thanks-for-something-else",
+       "i": "thanks-for-something-else",
+       "c": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "The travelers got a bed for the night. In the morning they sweep the yard without being asked.",
+      "g": "t",
+      "e": {
+       "g": "thanks-for-something-else",
+       "s": "thanks-for-something-else",
+       "i": "thanks-for-something-else",
+       "c": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Somebody mended Hugo's bike and left no name. He smiles all day and wants to do the same for another.",
+      "g": "t",
+      "e": {
+       "g": "thanks-for-something-else",
+       "s": "thanks-for-something-else",
+       "i": "thanks-for-something-else",
+       "c": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "She keeps the old coat, because a neighbor gave it to her in a hard winter.",
+      "g": "t",
+      "e": {
+       "g": "thanks-for-something-else",
+       "s": "thanks-for-something-else",
+       "i": "thanks-for-something-else",
+       "c": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "“Without your map I would still be out there. I will not forget it.”",
+      "g": "t",
+      "e": {
+       "g": "thanks-for-something-else",
+       "s": "thanks-for-something-else",
+       "i": "thanks-for-something-else",
+       "c": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "Grandmother names the friends who once lent her a piano, and her voice goes soft.",
+      "g": "t",
+      "e": {
+       "g": "thanks-for-something-else",
+       "s": "thanks-for-something-else",
+       "i": "thanks-for-something-else",
+       "c": "thanks-for-something-else"
+      }
+     },
+     {
+      "t": "The team hangs a picture of the woman who gave them the field.",
+      "g": "t",
+      "e": {
+       "g": "thanks-for-something-else",
+       "s": "thanks-for-something-else",
+       "i": "thanks-for-something-else",
+       "c": "thanks-for-something-else"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-feeling-do",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "n": "it lets the person notice something",
+     "p": "it gets the person to act",
+     "b": "it bends the judgment"
+    },
+    "items": [
+     {
+      "t": "Everybody laughs. A small sting tells Mia that the joke was at somebody's cost.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "The plan looks fine on paper. Something in Omar feels sorry, and only then he sees who was left out.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Leo has a bad feeling at dinner. Then it comes to him: he never thanked the cook.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Her unease makes Ada read the contract again. There it is: the tenants are not asked.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "It is pity that first makes him see the horse behind the fine carriage.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Nobody had said a word about it. Kim's anger made her aware that one runner always gets the worst lane.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "He feels a stab, looks up and sees that the guest has no chair.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Only when she felt ashamed for the group did Eva realize what they were doing.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Jon grows warm with thanks and becomes aware of how much work was behind the feast.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "A feeling of wrong comes first. The reason, that he had been promised a turn, comes to her a minute later.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Tia's discomfort drew her eye to the small print.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Without that pang he would have missed the quiet one in the corner.",
+      "g": "n",
+      "e": {
+       "p": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "For weeks Ben knew that he should say sorry. Tonight guilt drives him to the door.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "All knew that the rule was unfair. Rosa's anger got her to stand up and say so.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Paul had the facts about the flood for days. One photo moved him, and he sent the money.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Kai knew that he owed a letter. Thankfulness made him write it at last.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "She could list ten reasons to help. Compassion made her put on her boots.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "The guard saw the cheating each day. It was indignation that made him report it.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Lin had long known the right thing. Love for the old river got her to do it.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "He understood every argument and did nothing. Then he met the people, felt for them and joined in.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Guilt would not let Nils sleep, so he got up and mended what he knew was broken.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "The bill was clear to all. Only shame made the town pay it.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Ines had read about the shelter. Pity took her there with blankets.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "They all agreed on the plan. Ali's anger gave him the strength to carry it through.",
+      "g": "p",
+      "e": {
+       "n": "noticing-for-pushing",
+       "b": "sees-a-tilt"
+      }
+     },
+     {
+      "t": "Two are late. Sam likes the first and shrugs; he is annoyed by the second and writes him up.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     },
+     {
+      "t": "One sad face on a poster gets a thousand gifts. A list of a hundred names gets three.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     },
+     {
+      "t": "Vera is in a bad mood and calls a small slip a crime.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     },
+     {
+      "t": "He feels guilty about the rain on the day of the party, as if it were his doing.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     },
+     {
+      "t": "The jury is angry about the deed and blames the first man they see.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     },
+     {
+      "t": "Bo pities the runner from his own town and does not see the other one, who fell harder.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     },
+     {
+      "t": "She is so thankful to the shop owner that she overlooks his false scales.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     },
+     {
+      "t": "Because the story is told with tears, Max believes it without a check.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     },
+     {
+      "t": "Fear of the strange clothes makes Olaf think that the visitor is up to something.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     },
+     {
+      "t": "He is disgusted by the smell of the soup and decides that the cook must be a bad person.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     },
+     {
+      "t": "Out of love for her team Ida calls the same push a foul in one case and luck in the other.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     },
+     {
+      "t": "Gus was cheated once by a man with a beard. Now he distrusts every beard.",
+      "g": "b",
+      "e": {
+       "n": "overlooks-the-tilt",
+       "p": "overlooks-the-tilt"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-the-pang-to-the-reason",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "Mia is angry: her brother was allowed to choose the movie again.",
+      "q": "how often did each choose? was there an agreement? would she be angry if she had chosen three times?"
+     },
+     {
+      "f": "Leo feels guilty: he won, and his friend cried.",
+      "q": "did he do anything wrong? was the game fair? feeling with a friend is not the same as having wronged him"
+     },
+     {
+      "f": "Ana feels sorry for the dog in the ad and wants to send all her savings.",
+      "q": "who runs the ad? where does the money go? are there others in need who have no photo?"
+     },
+     {
+      "f": "Omar feels uneasy about the plan, and he cannot say why.",
+      "q": "who is not mentioned? who pays? what was promised? whom would he not like to tell about it?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up scene: {f}",
+   "ask": "name the feeling and what it is about | write what it may have noticed | write how it could be wrong here | some questions that test it: {q} | now give the best advice: act on it, wait, find something out, or let it go; say why | then test your advice: change the person or swap the sides; does it stay the same?",
+   "watch": [
+    {
+     "see": "you trust the feeling at once",
+     "means": "it may be right; you have not tested it yet",
+     "next": "swap the two people and ask again"
+    },
+    {
+     "see": "you throw the feeling out because it is only a feeling",
+     "means": "it may have seen what a list leaves out",
+     "next": "ask: what was it pointing at?"
+    },
+    {
+     "see": "two feelings pull apart",
+     "means": "that is common and no mistake",
+     "next": "say what each one looks at"
+    },
+    {
+     "see": "you would rather take a scene of your own",
+     "means": "you may; you need not tell anybody about it",
+     "next": "made-up scenes teach the same"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "head-and-heart-each-speak",
+   "can": "sides",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "whether feeling or reason tells us what is wrong",
+      "h": "Hume: reason tells what is so and what follows, but it does not move us; that a thing is wrong we feel; we correct the feeling by looking from a common point of view",
+      "r": "in the line of Kant: feelings come and go; that nobody may be used as a mere tool can be seen by thinking; respect for this can move us too"
+     },
+     {
+      "c": "whether care should be the same for all",
+      "h": "Mencius: feeling for others grows from the start we all have, and it rightly begins with those close to us",
+      "r": "the Mohists: everybody's need counts alike; whoever cares only for their own lets the strong rob the weak"
+     },
+     {
+      "c": "whether anger at a wrong is good",
+      "h": "anger shows that a wrong matters to us, and it gives courage to speak",
+      "r": "many Buddhists and Stoics: anger clouds the eye and wants to hurt; one can stop a wrong with a calm mind"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a real dispute: {c}",
+   "ask": "one side: {h} | other side: {r} | tell each side again in your own words, as strong as you can | find one everyday case that speaks for the first side and one for the second | is there a middle way? write it in two sentences | with a partner: draw lots for the side that you defend",
+   "watch": [
+    {
+     "see": "one side gets only one weak sentence",
+     "means": "you may already lean the other way",
+     "next": "ask what a clever holder of that side would add"
+    },
+    {
+     "see": "your middle way says that both are right",
+     "means": "about what exactly?",
+     "next": "say which job feeling does and which job thinking does"
+    },
+    {
+     "see": "you say that a person who shows little feeling cannot be good",
+     "means": "people feel and show it in very different ways",
+     "next": "look at what the person does and cares about, not at the face"
+    },
+    {
+     "see": "your case works for both sides",
+     "means": "then it is a rich case",
+     "next": "say what each side sees in it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the reader's own guilt or shame": "nobody is asked to tell; all scenes are made up",
+  "whether feeling or reason comes first": "argued, never scored",
+  "brain damage as proof": "a study of six patients; too thin and too easily hurtful to carry the page",
+  "help with heavy feelings": "the feelings topics carry it"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/hume-moral/",
+  "https://en.wikipedia.org/wiki/Moral_emotions",
+  "https://pubmed.ncbi.nlm.nih.gov/16953797/ (summary only)",
+  "https://pubmed.ncbi.nlm.nih.gov/17377536/ (summary only)",
+  "https://plato.stanford.edu/entries/ethics-chinese/",
+  "https://plato.stanford.edu/entries/seneca/",
+  "https://plato.stanford.edu/entries/ethics-indian-buddhism/",
+  "https://plato.stanford.edu/entries/kant-moral/"
+ ],
+ "lines": {
+  "name": "which feeling does the text describe?",
+  "name.g": "the person looks at a thing that they did or failed to do, and wants to put it right",
+  "name.s": "the person looks at how they appear as a whole and would like to be out of sight; it feels as if one act were all of them, and it is not",
+  "name.i": "the person is angry about a wrong that somebody else did",
+  "name.c": "the person is moved by the need or pain of another and wants to ease it",
+  "name.t": "somebody did the person a good turn, and the person sees it as a gift",
+  "job": "what does the feeling do in this text?",
+  "job.n": "through the feeling the person becomes aware of something that others pass by",
+  "job.p": "the person knew it already; the feeling turns knowing into doing",
+  "job.b": "the feeling makes the person treat like cases differently, see blame where there is none, or believe or overlook something without good reason"
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "title": "The Eddas: how the Norse world is made",
+ "intro": "You are learning what two books from Iceland tell about the world, from its making to its end and after. Some people honor the old gods again today.",
+ "errors": {
+  "thinks-it-is-in-the-text": {
+   "means": "You may know it well from films or books.",
+   "next": "Ask where the lesson gives it as told in an Edda."
+  },
+  "thinks-it-is-added": {
+   "means": "It may sound too strange to be old.",
+   "next": "Look at the lesson: the old texts are strange."
+  },
+  "thinks-the-text-denies-it": {
+   "means": "Not told is not the same as told otherwise.",
+   "next": "Name the line that speaks against it."
+  },
+  "starts-at-the-end": {
+   "means": "You may be reading the question from last to first.",
+   "next": "Say which step could not happen without the other two."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the parts but not the link between them.",
+   "next": "Ask of each pair which one makes the other possible."
+  }
+ },
+ "tasks": {
+  "build-the-world": {
+   "title": "Build the world",
+   "about": "This checks that you know the order in which the Eddas tell things, and how the books reached us."
+  },
+  "text-or-addition": {
+   "title": "Text or addition?",
+   "about": "This checks that you can tell what the Eddas say from what was added later."
+  },
+  "draw-the-tree": {
+   "title": "Draw the tree",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The text, in short:\n{t}",
+   "say": "Draw what is told, and nothing else. Write the names beside it. Put a question mark where you had to choose: left or right, above or below. Then answer this question:\n{q}\nLook up one drawing of the “nine worlds” and mark in it what your text does not have.",
+   "watch": [
+    {
+     "see": "If you want to draw nine worlds:",
+     "means": "You know a modern picture.",
+     "next": "Write “nine are named, not listed” at the edge."
+    },
+    {
+     "see": "If your drawing has many question marks:",
+     "means": "You have read well.",
+     "next": "Leave them in."
+    },
+    {
+     "see": "If you say that the text is wrong because it cannot be drawn:",
+     "means": "You are looking for a map.",
+     "next": "Say what the picture shows about how things hang together."
+    }
+   ],
+   "values": {
+    "where do the people live in your drawing, and does the text say so?": "Where do the people live in your drawing, and does the text say so?",
+    "who harms the tree, and who looks after it?": "Who harms the tree, and who looks after it?",
+    "the Poetic Edda: from Ymir’s flesh the earth was made, from his blood the sea, the hills from his bones, the trees from his hair, the sky from his skull, and from his brain the clouds.": "The Poetic Edda: from Ymir’s flesh the earth was made, from his blood the sea, the hills from his bones, the trees from his hair, the sky from his skull, and from his brain the clouds.",
+    "which part of our world has no part of the body here?": "Which part of our world has no part of the body here?"
+   }
+  },
+  "film-check": {
+   "title": "Film check",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The claim:\n{c}",
+   "say": "Say what kind of claim it is: about the text, about its age or about a figure. Write where you would look: the book by Snorri, the poems, or a page about the manuscripts. Check it in the Explainer or in a translation. Then compare:\n{k}\nWrite a better sentence of 25 words at most. Say whether the change is a mistake or the free choice of an artist.",
+   "watch": [
+    {
+     "see": "If you scold the film:",
+     "means": "You treat it as a report.",
+     "next": "Ask what the change is good for."
+    },
+    {
+     "see": "If you wrote “The Vikings believed”:",
+     "means": "A book of the 13th century is speaking for all of them.",
+     "next": "Write “Snorri tells” or “The poem says”."
+    },
+    {
+     "see": "If you are not sure:",
+     "means": "You know the edge of your knowledge.",
+     "next": "Write what you would have to look up."
+    }
+   ],
+   "values": {
+    "they speak of nine worlds and never give the full list; the lists of today are put together from several places": "The Eddas speak of nine worlds and never give the full list. The lists of today are put together from several places.",
+    "in the poem the earth rises again, green, and two people live on": "In the poem the earth rises again, green, and two people live on.",
+    "in the Eddas he is the son of a giant and has mixed blood with Odin, like a sworn brother; the adoption is from comics": "In the Eddas Loki is the son of a giant and has mixed blood with Odin, like a sworn brother. The adoption is from comics.",
+    "they were written down in Iceland in the 13th century, after the Viking Age, by Christians; the poems may be older": "The Eddas were written down in Iceland in the 13th century, after the Viking Age, by Christians. The poems may be older."
+   }
+  }
+ },
+ "lines": {
+  "order1": "Think of the time before the earth. In which order does it happen?",
+  "order1.why": "Cold and heat must meet before anything can live, and Ymir must live before he can fall.",
+  "order2": "Think of the making of the world. In which order does it happen?",
+  "order2.why": "The brothers need Ymir’s body as their stuff, and people come when there is a place for them.",
+  "order3": "Think of the builder’s wall. In which order does it happen?",
+  "order3.why": "The horse makes the work too fast, and so it has to be lured away.",
+  "order4": "Think of the end and what comes after. In which order does it happen?",
+  "order4.why": "The new earth can rise only after the old one has sunk.",
+  "order5": "Think of how the stories came to us. In which order does it happen?",
+  "order5.why": "Telling comes before writing, and translation needs a manuscript.",
+  "source": "How does this statement stand to the Eddas, as the lesson gives them?",
+  "source.y": "It is in the poems or in the book by Snorri.",
+  "source.g": "It comes from scholars, artists or films; the Eddas neither say nor deny it.",
+  "source.x": "A passage speaks against it.",
+  "source.w1": "Ymir’s skull, in both Eddas.",
+  "source.w2": "Ratatosk runs between the eagle and Nidhogg.",
+  "source.w3": "Snorri tells this of Audhumla and Búri.",
+  "source.w4": "Mimir’s well.",
+  "source.w5": "Ask and Embla.",
+  "source.w6": "Many of them fall at Ragnarök.",
+  "source.w7": "The seeress sees it in the first poem of the Poetic Edda.",
+  "source.w8": "The tree suffers, says the poem.",
+  "source.w9": "Líf and Lífthrasir, in a poem of the Poetic Edda.",
+  "source.w10": "So says an old verse.",
+  "source.w11": "A guess about reasons; the texts give none.",
+  "source.w12": "Modern drawings do this; the Eddas give no such plan.",
+  "source.w13": "Some scholars think so; it cannot be proven.",
+  "source.w14": "An idea of today’s writers.",
+  "source.w15": "The cape is a costume maker’s idea; the Eddas do not mention one.",
+  "source.w16": "Possible, but nobody wrote it down.",
+  "source.w17": "A reading by later people.",
+  "source.w18": "Some writers link the ash to a holy tree in Uppsala; the Eddas do not.",
+  "source.w19": "A guess by later readers; the Eddas speak only of a tree.",
+  "source.w20": "An idea of scholars; the text only names the stags.",
+  "source.w21": "They fall at Ragnarök.",
+  "source.w22": "There was a gap between cold and fire.",
+  "source.w23": "Three brothers made it out of Ymir’s body.",
+  "source.w24": "A new earth rises, and some gods meet again.",
+  "source.w25": "They were made from two trees.",
+  "source.w26": "It has three roots that reach into different worlds.",
+  "source.w27": "The texts call it an ash.",
+  "source.w28": "From Ymir’s blood, say the texts.",
+  "source.w29": "The squirrel carries insults between them.",
+  "source.w30": "In his preface he explains them as men of old who were taken for gods."
+ }
+}

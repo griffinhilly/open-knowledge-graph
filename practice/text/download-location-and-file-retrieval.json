@@ -1,0 +1,197 @@
+{
+ "title": "Finding your downloads",
+ "intro": "You are learning where downloaded files go and how to find them again.",
+ "errors": {
+  "forgets-the-other-place": {
+   "means": "You may be looking only in Downloads.",
+   "next": "Ask which program fetched the file."
+  },
+  "gives-up-too-early": {
+   "means": "You may be taking the file for lost.",
+   "next": "Ask which step you have not tried yet."
+  },
+  "looks-where-nothing-is": {
+   "means": "You may be searching for a file that was never saved.",
+   "next": "Ask whether you saw a word such as done or saved."
+  },
+  "downloads-again-at-once": {
+   "means": "You may be fetching it again instead of looking.",
+   "next": "First sort the folder by date."
+  },
+  "takes-the-list-for-the-folder": {
+   "means": "You may be taking the browser’s list for the file itself.",
+   "next": "Ask what the list says after a file has been moved."
+  }
+ },
+ "tasks": {
+  "is-there-a-file": {
+   "title": "Is there a file?",
+   "about": "This checks that you can say where a fetched thing is, or whether it was saved."
+  },
+  "next-step-in-the-search": {
+   "title": "The next step in the search",
+   "about": "This checks that you can choose a sensible next step to find a file."
+  },
+  "the-search-party": {
+   "title": "The search party",
+   "materials": "paper, a pencil",
+   "setup": "Lost:\n{l}",
+   "say": "Write a missing notice: name, kind, day, how it came, program, device and last sighting. Write three search steps, likeliest first. Ideas:\n{c}\nA partner can follow only your notice and say where they get stuck. Alone, test each step against the notice. Which line helps most? What would you do on finding it, so no notice is needed again?",
+   "watch": [
+    {
+     "see": "If you write only “a PDF from Monday”:",
+     "means": "There may be thirty of those.",
+     "next": "Add how it came, and with which program."
+    },
+    {
+     "see": "If your first step is to download it again:",
+     "means": "That can do for a public form, never for your notes.",
+     "next": "Ask what the new copy would lack."
+    },
+    {
+     "see": "If your plan has ten steps:",
+     "means": "That is too many when you are in a hurry.",
+     "next": "Pick the three that would find most files."
+    },
+    {
+     "see": "If you blame the computer:",
+     "means": "Files stay where they were put.",
+     "next": "Ask who could have moved it, yourself included."
+    }
+   ],
+   "values": {
+    "a bus ticket, fetched on Monday with the browser on a shared laptop; the list says “moved or deleted”": "A bus ticket, fetched on Monday with the browser on a shared laptop. The list says “moved or deleted.”",
+    "ask who used the laptop since Monday; search for the ending .pdf and the date Monday; look into the trash": "Ask who used the laptop since Monday. Search for .pdf files from Monday. Look in the trash.",
+    "a sheet of music, opened from an email on a phone, two notes written in": "A sheet of music, opened from an email on a phone, with two notes written in.",
+    "was it saved at all? recent files of the app; the email still has the version without the notes": "Was it saved at all? Look at the app’s recent files. The email still has the sheet without notes.",
+    "a school form called form.pdf, one of eleven files called form (1) to form (10)": "A school form, form.pdf, among eleven files with names like form (1) to form (10).",
+    "sort by date; open those of that day; then rename it": "Sort by date. Open the files from that day. Then rename the right one.",
+    "a recording for a talk, saved “somewhere on the desktop or online”": "A recording for a talk, saved “somewhere on the desktop or online.”",
+    "two places to look, one after the other; search by the ending .mp3 and by size": "Look in both places, one after the other. Search by .mp3 and by size."
+   }
+  },
+  "list-and-folder": {
+   "title": "List and folder",
+   "materials": "a sheet of paper, a box or an envelope, six slips of paper",
+   "setup": "The sheet is the browser’s list. The box is the folder Downloads.\nPut slips marked map, song and form in the box. Write each name on the sheet.\nStep: {s}",
+   "say": "First say what sheet and box will show. Do the step, then compare:\n{r}\nWhen do the two agree? Find three things that make them differ. Finish: “The list tells me what ..., the folder shows me what ...” On a shared computer, what happens if you only clear the list?",
+   "watch": [
+    {
+     "see": "If you change sheet and box at each step:",
+     "means": "You keep them in step by hand, and a browser does not.",
+     "next": "Treat the sheet and the box separately."
+    },
+    {
+     "see": "If you say that the list is useless:",
+     "means": "It is the quickest way for the last hour.",
+     "next": "Name a time when it beats the folder."
+    },
+    {
+     "see": "If you say a browser could keep them in step:",
+     "means": "Some browsers show “deleted” beside a name.",
+     "next": "Ask what the browser would need to know."
+    },
+    {
+     "see": "If you think of the trash:",
+     "means": "That is a third place a file can be.",
+     "next": "Add it as a second box."
+    }
+   ],
+   "values": {
+    "clear the whole list": "Clear the whole list.",
+    "the paper is empty; the box is as full as before": "The sheet is empty. The box is as full as before.",
+    "move map out of the box into another room": "Move the map slip out of the box into another room.",
+    "the paper still says map; whoever trusts it looks into the box in vain": "The sheet still says map. Whoever trusts it looks in the box in vain.",
+    "throw song out of the box": "Throw the song slip out of the box.",
+    "the paper still says song; the list does not know": "The sheet still says song. The list does not know.",
+    "fetch map a second time": "Fetch the map a second time.",
+    "the paper has a new line; the box holds map and map (1)": "The sheet has a new line. The box holds map and map (1)."
+   }
+  }
+ },
+ "lines": {
+  "state": "You want to open it tomorrow without internet. Where do you begin? Tap one. Then tap the check mark.",
+  "state.d": "A browser saved it, and nobody chose another place.",
+  "state.o": "Somebody or some app put it somewhere else.",
+  "state.n": "It was only shown, or it did not arrive.",
+  "state.w2": "You chose the folder School yourself.",
+  "state.w3": "The page was shown, not saved.",
+  "state.w4": "The word “done” means that it arrived.",
+  "state.w5": "Once moved, it is no longer in its first place.",
+  "state.w6": "A failed download leaves nothing you can use.",
+  "state.w7": "Many chat apps save pictures into the photos.",
+  "state.w8": "A new browser starts out by saving to Downloads.",
+  "state.w9": "The setting decides for everyone who uses this browser.",
+  "state.w10": "Opening a file does not always save it.",
+  "state.w11": "It has a second name but the same place.",
+  "state.w12": "It is inside the app, so the folder does not show it.",
+  "state.w13": "The browser is still waiting for your answer.",
+  "state.w14": "Whoever runs the device sets the place.",
+  "state.w15": "A restart does not touch saved files.",
+  "state.w16": "Camera pictures go into the photos, not into Downloads.",
+  "state.w17": "The film was only streamed, which means played without saving.",
+  "state.w18": "Only the list is empty, and the files are still there.",
+  "state.w19": "A link is only an address.",
+  "state.w20": "It lies online, so fetch it before you go offline.",
+  "state.w21": "Your friend has the file, and you do not.",
+  "state.w22": "Closing the page takes nothing away.",
+  "state.w23": "The trash is a place too, so take it back before emptying.",
+  "state.w24": "The file has only been promised so far.",
+  "trail.i1": "What is the fastest way? Tap one. Then tap the check mark.",
+  "trail.i1.why": "The list has the newest on top and can often show the folder.",
+  "trail.i2": "What helps? Tap one. Then tap the check mark.",
+  "trail.i2.why": "Sorting by date puts today’s files together at one end.",
+  "trail.i3": "What helps? Tap one. Then tap the check mark.",
+  "trail.i3.why": "You know a word of the name, so use it.",
+  "trail.i4": "What does that tell you? Tap one. Then tap the check mark.",
+  "trail.i4.why": "The list remembers the old place, so now search by name.",
+  "trail.i5": "What happens to the file? Tap one. Then tap the check mark.",
+  "trail.i5.why": "The list and the folder are two different things.",
+  "trail.i6": "Where can you see all files saved on the phone? Tap one. Then tap the check mark.",
+  "trail.i6.why": "Chrome’s help page names its Downloads menu and the app Files.",
+  "trail.i7": "Why is it not found? Tap one. Then tap the check mark.",
+  "trail.i7.why": "Files often keep the website’s name for them, so sort by date.",
+  "trail.i8": "How do you find the ticket? Tap one. Then tap the check mark.",
+  "trail.i8.why": "The date narrows it down, and then you give it its own name.",
+  "trail.i9": "What saves you the search next time? Tap one. Then tap the check mark.",
+  "trail.i9.why": "Do it now, while you still know what it is.",
+  "trail.i10": "What tells them apart most surely? Tap one. Then tap the check mark.",
+  "trail.i10.why": "You must not delete what may be Jan’s.",
+  "trail.i11": "How do you check before you leave? Tap one. Then tap the check mark.",
+  "trail.i11.why": "Only opening it without internet shows that the file is really there.",
+  "trail.i12": "What does it cost, and what does it give? Tap one. Then tap the check mark.",
+  "trail.i12.why": "You must still choose a good place each time.",
+  "trail.i13": "What have you gained? Tap one. Then tap the check mark.",
+  "trail.i13.why": "The question only helps if you really answer it.",
+  "trail.i14": "What does Chrome’s ending tell you? Tap one. Then tap the check mark.",
+  "trail.i14.why": "The ending goes away when the download is done.",
+  "trail.i15": "Can you open the file? Tap one. Then tap the check mark.",
+  "trail.i15.why": "The browser or a guard program is still looking at it.",
+  "trail.i16": "What do you do now? Tap one. Then tap the check mark.",
+  "trail.i16.why": "There was no room, so it could not be saved.",
+  "trail.i17": "Whose decision is it to delete them? Tap one. Then tap the check mark.",
+  "trail.i17.why": "Installers are usually not needed afterwards, but ask the owner first.",
+  "trail.i18": "Which file has the change? Tap one. Then tap the check mark.",
+  "trail.i18.why": "You have a copy of your own.",
+  "trail.i19": "Where might it be? Tap one. Then tap the check mark.",
+  "trail.i19.why": "Check the program’s recent files, and next time save to a place first.",
+  "trail.i20": "What else do you get from this list? Tap one. Then tap the check mark.",
+  "trail.i20.why": "Point at the name and look for the path to its folder.",
+  "trail.i21": "What does it show? Tap one. Then tap the check mark.",
+  "trail.i21.why": "That is good for finding, but use a folder for keeping.",
+  "trail.i22": "Where do you look next? Tap one. Then tap the check mark.",
+  "trail.i22.why": "Phones often put saved pictures into the photos.",
+  "trail.i23": "What do you see? Tap one. Then tap the check mark.",
+  "trail.i23.why": "Each browser keeps its own list, though the folder is often the same.",
+  "trail.i24": "Where is the file? Tap one. Then tap the check mark.",
+  "trail.i24.why": "Chrome forgets the list and keeps the file. Firefox asks whether to keep it, so look.",
+  "trail.i25": "What do you still do? Tap one. Then tap the check mark.",
+  "trail.i25.why": "The next person sees the same folder, so ask staff if you cannot.",
+  "state.x1": "“Complete” means that the file has arrived in the usual folder.",
+  "state.x2": "Printing takes nothing out of the folder.",
+  "state.x3": "The browser decides the place, not the person who pressed the button.",
+  "state.x4": "“Save as” put your version where you told it to.",
+  "state.x5": "A bookmark keeps the address, not the page.",
+  "state.x6": "Nothing has arrived yet, so there is nothing to open."
+ }
+}

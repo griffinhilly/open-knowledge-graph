@@ -1,0 +1,151 @@
+{
+ "title": "The nervous system",
+ "intro": "You are learning how signals get in and out of your body, and what runs without your will.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say the reason for each one aloud."
+  },
+  "mixes-in-and-out": {
+   "means": "You may have looked at the body part and not at the direction.",
+   "next": "Ask whether the brain learns something or a part does something."
+  },
+  "gives-it-to-the-brain": {
+   "means": "The brain is part of both ways, so work inside it can look like a signal on its way.",
+   "next": "Ask whether anything is on its way here, or something is compared."
+  },
+  "takes-reflex-for-will": {
+   "means": "A reflex and a decided movement can look the same.",
+   "next": "Ask whether you could leave it undone if you wanted."
+  },
+  "takes-steady-for-reflex": {
+   "means": "Steady steering and a quick answer both happen without your will.",
+   "next": "Ask whether it goes on all the time or answers one event."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps are in the wrong order. You may know the parts but not the path yet.",
+   "next": "Follow one signal with a finger from the start."
+  },
+  "starts-at-the-end": {
+   "means": "The line begins at the end. The question may have been read the other way round.",
+   "next": "Ask what happens first in the world outside."
+  }
+ },
+ "tasks": {
+  "in-out-or-between": {
+   "title": "In, out or between?",
+   "about": "This checks that you can tell which way a signal runs."
+  },
+  "will-reflex-or-steady": {
+   "title": "Will, reflex or steady?",
+   "about": "This checks that you can tell a decided movement, a reflex and steady steering apart."
+  },
+  "one-signal-from-start-to-end": {
+   "title": "From start to end",
+   "about": "This checks that you can put the steps of a response in order."
+  },
+  "how-long-does-it-take": {
+   "title": "How long does it take?",
+   "materials": "paper and pencil; with a partner, a light 30 cm ruler",
+   "setup": "One holds the ruler upright, the other holds thumb and finger open at 0. It drops without warning, and the catcher grabs it.\nMade-up results:\n{d}\nTable:\n5 cm = 0.10 second, 10 cm = 0.14, 15 cm = 0.17, 20 cm = 0.20, 25 cm = 0.23, 30 cm = 0.25",
+   "say": "Find the mean, then check:\nmean {m}, time about {t}\nA signal at 100 meters per second needs about 0.01 second for one meter. Where does most of the time go? Mostly into the work of eye, brain and muscle.\nThen:\n{q}",
+   "watch": [
+    {
+     "see": "If you see that the way takes only a small part of the time:",
+     "means": "You calculated instead of guessing.",
+     "next": "Work out how long a slow pain fiber needs from toe to spine, at 1 meter per second: about one second."
+    },
+    {
+     "see": "If you say “slow catchers have slow nerves”:",
+     "means": "Attention, practice, sleep and the size of the hand play a part.",
+     "next": "Find two reasons in the made-up numbers."
+    },
+    {
+     "see": "If you find that a guess can beat the time:",
+     "means": "Whoever guesses does not react.",
+     "next": "Find a rule that catches guessers."
+    },
+    {
+     "see": "If you or your partner cannot hold or catch a ruler:",
+     "means": "The thinking is the same.",
+     "next": "Use the made-up numbers only, since that is the full task."
+    }
+   ],
+   "safety": "Use a light ruler, nothing sharp or heavy. Do not rank people, since the numbers say little about anybody.",
+   "values": {
+    "10, 14, 11, 13 and 12 cm": "10, 14, 11, 13 and 12 cm",
+    "20, 24, 18, 22 and 21 cm": "20, 24, 18, 22 and 21 cm",
+    "16, 5, 17, 15 and 17 cm": "16, 5, 17, 15 and 17 cm",
+    "15, 16, 14, 17 and 13 cm": "15, 16, 14, 17 and 13 cm",
+    "the catcher was talking to somebody meanwhile; what took longer, the nerves or the brain?": "“The catcher was talking to somebody meanwhile. What took longer, the nerves or the brain?”",
+    "what may have happened with the 5?": "“What may have happened with the 5?”",
+    "the ruler was dropped after: three, two, one, now! what does the test show then?": "“The ruler was dropped after ‘three, two, one, now!’ What does the test show then?”",
+    "why is the fifth try no better than the first?": "“Why is the fifth try no better than the first?”"
+   }
+  },
+  "where-is-the-break": {
+   "title": "Where is the break?",
+   "materials": "paper and pencil",
+   "setup": "An invented case:\n{c}",
+   "say": "Draw a simple body outline: brain, spinal cord, one nerve in and one nerve out. Where could the break be? Put a cross. Say what must still work, and how you know. One answer:\n{a}\nThen predict: would this person’s knee still jump after a tap? What would you need to know?",
+   "watch": [
+    {
+     "see": "If you used what still works to find the break:",
+     "means": "That is how doctors think too.",
+     "next": "Invent a case for a partner."
+    },
+    {
+     "see": "If you put the cross into the finger because it is numb:",
+     "means": "The place of the trouble and the place of the break can lie apart.",
+     "next": "Follow the nerve up to the spine."
+    },
+    {
+     "see": "If you think that a person with a break is ill in all of the body:",
+     "means": "The rest works on, and many people live a full life with a wheelchair, a cane or without feeling in a part.",
+     "next": "Name three things that the break does not touch."
+    },
+    {
+     "see": "If you have numbness, weakness or a hurt back yourself:",
+     "means": "That is for a doctor, not for a card.",
+     "next": "Call 911 for sudden weakness, sudden numbness, sudden trouble with speaking, or an injured neck or back. After a fall or a crash nobody lifts, bends or turns the person or the head, and nobody lets them get up or walk. For anything else, tell a grown-up and ask a doctor."
+    }
+   ],
+   "safety": "The cases are invented. Do not test anybody’s body.",
+   "values": {
+    "a person moves the hand well but feels nothing in two fingertips": "A person moves the hand well but feels nothing in two fingertips.",
+    "a person feels a touch on the foot but cannot lift the foot": "A person feels a touch on the foot but cannot lift the foot.",
+    "after an accident a person neither feels nor moves the legs; the arms work": "After an accident a person neither feels nor moves the legs. The arms work.",
+    "a person sees letters clearly but can no longer read them after a stroke": "After a stroke a person sees letters clearly but can no longer read them.",
+    "on the way in, from those fingertips; the way out works": "The break is on the way in, from those fingertips. The way out works.",
+    "on the way out to the foot; the way in works": "The break is on the way out to the foot. The way in works.",
+    "in the spinal cord, below the place where the nerves for the arms leave it": "The break is in the spinal cord, below the place where the nerves for the arms leave it.",
+    "in the work in between: the eye and its nerve are fine": "The break is in the work in between. The eye and its nerve are fine."
+   }
+  }
+ },
+ "lines": {
+  "way": "What kind of signal or work is this? Tap one. Then tap the check mark.",
+  "way.i": "The brain or the spinal cord learns something.",
+  "way.w1": "The brain or the spinal cord learns something. The knee has sensors of its own.",
+  "way.o": "A muscle or a gland is told to do something.",
+  "way.w2": "A muscle or a gland is told to do something. Glands get orders just as muscles do.",
+  "way.w3": "A muscle or a gland is told to do something. Sweat glands get orders just as muscles do.",
+  "way.b": "Signals are compared, stored or planned, and nothing is told to a muscle yet.",
+  "will": "How does the nervous system run this? Tap one. Then tap the check mark.",
+  "will.w": "You can leave it undone.",
+  "will.w1": "You can leave it undone. Breathing runs by itself, but here you take over for a moment.",
+  "will.w2": "You can leave it undone. These are the same muscles as in a blink, but you decide.",
+  "will.r": "One event sets it off, and it comes before you have decided.",
+  "will.s": "It goes on day and night, awake or asleep.",
+  "chainBall": "A ball comes flying and you catch it. Put these steps in order. Tap them in order. Then tap the check mark.",
+  "chainBall.why": "The picture goes in, the brain works out where the ball will be, and the order goes out to the hand.",
+  "chainThorn": "Your finger touches a thorn. Put these steps in order. Tap them in order. Then tap the check mark.",
+  "chainThorn.why": "The spinal cord answers at once, and the signal for pain reaches the brain after the order reaches the arm.",
+  "chainName": "Somebody calls your name and you turn round. Put these steps in order. Tap them in order. Then tap the check mark.",
+  "chainName.why": "Sound becomes a nerve signal in the inner ear, and only the brain knows that it is your name.",
+  "chainText": "You read a word aloud. Put these steps in order. Tap them in order. Then tap the check mark.",
+  "chainText.why": "Seeing comes in, understanding is work in between, and speaking goes out.",
+  "chainCell": "One nerve cell passes a signal on to the next. Put these steps in order. Tap them in order. Then tap the check mark.",
+  "chainCell.why": "The signal is electrical along the cell and chemical across the gap."
+ }
+}

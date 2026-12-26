@@ -20,61 +20,83 @@ status: validated
 # File Types & Extensions Explained
 
 ## Core Idea
-Files have extensions (like .txt, .doc, .jpg, .pdf) that tell your computer what type of file it is and which program should open it. Understanding file types helps you save correctly and know which program to use.
+A file extension is the part of the name after the last dot, such as .pdf or .jpg. It is a label that tells the device which program should open the file. The format is how the data are stored inside, and a new label does not change it. To change the format, a program must write a new file.
 
 ## How It's Best Learned
-Look at files on your computer and note their extensions. Open a file and see what program opens it. Save the same content in different formats and observe what changes.
+1. Write ten file names that you have seen, or ask a partner for them.
+2. Cover all but the part after the last dot. What is each file most likely?
+3. Choose one and say what you can do with this format, and what you cannot.
+4. Explain why a new extension does not turn a photo into a text.
+5. On a device you may use, write three lines with one bold word. Save them as a document, a PDF and plain text. Open all three and compare.
+6. Look at their sizes.
+
+If you get stuck, ask who has rewritten the data. A partner can check you, but you can also do each step alone.
 
 ## Common Misconceptions
-- Changing the extension changes what's inside the file. (The extension just labels it; content doesn't change, but the file may not open correctly.)
-- Every file type can be opened by every program. (Different programs support different types.)
-- PDF files are as easy to edit as .doc files. (PDFs are designed for reading and printing, not editing like word documents.)
+- “A new extension converts a file.” It only changes the label.
+- “A file with a wrong extension is destroyed.” Put the old one back.
+- “photo.jpg.exe is a photo.” The last extension counts.
+- “Converting loses nothing.” From table to picture, you lose the numbers.
+- A PDF can be changed with some programs, but it is not made for that.
 
 ## Questions
 
 ```yaml
-- question: "You have a photo saved as 'photo.jpg'. You rename it to 'photo.txt'. What happens?"
+- question: "You rename lake.jpg to lake.txt. What has happened to the photo?"
   type: multiple-choice
   options:
-    - "The file is converted to a text document you can edit"
-    - "The file is now unreadable and its data is permanently lost"
-    - "The image data is unchanged, but your computer will try to open it as a text file, producing garbled output"
-    - "Nothing changes — the computer ignores the extension and detects the real file type automatically"
+    - "It has become a text that describes the lake"
+    - "Its data have been deleted by the new name"
+    - "Its data are the same"
+    - "It has been made smaller"
   answer: 2
-  explanation: "Renaming the extension changes only the label — the bytes inside remain identical JPEG image data. But the operating system uses the extension to decide which program to open the file with, so it will launch a text editor, which cannot interpret image bytes and will display garbage. The file is not broken or lost; it's just mislabeled. Option A describes actual file conversion, which requires software. Option D is incorrect for most consumer operating systems, which rely heavily on extensions."
+  explanation: "A text program now shows a jumble, since it reads the data of a photo as letters. Name it .jpg again and it opens."
 
-- question: "A word processor offers 'Save As' and lets you choose between .docx and .pdf. What actually happens when you choose PDF?"
+- question: "Which of these is most likely a program?"
   type: multiple-choice
   options:
-    - "The extension is renamed from .docx to .pdf; the content is identical"
-    - "The program reads your document, renders it into fixed page layout, and writes a new file in PDF format"
-    - "A copy is made and stored in a special PDF folder on your computer"
-    - "The .docx file is deleted and replaced by a .pdf file with the same information encoded identically"
+    - "program-of-the-play.pdf"
+    - "holiday.jpg.exe"
+    - "setup-of-the-stage.mp4"
+    - "exe-list.txt"
   answer: 1
-  explanation: "'Save As PDF' is a conversion, not a rename. The software reads your document in its internal format, reinterprets the content as a fixed visual layout, and writes out a completely different file structure in the PDF format. The original .docx is unchanged. This is why the PDF looks identical on any device (fixed layout) but is harder to edit — the two formats store the same visible content in fundamentally different ways."
+  explanation: "Only the last extension counts, and .exe runs a program. The others are a page, a film and a text whose names contain a tempting word."
 
-- question: "A file extension is just a label — changing it is equivalent to converting the file to the new format."
+- question: "Changing the ending of a file’s name converts the file into the new type."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about file extensions. The extension tells the operating system how to interpret and open the file, but has no effect on what bytes are actually stored inside. Changing '.jpg' to '.png' does not convert the image — it just misleads both the operating system and the user about the file's actual format. Real conversion requires software that reads the original format, interprets its structure, and writes a new file in the target format."
+  explanation: "The ending only tells the computer which program to try. What is inside stays the same until a program converts it."
 
-- question: "On most computers, file extensions are used by the operating system to determine which program should open a file when you double-click it."
+- question: "The ending of a file’s name helps a computer choose the program that opens it."
   type: true-false
   answer: true
-  explanation: "This is correct. The operating system maintains a registry or mapping of file extensions to applications — .pdf opens in a PDF viewer, .mp3 opens in a media player, .docx opens in a word processor. This is why extensions matter practically: without them, you'd need to manually specify which program to use every time. It's also why showing file extensions in your file manager is useful — it makes the labeling system visible and helps you understand what you're actually working with."
+  explanation: "The system keeps a list of endings and programs, such as .pdf and a PDF reader. That is why it helps to see the endings."
 
-- question: "Why can't you convert a file to a different format by simply renaming its extension? What would you need to do instead?"
+- question: "You send a table to a friend as a picture. What can your friend no longer do with it? What would you send instead?"
   type: short-answer
-  answer: "Renaming the extension only changes the label the operating system uses to identify the file type — it has no effect on the actual bytes stored inside. The file's content is still encoded in its original format. To genuinely convert a file, you need software that can read the original format, interpret its structure, and write out a new file in the target format. For example, to convert a .docx to a .pdf, you'd use a word processor's 'Save As' feature, which performs the actual format translation."
-  explanation: "Understanding this distinction prevents a common frustration: people rename files and wonder why they 'broke' them. The file isn't broken — it's mislabeled. The content is intact, just misidentified. The principle is that format is determined by how the bytes inside are organized and encoded, not by what label is attached. Extensions are a convenience for operating systems and users, not a definition of the file's actual structure."
+  answer: "Your friend cannot sort, calculate or change the numbers. Send the table itself, as .xlsx or .csv."
+  explanation: "The picture shows the same numbers, but for a program they are only colored points. A conversion can lose what you do not see."
 ```
 
 ## Explainer
 
-Every file on your computer has a name that usually ends with a dot and a short code — **.txt**, **.jpg**, **.pdf**, **.mp3**. This code is the **file extension**, and it serves as a label that tells your computer (and you) two things: what kind of information is stored inside, and which program should open it. Your operating system uses the extension to automatically launch the right program — double-click a **.pdf** and Adobe Reader or your PDF viewer opens; double-click an **.mp3** and your music player opens. Without extensions, you'd have to manually tell the computer which program to use every single time.
+Every file has data, which is what is stored in it, and a name. At the end of the name there is often a dot and a few letters. That is the extension.
 
-Different extensions represent different **file formats** — different ways of organizing and encoding information. Documents alone have many formats: **.txt** stores plain text with no formatting at all; **.docx** stores text plus formatting, images, and layout in Microsoft Word's format; **.pdf** stores a fixed, print-ready layout that looks identical on any device. Images have their own families: **.jpg** (or **.jpeg**) compresses photos by discarding some detail, making files small; **.png** compresses without losing any detail, making files larger but pixel-perfect; **.gif** stores short animations and simple graphics. Videos, audio, spreadsheets, and programs all have their own format families for similar reasons.
+Your device looks at it and chooses a program. A table on each device says, for example, that .mp3 opens with a certain player.
 
-The critical thing to understand is that the extension is just a label — it does not change what's inside the file. If you rename a photo from **photo.jpg** to **photo.txt**, the bytes inside are still the image data. But now your computer thinks it's a text document and will try to open it with a text editor, producing gibberish. The file is not broken; it's just mislabeled. This is why renaming an extension rarely helps and can cause confusion — you haven't converted the file, only confused the labeling system.
+The format is the order inside: how the data of a photo, a song or a text are stored. The label and the content can disagree. If you rename lake.jpg to lake.txt, it is a photo with a wrong label.
 
-To actually **convert** a file from one format to another, you use software that reads the original format and writes the new one. "Save as" in a word processor lets you save a **.docx** as **.pdf** — the program reads your document, renders it into fixed layout, and writes a new file in PDF format. Online converters do the same thing. Extensions are only meaningful when they accurately describe what's inside. On most computers, extensions are hidden by default; you can turn on "show file extensions" in your file manager settings, which makes the system more transparent and helps you understand what you're actually working with.
+Here is an example. A website wants a PDF, and you have essay.docx.
+
+1. Rename it essay.pdf? The website reports an error. The data are still those of a Word document.
+2. Open the essay in a text program.
+3. Choose “Save as” or “Export”, then PDF.
+4. Now there are two files: essay.docx to work on, and essay.pdf to send.
+
+Writing a file in a new format is called converting. It can lose something. Text saved as .txt loses bold words and pictures. A song saved as MP3 instead of WAV loses sounds you hardly hear. A table saved as a picture loses its numbers. Converting back does not bring them back, so keep the original.
+
+Only the last extension counts: photo.jpg.exe is a program. Make your computer show extensions. In Windows 11, open File Explorer, then choose View, Show, File name extensions.
+
+Some to know: .txt, .docx, .pdf and .csv hold text or tables. .jpg, .png, .mp3 and .mp4 hold pictures, sound or film. .zip holds other files. .exe, .msi and .bat run or install something.
+
+An extension does not tell whether a file is safe. Where it comes from tells more.

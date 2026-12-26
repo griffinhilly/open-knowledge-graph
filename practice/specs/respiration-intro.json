@@ -1,0 +1,900 @@
+{
+ "topic": "respiration-intro",
+ "learner": "self",
+ "understand": {
+  "what": "cellular respiration: cells take apart sugar with oxygen; energy becomes usable, carbon dioxide and water are left",
+  "not-breathing": "breathing moves air; cellular respiration is chemistry inside the cells; plants, fungi and most tiny creatures do it with no lungs at all",
+  "where": "in plants, animals and fungi most of it happens in the mitochondria; bacteria have none and do it at their outer membrane; red blood cells have none and do without oxygen",
+  "who": "plants do it day and night; in the light they make more sugar and oxygen than they use",
+  "energy": "energy is not made: about a third is put into a small carrier called ATP, the rest is heat",
+  "atoms": "no atom is lost: the carbon of the food leaves as carbon dioxide",
+  "without": "without enough oxygen some cells get a little energy by fermentation: yeast makes alcohol and carbon dioxide, muscles make lactic acid"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells breathing, cellular respiration and photosynthesis apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "counts atoms, follows energy and finds the wrong step"
+  },
+  "atoms": {
+   "claim": "explain",
+   "does": "builds the change with paper atoms and shows that none is lost"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "follows matter and energy in a living thing over time"
+  }
+ },
+ "errors": {
+  "mixes-up-breathing-and-respiration": {
+   "looks": "takes moving air for the work of the cells, or the other way round",
+   "suggests": "both are called respiration in books",
+   "next": "ask: is air moved, or is sugar taken apart?"
+  },
+  "mixes-up-with-photosynthesis": {
+   "looks": "turns building sugar and using it round",
+   "suggests": "the two lines look alike",
+   "next": "ask: does light go in, or does energy come out?"
+  },
+  "thinks-plants-do-not": {
+   "looks": "says that plants do not respire",
+   "suggests": "has learned that plants make oxygen",
+   "next": "ask: how does a root in the dark get energy?"
+  },
+  "thinks-energy-is-made": {
+   "looks": "says that energy is made or used up",
+   "suggests": "daily talk says so",
+   "next": "ask: where was it before, and where is it afterwards?"
+  },
+  "loses-atoms": {
+   "looks": "lets matter vanish or appear",
+   "suggests": "gases cannot be seen",
+   "next": "count the carbon on both sides"
+  },
+  "slips-in-the-numbers": {
+   "looks": "counts wrongly",
+   "suggests": "may have overlooked the 6 in front",
+   "next": "the number in front goes for the whole molecule"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or a word is new",
+   "next": "say in one sentence what makes something belong to each group"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "air-cells-or-light",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "b": "breathing: air is moved",
+     "r": "respiration in cells",
+     "p": "photosynthesis"
+    },
+    "items": [
+     {
+      "t": "The chest gets wider, and air streams in.",
+      "g": "b",
+      "e": {
+       "r": "mixes-up-breathing-and-respiration",
+       "p": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A frog pumps air with the floor of its mouth.",
+      "g": "b",
+      "e": {
+       "r": "mixes-up-breathing-and-respiration",
+       "p": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The diaphragm goes down.",
+      "g": "b",
+      "e": {
+       "r": "mixes-up-breathing-and-respiration",
+       "p": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A fish lets water run over its gills.",
+      "g": "b",
+      "e": {
+       "r": "mixes-up-breathing-and-respiration",
+       "p": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You yawn.",
+      "g": "b",
+      "e": {
+       "r": "mixes-up-breathing-and-respiration",
+       "p": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Air passes the voice box on its way out.",
+      "g": "b",
+      "e": {
+       "r": "mixes-up-breathing-and-respiration",
+       "p": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A whale comes up and blows.",
+      "g": "b",
+      "e": {
+       "r": "mixes-up-breathing-and-respiration",
+       "p": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Ribs lift, and the lungs get larger.",
+      "g": "b",
+      "e": {
+       "r": "mixes-up-breathing-and-respiration",
+       "p": "wrong-group"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A bird pushes air through its air sacs.",
+      "g": "b",
+      "e": {
+       "r": "mixes-up-breathing-and-respiration",
+       "p": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You blow on a cold window.",
+      "g": "b",
+      "e": {
+       "r": "mixes-up-breathing-and-respiration",
+       "p": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "An insect pumps its belly to move air in its tubes.",
+      "g": "b",
+      "e": {
+       "r": "mixes-up-breathing-and-respiration",
+       "p": "wrong-group"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A muscle cell takes sugar apart with oxygen.",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "p": "mixes-up-with-photosynthesis"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A root in dark soil uses oxygen and stored starch.",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "p": "mixes-up-with-photosynthesis"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Seeds that sprout in a heap get warm.",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "p": "mixes-up-with-photosynthesis"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Mitochondria turn out carbon dioxide and water.",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "p": "mixes-up-with-photosynthesis"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A mushroom uses oxygen to live on dead wood.",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "p": "mixes-up-with-photosynthesis"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A brain cell burns sugar all night, without a flame.",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "p": "mixes-up-with-photosynthesis"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "An oak uses up some of its own sugar at midnight.",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "p": "mixes-up-with-photosynthesis"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A yeast cell uses oxygen and takes sugar apart completely.",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "p": "mixes-up-with-photosynthesis"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The carbon of your breakfast ends up in a gas.",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "p": "mixes-up-with-photosynthesis"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A bacterium in a pond uses oxygen to get energy.",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "p": "mixes-up-with-photosynthesis"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A liver cell loads the energy of sugar into ATP.",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "p": "mixes-up-with-photosynthesis"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A leaf takes in carbon dioxide while the sun shines on it.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "r": "mixes-up-with-photosynthesis"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Bubbles of oxygen rise from a water plant in bright light.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "r": "mixes-up-with-photosynthesis"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Green grains in a cell catch light.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "r": "mixes-up-with-photosynthesis"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Algae build sugar near the surface of the sea.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "r": "mixes-up-with-photosynthesis"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Water from the root is split in a leaf.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "r": "mixes-up-with-photosynthesis"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A blade of grass gains weight on a sunny day.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "r": "mixes-up-with-photosynthesis"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A houseplant makes sugar under a lamp.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "r": "mixes-up-with-photosynthesis"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Moss makes its food on a bright winter day.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "r": "mixes-up-with-photosynthesis"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Energy goes into sugar and stays there for later.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "r": "mixes-up-with-photosynthesis"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Carbon from the air becomes part of a potato.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "r": "mixes-up-with-photosynthesis"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "A kelp blade makes oxygen at noon.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-breathing-and-respiration",
+       "r": "mixes-up-with-photosynthesis"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-it-and-reason",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "resp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O.",
+      "a": "6",
+      "no": {
+       "12": "slips-in-the-numbers",
+       "1": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O.",
+      "a": "18",
+      "no": {
+       "12": "slips-in-the-numbers",
+       "8": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O.",
+      "a": "18",
+      "no": {
+       "24": "slips-in-the-numbers",
+       "12": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A cell takes apart 3 sugars.",
+      "a": "18",
+      "no": {
+       "6": "slips-in-the-numbers",
+       "9": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A cell has given off 24 molecules of carbon dioxide.",
+      "a": "4",
+      "no": {
+       "24": "slips-in-the-numbers",
+       "144": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Milo writes: C₆H₁₂O₆ + O₂ → CO₂ + H₂O.",
+      "a": "Carbon: 6 left, 1 right.",
+      "no": {
+       "There is no light in it.": "mixes-up-with-photosynthesis",
+       "Oxygen is on the wrong side.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“A tree breathes in carbon dioxide and breathes out oxygen, so it does the opposite of us.”",
+      "a": "It also respires.",
+      "no": {
+       "It has small lungs.": "mixes-up-breathing-and-respiration",
+       "It does so only at night.": "thinks-plants-do-not"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A plant stands in a dark, closed box.",
+      "a": "It gets more.",
+      "no": {
+       "It gets less.": "thinks-plants-do-not",
+       "It stays the same.": "thinks-plants-do-not"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The same plant stands in a closed box in bright light.",
+      "a": "It gets less.",
+      "no": {
+       "It gets more.": "mixes-up-with-photosynthesis",
+       "It turns to nitrogen.": "loses-atoms"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Sprouting peas in a flask get warmer than boiled peas in another flask.",
+      "a": "They are dead.",
+      "no": {
+       "They hold more water.": "picks-an-odd-reason",
+       "They have more light.": "mixes-up-with-photosynthesis"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "From 100 units of energy in sugar about 34 end up in ATP.",
+      "a": "in heat",
+      "no": {
+       "nowhere": "thinks-energy-is-made",
+       "in the oxygen": "loses-atoms"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Respiration makes energy.”",
+      "a": "It makes energy usable.",
+      "no": {
+       "It makes energy from air.": "thinks-energy-is-made",
+       "It destroys energy.": "thinks-energy-is-made"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Muscle cells have many more mitochondria than skin cells.",
+      "a": "They need more energy.",
+      "no": {
+       "They get more light.": "mixes-up-with-photosynthesis",
+       "They have more air inside.": "mixes-up-breathing-and-respiration"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A human red blood cell has no mitochondria.",
+      "a": "It is too strong.",
+      "no": {
+       "It is still right.": "picks-an-odd-reason",
+       "Blood is not made of cells.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Bacteria have no mitochondria, but many use oxygen.",
+      "a": "at their membrane",
+      "no": {
+       "in their lungs": "mixes-up-breathing-and-respiration",
+       "in their leaves": "mixes-up-with-photosynthesis"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You breathe faster when you run.",
+      "a": "cells use more, so you breathe more",
+      "no": {
+       "you breathe more, so cells must work": "mixes-up-breathing-and-respiration",
+       "legs breathe for the lungs": "mixes-up-breathing-and-respiration"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Breathed-in air has about 21 parts oxygen in 100, breathed-out air about 16.",
+      "a": "Some oxygen is kept.",
+      "no": {
+       "All oxygen is kept.": "slips-in-the-numbers",
+       "No oxygen is kept.": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A sleeping mouse gets a tiny bit lighter, though it leaves no droppings and no urine.",
+      "a": "water and carbon dioxide",
+      "no": {
+       "energy that weighed a gram": "loses-atoms",
+       "dreams and heat": "loses-atoms"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Omar: 1 Plants make sugar. 2 Sugar is food. 3 So plants do not need to take sugar apart.",
+      "a": "step 3",
+      "no": {
+       "step 1": "mixes-up-with-photosynthesis",
+       "step 2": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Bread dough rises.",
+      "a": "carbon dioxide",
+      "no": {
+       "oxygen": "mixes-up-with-photosynthesis",
+       "nitrogen from the air": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Yeast in the middle of the dough has hardly any oxygen.",
+      "a": "by fermentation",
+      "no": {
+       "by sunlight": "mixes-up-with-photosynthesis",
+       "not at all": "thinks-energy-is-made"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "With oxygen a cell gets about 30 ATP from a sugar, by fermentation 2.",
+      "a": "about 15",
+      "no": {
+       "about 60": "slips-in-the-numbers",
+       "about 2": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“A car and a cell both burn fuel.”",
+      "a": "A cell has no flame.",
+      "no": {
+       "A car needs oxygen.": "picks-an-odd-reason",
+       "A cell gives off no gas.": "loses-atoms"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Photosynthesis and respiration have the same things on opposite sides.",
+      "a": "No, sugar is left over by day.",
+      "no": {
+       "Yes, exactly, at every hour.": "mixes-up-with-photosynthesis",
+       "Yes, so leaves cannot grow.": "thinks-plants-do-not"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A seed grows in the dark for a week. Dried, it weighs less than before.",
+      "a": "It used up stored food.",
+      "no": {
+       "It drank too much water.": "loses-atoms",
+       "It made much sugar.": "mixes-up-with-photosynthesis"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two sealed jars stand in the light: one with a water plant, one with a plant and a snail.",
+      "a": "carbon dioxide",
+      "no": {
+       "oxygen": "mixes-up-with-photosynthesis",
+       "sugar": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Tariq: “I respire twelve times a minute.”",
+      "a": "breathe",
+      "no": {
+       "digest": "picks-an-odd-reason",
+       "photosynthesize": "mixes-up-with-photosynthesis"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Where does the carbon in your breath come from?",
+      "a": "from food you ate",
+      "no": {
+       "from the air you breathed in": "loses-atoms",
+       "from your bones only": "loses-atoms"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Sugar, fat and protein can all be taken apart with oxygen.",
+      "a": "the other foods",
+      "no": {
+       "the oxygen": "slips-in-the-numbers",
+       "the carbon dioxide": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A mushroom grows in a dark cellar and gives off carbon dioxide.",
+      "a": "It respires.",
+      "no": {
+       "It is a green plant.": "mixes-up-with-photosynthesis",
+       "It has lungs.": "mixes-up-breathing-and-respiration"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-it-and-count",
+   "can": "atoms",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "1",
+      "o": "6",
+      "c": "6",
+      "w": "6",
+      "t": "6 carbon, 12 hydrogen, 18 oxygen"
+     },
+     {
+      "n": "2",
+      "o": "12",
+      "c": "12",
+      "w": "12",
+      "t": "12 carbon, 24 hydrogen, 36 oxygen"
+     }
+    ]
+   },
+   "materials": "paper in three colors, or three signs C, H and O; pencil",
+   "setup": "sugars to take apart: {n} | one sugar is 6 C, 12 H and 6 O; one oxygen molecule is two O",
+   "ask": "lay out or write the sugar, and enough oxygen; how much is enough? find out by trying | rebuild everything into carbon dioxide (one C, two O) and water (two H, one O); nothing may be left over | count: oxygen molecules used: {o}; carbon dioxide: {c}; water: {w} | count the atoms before and after: {t} each time | where is the energy? it is not one of the pieces: write it beside the arrow | turn the arrow round: what would you have to add, and who can do that?",
+   "watch": [
+    {
+     "see": "some oxygen atoms are left over",
+     "means": "that means you took more than was needed",
+     "next": "next, count: how many does each C and each pair of H want?"
+    },
+    {
+     "see": "you run out of oxygen",
+     "means": "that means the sugar brings some O along, but not enough",
+     "next": "next, add two O at a time"
+    },
+    {
+     "see": "you make a piece called energy",
+     "means": "that means you look for it among the things",
+     "next": "next, it is in how the pieces are joined, and later in heat and ATP"
+    },
+    {
+     "see": "you say: turned round, it needs light",
+     "means": "that means you have found photosynthesis",
+     "next": "next, tell somebody the difference in one sentence"
+    }
+   ],
+   "safety": "scissors, if you use them: sit down, cut away from yourself"
+  },
+  {
+   "id": "where-did-the-weight-go",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a pumpkin seed sprouts in a dark cupboard for ten days; dried, it weighs less than before",
+      "k": "stored food was taken apart; carbon dioxide and water went off; no light, so nothing was built"
+     },
+     {
+      "s": "a bear sleeps all winter without eating and is lighter in spring",
+      "k": "fat was taken apart with oxygen; its carbon left as carbon dioxide, its hydrogen as water; the heat kept the bear warm"
+     },
+     {
+      "s": "a fallen tree in a wood is almost gone after sixty years",
+      "k": "fungi and bacteria lived on it; most of its carbon went back into the air"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the case: {s}",
+   "ask": "write down two guesses that somebody might make: it turned into energy; it went into the ground | what speaks against each? | draw two paths: one for matter (carbon), one for energy; begin with the sunlight that once built it | compare: {k} | write three sentences for a younger reader; use the word respiration and explain it | where could the carbon be ten years later?",
+   "watch": [
+    {
+     "see": "you write: it turned into energy",
+     "means": "that means matter got lost on the way",
+     "next": "next, ask: where is each carbon atom now?"
+    },
+    {
+     "see": "energy goes round in a circle in your drawing",
+     "means": "that means it is mixed with matter",
+     "next": "next, let the heat arrow leave the page"
+    },
+    {
+     "see": "you write that the food or fat was breathed out as a gas",
+     "means": "that means it sounds odd and is mostly right",
+     "next": "next, add the water"
+    },
+    {
+     "see": "you ask whether a seed or a fungus breathes",
+     "means": "that means a good question; they need oxygen, but no lungs",
+     "next": "next, look for a sentence that uses both words rightly"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how air gets in and out": "respiratory-system-ls",
+  "breathing into a bag or holding the breath": "dangerous, on no card",
+  "a candle under a glass": "fire, and it shows less than it seems to",
+  "steps with long names": "later course"
+ },
+ "jobs": {
+  "why always": "ask game: why the carbon must leave",
+  "find the error": "ask game: worked equations",
+  "new use": "card where-did-the-weight-go"
+ },
+ "sources": [
+  "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation (opened: about 34 percent of the energy of glucose is caught, the rest is heat)",
+  "https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen (opened: fermentation; lactic acid is not the cause of sore muscles)",
+  "from memory: the equation, red blood cells without mitochondria, bacteria respire at their membrane, the first steps outside the mitochondria, germinating seeds get warm, share of oxygen in air 21 percent and in breathed-out air about 16"
+ ],
+ "lines": {
+  "which": "which one is it?",
+  "which.b": "air or water is moved in and out; nothing is taken apart yet",
+  "which.r": "sugar or other food is taken apart, and energy becomes usable",
+  "which.p": "light is used to build sugar",
+  "which.w1": "only the air is moved",
+  "which.w2": "another pump, the same job",
+  "which.w3": "it makes room for air",
+  "which.w4": "water brings the oxygen; it is moving, not yet using",
+  "which.w5": "a deep breath of air",
+  "which.w6": "moving air",
+  "which.w7": "old air out, new air in",
+  "which.w8": "room for air",
+  "which.w9": "a very good pump",
+  "which.w10": "air is pushed out",
+  "which.w11": "even without lungs air can be moved",
+  "which.w12": "the energy lets the muscle pull",
+  "which.w13": "no light needed",
+  "which.w14": "part of the energy turns into heat",
+  "which.w15": "the leftovers of the sugar",
+  "which.w16": "no lungs, no leaves, and yet respiration",
+  "which.w17": "burn is a picture here",
+  "which.w18": "plants need energy day and night",
+  "which.w19": "with air it goes all the way",
+  "which.w20": "sugar in, carbon dioxide out",
+  "which.w21": "one cell, no mitochondria, and yet respiration",
+  "which.w22": "small carriers for the work in the cell",
+  "which.w23": "it goes into sugar",
+  "which.w24": "oxygen is set free",
+  "which.w25": "chloroplasts",
+  "which.w26": "light reaches them there",
+  "which.w27": "the oxygen comes from the water",
+  "which.w28": "sugar is built",
+  "which.w29": "lamp light works too",
+  "which.w30": "slowly, but it does",
+  "which.w31": "storing, not setting free",
+  "which.w32": "sugar first, then starch",
+  "which.w33": "with light",
+  "resp.i1": "How many carbon atoms are on the right?",
+  "resp.i1.why": "each of the 6 carbon dioxides has one",
+  "resp.i2": "How many oxygen atoms are on the left?",
+  "resp.i2.why": "6 in the sugar and 6 times 2 in the oxygen",
+  "resp.i3": "How many oxygen atoms are on the right?",
+  "resp.i3.why": "6 times 2 in the carbon dioxide and 6 in the water",
+  "resp.i4": "How many molecules of oxygen does it need?",
+  "resp.i4.why": "6 for each",
+  "resp.i5": "How many sugars has it taken apart?",
+  "resp.i5.why": "6 come from each sugar",
+  "resp.i6": "How can you see that something is missing?",
+  "resp.i6.why": "atoms do not vanish; the numbers in front must make both sides equal",
+  "resp.i7": "What is left out?",
+  "resp.i7.why": "in the light it makes more oxygen than it uses, but it uses some all the time",
+  "resp.i8": "What happens to the carbon dioxide in the box?",
+  "resp.i8.why": "no light, no building of sugar; respiration goes on",
+  "resp.i9": "What happens to the carbon dioxide now?",
+  "resp.i9.why": "it builds more sugar than it uses",
+  "resp.i10": "Why are boiled peas used for comparison?",
+  "resp.i10.why": "the same peas without living cells: so the warmth must come from life",
+  "resp.i11": "Where are the other 66?",
+  "resp.i11.why": "energy does not vanish; the heat keeps you warm",
+  "resp.i12": "How should it be said?",
+  "resp.i12.why": "the energy was in the food before, and in the sunlight before that",
+  "resp.i13": "What is the best reason?",
+  "resp.i13.why": "where much energy is used, much sugar is taken apart",
+  "resp.i14": "What follows for the sentence “every cell has them”?",
+  "resp.i14.why": "red cells carry oxygen and do not use it themselves",
+  "resp.i15": "Where does it happen in them?",
+  "resp.i15.why": "mitochondria work at a folded membrane too",
+  "resp.i16": "Which chain is right?",
+  "resp.i16.why": "The brain matches breathing to the work of the muscles, so more oxygen comes in and more carbon dioxide goes out.",
+  "resp.i17": "What is true?",
+  "resp.i17.why": "about 5 of the 21 parts stay in the body; the rest goes out again",
+  "resp.i18": "What has left its body?",
+  "resp.i18.why": "both leave with the breath, and some water through the skin",
+  "resp.i19": "Which step is wrong?",
+  "resp.i19.why": "food in the cupboard feeds nobody; it must be used",
+  "resp.i20": "Which gas makes the bubbles?",
+  "resp.i20.why": "yeast takes sugar apart and gives off carbon dioxide",
+  "resp.i21": "How does it get energy?",
+  "resp.i21.why": "it gets much less energy from each sugar than with oxygen",
+  "resp.i22": "How many sugars must be fermented to get the same?",
+  "resp.i22.why": "30 divided by 2; so without oxygen sugar is gone quickly",
+  "resp.i23": "Where does the comparison fail?",
+  "resp.i23.why": "in a cell it goes in many small steps, at body temperature",
+  "resp.i24": "Does the one cancel the other in a leaf?",
+  "resp.i24.why": "if they canceled out, no plant could grow",
+  "resp.i25": "Why?",
+  "resp.i25.why": "carbon left as carbon dioxide; nothing was built without light",
+  "resp.i26": "What does the snail add to the water?",
+  "resp.i26.why": "animals respire; the plant can use this gas",
+  "resp.i27": "Which word does he mean?",
+  "resp.i27.why": "the cells respire all the time, not by the minute",
+  "resp.i28": "Choose one.",
+  "resp.i28.why": "a plant took it from the air before you ate it",
+  "resp.i29": "What does the short equation with sugar leave out?",
+  "resp.i29.why": "sugar is the simplest example",
+  "resp.i30": "What can you conclude?",
+  "resp.i30.why": "neither light nor lungs are needed"
+ }
+}

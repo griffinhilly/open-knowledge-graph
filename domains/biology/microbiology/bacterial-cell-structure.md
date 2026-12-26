@@ -24,49 +24,67 @@ status: validated
 # Bacterial Cell Structure
 
 ## Core Idea
-Bacteria are prokaryotic organisms — their cells lack a membrane-bound nucleus and organelles. The core anatomy includes a cell wall (peptidoglycan in most species), a plasma membrane controlling transport, a nucleoid region containing circular DNA, and ribosomes for protein synthesis. Many bacteria carry plasmids — small, self-replicating DNA molecules that confer traits like antibiotic resistance. External structures like flagella enable motility, pili facilitate attachment and conjugation, and capsules provide protection from immune cells. The Gram stain divides bacteria into two major groups based on cell wall thickness: Gram-positive (thick peptidoglycan) and Gram-negative (thin peptidoglycan plus an outer membrane with lipopolysaccharide).
+A bacterium is one small cell and a whole living thing, mostly 0.5 to 5 thousandths of a millimeter long. It has no nucleus, so its DNA, mostly one ring, lies in the cell. A membrane chooses what gets in, and most kinds have a stiff wall outside it. Ribosomes build proteins, and some kinds also have threads for swimming, hairs for holding on or a coat of slime. Many medicines work because bacteria have parts that your cells lack.
 
 ## How It's Best Learned
-Start with a labeled diagram comparing a bacterial cell to a eukaryotic cell — the absence of organelles is the defining contrast. Introduce the Gram stain early as a practical framework that students can connect to real lab work. Use electron micrographs alongside simplified diagrams so students see what these structures actually look like. Build understanding of each structure by tying it to function: flagella for movement, pili for attachment, capsule for immune evasion. Physical models or clay-building exercises help cement spatial relationships.
+1. Draw one of your own cells: membrane, nucleus and mitochondria.
+2. Beside it, about a tenth as long, draw a bacterium: wall, membrane, a ring of DNA and dots for ribosomes.
+3. Write one job at each part.
+4. Add extras that only some have: flagella, pili, capsule and a small ring.
+5. Cover one part and ask what the cell could no longer do.
+6. Ask where a medicine could hit it without hitting you.
+
+If you get stuck, begin with three parts every cell must have: membrane, DNA and ribosomes. Work only on paper, and do not grow bacteria at home. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Thinking bacteria have no organization because they lack organelles — they have highly organized internal structure, just no membrane-bound compartments.
-- Confusing the cell wall with the cell membrane — the wall provides structural rigidity, while the membrane controls what enters and exits.
-- Believing all bacteria have flagella — many species are non-motile.
-- Assuming Gram-negative bacteria have no peptidoglycan — they do, just a thinner layer sandwiched between two membranes.
+- “No nucleus means no DNA.” The DNA lies free in the cell.
+- “The wall and the membrane are the same.” The wall holds, and the membrane chooses.
+- “Every bacterium has flagella and a capsule.” Many have neither.
+- “Bacteria learn to resist a medicine.” The few that already could are left and multiply.
+- “Antibiotics kill all germs.” Viruses have none of the parts they hit.
+- “Bacteria are there to harm us.” Most kinds do nothing to us, and many help.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following best describes what the Gram stain reveals about bacterial cell structure?"
+- question: "Penicillin stops bacteria from building their wall. Why does it not harm your cells in this way?"
   type: multiple-choice
-  options:
-    - "Whether the bacterium has flagella for motility"
-    - "The thickness of the peptidoglycan layer and presence of an outer membrane"
-    - "Whether the bacterium carries plasmids"
-    - "The number of ribosomes in the cell"
-  answer: 1
-  explanation: "The Gram stain differentiates bacteria based on cell wall architecture. Gram-positive bacteria retain the crystal violet dye because of their thick peptidoglycan layer; Gram-negative bacteria do not, because their thin peptidoglycan is sandwiched between two membranes. Flagella, plasmids, and ribosome count are not detected by this stain."
+  options: ["Your cells are larger", "Your cells have a nucleus", "Your cells have no wall", "Your cells divide too fast"]
+  answer: 2
+  explanation: "Only a cell with a wall to build can be hit there. Some people are allergic to penicillin, which is something else. A doctor decides whether a person should take it."
 
-- question: "All bacteria have flagella that allow them to move toward nutrients and away from toxins."
+- question: "Every bacterium has flagella and can swim."
   type: true-false
   answer: false
-  explanation: "Flagella are present only in motile species. Many bacteria are entirely non-motile and lack flagella altogether. Even among species capable of producing flagella, expression can vary by environmental condition. Motility is a useful trait but not a universal feature of prokaryotes."
+  explanation: "Many kinds have none and are carried by water, air or touch. Books often draw all the parts into one cell."
 
-- question: "What is the functional difference between the bacterial cell wall and the cell membrane?"
+- question: "What is the difference between the wall and the membrane of a bacterium?"
   type: short-answer
-  answer: "The cell wall provides structural rigidity and protects against osmotic lysis; the cell membrane (plasma membrane) controls selective transport of molecules into and out of the cell."
-  explanation: "These are two distinct layers with different roles. The peptidoglycan wall is a structural scaffold — it gives the bacterium its shape and resists bursting under osmotic pressure. The lipid bilayer membrane beneath it is the true permeability barrier, regulating what enters (nutrients) and exits (waste, secreted proteins) via channels, pumps, and passive diffusion."
+  answer: "The wall is a stiff net outside that gives shape and keeps the cell from bursting. The membrane is a thin skin inside it that lets some things in and out and keeps others back."
+  explanation: "A cell can live without a wall if it is protected, as a few kinds show. Without a membrane no cell can live."
 ```
 
 ## Explainer
 
-Bacteria are often described simply as "cells without a nucleus," but that framing undersells how organized they actually are. A bacterium has a defined internal layout — it just uses different solutions than eukaryotic cells to accomplish the same goals.
+Look at one millimeter on a ruler. About 500 bacteria of a common kind, lying end to end, would fit there. Each is one cell and a whole living thing.
 
-The outermost layer in most bacteria is the cell wall, built primarily from peptidoglycan — a mesh of sugars cross-linked by short peptide bridges. This wall does two things: it maintains the cell's shape and prevents it from bursting when internal osmotic pressure is high. Antibiotics like penicillin work by disrupting peptidoglycan synthesis, which is why they target bacteria without harming human cells (which have no cell wall). Inside the wall is the plasma membrane, a standard lipid bilayer that controls what enters and exits — this is the cell's true permeability barrier, not the wall.
+From outside in, most have a cell wall, then a cell membrane, then a watery inside. The wall is a stiff net. The membrane chooses what passes.
 
-Inside the membrane, there is no nucleus. Instead, the bacterial chromosome — a single circular strand of DNA — is loosely concentrated in a region called the nucleoid. Scattered throughout the cytoplasm are ribosomes (70S, smaller than the eukaryotic 80S), which is where proteins are synthesized. Many bacteria also carry plasmids: small, circular DNA molecules that replicate independently of the chromosome and often carry genes for antibiotic resistance or virulence. This is a major mechanism by which resistance spreads between bacterial species.
+A cell without a nucleus is called a prokaryote. Your cells have a nucleus, which makes them eukaryotic cells. In a bacterium the DNA ring lies free and folded up, in a region called the nucleoid. Stretched out, it would be about a thousand times as long as the cell. There are no mitochondria, so the membrane does that work. Tiny machines called ribosomes build proteins.
 
-The Gram stain is one of the most powerful quick-classification tools in microbiology. Gram-positive bacteria (like *Staphylococcus*) have a thick peptidoglycan wall that traps the crystal violet dye and stains purple. Gram-negative bacteria (like *E. coli*) have a thin peptidoglycan layer sandwiched between the plasma membrane and an outer membrane containing lipopolysaccharide (LPS); the dye washes out and they stain pink from a counterstain. Crucially, Gram-negative bacteria still have peptidoglycan — just not enough to trap the dye. This structural difference has direct clinical implications: Gram-negative bacteria's outer membrane makes them harder to kill with many antibiotics, and LPS triggers strong immune responses.
+Some bacteria have extras. A flagellum turns to move the cell. A pilus, plural pili, holds on. A capsule is a coat of slime. A plasmid is a small extra ring of DNA. Not all bacteria have these.
 
-External structures extend bacterial capabilities further. Flagella are rotating protein filaments driven by a molecular motor — they power motility and chemotaxis. Pili are hairlike appendages used for surface attachment and, in the case of sex pili, for conjugation (DNA transfer between bacteria). A capsule — a polysaccharide coating outside the wall in some species — shields bacteria from phagocytosis by immune cells. Each structure connects directly to how bacteria cause infection, spread, and evade host defenses.
+Worked example: how penicillin works.
+
+1. A growing bacterium must enlarge its wall.
+2. Penicillin blocks a tool for this.
+3. The wall gets holes.
+4. Water streams in.
+5. The cell bursts.
+6. Your cells have no wall, and neither do viruses, so this does nothing to them.
+
+A medicine like this, made to act against bacteria, is called an antibiotic. Some bacteria carry a plan that breaks penicillin up. The medicine kills the others, and these are left. They can hand the plan on. This is antibiotic resistance. So take an antibiotic only when a doctor says so, and just as the doctor says.
+
+A dye test sorts many bacteria. A thick wall turns purple, and a thin wall with an outer skin turns pink. This helps a doctor choose.
+
+Most kinds of bacteria do you no harm.

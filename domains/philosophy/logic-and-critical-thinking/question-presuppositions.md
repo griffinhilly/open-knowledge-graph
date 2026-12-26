@@ -19,53 +19,88 @@ status: validated
 # Questions and Hidden Presuppositions
 
 ## Core Idea
-Questions often presuppose facts that may not be true or accepted. 'Have you stopped cheating?' presupposes prior cheating. Loaded questions hide assumptions that bias responses. Recognizing presuppositions helps identify hidden arguments and question whether unstated assumptions should be accepted.
+A question can take something for granted. “When did you move here?” takes for granted that you moved here. This hidden part is called a presupposition, and it stays true whether the answer is yes or no. Mostly that is harmless, because both of you know it. It is a trap when the hidden part is not settled, and then you answer the hidden part first.
+
+## How It's Best Learned
+You can work alone or with any partner.
+
+1. Take a question you heard today and answer it with yes, or with a made-up reason or date.
+2. Now answer it with no, or with a different reason or date.
+3. Write down what stays true in both answers.
+4. Underline the word that carried it, such as “still”, “again”, “why” or “my”.
+5. Ask whether the hidden point is settled between the two people.
+6. If it is not, write a calm answer that deals with the hidden point first.
+7. Turn a loaded question into a fair one by asking about the hidden point before anything else.
+
+If you are stuck, say the question as a sentence that begins “So it is true that” and see what you would have to agree to.
+
+## Common Misconceptions
+- Every hidden point is a trick. Most are harmless and save time, because both people already know them.
+- “A plain no will get me out of it.” A no usually keeps the hidden point in place.
+- Whoever asks a loaded question means to trap you. Often they simply believe the hidden part.
+- A question claims nothing, since it only asks. It can carry a claim that is easy to overlook.
 
 ## Questions
 
 ```yaml
-- question: "A journalist asks a politician: 'When will you address the corruption in your department?' The politician responds: 'There is no corruption in my department.' What has the politician correctly identified?"
+- question: "A reporter asks the head of a club: “When will you deal with the cheating in your club?” Nobody has found any cheating so far. What is wrong?"
   type: multiple-choice
   options:
-    - "A false premise in the journalist's argument"
-    - "An unwarranted presupposition — the question assumed corruption existed without establishing it"
-    - "A logical contradiction in the journalist's reasoning"
-    - "A rhetorical device meant to distract from the interview topic"
+    - "It asks for a date in the future"
+    - "It treats the cheating as settled"
+    - "It should be asked by a member"
+    - "It cannot be answered by one person"
   answer: 1
-  explanation: "The question 'when will you address the corruption?' presupposes that corruption exists in the department and that the politician is responsible for addressing it. The politician correctly refuses to answer within the question's frame and instead challenges the embedded assumption. This is the proper response to a loaded question: name and reject the presupposition before answering, rather than accepting its terms by saying 'soon' or 'never.'"
+  explanation: "Every date given as an answer would admit cheating. The head should first say that nothing of the kind is known."
 
-- question: "A classmate asks you: 'Have you stopped copying your homework from others?' You answer 'no.' What has your answer unintentionally communicated?"
+- question: "“Is Rosa still in the choir?” Somebody says no. What is taken for granted, whatever the answer is?"
   type: multiple-choice
   options:
-    - "That you have never copied homework"
-    - "That you are still copying homework from others — you have accepted the presupposition that you were doing so"
-    - "That you don't understand the question"
-    - "Nothing — answering 'no' to any yes/no question is always neutral"
-  answer: 1
-  explanation: "Answering 'no' to 'have you stopped copying?' means 'no, I haven't stopped' — which logically implies you are still doing it. Both 'yes' and 'no' accept the presupposition that you were copying in the first place. This is the mechanism of the loaded question: any direct yes/no answer commits the respondent to the hidden assumption. The only escape is to reject the presupposition: 'I haven't been copying, so the question doesn't apply.'"
+    - "Rosa is in the choir now"
+    - "Rosa cannot sing any more"
+    - "Rosa was in the choir before"
+    - "Rosa would like to come back"
+  answer: 2
+  explanation: "“Still” points back to an earlier time. Yes means she was and is. No means she was and is not."
 
-- question: "Answering 'no' to a loaded question refutes the hidden presupposition it contains."
+- question: "Only yes-or-no questions can take something for granted."
   type: true-false
   answer: false
-  explanation: "False. Answering 'no' to a loaded question accepts, rather than refutes, the presupposition. Consider 'Have you stopped cheating?' — answering 'no' means 'no, I haven't stopped,' implying you are currently cheating. Answering 'yes' implies you were cheating before. Both answers accept the embedded claim that cheating occurred. Refuting the presupposition requires stepping outside the yes/no frame entirely and explicitly rejecting the assumption."
+  explanation: "“When did the vase break?” takes for granted that it broke. Questions with “why” and “where” do the same."
 
-- question: "A presupposition in a question functions like an unstated premise — something assumed without argument that can be demanded and evaluated."
+- question: "A question that takes something for granted is always unfair."
   type: true-false
-  answer: true
-  explanation: "True. This is the key insight that connects presuppositions to your knowledge of arguments. Once you identify and surface a presupposition, it becomes an ordinary claim that needs its own support. The questioner gets the argumentative benefit of a premise ('corruption exists') without having to defend it as a premise. By naming it, you restore normal argumentative accountability: the presupposition must now be established before the question is answered."
+  answer: false
+  explanation: "Nearly every question does so. “When does your train leave?” is fair if you have told me that you are taking a train. A question is unfair when the hidden point is not settled."
 
-- question: "Why does packaging a dubious claim as a question rather than as a direct assertion give the questioner an argumentative advantage?"
+- question: "A leaflet asks: “Why does our town waste so much money?” What does it take for granted? Write a fair question instead."
   type: short-answer
-  answer: "Questions bypass the normal critical scrutiny that assertions receive. If someone asserts 'you were cheating,' you can demand evidence. But if they ask 'why were you cheating?', the claim is smuggled in as assumed background — and any direct answer accepts it. The questioner gets the commitment of a premise without having to argue for it."
-  explanation: "This asymmetry is what makes loaded questions rhetorically powerful and intellectually dishonest. Assertions invite challenge; questions invite answers. By hiding a contested claim inside a question, the speaker exploits the conversational norm of answering questions, making it harder for the respondent to pause and challenge the hidden assumption. The skill of identifying presuppositions converts this disadvantage into an even playing field."
+  answer: "That the town wastes money, and a lot of it. A fair question: What does our town spend its money on, and which parts could cost less?"
+  explanation: "If you answer the first question, you have already agreed. A claim would have to be backed up, but a question sounds as if it only wanted to know."
 ```
 
 ## Explainer
 
-From your study of arguments, you know that premises must be explicitly stated and evaluated before an argument can be accepted. But not all argumentative moves are explicit. Questions smuggle in claims without stating them openly — and because they are questions rather than assertions, they often bypass the critical scrutiny that a premise would receive. Understanding **presuppositions** is about learning to see the hidden propositions that questions carry as cargo.
+Try to answer this with yes or no: “Have you stopped snoring in class?”
 
-A **presupposition** is a proposition that a question takes for granted, assuming its truth is already established. The classic example: "Have you stopped cheating on your exams?" presupposes that you *have been* cheating. Notice what happens if you answer either "yes" or "no" — both answers accept the presupposition. This is the mechanism of the **loaded question** fallacy: the question is structured so that any direct answer commits the respondent to the embedded assumption. The only escape is to reject the presupposition explicitly before answering: "I haven't been cheating, so the question doesn't apply."
+“Yes” means that you did it before. “No” means that you still do it. If you never did it, both answers are wrong.
 
-Presuppositions operate at multiple levels of complexity. Simple presuppositions are easy to spot once you look for them: "Why did you lie?" presupposes you lied; "Which of your policies caused the recession?" presupposes one of the policies caused it. More sophisticated presuppositions are embedded in framing and word choice. "When will you address the crime wave?" presupposes there is a crime wave, and that you are responsible for addressing it. Political and media discourse are saturated with presuppositions that go unexamined because they are packaged in questions, not assertions. The questioner benefits from the asymmetry: they get the commitments of an assertion without having to defend one.
+The question took something for granted: that you snored. Such a hidden part is called a presupposition.
 
-The practical skill here is the **presupposition test**: for any question, identify what must already be true for the question to be well-formed. Ask yourself: "Is this presupposition itself warranted? Has it been established, or is it doing hidden argumentative work?" When you spot an unwarranted presupposition, name it and require it to be established before the question is answered. This transforms a trap into a premise — something that must be argued for, not snuck in. This connects directly back to your knowledge of arguments: once you surface the presupposition, it becomes an ordinary claim that needs its own premises and support, and can be accepted or rejected on those grounds.
+Here is how to find it. Answer yes, answer no, and look for what stays true both times. Certain words often carry it: “stop”, “again”, “still” and “too”; “why”, “when” and “how”; “the”, “my” and “your”; “know” and “notice”.
+
+Here is one to work through: “Why did Ben leave the team again?”
+
+Step 1: any reason you give admits that Ben left.
+Step 2: “again” admits that he left once before.
+Step 3: “the” asks for one team that you both know.
+Step 4: which of these are settled? You both saw the list without Ben, so he left. Nobody knows of an earlier time.
+Step 5: so answer the hidden point first: “He has not left before. This time he had too much work.”
+
+Most hidden points are harmless. “When does your train leave?” saves time, because you told me about the train. Without such shortcuts talking would take forever.
+
+A question is loaded when it slips in something that is not settled. It is easier to overlook than a claim. A claim makes you ask whether it is so. A question makes you look for an answer.
+
+Often it is no trick, because the person believes the hidden part. So correct it calmly.
+
+For your own questions, ask the hidden point first: “Did you like it? If so, what did you like?”

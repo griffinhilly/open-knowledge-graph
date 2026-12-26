@@ -1,0 +1,199 @@
+{
+ "title": "Compression and archives",
+ "intro": "You are learning how files can be made smaller and packed together, and when that fails.",
+ "errors": {
+  "thinks-nothing-shrinks": {
+   "means": "You may be overlooking the repetition in the file.",
+   "next": "Look for equal words, lines or areas."
+  },
+  "thinks-all-shrinks": {
+   "means": "You may expect every file to shrink a lot.",
+   "next": "Ask what is repeated in it."
+  },
+  "miscounts-the-size": {
+   "means": "You may be mixing up the part and the whole.",
+   "next": "Write down before, after and what is asked."
+  },
+  "trusts-the-package": {
+   "means": "You may think an archive makes its content safe or private.",
+   "next": "A ZIP is a box, not a lock. Ask who can open it."
+  },
+  "thinks-something-is-lost": {
+   "means": "You may think a ZIP makes files worse, as JPG or MP3 can.",
+   "next": "Ask whether the file can be brought back exactly."
+  },
+  "works-inside-the-archive": {
+   "means": "You may be working on inside the archive, since it looks like a folder.",
+   "next": "Ask where your change gets saved."
+  }
+ },
+ "tasks": {
+  "shrinks-or-not": {
+   "title": "Shrinks or not?",
+   "about": "This checks that you can tell which files shrink in a ZIP file."
+  },
+  "pack-count-unpack": {
+   "title": "Pack, count, unpack",
+   "about": "This checks that you can work out sizes and handle archives sensibly."
+  },
+  "shorter-and-back": {
+   "title": "Shorter, and back again",
+   "materials": "paper, a pencil",
+   "setup": "Copy this and count its characters, spaces included:\n“{t}”",
+   "say": "Find pieces that come more than once. Hints: {h}. Give each a sign that is not in the text, such as 1, 2, 3. Write the text with signs and the list below. Count both together. Is it shorter? If not, which sign did not pay? A partner, or you tomorrow, rebuilds the text from your sheet. When may this be called lossless?",
+   "watch": [
+    {
+     "see": "If you leave the list out of your count:",
+     "means": "The reader needs the list too.",
+     "next": "Add it, and see which signs no longer pay."
+    },
+    {
+     "see": "If you replace a long word that comes only once:",
+     "means": "It moves into the list, and nothing is saved.",
+     "next": "Work out how often a five-letter word must come to pay."
+    },
+    {
+     "see": "If you leave out commas to save room:",
+     "means": "That is lossy, so it does not come back.",
+     "next": "Say what the reader would miss."
+    },
+    {
+     "see": "If you replace whole phrases:",
+     "means": "That is clever, because longer pieces save more.",
+     "next": "Try a sign inside another sign."
+    }
+   ],
+   "values": {
+    "We will row, row, row the boat, the old boat, the old red boat, and we will row the red boat home.": "We will row, row, row the boat, the old boat, the old red boat, and we will row the red boat home.",
+    "row, boat, red, we will": "“row,” “boat,” “red,” “we will”",
+    "If it rains, it rains; if it snows, it snows; and if it rains and snows, it is what it is.": "If it rains, it rains; if it snows, it snows; and if it rains and snows, it is what it is.",
+    "if it, rains, snows, it is": "“if it,” “rains,” “snows,” “it is”",
+    "The cat sat on the mat, the rat sat on the cat, the bat sat on the rat, and the mat sat still.": "The cat sat on the mat, the rat sat on the cat, the bat sat on the rat, and the mat sat still.",
+    "sat on the, the, mat, rat": "“sat on the,” “the,” “mat,” “rat”",
+    "No dog, no cat, no cow, no hen: no dog barks, no cat purrs, no cow moos, no hen clucks.": "No dog, no cat, no cow, no hen: no dog barks, no cat purrs, no cow moos, no hen clucks.",
+    "no dog, no cat, no cow, no hen": "“no dog,” “no cat,” “no cow,” “no hen”"
+   }
+  },
+  "the-machine-that-shrinks-everything": {
+   "title": "A machine that shrinks everything",
+   "materials": "paper, a pencil",
+   "setup": "Somebody claims:\n“{c}”\nNothing may be lost.",
+   "say": "Try it small. Write every three-letter text made of a and b. Count the two-letter texts. Give each long one a short one. Where does that fail? Compare:\n{a}\nExplain the reason in two sentences to someone who believes the claim. Why do ZIP files still help? What do our files have in common?",
+   "watch": [
+    {
+     "see": "If you say only that it is impossible:",
+     "means": "That is right, but it is not yet a reason.",
+     "next": "Count the short forms."
+    },
+    {
+     "see": "If you find a text that does get shorter:",
+     "means": "Some do, of course, but the claim says every one.",
+     "next": "Test the other texts too."
+    },
+    {
+     "see": "If you say that something could be left out:",
+     "means": "Then it is lossy, and the claim falls.",
+     "next": "Say where that is good enough, as for photos."
+    },
+    {
+     "see": "If you ask why real files shrink:",
+     "means": "That is the best question.",
+     "next": "Look for repetition in texts, tables and pictures."
+    }
+   ],
+   "values": {
+    "My machine makes every text of 3 letters into one of 2 letters, and always brings it back.": "My machine makes every text of 3 letters into one of 2 letters, and always brings it back.",
+    "with the letters a and b there are 8 texts of three letters: aaa, aab ... and only 4 of two; so two different ones get the same short form, and nobody can tell them apart afterward": "With a and b there are 8 three-letter texts, such as aaa and aab. There are only 4 two-letter ones. So two texts share a short form, and nobody can tell them apart.",
+    "My machine makes every file one bit shorter. So I use it again and again until one bit is left.": "My machine makes every file one bit shorter. So I use it again and again until one bit is left.",
+    "then one bit, 0 or 1, would have to stand for every file in the world: only two can be told apart": "Then one bit, 0 or 1, would stand for every file in the world. Only two could be told apart.",
+    "My machine shortens many texts and makes none longer.": "My machine shortens many texts and makes none longer.",
+    "the short places are taken by the shortened ones; some others must move to longer ones: each lossless method makes some files longer": "The shortened texts take short places. Some others must move to longer ones. Each lossless method makes some files longer.",
+    "I zipped my photos five times. If it does not help, five times was too few.": "I zipped my photos five times. If it does not help, five times was too few.",
+    "after the first time hardly any pattern is left, and each ZIP adds a list of its own: it grows a little": "After the first time, hardly any pattern is left. Each ZIP adds its own list, so it grows a little."
+   }
+  }
+ },
+ "lines": {
+  "zip": "Put into a ZIP file, what happens to its size? Tap one. Then tap the check mark.",
+  "zip.a": "There is much repetition that can be written shorter.",
+  "zip.b": "Little or no repetition is left to write shorter.",
+  "zip.w1": "Refrains and common words come again and again.",
+  "zip.w2": "The same words stand in line after line.",
+  "zip.w3": "Nearly every point is white.",
+  "zip.w4": "The same tags come in every line.",
+  "zip.w5": "A million letters “a” are the whole content.",
+  "zip.w6": "From line to line, only a few digits change.",
+  "zip.w7": "Words such as “the” and “and” stand on every page.",
+  "zip.w8": "The same names and signs come all through the code.",
+  "zip.w9": "The same value comes over and over.",
+  "zip.w10": "Every line begins the same way.",
+  "zip.w11": "Two colors form a regular pattern.",
+  "zip.w12": "Neighboring lines are almost the same.",
+  "zip.w13": "JPG has used up the repetition already.",
+  "zip.w14": "The film format has compressed it already.",
+  "zip.w15": "It was made small when it became an MP3.",
+  "zip.w16": "The first packing has used up the repetition.",
+  "zip.w17": "Chance has no pattern.",
+  "zip.w18": "Good encryption leaves no visible pattern.",
+  "zip.w19": "A .7z archive is compressed already.",
+  "zip.w20": "The phone has compressed the photo already.",
+  "zip.w21": "This format compresses sound.",
+  "zip.w22": "The photos are nearly all of it, and a .docx is packed already.",
+  "zip.w23": "RAR is an archive that compresses.",
+  "zip.w24": "Video formats compress by themselves.",
+  "pack.i1": "To what part of its size has it shrunk? Tap one. Then tap the check mark.",
+  "pack.i1.why": "20 of 80 is a quarter, so three quarters are saved.",
+  "pack.i2": "About how large is the ZIP file? Tap one. Then tap the check mark.",
+  "pack.i2.why": "The texts need 20 MB, and the photos still need 200 MB.",
+  "pack.i3": "Does a ZIP file solve it? Tap one. Then tap the check mark.",
+  "pack.i3.why": "Photos hardly shrink, so share a link or send fewer.",
+  "pack.i4": "What can go wrong? Tap one. Then tap the check mark.",
+  "pack.i4.why": "Extract it first: right-click and choose “Extract All.”",
+  "pack.i5": "What happens, by Apple’s guide? Tap one. Then tap the check mark.",
+  "pack.i5.why": "The files appear in the same folder, and the .zip stays.",
+  "pack.i6": "What do you find? Tap one. Then tap the check mark.",
+  "pack.i6.why": "A ZIP file is lossless, so nothing is lost.",
+  "pack.i7": "Is it the first photo again? Tap one. Then tap the check mark.",
+  "pack.i7.why": "JPG is lossy, and making it large again does not help.",
+  "pack.i8": "What does an archive do for you here? Tap one. Then tap the check mark.",
+  "pack.i8.why": "Packing files together is useful even when nothing shrinks.",
+  "pack.i9": "What does your friend overlook? Tap one. Then tap the check mark.",
+  "pack.i9.why": "The box says nothing about what is inside it.",
+  "pack.i10": "What does the help page say for version 24H2? Tap one. Then tap the check mark.",
+  "pack.i10.why": "Systems change, so look it up for yours.",
+  "pack.i11": "How much is the lock worth? Tap one. Then tap the check mark.",
+  "pack.i11.why": "Tell the password in another way than the file.",
+  "pack.i12": "Who can read what is in it? Tap one. Then tap the check mark.",
+  "pack.i12.why": "Compressed is not the same as encrypted.",
+  "pack.i13": "What has TAR done? Tap one. Then tap the check mark.",
+  "pack.i13.why": "TAR only bundles, and .tar.gz is bundled and then compressed.",
+  "pack.i14": "How can that be? Tap one. Then tap the check mark.",
+  "pack.i14.why": "The archive notes name, date and size, which shows with small files.",
+  "pack.i15": "How does “5w3b1w” read when written out? Tap one. Then tap the check mark.",
+  "pack.i15.why": "It says five w, three b and one w.",
+  "pack.i16": "What does the rule make of it? Tap one. Then tap the check mark.",
+  "pack.i16.why": "This rule fits long runs, and here the letter changes each time.",
+  "pack.i17": "What must go along with it? Tap one. Then tap the check mark.",
+  "pack.i17.why": "Without the list, nobody can bring the text back.",
+  "pack.i18": "Why is it not enough? Tap one. Then tap the check mark.",
+  "pack.i18.why": "The files grow back to full size, and the archive stays too.",
+  "pack.i19": "Which one do you change when you mend a text? Tap one. Then tap the check mark.",
+  "pack.i19.why": "The ZIP still holds the old text, so pack again before sending.",
+  "pack.i20": "What comes out, about? Tap one. Then tap the check mark.",
+  "pack.i20.why": "After the first time, no pattern is left.",
+  "pack.i21": "Which one shrinks more in a ZIP file? Tap one. Then tap the check mark.",
+  "pack.i21.why": "Whole rows of the flag are the same.",
+  "pack.i22": "What is different in the sound? Tap one. Then tap the check mark.",
+  "pack.i22.why": "Lossless means the sound can be brought back exactly.",
+  "pack.i23": "How much time does the ZIP file save? Tap one. Then tap the check mark.",
+  "pack.i23.why": "The folder takes 60 seconds and the ZIP file takes 15.",
+  "pack.i24": "Which part is wrong? Tap one. Then tap the check mark.",
+  "pack.i24.why": "Photos hardly shrink, and keeping the old ones needs even more room.",
+  "zip.x1": "After the first recipe, everything is repetition.",
+  "zip.x2": "The same few numbers come again and again.",
+  "zip.x3": "The same names and common words come on every page.",
+  "zip.x4": "FLAC has already written the sound shorter.",
+  "zip.x5": "A .pptx is packed already, and so are the photos.",
+  "zip.x6": "WebP is a picture format that compresses."
+ }
+}

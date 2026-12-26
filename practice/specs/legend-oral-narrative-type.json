@@ -1,0 +1,847 @@
+{
+ "topic": "legend-oral-narrative-type",
+ "learner": "self",
+ "jobs": {
+  "added-old-or-open": "conclude from dated sources",
+  "what-can-be-checked": "new use on messages of today",
+  "trace-a-legend": "the general procedure; find the mistake in a conclusion",
+  "watch-it-grow": "produce: let a legend grow and mark the additions"
+ },
+ "understand": {
+  "what": "a legend is told as something that really happened, at a place and a time in our world; teller and listeners may believe it, doubt it or argue",
+  "grow": "legends grow: names, dates and scenes are added, often long after the event",
+  "check": "ask three questions: what is the oldest source, how far is it from the event, and what was added later?",
+  "silence": "when old sources do not mention something, that is a hint, not a proof",
+  "today": "city legends such as the vanishing hitchhiker work in the same way; “a friend of a friend” is their mark"
+ },
+ "can": {
+  "date": {
+   "claim": "explain",
+   "does": "concludes from dates what was added to a legend"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "tells a claim that can be checked from one that only says it is true"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "follows a legend back to its oldest source and says what is known"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "lets an invented legend grow and marks what was added"
+  }
+ },
+ "errors": {
+  "says-added-too-soon": {
+   "looks": "says that it was added later",
+   "suggests": "a late source alone may be no more than a hint",
+   "next": "ask: do we have older sources that tell the story without it?"
+  },
+  "says-it-is-old": {
+   "looks": "says that it is in the oldest sources",
+   "suggests": "it may be the best known part",
+   "next": "look at the date and compare it with the first mention"
+  },
+  "says-it-is-open": {
+   "looks": "says that it is open",
+   "suggests": "you may be too careful here",
+   "next": "ask: do the dates given settle it?"
+  },
+  "takes-it-as-checkable": {
+   "looks": "says that you can check it",
+   "suggests": "a detail may sound exact and lead nowhere",
+   "next": "ask: whom could I call, or where could I look it up?"
+  },
+  "takes-it-as-a-bare-claim": {
+   "looks": "says that it only claims to be true",
+   "suggests": "there may be a name, a date or a place to look up",
+   "next": "ask: which record would there have to be?"
+  },
+  "takes-it-as-fiction": {
+   "looks": "says that it does not claim to be true",
+   "suggests": "it may only be hard to believe",
+   "next": "ask: does the teller say that it happened?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "added-old-or-open",
+   "can": "date",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "when",
+    "groups": {
+     "l": "it was probably added later",
+     "o": "it is in the oldest sources that we have",
+     "u": "open: this evidence does not decide"
+    },
+    "items": [
+     {
+      "t": "Rats in Hamelin: texts tell of the lost children for two hundred years without them; rats come in about 1559.",
+      "g": "l",
+      "e": {
+       "o": "says-it-is-old",
+       "u": "says-it-is-open"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Marian: she is in none of the early ballads of Robin Hood.",
+      "g": "l",
+      "e": {
+       "o": "says-it-is-old",
+       "u": "says-it-is-open"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Robin Hood as an earl who lost his land: this comes up in the late 16th century.",
+      "g": "l",
+      "e": {
+       "o": "says-it-is-old",
+       "u": "says-it-is-open"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Lancelot: he enters Arthur’s circle in French poems of the 12th century.",
+      "g": "l",
+      "e": {
+       "o": "says-it-is-old",
+       "u": "says-it-is-open"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The sword in the stone: first told about 1200, by Robert de Boron.",
+      "g": "l",
+      "e": {
+       "o": "says-it-is-old",
+       "u": "says-it-is-open"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The cherry tree: no paper from Washington’s life has it; it is in a book by Weems, in the edition of 1806, seven years after his death.",
+      "g": "l",
+      "e": {
+       "o": "says-it-is-old",
+       "u": "says-it-is-open"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The date 1307 for William Tell: a writer of the 16th century was the first to work it out.",
+      "g": "l",
+      "e": {
+       "o": "says-it-is-old",
+       "u": "says-it-is-open"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“The ghost wears a blue coat.” Four reports before 1900 have no coat; all after a film of 1931 do.",
+      "g": "l",
+      "e": {
+       "o": "says-it-is-old",
+       "u": "says-it-is-open"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A town chronicle of 1400 tells of a siege; the clever baker comes only in a schoolbook of 1880.",
+      "g": "l",
+      "e": {
+       "o": "says-it-is-old",
+       "u": "says-it-is-open"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The first three sources tell of a wolf in the marsh; the dragon is in a play of 1790.",
+      "g": "l",
+      "e": {
+       "o": "says-it-is-old",
+       "u": "says-it-is-open"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Children leave Hamelin: a church window from about 1300 is said to have shown it.",
+      "g": "o",
+      "e": {
+       "l": "says-added-too-soon",
+       "u": "says-it-is-open"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Robin Hood is an outlaw already in the first ballads that we have.",
+      "g": "o",
+      "e": {
+       "l": "says-added-too-soon",
+       "u": "says-it-is-open"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Arthur as a leader in war: the first text that tells of his battles is from the 9th century.",
+      "g": "o",
+      "e": {
+       "l": "says-added-too-soon",
+       "u": "says-it-is-open"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Tell and the shot at the apple: both are in the White Book of Sarnen of 1474.",
+      "g": "o",
+      "e": {
+       "l": "says-added-too-soon",
+       "u": "says-it-is-open"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The hitchhiker who vanishes from the car: the first collection of reports, in the 1940s, has 79 of them.",
+      "g": "o",
+      "e": {
+       "l": "says-added-too-soon",
+       "u": "says-it-is-open"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“The stone fell from the sky,” says the entry of the priest who was there that night.",
+      "g": "o",
+      "e": {
+       "l": "says-added-too-soon",
+       "u": "says-it-is-open"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The bell that rings by itself is in the oldest of the five versions, and in the other four as well.",
+      "g": "o",
+      "e": {
+       "l": "says-added-too-soon",
+       "u": "says-it-is-open"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The bridge: the earliest letter on the matter, two weeks after the storm, already names it.",
+      "g": "o",
+      "e": {
+       "l": "says-added-too-soon",
+       "u": "says-it-is-open"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A song from the year of the shipwreck already mentions the captain’s dog.",
+      "g": "o",
+      "e": {
+       "l": "says-added-too-soon",
+       "u": "says-it-is-open"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The lost ring is in the first letter about the wedding, and in every later account.",
+      "g": "o",
+      "e": {
+       "l": "says-added-too-soon",
+       "u": "says-it-is-open"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Was there one real Robin Hood? The name was common, and court records have several.",
+      "g": "u",
+      "e": {
+       "l": "says-added-too-soon",
+       "o": "says-it-is-old"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Arthur: Gildas, who wrote about these wars, does not name him.",
+      "g": "u",
+      "e": {
+       "l": "says-added-too-soon",
+       "o": "says-it-is-old"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Tell: the first text is from 1474; no paper from his own time names him.",
+      "g": "u",
+      "e": {
+       "l": "says-added-too-soon",
+       "o": "says-it-is-old"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "What happened to the children of Hamelin? Illness, a landslide, a move to the east: all have been proposed.",
+      "g": "u",
+      "e": {
+       "l": "says-added-too-soon",
+       "o": "says-it-is-old"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A ring in the museum fits the legend. Nobody noted where it was found.",
+      "g": "u",
+      "e": {
+       "l": "says-added-too-soon",
+       "o": "says-it-is-old"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Two versions differ on the year, and both were written a hundred years later.",
+      "g": "u",
+      "e": {
+       "l": "says-added-too-soon",
+       "o": "says-it-is-old"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "An old woman says that her grandmother already knew the tale.",
+      "g": "u",
+      "e": {
+       "l": "says-added-too-soon",
+       "o": "says-it-is-old"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The page of the chronicle on which the story would have to stand is missing.",
+      "g": "u",
+      "e": {
+       "l": "says-added-too-soon",
+       "o": "says-it-is-old"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The saint’s grave is shown in two towns.",
+      "g": "u",
+      "e": {
+       "l": "says-added-too-soon",
+       "o": "says-it-is-old"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Two families say that the hero was one of theirs, and neither has a paper.",
+      "g": "u",
+      "e": {
+       "l": "says-added-too-soon",
+       "o": "says-it-is-old"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-be-checked",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "check",
+    "groups": {
+     "c": "a claim that you can check",
+     "b": "a claim with nothing to hold on to",
+     "f": "a story that does not claim to be true"
+    },
+    "items": [
+     {
+      "t": "“It was in the Morning Post of March 3, 1974, on page five.”",
+      "g": "c",
+      "e": {
+       "b": "takes-it-as-a-bare-claim",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“The bridge fell down on the day it was opened; the city archive has the report.”",
+      "g": "c",
+      "e": {
+       "b": "takes-it-as-a-bare-claim",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“My great-uncle’s name is on the list of the crew.”",
+      "g": "c",
+      "e": {
+       "b": "takes-it-as-a-bare-claim",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“The tower was struck by lightning twice in 1902.”",
+      "g": "c",
+      "e": {
+       "b": "takes-it-as-a-bare-claim",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“The hospital says that no such case has come in this year.”",
+      "g": "c",
+      "e": {
+       "b": "takes-it-as-a-bare-claim",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“The stone has a date carved into its back.”",
+      "g": "c",
+      "e": {
+       "b": "takes-it-as-a-bare-claim",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“The mayor signed the order, and it hangs in the hall.”",
+      "g": "c",
+      "e": {
+       "b": "takes-it-as-a-bare-claim",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“In the church book you will find the wedding under May 1788.”",
+      "g": "c",
+      "e": {
+       "b": "takes-it-as-a-bare-claim",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“The ship’s log for June 9, 1911, notes a white whale.”",
+      "g": "c",
+      "e": {
+       "b": "takes-it-as-a-bare-claim",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“Ask Ms. Ortiz at the front desk; she opened the letter.”",
+      "g": "c",
+      "e": {
+       "b": "takes-it-as-a-bare-claim",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“A friend of a friend saw it with his own eyes.”",
+      "g": "b",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“They do not want you to know this. Send it on before it is deleted!”",
+      "g": "b",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“This really happened, in a town not far from here.”",
+      "g": "b",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“Doctors are amazed, and scientists cannot explain it.”",
+      "g": "b",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“Everybody in the village knew it, but nobody dared to talk.”",
+      "g": "b",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“It must be true; somebody on the bus told it.”",
+      "g": "b",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“Somebody’s sister heard it from a policeman who wants to stay unknown.”",
+      "g": "b",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“They hushed it up; that is why you find nothing about it.”",
+      "g": "b",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“Experts agree on it, as everybody knows.”",
+      "g": "b",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“I cannot tell you where I have it from, but it is certain.”",
+      "g": "b",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "f": "takes-it-as-fiction"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“Once upon a time there was a miller who had a talking hat.”",
+      "g": "f",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "b": "takes-it-as-a-bare-claim"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“Any likeness to living persons is by chance,” says the first page.",
+      "g": "f",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "b": "takes-it-as-a-bare-claim"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“Shall I scare you a bit? Good. It was a dark night, let us say on Mars.”",
+      "g": "f",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "b": "takes-it-as-a-bare-claim"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“And if you do not believe it, pay me a dollar,” laughs the storyteller.",
+      "g": "f",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "b": "takes-it-as-a-bare-claim"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“In my new comic the statue climbs down at midnight and buys french fries.”",
+      "g": "f",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "b": "takes-it-as-a-bare-claim"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Let us pretend that the elevator goes down to the year 1500.”",
+      "g": "f",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "b": "takes-it-as-a-bare-claim"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“I dreamed up a ghost for the school magazine; do you like the name?”",
+      "g": "f",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "b": "takes-it-as-a-bare-claim"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“This play tells of a queen who never lived.”",
+      "g": "f",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "b": "takes-it-as-a-bare-claim"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“Here begins the tale of the king of the teapots.”",
+      "g": "f",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "b": "takes-it-as-a-bare-claim"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“I made this one up on the bus,” she says. “Are you ready?”",
+      "g": "f",
+      "e": {
+       "c": "takes-it-as-checkable",
+       "b": "takes-it-as-a-bare-claim"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "trace-a-legend",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "George Washington and the cherry tree",
+      "d": "Washington dies in 1799; Mason Weems prints a life of him in 1800; the cherry tree first appears in the fifth edition, 1806; Weems says that an old lady of the family told him",
+      "x": "The story is about honesty, so it must be true.",
+      "k": "a good lesson is no evidence; no paper from Washington’s lifetime has the story"
+     },
+     {
+      "l": "the Pied Piper of Hamelin",
+      "d": "the event is dated to June 26, 1284; a church window of about 1300 is described; 130 children are named in a later text; the rats come about 1559",
+      "x": "There were rats in every town, so the rats are certainly true.",
+      "k": "that rats lived there does not show that they belong to this event; the old texts tell of children only"
+     },
+     {
+      "l": "William Tell",
+      "d": "the first text is from 1474; a Danish book of about 1200 tells the same of a man named Palnatoki; a writer of the 16th century gives the date 1307",
+      "x": "The Danish story is older, so the Swiss stole it.",
+      "k": "the same tale can be told in two places; a tale that travels is not stolen; and how it traveled is not known"
+     },
+     {
+      "l": "the hitchhiker who vanishes",
+      "d": "in the 1940s two researchers collect 79 reports; a Swedish report of 1602 is similar; each teller names a road nearby",
+      "x": "So many people cannot be wrong.",
+      "k": "many tell it, but nearly all heard it from somebody else; many tellers are not many witnesses"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the legend: {l} | dates: {d}",
+   "ask": "draw a time line with the event and each source | mark the gap between event and oldest source | write what is in the oldest source, and what came later | somebody says: “{x}” where is the mistake? | compare: {k} | write a report of 60 words with three parts: known, added, open",
+   "watch": [
+    {
+     "see": "you wrote “it is only a legend, so it is false”",
+     "means": "that means the word has decided for you",
+     "next": "next, write what cannot be shown and what can"
+    },
+    {
+     "see": "everything stands under “open”",
+     "means": "that means you are too careful",
+     "next": "next, look for something that old sources lack and later ones have"
+    },
+    {
+     "see": "you ask why people added it",
+     "means": "that means the best question of all",
+     "next": "next, write what the addition gives the story"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "watch-it-grow",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "the lamp in front of the library goes out for one night",
+      "p": "a name and a date"
+     },
+     {
+      "e": "somebody finds a single red boot on the roof of the gym",
+      "p": "a witness and a warning"
+     },
+     {
+      "e": "the town clock strikes thirteen",
+      "p": "a reason and a hero"
+     },
+     {
+      "e": "a parrot in the park says one word in an old language",
+      "p": "a treasure and a curse"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the small event, invented: {e} | what is to grow onto it: {p}",
+   "ask": "write the event as a note of two sentences, as if on the day itself | write it again as people would tell it twenty years later; add the two things | write it once more, a hundred years later, as a sign for tourists | underline everything that was not in the first note | write under all three: “invented for practice” | say which addition makes the story better, and what it costs",
+   "watch": [
+    {
+     "see": "the third version is only longer",
+     "means": "that means it has not become a legend yet",
+     "next": "next, give it a place that people can visit"
+    },
+    {
+     "see": "you cannot remember what the first note said",
+     "means": "that means you have just seen how it happens",
+     "next": "next, keep your first notes"
+    },
+    {
+     "see": "somebody wants to post it without the last line",
+     "means": "that means an invented thing is about to become a rumor",
+     "next": "next, leave the line on or leave it at home"
+    }
+   ],
+   "safety": "no real persons, no real accidents or crimes. Do not spread it as true."
+  }
+ ],
+ "left_out": {
+  "dangerous rumors about groups": "the same mechanism has led to violence; a topic for a lesson with more room",
+  "scary city legends": "harmless ones only",
+  "whether Arthur or Robin lived": "open; said so in the game"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Legend",
+  "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+  "https://en.wikipedia.org/wiki/Robin_Hood",
+  "https://en.wikipedia.org/wiki/King_Arthur",
+  "https://en.wikipedia.org/wiki/William_Tell",
+  "https://en.wikipedia.org/wiki/Parson_Weems",
+  "https://en.wikipedia.org/wiki/Vanishing_hitchhiker",
+  "https://www.mountvernon.org/george-washington/facts/george-washington-and-the-cherry-tree-myth (summary only)",
+  "https://www.nps.gov/articles/george-washington-and-the-cherry-tree.htm (summary only)"
+ ],
+ "lines": {
+  "when": "read the evidence: what can you say about this part of the legend?",
+  "when.l": "older sources tell the story without it, or it turns up long after the first ones",
+  "when.o": "the first ones already tell it; that does not yet make it true",
+  "when.u": "the sources are silent, late or can be read in two ways",
+  "when.w1": "the older texts have children and no rats",
+  "when.w2": "she joins him in later plays and songs",
+  "when.w3": "in the old ballads he is a yeoman, not a lord",
+  "when.w4": "older texts on Arthur do not have him",
+  "when.w5": "Arthur’s story had been told for centuries without it",
+  "when.w6": "it turns up only when Washington could no longer be asked",
+  "when.w7": "the oldest texts do not have this date",
+  "when.w8": "the film seems to have dressed the ghost",
+  "when.w9": "the older source does without the baker",
+  "when.w10": "that is close to the date the legend gives, 1284",
+  "when.w11": "the outlaw is there from the start",
+  "when.w12": "battles are there in the first text, long before the round table",
+  "when.w13": "the first source for Tell has the apple",
+  "when.w14": "vanishing is the core of all of them",
+  "when.w15": "the first source already says so",
+  "when.w16": "first and later sources agree on it",
+  "when.w17": "the oldest source has it",
+  "when.w18": "the dog is there from the beginning",
+  "when.w19": "several men could fit, and none is proven",
+  "when.w20": "silence is a hint; he may have had a reason",
+  "when.w21": "much was lost in between; nothing proves him, nothing rules him out",
+  "when.w22": "the old texts only say that they were gone",
+  "when.w23": "without the place of finding it shows little",
+  "when.w24": "neither is closer to the event",
+  "when.w25": "it may be so; there is no way to check it here",
+  "when.w26": "a missing page speaks for nobody",
+  "when.w27": "at least one is wrong, and the evidence does not say which",
+  "check": "you hear or read this: what do you have in your hand?",
+  "check.c": "there is a name, a date, a place or a record that you could look up",
+  "check.b": "it says that it is true, and gives you nobody and nothing to ask",
+  "check.f": "the teller lets you know that it is made up",
+  "check.w1": "you can look up the paper",
+  "check.w2": "an archive can be asked",
+  "check.w3": "lists of crews can be looked up",
+  "check.w4": "building records and papers can show it",
+  "check.w5": "the hospital can be called",
+  "check.w6": "you can go and look",
+  "check.w7": "the paper can be read",
+  "check.w8": "the book has a page for it",
+  "check.w9": "nobody can say who the friend is",
+  "check.w10": "Who are “they”? There is no source.",
+  "check.w11": "which town, and when?",
+  "check.w12": "no doctor and no study is named",
+  "check.w13": "then whom could you ask?",
+  "check.w14": "the trail ends at once",
+  "check.w15": "nobody in the chain can be reached",
+  "check.w16": "the lack of proof is used as proof",
+  "check.w17": "the opening says that it is a tale",
+  "check.w18": "the book calls itself invented",
+  "check.w19": "let us say: the teller is making it up",
+  "check.w20": "an old joke at the end of a tall tale",
+  "check.w21": "the maker says that it is a comic",
+  "check.w22": "pretend is the key word",
+  "check.w23": "it is openly invented",
+  "check.w24": "the play says so itself",
+  "when.w28": "the older sources have a wolf",
+  "when.w29": "the first source has the ring",
+  "when.w30": "two claims and no evidence for either",
+  "check.w25": "the log can be read",
+  "check.w26": "there is a witness whom you can ask",
+  "check.w27": "no expert is named",
+  "check.w28": "the source is kept from you",
+  "check.w29": "the opening announces a tale",
+  "check.w30": "she says that she made it up"
+ }
+}

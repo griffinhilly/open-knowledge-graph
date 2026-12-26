@@ -1,0 +1,173 @@
+{
+ "title": "Helping verbs and modals",
+ "intro": "You are learning what words such as “can,” “may” and “must” add to a verb. They tell of being able, being allowed or being sure.",
+ "errors": {
+  "goes-by-the-word": {
+   "means": "You may have learned one sense for each word.",
+   "next": "Say it in other words: “is able to,” “is allowed to” or “probably.”"
+  },
+  "rule-read-as-guess": {
+   "means": "You may be thinking of the “it may rain” kind of “may” and “must.”",
+   "next": "Ask who could be angry if it is not done. If somebody could, it is a rule."
+  },
+  "guess-read-as-rule": {
+   "means": "You may know “must” best from rules.",
+   "next": "Look for a clue in the sentence, such as a light that is on."
+  },
+  "must-not-is-need-not": {
+   "means": "The two look alike, but “must not” forbids and “do not have to” only takes away the duty.",
+   "next": "Ask: may I do it all the same? If so, it is only not needed."
+  },
+  "too-sure": {
+   "means": "You may have skipped the modal verb.",
+   "next": "Put these on a line: “might, may, should, must.”"
+  },
+  "not-sure-enough": {
+   "means": "You may be taking “must” as a polite word.",
+   "next": "Put these on a line: “might, may, should, must.”"
+  }
+ },
+ "tasks": {
+  "able-allowed-or-likely": {
+   "title": "Able, allowed or likely?",
+   "about": "This checks that you can tell which of three jobs the word does in a scene."
+  },
+  "what-follows-from-it": {
+   "title": "What follows?",
+   "about": "This checks that you can say what follows from a rule or a guess."
+  },
+  "charter-of-a-tree-house": {
+   "title": "A charter with the right strength",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write the rules for {p}.",
+   "say": "Draw four columns: “must,” “should,” “may” and “do not have to.” Write two rules in each. For example:\n{x}\nNow somebody tries to get round them. For each rule ask: what happens if I do not do it?\nIf nothing at all happens, “must” was too strong. If somebody gets hurt or cheated, “should” was too weak. Change it.\nTurn one “must” into “must not,” and one “do not have to” into “must not.” What has become of your place?\nLet a partner, or yourself tomorrow, read one rule and say what is still allowed.",
+   "watch": [
+    {
+     "see": "If nearly each rule has “must”:",
+     "means": "Then nobody can see which one matters.",
+     "next": "Keep three of them."
+    },
+    {
+     "see": "If you mixed up “must not” and “do not have to”:",
+     "means": "The two are easy to mix up.",
+     "next": "Ask: may I do it all the same?"
+    },
+    {
+     "see": "If somebody reads your “should” as an order:",
+     "means": "Some people say orders that way.",
+     "next": "Add “it would be nice if,” or write “you have to.”"
+    },
+    {
+     "see": "If a rule has no verb after “must”:",
+     "means": "The base form, the plain verb, is missing.",
+     "next": "Ask: must do what?"
+    }
+   ],
+   "safety": "This is a place on paper. Build and cook nothing alone.",
+   "values": {
+    "must: close the hatch. should: bring a cushion. may: paint one board. do not have to: pay": "“must”: close the hatch\n“should”: bring a cushion\n“may”: paint one board\n“do not have to”: pay",
+    "must: bring it back by six. should: wipe it after rain. may: ring the bell. do not have to: ask first": "“must”: bring it back by six\n“should”: wipe it after rain\n“may”: ring the bell\n“do not have to”: ask first",
+    "must: take turns. should: practice at home. may: tap on the table. do not have to: read music": "“must”: take turns\n“should”: practice at home\n“may”: tap on the table\n“do not have to”: read music",
+    "must: wash hands. should: label the jars. may: try a new soup. do not have to: like it": "“must”: wash hands\n“should”: label the jars\n“may”: try a new soup\n“do not have to”: like it"
+   }
+  },
+  "how-sure-is-the-detective": {
+   "title": "How sure is the detective?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A room and its clues: {c}.",
+   "say": "Write five conclusions. Use “must have,” “may have,” “might have,” “could have” and “cannot have,” each once. For example:\n“{x}”\nUnder each one, write the clue it rests on. Put them on a line from sure to unsure.\nNow add one new clue that knocks over your surest conclusion. Write what you must change.\nWrite a sentence with “must” that is a rule in this room. How can a reader tell the two kinds of “must” apart?",
+   "watch": [
+    {
+     "see": "If you used “must have” for a mere guess:",
+     "means": "It is too strong for the clue.",
+     "next": "Ask: could there be another reason?"
+    },
+    {
+     "see": "If your conclusions come without a clue:",
+     "means": "They may be good, but nobody can check them.",
+     "next": "Write a line with “because” under each."
+    },
+    {
+     "see": "If you wrote “must of”:",
+     "means": "It sounds like that in quick talk.",
+     "next": "Write “must have.”"
+    },
+    {
+     "see": "If all your conclusions say “might”:",
+     "means": "That is very careful.",
+     "next": "Find one that has to be so if the clue is true."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "What does the modal verb in capitals express here? Tap one. Then tap the check mark.",
+  "job.a": "The sentence tells what somebody has the skill, the strength or the chance to do.",
+  "job.r": "The sentence tells what somebody has to do, should do, may do or must not do.",
+  "job.s": "The sentence tells what somebody takes to be certain, likely or possible.",
+  "follow.i1": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i1.why": "“Do not have to” takes away the duty and forbids nothing.",
+  "follow.i2": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i2.why": "“Must not” forbids it.",
+  "follow.i3": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i3.why": "“May” opens the door; it orders nothing.",
+  "follow.i4": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i4.why": "“Might” is a guess with much room.",
+  "follow.i5": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i5.why": "“Must have” draws a conclusion from a clue.",
+  "follow.i6": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i6.why": "“Should” advises; it is weaker than “must.”",
+  "follow.i7": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i7.why": "“Must” leaves no choice.",
+  "follow.i8": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i8.why": "“Need not” is like “do not have to.”",
+  "follow.i9": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i9.why": "“Cannot have”: it is impossible that he did.",
+  "follow.i10": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i10.why": "“May” leaves both open.",
+  "follow.i11": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i11.why": "“No one may”: nobody is allowed.",
+  "follow.i12": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i12.why": "Permission for two leaves you free to take fewer.",
+  "follow.i13": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i13.why": "“Could” points to one of several places.",
+  "follow.i14": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i14.why": "“Must” draws a conclusion here: that can only be a joke.",
+  "follow.i15": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i15.why": "No duty to pay, and nothing is forbidden.",
+  "follow.i16": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i16.why": "“Should” tells what one expects, and it has not happened yet.",
+  "follow.i17": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i17.why": "“Must not” forbids.",
+  "follow.i18": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i18.why": "“Could have” leaves it open.",
+  "follow.i19": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i19.why": "“Can” gives permission here.",
+  "follow.i20": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i20.why": "Nobody has told the speaker; it is worked out from his habits.",
+  "follow.i21": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i21.why": "“May not have”: it is possible that they did not.",
+  "follow.i22": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i22.why": "“Had better” warns: otherwise there could be trouble.",
+  "follow.i23": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i23.why": "The rule speaks of bags that come, and leaves them no choice.",
+  "follow.i24": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i24.why": "No duty to finish; reading on is fine.",
+  "follow.i25": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i25.why": "“Would” with “if” tells of a dream, not of a fact.",
+  "follow.i26": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i26.why": "“May well” is stronger than “may” and weaker than “will.”",
+  "follow.i27": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i27.why": "The rule is about phones in the room.",
+  "follow.i28": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i28.why": "“Cannot be”: the speaker rules it out.",
+  "follow.i29": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i29.why": "Permission with a choice of two.",
+  "follow.i30": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i30.why": "“Might not” leaves a small chance open.",
+  "follow.i31": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i31.why": "Friends use “must” to press you, not to give orders.",
+  "follow.i32": "What follows from it? Tap one. Then tap the check mark.",
+  "follow.i32.why": "We hear what he is free to do, not what he does."
+ }
+}

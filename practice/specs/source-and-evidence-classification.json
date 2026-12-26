@@ -1,0 +1,994 @@
+{
+ "topic": "source-and-evidence-classification",
+ "learner": "self",
+ "understand": {
+  "five": "five kinds: written, made things, pictures, spoken memory, marks in nature",
+  "limits": "each kind sees something and misses something: writing tells what people wanted to put down, things tell what they did, nature tells what nobody meant to leave",
+  "role": "primary or secondary is not a label on the thing; it depends on your question: from the time and people you ask about, or made later about them",
+  "gibbon": "a book of 1776 about Rome: secondary for Rome, primary for what people thought in 1776",
+  "not_better": "primary does not mean true, and secondary does not mean worse",
+  "join": "the strongest case joins kinds that do not depend on each other"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "sorts traces by kind"
+  },
+  "role": {
+   "claim": "explain",
+   "does": "says for a given question whether a source is primary or secondary"
+  },
+  "match": {
+   "claim": "transfer",
+   "does": "chooses sources for a question and names their blind spots"
+  },
+  "future": {
+   "claim": "produce",
+   "does": "thinks through what will be left of a room"
+  }
+ },
+ "errors": {
+  "looks-at-the-material": {
+   "looks": "goes by what it is made of, not by what it tells here",
+   "suggests": "one thing can carry several kinds",
+   "next": "ask: what are we reading from it: words, shape, picture, voice, or nature?"
+  },
+  "old-means-primary": {
+   "looks": "calls it primary because it is old",
+   "suggests": "old is not the point",
+   "next": "is it from the time that the question is about?"
+  },
+  "new-means-secondary": {
+   "looks": "calls it secondary because it is recent, a book, or a film",
+   "suggests": "for a question about its own time it is primary",
+   "next": "which time does the question ask about?"
+  },
+  "about-means-from": {
+   "looks": "calls a later account primary",
+   "suggests": "it is about that time, not from it",
+   "next": "when was it made, and could its maker have been there?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "five-kinds-of-traces",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "w": "written",
+     "o": "a made thing",
+     "p": "a picture",
+     "s": "spoken memory",
+     "n": "a mark in nature"
+    },
+    "items": [
+     {
+      "t": "the words of a letter that a soldier in a Roman fort sent home",
+      "g": "w",
+      "e": {
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "the wording of a law that was painted on a board",
+      "g": "w",
+      "e": {
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "the entries in a manor's court roll about who rents which field",
+      "g": "w",
+      "e": {
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "the barley count on a clay tablet",
+      "g": "w",
+      "e": {
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a ship's log with wind and position for each day",
+      "g": "w",
+      "e": {
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "the text of a poster against a new tax",
+      "g": "w",
+      "e": {
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "a diary with a gap of two weeks",
+      "g": "w",
+      "e": {
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "names scratched into the wall of a cell",
+      "g": "w",
+      "e": {
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "a worn wooden spoon from a kitchen",
+      "g": "o",
+      "e": {
+       "w": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "the size and thickness of a city wall",
+      "g": "o",
+      "e": {
+       "w": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "a loom weight of baked clay",
+      "g": "o",
+      "e": {
+       "w": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "glass beads from far away, found in a grave",
+      "g": "o",
+      "e": {
+       "w": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "a floor of a house with a hearth in the middle",
+      "g": "o",
+      "e": {
+       "w": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "a shoe that was mended four times",
+      "g": "o",
+      "e": {
+       "w": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "the weight of the silver in a coin",
+      "g": "o",
+      "e": {
+       "w": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "a key without its lock",
+      "g": "o",
+      "e": {
+       "w": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "a wall painting of a harvest",
+      "g": "p",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "a photo of a market in 1910",
+      "g": "p",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "a carved scene of a boat race",
+      "g": "p",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "a map that shows the sea full of monsters",
+      "g": "p",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "a film of a parade without sound",
+      "g": "p",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "a child's drawing of the new school",
+      "g": "p",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "the cartoon on the front page",
+      "g": "p",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "a portrait in which the king looks tall",
+      "g": "p",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "s": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "a tape on which a miner tells of his first day",
+      "g": "s",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "a song about a ruler, sung by one griot after another",
+      "g": "s",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "what your neighbor tells about the winter without coal",
+      "g": "s",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "a story about a great flood that has been told for nine generations",
+      "g": "s",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "a grandmother's account of how the school was before",
+      "g": "s",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "an interview with a nurse about the year of the epidemic",
+      "g": "s",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "a rhyme that sailors used to remember a dangerous coast",
+      "g": "s",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "a talk with three people who remember the old bridge",
+      "g": "s",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "n": "looks-at-the-material"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "pollen in the mud of a lake",
+      "g": "n",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "the rings of an old tree",
+      "g": "n",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "sand that a wave left on top of a meadow",
+      "g": "n",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "ash from a volcano in the ice",
+      "g": "n",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material"
+      },
+      "w": "r36"
+     },
+     {
+      "t": "traces in human bones of what somebody ate",
+      "g": "n",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material"
+      },
+      "w": "r37"
+     },
+     {
+      "t": "charred seeds from an old fire pit",
+      "g": "n",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material"
+      },
+      "w": "r38"
+     },
+     {
+      "t": "tooth marks of a dog on a bone",
+      "g": "n",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material"
+      },
+      "w": "r39"
+     },
+     {
+      "t": "a drowned forest at the coast",
+      "g": "n",
+      "e": {
+       "w": "looks-at-the-material",
+       "o": "looks-at-the-material",
+       "p": "looks-at-the-material",
+       "s": "looks-at-the-material"
+      },
+      "w": "r40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "primary-or-secondary-here",
+   "can": "role",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 12,
+   "params": {
+    "silent": true,
+    "ask": "role",
+    "groups": {
+     "pri": "primary for this question",
+     "sec": "secondary for this question"
+    },
+    "items": [
+     {
+      "t": "Question: what did people in 1776 think about empires?\nSource: Gibbon's book of 1776 on the fall of Rome.",
+      "g": "pri",
+      "e": {
+       "sec": "new-means-secondary"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Question: how did the Western Roman Empire end in the 5th century?\nSource: Gibbon's book of 1776.",
+      "g": "sec",
+      "e": {
+       "pri": "old-means-primary"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Question: how was Rome shown in the movies of the 1950s?\nSource: a movie of 1959 about Rome.",
+      "g": "pri",
+      "e": {
+       "sec": "new-means-secondary"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Question: how did Romans race with chariots?\nSource: a movie of 1959.",
+      "g": "sec",
+      "e": {
+       "pri": "about-means-from"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Question: how was Mansa Musa's visit remembered in Cairo?\nSource: a writer who asked people in Cairo a few years later.",
+      "g": "pri",
+      "e": {
+       "sec": "new-means-secondary"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Question: what happened on Mansa Musa's way to Mecca?\nSource: a schoolbook of 2015.",
+      "g": "sec",
+      "e": {
+       "pri": "about-means-from"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Question: what did schoolbooks of 2015 say about Africa?\nSource: a schoolbook of 2015.",
+      "g": "pri",
+      "e": {
+       "sec": "new-means-secondary"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Question: when did the sea flood the coast in 1700?\nSource: a report by a Japanese official from that week.",
+      "g": "pri",
+      "e": {
+       "sec": "wrong-group"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Question: when did the sea flood the coast in 1700?\nSource: an article by an earthquake researcher of 1996.",
+      "g": "sec",
+      "e": {
+       "pri": "about-means-from"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Question: how do researchers of the 1990s argue?\nSource: an article by an earthquake researcher of 1996.",
+      "g": "pri",
+      "e": {
+       "sec": "new-means-secondary"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Question: who rented land in this village in 1400?\nSource: the court roll of the manor from 1400.",
+      "g": "pri",
+      "e": {
+       "sec": "wrong-group"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Question: who rented land in this village in 1400?\nSource: a history of the village from 1890.",
+      "g": "sec",
+      "e": {
+       "pri": "old-means-primary"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Question: how did people in 1890 tell the story of their village?\nSource: a history of the village from 1890.",
+      "g": "pri",
+      "e": {
+       "sec": "new-means-secondary"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Question: what did the bridge look like when it opened in 1932?\nSource: a photo of the opening.",
+      "g": "pri",
+      "e": {
+       "sec": "wrong-group"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Question: what did the bridge look like when it opened in 1932?\nSource: a painting of 1985 made after that photo.",
+      "g": "sec",
+      "e": {
+       "pri": "about-means-from"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Question: how did a nurse live through the epidemic of 1918?\nSource: her diary of 1918.",
+      "g": "pri",
+      "e": {
+       "sec": "wrong-group"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Question: how did a nurse live through the epidemic of 1918?\nSource: a novel of 2004 about a nurse in 1918.",
+      "g": "sec",
+      "e": {
+       "pri": "about-means-from"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Question: what does the nurse remember 50 years later?\nSource: an interview with her from 1968.",
+      "g": "pri",
+      "e": {
+       "sec": "new-means-secondary"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Question: what did a forger of the 8th century want people to believe?\nSource: his forged paper.",
+      "g": "pri",
+      "e": {
+       "sec": "wrong-group"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Question: how many people lived in the town in 1900?\nSource: the count of 1900.",
+      "g": "pri",
+      "e": {
+       "sec": "wrong-group"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Question: how many people lived in the town in 1900?\nSource: a table in a book of 1995.",
+      "g": "sec",
+      "e": {
+       "pri": "about-means-from"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Question: what did Greek travelers find strange in Egypt?\nSource: the report of a Greek traveler.",
+      "g": "pri",
+      "e": {
+       "sec": "new-means-secondary"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Question: which plants grew by the lake 5,000 years ago?\nSource: pollen from the mud of that age.",
+      "g": "pri",
+      "e": {
+       "sec": "wrong-group"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Question: how did a miller live in 1300?\nSource: a website of today about old mills.",
+      "g": "sec",
+      "e": {
+       "pri": "about-means-from"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Question: what did the Aztec capital look like?\nSource: a model that a museum built in 1964.",
+      "g": "sec",
+      "e": {
+       "pri": "about-means-from"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Question: why did the bridge of 1932 collapse?\nSource: an engineer's study of 1998.",
+      "g": "sec",
+      "e": {
+       "pri": "about-means-from"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Question: what was said at the council in 1650?\nSource: a play of 1750 about that council.",
+      "g": "sec",
+      "e": {
+       "pri": "old-means-primary"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Question: what did children play in 1920?\nSource: a book of 2010 about old games.",
+      "g": "sec",
+      "e": {
+       "pri": "about-means-from"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Question: how were ships built in 1500?\nSource: a handbook of 1870 about old ships.",
+      "g": "sec",
+      "e": {
+       "pri": "old-means-primary"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Question: what did the fire of 1666 look like?\nSource: an oil painting of 1840 that shows it.",
+      "g": "sec",
+      "e": {
+       "pri": "old-means-primary"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-question-four-kinds",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "how did ordinary farmers live in an English village about 1450?",
+      "a": "court rolls: who rented, died, was fined, but only what the lord wanted noted; pots, tools and house floors: daily life, but no names or thoughts; bones: food and illness; church paintings: how others saw them",
+      "m": "letters in their own hand are rare; most could not write"
+     },
+     {
+      "q": "what was the empire of Mali like about 1330?",
+      "a": "Arabic writers of that century: names and trade, seen by visitors or at second hand; songs of the griots: how people of Mali remember it, shaped by many tellings; digs: houses and goods",
+      "m": "texts by people from Mali of that century are scarce"
+     },
+     {
+      "q": "what did children play here a hundred years ago?",
+      "a": "marbles and dolls in museums, mostly of richer homes; photos, often posed; interviews recorded long ago; school rules that forbid certain games",
+      "m": "games that need no things leave hardly a trace"
+     },
+     {
+      "q": "did a great wave hit this coast before anybody here wrote?",
+      "a": "sand layers in the ground; drowned trees with their rings; stories handed down; reports from the other side of the ocean",
+      "m": "what people felt that night, except in the stories"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the question: {q}",
+   "ask": "make a table: written, made thing, picture, spoken, nature | write one source for each kind that could help; not every row has to be filled | beside each: what can it show, and what will it not show? | compare: {a} | what stays dark? {m} | if you could have only two of them, choose two that do not depend on each other, and say why",
+   "watch": [
+    {
+     "see": "writes the internet as a source",
+     "means": "that is the place where you found it",
+     "next": "who made it, when, from what?"
+    },
+    {
+     "see": "puts written sources first in every case",
+     "means": "habit; ask what the question needs",
+     "next": "whose voice is missing in the papers?"
+    },
+    {
+     "see": "chooses two that copy from each other",
+     "means": "then you have only one",
+     "next": "ask where each knows it from"
+    },
+    {
+     "see": "finds a source that the card does not name",
+     "means": "good, if it is from the time or explains it",
+     "next": "add its blind spot"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-will-be-left-of-this-room",
+   "can": "future",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a kitchen",
+      "l": "spoons, broken plates, tiles, glass",
+      "g": "food, wooden boards, paper lists, voices",
+      "w": "thinks that the row of magnets on the refrigerator was used for prayer"
+     },
+     {
+      "r": "a classroom",
+      "l": "metal legs of chairs, glass, ceramic tiles, plastic pens",
+      "g": "paper, chalk marks, noise, jokes",
+      "w": "thinks that everybody had to sit all day without talking"
+     },
+     {
+      "r": "a workshop",
+      "l": "steel tools, screws, glass jars",
+      "g": "wooden handles, drawings, the knowledge how to use the tools",
+      "w": "thinks that the pegboard was a map"
+     },
+     {
+      "r": "a bus",
+      "l": "metal frame, window glass, rubber parts",
+      "g": "tickets, seats, the reason why people were on their way",
+      "w": "thinks that people lived in it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "think of {r} that nobody opens again for 500 years",
+   "ask": "draw two columns: likely left, likely gone | compare: left: {l}; gone: {g} | play the historian of the year 2526: write three sentences only from what is left | which mistake might that historian make? for example: {w} | which one thing would you put into the room on purpose, so that they understand it better? | last: which real group of people is known to us mainly by the first column?",
+   "watch": [
+    {
+     "see": "puts phones and drives under left",
+     "means": "the case may last; reading it is another matter",
+     "next": "what would one need to read it?"
+    },
+    {
+     "see": "the historian of 2526 guesses everything right",
+     "means": "you know too much",
+     "next": "cross out every sentence that no thing in the first column shows"
+    },
+    {
+     "see": "names people who did not write, or whose papers were burned",
+     "means": "just so: what is left is no fair sample",
+     "next": "what could make up for it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how far a source can be trusted": "evaluating-source-credibility comes next",
+  "the finer rules of primary and secondary": "some teachers call every eyewitness memory of later years secondary; the game asks about memory itself in such a case",
+  "coins with pictures and words": "only where it is said what is read from them"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Primary_source",
+  "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake",
+  "https://en.wikipedia.org/wiki/Manorial_roll",
+  "https://en.wikipedia.org/wiki/Mali_Empire",
+  "https://ed.stanford.edu/news/college-students-struggle-make-sense-evidence-past-stanford-researchers-find (summary only)"
+ ],
+ "lines": {
+  "kind": "which kind of trace is it, going by what it can tell here?",
+  "kind.w": "written",
+  "kind.o": "a made thing",
+  "kind.p": "a picture",
+  "kind.s": "spoken memory",
+  "kind.n": "a mark in nature",
+  "kind.r1": "we read what it says",
+  "kind.r2": "it speaks through its words",
+  "kind.r3": "it is a written record",
+  "kind.r4": "marks for goods and numbers are writing here",
+  "kind.r5": "the daily notes tell the story",
+  "kind.r6": "the words are what counts here",
+  "kind.r7": "even the gap is part of a written source",
+  "kind.r8": "writing need not be on paper",
+  "kind.r9": "its shape and wear show how it was used",
+  "kind.r10": "the building itself is the source",
+  "kind.r11": "a tool tells about work",
+  "kind.r12": "the things show trade and wealth",
+  "kind.r13": "remains of buildings are made things too",
+  "kind.r14": "the mending tells how precious it was",
+  "kind.r15": "here not the writing on it counts but the metal",
+  "kind.r16": "an object, and the only thing left of the door",
+  "kind.r17": "it shows how somebody wanted a harvest to look",
+  "kind.r18": "it shows one moment from one place",
+  "kind.r19": "a picture can be in stone",
+  "kind.r20": "a drawn image of how the world was seen",
+  "kind.r21": "moving pictures are pictures",
+  "kind.r22": "it shows what the child found important",
+  "kind.r23": "the drawing carries the message",
+  "kind.r24": "it shows how he wanted to be seen",
+  "kind.r25": "the voice and the memory are the source, though a machine kept them",
+  "kind.r26": "handed on by voice",
+  "kind.r27": "living memory",
+  "kind.r28": "spoken tradition",
+  "kind.r29": "told by somebody who was there",
+  "kind.r30": "asked and told",
+  "kind.r31": "learned by ear, handed on by voice",
+  "kind.r32": "three memories to compare",
+  "kind.r33": "nobody put it there on purpose; it shows which plants grew",
+  "kind.r34": "wide and narrow rings show good and bad years",
+  "kind.r35": "a layer laid by the sea",
+  "kind.r36": "nature kept the date",
+  "kind.r37": "the body keeps what no letter tells",
+  "kind.r38": "plant remains show what was eaten or grown",
+  "kind.r39": "left by an animal, not made by people",
+  "kind.r40": "the trees show that the land sank",
+  "role": "for this question, is the source primary (from the time or the people you ask about) or secondary (made later about them)?",
+  "role.pri": "primary for this question",
+  "role.sec": "secondary for this question",
+  "role.r1": "it was made in the time you ask about",
+  "role.r2": "he wrote 1,300 years later, from other sources",
+  "role.r3": "the movie is itself what you ask about",
+  "role.r4": "it was made about them, long after",
+  "role.r5": "he collected what people in Cairo remembered",
+  "role.r6": "it draws on older reports",
+  "role.r7": "the book is what you study",
+  "role.r8": "made there and then",
+  "role.r9": "it works out the date from traces",
+  "role.r10": "now the article itself is the trace",
+  "role.r11": "kept at the time by the people concerned",
+  "role.r12": "old, but 490 years too late to have seen it",
+  "role.r13": "it comes from those very people",
+  "role.r14": "taken at the moment itself",
+  "role.r15": "made later, from another source",
+  "role.r16": "her own words from the time",
+  "role.r17": "made up later, however well it is told",
+  "role.r18": "you ask about her memory, and here it is",
+  "role.r19": "false about Constantine, but a true trace of the forger",
+  "role.r20": "made at the time for this purpose",
+  "role.r21": "the author took the numbers from elsewhere",
+  "role.r22": "you ask about the travelers, and one of them speaks",
+  "role.r23": "left there by the plants themselves",
+  "role.r24": "it was put together from older sources",
+  "role.r25": "it shows what researchers of 1964 had worked out",
+  "role.r26": "the engineer worked from plans and photos long after",
+  "role.r27": "old, but written a hundred years later",
+  "role.r28": "put together long after, from older sources",
+  "role.r29": "old, but written 370 years too late",
+  "role.r30": "old, but painted by somebody who could not have seen the fire"
+ }
+}

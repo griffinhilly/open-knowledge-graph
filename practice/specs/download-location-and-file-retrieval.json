@@ -1,0 +1,802 @@
+{
+ "topic": "download-location-and-file-retrieval",
+ "learner": "self",
+ "understand": {
+  "place": "a browser puts downloads into one folder, called Downloads unless somebody has changed it; apps may have their own place",
+  "list": "the list of downloads in the browser is not the folder: clearing the list deletes no file",
+  "trail": "to find a file: the list in the browser, then the folder sorted by date, then a search by name or kind",
+  "hall": "Downloads is a hallway: things come in and should go on to their place",
+  "view": "opening a file in a browser tab does not always save it"
+ },
+ "can": {
+  "state": {
+   "claim": "recognize",
+   "does": "says whether there is a file to be found, and where to begin"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "chooses the next step in a search"
+  },
+  "report": {
+   "claim": "produce",
+   "does": "describes a lost file so that somebody else can find it"
+  },
+  "list": {
+   "claim": "explain",
+   "does": "keeps list and folder apart"
+  }
+ },
+ "errors": {
+  "forgets-the-other-place": {
+   "looks": "looks only in Downloads",
+   "suggests": "somebody can choose another place, and apps have their own",
+   "next": "ask: which program fetched it?"
+  },
+  "gives-up-too-early": {
+   "looks": "takes it for lost",
+   "suggests": "files do not wander away by themselves",
+   "next": "ask: which step has not been tried?"
+  },
+  "looks-where-nothing-is": {
+   "looks": "searches for a file that was never saved",
+   "suggests": "it was only shown, or the download failed",
+   "next": "ask: did you see the word done or saved?"
+  },
+  "downloads-again-at-once": {
+   "looks": "fetches it again instead of looking",
+   "suggests": "it works, and leaves three copies with nearly the same name",
+   "next": "first sort the folder by date"
+  },
+  "takes-the-list-for-the-folder": {
+   "looks": "thinks the list in the browser is the file itself",
+   "suggests": "the list only remembers what was fetched",
+   "next": "ask: what does it say when the file has been moved?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-there-a-file",
+   "can": "state",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "state",
+    "groups": {
+     "d": "in the folder Downloads",
+     "o": "in another place",
+     "n": "there is no file yet"
+    },
+    "items": [
+     {
+      "t": "You pressed Download on the bus company’s page. The browser asked nothing and showed a check mark.",
+      "g": "d",
+      "e": {
+       "o": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      }
+     },
+     {
+      "t": "The browser asked where to save, and you chose the folder School.",
+      "g": "o",
+      "e": {
+       "d": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You read a menu in a browser tab and closed it.",
+      "g": "n",
+      "e": {
+       "d": "looks-where-nothing-is",
+       "o": "looks-where-nothing-is"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Last week you saved a form; the browser said “form.pdf, done”.",
+      "g": "d",
+      "e": {
+       "o": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You moved the ticket from Downloads into Trips this morning.",
+      "g": "o",
+      "e": {
+       "d": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The download stopped at 30 percent and shows “failed”.",
+      "g": "n",
+      "e": {
+       "d": "looks-where-nothing-is",
+       "o": "looks-where-nothing-is"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You saved a picture from a chat on your phone, and it now shows among your photos.",
+      "g": "o",
+      "e": {
+       "d": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You fetched a sheet of music with a new browser. Nobody has changed its settings.",
+      "g": "d",
+      "e": {
+       "o": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Your sister set the browser to save everything on the desktop.",
+      "g": "o",
+      "e": {
+       "d": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A PDF opened in a tab. You read it, and pressed neither Save nor Download.",
+      "g": "n",
+      "e": {
+       "d": "looks-where-nothing-is",
+       "o": "looks-where-nothing-is"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "You downloaded a font twice; the second one is called font (1).zip.",
+      "g": "d",
+      "e": {
+       "o": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "You saved a podcast inside its app for a flight.",
+      "g": "o",
+      "e": {
+       "d": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "You pressed Download, and a window asks: “Save or cancel?” You have not answered.",
+      "g": "n",
+      "e": {
+       "d": "looks-where-nothing-is",
+       "o": "looks-where-nothing-is"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "On a school laptop, the school’s settings send all downloads to a drive of your class.",
+      "g": "o",
+      "e": {
+       "d": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "You downloaded a bird call yesterday, then restarted the computer.",
+      "g": "d",
+      "e": {
+       "o": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "You took a photo of the plan at the bus stop with your phone’s camera.",
+      "g": "o",
+      "e": {
+       "d": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "You watched a film on a page. The page has no button to save it.",
+      "g": "n",
+      "e": {
+       "d": "looks-where-nothing-is",
+       "o": "looks-where-nothing-is"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "You cleared the browser’s list of downloads. The files were from yesterday.",
+      "g": "d",
+      "e": {
+       "o": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "You sent yourself a link to a map, and have not opened it.",
+      "g": "n",
+      "e": {
+       "d": "looks-where-nothing-is",
+       "o": "looks-where-nothing-is"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "You saved an attachment with “Save to online storage”.",
+      "g": "o",
+      "e": {
+       "d": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Your friend downloaded the notes on her own laptop.",
+      "g": "n",
+      "e": {
+       "d": "looks-where-nothing-is",
+       "o": "looks-where-nothing-is"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "You downloaded a map with the browser, then closed the page.",
+      "g": "d",
+      "e": {
+       "o": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "You put the recipe into the trash and have not emptied it.",
+      "g": "o",
+      "e": {
+       "d": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The page says: “We will send you the file by email within a day.”",
+      "g": "n",
+      "e": {
+       "d": "looks-where-nothing-is",
+       "o": "looks-where-nothing-is"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "You downloaded a train plan with the browser, and it said “Download complete”. You never changed a setting.",
+      "g": "d",
+      "e": {
+       "o": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "You downloaded a form and printed it. You have not moved it.",
+      "g": "d",
+      "e": {
+       "o": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "A friend downloaded a game sheet on your laptop, with your browser, in the usual way.",
+      "g": "d",
+      "e": {
+       "o": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "You opened a downloaded poem and used “Save as” to put your own version into Texts. Your version?",
+      "g": "o",
+      "e": {
+       "d": "forgets-the-other-place",
+       "n": "gives-up-too-early"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "You added a page with a recipe to your bookmarks.",
+      "g": "n",
+      "e": {
+       "d": "looks-where-nothing-is",
+       "o": "looks-where-nothing-is"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "You pressed Download and lost the internet at once. The list says “Waiting for network”.",
+      "g": "n",
+      "e": {
+       "d": "looks-where-nothing-is",
+       "o": "looks-where-nothing-is"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "next-step-in-the-search",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "trail",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You downloaded something a minute ago and did not see where it went.",
+      "a": "the browser’s list of downloads",
+      "no": {
+       "a search through the whole computer": "gives-up-too-early",
+       "another download": "downloads-again-at-once"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Downloads holds 400 files. Yours came today; you do not know its name.",
+      "a": "sort by date",
+      "no": {
+       "sort by name": "gives-up-too-early",
+       "open them one after the other from the top": "gives-up-too-early"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Downloads holds 400 files. Yours came in March; its name has the word “ferry”.",
+      "a": "search for ferry in this folder",
+      "no": {
+       "sort by size": "gives-up-too-early",
+       "download it once more, that is faster": "downloads-again-at-once"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The list in the browser says “moved or deleted” beside the file.",
+      "a": "it was saved once, and then somebody moved it",
+      "no": {
+       "it never arrived": "looks-where-nothing-is",
+       "the list has a fault": "takes-the-list-for-the-folder"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You remove a line from the browser’s list of downloads. In Chrome the help page says what happens to the file.",
+      "a": "nothing, the file stays on the computer",
+      "no": {
+       "it is deleted with the line": "takes-the-list-for-the-folder",
+       "it goes to the trash for 30 days": "takes-the-list-for-the-folder"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "On an Android phone you fetched a PDF with Chrome.",
+      "a": "in the app called Files",
+      "no": {
+       "in the camera": "forgets-the-other-place",
+       "only on a computer that is joined to it": "gives-up-too-early"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You search for “Report”. The file is called rpt_0626_v2.pdf.",
+      "a": "the word is not in its name",
+      "no": {
+       "the file is damaged": "looks-where-nothing-is",
+       "a search only finds photos": "gives-up-too-early"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A file is called download.pdf. In the folder lie download (1).pdf to download (6).pdf.",
+      "a": "open those from the day you got it",
+      "no": {
+       "take download.pdf, the first is always right": "gives-up-too-early",
+       "fetch the ticket again: download (7)": "downloads-again-at-once"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You find the ticket at last.",
+      "a": "a new name and a fixed folder",
+      "no": {
+       "leaving it where it is": "gives-up-too-early",
+       "a second download as a reserve": "downloads-again-at-once"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You share a computer. Jan’s downloads and yours lie in one folder.",
+      "a": "date, name, and asking Jan",
+      "no": {
+       "the color of the icons": "gives-up-too-early",
+       "the order in which they lie, since yours are always on top": "gives-up-too-early"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You need a form offline on the train.",
+      "a": "go offline and open it",
+      "no": {
+       "look whether the page still loads": "looks-where-nothing-is",
+       "trust the check mark in the list": "takes-the-list-for-the-folder"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You turn on “ask where to save each file”.",
+      "a": "a click each time; you know the place",
+      "no": {
+       "speed; the files get smaller": "forgets-the-other-place",
+       "nothing; it puts files in order by itself": "forgets-the-other-place"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You turned on “ask where to save each file” and always press Enter at once.",
+      "a": "nothing: it lands in the same place each time",
+      "no": {
+       "a better order": "forgets-the-other-place",
+       "a safer computer": "forgets-the-other-place"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A download is called song.mp3.crdownload.",
+      "a": "it is not finished",
+      "no": {
+       "it is a better kind of song": "looks-where-nothing-is",
+       "the song has been cracked open by somebody": "looks-where-nothing-is"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The list says: 2.1 of 2.1 GB, checking.",
+      "a": "wait until it says that it is done",
+      "no": {
+       "yes, all of it is there": "looks-where-nothing-is",
+       "no, never: it is too large": "gives-up-too-early"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The disk is full, says the browser. The file has 3 GB, and there is 1 GB of room.",
+      "a": "make room, then fetch it again",
+      "no": {
+       "look for the file in Downloads": "looks-where-nothing-is",
+       "rename it, so that it fits": "looks-where-nothing-is"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Old installers fill 6 GB in Downloads. The programs have been installed and work.",
+      "a": "the owner’s of the computer",
+      "no": {
+       "nobody’s, they must stay for ever": "gives-up-too-early",
+       "the browser’s, it does it by itself": "takes-the-list-for-the-folder"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You download a poem. Later you change two words in it and save.",
+      "a": "the one in your folder",
+      "no": {
+       "the one on the website": "takes-the-list-for-the-folder",
+       "both": "takes-the-list-for-the-folder"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You opened a document from an email without saving it, and wrote in it for an hour. Now you cannot find it.",
+      "a": "in a folder for temporary files",
+      "no": {
+       "back in the email, with your changes": "takes-the-list-for-the-folder",
+       "in the printer": "looks-where-nothing-is"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a program, “Recent files” shows the letter you lost.",
+      "a": "often the folder it lies in",
+      "no": {
+       "a second copy of the letter": "takes-the-list-for-the-folder",
+       "the name of the thief": "gives-up-too-early"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On an iPhone the app Files has a tab “Recents”.",
+      "a": "files used or added lately, from several places",
+      "no": {
+       "only files that will soon be deleted": "takes-the-list-for-the-folder",
+       "only photos from today": "forgets-the-other-place"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You look for a picture that you saved from a website on a phone. It is not among the files.",
+      "a": "among the photos",
+      "no": {
+       "in the call list": "looks-where-nothing-is",
+       "on the website, it was moved back": "takes-the-list-for-the-folder"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two browsers are on the laptop. You fetched the map with the blue one and look into the list of the red one.",
+      "a": "no map, though the file is there",
+      "no": {
+       "the map, since lists are shared": "takes-the-list-for-the-folder",
+       "the map, but in red": "takes-the-list-for-the-folder"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You used a private window in Chrome to fetch a file. You close the window.",
+      "a": "still in the folder",
+      "no": {
+       "gone with the window": "takes-the-list-for-the-folder",
+       "in a secret folder that only the browser can open": "forgets-the-other-place"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "At the library you printed your ticket from Downloads on a public computer.",
+      "a": "delete the file there and empty the trash",
+      "no": {
+       "nothing, the file belongs to the library now": "gives-up-too-early",
+       "only clear the list": "takes-the-list-for-the-folder"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-search-party",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "a bus ticket, fetched on Monday with the browser on a shared laptop; the list says “moved or deleted”",
+      "c": "ask who used the laptop since Monday; search for the ending .pdf and the date Monday; look into the trash"
+     },
+     {
+      "l": "a sheet of music, opened from an email on a phone, two notes written in",
+      "c": "was it saved at all? recent files of the app; the email still has the version without the notes"
+     },
+     {
+      "l": "a school form called form.pdf, one of eleven files called form (1) to form (10)",
+      "c": "sort by date; open those of that day; then rename it"
+     },
+     {
+      "l": "a recording for a talk, saved “somewhere on the desktop or online”",
+      "c": "two places to look, one after the other; search by the ending .mp3 and by size"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "lost: {l}",
+   "ask": "write a missing notice for the file, as for a lost cat: name or part of it, kind, day, how it came, with which program, on which device, where last seen | write three steps for the search, the most likely first | possible steps: {c} | with a partner: they may only follow your notice and say where they would get stuck | which line of the notice helps most? | write what you would do on finding it, so that no notice is needed next time",
+   "watch": [
+    {
+     "see": "writes only: a PDF from Monday",
+     "means": "there may be thirty",
+     "next": "add how it came and with which program"
+    },
+    {
+     "see": "begins with: download it again",
+     "means": "can be right for a public form, never for your own notes",
+     "next": "ask what the new copy would lack"
+    },
+    {
+     "see": "has ten steps",
+     "means": "too many for a hurry",
+     "next": "which three find nine out of ten files?"
+    },
+    {
+     "see": "blames the computer",
+     "means": "files stay where they were put",
+     "next": "ask who could have moved it, you included"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "list-and-folder",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "clear the whole list",
+      "r": "the paper is empty; the box is as full as before"
+     },
+     {
+      "s": "move map out of the box into another room",
+      "r": "the paper still says map; whoever trusts it looks into the box in vain"
+     },
+     {
+      "s": "throw song out of the box",
+      "r": "the paper still says song; the list does not know"
+     },
+     {
+      "s": "fetch map a second time",
+      "r": "the paper has a new line; the box holds map and map (1)"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, a box or an envelope, six slips of paper",
+   "setup": "the sheet is the list in the browser, the box is the folder Downloads | write map, song, form on three slips and put them into the box; write each name on the sheet too | step: {s}",
+   "ask": "first say what sheet and box will look like after it | do it | compare: {r} | when do the two tell the same? find three things that make them differ | finish the sentence: the list tells me what ..., the folder shows me what ... | what does that mean for a shared computer, if you only clear the list?",
+   "watch": [
+    {
+     "see": "changes both at each step",
+     "means": "you keep them in step by hand; a browser does not",
+     "next": "let one person keep the sheet and another the box"
+    },
+    {
+     "see": "says that the list is useless",
+     "means": "it is the quickest way for the last hour",
+     "next": "when is it better than the folder?"
+    },
+    {
+     "see": "says that a browser could keep them in step",
+     "means": "some show “deleted” beside the name",
+     "next": "ask what it would need to know"
+    },
+    {
+     "see": "thinks of the trash",
+     "means": "good: a third place",
+     "next": "add it as a second box"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "is the file safe": "downloading-uploading-files",
+  "good names": "file-naming-and-organization-practices",
+  "folders": "file-management-and-organization"
+ },
+ "jobs": {
+  "counterexample": "list-and-folder",
+  "find the error": "next-step-in-the-search",
+  "new use": "the-search-party",
+  "produce": "the-search-party"
+ },
+ "sources": [
+  "https://support.google.com/chrome/answer/95759?hl=en&co=GENIE.Platform%3DDesktop",
+  "https://support.google.com/chrome/answer/95759?hl=en&co=GENIE.Platform%3DAndroid",
+  "https://www.firefox.com/en-US/firefox/143.0/releasenotes"
+ ],
+ "lines": {
+  "state": "you want to open it tomorrow without internet. where do you begin?",
+  "state.d": "a browser saved it, and nobody chose another place",
+  "state.o": "somebody or some app put it elsewhere",
+  "state.n": "it was only shown, or it did not arrive",
+  "state.w2": "you chose School yourself",
+  "state.w3": "the page was shown, not saved",
+  "state.w4": "done means that it arrived",
+  "state.w5": "moved means that it is no longer in the first place",
+  "state.w6": "a failed download leaves nothing you can use",
+  "state.w7": "many chat apps save into the photos",
+  "state.w8": "a new browser begins with Downloads",
+  "state.w9": "the setting decides, for all who use this browser",
+  "state.w10": "opening is not always saving",
+  "state.w11": "a second name, the same place",
+  "state.w12": "it is inside the app; the folder does not show it",
+  "state.w13": "it waits for you",
+  "state.w14": "the owner of the device sets the place",
+  "state.w15": "a restart does not touch saved files",
+  "state.w16": "camera pictures go to the photos, not to the downloads",
+  "state.w17": "it was streamed",
+  "state.w18": "only the list is empty now; the files are still there",
+  "state.w19": "a link is only an address",
+  "state.w20": "it lies online, not on the device; get it before you go offline",
+  "state.w21": "she has a file, you do not",
+  "state.w22": "closing the page takes nothing away",
+  "state.w23": "the trash is a place too; bring it back before it is emptied",
+  "state.w24": "it is only promised",
+  "trail.i1": "what is the fastest way?",
+  "trail.i1.why": "the list has the newest on top and can often show the folder",
+  "trail.i2": "what helps?",
+  "trail.i2.why": "today’s files then stand together at one end",
+  "trail.i3": "what helps?",
+  "trail.i3.why": "you know a word of the name: use it",
+  "trail.i4": "what does that tell you?",
+  "trail.i4.why": "the list remembers the old place; now search by name",
+  "trail.i5": "what?",
+  "trail.i5.why": "the list and the folder are two things",
+  "trail.i6": "where can you see all files saved on the phone?",
+  "trail.i6.why": "the help page of Chrome names two ways: Downloads in its menu, and the Files app",
+  "trail.i7": "why is it not found?",
+  "trail.i7.why": "files often keep the name that the website gave them; sort by date",
+  "trail.i8": "how do you find the ticket?",
+  "trail.i8.why": "the date narrows it down; then give it a name of its own",
+  "trail.i9": "what saves you the search next time?",
+  "trail.i9.why": "do it now, while you know what it is",
+  "trail.i10": "what tells them apart most surely?",
+  "trail.i10.why": "do not delete what may be Jan’s",
+  "trail.i11": "how do you check before you leave?",
+  "trail.i11.why": "only opening it without internet shows that the file is there",
+  "trail.i12": "what does it cost, and what does it give?",
+  "trail.i12.why": "you must still choose a good place",
+  "trail.i13": "what have you gained?",
+  "trail.i13.why": "the question only helps if you answer it",
+  "trail.i14": "what does the ending of Chrome tell you?",
+  "trail.i14.why": "when it is done, the ending goes away",
+  "trail.i15": "can you open the file?",
+  "trail.i15.why": "the browser or a guard program still looks at it",
+  "trail.i16": "what now?",
+  "trail.i16.why": "it could not be saved",
+  "trail.i17": "whose decision is it to delete them?",
+  "trail.i17.why": "an installer is usually not needed after installing, but ask first",
+  "trail.i18": "which file has the change?",
+  "trail.i18.why": "you have a copy of your own",
+  "trail.i19": "where might it be?",
+  "trail.i19.why": "open the program and look at its recent files; next time save it to a place first",
+  "trail.i20": "what else do you get from this list?",
+  "trail.i20.why": "point at the name and look for the path",
+  "trail.i21": "what does it show?",
+  "trail.i21.why": "good for finding; for keeping, use a folder",
+  "trail.i22": "where next?",
+  "trail.i22.why": "phones often put saved pictures into the photos",
+  "trail.i23": "what do you see?",
+  "trail.i23.why": "each browser keeps its own list; the folder is often the same",
+  "trail.i24": "where is the file?",
+  "trail.i24.why": "Chrome forgets the list and keeps the file. Firefox asks whether to keep it, so look.",
+  "trail.i25": "what do you still do?",
+  "trail.i25.why": "the next person sees the same folder; if you cannot, ask the staff",
+  "state.x1": "“Complete” means that the file has arrived in the usual folder.",
+  "state.x2": "Printing takes nothing out of the folder.",
+  "state.x3": "The browser decides the place, not the person who pressed the button.",
+  "state.x4": "“Save as” put your version where you told it to.",
+  "state.x5": "A bookmark keeps the address, not the page.",
+  "state.x6": "Nothing has arrived yet, so there is nothing to open."
+ }
+}

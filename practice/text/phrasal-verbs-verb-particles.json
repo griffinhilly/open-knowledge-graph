@@ -1,0 +1,165 @@
+{
+ "title": "Phrasal verbs",
+ "intro": "You are learning verbs that team up with a small word, as in “put off.” You will see where the object goes.",
+ "errors": {
+  "it-at-the-end": {
+   "means": "The end is right for many nouns, as in “turn off the lamp.”",
+   "next": "Say it aloud with a short word, as in “turn off it.” Does it stop your tongue?"
+  },
+  "splits-each-pair": {
+   "means": "You may be using the pattern of “turn it off” too widely.",
+   "next": "Try a noun in the middle: “look the baby after.” Does anybody say that?"
+  },
+  "another-sense-of-the-pair": {
+   "means": "You know the pair, but this sentence uses it in another way.",
+   "next": "Read the rest of the sentence."
+  },
+  "takes-the-words-one-by-one": {
+   "means": "You may not know this pair yet.",
+   "next": "Ask what happens in the scene. What single word would fit?"
+  }
+ },
+ "tasks": {
+  "where-does-it-go": {
+   "title": "Where does “it” go?",
+   "about": "This checks that you can put a pronoun in the right place."
+  },
+  "one-pair-many-senses": {
+   "title": "One pair, many senses",
+   "about": "This checks that you can find the sense of a pair in one sentence."
+  },
+  "dear-principal-hi-ben": {
+   "title": "Change the tone",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A line from a message to a friend:\n“{l}”",
+   "say": "Underline each verb that has a particle as its partner.\nRewrite the line for {t}, and find single words. For example:\n“{f}”\nRead both lines aloud. What kind of person speaks in each?\nNow go the other way: make one of the lines still more relaxed, for a friend.\nDecide whether the formal line needs all the single words, or whether one phrasal verb would be clearer.\nLook up a pair such as “put off” and “postpone” in a dictionary. Does it give a label such as “informal”?",
+   "watch": [
+    {
+     "see": "If your formal line sounds stiff:",
+     "means": "It has too many long words at once.",
+     "next": "Put one phrasal verb back."
+    },
+    {
+     "see": "If you said that phrasal verbs are wrong in school:",
+     "means": "They are correct, and many, such as “carry out,” are at home in formal texts.",
+     "next": "Look for one in a newspaper."
+    },
+    {
+     "see": "If you find a single word with a slightly different sense:",
+     "means": "Few pairs match exactly.",
+     "next": "Say what the difference is."
+    },
+    {
+     "see": "If you find no single word:",
+     "means": "Some pairs have none that is any good.",
+     "next": "Keep the phrasal verb."
+    }
+   ]
+  },
+  "what-does-up-do": {
+   "title": "What does the particle add?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A particle with a habit: “{p}”\nA family of verbs: {x}",
+   "say": "What does “{p}” add to each verb? Say it in one line, then compare: {c}.\nAdd two verbs that fit your line.\nNow try to break it. Find verbs with “{p}” where your line does not help, for example {b}\nDecide: is it a rule, a habit or an accident? Write your claim so that it is true, with “many” or “some.”\nMake up a new verb with “{p}” that a reader would understand at once, and use it in a sentence.",
+   "watch": [
+    {
+     "see": "If your sense covers all of them:",
+     "means": "It may be so wide that it says nothing.",
+     "next": "Ask: could it be wrong for any verb?"
+    },
+    {
+     "see": "If you gave up after the first verb that does not fit:",
+     "means": "A habit may have exceptions and still help.",
+     "next": "Count how many fit and how many do not."
+    },
+    {
+     "see": "If your made-up verb is understood at once:",
+     "means": "The habit is real, since your reader used it.",
+     "next": "Ask your reader how they knew."
+    },
+    {
+     "see": "If you mixed in lines such as “run up the hill”:",
+     "means": "There “up” is a preposition, with “the hill” as its object.",
+     "next": "Ask: “up” what?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "it": "Put the pronoun “it” into the sentence: where does it go? Tap one. Then tap the check mark.",
+  "it.m": "This phrasal verb is separable: its particle can move, and a pronoun must stand before it.",
+  "it.e": "This verb goes with a preposition. The two stay side by side, and the pronoun stands after them.",
+  "sense.i1": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i1.why": "A plane that takes off rises into the air.",
+  "sense.i2": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i2.why": "Boots do not fly; he pulls them from his feet.",
+  "sense.i3": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i3.why": "A song that takes off is suddenly liked by many.",
+  "sense.i4": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i4.why": "You search for a word in a dictionary.",
+  "sense.i5": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i5.why": "Things have no eyes; the sentence speaks of a change for the better.",
+  "sense.i6": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i6.why": "Two falls, and she goes on trying.",
+  "sense.i7": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i7.why": "The seat goes to him.",
+  "sense.i8": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i8.why": "Cars break down when a part fails.",
+  "sense.i9": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i9.why": "Here a person is overcome by feeling.",
+  "sense.i10": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i10.why": "“Until Sunday” shows that it will be later.",
+  "sense.i11": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i11.why": "The smell spoiled the soup for me.",
+  "sense.i12": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i12.why": "The story comes from her own head.",
+  "sense.i13": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i13.why": "After a quarrel, people may make peace.",
+  "sense.i14": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i14.why": "At the market you meet people without a plan.",
+  "sense.i15": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i15.why": "A van that runs into a wall crashes.",
+  "sense.i16": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i16.why": "British English mostly: food that goes off is no longer good.",
+  "sense.i17": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i17.why": "An alarm that goes off makes its noise.",
+  "sense.i18": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i18.why": "The paper was used up.",
+  "sense.i19": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i19.why": "An answer is found by thinking or counting.",
+  "sense.i20": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i20.why": "In the gym you train your body.",
+  "sense.i21": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i21.why": "It will not take place.",
+  "sense.i22": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i22.why": "A job can be refused, not made quieter.",
+  "sense.i23": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i23.why": "Music has a loudness.",
+  "sense.i24": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i24.why": "They appeared at the place.",
+  "sense.i25": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i25.why": "“At dawn” speaks of a start.",
+  "sense.i26": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i26.why": "Plates are placed on the table.",
+  "sense.i27": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i27.why": "“Well” tells how they live with each other.",
+  "sense.i28": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i28.why": "The team counts on you.",
+  "sense.i29": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i29.why": "“Tiny” shows that it is hard to see.",
+  "sense.i30": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i30.why": "Each umbrella was bought.",
+  "sense.i31": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i31.why": "He was not looking for it.",
+  "sense.i32": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i32.why": "It tells what others think when they meet him.",
+  "sense.i33": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i33.why": "She let others notice it.",
+  "sense.i34": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i34.why": "It speaks of looks or character in a family.",
+  "sense.i35": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i35.why": "He sees to it that his brother is well.",
+  "sense.i36": "Which single word or phrase fits here? Tap one. Then tap the check mark.",
+  "sense.i36.why": "It owns or runs the mill now."
+ }
+}

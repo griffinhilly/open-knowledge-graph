@@ -1,0 +1,118 @@
+{
+ "title": "Kitchen equipment",
+ "intro": "You are learning which tools a kitchen really needs, and which pan suits which job.",
+ "errors": {
+  "buys-the-single-use": {
+   "means": "You may be drawn by a clever gadget.",
+   "next": "Ask yourself: how often, and what else could do it?"
+  },
+  "wrong-heat": {
+   "means": "You may see only its shape.",
+   "next": "Ask yourself: what is it made of, and how hot does it get?"
+  },
+  "wrong-tool": {
+   "means": "You may know the tool by its name only.",
+   "next": "Say the job in verbs: scoop, drain, turn, measure."
+  },
+  "thinks-a-tool-is-always-needed": {
+   "means": "You may think each recipe word needs its own tool.",
+   "next": "Ask yourself: what is this tool doing, and what else in the kitchen does that?"
+  }
+ },
+ "tasks": {
+  "earns-its-place": {
+   "title": "Does it earn its place?",
+   "about": "This checks that you can decide whether to get a tool, use what is there or borrow."
+  },
+  "right-pan": {
+   "title": "The right pan",
+   "about": "This checks that you can match a job to a pan."
+  },
+  "ten-things": {
+   "title": "Ten things",
+   "materials": "Paper and a pencil",
+   "setup": "They start with an empty kitchen:\n{who}",
+   "say": "Which ten things do they need, and no more? Beside each, write two dishes it is for. Now somebody takes three away. Which can you do without, and how? Which one is there for safety, not for cooking? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If each thing has two dishes or more:",
+     "means": "It has earned its place.",
+     "next": "Look for the one with only one dish."
+    },
+    {
+     "see": "If your list differs from the one given:",
+     "means": "It should: people cook different things.",
+     "next": "Defend one choice aloud."
+    },
+    {
+     "see": "If there is no pot holder and no thermometer:",
+     "means": "Tools for safety are easy to forget.",
+     "next": "What would you drop for them?"
+    },
+    {
+     "see": "If the list is full of machines:",
+     "means": "A machine needs room, power and washing.",
+     "next": "Ask which hand tool does it too."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "knife, board, one pot with lid, one nonstick pan, colander, wooden spoon, spatula, measuring cup, boxes with lids, pot holders": "Knife, board, one pot with lid, one nonstick pan, colander, wooden spoon, spatula, measuring cup, boxes with lids, pot holders.",
+    "knife, board, big pot, pot with tight lid, skillet, ladle, slotted spoon, colander, boxes, pot holders": "Knife, board, big pot, pot with tight lid, skillet, ladle, slotted spoon, colander, boxes, pot holders.",
+    "knife, board, sheet pan, loaf pan, bowl, scale, food thermometer, oven thermometer, dry thick mitts, wire rack": "Knife, board, sheet pan, loaf pan, bowl, scale, food thermometer, oven thermometer, dry thick mitts, wire rack.",
+    "board with a rim or pins, knife that fits the hand, light pot with two handles, chopper with a pull, non-slip mat, big bowl, ladle, tongs, reachable boxes, pot holders": "Board with a rim or pins, knife that fits the hand, light pot with two handles, chopper with a pull, non-slip mat, big bowl, ladle, tongs, reachable boxes, pot holders."
+   }
+  },
+  "the-advertisement": {
+   "title": "The advertisement",
+   "materials": "Paper and a pencil",
+   "setup": "You read:\n{ad}",
+   "say": "What is claimed? What is not said? What would you ask the seller? Which tool at home does this job already? Write an honest version of the advertisement in two sentences. Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you found what is not said:",
+     "means": "That is often the main thing.",
+     "next": "Look for the material and the size."
+    },
+    {
+     "see": "If you only said “a lie”:",
+     "means": "Some of it may be true.",
+     "next": "Sort: true, open, false."
+    },
+    {
+     "see": "If you spotted the hurry:",
+     "means": "“Only today” is there so that you do not compare.",
+     "next": "Wait a day."
+    },
+    {
+     "see": "If a safety claim is in it:",
+     "means": "Those need proof.",
+     "next": "Which agency would know? The FDA, the CDC."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "no word on what the pans are made of; pieces may count lids; skill is not in the box": "No word on what the pans are made of.\nPieces may count lids.\nSkill is not in the box.",
+    "nonstick coatings break down above about 500°F (260°C); never heat them empty, use low to medium heat": "Nonstick coatings break down above about 500°F (260°C).\nNever heat them empty, use low to medium heat.",
+    "a knife does it; “only today” wants you to hurry": "A knife does it.\n“Only today” wants you to hurry.",
+    "feeling does not show safety; 165°F (74°C) in the thickest part does": "Feeling does not show safety.\n165°F (74°C) in the thickest part does."
+   }
+  }
+ },
+ "lines": {
+  "place": "This is a small kitchen with little money. What do you advise? Tap one. Then tap the check mark.",
+  "match": "A grown-up cooks. Which one does this job best? Tap one. Then tap the check mark.",
+  "place.g": "The job comes up often here, and nothing in this kitchen does it nearly as well.",
+  "place.h": "Something in this kitchen already does this job well.",
+  "place.b": "The job is real but rare, and nothing at hand can do it.",
+  "place.w1": "Color and juice do not show it. Only a thermometer shows 165°F (74°C).",
+  "place.w2": "Heat goes through wet cloth at once.",
+  "place.w3": "Cracked glass can burst in the heat.",
+  "place.w4": "It should show 40°F (4°C) or below.",
+  "match.n": "Delicate food would stick elsewhere. The coating must not get very hot and is never heated empty.",
+  "match.s": "It stands strong heat, browns well and leaves brown bits for a sauce.",
+  "match.p": "Much liquid needs depth, and a lid keeps the steam in.",
+  "match.o": "The pieces lie side by side in one layer, and hot air reaches them.",
+  "match.w1": "A nonstick pan must not be heated dry and very hot."
+ }
+}

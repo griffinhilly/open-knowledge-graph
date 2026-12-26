@@ -1,0 +1,740 @@
+{
+ "topic": "participial-and-absolute-phrases",
+ "learner": "self",
+ "understand": {
+  "part": "a phrase built on an -ing form or on a form such as broken, tired of, covered in can tell about a noun: Covered in mud, the dog shook itself",
+  "tie": "at the front such a phrase is tied to the subject of the main clause",
+  "own": "a phrase with a noun of its own tells about the whole scene: Her hands shaking, she opened the letter",
+  "nonoun": "the noun in it needs no full verb: The sun having set, we lit the lamps; The meal over, we washed up",
+  "ing": "an -ing phrase can also be a thing: Swimming in the lake is fun; it is the subject, and it cannot be left out",
+  "comma": "one comma at the front or the end, two in the middle"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a phrase that describes a noun, a phrase with its own noun, and a phrase that is the subject or object"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "joins two sentences with such a phrase and keeps the facts"
+  },
+  "portrait": {
+   "claim": "transfer",
+   "does": "draws a person in one long sentence with several phrases"
+  },
+  "camera": {
+   "claim": "explain",
+   "does": "explains what goes into the main clause and what goes beside it"
+  }
+ },
+ "errors": {
+  "sees-a-noun-of-its-own": {
+   "looks": "finds a noun of its own where there is none",
+   "suggests": "may take the object for the subject of the phrase",
+   "next": "in Holding a lamp, who holds? the lamp does not"
+  },
+  "takes-the-extra-for-the-subject": {
+   "looks": "takes a describing phrase for the subject",
+   "suggests": "may not look for the real one",
+   "next": "which words stand right before the main verb?"
+  },
+  "overlooks-the-noun-inside": {
+   "looks": "does not see that the phrase brings its own noun",
+   "suggests": "may look at the -ing form only",
+   "next": "who or what does that? is it named inside the phrase?"
+  },
+  "takes-the-subject-for-an-extra": {
+   "looks": "takes the subject or object for something that can go",
+   "suggests": "may see -ing at the front and think: extra",
+   "next": "leave the phrase out: is a sentence left?"
+  },
+  "two-sentences-one-comma": {
+   "looks": "joins two full sentences with a comma only",
+   "suggests": "easy to do when both belong together",
+   "next": "does each side have a full verb of its own?"
+  },
+  "tied-to-the-wrong-one": {
+   "looks": "ties the phrase to the wrong noun",
+   "suggests": "knows what is meant and does not hear it",
+   "next": "who does it? is that the subject after the comma?"
+  },
+  "turns-the-facts": {
+   "looks": "turns the facts round",
+   "suggests": "may look at the form only",
+   "next": "what came first, who did what?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-words-are-these",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "p": "a participial phrase",
+     "a": "an absolute phrase",
+     "g": "a gerund phrase"
+    },
+    "items": [
+     {
+      "t": "COVERED IN MUD, the dog shook itself.",
+      "g": "p",
+      "e": {
+       "a": "sees-a-noun-of-its-own",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "HOLDING A LAMP, the guard came down the stairs.",
+      "g": "p",
+      "e": {
+       "a": "sees-a-noun-of-its-own",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "The bridge, BUILT IN ONE SUMMER, still stands.",
+      "g": "p",
+      "e": {
+       "a": "sees-a-noun-of-its-own",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "TIRED OF WAITING, Omar walked home.",
+      "g": "p",
+      "e": {
+       "a": "sees-a-noun-of-its-own",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "A man CARRYING A LADDER asked for the mayor.",
+      "g": "p",
+      "e": {
+       "a": "sees-a-noun-of-its-own",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "WAVING HER HAT, Rosa ran after the bus.",
+      "g": "p",
+      "e": {
+       "a": "sees-a-noun-of-its-own",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "The letter, WRITTEN IN GREEN INK, made us laugh.",
+      "g": "p",
+      "e": {
+       "a": "sees-a-noun-of-its-own",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "FOLDED TWICE, the map fits into a pocket.",
+      "g": "p",
+      "e": {
+       "a": "sees-a-noun-of-its-own",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "The baker, SMILING AT NOBODY, wrapped the bread.",
+      "g": "p",
+      "e": {
+       "a": "sees-a-noun-of-its-own",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "HAVING LOST THE KEY, Leo climbed the wall.",
+      "g": "p",
+      "e": {
+       "a": "sees-a-noun-of-its-own",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "THE SUN HAVING SET, we lit the lamps.",
+      "g": "a",
+      "e": {
+       "p": "overlooks-the-noun-inside",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "HIS HAT IN HIS HAND, the guard came down the stairs.",
+      "g": "a",
+      "e": {
+       "p": "overlooks-the-noun-inside",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "The twins washed the car, THE RADIO PLAYING LOUDLY.",
+      "g": "a",
+      "e": {
+       "p": "overlooks-the-noun-inside",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "THE BRIDGE BEING CLOSED, we took the ferry.",
+      "g": "a",
+      "e": {
+       "p": "overlooks-the-noun-inside",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "Omar walked home, HIS SHOES FULL OF SAND.",
+      "g": "a",
+      "e": {
+       "p": "overlooks-the-noun-inside",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "Rosa ran after the bus, HER SCARF FLYING BEHIND HER.",
+      "g": "a",
+      "e": {
+       "p": "overlooks-the-noun-inside",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "ALL EYES ON HIM, Kofi forgot his line.",
+      "g": "a",
+      "e": {
+       "p": "overlooks-the-noun-inside",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "The cat sat on the wall, ITS TAIL TWITCHING.",
+      "g": "a",
+      "e": {
+       "p": "overlooks-the-noun-inside",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "Mei waited in the hall, HER HEART POUNDING.",
+      "g": "a",
+      "e": {
+       "p": "overlooks-the-noun-inside",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "THE RAIN HAVING STOPPED, the game went on.",
+      "g": "a",
+      "e": {
+       "p": "overlooks-the-noun-inside",
+       "g": "takes-the-extra-for-the-subject"
+      }
+     },
+     {
+      "t": "HOLDING A LAMP FOR AN HOUR makes your arm tired.",
+      "g": "g",
+      "e": {
+       "p": "takes-the-subject-for-an-extra",
+       "a": "takes-the-subject-for-an-extra"
+      }
+     },
+     {
+      "t": "SINGING LOUDLY is forbidden in the library.",
+      "g": "g",
+      "e": {
+       "p": "takes-the-subject-for-an-extra",
+       "a": "takes-the-subject-for-an-extra"
+      }
+     },
+     {
+      "t": "Omar hates WAITING FOR BUSES.",
+      "g": "g",
+      "e": {
+       "p": "takes-the-subject-for-an-extra",
+       "a": "takes-the-subject-for-an-extra"
+      }
+     },
+     {
+      "t": "Rosa enjoys WAVING AT STRANGERS.",
+      "g": "g",
+      "e": {
+       "p": "takes-the-subject-for-an-extra",
+       "a": "takes-the-subject-for-an-extra"
+      }
+     },
+     {
+      "t": "My uncle gave up WRITING LETTERS.",
+      "g": "g",
+      "e": {
+       "p": "takes-the-subject-for-an-extra",
+       "a": "takes-the-subject-for-an-extra"
+      }
+     },
+     {
+      "t": "FOLDING A MAP is harder than it looks.",
+      "g": "g",
+      "e": {
+       "p": "takes-the-subject-for-an-extra",
+       "a": "takes-the-subject-for-an-extra"
+      }
+     },
+     {
+      "t": "SMILING AT NOBODY feels strange.",
+      "g": "g",
+      "e": {
+       "p": "takes-the-subject-for-an-extra",
+       "a": "takes-the-subject-for-an-extra"
+      }
+     },
+     {
+      "t": "The guard remembers LOCKING THE DOOR.",
+      "g": "g",
+      "e": {
+       "p": "takes-the-subject-for-an-extra",
+       "a": "takes-the-subject-for-an-extra"
+      }
+     },
+     {
+      "t": "LOSING THE KEY cost us an hour.",
+      "g": "g",
+      "e": {
+       "p": "takes-the-subject-for-an-extra",
+       "a": "takes-the-subject-for-an-extra"
+      }
+     },
+     {
+      "t": "They practiced SKATING ON ONE FOOT.",
+      "g": "g",
+      "e": {
+       "p": "takes-the-subject-for-an-extra",
+       "a": "takes-the-subject-for-an-extra"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-sentences-into-one",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "join",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The sun had set. We lit a fire.",
+      "a": "The sun having set, we lit a fire.",
+      "no": {
+       "The sun had set, we lit a fire.": "two-sentences-one-comma",
+       "Having set, we lit a fire.": "tied-to-the-wrong-one"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Leo saw the snow. He ran outside.",
+      "a": "Seeing the snow, Leo ran outside.",
+      "no": {
+       "Leo saw the snow, he ran outside.": "two-sentences-one-comma",
+       "Leo ran outside, the snow seeing him.": "tied-to-the-wrong-one"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The bell rang. The children ran home.",
+      "a": "The bell having rung, the children ran home.",
+      "no": {
+       "Ringing the bell, the children ran home.": "turns-the-facts",
+       "The bell rang, the children ran home.": "two-sentences-one-comma"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Her eyes were closed. Ana listened to the rain.",
+      "a": "Ana listened to the rain, her eyes closed.",
+      "no": {
+       "Closed, Ana listened to the rain.": "tied-to-the-wrong-one",
+       "Her eyes were closed, Ana listened to the rain.": "two-sentences-one-comma"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The dog was tired. It slept all day.",
+      "a": "Tired, the dog slept all day.",
+      "no": {
+       "The dog was tired, it slept all day.": "two-sentences-one-comma",
+       "The dog slept, the day being tired.": "tied-to-the-wrong-one"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Mei held the ladder. Mei looked up.",
+      "a": "Holding the ladder, Mei looked up.",
+      "no": {
+       "Mei held the ladder, she looked up.": "two-sentences-one-comma",
+       "The ladder holding, Mei looked up at it.": "tied-to-the-wrong-one"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The road was icy. The bus was late.",
+      "a": "The road being icy, the bus was late.",
+      "no": {
+       "Being icy, the bus was late.": "tied-to-the-wrong-one",
+       "The road was icy, the bus was late.": "two-sentences-one-comma"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The pilot had lost the map. He asked a farmer.",
+      "a": "Having lost the map, the pilot asked a farmer.",
+      "no": {
+       "The pilot had lost the map, he asked a farmer.": "two-sentences-one-comma",
+       "Having asked a farmer, the pilot lost the map.": "turns-the-facts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The vase was broken by the cat. It lay in the sink.",
+      "a": "Broken by the cat, the vase lay in the sink.",
+      "no": {
+       "The vase was broken by the cat, it lay in the sink.": "two-sentences-one-comma",
+       "Breaking the vase, the cat lay in the sink.": "turns-the-facts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "His arms were full. Omar kicked at the door.",
+      "a": "His arms full, Omar kicked at the door.",
+      "no": {
+       "His arms were full, Omar kicked at the door.": "two-sentences-one-comma",
+       "Being full, the door was kicked by Omar.": "tied-to-the-wrong-one"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Rosa did not know the way. She bought a map.",
+      "a": "Not knowing the way, Rosa bought a map.",
+      "no": {
+       "Rosa did not know the way, she bought a map.": "two-sentences-one-comma",
+       "Not knowing Rosa, the way was on a map.": "tied-to-the-wrong-one"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The wind was rising. The sailors came down.",
+      "a": "The wind rising, the sailors came down.",
+      "no": {
+       "Rising, the sailors came down.": "tied-to-the-wrong-one",
+       "The wind was rising, the sailors came down.": "two-sentences-one-comma"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Tunde smiled. He gave me the key.",
+      "a": "Smiling, Tunde gave me the key.",
+      "no": {
+       "Tunde smiled, he gave me the key.": "two-sentences-one-comma",
+       "Smiling, I gave Tunde a key.": "turns-the-facts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The roof was damaged by hail. It leaks.",
+      "a": "Damaged by hail, the roof leaks.",
+      "no": {
+       "The roof was damaged by hail, it leaks.": "two-sentences-one-comma",
+       "The roof leaking, hail damaged it.": "turns-the-facts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Her hair was still wet. Zara went on stage.",
+      "a": "Zara went on stage, her hair still wet.",
+      "no": {
+       "Still wet, the stage was entered by Zara.": "tied-to-the-wrong-one",
+       "Her hair was still wet, Zara went on stage.": "two-sentences-one-comma"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The judge raised her hand. She asked for silence.",
+      "a": "Raising her hand, the judge asked for silence.",
+      "no": {
+       "The judge raised her hand, she asked for silence.": "two-sentences-one-comma",
+       "The judge raised her hand, silence asking her.": "tied-to-the-wrong-one"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The horse was afraid of the noise. It stood still.",
+      "a": "Afraid of the noise, the horse stood still.",
+      "no": {
+       "The horse was afraid of the noise, it stood still.": "two-sentences-one-comma",
+       "The noise stood still, afraid of the horse.": "turns-the-facts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The tent was up. The rain could come.",
+      "a": "The tent up, the rain could come.",
+      "no": {
+       "The tent was up, the rain could come.": "two-sentences-one-comma",
+       "The rain up, the tent could come.": "turns-the-facts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Kofi had eaten nothing all day. He looked pale.",
+      "a": "Having eaten nothing all day, Kofi looked pale.",
+      "no": {
+       "Kofi had eaten nothing all day, he looked pale.": "two-sentences-one-comma",
+       "Looking pale all day, nothing was eaten by Kofi.": "tied-to-the-wrong-one"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The ship was painted white. It looked new.",
+      "a": "Painted white, the ship looked new.",
+      "no": {
+       "The ship was painted white, it looked new.": "two-sentences-one-comma",
+       "Looking new, they painted the ship white.": "turns-the-facts"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The match was won. The team danced.",
+      "a": "The match won, the team danced.",
+      "no": {
+       "The match was won, the team danced.": "two-sentences-one-comma",
+       "Won, the team danced.": "tied-to-the-wrong-one"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The baby was asleep. We whispered.",
+      "a": "The baby being asleep, we whispered.",
+      "no": {
+       "Asleep, we whispered to the baby.": "tied-to-the-wrong-one",
+       "The baby was asleep, we whispered.": "two-sentences-one-comma"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "My aunt lived by the sea. She knew each wind.",
+      "a": "Living by the sea, my aunt knew each wind.",
+      "no": {
+       "My aunt lived by the sea, she knew each wind.": "two-sentences-one-comma",
+       "Living by the sea, each wind knew my aunt.": "tied-to-the-wrong-one"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The door stood open. The cat walked in.",
+      "a": "The door standing open, the cat walked in.",
+      "no": {
+       "Standing open, the cat walked in.": "tied-to-the-wrong-one",
+       "The door stood open, the cat walked in.": "two-sentences-one-comma"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-person-in-one-breath",
+   "can": "portrait",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "somebody who waits for news",
+      "x": "Mei sat on the stairs, her phone in both hands, one shoe untied, listening to each step in the hall."
+     },
+     {
+      "w": "a cook on a busy night",
+      "x": "The cook turned to us, his sleeves wet, a spoon behind his ear, humming."
+     },
+     {
+      "w": "a dog that has done something",
+      "x": "The dog lay under the table, its ears flat, one eye on the empty plate, pretending to sleep."
+     },
+     {
+      "w": "a goalkeeper in the last minute",
+      "x": "The goalkeeper bent her knees, her gloves muddy, all eyes on her, counting under her breath."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a person in one sentence: {w}",
+   "ask": "write the main clause first: who did what? five or six words | add two phrases with a noun of their own: a hand, an eye, a shoe, a voice and what it is like | add one phrase with an -ing form that tells what the person does | example: “{x}” | read it in one breath; if you need two, take one phrase out | now write the same portrait in four short sentences; which version stands still, which one moves? | draw what the reader sees first, second and third",
+   "watch": [
+    {
+     "see": "a phrase has grown a full verb: “her phone was in her hands”",
+     "means": "then it is a sentence of its own",
+     "next": "take out “was”"
+    },
+    {
+     "see": "nobody knows who hums",
+     "means": "the -ing phrase stands too far from the person",
+     "next": "put it nearer, or name the person again"
+    },
+    {
+     "see": "all phrases say the same thing",
+     "means": "sad eyes, sad mouth, sad hands",
+     "next": "trade two of them for a thing one can touch"
+    },
+    {
+     "see": "the four short sentences are better",
+     "means": "sometimes they are",
+     "next": "say what kind of scene wants which"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-gets-the-main-part",
+   "can": "camera",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "the rain fell; Omar found the key; his hands were cold",
+      "a": "The rain falling, his hands cold, Omar found the key.",
+      "b": "Omar finding the key, his hands cold, the rain fell."
+     },
+     {
+      "f": "the crowd shouted; Ana jumped; her eyes were closed",
+      "a": "The crowd shouting, her eyes closed, Ana jumped.",
+      "b": "Ana jumping, her eyes closed, the crowd shouted."
+     },
+     {
+      "f": "the guests had gone; Grandpa sang; the candles burned low",
+      "a": "The guests gone, the candles burning low, Grandpa sang.",
+      "b": "Grandpa singing, the guests gone, the candles burned low."
+     },
+     {
+      "f": "the train left; Rosa waved; her coat was open",
+      "a": "The train leaving, her coat open, Rosa waved.",
+      "b": "Rosa waving, her coat open, the train left."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "three facts: {f}",
+   "ask": "two ways to join them: 1 “{a}” 2 “{b}” | what is the news in the first, and what is only around it? and in the second? | write the third way: put the last fact into the main clause | which sentence could stand at the end of a story, and which at its beginning? | explain it to a partner, or in two written lines: what does a writer decide by choosing the main clause? | then test your claim on a sentence from a book: turn it round and say what has changed",
+   "watch": [
+    {
+     "see": "says that all versions mean the same",
+     "means": "the facts are the same; the weight is not",
+     "next": "ask: what is the headline?"
+    },
+    {
+     "see": "calls the phrases incomplete sentences",
+     "means": "alone they would be; here they lean on a main clause",
+     "next": "cover the main clause and read what is left"
+    },
+    {
+     "see": "the phrase with -ing seems to say why",
+     "means": "it often does, without a word such as “because”",
+     "next": "ask: is it a reason or only the same time?"
+    },
+    {
+     "see": "finds the second version odd",
+     "means": "it makes a small thing the news",
+     "next": "write the line that could follow it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "openings that hang": "dangling-modifier-repair",
+  "with her hands shaking": "a related form with with; card only"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nominative_absolute",
+  "https://owl.purdue.edu/owl/general_writing/mechanics/gerunds_participles_and_infinitives/index.html"
+ ],
+ "lines": {
+  "kind": "look at the phrase in capitals: what is it?",
+  "kind.p": "it describes a noun of the main clause; that noun stands outside the phrase",
+  "kind.a": "it brings a noun of its own; that noun stands inside the phrase and is described there",
+  "kind.g": "it does the job of a noun; it is the subject or object, and the clause needs it",
+  "join.i1": "which sentence joins the two in school English and keeps the facts?",
+  "join.i1.why": "the sun sets, so it must be named inside the phrase",
+  "join.i2": "which sentence joins the two in school English and keeps the facts?",
+  "join.i2.why": "Leo sees and Leo runs; so the phrase needs no noun of its own",
+  "join.i3": "which sentence joins the two in school English and keeps the facts?",
+  "join.i3.why": "the bell rang; the children did not ring it",
+  "join.i4": "which sentence joins the two in school English and keeps the facts?",
+  "join.i4.why": "the eyes are closed, not Ana; so they must be named",
+  "join.i5": "which sentence joins the two in school English and keeps the facts?",
+  "join.i5.why": "the dog is tired and the dog sleeps",
+  "join.i6": "which sentence joins the two in school English and keeps the facts?",
+  "join.i6.why": "Mei does both",
+  "join.i7": "which sentence joins the two in school English and keeps the facts?",
+  "join.i7.why": "the ice was on the road, not on the bus",
+  "join.i8": "which sentence joins the two in school English and keeps the facts?",
+  "join.i8.why": "first the map was lost, then he asked",
+  "join.i9": "which sentence joins the two in school English and keeps the facts?",
+  "join.i9.why": "the vase was broken and the vase lay there",
+  "join.i10": "which sentence joins the two in school English and keeps the facts?",
+  "join.i10.why": "the arms are full, not the door",
+  "join.i11": "which sentence joins the two in school English and keeps the facts?",
+  "join.i11.why": "Rosa is the one who does not know",
+  "join.i12": "which sentence joins the two in school English and keeps the facts?",
+  "join.i12.why": "the wind rises; the sailors come down",
+  "join.i13": "which sentence joins the two in school English and keeps the facts?",
+  "join.i13.why": "Tunde smiles and gives",
+  "join.i14": "which sentence joins the two in school English and keeps the facts?",
+  "join.i14.why": "first the hail, then the leak",
+  "join.i15": "which sentence joins the two in school English and keeps the facts?",
+  "join.i15.why": "the hair is wet, not the stage",
+  "join.i16": "which sentence joins the two in school English and keeps the facts?",
+  "join.i16.why": "the judge does both",
+  "join.i17": "which sentence joins the two in school English and keeps the facts?",
+  "join.i17.why": "the horse is afraid and stands still",
+  "join.i18": "which sentence joins the two in school English and keeps the facts?",
+  "join.i18.why": "the tent is up; so it is named in the phrase",
+  "join.i19": "which sentence joins the two in school English and keeps the facts?",
+  "join.i19.why": "Kofi has not eaten, and Kofi looks pale",
+  "join.i20": "which sentence joins the two in school English and keeps the facts?",
+  "join.i20.why": "first the paint, then the new look",
+  "join.i21": "which sentence joins the two in school English and keeps the facts?",
+  "join.i21.why": "the match is won; the team dances",
+  "join.i22": "which sentence joins the two in school English and keeps the facts?",
+  "join.i22.why": "the baby sleeps; we whisper",
+  "join.i23": "which sentence joins the two in school English and keeps the facts?",
+  "join.i23.why": "my aunt lives there, and my aunt knows the winds",
+  "join.i24": "which sentence joins the two in school English and keeps the facts?",
+  "join.i24.why": "the door stands open, not the cat"
+ }
+}

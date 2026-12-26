@@ -1,0 +1,131 @@
+{
+ "title": "How groups work",
+ "intro": "You are learning to see the unwritten ways of a group, and who has a say.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say the reason for each one aloud."
+  },
+  "thinks-rules-are-written": {
+   "means": "An unwritten norm was taken for an agreed rule. A rule everybody keeps need not have been made.",
+   "next": "Ask when it was said, and by whom."
+  },
+  "takes-a-habit-for-a-norm": {
+   "means": "One person’s way was taken for the group’s way, perhaps because it happens often.",
+   "next": "Ask what the others would do if somebody did it differently."
+  },
+  "takes-pressure-for-a-decision": {
+   "means": "Pressure can end a talk quickly, so it may look like a way of deciding.",
+   "next": "Ask whether somebody may say no after this sentence."
+  },
+  "takes-a-question-for-delay": {
+   "means": "An open question was taken for trouble or delay. Wanting to be done can do that.",
+   "next": "Ask what the group could find out through it."
+  }
+ },
+ "tasks": {
+  "norm-rule-or-habit": {
+   "title": "Norm, rule or habit?",
+   "about": "This checks that you can tell an unwritten norm from an agreed rule and one person’s habit."
+  },
+  "open-press-or-decide": {
+   "title": "Open, press or decide?",
+   "about": "This checks that you can tell what a sentence does in a group."
+  },
+  "who-has-a-say": {
+   "title": "Who has a say?",
+   "materials": "paper and pencil",
+   "setup": "An invented group:\n{g}",
+   "say": "Draw a dot for each person or part. Draw an arrow from A to B when B often does what A wants. Who has the title, and who has the say? Which norm did nobody ever agree on?\nNow one change:\n{c}\nWhich arrow gets weaker, and which stronger? Give a reason, and say what else could happen.",
+   "watch": [
+    {
+     "see": "If title and say point to different people:",
+     "means": "You look at what happens, not at what it is called.",
+     "next": "Find out what the quiet power rests on: knowledge, speed, fear or liking."
+    },
+    {
+     "see": "If you drew all arrows from the one who talks most:",
+     "means": "Talking and deciding are two things.",
+     "next": "Ask whose frown stops the plan."
+    },
+    {
+     "see": "If you predict that everything will be fair after one change:",
+     "means": "A change can do little, or shift the power to somebody else.",
+     "next": "Find one way it could go wrong."
+    },
+    {
+     "see": "If you call the quiet ones weak:",
+     "means": "Quiet people may agree, wait, be afraid or be thinking.",
+     "next": "Invent a question that would let them answer safely."
+    }
+   ],
+   "safety": "The group is invented. Do not draw your own friends and leave the sheet about.",
+   "values": {
+    "A band: Ines is the singer and “the boss.” When Raj, the drummer, frowns, the song is dropped.": "A band: Ines is the singer and “the boss.” When Raj, the drummer, frowns, the song is dropped.",
+    "A class project: Tom talks most. Lin has the only list of who does what. Everybody asks Lin.": "A class project: Tom talks most. Lin has the only list of who does what. Everybody asks Lin.",
+    "Five friends: nobody decides. They always end up at Kofi’s, because he answers first.": "Five friends: nobody decides. They always end up at Kofi’s, because he answers first.",
+    "A theater group: the two oldest choose the play. Three others only complain on the way home.": "A theater group: the two oldest choose the play. Three others only complain on the way home.",
+    "Raj is ill for a month": "Raj is ill for a month.",
+    "Lin shares the list with all": "Lin shares the list with all.",
+    "the question is asked in the morning and answered at noon": "The question is asked in the morning and answered at noon.",
+    "each writes one wish on a slip before the talk": "Each writes one wish on a slip before the talk."
+   }
+  },
+  "one-other-voice": {
+   "title": "One other voice",
+   "materials": "none; paper if you like",
+   "setup": "In an experiment, people said which line was as long as another. All the others gave the same wrong answer on purpose. People went along in about a third of the answers, far less often when one other person broke ranks.\nA scene:\n{s}",
+   "say": "Explain in two sentences why one other voice changes so much. Then use it on the scene: what could one more person say or do? Where does the idea reach its limit here? One answer:\n{l}\nLast, was it weak to go along? Argue both sides.",
+   "watch": [
+    {
+     "see": "If you say “it is hard to be the only one, not hard to see the line”:",
+     "means": "That is the point of the experiment.",
+     "next": "Ask how a group could let nobody be the only one: write first, then talk."
+    },
+    {
+     "see": "If you say “I would never go along”:",
+     "means": "Most people think so.",
+     "next": "Think of clapping when all clap. Nobody needs to hear your example."
+    },
+    {
+     "see": "If you make one person responsible for the whole group:",
+     "means": "One voice can help, but it does not owe the group a rescue.",
+     "next": "Name who else could act, a grown-up among them."
+    },
+    {
+     "see": "If this makes you think of somebody who hurts, threatens or touches you, at home or anywhere:",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault. You may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence. Call 911 if there is danger now. Tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does. To find the number of child-protection services or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Do not try the experiment on somebody who does not know about it.",
+   "values": {
+    "Seven people say the short line is the longest. The eighth sees that it is not.": "Seven people say the short line is the longest. The eighth sees that it is not.",
+    "A team laughs at a new player’s shoes. One player does not laugh.": "A team laughs at a new player’s shoes. One player does not laugh.",
+    "A club votes to skip the safety check, since it takes so long. One member doubts.": "A club votes to skip the safety check, since it takes so long. One member doubts.",
+    "A group likes a plan. One member says no to everything, every week.": "A group likes a plan. One member says no to everything, every week.",
+    "only a line is at stake here; no one gets hurt by a wrong answer": "Only a line is at stake here. No one gets hurt by a wrong answer.",
+    "the one who does not laugh may be next; bringing a grown-up can be better than speaking up": "The one who does not laugh may be next. Bringing a grown-up can be better than speaking up.",
+    "with danger a vote does not count: do not do it, leave, tell a grown-up": "With danger a vote does not count. Do not do it, leave, and tell a grown-up.",
+    "a different voice is useful when it brings a reason, not only because it is different": "A different voice is useful when it brings a reason, not only because it is different."
+   }
+  }
+ },
+ "lines": {
+  "norm": "This happens in an invented group. What is it? Tap one. Then tap the check mark.",
+  "norm.n": "All keep to it, though it was never agreed, and you would notice if somebody did otherwise.",
+  "norm.r": "It was said, voted, signed or printed, and you can look it up or ask who made it.",
+  "norm.h": "It belongs to one person, and the others need not do it.",
+  "talk": "Somebody says this in a group. What does the sentence do? Tap one. Then tap the check mark.",
+  "talk.o": "After it, somebody can say something new.",
+  "talk.w1": "After it, somebody can say something new. Saying no openly makes room for others who doubt.",
+  "talk.p": "After it, a no costs something: shame, fear or a place in the group.",
+  "talk.w2": "After it, a no costs something: shame, fear or a place in the group. It turns a different view into a fault.",
+  "talk.w3": "After it, a no costs something: shame, fear or a place in the group. Friendship is used as the price.",
+  "talk.w4": "After it, a no costs something: shame, fear or a place in the group. It sounds practical, but it closes one person’s mouth.",
+  "talk.w5": "After it, a no costs something: shame, fear or a place in the group. A debt is used to get a yes.",
+  "talk.d": "After it, the group knows what is settled or how it will be settled.",
+  "talk.w6": "After it, the group knows what is settled or how it will be settled. A real deadline is a reason, not a threat.",
+  "talk.w7": "After it, the group knows what is settled or how it will be settled. Deciding to wait is a decision."
+ }
+}

@@ -19,52 +19,74 @@ status: validated
 
 ## Core Idea
 
-The nervous system is your body's control center and communication network. The brain processes information, makes decisions, and sends commands. The spinal cord is the main highway connecting the brain to the rest of the body. Nerves branch out from the spinal cord to every part of your body, carrying signals in both directions -- sensory signals traveling up to the brain (what you see, hear, feel) and motor signals traveling down from the brain (move this muscle, release that chemical). The system is divided into the central nervous system (brain and spinal cord) and the peripheral nervous system (all the nerves that branch out to the body). Nerve signals travel as electrical impulses at speeds up to 270 miles per hour.
+Your nervous system takes in signals, works on them and sends orders out. Brain and spinal cord are the central part, and the nerves outside them are the peripheral part. Signals come in from eyes, ears, skin and organs, and go out to muscles and glands. Some answers come by reflex, before you have decided. Heart, gut and glands are steered without your will.
 
 ## How It's Best Learned
 
-Demonstrate reaction time: have one student drop a ruler while another tries to catch it -- this shows how fast nerve signals travel from eyes to brain to hand. Discuss reflexes (pulling your hand from a hot stove) as examples of spinal cord shortcuts that bypass the brain for speed. Use the analogy of a computer network: the brain is the processor, the spinal cord is the main cable, and nerves are the network cables reaching every room. Map the five senses to the sensory nerves that carry their signals.
+1. Choose one thing you do: catch a ball, or turn at your name.
+2. Write what comes in, what is worked out and what goes out.
+3. Draw the path as one line.
+4. Do the same for a blink. Where is the short cut?
+5. Try the ruler test with a partner, or use made-up numbers.
+6. Ask: where does the time go?
+
+If you are stuck, begin with what changed in the world outside. Then ask which organ noticed it. Work alone or with a partner, and say each step aloud.
+
+Never touch anything hot or sharp to test a reflex.
 
 ## Common Misconceptions
 
-- Thinking the brain controls everything consciously -- many essential functions (heartbeat, digestion, breathing) are managed automatically by parts of the brain you're not aware of.
-- Believing reflexes are processed by the brain -- most reflexes are spinal cord responses that happen before the brain even receives the signal.
-- Thinking nerve signals travel at the speed of light -- they're fast (up to 270 mph) but much slower than light, which is why reaction time exists.
+- “The brain steers only what you want.” Heart, gut and warmth are steered without your will.
+- “All reflexes run through the spinal cord.” Blinking and the pupils run through the brain stem.
+- “You pull back because it hurts.” The hand moves first, and the pain comes after.
+- “All nerves are equally fast.” The fastest are about a hundred times faster than slow pain fibers.
+- “Reaction time is travel time.” Most of it is work in eye, brain and muscle.
+- “Signals are like current in a wire.” From cell to cell mostly a chemical passes them on.
 
 ## Questions
 
 ```yaml
-- question: "When you accidentally touch a hot pan, you pull your hand away before you even feel the pain. How is this possible?"
+- question: "Your finger touches a thorn, and your hand is gone before it hurts. Why?"
   type: multiple-choice
   options:
-    - "Your hand has its own brain that makes decisions"
-    - "The signal takes a shortcut through the spinal cord (a reflex) rather than traveling all the way to the brain first"
-    - "You actually do feel the pain first, but you forget because it happens so fast"
-    - "Your muscles react to heat directly without any nerve signals"
+    - "The hand decided by itself, without any nerve"
+    - "The spinal cord sent the order to the arm first"
+    - "The pain came first, but you forgot it at once"
+    - "The brain is faster than all the nerves together"
   answer: 1
-  explanation: "This is a reflex arc -- a shortcut where the sensory nerve signal goes to the spinal cord and the spinal cord immediately sends a motor signal back to the muscles to pull away, without waiting for the brain to process the information. The signal does eventually reach the brain (which is when you consciously feel the pain), but the withdrawal happens first because the spinal cord path is shorter and faster. This speed can prevent serious burns."
+  explanation: "The signal reaches the spinal cord, and the order runs straight back to the arm. The signal for pain has a longer and often slower way to the brain, so you feel it after the movement."
 
-- question: "The central nervous system includes the brain, spinal cord, and most of the nerves in your arms and legs."
+- question: "The spinal cord belongs to the central nervous system, though it is not in the head."
   type: true-false
-  answer: false
-  explanation: "The central nervous system (CNS) includes only the brain and spinal cord. The nerves branching out to the arms, legs, organs, and skin are part of the peripheral nervous system (PNS). The division is based on location: 'central' refers to the brain and spinal cord protected inside the skull and vertebral column, while 'peripheral' refers to everything extending outward from there."
+  answer: true
+  explanation: "Central means brain and spinal cord. The nerves that leave them for skin, muscles and organs are the peripheral part."
 
-- question: "Explain why reaction time exists -- why can't you respond to something instantly, the moment you see or feel it?"
+- question: "A signal in a fast nerve runs 100 meters in a second. From eye to hand it has about 1 meter to go. Reaction takes about 0.2 second. Is it the way that takes so long?"
   type: short-answer
-  answer: "Reaction time exists because nerve signals, while fast, are not instantaneous. A signal must travel from the sensory receptor (like the eyes) along nerves to the brain, the brain must process the information and decide on a response, and then a motor signal must travel from the brain through nerves to the muscles. Each step takes a small amount of time, and the total adds up to measurable reaction time."
-  explanation: "Nerve impulses travel at 30-270 mph depending on the nerve fiber -- fast, but not instant. Processing in the brain adds more time. The total delay (typically 150-300 milliseconds for visual stimuli) is why a batter can't wait until the ball is at the plate to decide whether to swing -- the ball arrives in less time than the full sensory-processing-motor chain requires."
+  answer: "No. 1 meter at 100 meters per second takes 0.01 second, a small part of 0.2. Most of the time is needed by the eye, the brain and the muscle."
+  explanation: "Divide the way by the speed and compare. A good answer has the 0.01 second and says what else takes time. Slow pain fibers, at about 1 meter per second, are a different case."
 ```
 
 ## Explainer
 
-You've learned about your senses -- sight, hearing, touch, taste, smell. But have you ever wondered how those sensations actually reach your brain, and how your brain tells your body what to do about them? That's the job of the **nervous system**, your body's electrical communication network.
+Your **nervous system** takes in signals, works on them and sends orders out.
 
-The nervous system has two main divisions. The **central nervous system (CNS)** consists of your **brain** and **spinal cord** -- the command center and the main highway. The **peripheral nervous system (PNS)** includes all the nerves that branch out from the spinal cord to every other part of your body -- your arms, legs, organs, skin, and face. Think of it like a tree: the brain is the trunk, the spinal cord is the main root, and the peripheral nerves are the thousands of smaller roots spreading in every direction.
+It has two parts. The **central** part is the brain and the spinal cord. The **peripheral** part is the nerves outside them. Most leave the spinal cord; those of face, eyes and ears leave the brain.
 
-Nerve signals are **electrical impulses** that travel along nerve cells (neurons). A neuron has a cell body, a long fiber called an axon that carries the signal, and branching endings that connect to other neurons or to muscles and organs. When you touch something hot, sensory neurons in your fingertips fire electrical signals that race along nerve fibers to your spinal cord and up to your brain. Your brain interprets the signal as "hot -- this hurts!" and sends motor signals back down through different neurons to your arm muscles: "pull away!" This entire chain takes a fraction of a second.
+Signals run two ways. **Sensory** signals go in. **Motor** signals go out. In between, the brain compares, remembers and decides.
 
-Some responses are too urgent to wait for the brain. **Reflexes** are automatic responses handled by the spinal cord itself. When you touch something burning, the sensory signal reaches the spinal cord, and the spinal cord immediately sends a motor signal to pull your hand away -- before the signal even reaches your brain. You feel the pain a moment later, once the signal completes its journey to the brain. This shortcut can mean the difference between a minor sting and a serious burn.
+A **nerve cell** has a body, a long fiber and ends. The signal is electrical along the fiber. From cell to cell, a chemical mostly passes it on.
 
-Your nervous system also manages everything you don't consciously control. The **autonomic nervous system** (a subdivision of the peripheral nervous system) runs your heartbeat, breathing, digestion, pupil dilation, and body temperature without you having to think about any of it. It has two branches: the sympathetic system (which activates your "fight or flight" response during stress) and the parasympathetic system (which handles "rest and digest" functions during calm periods). These two branches work like a gas pedal and brake pedal, keeping your body in balance.
+**Example: somebody calls your name.** The air trembles. Your eardrum moves. The inner ear turns this into signals. They run to the brain. The brain knows that it is your name. Orders run to your neck, and your head turns. All of that takes less than half a second.
 
-Nerve signals are fast -- up to **270 miles per hour** along the fastest fibers -- but not instant. This is why reaction time exists: if a friend throws a ball at you, there's a measurable delay between seeing the ball and catching it. That delay is the time it takes for signals to travel from your eyes to your brain, for your brain to calculate the trajectory, and for motor signals to reach your arm and hand muscles.
+There is a short cut. Your finger meets a thorn. The signal reaches the spinal cord, which sends the order to your arm, and your hand jerks back. The signal for pain reaches the brain later, so you feel it after you have moved. This quick, fixed answer is a **reflex**. Not all reflexes use the spinal cord: blinking runs through the **brain stem**, the lowest part of the brain.
+
+The fastest nerves carry signals at about 120 meters per second, about 270 miles per hour. Slow pain fibers manage about 1 meter per second, about 2 miles per hour.
+
+A reaction takes about a fifth of a second. The way needs only a small part of that. Eye, brain and muscle need the rest.
+
+Heart, gut and glands are steered without your will. One part speeds things up and another calms them. Breathing runs by itself, and you can also take over.
+
+Nerves do not work the same in everybody. If one path is blocked, the others go on.
+
+For sudden weakness, sudden numbness or sudden trouble with speaking, call 911. If a neck or back may be hurt, call 911. Nobody lifts, bends or turns the person or the head, and nobody lets them get up or walk.

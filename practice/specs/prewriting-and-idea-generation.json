@@ -1,0 +1,866 @@
+{
+ "topic": "prewriting-and-idea-generation",
+ "learner": "self",
+ "understand": {
+  "before": "prewriting is all that you do between getting a topic and writing the first draft",
+  "steps": "gather, group, choose, order: one job at a time is easier than all at once",
+  "tools": "a list for quantity, a map for connections, questions for gaps, talk for a start",
+  "lack": "a pile of notes can lack three things: a point, an example, an order; each lack asks for another next step",
+  "own": "no tool is best for everybody; some people draft first and sort afterward, and that works too",
+  "back": "you may go back: a gap found late sends you to gather again"
+ },
+ "can": {
+  "lack": {
+   "claim": "explain",
+   "does": "finds what a pile of notes still lacks"
+  },
+  "map": {
+   "claim": "recognize",
+   "does": "finds the note that sits on the wrong branch"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "goes from a topic to a plan of five lines"
+  },
+  "tools": {
+   "claim": "transfer",
+   "does": "compares two tools on the same topic"
+  }
+ },
+ "errors": {
+  "misses-the-point": {
+   "looks": "does not see that the point is missing",
+   "suggests": "many notes look like a finished plan",
+   "next": "what do all these notes say together? if you cannot say it, the point is missing"
+  },
+  "misses-the-example": {
+   "looks": "does not see that nothing is shown",
+   "suggests": "the claim sounds right",
+   "next": "ask: for example? when? who?"
+  },
+  "misses-the-order": {
+   "looks": "does not see that only the order is missing",
+   "suggests": "may look for more material out of habit",
+   "next": "is there a point? are there examples? then it is the order"
+  },
+  "moves-a-note-that-fits": {
+   "looks": "moves a note that belongs there",
+   "suggests": "the note may look unusual",
+   "next": "read the name of the branch, then the note, as one sentence"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-still-missing",
+   "can": "lack",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "lack",
+    "groups": {
+     "p": "A main idea: what does it all add up to?",
+     "e": "Evidence: examples that show it",
+     "o": "Organization: what comes after what?"
+    },
+    "items": [
+     {
+      "t": "Bea has eleven scenes about her dog and does not know what they show.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Tom’s map on bridges fills the page. Asked what he wants to say, he says: “Bridges.”",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Aya copied forty facts about the moon. Her friend asks: “So what?”",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Luis has photos, dates and names of his street, and no opinion yet.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Nia’s notes tell of rain, mud, wet socks and a lost tent. She cannot say why anybody should read them.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Sam wrote a page on his first day at sea. Asked what it shows, he shrugs: “That is what happened.”",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Ola knows ten things about bees and ten about wasps. She has not found out what she wants to compare them for.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Jin’s list has jokes, prices and a map of the zoo. Nothing holds them together.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Vera has three good stories about her aunt. They might show courage, or stubbornness; she has not decided.",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Ari’s cards say what each witness said. He has not yet asked himself what he believes.",
+      "g": "p",
+      "w": "p10",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Kim has counted the cars for a week. The numbers are neat, and nobody knows what they are for.",
+      "g": "p",
+      "w": "p11",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Rosa has quotes from the whole novel. Her first sentence is still: “This novel is about many things.”",
+      "g": "p",
+      "w": "p12",
+      "e": {
+       "e": "misses-the-point",
+       "o": "misses-the-point"
+      }
+     },
+     {
+      "t": "Ben writes: “Our town is unfriendly.” His sheet is empty below.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Ida’s plan has a clear claim: “Long tables make people talk.” She has not yet looked at a single table.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Raj knows exactly what he thinks of school bells. All his reasons begin with “Everybody knows.”",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Lea says that her brother is the bravest person she knows. When? She has not written it down.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Max claims that old games are better. He names no game.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Zoe’s five sentences all say in new words that the lake is beautiful.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Eli wants to show that maps lie. He has the title, the claim and a joke for the end.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Mina’s notes read: “Trains are better. Much better. Really.”",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Omar’s plan: “Cats are clever. Cats are very clever. So cats are clever.”",
+      "g": "e",
+      "w": "e9",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Pia has a strong opinion on homework and three lines of exclamation marks.",
+      "g": "e",
+      "w": "e10",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Gus argues that libraries save lives. He has not found out whose.",
+      "g": "e",
+      "w": "e11",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Uma writes that the storm was terrible, dreadful and awful.",
+      "g": "e",
+      "w": "e12",
+      "e": {
+       "p": "misses-the-example",
+       "o": "misses-the-example"
+      }
+     },
+     {
+      "t": "Cem has a claim and six good cases. He jumps from the last to the first and back.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     },
+     {
+      "t": "Ruth’s cards are all true and all useful. They lie on the floor like leaves.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     },
+     {
+      "t": "Leo knows his point and can prove it. He begins with the answer to a question that he asks on page two.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     },
+     {
+      "t": "Ana’s recipe has every step. The oven is mentioned at the end, though it must be hot by step two.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     },
+     {
+      "t": "Kofi can say his point in one line and has four stories for it. Which one goes first? He has no idea.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     },
+     {
+      "t": "Tia’s plan holds the claim, the count and the photo. A reader would meet the count before knowing what was counted.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     },
+     {
+      "t": "Dan has his reasons and an example for each. He tells reason, reason, example, reason, example, example.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     },
+     {
+      "t": "Mei’s story has a beginning, a middle and an end. In her notes the end stands between the other two.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     },
+     {
+      "t": "Ivo has a claim, two proofs and an answer to the other side. The answer comes before anybody has objected.",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     },
+     {
+      "t": "Sana’s report has its result, its pictures and its measurements. They stand as she found them, day by day, and one gets lost.",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     },
+     {
+      "t": "Nils knows what he wants to say about kites, and he shows it well. He explains the string after he has used it five times.",
+      "g": "o",
+      "w": "o11",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     },
+     {
+      "t": "Edda’s five paragraphs are good. You can shuffle them, and nobody notices.",
+      "g": "o",
+      "w": "o12",
+      "e": {
+       "p": "misses-the-order",
+       "e": "misses-the-order"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-note-sits-wrong",
+   "can": "map",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "branch",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Branch: what rain does",
+      "a": "has forty names",
+      "no": {
+       "fills the well that had been dry": "moves-a-note-that-fits",
+       "wakes the frogs in the pond": "moves-a-note-that-fits",
+       "spoils the hay in the field": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Branch: why people moved to the city",
+      "a": "the tower has a clock",
+      "no": {
+       "work in the new mills by the river": "moves-a-note-that-fits",
+       "a school for the children": "moves-a-note-that-fits",
+       "bad harvests at home": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Branch: how a letter travels",
+      "a": "why people write letters",
+      "no": {
+       "it is stamped at the post office": "moves-a-note-that-fits",
+       "it is sorted by town": "moves-a-note-that-fits",
+       "a carrier brings it": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Branch: sounds of the harbor",
+      "a": "smell of tar",
+      "no": {
+       "ropes that creak": "moves-a-note-that-fits",
+       "gulls that fight over a fish head": "moves-a-note-that-fits",
+       "the horn at noon": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Branch: dangers of the mountain",
+      "a": "the view from the top",
+      "no": {
+       "loose stones": "moves-a-note-that-fits",
+       "sudden fog": "moves-a-note-that-fits",
+       "cold nights": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Branch: what a bicycle costs you",
+      "a": "what you see on the way",
+      "no": {
+       "new tires": "moves-a-note-that-fits",
+       "an hour of repairs each month": "moves-a-note-that-fits",
+       "a good lock": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Branch: people in the bakery",
+      "a": "flour",
+      "no": {
+       "the baker": "moves-a-note-that-fits",
+       "a boy with exact change": "moves-a-note-that-fits",
+       "the woman who reads the price tags aloud": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Branch: arguments for a later start",
+      "a": "the bus comes at 7:10 now",
+      "no": {
+       "more sleep": "moves-a-note-that-fits",
+       "light on the way in winter": "moves-a-note-that-fits",
+       "fewer latecomers in the first lesson": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Branch: how owls hunt",
+      "a": "they lay white eggs",
+      "no": {
+       "silent wings with soft edges": "moves-a-note-that-fits",
+       "ears that hear a mouse under snow": "moves-a-note-that-fits",
+       "a slow turn of the head": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Branch: what the hero loses",
+      "a": "he meets a wise fox",
+      "no": {
+       "his horse": "moves-a-note-that-fits",
+       "his good name": "moves-a-note-that-fits",
+       "the ring that his mother gave him": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Branch: uses of salt",
+      "a": "the sea is salty",
+      "no": {
+       "it keeps fish from spoiling": "moves-a-note-that-fits",
+       "it melts ice on roads": "moves-a-note-that-fits",
+       "it gives taste to soup": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Branch: things we did on the island",
+      "a": "the island lies to the south",
+      "no": {
+       "rowed around it": "moves-a-note-that-fits",
+       "counted goats until it got dark": "moves-a-note-that-fits",
+       "slept in the boathouse": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Branch: why the bridge fell",
+      "a": "who opened the bridge",
+      "no": {
+       "rust in the old cables": "moves-a-note-that-fits",
+       "far too many heavy trucks": "moves-a-note-that-fits",
+       "no check of the bridge for ten years": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Branch: how to calm a crying baby",
+      "a": "babies cry more in the evening",
+      "no": {
+       "hum the same tune again and again": "moves-a-note-that-fits",
+       "walk up and down": "moves-a-note-that-fits",
+       "check the diaper": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Branch: before the concert",
+      "a": "they clap for a third song",
+      "no": {
+       "tune the strings": "moves-a-note-that-fits",
+       "tape the cables": "moves-a-note-that-fits",
+       "the hall is still dark": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Branch: what the two sisters share",
+      "a": "one is a pilot, the other fears heights",
+      "no": {
+       "a birthday": "moves-a-note-that-fits",
+       "the same laugh": "moves-a-note-that-fits",
+       "a love of maps and of long train rides": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Branch: against the new parking lot",
+      "a": "room for sixty cars",
+      "no": {
+       "the old chestnuts must go": "moves-a-note-that-fits",
+       "more noise at night": "moves-a-note-that-fits",
+       "rainwater cannot sink in": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Branch: signs that winter is coming",
+      "a": "snowmen need two buttons",
+      "no": {
+       "geese fly over the town at dusk": "moves-a-note-that-fits",
+       "frost on the fence": "moves-a-note-that-fits",
+       "squirrels in a hurry": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Branch: tools of the clockmaker",
+      "a": "patience is his best quality",
+      "no": {
+       "tweezers": "moves-a-note-that-fits",
+       "a magnifying glass": "moves-a-note-that-fits",
+       "tiny screwdrivers": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Branch: what I still want to find out",
+      "a": "the well is forty feet deep",
+      "no": {
+       "who dug the well?": "moves-a-note-that-fits",
+       "was it ever dry in a hot summer?": "moves-a-note-that-fits",
+       "why is it round?": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Branch: how the market looks",
+      "a": "the fishmonger shouts",
+      "no": {
+       "red awnings": "moves-a-note-that-fits",
+       "towers of oranges": "moves-a-note-that-fits",
+       "wet stones that shine": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Branch: rules of the game",
+      "a": "my cousin always wins",
+      "no": {
+       "two teams with five players each": "moves-a-note-that-fits",
+       "no hands": "moves-a-note-that-fits",
+       "a line in the middle": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Branch: reasons why the letter came late",
+      "a": "the letter was from my aunt",
+      "no": {
+       "the wrong zip code": "moves-a-note-that-fits",
+       "snow on the pass": "moves-a-note-that-fits",
+       "a holiday on Monday": "moves-a-note-that-fits"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Branch: what the forest gives",
+      "a": "foresters wear green",
+      "no": {
+       "wood for tables and fires": "moves-a-note-that-fits",
+       "shade in the heat of July": "moves-a-note-that-fits",
+       "berries for jam and for birds": "moves-a-note-that-fits"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-topic-to-five-lines",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "doors"
+     },
+     {
+      "t": "a noise that you hear every day"
+     },
+     {
+      "t": "something that is always lost"
+     },
+     {
+      "t": "waiting in line"
+     },
+     {
+      "t": "a tool that you like"
+     }
+    ]
+   },
+   "materials": "paper, pencil; small slips of paper help",
+   "setup": "the topic: {t}",
+   "ask": "1 gather: ten notes in five minutes, one per slip; silly ones count | 2 group: put slips together that belong together, and give each group a name | 3 choose: which group would you like to tell somebody about? put the others aside | 4 point: write one sentence that says what this group shows | 5 order: put three slips in a row and say why this one goes first | write the plan: point, first, then, last, end | say or sign the plan in one minute; where do you get stuck? that is where you need another note",
+   "watch": [
+    {
+     "see": "you stop at four notes",
+     "means": "the easy ones are gone; the good ones often come after",
+     "next": "ask: when? where? who hates it?"
+    },
+    {
+     "see": "the groups are: good and bad",
+     "means": "that works for nearly everything",
+     "next": "try another cut: by place, by person, by time"
+    },
+    {
+     "see": "you like a slip that fits nowhere",
+     "means": "keep it for another text",
+     "next": "write it on a list for later"
+    },
+    {
+     "see": "you want to write at once",
+     "means": "fine; some people sort afterward",
+     "next": "write, then pull the slips out of the draft"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-tools-one-topic",
+   "can": "tools",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "shoes",
+      "a": "a list",
+      "b": "a map with branches"
+     },
+     {
+      "t": "a street",
+      "a": "a map with branches",
+      "b": "an invented interview with the street"
+     },
+     {
+      "t": "rain",
+      "a": "five questions",
+      "b": "a list"
+     },
+     {
+      "t": "a birthday",
+      "a": "talking about it for two minutes",
+      "b": "a sketch with labels"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a timer",
+   "setup": "the topic: {t}. tool 1: {a}. tool 2: {b}",
+   "ask": "four minutes with tool 1, then a short break, then four minutes with tool 2 | count the notes from each | ring those that surprised you | which tool gave more notes, and which gave better ones? | is this a fair test? the second tool came later, when you were warm; how would you make it fairer? | write one line: next time I begin with ..., because | somebody says: the map is the best tool for everybody; which finding would speak against that?",
+   "watch": [
+    {
+     "see": "both gave the same notes",
+     "means": "the topic may be small",
+     "next": "take another topic and swap the order"
+    },
+    {
+     "see": "the first tool wins by number",
+     "means": "more is not the same as better",
+     "next": "look at the ringed ones"
+    },
+    {
+     "see": "you dislike one tool",
+     "means": "good to know",
+     "next": "use it once more in a month, then decide"
+    },
+    {
+     "see": "writing by hand is slow or hard for you",
+     "means": "then type, draw or record",
+     "next": "the tool should fit you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "freewriting and question kinds": "invention-strategies-freewriting",
+  "sharpening the point": "thesis-statement-development",
+  "which tool is best": "not scored; it differs by person and topic"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/prewriting/index.html"
+ ],
+ "lines": {
+  "lack.p1": "The scenes are there, but no sentence says what they show.",
+  "lack.p2": "The notes are there, but “bridges” is only a topic.",
+  "lack.p3": "The facts are there, but no sentence answers “So what?”",
+  "lack.p4": "The photos and dates are there, but no sentence says what they show.",
+  "lack.p5": "The events are there, but no sentence says why they matter.",
+  "lack.p6": "The day is there, but no sentence says what it means.",
+  "lack.p7": "The facts are there, but no sentence says what the comparison is for.",
+  "lack.p8": "The notes are there, but no sentence joins them.",
+  "lack.p9": "The stories are there, but she has not chosen what they show.",
+  "lack.p10": "The witnesses are there, but no sentence says what he concludes.",
+  "lack.p11": "The numbers are there, but no sentence uses them.",
+  "lack.p12": "The quotes are there, but “many things” is no main idea.",
+  "lack.e1": "The point is there, but nobody is shown being unfriendly.",
+  "lack.e2": "The point is there, but no table is shown.",
+  "lack.e3": "The point is there, but “everybody knows” shows nothing.",
+  "lack.e4": "The point is there, but no brave moment is shown.",
+  "lack.e5": "The point is there, but no game is shown.",
+  "lack.e6": "The point is there five times, but nothing of the lake is shown.",
+  "lack.e7": "The point is there, but no map that lies is shown.",
+  "lack.e8": "The point is there, but nothing shows why trains are better.",
+  "lack.e9": "The point is there three times, but no clever cat is shown.",
+  "lack.e10": "The point is there, but exclamation marks show nothing.",
+  "lack.e11": "The point is there, but no saved life is shown.",
+  "lack.e12": "The point is there, but nothing shows what the storm did.",
+  "lack.o1": "The claim and the cases are there, but they jump about.",
+  "lack.o2": "The cards are all there, but they lie in no row.",
+  "lack.o3": "The point and the proof are there, but the answer comes before its question.",
+  "lack.o4": "The steps are all there, but the oven comes too late.",
+  "lack.o5": "The point and the stories are there, but no story has its place yet.",
+  "lack.o6": "The claim and the count are there, but the number comes before the thing counted.",
+  "lack.o7": "The reasons and examples are there, but they are not side by side.",
+  "lack.o8": "The three parts are there, but the end stands in the middle.",
+  "lack.o9": "The claim and the proofs are there, but the answer comes before the objection.",
+  "lack.o10": "The result and the measurements are there, but they stand in the order of finding.",
+  "lack.o11": "The point and the proof are there, but the explanation comes too late.",
+  "lack.o12": "The paragraphs are all there, but none leads to the next.",
+  "lack": "Somebody is planning a text. What do they lack now?",
+  "lack.p": "there is material, but no sentence that says what it shows",
+  "lack.e": "there is a point, but nothing one could see or count",
+  "lack.o": "point and examples are there, but not in a row that a reader can follow",
+  "branch.i1": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i1.why": "names are not something that rain does",
+  "branch.i2": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i2.why": "a clock tower is a sight, no reason to move",
+  "branch.i3": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i3.why": "why somebody writes is another branch",
+  "branch.i4": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i4.why": "a smell is not a sound",
+  "branch.i5": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i5.why": "the view is a reward",
+  "branch.i6": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i6.why": "the view costs nothing",
+  "branch.i7": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i7.why": "flour is a thing",
+  "branch.i8": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i8.why": "that is how things are, not a reason for the change",
+  "branch.i9": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i9.why": "eggs have nothing to do with hunting",
+  "branch.i10": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i10.why": "a meeting is a gain or an event, no loss",
+  "branch.i11": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i11.why": "where salt is found is not a use",
+  "branch.i12": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i12.why": "a place on the map is not a deed",
+  "branch.i13": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i13.why": "the opening did not make it fall",
+  "branch.i14": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i14.why": "that says when, not how to help",
+  "branch.i15": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i15.why": "clapping comes at the end",
+  "branch.i16": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i16.why": "there they differ",
+  "branch.i17": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i17.why": "room for cars speaks for it",
+  "branch.i18": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i18.why": "a snowman stands when winter is there",
+  "branch.i19": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i19.why": "patience is not a tool that lies on the table",
+  "branch.i20": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i20.why": "that is known already",
+  "branch.i21": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i21.why": "a shout is heard, not seen",
+  "branch.i22": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i22.why": "who wins is no rule",
+  "branch.i23": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i23.why": "the sender did not make it late",
+  "branch.i24": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i24.why": "clothes are no gift of the forest"
+ }
+}

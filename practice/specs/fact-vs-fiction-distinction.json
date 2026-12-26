@@ -1,0 +1,800 @@
+{
+ "topic": "fact-vs-fiction-distinction",
+ "learner": "self",
+ "understand": {
+  "claim": "a claim about the real world can be checked and is then true or false; a false one does not become fiction",
+  "fiction": "fiction is invented and offered as invented; it is no lie, because nobody is deceived",
+  "inside": "some sentences are true only inside a story: “Sherlock Holmes lives in Baker Street”",
+  "judgment": "a judgment such as “the best book about the sea” is neither; one can give reasons for it",
+  "mix": "historical fiction puts invented people into real events; an author’s note may say what is what",
+  "memoir": "a memoir is nonfiction, but talk from long ago is rebuilt from memory"
+ },
+ "can": {
+  "note": {
+   "claim": "recognize",
+   "does": "works out from an author’s note what was invented"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "tells a claim about the world from one that holds only inside a story and from a judgment; false claims are the counterexample"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "writes a scene into a gap between checked facts, with an honest note"
+  },
+  "based": {
+   "claim": "transfer",
+   "does": "questions the words “based on a true story”"
+  }
+ },
+ "errors": {
+  "takes-the-real-part": {
+   "looks": "names something that the note calls real",
+   "suggests": "may have read over the turn in the note",
+   "next": "read the note again: what exactly is said to be from records?"
+  },
+  "not-in-the-note": {
+   "looks": "names something the note does not speak about",
+   "suggests": "may fill the gap with a guess",
+   "next": "which words of the note say so?"
+  },
+  "false-means-fiction": {
+   "looks": "calls a false claim fiction",
+   "suggests": "fact and true are often used as if they were the same",
+   "next": "does it speak of the real world? then it can be checked, and it may turn out false"
+  },
+  "story-for-world": {
+   "looks": "takes something from a story for a claim about the real world",
+   "suggests": "may not know the figure, or knows it too well",
+   "next": "where would you look it up: in the book, or in the world?"
+  },
+  "judgment-for-claim": {
+   "looks": "takes a judgment for a fact, or the other way round",
+   "suggests": "a firm voice sounds like a fact",
+   "next": "could a measurement or a record decide it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-the-note-gives-away",
+   "can": "note",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "note",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Author’s note: The flood of the novel took place, and the letters are in the town archive. I added the ferryman; somebody had to carry the letters.",
+      "a": "the ferryman",
+      "no": {
+       "the flood": "takes-the-real-part",
+       "the letters": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Author’s note: Queen Ama and her war are my own work. The recipes, however, have been in my family for a hundred years. Try them.",
+      "a": "the queen and the war",
+      "no": {
+       "the recipes": "takes-the-real-part",
+       "the family of the author": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Foreword to a memoir: I kept no diary. The talks are as I remember them, not word for word. The people and places bear their real names.",
+      "a": "the exact words of the talks",
+      "no": {
+       "the names of the places": "takes-the-real-part",
+       "the people in it": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Before a film: Two of the sailors in this film stand for a crew of sixty. All the storms are in the logbook.",
+      "a": "the two sailors as single people",
+      "no": {
+       "the storms at sea": "takes-the-real-part",
+       "the logbook of the ship": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Author’s note: There was a strike, and there was a baker called Lind who fed the strikers. That he sang while doing so is a present from me.",
+      "a": "the singing of the baker",
+      "no": {
+       "the strike in the town": "takes-the-real-part",
+       "the name of the baker": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Author’s note: I moved the fire from March to December, because I needed snow.",
+      "a": "the month of the fire",
+      "no": {
+       "the fire itself": "takes-the-real-part",
+       "the town in which it burned": "not-in-the-note"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Author’s note: Nothing in this book happened. The street, though, exists; you can walk down it and look for the blue door.",
+      "a": "the events in the book",
+      "no": {
+       "the street": "takes-the-real-part",
+       "the city in which it lies": "not-in-the-note"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Author’s note: The doctor’s diary breaks off on the ninth of May. All that comes after that date in my book is what I think may have happened.",
+      "a": "everything after the ninth of May",
+      "no": {
+       "everything before the ninth of May in his diary": "takes-the-real-part",
+       "the diary of the doctor": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Museum label: This room shows how a sailor’s family may have lived. The bed and the stove are from the harbor quarter; the family Okoro never existed.",
+      "a": "the family Okoro",
+      "no": {
+       "the bed and the stove": "takes-the-real-part",
+       "the harbor quarter": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Author’s note: The trial records name eleven women. Of nine we know nothing but the name; what those nine say here, I wrote for them.",
+      "a": "the words of nine women",
+      "no": {
+       "the names of the eleven women": "takes-the-real-part",
+       "the trial itself": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Preface: My uncle told me this story, and he swore that it was true, all but the part with the bear.",
+      "a": "the part with the bear",
+      "no": {
+       "the uncle who told the story": "takes-the-real-part",
+       "the whole of the story": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Author’s note: I have given the two real brothers a sister. Their mother would forgive me; she always wanted a girl.",
+      "a": "the sister",
+      "no": {
+       "the brothers": "takes-the-real-part",
+       "the wish of the mother": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Author’s note: The planet is invented. The physics is not; two friends at the observatory checked each jump.",
+      "a": "the planet",
+      "no": {
+       "the physics of the jumps": "takes-the-real-part",
+       "the two friends": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Author’s note: Each speech of the general is taken from the newspapers of 1911. His thoughts at night are mine.",
+      "a": "what the general thinks at night",
+      "no": {
+       "the speeches of the general to his soldiers": "takes-the-real-part",
+       "the newspapers of 1911": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "After a radio play: The voices of the pilots are real recordings. The woman at the window, who hears them, is played by an actress; there is no record of such a woman.",
+      "a": "the woman at the window",
+      "no": {
+       "the pilots’ voices": "takes-the-real-part",
+       "the recordings of the flight": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Author’s note: In truth the bridge took nine years to build. In my novel it takes one summer; readers are impatient.",
+      "a": "how fast the bridge was built",
+      "no": {
+       "that there is a bridge": "takes-the-real-part",
+       "how many people built it": "not-in-the-note"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Author’s note: I have changed the names of all the pupils. What they did with the principal’s car I have not changed.",
+      "a": "the names of the pupils",
+      "no": {
+       "the matter with the car": "takes-the-real-part",
+       "the principal and the school": "not-in-the-note"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Foreword: This is the story of my grandmother’s journey. Where her memory failed, I asked the maps, and where the maps failed, I let the wind decide.",
+      "a": "the way, where the maps did not help",
+      "no": {
+       "the journey of the grandmother": "takes-the-real-part",
+       "the use of the old maps": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Author’s note: Both explorers wrote about their quarrel. They disagree about who began it; in my book the dog began it.",
+      "a": "that the dog began it",
+      "no": {
+       "the quarrel of the two": "takes-the-real-part",
+       "the reports of the explorers": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Author’s note: The town is a mixture of three towns I know; no map shows it. The recipe for the glue is correct. Please do not use it on chairs.",
+      "a": "the town as a single place",
+      "no": {
+       "the recipe for the glue": "takes-the-real-part",
+       "the three towns behind it": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Comic book, last page: Dr. Imani Brown discovered the comet in 1931. She did not have a talking owl. We wish she had.",
+      "a": "the owl that talks",
+      "no": {
+       "the discovery of the comet": "takes-the-real-part",
+       "the year of the discovery": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Author’s note: I found the photo at a flea market. Who the three men are, I do not know. In this book they are bakers from Lima.",
+      "a": "who the three men are",
+      "no": {
+       "the photo with the three men in it": "takes-the-real-part",
+       "the flea market": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Author’s note: The song that the prisoners sing was sung there. That they sang it on the last evening is my hope, not my knowledge.",
+      "a": "the time at which it was sung",
+      "no": {
+       "the song that they sing": "takes-the-real-part",
+       "that prisoners sang it there": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Podcast, closing words: The case is real, and so is the judge. To protect the witness we have made two people into one and changed her job.",
+      "a": "the witness as she appears",
+      "no": {
+       "the case that is told": "takes-the-real-part",
+       "the judge in the case": "takes-the-real-part"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "world-story-or-judgment",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "w": "about the real world: it can be checked",
+     "f": "holds only inside a story",
+     "j": "a judgment: one can only give reasons"
+    },
+    "items": [
+     {
+      "t": "Spiders have six legs.",
+      "g": "w",
+      "e": {
+       "f": "false-means-fiction",
+       "j": "judgment-for-claim"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Apollo 11 was launched in July 1969.",
+      "g": "w",
+      "e": {
+       "f": "false-means-fiction",
+       "j": "judgment-for-claim"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The Moon is larger than the Earth.",
+      "g": "w",
+      "e": {
+       "f": "false-means-fiction",
+       "j": "judgment-for-claim"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The preface to “A Christmas Carol” bears the date December 1843.",
+      "g": "w",
+      "e": {
+       "f": "false-means-fiction",
+       "j": "judgment-for-claim"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Lima is the capital of Peru.",
+      "g": "w",
+      "e": {
+       "f": "false-means-fiction",
+       "j": "judgment-for-claim"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The Wright brothers’ first powered flight in 1903 lasted a whole hour.",
+      "g": "w",
+      "e": {
+       "f": "false-means-fiction",
+       "j": "judgment-for-claim"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Sherlock Holmes is a character invented by Arthur Conan Doyle.",
+      "g": "w",
+      "e": {
+       "f": "false-means-fiction",
+       "j": "judgment-for-claim"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "At sea level water boils at 212 degrees Fahrenheit.",
+      "g": "w",
+      "e": {
+       "f": "false-means-fiction",
+       "j": "judgment-for-claim"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Nellie Bly traveled around the world in 72 days.",
+      "g": "w",
+      "e": {
+       "f": "false-means-fiction",
+       "j": "judgment-for-claim"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The first edition of this novel had nine hundred pages.",
+      "g": "w",
+      "e": {
+       "f": "false-means-fiction",
+       "j": "judgment-for-claim"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Sherlock Holmes lives at 221B Baker Street.",
+      "g": "f",
+      "e": {
+       "w": "story-for-world",
+       "j": "story-for-world"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Dorothy’s house is carried to the land of Oz by a cyclone.",
+      "g": "f",
+      "e": {
+       "w": "story-for-world",
+       "j": "story-for-world"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Alice follows a white rabbit and falls down a deep hole.",
+      "g": "f",
+      "e": {
+       "w": "story-for-world",
+       "j": "story-for-world"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Scrooge’s partner was called Jacob Marley.",
+      "g": "f",
+      "e": {
+       "w": "story-for-world",
+       "j": "story-for-world"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Jim Hawkins hides in an apple barrel and overhears the pirates.",
+      "g": "f",
+      "e": {
+       "w": "story-for-world",
+       "j": "story-for-world"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Peter Pan does not grow up.",
+      "g": "f",
+      "e": {
+       "w": "story-for-world",
+       "j": "story-for-world"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A dragon with a cold guards the bridge in chapter three.",
+      "g": "f",
+      "e": {
+       "w": "story-for-world",
+       "j": "story-for-world"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The detective Mara Voss solves her last case by smell.",
+      "g": "f",
+      "e": {
+       "w": "story-for-world",
+       "j": "story-for-world"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "On the planet Oru the sun rises twice a day.",
+      "g": "f",
+      "e": {
+       "w": "story-for-world",
+       "j": "story-for-world"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Buck, the sled dog of the novel, becomes the leader of a wolf pack.",
+      "g": "f",
+      "e": {
+       "w": "story-for-world",
+       "j": "story-for-world"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "This is the finest story ever written about the sea.",
+      "g": "j",
+      "e": {
+       "w": "judgment-for-claim",
+       "f": "judgment-for-claim"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Peter Pan is a selfish boy.",
+      "g": "j",
+      "e": {
+       "w": "judgment-for-claim",
+       "f": "judgment-for-claim"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Novels are better than films.",
+      "g": "j",
+      "e": {
+       "w": "judgment-for-claim",
+       "f": "judgment-for-claim"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "It was wrong of the captain to turn back.",
+      "g": "j",
+      "e": {
+       "w": "judgment-for-claim",
+       "f": "judgment-for-claim"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The ending is too sad for children.",
+      "g": "j",
+      "e": {
+       "w": "judgment-for-claim",
+       "f": "judgment-for-claim"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Nobody should read a book twice.",
+      "g": "j",
+      "e": {
+       "w": "judgment-for-claim",
+       "f": "judgment-for-claim"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The invented scenes are the most beautiful ones in the film.",
+      "g": "j",
+      "e": {
+       "w": "judgment-for-claim",
+       "f": "judgment-for-claim"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "History is more exciting than any novel.",
+      "g": "j",
+      "e": {
+       "w": "judgment-for-claim",
+       "f": "judgment-for-claim"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The author ought to have told us more about the sister.",
+      "g": "j",
+      "e": {
+       "w": "judgment-for-claim",
+       "f": "judgment-for-claim"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A good story needs a clear ending.",
+      "g": "j",
+      "e": {
+       "w": "judgment-for-claim",
+       "f": "judgment-for-claim"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "into-the-gap",
+   "can": "gap",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "the first powered flights of the Wright brothers",
+      "f": "December 17, 1903, at 10:35 in the morning. The wind blew at 27 miles an hour. Orville flew, Wilbur ran beside the wing. John Daniels from the lifesaving station took the photo. The first flight went about 120 feet.",
+      "g": "what did John Daniels say at supper?",
+      "s": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
+     },
+     {
+      "e": "the flight to the Moon",
+      "f": "Apollo 11 was launched on July 16, 1969. Neil Armstrong and Buzz Aldrin walked on the Moon. Michael Collins stayed in the command module above. They splashed down on July 24.",
+      "g": "what did somebody at home do while the radio was on?",
+      "s": "https://www.nasa.gov/mission/apollo-11/"
+     },
+     {
+      "e": "a journey around the world",
+      "f": "In 1889 the reporter Nellie Bly set out to travel around the world after reading a book by Jules Verne. A newspaper printed news of her trip every day. She needed 72 days.",
+      "g": "whom did she sit beside on one of the trains?",
+      "s": "https://www.womenshistory.org/education-resources/biographies/nellie-bly"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the event: {e} | what is on record: {f} | source: {s}",
+   "ask": "underline the facts you want to use | look for a gap: something that surely happened, but about which these facts say nothing; for example: {g} | write a scene of ten sentences into the gap, with one invented person | nothing in it may contradict the facts | under it write an author’s note in three sentences: what is on record, what is invented, where one can look it up | give a partner the scene without the note: which parts would they believe? then show the note | alone: mark each sentence with an R for record or an I for invented",
+   "watch": [
+    {
+     "see": "a fact has been changed to suit the scene",
+     "means": "some novels do that",
+     "next": "then the note has to say so"
+    },
+    {
+     "see": "real people say invented sentences",
+     "means": "common in historical fiction",
+     "next": "put it into the note, and let them say nothing that harms them"
+    },
+    {
+     "see": "the note is missing",
+     "means": "the scene could then be taken for a report",
+     "next": "write it; three sentences are enough"
+    },
+    {
+     "see": "the scene lists the facts",
+     "means": "then it is a report",
+     "next": "choose one minute and one pair of hands"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "based-on-a-true-story",
+   "can": "based",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“Based on a true story.” (at the start of a film about a lost ship)",
+      "q": "is there a ship of that name? who came back? are the talks on board on record?",
+      "v": "the event may be real and each word on board invented"
+     },
+     {
+      "c": "“Every word of this is true.” (first sentence of a novel)",
+      "q": "who says that, the author or the narrator? is novel written on the cover?",
+      "v": "the sentence is part of the play; a narrator may claim it"
+     },
+     {
+      "c": "“My grandfather met the king.” (told at a family party)",
+      "q": "when, where, who else was there? is there a photo, a letter, a date?",
+      "v": "it can be true, half true or grown over the years; asking is no insult"
+     },
+     {
+      "c": "“Inspired by real events.” (on the back of a book)",
+      "q": "which events? what does the author’s note say? what do two other sources say?",
+      "v": "inspired promises less than based; it may be a single newspaper line"
+     }
+    ]
+   },
+   "materials": "paper with three columns: on record, invented, unknown",
+   "setup": "somebody claims: {c}",
+   "ask": "what exactly is claimed? say it in your own words | which questions would you ask? some ideas: {q} | write into the three columns what you would expect to find | one view: {v} | does the story lose anything if half of it is invented? when would it matter: in a novel, in a history book, in court? | take a film or a book that you know and that makes such a claim; find two sources and fill in the columns",
+   "watch": [
+    {
+     "see": "says: “Then it is all a lie”",
+     "means": "invention that is offered as invention deceives nobody",
+     "next": "where does deception begin? when the note is missing"
+    },
+    {
+     "see": "says: “It is in the film, so it happened”",
+     "means": "a film is a telling",
+     "next": "which moment could nobody have written down?"
+    },
+    {
+     "see": "both sources copy from one another",
+     "means": "then it is one source",
+     "next": "look for one that was written at the time"
+    },
+    {
+     "see": "finds something that is real although it sounds invented",
+     "means": "that happens",
+     "next": "say what convinced you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "false news and how to check it": "media literacy pages",
+  "fiction and nonfiction on the shelf": "finished page for younger readers",
+  "what a novel can teach about people": "in the lesson; no scored question, since it is a judgment"
+ },
+ "sources": [
+  "https://courses.lumenlearning.com/suny-introliterature/chapter/literary-terms-2/",
+  "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+  "https://www.nasa.gov/mission/apollo-11/",
+  "https://www.womenshistory.org/education-resources/biographies/nellie-bly",
+  "https://www.gutenberg.org/ebooks/244",
+  "https://www.gutenberg.org/ebooks/46",
+  "https://www.gutenberg.org/ebooks/55",
+  "https://www.gutenberg.org/ebooks/11",
+  "https://www.gutenberg.org/ebooks/120"
+ ],
+ "lines": {
+  "note.i1": "what was made up, according to this note?",
+  "note.i1.why": "“I added” is said of the ferryman only",
+  "note.i2": "what was made up, according to this note?",
+  "note.i2.why": "“my own work” is said of queen and war",
+  "note.i3": "what was made up, according to this note?",
+  "note.i3.why": "“not word for word” gives away that the wording is rebuilt",
+  "note.i4": "what was made up, according to this note?",
+  "note.i4.why": "“Stand for a crew of sixty” means that each was put together from many.",
+  "note.i5": "what was made up, according to this note?",
+  "note.i5.why": "“a present from me” means that the author put it in",
+  "note.i6": "what was made up, according to this note?",
+  "note.i6.why": "“I moved the fire” changes only the time",
+  "note.i7": "what was made up, according to this note?",
+  "note.i7.why": "“Nothing in this book happened”, and the street is taken out of that",
+  "note.i8": "what was made up, according to this note?",
+  "note.i8.why": "“What I think may have happened” begins where the diary ends.",
+  "note.i9": "what was made up, according to this note?",
+  "note.i9.why": "Only the family “never existed”. The furniture is real.",
+  "note.i10": "what was made up, according to this note?",
+  "note.i10.why": "“I wrote for them” is about their words",
+  "note.i11": "what was made up, according to this note?",
+  "note.i11.why": "The uncle swore to “all but the part with the bear”.",
+  "note.i12": "what was made up, according to this note?",
+  "note.i12.why": "“I have given” them a sister who was not there",
+  "note.i13": "what was made up, according to this note?",
+  "note.i13.why": "“The planet is invented” says it outright",
+  "note.i14": "what was made up, according to this note?",
+  "note.i14.why": "“Are mine” is said of the thoughts, not of the speeches.",
+  "note.i15": "what was made up, according to this note?",
+  "note.i15.why": "“no record of such a woman” sets her apart",
+  "note.i16": "what was made up, according to this note?",
+  "note.i16.why": "“In truth” nine years, “in my novel” one summer",
+  "note.i17": "what was made up, according to this note?",
+  "note.i17.why": "Only the names are changed. What the pupils did is not.",
+  "note.i18": "what was made up, according to this note?",
+  "note.i18.why": "“I let the wind decide” is a playful way to say: here I invented",
+  "note.i19": "what was made up, according to this note?",
+  "note.i19.why": "“in my book” gives an answer that neither of them gave",
+  "note.i20": "what was made up, according to this note?",
+  "note.i20.why": "“No map shows it” means that this mixture of towns does not exist.",
+  "note.i21": "what was made up, according to this note?",
+  "note.i21.why": "The note says that she had no talking owl, so the owl belongs to the comic.",
+  "note.i22": "what was made up, according to this note?",
+  "note.i22.why": "“In this book they are” begins the invention",
+  "note.i23": "what was made up, according to this note?",
+  "note.i23.why": "“My hope, not my knowledge” is said only of the last evening.",
+  "note.i24": "what was made up, according to this note?",
+  "note.i24.why": "“Made two people into one” means that no single witness was like this.",
+  "kind.w1": "false, for they have eight; but counting decides it",
+  "kind.w2": "NASA’s records show it: July 16, 1969",
+  "kind.w3": "false, but it can be measured, and so it is no fiction",
+  "kind.w4": "about a real book; you can open it and look",
+  "kind.w5": "any atlas decides it",
+  "kind.w6": "false, it was over after about 120 feet; there are records",
+  "kind.w7": "about the real author and his work, so it can be checked",
+  "kind.w8": "a thermometer decides it",
+  "kind.w9": "the newspapers of the time followed the trip",
+  "kind.w10": "true or not, counting decides it",
+  "kind.w11": "so it stands in “A Study in Scarlet”; no such tenant ever lived",
+  "kind.w12": "so it goes in “The Wonderful Wizard of Oz”",
+  "kind.w13": "the hole exists only in “Alice’s Adventures in Wonderland”",
+  "kind.w14": "you find him in “A Christmas Carol”, not in the city records",
+  "kind.w15": "the barrel stands in “Treasure Island”",
+  "kind.w16": "in “Peter Pan” that holds; outside, everybody does",
+  "kind.w17": "chapter three is the only place where it lives",
+  "kind.w18": "a figure from a novel, with cases from a novel",
+  "kind.w19": "the planet was made up for a story",
+  "kind.w20": "that is how “The Call of the Wild” ends, not a report on a real dog",
+  "kind.w21": "People can weigh “finest” differently.",
+  "kind.w22": "The story shows what he does; “selfish” is what somebody makes of it.",
+  "kind.w23": "Better for what, and for whom? No measurement tells.",
+  "kind.w24": "right and wrong need reasons, not a ruler",
+  "kind.w25": "“Too sad” is a judgment, whoever makes it.",
+  "kind.w26": "“Should” sets a rule and states no fact.",
+  "kind.w27": "“Most beautiful” is a matter of weighing, though the scenes exist.",
+  "kind.w28": "exciting for one, not for another",
+  "kind.w29": "“Ought to” is a wish with reasons.",
+  "kind.w30": "some readers say so, others love open ones",
+  "kind": "what kind of sentence is this?",
+  "kind.w": "records, measuring or looking can decide it, and it may turn out false",
+  "kind.f": "you find it in a book of fiction, and not outside",
+  "kind.j": "no measurement decides it; people can weigh it differently"
+ }
+}

@@ -20,59 +20,92 @@ status: validated
 # Search History and Privacy Settings
 
 ## Core Idea
-Browsers track your search history and visited websites for convenience, but this information can reveal personal interests and habits. You can view, delete, and manage your history, and use private browsing modes to avoid tracking temporarily. Understanding these features helps protect your privacy online.
+A search can be recorded in three places. One is the browser history on your device, and one is your account, if you are signed in. The third is with others, such as the site or the network. You can delete the first two yourself, as two different lists, while a private window leaves out only the first. Wanting this for yourself is fair, and you need no excuse.
 
 ## How It's Best Learned
-Open your browser history and see what it recorded. Then clear it and observe the difference. Try opening a private/incognito window and verify that history isn't recorded.
+1. On paper, draw one made-up search: device, account, network and site.
+2. Mark where a record can remain.
+3. Open the history of a browser that is yours and look at one day.
+4. If you have an account, find the page with your activity. Compare the two lists.
+5. Look for three settings without changing them: delete, auto-delete and pause.
+6. Decide what you want. On a family or school device, ask first.
+
+Under the minimum age for your own account, 13 in the US, a parent manages it. Elsewhere the age is up to 16.
+
+Stuck? Ask: would my other device show it too? Then it is in the account.
 
 ## Common Misconceptions
-- Clearing history makes you completely anonymous online (ISPs and websites still see your activity). - Private browsing prevents all tracking (it only prevents local browser history). - Deleting history is necessary to prevent others from seeing your searches (it helps but isn't foolproof).
+- “Clearing the browser clears my account.” These are two lists.
+- You think a private window stops all records. It leaves out the history on this device.
+- “Nobody but me can have a record.” The site and the network can have their own.
+- “Whoever wants privacy has done something wrong.” It means that you choose.
+- “I have to delete everything every day.” Many accounts offer auto-delete.
 
 ## Questions
 
 ```yaml
-- question: "You use Chrome's Incognito mode while connected to your workplace's WiFi network to search for a new job. Which of the following is accurate?"
+- question: "You cleared your browser. You sign in on a new phone, and last year’s searches are there. Why?"
   type: multiple-choice
   options:
-    - "Your employer cannot see your search activity because Incognito hides it from the network"
-    - "Your employer's network administrators can still see your traffic, because Incognito only prevents local browser history"
-    - "Google cannot build an advertising profile from this session because you used Incognito"
-    - "Your searches are deleted from Google's servers when the Incognito window closes"
+    - "The new phone read them from the old one"
+    - "Clearing the browser failed"
+    - "The account kept its own list"
+    - "The internet provider sent them back"
+  answer: 2
+  explanation: "The browser and the account keep two lists. Clear the second one in the settings of the account."
+
+- question: "What can you delete yourself?"
+  type: multiple-choice
+  options:
+    - "The visits recorded by the school network"
+    - "The activity list in your account"
+    - "The time of your visit in a site’s records"
+    - "The records of the internet provider"
   answer: 1
-  explanation: "Incognito mode only prevents the browser from saving history, cookies, and form data on your device. Network traffic is still visible to anyone monitoring the network — your employer's IT team, your ISP, or anyone with access to network logs. Google, the websites you visit, and any embedded trackers still receive and may retain your requests. Incognito is a local privacy tool, not a network privacy tool."
+  explanation: "The account shows you its list and lets you delete it. The other records belong to somebody else."
 
-- question: "A friend tells you: 'I cleared my browser history, so no one can ever find out what sites I visited.' Which scenario would prove this claim wrong?"
-  type: multiple-choice
-  options:
-    - "Someone examines the browser's cache folder, which clears separately from history"
-    - "Your ISP checks its own traffic logs for websites you visited during that session"
-    - "A website you visited still has server logs recording your IP address and visit time"
-    - "Both B and C — clearing browser history doesn't remove records held by external parties"
-  answer: 3
-  explanation: "Clearing browser history removes the local record on your device — it has no effect on records held elsewhere. Your ISP logs all traffic passing through its infrastructure. Every web server you connect to logs incoming requests with your IP address and a timestamp. Advertising networks and analytics services also retain data from the session. Clearing history is useful for local privacy (preventing someone who picks up your device from seeing your browsing), not for erasing all evidence of your activity."
-
-- question: "Private browsing mode prevents your Internet Service Provider from seeing which websites you visit."
+- question: "You pause the history in your account. From now on the browser on your laptop records nothing either."
   type: true-false
   answer: false
-  explanation: "Private (Incognito) mode only affects what is stored on your local device. Your ISP handles all network traffic between your device and the internet, so it sees every DNS lookup and connection request you make regardless of your browser's privacy mode. To hide traffic from your ISP, you would need a VPN, which encrypts your traffic before it reaches the ISP's infrastructure."
+  explanation: "The account and the browser keep two lists, and each has its own switch."
 
-- question: "Clearing your browser's history also clears your cookies and cached files."
+- question: "Many accounts can delete old activity by themselves after a time that you choose."
   type: true-false
-  answer: false
-  explanation: "Browsers store history, cookies, and cache as separate categories. History records the URLs you visited. Cookies store login sessions, preferences, and tracking identifiers. Cache stores page assets for faster reloading. Clearing history removes visited-page records but leaves cookies intact — meaning you will still be logged into websites and trackers embedded across sites can still identify you. A thorough clean slate requires clearing each category explicitly."
+  answer: true
+  explanation: "It is mostly called auto-delete. You set the time once."
 
-- question: "What is the difference between 'local privacy' and 'network privacy,' and why does clearing browser history only address one of them?"
+- question: "Name the three places where a search can be recorded, and say for each whether you can delete it."
   type: short-answer
-  answer: "Local privacy concerns what is stored on your own device — browser history, cookies, cached files. Network privacy concerns what is visible to external parties as your traffic passes through their infrastructure — your ISP, network administrators, and the websites you visit. Clearing browser history removes the local record but leaves untouched everything recorded outside your device. ISPs, web servers, and analytics networks retain their own logs independently of anything you do in your browser settings."
-  explanation: "Most privacy mistakes stem from conflating these two levels. Deleting history prevents someone who grabs your laptop from seeing your activity; it does nothing to erase records held by your ISP or the sites you visited. Network-level privacy requires tools like VPNs (encrypt traffic from your ISP), HTTPS (encrypts content between browser and site), and tracker blockers (prevent third-party analytics scripts from profiling you across sites). Each tool addresses a specific link in the chain."
+  answer: "In the browser: yes. In the account, if signed in: yes. Outside, at the site or in the network: no."
+  explanation: "Clear both the browser and the account if you want your own two lists gone."
 ```
 
 ## Explainer
 
-Every time you visit a website, your browser records the URL, page title, and timestamp in a local history database stored on your device. This is a convenience feature — it powers the address bar's autocomplete and lets you retrace your steps. But it also means that anyone with physical access to your device can see a detailed record of your browsing. From your prerequisite work with web browser essentials, you know how the browser manages tabs and navigation; history is the persistent layer that survives across sessions.
+You look for a present with frogs on the phone. At home, the laptop suggests frogs. How does it know?
 
-**Private browsing** (called Incognito in Chrome, Private Window in Firefox or Safari) creates a temporary session that doesn't write to your local history, doesn't save cookies or form data, and discards everything when you close the window. It's useful when you want to avoid local traces — borrowing someone's computer, shopping for a surprise gift, or logging into a second account. However, private browsing only affects what is stored *on your device*. Your **Internet Service Provider (ISP)**, your employer's network, the websites you visit, and any trackers embedded in those pages still see your traffic exactly as they would in a normal session.
+**Place one** is the browser on the device. Its history lists the pages you open. Everybody who uses this browser can see it.
 
-To manage your history, all major browsers provide a history page (usually Ctrl+H or Command+Y) where you can search, browse, and selectively delete entries. You can delete a single site, a date range, or everything. Many browsers also let you configure automatic deletion — for example, clearing history every time the browser closes. Beyond history, **cookies** and **cached data** are related but separate: cookies remember login sessions and preferences, while cache stores page assets for faster reload. Clearing history doesn't clear cookies; you have to clear each category explicitly if you want a thorough clean slate.
+**Place two** is your account, if you are signed in. It records searches and videos and shows them on all your devices. That is how the laptop knew.
 
-The most important mental model here is the distinction between **local privacy** and **network privacy**. Clearing browser history addresses local privacy — what's stored on the device in front of you. Network privacy requires different tools: a VPN encrypts traffic between your device and the VPN server, HTTPS encrypts content between your browser and the website, and browser extensions like uBlock Origin block third-party trackers from seeing your activity across sites. Each layer addresses a different part of the chain. No single action makes you fully anonymous, but understanding which threats each tool addresses lets you make proportionate, informed choices about your privacy.
+**Place three** is others: the search site, the network of the school, the internet provider and advertisers. The provider brings the internet to your home.
+
+**Worked example,** the frog present.
+
+1. On the phone, you delete the line in the browser.
+2. The laptop still suggests frogs, so it is not the browser alone.
+3. You open the activity page of the account and delete it there.
+4. Now both lists are clear.
+5. The search site may still have records of its own for a time.
+
+Next time, open a private window without signing in. Then neither list gets a line.
+
+Settings worth knowing are: delete one, delete all, auto-delete after some months, and pause.
+
+A long list helps: you find pages again, and suggestions fit. It also shows worries, plans and places. So choose how long it keeps things, and what. You may change your mind. Privacy is not a sign of guilt: you close the bathroom door too.
+
+To look after your own account, you must reach a minimum age. It is 13 for many in the US and up to 16 in some countries. Before that, a parent does it with you.
+
+If a search was about something that frightens you, you may tell somebody you trust. You need not carry it alone.
+
+Does somebody at home check your device and frighten you? Clearing lists may not hide what you did, and that person may notice the change. A shared device can show what was looked at. Use another device and tell an adult outside your home, or call Childhelp, 1-800-422-4453, or text GO to that number. If there is danger now, call 911.

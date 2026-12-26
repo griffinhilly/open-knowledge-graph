@@ -23,63 +23,88 @@ status: draft
 # Peer Pressure and Decision-Making
 
 ## Core Idea
-Peer pressure becomes more complex as you get older — it is not just someone daring you to do something. It includes the subtle pressure to conform, to like what everyone else likes, to avoid standing out. Good decision-making means learning to check your choices against your own values rather than the crowd's expectations. This does not mean ignoring friends — it means being intentional about which influences you let shape your behavior.
+Others of about your age can pull you by words, by looks, or only by what you guess about them. Such guesses are often wrong: fewer people do it than you think. The pull can lead to something good or something harmful. A pause helps: what could happen, and what matters to you? If it is dangerous or hurts somebody, leave and tell a grown-up, also if you have been part of it.
 
 ## How It's Best Learned
-Analyze real-world scenarios involving social pressure and map out the decision tree: what are the options, who benefits, what are the consequences, what do your values say? Discuss the difference between conformity (going along to fit in) and genuine agreement. Practice refusal strategies that maintain relationships — 'That's not for me, but I'm still down to hang out.'
+1. Take an invented scene.
+2. Say where the pull comes from: words, looks or a guess.
+3. Cross out what is only guessed.
+4. Ask: what could happen, and to whom?
+5. Ask: what if the answer is no? What would a yes cost?
+6. Write the words: “No, I am not coming. Tomorrow I am free.”
+7. Plan the way out: a friend, a call, or a code word with home.
+
+If you are stuck, ask for time: “I will tell you tomorrow.” A pull that cannot wait until tomorrow says something about itself.
+
+In danger there is no long thinking: leave and tell a grown-up. If somebody collapses, cannot be woken, has trouble breathing or has a seizure, also after drinking or taking something, call 911 at once. Stay with them if it is safe. If you are not sure what was swallowed, call Poison Help at 1-800-222-1222, day or night. Calling is right even if you were part of it.
 
 ## Common Misconceptions
-- Thinking peer pressure is always obvious and aggressive; the most powerful peer pressure is often subtle and unspoken.
-- Believing that resisting peer pressure means you should never be influenced by friends; friends can have positive influences too.
-- Assuming that adults are immune to peer pressure; social pressure affects people of all ages in different ways.
+- “Pressure is always a sentence.” A look or a silence can do it.
+- “Everybody does it.” People often guess wrong about others.
+- “Friends are the problem.” They pull toward good things as well.
+- “One yes binds you.” You may stop halfway.
+- “Only weak people go along.” Nearly everybody does at times, grown-ups too.
+- “Telling after you took part gets you into worse trouble.” Getting help is right, also then.
 
 ## Questions
 
 ```yaml
-- question: "What is peer pressure?"
+- question: "In which scene does the pull come only from a guess?"
   type: multiple-choice
   options:
-    - "Pressure from adults to study"
-    - "When friends or people your age influence you to do things you otherwise wouldn't"
-    - "Being excited about something everyone is doing"
-    - "Having lots of friends"
-  answer: 1
-  explanation: "Peer pressure is when people your age influence you — sometimes subtly, sometimes directly — to do things that might not fit your values or comfort level."
+    - "Six hands go up, and Kim follows slowly."
+    - "Somebody says: “You are the only one left.”"
+    - "Leo thinks that surely nobody else is nervous."
+    - "They stop talking when Mei takes out her lunch."
+  answer: 2
+  explanation: "Nobody said or showed anything. Leo fills it in, and such guesses are often wrong. The hands and the silence show a pull without words, and “the only one left” says it aloud."
 
-- question: "All peer pressure is bad and you should resist it no matter what."
+- question: "When friends talk you into trying a chess club, that is a pull too."
+  type: true-false
+  answer: true
+  explanation: "Friends can pull toward good things. You may still say no, and a pull is fair when a no is taken."
+
+- question: "If you have said yes and come along, you must see it through."
   type: true-false
   answer: false
-  explanation: "False. Peer pressure can be positive too — friends encouraging you to try a sport, study harder, or be kinder. The key is whether it aligns with your values."
+  explanation: "You may change your mind at any time: at the door, on the way or in the middle. A yes from before does not bind you."
 
-- question: "If you want to do something different from your friends, you have to do what they want to avoid losing them."
-  type: true-false
-  answer: false
-  explanation: "False. Real friends respect your choices even when they're different. If they pressure you to do something you don't want, that's not friendship."
-
-- question: "A friend group wants to try something you're uncomfortable with. The best approach is:"
+- question: "Friends want to climb onto a factory roof at night. Omar does not want to. What does he do?"
   type: multiple-choice
   options:
-    - "Just do it to fit in"
-    - "Say no clearly, and if they pressure you, remember that real friends respect your choice"
-    - "Avoid the group from now on"
-    - "Pretend you're into it"
+    - "Goes along and stays near the edge of the group"
+    - "Says no, goes home and tells a grown-up"
+    - "Says nothing and hopes that it rains"
+    - "Goes up first, so that it is over soon"
   answer: 1
-  explanation: "A real friend respects 'no.' If they keep pressuring, that's not friendship — it's manipulation."
+  explanation: "Somebody could fall. His no keeps him safe, and a grown-up can keep the others safe. Hoping changes nothing, and going first is the most dangerous of all."
 
-- question: "Describe a time you felt peer pressure. How did you handle it or how could you handle it?"
+- question: "“All do it. What all do is all right. So it is all right.” Which step is wrong, and what case breaks it?"
   type: short-answer
-  answer: "Examples: Friends wanted to do something I wasn't comfortable with — I said no and suggested something else. A group was being mean — I didn't join in. Everyone was doing something — I remembered my values and made my own choice."
-  explanation: "Good answers show recognizing pressure and making a choice based on your values, not just what's popular."
+  answer: "The second step. For example, everybody in a class laughs at one boy, and that all do it does not make it right. The first step can be doubted too: has anybody counted?"
+  explanation: "A good answer names a step and gives one case. It is not enough to say that the end is wrong."
 ```
 
 ## Explainer
 
-**Peer pressure is real and powerful** because you care about your friends and what people your age think. That's normal and healthy. But sometimes peer pressure can push you toward things that don't fit your values, your comfort level, or what's actually good for you. The skill is knowing the difference and being strong enough to choose yourself when you need to.
+People of about your age can pull you toward things. The pull comes in three ways.
 
-**Peer pressure isn't always direct**. It's not always someone saying 'Do this or you're out.' Sometimes it's subtle — everyone is laughing at someone and you feel expected to join in. Everyone is doing something and you feel like the weird one for not doing it. Someone is pressuring you and you feel guilty saying no because you care about them. That's still peer pressure, just quieter.
+It is **said**: “Come on, just once.” It is **shown**: six hands go up and the last two follow. Or it is **guessed**: surely nobody else is nervous.
 
-**Not all peer pressure is bad**. Sometimes friends encourage you to try something good: 'Come to debate club,' 'Study for the test,' 'Be kind to that person who's new.' That's peer pressure, but it's helping you be who you want to be. The difference is whether the thing aligns with your values or goes against them.
+A study found that teenagers thought that others took more risks and studied less than they really did. So many people follow a crowd that is not there.
 
-**You can say no and keep the friendship**. Real friends *might* want you to do something with them, but they accept 'no.' They might try to convince you ('Come onnn!'), but they don't punish you or make you feel ashamed for having a different choice. If a friend constantly pressures you, gets angry when you say no, or threatens to leave if you don't do what they want? That's not friendship — that's manipulation.
+**Example.** Omar’s friends want to swim in the quarry at night. All say yes, and Omar feels it in his stomach.
 
-**Know your values first**. If you haven't thought through what matters to you, it's easier to get swept along by whatever feels social in the moment. But if you know, 'I don't want to be the person who's mean' or 'I'm not comfortable with that' or 'This isn't who I am,' then saying no gets easier. You're not saying no to be difficult. You're saying no to be *yourself*.
+Who pulls? Three friends, in words. His guess that nobody else is afraid pulls too. What could happen? The water is cold, it is dark and there is no help. What if he says no? They may laugh, and perhaps tomorrow it is forgotten.
+
+How does he get out? He says, “I am not going in there, and I do not want you to either.” He goes home and tells his father. One of the three had been afraid too.
+
+The guess was wrong. Omar needed no long speech. Telling was right, because somebody could have died. If somebody is in the water and in trouble, call 911 and throw them something that floats. Do not go in.
+
+Friends also give good pulls: “Come to the club.” “Let us study.” You may say no to these as well. Some friends take a no at once, some sulk, a few leave. That is not your fault.
+
+If somebody threatens you, or wants your body or pictures of it, saying it well is not the point. Tell a grown-up. It is not your fault if you went along. Send nothing more. For pictures, call 1-800-843-5678, day and night, or go to report.cybertip.org. At takeitdown.ncmec.org, free help takes them down.
+
+**Emergency.** If somebody collapses, cannot be woken, has trouble breathing or has a seizure, also after drinking or taking something, call 911 at once. Stay with them if it is safe. If you are not sure what was swallowed, call Poison Help at 1-800-222-1222, day or night. Calling is right even if you were part of it.
+
+If somebody hurts you, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. If there is danger now, call 911. You can do each of these yourself.

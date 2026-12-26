@@ -21,58 +21,83 @@ status: validated
 # Earth's Interior: Density and Composition
 
 ## Core Idea
-Earth's interior increases in density and temperature with depth due to increasing pressure and changing mineral composition. The crust (~10-70 km) is compositionally distinct from the denser mantle below, creating a fundamental density boundary. Iron-rich material in the core distinguishes it from silicate layers above.
+The Earth has a thin crust of rock, a thick mantle of denser rock and a core that is mostly iron. The deeper you go, the denser it gets, and at some depths the density jumps. Either the material changes, from rock to iron, or the same material is packed tighter. Nobody has been there, so we learn this from earthquake waves.
 
 ## How It's Best Learned
-Use density profiles and velocity-depth curves from seismic data to infer composition. Compare crustal samples from drilling with computed properties.
+Do these steps alone or with a partner.
+
+1. Draw a circle with a radius of 6.4 cm for the Earth, so that 1 mm stands for 100 km. The core reaches 3.5 cm from the middle and the inner core 1.2 cm. The crust is thinner than your pencil line.
+2. Write into each layer what it is made of and whether it is solid or liquid.
+3. Put a reason beside each jump: other material, or tighter packing.
+4. A lump of 30 grams takes up 10 cubic centimeters. So does a lump of 110 grams. Divide, and say which could be from the core.
+5. If you are stuck, ask for the grams in one cubic centimeter.
 
 ## Common Misconceptions
-- Earth's layers are defined only by temperature, not composition.
-- Density increases uniformly with depth.
+- “There is a sea of magma, or melted rock, under the crust.” The mantle is solid and creeps.
+- “Denser always means another material.” At 410 and 660 km the same atoms are packed tighter.
+- It is easy to believe that the inner core is solid because it is cooler. It is hotter, but the pressure keeps it solid.
+- “Lava comes from the core.” It forms far above it.
+- “‘Heavy’ and ‘dense’ mean the same.” Dense means heavy for its size.
 
 ## Questions
 
 ```yaml
-- question: "At approximately 660 km depth, seismic wave velocities change abruptly. What best explains this discontinuity?"
+- question: "Rock at the surface has about 2.7 to 3 grams in a cubic centimeter. The whole Earth has 5.5 on average. What follows?"
   type: multiple-choice
-  options:
-    - "The chemical composition changes from silicate rock to iron-rich material"
-    - "Minerals undergo a phase transition to denser crystal structures without changing chemical composition"
-    - "Temperature drops sharply, causing rock to become more rigid"
-    - "This is the core-mantle boundary where rock transitions to liquid iron"
-  answer: 1
-  explanation: "The 660 km discontinuity is a phase transition: olivine-family minerals transform into denser bridgmanite under pressure. The chemical composition remains silicate throughout — only the crystal structure changes. The iron-rich core boundary is much deeper (~2,900 km). Temperature generally increases, not decreases, with depth. Distinguishing phase-change layering from compositional layering is a key insight in this topic."
+  options: ["The rock on top was measured wrongly", "The Earth is hollow in the middle", "Part of the inside is denser than 5.5", "The inside has 5.5 everywhere"]
+  answer: 2
+  explanation: "If one part lies below the average, another has to lie above it. A hollow Earth would have a low average."
 
-- question: "What is the primary seismological evidence that Earth's outer core is liquid?"
+- question: "What shows best that the outer core is liquid?"
   type: multiple-choice
-  options:
-    - "Drilling samples from the outer core contain liquid iron"
-    - "S-waves do not pass through the outer core, while P-waves do"
-    - "Temperature measurements show material exceeds the melting point throughout the outer core"
-    - "The density of the outer core exceeds that of any known solid material"
+  options: ["A drill has brought up liquid iron", "S waves stop there, while P waves pass", "A thermometer there reads very high", "It is denser than any solid known"]
   answer: 1
-  explanation: "S-waves (shear waves) cannot propagate through liquids because liquids do not resist shear stress. When S-waves disappear at the core-mantle boundary (~2,900 km) but P-waves continue, geophysicists conclude the outer core is liquid. Direct sampling is impossible — the deepest drilling projects have only reached ~12 km. Temperature measurements at those depths are extrapolated, not directly observed."
+  explanation: "S waves shake sideways. A liquid does not spring back sideways, so they stop there. Nobody has drilled or measured that deep."
 
-- question: "Oceanic crust is denser than continental crust because it contains more iron- and magnesium-rich basaltic rock."
-  type: true-false
-  answer: true
-  explanation: "Oceanic crust (~3.0 g/cm³) is basaltic — relatively rich in iron and magnesium. Continental crust (~2.7 g/cm³) is more granitic, dominated by lighter silicon- and aluminum-rich minerals. This density difference is tectonically important: when oceanic and continental plates collide, the denser oceanic plate subducts. The compositional difference, not just density, drives this behavior."
+- question: "A plate of ocean floor meets a plate of continent. Why does the ocean plate go under?"
+  type: multiple-choice
+  options: ["It is denser, with heavier minerals and cooled", "It is thicker, so it has to give way", "It is wetter, so it slides down more easily", "It is older than any rock on land, and age sinks"]
+  answer: 0
+  explanation: "The denser plate goes under. It is denser because it is made of heavier minerals and has cooled."
 
-- question: "Density increases smoothly and continuously from Earth's surface to its center."
+- question: "At a depth of 660 km the density jumps, because rock ends there and iron begins."
   type: true-false
   answer: false
-  explanation: "Density increases in steps, not smoothly. Compositional boundaries — the Moho (crust-mantle) at ~35 km average depth and the core-mantle boundary at ~2,900 km — produce abrupt density jumps. Phase transitions within the mantle at ~410 km and ~660 km add additional steps. Within each layer, density does increase gradually with pressure, but the overall depth profile is a staircase, not a ramp."
+  explanation: "There is rock on both sides. Its atoms are only packed tighter below. Iron begins at about 2,900 km."
 
-- question: "How do seismic waves allow geophysicists to determine the composition and physical state of Earth's interior layers without directly sampling them?"
+- question: "How do earthquake waves tell us about layers nobody has seen?"
   type: short-answer
-  answer: "Seismic waves change speed when they cross boundaries between materials with different density, rigidity, or physical state. P-waves (compressional) travel through both solids and liquids; S-waves (shear) travel only through solids. Abrupt velocity changes reveal compositional or phase boundaries — for instance, the Moho marks the sharp transition from lighter crustal rock to denser mantle rock. The disappearance of S-waves at ~2,900 km reveals the outer core is liquid. Speed profiles within layers, compared against laboratory experiments on minerals at high pressure and temperature, allow identification of specific mineral compositions at each depth."
-  explanation: "This indirect method is analogous to medical imaging — you send waves through an opaque body and infer internal structure from how the waves are altered. The combination of P-wave and S-wave behavior is especially powerful: P-waves alone can't distinguish solid from liquid, but the S-wave shadow zone directly reveals where liquid exists."
+  answer: "Their speed changes where the material or its state changes, and S waves do not pass through a liquid"
+  explanation: "P waves push and pull and pass through solids and liquids. S waves shake sideways and stop at a liquid. A sudden change of speed marks a boundary."
 ```
 
 ## Explainer
 
-Earth is not uniform inside — it is layered, and the layering is defined by two distinct properties: **composition** (what material is present) and **mechanical behavior** (how that material responds to stress). The compositional layers are the most fundamental. The outermost layer, the **crust**, is thin (5–10 km under oceans, 30–70 km under continents) and composed of relatively light silicate rocks. Oceanic crust is basaltic (density ~3.0 g/cm³), while continental crust is more granitic (density ~2.7 g/cm³). Below the crust lies the **mantle**, a thick shell of denser silicate rock (density ~3.3–5.5 g/cm³) dominated by minerals like olivine and pyroxene. At the center sits the **core**, composed primarily of iron and nickel, with density reaching ~13 g/cm³ at Earth's center.
+Nobody has been deeper than about 12 km. The middle of the Earth is about 6,370 km away. How does anybody know what is there?
 
-How do we know what is inside a planet we cannot directly access below the first few kilometers? The answer is **seismic waves**. When earthquakes generate waves that travel through Earth's interior, their speed changes at boundaries between materials of different density and rigidity. P-waves (compressional) travel through both solids and liquids; S-waves (shear) travel only through solids. The sharp velocity change at the **Mohorovičić discontinuity** (Moho) at the base of the crust marks the compositional transition from crustal rock to denser mantle rock. Deeper, S-waves disappear entirely at the outer core boundary — revealing that the outer core is liquid iron. These velocity-depth profiles, combined with laboratory experiments on minerals at high pressures, allow geophysicists to reconstruct the density and composition of each layer.
+The first clue is weight. **Density** is how much mass fits into a certain space. Surface rock has 2.7 to 3 grams in a cubic centimeter. The whole Earth has 5.5 on average. So something inside must be much denser than rock.
 
-The density increase with depth is not smooth — it occurs in steps that correspond to compositional boundaries and phase transitions. Within the mantle, increasing pressure forces minerals into denser crystal structures even though composition changes relatively little. At about 410 km depth, olivine transforms to a higher-density structure (wadsleyite), and at 660 km, another transition produces even denser minerals (bridgmanite). These **phase transitions** cause abrupt jumps in seismic velocity without requiring a change in chemical composition. Understanding this distinction — between compositional layering and phase-change layering — is essential for interpreting Earth's interior structure correctly and forms the foundation for understanding why tectonic plates move, why some regions of the mantle convect differently from others, and how Earth has differentiated over geologic time.
+**Worked example.** Split the Earth into 100 parts of volume and 100 parts of mass. The **mantle**, the thick layer under the crust, takes 84 parts of volume and holds 67 parts of mass.
+
+67 ÷ 84 = about 0.8
+0.8 × 5.5 = about 4.4 grams in a cubic centimeter
+
+The rest is the core, with the thin crust. It takes 16 parts of volume and holds 33 parts of mass.
+
+33 ÷ 16 = about 2.1
+2.1 × 5.5 = about 11
+
+So the core is about twice as dense as the average.
+
+The second clue is earthquake waves. **P waves** push and pull and pass everywhere. **S waves** shake sideways and stop at a liquid. They stop at about 2,900 km, so the outer core is liquid.
+
+The layers, from the top down:
+
+- The **crust**, 5 to 70 km thick.
+- The mantle, down to about 2,900 km. It is solid but creeps.
+- The **outer core**, to about 5,150 km: liquid iron with some nickel.
+- The **inner core**: solid and about 5,700 kelvin, a temperature scale that scientists use. Only the pressure keeps it solid.
+
+There are two reasons for a jump in density. The material may change, as from rock to iron. Or the same material is packed tighter, as at 410 and 660 km.
+
+When the young Earth was hot, iron sank and lighter rock stayed above. Today the streaming iron of the outer core makes the magnetic field.

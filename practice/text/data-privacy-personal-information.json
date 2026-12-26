@@ -1,0 +1,159 @@
+{
+ "title": "Your personal information",
+ "intro": "You are learning what counts as personal information and what it tells when put together. You also learn how to choose who gets it.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two ideas that sit close together may still be one thing for you.",
+   "next": "Say in one sentence what the one does and the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this word yet.",
+   "next": "Read its meaning on the page once more. Then find the word in the clue that decides."
+  },
+  "says-too-much": {
+   "means": "You took a sweeping statement for a fact. Talk about data is often dark.",
+   "next": "Ask: is that so for every service, always?"
+  },
+  "says-too-little": {
+   "means": "You doubted something that is so. One does not see data at work.",
+   "next": "Ask: who could put these pieces together?"
+  }
+ },
+ "tasks": {
+  "what-the-pieces-tell": {
+   "title": "What do the pieces tell?",
+   "about": "This checks that you can work out what harmless facts tell together."
+  },
+  "fact-or-too-far": {
+   "title": "Fact, or too far?",
+   "about": "This checks that you know what is true about data and free services."
+  },
+  "say-it-with-less": {
+   "title": "Say it with less",
+   "materials": "Paper and a pencil.",
+   "setup": "A made-up post, open to everybody:\n{post}",
+   "say": "List what a stranger learns, also from two pieces together.\nWhat did the writer really want to say?\nWrite the post anew, so that friends still enjoy it and strangers learn little.\nThen compare with this way: {v}.\nWho should decide about the facts on other people?\nWhich is better: say less, say it later, or say it to fewer?",
+   "watch": [
+    {
+     "see": "If you deleted everything.",
+     "means": "Then the joy is gone too.",
+     "next": "Ask: what did the writer want to share?"
+    },
+    {
+     "see": "If you saw only the name and the address.",
+     "means": "Times and places tell just as much.",
+     "next": "Ask: when is the house empty?"
+    },
+    {
+     "see": "If you post it for friends only.",
+     "means": "That is better, but friends can still pass it on.",
+     "next": "Ask: would it be bad if one did?"
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts.",
+   "values": {
+    "after the trip: “Lake days were lovely.” The key goes to Mia by voice": "wait until after the trip and write “Lake days were lovely.” Tell Mia about the key by voice",
+    "invite people one by one; in public only: “I had a great birthday”": "invite people one by one, and in public write only “I had a great birthday”",
+    "nothing at all: this belongs to Leo; ask him how he is, and tell an adult you trust if he seems in danger": "write nothing at all, because this belongs to Leo. Ask him how he is, and tell a grown-up you trust if he seems in danger"
+   }
+  },
+  "is-it-a-fair-deal": {
+   "title": "Is it a fair deal?",
+   "materials": "Paper and a pencil.",
+   "setup": "An offer: {d}.",
+   "say": "Fill in four lines: Who gets it? What for? How long? What do I get?\nWhat is needed for the job, and what is extra?\nGive the best reason for and the best reason against.\nThen compare with this view: {p}.\nMake a counteroffer. What would you give, and what not?\nFor whom would the deal be good, and for whom not?",
+   "watch": [
+    {
+     "see": "If you said no to everything.",
+     "means": "Then there is no map either.",
+     "next": "Ask: which part is needed for the job?"
+    },
+    {
+     "see": "If you said “They know everything anyway.”",
+     "means": "Many people feel so.",
+     "next": "Say: each piece you keep is one less."
+    },
+    {
+     "see": "If you forgot that contacts are other people.",
+     "means": "The phone calls them “my contacts”.",
+     "next": "Ask: did your aunt say yes?"
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts.",
+   "values": {
+    "place is needed while you walk; not at night: choose “only while using”": "place is needed while you walk, but not at night, so choose “only while using”"
+   }
+  }
+ },
+ "lines": {
+  "sum": "One person wrote these made-up posts. What can a stranger work out? Tap one. Then tap the check mark.",
+  "sum.why": "Put the pieces side by side. One thing follows from all of them.",
+  "fact": "Is this right, or does it go too far? Tap one. Then tap the check mark.",
+  "fact.y": "It says no more than what is known.",
+  "fact.n": "It makes a rule out of some cases, or mixes up privacy and guilt.",
+  "fact.w1": "Companies pay to be shown.",
+  "fact.w2": "A list of clicks is a picture of interests.",
+  "fact.w3": "One count found 87 percent, a later one 63.",
+  "fact.w4": "A law from 1998 says so.",
+  "fact.w5": "A flashlight needs no contacts.",
+  "fact.w6": "Locks can be broken.",
+  "fact.w7": "Both can be tied to you.",
+  "fact.w8": "It stands in the friend’s phone.",
+  "fact.w9": "Privacy is choosing who knows what.",
+  "fact.w10": "Look in the settings of the account.",
+  "fact.w11": "Not every use is advertising.",
+  "fact.w12": "Few lists clean themselves.",
+  "fact.w13": "Some live from gifts, taxes or other customers, and showing ads is not the same as selling names.",
+  "fact.w14": "Then we could take the doors off all bathrooms.",
+  "fact.w15": "Length proves neither good nor bad.",
+  "fact.w16": "Every visit leaves some.",
+  "fact.w17": "Places, voices, clicks and pictures count too.",
+  "fact.w18": "Paying does not decide that.",
+  "fact.w19": "Other facts can lead to you.",
+  "fact.w20": "Each new piece still tells something new.",
+  "fact.w21": "Some is shown to everybody on the page.",
+  "fact.w22": "People of all ages do.",
+  "fact.w23": "The choice is there so that you can say no.",
+  "fact.w24": "The picture shows your friend, who should have a say.",
+  "sum.w1": "The last stop and the yellow house lead to one door.",
+  "sum.w2": "The tower and the street sign show where the window is.",
+  "sum.w3": "The home is above the bakery, and the bag names the bakery.",
+  "sum.w4": "People mostly start and end a run at their own door.",
+  "sum.w5": "All four are away for two weeks.",
+  "sum.w6": "Every Tuesday from five to seven the home is empty.",
+  "sum.w7": "In three days everybody leaves.",
+  "sum.w8": "Even the dog is away, until Sunday.",
+  "sum.w9": "May 4, and 13 years back: day, month and year.",
+  "sum.w10": "June 24 and 2013 together make the whole date.",
+  "sum.w11": "The day, the age and the year of the post give the date.",
+  "sum.w12": "Twelve years before the day of the post.",
+  "sum.w13": "The crest names the school, and the room is there too.",
+  "sum.w14": "The town’s news names the school with the blue gym.",
+  "sum.w15": "The letterhead names the school.",
+  "sum.w16": "The news on the final names the teacher’s school.",
+  "sum.w17": "Pills and itchy eyes point to hay fever.",
+  "sum.w18": "Three visits to a bone doctor mean that something hurts or heals.",
+  "sum.w19": "Always “no nuts” points to an allergy.",
+  "sum.w20": "The name of the tablets tells what they are for.",
+  "sum.w21": "No customers and no holiday: money is short.",
+  "sum.w22": "A smaller place and a sold bike: the family must save.",
+  "sum.w23": "A last reminder means that a bill is not paid.",
+  "sum.w24": "A big job and a new car: there is more money now.",
+  "sum.w25": "A stranger only has to look for the house opposite.",
+  "sum.w26": "Put together, the home is empty at night.",
+  "sum.w27": "One day later and 13 years back: August 10, 2013.",
+  "sum.w28": "In one town, few schools fit both.",
+  "sum.w29": "A cast means a broken bone or an injury.",
+  "sum.w30": "It tells how much the family can spend.",
+  "fact.w25": "Many phones can save the place in the photo file.",
+  "fact.w26": "Asking is always allowed.",
+  "fact.w27": "A stranger can read both.",
+  "fact.w28": "A map needs your place to show the way.",
+  "fact.w29": "Words protect nothing by themselves.",
+  "fact.w30": "Everybody has a name, a voice and places."
+ }
+}

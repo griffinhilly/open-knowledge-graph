@@ -1,0 +1,773 @@
+{
+ "topic": "moral-disagreement-sources",
+ "learner": "self",
+ "understand": {
+  "three": "people part over facts (what is so, what would happen), over what a word means, or over what matters more; real disputes often hold all three",
+  "next": "facts: look it up or test; words: say what each means; values: say what each would give up, look for what both share",
+  "left": "settling the facts can end a dispute, shrink it, or leave it as it was; it depends on what each side had said",
+  "bent": "some disputes come from one-sided news, a wish to gain, or from never having heard the other side",
+  "proof": "that people disagree does not by itself show that nobody is right, nor that somebody is; thinkers argue about how much weight it has",
+  "opinion": "calling a moral claim just an opinion ends no dispute: reasons for it can be better or worse"
+ },
+ "can": {
+  "src": {
+   "claim": "explain",
+   "does": "finds where two speakers part: facts, a word or a ranking"
+  },
+  "news": {
+   "claim": "transfer",
+   "does": "says what a new fact changes in a dispute"
+  },
+  "sort": {
+   "claim": "produce",
+   "does": "takes a dispute apart and names the next step"
+  },
+  "infer": {
+   "claim": "explain",
+   "does": "finds what does and does not follow from disagreement"
+  }
+ },
+ "errors": {
+  "facts-overlooked": {
+   "looks": "takes a dispute about facts for one about words or values",
+   "suggests": "may think that every moral dispute is about values",
+   "next": "ask: is there something that they could look up, count or test?"
+  },
+  "word-overlooked": {
+   "looks": "overlooks that the two use one word for two things",
+   "suggests": "may hear the same word and think of the same thing",
+   "next": "let each finish the sentence: by this word I mean"
+  },
+  "value-overlooked": {
+   "looks": "overlooks that the two rank things differently",
+   "suggests": "may hope that more facts settle every dispute",
+   "next": "ask: suppose they agreed on all the facts; would they still differ?"
+  },
+  "too-quick-to-settle": {
+   "looks": "thinks that the news ends the dispute, though something is left",
+   "suggests": "may stop at the first shared point",
+   "next": "read what each of them said would decide it"
+  },
+  "settled-overlooked": {
+   "looks": "thinks that the dispute goes on, though both have what they asked for",
+   "suggests": "may think that moral disputes never end",
+   "next": "read again: on what condition did they both agree?"
+  },
+  "news-that-does-not-bear": {
+   "looks": "misjudges whether the news has to do with the dispute",
+   "suggests": "any news on the subject may look important",
+   "next": "ask: which sentence of the two does this news make true or false?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "facts-words-or-values",
+   "can": "src",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "src",
+    "groups": {
+     "f": "over the facts (empirical)",
+     "w": "over what a word means (conceptual)",
+     "v": "over what matters more (values)"
+    },
+    "items": [
+     {
+      "t": "Would a mirror at the corner prevent accidents? Ana says yes. Ben says nobody would look into it. Fewer accidents is what each of them wants.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "Both say the zoo must close if the bears suffer. Kim thinks they do. Leo thinks they are fine.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "“The coupon reaches the poorest!” “No, few of them ever get it.” That the poorest should be helped is clear to the two.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "Omar says the soap harms the fish. Pia says it breaks down in a day. She would stop using it at once if he were right.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "Both would ban the toy if it is unsafe. They do not agree on whether the paint has lead in it.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "A later start gives pupils more sleep, says Ida. Tom, who also wants them rested, says they would only go to bed later.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "Both think that liars should not get the job. Eva says that he lied. Jon says he was mistaken himself.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "Two friends of the old tree quarrel. Max says cutting the branch will save it. Lin says it will kill it.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "Both would keep the rule if it stops the noise. Rosa says it does. Sam says nothing has changed.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "Where does a gift do most good? That alone counts for Nia and Ali. She has numbers for wells, he has numbers for schools.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "Both say a guest should not be hurt. Finn thinks that the joke hurt her. Bo thinks she liked it.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "Was Kai told of the change? One friend says yes. The other says that he never got the note. If he did not, it was unfair, they agree.",
+      "g": "f",
+      "e": {
+       "w": "facts-overlooked",
+       "v": "facts-overlooked"
+      }
+     },
+     {
+      "t": "Ana says it is fair: all got the same. Ben says it is not fair: by fair he means that each gets what they need.",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      }
+     },
+     {
+      "t": "Leo calls it a lie, because it was not true. Kim says it was no lie, because he believed it.",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "For Omar, freedom means that nobody stops you. For Pia, you are free only if you also have the means.",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      }
+     },
+     {
+      "t": "Mia says that he stole the idea. Jan says that one can only steal things.",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      }
+     },
+     {
+      "t": "Both know that she said nothing. Tom calls that dishonest. Eva says one must speak to be dishonest.",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      }
+     },
+     {
+      "t": "“It was a promise!” “No, I said I would try, and I do not call that a promise.”",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      }
+     },
+     {
+      "t": "Ida says no harm was done: nobody was hurt. Max counts a broken trust as harm.",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      }
+     },
+     {
+      "t": "Both know what he gave. For Rosa it is generous only if it costs you something. For Sam any gift is generous.",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      }
+     },
+     {
+      "t": "Lin says they agreed: nobody said no. Bo says that silence is not agreeing.",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      }
+     },
+     {
+      "t": "For Ali, respect is doing what elders say. For Nia, respect is taking them seriously, also when you disagree.",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      }
+     },
+     {
+      "t": "Finn says that they are equal, for the law is the same for both. Ada says they are not, for one has no chance to use it.",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      }
+     },
+     {
+      "t": "“That is cheating.” “It is not in the rules.” “I call it cheating when you hide it.”",
+      "g": "w",
+      "e": {
+       "f": "word-overlooked",
+       "v": "word-overlooked"
+      }
+     },
+     {
+      "t": "The camera stops theft, and it films everybody: Ana and Ben see that alike. She puts safety first, he puts being left alone first.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     },
+     {
+      "t": "Both see that the truth would hurt her. Leo holds honesty higher, Kim kindness.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     },
+     {
+      "t": "The dam would give power and drown the valley. Omar puts the power first, Pia the valley.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     },
+     {
+      "t": "The farm needs the land, and so do the birds. Nobody doubts it. Tom sides with the farm, Eva with the birds.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     },
+     {
+      "t": "Both agree that the strict rule is safer and leaves less freedom. Jan wants the safety, Mia the freedom.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     },
+     {
+      "t": "All know that Max is his friend and that Max broke the rule. For Bo loyalty weighs more, for Ida the rule.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     },
+     {
+      "t": "The prize can go to the best or be shared by all. Sam prizes doing well, Rosa sticking together.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     },
+     {
+      "t": "An old custom, and a dear one, say Lin and Ali. She holds on to it; he would rather save the money for the school.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     },
+     {
+      "t": "There is a promise, and there is a friend in need. For Nia the promise comes first, for Finn the friend.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     },
+     {
+      "t": "The new road saves time and takes away the quiet. Ada wants the time, Kai the quiet.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     },
+     {
+      "t": "“Great art,” say Ben and Tia about the old play, “and it insults some people.” He puts the art first, she the people.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     },
+     {
+      "t": "More money for today means less for those who come later. Both see that. Uwe puts today first, Ruth those to come.",
+      "g": "v",
+      "e": {
+       "f": "value-overlooked",
+       "w": "value-overlooked"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-news-change",
+   "can": "news",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "news",
+    "groups": {
+     "e": "it is settled, if both keep their word",
+     "p": "a part is settled, the rest is open",
+     "n": "nothing changes"
+    },
+    "items": [
+     {
+      "t": "Both say: close the path if it harms the frogs, and leave it open if not. They differ on whether it does. NEWS: a careful count shows that it does.",
+      "g": "e",
+      "e": {
+       "p": "settled-overlooked",
+       "n": "settled-overlooked"
+      }
+     },
+     {
+      "t": "Both say: whoever wrote the note must say sorry. They differ on who did. NEWS: Leo shows that he wrote it.",
+      "g": "e",
+      "e": {
+       "p": "settled-overlooked",
+       "n": "settled-overlooked"
+      }
+     },
+     {
+      "t": "If there is lead in the paint, Kai and Mia will ban it; if not, it stays. NEWS: a good test finds none.",
+      "g": "e",
+      "e": {
+       "p": "settled-overlooked",
+       "n": "settled-overlooked"
+      }
+     },
+     {
+      "t": "Both say: the rule stays only if it stops the noise. NEWS: measured for a month, the noise is just as loud.",
+      "g": "e",
+      "e": {
+       "p": "settled-overlooked",
+       "n": "settled-overlooked"
+      }
+     },
+     {
+      "t": "“It was fair if she was told.” “Right, but she was not!” NEWS: she shows the message with her answer.",
+      "g": "e",
+      "e": {
+       "p": "settled-overlooked",
+       "n": "settled-overlooked"
+      }
+     },
+     {
+      "t": "Ana and Ben will both say yes to the camera if it stops theft. He doubts that it does. NEWS: it does.",
+      "g": "e",
+      "e": {
+       "p": "settled-overlooked",
+       "n": "settled-overlooked"
+      }
+     },
+     {
+      "t": "They only differ on what “by noon” means and agree to ask the one who wrote it. NEWS: she says that twelve o'clock counts.",
+      "g": "e",
+      "e": {
+       "p": "settled-overlooked",
+       "n": "settled-overlooked"
+      }
+     },
+     {
+      "t": "Leo and Pia agree: she is owed a sorry if the joke hurt her. Leo thinks it did not. NEWS: the listener says that it did.",
+      "g": "e",
+      "e": {
+       "p": "settled-overlooked",
+       "n": "settled-overlooked"
+      }
+     },
+     {
+      "t": "Ana is for the camera because it stops theft. Ben is against it because it does not, and because it films everybody. NEWS: it does stop theft.",
+      "g": "p",
+      "e": {
+       "e": "too-quick-to-settle",
+       "n": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Both say that the bears matter. Kim is against the zoo because they suffer, and because wild animals should be free. NEWS: these bears are well.",
+      "g": "p",
+      "e": {
+       "e": "too-quick-to-settle",
+       "n": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Tom wants the dam for cheap power. Eva says the power is not cheap, and the valley is holy to her people. NEWS: it would be cheap.",
+      "g": "p",
+      "e": {
+       "e": "too-quick-to-settle",
+       "n": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Leo says the joke did no harm. Pia says it hurt her, and it was unkind in any case. NEWS: the listener says she was not hurt.",
+      "g": "p",
+      "e": {
+       "e": "too-quick-to-settle",
+       "n": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Both ask whether the prize was fair. Sam says the judges were bribed, and that prizes for art are silly anyhow. NEWS: no judge took a gift.",
+      "g": "p",
+      "e": {
+       "e": "too-quick-to-settle",
+       "n": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Both say that money is short. Rosa is against the road because it is dear and because she loves the quiet. NEWS: another town pays for all of it.",
+      "g": "p",
+      "e": {
+       "e": "too-quick-to-settle",
+       "n": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Max wants to share the harvest because all worked alike. Bo says they did not, and that the land is his. NEWS: all worked the same hours.",
+      "g": "p",
+      "e": {
+       "e": "too-quick-to-settle",
+       "n": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Ada is against the fee because poor families would stay away, and because parks should be free to all. NEWS: poor families would not have to pay.",
+      "g": "p",
+      "e": {
+       "e": "too-quick-to-settle",
+       "n": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Both know that she kept silent. They differ on whether that is a lie. NEWS: a witness confirms that she said nothing.",
+      "g": "n",
+      "e": {
+       "e": "news-that-does-not-bear",
+       "p": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Ana puts safety above being left alone, Ben the reverse. NEWS: the camera does stop theft, as both had thought.",
+      "g": "n",
+      "e": {
+       "e": "news-that-does-not-bear",
+       "p": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "They differ on whether a copied idea is theft. NEWS: her notes show that the idea was copied, as both had said.",
+      "g": "n",
+      "e": {
+       "e": "news-that-does-not-bear",
+       "p": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Both know what the dam would do. One ranks power first, the other the valley. NEWS: a report says that the valley would drown, as they knew.",
+      "g": "n",
+      "e": {
+       "e": "news-that-does-not-bear",
+       "p": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Both say: it must be fair. Kim means the same for all; Leo means by need. NEWS: there are nine cakes, as both knew.",
+      "g": "n",
+      "e": {
+       "e": "news-that-does-not-bear",
+       "p": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Both say: if she asks, somebody must answer. Tom puts honesty first, Eva kindness. NEWS: she will ask tomorrow.",
+      "g": "n",
+      "e": {
+       "e": "news-that-does-not-bear",
+       "p": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Mia holds that a promise binds for ever. Jan says that it ends when both forget it. NEWS: most people in town forget small promises.",
+      "g": "n",
+      "e": {
+       "e": "news-that-does-not-bear",
+       "p": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Both see that the play insults some people. They differ on what weighs more. NEWS: a survey finds that some people do feel insulted.",
+      "g": "n",
+      "e": {
+       "e": "news-that-does-not-bear",
+       "p": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Both say: if the bridge holds ten tons, the bus may cross; if not, it may not. They differ on what it holds. NEWS: a test shows twelve tons.",
+      "g": "e",
+      "e": {
+       "p": "settled-overlooked",
+       "n": "settled-overlooked"
+      }
+     },
+     {
+      "t": "Nia and Ali want to give where ten dollars help the most people. Nothing else counts for them. She says wells, he says schools. NEWS: a good study shows that it is the wells.",
+      "g": "e",
+      "e": {
+       "p": "settled-overlooked",
+       "n": "settled-overlooked"
+      }
+     },
+     {
+      "t": "Ida wants a later start because pupils are tired, and because mornings should belong to families. Tom doubts both. NEWS: a study shows that the pupils are tired.",
+      "g": "p",
+      "e": {
+       "e": "too-quick-to-settle",
+       "n": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Jan is against the prize because it makes people lazy, and because joy should be enough. Mia denies both. NEWS: it does not make them lazy.",
+      "g": "p",
+      "e": {
+       "e": "too-quick-to-settle",
+       "n": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "For Omar, free means that nobody stops you. For Pia, you also need the means. NEWS: nobody was stopped, as both had seen.",
+      "g": "n",
+      "e": {
+       "e": "news-that-does-not-bear",
+       "p": "news-that-does-not-bear"
+      }
+     },
+     {
+      "t": "Rosa prizes sticking together, Sam prizes doing well. NEWS: the prize will be bigger this year.",
+      "g": "n",
+      "e": {
+       "e": "news-that-does-not-bear",
+       "p": "news-that-does-not-bear"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-questions-for-a-quarrel",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "Should phones be allowed at lunch?",
+      "x": "facts: do people talk less with phones? words: what counts as using a phone? values: being free or being together?"
+     },
+     {
+      "d": "Should the town cut down the old tree for a bus stop?",
+      "x": "facts: is the tree sick, who would use the bus? words: what is a public good? values: the tree or the time of the riders?"
+     },
+     {
+      "d": "Was it wrong of the singer to use a tune from another country?",
+      "x": "facts: did she ask, who earned from it? words: what is stealing, what is sharing? values: free art or the wishes of those who made it?"
+     },
+     {
+      "d": "Should there be a prize only for the best?",
+      "x": "facts: do prizes make people try harder? words: what does best mean? values: doing well or sticking together?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "people disagree: {d}",
+   "ask": "write two short voices that disagree | ask three questions: is there something they could find out? do they use a word in two ways? do they rank two good things differently? | some thoughts: {x} | mark the main place where they part | write the next step for that place: look it up, say what the word means, or say what each would give up | then write one thing on which both voices agree",
+   "watch": [
+    {
+     "see": "you find all three",
+     "means": "that is usual in real disputes",
+     "next": "say which one would be left if the other two were settled"
+    },
+    {
+     "see": "one voice is stupid",
+     "means": "then nobody learns from the talk",
+     "next": "give that voice the best reason you can find"
+    },
+    {
+     "see": "you find no fact that matters",
+     "means": "look again: most disputes hold one",
+     "next": "ask what each of them expects to happen"
+    },
+    {
+     "see": "you know at once who is right",
+     "means": "you may be right; the task is to see where they part",
+     "next": "write what the other would need to see"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "does-it-prove-that",
+   "can": "infer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "People have always disagreed about right and wrong, so nobody is ever right.",
+      "h": "people disagreed about the shape of the earth too, and some were right",
+      "g": "here the quarrels go on even among people who know all the facts; that is the harder point for whoever believes in moral truths"
+     },
+     {
+      "s": "They live differently over there, so they must have other values.",
+      "h": "one people keeps food for guests, another shares it at once: both may prize welcome",
+      "g": "some differences may go all the way down; one has to look"
+     },
+     {
+      "s": "He profits from his view, so it must be false.",
+      "h": "the baker says bread is good for you; he profits, and it may still be true",
+      "g": "profit is a reason to look twice at his evidence"
+     },
+     {
+      "s": "Everybody here agrees, so we must be right.",
+      "h": "whole towns have agreed on things that they later regretted",
+      "g": "agreement after open talk, with all sides heard, counts for more than silence"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody concludes: “{s}”",
+   "ask": "does the second half follow? look for a case that breaks it | one case: {h} | be fair: what is still strong in the argument? | one point: {g} | write a more careful conclusion in one sentence | with a partner: defend the first version for one minute, however hard it is",
+   "watch": [
+    {
+     "see": "you conclude the reverse: so there is one truth",
+     "means": "that does not follow either",
+     "next": "say what the case shows and what it leaves open"
+    },
+    {
+     "see": "your careful sentence is so careful that it says nothing",
+     "means": "it has to rule something out",
+     "next": "write what would count against it"
+    },
+    {
+     "see": "you say that it is all a matter of opinion",
+     "means": "then ask: are some opinions about it better backed than others?",
+     "next": "compare one with a reason and one without"
+    },
+    {
+     "see": "you say that thinkers still argue about this",
+     "means": "they do, on both sides",
+     "next": "name one reason for each side"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "capital punishment, abortion, redistribution": "left out: nobody has to argue about them at eleven, and the skill shows as well in smaller cases",
+  "who is right": "never scored",
+  "what makes a moral claim true": "normative-vs-metaethical-questions",
+  "how to part as friends": "agreeing-to-disagree"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/disagreement-moral/",
+  "https://plato.stanford.edu/entries/metaethics/",
+  "https://philarchive.org/rec/BARFVO (summary only)"
+ ],
+ "lines": {
+  "src": "where do these two part?",
+  "src.f": "they want the same thing and use words alike; they differ on what is so or what would happen",
+  "src.w": "both use the same word and mean different things by it",
+  "src.w1": "both know that it was false and that he believed it; they differ on what counts as a lie",
+  "src.v": "they see the same facts and mean the same by their words; they rank two good things differently",
+  "news": "then news comes in. what follows for the dispute?",
+  "news.e": "both had said what would decide it, and that is what they now know",
+  "news.p": "one point is now clear, but at least one of them had a further reason",
+  "news.n": "the news tells them what both knew, or something beside the point; what they disagree about stays"
+ }
+}

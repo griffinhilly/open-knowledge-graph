@@ -1,0 +1,875 @@
+{
+ "topic": "immune-system-basics",
+ "learner": "self",
+ "understand": {
+  "layers": "three layers: barriers keep germs out; a fast defense attacks whatever does not belong; a slower one learns to know one certain germ",
+  "cells": "the work is done by white blood cells and by proteins such as antibodies, which stick to one certain shape",
+  "time": "the first meeting with a new germ takes days to weeks; after it memory cells stay, and the next answer is faster and stronger",
+  "vaccine": "a vaccine shows the body a harmless part or a weakened or killed form of a germ, so that memory is made without the illness",
+  "limits": "memory fits one germ only, it can fade, and some germs, such as flu, change; no protection is total, but most serious illness is prevented",
+  "errors": "the defense can overreact (allergy) or attack the own body; nobody is to blame for that",
+  "fever": "fever is mostly made by the body itself and is part of the defense; how the person is matters as much as the number"
+ },
+ "can": {
+  "layer": {
+   "claim": "recognize",
+   "does": "tells barrier, fast defense and learned defense apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "predicts what the defense does, reads numbers, and finds the weak step in an argument"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "shows with paper shapes why memory fits one germ and what a change does"
+  },
+  "talk": {
+   "claim": "transfer",
+   "does": "answers a claim about vaccines fairly, with numbers and with limits"
+  }
+ },
+ "errors": {
+  "takes-the-barrier-for-the-fight": {
+   "looks": "takes a barrier for the work of cells, or the other way round",
+   "suggests": "both keep us well",
+   "next": "ask: does it keep germs out, or meet them inside?"
+  },
+  "mixes-fast-and-learned": {
+   "looks": "mixes up the fast defense and the one that learns",
+   "suggests": "both use white blood cells",
+   "next": "ask: does it fit one certain germ only?"
+  },
+  "thinks-one-shield-fits-all": {
+   "looks": "thinks that immunity to one germ guards against all",
+   "suggests": "the word immune sounds like that",
+   "next": "ask: which shape does it know?"
+  },
+  "thinks-a-vaccine-is-a-medicine": {
+   "looks": "thinks that a vaccine heals an illness or kills germs itself",
+   "suggests": "both come from a doctor",
+   "next": "ask: who does the work, the shot or the body?"
+  },
+  "expects-all-or-nothing": {
+   "looks": "takes a protection that is not total for none",
+   "suggests": "wants a yes or a no",
+   "next": "compare numbers: how many of 100 with, how many without?"
+  },
+  "thinks-antibiotics-kill-viruses": {
+   "looks": "gives antibiotics against a virus",
+   "suggests": "they helped once with something else",
+   "next": "ask: is it a bacterium or a virus?"
+  },
+  "takes-fever-for-the-germ": {
+   "looks": "takes fever for the attack itself",
+   "suggests": "they come together",
+   "next": "ask: who turns up the heat?"
+  },
+  "mixes-up-sums": {
+   "looks": "reads the numbers wrongly",
+   "suggests": "large and small groups are easy to mix up",
+   "next": "write: how many out of 100 in each group"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-layer-is-at-work",
+   "can": "layer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "layer",
+    "groups": {
+     "b": "barrier: keeps germs out",
+     "f": "innate defense: fast, against any germ",
+     "l": "adaptive defense: learned, for one certain germ"
+    },
+    "items": [
+     {
+      "t": "Whole skin covers the hand.",
+      "g": "b",
+      "e": {
+       "f": "takes-the-barrier-for-the-fight",
+       "l": "takes-the-barrier-for-the-fight"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Slime in the nose holds on to dust and germs.",
+      "g": "b",
+      "e": {
+       "f": "takes-the-barrier-for-the-fight",
+       "l": "takes-the-barrier-for-the-fight"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Tears wash over the eye.",
+      "g": "b",
+      "e": {
+       "f": "takes-the-barrier-for-the-fight",
+       "l": "takes-the-barrier-for-the-fight"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Acid in the stomach kills many swallowed germs.",
+      "g": "b",
+      "e": {
+       "f": "takes-the-barrier-for-the-fight",
+       "l": "takes-the-barrier-for-the-fight"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Tiny hairs in the windpipe sweep slime upward.",
+      "g": "b",
+      "e": {
+       "f": "takes-the-barrier-for-the-fight",
+       "l": "takes-the-barrier-for-the-fight"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A sneeze throws dust out of the nose.",
+      "g": "b",
+      "e": {
+       "f": "takes-the-barrier-for-the-fight",
+       "l": "takes-the-barrier-for-the-fight"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Wax and small hairs guard the ear canal.",
+      "g": "b",
+      "e": {
+       "f": "takes-the-barrier-for-the-fight",
+       "l": "takes-the-barrier-for-the-fight"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Saliva rinses the mouth all day.",
+      "g": "b",
+      "e": {
+       "f": "takes-the-barrier-for-the-fight",
+       "l": "takes-the-barrier-for-the-fight"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Harmless bacteria on the skin leave little room for others.",
+      "g": "b",
+      "e": {
+       "f": "takes-the-barrier-for-the-fight",
+       "l": "takes-the-barrier-for-the-fight"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A scab closes a scraped knee.",
+      "g": "b",
+      "e": {
+       "f": "takes-the-barrier-for-the-fight",
+       "l": "takes-the-barrier-for-the-fight"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A cough clears slime out of the windpipe.",
+      "g": "b",
+      "e": {
+       "f": "takes-the-barrier-for-the-fight",
+       "l": "takes-the-barrier-for-the-fight"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A white blood cell swallows whatever does not belong there.",
+      "g": "f",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "l": "mixes-fast-and-learned"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "An hour after a splinter the skin is red and warm.",
+      "g": "f",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "l": "mixes-fast-and-learned"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "White cells leave the blood and gather in a cut.",
+      "g": "f",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "l": "mixes-fast-and-learned"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Pus forms: dead white cells and dead germs.",
+      "g": "f",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "l": "mixes-fast-and-learned"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A cell notices a virus and warns its neighbors within hours.",
+      "g": "f",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "l": "mixes-fast-and-learned"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The brain sets the body to a higher temperature.",
+      "g": "f",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "l": "mixes-fast-and-learned"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A scratch swells, no matter which germ got in.",
+      "g": "f",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "l": "mixes-fast-and-learned"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "White cells eat bits of dirt in a wound.",
+      "g": "f",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "l": "mixes-fast-and-learned"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A cell in the blood kills cells that look sick, of any kind.",
+      "g": "f",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "l": "mixes-fast-and-learned"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Minutes after a cut, cells in the skin raise the alarm.",
+      "g": "f",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "l": "mixes-fast-and-learned"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Big eater cells clean up the lungs day and night.",
+      "g": "f",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "l": "mixes-fast-and-learned"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Antibodies stick to the measles virus and to nothing else.",
+      "g": "l",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "f": "mixes-fast-and-learned"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A week after a new germ came in, cells that fit it are many.",
+      "g": "l",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "f": "mixes-fast-and-learned"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Cells remember the chickenpox virus for many years.",
+      "g": "l",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "f": "mixes-fast-and-learned"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The second time, the body beats the same virus before the person feels ill.",
+      "g": "l",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "f": "mixes-fast-and-learned"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A vaccine against tetanus helps against tetanus, not against mumps.",
+      "g": "l",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "f": "mixes-fast-and-learned"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Cells that fit one flu virus miss a changed one.",
+      "g": "l",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "f": "mixes-fast-and-learned"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Ten days after a vaccine, fitting antibodies are in the blood.",
+      "g": "l",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "f": "mixes-fast-and-learned"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A cell finds body cells with one certain virus inside and kills them.",
+      "g": "l",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "f": "mixes-fast-and-learned"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A few cells stay on watch after the illness is over.",
+      "g": "l",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "f": "mixes-fast-and-learned"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A booster shot raises the number of cells that fit whooping cough.",
+      "g": "l",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "f": "mixes-fast-and-learned"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "A blood test shows that someone once had German measles.",
+      "g": "l",
+      "e": {
+       "b": "takes-the-barrier-for-the-fight",
+       "f": "mixes-fast-and-learned"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-expect",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "expect",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A body meets a virus for the first time. The same virus comes again two years later.",
+      "a": "faster and stronger",
+      "no": {
+       "slower and weaker": "picks-an-odd-reason",
+       "the same as before": "mixes-fast-and-learned"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ben has had chickenpox. Now measles goes around.",
+      "a": "No, it is another germ.",
+      "no": {
+       "Yes, he is immune now.": "thinks-one-shield-fits-all",
+       "Yes, both give spots.": "thinks-one-shield-fits-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Mia: “The shot kills the virus in my body.”",
+      "a": "The body does the work.",
+      "no": {
+       "The shot stays and fights.": "thinks-a-vaccine-is-a-medicine",
+       "The needle kills it.": "thinks-a-vaccine-is-a-medicine"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A person gets a vaccine on Monday and meets the germ on Tuesday.",
+      "a": "Learning takes days to weeks.",
+      "no": {
+       "The vaccine weakened the body.": "picks-an-odd-reason",
+       "One day is long enough.": "thinks-a-vaccine-is-a-medicine"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Flu vaccine is checked and renewed for each year.",
+      "a": "The virus keeps changing.",
+      "no": {
+       "Last year’s vaccine has gone bad.": "picks-an-odd-reason",
+       "Memory lasts one day only.": "mixes-fast-and-learned"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Of 100 people with two measles shots, about 97 are protected.",
+      "a": "about 30 are not protected",
+      "no": {
+       "about 300 are not protected": "mixes-up-sums",
+       "nobody is protected": "expects-all-or-nothing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Some people with the shot still fell ill, so it does nothing.”",
+      "a": "how many of 100 in each",
+      "no": {
+       "how many fell ill in all": "picks-an-odd-reason",
+       "only those who fell ill": "mixes-up-sums"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In a town 950 people have the shot and 50 do not. In an outbreak 10 with the shot and 25 without it fall ill.",
+      "a": "those without it",
+      "no": {
+       "those with the shot": "mixes-up-sums",
+       "both alike": "expects-all-or-nothing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In another town 990 have the shot and 10 do not. 12 with it and 6 without it fall ill.",
+      "a": "Nearly everybody there is.",
+      "no": {
+       "The shot made them ill.": "mixes-up-sums",
+       "The shot does nothing.": "expects-all-or-nothing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A doctor finds that a sore throat comes from a virus.",
+      "a": "It works on bacteria only.",
+      "no": {
+       "It is too weak for throats.": "thinks-antibiotics-kill-viruses",
+       "It would make the virus grow.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A cold gets better after seven days. The person had taken an old antibiotic.",
+      "a": "the body itself",
+      "no": {
+       "the old antibiotic": "thinks-antibiotics-kill-viruses",
+       "the warm bed alone": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Fever is the germ heating me up.”",
+      "a": "the brain",
+      "no": {
+       "the germ": "takes-fever-for-the-germ",
+       "the stomach": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two people have a fever of 101 degrees Fahrenheit. One plays cards. One is confused and hard to wake.",
+      "a": "The number is not all.",
+      "no": {
+       "Both are equally ill.": "takes-fever-for-the-germ",
+       "Fever is always harmless.": "takes-fever-for-the-germ"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Pollen is harmless. In some people the defense fights it all the same.",
+      "a": "an allergy",
+      "no": {
+       "an infection": "picks-an-odd-reason",
+       "a vaccine": "thinks-a-vaccine-is-a-medicine"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Omar: 1 Antibodies fit one shape. 2 The virus has changed its shape. 3 So the old antibodies fit as well as before.",
+      "a": "step 3",
+      "no": {
+       "step 1": "thinks-one-shield-fits-all",
+       "step 2": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Lena: 1 I had this cold last year. 2 Memory protects. 3 So I can never have a cold again.",
+      "a": "There are many cold viruses.",
+      "no": {
+       "Memory is a fairy tale.": "expects-all-or-nothing",
+       "Memory lasts only a few days.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A baby is too young for some vaccines. All people around it have had them.",
+      "a": "Fewer can bring the germ.",
+      "no": {
+       "It gets antibodies from the air.": "picks-an-odd-reason",
+       "It does not help at all.": "expects-all-or-nothing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A deep cut lets bacteria in.",
+      "a": "the barrier",
+      "no": {
+       "the memory": "mixes-fast-and-learned",
+       "the antibodies": "takes-the-barrier-for-the-fight"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Skin and slime stop most germs. A few get through all the same.",
+      "a": "One layer is not enough.",
+      "no": {
+       "The layers are useless.": "expects-all-or-nothing",
+       "The skin has no job at all.": "takes-the-barrier-for-the-fight"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "After ten years a tetanus shot is given again.",
+      "a": "to refresh the memory",
+      "no": {
+       "to wash out the old one": "thinks-a-vaccine-is-a-medicine",
+       "to heal an old wound": "thinks-a-vaccine-is-a-medicine"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Some vaccines hold a weakened germ, some a dead one, some only a piece.",
+      "a": "They show the germ's pattern.",
+      "no": {
+       "They cause the full illness.": "thinks-a-vaccine-is-a-medicine",
+       "They kill any germ.": "thinks-one-shield-fits-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The day after a shot the arm is sore and the person is tired.",
+      "a": "The defense is at work.",
+      "no": {
+       "The germ has taken over.": "thinks-a-vaccine-is-a-medicine",
+       "The needle has hurt a bone.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Cells that fit a new germ: 1 on day 0, and they double about twice a day.",
+      "a": "about 1,000",
+      "no": {
+       "about 10": "mixes-up-sums",
+       "about 1,000,000": "mixes-up-sums"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“The body is a castle, and the germs want to conquer it.”",
+      "a": "Germs want nothing.",
+      "no": {
+       "Skin is no wall.": "takes-the-barrier-for-the-fight",
+       "Cells do nothing.": "takes-the-barrier-for-the-fight"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Twins meet the same virus. One has had the vaccine.",
+      "a": "Milder or no illness for one.",
+      "no": {
+       "The same illness for both.": "expects-all-or-nothing",
+       "A worse one for the vaccinated.": "mixes-up-sums"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Which question can a blood test for antibodies answer?",
+      "a": "Has the body met this germ?",
+      "no": {
+       "Will I ever be ill again?": "expects-all-or-nothing",
+       "Which germs are in my room?": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Handwashing, whole skin, a vaccine.",
+      "a": "the vaccine",
+      "no": {
+       "the handwashing": "takes-the-barrier-for-the-fight",
+       "the whole skin": "takes-the-barrier-for-the-fight"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lock-and-shape",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a coat with three triangles",
+      "c": "one triangle becomes a half circle",
+      "r": "two of three still fit: a weaker hold; that is about how last year's flu memory can still help a little"
+     },
+     {
+      "g": "a coat with one star",
+      "c": "the star becomes a square",
+      "r": "nothing fits any more: the body has to learn again"
+     },
+     {
+      "g": "a coat with two squares and a circle",
+      "c": "nothing changes; the same germ comes back",
+      "r": "all fit at once: that is why the second time goes fast"
+     }
+    ]
+   },
+   "materials": "paper, scissors, pencil",
+   "setup": "cut out a germ with this coat: {g} | cut ten small pieces of many shapes; these are cells that each fit one shape; most have never met their match",
+   "ask": "find the piece that fits; lay it aside and make eight copies: this is what takes days | keep two copies in a corner: the memory | now the germ comes again, but: {c} | try the memory pieces first; what happens? | compare: {r} | say it without paper: why does chickenpox memory not help against mumps? | then say what is wrong with the model: name one thing",
+   "watch": [
+    {
+     "see": "you say: the memory is a list of names",
+     "means": "that means close; it is a stock of cells that fit",
+     "next": "next, show where they are on your table"
+    },
+    {
+     "see": "you say: any piece will do if you press hard",
+     "means": "that means the fit is not clear yet",
+     "next": "next, change one corner and try again"
+    },
+    {
+     "see": "you name a fault, for example that real cells are not flat, or that nobody picks them out by hand",
+     "means": "that means you can use a model without believing all of it",
+     "next": "next, say what it does show well"
+    }
+   ],
+   "safety": "scissors: sit down, cut away from yourself, put them down before you get up"
+  },
+  {
+   "id": "answer-with-numbers",
+   "can": "talk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "It is not 100 percent, so it is useless.",
+      "f": "measles: with one shot about 93 of 100 are protected, with two about 97 of 100",
+      "l": "a few fall ill all the same"
+     },
+     {
+      "c": "I had the flu shot and still caught something, so it does not work.",
+      "f": "many viruses cause coughs and fevers; the flu shot is for flu, and flu viruses change",
+      "l": "in some years it fits better than in others"
+     },
+     {
+      "c": "Nobody here has measles any more, so nobody needs the shot.",
+      "f": "measles is rare where most people are protected; when fewer are, outbreaks come back",
+      "l": "a few people cannot have the shot for medical reasons; they depend on the others"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{c}”",
+   "ask": "first write down what is true or understandable in it | then the facts: {f} | say honestly what stays open: {l} | write an answer of three sentences that you would like to get yourself: no mocking, one number, one limit | read it aloud, or to a partner; where would you stop listening?",
+   "watch": [
+    {
+     "see": "your answer begins with: that is stupid",
+     "means": "that means the talk ends there",
+     "next": "next, begin with what is true in it"
+    },
+    {
+     "see": "you promise total safety",
+     "means": "that means it is more than the numbers say",
+     "next": "next, put in: of 100"
+    },
+    {
+     "see": "you leave the limit out",
+     "means": "that means it looks weaker, but people notice",
+     "next": "next, say it yourself first"
+    },
+    {
+     "see": "somebody asks what you or others have had",
+     "means": "that means it is private",
+     "next": "next, say so and go back to the numbers"
+    }
+   ],
+   "safety": "nobody has to say what illnesses or shots they have had; questions about your own health go to a doctor"
+  }
+ ],
+ "left_out": {
+  "how germs travel": "how-diseases-spread",
+  "which medicine, which vaccine, when": "a matter for a doctor and the family; no card asks what anybody has had",
+  "names of cell types": "only memory cell and antibody are needed"
+ },
+ "jobs": {
+  "where does it fail": "ask game: when memory does not help",
+  "find the error": "ask game: worked arguments with numbers",
+  "new use": "card lock-and-shape"
+ },
+ "sources": [
+  "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html (opened: imitates an infection, a few cells stay on watch, takes weeks, kinds of vaccine)",
+  "https://www.cdc.gov/measles/vaccines/index.html (opened: one dose 93 percent, two doses 97 percent against measles)",
+  "https://www.who.int/health-topics/vaccines-and-immunization (opened: 3.5 to 5 million deaths prevented each year)",
+  "https://www.cdc.gov/flu/php/viruses/change.html (opened: small changes; vaccine reviewed each year)",
+  "https://www.cdc.gov/antibiotic-use/about/index.html (opened: only some bacterial infections)",
+  "https://medlineplus.gov/ency/article/003090.htm (opened: fever is part of the defense; when to call)",
+  "https://my.clevelandclinic.org/health/body/21196-immune-system (opened: organs, allergy, own cells attacked by mistake)",
+  "from memory: tears and saliva hold an enzyme, cilia, pus, swollen lymph nodes, platelets, a second case of chickenpox is rare"
+ ],
+ "lines": {
+  "layer": "which layer is at work here?",
+  "layer.b": "it stops or washes away germs before they get in",
+  "layer.f": "it begins within hours and does not ask which germ it is",
+  "layer.l": "it fits one germ; it needs days the first time and is quick later",
+  "layer.w1": "few germs get through whole skin",
+  "layer.w2": "what sticks there does not reach the lungs",
+  "layer.w3": "they rinse, and an enzyme in them breaks up bacteria",
+  "layer.w4": "most never reach the gut alive",
+  "layer.w5": "dirt is carried up and swallowed or coughed out",
+  "layer.w6": "out before it gets in",
+  "layer.w7": "dust and germs get stuck",
+  "layer.w8": "it washes and holds an enzyme against bacteria",
+  "layer.w9": "newcomers find the place taken",
+  "layer.w10": "the hole in the wall is shut",
+  "layer.w11": "germs leave with the slime",
+  "layer.w12": "it takes any germ",
+  "layer.w13": "more blood brings more white cells",
+  "layer.w14": "they come at once and for any germ",
+  "layer.w15": "the leftovers of the first fight",
+  "layer.w16": "an alarm for any virus",
+  "layer.w17": "fever comes with many different germs",
+  "layer.w18": "the same answer to all",
+  "layer.w19": "they do not ask what it is",
+  "layer.w20": "it needs no training for one germ",
+  "layer.w21": "Minutes are far too few for anything newly learned.",
+  "layer.w22": "dust or germ, both are eaten",
+  "layer.w23": "one shape, one fit",
+  "layer.w24": "the few that fitted have divided again and again",
+  "layer.w25": "memory cells for one germ",
+  "layer.w26": "memory makes it quick",
+  "layer.w27": "it was trained on one shape",
+  "layer.w28": "the shape no longer fits",
+  "layer.w29": "days, not hours: it was a first lesson",
+  "layer.w30": "it knows that one sign",
+  "layer.w31": "they keep the pattern of that germ",
+  "layer.w32": "a lesson repeated",
+  "layer.w33": "the fitting antibodies are still there",
+  "expect.i1": "How does the second answer differ?",
+  "expect.i1.why": "memory cells are already there",
+  "expect.i2": "Is he protected from measles by that?",
+  "expect.i2.why": "memory fits one germ; spots look alike to us, not to the cells",
+  "expect.i3": "What is right?",
+  "expect.i3.why": "the shot only shows the pattern; the cells learn from it",
+  "expect.i4": "Why can the illness still come?",
+  "expect.i4.why": "the cells that fit must first become many",
+  "expect.i5": "Why?",
+  "expect.i5.why": "small changes in its coat make the old antibodies fit less well",
+  "expect.i6": "What does that mean for a crowd of 1,000 with two shots?",
+  "expect.i6.why": "3 of 100 is 30 of 1,000",
+  "expect.i7": "What must you compare?",
+  "expect.i7.why": "no protection is total; the question is how much rarer illness is with it",
+  "expect.i8": "Who was at greater risk?",
+  "expect.i8.why": "25 of 50 is half; 10 of 950 is about 1 in 100",
+  "expect.i9": "Why are most of the ill people vaccinated?",
+  "expect.i9.why": "12 of 990 is about 1 in 80; 6 of 10 is more than half",
+  "expect.i10": "Why does she give no antibiotic?",
+  "expect.i10.why": "antibiotics hit parts that bacteria have and viruses lack",
+  "expect.i11": "What did most of the work?",
+  "expect.i11.why": "colds come from viruses; and nobody takes leftover pills: a doctor decides",
+  "expect.i12": "Who turns up the heat?",
+  "expect.i12.why": "signals from white cells reach the brain, and it sets a higher temperature",
+  "expect.i13": "What do you learn from this?",
+  "expect.i13.why": "Call 911 for a person with a fever who is confused or hard to wake. Do the same for trouble breathing, blue lips, a stiff neck or a seizure. For a baby of three months or younger, 100.4 degrees Fahrenheit (38 Celsius) is already enough to call a doctor at once.",
+  "expect.i14": "What is this called?",
+  "expect.i14.why": "the body takes a harmless thing for a danger; nobody can help having it",
+  "expect.i15": "Which step is wrong?",
+  "expect.i15.why": "a new shape needs a new fit; sometimes the old one still helps a little",
+  "expect.i16": "What did she overlook?",
+  "expect.i16.why": "more than a hundred kinds cause colds; last year's memory fits one of them",
+  "expect.i17": "How does that help the baby?",
+  "expect.i17.why": "a germ that finds no way through the others hardly reaches the baby",
+  "expect.i18": "Which layer failed first?",
+  "expect.i18.why": "whole skin is the wall; behind it the next layers begin",
+  "expect.i19": "What does that show?",
+  "expect.i19.why": "each layer catches most of what the one before let through",
+  "expect.i20": "What for?",
+  "expect.i20.why": "some memory fades; a reminder brings the numbers up",
+  "expect.i21": "What do they all have in common?",
+  "expect.i21.why": "the pattern is what the cells learn",
+  "expect.i22": "What is the most likely reason?",
+  "expect.i22.why": "common for a day or two; a grown-up asks a doctor if it is worse or lasts longer",
+  "expect.i23": "How many might there be after 5 days?",
+  "expect.i23.why": "ten doublings: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024; so it takes days",
+  "expect.i24": "Where does the picture fail?",
+  "expect.i24.why": "germs have no plan; they multiply where they can; and most kinds do us no harm at all",
+  "expect.i25": "What is the most likely course?",
+  "expect.i25.why": "most likely is not certain, but the memory gives a head start",
+  "expect.i26": "Choose one.",
+  "expect.i26.why": "it shows an earlier meeting, through illness or vaccine",
+  "expect.i27": "Which of them trains memory cells?",
+  "expect.i27.why": "the other two keep germs away; that helps too"
+ }
+}

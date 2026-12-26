@@ -1,0 +1,794 @@
+{
+ "topic": "consequences-in-moral-evaluation",
+ "learner": "self",
+ "understand": {
+  "what": "consequences are what comes of an act, for whom, how much and for how long",
+  "two": "what happened in the end can depend on luck; what could be expected is what a careful person could have seen before",
+  "views": "consequentialists hold that results, in the end, are all that decides; the best known kind, utilitarianism, adds up the good for everybody alike; others (Kantian, virtue, care and many religious views) also count results but add duties, rights, character or ties",
+  "count": "who judges by results must still say what counts, for whom, and how it is put together: the sum, how many, the worst off",
+  "old": "in ancient China the Mohists asked what brings benefit to all and wanted equal concern for everybody; Confucians answered that care rightly begins with those close to you",
+  "hard": "far results are hard to foresee; so many who judge by results follow tested rules in daily life"
+ },
+ "can": {
+  "tell": {
+   "claim": "explain",
+   "does": "tells a reason from the result, from what was expected, and from something other than results"
+  },
+  "count": {
+   "claim": "produce",
+   "does": "works out which plan a given way of counting chooses"
+  },
+  "list": {
+   "claim": "transfer",
+   "does": "lists who is touched by a plan and compares two ways of counting"
+  },
+  "luck": {
+   "claim": "explain",
+   "does": "finds the step that mixes up luck and choice, and gives the other side its best answer"
+  }
+ },
+ "errors": {
+  "result-taken-for-forecast": {
+   "looks": "mixes up what happened and what could be expected",
+   "suggests": "may know the ending and read it back into the start",
+   "next": "ask: could they have said this before they acted?"
+  },
+  "forecast-taken-for-result": {
+   "looks": "takes a chance or a warning for something that happened",
+   "suggests": "may skip words such as likely, risk or would",
+   "next": "look at the verb: has it happened yet?"
+  },
+  "rule-taken-for-result": {
+   "looks": "takes a promise, a right or a rule for a result",
+   "suggests": "may think that every reason is about what comes of it",
+   "next": "ask: would this reason still stand if the outcome were the same either way?"
+  },
+  "result-taken-for-rule": {
+   "looks": "overlooks that the reason points to a result",
+   "suggests": "may be led by a word such as promise or rule",
+   "next": "ask: what does the speaker say will come of it?"
+  },
+  "counts-only-heads": {
+   "looks": "picks the plan that helps more people",
+   "suggests": "may count heads where the rule adds amounts or looks at the worst off",
+   "next": "read the rule again: what exactly is counted?"
+  },
+  "counts-only-amounts": {
+   "looks": "picks the plan with the bigger amount",
+   "suggests": "may look at the amount for one person or at the sum, where the rule asks for something else",
+   "next": "read the rule again: what exactly is counted?"
+  },
+  "looks-only-at-the-worst-off": {
+   "looks": "picks the one that helps the person who is worst off",
+   "suggests": "may find that fairest and pass over the rule that was given",
+   "next": "the question is only what this rule chooses; read it again"
+  },
+  "no-clear-rule": {
+   "looks": "picks the other plan, though no way of counting speaks for it",
+   "suggests": "may be guessing, or may have swapped the letters",
+   "next": "write down one number for each plan, then compare"
+  },
+  "misses-the-tie": {
+   "looks": "picks a plan although both come out the same, or calls a tie where there is none",
+   "suggests": "may stop before both sides are worked out",
+   "next": "write down one number for each plan"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-reason-use",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "r": "what happened in the end (actual consequences)",
+     "f": "what could be expected before (expected consequences)",
+     "n": "something other than results"
+    },
+    "items": [
+     {
+      "t": "It was the wrong choice: in the end three tents were ruined.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "Look, everybody got home safely, so it was all right.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "The new rule was bad. After a year fewer people came.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "He broke his promise, and it turned out that nobody was hurt by it. So I do not mind.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "She guessed, and she guessed right. That is good enough for me.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "The shortcut was a good idea. We saved an hour.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "Telling her was a mistake: she cried all evening.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "The medicine made him worse, so giving it was wrong.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "I say the plan was good, because the river is clean today.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "You should not have lent it. Now it is gone.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "It was only luck, but the crop was saved. That makes it a good deed.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "The rule was broken, and the garden looks better than ever. So it was right.",
+      "g": "r",
+      "e": {
+       "f": "result-taken-for-forecast",
+       "n": "result-taken-for-rule"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Even if nothing went wrong, the ice was thin and she knew it.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "He did well: with what he knew, this was the safest way.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "Do not judge her by the storm. The forecast said sun.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "It was careless. Anybody could see that the pile might fall.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "Nine times out of ten that road is faster, so it was a good choice.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "She checked the label twice. Nobody could have seen the mistake coming.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "If you lend it to him, you will most likely wait months for it.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "He got away with it. Still, a crash was likely.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "The plan was sound. That the pump broke was bad luck.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "We should not do it: the risk for the neighbors is too great.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "Breaking this promise would probably cost us their trust.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "It would be right to warn them, since a flood is likely by night.",
+      "g": "f",
+      "e": {
+       "r": "forecast-taken-for-result",
+       "n": "result-taken-for-rule"
+      }
+     },
+     {
+      "t": "I gave my word, and that settles it for me.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      }
+     },
+     {
+      "t": "It is her letter. Nobody else has the right to open it.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      }
+     },
+     {
+      "t": "Even if it helps, you may not use a person like a tool.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      }
+     },
+     {
+      "t": "It would be a lie, and I do not want to be a liar.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      }
+     },
+     {
+      "t": "The rule holds for all of us, also when nobody is watching.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      }
+     },
+     {
+      "t": "He did the work, so the credit is his.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      }
+     },
+     {
+      "t": "A fair judge does not take gifts. That is what being fair means.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      }
+     },
+     {
+      "t": "It makes no difference how it turns out. We promised.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      }
+     },
+     {
+      "t": "He is my grandfather. I owe him respect.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      }
+     },
+     {
+      "t": "My faith asks me to welcome a stranger.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      }
+     },
+     {
+      "t": "She said no, and it is her decision.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      }
+     },
+     {
+      "t": "Whatever comes of it, the prize was won by cheating.",
+      "g": "n",
+      "e": {
+       "r": "rule-taken-for-result",
+       "f": "rule-taken-for-result"
+      },
+      "w": "w4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-gets-counted",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "count",
+    "groups": {
+     "A": "A",
+     "B": "B",
+     "T": "neither: a tie"
+    },
+    "items": [
+     {
+      "t": "Two bus plans. Plan A saves 10 people 10 minutes each. Plan B saves 9 people 30 minutes each. The rule: help as many people as you can.",
+      "g": "A",
+      "e": {
+       "B": "counts-only-amounts",
+       "T": "misses-the-tie"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A clinic can change its hours. With plan A 12 patients wait 35 minutes less. With plan B it is 5 patients and 10 minutes. B helps the person who is worst off now. The rule: add up all the minutes gained.",
+      "g": "A",
+      "e": {
+       "B": "looks-only-at-the-worst-off",
+       "T": "misses-the-tie"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "One lift can be repaired today. Lift A spares 5 riders 35 minutes of stairs each, lift B spares 2 riders 5 minutes. A helps the person who is worst off now. The rule: add up all the minutes gained.",
+      "g": "A",
+      "e": {
+       "B": "no-clear-rule",
+       "T": "misses-the-tie"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A mail boat has two possible routes. Route A brings 3 homes their letters 10 minutes sooner, route B 7 homes, 30 minutes sooner. A helps the person who is worst off now. The rule: help the person who is worst off now.",
+      "g": "A",
+      "e": {
+       "B": "counts-only-heads",
+       "T": "misses-the-tie"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A clinic can change its hours. With plan A 7 patients wait 10 minutes less. With plan B it is 5 patients and 35 minutes. B helps the person who is worst off now. The rule: help as many people as you can.",
+      "g": "A",
+      "e": {
+       "B": "counts-only-amounts",
+       "T": "misses-the-tie"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A mail boat has two possible routes. Route A brings 4 homes their letters 5 minutes sooner, route B 2 homes, 5 minutes sooner. A helps the person who is worst off now. The rule: help the person who is worst off now.",
+      "g": "A",
+      "e": {
+       "B": "no-clear-rule",
+       "T": "misses-the-tie"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Where should the new bridge stand? Site A: 7 people, a walk 5 minutes shorter. Site B: 3 people, a walk 25 minutes shorter. A helps the person who is worst off now. The rule: help as many people as you can.",
+      "g": "A",
+      "e": {
+       "B": "counts-only-amounts",
+       "T": "misses-the-tie"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "One lift can be repaired today. Lift A spares 2 riders 5 minutes of stairs each, lift B spares 12 riders 30 minutes. A helps the person who is worst off now. The rule: help the person who is worst off now.",
+      "g": "A",
+      "e": {
+       "B": "counts-only-heads",
+       "T": "misses-the-tie"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Two bus plans. Plan A saves 3 people 35 minutes each. Plan B saves 10 people 5 minutes each. B helps the person who is worst off now. The rule: add up all the minutes gained.",
+      "g": "A",
+      "e": {
+       "B": "counts-only-heads",
+       "T": "misses-the-tie"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Where should the new bridge stand? Site A: 4 people, a walk 10 minutes shorter. Site B: 10 people, a walk 35 minutes shorter. The rule: add up all the minutes gained.",
+      "g": "B",
+      "e": {
+       "A": "no-clear-rule",
+       "T": "misses-the-tie"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The school can open one more gate. Gate A: 11 pupils gain 20 minutes. Gate B: 9 pupils gain 35 minutes. A helps the person who is worst off now. The rule: add up all the minutes gained.",
+      "g": "B",
+      "e": {
+       "A": "counts-only-heads",
+       "T": "misses-the-tie"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Two bus plans. Plan A saves 3 people 20 minutes each. Plan B saves 5 people 40 minutes each. B helps the person who is worst off now. The rule: help as many people as you can.",
+      "g": "B",
+      "e": {
+       "A": "no-clear-rule",
+       "T": "misses-the-tie"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Where should the new bridge stand? Site A: 10 people, a walk 5 minutes shorter. Site B: 2 people, a walk 35 minutes shorter. The rule: add up all the minutes gained.",
+      "g": "B",
+      "e": {
+       "A": "counts-only-heads",
+       "T": "misses-the-tie"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "One lift can be repaired today. Lift A spares 7 riders 30 minutes of stairs each, lift B spares 10 riders 15 minutes. B helps the person who is worst off now. The rule: help the person who is worst off now.",
+      "g": "B",
+      "e": {
+       "A": "counts-only-amounts",
+       "T": "misses-the-tie"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Two bus plans. Plan A saves 10 people 15 minutes each. Plan B saves 8 people 25 minutes each. B helps the person who is worst off now. The rule: help the person who is worst off now.",
+      "g": "B",
+      "e": {
+       "A": "counts-only-heads",
+       "T": "misses-the-tie"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A clinic can change its hours. With plan A 8 patients wait 15 minutes less. With plan B it is 3 patients and 40 minutes. B helps the person who is worst off now. The rule: help the person who is worst off now.",
+      "g": "B",
+      "e": {
+       "A": "counts-only-heads",
+       "T": "misses-the-tie"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The school can open one more gate. Gate A: 5 pupils gain 40 minutes. Gate B: 7 pupils gain 20 minutes. The rule: help as many people as you can.",
+      "g": "B",
+      "e": {
+       "A": "counts-only-amounts",
+       "T": "misses-the-tie"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A mail boat has two possible routes. Route A brings 2 homes their letters 40 minutes sooner, route B 9 homes, 15 minutes sooner. The rule: help as many people as you can.",
+      "g": "B",
+      "e": {
+       "A": "counts-only-amounts",
+       "T": "misses-the-tie"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The school can open one more gate. Gate A: 6 pupils gain 5 minutes. Gate B: 2 pupils gain 15 minutes. A helps the person who is worst off now. The rule: add up all the minutes gained.",
+      "g": "T",
+      "e": {
+       "A": "misses-the-tie",
+       "B": "misses-the-tie"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Where should the new bridge stand? Site A: 6 people, a walk 20 minutes shorter. Site B: 6 people, a walk 5 minutes shorter. The rule: help as many people as you can.",
+      "g": "T",
+      "e": {
+       "A": "misses-the-tie",
+       "B": "misses-the-tie"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A clinic can change its hours. With plan A 8 patients wait 30 minutes less. With plan B it is 6 patients and 40 minutes. The rule: add up all the minutes gained.",
+      "g": "T",
+      "e": {
+       "A": "misses-the-tie",
+       "B": "misses-the-tie"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "One lift can be repaired today. Lift A spares 10 riders 5 minutes of stairs each, lift B spares 10 riders 35 minutes. A helps the person who is worst off now. The rule: help as many people as you can.",
+      "g": "T",
+      "e": {
+       "A": "misses-the-tie",
+       "B": "misses-the-tie"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The school can open one more gate. Gate A: 5 pupils gain 35 minutes. Gate B: 5 pupils gain 20 minutes. B helps the person who is worst off now. The rule: help as many people as you can.",
+      "g": "T",
+      "e": {
+       "A": "misses-the-tie",
+       "B": "misses-the-tie"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A mail boat has two possible routes. Route A brings 6 homes their letters 10 minutes sooner, route B 2 homes, 30 minutes sooner. The rule: add up all the minutes gained.",
+      "g": "T",
+      "e": {
+       "A": "misses-the-tie",
+       "B": "misses-the-tie"
+      },
+      "w": "w24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-is-on-your-list",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "A town wants to close one street to cars.",
+      "q": "shops, bus riders, somebody who cannot walk far, people in the next street, those who will live there in twenty years"
+     },
+     {
+      "p": "A school wants to start an hour later.",
+      "q": "pupils, bus drivers, families who leave early for work, sports clubs, the kitchen"
+     },
+     {
+      "p": "A lake is opened for swimming.",
+      "q": "swimmers, fishers, birds and fish, people nearby, the person who picks up litter"
+     },
+     {
+      "p": "A factory switches to machines that need fewer workers.",
+      "q": "buyers, the workers who stay, those who must look for new work, the town, people who breathe the air"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a plan: {p}",
+   "ask": "before you read on, list everybody whom it touches; then add those who come later and those who cannot speak up | some that are easily missed: {q} | for three of them write one good and one bad result, and how sure you are: certain, likely, a guess | now answer twice: once by adding everything up, once by asking who is worst off afterward | do the two answers agree? | last: name one reason about the plan that is not about results at all, such as a promise or a right",
+   "watch": [
+    {
+     "see": "your list has only people who gain",
+     "means": "you may like the plan already",
+     "next": "ask who would write a letter against it"
+    },
+    {
+     "see": "everything on your list is certain",
+     "means": "few results are",
+     "next": "mark one that could go the other way"
+    },
+    {
+     "see": "the two answers differ",
+     "means": "that is common; what you count changes the answer",
+     "next": "say in one sentence what each way of counting leaves out"
+    },
+    {
+     "see": "you count animals or people not yet born, and a partner does not",
+     "means": "thinkers differ on this as well",
+     "next": "let each of you give one reason"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "lucky-or-wise",
+   "can": "luck",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Two hikers ignore the same storm warning. One gets wet, the other has sun all day.",
+      "w": "the hiker in the sun chose well, for nothing happened",
+      "x": "both knew the same and did the same; only the weather differs"
+     },
+     {
+      "a": "Two cooks each check every label. One tin was labeled wrong, and a guest falls ill.",
+      "w": "the second cook was careless, for a guest fell ill",
+      "x": "both checked; the mistake was printed on the tin"
+     },
+     {
+      "a": "Two friends each lend a bike to a neighbor who always brings things back. One bike is stolen from him.",
+      "w": "the second friend should have known better",
+      "x": "both had the same good reason to trust him"
+     },
+     {
+      "a": "Two pilots skip the same check. One plane lands as always, the other has to turn back.",
+      "w": "the first pilot did nothing wrong, for the plane landed",
+      "x": "both took the same risk; one was lucky"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "read: {a}",
+   "ask": "somebody concludes: {w} | find the step that does not hold before you read on | the point: {x} | now give the strongest answer of somebody who still thinks that the result makes a difference; one such answer: whoever causes harm has something to make good, even without blame | write what you would say to each of the two people afterward | with a partner: one defends judging by the result, the other judging by what could be known",
+   "watch": [
+    {
+     "see": "you say that results do not matter at all",
+     "means": "that goes further than the example shows",
+     "next": "the harm is real; the question is what it says about the person"
+    },
+    {
+     "see": "you treat both people in exactly the same way",
+     "means": "many thinkers agree with you",
+     "next": "ask whether one of them has something to repair"
+    },
+    {
+     "see": "you feel more anger about the one with the bad ending",
+     "means": "most people do; thinkers argue about whether that is fair",
+     "next": "name what else but luck differs"
+    },
+    {
+     "see": "you find a third case in which the two did not know the same",
+     "means": "then it is no longer only luck",
+     "next": "say which one could have known more"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether results are all that counts": "argued, never scored",
+  "red light and crash stories": "replaced by weather, labels and bikes",
+  "what comes of it, first look": "right-and-wrong"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/consequentialism/",
+  "https://plato.stanford.edu/entries/moral-luck/",
+  "https://plato.stanford.edu/entries/ethics-deontological/",
+  "https://plato.stanford.edu/entries/ethics-chinese/"
+ ],
+ "lines": {
+  "tell": "what does the speaker's reason use?",
+  "tell.r": "the speaker points to what did come of it, known only afterward",
+  "tell.w1": "the word promise is there, but the reason is that nobody was hurt",
+  "tell.w2": "the rule is named, but the garden decides",
+  "tell.f": "the speaker points to what was likely, or to a risk that could be seen before the act",
+  "tell.w3": "a promise is named, but the reason is what would probably follow",
+  "tell.n": "the speaker points to a promise, a right, a rule or a kind of person; the reason would stand whatever came of it",
+  "tell.w4": "whatever comes of it: the speaker sets results aside",
+  "count": "which one does this rule choose, A or B?",
+  "count.A": "work out one number for each plan, by the rule",
+  "count.w1": "A helps 10 and B helps 9; this rule does not ask how much each one gains",
+  "count.w2": "12 times 35 is 420; 5 times 10 is 50",
+  "count.w3": "5 times 35 is 175; 2 times 5 is 10",
+  "count.w4": "A helps the person who is worst off now; this rule does not add up minutes or people",
+  "count.w5": "A helps 7 and B helps 5; this rule does not ask how much each one gains",
+  "count.w6": "A helps the person who is worst off now; this rule does not add up minutes or people",
+  "count.w7": "A helps 7 and B helps 3; this rule does not ask how much each one gains",
+  "count.w8": "A helps the person who is worst off now; this rule does not add up minutes or people",
+  "count.w9": "3 times 35 is 105; 10 times 5 is 50",
+  "count.B": "work out one number for each plan, by the rule",
+  "count.w10": "4 times 10 is 40; 10 times 35 is 350",
+  "count.w11": "11 times 20 is 220; 9 times 35 is 315",
+  "count.w12": "A helps 3 and B helps 5; this rule does not ask how much each one gains",
+  "count.w13": "10 times 5 is 50; 2 times 35 is 70",
+  "count.w14": "B helps the person who is worst off now; this rule does not add up minutes or people",
+  "count.w15": "B helps the person who is worst off now; this rule does not add up minutes or people",
+  "count.w16": "B helps the person who is worst off now; this rule does not add up minutes or people",
+  "count.w17": "A helps 5 and B helps 7; this rule does not ask how much each one gains",
+  "count.w18": "A helps 2 and B helps 9; this rule does not ask how much each one gains",
+  "count.T": "both plans give the same number",
+  "count.w19": "6 times 5 is 30; 2 times 15 is 30; the same sum",
+  "count.w20": "A and B both help 6, so this rule leaves both open",
+  "count.w21": "8 times 30 is 240; 6 times 40 is 240; the same sum",
+  "count.w22": "A and B both help 10, so this rule leaves both open",
+  "count.w23": "A and B both help 5, so this rule leaves both open",
+  "count.w24": "6 times 10 is 60; 2 times 30 is 60; the same sum"
+ }
+}

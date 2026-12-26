@@ -1,0 +1,786 @@
+{
+ "topic": "instant-messaging-and-chat-etiquette",
+ "learner": "self",
+ "understand": {
+  "missing": "in a chat the voice and the face are missing; the reader fills the gap, often with the worst guess",
+  "one": "one message with the whole question saves both sides time",
+  "time": "a chat is neither a call nor a letter; say how soon you need an answer, and do not take silence for an answer",
+  "place": "some things belong in a talk or a call: quarrels, bad news, anything long or urgent",
+  "copy": "what you write can be passed on; what others write to you is not yours to pass on"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "chooses chat, talk or silence"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "sees how a message can be read, and what mends it"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes one clear message"
+  },
+  "rules": {
+   "claim": "explain",
+   "does": "finds rules for a group and weighs them"
+  }
+ },
+ "errors": {
+  "too-heavy-for-a-trifle": {
+   "looks": "makes a great affair of a small thing",
+   "suggests": "better too careful than wrong, one thinks",
+   "next": "ask: how long does the answer take?"
+  },
+  "chat-for-everything": {
+   "looks": "writes what should be said",
+   "suggests": "it is easier not to see the face",
+   "next": "ask: what would you do if the person cried?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "passes-it-on": {
+   "looks": "passes on what was meant for one person",
+   "suggests": "it was only a tap",
+   "next": "ask: would the writer say yes?"
+  },
+  "hears-one-tone-only": {
+   "looks": "reads the message in one tone only",
+   "suggests": "you know how you meant it",
+   "next": "read it aloud once kindly, once angrily"
+  },
+  "question-in-crumbs": {
+   "looks": "sends the question in pieces",
+   "suggests": "one writes as one talks",
+   "next": "put it all into one message"
+  },
+  "silence-is-an-answer": {
+   "looks": "takes silence for anger or for a yes",
+   "suggests": "the check marks say: read",
+   "next": "find three other reasons"
+  }
+ },
+ "tasks": [
+  {
+   "id": "chat-talk-or-keep",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "place",
+    "groups": {
+     "c": "in the chat",
+     "t": "in a talk or a call",
+     "k": "do not pass it on"
+    },
+    "items": [
+     {
+      "t": "“Which page was the homework on?”",
+      "g": "c",
+      "e": {
+       "t": "too-heavy-for-a-trifle",
+       "k": "too-heavy-for-a-trifle"
+      }
+     },
+     {
+      "t": "The address of the hall where practice is on Saturday.",
+      "g": "c",
+      "e": {
+       "t": "too-heavy-for-a-trifle",
+       "k": "too-heavy-for-a-trifle"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“I am ten minutes late, start without me.”",
+      "g": "c",
+      "e": {
+       "t": "too-heavy-for-a-trifle",
+       "k": "too-heavy-for-a-trifle"
+      }
+     },
+     {
+      "t": "A link to a song you both like.",
+      "g": "c",
+      "e": {
+       "t": "too-heavy-for-a-trifle",
+       "k": "too-heavy-for-a-trifle"
+      }
+     },
+     {
+      "t": "“Do you still have my blue scarf? Tomorrow is fine.”",
+      "g": "c",
+      "e": {
+       "t": "too-heavy-for-a-trifle",
+       "k": "too-heavy-for-a-trifle"
+      }
+     },
+     {
+      "t": "A list of what each one brings to the picnic.",
+      "g": "c",
+      "e": {
+       "t": "too-heavy-for-a-trifle",
+       "k": "too-heavy-for-a-trifle"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Thanks for helping me carry it yesterday!”",
+      "g": "c",
+      "e": {
+       "t": "too-heavy-for-a-trifle",
+       "k": "too-heavy-for-a-trifle"
+      }
+     },
+     {
+      "t": "“Library or your place at four?”",
+      "g": "c",
+      "e": {
+       "t": "too-heavy-for-a-trifle",
+       "k": "too-heavy-for-a-trifle"
+      }
+     },
+     {
+      "t": "You hurt a friend in front of others and want to say sorry.",
+      "g": "t",
+      "e": {
+       "c": "chat-for-everything",
+       "k": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A friend’s dog has died, and you have just heard of it.",
+      "g": "t",
+      "e": {
+       "c": "chat-for-everything",
+       "k": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "You have written back and forth for half an hour, and both are getting angrier.",
+      "g": "t",
+      "e": {
+       "c": "chat-for-everything",
+       "k": "wrong-group"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "You want to leave the band.",
+      "g": "t",
+      "e": {
+       "c": "chat-for-everything",
+       "k": "wrong-group"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The meeting place has changed, and your friend leaves in two minutes.",
+      "g": "t",
+      "e": {
+       "c": "chat-for-everything",
+       "k": "wrong-group"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "You do not understand a whole chapter, and need it explained.",
+      "g": "t",
+      "e": {
+       "c": "chat-for-everything",
+       "k": "wrong-group"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Your parents should learn that you failed a test.",
+      "g": "t",
+      "e": {
+       "c": "chat-for-everything",
+       "k": "wrong-group"
+      }
+     },
+     {
+      "t": "A friend writes: “I cannot go on any more.”",
+      "g": "t",
+      "e": {
+       "c": "chat-for-everything",
+       "k": "wrong-group"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A screenshot of what Mia wrote to you alone, about her parents.",
+      "g": "k",
+      "e": {
+       "c": "passes-it-on",
+       "t": "passes-it-on"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A photo of a classmate asleep on the bus.",
+      "g": "k",
+      "e": {
+       "c": "passes-it-on",
+       "t": "passes-it-on"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A friend’s new phone number, for somebody you hardly know.",
+      "g": "k",
+      "e": {
+       "c": "passes-it-on",
+       "t": "passes-it-on"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“Send this to ten people or you will have bad luck.”",
+      "g": "k",
+      "e": {
+       "c": "passes-it-on",
+       "t": "passes-it-on"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A voice message in which Tom sings, meant for you.",
+      "g": "k",
+      "e": {
+       "c": "passes-it-on",
+       "t": "passes-it-on"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A rumor about why a teacher is away.",
+      "g": "k",
+      "e": {
+       "c": "passes-it-on",
+       "t": "passes-it-on"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A video of a fight in the yard.",
+      "g": "k",
+      "e": {
+       "c": "passes-it-on",
+       "t": "passes-it-on"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The results of a classmate’s test, seen by chance on the desk.",
+      "g": "k",
+      "e": {
+       "c": "passes-it-on",
+       "t": "passes-it-on"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“The library closes at six today, not at seven.” It is noon.",
+      "g": "c",
+      "e": {
+       "t": "too-heavy-for-a-trifle",
+       "k": "too-heavy-for-a-trifle"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "A photo of your own cake, for a friend who asked how it came out.",
+      "g": "c",
+      "e": {
+       "t": "too-heavy-for-a-trifle",
+       "k": "too-heavy-for-a-trifle"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "You must tell your partner that you cannot be in the play together after all.",
+      "g": "t",
+      "e": {
+       "c": "chat-for-everything",
+       "k": "wrong-group"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "A friend took a joke of yours badly and is hurt.",
+      "g": "t",
+      "e": {
+       "c": "chat-for-everything",
+       "k": "wrong-group"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "Somebody in a game asks where your friend lives.",
+      "g": "k",
+      "e": {
+       "c": "passes-it-on",
+       "t": "passes-it-on"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "A list of who likes whom in your class, sent to you by somebody.",
+      "g": "k",
+      "e": {
+       "c": "passes-it-on",
+       "t": "passes-it-on"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-can-it-be-read",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You write to a friend: “Fine.”",
+      "a": "“Fine with me, see you at four!”",
+      "no": {
+       "“FINE.”": "hears-one-tone-only",
+       "“Fine. Whatever.”": "hears-one-tone-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ben: “Hi.” Ten minutes later: “Are you there?” Then: “I have a question.”",
+      "a": "the question in the first message",
+      "no": {
+       "a second “Hi”": "question-in-crumbs",
+       "three question marks": "question-in-crumbs"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Can you help me with that thing from last time?”",
+      "a": "which thing, and by when",
+      "no": {
+       "nothing, all that is needed is there": "question-in-crumbs",
+       "whether you are angry": "hears-one-tone-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You see: read, 4:10. It is six o’clock, and no answer has come.",
+      "a": "the message was opened",
+      "no": {
+       "your friend is angry with you about something": "silence-is-an-answer",
+       "your friend says yes": "silence-is-an-answer"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A friend sends you a clumsy drawing. You write: “wow, a masterpiece”.",
+      "a": "as praise or as mockery",
+      "no": {
+       "only as praise": "hears-one-tone-only",
+       "only as a joke that all understand": "hears-one-tone-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In the group stands: “who is bringing the cake????”",
+      "a": "the four question marks",
+      "no": {
+       "the word cake": "hears-one-tone-only",
+       "that the first letter of the line is small": "hears-one-tone-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“PRACTICE IS AT FIVE” writes the coach, who always writes in capitals.",
+      "a": "a habit, not anger",
+      "no": {
+       "the coach is furious": "hears-one-tone-only",
+       "practice has been called off": "silence-is-an-answer"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You wrote something mean in anger. It has been read already. The app can “delete for everyone”.",
+      "a": "make it unread",
+      "no": {
+       "remove it from your own screen": "hears-one-tone-only",
+       "show that something was deleted": "hears-one-tone-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A group of 25 plans a trip. You want to ask Lena about her math book.",
+      "a": "to Lena alone",
+      "no": {
+       "into the group, she is sure to see it there": "question-in-crumbs",
+       "into the group, with her name in capitals": "question-in-crumbs"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You read: “you’re crazy :)” from your best friend, and the same words from somebody you hardly know.",
+      "a": "you hear a voice with the first",
+      "no": {
+       "the second one has been spelled a little worse": "hears-one-tone-only",
+       "the sign :) means anger with strangers": "hears-one-tone-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You need an answer by five, since the shop closes.",
+      "a": "“I need to know by five, the shop closes then.”",
+      "no": {
+       "“Answer me!!! Why do you always take so long?”": "hears-one-tone-only",
+       "“Whenever you like.”": "silence-is-an-answer"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "It is half past eleven at night. You remember something for tomorrow’s class.",
+      "a": "send it in the morning, or with a timer",
+      "no": {
+       "send it now, for the phone is surely silent at night": "chat-for-everything",
+       "call, so that it is not overlooked": "too-heavy-for-a-trifle"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Your message was not kindly taken. You meant it as a joke.",
+      "a": "“That came out wrong, sorry. I meant it as a joke.”",
+      "no": {
+       "“You have no sense of humor.”": "hears-one-tone-only",
+       "the same joke once more, with a smile at the end": "hears-one-tone-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In the class group somebody makes fun of Kim. Twelve people have read it, and nobody writes anything.",
+      "a": "that all agree",
+      "no": {
+       "that nobody in the group has seen it": "silence-is-an-answer",
+       "that it is forgotten": "silence-is-an-answer"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A voice message of six minutes comes; you are on the bus without headphones.",
+      "a": "to write in one line what it is about",
+      "no": {
+       "to speak louder and more slowly in the message": "chat-for-everything",
+       "to send it twice": "question-in-crumbs"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You write to a teacher for the first time, in the school’s chat.",
+      "a": "“Good morning, Ms. Ortiz, I have a question about task 3.”",
+      "no": {
+       "“hey, question”": "hears-one-tone-only",
+       "“To whom it may concern, with the greatest respect”": "too-heavy-for-a-trifle"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Seven messages in one minute: “so” “I thought” “that we” “could” “on Friday” “go” “swimming?”",
+      "a": "seven rings for one question",
+      "no": {
+       "the question is too long": "question-in-crumbs",
+       "Friday is not a good day": "silence-is-an-answer"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Your friend’s status says: “studying until six, then free”.",
+      "a": "guessing why no answer comes",
+      "no": {
+       "the greeting at six": "question-in-crumbs",
+       "writing any message at all until tomorrow": "silence-is-an-answer"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Did you mean Saturday the 6th?” – “👍”",
+      "a": "to this one, a yes-or-no question",
+      "no": {
+       "to “Saturday or Sunday?” as well": "question-in-crumbs",
+       "to “How are you?” as well": "hears-one-tone-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A grandmother ends each message with: “Regards, Grandma.” A friend laughs at it.",
+      "a": "she writes as in letters; it is kind",
+      "no": {
+       "she is angry, regards are cold": "hears-one-tone-only",
+       "she must learn that nobody writes like that in a chat": "too-heavy-for-a-trifle"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You typed a message to the wrong group: “Finally rid of them!”",
+      "a": "“Wrong group, sorry. I meant my exams.”",
+      "no": {
+       "nothing at all, perhaps nobody has seen it yet": "silence-is-an-answer",
+       "“Forget it.”": "hears-one-tone-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A friend has not answered for a day. You want to ask again.",
+      "a": "“No rush, I only wondered if Friday works.”",
+      "no": {
+       "“???”": "hears-one-tone-only",
+       "“So you do not care.”": "silence-is-an-answer"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An unknown number writes: “Hi, this is your cousin, I have a new number. Can you send me money?”",
+      "a": "call the cousin at the old number",
+      "no": {
+       "ask the new number for proof that it is your cousin": "silence-is-an-answer",
+       "send a little, to be kind": "too-heavy-for-a-trifle"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Somebody in the chat wants a photo of you, and says that you must tell nobody.",
+      "a": "send none, and tell a grown-up you trust",
+      "no": {
+       "send one without a face": "chat-for-everything",
+       "promise it for later": "silence-is-an-answer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-message-instead-of-nine",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "“hi”\n“you there?”\n“about saturday”\n“so”\n“can we use your garage”\n“for the band”\n“2 hours”\n“oh and an amp”",
+      "n": "who, when from and until, what for, how loud, by when an answer"
+     },
+     {
+      "m": "“help”\n“the thing is broken”\n“the project”\n“it’s all gone”\n“due tomorrow!!!”",
+      "n": "which file, what the screen says, what you have tried, what you want the other one to do"
+     },
+     {
+      "m": "“guess what”\n“no”\n“ok”\n“the trip is off”\n“I mean moved”\n“to the 14th”\n“bring money again”",
+      "n": "first the news: moved, not off; then the date; then how much and by when"
+     },
+     {
+      "m": "“hey”\n“do you like dogs”\n“ours”\n“we are away”\n“a week”\n“july”\n“he is nice”",
+      "n": "the request itself: will you look after him; the days, how often, food, thanks or pay"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "somebody sends this, line by line:\n{m}",
+   "ask": "cover the lines and read one after the other: what do you think after each one? | write one message with all of it, 40 words at most | does it hold these? {n} | read it aloud in a kind voice, then in an annoyed one: which word lets the annoyed one in? change it | a partner answers your message without asking back; alone: write the answer that you would give | how does the message change if it goes to a neighbor instead of a friend?",
+   "watch": [
+    {
+     "see": "shorter, but the request is missing",
+     "means": "the reader must guess what is wanted",
+     "next": "underline the question"
+    },
+    {
+     "see": "very polite and very long",
+     "means": "the question drowns",
+     "next": "put it into the first two sentences"
+    },
+    {
+     "see": "the annoyed voice fits everywhere",
+     "means": "then the text is bare",
+     "next": "one friendly word at the beginning or the end"
+    },
+    {
+     "see": "leaves out by when",
+     "means": "the reader puts it off, you wait",
+     "next": "add a time and a reason"
+    }
+   ],
+   "safety": "made-up messages; nothing is sent"
+  },
+  {
+   "id": "rules-for-our-group",
+   "can": "rules",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a class group, 27 people, 200 messages a day; three have no phone",
+      "c": "whoever has no phone must get what matters in another way: homework and dates never only in the chat"
+     },
+     {
+      "g": "a football team, 11 to 15 years old, with the coach and some parents",
+      "c": "who may write privately to whom? grown-up and child not alone, but in the group or with a parent"
+     },
+     {
+      "g": "a family: grandparents abroad, seven hours later; two cousins who love voice messages",
+      "c": "a grandfather who hears badly needs writing; somebody is asleep at each hour"
+     },
+     {
+      "g": "four friends, one of whom is often teased “for fun”",
+      "c": "who decides what is fun? the one it is about"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the group: {g}",
+   "ask": "write five rules at most: what for, what not, when quiet, photos, what if somebody is hurt | give a reason for each | think of the person who suffers most from the group: does a rule help them? | a catch: {c} | strike out one rule that nobody would keep | two people argue: “rules spoil a chat”, “without rules the loudest rule”; write the best sentence for each side | which rule would you keep if there could be only one?",
+   "watch": [
+    {
+     "see": "the rules only forbid",
+     "means": "add what the group is for",
+     "next": "begin one rule with: here you can ..."
+    },
+    {
+     "see": "forgets those without a phone",
+     "means": "they do not write to complain",
+     "next": "how do they learn of a changed date?"
+    },
+    {
+     "see": "the photo rule is missing",
+     "means": "the commonest trouble",
+     "next": "write: ask first"
+    },
+    {
+     "see": "somebody has been hurt for a long time",
+     "means": "that is more than a matter of rules",
+     "next": "tell a grown-up you trust"
+    }
+   ],
+   "safety": "if somebody in a real group is threatened or teased again and again: tell a grown-up you trust"
+  }
+ ],
+ "left_out": {
+  "letters by email": "writing-and-sending-an-email",
+  "sound and quiet hours": "notification-management"
+ },
+ "jobs": {
+  "counterexample": "how-can-it-be-read: the coach in capitals",
+  "find the error": "one-message-instead-of-nine",
+  "new use": "rules-for-our-group",
+  "produce": "one-message-instead-of-nine"
+ },
+ "sources": [
+  "https://takeitdown.ncmec.org/"
+ ],
+ "lines": {
+  "place": "where does this belong?",
+  "place.c": "short, harmless, and it can wait a little",
+  "place.t": "it hurts, it is urgent, or it needs much back and forth",
+  "place.k": "it was told to you, or it shows somebody else",
+  "place.w2": "good in writing: one can look it up again",
+  "place.w6": "everybody can look it up",
+  "place.w9": "the voice shows that you mean it",
+  "place.w10": "a call or a visit; a few written words can come first",
+  "place.w11": "stop writing: a voice clears up what twenty lines do not",
+  "place.w12": "the others will have questions and feelings",
+  "place.w13": "a message may not be seen in time: call",
+  "place.w14": "much back and forth",
+  "place.w16": "Call your friend and tell a grown-up at once. In the US call or text 988, or 911 if there is danger now.",
+  "place.w17": "it was told to you",
+  "place.w18": "the classmate has not been asked",
+  "place.w19": "ask your friend first",
+  "place.w20": "chain letters live on fear; let it end with you",
+  "place.w21": "ask Tom; perhaps he is proud of it",
+  "place.w22": "you do not know it, and it is about a person",
+  "place.w23": "it hurts the people in it again; show it to a grown-up who must know, to nobody else",
+  "place.w24": "not yours to tell",
+  "read.i1": "which message leaves less to guess?",
+  "read.i1.why": "three more words tell that you mean it kindly",
+  "read.i2": "what would have saved Ben ten minutes?",
+  "read.i2.why": "the reader can then answer at once",
+  "read.i3": "what must the reader ask back?",
+  "read.i3.why": "the writer knows what thing means, the reader does not",
+  "read.i4": "what do you know for sure?",
+  "read.i4.why": "perhaps on the bus, perhaps a bad day, perhaps still thinking",
+  "read.i5": "how can this be read?",
+  "read.i5.why": "irony needs the voice; say what you like about it",
+  "read.i6": "what can make the reader feel attacked?",
+  "read.i6.why": "many read a row of marks as impatience; one is enough",
+  "read.i7": "what is a fair guess?",
+  "read.i7.why": "capitals often read as shouting; but look at how this person writes otherwise",
+  "read.i8": "what does deleting not do?",
+  "read.i8.why": "say sorry, with your voice if you can",
+  "read.i9": "where do you write that?",
+  "read.i9.why": "24 people would be called for nothing",
+  "read.i10": "why do they feel different?",
+  "read.i10.why": "what you know of a person fills the gap",
+  "read.i11": "which line helps?",
+  "read.i11.why": "a time with a reason: not a command, and nothing to guess",
+  "read.i12": "what is considerate?",
+  "read.i12.why": "some phones ring all night; many apps can send later",
+  "read.i13": "what helps most?",
+  "read.i13.why": "what arrived counts, not only what you meant",
+  "read.i14": "what may Kim read from the silence?",
+  "read.i14.why": "one line helps: “Stop it, that is not funny”; write to Kim as well, and tell a grown-up if it goes on",
+  "read.i15": "what would have been kinder of the sender?",
+  "read.i15.why": "then you know whether it can wait; and those who hear badly can read it",
+  "read.i16": "which beginning fits?",
+  "read.i16.why": "a little more polite than with friends; then see how the teacher writes back",
+  "read.i17": "what is the trouble for the reader?",
+  "read.i17.why": "write it to the end, then press Send",
+  "read.i18": "what does it save you both?",
+  "read.i18.why": "you may write; you know when to expect something",
+  "read.i19": "to which question does the thumb answer safely?",
+  "read.i19.why": "a sign is quick, but it can only say yes",
+  "read.i20": "what is a fair view?",
+  "read.i20.why": "customs differ by age, family and country",
+  "read.i21": "what is the best next line?",
+  "read.i21.why": "if it is true: a quick word prevents a bad guess",
+  "read.i22": "which line leaves the friend room?",
+  "read.i22.why": "it repeats the question, and blames nobody",
+  "read.i23": "what do you do?",
+  "read.i23.why": "a common trick; tell a grown-up",
+  "read.i24": "what do you do?",
+  "read.i24.why": "Somebody who asks for secrecy knows why. It is never your fault, also when you have sent one. In the US call 1-800-843-5678, day and night.",
+  "place.x1": "It is short and useful, and there is time.",
+  "place.x2": "It is your own picture, and your friend asked.",
+  "place.x3": "It may hurt, so your partner should be able to ask you and hear you.",
+  "place.x4": "Your voice helps more here than a second line.",
+  "place.x5": "Never give that to somebody you know only from a game.",
+  "place.x6": "It is about other people, and nobody asked them."
+ }
+}

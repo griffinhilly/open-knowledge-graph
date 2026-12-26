@@ -1,0 +1,970 @@
+{
+ "topic": "aboriginal-dreamtime-sacred-geography",
+ "learner": "self",
+ "jobs": {
+  "what-the-anangu-say": "read a statement against a source written by the people themselves",
+  "fix-the-report": "find the error in somebody’s sentence",
+  "a-better-label": "produce: rewrite a label",
+  "memory-on-a-road": "new use: how a path can hold knowledge, and where the likeness ends"
+ },
+ "understand": {
+  "word": "the Dreaming is an English word for something that each people names in its own language: Tjukurpa for the Aṉangu, Jukurrpa for the Warlpiri, and many others",
+  "now": "it tells how ancestral beings made the land, and it is law and guide today; it is not a time that is over",
+  "not-dream": "Aṉangu say that Tjukurpa is no dream, and that their languages have no word for “Dreamtime”; the same sheet has the same doubt about “Dreaming”, so the people’s own word is best",
+  "land": "paths of the ancestral beings, iwara in the language of the Aṉangu, join places; songs, stories, dance and art carry the knowledge of them",
+  "many": "there are hundreds of Aboriginal peoples; what one says does not speak for all",
+  "closed": "part of the knowledge is only for certain people; it is not for outsiders to ask for, guess or spread"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "tells what a source says, what it denies and what it leaves open"
+  },
+  "word": {
+   "claim": "explain",
+   "does": "finds what is wrong with a sentence about the Dreaming"
+  },
+  "rewrite": {
+   "claim": "produce",
+   "does": "rewrites a label so that the people it speaks of could accept it"
+  },
+  "try": {
+   "claim": "transfer",
+   "does": "finds out how a path can hold knowledge, and says where the likeness ends"
+  }
+ },
+ "errors": {
+  "says-the-source-has-it": {
+   "looks": "thinks the lesson’s source says so",
+   "suggests": "it may sound likely",
+   "next": "look for the sentence in the lesson; if it is not there, you cannot tell"
+  },
+  "says-the-source-denies-it": {
+   "looks": "thinks the source says the opposite",
+   "suggests": "not said is not the same as denied",
+   "next": "look for a sentence that speaks against it"
+  },
+  "says-one-cannot-tell": {
+   "looks": "thinks the source is silent",
+   "suggests": "it may use other words",
+   "next": "say the statement in other words and look again"
+  },
+  "finds-the-sentence-good": {
+   "looks": "finds nothing wrong",
+   "suggests": "the sentence sounds friendly",
+   "next": "ask: when is it, is it real, and who is meant?"
+  },
+  "hears-the-past": {
+   "looks": "hears that it is put into the past",
+   "suggests": "a past tense may be right for one event",
+   "next": "ask: does the sentence say that it is over?"
+  },
+  "hears-unreal": {
+   "looks": "hears that it is called unreal",
+   "suggests": "look at the word for it",
+   "next": "would you use that word for a law you live by?"
+  },
+  "hears-all-one": {
+   "looks": "hears that all peoples are made one",
+   "suggests": "a people may be named, perhaps far back in the sentence",
+   "next": "ask: who exactly is meant?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-the-anangu-say",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "say",
+    "groups": {
+     "y": "they say so",
+     "n": "they say the opposite",
+     "q": "it does not tell"
+    },
+    "items": [
+     {
+      "t": "Tjukurpa is the foundation of Aṉangu life.",
+      "g": "y",
+      "e": {
+       "n": "says-the-source-denies-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Ancestral beings traveled across the land and made it as it is.",
+      "g": "y",
+      "e": {
+       "n": "says-the-source-denies-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The land had no features before the ancestral beings came.",
+      "g": "y",
+      "e": {
+       "n": "says-the-source-denies-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Tjukurpa guides what is right and wrong today.",
+      "g": "y",
+      "e": {
+       "n": "says-the-source-denies-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "It is kept in memory and passed on in ceremony, song, dance, art and story.",
+      "g": "y",
+      "e": {
+       "n": "says-the-source-denies-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Paths called iwara join places that can be hundreds of kilometers apart.",
+      "g": "y",
+      "e": {
+       "n": "says-the-source-denies-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The Law came to them from their grandparents and parents.",
+      "g": "y",
+      "e": {
+       "n": "says-the-source-denies-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A tale can teach a child about greed and tell a grown person more.",
+      "g": "y",
+      "e": {
+       "n": "says-the-source-denies-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Some things in it must stay with the Aṉangu only.",
+      "g": "y",
+      "e": {
+       "n": "says-the-source-denies-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Where a person is born matters.",
+      "g": "y",
+      "e": {
+       "n": "says-the-source-denies-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "It says how to care for the land and how relatives should treat each other.",
+      "g": "y",
+      "e": {
+       "n": "says-the-source-denies-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Tjukurpa is a kind of dream.",
+      "g": "n",
+      "e": {
+       "y": "says-the-source-has-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Their languages have a word that means “Dreamtime”.",
+      "g": "n",
+      "e": {
+       "y": "says-the-source-has-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The word “Dreamtime” is a perfect translation.",
+      "g": "n",
+      "e": {
+       "y": "says-the-source-has-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "It ended long ago, when the land was finished.",
+      "g": "n",
+      "e": {
+       "y": "says-the-source-has-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "It is a set of stories without rules.",
+      "g": "n",
+      "e": {
+       "y": "says-the-source-has-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Everybody may hear all of it.",
+      "g": "n",
+      "e": {
+       "y": "says-the-source-has-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "It was written down in a holy book at the beginning.",
+      "g": "n",
+      "e": {
+       "y": "says-the-source-has-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "It has nothing to do with the plants and animals of today.",
+      "g": "n",
+      "e": {
+       "y": "says-the-source-has-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Aṉangu are glad to see their sacred objects sold to tourists.",
+      "g": "n",
+      "e": {
+       "y": "says-the-source-has-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "People stand outside the land and own it like a car.",
+      "g": "n",
+      "e": {
+       "y": "says-the-source-has-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "You understand the whole of it as a child.",
+      "g": "n",
+      "e": {
+       "y": "says-the-source-has-it",
+       "q": "says-one-cannot-tell"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Tjukurpa is older than any other law in the world.",
+      "g": "q",
+      "e": {
+       "y": "says-the-source-has-it",
+       "n": "says-the-source-denies-it"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Every Aṉangu family lives near Uluṟu.",
+      "g": "q",
+      "e": {
+       "y": "says-the-source-has-it",
+       "n": "says-the-source-denies-it"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Aṉangu children learn the word Tjukurpa at school.",
+      "g": "q",
+      "e": {
+       "y": "says-the-source-has-it",
+       "n": "says-the-source-denies-it"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Children learn it at the age of five.",
+      "g": "q",
+      "e": {
+       "y": "says-the-source-has-it",
+       "n": "says-the-source-denies-it"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The songs have a certain number of verses.",
+      "g": "q",
+      "e": {
+       "y": "says-the-source-has-it",
+       "n": "says-the-source-denies-it"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Most visitors know the word Tjukurpa.",
+      "g": "q",
+      "e": {
+       "y": "says-the-source-has-it",
+       "n": "says-the-source-denies-it"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Aṉangu painters use only brown and white.",
+      "g": "q",
+      "e": {
+       "y": "says-the-source-has-it",
+       "n": "says-the-source-denies-it"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The longest path has forty places.",
+      "g": "q",
+      "e": {
+       "y": "says-the-source-has-it",
+       "n": "says-the-source-denies-it"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Scientists agree with the way the land is burned here.",
+      "g": "q",
+      "e": {
+       "y": "says-the-source-has-it",
+       "n": "says-the-source-denies-it"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Aṉangu tell the stories mostly in winter.",
+      "g": "q",
+      "e": {
+       "y": "says-the-source-has-it",
+       "n": "says-the-source-denies-it"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "There are more stories about birds than about snakes.",
+      "g": "q",
+      "e": {
+       "y": "says-the-source-has-it",
+       "n": "says-the-source-denies-it"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fix-the-report",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fix",
+    "groups": {
+     "g": "nothing: it can stay",
+     "p": "it puts it into the past",
+     "u": "it makes it sound unreal",
+     "o": "it makes all peoples one"
+    },
+    "items": [
+     {
+      "t": "The Aṉangu call it “Tjukurpa” and say that it guides them today.",
+      "g": "g",
+      "e": {
+       "p": "hears-the-past",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Warlpiri people use the word “Jukurrpa.”",
+      "g": "g",
+      "e": {
+       "p": "hears-the-past",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The park asks visitors to listen with care to what Aṉangu share.",
+      "g": "g",
+      "e": {
+       "p": "hears-the-past",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Some of this knowledge is closed, so we do not write about it here.",
+      "g": "g",
+      "e": {
+       "p": "hears-the-past",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Many Aboriginal people dislike the word “Dreamtime.”",
+      "g": "g",
+      "e": {
+       "p": "hears-the-past",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "In the Dreaming of this people, ancestral beings made the land.",
+      "g": "g",
+      "e": {
+       "p": "hears-the-past",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Noongar people in the southwest say “Nyitting.”",
+      "g": "g",
+      "e": {
+       "p": "hears-the-past",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "We read this in a fact sheet that the national park made with the Aṉangu.",
+      "g": "g",
+      "e": {
+       "p": "hears-the-past",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "English writers brought in the word “Dreamtime” in the 1890s.",
+      "g": "g",
+      "e": {
+       "p": "hears-the-past",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The Dreaming was what Aboriginal people believed in.",
+      "g": "p",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Dreamtime was the period before history began.",
+      "g": "p",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Once there were songs that told people the way.",
+      "g": "p",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The Aṉangu used to have a law called Tjukurpa.",
+      "g": "p",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "These were the customs of the first Australians.",
+      "g": "p",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "In the days of the Dreaming people cared for the land.",
+      "g": "p",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Uluṟu was sacred to the Aṉangu.",
+      "g": "p",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "We study the Dreaming to learn how people lived long ago.",
+      "g": "p",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The last people who knew the Dreaming are in old photographs.",
+      "g": "p",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "u": "hears-unreal",
+       "o": "hears-all-one"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The Aṉangu have a fairy tale about how Uluṟu was made.",
+      "g": "u",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "o": "hears-all-one"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "They imagine that ancestral beings live on in the land.",
+      "g": "u",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "o": "hears-all-one"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "This is a dream that the old men had about the land.",
+      "g": "u",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "o": "hears-all-one"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Their law is a superstition about places.",
+      "g": "u",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "o": "hears-all-one"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The Aṉangu pretend that the rocks are their relatives.",
+      "g": "u",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "o": "hears-all-one"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Fantasy animals are said to have walked here.",
+      "g": "u",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "o": "hears-all-one"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "It is only a legend, so you can climb where you like.",
+      "g": "u",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "o": "hears-all-one"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "In reality the land was made by water and wind, not by their make-believe.",
+      "g": "u",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "o": "hears-all-one"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The Dreaming is a cute story for children.",
+      "g": "u",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "o": "hears-all-one"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Aboriginal people speak Aboriginal.",
+      "g": "o",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "u": "hears-unreal"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The Aboriginal word for the Dreaming is Tjukurpa.",
+      "g": "o",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "u": "hears-unreal"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "All Aboriginal people tell the story of the same snake.",
+      "g": "o",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "u": "hears-unreal"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "I asked one man, and so I know what Aboriginal people think.",
+      "g": "o",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "u": "hears-unreal"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Aboriginal art is dots.",
+      "g": "o",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "u": "hears-unreal"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The Aboriginal chief decides who may hear the song.",
+      "g": "o",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "u": "hears-unreal"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Every Aboriginal person comes from the desert.",
+      "g": "o",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "u": "hears-unreal"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "The Aboriginal religion has one holy mountain.",
+      "g": "o",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "u": "hears-unreal"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Since the Aṉangu allow this photo, all Aboriginal people do.",
+      "g": "o",
+      "e": {
+       "g": "finds-the-sentence-good",
+       "p": "hears-the-past",
+       "u": "hears-unreal"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-better-label",
+   "can": "rewrite",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "DREAMTIME ROCK. Long ago the natives believed that magic animals made this place.",
+      "k": "name the people: Aṉangu; name their word: Tjukurpa; use the present; drop “magic” and “natives”"
+     },
+     {
+      "l": "ABORIGINAL MAP. This painting shows a myth about a journey through the desert.",
+      "k": "which people? say who gave leave to show it; say “story” or “Law” instead of “myth”, or use their own word; do not guess what the signs mean"
+     },
+     {
+      "l": "SONGLINES. The lost art of finding the way by singing.",
+      "k": "it is not lost; people sing and teach today; say whose songs, and say that part of the knowledge is closed"
+     },
+     {
+      "l": "THE DREAMING: the Aboriginal religion explained in one minute.",
+      "k": "there are many peoples; choose one and name it; say what you leave out"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a label in a museum: {l}",
+   "ask": "underline every word that a person of that people might object to | write next to each “past”, “unreal”, “all as one” or “closed knowledge” | write a new label of 40 to 50 words; if you do not know something, say so | compare with this: {k} | say it aloud: could you read it to an elder of that people without blushing?",
+   "watch": [
+    {
+     "see": "you put quotation marks round the words sacred or Law",
+     "means": "that means the marks say “so-called”",
+     "next": "next, take them off and say for whom it is so"
+    },
+    {
+     "see": "your label is full of “they believe”",
+     "means": "that means it can sound like doubt",
+     "next": "next, try “they say” or “it is”"
+    },
+    {
+     "see": "you want to add the secret part",
+     "means": "that means you would spread what is not yours",
+     "next": "next, write “this part is not shared”"
+    }
+   ],
+   "safety": "do not look for closed ceremonies, objects or songs, and do not copy sacred designs. Some Aboriginal and Torres Strait Islander people do not want to see pictures or names of people who have died; if you search, stay with pages that the peoples or their museums have made."
+  },
+  {
+   "id": "memory-on-a-road",
+   "can": "try",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "the way from your door to a shop",
+      "k": "the seven days of the week in another language"
+     },
+     {
+      "r": "the rooms of your home, in the order in which you walk through them",
+      "k": "eight things to pack for a trip"
+     },
+     {
+      "r": "the way to school or to a friend",
+      "k": "the planets in their order from the sun"
+     },
+     {
+      "r": "a walk in a park, or a walk on a map",
+      "k": "the lines of a short poem"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "your road: {r} | what you want to keep: {k}",
+   "ask": "choose as many points on the road as you have things to remember, and list them in order | tie one thing to each point with a picture in your head or a line that you say or sing | go along the road in your mind only, first forward, then back | wait a day and try again | write what the places did for your memory | now write two sentences on what this is not: your road is a trick for one list; a path of the ancestral beings is Law, land and kinship for a people",
+   "watch": [
+    {
+     "see": "you remember the place and not the thing",
+     "means": "that means the picture was weak",
+     "next": "next, make it louder, bigger or funnier"
+    },
+    {
+     "see": "going back is hard",
+     "means": "that means you learned a row, not a place",
+     "next": "next, start from the middle"
+    },
+    {
+     "see": "you call your road a “songline”",
+     "means": "that means you take a word that belongs to others",
+     "next": "next, call it “my memory road”"
+    }
+   ],
+   "safety": "do the walk in your head or on paper. If you go outside, look at the traffic and not at your list."
+  }
+ ],
+ "left_out": {
+  "retelling a Tjukurpa": "the stories belong to people who have the right to tell them; the lesson points to the park’s own pages",
+  "closed ceremonies and objects": "not shared; named only as closed",
+  "dot painting as a craft": "left out on purpose",
+  "names of speakers and painters": "left out; some may have died"
+ },
+ "sources": [
+  "https://uluru.gov.au/static/58c59795b85f20c2a46409965fb6416c/uktnp-document-fs-tjukurpa.pdf",
+  "https://uluru.gov.au/discover/culture",
+  "https://press-files.anu.edu.au/downloads/press/p319821/html/ch02.xhtml",
+  "https://en.wikipedia.org/wiki/The_Dreaming",
+  "https://www.nma.gov.au/exhibitions/yiwarra-kuju-canning-stock-route/artworks/jukurrpa (summary only)"
+ ],
+ "lines": {
+  "say": "think of what the Aṉangu say about Tjukurpa in the park’s fact sheet, as the lesson gives it: what do they say to this?",
+  "say.y": "the lesson gives this from the fact sheet",
+  "say.n": "the fact sheet speaks against it",
+  "say.q": "the fact sheet, as given here, neither says it nor denies it",
+  "say.w1": "the fact sheet calls it the foundation of life and society",
+  "say.w2": "This is how the fact sheet tells of the creation.",
+  "say.w3": "the fact sheet says the world was featureless",
+  "say.w4": "it is a system of beliefs and morals for daily life",
+  "say.w5": "it is not written down but remembered",
+  "say.w6": "some lead far outside the park",
+  "say.w7": "the first sentence of the fact sheet says so",
+  "say.w8": "understanding grows during a life",
+  "say.w9": "sacred information is not shared with outsiders",
+  "say.w10": "birth, home and death link a person to places",
+  "say.w11": "both are part of the Law",
+  "say.w12": "they say: Tjukurpa is no dream",
+  "say.w13": "they say there is no such word",
+  "say.w14": "they say it makes the beliefs sound unreal",
+  "say.w15": "they live by it now",
+  "say.w16": "it is also the Law",
+  "say.w17": "knowledge goes to the right people, and some of it is closed",
+  "say.w18": "it is remembered, not written down",
+  "say.w19": "knowledge of plants and animals rests on it",
+  "say.w20": "the fact sheet names a thing from closed ceremonies that they do not want sold",
+  "say.w21": "they say: we are part of the land",
+  "say.w22": "understanding grows through life and through ceremonies",
+  "say.w23": "the lesson does not compare it with other laws",
+  "say.w24": "it does not say where families live",
+  "say.w25": "The fact sheet, as given here, does not speak of school.",
+  "say.w26": "it names no age",
+  "say.w27": "it gives no number",
+  "say.w28": "it does not speak of what visitors know",
+  "say.w29": "it does not name colors",
+  "say.w30": "it gives no such number",
+  "say.w31": "the lesson says nothing about this",
+  "say.w32": "it names no season",
+  "say.w33": "it does not count them",
+  "fix": "a class writes about the Dreaming: what is the matter with this sentence?",
+  "fix.g": "it says who is meant, uses the present, and does not call it unreal",
+  "fix.p": "it says or hints that the Dreaming or the people belong to former times",
+  "fix.u": "it uses a word that people use for things they do not believe",
+  "fix.o": "it speaks of all Aboriginal people as if they had one language, one story or one voice",
+  "fix.w1": "who, what and when are all clear",
+  "fix.w2": "one people, its own word",
+  "fix.w3": "it reports what the hosts ask",
+  "fix.w4": "it says where the report stops, and why",
+  "fix.w5": "it says “many”, not “all”",
+  "fix.w6": "it says whose account it is",
+  "fix.w7": "one people, its own word",
+  "fix.w8": "the source is named",
+  "fix.w9": "a past event is told in the past; that is right",
+  "fix.w10": "“was” and “believed”: as if it were over",
+  "fix.w11": "the Dreaming is not a period that ended",
+  "fix.w12": "such songs are sung today",
+  "fix.w13": "they have it now",
+  "fix.w14": "“were” is wrong: the people and many customs are here today",
+  "fix.w15": "they do so today, and the Dreaming is not days gone by",
+  "fix.w16": "it is sacred to them now",
+  "fix.w17": "it is also about how people live now",
+  "fix.w18": "people know and teach it today",
+  "fix.w19": "“fairy tale” is a word for made-up stories",
+  "fix.w20": "“imagine” says that it is not so; better is “they say” or “for them”",
+  "fix.w21": "the fact sheet says that it is no dream",
+  "fix.w22": "“superstition” is a word for what one looks down on",
+  "fix.w23": "“Pretend” says that they do not mean it.",
+  "fix.w24": "“fantasy” is a word for invented worlds",
+  "fix.w25": "“only a legend” makes light of a law that people keep",
+  "fix.w26": "you can give the geology without scorn",
+  "fix.w27": "it is law for grown people too",
+  "fix.w28": "there are many languages",
+  "fix.w29": "it is the word of some peoples; others have other words",
+  "fix.w30": "peoples and stories differ",
+  "fix.w31": "one person speaks for one person",
+  "fix.w32": "dot painting belongs to certain desert peoples",
+  "fix.w33": "there is no one chief of all; each people has its own rules",
+  "fix.w34": "peoples live on coasts, in forests and in cities too",
+  "fix.w35": "places differ from people to people",
+  "fix.w36": "the Aṉangu can speak only for their own land"
+ }
+}

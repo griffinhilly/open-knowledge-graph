@@ -1,0 +1,205 @@
+{
+ "title": "Dividing history into periods",
+ "intro": "You are learning how people divide the past into periods, stretches of time with a name. Choosing the lines is called periodization.",
+ "errors": {
+  "mixes-the-basis": {
+   "means": "The name tells of one thing, though the age had many.",
+   "next": "What must one know to say when it began: a ruler, a tool or a style?"
+  },
+  "takes-the-loudest-date": {
+   "means": "Wars and rulers can look like natural lines.",
+   "next": "Did this event change what the question asks about?"
+  },
+  "takes-any-change": {
+   "means": "Each change is a possible line, but for another question.",
+   "next": "Read the question again. What is to be different before and after?"
+  }
+ },
+ "tasks": {
+  "what-does-the-name-go-by": {
+   "title": "What does the name go by?",
+   "about": "This checks that you can see what the name of a period goes by."
+  },
+  "which-line-fits-the-question": {
+   "title": "Which line fits?",
+   "about": "This checks that you can choose the dividing line that fits a question."
+  },
+  "three-strips-for-one-stretch": {
+   "title": "Three strips, one stretch",
+   "materials": "a long strip of paper, a ruler and three colors; for dates a book or a trusted website",
+   "setup": "Your stretch of time is {w}.",
+   "say": "Draw three strips under one another, all to the same scale.\nDivide the first by {a}.\nDivide the second by {b}.\nDivide the third by {c}.\nDraw one line down through all three. Where do two strips change together, and where only one?\nChoose the strip that suits this question: how did an ordinary day change? Say why.\nWhat does each strip hide?",
+   "watch": [
+    {
+     "see": "If the lines do not match:",
+     "means": "This is the finding: things change at different times.",
+     "next": "Ask which changed first and whether it could have brought on another."
+    },
+    {
+     "see": "If you gave a slow change one exact year:",
+     "means": "Machines do not reach every house in one year.",
+     "next": "Draw a sloping edge instead of a line."
+    },
+    {
+     "see": "If one strip has only one long piece:",
+     "means": "Little may have changed there, or you may know too little.",
+     "next": "Write a question mark and look for one date."
+    },
+    {
+     "see": "If all your lines are wars and rulers:",
+     "means": "These are the easiest to find.",
+     "next": "Ask what changed at the table."
+    }
+   ],
+   "values": {
+    "your school, from its opening until today": "your school, from its opening until today",
+    "heads or owners": "its heads or owners",
+    "things used in class: slates, chalk, projectors, tablets": "the things used in class: slates, chalk, projectors, tablets",
+    "who came: only boys, only girls, children from other places": "who came: only boys, only girls, children from other places",
+    "Japan from 1600 to 1950": "Japan from 1600 to 1950",
+    "shoguns in Edo until 1868, then the emperors Meiji, Taisho and Showa": "its rulers: shoguns in Edo until 1868, then the emperors Meiji, Taisho and Showa",
+    "work: mostly farming by hand; railroads from 1872; many factories by 1900": "work: mostly farming by hand, railroads from 1872, many factories by 1900",
+    "contact: trade with few outsiders until the 1850s, then with many": "contact: trade with few outsiders until the 1850s, then with many",
+    "England from 1700 to 1900": "England from 1700 to 1900",
+    "kings and queens: from 1837 Victoria": "its kings and queens: from 1837 Victoria",
+    "work: spinning at home, mostly by women; then mills, from about 1770": "work: spinning at home, mostly by women, then mills from about 1770",
+    "news: papers for few; from 1855 cheap papers for many": "news: papers for few, then from 1855 cheap papers for many",
+    "music at home in the last 120 years": "music at home in the last 120 years",
+    "who chose it: the player, the radio station, the listener": "who chose the music: the player, the radio station, the listener",
+    "the machine: piano, record, radio, cassette, disc, stream": "the machine: piano, record, radio, cassette, disc, stream",
+    "styles that your oldest and youngest neighbor name": "the styles that your oldest and youngest neighbors name"
+   }
+  },
+  "what-will-they-call-it": {
+   "title": "What will they call it?",
+   "materials": "paper and pencil",
+   "setup": "The time is {w}. It has two names: “{x}” and “{y}”.",
+   "say": "Say what each name puts first. Compare: these names show {z}.\nDoes a name praise, scold or only point?\nWho would like it, and who would object?\nInvent a third name that goes by something else.\nWrite two sentences: when it begins, when it ends, and why just there.\nName one group of people for whom your line means nothing.",
+   "watch": [
+    {
+     "see": "If you look for the one right name:",
+     "means": "There is none, but some names fit better.",
+     "next": "Ask which question the name is to fit."
+    },
+    {
+     "see": "If your name only praises:",
+     "means": "A golden time may not have been golden for all.",
+     "next": "Think of somebody who had a hard time then."
+    },
+    {
+     "see": "If you find that any name leaves something out:",
+     "means": "You are right.",
+     "next": "Say what yours leaves out."
+    },
+    {
+     "see": "If you think that names do not matter then:",
+     "means": "Names steer what people look for.",
+     "next": "Ask what a reader of “Dark Ages” would not even look for."
+    }
+   ],
+   "safety": "For a person's life, take only what this person likes to tell.",
+   "values": {
+    "the years since you were born": "the years since you were born",
+    "the age of screens": "the age of screens",
+    "the years of the big storms": "the years of the big storms",
+    "a tool; the weather": "a tool and the weather",
+    "the life so far of somebody you know well who agrees to it": "the life so far of somebody you know well who agrees to it",
+    "before the move, after the move": "before the move and after the move",
+    "the years of the old dog, the years of the young dog": "the years of the old dog and the years of the young dog",
+    "a place; an animal": "a place and an animal",
+    "the 1500s in Mexico": "the 1500s in Mexico",
+    "the age of discovery": "the age of discovery",
+    "the age of the invasion": "the age of the invasion",
+    "the view of those who came; the view of those who were there": "the view of those who came and the view of those who were there",
+    "the years 500 to 1000 in Western Europe": "the years 500 to 1000 in Western Europe",
+    "the Dark Ages": "the Dark Ages",
+    "the early Middle Ages": "the early Middle Ages",
+    "a scolding; a place in a row": "a scolding and a place in a row"
+   }
+  }
+ },
+ "lines": {
+  "lab": "What does this name go by? Tap one. Then tap the check mark.",
+  "lab.rule": "The name tells who held power. So it goes by who ruled.",
+  "lab.work": "The name tells how things were made or done. So it goes by tools and work.",
+  "lab.art": "The name tells of art or thought. So it goes by art or ideas.",
+  "lab.r1": "A family ruled China from 618 to 907. So it goes by who ruled.",
+  "lab.r2": "Shoguns ruled Japan from Edo until 1868. So it goes by who ruled.",
+  "lab.r3": "The name comes from Queen Victoria. So it goes by who ruled.",
+  "lab.r4": "Kings ruled the whole land then. So it goes by who ruled.",
+  "lab.r5": "A form of state ruled Germany from 1919 to 1933. So it goes by who ruled.",
+  "lab.r6": "The name tells who governed the city. So it goes by who ruled.",
+  "lab.r7": "The time begins when a country governs itself. So it goes by who ruled.",
+  "lab.r8": "The name is that of one ruler of Mali. So it goes by who ruled.",
+  "lab.r9": "Most tools were made of stone. So it goes by tools and work.",
+  "lab.r10": "A metal served for tools and weapons. So it goes by tools and work.",
+  "lab.r11": "Again a metal names the age. So it goes by tools and work.",
+  "lab.r12": "Machines and factories give the name. So it goes by tools and work.",
+  "lab.r13": "The way people got their food gives the name. So it goes by tools and work.",
+  "lab.r14": "A way to travel sets the beginning. So it goes by tools and work.",
+  "lab.r15": "A tool and a way of working give the name. So it goes by tools and work.",
+  "lab.r16": "A style in building, painting and music gives the name. So it goes by art or ideas.",
+  "lab.r17": "What composers were after gives the name. So it goes by art or ideas.",
+  "lab.r18": "Ideas about reason give the name. So it goes by art or ideas.",
+  "lab.r19": "Writers, musicians and artists give the name. So it goes by art or ideas.",
+  "lab.r20": "A style of building gives the name. So it goes by art or ideas.",
+  "lab.r21": "A way of painting gives the name. So it goes by art or ideas.",
+  "lab.r22": "The name means rebirth of art and learning. So it goes by art or ideas.",
+  "lab.r23": "An art of telling gives the name. So it goes by art or ideas.",
+  "line.i1": "All places here are invented. You want to know this: how did people cross the bay? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i1.why": "The ferry changed the crossing itself. So that year fits the question.",
+  "line.i2": "All places here are invented. You want to know this: what did people eat? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i2.why": "The new plant changed the meals, and the war did not. So that year fits the question.",
+  "line.i3": "All places here are invented. You want to know this: who could read? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i3.why": "With school for all, more people learn to read. So that year fits the question.",
+  "line.i4": "All places here are invented. You want to know this: which family ruled? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i4.why": "Here the death is the line that counts. So that year fits the question.",
+  "line.i5": "All places here are invented. You want to know this: where was yarn spun: at home or in a factory? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i5.why": "The mill moves the work out of the houses. So that year fits the question.",
+  "line.i6": "All places here are invented. You want to know this: how many people could live there? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i6.why": "Water sets the limit on how many can live there. So that year fits the question.",
+  "line.i7": "All places here are invented. You want to know this: in which language did people write poems? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i7.why": "The poem marks the change of language. So that year fits the question.",
+  "line.i8": "All places here are invented. You want to know this: since when have people lived here? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i8.why": "The landing is the beginning. So that year fits the question.",
+  "line.i9": "All places here are invented. You want to know this: how safe was the work below ground? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i9.why": "The lamps lowered the danger of fire. So that year fits the question.",
+  "line.i10": "All places here are invented. You want to know this: how did people measure cloth? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i10.why": "For the shops the new measures are the line. So that year fits the question.",
+  "line.i11": "All places here are invented. You want to know this: who made the laws? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i11.why": "The revolution changed who governed. So that year fits the question.",
+  "line.i12": "All places here are invented. You want to know this: who was counted at elections? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i12.why": "From then on about twice as many could vote. So that year fits the question.",
+  "line.i13": "All places here are invented. You want to know this: how far away could milk be sold? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i13.why": "The train carries milk before it turns sour. So that year fits the question.",
+  "line.i14": "All places here are invented. You want to know this: how light were the houses? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i14.why": "Glass lets light in and keeps wind out. So that year fits the question.",
+  "line.i15": "All places here are invented. You want to know this: who sat beside whom? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i15.why": "Only that changed who shared a room. So that year fits the question.",
+  "line.i16": "All places here are invented. You want to know this: how did pupils look things up? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i16.why": "The computers opened a new way to look things up. So that year fits the question.",
+  "line.i17": "All places here are invented. You want to know this: what were houses made of? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i17.why": "The fire was the occasion, but the rule changed the material. So that year fits the question.",
+  "line.i18": "All places here are invented. You want to know this: how far from work could people live? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i18.why": "The streetcar lets people live farther out. So that year fits the question.",
+  "line.i19": "All places here are invented. You want to know this: how large was the kingdom? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i19.why": "Here the battle changed the size of the kingdom. So that year fits the question.",
+  "line.i20": "All places here are invented. You want to know this: how did people fight on horseback? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i20.why": "With stirrups a rider sits more firmly. So that year fits the question.",
+  "line.i21": "All places here are invented. You want to know this: who decided about war and peace? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i21.why": "From then on one khan had the say. So that year fits the question.",
+  "line.i22": "All places here are invented. You want to know this: did musicians still play during the films? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i22.why": "Films with sound need no band in the hall. So that year fits the question.",
+  "line.i23": "All places here are invented. You want to know this: who could afford a ticket? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i23.why": "Half the price lets in more people. So that year fits the question.",
+  "line.i24": "All places here are invented. You want to know this: how many trees were cut each year? Which year is the best dividing line? Tap one. Then tap the check mark.",
+  "line.i24.why": "A mill needs a steady supply of trunks. So that year fits the question.",
+  "lab.r24": "A family of emperors ruled much of India. So it goes by who ruled.",
+  "lab.r25": "The name tells of the kings of Egypt. So it goes by who ruled.",
+  "lab.r26": "An engine and what drives it give the name. So it goes by tools and work.",
+  "lab.r27": "A way to move ships gives the name. So it goes by tools and work.",
+  "lab.r28": "A machine gives the name. So it goes by tools and work.",
+  "lab.r29": "A kind of music gives the name. So it goes by art or ideas.",
+  "lab.r30": "A style of composing gives the name. So it goes by art or ideas."
+ }
+}

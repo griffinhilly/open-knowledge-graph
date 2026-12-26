@@ -22,62 +22,87 @@ status: validated
 # Verb Complements and Completers
 
 ## Core Idea
-Verb complements are words or phrases that complete a verb's meaning. These include direct objects ("I ate lunch"), indirect objects ("I gave him a gift"), object complements ("They painted the house blue"), and subject complements for linking verbs ("She is smart"). Different verbs require different complement patterns to express their meaning fully.
+Many verbs need more words to be complete. “She resembles” is not enough, because we do not know whom she resembles. Some verbs take one thing and some two: “She thanked the cook,” “She gave the cook a flower.” Some take an object and an object complement, a word about it: “They painted the door green.” After “be,” “become” and “seem,” the word is a subject complement. It tells about the subject, as in “The cook became captain.” You learn each verb’s pattern verb by verb.
 
 ## How It's Best Learned
-Classify complements by asking questions: What/whom after transitive verbs = direct object; To/for whom = indirect object. For linking verbs, ask what property or identity is assigned to the subject.
+1. Say the subject and the verb, then stop: “She put …” Is anything missing?
+2. Add what is missing: what, where or to whom.
+3. If there are two parts after the verb, put “is” between them. “The door is green” fits, so the second part tells about the first.
+4. “The cook is a flower” does not fit. So the cook gets the flower.
+5. If there is only one part, put “is” in the place of the verb. “The cook is captain” fits, so it tells about the subject.
+6. Try new words in a pattern: “tell me the story,” “explain the story to me.”
+
+If you are stuck, look up the verb and read the examples. Copy one with new words.
 
 ## Common Misconceptions
-- Thinking all complements serve the same function (different verbs require different types).
-- Missing indirect objects ("She gave her friend a book" has both direct and indirect objects).
+- Words after a verb do not all do the same job. Compare “They made him a cake” with “They made him captain.”
+- You say “explain me the rule” because “tell me the rule” works. Each verb has its own pattern.
+- You take “captain” in “She became captain” for an object. It is she herself.
+- You think that “It is me” is wrong. It is everyday English, and “It is I” is very formal.
+- One verb can have many patterns. “Make,” “find” and “keep” have five or more.
 
 ## Questions
 
 ```yaml
-- question: "In the sentence 'They elected her president,' what grammatical function does 'president' serve?"
+- question: "In which sentence do the last words tell what somebody becomes?"
   type: multiple-choice
   options:
-    - "A second direct object, because the sentence has two nouns after the verb"
-    - "An object complement, because it renames 'her' as the result of being elected"
-    - "A subject complement, because it describes the overall outcome of the election"
-    - "An indirect object, because it answers 'to whom' the honor was given"
+    - "They made the captain a cake."
+    - "They made the cook captain."
+    - "They sent the cook a captain."
+    - "They thanked the captain twice."
   answer: 1
-  explanation: "'President' is an object complement — it follows the direct object ('her') and describes the state she entered as a result of the action. The test is whether the complement describes what the direct object became or was deemed to be. Subject complements follow linking verbs and describe the subject; 'elect' is not a linking verb."
+  explanation: "Put “is” between the last two parts: “the cook is captain.” In “They made the captain a cake” the captain gets a cake. With “sent,” the cook gets a captain."
 
-- question: "A student writes 'It was her who called' in a formal essay. Their teacher marks it incorrect and writes 'It was she who called.' Why is the teacher right?"
+- question: "Which sentence has a pattern that school English does not use?"
   type: multiple-choice
   options:
-    - "The teacher is applying an outdated rule; 'her' is now standard in all registers"
-    - "'She' is required because 'was' is a linking verb, and the pronoun that follows it is a subject complement, which takes the nominative case"
-    - "'She' is required because pronouns following 'who' must always be nominative"
-    - "Both forms are equally correct; the teacher is enforcing an arbitrary preference"
-  answer: 1
-  explanation: "After a linking verb, the completing word is a subject complement that refers back to the subject — in this case 'it' (standing for the caller). Subject complements take the same case as the subject. Because 'it' is nominative, the subject complement must also be nominative: 'she,' not 'her.' The colloquial 'It was her' treats the pronoun as an object, which misidentifies the complement type."
+    - "Tell me the rule."
+    - "Explain the rule to me."
+    - "Explain me the rule."
+    - "Teach me the rule."
+  answer: 2
+  explanation: "“Tell” and “teach” can have the person right after them, but “explain” needs “to” before the person. The sense is the same, and the pattern is not."
 
-- question: "A predicate adjective after a linking verb describes the subject, while an object complement after a transitive verb describes the direct object."
+- question: "In “She seems tired,” “tired” tells about the subject. In “They found the room empty,” “empty” tells about the object."
   type: true-false
   answer: true
-  explanation: "This is the core structural distinction between the two types. 'She seems tired' — 'tired' is a predicate adjective (subject complement) describing 'she' after the linking verb 'seems.' 'They found the room empty' — 'empty' is an object complement describing 'the room' (the direct object) after the transitive verb 'found.' The difference turns on whether there is a direct object between the verb and the complement."
+  explanation: "“Seems” links “she” with a word about her, a subject complement. The word “empty” tells about “the room,” so it is an object complement."
 
-- question: "The sentence 'She gave her friend a book' contains only one complement: the direct object 'a book.'"
+- question: "In “The judges declared Kofi the winner,” the last words name something that Kofi gets."
   type: true-false
   answer: false
-  explanation: "The sentence contains two complements: the indirect object 'her friend' (answering 'to whom?' the book was given) and the direct object 'a book' (answering 'gave what?'). This is the double-object construction. A common misconception is to miss the indirect object when it appears without a preposition — 'her friend' looks like another direct object but is not. The prepositional paraphrase ('gave a book to her friend') makes the two complements explicit."
+  explanation: "Put “is” between them: “Kofi is the winner.” They tell what he is. In “The judges gave Kofi the prize,” he gets something."
 
-- question: "Why does the type of complement a verb takes matter beyond just grammatical labeling?"
+- question: "“Call me a taxi,” says a man. “You are a taxi,” says his friend. Explain the joke."
   type: short-answer
-  answer: "Complement type determines how a verb can be used and what patterns are grammatically possible. Different verbs impose different patterns: 'make her happy' requires an object complement; 'seem happy' takes a subject complement. Misidentifying the complement type leads to errors in pronoun case — treating a subject complement as an object produces 'It was her' instead of the formally correct 'It was she.'"
-  explanation: "Understanding complement types is practical, not academic. Object complements and subject complements look similar (both follow a noun and describe it), but subject complements follow linking verbs and refer to the subject, while object complements follow transitive verbs and refer to the direct object. This structural difference governs pronoun case and determines which sentence patterns are grammatically well-formed."
+  answer: "The man wants a taxi for himself, so “me” is the one who gets it. The friend takes “a taxi” as a word about “me,” as in “Call me Ben.” Both patterns are possible with “call.”"
+  explanation: "Any answer is fine that names the two ways to read the words after “call.”"
 ```
 
 ## Explainer
 
-You've already worked with direct and indirect objects, and you understand that transitive verbs require an object while intransitive verbs do not. Verb complements extend that framework: a **complement** is any word or phrase that completes a verb's meaning. The category is broader than "object" — it includes everything a verb needs to form a grammatically and semantically complete predicate.
+“Call me a taxi!” “You are a taxi.” It is an old joke. Why does it work?
 
-The most straightforward complement is the **direct object**: the entity directly affected by the action. "I ate lunch" — "lunch" answers the question "ate what?" For transitive verbs, the direct object is obligatory; without it, the sentence feels incomplete ("I ate" is fine for an intransitive reading, but "She resembles" demands an object to complete it). When a verb also has an **indirect object**, there are two ways to express it: the double-object construction ("I gave her a gift," where "her" is the indirect object and "a gift" is the direct object) and the prepositional version ("I gave a gift to her"). The indirect object always names the recipient or beneficiary of the action, answering "to whom" or "for whom."
+A verb sets up places, and other words fill them. Grammar books call these fillers **complements**, because they complete the verb.
 
-**Object complements** are a step up in complexity. They appear after the direct object and rename or describe it: "They painted the house blue" ("blue" describes the house after painting), "She called him a genius" ("a genius" renames him as the result of her calling). The object complement follows from the direct object — remove the direct object, and the object complement loses its referent. The test is whether the complement describes a state caused by the verb: "They elected her president" means that "president" is what she became as a result of being elected.
+Some verbs need nothing: “She sneezed.” Some need one thing: “She thanked the cook.” If you hear only “She thanked …,” you are left waiting.
 
-**Subject complements** belong to linking verbs — verbs like "be," "seem," "become," "appear," "feel," "taste," "smell." Unlike transitive verbs, linking verbs do not transfer action to an object; they connect the subject to a description or identity. "She is smart" — "smart" is a **predicate adjective**, a subject complement describing the subject. "He became a doctor" — "a doctor" is a **predicate nominative**, renaming the subject. The key test: can you replace the verb with "is" or "equals"? If "She is smart" feels synonymous with the original, you have a subject complement. If not, you have an object.
+Some verbs have two **objects**: “She gave the cook a flower.” One gets, and one is given.
 
-Recognizing which complement pattern a verb takes matters for two reasons. First, different verbs impose different patterns: you can "make her happy" (object complement) but not "make her" without the complement; you can "consider him a friend" but not "consider him" in the same sense. Second, misreading the complement type leads to case errors with pronouns: "It was she who called" is correct because "she" is a subject complement after the linking verb "was," not an object — even though it sounds awkward to English ears accustomed to the colloquial "It was her."
+Some have an object and an **object complement**, a word about it: “They painted the door green.” “They made the cook captain.”
+
+After “be,” “become,” “seem” and “stay,” the word is a **subject complement**. It tells about the subject, who or what the sentence is about: “The cook became captain.”
+
+Work through this example: “They found the king a horse” and “They found the king asleep.”
+
+1. In both, two parts follow “found.”
+2. Put “is” between them. “The king is a horse”? No. So he gets one.
+3. “The king is asleep”? Yes. So “asleep” tells about the king.
+4. Now take “Call me a taxi.” With “is” it gives “I am a taxi.” The friend chose that reading on purpose.
+
+Patterns belong to single verbs. “Tell me the story” is fine, but “explain me the story” is not. You need “explain the story to me.” Nobody can work that out from the sense. You learn it with the verb.
+
+So write a new verb down in a whole sentence.
+
+And what about “It is me”? That is everyday English. “It is I” is very formal.

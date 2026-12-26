@@ -1,0 +1,192 @@
+{
+ "title": "Creating, saving and opening files",
+ "intro": "You are learning what saving really does. Your work can be in two places, the open window and the file.",
+ "errors": {
+  "thinks-the-window-is-the-file": {
+   "means": "You may be taking what is on the screen for saved.",
+   "next": "Ask yourself when the file was last made equal to the window."
+  },
+  "thinks-all-is-lost": {
+   "means": "You may think nothing is left. A crash takes the window, not the file.",
+   "next": "Ask what was in the file at the last saving."
+  },
+  "mixes-close-and-save": {
+   "means": "You may be taking closing, shrinking or printing for saving.",
+   "next": "Ask whether the file got anything new by that."
+  },
+  "forgets-the-switch": {
+   "means": "You may have forgotten that after “Save as” you work in the new file.",
+   "next": "Read the name at the top of the window."
+  },
+  "trusts-every-autosave": {
+   "means": "You may be relying on automatic saving. Programs differ here.",
+   "next": "Ask how you know that this program does it."
+  }
+ },
+ "tasks": {
+  "window-file-or-both": {
+   "title": "Window, file or both?",
+   "about": "This checks that you can say where a piece of work is right now."
+  },
+  "what-is-in-the-file": {
+   "title": "What is in the file?",
+   "about": "This checks that you can follow steps and say what each file holds."
+  },
+  "be-the-program": {
+   "title": "Be the program",
+   "materials": "two sheets of paper, a pencil, an eraser, an envelope",
+   "setup": "The sheet on the table is the window. The envelope is the storage.\nSave: copy the window onto a sheet. It replaces the envelope’s sheet of that name.\nSave as: use a sheet with a new name. Keep the old one. Work on the new one.\nCrash: tear up the window.\nOrders:\n{o}",
+   "say": "Bet first: what will be in the envelope at the end? Carry out the orders and think nothing up. Then compare:\n{r}\nAlone, cross off each order. A partner can give the orders instead. Invent four orders that fool most bets. Which shortest order would save a lost word?",
+   "watch": [
+    {
+     "see": "If a word reaches the envelope without a Save order:",
+     "means": "The window and the file have melted into one.",
+     "next": "Find the order that put it there."
+    },
+    {
+     "see": "If you stay on the old sheet after “Save as”:",
+     "means": "This slip is common on screens too.",
+     "next": "Write the name at the top of the window sheet."
+    },
+    {
+     "see": "If you take “Undo” for a kind of Save:",
+     "means": "“Undo” changes the window only.",
+     "next": "Open the envelope and look."
+    },
+    {
+     "see": "If your trap fools everybody:",
+     "means": "You know where the thought slips.",
+     "next": "Write the trap in one sentence."
+    }
+   ],
+   "values": {
+    "type lake\nSave\ntype boat\ncrash": "“type lake”\n“Save”\n“type boat”\n“crash”",
+    "the envelope holds: lake": "The envelope holds “lake.”",
+    "type lake\nSave\nSave as second\ntype boat\nSave": "“type lake”\n“Save”\n“Save as: second”\n“type boat”\n“Save”",
+    "two sheets are in the envelope: lake; and lake, boat": "The envelope holds two sheets. One says “lake.” The other says “lake, boat.”",
+    "type lake\nSave\ndelete lake\nSave\nUndo": "“type lake”\n“Save”\n“delete lake”\n“Save”\n“Undo”",
+    "the window shows lake, the envelope holds an empty sheet: one more Save is needed": "The window shows “lake.” The envelope holds an empty sheet. One more Save is needed.",
+    "type lake\nSave\ntype boat\nclose: Don’t save\nopen": "“type lake”\n“Save”\n“type boat”\n“close: Don’t save”\n“open”",
+    "window and envelope hold: lake": "Window and envelope both hold “lake.”"
+   }
+  },
+  "how-much-can-you-lose": {
+   "title": "How much can you lose?",
+   "materials": "paper, a pencil, a ruler",
+   "setup": "Draw a time line from 2:00 to 3:00. Mark the savings:\n{p}",
+   "say": "Pick a moment when the power fails. How much is lost? Find the worst moment, then compare. At worst:\n{w}\nFinish this rule: “The most I can lose is ...” Does it hold if the drive breaks? What is missing then? Plan a three-hour task that loses five minutes at most. Keep the plan easy to live with.",
+   "watch": [
+    {
+     "see": "If you say the worst loss is everything:",
+     "means": "That needs no saving at all, or failed storage.",
+     "next": "Point at the last mark on the line."
+    },
+    {
+     "see": "If you want to save every second:",
+     "means": "A program can, but you would tire of it.",
+     "next": "Tie saving to something, such as each new paragraph."
+    },
+    {
+     "see": "If you rely on the rescue copy alone:",
+     "means": "It may help after a crash, but not every time.",
+     "next": "Write the loss with it and without it."
+    },
+    {
+     "see": "If you see that a broken drive takes the file:",
+     "means": "Saving does not replace a second copy elsewhere.",
+     "next": "Add a line for that copy."
+    }
+   ],
+   "values": {
+    "saved at 2:00, 2:15, 2:30, 2:45; no rescue copies": "saved at 2:00, 2:15, 2:30 and 2:45, with no rescue copies",
+    "15 minutes, just before the next saving": "15 minutes, just before the next saving",
+    "saved at 2:00 and at 3:00; rescue copies every 10 minutes": "saved at 2:00 and 3:00, with rescue copies every 10 minutes",
+    "10 minutes if the rescue works; an hour if it does not": "10 minutes if the rescue works, or an hour if it does not",
+    "an online program that saves every few seconds; the connection was away from 2:20 to 2:50": "an online program that saves every few seconds. The connection was gone from 2:20 to 2:50.",
+    "up to 30 minutes, if the program does not keep the text on the device": "up to 30 minutes, if the program does not keep the text on the device",
+    "saved after each paragraph; the paragraphs took 3, 12, 5 and 20 minutes": "saved after each paragraph. The paragraphs took 3, 12, 5 and 20 minutes.",
+    "20 minutes, at the end of the longest one": "20 minutes, at the end of the longest paragraph"
+   }
+  }
+ },
+ "lines": {
+  "mem": "This program does not save by itself. Where are the words now? Tap one. Then tap the check mark.",
+  "mem.w": "They were typed or changed after the last saving.",
+  "mem.f": "The file has these words, and the window does not.",
+  "mem.b": "Nothing in the window has changed since the last saving.",
+  "mem.w2": "The verse was typed after the last saving.",
+  "mem.w3": "A print goes on paper, so the file got nothing.",
+  "mem.w4": "Small or large, it is still the same window.",
+  "mem.w6": "That sentence was never in the file.",
+  "mem.w7": "The message says that the saving failed.",
+  "mem.w8": "A sleeping laptop still powers its working memory, but the file is unchanged.",
+  "mem.w9": "The window is gone, and the file is still there.",
+  "mem.w10": "The file still has the page, and the window does not.",
+  "mem.w11": "The window is gone, and the file has all of the text.",
+  "mem.w13": "The file does not know about the change.",
+  "mem.w16": "“Don’t save” drops only what came after the last saving.",
+  "mem.w18": "Opening a file brings a copy into the window.",
+  "mem.w19": "Scrolling and pointing change nothing in the text.",
+  "mem.w20": "The window is the same as it was at the saving.",
+  "mem.w21": "The second and third time, there is nothing new to save.",
+  "mem.w22": "The window now belongs to the new file, and the two are equal.",
+  "mem.w23": "Those keys are the short way to Save.",
+  "mem.w24": "Saving a file on your own device does not need the internet.",
+  "line.i1": "What does trip.txt hold? Tap one. Then tap the check mark.",
+  "line.i1.why": "“Lamp” came after the last saving.",
+  "line.i2": "What does trip.txt hold? Tap one. Then tap the check mark.",
+  "line.i2.why": "“Rope” was only in the window at “Save as,” and Save went to trip2.txt.",
+  "line.i3": "What does trip2.txt hold? Tap one. Then tap the check mark.",
+  "line.i3.why": "After “Save as” you go on working in the new file.",
+  "line.i4": "What does list.txt hold? Tap one. Then tap the check mark.",
+  "line.i4.why": "Saving takes over deletions as well as new words.",
+  "line.i5": "What does list.txt hold? Tap one. Then tap the check mark.",
+  "line.i5.why": "“Undo” brought the words back to the window before the saving.",
+  "line.i6": "How much work is lost? Tap one. Then tap the check mark.",
+  "line.i6.why": "You lose what came between the last saving and the crash.",
+  "line.i7": "If the rescue works, how much is lost? Tap one. Then tap the check mark.",
+  "line.i7.why": "The rescue copy has everything up to 3:40.",
+  "line.i8": "How much is lost? Tap one. Then tap the check mark.",
+  "line.i8.why": "Without the rescue copy, only your own saving at 3:10 counts.",
+  "line.i9": "Where is the page? Tap one. Then tap the check mark.",
+  "line.i9.why": "Mistakes get saved too, and “Undo” or the version history can bring the page back.",
+  "line.i10": "What does the help page say? Tap one. Then tap the check mark.",
+  "line.i10.why": "For a file on the laptop, you press Save yourself.",
+  "line.i11": "What do you have now? Tap one. Then tap the check mark.",
+  "line.i11.why": "Save writes over the same file, so make the copy first.",
+  "line.i12": "What do you do first each time? Tap one. Then tap the check mark.",
+  "line.i12.why": "Copying first and changing second keeps the pattern clean.",
+  "line.i13": "The program does not merge. What does poem.txt hold at the end? Tap one. Then tap the check mark.",
+  "line.i13.why": "The second window never had “rain,” so its saving wrote over it.",
+  "line.i14": "Which choice loses nothing and lets you look? Tap one. Then tap the check mark.",
+  "line.i14.why": "“Cancel” only closes the question, so you can look or save under another name.",
+  "line.i15": "What probably happened? Tap one. Then tap the check mark.",
+  "line.i15.why": "Something in the window changed, so choose “Don’t save” if you want nothing new.",
+  "line.i16": "Where is the talk tomorrow? Tap one. Then tap the check mark.",
+  "line.i16.why": "Saving is not enough, because the place must last too.",
+  "line.i17": "Why does the program ask for two things? Tap one. Then tap the check mark.",
+  "line.i17.why": "A file needs both, and the second time the program knows them.",
+  "line.i18": "What is likely? Tap one. Then tap the check mark.",
+  "line.i18.why": "Many programs show a saving only by a small sign, or not at all.",
+  "line.i19": "What do these words tell you? Tap one. Then tap the check mark.",
+  "line.i19.why": "The title line is the quickest thing to check.",
+  "line.i20": "What do you do before you close it? Tap one. Then tap the check mark.",
+  "line.i20.why": "What has not reached the service may be only in the window.",
+  "line.i21": "What would have saved your text? Tap one. Then tap the check mark.",
+  "line.i21.why": "A form in a browser is a window without a file.",
+  "line.i22": "How much does the friend lose on average, compared with you? Tap one. Then tap the check mark.",
+  "line.i22.why": "On average you lose half the gap, so 30 minutes against two and a half.",
+  "line.i23": "What can go wrong? Tap one. Then tap the check mark.",
+  "line.i23.why": "Use “Eject” and wait for the message before you pull a drive out.",
+  "line.i24": "What does the teacher read? Tap one. Then tap the check mark.",
+  "line.i24.why": "You sent a copy, and it does not follow your file.",
+  "line.i25": "What happens if you say yes? Tap one. Then tap the check mark.",
+  "line.i25.why": "One folder holds one file of a name, so choose another to keep both.",
+  "mem.x1": "“Cancel” brought you back to the window, and nothing went into a file.",
+  "mem.x2": "Time saves nothing, so the last line is still only in the window.",
+  "mem.x3": "With the program closed there is no window, only the file.",
+  "mem.x4": "Storage keeps its content without power, and the window is gone.",
+  "mem.x5": "Zoom changes how large you see the words, not the words.",
+  "mem.x6": "Copying changes neither the window nor the file."
+ }
+}

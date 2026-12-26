@@ -1,0 +1,162 @@
+{
+ "title": "Screens, eyes and posture",
+ "intro": "You are learning to fit a screen place to your body. That can ease tired eyes and a stiff neck.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two ideas that sit close together may still be one thing for you.",
+   "next": "Say in one sentence what the one does and the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this word yet.",
+   "next": "Read its meaning on the page once more. Then find the word in the clue that decides."
+  },
+  "believes-the-promise": {
+   "means": "You believed a promise that goes too far. Products and headlines promise a lot.",
+   "next": "Ask: does it say “cures”, “prevents” or “always”?"
+  },
+  "doubts-good-advice": {
+   "means": "You doubted plain advice from eye doctors or work-safety people. It can sound too simple.",
+   "next": "Try it for a day and see."
+  }
+ },
+ "tasks": {
+  "which-change-fits": {
+   "title": "Which change fits?",
+   "about": "This checks that you can find the change that fits a complaint."
+  },
+  "advice-or-promise": {
+   "title": "Advice or promise?",
+   "about": "This checks that you can tell good advice from false promises."
+  },
+  "set-up-with-what-is-there": {
+   "title": "Use what is there",
+   "materials": "Things from the room, such as books, a box, a cushion or a towel. Paper and a pencil.",
+   "setup": "The place: {place}.\nThe trouble: {x}.\nDraw it on paper, or use the real things. The device stands safe, nothing wobbles and no cord lies across the way.",
+   "say": "Go from the floor up: feet, seat, back, elbows, screen and light.\nFor each, ask whether it fits. If not, which thing in the room mends it?\nSet the screen an arm’s length away, its top edge near the height of your eyes.\nSit ten minutes, then say what you would change.\nDraw the place with three arrows. What did each thing mend?\nWhat must be put back for the next one?",
+   "watch": [
+    {
+     "see": "If you begin with the screen.",
+     "means": "Then the chair changes everything again.",
+     "next": "Begin with the feet."
+    },
+    {
+     "see": "If you sit stiff to do it right.",
+     "means": "Pictures of “right posture” look stiff.",
+     "next": "Lean back, then move."
+    },
+    {
+     "see": "If you stack books that slide.",
+     "means": "A falling device helps nobody.",
+     "next": "Use one wide box, which is better than five books."
+    },
+    {
+     "see": "If something hurts already.",
+     "means": "Then it is no exercise.",
+     "next": "Stop. If pain stays, tell somebody and see a doctor."
+    }
+   ],
+   "safety": "No device near water or on a radiator; no cushion or towel under a running laptop: it gets hot; an adult moves heavy screens and furniture."
+  },
+  "when-the-rule-does-not-fit": {
+   "title": "When the rule fails",
+   "materials": "Paper and a pencil.",
+   "setup": "The usual rule: the screen an arm’s length away, its top edge near the eyes, feet on the floor.\nThe case: {where}.",
+   "say": "Which part of the rule cannot be kept here?\nWhat is each part good for: neck, eyes or back?\nFind another way to the same good.\nThen compare with this view: {v}.\nWrite the rule anew in one sentence that is true for all these cases.\nTest it on a case of your own.",
+   "watch": [
+    {
+     "see": "If you force the rule onto the case.",
+     "means": "You may know the rule but not its reason.",
+     "next": "Ask: what does it protect?"
+    },
+    {
+     "see": "If you give up and say nothing can be done.",
+     "means": "Half a gain is a gain.",
+     "next": "Ask: what is the smallest change?"
+    },
+    {
+     "see": "If you decide without asking the person.",
+     "means": "The person knows best what fits.",
+     "next": "Write the question that you would ask first."
+    }
+   ],
+   "values": {
+    "hold it higher, elbows on the bag, listen instead of reading, look out of the window": "hold it higher with your elbows on the bag, listen instead of reading, and look out of the window",
+    "tablet on a tray, head supported, a pause at each half hour": "put the tablet on a tray, support your head and pause each half hour",
+    "ask the person what fits; change the table, not the person": "ask the person what fits, and change the table, not the person",
+    "close is right here; large text, a screen on an arm, breaks for the neck": "close is right here, with large text, a screen on an arm and breaks for the neck",
+    "tilt it with a folder; change between drawing and standing": "tilt it with a folder, and change between drawing and standing"
+   }
+  }
+ },
+ "lines": {
+  "fix": "What would you change first? Tap one. Then tap the check mark.",
+  "fix.why": "Find the cause in the clue. The change must take away that cause.",
+  "fix.w1": "The reflection comes from the window.",
+  "fix.w2": "The spot comes from the lamp.",
+  "fix.w3": "Light should come from the side.",
+  "fix.w4": "With large text you can lean back.",
+  "fix.w5": "On many computers Ctrl and + does it.",
+  "fix.w6": "The distance stays, the letters grow.",
+  "fix.w7": "Its top edge belongs at or a little below your eyes.",
+  "fix.w8": "Looking up is hard on the neck.",
+  "fix.w9": "Take books away.",
+  "fix.w10": "Books under it, and a keyboard of its own if you have one.",
+  "fix.w11": "Its top edge belongs near the height of your eyes.",
+  "fix.w12": "A stand or some books help.",
+  "fix.w13": "At a screen we blink less.",
+  "fix.w14": "The eyes were set to near all the time.",
+  "fix.w15": "The eyes need a short rest.",
+  "fix.w16": "It should fit the light around it.",
+  "fix.w17": "Or turn on a lamp in the room.",
+  "fix.w18": "It is far brighter than the room.",
+  "fix.w19": "Feet need something to stand on.",
+  "fix.w20": "A box or thick books bring the floor up.",
+  "fix.w21": "With a box you can lean back.",
+  "fix.w22": "No posture is good for hours.",
+  "fix.w23": "Fetch water, stretch, walk.",
+  "fix.w24": "The body wants change.",
+  "prom": "Is this good advice, or a promise that goes too far? Tap one. Then tap the check mark.",
+  "prom.y": "Plain advice that eases, from people who know eyes or workplaces.",
+  "prom.n": "It promises a cure, frightens without evidence, or makes one rule for all.",
+  "prom.w1": "Resting the eyes eases them.",
+  "prom.w2": "At a screen we blink less.",
+  "prom.w3": "Then nothing is mirrored.",
+  "prom.w4": "That is what work-safety people advise.",
+  "prom.w5": "Advice says 20 inches or more.",
+  "prom.w6": "The neck stays straight.",
+  "prom.w7": "A screen should not shine like a lamp.",
+  "prom.w8": "Perhaps you need glasses.",
+  "prom.w9": "People and rooms differ.",
+  "prom.w10": "Screen and hands then each have their height.",
+  "prom.w11": "A sudden change of sight is not from tired eyes alone.",
+  "prom.w12": "A small study saw less trouble as long as it reminded people.",
+  "prom.w13": "Pain that stays is nothing to get used to.",
+  "prom.w14": "It eases tired eyes; that is all.",
+  "prom.w15": "Many things decide that.",
+  "prom.w16": "Eye doctors know of no such evidence.",
+  "prom.w17": "Studies do not support it.",
+  "prom.w18": "People and rooms differ.",
+  "prom.w19": "It can tire you, not blind you.",
+  "prom.w20": "The body needs change.",
+  "prom.w21": "Leaning is fine, stillness is the trouble.",
+  "prom.w22": "Advice gives a range, about an arm’s length.",
+  "prom.w23": "Nothing replaces sleep.",
+  "prom.w24": "Pain is a sign to stop.",
+  "prom.w25": "No exercise does that for everybody.",
+  "prom.w26": "There is no evidence that the light endangers sight.",
+  "fix.w25": "Light falls on you from the front and comes back from the screen.",
+  "fix.w26": "Larger names can be read from farther away.",
+  "fix.w27": "A bent neck tires; the screen should not be above your eyes.",
+  "fix.w28": "Bring the phone up, and the neck can straighten.",
+  "fix.w29": "Blinking wets the eyes again.",
+  "fix.w30": "Moving gets them going again.",
+  "prom.w27": "Studies find that it helps against nearsightedness.",
+  "prom.w28": "No posture is comfortable for hours.",
+  "prom.w29": "A color on the back changes nothing in front.",
+  "prom.w30": "It rests the eyes, but it does not replace sleep."
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "title": "The Dreaming and Country in Aboriginal Australia",
+ "intro": "You are learning how some Aboriginal peoples speak of the Dreaming, and how to write about it fairly. There are many peoples, and each speaks for itself.",
+ "errors": {
+  "says-the-source-has-it": {
+   "means": "You may think the lesson’s source says this because it sounds likely.",
+   "next": "Look for the sentence in the lesson. If it is not there, you cannot tell."
+  },
+  "says-the-source-denies-it": {
+   "means": "You may take a thing that is not said for a thing that is denied.",
+   "next": "Look for a sentence that speaks against it."
+  },
+  "says-one-cannot-tell": {
+   "means": "The source may say this in other words.",
+   "next": "Say the statement in other words and look again."
+  },
+  "finds-the-sentence-good": {
+   "means": "The sentence sounds friendly, but something in it is wrong.",
+   "next": "Ask when it is, whether it is real, and who is meant."
+  },
+  "hears-the-past": {
+   "means": "A past tense can be right for one event.",
+   "next": "Ask whether the sentence says that something is over."
+  },
+  "hears-unreal": {
+   "means": "Look again at the words for the belief itself.",
+   "next": "Would you use that word for a law you live by?"
+  },
+  "hears-all-one": {
+   "means": "A people may be named, perhaps far back in the sentence.",
+   "next": "Ask who exactly is meant."
+  }
+ },
+ "tasks": {
+  "what-the-anangu-say": {
+   "title": "What do the Aṉangu say?",
+   "about": "This checks that you can tell what a source says, denies and leaves open."
+  },
+  "fix-the-report": {
+   "title": "Fix the report",
+   "about": "This checks that you can find what is wrong in a sentence about the Dreaming."
+  },
+  "a-better-label": {
+   "title": "A better label",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A label in a museum:\n{l}",
+   "say": "Underline every word that a person of that people might object to. Write next to each one what is wrong: “past”, “unreal”, “all as one” or “closed knowledge”. Write a new label of 40 to 50 words. If you do not know something, say so. Then compare with these points:\n{k}\nSay your label aloud. Could you read it to an elder of that people without blushing?",
+   "watch": [
+    {
+     "see": "If you put quotation marks round the word “sacred” or “Law”:",
+     "means": "The marks say “so-called”.",
+     "next": "Take them off and say for whom it is so."
+    },
+    {
+     "see": "If your label is full of “they believe”:",
+     "means": "It can sound like doubt.",
+     "next": "Try “they say” or “it is”."
+    },
+    {
+     "see": "If you want to add the secret part:",
+     "means": "You would spread what is not yours.",
+     "next": "Write “This part is not shared.”"
+    }
+   ],
+   "safety": "Do not look for closed ceremonies, objects or songs, and do not copy sacred designs. Some Aboriginal and Torres Strait Islander people do not want to see pictures or names of people who have died. If you search, stay with pages that the peoples or their museums have made.",
+   "values": {
+    "DREAMTIME ROCK. Long ago the natives believed that magic animals made this place.": "“DREAMTIME ROCK. Long ago the natives believed that magic animals made this place.”",
+    "name the people: Aṉangu; name their word: Tjukurpa; use the present; drop “magic” and “natives”": "Name the people, the Aṉangu, and their word, “Tjukurpa”.\nUse the present.\nDrop “magic” and “natives”.",
+    "ABORIGINAL MAP. This painting shows a myth about a journey through the desert.": "“ABORIGINAL MAP. This painting shows a myth about a journey through the desert.”",
+    "which people? say who gave leave to show it; say “story” or “Law” instead of “myth”, or use their own word; do not guess what the signs mean": "Say which people.\nSay who gave leave to show it.\nWrite “story” or “Law” instead of “myth”, or use their own word.\nDo not guess what the signs mean.",
+    "SONGLINES. The lost art of finding the way by singing.": "“SONGLINES. The lost art of finding the way by singing.”",
+    "it is not lost; people sing and teach today; say whose songs, and say that part of the knowledge is closed": "It is not lost: people sing and teach today.\nSay whose songs they are.\nSay that part of the knowledge is closed.",
+    "THE DREAMING: the Aboriginal religion explained in one minute.": "“THE DREAMING: the Aboriginal religion explained in one minute.”",
+    "there are many peoples; choose one and name it; say what you leave out": "There are many peoples.\nChoose one and name it.\nSay what you leave out."
+   }
+  },
+  "memory-on-a-road": {
+   "title": "Memory on a road",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Your road:\n{r}\nWhat you want to keep:\n{k}",
+   "say": "Choose as many points on the road as you have things to remember, and list them in order. Tie one thing to each point with a picture in your head, or with a line you say or sing. Go along the road in your mind, forward and then back. Wait a day and try again. Write what the places did for your memory. Then write two sentences on the difference. Your road is a trick for one list. A path of the ancestral beings is Law, land and kinship for a people.",
+   "watch": [
+    {
+     "see": "If you remember the place and not the thing:",
+     "means": "The picture was weak.",
+     "next": "Make it louder, bigger or funnier."
+    },
+    {
+     "see": "If going back is hard:",
+     "means": "You learned a row, not a place.",
+     "next": "Start from the middle."
+    },
+    {
+     "see": "If you call your road a “songline”:",
+     "means": "That word belongs to others.",
+     "next": "Call it “my memory road”."
+    }
+   ],
+   "safety": "Do the walk in your head or on paper. If you go outside, look at the traffic and not at your list.",
+   "values": {
+    "the way from your door to a shop": "The way from your door to a shop.",
+    "the seven days of the week in another language": "The seven days of the week in another language.",
+    "the rooms of your home, in the order in which you walk through them": "The rooms of your home, in the order in which you walk through them.",
+    "eight things to pack for a trip": "Eight things to pack for a trip.",
+    "the way to school or to a friend": "The way to school or to a friend.",
+    "the planets in their order from the sun": "The planets in their order from the sun.",
+    "a walk in a park, or a walk on a map": "A walk in a park, or a walk on a map.",
+    "the lines of a short poem": "The lines of a short poem."
+   }
+  }
+ },
+ "lines": {
+  "say": "Think of what the Aṉangu say about Tjukurpa in the park’s fact sheet, as the lesson gives it. What do they say to this?",
+  "say.y": "The lesson gives this from the fact sheet.",
+  "say.n": "The fact sheet speaks against it.",
+  "say.q": "The fact sheet, as given here, neither says it nor denies it.",
+  "say.w1": "The fact sheet calls it the foundation of life and society.",
+  "say.w2": "This is how the fact sheet tells of the creation.",
+  "say.w3": "The fact sheet says the world was featureless.",
+  "say.w4": "It is a system of beliefs and morals for daily life.",
+  "say.w5": "It is not written down but remembered.",
+  "say.w6": "Some lead far outside the park.",
+  "say.w7": "The first sentence of the fact sheet says so.",
+  "say.w8": "Understanding grows during a life.",
+  "say.w9": "Sacred information is not shared with outsiders.",
+  "say.w10": "Birth, home and death link a person to places.",
+  "say.w11": "Both are part of the Law.",
+  "say.w12": "They say that Tjukurpa is no dream.",
+  "say.w13": "They say there is no such word.",
+  "say.w14": "They say it makes the beliefs sound unreal.",
+  "say.w15": "They live by it now.",
+  "say.w16": "It is also the Law.",
+  "say.w17": "Knowledge goes to the right people, and some of it is closed.",
+  "say.w18": "It is remembered, not written down.",
+  "say.w19": "Knowledge of plants and animals rests on it.",
+  "say.w20": "The fact sheet names a thing from closed ceremonies that they do not want sold.",
+  "say.w21": "They say that they are part of the land.",
+  "say.w22": "Understanding grows through life and through ceremonies.",
+  "say.w23": "The lesson does not compare it with other laws.",
+  "say.w24": "It does not say where families live.",
+  "say.w25": "The fact sheet, as given here, does not speak of school.",
+  "say.w26": "It names no age.",
+  "say.w27": "It gives no number.",
+  "say.w28": "It does not speak of what visitors know.",
+  "say.w29": "It does not name colors.",
+  "say.w30": "It gives no such number.",
+  "say.w31": "The lesson says nothing about this.",
+  "say.w32": "It names no season.",
+  "say.w33": "It does not count them.",
+  "fix": "A class writes about the Dreaming. What is the matter with this sentence?",
+  "fix.g": "It says who is meant, uses the present, and does not call it unreal.",
+  "fix.p": "It says or hints that the Dreaming or the people belong to former times.",
+  "fix.u": "It uses a word that people use for things they do not believe.",
+  "fix.o": "It speaks of all Aboriginal people as if they had one language, one story or one voice.",
+  "fix.w1": "Who, what and when are all clear.",
+  "fix.w2": "One people, its own word.",
+  "fix.w3": "It reports what the hosts ask.",
+  "fix.w4": "It says where the report stops, and why.",
+  "fix.w5": "It says “many”, not “all.”",
+  "fix.w6": "It says whose account it is.",
+  "fix.w7": "One people, its own word.",
+  "fix.w8": "The source is named.",
+  "fix.w9": "A past event is told in the past; that is right.",
+  "fix.w10": "“Was” and “believed”: as if it were over.",
+  "fix.w11": "The Dreaming is not a period that ended.",
+  "fix.w12": "Such songs are sung today.",
+  "fix.w13": "They have it now.",
+  "fix.w14": "“Were” is wrong: the people and many customs are here today.",
+  "fix.w15": "They do so today, and the Dreaming is not days gone by.",
+  "fix.w16": "It is sacred to them now.",
+  "fix.w17": "It is also about how people live now.",
+  "fix.w18": "People know and teach it today.",
+  "fix.w19": "“Fairy tale” is a word for made-up stories.",
+  "fix.w20": "“Imagine” says that it is not so; better is “they say” or “for them.”",
+  "fix.w21": "The fact sheet says that it is no dream.",
+  "fix.w22": "“Superstition” is a word for what one looks down on.",
+  "fix.w23": "“Pretend” says that they do not mean it.",
+  "fix.w24": "“Fantasy” is a word for invented worlds.",
+  "fix.w25": "“Only a legend” makes light of a law that people keep.",
+  "fix.w26": "You can give the geology without scorn.",
+  "fix.w27": "It is law for grown people too.",
+  "fix.w28": "There are many languages.",
+  "fix.w29": "It is the word of some peoples; others have other words.",
+  "fix.w30": "Peoples and stories differ.",
+  "fix.w31": "One person speaks for one person.",
+  "fix.w32": "Dot painting belongs to certain desert peoples.",
+  "fix.w33": "There is no one chief of all; each people has its own rules.",
+  "fix.w34": "Peoples live on coasts, in forests and in cities too.",
+  "fix.w35": "Places differ from people to people.",
+  "fix.w36": "The Aṉangu can speak only for their own land."
+ }
+}

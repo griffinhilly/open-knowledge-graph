@@ -1,0 +1,230 @@
+{
+ "title": "Why characters do things",
+ "intro": "You are learning about motivation: what moves a character to act. You work it out from deeds, words and what the character gives up.",
+ "errors": {
+  "fits-one-detail": {
+   "means": "You may have stopped at the first clue.",
+   "next": "Go through the details one by one. Does the reason explain each?"
+  },
+  "takes-the-words": {
+   "means": "You may not have set the words beside the deeds.",
+   "next": "What would somebody do who really wanted that?"
+  },
+  "not-in-the-text": {
+   "means": "You may be thinking of what people usually want.",
+   "next": "Which words would you point to?"
+  },
+  "support-for-against": {
+   "means": "You may be going by the topic of the detail, not by what it shows.",
+   "next": "Suppose the claim is true. Would you expect this detail?"
+  },
+  "sees-a-link-everywhere": {
+   "means": "A detail that stands next to the person can feel like a link.",
+   "next": "Would the claim be more or less likely without this detail? If not, it does not count."
+  },
+  "misses-the-bearing": {
+   "means": "This link may need one more step of thinking.",
+   "next": "Ask what the person would do if the claim were true."
+  }
+ },
+ "tasks": {
+  "the-reason-that-fits-it-all": {
+   "title": "The reason that fits it all",
+   "about": "This checks that you can choose the reason that explains everything a character does."
+  },
+  "for-against-or-beside-the-point": {
+   "title": "For, against or beside the point?",
+   "about": "This checks that you can say whether a detail supports a claim, speaks against it or does neither."
+  },
+  "raise-the-price": {
+   "title": "Raise the price",
+   "materials": "paper and pencil",
+   "setup": "A character:\n{p}",
+   "say": "First price, small:\n{a}\nWhat does the character do?\nSecond price, higher:\n{b}\nAnd now?\nThird price:\n{c}\nAnd now?\nFor each answer, write what the character gives up, and for what.\nAt which price does the spoken wish give way, and what stands behind it?\nFinish: “What this character really holds on to is …”\nWith a partner, decide alone and compare. Two answers can both be good if each fits all three choices.",
+   "watch": [
+    {
+     "see": "If your character does the noble thing each time:",
+     "means": "That is possible, but nothing has been tested yet.",
+     "next": "Raise the price until it hurts."
+    },
+    {
+     "see": "If your third answer does not fit the first two:",
+     "means": "The person may have two wishes.",
+     "next": "Name both, and say which one wins, and when."
+    },
+    {
+     "see": "If you answer for yourself:",
+     "means": "That is easy to do.",
+     "next": "Ask what you know about this person that is not true of you."
+    },
+    {
+     "see": "If you cannot decide:",
+     "means": "The two wishes weigh nearly the same, which makes a good place for a story.",
+     "next": "Write the moment before the choice."
+    }
+   ],
+   "values": {
+    "a girl who says that winning the race is everything": "A girl who says that winning the race is everything.",
+    "her shoe breaks: she could borrow one and be late for dinner": "Her shoe breaks: she could borrow one and be late for dinner.",
+    "she could win if she kept silent about a wrong measurement": "She could win if she kept silent about a wrong measurement.",
+    "her friend falls beside her, ten steps before the end": "Her friend falls beside her, ten steps before the end.",
+    "a cook who says that he never gives his recipe away": "A cook who says that he never gives his recipe away.",
+    "a guest offers him a good meal for it": "A guest offers him a good meal for it.",
+    "a newspaper offers to print his name in large letters": "A newspaper offers to print his name in large letters.",
+    "his old teacher is ill and wants to taste the dish once more; a neighbor could cook it": "His old teacher is ill and wants to taste the dish once more; a neighbor could cook it.",
+    "a boy who says that he does not care what the others think": "A boy who says that he does not care what the others think.",
+    "he is asked to wear a silly hat for a day": "He is asked to wear a silly hat for a day.",
+    "he hears them laugh, and does not know at what": "He hears them laugh, and does not know at what.",
+    "he may join them if he stops greeting the new boy": "He may join them if he stops greeting the new boy.",
+    "a mayor who says that the truth matters most": "A mayor who says that the truth matters most.",
+    "a small mistake in a speech could be corrected or left": "A small mistake in a speech could be corrected or left.",
+    "the correction would cost the town festival a sponsor": "The correction would cost the town festival a sponsor.",
+    "the truth would show that the mayor’s own brother built the bridge badly": "The truth would show that the mayor’s own brother built the bridge badly."
+   }
+  },
+  "two-reasons-in-one-scene": {
+   "title": "Two reasons in one scene",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "What the person says:\n{w}\nWhat the person really wants, and does not say:\n{r}",
+   "say": "Write ten to fifteen lines. Never name the real reason.\nLet it show in three places: something the person looks at, a question that comes too early or too late, and the moment the person leaves.\nPut it away for an hour, then underline your three places.\nRead it to a partner without the real reason and ask: “What does this person want? Which words told you?”\nAlone, cover the task and ask whether a stranger could find the reason in your text.",
+   "watch": [
+    {
+     "see": "If the reader finds the reason at once:",
+     "means": "One place may say too much.",
+     "next": "Take that one out and see whether the other two are enough."
+    },
+    {
+     "see": "If the reader finds quite another reason:",
+     "means": "Your text may support that one too.",
+     "next": "Check whether the three places fit both, and sharpen one."
+    },
+    {
+     "see": "If a sentence says “secretly he wanted”:",
+     "means": "That tells the reason.",
+     "next": "Give him something to do instead."
+    },
+    {
+     "see": "If the other person in the scene notices something:",
+     "means": "That is a strong move.",
+     "next": "Let that show too, in what is not said."
+    }
+   ],
+   "values": {
+    "a man comes to return a ladder": "A man comes to return a ladder.",
+    "he wants to know whether his neighbors have heard about his job": "He wants to know whether his neighbors have heard about his job.",
+    "a girl offers to walk her sister to the station": "A girl offers to walk her sister to the station.",
+    "she hopes that the train will be missed": "She hopes that the train will be missed.",
+    "a boy asks his uncle about the war medal": "A boy asks his uncle about the war medal.",
+    "he wants to know why his uncle left the family for a year": "He wants to know why his uncle left the family for a year.",
+    "a woman wants to buy an old clock": "A woman wants to buy an old clock.",
+    "she thinks it was once stolen from her house": "She thinks it was once stolen from her house."
+   }
+  }
+ },
+ "lines": {
+  "fits.i1": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i1.why": "Loving the new house does not fit the old wall, and a bus ride alone cannot explain it.",
+  "fits.i2": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i2.why": "Writing down the name is what he came for; helping does not explain it.",
+  "fits.i3": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i3.why": "She does it only on the days when he is silent, and that pattern gives the reason.",
+  "fits.i4": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i4.why": "The secrecy and the growl fit with a kindness he hides.",
+  "fits.i5": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i5.why": "The photo she sees first each day gives the reason for the early training.",
+  "fits.i6": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i6.why": "He brings it up himself and touches the jacket: the letter is there.",
+  "fits.i7": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i7.why": "She opens a window in winter just to listen for them.",
+  "fits.i8": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i8.why": "The place he chooses is about the door, not about the music.",
+  "fits.i9": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i9.why": "He laughs, but his hands prepare for the storm.",
+  "fits.i10": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i10.why": "She wants neither the money nor the praise.",
+  "fits.i11": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i11.why": "The hand shows the cup while the mouth plays it down.",
+  "fits.i12": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i12.why": "She asks only when her cousin owes her something.",
+  "fits.i13": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i13.why": "Once the dog is gone, the detour stops.",
+  "fits.i14": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i14.why": "She does not eat them, and the neighbor does the picking.",
+  "fits.i15": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i15.why": "The quiet question shows what is on his mind.",
+  "fits.i16": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i16.why": "Nobody plans wells all night for a land that means nothing to him; still he refuses.",
+  "fits.i17": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i17.why": "The last sentence gives the reason for the first.",
+  "fits.i18": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i18.why": "He had it ready; in front of her it falls apart.",
+  "fits.i19": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i19.why": "The visitor is a general, and only the harmless drawing survives.",
+  "fits.i20": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i20.why": "There will be no more of her books, so he keeps one page back each time.",
+  "fits.i21": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i21.why": "The ten minutes match her way home.",
+  "fits.i22": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i22.why": "The stories last exactly as long as he needs to breathe.",
+  "fits.i23": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i23.why": "The money turns up where the sister needed it.",
+  "fits.i24": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i24.why": "They had no plan, and still neither of them gives in.",
+  "fits.i25": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i25.why": "He did look closely, at the shoes and at the refusals.",
+  "fits.i26": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i26.why": "The counting shows that the joke is about her.",
+  "fits.i27": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i27.why": "He broke it; the night keeps it from coming out.",
+  "fits.i28": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i28.why": "The seats are arranged so that the rival can talk to nobody but the queen.",
+  "fits.i29": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i29.why": "He shows the solved sheet to the photo.",
+  "fits.i30": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i30.why": "She knows the truth, and she plays along.",
+  "fits.i31": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i31.why": "One sentence explains the turning back.",
+  "fits.i32": "Which reason fits everything in the text? Tap one. Then tap the check mark.",
+  "fits.i32.why": "A speech in the pocket, crushed, tells what the hands do not.",
+  "test.w1": "The timetable fits a planned visit.",
+  "test.w2": "Whoever wants to visit does not send the ticket back.",
+  "test.w3": "What the coins are kept in says nothing about the reason for saving.",
+  "test.w4": "He acts against it, and in secret.",
+  "test.w5": "Shares pay if the railroad does well.",
+  "test.w6": "Many farmers have cows, for or against railroads.",
+  "test.w7": "Being put on the bench can hurt pride, and the time fits.",
+  "test.w8": "There was another reason, and an earlier one.",
+  "test.w9": "The color has nothing to do with his leaving.",
+  "test.w10": "The money went to somebody else.",
+  "test.w11": "The money seems to have gone to herself.",
+  "test.w12": "That tells about the spoon, not about her reason.",
+  "test.w13": "He waits for her although it costs him something.",
+  "test.w14": "He does the same thing once more.",
+  "test.w15": "The door tells nothing about his wish.",
+  "test.w16": "She expects that something may be wrong with the food.",
+  "test.w17": "Nobody puts her life into the hands of a man she fears.",
+  "test.w18": "The month of his birth shows neither fear nor trust.",
+  "test.w19": "Without her the reason is gone.",
+  "test.w20": "Nobody hears it, so it is not for somebody.",
+  "test.w21": "How old it is does not say why he plays.",
+  "test.w22": "She checks where he was.",
+  "test.w23": "A suspect would not be left alone with it.",
+  "test.w24": "Roses do not show whom she suspects.",
+  "test.w25": "He prepares for life elsewhere.",
+  "test.w26": "He makes plans for staying.",
+  "test.w27": "That describes the village, not his wish.",
+  "test.w28": "She pays a price for her silence.",
+  "test.w29": "She wants to sell her silence.",
+  "test.w30": "The day does not matter for the reason.",
+  "test.w31": "The second plate shows that he wishes for company.",
+  "test.w32": "He has more company than he wants.",
+  "test.w33": "Clowns wear big shoes, lonely or not.",
+  "test.w34": "She was looking for the dog.",
+  "test.w35": "She knew that it was safe, so there was another reason.",
+  "test.w36": "The ear tells nothing about why she ran.",
+  "test": "A claim about a character, and one more detail: what does the detail do to the claim? Tap one. Then tap the check mark.",
+  "test.s": "You would expect this detail if the claim were true.",
+  "test.a": "You would not expect this detail if the claim were true.",
+  "test.n": "The claim is as likely with this detail as without it."
+ }
+}

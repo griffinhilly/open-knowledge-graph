@@ -26,49 +26,67 @@ status: validated
 # The Moon in Detail
 
 ## Core Idea
-Earth's Moon is a rocky body about one-quarter Earth's diameter, with no atmosphere, no liquid water, and extreme temperature swings. Its surface has two main types of terrain: bright, heavily cratered highlands and dark, smooth plains called maria (formed by ancient lava flows). The Moon is tidally locked to Earth — the same side always faces us. The Moon's gravity causes ocean tides on Earth and stabilizes Earth's axial tilt. The leading theory for the Moon's origin is the giant impact hypothesis: a Mars-sized body collided with the young Earth, and debris from the collision coalesced to form the Moon.
+The Moon is a ball of rock a little over a quarter as wide as the Earth. It has almost no air and no liquid water, though there is ice near its poles. Its bright, old highlands are full of craters, and its dark plains, the maria, are lava that hardened long ago. It turns once on its axis while it goes once round the Earth, so we always see the same side. Its pull makes the tides.
 
 ## How It's Best Learned
-Observe the Moon through binoculars or a small telescope to see craters and maria. Compare lunar surface photos to a labeled map identifying major features (Sea of Tranquility, Tycho crater, etc.). Model tides using a round container of water and a magnet moved around the edge. Discuss why the Moon always shows the same face (tidal locking) and what the far side looks like (heavily cratered, very few maria). The Apollo missions provide compelling real-world context — we have actual Moon rocks to study.
+1. Look at a photo of the full Moon. Find a dark plain and a bright area full of craters.
+2. Which is older? Look for the one with more craters.
+3. Find a crater with bright rays. What do the rays lie on?
+4. Move a marked cup round a plate so that the mark always faces the plate. Watch how it turns.
+5. Draw the Earth with two bulges of sea, one toward the Moon and one away. Turn the Earth in your mind. How many high tides?
+6. Look up high tides for a harbor on two days. How much later are they?
+
+If you get stuck, count in Earths: the Moon is 30 of them away. You can do this alone or with a partner. Look at the Moon only when the Sun is down, and never look at the Sun.
 
 ## Common Misconceptions
-- The Moon produces its own light. The Moon reflects sunlight — it has no light source of its own.
-- There is a permanent "dark side" of the Moon. All sides of the Moon receive sunlight as it rotates. The "far side" is the side that always faces away from Earth, but it gets just as much sunlight as the near side.
-- The Moon is very far away in space terms. At about 384,000 km, the Moon is actually very close — you could fit all other planets in the solar system in the gap between Earth and the Moon.
+- “The Moon does not turn.” It turns once in each round.
+- “There is a dark side.” There is a far side, with as much sunshine as ours.
+- “The Moon makes light.” It reflects sunlight.
+- “Tides come from the near side alone.” There are two bulges.
+- “The Moon is close by, as in drawings.” It is 30 Earths away.
+- “There is no water at all.” There is ice near the poles.
 
 ## Questions
 
 ```yaml
-- question: "What are the dark, smooth areas on the Moon's surface, and how did they form?"
+- question: "The dark plains on the Moon have fewer craters than the bright highlands. What does that tell you?"
   type: multiple-choice
-  options:
-    - "They are oceans of water, which is why they are called 'seas' (maria)"
-    - "They are shadows from tall mountains on the Moon"
-    - "They are large basins filled by ancient lava flows that solidified into dark basaltic rock billions of years ago"
-    - "They are areas where the Moon's surface has been worn smooth by wind"
+  options: ["The plains are full of water", "Stones avoid dark ground", "The plains are younger", "The highlands are softer"]
   answer: 2
-  explanation: "The dark areas are called maria (Latin for 'seas') because early observers thought they were water. They are actually giant impact basins that were later flooded by volcanic lava from the Moon's interior, which solidified into dark basaltic rock. This volcanic activity ended about 3 billion years ago. The Moon has no atmosphere, so there is no wind or water to erode the surface."
+  explanation: "Lava covered older craters, and since then fewer stones have struck. Most of this lava came up 3 to 4 billion years ago, and some much later."
 
-- question: "Why does the same side of the Moon always face Earth?"
+- question: "We always see the same side of the Moon. Does the Moon turn on its axis? Give a reason."
   type: short-answer
-  answer: "The Moon is tidally locked — its rotation period equals its orbital period (both about 27.3 days). This means the Moon rotates exactly once on its axis for every orbit around Earth, keeping the same face toward us. Tidal locking happened because Earth's gravity created a slight bulge in the Moon, and over time, gravitational interactions slowed the Moon's rotation until it synchronized with its orbit."
-  explanation: "This is not a coincidence — it is a natural result of gravitational interaction over billions of years. Many moons in the solar system are tidally locked to their planets. The Moon does rotate; it just rotates at the same rate it orbits, which from our perspective makes it look like it is not rotating at all."
+  answer: "Yes, exactly once in each trip round the Earth, about 27.3 days. Without turning, it would show us all its sides."
+  explanation: "Long ago it turned faster. The pull of the Earth stretched the Moon a little. That slowed its turning until one turn took as long as one round. Many moons do this."
 
-- question: "The Moon has a permanent dark side that never receives sunlight."
+- question: "At new moon, the far side of the Moon lies in full sunshine."
   type: true-false
-  answer: false
-  explanation: "The far side of the Moon (the side facing away from Earth) receives just as much sunlight as the near side. As the Moon orbits Earth, different parts of its surface are illuminated by the Sun. 'Dark side' is a misnomer — the correct term is 'far side.' We never see the far side from Earth because of tidal locking, not because it is dark."
+  answer: true
+  explanation: "The Moon then stands between the Earth and the Sun, so the Sun lights the side we cannot see. There is a far side, but no side that is always dark."
 ```
 
 ## Explainer
-You have watched the Moon go through its phases — new, crescent, quarter, full, and back again. Now let us look more closely at what the Moon actually is, what its surface tells us, and how it interacts with Earth.
+A footprint from 1969 is still on the Moon. There is no wind and no rain, since the Moon has almost no air.
 
-The Moon is a rocky world about 3,474 kilometers in diameter — roughly one-quarter the size of Earth. It has no atmosphere (so there is no weather, no wind, no sound), no liquid water, and temperatures swing from about +127 degrees Celsius in direct sunlight to -173 degrees Celsius in shadow. Footprints left by Apollo astronauts in 1969 are still there today, perfectly preserved because there is nothing to disturb them.
+The Moon is a little over a quarter as wide as the Earth. About 30 Earths would fit in a row between them.
 
-Look at the Moon through binoculars and you will see two types of terrain. The bright, rough areas are the **highlands** — the Moon's original ancient crust, heavily pockmarked with impact **craters** from billions of years of meteorite bombardment. The dark, smooth areas are called **maria** (Latin for "seas," because early astronomers thought they were oceans). Maria are actually giant impact basins that were flooded by volcanic lava from the Moon's interior roughly 3-4 billion years ago. The lava solidified into dark basaltic rock, creating the smooth plains. The far side of the Moon has very few maria — it is almost entirely cratered highlands, probably because the crust is thicker there and lava had a harder time reaching the surface.
+The bright, old parts are the highlands. They have many craters, which are pits left by hits. The dark plains are maria, one mare, made of lava, most of it 3 to 4 billion years old. The far side has few of them, and its crust is thicker. Loose dust and broken stone, called regolith, cover the ground.
 
-The Moon always shows Earth the same face — a phenomenon called **tidal locking**. The Moon rotates on its axis at exactly the same rate it orbits Earth (both take about 27.3 days), so the same hemisphere perpetually faces us. This is not a coincidence. Over billions of years, Earth's gravitational pull created a slight elongation in the Moon, and friction from this tidal bulge gradually slowed the Moon's rotation until it locked into sync with its orbit.
+The Moon turns once in each trip round the Earth. This is called synchronous rotation. It came about through tidal locking, a slowing by the Earth's pull. So we see one side, but the far side is not dark.
 
-The Moon's most obvious effect on Earth is **tides**. The Moon's gravity pulls on the side of Earth nearest to it more strongly than on the far side, creating a bulge of water (high tide) on the near side and — less intuitively — a second bulge on the far side (because the Earth itself is pulled toward the Moon more than the far-side water is). As Earth rotates through these bulges, most coastlines experience two high tides and two low tides per day. The Moon also **stabilizes Earth's axial tilt** at about 23.5 degrees, which gives us our regular seasons. Without the Moon's stabilizing influence, Earth's tilt could wander chaotically over millions of years, producing extreme climate instability.
+Worked example: why are there two high tides a day?
 
-How did the Moon form? The leading theory — the **giant impact hypothesis** — proposes that about 4.5 billion years ago, a Mars-sized body collided with the young Earth at tremendous speed. The impact blasted an enormous amount of debris into orbit around Earth, and this debris gradually coalesced into the Moon. This theory explains why the Moon's composition is similar to Earth's outer layers, why the Moon has a proportionally small iron core (the impactor's iron merged with Earth's core), and why the Moon orbits in nearly the same plane as Earth's equator.
+1. The Moon pulls most on the sea nearest to it.
+2. It pulls less on the solid Earth.
+3. It pulls least on the sea on the far side.
+4. So the sea is stretched into two bulges.
+5. The Earth turns below them, giving two high tides in a little over a day.
+6. The Moon has moved on meanwhile, so tomorrow all comes about 50 minutes later.
+7. At full and new moon the Sun helps, which gives spring tides. At half moon it works across the Moon, which gives weaker neap tides.
+
+Coasts change all this a good deal.
+
+Where did the Moon come from? Most likely a body the size of Mars struck the young Earth about 4.5 billion years ago. This giant impact fits the kind of rock and the Moon's small iron core. Some details are open.
+
+The Moon moves away from us by about an inch and a half each year.

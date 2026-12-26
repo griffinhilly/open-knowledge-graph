@@ -1,0 +1,241 @@
+{
+ "title": "Sets and their signs",
+ "intro": "You are learning to write sets, collections where only what is in them counts, and to read the signs for them.",
+ "errors": {
+  "drops-a-member": {
+   "means": "Too few members were counted. A repeated member may have been crossed out altogether.",
+   "next": "Write each different member once, then count."
+  },
+  "order-matters": {
+   "means": "Two lists in another order can be one set. You may be reading a set as a row.",
+   "next": "Ask of each member: is it in the other one too?"
+  },
+  "counts-repeats": {
+   "means": "A member was counted twice. A set only says in or out.",
+   "next": "Cross out each repeat, then count."
+  },
+  "mixes-in-and-not-in": {
+   "means": "The stroke through the sign is easy to miss.",
+   "next": "Read it aloud: “is in” or “is not in”."
+  },
+  "takes-a-set-for-its-member": {
+   "means": "One is a set, and the other is a number.",
+   "next": "Think of a box. A ball is not the same as a box with a ball in it."
+  },
+  "loses-the-end": {
+   "means": "The signs < and ≤ differ just at the end number.",
+   "next": "Put the end number into the rule and see."
+  },
+  "checks-one-part-only": {
+   "means": "Your number fits one part of the rule, but every part must hold.",
+   "next": "Test the number against each part."
+  },
+  "rule-too-wide": {
+   "means": "All members fit your rule, but other numbers fit too.",
+   "next": "Look for a number that fits the rule and is not in the list."
+  },
+  "rule-too-narrow": {
+   "means": "Your rule shuts a member out. You may have tested only the first members.",
+   "next": "Test the last member of the list as well."
+  },
+  "misreads-the-empty-set": {
+   "means": "Zero is a number, so {0} has a member.",
+   "next": "Count the members of each: none or one."
+  },
+  "finds-a-digit": {
+   "means": "14, 24 and 40 are written with a 4, but the number 4 is another number.",
+   "next": "Read each member as a whole number."
+  }
+ },
+ "tasks": {
+  "is-the-statement-true": {
+   "title": "True or false?",
+   "about": "This checks that you can say whether a statement with ∈, ∉ or = between sets is true."
+  },
+  "rule-and-list": {
+   "title": "Rule and list",
+   "about": "This checks that you can turn a rule into a list and a list into a rule."
+  },
+  "break-the-rule": {
+   "title": "Break the rule",
+   "materials": "paper and pencil",
+   "setup": "Somebody wants to describe this set:\n{l}\nwith this rule:\n“{r}”",
+   "say": "Is every member let in? Test each one.\nNow look for a number that gets in but does not belong. One is enough. Compare your answer:\n“{b}”\nMend the rule and write it in braces with the upright bar. One way:\n“{m}”\nCan two different rules give the same set? Look:\n“{z}”\nWrite a set of your own with a rule that has one small hole. Let a partner look for the hole, or put it away and look for it tomorrow.",
+   "watch": [
+    {
+     "see": "If you tested only the members of the list:",
+     "means": "This shows only that nothing is shut out.",
+     "next": "Try the numbers beside and between them."
+    },
+    {
+     "see": "If your mended rule is another one than the one shown:",
+     "means": "Another rule is fine if it lets in the same numbers.",
+     "next": "List what your rule gives and compare."
+    },
+    {
+     "see": "If you wrote (1, 2, 5, 10):",
+     "means": "Round brackets keep an order: (1, 2) is not (2, 1).",
+     "next": "Use braces for a set."
+    },
+    {
+     "see": "If you think that two rules cannot make one set:",
+     "means": "A set is known by its members, not by the words.",
+     "next": "Compare the two lists member by member."
+    }
+   ],
+   "values": {
+    "{3, 5, 7}": "{3, 5, 7}",
+    "x is an odd number and 0 < x < 8": "x is an odd number and 0 < x < 8",
+    "1 gets in: 1 is odd and less than 8": "1 gets in, since 1 is odd and less than 8.",
+    "x is an odd number and 2 < x < 8": "x is an odd number and 2 < x < 8",
+    "x is a prime number and 2 < x < 8 gives the same set": "The rule “x is a prime number and 2 < x < 8” gives the same set.",
+    "{6, 12, 18, 24}": "{6, 12, 18, 24}",
+    "x is a multiple of 6": "x is a multiple of 6",
+    "30 gets in, and so do endlessly many others": "30 gets in, and so do endlessly many others.",
+    "x is a multiple of 6 and 0 < x < 30": "x is a multiple of 6 and 0 < x < 30",
+    "x is a whole number, both 2 and 3 divide x, and 0 < x < 25 gives the same set": "The rule “x is a whole number, both 2 and 3 divide x, and 0 < x < 25” gives the same set.",
+    "{1, 2, 5, 10}": "{1, 2, 5, 10}",
+    "x is a whole number and x ≤ 10": "x is a whole number and x ≤ 10",
+    "3 gets in": "3 gets in.",
+    "x is a whole number above 0 that divides 10": "x is a whole number above 0 that divides 10",
+    "every other rule must also let these four in and nothing else, for example: x² divides 100, x is a whole number above 0": "Every other rule must also let these four in and nothing else. For example: x is a whole number above 0, and x² divides 100.",
+    "{11, 13, 17, 19}": "{11, 13, 17, 19}",
+    "x is an odd number and 10 < x < 20": "x is an odd number and 10 < x < 20",
+    "15 gets in": "15 gets in.",
+    "x is a prime number and 10 < x < 20": "x is a prime number and 10 < x < 20",
+    "x is an odd number, 10 < x < 20 and x is not 15 gives the same set": "The rule “x is an odd number, 10 < x < 20 and x is not 15” gives the same set."
+   }
+  },
+  "sets-around-you": {
+   "title": "Sets around you",
+   "materials": "paper and pencil",
+   "setup": "Write as a list in braces: {s}.",
+   "say": "Compare:\n{a}\nWrite it a second time in another order. Is it another set?\nNow try this: {v}. Would two people write the same list?\nIf not, it is not clear enough for a set. Change the words until everybody gets the same list.\nWrite this one too: {c}.\nInvent a description that gives the empty set, the set with no members, and say why nothing fits.",
+   "watch": [
+    {
+     "see": "If you wrote a member twice:",
+     "means": "A set only says in or out.",
+     "next": "Cross out the repeat and ask whether anything is lost."
+    },
+    {
+     "see": "If you say that the unclear one is a set too, for yourself:",
+     "means": "You could list your own choice, but the words alone do not settle it for others.",
+     "next": "Add who decides, or give a measure."
+    },
+    {
+     "see": "If you wrote a zero in braces for the empty set:",
+     "means": "That set has a member, the number 0.",
+     "next": "Write empty braces or ∅."
+    },
+    {
+     "see": "If you found an empty set by a contradiction, such as months with 33 days:",
+     "means": "Good.",
+     "next": "Find one that is empty only by chance."
+    }
+   ],
+   "values": {
+    "the days of the week that have a letter r in their English name": "the days of the week that have a letter “r” in their English name",
+    "{Thursday, Friday, Saturday}": "{Thursday, Friday, Saturday}",
+    "the nice days of the week": "the nice days of the week",
+    "the days of the week on which your school is open": "the days of the week on which your school is open",
+    "the months with exactly 30 days": "the months with exactly 30 days",
+    "{April, June, September, November}": "{April, June, September, November}",
+    "the warm months": "the warm months",
+    "the months with fewer than 31 days": "the months with fewer than 31 days",
+    "the letters of the word banana": "the letters of the word “banana”",
+    "{a, b, n}: three members, not six": "{a, b, n}, which has three members, not six",
+    "the pretty letters": "the pretty letters",
+    "the letters that banana and bandana both have": "the letters that “banana” and “bandana” both have",
+    "the whole numbers from 1 to 12 with four letters in their English name": "the whole numbers from 1 to 12 with four letters in their English name",
+    "{4, 5, 9}": "{4, 5, 9}",
+    "the big numbers from 1 to 12": "the big numbers from 1 to 12",
+    "the numbers from 1 to 12 with more than ten letters in their name": "the numbers from 1 to 12 with more than ten letters in their name"
+   }
+  }
+ },
+ "lines": {
+  "true": "True or false? Tap one. Then tap the check mark.",
+  "true.yes": "What it says holds. So the statement is true.",
+  "true.no": "What it says does not hold. So the statement is false.",
+  "true.r1": "Both sides have the same members in another order. So the statement is true.",
+  "true.r5": "Both sides have the members 4 and 9. So the statement is true.",
+  "true.r7": "Both sides have only the member 7. So the statement is true.",
+  "true.r8": "The number 11 is in the second set and not in the first. So the statement is false.",
+  "true.r12": "The number 7 stands in the list. So the statement is true.",
+  "true.r14": "The number 4 itself is not in the list. So the statement is false.",
+  "true.r15": "The number 0 itself is not in the list. So the statement is false.",
+  "true.r17": "The number 6 is not in the list, as ∉ says. So the statement is true.",
+  "true.r18": "The number 9 is in the list, though ∉ says it is not. So the statement is false.",
+  "true.r19": "The number 3 is not in the list, as ∉ says. So the statement is true.",
+  "true.r20": "The number 11 is in the list, though ∉ says it is not. So the statement is false.",
+  "true.r21": "4 is even and lies between 3 and 11, though ∉ says it is not in. So the statement is false.",
+  "true.r22": "11 is odd, and 11 < 11 is false too. So the statement is false.",
+  "true.r23": "10 is even and lies between 3 and 11. So the statement is true.",
+  "true.r24": "12 is even but not less than 11. So the statement is false.",
+  "true.r25": "7 is odd and less than 8, though ∉ says it is not in. So the statement is false.",
+  "true.r26": "9 is odd but not less than 8. So the statement is false.",
+  "true.r27": "9 = 3 × 3 is not prime, so it is not in, as ∉ says. So the statement is true.",
+  "true.r28": "2 is prime, since only 1 and 2 divide it. So the statement is true.",
+  "true.r29": "17 is prime and less than 20. So the statement is true.",
+  "true.r30": "The sign ≤ lets the 5 in. So the statement is true.",
+  "true.r31": "9 < 9 is false, so 9 stays out, as ∉ says. So the statement is true.",
+  "true.r32": "15 = 5 × 3, and ≤ lets the 15 in. So the statement is true.",
+  "true.r33": "18 is larger than 15, so it is not in, as ∉ says. So the statement is true.",
+  "true.r34": "{0} has one member and {} has none. So the statement is false.",
+  "true.r35": "Nothing is in the empty set, not even 0. So the statement is false.",
+  "true.r36": "{0} has one member, and it is 0. So the statement is true.",
+  "true.r37": "No even prime number is larger than 2. So the statement is true.",
+  "true.r38": "No whole number lies between 4 and 5. So the statement is true.",
+  "true.r39": "The number 5 fits the rule. So the statement is false.",
+  "true.r40": "5 is a number, and {5} is a set with one member. So the statement is false.",
+  "true.r42": "The members are the numbers 1, 2 and 3, not the set {3}. So the statement is false.",
+  "rl.i1": "{x | x is a whole number and 3 < x ≤ 7}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i1.why": "The 3 is out and the 7 is in. So the list is {4, 5, 6, 7}.",
+  "rl.i2": "{x | x is a whole number and 12 ≤ x < 16}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i2.why": "The 12 is in and the 16 is out. So the list is {12, 13, 14, 15}.",
+  "rl.i3": "{x | x is a whole number and 20 < x < 24}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i3.why": "The 20 is out and the 24 is out. So the list is {21, 22, 23}.",
+  "rl.i4": "{x | x is a whole number and 8 ≤ x ≤ 11}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i4.why": "The 8 is in and the 11 is in. So the list is {8, 9, 10, 11}.",
+  "rl.i5": "{x | x is an even number and 4 < x ≤ 12}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i5.why": "The 4 is out and the 12 is in. So the list is {6, 8, 10, 12}.",
+  "rl.i6": "{x | x is an even number and 10 ≤ x < 18}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i6.why": "The 10 is in and the 18 is out. So the list is {10, 12, 14, 16}.",
+  "rl.i7": "{x | x is an odd number and 5 < x < 13}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i7.why": "The 5 is out and the 13 is out. So the list is {7, 9, 11}.",
+  "rl.i8": "{x | x is an odd number and 7 ≤ x < 15}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i8.why": "The 7 is in and the 15 is out. So the list is {7, 9, 11, 13}.",
+  "rl.i9": "{x | x is a multiple of 3 and 6 ≤ x < 18}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i9.why": "The 6 is in and the 18 is out. So the list is {6, 9, 12, 15}.",
+  "rl.i10": "{x | x is a multiple of 5 and 20 < x ≤ 40}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i10.why": "The 20 is out and the 40 is in. So the list is {25, 30, 35, 40}.",
+  "rl.i11": "{x | x is a prime number and 11 < x ≤ 23}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i11.why": "The 11 is out and the 23 is in. So the list is {13, 17, 19, 23}.",
+  "rl.i12": "{x | x is a prime number and 3 ≤ x < 13}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i12.why": "The 3 is in and the 13 is out. So the list is {3, 5, 7, 11}.",
+  "rl.i13": "{x | x is a whole number, 0 < x < 30, and both 2 and 3 divide x}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i13.why": "Only numbers that both divide are in. So the list is {6, 12, 18, 24}.",
+  "rl.i14": "{x | x is a whole number, 0 < x < 40, and both 2 and 5 divide x}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i14.why": "Only numbers that both divide are in. So the list is {10, 20, 30}.",
+  "rl.i15": "{x | x is a whole number, 0 < x < 40, and both 3 and 4 divide x}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i15.why": "Only numbers that both divide are in. So the list is {12, 24, 36}.",
+  "rl.i16": "{x | x is a whole number, 0 < x < 40, and both 4 and 6 divide x}. Which list is it? Tap one. Then tap the check mark.",
+  "rl.i16.why": "Only numbers that both divide are in. So the list is {12, 24, 36}.",
+  "rl.i17": "Which rule gives exactly {2, 4, 6, 8}? Tap one. Then tap the check mark.",
+  "rl.i17.why": "One wrong rule lets 10 in, and another lets 1 in. A rule must let in every member and nothing else.",
+  "rl.i18": "Which rule gives exactly {1, 2, 3, 4, 6, 12}? Tap one. Then tap the check mark.",
+  "rl.i18.why": "One wrong rule lets 5 in, and another shuts 4 out. A rule must let in every member and nothing else.",
+  "rl.i19": "Which rule gives exactly {1, 2, 3, 4, 6, 8, 12, 24}? Tap one. Then tap the check mark.",
+  "rl.i19.why": "One wrong rule lets 5 in, and another shuts 8 out. A rule must let in every member and nothing else.",
+  "rl.i20": "Which rule gives exactly {4, 8, 12, 16}? Tap one. Then tap the check mark.",
+  "rl.i20.why": "One wrong rule lets 2 in, and another lets 20 in. A rule must let in every member and nothing else.",
+  "rl.i28": "How many members does {4, 4, 7} have? Tap one. Then tap the check mark.",
+  "rl.i28.why": "Each member counts once. So the set is {4, 7}.",
+  "rl.i29": "How many members does {2, 5, 2, 5, 7} have? Tap one. Then tap the check mark.",
+  "rl.i29.why": "Each member counts once. So the set is {2, 5, 7}.",
+  "rl.i30": "How many members does {1, 1, 1, 1} have? Tap one. Then tap the check mark.",
+  "rl.i30.why": "Each member counts once. So the set is {1}.",
+  "rl.i31": "How many members does {3, 9, 3, 6, 9} have? Tap one. Then tap the check mark.",
+  "rl.i31.why": "Each member counts once. So the set is {3, 6, 9}."
+ }
+}

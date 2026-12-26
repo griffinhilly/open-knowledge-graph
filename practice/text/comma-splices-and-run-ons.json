@@ -1,0 +1,158 @@
+{
+ "title": "Comma splices and run-ons",
+ "intro": "You are learning to find comma splices and run-ons, where two sentences are badly joined. You will also learn which joins school writing accepts.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "trusts-however": {
+   "means": "You took “however” or “therefore” for a conjunction. It links two thoughts, but it does not join them.",
+   "next": "Move it, as in “We, however, stayed.” If it still works, it does not join."
+  },
+  "overlooks-the-second-sentence": {
+   "means": "You saw no fault. You may have heard a short stop and been satisfied.",
+   "next": "Cut at the comma. Can both sides stand alone?"
+  },
+  "suspects-each-comma": {
+   "means": "You called a right sentence a fault. You may be looking at the comma only.",
+   "next": "Cut at the comma. Is one side a dependent clause, which cannot stand alone?"
+  },
+  "mixes-the-two-names": {
+   "means": "You know something is wrong, but the two names may not be settled yet.",
+   "next": "Ask: is there a comma at the seam, where the two parts meet?"
+  },
+  "trusts-a-new-mark": {
+   "means": "You called it mended because something changed.",
+   "next": "Cut at the seam once more."
+  },
+  "misses-the-new-claim": {
+   "means": "You did not see that the sense changed. You may have checked only the marks.",
+   "next": "What did you know before, and what is claimed now?"
+  },
+  "sees-a-new-claim": {
+   "means": "The sense did not change. You may be taking each new word for a new claim.",
+   "next": "Ask whether that link was in the first version already."
+  }
+ },
+ "tasks": {
+  "splice-or-fine": {
+   "title": "Splice or fine?",
+   "about": "This checks that you can tell a comma splice from commas that are right."
+  },
+  "is-it-mended": {
+   "title": "Is it mended?",
+   "about": "This checks whether a repair works and keeps the sense."
+  },
+  "however-is-not-but": {
+   "title": "“However” is not “but”",
+   "materials": "slips of paper and a pencil",
+   "setup": "Write:\n“It rained. We stayed.”\nTake the word “{w}.”",
+   "say": "Put it at the start of the second sentence, then move it around inside. What works:\n{m}\nNow do the same with a conjunction, a joining word:\n{j}\nFinish this: a word that moves about in its own sentence cannot … Then explain why a school paper marks this:\n“It rained, however we stayed.”\nUse your slips and no grammar terms. Tell a partner, or write it as a message to yourself.",
+   "watch": [
+    {
+     "see": "If you wrote that “so” can move, as in “so we stayed.”",
+     "means": "“So” only stands first, where it joins.",
+     "next": "Try it in the middle or at the end."
+    },
+    {
+     "see": "If you notice that books also begin sentences with “but.”",
+     "means": "You are right, and many good writers do so after a period.",
+     "next": "Ask what stands at the seam."
+    },
+    {
+     "see": "If you see “therefore” with no comma after it.",
+     "means": "You found a point where writers differ.",
+     "next": "Check the mark before it, which is what counts."
+    },
+    {
+     "see": "If you explained with a rule only.",
+     "means": "Your answer is true but gives no reason yet.",
+     "next": "Show the moving word on slips of paper."
+    }
+   ],
+   "values": {
+    "We, however, stayed. We stayed, however.": "“We, however, stayed.”\n“We stayed, however.”",
+    "We therefore stayed.": "“We therefore stayed.”",
+    "We then stayed for tea. Some guides do accept a comma before then; many teachers mark it.": "“We then stayed for tea.”\nSome guides do accept a comma before “then.” Many teachers mark it.",
+    "We stayed instead.": "“We stayed instead.”",
+    "but: We, but, stayed fails": "“But” fails here: “We, but, stayed.”",
+    "so: We so stayed fails": "“So” fails here: “We so stayed.”",
+    "and: We and stayed fails": "“And” fails here: “We and stayed.”",
+    "or: We or stayed fails": "“Or” fails here: “We or stayed.”"
+   }
+  },
+  "which-repair-says-it": {
+   "title": "Which repair says it?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write:\n“{l}”",
+   "say": "A comma alone does not say how the two parts belong together. Find at least two stories behind it:\n{p}\nWrite a repair for each:\n{x}\nLet a partner tell you which story they hear, or read them again later yourself. Which repair, with a period or a semicolon, leaves it open? When would you want that?",
+   "watch": [
+    {
+     "see": "If you only put periods.",
+     "means": "You are always right, but you leave the link open.",
+     "next": "Ask what the reader does not learn."
+    },
+    {
+     "see": "If you claimed a reason that nobody knows.",
+     "means": "“Because” is a strong word.",
+     "next": "Ask: how do you know?"
+    },
+    {
+     "see": "If you kept the comma in a story and defend it.",
+     "means": "Some writers do that on purpose with short sentences.",
+     "next": "Ask if a teacher who does not know you would see why."
+    },
+    {
+     "see": "If you joined them with “which.”",
+     "means": "It sometimes works, as in “which made the baby laugh.”",
+     "next": "Check what “which” points to."
+    }
+   ],
+   "values": {
+    "the leaving is the reason; or it only happened at the same time; or it was in spite of something": "The leaving is the reason.\nOr it only happened at the same time.\nOr it was in spite of something.",
+    "one caused the other; or first one, then the other; or two separate changes": "One caused the other.\nOr first one happened, then the other.\nOr they are two separate changes.",
+    "they saw it and kept still; or he smiled because they kept still": "They saw it and kept still.\nOr he smiled because they kept still.",
+    "the bark made it laugh; or both went on at once": "The bark made the baby laugh.\nOr both went on at once.",
+    "Because Ana left, Leo came in. / As Ana left, Leo came in. / Ana left, but Leo came in.": "“Because Ana left, Leo came in.”\n“As Ana left, Leo came in.”\n“Ana left, but Leo came in.”",
+    "The shop closed, so the street changed. / The shop closed; then the street changed. / The shop closed, and the street changed.": "“The shop closed, so the street changed.”\n“The shop closed; then the street changed.”\n“The shop closed, and the street changed.”",
+    "He smiled, but nobody answered. / He smiled because nobody answered.": "“He smiled, but nobody answered.”\n“He smiled because nobody answered.”",
+    "The dog barked, so the baby laughed. / While the dog barked, the baby laughed.": "“The dog barked, so the baby laughed.”\n“While the dog barked, the baby laughed.”"
+   }
+  }
+ },
+ "lines": {
+  "spot": "How would a school paper mark this? Tap one. Then tap the check mark.",
+  "spot.k": "A comma does not stand alone between two whole sentences here.",
+  "spot.c": "Both sides can stand alone, and only a comma stands between them.",
+  "spot.f": "Two whole sentences follow each other with nothing in between.",
+  "spot.w1": "A semicolon stands at the seam, where the two parts meet. “However” only comments.",
+  "spot.w2": "This is one sentence. “However” is put into it, so it has two commas.",
+  "spot.w3": "“But” joins the two parts, with a comma before it.",
+  "spot.w4": "“Although” turns the first part into a dependent clause.",
+  "spot.w5": "The spoken line and the words that say who spoke belong together.",
+  "spot.w6": "A small question may hang on with a comma.",
+  "spot.w7": "Three short sentences in a row may stand with commas.",
+  "spot.w8": "“The longer, the colder” is a fixed pair. Neither half stands alone.",
+  "spot.w9": "“Which was late” is put in. One sentence is left without it.",
+  "spot.w10": "“After” turns the first part into a dependent clause.",
+  "spot.w11": "“Then another” is not a whole sentence.",
+  "spot.w12": "“If” turns the first part into a dependent clause, and “then” only answers it.",
+  "spot.w13": "One subject, Leo, has three verbs.",
+  "spot.w14": "“So” joins the two parts, with a comma before it.",
+  "spot.w15": "A semicolon stands at the seam, where the two parts meet.",
+  "spot.w16": "“However” does not join, and both sides can stand alone.",
+  "spot.w18": "“Therefore” does not join, and both sides can stand alone.",
+  "spot.w19": "“Nevertheless” does not join, and both sides can stand alone.",
+  "spot.w20": "“Instead” does not join, and both sides can stand alone.",
+  "spot.w21": "“Luckily” only comments, and both sides can stand alone.",
+  "spot.w22": "“Afterward” does not join, and both sides can stand alone.",
+  "spot.w23": "“Also” does not join, and both sides can stand alone.",
+  "spot.w24": "“Nevertheless” does not join, and there is no mark at all.",
+  "spot.w25": "“Therefore” does not join, and there is no mark at all.",
+  "judge": "Somebody mended a sentence. Did it work? Tap one. Then tap the check mark.",
+  "judge.y": "The seam, where the two parts meet, is closed in a way school writing accepts. Nothing new is claimed.",
+  "judge.n": "Both sides can still stand alone, and the seam still has too little.",
+  "judge.s": "The marks are right now, but the new word adds a claim or turns the sense round."
+ }
+}

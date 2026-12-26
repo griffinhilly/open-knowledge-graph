@@ -1,0 +1,1477 @@
+{
+ "topic": "systematic-listing",
+ "learner": "self",
+ "understand": {
+  "system": "a system is a rule that says what comes next; with it you can say why nothing is missing",
+  "hold": "hold one choice still and run through all the others, then move it one step: like the wheels of a mileage counter",
+  "once": "a list is good when it has every case and each case once; the headings must not overlap",
+  "order": "before you list, settle two things: does the order matter, and may a thing come twice?",
+  "stop": "when the order does not matter, only go forward: AB, AC, AD, BC, BD, CD; never back to BA",
+  "proof": "a full list proves something about all cases: check each one"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "lists all cases of a small problem and says how many there are"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds the case that a list leaves out by following its system"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "judges a plan for a list: complete, with gaps, or with the same case twice"
+  },
+  "prove": {
+   "claim": "transfer",
+   "does": "makes a full list with paper and argues that nothing is missing"
+  }
+ },
+ "errors": {
+  "leaves-one-out": {
+   "looks": "the number is a little too small",
+   "suggests": "may have listed without a system, or stopped early",
+   "next": "hold the first choice still, run through the rest, then move on"
+  },
+  "counts-the-order": {
+   "looks": "counts AB and BA as two",
+   "suggests": "the order did not matter here",
+   "next": "ask: is it the same pair? then write only the one that goes forward"
+  },
+  "forgets-the-order": {
+   "looks": "counts AB and BA as one",
+   "suggests": "here the order made a new case",
+   "next": "say both aloud: do they mean the same?"
+  },
+  "lets-one-come-twice": {
+   "looks": "uses the same thing twice",
+   "suggests": "the question did not allow that",
+   "next": "read the condition once more, then strike those cases"
+  },
+  "forbids-repeats": {
+   "looks": "leaves out cases with a repeat",
+   "suggests": "the question allowed them",
+   "next": "look for 11, 22 and so on"
+  },
+  "adds-instead": {
+   "looks": "adds the numbers of choices",
+   "suggests": "each first choice goes with every second one",
+   "next": "draw a tree: how many branches at each end?"
+  },
+  "takes-one-from-the-list": {
+   "looks": "chooses a case that is there already",
+   "suggests": "may have looked at the options and not at the list",
+   "next": "put a finger on each case in the list"
+  },
+  "breaks-the-rule": {
+   "looks": "chooses a case that does not belong",
+   "suggests": "the condition slipped away",
+   "next": "test the case against each part of the condition"
+  },
+  "trusts-a-plan-with-gaps": {
+   "looks": "calls a plan complete that leaves cases out",
+   "suggests": "may have tried only the first cases",
+   "next": "invent an odd case and look where the plan would write it"
+  },
+  "misses-the-double": {
+   "looks": "does not see that a case comes twice",
+   "suggests": "the headings overlap",
+   "next": "look for a case that fits two headings"
+  },
+  "doubts-a-good-plan": {
+   "looks": "finds fault with a complete plan",
+   "suggests": "it may not be the plan you would use",
+   "next": "carry it out: is any case missing or double?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-cases",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "many",
+    "items": [
+     {
+      "id": "i1",
+      "a": "3",
+      "no": {
+       "4": "breaks-the-rule",
+       "6": "counts-the-order"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "3",
+      "no": {
+       "1": "forgets-the-order",
+       "2": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "12",
+      "no": {
+       "11": "leaves-one-out",
+       "24": "counts-the-order"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "16",
+      "no": {
+       "15": "leaves-one-out",
+       "20": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "6",
+      "no": {
+       "3": "forgets-the-order",
+       "5": "adds-instead"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "4",
+      "no": {
+       "5": "counts-the-order",
+       "15": "counts-the-order"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "5",
+      "no": {
+       "4": "leaves-one-out",
+       "9": "counts-the-order"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "9",
+      "no": {
+       "6": "forbids-repeats",
+       "8": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "3",
+      "no": {
+       "4": "breaks-the-rule",
+       "5": "counts-the-order"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "3",
+      "no": {
+       "2": "leaves-one-out",
+       "5": "counts-the-order"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "7",
+      "no": {
+       "3": "forgets-the-order",
+       "6": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "9",
+      "no": {
+       "4": "forgets-the-order",
+       "10": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "5",
+      "no": {
+       "6": "counts-the-order",
+       "21": "counts-the-order"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "12",
+      "no": {
+       "7": "adds-instead",
+       "11": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "6",
+      "no": {
+       "7": "counts-the-order",
+       "8": "counts-the-order"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "6",
+      "no": {
+       "3": "forgets-the-order",
+       "5": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "4",
+      "no": {
+       "3": "leaves-one-out",
+       "6": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "9",
+      "no": {
+       "8": "leaves-one-out",
+       "12": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "21",
+      "no": {
+       "28": "lets-one-come-twice",
+       "42": "counts-the-order"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "10",
+      "no": {
+       "11": "counts-the-order",
+       "12": "counts-the-order"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "9",
+      "no": {
+       "7": "leaves-one-out",
+       "8": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "15",
+      "no": {
+       "14": "leaves-one-out",
+       "21": "lets-one-come-twice"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "6",
+      "no": {
+       "5": "adds-instead",
+       "12": "counts-the-order"
+      }
+     },
+     {
+      "id": "i25",
+      "a": "12",
+      "no": {
+       "13": "counts-the-order",
+       "14": "counts-the-order"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "4",
+      "no": {
+       "2": "forbids-repeats",
+       "3": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "4",
+      "no": {
+       "5": "counts-the-order",
+       "6": "counts-the-order"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "7",
+      "no": {
+       "6": "leaves-one-out",
+       "28": "counts-the-order"
+      }
+     },
+     {
+      "id": "i30",
+      "a": "3",
+      "no": {
+       "4": "breaks-the-rule",
+       "6": "counts-the-order"
+      }
+     },
+     {
+      "id": "i32",
+      "a": "6",
+      "no": {
+       "7": "counts-the-order",
+       "8": "counts-the-order"
+      }
+     },
+     {
+      "id": "i34",
+      "a": "10",
+      "no": {
+       "9": "leaves-one-out",
+       "20": "counts-the-order"
+      }
+     },
+     {
+      "id": "i35",
+      "a": "6",
+      "no": {
+       "4": "leaves-one-out",
+       "5": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i36",
+      "a": "12",
+      "no": {
+       "6": "forgets-the-order",
+       "16": "lets-one-come-twice"
+      }
+     },
+     {
+      "id": "i37",
+      "a": "20",
+      "no": {
+       "9": "adds-instead",
+       "10": "forgets-the-order"
+      }
+     },
+     {
+      "id": "i38",
+      "a": "4",
+      "no": {
+       "5": "breaks-the-rule",
+       "8": "counts-the-order"
+      }
+     },
+     {
+      "id": "i39",
+      "a": "3",
+      "no": {
+       "4": "breaks-the-rule",
+       "6": "counts-the-order"
+      }
+     },
+     {
+      "id": "i40",
+      "a": "25",
+      "no": {
+       "20": "forbids-repeats",
+       "30": "counts-the-order"
+      }
+     },
+     {
+      "id": "i41",
+      "a": "4",
+      "no": {
+       "5": "breaks-the-rule",
+       "8": "counts-the-order"
+      }
+     },
+     {
+      "id": "i42",
+      "a": "5",
+      "no": {
+       "3": "leaves-one-out",
+       "4": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i44",
+      "a": "7",
+      "no": {
+       "8": "counts-the-order",
+       "9": "counts-the-order"
+      }
+     },
+     {
+      "id": "i47",
+      "a": "10",
+      "no": {
+       "9": "leaves-one-out",
+       "20": "counts-the-order"
+      }
+     },
+     {
+      "id": "i48",
+      "a": "24",
+      "no": {
+       "9": "adds-instead",
+       "23": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i50",
+      "a": "16",
+      "no": {
+       "8": "adds-instead",
+       "12": "forbids-repeats"
+      }
+     },
+     {
+      "id": "i54",
+      "a": "3",
+      "no": {
+       "4": "counts-the-order",
+       "10": "counts-the-order"
+      }
+     },
+     {
+      "id": "i56",
+      "a": "3",
+      "no": {
+       "4": "counts-the-order",
+       "5": "counts-the-order"
+      }
+     },
+     {
+      "id": "i57",
+      "a": "6",
+      "no": {
+       "5": "leaves-one-out",
+       "10": "lets-one-come-twice"
+      }
+     },
+     {
+      "id": "i58",
+      "a": "4",
+      "no": {
+       "2": "leaves-one-out",
+       "3": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i59",
+      "a": "6",
+      "no": {
+       "3": "forgets-the-order",
+       "5": "adds-instead"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-gap",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "12, 13, 14, 21, 23, 24, 31, 32, 34, 42, 43",
+      "a": "41",
+      "no": {
+       "32": "takes-one-from-the-list",
+       "44": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "13, 15, 17, 35, 37, 51, 53, 57, 71, 73, 75",
+      "a": "31",
+      "no": {
+       "55": "breaks-the-rule",
+       "73": "takes-one-from-the-list"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "24, 26, 28, 42, 48, 62, 64, 68, 82, 84, 86",
+      "a": "46",
+      "no": {
+       "22": "breaks-the-rule",
+       "86": "takes-one-from-the-list"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "12, 15, 19, 21, 25, 51, 52, 59, 91, 92, 95",
+      "a": "29",
+      "no": {
+       "15": "takes-one-from-the-list",
+       "55": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "123, 132, 213, 231, 321",
+      "a": "312",
+      "no": {
+       "123": "takes-one-from-the-list",
+       "233": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "246, 264, 462, 624, 642",
+      "a": "426",
+      "no": {
+       "224": "breaks-the-rule",
+       "264": "takes-one-from-the-list"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "579, 597, 759, 795, 957",
+      "a": "975",
+      "no": {
+       "579": "takes-one-from-the-list",
+       "959": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "148, 184, 418, 481, 814",
+      "a": "841",
+      "no": {
+       "114": "breaks-the-rule",
+       "481": "takes-one-from-the-list"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "AB, AC, AD, BD, CD",
+      "a": "BC",
+      "no": {
+       "AD": "takes-one-from-the-list",
+       "AA": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "AB, AC, AE, BC, BD, BE, CD, CE, DE",
+      "a": "AD",
+      "no": {
+       "AC": "takes-one-from-the-list",
+       "DD": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "PQ, PR, PT, QR, QS, QT, RS, RT, ST",
+      "a": "PS",
+      "no": {
+       "RS": "takes-one-from-the-list",
+       "SS": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "ABC, ABD, ABE, ACD, ACE, BCD, BCE, BDE, CDE",
+      "a": "ADE",
+      "no": {
+       "CDE": "takes-one-from-the-list",
+       "ABB": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "KLM, KLN, KLO, KMN, KMO, KNO, LMN, LMO, MNO",
+      "a": "LNO",
+      "no": {
+       "KLO": "takes-one-from-the-list",
+       "KLL": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "15, 24, 33, 42, 60",
+      "a": "51",
+      "no": {
+       "33": "takes-one-from-the-list",
+       "34": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "16, 25, 34, 43, 61, 70",
+      "a": "52",
+      "no": {
+       "26": "breaks-the-rule",
+       "34": "takes-one-from-the-list"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "17, 26, 35, 44, 53, 62, 71",
+      "a": "80",
+      "no": {
+       "44": "takes-one-from-the-list",
+       "81": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "18, 36, 45, 54, 63, 72, 81, 90",
+      "a": "27",
+      "no": {
+       "54": "takes-one-from-the-list",
+       "55": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "1+1+5, 1+2+4, 2+2+3",
+      "a": "1+3+3",
+      "no": {
+       "2+2+3": "takes-one-from-the-list",
+       "1+3+4": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1+1+6, 1+2+5, 1+3+4, 2+2+4",
+      "a": "2+3+3",
+      "no": {
+       "2+2+4": "takes-one-from-the-list",
+       "1+3+5": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1+1+7, 1+2+6, 1+3+5, 2+2+5, 2+3+4, 3+3+3",
+      "a": "1+4+4",
+      "no": {
+       "3+3+3": "takes-one-from-the-list",
+       "1+3+6": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1+1+8, 1+2+7, 1+3+6, 2+2+6, 2+3+5, 2+4+4, 3+3+4",
+      "a": "1+4+5",
+      "no": {
+       "1+2+7": "takes-one-from-the-list",
+       "2+2+7": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1, 2, 3, 4, 6, 8, 12",
+      "a": "24",
+      "no": {
+       "2": "takes-one-from-the-list",
+       "13": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1, 2, 3, 4, 6, 9, 12, 36",
+      "a": "18",
+      "no": {
+       "4": "takes-one-from-the-list",
+       "23": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1, 4, 5, 8, 10, 20, 40",
+      "a": "2",
+      "no": {
+       "8": "takes-one-from-the-list",
+       "15": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1, 2, 4, 6, 8, 12, 16, 24, 48",
+      "a": "3",
+      "no": {
+       "16": "takes-one-from-the-list",
+       "35": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "23, 29, 31, 37, 43, 47",
+      "a": "41",
+      "no": {
+       "39": "breaks-the-rule",
+       "43": "takes-one-from-the-list"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "53, 59, 61, 67, 73, 79",
+      "a": "71",
+      "no": {
+       "53": "takes-one-from-the-list",
+       "63": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "11, 13, 17, 19, 29, 31, 37",
+      "a": "23",
+      "no": {
+       "11": "takes-one-from-the-list",
+       "39": "breaks-the-rule"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "12, 36, 48, 60",
+      "a": "24",
+      "no": {
+       "45": "breaks-the-rule",
+       "60": "takes-one-from-the-list"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "10, 20, 30, 40, 50",
+      "a": "60",
+      "no": {
+       "48": "breaks-the-rule",
+       "50": "takes-one-from-the-list"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-plan-work",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "groups": {
+     "ok": "every case, each one once",
+     "gap": "some cases are missing",
+     "two": "some cases come twice"
+    },
+    "items": [
+     {
+      "t": "All two-digit numbers from the digits 1 to 4. Plan: first digit 1 with every second digit, then first digit 2, 3 and 4 in the same way.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "All two-digit numbers from the digits 1 to 4. Plan: last digit 1 with every first digit, then last digit 2, 3 and 4 in the same way.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "All two-digit numbers from the digits 1 to 4. Plan: for each first digit write the second digits that are larger, then those that are smaller.",
+      "g": "gap",
+      "e": {
+       "ok": "trusts-a-plan-with-gaps",
+       "two": "wrong-group"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "All two-digit numbers from the digits 1 to 4. Plan: first those with a 1 in front, then those with a 1 at the end, then those with no 1.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "All pairs from A, B, C, D; the order does not count. Plan: A with each later letter, B with each later letter, C with D.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "All pairs from A, B, C, D; the order does not count. Plan: each letter with each of the other three.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "All pairs from A, B, C, D; the order does not count. Plan: neighbors in the alphabet, then A with D.",
+      "g": "gap",
+      "e": {
+       "ok": "trusts-a-plan-with-gaps",
+       "two": "wrong-group"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "All pairs from A, B, C, D; the order does not count. Plan: all pairs with A, then all with B but without A, then what is left.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "All pairs from A, B, C, D; the order does not count. Plan: all pairs with A, then all pairs with B, then CD.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The whole numbers from 1 to 100. Plan: first the even ones, then the odd ones.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The whole numbers from 1 to 100. Plan: those that 2 divides, then those that 3 divides, then the rest.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The whole numbers from 1 to 100. Plan: the prime numbers, then the numbers that a smaller number above 1 divides.",
+      "g": "gap",
+      "e": {
+       "ok": "trusts-a-plan-with-gaps",
+       "two": "wrong-group"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The whole numbers from 1 to 100. Plan: sort by the last digit, 0 to 9.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The whole numbers from 1 to 100. Plan: those with one digit, then those with two digits.",
+      "g": "gap",
+      "e": {
+       "ok": "trusts-a-plan-with-gaps",
+       "two": "wrong-group"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The whole numbers from 1 to 100. Plan: 1 to 10, then 10 to 20, then 20 to 30, and so on up to 100.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "All two-digit numbers with digit sum 9. Plan: first digit 1 to 9; the second digit is what is missing to 9.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "All two-digit numbers with digit sum 9. Plan: 18, 27, 36, 45, and each of them turned round.",
+      "g": "gap",
+      "e": {
+       "ok": "trusts-a-plan-with-gaps",
+       "two": "wrong-group"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "All two-digit numbers with digit sum 8. Plan: 17, 26, 35, 44, 80, and the first four of them turned round.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "All orders of A, B, C. Plan: choose who is first; then the other two both ways.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "All orders of A, B, C. Plan: start with ABC and move the first letter to the end, again and again, until ABC comes back.",
+      "g": "gap",
+      "e": {
+       "ok": "trusts-a-plan-with-gaps",
+       "two": "wrong-group"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "All orders of A, B, C. Plan: those with A before B, then those with B before A.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "All orders of A, B, C. Plan: those that start with A, those that end with B, then the rest.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "All ways to choose toppings from a, b, c; none is allowed too. Plan: no topping, one topping, two toppings, all three.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "All ways to choose toppings from a, b, c; none is allowed too. Plan: one topping, two toppings, all three.",
+      "g": "gap",
+      "e": {
+       "ok": "trusts-a-plan-with-gaps",
+       "two": "wrong-group"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "All ways to choose toppings from a, b, c; none is allowed too. Plan: say yes or no to a, then to b, then to c.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "All ways to choose toppings from a, b, c; none is allowed too. Plan: all that have a, all that have b, all that have c, then none.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Ways to pay 25¢ with dimes, nickels and pennies. Plan: 2, 1, 0 dimes; for each, all possible numbers of nickels from most to none; pennies fill up.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Ways to pay 25¢ with dimes, nickels and pennies. Plan: ways with dimes, ways with nickels, ways with only pennies.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Ways to pay 25¢ with dimes, nickels and pennies. Plan: 2, 1, 0 dimes; for each, as many nickels as fit; pennies fill up.",
+      "g": "gap",
+      "e": {
+       "ok": "trusts-a-plan-with-gaps",
+       "two": "wrong-group"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Rectangles of 24 squares with whole sides; a turned one is the same. Plan: short side 1, 2, 3, 4; look whether it divides 24.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Rectangles of 24 squares with whole sides; a turned one is the same. Plan: try each side from 1 to 24.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Rectangles of 24 squares with whole sides; a turned one is the same. Plan: use only even short sides.",
+      "g": "gap",
+      "e": {
+       "ok": "trusts-a-plan-with-gaps",
+       "two": "wrong-group"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "All throws with a red and a blue die. Plan: red 1 with blue 1 to 6, then red 2 with blue 1 to 6, and so on.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "All throws with a red and a blue die. Plan: red smaller than blue, then red larger than blue.",
+      "g": "gap",
+      "e": {
+       "ok": "trusts-a-plan-with-gaps",
+       "two": "wrong-group"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "All throws with a red and a blue die. Plan: sort by the total, 2 to 12.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "All throws with a red and a blue die. Plan: throws with a red 6, throws with a blue 6, throws without a 6.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r36"
+     },
+     {
+      "t": "All two-digit numbers. Plan: tens digit smaller than ones digit, tens digit larger, both the same.",
+      "g": "ok",
+      "e": {
+       "gap": "doubts-a-good-plan",
+       "two": "doubts-a-good-plan"
+      },
+      "w": "r37"
+     },
+     {
+      "t": "All two-digit numbers. Plan: those with at least one 5, then those with no 5 and an even last digit.",
+      "g": "gap",
+      "e": {
+       "ok": "trusts-a-plan-with-gaps",
+       "two": "wrong-group"
+      },
+      "w": "r38"
+     },
+     {
+      "t": "All two-digit numbers. Plan: numbers below 50, numbers from 50 up, and the number 50.",
+      "g": "two",
+      "e": {
+       "ok": "misses-the-double",
+       "gap": "wrong-group"
+      },
+      "w": "r39"
+     }
+    ]
+   }
+  },
+  {
+   "id": "prove-that-your-list-is-full",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "flags with three stripes, colors red, white and blue; a color may come twice, but never next to itself",
+      "n": "12",
+      "h": "hold the top stripe still: under red come white or blue",
+      "x": "the same with four stripes: 24"
+     },
+     {
+      "p": "shortest ways on squared paper from one corner to the far corner of a block of 2 by 2 squares, only right (R) and up (U)",
+      "n": "6",
+      "h": "write each way as four letters with two R and two U, in alphabetical order",
+      "x": "a block of 3 by 2 squares: 10"
+     },
+     {
+      "p": "all ways to write 4 as a sum of whole numbers above 0; the order does not count; 4 alone counts too",
+      "n": "5",
+      "h": "sort by the largest number: 4, 3, 2, 1",
+      "x": "the same with 5: 7"
+     },
+     {
+      "p": "four friends A, B, C, D in a row for a photo; A and B want to stand side by side",
+      "n": "12",
+      "h": "hold the place of the pair still: places 1 and 2, 2 and 3, 3 and 4; then turn the pair, then the others",
+      "x": "A and B want to stand apart: the other 12 of the 24 rows"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "find them all: {p}",
+   "ask": "first write down two rules: does the order count, and may a thing come twice? | say your system in one sentence before the first case | list all cases | count: there should be {n} | if you are stuck: {h} | now the main part: write two or three sentences that would convince a doubter that no case is missing and none comes twice | go one step further: {x} | a partner, if you have one, tries to break the argument; alone, read it the next day as the doubter",
+   "watch": [
+    {
+     "see": "the number is right but the argument says only: I could not find more",
+     "means": "that shows effort, not completeness",
+     "next": "say what your system does next at each point, and why it has to stop"
+    },
+    {
+     "see": "there are too few",
+     "means": "the system jumped somewhere",
+     "next": "write the cases in columns, one column for each value of the first choice; compare the columns"
+    },
+    {
+     "see": "there are too many",
+     "means": "a case may have come twice, or one breaks the condition",
+     "next": "put the list in alphabetical order; twins then stand side by side"
+    },
+    {
+     "see": "you used another system than the hint",
+     "means": "that is fine if it covers all cases once",
+     "next": "compare: which one is easier to defend?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ask-only-what-you-need",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a row of three lamps, each of them off, green or red",
+      "c": "Nobody can show all the patterns in 60 seconds at 2 seconds a pattern.",
+      "r": "3 × 3 × 3 = 27 patterns, 54 seconds: the claim is wrong"
+     },
+     {
+      "p": "numbers with two digits from 1, 2 and 3, repeats allowed",
+      "c": "none of them can be divided by 7",
+      "r": "the list 11, 12, 13, 21, 22, 23, 31, 32, 33 holds 21 = 3 × 7: the claim is wrong"
+     },
+     {
+      "p": "all even numbers from 4 to 20",
+      "c": "each is the sum of two prime numbers",
+      "r": "true for these nine: 4=2+2, 6=3+3, 8=3+5, 10=3+7, 12=5+7, 14=3+11, 16=3+13, 18=5+13, 20=3+17; it says nothing about larger numbers"
+     },
+     {
+      "p": "throws with two dice",
+      "c": "a total of 7 is no more common than a total of 8",
+      "r": "7 comes in 6 of the 36 throws, 8 in 5: the claim is wrong"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody claims, about {p}: {c}",
+   "ask": "guess first: true or false? | make the full list, or enough of a system to be sure | check every case against the claim | result: {r} | write the proof in three lines: these are all the cases, because ...; I checked each; so ... | how many cases does it take to break a claim about all? how many to prove it?",
+   "watch": [
+    {
+     "see": "stops at the first case that fits the claim",
+     "means": "one fitting case proves nothing about all",
+     "next": "go on to the end of the list"
+    },
+    {
+     "see": "stops at the first case that breaks the claim",
+     "means": "that is enough: one counterexample settles it",
+     "next": "write that case down as the whole proof"
+    },
+    {
+     "see": "finds the list boring",
+     "means": "proof by checking all cases is dull and safe",
+     "next": "look for a shortcut that covers many cases at once"
+    },
+    {
+     "see": "says it must hold for larger numbers too",
+     "means": "the list ends where it ends",
+     "next": "write the limits into the claim"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "counting without a list": "the multiplication rule appears only as a check; a game with fresh large numbers needs shared text for the engine game counting (perm, comb), which is not there yet",
+  "a game that draws fresh cases": "missing in the engine: draws a kind (pairs, digits, coins, sums, rectangles), shows the condition, asks for the number, types the answer; the lists here were made and counted by a program",
+  "factorials": "later topic"
+ },
+ "sources": [
+  "https://link.springer.com/10.1007/s10649-015-9664-5 (summary only)",
+  "https://www.math.utoronto.ca/barbeau/outfits.pdf (summary only)",
+  "https://openstax.org/books/contemporary-mathematics/pages/1-1-basic-set-concepts"
+ ],
+ "lines": {
+  "many.i1": "Rectangles with an area of 12 squares and whole-number sides. A turned rectangle is the same one. How many?",
+  "many.i1.why": "1 by 12, 2 by 6, 3 by 4; try 1, 2, 3 and so on for the short side, and stop when it would be the long one",
+  "many.i2": "Two-digit numbers whose digits add up to 3. How many?",
+  "many.i2.why": "the list: 12, 21, 30; 03 has only one digit",
+  "many.i3": "4 shirts and 3 pairs of pants. One of each makes an outfit. How many outfits?",
+  "many.i3.why": "each shirt goes with every pair of pants: 4 × 3 = 12",
+  "many.i4": "Two-digit numbers made from the digits 0, 2, 4, 6, 8. The digits must differ, and no number starts with 0. How many?",
+  "many.i4.why": "the list: 20, 24, 26, 28, 40, 42, 46, 48, 60, 62, 64, 68, 80, 82, 84, 86",
+  "many.i5": "Two-digit numbers made from the digits 2, 5, 9. The two digits must differ. How many?",
+  "many.i5.why": "3 choices for the first digit, then 2 are left for the second: 3 × 2 = 6",
+  "many.i6": "Ways to write 7 as a sum of three whole numbers above 0. The order does not count. How many?",
+  "many.i6.why": "1 + 1 + 5, 1 + 2 + 4, 1 + 3 + 3, 2 + 2 + 3; each number is at least as large as the one before",
+  "many.i7": "Ways to write 10 as a sum of two whole numbers above 0. 1 + 9 and 9 + 1 count as one way. How many?",
+  "many.i7.why": "1 + 9, 2 + 8, 3 + 7, 4 + 6, 5 + 5; stop when the first number would pass the second",
+  "many.i8": "Two-digit numbers made from the digits 1, 2, 3. A digit may come twice. How many?",
+  "many.i8.why": "3 choices for the first digit, and with each of them 3 for the second: 3 × 3 = 9",
+  "many.i9": "Rectangles with an area of 16 squares and whole-number sides. A turned rectangle is the same one. How many?",
+  "many.i9.why": "1 by 16, 2 by 8, 4 by 4; try 1, 2, 3 and so on for the short side, and stop when it would be the long one",
+  "many.i10": "Ways to write 6 as a sum of two whole numbers above 0. 1 + 5 and 5 + 1 count as one way. How many?",
+  "many.i10.why": "1 + 5, 2 + 4, 3 + 3; stop when the first number would pass the second",
+  "many.i11": "Two-digit numbers whose digits add up to 7. How many?",
+  "many.i11.why": "the list: 16, 25, 34, 43, 52, 61, 70; 07 has only one digit",
+  "many.i12": "Two-digit numbers whose digits add up to 9. How many?",
+  "many.i12.why": "the list: 18, 27, 36, 45, 54, 63, 72, 81, 90; 09 has only one digit",
+  "many.i13": "Ways to write 8 as a sum of three whole numbers above 0. The order does not count. How many?",
+  "many.i13.why": "1 + 1 + 6, 1 + 2 + 5, 1 + 3 + 4, 2 + 2 + 4, 2 + 3 + 3; each number is at least as large as the one before",
+  "many.i14": "3 shirts, 2 pairs of pants and 2 hats. One of each makes an outfit. How many outfits?",
+  "many.i14.why": "each shirt goes with every pair of pants, and each of those with every hat: 3 × 2 × 2 = 12",
+  "many.i15": "Ways to pay exactly 26¢ with nickels (5¢) and pennies (1¢). You need not use every kind. Only how many of each kind counts. How many ways?",
+  "many.i15.why": "begin with the most of the largest coin and go down; 5×5¢ + 1×1¢; 4×5¢ + 6×1¢; 3×5¢ + 11×1¢; 2×5¢ + 16×1¢; 1×5¢ + 21×1¢; 26×1¢",
+  "many.i16": "Two-digit numbers whose digits add up to 13. How many?",
+  "many.i16.why": "the list: 49, 58, 67, 76, 85, 94",
+  "many.i17": "Two-digit numbers made from the digits 0, 5, 7. The digits must differ, and no number starts with 0. How many?",
+  "many.i17.why": "the list: 50, 57, 70, 75",
+  "many.i18": "Two-digit numbers made from the digits 0, 1, 2, 3. The digits must differ, and no number starts with 0. How many?",
+  "many.i18.why": "the list: 10, 12, 13, 20, 21, 23, 30, 31, 32",
+  "many.i19": "Ana, Bo, Cam, Dee, Eli, Fay, Gus: every two of them play one game against each other. How many games?",
+  "many.i19.why": "the first has 6 + 5 + 4 + 3 + 2 + 1 = 21: each new person has one partner fewer, because the old pairs are written already",
+  "many.i20": "Ways to pay exactly 50¢ with quarters (25¢), dimes (10¢) and nickels (5¢). You need not use every kind. Only how many of each kind counts. How many ways?",
+  "many.i20.why": "begin with the most of the largest coin and go down; 2×25¢; 1×25¢ + 2×10¢ + 1×5¢; 1×25¢ + 1×10¢ + 3×5¢; 1×25¢ + 5×5¢; 5×10¢; 4×10¢ + 2×5¢; 3×10¢ + 4×5¢; 2×10¢ + 6×5¢; 1×10¢ + 8×5¢; 10×5¢",
+  "many.i21": "Ways to pay exactly 20¢ with dimes (10¢), nickels (5¢) and pennies (1¢). You need not use every kind. Only how many of each kind counts. How many ways?",
+  "many.i21.why": "begin with the most of the largest coin and go down; 2×10¢; 1×10¢ + 2×5¢; 1×10¢ + 1×5¢ + 5×1¢; 1×10¢ + 10×1¢; 4×5¢; 3×5¢ + 5×1¢; 2×5¢ + 10×1¢; 1×5¢ + 15×1¢; 20×1¢",
+  "many.i22": "Ana, Bo, Cam, Dee, Eli, Fay: every two of them play one game against each other. How many games?",
+  "many.i22.why": "the first has 5 + 4 + 3 + 2 + 1 = 15: each new person has one partner fewer, because the old pairs are written already",
+  "many.i23": "3 shirts and 2 pairs of pants. One of each makes an outfit. How many outfits?",
+  "many.i23.why": "each shirt goes with every pair of pants: 3 × 2 = 6",
+  "many.i25": "Ways to pay exactly 25¢ with dimes (10¢), nickels (5¢) and pennies (1¢). You need not use every kind. Only how many of each kind counts. How many ways?",
+  "many.i25.why": "begin with the most of the largest coin and go down; 2×10¢ + 1×5¢; 2×10¢ + 5×1¢; 1×10¢ + 3×5¢; 1×10¢ + 2×5¢ + 5×1¢; 1×10¢ + 1×5¢ + 10×1¢; 1×10¢ + 15×1¢; 5×5¢; 4×5¢ + 5×1¢; 3×5¢ + 10×1¢; 2×5¢ + 15×1¢; 1×5¢ + 20×1¢; 25×1¢",
+  "many.i26": "Two-digit numbers made from the digits 3, 4. A digit may come twice. How many?",
+  "many.i26.why": "2 choices for the first digit, and with each of them 2 for the second: 2 × 2 = 4",
+  "many.i27": "Ways to pay exactly 30¢ with dimes (10¢) and nickels (5¢). You need not use every kind. Only how many of each kind counts. How many ways?",
+  "many.i27.why": "begin with the most of the largest coin and go down; 3×10¢; 2×10¢ + 2×5¢; 1×10¢ + 4×5¢; 6×5¢",
+  "many.i28": "Ways to write 9 as a sum of three whole numbers above 0. The order does not count. How many?",
+  "many.i28.why": "1 + 1 + 7, 1 + 2 + 6, 1 + 3 + 5, 1 + 4 + 4, 2 + 2 + 5, 2 + 3 + 4, 3 + 3 + 3; each number is at least as large as the one before",
+  "many.i30": "Rectangles with an area of 20 squares and whole-number sides. A turned rectangle is the same one. How many?",
+  "many.i30.why": "1 by 20, 2 by 10, 4 by 5; try 1, 2, 3 and so on for the short side, and stop when it would be the long one",
+  "many.i32": "Ways to pay exactly 15¢ with dimes (10¢), nickels (5¢) and pennies (1¢). You need not use every kind. Only how many of each kind counts. How many ways?",
+  "many.i32.why": "begin with the most of the largest coin and go down; 1×10¢ + 1×5¢; 1×10¢ + 5×1¢; 3×5¢; 2×5¢ + 5×1¢; 1×5¢ + 10×1¢; 15×1¢",
+  "many.i34": "5 shirts and 2 pairs of pants. One of each makes an outfit. How many outfits?",
+  "many.i34.why": "each shirt goes with every pair of pants: 5 × 2 = 10",
+  "many.i35": "Ways to pay exactly 35¢ with quarters (25¢), dimes (10¢) and nickels (5¢). You need not use every kind. Only how many of each kind counts. How many ways?",
+  "many.i35.why": "begin with the most of the largest coin and go down; 1×25¢ + 1×10¢; 1×25¢ + 2×5¢; 3×10¢ + 1×5¢; 2×10¢ + 3×5¢; 1×10¢ + 5×5¢; 7×5¢",
+  "many.i36": "Two-digit numbers made from the digits 1, 4, 6, 7. The two digits must differ. How many?",
+  "many.i36.why": "4 choices for the first digit, then 3 are left for the second: 4 × 3 = 12",
+  "many.i37": "Two-digit numbers made from the digits 1, 3, 5, 7, 9. The two digits must differ. How many?",
+  "many.i37.why": "5 choices for the first digit, then 4 are left for the second: 5 × 4 = 20",
+  "many.i38": "Ways to write 9 as a sum of two whole numbers above 0. 1 + 8 and 8 + 1 count as one way. How many?",
+  "many.i38.why": "1 + 8, 2 + 7, 3 + 6, 4 + 5; stop when the first number would pass the second",
+  "many.i39": "Ways to write 7 as a sum of two whole numbers above 0. 1 + 6 and 6 + 1 count as one way. How many?",
+  "many.i39.why": "1 + 6, 2 + 5, 3 + 4; stop when the first number would pass the second",
+  "many.i40": "Two-digit numbers made from the digits 1, 3, 5, 7, 9. A digit may come twice. How many?",
+  "many.i40.why": "5 choices for the first digit, and with each of them 5 for the second: 5 × 5 = 25",
+  "many.i41": "Rectangles with an area of 24 squares and whole-number sides. A turned rectangle is the same one. How many?",
+  "many.i41.why": "1 by 24, 2 by 12, 3 by 8, 4 by 6; try 1, 2, 3 and so on for the short side, and stop when it would be the long one",
+  "many.i42": "Ways to pay exactly 45¢ with dimes (10¢) and nickels (5¢). You need not use every kind. Only how many of each kind counts. How many ways?",
+  "many.i42.why": "begin with the most of the largest coin and go down; 4×10¢ + 1×5¢; 3×10¢ + 3×5¢; 2×10¢ + 5×5¢; 1×10¢ + 7×5¢; 9×5¢",
+  "many.i44": "Ways to pay exactly 40¢ with quarters (25¢), dimes (10¢) and nickels (5¢). You need not use every kind. Only how many of each kind counts. How many ways?",
+  "many.i44.why": "begin with the most of the largest coin and go down; 1×25¢ + 1×10¢ + 1×5¢; 1×25¢ + 3×5¢; 4×10¢; 3×10¢ + 2×5¢; 2×10¢ + 4×5¢; 1×10¢ + 6×5¢; 8×5¢",
+  "many.i47": "Ana, Bo, Cam, Dee, Eli: every two of them play one game against each other. How many games?",
+  "many.i47.why": "the first has 4 + 3 + 2 + 1 = 10: each new person has one partner fewer, because the old pairs are written already",
+  "many.i48": "4 shirts, 2 pairs of pants and 3 hats. One of each makes an outfit. How many outfits?",
+  "many.i48.why": "each shirt goes with every pair of pants, and each of those with every hat: 4 × 2 × 3 = 24",
+  "many.i50": "Two-digit numbers made from the digits 1, 4, 6, 7. A digit may come twice. How many?",
+  "many.i50.why": "4 choices for the first digit, and with each of them 4 for the second: 4 × 4 = 16",
+  "many.i54": "Ways to write 6 as a sum of three whole numbers above 0. The order does not count. How many?",
+  "many.i54.why": "1 + 1 + 4, 1 + 2 + 3, 2 + 2 + 2; each number is at least as large as the one before",
+  "many.i56": "Ways to pay exactly 12¢ with nickels (5¢) and pennies (1¢). You need not use every kind. Only how many of each kind counts. How many ways?",
+  "many.i56.why": "begin with the most of the largest coin and go down; 2×5¢ + 2×1¢; 1×5¢ + 7×1¢; 12×1¢",
+  "many.i57": "Ana, Bo, Cam, Dee: every two of them play one game against each other. How many games?",
+  "many.i57.why": "the first has 3 + 2 + 1 = 6: each new person has one partner fewer, because the old pairs are written already",
+  "many.i58": "Ways to pay exactly 10¢ with dimes (10¢), nickels (5¢) and pennies (1¢). You need not use every kind. Only how many of each kind counts. How many ways?",
+  "many.i58.why": "begin with the most of the largest coin and go down; 1×10¢; 2×5¢; 1×5¢ + 5×1¢; 10×1¢",
+  "many.i59": "Two-digit numbers made from the digits 1, 2, 3. The two digits must differ. How many?",
+  "many.i59.why": "3 choices for the first digit, then 2 are left for the second: 3 × 2 = 6",
+  "gap.i1": "All two-digit numbers with two different digits from 1, 2, 3, 4. Which case is missing?",
+  "gap.i1.why": "follow the order of the list: before the gap 34, after it 42; 41 belongs there, 44 breaks the condition",
+  "gap.i2": "All two-digit numbers with two different digits from 1, 3, 5, 7. Which case is missing?",
+  "gap.i2.why": "follow the order of the list: before the gap 17, after it 35; 31 belongs there, 55 breaks the condition",
+  "gap.i3": "All two-digit numbers with two different digits from 2, 4, 6, 8. Which case is missing?",
+  "gap.i3.why": "follow the order of the list: before the gap 42, after it 48; 46 belongs there, 22 breaks the condition",
+  "gap.i4": "All two-digit numbers with two different digits from 1, 2, 5, 9. Which case is missing?",
+  "gap.i4.why": "follow the order of the list: before the gap 25, after it 51; 29 belongs there, 55 breaks the condition",
+  "gap.i6": "All three-digit numbers that use 1, 2, 3 once each. Which case is missing?",
+  "gap.i6.why": "follow the order of the list: before the gap 231, after it 321; 312 belongs there, 233 breaks the condition",
+  "gap.i7": "All three-digit numbers that use 2, 4, 6 once each. Which case is missing?",
+  "gap.i7.why": "follow the order of the list: before the gap 264, after it 462; 426 belongs there, 224 breaks the condition",
+  "gap.i8": "All three-digit numbers that use 5, 7, 9 once each. Which case is missing?",
+  "gap.i8.why": "follow the order of the list: before the gap 957, and then the list stops too early; 975 belongs there, 959 breaks the condition",
+  "gap.i9": "All three-digit numbers that use 1, 4, 8 once each. Which case is missing?",
+  "gap.i9.why": "follow the order of the list: before the gap 814, and then the list stops too early; 841 belongs there, 114 breaks the condition",
+  "gap.i10": "All pairs of two different letters from A, B, C, D. AB and BA would count as one. Which case is missing?",
+  "gap.i10.why": "follow the order of the list: before the gap AD, after it BD; BC belongs there, AA breaks the condition",
+  "gap.i11": "All pairs of two different letters from A, B, C, D, E. AB and BA would count as one. Which case is missing?",
+  "gap.i11.why": "follow the order of the list: before the gap AC, after it AE; AD belongs there, DD breaks the condition",
+  "gap.i12": "All pairs of two different letters from P, Q, R, S, T. PQ and QP would count as one. Which case is missing?",
+  "gap.i12.why": "follow the order of the list: before the gap PR, after it PT; PS belongs there, SS breaks the condition",
+  "gap.i13": "All groups of three different letters from A, B, C, D, E. The order does not count. Which case is missing?",
+  "gap.i13.why": "follow the order of the list: before the gap ACE, after it BCD; ADE belongs there, ABB breaks the condition",
+  "gap.i14": "All groups of three different letters from K, L, M, N, O. The order does not count. Which case is missing?",
+  "gap.i14.why": "follow the order of the list: before the gap LMO, after it MNO; LNO belongs there, KLL breaks the condition",
+  "gap.i15": "All two-digit numbers whose digits add up to 6. Which case is missing?",
+  "gap.i15.why": "follow the order of the list: before the gap 42, after it 60; 51 belongs there, 34 breaks the condition",
+  "gap.i16": "All two-digit numbers whose digits add up to 7. Which case is missing?",
+  "gap.i16.why": "follow the order of the list: before the gap 43, after it 61; 52 belongs there, 26 breaks the condition",
+  "gap.i17": "All two-digit numbers whose digits add up to 8. Which case is missing?",
+  "gap.i17.why": "follow the order of the list: before the gap 71, and then the list stops too early; 80 belongs there, 81 breaks the condition",
+  "gap.i18": "All two-digit numbers whose digits add up to 9. Which case is missing?",
+  "gap.i18.why": "follow the order of the list: before the gap 18, after it 36; 27 belongs there, 55 breaks the condition",
+  "gap.i20": "All ways to write 7 as a sum of three whole numbers above 0. The order does not count. Which case is missing?",
+  "gap.i20.why": "follow the order of the list: before the gap 1+2+4, after it 2+2+3; 1+3+3 belongs there, 1+3+4 breaks the condition",
+  "gap.i21": "All ways to write 8 as a sum of three whole numbers above 0. The order does not count. Which case is missing?",
+  "gap.i21.why": "follow the order of the list: before the gap 2+2+4, and then the list stops too early; 2+3+3 belongs there, 1+3+5 breaks the condition",
+  "gap.i22": "All ways to write 9 as a sum of three whole numbers above 0. The order does not count. Which case is missing?",
+  "gap.i22.why": "follow the order of the list: before the gap 1+3+5, after it 2+2+5; 1+4+4 belongs there, 1+3+6 breaks the condition",
+  "gap.i23": "All ways to write 10 as a sum of three whole numbers above 0. The order does not count. Which case is missing?",
+  "gap.i23.why": "follow the order of the list: before the gap 1+3+6, after it 2+2+6; 1+4+5 belongs there, 2+2+7 breaks the condition",
+  "gap.i24": "All whole numbers that divide 24 with no remainder. Which case is missing?",
+  "gap.i24.why": "follow the order of the list: before the gap 12, and then the list stops too early; 24 belongs there, 13 breaks the condition",
+  "gap.i25": "All whole numbers that divide 36 with no remainder. Which case is missing?",
+  "gap.i25.why": "follow the order of the list: before the gap 12, after it 36; 18 belongs there, 23 breaks the condition",
+  "gap.i26": "All whole numbers that divide 40 with no remainder. Which case is missing?",
+  "gap.i26.why": "follow the order of the list: before the gap 1, after it 4; 2 belongs there, 15 breaks the condition",
+  "gap.i27": "All whole numbers that divide 48 with no remainder. Which case is missing?",
+  "gap.i27.why": "follow the order of the list: before the gap 2, after it 4; 3 belongs there, 35 breaks the condition",
+  "gap.i29": "All prime numbers between 20 and 50. Which case is missing?",
+  "gap.i29.why": "follow the order of the list: before the gap 37, after it 43; 41 belongs there, 39 breaks the condition",
+  "gap.i30": "All prime numbers between 50 and 80. Which case is missing?",
+  "gap.i30.why": "follow the order of the list: before the gap 67, after it 73; 71 belongs there, 63 breaks the condition",
+  "gap.i31": "All prime numbers between 10 and 40. Which case is missing?",
+  "gap.i31.why": "follow the order of the list: before the gap 19, after it 29; 23 belongs there, 39 breaks the condition",
+  "gap.i32": "All numbers up to 60 that can be divided by both 3 and 4. Which case is missing?",
+  "gap.i32.why": "follow the order of the list: before the gap 12, after it 36; 24 belongs there, 45 breaks the condition",
+  "gap.i33": "All numbers up to 60 that can be divided by both 2 and 5. Which case is missing?",
+  "gap.i33.why": "follow the order of the list: before the gap 50, and then the list stops too early; 60 belongs there, 48 breaks the condition",
+  "plan": "carry out the plan in your head: what comes of it?",
+  "plan.ok": "every case, each one once",
+  "plan.gap": "some cases are missing",
+  "plan.two": "some cases come twice",
+  "plan.r1": "each first digit meets every second digit once",
+  "plan.r2": "it holds the last digit still; that works as well as the first",
+  "plan.r3": "11, 22, 33 and 44 have no place",
+  "plan.r4": "11 has a 1 in front and at the end, so it comes twice",
+  "plan.r5": "only going forward gives each pair once",
+  "plan.r6": "A with B and B with A are the same pair",
+  "plan.r7": "AC and BD are missing",
+  "plan.r8": "pairs with A, then with B but no A, then CD: no overlap",
+  "plan.r9": "AB has an A and a B, so it comes under both headings",
+  "plan.r10": "every whole number is even or odd, and none is both",
+  "plan.r11": "6 can be divided by 2 and by 3, so it comes twice",
+  "plan.r12": "1 is not prime, and nothing above 1 and smaller divides it",
+  "plan.r13": "each number has exactly one last digit",
+  "plan.r14": "100 has three digits",
+  "plan.r15": "10, 20, 30 and so on stand at the end of one stretch and at the start of the next",
+  "plan.r16": "the first digit decides the second, so there are nine",
+  "plan.r17": "90 is missing: turned round it would be 09",
+  "plan.r18": "44 turned round is 44 again",
+  "plan.r19": "three first places, two orders each: six",
+  "plan.r20": "ACB, CBA and BAC never turn up",
+  "plan.r21": "in every order one of the two stands earlier",
+  "plan.r22": "ACB starts with A and ends with B",
+  "plan.r23": "sorted by size: 1 + 3 + 3 + 1 = 8",
+  "plan.r24": "the choice with no topping is missing",
+  "plan.r25": "a tree with two branches three times: 8 ends",
+  "plan.r26": "ab has a and b, so it comes twice",
+  "plan.r27": "the dimes and nickels decide the pennies",
+  "plan.r28": "a way with a dime and a nickel comes under both",
+  "plan.r29": "it takes only the largest number of nickels each time; 2 dimes and 5 pennies is missing",
+  "plan.r30": "at 5 the other side would be shorter than 5",
+  "plan.r31": "3 by 8 comes again as 8 by 3",
+  "plan.r32": "1 by 24 and 3 by 8 are missing",
+  "plan.r33": "six times six throws: 36",
+  "plan.r34": "the six doubles are missing",
+  "plan.r35": "each throw has one total",
+  "plan.r36": "red 6 with blue 6 fits both headings",
+  "plan.r37": "smaller, larger or equal: nothing else is possible",
+  "plan.r38": "13 has no 5 and an odd last digit",
+  "plan.r39": "from 50 up holds 50 already"
+ }
+}

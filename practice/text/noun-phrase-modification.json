@@ -1,0 +1,155 @@
+{
+ "title": "Long noun phrases",
+ "intro": "You are learning how words stack up before and behind a noun, and how to find the thing itself.",
+ "errors": {
+  "stops-in-the-middle": {
+   "means": "You may have read only as far as a word you know.",
+   "next": "Ask which thing you could point at. In a row it is the last noun. Before “of,” “with,” “on,” “that” or “who,” it is the first."
+  },
+  "takes-the-first-noun": {
+   "means": "In many languages the thing itself stands first.",
+   "next": "Read the last noun first. Could you point at that thing?"
+  },
+  "ties-to-the-first": {
+   "means": "You may be thinking of the main person or thing.",
+   "next": "Try the last part with the nearest noun."
+  },
+  "sees-doubt-where-none-is": {
+   "means": "You may have become careful about two readings.",
+   "next": "Look for a clue: “is” or “are,” “who” or “which,” and what makes sense."
+  },
+  "ties-to-the-nearest": {
+   "means": "That is often right, but not here.",
+   "next": "Try it: can that thing do this, or be this?"
+  },
+  "does-not-see-two-readings": {
+   "means": "The first reading that comes often hides the other.",
+   "next": "Try both. Does either one fail?"
+  }
+ },
+ "tasks": {
+  "what-is-it-in-the-end": {
+   "title": "What is it in the end?",
+   "about": "This checks that you can say what thing a row of nouns names."
+  },
+  "which-noun-does-it-hang-on": {
+   "title": "Which noun does it hang on?",
+   "about": "This checks that you can say which noun the last part belongs to, or that one cannot know."
+  },
+  "open-the-string": {
+   "title": "Open the string",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "From an office: “{p}”",
+   "say": "Find the head, the noun that names the thing itself. Here it is the last noun.\nOpen the string from the back, noun by noun, with “of,” “for,” “on,” “that” or “because.” For example:\n“{o}”\nDid you have to guess? Mark the spot, because the string hid something there.\nNow go the other way. Pack this into three nouns for a label: “a box for keeping the lids of jars.”\nMake a rule for your own texts. How many nouns in a row would you allow? Give a reason and one exception.\nRead the string to somebody once. What do they remember? Alone, read it, wait a minute and write it down.",
+   "watch": [
+    {
+     "see": "If you started from the first noun:",
+     "means": "The reader of English must wait for the last one.",
+     "next": "Ask: what could you point at?"
+    },
+    {
+     "see": "If two openings are possible:",
+     "means": "The string was unclear.",
+     "next": "Say which facts would decide."
+    },
+    {
+     "see": "If you find the string better:",
+     "means": "It is short, and good on a label.",
+     "next": "Ask whether there is room for the longer one."
+    },
+    {
+     "see": "If your packed label puzzles a partner:",
+     "means": "It has one noun too many, or the nouns are in the wrong order.",
+     "next": "Take one out."
+    }
+   ]
+  },
+  "grow-it-until-it-breaks": {
+   "title": "Grow it until it breaks",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A single noun: “{n}”",
+   "say": "Add one word or phrase after the other, before the noun and behind it, in turn. Write each stage under the last one.\nAfter each stage ask which dogs, letters, bridges or ideas are now left out. A middle stage may look like this:\n“{x}”\nGo on until it breaks: a part hangs on the wrong noun, or nobody can remember the beginning.\nTake out the part that broke it, and put it into a sentence of its own.\nCompare with a partner, or with a sentence from a book. How much do good writers hang on one noun?",
+   "watch": [
+    {
+     "see": "If you add only words before the noun:",
+     "means": "The space behind it is larger.",
+     "next": "Try “with,” “on,” “that” or “who.”"
+    },
+    {
+     "see": "If a part adds beauty but does not narrow things down:",
+     "means": "Description is a use as well.",
+     "next": "Ask: which one do I mean?"
+    },
+    {
+     "see": "If a clause with “that” at the end belongs to the wrong noun:",
+     "means": "Phrases often break there.",
+     "next": "Read only the last noun and that part."
+    },
+    {
+     "see": "If it never breaks:",
+     "means": "Your phrase is well built.",
+     "next": "Read it aloud once to somebody and ask what it was about."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "head.i1": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i1.why": "The head is the last noun, “book.”",
+  "head.i2": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i2.why": "The head is the last noun, “training”: something one takes part in.",
+  "head.i3": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i3.why": "The head is the last noun, “winner.”",
+  "head.i4": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i4.why": "The head is the last noun, “car.”",
+  "head.i5": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i5.why": "The head is the last noun, “race.”",
+  "head.i6": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i6.why": "The head is the last noun, “key”; all the rest tells which key.",
+  "head.i7": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i7.why": "The head is the last noun, “tree.”",
+  "head.i8": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i8.why": "The head is the last noun, “cleaner.”",
+  "head.i9": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i9.why": "The head is the last noun, “factory.”",
+  "head.i10": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i10.why": "The head is the last noun, “factory,” and paper is what it makes.",
+  "head.i11": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i11.why": "The head is the last noun, “lid.”",
+  "head.i12": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i12.why": "The head stands first here, before “for” and “with.”",
+  "head.i13": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i13.why": "The head stands before “on”; all that follows modifies it.",
+  "head.i14": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i14.why": "The head stands before “of.”",
+  "head.i15": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i15.why": "The head stands before “of.”",
+  "head.i16": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i16.why": "The head is the last noun; each “’s” tells whose.",
+  "head.i17": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i17.why": "The head stands before the first “of.”",
+  "head.i18": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i18.why": "The head stands before the relative clause.",
+  "head.i19": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i19.why": "The head is “something”; the rest follows it.",
+  "head.i20": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i20.why": "The head is the last noun, “garden.”",
+  "head.i21": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i21.why": "The head is the last noun, “flower.”",
+  "head.i22": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i22.why": "The head is the last noun, “sign.”",
+  "head.i23": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i23.why": "The head is the last noun, “bar.”",
+  "head.i24": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i24.why": "The head is the last noun, “milk.”",
+  "head.i25": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i25.why": "The head is the last noun, “bottle.”",
+  "head.i26": "What does the whole noun phrase name? Tap one. Then tap the check mark.",
+  "head.i26.why": "The head is the last noun, “hat”; “driver’s” tells whose.",
+  "tie": "Look at the modifier in capitals: which noun does it modify? Tap one. Then tap the check mark.",
+  "tie.n": "Clear: the sense or the verb form fits only the nearest noun.",
+  "tie.f": "Clear: the sense or the verb form fits only the earlier noun.",
+  "tie.e": "Ambiguous: the sense and the verb form fit both nouns, so a reader cannot tell.",
+  "tie.w1": "Ambiguous: you may have given me the cover or the whole book."
+ }
+}

@@ -1,0 +1,789 @@
+{
+ "topic": "data-privacy-personal-information",
+ "learner": "self",
+ "understand": {
+  "what": "personal information: everything that can be tied to you: name, address, picture, voice, place, and also what you click",
+  "sum": "the sum tells more than the parts: single harmless facts together show who you are, where you live, when nobody is home",
+  "why": "companies collect data to run the service, to improve it, and to show advertising; some sell or share them",
+  "price": "free services are often paid by advertising; not all: some live from gifts, taxes or paying customers",
+  "law": "in the US sites need a parent’s yes before they collect data from children under 13; in some places you may ask a company to show or delete your data",
+  "choose": "you decide by purpose: who gets it, what for, how long, what do I get for it?",
+  "right": "privacy is not secrecy and no sign of guilt; it is choosing who knows what",
+  "others": "other people’s data are theirs: ask before you pass on a number or a photo"
+ },
+ "can": {
+  "sum": {
+   "claim": "explain",
+   "does": "works out what harmless facts tell together"
+  },
+  "fact": {
+   "claim": "recognize",
+   "does": "knows what is true about data and free services"
+  },
+  "cut": {
+   "claim": "produce",
+   "does": "rewrites a post so that it tells less"
+  },
+  "deal": {
+   "claim": "transfer",
+   "does": "weighs a deal: data for a service"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor of the right answer",
+   "suggests": "the two may still be one thing for you",
+   "next": "say in one sentence what the one does and the other does not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not know the word yet",
+   "next": "read the meaning on the page once more, then find the word in the clue that decides"
+  },
+  "says-too-much": {
+   "looks": "takes a sweeping statement for a fact",
+   "suggests": "talk about data is often dark",
+   "next": "ask: is that so for every service, always?"
+  },
+  "says-too-little": {
+   "looks": "does not believe something that is so",
+   "suggests": "one does not see data at work",
+   "next": "ask: who could put these pieces together?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-the-pieces-tell",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sum",
+    "pairs": [
+     {
+      "q": "“My bus is line 7, I get on at the last stop.” “Our house is the yellow one.”",
+      "a": "where the person lives",
+      "near": [
+       "which school the person goes to",
+       "when nobody is home"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "A photo of a view from the bedroom, with a church tower and a street sign",
+      "a": "where the person lives",
+      "near": [
+       "which school the person goes to",
+       "when nobody is home"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "“The bakery under us smells good at six in the morning.” The bakery’s name is on the bag.",
+      "a": "where the person lives",
+      "near": [
+       "which school the person goes to",
+       "when nobody is home"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "Running routes on a public map all begin and end at the same corner.",
+      "a": "where the person lives",
+      "near": [
+       "which school the person goes to",
+       "when nobody is home"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "“Two weeks at the sea!” “All four of us are here.”",
+      "a": "when nobody is home",
+      "near": [
+       "where the person lives",
+       "something about the family’s money"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "“Every Tuesday we all go swimming from five to seven.”",
+      "a": "when nobody is home",
+      "near": [
+       "where the person lives",
+       "something about the family’s money"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "A countdown: “Three days until the whole family flies to Grandma.”",
+      "a": "when nobody is home",
+      "near": [
+       "where the person lives",
+       "something about the family’s money"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "“Even the dog came along to the mountains. Back on Sunday.”",
+      "a": "when nobody is home",
+      "near": [
+       "where the person lives",
+       "something about the family’s money"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "“Thirteen candles today!” posted on May 4",
+      "a": "the full date of birth",
+      "near": [
+       "which school the person goes to",
+       "where the person lives"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "“Born in 2013, and my name day is my birthday: June 24.”",
+      "a": "the full date of birth",
+      "near": [
+       "which school the person goes to",
+       "where the person lives"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "Posted in 2026: “I turned 14 on the first day of spring last year.”",
+      "a": "the full date of birth",
+      "near": [
+       "which school the person goes to",
+       "where the person lives"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "A photo of a newborn: “This was me, 12 years ago today”",
+      "a": "the full date of birth",
+      "near": [
+       "which school the person goes to",
+       "where the person lives"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "A team shirt with a school crest, and “Room 12, second floor”",
+      "a": "which school the person goes to",
+      "near": [
+       "where the person lives",
+       "the full date of birth"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "“Our blue gym burned down” and a link to the town’s news about it",
+      "a": "which school the person goes to",
+      "near": [
+       "where the person lives",
+       "the full date of birth"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "A timetable on the wall behind the desk, with the letterhead easy to read",
+      "a": "which school the person goes to",
+      "near": [
+       "where the person lives",
+       "the full date of birth"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "“Mr. Ortega’s robot club won the state final!”",
+      "a": "which school the person goes to",
+      "near": [
+       "where the person lives",
+       "the full date of birth"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "Searches on a shared list: “hay fever pills”, “itchy eyes in May”",
+      "a": "something about health",
+      "near": [
+       "something about the family’s money",
+       "the full date of birth"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "“Third time at the bone doctor this month.”",
+      "a": "something about health",
+      "near": [
+       "something about the family’s money",
+       "the full date of birth"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "Always a “no nuts, please” under each party invitation",
+      "a": "something about health",
+      "near": [
+       "something about the family’s money",
+       "the full date of birth"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "A photo of the breakfast table with a box of tablets, name readable",
+      "a": "something about health",
+      "near": [
+       "something about the family’s money",
+       "the full date of birth"
+      ],
+      "w": "w20"
+     },
+     {
+      "q": "“Dad’s shop had no customers again.” “No holiday this year.”",
+      "a": "something about the family’s money",
+      "near": [
+       "something about health",
+       "when nobody is home"
+      ],
+      "w": "w21"
+     },
+     {
+      "q": "“We move to a smaller place, two rooms are enough.” “Selling my bike, sadly.”",
+      "a": "something about the family’s money",
+      "near": [
+       "something about health",
+       "when nobody is home"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "A photo of a letter: “Last reminder: please pay”",
+      "a": "something about the family’s money",
+      "near": [
+       "something about health",
+       "when nobody is home"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "“Mom got the big job! New car on Friday.”",
+      "a": "something about the family’s money",
+      "near": [
+       "something about health",
+       "when nobody is home"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "“From my window I can read the sign of the post office across the street.”",
+      "a": "where the person lives",
+      "near": [
+       "which school the person goes to",
+       "when nobody is home"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "“Mom and Dad work nights this week, and I sleep at my aunt’s.”",
+      "a": "when nobody is home",
+      "near": [
+       "where the person lives",
+       "something about the family’s money"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "“Tomorrow I will be 13!” posted on August 9, 2026",
+      "a": "the full date of birth",
+      "near": [
+       "which school the person goes to",
+       "where the person lives"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "“Our school has a green tower.” “I walk past the old mill every morning.”",
+      "a": "which school the person goes to",
+      "near": [
+       "where the person lives",
+       "the full date of birth"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "“No gym for me until the cast comes off.”",
+      "a": "something about health",
+      "near": [
+       "something about the family’s money",
+       "the full date of birth"
+      ],
+      "w": "w29"
+     },
+     {
+      "q": "“We cannot pay for the class trip, so I am staying here.”",
+      "a": "something about the family’s money",
+      "near": [
+       "something about health",
+       "when nobody is home"
+      ],
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fact-or-too-far",
+   "can": "fact",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "fact",
+    "groups": {
+     "y": "right",
+     "n": "goes too far"
+    },
+    "items": [
+     {
+      "t": "Many free services earn money with advertising.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "What you click can show what you like.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "ZIP code, sex and full date of birth together single out a large part of the people in the US.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "In the US, sites for children need a parent’s yes before they collect data from a child under 13.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "An app can work without a permission that it asks for.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Even an honest company can be robbed of its data.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Your voice and your picture are personal data.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A friend can give away your number by sharing all contacts.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "You can want privacy without having done anything wrong.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Some sites let you see which data they keep about you.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A company may use data to find faults and mend them.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Data given years ago can still be stored.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Every free service sells your name to strangers.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Whoever has nothing to hide needs no privacy.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "If a policy is long, the company must be a cheat.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "You can live online without leaving any data.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Data are only names and numbers.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Paid apps never collect data.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A nickname makes you impossible to find.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Once data are out, it is no use to be careful any more.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "All advertising on the net is made for you alone.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Only young people give away too much.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Refusing a permission is against the rules.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "You took the photo of your friend, so you alone decide where it goes.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A photo can hold the place where it was taken, unless that is switched off or removed.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "You can ask a company why it wants a certain fact.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "What a friend posts about you can tell as much as what you post.",
+      "g": "y",
+      "e": {
+       "n": "says-too-little"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Every app that asks for your place wants to harm you.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A long privacy page means that your data are safe.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Only famous people have personal data.",
+      "g": "n",
+      "e": {
+       "y": "says-too-much"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-it-with-less",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "post": "“Off to Lake Moss with Mom, Dad and Ben, back on Sunday! Key is under the pot, Mia, please feed the cat.”",
+      "v": "after the trip: “Lake days were lovely.” The key goes to Mia by voice"
+     },
+     {
+      "post": "“Finally 13! Party at our place, 12 Elm Road, Saturday at 3, everyone welcome.”",
+      "v": "invite people one by one; in public only: “I had a great birthday”"
+     },
+     {
+      "post": "“New record on my run! Map attached. Same time tomorrow.”",
+      "v": "the time and the record without the map, posted later"
+     },
+     {
+      "post": "“Leo cried in the locker room today because of his parents, poor thing.”",
+      "v": "nothing at all: this belongs to Leo; ask him how he is, and tell an adult you trust if he seems in danger"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a made-up post, open to everybody: {post}",
+   "ask": "list what a stranger learns, also from two pieces together | what did the writer really want to say? | write it anew, so that friends still enjoy it and strangers learn little | one way: {v} | who should decide about the facts on other people? | which is better: say less, say it later, or say it to fewer?",
+   "watch": [
+    {
+     "see": "deletes everything",
+     "means": "then the joy is gone too",
+     "next": "ask: what did the writer want to share?"
+    },
+    {
+     "see": "sees only name and address",
+     "means": "times and places tell as much",
+     "next": "ask: when is the house empty?"
+    },
+    {
+     "see": "posts it for friends only",
+     "means": "better; friends can still pass it on",
+     "next": "ask: would it be bad if one did?"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts"
+  },
+  {
+   "id": "is-it-a-fair-deal",
+   "can": "deal",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a map app wants your place all the time; it shows the way and traffic",
+      "p": "place is needed while you walk; not at night: choose “only while using”"
+     },
+     {
+      "d": "a sticker app wants your contacts; it makes funny faces",
+      "p": "the contacts are other people’s; the faces work without"
+     },
+     {
+      "d": "a shop gives 10 percent off for your birthday and phone number",
+      "p": "worth it to some; ask how often you buy there, and leave the year out if you can"
+     },
+     {
+      "d": "a health study asks for sleep times, without names, and says how long it keeps them",
+      "p": "a good purpose and clear limits; under 18 a parent decides with you"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "an offer: {d}",
+   "ask": "fill in four lines: who gets it, what for, how long, what do I get? | what is needed for the job, what is extra? | best reason for, best reason against | one view: {p} | make a counteroffer: what would you give, and what not? | for whom would the deal be good, and for whom not?",
+   "watch": [
+    {
+     "see": "says no to everything",
+     "means": "then there is no map either",
+     "next": "ask: which part is needed for the job?"
+    },
+    {
+     "see": "says: “They know everything anyway”",
+     "means": "many feel so",
+     "next": "say: each piece you keep is one less"
+    },
+    {
+     "see": "forgets that contacts are other people",
+     "means": "the phone calls them mine",
+     "next": "ask: did your aunt say yes?"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts"
+  }
+ ],
+ "left_out": {
+  "how a private window helps": "private-browsing-and-incognito-mode",
+  "settings for searches": "search-history-and-privacy-settings",
+  "forms": "form-filling-and-data-entry-safety",
+  "accounts and your name": "digital-identity-management"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information (opened for digital-privacy-fundamentals)",
+  "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online",
+  "https://crypto.stanford.edu/~pgolle/papers/census.html (summary only: 63 percent against 87)",
+  "https://consumer.ftc.gov/articles/protect-your-personal-information-hackers-and-scammers (opened for online-account-management)",
+  "rights to have data deleted in some places: from memory"
+ ],
+ "lines": {
+  "sum": "made-up posts by one person. What can a stranger work out?",
+  "sum.why": "put the pieces side by side; one thing follows from all of them",
+  "fact": "right, or does it go too far?",
+  "fact.y": "it says no more than what is known",
+  "fact.n": "it makes a rule out of some cases, or mixes up privacy and guilt",
+  "fact.w1": "companies pay to be shown",
+  "fact.w2": "a list of clicks is a picture of interests",
+  "fact.w3": "one count found 87 percent, a later one 63",
+  "fact.w4": "a law from 1998 says so",
+  "fact.w5": "a flashlight needs no contacts",
+  "fact.w6": "locks can be broken",
+  "fact.w7": "both can be tied to you",
+  "fact.w8": "it stands in the friend’s phone",
+  "fact.w9": "privacy is choosing who knows what",
+  "fact.w10": "look in the settings of the account",
+  "fact.w11": "not every use is advertising",
+  "fact.w12": "few lists clean themselves",
+  "fact.w13": "some live from gifts, taxes or other customers, and showing ads is not the same as selling names",
+  "fact.w14": "then we could take the doors off all bathrooms",
+  "fact.w15": "length proves neither good nor bad",
+  "fact.w16": "every visit leaves some",
+  "fact.w17": "places, voices, clicks and pictures count too",
+  "fact.w18": "paying does not decide that",
+  "fact.w19": "other facts can lead to you",
+  "fact.w20": "each new piece still tells something new",
+  "fact.w21": "some is shown to everybody on the page",
+  "fact.w22": "people of all ages do",
+  "fact.w23": "the choice is there so that you can say no",
+  "fact.w24": "The picture shows your friend, who should have a say.",
+  "sum.w1": "The last stop and the yellow house lead to one door.",
+  "sum.w2": "The tower and the street sign show where the window is.",
+  "sum.w3": "The home is above the bakery, and the bag names the bakery.",
+  "sum.w4": "People mostly start and end a run at their own door.",
+  "sum.w5": "All four are away for two weeks.",
+  "sum.w6": "Every Tuesday from five to seven the home is empty.",
+  "sum.w7": "In three days everybody leaves.",
+  "sum.w8": "Even the dog is away, until Sunday.",
+  "sum.w9": "May 4, and 13 years back: day, month and year.",
+  "sum.w10": "June 24 and 2013 together make the whole date.",
+  "sum.w11": "The day, the age and the year of the post give the date.",
+  "sum.w12": "Twelve years before the day of the post.",
+  "sum.w13": "The crest names the school, and the room is there too.",
+  "sum.w14": "The town’s news names the school with the blue gym.",
+  "sum.w15": "The letterhead names the school.",
+  "sum.w16": "The news on the final names the teacher’s school.",
+  "sum.w17": "Pills and itchy eyes point to hay fever.",
+  "sum.w18": "Three visits to a bone doctor mean that something hurts or heals.",
+  "sum.w19": "Always “no nuts” points to an allergy.",
+  "sum.w20": "The name of the tablets tells what they are for.",
+  "sum.w21": "No customers and no holiday: money is short.",
+  "sum.w22": "A smaller place and a sold bike: the family must save.",
+  "sum.w23": "A last reminder means that a bill is not paid.",
+  "sum.w24": "A big job and a new car: there is more money now.",
+  "sum.w25": "A stranger only has to look for the house opposite.",
+  "sum.w26": "Put together, the home is empty at night.",
+  "sum.w27": "One day later and 13 years back: August 10, 2013.",
+  "sum.w28": "In one town, few schools fit both.",
+  "sum.w29": "A cast means a broken bone or an injury.",
+  "sum.w30": "It tells how much the family can spend.",
+  "fact.w25": "Many phones can save the place in the photo file.",
+  "fact.w26": "Asking is always allowed.",
+  "fact.w27": "A stranger can read both.",
+  "fact.w28": "A map needs your place to show the way.",
+  "fact.w29": "Words protect nothing by themselves.",
+  "fact.w30": "Everybody has a name, a voice and places."
+ }
+}

@@ -23,69 +23,91 @@ status: draft
 # Sacred Space and Cosmography: The Structure of Mythic Worlds
 
 ## Core Idea
-Sacred space is space invested with spiritual or cosmic significance, often organized hierarchically around a cosmic axis (axis mundi) connecting realms. Myths establish cosmographic models: the position of realms, how they connect, which spaces are accessible or forbidden. Sacred space encodes a culture's understanding of order, boundary, and movement between worlds.
+People set some places apart as sacred, because they link them to a god, a spirit, an ancestor or a holy event. You can see it in four ways: a center, a border, a direction and a path to walk. In many stories a tree, a mountain or a pillar joins the worlds; scholars call that an “axis mundi”, an axis of the world. Not every tradition has one, and each draws its world in its own way.
 
 ## How It's Best Learned
-Map the sacred geography of mythic systems, noting hierarchies, boundaries, and paths between realms. Compare physical geography to mythic cosmography to see how cultures map lived landscape into cosmic structure.
+Work alone or with any partner.
+
+1. Take one place: “Angkor Wat”, “Borobudur”, “the Temple of Heaven” or a Navajo “hogan”, which is a home.
+2. Look at a plan or a photo from above.
+3. Find the center, the border, the direction and the path.
+4. Read what people of that religion say about it.
+5. Say which parts you know and which you guess.
+6. Take a second place and look for what is different.
+
+If you are stuck, begin with the border. Ask what you would do before you step in.
 
 ## Common Misconceptions
-Sacred space is purely imaginary. (Sacred space often correlates with actual landscapes, temple architecture, and ritual movement.) Cosmic structure is universal. (Cultures organize space radically differently.)
+- Sacred places are not only imagined. They are real mountains, houses and roads that people use.
+- Some peoples picture three floors with a pole in the middle; others go by four directions or by a journey.
+- Does old mean dead? The Kaaba, Borobudur and Mount Kailash are full of pilgrims today.
+- Not everything in a temple is a sign. Some walls just hold the roof.
+- Your own word for the place of others may not fit. Ask what they call it.
 
 ## Questions
 
 ```yaml
-- question: What is the 'axis mundi' and what function does it serve in sacred cosmography?
+- question: "What is the axis mundi in a story?"
   type: multiple-choice
   options:
-  - It is a decorative symbol with no structural meaning
-  - It is the central cosmic axis or point connecting different realms, establishing a hierarchy of worlds and enabling movement between them
-  - It refers to the boundary that separates the sacred from the profane
-  - It is purely a poetic metaphor with no cultural function
-  answer: 1
-  explanation: 'The axis mundi (world axis) is a structural principle in many cosmographies: a vertical or central point that connects different realms—the heavens above, the earth, and the underworld. The axis enables cosmic coherence and movement between realms. It can be represented as a tree (Yggdrasil), a mountain (Mt. Meru), a rope or staff, or a pillar. Understanding the axis is key to understanding mythic space.'
+    - "The longest road that crosses the land"
+    - "The wall that goes round holy ground"
+    - "Something that joins the worlds"
+    - "The hour when a holy day begins"
+  answer: 2
+  explanation: "The ash Yggdrasil is one, Mount Meru another; a wall is a border, a road is a path."
 
-- question: How do sacred cosmographies relate to actual physical geography?
+- question: "Angkor Wat has five towers, walls and wide water around. What do they stand for?"
   type: multiple-choice
   options:
-  - They have no relationship; sacred space is purely imaginative
-  - Cultures often map their lived landscape and significant geographical features into mythic cosmography, so sacred space echoes and transforms physical reality
-  - Physical geography and mythic space are completely identical
-  - Sacred cosmography is merely a symbolic representation without any real-world reference
+    - "Five kings, their soldiers and a river"
+    - "A mountain, its ranges and the ocean"
+    - "Five senses, the skin and the rain"
+    - "A builder, a family and the fields"
   answer: 1
-  explanation: Sacred space is not divorced from physical reality. Cultures map real landscapes—mountains, rivers, forests, temples—into cosmic structures. A sacred mountain becomes the axis mundi; a river becomes a boundary between realms. Real pilgrimage routes follow mythic geography. This transforms physical space into sacred geography.
+  explanation: "The temple is a model of the world with Mount Meru in the middle; it was built for the Hindu god Vishnu and is Buddhist today."
 
-- question: All cultures organize sacred cosmography identically, with the same hierarchy of realms and axis structure.
+- question: "Because most Khmer temples face east, you can be sure that Angkor Wat faces east."
   type: true-false
   answer: false
-  explanation: Cultures organize sacred space radically differently based on their geography, values, and philosophical systems. Some emphasize vertical hierarchies (heaven/earth/underworld); others emphasize horizontal division (cardinal directions, center/periphery). The cosmic structure is culturally variable.
+  explanation: "It faces west; “most” is not “all”, so you have to look."
 
-- question: Sacred space is purely psychological and metaphorical, with no connection to actual ritual practice or architectural design.
+- question: "At Borobudur the way pilgrims walk is part of the worship."
   type: true-false
-  answer: false
-  explanation: Sacred cosmography shapes ritual practice, temple architecture, and how people physically move through space. Temples are often built to embody cosmic structure. Ritual movement replicates mythic journeys. Sacred space is both imagined and lived.
+  answer: true
+  explanation: "They go round and up, keeping the shrine on their right; the pictures on the walls follow the walk."
 
-- question: Explain how a culture's sacred cosmography both reflects its physical geography and shapes how people interact with that geography through ritual and architecture.
+- question: "Take one place from the lesson. Name its center, border, direction or path, and say how you know."
   type: short-answer
-  answer: "Cultures often build their model of the cosmos from local geography, making a prominent mountain the world axis or a river a boundary between realms. That model then shapes practice: temples are laid out as maps of the cosmos and pilgrimage routes follow mythic geography, so moving through the land becomes movement through the sacred order."
-  explanation: 'A culture''s understanding of sacred space emerges from and shapes its environment. A mountainous culture might establish a high mountain as the axis mundi, a cosmic connection point between earth and heaven. A river-based culture might organize realms around a central river and its cardinal directions. Temple architecture then embodies this cosmography: a temple might be designed so that one approaches the center (axis point) from the cardinal directions, replicating cosmic structure in physical space. Pilgrimage routes follow mythic geography, turning actual journeys into cosmic voyages. An individual moving through this sacred space is simultaneously moving through actual landscape and through mythic cosmos. The two are superimposed. This means sacred cosmography is neither purely imaginary nor purely literal, but a way of investing physical reality with cosmic meaning. Understanding the cosmography helps people navigate both the physical world and the sacred realm.'
+  answer: "For example the hogan: its door opens to the east to meet the rising sun, so a direction matters; the building is blessed, so it is set apart."
+  explanation: "Any place will do; a good answer names a fact and says which of the four it shows; not every place has all four."
 ```
 
 ## Explainer
 
-Sacred space is space invested with spiritual or cosmic significance, fundamentally distinguished from ordinary, profane space. Myths establish cosmographic models—maps of sacred reality—that organize different realms, establish hierarchies, and mark boundaries and pathways. These mythic cosmographies are not merely intellectual constructs but have real consequences for how cultures understand their world and move through it.
+Think of a place where people lower their voices. Nobody had to build a wall, and still everybody knows where the place begins.
 
-Many cosmographies organize space around a central axis, called the axis mundi or world axis. This axis connects different realms—the heavens above, the earthly realm, and the underworld or lower realm. The axis might be represented as a tree (as in Norse cosmology with Yggdrasil), a mountain (as in Hindu cosmology with Mt. Meru), a pillar or pole, or an invisible line. The axis is not merely decorative; it is structural. It establishes cosmic coherence and enables movement between realms. Gods, demons, or shamans can traverse the axis to move from one realm to another. Rituals often involve symbolic ascent or descent along the axis.
+A “sacred” place is set apart because people link it to a god, a spirit, an ancestor or a holy event. Millions of people use such places today. There are four marks: a center, a border, a direction and a path.
 
-This vertical organization is one common cosmographic pattern, but cultures organize sacred space in multiple ways. Some emphasize cardinal directions, establishing a cosmic structure based on east, west, north, south and the center. Others map sacred geography onto actual landscapes: a particular mountain becomes the axis mundi, a particular river marks a sacred boundary, a particular forest is the realm of spirits. Some cosmographies are predominantly horizontal, organizing space into concentric circles or cardinal divisions.
+**Center.** The Greeks told that Zeus sent two eagles from the ends of the earth, and they met over Delphi. A stone there was called the navel of the earth. When a tree or a mountain joins the worlds, scholars speak of an “axis mundi”, an axis of the world. Examples are the ash Yggdrasil in the Eddas, and Mount Meru for Hindus, Buddhists and Jains.
 
-What is striking is that sacred cosmographies often correlate closely with actual geography. A culture living in mountains will establish a mountain as cosmically central; cultures organized around rivers will incorporate rivers into their cosmography. This is not coincidence but intentional mapping: cultures invest their lived landscape with cosmic significance. Physical geography becomes sacred geography. When a culture's myths place the underworld to the west, and the sun actually sets in the west, the correlation is not arbitrary. The culture is integrating physical observation with spiritual significance.
+**Border.** A “torii” gate shows where the ground of a Shinto shrine begins.
 
-Temple architecture often embodies cosmographic principles. A temple might be designed as a mandala, with the inner sanctum as the axis mundi surrounded by concentric spaces representing different realms. Approach to the temple from the cardinal directions replicates movement through the cosmos. Ritual actions within the temple—processions, circumambulation, ascent of steps—replay mythic journeys and cosmic movements. Someone walking through the temple is simultaneously moving through physical architecture and through mythic space.
+**Direction.** The Navajo call themselves Diné. The door of their “hogan”, a home, opens to the east. Muslims everywhere turn toward the Kaaba in Mecca when they pray.
 
-Pilgrimage traditions similarly integrate sacred cosmography with physical geography. A pilgrimage route might literally follow mythic geography—visiting places that the myth established as sacred. A mountain pilgrimage ascends toward the cosmic center; a river pilgrimage follows the mythic river between realms. The pilgrimage is both physical journey and spiritual voyage. The pilgrim's movement through real landscape is understood as movement through sacred cosmography.
+**Path.** Pilgrims walk round the Kaaba seven times. At Borobudur in Java, Buddhists climb round and up with the shrine on their right.
 
-This demonstrates that sacred space is neither purely imaginary nor purely literal. It is a way of investing physical reality with cosmic meaning. The actual mountain is both a material geographical feature and a sacred axis mundi. The actual temple is both a building and a cosmic model. The actual pilgrimage is both a physical journey and a mythic voyage. Sacred cosmography allows cultures to understand their world simultaneously as physical and as sacred, material and spiritual.
+**Worked example: read the plan of Angkor Wat** in Cambodia, begun in the 12th century.
 
-Understanding cosmography is essential for understanding mythology because myths often presuppose cosmographic knowledge. References to realms, to movement between worlds, to sacred centers and boundaries all draw on the culture's cosmographic model. Without understanding the structure of sacred space, the myths can seem confusing or arbitrary. With understanding of the cosmography, the myths reveal their logic and meaning.
+1. Center: one high tower with four round it, like the peaks of Mount Meru.
+2. Border: walls like mountain ranges, then a wide moat like the ocean. A moat is a ditch full of water.
+3. Direction: it faces west, though most Khmer temples face east. Scholars do not agree why.
+4. Path: you cross the water and come nearer to the middle step by step.
+
+So the temple is a model of a world you can walk into. It was built for the Hindu god Vishnu and has been Buddhist since the late 13th century.
+
+Be careful with the word “all”. Not every people has a world tree or three floors. The Temple of Heaven in Beijing speaks with shapes: round for heaven, square for earth.
+
+Be careful with words too. “Axis mundi” is a scholar’s term. The people whose place it is have their own names, and it is their word that counts for what the place means.
 
 

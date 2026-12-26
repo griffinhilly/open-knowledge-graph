@@ -1,0 +1,827 @@
+{
+ "topic": "what-is-history",
+ "learner": "self",
+ "understand": {
+  "two": "the past is what happened; history is what we can work out and say about it from what is left",
+  "trace": "what is left: writing, things, pictures, spoken memory, marks in nature; most of the past has left nothing",
+  "layers": "three layers in every account: facts that sources can settle; the choice of what to tell; the explanation of why it happened",
+  "open": "two honest accounts can choose and explain differently; they cannot both be right about a date",
+  "not_free": "that does not make every account as good as any other: it must fit all the evidence and say what speaks against it",
+  "case": "Great Zimbabwe: colonial rulers said outsiders built it; the finds show that ancestors of the Shona did"
+ },
+ "can": {
+  "layer": {
+   "claim": "explain",
+   "does": "says whether two accounts differ in a fact, in the choice or in the explanation"
+  },
+  "claim": {
+   "claim": "recognize",
+   "does": "tells a trace, a finding and an interpretation apart"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes two true accounts of the same thing"
+  },
+  "case": {
+   "claim": "transfer",
+   "does": "weighs evidence and an explanation in a real case"
+  }
+ },
+ "errors": {
+  "calls-a-choice-a-fact": {
+   "looks": "says that they differ about a fact",
+   "suggests": "they tell different things, but nothing that shuts the other out",
+   "next": "can both be true at once? then it is no quarrel about a fact"
+  },
+  "calls-a-cause-a-fact": {
+   "looks": "says that they differ about a fact",
+   "suggests": "both agree on what happened; they differ on why",
+   "next": "what would a single paper have to say to settle it?"
+  },
+  "calls-a-fact-a-view": {
+   "looks": "takes a question of fact for a matter of view",
+   "suggests": "may think that in history everything is opinion",
+   "next": "is there a paper or a thing that could settle it?"
+  },
+  "mixes-choice-and-cause": {
+   "looks": "mixes up what is told with why it happened",
+   "suggests": "both are interpretation",
+   "next": "look for because, led to, thanks to: then it is about the cause"
+  },
+  "takes-a-trace-for-history": {
+   "looks": "takes something left over for an account of it",
+   "suggests": "the thing itself says little until somebody asks it",
+   "next": "was it there at the time, or did somebody work it out later?"
+  },
+  "takes-a-finding-for-a-view": {
+   "looks": "takes a finding for an interpretation",
+   "suggests": "it is checked against sources",
+   "next": "could one look it up, count it or date it?"
+  },
+  "takes-a-view-for-a-finding": {
+   "looks": "takes an interpretation for a finding",
+   "suggests": "it sounds certain",
+   "next": "words such as main cause, turning point and great need an argument"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-do-they-differ",
+   "can": "layer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "dif",
+    "groups": {
+     "fact": "about a fact: a source could settle it",
+     "choice": "about what to tell: both can be true",
+     "why": "about why it came, or how much it mattered"
+    },
+    "items": [
+     {
+      "t": "A: The mill burned down in 1871. B: The mill burned down in 1874.",
+      "g": "fact",
+      "e": {
+       "choice": "calls-a-fact-a-view",
+       "why": "calls-a-fact-a-view"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A: The strike was about pay. B: Pay was a pretext; it was about the long hours.",
+      "g": "why",
+      "e": {
+       "fact": "calls-a-cause-a-fact",
+       "choice": "mixes-choice-and-cause"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A tells of the men who laid the railroad. B tells of the women who fed the camp.",
+      "g": "choice",
+      "e": {
+       "fact": "calls-a-choice-a-fact",
+       "why": "mixes-choice-and-cause"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A: The town had 900 people in 1850. B: It had 2,000.",
+      "g": "fact",
+      "e": {
+       "choice": "calls-a-fact-a-view",
+       "why": "calls-a-fact-a-view"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A: The market failed because the river changed its course. B: It failed because the new road went past it.",
+      "g": "why",
+      "e": {
+       "fact": "calls-a-cause-a-fact",
+       "choice": "mixes-choice-and-cause"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A begins the story of the school with the first building. B begins with the lessons held in a barn before.",
+      "g": "choice",
+      "e": {
+       "fact": "calls-a-choice-a-fact",
+       "why": "mixes-choice-and-cause"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A: The letter was written by the mayor. B: It was written by his clerk.",
+      "g": "fact",
+      "e": {
+       "choice": "calls-a-fact-a-view",
+       "why": "calls-a-fact-a-view"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A: The bridge changed the town more than anything else. B: The school did.",
+      "g": "why",
+      "e": {
+       "fact": "calls-a-cause-a-fact",
+       "choice": "mixes-choice-and-cause"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A describes the flood hour by hour. B describes the ten years of repair that came after.",
+      "g": "choice",
+      "e": {
+       "fact": "calls-a-choice-a-fact",
+       "why": "mixes-choice-and-cause"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A: The two villages traded salt. B: They never traded at all.",
+      "g": "fact",
+      "e": {
+       "choice": "calls-a-fact-a-view",
+       "why": "calls-a-fact-a-view"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A: The queen gave way because she feared a revolt. B: She gave way because the treasury was empty.",
+      "g": "why",
+      "e": {
+       "fact": "calls-a-cause-a-fact",
+       "choice": "mixes-choice-and-cause"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A names the general and his plan. B names the porters who carried the food.",
+      "g": "choice",
+      "e": {
+       "fact": "calls-a-choice-a-fact",
+       "why": "mixes-choice-and-cause"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A: People left the valley because of the drought. B: They left because the new lords took half the harvest.",
+      "g": "why",
+      "e": {
+       "fact": "calls-a-cause-a-fact",
+       "choice": "mixes-choice-and-cause"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A: Without the printer the movement would have failed. B: It would have won anyway.",
+      "g": "why",
+      "e": {
+       "fact": "calls-a-cause-a-fact",
+       "choice": "mixes-choice-and-cause"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A uses only letters of the rich. B uses the court records of servants.",
+      "g": "choice",
+      "e": {
+       "fact": "calls-a-choice-a-fact",
+       "why": "mixes-choice-and-cause"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A: The wall was built in one summer. B: It took eleven years.",
+      "g": "fact",
+      "e": {
+       "choice": "calls-a-fact-a-view",
+       "why": "calls-a-fact-a-view"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A calls the chapter “Years of hunger.” B calls it “Years of the great songs.” Both report hunger and songs.",
+      "g": "choice",
+      "e": {
+       "fact": "calls-a-choice-a-fact",
+       "why": "mixes-choice-and-cause"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A ends the story in 1900 with the opening of the factory. B ends in 1930 with its closing.",
+      "g": "choice",
+      "e": {
+       "fact": "calls-a-choice-a-fact",
+       "why": "mixes-choice-and-cause"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A: Both ships reached the island. B: Only one did.",
+      "g": "fact",
+      "e": {
+       "choice": "calls-a-fact-a-view",
+       "why": "calls-a-fact-a-view"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A: The new plow made the farms richer. B: Richer farms could afford the new plow.",
+      "g": "why",
+      "e": {
+       "fact": "calls-a-cause-a-fact",
+       "choice": "mixes-choice-and-cause"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A gives the founder ten pages. B gives him one line.",
+      "g": "choice",
+      "e": {
+       "fact": "calls-a-choice-a-fact",
+       "why": "mixes-choice-and-cause"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A: The tower was a lighthouse. B: It was a prison and never a lighthouse.",
+      "g": "fact",
+      "e": {
+       "choice": "calls-a-fact-a-view",
+       "why": "calls-a-fact-a-view"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A: The theater closed because of the movies. B: It closed because the owner had quarreled with the actors.",
+      "g": "why",
+      "e": {
+       "fact": "calls-a-cause-a-fact",
+       "choice": "mixes-choice-and-cause"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A: The two brothers met again in 1902. B: They never met again.",
+      "g": "fact",
+      "e": {
+       "choice": "calls-a-fact-a-view",
+       "why": "calls-a-fact-a-view"
+      },
+      "w": "r24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "trace-finding-or-view",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lay",
+    "groups": {
+     "trace": "a source: something left from the past",
+     "find": "a fact: sources can settle it",
+     "view": "an interpretation: it needs an argument"
+    },
+    "items": [
+     {
+      "t": "Dead cedars on the coast of Washington, whose last ring grew in 1699",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The date of the great earthquake off the Pacific Northwest: the evening of January 26, 1700",
+      "g": "find",
+      "e": {
+       "view": "takes-a-finding-for-a-view",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A harbor report from Japan of 1700 about high waves with no earthquake felt",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Without the Japanese reports nobody would have taken the old stories of the coast seriously.",
+      "g": "view",
+      "e": {
+       "find": "takes-a-view-for-a-finding",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A story told for generations on that coast about the night when the sea came in",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The ship Erebus was found in 2014 in an area to which Inuit accounts had pointed.",
+      "g": "find",
+      "e": {
+       "view": "takes-a-finding-for-a-view",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The bell of the ship Erebus",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The main cause of the long search for the ship Erebus: nobody listened to the Inuit",
+      "g": "view",
+      "e": {
+       "find": "takes-a-view-for-a-finding",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Stone walls in Zimbabwe, laid without mortar",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The builders of Great Zimbabwe: ancestors of the Shona",
+      "g": "find",
+      "e": {
+       "view": "takes-a-finding-for-a-view",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The most important town of its age in Africa: Great Zimbabwe",
+      "g": "view",
+      "e": {
+       "find": "takes-a-view-for-a-finding",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A piece of a Chinese bowl, dug up at Great Zimbabwe",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Goods from China reached Great Zimbabwe.",
+      "g": "find",
+      "e": {
+       "view": "takes-a-finding-for-a-view",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Long-distance trade was the real reason for the rise of Great Zimbabwe.",
+      "g": "view",
+      "e": {
+       "find": "takes-a-view-for-a-finding",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Mansa Musa of Mali went to Mecca in the 1320s.",
+      "g": "find",
+      "e": {
+       "view": "takes-a-finding-for-a-view",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The report of al-Umari on Mali, written about 1340",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The greatest ruler of his century: Mansa Musa of Mali",
+      "g": "view",
+      "e": {
+       "find": "takes-a-view-for-a-finding",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The song of Sundiata, handed down by singers called griots",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The Donation of Constantine was written centuries after Constantine.",
+      "g": "find",
+      "e": {
+       "view": "takes-a-finding-for-a-view",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A copy of the Donation of Constantine, written in the 9th century",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Forged papers did more to shape Europe than real ones.",
+      "g": "view",
+      "e": {
+       "find": "takes-a-view-for-a-finding",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A clay tablet from Uruk with marks for barley",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Many of the oldest tablets from Uruk record goods, not stories.",
+      "g": "find",
+      "e": {
+       "view": "takes-a-finding-for-a-view",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Writing did people more harm than good.",
+      "g": "view",
+      "e": {
+       "find": "takes-a-view-for-a-finding",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "“Milk, soap, two candles,” says a shopping list of 1951 that was found in a coat.",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "In 1951 there were three bakeries in the street, says the address book of that year.",
+      "g": "find",
+      "e": {
+       "view": "takes-a-finding-for-a-view",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The street was happier then.",
+      "g": "view",
+      "e": {
+       "find": "takes-a-view-for-a-finding",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A photo of a class in 1912 has lain in a drawer to this day.",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The number of children in the class photo of 1912: 41",
+      "g": "find",
+      "e": {
+       "view": "takes-a-finding-for-a-view",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The school of 1912 was too strict.",
+      "g": "view",
+      "e": {
+       "find": "takes-a-view-for-a-finding",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Footprints have stayed in the dried mud beside an old lake.",
+      "g": "trace",
+      "e": {
+       "find": "takes-a-trace-for-history",
+       "view": "takes-a-trace-for-history"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The invention of the railroad was a turning point.",
+      "g": "view",
+      "e": {
+       "find": "takes-a-view-for-a-finding",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "The first train reached the town on May 3, 1869, says its newspaper of that week.",
+      "g": "find",
+      "e": {
+       "view": "takes-a-finding-for-a-view",
+       "trace": "takes-a-trace-for-history"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-true-accounts",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "one school day last week",
+      "a": "from the view of somebody who loves sports",
+      "b": "from the view of the person who cleans the building",
+      "w": "the timetable, a photo of the board, what the class chat says"
+     },
+     {
+      "e": "a match or a contest that you saw",
+      "a": "for the paper of the winners",
+      "b": "for the paper of the losers",
+      "w": "the score sheet, a film, two witnesses"
+     },
+     {
+      "e": "the last big storm where you live",
+      "a": "with the weather in the first place",
+      "b": "with the neighbors in the first place",
+      "w": "the weather record, a photo, a note from the power company"
+     },
+     {
+      "e": "the building of something in your town",
+      "a": "as a success",
+      "b": "as a loss for somebody",
+      "w": "old and new photos, the plan, a letter to the paper"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the subject: {e}",
+   "ask": "write down six facts that nobody would dispute | account A: four sentences, {a}; use four of the facts | account B: four sentences, {b}; every sentence true again | mark in both: which facts are left out? which word gives praise or blame? | which traces could show in 100 years what happened: {w}? what would be missing? | write a third account of three sentences that a reader of A and a reader of B would both accept",
+   "watch": [
+    {
+     "see": "something in one account is false",
+     "means": "then it is no longer a second view but a mistake",
+     "next": "strike it; choose among true facts"
+    },
+    {
+     "see": "the two accounts sound the same",
+     "means": "the choice of facts has not changed",
+     "next": "begin each with another person"
+    },
+    {
+     "see": "the third account is dull",
+     "means": "it says only what all accept",
+     "next": "add one explanation and the reason for it"
+    },
+    {
+     "see": "says: so everybody has their own truth",
+     "means": "the six facts did not change",
+     "next": "ask which account would break if one of them were false"
+    }
+   ],
+   "safety": "take a day or an event that you do not mind talking about"
+  },
+  {
+   "id": "three-witnesses-one-night",
+   "can": "case",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "when did the great earthquake off the coast of Washington and Oregon happen?",
+      "s": "dead cedars whose last ring grew in 1699; stories on the coast of a night when the sea came in, with no year; Japanese harbor reports of waves on January 27 and 28, 1700, with no earthquake felt there",
+      "r": "the evening of January 26, 1700; the trees give the year, the reports the day, the stories the night",
+      "x": "which source would have been enough alone?"
+     },
+     {
+      "q": "who built the stone walls of Great Zimbabwe?",
+      "s": "pottery and house floors like those of the Shona; pieces of Chinese bowls and glass beads; books by colonial writers who said that Phoenicians or Arabs had built them",
+      "r": "ancestors of the Shona, from the 11th century on; the bowls came by trade; the books show what the colonial rulers wanted to believe",
+      "x": "why does the book still belong in the case, although it is wrong?"
+     },
+     {
+      "q": "is the paper real in which the emperor Constantine gives land and power to the pope?",
+      "s": "the paper is dated by two consuls who never held office together; it uses the word for a fief, which did not exist in his time; popes later pointed to it",
+      "r": "no; it was forged, probably in the 8th century; Lorenzo Valla showed it in 1440 from its language",
+      "x": "what does the forgery tell about the 8th century?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the question: {q} what is left: {s}",
+   "ask": "for each trace: who made it, when, and what for? or did nature make it? | what does each show by itself, and what does it not show? | put them together and write your answer with a because | compare: {r} | one more step: {x} | which find would make you change your mind?",
+   "watch": [
+    {
+     "see": "trusts only the written trace",
+     "means": "writing can lie or be wrong",
+     "next": "look for something that nobody made in order to convince you"
+    },
+    {
+     "see": "throws out a trace because it is biased",
+     "means": "then it tells about the person who made it",
+     "next": "ask: what did they want people to believe?"
+    },
+    {
+     "see": "the answer is more certain than the traces",
+     "means": "say how sure you are",
+     "next": "use: surely, probably, perhaps"
+    },
+    {
+     "see": "says that nobody can know, because nobody was there",
+     "means": "traces that do not depend on each other agree here",
+     "next": "how likely is that by chance?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "primary and secondary": "source-and-evidence-classification has the game",
+  "who is right in the pairs of game 1": "not asked; the town is invented and the page says so",
+  "schools of history writing": "later pages"
+ },
+ "sources": [
+  "https://www.historians.org/perspectives-article/what-does-it-mean-to-think-historically-january-2007/",
+  "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake",
+  "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+  "https://ed.stanford.edu/news/college-students-struggle-make-sense-evidence-past-stanford-researchers-find (summary only)",
+  "https://en.wikipedia.org/wiki/Donation_of_Constantine",
+  "https://en.wikipedia.org/wiki/HMS_Erebus_(1826)",
+  "https://en.wikipedia.org/wiki/Mali_Empire"
+ ],
+ "lines": {
+  "dif": "two accounts of one invented town or land: what do they differ about?",
+  "dif.fact": "about a fact: a source could settle it",
+  "dif.choice": "about what to tell: both can be true",
+  "dif.why": "about why it came, or how much it mattered",
+  "dif.r1": "the mill burned once; a newspaper or an insurance paper could settle the year",
+  "dif.r2": "both agree that there was a strike; they differ on what drove it",
+  "dif.r3": "both can be true; each looks at other people",
+  "dif.r4": "a count from that year could settle it",
+  "dif.r5": "the failing is agreed; the cause is not",
+  "dif.r6": "where a story begins is chosen; both agree on barn and building",
+  "dif.r7": "one of the two wrote it; the handwriting could show who",
+  "dif.r8": "they weigh effects differently; no single paper settles that",
+  "dif.r9": "one zooms in, the other out",
+  "dif.r10": "finds of salt or an account book would decide",
+  "dif.r11": "that she gave way is agreed; her reasons are argued about",
+  "dif.r12": "the same campaign, seen from two places",
+  "dif.r13": "both say that people left; they differ on what made them go",
+  "dif.r14": "they judge how much the printer mattered; that has to be argued",
+  "dif.r15": "other sources let other people speak",
+  "dif.r16": "payments to the masons or the layers of the wall could show it",
+  "dif.r17": "the title says what is put first",
+  "dif.r18": "one story ends in hope, one in loss; the facts are the same",
+  "dif.r19": "a wreck, a list or a report could settle it",
+  "dif.r20": "they agree that both came together and differ on which led to which",
+  "dif.r21": "how much room somebody gets is chosen",
+  "dif.r22": "its rooms, its lamp or an order could show what it was used for",
+  "dif.r23": "the closing is agreed; why it came is not",
+  "dif.r24": "a photo, a letter or a guest book from 1902 could decide",
+  "lay": "what is this?",
+  "lay.trace": "a source: something left from the past",
+  "lay.find": "a fact: sources can settle it",
+  "lay.view": "an interpretation: it needs an argument",
+  "lay.r1": "they are what is left of the event itself",
+  "lay.r2": "worked out from Japanese wave reports, tree rings and soil; it can be checked again",
+  "lay.r3": "written at the time by people who were there",
+  "lay.r4": "it judges what would have happened; that needs an argument",
+  "lay.r5": "spoken memory is left from the past as well",
+  "lay.r6": "place and year are on record",
+  "lay.r7": "a thing from the voyage itself",
+  "lay.r8": "“main cause” weighs one cause against others",
+  "lay.r9": "the walls themselves are left from that time",
+  "lay.r10": "finds at the place settle it",
+  "lay.r11": "most important depends on what you measure and with whom you compare",
+  "lay.r12": "a thing that lay there",
+  "lay.r13": "the pieces of bowls show it",
+  "lay.r14": "real reason picks one cause among several",
+  "lay.r15": "writers of that century report it, and the reports agree",
+  "lay.r16": "a text of that time that has come down to us",
+  "lay.r17": "greatest needs a measure and an argument",
+  "lay.r18": "spoken tradition is a source, one that has to be weighed like others",
+  "lay.r19": "words and dates in it do not fit his time",
+  "lay.r20": "even a forgery is left from its own time, and it tells about that time",
+  "lay.r21": "more than calls for weighing and arguing",
+  "lay.r22": "it was in use then",
+  "lay.r23": "one can count what they are about",
+  "lay.r24": "a judgment on worth; tablets alone cannot settle it",
+  "lay.r25": "small, but from the time itself",
+  "lay.r26": "one can look it up and count",
+  "lay.r27": "happier for whom, and how would one measure it?",
+  "lay.r28": "made at the time",
+  "lay.r29": "one can count them",
+  "lay.r30": "too strict sets a measure; it has to be argued",
+  "lay.r31": "marks in nature are left over too",
+  "lay.r32": "turning point says that this change counts more than others",
+  "lay.r33": "a dated report from the week itself"
+ }
+}

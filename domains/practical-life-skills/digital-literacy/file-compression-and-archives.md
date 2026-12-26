@@ -20,61 +20,87 @@ status: validated
 # File Compression and Archives
 
 ## Core Idea
-File compression reduces the size of files or groups of files by encoding their data more efficiently, making them faster to transfer and easier to store. Archive formats like ZIP bundle multiple files and folders into a single package, which is especially useful for email attachments and downloads. Compression works better on some file types than others — text and documents compress dramatically, while photos and videos (already compressed) shrink very little. Password-protecting an archive adds a layer of security for sensitive files in transit.
+Compression writes the same data shorter, by using what is repeated. With a ZIP file nothing is lost, so your data comes back exactly. Photos, songs and films hardly shrink, for they are compressed already. An archive also packs many files into one. Extract the files before you change them.
 
 ## How It's Best Learned
-Create a ZIP archive from a folder of mixed files (documents, images, a video) and compare the original folder size to the ZIP size. Extract the archive to a different location and verify the files are identical. Then create a password-protected archive and try opening it without the password.
+1. Write “aaaaaabbbb” in a shorter way, so that somebody else can bring it back.
+2. Do the same with “abababab”. Which rule fits?
+3. Take a line with a repeated word. Give the word a sign and write the list of signs.
+4. Count before and after. After means the text and the list together.
+5. Guess which shrinks more: a long list of bus stops or a photo.
+6. On a device you may use, zip a copy of a text and a copy of a photo. Compare the sizes. On Windows, right-click, then Send to, then Compressed folder. On a Mac, Control-click, then Compress.
+
+If you get stuck, ask what comes more than once. A partner can try your rule, but you can also test it alone.
 
 ## Common Misconceptions
-- Compressing a JPEG image or MP4 video into a ZIP file will barely reduce its size, because these formats are already internally compressed.
-- Double-clicking a ZIP file on most operating systems shows its contents but does not fully extract them — files may behave unexpectedly until properly extracted to a folder.
-- RAR and 7z files are not broken or corrupted just because Windows cannot open them natively; they simply require a compatible extraction tool like 7-Zip.
+- “Everything shrinks.” Without repetition, nothing does.
+- “A ZIP file makes photos worse.” It is lossless, while JPG itself has left something out.
+- “Zipping twice helps twice.” The second time adds little.
+- You cannot work properly inside a ZIP file as in a folder. Extract first.
+- “A ZIP file keeps secrets.” Without a password, anybody can open it.
 
 ## Questions
 
 ```yaml
-- question: "You compress a folder containing 50 Word documents into a ZIP file. What savings can you realistically expect?"
+- question: "Which of these shrinks most in a ZIP file?"
   type: multiple-choice
   options:
-    - "Almost none — ZIP cannot compress multiple files simultaneously"
-    - "Significant savings — Word documents contain repetitive text patterns that ZIP can exploit to reduce file size dramatically"
-    - "Exactly 50% reduction — ZIP always halves the size of any file"
-    - "None — compression only works on image files"
-  answer: 1
-  explanation: "Text and document files have lots of redundant structure — repeated words, common phrases, predictable formatting patterns. ZIP's lossless compression exploits this redundancy through substitution (storing a short code for a repeated sequence instead of the sequence itself). A plain Word document often compresses to 20–50% of its original size. The key factor is unexploited redundancy: the more repetitive the data, the better compression works."
+    - "300 photos as .jpg"
+    - "A film as .mp4"
+    - "A long table as .csv"
+    - "Another ZIP file with texts in it"
+  answer: 2
+  explanation: "A .csv is plain text with much repetition. Photos and films are compressed by their own formats, and so is a ZIP file."
 
-- question: "A user zips a folder of JPEG vacation photos and is surprised to find the ZIP is nearly the same size as the original. What explains this?"
+- question: "A folder has 60 MB of plain texts and 200 MB of JPG photos. The texts shrink to a third. How large is the ZIP file, about?"
   type: multiple-choice
   options:
-    - "The ZIP program malfunctioned and should be reinstalled"
-    - "JPEG files are already internally compressed by a specialized algorithm, leaving almost no redundancy for ZIP to exploit"
-    - "ZIP cannot process image files — only text and document files"
-    - "The folder contains too many files for ZIP to compress efficiently"
-  answer: 1
-  explanation: "This is the most important practical fact about compression: it only reduces size when unexploited redundancy remains. JPEG was specifically designed to compress photographic images by removing redundancy from pixel data — it does this far more efficiently than a general-purpose compressor like ZIP. When you add JPEGs to a ZIP file, ZIP finds almost no patterns to exploit and adds a small overhead of its own. The result is a ZIP that is roughly the same size as the original files, or even slightly larger."
+    - "87 MB"
+    - "130 MB"
+    - "220 MB"
+    - "260 MB"
+  answer: 2
+  explanation: "The texts need 20 MB and the photos still need 200 MB. The answer 87 MB would be a third of everything."
 
-- question: "A TAR file is a compressed archive — it both bundles files together and compresses them."
+- question: "A TAR file makes files smaller as well as putting them together."
   type: true-false
   answer: false
-  explanation: "TAR (Tape Archive) is a bundling format only — it packages multiple files and folders into a single file without any compression. Compression is applied separately, producing combined formats like .tar.gz (TAR bundled, then compressed with gzip) or .tar.bz2 (TAR bundled, then compressed with bzip2). ZIP, by contrast, does both operations simultaneously — it bundles and compresses in a single step. The TAR + gzip convention is common on Unix/Linux systems, which is why many downloads use the .tar.gz extension."
+  explanation: "TAR only packs many files into one. A second step, such as gzip, makes it smaller, as in .tar.gz. ZIP does both at once."
 
-- question: "Double-clicking a ZIP file on Windows or macOS fully extracts its contents so that the files inside behave exactly like normal files."
+- question: "A ZIP file without a password can be opened by everybody who gets it."
   type: true-false
-  answer: false
-  explanation: "Most operating systems open ZIP files in a browsing mode that lets you see and even open individual files, but the contents remain inside the compressed archive rather than being fully extracted to a folder. Files opened directly from inside a ZIP may behave unexpectedly — edits may not be saved, programs may not find their associated files, and paths may not resolve correctly. To use ZIP contents reliably, you should right-click and choose 'Extract All' (Windows) or drag the contents to a folder (macOS), creating a proper copy on the filesystem."
+  answer: true
+  explanation: "Compressed is not encrypted. The tool built into Windows does not set passwords, so you would need an extra program."
 
-- question: "Why does compressing an already-compressed file (like a JPEG image or MP4 video) result in almost no size reduction?"
+- question: "“wwwwwwbbbb” can be written as 6w4b. Try the same rule on “wbwbwb”. What do you see, and what does it tell about compression?"
   type: short-answer
-  answer: "Lossless compression works by finding and encoding redundant patterns in data — repeated sequences that can be stored more compactly than by listing every byte. JPEG and MP4 were specifically designed to remove redundancy from image and video data using algorithms tuned to those media types. After JPEG or MP4 compression, almost no exploitable redundancy remains. When a general-purpose compressor like ZIP tries to compress the result, it finds no patterns to exploit and the compressed output is roughly the same size as the input — sometimes slightly larger due to compression overhead."
-  explanation: "The key insight is that compression ratios multiply: if a format has already achieved a 10:1 compression ratio, a second pass at general compression gets you approximately 1:1 (no additional reduction). This is why ZIP a folder of mixed files produces dramatic savings on the Word documents and spreadsheets but almost none on the photos and videos. Understanding which file types already use internal compression prevents the common mistake of expecting ZIP to shrink already-compressed media."
+  answer: "It becomes 1w1b1w1b1w1b, which is longer than before. A rule only helps if its kind of repetition is there."
+  explanation: "Every lossless method makes some files shorter and others longer. It is good when the common files are among the shorter ones."
 ```
 
 ## Explainer
 
-You already know from your file system experience that files have sizes — a text document might be 50 KB, a photo 3 MB, a video 1 GB. **File compression** exploits the fact that most files contain redundant or predictable patterns, and that redundancy can be encoded more efficiently than storing every byte separately. The result is a smaller file containing exactly the same information, which can be restored to its original form without any loss.
+An archive is one file that holds many files. It does two jobs: it packs the files together, and it writes the data shorter. Writing data shorter is called compression.
 
-The intuition behind **lossless compression** (the kind used in ZIP files) is substitution. Instead of storing the same sequence of bytes repeatedly, store a compact rule. A text document containing the word "the" five hundred times could instead store a short code for "the" plus a lookup table — taking up far less space. Run-length encoding does something similar: instead of writing ten identical bytes in a row, write "10 × [value]." These substitutions accumulate dramatically for text, spreadsheets, and program code, which have lots of repetitive structure. A plain text document often compresses to 10–30% of its original size.
+How can something get shorter with nothing lost? By using repetition. The line “wwwwwwwwbbbb” can be written as “8w4b”.
 
-However, files that are already compressed gain almost nothing from a second compression pass — and sometimes grow slightly. JPEG photos, MP3 audio, and MP4 videos have already had their redundancy removed by specialized compressors designed specifically for each format. When you add them to a ZIP file, the ZIP algorithm finds almost no patterns to exploit and adds its own small overhead on top. This is the most important practical fact about compression: it only helps when unexploited redundancy remains. Your exponent intuition applies here — compression ratios multiply, so compressing already-compressed data gives you a ratio near 1×, meaning almost no reduction.
+Here is an example: “the ferry leaves the pier, the ferry leaves the lake”.
 
-**Archive formats** like ZIP, TAR, and 7z serve a second purpose beyond compression: bundling. They package an entire folder hierarchy — multiple files and subfolders at any nesting depth — into a single file, which is far easier to transfer or attach to an email than a loose collection. ZIP does both operations simultaneously (bundle and compress). TAR bundles without compressing; a separate compression step (gzip or bzip2) then compresses the bundle, producing filenames like `.tar.gz` — "bundled, then compressed." Password-protecting an archive encrypts its contents so they cannot be read without the correct key, adding privacy for sensitive files in transit. Together, compression and archiving are two distinct operations that often happen to travel together in common formats.
+1. What is repeated? “the ferry leaves the”.
+2. Call it 1.
+3. Write: “1 pier, 1 lake”.
+4. Write the list: 1 = the ferry leaves the.
+5. Count. Before there were 52 characters. Now there are 14, plus a list of 24.
+6. Go back: put the words in for 1. Every letter is there.
+
+So this method is lossless, which means that nothing is lost.
+
+Where nothing is repeated, nothing gets shorter. JPG, MP3 and MP4 files have done this work already. They also left out detail, which is called lossy. So zip texts and tables to make them small. Zip photos only to make one file of many.
+
+On Windows, right-click the folder. Choose Show more options, then Send to, then Compressed (zipped) folder. To unpack, choose Extract All. On a Mac, Control-click and choose Compress. A double-click unpacks. Systems change, so look it up when yours looks different.
+
+Extract the files before you work in them. A change inside the archive can get lost.
+
+A ZIP file is no lock and no guard. Anybody can open it, and a harmful program can lie inside.
+
+No machine can shrink every file. There are fewer short files than long ones.

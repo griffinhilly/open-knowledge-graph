@@ -1,0 +1,200 @@
+{
+ "title": "Measuring unemployment",
+ "intro": "You are learning how the U.S. survey counts who is employed, unemployed or not in the labor force, and how the rates are worked out.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which group it is.",
+   "next": "Ask about paid work. If none, ask whether the person looked and could start."
+  },
+  "no-job-is-unemployed": {
+   "means": "You counted somebody without a job as unemployed. In daily talk it means that.",
+   "next": "Ask whether they looked in the last four weeks."
+  },
+  "few-hours-do-not-count": {
+   "means": "You did not count a small job as work. The person may want more.",
+   "next": "One hour of paid work is enough."
+  },
+  "away-means-no-job": {
+   "means": "You took somebody who was away from work for jobless. They are not at work this week.",
+   "next": "Ask whether they have a job to go back to."
+  },
+  "stopped-looking-overlooked": {
+   "means": "You kept somebody who stopped looking among the unemployed. That person still has no job.",
+   "next": "Ask what they did to find work in the last four weeks."
+  },
+  "wrong-whole": {
+   "means": "You may have divided by all people, or by the employed. Several totals are given.",
+   "next": "For the unemployment rate, divide by the labor force."
+  },
+  "wrong-part": {
+   "means": "You used another number on top. The numbers stand close together.",
+   "next": "Ask: unemployed, or in the labor force?"
+  },
+  "lower-is-better": {
+   "means": "You took a falling rate for new jobs. Lower sounds good.",
+   "next": "Ask whether the number of employed people rose."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "which-group": {
+   "title": "Which group?",
+   "about": "This checks that you can put a person in the right group of the survey."
+  },
+  "work-out-the-rate": {
+   "title": "Work out the rate",
+   "about": "This checks that you can work out both rates and say what they do not show."
+  },
+  "a-village-survey": {
+   "title": "A village survey",
+   "materials": "paper and pencil",
+   "setup": "A made-up village has {counts}. Everybody is 16 or older.",
+   "say": "Draw three boxes and write in the numbers: employed, unemployed, not in the labor force.\nWork out the labor force, the unemployment rate and the participation rate.\nNow {event}. Do it again.\nWhich rate moved more? Is the village better off?\nName two people who are hard to put in a box, and decide by the rule.\nCheck your first rates: {check}.",
+   "watch": [
+    {
+     "see": "If your rate is far too high:",
+     "means": "Those not looking are among the unemployed.",
+     "next": "Cross out everybody who did not look in four weeks."
+    },
+    {
+     "see": "If you divide by the whole village:",
+     "means": "It is the largest number.",
+     "next": "The rate asks only about the labor force."
+    },
+    {
+     "see": "If the rate falls and you write “good news”:",
+     "means": "Often it is.",
+     "next": "Ask whether the box of the employed grew."
+    }
+   ]
+  },
+  "a-headline-that-does-not-mislead": {
+   "title": "A fair headline",
+   "materials": "paper and pencil",
+   "setup": "Made-up figures for {place}, last year and this year:\n{figures}.",
+   "say": "Write a headline that uses the unemployment rate only.\nWrite one that uses participation only.\nWhich of the two would {who} like?\nWrite a fair third headline, with both figures, in at most twelve words.\nAdd two sentences for readers who do not know the words.\nWrite the one figure you still miss.",
+   "watch": [
+    {
+     "see": "If a headline says why it happened:",
+     "means": "Figures show what, not why.",
+     "next": "Take out “because,” or name a source."
+    },
+    {
+     "see": "If your fair headline is dull:",
+     "means": "Fair may be interesting.",
+     "next": "Begin with what surprised you."
+    },
+    {
+     "see": "If your two sentences are full of new words:",
+     "means": "The words come from the page.",
+     "next": "Say it to somebody ten years old."
+    }
+   ],
+   "values": {
+    "unemployment 9, then 7 percent; participation 64, then 60 percent": "Unemployment 9, then 7 percent. Participation 64, then 60 percent",
+    "unemployment 5, then 6 percent; participation 58, then 62 percent": "Unemployment 5, then 6 percent. Participation 58, then 62 percent",
+    "unemployment 4, then 4 percent; participation 66, then 61 percent": "Unemployment 4, then 4 percent. Participation 66, then 61 percent",
+    "unemployment 8, then 5 percent; participation 60, then 62 percent": "Unemployment 8, then 5 percent. Participation 60, then 62 percent"
+   }
+  }
+ },
+ "lines": {
+  "group": "How does the U.S. survey count this person? (All are 16 or older.) Tap one. Then tap the check mark.",
+  "group.e": "Employed.",
+  "group.u": "Unemployed.",
+  "group.n": "Not in the labor force.",
+  "group.e1": "Any paid work counts. Wanting more does not change it.",
+  "group.e2": "He has a job to go back to.",
+  "group.e3": "Paid work counts before school.",
+  "group.e4": "Away from a job is not without a job.",
+  "group.e5": "She has a job, though she is not at work.",
+  "group.e6": "15 or more unpaid hours in a family business count.",
+  "group.e7": "Work counts before looking.",
+  "group.e8": "Working for yourself is work.",
+  "group.e9": "She worked for pay in that week.",
+  "group.e10": "Parental leave from a job.",
+  "group.u1": "He looked actively and could start.",
+  "group.u2": "On temporary layoff no search is needed.",
+  "group.u3": "Why he left does not matter. He is looking.",
+  "group.u4": "There is no upper age limit.",
+  "group.u5": "Students are counted like all others.",
+  "group.u6": "A short illness does not end the search.",
+  "group.u7": "Asking an agency is active looking.",
+  "group.u8": "A first job counts as well.",
+  "group.u9": "She took a step in the last four weeks.",
+  "group.n1": "No job, and he is not looking.",
+  "group.n2": "Neither working nor looking.",
+  "group.n3": "No step in four weeks. He is called a discouraged worker.",
+  "group.n4": "Hard work, but not paid work, and she is not looking.",
+  "group.n5": "Reading alone is not active looking.",
+  "group.n6": "She is not available now.",
+  "group.n7": "Neither working nor looking.",
+  "group.n8": "No job and no search.",
+  "group.n9": "Volunteer work is not counted as a job here.",
+  "group.n10": "He has not looked yet.",
+  "rate.i1": "What is the unemployment rate? Tap one. Then tap the check mark.",
+  "rate.i1.why": "The labor force is 95 + 5 = 100.\n5 of 100 is 5 percent.\nThe 60 others are left out.",
+  "rate.i2": "What is the unemployment rate? Tap one. Then tap the check mark.",
+  "rate.i2.why": "The labor force is 92 + 8 = 100.\n8 of 100 is 8 percent.\nThe 50 others are left out.",
+  "rate.i3": "What is the unemployment rate? Tap one. Then tap the check mark.",
+  "rate.i3.why": "The labor force is 188 + 12 = 200.\n12 of 200 is 6 percent.\nThe 100 others are left out.",
+  "rate.i4": "What is the unemployment rate? Tap one. Then tap the check mark.",
+  "rate.i4.why": "The labor force is 270 + 30 = 300.\n30 of 300 is 10 percent.\nThe 100 others are left out.",
+  "rate.i5": "What is the participation rate? Tap one. Then tap the check mark.",
+  "rate.i5.why": "The labor force is 57 + 3 = 60.\n60 of 100 is 60 percent.",
+  "rate.i6": "What is the participation rate? Tap one. Then tap the check mark.",
+  "rate.i6.why": "The labor force is 110 + 10 = 120.\n120 of 200 is 60 percent.",
+  "rate.i7": "What is the participation rate? Tap one. Then tap the check mark.",
+  "rate.i7.why": "The labor force is 135 + 15 = 150.\n150 of 250 is 60 percent.",
+  "rate.i8": "What is the participation rate? Tap one. Then tap the check mark.",
+  "rate.i8.why": "The labor force is 66 + 4 = 70.\n70 of 100 is 70 percent.",
+  "rate.i9": "What happens to the unemployment rate? Tap one. Then tap the check mark.",
+  "rate.i9.why": "From 10 to 5.3 percent: 10 of 190.\nThere is not one job more.",
+  "rate.i10": "What happens to the unemployment rate? Tap one. Then tap the check mark.",
+  "rate.i10.why": "From 10 to about 6 percent: 6 of 96.\nThere is not one job more.",
+  "rate.i11": "What happens to the unemployment rate? Tap one. Then tap the check mark.",
+  "rate.i11.why": "From 10 to about 6 percent: 18 of 288.\nThere is not one job more.",
+  "rate.i12": "What happens to the unemployment rate? Tap one. Then tap the check mark.",
+  "rate.i12.why": "From 5 to 0 percent: 0 of 76.\nThere is not one job more.",
+  "rate.i13": "Which way does the unemployment rate go? Tap one. Then tap the check mark.",
+  "rate.i13.why": "From 10 to 25 percent: 60 of 240. The rate can rise in a time of hope.",
+  "rate.i14": "Which way does the unemployment rate go? Tap one. Then tap the check mark.",
+  "rate.i14.why": "From 5 to about 9.5 percent: 20 of 210. The rate can rise in a time of hope.",
+  "rate.i15": "Which way does the unemployment rate go? Tap one. Then tap the check mark.",
+  "rate.i15.why": "From 25 to about 32 percent: 70 of 220. The rate can rise in a time of hope.",
+  "rate.i16": "What happens to the unemployment rate? Tap one. Then tap the check mark.",
+  "rate.i16.why": "Before, 10 of 100. Now 10 of 95, about 10.5 percent. The labor force has become smaller.",
+  "rate.i17": "About how high is the unemployment rate? Tap one. Then tap the check mark.",
+  "rate.i17.why": "6.9 / 170.5 is about 0.04 (Bureau of Labor Statistics).",
+  "rate.i18": "About how high is the participation rate? Tap one. Then tap the check mark.",
+  "rate.i18.why": "170.5 / 275.8 is about 0.62. 59 percent is the share of the employed (Bureau of Labor Statistics).",
+  "rate.i19": "What does this mean? Tap one. Then tap the check mark.",
+  "rate.i19.why": "Children, retired people and all who were not looking are not in this share.",
+  "rate.i20": "What should you suspect? Tap one. Then tap the check mark.",
+  "rate.i20.why": "A much smaller share takes part. Check the number of employed people.",
+  "rate.i21": "What is likely? Tap one. Then tap the check mark.",
+  "rate.i21.why": "A larger share takes part, and fewer of them are without work.",
+  "rate.i22": "What was forgotten? Tap one. Then tap the check mark.",
+  "rate.i22.why": "Babies, pupils and retired people have no job and are not unemployed.",
+  "rate.i23": "What is right? Tap one. Then tap the check mark.",
+  "rate.i23.why": "The headline rate does not show too few hours. A wider measure, U-6, does.",
+  "rate.i24": "What follows for the two rates? Tap one. Then tap the check mark.",
+  "rate.i24.why": "Another rule gives another number for the same people.",
+  "rate.i25": "Why does this work? Tap one. Then tap the check mark.",
+  "rate.i25.why": "A fairly drawn sample tells much about the whole, with a small margin of error.",
+  "rate.i26": "How can that be? Tap one. Then tap the check mark.",
+  "rate.i26.why": "The same number can hide other people. Many move in and out each month.",
+  "rate.i27": "What does the rate not show? Tap one. Then tap the check mark.",
+  "rate.i27.why": "Other figures of the survey tell how long.",
+  "rate.i28": "Which sentence is fair? Tap one. Then tap the check mark.",
+  "rate.i28.why": "The count is about paid work. It does not measure how much somebody does.",
+  "group.u10": "Asking friends for work is an active step."
+ },
+ "words": {
+  "Year 1: unemployment 8 percent, participation 66 percent. Year 2: unemployment 6 percent, participation 62 percent.": "Year 1: unemployment 8 percent, participation 66 percent.\nYear 2: unemployment 6 percent, participation 62 percent.",
+  "Year 1: unemployment 7 percent, participation 61 percent. Year 2: unemployment 5 percent, participation 63 percent.": "Year 1: unemployment 7 percent, participation 61 percent.\nYear 2: unemployment 5 percent, participation 63 percent."
+ }
+}

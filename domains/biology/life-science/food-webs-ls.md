@@ -27,42 +27,65 @@ status: validated
 # Food Webs
 
 ## Core Idea
-A food web is a diagram that shows all the interconnected food chains in an ecosystem. While a food chain shows a single path of energy flow (grass → rabbit → fox), a food web shows the full picture: most organisms eat more than one thing and are eaten by more than one predator. Food webs reveal how complex and interconnected an ecosystem really is — removing one species can affect many others through multiple pathways. The more connections a food web has, the more stable the ecosystem tends to be, because organisms have alternative food sources if one disappears.
+A food web shows how the food chains of a place are joined. Most living things eat several things and are eaten by several. Each arrow goes from the food to the one that eats it. So a change does not stop at one neighbor but runs on along the arrows, up and down. Several foods can help an eater through a loss, but that does not make a web safe against everything. A web tells you who eats whom, not how much.
 
 ## How It's Best Learned
-Start by reviewing simple food chains, then combine several that share organisms into a web. Have students build their own food web on a poster, starting with producers at the bottom and adding consumers with arrows showing energy flow. Then play a "removal game": pick one species and trace all the arrows connected to it — which other species would be affected? This exercise makes the concept of interconnection concrete. Use real local ecosystems when possible so students can relate to the organisms.
+1. Write three short food chains from one place.
+2. Write every kind only once, and join the chains.
+3. Check each arrow by reading it as “is eaten by.”
+4. Take one kind out, and mark each neighbor with + or -.
+5. Go on step by step. Where + and - meet, write a question mark.
+6. Say what the web does not show: how much, when, weather and shelter.
+
+If you get stuck, put a finger on one kind and ask only two things: Who feeds it? Who eats it? You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Thinking food chains and food webs are the same thing — a food chain is one linear path; a food web is many interconnected chains showing the full complexity.
-- Believing top predators are the most important species — every level matters; removing producers or decomposers would collapse the web entirely.
-- Assuming that if one prey species disappears, a predator simply switches to another — switching may not be possible if the alternative prey is also declining.
+- “An arrow shows who hunts whom.” It shows where the food goes.
+- “The effect stops at the neighbor.” It runs on.
+- “One loss ends everything.” Many eaters have other foods, up to a point.
+- “An eater can always switch.” The other food may run out too.
+- “The top hunter counts most.” Without producers nobody eats, yet a few hunters can change a whole place.
+- “The web shows everything.” It leaves out amounts, seasons and shelter.
 
 ## Questions
 
 ```yaml
-- question: "Why is a food web more accurate than a food chain in showing how energy moves through an ecosystem?"
+- question: "Algae feed snails and water fleas. Perch eat both. What does a web show here that one chain cannot?"
   type: multiple-choice
-  options: ["Because food webs are easier to draw", "Because food webs show that most organisms eat and are eaten by multiple species, not just one", "Because food chains only include producers", "Because food webs do not include decomposers"]
+  options: ["How many perch there are", "Two paths to the perch", "How old the algae are", "Which snail is quickest"]
   answer: 1
-  explanation: "A food chain shows just one linear path (e.g., grass → mouse → snake → hawk), but real ecosystems are far more complex. A mouse also eats seeds and berries, and it is also eaten by owls and foxes — not just snakes. A food web captures all of these connections, giving a much more realistic picture of how energy flows and how species depend on each other."
+  explanation: "One chain has room for one path only. The web shows both ways from algae to perch, so the perch may get by if one of them fails."
 
-- question: "If a food web has many interconnections, removing one species will typically collapse the entire ecosystem."
+- question: "If one kind vanishes from a food web, all the others vanish too."
   type: true-false
   answer: false
-  explanation: "Highly interconnected food webs tend to be more resilient, not less. If one prey species declines, predators may have alternative food sources to switch to. Simple food webs with few connections are more fragile — if a key species disappears, the whole chain can break. That said, losing certain species (like top predators or primary producers) can cause significant disruptions even in complex webs."
+  explanation: "Many eaters have other foods. Some losses change little and some change a lot. An example is the loss of the producers or of a kind on which many depend. The number of links alone does not tell which."
 
-- question: "In a food web, what would likely happen if a disease wiped out the primary producers?"
+- question: "Grass is eaten by rabbits and voles. Foxes eat both, and owls eat voles. Most rabbits die. What happens to the owls? Name both paths."
   type: short-answer
-  answer: "All consumers would be affected because producers are the base of the food web. Herbivores would lose their food source and decline. Carnivores that eat herbivores would then decline as their prey disappears. Decomposers would temporarily increase (processing dead organisms) but would eventually decline too. The entire ecosystem would collapse without its energy base."
-  explanation: "This illustrates that producers are the foundation of all food webs because they convert sunlight into the food that supports every other organism. Without them, no consumer has an energy source, and the ecosystem cannot sustain itself."
+  answer: "More grass is left for voles, which is good for owls. But foxes now hunt more voles, which is bad for owls. The web alone cannot say which is stronger."
+  explanation: "To know it, one would have to count voles, foxes and owls for some years."
 ```
 
 ## Explainer
 
-You already know that a food chain shows a straight line of who eats whom: grass → grasshopper → frog → snake → hawk. But in real ecosystems, feeding relationships are rarely that simple. The grasshopper also eats flowers and leaves. The frog eats many types of insects, not just grasshoppers. The snake is eaten by hawks but also by eagles and raccoons. A food web captures all of these overlapping relationships in one diagram, painting a much more realistic picture of how an ecosystem works.
+A food chain is one path of food. A food web is all the paths of a place joined together. Each arrow goes from the food to the eater.
 
-In a food web, arrows point from the organism being eaten to the organism doing the eating — the direction of energy flow. Producers (plants) sit at the bottom with many arrows pointing up to the herbivores that eat them. Herbivores have arrows pointing to the various carnivores that eat them. Omnivores connect to both producers and consumers. Decomposers connect to everything, because they break down dead organisms at every level. The result looks like a tangled net of connections — which is exactly the point.
+Living things that make their own food are producers. Those that eat producers are primary consumers, and those that eat them are secondary consumers. Each step is a trophic level. Decomposers break down the dead from all levels.
 
-The complexity of a food web is actually a source of strength for an ecosystem. If a rabbit population declines due to disease, a fox that eats rabbits might also eat mice, birds, and berries. The fox can survive the rabbit shortage by relying on its other food sources. In a simple food chain with only one path, losing any species breaks the entire chain. In a richly connected food web, the ecosystem can absorb shocks because organisms have alternatives. Ecologists call this resilience — the ability of an ecosystem to withstand disturbances without collapsing.
+Worked example: kelp → urchin → otter, off the west coast of North America.
 
-However, resilience has limits. If you remove a species that many other species depend on — like a primary producer or a top predator — the effects can cascade through the entire web. When wolves were eliminated from Yellowstone National Park, elk populations exploded because nothing was keeping them in check. The elk overgrazed riverside plants, which caused streambanks to erode and river habitat to degrade, which harmed fish and beaver populations. Reintroducing wolves in 1995 reversed these cascading effects. This famous example shows that food webs are not just diagrams on paper — they are maps of how ecosystems hold together, and understanding them helps us predict what happens when they are disrupted.
+1. People hunted otters for fur until few were left.
+2. Urchins had fewer enemies.
+3. More urchins ate more kelp.
+4. With the kelp, many fish lost their shelter.
+5. Where otters came back, kelp often came back too.
+6. But some kelp forests do well without otters, so something else keeps the urchins few there.
+
+A kind that matters far more than its numbers show is a keystone species.
+
+Yellowstone tells a similar story. Wolves came back in 1995. About 17,000 elk were counted in the north then, 3,915 in 2013 and 6,673 in 2022. Wolves, bears, cougars, hunters and drought all had a part. Willows grew taller in some places. How much is due to wolves is still argued about.
+
+Two paths can pull one kind in opposite ways. Then the web gives you a question, not an answer.
+
+At each step only about a tenth of the energy is built into the next body. So there are few hunters at the end. Other foods help an eater as long as they last. No web is safe against the loss of its producers.

@@ -1,0 +1,190 @@
+{
+ "title": "Supply and demand",
+ "intro": "You are learning how buyers and sellers react to a price. You also learn what moves a whole curve of demand or supply.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which change it is.",
+   "next": "Ask whom it touches: buyers or sellers."
+  },
+  "price-shifts-the-curve": {
+   "means": "You took a change of the price for a shift. More or less is bought in both cases.",
+   "next": "Ask whether it was the good's own price."
+  },
+  "shift-taken-for-movement": {
+   "means": "You took a shift for a movement along the curve. The quantity changes in both cases.",
+   "next": "Ask whether buyers would want another amount at the old price."
+  },
+  "buyers-and-sellers-mixed": {
+   "means": "You put the event on the other side of the market. In the end both sides feel it.",
+   "next": "Ask who feels it first."
+  },
+  "direction-turned": {
+   "means": "You may have turned the direction around. More and less are close together.",
+   "next": "If sellers offer more, ask whether the price goes up or down."
+  },
+  "related-goods-mixed": {
+   "means": "You mixed up goods used together and goods used instead. Both are related.",
+   "next": "Ask: instead of it, or along with it?"
+  },
+  "shortage-surplus-mixed": {
+   "means": "You mixed up shortage and surplus. In both, the two sides do not match.",
+   "next": "Ask who goes home empty: buyers or sellers."
+  },
+  "adds-or-takes-one-side": {
+   "means": "You took one column for the answer. The number stands in the table.",
+   "next": "Compare both columns."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "curve-or-point": {
+   "title": "Curve or point?",
+   "about": "This checks that you can tell a shift of a curve from a movement along it."
+  },
+  "work-out-the-market": {
+   "title": "Work out the market",
+   "about": "This checks that you can find a price, a shortage or a surplus and say what to expect."
+  },
+  "news-of-the-day": {
+   "title": "News of the day",
+   "materials": "paper and pencil",
+   "setup": "Made-up news: {news}. The market is {market}.",
+   "say": "Whom does it touch first, buyers or sellers?\nIs it the good's own price or something else?\nDraw a falling line for demand and a rising one for supply. Mark where they meet.\nDraw the line that shifts, left or right.\nDoes price go up or down? Does quantity go up or down?\nWrite a chain of three sentences with “so.”\nName one thing that could change the result.\nThen check: {check}.",
+   "watch": [
+    {
+     "see": "If both lines move:",
+     "means": "In the end all feel one event.",
+     "next": "Move only the one that is touched first."
+    },
+    {
+     "see": "If a line moves because the price changed:",
+     "means": "The price is the result here.",
+     "next": "Begin with the event, not with the price."
+    },
+    {
+     "see": "If you cannot tell left from right:",
+     "means": "The picture is new to you.",
+     "next": "Think: right means more at each price, left means less."
+    }
+   ]
+  },
+  "a-market-on-paper": {
+   "title": "A market on paper",
+   "materials": "squared paper, a pencil and a second color",
+   "setup": "Invent a market for {good}.",
+   "say": "Make a table with five prices. At each, write how many are wanted and offered.\nAs price rises, wanted goes down and offered goes up.\nDraw both curves, with price upward and quantity to the right.\nMark the price where they meet, a shortage and a surplus.\nWrite news that shifts one curve, for example: {news}.\nDraw the new curve in the second color and write the new price.\nWho is glad, and who is not?",
+   "safety": "Invent the market. Sell nothing and tell nobody to buy anything.",
+   "watch": [
+    {
+     "see": "If the curves do not meet:",
+     "means": "The numbers lie too far apart.",
+     "next": "Bring the middle row together."
+    },
+    {
+     "see": "If the new price is where the old one was:",
+     "means": "Only one point was moved.",
+     "next": "Move every point of the curve by the same amount."
+    },
+    {
+     "see": "If all are glad:",
+     "means": "A price has two sides.",
+     "next": "Ask a buyer and a seller."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "curve": "What changes first? Tap one. Then tap the check mark.",
+  "curve.D": "Demand: the whole demand curve shifts.",
+  "curve.S": "Supply: the whole supply curve shifts.",
+  "curve.d": "Quantity demanded: along the demand curve.",
+  "curve.s": "Quantity supplied: along the supply curve.",
+  "curve.D1": "Tastes change. At each price more are wanted.",
+  "curve.D2": "Buyers want more at the same price.",
+  "curve.D3": "More buyers at each price.",
+  "curve.D4": "The price of a substitute has changed, not that of coffee.",
+  "curve.D5": "Income changes what people want at each price.",
+  "curve.D6": "This is an expectation of buyers.",
+  "curve.D7": "Ink is used together with printers.",
+  "curve.S1": "Sellers can offer less at each price.",
+  "curve.S2": "The cost of an input falls.",
+  "curve.S3": "Technology lets sellers offer more.",
+  "curve.S4": "More sellers at each price.",
+  "curve.S5": "Each can now costs the maker more.",
+  "curve.S6": "An input of the sellers has become dearer.",
+  "curve.S7": "Nature lets sellers offer more.",
+  "curve.d1": "The good's own price changed.",
+  "curve.d2": "Along the same curve, less is bought.",
+  "curve.d3": "Cheaper, so more is wanted.",
+  "curve.d4": "The price of the ride itself changed.",
+  "curve.d5": "The price brought the buyers.",
+  "curve.d6": "Own price up, quantity demanded down.",
+  "curve.d7": "Nothing changed but the price.",
+  "curve.s1": "The price makes sellers offer more.",
+  "curve.s2": "Own price down, quantity supplied down.",
+  "curve.s3": "He answers to the price.",
+  "curve.s4": "The hives are as before. The price is lower.",
+  "curve.s5": "A higher price draws out more.",
+  "curve.s6": "Less is offered at the lower price.",
+  "curve.s7": "The price moved the potter along the curve.",
+  "market.i1": "At which price do both sides match? Tap one. Then tap the check mark.",
+  "market.i1.why": "At $8 buyers want 30 and sellers offer 30. This is called the equilibrium price.",
+  "market.i2": "At which price do both sides match? Tap one. Then tap the check mark.",
+  "market.i2.why": "At $3 buyers want 60 and sellers offer 60. This is called the equilibrium price.",
+  "market.i3": "At which price do both sides match? Tap one. Then tap the check mark.",
+  "market.i3.why": "At $20 buyers want 25 and sellers offer 25. This is called the equilibrium price.",
+  "market.i4": "At which price do both sides match? Tap one. Then tap the check mark.",
+  "market.i4.why": "At $3 buyers want 36 and sellers offer 36. This is called the equilibrium price.",
+  "market.i5": "What is there at a price of $4? Tap one. Then tap the check mark.",
+  "market.i5.why": "Wanted 50, offered 10: buyers go home empty.",
+  "market.i6": "What is there at a price of $5? Tap one. Then tap the check mark.",
+  "market.i6.why": "Wanted 30, offered 90: sellers keep goods.",
+  "market.i7": "What is there at a price of $10? Tap one. Then tap the check mark.",
+  "market.i7.why": "Wanted 55, offered 20: buyers go home empty.",
+  "market.i8": "What is there at a price of $7? Tap one. Then tap the check mark.",
+  "market.i8.why": "Wanted 20, offered 50: sellers keep goods.",
+  "market.i9": "What do supply and demand lead you to expect? Tap one. Then tap the check mark.",
+  "market.i9.why": "Supply shifts to the left. At the old price there is now a shortage.",
+  "market.i10": "What do supply and demand lead you to expect? Tap one. Then tap the check mark.",
+  "market.i10.why": "Supply shifts to the right. Sellers offer more at each price.",
+  "market.i11": "What do supply and demand lead you to expect? Tap one. Then tap the check mark.",
+  "market.i11.why": "Demand shifts to the right. Buyers want more at each price.",
+  "market.i12": "What do supply and demand lead you to expect? Tap one. Then tap the check mark.",
+  "market.i12.why": "Demand shifts to the left. Fewer want to go at each price.",
+  "market.i13": "Which sentence is right? Tap one. Then tap the check mark.",
+  "market.i13.why": "Bus and taxi are substitutes. For buses only the quantity demanded changes, for it is their own price.",
+  "market.i14": "Which sentence is right? Tap one. Then tap the check mark.",
+  "market.i14.why": "They are complements, used together. For consoles it is a movement along the curve.",
+  "market.i15": "Which sentence is right? Tap one. Then tap the check mark.",
+  "market.i15.why": "A substitute is wanted more. For butter only the quantity demanded falls.",
+  "market.i16": "Which sentence is right? Tap one. Then tap the check mark.",
+  "market.i16.why": "Camera and film are complements. Sellers may later answer to a higher price, along their curve.",
+  "market.i17": "How would an economist say it? Tap one. Then tap the check mark.",
+  "market.i17.why": "The own price moves you along the curve. “Demand” means the whole curve.",
+  "market.i18": "Where is the slip? Tap one. Then tap the check mark.",
+  "market.i18.why": "At the old price goods would be left over, so sellers go down with the price.",
+  "market.i19": "Does this break the law of demand? Tap one. Then tap the check mark.",
+  "market.i19.why": "The law holds when all else stays the same. Here the rain changed.",
+  "market.i20": "What are instant noodles for them? Tap one. Then tap the check mark.",
+  "market.i20.why": "“Inferior” is only a term: demand falls when income rises. It does not say that the food is bad.",
+  "market.i21": "What tells you that $20 is below the price where both sides match? Tap one. Then tap the check mark.",
+  "market.i21.why": "A shortage. The organizers may still choose $20, so that more people can afford it.",
+  "market.i22": "What helps you decide? Tap one. Then tap the check mark.",
+  "market.i22.why": "Price up and quantity down points to supply. Price up and quantity up points to demand.",
+  "market.i23": "What has happened? Tap one. Then tap the check mark.",
+  "market.i23.why": "The price did not change, so it cannot be a movement along the curve.",
+  "market.i24": "What does the case show? Tap one. Then tap the check mark.",
+  "market.i24.why": "With many sellers no one alone sets the price. With a single seller it is different.",
+  "curve.D8": "Tastes change. At each price more yarn is wanted.",
+  "curve.S8": "There are fewer sellers at each price."
+ },
+ "words": {
+  "Scarves, price, wanted, offered: $4: 50 and 10, $6: 40 and 25, $8: 30 and 30, $10: 20 and 45.": "Scarves, price, wanted, offered:\n$4: 50 and 10\n$6: 40 and 25\n$8: 30 and 30\n$10: 20 and 45",
+  "Melons, price, wanted, offered: $2: 80 and 20, $3: 60 and 60, $4: 45 and 70, $5: 30 and 90.": "Melons, price, wanted, offered:\n$2: 80 and 20\n$3: 60 and 60\n$4: 45 and 70\n$5: 30 and 90",
+  "Mugs, price, wanted, offered: $3: 36 and 36, $5: 30 and 42, $7: 20 and 50, $9: 10 and 60.": "Mugs, price, wanted, offered:\n$3: 36 and 36\n$5: 30 and 42\n$7: 20 and 50\n$9: 10 and 60",
+  "Kites, price, wanted, offered: $5: 70 and 10, $10: 55 and 20, $15: 40 and 22, $20: 25 and 25.": "Kites, price, wanted, offered:\n$5: 70 and 10\n$10: 55 and 20\n$15: 40 and 22\n$20: 25 and 25"
+ }
+}

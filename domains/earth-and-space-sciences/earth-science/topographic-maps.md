@@ -25,64 +25,71 @@ status: validated
 # Reading Topographic Maps
 
 ## Core Idea
-A topographic map shows the shape of the land on a flat sheet by using contour lines, which connect points of equal elevation. The contour interval is the change in elevation between neighboring lines. Lines that are close together show steep slopes, and lines that are far apart show gentle slopes. With a few rules, a reader can find hills, valleys, depressions, and the direction streams flow, and can calculate how steep the land is.
+A topographic map shows you the shape of the land with contour lines. Every point on one contour line has the same height. From one line to the next the height changes by the same step, the contour interval. Lines close together mean steep ground, and lines far apart mean gentle ground. Loops, bends and numbers then show you hills, hollows, valleys and streams.
 
 ## How It's Best Learned
-Build a clay hill in a clear container, add water in equal depth steps, and trace each waterline from above onto plastic; the tracings become a contour map. Then have students practice on real maps, such as U.S. Geological Survey quadrangles, by finding the highest point, the steepest slope, and which way a stream flows. Finish by drawing a profile, a side view of the land along a line across the map.
+1. Make a hill of modeling clay as high as your thumb, with one steep side, in a flat dish.
+2. Mark steps of one centimeter on a stick, and scratch a line round the hill at each step.
+3. Look straight down with one eye and draw the rings.
+4. Where are they close? Which side was that?
+5. Press a valley into the side. What do the rings do there?
+6. On a real map find the interval, a hill and a stream.
+
+If you get stuck, put a finger on one line and say: all along here the height is the same. Instead of step 2 you may pour in cold water one centimeter at a time and scratch along the edge. Pour the water away when you finish, and leave no dish of water near a small child. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Contour lines show roads or trails. (They are imaginary lines of equal elevation; roads and trails use different symbols.)
-- Contour lines that are close together mean the land is high. (Close spacing means the land is steep; height is read from the labeled elevations.)
-- A V-shaped bend in a contour line points downstream. (Where contours cross a stream, the V points upstream, toward higher ground.)
+- “A contour line is a path.” It joins places of the same height.
+- “Close lines mean high ground.” They mean steep ground.
+- “The V at a stream shows the flow.” It points upstream.
+- “A loop is always a hill.” With ticks inside it is a hollow.
+- “I know the exact height between two lines.” You know only that it lies between them.
 
 ## Questions
 
 ```yaml
-- question: "On a topographic map, where is the land steepest?"
+- question: "On one map, slope A has a contour line every 2 millimeters and slope B every 9 millimeters. What do you know?"
   type: multiple-choice
-  options:
-    - "Where the contour lines are farthest apart"
-    - "Where the contour lines are closest together"
-    - "Where the contour lines form a closed circle"
-    - "Where the contour lines have the highest labels"
+  options: ["A lies higher than B", "A is steeper than B", "A is longer than B", "A faces the north"]
   answer: 1
-  explanation: "Each line marks the same change in elevation. When lines are packed tightly, the land rises a lot over a short horizontal distance, which means a steep slope."
+  explanation: "The same step of height comes after a shorter way on A. Which slope lies higher is told only by the numbers on the lines."
 
-- question: "A map has a contour interval of 20 m. Point A is on the 340 m contour, and point B is on the 420 m contour. The two points are 2 km apart. What is the average gradient between them?"
+- question: "The interval is 20 meters. Point A is on the 340 line, point B on the 420 line, 2 kilometers away. How many steps lie between them, and what is the average gradient?"
   type: short-answer
-  answer: "The elevation difference is 420 − 340 = 80 m. Gradient = 80 m ÷ 2 km = 40 m per km."
-  explanation: "Gradient is the change in elevation divided by the horizontal distance. Map units must be stated clearly; here the answer is 40 meters of rise per kilometer."
+  answer: "4 steps of 20 meters, so 80 meters. 80 meters ÷ 2 kilometers = 40 meters per kilometer."
+  explanation: "Average means that single parts can be steeper or flatter. The spacing of the lines on the way shows where."
 
-- question: "Where a contour line crosses a stream, it bends into a V that points upstream."
+- question: "Contour lines bend into a V at a stream, and the V points the way the water flows."
   type: true-false
-  answer: true
-  explanation: "A stream sits in a valley. Following one elevation line toward the stream, you must go up the valley to stay at the same height, so the line bends in a V that points uphill, toward where the stream comes from."
+  answer: false
+  explanation: "It points upstream. The stream bed is lower than its banks. To keep one height, the line has to go up the valley, cross and come back."
 
-- question: "A set of closed contour loops has short tick marks (hachures) on the inside of the innermost loop. What does this show?"
+- question: "A closed loop has small ticks on its inside. What does it show?"
   type: multiple-choice
-  options:
-    - "A hilltop"
-    - "A depression, such as a crater or sinkhole"
-    - "A lake"
-    - "A cliff"
-  answer: 1
-  explanation: "Plain closed loops show a hill. Hachure marks pointing inward show that the land goes down inside the loop, which is a depression."
+  options: ["A hollow in the ground", "The flat top of a hill", "A lake with a steep shore", "A wood with a fence"]
+  answer: 0
+  explanation: "The ticks, called hachures, point down into the hollow. A loop without ticks is a hill."
 ```
 
 ## Explainer
-Imagine slicing a hill with a set of flat, evenly spaced cuts, like a loaf of bread laid on its side. Each cut makes an outline at one exact height. If you look down on all the outlines from above and draw them on paper, you have a **topographic map**.
+Imagine an island hill while the sea rises 10 meters at a time. It leaves a line of foam at each level. Seen from above, these lines make a topographic map.
 
-Each line on the map is a **contour line**. Every point on one contour line has the same elevation, usually measured above sea level. The **contour interval** is the difference in elevation between neighboring lines, such as 10 meters or 20 feet. To make maps easier to read, every fifth line is usually darker and labeled with its elevation. These are called **index contours**.
+Each is a contour line, joining places of one height. Height above sea level is called elevation, and the differences in height across the land are called relief. The step from line to line is the contour interval. Each fifth line, the index contour, is dark and has a number.
 
-A few rules let you read the land.
+Close lines mean steep ground, since you gain a step after a short way. Closed loops are hills, but with small ticks, called hachures, they show a hollow, or depression. Lines do not cross on ordinary ground, since a place has one height. At a stream they make a V that points upstream, because the stream bed is lower than its banks.
 
-- **Spacing shows steepness.** Lines close together mean a steep slope. Lines far apart mean gentle or flat ground.
-- **Closed loops show hills.** The smallest closed loop marks the top. If the loop has small tick marks, called hachures, pointing inward, it shows a depression instead.
-- **Lines do not cross.** A point on the ground has only one elevation. At a vertical cliff, lines can run together, and only a rare overhanging cliff makes them cross.
-- **Lines bend upstream.** Where contours cross a stream, they form a V that points uphill. This tells you which way the water flows: away from the point of the V.
+The scale tells how much ground one centimeter stands for. The gradient is the height gained divided by the distance.
 
-You can also measure. The **map scale** relates distance on the map to distance on the ground. A scale of 1:24,000 means 1 centimeter on the map equals 24,000 centimeters, or 240 meters, on the ground. To find the **gradient**, or steepness, divide the change in elevation by the horizontal distance. If a trail climbs from 300 meters to 500 meters over 4 kilometers, the gradient is 200 m ÷ 4 km = 50 m per km.
+Worked example: from the lake to the lookout, with an interval of 20 meters.
 
-A **profile** shows the land from the side. Draw a straight line across the map, mark where it crosses each contour, and plot those elevations on a graph. The result is a side view of the hills and valleys along that line.
+1. The lake lies at 300.
+2. You cross 320, 340, 360 and 380 and reach the lookout on 400.
+3. That is 5 steps, or 100 meters.
+4. The way is 10 centimeters on the map, which at 1:24,000 is 2.4 kilometers.
+5. 100 ÷ 2.4 is about 42 meters per kilometer.
+6. The lines are closest near the end, so there it is steepest.
 
-Hikers, engineers, and geologists use these maps to plan routes, choose building sites, and study how water shapes the land. Today the same information is often stored as digital elevation data, but the rules for reading contours remain the same.
+A profile shows the same way seen from the side.
+
+The map does not tell the exact height between two lines. It can miss bumps smaller than one step, and changes since it was made.
+
+Hikers, builders and people who plan for floods all use it.

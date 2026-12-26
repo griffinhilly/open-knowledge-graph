@@ -1,0 +1,189 @@
+{
+ "title": "The Coriolis effect",
+ "intro": "You are learning why things that travel a long way over the turning Earth seem to bend, and when that matters.",
+ "errors": {
+  "turns-to-the-other-side": {
+   "means": "You may have mixed up the hemispheres, or looked from the front.",
+   "next": "Stand so that the wind pushes your back. North of the equator it is turned toward your right hand."
+  },
+  "sees-no-turn": {
+   "means": "You may think that air follows only the difference in pressure.",
+   "next": "Ask how far and how long it travels."
+  },
+  "thinks-it-is-equal-everywhere": {
+   "means": "You may know which side it turns to, but not how strongly.",
+   "next": "Picture how fast the ground turns like a disc at that place."
+  },
+  "sees-it-near-the-equator": {
+   "means": "You may be thinking of how fast the ground moves at the equator.",
+   "next": "What counts is the turning like a disc, and for level motion there is none at the equator."
+  },
+  "thinks-it-always-counts": {
+   "means": "The rule holds everywhere, but it does not always make a difference you can see.",
+   "next": "Ask how long the motion lasts."
+  },
+  "thinks-it-never-counts": {
+   "means": "You may be applying the story about the sink to everything.",
+   "next": "Check for hundreds of kilometers and many hours."
+  },
+  "thinks-there-is-none": {
+   "means": "You may be mixing up “tiny” and “none”.",
+   "next": "Ask: is it moving, and is it away from the equator?"
+  },
+  "mixes-up-the-cause": {
+   "means": "You may have picked another thing that affects wind.",
+   "next": "Ask what would change if the Earth stood still."
+  }
+ },
+ "tasks": {
+  "turn-the-paper": {
+   "title": "Turn the paper",
+   "materials": "a paper circle, folded four times into 16 equal slices and opened again, a larger sheet of paper, two colored pencils and a ruler",
+   "setup": "Lay the circle on the larger sheet and draw round it, so that it can turn in its place.\nMake one mark on the larger sheet, just outside the circle. The straight path, as seen from space, runs from the middle to this mark.",
+   "say": "Lay the ruler from the middle to the mark. Put a dot on the circle 1 cm from the middle.\nTurn the circle {t} by one slice. Lay the ruler to the same mark again and put a dot at 2 cm.\nGo on like this to the edge, then join the dots.\nWalk along the line in your mind, from the middle outward. To which side does it bend? Expected: {s}.\nThis is the {h} hemisphere, seen from above its pole.\nDo it again in the other color for a slower thing: turn two slices for each dot. What changes?\nWho sees a straight line, and who a bent one?\nWhat does the disc not show? Think of the equator.",
+   "watch": [
+    {
+     "see": "If your line came out straight:",
+     "means": "The circle was not turned between the dots.",
+     "next": "Turn it by one slice before each dot, and lay the ruler to the same mark."
+    },
+    {
+     "see": "If you read left where the line bends right:",
+     "means": "Left and right are judged from the start of the line, looking ahead.",
+     "next": "Turn the paper so that the line starts at you and runs away from you."
+    },
+    {
+     "see": "If you wrote that something pushed the line aside:",
+     "means": "Every dot lies on the straight way to the mark.",
+     "next": "Name what turned."
+    },
+    {
+     "see": "When the slower thing bends more:",
+     "means": "The disc turns farther in the longer time.",
+     "next": "Say why a thrown ball is hardly turned, but a storm is turned a lot."
+    }
+   ],
+   "safety": "Keep the pencil flat and away from your face."
+  },
+  "mend-the-weather-text": {
+   "title": "Mend the weather page",
+   "materials": "paper and pencil",
+   "setup": "A weather page says:\n“{x}”",
+   "say": "What is wrong? Draw a small map with arrows.\nSay what is true, with the side, the place and the size.\nCheck with: {e}.\nRewrite the sentence so that it is right and as short.\nGive an example in which the old sentence would fail.",
+   "watch": [
+    {
+     "see": "If you only swapped the side:",
+     "means": "Sometimes the size or the cause is wrong, not the side.",
+     "next": "Ask how large it is, how long it lasts and what drives it."
+    },
+    {
+     "see": "If you wrote “right” when you meant east:",
+     "means": "Right depends on where the thing is heading.",
+     "next": "Draw the arrow and picture yourself standing on it."
+    },
+    {
+     "see": "If you mended it with “not always”:",
+     "means": "A mended sentence says when and where.",
+     "next": "Name a latitude or a size."
+    },
+    {
+     "see": "When you wonder why water in a video drained differently on each side of the equator:",
+     "means": "The person pouring can give the water a twist.",
+     "next": "Plan a fair test for it."
+    }
+   ]
+  },
+  "which-way-does-it-bend": {
+   "title": "Which way does it bend?",
+   "about": "This checks that you can find the side and the strength of the turning."
+  },
+  "does-it-matter-here": {
+   "title": "Does it matter here?",
+   "about": "This checks that you can judge when the Coriolis effect is large enough to notice."
+  }
+ },
+ "lines": {
+  "bend.i1": "Which way does this wind turn aside? Tap one. Then tap the check mark.",
+  "bend.i1.why": "Facing north, your right hand points east.",
+  "bend.i2": "Which way does this wind turn aside? Tap one. Then tap the check mark.",
+  "bend.i2.why": "Facing south, your right hand points west.",
+  "bend.i3": "Which way does this wind turn aside? Tap one. Then tap the check mark.",
+  "bend.i3.why": "South of the equator it is the left hand: west.",
+  "bend.i4": "Which way does this wind turn aside? Tap one. Then tap the check mark.",
+  "bend.i4.why": "Facing east, your left hand points north.",
+  "bend.i5": "In which hemisphere does it drift? Tap one. Then tap the check mark.",
+  "bend.i5.why": "Facing west, north is on the right: northern hemisphere.",
+  "bend.i6": "In which hemisphere does it drift? Tap one. Then tap the check mark.",
+  "bend.i6.why": "Facing south, east is on the left: southern hemisphere.",
+  "bend.i7": "Where has the ship measured? Tap one. Then tap the check mark.",
+  "bend.i7.why": "Facing east, south is on the right.",
+  "bend.i8": "Air streams toward a low in Canada. How does it end up circling? Tap one. Then tap the check mark.",
+  "bend.i8.why": "Each stream is turned to its right and so passes the middle on one side.",
+  "bend.i9": "Air streams toward a low off Chile. How does it end up circling? Tap one. Then tap the check mark.",
+  "bend.i9.why": "In the south each stream is turned to its left.",
+  "bend.i10": "Air streams out of a high over France. How does it circle? Tap one. Then tap the check mark.",
+  "bend.i10.why": "Outward and to the right makes clockwise.",
+  "bend.i11": "A satellite picture shows a storm that turns clockwise around its low. Where is it? Tap one. Then tap the check mark.",
+  "bend.i11.why": "Lows turn clockwise only south of the equator, when they are large.",
+  "bend.i12": "Two equal winds blow, at 15° and at 60° north. Which one is turned more strongly? Tap one. Then tap the check mark.",
+  "bend.i12.why": "The effect grows toward the pole.",
+  "bend.i13": "Where is a level wind not turned aside at all? Tap one. Then tap the check mark.",
+  "bend.i13.why": "There the ground does not turn like a disc under it.",
+  "bend.i14": "At the same place one wind blows at 5 meters a second, another at 20. Which feels the larger Coriolis force? Tap one. Then tap the check mark.",
+  "bend.i14.why": "It grows in step with the speed.",
+  "bend.i15": "A stone lies on the ground at 50° north. How strong is the Coriolis force on it? Tap one. Then tap the check mark.",
+  "bend.i15.why": "Only what moves over the ground is turned aside.",
+  "bend.i16": "Air streams toward the equator from the north. From where do these trade winds blow? Tap one. Then tap the check mark.",
+  "bend.i16.why": "Heading south, turned to the right, that is toward the west.",
+  "bend.i17": "South of the equator air streams toward it too. From where do the trade winds blow there? Tap one. Then tap the check mark.",
+  "bend.i17.why": "Heading north, turned to the left, that is toward the west.",
+  "bend.i18": "Hurricanes hardly ever form within a few degrees of the equator. What is missing there? Tap one. Then tap the check mark.",
+  "bend.i18.why": "Warmth and moisture are there in plenty.",
+  "bend.i19": "If the Earth stood still, how would air move toward a low? Tap one. Then tap the check mark.",
+  "bend.i19.why": "The pressure still pushes it. Only the turning aside is gone.",
+  "bend.i20": "If the Earth turned the other way, what would change? Tap one. Then tap the check mark.",
+  "bend.i20.why": "The side comes from the sense of the turning.",
+  "bend.i21": "A day on Jupiter takes about 10 hours. What do you expect for its winds? Tap one. Then tap the check mark.",
+  "bend.i21.why": "The faster a planet turns, the stronger the effect at the same speed and latitude.",
+  "bend.i22": "Seen from space, what does a freely flying ball do while the ground turns below it? Tap one. Then tap the check mark.",
+  "bend.i22.why": "The bend is seen by those who turn along with the ground.",
+  "bend.i23": "You draw a line outward along a ruler while the disc under it turns counterclockwise. What does the line do on the disc? Tap one. Then tap the check mark.",
+  "bend.i23.why": "Like the northern hemisphere seen from above the pole.",
+  "bend.i24": "The disc now turns clockwise. What does it stand for? Tap one. Then tap the check mark.",
+  "bend.i24.why": "Seen from above the South Pole the Earth turns clockwise.",
+  "scale": "Does the Coriolis effect play a part that you would notice? Tap one. Then tap the check mark.",
+  "scale.y": "A long way, many hours, away from the equator.",
+  "scale.l": "Too short a way or too short a time.",
+  "scale.z": "Nothing moves over the ground, or it moves level at the equator.",
+  "scale.r1": "Days of motion over a great distance.",
+  "scale.r2": "They come from the northeast and the southeast.",
+  "scale.r3": "Large and lasting for days.",
+  "scale.r4": "It moves slowly, but for months.",
+  "scale.r5": "Near the pole, for many days.",
+  "scale.r6": "Long way, high latitude.",
+  "scale.r7": "For days at a time. So cold water wells up.",
+  "scale.r8": "Pressure and Coriolis force balance.",
+  "scale.r9": "The leftover swirl from filling is far stronger.",
+  "scale.r10": "The jets in the bowl set the direction.",
+  "scale.r11": "A second or two is far too short.",
+  "scale.r12": "A few meters wide. It can turn either way.",
+  "scale.r13": "A few meters.",
+  "scale.r14": "The spoon decides.",
+  "scale.r15": "Wind and shores decide.",
+  "scale.r16": "There is a sideways force, but tires hold against far more.",
+  "scale.r17": "It does not move over the ground.",
+  "scale.r18": "No motion, no turning aside.",
+  "scale.r19": "Level motion there is not turned to either side.",
+  "scale.r20": "Heavy, but at rest.",
+  "scale.r21": "There the effect passes through zero.",
+  "scale.r22": "Highest latitude, but no motion.",
+  "scale.r23": "Calm air is not turned aside.",
+  "scale.r24": "Nothing moves over the ground.",
+  "scale.r25": "A long way and much time.",
+  "scale.r26": "Large, lasting, and far from the equator.",
+  "scale.r27": "A few seconds and a few meters.",
+  "scale.r28": "The sink is too small, and the leftover swirl decides.",
+  "scale.r29": "It does not move over the ground.",
+  "scale.r30": "Over the ground it stands still."
+ }
+}

@@ -1,0 +1,854 @@
+{
+ "topic": "audience-and-purpose",
+ "learner": "self",
+ "understand": {
+  "two": "before you write, answer two questions: who reads this? what should they know, feel or do afterward?",
+  "know": "readers differ in what they know, what they care about and what they expect, not only in age",
+  "gap": "you cannot see the gaps in your own text, because you know what is missing",
+  "tone": "the same request can sound like an order or like a wish; the reader decides how it sounds",
+  "more": "a text can have two aims at once: to inform, and to win you over",
+  "test": "the best test is a reader who tells you what they understood"
+ },
+ "can": {
+  "stumble": {
+   "claim": "explain",
+   "does": "finds what a certain reader will stumble over"
+  },
+  "open": {
+   "claim": "recognize",
+   "does": "chooses the first sentence that serves reader and aim"
+  },
+  "twice": {
+   "claim": "produce",
+   "does": "writes one message for two readers"
+  },
+  "spy": {
+   "claim": "transfer",
+   "does": "works out reader and aim of a text found somewhere"
+  }
+ },
+ "errors": {
+  "blames-the-word": {
+   "looks": "says that a word is unknown",
+   "suggests": "may look for hard words only",
+   "next": "could this reader explain each word? then look elsewhere"
+  },
+  "misses-the-hard-word": {
+   "looks": "does not see that a word is unknown to this reader",
+   "suggests": "you know the word yourself",
+   "next": "would this very reader know it?"
+  },
+  "misses-the-tone": {
+   "looks": "does not hear the tone",
+   "suggests": "the facts are clear, so all seems well",
+   "next": "read it aloud as if a stranger said it to you"
+  },
+  "blames-the-tone": {
+   "looks": "blames the tone",
+   "suggests": "the message may sound short, but it fits this reader",
+   "next": "what exactly could this reader not do?"
+  },
+  "talks-about-the-writer": {
+   "looks": "begins with the writer’s own story",
+   "suggests": "it is what the writer has in mind",
+   "next": "what does the reader need first?"
+  },
+  "written-for-somebody-else": {
+   "looks": "begins for another reader",
+   "suggests": "the sentence is good, but for others",
+   "next": "say the name of the reader before the sentence"
+  },
+  "hides-the-aim": {
+   "looks": "begins far away from the aim",
+   "suggests": "may want to be polite",
+   "next": "could the reader say after one sentence what this is about?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-will-the-reader-stumble-over",
+   "can": "stumble",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "stumble",
+    "groups": {
+     "w": "A word that this reader may not know",
+     "m": "A fact that this reader needs is missing",
+     "t": "The tone does not fit this reader"
+    },
+    "items": [
+     {
+      "t": "To a new chess player: “Castle early, on the short side, by move eight.”",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To guests who never cook: “Blanch the beans for two minutes, then cool them.”",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To a grandfather with his first phone: “Tap the hamburger at the top left.”",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To a visitor from abroad: “The john is at the end of the hall.”",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To the parents of a new pupil: “Bring the FT slip to room 4 at two.”",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To a class of ten-year-olds: “The seed is dispersed by wind, not by birds.”",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To somebody on their first sail: “Pull the sheet when I say so, not before.”",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To a patient: “You have a contusion on the left knee. It will heal.”",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To a first-time knitter: “Row 1: k2, p2, to the end.”",
+      "g": "w",
+      "w": "w9",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To a neighbor who helps with the show: “Stand stage left, by the red chair.”",
+      "g": "w",
+      "w": "w10",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To a new player at the table: “Roll a d20 and add three.”",
+      "g": "w",
+      "w": "w11",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To a buyer who is no printer: “The poster has a bleed of three millimeters.”",
+      "g": "w",
+      "w": "w12",
+      "e": {
+       "m": "misses-the-hard-word",
+       "t": "misses-the-hard-word"
+      }
+     },
+     {
+      "t": "To all parents: “The meeting begins at seven. Please come.”",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To a new neighbor: “Put the bins out as usual, please.”",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To a guest from another town: “We live beside the old bakery. See you at six.”",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To the bike shop: “Hello, my bike makes a noise. Can you repair it by Friday? Thank you.”",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To the class: “Please hand in your sheets soon. Thank you all.”",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To an aunt who missed the game: “She did it again, in the last minute!”",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To the cat sitter: “Give her the small can.”",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To a pen friend: “Yesterday was the big day at last. It rained, but we all laughed.”",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To the library: “I would like to keep the book for another week.”",
+      "g": "m",
+      "w": "m9",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To volunteers: “Thank you for helping on Saturday. Bring gloves.”",
+      "g": "m",
+      "w": "m10",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To a friend who was ill: “Do the same page as last time.”",
+      "g": "m",
+      "w": "m11",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To a stranger who found the dog: “Yes, he is ours! We are so happy. Please call.”",
+      "g": "m",
+      "w": "m12",
+      "e": {
+       "w": "blames-the-word",
+       "t": "blames-the-tone"
+      }
+     },
+     {
+      "t": "To the head of the school: “Hey, fix the bikes thing, OK? Thx.”",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     },
+     {
+      "t": "To a small brother: “I hereby request the return of my pencil by noon.”",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     },
+     {
+      "t": "To a neighbor whom you hardly know: “Turn that music off at once.”",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     },
+     {
+      "t": "To a volunteer who came late once: “Be on time for a change.”",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     },
+     {
+      "t": "To grown-up beginners in a course: “Well done, little friends! Now take out your pens!”",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     },
+     {
+      "t": "To your best friend: “Dear Madam, I should be pleased to see you on Friday at five.”",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     },
+     {
+      "t": "To a customer with a complaint: “As anybody can read on the box, it needs a battery.”",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     },
+     {
+      "t": "To a team that lost: “Ha! Seven to nothing! Practice is on Monday at four.”",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     },
+     {
+      "t": "To a judge at a contest: “My cake is the best, so give me the prize on Sunday.”",
+      "g": "t",
+      "w": "t9",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     },
+     {
+      "t": "To an old teacher: “Yo, can you write me a letter for the camp by May 3?”",
+      "g": "t",
+      "w": "t10",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     },
+     {
+      "t": "To a new classmate: “Everybody knows that. Room 12, second floor.”",
+      "g": "t",
+      "w": "t11",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     },
+     {
+      "t": "To a museum guide: “Skip the boring part and show us the swords at ten.”",
+      "g": "t",
+      "w": "t12",
+      "e": {
+       "w": "blames-the-word",
+       "m": "misses-the-tone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-first-sentence",
+   "can": "open",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "open",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Reader: a busy principal. Aim: permission for a bake sale on May 4.",
+      "a": "May we hold a bake sale in the hall on May 4?",
+      "no": {
+       "I have loved baking since I was four years old.": "talks-about-the-writer",
+       "Food has always brought people together.": "hides-the-aim"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Reader: classmates. Aim: they should bring old newspapers on Monday.",
+      "a": "Please bring old newspapers on Monday.",
+      "no": {
+       "Papier-mâché is an art with a long and rich history.": "hides-the-aim",
+       "I am in charge of the art corner this year.": "talks-about-the-writer"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Reader: a stranger who may have seen a lost cat. Aim: a call.",
+      "a": "Have you seen this gray cat with one white paw?",
+      "no": {
+       "We are all so sad at home that nobody can sleep.": "talks-about-the-writer",
+       "Cats are known for their long walks.": "hides-the-aim"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Reader: eight-year-olds. Aim: they should understand why leaves turn yellow.",
+      "a": "In fall, the green in a leaf goes away.",
+      "no": {
+       "Chlorophyll breakdown unmasks the carotenoids.": "written-for-somebody-else",
+       "I have been asked to say something about leaves today.": "talks-about-the-writer"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Reader: a bus company. Aim: a stop closer to the clinic.",
+      "a": "Patients walk half a mile from your stop to the clinic.",
+      "no": {
+       "Buses are an important part of modern life.": "hides-the-aim",
+       "My name is Ade, and I like riding buses very much.": "talks-about-the-writer"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Reader: people who never swim. Aim: they should try the pool.",
+      "a": "You can stand up in our pool at any point.",
+      "no": {
+       "Improve your flip turn in only four weeks.": "written-for-somebody-else",
+       "Our pool was opened by three brothers.": "hides-the-aim"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Reader: a friend in another country. Aim: she should picture your street.",
+      "a": "Imagine a street so steep that balls never stay.",
+      "no": {
+       "As you know, our street is the one behind the mill.": "written-for-somebody-else",
+       "I find it hard to write letters.": "talks-about-the-writer"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Reader: new members of a club. Aim: they should find the room.",
+      "a": "We meet in room 9, up the stairs beside the gym.",
+      "no": {
+       "We meet where we always meet, so do not be late.": "written-for-somebody-else",
+       "Our club has seen many changes over the years.": "hides-the-aim"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Reader: an editor of a school paper. Aim: he should print your report.",
+      "a": "Here is a report of 200 words on Friday’s flood.",
+      "no": {
+       "I hope very much that you will like my writing.": "talks-about-the-writer",
+       "Water covers most of the earth.": "hides-the-aim"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Reader: hikers at a fork. Aim: nobody should take the broken bridge.",
+      "a": "Bridge out: take the left path.",
+      "no": {
+       "We regret that repairs have taken longer than we had planned.": "talks-about-the-writer",
+       "Bridges have joined valleys for ages.": "hides-the-aim"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Reader: grandparents. Aim: they should come to the concert.",
+      "a": "Will you come to our concert on June 2 at five?",
+      "no": {
+       "The program includes a fugue in G minor.": "written-for-somebody-else",
+       "Practicing the drums has been hard for me this year.": "talks-about-the-writer"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Reader: a jury of engineers. Aim: they should see that your bridge model holds.",
+      "a": "Our model weighs one pound and holds sixty.",
+      "no": {
+       "Building it was so much fun for all four of us.": "talks-about-the-writer",
+       "A bridge helps you get over a river.": "written-for-somebody-else"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Reader: somebody who has just moved in. Aim: they should sort the trash rightly.",
+      "a": "Glass goes into the green bin, all else into the black.",
+      "no": {
+       "As before, please mind the new rule about bins.": "written-for-somebody-else",
+       "Trash is a problem in many countries.": "hides-the-aim"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Reader: a coach. Aim: she should excuse you on Tuesday.",
+      "a": "I cannot come on Tuesday because of a dentist visit.",
+      "no": {
+       "You are the best coach that a team could wish for.": "hides-the-aim",
+       "Teeth matter.": "hides-the-aim"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Reader: players of all ages. Aim: they should learn your game in two minutes.",
+      "a": "The player with no cards left wins.",
+      "no": {
+       "I had the idea for this game on a rainy train ride.": "talks-about-the-writer",
+       "Like all trick-taking games, it rewards counting.": "written-for-somebody-else"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Reader: a town council. Aim: a light at the crossing.",
+      "a": "Eleven people were hurt at this crossing last year.",
+      "no": {
+       "Light was first used in streets a long time ago.": "hides-the-aim",
+       "I cross there every day with my dog, whose name is Pim.": "talks-about-the-writer"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Reader: a pen friend who loves food. Aim: she should cook your soup.",
+      "a": "You need an onion, a potato and twenty minutes.",
+      "no": {
+       "Soup can be found in all parts of the world.": "hides-the-aim",
+       "Sweat the mirepoix, then deglaze.": "written-for-somebody-else"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Reader: people who fear dogs. Aim: they should dare to visit the farm.",
+      "a": "Our two dogs are in the yard behind a fence.",
+      "no": {
+       "Our dogs love to jump up at every guest who comes.": "written-for-somebody-else",
+       "Farms have had dogs since early times.": "hides-the-aim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Reader: a scientist. Aim: she should answer one question about eels.",
+      "a": "How long can an eel stay out of the water?",
+      "no": {
+       "I am twelve and I want to know everything about the sea.": "talks-about-the-writer",
+       "Eels are long and look like snakes.": "written-for-somebody-else"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Reader: the whole street. Aim: quiet on Thursday, because of a recording.",
+      "a": "On Thursday from two to four we are recording: please keep quiet.",
+      "no": {
+       "Music is a gift.": "hides-the-aim",
+       "Our microphones have a flat response up to 20 kilohertz.": "written-for-somebody-else"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Reader: a tired parent. Aim: a signature by tomorrow.",
+      "a": "Please sign the yellow sheet by tomorrow.",
+      "no": {
+       "School life brings with it a great number of sheets.": "hides-the-aim",
+       "I forgot the sheet in my bag all week, sorry.": "talks-about-the-writer"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Reader: visitors who read little English. Aim: they should not touch the oven.",
+      "a": "Hot! Do not touch!",
+      "no": {
+       "Guests are requested to refrain from contact with the oven.": "written-for-somebody-else",
+       "We bake here every morning from five.": "talks-about-the-writer"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Reader: a museum. Aim: it should lend you a drum for a day.",
+      "a": "Could we borrow the small drum on March 9?",
+      "no": {
+       "Drums belong to the oldest instruments of mankind.": "hides-the-aim",
+       "Our band has six members, and I play the flute.": "talks-about-the-writer"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Reader: classmates who missed the lesson. Aim: they should be able to do task 3.",
+      "a": "For task 3 you need the rule on page 40.",
+      "no": {
+       "Do task 3 as we did the one on the board today.": "written-for-somebody-else",
+       "The lesson was long and rather loud, and I sat at the back.": "talks-about-the-writer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-message-two-readers",
+   "can": "twice",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "the picnic is moved to Sunday because of rain",
+      "a": "your best friend",
+      "b": "the person who runs the park"
+     },
+     {
+      "m": "you broke a borrowed umbrella",
+      "a": "a cousin of your age",
+      "b": "a neighbor whom you hardly know"
+     },
+     {
+      "m": "the club needs a new room",
+      "a": "the members",
+      "b": "a librarian who has a free room"
+     },
+     {
+      "m": "how to feed a goldfish",
+      "a": "a child of six",
+      "b": "a grown-up who has fish of their own"
+     }
+    ]
+   },
+   "materials": "paper or a blank document",
+   "setup": "the message: {m}. reader 1: {a}. reader 2: {b}",
+   "ask": "for each reader write three lines: what do they know? what do they care about? what should they do? | write both messages, 30 to 60 words each | mark what is the same in both: that is the core | mark three things that differ and say why | swap the two messages: what would go wrong? | read one aloud to somebody who does not know who it is for; can they tell? alone: read it the next day as that reader",
+   "watch": [
+    {
+     "see": "both messages are nearly the same",
+     "means": "you may have changed only the greeting",
+     "next": "what does reader 2 not know?"
+    },
+    {
+     "see": "the second one is stiff and long",
+     "means": "formal does not mean long",
+     "next": "say it to them in your head, then write that"
+    },
+    {
+     "see": "you change the facts for one reader",
+     "means": "the words may change, the truth may not",
+     "next": "compare the two cores"
+    },
+    {
+     "see": "you write what you think of the reader",
+     "means": "they will notice",
+     "next": "keep to what they know and need"
+    }
+   ],
+   "safety": "the messages are practice and are not sent; use invented names and addresses"
+  },
+  {
+   "id": "who-was-this-written-for",
+   "can": "spy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "the text on a food package"
+     },
+     {
+      "k": "a sign in a street or a hallway"
+     },
+     {
+      "k": "the back of a book"
+     },
+     {
+      "k": "a letter from a school or an office, with the names covered"
+     }
+    ]
+   },
+   "materials": "one printed text of this kind",
+   "setup": "find {k}",
+   "ask": "who is meant to read it? name three words or facts that show it | what should this reader know, feel or do? | is there a second aim behind the first, for example to inform and to sell? | who is left out: who could not use this text, and why? | change one sentence so that this person can use it | find a counterexample to the claim “Texts for experts are long, texts for beginners are short”",
+   "watch": [
+    {
+     "see": "you answer: everybody",
+     "means": "nearly no text is for everybody",
+     "next": "who would throw it away after one line?"
+    },
+    {
+     "see": "you see only the aim to inform",
+     "means": "common; look at the praise words",
+     "next": "what would the writer be glad about?"
+    },
+    {
+     "see": "you name an age and nothing else",
+     "means": "readers differ in knowledge and wishes too",
+     "next": "what must this reader know already?"
+    },
+    {
+     "see": "you cannot find who is left out",
+     "means": "think of language, sight, money, time",
+     "next": "read it with one of these in mind"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how formal is right": "customs differ; the game uses clear cases only",
+  "persuading one reader with tricks": "ethics pages",
+  "the voice of the writer": "writer-voice-development"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/audience/"
+ ],
+ "lines": {
+  "stumble.w1": "“Castle” as a verb is a word that only chess players know.",
+  "stumble.w2": "“Blanch” is a cook’s word for a short boil.",
+  "stumble.w3": "“Hamburger” is a nickname for a menu sign.",
+  "stumble.w4": "“John” is a local word for a toilet.",
+  "stumble.w5": "“FT” is a short form that only the school office uses.",
+  "stumble.w6": "“Dispersed” is a hard word for “carried away.”",
+  "stumble.w7": "“Sheet” is a sailor’s word for a rope.",
+  "stumble.w8": "“Contusion” is a doctor’s word for a bruise.",
+  "stumble.w9": "“K2” and “p2” are signs that only knitters know.",
+  "stumble.w10": "“Stage left” is a theater word: left as the actor sees it.",
+  "stumble.w11": "“D20” is a player’s word for a die with twenty sides.",
+  "stumble.w12": "“Bleed” is a printer’s word for the edge that is cut off.",
+  "stumble.m1": "The reader must ask: which day, and where?",
+  "stumble.m2": "The reader must ask: what is usual here?",
+  "stumble.m3": "The reader must ask: where was the old bakery?",
+  "stumble.m4": "The reader must ask: which bike, and what noise?",
+  "stumble.m5": "The reader must ask: when exactly, and to whom?",
+  "stumble.m6": "The reader must ask: who did what?",
+  "stumble.m7": "The reader must ask: when, and where are the cans?",
+  "stumble.m8": "The reader must ask: what big day was it?",
+  "stumble.m9": "The reader must ask: which book, and whose card?",
+  "stumble.m10": "The reader must ask: at what time, and where?",
+  "stumble.m11": "The reader must ask: which page was it last time?",
+  "stumble.m12": "The reader must ask: at what number?",
+  "stumble.t1": "It sounds like a word to a buddy, not to the head of a school.",
+  "stumble.t2": "It sounds like a court letter, not like a word to a brother.",
+  "stumble.t3": "It sounds like an order, not like a request to a neighbor.",
+  "stumble.t4": "It sounds like blame for a habit, and it was one time.",
+  "stumble.t5": "It sounds like a word to small children, not to grown-ups.",
+  "stumble.t6": "It sounds like an office letter, not like a word to a friend.",
+  "stumble.t7": "It sounds as if the customer were stupid.",
+  "stumble.t8": "It sounds like laughing at the team that lost.",
+  "stumble.t9": "It sounds like an order, not like a word to a judge.",
+  "stumble.t10": "It sounds like a word to a buddy, and a big favor is asked.",
+  "stumble.t11": "It sounds as if the newcomer were stupid.",
+  "stumble.t12": "It sounds as if the guide’s work were boring.",
+  "stumble": "A message and its reader. What will the reader stumble over?",
+  "stumble.w": "the word belongs to a group that this reader is not in",
+  "stumble.m": "the reader would have to ask back before they can do anything",
+  "stumble.t": "words and facts are clear, but it sounds too rude, too chummy or too grand for this reader",
+  "open.i1": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i1.why": "the request stands in the first line; the story can follow",
+  "open.i2": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i2.why": "what, who and when in one line",
+  "open.i3": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i3.why": "the stranger must know what to look for",
+  "open.i4": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i4.why": "words that eight-year-olds have; the rest can build on it",
+  "open.i5": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i5.why": "the company sees the problem that it can solve",
+  "open.i6": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i6.why": "it answers their first worry",
+  "open.i7": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i7.why": "she does not know the mill; the balls she can see",
+  "open.i8": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i8.why": "new members do not know what always means",
+  "open.i9": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i9.why": "he learns length and subject at once",
+  "open.i10": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i10.why": "hikers read a sign while walking",
+  "open.i11": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i11.why": "the invitation itself comes first",
+  "open.i12": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i12.why": "engineers look for weight and load; what a bridge is, they know",
+  "open.i13": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i13.why": "a newcomer needs the rule itself",
+  "open.i14": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i14.why": "day and reason are there; praise first makes her wait",
+  "open.i15": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i15.why": "who knows the goal understands the rules faster",
+  "open.i16": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i16.why": "the council sees why it matters",
+  "open.i17": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i17.why": "she sees that she can do it",
+  "open.i18": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i18.why": "first their worry, then the farm",
+  "open.i19": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i19.why": "the question comes first; the scientist knows what an eel looks like",
+  "open.i20": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i20.why": "day, hour, wish and reason in one line",
+  "open.i21": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i21.why": "what to do and by when",
+  "open.i22": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i22.why": "short words that a beginner knows",
+  "open.i23": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i23.why": "thing and day are clear",
+  "open.i24": "Which first sentence helps this reader to do what the writer wants?",
+  "open.i24.why": "they did not see the board"
+ }
+}

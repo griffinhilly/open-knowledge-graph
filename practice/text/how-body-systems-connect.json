@@ -1,0 +1,125 @@
+{
+ "title": "How body systems connect",
+ "intro": "You are learning what body systems hand to one another, and how the body keeps itself steady.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say the reason for each one aloud."
+  },
+  "mixes-lungs-and-gut": {
+   "means": "What comes in by the lungs and what comes in by the gut both end up in the blood.",
+   "next": "Ask whether it is a gas or was eaten or drunk."
+  },
+  "mixes-nerve-and-tendon": {
+   "means": "Nerves and tendons both help a part to move, so they are easy to mix up.",
+   "next": "Ask whether a message is passed on, or a force."
+  },
+  "takes-the-answer-for-the-cause": {
+   "means": "The disturbance and the answer of the body are both changes.",
+   "next": "Ask whether it moves the value away, or back."
+  },
+  "overlooks-the-sensor": {
+   "means": "Something has to notice first, and you do not feel that noticing.",
+   "next": "Ask how the body would know."
+  }
+ },
+ "tasks": {
+  "where-do-two-systems-meet": {
+   "title": "Where do they meet?",
+   "about": "This checks that you can find where two body systems hand something on."
+  },
+  "disturbed-noticed-answered": {
+   "title": "Disturbed, noticed, answered",
+   "about": "This checks that you can tell a disturbance, a sensor and an answer apart."
+  },
+  "take-one-step-out": {
+   "title": "Take one step out",
+   "materials": "eight slips of paper and a pencil",
+   "setup": "Write on the slips: lungs, blood, heart, gut, nerves, muscles, bones and skin. Lay them out as they work when somebody runs. Add arrows: who hands what to whom?\nNow this happens:\n{x}",
+   "say": "Follow the arrows. What changes first, and what next?\nThen compare:\n{f}\nWhat in the body could step in and make up for a part of it? Judge this sentence: “If one system fails, all fail.” What is right in it and what is wrong? Alone, say the chain aloud, each step with “because”.",
+   "watch": [
+    {
+     "see": "If you followed one arrow after the other:",
+     "means": "You explain, and do not only list.",
+     "next": "Find a second way that leads to the same sign."
+    },
+    {
+     "see": "If all your slips stopped at once:",
+     "means": "Bodies are not that brittle, since stores and other parts help.",
+     "next": "Find one part that hardly notices it at first."
+    },
+    {
+     "see": "If you left out the skin or the nerves:",
+     "means": "They are easy to forget when one runs.",
+     "next": "Ask who tells the heart to beat faster, and where the heat goes."
+    },
+    {
+     "see": "If you or somebody you love has such an illness:",
+     "means": "A card says little about a person, and many people live long and well with it.",
+     "next": "Skip it if you like. Take your question to the doctor or nurse, since no question is silly."
+    }
+   ],
+   "safety": "The case is invented. Nobody has to run. Nobody finds out from this card what they have.",
+   "values": {
+    "the blood holds too few red cells": "The blood holds too few red cells.",
+    "the gut takes up too little": "The gut takes up too little.",
+    "the nerves to one leg are blocked": "The nerves to one leg are blocked.",
+    "the kidneys clean too little": "The kidneys clean too little.",
+    "less oxygen reaches all cells: legs tire, the heart beats faster, breath gets short; the gut and the nerves are not broken, only badly supplied": "Less oxygen reaches all cells. Legs tire, the heart beats faster and breath gets short. The gut and the nerves are not broken, only badly supplied.",
+    "fuel and building stuff are missing after some time; stores help for a while; lungs work as before": "Fuel and building stuff are missing after some time. Stores help for a while, and the lungs work as before.",
+    "the leg does not move, though muscle and bone are whole; heart and gut work on": "The leg does not move, though muscle and bone are whole. Heart and gut work on.",
+    "waste and water stay in the blood; heart, head and gut feel it; a machine can do part of the work: dialysis": "Waste and water stay in the blood, and heart, head and gut feel it. A machine can do part of the work, which is called dialysis."
+   }
+  },
+  "a-heater-and-a-body": {
+   "title": "A heater and a body",
+   "materials": "paper and pencil",
+   "setup": "Draw a loop for a room. The room cools, the thermostat notices, the heater goes on, the room gets warm and the heater goes off. Beside it, draw the loop for this:\n{v}",
+   "say": "Name the disturbance, the sensor and the answer. One way:\n{l}\nWhere does the loop close: what turns the answer off again? Then find two places where the heater picture is wrong for the body. Some ideas: the body has several answers at once. Its range moves, higher in the evening and in a fever. Sensor and answer can sit far apart.",
+   "watch": [
+    {
+     "see": "If your loop closes:",
+     "means": "You show why it ends by itself.",
+     "next": "Let the sensor fail and say what happens then."
+    },
+    {
+     "see": "If you drew a line, not a loop:",
+     "means": "The return is missing.",
+     "next": "Ask when the sweating stops, and who says so."
+    },
+    {
+     "see": "If you wrote 37 degrees as the only right number:",
+     "means": "It is about right as a mean, and healthy people lie a little above or below it.",
+     "next": "Draw a band in place of a line."
+    },
+    {
+     "see": "If you have diabetes or another illness in which a loop needs help:",
+     "means": "Then you know more about it than this card.",
+     "next": "Keep to your own plan from the doctor, since nothing here changes it."
+    }
+   ],
+   "safety": "Work on paper only. Nobody gets hot, cold, hungry or thirsty for this.",
+   "values": {
+    "the body gets too warm": "The body gets too warm.",
+    "the body gets too cold": "The body gets too cold.",
+    "too much sugar in the blood": "There is too much sugar in the blood.",
+    "too little water in the blood": "There is too little water in the blood.",
+    "disturbance: sun; sensor: skin and brain; answer: sweat, wide vessels": "Disturbance: sun. Sensor: skin and brain. Answer: sweat and wide vessels.",
+    "disturbance: wind; sensor: skin and brain; answer: shivering, narrow vessels": "Disturbance: wind. Sensor: skin and brain. Answer: shivering and narrow vessels.",
+    "disturbance: a sweet drink; sensor: pancreas; answer: insulin, cells take sugar in": "Disturbance: a sweet drink. Sensor: pancreas. Answer: insulin, so that cells take sugar in.",
+    "disturbance: sweating; sensor: cells in the brain; answer: thirst, kidneys hold water back": "Disturbance: sweating. Sensor: cells in the brain. Answer: thirst, and the kidneys hold water back."
+   }
+  }
+ },
+ "lines": {
+  "hand": "Where does this happen? Which two meet here? Tap one. Then tap the check mark.",
+  "hand.a": "A gas changes over between the air sacs and the blood.",
+  "hand.g": "Something that was eaten or drunk gets into the blood.",
+  "hand.n": "A message from a nerve makes a muscle work.",
+  "hand.m": "A pull of a muscle moves or holds a part of the skeleton.",
+  "loop": "The body keeps itself steady. Which part of the loop is this? Tap one. Then tap the check mark.",
+  "loop.d": "It moves a value away from its usual range.",
+  "loop.s": "A value is measured and reported, and nothing has been put right yet.",
+  "loop.r": "It works against the change, which is called negative feedback."
+ }
+}

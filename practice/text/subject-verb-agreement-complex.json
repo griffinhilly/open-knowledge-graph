@@ -1,0 +1,214 @@
+{
+ "title": "Find the real subject",
+ "intro": "You are learning to match the verb to its subject, the word the sentence is about. Other words may stand in between.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "first-verb-slips": {
+   "means": "Your first verb does not fit. You may have gone by the word next to it.",
+   "next": "Cross out what begins with “of,” “in,” “behind” or “who.” Then read again."
+  },
+  "second-verb-slips": {
+   "means": "Your second verb does not fit. You may have stopped checking after the first.",
+   "next": "Ask for each verb again: who or what?"
+  },
+  "both-verbs-slip": {
+   "means": "Both verbs do not fit. You may be guessing, or going by the nearest word.",
+   "next": "Do one half at a time and cover the other."
+  },
+  "goes-by-the-neighbor": {
+   "means": "You chose another cause. Here words stand between a noun and its verb.",
+   "next": "Look at what stands between the subject and the verb."
+  },
+  "overlooks-the-turned-order": {
+   "means": "The subject comes later here. You may have taken the first noun for it.",
+   "next": "Ask what is there, or who stands there."
+  },
+  "counts-many-heads": {
+   "means": "“Each” or “everyone” made the trouble here. You may be thinking of many people.",
+   "next": "Look for “each,” “every,” “nobody” or “neither.”"
+  },
+  "sees-a-slip-where-none-is": {
+   "means": "This sentence is right. Your ear may be going by the nearest word.",
+   "next": "Cross out the words in between and read again."
+  },
+  "overlooks-the-slip": {
+   "means": "This sentence has a slip. Your ear may hear the nearest word, as most ears do.",
+   "next": "Find the verb, then ask who or what."
+  }
+ },
+ "tasks": {
+  "two-verbs-to-watch": {
+   "title": "Two verbs to watch",
+   "about": "This checks that you keep two verbs right in one long sentence."
+  },
+  "how-did-it-happen": {
+   "title": "How did it happen?",
+   "about": "This checks that you can find how a slip came about."
+  },
+  "noun-tower": {
+   "title": "Noun tower",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Begin with:\n“{s}”",
+   "say": "Add pieces between it and its verb, one at a time, with “of,” “in,” “behind,” “with” or “that.” Take turns with a partner or go on alone. Each round, read the whole tower aloud and end with “{v}.” One tower:\n“{x} … {v}.”\nGo on until somebody slips or gives up, then count the pieces. Cross them out from the end. What is left? Note which word stood just before the verb.",
+   "watch": [
+    {
+     "see": "If somebody slips although they know the rule.",
+     "means": "The tower got high, and nearly everybody slips then.",
+     "next": "Check whether the word before the verb was many."
+    },
+    {
+     "see": "If your tower left its road and began a new sentence.",
+     "means": "A new subject crept in.",
+     "next": "Begin again with “of” or “with.”"
+    },
+    {
+     "see": "If you joined pieces with “and.”",
+     "means": "Your subject may really have grown.",
+     "next": "Use “of,” “in,” “behind” or “that” instead."
+    },
+    {
+     "see": "If nobody slips.",
+     "means": "Short pieces are easy.",
+     "next": "Put a word for many just before a singular verb."
+    }
+   ]
+  },
+  "prove-it-or-break-it": {
+   "title": "Prove it or break it",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The claim:\n“{c}”",
+   "say": "Is it always true, sometimes true or never true? Hunt for a sentence that breaks it. After five failed tries, write why it must hold. The verdict:\n{v}\nThe proof:\n{p}\nNow write the claim again so that nobody can break it. A partner may play the judge, who accepts only a sentence, not an opinion. Alone, be your own judge.",
+   "watch": [
+    {
+     "see": "If you found a sentence that sounds odd but fits.",
+     "means": "Your ear is no judge here.",
+     "next": "Cross out the words in between and read again."
+    },
+    {
+     "see": "If you wrote that people talk like that.",
+     "means": "You have a point, since many slips pass in talk and other kinds of English have other rules.",
+     "next": "Ask which reader this text is for."
+    },
+    {
+     "see": "If you broke the claim with a sentence nobody would say.",
+     "means": "Your break still counts.",
+     "next": "Look for an everyday one too."
+    },
+    {
+     "see": "If your new claim has three exceptions.",
+     "means": "Grammar is like that.",
+     "next": "Put the most useful part first."
+    }
+   ],
+   "values": {
+    "Take away the part with of, and the verb stays right.": "Take away the part with “of,” and the verb stays right.",
+    "The word with an s in the subject brings a verb without an s.": "The word with an “s” in the subject brings a verb without an “s.”",
+    "The team are winning is a mistake.": "“The team are winning” is a mistake.",
+    "Along with means the same as and, so it brings the plural.": "“Along with” means the same as “and,” so it brings the plural.",
+    "mostly true": "Mostly true.",
+    "false": "False.",
+    "depends": "It depends.",
+    "false in school English": "False in school English.",
+    "The list (of names) is long; but Most of the soup is gone and Most of the plums are gone: with most, all and some the word after of decides": "“The list (of names) is long.”\nBut: “Most of the soup is gone.”\nAnd: “Most of the plums are gone.”\nWith “most,” “all” and “some,” the word after “of” decides.",
+    "Under the bridge are two boats": "“Under the bridge are two boats.”",
+    "The news is good; the children sing": "“The news is good.”\n“The children sing.”",
+    "normal in Britain, unusual in American school English; both are English": "It is normal in Britain and unusual in American school English. Both are English.",
+    "The coach, along with two players, is late; the coach alone is the subject": "“The coach, along with two players, is late.”\n“The coach” alone is the subject."
+   }
+  }
+ },
+ "lines": {
+  "two.i1": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i1.why": "“The keys” are many, and “the lock” is one.",
+  "two.i2": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i2.why": "“The box” is one, and two more follow the second verb.",
+  "two.i3": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i3.why": "“One of my teeth” is one, and “my gums” are many.",
+  "two.i4": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i4.why": "Two boats follow the first verb, and “nobody” is one.",
+  "two.i5": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i5.why": "“The noise” is one, and “everyone” counts as one in school English.",
+  "two.i6": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i6.why": "“A cat” follows the first verb, and “its eyes” are many.",
+  "two.i7": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i7.why": "“The windows” are many, and “the doors” follow the second verb.",
+  "two.i8": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i8.why": "“The girl” is one, and “the goats” are many.",
+  "two.i9": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i9.why": "“Each” looks at one at a time, both times.",
+  "two.i10": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i10.why": "Three roads follow the first verb, and only “one of them” is one.",
+  "two.i11": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i11.why": "“The players” are many, and “blankets” follow the second verb.",
+  "two.i12": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i12.why": "“The smell” is one, and “nobody” is one.",
+  "two.i13": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i13.why": "“The children” are many, and “my aunt” is one.",
+  "two.i14": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i14.why": "“Scissors” take the plural, and “the glue” is one.",
+  "two.i15": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i15.why": "“The shoes” are many, and “my socks” follow the second verb.",
+  "two.i16": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i16.why": "“The price” is one, and “the seats” are many.",
+  "two.i17": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i17.why": "“The leader” is one, and “nobody” is one.",
+  "two.i18": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i18.why": "Two doors follow the first verb, and “both” are two.",
+  "two.i19": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i19.why": "“News” takes the singular, and “the phones” are many.",
+  "two.i20": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i20.why": "“The stories” are many, and “the last one” is one.",
+  "two.i21": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i21.why": "“The color” is one, and “the ceiling” is one.",
+  "two.i22": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i22.why": "School English counts “neither of them” as one, and “the candles” are many.",
+  "two.i23": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i23.why": "“The birds” are many, and “the owl” is one.",
+  "two.i24": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i24.why": "“A list” follows the first verb, and “most names” are many.",
+  "two.i25": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i25.why": "“The rules” are many, and “all of them” are many.",
+  "two.i26": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i26.why": "“A basket” is one, and “the plums” are many.",
+  "two.i27": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i27.why": "“The roof” is one, and “a hole” follows the second verb.",
+  "two.i28": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i28.why": "“The twins” are two, and “he” is one.",
+  "two.i29": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i29.why": "“Along with” adds nobody to the subject, and “the others” are many.",
+  "two.i30": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i30.why": "“The letters” are many, and “all of them” are many.",
+  "two.i31": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i31.why": "“The maps” follow the first verb, and “one map” follows the second.",
+  "two.i32": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i32.why": "“A pair” is one, and “the gloves” are many.",
+  "two.i33": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i33.why": "“What he sells” counts as one, and “his bees” are many.",
+  "two.i34": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i34.why": "“The dogs” are many, and “goats” follow the second verb.",
+  "two.i35": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i35.why": "“The air” is one, and “the sky” is one.",
+  "two.i36": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i36.why": "“The spoons” follow the first verb, and “the knife” follows the second.",
+  "two.i37": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i37.why": "“Everyone” counts as one in school English, and “the actors” are many.",
+  "two.i38": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i38.why": "“The boys” are three, and “the baby” is one.",
+  "two.i39": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i39.why": "“A cook” follows the first verb, and “a parrot” follows the second.",
+  "two.i40": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i40.why": "“The answers” are many, and “few” are many.",
+  "two.i41": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i41.why": "“The idea” is one, and “it” stands for the idea.",
+  "two.i42": "Which two verbs belong in the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i42.why": "“Trains” follow the first verb, and “the streets” are many.",
+  "cause": "A writer in a hurry wrote this. Is there a slip in school English, and where does it come from? Tap one. Then tap the check mark.",
+  "cause.n": "The subject is a plain noun at the front. The words in between drew the verb away from it.",
+  "cause.t": "The writer had not reached the subject yet, because it stands behind the verb.",
+  "cause.e": "The writer thought of many, but school English counts one.",
+  "cause.k": "Cross out what stands in between. The subject and verb fit."
+ }
+}

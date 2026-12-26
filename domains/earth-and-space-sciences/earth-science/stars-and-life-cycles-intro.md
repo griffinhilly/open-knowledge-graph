@@ -27,50 +27,68 @@ status: validated
 # Introduction to Stars and Their Life Cycles
 
 ## Core Idea
-Stars are massive balls of hot gas (mostly hydrogen and helium) that produce energy by nuclear fusion — fusing hydrogen atoms into helium in their cores, releasing enormous amounts of energy as light and heat. Stars are born in nebulae (clouds of gas and dust), live for millions to billions of years on the main sequence (the stable phase where they fuse hydrogen), and die in different ways depending on their mass. Low-mass stars (like our Sun) swell into red giants and shed their outer layers, leaving behind white dwarfs. High-mass stars end spectacularly in supernova explosions, which can leave behind neutron stars or black holes. The elements heavier than hydrogen and helium — including the carbon, oxygen, and iron in our bodies — were forged inside stars.
+A star is a huge ball of hot gas, mostly hydrogen and helium. Deep in its core hydrogen is fused into helium, which sets energy free, and the star shines. Its mass decides how it lives. A heavy star is hot, bright and soon used up. A small one glows faintly for a very long time. A star like the Sun ends as a small white dwarf. A heavy one ends in an explosion called a supernova. Most of the carbon, oxygen and iron in you was made by stars.
 
 ## How It's Best Learned
-Use the H-R diagram (simplified for this level) to show how stars of different sizes, colors, and temperatures relate. Compare the Sun (medium, yellow, 5 billion years old, 5 billion years left) to a blue giant (huge, hot, lives only millions of years) and a red dwarf (small, cool, lives trillions of years). The life cycle lends itself to a timeline diagram — nebula, main sequence, red giant, death stage. The fact that "we are made of star stuff" (Carl Sagan) is a powerful hook: every atom of calcium in your bones and iron in your blood was made inside a star that exploded billions of years ago.
+1. Write four stages on slips: cloud, steady star, red giant and white dwarf.
+2. Lay them in order, and write on each arrow what is used up.
+3. Make a second row for a heavy star: cloud, blue star, red supergiant, supernova, then neutron star or black hole.
+4. Write the time below: 10 billion years for the Sun, about 30 million for a star of ten Suns.
+5. Explain the difference with two cars: a large, thirsty tank and a small, thrifty one.
+6. Ask which part of the stuff in your body is older than all stars. It is hydrogen.
+
+If you get stuck, ask two things only: how heavy is it, and what is it using up? You can do this alone or with a partner. Never look at the Sun, not through dark glasses, binoculars or a telescope either.
 
 ## Common Misconceptions
-- Stars live forever. Stars have finite lifespans — massive stars burn out in millions of years, while small stars can last trillions of years.
-- All stars are the same. Stars vary enormously in size, color, temperature, and mass. Some are hundreds of times larger than the Sun; others are smaller than Earth.
-- Stars burn like fire. Stars produce energy through nuclear fusion, not chemical combustion. Fusion is millions of times more energetic than burning.
-- The Sun is an average or unremarkable star. The Sun is actually larger and brighter than about 85% of stars in the galaxy (most stars are small red dwarfs).
+- “Stars burn like fire.” They fuse hydrogen, and no oxygen is needed.
+- “A heavy star lives longer since it has more fuel.” It uses the fuel up far faster.
+- “Red stars are the hottest.” Blue ones are.
+- “All stars explode in the end.” Only the heavy ones do, not the Sun.
+- “The Sun is a small star.” It outshines most, since about three of four are small red ones.
+- “All atoms in you come from exploded stars.” Much does, but hydrogen is older, and much carbon came from stars that never exploded.
 
 ## Questions
 
 ```yaml
-- question: "What is the source of a star's energy?"
+- question: "Where does the light of a star get its energy from?"
   type: multiple-choice
-  options:
-    - "Stars burn fuel like a campfire"
-    - "Stars are heated by friction from spinning"
-    - "Nuclear fusion — hydrogen atoms are fused into helium in the star's core, releasing enormous energy"
-    - "Stars reflect light from other, brighter stars"
-  answer: 2
-  explanation: "Stars produce energy through nuclear fusion. In the core, temperatures and pressures are so extreme that hydrogen nuclei are forced together (fused) to form helium. This process converts a tiny amount of mass into a huge amount of energy (following Einstein's E=mc²). The Sun fuses about 600 million tons of hydrogen every second."
+  options: ["Gas burns in oxygen", "Hydrogen is fused", "It reflects sunlight", "Its spin heats it up"]
+  answer: 1
+  explanation: "In the core it is so hot and tight that hydrogen nuclei are fused into helium. A little mass becomes a great deal of energy. No fire is involved, and no oxygen."
 
-- question: "Why do more massive stars have shorter lifespans than less massive stars?"
+- question: "A star has 10 times the mass of the Sun and shines about 3,000 times as brightly. Does it live longer or shorter than the Sun? About how long?"
   type: short-answer
-  answer: "More massive stars have more fuel (hydrogen) but burn through it much faster because they need much higher core temperatures and fusion rates to support their enormous weight. A star 10 times the Sun's mass might have 10 times the fuel but burns it 10,000 times faster, lasting only millions of years instead of billions."
-  explanation: "This is counterintuitive — you would expect more fuel to last longer. But the relationship between mass, luminosity, and lifetime is non-linear. Luminosity increases roughly as mass to the 3.5 power. So a star with 10x the Sun's mass is about 3,000x more luminous and burns through its fuel roughly 300x faster."
+  answer: "Much shorter. 10 times the fuel, used up 3,000 times as fast, gives 1/300 of 10 billion years, about 30 million years."
+  explanation: "Its greater weight squeezes and heats the core, so fusion runs much faster. More fuel does not help if the use grows far more."
 
-- question: "The Sun will eventually explode as a supernova."
+- question: "The Sun will end in a supernova."
   type: true-false
   answer: false
-  explanation: "Only stars significantly more massive than the Sun (roughly 8+ solar masses) end as supernovae. The Sun is a medium-sized star. In about 5 billion years, it will expand into a red giant (engulfing Mercury and Venus), shed its outer layers as a planetary nebula, and its core will collapse into a white dwarf — a small, dense remnant that slowly cools over billions of years. No explosion."
+  explanation: "It has too little mass, since that takes about 7 or 8 Suns. In about 5 billion years it swells to a red giant, sheds its outer layers and leaves a white dwarf."
 ```
 
 ## Explainer
-Every star you see in the night sky is a distant sun — a massive ball of gas generating energy through **nuclear fusion**. Our Sun is one of roughly 200-400 billion stars in the Milky Way galaxy alone. Understanding how stars work and how they change over time is one of the most profound achievements of science, because the story of stars is ultimately the story of where everything — including us — comes from.
+A star can last billions of years, so how can anyone know its life? Think of a visitor in a forest who sees seedlings, tall trees and fallen trunks on one day. Astronomers compare many stars in the same way.
 
-A star's life begins in a **nebula** — a vast cloud of gas (mostly hydrogen) and dust floating in space. When part of a nebula collapses under its own gravity (triggered by a nearby supernova shockwave or some other disturbance), the gas compresses and heats up. If the core reaches about 10 million degrees Celsius, **nuclear fusion** ignites: hydrogen atoms are forced together to form helium, releasing tremendous energy. The outward pressure from this energy balances the inward pull of gravity, and the star reaches a stable state called the **main sequence**. Our Sun has been on the main sequence for about 4.6 billion years and will remain there for another 5 billion.
+A cloud of gas and dust in space is called a nebula. It shrinks under its gravity, and its middle heats up. At about 10 million degrees Celsius, nuclear fusion begins: hydrogen nuclei join into helium.
 
-A star's **mass** determines everything about its life. Massive stars (many times the Sun's mass) are blue-white, incredibly luminous, and burn through their hydrogen fuel in just a few million years. Low-mass stars (red dwarfs, smaller than the Sun) are dim, cool, and can burn steadily for trillions of years — far longer than the current age of the universe. The Sun, a medium-mass yellow star, sits in the middle with a total lifespan of about 10 billion years.
+Then comes the long, steady stage, the main sequence. Gravity pulls inward and the hot gas pushes outward.
 
-When a star runs out of hydrogen fuel in its core, the balance between gravity and fusion pressure is disrupted, and the star begins to change — dramatically. A star like our Sun swells into a **red giant**, expanding to perhaps 100 times its current size. It eventually sheds its outer layers into space (creating a glowing cloud called a **planetary nebula**) and leaves behind its exposed core — a small, incredibly dense object called a **white dwarf** that slowly fades and cools over billions of years.
+When the hydrogen in the core runs out, a star like the Sun swells into a red giant. It sheds a shell of gas, called a planetary nebula. It leaves a white dwarf about as large as the Earth. Heavy stars go on fusing elements up to iron. Then the core falls in, and the star explodes as a supernova. Left over is a neutron star or a black hole.
 
-Massive stars meet far more dramatic ends. After exhausting their hydrogen, they fuse heavier and heavier elements in their cores — helium, carbon, oxygen, all the way up to iron. Iron fusion does not produce energy, so the core suddenly collapses under gravity in a fraction of a second, and the outer layers rebound in a catastrophic **supernova** explosion — briefly outshining an entire galaxy. The explosion scatters elements forged inside the star across space, where they become the raw material for new stars, planets, and — eventually — living things. The collapsed core becomes either a **neutron star** (incredibly dense) or, if massive enough, a **black hole**.
+The mass, which is how much matter the star has, decides which way it goes.
 
-Here is the most astonishing implication: **every atom in your body heavier than hydrogen was made inside a star**. The carbon in your muscles, the oxygen you breathe, the calcium in your bones, the iron in your blood — all of it was created by nuclear fusion in stellar cores and scattered across space by supernova explosions billions of years ago. You are, quite literally, made of star stuff.
+Worked example: who lives longer?
+
+1. The Sun has fuel 1 and use 1, and lasts about 10 billion years.
+2. A star of 10 Suns has fuel 10.
+3. Its use is about 3,000.
+4. 10 ÷ 3,000 = 1/300.
+5. 10 billion years ÷ 300 = about 30 million years.
+6. So it would come and go in less than half the time that has passed since the last dinosaurs.
+
+Color shows heat: red stars are cooler and blue ones hotter.
+
+Most of the carbon, oxygen and iron in you was made by stars. Some set it free gently, others in explosions. Hydrogen is older than all stars.
+
+Our Sun is about 4.6 billion years old and has about 5 billion to go.

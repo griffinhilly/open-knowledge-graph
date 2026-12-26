@@ -1,0 +1,177 @@
+{
+ "title": "Legends: told as true",
+ "intro": "You are learning about legends, stories that are told as things that happened. You will ask what can be checked and what was added.",
+ "errors": {
+  "says-added-too-soon": {
+   "means": "A late source alone may be no more than a hint.",
+   "next": "Ask whether older sources tell the story without it."
+  },
+  "says-it-is-old": {
+   "means": "It may be the best known part and still be late.",
+   "next": "Compare its date with the first mention."
+  },
+  "says-it-is-open": {
+   "means": "You may be too careful here.",
+   "next": "Ask whether the dates given settle it."
+  },
+  "takes-it-as-checkable": {
+   "means": "A detail may sound exact and lead nowhere.",
+   "next": "Ask whom you could call, or where you could look it up."
+  },
+  "takes-it-as-a-bare-claim": {
+   "means": "There may be a name, a date or a place to look up.",
+   "next": "Ask which record there would have to be."
+  },
+  "takes-it-as-fiction": {
+   "means": "It may only be hard to believe.",
+   "next": "Ask whether the teller says that it happened."
+  }
+ },
+ "tasks": {
+  "added-old-or-open": {
+   "title": "Added, old or open?",
+   "about": "This checks that you can tell what the evidence says about one part of a legend."
+  },
+  "what-can-be-checked": {
+   "title": "What can be checked?",
+   "about": "This checks that you can tell a claim from a story, and find what there is to look up."
+  },
+  "trace-a-legend": {
+   "title": "Trace a legend",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The legend:\n{l}\nDates:\n{d}",
+   "say": "Draw a time line with the event and each source. Mark the gap between the event and the oldest source. Write what is in the oldest source, and what came later. Somebody says this:\n“{x}”\nWhere is the mistake? Then compare:\n{k}\nWrite a report of 60 words with three parts: known, added and open.",
+   "watch": [
+    {
+     "see": "If you wrote “It is only a legend, so it is false”:",
+     "means": "The word has decided for you.",
+     "next": "Write what cannot be shown and what can."
+    },
+    {
+     "see": "If everything stands under “open”:",
+     "means": "You are too careful.",
+     "next": "Look for something that old sources lack and later ones have."
+    },
+    {
+     "see": "When you ask why people added it:",
+     "means": "That is the best question of all.",
+     "next": "Write what the addition gives the story."
+    }
+   ],
+   "values": {
+    "Washington dies in 1799; Mason Weems prints a life of him in 1800; the cherry tree first appears in the fifth edition, 1806; Weems says that an old lady of the family told him": "Washington dies in 1799. Mason Weems prints a life of him in 1800. The cherry tree first appears in the fifth edition, 1806. Weems says that an old lady of the family told him.",
+    "a good lesson is no evidence; no paper from Washington’s lifetime has the story": "A good lesson is no evidence. No paper from Washington’s lifetime has the story.",
+    "the event is dated to June 26, 1284; a church window of about 1300 is described; 130 children are named in a later text; the rats come about 1559": "The event is dated to June 26, 1284; a church window of about 1300 is described; 130 children are named in a later text; the rats come about 1559.",
+    "that rats lived there does not show that they belong to this event; the old texts tell of children only": "That rats lived there does not show that they belong to this event. The old texts tell of children only.",
+    "the first text is from 1474; a Danish book of about 1200 tells the same of a man named Palnatoki; a writer of the 16th century gives the date 1307": "The first text is from 1474; a Danish book of about 1200 tells the same of a man named Palnatoki; a writer of the 16th century gives the date 1307.",
+    "the same tale can be told in two places; a tale that travels is not stolen; and how it traveled is not known": "The same tale can be told in two places. A tale that travels is not stolen, and how it traveled is not known.",
+    "in the 1940s two researchers collect 79 reports; a Swedish report of 1602 is similar; each teller names a road nearby": "In the 1940s two researchers collect 79 reports; a Swedish report of 1602 is similar; each teller names a road nearby.",
+    "many tell it, but nearly all heard it from somebody else; many tellers are not many witnesses": "Many tell it, but nearly all heard it from somebody else. Many tellers are not many witnesses."
+   }
+  },
+  "watch-it-grow": {
+   "title": "Watch it grow",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The small event, invented:\n{e}\nWhat is to grow onto it:\n{p}",
+   "say": "Write the event as a note of two sentences, as if on the day itself. Write it again as people would tell it twenty years later, and add the two things. Write it once more, a hundred years later, as a sign for tourists. Underline everything that was not in the first note. Under all three, write “Invented for practice.” Say which addition makes the story better, and what it costs.",
+   "watch": [
+    {
+     "see": "If the third version is only longer:",
+     "means": "It has not become a legend yet.",
+     "next": "Give it a place that people can visit."
+    },
+    {
+     "see": "If you cannot remember what the first note said:",
+     "means": "You have just seen how it happens.",
+     "next": "Keep your first notes."
+    },
+    {
+     "see": "When somebody wants to post it without the last line:",
+     "means": "An invented thing is about to become a rumor.",
+     "next": "Leave the line on, or leave the story at home."
+    }
+   ],
+   "safety": "Use no real persons and no real accidents or crimes. Do not spread it as true.",
+   "values": {
+    "the lamp in front of the library goes out for one night": "The lamp in front of the library goes out for one night.",
+    "a name and a date": "A name and a date.",
+    "somebody finds a single red boot on the roof of the gym": "Somebody finds a single red boot on the roof of the gym.",
+    "a witness and a warning": "A witness and a warning.",
+    "the town clock strikes thirteen": "The town clock strikes thirteen.",
+    "a reason and a hero": "A reason and a hero.",
+    "a parrot in the park says one word in an old language": "A parrot in the park says one word in an old language.",
+    "a treasure and a curse": "A treasure and a curse."
+   }
+  }
+ },
+ "lines": {
+  "when": "Read the evidence. What can you say about this part of the legend?",
+  "when.l": "Older sources tell the story without it, or it turns up long after the first ones.",
+  "when.o": "The first ones already tell it; that does not yet make it true.",
+  "when.u": "The sources are silent, late or can be read in two ways.",
+  "when.w1": "The older texts have children and no rats.",
+  "when.w2": "She joins him in later plays and songs.",
+  "when.w3": "In the old ballads he is a yeoman, not a lord.",
+  "when.w4": "Older texts on Arthur do not have him.",
+  "when.w5": "Arthur’s story had been told for centuries without it.",
+  "when.w6": "It turns up only when Washington could no longer be asked.",
+  "when.w7": "The oldest texts do not have this date.",
+  "when.w8": "The film seems to have dressed the ghost.",
+  "when.w9": "The older source does without the baker.",
+  "when.w10": "That is close to the date the legend gives, 1284.",
+  "when.w11": "The outlaw is there from the start.",
+  "when.w12": "Battles are there in the first text, long before the round table.",
+  "when.w13": "The first source for Tell has the apple.",
+  "when.w14": "Vanishing is the core of all of them.",
+  "when.w15": "The first source already says so.",
+  "when.w16": "First and later sources agree on it.",
+  "when.w17": "The oldest source has it.",
+  "when.w18": "The dog is there from the beginning.",
+  "when.w19": "Several men could fit, and none is proven.",
+  "when.w20": "Silence is a hint; he may have had a reason.",
+  "when.w21": "Much was lost in between; nothing proves him, nothing rules him out.",
+  "when.w22": "The old texts only say that they were gone.",
+  "when.w23": "Without the place of finding it shows little.",
+  "when.w24": "Neither is closer to the event.",
+  "when.w25": "It may be so; there is no way to check it here.",
+  "when.w26": "A missing page speaks for nobody.",
+  "when.w27": "At least one is wrong, and the evidence does not say which.",
+  "check": "You hear or read this. What do you have in your hand?",
+  "check.c": "There is a name, a date, a place or a record that you could look up.",
+  "check.b": "It says that it is true, and gives you nobody and nothing to ask.",
+  "check.f": "The teller lets you know that it is made up.",
+  "check.w1": "You can look up the paper.",
+  "check.w2": "An archive can be asked.",
+  "check.w3": "Lists of crews can be looked up.",
+  "check.w4": "Building records and papers can show it.",
+  "check.w5": "The hospital can be called.",
+  "check.w6": "You can go and look.",
+  "check.w7": "The paper can be read.",
+  "check.w8": "The book has a page for it.",
+  "check.w9": "Nobody can say who the friend is.",
+  "check.w10": "Who are “they”? There is no source.",
+  "check.w11": "Which town, and when?",
+  "check.w12": "No doctor and no study is named.",
+  "check.w13": "Then whom could you ask?",
+  "check.w14": "The trail ends at once.",
+  "check.w15": "Nobody in the chain can be reached.",
+  "check.w16": "The lack of proof is used as proof.",
+  "check.w17": "The opening says that it is a tale.",
+  "check.w18": "The book calls itself invented.",
+  "check.w19": "Let us say: the teller is making it up.",
+  "check.w20": "An old joke at the end of a tall tale.",
+  "check.w21": "The maker says that it is a comic.",
+  "check.w22": "Pretend is the key word.",
+  "check.w23": "It is openly invented.",
+  "check.w24": "The play says so itself.",
+  "when.w28": "The older sources have a wolf.",
+  "when.w29": "The first source has the ring.",
+  "when.w30": "Two claims and no evidence for either.",
+  "check.w25": "The log can be read.",
+  "check.w26": "There is a witness whom you can ask.",
+  "check.w27": "No expert is named.",
+  "check.w28": "The source is kept from you.",
+  "check.w29": "The opening announces a tale.",
+  "check.w30": "She says that she made it up."
+ }
+}

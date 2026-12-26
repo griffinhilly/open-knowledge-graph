@@ -1,0 +1,1047 @@
+{
+ "topic": "folklore-definition-traditions",
+ "learner": "self",
+ "jobs": {
+  "said-made-done": "the definition, with cases that fall outside",
+  "four-ideas-of-folklore": "find the old mistake in a statement",
+  "collect-one-piece": "produce: collect and describe one item",
+  "is-this-folklore": "counterexample: borderline cases and a definition that breaks"
+ },
+ "understand": {
+  "what": "folklore is what a group passes on informally: things people say, make and do",
+  "group": "the group can be a village, a family, a school class, a team or an online community; everybody belongs to several",
+  "how": "it is learned by listening, watching and joining in, not from a course or a law",
+  "change": "because it goes from person to person, there are many versions, and often nobody knows who began it",
+  "now": "it is not only old: jokes, memes and game rules count",
+  "truth": "folklore does not mean false; whether a saying or a remedy is right is a second question that needs its own check"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what kind of folklore something is, and what is not folklore"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds old mistakes in what people say about folklore"
+  },
+  "collect": {
+   "claim": "produce",
+   "does": "collects one piece of folklore and describes how it lives"
+  },
+  "decide": {
+   "claim": "explain",
+   "does": "tests a definition on hard cases"
+  }
+ },
+ "errors": {
+  "counts-it-as-said": {
+   "looks": "puts it with things people say",
+   "suggests": "words may go with it, but look at what is passed on",
+   "next": "ask: is it the words, the thing or the act that is handed on?"
+  },
+  "counts-it-as-made": {
+   "looks": "puts it with things people make",
+   "suggests": "a thing may be used in it",
+   "next": "ask: is it the making that is learned?"
+  },
+  "counts-it-as-done": {
+   "looks": "puts it with customs",
+   "suggests": "somebody does something, but perhaps only speaks or builds",
+   "next": "ask: what would a newcomer have to learn?"
+  },
+  "shuts-it-out": {
+   "looks": "says it is no folklore",
+   "suggests": "may think of folklore as old or rural",
+   "next": "ask: is it passed on from person to person, with versions?"
+  },
+  "lets-the-statement-pass": {
+   "looks": "finds the statement right",
+   "suggests": "it sounds familiar",
+   "next": "look for a word about age, about other people or about truth"
+  },
+  "hears-only-old": {
+   "looks": "hears that folklore must be old",
+   "suggests": "a date may be named without being a condition",
+   "next": "ask: does the speaker shut out new things?"
+  },
+  "hears-only-others": {
+   "looks": "hears that folklore belongs to other people",
+   "suggests": "a group is named, but perhaps only as an example",
+   "next": "ask: does the speaker leave out city people or people like us?"
+  },
+  "hears-false": {
+   "looks": "hears that folklore means false",
+   "suggests": "truth may be mentioned with care",
+   "next": "ask: is something thrown out because it is called folklore?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "said-made-done",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "s": "something said or sung",
+     "m": "something made",
+     "d": "something done: a custom",
+     "n": "not folklore"
+    },
+    "items": [
+     {
+      "t": "a counting-out rhyme that children use to choose who is it",
+      "g": "s",
+      "e": {
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a lullaby that a father learned from his own father",
+      "g": "s",
+      "e": {
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "a ghost story told at every summer camp, each time about another cabin",
+      "g": "s",
+      "e": {
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the saying “Red sky at night, sailor’s delight”",
+      "g": "s",
+      "e": {
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "a joke about teachers that goes round the school",
+      "g": "s",
+      "e": {
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a riddle that you hear from a friend and tell at home",
+      "g": "s",
+      "e": {
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "a tongue twister that everybody in the class knows",
+      "g": "s",
+      "e": {
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "the nickname that a team gave its old bus, and the tale of how it got it",
+      "g": "s",
+      "e": {
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "a clapping song with other words in the next town",
+      "g": "s",
+      "e": {
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "a quilt pattern that women in one valley show each other",
+      "g": "m",
+      "e": {
+       "s": "counts-it-as-said",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "a soup that is never written down and tastes different in every house",
+      "g": "m",
+      "e": {
+       "s": "counts-it-as-said",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "paper boats folded the way an older cousin showed you",
+      "g": "m",
+      "e": {
+       "s": "counts-it-as-said",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "a carved stick made as the old shepherds here make it",
+      "g": "m",
+      "e": {
+       "s": "counts-it-as-said",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "friendship bracelets with knots learned during lunch break",
+      "g": "m",
+      "e": {
+       "s": "counts-it-as-said",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "a straw star made each winter as the neighbors make them",
+      "g": "m",
+      "e": {
+       "s": "counts-it-as-said",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "a kind of fence that farmers in one region build from loose stones",
+      "g": "m",
+      "e": {
+       "s": "counts-it-as-said",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "a snow fort built by the rules of your street",
+      "g": "m",
+      "e": {
+       "s": "counts-it-as-said",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "baskets woven with a border that is known only on one island",
+      "g": "m",
+      "e": {
+       "s": "counts-it-as-said",
+       "d": "counts-it-as-done",
+       "n": "shuts-it-out"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "blowing out the candles and making a wish",
+      "g": "d",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "n": "shuts-it-out"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "knocking on wood after you say that all is well",
+      "g": "d",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "n": "shuts-it-out"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "the oldest player always starts, because it was always like that",
+      "g": "d",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "n": "shuts-it-out"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "throwing a coin into a fountain for luck",
+      "g": "d",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "n": "shuts-it-out"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "every new sailor gets a mock ceremony at the first crossing of the equator",
+      "g": "d",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "n": "shuts-it-out"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "touching the statue’s shoe before an exam",
+      "g": "d",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "n": "shuts-it-out"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "all guests clap in a certain way when the soup comes in",
+      "g": "d",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "n": "shuts-it-out"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "the team walks onto the field in the same order after a win",
+      "g": "d",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "n": "shuts-it-out"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "neighbors light a fire on the longest night and stand round it",
+      "g": "d",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "n": "shuts-it-out"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "the traffic rules of a country",
+      "g": "n",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "a new novel, printed word for word as its writer wanted it",
+      "g": "n",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "the safety instructions on a machine",
+      "g": "n",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "a timetable of the railway",
+      "g": "n",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "the lesson on fractions in a schoolbook",
+      "g": "n",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "a song that a company ordered for its advertisement, sung as written",
+      "g": "n",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "the official rules of a chess tournament",
+      "g": "n",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "a weather forecast from the weather service",
+      "g": "n",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "the constitution of a state",
+      "g": "n",
+      "e": {
+       "s": "counts-it-as-said",
+       "m": "counts-it-as-made",
+       "d": "counts-it-as-done"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-ideas-of-folklore",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "idea",
+    "groups": {
+     "r": "it fits what folklorists say",
+     "o": "it thinks folklore must be old",
+     "p": "it thinks folklore belongs to other people",
+     "f": "it thinks folklore means false"
+    },
+    "items": [
+     {
+      "t": "Office workers have their own jokes and customs.",
+      "g": "r",
+      "e": {
+       "o": "hears-only-old",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Two versions of a rhyme are not one right and one wrong.",
+      "g": "r",
+      "e": {
+       "o": "hears-only-old",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You learn it by joining in.",
+      "g": "r",
+      "e": {
+       "o": "hears-only-old",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A meme that people change and send on can be studied as folklore.",
+      "g": "r",
+      "e": {
+       "o": "hears-only-old",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A saying may be true or not; both kinds are passed on.",
+      "g": "r",
+      "e": {
+       "o": "hears-only-old",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "One person can belong to several groups with their own lore.",
+      "g": "r",
+      "e": {
+       "o": "hears-only-old",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "When a tale is printed, people may still tell it in their own way.",
+      "g": "r",
+      "e": {
+       "o": "hears-only-old",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The word folklore was made by an Englishman, William Thoms, in 1846.",
+      "g": "r",
+      "e": {
+       "o": "hears-only-old",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Folklorists ask what a custom does for the people who keep it.",
+      "g": "r",
+      "e": {
+       "o": "hears-only-old",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "That song is from last year, so it cannot be folklore.",
+      "g": "o",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Folklore ended when people got television.",
+      "g": "o",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A joke about phones is no folklore, since there were no phones long ago.",
+      "g": "o",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "To find folklore you have to look among very old things.",
+      "g": "o",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Only what our great-grandparents knew can count.",
+      "g": "o",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Internet stories are too young to be studied.",
+      "g": "o",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Folklore is what is left of the past.",
+      "g": "o",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Before you call a custom folklore, it must be at least a hundred years old.",
+      "g": "o",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "This game is new. Call it folklore when we are grandparents.",
+      "g": "o",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "p": "hears-only-others",
+       "f": "hears-false"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "We in the city have no folklore; for that you go to the mountains.",
+      "g": "p",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "f": "hears-false"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Educated people do not have folklore.",
+      "g": "p",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "f": "hears-false"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Folklore is for villagers.",
+      "g": "p",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "f": "hears-false"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "My class has rules of its own for tag, but that is just us and not folklore.",
+      "g": "p",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "f": "hears-false"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Folklore is what foreigners have; we have culture.",
+      "g": "p",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "f": "hears-false"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Doctors and engineers do not tell such stories.",
+      "g": "p",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "f": "hears-false"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Folklore comes from poor people only.",
+      "g": "p",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "f": "hears-false"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Our family has no folklore, we just always do it like that.",
+      "g": "p",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "f": "hears-false"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Real folklore is found in far countries.",
+      "g": "p",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "f": "hears-false"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "That is only folklore, so it is not true.",
+      "g": "f",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "p": "hears-only-others"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Folklore is a list of mistakes that science has cleared up.",
+      "g": "f",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "p": "hears-only-others"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Once a weather saying turns out right, it is no longer folklore.",
+      "g": "f",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "p": "hears-only-others"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "He called my recipe folklore, so he thinks that it does not work.",
+      "g": "f",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "p": "hears-only-others"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A folklorist’s job is to prove tales wrong.",
+      "g": "f",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "p": "hears-only-others"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "If a custom does nothing for your luck, there is no point in studying it.",
+      "g": "f",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "p": "hears-only-others"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "People who tell legends are liars.",
+      "g": "f",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "p": "hears-only-others"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "This saying has been proven right, so do not call it folklore.",
+      "g": "f",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "p": "hears-only-others"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "We should replace folklore by facts.",
+      "g": "f",
+      "e": {
+       "r": "lets-the-statement-pass",
+       "o": "hears-only-old",
+       "p": "hears-only-others"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "collect-one-piece",
+   "can": "collect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a rhyme, a game rule or a way to choose who starts",
+      "v": "how did they do it in another school or street?"
+     },
+     {
+      "w": "a saying about weather, luck or work",
+      "v": "who uses it, and is it meant as a joke?"
+     },
+     {
+      "w": "a thing that people here learn to make from each other",
+      "v": "what does each maker do in their own way?"
+     },
+     {
+      "w": "a joke or picture that goes round and gets changed",
+      "v": "what changes, and what must stay so that it is still the same joke?"
+     },
+     {
+      "w": "a small custom before a game, a test or a show",
+      "v": "what do people say it is for?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "look for this: {w}",
+   "ask": "choose one that you know yourself, or ask somebody you know whether you may write theirs down | write it exactly as it is said, or draw how it is done | note where and when you learned it, and from whom; write friend or neighbor, not a name | find a second version and answer: {v} | write three sentences: what stays, what changes, what it does for the group",
+   "watch": [
+    {
+     "see": "you correct the wording",
+     "means": "that means the version you heard is lost",
+     "next": "next, write it as you heard it, with its odd words"
+    },
+    {
+     "see": "you find no second version",
+     "means": "that means you may have asked one group only",
+     "next": "next, ask somebody of another age or from another place"
+    },
+    {
+     "see": "you wrote “it is useless”",
+     "means": "that means you judged before you asked",
+     "next": "next, ask what people would miss if it were gone"
+    }
+   ],
+   "safety": "ask only people you know. Leave out names, and leave out anything that somebody told you in private or that makes fun of a person or a group."
+  },
+  {
+   "id": "is-this-folklore",
+   "can": "decide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a birthday song that was once written by known people and is now sung everywhere with silly words",
+      "d": "Folklore has no known author.",
+      "h": "we often do not know who began it, but a known beginning does not shut a thing out; what people do with it counts"
+     },
+     {
+      "c": "a tale from an old printed book that a grandmother tells in her own words",
+      "d": "Folklore has never been written down.",
+      "h": "print and telling feed each other; her telling is still passed on by voice"
+     },
+     {
+      "c": "a dance that thousands learned from short videos and changed",
+      "d": "Folklore is learned face to face.",
+      "h": "mostly it was; today many folklorists also look at what is passed on online"
+     },
+     {
+      "c": "a remedy for a cold that somebody learned from an aunt",
+      "d": "Folklore is what helps people.",
+      "h": "it is folklore because of how it is passed on; whether it helps is another question, for a doctor or a pharmacist"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the case: {c} | somebody’s definition: {d}",
+   "ask": "say yes or no: is the case folklore? give one reason | does the case fit the definition? if not, which of the two would you change? | write a definition of your own in one sentence | test it on two more cases: a national anthem, and a handshake that two friends invented | compare with this: {h}",
+   "watch": [
+    {
+     "see": "your definition says “old” or “traditional”",
+     "means": "that means a new case will break it",
+     "next": "next, say how it is passed on"
+    },
+    {
+     "see": "the case sits on the border",
+     "means": "that means definitions have edges",
+     "next": "next, say what speaks for it and what against"
+    },
+    {
+     "see": "you change the case to save the definition",
+     "means": "that means the definition is in trouble",
+     "next": "next, change the definition"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether a remedy works": "a medical question; the lesson says whom to ask",
+  "fakelore and brands": "too fine a point for a first lesson"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Folklore",
+  "https://whatisfolklore.org/",
+  "https://cfs.osu.edu/about/resources/folklore"
+ ],
+ "lines": {
+  "kind": "what kind of folklore is this, if it is folklore at all?",
+  "kind.s": "words or a tune go from mouth to ear",
+  "kind.m": "people learn by watching how a thing is made",
+  "kind.d": "people learn an act by joining in",
+  "kind.n": "it is fixed by an office, a firm or one author, and learned from that source",
+  "kind.w1": "nobody teaches it in class; it has many versions",
+  "kind.w2": "sung from one generation to the next",
+  "kind.w3": "the story moves, and the place changes with it",
+  "kind.w4": "a proverb about the weather, passed on by word of mouth",
+  "kind.w5": "nobody knows who began it",
+  "kind.w6": "it lives by being asked again",
+  "kind.w7": "learned by ear, for fun",
+  "kind.w8": "a small group has its own lore",
+  "kind.w9": "versions are a mark of folklore",
+  "kind.w10": "the pattern is learned by watching and helping",
+  "kind.w11": "a recipe learned by cooking along",
+  "kind.w12": "the folding is handed on",
+  "kind.w13": "the craft goes from hand to hand",
+  "kind.w14": "the knots are learned from friends",
+  "kind.w15": "the making is passed on",
+  "kind.w16": "learned at work, beside somebody who can do it",
+  "kind.w17": "even this has a handed-on way",
+  "kind.w18": "the border tells where the weaver learned",
+  "kind.w19": "learned at parties, not at school",
+  "kind.w20": "an act against bad luck",
+  "kind.w21": "a custom of one group",
+  "kind.w22": "people do it because others did",
+  "kind.w23": "a custom of a trade",
+  "kind.w24": "students copy it from older students",
+  "kind.w25": "newcomers learn it by joining in",
+  "kind.w26": "a habit that a group keeps for luck",
+  "kind.w27": "a seasonal custom",
+  "kind.w28": "made by an office and written in a law",
+  "kind.w29": "one author, one fixed text",
+  "kind.w30": "written by the maker",
+  "kind.w31": "fixed by a firm",
+  "kind.w32": "taught as a course",
+  "kind.w33": "made and fixed by a firm; if children change it, that version is folklore",
+  "kind.w34": "written down by an organization",
+  "kind.w35": "made with instruments by experts",
+  "kind.w36": "a legal text",
+  "idea": "what is behind this statement?",
+  "idea.r": "it speaks of passing on, of groups or of versions, and shuts nothing out",
+  "idea.o": "new things count too, if people pass them on",
+  "idea.p": "every group has folklore, also yours",
+  "idea.f": "folklore says how something is passed on, not whether it is right",
+  "idea.w1": "an office is a group like any other",
+  "idea.w2": "versions are normal",
+  "idea.w3": "that is how folklore is learned",
+  "idea.w4": "passed on and changed",
+  "idea.w5": "truth is a second question",
+  "idea.w6": "team, family, class, town",
+  "idea.w7": "print does not end the telling",
+  "idea.w8": "this is a fact about the word",
+  "idea.w9": "that is a question of the field",
+  "idea.w10": "a new song counts once it is passed on and changed",
+  "idea.w11": "people went on telling, making and doing",
+  "idea.w12": "the way it is passed on counts, not the topic",
+  "idea.w13": "It also lives in new jokes, games and chats.",
+  "idea.w14": "age is no condition",
+  "idea.w15": "they are studied, because people pass them on",
+  "idea.w16": "it is also made today",
+  "idea.w17": "nobody sets such a limit",
+  "idea.w18": "A new game counts as soon as people pass it on.",
+  "idea.w19": "cities are full of it",
+  "idea.w20": "they have sayings, jokes and customs like everybody",
+  "idea.w21": "Thoms and others thought so in the 19th century; the idea is out of date",
+  "idea.w22": "that is exactly what it is",
+  "idea.w23": "the same thing gets two names here",
+  "idea.w24": "every trade has its tales",
+  "idea.w25": "rich families have customs too",
+  "idea.w26": "“we always do it like that” is a good sign of folklore",
+  "idea.w27": "it is also found where you stand",
+  "idea.w28": "the word does not decide that",
+  "idea.w29": "it also holds songs, crafts, games and good advice",
+  "idea.w30": "it stays a saying that people pass on",
+  "idea.w31": "the word tells how you learned it",
+  "idea.w32": "the job is to collect them and ask what they do",
+  "idea.w33": "it may still bind a group together",
+  "idea.w34": "most tell what they heard",
+  "idea.w35": "A saying can be right and still be folklore.",
+  "idea.w36": "a lullaby and a game have nothing to replace"
+ }
+}

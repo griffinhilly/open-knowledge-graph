@@ -21,30 +21,39 @@ status: validated
 # Electric Charge: Positive and Negative
 
 ## Core Idea
-Electric charge is a fundamental property of matter that comes in two types: positive and negative. Protons carry positive charge, and electrons carry negative charge. Like charges repel each other, and opposite charges attract — similar to magnetic poles. Most objects are electrically neutral because they have equal numbers of protons and electrons. An object becomes charged when electrons are added or removed, creating an imbalance.
+All things are full of two kinds of charge: plus in the protons and minus in the electrons. A thing with equal numbers of both is neutral. Electrons can pass from one thing to another. The thing that loses them is plus, and the thing that gains them is minus. Like charges push apart, and unlike charges pull together.
 
 ## How It's Best Learned
-Rub a balloon on your hair and stick it to a wall. Observe how two charged balloons repel each other. Use a simple electroscope to detect charge. Discuss how rubbing does not create charge — it transfers electrons from one surface to another.
+Do these steps alone or with a partner.
+
+1. Rub a plastic comb on dry wool and hold it over tiny bits of paper. They jump, though nobody rubbed them.
+2. Draw the comb and the wool before and after rubbing, with plus and minus signs. Count: is the total the same?
+3. Draw a neutral bit of paper beside the comb. Which signs shift, and which way?
+4. Learn two rules: like charges push, unlike charges pull. Test each new case by drawing it.
+5. If you are stuck, count protons and electrons. What is left without a partner?
+
+Use nothing with a plug, wire or socket. Keep tiny bits away from small children. A balloon works too, unless somebody near is allergic to latex. Put the pieces of a burst balloon into the bin at once.
 
 ## Common Misconceptions
-- Rubbing objects creates electric charge. (Rubbing transfers electrons from one object to the other. The total charge in the system stays the same — charge is conserved.)
-- Protons move to create static charge. (In solids, protons are locked in the nucleus. It is almost always electrons that move.)
-- Positive charge means an object has extra protons. (Usually it means the object has lost electrons, leaving more protons than electrons.)
-- Charged objects only attract other charged objects. (A charged object can attract neutral objects through a process called polarization — it induces a slight charge separation in the neutral object.)
+- “Rubbing makes charge.” It only moves charge, and the total stays the same.
+- “Plus means that protons were added.” Nearly always, electrons are missing.
+- It is easy to believe that neutral means without charges. It means equally many of both.
+- “Only charged things are pulled.” A charged comb pulls neutral paper too, since the charges inside shift a little.
+- “Charge is magnetism.” A charged comb pulls paper, but a magnet does not.
 
 ## Questions
 
 ```yaml
-- question: "Why does a balloon stick to a wall after rubbing it on your hair?"
+- question: "A balloon rubbed on hair sticks to a wall that nobody has rubbed. Why?"
   type: multiple-choice
-  options: ["The balloon becomes magnetic", "Rubbing creates new charges on the balloon", "The balloon gains extra electrons and attracts the neutral wall by polarizing it", "The balloon becomes lighter from rubbing"]
+  options: ["Rubbing has made the balloon magnetic.", "The wall had been plus all along.", "The charges in the wall shift a little.", "Rubbing has made the balloon lighter."]
   answer: 2
-  explanation: "Rubbing transfers electrons from your hair to the balloon, making it negatively charged. The charged balloon then polarizes the neutral wall (pushes wall electrons slightly away), creating a local positive region on the wall surface that attracts the balloon."
+  explanation: "The balloon is minus. It pushes the electrons of the wall back a little, so plus is nearer and the pull wins. The wall as a whole stays neutral. A magnet would not stick to paint and plaster."
 
-- question: "An object that has lost electrons has a net positive charge."
+- question: "A thing with a charge of +5 must have received five extra protons."
   type: true-false
-  answer: true
-  explanation: "When electrons are removed, the object has more protons than electrons, giving it a net positive charge."
+  answer: false
+  explanation: "Protons stay in their atoms. The thing has lost five electrons."
 
 - question: "What happens when two negatively charged objects are brought close together?"
   type: short-answer
@@ -53,12 +62,23 @@ Rub a balloon on your hair and stick it to a wall. Observe how two charged ballo
 ```
 
 ## Explainer
-Everything around you — your body, the air, the phone in your hand — is made of atoms, and atoms contain electrically charged particles. **Protons** in the nucleus carry positive charge, and **electrons** orbiting the nucleus carry negative charge. In most objects, the number of protons and electrons are exactly equal, so the positive and negative charges cancel out, and the object is electrically **neutral**.
+A comb rubbed on wool picks up bits of paper that nobody has rubbed. That makes two riddles. What did the rubbing do? Why does the paper jump?
 
-But electrons are not always locked in place. When you rub a balloon on your hair, electrons transfer from your hair to the balloon. The balloon now has more electrons than protons, giving it a net **negative charge**. Your hair, having lost electrons, now has a net **positive charge**. No charge was created — it was simply moved from one place to another. This is the **law of conservation of charge**: charge can be transferred but never created or destroyed.
+All matter is made of atoms. In the middle of an atom are **protons**, which carry plus charge. Around them are **electrons**, which carry minus charge. Each carries the same amount. Usually there are equal numbers, and then a thing is **neutral**.
 
-The interaction between charges follows a simple rule: **like charges repel, opposite charges attract**. Two negatively charged balloons push away from each other. A negatively charged balloon and positively charged hair pull toward each other. This is conceptually similar to how magnetic north repels north but attracts south, though the underlying physics is different.
+Rubbing brings two surfaces close together in many spots, and some electrons pass over. One thing is then minus and the other plus. Nothing was made: the total was 0 before and is 0 after. Exactly what passes over is still being studied. For combs and wool, the electron story does well.
 
-Something surprising is that a charged object can attract a neutral object. When a negatively charged balloon is brought near a neutral wall, the balloon's negative charge pushes electrons in the wall slightly away, leaving the wall's surface locally positive. The nearby positive region is attracted to the balloon more strongly than the distant negative region is repelled, resulting in a net attraction. This process is called **polarization**, and it is why charged balloons stick to walls even though walls start out neutral.
+The rule is short. Like charges push apart. Unlike charges pull together.
 
-Electric charge is measured in **coulombs** (C). A single electron carries a charge of about 1.6 × 10⁻¹⁹ coulombs — incredibly tiny. It takes roughly 6.25 × 10¹⁸ electrons to make one coulomb of charge. Despite the minuscule charge on each electron, the electric forces between charged objects can be enormous, which is what makes static shocks, lightning, and all of electrical technology possible.
+**Worked example.** A comb and some wool are neutral.
+
+6 electrons pass from the wool to the comb. Really it is millions and more.
+The comb has 6 too many: −6.
+The wool is missing 6: +6.
+Together: 0.
+
+Why does the paper jump? The comb is minus. It pushes the electrons in the paper a little to the far side. That leaves the near side a little plus. Near charges count for more than far ones, so the pull wins. This shift is called **polarization**.
+
+So a pull does not prove that both things are charged. A push does.
+
+The same rule is behind sparks and lightning.

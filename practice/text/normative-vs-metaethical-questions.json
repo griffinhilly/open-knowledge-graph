@@ -1,0 +1,141 @@
+{
+ "title": "Two levels of moral questions",
+ "intro": "You are learning to tell what to do apart from what right and wrong are. Questions of fact are a third kind.",
+ "errors": {
+  "about-morality-taken-for-what-to-do": {
+   "means": "Both kinds of question use the word “wrong.”",
+   "next": "Ask: would the answer tell me how to act today?"
+  },
+  "fact-question-overlooked": {
+   "means": "You may be going by a word such as “lying” or “fair.”",
+   "next": "Ask: could a survey, a test or a history book settle it?"
+  },
+  "one-level-seen": {
+   "means": "You may be stopping after the first sentence of each speaker.",
+   "next": "Answer two questions. Is the act wrong? And what makes it so?"
+  },
+  "swaps-the-levels": {
+   "means": "You may see the difference and put it in the wrong place.",
+   "next": "Underline the part about the act. Circle the part about what “wrong” means."
+  }
+ },
+ "tasks": {
+  "what-to-do-or-what-is-it": {
+   "title": "What kind of question?",
+   "about": "This checks whether you can tell what to do, what wrong is and facts apart."
+  },
+  "where-do-they-agree": {
+   "title": "Where do they agree?",
+   "about": "This checks whether you can find on which level two speakers agree."
+  },
+  "climb-one-step-up": {
+   "title": "Climb one step up",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A question about what to do:\n“{q}”",
+   "say": "Write one question one step up, about what right and wrong are. Write one question of fact beside it.\nOne way up:\n{u}\nOne of fact:\n{f}\nNow answer only the first question, with one reason. Did you have to settle the upper one first? Say why or why not.\nLast, could an answer to the upper question ever change your answer below?",
+   "watch": [
+    {
+     "see": "If your upper question still asks what to do:",
+     "means": "You have changed the case and not the level.",
+     "next": "Begin with “When somebody says that this is wrong, what ...”."
+    },
+    {
+     "see": "If your question of fact has the word “should”:",
+     "means": "Then it is no longer only a fact.",
+     "next": "Ask what people do, say or think."
+    },
+    {
+     "see": "If you could answer the first question without the upper one:",
+     "means": "Most people do so every day.",
+     "next": "Look for one case where the upper one would matter, such as two peoples who disagree."
+    },
+    {
+     "see": "If you think that the upper one must come first:",
+     "means": "Some thinkers agree with you.",
+     "next": "Write the reason that somebody on the other side would give."
+    }
+   ],
+   "values": {
+    "if I say it is wrong, what am I saying: a fact, a feeling, a rule of my people?": "“If I say it is wrong, what am I saying: a fact, a feeling, a rule of my people?”",
+    "how many people have read somebody's diary?": "“How many people have read somebody's diary?”",
+    "could a town have a duty if nobody believed in it?": "“Could a town have a duty if nobody believed in it?”",
+    "how much do rich towns give now?": "“How much do rich towns give now?”",
+    "how could we find out who is right about it?": "“How could we find out who is right about it?”",
+    "how often do people tell white lies?": "“How often do people tell white lies?”",
+    "where would such a duty come from: reason, feeling, God, agreement?": "“Where would such a duty come from: reason, feeling, God, agreement?”",
+    "what do people say when they are asked about it?": "“What do people say when they are asked about it?”"
+   }
+  },
+  "find-the-leap": {
+   "title": "Find the leap",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody argues:\n“{s}”",
+   "say": "Mark the word “so.” Does the second half follow from the first?\nMake up a person for whom the first half is true and the second is false. One answer:\n{h}\nWrite the argument again so that it claims only what it shows.\nWith a partner, one repeats the argument and the other only asks, “How do you get from here to there?”",
+   "watch": [
+    {
+     "see": "If you say that the second half is false:",
+     "means": "It may be true, but the question is whether it follows.",
+     "next": "Look for one person who breaks the link."
+    },
+    {
+     "see": "If your made-up person sounds strange:",
+     "means": "Strange is allowed, and impossible is not.",
+     "next": "Give the person one plain reason."
+    },
+    {
+     "see": "If your new sentence says “may” or “need not”:",
+     "means": "That is often what is left.",
+     "next": "Check that it still says something."
+    },
+    {
+     "see": "If you find that the link does hold for some people:",
+     "means": "It holds then with an extra belief.",
+     "next": "Write down that extra belief."
+    }
+   ],
+   "values": {
+    "they agree on the act; one may see a truth in it, the other a rule that people made": "They agree on the act. One may see a truth in it, the other a rule that people made.",
+    "money is made by people too, and it still counts; she may hold very firm rules": "Money is made by people too, and it still counts. She may hold very firm rules.",
+    "one can believe that a hill has a height and still be unsure of the number": "One can believe that a hill has a height and still be unsure of the number.",
+    "people judged and gave reasons long before anybody asked that; many thinkers say that the two questions can be worked on side by side": "People judged and gave reasons long before anybody asked that. Many thinkers say that the two questions can be worked on side by side."
+   }
+  }
+ },
+ "lines": {
+  "level": "What kind of question is this? Tap one. Then tap the check mark.",
+  "level.n": "The answer would tell somebody how to act or what to value. That is a normative question.",
+  "level.m": "It asks what right and wrong are, what moral words mean, or how one could know. That is a metaethical question.",
+  "level.w1": "It asks whether a feeling can count as knowing. That is a metaethical question.",
+  "level.f": "A survey, a test or a history book could settle it. That is a factual question.",
+  "level.w2": "It only counts who believes what. That is a factual question, though a metaethical one lies behind it.",
+  "pair": "On what do these two agree? Tap one. Then tap the check mark.",
+  "pair.sd": "Compare the act first, then what makes it so. They agree only on the act.",
+  "pair.ds": "Compare the act first, then what makes it so. They agree only on what makes it so.",
+  "pair.dd": "Compare the act first, then what makes it so. They differ on both.",
+  "pair.ss": "Compare the act first, then what makes it so. They agree on both, in other words.",
+  "pair.w1": "On keeping found money they agree. For Ben, what is right is a truth that holds whatever people think. For Omar, to call an act right or wrong is to voice an attitude.",
+  "pair.w2": "On laughing at a stranger they agree. For Finn, to call an act right or wrong is to voice an attitude. For Ben, it is the will of God.",
+  "pair.w3": "On breaking a promise they agree. For Leo, what is right is something that people have made. For Hugo, to call an act right or wrong is to voice an attitude.",
+  "pair.w4": "On reading a friend's diary they agree. For Hugo, what is right is the will of God. For Gita, it is something that people have made.",
+  "pair.w5": "On zoos they agree. For Dan, what is right is a truth that holds whatever people think. For Jon, it is something that people have made.",
+  "pair.w6": "On cutting in line they agree. For Hugo, to call an act right or wrong is to voice an attitude. For Ada, it is a truth that holds whatever people think.",
+  "pair.w7": "On helping they differ. For Omar, to call an act right or wrong is to voice an attitude. For Cleo, it is the same.",
+  "pair.w8": "On cutting in line they differ. For Eva, what is right is something that people have made. For Ada, it is the same.",
+  "pair.w9": "On reading a friend's diary they differ. For Ada, what is right is the will of God. For Dan, it is the same.",
+  "pair.w10": "On eating meat they differ. For Gita, what is right is a truth that holds whatever people think. For Cleo, it is the same.",
+  "pair.w11": "On zoos they differ. For Finn, to call an act right or wrong is to voice an attitude. For Eva, it is the same.",
+  "pair.w12": "On breaking a promise they differ. For Kim, what is right is something that people have made. For Dan, it is the same.",
+  "pair.w13": "On keeping found money they differ. For Leo, what is right is something that people have made. For Gita, it is the will of God.",
+  "pair.w14": "On reading a friend's diary they differ. For Finn, what is right is the will of God. For Omar, to call an act right or wrong is to voice an attitude.",
+  "pair.w15": "On helping they differ. For Eva, what is right is something that people have made. For Pia, it is the will of God.",
+  "pair.w16": "On cutting in line they differ. For Cleo, to call an act right or wrong is to voice an attitude. For Finn, it is something that people have made.",
+  "pair.w17": "On white lies they differ. For Jon, what is right is something that people have made. For Nils, it is a truth that holds whatever people think.",
+  "pair.w18": "On eating meat they differ. For Ada, what is right is the will of God. For Jon, it is something that people have made.",
+  "pair.w19": "On reading a friend's diary they agree. For Finn, what is right is the will of God. For Hugo, it is the same.",
+  "pair.w20": "On cutting in line they agree. For Pia, what is right is a truth that holds whatever people think. For Leo, it is the same.",
+  "pair.w21": "On helping they agree. For Finn, to call an act right or wrong is to voice an attitude. For Ada, it is the same.",
+  "pair.w22": "On laughing at a stranger they agree. For Ines, what is right is something that people have made. For Ada, it is the same.",
+  "pair.w23": "On zoos they agree. For Leo, what is right is the will of God. For Nils, it is the same.",
+  "pair.w24": "On white lies they agree. For Mina, what is right is a truth that holds whatever people think. For Ada, it is the same."
+ }
+}

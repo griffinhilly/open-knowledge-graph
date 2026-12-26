@@ -1,0 +1,784 @@
+{
+ "topic": "vegetable-preparation",
+ "learner": "self",
+ "understand": {
+  "wash": "under running water just before use, also what will be peeled; firm things with a clean brush; no soap, no bleach, no special wash; dry with a clean cloth or paper; packs marked washed or ready to eat are not washed again",
+  "peel": "peeling is a choice for most, a must for a few",
+  "throw": "green or sprouted potatoes, slimy leaves, soft moldy things go out",
+  "dry": "wet things steam in a pan",
+  "raw": "many vegetables are good raw; dry beans, potatoes and sprouts are not for eating raw",
+  "cold": "cut or cooked vegetables go into the cold within 2 hours, 1 hour above 90°F (32°C)"
+ },
+ "can": {
+  "wash": {
+   "claim": "recognize",
+   "does": "chooses the right way to clean a vegetable"
+  },
+  "state": {
+   "claim": "transfer",
+   "does": "decides what still can be used"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans the preparation of five vegetables in a sensible order"
+  },
+  "dry": {
+   "claim": "explain",
+   "does": "explains what water does in a hot pan or on a tray"
+  }
+ },
+ "errors": {
+  "peels-without-washing": {
+   "looks": "skips the wash because the peel goes off",
+   "suggests": "may think only the inside counts",
+   "next": "ask: what touches the inside when the peeler or the knife goes through?"
+  },
+  "washes-everything-again": {
+   "looks": "washes what was washed and sealed",
+   "suggests": "may think more is safer",
+   "next": "ask: what in the sink could get onto the leaves?"
+  },
+  "throws-too-much": {
+   "looks": "throws out food with a harmless flaw",
+   "suggests": "may link a spot with danger",
+   "next": "ask: is it only a look, or is it rot, mold or a green potato?"
+  },
+  "keeps-too-much": {
+   "looks": "keeps what should go",
+   "suggests": "may want to waste nothing",
+   "next": "ask: does cutting away take out all of it?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "wash-it-how",
+   "can": "wash",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wash",
+    "groups": {
+     "r": "running water and rubbing with clean hands",
+     "b": "running water and a clean brush",
+     "n": "nothing: it is ready"
+    },
+    "items": [
+     {
+      "t": "a loose head of lettuce, leaf by leaf",
+      "g": "r",
+      "e": {
+       "b": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "a bunch of fresh parsley",
+      "g": "r",
+      "e": {
+       "b": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "tomatoes from the market",
+      "g": "r",
+      "e": {
+       "b": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "bell peppers",
+      "g": "r",
+      "e": {
+       "b": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "spinach from the garden",
+      "g": "r",
+      "e": {
+       "b": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "green beans",
+      "g": "r",
+      "e": {
+       "b": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "broccoli, cut into florets under the tap",
+      "g": "r",
+      "e": {
+       "b": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "leeks, opened so that the sand runs out",
+      "g": "r",
+      "e": {
+       "b": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "kale from a farm stand",
+      "g": "r",
+      "e": {
+       "b": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "cherry tomatoes from your own balcony",
+      "g": "r",
+      "e": {
+       "b": "wrong-group",
+       "n": "peels-without-washing"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "snow peas for eating raw",
+      "g": "r",
+      "e": {
+       "b": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "potatoes with soil on them",
+      "g": "b",
+      "e": {
+       "r": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "carrots that will be peeled",
+      "g": "b",
+      "e": {
+       "r": "wrong-group",
+       "n": "peels-without-washing"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "a cantaloupe that will be cut into slices",
+      "g": "b",
+      "e": {
+       "r": "wrong-group",
+       "n": "peels-without-washing"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "cucumbers",
+      "g": "b",
+      "e": {
+       "r": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "beets, before they are boiled in their skins",
+      "g": "b",
+      "e": {
+       "r": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "sweet potatoes for the oven",
+      "g": "b",
+      "e": {
+       "r": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "turnips",
+      "g": "b",
+      "e": {
+       "r": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "a butternut squash that nobody will eat with its rind",
+      "g": "b",
+      "e": {
+       "r": "wrong-group",
+       "n": "peels-without-washing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "celery root with earth in its folds",
+      "g": "b",
+      "e": {
+       "r": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "parsnips",
+      "g": "b",
+      "e": {
+       "r": "wrong-group",
+       "n": "peels-without-washing"
+      }
+     },
+     {
+      "t": "a watermelon, before the first cut",
+      "g": "b",
+      "e": {
+       "r": "wrong-group",
+       "n": "peels-without-washing"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a closed bag of salad marked “triple washed”",
+      "g": "n",
+      "e": {
+       "r": "washes-everything-again",
+       "b": "washes-everything-again"
+      }
+     },
+     {
+      "t": "baby carrots in a pack marked “ready to eat”",
+      "g": "n",
+      "e": {
+       "r": "washes-everything-again",
+       "b": "washes-everything-again"
+      }
+     },
+     {
+      "t": "canned corn",
+      "g": "n",
+      "e": {
+       "r": "washes-everything-again",
+       "b": "washes-everything-again"
+      }
+     },
+     {
+      "t": "a sealed tray of sliced peppers, “washed and ready to eat”",
+      "g": "n",
+      "e": {
+       "r": "washes-everything-again",
+       "b": "washes-everything-again"
+      }
+     },
+     {
+      "t": "sauerkraut from a jar",
+      "g": "n",
+      "e": {
+       "r": "washes-everything-again",
+       "b": "washes-everything-again"
+      }
+     },
+     {
+      "t": "a sealed bag of cut cabbage with the words “no washing needed”",
+      "g": "n",
+      "e": {
+       "r": "washes-everything-again",
+       "b": "washes-everything-again"
+      }
+     },
+     {
+      "t": "canned tomatoes",
+      "g": "n",
+      "e": {
+       "r": "washes-everything-again",
+       "b": "washes-everything-again"
+      }
+     },
+     {
+      "t": "pickled beets",
+      "g": "n",
+      "e": {
+       "r": "washes-everything-again",
+       "b": "washes-everything-again"
+      }
+     },
+     {
+      "t": "a sealed cup of apple slices marked “ready to eat”",
+      "g": "n",
+      "e": {
+       "r": "washes-everything-again",
+       "b": "washes-everything-again"
+      }
+     },
+     {
+      "t": "roast peppers from a jar",
+      "g": "n",
+      "e": {
+       "r": "washes-everything-again",
+       "b": "washes-everything-again"
+      }
+     },
+     {
+      "t": "cooked beets in a sealed pack",
+      "g": "n",
+      "e": {
+       "r": "washes-everything-again",
+       "b": "washes-everything-again"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "use-cut-away-or-out",
+   "can": "state",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "state",
+    "groups": {
+     "u": "use it as it is",
+     "a": "cut that part away, use the rest",
+     "o": "throw it out"
+    },
+    "items": [
+     {
+      "t": "a carrot with two legs",
+      "g": "u",
+      "e": {
+       "a": "throws-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a pepper that is half red, half green",
+      "g": "u",
+      "e": {
+       "a": "throws-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "broccoli with a slightly purple shine",
+      "g": "u",
+      "e": {
+       "a": "throws-too-much",
+       "o": "throws-too-much"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "an onion whose outer skin is torn",
+      "g": "u",
+      "e": {
+       "a": "throws-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a tomato with a dry, healed scar",
+      "g": "u",
+      "e": {
+       "a": "throws-too-much",
+       "o": "throws-too-much"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "a cucumber with a bend",
+      "g": "u",
+      "e": {
+       "a": "throws-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a pale stripe on a zucchini, where it lay on the ground",
+      "g": "u",
+      "e": {
+       "a": "throws-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "mushrooms with a little soil on them",
+      "g": "u",
+      "e": {
+       "a": "throws-too-much",
+       "o": "throws-too-much"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "cauliflower that is cream, not white",
+      "g": "u",
+      "e": {
+       "a": "throws-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a small apple with rough brown skin, firm all over",
+      "g": "u",
+      "e": {
+       "a": "throws-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "beet leaves with red veins",
+      "g": "u",
+      "e": {
+       "a": "throws-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a firm carrot with a dark tip",
+      "g": "a",
+      "e": {
+       "u": "keeps-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a cabbage whose two outer leaves are wilted",
+      "g": "a",
+      "e": {
+       "u": "keeps-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a pepper with one small bruise, firm all around",
+      "g": "a",
+      "e": {
+       "u": "keeps-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "celery with brown cut ends",
+      "g": "a",
+      "e": {
+       "u": "keeps-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a zucchini with a soft spot as big as a coin, the rest firm",
+      "g": "a",
+      "e": {
+       "u": "keeps-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a lettuce with one torn, brown leaf at the outside",
+      "g": "a",
+      "e": {
+       "u": "keeps-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "asparagus with dry, woody ends",
+      "g": "a",
+      "e": {
+       "u": "keeps-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a beet with a nick from the shovel",
+      "g": "a",
+      "e": {
+       "u": "keeps-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "sweet corn with one dried row at the tip",
+      "g": "a",
+      "e": {
+       "u": "keeps-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "an apple with one small bruise",
+      "g": "a",
+      "e": {
+       "u": "keeps-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a head of broccoli whose stem end has dried",
+      "g": "a",
+      "e": {
+       "u": "keeps-too-much",
+       "o": "throws-too-much"
+      }
+     },
+     {
+      "t": "a potato that is green under the skin",
+      "g": "o",
+      "e": {
+       "u": "keeps-too-much",
+       "a": "keeps-too-much"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "a potato with long sprouts, soft and wrinkled",
+      "g": "o",
+      "e": {
+       "u": "keeps-too-much",
+       "a": "keeps-too-much"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "salad leaves with slime at the bottom of the bag",
+      "g": "o",
+      "e": {
+       "u": "keeps-too-much",
+       "a": "keeps-too-much"
+      }
+     },
+     {
+      "t": "a soft tomato with fur on it",
+      "g": "o",
+      "e": {
+       "u": "keeps-too-much",
+       "a": "keeps-too-much"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "a cucumber that is watery and smells sour",
+      "g": "o",
+      "e": {
+       "u": "keeps-too-much",
+       "a": "keeps-too-much"
+      }
+     },
+     {
+      "t": "an onion, brown and wet to its middle",
+      "g": "o",
+      "e": {
+       "u": "keeps-too-much",
+       "a": "keeps-too-much"
+      }
+     },
+     {
+      "t": "cut melon that lay on the table all afternoon",
+      "g": "o",
+      "e": {
+       "u": "keeps-too-much",
+       "a": "keeps-too-much"
+      }
+     },
+     {
+      "t": "cooked green beans that stood out since last night",
+      "g": "o",
+      "e": {
+       "u": "keeps-too-much",
+       "a": "keeps-too-much"
+      }
+     },
+     {
+      "t": "a bag of grated carrots, bulging, with a sour smell",
+      "g": "o",
+      "e": {
+       "u": "keeps-too-much",
+       "a": "keeps-too-much"
+      }
+     },
+     {
+      "t": "mushrooms, sticky and dark",
+      "g": "o",
+      "e": {
+       "u": "keeps-too-much",
+       "a": "keeps-too-much"
+      }
+     },
+     {
+      "t": "a pepper with black mold inside",
+      "g": "o",
+      "e": {
+       "u": "keeps-too-much",
+       "a": "keeps-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-on-the-list",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "list": "a soup and a salad: potatoes, carrots, lettuce, a cucumber, parsley",
+      "key": "brush potatoes, carrots and cucumber; rinse and dry the lettuce and parsley; the salad is cut first on a clean board"
+     },
+     {
+      "list": "a quick pan of greens: spinach, peppers, mushrooms, an onion, a bag of bean sprouts",
+      "key": "spinach early, so that it dries; sprouts only cooked until steaming hot; onion first into the pan, spinach last"
+     },
+     {
+      "list": "a tray for the oven: beets, sweet potatoes, a squash, garlic, one green potato",
+      "key": "brush all, also the squash that is not eaten with its rind; the green potato goes out; beets smaller, since they are hard"
+     },
+     {
+      "list": "a raw plate for guests: baby carrots marked ready to eat, celery, tomatoes, a melon, radishes",
+      "key": "carrots stay as they are; brush the melon and radishes; after cutting, on ice or in the cold within 2 hours"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "you plan, a grown-up uses knife and stove: {list}",
+   "ask": "write for each: wash how? peel or not? which size? dry it? | put the jobs in order: what needs time to dry, what turns brown, what must not touch the raw meat board? | who does which job? | compare: {key}",
+   "watch": [
+    {
+     "see": "If washing comes before peeling and cutting",
+     "means": "The blade carries what is on the skin.",
+     "next": "Do the same for a melon."
+    },
+    {
+     "see": "If you planned to peel everything",
+     "means": "Most skins can stay on.",
+     "next": "Say for each why it goes or stays."
+    },
+    {
+     "see": "If you gave yourself the washing and drying",
+     "means": "That is a real part of the work.",
+     "next": "Write down where the clean things lie."
+    },
+    {
+     "see": "If you put soap on the list",
+     "means": "Food soaks it up.",
+     "next": "Water, hands, a clean brush."
+    }
+   ],
+   "safety": "paper; the plan can be cooked with a grown-up, who does the cutting and the heat"
+  },
+  {
+   "id": "why-is-it-soggy",
+   "can": "dry",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "spinach, washed and straight into the pan: a green puddle",
+      "key": "the water has to steam off first, and that takes the heat away; dry the leaves"
+     },
+     {
+      "case": "potato cubes, two layers deep on the tray: pale and soft",
+      "key": "they steam each other; one layer with gaps"
+     },
+     {
+      "case": "mushrooms, a full pan, on low heat: gray and wet",
+      "key": "their own water collects; fewer at a time, more heat"
+     },
+     {
+      "case": "frozen vegetables, half thawed in their bag, into the pan with the water: limp",
+      "key": "pour the water away, or put them in frozen and a few at a time"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "somebody shows you this: {case}",
+   "ask": "where did the water come from? | what does the heat do first: brown the food or boil the water? | which one change would help most? | write the rule in one sentence, then name a dish in which steam is just what you want | compare: {key}",
+   "watch": [
+    {
+     "see": "If your rule speaks of water and heat",
+     "means": "It fits many dishes.",
+     "next": "Try it on toast and on dumplings."
+    },
+    {
+     "see": "If you wanted only more heat",
+     "means": "It helps a little; the water is still there.",
+     "next": "Take away the water first."
+    },
+    {
+     "see": "If you blamed the vegetable",
+     "means": "The same one comes out crisp when it is dry and has room.",
+     "next": "Draw both pans."
+    },
+    {
+     "see": "If you would test it at the stove",
+     "means": "Water in hot oil spits.",
+     "next": "That is a grown-up’s job; you dry the vegetables."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "peeler and knife": "only beside a grown-up who stays",
+  "which way keeps most vitamins": "the answer differs by vitamin and time: one line on the page"
+ },
+ "lines": {
+  "wash": "what comes before cutting or eating?",
+  "wash.r": "soft or leafy things are rubbed under running water; soap and other cleaners can soak in",
+  "wash.b": "a firm skin stands a brush, and dirt sits in its dents; also when it will be peeled",
+  "wash.n": "the pack says washed or ready to eat, or it was cooked and sealed; a second wash can bring germs from the sink",
+  "wash.w1": "home-grown food has soil and bird dirt on it too",
+  "wash.w2": "the peeler carries dirt from the skin to the inside",
+  "wash.w3": "the knife pulls germs from the rough rind into the fruit",
+  "wash.w4": "the knife goes through the rind and on into the inside",
+  "wash.w5": "the knife goes through the rind and on into the red part",
+  "state": "what do you do with it?",
+  "state.u": "this is only a matter of looks",
+  "state.a": "the bad spot is small and the rest is firm",
+  "state.o": "rot, slime or a poison is not only where you can see it",
+  "state.w1": "cold weather gives it this color",
+  "state.w2": "a dry scar is like bark: it grew over long ago",
+  "state.w3": "brush or rinse them, then use them",
+  "state.w4": "the poison is not only in the green part, and cooking does not remove it",
+  "state.w5": "sprouting potatoes hold more of the same poison as green ones",
+  "state.w6": "in soft food mold runs deeper than you can see"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+  "https://www.poison.org/articles/are-green-potatoes-safe-to-eat-191 (from practice/SAFETY-FACTS.md, not opened again)",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.cdc.gov/listeria/prevention/index.html (from practice/SAFETY-FACTS.md)",
+  "trimming by looks: general cooking knowledge, from memory"
+ ]
+}

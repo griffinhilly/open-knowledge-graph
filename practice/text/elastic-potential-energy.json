@@ -1,0 +1,204 @@
+{
+ "title": "Elastic potential energy",
+ "intro": "You are learning where the energy in a stretched or squeezed thing comes from, and why twice the squeeze stores four times as much.",
+ "errors": {
+  "counts-the-start-again": {
+   "means": "You may have missed the word “more”.",
+   "next": "Take away what was stored already."
+  },
+  "forgets-the-square": {
+   "means": "You may think that twice as far means twice as much.",
+   "next": "The force grows along the way too, so multiply 2 × 2."
+  },
+  "goes-one-power-too-far": {
+   "means": "You may have multiplied once too often.",
+   "next": "Square the factor for the distance, then multiply once."
+  },
+  "adds-instead-of-multiplying": {
+   "means": "You may have missed that the question is about how many times.",
+   "next": "Ask how many times as far."
+  },
+  "goes-the-wrong-way": {
+   "means": "You may have swapped the two cases.",
+   "next": "Ask whether the spring is now squeezed more or less."
+  },
+  "squares-the-stiffness-too": {
+   "means": "You may be squaring everything.",
+   "next": "Square only the distance."
+  },
+  "leaves-the-stiffness-out": {
+   "means": "You may have looked at the distance only.",
+   "next": "Remember that a stiffer spring pushes harder all the way."
+  },
+  "takes-it-for-elastic": {
+   "means": "You may take every waiting thing for a spring.",
+   "next": "Ask what has changed its shape and would spring back."
+  },
+  "takes-it-for-height": {
+   "means": "You may think that all stored energy comes from height.",
+   "next": "Ask: would it fall, or would it spring back?"
+  },
+  "takes-it-for-motion": {
+   "means": "You may be thinking of what happens next.",
+   "next": "Freeze the picture and ask whether anything is moving."
+  }
+ },
+ "tasks": {
+  "count-the-squares": {
+   "title": "Count the squares",
+   "materials": "squared paper, a pencil and a ruler",
+   "setup": "Draw two axes: squeeze to the right, force upward.\n{s}.\nDraw the straight line from the corner.",
+   "say": "Mark a squeeze of {a} squares. Shade the triangle under the line up to there.\nCount its squares, putting halves together.\nDo the same for a squeeze of {b}.\nCheck: {r}.\nForce times distance is work, the energy handed over by pushing. So the shaded squares stand for the energy put in.\nExplain to a partner, or aloud to yourself: which two things have both grown?\nWhere would the picture go wrong? Think of a paper clip that stays bent.",
+   "watch": [
+    {
+     "see": "If you counted only along the bottom:",
+     "means": "That is the distance, not the energy.",
+     "next": "Shade what lies under the line."
+    },
+    {
+     "see": "If you see that the triangle is both wider and higher:",
+     "means": "That is the whole reason for the square.",
+     "next": "Guess the count for three times the squeeze, then draw it."
+    },
+    {
+     "see": "If the slanted halves are hard to count:",
+     "means": "Two halves make one square.",
+     "next": "Take width times height, then half of it."
+    },
+    {
+     "see": "If you wrote that the paper clip has no straight line any more:",
+     "means": "Past its limit the simple rule fails.",
+     "next": "Say where the lost work goes: it warms the wire a little."
+    }
+   ],
+   "safety": "Use paper only. Stretch no rubber bands and let no springs fly, since they can hit an eye.",
+   "values": {
+    "spring A pushes back with 1 square of force for each square of squeeze": "Spring A pushes back with 1 square of force for each square of squeeze",
+    "spring B is stiffer: 2 squares of force for each square of squeeze": "Spring B is stiffer: 2 squares of force for each square of squeeze"
+   }
+  },
+  "mend-the-explanation": {
+   "title": "Mend the explanation",
+   "materials": "paper and pencil",
+   "setup": "Somebody wrote:\n“{x}”",
+   "say": "Put your finger on the word where it goes wrong.\nRewrite it so that it is true.\nCheck with: {e}.\nMake up a wrong explanation of your own about something that springs back. Let a partner mend it, or mend it yourself tomorrow.",
+   "watch": [
+    {
+     "see": "If you changed the answer but not the reason:",
+     "means": "The same mistake will come back.",
+     "next": "Write the rule that was broken."
+    },
+    {
+     "see": "If you wrote that the energy comes from the hand, the leg or the motor:",
+     "means": "The trail goes back further than that.",
+     "next": "Take it one step further back, to food, a power station or the sun."
+    },
+    {
+     "see": "If the text seems right as it stands:",
+     "means": "One case with numbers can test it.",
+     "next": "Work out how much is stored at 1 cm and at 2 cm."
+    },
+    {
+     "see": "If you wrote that energy got lost:",
+     "means": "It is still somewhere.",
+     "next": "Name the place: warmth, sound or motion."
+    }
+   ]
+  },
+  "how-much-is-in-the-spring": {
+   "title": "Energy in the spring",
+   "about": "This checks that you can work out how the stored energy changes."
+  },
+  "where-is-the-energy": {
+   "title": "Where is the energy?",
+   "about": "This checks that you can tell energy in a changed shape from energy of height and of motion."
+  }
+ },
+ "lines": {
+  "joule.i1": "The same spring is squeezed farther. How much energy does it store now? Tap one. Then tap the check mark.",
+  "joule.i1.why": "4 times as far means 4 × 4 = 16 times the energy: 2 × 16 = 32.",
+  "joule.i2": "The same spring is squeezed farther. How much energy does it store now? Tap one. Then tap the check mark.",
+  "joule.i2.why": "2 times as far means 2 × 2 = 4 times the energy: 7 × 4 = 28.",
+  "joule.i3": "The same spring is squeezed farther. How much energy does it store now? Tap one. Then tap the check mark.",
+  "joule.i3.why": "4 times as far means 4 × 4 = 16 times the energy: 7 × 16 = 112.",
+  "joule.i4": "The same spring is squeezed farther. How much energy does it store now? Tap one. Then tap the check mark.",
+  "joule.i4.why": "5 times as far means 5 × 5 = 25 times the energy: 7 × 25 = 175.",
+  "joule.i5": "The spring is let out slowly, part of the way. How much energy is left in it? Tap one. Then tap the check mark.",
+  "joule.i5.why": "1/3 of the squeeze means 1/9 of the energy: 9 ÷ 9 = 1.",
+  "joule.i6": "The spring is let out slowly, part of the way. How much energy is left in it? Tap one. Then tap the check mark.",
+  "joule.i6.why": "1/3 of the squeeze means 1/9 of the energy: 18 ÷ 9 = 2.",
+  "joule.i7": "The spring is let out slowly, part of the way. How much energy is left in it? Tap one. Then tap the check mark.",
+  "joule.i7.why": "1/4 of the squeeze means 1/16 of the energy: 96 ÷ 16 = 6.",
+  "joule.i8": "The spring is let out slowly, part of the way. How much energy is left in it? Tap one. Then tap the check mark.",
+  "joule.i8.why": "1/4 of the squeeze means 1/16 of the energy: 96 ÷ 16 = 6.",
+  "joule.i9": "Spring B is stiffer than spring A. How much does B store? Tap one. Then tap the check mark.",
+  "joule.i9.why": "The stiffness counts once, not squared: 4 × 2 = 8.",
+  "joule.i10": "Spring B is stiffer than spring A. How much does B store? Tap one. Then tap the check mark.",
+  "joule.i10.why": "The stiffness counts once, not squared: 8 × 4 = 32.",
+  "joule.i11": "Spring B is stiffer than spring A. How much does B store? Tap one. Then tap the check mark.",
+  "joule.i11.why": "The stiffness counts once, not squared: 32 × 4 = 128.",
+  "joule.i12": "Spring B is stiffer than spring A. How much does B store? Tap one. Then tap the check mark.",
+  "joule.i12.why": "The stiffness counts once, not squared: 3 × 3 = 9.",
+  "joule.i13": "How far must you squeeze this spring to reach the larger amount? Tap one. Then tap the check mark.",
+  "joule.i13.why": "9 times the energy, and 3 × 3 = 9: so 3 times as far.",
+  "joule.i14": "How far must you squeeze this spring to reach the larger amount? Tap one. Then tap the check mark.",
+  "joule.i14.why": "16 times the energy, and 4 × 4 = 16: so 4 times as far.",
+  "joule.i15": "How far must you squeeze this spring to reach the larger amount? Tap one. Then tap the check mark.",
+  "joule.i15.why": "4 times the energy, and 2 × 2 = 4: so 2 times as far.",
+  "joule.i16": "How far must you squeeze this spring to reach the larger amount? Tap one. Then tap the check mark.",
+  "joule.i16.why": "4 times the energy, and 2 × 2 = 4: so 2 times as far.",
+  "joule.i17": "How much more energy must be put in to go on squeezing? Tap one. Then tap the check mark.",
+  "joule.i17.why": "At the end 2 × 16 = 32 J are stored. 2 J were there already.",
+  "joule.i18": "How much more energy must be put in to go on squeezing? Tap one. Then tap the check mark.",
+  "joule.i18.why": "At the end 4 × 4 = 16 J are stored. 4 J were there already.",
+  "joule.i19": "How much more energy must be put in to go on squeezing? Tap one. Then tap the check mark.",
+  "joule.i19.why": "At the end 4 × 4 = 16 J are stored. 4 J were there already.",
+  "joule.i20": "How much more energy must be put in to go on squeezing? Tap one. Then tap the check mark.",
+  "joule.i20.why": "At the end 2 × 9 = 18 J are stored. 2 J were there already.",
+  "joule.i21": "A pinball machine gets a stiffer spring, and it is squeezed farther too. How much is stored? Tap one. Then tap the check mark.",
+  "joule.i21.why": "Stiffness once, distance squared: 3 × 3 × 3 × 3 = 81.",
+  "joule.i22": "A pinball machine gets a stiffer spring, and it is squeezed farther too. How much is stored? Tap one. Then tap the check mark.",
+  "joule.i22.why": "Stiffness once, distance squared: 2 × 4 × 3 × 3 = 72.",
+  "joule.i23": "A pinball machine gets a stiffer spring, and it is squeezed farther too. How much is stored? Tap one. Then tap the check mark.",
+  "joule.i23.why": "Stiffness once, distance squared: 4 × 2 × 3 × 3 = 72.",
+  "joule.i24": "A pinball machine gets a stiffer spring, and it is squeezed farther too. How much is stored? Tap one. Then tap the check mark.",
+  "joule.i24.why": "Stiffness once, distance squared: 3 × 2 × 3 × 3 = 54.",
+  "store": "Freeze this moment: where is most of the energy that the story is about? Tap one. Then tap the check mark.",
+  "store.el": "Something is stretched, squeezed, bent or twisted.",
+  "store.hi": "Something could fall or run down.",
+  "store.mo": "Something is moving fast right now.",
+  "store.r1": "The bed is stretched to the utmost. Nobody moves or is high up.",
+  "store.r2": "The board is bent and about to swing back.",
+  "store.r3": "It is squeezed and would push back.",
+  "store.r4": "The spring is coiled tighter than it likes.",
+  "store.r5": "Its little spring is twisted.",
+  "store.r6": "The bent bow holds the energy. The arrow is still.",
+  "store.r7": "Ball and strings are deformed.",
+  "store.r8": "The pole is bent and would spring back. Nothing moves.",
+  "store.r9": "The spring is squeezed under the lid.",
+  "store.r10": "The foam is pressed together and springs back.",
+  "store.r11": "The spring inside is squeezed.",
+  "store.r12": "For an instant at rest, high above the bed.",
+  "store.r13": "It could fall. Its shape is as always.",
+  "store.r14": "It could run down through the pipes.",
+  "store.r15": "It sinks slowly and drives the clock.",
+  "store.r16": "It is slow, but high.",
+  "store.r17": "It could run down.",
+  "store.r18": "It could fall. The shelf hardly bends.",
+  "store.r19": "For an instant at rest, at its highest place.",
+  "store.r20": "It could slide down.",
+  "store.r21": "The run has turned into height.",
+  "store.r22": "It could fall.",
+  "store.r23": "It moves, and it is neither raised nor deformed.",
+  "store.r24": "The bow has given its energy to the arrow.",
+  "store.r25": "The height is nearly used up. Now it is speed.",
+  "store.r26": "It is moving air.",
+  "store.r27": "Lowest place, highest speed.",
+  "store.r28": "Moving, and not changing height.",
+  "store.r29": "It turns fast.",
+  "store.r30": "It moves. Nothing is raised or bent.",
+  "store.r31": "The bed is flat again. Its energy is now speed.",
+  "store.r32": "The spring is empty, the car is fast.",
+  "store.r33": "The water moves on nearly level ground."
+ }
+}

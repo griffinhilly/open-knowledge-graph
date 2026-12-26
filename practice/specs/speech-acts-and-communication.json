@@ -1,0 +1,853 @@
+{
+ "topic": "speech-acts-and-communication",
+ "learner": "self",
+ "understand": {
+  "do": "with words people do things: promise, ask, warn, thank, open a meeting: speech acts",
+  "three": "three things at once: the words with their meaning (locution); what is done in saying them (illocution); what comes of it in the hearer (perlocution)",
+  "example": "words: “There is a dog behind the gate.” Done: a warning. Effect: the visitor stays outside, or laughs and goes in; the warning was given either way",
+  "same": "the same words can be a report, a warning or an invitation; place, tone and people decide",
+  "fail": "some acts need the right setting: only the person in charge can open the meeting; a promise given without meaning it is still a promise, a bad one",
+  "hint": "an indirect speech act, a hint, is easy to miss, and nobody is stupid for it; saying it straight is fine, and so is asking “do you want me to ...?”"
+ },
+ "can": {
+  "act": {
+   "claim": "recognize",
+   "does": "says what kind of speech act a sentence is"
+  },
+  "part": {
+   "claim": "explain",
+   "does": "keeps words, act and effect apart"
+  },
+  "scene": {
+   "claim": "produce",
+   "does": "lets one sentence do five different things"
+  },
+  "fail": {
+   "claim": "transfer",
+   "does": "finds out why a speech act has failed"
+  }
+ },
+ "errors": {
+  "goes-by-the-form": {
+   "looks": "goes by the form of the sentence",
+   "suggests": "a question can be a request, a statement can be a promise",
+   "next": "what is the speaker after: that you know, do, count on, feel with, or that something is so from now on?"
+  },
+  "mixes-the-kinds": {
+   "looks": "takes one act for another",
+   "suggests": "several can sound alike",
+   "next": "who has to do something afterwards: the hearer, the speaker, nobody?"
+  },
+  "takes-effect-for-act": {
+   "looks": "mixes up what was done and what came of it",
+   "suggests": "both follow the words",
+   "next": "could it have been done although the hearer did not react? then it is the act"
+  },
+  "takes-words-for-act": {
+   "looks": "mixes up the words and what is done with them",
+   "suggests": "they come together",
+   "next": "could one do the same thing with other words?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-being-done",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "do",
+    "groups": {
+     "tell": "statement: says how things are",
+     "get": "directive: the hearer is to act",
+     "bind": "commitment: binds the speaker",
+     "feel": "expressive: shows a feeling",
+     "make": "declaration: makes it so"
+    },
+    "items": [
+     {
+      "t": "A guide to the group: “The tower is 200 years old.”",
+      "g": "tell",
+      "e": {
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A weather report: “It will rain in the north.”",
+      "g": "tell",
+      "e": {
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A witness: “The car was green.”",
+      "g": "tell",
+      "e": {
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Ana on the phone: “I am at the station already.”",
+      "g": "tell",
+      "e": {
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A friend, asked about the film: “It lasts two hours.”",
+      "g": "tell",
+      "e": {
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A clerk, asked for counter 3: “Down the hall, on the left.”",
+      "g": "tell",
+      "e": {
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "At the table: “Can you reach the salt?”",
+      "g": "get",
+      "e": {
+       "tell": "goes-by-the-form",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A coach: “Run!”",
+      "g": "get",
+      "e": {
+       "tell": "goes-by-the-form",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "On a door: “Please knock.”",
+      "g": "get",
+      "e": {
+       "tell": "goes-by-the-form",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A visitor, both arms full, before a closed door: “Would you mind?”",
+      "g": "get",
+      "e": {
+       "tell": "goes-by-the-form",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A passenger to a stranger: “Excuse me, you are standing on my foot.”",
+      "g": "get",
+      "e": {
+       "tell": "goes-by-the-form",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A friend at the jigsaw puzzle: “I would start with the edges.”",
+      "g": "get",
+      "e": {
+       "tell": "goes-by-the-form",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Ben: “I will bring the book back tomorrow. You can count on it.”",
+      "g": "bind",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Two players: “Bet you a dime that it rains.” “Done!”",
+      "g": "bind",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A builder: “If the roof leaks, we repair it free of charge.”",
+      "g": "bind",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Lin, when nobody wants the late shift: “I will take it, then.”",
+      "g": "bind",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A witness in court: “I swear to tell the truth.”",
+      "g": "bind",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Omar signs: “The rest will be paid by May 1.”",
+      "g": "bind",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "feel": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "“Thank you for waiting!”",
+      "g": "feel",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "“I am sorry that I was late.”",
+      "g": "feel",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "“Congratulations on the prize!”",
+      "g": "feel",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "After stubbing a toe: “Ouch!”",
+      "g": "feel",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "In the stands: “What a beautiful goal!”",
+      "g": "feel",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "During a downpour: “Oh, lovely weather!”",
+      "g": "feel",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "make": "mixes-the-kinds"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The umpire: “Out!”",
+      "g": "make",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The chair: “The meeting is closed.”",
+      "g": "make",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The mayor at the ribbon: “I hereby open the bridge.”",
+      "g": "make",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A judge: “The fine is set at 50 dollars.”",
+      "g": "make",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The owner at the launch: “I name this ship Aurora.”",
+      "g": "make",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A chess player: “I resign.”",
+      "g": "make",
+      "e": {
+       "tell": "goes-by-the-form",
+       "get": "mixes-the-kinds",
+       "bind": "mixes-the-kinds",
+       "feel": "mixes-the-kinds"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "words-act-or-effect",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "three",
+    "groups": {
+     "words": "the words said (locution)",
+     "act": "what is done in saying them (illocution)",
+     "effect": "what comes of it in the hearer (perlocution)"
+    },
+    "items": [
+     {
+      "t": "A sign at the lake. On the board stand two short words about the ice.",
+      "g": "words",
+      "e": {
+       "act": "takes-words-for-act",
+       "effect": "takes-words-for-act"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A sign at the lake. With “Thin ice” the board warns the skaters.",
+      "g": "act",
+      "e": {
+       "words": "takes-words-for-act",
+       "effect": "takes-effect-for-act"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A sign at the lake. The skaters turn back.",
+      "g": "effect",
+      "e": {
+       "act": "takes-effect-for-act",
+       "words": "takes-words-for-act"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Mia and Jo in a cold room. Mia uses the sentence “The door is open.”",
+      "g": "words",
+      "e": {
+       "act": "takes-words-for-act",
+       "effect": "takes-words-for-act"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Mia and Jo in a cold room. Mia asks Jo to shut the door.",
+      "g": "act",
+      "e": {
+       "words": "takes-words-for-act",
+       "effect": "takes-effect-for-act"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Mia and Jo in a cold room. Jo gets up and shuts it.",
+      "g": "effect",
+      "e": {
+       "act": "takes-effect-for-act",
+       "words": "takes-words-for-act"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Ravi after the match. Out of Ravi's mouth comes “That was my fault.”",
+      "g": "words",
+      "e": {
+       "act": "takes-words-for-act",
+       "effect": "takes-words-for-act"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Ravi after the match. Ravi apologizes to the team.",
+      "g": "act",
+      "e": {
+       "words": "takes-words-for-act",
+       "effect": "takes-effect-for-act"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Ravi after the match. “It is all right,” says the team, no longer angry.",
+      "g": "effect",
+      "e": {
+       "act": "takes-effect-for-act",
+       "words": "takes-words-for-act"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Two friends on the stairs. Kai utters a sentence with “I” and “eight” in it.",
+      "g": "words",
+      "e": {
+       "act": "takes-words-for-act",
+       "effect": "takes-words-for-act"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Two friends on the stairs. With “I will be there at eight!” Kai promises Nora to come.",
+      "g": "act",
+      "e": {
+       "words": "takes-words-for-act",
+       "effect": "takes-effect-for-act"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Two friends on the stairs. Nora relies on it and waits.",
+      "g": "effect",
+      "e": {
+       "act": "takes-effect-for-act",
+       "words": "takes-words-for-act"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "In the classroom. Four words are heard: “I can wait, folks.”",
+      "g": "words",
+      "e": {
+       "act": "takes-words-for-act",
+       "effect": "takes-words-for-act"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "In the classroom. The teacher calls for silence.",
+      "g": "act",
+      "e": {
+       "words": "takes-words-for-act",
+       "effect": "takes-effect-for-act"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "In the classroom. The class falls silent.",
+      "g": "effect",
+      "e": {
+       "act": "takes-effect-for-act",
+       "words": "takes-words-for-act"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "On the hiking path. Tom shouts one word: “Snake!”",
+      "g": "words",
+      "e": {
+       "act": "takes-words-for-act",
+       "effect": "takes-words-for-act"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "On the hiking path. By shouting “Snake!” Tom alerts the others to a danger.",
+      "g": "act",
+      "e": {
+       "words": "takes-words-for-act",
+       "effect": "takes-effect-for-act"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "On the hiking path. At the word “Snake!” the others get a fright.",
+      "g": "effect",
+      "e": {
+       "act": "takes-effect-for-act",
+       "words": "takes-words-for-act"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "At the birthday party. Uma's sentence is “There is one piece left.”",
+      "g": "words",
+      "e": {
+       "act": "takes-words-for-act",
+       "effect": "takes-words-for-act"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "At the birthday party. Uma offers Max the last piece.",
+      "g": "act",
+      "e": {
+       "words": "takes-words-for-act",
+       "effect": "takes-effect-for-act"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "At the birthday party. “Oh, yes!” Max is pleased and takes the piece.",
+      "g": "effect",
+      "e": {
+       "act": "takes-effect-for-act",
+       "words": "takes-words-for-act"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Before the exam. Dana says: “You knew it all yesterday.”",
+      "g": "words",
+      "e": {
+       "act": "takes-words-for-act",
+       "effect": "takes-words-for-act"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Before the exam. Dana reminds her friend of what she can do.",
+      "g": "act",
+      "e": {
+       "words": "takes-words-for-act",
+       "effect": "takes-effect-for-act"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Before the exam. Her friend becomes calmer.",
+      "g": "effect",
+      "e": {
+       "act": "takes-effect-for-act",
+       "words": "takes-words-for-act"
+      },
+      "w": "r24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sentence-five-scenes",
+   "can": "scene",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "The door is open.",
+      "a": "a report: a guard writes it into the log",
+      "b": "an invitation: to somebody who has knocked",
+      "c": "a warning: the cat could get out"
+     },
+     {
+      "s": "It is ten o'clock.",
+      "a": "an answer to “what time is it?”",
+      "b": "a request: the guests should go home",
+      "c": "a complaint: you said nine"
+     },
+     {
+      "s": "You are early.",
+      "a": "praise: for somebody who is often late",
+      "b": "a complaint: the table is not set yet",
+      "c": "a report in the list of arrivals"
+     },
+     {
+      "s": "I will be back.",
+      "a": "a promise to a small brother",
+      "b": "a threat in a play",
+      "c": "a plain piece of news at the counter"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a partner or a mirror",
+   "setup": "the sentence: “{s}”",
+   "ask": "think of five scenes in which this sentence does five different things | for each write: who speaks to whom, where, and which speech act it is | three to compare: {a}; {b}; {c} | say the sentence for each scene: what do voice, face and pauses change? | write for each scene the plain sentence that would do the same thing without a hint | in which scene is the hint kinder, in which is the plain sentence better?",
+   "watch": [
+    {
+     "see": "all five are reports",
+     "means": "the form of the sentence holds you fast",
+     "next": "who wants something from whom?"
+    },
+    {
+     "see": "the partner guesses another scene",
+     "means": "a hint can be read in several ways",
+     "next": "what would have helped: more words, another tone, a question?"
+    },
+    {
+     "see": "says that people should always speak plainly",
+     "means": "much speaks for it; hints also leave the other a way out",
+     "next": "find a scene for each"
+    },
+    {
+     "see": "hints are hard to read for you",
+     "means": "so they are for many people",
+     "next": "ask: “do you want me to do something?”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "why-did-it-not-work",
+   "can": "fail",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "A visitor in the stands shouts “Out!” The player stays in.",
+      "w": "only the umpire can call a player out",
+      "k": "nothing was done: the setting was wrong",
+      "h": "a visitor can still complain or hope"
+     },
+     {
+      "f": "Ben says “I promise,” and he already knows that he will not do it.",
+      "w": "he does not mean it",
+      "k": "the promise stands all the same; it was given in bad faith",
+      "h": "he owes it, or an honest word"
+     },
+     {
+      "f": "Mia says “It is loud in here.” Jo answers “Yes, 70 decibels,” and lets the radio play.",
+      "w": "Jo took the request for a report",
+      "k": "the request did not get across; nobody is to blame",
+      "h": "Mia says “Please turn it down”"
+     },
+     {
+      "f": "Two actors marry in a play. After the show nobody calls them a couple.",
+      "w": "on a stage the words do not count for life",
+      "k": "nothing was done outside the play",
+      "h": "the play may go on"
+     },
+     {
+      "f": "Omar says “I bet a dollar that it will rain.” Nobody answers.",
+      "w": "a bet needs somebody who takes it",
+      "k": "no bet came about",
+      "h": "he can offer it again and wait for a yes"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "what happened: {f}",
+   "ask": "which words were said, and which speech act was meant? | was it done after all, or not at all? | what was missing: the right person, the right place, a yes from the other, the honest will, or that the other understood? | compare: {w}; {k} | what could one say now? {h} | invent a case of your own in which a thank-you, an apology or an order fails",
+   "watch": [
+    {
+     "see": "says that a promise not meant is no promise",
+     "means": "then nobody could rely on one",
+     "next": "who carries the harm if it does not count?"
+    },
+    {
+     "see": "blames the hearer who missed the hint",
+     "means": "the speaker chose the hint",
+     "next": "how would it go in plain words?"
+    },
+    {
+     "see": "finds a case that is partly done",
+     "means": "there are such cases",
+     "next": "say what stands and what does not"
+    },
+    {
+     "see": "asks what counts online",
+     "means": "a good question: a click on “I agree” can bind",
+     "next": "who is it that says it there, and to whom?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "other lists of speech acts": "the five kinds follow John Searle; others sort differently",
+  "one sentence with two acts": "often so; the game says: most of all",
+  "irony, politeness and presupposition explained by speech acts": "the page claims it; one ironic sentence is left",
+  "threats": "one line in a play"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/speech-acts/"
+ ],
+ "lines": {
+  "do": "which speech act is this, most of all?",
+  "do.tell": "statement: says how things are",
+  "do.get": "directive: the hearer is to act",
+  "do.bind": "commitment: binds the speaker",
+  "do.feel": "expressive: shows a feeling",
+  "do.make": "declaration: makes it so",
+  "do.r1": "the group is to know how old the tower is",
+  "do.r2": "the hearers are to know how the weather will be",
+  "do.r3": "the court is to know what the car looked like",
+  "do.r4": "the other is to know where she is",
+  "do.r5": "the friend is to know how long it is",
+  "do.r6": "the visitor is to know where it is",
+  "do.r7": "the hearer is to pass the salt, although it sounds like a question",
+  "do.r8": "the players are to run",
+  "do.r9": "the visitor is to knock",
+  "do.r10": "the other is to open the door",
+  "do.r11": "the stranger is to take the foot away, although it sounds like a report",
+  "do.r12": "The hearer is to start with the edges, though it sounds like a report. So it is a directive.",
+  "do.r13": "the speaker owes the book by tomorrow",
+  "do.r14": "the speakers owe a dime if they lose",
+  "do.r15": "the speaker owes the repair",
+  "do.r16": "the speaker owes the shift",
+  "do.r17": "the speaker owes the truth",
+  "do.r18": "the speaker owes the money by May",
+  "do.r19": "the speaker shows thanks",
+  "do.r20": "the speaker shows regret",
+  "do.r21": "the speaker shows joy for the other",
+  "do.r22": "the speaker shows pain",
+  "do.r23": "the speaker shows delight",
+  "do.r24": "the speaker shows annoyance, with a joke",
+  "do.r25": "by these words the player is out",
+  "do.r26": "by these words the meeting is over",
+  "do.r27": "by these words the bridge is open",
+  "do.r28": "by these words the fine is due",
+  "do.r29": "by these words the ship has its name",
+  "do.r30": "by these words the game is over",
+  "three": "which of the three does the last sentence tell?",
+  "three.words": "the words said (locution)",
+  "three.act": "what is done in saying them (illocution)",
+  "three.effect": "what comes of it in the hearer (perlocution)",
+  "three.r1": "only the words are told; other words could have done the same",
+  "three.r2": "the act is told; it is done even if the hearer does not react",
+  "three.r3": "the result is told; it could also have failed to come",
+  "three.r4": "only the words are told; other words could have done the same",
+  "three.r5": "the act is told; it is done even if the hearer does not react",
+  "three.r6": "the result is told; it could also have failed to come",
+  "three.r7": "only the words are told; other words could have done the same",
+  "three.r8": "the act is told; it is done even if the hearer does not react",
+  "three.r9": "the result is told; it could also have failed to come",
+  "three.r10": "only the words are told; other words could have done the same",
+  "three.r11": "the act is told; it is done even if the hearer does not react",
+  "three.r12": "the result is told; it could also have failed to come",
+  "three.r13": "only the words are told; other words could have done the same",
+  "three.r14": "the act is told; it is done even if the hearer does not react",
+  "three.r15": "the result is told; it could also have failed to come",
+  "three.r16": "only the words are told; other words could have done the same",
+  "three.r17": "the act is told; it is done even if the hearer does not react",
+  "three.r18": "the result is told; it could also have failed to come",
+  "three.r19": "only the words are told; other words could have done the same",
+  "three.r20": "the act is told; it is done even if the hearer does not react",
+  "three.r21": "the result is told; it could also have failed to come",
+  "three.r22": "only the words are told; other words could have done the same",
+  "three.r23": "the act is told; it is done even if the hearer does not react",
+  "three.r24": "the result is told; it could also have failed to come"
+ }
+}

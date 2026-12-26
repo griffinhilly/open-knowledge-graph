@@ -22,59 +22,89 @@ status: validated
 # Account Login and Password Recovery
 
 ## Core Idea
-Logging into accounts securely means entering your username and password correctly and verifying you're on the legitimate website. When you forget your password, 'Forgot Password' options let you recover access through email or security questions. Understanding these processes prevents account lockouts and helps you regain access when needed.
+Go to a sign-in page your own way, not through a message. Read the domain name, the site’s own name in the address, before you type, because the look can be copied. If you forget the password, use “Forgot password” there. Set up a way back on the first day: a recovery address and backup codes. If a code arrives that you did not ask for, do not pass it on, and change your password on the real site.
 
 ## How It's Best Learned
-Practice logging into different types of accounts and resetting passwords safely. Look for 'Forgot Password' options. Understand the recovery process before you need it.
+1. On five slips of paper, write the steps of a password reset. Mix the slips and put them in order.
+2. For each slip, say who acts: you or the site.
+3. Invent three messages. Ask about each: did I start this?
+4. On an account of your own, look where the way back is set up. Change nothing yet.
+5. Check that the recovery address is one you can still open.
+6. With a parent, print backup codes and choose a place for them.
+
+Work alone or with any partner. Do not reset a password just to practice.
+
+Stuck? Go back one slip and ask: what does the site know at this point?
 
 ## Common Misconceptions
-- You can use the same password everywhere (unique passwords are safer). - Recovery questions aren't important (they're essential for regaining access). - Logging in from different devices is suspicious (legitimate use often spans devices).
+- “A padlock shows that the page is right.” It only shows a private connection, so read the domain name.
+- You think guessing ten times is quicker than a reset. The account may lock.
+- “A code that arrives by itself is only a mistake.” Somebody may have your password.
+- “I can set up a way back when I need it.” Then it is too late.
+- “A helper needs my password.” No honest helper does.
 
 ## Questions
 
 ```yaml
-- question: "You receive an email from your bank asking you to verify your account through an included link. The linked page looks identical to your bank's website and has a padlock icon. What is the MOST important security check before entering your password?"
+- question: "A mail from your library asks you to sign in through a link. The page looks right. What is the safest next step?"
   type: multiple-choice
   options:
-    - "Confirm the padlock icon is visible — this proves the connection is secure and the site is legitimate"
-    - "Look for spelling errors or unusual formatting on the page"
-    - "Check the actual domain name in the browser address bar"
-    - "Call your bank to confirm they sent the email before doing anything"
+    - "Look for spelling mistakes on the page first"
+    - "Sign in quickly and check later"
+    - "Close it and open the library site your own way"
+    - "Look for the padlock"
   answer: 2
-  explanation: "The padlock icon confirms the connection is encrypted, not that the site is legitimate — phishing sites can and do use HTTPS. Visual appearance can be perfectly cloned. The only reliable check is the actual domain name: a phishing page might use 'bank-secure.login.com' or 'paypa1.com' (number 1 instead of letter L). Always examine the exact domain in the address bar before typing credentials, especially when you arrived via a link in an email."
+  explanation: "A copy can be without mistakes and can have a padlock. The address you know leads to the real site. If the matter is real, you find it there."
 
-- question: "When is the best time to set up account recovery options such as a backup email address, phone number, or recovery codes?"
+- question: "It is 9 p.m. A sign-in code arrives on your phone. You did not sign in. What does it most likely mean?"
   type: multiple-choice
   options:
-    - "After your first failed login attempt, as a precaution"
-    - "When you first create the account, before you ever need them"
-    - "Immediately after being locked out of the account"
-    - "Only when the service specifically requires it during setup"
+    - "The site is testing its system"
+    - "Somebody is trying to get into your account"
+    - "Your phone number has just changed owners"
+    - "Your account has been deleted"
   answer: 1
-  explanation: "Recovery options are the path back into an account when your primary credentials fail. Setting them up after a lockout is like buying a spare key after locking yourself out — too late. You need recovery mechanisms in place and accessible before an emergency arises. Setting them up at account creation also ensures your recovery email is current and that you remember which address you registered."
+  explanation: "The code often comes after the right password, but also when somebody asks for a reset. They may have your password, so change it on the real site. Do not pass the code on."
 
-- question: "A padlock icon in the browser address bar guarantees that you are on the authentic, legitimate website."
+- question: "A padlock in the address bar shows for sure that you are on the real website."
   type: true-false
   answer: false
-  explanation: "The padlock (HTTPS) only means the connection between your browser and the server is encrypted — it says nothing about whether the server belongs to who it claims to be. Phishing sites routinely use HTTPS. The actual security check is the domain name itself: 'paypal.com' versus 'paypal.secure-login.net'. Always read the full domain, not just the padlock."
+  explanation: "The padlock means that others on the way cannot read along. A false site can have it too. Read the name: bluebird.example is not bluebird.secure-login.example."
 
-- question: "Receiving a lockout notification you did not trigger can be an early warning that someone else is attempting to access your account."
+- question: "A mail says that your account is locked and gives a link. The best way to check is to open the site from your bookmark."
   type: true-false
   answer: true
-  explanation: "Lockouts occur after a threshold of failed login attempts. If you receive a notification about repeated failed attempts that you did not make, it likely means someone else is trying to guess your password. This is a prompt to change your password, review your recovery options, and check whether any linked accounts use the same credentials."
+  explanation: "The mail may be real or false. Your own way is right in both cases."
 
-- question: "Why is it more important to check the URL carefully than to check whether a login page looks visually identical to the real website?"
+- question: "Write two sentences for a poster: how to check a sign-in page, and why the look does not help."
   type: short-answer
-  answer: "Phishing attacks work by cloning the visual appearance of legitimate websites — the layout, logo, colors, and wording can be copied perfectly at no cost. What cannot be faked is the actual domain name, which is controlled by DNS registration authorities. Visual appearance is completely under the attacker's control; the domain name is not. Checking the domain catches the attack at the one point where imitation is impossible; checking appearance gives the attacker home-field advantage."
-  explanation: "This is why phishing succeeds: our natural instinct is to judge by appearance ('it looks like my bank's website'), but appearance is exactly what attackers can replicate. Training yourself to check the address bar first — before looking at anything else on the page — is the single most effective behavioral defense against login-page phishing."
+  answer: "For example: Read the name before the first single slash, letter by letter. Logos and colors can be copied in a minute."
+  explanation: "Better still, come your own way. Then there is no false page to check."
 ```
 
 ## Explainer
 
-You already understand from password security why strong, unique passwords matter. Account login is where that knowledge meets everyday practice. When you navigate to a website and type your credentials, a few important things are happening behind the scenes. A legitimate site sends your password over an **encrypted connection** (look for "https://" and the padlock icon in the browser address bar — this is the basic signal that the connection is secure and your password is not readable in transit). The site then checks your password against a stored (and ideally hashed) version on its servers. If they match, you are authenticated and let in.
+It is Friday evening and the password does not work. You try again and again, and now the account is locked. There is a calmer way.
 
-The most important security habit around login is **verifying that you are on the real website** before entering credentials. **Phishing** attacks work by creating fake login pages that look identical to legitimate ones. The trick is the URL: a phishing page might use "paypa1.com" (with a number one instead of the letter L) or "bank-login.security-check.com" (where the actual domain is "security-check.com," not "bank.com"). Always check the domain in the address bar before typing a password, especially if you arrived at the page through a link in an email. When in doubt, type the website address directly into the browser yourself rather than clicking a link.
+Signing in shows two things: who you say you are, and a proof of it, such as a password. The first rule is to come your own way: a typed address, a bookmark or an app. Then read the domain name, the site’s own name in the address.
 
-**Password recovery** is the safety net for when login fails. Most services offer at least one of three recovery methods: a reset link sent to your registered email address, a code sent via SMS to your phone number, or security questions set up during account creation. Email-based recovery is the most common and generally the most reliable — it is why keeping your recovery email current and accessible matters greatly. If you lose access to your recovery email, you may lose access to everything that depends on it. Setting up recovery options (backup email, phone number, recovery codes) when you first create an account — not after you're locked out — is the right sequence.
+If you forgot the password, stop guessing. Sites lock an account after some wrong tries, to stop thieves. Do a reset, which means getting a new password.
 
-**Account lockouts** happen when too many failed login attempts trigger an automatic protection mechanism. If you are genuinely locked out (forgot your password), use the "Forgot Password" link promptly rather than guessing repeatedly, since repeated failures can extend the lockout period. If you did not initiate those attempts, a lockout notification can be an early warning that someone else is trying to access your account — a good moment to change your password and check your recovery options. Understanding the full login and recovery flow in advance means you can navigate these situations calmly rather than in a panic when they happen.
+**Worked example.**
+
+1. You open the real page.
+2. You press “Forgot password”.
+3. The site sends a link or a code to your recovery address, a second address set up for this. It does not send the old password.
+4. You open the message. You asked for it a minute ago, so it fits.
+5. You let the password manager, a program that stores passwords, draw a new one.
+6. You sign in. Done.
+
+The same message can arrive when you asked for nothing. Then do not click. Somebody may be trying to get in. Open the real site your own way.
+
+A code you did not ask for means that somebody may be trying to get in, perhaps with your password. Do not pass the code on, and change the password. Nobody honest asks for a code: no friend, no bank and no help desk.
+
+Set up the way back on the first day: a recovery address you can still open. Also keep backup codes on paper at home. Backup codes are spare codes that work once each. Security questions are weak.
+
+If an account is taken over, use the recovery page of the real site from a safe device. Set a new password, sign out all devices and check the recovery address. Warn your friends and tell an adult you trust.
+
+Under the minimum age, your parent’s account is the way back. A break-in happens to careful people too. The thief is to blame.

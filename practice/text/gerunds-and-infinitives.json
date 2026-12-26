@@ -1,0 +1,153 @@
+{
+ "title": "Gerunds and infinitives",
+ "intro": "You are learning which form follows a verb, “swimming” or “to swim,” and what changes in the sense.",
+ "errors": {
+  "to-after-an-ing-verb": {
+   "means": "“Want to” and “hope to” are so common that they pull other verbs along.",
+   "next": "Say three in a row: “enjoy swimming,” “finish painting,” “avoid talking.”"
+  },
+  "leaves-both-open": {
+   "means": "A verb such as “like” allows both forms, but this one may not.",
+   "next": "Try the other form aloud in this sentence."
+  },
+  "ing-after-a-to-verb": {
+   "means": "You may be following the pattern of “enjoy” or “like.”",
+   "next": "Ask whether the thing is still to come. If so, try “to.”"
+  },
+  "shuts-one-door": {
+   "means": "You may know one of the two forms better.",
+   "next": "Try the other one aloud with the same verb."
+  },
+  "turns-the-two-senses-round": {
+   "means": "The two forms look alike, so they are easy to swap.",
+   "next": "Ask what comes first: this verb or the other one?"
+  },
+  "misses-the-sense": {
+   "means": "You may be going by the words only.",
+   "next": "Ask: who does what, and when?"
+  }
+ },
+ "tasks": {
+  "ing-or-to": {
+   "title": "“-ing” or “to”?",
+   "about": "This checks that you can choose the form that follows a verb."
+  },
+  "what-really-happened": {
+   "title": "What really happened?",
+   "about": "This checks that you can say what happened from the verb form alone."
+  },
+  "the-diary-with-two-gaps": {
+   "title": "A diary page with two senses",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A verb with two senses: “{v}”",
+   "say": "Write a tiny diary page that uses this verb twice. Use a gerund (“swimming”) once and an infinitive (“to swim”) once. For example:\n“{x}”\nBoth forms must be needed: if you swap them, the story breaks.\nDraw a line for each sentence. Mark which came first, this verb or the other one.\nSwap the forms and read again. What has happened now?\nGive your page to a partner with two gaps. Alone, read it again tomorrow with a finger on the endings.",
+   "watch": [
+    {
+     "see": "If the story survives the swap:",
+     "means": "The two senses were not needed yet.",
+     "next": "Add what follows from each one."
+    },
+    {
+     "see": "If both sentences have the same form:",
+     "means": "It is the one you know better.",
+     "next": "Say the other sense in plain words first."
+    },
+    {
+     "see": "If your line has both things at the same time:",
+     "means": "“Go on” and “stop” touch the other thing at its edge.",
+     "next": "Mark the edge on your line."
+    },
+    {
+     "see": "If your story is one sentence long:",
+     "means": "That is enough if both forms are in it.",
+     "next": "Add what somebody else says."
+    }
+   ]
+  },
+  "does-to-look-ahead": {
+   "title": "Test a rule of thumb",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A rule of thumb: “{r}”",
+   "say": "Collect ten verbs that are followed by another verb, from a book, a song or a talk.\nSort them: with an infinitive, with a gerund, with both.\nWhere does the rule help? You may find: {h}\nWhere does it fail? Compare: {b}\nWrite the rule again so that it is true, with “often,” “mostly” or a list.\nHow sure would you be about a verb you have never seen? Say where you would look.",
+   "watch": [
+    {
+     "see": "If one exception made you throw the rule away:",
+     "means": "A rule of thumb may fail and still help.",
+     "next": "Count both sides."
+    },
+    {
+     "see": "If all ten verbs fit the rule:",
+     "means": "Your choice was lucky or careful.",
+     "next": "Look for trouble: try “suggest,” “manage” and “enjoy.”"
+    },
+    {
+     "see": "If you put “look forward to” with the “to” verbs:",
+     "means": "This “to” is a preposition like “at,” and that is the trap.",
+     "next": "Try it with a noun: “look forward to the lake.”"
+    },
+    {
+     "see": "When you find a third pattern, such as “let him go”:",
+     "means": "It takes neither “to” nor “-ing.”",
+     "next": "Give it a heap of its own."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "which": "Put the verb in parentheses into the gap: gerund (“swimming”) or infinitive (“to swim”)? Tap one. Then tap the check mark.",
+  "which.i": "The word before the gap takes a gerund, as in “enjoy swimming” or “good at swimming.”",
+  "which.t": "The word before the gap takes an infinitive, as in “want to swim.”",
+  "which.b": "The verb takes both: “begin swimming” and “begin to swim” say nearly the same.",
+  "which.w1": "The word before the gap takes an infinitive; “dared ring,” without “to,” is English as well.",
+  "sense.i1": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i1.why": "“To eat” tells why he stopped.",
+  "sense.i2": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i2.why": "Eating is what came to an end.",
+  "sense.i3": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i3.why": "First she thinks of it, then she does it.",
+  "sense.i4": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i4.why": "First the door was locked, now she thinks back.",
+  "sense.i5": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i5.why": "The call never happened.",
+  "sense.i6": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i6.why": "The call lies in the past and is remembered.",
+  "sense.i7": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i7.why": "“Try to do”: make an effort.",
+  "sense.i8": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i8.why": "“Try doing”: do it and see if it helps.",
+  "sense.i9": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i9.why": "The telling happens in this very sentence.",
+  "sense.i10": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i10.why": "The telling is over.",
+  "sense.i11": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i11.why": "“Go on to do”: do the next thing.",
+  "sense.i12": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i12.why": "“Go on doing”: do the same thing longer.",
+  "sense.i13": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i13.why": "“To look” tells why.",
+  "sense.i14": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i14.why": "The looking came to an end.",
+  "sense.i15": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i15.why": "The question is about a duty.",
+  "sense.i16": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i16.why": "The question is about an old day.",
+  "sense.i17": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i17.why": "He did not think of it, so it did not happen.",
+  "sense.i18": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i18.why": "First he brought it, now he thinks back.",
+  "sense.i19": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i19.why": "“Mean to do”: do on purpose.",
+  "sense.i20": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i20.why": "“Mean doing”: have it as a result.",
+  "sense.i21": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i21.why": "“Try to do”: an effort; we do not learn if it worked.",
+  "sense.i22": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i22.why": "“Try doing”: a test; the whistling happened.",
+  "sense.i23": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i23.why": "“Go on to do”: take the next thing.",
+  "sense.i24": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i24.why": "“Go on doing”: the same thing longer.",
+  "sense.i25": "What does the sentence tell you? Tap one. Then tap the check mark.",
+  "sense.i25.why": "“Regret doing”: be sorry for what one did."
+ }
+}

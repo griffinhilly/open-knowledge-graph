@@ -35,42 +35,65 @@ status: validated
 # The Coriolis Effect
 
 ## Core Idea
-Because Earth rotates, any freely moving object on its surface appears to deflect to the right in the Northern Hemisphere and to the left in the Southern Hemisphere, as seen from a reference frame fixed to the rotating Earth. This Coriolis effect is not a real force but an apparent effect of the rotating reference frame, proportional to the object's speed and latitude (zero at the equator, maximum at the poles). It is responsible for the rotation of large-scale weather systems: counterclockwise around low-pressure centers in the Northern Hemisphere. The Coriolis effect determines the direction of trade winds, cyclones, and anticyclones.
+The Earth turns, so whatever travels freely over a long way seems, from the ground, to bend. It bends to its right in the northern hemisphere and to its left in the southern. The effect is strongest near the poles and zero for level motion at the equator. It shapes winds, storms and ocean currents, but not the water in a sink.
 
 ## How It's Best Learned
-Visualize by throwing a ball on a rotating merry-go-round. Then scale up: draw wind vectors on a pressure map and apply the Coriolis deflection to explain cyclonic versus anticyclonic rotation.
+Do these steps alone or with a partner.
+
+1. Cut out a paper circle and fold it four times, into 16 slices. Open it, lay it on a larger sheet and draw round it. Mark one point on the sheet, just outside the circle.
+2. Lay a ruler from the middle to the mark and put a dot on the circle 1 cm from the middle. Turn the circle counterclockwise by one slice. Ruler to the mark again, dot at 2 cm. Go on to the edge and join the dots.
+3. Look at the line from the middle outward. It bends to the right. This is the northern hemisphere seen from above.
+4. Do it again turning clockwise. The line bends to the left, as in the southern hemisphere.
+5. Draw a low, a place of low air pressure, with four arrows toward it. Turn each arrow to its right. Which way round do they go?
+6. If you are stuck, imagine the wind at your back. North of the equator it is turned toward your right hand.
 
 ## Common Misconceptions
-- The Coriolis effect does NOT determine the rotation direction of water draining from a bathtub — at that scale, initial conditions dominate.
-- It acts on winds already in motion; it does not initiate motion from rest.
-- The effect is strongest at the poles and zero at the equator — it does not 'switch' suddenly at the equator.
+- “The Coriolis effect makes sinks drain one way.” A sink is too small, and leftover swirl decides.
+- “‘Right’ means east.” It means to the right of the way the thing is going.
+- It is easy to believe that the Coriolis effect drives the wind. Differences in pressure do, and the turning Earth only turns the wind aside.
+- “The effect is strongest at the equator, where the ground moves fastest.” For level motion it is zero there.
+- “Something pushes the air sideways.” Seen from space, the ground turns under it.
 
 ## Questions
 
 ```yaml
-- question: "In the Northern Hemisphere, a large air mass flows from a high-pressure region toward a low-pressure region. Due to the Coriolis effect, how does it deflect?"
+- question: "Air streams toward a low over Argentina. Which way does it end up circling?"
   type: multiple-choice
-  options: ["It deflects to the left, producing clockwise circulation around the low", "It deflects to the right, producing counterclockwise circulation around the low", "It deflects upward, producing vertical wind shear", "It does not deflect — the Coriolis effect only affects ocean currents"]
+  options: ["Counterclockwise", "Clockwise", "Straight into the middle", "First one way, then the other"]
   answer: 1
-  explanation: "In the Northern Hemisphere, freely moving objects deflect to the right. Air flowing toward a low-pressure center deflects right, curving around it counterclockwise (cyclonically). This is why Northern Hemisphere hurricanes and low-pressure storms rotate counterclockwise."
+  explanation: "Argentina lies south of the equator. Each stream of air is turned to its left, which makes a clockwise circle around a low."
 
-- question: "The Coriolis effect is responsible for the direction that water drains from a bathtub in the Northern Hemisphere."
+- question: "The Coriolis effect is strongest at the equator, because the ground moves fastest there."
   type: true-false
   answer: false
-  explanation: "This is one of the most widespread misconceptions about the Coriolis effect. At the scale of a bathtub, the Coriolis force is many orders of magnitude weaker than the residual swirl from filling the tub, shape of the drain, or initial disturbances. The effect only dominates at the planetary scale of weather systems spanning hundreds of kilometers."
+  explanation: "For level motion it is zero at the equator and strongest at the poles. What counts is how the ground turns like a disc under the moving thing."
 
-- question: "Why is the Coriolis effect zero at the equator and maximum at the poles?"
-  type: short-answer
-  answer: "The Coriolis effect arises from Earth's rotation. At the poles, the rotation axis is perpendicular to the surface, so horizontal motion is maximally deflected by the spin. At the equator, the rotation axis is parallel to the surface, so horizontal motion has no component deflected by Earth's spin — the Coriolis parameter (f = 2Ω sin φ) equals zero when latitude φ = 0."
-  explanation: "The Coriolis parameter f = 2Ω sin(latitude) captures this: sin(0°) = 0 at the equator, sin(90°) = 1 at the poles. This is why tropical weather systems are less organized by rotation and why polar vortices are so tightly constrained."
+- question: "Why is level motion not turned aside at the equator?"
+  type: multiple-choice
+  options: ["The ground there does not move at all, not even in a day", "The ground there only tips and does not turn like a disc", "The air there is too warm to be turned", "The ground there turns too fast for the effect"]
+  answer: 1
+  explanation: "At a pole the ground turns under you like a disc. At the equator it does not turn about the upright line, it only tips forward. So level motion is not turned there."
 ```
 
 ## Explainer
 
-To understand the Coriolis effect, start with a simpler scenario: imagine you are standing at the center of a slowly rotating merry-go-round and you throw a ball straight toward the edge. From your rotating perspective, the ball curves — it does not travel in a straight line. From the perspective of someone standing still on the ground watching, the ball travels perfectly straight; the *observer* is rotating, not the ball. This is the key insight: the Coriolis effect is not a real force. It is an *apparent* deflection that arises because the observer is in a rotating reference frame.
+A storm on a satellite picture is a spiral. Air is pushed toward a **low**, a place of low pressure. Why does it not simply run straight in?
 
-Earth is that merry-go-round, and the atmosphere is the ball. Because Earth rotates (once every 24 hours), any large-scale air mass moving freely across its surface appears to curve from the perspective of observers on the ground. In the Northern Hemisphere, this deflection is always to the right of the direction of motion; in the Southern Hemisphere, it is to the left. This asymmetry between hemispheres is why Northern Hemisphere storms rotate counterclockwise and Southern Hemisphere storms rotate clockwise — air converging toward a low-pressure center gets deflected, wrapping around it in opposite directions depending on the hemisphere.
+Think of a turning disc. Draw a straight line across it while it turns, and the line comes out bent. To somebody riding on the disc, something seems to push the pencil aside.
 
-The strength of the Coriolis effect varies with latitude. At the equator, the effect vanishes entirely — the Coriolis parameter f = 2Ω sin(latitude) is zero when latitude is zero. At the poles, it reaches its maximum. This is why tropical weather systems are generally less organized by rotation (no Coriolis deflection to organize them), while polar and mid-latitude storms show strong rotational structure.
+The Earth is like such a disc near its poles. Seen from above the North Pole it turns counterclockwise. Seen from above the South Pole it turns clockwise. So moving things bend to their right in the northern **hemisphere**, or half of the Earth, and to their left in the southern.
 
-A persistent myth is that the Coriolis effect determines which way water drains from a bathtub. In reality, the Coriolis force is so weak at small scales that it is completely overwhelmed by the residual swirl from how the tub was filled, the shape of the drain, and random disturbances. The effect only becomes dominant over distances of hundreds of kilometers — the scale of actual weather systems. At that scale, it is one of the most important forces shaping the atmosphere and oceans.
+Toward the equator the ground turns less and less like a disc. At the equator the effect is zero for level motion.
+
+People who describe the wind from the turning ground add a **Coriolis force**, a sideways push. Seen from space, no such force is needed.
+
+**Worked example: a low over Iceland.**
+
+1. Air is pushed toward it from all sides.
+2. The stream from the south heads north. Its right is east, so it passes the low on the east side.
+3. The stream from the north heads south. Its right is west, so it passes on the west side.
+4. Join the arrows. Air goes north on the east side and south on the west side. That is counterclockwise.
+
+The **trade winds** are winds that head for the equator. On both sides of it they are turned toward the west.
+
+Size matters. The effect needs hours of motion and hundreds of kilometers to shape what you see. In a sink, the swirl left over from filling is far stronger. A careful experiment needed a wide, still tank that had stood for a day.

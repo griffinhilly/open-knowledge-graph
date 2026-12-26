@@ -24,61 +24,93 @@ status: validated
 # Stasis Theory
 
 ## Core Idea
-Stasis theory provides a method for identifying the exact point at issue in any disagreement by asking four fundamental questions: Did something happen? (Fact) What is it? (Definition) Is it good or bad? (Quality) What should we do about it? (Policy)? By identifying which stasis the argument concerns, writers can focus their evidence and reasoning precisely on what's actually being disputed.
+Many quarrels go in circles because each side answers another question.
+There are four: Did it happen (fact)? What do we call it (definition)? How good, bad or serious is it (quality)? What should we do (policy)?
+Find the first question on which you differ, and aim your reasons there.
+The old name is stasis theory, from a Greek word for a standstill. There two sides stop and face each other.
+The questions show where people differ, not who is right.
 
 ## How It's Best Learned
-Start with real-world disagreements or arguments and practice classifying them by stasis. Notice how some arguments fail because they're answering the wrong stasis question. Use stasis questions to organize your own arguments and to identify where opposing arguments actually disagree.
+1. Take a short quarrel from a story, or make one up.
+2. Write what each side says in one sentence.
+3. Go through the four questions in order. After each, write “agreed” or “open.”
+4. Stop at the first open one. That is where a reason can help.
+5. Write a reason that speaks to that question and to nothing else.
+6. Swap sides and do step 5 again.
+
+If you are stuck, ask which sentence of yours the other side would say no to.
+You can do this alone. A partner can take one of the two sides.
 
 ## Common Misconceptions
-- All parts of an argument address the same stasis; different elements may actually address different stases.
-- Stasis is about determining truth; it's about identifying what's in dispute so relevant evidence can be gathered.
-- Once you identify the stasis, the argument is solved; people often disagree about which stasis matters most.
+- “A quarrel has just one open question.” It can have several, and people may differ on which matters most.
+- The four questions do not tell you who is right. They only show where the difference lies.
+- “Once we find the open question, the quarrel is over.” Finding it only lets you begin in the right place.
+- “A strong fact always helps.” It does nothing if nobody doubts it.
 
 ## Questions
 
 ```yaml
-- question: "Two people debate whether a city should build a new highway. Person A cites traffic data showing the highway reduces commute times by 30%. Person B keeps arguing that calling it 'infrastructure investment' misrepresents what is actually the displacement of low-income residents. According to stasis theory, what is the core problem with this debate?"
+- question: "Ana: “The new path saves ten minutes.” Ben: “Do not call it a path. It is a road.” What goes wrong here?"
   type: multiple-choice
   options:
-    - "Person A needs stronger statistics before Person B can be persuaded"
-    - "The debate is unresolvable because transportation policy is inherently political"
-    - "The two participants are arguing at different stases — Person A at fact or quality, Person B at definition — so they are not actually responding to each other's claims"
-    - "Person B should concede the traffic data before raising the displacement concern"
-  answer: 2
-  explanation: "Stasis theory diagnoses exactly this pattern: two people making internally valid arguments that don't engage each other's actual claim. Person A is arguing at fact or quality (does it work? is the outcome good?); Person B is at definition (what should we call this? what category of action is it?). Until they agree on a shared stasis — the actual point in dispute — the debate is cross-talk. The remedy is not more data or concession but explicit agreement on which question is actually being contested. This is the pre-argumentative function stasis theory performs."
-
-- question: "A debate coach teaches students to ask before constructing any argument: 'Are we disputing whether something happened, what to call it, whether it's good or bad, or what to do about it?' What rhetorical function does this exercise serve?"
-  type: multiple-choice
-  options:
-    - "It helps students choose the most persuasive type of evidence for their claim"
-    - "It identifies the stasis — the exact question actually in dispute — so students argue toward the real point of disagreement rather than a question nobody is contesting"
-    - "It ensures the argument has four distinct sections, one for each type of question"
-    - "It substitutes for Toulmin analysis by eliminating the need to identify warrants"
+    - "Ana should bring better numbers."
+    - "Ana speaks to a fact, Ben to a name."
+    - "Ben is wrong, since roads are longer."
+    - "They differ on what to do next."
   answer: 1
-  explanation: "The coach's exercise is classic stasis theory practice: diagnosing which of the four stases (fact, definition, quality, policy) is actually contested so students produce evidence and reasoning for the genuine point of disagreement. This is pre-argumentative — it operates before you choose evidence (Toulmin's domain) or structure claims. Option C is wrong because not all arguments need to address all four stases; you only address the one where dispute exists. The value is diagnostic precision, not structural completeness."
+  explanation: "Both may be right, for they answer two questions. More numbers from Ana do not touch the name, and nobody has spoken of a next step."
 
-- question: "In a real debate, different participants may simultaneously be arguing at different stases, which can make the disagreement feel unresolvable even when all parties are reasoning coherently."
+- question: "Why go through the four questions before you argue?"
+  type: multiple-choice
+  options:
+    - "To give your text four parts"
+    - "To prove that you are right"
+    - "To find the point that is open"
+    - "To have more to say than others"
+  answer: 2
+  explanation: "You need a reason only where somebody disagrees. The questions prove nothing, and not every quarrel needs all four."
+
+- question: "Two people can both reason well and still talk past each other."
   type: true-false
   answer: true
-  explanation: "This is one of the most practically useful observations stasis theory offers. In a debate about police funding, some participants dispute fact (does policing reduce crime?), others dispute definition (what does 'defunding' mean?), others dispute quality (is the system unjust?), others dispute policy (is defunding the right remedy?). Each person may be arguing coherently at their stasis while failing to engage anyone else's actual claim. Stasis theory is most valuable precisely here: as a diagnostic that brings all participants to the same level of the argument before proceeding."
+  explanation: "One may speak about what happened and the other about how bad it was. Each chain of reasons is sound, but they never meet."
 
-- question: "Stasis theory provides a method for determining which side of an argument is correct by testing the logical strength of each stasis claim."
+- question: "The four questions of stasis theory tell you which side is right."
   type: true-false
   answer: false
-  explanation: "Stasis theory does not determine truth or correctness — it identifies where dispute exists so relevant evidence can be focused on the actual point of contention. It is a pre-argumentative diagnostic, not an adjudicating procedure. Knowing that a debate is at the 'quality' stasis tells you what kind of evidence and reasoning is relevant (evaluative, not empirical), but it doesn't tell you which evaluation is right. Two people can use stasis theory correctly and still reach opposite conclusions. The theory's value is preventing arguments from talking past each other, not resolving them."
+  explanation: "They show where two sides differ. To find out who is right you still need facts and reasons."
 
-- question: "How does stasis theory function as a 'pre-argumentative diagnostic,' and what practical problem does it solve?"
+- question: "Mo admits that he read the letter but says that it was no secret. You answer: “You did read it, I saw you!” Why does your answer not help, and what would?"
   type: short-answer
-  answer: "Stasis theory helps you identify which of the four questions — fact, definition, quality, or policy — is actually in dispute before you build your argument. It solves the problem of arguing at the wrong level: producing well-reasoned evidence for a question nobody is contesting, while the real disagreement goes unaddressed."
-  explanation: "The practical problem is pervasive: two people both arguing logically but past each other, because one disputes whether something happened (fact) while the other disputes whether it was wrong (quality). Answering the question nobody is disputing is wasted effort, and it often reads as evasion even when it isn't. By diagnosing the stasis first — 'we actually disagree about whether this constitutes fraud, not about whether the action occurred' — you can direct evidence and reasoning to the actual point of contention. This is what makes it pre-argumentative: it operates before you structure claims, before you choose evidence, before you write a word."
+  answer: "Mo already admits the fact. What is open is whether the letter counts as a secret. A reason such as “It was sealed and had her name on it” speaks to that."
+  explanation: "First say what both accept, then look for the first point that is still open."
 ```
 
 ## Explainer
 
-Stasis theory comes from ancient Greek and Roman rhetoric, where it was used to prepare legal and political arguments — but its logic is timeless. The word "stasis" means "standstill," and the theory identifies the point where opposing arguments come to a standstill: the exact question they actually disagree about. Before you can argue effectively, you have to know what's really in dispute. If you're arguing about one thing and your opponent is arguing about another, you're not really having an argument at all — you're talking past each other. Stasis theory prevents this.
+Two people quarrel about a bike. “You stole it!” “I only borrowed it!” Both know that the bike was gone for a day. Shouting “But you took it!” helps nobody, because the other one says so too.
 
-The four stases form a logical sequence. **Fact** (did it happen?) is the most foundational — if there's no agreement that something occurred, no other question can be meaningfully addressed. **Definition** (what is it?) is the next level: once the facts are established, you need to agree on what category or concept applies. Was this act murder or self-defense? Is this financial behavior fraud or aggressive-but-legal tax planning? **Quality** (how serious is it? is it good or bad?) asks about evaluation and degree — assuming we agree what the act was, how should we assess it morally or socially? **Policy** (what should we do?) is the practical question, and it presupposes answers to all the prior stases.
+Teachers of speech in ancient Greece and Rome made a tool for this. They called the point where two sides meet **stasis**, a standstill.
 
-The diagnostic power of stasis theory becomes clear when you apply it to real arguments. Consider a debate about whether a city should defund its police department. Some participants may be disputing fact (are police departments actually effective at reducing crime?). Others may be disputing definition (what does "defunding" mean — abolition or reallocation?). Others are at quality (is the current system unjust?). Still others are at policy (if it's unjust, is defunding the right remedy?). These are genuinely different arguments. Someone arguing at the definition stasis is not yet ready to engage the policy stasis productively. Identifying the stasis helps you bring the argument to a single, shared question.
+**Four questions, in order**
 
-You already understand from Toulmin's model how claims, warrants, and evidence fit together structurally. Stasis theory operates upstream of that — it's a pre-argumentative diagnostic. Before you structure a claim with evidence, stasis theory asks: what kind of claim do you actually need to make? Addressing the wrong stasis means producing beautifully argued evidence for a question nobody is contesting. The skill is double: use stasis analysis to sharpen your own arguments by targeting the actual point of dispute, and use it to read opponents' arguments to find where they're genuinely engaging you and where they're evading.
+1. Fact: “Was it gone?”
+2. Definition, what to call it: “Was that theft?”
+3. Quality, how good or bad: “Was it bad, if the bike came back washed?”
+4. Policy, what to do: “Should there be a sorry, or a payment?”
+
+The order helps, because a later question makes sense only when the earlier ones are agreed.
+
+**A worked example: a class trip**
+
+1. Ira says: “We should cancel the hike, it is dangerous.” Lou says: “Last year nobody was hurt.”
+2. Fact: both accept that nobody was hurt last year.
+3. Definition: does “dangerous” mean that somebody was hurt, or that somebody could be? Here they differ.
+4. So the record of last year does not help Lou. A shared meaning of “dangerous” does, such as a steep path with no rail.
+5. Now they can judge how serious that is, and then what to do.
+
+**Talking past each other** means that both reason well, each on another question.
+
+**Limits.** The four questions do not say who is right. Some lists put a different fourth question: is this the right place to decide it?
+
+The next time you are stuck in a quarrel, ask: which of the four are we on?

@@ -23,60 +23,87 @@ status: validated
 # Gerunds and Infinitives
 
 ## Core Idea
-Gerunds (-ing form used as a noun) and infinitives (to + base verb) are verbals — verb forms that function as other parts of speech. A gerund acts as a noun: "Swimming builds endurance" (subject), "She enjoys swimming" (object). An infinitive can function as a noun (To swim is refreshing), an adjective (a desire to swim), or an adverb (She trained to swim faster). Some verbs take only gerunds (enjoy, avoid, consider), some take only infinitives (want, decide, hope), and some take either with a change in meaning — "I stopped smoking" (quit the habit) versus "I stopped to smoke" (paused in order to smoke).
+A verb can do the job of a noun, in two forms: “Swimming is fun” and “She wants to swim.” The first is called a gerund, the second an infinitive. The verb before it decides: “enjoy swimming,” “want to swim,” and “begin swimming” or “begin to swim.” With a few verbs the sense changes. “He stopped eating” means no more food, but “He stopped to eat” means that he took a break for food.
 
 ## How It's Best Learned
-Sort common verbs into three categories — gerund-only, infinitive-only, and either — and memorize the high-frequency patterns. Then practice with verbs that change meaning depending on which form follows, writing sentence pairs that highlight the difference.
+1. When you meet a verb with a second verb behind it, write down both: “avoid talking,” “hope to see.”
+2. Say each new one three times with other endings: “avoid talking,” “avoid falling,” “avoid paying.”
+3. Keep three lists: verbs with a gerund, verbs with an infinitive and verbs with both.
+4. For “stop,” “remember,” “forget,” “try” and “go on,” draw a line. Which thing comes first?
+5. After prepositions such as “at,” “of,” “without” and “before,” use a gerund: “without looking.”
+6. If you are unsure, check a dictionary. Its examples show the pattern.
+
+If you are stuck, copy a whole sentence from the dictionary and change only the second verb.
 
 ## Common Misconceptions
-- Treating gerunds and present participles as the same thing because they share the -ing form; a gerund functions as a noun, while a present participle functions as an adjective or part of a progressive verb.
-- Assuming gerund and infinitive forms are always interchangeable; many verbs require one or the other, and swapping produces ungrammatical sentences (I enjoy to swim is incorrect).
+- Both forms seem to fit everywhere, but “enjoy to swim” is not school English.
+- You think that the sense is always the same. “I remembered to call” and “I remember calling” do not say the same. In the first you think of the duty, then call. In the second you call, then think of it.
+- You write “look forward to see you.” Here “to” is like “at,” so write “look forward to seeing you.”
+- You take each -ing form for the same thing. In “She was swimming” it is part of the verb. In “She enjoys swimming” it does the job of a noun.
+- A gerund does not always look back. “She suggested leaving” looks ahead.
 
 ## Questions
 
 ```yaml
-- question: "What is the difference in meaning between 'She remembered locking the door' and 'She remembered to lock the door'?"
+- question: "“She remembered to lock the door.” Which came first?"
   type: multiple-choice
   options:
-    - "None — both sentences mean she locked the door and has a memory of doing so"
-    - "The first means she has a memory of having already locked it (backward-looking); the second means she didn't forget to lock it — she carried out the intended action (forward-looking)"
-    - "The first is grammatically incorrect; only infinitives follow 'remember'"
-    - "The first refers to a habitual past action; the second refers to a one-time future action"
+    - "The door was locked, then she thought of it."
+    - "She thought of it, then the door was locked."
+    - "Both happened at the very same time."
+    - "The door was never locked by anybody."
   answer: 1
-  explanation: "This is the clearest example of gerunds and infinitives changing meaning rather than being interchangeable. Gerunds tend to be backward-looking — referring to completed or habitual actions (she has a memory of the event). Infinitives tend to be forward-looking — referring to intended, potential, or prospective actions (she accomplished the intended task). Once you internalize this prospective/retrospective distinction, the pattern of which verbs prefer which form becomes principled rather than arbitrary."
+  explanation: "“Remember to do” means that you think of a duty and then do it. “She remembers locking the door” would be the other way round: first the locking, then the memory."
 
-- question: "In the sentence 'Swimming is her favorite activity,' what grammatical function does 'swimming' serve?"
+- question: "In which sentence does the -ing form do the job of a noun?"
   type: multiple-choice
   options:
-    - "A present participle functioning as an adjective modifying 'activity'"
-    - "A gerund functioning as the subject of the sentence"
-    - "Part of a progressive verb phrase (she is swimming)"
-    - "An infinitive with the 'to' dropped for brevity"
+    - "She was swimming to the island."
+    - "Swimming is her favorite sport."
+    - "The swimming dog barked at us."
+    - "Swimming fast, she won."
   answer: 1
-  explanation: "A gerund is the -ing form used as a noun. Here 'swimming' fills the subject slot — you could replace it with a noun like 'Tennis is her favorite activity.' It is NOT a present participle, which would modify a noun ('the swimming pool') or complete a progressive verb ('she was swimming'). The -ing form is identical in both cases; the function (noun vs. adjective/verb) depends on its role in the sentence."
+  explanation: "“Swimming” is the subject there: put “tennis” in its place, and the sentence still works. In “was swimming” it is part of the verb. In “The swimming dog” and “Swimming fast, she won” it tells about the dog and about her."
 
-- question: "The same -ing verb form can function as either a gerund (noun) or a present participle (adjective or part of a verb); its grammatical function is determined by its role in the sentence, not by its form alone."
-  type: true-false
-  answer: true
-  explanation: "Form and function are independent here. 'Running' in 'Running is good exercise' is a gerund (subject noun). 'Running' in 'She was running' is a present participle completing a progressive verb. 'Running' in 'the running water' is a present participle functioning as an adjective. The word looks identical in all three — only its syntactic position and role in the sentence tells you which it is. This is why the category 'verbal' is more precise than just '-ing word.'"
-
-- question: "Gerunds and infinitives are freely interchangeable as complements of English verbs — any verb that accepts one will accept the other with the same meaning."
+- question: "In “He stopped eating” and “He stopped to eat,” he does the same thing."
   type: true-false
   answer: false
-  explanation: "This is the central misconception about verbals. Many verbs are selectionally specific: 'I enjoy swimming' is correct but 'I enjoy to swim' is ungrammatical. 'I want to swim' is correct but 'I want swimming' is ungrammatical. And some verbs (stop, remember, try, forget) accept both forms but with a change in meaning, as the 'remembered' example shows. The choice between gerund and infinitive is often not interchangeable — it's constrained by the governing verb."
+  explanation: "In the first he eats no more. In the second he halts in order to eat. The form alone makes the difference."
 
-- question: "How can you tell whether an -ing verb form is functioning as a gerund or a present participle, and why does the distinction matter?"
+- question: "“I look forward to see you” is right, because after “to” there is always a base form."
+  type: true-false
+  answer: false
+  explanation: "It is “look forward to seeing you.” This “to” is a preposition like “at” or “for.” Try a noun: “I look forward to the feast.”"
+
+- question: "Write two sentences with “try”: one in which somebody fails, one in which somebody makes a test. Which form goes with which?"
   type: short-answer
-  answer: "Test the function by its role in the sentence. If the -ing form fills a noun slot (subject, object, or complement of a preposition), it's a gerund — you can substitute a noun and the sentence still works. If it modifies a noun or completes a progressive verb, it's a present participle. The distinction matters because it changes how we analyze sentence structure, understand meaning, and correct grammatical errors — and because it underlies the choice of which verbal to use with specific verbs."
-  explanation: "The substitution test is the most reliable diagnostic: replace the -ing form with an unambiguous noun. 'Swimming is fun' → 'Tennis is fun' — works, so 'swimming' is a noun (gerund). 'The swimming child' → 'The happy child' — works, so 'swimming' is an adjective (present participle). 'She was swimming' → 'She was tennis' — doesn't work, confirming it's part of a verb phrase. Form doesn't determine function; position and role do."
+  answer: "“He tried to open the window, but it was stuck” tells of an effort. “He tried opening the window, but the room stayed hot” tells of a test. “To” goes with the effort, “-ing” with the test."
+  explanation: "Many people use the two forms of “try” loosely. The difference is clearest when the rest of the sentence shows what happened."
 ```
 
 ## Explainer
 
-You already know that **verb phrases** contain a main verb and its complements, and that **nouns** are words that name people, places, things, or ideas and that can fill subject or object slots in a sentence. Gerunds and infinitives are the intersection of both: they are verb forms repurposed to do noun work (and occasionally adjective or adverb work). The technical name for this category is **verbals** — verb-derived forms that function as other parts of speech.
+A path has two signs: “Stop to look at the owls” and “Stop looking at the owls.” They differ by a few letters, and they ask you to do the opposite.
 
-A **gerund** is simply the -ing form of a verb used as a noun. "Swimming is excellent exercise" — "swimming" is the subject of the sentence, occupying the slot where a noun like "exercise" or "basketball" could equally sit. You can test this: replace "swimming" with a noun and the sentence still works. "She enjoys swimming" — "swimming" is a direct object. The key insight is that a gerund inherits some verb properties (it can take objects: "She enjoys swimming laps") while also filling noun slots. Contrast this with the **present participle**, which is morphologically identical (-ing) but functions differently — in "She was swimming," the -ing form is part of a progressive verb; in "the swimming pool," it's an adjective. Form alone doesn't determine function; position and role in the sentence do.
+A verb can do the job of a noun, and there are two forms for that. “Looking” is called a **gerund**. “To look” is called an **infinitive**.
 
-An **infinitive** is the to + base verb form. It's more flexible than a gerund: it can function as a noun ("To err is human"), an adjective ("She had no reason to worry"), or an adverb ("He trained hard to qualify"). The adverbial use is particularly useful — "She ran to catch the bus" — where the infinitive explains the purpose of the running. Infinitives can be thought of as potential or prospective actions, which is why they appear after verbs of desire, intention, and decision (want, plan, decide, hope, need).
+“Swimming is fun.” “She enjoys swimming.” A “swimming pool” is a pool for swimming. “To swim is her dream.” “She wants to swim.”
 
-The practical challenge is that many verbs are selectionally specific: they require either a gerund or an infinitive as their complement, not both. "I enjoy swimming" is correct; "I enjoy to swim" is not. "I want to swim" is correct; "I want swimming" is ungrammatical. The important — and genuinely interesting — subclass is verbs that accept both forms but with a meaning shift. "I stopped smoking" means the habit ended; "I stopped to smoke" means I paused my current activity in order to smoke. "She remembered locking the door" means she has a memory of doing it; "She remembered to lock the door" means she didn't forget to do it. The gerund points backward (a completed or habitual action), the infinitive points forward (an intended or future action). Once you internalize that distinction, the pattern of which verbs take which form becomes less arbitrary and more principled.
+Which one follows a verb? The verb decides. “Enjoy,” “finish,” “avoid,” “keep” and “mind” take a gerund. “Want,” “hope,” “decide,” “promise” and “refuse” take an infinitive. “Begin,” “start,” “like” and “continue” take both. But write “It is starting to rain,” not “starting raining.”
+
+No rule gives you the whole list. Many verbs with an infinitive look ahead, as in “hope to win.” But “suggest leaving” looks ahead as well.
+
+A **preposition** is a small word such as “at,” “of” or “without.” After it stands a gerund: “good at singing,” “without looking.” So you also write “I look forward to seeing you.”
+
+Work through this example: “I remembered to call Grandpa” and “I remember calling Grandpa.”
+
+1. There are two events in each: remembering and calling.
+2. With “to,” the duty comes to mind first, and then you call.
+3. With “-ing,” you call first, and the memory comes later.
+4. Check with a line before it. “It was on my list” fits the first. “I can still hear his voice” fits the second.
+
+“Remember to lock” and “remember locking” follow the same pattern. “Stop to eat” and “stop eating” are close cousins.
+
+The infinitive has one more use: it can give the purpose. “She ran to catch the bus” answers the question “Why did she run?”
+
+Learn a new verb together with its partner. Do not learn just “avoid”; learn “avoid talking.”

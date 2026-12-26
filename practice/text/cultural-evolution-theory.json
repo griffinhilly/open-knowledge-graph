@@ -1,0 +1,202 @@
+{
+ "title": "Cultural evolution",
+ "intro": "You are learning how ideas, skills and customs are passed on, changed, kept or dropped. You also learn why the old ladder of peoples was given up.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which reason fits.",
+   "next": "Ask why the next person would take it up."
+  },
+  "must-be-useful": {
+   "means": "You may think that all that spreads must be useful. Many useful things do spread.",
+   "next": "Ask what it does better. If nothing, look at who does it."
+  },
+  "admired-or-many": {
+   "means": "You mixed up copying the admired and copying the many. Both are copying.",
+   "next": "Ask whether it is one admired person, or most people around."
+  },
+  "chance-overlooked": {
+   "means": "You found a reason where chance is enough. A story feels better than chance.",
+   "next": "Ask whether it would look the same if nobody had a reason."
+  },
+  "one-ladder": {
+   "means": "You may be putting peoples on one ladder. Words such as “still,” “not yet” and “advanced” hide it.",
+   "next": "Ask which people has no history behind it."
+  },
+  "complex-is-better": {
+   "means": "You took more complex for better. More parts can look like more success.",
+   "next": "Ask what it is better at, and for whom."
+  },
+  "must-have-copied": {
+   "means": "You may think likeness always means copying. Copying is common.",
+   "next": "Ask whether they met, and whether they had the same problem."
+  },
+  "change-has-a-goal": {
+   "means": "You may think change heads for a goal. We know how it ended.",
+   "next": "Ask whether the people at the time knew where it would lead."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "why-did-it-spread": {
+   "title": "Why did it spread?",
+   "about": "This checks that you can name what most likely made something spread, stay or disappear."
+  },
+  "ladder-or-paths": {
+   "title": "Ladder or many paths?",
+   "about": "This checks that you can find the weak step in a claim about how cultures change."
+  },
+  "pass-it-on": {
+   "title": "Pass it on",
+   "materials": "paper, a pencil and a watch",
+   "setup": "Test how {thing} changes when memory passes it on. Alone, copy your own last copy each time, after hiding it for a minute.",
+   "say": "Make the first one and keep it.\nLook for ten seconds, hide it and make a copy. Only the copy goes on.\nDo this eight times, with others or alone.\nLay all in a row. What stayed, what went, what came in new?\nDid anybody want the change?\nSay which reason fits best: easier to remember, copied from the many, or chance.\nA hint: {hint}.",
+   "watch": [
+    {
+     "see": "If nothing changes:",
+     "means": "The first one was too simple.",
+     "next": "Add three odd details and start again."
+    },
+    {
+     "see": "If one copier changes it on purpose:",
+     "means": "People do that too, and it is called inventing.",
+     "next": "Mark that step and see whether the next one keeps it."
+    },
+    {
+     "see": "If it gets simpler each time:",
+     "means": "Easy parts are easier to keep.",
+     "next": "Look at which details went first."
+    },
+    {
+     "see": "If it turns into something you all know:",
+     "means": "Memory leans on known things.",
+     "next": "Name that pull."
+    }
+   ]
+  },
+  "a-tree-not-a-ladder": {
+   "title": "A tree, not a ladder",
+   "materials": "a large sheet of paper, a pencil, and a library book or encyclopedia page",
+   "setup": "Draw the history of {thing} as a tree with branches.",
+   "say": "Find at least six forms from different times or places.\nJoin two forms only if you know, or can guess, that one came from the other. Use a dotted line for a guess.\nShow one branch that ended and one that came back.\nShow two forms that arose apart. A place to look: {look}.\nUnder the tree, write why a ladder would tell this story wrongly.",
+   "watch": [
+    {
+     "see": "If all forms stand in one line:",
+     "means": "That is the ladder again.",
+     "next": "Ask which two were in use at the same time."
+    },
+    {
+     "see": "If the newest form stands at the top as the best:",
+     "means": "Newest is a date, not a grade.",
+     "next": "Turn the sheet on its side."
+    },
+    {
+     "see": "If every likeness gets a line:",
+     "means": "Likeness is not yet copying.",
+     "next": "Ask whether the makers could have met."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "spread": "What most likely made it spread, stay or disappear? Tap one. Then tap the check mark.",
+  "spread.u": "It works better.",
+  "spread.a": "Somebody admired does it.",
+  "spread.m": "Most people around do it.",
+  "spread.c": "By chance.",
+  "spread.u1": "It holds better, and that shows in every storm.",
+  "spread.u2": "The gain can be measured.",
+  "spread.u3": "It did its job when others failed.",
+  "spread.u4": "On that soil it does more.",
+  "spread.u5": "The skill pays off on every trip.",
+  "spread.u6": "The result speaks for it, though it took time.",
+  "spread.u7": "It saves work each time.",
+  "spread.u8": "Everybody can feel the difference.",
+  "spread.a1": "The shoes are no better. The wearer is admired.",
+  "spread.a2": "Blue does not help to hit. He is looked up to.",
+  "spread.a3": "They copy the queen.",
+  "spread.a4": "The tap does not help. The player is famous.",
+  "spread.a5": "They like the person, not the seven.",
+  "spread.a6": "Humming wins no game.",
+  "spread.a7": "One admired head sets it off.",
+  "spread.a8": "They honor the chief by copying him.",
+  "spread.m1": "They do as those around them do.",
+  "spread.m2": "The number decides, no single person.",
+  "spread.m3": "Many people seem to know something.",
+  "spread.m4": "They fit in with the lane.",
+  "spread.m5": "The many decide, not the star or the quality.",
+  "spread.m6": "What most say is copied, often without noticing.",
+  "spread.m7": "They follow the majority.",
+  "spread.m8": "They do what almost everybody does.",
+  "spread.c1": "Which song came was luck.",
+  "spread.c2": "The tune was lost by accident, not because it was bad.",
+  "spread.c3": "Nobody chose the spelling.",
+  "spread.c4": "Small luck can grow.",
+  "spread.c5": "The number of pupils had nothing to do with the shape.",
+  "spread.c6": "The storm decided.",
+  "spread.c7": "The first group was small, so luck counted.",
+  "spread.c8": "What lay in the box shaped the signs.",
+  "ladder.i1": "What is the main trouble? Tap one. Then tap the check mark.",
+  "ladder.i1.why": "Lewis Henry Morgan wrote it. Other scholars soon found that history does not follow the steps.",
+  "ladder.i2": "What kind of case would break it? Tap one. Then tap the check mark.",
+  "ladder.i2.why": "One town without farming is enough to break must.",
+  "ladder.i3": "What is wrong? Tap one. Then tap the check mark.",
+  "ladder.i3.why": "They have changed, traded and moved like all others.",
+  "ladder.i4": "What does this show? Tap one. Then tap the check mark.",
+  "ladder.i4.why": "Like needs can lead to like answers. Not every people needed writing.",
+  "ladder.i5": "What does this show? Tap one. Then tap the check mark.",
+  "ladder.i5.why": "Here copying is the better explanation, for the path is known.",
+  "ladder.i6": "What should you check first? Tap one. Then tap the check mark.",
+  "ladder.i6.why": "With contact, copying is likely. Without it, both may live with floods.",
+  "ladder.i7": "Which step fails? Tap one. Then tap the check mark.",
+  "ladder.i7.why": "More parts do not make better people.",
+  "ladder.i8": "Which word hides a ladder? Tap one. Then tap the check mark.",
+  "ladder.i8.why": "“Still” says that they ought to be somewhere else by now. Canoes may be just right there.",
+  "ladder.i9": "Why is it so easy to believe? Tap one. Then tap the check mark.",
+  "ladder.i9.why": "Those who lived before could not see where it would lead.",
+  "ladder.i10": "What does this case break? Tap one. Then tap the check mark.",
+  "ladder.i10.why": "There is no way up or down here, only a new answer.",
+  "ladder.i11": "Is this a step forward or back? Tap one. Then tap the check mark.",
+  "ladder.i11.why": "Both ways can say everything.",
+  "ladder.i12": "Which case breaks it? Tap one. Then tap the check mark.",
+  "ladder.i12.why": "Things also spread because admired people have them.",
+  "ladder.i13": "Which reply is right? Tap one. Then tap the check mark.",
+  "ladder.i13.why": "A new song can spread in a week. Genes cannot.",
+  "ladder.i14": "What does the game show? Tap one. Then tap the check mark.",
+  "ladder.i14.why": "No one planned it. Small slips added up.",
+  "ladder.i15": "Which reason fits? Tap one. Then tap the check mark.",
+  "ladder.i15.why": "What sticks in the mind is passed on more.",
+  "ladder.i16": "What speaks against it? Tap one. Then tap the check mark.",
+  "ladder.i16.why": "There is no last step that history must reach.",
+  "ladder.i17": "What follows? Tap one. Then tap the check mark.",
+  "ladder.i17.why": "Many paths, not one ladder.",
+  "ladder.i18": "What might visitors wrongly learn? Tap one. Then tap the check mark.",
+  "ladder.i18.why": "The row shows some tools of some places, by date.",
+  "ladder.i19": "What is wrong? Tap one. Then tap the check mark.",
+  "ladder.i19.why": "Songs, names and trained storytellers can hold a long past.",
+  "ladder.i20": "What would an old ladder theory call this? Tap one. Then tap the check mark.",
+  "ladder.i20.why": "The ladder has no word for a wise change of course. That is its weakness.",
+  "ladder.i21": "What is mixed up? Tap one. Then tap the check mark.",
+  "ladder.i21.why": "People move for many reasons: work, war, school. Better for what and for whom?",
+  "ladder.i22": "What do we need? Tap one. Then tap the check mark.",
+  "ladder.i22.why": "Both are possible. Evidence about time can help.",
+  "ladder.i23": "Which case speaks against it? Tap one. Then tap the check mark.",
+  "ladder.i23.why": "Little gear, vast knowledge: Pacific navigators train for years.",
+  "ladder.i24": "Which idea does it support? Tap one. Then tap the check mark.",
+  "ladder.i24.why": "With a hundred masters it would have lived on.",
+  "ladder.i25": "What is wrong? Tap one. Then tap the check mark.",
+  "ladder.i25.why": "Change is built on the last step, not on the next century.",
+  "ladder.i26": "What does the case break? Tap one. Then tap the check mark.",
+  "ladder.i26.why": "They skipped a step that others had taken.",
+  "ladder.i27": "Is it better? Tap one. Then tap the check mark.",
+  "ladder.i27.why": "Say who they are and what they do: fishers of the coast today.",
+  "ladder.i28": "What can you say about the reason? Tap one. Then tap the check mark.",
+  "ladder.i28.why": "To tell them apart, look at words with only one of the three.",
+  "ladder.i29": "Which reply is right? Tap one. Then tap the check mark.",
+  "ladder.i29.why": "Giving up ranks does not mean giving up questions.",
+  "ladder.i30": "What does the word mean in good use? Tap one. Then tap the check mark.",
+  "ladder.i30.why": "It counts parts. It gives no marks."
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "title": "Kinship and descent",
+ "intro": "You are learning who counts as a relative. You also learn how membership in a group such as a clan is passed on. Families have many forms.",
+ "errors": {
+  "mixes-up-the-two-rules": {
+   "means": "You followed the other rule. “Matrilineal” and “patrilineal” look alike.",
+   "next": "For matri, think of mother. For patri, think of father."
+  },
+  "takes-a-clan-from-outside": {
+   "means": "You named a clan or a person from outside the line. The chart has many names.",
+   "next": "Put a finger on the person and go up one step."
+  },
+  "only-daughters-or-only-sons": {
+   "means": "You gave sons and daughters different clans. The names of the rules can sound like that.",
+   "next": "Look at the parent, not at the son or daughter."
+  },
+  "descent-is-power": {
+   "means": "You took membership for power. The words can sound like rule.",
+   "next": "Ask who belongs. Then ask a new question: who decides?"
+  },
+  "only-birth-counts": {
+   "means": "You may have counted only birth. Many books begin there.",
+   "next": "Ask what adoption papers, a marriage or years of care make."
+  },
+  "own-words-are-the-measure": {
+   "means": "You took other words for relatives as a mistake. Your own words can feel natural.",
+   "next": "Ask whether English has one word for mother's brother and father's brother."
+  },
+  "family-form-as-fault": {
+   "means": "You may have treated one family form as less than another. Stories often show one form.",
+   "next": "Ask what these people do for each other."
+  },
+  "rule-is-everything": {
+   "means": "You may think people always follow the rule. A rule looks firm on paper.",
+   "next": "Ask what happens in hard cases, since rules leave room."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "whose-clan": {
+   "title": "Whose clan?",
+   "about": "This checks that you can follow a rule of descent and find who is in which clan."
+  },
+  "what-the-word-does-not-say": {
+   "title": "What it does not say",
+   "about": "This checks that you can tell what a word or a rule about kin does not claim."
+  },
+  "an-island-with-a-rule": {
+   "title": "An island's clan rule",
+   "materials": "paper and pencil",
+   "setup": "A made-up island has four clans: Bear, Fox, Owl and Salmon. Its rule is that {rule}. Use invented people only.",
+   "say": "Make a couple from two clans with a daughter and a son. Both marry and have children.\nWrite the clan beside each name.\nNow three hard cases.\nFirst, {case}\nSecond, somebody from outside marries into the island.\nThird, two islanders adopt a baby found in a boat.\nWrite the shortest addition to the rule that settles all three.\nWho gains by your addition, and who may object?",
+   "watch": [
+    {
+     "see": "If sons and daughters get different clans where your rule treats them alike:",
+     "means": "The rule looks at the parent, not at the child.",
+     "next": "Go up one step for each."
+    },
+    {
+     "see": "If you change the rule itself:",
+     "means": "The hard case felt unfair.",
+     "next": "Keep the rule and add one line."
+    },
+    {
+     "see": "If the adopted baby gets no clan:",
+     "means": "Then it would stand outside.",
+     "next": "Make the baby a full member, as many groups do."
+    },
+    {
+     "see": "If you begin to tell about your own family:",
+     "means": "You may, and you need not.",
+     "next": "Go back to the island whenever you like."
+    }
+   ],
+   "values": {
+    "the couple cannot agree": "the couple cannot agree.",
+    "a brother and sister find that they may not sit together at the feast": "a brother and sister find that they may not sit together at the feast."
+   }
+  },
+  "a-chart-that-tells-a-story": {
+   "title": "A chart with a story",
+   "materials": "a large sheet of paper, a pencil and a second color",
+   "setup": "Draw the relatives in {story}. No real family is needed.",
+   "say": "Draw a triangle for a man, a circle for a woman, a square for anybody else or not known.\nAn equal sign joins a couple. A line down leads to children. A line on top joins brothers and sisters.\nUse dots for adoption and a stroke through the sign for somebody who has died.\nColor one clan by the matrilineal rule, through mothers.\nOn a copy, color by the patrilineal rule, through fathers.\nWho shares a clan by one rule only?\nHide one tie, such as {tie}. Let the chart hint at it.",
+   "watch": [
+    {
+     "see": "If the chart becomes a tangle:",
+     "means": "Many ties cross.",
+     "next": "Put each generation on its own level."
+    },
+    {
+     "see": "If color jumps to a wife or husband:",
+     "means": "Marriage does not change the clan here.",
+     "next": "Color only downward from the parent."
+    },
+    {
+     "see": "If somebody does not fit any sign:",
+     "means": "Signs are an agreement.",
+     "next": "Invent one and explain it below."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "clan.i1": "Which clan is Bruno in? Tap one. Then tap the check mark.",
+  "clan.i1.why": "This is the matrilineal rule: the mother's clan, for sons and daughters alike.",
+  "clan.i2": "Which clan is Dilek in? Tap one. Then tap the check mark.",
+  "clan.i2.why": "This is the patrilineal rule: the father's clan, for sons and daughters alike.",
+  "clan.i3": "Which clan is Nuria in? Tap one. Then tap the check mark.",
+  "clan.i3.why": "This is the matrilineal rule: the mother's clan, for sons and daughters alike.",
+  "clan.i4": "Which clan is Bruno in? Tap one. Then tap the check mark.",
+  "clan.i4.why": "This is the patrilineal rule: the father's clan, for sons and daughters alike.",
+  "clan.i5": "Which clan is Sky in? Tap one. Then tap the check mark.",
+  "clan.i5.why": "One step up to the mother, Nuria, who is Owl, from Sefa.",
+  "clan.i6": "Which clan is Sol in? Tap one. Then tap the check mark.",
+  "clan.i6.why": "One step up to the father, Teo, who is Wolf, from Jonas.",
+  "clan.i7": "Which clan is Sol in? Tap one. Then tap the check mark.",
+  "clan.i7.why": "One step up to the mother, Mara, who is Turtle. Teo's clan does not pass to Sol.",
+  "clan.i8": "Which clan is Jo in? Tap one. Then tap the check mark.",
+  "clan.i8.why": "One step up to the father, Hugo, who is Fox. Mara's clan does not pass to Jo.",
+  "clan.i9": "By the matrilineal rule, who is in the same clan as Noa? Tap one. Then tap the check mark.",
+  "clan.i9.why": "Noa belongs with the mother, Mara. Tarek is in Mara's clan.",
+  "clan.i10": "By the patrilineal rule, who is in the same clan as Jo? Tap one. Then tap the check mark.",
+  "clan.i10.why": "Jo belongs with the father, Oren. Kaya is in Oren's clan.",
+  "clan.i11": "By the matrilineal rule, who is in the same clan as Ari? Tap one. Then tap the check mark.",
+  "clan.i11.why": "Ari belongs with the mother, Dilek. Malik is in Dilek's clan.",
+  "clan.i12": "By the patrilineal rule, who is in the same clan as Robin? Tap one. Then tap the check mark.",
+  "clan.i12.why": "Robin belongs with the father, Oren. Lena is in Oren's clan.",
+  "clan.i13": "Who else must be Salmon? Tap one. Then tap the check mark.",
+  "clan.i13.why": "Membership came down through the mother.",
+  "clan.i14": "Who else must be Bear? Tap one. Then tap the check mark.",
+  "clan.i14.why": "Membership came down through the father.",
+  "clan.i15": "Which grandparent must be Otter? Tap one. Then tap the check mark.",
+  "clan.i15.why": "Membership came down through the mother, and to the mother through the mother before.",
+  "clan.i16": "Which grandparent must be Owl? Tap one. Then tap the check mark.",
+  "clan.i16.why": "Membership came down through the father, and to the father through the father before.",
+  "clan.i17": "How are clans passed on here? Tap one. Then tap the check mark.",
+  "clan.i17.why": "The child has the father's clan and not the mother's.",
+  "clan.i18": "How are clans passed on here? Tap one. Then tap the check mark.",
+  "clan.i18.why": "The child has the mother's clan and not the father's.",
+  "clan.i19": "How are clans passed on here? Tap one. Then tap the check mark.",
+  "clan.i19.why": "Both parents have the same clan, so both rules give the same answer.",
+  "clan.i20": "How are clans passed on here? Tap one. Then tap the check mark.",
+  "clan.i20.why": "The son is not in his father's clan. He shares the clan of his mother's brother.",
+  "clan.i21": "How many of the family are Fox, parents counted? Tap one. Then tap the check mark.",
+  "clan.i21.why": "The mother and all 3 children. Sons and daughters count alike.",
+  "clan.i22": "How many of the family are Owl, parents counted? Tap one. Then tap the check mark.",
+  "clan.i22.why": "The father and all 4 children. Sons and daughters count alike.",
+  "clan.i23": "How many of the family are Turtle, parents counted? Tap one. Then tap the check mark.",
+  "clan.i23.why": "The mother and all 5 children. Sons and daughters count alike.",
+  "clan.i24": "How many of the family are Bear, parents counted? Tap one. Then tap the check mark.",
+  "clan.i24.why": "The father and all 4 children. Sons and daughters count alike.",
+  "clan.i25": "What is the slip? Tap one. Then tap the check mark.",
+  "clan.i25.why": "This is the matrilineal rule: only the mother's clan passes on.",
+  "clan.i26": "What is the slip? Tap one. Then tap the check mark.",
+  "clan.i26.why": "By the plain rule, membership comes from a parent and stays. Some real groups do change it at marriage, but then the rule says so.",
+  "clan.i27": "What is the slip? Tap one. Then tap the check mark.",
+  "clan.i27.why": "One rule for all children. The son is in his mother's clan too.",
+  "clan.i28": "What is the slip? Tap one. Then tap the check mark.",
+  "clan.i28.why": "The line runs from the father's father to the father to the child.",
+  "words.i1": "Does this fit? Tap one. Then tap the check mark.",
+  "words.i1.why": "Membership through the mother and power are two questions.",
+  "words.i2": "Which sentence fits? Tap one. Then tap the check mark.",
+  "words.i2.why": "Membership comes through one side, ties through both.",
+  "words.i3": "What is wrong? Tap one. Then tap the check mark.",
+  "words.i3.why": "Both men have like duties to the child. People know very well who is who.",
+  "words.i4": "What might somebody think whose language has two words? Tap one. Then tap the check mark.",
+  "words.i4.why": "Each language sorts relatives in its own way.",
+  "words.i5": "What does the neighbor overlook? Tap one. Then tap the check mark.",
+  "words.i5.why": "Adopted children are their parents' children, in law and in life.",
+  "words.i6": "What follows for cousins? Tap one. Then tap the check mark.",
+  "words.i6.why": "A last name may follow one line, the relatives do not.",
+  "words.i7": "Is the family patrilineal in all things? Tap one. Then tap the check mark.",
+  "words.i7.why": "Last names and kinship can follow different rules.",
+  "words.i8": "To whom may he leave it? Tap one. Then tap the check mark.",
+  "words.i8.why": "His children are in their mother's clan. His sister's children are in his.",
+  "words.i9": "Who is in her father's clan? Tap one. Then tap the check mark.",
+  "words.i9.why": "Her own son belongs to his father's clan.",
+  "words.i10": "Which word is wrong for sure? Tap one. Then tap the check mark.",
+  "words.i10.why": "Fathers are there, loved and busy. Clan membership only runs through the mother.",
+  "words.i11": "Is this kinship? Tap one. Then tap the check mark.",
+  "words.i11.why": "A promise with duties can make relatives.",
+  "words.i12": "What should the chart show? Tap one. Then tap the check mark.",
+  "words.i12.why": "A person who has died is still a relative. Charts often use a line through the sign.",
+  "words.i13": "What is the trouble? Tap one. Then tap the check mark.",
+  "words.i13.why": "Who cares for a child and what a form expects are two things.",
+  "words.i14": "What does this do besides ruling out some people? Tap one. Then tap the check mark.",
+  "words.i14.why": "Each marriage makes in-laws in another clan.",
+  "words.i15": "What does the case show? Tap one. Then tap the check mark.",
+  "words.i15.why": "Always ask what people say and what they do.",
+  "words.i16": "Which claim does the case break? Tap one. Then tap the check mark.",
+  "words.i16.why": "Property, membership and office can follow different paths.",
+  "words.i17": "Which case breaks this? Tap one. Then tap the check mark.",
+  "words.i17.why": "A clan is about membership, not about one roof.",
+  "words.i18": "Who does not fit this? Tap one. Then tap the check mark.",
+  "words.i18.why": "She is his relative by marriage.",
+  "words.i19": "What do the three have in common? Tap one. Then tap the check mark.",
+  "words.i19.why": "Families have many forms, and none is half a family.",
+  "words.i20": "What are such signs for? Tap one. Then tap the check mark.",
+  "words.i20.why": "Signs are an agreement. A square can stand for somebody whose sign is not known or for whom neither fits.",
+  "words.i21": "Is it right? Tap one. Then tap the check mark.",
+  "words.i21.why": "The rule looks at the parent, not at the child being a boy or a girl.",
+  "words.i22": "For which rule is this false when the parents come from two clans? Tap one. Then tap the check mark.",
+  "words.i22.why": "By the mother's rule the child is in the mother's clan, not in the father's.",
+  "words.i23": "What does this show? Tap one. Then tap the check mark.",
+  "words.i23.why": "For many Akan people in Ghana the mother's brother is such a person.",
+  "words.i24": "Why may the answers differ? Tap one. Then tap the check mark.",
+  "words.i24.why": "A household is who lives together. Kin are more, or others.",
+  "words.i25": "Which reply is best? Tap one. Then tap the check mark.",
+  "words.i25.why": "The words show who has which duties.",
+  "words.i26": "Why do they do it? Tap one. Then tap the check mark.",
+  "words.i26.why": "Only daughters pass on membership there. Adoption makes a full member.",
+  "words.i27": "What speaks against it? Tap one. Then tap the check mark.",
+  "words.i27.why": "All start from birth and marriage, and then sort differently."
+ }
+}

@@ -23,69 +23,86 @@ status: draft
 # Sacred Time and Mythic Temporality: Cyclical Versus Linear
 
 ## Core Idea
-Mircea Eliade distinguished sacred time (the eternal time of myths, outside profane history) from profane time (ordinary historical time). Myths often occur in illo tempore ('in that time'), a non-sequential, cyclical, or eternally present temporality. Different cultures conceive time differently: some emphasize cyclical return, others linear progress toward an end. Ritual often aims to reconnect present time with sacred mythic time.
+You can speak of time as a line, where each thing happens once, or as a circle, where things come round. In many feasts there is a third way: a first event is told or played as if it were now. The scholar Mircea Eliade called this “sacred time”. His idea fits many feasts, but critics have shown that it does not fit all.
 
 ## How It's Best Learned
-Examine how different myths structure time—do they emphasize cyclical recurrence, linear progression, or eternal present? Compare a culture's cosmology to its time-conception and ritual practices.
+Work alone or with any partner.
+
+1. Choose one feast you know from books, the news or your own life.
+2. Draw it on a wheel of the year.
+3. Draw on a line what it tells of.
+4. Look for words such as “today”, “now”, “we” or “as if”.
+5. Ask what Eliade would say, and what would not fit.
+6. Speak of the feast, not of a whole people.
+
+If you are stuck, take a birthday. It has a wheel and a line.
 
 ## Common Misconceptions
-Sacred time is simply 'ancient times.' (Sacred time transcends historical duration; it's a mode of temporality.) All cultures experience time the same way. (Cosmologies produce radically different temporal conceptions.)
+- “Sacred time” does not mean long ago. It means a beginning that is made present.
+- Most people use both pictures: the week turns, and the years are counted.
+- Do all rituals go back to the making of the world? Some recall a date, some heal and some mark a season.
+- Eliade’s idea is no law. It is a theory, with critics.
+- A circle can hold change: in the Hindu row of ages each age differs from the last.
 
 ## Questions
 
 ```yaml
-- question: What does Mircea Eliade mean by 'sacred time' as distinct from profane or historical time?
+- question: "Which sentence shows what Eliade called sacred time?"
   type: multiple-choice
   options:
-  - Sacred time is just another name for 'the past'
-  - Sacred time is the eternal, non-sequential time of myths, often conceived as cyclical or eternally present, contrasting with profane historical time
-  - Sacred time is longer than profane time
-  - Sacred time is only used in religious rituals
-  answer: 1
-  explanation: Sacred time transcends ordinary historical duration. Myths occur in 'illo tempore' ('in that time'), a mode of temporality that is not bound by sequential cause-and-effect or linear progression. Myths can be cyclical (eternally recurring), eternally present, or outside time entirely. This differs fundamentally from profane time, which is linear, progressive, and measured by duration.
+    - "This temple is two thousand years old"
+    - "This feast always falls in April"
+    - "Tonight we are walking out of Egypt"
+    - "This year the meal starts at seven"
+  answer: 2
+  explanation: "The first event is made present and people are in it; old is a date on a line, always in April is a circle."
 
-- question: How do rituals often relate to the distinction between sacred and profane time?
+- question: "What did Eliade’s critic Geoffrey Kirk point out?"
   type: multiple-choice
   options:
-  - Rituals simply mark the passage of profane time
-  - Rituals aim to reconnect present profane time with sacred mythic time, temporarily suspending ordinary temporality
-  - Rituals have no relationship to time
-  - Rituals create a different kind of profane time
+    - "Rituals are never held a second time"
+    - "Many Greek myths are not about beginnings"
+    - "All peoples in fact use the same calendar"
+    - "No myth tells how the world was made"
   answer: 1
-  explanation: Ritual functions to bridge sacred and profane time. When a culture performs a creation myth ritually, the performance temporarily brings sacred time into the present. The eternal mythic time overlaps with the present moment. Ritual thus allows communities to periodically reconnect with sacred time and reestablish cosmic order.
+  explanation: "If many myths tell of other things, the rule “myths are about beginnings” does not hold for all."
 
-- question: All cultures conceive of time in the same way, with linear progression toward a defined future.
+- question: "A people that keeps a weekly day of rest and counts its years uses both a circle and a line."
+  type: true-false
+  answer: true
+  explanation: "The week comes round, the number of the year grows; one people can use both."
+
+- question: "In Hindu texts the four ages are all of the same length."
   type: true-false
   answer: false
-  explanation: Cultures produce radically different temporal conceptions. Some emphasize cyclical return, others linear progress toward an apocalyptic end, still others eternal present or mythic time outside sequential duration. These differences reflect different cosmologies and worldviews.
+  explanation: "The first lasts 1,728,000 years and the last 432,000, as four to one; then the row begins again."
 
-- question: Sacred time is a psychological concept rather than something embedded in a culture's cosmology and ritual practice.
-  type: true-false
-  answer: false
-  explanation: Sacred time is embedded in cosmology, ritual practice, and temple architecture. It shapes how cultures understand causation, history, and renewal. It is not merely psychological but structural to how communities organize meaning.
-
-- question: Explain how the distinction between cyclical and linear time relates to how different cultures understand history, progress, and renewal.
+- question: "Somebody says: “Jews see time as a line, Hindus as a circle.” What is wrong with that? Give one example."
   type: short-answer
-  answer: "Where time is seen as cyclical, as in Hindu cosmology's repeating ages, history repeats rather than progresses, and renewal comes through periodic destruction and re-creation. Where time is seen as linear, as in Abrahamic traditions, history moves once toward an end, so change has a direction and progress toward a final goal is possible."
-  explanation: 'Cultures emphasizing cyclical time (like many Hindu and Indigenous traditions) understand time as eternally recurring: creation and destruction cycle indefinitely; what has been will be again; history does not progress toward an end but repeats. This produces a different ethics: one prepares for recurrence, works within cycles, accepts both destruction and renewal as necessary. Cultures emphasizing linear time (like Abrahamic traditions) understand time as progression toward an endpoint: creation is singular, history moves toward final judgment, progress is possible. This produces different ethics: one works toward a final goal, views change as directional, understands the future as open. Neither is universal; each reflects different cosmological assumptions about the nature of reality and time''s structure.'
+  answer: "It puts a whole people in a box; for example Passover comes round each year like a circle, tells of one event like a line, and makes it present."
+  explanation: "Other examples: the Hindu story of Rama runs from birth to return, on a line, and the plays about him come round each autumn."
 ```
 
 ## Explainer
 
-Sacred time is a fundamental dimension of how cultures understand reality and meaning. Mircea Eliade, a phenomenologist of religion, distinguished sharply between sacred time (the eternal, non-sequential time of myths) and profane time (ordinary historical time). This distinction reveals that cultures do not all experience temporality the same way, and that myths operate in a different mode of time than historical narrative.
+Monday comes back each week, and your tenth birthday does not. So you already use two pictures of time: a circle and a line.
 
-When a myth is said to occur in 'illo tempore' ('in that time'), the reference is not to a specific historical moment but to a mode of temporality that transcends ordinary duration. Mythic time can be cyclical, eternally recurring, eternally present, or outside sequence entirely. In cyclical time, what happened in myth happens again and again: seasons return, empires rise and fall in the same pattern, creation cycles endlessly. In eternal time, the mythic events exist in an eternal present, not located in history but perpetually present. Creation has always already happened and is always happening.
+A historian of religions, Mircea Eliade, saw a third. In many ceremonies, he said, people do not just think of the beginning; they are in it. He called this “sacred time”, and used the Latin words “in illo tempore”, “in that time”. Ordinary time he called “profane”, which here only means not holy.
 
-This contrasts radically with profane or historical time, which is linear, sequential, and measured. Historical time moves from past to present to future; causes precede effects; events are unrepeatable. A historical account asks "what happened?" in a way that locates events in a specific temporal sequence. Mythic time asks "what does this mean?" in a way that transcends temporal location.
+**Worked example: Passover**, the Jewish feast in spring.
 
-Different cosmologies produce different temporal conceptions. Hindu cosmology, with its yugas and cosmic cycles, understands time as cyclical and eternal: there is no single creation moment but endless cycles of creation and destruction spanning ages. This worldview produces attitudes toward history different from linear cosmologies: if time is cyclical, the future will resemble the past; progress is not linear but cyclic; renewal requires descent and destruction.
+1. Circle: it comes each year.
+2. Line: it tells of one event, leaving slavery in Egypt.
+3. Present: the text read at the meal says that in every generation people should see themselves as if they had come out of Egypt.
 
-Abrahamic cosmologies, by contrast, emphasize linear time: creation is singular and unrepeatable; history moves toward a defined goal (the apocalypse, the kingdom of God); progress is directional. This worldview produces different attitudes toward history: the future is genuinely open and different from the past; progress is directional; the present moment is situated in a unique historical sequence leading toward an end.
+So one feast holds all three.
 
-Eliade emphasized that ritual is the mechanism by which cultures reconnect present profane time with sacred mythic time. When a culture performs a creation myth, the performance temporarily suspends profane temporality and brings sacred time into the present. The eternal mythic event overlaps with the present moment. Through ritual, communities periodically reconnect with the sacred, reestablishing cosmic order and ensuring renewal. This is not merely psychological or symbolic; ritual is understood to have real cosmological effects. The performance of myth in ritual re-enacts the mythic event, making it present, renewing its power.
+**A second one.** Hindu texts tell of four ages that grow shorter, from 1,728,000 years to 432,000, and then begin again. That is a circle. But the tale of Rama runs from his birth to his return, like a line. The plays about him are held each autumn, and for many who watch, Rama is there. So it is wrong to say that one people has a circle and another a line.
 
-Different temporal conceptions have real consequences for ethics, history, and religious practice. Cultures emphasizing cyclical renewal often focus on harmony with cycles and acceptance of destruction as necessary for rebirth. Cultures emphasizing linear progress often focus on advancing toward a goal and resisting entropy. A culture's temporal conception shapes how it approaches history, plans for the future, and understands the meaning of change.
+A New Year feast in Babylon is often given as the best example of a world made new. A late text says that the story of creation was read there. Scholars argue about what the feast meant.
 
-Understanding the distinction between sacred and profane time, and recognizing that different cultures conceive time differently, is essential for understanding mythology. Without this distinction, myths can seem confused (why does the myth contradict history?) or primitive (how could an ancient person believe this?). With understanding of sacred time as a distinct mode of temporality, myths reveal their own logic and power.
+**Critics.** Geoffrey Kirk said that many Greek myths and many Native American tales are not about beginnings. Jack Goody doubted that all peoples divide the world into holy and ordinary. Wendy Doniger said that the idea fits many myths and rituals, not all.
+
+What is left? A good question to ask of a feast. Does it come round, does it tell of one event, and does it make that event present?
 
 

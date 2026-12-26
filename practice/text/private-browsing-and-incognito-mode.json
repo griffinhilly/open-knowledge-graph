@@ -1,0 +1,144 @@
+{
+ "title": "Private windows",
+ "intro": "You are learning what a private window forgets and what others can still know.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "thinks-it-hides-all": {
+   "means": "You may believe that a private window hides the visit from everybody. The word “private” promises too much.",
+   "next": "Ask: where is the record, on this device or somewhere else?"
+  },
+  "thinks-it-does-nothing": {
+   "means": "You may believe that nothing is forgotten. You may have heard only of the limits.",
+   "next": "Ask: what would the next person at this device find in the history?"
+  }
+ },
+ "tasks": {
+  "gone-or-still-there": {
+   "title": "Gone or still there?",
+   "about": "This checks that you know who can still see a visit from a private window."
+  },
+  "right-tool-or-not": {
+   "title": "The right tool?",
+   "about": "This checks that you can say whether a private window does the job."
+  },
+  "a-picture-that-explains": {
+   "title": "A picture that explains",
+   "materials": "Paper and a pencil.",
+   "setup": "Explain a private window to {who}.",
+   "say": "Find a comparison from everyday life. First find your own, then compare with this one:\n{pic}.\nSay where your comparison is right.\nThen say where it limps, since every comparison does.\nEnd with one sentence that begins “It forgets” and goes on with “but”.\nWrite that sentence for the start page of a library computer, in 15 words or fewer.",
+   "watch": [
+    {
+     "see": "If you said “It hides you.”",
+     "means": "That is the most common mistake.",
+     "next": "Ask: hides what, and from whom?"
+    },
+    {
+     "see": "If you said “Then it is useless.”",
+     "means": "That is the other extreme.",
+     "next": "Name two people whom it does help."
+    },
+    {
+     "see": "If you cannot find where the comparison limps.",
+     "means": "That is hard, and worth it.",
+     "next": "Ask: who else sees something in the real case but not in your comparison?"
+    }
+   ]
+  },
+  "leave-it-as-you-found-it": {
+   "title": "Leave no trace behind",
+   "materials": "Paper and a pencil.",
+   "setup": "You may use {place}.\nKeep in mind: {x}.\nYou only want to look something up and print it.",
+   "say": "Write a list of five short lines: what you do before, during and after.\nThen compare with this good list.\n1. Open a private window.\n2. Save nothing in the browser.\n3. Sign out.\n4. Delete the download and empty the trash.\n5. Close all private windows.\nMark which line helps against the next user, and which against somebody who runs the device.\nWhich things would you not do there at all? Passwords for mail or money are better on your own device.\nGive the list to a partner, or try it dry with a sheet of paper as the screen.",
+   "watch": [
+    {
+     "see": "If you forget the download.",
+     "means": "It is outside the window.",
+     "next": "Ask: where did the file go?"
+    },
+    {
+     "see": "If you only close the tab.",
+     "means": "Other private windows may keep the sign-in alive.",
+     "next": "Close all private windows."
+    },
+    {
+     "see": "If you trust the private window with a bank password.",
+     "means": "A program on the device could still note it.",
+     "next": "Say: not on a device that is not mine."
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts."
+  }
+ },
+ "lines": {
+  "gone": "You used a private window, then closed all private windows. What about this? Tap one. Then tap the check mark.",
+  "gone.g": "The browser does not keep it after the last private window is closed.",
+  "gone.s": "It was saved on purpose, or it lies with somebody else.",
+  "gone.w1": "A private window writes nothing into it.",
+  "gone.w2": "They are thrown away at the end.",
+  "gone.w3": "Without the cookie the page asks for a password again.",
+  "gone.w4": "The browser does not keep it.",
+  "gone.w5": "The bar suggests from the history, and it is not there.",
+  "gone.w6": "The cookie is gone.",
+  "gone.w7": "The cookie is gone.",
+  "gone.w8": "They go with the window.",
+  "gone.w9": "Private tabs cannot be brought back later.",
+  "gone.w10": "Next time it finds no cookie.",
+  "gone.w11": "It was never written there.",
+  "gone.w12": "She must sign in herself.",
+  "gone.w13": "No line, so no time.",
+  "gone.w14": "They were not written down here.",
+  "gone.w15": "It ends when the last private window is closed.",
+  "gone.w16": "The paper lies in the printer or in your hand.",
+  "gone.w17": "The browser keeps it, as you asked.",
+  "gone.w18": "The site is not on your device.",
+  "gone.w19": "They see which sites are visited.",
+  "gone.w20": "The traffic goes through its lines.",
+  "gone.w21": "It lies with the person who got it.",
+  "gone.w22": "It stands on the site.",
+  "gone.w23": "The account writes them down, not the browser.",
+  "gone.w24": "The window does not clean the device.",
+  "gone.w25": "It is on another device.",
+  "gone.w26": "It sits beside the browser, not in it.",
+  "gone.w27": "The shop has it.",
+  "gone.w28": "It is a picture file like any other.",
+  "gone.w29": "The sender has your address.",
+  "gone.w30": "It lies on the site.",
+  "gone.w31": "The cheat has it; change it on the real site.",
+  "fit": "Somebody opens a private window for this. Does it do the job? Tap one. Then tap the check mark.",
+  "fit.y": "The wish is about traces on this device or about old cookies.",
+  "fit.n": "The wish is about people and machines outside this device, or about safety.",
+  "fit.w1": "History on this device is just what it leaves out.",
+  "fit.w2": "It forgets when the last private window closes; still sign out first.",
+  "fit.w3": "The site finds no old cookies.",
+  "fit.w4": "The private window has its own cookies.",
+  "fit.w5": "A clean start is one of its uses.",
+  "fit.w6": "Nothing is written into it.",
+  "fit.w7": "The bar learns nothing from it.",
+  "fit.w8": "Your own sign-in is not touched.",
+  "fit.w9": "The entries are not kept.",
+  "fit.w10": "No line in the history.",
+  "fit.w11": "It starts without them.",
+  "fit.w12": "There he is not signed in.",
+  "fit.w13": "The network carries the visit and sees it.",
+  "fit.w14": "The window does not check files.",
+  "fit.w15": "It still gets the number of the connection.",
+  "fit.w16": "A cheat works in any window.",
+  "fit.w17": "The account name stands on the posts.",
+  "fit.w18": "The account can keep it.",
+  "fit.w19": "It has arrived.",
+  "fit.w20": "The window judges nobody.",
+  "fit.w21": "Get help from somebody who knows the device.",
+  "fit.w22": "The traffic goes through its lines.",
+  "fit.w23": "The shop has the order; write to the shop.",
+  "fit.w24": "It only leaves out what you do now; delete the old list in the settings.",
+  "fit.w25": "The address bar gets no line from this window.",
+  "fit.w26": "The old cookie is not used there.",
+  "fit.w27": "The private window has its own sign-ins.",
+  "fit.w28": "The program sits outside the browser; a safer device helps.",
+  "fit.w29": "The shop needs the order and keeps it.",
+  "fit.w30": "The window has no such task; advertising can still appear."
+ }
+}

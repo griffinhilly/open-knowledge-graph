@@ -1,0 +1,155 @@
+{
+ "title": "Bookmarks and favorites",
+ "intro": "You are learning which pages to save, how to name them and how to keep the list useful. That saves you searching later.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "saves-to-be-safe": {
+   "means": "You would save a page that nobody opens again. You may fear to lose it.",
+   "next": "Ask: on which day will you open it?"
+  },
+  "searches-each-time": {
+   "means": "You would not save a page that is needed again and again. Searching feels quick until you add it up.",
+   "next": "Ask: how often this month?"
+  },
+  "takes-it-for-a-copy": {
+   "means": "You may believe that a bookmark does more than hold an address. The word “save” suggests a copy.",
+   "next": "Say: it is a note with the address, not the house."
+  },
+  "thinks-too-little-of-it": {
+   "means": "You doubted something that is so. You may never have tried it.",
+   "next": "Look into the bookmark list of your browser."
+  }
+ },
+ "tasks": {
+  "worth-a-bookmark": {
+   "title": "Worth a bookmark?",
+   "about": "This checks that you can choose what is worth saving, for a reason."
+  },
+  "true-of-bookmarks": {
+   "title": "True of bookmarks?",
+   "about": "This checks that you know what a bookmark is and what it is not."
+  },
+  "names-and-folders": {
+   "title": "Names and folders",
+   "materials": "Eight slips of paper and a pencil.",
+   "setup": "Copy these eight bookmark names onto slips, one each:\n{list}\nThe reader: {who}.",
+   "say": "For each slip, invent what page it could be.\nGive it a name that says what one finds there, in five words or fewer.\nSort the slips into three or four folders by use.\nPut the ones used weekly on the bar at the top, five or six at most.\nWhat goes to the trash?\nTest it: the reader, or you with a clock, finds four things. Where was the wrong turn? Mend that name.",
+   "watch": [
+    {
+     "see": "If you made a folder for each slip.",
+     "means": "Then the folders themselves must be searched.",
+     "next": "Join two that are used for the same thing."
+    },
+    {
+     "see": "If your names are the names of sites.",
+     "means": "That works if the reader knows the site.",
+     "next": "Add what one does there."
+    },
+    {
+     "see": "If a folder called “Other” keeps growing.",
+     "means": "That happens to everybody.",
+     "next": "Take three things out of it and ask where one would look."
+    }
+   ],
+   "safety": "Made-up pages.",
+   "values": {
+    "you, in half a year": "yourself, half a year from now"
+   }
+  },
+  "a-list-that-helps-others": {
+   "title": "A list for somebody",
+   "materials": "Paper and a pencil.",
+   "setup": "On paper, make a list of five bookmarks for {for}.\nThink of this: {t}.",
+   "say": "For each, write the name you give it and one line on why it is in. Add how often it is needed.\nPut them in the order of use.\nWhich one could be out of date in a year? How would the reader notice?\nWhy is a saved sign-in page safer than a link in a message? Answer it, then check:\nit was made on the right page, and nobody sent it.\nHand the list to a partner, or read it aloud as the reader.",
+   "watch": [
+    {
+     "see": "If you have ten bookmarks instead of five.",
+     "means": "Choosing is the real work here.",
+     "next": "Ask: which one would nobody miss?"
+    },
+    {
+     "see": "If no reason stands beside them.",
+     "means": "A bare list tells little.",
+     "next": "Add who made the page and when."
+    },
+    {
+     "see": "If you save the sign-in page from a message.",
+     "means": "Then the bookmark guards nothing.",
+     "next": "Go there from the letter or the card, then save it."
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts."
+  }
+ },
+ "lines": {
+  "worth": "Is this page worth a bookmark? Tap one. Then tap the check mark.",
+  "worth.y": "It will be opened again and is slow or risky to search for.",
+  "worth.n": "It is done, out of date soon, or found again at once.",
+  "worth.w1": "From your own bookmark you never land on a false copy.",
+  "worth.w2": "It is a regular visit.",
+  "worth.w3": "It is a regular visit with a long address.",
+  "worth.w4": "You come back often.",
+  "worth.w5": "They are slow to find.",
+  "worth.w6": "It is needed later, and hard to find again.",
+  "worth.w7": "You must find the very same pages.",
+  "worth.w8": "An hour is too long for a second time.",
+  "worth.w9": "It is rare, but long to find when needed.",
+  "worth.w10": "They are needed again, with a long address.",
+  "worth.w11": "You will be back eleven times.",
+  "worth.w12": "It has the same address each week.",
+  "worth.w13": "Without the address it is lost.",
+  "worth.w14": "You will check them more than once.",
+  "worth.w15": "It is a daily visit.",
+  "worth.w16": "Tomorrow it is old.",
+  "worth.w17": "A search finds it in a second.",
+  "worth.w18": "Once is enough for most jokes.",
+  "worth.w19": "You know them.",
+  "worth.w20": "Nothing calls you back.",
+  "worth.w21": "The list changes; save the good page instead.",
+  "worth.w22": "The page is done; the shop sends a mail.",
+  "worth.w23": "It is gone tomorrow.",
+  "worth.w24": "It is read.",
+  "worth.w25": "One is enough.",
+  "worth.w26": "Typing is just as quick.",
+  "worth.w27": "Nobody asked for it.",
+  "worth.w28": "It is done.",
+  "worth.w29": "A search finds it in a second.",
+  "worth.w30": "Never save it; close it and go there your own way.",
+  "bm": "Is this right or wrong about bookmarks? Tap one. Then tap the check mark.",
+  "bm.y": "A bookmark is an address with a name, kept in the browser.",
+  "bm.n": "A bookmark holds only an address and a name.",
+  "bm.w1": "The name is yours to choose.",
+  "bm.w2": "The address stays, the page may go.",
+  "bm.w3": "The address was saved, not the look.",
+  "bm.w4": "Each is one line of text.",
+  "bm.w5": "It is only an address.",
+  "bm.w6": "The browsers must share it through an account.",
+  "bm.w7": "The list travels as a file.",
+  "bm.w8": "Only your note is gone.",
+  "bm.w9": "They belong to the browser, not to one person.",
+  "bm.w10": "They are stored apart.",
+  "bm.w11": "The browser keeps bookmarks, as you asked.",
+  "bm.w12": "Some browsers use that word.",
+  "bm.w13": "Only the address is kept; for a copy, print it or save it as a file.",
+  "bm.w14": "The page must be fetched.",
+  "bm.w15": "The note stays in your browser.",
+  "bm.w16": "They stay until you delete them.",
+  "bm.w17": "Sync must be on, and you must be signed in.",
+  "bm.w18": "They are tiny; the cost is your searching.",
+  "bm.w19": "You see the page as it is now.",
+  "bm.w20": "It proves only that you saved it.",
+  "bm.w21": "Any page with an address of its own can be saved.",
+  "bm.w22": "Only your note has the new name.",
+  "bm.w23": "Only its place in your list changes.",
+  "bm.w24": "These are two stores.",
+  "bm.w25": "Folders can hold folders.",
+  "bm.w26": "Each page with its own address can be saved.",
+  "bm.w27": "The address decides, not the name.",
+  "bm.w28": "It only opens the address; the sign-in is another matter.",
+  "bm.w29": "An address opens no account.",
+  "bm.w30": "It keeps the old address, unless the site sends you on."
+ }
+}

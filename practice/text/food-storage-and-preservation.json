@@ -1,0 +1,143 @@
+{
+ "title": "Storing and keeping food",
+ "intro": "You are learning what keeps germs from growing in food, and how long food can safely be kept.",
+ "errors": {
+  "goes-by-the-pack": {
+   "means": "You may think that a lid alone keeps food.",
+   "next": "Ask what a germ would lack in there: warmth, water, air, or a place without acid."
+  },
+  "mixes-two-ways": {
+   "means": "You may know the food, but not what keeps it.",
+   "next": "Ask yourself: is it sour, or is there hardly any water?"
+  },
+  "trusts-the-refrigerator": {
+   "means": "You may think that cold kills germs.",
+   "next": "Tell yourself: cold slows them, it does not kill them; count the days."
+  },
+  "counts-days-only": {
+   "means": "You may start the clock in the refrigerator.",
+   "next": "Ask yourself: when did it come off the heat, or out of the cold?"
+  },
+  "misses-the-sealed-jar": {
+   "means": "You may think no air means no germs.",
+   "next": "Tell yourself: the botulism germ grows where there is no air."
+  },
+  "sees-danger-everywhere": {
+   "means": "You may count one long time and miss that it was cold.",
+   "next": "Write the hours out of the cold on one line and the days in the cold on another."
+  }
+ },
+ "tasks": {
+  "what-keeps-it": {
+   "title": "What keeps it?",
+   "about": "This checks that you can name what, above all, keeps a food from spoiling."
+  },
+  "is-the-plan-sound": {
+   "title": "Is the plan sound?",
+   "about": "This checks that you can judge a storage plan by hours, days and seals."
+  },
+  "run-the-refrigerator": {
+   "title": "Run the refrigerator",
+   "materials": "Paper, a pencil and small slips",
+   "setup": "Today is Wednesday morning. This is in the refrigerator:\n{list}",
+   "say": "Put the foods in the order in which they should be eaten. Write a label for two of them: what it is, the day it was cooked, the last day. What could be frozen today? Why does the older thing go in front? Here is one good answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you counted from the day of cooking:",
+     "means": "The clock starts there, not today.",
+     "next": "Write the cooking day on every label."
+    },
+    {
+     "see": "If you went by the printed date alone:",
+     "means": "The date counts for a closed pack.",
+     "next": "Once a pack is open, count the days since then."
+    },
+    {
+     "see": "If you put everything into the freezer:",
+     "means": "That works for stew and soup, less well for boiled eggs or melon.",
+     "next": "Pick the two that freeze best."
+    },
+    {
+     "see": "If two foods share one last day:",
+     "means": "There may be more than one good order.",
+     "next": "Say which one spoils first, and why."
+    }
+   ],
+   "safety": "Slips of paper only. A real label goes on with whoever cooks. Food that is too old is thrown out without tasting.",
+   "values": {
+    "chicken stew, cooked Monday; boiled eggs, cooked Sunday; cut melon, cut Tuesday; two cartons of yogurt, dated the 9th and the 20th": "Chicken stew, cooked Monday.\nBoiled eggs, cooked Sunday.\nCut melon, cut Tuesday.\nTwo cartons of yogurt, dated the 9th and the 20th.",
+    "stew by Friday at the latest, eggs by the next Sunday, melon soon, yogurt of the 9th before the 20th": "Stew by Friday at the latest, eggs by the next Sunday, melon soon, yogurt of the 9th before the 20th.",
+    "cooked rice, cooked Tuesday evening; bean soup, cooked Sunday; an open can of corn from Monday; two bags of carrots, one a week older": "Cooked rice, cooked Tuesday evening.\nBean soup, cooked Sunday.\nAn open can of corn from Monday.\nTwo bags of carrots, one a week older.",
+    "rice on Wednesday, soup by Thursday, corn into a box and gone by Friday, older carrots first": "Rice on Wednesday, soup by Thursday, corn into a box and gone by Friday, older carrots first.",
+    "roast vegetables, cooked Sunday; tuna salad, made Monday; hard cheese, opened last week; a home-made garlic oil, made Friday": "Roast vegetables, cooked Sunday.\nTuna salad, made Monday.\nHard cheese, opened last week.\nA home-made garlic oil, made Friday.",
+    "the garlic oil goes out now, since its fourth day was Tuesday; vegetables by Thursday, tuna salad by Friday, cheese has time": "The garlic oil goes out now, since its fourth day was Tuesday.\nVegetables by Thursday, tuna salad by Friday, cheese has time.",
+    "lentil curry, cooked Monday; a pan of baked pasta, cooked Tuesday; milk dated Friday; milk dated the next Tuesday": "Lentil curry, cooked Monday.\nA pan of baked pasta, cooked Tuesday.\nMilk dated Friday.\nMilk dated the next Tuesday.",
+    "curry by Friday, pasta by Saturday, Friday’s milk before the other": "Curry by Friday, pasta by Saturday, Friday’s milk before the other."
+   }
+  },
+  "answer-the-saying": {
+   "title": "Answer the saying",
+   "materials": "Paper, or a partner who plays the other side",
+   "setup": "Somebody says:\n“{claim}”",
+   "say": "What is right in it? What goes wrong if you act on it? Write an answer of three sentences, with a reason and a number or an example. Then compare with this:\n{ans}\nWhich page could you show this person?",
+   "watch": [
+    {
+     "see": "If you only said that it is wrong:",
+     "means": "A person needs the reason.",
+     "next": "Say what the germs do in that time."
+    },
+    {
+     "see": "If you found the true part first:",
+     "means": "That makes people listen.",
+     "next": "Then name the point where it fails."
+    },
+    {
+     "see": "If your example fits another food:",
+     "means": "Rules differ for dry, sour and moist food.",
+     "next": "Say which food the saying has in mind."
+    },
+    {
+     "see": "If you wrote about a taste test:",
+     "means": "Nobody tastes old food to find out.",
+     "next": "Name a clock, a label or a thermometer."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "the counter is where germs grow; the FDA says hot food does not harm the refrigerator; flat boxes cool fast": "The counter is where germs grow.\nThe FDA says hot food does not harm the refrigerator.\nFlat boxes cool fast.",
+    "in the US that date is about taste; dry pasta may be fine after it; stew can be unsafe long before any date": "In the US that date is about taste.\nDry pasta may be fine after it.\nStew can be unsafe long before any date.",
+    "the germ that makes botulism poison grows without air; that is why food with little acid needs a pressure canner": "The germ that makes botulism poison grows without air.\nThat is why food with little acid needs a pressure canner.",
+    "freezing stops them; when the food thaws they grow again, so it thaws in the refrigerator": "Freezing stops them.\nWhen the food thaws they grow again, so it thaws in the refrigerator."
+   }
+  }
+ },
+ "lines": {
+  "way": "What, above all, keeps the germs from growing in this food? Tap one. Then tap the check mark.",
+  "plan": "What do you say to this plan? Tap one. Then tap the check mark.",
+  "way.c": "Cold slows germs, and freezing stops them. Warm it up and they go on.",
+  "way.d": "Germs need water. Drying takes it out, and much salt or sugar holds it fast.",
+  "way.a": "Most germs that make people ill do not grow in something this sour.",
+  "way.h": "Heat killed the germs, and the seal keeps new ones out. Once open, it needs the cold.",
+  "way.w1": "A cooked stew has water and little acid. Only the freezer holds it for a month.",
+  "way.w2": "Fresh pasta is still moist, so it needs the cold. Dried pasta does not.",
+  "way.w3": "Honey has a little water, but the sugar holds it so fast that germs cannot use it.",
+  "way.w4": "Harmless bacteria made the acid here, and that acid holds the others back.",
+  "way.w5": "It sours as it ferments, and the acid does most of the work. Salt and cold help.",
+  "way.w6": "This milk was heated very hot and then sealed. Ordinary milk needs the cold.",
+  "plan.k": "The hours out of the cold are few, and the days in the cold are within the limit.",
+  "plan.w": "More than 2 hours out of the cold, or 1 hour above 90°F (32°C). Cooking it again does not mend that.",
+  "plan.d": "Leftovers keep 3 to 4 days in the refrigerator. Cold slows germs and does not stop them.",
+  "plan.b": "The seal or the method failed. Throw it out, and never taste to find out.",
+  "plan.w1": "Boiled eggs keep one week in the refrigerator.",
+  "plan.w2": "Frozen at 0°F (-18°C), food stays safe. With time only taste and texture suffer.",
+  "plan.w3": "Hot food may go into the refrigerator. Shallow boxes cool fast.",
+  "plan.w4": "On dry pasta this date is about taste, not safety.",
+  "plan.w5": "Above 90°F (32°C) the limit is one hour, and this was half an hour.",
+  "plan.w6": "The outside is warm for hours while the middle is still ice. It thaws in the refrigerator.",
+  "plan.w7": "Boiled eggs keep one week.",
+  "plan.w8": "Oil keeps the air out, and garlic has little acid. Home-made garlic oil belongs in the refrigerator for 4 days at most.",
+  "plan.w9": "Boiling water is not hot enough. Food with little acid needs a pressure canner.",
+  "plan.w10": "The CDC says not to use electric multi-cookers for canning, with or without that button.",
+  "plan.w11": "The poison may have no smell. Corn has little acid and needs a pressure canner."
+ }
+}

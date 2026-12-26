@@ -22,44 +22,68 @@ status: validated
 # Water: The Universal Solvent
 
 ## Core Idea
-Water is sometimes called the "universal solvent" because it dissolves more substances than any other common liquid. This ability comes from water's molecular structure — the oxygen end of a water molecule has a slight negative charge and the hydrogen end has a slight positive charge, making water a polar molecule. This polarity allows water to attract and pull apart many ionic compounds and other polar substances. Water cannot dissolve everything, though — nonpolar substances like oil do not mix well with water.
+A water molecule has two slightly different ends: the oxygen end is a little minus, and the hydrogen ends are a little plus. With them it can pull on charged particles and draw them out of a crystal, as with salt. Water dissolves very many substances, but not oil, wax, sand or glass. So the name “universal solvent” is an exaggeration.
 
 ## How It's Best Learned
-Dissolve different substances in water (salt, sugar, baking soda, cooking oil, sand) and observe which dissolve easily and which do not. Then connect the results to the idea of polar and nonpolar molecules — "like dissolves like."
+Do these steps alone or with a partner.
+
+1. Draw a water molecule: bent, the O a little minus and both H a little plus.
+2. Lay out paper slips as salt ions, like a chessboard, and let water take them out. Which end goes where?
+3. Stir a little sugar into cold water and a little into cooking oil. Explain the difference with your drawing.
+4. Make three columns: goes in as ions, goes in as whole molecules, stays out.
+5. If you are stuck, ask whether the stuff has charged places that water can hold.
+
+Use plastic cups and cold water, and no cleaners. Taste nothing in a test. Wipe up oil at once.
 
 ## Common Misconceptions
-- Water is not truly "universal" — it cannot dissolve everything. Nonpolar substances like fats and oils do not dissolve in water.
-- Dissolving is not the same as melting — when salt dissolves in water, the salt particles separate and spread out among water molecules, but nothing is being heated to a liquid state.
-- Clear solutions are not the same as pure water — a solution of salt in water looks clear but contains dissolved particles.
-- Water dissolves ionic compounds by pulling ions apart, not by breaking the chemical bonds within the ions themselves.
+- “‘Universal’ means that water dissolves everything.” No cup could hold such a liquid.
+- “Dissolving is melting.” Melting needs warmth, and dissolving needs a second substance.
+- It is easy to believe that clear means pure. Salt water is clear too.
+- “Everything made of ions dissolves.” Chalk and silver chloride hardly do.
+- “Oil and water push each other off.” Water just holds on to water more strongly.
+- “A molecule breaks when it dissolves.” Sugar molecules stay whole.
 
 ## Questions
 
 ```yaml
-- question: "Why does water dissolve table salt so effectively?"
+- question: "A chloride ion, Cl⁻, comes off a salt crystal. How do the water molecules around it stand?"
   type: multiple-choice
-  options: ["Water is hot enough to melt the salt", "Water's polar molecules attract the positive and negative ions in salt", "Water chemically reacts with salt to destroy it", "Water physically crushes the salt crystals"]
+  options: ["With the oxygen end toward it", "With the hydrogen ends toward it", "Every which way, since water is neutral", "They do not touch it, since it is a salt"]
   answer: 1
-  explanation: "Water molecules are polar — they have a partially negative oxygen side and a partially positive hydrogen side. These partial charges attract the Na+ and Cl- ions in salt, pulling them away from the crystal lattice and surrounding them, which is the process of dissolving."
+  explanation: "The hydrogen ends are slightly plus and Cl⁻ is minus, and unlike charges pull. As a whole water is neutral, but its ends are not."
 
-- question: "Water dissolves all substances because it is the universal solvent."
+- question: "Every solid that is made of ions dissolves well in water."
   type: true-false
   answer: false
-  explanation: "The term 'universal solvent' is an exaggeration. Water dissolves many substances, especially ionic and polar ones, but it does not dissolve nonpolar substances like cooking oil or wax. The rule 'like dissolves like' means polar solvents dissolve polar solutes, and nonpolar solvents dissolve nonpolar solutes."
+  explanation: "Table salt does. Chalk and silver chloride hardly do, since their ions hold each other too tightly."
 
-- question: "Explain the phrase 'like dissolves like' in terms of water and oil."
+- question: "What does “like dissolves like” mean for water and oil?"
   type: short-answer
-  answer: "Water is polar and oil is nonpolar, so they do not dissolve in each other because polar and nonpolar substances are not attracted to each other strongly enough."
-  explanation: "Polar molecules have uneven charge distributions that attract other polar molecules. Nonpolar molecules have even charge distributions and attract each other through weaker forces. Water (polar) strongly attracts other polar or ionic substances but cannot attract nonpolar oil molecules strongly enough to pull them into solution, so oil and water separate."
+  answer: "Water molecules have charged ends and oil has none, so water holds on to water and leaves the oil out"
+  explanation: "Water takes in things with charges or charged places. Oil has long chains without them, so it stays apart."
 ```
 
 ## Explainer
-You already know how dissolving works — a solute breaks apart and spreads evenly throughout a solvent to form a solution. Now it is time to understand why **water** is so extraordinarily good at dissolving things that it has earned the nickname "the universal solvent."
+Salt vanishes in a glass of water, but oil does not. What does water do?
 
-The secret lies in water's molecular structure. A water molecule (H2O) has one oxygen atom bonded to two hydrogen atoms, but the molecule is not shaped in a straight line — it is bent. Because oxygen attracts electrons more strongly than hydrogen does, the shared electrons in the bonds spend more time near the oxygen. This gives the oxygen end of the molecule a slight **negative charge** and each hydrogen end a slight **positive charge**. A molecule with uneven charge distribution like this is called a **polar molecule**.
+A water **molecule** is bent, like a wide V. Its oxygen pulls the shared electrons more. So the oxygen end is a little minus and the hydrogen ends are a little plus. Such a molecule is called **polar**.
 
-This polarity is what makes water such a powerful solvent. When you drop a crystal of table salt (NaCl) into water, the polar water molecules surround the crystal. The slightly negative oxygen ends of water molecules are attracted to the positive sodium ions (Na+), and the slightly positive hydrogen ends are attracted to the negative chloride ions (Cl-). Water molecules tug on these ions, pulling them away from the crystal lattice one by one and surrounding each ion in a shell of water molecules. This process — called **hydration** — continues until the entire crystal has dissolved and the ions are dispersed throughout the water.
+**Worked example: a grain of salt.**
 
-Water dissolves many other polar and ionic substances by the same principle: its polar molecules attract charged or partially charged particles in the solute. Sugar dissolves readily in water because sugar molecules have many polar regions that interact with water molecules. Acids, bases, and many biological molecules dissolve in water for similar reasons. This is why water is the basis of almost all biological chemistry — your blood, your cells, and every organism on Earth runs on aqueous (water-based) solutions.
+1. It is a stack of **ions**, particles with a charge: Na⁺ and Cl⁻.
+2. Water molecules bump into a corner. Their oxygen ends pull at Na⁺ and their hydrogen ends at Cl⁻.
+3. An ion comes loose and is surrounded.
+4. The next corner is now free.
+5. At the end all ions float singly and the water is clear. When it dries up, the salt is back.
 
-However, the nickname "universal solvent" is not entirely accurate. Water is excellent at dissolving **ionic** and **polar** substances, but it struggles with **nonpolar** substances — those whose molecules have evenly distributed charges. Cooking oil, wax, and grease are nonpolar. When you pour oil into water, the oil sits on top in a separate layer because water molecules are far more attracted to each other than to the nonpolar oil molecules. This is the basis of the principle **"like dissolves like"**: polar solvents dissolve polar solutes, and nonpolar solvents dissolve nonpolar solutes. Understanding this principle helps you predict what will dissolve in what — and why your greasy hands need soap (which has both polar and nonpolar parts) rather than just water.
+Sugar is different. Its whole molecules have charged places, and water leads them off. Nothing in them breaks.
+
+Oil has long chains without such places. The water molecules hold on to one another, and the oil stays out. It lies on top because it is less dense, which is another matter.
+
+“Like dissolves like” is a rule of thumb. It has exceptions, such as chalk.
+
+Soap has one end for water and one end for grease.
+
+This matters because blood, plant sap and the sea carry what is dissolved in them.
+
+Water is nicknamed the **universal solvent**, a liquid that dissolves. No cup could hold a liquid that really dissolved everything.

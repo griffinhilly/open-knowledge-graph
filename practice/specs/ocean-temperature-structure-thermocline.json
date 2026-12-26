@@ -1,0 +1,818 @@
+{
+ "topic": "ocean-temperature-structure-thermocline",
+ "learner": "self",
+ "understand": {
+  "three": "three layers: the mixed layer stirred by wind, the thermocline where it quickly gets colder, the cold deep ocean",
+  "why": "the sun warms only the top; the deep water sank long ago in cold polar seas",
+  "lid": "warm water is less dense and lies on top; so the thermocline hinders mixing",
+  "where": "strong and lasting in the tropics, coming in summer and going in winter in the middle latitudes, weak or absent near the poles",
+  "life": "nutrients stay below it and light above it: so few algae grow over a strong thermocline",
+  "read": "in a profile depth is drawn downward and temperature across"
+ },
+ "can": {
+  "profile": {
+   "claim": "produce",
+   "does": "reads layers, drops and places from a temperature profile"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests a claim about ocean temperature with places and seasons"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a profile and marks its three layers"
+  },
+  "year": {
+   "claim": "transfer",
+   "does": "predicts the thermocline and the algae through the seasons"
+  }
+ },
+ "errors": {
+  "takes-the-mixed-layer": {
+   "looks": "takes the layer that is warm and even",
+   "suggests": "may think thermocline means the warm part",
+   "next": "where does it change most?"
+  },
+  "takes-the-deep-layer": {
+   "looks": "takes the lowest part",
+   "suggests": "it is the longest piece",
+   "next": "how many degrees for each 100 m?"
+  },
+  "takes-the-end-of-the-thermocline": {
+   "looks": "reads the lower end",
+   "suggests": "one row too far",
+   "next": "down to where is it the same as on top?"
+  },
+  "takes-the-thermocline-itself": {
+   "looks": "gives the thickness of the thermocline",
+   "suggests": "the next layer down",
+   "next": "begin at the surface"
+  },
+  "gives-the-whole-drop": {
+   "looks": "gives the whole drop",
+   "suggests": "may have stopped early",
+   "next": "over how many hundreds of meters?"
+  },
+  "one-off": {
+   "looks": "is one or two off",
+   "suggests": "a slip",
+   "next": "check by multiplying"
+  },
+  "gives-the-hundreds": {
+   "looks": "uses the number of 100 m steps as degrees",
+   "suggests": "mixed up the number of 100 m steps with the degrees for each step",
+   "next": "what does each step cost?"
+  },
+  "mixes-up-the-places": {
+   "looks": "takes another sea",
+   "suggests": "several look alike on top",
+   "next": "compare top and bottom first"
+  },
+  "counts-from-the-surface": {
+   "looks": "counts one step too many",
+   "suggests": "may have begun at the surface",
+   "next": "the drop begins at 100 m"
+  },
+  "calls-it-always-true": {
+   "looks": "calls a claim always true when a case breaks it",
+   "suggests": "may have tried one fitting example only",
+   "next": "look for a case that breaks it"
+  },
+  "sees-only-some-cases": {
+   "looks": "says some cases only, though it holds always or never",
+   "suggests": "may not trust the rule, or thinks of another meaning of a word",
+   "next": "say the rule, then try the oddest case you can think of"
+  },
+  "rejects-a-true-claim": {
+   "looks": "calls a claim never true though a case fits",
+   "suggests": "may have tried one breaking example only",
+   "next": "look for one case where it does hold"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-profile",
+   "can": "profile",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "profile",
+    "items": [
+     {
+      "id": "i1",
+      "a": "100 and 400 m",
+      "no": {
+       "400 and 1,000 m": "takes-the-deep-layer",
+       "0 and 100 m": "takes-the-mixed-layer"
+      },
+      "show": "0 m: 28 °C; 100 m: 28 °C; 400 m: 7 °C; 1,000 m: 2 °C."
+     },
+     {
+      "id": "i2",
+      "a": "60 and 260 m",
+      "no": {
+       "260 and 1,000 m": "takes-the-deep-layer",
+       "0 and 60 m": "takes-the-mixed-layer"
+      },
+      "show": "0 m: 29 °C; 60 m: 29 °C; 260 m: 7 °C; 1,000 m: 4 °C."
+     },
+     {
+      "id": "i3",
+      "a": "100 and 300 m",
+      "no": {
+       "300 and 1,000 m": "takes-the-deep-layer",
+       "0 and 100 m": "takes-the-mixed-layer"
+      },
+      "show": "0 m: 24 °C; 100 m: 24 °C; 300 m: 9 °C; 1,000 m: 2 °C."
+     },
+     {
+      "id": "i4",
+      "a": "40 and 190 m",
+      "no": {
+       "0 and 40 m": "takes-the-mixed-layer",
+       "190 and 1,000 m": "takes-the-deep-layer"
+      },
+      "show": "0 m: 26 °C; 40 m: 26 °C; 190 m: 6 °C; 1,000 m: 3 °C."
+     },
+     {
+      "id": "i5",
+      "a": "80 m",
+      "no": {
+       "200 m": "takes-the-thermocline-itself",
+       "280 m": "takes-the-end-of-the-thermocline"
+      },
+      "show": "0 m: 21 °C; 80 m: 21 °C; 280 m: 7 °C; 1,000 m: 2 °C."
+     },
+     {
+      "id": "i6",
+      "a": "60 m",
+      "no": {
+       "1,000 m": "takes-the-deep-layer",
+       "300 m": "takes-the-thermocline-itself"
+      },
+      "show": "0 m: 22 °C; 60 m: 22 °C; 360 m: 5 °C; 1,000 m: 2 °C."
+     },
+     {
+      "id": "i7",
+      "a": "80 m",
+      "no": {
+       "150 m": "takes-the-thermocline-itself",
+       "230 m": "takes-the-end-of-the-thermocline"
+      },
+      "show": "0 m: 24 °C; 80 m: 24 °C; 230 m: 6 °C; 1,000 m: 2 °C."
+     },
+     {
+      "id": "i8",
+      "a": "120 m",
+      "no": {
+       "270 m": "takes-the-end-of-the-thermocline",
+       "1,000 m": "takes-the-deep-layer"
+      },
+      "show": "0 m: 21 °C; 120 m: 21 °C; 270 m: 8 °C; 1,000 m: 4 °C."
+     },
+     {
+      "id": "i9",
+      "a": "4 degrees",
+      "no": {
+       "1 degree": "gives-the-hundreds",
+       "5 degrees": "one-off"
+      },
+      "show": "At 80 m: 9 °C. At 180 m: 5 °C."
+     },
+     {
+      "id": "i10",
+      "a": "6 degrees",
+      "no": {
+       "1 degree": "gives-the-hundreds",
+       "7 degrees": "one-off"
+      },
+      "show": "At 50 m: 24 °C. At 150 m: 18 °C."
+     },
+     {
+      "id": "i11",
+      "a": "2 degrees",
+      "no": {
+       "3 degrees": "one-off",
+       "4 degrees": "gives-the-whole-drop"
+      },
+      "show": "At 80 m: 27 °C. At 280 m: 23 °C."
+     },
+     {
+      "id": "i12",
+      "a": "3 degrees",
+      "no": {
+       "6 degrees": "gives-the-whole-drop",
+       "5 degrees": "one-off"
+      },
+      "show": "At 100 m: 13 °C. At 300 m: 7 °C."
+     },
+     {
+      "id": "i13",
+      "a": "a tropical sea, all year",
+      "no": {
+       "a polar sea in winter": "mixes-up-the-places",
+       "a mid-latitude sea in summer": "mixes-up-the-places"
+      },
+      "show": "28 °C at the surface, 8 °C at 400 m, 5 °C at 1,000 m."
+     },
+     {
+      "id": "i14",
+      "a": "a mid-latitude sea in late winter",
+      "no": {
+       "a tropical sea, all year": "mixes-up-the-places",
+       "a mid-latitude sea in summer": "mixes-up-the-places"
+      },
+      "show": "11 °C from the surface down to 200 m, 4 °C at 1,000 m."
+     },
+     {
+      "id": "i15",
+      "a": "a polar sea in winter",
+      "no": {
+       "a tropical sea, all year": "mixes-up-the-places",
+       "a mid-latitude sea in summer": "mixes-up-the-places"
+      },
+      "show": "−1 °C at the surface, 0 °C at 400 m, 0 °C at 1,000 m."
+     },
+     {
+      "id": "i16",
+      "a": "a mid-latitude sea in summer",
+      "no": {
+       "a mid-latitude sea in late winter": "mixes-up-the-places",
+       "a tropical sea, all year": "mixes-up-the-places"
+      },
+      "show": "17 °C at the surface, 9 °C at 50 m, 8 °C at 400 m, 5 °C at 1,000 m."
+     },
+     {
+      "id": "i17",
+      "a": "8 °C",
+      "no": {
+       "18 °C": "gives-the-whole-drop",
+       "2 °C": "counts-from-the-surface"
+      },
+      "show": "26 °C at 100 m, then 6 degrees less for each 100 m. Lower depth: 400 m."
+     },
+     {
+      "id": "i18",
+      "a": "11 °C",
+      "no": {
+       "10 °C": "gives-the-whole-drop",
+       "6 °C": "counts-from-the-surface"
+      },
+      "show": "21 °C at 100 m, then 5 degrees less for each 100 m. Lower depth: 300 m."
+     },
+     {
+      "id": "i19",
+      "a": "6 °C",
+      "no": {
+       "20 °C": "gives-the-hundreds",
+       "16 °C": "gives-the-whole-drop"
+      },
+      "show": "22 °C at 100 m, then 8 degrees less for each 100 m. Lower depth: 300 m."
+     },
+     {
+      "id": "i20",
+      "a": "11 °C",
+      "no": {
+       "9 °C": "gives-the-whole-drop",
+       "8 °C": "counts-from-the-surface"
+      },
+      "show": "20 °C at 100 m, then 3 degrees less for each 100 m. Lower depth: 400 m."
+     },
+     {
+      "id": "i21",
+      "a": "370 m",
+      "no": {
+       "300 m": "counts-from-the-surface",
+       "1,870 m": "gives-the-whole-drop"
+      },
+      "show": "27 °C down to 70 m, then 6 degrees less for each 100 m. Looked for: 9 °C."
+     },
+     {
+      "id": "i22",
+      "a": "430 m",
+      "no": {
+       "330 m": "gives-the-hundreds",
+       "400 m": "counts-from-the-surface"
+      },
+      "show": "26 °C down to 30 m, then 3 degrees less for each 100 m. Looked for: 14 °C."
+     },
+     {
+      "id": "i23",
+      "a": "170 m",
+      "no": {
+       "470 m": "gives-the-hundreds",
+       "270 m": "one-off"
+      },
+      "show": "18 °C down to 70 m, then 4 degrees less for each 100 m. Looked for: 14 °C."
+     },
+     {
+      "id": "i24",
+      "a": "230 m",
+      "no": {
+       "530 m": "gives-the-hundreds",
+       "1,030 m": "gives-the-whole-drop"
+      },
+      "show": "28 °C down to 30 m, then 5 degrees less for each 100 m. Looked for: 18 °C."
+     }
+    ]
+   }
+  },
+  {
+   "id": "always-sometimes-never",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "groups": {
+     "always": "always true",
+     "some": "true in some cases only",
+     "never": "never true"
+    },
+    "items": [
+     {
+      "t": "In a thermocline temperature changes faster with depth than above or below it.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Sunlight warms the top of the sea far more than the water at 1,000 meters.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Wind stirs the upper water more than the deep water.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A warm layer on colder water of equal saltiness makes mixing harder.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A temperature profile needs measurements at several depths.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "To mix warm water down through a thermocline takes energy.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A layer that is well mixed has nearly the same temperature all through.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Water that sinks from the surface takes its low temperature along.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A sea has a thermocline.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The thermocline is there all year.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The surface is warmer than the water at 500 meters.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A storm makes the mixed layer deeper.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The mixed layer reaches deeper than 100 meters.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Lakes have a thermocline too.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Many algae grow near the surface.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A diver at 30 meters feels a sudden cold.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The ocean gets colder by the same amount for every 100 meters, down to the bottom.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The deep tropical ocean is as warm as its surface.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The thermocline is a solid layer that stops fish and submarines.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The strongest thermoclines lie under the winter ice of the poles.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The deep sea is cold because no water from above ever gets there.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "At 50° north the wind mixes the sea more easily in summer than in winter.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The deep ocean freezes solid since it is so cold.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A strong thermocline helps nutrients rise to the light.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The layer that the wind keeps mixed lies above the thermocline and not below it.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Between two depths of equal temperature the mean change for each 100 meters is zero.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The mixed layer is thinner than 50 meters.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It gets more than 5 degrees colder within 100 meters.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A thermocline is a cold current that flows along the sea floor.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "From 1,000 down to 2,000 meters the open tropical ocean cools as much as from the surface to 1,000 meters.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-profile",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Tropics: 0 m 27 °C, 60 m 27, 150 m 18, 300 m 11, 500 m 8, 1,000 m 5, 2,000 m 3",
+      "l": "mixed layer to 60 m; thermocline below it, steepest down to about 300 m; then an ever slower fall into the deep ocean"
+     },
+     {
+      "s": "Middle latitudes in summer: 0 m 18 °C, 20 m 18, 40 m 12, 100 m 10, 500 m 8, 1,000 m 5, 2,000 m 3",
+      "l": "mixed layer to 20 m; a sharp seasonal thermocline to about 40 m; below it a slow fall"
+     },
+     {
+      "s": "Polar winter: 0 m −1 °C, 100 m −1, 500 m 0, 1,000 m 0, 2,000 m 0",
+      "l": "nearly a straight line downward: hardly any thermocline"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, ruler",
+   "setup": "a made-up station with typical numbers: {s}",
+   "ask": "draw depth downward and temperature to the right | plot the points and join them | mark the three layers, if there are three | check: {l} | work out the degrees for each 100 m in the steepest part and in the deepest part | tell in two sentences how this sea would look after a month of winter storms",
+   "watch": [
+    {
+     "see": "you draw depth upward",
+     "means": "then the sea stands on its head",
+     "next": "zero on top, 2,000 at the bottom"
+    },
+    {
+     "see": "you mark the lowest layer as thermocline since it is coldest",
+     "means": "the quick change counts, not the cold",
+     "next": "where is the line flattest across the paper?"
+    },
+    {
+     "see": "you wish to mark three layers in the polar sea",
+     "means": "not every sea has them",
+     "next": "say why not"
+    },
+    {
+     "see": "you squeeze 0 to 100 m into one square",
+     "means": "then the main thing gets lost",
+     "next": "use another scale for the top part, and write it down"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-year-in-the-sea",
+   "can": "year",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a sea at 50° north",
+      "e": "winter: mixed deep, nutrients come up, but little light; spring: light returns, a bloom; summer: a thermocline shuts the nutrients off, few algae; fall: storms mix again, a small bloom"
+     },
+     {
+      "a": "a tropical sea far from land",
+      "e": "all year a strong thermocline, much light, few nutrients, few algae, clear blue water"
+     }
+    ]
+   },
+   "materials": "paper, two colors",
+   "setup": "think of {a}",
+   "ask": "draw four small pictures, one for each season: warm layer in one color, cold water in the other | write into each: light much or little, nutrients many or few | in which season do most algae grow? give the reason | compare: {e} | what would change if the summers grew longer and hotter? | which measurement would show whether you are right?",
+   "watch": [
+    {
+     "see": "you put the bloom in high summer, when it is warmest",
+     "means": "light alone does not feed algae",
+     "next": "what have they used up by then?"
+    },
+    {
+     "see": "you put it in winter, when nutrients are plenty",
+     "means": "there is too little light, and storms carry algae down",
+     "next": "both are needed at once"
+    },
+    {
+     "see": "you say that heat kills the algae",
+     "means": "they starve rather",
+     "next": "what lies between them and their food?"
+    },
+    {
+     "see": "you draw the tropics with seasons",
+     "means": "the changes there are small",
+     "next": "one picture for all four is right"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "read-the-profile",
+  "counterexample": "always-sometimes-never",
+  "new place": "a-year-in-the-sea",
+  "find the error": "draw-the-profile"
+ },
+ "left_out": {
+  "salt": "ocean-density-thermal-stratification",
+  "sinking near the poles": "named as the reason for the cold",
+  "cups with warm and cold water": "in ocean-density-thermal-stratification"
+ },
+ "sources": [
+  "https://oceanservice.noaa.gov/facts/thermocline.html",
+  "https://www.noaa.gov/jetstream/ocean/layers-of-ocean",
+  "https://en.wikipedia.org/wiki/Thermocline",
+  "https://en.wikipedia.org/wiki/Ocean"
+ ],
+ "lines": {
+  "profile.i1": "between which two depths does the thermocline lie?",
+  "profile.i1.why": "there it falls from 28 to 7 °C; above nothing changes, below only 5 degrees",
+  "profile.i2": "between which two depths does the thermocline lie?",
+  "profile.i2.why": "there it falls from 29 to 7 °C; above nothing changes, below only 3 degrees",
+  "profile.i3": "between which two depths does the thermocline lie?",
+  "profile.i3.why": "there it falls from 24 to 9 °C; above nothing changes, below only 7 degrees",
+  "profile.i4": "between which two depths does the thermocline lie?",
+  "profile.i4.why": "there it falls from 26 to 6 °C; above nothing changes, below only 3 degrees",
+  "profile.i5": "how thick is the mixed layer, stirred by the wind?",
+  "profile.i5.why": "down to 80 m the temperature is the same",
+  "profile.i6": "how thick is the mixed layer, stirred by the wind?",
+  "profile.i6.why": "down to 60 m the temperature is the same",
+  "profile.i7": "how thick is the mixed layer, stirred by the wind?",
+  "profile.i7.why": "down to 80 m the temperature is the same",
+  "profile.i8": "how thick is the mixed layer, stirred by the wind?",
+  "profile.i8.why": "down to 120 m the temperature is the same",
+  "profile.i9": "by how many degrees does it get colder for each 100 m of the thermocline?",
+  "profile.i9.why": "4 degrees over 100 m: 4 ÷ 1 = 4",
+  "profile.i10": "by how many degrees does it get colder for each 100 m of the thermocline?",
+  "profile.i10.why": "6 degrees over 100 m: 6 ÷ 1 = 6",
+  "profile.i11": "by how many degrees does it get colder for each 100 m of the thermocline?",
+  "profile.i11.why": "4 degrees over 200 m: 4 ÷ 2 = 2",
+  "profile.i12": "by how many degrees does it get colder for each 100 m of the thermocline?",
+  "profile.i12.why": "6 degrees over 200 m: 6 ÷ 2 = 3",
+  "profile.i13": "which sea has been measured here?",
+  "profile.i13.why": "very warm on top, with a strong drop down to 400 m",
+  "profile.i14": "which sea has been measured here?",
+  "profile.i14.why": "winter storms have mixed the upper 200 m",
+  "profile.i15": "which sea has been measured here?",
+  "profile.i15.why": "cold from top to bottom, hardly any thermocline",
+  "profile.i16": "which sea has been measured here?",
+  "profile.i16.why": "a thin warm layer on top and a sharp drop in the first 50 m: the summer thermocline",
+  "profile.i17": "the mixed layer ends and it gets steadily colder; how warm is it at the lower depth?",
+  "profile.i17.why": "3 steps of 6 degrees: 26 − 18 = 8",
+  "profile.i18": "the mixed layer ends and it gets steadily colder; how warm is it at the lower depth?",
+  "profile.i18.why": "2 steps of 5 degrees: 21 − 10 = 11",
+  "profile.i19": "the mixed layer ends and it gets steadily colder; how warm is it at the lower depth?",
+  "profile.i19.why": "2 steps of 8 degrees: 22 − 16 = 6",
+  "profile.i20": "the mixed layer ends and it gets steadily colder; how warm is it at the lower depth?",
+  "profile.i20.why": "3 steps of 3 degrees: 20 − 9 = 11",
+  "profile.i21": "a float sinks through the thermocline; at what depth does it meet the colder water?",
+  "profile.i21.why": "18 degrees less is 3 steps of 100 m below 70 m",
+  "profile.i22": "a float sinks through the thermocline; at what depth does it meet the colder water?",
+  "profile.i22.why": "12 degrees less is 4 steps of 100 m below 30 m",
+  "profile.i23": "a float sinks through the thermocline; at what depth does it meet the colder water?",
+  "profile.i23.why": "4 degrees less is 1 step of 100 m below 70 m",
+  "profile.i24": "a float sinks through the thermocline; at what depth does it meet the colder water?",
+  "profile.i24.why": "10 degrees less is 2 steps of 100 m below 30 m",
+  "claim": "is this claim always true, true in some cases only, or never true?",
+  "claim.always": "it holds in every case",
+  "claim.some": "one case fits and another breaks it",
+  "claim.never": "no case fits",
+  "claim.r1": "that is what the word means",
+  "claim.r2": "hardly any light gets there",
+  "claim.r3": "its push comes from above",
+  "claim.r4": "the lighter water would have to be pushed down",
+  "claim.r5": "one number has no shape",
+  "claim.r6": "from wind, tides or waves",
+  "claim.r7": "stirring evens it out",
+  "claim.r8": "deep below nothing warms it quickly",
+  "claim.r9": "the tropical Pacific yes; a polar sea in winter hardly",
+  "claim.r10": "in the tropics it is; in the North Sea it comes in spring and goes in fall",
+  "claim.r11": "nearly everywhere; under polar ice the surface can be colder",
+  "claim.r12": "a long strong one does; a short weak one over a sharp thermocline hardly",
+  "claim.r13": "often in winter, seldom in summer",
+  "claim.r14": "deep ones in summer do, shallow windy ones do not",
+  "claim.r15": "where nutrients come up, yes; over a strong lasting thermocline few",
+  "claim.r16": "if the thermocline lies above that depth; in a winter sea not",
+  "claim.r17": "fast in the thermocline, hardly at all below",
+  "claim.r18": "at 2,000 meters it is only a few degrees above zero, there too",
+  "claim.r19": "it is water, only with a quick change",
+  "claim.r20": "the water there is cold from top to bottom",
+  "claim.r21": "it is full of water that sank from cold surfaces",
+  "claim.r22": "the warm top layer is lighter and resists",
+  "claim.r23": "it stays a little above its freezing point",
+  "claim.r24": "it hinders the mixing that would bring them",
+  "claim.r25": "the wind stirs from above",
+  "claim.r26": "no difference, so no change on average",
+  "claim.r27": "often in summer; after winter storms it is much thicker",
+  "claim.r28": "in a strong thermocline yes, in the deep ocean no",
+  "claim.r29": "it is a range of depth in which the temperature changes quickly",
+  "claim.r30": "most of the fall lies in the upper part; below it is only a few degrees"
+ }
+}

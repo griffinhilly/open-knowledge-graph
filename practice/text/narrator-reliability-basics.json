@@ -1,0 +1,223 @@
+{
+ "title": "Can you trust the narrator?",
+ "intro": "You are learning to tell when a narrator’s account cannot be trusted, and why. A narrator is the voice that tells a story.",
+ "errors": {
+  "takes-the-claim": {
+   "means": "You may have looked for proof of the claim instead of a crack in it.",
+   "next": "Which detail would surprise you if the narrator were right?"
+  },
+  "odd-but-no-clash": {
+   "means": "A striking detail can feel suspicious although it contradicts nothing.",
+   "next": "Can the claim and this detail both be true? If so, it is no crack."
+  },
+  "doubts-without-a-sign": {
+   "means": "You may think that every teller who says “I” hides something.",
+   "next": "Which words make you doubt?"
+  },
+  "trusts-over-a-sign": {
+   "means": "The calm voice may have convinced you, although the text gives a sign.",
+   "next": "Look for a clash, a gain or a gap in knowledge."
+  },
+  "mixes-up-the-kinds": {
+   "means": "You saw that something is wrong, and more than one kind seemed to fit.",
+   "next": "Ask in turn: do two statements clash, could the teller know it, and what is gained?"
+  }
+ },
+ "tasks": {
+  "where-is-the-crack": {
+   "title": "Where is the crack?",
+   "about": "This checks that you can find the detail that does not fit what the narrator claims."
+  },
+  "why-would-you-doubt": {
+   "title": "Why would you doubt?",
+   "about": "This checks that you can name the reason for doubting a teller, or see that there is none."
+  },
+  "let-the-teller-slip": {
+   "title": "Let the teller slip",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Your narrator says “I” and is:\n{w}\nWhat slips out:\n{d}",
+   "say": "Write ten sentences in this voice. The narrator believes every word.\nPut the slip in the middle, in passing. The narrator does not notice it.\nAdd a second one: how somebody else in the scene reacts.\nNobody in the text says that the narrator is wrong.\nRead it to a partner and ask: “When did you begin to doubt?”\nOn your own, mark the first sentence at which a stranger would have to stop.",
+   "watch": [
+    {
+     "see": "If your narrator says “I am lying”:",
+     "means": "The reader then has nothing to find.",
+     "next": "Let the narrator be sure of it."
+    },
+    {
+     "see": "If nobody notices the slip:",
+     "means": "It may be too small, or explained away.",
+     "next": "Let the narrator mention it a second time."
+    },
+    {
+     "see": "If your narrator becomes a mere fool:",
+     "means": "The story is then only a joke.",
+     "next": "Give the narrator a good reason for not seeing it."
+    },
+    {
+     "see": "If the reader begins to like the narrator:",
+     "means": "That happens, and it makes the text richer.",
+     "next": "Ask what the narrator needs so much that it cannot be said."
+    }
+   ],
+   "values": {
+    "knows by heart what was said, and in which order": "This narrator knows by heart what was said, and in which order.",
+    "was the last to leave": "This narrator was the last to leave.",
+    "counts the group each time and comes to another number": "This narrator counts the group each time and comes to another number.",
+    "has to wait each morning until a door is opened": "This narrator has to wait each morning until a door is opened."
+   }
+  },
+  "two-accounts-of-one-minute": {
+   "title": "Two accounts, one minute",
+   "materials": "paper with three columns: “settled”, “open”, “how to find out”",
+   "setup": "Account A:\n{a}\nAccount B:\n{b}",
+   "say": "In “settled”, write what both say or what neither denies. In “open”, write what only one says, or what they explain differently.\nIs anybody lying? Can both be honest?\nCompare with one view. Settled:\n{s}\nOpen:\n{o}\nIn the third column, write what you would ask or look at.\nTell the event in three sentences that A and B would both sign.\nTry this when two people tell you one thing in two ways.",
+   "watch": [
+    {
+     "see": "If you decide at once who is right:",
+     "means": "You may be going by who sounds nicer.",
+     "next": "Find the sentence of the other one that would have to be false."
+    },
+    {
+     "see": "If you say that everyone has their own truth:",
+     "means": "Views differ, but a thing did or did not happen.",
+     "next": "Keep what happened apart from what somebody thinks about it."
+    },
+    {
+     "see": "If your common text says almost nothing:",
+     "means": "Perhaps that is all that is settled.",
+     "next": "List what you would have to find out."
+    },
+    {
+     "see": "If you find a mistake in both accounts:",
+     "means": "Both can be unreliable at different points.",
+     "next": "Mark each point, not the person."
+    }
+   ],
+   "values": {
+    "I was standing at the shelf when the jars fell. I did not touch them. My sleeve is a little sticky, that is all.": "“I was standing at the shelf when the jars fell. I did not touch them. My sleeve is a little sticky, that is all.”",
+    "I was at the till, with my back to the shelf. I heard a crash and somebody saying: oh no.": "“I was at the till, with my back to the shelf. I heard a crash and somebody saying: oh no.”",
+    "that the jars fell; that A stood near them": "That the jars fell; that A stood near them.",
+    "whether A touched them; the sleeve makes it likelier, not certain": "Whether A touched them; the sleeve makes it likelier, not certain.",
+    "I gave the book back in May. I put it on the desk because nobody was there.": "“I gave the book back in May. I put it on the desk because nobody was there.”",
+    "In May we were closed for ten days. When I came back, there was no book on the desk.": "“In May we were closed for ten days. When I came back, there was no book on the desk.”",
+    "that B did not find it there": "That B did not find it there.",
+    "on which day A was there, and who else came in": "On which day A was there, and who else came in.",
+    "He pushed me off the bench. I sat at the edge, he sat down beside me, and I was on the ground.": "“He pushed me off the bench. I sat at the edge, he sat down beside me, and I was on the ground.”",
+    "I sat down on the bench. It tipped. Then she was on the ground, and I nearly was.": "“I sat down on the bench. It tipped. Then she was on the ground, and I nearly was.”",
+    "that he sat down and she fell": "That he sat down and she fell.",
+    "whether he pushed or the bench tipped; both leave her on the ground": "Whether he pushed or the bench tipped; both leave her on the ground.",
+    "Our song was the best. People stood up at once.": "“Our song was the best. People stood up at once.”",
+    "After the last song people stood up. It had begun to rain.": "“After the last song people stood up. It had begun to rain.”",
+    "that people stood up": "That people stood up.",
+    "why they did so: the song, the rain or both": "Why they did so: the song, the rain or both."
+   }
+  }
+ },
+ "lines": {
+  "crack.i1": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i1.why": "Stamps are on the outside; nobody has to read a letter for them.",
+  "crack.i2": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i2.why": "Nobody leads a team from under a bench.",
+  "crack.i3": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i3.why": "People who like you do not walk away.",
+  "crack.i4": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i4.why": "A soft voice does not scare birds away.",
+  "crack.i5": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i5.why": "Whoever knows eleven cherries and a dent has looked very closely.",
+  "crack.i6": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i6.why": "What you pay for yourself is not a gift.",
+  "crack.i7": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i7.why": "Nobody is full after one bite; they do not want any more.",
+  "crack.i8": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i8.why": "The trouble lies with the skipped chapters, not with the exam.",
+  "crack.i9": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i9.why": "The ball was in the teller’s own hands, so the trail leads there.",
+  "crack.i10": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i10.why": "Whoever counts the days has not forgotten.",
+  "crack.i11": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i11.why": "A dog that adores you does not growl you away.",
+  "crack.i12": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i12.why": "Without fear of ghosts nobody needs to move the bed.",
+  "crack.i13": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i13.why": "Nobody comes from the next town to photograph a small fire.",
+  "crack.i14": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i14.why": "Somebody who left early is not in the host’s house at noon the next day.",
+  "crack.i15": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i15.why": "A second shift means that there is a first one, and both are loud.",
+  "crack.i16": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i16.why": "Whoever tells the truth from the start does not need three versions.",
+  "crack.i17": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i17.why": "Patience does not make people cry twice in one morning.",
+  "crack.i18": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i18.why": "By the lawyer’s account, the teller was simply the last on the list.",
+  "crack.i19": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i19.why": "A helicopter at that spot speaks against “easy”, and “I believe” sounds unsure.",
+  "crack.i20": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i20.why": "The fresh air is only the teller’s explanation. Somebody puts that chair out again and again.",
+  "crack.i21": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i21.why": "Calm people do not hang on curtains.",
+  "crack.i22": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i22.why": "The brother was very nearly right.",
+  "crack.i23": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i23.why": "Somebody who does not care does not have the prices ready.",
+  "crack.i24": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i24.why": "People who had a good time together do not sit apart like that.",
+  "crack.i25": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i25.why": "The story shows fear, not courage.",
+  "crack.i26": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i26.why": "The second sentence does what the first denies.",
+  "crack.i27": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i27.why": "Tears for show do not last for hours.",
+  "crack.i28": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i28.why": "They were in bed; they did not come to clap.",
+  "crack.i29": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i29.why": "Showing the shop means: get your own.",
+  "crack.i30": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i30.why": "A third day with strangers’ food means that the walk did not go as planned.",
+  "crack.i31": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i31.why": "Whoever is glad for a friend does not write to the director again and again.",
+  "crack.i32": "Which detail does not fit what the narrator claims? Tap one. Then tap the check mark.",
+  "crack.i32.why": "The sign told him, and he had read it.",
+  "doubt.w1": "“Alone” and “we” do not go together.",
+  "doubt.w2": "The words “still” and “the same” mean that the teller had seen him before.",
+  "doubt.w3": "Too dark for a hand, and yet a ring far off.",
+  "doubt.w4": "Whoever never learned to ride cannot have ridden there every morning.",
+  "doubt.w5": "Somebody had carried a bench up there.",
+  "doubt.w6": "Six and eight cannot both be right.",
+  "doubt.w7": "An older and a younger one make two.",
+  "doubt.w8": "No rain since March, and a wet April.",
+  "doubt.w9": "With shut eyes he cannot have seen her smile.",
+  "doubt.w10": "Nobody asleep upstairs sees a smile in the kitchen.",
+  "doubt.w11": "She was alone; nobody could tell us the thought.",
+  "doubt.w12": "One minute is too short to learn about somebody’s childhood.",
+  "doubt.w13": "The teller cannot see inside her.",
+  "doubt.w14": "Nobody hears a whisper on a beach from a ship.",
+  "doubt.w15": "Nobody read it, so nobody knows.",
+  "doubt.w16": "The teller came last week and does not say who told all this.",
+  "doubt.w17": "Nobody can know what a dog wishes.",
+  "doubt.w18": "If nobody ever noticed it, nobody could tell the story later.",
+  "doubt.w19": "He wins the license if we believe him.",
+  "doubt.w20": "The cook is the one who sells the soup.",
+  "doubt.w21": "He wants to buy it cheaply.",
+  "doubt.w22": "The reward goes to whoever is believed.",
+  "doubt.w23": "Without the other singer she gets the part.",
+  "doubt.w24": "If he is believed, he goes free.",
+  "doubt.w25": "He becomes king if it is believed.",
+  "doubt.w26": "He wants to sell the horse.",
+  "doubt.w27": "The ten percent depend on the story.",
+  "doubt.w28": "The teller says where the knowledge ends.",
+  "doubt.w29": "The teller says from whom it comes, and she was there.",
+  "doubt.w30": "The teller admits something and gains nothing by it.",
+  "doubt.w31": "An everyday event, and nothing in it clashes.",
+  "doubt.w32": "Somebody who lost says that the others were better.",
+  "doubt.w33": "The words “I think” mark it as a guess, and the reason is given.",
+  "doubt.w34": "The two statements fit, and nobody gains.",
+  "doubt.w35": "Writing it down at once makes the account better, and nothing in it clashes.",
+  "doubt.w36": "The teller keeps apart what was heard and what was seen.",
+  "doubt": "Does the text give you a reason to doubt the teller, and which one? Tap one. Then tap the check mark.",
+  "doubt.c": "The text says one thing and then another that shuts it out.",
+  "doubt.k": "The teller was not there, could not see it, or tells another person’s thoughts.",
+  "doubt.g": "The teller gets something if we believe the account.",
+  "doubt.n": "Nothing clashes, nothing is gained, and the teller says how the knowledge came about."
+ }
+}

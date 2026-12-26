@@ -1,0 +1,903 @@
+{
+ "topic": "ecological-anthropology-adaptation",
+ "learner": "self",
+ "understand": {
+  "limits": "a place sets limits and offers chances (water, heat, soil, animals); it does not write the plan",
+  "many": "people in like places live in different ways; people in unlike places can share a way",
+  "adapt": "adaptation = a way of living that works well enough to go on; not the best possible one",
+  "loop": "people change the place, and the changed place sets new tasks: the loop",
+  "reasons": "a practice can have ecological, family, faith and history reasons at the same time; useful does not prove that it began for that use",
+  "now": "herders, foragers and farmers live today, with phones and markets too; no way of living is an earlier step"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a limit, a human answer and a changed place apart"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "finds claims that go too far, and the case that breaks them"
+  },
+  "plans": {
+   "claim": "transfer",
+   "does": "makes two workable plans for one place"
+  },
+  "loop": {
+   "claim": "produce",
+   "does": "draws how people and place change each other"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "who or what acts in the sentence: the place, or people?"
+  },
+  "nature-writes-the-plan": {
+   "looks": "treats a human answer as given by the place",
+   "suggests": "may think a climate leaves one way only",
+   "next": "could people there do it in another way?"
+  },
+  "choice-taken-for-limit": {
+   "looks": "sees a choice where the place sets a limit",
+   "suggests": "may look for people in every sentence",
+   "next": "what stays so, whatever people decide?"
+  },
+  "misses-the-loop": {
+   "looks": "does not see that people changed the place",
+   "suggests": "may think of the land as fixed",
+   "next": "was it like this before people did something?"
+  },
+  "place-does-not-matter": {
+   "looks": "thinks the place plays no part",
+   "suggests": "may push back too hard against climate decides",
+   "next": "what could nobody do there without help from outside?"
+  },
+  "best-possible": {
+   "looks": "takes working for best",
+   "suggests": "may think customs are always perfect",
+   "next": "could another way work as well?"
+  },
+  "useful-so-that-is-why": {
+   "looks": "takes a use for the origin",
+   "suggests": "the story sounds good",
+   "next": "what would show that it began for this?"
+  },
+  "stuck-in-the-past": {
+   "looks": "places living peoples in the past",
+   "suggests": "may know them from old pictures",
+   "next": "what do people there do today?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "limit-choice-or-loop",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "l": "the place sets a limit or a chance",
+     "c": "people answer it in their way",
+     "p": "people have changed the place"
+    },
+    "items": [
+     {
+      "t": "In this desert less than ten inches of rain fall in a year.",
+      "g": "l",
+      "e": {
+       "c": "choice-taken-for-limit",
+       "p": "wrong-group"
+      },
+      "w": "l1"
+     },
+     {
+      "t": "The ground stays frozen for nine months.",
+      "g": "l",
+      "e": {
+       "c": "choice-taken-for-limit",
+       "p": "wrong-group"
+      },
+      "w": "l2"
+     },
+     {
+      "t": "Salmon come up the river every summer.",
+      "g": "l",
+      "e": {
+       "c": "choice-taken-for-limit",
+       "p": "wrong-group"
+      },
+      "w": "l3"
+     },
+     {
+      "t": "The slope is too steep to stand on.",
+      "g": "l",
+      "e": {
+       "c": "choice-taken-for-limit",
+       "p": "wrong-group"
+      },
+      "w": "l4"
+     },
+     {
+      "t": "Mosquitoes breed in the warm swamp all year.",
+      "g": "l",
+      "e": {
+       "c": "choice-taken-for-limit",
+       "p": "wrong-group"
+      },
+      "w": "l5"
+     },
+     {
+      "t": "On the high plain the air holds less oxygen.",
+      "g": "l",
+      "e": {
+       "c": "choice-taken-for-limit",
+       "p": "wrong-group"
+      },
+      "w": "l6"
+     },
+     {
+      "t": "Volcanic ash has made the soil very rich.",
+      "g": "l",
+      "e": {
+       "c": "choice-taken-for-limit",
+       "p": "wrong-group"
+      },
+      "w": "l7"
+     },
+     {
+      "t": "The island has no trees and no metal.",
+      "g": "l",
+      "e": {
+       "c": "choice-taken-for-limit",
+       "p": "wrong-group"
+      },
+      "w": "l8"
+     },
+     {
+      "t": "Monsoon rain falls from June to September.",
+      "g": "l",
+      "e": {
+       "c": "choice-taken-for-limit",
+       "p": "wrong-group"
+      },
+      "w": "l9"
+     },
+     {
+      "t": "Wild grass grows here, but too thin for crops.",
+      "g": "l",
+      "e": {
+       "c": "choice-taken-for-limit",
+       "p": "wrong-group"
+      },
+      "w": "l10"
+     },
+     {
+      "t": "Three rivers flood the valley each spring.",
+      "g": "l",
+      "e": {
+       "c": "choice-taken-for-limit",
+       "p": "wrong-group"
+      },
+      "w": "l11"
+     },
+     {
+      "t": "Herders move their camels to fresh grass every few weeks.",
+      "g": "c",
+      "e": {
+       "l": "nature-writes-the-plan",
+       "p": "wrong-group"
+      },
+      "w": "c1"
+     },
+     {
+      "t": "One village stores rain in tanks, the next buys water.",
+      "g": "c",
+      "e": {
+       "l": "nature-writes-the-plan",
+       "p": "wrong-group"
+      },
+      "w": "c2"
+     },
+     {
+      "t": "Families dry fish on racks for the winter.",
+      "g": "c",
+      "e": {
+       "l": "nature-writes-the-plan",
+       "p": "wrong-group"
+      },
+      "w": "c3"
+     },
+     {
+      "t": "People rest at noon and work in the cool evening.",
+      "g": "c",
+      "e": {
+       "l": "nature-writes-the-plan",
+       "p": "wrong-group"
+      },
+      "w": "c4"
+     },
+     {
+      "t": "Neighbors take turns with the water by a fixed list.",
+      "g": "c",
+      "e": {
+       "l": "nature-writes-the-plan",
+       "p": "wrong-group"
+      },
+      "w": "c5"
+     },
+     {
+      "t": "Houses stand on poles above the flood.",
+      "g": "c",
+      "e": {
+       "l": "nature-writes-the-plan",
+       "p": "wrong-group"
+      },
+      "w": "c6"
+     },
+     {
+      "t": "Hunters share the catch with every household.",
+      "g": "c",
+      "e": {
+       "l": "nature-writes-the-plan",
+       "p": "wrong-group"
+      },
+      "w": "c7"
+     },
+     {
+      "t": "Clothes of fur and sinew keep the wind out.",
+      "g": "c",
+      "e": {
+       "l": "nature-writes-the-plan",
+       "p": "wrong-group"
+      },
+      "w": "c8"
+     },
+     {
+      "t": "Some farmers plant six kinds of potato, so one bad year ruins few.",
+      "g": "c",
+      "e": {
+       "l": "nature-writes-the-plan",
+       "p": "wrong-group"
+      },
+      "w": "c9"
+     },
+     {
+      "t": "Traders swap salt from the coast for grain from the hills.",
+      "g": "c",
+      "e": {
+       "l": "nature-writes-the-plan",
+       "p": "wrong-group"
+      },
+      "w": "c10"
+     },
+     {
+      "t": "A community rests its fishing ground for two years.",
+      "g": "c",
+      "e": {
+       "l": "nature-writes-the-plan",
+       "p": "wrong-group"
+      },
+      "w": "c11"
+     },
+     {
+      "t": "After years of watering, salt has gathered in the fields.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-loop",
+       "c": "misses-the-loop"
+      },
+      "w": "p1"
+     },
+     {
+      "t": "Stone walls have turned the hillside into flat steps.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-loop",
+       "c": "misses-the-loop"
+      },
+      "w": "p2"
+     },
+     {
+      "t": "Since the dam was built, the lower valley no longer floods.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-loop",
+       "c": "misses-the-loop"
+      },
+      "w": "p3"
+     },
+     {
+      "t": "Regular small fires have kept this land open and grassy.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-loop",
+       "c": "misses-the-loop"
+      },
+      "w": "p4"
+     },
+     {
+      "t": "The forest is full of fruit trees that people once planted.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-loop",
+       "c": "misses-the-loop"
+      },
+      "w": "p5"
+     },
+     {
+      "t": "Goats have eaten the young trees, and the soil washes away.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-loop",
+       "c": "misses-the-loop"
+      },
+      "w": "p6"
+     },
+     {
+      "t": "Drained fields now lie lower than the sea.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-loop",
+       "c": "misses-the-loop"
+      },
+      "w": "p7"
+     },
+     {
+      "t": "Where the town stands, summer nights are warmer than before.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-loop",
+       "c": "misses-the-loop"
+      },
+      "w": "p8"
+     },
+     {
+      "t": "The dark, rich soil here was made from ash and kitchen waste.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-loop",
+       "c": "misses-the-loop"
+      },
+      "w": "p9"
+     },
+     {
+      "t": "Wells have drawn so much water that the spring is dry.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-loop",
+       "c": "misses-the-loop"
+      },
+      "w": "p10"
+     },
+     {
+      "t": "A new reservoir lets mosquitoes breed where the land was dry.",
+      "g": "p",
+      "e": {
+       "l": "misses-the-loop",
+       "c": "misses-the-loop"
+      },
+      "w": "p11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "too-strong-or-fair",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: “Hot places make people lazy.”",
+      "a": "Hard work is found in every climate.",
+      "no": {
+       "Hot places are never really hot.": "goes-beyond-the-text",
+       "People in hot places have no choice.": "nature-writes-the-plan"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: “Deserts allow only one way of life.”",
+      "a": "Herders and well farmers in one desert",
+      "no": {
+       "Two deserts where people both keep camels": "goes-beyond-the-text",
+       "A desert where nobody lives": "place-does-not-matter"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: “The land does not matter, people can do anything anywhere.”",
+      "a": "Wheat will not grow on sea ice.",
+      "no": {
+       "Many people moved to a warm city.": "goes-beyond-the-text",
+       "Some farmers like wheat.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: “This custom has lasted 300 years, so it must be the best one possible.”",
+      "a": "“best”",
+      "no": {
+       "“custom”": "goes-beyond-the-text",
+       "“lasted”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: “The taboo on this fish protects the young fish, so that is why it began.”",
+      "a": "evidence of how it began",
+      "no": {
+       "evidence that fish are eaten": "goes-beyond-the-text",
+       "the proper name of the fish": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: “Reindeer herders live as people did in the Stone Age.”",
+      "a": "They live today, many with phones and snowmobiles.",
+      "no": {
+       "Nobody has ever herded reindeer.": "goes-beyond-the-text",
+       "The Stone Age had many more reindeer.": "stuck-in-the-past"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A valley is watered and gives more food. Then salt spoils the soil.",
+      "a": "An answer can bring a new problem.",
+      "no": {
+       "Watering is always a mistake.": "goes-beyond-the-text",
+       "Salt was in the plan from the start.": "best-possible"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two islands have the same climate. On one people fish, on the other they mainly farm.",
+      "a": "Climate alone does not settle it.",
+      "no": {
+       "One of the islands is wrong.": "best-possible",
+       "The climates must differ after all.": "nature-writes-the-plan"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: “They keep cattle because of the climate, and for nothing else.”",
+      "a": "What else do cattle mean and do here?",
+      "no": {
+       "Why is the climate so bad here?": "nature-writes-the-plan",
+       "When will they at last stop keeping cattle?": "stuck-in-the-past"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A group moves camp with the seasons. A visitor says: “They have no home.”",
+      "a": "The whole route can be home.",
+      "no": {
+       "Moving is always a sign of need.": "stuck-in-the-past",
+       "Nobody there ever wants a home.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: “People in cold lands live in snow houses.”",
+      "a": "Most live in ordinary houses, as other people do.",
+      "no": {
+       "Snow houses would be far too cold to use.": "goes-beyond-the-text",
+       "Cold lands have no people.": "place-does-not-matter"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A forest looks wild. Researchers find that half of the fruit trees were planted long ago.",
+      "a": "People have shaped places that look untouched.",
+      "no": {
+       "Forests can grow only where people have planted.": "goes-beyond-the-text",
+       "People should never enter a forest.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: “Rice terraces prove that mountains force people to build steps.”",
+      "a": "Mountain herders who build none",
+      "no": {
+       "Terraces in more than one mountain land": "goes-beyond-the-text",
+       "Rice that grows in a valley": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A drought lasts five years. One group sells its herds, one splits up, one digs deeper wells.",
+      "a": "the limit they face",
+      "no": {
+       "the answer they give": "nature-writes-the-plan",
+       "the result they all get": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: “This way of life works, so nobody there wants change.”",
+      "a": "Working and wanted by all are two things.",
+      "no": {
+       "Ways of life never work.": "goes-beyond-the-text",
+       "Change always comes from outside.": "stuck-in-the-past"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An expert says: “They should fish with bigger nets, they would catch more.” The village uses small nets.",
+      "a": "What the small nets are good for",
+      "no": {
+       "Who is to blame for the small nets": "goes-beyond-the-text",
+       "Whether the village has ever seen fish": "stuck-in-the-past"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: “Farming was a gift with no price.”",
+      "a": "Early farm villages had more spreading sickness.",
+      "no": {
+       "Farmers grow plants on purpose.": "goes-beyond-the-text",
+       "Some farmers also hunt.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: “Foragers do not change their land.”",
+      "a": "Aboriginal Australians who burn grassland with care",
+      "no": {
+       "Foragers who walk a long way": "goes-beyond-the-text",
+       "Farmers who also gather nuts": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A town in a hot land has wind towers that cool its houses. Now many use air conditioning.",
+      "a": "Answers can change while the heat stays.",
+      "no": {
+       "The heat has gone away.": "nature-writes-the-plan",
+       "The towers never worked.": "best-possible"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: “People adapt, so climate change is no problem.”",
+      "a": "“adapt,” for it can cost homes and lives",
+      "no": {
+       "“climate,” for it means the weather today": "goes-beyond-the-text",
+       "“people,” for animals adapt as well": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Report: “Yields fell when farmers left the old terraces.”",
+      "a": "Terraces need steady work to last.",
+      "no": {
+       "Terraces were a bad idea.": "best-possible",
+       "The mountain grew steeper.": "nature-writes-the-plan"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: “They live simply because they do not know better.”",
+      "a": "a ranking of ways of living",
+      "no": {
+       "a measured fact about tools": "goes-beyond-the-text",
+       "a limit that is set by the climate": "nature-writes-the-plan"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Study: “Herding families lend each other animals after a loss.”",
+      "a": "It spreads the risk.",
+      "no": {
+       "It brings them more rain.": "goes-beyond-the-text",
+       "It ends every drought.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: “Because the soil is poor, the people are poor.”",
+      "a": "Rich trading towns on poor soil",
+      "no": {
+       "Poor soil in a dry land": "nature-writes-the-plan",
+       "Good soil beside a river": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A scholar explains every custom by calories. A critic says: “You could explain anything that way.”",
+      "a": "a test that the idea could fail",
+      "no": {
+       "a longer list of customs": "useful-so-that-is-why",
+       "a ban on counting food": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A city moves its river into a pipe, and later floods get worse.",
+      "a": "the loop: a change brings a new task",
+      "no": {
+       "a limit that no person has ever touched": "misses-the-loop",
+       "a best possible plan": "best-possible"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: “Only people without modern tools adapt to nature.”",
+      "a": "Cities that build sea walls",
+      "no": {
+       "Villages that have no sea walls": "goes-beyond-the-text",
+       "Museums that show old tools": "stuck-in-the-past"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two groups share one valley. One herds in the hills, one farms by the river, and they trade.",
+      "a": "One place can carry two ways that need each other.",
+      "no": {
+       "One group will soon give up its way.": "best-possible",
+       "The valley has two climates.": "nature-writes-the-plan"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: “The custom wastes food, so it makes no sense.”",
+      "a": "what the custom does for people's ties",
+      "no": {
+       "how to stop the custom as soon as possible": "goes-beyond-the-text",
+       "whether the people can count": "stuck-in-the-past"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Report: “The spring dried up after forty wells were dug.”",
+      "a": "How will people share what is left?",
+      "no": {
+       "Why does rain fall from clouds?": "misses-the-loop",
+       "Who was the first to give the spring a name?": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-place-two-plans",
+   "can": "plans",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a treeless coast with cold winters, many seals and fish",
+      "hint": "one plan follows the animals, one stores food"
+     },
+     {
+      "place": "a dry plain with thin grass and one deep well",
+      "hint": "one plan moves with animals, one stays and stores rain"
+     },
+     {
+      "place": "a steep, wet hillside with thin soil",
+      "hint": "one plan builds steps, one grows trees"
+     },
+     {
+      "place": "a river mouth that floods each spring",
+      "hint": "one plan builds up, one comes and goes"
+     }
+    ]
+   },
+   "materials": "paper with two halves, a pencil",
+   "setup": "a place on paper: {place}; you have no electricity and no shop there",
+   "ask": "list what the place sets: two limits and two chances | plan A and plan B: food, water, shelter, and one rule for sharing; make them truly different | for each plan: what goes wrong in a bad year? | say why the place did not choose the plan for you | a hint if you have one plan only: {hint}",
+   "watch": [
+    {
+     "see": "both plans are nearly the same",
+     "means": "you may still think that the place decides",
+     "next": "change what you eat first; the rest will follow"
+    },
+    {
+     "see": "a plan ignores a limit",
+     "means": "wishes are strong",
+     "next": "point to the limit and say how people get past it"
+    },
+    {
+     "see": "you call one plan better",
+     "means": "ask better for what: for old people, in a dry year, for trade?",
+     "next": "name one good side of the other"
+    },
+    {
+     "see": "plan B is to move away",
+     "means": "many people have done that; it is an answer",
+     "next": "say who can go and who cannot"
+    }
+   ],
+   "safety": "a plan on paper only; do not try out fire, wells or water"
+  },
+  {
+   "id": "draw-the-loop",
+   "can": "loop",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "a town digs many wells",
+      "box": "gardens grow, the water sinks"
+     },
+     {
+      "start": "farmers build stone steps on a hill",
+      "box": "rain stays on the field, walls need care"
+     },
+     {
+      "start": "a village plants trees against the wind",
+      "box": "less dust, more birds, less room for sheep"
+     },
+     {
+      "start": "people drain a wet field",
+      "box": "crops grow, the ground sinks"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "start with: {start}",
+   "ask": "draw a circle of boxes and arrows: what the place was like, what people did, how the place changed, what people have to do now | go around at least once more | mark one arrow that nobody planned | write one sentence: who gained, and who had more work? | stuck? one second box could be: {box}",
+   "watch": [
+    {
+     "see": "the arrows run in a line",
+     "means": "the way back is missing",
+     "next": "ask what the changed place asks of people"
+    },
+    {
+     "see": "every box is bad news",
+     "means": "many changes also helped",
+     "next": "add one gain"
+    },
+    {
+     "see": "no person is in it",
+     "means": "the loop needs a doer",
+     "next": "write who did it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "limit-choice-or-loop",
+  "counterexample": "too-strong-or-fair (cases that break climate decides)",
+  "find the error": "too-strong-or-fair",
+  "new use": "same-place-two-plans",
+  "makes something": "draw-the-loop"
+ },
+ "left_out": {
+  "why Hindus honor cattle, as a farm sum": "one famous guess of Marvin Harris; many Hindus would not accept it as the reason; only named as disputed",
+  "which way of living is best": "not a question with one answer"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Possibilism_(geography)",
+  "https://en.wikipedia.org/wiki/Niche_construction",
+  "https://en.wikipedia.org/wiki/Rice_terraces_of_the_Philippine_Cordilleras"
+ ],
+ "lines": {
+  "kind": "what does the sentence show: what the place sets, how people answer, or how people changed the place?",
+  "kind.l": "the place sets a limit or a chance",
+  "kind.c": "people answer it in their way",
+  "kind.p": "people have changed the place",
+  "kind.l1": "rain is set by the climate; nobody has acted yet",
+  "kind.l2": "frozen ground is a fact of the place",
+  "kind.l3": "a chance that the place offers; using it would be the answer",
+  "kind.l4": "the shape of the land, before anybody builds",
+  "kind.l5": "a condition people have to deal with",
+  "kind.l6": "height sets this, for everybody",
+  "kind.l7": "a gift of the place; no person made it",
+  "kind.l8": "what is missing is a limit too",
+  "kind.l9": "the season comes whatever people decide",
+  "kind.l10": "it limits farming and offers food for animals",
+  "kind.l11": "the flood is given; walls or stilts would be answers",
+  "kind.c1": "moving is their answer to thin grass",
+  "kind.c2": "same dry sky, two answers",
+  "kind.c3": "a way to make summer food last",
+  "kind.c4": "they fit the day to the heat",
+  "kind.c5": "a rule that people made for sharing",
+  "kind.c6": "an answer to the flood; a wall would be another",
+  "kind.c7": "sharing helps when luck changes from day to day",
+  "kind.c8": "skill and choice of material",
+  "kind.c9": "they spread the risk",
+  "kind.c10": "trade brings what the place lacks",
+  "kind.c11": "a rule for care, made by people",
+  "kind.p1": "watering caused it; now there is a new task",
+  "kind.p2": "the hill has a new shape, made by hands",
+  "kind.p3": "the river itself now acts in another way",
+  "kind.p4": "without the fires, trees would grow here",
+  "kind.p5": "it looks wild, but people helped to shape it",
+  "kind.p6": "herds that people keep have changed the hill",
+  "kind.p7": "draining made the ground sink",
+  "kind.p8": "roofs and roads store heat",
+  "kind.p9": "people made soil over many years",
+  "kind.p10": "use has changed what the place offers",
+  "kind.p11": "People made the lake. Now the place sets a new task",
+  "claim.i1": "what breaks this claim?",
+  "claim.i1.why": "the claim was once used to excuse ruling over others; it does not fit what people do",
+  "claim.i2": "which case breaks it?",
+  "claim.i2.why": "two working ways in the same place are enough to break only one",
+  "claim.i3": "which case breaks it?",
+  "claim.i3.why": "the place sets limits that wishing does not move",
+  "claim.i4": "which word goes too far?",
+  "claim.i4.why": "lasting shows that it worked well enough, not that nothing works better",
+  "claim.i5": "what is missing?",
+  "claim.i5.why": "a use today does not show the first reason",
+  "claim.i6": "what is wrong?",
+  "claim.i6.why": "every people has as long a past as every other",
+  "claim.i7": "what does the story show?",
+  "claim.i7.why": "that is the loop: people change the place, and the place sets a new task",
+  "claim.i8": "what follows?",
+  "claim.i8.why": "history, trade, skill and taste play a part",
+  "claim.i9": "what would a careful researcher ask next?",
+  "claim.i9.why": "cattle can be milk, savings, a gift at weddings and an honor",
+  "claim.i10": "what does the visitor miss?",
+  "claim.i10.why": "home need not be one house",
+  "claim.i11": "what makes it false?",
+  "claim.i11.why": "Inuit in parts of Arctic Canada once spent the winter in snow houses. Many other peoples of the north never built them",
+  "claim.i12": "which idea does this support?",
+  "claim.i12.why": "niche construction: living things change the place they live in",
+  "claim.i13": "which case breaks it?",
+  "claim.i13.why": "a slope invites many answers: herds, trees, steps, or leaving it alone",
+  "claim.i14": "what is the same for all three?",
+  "claim.i14.why": "one limit, three answers",
+  "claim.i15": "what goes wrong?",
+  "claim.i15.why": "inside each group people argue about what to keep",
+  "claim.i16": "what should the expert ask first?",
+  "claim.i16.why": "small nets may spare young fish, or cost less; ask before you advise",
+  "claim.i17": "which fact speaks against it?",
+  "claim.i17.why": "crowded living with animals helped germs to spread",
+  "claim.i18": "which case speaks against this?",
+  "claim.i18.why": "planned small fires shape what grows and which animals come",
+  "claim.i19": "what does this show?",
+  "claim.i19.why": "the limit is the same, the answer is new",
+  "claim.i20": "which word hides the trouble?",
+  "claim.i20.why": "being able to answer does not make the answer cheap or fair",
+  "claim.i21": "what may you conclude?",
+  "claim.i21.why": "a changed place has to be kept up",
+  "claim.i22": "what is hidden in it?",
+  "claim.i22.why": "ask what they know that the speaker does not",
+  "claim.i23": "what is this good for in a dry land?",
+  "claim.i23.why": "one family's bad year does not ruin it",
+  "claim.i24": "Which case speaks against “because”?",
+  "claim.i24.why": "trade, laws and history matter as well as soil",
+  "claim.i25": "what does the critic want?",
+  "claim.i25.why": "a story made up afterward always fits",
+  "claim.i26": "which pattern is this?",
+  "claim.i26.why": "people changed the place, and the place answered",
+  "claim.i27": "which case breaks it?",
+  "claim.i27.why": "everybody lives somewhere; heating and sea walls are answers too",
+  "claim.i28": "what does the case show?",
+  "claim.i28.why": "milk and wool go down, grain goes up",
+  "claim.i29": "what should you look at next?",
+  "claim.i29.why": "a feast may bring helpers, peace or honor",
+  "claim.i30": "which question belongs to the loop?",
+  "claim.i30.why": "people changed the place; now they must answer again"
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "title": "Fact and fiction",
+ "intro": "You are learning to tell claims about the real world from invented things. You also learn how one story can hold both.",
+ "errors": {
+  "takes-the-real-part": {
+   "means": "You may have read past the turn in the note.",
+   "next": "Read the note again. What exactly is said to be from records?"
+  },
+  "not-in-the-note": {
+   "means": "You may be filling a gap with a guess.",
+   "next": "Which words of the note say so?"
+  },
+  "false-means-fiction": {
+   "means": "The words “fact” and “true” are often used as if they were the same.",
+   "next": "Does it speak of the real world? Then it can be checked, and it may turn out false."
+  },
+  "story-for-world": {
+   "means": "You may not know the figure, or you may know it so well that it feels real.",
+   "next": "Where would you look it up: in the book or in the world?"
+  },
+  "judgment-for-claim": {
+   "means": "A firm voice can make a judgment sound like a fact.",
+   "next": "Could a measurement or a record decide it?"
+  }
+ },
+ "tasks": {
+  "what-the-note-gives-away": {
+   "title": "What the note gives away",
+   "about": "This checks that you can find what was made up, from an author’s note."
+  },
+  "world-story-or-judgment": {
+   "title": "World, story or judgment?",
+   "about": "This checks that you can tell a checkable claim from a story fact and from a judgment."
+  },
+  "into-the-gap": {
+   "title": "Into the gap",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The event:\n{e}\nOn record:\n{f}\nSource:\n{s}",
+   "say": "Underline the facts that you want to use.\nFind a gap: something that surely happened but that these facts do not mention. For example:\n{g}\nFill the gap with a scene of ten sentences and one invented person. Nothing may contradict the facts.\nUnder it, write an author’s note in three sentences: what is on record, what is invented and where to look it up.\nAsk a partner what they believe before you show the note. Or mark each sentence R for record or I for invented.",
+   "watch": [
+    {
+     "see": "If you change a fact to suit your scene:",
+     "means": "Some novels do that.",
+     "next": "Say so in the note."
+    },
+    {
+     "see": "If real people say invented sentences:",
+     "means": "This is common in historical fiction.",
+     "next": "Put it in the note, and let them say nothing that harms them."
+    },
+    {
+     "see": "If the note is missing:",
+     "means": "The scene could then be taken for a report.",
+     "next": "Write the note, for which three sentences are enough."
+    },
+    {
+     "see": "If your scene lists the facts:",
+     "means": "It is then a report.",
+     "next": "Choose one minute and one pair of hands."
+    }
+   ],
+   "values": {
+    "December 17, 1903, at 10:35 in the morning. The wind blew at 27 miles an hour. Orville flew, Wilbur ran beside the wing. John Daniels from the lifesaving station took the photo. The first flight went about 120 feet.": "December 17, 1903, at 10:35 in the morning. The wind blew at 27 miles an hour. Orville flew, Wilbur ran beside the wing. John Daniels from the lifesaving station took the photo. The first flight went about 120 feet.",
+    "what did John Daniels say at supper?": "What did John Daniels say at supper?",
+    "Apollo 11 was launched on July 16, 1969. Neil Armstrong and Buzz Aldrin walked on the Moon. Michael Collins stayed in the command module above. They splashed down on July 24.": "Apollo 11 was launched on July 16, 1969. Neil Armstrong and Buzz Aldrin walked on the Moon. Michael Collins stayed in the command module above. They splashed down on July 24.",
+    "what did somebody at home do while the radio was on?": "What did somebody at home do while the radio was on?",
+    "In 1889 the reporter Nellie Bly set out to travel around the world after reading a book by Jules Verne. A newspaper printed news of her trip every day. She needed 72 days.": "In 1889 the reporter Nellie Bly set out to travel around the world after reading a book by Jules Verne. A newspaper printed news of her trip every day. She needed 72 days.",
+    "whom did she sit beside on one of the trains?": "Whom did she sit beside on one of the trains?"
+   }
+  },
+  "based-on-a-true-story": {
+   "title": "Based on a true story",
+   "materials": "paper with three columns: “on record”, “invented”, “unknown”",
+   "setup": "Somebody claims:\n{c}",
+   "say": "Say in your own words what exactly is claimed.\nWhich questions would you ask? Some ideas:\n{q}\nIn the three columns, write what you would expect to find.\nOne view:\n{v}\nDoes the story lose anything if half of it is invented? Does it matter in a novel, a history book or a court?\nTake a film or book that makes such a claim. Find two sources and fill in the columns.",
+   "watch": [
+    {
+     "see": "If you say “Then it is all a lie”:",
+     "means": "Invention that is offered as invention deceives nobody.",
+     "next": "Ask where deception begins, for example when the note is missing."
+    },
+    {
+     "see": "If you say “It is in the film, so it happened”:",
+     "means": "A film is a telling.",
+     "next": "Find a moment that nobody could have written down."
+    },
+    {
+     "see": "If both sources copy from one another:",
+     "means": "They count as one source.",
+     "next": "Look for one that was written at the time."
+    },
+    {
+     "see": "If you find something real that sounds invented:",
+     "means": "That happens.",
+     "next": "Say what convinced you."
+    }
+   ],
+   "values": {
+    "is there a ship of that name? who came back? are the talks on board on record?": "Is there a ship of that name? Who came back? Are the talks on board on record?",
+    "the event may be real and each word on board invented": "The event may be real and each word on board invented.",
+    "who says that, the author or the narrator? is novel written on the cover?": "Who says that, the author or the narrator? Is “novel” written on the cover?",
+    "the sentence is part of the play; a narrator may claim it": "The sentence is part of the play; a narrator may claim it.",
+    "when, where, who else was there? is there a photo, a letter, a date?": "When, where, who else was there? Is there a photo, a letter, a date?",
+    "it can be true, half true or grown over the years; asking is no insult": "It can be true, half true or grown over the years; asking is no insult.",
+    "which events? what does the author’s note say? what do two other sources say?": "Which events? What does the author’s note say? What do two other sources say?",
+    "inspired promises less than based; it may be a single newspaper line": "“Inspired” promises less than “based”; it may be a single newspaper line."
+   }
+  }
+ },
+ "lines": {
+  "note.i1": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i1.why": "“I added” is said of the ferryman only.",
+  "note.i2": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i2.why": "The phrase “my own work” is said of queen and war.",
+  "note.i3": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i3.why": "The phrase “not word for word” gives away that the wording is rebuilt.",
+  "note.i4": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i4.why": "“Stand for a crew of sixty” means that each was put together from many.",
+  "note.i5": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i5.why": "The phrase “a present from me” means that the author put it in.",
+  "note.i6": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i6.why": "“I moved the fire” changes only the time.",
+  "note.i7": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i7.why": "“Nothing in this book happened”, and the street is taken out of that.",
+  "note.i8": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i8.why": "“What I think may have happened” begins where the diary ends.",
+  "note.i9": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i9.why": "Only the family “never existed”. The furniture is real.",
+  "note.i10": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i10.why": "“I wrote for them” is about their words.",
+  "note.i11": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i11.why": "The uncle swore to “all but the part with the bear”.",
+  "note.i12": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i12.why": "“I have given” them a sister who was not there.",
+  "note.i13": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i13.why": "“The planet is invented” says it outright.",
+  "note.i14": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i14.why": "“Are mine” is said of the thoughts, not of the speeches.",
+  "note.i15": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i15.why": "The phrase “no record of such a woman” sets her apart.",
+  "note.i16": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i16.why": "“In truth” nine years, “in my novel” one summer.",
+  "note.i17": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i17.why": "Only the names are changed. What the pupils did is not.",
+  "note.i18": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i18.why": "“I let the wind decide” is a playful way to say: here I invented.",
+  "note.i19": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i19.why": "The phrase “in my book” gives an answer that neither of them gave.",
+  "note.i20": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i20.why": "“No map shows it” means that this mixture of towns does not exist.",
+  "note.i21": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i21.why": "The note says that she had no talking owl, so the owl belongs to the comic.",
+  "note.i22": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i22.why": "“In this book they are” begins the invention.",
+  "note.i23": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i23.why": "“My hope, not my knowledge” is said only of the last evening.",
+  "note.i24": "What was made up, according to this note? Tap one. Then tap the check mark.",
+  "note.i24.why": "“Made two people into one” means that no single witness was like this.",
+  "kind.w1": "False, for they have eight; but counting decides it.",
+  "kind.w2": "NASA’s records show it: July 16, 1969.",
+  "kind.w3": "False, but it can be measured, and so it is no fiction.",
+  "kind.w4": "About a real book; you can open it and look.",
+  "kind.w5": "Any atlas decides it.",
+  "kind.w6": "False, it was over after about 120 feet; there are records.",
+  "kind.w7": "About the real author and his work, so it can be checked.",
+  "kind.w8": "A thermometer decides it.",
+  "kind.w9": "The newspapers of the time followed the trip.",
+  "kind.w10": "True or not, counting decides it.",
+  "kind.w11": "So it stands in “A Study in Scarlet”; no such tenant ever lived.",
+  "kind.w12": "So it goes in “The Wonderful Wizard of Oz.”",
+  "kind.w13": "The hole exists only in “Alice’s Adventures in Wonderland.”",
+  "kind.w14": "You find him in “A Christmas Carol”, not in the city records.",
+  "kind.w15": "The barrel stands in “Treasure Island.”",
+  "kind.w16": "In “Peter Pan” that holds; outside, everybody does.",
+  "kind.w17": "Chapter three is the only place where it lives.",
+  "kind.w18": "A figure from a novel, with cases from a novel.",
+  "kind.w19": "The planet was made up for a story.",
+  "kind.w20": "That is how “The Call of the Wild” ends, not a report on a real dog.",
+  "kind.w21": "People can weigh “finest” differently.",
+  "kind.w22": "The story shows what he does; “selfish” is what somebody makes of it.",
+  "kind.w23": "Better for what, and for whom? No measurement tells.",
+  "kind.w24": "Right and wrong need reasons, not a ruler.",
+  "kind.w25": "“Too sad” is a judgment, whoever makes it.",
+  "kind.w26": "“Should” sets a rule and states no fact.",
+  "kind.w27": "“Most beautiful” is a matter of weighing, though the scenes exist.",
+  "kind.w28": "Exciting for one, not for another.",
+  "kind.w29": "“Ought to” is a wish with reasons.",
+  "kind.w30": "Some readers say so, others love open ones.",
+  "kind": "What kind of sentence is this? Tap one. Then tap the check mark.",
+  "kind.w": "Records, measuring or looking can decide it, and it may turn out false.",
+  "kind.f": "You find it in a book of fiction, and not outside.",
+  "kind.j": "No measurement decides it; people can weigh it differently."
+ }
+}

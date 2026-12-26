@@ -1,0 +1,161 @@
+{
+ "title": "The Odyssey: the long way home",
+ "intro": "You are learning an old Greek poem about the way home. You will ask what gets its hero on, and how the poem tells it.",
+ "errors": {
+  "sees-cunning": {
+   "means": "Somebody may be clever without a trick being used.",
+   "next": "Ask whether anybody is deceived or outwitted here."
+  },
+  "sees-self-control": {
+   "means": "The moment is hard, but is a wish held back?",
+   "next": "Ask what the person would like to do and does not do."
+  },
+  "sees-help": {
+   "means": "Others may be there without helping.",
+   "next": "Ask who gives something that could not be got alone."
+  },
+  "sees-own-mistake": {
+   "means": "Things may go wrong without anybody’s fault.",
+   "next": "Ask what they could have done otherwise."
+  },
+  "starts-at-the-end": {
+   "means": "You may be reading the question from last to first.",
+   "next": "Say which step could not happen without the other two."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the parts but not the link between them.",
+   "next": "Ask of each pair which one makes the other possible."
+  }
+ },
+ "tasks": {
+  "what-got-them-on": {
+   "title": "What got them on?",
+   "about": "This checks that you can tell a trick, self-control, help and a mistake apart."
+  },
+  "told-or-happened": {
+   "title": "Told or happened?",
+   "about": "This checks that you know the order of events and the order of telling."
+  },
+  "the-other-side": {
+   "title": "The other side",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "You are {w}.\nWhat you know:\n{e}",
+   "say": "Write 120 words as “I”. Use only what this person can know. Let the person ask or answer this:\n{q}\nThen write three sentences as yourself: what does the account that Odysseus gives leave out? Check one point in a translation, for example the one by Samuel Butler, which is free at Project Gutenberg.",
+   "watch": [
+    {
+     "see": "If your person knows things from other scenes:",
+     "means": "You slipped into the voice of the teller.",
+     "next": "Cross out what the person cannot know."
+    },
+    {
+     "see": "If your person only hates Odysseus:",
+     "means": "It is a poster, not a voice.",
+     "next": "Add one thing the person admires or needs."
+    },
+    {
+     "see": "When you notice that Odysseus tells the adventures himself:",
+     "means": "You are asking who is speaking.",
+     "next": "Ask what he gains by telling it so."
+    }
+   ],
+   "values": {
+    "strangers sit in your cave and eat your cheese before you come home": "Strangers sit in your cave and eat your cheese before you come home.",
+    "who broke the rules of guests first, and who worse?": "Who broke the rules of guests first, and who worse?",
+    "your captain holds a bag for nine days and does not tell anybody what is in it": "Your captain holds a bag for nine days and does not tell anybody what is in it.",
+    "who is to blame, the one who opens it or the one who is silent?": "Who is to blame, the one who opens it or the one who is silent?",
+    "after twenty years a stranger says that he is your husband": "After twenty years a stranger says that he is your husband.",
+    "what proof would be enough?": "What proof would be enough?",
+    "you have never known your father, and everybody tells you how great he is": "You have never known your father, and everybody tells you how great he is.",
+    "what do you want from him, and what do you fear?": "What do you want from him, and what do you fear?",
+    "you saved a man from the sea, and the gods order you to let him go": "You saved a man from the sea, and the gods order you to let him go.",
+    "is it love to keep somebody who wants to leave?": "Is it love to keep somebody who wants to leave?"
+   }
+  },
+  "your-own-return": {
+   "title": "Your own return",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Who comes home:\n{h}\nThe sign by which one person knows the traveler:\n{s}",
+   "say": "Write six events in the order in which they happen. Now number them anew, so that the story begins with event five. Choose who tells the older events, to whom and why. Write the scene in which the traveler is recognized, in 120 to 150 words. Say in one line what has changed, in the traveler or at home.",
+   "watch": [
+    {
+     "see": "If the reader is lost in time:",
+     "means": "A signpost is missing.",
+     "next": "Add a phrase such as “three winters before”."
+    },
+    {
+     "see": "If everybody recognizes the traveler at once:",
+     "means": "There is no doubt and no joy.",
+     "next": "Let one person be wrong first."
+    },
+    {
+     "see": "If nothing has changed:",
+     "means": "The journey left no mark.",
+     "next": "Change one thing at home."
+    }
+   ],
+   "values": {
+    "a boy comes back to his town after three years at sea": "A boy comes back to his town after three years at sea.",
+    "a song that only one person knows": "A song that only one person knows.",
+    "an astronaut lands after a journey that took longer for the earth than for her": "An astronaut lands after a journey that took longer for the earth than for her.",
+    "a scar": "A scar.",
+    "a lost cat finds the way home after a winter": "A lost cat finds the way home after a winter.",
+    "the way it scratches at one door": "The way it scratches at one door.",
+    "a player returns to her old team and nobody knows her any more": "A player returns to her old team and nobody knows her any more.",
+    "one move that she invented": "One move that she invented."
+   }
+  }
+ },
+ "lines": {
+  "means": "What decides this moment?",
+  "means.c": "Somebody is outwitted.",
+  "means.s": "A strong wish is held back.",
+  "means.h": "Somebody gives what the traveler could not get alone.",
+  "means.m": "They could have done otherwise, and it costs them.",
+  "means.w1": "The other giants think that nobody is there.",
+  "means.w2": "He does not notice who leaves with the sheep.",
+  "means.w3": "She wins years without saying no.",
+  "means.w4": "The people of Troy pull the danger into the city.",
+  "means.w5": "The rags hide who he is.",
+  "means.w6": "She tests him by a false remark.",
+  "means.w7": "The suitors must not notice the plan.",
+  "means.w8": "The guards believe that he is alone and harmless.",
+  "means.w9": "The guards see a baby, not a bow.",
+  "means.w10": "Anger is held back until there is a way out.",
+  "means.w11": "He would like to strike and does not, not yet.",
+  "means.w12": "He makes sure that his later wish cannot win.",
+  "means.w13": "He would like to greet the dog and keeps still.",
+  "means.w14": "The great offer does not move him from his goal.",
+  "means.w15": "Penelope holds back joy until there is proof.",
+  "means.w16": "The news burns, and he keeps it in.",
+  "means.w17": "Hunger is strong, and she holds it back.",
+  "means.w18": "The anger is there and does not take over.",
+  "means.w19": "Without the gift they could not sail straight home.",
+  "means.w20": "Without Hermes he would not know the plant.",
+  "means.w21": "They bring him the last stretch.",
+  "means.w22": "The knowledge comes from her.",
+  "means.w23": "He shares although he has little.",
+  "means.w24": "Nausicaa opens the door for him.",
+  "means.w25": "The push comes from the goddess.",
+  "means.w26": "The rope comes from others.",
+  "means.w27": "He does not have to stand alone.",
+  "means.w28": "Now the giant can curse him by name, and Poseidon hears it.",
+  "means.w29": "The winds blow them all the way back.",
+  "means.w30": "The ship is lost, and all of them but Odysseus.",
+  "means.w31": "So the stop at the Cicones costs many lives.",
+  "means.w32": "His men wanted to leave in time.",
+  "means.w33": "So Elpenor dies on Circe’s island.",
+  "means.w34": "The rocks were on the map.",
+  "means.w35": "Nobody forced him to leave.",
+  "means.w36": "Checking would have been easy.",
+  "order1": "Think of the first adventures. In which order do they happen?",
+  "order1.why": "From Troy he drifts from one coast to the next; the bag of winds comes after the giant.",
+  "order2": "Think of the later adventures. In which order do they happen?",
+  "order2.why": "Circe warns them of what comes, and after the cattle Odysseus is alone.",
+  "order3": "Think of the poem from the first book on. In which order is it told?",
+  "order3.why": "The poem starts near the end; the giant and the Sirens come later, told by Odysseus at a feast.",
+  "order4": "In which order do people recognize Odysseus on Ithaca?",
+  "order4.why": "The circle grows from the son to the wife and the father; some find out by themselves.",
+  "order5": "Think of the giant’s cave. In which order does it happen?",
+  "order5.why": "The false name must come before the wound, and the real name comes too soon."
+ }
+}

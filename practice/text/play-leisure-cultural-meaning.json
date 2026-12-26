@@ -1,0 +1,210 @@
+{
+ "title": "Play and free time",
+ "intro": "You are learning what games and free time can show about what people care about. You also learn how much one game does not show.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which it is.",
+   "next": "Ask what this very rule rewards."
+  },
+  "only-winning": {
+   "means": "You may think every game is about winning. Many known games are.",
+   "next": "Ask who gains by this rule, and what if nobody won."
+  },
+  "luck-taken-for-skill": {
+   "means": "You mixed up luck and skill. Both decide who wins.",
+   "next": "Ask whether practice helps with this rule."
+  },
+  "names-the-topic-not-the-rule": {
+   "means": "You looked at the ball or the board, not at the rule. The thing is easy to see.",
+   "next": "Cover the name of the game and read only the rule."
+  },
+  "one-game-one-nation": {
+   "means": "You took one game for a whole people. Travel books can talk like that.",
+   "next": "Ask who there does not play it, or plays it another way."
+  },
+  "play-is-useless": {
+   "means": "You may think play means nothing. It is not work.",
+   "next": "Ask what players learn, show or share."
+  },
+  "play-is-a-lesson": {
+   "means": "You may think play is only for learning. School likes to say so.",
+   "next": "Ask why players go on when they know it all."
+  },
+  "true-form": {
+   "means": "You may think a game has one true form. The rule book looks final.",
+   "next": "Ask who wrote it, and what came before."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "what-is-the-game-about": {
+   "title": "What does it reward?",
+   "about": "This checks that you can tell what a rule of a game puts first."
+  },
+  "how-much-does-it-show": {
+   "title": "How much does it show?",
+   "about": "This checks that you can tell what a case of play shows and what it does not."
+  },
+  "change-the-rules": {
+   "title": "Change the rules",
+   "materials": "what the game needs, or only paper to plan it",
+   "setup": "Take {game}. You will change one rule.",
+   "say": "What does the game put first now: skill, luck, being together, a fair chance, or something else?\nChange one rule so that it puts {aim} first.\nPlay it, or play it in your head for five rounds.\nWhat happens to the player who was always best?\nWrite the old rule and the new one side by side. What does each say about what matters?",
+   "safety": "Clear the floor for running games. No pushing.",
+   "watch": [
+    {
+     "see": "If the new rule changes the topic only:",
+     "means": "Another ball or board does not change what counts.",
+     "next": "Ask what brings the win now."
+    },
+    {
+     "see": "If the game stops working:",
+     "means": "That happens, and makers of games try many times.",
+     "next": "Take half of the change back."
+    },
+    {
+     "see": "If you want to change three rules:",
+     "means": "Then you cannot tell what did it.",
+     "next": "Change one rule, then play."
+    },
+    {
+     "see": "If players quarrel about the new rule:",
+     "means": "They care, so it matters to them.",
+     "next": "Let each say what the rule should protect."
+    }
+   ]
+  },
+  "invent-a-game": {
+   "title": "Invent a game",
+   "materials": "paper, a pencil and small things such as buttons or stones",
+   "setup": "A group that you make up prizes this above all: {prize}. Which game would they play?",
+   "say": "Write the rules in at most seven lines: players, goal, turns and end.\nThe prized thing must bring the win, or make winning unimportant.\nAdd one custom around the game: a greeting, a song or a meal.\nAdd how the young learn it.\nA visitor sees one round and draws a false conclusion. Which one? One idea: “{false}.”",
+   "safety": "Keep small things away from children under 3 and from anybody who puts things in the mouth.",
+   "watch": [
+    {
+     "see": "If the rules only talk about the prize:",
+     "means": "Nobody has to do it.",
+     "next": "Build it into a move."
+    },
+    {
+     "see": "If the visitor's mistake is silly:",
+     "means": "Real mistakes sound sensible.",
+     "next": "Let the visitor see a part and take it for the whole."
+    },
+    {
+     "see": "If it looks like a game you know:",
+     "means": "Most games grow from others.",
+     "next": "Say what you took over and what is new."
+    }
+   ],
+   "values": {
+    "they talk all the time because they cannot sit still": "They talk all the time because they cannot sit still",
+    "they are too slow to win": "They are too slow to win",
+    "the leader is weak because she waits": "The leader is weak because she waits",
+    "nothing is serious to them": "Nothing is serious to them"
+   }
+  }
+ },
+ "lines": {
+  "value": "What does this rule put first? Tap one. Then tap the check mark.",
+  "value.s": "Skill and practice.",
+  "value.l": "Luck.",
+  "value.t": "Being together.",
+  "value.f": "A fair chance for all.",
+  "value.s1": "Points for difficulty reward practice.",
+  "value.s2": "Staying power comes with training.",
+  "value.s3": "Clean turns are learned.",
+  "value.s4": "Nothing is left to luck, so thinking ahead decides.",
+  "value.s5": "One shot asks for a trained hand.",
+  "value.s6": "Knowing by heart takes work.",
+  "value.s7": "Only practice helps here.",
+  "value.s8": "The hand has to learn the right push.",
+  "value.l1": "Nobody can practice a six.",
+  "value.l2": "The pile decides, not the player.",
+  "value.l3": "The wheel does not know who is good.",
+  "value.l4": "The bean could be in any piece.",
+  "value.l5": "Heads or tails, whatever you know.",
+  "value.l6": "The straws look alike.",
+  "value.l7": "What you get is chance.",
+  "value.l8": "Where you land comes from the die.",
+  "value.t1": "The ring is the point. Nobody leaves it.",
+  "value.t2": "Everybody meets everybody.",
+  "value.t3": "The meal belongs to the game.",
+  "value.t4": "The song needs all of them.",
+  "value.t5": "The rule makes two crews one.",
+  "value.t6": "Those who are first wait.",
+  "value.t7": "They keep something going with one another.",
+  "value.t8": "The story belongs to all.",
+  "value.f1": "The start is made harder for the stronger one.",
+  "value.f2": "The same trouble for both.",
+  "value.f3": "The cutter gains nothing by cutting unevenly.",
+  "value.f4": "A head start evens out the race.",
+  "value.f5": "Help for whoever is behind.",
+  "value.f6": "Time is given to even out the boats.",
+  "value.f7": "Nobody knows more than the other.",
+  "value.f8": "A doubtful point favors nobody.",
+  "show.i1": "What does the case show? Tap one. Then tap the check mark.",
+  "show.i1.why": "The new rules fit what a match was for there: rivalry without war, and hosting guests.",
+  "show.i2": "What may the match be about, if not the result? Tap one. Then tap the check mark.",
+  "show.i2.why": "The guests win when they are the hosts. The dances and the feast matter.",
+  "show.i3": "What goes too far? Tap one. Then tap the check mark.",
+  "show.i3.why": "Many there never ride, and riders may be careful people.",
+  "show.i4": "Which case weakens it? Tap one. Then tap the check mark.",
+  "show.i4.why": "If the same game is loved everywhere, it cannot mark one people.",
+  "show.i5": "What changed? Tap one. Then tap the check mark.",
+  "show.i5.why": "The same play can be banned and then celebrated.",
+  "show.i6": "Which word goes too far? Tap one. Then tap the check mark.",
+  "show.i6.why": "It is often told so. Scholars disagree about how it began.",
+  "show.i7": "What does the text say play can do? Tap one. Then tap the check mark.",
+  "show.i7.why": "A game can hold a story that people do not want to lose.",
+  "show.i8": "What are they practicing? Tap one. Then tap the check mark.",
+  "show.i8.why": "In play they correct each other as people do in shops.",
+  "show.i9": "Which case is hard to explain that way? Tap one. Then tap the check mark.",
+  "show.i9.why": "The pilot needs no training. He plays for the joy of it.",
+  "show.i10": "Which case fits least? Tap one. Then tap the check mark.",
+  "show.i10.why": "Forced play loses the first mark: free.",
+  "show.i11": "Which mark of play is in doubt? Tap one. Then tap the check mark.",
+  "show.i11.why": "It may be work and play at the same time. That is why people argue about it.",
+  "show.i12": "What differs? Tap one. Then tap the check mark.",
+  "show.i12.why": "What counts as a good use of free time is learned.",
+  "show.i13": "What would you ask first? Tap one. Then tap the check mark.",
+  "show.i13.why": "Free time depends on how work at home is shared.",
+  "show.i14": "What breaks the claim? Tap one. Then tap the check mark.",
+  "show.i14.why": "Work and rest were mixed in other ways. The free weekend for many is newer.",
+  "show.i15": "Which case breaks it? Tap one. Then tap the check mark.",
+  "show.i15.why": "For the herders work and pastime are not two blocks of the day.",
+  "show.i16": "What does the rule do? Tap one. Then tap the check mark.",
+  "show.i16.why": "A small rule can protect the group from quarrels.",
+  "show.i17": "What does the game train? Tap one. Then tap the check mark.",
+  "show.i17.why": "The rule rewards words.",
+  "show.i18": "What does it show? Tap one. Then tap the check mark.",
+  "show.i18.why": "Watch how it is played, not only the rule book.",
+  "show.i19": "What should come before such a claim? Tap one. Then tap the check mark.",
+  "show.i19.why": "One match shows one match.",
+  "show.i20": "What does the case show? Tap one. Then tap the check mark.",
+  "show.i20.why": "Makers and players give a game its meaning.",
+  "show.i21": "What may matter more than the result? Tap one. Then tap the check mark.",
+  "show.i21.why": "They came to be part of something.",
+  "show.i22": "Which case breaks it? Tap one. Then tap the check mark.",
+  "show.i22.why": "There the game does a job in real life.",
+  "show.i23": "What is wrong? Tap one. Then tap the check mark.",
+  "show.i23.why": "Ask several people. Answers may differ.",
+  "show.i24": "Which hasty judgment should you avoid? Tap one. Then tap the check mark.",
+  "show.i24.why": "Play can comfort and keep people awake through the night.",
+  "show.i25": "What is the quarrel about? Tap one. Then tap the check mark.",
+  "show.i25.why": "It is about whose pastime deserves a place.",
+  "show.i26": "Which sentence is right? Tap one. Then tap the check mark.",
+  "show.i26.why": "No one version is the real one.",
+  "show.i27": "What does the rule put first? Tap one. Then tap the check mark.",
+  "show.i27.why": "What brings the win shows what the game puts first.",
+  "show.i28": "What do you believe more, words or act? Tap one. Then tap the check mark.",
+  "show.i28.why": "Look at what is rewarded and punished.",
+  "show.i29": "Which step fails? Tap one. Then tap the check mark.",
+  "show.i29.why": "One can work hard all week and enjoy a roll of the dice.",
+  "show.i30": "What should the label do? Tap one. Then tap the check mark.",
+  "show.i30.why": "What it is depends on what people do with it."
+ }
+}

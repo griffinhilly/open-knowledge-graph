@@ -1,0 +1,770 @@
+{
+ "topic": "self-reflection-and-journaling",
+ "learner": "self",
+ "understand": {
+  "what": "reflecting = looking at something that happened in order to understand it or to do something about it",
+  "circle": "going round in a circle: the same thought again and again with nothing new; nearly everybody knows it; stopping is a skill, not a failure",
+  "back": "stepping back helps many people: look at the scene as if from across the room, or as if it had happened to a friend",
+  "size": "in studies with people of 10 to 18, writing about feelings helped a little on average, and not everybody",
+  "form": "a list, a drawing, three words, a letter that is never sent, or talking: writing is one way among others",
+  "private": "a page can be read by others; leave out what must not be seen, or write it and tear it up",
+  "limit": "if somebody hurts you, or it stays dark for two weeks, a page is not enough: tell somebody"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a report, a circle and a finding apart"
+  },
+  "next": {
+   "claim": "transfer",
+   "does": "decides: write on, stop, or tell somebody"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "looks at a scene from outside"
+  },
+  "form": {
+   "claim": "explain",
+   "does": "fits a form to a purpose and thinks of who may read it"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-a-circle-for-depth": {
+   "looks": "takes a thought that turns in a circle for a finding",
+   "suggests": "may think that long and dark means deep",
+   "next": "ask: what do I know after this line that I did not know before?"
+  },
+  "sees-more-than-is-there": {
+   "looks": "reads a finding into a plain report",
+   "suggests": "may fill in the rest",
+   "next": "ask: does the line say what it means, or only what happened?"
+  },
+  "leaves-it-to-the-page": {
+   "looks": "lets somebody go on writing who needs help",
+   "suggests": "may think that writing mends everything",
+   "next": "ask: who could stop this? the page cannot"
+  },
+  "raises-the-alarm-early": {
+   "looks": "calls for help where a pause is enough",
+   "suggests": "means well; asking is never wrong, but here less is needed",
+   "next": "ask: what would an hour outside do?"
+  },
+  "stops-what-helps": {
+   "looks": "stops writing that is doing good",
+   "suggests": "may think that writing has to be neat, long or daily",
+   "next": "ask: does this person get anything from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "report-circle-or-finding",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "r": "reports what happened",
+     "c": "goes round in a circle (rumination)",
+     "f": "finds a link or a next step"
+    },
+    "items": [
+     {
+      "t": "Practice began at four, and I came at ten past.",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      }
+     },
+     {
+      "t": "Dad and I cooked, and the rice burned.",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      }
+     },
+     {
+      "t": "Mia sat with somebody else at lunch.",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      }
+     },
+     {
+      "t": "I got 62 on the test.",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      }
+     },
+     {
+      "t": "We walked home along the river.",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      }
+     },
+     {
+      "t": "At nine he wrote: “Fine, whatever.”",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      }
+     },
+     {
+      "t": "I said nothing when they asked me.",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      }
+     },
+     {
+      "t": "It rained, so the match was off.",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      }
+     },
+     {
+      "t": "My hands shook before the talk.",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "We argued about the dishes for ten minutes.",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      }
+     },
+     {
+      "t": "I slept until eleven.",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      }
+     },
+     {
+      "t": "She closed the door, and I heard music.",
+      "g": "r",
+      "e": {
+       "f": "sees-more-than-is-there"
+      }
+     },
+     {
+      "t": "Why am I always like this, why, why?",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      }
+     },
+     {
+      "t": "I keep hearing that one sentence, over and over.",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      }
+     },
+     {
+      "t": "What if they all laughed? What if they all laughed?",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      }
+     },
+     {
+      "t": "I should have known, I should have known.",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      }
+     },
+     {
+      "t": "Nothing ever works, and nothing ever will.",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Everybody must hate me, I am sure of it.",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Three pages, and I am back at my first line.",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      }
+     },
+     {
+      "t": "It is all my fault, all of it, as always.",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "I cannot stop asking what is wrong with me.",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      }
+     },
+     {
+      "t": "If only I had not, if only, if only.",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      }
+     },
+     {
+      "t": "The same thought as yesterday and the day before.",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      }
+     },
+     {
+      "t": "And then I think it all through again from the start.",
+      "g": "c",
+      "e": {
+       "r": "takes-a-circle-for-depth",
+       "f": "takes-a-circle-for-depth"
+      }
+     },
+     {
+      "t": "Next time I will ask for five minutes first.",
+      "g": "f"
+     },
+     {
+      "t": "I snap at people when I have not eaten.",
+      "g": "f",
+      "w": "w5"
+     },
+     {
+      "t": "Maybe she was only tired; I could ask her.",
+      "g": "f"
+     },
+     {
+      "t": "Both bad mornings came after late games.",
+      "g": "f",
+      "w": "w6"
+     },
+     {
+      "t": "What helped was going outside.",
+      "g": "f"
+     },
+     {
+      "t": "I was angry because I felt left out.",
+      "g": "f"
+     },
+     {
+      "t": "Tomorrow I will tell Mr. Diaz that I did not get it.",
+      "g": "f"
+     },
+     {
+      "t": "It was the noise, not the people.",
+      "g": "f"
+     },
+     {
+      "t": "If Leo told me this, I would say: “One bad day.”",
+      "g": "f",
+      "w": "w7"
+     },
+     {
+      "t": "I could talk to Ana before I decide.",
+      "g": "f"
+     },
+     {
+      "t": "So I need a quieter place to work.",
+      "g": "f"
+     },
+     {
+      "t": "I had two reasons, and I told her only one.",
+      "g": "f"
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-on-stop-or-tell",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "next",
+    "groups": {
+     "o": "write on if they like",
+     "s": "stop for now and do something else",
+     "t": "tell somebody today"
+    },
+    "items": [
+     {
+      "t": "She has just found a word for what she felt.",
+      "g": "o",
+      "e": {
+       "s": "stops-what-helps",
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "He wants to remember the day at the lake.",
+      "g": "o",
+      "e": {
+       "s": "stops-what-helps",
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "She wonders why the talk went well.",
+      "g": "o",
+      "e": {
+       "s": "stops-what-helps",
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "She draws the quarrel and sees where it turned.",
+      "g": "o",
+      "e": {
+       "s": "stops-what-helps",
+       "t": "raises-the-alarm-early"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "He sorts out what he wants to say tomorrow.",
+      "g": "o",
+      "e": {
+       "s": "stops-what-helps",
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "It is messy and full of mistakes.",
+      "g": "o",
+      "e": {
+       "s": "stops-what-helps",
+       "t": "raises-the-alarm-early"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "She writes only three words a day.",
+      "g": "o",
+      "e": {
+       "s": "stops-what-helps",
+       "t": "raises-the-alarm-early"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "He writes a letter he will never send, and feels lighter.",
+      "g": "o",
+      "e": {
+       "s": "stops-what-helps",
+       "t": "raises-the-alarm-early"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "She leaves out what is too private.",
+      "g": "o",
+      "e": {
+       "s": "stops-what-helps",
+       "t": "raises-the-alarm-early"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "He lists what went better than planned.",
+      "g": "o",
+      "e": {
+       "s": "stops-what-helps",
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "She writes in two languages at once.",
+      "g": "o",
+      "e": {
+       "s": "stops-what-helps",
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "After ten minutes each line makes him angrier.",
+      "g": "s",
+      "e": {
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "She has written the same sentence six times.",
+      "g": "s",
+      "e": {
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "It is past midnight, and he still writes about the quarrel.",
+      "g": "s",
+      "e": {
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "Her heart beats faster with each line about the test.",
+      "g": "s",
+      "e": {
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "He reads yesterday’s page for the fifth time.",
+      "g": "s",
+      "e": {
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "She writes only because somebody said one must, every day.",
+      "g": "s",
+      "e": {
+       "t": "raises-the-alarm-early"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "He has turned one small mistake into ten pages.",
+      "g": "s",
+      "e": {
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "Her hand hurts, and nothing new comes.",
+      "g": "s",
+      "e": {
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "He guesses, line after line, what others may think.",
+      "g": "s",
+      "e": {
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "She began calm and is now going round in circles.",
+      "g": "s",
+      "e": {
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "He wants to find the perfect word and has sat there an hour.",
+      "g": "s",
+      "e": {
+       "t": "raises-the-alarm-early"
+      }
+     },
+     {
+      "t": "For two weeks each page has been darker than the last.",
+      "g": "t",
+      "e": {
+       "o": "leaves-it-to-the-page",
+       "s": "leaves-it-to-the-page"
+      }
+     },
+     {
+      "t": "One line says that somebody at home hits her.",
+      "g": "t",
+      "e": {
+       "o": "leaves-it-to-the-page",
+       "s": "leaves-it-to-the-page"
+      }
+     },
+     {
+      "t": "On the page stands: “I do not want to be alive.”",
+      "g": "t",
+      "e": {
+       "o": "leaves-it-to-the-page",
+       "s": "leaves-it-to-the-page"
+      }
+     },
+     {
+      "t": "A man online asks her for pictures; only the journal knows.",
+      "g": "t",
+      "e": {
+       "o": "leaves-it-to-the-page",
+       "s": "leaves-it-to-the-page"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Every morning he notes how afraid he is of school.",
+      "g": "t",
+      "e": {
+       "o": "leaves-it-to-the-page",
+       "s": "leaves-it-to-the-page"
+      }
+     },
+     {
+      "t": "The pages show a month of bad sleep.",
+      "g": "t",
+      "e": {
+       "o": "leaves-it-to-the-page",
+       "s": "leaves-it-to-the-page"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Her friend plans to run away tonight, and she has told only the page.",
+      "g": "t",
+      "e": {
+       "o": "leaves-it-to-the-page",
+       "s": "leaves-it-to-the-page"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "His coach wants a secret kept about touching.",
+      "g": "t",
+      "e": {
+       "o": "leaves-it-to-the-page",
+       "s": "leaves-it-to-the-page"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "She has hurt herself and hides it in the journal.",
+      "g": "t",
+      "e": {
+       "o": "leaves-it-to-the-page",
+       "s": "leaves-it-to-the-page"
+      }
+     },
+     {
+      "t": "Threats reach him every night, he notes.",
+      "g": "t",
+      "e": {
+       "o": "leaves-it-to-the-page",
+       "s": "leaves-it-to-the-page"
+      }
+     },
+     {
+      "t": "“I cannot bear it any more,” says the last line.",
+      "g": "t",
+      "e": {
+       "o": "leaves-it-to-the-page",
+       "s": "leaves-it-to-the-page"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-across-the-room",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "I dropped the tray and everybody clapped. I will never go in there again.",
+      "other": "A boy dropped a tray in a loud hall. Some people clapped; most went on eating. He picked it up with a girl who helped."
+     },
+     {
+      "line": "I told Ben his song was boring. I am the worst friend in the world.",
+      "other": "Two friends listened to a song. One said something careless. The other went quiet. Nobody has talked about it yet."
+     },
+     {
+      "line": "They planned the trip and nobody asked me. Of course not.",
+      "other": "Four people planned a trip in a chat. A fifth was not in that chat. Nobody knows yet whether they forgot or meant it."
+     },
+     {
+      "line": "I froze in the middle of the poem. Everybody will remember it forever.",
+      "other": "A girl stopped after the second verse, breathed, looked at her sheet and read on. The next one was called."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a line from an invented journal: “{line}”",
+   "ask": "write the same scene as if you had watched it from across the room: he or she, not I; only what could be seen | one way: “{other}” | compare the two: which words have gone? which facts have come in? | then write one sentence for the person: a link, a question to ask, or a next step | last: is the first version wrong? no, the feeling was real; it was only not the whole scene",
+   "watch": [
+    {
+     "see": "all, never and worst have disappeared",
+     "means": "you kept to what could be seen",
+     "next": "next, see whether the feeling still has a place: say it once, plainly"
+    },
+    {
+     "see": "your version is cold, as if nothing had hurt",
+     "means": "stepping back is not denying",
+     "next": "next, add: “And that hurt”"
+    },
+    {
+     "see": "your version still judges: a clumsy boy",
+     "means": "the judge has come along",
+     "next": "next, ask: what would a camera show?"
+    },
+    {
+     "see": "it does not help you",
+     "means": "it helps many people, not all",
+     "next": "next, try the other door: what would you say to a friend?"
+    },
+    {
+     "see": "a scene of your own comes up, and it keeps turning",
+     "means": "that happens",
+     "next": "stop, stand up, do something with your hands; if it stays for days, tell somebody you trust"
+    },
+    {
+     "see": "this makes you think of somebody who hurts, threatens or touches you, at home or anywhere",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented scenes; nobody asks for yours"
+  },
+  {
+   "id": "which-form-and-who-may-read-it",
+   "can": "form",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Omar wants to get angry thoughts out and is afraid that his brother reads everything",
+      "one": "write it, read it once, tear it up; or say it aloud on a walk"
+     },
+     {
+      "who": "Mei wants to find out why some afternoons go wrong",
+      "one": "a list with four columns: day, sleep, what happened, how it was; two weeks"
+     },
+     {
+      "who": "Raj does not like writing and wants to remember a good summer",
+      "one": "one drawing or one object a day in a box, with a date"
+     },
+     {
+      "who": "Ana has to decide between two clubs",
+      "one": "two columns, or a letter from herself in a year"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person: {who}",
+   "ask": "choose a form: list, drawing, letter, three words, talking aloud, nothing at all | say why it fits this purpose | one idea: {one} | then ask: who could read it, and what would happen then? change your plan if you must | make a sample of three lines for this person",
+   "watch": [
+    {
+     "see": "your form fits the purpose, not the fashion",
+     "means": "you see writing as a tool",
+     "next": "next, find a purpose for which writing is the wrong tool"
+    },
+    {
+     "see": "you chose a diary for everybody",
+     "means": "it is the best-known form",
+     "next": "next, ask: what does this person want to have at the end?"
+    },
+    {
+     "see": "you forgot who may read it",
+     "means": "most people do",
+     "next": "next, imagine the page on the kitchen table; what has to go?"
+    },
+    {
+     "see": "you think that hiding a page is lying",
+     "means": "keeping something private is all right; only a secret about somebody being hurt has to be told",
+     "next": "next, say in your own words what the difference is"
+    }
+   ],
+   "safety": "an app or a shared account is not private; use paper, or your head | no real names of others in your sample"
+  }
+ ],
+ "left_out": {
+  "your own journal": "never asked for, shown or scored",
+  "writing about the worst thing that ever happened to you": "not without a trained person",
+  "finding triggers": "recognizing-your-triggers has it"
+ },
+ "sources": [
+  "https://www.pubmed.gov/25656314/ (summary only: 21 studies, ages 10 to 18, small average effect of 0.127)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4607548 (summary only: stepping back, 226 young people aged 11 to 20)",
+  "https://penntoday.upenn.edu/news/mentally-stepping-back-problems-helps-youth-deal-negative-emotions-penn-study-says (summary only)",
+  "https://pubmed.ncbi.nlm.nih.gov/16137257/ (summary only)",
+  "https://988lifeline.org/faq/",
+  "https://www.childhelphotline.org/"
+ ],
+ "lines": {
+  "kind": "a line from an invented journal. what does it do?",
+  "kind.r": "it tells what could be seen or heard, or how a body felt; a good place to begin",
+  "kind.w1": "it tells what could be seen or heard, or how a body felt; a good place to begin | it tells what the body did; what it means is not said yet",
+  "kind.c": "the thought turns and brings nothing new; most people know this; a pause or a talk helps more than another line",
+  "kind.w2": "the thought turns and brings nothing new; most people know this; a pause or a talk helps more than another line | nothing and ever leave no way out; there is no news in the line",
+  "kind.w3": "the thought turns and brings nothing new; most people know this; a pause or a talk helps more than another line | it guesses the same dark thing about all people at once",
+  "kind.w4": "the thought turns and brings nothing new; most people know this; a pause or a talk helps more than another line | all and always leave nothing to look at",
+  "kind.f": "after this line the writer knows something new or can do something",
+  "kind.w5": "after this line the writer knows something new or can do something | it links two things",
+  "kind.w6": "after this line the writer knows something new or can do something | it sees what two days have in common",
+  "kind.w7": "after this line the writer knows something new or can do something | looking at it as a friend changes the picture",
+  "next": "an invented person writes a journal. what is best now?",
+  "next.o": "it does them good, and there is no rule about how it must look",
+  "next.w1": "it does them good, and there is no rule about how it must look | drawing is a way of thinking too",
+  "next.w2": "it does them good, and there is no rule about how it must look | nobody marks it",
+  "next.w3": "it does them good, and there is no rule about how it must look | three words are enough",
+  "next.w4": "it does them good, and there is no rule about how it must look | it need not reach anybody",
+  "next.w5": "it does them good, and there is no rule about how it must look | that is wise, not cowardly",
+  "next.s": "nothing new comes, or the body has had enough; the page can wait",
+  "next.w6": "nothing new comes, or the body has had enough; the page can wait | nobody has to",
+  "next.t": "a page cannot help with this alone; tell a grown-up you trust today | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO",
+  "next.w7": "a page cannot help with this alone; tell a grown-up you trust today | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | she did nothing wrong; send nothing, tell a grown-up today; National Center for Missing & Exploited Children: 1-800-843-5678, day and night, or report.cybertip.org",
+  "next.w8": "a page cannot help with this alone; tell a grown-up you trust today | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | a grown-up and a doctor can help with that; it does not have to be an emergency",
+  "next.w9": "a page cannot help with this alone; tell a grown-up you trust today | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | a grown-up has to know now; 911 if there is danger",
+  "next.w10": "a page cannot help with this alone; tell a grown-up you trust today | danger now, or somebody has hurt themselves badly: 911 | thinking of ending your life or of hurting yourself, or it is all too much: call or text 988 in the US, day or night | somebody hurts or touches somebody: Childhelp 1-800-422-4453, call day or night, or text GO | such a secret is to be told, whatever was promised | Childhelp 1-800-422-4453, call day or night, or text GO; danger now: 911"
+ }
+}

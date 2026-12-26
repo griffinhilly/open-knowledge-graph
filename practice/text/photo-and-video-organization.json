@@ -1,0 +1,220 @@
+{
+ "title": "Sorting photos and videos",
+ "intro": "You are learning to sort your pictures, choose the best and know what each file carries.",
+ "errors": {
+  "fears-each-step": {
+   "means": "You may think everything is gone at once, perhaps after losing something before.",
+   "next": "Ask whether there is a trash or a copy that does not match by itself."
+  },
+  "mixes-the-two-places": {
+   "means": "You may be mixing up what stays on the phone and what stays online.",
+   "next": "Draw two boxes and cross out the photo where it goes."
+  },
+  "mirror-is-a-backup": {
+   "means": "You may think the online photos stay when you delete on the phone.",
+   "next": "Ask whether it matches by itself. Then it matches your mistake too."
+  },
+  "believes-the-file": {
+   "means": "You may think the file knows who, why or what.",
+   "next": "Ask which part of the camera could know that."
+  },
+  "overlooks-what-is-inside": {
+   "means": "You may not be thinking of the date and place inside the file.",
+   "next": "Ask how the app can show it on a map."
+  },
+  "keeps-or-sends-all": {
+   "means": "You may be taking the biggest heap for the best album.",
+   "next": "Ask which one you would show."
+  }
+ },
+ "tasks": {
+  "where-is-it-still": {
+   "title": "Where is it still?",
+   "about": "This checks that you can say where a photo lies after a step."
+  },
+  "what-does-it-know": {
+   "title": "What does it know?",
+   "about": "This checks that you know what a photo file holds and what you add."
+  },
+  "eight-out-of-thirty": {
+   "title": "Eight out of thirty",
+   "materials": "paper, a pencil",
+   "setup": "Event: {e}\nThe album is for: {w}\nDraw a small frame per picture and write in what it shows.",
+   "say": "Choose eight from what there is. Order them by time, or in a way that tells it better. Write a line under each saying what the reader cannot see. Which part of the story has no picture? Write what you would take next time. Name the folder and first file: year, month, event and number.",
+   "watch": [
+    {
+     "see": "If five of your eight show the same thing:",
+     "means": "The heap was largest there.",
+     "next": "Ask what the reader would miss without the fifth."
+    },
+    {
+     "see": "If your lines only repeat the picture:",
+     "means": "The reader can see that.",
+     "next": "Write who, when or what happened just before."
+    },
+    {
+     "see": "If your order is not by time:",
+     "means": "That can be stronger.",
+     "next": "Ask whether the reader gets lost."
+    },
+    {
+     "see": "If you would rather use your own pictures:",
+     "means": "That is fine.",
+     "next": "Leave out people who would not want it, and ask them."
+    }
+   ],
+   "values": {
+    "a day at a lake: bus, hike, lunch, a storm, the way home; 30 pictures: 14 of the lake, 6 of lunch, 5 of clouds, 3 of people from behind, 2 of a boot": "a day at a lake with a bus, a hike, lunch, a storm and the way home. Of 30 pictures, 14 show the lake, 6 lunch, 5 clouds, 3 people from behind and 2 a boot.",
+    "a friend who was ill that day": "a friend who was ill that day",
+    "a play at school: painting the set, a rehearsal, the night, the applause; 30 pictures: 18 of the stage from far away, 7 of paint pots, 4 of the audience, 1 of somebody’s hands before the start": "a school play with set painting, a rehearsal, the night and applause. Of 30 pictures, 18 show the far-off stage, 7 paint pots, 4 the audience and 1 somebody’s hands.",
+    "the people who sewed the costumes": "the people who sewed the costumes",
+    "a garden from March to August; 30 pictures: 20 of tomatoes in August, 4 of bare soil, 5 of a snail, 1 of all the neighbors": "a garden from March to August. Of 30 pictures, 20 show August tomatoes, 4 bare soil, 5 a snail and 1 all the neighbors.",
+    "somebody who wants to start a garden": "somebody who wants to start a garden",
+    "a drum from a tree trunk to a concert; 30 pictures: 3 of the wood, 16 of carving, 9 of the skin being stretched, 2 of the concert": "a drum, from tree trunk to concert. Of 30 pictures, 3 show the wood, 16 carving, 9 stretching the skin and 2 the concert.",
+    "a person who has never seen a drum made": "a person who has never seen a drum made"
+   }
+  },
+  "before-it-leaves": {
+   "title": "Before it leaves",
+   "materials": "paper, a pencil",
+   "setup": "Picture: {p}\nGoing to: {t}",
+   "say": "Answer in four short lines: What can be seen? What is stored unseen? Who is in it, and were they asked? Where could it travel next? Decide: send, change first or do not send. Compare:\n{c}\nWhat would change your answer? Write your own three questions for next time.",
+   "safety": "Use made-up pictures only, and send nothing. If somebody asks for pictures of your body, or threatens you with one, send nothing more and pay nothing. Keep the messages, report the account to the site, then block it. Tell a grown-up you trust today. It is never your fault, also when you have sent something. In the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org. Free help to take pictures down without uploading them: takeitdown.ncmec.org.",
+   "watch": [
+    {
+     "see": "If you think only of the stored place:",
+     "means": "A sign, uniform or window can tell it too.",
+     "next": "Look at the edges of the picture."
+    },
+    {
+     "see": "If you say it is only the class:",
+     "means": "Each of them can send it on.",
+     "next": "Ask how many people that could be."
+    },
+    {
+     "see": "If you always say not to send:",
+     "means": "That is safe, but sharing can be a joy.",
+     "next": "Ask what small change would make it fine."
+    },
+    {
+     "see": "If you reach another answer:",
+     "means": "That is fine if you can say who might mind, and why.",
+     "next": "Imagine asking that person, and write their answer."
+    }
+   ],
+   "values": {
+    "a photo of your cat on a balcony; in the back a street sign and the number 14": "a photo of your cat on a balcony, with a street sign and the number 14 behind",
+    "a public page on cats": "a public page about cats",
+    "the picture itself shows where you live; cut out the back or take another; and take the stored location out": "The picture itself shows where you live. Crop the background or take another, and remove the stored place.",
+    "a group photo from a party; one friend looks away with red eyes": "a group photo from a party, where one friend looks away with red eyes",
+    "the chat of the class": "the class chat",
+    "ask the friend; somebody who was not asked cannot say no": "Ask your friend first, because someone who is not asked cannot say no.",
+    "a photo of a page from a library book": "a photo of a page from a library book",
+    "two partners in a school project": "two partners in a school project",
+    "little speaks against it; name the book": "Little speaks against it, so just name the book.",
+    "a film of a small cousin in the paddling pool": "a film of a small cousin in the paddling pool",
+    "relatives, in a group of 40 people": "relatives in a group of 40 people",
+    "a small child cannot decide; the parents do; and it is not for 40 people": "A young child cannot decide, so the parents do. It is not for 40 people."
+   }
+  }
+ },
+ "lines": {
+  "left": "Your photo is on your phone and online, kept the same by the app. Where is it after this step? Tap one. Then tap the check mark.",
+  "left.b": "The step deletes no picture.",
+  "left.o": "The step takes it out of one place, or keeps it in one.",
+  "left.t": "Both places are matched, so it goes to the trash in both.",
+  "left.w1": "An album is a list, and the photo stays where it is.",
+  "left.w2": "It leaves the list, not the phone.",
+  "left.w3": "Only a mark is added.",
+  "left.w4": "Your friend gets one more copy.",
+  "left.w5": "The turned picture is changed in both places and still there.",
+  "left.w6": "A search shows less, but it deletes nothing.",
+  "left.w7": "Now there is a third place as well.",
+  "left.w8": "Photos lie in storage that stays after a restart.",
+  "left.w9": "A print takes nothing away.",
+  "left.w10": "It only moves in the list.",
+  "left.w11": "Both places keep what they have.",
+  "left.w12": "Only the phone’s copy goes, and it stays online.",
+  "left.w13": "It is still there online.",
+  "left.w14": "It takes copies off the phone that are already online.",
+  "left.w15": "Only the phone has it.",
+  "left.w16": "The new photo is on the phone alone.",
+  "left.w17": "Nothing new goes up when the storage is full.",
+  "left.w18": "The help page names this way to keep it on the phone only.",
+  "left.w19": "They lie online until you load them.",
+  "left.w20": "The online copy does not depend on the phone.",
+  "left.w21": "The help page says this takes them offline and keeps them on the phone.",
+  "left.w22": "It goes up later.",
+  "left.w23": "Google and Apple keep it in the trash for 30 days.",
+  "left.w24": "The phone follows the website.",
+  "left.w25": "All devices with the account are matched.",
+  "left.w26": "Tidying the phone deletes them online as well.",
+  "left.w27": "The app cannot know that it was a slip.",
+  "left.w28": "The online place is a mirror, not a safe.",
+  "left.w29": "The other place follows once the phone is on and online.",
+  "left.w30": "“Recents” shows the one real picture, not a second one.",
+  "left.w31": "Look into the trash soon.",
+  "left.w32": "The question said “everywhere.”",
+  "left.w33": "Deleted pictures go from both places.",
+  "exif.i1": "How does it know the places? Tap one. Then tap the check mark.",
+  "exif.i1.why": "Many phones store the place if the camera is allowed to use it.",
+  "exif.i2": "What happens to the date inside? Tap one. Then tap the check mark.",
+  "exif.i2.why": "The name and the metadata are two different things.",
+  "exif.i3": "Where does the app put them? Tap one. Then tap the check mark.",
+  "exif.i3.why": "The file holds what the clock said, right or wrong.",
+  "exif.i4": "Which date does the file carry? Tap one. Then tap the check mark.",
+  "exif.i4.why": "The scanner cannot know the year, so put 1962 into the name.",
+  "exif.i5": "What is not in the file by itself? Tap one. Then tap the check mark.",
+  "exif.i5.why": "A camera measures time and light, and names come from people.",
+  "exif.i6": "What could go along unseen? Tap one. Then tap the check mark.",
+  "exif.i6.why": "Some apps remove it and some do not.",
+  "exif.i7": "Can somebody still find the place? Tap one. Then tap the check mark.",
+  "exif.i7.why": "Look at what can be seen, not only at what is stored.",
+  "exif.i8": "Which date and place does the new picture have? Tap one. Then tap the check mark.",
+  "exif.i8.why": "A screenshot is a new file.",
+  "exif.i9": "What can an app do without your help? Tap one. Then tap the check mark.",
+  "exif.i9.why": "The day is in the file, but what it meant is not.",
+  "exif.i10": "What does the name add that the file does not know? Tap one. Then tap the check mark.",
+  "exif.i10.why": "The month is in the file already, and the event comes from you.",
+  "exif.i11": "What have you lost? Tap one. Then tap the check mark.",
+  "exif.i11.why": "Google says photos above 16 megapixels are made smaller.",
+  "exif.i12": "What will happen some day? Tap one. Then tap the check mark.",
+  "exif.i12.why": "Check how full it is before a long trip.",
+  "exif.i13": "In August you notice an April photo deleted by mistake. Where is it? Tap one. Then tap the check mark.",
+  "exif.i13.why": "The drive does not match by itself, and the trash has been emptied.",
+  "exif.i14": "What is a good first round? Tap one. Then tap the check mark.",
+  "exif.i14.why": "Make the easy choices first, and the heap shrinks fast.",
+  "exif.i15": "How many tell the story? Tap one. Then tap the check mark.",
+  "exif.i15.why": "Choose the clearest, since the others say the same.",
+  "exif.i16": "What does your grandfather need that you do not? Tap one. Then tap the check mark.",
+  "exif.i16.why": "You remember it, and he sees only strangers by a lake.",
+  "exif.i17": "What does the album lack? Tap one. Then tap the check mark.",
+  "exif.i17.why": "An album tells what happened, so take each part next time.",
+  "exif.i18": "Should you keep it? Tap one. Then tap the check mark.",
+  "exif.i18.why": "What counts is not only how sharp it is.",
+  "exif.i19": "What do you do with it for the album? Tap one. Then tap the check mark.",
+  "exif.i19.why": "You took it, but your friend said no.",
+  "exif.i20": "Why does the video take more room? Tap one. Then tap the check mark.",
+  "exif.i20.why": "So look at videos first when a phone is full.",
+  "exif.i21": "What is the fault? Tap one. Then tap the check mark.",
+  "exif.i21.why": "Put the year on top and the event inside.",
+  "exif.i22": "What can you still not know from your side? Tap one. Then tap the check mark.",
+  "exif.i22.why": "You see only what others see, so remove the place first.",
+  "exif.i23": "Where is it now? Tap one. Then tap the check mark.",
+  "exif.i23.why": "“Cut” takes it away, while “copy” would leave it.",
+  "exif.i24": "Which step helps for good? Tap one. Then tap the check mark.",
+  "exif.i24.why": "Turn it off at the source, in the app’s settings.",
+  "exif.i25": "What is likely? Tap one. Then tap the check mark.",
+  "exif.i25.why": "Metadata are clues, not proof, so compare with other things.",
+  "exif.i26": "What is the danger? Tap one. Then tap the check mark.",
+  "exif.i26.why": "No camera data is needed, because the words give it away.",
+  "exif.i27": "Which is the best first step? Tap one. Then tap the check mark.",
+  "exif.i27.why": "Order can wait, but a lost phone cannot.",
+  "exif.i28": "What can you do in many photo apps? Tap one. Then tap the check mark.",
+  "exif.i28.why": "The app does not know what a picture means to you.",
+  "exif.i29": "How many files are there? Tap one. Then tap the check mark.",
+  "exif.i29.why": "Both may look into one place, so deleting can take both.",
+  "exif.i30": "What does the other person learn from the name? Tap one. Then tap the check mark.",
+  "exif.i30.why": "The folders do not travel with a single file."
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "title": "Identifying minerals",
+ "intro": "You are learning how to name a mineral by putting several of its properties together.",
+ "errors": {
+  "stops-after-one-note": {
+   "means": "This mineral fits only one of the two notes.",
+   "next": "Check it against the other note too."
+  },
+  "turns-the-scale-round": {
+   "means": "You may have turned the hardness scale round.",
+   "next": "The mineral with the higher number scratches the other."
+  },
+  "claims-too-much": {
+   "means": "You gave an exact answer although the tests leave it open.",
+   "next": "Ask whether it could be just above, and just below."
+  },
+  "claims-too-little": {
+   "means": "You said it stays open although the tests decide it.",
+   "next": "Compare with both ends of the range."
+  },
+  "takes-a-useless-test": {
+   "means": "You may have picked a test that gives the same result for both.",
+   "next": "Say what you would see with each of the two."
+  },
+  "reads-equal-steps": {
+   "means": "The scale looks like a ruler, but its steps are not equal.",
+   "next": "Read it only as who scratches whom."
+  }
+ },
+ "tasks": {
+  "your-own-key": {
+   "title": "Make your own key",
+   "materials": "paper, a pencil and this table.\nPyrite: hardness 6 to 6.5, metallic, greenish-black streak.\nMagnetite: 5.5 to 6.5, metallic, black streak, a magnet pulls it.\nHematite: 5.5 to 6.5, dark red streak.\nGalena: 2.5, metallic, gray streak, splits into cubes.\nGold: 2.5, metallic, yellow streak.\nHalite: 2 to 2.5, white streak, splits into cubes.\nCalcite: 3, white streak, splits into slanted boxes.\nFluorite: 4, white streak, splits in four directions.\nQuartz: 7, no streak on the tile.",
+   "setup": "Your minerals: {m}.",
+   "say": "Make a tree of yes-or-no questions that ends with one name on each branch. This tree is called a key.\nBegin with a question that cuts the list as nearly in half as you can.\nAsk nothing about the color of the lump, except as a hint.\nTest your tree: choose a mineral in secret and follow the branches.\nCompare with one that works: {s}.\nWhich question would fail if the lump were dirty or weathered, worn by air and water?",
+   "watch": [
+    {
+     "see": "If your first question picks out one mineral only:",
+     "means": "It works, but the tree gets long.",
+     "next": "Find a question that parts two from two."
+    },
+    {
+     "see": "If two minerals end on the same branch:",
+     "means": "You need one more property.",
+     "next": "Find the column of the table that tells them apart."
+    },
+    {
+     "see": "If you asked “is it hard?”:",
+     "means": "Hardness needs something to compare with.",
+     "next": "Name a thing, such as a coin or glass."
+    },
+    {
+     "see": "When your tree differs from the one given:",
+     "means": "Many trees are right.",
+     "next": "Test all your minerals on yours."
+    }
+   ],
+   "safety": "This is paper work. If you have real stones, only look at them and hold a magnet near. No scratching with glass or knives, no acid, no licking. Keep small magnets away from small children, because a swallowed magnet is an emergency.",
+   "values": {
+    "metallic luster? yes: what is the streak? greenish-black pyrite, yellow gold, gray galena; no: does it scratch glass? yes quartz, no halite": "\nDoes it have a metallic luster, or shine?\nYes: look at the streak. Greenish-black is pyrite, yellow is gold, gray is galena.\nNo: does it scratch glass? Yes is quartz, no is halite",
+    "streak dark red? hematite; if not: does a magnet pull it strongly? magnetite; if not: does a copper coin scratch it? galena, otherwise pyrite": "\nIs the streak dark red? Then it is hematite.\nIf not: does a magnet pull it strongly? Then it is magnetite.\nIf not: does a copper coin scratch it? Then it is galena, otherwise pyrite",
+    "does it scratch glass? quartz; if not: does a copper coin scratch it? no: fluorite; yes: cubic cleavage is halite, slanted boxes calcite": "\nDoes it scratch glass? Then it is quartz.\nIf not: does a copper coin scratch it? No: fluorite.\nYes: if it splits into cubes it is halite, into slanted boxes calcite"
+   }
+  },
+  "what-does-that-prove": {
+   "title": "What does that prove?",
+   "materials": "paper and pencil",
+   "setup": "Finding:\n“{f}”\nSomebody says:\n“{x}”",
+   "say": "Does that follow?\nName another mineral that fits the finding too, or say why none does.\nWhich one test would settle it?\nWhat result do you expect for each of the two?\nCheck with: {e}.\nWrite a rule for beginners in one sentence.",
+   "watch": [
+    {
+     "see": "If you agreed because the name sounds right:",
+     "means": "A second candidate may fit just as well.",
+     "next": "Ask what else has this color or this shape."
+    },
+    {
+     "see": "If you want to do every test:",
+     "means": "In the field one good test saves time.",
+     "next": "Pick the test that gives different results for the two."
+    },
+    {
+     "see": "If you wrote that color is useless:",
+     "means": "It gives a first idea, more so with a metallic luster.",
+     "next": "Name the test that must follow it."
+    },
+    {
+     "see": "If you rejected the finding and not the conclusion:",
+     "means": "What was seen stays seen.",
+     "next": "Look for the fault in the step to the name."
+    }
+   ]
+  },
+  "what-the-scratches-tell": {
+   "title": "What the scratches tell",
+   "about": "This checks that you can reason from who scratches whom."
+  },
+  "two-notes": {
+   "title": "Two notes",
+   "about": "This checks that you can put two findings together to name a mineral."
+  }
+ },
+ "lines": {
+  "scratch.i1": "Which mineral can it be? Tap one. Then tap the check mark.",
+  "scratch.i1.why": "Its hardness lies between 3 and 5.",
+  "scratch.i2": "Which mineral can it be? Tap one. Then tap the check mark.",
+  "scratch.i2.why": "Its hardness lies between 5.5 and 8.",
+  "scratch.i3": "Which mineral can it be? Tap one. Then tap the check mark.",
+  "scratch.i3.why": "Its hardness lies between 2.5 and 4.",
+  "scratch.i4": "Will it scratch gypsum (2)? Tap one. Then tap the check mark.",
+  "scratch.i4.why": "All of its range lies above 2.",
+  "scratch.i5": "Will it scratch apatite (5)? Tap one. Then tap the check mark.",
+  "scratch.i5.why": "5 lies inside its range of 4 to 7.",
+  "scratch.i6": "Will it scratch topaz (8)? Tap one. Then tap the check mark.",
+  "scratch.i6.why": "All of its range lies below 8.",
+  "scratch.i7": "Which tool tells calcite (3) from fluorite (4)? Tap one. Then tap the check mark.",
+  "scratch.i7.why": "The coin scratches calcite and not fluorite. The others treat both alike.",
+  "scratch.i8": "Which tool tells gypsum (2) from calcite (3)? Tap one. Then tap the check mark.",
+  "scratch.i8.why": "The nail scratches gypsum and not calcite.",
+  "scratch.i9": "In a lab lie quartz (7) and orthoclase (6). Which test tells them apart? Tap one. Then tap the check mark.",
+  "scratch.i9.why": "The harder one leaves a scratch on the other. Both scratch glass, and no coin scratches either.",
+  "scratch.i10": "Put them in order, softest first. Tap one. Then tap the check mark.",
+  "scratch.i10.why": "Whoever scratches is harder: P above Q, R above P.",
+  "scratch.i11": "What is sure about P and R? Tap one. Then tap the check mark.",
+  "scratch.i11.why": "Nobody has tried P against R.",
+  "scratch.i12": "Two pieces scratch each other equally. What does it tell? Tap one. Then tap the check mark.",
+  "scratch.i12.why": "Two pieces of talc do that too.",
+  "scratch.i13": "Diamond has 10, corundum 9. What does it tell? Tap one. Then tap the check mark.",
+  "scratch.i13.why": "The numbers give the order. Measured another way, diamond is several times as hard.",
+  "scratch.i14": "Talc has 1 and quartz 7. What follows? Tap one. Then tap the check mark.",
+  "scratch.i14.why": "An order is no measure.",
+  "scratch.i15": "A mineral has hardness 3.5 in a table. Where does it belong? Tap one. Then tap the check mark.",
+  "scratch.i15.why": "It scratches calcite, and fluorite scratches it.",
+  "scratch.i16": "In a lab film a stone leaves a mark on glass. What must be checked? Tap one. Then tap the check mark.",
+  "scratch.i16.why": "A soft mineral leaves powder on the glass. A scratch stays.",
+  "scratch.i17": "The streak plate has hardness 7. Why does topaz (8) leave no powder? Tap one. Then tap the check mark.",
+  "scratch.i17.why": "The plate gives way, not the stone.",
+  "scratch.i18": "A diamond ring breaks when a hammer hits it. Does that go against hardness 10? Tap one. Then tap the check mark.",
+  "scratch.i18.why": "A crystal can be hard to scratch and still split.",
+  "scratch.i19": "An unknown stone does not scratch glass (5.5). What can you cross off? Tap one. Then tap the check mark.",
+  "scratch.i19.why": "Anything harder than 5.5 would have scratched it.",
+  "scratch.i20": "Weathered crust on a granite scratches easily. What goes wrong? Tap one. Then tap the check mark.",
+  "scratch.i20.why": "Look for a fresh face.",
+  "scratch.i21": "Sand scratches a plastic lens but calcite dust hardly does. Which reason fits? Tap one. Then tap the check mark.",
+  "scratch.i21.why": "Much sand is quartz.",
+  "scratch.i22": "Two white crystals: one is halite (2 to 2.5), one is quartz (7). Which quick test needs no scratch at all? Tap one. Then tap the check mark.",
+  "scratch.i22.why": "Halite splits into cubes, quartz has no cleavage.",
+  "scratch.i23": "A table gives pyrite 6 to 6.5. Why two numbers? Tap one. Then tap the check mark.",
+  "scratch.i23.why": "Direction and tiny impurities make a difference.",
+  "scratch.i24": "In a lab a stone scratches everything on the table: coin (3.5), glass (5.5), quartz (7). What does the lab write down? Tap one. Then tap the check mark.",
+  "scratch.i24.why": "Topaz (8), corundum (9) and diamond (10) are all still possible.",
+  "notes.i1": "Which mineral fits both notes? Tap one. Then tap the check mark.",
+  "notes.i1.why": "About 5 times as dense as water: pyrite or hematite. Yellow and metallic: pyrite or gold. Together: pyrite.",
+  "notes.i2": "A key and two findings: what is it? Tap one. Then tap the check mark.",
+  "notes.i2.why": "Black or nearly black streak: pyrite or magnetite. Not yellow: magnetite or galena. Together: magnetite.",
+  "notes.i3": "A museum label has faded. Which name belongs on it? Tap one. Then tap the check mark.",
+  "notes.i3.why": "About 5 times as dense as water: pyrite or hematite. No black streak: hematite or gold. Together: hematite.",
+  "notes.i4": "Read both findings before you choose. What is the stone? Tap one. Then tap the check mark.",
+  "notes.i4.why": "Very dense: galena or gold. Cubic cleavage: galena or halite. Together: galena.",
+  "notes.i5": "Which name survives both tests? Tap one. Then tap the check mark.",
+  "notes.i5.why": "Yellow and metallic: pyrite or gold. Softer than 3.5: gold or calcite. Together: gold.",
+  "notes.i6": "A finder sends these notes. What did they find? Tap one. Then tap the check mark.",
+  "notes.i6.why": "Glassy luster: fluorite or quartz. Harder than 5.5: pyrite or quartz. Together: quartz.",
+  "notes.i7": "Which mineral fits both notes? Tap one. Then tap the check mark.",
+  "notes.i7.why": "Metallic luster: galena or gold. Cubic cleavage: galena or halite. Together: galena.",
+  "notes.i8": "A key and two findings: what is it? Tap one. Then tap the check mark.",
+  "notes.i8.why": "Very dense: galena or gold. Yellow and metallic: pyrite or gold. Together: gold.",
+  "notes.i9": "A museum label has faded. Which name belongs on it? Tap one. Then tap the check mark.",
+  "notes.i9.why": "Harder than 3.5: pyrite or hematite. Red or yellow streak: hematite or gold. Together: hematite.",
+  "notes.i10": "Read both findings before you choose. What is the stone? Tap one. Then tap the check mark.",
+  "notes.i10.why": "Harder than 3.5: fluorite or quartz. White powder: calcite or fluorite. Together: fluorite.",
+  "notes.i11": "Which name survives both tests? Tap one. Then tap the check mark.",
+  "notes.i11.why": "Glassy luster: calcite or quartz. No white streak: pyrite or quartz. Together: quartz.",
+  "notes.i12": "A finder sends these notes. What did they find? Tap one. Then tap the check mark.",
+  "notes.i12.why": "Very dense: galena or gold. No cleavage: gold or quartz. Together: gold.",
+  "notes.i13": "Which mineral fits both notes? Tap one. Then tap the check mark.",
+  "notes.i13.why": "Black or nearly black streak: pyrite or magnetite. No strong pull by a magnet: pyrite or galena. Together: pyrite.",
+  "notes.i14": "A key and two findings: what is it? Tap one. Then tap the check mark.",
+  "notes.i14.why": "Black or nearly black streak: pyrite or magnetite. Yellow and metallic: pyrite or gold. Together: pyrite.",
+  "notes.i15": "A museum label has faded. Which name belongs on it? Tap one. Then tap the check mark.",
+  "notes.i15.why": "Very dense: galena or gold. Breaks and does not bend: pyrite or galena. Together: galena.",
+  "notes.i16": "Read both findings before you choose. What is the stone? Tap one. Then tap the check mark.",
+  "notes.i16.why": "Cubic cleavage: galena or halite. White powder: halite or fluorite. Together: halite.",
+  "notes.i17": "Which name survives both tests? Tap one. Then tap the check mark.",
+  "notes.i17.why": "Cleavage other than cubic: calcite or fluorite. Softer than 3.5: gold or calcite. Together: calcite.",
+  "notes.i18": "A finder sends these notes. What did they find? Tap one. Then tap the check mark.",
+  "notes.i18.why": "Glassy luster: fluorite or quartz. No cleavage: gold or quartz. Together: quartz.",
+  "notes.i19": "Which mineral fits both notes? Tap one. Then tap the check mark.",
+  "notes.i19.why": "Cubic cleavage: galena or halite. Glassy luster: halite or quartz. Together: halite.",
+  "notes.i20": "A key and two findings: what is it? Tap one. Then tap the check mark.",
+  "notes.i20.why": "Harder than 3.5: fluorite or quartz. Cleavage other than cubic: calcite or fluorite. Together: fluorite.",
+  "notes.i21": "A museum label has faded. Which name belongs on it? Tap one. Then tap the check mark.",
+  "notes.i21.why": "Very dense: galena or gold. Red or yellow streak: hematite or gold. Together: gold.",
+  "notes.i22": "Read both findings before you choose. What is the stone? Tap one. Then tap the check mark.",
+  "notes.i22.why": "Metallic, gray to black: magnetite or galena. Black or nearly black streak: pyrite or magnetite. Together: magnetite.",
+  "notes.i23": "Which name survives both tests? Tap one. Then tap the check mark.",
+  "notes.i23.why": "Metallic, gray to black: magnetite or galena. Softer than 3.5: galena or halite. Together: galena.",
+  "notes.i24": "A finder sends these notes. What did they find? Tap one. Then tap the check mark.",
+  "notes.i24.why": "Harder than 3.5: fluorite or quartz. Flat cleavage faces: halite or fluorite. Together: fluorite."
+ }
+}

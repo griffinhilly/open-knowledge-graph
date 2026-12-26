@@ -20,62 +20,89 @@ status: validated
 # Defining Economic Development
 
 ## Core Idea
-Economic development encompasses more than GDP growth—it includes improvements in living standards, access to services, opportunity, and human capability. The distinction between growth (quantitative output increase) and development (qualitative welfare improvement) is critical because countries can grow without developing. Development's multidimensional nature necessitates broader measurement frameworks beyond per capita income.
+Economic growth means that a country produces more. Economic development means that people's lives get better: longer, healthier, with more schooling and more choices. The two often go together, but one does not bring the other by itself. So look at several numbers, not only at GDP per person.
 
 ## How It's Best Learned
-Line up this page's three cases (Saudi Arabia, Cuba, Equatorial Guinea) in a table with columns for income, health, education, and freedom. Mark where each country is strong or weak, and ask whether "richer" and "more developed" give the same ranking. Then restate each case in Sen's terms: what can a typical person there do or be?
+1. Make a table with two countries as columns.
+2. Make rows for GDP per person, life expectancy and years of schooling. Write the year and the source beside each figure.
+3. Start with these World Bank figures for 2024, in dollars of equal buying power:
+Equatorial Guinea: about $17,100 and 63.9 years
+Sri Lanka: about $15,700 and 77.7 years
+4. Mark who is ahead in each row.
+5. Ask: does richer give the same order as longer life?
+6. Write what the table cannot show, such as who gets the income.
+
+If you are stuck, imagine one person there. What can that person do today that was not possible before?
 
 ## Common Misconceptions
-- Economic growth and economic development mean the same thing. (Growth is a rise in output. Development is a broad improvement in people's lives, and a country can have one without the other.)
-- Health and education improve automatically as income rises. (Cases like Equatorial Guinea show that income gains can be captured by a few while most people see little change.)
-- Income does not matter for development. (In Sen's approach income is a means: it buys food, medicine, and schooling, which support capabilities.)
-- A broad definition makes development too vague to measure. (It makes measurement harder, which is why composite indices such as the HDI track several dimensions together.)
+- “Growth and development are the same.” Growth is more output, and development is a better life.
+- A higher average need not mean that most people have more. A few may get nearly all.
+- “Health and schooling follow by themselves when a country gets rich.” Somebody has to pay for them and build them.
+- “Money does not count.” It pays for clinics and schools.
+- “Development cannot be measured.” You can measure several parts of it and say what is left out.
 
 ## Questions
 
 ```yaml
-- question: "Equatorial Guinea experienced a massive surge in GDP per capita after offshore oil was discovered in the 1990s, yet most citizens saw little improvement in living standards, health, or education. Which concept best explains this divergence?"
+- question: "World Bank figures for 2024, in dollars of equal buying power: Equatorial Guinea has about $17,100 GDP per person and a life expectancy of 63.9 years; Sri Lanka has about $15,700 and 77.7 years. What do they show?"
   type: multiple-choice
   options:
-    - "The Kuznets curve — inequality always rises before it falls during industrialization"
-    - "Growth without development — GDP increased but welfare gains were captured by a small elite, leaving broad human capability unchanged"
-    - "The resource curse — oil-producing nations always experience negative growth as a result of Dutch disease"
-    - "Measurement error — official GDP statistics overstated the actual level of output"
-  answer: 1
-  explanation: "Equatorial Guinea is a classic illustration of why growth and development must be distinguished. GDP growth requires only that aggregate output increases — it says nothing about how that output is distributed or whether it translates into health, education, or freedom. If gains are concentrated at the top, most of the population may experience no improvement in the capabilities that Sen's framework treats as the substance of development. This case motivates the entire field: if GDP alone could measure welfare, development economics as a separate discipline would be unnecessary."
-
-- question: "Country A has GDP per capita of $50,000 but ranks poorly on political freedom, gender equality, and access to healthcare for rural populations. Country B has GDP per capita of $8,000 but ranks near the top on health outcomes and literacy. Which is more 'developed' in the sense used by development economists?"
-  type: multiple-choice
-  options:
-    - "Country A — GDP per capita is the definitive measure of development and Country A's is far higher"
-    - "The question is unanswerable — development is purely subjective and cannot be compared across countries"
-    - "It depends on which dimensions you weight — development is multidimensional, and neither country dominates on all measures"
-    - "Country B — health and literacy matter more than income in development economics"
+    - "A higher income always brings a longer life"
+    - "Income has nothing at all to do with how long people live"
+    - "Like incomes can go with very different lives"
+    - "One of the figures must be wrong"
   answer: 2
-  explanation: "Development economics explicitly rejects the idea that GDP per capita settles the question. Because development is multidimensional — health, education, freedom, opportunity, as well as income — countries that lead on one dimension can lag on others. Sen's capabilities approach would say Country A offers fewer substantive freedoms in some domains than its income suggests, while Country B achieves high capabilities with modest income. Composite indices like the HDI exist precisely to make these multidimensional comparisons tractable, not to replace judgment with a single number."
+  explanation: "The incomes are close, the lengths of life are almost 14 years apart. Income helps, but it does not settle the matter."
 
-- question: "According to Amartya Sen's capabilities approach, income is instrumental to economic development but is not the same thing as development itself."
+- question: "Country A is ahead in income, Country B in health and schooling. Which one is more developed?"
+  type: multiple-choice
+  options:
+    - "Country A, for income decides"
+    - "Country B, for health and schooling count more"
+    - "That depends on how you weigh the parts"
+    - "No two countries can be compared"
+  answer: 2
+  explanation: "Development has several parts. You may compare, but you must say what counts how much."
+
+- question: "Income can help development, but it is not the same as development."
   type: true-false
   answer: true
-  explanation: "This is the core of Sen's argument and the conceptual foundation of modern development economics. Income matters because it buys food, medicine, and schooling — the inputs to capabilities like living a long healthy life, being educated, and participating in society. But income is a means, not an end. A person with high income but no access to healthcare or political voice lacks important capabilities that development is supposed to expand. Conversely, some high-capability outcomes (clean air, civic participation, social trust) are not simply purchased with income. This distinction motivates measuring development directly rather than using income as a proxy."
+  explanation: "Money pays for food, medicine and schooling. What counts is what people can do and be with it, says the economist Amartya Sen."
 
-- question: "A country with high GDP per capita is, by definition, economically developed — other indicators like health and education are secondary concerns that improve automatically as income rises."
+- question: "If output and population both grow by 10 percent, output per person grows by 10 percent."
   type: true-false
   answer: false
-  explanation: "History refutes this. Saudi Arabia, for instance, has very high GDP per capita but ranks lower on gender equality and political freedom. The Gulf states' resource wealth produced high income without the broad human development gains that the 'income determines everything' view predicts. The claim that other dimensions improve 'automatically' as income rises — the trickle-down hypothesis — is an empirical claim that is frequently falsified. The entire rationale for development economics as a field, and for indices like the HDI, is that income and welfare are related but distinct, requiring separate measurement and separate policy attention."
+  explanation: "It stays the same, for more people share the larger output."
 
-- question: "Why did development economists create composite indices like the Human Development Index instead of simply using GDP per capita to track progress across countries?"
+- question: "In a village of ten one person earns $91,000 and the other nine earn $1,000 each. Why is the average misleading?"
   type: short-answer
-  answer: "Because GDP per capita measures only the quantity of economic output, while development is fundamentally about improving the quality of human lives — health, education, freedom, and opportunity. Countries can grow (increase GDP) without developing (improving welfare), as when gains are captured by elites, or when growth comes from an enclave sector that doesn't employ most of the population. GDP also misses critical dimensions like political freedom and gender equality. Composite indices capture multiple dimensions simultaneously, revealing cases where income and welfare diverge and prompting more targeted policy responses."
-  explanation: "The HDI's creation by Mahbub ul Haq and Amartya Sen in 1990 was a direct challenge to the practice of ranking countries by GDP alone. They argued that 'people are the real wealth of nations' and that a measure of development should directly capture whether people can live long, healthy, educated lives — not just whether their country produces a lot. The index also changed policy conversations: countries that ranked lower on the HDI than their income predicted were identified as underperforming on human welfare relative to their resources, prompting scrutiny of how national income was being used."
+  answer: "The average is $10,000, but nine of ten people have only $1,000."
+  explanation: "An average does not show how income is shared. The middle of the list, the median, is $1,000."
 ```
 
 ## Explainer
 
-If you have studied **GDP and national income**, you know how economists measure the total output of an economy. GDP per capita — total output divided by population — is the most common shorthand for how rich or poor a country is. But economic development asks a deeper question: are people's lives actually getting better? The distinction between growth and development is the conceptual foundation of this entire field.
+Here are two countries in 2024, with figures from the World Bank. The dollars are adjusted so that one dollar buys about the same in each country. GDP per person was nearly alike. Life expectancy was not.
+Equatorial Guinea: about $17,100 and 63.9 years
+Sri Lanka: about $15,700 and 77.7 years
+What does the income figure not tell you?
 
-**Economic growth** means an increase in real GDP — more goods and services are being produced. **Economic development** means improvements in the broad quality of human life: better health, more education, greater freedom, reduced poverty, and expanded opportunity. Growth is a quantity; development is a quality. The two often go together, but not always. Saudi Arabia has very high GDP per capita but ranks lower on measures of political freedom and gender equality. Cuba has modest income but impressive health and literacy outcomes. Equatorial Guinea experienced massive GDP growth from oil revenues while most citizens remained in poverty because the gains were captured by a small elite. These cases demonstrate that growth is neither sufficient nor strictly necessary for development.
+GDP is the value of all goods and services that a country makes in a year. “Per person” means divided by the number of people.
 
-The economist Amartya Sen formalized this intuition with the **capabilities approach**: development should be understood as expanding the substantive freedoms people have — the ability to live a long life, to be educated, to participate in their community, to be free from preventable disease. Income is instrumental to these capabilities (money buys food, medicine, schooling), but it is not the same thing. A person with high income but no access to healthcare or political voice is not, in this framework, fully "developed."
+Growth means real GDP rises, so more is produced. Real means counted without the rise in prices. Development means lives get better: health, schooling, income, safety and choices.
 
-This conceptual shift has practical measurement consequences. If development is multidimensional, then GDP per capita alone is an inadequate yardstick. This is why composite indices like the Human Development Index (which you will study next) were created — to capture health, education, and income together. It is also why development economists study poverty not just as low income but as deprivation across multiple dimensions: nutrition, sanitation, housing, and social inclusion. Defining development broadly does not make it vague — it makes the measurement challenge harder but the analysis more honest about what actually matters for human welfare.
+Here is one example on a made-up island with 10 people.
+
+1. The output is $100,000, so $10,000 per person.
+2. A mine opens. Output rises to $200,000, so $20,000 per person. This is growth.
+3. But one owner gets the extra $100,000. The other nine have what they had.
+4. Next year a tax on the mine pays for a nurse and a teacher. Babies live, and all can read. Now there is development.
+5. So growth gave the means, and a decision turned it into better lives.
+
+The economist Amartya Sen says development widens what people are able to do and be. He calls these capabilities. Income is a means to them.
+
+The Human Development Index joins a long life, schooling and income. It does not show how evenly they are shared. It does not show safety or freedom.
+
+The effect runs both ways: healthy, schooled people also produce more.
+
+People argue over how best to bring development about. When you weigh a claim, look at the numbers, their year and their source.

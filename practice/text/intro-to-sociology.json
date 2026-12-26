@@ -1,0 +1,202 @@
+{
+ "title": "Introduction to sociology",
+ "intro": "You are learning how sociology studies groups and societies. It looks for patterns that do not show in one life.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which level it is.",
+   "next": "Ask whether it is about one person, a few together, or a whole society."
+  },
+  "person-for-pattern": {
+   "means": "You looked at one person where a group is meant. Persons are easier to picture.",
+   "next": "Ask whether it speaks of one person or of many."
+  },
+  "micro-macro-mix": {
+   "means": "You mixed up face to face and society-wide. Both are about groups.",
+   "next": "Ask whether you could watch it in one room."
+  },
+  "one-case-is-enough": {
+   "means": "You let one example prove or break a pattern. One story is vivid.",
+   "next": "Ask how many cases there are, and how they were chosen."
+  },
+  "pattern-fits-everyone": {
+   "means": "You may think each member must fit the pattern. An average sounds like a rule.",
+   "next": "Ask whether someone could be an exception."
+  },
+  "together-means-because": {
+   "means": "You took two things that go together for cause and effect. They do appear together.",
+   "next": "Ask what third thing could be behind both."
+  },
+  "society-decides-all": {
+   "means": "You may have left no room for choice. The forces are real.",
+   "next": "Ask who did otherwise, and what changed."
+  },
+  "only-choice-counts": {
+   "means": "You may have left no room for conditions. Choices are easy to see.",
+   "next": "Ask who had which choices."
+  },
+  "opinion-as-finding": {
+   "means": "You took a judgment for a finding. It is said firmly.",
+   "next": "Ask whether you could count or observe it."
+  },
+  "question-pushes": {
+   "means": "You may not have noticed that a question or a sample tilts the answer. Numbers can look exact.",
+   "next": "Ask who was asked, and in which words."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "how-wide-is-the-question": {
+   "title": "How wide is it?",
+   "about": "This checks that you can tell a question about one mind, micro sociology and macro sociology apart."
+  },
+  "is-the-claim-supported": {
+   "title": "Is it supported?",
+   "about": "This checks that you can test a claim about people in groups."
+  },
+  "watch-an-unwritten-rule": {
+   "title": "Watch an unwritten rule",
+   "materials": "paper, a pencil and a watch",
+   "setup": "Watch {place} for ten minutes. Nobody told you its rule in writing.",
+   "say": "Write what people do, not why: how close, who first, how long, how loud.\nMark what nearly everyone does. This may be a norm, an expected way to act.\nDid somebody break it? What did the others do?\nGuess what the norm is good for. One start: {start}\nHow could a visitor from far away learn it?\nWhat would you have to see to drop your guess?",
+   "safety": "Watch only from places where you may be anyway. Take no names, photos or recordings. Do not break the rule to test it.",
+   "watch": [
+    {
+     "see": "If you write what people think:",
+     "means": "Thoughts cannot be seen.",
+     "next": "Write hands, steps, looks and words."
+    },
+    {
+     "see": "If you explain by one person's character:",
+     "means": "That is close at hand.",
+     "next": "Ask whether another person would do it there too."
+    },
+    {
+     "see": "If nothing seems to happen:",
+     "means": "Norms can look like nothing.",
+     "next": "Imagine that somebody did the opposite."
+    }
+   ],
+   "values": {
+    "how large is the gap between people?": "How large is the gap between people?",
+    "which seats fill first?": "Which seats fill first?",
+    "who gives way?": "Who gives way?",
+    "who may speak loudly?": "Who may speak loudly?"
+   }
+  },
+  "a-small-survey": {
+   "title": "A small survey",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "You want to know {q}.",
+   "say": "Write which group you want to know about.\nHow would you choose 20 of them so that all have a like chance?\nWrite three questions that do not push toward an answer. Not like this: “{bad}”\nAdd answers to tick, with a place for “something else.”\nWrite what you expect before you ask.\nWhich result would prove you wrong?\nAsking real people is extra. Ask only people you know who like the idea.",
+   "safety": "Ask nothing about money, health, faith or family. Write no names. Do not stop strangers.",
+   "watch": [
+    {
+     "see": "If you ask your friends only:",
+     "means": "They are easy to reach.",
+     "next": "Say that it is a survey about your friends."
+    },
+    {
+     "see": "If a question holds two questions:",
+     "means": "It saves space.",
+     "next": "Split it at the word “and.”"
+    },
+    {
+     "see": "If every answer would fit your guess:",
+     "means": "Then the survey cannot teach you anything.",
+     "next": "Write one result that would surprise you."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "level": "What kind of question is it? Tap one. Then tap the check mark.",
+  "level.o": "About one person's mind.",
+  "level.i": "Micro sociology: a few people face to face.",
+  "level.a": "Macro sociology: a whole society.",
+  "level.o1": "One person and one fear.",
+  "level.o2": "How one memory works.",
+  "level.o3": "One decision in one head.",
+  "level.o4": "One learner is tested.",
+  "level.o5": "What goes on in one person.",
+  "level.o6": "One person's temper.",
+  "level.o7": "One person's attention.",
+  "level.o8": "One person's feeling.",
+  "level.i1": "A few people, one small room.",
+  "level.i2": "Turns among friends can be watched.",
+  "level.i3": "A rule is passed on face to face.",
+  "level.i4": "One act and the answers to it.",
+  "level.i5": "Two people, one situation.",
+  "level.i6": "Rules made on the spot.",
+  "level.i7": "Glances and words in one line.",
+  "level.i8": "Small signs between two people.",
+  "level.i9": "Signs that only work face to face.",
+  "level.a1": "A change across a country and many years.",
+  "level.a2": "Whole countries are compared.",
+  "level.a3": "A long change in many places.",
+  "level.a4": "An institution and a whole population.",
+  "level.a5": "Movement of thousands.",
+  "level.a6": "A whole nation's habits.",
+  "level.a7": "A pattern across generations.",
+  "level.a8": "Shares in large populations.",
+  "level.a9": "A new institution changed a society.",
+  "claim.i1": "Which question would a sociologist ask? Tap one. Then tap the check mark.",
+  "claim.i1.why": "A change for millions calls for causes such as school, work, housing and customs.",
+  "claim.i2": "What is wrong? Tap one. Then tap the check mark.",
+  "claim.i2.why": "A median is about the middle of many.",
+  "claim.i3": "What is wrong? Tap one. Then tap the check mark.",
+  "claim.i3.why": "Some marry at 20, some at 60, many never.",
+  "claim.i4": "What is the best explanation? Tap one. Then tap the check mark.",
+  "claim.i4.why": "A third thing can be behind two others.",
+  "claim.i5": "What is missing? Tap one. Then tap the check mark.",
+  "claim.i5.why": "Calm mornings, sleep or money may lie behind both.",
+  "claim.i6": "What does the case show? Tap one. Then tap the check mark.",
+  "claim.i6.why": "The same pupils with a school nearby might have gone on.",
+  "claim.i7": "What does the case show? Tap one. Then tap the check mark.",
+  "claim.i7.why": "Structure and agency work on each other.",
+  "claim.i8": "What is the trouble? Tap one. Then tap the check mark.",
+  "claim.i8.why": "Ask instead: what should happen to the park? and offer several answers.",
+  "claim.i9": "What is the trouble? Tap one. Then tap the check mark.",
+  "claim.i9.why": "Who is asked decides what you can find out.",
+  "claim.i10": "Which group tells more about the whole school? Tap one. Then tap the check mark.",
+  "claim.i10.why": "A fair draw beats a large crowd of one kind.",
+  "claim.i11": "Why is this not yet a finding of sociology? Tap one. Then tap the check mark.",
+  "claim.i11.why": "You could study how many people move away, or what they say about their city.",
+  "claim.i12": "Which answer fits? Tap one. Then tap the check mark.",
+  "claim.i12.why": "“Birds of a feather flock together” and “opposites attract” cannot both be the rule.",
+  "claim.i13": "What should readers check? Tap one. Then tap the check mark.",
+  "claim.i13.why": "Everybody has views. Open methods let others check.",
+  "claim.i14": "What does the feeling point to? Tap one. Then tap the check mark.",
+  "claim.i14.why": "You notice many norms only when they are broken.",
+  "claim.i15": "Which explanation is a sociological one? Tap one. Then tap the check mark.",
+  "claim.i15.why": "It looks at a condition that touches many.",
+  "claim.i16": "Where would a sociologist look first? Tap one. Then tap the check mark.",
+  "claim.i16.why": "Millions of fathers do not differ by chance along a border.",
+  "claim.i17": "What is weak? Tap one. Then tap the check mark.",
+  "claim.i17.why": "More places and times would show what is usual.",
+  "claim.i18": "What should you do? Tap one. Then tap the check mark.",
+  "claim.i18.why": "Money is a reason to check, not yet a proof of error.",
+  "claim.i19": "What does a sociologist miss in this sentence? Tap one. Then tap the check mark.",
+  "claim.i19.why": "“The government,” “society” and “the media” are many people and offices. Name them.",
+  "claim.i20": "What does this show? Tap one. Then tap the check mark.",
+  "claim.i20.why": "So good studies often use two methods.",
+  "claim.i21": "Which method fits best? Tap one. Then tap the check mark.",
+  "claim.i21.why": "Feelings and stories need words. Counts answer how many.",
+  "claim.i22": "Which method fits best? Tap one. Then tap the check mark.",
+  "claim.i22.why": "How many, across a country and over time, needs counts.",
+  "claim.i23": "What would the sociological imagination add? Tap one. Then tap the check mark.",
+  "claim.i23.why": "C. Wright Mills called this the link between private troubles and public issues.",
+  "claim.i24": "Which word is wrong? Tap one. Then tap the check mark.",
+  "claim.i24.why": "Two groups can differ on average and still overlap widely.",
+  "claim.i25": "What stands against it? Tap one. Then tap the check mark.",
+  "claim.i25.why": "Studies of people need consent and care.",
+  "claim.i26": "What do they give together? Tap one. Then tap the check mark.",
+  "claim.i26.why": "Macro and micro fit together.",
+  "level.o9": "One pupil and one sleepless night.",
+  "level.o10": "It asks what goes on in one mind.",
+  "level.i10": "Small signs between two players.",
+  "level.a10": "A whole population over a long time."
+ }
+}

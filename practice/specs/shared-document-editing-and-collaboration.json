@@ -1,0 +1,788 @@
+{
+ "topic": "shared-document-editing-and-collaboration",
+ "learner": "self",
+ "understand": {
+  "one": "one document, many people: all work in the same file instead of sending copies",
+  "access": "two things decide: who can open it (named people or anyone with the link) and what they may do (look, comment, edit)",
+  "link": "a link can be passed on; whoever has it counts as invited",
+  "back": "the version history brings older versions back; it does not tell who is right",
+  "agree": "the program joins keystrokes, not ideas: people must agree who does what"
+ },
+ "can": {
+  "access": {
+   "claim": "recognize",
+   "does": "works out from the settings what a person can do"
+  },
+  "history": {
+   "claim": "explain",
+   "does": "follows changes, conflicts and old versions"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans work in one document"
+  },
+  "word": {
+   "claim": "transfer",
+   "does": "proposes a change so that it can be accepted"
+  }
+ },
+ "errors": {
+  "mixes-look-and-edit": {
+   "looks": "mixes up what one may do",
+   "suggests": "the text looks the same for all",
+   "next": "ask: does the text itself change?"
+  },
+  "link-means-chosen-people": {
+   "looks": "thinks that only those can open it to whom the link was sent",
+   "suggests": "you sent it to five",
+   "next": "ask: what does the sixth one need?"
+  },
+  "name-beats-everything": {
+   "looks": "overlooks what the named person or the link may do",
+   "suggests": "two settings hold at once",
+   "next": "take the setting for the name, then the one for the link: the wider one counts"
+  },
+  "old-version-saves-all": {
+   "looks": "takes going back for free",
+   "suggests": "the button is called Restore",
+   "next": "ask: what good things came after it?"
+  },
+  "program-will-settle-it": {
+   "looks": "leaves an argument to the program",
+   "suggests": "it does settle the keystrokes",
+   "next": "ask: who has to talk with whom?"
+  },
+  "deletes-instead-of-asking": {
+   "looks": "changes the words of others without asking",
+   "suggests": "it is quicker",
+   "next": "try a comment or a suggestion"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-can-this-person-do",
+   "can": "access",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "acc",
+    "groups": {
+     "e": "edit the text",
+     "l": "read or comment, not edit",
+     "x": "not open it"
+    },
+    "items": [
+     {
+      "t": "Ada is on the list of names as an editor, Ben as a reader. This person: Ada.",
+      "g": "e",
+      "e": {
+       "l": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A stranger found the link in a forum. It is set to: anyone may edit.",
+      "g": "e",
+      "e": {
+       "l": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "By the link everybody may read; by name Cem may edit. This person: Cem.",
+      "g": "e",
+      "e": {
+       "l": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Named: the whole class edits. This person: Dina, who is in the class.",
+      "g": "e",
+      "e": {
+       "l": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Eli got the link from a friend of a friend. It says: “Anyone with the link may edit.”",
+      "g": "e",
+      "e": {
+       "l": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Named: Finn reads. At noon the owner changed him to editing. This person: Finn, at one.",
+      "g": "e",
+      "e": {
+       "l": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Nobody but named people gets in. This person: the owner of the document.",
+      "g": "e",
+      "e": {
+       "l": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Anyone with the link: may comment. Named: Gül edits. This person: Gül, who opened it by the link.",
+      "g": "e",
+      "e": {
+       "l": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Hana is the only name on the list, as a reader. This person: Hana.",
+      "g": "l",
+      "e": {
+       "e": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      }
+     },
+     {
+      "t": "Anyone with the link: may read. This person: a neighbor with the link.",
+      "g": "l",
+      "e": {
+       "e": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Named: Ida comments. This person: Ida, who wants to mend a slip.",
+      "g": "l",
+      "e": {
+       "e": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Jan got the link by email. The setting: whoever has it may comment.",
+      "g": "l",
+      "e": {
+       "e": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      }
+     },
+     {
+      "t": "Named: Kai edits. Yesterday the owner changed him to reading. This person: Kai, today.",
+      "g": "l",
+      "e": {
+       "e": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Named: the team reads, the coach edits. This person: Lou from the team.",
+      "g": "l",
+      "e": {
+       "e": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      }
+     },
+     {
+      "t": "Mia may comment by name; everybody else reads by the link. This person: Mia.",
+      "g": "l",
+      "e": {
+       "e": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Named: Noah reads. He sends the link to himself on another device and logs in with the same account.",
+      "g": "l",
+      "e": {
+       "e": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Pia sent the link to Quinn. The setting: only named people, and these are Ola and Pia. This person: Quinn.",
+      "g": "x",
+      "e": {
+       "e": "name-beats-everything",
+       "l": "name-beats-everything"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Only named people: Rosa, by her school account. This person: Rosa, logged in with her private account.",
+      "g": "x",
+      "e": {
+       "e": "name-beats-everything",
+       "l": "name-beats-everything"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Sam has an old link with which anyone could edit. At noon the owner changed it to: only named people. Sam is not named. It is one o’clock.",
+      "g": "x",
+      "e": {
+       "e": "name-beats-everything",
+       "l": "name-beats-everything"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Only named people. The owner has taken Tim off the list. This person: Tim.",
+      "g": "x",
+      "e": {
+       "e": "name-beats-everything",
+       "l": "name-beats-everything"
+      }
+     },
+     {
+      "t": "Only people of the school can open it with the link. This person: a cousin from another school.",
+      "g": "x",
+      "e": {
+       "e": "name-beats-everything",
+       "l": "name-beats-everything"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Uma has a link for reading. The owner has deleted the document for good.",
+      "g": "x",
+      "e": {
+       "e": "name-beats-everything",
+       "l": "name-beats-everything"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Only named people: the class of last year. This person: Vic, who is new this year.",
+      "g": "x",
+      "e": {
+       "e": "name-beats-everything",
+       "l": "name-beats-everything"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A stranger has guessed the title. Only Wen is on the list of names.",
+      "g": "x",
+      "e": {
+       "e": "name-beats-everything",
+       "l": "name-beats-everything"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Anyone in the school may edit by the link. This person: Zoe, logged in with her school account.",
+      "g": "e",
+      "e": {
+       "l": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "Named: the art club edits. This person: Ines, who has been in the club’s group since yesterday.",
+      "g": "e",
+      "e": {
+       "l": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "Anyone with the link may comment. This person: Raul, who has the link and is on no list.",
+      "g": "l",
+      "e": {
+       "e": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "Named: Tess edits, Ugo reads. This person: Ugo, who sits beside Tess with his own laptop and account.",
+      "g": "l",
+      "e": {
+       "e": "mixes-look-and-edit",
+       "x": "link-means-chosen-people"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "Only named people: Yusuf reads. This person: his sister, logged in with her own account.",
+      "g": "x",
+      "e": {
+       "e": "name-beats-everything",
+       "l": "name-beats-everything"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "The owner has shared the document with nobody. This person: a classmate.",
+      "g": "x",
+      "e": {
+       "e": "name-beats-everything",
+       "l": "name-beats-everything"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-changed-what",
+   "can": "history",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hist",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ada deletes a paragraph at 3:00. Ben writes a new ending from 3:10 to 3:40. At 3:50 somebody restores the version from 2:55.",
+      "a": "Ben’s ending",
+      "no": {
+       "Ada’s paragraph": "old-version-saves-all",
+       "nothing, restoring only adds": "old-version-saves-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The same case. You want the paragraph and the ending.",
+      "a": "copy the paragraph from the old version",
+      "no": {
+       "restore the old version first, then the newest one": "old-version-saves-all",
+       "ask Ada to delete it again": "program-will-settle-it"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two people write in different paragraphs at the same time.",
+      "a": "keeps both",
+      "no": {
+       "keeps the faster one": "program-will-settle-it",
+       "locks the whole document": "program-will-settle-it"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two people mend the same sentence at the same moment. One writes “ten”, the other “twelve”.",
+      "a": "something neither wanted, such as “tentwelve”",
+      "no": {
+       "the right number, since the program checks what fits": "program-will-settle-it",
+       "nothing, the sentence is then locked": "program-will-settle-it"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Our document says 4 o’clock, now it says 5!”",
+      "a": "in the version history",
+      "no": {
+       "in the title": "mixes-look-and-edit",
+       "in the settings for sharing": "mixes-look-and-edit"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ben may only read. He cannot find the history.",
+      "a": "it needs the right to edit",
+      "no": {
+       "the document has none": "old-version-saves-all",
+       "readers must ask the program three times": "mixes-look-and-edit"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The history of a long document shows fewer steps than you remember.",
+      "a": "versions were merged to save room",
+      "no": {
+       "somebody has cheated": "program-will-settle-it",
+       "the text was lost": "old-version-saves-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Before a great change you want a safe point.",
+      "a": "give this version a name",
+      "no": {
+       "type more slowly": "old-version-saves-all",
+       "share the link once more": "link-means-chosen-people"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Mia finds Leo’s paragraph too long. It is his part.",
+      "a": "a comment or a suggested change",
+      "no": {
+       "shorten it, he will see it": "deletes-instead-of-asking",
+       "write her own beside it and delete his": "deletes-instead-of-asking"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A comment says: “bad”.",
+      "a": "what is meant, and what would be better",
+      "no": {
+       "the name of the font": "mixes-look-and-edit",
+       "a second “bad”": "deletes-instead-of-asking"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The setting of the link says: “Anyone may edit.” It stood on a poster for one day. Now jokes stand in the text.",
+      "a": "change the setting of the link",
+      "no": {
+       "delete the jokes": "link-means-chosen-people",
+       "take the poster down, that closes the document": "link-means-chosen-people"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You shared with “only named people, may read”. One of them takes a photo of the screen.",
+      "a": "copies by photo",
+      "no": {
+       "new names on the list": "name-beats-everything",
+       "changes to the text": "mixes-look-and-edit"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ada, who may edit, invites two more people.",
+      "a": "often yes, unless the owner has switched that off",
+      "no": {
+       "no, only the owner can ever invite anybody at all": "name-beats-everything",
+       "yes, but only strangers": "link-means-chosen-people"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The project is over. The link is still open for all.",
+      "a": "close the link",
+      "no": {
+       "write “finished” into the title": "mixes-look-and-edit",
+       "delete the bookmark": "link-means-chosen-people"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Four people, one document, one evening. Three wrote the beginning, nobody the end.",
+      "a": "a word on who does what",
+      "no": {
+       "a fourth device": "program-will-settle-it",
+       "a longer history": "old-version-saves-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "One of the group has no device at home.",
+      "a": "a share that can be done on paper or at school",
+      "no": {
+       "no share at all, the others do it for them": "program-will-settle-it",
+       "the grade without a word about it": "program-will-settle-it"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The group document has the names, birthdays and phone numbers of all, with an open link.",
+      "a": "private facts behind an open door",
+      "no": {
+       "the birthdays are not sorted": "program-will-settle-it",
+       "too few people have the link": "link-means-chosen-people"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You are on a train without a connection and write in the document. Meanwhile Ben changes the same part.",
+      "a": "whether your part still makes sense",
+      "no": {
+       "whether the title has the right color": "mixes-look-and-edit",
+       "nothing, the last one wins": "program-will-settle-it"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You need a quiet place to try out a new order of the parts.",
+      "a": "a copy of your own",
+      "no": {
+       "the shared one, at night": "deletes-instead-of-asking",
+       "the settings, reading for all others": "mixes-look-and-edit"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A file goes round by email. Three people have changed three copies.",
+      "a": "putting three copies together by hand",
+      "no": {
+       "the talking about it": "program-will-settle-it",
+       "the reading of the text": "program-will-settle-it"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ben sees in the history that all of Leo’s work was done in one night.",
+      "a": "how much Leo did on paper before",
+      "no": {
+       "when Leo typed": "old-version-saves-all",
+       "under which account the text was typed": "old-version-saves-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You click “Resolve” on a comment.",
+      "a": "this point is settled",
+      "no": {
+       "the comment was wrong": "deletes-instead-of-asking",
+       "the text goes back to the old version": "old-version-saves-all"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An email: “Ana has shared a document with you. Log in here.” You know no Ana and expect nothing.",
+      "a": "open nothing, and ask or delete",
+      "no": {
+       "log in, a document cannot hurt": "link-means-chosen-people",
+       "log in, but type slowly": "mixes-look-and-edit"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The teacher wants to see who did what. The group typed everything on Jo’s laptop with Jo’s account.",
+      "a": "only Jo",
+      "no": {
+       "all four, it knows the hands": "program-will-settle-it",
+       "nobody, one laptop leaves no history": "old-version-saves-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "before-the-first-word",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "four people, a poster about bees, one week; one has no device at home; one writes fast and likes to decide",
+      "k": "the fast one gets the last reading, not all the writing; paper work counts as much"
+     },
+     {
+      "g": "three cousins in two countries, a family book for a birthday in a month; the birthday child must not see it",
+      "k": "only named people; the family’s shared tablet may be logged in and give it away"
+     },
+     {
+      "g": "twelve people, a list for a school party: who brings what; parents should be able to look at it",
+      "k": "the twelve edit, the parents read; no phone numbers in it"
+     },
+     {
+      "g": "two friends, a story in turns; both want to change the sentences of the other",
+      "k": "a rule: suggest in the other one’s part, change freely in your own"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the group and its work: {g}",
+   "ask": "fill in a plan: what will it look like when it is done? parts and names, days, who opens the document for whom, and what they may do | draw the page with its headings, a name beside each | write three rules for changing the words of others | a catch: {k} | what happens if one person does not do their share? write the sentence with which you would ask them | when is the link closed, and by whom?",
+   "watch": [
+    {
+     "see": "each one gets a part, nobody reads the whole",
+     "means": "then it sounds like four texts",
+     "next": "who reads it through at the end?"
+    },
+    {
+     "see": "everybody may edit everything",
+     "means": "quick, and arguments come easily",
+     "next": "what do people outside the group need?"
+    },
+    {
+     "see": "the person without a device is missing in the plan",
+     "means": "ask them what they want to do",
+     "next": "which shares can be done on paper?"
+    },
+    {
+     "see": "writes: if somebody does nothing, we tell the teacher",
+     "means": "perhaps later; first ask what is the matter",
+     "next": "write the first sentence kindly"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-change-one-can-accept",
+   "can": "word",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Bees are very very important insects that are important for many important things in nature.",
+      "w": "three times important, twice very; what do they do?"
+     },
+     {
+      "t": "The bridge was built in 1932 or so and it is probably the biggest in the area I think.",
+      "w": "two guesses in one sentence: look them up or say who says so"
+     },
+     {
+      "t": "Some people say recycling is good but everybody knows that it does not help at all.",
+      "w": "everybody knows is no reason; what exactly does not help, and where from?"
+     },
+     {
+      "t": "Firstly you take the flour. Before that you must have washed the bowl. In the end the eggs, but at the start.",
+      "w": "the order is upside down"
+     }
+    ]
+   },
+   "materials": "paper, pencil in two colors",
+   "setup": "a sentence from somebody else’s part of the document:\n“{t}”",
+   "ask": "do not change it: write a comment with three things: the place, the trouble, an idea | then a suggested change: strike out in one color, write the new words in the other, so that the old ones stay readable | compare the trouble: {w} | now be the writer: would you accept it? which word in the comment stings? | write the comment once more, so that it helps and does not sting | write an answer with which the writer refuses the change with a good reason",
+   "watch": [
+    {
+     "see": "the comment only says: better please",
+     "means": "nobody can begin with that",
+     "next": "point at one word"
+    },
+    {
+     "see": "the new sentence is quite another one",
+     "means": "then it is your text, not theirs",
+     "next": "which of their words can stay?"
+    },
+    {
+     "see": "praises only",
+     "means": "kind, and the slip stays",
+     "next": "one thing that works, one that does not yet"
+    },
+    {
+     "see": "the writer refuses with a reason",
+     "means": "that is allowed: a suggestion is an offer",
+     "next": "what does the group do now?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which right is the smallest that will do": "document-collaboration-tools (younger page)",
+  "copies as a safeguard": "backup-and-data-protection"
+ },
+ "jobs": {
+  "counterexample": "who-changed-what: restoring loses the new ending",
+  "find the error": "what-can-this-person-do",
+  "new use": "before-the-first-word",
+  "produce": "a-change-one-can-accept"
+ },
+ "sources": [
+  "https://support.google.com/drive/answer/2494822",
+  "https://support.google.com/docs/answer/190843"
+ ],
+ "lines": {
+  "acc": "by these settings, what can this person do?",
+  "acc.e": "the widest right that reaches this person is editing",
+  "acc.l": "the widest right that reaches this person stops before editing",
+  "acc.x": "neither the list of names nor the link lets this person in",
+  "acc.w1": "she is on the list with editing",
+  "acc.w2": "whoever has the link counts",
+  "acc.w3": "both hold for him; the wider one counts",
+  "acc.w4": "she belongs to the class",
+  "acc.w5": "the link does not ask how it was passed on",
+  "acc.w6": "what counts is the setting now",
+  "acc.w7": "the owner always can",
+  "acc.w8": "her name still counts, by whichever door she comes",
+  "acc.w10": "the link lets in, but only to read",
+  "acc.w11": "she can write a note beside it",
+  "acc.w13": "the setting of today counts",
+  "acc.w15": "the wider one of the two is commenting",
+  "acc.w16": "another device, the same right",
+  "acc.w17": "with this setting a link alone opens nothing",
+  "acc.w18": "the list knows the other account; she can ask or change accounts",
+  "acc.w19": "the door has been closed since noon",
+  "acc.w21": "the link holds only for accounts of the school",
+  "acc.w22": "there is nothing left to open",
+  "acc.w23": "the list was made last year",
+  "acc.w24": "a title opens nothing",
+  "hist.i1": "what is missing now?",
+  "hist.i1.why": "the old version did not know the ending; better copy only the paragraph out of it",
+  "hist.i2": "what do you do?",
+  "hist.i2.why": "look into the old version, take what is missing, put it into the newest one",
+  "hist.i3": "what does the program do with it?",
+  "hist.i3.why": "it joins the keystrokes of all",
+  "hist.i4": "what can stand there afterward?",
+  "hist.i4.why": "letters get joined, the meaning does not; talk about the number",
+  "hist.i5": "where do you see who changed it, and when?",
+  "hist.i5.why": "then ask the person; there may be a good reason",
+  "hist.i6": "why?",
+  "hist.i6.why": "so says Google’s help for Docs; he can ask somebody who edits",
+  "hist.i7": "what may have happened?",
+  "hist.i7.why": "Google’s help says so; give a version a name when it matters",
+  "hist.i8": "what helps?",
+  "hist.i8.why": "or make a copy; a name such as “before the shortening” is found again",
+  "hist.i9": "what is fair?",
+  "hist.i9.why": "he sees the idea and decides",
+  "hist.i10": "what does the writer lack?",
+  "hist.i10.why": "name the place, the trouble, an idea",
+  "hist.i11": "what comes first?",
+  "hist.i11.why": "first close the door, then clean up; the history helps with that",
+  "hist.i12": "what do the settings not stop?",
+  "hist.i12.why": "who can read it can pass it on; think of that before sharing",
+  "hist.i13": "may she?",
+  "hist.i13.why": "in Google Drive editors can share by default; the owner can change it",
+  "hist.i14": "what is a good last step?",
+  "hist.i14.why": "you will not remember it in a year",
+  "hist.i15": "what was missing?",
+  "hist.i15.why": "names beside the headings take two minutes",
+  "hist.i16": "what is a fair way?",
+  "hist.i16.why": "for example the plan, drawings, interviews, or checking a print; ask the person",
+  "hist.i17": "what is wrong first of all?",
+  "hist.i17.why": "take them out; if they are needed, only for named people",
+  "hist.i18": "what do you check when you are online again?",
+  "hist.i18.why": "the program joins both or shows two versions; reading it is up to you",
+  "hist.i19": "what fits?",
+  "hist.i19.why": "show the result, and let the group decide",
+  "hist.i20": "what does a shared document save?",
+  "hist.i20.why": "the talking is still needed",
+  "hist.i21": "what does it not tell Ben?",
+  "hist.i21.why": "the history shows typing, not thinking; ask before you judge",
+  "hist.i22": "what have you said by that?",
+  "hist.i22.why": "so do it when it is done, not to be rid of it",
+  "hist.i23": "what do you do?",
+  "hist.i23.why": "false invitations want your password; the real ones you also find when you open the service yourself",
+  "hist.i24": "what will the history show?",
+  "hist.i24.why": "write a line at the end: who did what",
+  "acc.x1": "Zoe’s school account is what this link asks for.",
+  "acc.x2": "The right goes to the group, and Ines is in it now.",
+  "acc.x3": "The link alone lets Raul comment, and no more.",
+  "acc.x4": "The right belongs to the account, not to the seat.",
+  "acc.x5": "Her account is not on the list.",
+  "acc.x6": "As long as nothing is shared, only the owner gets in."
+ }
+}

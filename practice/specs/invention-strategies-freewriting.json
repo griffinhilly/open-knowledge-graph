@@ -1,0 +1,864 @@
+{
+ "topic": "invention-strategies-freewriting",
+ "learner": "self",
+ "understand": {
+  "invent": "invention is the old word of speakers and writers for finding something to say",
+  "free": "freewriting: write for a set time without stopping and without correcting; if nothing comes, write that nothing comes",
+  "after": "the second half matters as much: read it and look for the line that has a question or a surprise in it",
+  "loop": "take that line as the start of the next round",
+  "ask": "a good question for a text cannot be looked up, and it does not hide its answer",
+  "eyes": "look with other eyes: who would see it differently?",
+  "limit": "many writers like it; nobody has shown that it helps everybody"
+ },
+ "can": {
+  "question": {
+   "claim": "recognize",
+   "does": "tells a question to look up, a question to think about and a loaded one apart"
+  },
+  "gem": {
+   "claim": "explain",
+   "does": "finds the line in a freewrite that can grow"
+  },
+  "loop": {
+   "claim": "produce",
+   "does": "writes two rounds and carries a line from one to the next"
+  },
+  "eyes": {
+   "claim": "transfer",
+   "does": "asks about a thing with three pairs of eyes"
+  }
+ },
+ "errors": {
+  "can-be-looked-up": {
+   "looks": "takes a question that one can look up for one that needs thought",
+   "suggests": "it may be hard to answer, but one look settles it",
+   "next": "who could tell you the answer in one sentence?"
+  },
+  "needs-thought": {
+   "looks": "takes a question that needs thought for one to look up",
+   "suggests": "may expect that somebody knows the answer",
+   "next": "would two well-informed people give the same answer?"
+  },
+  "misses-the-loaded-word": {
+   "looks": "does not see that the question has judged already",
+   "suggests": "you may agree with the judgment",
+   "next": "can you ask it so that both sides could begin to answer?"
+  },
+  "sees-a-trap-where-none-is": {
+   "looks": "calls a fair question loaded",
+   "suggests": "a strong word is not yet a judgment",
+   "next": "is there a claim hidden in the question?"
+  },
+  "picks-the-moan-about-writing": {
+   "looks": "picks a line about the writing itself",
+   "suggests": "it is honest, but it is the engine noise",
+   "next": "which line is about the world?"
+  },
+  "picks-the-plain-fact": {
+   "looks": "picks a line that is finished",
+   "suggests": "it is clear and true",
+   "next": "does it make you ask why?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-question",
+   "can": "question",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "question",
+    "groups": {
+     "l": "One can look it up",
+     "t": "It needs thinking and reasons",
+     "b": "Loaded: it has judged already"
+    },
+    "items": [
+     {
+      "t": "In which year was our school built?",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "How many bones does a cat have in its neck?",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "Who wrote the words of this song?",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "Where does the word “curfew” come from?",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "How long is the longest bridge in our state?",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "Which languages are spoken in Peru?",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "When do the shops on our street close?",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "How much water does our class drink in a day?",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "What did the first bus ticket in our town cost?",
+      "g": "l",
+      "w": "l9",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "How do bees make wax?",
+      "g": "l",
+      "w": "l10",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "Which of the two trees is older?",
+      "g": "l",
+      "w": "l11",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "What are the rules of chess for the king?",
+      "g": "l",
+      "w": "l12",
+      "e": {
+       "t": "can-be-looked-up",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "What makes a school feel old: its walls or its rules?",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "Can a cat be a friend, or only a guest?",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "When is a sad song a comfort?",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "Should a town have a time when everybody is quiet?",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "What does a bridge change for people on both banks?",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "Is it worse to forget a word or to misuse it?",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "What would be lost if all shops were open all night?",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "Why do people drink something together when they meet?",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "What is a fair price for a bus ride?",
+      "g": "t",
+      "w": "t9",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "Can a rule be good if nobody can explain it?",
+      "g": "t",
+      "w": "t10",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "When does an old tree matter more than a new house?",
+      "g": "t",
+      "w": "t11",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "Does a game need a loser?",
+      "g": "t",
+      "w": "t12",
+      "e": {
+       "l": "needs-thought",
+       "b": "sees-a-trap-where-none-is"
+      }
+     },
+     {
+      "t": "Why are old schools so ugly?",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     },
+     {
+      "t": "Why do cats look down on people?",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     },
+     {
+      "t": "How did sad songs ruin our music?",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     },
+     {
+      "t": "Who allowed this terrible noise in our town?",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     },
+     {
+      "t": "When will we finally get rid of that useless bridge?",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     },
+     {
+      "t": "Why can nobody spell anymore?",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     },
+     {
+      "t": "What will the greedy shops think of next?",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     },
+     {
+      "t": "Why is tea so much better than coffee?",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     },
+     {
+      "t": "How can anybody ride that slow, dirty bus?",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     },
+     {
+      "t": "Do you still break every rule?",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     },
+     {
+      "t": "Which mistake made the mayor cut the old tree?",
+      "g": "b",
+      "w": "b11",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     },
+     {
+      "t": "Why are games today only about winning?",
+      "g": "b",
+      "w": "b12",
+      "e": {
+       "l": "misses-the-loaded-word",
+       "t": "misses-the-loaded-word"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-line-that-can-grow",
+   "can": "gem",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "gem",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Buses, buses. My hand hurts already, and it is only minute two. Our bus is green. People sit in the same seats, though nobody has to. What else.”",
+      "a": "People sit in the same seats, though nobody has to.",
+      "no": {
+       "My hand hurts already, and it is only minute two.": "picks-the-moan-about-writing",
+       "Our bus is green.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“I do not know what to write about soup. Soup is wet. My uncle only talks when there is soup. Soup is hot, and it comes in bowls of all sizes.”",
+      "a": "My uncle only talks when there is soup.",
+      "no": {
+       "I do not know what to write about soup.": "picks-the-moan-about-writing",
+       "Soup is hot, and it comes in bowls of all sizes.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Trees. We have four trees in the yard behind the house. I hate this timer and its loud ticking on my desk. The oldest one is the only one with a name. Leaves fall.”",
+      "a": "The oldest one is the only one with a name.",
+      "no": {
+       "I hate this timer and its loud ticking on my desk.": "picks-the-moan-about-writing",
+       "We have four trees in the yard behind the house.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Keys open doors. Still nothing. Grandma keeps a key to a house that is gone. Four more minutes to go, and nothing.”",
+      "a": "Grandma keeps a key to a house that is gone.",
+      "no": {
+       "Four more minutes to go, and nothing.": "picks-the-moan-about-writing",
+       "Keys open doors.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Shoes come in pairs. Boring boring boring, I could fall asleep over this sheet. I polish mine before a test, as if the test could see them.”",
+      "a": "I polish mine before a test, as if the test could see them.",
+      "no": {
+       "Shoes come in pairs.": "picks-the-plain-fact",
+       "Boring boring boring, I could fall asleep over this sheet.": "picks-the-moan-about-writing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The market is on Saturday from eight to one. I am writing, I am writing. The best stand has no sign. My pen is running dry, what now?”",
+      "a": "The best stand has no sign.",
+      "no": {
+       "My pen is running dry, what now?": "picks-the-moan-about-writing",
+       "The market is on Saturday from eight to one.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Snow is white. We shovel for the neighbor who never says thanks. My mind is as empty as a bucket today.”",
+      "a": "We shovel for the neighbor who never says thanks.",
+      "no": {
+       "My mind is as empty as a bucket today.": "picks-the-moan-about-writing",
+       "Snow is white.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The pool opens at nine. The lifeguard cannot stand water in his ears. Is it over yet? I write and write.”",
+      "a": "The lifeguard cannot stand water in his ears.",
+      "no": {
+       "Is it over yet?": "picks-the-moan-about-writing",
+       "The pool opens at nine.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“My desk has three drawers and a lamp. One of them I never open. I am only writing because I have to. It is brown.”",
+      "a": "One of them I never open.",
+      "no": {
+       "I am only writing because I have to.": "picks-the-moan-about-writing",
+       "My desk has three drawers and a lamp.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Music has notes. I like the moment before the song more than the song. This is silly, and I hope that nobody will ever read it. A guitar has six strings, mostly.”",
+      "a": "I like the moment before the song more than the song.",
+      "no": {
+       "This is silly, and I hope that nobody will ever read it.": "picks-the-moan-about-writing",
+       "A guitar has six strings, mostly.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Dogs bark. Ours barks at one single man. No idea what comes next, none at all. He has four legs and a tail, our dog.”",
+      "a": "Ours barks at one single man.",
+      "no": {
+       "No idea what comes next, none at all.": "picks-the-moan-about-writing",
+       "He has four legs and a tail, our dog.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Our stairs have fourteen steps and a rail. I count them even in the dark. Even when I am sad. I keep going, pen, keep going.”",
+      "a": "I count them even in the dark.",
+      "no": {
+       "I keep going, pen, keep going.": "picks-the-moan-about-writing",
+       "Our stairs have fourteen steps and a rail.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Birthdays come once a year, for people and for dogs alike. Words, words, I have none. My cousin celebrates the day after, alone.”",
+      "a": "My cousin celebrates the day after, alone.",
+      "no": {
+       "Birthdays come once a year, for people and for dogs alike.": "picks-the-plain-fact",
+       "Words, words, I have none.": "picks-the-moan-about-writing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Clocks show the time. The one in our kitchen is wrong, and everybody knows by how much. I should stop now, but I must not.”",
+      "a": "The one in our kitchen is wrong, and everybody knows by how much.",
+      "no": {
+       "I should stop now, but I must not.": "picks-the-moan-about-writing",
+       "Clocks show the time.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“The river is wide here. People throw coins in it, though the fountain is next door. I write any word that comes, that is the rule, so I do.”",
+      "a": "People throw coins in it, though the fountain is next door.",
+      "no": {
+       "I write any word that comes, that is the rule, so I do.": "picks-the-moan-about-writing",
+       "The river is wide here.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Hats are for heads. My teacher owns one hat for good news. I cannot think with this noise from the street all the time.”",
+      "a": "My teacher owns one hat for good news.",
+      "no": {
+       "I cannot think with this noise from the street all the time.": "picks-the-moan-about-writing",
+       "Hats are for heads.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Bread is made of flour. The baker eats none. Three minutes, only three minutes, how can that be so long?”",
+      "a": "The baker eats none.",
+      "no": {
+       "Three minutes, only three minutes, how can that be so long?": "picks-the-moan-about-writing",
+       "Bread is made of flour.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Trains run on rails. I wave at every train, and I am thirteen. What a stupid topic, really, who thinks of such things?”",
+      "a": "I wave at every train, and I am thirteen.",
+      "no": {
+       "What a stupid topic, really, who thinks of such things?": "picks-the-moan-about-writing",
+       "Trains run on rails.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“It is cold in the library in winter and also in fall. People whisper there even when they are alone. Next word please.”",
+      "a": "People whisper there even when they are alone.",
+      "no": {
+       "Next word please.": "picks-the-moan-about-writing",
+       "It is cold in the library in winter and also in fall.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“A map shows roads. On mine I marked the places where I got lost. Nothing, nothing, nothing, my head is a desert, still nothing.”",
+      "a": "On mine I marked the places where I got lost.",
+      "no": {
+       "Nothing, nothing, nothing, my head is a desert, still nothing.": "picks-the-moan-about-writing",
+       "A map shows roads.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Our town has two bakeries, a church and a bridge. The slower bakery has the longer line. I do not get it. Go on, go on.”",
+      "a": "The slower bakery has the longer line.",
+      "no": {
+       "Go on, go on.": "picks-the-moan-about-writing",
+       "Our town has two bakeries, a church and a bridge.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Rain again today. When it rains, my brother becomes polite. I would rather draw than write these lines here.”",
+      "a": "When it rains, my brother becomes polite.",
+      "no": {
+       "I would rather draw than write these lines here.": "picks-the-moan-about-writing",
+       "Rain again today.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Pencils are thin. I cannot throw away the short ones. What was the topic again, and how long do I still have to go? Pencils.”",
+      "a": "I cannot throw away the short ones.",
+      "no": {
+       "What was the topic again, and how long do I still have to go?": "picks-the-moan-about-writing",
+       "Pencils are thin.": "picks-the-plain-fact"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“The gym smells of rubber, as gyms do everywhere. The loser had the better day. How long is five minutes, and who invented this?”",
+      "a": "The loser had the better day.",
+      "no": {
+       "How long is five minutes, and who invented this?": "picks-the-moan-about-writing",
+       "The gym smells of rubber, as gyms do everywhere.": "picks-the-plain-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-rounds-with-a-loop",
+   "can": "loop",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a door"
+     },
+     {
+      "t": "something that you carry every day"
+     },
+     {
+      "t": "a sound at night"
+     },
+     {
+      "t": "a rule that you keep, though nobody checks"
+     },
+     {
+      "t": "food that tastes of a place"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document; a timer",
+   "setup": "start word: {t}. five minutes on the timer",
+   "ask": "write until it rings; do not stop, do not go back, do not correct; if nothing comes, write “nothing comes” | rest your hand for a minute | read it and underline one line that has a question or a surprise in it | write this line at the top of a new sheet: round two, five minutes | read again: what do you know now that you did not write in round one? | cross out, choose, correct: now you may | nobody has to read it but you",
+   "watch": [
+    {
+     "see": "you stop and correct",
+     "means": "a habit that is useful later",
+     "next": "cover the screen or the last line and go on"
+    },
+    {
+     "see": "you write the same word ten times",
+     "means": "allowed; the hand stays warm",
+     "next": "at some point another word comes"
+    },
+    {
+     "see": "no line has a surprise",
+     "means": "happens often",
+     "next": "take the line that you would least like to explain"
+    },
+    {
+     "see": "something heavy comes up",
+     "means": "you may stop or change the topic at any time",
+     "next": "talk to somebody whom you trust if it stays with you"
+    },
+    {
+     "see": "writing without a pause hurts or is not possible",
+     "means": "then speak it and record it, or type",
+     "next": "the point is not to judge yet"
+    }
+   ],
+   "safety": "you decide what to write and who sees it; stop when your hand hurts"
+  },
+  {
+   "id": "three-pairs-of-eyes",
+   "can": "eyes",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a new playground",
+      "a": "a child of four",
+      "b": "the neighbor who works at night",
+      "c": "the person who has to repair it"
+     },
+     {
+      "t": "a bridge",
+      "a": "a boat captain",
+      "b": "a painter",
+      "c": "the town’s accountant"
+     },
+     {
+      "t": "a school bell",
+      "a": "a deaf pupil",
+      "b": "a new pupil",
+      "c": "the birds on the roof"
+     },
+     {
+      "t": "a loaf of bread",
+      "a": "the baker at four in the morning",
+      "b": "a hungry traveler",
+      "c": "the mouse in the pantry"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the thing: {t}. three pairs of eyes: {a}; {b}; {c}",
+   "ask": "write two questions that each of them would ask about it | which questions can one look up? mark them | which have judged already? turn them into fair ones | which question would you never have asked with your own eyes? | answer that one in five sentences | does a pair of eyes give you facts, or only questions? what would you have to check?",
+   "watch": [
+    {
+     "see": "all three ask the same",
+     "means": "you may still look with your own eyes",
+     "next": "what does this one have to do tomorrow morning because of the thing?"
+    },
+    {
+     "see": "a question makes fun of somebody",
+     "means": "the view is not taken seriously yet",
+     "next": "what is this person good at?"
+    },
+    {
+     "see": "you answer for a group: “People like that think ...”",
+     "means": "nobody speaks for a whole group",
+     "next": "write “This one asks ...”"
+    },
+    {
+     "see": "you like one question very much",
+     "means": "that is your topic",
+     "next": "ask it who, when and why"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "grouping and ordering notes": "prewriting-and-idea-generation",
+  "whether freewriting makes better writers": "no good study found; the lesson says so",
+  "scoring anybody’s freewriting": "never"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Peter_Elbow (opened: Writing Without Teachers, 1973; the word comes from Ken Macrorie)",
+  "https://www.compositionforum.com/issue/27/freewriting.php (opened: studies are few, results mixed)",
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/prewriting/index.html"
+ ],
+ "lines": {
+  "question.l1": "A plate or a record settles it.",
+  "question.l2": "A book on animals settles it.",
+  "question.l3": "The note under the song settles it.",
+  "question.l4": "A dictionary settles it.",
+  "question.l5": "A list of bridges settles it.",
+  "question.l6": "An atlas settles it.",
+  "question.l7": "The signs on the doors settle it.",
+  "question.l8": "Measuring for one day settles it.",
+  "question.l9": "One old newspaper or ticket settles it.",
+  "question.l10": "A book on bees settles it, though it is hard for a beginner.",
+  "question.l11": "A record or the rings settle it.",
+  "question.l12": "A rule book settles it.",
+  "question.t1": "People could give reasons for the walls and for the rules.",
+  "question.t2": "People could give reasons for “friend” and for “guest.”",
+  "question.t3": "People could give different examples and reasons.",
+  "question.t4": "People could give reasons for quiet hours and against them.",
+  "question.t5": "People could give different examples from both banks.",
+  "question.t6": "People could give reasons for either, since “worse” needs a measure.",
+  "question.t7": "People could give different answers about what is lost.",
+  "question.t8": "People could give several explanations for the habit.",
+  "question.t9": "People could give different reasons for what is “fair.”",
+  "question.t10": "People could give reasons for yes and for no.",
+  "question.t11": "People could give reasons for the tree and for the house.",
+  "question.t12": "People could give examples of games with a loser and without one.",
+  "question.b1": "It takes for granted that old schools are ugly.",
+  "question.b2": "It takes for granted that cats look down on people.",
+  "question.b3": "It takes for granted that sad songs ruined something.",
+  "question.b4": "It takes for granted that the noise is terrible and that somebody allowed it.",
+  "question.b5": "It takes for granted that the bridge is useless.",
+  "question.b6": "It takes for granted that nobody can spell.",
+  "question.b7": "It takes for granted that the shops are greedy.",
+  "question.b8": "It takes for granted that tea is better.",
+  "question.b9": "It takes for granted that the bus is slow and dirty.",
+  "question.b10": "It takes for granted that you used to break every rule.",
+  "question.b11": "It takes for granted that cutting the tree was a mistake.",
+  "question.b12": "It takes for granted that games are only about winning.",
+  "question": "You look for a question to write about. What kind is this one?",
+  "question.l": "one source, one count or one person who was there settles it",
+  "question.t": "informed people could answer in different ways, and each would need a because",
+  "question.b": "a part of the question is a claim that nobody has shown; turn it into a fair question first",
+  "gem.i1": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i1.why": "It makes you ask: why do they keep the same seats?",
+  "gem.i2": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i2.why": "It makes you ask: what does soup do to him?",
+  "gem.i3": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i3.why": "It makes you ask: who gave this tree a name, and why?",
+  "gem.i4": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i4.why": "It makes you ask: why does she keep the key?",
+  "gem.i5": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i5.why": "It makes you ask: whom are the polished shoes for?",
+  "gem.i6": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i6.why": "It makes you ask: how do people find the stand?",
+  "gem.i7": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i7.why": "It makes you ask: why do they go on helping?",
+  "gem.i8": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i8.why": "It makes you ask: why did he choose this job?",
+  "gem.i9": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i9.why": "It makes you ask: what is in the drawer?",
+  "gem.i10": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i10.why": "It makes you ask: what is in that moment?",
+  "gem.i11": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i11.why": "It makes you ask: why this man?",
+  "gem.i12": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i12.why": "It makes you ask: what does the counting do for the writer?",
+  "gem.i13": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i13.why": "It makes you ask: why the day after, and why alone?",
+  "gem.i14": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i14.why": "It makes you ask: why does nobody set the clock right?",
+  "gem.i15": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i15.why": "It makes you ask: why the river and not the fountain?",
+  "gem.i16": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i16.why": "It makes you ask: which news was good enough?",
+  "gem.i17": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i17.why": "It makes you ask: why does a baker eat no bread?",
+  "gem.i18": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i18.why": "It makes you ask: why wave, and why mention the age?",
+  "gem.i19": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i19.why": "It makes you ask: for whom do they whisper?",
+  "gem.i20": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i20.why": "It makes you ask: why keep a map of mistakes?",
+  "gem.i21": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i21.why": "It makes you ask: why do people wait longer than they need to?",
+  "gem.i22": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i22.why": "It makes you ask: what has rain to do with manners?",
+  "gem.i23": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i23.why": "It makes you ask: why keep something too short to use?",
+  "gem.i24": "Five minutes of freewriting. Which line has a question or a surprise in it that could grow?",
+  "gem.i24.why": "It makes you ask: how can losing be better?"
+ }
+}

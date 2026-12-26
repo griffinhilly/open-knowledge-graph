@@ -23,42 +23,61 @@ status: validated
 # Cellular Respiration Introduction
 
 ## Core Idea
-Cellular respiration is the process by which cells break down glucose (sugar) using oxygen to release energy, producing carbon dioxide and water as waste products. It occurs in the mitochondria of every cell in every organism that uses oxygen — both plants and animals. The simplified equation is: glucose + oxygen → energy + carbon dioxide + water. Cellular respiration is essentially the reverse of photosynthesis: photosynthesis stores energy in glucose; cellular respiration releases that energy for the cell to use. This energy powers everything the organism does — moving, growing, thinking, and staying warm.
+Your cells take sugar apart with oxygen, which is called cellular respiration. It makes the energy of the food usable, and carbon dioxide and water are left over. It is not the same as breathing: breathing brings the oxygen, and the cells use it. Plants do it too, day and night, and so do fungi and many bacteria. In plants, animals and fungi most of it happens in the mitochondria.
 
 ## How It's Best Learned
-Compare cellular respiration to photosynthesis side by side using a table: inputs of one are outputs of the other. This complementary relationship is a powerful insight. Use the analogy of burning fuel: just as a car burns gasoline to release energy for movement (producing exhaust as waste), cells "burn" glucose to release energy (producing CO₂ and water as waste). Emphasize that cellular respiration is NOT the same as breathing — breathing moves air in and out of the lungs; cellular respiration is the chemical reaction inside cells. The two are connected (breathing supplies the oxygen that cellular respiration needs) but are different processes.
+1. Write two lines, one below the other: what goes into photosynthesis and what comes out, then the same for respiration.
+2. Draw arrows from one line to the other.
+3. Count the atoms left and right in C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O.
+4. Ask of a root, a mushroom, a fish and yourself where the oxygen comes from and where it is used.
+5. Follow one carbon atom from the air into bread, into you and out again.
+
+If you get stuck, leave out energy at first and follow only the things. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Confusing breathing with cellular respiration — breathing is the mechanical process of moving air; cellular respiration is the chemical process inside cells that uses oxygen to release energy from glucose.
-- Thinking only animals perform cellular respiration — ALL organisms that use oxygen perform cellular respiration, including plants, fungi, and most bacteria.
-- Believing cellular respiration is the opposite of photosynthesis in the sense that they cancel each other out — both occur simultaneously in plant cells; they serve different purposes.
+- “Respiration is breathing.” Breathing moves air, while respiration takes food apart in the cells.
+- “Plants do not do it.” They do, also at night and in their roots.
+- “Energy is made.” It was in the food and becomes usable, and much of it turns to heat.
+- “The food vanishes.” Its carbon leaves as carbon dioxide.
+- “Every cell has mitochondria.” Bacteria have none, and neither do your red blood cells.
 
 ## Questions
 
 ```yaml
-- question: "What is the relationship between photosynthesis and cellular respiration?"
+- question: "Which two things does respiration use that photosynthesis makes?"
   type: multiple-choice
-  options: ["They are the same process", "They are reverse processes — the outputs of one are the inputs of the other", "Photosynthesis occurs only in plants, and cellular respiration occurs only in animals", "They have no relationship"]
-  answer: 1
-  explanation: "Photosynthesis takes in CO₂ and H₂O and produces glucose and O₂. Cellular respiration takes in glucose and O₂ and produces CO₂ and H₂O. The outputs of one are the inputs of the other, forming a cycle. However, they are NOT opposites that cancel out — photosynthesis stores energy (from sunlight) in glucose, while cellular respiration releases that stored energy for cells to use."
+  options: ["Water and light", "Light and sugar", "Sugar and oxygen", "Nitrogen and water"]
+  answer: 2
+  explanation: "Photosynthesis builds sugar and sets oxygen free. Respiration uses both and gives back carbon dioxide and water, from which plants can build again with light."
 
-- question: "Plants perform photosynthesis but do not perform cellular respiration."
+- question: "A potato in a dark cellar takes sugar apart and gives off carbon dioxide."
   type: true-false
-  answer: false
-  explanation: "Plants perform BOTH photosynthesis and cellular respiration. During the day, photosynthesis dominates — plants produce more oxygen and glucose than they use. But plant cells have mitochondria and continuously perform cellular respiration to release energy from glucose for their own growth and life processes, day and night."
+  answer: true
+  explanation: "It is alive. Without light it cannot build sugar, but it uses its store day and night. Plants respire as you do."
 
-- question: "Explain why cellular respiration is not the same as breathing, even though the two are related."
+- question: "What is the difference between breathing and cellular respiration, and how are they connected?"
   type: short-answer
-  answer: "Breathing is the mechanical process of moving air in and out of the lungs — inhaling oxygen and exhaling carbon dioxide. Cellular respiration is the chemical process inside cells where glucose is broken down using oxygen to release energy, with carbon dioxide and water produced as waste. Breathing supplies the oxygen that cellular respiration needs and removes the CO₂ it produces, but they are different processes at different levels."
-  explanation: "This distinction is important because cellular respiration happens in every cell of the body, not just in the lungs. The lungs handle gas exchange with the environment; mitochondria handle the energy-releasing chemistry. Organisms without lungs (like plants and single-celled organisms) still perform cellular respiration."
+  answer: "Breathing moves air in and out. Cellular respiration takes sugar apart in the cells with oxygen. Breathing brings the oxygen and takes the carbon dioxide away."
+  explanation: "A tree has no lungs and does not breathe in and out, but each of its living cells respires."
 ```
 
 ## Explainer
 
-You know that plants make glucose through photosynthesis. But glucose sitting in a cell is like gasoline sitting in a tank — it contains energy, but that energy is not useful until it is released. Cellular respiration is the process that releases the energy stored in glucose so cells can use it for work. Every cell in your body — and in every plant, animal, fungus, and oxygen-using bacterium — performs cellular respiration continuously.
+Your bread was once sunlight, air and water.
 
-The process happens in the mitochondria, those power-generating organelles you learned about when studying cell parts. Glucose and oxygen are the inputs. The mitochondria break down the glucose molecule, transferring its stored energy into a form the cell can use (a molecule called ATP), while producing carbon dioxide and water as waste products. The equation is: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy. If you compare this to the photosynthesis equation, you will notice they are mirror images of each other.
+Your cells take sugar apart with oxygen. This is cellular respiration, and it goes on in you now, even in your toes. The sugar is mostly glucose. Breathing is something else: it is the delivery of oxygen.
 
-This is not a coincidence — photosynthesis and cellular respiration form a grand cycle. Plants use sunlight to build glucose from carbon dioxide and water (photosynthesis), storing energy. Then all organisms — including the plants themselves — break down glucose using oxygen (cellular respiration), releasing that energy for life processes. The carbon dioxide and water produced by cellular respiration are the raw materials photosynthesis needs. One process builds; the other breaks down. One stores energy; the other releases it. Together, they cycle carbon, oxygen, and energy through the living world.
+Worked example: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O.
 
-A common confusion is thinking that cellular respiration is the same as breathing. It is not. Breathing (or ventilation) is the mechanical act of moving air in and out of the lungs. Cellular respiration is the chemical reaction inside cells. They are connected — you breathe in oxygen so your cells can use it for cellular respiration, and you breathe out carbon dioxide that your cells produced — but they happen at different scales. A plant has no lungs, yet every cell in the plant performs cellular respiration using the mitochondria inside it. Single-celled organisms in pond water perform cellular respiration without ever taking a "breath." The energy released by cellular respiration powers every movement you make, every thought you think, and every cell division that keeps you growing and healthy.
+1. On the left are 6 C, 12 H and 6 + 12 = 18 O.
+2. On the right are 6 C, 12 H and 12 + 6 = 18 O.
+3. Nothing is lost.
+4. So the carbon of your bread leaves you as a gas.
+
+About a third of the energy goes into a small carrier called ATP, which all parts of the cell can use. The rest is heat. Energy is not made: it was in the sugar.
+
+Most of this happens in the mitochondria, small parts inside cells. Bacteria have none and do it at their membrane. Using oxygen in this way is called aerobic. Doing without it is called anaerobic.
+
+Plants do both. In the light they build more sugar than they use, and at night they only use it. Matter goes round, from plant to eater to air to plant. Energy does not go round: it comes as light and leaves as heat.
+
+Without oxygen, yeast gets only a little energy and leaves alcohol and carbon dioxide. This is fermentation, and the gas lifts your bread.

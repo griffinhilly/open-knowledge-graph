@@ -19,53 +19,83 @@ status: validated
 # Browser Tabs and Window Organization
 
 ## Core Idea
-Browser tabs allow you to visit multiple websites without opening separate browser windows. You can open new tabs with Ctrl+T, switch between them with Ctrl+Tab, and close them individually. Keeping tabs organized prevents confusion and helps you stay focused on tasks.
+A tab holds one page, and a window holds a set of tabs. Give each task its own window, and keep in it the pages you need now. For each tab ask: now, later or done? Then keep it, save it or close it. A tab closed by mistake can mostly be opened again.
+
+## How It's Best Learned
+1. Write on slips the pages that you would open for one task.
+2. Lay them onto sheets of paper, one sheet for each window.
+3. Say for each slip: now, later or done.
+4. On your own device, open a tab, close it and open it again with the keys.
+5. Give one task its own window.
+6. At the end, save what comes back and close the rest.
+
+Work alone or with any partner.
+
+## Common Misconceptions
+- “A tab that I close by mistake is lost.” It can mostly be opened again, though typed text may be gone.
+- “Every page should be saved as a bookmark.” Save only what you will open again.
+- You might think that there is a right number of tabs. It is too many when you can no longer find the one you want.
+- “Each page needs its own window.” One window for each task is easier.
 
 ## Questions
 
 ```yaml
-- question: "You're simultaneously researching a topic, checking email, and watching a tutorial video. What browser organization approach best supports this workflow?"
+- question: "You write a talk, answer mail and watch a lesson. Which order makes it easiest to find a page?"
   type: multiple-choice
   options:
-    - "Open all pages in one window with many tabs so everything is in one place"
-    - "Use separate windows for each context — research, email, video — with related tabs grouped within each window"
-    - "Open a new incognito window for each website to keep them separate"
-    - "Use only one tab at a time and use the Back button to move between pages"
+    - "All pages in one row, newest at the right"
+    - "One window for each task"
+    - "A new private window for each page"
+    - "One tab, and Back"
   answer: 1
-  explanation: "Separate windows let you switch contexts cleanly — Alt+Tab between windows instead of hunting through a crowded tab bar. Within each window, tabs hold related pages for that task. One window for everything mixes unrelated tasks and makes navigation harder. Incognito windows clear history and cookies but don't add organizational benefit and lose your session when closed."
+  explanation: "Pages of one task stand together, and you change the task by changing the window. Private windows are for something else. With one tab you must load each page again."
 
-- question: "A colleague keeps 40 browser tabs open at all times, reasoning that open tabs are easy to return to. What is the main problem with this strategy?"
+- question: "How do you notice that you have too many tabs open?"
   type: multiple-choice
   options:
-    - "Modern browsers limit the number of tabs to 20, so extra tabs are silently closed"
-    - "Tab titles become unreadable and switching between them requires effort, defeating the organizational purpose of using tabs"
-    - "Open tabs automatically refresh every hour, consuming bandwidth"
-    - "There is no real problem — browsers handle large numbers of tabs efficiently"
+    - "The browser closes the oldest ones by itself"
+    - "You hunt for pages you know are open"
+    - "There are more than ten of them"
+    - "You have more than one window"
   answer: 1
-  explanation: "When a tab bar holds 40 tabs, each tab shrinks until its title is illegible. Finding the right tab requires scanning icons or hovering over each one, which is slower than reloading the page. Browsers also use memory for every open page. The purpose of tabs is fast, obvious navigation — that purpose is lost beyond roughly 10 tabs. The solution is to close tabs aggressively and use bookmarks for pages you want to return to later."
+  explanation: "No number is right for everybody. It is too many when they no longer help you find things, or the computer gets slow."
 
-- question: "Using separate browser windows for different tasks is redundant — tabs alone can handle all organizational needs."
+- question: "Separate windows are of no use, because tabs can do all the sorting."
   type: true-false
   answer: false
-  explanation: "Tabs and windows serve different organizational levels. Tabs hold multiple related pages within a single context; windows separate distinct contexts (research vs. email vs. a video call). Without windows, all contexts share one crowded tab bar. Windows also allow Alt+Tab context switching at the operating system level, which is faster than navigating inside the browser. Both layers of organization are useful and complement each other."
+  explanation: "A window can hold the tabs of one task. Then school pages and games do not stand in one row."
 
-- question: "Accidentally closing a browser tab permanently loses that page unless you had it bookmarked."
+- question: "You closed a tab with a half-filled form. Ctrl+Shift+T brings the page back, and your text is always still there."
   type: true-false
   answer: false
-  explanation: "Ctrl+Shift+T (or Cmd+Shift+T on Mac) reopens the most recently closed tab, restoring it exactly as it was. Most browsers maintain a history of recently closed tabs, so several accidental closures can be undone. This means you can close tabs aggressively when you're done with them without fear of losing important pages permanently."
+  explanation: "The page mostly comes back, but what you had typed may be gone. Send or copy it first."
 
-- question: "Why do keyboard shortcuts make tab management significantly more efficient than using the mouse, and which common shortcuts are worth learning first?"
+- question: "Lin leaves 40 tabs open so as not to lose anything. Give Lin one better way, and say why Lin still loses nothing."
   type: short-answer
-  answer: "Keyboard shortcuts eliminate the physical motion of moving to and clicking the mouse — switching tabs with Ctrl+Tab or jumping to a specific tab with Ctrl+1 through Ctrl+8 takes a fraction of a second compared to locating and clicking a tab. The most immediately useful shortcuts: Ctrl+T (new tab), Ctrl+W (close tab), Ctrl+Shift+T (reopen closed tab), Ctrl+Tab (cycle forward), and Ctrl+1–8 (jump to numbered tab). These shortcuts are consistent across Chrome, Firefox, and Edge."
-  explanation: "Efficiency gains from shortcuts compound over time — these are actions performed dozens of times per session. The goal is to keep hands on the keyboard during research and writing tasks rather than breaking flow to reach for the mouse. Learning five to eight shortcuts pays dividends immediately and transfers across browsers."
+  answer: "Save the set into a folder with the date, then close it. All addresses are in the folder, and the row is free."
+  explanation: "The wish is good: to find the pages again. Open tabs are only one way to do it."
 ```
 
 ## Explainer
 
-From your study of web browser essentials, you know that a browser loads and displays web pages. **Tabs** extend that capability: instead of closing one page to visit another, you can keep multiple pages open simultaneously inside the same browser window, switching between them instantly. Think of tabs like open books on a desk — each book holds its place, and you can move between them without re-finding your page. Each tab is an independent browsing session with its own address bar, history, and loaded content, but they share the same browser window and use the same bookmarks and settings.
+Think of a desk. Each open book is a tab, and each desk is a window.
 
-Keyboard shortcuts make tab management dramatically faster than using the mouse. **Ctrl+T** opens a new tab; **Ctrl+W** closes the current one; **Ctrl+Tab** cycles forward through open tabs; **Ctrl+Shift+Tab** cycles backward. **Ctrl+1 through Ctrl+8** jump directly to the first through eighth tab. If you accidentally close a tab, **Ctrl+Shift+T** reopens the most recently closed one. These shortcuts follow consistent patterns across Chrome, Firefox, Edge, and Safari — learning them once works everywhere. The goal is to keep your hands on the keyboard rather than hunting across a crowded tab bar with the mouse.
+Keyboard shortcuts, keys that you press together, help you. A new tab is Ctrl+T. Done with one? Ctrl+W. Closed it by mistake? Ctrl+Shift+T. Ctrl+Tab goes to the next tab, Ctrl+1 to the first and Ctrl+9 to the last. On a Mac, press the Command button instead of Ctrl for most of these. Some browsers have other shortcuts.
 
-**Windows** add a second layer of organization. A window is a separate browser instance that can contain its own set of tabs. The convention is to use different windows for different contexts — one window for research, another for email, another for a video call — while using tabs within each window for related pages. **Ctrl+N** opens a new window; **Ctrl+Shift+N** opens a new private (incognito) window that stores no history, cookies, or passwords. You can move a tab from one window to another by dragging it out of the tab bar and into the other window, or by right-clicking the tab for move options.
+Give each task its own window with Ctrl+N. Then school pages do not stand between games.
 
-The practical skill is knowing when too many tabs become a problem. A tab bar with 30 open tabs is cognitively expensive: you can no longer read the titles, navigating between them takes effort, and the browser uses memory for every open page. Two strategies help. First, close tabs aggressively — if you've read a page and don't need to return, close it rather than letting it accumulate. Second, use bookmarks or a reading list (covered in the next topic) for pages you want to return to later. The goal is a tab count small enough that you can read each tab's title at a glance. For most tasks, five to ten active tabs is a manageable working set; anything beyond that usually means some tabs should be bookmarked and closed.
+**Worked example.** Mia writes about owls and has 14 tabs.
+
+1. She asks of each tab: now, later or done?
+2. Now: her text and two sources.
+3. Later: four articles for tomorrow. She saves them in a folder called “Owls”.
+4. Done: seven old searches and pages she has read. She closes them.
+5. Three tabs are left, and she can read each title.
+
+She checks: 3 and 4 and 7 make 14.
+
+Afraid to close? A closed tab can mostly be opened again, and the history, the list of pages you opened, has it too. Only text you had typed may be lost, and private tabs do not come back.
+
+How many are too many? There is no proven number. It is too many when you hunt for a page or the computer gets slow. If you close too much and search for the same thing five times, keep more.
+
+At the end of a sitting, save what comes back and close the rest.

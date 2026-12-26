@@ -1,0 +1,791 @@
+{
+ "topic": "digital-identity-management",
+ "learner": "self",
+ "understand": {
+  "what": "your digital identity: the picture that others can put together from accounts, names, posts and what others post about you",
+  "link": "accounts are linked by the same user name, picture, mail address, friends or the same story; a new name alone does not cut the link",
+  "context": "you are not the same at school, in the family and in a game; it is fine to keep them apart, and it is not lying",
+  "audit": "a footprint check: look from outside what is visible; under 18 with an adult; then decide for each thing: leave, limit, mend, delete",
+  "others": "what others posted: ask kindly first, then report to the site, then ask an adult",
+  "old": "an account you no longer use can still leak: save what you want, then delete the account, not only the app",
+  "law": "in some places companies must delete your data when you ask",
+  "kind": "everybody has old posts that make them blush; people change"
+ },
+ "can": {
+  "link": {
+   "claim": "explain",
+   "does": "sees what ties two accounts together"
+  },
+  "act": {
+   "claim": "recognize",
+   "does": "picks the step that fits a trace"
+  },
+  "names": {
+   "claim": "produce",
+   "does": "invents user names that tell little"
+  },
+  "fair": {
+   "claim": "transfer",
+   "does": "judges fairly what others find"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor of the right answer",
+   "suggests": "the two may still be one thing for you",
+   "next": "say in one sentence what the one does and the other does not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not know the word yet",
+   "next": "read the meaning on the page once more, then find the word in the clue that decides"
+  },
+  "misses-the-link": {
+   "looks": "does not see what ties two accounts together",
+   "suggests": "the names look different",
+   "next": "ask: what is the same in both: picture, words, friends, story?"
+  },
+  "sees-a-link-too-soon": {
+   "looks": "sees a tie that is none",
+   "suggests": "common things look like a trace",
+   "next": "ask: how many thousand people share this?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "same-person",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "link",
+    "groups": {
+     "y": "yes, a strong tie",
+     "n": "no, far too common"
+    },
+    "items": [
+     {
+      "t": "Both use the name “foxglove_9x7”.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The same photo of the same red cat stands on both.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "One says: “My other account is owl_lines.”",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Both broke the left arm at the ice rink on March 3.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The same 14 friends follow both.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The same mail address is visible on both.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The second says “my drawings are here” and links to the first.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "On both writes “the only tuba player in Mossville”.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A friend comments on the second: “Hi Kim, nice to see you here too!”",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Both show a self-made logo with a blue owl on a bicycle.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Each posts a running map that begins at the same corner.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The voice in both videos is the same, and so is the room.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Both write that pizza is their favorite food.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "They play the same free game that is popular right now.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Each has a sunset as a picture, but not the same photo.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The two write in English, with a spelling mistake now and then.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "On a Monday both say: “Mondays are the worst.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "One is called “cat_fan”, the other “catfan2”.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "They were opened in the same year, one in spring, one in fall.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Both follow the page of a famous singer.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Each has the number “13” somewhere in the name.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The two are mostly online in the evening, after dinner.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "In screenshots one sees that both use dark mode.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "One posts about soccer, and so does the other.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The second account posts a photo with the same handwritten name on a cast.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Each tells the same long story of a goat on the school roof, as “what I saw today”.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Both give the same phone number for questions.",
+      "g": "y",
+      "e": {
+       "n": "misses-the-link"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "They both like dogs.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Each has posted a photo of snow this winter.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Both write “lol” a great deal.",
+      "g": "n",
+      "e": {
+       "y": "sees-a-link-too-soon"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-step-fits",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "pairs": [
+     {
+      "q": "A silly poem of her own from fifth grade; she does not want it online any more.",
+      "a": "delete the post",
+      "near": [
+       "limit who can see it",
+       "close the account"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "He once wrote his phone number under a video.",
+      "a": "delete the post",
+      "near": [
+       "limit who can see it",
+       "close the account"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "Two years ago she posted a mean joke and is sorry now.",
+      "a": "delete the post",
+      "near": [
+       "limit who can see it",
+       "close the account"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "A photo that he posted himself shows the house number.",
+      "a": "delete the post",
+      "near": [
+       "limit who can see it",
+       "close the account"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "She still likes the holiday pictures, but strangers should not see them.",
+      "a": "limit who can see it",
+      "near": [
+       "delete the post",
+       "leave it as it is"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "His list of friends is open to all; it need not be.",
+      "a": "limit who can see it",
+      "near": [
+       "delete the post",
+       "leave it as it is"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "The drawings are for the family; right now everyone finds them.",
+      "a": "limit who can see it",
+      "near": [
+       "delete the post",
+       "leave it as it is"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "Strangers can read her page of race times; only friends should.",
+      "a": "limit who can see it",
+      "near": [
+       "delete the post",
+       "close the account"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "On a cousin’s page stands a picture of him that he does not like.",
+      "a": "ask the person who posted it",
+      "near": [
+       "report it to the site, with an adult",
+       "delete the post"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "A teammate put a photo of her on the team bus online; she makes a silly face in it.",
+      "a": "ask the person who posted it",
+      "near": [
+       "report it to the site, with an adult",
+       "delete the post"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "The club’s page shows her full name; first names would do.",
+      "a": "ask the person who posted it",
+      "near": [
+       "report it to the site, with an adult",
+       "delete the post"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "A friend put his birthday into a public post.",
+      "a": "ask the person who posted it",
+      "near": [
+       "report it to the site, with an adult",
+       "delete the post"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "Somebody opened an account with her name and picture and writes to her friends.",
+      "a": "report it to the site, with an adult",
+      "near": [
+       "ask the person who posted it",
+       "delete the post"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "After a kind request, a hurtful picture is still there.",
+      "a": "report it to the site, with an adult",
+      "near": [
+       "ask the person who posted it",
+       "delete the post"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "A page collects mean pictures of students; nobody knows who runs it.",
+      "a": "report it to the site, with an adult",
+      "near": [
+       "ask the person who posted it",
+       "delete the post"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "An unknown person copies his videos and pretends to be him.",
+      "a": "report it to the site, with an adult",
+      "near": [
+       "ask the person who posted it",
+       "delete the post"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "A game that he has not opened for three years still has his mail address.",
+      "a": "close the account",
+      "near": [
+       "delete the post",
+       "limit who can see it"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "She removed an app, but the account behind it is still there.",
+      "a": "close the account",
+      "near": [
+       "delete the post",
+       "limit who can see it"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "The photo service from primary school is no longer used; the pictures are saved.",
+      "a": "close the account",
+      "near": [
+       "delete the post",
+       "limit who can see it"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "He has a second music account by mistake.",
+      "a": "close the account",
+      "near": [
+       "delete the post",
+       "limit who can see it"
+      ],
+      "w": "w20"
+     },
+     {
+      "q": "Her prize-winning photo in the library’s contest, with a first name only; she is proud of it.",
+      "a": "leave it as it is",
+      "near": [
+       "limit who can see it",
+       "delete the post"
+      ],
+      "w": "w21"
+     },
+     {
+      "q": "The chess club lists his result from May; he agreed to that.",
+      "a": "leave it as it is",
+      "near": [
+       "limit who can see it",
+       "delete the post"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "Old drawings under a nickname that nobody ties to her; she still likes them.",
+      "a": "leave it as it is",
+      "near": [
+       "limit who can see it",
+       "delete the post"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "His review of a children’s book, polite and without personal facts.",
+      "a": "leave it as it is",
+      "near": [
+       "limit who can see it",
+       "delete the post"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "In an old post of his own he complains about a teacher by name, and he regrets it.",
+      "a": "delete the post",
+      "near": [
+       "limit who can see it",
+       "close the account"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "Her list of favorite songs is open to everybody; friends would be enough.",
+      "a": "limit who can see it",
+      "near": [
+       "delete the post",
+       "leave it as it is"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "In his aunt’s album there is a photo of him asleep; he would rather not be seen like that.",
+      "a": "ask the person who posted it",
+      "near": [
+       "report it to the site, with an adult",
+       "delete the post"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "Somebody keeps posting mean lies about her and does not stop when asked.",
+      "a": "report it to the site, with an adult",
+      "near": [
+       "ask the person who posted it",
+       "delete the post"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "She tried a drawing site once, never went back, and her name is still in it.",
+      "a": "close the account",
+      "near": [
+       "delete the post",
+       "limit who can see it"
+      ],
+      "w": "w29"
+     },
+     {
+      "q": "A photo of the whole choir on the school page; everybody agreed, and he likes it.",
+      "a": "leave it as it is",
+      "near": [
+       "limit who can see it",
+       "delete the post"
+      ],
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "names-that-tell-little",
+   "can": "names",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Mia Example, 13, from Mossville, plays the tuba, loves owls",
+      "for": "a drawing site that anyone can read",
+      "bad": "“mia_mossville_2013”"
+     },
+     {
+      "p": "Leo Example, 14, goalkeeper, number 1 on the shirt, collects stamps",
+      "for": "an online game",
+      "bad": "“leo_goalie_1_mossville”"
+     },
+     {
+      "p": "Ada Example, 15, wants to show her programs to schools and later to firms",
+      "for": "a page for her own work",
+      "bad": "“cupcake_warrior99”"
+     },
+     {
+      "p": "Sam Example, 12, with a parent’s account, writes stories about dragons",
+      "for": "a story site for young people",
+      "bad": "“sam12_boy”"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a made-up person: {p} | needs a user name for {for}",
+   "ask": "say what is unlucky about this name: {bad} | write five names that fit the place and tell a stranger nothing about age, town or school | cross out those that thousands of others could have too, and those one is ashamed of in five years | should the person use the same name elsewhere? give one reason for it, one against | which picture would you put beside it, if not a photo of the face?",
+   "watch": [
+    {
+     "see": "puts the birth year in",
+     "means": "the most common habit",
+     "next": "ask: what does the number tell?"
+    },
+    {
+     "see": "takes the same name everywhere",
+     "means": "easy to remember, easy to follow",
+     "next": "ask: which two places should not meet?"
+    },
+    {
+     "see": "Ada takes her real first name",
+     "means": "for a page about her work that can be right",
+     "next": "with a parent’s yes; leave out town and school"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts | keep the names you really use to yourself"
+  },
+  {
+   "id": "what-is-fair-to-conclude",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a photo of Kim at 11 with a rude sign",
+      "w": "somebody who chooses players for a team"
+     },
+     {
+      "f": "five angry posts by Kim from one week in winter",
+      "w": "a new classmate"
+     },
+     {
+      "f": "another Kim Example with the same name who was in trouble",
+      "w": "a neighbor"
+     },
+     {
+      "f": "nothing at all",
+      "w": "a person who offers a summer job"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "{w} looks for Kim Example, 15, and finds: {f}",
+   "ask": "what does this person now know for sure? what do they only think? | write the fairest sentence that one can say from it | write Kim’s side in three sentences | is it right to look people up like this at all? one reason for, one against | what could Kim do this week, and what is not in Kim’s hands?",
+   "watch": [
+    {
+     "see": "judges Kim by one picture",
+     "means": "a quick habit of all of us",
+     "next": "ask: how old was Kim? is it Kim at all?"
+    },
+    {
+     "see": "says: “Kim should have been careful”",
+     "means": "partly fair; and people change",
+     "next": "ask: what would you want for yourself?"
+    },
+    {
+     "see": "thinks finding nothing is bad",
+     "means": "some believe so; there is no rule",
+     "next": "ask: must everybody be on show?"
+    }
+   ],
+   "safety": "made-up person; do not look up real people for this"
+  }
+ ],
+ "left_out": {
+  "what data companies hold": "data-privacy-personal-information",
+  "signing up and signing in": "account-creation-security and online-account-management",
+  "what one posts and how": "social-media-literacy"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information (opened for digital-privacy-fundamentals)",
+  "https://consumer.ftc.gov/articles/protect-your-personal-information-hackers-and-scammers (opened for online-account-management)",
+  "what ties accounts together: plain reasoning",
+  "rights to deletion (Europe, California): from memory"
+ ],
+ "lines": {
+  "link": "two accounts. Does this tie them to one person?",
+  "link.y": "hardly anybody else would share this",
+  "link.n": "thousands of people share this",
+  "link.w1": "such a name is rare",
+  "link.w2": "a picture can be searched for",
+  "link.w3": "it was said openly",
+  "link.w4": "a day and an event are rare together",
+  "link.w5": "a circle of friends is like a fingerprint",
+  "link.w6": "an address belongs to one person or family",
+  "link.w7": "the owner of the second says so",
+  "link.w8": "there is only one",
+  "link.w9": "others can give a tie away",
+  "link.w10": "nobody else has it",
+  "link.w11": "the corner points to one house",
+  "link.w12": "a voice and a room can be known again",
+  "link.w13": "nearly everybody does",
+  "link.w14": "millions play it",
+  "link.w15": "sunsets are everywhere",
+  "link.w16": "that is no clue",
+  "link.w17": "thousands say so",
+  "link.w18": "very common words",
+  "link.w19": "many accounts are",
+  "link.w20": "she has millions of followers",
+  "link.w21": "it can be an age, a luck number, anything",
+  "link.w22": "most people are",
+  "link.w23": "it is a common setting",
+  "link.w24": "a very common hobby",
+  "step": "a made-up person looks at old traces. Which step fits best?",
+  "step.why": "ask who put it there, who can see it, and whether it is still wanted",
+  "step.w1": "She wrote it herself and no longer wants it.",
+  "step.w2": "A phone number under a video is open to everybody, and he put it there.",
+  "step.w3": "She can take back her own joke; saying sorry comes on top.",
+  "step.w4": "It is his own photo, and it leads to his door.",
+  "step.w5": "She wants to keep them, only for fewer people.",
+  "step.w6": "The list may stay, but not for all to see.",
+  "step.w7": "The family should see them, and strangers should not.",
+  "step.w8": "The page may stay, for friends only.",
+  "step.w9": "It is on the cousin’s page, so the cousin can take it down.",
+  "step.w10": "The teammate posted it and can remove it.",
+  "step.w11": "The club runs the page and can shorten the name.",
+  "step.w12": "The friend wrote it and can change it.",
+  "step.w13": "Somebody pretends to be her, and only the site can close that account.",
+  "step.w14": "He has asked already; now the site must act.",
+  "step.w15": "Nobody can be asked, so the site must act.",
+  "step.w16": "It is a false account, and the site can close it.",
+  "step.w17": "He does not use it, and it still holds his data.",
+  "step.w18": "Removing an app does not close the account.",
+  "step.w19": "The pictures stay there until the account is closed; save them first.",
+  "step.w20": "One of the two is not needed.",
+  "step.w21": "She is proud of it, and it tells little.",
+  "step.w22": "He agreed, and it does no harm.",
+  "step.w23": "Nobody ties them to her, and she likes them.",
+  "step.w24": "It is polite and tells nothing private.",
+  "link.w25": "Nobody else has this cast.",
+  "link.w26": "Two strangers would hardly tell the same day.",
+  "link.w27": "A phone number belongs to one person or family.",
+  "link.w28": "Millions do.",
+  "link.w29": "Snow falls on many people.",
+  "link.w30": "So do countless others.",
+  "step.w25": "He wrote it himself and no longer wants it there.",
+  "step.w26": "She wants to keep it, for fewer eyes.",
+  "step.w27": "It is on her page, and a kind request often works.",
+  "step.w28": "Asking has not helped, so others must act.",
+  "step.w29": "What she does not use need not keep her data.",
+  "step.w30": "Nothing about it bothers him."
+ }
+}

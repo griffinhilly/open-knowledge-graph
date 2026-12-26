@@ -17,61 +17,87 @@ status: validated
 # Password Security & Account Management
 
 ## Core Idea
-A strong password is long, uses mixed characters (uppercase, lowercase, numbers, symbols), and is unique for each account. Never share passwords or write them unsecurely. Strong passwords protect your personal information from being hacked.
+Give each account its own long, random password, and let a password manager draw and remember them. Then you need to remember only a few. If a site is robbed, change that password and every same or similar one, mail first. Nobody honest asks you for a password. At your age, a parent at home may know it.
 
 ## How It's Best Learned
-Create a strong password following guidelines. Use a password manager to store passwords securely. Notice how harder it becomes for others to guess strong versus weak passwords.
+1. On paper, draw five made-up accounts as doors.
+2. Give two of them the same key and let one be robbed. Which doors stand open?
+3. Give each its own key and do it again.
+4. With a parent, look at one password manager, or at the store in your browser. Where does it draw, store and fill in?
+5. Choose one main password, together with a way back if you forget it.
+6. Move the mail first, then one account a week.
+
+Work alone or with any partner. Never do this on a shared computer.
+
+Stuck? Ask: which door opens the others? Begin there.
 
 ## Common Misconceptions
-- A password like 'P@ssw0rd' is strong because it has numbers and symbols. (Passwords with common words, even with substitutions, are weak.)
-- It's okay to use the same password everywhere. (If one account is hacked, all your accounts are at risk.)
-- Writing passwords on hidden sticky notes is safe. (Physical passwords can be found; password managers are safer.)
+- “‘P@ssw0rd’ is strong because of the signs.” Programs know the swaps.
+- “A very strong password may be used twice.” A leak hands it over, however strong it is.
+- You think paper is always forbidden. In a safe place at home it is better than reuse, but not on the screen or in your bag.
+- “A manager is too risky, with everything in one place.” It is locked, and it ends reuse.
+- You think passwords must be changed every few months. Change them when somebody else may know them.
 
 ## Questions
 
 ```yaml
-- question: "Your company requires passwords to contain uppercase, lowercase, a number, and a symbol. An employee creates 'Welcome1!' and considers it secure. A security auditor flags it as weak. Why is the auditor correct?"
+- question: "A site asks for a capital, a digit and a symbol. “Welcome1!” passes. Why is it weak all the same?"
   type: multiple-choice
   options:
-    - "It doesn't have enough character types for a truly complex password"
-    - "Predictable patterns and common words appear near the top of cracking dictionaries, regardless of character substitutions"
-    - "The password is too short — it needs at least 20 characters to be secure"
-    - "Symbols are not accepted by most modern authentication systems"
+    - "The symbol stands at the wrong end of it"
+    - "It fits the rule, and the guessing lists too"
+    - "It has too many kinds of signs"
+    - "Sites do not store symbols"
   answer: 1
-  explanation: "Password-cracking tools use dictionaries of common words and known substitution patterns. 'Welcome' is a common password word, and replacing letters with numbers or symbols (e→3, o→0, appending '1!') follows patterns attackers specifically target. The password meets the technical complexity requirement but fails the unpredictability requirement — the most important property. Length and unpredictability matter far more than meeting a character-type checklist."
+  explanation: "A common word, a 1 and an exclamation mark are what most people do. A rule about signs does not make chance."
 
-- question: "You use a different strong password for each of your 50 online accounts. One small online store gets hacked and your credentials are exposed. What is the damage?"
+- question: "You have 50 accounts, each with its own random password. One small shop is robbed. What do you change?"
   type: multiple-choice
   options:
-    - "Attackers can now access all 50 of your accounts through credential stuffing"
-    - "Only the hacked store account is at risk — your other accounts are safe because each has a unique password"
-    - "Your email account is automatically compromised since it is linked to all other accounts"
-    - "All accounts sharing the same username are vulnerable regardless of password uniqueness"
+    - "All fifty, to be sure"
+    - "The one of that shop"
+    - "The mail and the bank"
+    - "Nothing at all"
   answer: 1
-  explanation: "Credential stuffing attacks work by trying a stolen username/password pair against many other websites. When each account has a unique password, a breach at one site gives attackers nothing usable elsewhere. Only the compromised site's account is at risk. This is the core reason uniqueness matters — it contains the blast radius of any single breach to exactly one account."
+  explanation: "The thieves have one key, and it fits one door. Had you used it twice, both doors would need new locks."
 
-- question: "A randomly generated 16-character password is stronger than a memorable 8-character password even if the 8-character one uses all four character types (uppercase, lowercase, numbers, symbols)."
+- question: "A random password of 16 characters is stronger than a random one of 8 with capitals, digits and symbols."
   type: true-false
   answer: true
-  explanation: "Length exponentially increases the number of possible combinations. Every added character multiplies the search space by the size of the character set. A 16-character random password has vastly more possible combinations than any 8-character password regardless of character variety. Length is the single most important property of password strength, which is why passphrases (long strings of random words) can be both memorable and very strong."
+  explanation: "Each added character multiplies the number of tries a program needs. Length counts most."
 
-- question: "Two-factor authentication (2FA) is only useful if your password is weak — a strong, unique password makes 2FA unnecessary."
+- question: "A second step helps even if your password is long and unique."
   type: true-false
-  answer: false
-  explanation: "Passwords can be compromised through data breaches entirely outside your control, not just guessing attacks. Even a strong, unique password can be stolen when a server's database is breached. 2FA protects against this scenario: even with the correct password in hand, an attacker who lacks your phone cannot log in. 2FA and strong passwords are complementary layers, not substitutes — the explainer describes this as 'a deadbolt in addition to the door lock.'"
+  answer: true
+  explanation: "A password can be stolen at the site or on a false page, and then the second step still stands in the way. It is not perfect, so never tell anybody the code."
 
-- question: "Why is using the same password on multiple sites dangerous even if the password itself is very long and random?"
+- question: "Why is it risky to use one long, random password on several sites?"
   type: short-answer
-  answer: "Because data breaches expose passwords directly — attackers don't need to guess a password they already have. Once stolen from one site, that credential is used in credential stuffing attacks on other sites. No matter how strong the password, reuse turns a single breach into a master key for all accounts sharing that password."
-  explanation: "Password strength protects against guessing and brute-force attacks, but a data breach bypasses this entirely — it hands attackers the actual value. Uniqueness is the safeguard against credential stuffing, which is among the most common account-compromise techniques in practice. This is why password managers exist: they make having dozens of unique passwords practical."
+  answer: "If one site is robbed, thieves have the password and try it on the others. They do not need to guess it."
+  explanation: "Length protects against guessing, not against a robbery. So give each account its own password."
 ```
 
 ## Explainer
 
-Think of a password as the lock on a safe. A short, simple password is like a four-digit combination — quick to guess by trying common numbers (1234, 0000). A long, random password is like a combination with millions of digits — brute-force guessing becomes practically impossible. The two properties that matter most are **length** and **unpredictability**. Length matters because every added character multiplies the number of possible combinations exponentially. Unpredictability matters because attackers don't guess randomly — they use lists of common passwords, dictionary words, and known substitution patterns like replacing "a" with "@" or "o" with "0". "P@ssw0rd" looks complex but appears near the top of every password-cracking list precisely because it follows a predictable pattern.
+A small game site is robbed. The next morning somebody reads your mail. How?
 
-The second critical principle is **uniqueness per account**. When a company's database is breached (which happens constantly), attackers get a list of username-and-password pairs. They then automatically try those exact credentials on every major website — email, banking, social media — a technique called **credential stuffing**. If you reuse a password, a breach at one small site hands attackers the keys to your important accounts. Using a unique password on each account breaks this attack completely: a stolen credential from one site is useless everywhere else.
+The thieves tried the stolen password at other sites. Programs do that for thousands of people, and the name for it is credential stuffing. A strong password does not help here, because they have it. Only different passwords do.
 
-The practical problem with unique passwords is memory — nobody can remember dozens of long random strings. This is exactly what **password managers** solve. A password manager is an encrypted vault that stores all your passwords, protected by one strong master password. You only ever need to remember that single master password; the manager generates and fills in random, unique passwords everywhere else. This setup gives you both maximum security (every account has a strong, unique password) and maximum convenience (you never have to type or remember them).
+Nobody can remember fifty. A password manager can. It is a locked store with one main password. It draws long random passwords and fills them in. On a false page it stays silent, because the address does not match. Then stop and look at the address. The store in your browser is fine too, on a locked device that only you use. Paper in a safe place at home is better than reuse.
 
-The remaining element is **two-factor authentication (2FA)**, which adds a second layer beyond the password — typically a code sent to your phone or generated by an authenticator app. Even if an attacker obtains your password through a breach or phishing, they cannot log in without also having your phone. Think of it as a deadbolt in addition to the door lock: the password is something you know, and the 2FA code is something you have. Together, they protect your accounts even when one layer fails.
+**Worked example.** Kim used one password for mail, school, music and a game. The game is robbed.
+
+1. Mail first, since “Forgot password” messages go there.
+2. A new random password for school.
+3. One for music.
+4. One for the game, or close that account.
+5. A second step for the mail and the manager.
+6. Kim looks whether somebody changed the recovery address or sent mail in Kim’s name, and tells a parent.
+
+Passwords that were different and that nobody knows need no change.
+
+The second step is a code or a tap on your device. Never tell anybody the code. Keep a way back: write down the main password or the recovery codes and put them in a safe place.
+
+If somebody uses your password to frighten or control you, that is not your fault. Tell an adult you trust, also one outside your home, or call Childhelp, 1-800-422-4453, or text GO to that number. A shared device can show what was looked at, so use one that this person cannot check. If there is danger now, call 911.
+
+The thief is to blame, not Kim. Telling somebody early helps most.

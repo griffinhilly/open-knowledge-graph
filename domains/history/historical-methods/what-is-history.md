@@ -21,60 +21,85 @@ status: validated
 # What Is History?
 
 ## Core Idea
-History is not merely the past itself but the disciplined study and interpretation of past human events through surviving evidence. Historians select, organize, and analyze evidence to construct narratives and explanations about why things happened. Because evidence is always incomplete and interpretation is always situated, history is an ongoing conversation rather than a fixed set of facts. The discipline requires both empirical rigor and critical self-awareness.
+The past is everything that happened, and it is gone. History is what we work out about it from what is left. Most things left no trace, so every account has gaps. Historians choose what to tell and argue about why it happened. They can disagree and still be careful, but an account that does not fit the evidence is wrong.
 
 ## How It's Best Learned
-Begin by comparing two popular accounts of the same event and noting where they agree and differ. Ask: what evidence does each use, and whose perspective does each center? This surfaces the constructed nature of historical knowledge before any formal methodology is introduced.
+You can work alone or with any partner.
+
+1. Choose something small that happened last week.
+2. List what is left of it: messages, photos, things and memories.
+3. Write down what these surely show.
+4. Write down what they do not show.
+5. Tell it in four sentences. Then tell it once more from another person's place.
+6. Mark three layers: fact, choice and explanation.
+7. Do the same with two short texts on one event from a book or a museum page.
+
+If you are stuck, ask of a sentence: “Could a paper or a thing settle this?” If not, it needs an argument.
 
 ## Common Misconceptions
-- History is not simply 'what happened' — it is a selective reconstruction shaped by available evidence and interpretive frameworks.
-- Studying history is not the same as memorizing dates and names; it centrally involves analysis, argument, and evidence evaluation.
+- History is the past. No. It is what we can say about the past from what is left.
+- History is learning dates. Dates are the frame. The work is to weigh traces and explain.
+- With enough papers we would know exactly what happened. Papers have gaps, and why something happened has to be argued.
+- Historians disagree, so everything is opinion. No. The year of a fire can be settled, and a claim against all the evidence falls.
+- A one-sided source is useless. It tells you what its maker wanted others to believe.
 
 ## Questions
 
 ```yaml
-- question: "A student argues that once historians find enough documents, they will finally know 'exactly what happened' in the past. What is wrong with this view?"
+- question: "Two careful books on the same strike agree on all dates and numbers. One says that pay caused it, the other that long hours did. What follows?"
   type: multiple-choice
   options:
-    - "It is correct — more evidence always leads to a definitive account"
-    - "Documents are sufficient on their own; interpretation is unnecessary"
-    - "Evidence alone cannot produce history; historians must select, interpret, and argue from traces, and that interpretive process never yields a single fixed account"
-    - "The problem is only that some documents are forged"
-  answer: 2
-  explanation: "The misconception is that history is a fact-collection exercise that converges on a final truth once enough evidence is gathered. But the past is inaccessible in itself — what survives are traces produced by particular people for particular purposes. The historian's work of selecting, evaluating, and interpreting those traces is irreducibly interpretive. Two historians using the same archive can reach fundamentally different conclusions, not because one is wrong, but because interpretation always involves judgment. History is an ongoing argument, not a completed archive."
-
-- question: "Which of the following best describes what makes history a discipline rather than mere storytelling?"
-  type: multiple-choice
-  options:
-    - "Historians write about events that actually happened, while storytellers invent them"
-    - "Historical claims must be supported by evidence, sources must be evaluated critically, competing interpretations must be engaged honestly, and the historian's own assumptions must be acknowledged"
-    - "Historians work from a neutral, objective standpoint with no personal perspective"
-    - "History deals only with events from the distant past, while storytelling addresses recent events"
+    - "One of them must contain a forged source"
+    - "They differ in how they explain it"
+    - "History is only a matter of taste"
+    - "The strike did not really take place"
   answer: 1
-  explanation: "The disciplinary rigor of history comes from its methodological commitments: evidence-based claims, source criticism, honest engagement with competing interpretations, and self-awareness about one's own perspective. Historians cannot write from nowhere — every interpretation is situated. What distinguishes discipline from storytelling is not the absence of perspective but the critical self-awareness that acknowledges and manages it. The claim that historians are neutral is actually a misconception that obscures these methodological commitments."
+  explanation: "Sources can settle dates. Causes have to be argued, and both pay and hours may have played a part."
 
-- question: "Two historians using the same archive about the French Revolution can produce accounts that differ fundamentally in their interpretations. This is a failure of the discipline."
+- question: "What does a historian owe the reader that a novelist does not?"
+  type: multiple-choice
+  options:
+    - "The story must be told in order"
+    - "Every claim has to fit the traces"
+    - "There must be no gaps in the story"
+    - "The book must not take any side"
+  answer: 1
+  explanation: "A novelist may invent. A historian may be lively or dull, brief or long, but must show what a claim rests on and what speaks against it."
+
+- question: "If two historians use the same papers and explain an event differently, one of them must have made a mistake."
   type: true-false
   answer: false
-  explanation: "Divergent interpretations from the same evidence are not a failure — they are the nature of historical knowledge. Because evidence is always incomplete and interpretation always involves judgment, historical knowledge is provisional. New questions, new theoretical frameworks, and new evidence can reopen apparently settled questions. The discipline advances precisely through this ongoing conversation among competing interpretations. A discipline that produced only one permitted conclusion for any given archive would be dogma, not history."
+  explanation: "The same facts can be weighed differently. But both accounts have to fit all the papers."
 
-- question: "Historical knowledge is provisional — meaning that new evidence, new frameworks, or new questions can reopen settled interpretations."
+- question: "Because historians disagree, any account of the past is as good as any other."
   type: true-false
-  answer: true
-  explanation: "This is one of history's most important features. Because no archive is complete and interpretation always involves judgment, historical accounts are always open to revision. Historians themselves are situated in time and bring the concerns of their present to the past — which is why each generation rewrites history not merely because of new documents but because new questions become relevant. Provisionality is a strength, not a weakness: it reflects the discipline's commitment to following evidence and argument rather than protecting established conclusions."
+  answer: false
+  explanation: "Colonial writers said that outsiders had built Great Zimbabwe. The finds show that ancestors of the Shona did. An account that does not fit the evidence falls."
 
-- question: "Why does the discipline of history say that 'historical knowledge is always provisional'? What does this mean, and why does it follow from the nature of the discipline?"
+- question: "What is the difference between the past and history? Use something that happened at your school as an example."
   type: short-answer
-  answer: "Historical knowledge is provisional because it is always constructed from incomplete evidence through interpretation that involves judgment. The past itself is gone; what survives are traces that require critical reading. New evidence can emerge, new theoretical frameworks can reframe existing evidence, and new questions generated by present concerns can illuminate aspects of the past that previous historians overlooked. Because interpretation — not mere fact-collection — is central to the discipline, conclusions are always open to revision."
-  explanation: "Students sometimes think 'provisional' means historians are just being modest. In fact, provisionality follows necessarily from the structure of the discipline: interpretation is irreducible, evidence is always incomplete, and every historian brings a situated perspective. A new historian asking new questions can produce genuinely new historical understanding from the same archive — not because the facts changed, but because the interpretive frame did. This is why history is described as an 'ongoing conversation' rather than a fixed set of facts."
+  answer: "The past is all that happened, for example everything on sports day. History is an account that somebody makes from what is left: the results, photos and memories. It leaves out what nobody noted."
+  explanation: "The past cannot be changed. An account can be improved when a new trace turns up or somebody asks a new question."
 ```
 
 ## Explainer
 
-History, at first encounter, seems obvious: it is the past. But a moment's reflection reveals the complication. The past is gone — inaccessible in itself. What we have are **traces**: documents, ruins, objects, oral traditions, images, memories. History is what historians *do* with those traces — the disciplined practice of selecting, interpreting, and arguing about what the traces tell us about past human experience. This distinction between the past (what happened) and history (our reconstruction of it) is fundamental to everything the discipline does.
+On an evening in January 1700, the sea rose on the coast of what is now Washington and Oregon. Nobody there wrote it down on paper.
 
-Consider the difference between an event and an account of that event. The French Revolution occurred: people lived and died through it, buildings burned, governments fell. But no historian was present at all of it, and no single observer could have seen the whole. What survives are documents — pamphlets, letters, trial records, newspaper reports, police surveillance files — each produced by particular people for particular purposes, preserving some things and omitting others. The historian's task is to read these traces critically: not just "what does this document say?" but "why was this written? by whom? for what audience? what does the author have reason to conceal or distort?"
+The past is what happened that night. History is what we can say about it today, and that needs traces. A trace is anything left over from the past. Here is how the case was worked out.
 
-History as a discipline is therefore an **argument-producing practice**, not a fact-collection enterprise. Two historians using the same archive about the French Revolution can produce accounts that differ fundamentally in interpretation — emphasizing different causes, centering different actors, evaluating consequences differently. This is not a failure of the discipline; it is its nature. Because evidence is always incomplete and interpretation always involves judgment, historical knowledge is provisional. New evidence, new theoretical frameworks, and new questions generated by the present can reopen settled questions and produce new understanding. The discipline advances through this ongoing conversation, which is why "the history of X" is always being rewritten.
+Trace 1: on the coast, people told for generations of a night when the ground shook and the sea came in. The story gives no year.
 
-What makes history *disciplined* rather than mere storytelling is a set of methodological commitments: that claims must be supported by evidence, that sources must be evaluated critically, that competing interpretations must be engaged honestly, and that the historian's own position and assumptions should be acknowledged rather than hidden. You cannot write history from nowhere — every historian brings a perspective shaped by their time, place, and interests. The discipline asks not that you abandon that perspective but that you remain critically aware of it, so that it illuminates your inquiry rather than distorting it.
+Trace 2: dead cedars stand in salt water. Their last ring grew in 1699. So the ground sank after that summer and before the next.
+
+Trace 3: in Japan, officials noted waves on January 27 and 28, 1700. No earthquake had been felt there.
+
+Put together, they show a great earthquake off the American coast on the evening of January 26. None of the three would have been enough.
+
+Now look at three layers. The date is a finding, something that sources settle. What to tell is a choice: the trees, the villages or the researchers? Why the case matters is an interpretation, a reading that needs an argument. Some say it teaches us most about earthquakes. Others say it teaches us about listening to spoken memory. That has to be argued.
+
+So two honest accounts can differ in choice and explanation, but not in the date.
+
+And not every account is good. Colonial rulers said that outsiders had built Great Zimbabwe. Pottery and houses there show that ancestors of the Shona did.
+
+A good account fits all the traces. It shows its gaps and says what would change its mind.

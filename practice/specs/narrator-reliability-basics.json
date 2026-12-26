@@ -1,0 +1,982 @@
+{
+ "topic": "narrator-reliability-basics",
+ "learner": "self",
+ "understand": {
+  "what": "a narrator is unreliable when the reader has reason not to go by the account: facts are wrong, left out, or judged in an odd way",
+  "notlie": "an unreliable narrator need not lie; a mistake, a gap in knowledge or a wish can do it too",
+  "parts": "a narrator can be right about the facts and wrong about what they mean",
+  "signs": "signs: two statements clash; deeds do not fit the words; others react in a way that does not fit; the teller gains by it; the teller was not there",
+  "limits": "knowing little is not yet being unreliable: somebody who says where the knowledge ends can be trusted",
+  "doubt": "without a sign in the text, doubt is only a feeling"
+ },
+ "can": {
+  "crack": {
+   "claim": "recognize",
+   "does": "finds the detail that does not fit what the narrator claims"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "says what kind of reason for doubt a text gives, or that it gives none; the last group is the counterexample to all I-tellers lie"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "writes a narrator whose own words give them away"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "compares two accounts of a small everyday event and decides what is settled"
+  }
+ },
+ "errors": {
+  "takes-the-claim": {
+   "looks": "chooses a detail that agrees with the narrator",
+   "suggests": "may have looked for proof instead of for a crack",
+   "next": "which detail would surprise you if the narrator were right?"
+  },
+  "odd-but-no-clash": {
+   "looks": "chooses a striking detail that does not contradict anything",
+   "suggests": "striking feels like suspicious",
+   "next": "can both be true, the claim and this detail? then it is no crack"
+  },
+  "doubts-without-a-sign": {
+   "looks": "finds a reason for doubt where the text gives none",
+   "suggests": "may think that every I-teller hides something",
+   "next": "which words make you doubt?"
+  },
+  "trusts-over-a-sign": {
+   "looks": "trusts the teller although the text gives a sign",
+   "suggests": "the calm voice may be convincing",
+   "next": "look for a clash, a gain or a gap in knowledge"
+  },
+  "mixes-up-the-kinds": {
+   "looks": "sees that something is wrong, but names another kind",
+   "suggests": "more than one may seem to fit",
+   "next": "ask in turn: do two statements clash? could the teller know it? what does the teller gain?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-crack",
+   "can": "crack",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "crack",
+    "items": [
+     {
+      "id": "i1",
+      "show": "I am not a jealous person. I only read his mail to see whether the stamps were rare.",
+      "a": "the reading of the mail",
+      "no": {
+       "the claim not to be jealous": "takes-the-claim",
+       "the rare stamps on it and their value": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "We won because I kept my head. The others tell it differently. I was under the bench for most of the second half.",
+      "a": "being under the bench",
+      "no": {
+       "that the team won": "takes-the-claim",
+       "the second half": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Everyone in this town likes me. They cross the street so that I have more room.",
+      "a": "that people cross the street",
+      "no": {
+       "that the town is friendly to him": "takes-the-claim",
+       "that there is a street": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "I never raise my voice. When I said good morning, the birds left the tree.",
+      "a": "the birds leaving the tree",
+      "no": {
+       "the wish for a good morning": "takes-the-claim",
+       "the tree that stands there in the morning": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "I hardly noticed the cake. It had three layers, eleven cherries, and a dent on the left side, the size of a finger.",
+      "a": "the exact number of cherries",
+      "no": {
+       "the word hardly": "takes-the-claim",
+       "that there was a cake in the room": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Our manager is generous. Last year he gave each of us a calendar with his photo, and took it off our pay.",
+      "a": "that it came off the pay",
+      "no": {
+       "that everyone got one as a present": "takes-the-claim",
+       "that it happened last year": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "I am an excellent cook. My guests are always so full after the first bite.",
+      "a": "full after the first bite",
+      "no": {
+       "the word excellent": "takes-the-claim",
+       "that there are guests": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The exam was unfair. There were questions about all the chapters I had skipped.",
+      "a": "that he skipped chapters",
+      "no": {
+       "the word unfair": "takes-the-claim",
+       "that there were questions": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "My sister broke the lamp. I know it for sure. I was holding the ball when it happened.",
+      "a": "that he held the ball",
+      "no": {
+       "that he is quite sure": "takes-the-claim",
+       "that the lamp is broken": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "I have quite forgotten her. Today it is four hundred and twelve days.",
+      "a": "the count of the days",
+      "no": {
+       "the claim to have forgotten": "takes-the-claim",
+       "that today is a day like any other": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The dog adores me. He shows it by guarding the other side of the door, growling, whenever I want to come in.",
+      "a": "the growling at the door",
+      "no": {
+       "that the dog is loyal": "takes-the-claim",
+       "that the house has a door": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "I do not believe in ghosts. That is why I have moved my bed into the kitchen, where the light stays on.",
+      "a": "the bed in the kitchen",
+      "no": {
+       "the word believe": "takes-the-claim",
+       "the light in a kitchen": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "It was a small fire, hardly worth mentioning. The next town sent a photographer.",
+      "a": "the photographer from the next town",
+      "no": {
+       "the word small for the fire": "takes-the-claim",
+       "that there was a fire": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "I left the party early because I had to work. At noon the next day the host asked me to give back my slippers and the spare key.",
+      "a": "being there at noon the next day",
+      "no": {
+       "the work to be done": "takes-the-claim",
+       "that the host has slippers and a spare key": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Our street is quiet. You can sleep well here, once the second shift of trucks is through.",
+      "a": "the second shift of trucks",
+      "no": {
+       "the good sleep": "takes-the-claim",
+       "that it is a street": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "I told the truth from the start. It was only the third version in which I got the times right.",
+      "a": "that there was a third version",
+      "no": {
+       "the word truth": "takes-the-claim",
+       "that times were asked for by somebody": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "I am very patient with beginners. The last one cried only twice before lunch.",
+      "a": "the crying before lunch",
+      "no": {
+       "the patience": "takes-the-claim",
+       "that beginners come to be taught": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Grandmother left me the house because I was her favorite. The lawyer said that she had simply run out of cousins.",
+      "a": "what the lawyer said",
+      "no": {
+       "that he got the house": "takes-the-claim",
+       "that she had cousins": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The mountain is easy. I did it in slippers. The helicopter was already there for somebody else, I believe.",
+      "a": "the helicopter",
+      "no": {
+       "the word easy at the start": "takes-the-claim",
+       "the slippers on the way up": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "I have no enemies at the office. Somebody keeps moving my chair out into the yard, surely for the fresh air.",
+      "a": "the chair in the yard",
+      "no": {
+       "the claim to have no enemies": "takes-the-claim",
+       "that the office has chairs": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "I was the only one who stayed calm. When they pulled me down from the curtain, I thanked them.",
+      "a": "the curtain",
+      "no": {
+       "that he thanked them": "takes-the-claim",
+       "that others were there": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "My brother exaggerates. He says that I ate nine pancakes. It was eight, and a half.",
+      "a": "that it was eight and a half",
+      "no": {
+       "that the brother talks a lot": "takes-the-claim",
+       "that there were pancakes in the first place": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "I do not care about money. By the way, that glass cost forty dollars, and yours eleven.",
+      "a": "that he knows both prices",
+      "no": {
+       "that he talks to a guest": "odd-but-no-clash",
+       "that he does not care": "takes-the-claim"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "We had a wonderful trip. On the way back each of us had a car of the train to himself.",
+      "a": "the separate cars",
+      "no": {
+       "the word wonderful": "takes-the-claim",
+       "going back by train": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "As a boy I was very brave. My mother still tells how I made her taste the bath water first.",
+      "a": "that she had to taste it",
+      "no": {
+       "the word brave": "takes-the-claim",
+       "that his mother is alive and tells stories": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "I never gossip. But you should hear what Lena did, and you did not get this from me.",
+      "a": "the offer to tell about Lena",
+      "no": {
+       "the word never": "takes-the-claim",
+       "that Lena is known here by name": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "I let him win. I even cried a little so that it would look real, and it went on until supper.",
+      "a": "the crying until supper",
+      "no": {
+       "the plan to let him win from the start": "takes-the-claim",
+       "that there was supper": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The neighbors love my trumpet. Last night they came to the door, all nine of them, in their nightclothes.",
+      "a": "the nightclothes",
+      "no": {
+       "the love of music": "takes-the-claim",
+       "that he has neighbors": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "I always share. When she asked for a piece, I showed her exactly where the shop is.",
+      "a": "the way to the shop",
+      "no": {
+       "the word always": "takes-the-claim",
+       "that she asked": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "I had the map in my hand the whole time, so we were never lost. The farmer who gave us supper on the third day agreed.",
+      "a": "the third day",
+      "no": {
+       "the map in his hand": "takes-the-claim",
+       "that the farmer agreed": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "I am glad for my friend that she got the part. I have written to the director only four times.",
+      "a": "the letters to the director",
+      "no": {
+       "the gladness for a friend": "takes-the-claim",
+       "that there is a part to be given": "odd-but-no-clash"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Nobody told me that the paint was wet. The sign was much too large to be meant for me.",
+      "a": "that he saw the sign",
+      "no": {
+       "the claim that nobody told him": "takes-the-claim",
+       "that the paint was wet": "odd-but-no-clash"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-would-you-doubt",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "doubt",
+    "groups": {
+     "c": "two statements cannot both be true",
+     "k": "the teller cannot know this",
+     "g": "the teller gains if we believe it",
+     "n": "no reason is given"
+    },
+    "items": [
+     {
+      "t": "I was alone in the house all evening. At nine we had tea.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "I had never seen the man. He still had the same scar.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The night was too dark to see my hand. Her green ring caught my eye from the far bank.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "I never learned to ride a bicycle. Every morning I rode mine to the mill.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "We were the first people ever to stand on that hill. The bench there was comfortable.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "I left at six. I remember it exactly: the clock struck eight as I shut the door.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "I have only one brother. The older one lives in Lima, the younger one in Oslo.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "It had not rained since March. I wiped the mud of that wet April from my boots.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "I kept my eyes shut the whole time. She was smiling.",
+      "g": "c",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "I was asleep upstairs. Down in the kitchen he opened the drawer very slowly and smiled.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The old queen died alone, with no one near. Her last thought was of the orange tree.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "I met him once, for a minute. As a child he had cried every night.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "She said yes. Inside she was laughing at me, I can tell you that much.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "From the ship we saw the two men on the beach. One of them whispered a name.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The letter was burned before anybody read it. It asked for forgiveness.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "I came to the village last week. The mill burned down forty years ago, at ten past three, and the miller sneezed.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "My dog looked at the moon and wished he had been born a bird.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "I was born that night. The midwife crossed her fingers behind her back, and nobody ever noticed.",
+      "g": "k",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "g": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "It was my cousin who scratched the car. If you believe me, I get my license back.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "k": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "My soup is the best in town. A bowl costs six dollars.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "k": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The land is worthless, believe me. I would take it off your hands for a small sum.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "k": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "I carried the child out of the river myself. Where do I collect the reward?",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "k": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The other singer has lost her voice for good, I hear. I know all of her songs, by the way.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "k": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "It was self-defense, your honor, whatever they say. I would so like to go home today.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "k": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The king promised me the crown on his deathbed. Sadly nobody else was in the room.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "k": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "This horse has never thrown anybody. I would like to sell it before dinner.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "k": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "I found the ring on the street. The finder gets ten percent, does he not?",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-kinds",
+       "k": "mixes-up-the-kinds",
+       "n": "trusts-over-a-sign"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "I saw him go in at eight. I do not know when he came out; I had left by then.",
+      "g": "n",
+      "e": {
+       "c": "doubts-without-a-sign",
+       "k": "doubts-without-a-sign",
+       "g": "doubts-without-a-sign"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "My aunt told me about the flood. She was ten and sat on the roof.",
+      "g": "n",
+      "e": {
+       "c": "doubts-without-a-sign",
+       "k": "doubts-without-a-sign",
+       "g": "doubts-without-a-sign"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "I was afraid, and I ran. I am not proud of it.",
+      "g": "n",
+      "e": {
+       "c": "doubts-without-a-sign",
+       "k": "doubts-without-a-sign",
+       "g": "doubts-without-a-sign"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The road was icy. I fell twice, once in front of the baker.",
+      "g": "n",
+      "e": {
+       "c": "doubts-without-a-sign",
+       "k": "doubts-without-a-sign",
+       "g": "doubts-without-a-sign"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "We lost by three goals. They were better.",
+      "g": "n",
+      "e": {
+       "c": "doubts-without-a-sign",
+       "k": "doubts-without-a-sign",
+       "g": "doubts-without-a-sign"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "I think that she was angry. She had shut the door hard.",
+      "g": "n",
+      "e": {
+       "c": "doubts-without-a-sign",
+       "k": "doubts-without-a-sign",
+       "g": "doubts-without-a-sign"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "On Tuesday I planted beans. On Friday there was frost, and they were gone.",
+      "g": "n",
+      "e": {
+       "c": "doubts-without-a-sign",
+       "k": "doubts-without-a-sign",
+       "g": "doubts-without-a-sign"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "I wrote it down the same evening, so as not to forget the order.",
+      "g": "n",
+      "e": {
+       "c": "doubts-without-a-sign",
+       "k": "doubts-without-a-sign",
+       "g": "doubts-without-a-sign"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "I only heard the crash. When I came round the corner, the bicycle lay there.",
+      "g": "n",
+      "e": {
+       "c": "doubts-without-a-sign",
+       "k": "doubts-without-a-sign",
+       "g": "doubts-without-a-sign"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "let-the-teller-slip",
+   "can": "gap",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "somebody who claims to be over a quarrel",
+      "d": "knows by heart what was said, and in which order"
+     },
+     {
+      "w": "somebody who claims that the party was boring",
+      "d": "was the last to leave"
+     },
+     {
+      "w": "somebody who claims to be a born leader",
+      "d": "counts the group each time and comes to another number"
+     },
+     {
+      "w": "a cat who claims to own the house",
+      "d": "has to wait each morning until a door is opened"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "your narrator says “I”: {w} | what slips out: {d}",
+   "ask": "write ten sentences in this voice; the narrator believes every word | put the slip into the middle, in passing; the narrator does not notice it | add a second one: how somebody else in the scene reacts | nobody in the text says that the narrator is wrong | read it to a partner: when did you begin to doubt? | alone: mark the first sentence at which a stranger would have to stop",
+   "watch": [
+    {
+     "see": "the narrator says: “I am lying”",
+     "means": "then the reader has nothing to find",
+     "next": "let the narrator be sure of it"
+    },
+    {
+     "see": "nobody notices the slip",
+     "means": "it may be too small, or explained away",
+     "next": "let the narrator mention it a second time"
+    },
+    {
+     "see": "the narrator becomes a mere fool",
+     "means": "then it is only a joke",
+     "next": "give the narrator a good reason for not seeing it"
+    },
+    {
+     "see": "the reader begins to like the narrator",
+     "means": "that happens, and it makes the text richer",
+     "next": "what does the narrator need so much that it cannot be said?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-accounts-of-one-minute",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "I was standing at the shelf when the jars fell. I did not touch them. My sleeve is a little sticky, that is all.",
+      "b": "I was at the till, with my back to the shelf. I heard a crash and somebody saying: oh no.",
+      "s": "that the jars fell; that A stood near them",
+      "o": "whether A touched them; the sleeve makes it likelier, not certain"
+     },
+     {
+      "a": "I gave the book back in May. I put it on the desk because nobody was there.",
+      "b": "In May we were closed for ten days. When I came back, there was no book on the desk.",
+      "s": "that B did not find it there",
+      "o": "on which day A was there, and who else came in"
+     },
+     {
+      "a": "He pushed me off the bench. I sat at the edge, he sat down beside me, and I was on the ground.",
+      "b": "I sat down on the bench. It tipped. Then she was on the ground, and I nearly was.",
+      "s": "that he sat down and she fell",
+      "o": "whether he pushed or the bench tipped; both leave her on the ground"
+     },
+     {
+      "a": "Our song was the best. People stood up at once.",
+      "b": "After the last song people stood up. It had begun to rain.",
+      "s": "that people stood up",
+      "o": "why they did so: the song, the rain or both"
+     }
+    ]
+   },
+   "materials": "paper with three columns: settled, open, how to find out",
+   "setup": "account A: {a} | account B: {b}",
+   "ask": "write into the first column what both say or what neither denies | into the second what only one says, or what they explain in different ways | is anybody lying? can both be honest? | one view, settled: {s}. Open: {o} | third column: which question would you ask, which thing would you look at? | write the event in three sentences so that A and B would both sign it | use it the next time two people tell you the same thing in two ways",
+   "watch": [
+    {
+     "see": "decides at once who is right",
+     "means": "may go by who sounds nicer",
+     "next": "which sentence of the other one would have to be false?"
+    },
+    {
+     "see": "says that everyone has their own truth",
+     "means": "views differ, but a thing did or did not happen",
+     "next": "keep what happened apart from what somebody thinks about it"
+    },
+    {
+     "see": "the common text says almost nothing",
+     "means": "maybe that is all that is settled",
+     "next": "good: now you know what you would have to find out"
+    },
+    {
+     "see": "finds a mistake in both accounts",
+     "means": "both can be unreliable at different points",
+     "next": "mark each point, not the person"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "famous unreliable narrators and why writers use them": "the page on the unreliable narrator",
+  "illness or a hard childhood as a reason for doubt": "the old page did this; it teaches the reader to distrust ill or hurt people, and no learner should have to meet it here",
+  "whether a memory is right": "flashback page touches it"
+ },
+ "sources": [
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/66.html",
+  "https://www.gutenberg.org/ebooks/76",
+  "https://www.gutenberg.org/ebooks/2148"
+ ],
+ "lines": {
+  "crack.i1": "which detail does not fit what the narrator claims?",
+  "crack.i1.why": "stamps are on the outside; nobody has to read a letter for them",
+  "crack.i2": "which detail does not fit what the narrator claims?",
+  "crack.i2.why": "nobody leads a team from under a bench",
+  "crack.i3": "which detail does not fit what the narrator claims?",
+  "crack.i3.why": "people who like you do not walk away",
+  "crack.i4": "which detail does not fit what the narrator claims?",
+  "crack.i4.why": "a soft voice does not scare birds away",
+  "crack.i5": "which detail does not fit what the narrator claims?",
+  "crack.i5.why": "whoever knows eleven cherries and a dent has looked very closely",
+  "crack.i6": "which detail does not fit what the narrator claims?",
+  "crack.i6.why": "what you pay for yourself is not a gift",
+  "crack.i7": "which detail does not fit what the narrator claims?",
+  "crack.i7.why": "nobody is full after one bite; they do not want any more",
+  "crack.i8": "which detail does not fit what the narrator claims?",
+  "crack.i8.why": "the trouble lies with the skipped chapters, not with the exam",
+  "crack.i9": "which detail does not fit what the narrator claims?",
+  "crack.i9.why": "The ball was in the teller’s own hands, so the trail leads there.",
+  "crack.i10": "which detail does not fit what the narrator claims?",
+  "crack.i10.why": "whoever counts the days has not forgotten",
+  "crack.i11": "which detail does not fit what the narrator claims?",
+  "crack.i11.why": "a dog that adores you does not growl you away",
+  "crack.i12": "which detail does not fit what the narrator claims?",
+  "crack.i12.why": "without fear of ghosts nobody needs to move the bed",
+  "crack.i13": "which detail does not fit what the narrator claims?",
+  "crack.i13.why": "Nobody comes from the next town to photograph a small fire.",
+  "crack.i14": "which detail does not fit what the narrator claims?",
+  "crack.i14.why": "Somebody who left early is not in the host’s house at noon the next day.",
+  "crack.i15": "which detail does not fit what the narrator claims?",
+  "crack.i15.why": "a second shift means that there is a first one, and both are loud",
+  "crack.i16": "which detail does not fit what the narrator claims?",
+  "crack.i16.why": "whoever tells the truth from the start does not need three versions",
+  "crack.i17": "which detail does not fit what the narrator claims?",
+  "crack.i17.why": "patience does not make people cry twice in one morning",
+  "crack.i18": "which detail does not fit what the narrator claims?",
+  "crack.i18.why": "by this account he was the last on the list",
+  "crack.i19": "which detail does not fit what the narrator claims?",
+  "crack.i19.why": "a helicopter at that spot speaks against “easy”, and “I believe” sounds unsure",
+  "crack.i20": "which detail does not fit what the narrator claims?",
+  "crack.i20.why": "The fresh air is only the teller’s explanation. Somebody puts that chair out again and again.",
+  "crack.i21": "which detail does not fit what the narrator claims?",
+  "crack.i21.why": "calm people do not hang on curtains",
+  "crack.i22": "which detail does not fit what the narrator claims?",
+  "crack.i22.why": "the brother was very nearly right",
+  "crack.i23": "which detail does not fit what the narrator claims?",
+  "crack.i23.why": "somebody who does not care does not have the prices ready",
+  "crack.i24": "which detail does not fit what the narrator claims?",
+  "crack.i24.why": "people who had a good time together do not sit apart like that",
+  "crack.i25": "which detail does not fit what the narrator claims?",
+  "crack.i25.why": "the story shows fear, not courage",
+  "crack.i26": "which detail does not fit what the narrator claims?",
+  "crack.i26.why": "the second sentence does what the first denies",
+  "crack.i27": "which detail does not fit what the narrator claims?",
+  "crack.i27.why": "tears for show do not last for hours",
+  "crack.i28": "which detail does not fit what the narrator claims?",
+  "crack.i28.why": "they were in bed; they did not come to clap",
+  "crack.i29": "which detail does not fit what the narrator claims?",
+  "crack.i29.why": "showing the shop means: get your own",
+  "crack.i30": "which detail does not fit what the narrator claims?",
+  "crack.i30.why": "a third day with strangers’ food means that the walk did not go as planned",
+  "crack.i31": "which detail does not fit what the narrator claims?",
+  "crack.i31.why": "whoever is glad for a friend does not write to the director again and again",
+  "crack.i32": "which detail does not fit what the narrator claims?",
+  "crack.i32.why": "the sign told him, and he had read it",
+  "doubt.w1": "“Alone” and “we” do not go together.",
+  "doubt.w2": "“still” and “the same” mean that he had seen him before",
+  "doubt.w3": "too dark for a hand, and yet a ring far off",
+  "doubt.w4": "Whoever never learned to ride cannot have ridden there every morning.",
+  "doubt.w5": "somebody had carried a bench up there",
+  "doubt.w6": "six and eight cannot both be right",
+  "doubt.w7": "an older and a younger one make two",
+  "doubt.w8": "no rain since March, and a wet April",
+  "doubt.w9": "with shut eyes he cannot have seen her smile",
+  "doubt.w10": "nobody asleep upstairs sees a smile in the kitchen",
+  "doubt.w11": "she was alone; nobody could tell us the thought",
+  "doubt.w12": "One minute is too short to learn about somebody’s childhood.",
+  "doubt.w13": "he does not see inside her",
+  "doubt.w14": "nobody hears a whisper on a beach from a ship",
+  "doubt.w15": "nobody read it, so nobody knows",
+  "doubt.w16": "The teller came last week and does not say who told all this.",
+  "doubt.w17": "nobody can know what a dog wishes",
+  "doubt.w18": "If nobody ever noticed it, nobody could tell the story later.",
+  "doubt.w19": "he wins the license if we believe him",
+  "doubt.w20": "the cook is the one who sells the soup",
+  "doubt.w21": "he wants to buy it cheaply",
+  "doubt.w22": "the reward goes to whoever is believed",
+  "doubt.w23": "without the other singer she gets the part",
+  "doubt.w24": "if he is believed, he goes free",
+  "doubt.w25": "he becomes king if it is believed",
+  "doubt.w26": "he wants to sell the horse",
+  "doubt.w27": "the ten percent depend on the story",
+  "doubt.w28": "the teller says where the knowledge ends",
+  "doubt.w29": "the teller says from whom it comes, and she was there",
+  "doubt.w30": "the teller admits something and gains nothing by it",
+  "doubt.w31": "an everyday event, and nothing in it clashes",
+  "doubt.w32": "somebody who lost says that the others were better",
+  "doubt.w33": "“I think” marks it as a guess, and the reason is given",
+  "doubt.w34": "the two statements fit, and nobody gains",
+  "doubt.w35": "Writing it down at once makes the account better, and nothing in it clashes.",
+  "doubt.w36": "the teller keeps apart what was heard and what was seen",
+  "doubt": "does the text give you a reason to doubt the teller, and which one?",
+  "doubt.c": "the text says one thing and then another that shuts it out",
+  "doubt.k": "the teller was not there, could not see it, or tells another person’s thoughts",
+  "doubt.g": "the teller gets something if we believe the account",
+  "doubt.n": "nothing clashes, nothing is gained, and the teller says how the knowledge came about"
+ }
+}

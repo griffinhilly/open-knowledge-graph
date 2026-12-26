@@ -1,0 +1,864 @@
+{
+ "topic": "electric-charge-conceptual",
+ "learner": "self",
+ "understand": {
+  "two": "charge comes in two kinds, plus and minus; protons carry plus, electrons carry the same amount of minus",
+  "net": "net charge: what is left when plus and minus are counted against each other",
+  "neutral": "neutral means equal numbers of both, not none",
+  "move": "in solid things electrons can pass from one thing to another; losing them leaves a plus charge, gaining them gives a minus charge",
+  "keep": "charge is never made or destroyed: what one side gains the other has lost",
+  "force": "like charges push apart, unlike charges pull together, stronger when they are nearer",
+  "shift": "polarization: a charged thing also pulls neutral things: the charges in them shift a little, so the unlike side is nearer"
+ },
+ "can": {
+  "net": {
+   "claim": "produce",
+   "does": "works out the charge left over, before and after electrons move"
+  },
+  "pair": {
+   "claim": "transfer",
+   "does": "predicts what two things do to each other from their charges"
+  },
+  "slips": {
+   "claim": "explain",
+   "does": "shows with a model why a charged thing pulls a neutral one"
+  },
+  "conclude": {
+   "claim": "explain",
+   "does": "says what an observation proves and what it leaves open"
+  }
+ },
+ "errors": {
+  "takes-only-what-is-left-over": {
+   "looks": "gives the net charge as the number of electrons",
+   "suggests": "that counts only what is out of balance",
+   "next": "begin with the protons"
+  },
+  "takes-the-protons": {
+   "looks": "gives the protons",
+   "suggests": "they do not leave",
+   "next": "how many electrons have no partner?"
+  },
+  "gives-all-electrons": {
+   "looks": "takes all electrons away",
+   "suggests": "then it would be strongly plus",
+   "next": "how many are too many?"
+  },
+  "turns-the-sign": {
+   "looks": "gives the other sign",
+   "suggests": "may think that gaining electrons means more, so plus",
+   "next": "electrons are minus: each one gained takes one away from the charge"
+  },
+  "adds-both-kinds": {
+   "looks": "adds protons and electrons",
+   "suggests": "may count all particles",
+   "next": "pair each plus with a minus: what is left over?"
+  },
+  "thinks-everything-is-neutral": {
+   "looks": "says 0",
+   "suggests": "may have cancelled everything",
+   "next": "is there a partner for each one?"
+  },
+  "counts-it-twice": {
+   "looks": "counts the electrons twice",
+   "suggests": "may count the loss and the gain on the same thing",
+   "next": "look at one thing only"
+  },
+  "adds-the-two-balls": {
+   "looks": "adds the charges of both balls",
+   "suggests": "that is the total of both; it stays the same",
+   "next": "follow ball A only"
+  },
+  "thinks-nothing-has-changed": {
+   "looks": "leaves the charge as it was",
+   "suggests": "may think that only rubbing changes charge",
+   "next": "an electron takes its minus along"
+  },
+  "misses-the-shift": {
+   "looks": "says nothing happens though one side is charged",
+   "suggests": "may think both must be charged",
+   "next": "the charges in the neutral thing shift a little"
+  },
+  "turns-the-rule-round": {
+   "looks": "swaps push and pull",
+   "suggests": "may have the rule the wrong way round",
+   "next": "alike: apart; unlike: together"
+  },
+  "sees-a-force-without-charge": {
+   "looks": "expects a pull or push between two neutral things",
+   "suggests": "may think that every material attracts",
+   "next": "does either side have a charge left over?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-the-charges",
+   "can": "net",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "net",
+    "items": [
+     {
+      "id": "i1",
+      "a": "+6",
+      "no": {
+       "0": "thinks-everything-is-neutral",
+       "−6": "turns-the-sign"
+      },
+      "show": "17 protons, 11 electrons"
+     },
+     {
+      "id": "i2",
+      "a": "+7",
+      "no": {
+       "−7": "turns-the-sign",
+       "+35": "adds-both-kinds"
+      },
+      "show": "21 protons, 14 electrons"
+     },
+     {
+      "id": "i3",
+      "a": "−5",
+      "no": {
+       "+15": "adds-both-kinds",
+       "+5": "turns-the-sign"
+      },
+      "show": "5 protons, 10 electrons"
+     },
+     {
+      "id": "i4",
+      "a": "+6",
+      "no": {
+       "0": "thinks-everything-is-neutral",
+       "−6": "turns-the-sign"
+      },
+      "show": "15 protons, 9 electrons"
+     },
+     {
+      "id": "i5",
+      "a": "−3",
+      "no": {
+       "−6": "counts-it-twice",
+       "+3": "turns-the-sign"
+      },
+      "show": "3 electrons have passed from the hair to the balloon."
+     },
+     {
+      "id": "i6",
+      "a": "−6",
+      "no": {
+       "0": "thinks-everything-is-neutral",
+       "+6": "turns-the-sign"
+      },
+      "show": "6 electrons have passed from the wool to the comb."
+     },
+     {
+      "id": "i7",
+      "a": "+9",
+      "no": {
+       "0": "thinks-everything-is-neutral",
+       "−9": "turns-the-sign"
+      },
+      "show": "9 electrons have passed from the cloth to the ruler."
+     },
+     {
+      "id": "i8",
+      "a": "+6",
+      "no": {
+       "0": "thinks-everything-is-neutral",
+       "+12": "counts-it-twice"
+      },
+      "show": "6 electrons have passed from the wool to the comb."
+     },
+     {
+      "id": "i9",
+      "a": "+5",
+      "no": {
+       "+1": "thinks-nothing-has-changed",
+       "+4": "adds-the-two-balls"
+      },
+      "show": "Ball A: +1. Ball B: +3. Then 4 electrons jump from A to B."
+     },
+     {
+      "id": "i10",
+      "a": "+6",
+      "no": {
+       "+3": "adds-the-two-balls",
+       "+1": "thinks-nothing-has-changed"
+      },
+      "show": "Ball A: +1. Ball B: +2. Then 5 electrons jump from A to B."
+     },
+     {
+      "id": "i11",
+      "a": "−1",
+      "no": {
+       "−2": "thinks-nothing-has-changed",
+       "+3": "adds-the-two-balls"
+      },
+      "show": "Ball A: −2. Ball B: +5. Then 1 electron jumps from A to B."
+     },
+     {
+      "id": "i12",
+      "a": "0",
+      "no": {
+       "+10": "turns-the-sign",
+       "+1": "adds-the-two-balls"
+      },
+      "show": "Ball A: +5. Ball B: −4. Then 5 electrons jump from B to A."
+     },
+     {
+      "id": "i13",
+      "a": "25",
+      "no": {
+       "2": "takes-only-what-is-left-over",
+       "27": "thinks-everything-is-neutral"
+      },
+      "show": "27 protons; net charge +2"
+     },
+     {
+      "id": "i14",
+      "a": "10",
+      "no": {
+       "8": "turns-the-sign",
+       "9": "thinks-everything-is-neutral"
+      },
+      "show": "9 protons; net charge −1"
+     },
+     {
+      "id": "i15",
+      "a": "18",
+      "no": {
+       "21": "thinks-everything-is-neutral",
+       "24": "turns-the-sign"
+      },
+      "show": "21 protons; net charge +3"
+     },
+     {
+      "id": "i16",
+      "a": "18",
+      "no": {
+       "2": "takes-only-what-is-left-over",
+       "14": "turns-the-sign"
+      },
+      "show": "16 protons; net charge −2"
+     },
+     {
+      "id": "i17",
+      "a": "−1",
+      "no": {
+       "−7": "turns-the-sign",
+       "−2": "adds-the-two-balls"
+      },
+      "show": "Before: −8 and +6."
+     },
+     {
+      "id": "i18",
+      "a": "+6",
+      "no": {
+       "+12": "adds-the-two-balls",
+       "−6": "turns-the-sign"
+      },
+      "show": "Before: +4 and +8."
+     },
+     {
+      "id": "i19",
+      "a": "+6",
+      "no": {
+       "+2": "thinks-nothing-has-changed",
+       "−6": "turns-the-sign"
+      },
+      "show": "Before: +2 and +10."
+     },
+     {
+      "id": "i20",
+      "a": "+4",
+      "no": {
+       "−2": "turns-the-sign",
+       "+8": "adds-the-two-balls"
+      },
+      "show": "Before: +2 and +6."
+     },
+     {
+      "id": "i21",
+      "a": "2",
+      "no": {
+       "4": "counts-it-twice",
+       "50": "adds-both-kinds"
+      },
+      "show": "a grain of dust with 24 protons and 26 electrons"
+     },
+     {
+      "id": "i22",
+      "a": "3",
+      "no": {
+       "13": "takes-the-protons",
+       "16": "gives-all-electrons"
+      },
+      "show": "a grain of dust with 13 protons and 16 electrons"
+     },
+     {
+      "id": "i23",
+      "a": "5",
+      "no": {
+       "28": "takes-the-protons",
+       "33": "gives-all-electrons"
+      },
+      "show": "a grain of dust with 28 protons and 33 electrons"
+     },
+     {
+      "id": "i24",
+      "a": "6",
+      "no": {
+       "17": "gives-all-electrons",
+       "28": "adds-both-kinds"
+      },
+      "show": "a grain of dust with 11 protons and 17 electrons"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pull-push-or-nothing",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pair",
+    "groups": {
+     "t": "they pull each other",
+     "p": "they push each other away",
+     "n": "nothing you would notice"
+    },
+    "items": [
+     {
+      "t": "a comb with extra electrons and hair that has lost some",
+      "g": "t",
+      "e": {
+       "p": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "a spark has just made one ball +4 and the other −4",
+      "g": "t",
+      "e": {
+       "p": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "a ball of +9 and a ball of −1",
+      "g": "t",
+      "e": {
+       "p": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "a ruler of −6 and a neutral scrap of paper",
+      "g": "t",
+      "e": {
+       "p": "turns-the-rule-round",
+       "n": "misses-the-shift"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a ball of +5 and a neutral ball of foil",
+      "g": "t",
+      "e": {
+       "p": "turns-the-rule-round",
+       "n": "misses-the-shift"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "a balloon with extra electrons and a neutral wall",
+      "g": "t",
+      "e": {
+       "p": "turns-the-rule-round",
+       "n": "misses-the-shift"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "the glass that lost electrons and the silk that took them",
+      "g": "t",
+      "e": {
+       "p": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "a dust grain that is neutral and a charged screen",
+      "g": "t",
+      "e": {
+       "p": "turns-the-rule-round",
+       "n": "misses-the-shift"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "a strip of tape of +2 and one of −7",
+      "g": "t",
+      "e": {
+       "p": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "a thing with too few electrons and one with too many",
+      "g": "t",
+      "e": {
+       "p": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "a speck of 8 protons and 5 electrons and one of 5 protons and 8 electrons",
+      "g": "t",
+      "e": {
+       "p": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "two balloons, each rubbed on the same wool sweater",
+      "g": "p",
+      "e": {
+       "t": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "a ball of +3 and a ball of +8",
+      "g": "p",
+      "e": {
+       "t": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "dust grains in a cloud, one of −1, one of −9",
+      "g": "p",
+      "e": {
+       "t": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "two hairs that have both lost electrons",
+      "g": "p",
+      "e": {
+       "t": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "a ruler with extra electrons and a tape with extra electrons",
+      "g": "p",
+      "e": {
+       "t": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "two specks of 9 protons and 6 electrons each",
+      "g": "p",
+      "e": {
+       "t": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "a neutral ball that got electrons from a rod of −20, and that rod",
+      "g": "p",
+      "e": {
+       "t": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "two foil strips that share one charge, hanging from one hook",
+      "g": "p",
+      "e": {
+       "t": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "two drops from a sprayer that makes every drop plus",
+      "g": "p",
+      "e": {
+       "t": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "a thing that lost 4 electrons and one that lost 40",
+      "g": "p",
+      "e": {
+       "t": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "a speck of 3 protons and 7 electrons and one of 1 proton and 2 electrons",
+      "g": "p",
+      "e": {
+       "t": "turns-the-rule-round",
+       "n": "turns-the-rule-round"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "a scrap of paper and a scrap of paper, both just torn off a pad and neutral",
+      "g": "n",
+      "e": {
+       "t": "sees-a-force-without-charge",
+       "p": "sees-a-force-without-charge"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "a neutral plastic ruler and a neutral cork",
+      "g": "n",
+      "e": {
+       "t": "sees-a-force-without-charge",
+       "p": "sees-a-force-without-charge"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "a speck of 7 protons and 7 electrons and one of 12 and 12",
+      "g": "n",
+      "e": {
+       "t": "sees-a-force-without-charge",
+       "p": "sees-a-force-without-charge"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "a ball of +5 that has taken in 5 electrons, and a neutral ball",
+      "g": "n",
+      "e": {
+       "t": "sees-a-force-without-charge",
+       "p": "sees-a-force-without-charge"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "two combs that nobody has used, both neutral",
+      "g": "n",
+      "e": {
+       "t": "sees-a-force-without-charge",
+       "p": "sees-a-force-without-charge"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "a wooden bead and a glass bead, both neutral",
+      "g": "n",
+      "e": {
+       "t": "sees-a-force-without-charge",
+       "p": "sees-a-force-without-charge"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "a comb of −3 that has lost 3 electrons, and a neutral thread",
+      "g": "n",
+      "e": {
+       "t": "sees-a-force-without-charge",
+       "p": "sees-a-force-without-charge"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "two neutral balloons blown up to different sizes",
+      "g": "n",
+      "e": {
+       "t": "sees-a-force-without-charge",
+       "p": "sees-a-force-without-charge"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "a cup and a saucer, equal numbers of protons and electrons in each",
+      "g": "n",
+      "e": {
+       "t": "sees-a-force-without-charge",
+       "p": "sees-a-force-without-charge"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "a neutral copper ball and a neutral iron ball",
+      "g": "n",
+      "e": {
+       "t": "sees-a-force-without-charge",
+       "p": "sees-a-force-without-charge"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "a speck of 20 protons and 20 electrons and a neutral hair",
+      "g": "n",
+      "e": {
+       "t": "sees-a-force-without-charge",
+       "p": "sees-a-force-without-charge"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-slips",
+   "can": "slips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a minus charge comes near from the left",
+      "m": "the minus slips shift a little to the right",
+      "r": "the plus slips are nearer to the visitor, so the pull is stronger than the push",
+      "w": "pull"
+     },
+     {
+      "c": "a plus charge comes near from the left",
+      "m": "the minus slips shift a little to the left",
+      "r": "the minus slips are nearer to the visitor, so the pull is stronger than the push",
+      "w": "pull"
+     }
+    ]
+   },
+   "materials": "8 paper slips with +, 8 of another color with −, a sheet of paper as the neutral thing",
+   "setup": "lay the slips on the sheet in pairs, one + beside one −, spread evenly | rule: the + slips stay where they are; the − slips may shift, but not leave the sheet",
+   "ask": "count: what is the charge of the sheet? | now {c} | move the − slips as nature would: {m} | count again: has the charge of the sheet changed? | which side of the sheet is what now? | near charges push and pull more strongly than far ones: what wins? {r} | result: {w}; what do you notice when you do it with the other sign too? | explain now why a rubbed comb picks up paper that nobody has rubbed",
+   "watch": [
+    {
+     "see": "you move the + slips",
+     "means": "in a solid the protons stay in their atoms",
+     "next": "only the − slips may move"
+    },
+    {
+     "see": "you say that the sheet is charged now",
+     "means": "count all slips on it: still as many + as −",
+     "next": "only the sides differ"
+    },
+    {
+     "see": "you find: it is a pull both times",
+     "means": "that is why pulling does not tell which charge a thing has, nor whether it has one",
+     "next": "what would tell? a push"
+    },
+    {
+     "see": "you ask why the slips do not run all the way",
+     "means": "in paper electrons shift only inside their atoms, in metal they run farther",
+     "next": "draw both"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "what-can-you-conclude",
+   "can": "conclude",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "A hanging ball is pulled toward a rod with a minus charge.",
+      "x": "So the ball is plus.",
+      "e": "it may be plus, or neutral"
+     },
+     {
+      "o": "A hanging ball is pushed away by a rod with a minus charge.",
+      "x": "So the ball is minus.",
+      "e": "that holds: only like charges push"
+     },
+     {
+      "o": "After rubbing, the comb is minus and the wool is plus.",
+      "x": "So rubbing has made two charges.",
+      "e": "the total is still 0; electrons have moved from one to the other"
+     },
+     {
+      "o": "A thing has a charge of +7.",
+      "x": "So it has received 7 protons.",
+      "e": "much more likely it has lost 7 electrons; protons sit fast in the middle of the atoms"
+     },
+     {
+      "o": "A thing has a charge of 0.",
+      "x": "So there are no charges in it.",
+      "e": "there are very many, equally many plus and minus"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "seen: “{o}” | somebody concludes: “{x}”",
+   "ask": "draw plus and minus signs for what may be going on | is this the only way? try to draw a second one | check with: {e} | if the conclusion fails, say what else you would have to test",
+   "watch": [
+    {
+     "see": "you draw one case and stop",
+     "means": "one fitting case proves nothing",
+     "next": "look for another drawing that also fits"
+    },
+    {
+     "see": "you say that only a push proves a charge on both",
+     "means": "that is the key to all these puzzles",
+     "next": "plan a test for an unknown thing with one rod whose charge you know"
+    },
+    {
+     "see": "you let protons travel",
+     "means": "in solids they do not",
+     "next": "what can travel instead?"
+    },
+    {
+     "see": "you agree with every conclusion",
+     "means": "only one of the five cards has a conclusion that holds",
+     "next": "look for a second drawing that fits what was seen"
+    }
+   ],
+   "safety": "thinking and drawing; nothing with a plug, wire or socket"
+  }
+ ],
+ "jobs": {
+  "number": "count-the-charges",
+  "new place": "pull-push-or-nothing",
+  "counterexample": "paper-slips and what-can-you-conclude",
+  "find the error": "what-can-you-conclude"
+ },
+ "left_out": {
+  "rubbing a comb, two tapes": "static-electricity-intro",
+  "coulomb and the size of the force": "named in the explainer only",
+  "exactly what passes over in rubbing": "still studied; for liquids and some plastics charged atoms play a part too"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/18-1-electrical-charges-conservation-of-charge-and-transfer-of-charge",
+  "https://en.wikipedia.org/wiki/Triboelectric_effect"
+ ],
+ "lines": {
+  "net.i1": "what is the net charge of this speck, counted in charges of one electron?",
+  "net.i1.why": "11 of each cancel; 6 protons without a partner",
+  "net.i2": "what is the net charge of this speck, counted in charges of one electron?",
+  "net.i2.why": "14 of each cancel; 7 protons without a partner",
+  "net.i3": "what is the net charge of this speck, counted in charges of one electron?",
+  "net.i3.why": "5 of each cancel; 5 electrons without a partner",
+  "net.i4": "what is the net charge of this speck, counted in charges of one electron?",
+  "net.i4.why": "9 of each cancel; 6 protons without a partner",
+  "net.i5": "both were neutral before the rubbing; what is the net charge of the balloon now?",
+  "net.i5.why": "it has gained 3 electrons",
+  "net.i6": "both were neutral before the rubbing; what is the net charge of the comb now?",
+  "net.i6.why": "it has gained 6 electrons",
+  "net.i7": "both were neutral before the rubbing; what is the net charge of the cloth now?",
+  "net.i7.why": "it has lost 9 electrons: 9 protons have no partner",
+  "net.i8": "both were neutral before the rubbing; what is the net charge of the wool now?",
+  "net.i8.why": "it has lost 6 electrons: 6 protons have no partner",
+  "net.i9": "what is the charge of ball A after that?",
+  "net.i9.why": "electrons are minus: A loses 4, so its charge goes up by 4",
+  "net.i10": "what is the charge of ball A after that?",
+  "net.i10.why": "electrons are minus: A loses 5, so its charge goes up by 5",
+  "net.i11": "what is the charge of ball A after that?",
+  "net.i11.why": "electrons are minus: A loses 1, so its charge goes up by 1",
+  "net.i12": "what is the charge of ball A after that?",
+  "net.i12.why": "electrons are minus: A gains 5, so its charge goes down by 5",
+  "net.i13": "how many electrons does this ion have?",
+  "net.i13.why": "2 electrons fewer than protons: 25",
+  "net.i14": "how many electrons does this ion have?",
+  "net.i14.why": "1 electrons more than protons: 10",
+  "net.i15": "how many electrons does this ion have?",
+  "net.i15.why": "3 electrons fewer than protons: 18",
+  "net.i16": "how many electrons does this ion have?",
+  "net.i16.why": "2 electrons more than protons: 18",
+  "net.i17": "two equal metal balls touch, share their charge equally and part again; what does each have?",
+  "net.i17.why": "the total stays −2; half of it on each",
+  "net.i18": "two equal metal balls touch, share their charge equally and part again; what does each have?",
+  "net.i18.why": "the total stays +12; half of it on each",
+  "net.i19": "two equal metal balls touch, share their charge equally and part again; what does each have?",
+  "net.i19.why": "the total stays +12; half of it on each",
+  "net.i20": "two equal metal balls touch, share their charge equally and part again; what does each have?",
+  "net.i20.why": "the total stays +8; half of it on each",
+  "net.i21": "how many electrons must it lose to become neutral?",
+  "net.i21.why": "26 − 24 = 2 are without a partner",
+  "net.i22": "how many electrons must it lose to become neutral?",
+  "net.i22.why": "16 − 13 = 3 are without a partner",
+  "net.i23": "how many electrons must it lose to become neutral?",
+  "net.i23.why": "33 − 28 = 5 are without a partner",
+  "net.i24": "how many electrons must it lose to become neutral?",
+  "net.i24.why": "17 − 11 = 6 are without a partner",
+  "pair": "two things are close together, and at least one can move; what do they do?",
+  "pair.t": "unlike charges, or one charged and one neutral",
+  "pair.p": "like charges",
+  "pair.n": "neither has a charge left over",
+  "pair.r1": "minus and plus",
+  "pair.r2": "unlike signs pull",
+  "pair.r3": "the signs decide the direction, not the size",
+  "pair.r4": "the electrons in the paper shift away, so plus is nearer",
+  "pair.r5": "electrons in the foil come nearer, so minus is nearer",
+  "pair.r6": "the near side of the wall becomes a little plus",
+  "pair.r7": "what one lost the other has: plus and minus",
+  "pair.r8": "the charges in the grain shift a little",
+  "pair.r9": "unlike signs pull",
+  "pair.r10": "plus and minus",
+  "pair.r11": "+3 and −3",
+  "pair.r12": "treated alike, charged alike",
+  "pair.r13": "both plus",
+  "pair.r14": "both minus",
+  "pair.r15": "both plus; that is why hair stands up",
+  "pair.r16": "both minus",
+  "pair.r17": "+3 and +3",
+  "pair.r18": "now both are minus",
+  "pair.r19": "the same sign on both",
+  "pair.r20": "both plus",
+  "pair.r21": "both plus",
+  "pair.r22": "−4 and −1",
+  "pair.r23": "no charge is left over on either",
+  "pair.r24": "equal numbers in both",
+  "pair.r25": "both add up to 0",
+  "pair.r26": "+5 and 5 minus make 0",
+  "pair.r27": "nothing left over",
+  "pair.r28": "the material alone gives no push or pull",
+  "pair.r29": "it is back to 0",
+  "pair.r30": "size is no charge",
+  "pair.r31": "both are neutral",
+  "pair.r32": "metals too are neutral as a rule",
+  "pair.r33": "0 and 0"
+ }
+}

@@ -32,45 +32,80 @@ status: validated
 # Supply and Demand
 
 ## Core Idea
-The law of demand states that, ceteris paribus, quantity demanded falls as price rises; the demand curve slopes downward. The law of supply states that quantity supplied rises as price rises; the supply curve slopes upward. Shifts in these curves are caused by factors other than price (income, input costs, expectations, number of buyers/sellers, related goods). Distinguishing a movement along a curve from a shift of the curve is essential to supply-and-demand analysis.
+Demand tells how much buyers want at each price: when the price rises and all else stays the same, they want less. Supply tells how much sellers offer at each price: when the price rises, they offer more. A change of the good's own price moves you along a curve. Anything else that matters, such as income, tastes or costs, shifts the whole curve. Where the two curves meet, buyers want just as much as sellers offer.
 
 ## How It's Best Learned
-Practice distinguishing 'change in quantity demanded' (movement along the curve) from 'change in demand' (shift) through repeated worked examples. Drawing the curves while narrating what causes shifts builds durable intuition.
+1. Make a table for melons:
+At $2: 80 wanted and 20 offered
+At $3: 60 wanted and 60 offered
+At $4: 45 wanted and 70 offered
+At $5: 30 wanted and 90 offered
+2. Draw both curves, with price upward and quantity to the right.
+3. Mark where they meet: $3.
+4. At $2 there are 60 too few, a shortage. At $5 there are 60 too many, a surplus.
+5. Now news arrives: TV praises melons, and 20 more are wanted at each price. Draw the new demand curve.
+6. Where do the curves meet now? Between $3 and $4.
+
+If you are stuck, ask in this order: what happened, whom does it touch, which curve, which way? Only then speak of the price.
 
 ## Common Misconceptions
-- Students frequently say 'demand increased because price fell,' which reverses the causal direction; price changes cause movement along the demand curve, not a shift.
-- Confusing supply with quantity supplied is a persistent source of error on assessments.
+- “Demand rose because the price fell.” The quantity demanded rose, and the curve stayed.
+- The amount offered at one price is the quantity supplied. “Supply” means the whole curve.
+- “More supply means a higher price.” More for sale tends to lower it.
+- Substitutes and complements differ. Tea goes instead of coffee, and ink goes along with a printer.
+- “An inferior good is a bad one.” People only buy less of it when they earn more.
 
 ## Questions
 
 ```yaml
-- question: "Consumer incomes rise significantly. What happens to the demand curve for a normal good?"
+- question: "Tea becomes much dearer, so many people turn to coffee. The price of coffee has not changed yet. What happens in the market for coffee?"
   type: multiple-choice
   options:
-    - "It shifts leftward — higher income reduces the need to buy this good"
-    - "It shifts rightward — consumers want more of it at every price"
-    - "Nothing changes — income is not a determinant of demand"
-    - "Quantity demanded increases along the existing curve as income rises"
+    - "Quantity demanded moves along the curve"
+    - "The demand curve shifts to the right"
+    - "The supply curve shifts to the right"
+    - "The demand curve shifts to the left"
   answer: 1
-  explanation: "Income is a non-price determinant of demand, so a change in income shifts the entire demand curve. For a normal good, higher income means consumers want more at every price — a rightward shift. Note that option D is the classic confusion: a movement along the curve (change in quantity demanded) only occurs when the *price* of the good changes, not when income changes."
+  explanation: "At the same price more coffee is wanted. Tea and coffee are substitutes. A movement along the curve needs a change in the price of coffee."
 
-- question: "When the price of gasoline rises, the demand for gasoline decreases."
+- question: "When the price of gasoline rises and all else stays the same, the demand curve for gasoline shifts to the left."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception in supply-demand analysis. A price change causes a *movement along* the demand curve — quantity demanded falls, but demand (the curve itself) has not changed. 'Demand' refers to the entire schedule of price-quantity combinations. Demand only *shifts* when a non-price factor changes (income, tastes, prices of related goods, etc.). The correct statement is: 'When the price of gasoline rises, the quantity demanded of gasoline decreases.'"
+  explanation: "The own price moves you along the curve: the quantity demanded falls. The curve shifts only when something else changes."
 
-- question: "What is the difference between 'supply' and 'quantity supplied,' and why does the distinction matter?"
+- question: "Frost destroys half of the orange crop. Tell step by step what happens to supply, price and the quantity sold."
   type: short-answer
-  answer: "'Supply' refers to the entire supply curve — the relationship between all possible prices and the quantities producers are willing to offer. 'Quantity supplied' is a specific number: the amount offered at one particular price. A price change moves along the curve (changes quantity supplied); a non-price factor like input costs shifts the entire curve (changes supply)."
-  explanation: "The distinction matters because policy analysis depends on it. If oil prices rise due to a supply shift (e.g., a cartel cuts production), we say supply fell — the whole curve moved left. If oil prices rise because demand increased, supply hasn't changed — we simply move up the existing supply curve to a higher quantity supplied. Conflating the two leads to circular reasoning and incorrect predictions about market behavior."
+  answer: "At each price less can be offered, so the supply curve shifts to the left. At the old price there is a shortage. The price rises. Less is sold."
+  explanation: "Start with the event and the side it touches. The price is the result, not the start."
 ```
 
 ## Explainer
 
-The demand curve summarizes a simple behavioral claim: holding everything else constant, buyers want less of something when it costs more. This downward slope follows from opportunity cost — your prerequisite concept. As price rises, the opportunity cost of buying this good rises relative to alternatives, so some buyers switch to substitutes and others can no longer afford it. The result is a predictable inverse relationship between price and quantity demanded, represented as a downward-sloping line or curve.
+It is a hot day. At noon lemonade costs $2, and by one it is sold out. What will the stand do tomorrow?
 
-The supply curve makes the symmetric claim about sellers: higher prices make production more profitable, drawing in more suppliers and inducing existing ones to expand output. The upward slope reflects the increasing opportunity cost of production — to produce more, producers must use resources with ever-higher alternative uses. Together, the two curves define the market. But the most important skill in supply-demand analysis is not finding equilibrium — it is correctly diagnosing what moves and what shifts.
+Demand is how much buyers want at each price. The law of demand says dearer means less wanted, if all else stays the same. Economists say “ceteris paribus.” Supply is how much sellers offer at each price. Dearer means more offered.
 
-Here is the key rule: **a price change never shifts a curve**. It moves you along the existing curve. "Change in quantity demanded" and "change in demand" are not synonyms — they are opposites in kind. A change in *quantity demanded* is a movement along the demand curve caused by a price change. A change in *demand* is a shift of the entire curve caused by a non-price factor. Non-price demand shifters include consumer income, prices of substitutes and complements, tastes and preferences, expectations about future prices, and the number of buyers. Non-price supply shifters include input costs, technology, taxes and subsidies, expectations, and number of sellers.
+Here is one example with melons.
 
-The most persistent misconception is reversing causation: "demand increased because the price fell." This gets it backwards. In a competitive market, price is determined by supply and demand — it is the *result* of the curves, not the cause. If demand shifts right (more buyers enter the market), the new intersection is at a higher price and higher quantity. If supply shifts right (production technology improves), the new intersection is at a lower price and higher quantity. The curve shift is the cause; the new equilibrium price and quantity are the effects. Every supply-demand problem starts by asking: which curve shifted, and why? The price and quantity changes follow from the answer.
+1. The table:
+$2: 80 wanted, 20 offered
+$3: 60 wanted, 60 offered
+$4: 45 wanted, 70 offered
+$5: 30 wanted, 90 offered
+2. At $2 there is a shortage of 60. Buyers would pay more, and the price rises.
+3. At $5 there is a surplus of 60. Sellers go down.
+4. At $3 both match. This is the equilibrium.
+5. Now a disease strikes the fields. From $3 up, 30 fewer are offered:
+$3: 30 offered
+$4: 40 offered
+$5: 60 offered
+6. Supply has shifted to the left. At $3 there is now a shortage. The new price lies just above $4, where 45 wanted and 40 offered come close.
+7. Less is sold at a higher price.
+
+A change of the good's own price moves you along a curve. Then say “quantity demanded” or “quantity supplied.” Anything else shifts a curve. Then say “demand” or “supply.”
+
+Demand shifts with income, tastes, the number of buyers, related goods and expectations. Related goods can be substitutes, such as tea and coffee, or complements, such as printer and ink. Supply shifts with the cost of inputs, technology, weather, taxes, subsidies and the number of sellers.
+
+Follow the chain: event, side, curve, direction, then price and quantity.
+
+With only one seller, or a price fixed by law, things go differently. Whether a price is fair is another question.

@@ -1,0 +1,178 @@
+{
+ "title": "Periodic Sentence Structure",
+ "intro": "You are learning the periodic sentence, which keeps its main clause for the end. The main clause is the part that could stand alone.",
+ "errors": {
+  "misses-the-early-clause": {
+   "means": "The sentence could already end earlier. A long tail may have drawn your eye.",
+   "next": "Try a period after the first words that make sense."
+  },
+  "takes-an-opening-for-the-main-clause": {
+   "means": "This is an opening part. It may have a verb of its own.",
+   "next": "Say it alone and hear whether it leaves you waiting."
+  },
+  "misses-the-split": {
+   "means": "An insertion splits the main clause. Its subject and verb stand far apart.",
+   "next": "Lift out what stands between the commas or dashes."
+  },
+  "sees-a-split-that-is-not-there": {
+   "means": "There is no split here, though commas look alike.",
+   "next": "Check whether a part of the main clause is on both sides."
+  },
+  "still-gives-it-first": {
+   "means": "This is a good sentence, but it gives the main clause first.",
+   "next": "Find the place where you could stop."
+  },
+  "changes-the-message": {
+   "means": "The form is right, but this version says something else.",
+   "next": "Compare the facts one by one."
+  },
+  "leaves-a-fragment": {
+   "means": "This has a wait but no main clause, so nothing arrives.",
+   "next": "Ask who does what in the end."
+  }
+ },
+ "tasks": {
+  "where-is-the-main-clause": {
+   "title": "Where is the main clause?",
+   "about": "You find whether the main clause stands at the start, at the end or split."
+  },
+  "make-it-wait": {
+   "title": "Make it wait",
+   "about": "You choose a periodic version that says the same thing."
+  },
+  "a-long-wait-and-a-short-end": {
+   "title": "A long wait and a short end",
+   "materials": "paper, or a blank document",
+   "setup": "Build a periodic sentence. Its main clause, the part that can stand alone, is:\n“{e}”",
+   "say": "Write what comes before it, in this pattern:\n“{p}”\nNothing before the end may stand alone. Test it with your hand.\nRead it aloud. At the commas your voice often stays up, and at the end it falls.\nAdd two more parts. When does the wait begin to tire you?\nTurn it round, main clause first. What is lost, and what gets easier?\nWrite a plain sentence before it and after it, and read all three.",
+   "watch": [
+    {
+     "see": "If the first part could stand alone:",
+     "means": "The main clause came too early.",
+     "next": "Begin with “after,” “though,” “if” or “when.”"
+    },
+    {
+     "see": "If the end is the longest part:",
+     "means": "The wait leads to a crowd.",
+     "next": "Cut the end to five words or fewer."
+    },
+    {
+     "see": "If the end is not worth the wait:",
+     "means": "It can be funny on purpose.",
+     "next": "Choose a joke or a stronger end."
+    },
+    {
+     "see": "If you lose track of your own sentence:",
+     "means": "Your reader will too.",
+     "next": "Keep only two parts before the end."
+    }
+   ]
+  },
+  "is-it-worth-the-wait": {
+   "title": "Is it worth the wait?",
+   "materials": "a text of your own of about one page, and a pencil",
+   "setup": "Two versions:\nA: “{a}”\nB: “{b}”\nThe place: {w}.",
+   "say": "Which version serves this reader better, and why? There may be two good answers.\nWho gains by waiting, and who has no time to wait?\nSomebody claims: “A periodic sentence is always stronger.” Which case breaks this rule?\nIn your own text, find one sentence whose end deserves more weight. Turn it round.\nLeave its neighbors plain.\nRead the paragraph aloud before and after, and choose.",
+   "watch": [
+    {
+     "see": "If you turn every sentence round:",
+     "means": "Then nothing stands out.",
+     "next": "Keep the best one."
+    },
+    {
+     "see": "If the opening now describes the wrong person:",
+     "means": "This is a dangling modifier: the opening hangs on whoever comes next.",
+     "next": "Put the right name straight after the comma."
+    },
+    {
+     "see": "If you find no sentence worth it:",
+     "means": "That is possible, and plain is good.",
+     "next": "Say why the text needs none."
+    },
+    {
+     "see": "If both versions seem equal:",
+     "means": "The last word of each may part them.",
+     "next": "Choose the word that should stay in the ear."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "where.z1": "The main clause is “we saw the sea.”",
+  "where.z2": "The main clause is “she knocked.”",
+  "where.z3": "The main clause is “row home.”",
+  "where.z4": "The main clause is “he reached the village.”",
+  "where.z5": "The main clause is “Noor packed the boat.”",
+  "where.z6": "The main clause is “the dog left the party.”",
+  "where.z7": "The main clause is “nobody complained.”",
+  "where.z8": "The main clause is “the choir climbed off the bus.”",
+  "where.a1": "The main clause is “She knocked twice.”",
+  "where.a2": "The main clause is “Row home.”",
+  "where.a3": "The main clause is “There was a road.”",
+  "where.a4": "The main clause is “The dog came back at noon.”",
+  "where.a5": "The main clause is “Nobody complained.”",
+  "where.a6": "The main clause begins with “They sang.”",
+  "where.a7": "The main clause is “A mouse lives behind the piano.”",
+  "where.a8": "The main clause is “Noor kept the letter.”",
+  "where.s1": "The main clause is “The sea was gray.”",
+  "where.s2": "The main clause is “The window stayed shut.”",
+  "where.s3": "The main clause is “That bell rings on foggy nights.”",
+  "where.s4": "The main clause is “His goose followed him into the village.”",
+  "where.s5": "The main clause is “Our road shone in the heat.”",
+  "where.s6": "The main clause is “Two of them came in first.”",
+  "where.s7": "The main clause is “Hard bread keeps for weeks.”",
+  "where.s8": "The main clause is “Mr. Oduya has never owned a watch.”",
+  "where": "Where does the main clause of this sentence stand? The main clause is the part that could stand alone.",
+  "where.z": "Nothing before the last part could stand alone.",
+  "where.a": "You could put a period early and still have a full sentence.",
+  "where.s": "Lift out the insertion, and the two halves join.",
+  "turn.i1": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i1.why": "The main clause “he opened the letter” comes last, and no fact is lost.",
+  "turn.i2": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i2.why": "The main clause “the boat sank” comes last, and “although” stays with the bailing.",
+  "turn.i3": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i3.why": "The main clause “she sang” comes last, and “when” stays with the lights.",
+  "turn.i4": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i4.why": "The main clause “I will come” comes last, and “if” stays with the bridge.",
+  "turn.i5": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i5.why": "The main clause “the fox waited” comes last, and all three additions are kept.",
+  "turn.i6": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i6.why": "The main clause “we won” comes last, and cause and result keep their places.",
+  "turn.i7": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i7.why": "The main clause “she kept the coin” comes last, and no danger is left out.",
+  "turn.i8": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i8.why": "The main clause “nobody laughed” comes last, and “when” stays with the fall.",
+  "turn.i9": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i9.why": "The main clause “they found the well” comes last, and the way to it is kept.",
+  "turn.i10": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i10.why": "The main clause “he said yes” comes last, and “though” stays with the knees.",
+  "turn.i11": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i11.why": "The main clause “the town woke up” comes last, and both additions are kept.",
+  "turn.i12": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i12.why": "The main clause “you need courage” comes last, and the task stays the same.",
+  "turn.i13": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i13.why": "The main clause “the bird returned” comes last, and the silence still comes before it.",
+  "turn.i14": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i14.why": "The main clause “the door opened” comes last, and “just as” stays with the turning.",
+  "turn.i15": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i15.why": "The main clause “she wrote the book” comes last, and all three additions are kept.",
+  "turn.i16": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i16.why": "The main clause “the team stayed calm” comes last, and “even when” stays with the leak.",
+  "turn.i17": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i17.why": "The main clause “we heard the drums” comes last, and the order in time is kept.",
+  "turn.i18": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i18.why": "The main clause “the lamp burned all night” comes last, and the guest is kept.",
+  "turn.i19": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i19.why": "The main clause “he was happy” comes last, and the feeling stays the same.",
+  "turn.i20": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i20.why": "The main clause “her answer was no” comes last, and the letters are kept.",
+  "turn.i21": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i21.why": "The main clause “the smell of bread led us” comes last, and the bread still leads.",
+  "turn.i22": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i22.why": "The main clause “the old horse won” comes last, and the surprise is kept.",
+  "turn.i23": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i23.why": "The main clause “the match ended” comes last, and all that was missing is named.",
+  "turn.i24": "Which version is a periodic sentence, with the main clause at the end, and keeps the message?",
+  "turn.i24.why": "The main clause “the path is safe” comes last, and “unless” stays with the rain."
+ }
+}

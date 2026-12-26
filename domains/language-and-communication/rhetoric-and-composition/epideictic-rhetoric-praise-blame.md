@@ -23,61 +23,95 @@ status: validated
 # Epideictic Rhetoric: Praise and Blame
 
 ## Core Idea
-Epideictic (display) rhetoric is the genre of ceremonial language for praise, blame, and celebration rather than deliberation or judgment. It includes eulogies, award speeches, and condemnation speeches. Understanding epideictic means recognizing that audiences often already agree with the values expressed, and the rhetor's role is to reinforce those values, make them vivid, and create emotional resonance.
+Some speeches ask for no decision, such as a speech at a graduation or a farewell.
+They praise or blame, and so they say what the group holds dear.
+Most listeners agree already, and the speaker makes the value visible with a true scene.
+The old name is epideictic (eppy-DAKE-tic or eppy-DIKE-tic), from a Greek word for showing.
 
 ## How It's Best Learned
-Study famous speeches of praise and blame (eulogies, award acceptances, speeches condemning injustice). Analyze how they create resonance through vivid detail and emotional language. Write a short epideictic piece yourself and notice how it differs from deliberative or forensic rhetoric.
+1. Choose somebody or something that you can honestly praise.
+2. Write the quality, the good trait, in one word.
+3. Find one moment in which this quality could be seen.
+4. Tell the moment without using the word.
+5. Say what it means to those who listen.
+6. Read your text once more, aloud if you like. Cut every word such as “great,” “amazing” or “unique.”
+
+If you are stuck, ask: “What did they do on an ordinary Tuesday?”
+You can do this alone. A partner can try to name the quality that your scene shows.
 
 ## Common Misconceptions
-- Epideictic rhetoric is less important than deliberative or forensic rhetoric; epideictic shapes values and builds community.
-- Epideictic rhetoric has no argument or logic; it has arguments about values and uses emotional appeals strategically.
-- Epideictic speakers should be neutral and objective; epideictic speakers openly express the attitudes and values the situation calls for.
+- “Bigger words make stronger praise.” A small true scene does more.
+- “Praise is only decoration.” In fact, what a group praises tells its members what to aim for.
+- A speech of praise does have reasons. The scene is the reason.
+- “To blame is to insult somebody.” Good blame names a deed and the harm that it did.
 
 ## Questions
 
 ```yaml
-- question: "At a memorial service, one speaker lists the deceased's professional accomplishments in factual, neutral language. A second speaker recalls a specific moment — an act of unexpected kindness toward a stranger. The second speaker resonates far more deeply. This difference is best explained by:"
+- question: "You want to praise a neighbor for patience. Which sentence does most?"
   type: multiple-choice
   options:
-    - "The second speaker had higher ethos and was better known to the audience"
-    - "Vivid particular detail amplifies shared values in ways that factual enumeration cannot"
-    - "The audience disagreed with the first speaker's selection of accomplishments"
-    - "Epideictic rhetoric requires emotional appeals to succeed and cannot use factual content"
+    - "She was unbelievably patient with all of us."
+    - "She let me win at chess until I could win."
+    - "Patience is a virtue, as we all know."
+    - "She was patient, kind, wise and generous."
   answer: 1
-  explanation: "The engine of epideictic power is amplification through specific, vivid detail — not abstract praise or factual lists. The first speaker's neutral list fails to make shared love and grief emotionally present. The second speaker's particular memory gives the audience something concrete to feel alongside the speaker. Ethos (option A) may matter, but the structural explanation is amplification. Option D is wrong: epideictic can use factual content but needs particular vividness to work emotionally."
+  explanation: "You can picture the games of chess. The other sentences only name the quality, or name four at once."
 
-- question: "Which of the following is the PRIMARY purpose of epideictic rhetoric?"
+- question: "What do the listeners have to do after a speech of praise?"
   type: multiple-choice
   options:
-    - "To persuade a skeptical audience to adopt a new position on a contested issue"
-    - "To determine whether a past event occurred and whether it was just"
-    - "To reinforce and make vivid values the community already holds"
-    - "To argue for a specific course of action in the future"
+    - "Vote on a plan"
+    - "Find somebody guilty or not guilty"
+    - "Nothing that needs a decision"
+    - "Choose between two speakers"
   answer: 2
-  explanation: "Epideictic rhetoric is Aristotle's third genre, anchored in the present: it celebrates or condemns in order to reinforce shared values. Deliberative rhetoric (option D) argues for future action; forensic rhetoric (option B) concerns past events and judgments of justice. Epideictic does not argue to convert skeptics (option A) — the audience already shares the evaluative stance. The rhetor's job is amplification, not conversion."
+  explanation: "A vote belongs to speeches about the future, and a verdict to speeches about the past. Here the listeners only join in honoring."
 
-- question: "Because epideictic audiences already share the speaker's values, the rhetor's primary challenge is not logical persuasion but emotional amplification and vivid expression."
+- question: "A speech that tells of past deeds can still be a speech of praise."
   type: true-false
   answer: true
-  explanation: "This is the defining feature of epideictic rhetoric. Since the audience at a eulogy already loves the deceased, or the audience at a condemnation speech already finds the subject blameworthy, the speaker is not trying to change minds. The challenge is to make those shared values luminous and emotionally alive — to make courage feel like *extraordinary* courage, or kindness feel like *self-sacrificing* generosity. The tools are amplification, particular detail, and emotional resonance, not syllogisms."
+  explanation: "The deeds are not in doubt. They are told to honor somebody now. So the past tense alone does not make it a court speech."
 
-- question: "Epideictic rhetoric has no argumentative structure — it is purely emotional and therefore less intellectually rigorous than deliberative or forensic rhetoric."
+- question: "A speech of praise contains no reasons."
   type: true-false
   answer: false
-  explanation: "This is one of the common misconceptions the topic explicitly addresses. Epideictic makes arguments about values through amplification — it shapes what a community believes is worth honoring or condemning. This is a form of argument with real social effects: it calibrates the scale of moral evaluation and reinforces the community's value hierarchy. Dismissing it as 'merely emotional' misses how it operates. Aristotle treated it as a full rhetorical genre for this reason."
+  explanation: "It does contain a reason. The scene that shows the quality is the reason to honor it."
 
-- question: "What does 'amplification' mean in epideictic rhetoric, and why is it considered a form of argument even when the audience already agrees with the speaker?"
+- question: "A speaker says: “He was a hero, a giant, the best of men!” The listeners look at their shoes. What would you change, and why?"
   type: short-answer
-  answer: "Amplification means selecting, arranging, and intensifying the presentation of virtues or vices so they appear larger and more emotionally resonant than a neutral description would convey. Courage becomes 'extraordinary courage'; indifference becomes 'cruelty.' It is argumentative because it shapes the scale and weight of the community's moral evaluations — determining not just whether something is good or bad, but how good or how bad. An audience that vaguely agrees can leave an epideictic speech with deepened commitment to a value or sharpened contempt for a vice."
-  explanation: "This is why studying epideictic matters: it reveals that reinforcing values is itself a rhetorical act with social and political consequences. The language of celebration and condemnation shapes what communities honor, what they stigmatize, and what they are willing to act on collectively. Amplification is the mechanism through which rhetoric translates shared sentiment into shared conviction."
+  answer: "I would put one true scene in place of the big words, for example what he did on one evening. Then the listeners can see for themselves why he deserves honor."
+  explanation: "Big words ask the listeners to believe, but a scene lets them see. What is made bigger than it was loses those who know better."
 ```
 
 ## Explainer
 
-The rhetorical triangle you already know identifies three elements: the speaker, the audience, and the subject. But that triangle shifts depending on what the rhetorical situation demands. Epideictic rhetoric is built for situations where the audience is not being asked to make a decision or render a verdict — they are being asked to *feel* something together. A eulogy does not ask mourners to vote. A graduation address does not request a legal judgment. The speaker's job is to make a shared value vivid, immediate, and emotionally alive.
+At the end of a school year, somebody says a few words about the person who runs the kitchen. Nobody votes. Nobody is on trial. What is this speech for?
 
-Aristotle organized rhetoric into three genres based on time and purpose. **Deliberative rhetoric** aims at the future — it argues what we should do (political speeches, policy debates). **Forensic rhetoric** concerns the past — it argues what was done and whether it was just (courtroom argument). **Epideictic rhetoric** is anchored in the present — it celebrates or condemns in the here and now, reinforcing values the community already holds or aspires to. The audience at a eulogy already loves the deceased; the speaker's craft lies in articulating *why* that love is warranted in ways that resonate and endure.
+Aristotle, a thinker in ancient Greece, sorted public speeches by what the listeners do.
 
-This is where **ethos and credibility** become especially important. Because epideictic audiences generally already agree with the speaker's evaluative stance, the rhetor cannot win them over through logic alone. What carries the speech is the speaker's apparent intimacy with the subject, their right to speak, and their sincerity. A eulogy delivered by a stranger who merely lists accomplishments feels hollow. The same facts delivered by someone who *knew* the person — who can recall a specific gesture, a recurring phrase, a moment of unexpected kindness — becomes moving. Vivid, particular detail is the engine of epideictic power.
+- They decide on what is to come: “Build the bridge.”
+- They judge what has been: “He did not take the bread.”
+- They watch and honor: “For forty years she opened this library.”
 
-**Amplification** is the central technique: the epideictic speaker takes what the audience already knows and makes it larger, more luminous, more worthy of the emotion it deserves. This can move in both directions. Praise amplifies virtues — courage becomes extraordinary courage, kindness becomes self-sacrificing generosity. Blame amplifies vices — carelessness becomes recklessness, indifference becomes cruelty. The speaker selects, arranges, and intensifies rather than persuading from scratch. This is why studying epideictic rhetoric matters: it reveals that reinforcing values is itself a form of argument, and that the language of celebration and condemnation shapes what a community believes is worth honoring or condemning.
+The past tense is no sure sign, because all three may speak of the past. Ask what the listeners must do.
+
+**What praise does.** The listeners share the value already. After a good speech they see it more clearly.
+
+**A worked example: praise for the cook**
+
+1. The quality is care.
+2. Big words: “She was the best cook ever.” Nobody sees anything.
+3. A scene: “She kept the crusts for the boy who liked crusts.”
+4. What it means: in that kitchen nobody was just a number.
+5. A last line: “Thank you for the crusts.”
+
+**Bigger is not better.** To exaggerate is to make a thing bigger than it was. It costs you the trust of those who know the truth.
+
+**Blame** works in the same way. Say the deed and the harm. Do not say what somebody is.
+
+**A famous case.** Abraham Lincoln spoke at Gettysburg in 1863:
+“The world will little note nor long remember what we say here, but it can never forget what they did here.”
+He makes his own words small so that the deed looks large. He also asks the living to go on with a task, so the kinds of speech can mix.
+
+**Why it matters.** What a group praises again and again, its members try to become. So listen closely to what is praised around you.

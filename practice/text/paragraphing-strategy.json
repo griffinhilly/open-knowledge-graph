@@ -1,0 +1,174 @@
+{
+ "title": "Paragraph Strategy and Development",
+ "intro": "You are learning where to start a new paragraph. A break tells your reader that something new begins.",
+ "errors": {
+  "breaks-too-early": {
+   "means": "You broke inside the first idea. A lively sentence may look like a new start.",
+   "next": "Say in five words what the text is about so far. Check whether this sentence still fits."
+  },
+  "breaks-too-late": {
+   "means": "The new idea began in the old paragraph. The turn may be quiet.",
+   "next": "Look for the first sentence that no longer fits the first one."
+  },
+  "splits-what-belongs-together": {
+   "means": "This is one idea, though it looks long.",
+   "next": "Check whether all parts answer the same question."
+  },
+  "misses-that-it-is-too-full": {
+   "means": "There are several ideas here, though they share a subject.",
+   "next": "Count the questions that are answered."
+  },
+  "misses-that-it-is-torn": {
+   "means": "One idea is cut apart, though short pieces look tidy.",
+   "next": "Check whether the second piece could stand without the first."
+  },
+  "goes-by-length-or-rule": {
+   "means": "You went by a rule of length. No number fits every paragraph.",
+   "next": "Forget the count and say what each paragraph is for."
+  }
+ },
+ "tasks": {
+  "where-does-the-new-idea-begin": {
+   "title": "Where does the new idea begin?",
+   "about": "You find the place where a new paragraph should start."
+  },
+  "split-join-or-leave": {
+   "title": "Split, join or leave?",
+   "about": "You judge whether the breaks in a layout fit the ideas."
+  },
+  "one-sentence-alone": {
+   "title": "One sentence alone",
+   "materials": "paper, or a blank document",
+   "setup": "The scene: {s}.",
+   "say": "Write two full paragraphs of four or five sentences about it.\nWrite one sentence that turns everything, for example:\n“{k}”\nVersion 1: end the second paragraph with it.\nVersion 2: give it a paragraph of its own.\nRead both. What does the white space do?\nNow let three other sentences stand alone too. What happens to the first one?\nSay in one line when a sentence deserves to stand alone.",
+   "watch": [
+    {
+     "see": "If the lonely sentence is only one more detail:",
+     "means": "It cannot carry the weight.",
+     "next": "Find the sentence that changes how you see the rest."
+    },
+    {
+     "see": "If you like version 1 better:",
+     "means": "That is allowed, since a quiet end can be stronger.",
+     "next": "Say what you gain by it."
+    },
+    {
+     "see": "If all your sentences stand alone:",
+     "means": "Then none stands out.",
+     "next": "Join them again, all but one."
+    },
+    {
+     "see": "If it looks like an advertisement:",
+     "means": "That is too much effect.",
+     "next": "Use it once per page at most."
+    }
+   ]
+  },
+  "take-out-all-breaks": {
+   "title": "Take out all the breaks",
+   "materials": "a text on a screen that you may change, or a copy on paper; a pencil",
+   "setup": "Choose {w}.",
+   "say": "Remove all breaks, or let a partner read it without a pause.\nMark where you would break. In the margin, write why: new idea, other side, other time, other place, new speaker or weight.\nCompare with the first version.\nWhere you differ, find a reason for each way.\nFind a break in the text that goes against a rule of yours.\nWhere two ways are good, choose by what the reader needs: a rest or a push.",
+   "watch": [
+    {
+     "see": "If you break after every fifth sentence:",
+     "means": "That is a rule of number.",
+     "next": "Write the reason in the margin, and take the break out if there is none."
+    },
+    {
+     "see": "If you differ from the author:",
+     "means": "That is no mistake.",
+     "next": "Say what your break does."
+    },
+    {
+     "see": "If the news report has more breaks than yours:",
+     "means": "That is a custom of this kind of text.",
+     "next": "Compare it with a page of a book."
+    },
+    {
+     "see": "If you find no reason for a break:",
+     "means": "Then there may be none.",
+     "next": "Join the two parts and see what happens."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "where.i1": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i1.why": "Noon turns from the busy hours to the quiet ones; the sentences before it belong to the first idea.",
+  "where.i2": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i2.why": "Noon turns from the busy hours to the quiet ones; the sentences before it belong to the first idea.",
+  "where.i3": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i3.why": "From how paper is made to what good paper must do; the sentences before it belong to the first idea.",
+  "where.i4": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i4.why": "From how paper is made to what good paper must do; the sentences before it belong to the first idea.",
+  "where.i5": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i5.why": "From the bells themselves to the riddle of how it began; the sentences before it belong to the first idea.",
+  "where.i6": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i6.why": "From the bells themselves to the riddle of how it began; the sentences before it belong to the first idea.",
+  "where.i7": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i7.why": "From the air to the water; the sentences before it belong to the first idea.",
+  "where.i8": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i8.why": "From the air to the water; the sentences before it belong to the first idea.",
+  "where.i9": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i9.why": "The second plan is a new point; the sentences before it belong to the first idea.",
+  "where.i10": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i10.why": "The second plan is a new point; the sentences before it belong to the first idea.",
+  "where.i11": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i11.why": "“Yet” turns from the mistakes to the people who used the maps; what came before belongs to the first idea.",
+  "where.i12": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i12.why": "“Yet” turns from the mistakes to the people who used the maps; what came before belongs to the first idea.",
+  "where.i13": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i13.why": "From what it lends to where the idea came from; the sentences before it belong to the first idea.",
+  "where.i14": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i14.why": "From what it lends to where the idea came from; the sentences before it belong to the first idea.",
+  "where.i15": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i15.why": "From the hard beginning to the moment of success; the sentences before it belong to the first idea.",
+  "where.i16": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i16.why": "From the hard beginning to the moment of success; the sentences before it belong to the first idea.",
+  "where.i17": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i17.why": "From what moss needs to what it gives; the sentences before it belong to the first idea.",
+  "where.i18": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i18.why": "From what moss needs to what it gives; the sentences before it belong to the first idea.",
+  "where.i19": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i19.why": "A new speaker with another account begins; the sentences before it belong to the first idea.",
+  "where.i20": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i20.why": "A new speaker with another account begins; the sentences before it belong to the first idea.",
+  "where.i21": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i21.why": "From work in the past to fun today; the sentences before it belong to the first idea.",
+  "where.i22": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i22.why": "From work in the past to fun today; the sentences before it belong to the first idea.",
+  "where.i23": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i23.why": "From what he was like to an event on one day; the sentences before it belong to the first idea.",
+  "where.i24": "The text has two ideas. Where should the new paragraph begin?",
+  "where.i24.why": "From what he was like to an event on one day; the sentences before it belong to the first idea.",
+  "layout.s1": "It holds three questions: how to build, how to fly and who invented.",
+  "layout.s2": "It holds two sides: reasons for and reasons against.",
+  "layout.s3": "It holds two speakers, and in a story each new speaker gets a new paragraph.",
+  "layout.s4": "It holds two times: the first day and the last.",
+  "layout.s5": "It holds two jobs: steps for cooking and a life story.",
+  "layout.s6": "It holds two places, each with ten sentences of its own.",
+  "layout.s7": "It holds three times: childhood, war and wedding.",
+  "layout.s8": "It holds three jobs: a question, a history and a call.",
+  "layout.j1": "The pieces belong together: the claim needs its proof.",
+  "layout.j2": "The pieces belong together: all three show one kindness.",
+  "layout.j3": "The pieces belong together: both are about one step of the work.",
+  "layout.j4": "The pieces belong together: all four describe one face.",
+  "layout.j5": "The pieces belong together: the example explains the word.",
+  "layout.j6": "The pieces belong together: both describe the gray hair of one dog.",
+  "layout.j7": "The pieces belong together: the number means nothing without the rest.",
+  "layout.j8": "The pieces belong together: the exception limits the rule.",
+  "layout.l1": "It has one job, though it is long: a single proof.",
+  "layout.l2": "It has one job, though it is short: to make the main point stand out.",
+  "layout.l3": "Each paragraph has one job: one side of the question.",
+  "layout.l4": "It has one job, though it is long: a walk through the market.",
+  "layout.l5": "Each paragraph has one job: one time, before or after.",
+  "layout.l6": "Each paragraph has one job: one fact, as newspapers like it.",
+  "layout.l7": "Each paragraph has one job: one question.",
+  "layout.l8": "It has one job, though it is long: a single scene without a pause.",
+  "layout": "What does this layout need?",
+  "layout.s": "The paragraph answers two questions or lets two sides speak at once.",
+  "layout.j": "The pieces answer the same question and need each other.",
+  "layout.l": "Each paragraph has one job, whatever its length."
+ }
+}

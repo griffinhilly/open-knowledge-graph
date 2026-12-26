@@ -20,61 +20,92 @@ status: validated
 # Downloading and Uploading Files
 
 ## Core Idea
-Downloading saves a file from the internet to your device; uploading sends a file from your device to a website. Both operations involve security considerations—knowing where downloads go, recognizing dangerous file types, and understanding when sharing files is safe. Learning to manage downloads helps you stay organized and avoid malware.
+A download brings a copy of a file to your device. An upload sends a copy of your file to another computer. The first file stays where it was. Before you open a download, ask where it comes from. Before you upload, ask what the file gives away.
 
 ## How It's Best Learned
-Download a document from a website and find it on your computer. Upload a file to a cloud service. Practice changing your download location in browser settings.
+1. Write down five things you did on a screen today, or five that somebody could do.
+2. For each, say whether a copy comes in, goes out or neither.
+3. For each copy, say where it lies now and who can open it.
+4. Draw one file that goes out. What can be seen, and what is hidden in it?
+5. Say the three questions before opening. Did I ask for it? Who is it from? Does it run a program?
+6. On a device you may use, find one file you once downloaded. Say where it came from.
+
+If you get stuck, ask where the new copy lies. A partner can check your answers, but you can also do each step alone.
 
 ## Common Misconceptions
-- Downloading a file is always safe.
-- Downloaded files automatically disappear after you close the website.
-- You can upload any file anywhere without consequences.
+- “A download takes the file away from the page.” It is a copy.
+- “A download disappears when I close the page.” It stays until somebody deletes it.
+- “A file from a friend must be safe.” The account can be in other hands.
+- You can remove an upload, but not the copies others made.
+- “A file holds only what I see.” Metadata and comments go along.
 
 ## Questions
 
 ```yaml
-- question: "When you click a download link and the file arrives on your computer, what has happened to the original file on the web server?"
+- question: "3,000 people download the same song sheet. What is left on the server?"
   type: multiple-choice
   options:
-    - "It has been moved to your device — the server no longer has a copy"
-    - "It has been encrypted and held temporarily until you confirm the download"
-    - "A copy has been sent to your device; the server's original file is unchanged"
-    - "It has been compressed and will be deleted from the server after 24 hours"
-  answer: 2
-  explanation: "Downloading is always a copy operation, never a move. The web server retains the original file — that's why thousands of people can download the same file. Your device receives a duplicate that is saved to your downloads folder. Understanding this also explains why downloaded files persist on your device indefinitely; the server doesn't track or remove your local copy."
+    - "Nothing at all"
+    - "The file that was there before"
+    - "3,000 files, one for each person"
+    - "A smaller file"
+  answer: 1
+  explanation: "A download is a copy, so the first file is not used up."
 
-- question: "A colleague sends you a Word document (.docx) as an email attachment from their known work address. Before opening it, what is the best security practice?"
+- question: "Your cousin’s account sends you “photo.jpg.exe” with the words “Look at this!!!” What is wise?"
   type: multiple-choice
   options:
-    - "Open it immediately — it came from a known sender, so it is safe"
-    - "Check that it ends in .docx; documents with common extensions are always safe to open"
-    - "Be aware that even .docx files can contain macros or embedded scripts; consider disabling macros or scanning the file before opening"
-    - "Upload it to cloud storage first — cloud services neutralize all file-based threats before you open them"
+    - "Open it, you know the sender"
+    - "Answer the message and ask whether it is real"
+    - "Ask your cousin on the phone or face to face"
+    - "Rename it to photo.jpg and open it"
   answer: 2
-  explanation: "File extensions don't guarantee safety. Even common document formats like .docx, .pdf, or .zip can contain macros, embedded scripts, or malicious content. A file from a known sender can still be dangerous if that sender's account was compromised or if they unknowingly forwarded infected content. The safest approach is to be aware of the risk, disable macros by default in Office, and scan unfamiliar or unexpected files. Option A is the most common mistake — source familiarity does not equal file safety."
+  explanation: "The last ending counts, and .exe runs a program. The account may be in other hands, and they would answer you. A new name changes only the label."
 
-- question: "Files you download from the internet are automatically deleted when you close the browser tab or website you downloaded them from."
+- question: "A downloaded file is deleted when you close the page that it came from."
   type: true-false
   answer: false
-  explanation: "Downloaded files are saved to a permanent location on your device (typically a Downloads folder) and remain there until you manually delete them. The website has no ability to delete files already saved to your computer. This is why downloads folders accumulate clutter over time and why managing them periodically is good digital hygiene. The browser and the website lose all connection to the file once the download completes."
+  explanation: "The file is a copy on your device, often in Downloads. It stays until somebody deletes it."
 
-- question: "Uploading a photo to a public website may share your physical location with others, even if you don't type your address anywhere."
+- question: "A file that you upload can tell more about you than you can see on the screen."
   type: true-false
   answer: true
-  explanation: "Photos taken on smartphones typically contain EXIF metadata embedded in the file, which can include GPS coordinates, the date and time the photo was taken, and device information. When you upload a photo without stripping this metadata, anyone who downloads the file can read those coordinates. Many social media platforms strip EXIF data automatically, but not all services do. Being aware of metadata is a key part of thoughtful file sharing."
+  explanation: "Metadata go along, such as the author of a text, or the time and often the place of a photo. Comments and older versions can be in it too. Some services take them out, and some do not."
 
-- question: "What security consideration applies specifically when uploading a file that does not apply in the same way when simply browsing a website?"
+- question: "You want to upload a photo of a bicycle that you are selling. What do you look at before it goes?"
   type: short-answer
-  answer: "When uploading, you must think about what information the file itself contains — both its intended content and embedded metadata. A photo may carry GPS coordinates; a Word document may contain revision history, author names, or comments. Simply browsing a website involves receiving information, but uploading means sending your own data to an external server. Once uploaded, you often cannot control how that data is stored, shared, or indexed. You should verify the platform is trusted, consider what metadata is embedded in the file, and think about whether the file's contents are appropriate to share in that context."
-  explanation: "Browsing is largely passive — you receive content. Uploading is active — you send potentially sensitive data. The security risks run in both directions of file transfer, but the upload direction requires thinking about data you are exposing rather than data being pushed to you. This is particularly important for files containing private information like location data, personal details, or confidential documents."
+  answer: "What can be seen in the background, such as the door, the house number or people. What is stored in it, such as the location. Whether the page needs anything more."
+  explanation: "After an upload you no longer decide alone who has it, so look before."
 ```
 
 ## Explainer
 
-You already know the essentials of navigating a browser — clicking links, entering URLs, filling out forms. **Downloading** and **uploading** are the two transfer operations that extend browsing from passive reading to active file exchange. Understanding both — where files go, what happens to them, and what risks are involved — turns you from a passive consumer of the web into someone who can move information between the internet and your device with confidence and care.
+Down means a copy comes to you. Up means a copy goes away from you. Both make a copy, and the first file stays where it was.
 
-When you click a download link, your browser asks the web server to send a copy of that file. The file travels over the network in small data packets, is reassembled on your device, and saved to a default **downloads folder** (usually `C:\Users\YourName\Downloads` on Windows or `~/Downloads` on Mac and Linux). The original file on the server is unchanged — downloading is always a copy, never a move. Files accumulate in this folder indefinitely unless you manage them; knowing where it is, checking it occasionally, and deleting what you no longer need is basic digital hygiene. You can also change the default download location in your browser settings to route PDFs, images, or documents directly into organized subfolders.
+Many words hide an upload. Attaching, handing in, sending a voice message and choosing a profile picture all upload something. “Save for offline” and “update” are downloads. Offline means without internet.
 
-Not every file is safe to open. **Executable files** — ending in `.exe`, `.bat`, `.msi`, or `.dmg` — run code the moment you open them and can install software, modify your system, or introduce malware. Even documents from untrusted sources (`.docx`, `.pdf`, `.zip`) can contain macros or embedded scripts. The safest practice: download files only from sources you trust, check the file extension before opening, and scan unfamiliar files with antivirus software before running them. A PDF from a university library is a very different risk profile from an `.exe` labeled "free movie player" on an unknown site.
+Streaming a film or reading a page loads something too, but no file stays for you.
 
-**Uploading** reverses the direction: you select a file on your device and send it to a web server. This happens when you attach a file to an email, submit an assignment on a course platform, or share a photo. The same security awareness applies in reverse — think about what information a file contains before you share it. Photos carry embedded **metadata** including GPS location and device information; Word documents store author names and revision history. Checking a file's properties before uploading sensitive documents, and using only trusted platforms for private information, keeps your data under your control. The download/upload framework — copy in, copy out, with security consideration in both directions — is the foundation of all file transfer you will encounter online.
+Before you open a download, ask three questions.
+
+1. Did I ask for it?
+2. Who is it from, and how do I know?
+3. Is it a document, or does it run a program? Endings such as .exe, .msi and .bat mean a program.
+
+Some documents carry macros, which are small programs inside them. Office on Windows blocks them in files from the internet. Leave them blocked.
+
+Here is an example of an upload: a skateboard for sale.
+
+1. What does the buyer need? To see the board and its state.
+2. What else is in the picture? Your front door, with number 14.
+3. What is stored in the file? The time and the location. Such hidden facts are called metadata.
+4. You take a new photo against a plain wall. You switch off location for the camera, or leave it out when sharing.
+5. Now you upload.
+
+After an upload, you can remove it from the page. You cannot remove it from the devices of people who saved it.
+
+Wait for a message such as “Received, 14:02” before you close the page.
+
+A page or a person may ask for a picture of a card, your face or your body. Do not send it. Tell a grown-up you trust.
+
+Have you already sent one, or does somebody threaten you? It is never your fault. Send nothing more, pay nothing and keep the messages. Tell a grown-up you trust today. If the first one does not help, tell another. In the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org. Free help to take pictures down without uploading them: takeitdown.ncmec.org.

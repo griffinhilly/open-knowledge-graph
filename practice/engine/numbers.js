@@ -13,6 +13,7 @@
   const typed = (key, vars, show, answer, wrong, extra) => { const seen = new Set([String(answer)]), list = wrong.filter(([v]) => { const s = String(v); if (!s || seen.has(s) || /NaN|undefined|\d\.\d/.test(s) || (/^-/.test(s) && !(extra && (extra.keys || '').includes('-')))) return false; seen.add(s); return true; });
     return Object.assign({ say: { key, vars }, stim: { type: 'type', show }, respond: 'type', answer: String(answer), guess: .05, wrong: list, slips: (r) => list.map(([v, id]) => ({ id, hit: String(r) === String(v), p: .03 })), features: {} }, extra); };
   const comma = (n) => String(n).replace(/\B(?=(\d{3})+$)/g, ','); // 4527 -> 4,527 on the screen; typing goes without
+  const commas = (s) => String(s).replace(/\d{4,}/g, (v) => comma(v));
   const choose = (R, key, vars, show, right, wrong, extra) => { const options = R.shuffle([Object.assign({ error: null }, right)].concat(wrong)); return Object.assign({ say: { key, vars }, stim: { type: 'choose', show }, respond: 'tap-option', answerAs: 'face', options, answer: options.findIndex((o) => o.error === null), features: {} }, extra); };
 
   // ---- sums and tables
@@ -28,17 +29,17 @@
     const op = Array.isArray(p.op) ? R.pick(p.op) : p.op, m = p.of10 || 1, a = R.int(...p.a) * m, b = R.int(...p.b) * (op === '×' || op === '÷' ? 1 : m), empty = p.empty === 'any' ? R.pick(['result', 'first', 'second']) : p.empty || 'result';
     let x, y, n, w, steps;
     if (op === '+') { [x, y, n] = [a, b, a + b]; if (p.trades && (trades(a, b, '+') < p.trades[0] || trades(a, b, '+') > p.trades[1])) return null; w = [[noCarry(a, b), 'forgets-the-new-ten'], [wroteAll(a, b), 'writes-both-digits'], [Math.abs(a - b), 'other-sum']]; steps = [`${a} + ${b}`].concat(b > 9 ? parts(b).reduce((s, v) => { const c = s.at ? s.at : a; s.out.push(`${c} + ${v} = ${c + v}`); s.at = c + v; return s; }, { out: [] }).out : [`= ${n}`]); }
-    if (op === '-') { if (a <= b) return null; [x, y, n] = [a, b, a - b]; if (p.trades && (trades(a, b, '-') < p.trades[0] || trades(a, b, '-') > p.trades[1])) return null; w = [[smallFromBig(a, b), 'smaller-from-larger'], [trades(a, b, '-') ? n + 10 : '', 'forgets-the-broken-ten'], [a + b, 'other-sum']]; steps = [`${a} − ${b}`].concat(b > 9 ? parts(b).reduce((s, v) => { const c = s.at === undefined ? a : s.at; s.out.push(`${c} − ${v} = ${c - v}`); s.at = c - v; return s; }, { out: [] }).out : [`= ${n}`], `${n} + ${b} = ${a}`); }
+    if (op === '-') { if (a <= b) return null; [x, y, n] = [a, b, a - b]; if (p.trades && (trades(a, b, '-') < p.trades[0] || trades(a, b, '-') > p.trades[1])) return null; w = [[smallFromBig(a, b), 'smaller-from-larger'], [a % 10 < b % 10 ? n + 10 : '', 'forgets-the-broken-ten'], [a + b, 'other-sum']]; steps = [`${a} − ${b}`].concat(b > 9 ? parts(b).reduce((s, v) => { const c = s.at === undefined ? a : s.at; s.out.push(`${c} − ${v} = ${c - v}`); s.at = c - v; return s; }, { out: [] }).out : [`= ${n}`], `${n} + ${b} = ${a}`); }
     if (op === '×') { if (a === 2 && b === 2 || p.a[0] > 10 && a % 10 === 0 && !p.of10) return null; [x, y, n] = R.bool() ? [a, b, a * b] : [b, a, a * b]; w = [[a + b, 'adds-instead'], [a > 9 && a % 10 ? a - a % 10 + a % 10 * b : '', 'multiplies-one-part-only'], [a > 9 && a % 10 ? (a - a % 10) * b + a % 10 : '', 'multiplies-one-part-only'], [n + a, 'one-group-off'], [n - a, 'one-group-off'], [n + b, 'one-group-off'], [n - b, 'one-group-off']]; steps = [x <= 10 && y <= 12 ? Array(x).fill(y).join(' + ') + ` = ${n}` : `${x} × ${y} = ${n}`]; // 3 × 4 is shown as 3 groups of 4, the way the lessons read it
       if (a > 12) steps = parts(a).map((v) => (x === a ? `${v} × ${b} = ${v * b}` : `${b} × ${v} = ${v * b}`)).concat(parts(a).length > 1 ? parts(a).map((v) => v * b).join(' + ') + ` = ${n}` : []); }
     if (op === '÷') { [x, y, n] = [a * b, b, a]; if (a === b && R.next() < .8) return null; w = [[b, 'repeats-a-number'], [a * b - b, 'takes-away-instead'], [n + 1, 'one-group-off'], [n - 1, 'one-group-off']]; steps = [`${b} × ? = ${x}`, `${b} × ${n} = ${x}`]; }
     if (p.max && Math.max(x, y, n) > p.max) return null;
     const sign = op === '-' ? '−' : op, row = { x, y, n };
-    if (empty === 'result') return typed('calc', {}, text(`${x} ${sign} ${y} = ?`), n, w, { steps, why: 'why.calc', features: { op, x, y, n, empty } });
+    if (empty === 'result') return typed('calc', {}, text(commas(`${x} ${sign} ${y} = ?`)), n, w, { steps: steps.map(commas), why: 'why.calc', features: { op, x, y, n, empty } });
     const hide = empty === 'first' ? 'x' : 'y', ans = row[hide], other = hide === 'x' ? y : x, s = (v) => (v === hide ? '?' : row[v]);
     // Doing the shown sign with the two numbers in sight is the usual slip when the start or the middle is missing.
     const blind = op === '+' ? n + other : op === '-' ? Math.abs(other - n) : op === '×' ? n * other : n / other; const w2 = [[blind, 'uses-the-sign-it-sees'], [ans + 1, 'one-off'], [ans - 1, 'one-off']].filter(([v]) => Number.isInteger(v));
-    return typed('calc.missing', {}, text(`${s('x')} ${sign} ${s('y')} = ${n}`), ans, w2, { steps: [`${x} ${sign} ${y} = ${n}`], why: 'why.calc.missing', features: { op, x, y, n, empty } });
+    return typed('calc.missing', {}, text(commas(`${s('x')} ${sign} ${s('y')} = ${n}`)), ans, w2, { steps: [commas(`${x} ${sign} ${y} = ${n}`)], why: 'why.calc.missing', features: { op, x, y, n, empty } });
   });
 
   // Sharing with some left over. ask 'left' (how many are left) or 'each' (how many does each get). params: size [2, 9] (sharers), each [lo, hi], asks[]

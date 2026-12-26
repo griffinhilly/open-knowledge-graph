@@ -1,0 +1,126 @@
+{
+ "title": "What is and what ought to be",
+ "intro": "You are learning to tell sentences about what is from sentences about what ought to be.",
+ "errors": {
+  "is-taken-for-ought": {
+   "means": "A word such as “rule,” “wrong” or “must” inside a report may be leading you.",
+   "next": "Ask: could this sentence be checked by looking or counting?"
+  },
+  "ought-taken-for-is": {
+   "means": "A demand can be dressed as a plain sentence.",
+   "next": "Ask: would the sentence be false if nobody acted on it?"
+  },
+  "advice-for-duty": {
+   "means": "Both kinds of sentence use “should” or “must.”",
+   "next": "Ask: if the person dropped the goal, would the sentence still stand?"
+  },
+  "gap-overlooked": {
+   "means": "You may agree with the conclusion and so miss the jump.",
+   "next": "Cover the conclusion. Does any reason say “should,” “must,” “right” or “wrong”?"
+  },
+  "bridge-overlooked": {
+   "means": "You may think that no “should” can ever be reasoned out.",
+   "next": "Look for a reason that holds for all such cases."
+  },
+  "wish-for-fact": {
+   "means": "You may see only that something is wrong with the argument.",
+   "next": "Look at the conclusion. Does it say what is, or what should be?"
+  }
+ },
+ "tasks": {
+  "report-advice-or-demand": {
+   "title": "Report, advice or demand?",
+   "about": "This checks whether you can tell a report, advice and a moral standard apart."
+  },
+  "is-there-a-bridge": {
+   "title": "Is there a bridge?",
+   "about": "This checks whether you can find a jump between what is and what should be."
+  },
+  "build-the-bridge": {
+   "title": "Build the bridge",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A fact: “{f}”\nSomebody concludes: “{c}”",
+   "say": "What is missing between the two? Write a sentence with “should,” “may” or “right” that links them. Make it general, so that it holds for like cases too. One way:\n{b}\nTest your bridge. Find a case where it leads to something that you would not accept, and mend it.\nThen write another bridge that leads from the same fact to a different conclusion.",
+   "watch": [
+    {
+     "see": "If your bridge is only the conclusion again:",
+     "means": "Then it does not carry anything.",
+     "next": "Begin with “whenever,” “whoever” or “everybody.”"
+    },
+    {
+     "see": "If your bridge is another fact:",
+     "means": "The gap is still there.",
+     "next": "Ask: and why should that matter?"
+    },
+    {
+     "see": "If you accept the bridge but not the conclusion:",
+     "means": "Then a fact may be wrong, or the bridge is too wide.",
+     "next": "Check the fact, or add an “unless.”"
+    },
+    {
+     "see": "If you can build two bridges to two sides:",
+     "means": "That is how thoughtful people come to disagree.",
+     "next": "Say what each bridge holds dear."
+    }
+   ],
+   "values": {
+    "we should not destroy what others will need; or: animals count for their own sake; and a fact is missing too: spraying harms the bees": "We should not destroy what others will need. Or: animals count for their own sake. And a fact is missing too: spraying harms the bees.",
+    "everybody in a school should be able to find the way": "Everybody in a school should be able to find the way.",
+    "whoever has more should carry more; or: guests should be treated well": "Whoever has more should carry more. Or: guests should be treated well.",
+    "after a long time a work should belong to all; and what the law says is a question of fact": "After a long time a work should belong to all. And what the law says is a question of fact."
+   }
+  },
+  "must-may-or-need-not": {
+   "title": "Must, must not, may",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The place: {p}",
+   "say": "Write three lists, “must,” “must not” and “may,” with at least two in each. Some ideas:\n{x}\nFor each “must,” ask where it comes from: a law, a custom, somebody’s need or a promise?\nCross out what is only usual. What is left?\nFind one act that is good but not a “must,” such as doing more than your share.\nWith a partner, compare. Where you differ, ask whether it is about what is usual or what is right.",
+   "watch": [
+    {
+     "see": "If your “may” list stays empty:",
+     "means": "Then every step would be a duty or a wrong.",
+     "next": "Think of what is nobody’s business."
+    },
+    {
+     "see": "If a “must” turns out to be only a custom:",
+     "means": "Customs matter too, but not in the same way.",
+     "next": "Ask: would it be wrong in a place with other customs?"
+    },
+    {
+     "see": "If your partner puts the same act in another list:",
+     "means": "People really differ here.",
+     "next": "Let each of you say what would go wrong, and for whom."
+    },
+    {
+     "see": "If something is good but nobody can demand it:",
+     "means": "You have found what thinkers call going beyond duty.",
+     "next": "Find a second one."
+    }
+   ],
+   "values": {
+    "must: bring the book back; must not: tear out a page; may: read all day without borrowing anything": "Must: Bring the book back.\nMust not: Tear out a page.\nMay: Read all day without borrowing anything.",
+    "must: keep the surprise if you promised to; must not: read the cards of others; may: go home early": "Must: Keep the surprise if you promised to.\nMust not: Read the cards of others.\nMay: Go home early.",
+    "must: let people off first; must not: take two seats when others stand; may: keep silent all the way": "Must: Let people off first.\nMust not: Take two seats when others stand.\nMay: Keep silent all the way.",
+    "must: clean what you used; must not: eat what is marked with a name; may: cook something that nobody else likes": "Must: Clean what you used.\nMust not: Eat what is marked with a name.\nMay: Cook something that nobody else likes."
+   }
+  }
+ },
+ "lines": {
+  "kind": "What does this sentence do? Tap one. Then tap the check mark.",
+  "kind.i": "It can be checked by looking, counting or asking. It does not say whether this is good.",
+  "kind.w1": "It reports what the law is. It does not say whether that is a good law.",
+  "kind.w2": "It reports what people think. It does not say that zoos are wrong.",
+  "kind.a": "It holds only for somebody who has this goal. Without the goal, it falls away.",
+  "kind.w3": "It is about honesty, but only as a way to a goal. Without the goal, it falls away.",
+  "kind.w4": "It praises giving only for what it brings him. Without that goal, it falls away.",
+  "kind.o": "It sets a standard. It does not ask what you want.",
+  "kind.w5": "It sets a standard, since “allowed” says that nobody would do wrong.",
+  "kind.w6": "It sets a standard, since it says what nobody may demand of you.",
+  "gap": "How does this argument get to its conclusion? Tap one. Then tap the check mark.",
+  "gap.j": "All the reasons are facts, and the conclusion says what is right or allowed. A linking sentence is missing.",
+  "gap.b": "One reason sets a standard and another gives a fact. Together they lead to the conclusion.",
+  "gap.w1": "The bridge is there, but it is a poor one. The fault lies in the first sentence, not in a gap.",
+  "gap.w2": "There is no gap, since one reason sets a standard. You may still doubt that first sentence.",
+  "gap.w": "The reason says what would be right. That does not show that it happens."
+ }
+}

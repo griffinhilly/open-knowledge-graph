@@ -1,0 +1,133 @@
+{
+ "title": "Fragments and run-ons",
+ "intro": "You are learning to tell a whole sentence from a fragment, a piece of one. You will also split run-ons, two sentences that run together.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "takes-a-piece-for-whole": {
+   "means": "You called a piece whole. You may hear the sentence next to it along with it.",
+   "next": "Read only the capitals aloud to somebody who does not know the text, or read them alone."
+  },
+  "joins-the-wrong-neighbor": {
+   "means": "You tied the piece to the wrong neighbor. You may be going by the order, not the sense.",
+   "next": "Read it with each neighbor in turn. Which one makes sense?"
+  },
+  "overlooks-the-seam": {
+   "means": "You did not see two sentences in one. You may have read on without a stop.",
+   "next": "Look for a second subject with its own verb."
+  },
+  "breaks-a-whole-one": {
+   "means": "This sentence is whole. You may think that short means unfinished.",
+   "next": "Ask: who or what? Does or is what? Does it wait for more?"
+  },
+  "takes-ing-for-a-verb": {
+   "means": "You may be taking “running” or “broken” for a full verb.",
+   "next": "Put “yesterday” in: “The children running yesterday …” It still waits."
+  },
+  "mixes-what-is-missing": {
+   "means": "You saw that it is a fragment, but named another missing part.",
+   "next": "Ask in order: who? Does what? Does a word at the head make it wait?"
+  }
+ },
+ "tasks": {
+  "where-does-it-belong": {
+   "title": "Where does it belong?",
+   "about": "This checks that you can find where a fragment in a text belongs."
+  },
+  "what-is-missing": {
+   "title": "What is missing?",
+   "about": "This checks that you can say what a fragment lacks."
+  },
+  "on-purpose-or-by-accident": {
+   "title": "On purpose or by accident",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Read this aloud:\n“{p}”",
+   "say": "Ring each fragment. What does the text gain by them: speed, a slow step, weight? What does it lose? Write it as a report with whole sentences only, such as:\n“{r}”\nThen go the other way. Take a dull three-line report of yours, real or made up, and rewrite it with fragments. Read both again, or to a partner. Where would you expect each one? Write down how a reader can tell a fragment is there on purpose.",
+   "watch": [
+    {
+     "see": "If every line became a fragment.",
+     "means": "Nothing stands out any more.",
+     "next": "Leave one whole sentence between two of them."
+    },
+    {
+     "see": "If you wrote that a fragment is always wrong.",
+     "means": "Reports ask for whole sentences, but stories, ads and talk do not.",
+     "next": "Ask what the first text would lose."
+    },
+    {
+     "see": "If your report has a new fact.",
+     "means": "It slipped in while you mended.",
+     "next": "Tick off the facts."
+    },
+    {
+     "see": "If your teacher might not see that it was on purpose.",
+     "means": "You have a fair worry, since this is often true.",
+     "next": "Keep fragments for stories, or ask first."
+    }
+   ]
+  },
+  "plant-five-slips": {
+   "title": "Plant five slips",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write about 120 words on {t}, or on something of your own.",
+   "say": "First use whole sentences only. Then plant five slips: two or three fragments and two or three run-ons, of different kinds. For example:\n{e}\nMake an answer sheet with each slip, its kind and how to mend it. Let a partner hunt, or put it away for a day and hunt yourself. The hunter reads from the last sentence to the first. Did anyone find a slip you did not plant?",
+   "watch": [
+    {
+     "see": "If the hunter marks a sentence that is right.",
+     "means": "They may be going by length or first word.",
+     "next": "As the writer, show that it is whole."
+    },
+    {
+     "see": "If a planted slip can be mended two ways.",
+     "means": "Both ways count.",
+     "next": "Add the second way to the answer sheet."
+    },
+    {
+     "see": "If all your slips are one kind.",
+     "means": "You made the easiest kind.",
+     "next": "Plant one with a missing verb: “The goat in the kitchen.”"
+    },
+    {
+     "see": "When the hunter finds a slip that nobody planted.",
+     "means": "This is the best find of all.",
+     "next": "Mend it and look for its twin."
+    }
+   ],
+   "values": {
+    "We went to the lake. Because it was hot. (fragment, belongs before) My hat was new it was also too big. (run-on: cut after new)": "“We went to the lake. Because it was hot.”\n(a fragment that belongs before)\n“My hat was new it was also too big.”\n(a run-on: cut after “new”)",
+    "The singer waved. Standing on a broken chair. (fragment, belongs before) The band was late, the crowd sang alone. (comma splice)": "“The singer waved. Standing on a broken chair.”\n(a fragment that belongs before)\n“The band was late, the crowd sang alone.”\n(a comma splice)",
+    "After eating all the bread. (fragment, belongs after) It looked at us. We ran it stayed. (run-on: cut after ran)": "“After eating all the bread.”\n(a fragment that belongs after)\n“It looked at us. We ran it stayed.”\n(a run-on: cut after “ran”)"
+   }
+  }
+ },
+ "lines": {
+  "home": "Look at the part in capitals. What does it need, for a school report? Tap one. Then tap the check mark.",
+  "home.k": "It has its own subject and full verb, and nothing makes it wait.",
+  "home.b": "It cannot stand alone, and its sense belongs to what was just said.",
+  "home.a": "It cannot stand alone, and its sense belongs to what comes next.",
+  "home.r": "Two subjects each have their own full verb, with too little between them.",
+  "home.w1": "It is short, but “she” is the subject and “smiled” is a full verb.",
+  "home.w2": "It is short, but it has a subject and a full verb.",
+  "home.w3": "Two words are enough here: “nobody,” “moved.”",
+  "home.w4": "It begins with “because,” but the main clause follows: “he plays outside.”",
+  "home.w5": "This is one sentence with a part put in.",
+  "home.w6": "“All of us” is the subject, and “walked” is a full verb.",
+  "home.w7": "“The owl” is the subject and comes after the verb.",
+  "home.w8": "It is short but whole: “his sister” is the subject, and “is not” is the verb.",
+  "home.w9": "A question is whole too.",
+  "home.w10": "It is an order. The subject is the listener and is not said.",
+  "home.w11": "It is long, with one subject, “the day,” and one verb, “is.”",
+  "home.w12": "This is one sentence about “the letter,” which “was gone.”",
+  "home.w13": "A comma alone does not join two whole sentences.",
+  "home.w14": "A comma alone does not join two whole sentences.",
+  "home.w15": "A comma alone does not join two whole sentences.",
+  "home.w16": "A comma alone does not join two whole sentences.",
+  "lack": "Read it alone, as a sentence in a school report. What is missing? Tap one. Then tap the check mark.",
+  "lack.s": "There is a full verb, but nobody is named who does it.",
+  "lack.v": "Somebody or something is named, but no full verb tells what it does or is.",
+  "lack.m": "Subject and verb are there, but the first word makes it wait.",
+  "lack.k": "Subject and full verb are there, and nothing makes it wait."
+ }
+}

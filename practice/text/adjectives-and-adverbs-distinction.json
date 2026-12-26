@@ -1,0 +1,227 @@
+{
+ "title": "Adjective or adverb",
+ "intro": "You are learning to choose between adjectives, such as “angry,” and adverbs, such as “angrily.” Ask what the word tells about.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "ly-after-a-link": {
+   "means": "You used the “-ly” form after a linking verb. You may have learned that verbs take adverbs.",
+   "next": "Put “is” in its place, as in “The soup is wonderful.”"
+  },
+  "plain-form-after-an-action": {
+   "means": "You used the short form for how somebody does something. That is normal in some ways of speaking.",
+   "next": "Ask how the person does it. School writing mostly asks for the adverb."
+  },
+  "both-turned-round": {
+   "means": "You turned both forms round. You may be guessing or going by the sound.",
+   "next": "Do one half at a time."
+  },
+  "trusts-the-reason": {
+   "means": "You accepted a right answer with a false reason. You may have checked the answer only.",
+   "next": "Try the same reason on “friendly dog” and on “run fast.”"
+  },
+  "goes-by-the-ending": {
+   "means": "You went by the ending “-ly.” It is right very often, but not always.",
+   "next": "Ask: what does the word tell about?"
+  },
+  "doubts-a-right-answer": {
+   "means": "You said no to a right answer. The word may lack the ending “-ly.”",
+   "next": "Ask: what does the word tell about?"
+  }
+ },
+ "tasks": {
+  "two-gaps-two-forms": {
+   "title": "Two gaps",
+   "about": "This checks that you can choose adjective or adverb twice in one sentence."
+  },
+  "is-the-reason-good": {
+   "title": "Is the reason good?",
+   "about": "This checks that you look at the reason, not only at the word."
+  },
+  "looked-angry-looked-angrily": {
+   "title": "“Looked angry” or “looked angrily”",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two sentences:\n1. “{a}”\n2. “{b}”",
+   "say": "Say what the difference is, then act both or draw both. Check against this:\n{d}\nNext, write a scene of four to six lines. Use both words, so that each is needed. Swap them and read what the scene says now. Then cover the two words and check which one fits each gap. A partner can try this too.",
+   "watch": [
+    {
+     "see": "If both sentences seem the same to you.",
+     "means": "The difference of one ending has not shown itself yet.",
+     "next": "Ask: is it about the person, or about something they do?"
+    },
+    {
+     "see": "If your scene still works with the words swapped.",
+     "means": "The scene does not need them yet.",
+     "next": "Add what the person does."
+    },
+    {
+     "see": "When people say it with the short form.",
+     "means": "“He looked at me real angry” is normal in some ways of speaking.",
+     "next": "Ask which form a school report would have."
+    },
+    {
+     "see": "If you read “hardly” as “with much effort.”",
+     "means": "“Hard” and “hardly” have grown apart in meaning.",
+     "next": "Say: “I hardly slept.”"
+    }
+   ]
+  },
+  "rule-on-trial": {
+   "title": "Rule on trial",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The rule on trial:\n“{c}”",
+   "say": "Write three lines that defend the rule and three that attack it. A partner can take one side. The attack brings sentences, for example:\n{b}\nThe defense says what is useful in the rule. The verdict:\n{r}\nLook up one of the words in a dictionary and see which kinds of word it names. Then write the rule again in one sentence you would sign.",
+   "watch": [
+    {
+     "see": "If the defense gives up at once.",
+     "means": "Most false rules hold a piece of truth.",
+     "next": "Ask how often the rule helps."
+    },
+    {
+     "see": "If you wrote that a dictionary allows everything.",
+     "means": "A dictionary reports what people write and says where that is informal.",
+     "next": "Look for a mark such as “informal.”"
+    },
+    {
+     "see": "If you brought only one example against the rule.",
+     "means": "You beat “always,” since one example is enough.",
+     "next": "Ask how strong the rule is without “always.”"
+    },
+    {
+     "see": "If you called the way people talk at home wrong.",
+     "means": "Other kinds of English have their own rules here.",
+     "next": "Ask which readers expect which form."
+    }
+   ],
+   "values": {
+    "a friendly dog, a lonely island": "“a friendly dog”\n“a lonely island”",
+    "The soup tastes good": "“The soup tastes good.”",
+    "road signs, songs and dictionaries have it": "“Drive slow” is on road signs, in songs and in dictionaries.",
+    "I feel good is what many people say when they are happy": "“I feel good” is what many people say when they are happy.",
+    "many are; ask what the word tells about": "Many are. Ask what the word tells about.",
+    "after a verb that links, the word tells about the subject": "After a linking verb, the word tells about the subject.",
+    "slow has long been used as an adverb, and dictionaries list it; many school books still prefer slowly": "“Slow” has long been used as an adverb, and dictionaries list it.\nMany school books still prefer “slowly.”",
+    "both are right; well often speaks of health": "Both are right. “Well” often speaks of health.",
+    "Words with -ly are adverbs.": "Words with “-ly” are adverbs.",
+    "Drive slow is no English.": "“Drive slow” is no English.",
+    "You must say I feel well, never I feel good.": "You must say “I feel well,” never “I feel good.”"
+   }
+  }
+ },
+ "lines": {
+  "two.i1": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i1.why": "“Smelled” tells what the soup is like. “Stirred” is something Dad does, so it needs a word for how.",
+  "two.i2": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i2.why": "“Was” links to what the crowd is like. “Moved” needs a word for how.",
+  "two.i3": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i3.why": "“Seemed” links to what Ana is like. “Answered” needs a word for how.",
+  "two.i4": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i4.why": "“Looked” tells what the bread is like. “Sold” needs a word for how.",
+  "two.i5": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i5.why": "“Grew” means “became” here. “Spoke” needs a word for how.",
+  "two.i6": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i6.why": "“Feels” tells what the cloth is like. “Woven” needs a word for how.",
+  "two.i7": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i7.why": "“Sounded” tells what the guide is like. “Pointed” needs a word for how.",
+  "two.i8": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i8.why": "“Tasted” tells what the plums are like. “Chewed” needs a word for how.",
+  "two.i9": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i9.why": "“Turned” means “became” here. “Ran home” needs a word for when.",
+  "two.i10": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i10.why": "“Was” links to what Kofi is like. “Counted” needs a word for how.",
+  "two.i11": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i11.why": "Here she does the looking, so the word tells how. “Was” links to what the lock is like.",
+  "two.i12": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i12.why": "“Spoke” needs a word for how. “Was” links to what the case is like.",
+  "two.i13": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i13.why": "Here he does the tasting, so the word tells how. “Seemed” links to the sauce.",
+  "two.i14": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i14.why": "“Rang” needs a word for how. “Became” links to what the hall is like.",
+  "two.i15": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i15.why": "Here the feeling is done with hands, so the word tells how. “Was” links to the wall.",
+  "two.i16": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i16.why": "“Sniffed” needs a word for how. After “smelled,” the word describes the shoe.",
+  "two.i17": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i17.why": "“Plays” needs a word for how. “Sounds” tells what the drum is like.",
+  "two.i18": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i18.why": "“Smiled” needs a word for how. “I felt” tells what I was like.",
+  "two.i19": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i19.why": "Here Leo does the turning, so the word tells how. “Was” links to the ending.",
+  "two.i20": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i20.why": "“Argued” needs a word for how. “Was” links to what everybody was like.",
+  "two.i21": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i21.why": "Both verbs link to what a thing is like.",
+  "two.i22": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i22.why": "“Is” and “sounds” both link to what the song is like.",
+  "two.i23": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i23.why": "Both verbs tell what the milk is like.",
+  "two.i24": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i24.why": "“Felt” and “seemed” both link to what the players are like.",
+  "two.i25": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i25.why": "“Became” and “grew” both mean a change in what something is like.",
+  "two.i26": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i26.why": "“Is” and “feels” both link to what the wall is like.",
+  "two.i27": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i27.why": "“Sounded” and “stayed” both link to what something is like.",
+  "two.i28": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i28.why": "“Was” and “tasted” both link to what a thing is like.",
+  "two.i29": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i29.why": "“Seemed” and “was” both link to what the king is like.",
+  "two.i30": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i30.why": "Both verbs tell what the dough is like.",
+  "two.i31": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i31.why": "She does the packing and the locking, so both words tell how.",
+  "two.i32": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i32.why": "The owl does both actions, so both words tell how.",
+  "two.i33": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i33.why": "Here he does the looking and the paying, so both words tell how.",
+  "two.i34": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i34.why": "“Sang” and “clapped” are actions, so both need a word for how.",
+  "two.i35": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i35.why": "These are two things to do, so both words tell how.",
+  "two.i36": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i36.why": "The cook does the tasting and the nodding, so both words tell how.",
+  "two.i37": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i37.why": "Here the guard feels with his hands. “Felt” and “sighed” both need a word for how.",
+  "two.i38": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i38.why": "Both “broke” and “melted” need a word for how.",
+  "two.i39": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i39.why": "Here Zara does the growing and selling, so both words tell how.",
+  "two.i40": "Which pair fits the gaps, in school English? Tap one. Then tap the check mark.",
+  "two.i40.why": "“Dug” and “whispered” both need a word for how.",
+  "reason": "Somebody explains the word in capitals. What do you say? Tap one. Then tap the check mark.",
+  "reason.a": "The reason says which word the capital word tells about, and that decides it.",
+  "reason.r": "The answer is right, but the same reason would fail with another word.",
+  "reason.w": "Ask what the word tells about: a person or thing, or something else.",
+  "reason.w1": "The answer is right because it tells how she sings. “Friendly” ends in “-ly” and is an adjective.",
+  "reason.w2": "The answer is right because it tells about the dog. “Fast” has no “-ly” and can be an adverb.",
+  "reason.w3": "The answer is right because it tells about the lake. “Very” can stand before another word and is an adverb.",
+  "reason.w4": "The answer is right because it tells how he spoke. In “He is quiet,” an adjective stands last.",
+  "reason.w5": "The answer is right because it tells about the bread. “Well” is short and can be an adverb.",
+  "reason.w6": "The answer is right because it tells how it came. In “Cold rain fell,” an adjective stands first.",
+  "reason.w7": "The answer is right because it tells when they came. The length of a word decides nothing.",
+  "reason.w8": "The answer is right because it tells about the boy. “Happily” names a feeling too.",
+  "reason.w9": "The answer is right because it tells how we walked. “A slow walk” has an adjective.",
+  "reason.w10": "The answer is right because it tells about the street. “A quiet thought” cannot be seen, and “quiet” is still an adjective.",
+  "reason.w11": "The answer is right because it tells how often she calls. The place of the word decides nothing.",
+  "reason.w12": "The answer is right because it tells about the cloth. In “He touched it softly,” the adverb is about touching.",
+  "reason.w13": "The answer is right because it tells how he ran. The word before it decides nothing.",
+  "reason.w14": "The answer is right because it tells about the clock, and “is” links. The length of the verb decides nothing.",
+  "reason.w15": "It tells about the dog, so it is an adjective.",
+  "reason.w16": "It tells how she runs, so it is an adverb.",
+  "reason.w17": "It tells about the soup, so it is an adjective. “Tastes” links here.",
+  "reason.w18": "It tells about the street, so it is an adjective.",
+  "reason.w19": "It tells how he works, so it is an adverb here.",
+  "reason.w20": "It tells how old the map is, so it is an adverb.",
+  "reason.w21": "It tells when the bus came, so it is an adverb.",
+  "reason.w22": "It tells about the leaves, so it is an adjective. “Turned” links here.",
+  "reason.w23": "It tells about the hat, so it is an adjective.",
+  "reason.w24": "It tells how she sings, so it is an adverb.",
+  "reason.w25": "It tells when we get up, so it is an adverb.",
+  "reason.w26": "It tells about the music, so it is an adjective. “Sounds” links here.",
+  "reason.w27": "It tells where or how far he jumped, so it is an adverb.",
+  "reason.w28": "It tells about the joke, so it is an adjective."
+ }
+}

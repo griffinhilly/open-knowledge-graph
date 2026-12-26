@@ -1,0 +1,120 @@
+{
+ "title": "Many values, no single scale",
+ "intro": "You are learning about moral pluralism, the view that several values count for everybody. There may be no common unit for them.",
+ "errors": {
+  "many-taken-for-anything-goes": {
+   "means": "Both of these views deny one single measure.",
+   "next": "Ask: do the values count for everybody, or only for those who hold them?"
+  },
+  "one-behind-the-many": {
+   "means": "You may be counting the values that are named.",
+   "next": "Ask why each of them matters, in the speaker’s own words."
+  },
+  "many-taken-for-one": {
+   "means": "You may be taking the value that wins this time for one that always wins.",
+   "next": "Ask: does it always win, or only here?"
+  },
+  "no-scale-means-no-choice": {
+   "means": "You may think that without a common unit nothing can be compared.",
+   "next": "Look whether the text still judges which matters more here, and gives a reason."
+  },
+  "choice-means-scale": {
+   "means": "You may think that comparing always means measuring.",
+   "next": "Ask: in which unit was it measured?"
+  },
+  "scale-overlooked": {
+   "means": "You may be going by the difference between the two things.",
+   "next": "Look for a number or a unit that fits both."
+  }
+ },
+ "tasks": {
+  "one-many-or-only-for-us": {
+   "title": "One, many or ours?",
+   "about": "This checks whether you can tell many values, one value and group values apart."
+  },
+  "is-there-one-scale": {
+   "title": "Is there one scale?",
+   "about": "This checks whether you can tell how two things are being compared."
+  },
+  "what-was-lost": {
+   "title": "What was lost?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody has decided. Suppose it was the right decision: {a}",
+   "say": "Name the value that won and the one that had to give way. Was something real lost, though the decision was right?\nSome thoughts:\n{x}\nWhat does the person still owe?\nNow answer as somebody who says that if it was right, nothing was lost. Give the best reason for that.\nLast, change one detail so that the other value should win.",
+   "watch": [
+    {
+     "see": "If you say that the losing value did not count:",
+     "means": "Some thinkers would agree, and others say that the regret shows that it does.",
+     "next": "Ask: would you say sorry to anybody here?"
+    },
+    {
+     "see": "If you say that nothing is owed:",
+     "means": "That may be so.",
+     "next": "Look at who is worse off now, and ask whether an explanation is due."
+    },
+    {
+     "see": "If no detail turns the choice round:",
+     "means": "Then one value may be on top for you in such cases.",
+     "next": "Try a far bigger loss on the other side."
+    },
+    {
+     "see": "If two people end with different winners:",
+     "means": "Without one scale, that can happen among fair people.",
+     "next": "Compare the reasons, not only the results."
+    }
+   ],
+   "values": {
+    "chosen: fairness to all; given up: a friend's trust; owed: a talk with the friend, before or after": "Chosen: Fairness to all.\nGiven up: A friend's trust.\nOwed: A talk with the friend, before or after.",
+    "chosen: health; given up: a place that people loved; owed: pictures, a sign, a part of the wall kept": "Chosen: Health.\nGiven up: A place that people loved.\nOwed: Pictures, a sign, a part of the wall kept.",
+    "chosen: care; given up: a dream and his word to the team; owed: an explanation to the team": "Chosen: Care.\nGiven up: A dream and his word to the team.\nOwed: An explanation to the team.",
+    "chosen: justice; given up: many visitors can no longer see it; owed: perhaps a copy, if the makers agree": "Chosen: Justice.\nGiven up: Many visitors can no longer see it.\nOwed: Perhaps a copy, if the makers agree."
+   }
+  },
+  "three-voices-one-case": {
+   "title": "Three voices, one case",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A case: {c}",
+   "say": "Speak as three people. One believes that one value lies behind all, one that there are several, one that right holds only for a group.\nSome help:\n{x}\nWhich question does each ask first?\nGive each a real difficulty. One value: does it leave something out? Several: how do you choose without a scale? Only for a group: can a group ever be wrong or get better?\nYou need not tell which voice is yours.",
+   "watch": [
+    {
+     "see": "If the second and third voices sound alike:",
+     "means": "This is the usual mix-up.",
+     "next": "Let the second say “these count for everybody” and the third “only for us.”"
+    },
+    {
+     "see": "If the voice of one value sounds cold:",
+     "means": "Its holders have a strong point, since one measure makes choices clear and fair.",
+     "next": "Let that voice say so."
+    },
+    {
+     "see": "If the second voice never decides:",
+     "means": "It does decide, by judging the case.",
+     "next": "Add “here this weighs more, because ...”."
+    },
+    {
+     "see": "If the third voice says that you may do anything:",
+     "means": "That view still holds you to the rules of your group.",
+     "next": "Ask what it would say to somebody who breaks them."
+    }
+   ],
+   "values": {
+    "one value: what makes the most people happy over the years? several: sharing and fair pay both count, and one of them will lose a little; only for us: here free feasts are the custom, elsewhere not": "One value: “What makes the most people happy over the years?”\nSeveral values: “Sharing and fair pay both count, and one of them will lose a little.”\nOnly for us: “Here free feasts are the custom, elsewhere not.”",
+    "one value: which way leaves less harm? several: loyalty and justice both count, and I must see what weighs more here; only for us: in our circle secrets are holy, in others not": "One value: “Which way leaves less harm?”\nSeveral values: “Loyalty and justice both count, and I must see what weighs more here.”\nOnly for us: “In our circle secrets are holy, in others not.”",
+    "one value: which one lets people live better? several: roots and open doors both count; only for us: it is right for this village if this village thinks so": "One value: “Which one lets people live better?”\nSeveral values: “Roots and open doors both count.”\nOnly for us: “It is right for this village if this village thinks so.”"
+   }
+  }
+ },
+ "lines": {
+  "view": "What does this speaker hold about values? Tap one. Then tap the check mark.",
+  "view.m": "The speaker holds that the values are real for all and do not come down to one. That is pluralism.",
+  "view.o": "The speaker holds that the other things matter only for the sake of one. That is monism.",
+  "view.r": "The speaker holds that right and wrong count only for those who share the view. That is relativism.",
+  "scale": "How are the two things compared in this text? Tap one. Then tap the check mark.",
+  "scale.u": "Both are given in the same unit, so one can count or subtract.",
+  "scale.j": "No common measure is named. Still, the speaker judges which matters more here, and says why.",
+  "scale.n": "The speaker says that the two cannot be compared, not even as a tie. One can still pick."
+ },
+ "words": {
+  "Outside of a group and its customs the word wrong has no meaning.": "Outside of a group and its customs the word “wrong” has no meaning."
+ }
+}

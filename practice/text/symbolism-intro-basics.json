@@ -1,0 +1,212 @@
+{
+ "title": "Symbols in stories",
+ "intro": "You are learning about symbols: real things in a story that also stand for something more. You argue for a reading with places from the text.",
+ "errors": {
+  "once-is-enough": {
+   "means": "You may know the thing as a famous symbol, although this story names it once.",
+   "next": "Ask how often it comes, and what is done with it."
+  },
+  "often-is-enough": {
+   "means": "Coming back is a sign, but it is only the first one.",
+   "next": "Is the thing the same each time? Does the person treat it the same way?"
+  },
+  "misses-the-change": {
+   "means": "You may have looked at the thing alone.",
+   "next": "Write two columns: how the thing is, and how the person is."
+  },
+  "backs-only-the-thing": {
+   "means": "A place with the thing in it may have seemed enough.",
+   "next": "Ask whether this place would also fit the opposite reading."
+  },
+  "speaks-against": {
+   "means": "You may have heard only the feeling in this place.",
+   "next": "Read the reading and the place one after the other. Do they agree?"
+  }
+ },
+ "tasks": {
+  "which-place-backs-it": {
+   "title": "Which place backs it?",
+   "about": "This checks that you can choose the place in a story that supports a reading."
+  },
+  "what-does-the-story-do-with-it": {
+   "title": "What does the story do?",
+   "about": "This checks that you can see whether a thing changes with a person, repeats or appears once."
+  },
+  "two-readings-one-thing": {
+   "title": "Two readings, one thing",
+   "materials": "paper with a line down the middle",
+   "setup": "Read this twice:\n{s}",
+   "say": "On the left, write:\n{a}\nOn the right, write:\n{b}\nUnder each, copy the words of the text that support it. Then note one place that does not fit so well.\nWhich side do you find stronger here, and why? A third reading is allowed if you can point at a place.\nWith a partner, argue one side each for a minute, then swap.\nAlone, write two sentences for the side that you like less.",
+   "watch": [
+    {
+     "see": "If you say “It can mean anything”:",
+     "means": "A reading needs a place in the text.",
+     "next": "Test a silly one, “It stands for the price of fish”, and find no place for it."
+    },
+    {
+     "see": "If you take over a fixed meaning, such as “white means innocence”:",
+     "means": "That holds in some places and times, but not in every story.",
+     "next": "Ask what this story does with the thing."
+    },
+    {
+     "see": "If you want to know which reading is right:",
+     "means": "Here both can be argued.",
+     "next": "Ask instead which one explains more places."
+    },
+    {
+     "see": "If your partner’s reading uses a place that you missed:",
+     "means": "That is what the talk is for.",
+     "next": "Write the place down and see what it does to the other side."
+    }
+   ],
+   "values": {
+    "Each autumn Marta paints her front door in another color. The year her sister moves in across the street, she leaves it as it is.": "“Each autumn Marta paints her front door in another color. The year her sister moves in across the street, she leaves it as it is.”",
+    "the door stands for her loneliness: she paints to be noticed": "“The door stands for her loneliness: she paints to be noticed.”",
+    "the door stands for her freedom: now somebody is watching, and she stops": "“The door stands for her freedom: now somebody is watching, and she stops.”",
+    "A boy carries a jar of water from the old village to the new one. On the way he gives some to a tired dog. He arrives with half, and pours it on the first tree they plant.": "“A boy carries a jar of water from the old village to the new one. On the way he gives some to a tired dog. He arrives with half, and pours it on the first tree they plant.”",
+    "the water stands for what they lost": "“The water stands for what they lost.”",
+    "the water stands for what they can still give": "“The water stands for what they can still give.”",
+    "The lighthouse has not been needed for years. Old Pedro lights it every evening. When he is ill, the whole village takes turns.": "“The lighthouse has not been needed for years. Old Pedro lights it every evening. When he is ill, the whole village takes turns.”",
+    "the light stands for the past, which nobody wants to let go": "“The light stands for the past, which nobody wants to let go.”",
+    "the light stands for the way they look after one another": "“The light stands for the way they look after one another.”",
+    "She was given a white stone when she won, and a black one when she lost. In the end she put both into the same pocket.": "“She was given a white stone when she won, and a black one when she lost. In the end she put both into the same pocket.”",
+    "the stones stand for judgments that others make about her": "“The stones stand for judgments that others make about her.”",
+    "the stones stand for a life in which both have a place": "“The stones stand for a life in which both have a place.”"
+   }
+  },
+  "same-thing-other-story": {
+   "title": "Same thing, other story",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The thing: {t}",
+   "say": "Write a story of six sentences in which the thing could stand for this:\n“{a}”\nThose words must not appear in the story.\nThe thing comes three times, and one time it is changed.\nNow change as little as possible, so that it could stand for this:\n“{b}”\nWhich sentences did you change? That is where the meaning is made.\nDo you know this thing with a fixed meaning, from a flag, a custom or a road sign? Does your story follow it or go against it?",
+   "watch": [
+    {
+     "see": "If the forbidden word slips in after all:",
+     "means": "The thing then has nothing left to do.",
+     "next": "Strike the word and see whether the text still says so."
+    },
+    {
+     "see": "If you changed only the last sentence:",
+     "means": "The end has much weight.",
+     "next": "Try whether a change in the middle would do it too."
+    },
+    {
+     "see": "If the thing appears only once:",
+     "means": "A reader will hardly stop there.",
+     "next": "Let somebody look for it, lose it or lend it."
+    },
+    {
+     "see": "If another reader finds a third meaning:",
+     "means": "That can happen, and it may be good.",
+     "next": "Ask which place suggested it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "back.i1": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i1.why": "The lamp burns exactly as long as she waits.",
+  "back.i2": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i2.why": "Fence and quarrel begin on the same day.",
+  "back.i3": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i3.why": "The songs come from there, and they come with the violin.",
+  "back.i4": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i4.why": "Too big a coat and too big a place come together.",
+  "back.i5": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i5.why": "She hesitates there each time something new is about to start.",
+  "back.i6": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i6.why": "The clock is kept still from that day on.",
+  "back.i7": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i7.why": "Truth first, then the key.",
+  "back.i8": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i8.why": "He lets the kite go on the day on which he goes himself.",
+  "back.i9": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i9.why": "When the visits stop, the garden suffers.",
+  "back.i10": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i10.why": "After a lie he does not want to see himself.",
+  "back.i11": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i11.why": "Shoes and brave act come together.",
+  "back.i12": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i12.why": "What happens to one happens to the other.",
+  "back.i13": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i13.why": "Bridge and marriage join the two sides.",
+  "back.i14": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i14.why": "The bird leaves when she leaves.",
+  "back.i15": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i15.why": "The first slice goes to the one who needs it.",
+  "back.i16": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i16.why": "The hole and the silence are at the same place.",
+  "back.i17": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i17.why": "Snow covers the ground as time covers the names.",
+  "back.i18": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i18.why": "The place is kept free, as if he might come back.",
+  "back.i19": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i19.why": "Each loss on the board goes with a loss of land.",
+  "back.i20": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i20.why": "The tree carries the names.",
+  "back.i21": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i21.why": "The ring troubles her just when the promise is spoken of.",
+  "back.i22": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i22.why": "Plank and apology go together.",
+  "back.i23": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i23.why": "The light means that the door will open.",
+  "back.i24": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i24.why": "What he says of the cup fits him too.",
+  "back.i25": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i25.why": "When the guilt has been told, the stone can go.",
+  "back.i26": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i26.why": "It takes her back each time.",
+  "back.i27": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i27.why": "The more fear there is, the higher the wall gets.",
+  "back.i28": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i28.why": "When she first feels at home, the suitcase is unpacked.",
+  "back.i29": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i29.why": "The text itself puts flowers and crowd side by side.",
+  "back.i30": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i30.why": "The length shows the days.",
+  "back.i31": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i31.why": "Someone wipes the questions off, so none can stay.",
+  "back.i32": "The reader needs a place from the story; which one supports this reading best? Tap one. Then tap the check mark.",
+  "back.i32.why": "With the music he moves like a young man.",
+  "treat.w1": "Plant and person are well and ill at the same times.",
+  "treat.w2": "The lid follows his going and calling.",
+  "treat.w3": "The boots tell how he grows.",
+  "treat.w4": "The more truth, the clearer the glass.",
+  "treat.w5": "The use of the flag changes with him.",
+  "treat.w6": "The dog answers to what he is becoming.",
+  "treat.w7": "Gate and widow open together.",
+  "treat.w8": "The writing falls apart with her.",
+  "treat.w9": "The fewer buttons, the more friends.",
+  "treat.w10": "Ice and silence go together.",
+  "treat.w11": "The weight is what he feels about it.",
+  "treat.w12": "The photo gets a better place as she does.",
+  "treat.w13": "Often, but it does the same job each time.",
+  "treat.w14": "It comes daily and stays a bus.",
+  "treat.w15": "A habit that marks him, with no change.",
+  "treat.w16": "The same act each time.",
+  "treat.w17": "It is always there, always asleep.",
+  "treat.w18": "The way home, always the same.",
+  "treat.w19": "A running joke; neither tea nor inspector changes.",
+  "treat.w20": "It tells the time each time.",
+  "treat.w21": "Often, and always in the same use.",
+  "treat.w22": "The elevator has not changed, nor has the person in it.",
+  "treat.w23": "The same hour, the same movement.",
+  "treat.w24": "It is part of his morning, and it stays the same.",
+  "treat.w25": "It is one of several things on a shelf, named once.",
+  "treat.w26": "Roses may be famous for love, but here one is only passed by.",
+  "treat.w27": "A dove stands for peace elsewhere; here it sits there once.",
+  "treat.w28": "It stands in a list of furniture, named once.",
+  "treat.w29": "It is the weather of one day, named once.",
+  "treat.w30": "It is a thing one has in the hand, named once.",
+  "treat.w31": "It comes once, and nothing hangs on it.",
+  "treat.w32": "The text itself says that it did not matter to him.",
+  "treat.w33": "It is one part of the picture, named once.",
+  "treat.w34": "An apple can mean much in old stories; this one is eaten.",
+  "treat.w35": "The way led over it, and that is all.",
+  "treat.w36": "It only shows how the place looks.",
+  "treat": "What does this story do with the thing? Tap one. Then tap the check mark.",
+  "treat.x": "The state of the thing and the state of the person move together.",
+  "treat.y": "The thing keeps coming back, but nothing about it or its use changes.",
+  "treat.z": "The thing belongs to the place and does not come back."
+ }
+}

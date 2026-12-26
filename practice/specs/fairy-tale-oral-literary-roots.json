@@ -1,0 +1,852 @@
+{
+ "topic": "fairy-tale-oral-literary-roots",
+ "learner": "self",
+ "jobs": {
+  "which-little-red": "three versions of one tale told apart",
+  "how-far-does-it-go": "say how far a piece of evidence carries",
+  "editor-at-work": "find what an editor does to a tale; argue",
+  "write-the-seventh-version": "produce"
+ },
+ "understand": {
+  "what": "a fairy tale is a tale of wonder; fairies are not needed, magic is taken for granted",
+  "two-roots": "such tales were told aloud and also written by authors, and each fed the other; how much came from which side is argued about",
+  "dates": "Straparola 1550 to 1553, Basile 1634 to 1636, Perrault and d’Aulnoy 1697, the Grimms from 1812; the word comes from d’Aulnoy’s “conte de fées”",
+  "change": "the Grimms changed their texts from edition to edition until 1857",
+  "evidence": "a printed date tells when a tale was printed, not when it began"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells three versions of one tale apart"
+  },
+  "evidence": {
+   "claim": "explain",
+   "does": "says how far a piece of evidence carries"
+  },
+  "edit": {
+   "claim": "explain",
+   "does": "shows what an editor’s change does and finds the weak reason for it"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a new version and names what stays and what changes"
+  }
+ },
+ "errors": {
+  "thinks-of-perrault": {
+   "looks": "gives it to Perrault",
+   "suggests": "the wolf wins in more than one version",
+   "next": "look for the rhyme at the end and for the salon"
+  },
+  "thinks-of-the-grimms": {
+   "looks": "gives it to the Grimms",
+   "suggests": "the path and the basket are in several",
+   "next": "look for the huntsman and for the lesson about the path"
+  },
+  "thinks-of-the-oral-one": {
+   "looks": "gives it to the French telling",
+   "suggests": "a clever girl fits, but look at who saves her",
+   "next": "look for the thread and the plum tree"
+  },
+  "takes-it-as-proven": {
+   "looks": "says the evidence is enough",
+   "suggests": "it points the right way, perhaps not all the way",
+   "next": "ask: could the claim be wrong although the evidence is right?"
+  },
+  "finds-it-too-weak": {
+   "looks": "says the claim goes beyond the evidence",
+   "suggests": "it may be a careful claim",
+   "next": "look for “first”, “all”, “always” or a guess about reasons; are they there?"
+  },
+  "sees-a-contradiction": {
+   "looks": "says the evidence speaks against it",
+   "suggests": "it may only be too weak",
+   "next": "ask: can both be true at once?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-little-red",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "red",
+    "groups": {
+     "p": "Perrault, 1697",
+     "g": "the Grimms, 1812",
+     "o": "told aloud in France, written down about 1870"
+    },
+    "items": [
+     {
+      "t": "The story breaks off when the wolf has won.",
+      "g": "p",
+      "e": {
+       "g": "thinks-of-the-grimms",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A rhyme after the end warns young people of smooth talkers.",
+      "g": "p",
+      "e": {
+       "g": "thinks-of-the-grimms",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "It stands in a book with “Cinderella” and “Sleeping Beauty”, printed in Paris.",
+      "g": "p",
+      "e": {
+       "g": "thinks-of-the-grimms",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Ladies and gentlemen who tell each other tales in fine rooms are its first readers.",
+      "g": "p",
+      "e": {
+       "g": "thinks-of-the-grimms",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "It is the oldest printed version that we have.",
+      "g": "p",
+      "e": {
+       "g": "thinks-of-the-grimms",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A reader who hopes for a rescue turns the page and finds only the moral.",
+      "g": "p",
+      "e": {
+       "g": "thinks-of-the-grimms",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Its writer had worked at the court of Louis XIV.",
+      "g": "p",
+      "e": {
+       "g": "thinks-of-the-grimms",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Some wolves are gentle and polite, says the end, and those are the worst.",
+      "g": "p",
+      "e": {
+       "g": "thinks-of-the-grimms",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Its French title names a little red hood: “Le Petit Chaperon rouge”.",
+      "g": "p",
+      "e": {
+       "g": "thinks-of-the-grimms",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "She carries a cake and a little pot of butter to her grandmother.",
+      "g": "p",
+      "e": {
+       "g": "thinks-of-the-grimms",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A man with a gun hears loud snoring and looks in at the door.",
+      "g": "g",
+      "e": {
+       "p": "thinks-of-perrault",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Grandmother and girl come out of the wolf alive.",
+      "g": "g",
+      "e": {
+       "p": "thinks-of-perrault",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "At the end the girl says to herself that she will never leave the path again.",
+      "g": "g",
+      "e": {
+       "p": "thinks-of-perrault",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A second wolf turns up later; this time grandmother and girl outwit him together.",
+      "g": "g",
+      "e": {
+       "p": "thinks-of-perrault",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The brothers had it from a young woman whose family came from France.",
+      "g": "g",
+      "e": {
+       "p": "thinks-of-perrault",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Heavy stones play a part in the end of the wolf.",
+      "g": "g",
+      "e": {
+       "p": "thinks-of-perrault",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "It is in the first volume of “Children’s and Household Tales”.",
+      "g": "g",
+      "e": {
+       "p": "thinks-of-perrault",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Its German name means “Little Red Cap”.",
+      "g": "g",
+      "e": {
+       "p": "thinks-of-perrault",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Before she sets out, the mother warns her to stay on the path.",
+      "g": "g",
+      "e": {
+       "p": "thinks-of-perrault",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "She carries cake and wine to her grandmother.",
+      "g": "g",
+      "e": {
+       "p": "thinks-of-perrault",
+       "o": "thinks-of-the-oral-one"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "She has to go outside for a moment, she says, and the wolf ties a thread to her.",
+      "g": "o",
+      "e": {
+       "p": "thinks-of-perrault",
+       "g": "thinks-of-the-grimms"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The thread is tied to a plum tree in the yard.",
+      "g": "o",
+      "e": {
+       "p": "thinks-of-perrault",
+       "g": "thinks-of-the-grimms"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The girl gets home by her own wits; no man comes to her aid.",
+      "g": "o",
+      "e": {
+       "p": "thinks-of-perrault",
+       "g": "thinks-of-the-grimms"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A collector wrote it down from country people in the 19th century.",
+      "g": "o",
+      "e": {
+       "p": "thinks-of-perrault",
+       "g": "thinks-of-the-grimms"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "It is younger on paper than Perrault, but it need not come from him.",
+      "g": "o",
+      "e": {
+       "p": "thinks-of-perrault",
+       "g": "thinks-of-the-grimms"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "When the wolf notices that nobody answers, she is already at her own door.",
+      "g": "o",
+      "e": {
+       "p": "thinks-of-perrault",
+       "g": "thinks-of-the-grimms"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "No rhyme, no lesson about the path: the fun is in how she tricks him.",
+      "g": "o",
+      "e": {
+       "p": "thinks-of-perrault",
+       "g": "thinks-of-the-grimms"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "For its teller the girl needs no red hood.",
+      "g": "o",
+      "e": {
+       "p": "thinks-of-perrault",
+       "g": "thinks-of-the-grimms"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The wolf in it is called a “bzou”, a werewolf.",
+      "g": "o",
+      "e": {
+       "p": "thinks-of-perrault",
+       "g": "thinks-of-the-grimms"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Nobody cuts the wolf open, and nobody warns of him in verse.",
+      "g": "o",
+      "e": {
+       "p": "thinks-of-perrault",
+       "g": "thinks-of-the-grimms"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-far-does-it-go",
+   "can": "evidence",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "far",
+    "groups": {
+     "y": "the evidence is enough for the claim",
+     "m": "the claim goes too far",
+     "x": "the evidence speaks against the claim"
+    },
+    "items": [
+     {
+      "t": "Basile printed a Cinderella in Naples in the 1630s, Perrault one in Paris in 1697.\nPerrault was not the first to print this tale.",
+      "g": "y",
+      "e": {
+       "m": "finds-it-too-weak",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "In the edition of 1812 Snow White’s mother is the evil one; later it is a stepmother.\nThe Grimms changed the tale.",
+      "g": "y",
+      "e": {
+       "m": "finds-it-too-weak",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "D’Aulnoy used the words “conte de fées” for her tales in 1697.\nThe term was in use before 1700.",
+      "g": "y",
+      "e": {
+       "m": "finds-it-too-weak",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Straparola’s book of the 1550s has tales with magic in it.\nTales of magic were printed before Perrault.",
+      "g": "y",
+      "e": {
+       "m": "finds-it-too-weak",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The first Grimm volume has 86 tales, the last edition more than 200.\nThe collection grew.",
+      "g": "y",
+      "e": {
+       "m": "finds-it-too-weak",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A tale has a talking fish and a spell, but no fairy.\nA tale of wonder can do without fairies.",
+      "g": "y",
+      "e": {
+       "m": "finds-it-too-weak",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The Grimms left “Puss in Boots” out later, as it was too close to Perrault.\nThey paid attention to where a tale came from.",
+      "g": "y",
+      "e": {
+       "m": "finds-it-too-weak",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Many of their tellers were young women from educated families.\nNot all the tales came straight from farmers.",
+      "g": "y",
+      "e": {
+       "m": "finds-it-too-weak",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A tale of one type was written down in Norway, in Ireland and in China.\nIt has been told in more than one country.",
+      "g": "y",
+      "e": {
+       "m": "finds-it-too-weak",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A woman read a tale in a book and told it the next day in her own words.\nA printed tale can go back into telling.",
+      "g": "y",
+      "e": {
+       "m": "finds-it-too-weak",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The tale was first printed in 1697.\nNobody told it before 1697.",
+      "g": "m",
+      "e": {
+       "y": "takes-it-as-proven",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Both the Chinese and the French Cinderella lose a slipper.\nThe French tale comes from China.",
+      "g": "m",
+      "e": {
+       "y": "takes-it-as-proven",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The Grimms made some punishments harsher.\nThey hated children.",
+      "g": "m",
+      "e": {
+       "y": "takes-it-as-proven",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "One teller in Hesse knew a tale by heart.\nAll old women in Hesse knew hundreds of tales.",
+      "g": "m",
+      "e": {
+       "y": "takes-it-as-proven",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "In the French telling the girl saves herself.\nAll tales by women have clever girls.",
+      "g": "m",
+      "e": {
+       "y": "takes-it-as-proven",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Perrault’s wolf wins.\nFrench parents were stricter than German ones.",
+      "g": "m",
+      "e": {
+       "y": "takes-it-as-proven",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Computer studies of many versions suggest that some tales are thousands of years old.\nWe know the words in which they were told then.",
+      "g": "m",
+      "e": {
+       "y": "takes-it-as-proven",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A tale speaks of hunger.\nIts first teller was starving.",
+      "g": "m",
+      "e": {
+       "y": "takes-it-as-proven",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Two printed versions of a tale have different endings.\nThe older print has the ending that people told first.",
+      "g": "m",
+      "e": {
+       "y": "takes-it-as-proven",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "An old collection has harsh punishments in it.\nPeople at that time enjoyed cruelty.",
+      "g": "m",
+      "e": {
+       "y": "takes-it-as-proven",
+       "x": "sees-a-contradiction"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The Grimms’ first edition came with notes for scholars.\nIt was made as a picture book for little ones.",
+      "g": "x",
+      "e": {
+       "y": "takes-it-as-proven",
+       "m": "finds-it-too-weak"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Perrault’s girl is not rescued.\nIn all old versions a huntsman comes.",
+      "g": "x",
+      "e": {
+       "y": "takes-it-as-proven",
+       "m": "finds-it-too-weak"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The Grimms rewrote their tales in seven editions.\nThey printed each tale exactly as they had heard it.",
+      "g": "x",
+      "e": {
+       "y": "takes-it-as-proven",
+       "m": "finds-it-too-weak"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Basile wrote for the court of Naples.\nSuch tales were read only in farmhouses.",
+      "g": "x",
+      "e": {
+       "y": "takes-it-as-proven",
+       "m": "finds-it-too-weak"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Straparola’s tales were printed about 1550.\nThe first printed tales of magic are by the Grimms.",
+      "g": "x",
+      "e": {
+       "y": "takes-it-as-proven",
+       "m": "finds-it-too-weak"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Children and grown people listened together on winter evenings.\nFairy tales were never told to adults.",
+      "g": "x",
+      "e": {
+       "y": "takes-it-as-proven",
+       "m": "finds-it-too-weak"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Printed tales were read aloud, and the listeners told them on.\nTales went only from mouth to print, never back.",
+      "g": "x",
+      "e": {
+       "y": "takes-it-as-proven",
+       "m": "finds-it-too-weak"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Rapunzel tells the witch different things in 1812 and in 1857.\nThe text of Rapunzel stayed the same in all editions.",
+      "g": "x",
+      "e": {
+       "y": "takes-it-as-proven",
+       "m": "finds-it-too-weak"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Perrault’s book came out in 1697, the first Grimm volume in 1812.\nPerrault copied the Grimms.",
+      "g": "x",
+      "e": {
+       "y": "takes-it-as-proven",
+       "m": "finds-it-too-weak"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "In a tale a cat speaks, and nobody is surprised.\nThe people in this tale find magic strange.",
+      "g": "x",
+      "e": {
+       "y": "takes-it-as-proven",
+       "m": "finds-it-too-weak"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "editor-at-work",
+   "can": "edit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "The mother says: “There is no bread left. Take the children into the wood.”",
+      "b": "The stepmother says: “There is no bread left. Take the children into the wood.”",
+      "r": "It is only one word, so nothing changes.",
+      "k": "the word saves the picture of the good mother and blames the one from outside; many stepmothers have had to live with it"
+     },
+     {
+      "a": "The girl thinks of a trick and runs home.",
+      "b": "A huntsman comes and saves the girl.",
+      "r": "The story is now safer for children.",
+      "k": "the end is still good, but now somebody else is clever; ask what each one teaches a girl"
+     },
+     {
+      "a": "The sisters are forgiven and marry at court.",
+      "b": "The sisters are punished.",
+      "r": "People want justice, so this is the original.",
+      "k": "what people like shows nothing about age; Perrault has forgiveness, the Grimms have punishment"
+     },
+     {
+      "a": "The king asked her, and she said: “I will think about it.”",
+      "b": "The king took her to his castle, and they were married.",
+      "r": "It is shorter, and nothing is lost.",
+      "k": "her answer is lost, and with it her will"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "before: {a} | after: {b}",
+   "ask": "say in one sentence what has changed: who acts, who is to blame, who is clever? | give the editor a good reason for the change | give a good reason against it | the editor says: “{r}” where is the weak point? | compare: {k} | write a third version of the sentence that you would print",
+   "watch": [
+    {
+     "see": "you only ask which one is original",
+     "means": "that means you may get no answer",
+     "next": "next, ask what each version makes important"
+    },
+    {
+     "see": "you call the editor stupid",
+     "means": "that means you have not seen the reason",
+     "next": "next, think of who bought the book"
+    },
+    {
+     "see": "your third version changes who acts",
+     "means": "that means you are an editor now",
+     "next": "next, write down your reason"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "write-the-seventh-version",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Little Red Riding Hood",
+      "n": "told by a grandmother who is nobody’s victim",
+      "l": "for listeners who want to laugh"
+     },
+     {
+      "t": "Cinderella",
+      "n": "without a wedding at the end",
+      "l": "for readers of your age"
+     },
+     {
+      "t": "Rumpelstiltskin",
+      "n": "told by the little man",
+      "l": "for people who like to be unsure who is right"
+     },
+     {
+      "t": "Hansel and Gretel",
+      "n": "in a city, in a dry summer",
+      "l": "for listeners who know the old one well"
+     },
+     {
+      "t": "a tale that you know from another country or language",
+      "n": "with one helper more and one wonder less",
+      "l": "for people who have never heard it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the tale: {t} | your change: {n} | your listeners: {l}",
+   "ask": "write what must stay so that people still know the tale: three points | write the new version in 150 to 200 words | read it aloud once and change what is hard to say | under it write: from where I know the tale, what I changed, and why",
+   "watch": [
+    {
+     "see": "nobody would know the tale any more",
+     "means": "that means one of your three points is gone",
+     "next": "next, bring back a sign such as the slipper or the thread"
+    },
+    {
+     "see": "it is the old tale with new names",
+     "means": "that means the change does not work yet",
+     "next": "next, let it alter the end"
+    },
+    {
+     "see": "reading aloud, you add words",
+     "means": "that means the voice wants its own text",
+     "next": "next, write them in: that is how oral and written tales meet"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which came first, telling or print": "scholars argue about it; said in the lesson, not scored",
+  "the darkest tales and punishments": "left out; the lesson says that old collections are harsh",
+  "what tales mean for the soul": "many theories, little proof"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Little_Red_Riding_Hood",
+  "https://sites.pitt.edu/~dash/type0333.html",
+  "https://en.wikipedia.org/wiki/Fairy_tale",
+  "https://en.wikipedia.org/wiki/Grimms%27_Fairy_Tales",
+  "https://www.gutenberg.org/ebooks/2591"
+ ],
+ "lines": {
+  "red": "the girl with the basket and the wolf: in which of the three versions does this belong?",
+  "red.p": "printed in France for elegant readers; the wolf wins, and a rhyme gives the warning",
+  "red.g": "printed in Germany; a huntsman comes, and the girl learns a lesson about the path",
+  "red.o": "no rescuer comes; the girl saves herself by a trick",
+  "red.w1": "nobody comes to help in Perrault’s print",
+  "red.w2": "Perrault adds a moral in verse",
+  "red.w3": "Perrault’s book of 1697",
+  "red.w4": "he wrote for the elegant world of Paris",
+  "red.w5": "printed 115 years before the Grimms",
+  "red.w6": "the wolf is not punished here",
+  "red.w7": "that is Charles Perrault",
+  "red.w8": "the rhyme means people, not animals",
+  "red.w9": "the huntsman is found with the Grimms",
+  "red.w10": "the rescue is in the Grimms’ version",
+  "red.w11": "here the lesson is to obey the mother",
+  "red.w12": "the Grimms print this extra piece",
+  "red.w13": "their sources were families in Hesse with French forebears",
+  "red.w14": "the stones are in the Grimms’ version",
+  "red.w15": "the title of the Grimms’ collection",
+  "red.w16": "that is “Rotkäppchen”",
+  "red.w17": "with this trick the girl gets out",
+  "red.w18": "the wolf pulls at a tree while she runs",
+  "red.w19": "she is the clever one here",
+  "red.w20": "it was told by voice before he came",
+  "red.w21": "the telling may be older than the note",
+  "red.w22": "she wins the race home",
+  "red.w23": "the telling praises her wits",
+  "red.w24": "the hood is not important in this telling",
+  "far": "first the evidence, then under it a claim: how do they fit?",
+  "far.y": "the claim says no more than the evidence shows",
+  "far.m": "it may be true, but this evidence does not show it",
+  "far.x": "both cannot be true together",
+  "far.w1": "the dates are enough",
+  "far.w2": "the two editions show it",
+  "far.w3": "one dated use is enough",
+  "far.w4": "the date decides",
+  "far.w5": "the numbers show it",
+  "far.w6": "one such tale is enough",
+  "far.w7": "leaving it out for this reason shows it",
+  "far.w8": "the tellers are known",
+  "far.w9": "print shows the latest possible beginning, not the first telling",
+  "far.w10": "a likeness alone shows no route",
+  "far.w11": "the change is there; the reason is a guess",
+  "far.w12": "one person does not speak for all",
+  "far.w13": "one telling, and who told it is another question",
+  "far.w14": "a story ending does not measure parents",
+  "far.w15": "age is estimated, the words are lost",
+  "far.w16": "people can tell of what they do not live through",
+  "far.w17": "the book itself shows other readers in mind",
+  "far.w18": "one old version without him is enough",
+  "far.w19": "rewriting and not changing cannot both be true",
+  "far.w20": "a court is no farmhouse",
+  "far.w21": "that is more than 250 years earlier",
+  "far.w22": "adults were there",
+  "far.w23": "here a tale goes from print to mouth",
+  "far.w24": "the two texts differ",
+  "red.w25": "it is the French print of 1697",
+  "red.w26": "cake and butter are in Perrault’s basket",
+  "red.w27": "the warning at the start prepares the lesson at the end",
+  "red.w28": "cake and wine are in the Grimms’ basket",
+  "red.w29": "the word belongs to the telling from the French countryside",
+  "red.w30": "no huntsman and no rhyme: she needs only her trick",
+  "far.w25": "three countries are more than one",
+  "far.w26": "the claim only says that it can happen, and here it did",
+  "far.w27": "the older print is not the first telling",
+  "far.w28": "a story does not measure what people enjoyed",
+  "far.w29": "he printed his tales 115 years before theirs",
+  "far.w30": "they take the speaking cat for granted"
+ }
+}

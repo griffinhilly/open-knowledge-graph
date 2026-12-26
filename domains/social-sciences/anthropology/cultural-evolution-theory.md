@@ -24,53 +24,90 @@ status: validated
 # Cultural Evolution and Theory of Sociocultural Change
 
 ## Core Idea
-Anthropological theories of cultural evolution explain increasing societal complexity through mechanisms like population growth, technological innovation, and labor specialization. Modern evolutionary approaches avoid 19th-century unilineal schemas and instead map multiple pathways through which societies transform, guided by adaptive and non-adaptive pressures.
+Ideas, skills and customs are passed on, changed, kept or dropped. The study of this is called cultural evolution. In the 1800s, some writers put all peoples on one ladder with their own at the top. That idea is given up. There are many paths: a like problem can have like answers or different ones. Things spread because they work, are easy to remember, are done by admired people or most people, or by chance.
+
+## How It's Best Learned
+
+1. Take one thing that has spread, such as a word or a kind of shoe.
+2. Ask: Does it work better? Does somebody admired use it? Do most people? Was it luck?
+3. Look for a case that would tell two reasons apart.
+4. Draw the history as a tree with branches, not as a ladder.
+5. Cross out words that rank: “still,” “not yet,” “advanced,” “primitive.”
+
+If you are stuck, ask what the next person gained by taking it up.
+
+## Common Misconceptions
+
+- “All peoples climb one ladder.” They take many paths, and each has as long a history behind it.
+- “More complex means better.” It means more parts.
+- A thing can spread without being useful. Fashions spread too.
+- “If two things are alike, one was copied.” People can find the same thing on their own.
+- “Change has a goal.” Nobody at the time knows where it will lead.
 
 ## Questions
 
 ```yaml
-- question: "A researcher claims that Arctic foragers represent an 'earlier stage' of human development than urban industrial societies, because their technology is simpler. Which theoretical framework does this claim rely on, and why do modern anthropologists reject it?"
+- question: "A writer says: “These fishers live as our ancestors did, they have not come far yet.” What is hidden in this sentence?"
   type: multiple-choice
   options:
-    - "Multilinear evolution — rejected because it denies the possibility of universal patterns across cultures"
-    - "Unilineal evolution — rejected because it imposes a single developmental sequence that misrepresents diverse adaptive solutions as stages of inferiority"
-    - "Prestige bias theory — rejected because it conflates imitation of status with genuine cultural progress"
-    - "Adaptive pressure theory — rejected because not all cultural change is environmentally driven"
+    - "A measured fact about fishing"
+    - "One ladder for all peoples"
+    - "A date when fishing began"
+    - "A path that goes in circles"
   answer: 1
-  explanation: "Unilineal evolution (Morgan, Tylor) proposed that all societies pass through fixed stages in the same sequence, with European civilization at the apex. Modern anthropologists reject this because it doesn't reflect empirical reality — many societies didn't fit the sequence — and it encodes a cultural hierarchy that ranks non-Western societies as backward rather than recognizing them as genuine adaptive solutions to different environments. Arctic foragers have solved the problem of sustaining human life in a demanding niche; they are not at an earlier stage."
+  explanation: "“Not yet” and “far” put all peoples on one road. The fishers have as long a history as the writer."
 
-- question: "A fashionable belief spreads rapidly through a population, despite offering no measurable survival or reproductive advantage, because it is endorsed by high-status celebrities. This spread is best explained by which mechanism?"
+- question: "A singer wears two different shoes on stage. A week later many fans do it. The shoes are not more comfortable. Which reason fits best?"
   type: multiple-choice
   options:
-    - "Adaptive cultural evolution — the belief must confer advantages not immediately apparent"
-    - "Population growth pressure — larger populations require cultural differentiation to coordinate"
-    - "Prestige bias — copying high-status individuals spreads traits regardless of their adaptive value"
-    - "Unilineal progression — the society is moving to a more complex organizational stage"
-  answer: 2
-  explanation: "Prestige bias is a non-adaptive mechanism: people copy the behaviors, beliefs, and styles of high-status individuals not because those traits are adaptive but because they are associated with success. This is one of several social transmission mechanisms (alongside imitation and historical accident) that cause cultural traits to spread independently of any survival advantage. Modern cultural evolution theory must account for both adaptive pressures and these non-adaptive transmission mechanisms."
+    - "The shoes work better"
+    - "People copy somebody they admire"
+    - "Most people did it before"
+    - "Two different shoes keep the feet warm"
+  answer: 1
+  explanation: "Scholars call it prestige bias. It explains why things without any use can spread."
 
-- question: "Two societies that never had contact independently developed bureaucratic administration and irrigation agriculture in response to the demands of large river-valley settlements. This is better explained by multilinear evolution than by cultural diffusion."
+- question: "Two peoples who never met can invent the same thing."
   type: true-false
   answer: true
-  explanation: "Multilinear evolution explains convergent development: similar environmental pressures (dense populations dependent on managed water) can produce parallel cultural solutions independently. River-valley civilizations in Egypt, Mesopotamia, the Indus Valley, and China all developed comparable administrative and agricultural institutions without necessarily copying each other. Multilinear thinking looks for adaptive explanations for convergence rather than assuming diffusion."
+  explanation: "Maya writing arose without contact with the writing of Egypt or China."
 
-- question: "Modern cultural evolution theory holds that increasing societal complexity follows a single universal sequence, with all societies eventually converging on the same complex forms."
+- question: "If one society has more kinds of jobs than another, it is the better society."
   type: true-false
   answer: false
-  explanation: "That is the 19th-century unilineal view, which modern anthropology has rejected. Contemporary theory emphasizes multilinear pathways: similar pressures can produce different cultural forms, and societies can adapt successfully to very different niches without converging on any single endpoint. Additionally, cultural traits spread through non-adaptive mechanisms (prestige bias, imitation) that have nothing to do with a progression toward complexity."
+  explanation: "It is more complex, that is, it has more parts. “Better” needs a measure: better at what, and for whom?"
 
-- question: "Why did the 19th-century theory of unilineal cultural evolution collapse under empirical scrutiny, and what replaced it in modern anthropology?"
+- question: "Why did scholars give up the idea that all peoples climb the same ladder? Give two reasons."
   type: short-answer
-  answer: "Unilineal evolution proposed that all societies pass through fixed stages (savagery → barbarism → civilization) in the same sequence, placing European civilization at the apex. It collapsed because many societies did not fit the sequence, and the framework reflected cultural prejudice rather than observable patterns. Modern theory replaces the single ladder with multilinear pathways: similar pressures can produce different cultural solutions, and there is no single endpoint that all societies converge toward. Modern theory also distinguishes adaptive change (driven by environmental pressure) from non-adaptive spread (driven by prestige bias, imitation, and historical accident)."
-  explanation: "The empirical failure of unilineal evolution was decisive — the world's societies simply did not exhibit the predicted sequence. But the theoretical failure was equally important: the framework assumed that 'complexity' meant resemblance to 19th-century Europe, which is a value judgment masquerading as a scientific observation. Multilinear evolution preserves the valid question (why do societies transform?) while removing the prejudgment about where they should end up."
+  answer: "Peoples did not go through the same steps in the same order. And the steps were ranks, with the writers' own society on top."
+  explanation: "A case that helps: people who gave up farming for herding when the land became dry."
 ```
 
 ## Explainer
 
-The earliest anthropological theories of cultural evolution, developed in the 19th century by thinkers like Lewis Henry Morgan and Edward Tylor, proposed that all societies pass through the same fixed stages — savagery, barbarism, civilization — in a single upward sequence. This **unilineal evolution** framework appealed to Victorian confidence in progress but collapsed under empirical scrutiny: many societies did not fit the sequence, and the framework thinly disguised a ranking of cultures with European civilization at the apex. Modern cultural evolution theory preserves the core question — why do societies change and increase in complexity? — while discarding the prejudgment about direction and destination.
+A new word, a knot, a recipe: some spread, and most are forgotten. Why?
 
-Contemporary theories treat societal complexity as an outcome of interacting mechanisms rather than an inevitable trajectory. **Population growth** creates new pressures: more people require more coordinated food production, which in turn requires administrative structures, storage technologies, and division of labor. **Technological innovation** can dramatically reorganize social relationships — the shift from hunting to agriculture, or from hand tools to mechanized production, reshapes who does what work, where people live, and how political authority is organized. **Labor specialization** both enables and is enabled by larger populations: specialists can perfect their craft, but specialization requires that others produce the food and goods specialists do not produce themselves, generating interdependence and exchange networks.
+Cultural evolution is how things people learn are passed on, changed, kept or dropped. It is about learning, not about genes.
 
-What distinguishes modern from 19th-century evolutionary thinking is the recognition that these mechanisms produce **multilinear** pathways, not a single ladder. Societies facing similar environmental pressures often develop parallel solutions — large river-valley civilizations in Egypt, Mesopotamia, the Indus Valley, and China all developed bureaucratic administration and irrigation agriculture, but with distinct cultural forms. Societies also adapt to very different niches in ways that reflect genuine solutions to different problems, not stages of backwardness. The Arctic forager and the urban agriculturalist are both solving the problem of sustaining human life; one solution is not more evolved than the other.
+Things can spread for several reasons:
+they work better
+they are easy to remember
+admired people do them
+most people around do them
+chance, above all in small groups
 
-**Adaptive** and **non-adaptive** pressures further complicate the picture. Adaptive changes increase a group's ability to survive and reproduce in its environment. But cultural traits also spread through mechanisms like imitation, prestige bias (copying high-status individuals), and historical accident — even when those traits offer no survival advantage. A religion, a fashion, or a political ideology can spread rapidly through a population not because it helps people survive but because it is memorable, easy to transmit, or attached to powerful institutions. Understanding cultural change requires tracking both the ecological pressures that make certain forms functional and the social mechanisms that cause traits to spread regardless of function.
+Here is one example with a word. Ten new words are made in a year, and one catches on.
+
+1. Does it work better? It is short, so perhaps.
+2. Is somebody admired behind it? A singer used it.
+3. Did most people around use it? Only later.
+4. Now test. Another word was as short, and no star used it. It died.
+5. So the star probably mattered. One test is still not proof.
+
+There is an old error to avoid. In 1877, Lewis Henry Morgan put all peoples on three steps, from “savagery” to “civilization.” Societies like his own stood on top. The idea failed. Peoples did not take the same steps in the same order, and the steps were ranks.
+
+There are many paths. Writing arose in more than one part of the world without contact. That is finding something again. Paper traveled from China to the Islamic world and then to Europe. That is copying.
+
+“Complex” means many parts and special jobs. It does not mean better.
+
+No people lives in the past. Fishers with canoes have phones, plans and quarrels today.

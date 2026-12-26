@@ -24,40 +24,73 @@ status: validated
 # Arguments, Premises, and Conclusions
 
 ## Core Idea
-An argument consists of one or more premises (statements offered as evidence) and a conclusion (the statement being supported). Understanding this structure is essential to evaluating whether an argument succeeds. All reasoning—whether logical, scientific, or everyday—can be analyzed as arguments.
+An argument has premises, the reasons, and a conclusion, the claim they support. These are jobs, not kinds of sentences. The conclusion of one argument can be a premise in the next. Most everyday arguments leave a premise unsaid. Say the missing premise aloud, and you can test it. Not every “because” gives a reason to believe, since some only tell how a known fact came about.
 
 ## How It's Best Learned
-Identify premises and conclusions in everyday arguments. Ask: 'What is the speaker proving? What reasons do they give?' Practice labeling them in simple passages before moving to complex ones.
+You can work alone or with any partner.
+
+1. Take one argument from an advertisement, a chat or a match report.
+2. Ask whether the main claim is in doubt. If everybody knows it already, the “because” gives an explanation, not an argument.
+3. Write the conclusion below, and the premises above it.
+4. Ask what joins them. Write the unsaid premise in brackets.
+5. Choose the smallest premise that closes the gap. Be fair to the speaker.
+6. Now test each premise. Is it true?
+
+If you are stuck, try “This is a mammal, so it is warm-blooded.” The bracket holds “Mammals are warm-blooded.”
 
 ## Common Misconceptions
-- Confusing opinions with premises (opinions can be premises, but assertions can be true). - Thinking arguments must be formal or long (simple statements like 'It's raining, so bring an umbrella' are arguments). - Assuming conclusions always come last (they can appear anywhere).
+- An opinion cannot be a premise. It can. Ask what speaks for it.
+- An argument must be long. “It is raining, take an umbrella” is one.
+- “Because” always gives a premise. “The glass broke because it fell” explains a fact that nobody doubts.
+- What is not said does not count. The unsaid premise is often the weakest one.
+- If I show that a premise is false, the conclusion is false. No. The conclusion has only lost this support.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is an example of an argument?"
+- question: "In which sentence does “because” give a reason to believe something that is in doubt?"
   type: multiple-choice
-  options: ["The sky is blue.", "I think cats are better than dogs.", "It's raining, so you should bring an umbrella.", "What time is it?"]
-  answer: 2
-  explanation: "An argument requires at least one premise and a conclusion connected by a reasoning relationship. 'It's raining' is the premise; 'bring an umbrella' is the conclusion supported by it. A bare statement, an isolated opinion, and a question are not arguments — they make no claim supported by evidence."
+  options:
+    - "The plate broke because it fell off the table."
+    - "She is home, because her light is on."
+    - "We were late because the train stood still for an hour."
+    - "The grass is wet because I watered it."
+  answer: 1
+  explanation: "The light does not bring her home. It lets us know. In the other three the fact is known, and “because” tells how it came about."
 
-- question: "The conclusion of an argument must always appear at the end of the passage."
+- question: "The conclusion of one argument can be a premise in the next one."
   type: true-false
-  answer: false
-  explanation: "Conclusions can appear at the beginning, middle, or end of a passage. 'You should bring an umbrella — it's raining' states the conclusion first and the premise second. Conclusions are identified by their logical role (the claim the premises support), not by position. Many arguments do end with the conclusion, following the 'because X, therefore Y' pattern, but that is a habit of style, not a rule."
+  answer: true
+  explanation: "“Nobody has tested the water, so we do not drink it. We do not drink it, so we carry some.” The middle claim does both jobs."
 
-- question: "What is the difference between a premise and a conclusion in an argument?"
+- question: "“Ravi did not wave back, so he is angry with me.” Which premise is left unsaid, and why does it matter?"
   type: short-answer
-  answer: "A premise is a statement offered as a reason or evidence; a conclusion is the statement the premises are meant to establish or support."
-  explanation: "The logical relationship is asymmetric: premises do the supporting, the conclusion is what gets supported. Identifying which role each statement plays is the first step in evaluating whether the reasoning actually works."
+  answer: "That Ravi saw the wave, and that somebody who sees it and does not wave is angry. If he did not see it, the argument falls."
+  explanation: "Saying the premise aloud shows where to ask. Before you believe the conclusion, find out whether he saw you."
 ```
 
 ## Explainer
 
-When philosophers and logicians talk about an "argument," they don't mean a dispute or a heated disagreement — they mean a structured piece of reasoning. An argument is any set of statements in which some (the **premises**) are offered as reasons to believe another (the **conclusion**). The argument "All humans are mortal; Socrates is human; therefore, Socrates is mortal" is a classic example: the first two statements are premises, the third is the conclusion they support.
+You know the parts: premises, or reasons, support a conclusion, the claim. This page looks at what people leave out.
 
-The easiest way to identify arguments in the wild is to look for **indicator words**. Premise indicators include words like "because," "since," "given that," and "for." Conclusion indicators include "therefore," "so," "thus," "hence," and "it follows that." The sentence "The bridge is old, so it may not be safe" contains both: the premise is that the bridge is old, and the conclusion (flagged by "so") is that it may not be safe. Not every passage uses indicator words explicitly, but the logical structure is always there.
+First, a trap. “Because” does two jobs. Take “The glass broke because it fell.” You see the pieces. The “because” tells how it came about. This is an explanation.
 
-A common stumbling block is thinking that arguments have to be long or formal. They don't. "It's raining, bring an umbrella" is a complete argument. Another stumbling block is thinking the conclusion must come last. It doesn't. "You should bring an umbrella — it's raining" makes the conclusion first and the premise second. What matters is the *logical* relationship, not the *grammatical* order. When you read an argument, ask yourself: what is the speaker trying to get me to believe? That is the conclusion. What reasons do they give? Those are the premises.
+Now take “Somebody was here, because the glass is broken.” That somebody was here is in doubt. The “because” gives a reason to believe it. This is an argument. So ask: is the main claim in doubt, or do we all know it?
 
-Finally, notice that premises can be true, false, opinions, or well-established facts — they are simply statements put forward as evidence. An argument's success depends not only on whether the premises are true but also on whether the conclusion actually follows from them. That distinction — between the premises being true and the reasoning being valid — is the heart of what you will study when you move on to validity and soundness.
+Here is one to work through: “Lin finished the book in a day. It must be exciting.”
+
+Step 1: the conclusion is “The book is exciting.”
+
+Step 2: the premise is “Lin finished it in a day.”
+
+Step 3: what joins them? “When Lin reads a book that fast, it is usually exciting.” Nobody said this, so it stands in brackets.
+
+Step 4: test it. Could there be another reason to read fast? Perhaps the book was due the next day.
+
+Step 5: judge. The argument is not worthless, but it hangs on the bracket. Ask Lin.
+
+Be fair when you fill a gap. Take the smallest premise that is needed. “Lin never reads a dull book fast” would be easy to knock down. The speaker does not need that much.
+
+Premises can work together, like the two halves of a bridge. Or each can work alone, like the legs of a table. If one leg goes, the table may still stand.
+
+If you break a premise, the conclusion has lost a support. It can still be true for another reason.

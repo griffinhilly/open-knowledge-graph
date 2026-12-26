@@ -30,54 +30,68 @@ status: validated
 
 ## Core Idea
 
-Your body's organ systems do not work in isolation -- they depend on each other constantly. The digestive system breaks food into nutrients, which the circulatory system delivers to cells. The respiratory system provides the oxygen that cells need to burn those nutrients for energy. The nervous system coordinates all of these processes by sending signals. The muscular and skeletal systems work together for movement, powered by energy from digestion and oxygen from respiration. The skin protects everything and helps regulate temperature. When one system fails, others are affected because they are all interconnected. This interdependence is the foundation of a concept called homeostasis -- the body's ability to maintain a stable internal environment even when external conditions change.
+Your lungs, blood, gut, nerves, muscles, bones and skin hand things on to one another. The blood takes oxygen from the lungs and food stuff from the gut to all cells, and nerves set the pace. When something changes, sensors notice and your body answers. So warmth, sugar and water stay in a range, and this is called homeostasis. If one part is weak, others can often make up for some of it.
 
 ## How It's Best Learned
 
-Use a concrete scenario: trace what happens when you run a race. Muscles need energy (digestive system provided the fuel). Muscles need oxygen (respiratory system brings it in, circulatory system delivers it). Your brain coordinates your movement (nervous system). You sweat to cool down (skin). Your bones provide the framework for muscles to pull against (skeletal system). Show how removing any one system makes the scenario impossible. Use a systems diagram with arrows connecting the different organ systems.
+1. Take one everyday thing: climbing a stair, pushing a wheelchair up a ramp, or singing.
+2. Write who hands what to whom, with arrows.
+3. At each arrow, ask what is handed on: a gas, food stuff, a message or a pull?
+4. Take one step out and follow what changes.
+5. Draw a loop: disturbance (what changes a value), sensor (what notices), answer (what the body does).
+6. Ask what ends the answer.
+
+If you are stuck, begin at one muscle cell. What does it need, and who brings it? Do this with any partner or alone, saying each step aloud. Use paper if it helps you follow the arrows.
 
 ## Common Misconceptions
 
-- Thinking each organ system is self-contained and independent -- every system relies on inputs from other systems.
-- Believing the brain controls everything directly -- many body system interactions happen automatically through chemical signals, hormones, and local feedback loops.
-- Assuming that disease in one organ system stays contained to that system -- a problem in the circulatory system (like anemia) affects oxygen delivery to every other system.
+- “Each system works for itself.” None does for long.
+- “If one is ill, all stop.” Stores and other parts often help.
+- “The brain orders everything.” Hormones and local sensors do much.
+- “Steady means one exact number.” It is a range.
+- “Muscles stop at once without oxygen.” For a short time they go on.
+- “There are seven systems.” Hormones, defense and kidneys belong to it too.
 
 ## Questions
 
 ```yaml
-- question: "A person with severe anemia (too few red blood cells) feels tired, short of breath, and has weak muscles. Why does a blood problem affect so many different body functions?"
+- question: "Somebody has too few red blood cells. Their legs tire fast, though the leg muscles are healthy. Why?"
   type: multiple-choice
   options:
-    - "Red blood cells produce energy for muscles directly"
-    - "Without enough red blood cells, oxygen delivery to all tissues is reduced, impairing every system that needs oxygen to function"
-    - "Anemia destroys muscle and lung tissue"
-    - "The brain shuts down all other systems when blood is low"
+    - "Red blood cells pull on the muscles"
+    - "Less oxygen gets to the muscles"
+    - "The brain switches the legs off"
+    - "The lungs take in no more air"
   answer: 1
-  explanation: "Red blood cells carry oxygen from the lungs to every cell in the body. With too few red blood cells, oxygen delivery drops across all tissues. Muscles don't get enough oxygen to produce energy efficiently (fatigue and weakness). The lungs try to compensate by breathing faster (shortness of breath). The brain gets less oxygen (difficulty concentrating). This demonstrates how a problem in the circulatory system cascades to every other system because they all depend on oxygen delivery."
+  explanation: "Red blood cells carry oxygen. With fewer of them, every cell gets less, so a healthy muscle tires sooner. The lungs work on, and often they even work harder."
 
-- question: "Each organ system operates independently and mainly communicates with other systems during emergencies."
+- question: "If one organ system is weak, all the others stop working."
   type: true-false
   answer: false
-  explanation: "Organ systems communicate and depend on each other continuously, not just during emergencies. Every heartbeat delivers oxygen from the respiratory system via the circulatory system. Every breath removes carbon dioxide that cells throughout the body produced while burning fuel provided by the digestive system. The nervous system coordinates all of this constantly. Interdependence is the normal state, not an emergency response."
+  explanation: "The others feel it, but they often make up for a part. The heart beats faster when the blood carries less oxygen, for example. Medicine or a machine can help too."
 
-- question: "Explain how at least three different body systems must work together when you eat and digest a meal."
+- question: "A sharp wind cools you. Name the disturbance, who notices it, and two answers of the body. What ends the answers?"
   type: short-answer
-  answer: "The digestive system breaks food into nutrients. The circulatory system absorbs those nutrients from the intestinal walls and transports them to cells throughout the body. The nervous system controls the muscles of the digestive tract (peristalsis) and triggers the release of digestive enzymes. Additionally, the respiratory system provides oxygen that cells need to metabolize the absorbed nutrients for energy."
-  explanation: "Even a simple act like eating a sandwich involves at minimum four organ systems working in concert. This illustrates why 'how body systems connect' is a foundational health concept -- understanding the interconnections helps explain why overall health depends on all systems functioning well together, and why a problem in one system ripples outward."
+  answer: "The wind takes heat away. Sensors in the skin and in the brain notice. Muscles shiver and vessels in the skin get narrow. When you are warm again, the sensors report it, and the shivering stops."
+  explanation: "A good answer closes the loop. The answer ends because the value is back in its range."
 ```
 
 ## Explainer
 
-You've now learned about seven body systems individually: digestive, respiratory, circulatory, skeletal, muscular, nervous, and integumentary (skin). Each one is impressive on its own. But the real marvel is how they work **together** -- because no system can function alone.
+Your body’s systems hand things on to one another. There are four kinds of hand-over: a gas, food stuff, a message and a pull.
 
-Let's trace a simple scenario: **you eat an apple and then go for a jog**.
+**Example: you climb a stair, or push a wheelchair up a ramp.** Your brain sends the order along nerves. Muscles pull on bones. The muscles use sugar that was stored from earlier meals, not from the apple of a minute ago.
 
-First, your **digestive system** breaks the apple down. Your teeth (part of the skeletal system) crush it. Your salivary glands start chemical digestion. Your stomach churns it with acid. Your small intestine absorbs the sugars, vitamins, and other nutrients into your bloodstream. But who tells the stomach to produce acid and the intestines to contract? The **nervous system**, sending signals automatically through smooth muscles you don't consciously control.
+For a short time they manage with little oxygen. Then they need more. Carbon dioxide, a waste gas, rises in the blood. The **brain stem**, the lowest part of the brain, notices. You breathe more deeply, and your heart beats faster. The lungs give oxygen to the blood, and the blood brings it to the muscle.
 
-Now those nutrients are in your blood. Your **circulatory system** -- heart pumping, arteries and veins carrying blood -- delivers those sugars to your muscle cells. But muscle cells can't use sugar for energy without oxygen. So your **respiratory system** is pulling air into your lungs, where oxygen crosses into the blood. The circulatory system now carries both fuel (sugar from the apple) and oxygen to your leg muscles.
+Muscles also give off heat. The brain notices, and the skin sweats. At the top you rest, and all of it slows down again.
 
-When you start jogging, your **muscular system** contracts your leg muscles, pulling on bones at joints (your **skeletal system** provides the rigid framework). The effort requires more energy and more oxygen, so your nervous system signals your heart to beat faster (more blood flow), your lungs to breathe harder (more oxygen intake), and your sweat glands in your **skin** to start cooling you down as your muscles generate heat.
+Look for loops in this. A **disturbance** moves a value, such as warmth, away from its usual range. A **sensor** notices. An **answer** works against the change, and it stops when the value is back.
 
-If any single system in this chain fails, the whole process breaks down. Without digestion, there's no fuel. Without respiration, there's no oxygen. Without circulation, fuel and oxygen can't reach the muscles. Without the nervous system, nothing is coordinated. Without the skeleton, muscles have nothing to pull on. Without skin, your body can't regulate its temperature.
+Keeping values in a range is called **homeostasis**. About 37 degrees Celsius, or 98.6 Fahrenheit, is a mean for the body’s warmth. It is a little lower in the morning and higher in the evening.
 
-This interdependence is the foundation of **homeostasis** -- your body's constant effort to maintain a stable internal environment. Body temperature stays near 98.6F even when it's cold outside or you're exercising hard. Blood sugar stays in a narrow range even after you eat a big meal. Oxygen levels stay steady even when demand changes. Multiple organ systems collaborate to keep these conditions stable, adjusting in real time through feedback loops. Understanding these connections is the key to understanding why health problems in one part of the body often cause symptoms in seemingly unrelated parts.
+What if one part is weak? With too few red blood cells, less oxygen goes everywhere. Legs tire and breath gets short, though legs and lungs are whole. Other parts step in: the heart beats faster. Glasses, medicine, a pump or **dialysis**, a machine that cleans the blood, can do a part of the work. Many people live well like that.
+
+There are more systems than these, such as hormones, the body’s defense and the kidneys.
+
+A sign can have many causes, so ask a doctor. If somebody struggles for each breath or passes out, call 911.

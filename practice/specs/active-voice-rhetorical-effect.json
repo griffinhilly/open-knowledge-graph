@@ -1,0 +1,755 @@
+{
+ "topic": "active-voice-rhetorical-effect",
+ "learner": "self",
+ "understand": {
+  "two": "one event, two views: The wind broke the window; The window was broken by the wind",
+  "front": "what stands at the front is what the sentence is about",
+  "agent": "the active form names the agent (the doer) first; the passive can name the agent late, with by, or not at all",
+  "hide": "an agent can also be missing without a passive: The vase broke; Mistakes happened",
+  "good": "the passive is a good choice when the agent is unknown, plain to all, or not the point: Our bike was stolen",
+  "duty": "when it matters who did it, name the agent: I broke the vase"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "finds where a sentence names the agent, if at all"
+  },
+  "task": {
+   "claim": "produce",
+   "does": "chooses the version that does what a note asks for"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "compares two reports of one event"
+  },
+  "sorry": {
+   "claim": "transfer",
+   "does": "writes an apology that names the agent"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "subject-taken-for-doer": {
+   "looks": "takes the subject for the agent",
+   "suggests": "true in most sentences",
+   "next": "ask: does the window do anything?"
+  },
+  "overlooks-by": {
+   "looks": "does not see the agent after “by”",
+   "suggests": "the phrase with “by” is easy to skip",
+   "next": "read to the end: by whom?"
+  },
+  "adds-a-doer": {
+   "looks": "finds an agent that is not in the sentence",
+   "suggests": "may know or guess who it was",
+   "next": "put your finger on the name"
+  },
+  "misses-the-doer-rule": {
+   "looks": "does the wrong thing with the agent",
+   "suggests": "may stop after the first half of the note",
+   "next": "read the note once more: name the agent, or leave them out?"
+  },
+  "misses-the-first-place": {
+   "looks": "chooses a version that begins with something else",
+   "suggests": "may look only at the facts",
+   "next": "what does the note want at the front?"
+  },
+  "changes-the-event": {
+   "looks": "chooses another event",
+   "suggests": "may see only the known words",
+   "next": "who did what to whom?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-doer",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "where",
+    "groups": {
+     "s": "active: the agent is the subject",
+     "l": "passive: the agent stands after “by”",
+     "n": "the agent is not named"
+    },
+    "items": [
+     {
+      "t": "The wind broke the kitchen window.",
+      "g": "s",
+      "e": {
+       "l": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "My brother has lost the key again.",
+      "g": "s",
+      "e": {
+       "l": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "A goat ate the mayor’s speech.",
+      "g": "s",
+      "e": {
+       "l": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "In the night a fox opened the gate.",
+      "g": "s",
+      "e": {
+       "l": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "You forgot the salt.",
+      "g": "s",
+      "e": {
+       "l": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The twins had hidden the drum.",
+      "g": "s",
+      "e": {
+       "l": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "We made a mistake with the date.",
+      "g": "s",
+      "e": {
+       "l": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The rain ruined the paper hats.",
+      "g": "s",
+      "e": {
+       "l": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Her cousin closed the window.",
+      "g": "s",
+      "e": {
+       "l": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "By noon the crew had mended the sail.",
+      "g": "s",
+      "e": {
+       "l": "wrong-group",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The kitchen window was broken by the wind.",
+      "g": "l",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "n": "overlooks-by"
+      }
+     },
+     {
+      "t": "The bridge was built by two sisters.",
+      "g": "l",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "n": "overlooks-by"
+      }
+     },
+     {
+      "t": "Has the key been found by your brother?",
+      "g": "l",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "n": "overlooks-by"
+      }
+     },
+     {
+      "t": "Eaten by a goat, the mayor’s speech was gone.",
+      "g": "l",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "n": "overlooks-by"
+      }
+     },
+     {
+      "t": "This is a song written by a sailor.",
+      "g": "l",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "n": "overlooks-by"
+      }
+     },
+     {
+      "t": "The last word was said by the judge.",
+      "g": "l",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "n": "overlooks-by"
+      }
+     },
+     {
+      "t": "The feast had to be canceled by the committee.",
+      "g": "l",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "n": "overlooks-by"
+      }
+     },
+     {
+      "t": "In the night, the gate was opened by a fox.",
+      "g": "l",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "n": "overlooks-by"
+      }
+     },
+     {
+      "t": "The sail, mended by the crew before noon, held.",
+      "g": "l",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "n": "overlooks-by"
+      }
+     },
+     {
+      "t": "Nobody was woken by the thief.",
+      "g": "l",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "n": "overlooks-by"
+      }
+     },
+     {
+      "t": "The kitchen window was broken.",
+      "g": "n",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "l": "adds-a-doer"
+      }
+     },
+     {
+      "t": "The key has been lost again.",
+      "g": "n",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "l": "adds-a-doer"
+      }
+     },
+     {
+      "t": "The vase fell and broke.",
+      "g": "n",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "l": "adds-a-doer"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "In the night the gate opened.",
+      "g": "n",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "l": "adds-a-doer"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Mistakes were made with the date.",
+      "g": "n",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "l": "adds-a-doer"
+      }
+     },
+     {
+      "t": "The old map was found by the river.",
+      "g": "n",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "l": "adds-a-doer"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The sail was mended by noon.",
+      "g": "n",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "l": "adds-a-doer"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "An error occurred while the file was saved.",
+      "g": "n",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "l": "adds-a-doer"
+      }
+     },
+     {
+      "t": "The paper hats were ruined.",
+      "g": "n",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "l": "adds-a-doer"
+      }
+     },
+     {
+      "t": "The letter disappeared from the desk.",
+      "g": "n",
+      "e": {
+       "s": "subject-taken-for-doer",
+       "l": "adds-a-doer"
+      },
+      "w": "w5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "do-what-the-note-asks",
+   "can": "task",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "task",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two sisters built the bridge. Note: begin with the bridge and name the builders.",
+      "a": "The bridge was built by two sisters.",
+      "no": {
+       "The bridge was built long ago.": "misses-the-doer-rule",
+       "Two sisters built the bridge.": "misses-the-first-place"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A fox opened the gate. Note: begin with the gate; do not say who it was.",
+      "a": "The gate was opened.",
+      "no": {
+       "The gate was opened by a fox.": "misses-the-doer-rule",
+       "A fox did it.": "misses-the-first-place"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The vase was broken. Note: Leo did it; put him first.",
+      "a": "Leo broke the vase.",
+      "no": {
+       "The vase was broken by Leo.": "misses-the-first-place",
+       "The vase broke.": "misses-the-doer-rule"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Somebody stole our bike. Note: nobody knows who; begin with the bike.",
+      "a": "Our bike was stolen.",
+      "no": {
+       "A thief stole it.": "misses-the-first-place",
+       "Our bike was stolen by us.": "changes-the-event"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The feast was canceled. Note: say who decided it, and put them first.",
+      "a": "The committee canceled the feast.",
+      "no": {
+       "The feast was canceled by the committee.": "misses-the-first-place",
+       "The feast was canceled for good reasons.": "misses-the-doer-rule"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The nurse saved the baby bird. Note: the story is about the bird.",
+      "a": "The baby bird was saved by the nurse.",
+      "no": {
+       "The nurse saved the baby bird.": "misses-the-first-place",
+       "The baby bird saved the nurse.": "changes-the-event"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Mistakes were made. Note: we made them, so say it at the start.",
+      "a": "We made mistakes.",
+      "no": {
+       "Mistakes were made by us.": "misses-the-first-place",
+       "It went wrong.": "misses-the-doer-rule"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A goat ate the speech. Note: keep the surprise for the end.",
+      "a": "The speech was eaten by a goat.",
+      "no": {
+       "A goat ate the whole speech.": "misses-the-first-place",
+       "The speech was eaten.": "misses-the-doer-rule"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The window was left open. Note: Ana did it and wants to say so herself.",
+      "a": "I left the window open.",
+      "no": {
+       "The window was left open by me.": "misses-the-first-place",
+       "Somebody left the window open.": "misses-the-doer-rule"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The guard dog found the ring. Note: the ring is the news; name the finder.",
+      "a": "The ring was found by the guard dog.",
+      "no": {
+       "The ring was found at last.": "misses-the-doer-rule",
+       "The guard dog found a ring.": "misses-the-first-place"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "They grow rice here. Note: begin with rice; nobody asks who they are.",
+      "a": "Rice is grown here.",
+      "no": {
+       "Rice is grown here by them.": "misses-the-doer-rule",
+       "They grow it.": "misses-the-first-place"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The judge gave Rosa the prize. Note: begin with Rosa; the judge is not the point.",
+      "a": "Rosa was given the prize.",
+      "no": {
+       "Rosa gave the prize.": "changes-the-event",
+       "Rosa was given the prize by the judge.": "misses-the-doer-rule"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The cook burned the soup. Note: spare the cook; begin with the soup.",
+      "a": "The soup was burned.",
+      "no": {
+       "The soup was burned by the cook.": "misses-the-doer-rule",
+       "The cook did it.": "misses-the-first-place"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Zara scored the last goal. Note: the report is about Zara.",
+      "a": "Zara scored the last goal.",
+      "no": {
+       "The last goal was scored by Zara.": "misses-the-first-place",
+       "Zara saw the last goal.": "changes-the-event"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Someone has painted the door red. Note: the door is the news; the painter is unknown.",
+      "a": "The door has been painted red.",
+      "no": {
+       "Someone has painted a red door.": "misses-the-first-place",
+       "The door has painted someone red.": "changes-the-event"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The guide lost two tickets. Note: he should own up; he is the writer.",
+      "a": "I lost two tickets.",
+      "no": {
+       "Tickets got lost.": "misses-the-doer-rule",
+       "Two tickets were lost by me.": "misses-the-first-place"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The tower was finished in 1890. Note: add the builder, Ada Holm, but keep the tower first.",
+      "a": "The tower was finished by Ada Holm in 1890.",
+      "no": {
+       "Ada Holm finished the tower in 1890.": "misses-the-first-place",
+       "The tower was finished in 1890 by its builder.": "misses-the-doer-rule"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The children fed the seals. Note: the sign is a rule for all; no children in it.",
+      "a": "The seals must not be fed.",
+      "no": {
+       "The seals must not be fed by children.": "misses-the-doer-rule",
+       "Children must not feed the seals.": "misses-the-first-place"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The plan failed. Note: tell who made it fail; put them first.",
+      "a": "The neighbors stopped the plan.",
+      "no": {
+       "The plan was stopped by the neighbors.": "misses-the-first-place",
+       "The plan failed because of many things.": "misses-the-doer-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Tunde invented the machine. Note: a page on inventors.",
+      "a": "Tunde invented the machine.",
+      "no": {
+       "The machine was invented by Tunde.": "misses-the-first-place",
+       "Tunde was invented by the machine.": "changes-the-event"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Tunde invented the machine. Note: a page on machines; keep the name.",
+      "a": "The machine was invented by Tunde.",
+      "no": {
+       "Tunde invented the machine.": "misses-the-first-place",
+       "The machine was invented long ago.": "misses-the-doer-rule"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The clerk will answer all letters. Note: the letters matter; no clerk, please.",
+      "a": "All letters will be answered.",
+      "no": {
+       "All letters will be answered by the clerk.": "misses-the-doer-rule",
+       "The clerk will answer.": "misses-the-first-place"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "My aunt taught me to swim. Note: the text is about you.",
+      "a": "I was taught to swim by my aunt.",
+      "no": {
+       "My aunt taught me to swim well.": "misses-the-first-place",
+       "I taught my aunt to swim.": "changes-the-event"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The rope broke. Note: say what did it, and begin with that.",
+      "a": "A sharp rock cut the rope.",
+      "no": {
+       "The rope was cut by a sharp rock.": "misses-the-first-place",
+       "The rope broke because it was old and thin.": "misses-the-doer-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-reports-of-one-morning",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "During the ball game a window was broken. The office was informed.",
+      "b": "Leo’s ball broke a window. Ana told the office.",
+      "e": "a broken window"
+     },
+     {
+      "a": "The cake for the feast was dropped. It was replaced.",
+      "b": "The baker dropped the cake for the feast. Then he baked a new one all night.",
+      "e": "a dropped cake"
+     },
+     {
+      "a": "The gate had been left open. Three goats were found in the library.",
+      "b": "The keeper left the gate open. Two students found three goats in the library.",
+      "e": "an open gate"
+     },
+     {
+      "a": "The wrong date was printed. Sixty people were sent home.",
+      "b": "Our team printed the wrong date. The guard sent sixty people home.",
+      "e": "a wrong date"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two reports about {e}: 1 “{a}” 2 “{b}”",
+   "ask": "what does the second tell that the first leaves out? | who would like the first one better, and who the second? | is the first one a lie? find words for what it does | now argue the other side: give two fair reasons for writing the first one, for example: nobody knows yet, or the name does not matter to the reader | write a third report that is fair to all: which agents do you name, which do you leave out, and why?",
+   "watch": [
+    {
+     "see": "says that the first is always dishonest",
+     "means": "it leaves something out; the reason may be good",
+     "next": "ask: did the writer know? did the reader need it?"
+    },
+    {
+     "see": "says that the second is always better",
+     "means": "it may blame somebody in public",
+     "next": "ask: would you print the name of a child?"
+    },
+    {
+     "see": "both reports name different facts",
+     "means": "then they are more than two views",
+     "next": "compare them line by line"
+    },
+    {
+     "see": "the third report has no reason for its choices",
+     "means": "a choice without a reason is a habit",
+     "next": "add “because”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "sorry-with-a-subject",
+   "can": "sorry",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a borrowed book fell into the pond",
+      "v": "The book got wet. We are sorry for any trouble.",
+      "x": "I dropped your book into the pond. I will buy you a new one."
+     },
+     {
+      "s": "a club forgot to invite one member",
+      "v": "It is regretted that not all members were invited.",
+      "x": "We forgot to invite you. That was our mistake. Please come and be our guest on Friday."
+     },
+     {
+      "s": "a shop sold sour milk",
+      "v": "Mistakes were made with some of the milk.",
+      "x": "We sold you sour milk. We did not check the date. Here is your money back."
+     },
+     {
+      "s": "a team left the hall dirty",
+      "v": "The hall was not left as it should have been.",
+      "x": "We left the hall dirty. We have cleaned it today."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "what happened: {s}. A weak apology: “{v}”",
+   "ask": "what is missing in it? find the agent, if you can | write an apology in three sentences: who did what; what it meant for the other one; what happens next | begin the first sentence with “I” or “We”; example: “{x}” | read both aloud to a partner, or to yourself in the role of the other one: which one would you accept? | write one sentence on when an apology may leave the agent out",
+   "watch": [
+    {
+     "see": "begins with “I” but blames the pond",
+     "means": "“I am sorry that the pond was there”",
+     "next": "ask: what did you do?"
+    },
+    {
+     "see": "three times sorry, no fact",
+     "means": "the heart is there, the event is not",
+     "next": "add: who did what"
+    },
+    {
+     "see": "the second sentence is about the writer",
+     "means": "easy to do",
+     "next": "ask: what was it like for the other one?"
+    },
+    {
+     "see": "the apology is longer than the event",
+     "means": "short is stronger",
+     "next": "cut it to three sentences"
+    }
+   ],
+   "safety": "made-up events; nobody has to tell a story of their own"
+  }
+ ],
+ "left_out": {
+  "is it passive or not": "passive-voice has the game",
+  "is the passive bad style": "no; when it helps is in the cards and the lesson",
+  "passive in science": "journals differ, and many now like we; not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/active_and_passive_voice/choosing_passive_voice.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/active_and_passive_voice/active_versus_passive_voice.html"
+ ],
+ "lines": {
+  "where": "the agent is the one who does it or causes it: where does the sentence name it?",
+  "where.s": "the subject is the agent: it does or causes the event",
+  "where.l": "the subject receives the action; the agent follows in a phrase with “by”",
+  "where.n": "the subject receives or undergoes the event; the agent is left out",
+  "where.w1": "“fell” and “broke” are active, but the vase undergoes the event; the agent is left out",
+  "where.w2": "“opened” is active, but the gate is only what moved; the agent is left out",
+  "where.w3": "“by the river” tells the place; the agent is left out",
+  "where.w4": "“by noon” tells the time; the agent is left out",
+  "where.w5": "“disappeared” is active, but nobody is named who took it; the agent is left out",
+  "task.i1": "an editor leaves a note: which version does what it asks?",
+  "task.i1.why": "passive: the bridge first, the sisters after “by”",
+  "task.i2": "an editor leaves a note: which version does what it asks?",
+  "task.i2.why": "without a phrase with “by”, the agent stays out",
+  "task.i3": "an editor leaves a note: which version does what it asks?",
+  "task.i3.why": "the agent as the subject, then what he did",
+  "task.i4": "an editor leaves a note: which version does what it asks?",
+  "task.i4.why": "the agent is unknown and can stay out",
+  "task.i5": "an editor leaves a note: which version does what it asks?",
+  "task.i5.why": "the committee becomes the subject",
+  "task.i6": "an editor leaves a note: which version does what it asks?",
+  "task.i6.why": "the story’s main figure takes the first place",
+  "task.i7": "an editor leaves a note: which version does what it asks?",
+  "task.i7.why": "“we” as the subject takes the blame",
+  "task.i8": "an editor leaves a note: which version does what it asks?",
+  "task.i8.why": "the last word is the surprise",
+  "task.i9": "an editor leaves a note: which version does what it asks?",
+  "task.i9.why": "Ana speaks, so “I” is the subject and the agent",
+  "task.i10": "an editor leaves a note: which version does what it asks?",
+  "task.i10.why": "passive: the news first, the finder after “by”",
+  "task.i11": "an editor leaves a note: which version does what it asks?",
+  "task.i11.why": "“they” tells nothing here, so it can go",
+  "task.i12": "an editor leaves a note: which version does what it asks?",
+  "task.i12.why": "Rosa gets the prize and stands first",
+  "task.i13": "an editor leaves a note: which version does what it asks?",
+  "task.i13.why": "passive: the soup first, and no “by”",
+  "task.i14": "an editor leaves a note: which version does what it asks?",
+  "task.i14.why": "the first version was right already: she is the agent and the subject",
+  "task.i15": "an editor leaves a note: which version does what it asks?",
+  "task.i15.why": "the unknown “someone” can go",
+  "task.i16": "an editor leaves a note: which version does what it asks?",
+  "task.i16.why": "“I” at the front names the agent at once",
+  "task.i17": "an editor leaves a note: which version does what it asks?",
+  "task.i17.why": "the tower stays first, and the name comes after “by”",
+  "task.i18": "an editor leaves a note: which version does what it asks?",
+  "task.i18.why": "a rule for everybody needs no agent",
+  "task.i19": "an editor leaves a note: which version does what it asks?",
+  "task.i19.why": "the neighbors are the agents and go to the front",
+  "task.i20": "an editor leaves a note: which version does what it asks?",
+  "task.i20.why": "the page is about people, so the inventor stands first",
+  "task.i21": "an editor leaves a note: which version does what it asks?",
+  "task.i21.why": "the page is about machines, so the machine stands first",
+  "task.i22": "an editor leaves a note: which version does what it asks?",
+  "task.i22.why": "passive: letters first, no “by”",
+  "task.i23": "an editor leaves a note: which version does what it asks?",
+  "task.i23.why": "passive: “I” at the front, the aunt after “by”",
+  "task.i24": "an editor leaves a note: which version does what it asks?",
+  "task.i24.why": "the rock is what did it, so it goes to the front"
+ }
+}

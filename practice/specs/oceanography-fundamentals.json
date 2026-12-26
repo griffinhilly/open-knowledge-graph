@@ -1,0 +1,828 @@
+{
+ "topic": "oceanography-fundamentals",
+ "learner": "self",
+ "understand": {
+  "four": "physical oceanography: how water moves, warms and carries waves; chemical: what is dissolved in it; biological: what lives there; geological: the sea floor and its mud",
+  "link": "most questions about the sea need more than one of them",
+  "chain": "example: wind pushes surface water away from a coast, cold water with nutrients wells up, tiny algae grow, fish follow",
+  "heat": "water needs much heat to warm by one degree, and there is much of it: the sea warms and cools slowly and evens out the climate of coasts",
+  "size": "about 71 percent of the surface, about 97 percent of the water, about 3.7 km deep on average"
+ },
+ "can": {
+  "branch": {
+   "claim": "recognize",
+   "does": "tells which branch of oceanography a question belongs to first"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "builds chains of causes across the branches"
+  },
+  "scene": {
+   "claim": "transfer",
+   "does": "explains one scene with all four branches and links them"
+  },
+  "coast": {
+   "claim": "explain",
+   "does": "explains a yearly temperature curve with the slow sea"
+  }
+ },
+ "errors": {
+  "says-physics": {
+   "looks": "takes it for physics",
+   "suggests": "may think of anything that moves",
+   "next": "does it ask how water moves or warms?"
+  },
+  "says-chemistry": {
+   "looks": "takes it for chemistry",
+   "suggests": "may think of anything measured in a sample",
+   "next": "does it ask what is dissolved?"
+  },
+  "says-biology": {
+   "looks": "takes it for biology",
+   "suggests": "the sea makes one think of fish",
+   "next": "is it about living things themselves?"
+  },
+  "says-geology": {
+   "looks": "takes it for geology",
+   "suggests": "may think of anything deep down",
+   "next": "is it about the sea floor?"
+  },
+  "skips-a-link": {
+   "looks": "leaves out a step",
+   "suggests": "knows the ends, not the middle",
+   "next": "what comes between the two?"
+  },
+  "turns-the-cause-round": {
+   "looks": "takes the result for the cause",
+   "suggests": "the two go together",
+   "next": "which was there first?"
+  },
+  "thinks-water-warms-fast": {
+   "looks": "lets the sea warm and cool like land",
+   "suggests": "may think of a puddle",
+   "next": "which needs more heat for one degree?"
+  },
+  "takes-warm-water-for-rich": {
+   "looks": "thinks that warm water has most life",
+   "suggests": "tropical reefs are famous",
+   "next": "where do nutrients come from?"
+  },
+  "misreads-the-size": {
+   "looks": "misjudges how large or deep the sea is",
+   "suggests": "hard to picture",
+   "next": "71 of 100 parts of the surface, 97 of 100 parts of the water"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-branch",
+   "can": "branch",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "branch",
+    "groups": {
+     "p": "physical",
+     "c": "chemical",
+     "b": "biological",
+     "g": "geological"
+    },
+    "items": [
+     {
+      "t": "How long does a storm need to raise high waves?",
+      "g": "p",
+      "e": {
+       "c": "says-chemistry",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Why does the Gulf Stream run along the coast and not across?",
+      "g": "p",
+      "e": {
+       "c": "says-chemistry",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "How much heat does the sea take up in a summer?",
+      "g": "p",
+      "e": {
+       "c": "says-chemistry",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "At what hour will high tide reach the harbor?",
+      "g": "p",
+      "e": {
+       "c": "says-chemistry",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "How fast does sound travel at a depth of 1,000 meters?",
+      "g": "p",
+      "e": {
+       "c": "says-chemistry",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Why does cold salty water sink near Greenland?",
+      "g": "p",
+      "e": {
+       "c": "says-chemistry",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Which way will an oil slick drift?",
+      "g": "p",
+      "e": {
+       "c": "says-chemistry",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "How many grams of salt are in a kilogram of this water?",
+      "g": "c",
+      "e": {
+       "p": "says-physics",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "How much oxygen is dissolved at 500 meters?",
+      "g": "c",
+      "e": {
+       "p": "says-physics",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Does the sea become more acidic as it takes up carbon dioxide?",
+      "g": "c",
+      "e": {
+       "p": "says-physics",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "How much nitrate is left after the spring bloom?",
+      "g": "c",
+      "e": {
+       "p": "says-physics",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Is there lead in the water off this harbor?",
+      "g": "c",
+      "e": {
+       "p": "says-physics",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Which ions make up most of the salt?",
+      "g": "c",
+      "e": {
+       "p": "says-physics",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "How much of the carbon in the sea is in dissolved form?",
+      "g": "c",
+      "e": {
+       "p": "says-physics",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "What do young eels eat on their long way?",
+      "g": "b",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "g": "says-geology"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "How many tiny algae grow in a liter in May?",
+      "g": "b",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "g": "says-geology"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "How do whales find each other over long distances?",
+      "g": "b",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "g": "says-geology"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Why do corals lose their color in hot summers?",
+      "g": "b",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "g": "says-geology"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Which fish give off their own light?",
+      "g": "b",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "g": "says-geology"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "How fast do kelp forests grow back after a storm?",
+      "g": "b",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "g": "says-geology"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Who eats the dead whale on the sea floor?",
+      "g": "b",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "g": "says-geology"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "How old is the rock at the ridge in the middle of the Atlantic?",
+      "g": "g",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "b": "says-biology"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "How thick is the mud on the deep sea floor?",
+      "g": "g",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "b": "says-biology"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Why are there trenches along the edge of some plates?",
+      "g": "g",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "b": "says-biology"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Which layers does a drill core from the shelf show?",
+      "g": "g",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "b": "says-biology"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "How did this underwater mountain form?",
+      "g": "g",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "b": "says-biology"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Where did the slope slide and leave a scar?",
+      "g": "g",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "b": "says-biology"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "From which desert does the dust in this deep-sea clay come?",
+      "g": "g",
+      "e": {
+       "p": "says-physics",
+       "c": "says-chemistry",
+       "b": "says-biology"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "How much phosphate does the rising water carry?",
+      "g": "c",
+      "e": {
+       "p": "says-physics",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "How far down does a winter storm stir the water?",
+      "g": "p",
+      "e": {
+       "c": "says-chemistry",
+       "b": "says-biology",
+       "g": "says-geology"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows-from-what",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "chain",
+    "items": [
+     {
+      "id": "i1",
+      "a": "colder water from below",
+      "no": {
+       "warmer water from the south": "thinks-water-warms-fast",
+       "nothing, a dent stays": "skips-a-link"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "it brings nutrients into the light",
+      "no": {
+       "it is warmer than the rest of the sea": "takes-warm-water-for-rich",
+       "the wind blows seeds in": "skips-a-link"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "fewer fish",
+      "no": {
+       "more fish, as it is warm": "takes-warm-water-for-rich",
+       "no change, since fish do not feel wind": "skips-a-link"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "wind, nutrients, algae, fish",
+      "no": {
+       "algae, wind, fish, nutrients": "turns-the-cause-round",
+       "fish, algae, nutrients, wind": "turns-the-cause-round"
+      }
+     },
+     {
+      "id": "i5",
+      "a": "biological oceanography",
+      "no": {
+       "physical oceanography": "says-physics",
+       "geological oceanography": "says-geology"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "few algae and few nutrients",
+      "no": {
+       "very many algae": "takes-warm-water-for-rich",
+       "very much dissolved salt": "says-chemistry"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "the inland city",
+      "no": {
+       "the one by the sea": "thinks-water-warms-fast",
+       "the gap is equal, as the sun is the same": "skips-a-link"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "the rock, about five times as much",
+      "no": {
+       "the water, about five times as much": "thinks-water-warms-fast",
+       "both by the same, as the heat is equal": "skips-a-link"
+      },
+      "show": "Water needs 4,184 J per kilogram and degree, granite 790."
+     },
+     {
+      "id": "i9",
+      "a": "August or September",
+      "no": {
+       "June, right on the longest day": "thinks-water-warms-fast",
+       "April, in spring": "thinks-water-warms-fast"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "wind mixes the heat down many meters",
+      "no": {
+       "it reflects nearly all of the sunlight": "skips-a-link",
+       "it is always cold below": "turns-the-cause-round"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "it can take up very much heat",
+      "no": {
+       "no heat from the air gets into water": "skips-a-link",
+       "it is cooled by fish and ice": "skips-a-link"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "about 97",
+      "no": {
+       "about 71": "misreads-the-size",
+       "about 50": "misreads-the-size"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "less than a thousandth",
+      "no": {
+       "about a tenth": "misreads-the-size",
+       "about a half": "misreads-the-size"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "what lived above when the mud formed",
+      "no": {
+       "that algae live down in the mud and grow": "says-biology",
+       "that the water was salty there": "says-chemistry"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "a drier or windier time",
+      "no": {
+       "more fish and whales at that time": "says-biology",
+       "a deeper sea": "misreads-the-size"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "chemists and biologists together",
+      "no": {
+       "geologists alone": "says-geology",
+       "nobody, since gases do not dissolve": "skips-a-link"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "food and water temperature through the year",
+      "no": {
+       "the color of the ship": "skips-a-link",
+       "the depth of the whole ocean around it": "misreads-the-size"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "oxygen in the deep water",
+      "no": {
+       "salt in the deep water of the bay": "says-chemistry",
+       "light on land": "skips-a-link"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "they leave or die",
+      "no": {
+       "they grow faster on all the algae": "skips-a-link",
+       "they breathe air instead": "says-biology"
+      },
+      "show": "Oxygen near the bottom is nearly gone."
+     },
+     {
+      "id": "i20",
+      "a": "it takes up more sunlight",
+      "no": {
+       "it reflects more of the sunlight": "turns-the-cause-round",
+       "light passes to the sea floor": "misreads-the-size"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "waves and the shape of the floor",
+      "no": {
+       "only a list of its animals": "says-biology",
+       "only the amount of salt in the water": "says-chemistry"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "where warm water lies on cold",
+      "no": {
+       "how many fish there are": "says-biology",
+       "how much oxygen is in the water": "says-chemistry"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "water, its salts and the sea floor",
+      "no": {
+       "nothing at all": "says-biology",
+       "only the plants of the shallow sea": "says-biology"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "rising deep water feeds the algae",
+      "no": {
+       "fish cannot live and breed in warm water": "takes-warm-water-for-rich",
+       "cold water holds more salt": "says-chemistry"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-scene-four-ways",
+   "can": "scene",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A cold strip of sea off Peru is full of anchovies.",
+      "p": "wind drives surface water away, deep water rises",
+      "c": "it carries nitrate and phosphate",
+      "b": "algae grow, small animals and anchovies eat along the chain",
+      "g": "remains of the algae sink and pile up in layers on the shelf"
+     },
+     {
+      "s": "A coral reef turns white after a hot summer.",
+      "p": "a long calm heat wave warms the shallow water",
+      "c": "warm water holds less oxygen",
+      "b": "the corals lose the algae that feed them",
+      "g": "without living corals the reef is worn down and grows no more"
+     },
+     {
+      "s": "A bay is green in spring and smells bad in summer.",
+      "p": "warm, light water lies on top and hardly mixes",
+      "c": "fertilizer from rivers feeds algae; rotting uses up the oxygen",
+      "b": "a bloom, then animals near the bottom leave or die",
+      "g": "black mud without burrows is laid down"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper, four colors",
+   "setup": "{s}",
+   "ask": "write one or two sentences for each branch before you look | compare: physics: {p}; chemistry: {c}; biology: {b}; geology: {g} | draw arrows: which leads to which? | take one arrow away: what would no longer happen? | write one question that a single branch cannot answer",
+   "watch": [
+    {
+     "see": "you have three branches and an empty corner",
+     "means": "often the floor is forgotten",
+     "next": "what sinks down, and what lies there?"
+    },
+    {
+     "see": "your arrows all start at the fish",
+     "means": "begin with what drives it: wind, heat or rivers",
+     "next": "then follow the food"
+    },
+    {
+     "see": "you name the branches but no causes",
+     "means": "each sentence needs a because",
+     "next": "why is there more food here than elsewhere?"
+    },
+    {
+     "see": "you find a link that is not in the list",
+     "means": "good, if you can give a reason",
+     "next": "how could a ship test it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "coast-or-inland",
+   "can": "coast",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "coldest month 10 °C, warmest 17",
+      "b": "coldest month −2 °C, warmest 25",
+      "w": "A lies by the sea: gap 7 degrees against 27"
+     },
+     {
+      "a": "coldest month −9 °C, warmest 22",
+      "b": "coldest month 4 °C, warmest 16",
+      "w": "B lies by the sea: gap 12 degrees against 31"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a table of monthly means for your own town if you can get one",
+   "setup": "two made-up towns at the same latitude | town A: {a} | town B: {b}",
+   "ask": "work out the gap for each | which one lies by the sea? check: {w} | explain in three steps: what does the sea do in summer, what in winter, why so slowly? | somebody explains it like this: “The sea is always warmer than the land.” what is wrong? | in which month would you expect the warmest day in each town?",
+   "watch": [
+    {
+     "see": "you go by the warmer summer",
+     "means": "the gap counts, not one month",
+     "next": "subtract"
+    },
+    {
+     "see": "you say that water keeps the coast warm",
+     "means": "in winter yes; and in summer?",
+     "next": "it keeps it cooler"
+    },
+    {
+     "see": "you ask why some coasts have cold winters all the same",
+     "means": "if the wind comes from the land, the sea helps little",
+     "next": "look which way the wind blows most"
+    },
+    {
+     "see": "you bring in height or cloud",
+     "means": "good, both matter too",
+     "next": "how would you choose two towns for a fair comparison?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition": "which-branch",
+  "chains of causes": "what-follows-from-what",
+  "new place": "one-scene-four-ways",
+  "find the error": "coast-or-inland"
+ },
+ "left_out": {
+  "currents and circulation in detail": "ocean topics that follow",
+  "climate change": "one item and one line"
+ },
+ "sources": [
+  "https://oceanservice.noaa.gov/facts/oceanwater.html",
+  "https://oceanservice.noaa.gov/facts/upwelling.html",
+  "https://en.wikipedia.org/wiki/Ocean",
+  "https://en.wikipedia.org/wiki/Oceanography",
+  "https://en.wikipedia.org/wiki/Table_of_specific_heat_capacities",
+  "https://oceanservice.noaa.gov/facts/coral_bleach.html (opened)",
+  "https://oceanservice.noaa.gov/facts/deadzone.html (opened)",
+  "https://oceanservice.noaa.gov/facts/ninonina.html (opened)",
+  "https://en.wikipedia.org/wiki/Humboldt_Current (opened)",
+  "layered sediment with diatoms and organic carbon on the shelf of Peru, 3,000 years: https://meetingorganizer.copernicus.org/EGU2016/EGU2016-10794.pdf (opened)"
+ ],
+ "lines": {
+  "branch": "which branch does this question belong to first?",
+  "branch.p": "it asks how water moves, warms or carries waves",
+  "branch.c": "it asks what is dissolved in the water",
+  "branch.b": "it asks about living things",
+  "branch.g": "it asks about the sea floor",
+  "branch.r1": "waves and wind",
+  "branch.r2": "the path of a current",
+  "branch.r3": "heat in water",
+  "branch.r4": "tides are a motion of water",
+  "branch.r5": "sound is a wave in water",
+  "branch.r6": "sinking is a motion, driven by density",
+  "branch.r7": "drift with wind and currents",
+  "branch.r8": "dissolved salt",
+  "branch.r9": "a dissolved gas",
+  "branch.r10": "what a gas does once dissolved",
+  "branch.r11": "nitrate is a dissolved nutrient",
+  "branch.r12": "a trace of a dissolved metal",
+  "branch.r13": "sodium and chloride, to begin with",
+  "branch.r14": "nearly all of it",
+  "branch.r15": "food of an animal",
+  "branch.r16": "counting living things",
+  "branch.r17": "behavior of animals",
+  "branch.r18": "they lose the algae that live in them",
+  "branch.r19": "living things in the dark",
+  "branch.r20": "growth of living things",
+  "branch.r21": "animals, though on the bottom",
+  "branch.r22": "the age of the sea floor",
+  "branch.r23": "what has settled there",
+  "branch.r24": "shape and motion of the floor",
+  "branch.r25": "layers of sediment",
+  "branch.r26": "an old volcano, mostly",
+  "branch.r27": "the shape of the floor",
+  "branch.r28": "the origin of a sediment",
+  "chain.i1": "wind pushes surface water away from a coast. what comes up in its place?",
+  "chain.i1.why": "this is called upwelling",
+  "chain.i2": "why do tiny algae grow so well where deep water wells up?",
+  "chain.i2.why": "dead matter has sunk and been broken down below",
+  "chain.i3": "off Peru the wind that drives the upwelling dies down for months. what do the fishers notice?",
+  "chain.i3.why": "less upwelling, fewer nutrients, fewer algae, less food",
+  "chain.i4": "put into order: fish, wind, nutrients, algae.",
+  "chain.i4.why": "wind moves water, water carries nutrients, algae use them, fish eat along the chain",
+  "chain.i5": "which branch explains only the last step from algae to fish?",
+  "chain.i5.why": "who eats whom is biology",
+  "chain.i6": "the water of a tropical sea is clear and blue. what does it tell?",
+  "chain.i6.why": "algae make water green and murky; clear water is poor in them",
+  "chain.i7": "San Francisco lies by the sea, another city at the same latitude far inland. which has the larger gap between summer and winter?",
+  "chain.i7.why": "the sea warms and cools slowly",
+  "chain.i8": "equal heat goes into equal masses of water and rock. which gets warmer?",
+  "chain.i8.why": "4,184 ÷ 790 is about 5.3",
+  "chain.i9": "in which month is a northern sea usually warmest at its surface?",
+  "chain.i9.why": "it goes on taking in heat after the longest day",
+  "chain.i10": "why does the sea warm more slowly than land, apart from needing more heat per kilogram?",
+  "chain.i10.why": "on land only a thin layer warms in a day",
+  "chain.i11": "the air grows warmer over decades. why does the sea lag behind?",
+  "chain.i11.why": "large mass, much heat for each degree",
+  "chain.i12": "out of 100 liters of water on Earth, how many are in the ocean?",
+  "chain.i12.why": "71 is the share of the surface",
+  "chain.i13": "the ocean is 3.7 km deep on average. how thin is that beside the Earth's radius of 6,371 km?",
+  "chain.i13.why": "3.7 ÷ 6,371 is about 0.0006: like a film of water on a ball",
+  "chain.i14": "a survey finds shells of tiny algae in deep mud. what has geology learned from biology?",
+  "chain.i14.why": "the shells sank and were buried",
+  "chain.i15": "a drill core shows more dust from land in one layer. what might it say about the past?",
+  "chain.i15.why": "wind carries dust out to sea; so mud tells of climate",
+  "chain.i16": "carbon dioxide dissolves in the sea. who should study what it does to shells?",
+  "chain.i16.why": "the water changes, and living things build shells in it",
+  "chain.i17": "the same net, used in the same way, brings few fish in summer and many in winter; what should be looked at first?",
+  "chain.i17.why": "fish follow food and water",
+  "chain.i18": "river water full of fertilizer reaches a bay. algae bloom, die and rot. what becomes scarce?",
+  "chain.i18.why": "rotting uses up oxygen",
+  "chain.i19": "and what do the fish of that bay do?",
+  "chain.i19.why": "that is why such a place is called a dead zone",
+  "chain.i20": "a sea of ice melts in a warmer summer. the water is now darker than the ice was. what follows?",
+  "chain.i20.why": "and so it warms further",
+  "chain.i21": "a class wants to know why a beach loses sand every winter. what do they need?",
+  "chain.i21.why": "physics and geology meet here",
+  "chain.i22": "a ship measures only temperature, all the way down. which question can it answer?",
+  "chain.i22.why": "oxygen and life need instruments of their own",
+  "chain.i23": "somebody says that oceanography is the study of sea animals. what is missing?",
+  "chain.i23.why": "marine biology is one branch of four",
+  "chain.i24": "why do many good fishing grounds lie along coasts with cold water?",
+  "chain.i24.why": "cold at the surface is a sign of upwelling",
+  "branch.r29": "phosphate is a dissolved nutrient",
+  "branch.r30": "mixing is a motion of water"
+ }
+}

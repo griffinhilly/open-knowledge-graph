@@ -1,0 +1,869 @@
+{
+ "topic": "point-of-view-intro",
+ "learner": "self",
+ "understand": {
+  "two": "ask two questions: who tells it (I, or a voice outside)? whose thoughts do we get?",
+  "first": "first person: a character tells it with “I” and gives only the inside of that character",
+  "limited": "third person limited: he, she or they; we get the inside of one character only",
+  "omni": "third person omniscient: he, she or they; the narrator can tell the inside of several characters",
+  "guess": "a guess from outside is allowed: “He seemed angry” does not go into his head",
+  "effect": "the point of view decides what the reader knows, and when",
+  "author": "the narrator is not the author, also not when it says “I”"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "names the point of view of a passage by whose thoughts it gives"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the sentence that breaks the point of view: the error task"
+  },
+  "camera": {
+   "claim": "produce",
+   "does": "tells one scene from two points of view and keeps to each"
+  },
+  "know": {
+   "claim": "transfer",
+   "does": "chooses a point of view so that the reader knows a secret early or late"
+  }
+ },
+ "errors": {
+  "pronoun-in-speech": {
+   "looks": "goes by an “I” inside somebody’s speech",
+   "suggests": "the quotation marks are easy to pass over",
+   "next": "cover the speech: who is telling now?"
+  },
+  "two-people-two-minds": {
+   "looks": "takes two people in the scene for two minds",
+   "suggests": "may count the people instead of the thoughts",
+   "next": "whose thoughts or feelings are told from inside?"
+  },
+  "misses-a-second-mind": {
+   "looks": "does not notice that a second person’s inside is told",
+   "suggests": "may have settled on the main character",
+   "next": "look for a feeling or thought that belongs to somebody else"
+  },
+  "narrator-for-character": {
+   "looks": "takes the narrator outside for a character, or the other way round",
+   "suggests": "may think that a narrator must be a person in the story",
+   "next": "does the narrator say “I” outside of speech?"
+  },
+  "guess-for-thought": {
+   "looks": "takes a guess from outside for a look into the head",
+   "suggests": "both speak of a feeling",
+   "next": "could the watching character have seen or heard the sign?"
+  },
+  "anything-odd-breaks-it": {
+   "looks": "chooses a sentence because it is sudden or strange",
+   "suggests": "may look for bad style",
+   "next": "can the watching character know this? then it may stay"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-thoughts-do-we-get",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pov",
+    "groups": {
+     "f": "first person",
+     "l": "third person limited",
+     "o": "third person omniscient"
+    },
+    "items": [
+     {
+      "t": "The goat had eaten my homework. Miss Adu looked at the goat, then at me. She did not seem to believe either of us.",
+      "g": "f",
+      "e": {
+       "l": "narrator-for-character",
+       "o": "narrator-for-character"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Call me Ishmael. (Herman Melville, “Moby-Dick”)",
+      "g": "f",
+      "e": {
+       "l": "narrator-for-character",
+       "o": "narrator-for-character"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Grandfather never spoke about the island. We knew because he always switched the radio off.",
+      "g": "f",
+      "e": {
+       "l": "narrator-for-character",
+       "o": "narrator-for-character"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "They say that my brother built the boat. He held the nails. The rest was mine.",
+      "g": "f",
+      "e": {
+       "l": "narrator-for-character",
+       "o": "narrator-for-character"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Nobody asked me, so I tell it here: the lamp was already broken.",
+      "g": "f",
+      "e": {
+       "l": "narrator-for-character",
+       "o": "narrator-for-character"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You will not believe how small the queen is. She came up to my elbow.",
+      "g": "f",
+      "e": {
+       "l": "narrator-for-character",
+       "o": "narrator-for-character"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Rosa won, and we carried her through the rain. What she was thinking up there, I would give a lot to know.",
+      "g": "f",
+      "e": {
+       "l": "narrator-for-character",
+       "o": "narrator-for-character"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The door was locked. Behind it somebody was breathing. It took me a while to notice that it was me.",
+      "g": "f",
+      "e": {
+       "l": "narrator-for-character",
+       "o": "narrator-for-character"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Dear diary, the new boy has a parrot. It hates everybody but him, and it bit my sister.",
+      "g": "f",
+      "e": {
+       "l": "narrator-for-character",
+       "o": "narrator-for-character"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "It was cold in the tent. Ben said, “He is asleep.” I was not.",
+      "g": "f",
+      "e": {
+       "l": "narrator-for-character",
+       "o": "narrator-for-character"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Mina held the letter under the lamp. “I will not cry,” she said. She hoped that Leo had not heard it.",
+      "g": "l",
+      "e": {
+       "f": "pronoun-in-speech",
+       "o": "two-people-two-minds"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Omar counted his money. It would do. Beside him Tom whistled, and Omar wondered what he was so glad about.",
+      "g": "l",
+      "e": {
+       "f": "pronoun-in-speech",
+       "o": "two-people-two-minds"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The bus was full of strangers. Amir wished that one of them would ask him why he was carrying a swan.",
+      "g": "l",
+      "e": {
+       "f": "pronoun-in-speech",
+       "o": "two-people-two-minds"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The guard was coming nearer. Ida pressed herself against the wall. Her heart was so loud that he had to hear it, she thought.",
+      "g": "l",
+      "e": {
+       "f": "pronoun-in-speech",
+       "o": "two-people-two-minds"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "He had practiced the sentence all day. Now she stood before him with flour on her nose, and the sentence was gone.",
+      "g": "l",
+      "e": {
+       "f": "pronoun-in-speech",
+       "o": "two-people-two-minds"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Old Hana knew each stair by its sound. The seventh was new to her tonight. Someone had mended it.",
+      "g": "l",
+      "e": {
+       "f": "pronoun-in-speech",
+       "o": "two-people-two-minds"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The twins looked at Karim. He could never tell what those two were thinking, and he did not like it.",
+      "g": "l",
+      "e": {
+       "f": "pronoun-in-speech",
+       "o": "two-people-two-minds"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“We have to talk,” said Father. Lu looked at the floor. So he had found the shoe, then.",
+      "g": "l",
+      "e": {
+       "f": "pronoun-in-speech",
+       "o": "two-people-two-minds"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Vera waved until the train was gone. Then she could at last stop smiling. It had hurt.",
+      "g": "l",
+      "e": {
+       "f": "pronoun-in-speech",
+       "o": "two-people-two-minds"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The dog wanted to go left. Paul went right. But that bush on the left was important, thought the dog.",
+      "g": "l",
+      "e": {
+       "f": "pronoun-in-speech",
+       "o": "two-people-two-minds"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Ana thought that he was angry. He was only hungry, and was ashamed of it.",
+      "g": "o",
+      "e": {
+       "f": "narrator-for-character",
+       "l": "misses-a-second-mind"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The captain hoped for wind. The cook hoped that the captain would never learn about the beans.",
+      "g": "o",
+      "e": {
+       "f": "narrator-for-character",
+       "l": "misses-a-second-mind"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Neither of them slept. She was planning her escape, and he was trying to remember whether he had locked the gate.",
+      "g": "o",
+      "e": {
+       "f": "narrator-for-character",
+       "l": "misses-a-second-mind"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The whole village believed that the mayor was away. The mayor, under his bed, believed that the village would soon forget.",
+      "g": "o",
+      "e": {
+       "f": "narrator-for-character",
+       "l": "misses-a-second-mind"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Ben was sure that Lea had not seen his mistake. Lea had seen it, and she enjoyed it.",
+      "g": "o",
+      "e": {
+       "f": "narrator-for-character",
+       "l": "misses-a-second-mind"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "They shook hands. “A fool,” thought the one. “A thief,” thought the other.",
+      "g": "o",
+      "e": {
+       "f": "narrator-for-character",
+       "l": "misses-a-second-mind"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The baby wanted the moon. The mother wanted an hour of sleep. The moon, for its part, wanted nothing.",
+      "g": "o",
+      "e": {
+       "f": "narrator-for-character",
+       "l": "misses-a-second-mind"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Mr. Lind was proud of his speech. In the third row, his daughter was praying that it would end.",
+      "g": "o",
+      "e": {
+       "f": "narrator-for-character",
+       "l": "misses-a-second-mind"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "All four were afraid, and each believed that he was the only one.",
+      "g": "o",
+      "e": {
+       "f": "narrator-for-character",
+       "l": "misses-a-second-mind"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Jonas did not dare to ask her. She had been waiting for it since March and began to be cross.",
+      "g": "o",
+      "e": {
+       "f": "narrator-for-character",
+       "l": "misses-a-second-mind"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-sentence-breaks-it",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "slip",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Mina knocked and hoped for tea. Mr. Bell opened the door a crack.",
+      "a": "He was glad to see her, but hid it well.",
+      "no": {
+       "He seemed to have been asleep.": "guess-for-thought",
+       "A cat shot out between her feet.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Omar ran down to the pier, sure that he could still make it. The boat was already far out.",
+      "a": "On board, Lena found his cap.",
+      "no": {
+       "Somebody on deck was waving.": "guess-for-thought",
+       "He had forgotten his cap, too.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ruth lay with her eyes shut and tried to breathe like a sleeper. Her brother crept in.",
+      "a": "He put the ring under the red book.",
+      "no": {
+       "Something clinked on the shelf.": "anything-odd-breaks-it",
+       "A floorboard creaked under his feet.": "guess-for-thought"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "I met Karl at the bakery. He bought eleven rolls.",
+      "a": "He wondered whether I had seen the knife.",
+      "no": {
+       "He looked at me a little too long.": "guess-for-thought",
+       "Eleven! He lives alone.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The dog Bo longed for a walk. The big one put on his boots. Bo sat down by the door.",
+      "a": "The big one had an appointment with the dentist.",
+      "no": {
+       "The boots smelled of the wet wood and of fox.": "anything-odd-breaks-it",
+       "The big one was in a hurry today.": "guess-for-thought"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Lu was five and wished that she were taller. The grown-ups were whispering in the kitchen.",
+      "a": "Aunt Jo was ashamed of the plan.",
+      "no": {
+       "One word came again and again: farm.": "guess-for-thought",
+       "Aunt Jo’s spoon went round and round.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Hassan stood behind the curtain and did not dare to cough. Two men came in.",
+      "a": "The taller one had slept badly.",
+      "no": {
+       "The taller one yawned twice into his sleeve.": "guess-for-thought",
+       "One of them smelled of onions.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Vera laid the letter on her sister’s plate, felt sick about it and went to school.",
+      "a": "At noon her sister read it and turned pale.",
+      "no": {
+       "All day she saw that plate before her eyes.": "anything-odd-breaks-it",
+       "Her sister would find it at noon.": "guess-for-thought"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "They blindfolded me and led me up some stairs.",
+      "a": "The man in front of me smiled at the other.",
+      "no": {
+       "It smelled of paint and of apples.": "anything-odd-breaks-it",
+       "I counted nineteen steps.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ida’s ears burned. Her teacher read her essay and laid it aside.",
+      "a": "It had reminded him of his own youth.",
+      "no": {
+       "He took off his glasses and rubbed his eyes.": "guess-for-thought",
+       "Outside, somebody was mowing the lawn.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The phone rang at last. “Yes?” said Tom, and his heart beat faster. Nobody spoke.",
+      "a": "His mother, at the other end, bit her lip.",
+      "no": {
+       "Somebody was breathing at the other end.": "anything-odd-breaks-it",
+       "It had to be his mother, he thought.": "guess-for-thought"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The king did not trust that smile. His brother bowed low and brought him the cup.",
+      "a": "The brother had practiced this bow for weeks.",
+      "no": {
+       "The brother’s hand shook a little as he held it out.": "guess-for-thought",
+       "There was a fly in the cup.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Nadia hugged her friend, got on the bus and felt lonely at once.",
+      "a": "Her friend cried all the way home.",
+      "no": {
+       "Her friend’s coat had smelled of smoke.": "anything-odd-breaks-it",
+       "Her friend had looked close to tears.": "guess-for-thought"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "I fell asleep in the third row, during the slow part.",
+      "a": "The lady beside me wondered whether to wake me.",
+      "no": {
+       "When I woke up, everybody was standing.": "anything-odd-breaks-it",
+       "I must have snored; the lady beside me had moved.": "guess-for-thought"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Juan was thinking of his supper. The girl at the counter gave him his change.",
+      "a": "It was her first day, and she was proud.",
+      "no": {
+       "She counted it twice, with her lips moving.": "guess-for-thought",
+       "One of the coins was from Peru.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Elif wished that the wall were thinner. Her cousins were laughing in the next room.",
+      "a": "They had drawn a mustache on her photo.",
+      "no": {
+       "It sounded as if it was about her.": "guess-for-thought",
+       "Then, all at once, it was quiet.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Old Pedro was sure that he had never seen this man. The stranger asked for the way to the mill.",
+      "a": "The stranger knew the way quite well.",
+      "no": {
+       "The stranger did not listen to the answer.": "guess-for-thought",
+       "That mill had burned down when Pedro was a boy.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Kofi dived, and his ears began to hurt. He saw the chest between two stones.",
+      "a": "Up in the boat they were already sharing out the gold.",
+      "no": {
+       "An eel looked at him from the keyhole.": "anything-odd-breaks-it",
+       "Up in the boat they would be getting nervous.": "guess-for-thought"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Something was wrong here, thought the detective. She thanked the widow and closed the door behind her.",
+      "a": "Inside, the widow began to dance.",
+      "no": {
+       "Inside, somebody put on a record.": "anything-odd-breaks-it",
+       "The widow had thanked her a bit too often.": "guess-for-thought"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Sam was proud of his drawing and showed it to his mother. “Lovely,” she said.",
+      "a": "She could not make out what it was.",
+      "no": {
+       "She was holding it upside down.": "guess-for-thought",
+       "It was the best that he had ever done.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "My grandmother left her village when she was ten. She never spoke of the trip, and now I cannot ask her.",
+      "a": "On the ship she thought of her white hen.",
+      "no": {
+       "She must have been afraid, I think.": "guess-for-thought",
+       "I have a photo of the ship.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Yan was cold and wanted to get home. The horse stopped at the bridge and would not go on.",
+      "a": "It remembered the flood of last year.",
+      "no": {
+       "It laid its ears back and snorted at the boards.": "guess-for-thought",
+       "A plank was missing, he now saw.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The nurse wondered about the old man. He smiled at the window all morning.",
+      "a": "He was back in the garden of his childhood.",
+      "no": {
+       "He must be somewhere nice, she thought.": "guess-for-thought",
+       "There was nothing out there but a wall.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Bea was the last on the stage, and she felt her knees shake. Behind her the curtain fell.",
+      "a": "Two men behind the curtain shook hands.",
+      "no": {
+       "She felt the wind of it on her neck.": "anything-odd-breaks-it",
+       "Somebody behind it was clapping, slowly.": "guess-for-thought"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Raj had dreamed of this game. His rival sat down opposite him and set up the chess pieces.",
+      "a": "His rival had decided to lose.",
+      "no": {
+       "His rival’s collar was wet with sweat.": "guess-for-thought",
+       "One of the knights had lost an ear.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "I was born in a taxi, on the way to a wedding.",
+      "a": "I saw the driver’s hat fall into the snow.",
+      "no": {
+       "They named me after the driver.": "anything-odd-breaks-it",
+       "My father says that the hat fell into the snow.": "guess-for-thought"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Hana felt her face grow hot. The two boys at the bus stop stared at her shoes.",
+      "a": "They had never seen such fine ones.",
+      "no": {
+       "One nudged the other.": "guess-for-thought",
+       "The left one squeaked, as always.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The thief lay flat on the roof and longed for supper. Below him a family was eating.",
+      "a": "The youngest had a stomachache and said nothing.",
+      "no": {
+       "He could smell the soup from up there.": "anything-odd-breaks-it",
+       "They sounded happy, and that bothered him.": "guess-for-thought"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“I am not cross,” said her uncle, and he folded the map. Aisha did not believe a word.",
+      "a": "He was thinking of a quarrel long ago.",
+      "no": {
+       "He folded it smaller than a map can go.": "guess-for-thought",
+       "The map tore along the river.": "anything-odd-breaks-it"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Leo’s heart was in his throat. He slipped the note into her bag and walked on, whistling.",
+      "a": "She found it that night and laughed out loud.",
+      "no": {
+       "Only at the corner did he notice that it was her song.": "anything-odd-breaks-it",
+       "She would find it that night, he hoped.": "guess-for-thought"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-minute-two-heads",
+   "can": "camera",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a barber cuts a boy’s hair too short",
+      "a": "first person, the barber",
+      "b": "third person limited, the boy"
+     },
+     {
+      "s": "a new girl sits down on a chair that belongs to somebody",
+      "a": "third person limited, the new girl",
+      "b": "first person, the one whose chair it is"
+     },
+     {
+      "s": "a delivery man rings, and nobody opens, though there is light",
+      "a": "first person, the one inside",
+      "b": "third person omniscient, both sides of the door"
+     },
+     {
+      "s": "a dog brings back the wrong stick",
+      "a": "third person limited, the dog",
+      "b": "third person omniscient, the dog and its owner"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the scene, one minute long: {s}",
+   "ask": "write it in six to eight sentences from this point of view: {a} | then again from this one: {b} | the same minute, the same words spoken; only what the reader learns inside may change | go through each version and put a check mark over every thought or feeling: whose is it? is it allowed there? | what do you know in one version that is hidden in the other? | a partner reads one of them and names the point of view; alone: do it yourself the next day",
+   "watch": [
+    {
+     "see": "only the pronoun changes from “I” to “he”",
+     "means": "the grammar has moved, the view has not",
+     "next": "what does this person notice that the other would never notice?"
+    },
+    {
+     "see": "a thought of the wrong person slips in",
+     "means": "a common break",
+     "next": "turn it into something that can be seen or heard"
+    },
+    {
+     "see": "the omniscient version tells everything",
+     "means": "it may, but it does not have to",
+     "next": "choose one thought from each head that clashes with the other"
+    },
+    {
+     "see": "the teller cannot see something important in the scene",
+     "means": "good: the view has limits",
+     "next": "let a mirror, a sound or a face tell it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-knows-the-secret",
+   "can": "know",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a guest at a dinner is not the person whom he claims to be",
+      "e": "he himself, the host, a child under the table"
+     },
+     {
+      "p": "the treasure map is a copy; the real one hangs in the kitchen as a tablecloth",
+      "e": "the treasure hunter, the cook, a narrator who knows everything"
+     },
+     {
+      "p": "the two pen pals live in the same house",
+      "e": "one of the two, the mail carrier, a narrator who knows everything"
+     },
+     {
+      "p": "the winner of the race had taken a shortcut",
+      "e": "the winner, the one who came second, a judge"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the secret: {p} | who could carry the point of view: {e}",
+   "ask": "for each one write down: when does the reader learn the secret, on page one, in the middle or at the end? | what does the reader feel until then: puzzled, worried because the characters do not know, or clever? | which one hides the secret without cheating? | which one makes the reader know more than a character does? the school term for this is dramatic irony | choose one, name the point of view with its school term, and write the first three sentences | with a partner: each defends another choice",
+   "watch": [
+    {
+     "see": "the one who knows the secret tells it in the first person and hides it",
+     "means": "that can feel like cheating",
+     "next": "let that person say something true that can be misread"
+    },
+    {
+     "see": "says that omniscient is best because it knows everything",
+     "means": "then the riddle may be gone",
+     "next": "which question would keep the reader going?"
+    },
+    {
+     "see": "two choices are equally good",
+     "means": "they make two different stories",
+     "next": "say in one word each what the reader feels"
+    },
+    {
+     "see": "the one who understands least wins",
+     "means": "a small view can show much",
+     "next": "what does this one see or hear without understanding it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "only what can be seen, no thoughts at all": "called objective; named in the text, not in the game",
+  "“you” as the main character": "named only",
+  "whether the teller can be trusted": "page on narrator reliability",
+  "each of the three in depth": "pages on first person, limited and omniscient narration"
+ },
+ "sources": [
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/18.html",
+  "https://standardebooks.org/ebooks/e-m-forster/aspects-of-the-novel/text/chapter-4",
+  "https://www.gutenberg.org/ebooks/2701",
+  "https://www.gutenberg.org/ebooks/16",
+  "https://www.gutenberg.org/ebooks/1342",
+  "https://www.gutenberg.org/ebooks/113",
+  "https://www.gutenberg.org/ebooks/35"
+ ],
+ "lines": {
+  "pov.w1": "“Me” and “us” belong to the one who tells. What Miss Adu thinks is only guessed.",
+  "pov.w2": "“me” is the one who tells the story",
+  "pov.w3": "“We” includes the one who tells",
+  "pov.w4": "“my” and “mine” belong to the teller",
+  "pov.w5": "“I tell it here” names the teller outright",
+  "pov.w6": "“my elbow” puts the teller into the scene",
+  "pov.w7": "“I would give a lot to know” shows that only the teller’s own mind is open",
+  "pov.w8": "Outside of any speech stands “it was me”, so a character tells this.",
+  "pov.w9": "“my sister” belongs to the writer of the diary",
+  "pov.w10": "“I was not” stands outside of the speech and gives the inside of the teller",
+  "pov.w11": "“I” is only in her speech; “She hoped” gives her inside, and Leo’s stays shut",
+  "pov.w12": "“Omar wondered” gives his inside; Tom’s gladness is only seen",
+  "pov.w13": "“Amir wished” opens his mind. Of the strangers we get no thought.",
+  "pov.w14": "“She thought” belongs to Ida. The guard is only seen from outside.",
+  "pov.w15": "the lost sentence is in his head; of her we see only the flour",
+  "pov.w16": "“Knew” and “new to her” give us Hana’s inside, and nobody else’s.",
+  "pov.w17": "“He did not like it” is Karim’s inside. The twins stay a riddle to him.",
+  "pov.w18": "“So he had found the shoe” is what Lu thinks; it is told without “she thought”",
+  "pov.w19": "“It had hurt” is felt by Vera, and nobody else’s inside is told",
+  "pov.w20": "“Wanted” and “thought” are told of the dog. Paul is only seen walking.",
+  "pov.w21": "“Ana thought” is one inside, “was ashamed” the other",
+  "pov.w22": "“Hoped” is told of two people, the captain and the cook.",
+  "pov.w23": "“She was planning” and “he was trying to remember” open two heads",
+  "pov.w24": "“Believed” is told of the village and of the mayor, so more than one mind is open.",
+  "pov.w25": "“Was sure” gives Ben’s inside, and “enjoyed it” gives Lea’s.",
+  "pov.w26": "“Thought” comes twice, once for each of them.",
+  "pov.w27": "the wishes of the baby and of the mother are both told",
+  "pov.w28": "“Was proud” is his inside, and “was praying” is hers.",
+  "pov.w29": "“Each believed” opens four heads at once.",
+  "pov.w30": "“Did not dare” is his inside, and “began to be cross” is hers.",
+  "pov": "going only by these lines, which point of view is this?",
+  "pov.f": "a character tells it and says “I” outside of speech",
+  "pov.l": "a voice outside tells it and gives the inside of one character",
+  "pov.o": "a voice outside tells it and gives the inside of more than one",
+  "slip.i1": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i1.why": "hidden gladness is in Mr. Bell’s head; Mina cannot see it",
+  "slip.i2": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i2.why": "what happens on board is out of Omar’s sight",
+  "slip.i3": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i3.why": "with her eyes shut she can hear a clink, but not see a ring",
+  "slip.i4": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i4.why": "what Karl wonders is closed to the one who tells",
+  "slip.i5": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i5.why": "a dog can smell wood and see haste, but knows nothing of a dentist",
+  "slip.i6": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i6.why": "Shame is in Aunt Jo’s head. Through the door Lu can catch only a word and a spoon.",
+  "slip.i7": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i7.why": "a yawn can be seen, a bad night cannot",
+  "slip.i8": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i8.why": "Vera is at school at noon; she can expect it, but not see it",
+  "slip.i9": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i9.why": "With a blindfold on, nobody can see a smile.",
+  "slip.i10": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i10.why": "the memory is in the teacher’s head",
+  "slip.i11": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i11.why": "on the phone Tom can hear breathing, but see no lip",
+  "slip.i12": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i12.why": "the king sees the bow, not the weeks before it",
+  "slip.i13": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i13.why": "Nadia is on the bus, so she cannot see her friend’s way home.",
+  "slip.i14": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i14.why": "What the lady wonders is in her head, and the teller was asleep.",
+  "slip.i15": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i15.why": "nobody has told Juan that it is her first day",
+  "slip.i16": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i16.why": "through a wall she can hear, but not see a photo",
+  "slip.i17": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i17.why": "that the stranger knows it already is hidden from Pedro",
+  "slip.i18": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i18.why": "under water he can imagine the boat, but not see what they do",
+  "slip.i19": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i19.why": "through a door she can hear a record, but not see a dance",
+  "slip.i20": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i20.why": "upside down he can see; what she cannot make out stays in her head",
+  "slip.i21": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i21.why": "The grandmother never spoke of the trip, so nobody can know what she thought on the ship.",
+  "slip.i22": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i22.why": "the horse’s memory is closed to Yan",
+  "slip.i23": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i23.why": "“Must be” marks the nurse’s guess. The garden itself is only in his mind.",
+  "slip.i24": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i24.why": "the curtain is between her and the two men; she can hear, but not see",
+  "slip.i25": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i25.why": "a decision that is not spoken cannot be seen from across the board",
+  "slip.i26": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i26.why": "nobody remembers being born; what the father says can be told",
+  "slip.i27": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i27.why": "why they stare is in the boys’ heads",
+  "slip.i28": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i28.why": "from the roof he hears voices; a pain that nobody mentions he cannot know",
+  "slip.i29": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i29.why": "What he is thinking of stays in his head. Aisha sees only his hands and the map.",
+  "slip.i30": "the passage keeps to what one person can know; which next sentence breaks that?",
+  "slip.i30.why": "the real break is the night scene: Leo is not there; he can only hope"
+ }
+}

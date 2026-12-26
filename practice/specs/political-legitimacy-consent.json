@@ -1,0 +1,935 @@
+{
+ "topic": "political-legitimacy-consent",
+ "learner": "self",
+ "understand": {
+  "what": "a government is legitimate when it has the right to govern; it is not the same as being liked, and not the same as being strong",
+  "two": "two uses of the word: students of society ask whether people believe in that right (Max Weber); philosophers ask whether the right is really justified",
+  "grounds": "grounds that are given: the yes of the people, correct procedure, good results, custom, an extraordinary leader; Weber named three that people believe in: custom, charisma, legality",
+  "consent": "consent: a clear yes, or a silent one shown by acts; Locke built on it; Hume objected that many cannot simply leave; others ask whether people could agree for good reasons",
+  "views": "thinkers disagree: for some only consent or democracy will do, for some results count, and some doubt that any state has a full right to be obeyed",
+  "loss": "when people no longer believe in the right, a government often needs more force, and that is costly and shaky; habit and gain can also keep people obeying"
+ },
+ "can": {
+  "ground": {
+   "claim": "explain",
+   "does": "names the ground on which somebody calls a rule rightful"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "tells accepted, liked and feared apart"
+  },
+  "consent": {
+   "claim": "explain",
+   "does": "tests whether something counts as consent"
+  },
+  "crisis": {
+   "claim": "transfer",
+   "does": "finds which ground is shaking in a new case and gives advice"
+  }
+ },
+ "errors": {
+  "mixes-the-grounds": {
+   "looks": "names another ground",
+   "suggests": "speeches often mix several grounds",
+   "next": "ask: what does the speaker point to: a yes, a procedure, a result, the past, or a person?"
+  },
+  "yes-for-procedure": {
+   "looks": "mixes up consent and a correct procedure",
+   "suggests": "an election has both sides",
+   "next": "ask: does the sentence stress that people said yes, or that the rules were kept?"
+  },
+  "past-for-person": {
+   "looks": "mixes up custom and the person of the leader",
+   "suggests": "both can sound solemn",
+   "next": "ask: would it also hold for a dull heir?"
+  },
+  "liked-for-rightful": {
+   "looks": "mixes up being liked and having the right to govern",
+   "suggests": "in daily talk both are called support",
+   "next": "ask: could somebody dislike them and still say that they have the right?"
+  },
+  "force-for-right": {
+   "looks": "mixes up being able to make people obey and having the right to govern",
+   "suggests": "from outside obeying looks the same",
+   "next": "ask: why do they obey in this text?"
+  },
+  "force-for-liking": {
+   "looks": "mixes up fear and liking",
+   "suggests": "may look only at the fact that people do as they are told",
+   "next": "look for the word that shows how they feel"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-may-they-rule",
+   "can": "ground",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ground",
+    "groups": {
+     "c": "the people agreed to it (consent)",
+     "p": "the rules were followed (procedure)",
+     "r": "it brings good results",
+     "t": "it has always been so (tradition)",
+     "l": "the leader is extraordinary (charisma)"
+    },
+    "items": [
+     {
+      "t": "“We all came together and said: you shall lead us. That is why she leads.”",
+      "g": "c",
+      "e": {
+       "p": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“No one may be put under another's rule without having said yes to it.”",
+      "g": "c",
+      "e": {
+       "p": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“Each of us signed the paper when we founded the town.”",
+      "g": "c",
+      "e": {
+       "p": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“Ask them! They chose this government freely, and they could take their yes back.”",
+      "g": "c",
+      "e": {
+       "p": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“Whoever joined the island crew agreed to its captain on the first day.”",
+      "g": "c",
+      "e": {
+       "p": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“It is our government because we want it to act for us.”",
+      "g": "c",
+      "e": {
+       "p": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“A ruler without the yes of the ruled is only a strong man.”",
+      "g": "c",
+      "e": {
+       "p": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“We gave them this power. We only lent it.”",
+      "g": "c",
+      "e": {
+       "p": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“I did not vote for him, but the count was correct. So he is the mayor.”",
+      "g": "p",
+      "e": {
+       "c": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“She was sworn in as paragraph 12 demands. The office is hers.”",
+      "g": "p",
+      "e": {
+       "c": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“Three weeks' notice, a secret ballot, two witnesses: everything was done by the book.”",
+      "g": "p",
+      "e": {
+       "c": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“Whether you like the judge does not matter. She was appointed in the proper way.”",
+      "g": "p",
+      "e": {
+       "c": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“The deadline was kept and the form was right. So the council is in office.”",
+      "g": "p",
+      "e": {
+       "c": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“Not who he is counts, but that he got the post by the rules that hold for all.”",
+      "g": "p",
+      "e": {
+       "c": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“The law says that the deputy takes over. So she is in charge now.”",
+      "g": "p",
+      "e": {
+       "c": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“The ballots were counted twice, as the statute asks. The result stands.”",
+      "g": "p",
+      "e": {
+       "c": "yes-for-procedure",
+       "r": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“Under them the wells are full and the roads are safe. That gives them the right.”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“A government is worth obeying as long as it makes people's lives better.”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“Since she took over, nobody goes hungry. What more do you want?”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“They ended the fighting. That is why we owe them our obedience.”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“Judge a government by what it does for the weakest, not by how it got there.”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“The trains run, the sick are cared for. So let them govern.”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“They lost their right to rule when they let the harvest rot.”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“Peace and bread: whoever brings both may lead.”",
+      "g": "r",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "t": "mixes-the-grounds",
+       "l": "mixes-the-grounds"
+      }
+     },
+     {
+      "t": "“His family has worn the crown for six hundred years.”",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "l": "past-for-person"
+      }
+     },
+     {
+      "t": "“The eldest of the valley has always led the council. My grandmother told me so.”",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "l": "past-for-person"
+      }
+     },
+     {
+      "t": "“It was so in the days of our ancestors, and it shall stay so.”",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "l": "past-for-person"
+      }
+     },
+     {
+      "t": "“Nobody asks why. The chief's seat goes to the firstborn, as ever.”",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "l": "past-for-person"
+      }
+     },
+     {
+      "t": "“Since the founding of the city the guilds have named the mayor. We keep to that.”",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "l": "past-for-person"
+      }
+     },
+     {
+      "t": "“The old way is the right way. She holds the staff as all before her did.”",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "l": "past-for-person"
+      }
+     },
+     {
+      "t": "“The throne passes from mother to daughter. So it has been time out of mind.”",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "l": "past-for-person"
+      }
+     },
+     {
+      "t": "“Our fathers obeyed this house, and their fathers too.”",
+      "g": "t",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "l": "past-for-person"
+      }
+     },
+     {
+      "t": "“When he speaks, hearts burn. Such a person is born once in a hundred years.”",
+      "g": "l",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "t": "past-for-person"
+      }
+     },
+     {
+      "t": "“She walked through the storm and brought us home. I follow her anywhere.”",
+      "g": "l",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "t": "past-for-person"
+      }
+     },
+     {
+      "t": "“No law made her our leader. You feel it when she enters the room.”",
+      "g": "l",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "t": "past-for-person"
+      }
+     },
+     {
+      "t": "“He sees what no one else sees. That is why he must lead.”",
+      "g": "l",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "t": "past-for-person"
+      }
+     },
+     {
+      "t": "“There is a light about her. We would leave everything to go with her.”",
+      "g": "l",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "t": "past-for-person"
+      }
+     },
+     {
+      "t": "“Forget the paragraphs. This man is a gift from heaven, and we trust him.”",
+      "g": "l",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "t": "past-for-person"
+      }
+     },
+     {
+      "t": "“Only she has the strength and the vision. Nobody could take her place.”",
+      "g": "l",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "t": "past-for-person"
+      }
+     },
+     {
+      "t": "“His courage is beyond that of ordinary people. That is why we obey him.”",
+      "g": "l",
+      "e": {
+       "c": "mixes-the-grounds",
+       "p": "mixes-the-grounds",
+       "r": "mixes-the-grounds",
+       "t": "past-for-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "liked-feared-or-rightful",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "groups": {
+     "a": "people accept its right to govern (legitimacy)",
+     "k": "people like it (popularity)",
+     "f": "it can force people (coercion)"
+    },
+    "items": [
+     {
+      "t": "“I voted against them and I do not like them. But they won fairly, so I pay the tax.”",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "The court rules against Ina. She is angry, and she says: they are the ones who have to decide.",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "Nobody checks, and still nearly all hand in the right sum. “It is due to them,” they say.",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "The losers of the election shake hands and give back their keys.",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "The mayor is dull and few enjoy his speeches. All agree that he is the mayor.",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "“A bad law, I think. I will fight for another one, and I will keep this one until then.”",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "The new queen is unknown to all. They stand up when she enters: it is her office.",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "Fishers stop at the line that the council drew, also at night when no one is about.",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "“You may not like the referee, but the whistle is hers.”",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "The guards went home years ago. The people still bring their disputes to the council.",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "Both sides hate the verdict, and both sides keep to it.",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "He grumbles about the ministry all day. When the letter comes, he does what it asks, for it may ask that.",
+      "g": "a",
+      "e": {
+       "k": "liked-for-rightful",
+       "f": "force-for-right"
+      }
+     },
+     {
+      "t": "Nine out of ten say that the president has a lovely smile.",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "Crowds cheer the prince wherever he goes.",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "The songs about the governor are on every radio, and people sing along gladly.",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "“What a funny speech!” they say, and they hang up her picture.",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "In the survey the minister gets top marks for charm.",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "Everybody wants a photo with the mayor.",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "They name their babies after the new leader.",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "Since the free concert the council is the talk of the town, in a good way.",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "“I love her hats,” says the baker. “I could listen to her for hours.”",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "The rebel is a hero to the young. Whether he should govern nobody has asked.",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "People bring flowers to the palace on his birthday, because they are fond of him.",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "The queen's dog has a million fans, and some of the glow falls on her.",
+      "g": "k",
+      "e": {
+       "a": "liked-for-rightful",
+       "f": "force-for-liking"
+      }
+     },
+     {
+      "t": "Soldiers stand on each corner. As soon as they leave, nobody keeps the order.",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     },
+     {
+      "t": "People pay the tax, because whoever does not pay loses the house.",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     },
+     {
+      "t": "“We bow when he passes. You should see our faces when he has passed.”",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     },
+     {
+      "t": "The villagers say nothing. They have seen what happens to those who speak.",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     },
+     {
+      "t": "Pirates have taken the island. Since then the islanders do what they are told.",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     },
+     {
+      "t": "All vote yes, for the ballots are not secret and the police write down names.",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     },
+     {
+      "t": "“Rightful? No. But they have the guns,” says the old man and opens the gate.",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     },
+     {
+      "t": "The order holds only as far as the lamps of the guards reach.",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     },
+     {
+      "t": "Every week more police are needed, since fewer people obey of their own accord.",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     },
+     {
+      "t": "He signs. Two men stand behind his chair.",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     },
+     {
+      "t": "They hand over the grain with clenched teeth. His riders wait at the gate.",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     },
+     {
+      "t": "The people clap for ten minutes. Nobody dares to be the first to stop.",
+      "g": "f",
+      "e": {
+       "a": "force-for-right",
+       "k": "force-for-liking"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "did-you-say-yes",
+   "can": "consent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "You join a chess club and sign its rules.",
+      "x": "a clear yes; you knew it, you could say no, and you can leave"
+     },
+     {
+      "c": "You sit down in a restaurant and order. Nobody spoke of paying.",
+      "x": "no words, but your act says it; everybody knows what ordering means"
+     },
+     {
+      "c": "You walk through a park. A sign that you did not see says: whoever enters agrees to be filmed.",
+      "x": "hardly a yes; you did not know"
+     },
+     {
+      "c": "Somebody is born in a land and stays there. Is that a yes to its government?",
+      "x": "Locke: living there and using its roads can be a silent yes; Hume: many cannot simply leave, so staying says little"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "is this a real yes? {c}",
+   "ask": "test it with three questions: did the person know? could the person say no? was there an act that means yes? | write yes, no or partly, and why | some thoughts: {x} | if it is not yet a clear yes, change one thing so that it becomes one |then change one thing so that it is no yes at all | last: what else could give a government the right to govern? name two things",
+   "watch": [
+    {
+     "see": "you say: not signed, so no yes",
+     "means": "acts can speak as well",
+     "next": "think of ordering a meal"
+    },
+    {
+     "see": "you say: whoever stays agrees",
+     "means": "Locke said something like it; Hume saw a problem",
+     "next": "ask what leaving would cost"
+    },
+    {
+     "see": "all three questions get a yes and it still feels wrong",
+     "means": "perhaps one side had far more power",
+     "next": "add a fourth question of your own"
+    },
+    {
+     "see": "you find that no government ever got a full yes",
+     "means": "some thinkers conclude that none has a full right to be obeyed; others look for another ground",
+     "next": "give each side one reason"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-council-in-trouble",
+   "can": "crisis",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "On the island of Orra the votes were counted in a locked room.",
+      "g": "the procedure; people cannot see that the rules were kept",
+      "m": "count again in public"
+     },
+     {
+      "s": "In the town of Velm all was done by the rules, but for five years there has been no clean water.",
+      "g": "the results; the rules were kept, and still people ask what the council is good for",
+      "m": "mend the pipes and show the plan"
+     },
+     {
+      "s": "In the land of Issa the government speaks for the hill people only. The river people have no voice in it.",
+      "g": "consent; a part of the people was never asked",
+      "m": "give the river people seats and a say"
+     },
+     {
+      "s": "The people of Tarn followed a great leader. She has died, and her nephew has none of her gifts.",
+      "g": "the person; what held it together is gone",
+      "m": "agree on rules for the office, or on an old custom"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up place: {s}",
+   "ask": "which ground is shaking: the yes of the people, the rules, the results, custom, or the person? | write two voices: one says that they still have the right to govern, one says that they have lost it | one view: {g} | what would you advise the council to do first? | one idea: {m} | what will happen if it uses only force instead? | with a partner: one plays the council, one the people",
+   "watch": [
+    {
+     "see": "you name several grounds",
+     "means": "often more than one shakes",
+     "next": "say which would hold the others up"
+    },
+    {
+     "see": "your advice is a better speech",
+     "means": "words may help, but the ground still shakes",
+     "next": "name something that people can see or check"
+    },
+    {
+     "see": "you say: they are strong, so they need not care",
+     "means": "force costs a lot and lasts as long as the guards do",
+     "next": "ask who will pay the guards"
+    },
+    {
+     "see": "you call the government rightful, a partner does not",
+     "means": "the word has two uses: what people believe, and what is truly justified",
+     "next": "say which one you mean"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "real governments and parties": "left out on purpose; all lands are made up",
+  "who may live in a country": "left out: it could hurt a reader whose family has been turned away",
+  "which ground is the right one": "never scored",
+  "kinds of power": "power-and-political-order"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/legitimacy/",
+  "https://plato.stanford.edu/entries/authority/",
+  "https://plato.stanford.edu/entries/weber/"
+ ],
+ "lines": {
+  "ground": "on what ground does the speaker say that this rule is rightful?",
+  "ground.c": "the speaker points to a yes of those who are governed: consent",
+  "ground.p": "the speaker points to the correct way in which the office was filled",
+  "ground.r": "the speaker points to what the government achieves for people",
+  "ground.t": "the speaker points to custom and to those who ruled before",
+  "ground.l": "the speaker points to the gifts of this one person; Weber calls that charisma",
+  "why": "what does this text show about the government of a made-up land?",
+  "why.a": "they go along because they hold that it may decide, whether they like it or not",
+  "why.k": "the text tells of liking or praise; whether people hold that it has the right to govern is not said",
+  "why.f": "they go along because they are afraid or cannot do otherwise"
+ }
+}

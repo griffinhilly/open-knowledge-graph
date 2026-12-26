@@ -1,0 +1,813 @@
+{
+ "topic": "normative-vs-metaethical-questions",
+ "learner": "self",
+ "understand": {
+  "two": "normative questions ask what is right to do and why; metaethical questions step back and ask what right and wrong are, whether moral sentences can be true, and how one could know",
+  "fact": "how many people do or believe something is a third kind: a question of fact",
+  "free": "people can agree on what to do and differ on what makes it right, and the other way round",
+  "accounts": "some accounts: moral truths hold whatever people think (realism); a moral sentence voices an attitude (expressivism); right and wrong come from agreement among people; what is right is what God wills; moral talk aims at facts, but there are none (error theory)",
+  "link": "whether the two levels can be kept fully apart is itself debated"
+ },
+ "can": {
+  "level": {
+   "claim": "explain",
+   "does": "tells a question about what to do from one about what right and wrong are and from one of fact"
+  },
+  "pair": {
+   "claim": "explain",
+   "does": "finds on which level two speakers agree"
+  },
+  "climb": {
+   "claim": "produce",
+   "does": "writes a question on each level about one case"
+  },
+  "leap": {
+   "claim": "transfer",
+   "does": "finds the leap from one level to the other"
+  }
+ },
+ "errors": {
+  "about-morality-taken-for-what-to-do": {
+   "looks": "mixes up what to do and what right and wrong are",
+   "suggests": "both kinds of question use the word wrong",
+   "next": "ask: would the answer tell me how to act today?"
+  },
+  "fact-question-overlooked": {
+   "looks": "takes a question about what people do or think for a question of ethics",
+   "suggests": "may go by a word such as lying or fair",
+   "next": "ask: could a survey, a test or a history book settle it?"
+  },
+  "one-level-seen": {
+   "looks": "sees agreement or difference on one level only",
+   "suggests": "may stop after the first sentence of each speaker",
+   "next": "answer two questions: is the act wrong? and what makes it so?"
+  },
+  "swaps-the-levels": {
+   "looks": "mixes up the two levels",
+   "suggests": "may have the right eye for difference and the wrong place",
+   "next": "underline the part about the act; circle the part about what wrong means"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-to-do-or-what-is-it",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "level",
+    "groups": {
+     "n": "what is right to do (normative)",
+     "m": "what right and wrong are at all (metaethical)",
+     "f": "what people do, say or think (factual)"
+    },
+    "items": [
+     {
+      "t": "Is it wrong to break a promise when nobody would find out?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Should I tell my cousin that I lost her book?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Do we owe animals anything?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Is a white lie ever all right?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Must the winner share the prize with the helpers?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Is it fair to pay both the same?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "What matters more here, being honest or being kind?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Should one obey a rule that one finds silly?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Is it better to help one person a lot or many a little?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Do people who live far away have a claim on our help?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "When is it right to break a silence?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "What should a good friend do when the other is wrong?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Would it be wrong to keep the money, even if the law allowed it?",
+      "g": "n",
+      "e": {
+       "m": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Can a sentence such as “stealing is wrong” be true, as “snow is cold” is true?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "If nobody had ever lived, would cruelty still have been wrong?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "When I say that something is wrong, do I describe it or show how I feel?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "How could anybody find out what is right, as one finds out the height of a hill?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Is right and wrong made by people, or found by them?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Can “good” be explained without using another moral word?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Is something good because God wills it, or does God will it because it is good?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Are there facts about what is fair, or only opinions?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "If two peoples disagree about what is right, must one of them be mistaken?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "What kind of thing is a duty? You cannot weigh it or see it.",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Can a feeling show that something is wrong?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Is “wrong” more like “poisonous” or more like “yuck”?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Does a moral sentence say something about the world or about the speaker?",
+      "g": "m",
+      "e": {
+       "n": "about-morality-taken-for-what-to-do",
+       "f": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "How many people say that a white lie is all right?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Does the word “good” come from an old word for “fitting”?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Do children learn the word “fair” before the word “just”?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Which peoples of the past had laws about lying?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Do people lie less when they have promised to be honest?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "What do most Buddhists believe about anger?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Did the ancient Romans think that slavery was wrong?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Do judges in two countries decide the same case alike?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "How often do people say that something is wrong but do it?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "What did Kant write about promises?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Has the number of people who eat no meat grown?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Which part of the brain is busy when somebody judges a lie?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      }
+     },
+     {
+      "t": "Do more people believe today that right and wrong are made by people?",
+      "g": "f",
+      "e": {
+       "n": "fact-question-overlooked",
+       "m": "fact-question-overlooked"
+      },
+      "w": "w2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-do-they-agree",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pair",
+    "groups": {
+     "sd": "on what to do, not on what wrong is",
+     "ds": "on what wrong is, not on what to do",
+     "dd": "on neither",
+     "ss": "on both"
+    },
+    "items": [
+     {
+      "t": "Ben: “Hand in found money. That is right, whatever anybody thinks.” Omar: “Hand it in. I say so to show how I feel.”",
+      "g": "sd",
+      "e": {
+       "ds": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Laughing at a stranger is wrong,” says Finn. “I state no fact, I take a stand.” Ben: “It is wrong. God wills it so.”",
+      "g": "sd",
+      "e": {
+       "ds": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Leo writes: “Breaking a small promise is wrong. People agreed on that.” Hugo writes: “It is wrong. With that I voice a feeling.”",
+      "g": "sd",
+      "e": {
+       "ds": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Two talk about a friend's diary. Hugo: “Reading it is wrong, by God's will.” Gita: “It is wrong. We made that rule together.”",
+      "g": "sd",
+      "e": {
+       "ds": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Are zoos wrong? Dan: “Yes, and that is as true as seven is more than five.” Jon: “Yes. People here made that rule.”",
+      "g": "sd",
+      "e": {
+       "ds": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Hugo and Ada both say that cutting in line is wrong. He says that he voices a feeling. She says that it is a plain truth.",
+      "g": "sd",
+      "e": {
+       "ds": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Omar: “Help a neighbor who asks. I say so to show how I feel.” Cleo: “No need to. I show how I feel too.”",
+      "g": "ds",
+      "e": {
+       "sd": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“In a hurry you may cut in line,” says Eva. “People agreed on that.” Ada: “You may not. That is the rule we made together.”",
+      "g": "ds",
+      "e": {
+       "sd": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Ada writes: “Reading a friend's diary is wrong. God forbids it.” Dan writes: “If you are worried, you may. God allows it.”",
+      "g": "ds",
+      "e": {
+       "sd": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Two talk about eating meat. Gita: “It is all right, and that is simply true.” Cleo: “It is wrong. That is true, whatever anybody thinks.”",
+      "g": "ds",
+      "e": {
+       "sd": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Are zoos wrong? Finn: “Yes. I state no fact, I take a stand.” Eva: “No. That is my stand, not a fact.”",
+      "g": "ds",
+      "e": {
+       "sd": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Kim and Dan both hold that people made right and wrong. Kim says that a small promise may be broken. Dan says that it may not.",
+      "g": "ds",
+      "e": {
+       "sd": "swaps-the-levels",
+       "dd": "one-level-seen",
+       "ss": "one-level-seen"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Leo: “Hand in found money. People agreed on that.” Gita: “You may keep it. God allows it.”",
+      "g": "dd",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "ss": "swaps-the-levels"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“If you are worried, you may read a friend's diary,” says Finn. “God allows it.” Omar: “It is wrong. I say so to show how I feel.”",
+      "g": "dd",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "ss": "swaps-the-levels"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Eva writes: “One must help a neighbor who asks. People agreed on that.” Pia writes: “One need not. God does not ask it.”",
+      "g": "dd",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "ss": "swaps-the-levels"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Two talk about cutting in line. Cleo: “In a hurry it is fine. That is my stand, not a fact.” Finn: “It is wrong. We made that rule together.”",
+      "g": "dd",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "ss": "swaps-the-levels"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Are white lies wrong? Jon: “Yes. People agreed on that.” Nils: “No, and that is as true as snow is cold.”",
+      "g": "dd",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "ss": "swaps-the-levels"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Ada and Jon talk about eating meat. She says that God allows it. He says that it is wrong, by a rule that people made.",
+      "g": "dd",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "ss": "swaps-the-levels"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Finn: “Reading a friend's diary is wrong. God wills it so.” Hugo: “It is wrong. It goes against God's command.”",
+      "g": "ss",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "dd": "swaps-the-levels"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“Cutting in line is wrong,” says Pia. “It would be so even if nobody thought it.” Leo: “It is wrong. We find that, we do not make it.”",
+      "g": "ss",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "dd": "swaps-the-levels"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Finn writes: “One must help a neighbor who asks. I say so to show how I feel.” Ada writes: “One must. That is my stand, not a fact.”",
+      "g": "ss",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "dd": "swaps-the-levels"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Two talk about laughing at a stranger. Ines: “It is wrong. We settled that together.” Ada: “It is wrong. People made that rule.”",
+      "g": "ss",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "dd": "swaps-the-levels"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Are zoos wrong? Leo: “Yes. God forbids them.” Nils: “Yes. They go against God's will.”",
+      "g": "ss",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "dd": "swaps-the-levels"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Mina and Ada both call white lies wrong. Mina says that this is a plain truth. Ada says that it is true, whatever anybody thinks.",
+      "g": "ss",
+      "e": {
+       "sd": "one-level-seen",
+       "ds": "one-level-seen",
+       "dd": "swaps-the-levels"
+      },
+      "w": "w24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "climb-one-step-up",
+   "can": "climb",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Is it wrong to read somebody's diary?",
+      "u": "if I say it is wrong, what am I saying: a fact, a feeling, a rule of my people?",
+      "f": "how many people have read somebody's diary?"
+     },
+     {
+      "q": "Must a rich town help a poor one?",
+      "u": "could a town have a duty if nobody believed in it?",
+      "f": "how much do rich towns give now?"
+     },
+     {
+      "q": "Is it all right to tell a white lie to spare a feeling?",
+      "u": "how could we find out who is right about it?",
+      "f": "how often do people tell white lies?"
+     },
+     {
+      "q": "Do we owe anything to people who will live in two hundred years?",
+      "u": "where would such a duty come from: reason, feeling, God, agreement?",
+      "f": "what do people say when they are asked about it?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a question about what to do: {q}",
+   "ask": "write one question one step up, about what right and wrong are | write one question of fact beside it | one way up: {u} | one of fact: {f} | now answer only the first question, with one reason | did you have to settle the upper one first? say why or why not | last: could an answer to the upper question ever change your answer below?",
+   "watch": [
+    {
+     "see": "your upper question still asks what to do",
+     "means": "you have changed the case and not the level",
+     "next": "begin with: when somebody says that this is wrong, what"
+    },
+    {
+     "see": "your question of fact has the word should",
+     "means": "then it is no longer only a fact",
+     "next": "ask what people do, say or think"
+    },
+    {
+     "see": "you could answer the first one without the upper one",
+     "means": "most people do so every day",
+     "next": "look for one place where the upper one would matter, such as two peoples who disagree"
+    },
+    {
+     "see": "you think that the upper one must come first",
+     "means": "some thinkers agree with you",
+     "next": "write the reason that somebody on the other side would give"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "find-the-leap",
+   "can": "leap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "They both say that lying is wrong, so they must have the same idea of what wrong means.",
+      "h": "they agree on the act; one may see a truth in it, the other a rule that people made"
+     },
+     {
+      "s": "She thinks that right and wrong are made by people, so she thinks that everything is allowed.",
+      "h": "money is made by people too, and it still counts; she may hold very firm rules"
+     },
+     {
+      "s": "He believes that there are moral facts, so he must think that he knows them all.",
+      "h": "one can believe that a hill has a height and still be unsure of the number"
+     },
+     {
+      "s": "As long as nobody has proved what goodness is, I cannot know whether I should return the wallet.",
+      "h": "people judged and gave reasons long before anybody asked that; many thinkers say that the two questions can be worked on side by side"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody argues: “{s}”",
+   "ask": "mark the word so: does the second half follow from the first? | make up a person for whom the first half is true and the second is false | one answer: {h} | write the argument again so that it claims only what it shows | with a partner: one repeats the argument, the other only asks: how do you get from here to there?",
+   "watch": [
+    {
+     "see": "you say that the second half is false",
+     "means": "it may be true; the question is whether it follows",
+     "next": "look for one person who breaks the link"
+    },
+    {
+     "see": "your made-up person sounds strange",
+     "means": "strange is allowed; impossible is not",
+     "next": "give the person one plain reason"
+    },
+    {
+     "see": "your new sentence says may or need not",
+     "means": "that is often what is left",
+     "next": "check that it still says something"
+    },
+    {
+     "see": "you find that the link does hold for some people",
+     "means": "good: it holds with an extra belief",
+     "next": "write down that extra belief"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which account is right": "never scored",
+  "war and torture as examples": "replaced by everyday ones",
+  "may moral claims be called opinions": "moral-disagreement-sources"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/metaethics/",
+  "https://plato.stanford.edu/entries/disagreement-moral/",
+  "https://plato.stanford.edu/entries/hume-moral/"
+ ],
+ "lines": {
+  "level": "what kind of question is this?",
+  "level.n": "the answer would tell somebody how to act or what to value: a normative question",
+  "level.m": "it does not ask what to do; it asks what kind of thing right and wrong are, or how one could know: a metaethical question",
+  "level.w1": "not whether to act, but whether a feeling can count as knowing",
+  "level.f": "a survey, a test or a history book could settle it: a question of fact",
+  "level.w2": "the question behind it is metaethical; this one only counts who believes what",
+  "pair": "on what do these two agree?",
+  "pair.sd": "compare the act first, then the part about what makes it so",
+  "pair.w1": "on keeping found money they agree; for Ben right and wrong is a truth that holds whatever people think, for Omar to call an act right or wrong is to voice an attitude",
+  "pair.w2": "on laughing at a stranger they agree; for Finn to call an act right or wrong is to voice an attitude, for Ben it is the will of God",
+  "pair.w3": "on breaking a promise they agree; for Leo right and wrong is something that people have made, for Hugo to call an act right or wrong is to voice an attitude",
+  "pair.w4": "on reading a friend's diary they agree; for Hugo right and wrong is the will of God, for Gita it is something that people have made",
+  "pair.w5": "on zoos they agree; for Dan right and wrong is a truth that holds whatever people think, for Jon it is something that people have made",
+  "pair.w6": "on cutting in line they agree; for Hugo to call an act right or wrong is to voice an attitude, for Ada it is a truth that holds whatever people think",
+  "pair.ds": "compare the act first, then the part about what makes it so",
+  "pair.w7": "on helping they differ; for Omar to call an act right or wrong is to voice an attitude, for Cleo the same",
+  "pair.w8": "on cutting in line they differ; for Eva right and wrong is something that people have made, for Ada the same",
+  "pair.w9": "on reading a friend's diary they differ; for Ada right and wrong is the will of God, for Dan the same",
+  "pair.w10": "on eating meat they differ; for Gita right and wrong is a truth that holds whatever people think, for Cleo the same",
+  "pair.w11": "on zoos they differ; for Finn to call an act right or wrong is to voice an attitude, for Eva the same",
+  "pair.w12": "on breaking a promise they differ; for Kim right and wrong is something that people have made, for Dan the same",
+  "pair.dd": "they judge the act differently, and they explain wrong differently",
+  "pair.w13": "on keeping found money they differ; for Leo right and wrong is something that people have made, for Gita it is the will of God",
+  "pair.w14": "on reading a friend's diary they differ; for Finn right and wrong is the will of God, for Omar to call an act right or wrong is to voice an attitude",
+  "pair.w15": "on helping they differ; for Eva right and wrong is something that people have made, for Pia it is the will of God",
+  "pair.w16": "on cutting in line they differ; for Cleo to call an act right or wrong is to voice an attitude, for Finn it is something that people have made",
+  "pair.w17": "on white lies they differ; for Jon right and wrong is something that people have made, for Nils it is a truth that holds whatever people think",
+  "pair.w18": "on eating meat they differ; for Ada right and wrong is the will of God, for Jon it is something that people have made",
+  "pair.ss": "the same judgment and the same account, in other words",
+  "pair.w19": "on reading a friend's diary they agree; for Finn right and wrong is the will of God, for Hugo the same",
+  "pair.w20": "on cutting in line they agree; for Pia right and wrong is a truth that holds whatever people think, for Leo the same",
+  "pair.w21": "on helping they agree; for Finn to call an act right or wrong is to voice an attitude, for Ada the same",
+  "pair.w22": "on laughing at a stranger they agree; for Ines right and wrong is something that people have made, for Ada the same",
+  "pair.w23": "on zoos they agree; for Leo right and wrong is the will of God, for Nils the same",
+  "pair.w24": "on white lies they agree; for Mina right and wrong is a truth that holds whatever people think, for Ada the same"
+ }
+}

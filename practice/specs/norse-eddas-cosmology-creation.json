@@ -1,0 +1,581 @@
+{
+ "topic": "norse-eddas-cosmology-creation",
+ "learner": "self",
+ "jobs": {
+  "build-the-world": "the chain of events",
+  "text-or-addition": "tell a source from a guess and from a contradiction",
+  "draw-the-tree": "produce from a text and leave gaps",
+  "film-check": "new use: check a modern claim, find the error"
+ },
+ "understand": {
+  "sources": "we know Norse myths mostly from two Icelandic books of the 13th century: the Poetic Edda, old poems by unknown poets, and the Prose Edda by Snorri Sturluson, a Christian",
+  "creation": "in a gap between cold and fire, rime melts and the giant Ymir comes to be; Odin and his brothers make the world from his body",
+  "tree": "the ash Yggdrasil has three roots; there is talk of nine worlds, but no full list in the Eddas",
+  "end": "at Ragnarök many gods fall and the earth sinks into the sea; then it rises green again, and people live on",
+  "care": "what is in the texts, what scholars guess and what films add are three things"
+ },
+ "can": {
+  "order": {
+   "claim": "explain",
+   "does": "puts the events of the Norse creation and end in order"
+  },
+  "source": {
+   "claim": "explain",
+   "does": "tells what the Eddas say from what was added and from what they contradict"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a world from a text and marks what the text leaves open"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "checks a modern claim about Norse myth against the Eddas"
+  }
+ },
+ "errors": {
+  "thinks-it-is-in-the-text": {
+   "looks": "says the Eddas tell it",
+   "suggests": "it is well known from films or books",
+   "next": "ask: where does the lesson give it as told in the Edda?"
+  },
+  "thinks-it-is-added": {
+   "looks": "says it is a later guess or addition",
+   "suggests": "it sounds too strange to be old",
+   "next": "look at the lesson: the old texts are strange"
+  },
+  "thinks-the-text-denies-it": {
+   "looks": "says the Eddas tell it otherwise",
+   "suggests": "not told is not the same as told otherwise",
+   "next": "name the line that speaks against it"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in the opposite order",
+   "suggests": "may read the question as from last to first",
+   "next": "say which step could not happen without the other two"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may know the parts but not the link between them",
+   "next": "ask of each pair: which one makes the other possible?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "build-the-world",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "cold land lies in the north, fiery land in the south, an empty gap between them",
+       "ice from the north meets sparks from the south",
+       "the ice melts, and the giant Ymir comes to be",
+       "the cow Audhumla licks Búri out of the salty ice",
+       "Búri’s grandsons Odin, Vili and Vé are born",
+       "the three brothers kill Ymir"
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "the brothers carry Ymir’s body into the middle of the gap",
+       "his flesh becomes the earth, his blood the sea",
+       "his skull is set above it as the sky",
+       "a wall for the land of people is made from his eyebrows",
+       "the gods find two trees on the shore",
+       "they give the first two people life and mind"
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "a stranger offers to build a wall in one winter",
+       "he asks for the sun, the moon and Freyja",
+       "the gods agree and let him use his horse",
+       "three days before summer only the gate is missing",
+       "Loki lures the horse away",
+       "the wall is not finished in time"
+      ]
+     },
+     {
+      "id": "order4",
+      "steps": [
+       "a terrible winter comes, with no summer between",
+       "Loki and the wolf break loose",
+       "gods and giants fight, and many fall",
+       "the sun turns dark and the earth sinks into the sea",
+       "a green earth rises from the water",
+       "gods who are left meet on the plain and talk of old days"
+      ]
+     },
+     {
+      "id": "order5",
+      "steps": [
+       "people tell the stories and make poems of them",
+       "Iceland becomes Christian",
+       "Snorri writes his Edda in the 13th century",
+       "an old manuscript with the poems is found again",
+       "the Eddas are translated and printed",
+       "comics and films use the names"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "text-or-addition",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "source",
+    "groups": {
+     "y": "the Eddas tell it",
+     "g": "a later guess or addition",
+     "x": "the Eddas tell it otherwise"
+    },
+    "items": [
+     {
+      "t": "The sky is made from a giant’s skull.",
+      "g": "y",
+      "e": {
+       "g": "thinks-it-is-added",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A squirrel carries nasty words up and down a tree.",
+      "g": "y",
+      "e": {
+       "g": "thinks-it-is-added",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A cow licks the first of the gods’ family out of the ice.",
+      "g": "y",
+      "e": {
+       "g": "thinks-it-is-added",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Under one root of the ash lies a well of wisdom.",
+      "g": "y",
+      "e": {
+       "g": "thinks-it-is-added",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The first two people were made from trees.",
+      "g": "y",
+      "e": {
+       "g": "thinks-it-is-added",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Even gods can die.",
+      "g": "y",
+      "e": {
+       "g": "thinks-it-is-added",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "After the end the earth comes up again, green.",
+      "g": "y",
+      "e": {
+       "g": "thinks-it-is-added",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Stags bite at the leaves of the ash, and a serpent gnaws below.",
+      "g": "y",
+      "e": {
+       "g": "thinks-it-is-added",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Two people live through the great winter and have children.",
+      "g": "y",
+      "e": {
+       "g": "thinks-it-is-added",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The clouds were made from Ymir’s brain.",
+      "g": "y",
+      "e": {
+       "g": "thinks-it-is-added",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The dark end of the myths comes from the long, cold winters in the north.",
+      "g": "g",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The world of the myths can be drawn as nine disks, one above the other.",
+      "g": "g",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Snorri made up this or that story himself.",
+      "g": "g",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Ragnarök is the memory of a real volcano.",
+      "g": "g",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Thor fights in a red cape.",
+      "g": "g",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A farmer in Norway told his children about Ymir on a winter evening.",
+      "g": "g",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The empty gap stands for the fear of every human being.",
+      "g": "g",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Yggdrasil was drawn from a real tree in Sweden.",
+      "g": "g",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Yggdrasil is a picture of the Milky Way.",
+      "g": "g",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The four stags mean the four winds.",
+      "g": "g",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "x": "thinks-the-text-denies-it"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The gods live for ever, whatever happens.",
+      "g": "x",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "g": "thinks-it-is-added"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "At the beginning there was only water.",
+      "g": "x",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "g": "thinks-it-is-added"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A single god made the world out of nothing.",
+      "g": "x",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "g": "thinks-it-is-added"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "After Ragnarök nothing is left.",
+      "g": "x",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "g": "thinks-it-is-added"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "People were made from clay.",
+      "g": "x",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "g": "thinks-it-is-added"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The ash has one root and stands in Midgard only.",
+      "g": "x",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "g": "thinks-it-is-added"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Yggdrasil is an oak.",
+      "g": "x",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "g": "thinks-it-is-added"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Nobody knows what the sea was made from.",
+      "g": "x",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "g": "thinks-it-is-added"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Nidhogg and the eagle are good friends.",
+      "g": "x",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "g": "thinks-it-is-added"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Snorri says that he himself believes in the old gods.",
+      "g": "x",
+      "e": {
+       "y": "thinks-it-is-in-the-text",
+       "g": "thinks-it-is-added"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-tree",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Snorri: the ash has three roots. One is among the gods, and under it is the holy well of Urd. One is among the frost giants, and there is Mimir’s well. One is over Niflheim, and under it are the well Hvergelmir and Nidhogg.",
+      "q": "where do the people live in your drawing, and does the text say so?"
+     },
+     {
+      "t": "Snorri: an eagle sits in the ash, and between its eyes a hawk. The squirrel Ratatosk runs up and down with nasty words between the eagle and Nidhogg. Four stags bite the leaves.",
+      "q": "who harms the tree, and who looks after it?"
+     },
+     {
+      "t": "the Poetic Edda: from Ymir’s flesh the earth was made, from his blood the sea, the hills from his bones, the trees from his hair, the sky from his skull, and from his brain the clouds.",
+      "q": "which part of our world has no part of the body here?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the text, in short: {t}",
+   "ask": "draw what is told, and nothing else | write the names beside it | put a question mark where you had to choose: left or right, above or below | answer: {q} | look up one drawing of the “nine worlds” and mark in it what your text does not have",
+   "watch": [
+    {
+     "see": "you want to draw nine worlds",
+     "means": "that means you know a modern picture",
+     "next": "next, write “nine are named, not listed” at the edge"
+    },
+    {
+     "see": "your drawing has many question marks",
+     "means": "that means you have read well",
+     "next": "next, leave them in"
+    },
+    {
+     "see": "you say that the text is wrong because it cannot be drawn",
+     "means": "that means you look for a map",
+     "next": "next, say what the picture shows about how things hang together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "film-check",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A guide says: “The Eddas list the nine worlds one by one.”",
+      "k": "they speak of nine worlds and never give the full list; the lists of today are put together from several places"
+     },
+     {
+      "c": "A game says: “Ragnarök is the end of everything.”",
+      "k": "in the poem the earth rises again, green, and two people live on"
+     },
+     {
+      "c": "A film shows Loki as Odin’s adopted son.",
+      "k": "in the Eddas he is the son of a giant and has mixed blood with Odin, like a sworn brother; the adoption is from comics"
+     },
+     {
+      "c": "A video says: “The Vikings wrote the Eddas.”",
+      "k": "they were written down in Iceland in the 13th century, after the Viking Age, by Christians; the poems may be older"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the claim: {c}",
+   "ask": "say what kind of claim it is: about the text, about its age, or about a figure | write where you would look: Snorri, the poems, or a page about the manuscripts | check it in the Explainer or in a translation | compare: {k} | write a better sentence of 25 words at most | say whether the change is a mistake or an artist’s free choice",
+   "watch": [
+    {
+     "see": "you scold the film",
+     "means": "that means you treat it as a report",
+     "next": "next, ask what the change is good for"
+    },
+    {
+     "see": "you wrote “the Vikings believed”",
+     "means": "that means a book of the 13th century speaks for all",
+     "next": "next, write “Snorri tells” or “the poem says”"
+    },
+    {
+     "see": "you are not sure",
+     "means": "that means you know the edge of your knowledge",
+     "next": "next, write what you would have to look up"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which nine worlds": "no source lists them; said so",
+  "Norse religion today": "some people honor these gods today; one line in the lesson",
+  "signs misused by racists": "a serious topic for a history lesson; the lesson does not use runes as badges"
+ },
+ "sources": [
+  "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm",
+  "https://www.gutenberg.org/ebooks/14726",
+  "https://en.wikipedia.org/wiki/Prose_Edda",
+  "https://en.wikipedia.org/wiki/Poetic_Edda",
+  "https://en.wikipedia.org/wiki/Yggdrasil",
+  "https://en.wikipedia.org/wiki/Loki"
+ ],
+ "lines": {
+  "order1": "Before the earth: in which order does it happen?",
+  "order1.why": "cold and heat must meet before anything can live, and Ymir must live before he can fall",
+  "order2": "Making the world: in which order does it happen?",
+  "order2.why": "the brothers need Ymir’s body as their stuff, and people come when there is a place for them",
+  "order3": "The builder’s wall: in which order does it happen?",
+  "order3.why": "the horse makes the work too fast, and so it has to be lured away",
+  "order4": "The end and what comes after: in which order does it happen?",
+  "order4.why": "the new earth can rise only after the old one has sunk",
+  "order5": "How the stories came to us: in which order does it happen?",
+  "order5.why": "telling comes before writing, and translation needs a manuscript",
+  "source": "how does this statement stand to the Eddas, as the lesson gives them?",
+  "source.y": "it is in the poems or in Snorri’s book",
+  "source.g": "it comes from scholars, artists or films; the Eddas neither say nor deny it",
+  "source.x": "a passage speaks against it",
+  "source.w1": "Ymir’s skull, in both Eddas",
+  "source.w2": "Ratatosk runs between the eagle and Nidhogg",
+  "source.w3": "Snorri tells this of Audhumla and Búri",
+  "source.w4": "Mimir’s well",
+  "source.w5": "Ask and Embla",
+  "source.w6": "many of them fall at Ragnarök",
+  "source.w7": "the seeress sees it in the first poem of the Poetic Edda",
+  "source.w8": "the tree suffers, says the poem",
+  "source.w9": "Líf and Lífthrasir, in a poem of the Poetic Edda",
+  "source.w10": "so says an old verse",
+  "source.w11": "a guess about reasons; the texts give none",
+  "source.w12": "modern drawings do this; the Eddas give no such plan",
+  "source.w13": "some scholars think so; it cannot be proven",
+  "source.w14": "an idea of today’s writers",
+  "source.w15": "The cape is a costume maker’s idea; the Eddas do not mention one.",
+  "source.w16": "possible, but nobody wrote it down",
+  "source.w17": "a reading by later people",
+  "source.w18": "some writers link the ash to a holy tree in Uppsala; the Eddas do not",
+  "source.w19": "A guess by later readers; the Eddas speak only of a tree.",
+  "source.w20": "an idea of scholars; the text only names the stags",
+  "source.w21": "they fall at Ragnarök",
+  "source.w22": "there was a gap between cold and fire",
+  "source.w23": "three brothers made it out of Ymir’s body",
+  "source.w24": "a new earth rises, and some gods meet again",
+  "source.w25": "they were made from two trees",
+  "source.w26": "it has three roots that reach into different worlds",
+  "source.w27": "the texts call it an ash",
+  "source.w28": "from Ymir’s blood, say the texts",
+  "source.w29": "the squirrel carries insults between them",
+  "source.w30": "in his preface he explains them as men of old who were taken for gods"
+ }
+}

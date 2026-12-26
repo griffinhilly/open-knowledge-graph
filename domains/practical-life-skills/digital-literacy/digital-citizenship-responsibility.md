@@ -20,56 +20,90 @@ status: validated
 # Digital Citizenship and Responsibility
 
 ## Core Idea
-Digital citizenship means using technology responsibly and respectfully. This includes respecting copyrights, communicating respectfully, understanding cyberbullying, being aware of your digital footprint, and recognizing how your behavior affects others. The same values of respect, honesty, and consideration that matter offline apply to online spaces.
+Digital citizenship means living well together online, because behind each screen is a person. Passing something on is an act of your own, also when you did not make it. Pictures, texts and songs belong to their makers, also without a sign, so ask or use what is free. If you made a mistake, take it down, say sorry and put it right.
 
 ## How It's Best Learned
-Discuss recent social media controversies and identify the citizenship issues involved. Before posting anything, ask: Is it true? Is it kind? Is it necessary?
+1. Take a made-up post about a made-up student.
+2. Read it three times: as the writer, as its subject, and as somebody who sees it in a year.
+3. Ask: is it true, is it kind, is it mine to tell?
+4. Write a better version, or decide not to post.
+5. Look for a picture that you may use. Find the line that says what is allowed, and write down its condition.
+6. Write four sentences that repair a mistake.
+
+Work alone or with any partner. Use no real case from your school.
+
+Stuck? Ask: would I say it with the person beside me?
+
+## Common Misconceptions
+- “If I can see it, I may use it.” It belongs to its maker, also without a sign.
+- “I only sent it on.” Sending on is an act of your own.
+- “The maker’s name under it is enough.” The name is honest, but it is no permission.
+- “It is only a joke.” The one it is about decides whether it hurts.
 
 ## Questions
 
 ```yaml
-- question: "A student screenshots and reposts a private photo of a classmate with mocking captions. They reason they aren't responsible because they didn't create the content. Which digital citizenship principle most directly contradicts this?"
+- question: "“I didn’t take the photo, I only sent it on.” What is missing in this thought?"
   type: multiple-choice
   options:
-    - "Nothing is violated — content shared online becomes public, and reposting carries no ethical weight"
-    - "Only digital footprint awareness — the student should be concerned about their own online reputation"
-    - "Cyberbullying — online harm to real people is just as serious as in-person harm, and spreading mocking content amplifies the damage to the target"
-    - "The original poster shares full responsibility for any content they initially shared"
-  answer: 2
-  explanation: "Reposting mocking content actively participates in and amplifies cyberbullying — the reasoning that 'I didn't make it' doesn't reduce the harm caused to the target. Digital citizenship requires considering the real-world impact on real people. The anonymity or distance of a screen doesn't reduce ethical responsibility; the person targeted experiences the harm fully. Refusing to forward harmful content is explicitly part of responsible digital citizenship."
+    - "Sending on is an act too"
+    - "The photo was not a good one"
+    - "Only the first person counts"
+    - "It was sent to one friend only"
+  answer: 0
+  explanation: "Each one who sends it on brings it to new eyes. For the person in the photo it makes no difference who took it."
 
-- question: "A student deletes a social media post they regret. Why might this deletion fail to fully erase it from their digital footprint?"
+- question: "A comic site shows a strip that you like. You want it on your club’s page. What is right?"
   type: multiple-choice
   options:
-    - "Social media platforms are legally required to retain all posts permanently under data regulations"
-    - "Deletion flags the content for moderator review, potentially drawing more attention to it"
-    - "The content may have already been screenshotted, shared, archived by third-party sites, or collected by advertising services before deletion"
-    - "Digital footprints are composed only of currently visible content, so deletion eliminates the risk"
+    - "Take it, since everybody can see it"
+    - "Take it and write the name under it"
+    - "Ask the maker, or draw your own"
+    - "Take only half of it and no name"
   answer: 2
-  explanation: "Digital footprints are persistent and often permanent. Once content is posted, others can screenshot it, share it, or archive it within seconds — and advertising systems may have already logged it. Platform deletion only removes the content from that platform's public view, not from servers, caches, or other people's devices. This is why the key principle is to consider consequences before posting, not to rely on deletion as a safety net."
+  explanation: "The strip belongs to its maker. Writing the name is honest, but it is not a yes."
 
-- question: "Sharing a photo found freely and publicly on a website is always legally and ethically permissible, because publicly visible content is not protected by copyright."
+- question: "If you write the maker’s name under a picture, you may always use it."
   type: true-false
   answer: false
-  explanation: "Copyright protection is automatic and does not require the creator to mark the work or restrict access. A photo being publicly visible does not mean it is in the public domain or freely usable. Reproducing and distributing it without permission or attribution can constitute copyright infringement even when no money changes hands. Crediting sources and seeking permission are both part of responsible digital citizenship."
+  explanation: "Some licenses, permissions with conditions, ask only for the name. Without such a permission you must ask. The law knows exceptions, for example for short quotes."
 
-- question: "The same ethical principles that apply offline — honesty, respect, and considering how your actions affect others — apply equally to online spaces."
+- question: "In a chat somebody is laughed at. You write nothing in the group, but send the person a kind line. That helps."
   type: true-false
   answer: true
-  explanation: "This is the core insight of digital citizenship: the screen creates psychological distance but does not reduce the real-world impact of behavior. Hurtful comments, private information shared without consent, and false information spread online all affect real people. Good digital citizenship is not a separate ethical framework — it is the application of the same principles of respect and consideration that we expect in any human interaction."
+  explanation: "Many who were hurt say that being alone with it was the worst, and one line changes that. Tell an adult too."
 
-- question: "Why doesn't the anonymity or physical distance of the internet reduce the ethical responsibility of online behavior?"
+- question: "Why do people write things online that they would not say at the table? Give one reason and one habit against it."
   type: short-answer
-  answer: "Because the person on the receiving end experiences the consequences fully, regardless of whether the actor is anonymous or distant. Online harassment, cyberbullying, and false information cause genuine psychological harm, reputational damage, and social exclusion — effects that are no less real for being mediated by a screen. The distance is psychological for the actor, not for the target."
-  explanation: "The foundational insight of digital citizenship is that online behavior is real behavior with real consequences. The screen can create an illusion of impunity, leading people to act in ways they would never act in person. But ethical responsibility tracks the impact of actions on others, not the actor's feelings of distance or anonymity. Considering 'Is it true? Is it kind? Is it necessary?' before posting applies this principle concretely."
+  answer: "You do not see the other face. Habit: read it aloud once, as if the person sat beside you."
+  explanation: "Not being seen makes us bold. The hurt arrives all the same."
 ```
 
 ## Explainer
 
-From digital literacy fundamentals, you understand what online spaces are and how to navigate them. Digital citizenship is about how to behave in those spaces — and the core insight is that online behavior is real behavior with real consequences. The anonymity or distance of a screen can make it feel less consequential to say something hurtful, share someone else's private information, or pass along content without checking if it's true. But the person on the receiving end experiences those consequences in full. **Digital citizenship** is the practice of applying the same ethical standards online that we expect offline: honesty, respect, and consideration for others.
+At the table you would see the face. In the chat you see only letters. That is why we slip more easily.
 
-Your **digital footprint** is the trail of information you leave behind as you use the internet — posts, comments, likes, account registrations, photos, and even the data collected silently by websites and apps. Some of it is visible (your public profile), some is semi-visible (comments on public posts), and some is invisible to you (browsing data collected by advertisers). The key principle is that digital footprints are persistent and often permanent: something deleted may still exist in screenshots, archives, or server logs. Before posting anything public, it is worth asking whether you would be comfortable with that content appearing in a background check, a college application, or a conversation with a parent or employer five years from now.
+Digital citizenship means the same fairness online, with some new questions.
 
-**Copyright** is a legal and ethical dimension of digital citizenship that many people misunderstand online. When someone creates a photograph, piece of writing, piece of music, or artwork, they own the rights to control how it is used. Copying and reposting that content without permission or attribution is a copyright violation, even if no money changes hands and even if the original is freely visible online. This is why crediting sources when you share content matters: it respects the creator's work and gives readers the full picture of where information comes from.
+**People.** A laugh, a like and a forward are acts. The one it is about sees every name. What helps is a kind line to that person, not passing it on, and telling an adult. Do not hit back.
 
-**Cyberbullying** — using digital communication to harass, threaten, humiliate, or exclude — causes genuine psychological harm, and its digital nature makes it different from in-person bullying in important ways: it can reach the target at any time of day, spread to a wide audience instantly, and persist indefinitely. Responsible digital citizenship includes refusing to participate in pile-ons, not forwarding harmful content, and taking seriously the human impact of online behavior. Being a good digital citizen does not require perfection; it requires the same basic practice of considering how your actions affect others before you act.
+**Works.** Copyright begins when something is made, also without the sign ©. Facts and ideas are free. The text, the picture and the song are not. You have three fair ways. Make your own. Use what is free for all, called public domain, or what is allowed with a condition. CC BY, for example, means that you name the maker. Or ask. The law has exceptions, such as short quotes, and they differ from country to country.
+
+**Truth.** Before you pass on a warning, look whether it is so.
+
+**Worked example.** Ben finds a funny photo of Mr. Ortega asleep in a chair and wants to post it.
+
+1. True? It shows one second.
+2. Kind? Hardly.
+3. His to tell? No.
+4. Another student took the photo, and Ben did not ask that student.
+5. Ben does not post it.
+6. He had already sent it to Lin. He asks Lin to delete it, and tells Mr. Ortega himself.
+
+Mistakes happen to everybody. What counts is the next hour: take it down and say what you did. Put it right where it was seen.
+
+Is it done to you? It is not your fault. Do not answer. Keep the messages with date and name. Report the account to the site, then block it. Tell an adult you trust, at school too. If the first one does not help, tell another.
+
+Does somebody threaten you or pass round a private picture of you? Pay nothing and send nothing more. Tell an adult now, or call 1-800-843-5678 in the US, day or night. If there is danger now, call 911.
+
+If it all gets too much, call or text 988 in the US, day or night.

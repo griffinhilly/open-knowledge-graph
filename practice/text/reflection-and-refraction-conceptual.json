@@ -1,0 +1,200 @@
+{
+ "title": "Reflection and refraction",
+ "intro": "You are learning what a wave does at the edge between two stuffs: how it turns back and how it bends.",
+ "errors": {
+  "measures-from-the-surface": {
+   "means": "You may have read the angle from the surface in the drawing.",
+   "next": "Draw the normal first, at right angles to the glass."
+  },
+  "doubles-the-angle": {
+   "means": "You may have taken both sides together.",
+   "next": "The angle out is measured from the normal, on one side."
+  },
+  "halves-the-angle": {
+   "means": "You may think that the bounce shares out the angle.",
+   "next": "The angle in and the angle out are equal."
+  },
+  "takes-one-side-only": {
+   "means": "You may have stopped at the normal.",
+   "next": "From ray to ray you cross both sides."
+  },
+  "subtracts-from-the-wrong-number": {
+   "means": "You may be thinking of a straight line with 180°.",
+   "next": "Glass and normal make 90°."
+  },
+  "bends-too-far-in": {
+   "means": "You may think that every edge bends light toward the normal.",
+   "next": "Ask whether the wave gets slower or faster."
+  },
+  "bends-too-far-out": {
+   "means": "You may have mixed up the two cases.",
+   "next": "Slower means toward the normal."
+  },
+  "sees-no-bend": {
+   "means": "You may have missed the slant or the change of speed.",
+   "next": "Ask whether it meets at a slant and whether the two speeds differ."
+  }
+ },
+ "tasks": {
+  "the-coin-that-comes-back": {
+   "title": "What water does to sight",
+   "materials": "a cup or bowl you cannot see through, a clear plastic cup, a coin, cold water in a plastic bottle, a straw, tape and paper. A helper pours, or you tape the coin down and pour with one hand.",
+   "setup": "{p}.",
+   "say": "Say what you expect, then {v}.\nThe usual result: {r}.\nDraw it from the side: {o}, water and eye.\nLight comes from {o} to your eye. Is it slower or faster once it is in the air? Which way does it bend?\nNow draw a straight line back from the eye. That is where you seem to see it.\nThen ask yourself: {q}\nWhere would you have to reach to touch a fish?",
+   "watch": [
+    {
+     "see": "If something shifted while you poured or looked:",
+     "means": "Then the test shows nothing.",
+     "next": "Fix the coin or straw again and pour gently at the side."
+    },
+    {
+     "see": "If your ray goes from the eye into the water:",
+     "means": "Light travels from the thing to the eye, along the same path.",
+     "next": "Turn the arrow round."
+    },
+    {
+     "see": "If your ray bends the wrong way:",
+     "means": "From water to air light gets faster, so it bends away from the normal.",
+     "next": "Draw the normal at the water surface first."
+    },
+    {
+     "see": "If you wrote that the water magnifies:",
+     "means": "Things may look a bit larger, but that does not explain what you saw.",
+     "next": "Say what a straight ray would hit."
+    }
+   ],
+   "safety": "Use cold water, wipe up spills and empty the cup afterward. Keep the coin away from small children.",
+   "values": {
+    "tape the coin flat to the bottom of a cup you cannot see through; then move back until the rim just hides the coin, and keep your head still": "Tape the coin flat to the bottom of a cup you cannot see through. Then move back until the rim just hides the coin, and keep your head still",
+    "fill a clear plastic cup half with cold water and stand a straw in it at a slant": "Fill a clear plastic cup half with cold water and stand a straw in it at a slant"
+   }
+  },
+  "mend-the-ray": {
+   "title": "Mend the ray",
+   "materials": "paper, a ruler and a protractor or a folded corner of paper",
+   "setup": "Draw this as it is told:\n“{d}”",
+   "say": "Draw the normal, the line at right angles to the surface.\nWhat is wrong?\nDraw it again so that it is right.\nCheck with: {e}.\nWrite the rule you used in one sentence.\nMake a wrong drawing of your own for a partner to mend, or for yourself tomorrow.",
+   "watch": [
+    {
+     "see": "If your drawing has no normal:",
+     "means": "Nearly every slip begins there.",
+     "next": "Draw it dashed, at right angles to the surface."
+    },
+    {
+     "see": "If you wrote that light bends toward the denser stuff:",
+     "means": "That is often so, but speed decides: some oils are less dense than water and yet slower for light.",
+     "next": "State the rule with “slower” and “faster”."
+    },
+    {
+     "see": "If you mended the angle and gave no reason:",
+     "means": "A mended drawing needs its rule.",
+     "next": "Write “equal angles” or “slower and faster”, then try the next one."
+    },
+    {
+     "see": "When you find two ways of being right:",
+     "means": "Measured from the glass, both angles are equal too.",
+     "next": "Say why the normal still works on a curved mirror."
+    }
+   ],
+   "values": {
+    "a ray meets a mirror at 20° to the normal and leaves at 70° to the normal": "A ray meets a mirror at 20° to the normal and leaves at 70° to the normal",
+    "a ray goes at a slant from air into glass and bends away from the normal": "A ray goes at a slant from air into glass and bends away from the normal",
+    "a ray goes through a flat window pane at a slant and comes out in quite another direction": "A ray goes through a flat window pane at a slant and comes out in quite another direction",
+    "a rough wall: the rays leave in all directions, and a note says that the mirror rule fails here": "A rough wall: the rays leave in all directions, and a note says that the mirror rule fails here",
+    "a ray meets water: all of it goes in, nothing turns back": "A ray meets water: all of it goes in, nothing turns back"
+   }
+  },
+  "angle-at-the-mirror": {
+   "title": "Angles at the mirror",
+   "about": "This checks that you can work out angles of reflection from the normal."
+  },
+  "which-way-does-it-bend": {
+   "title": "Which way does it bend?",
+   "about": "This checks that you can use speed and slant to say how a wave goes on."
+  }
+ },
+ "lines": {
+  "mirror.i1": "What is the angle of reflection? Tap one. Then tap the check mark.",
+  "mirror.i1.why": "Angle of reflection = angle of incidence.",
+  "mirror.i2": "What is the angle of reflection? Tap one. Then tap the check mark.",
+  "mirror.i2.why": "Angle of reflection = angle of incidence.",
+  "mirror.i3": "What is the angle of reflection? Tap one. Then tap the check mark.",
+  "mirror.i3.why": "Angle of reflection = angle of incidence.",
+  "mirror.i4": "What is the angle of reflection? Tap one. Then tap the check mark.",
+  "mirror.i4.why": "Angle of reflection = angle of incidence.",
+  "mirror.i5": "At what angle to the normal does the ray leave the mirror? Tap one. Then tap the check mark.",
+  "mirror.i5.why": "Glass and normal make 90°: 90 − 25 = 65. In and out are equal.",
+  "mirror.i6": "At what angle to the normal does the ray leave the mirror? Tap one. Then tap the check mark.",
+  "mirror.i6.why": "Glass and normal make 90°: 90 − 50 = 40. In and out are equal.",
+  "mirror.i7": "At what angle to the normal does the ray leave the mirror? Tap one. Then tap the check mark.",
+  "mirror.i7.why": "Glass and normal make 90°: 90 − 45 = 45. In and out are equal.",
+  "mirror.i8": "At what angle to the normal does the ray leave the mirror? Tap one. Then tap the check mark.",
+  "mirror.i8.why": "Glass and normal make 90°: 90 − 15 = 75. In and out are equal.",
+  "mirror.i9": "How wide is the whole angle between the ray in and the ray out? Tap one. Then tap the check mark.",
+  "mirror.i9.why": "60° on each side of the normal: 120.",
+  "mirror.i10": "How wide is the whole angle between the ray in and the ray out? Tap one. Then tap the check mark.",
+  "mirror.i10.why": "15° on each side of the normal: 30.",
+  "mirror.i11": "How wide is the whole angle between the ray in and the ray out? Tap one. Then tap the check mark.",
+  "mirror.i11.why": "10° on each side of the normal: 20.",
+  "mirror.i12": "How wide is the whole angle between the ray in and the ray out? Tap one. Then tap the check mark.",
+  "mirror.i12.why": "70° on each side of the normal: 140.",
+  "mirror.i13": "You want a lamp beam to reach a spot by way of a mirror. Which angle of incidence do you need? Tap one. Then tap the check mark.",
+  "mirror.i13.why": "The normal has to halve the angle: 80 ÷ 2 = 40.",
+  "mirror.i14": "You want a lamp beam to reach a spot by way of a mirror. Which angle of incidence do you need? Tap one. Then tap the check mark.",
+  "mirror.i14.why": "The normal has to halve the angle: 110 ÷ 2 = 55.",
+  "mirror.i15": "You want a lamp beam to reach a spot by way of a mirror. Which angle of incidence do you need? Tap one. Then tap the check mark.",
+  "mirror.i15.why": "The normal has to halve the angle: 50 ÷ 2 = 25.",
+  "mirror.i16": "You want a lamp beam to reach a spot by way of a mirror. Which angle of incidence do you need? Tap one. Then tap the check mark.",
+  "mirror.i16.why": "The normal has to halve the angle: 130 ÷ 2 = 65.",
+  "mirror.i17": "A ray hits a mirror head-on and comes straight back. Then the mirror is turned. How far off its old path does the ray come back now? Tap one. Then tap the check mark.",
+  "mirror.i17.why": "The normal turns by 65° too. So 65° in and 65° out: 130.",
+  "mirror.i18": "A ray hits a mirror head-on and comes straight back. Then the mirror is turned. How far off its old path does the ray come back now? Tap one. Then tap the check mark.",
+  "mirror.i18.why": "The normal turns by 55° too. So 55° in and 55° out: 110.",
+  "mirror.i19": "A ray hits a mirror head-on and comes straight back. Then the mirror is turned. How far off its old path does the ray come back now? Tap one. Then tap the check mark.",
+  "mirror.i19.why": "The normal turns by 10° too. So 10° in and 10° out: 20.",
+  "mirror.i20": "A ray hits a mirror head-on and comes straight back. Then the mirror is turned. How far off its old path does the ray come back now? Tap one. Then tap the check mark.",
+  "mirror.i20.why": "The normal turns by 35° too. So 35° in and 35° out: 70.",
+  "mirror.i21": "Two mirrors stand in a corner at 90°. At what angle to its normal does the ray meet the second one? Tap one. Then tap the check mark.",
+  "mirror.i21.why": "The two normals stand at 90° to each other: 90 − 20 = 70.",
+  "mirror.i22": "Two mirrors stand in a corner at 90°. At what angle to its normal does the ray meet the second one? Tap one. Then tap the check mark.",
+  "mirror.i22.why": "The two normals stand at 90° to each other: 90 − 55 = 35.",
+  "mirror.i23": "Two mirrors stand in a corner at 90°. At what angle to its normal does the ray meet the second one? Tap one. Then tap the check mark.",
+  "mirror.i23.why": "The two normals stand at 90° to each other: 90 − 40 = 50.",
+  "mirror.i24": "Two mirrors stand in a corner at 90°. At what angle to its normal does the ray meet the second one? Tap one. Then tap the check mark.",
+  "mirror.i24.why": "The two normals stand at 90° to each other: 90 − 75 = 15.",
+  "bend": "How does the wave go on? (a number in brackets is the speed of light there, in thousands of km per second).",
+  "bend.t": "It meets the edge at a slant and gets slower.",
+  "bend.a": "It meets the edge at a slant and gets faster.",
+  "bend.s": "It comes head-on, or its speed does not change.",
+  "bend.r1": "It gets slower.",
+  "bend.r2": "It gets much slower.",
+  "bend.r3": "Waves are slower in shallow water. So they line up with the beach.",
+  "bend.r4": "Half as fast.",
+  "bend.r5": "Slower in glass and water than in air.",
+  "bend.r6": "Shallower means slower.",
+  "bend.r7": "That is what bending toward the normal means.",
+  "bend.r8": "The end that arrives first slows down first.",
+  "bend.r9": "It gets faster.",
+  "bend.r10": "It gets a little faster.",
+  "bend.r11": "Faster over deep water.",
+  "bend.r12": "It gets faster.",
+  "bend.r13": "Faster in air, so it leaves flatter.",
+  "bend.r14": "Sound is faster in warm air.",
+  "bend.r15": "That is what bending away from the normal means.",
+  "bend.r16": "It gets faster again.",
+  "bend.r17": "Both sides of the beam slow down at the same moment.",
+  "bend.r18": "No change of speed, no bend.",
+  "bend.r19": "The whole front slows down together.",
+  "bend.r20": "It runs along the normal.",
+  "bend.r21": "No change of speed.",
+  "bend.r22": "The light does not notice the edge.",
+  "bend.r23": "There is no edge on its way.",
+  "bend.r24": "The light from it comes up along the normal.",
+  "bend.r25": "It gets a little slower.",
+  "bend.r26": "It gets slower.",
+  "bend.r27": "It gets much faster.",
+  "bend.r28": "Ripples are faster in deeper water.",
+  "bend.r29": "Slower, but both sides slow down at the same moment.",
+  "bend.r30": "Faster, but it came head-on."
+ }
+}

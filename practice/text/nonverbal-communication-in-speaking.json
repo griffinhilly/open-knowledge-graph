@@ -1,0 +1,193 @@
+{
+ "title": "Nonverbal Communication in Public Speaking",
+ "intro": "You are learning what a speaker tells without words. You also learn not to guess what goes on inside somebody.",
+ "errors": {
+  "takes-a-guess-for-a-sight": {
+   "means": "You took a guess about the inside for something seen. A guess can feel like seeing.",
+   "next": "Ask what exactly the camera recorded."
+  },
+  "takes-a-sight-for-a-guess": {
+   "means": "You took something seen for a guess. Not every remark on a body is one.",
+   "next": "Ask whether two people could check it on a film."
+  },
+  "believes-a-rule-for-all": {
+   "means": "This rule about people is false, though it may sound like experience.",
+   "next": "Say who would be an exception."
+  },
+  "sees-a-rule-that-is-not-there": {
+   "means": "This speaks of one person, though the tone is sure.",
+   "next": "Ask whether it is about one person or about people in general."
+  },
+  "movement-without-meaning": {
+   "means": "This movement looks lively, but it shows nothing of the content.",
+   "next": "Ask what somebody who hears no words would understand by it."
+  },
+  "shows-something-else": {
+   "means": "This is a clear sign, but it means another thing.",
+   "next": "Say the sentence and make the movement at the same time."
+  },
+  "one-way-for-all": {
+   "means": "This advice forces one way on everybody.",
+   "next": "Ask whom it would leave out or hurt."
+  },
+  "gives-up-the-body": {
+   "means": "This advice forbids movement or contact. It only seems safe.",
+   "next": "Ask what would help the listeners."
+  }
+ },
+ "tasks": {
+  "observation-interpretation-or-rule": {
+   "title": "Seen, guessed or false rule?",
+   "about": "You tell what a film could show from a guess and from a false rule."
+  },
+  "what-carries-the-meaning": {
+   "title": "What carries the meaning?",
+   "about": "You choose a gesture or aid that shows the content, and you mend bad advice."
+  },
+  "with-hands-and-without": {
+   "title": "With hands and without",
+   "materials": "nothing; a partner, a mirror or a film of yourself helps",
+   "setup": "Explain in one minute {t}.\nIf you sign, use only signs in round 1. In round 2, add a sketch or a thing.",
+   "say": "Round 1: explain it with your hands at rest.\nRound 2: let your hands do what they like.\nWhat did you say in round 1 that you showed in round 2?\nWhich gesture showed something, and which only happened?\nRound 3: speak or write for a listener who cannot see you. A partner can turn their back. What must you say now?\nKeep the best of all three for a last round.\nSomebody claims: “Hands must be still.” What did you find?",
+   "watch": [
+    {
+     "see": "If round 1 uses many more words:",
+     "means": "The extra words may be precise, or you may be stumbling.",
+     "next": "Keep the precise ones for listeners who do not see you."
+    },
+    {
+     "see": "If your hands do not move in round 2 either:",
+     "means": "Many people talk like that.",
+     "next": "Use a thing, a sketch or a pause in place of a gesture."
+    },
+    {
+     "see": "If your hands move all the time:",
+     "means": "That is not wrong in itself.",
+     "next": "Choose one place in which they must show something."
+    },
+    {
+     "see": "If the listener cannot follow round 3:",
+     "means": "Words such as “here” and “there” are still in it.",
+     "next": "Say “left,” “up” or “as long as a finger.”"
+    }
+   ],
+   "safety": "A film of yourself stays with you, and you delete it if you like. Say no home address in a film."
+  },
+  "notes-that-help": {
+   "title": "Notes that help",
+   "materials": "a short talk: your own, a partner’s, or a recorded one from a library or a museum page",
+   "setup": "Two remarks on the same talk.\nA: {g}\nB: {b}",
+   "say": "What can the speaker do with A, and what with B?\nListen to a talk of two minutes. Write three notes like B: what you observed, what it did for you, what to keep or change.\nCross out each interpretation, a guess about the inside.\nIs a note only your own custom, such as “Look at me”? Ask first what the speaker prefers.\nIf the talk was yours, write as to a friend.\nIs “Well done” of no use at all? Argue both ways.",
+   "watch": [
+    {
+     "see": "If all your notes are about faults:",
+     "means": "A speaker also needs to know what worked.",
+     "next": "Write one more that begins “Keep this.”"
+    },
+    {
+     "see": "If a note says “seemed” or “felt”:",
+     "means": "That is allowed if you say that it is your guess.",
+     "next": "Add what you saw."
+    },
+    {
+     "see": "If a note is about looks, clothes or an accent:",
+     "means": "That does not belong here.",
+     "next": "Write about what helped you to understand."
+    },
+    {
+     "see": "If the speaker stutters, moves in their own way or does not look at you:",
+     "means": "This is no fault.",
+     "next": "Write about the content and what reached you."
+    }
+   ],
+   "safety": "Film or record others only if they say yes. Delete it afterward if they wish, and do not upload it."
+  }
+ },
+ "lines": {
+  "seen.c1": "A film shows the looks, and one can count them.",
+  "seen.c2": "A film shows the hand and the time.",
+  "seen.c3": "A film shows the direction.",
+  "seen.c4": "A recording has the voice.",
+  "seen.c5": "A film shows the word and the gesture together.",
+  "seen.c6": "A recording gives the length.",
+  "seen.c7": "A film shows the fingers.",
+  "seen.c8": "A recording has the clicks.",
+  "seen.c9": "A film shows the smile, though not what he felt.",
+  "seen.c10": "A film shows the place.",
+  "seen.c11": "A film shows the direction, though not the reason.",
+  "seen.g1": "No film shows doubt.",
+  "seen.g2": "No film shows what somebody cares about.",
+  "seen.g3": "No film shows a secret.",
+  "seen.g4": "No film shows interest; one can only see or hear signs and guess.",
+  "seen.g5": "No film shows a feeling, not even a good one.",
+  "seen.g6": "No film shows fear; it only shows him at the desk.",
+  "seen.g7": "No film shows forgetting; it only shows that she stopped.",
+  "seen.g8": "No film shows what is behind a smile.",
+  "seen.g9": "No film shows how somebody wants to seem.",
+  "seen.g10": "No film shows a wish.",
+  "seen.g11": "No film shows what somebody is deep down.",
+  "seen.r1": "Many people look away to think or to listen.",
+  "seen.r2": "Many talks cannot be followed with the sound off; the number comes from tests on feelings.",
+  "seen.r3": "Many people cross their arms because they are cold or comfortable.",
+  "seen.r4": "Many good speakers do not, such as blind and some autistic speakers.",
+  "seen.r5": "Many people are calm when they stand still, and some cannot walk about.",
+  "seen.r6": "The thumbs up has been an insult in some countries, such as Iran.",
+  "seen.r7": "Many honest people talk with their hands.",
+  "seen.r8": "In most cases nerves are not the cause of stuttering.",
+  "seen.r9": "Many good speakers look at their notes.",
+  "seen.r10": "Many listeners find a long look unpleasant, and in some cultures it is rude.",
+  "seen.r11": "In some cultures looking down shows respect.",
+  "seen": "Somebody comments on a talk. What kind of remark is it?",
+  "seen.c": "Two people could check it on a film.",
+  "seen.g": "It says what the speaker feels, wants or is; a film does not show that.",
+  "seen.r": "It speaks of people in general, and there are many exceptions.",
+  "show.i1": "Which gesture or aid shows what the sentence says?",
+  "show.i1.why": "The gap between the fingers shows the growing crack.",
+  "show.i2": "Which gesture or aid shows what the sentence says?",
+  "show.i2.why": "The fingers show the number.",
+  "show.i3": "Which gesture or aid shows what the sentence says?",
+  "show.i3.why": "The hand shows the way of the water.",
+  "show.i4": "Which gesture or aid shows what the sentence says?",
+  "show.i4.why": "The two places show the two times.",
+  "show.i5": "Which gesture or aid shows what the sentence says?",
+  "show.i5.why": "The pause shows the silence.",
+  "show.i6": "Which gesture or aid shows what the sentence says?",
+  "show.i6.why": "The grain shows the real size.",
+  "show.i7": "Which gesture or aid shows what the sentence says?",
+  "show.i7.why": "The two hands show the two rivers.",
+  "show.i8": "Which gesture or aid shows what the sentence says?",
+  "show.i8.why": "The steps of the hand show the years.",
+  "show.i9": "Which gesture or aid shows what the sentence says?",
+  "show.i9.why": "The flat, quiet hand shows the gliding.",
+  "show.i10": "Which gesture or aid shows what the sentence says?",
+  "show.i10.why": "The open arm shows the whole group.",
+  "show.i11": "Which gesture or aid shows what the sentence says?",
+  "show.i11.why": "The finger shows the gap.",
+  "show.i12": "Which gesture or aid shows what the sentence says?",
+  "show.i12.why": "The arm shows the weight.",
+  "show.i13": "Which gesture or aid shows what the sentence says?",
+  "show.i13.why": "The two arms show moving and still side by side.",
+  "show.i14": "Which gesture or aid shows what the sentence says?",
+  "show.i14.why": "The sound shows itself best.",
+  "show.i15": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i15.why": "People can turn to listeners with or without a look into their eyes.",
+  "show.i16": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i16.why": "Hands can help when they show something.",
+  "show.i17": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i17.why": "Words carry the content, and the number is false.",
+  "show.i18": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i18.why": "People give good talks sitting, standing and from a wheelchair.",
+  "show.i19": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i19.why": "Speakers decide themselves how they give their talk, and listeners can wait.",
+  "show.i20": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i20.why": "Words with numbers also reach people who do not see the picture.",
+  "show.i21": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i21.why": "A face can go with the content, and a smile at sad news can hurt.",
+  "show.i22": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i22.why": "Hand signs differ from place to place, and one can ask.",
+  "show.i23": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i23.why": "Many people listen better when they look away, and one can ask.",
+  "show.i24": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i24.why": "Gestures that grow out of the content fit it better."
+ }
+}

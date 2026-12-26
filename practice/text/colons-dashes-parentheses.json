@@ -1,0 +1,131 @@
+{
+ "title": "Colons, dashes and parentheses",
+ "intro": "You are learning what colons, dashes and parentheses do when you add something extra. You will also check that the sentence still stands.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "forgets-the-sentence-mark": {
+   "means": "You may think the parenthesis does the work of the comma or the period.",
+   "next": "Lift out the inserted part. Which mark does the rest need here?"
+  },
+  "adds-a-mark-for-nothing": {
+   "means": "You may think that an inserted part always brings a comma or period.",
+   "next": "Lift out the inserted part and read on. Would a mark stand here?"
+  },
+  "period-on-the-wrong-side": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask whether the parentheses hold a whole sentence, with its own capital."
+  },
+  "does-not-lift-it-out": {
+   "means": "You may be reading for the sense and filling in the gap yourself.",
+   "next": "Cover the inserted part with a finger and read the rest aloud."
+  },
+  "misses-the-missing-mark": {
+   "means": "You may be used to a single dash at the end of a sentence.",
+   "next": "Ask where the inserted part stops, and which mark shows it."
+  },
+  "finds-fault-with-a-right-one": {
+   "means": "This sentence is right. You may think that any insertion disturbs it.",
+   "next": "Cover the inserted part and read the rest."
+  }
+ },
+ "tasks": {
+  "close-the-door": {
+   "title": "Close the door",
+   "about": "This checks that you can put the right marks where an inserted part ends."
+  },
+  "lift-it-out": {
+   "title": "Lift it out",
+   "about": "This checks an insertion by taking it out of the sentence."
+  },
+  "three-volumes": {
+   "title": "Three volumes",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write these under one another:\n1. “{a}”\n2. “{b}”\n3. “{c}”",
+   "say": "Read each aloud as its marks ask. Say which sounds loud and which quiet. Record yourself, use a reading program or ask a partner. Then compare with this thought:\n{n}\nWho might write each one: a reporter, a joker, or somebody hiding a mistake? Choose one for a school report and give your reason in one sentence.",
+   "watch": [
+    {
+     "see": "If you and a partner hear one line differently.",
+     "means": "This happens, since the marks are hints, not notes of music.",
+     "next": "Agree on what most readers would hear."
+    },
+    {
+     "see": "If all three seem the same to you.",
+     "means": "You are right that the facts match.",
+     "next": "Ask which would hide the fact, and which would shout it."
+    },
+    {
+     "see": "If you want a dash each time.",
+     "means": "Dashes feel quick to write.",
+     "next": "Put five of them in one paragraph and read it aloud."
+    },
+    {
+     "see": "If you put a colon in the middle of the cousin line.",
+     "means": "You skipped its job, which is to announce the end part.",
+     "next": "Ask: does the rest deliver what came before?"
+    }
+   ],
+   "values": {
+    "what comes in is the main news here, so many readers find the parentheses odd or funny": "The added part is the main news, so many readers find the parentheses odd or funny.",
+    "no colon fits in the middle; commas are the quiet middle way": "No colon fits in the middle. Commas are the quiet middle way.",
+    "the plain one tells it, the dash waits for a gasp, the parentheses mention it by the way": "The plain one tells it.\nThe dash waits for a gasp.\nThe parentheses mention it by the way."
+   }
+  },
+  "sign-for-visitors": {
+   "title": "A sign for visitors",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write a sign for visitors about {t}. Use at most 60 words. You may make up the facts, and then say so.",
+   "say": "Use a colon once, parentheses once, and a dash or a pair of dashes once. Here is one that does:\n“{x}”\nIn the margin, write what each mark does: announces, lowers or raises the voice. Check that the part before the colon is an independent clause, a whole sentence. Lift out each inserted part and read the rest. Come back in an hour, or swap with a partner. Take out any mark that does no work.",
+   "watch": [
+    {
+     "see": "If a colon comes after “includes” or “such as.”",
+     "means": "The first part is not finished yet.",
+     "next": "Finish it, for example: “It includes three rooms: …”"
+    },
+    {
+     "see": "If your best fact is in parentheses.",
+     "means": "The reader may skip it.",
+     "next": "Ask: do you want them to miss this?"
+    },
+    {
+     "see": "If a comma stands beside each mark.",
+     "means": "You may be treating the added part as if it needed both.",
+     "next": "Lift it out. Is a comma left over?"
+    },
+    {
+     "see": "If you used a short dash with spaces.",
+     "means": "You follow what many British books do, which is fine.",
+     "next": "Keep one kind of dash in the whole text."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "close": "What belongs at the line? Tap one. Then tap the check mark.",
+  "close.o": "The sentence runs on. Lift out the inserted part, and you see that no other mark is needed here.",
+  "close.c": "Lift out the inserted part: the sentence needs a comma here. It stands after the closing parenthesis.",
+  "close.p": "The inserted part is only a piece. The period belongs to the whole sentence, so it stands last.",
+  "close.i": "A whole sentence with its own capital stands alone in the parentheses. It keeps its period inside.",
+  "lift": "Lift out what the dashes or parentheses hold. What is left? Tap one. Then tap the check mark.",
+  "lift.k": "Without the inserted part, the sentence still stands.",
+  "lift.b": "A word that the sentence needs is locked inside.",
+  "lift.m": "An inserted part in the middle needs a mark on both sides.",
+  "lift.w1": "What is left is “My uncle with his two boats.” The verb is locked inside.",
+  "lift.w2": "What is left is “The winner in front of everybody.” The verb is locked inside.",
+  "lift.w3": "What is left is “We to clear the hall.” The verb is locked inside.",
+  "lift.w4": "What is left is “The old clock in the hall.” The verb is locked inside.",
+  "lift.w5": "What is left is “Her answer enough.” The verb is locked inside.",
+  "lift.w6": "What is left is “The three cousins one bike.” The verb is locked inside.",
+  "lift.w7": "What is left is “This road the pass in summer.” The verb is locked inside.",
+  "lift.w8": "What is left is “He the box with both hands.” The verb is locked inside.",
+  "lift.w9": "What is left is “The map us from the swamp.” The verb is locked inside.",
+  "lift.w10": "What is left is “Our neighbor a drum last week.” The verb is locked inside.",
+  "lift.w11": "What is left is “Dinner rice again.” The verb is locked inside.",
+  "lift.w12": "What is left is “The first prize to a girl from our street.” The verb is locked inside.",
+  "lift.w13": "What is left is “She the whole song in one night.” The verb is locked inside.",
+  "lift.w14": "What is left is “The letter the ashes until spring.” The verb is locked inside.",
+  "lift.w15": "What is left is “If it rains, we cards.” Both verbs are locked inside."
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "title": "Prepositions at the end",
+ "intro": "You are learning why words such as “at” or “for” can end a sentence. You will see when they can move.",
+ "errors": {
+  "no-noun-looked-for": {
+   "means": "You may be looking only at the end.",
+   "next": "Ask “at what?” or “in what?” Is the answer in the sentence?"
+  },
+  "adds-a-noun": {
+   "means": "You may be treating all these small words alike.",
+   "next": "“Take off” and “give up” have one sense together. Ask “off what?” and see that there is no answer."
+  },
+  "doubles-the-small-word": {
+   "means": "This happens easily while a sentence is rebuilt.",
+   "next": "Cross out one of the two and read aloud."
+  },
+  "takes-another-small-word": {
+   "means": "You may be going by the sound.",
+   "next": "Go back to the first version. Which word was it?"
+  },
+  "loses-the-small-word": {
+   "means": "You may have taken it for a leftover.",
+   "next": "Put the parts together again. Would anybody say “we live the town”?"
+  }
+ },
+ "tasks": {
+  "why-is-it-at-the-end": {
+   "title": "Why is it at the end?",
+   "about": "This checks that you can say why a small word stands at the end."
+  },
+  "move-it-to-the-front": {
+   "title": "Move it to the front",
+   "about": "This checks that you can move a preposition without losing or doubling it."
+  },
+  "same-line-three-readers": {
+   "title": "One line, three readers",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A line: “{l}”",
+   "say": "Write it for three readers: a friend, a school paper and a letter to a judge. One version has the preposition at the front:\n“{f}”\nA third way is built anew:\n“{o}”\nRead all three aloud. Where does your tongue stop, and where would the reader smile?\nDecide for each reader, and give your reason in one line.\nThen try “What did you make that up for?” Move the small words to the front. What goes wrong, and why?",
+   "watch": [
+    {
+     "see": "If you gave the judge the version with the preposition at the end:",
+     "means": "That is a fair choice, though the front sounds more formal.",
+     "next": "Ask: would the third version do as well?"
+    },
+    {
+     "see": "If you changed all three because of the end:",
+     "means": "That is an old school rule, not a rule of English.",
+     "next": "Look in a newspaper of today for a sentence with “to” or “for” at the end."
+    },
+    {
+     "see": "If you wrote a preposition twice:",
+     "means": "It slips in while you rebuild.",
+     "next": "Read the end once more."
+    },
+    {
+     "see": "If you moved “up” to the front in “make up”:",
+     "means": "“Up” belongs to the verb there.",
+     "next": "Say “make up” as one word, “invent.”"
+    }
+   ]
+  },
+  "who-said-that": {
+   "title": "Who said that?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A claim: “{c}”",
+   "say": "Write down what would prove it and what would break it.\nSearch for evidence for twenty minutes. Begin with this question: {q}\nFor each source, note who says so, when, and how they know.\nCompare with this: {h}\nWrite a fair verdict in three sentences: what is known, what is likely and what nobody knows.\nLast, does the joke still work if Churchill never said it?",
+   "watch": [
+    {
+     "see": "If you believed the first page that you found:",
+     "means": "Many pages copy each other.",
+     "next": "Look for the oldest one with a date."
+    },
+    {
+     "see": "If you found many pages that say Churchill:",
+     "means": "A hundred copies are still one claim.",
+     "next": "Ask: where did he say it?"
+    },
+    {
+     "see": "If you said that nobody can know anything:",
+     "means": "Some things are well shown and others are not.",
+     "next": "Sort them into three heaps."
+    },
+    {
+     "see": "If you found a preposition at the end that belongs to the verb:",
+     "means": "It does not count for this rule.",
+     "next": "Ask: “up” what?"
+    }
+   ],
+   "safety": "Use open websites only. You need no sign-up.",
+   "values": {
+    "a website that traces quotations found the joke first in 1941, told of a schoolmaster; it was tied to Churchill only later, newspapers did so from 1943 on, and that story is doubtful": "A website that traces quotations found the joke first in 1941, told of a schoolmaster. It was tied to Churchill only later. Newspapers did so from 1943 on, and that story is doubtful.",
+    "who told the story first, and when?": "Who told the story first, and when?",
+    "language experts find them in English from its earliest times": "Language experts find them in English from its earliest times.",
+    "which old text shows one?": "Which old text shows one?",
+    "Latin has no such sentences; Dryden, who blamed the habit in 1672, liked to test his English by Latin; but he did not write down this reason, so it is a good guess": "Latin has no such sentences. Dryden, who blamed the habit in 1672, liked to test his English by Latin. But he did not write down this reason, so it is a good guess.",
+    "what is known, and what is guessed?": "What is known, and what is guessed?",
+    "you can test it yourself in an hour": "You can test it yourself in an hour.",
+    "how many do you find in five articles?": "How many do you find in five articles?"
+   }
+  }
+ },
+ "lines": {
+  "last": "Look at the last word: is it a stranded preposition or the particle of a phrasal verb? Tap one. Then tap the check mark.",
+  "last.p": "It has an object, and that object stands earlier in the sentence.",
+  "last.v": "It has no object; verb and particle share one sense.",
+  "last.w1": "It has no object; “sleep in” means to sleep late.",
+  "move.i1": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i1.why": "“In” goes to the front and leaves the end.",
+  "move.i2": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i2.why": "“On” moves, and nothing stays behind.",
+  "move.i3": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i3.why": "“Out of” is one preposition of two words; both move.",
+  "move.i4": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i4.why": "Only “by” has the rope as its object; “down” stays.",
+  "move.i5": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i5.why": "“Of” moves together with “what.”",
+  "move.i6": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i6.why": "“In” stands before “which book.”",
+  "move.i7": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i7.why": "“On” stands before “whose side.”",
+  "move.i8": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i8.why": "“For” stands before “how many people.”",
+  "move.i9": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i9.why": "“To” stands before its object; in this formal style the object is “whom.”",
+  "move.i10": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i10.why": "“With” stands before “whom.”",
+  "move.i11": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i11.why": "“To” is the preposition and moves; the particle “up” stays with the verb.",
+  "move.i12": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i12.why": "They wrote to us; “of whom” would mean that somebody spoke about them.",
+  "move.i13": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i13.why": "The same move works inside a longer sentence.",
+  "move.i14": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i14.why": "“Through” stands before “which door.”",
+  "move.i15": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i15.why": "“From” tells who sent it; “for” would tell who gets it.",
+  "move.i16": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i16.why": "The result is correct but stiff; most writers would keep the first version.",
+  "move.i17": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i17.why": "“With” can also move before an infinitive.",
+  "move.i18": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i18.why": "“Of” goes with “afraid,” so it must not get lost.",
+  "move.i19": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i19.why": "“Behind” tells the place and must stay the same.",
+  "move.i20": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i20.why": "The war is his subject, not his place.",
+  "move.i21": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i21.why": "“Against” tells whose opponent she was.",
+  "move.i22": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i22.why": "“Against” stands before the whole object, “one of which.”",
+  "move.i23": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i23.why": "“At” has “the bridge” as its object.",
+  "move.i24": "Move the preposition to stand before its object: which version is right? Tap one. Then tap the check mark.",
+  "move.i24.why": "“In” moves; “out” belongs to “be out.”"
+ }
+}

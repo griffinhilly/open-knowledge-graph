@@ -1,0 +1,852 @@
+{
+ "topic": "arguments-premises-and-conclusions",
+ "learner": "self",
+ "understand": {
+  "job": "premise and conclusion are jobs, not kinds of sentence: the conclusion of one argument can be a premise of the next",
+  "why": "because has two jobs: it can back up a claim that is in doubt, or explain a fact that nobody doubts",
+  "gap": "everyday arguments leave a premise unsaid; say it aloud and you can test it",
+  "fair": "fill the gap with the premise that is needed and no more; do not put a silly one into somebody's mouth",
+  "shape": "some premises work only together, others each stand alone",
+  "attack": "to doubt an argument, doubt a premise or the step; saying the opposite is not enough"
+ },
+ "can": {
+  "explain": {
+   "claim": "recognize",
+   "does": "tells a reason for believing from a cause of a known fact"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds the premise that an everyday argument needs and does not say"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws an argument with arrows and sees which premises stand alone"
+  },
+  "side": {
+   "claim": "transfer",
+   "does": "puts the best argument for a side that is not one's own"
+  }
+ },
+ "errors": {
+  "takes-because-for-proof": {
+   "looks": "calls an explanation an argument",
+   "suggests": "because stands in both",
+   "next": "ask: does anybody doubt the main statement? if not, the because tells how it came about"
+  },
+  "takes-a-reason-for-a-cause": {
+   "looks": "calls an argument an explanation",
+   "suggests": "the reason shows that it is so; it does not make it so",
+   "next": "ask: did this bring it about, or does it let us know?"
+  },
+  "asks-too-much": {
+   "looks": "chooses a premise that says much more than is needed",
+   "suggests": "a claim about all is easy to knock down",
+   "next": "which smaller claim would also close the gap?"
+  },
+  "says-it-again": {
+   "looks": "chooses something that was said already or that is the conclusion",
+   "suggests": "the gap is what nobody has said",
+   "next": "read reason, then conclusion: what joins them?"
+  },
+  "off-the-track": {
+   "looks": "chooses something that would not join reason and conclusion",
+   "suggests": "it may be true and still not help",
+   "next": "put it between the two and read all three"
+  }
+ },
+ "tasks": [
+  {
+   "id": "shown-or-caused",
+   "can": "explain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 12,
+   "params": {
+    "silent": true,
+    "ask": "bec",
+    "groups": {
+     "show": "it is a reason to believe the claim: an argument",
+     "cause": "it tells how a known fact came about: an explanation"
+    },
+    "items": [
+     {
+      "t": "Nobody knows whether Kim is home. “She must be home, because her bike is in the yard.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Everybody sees that Kim is home. “She is home because her class was canceled.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "“Why is the glass in pieces?” “It broke because the cat pushed it.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "We wonder who was in the kitchen. “It was the cat, because there is fur on the counter.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Is 1,002 divisible by 3? “Yes, because its digits add up to 3.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Why did you come by train? “Because I like to read on the way.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Did the Romans live here? “They did, because we found their coins in the ground.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The leaves have turned yellow. “They turn because the green color in them breaks down.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "We hear barking and see nothing. “There is a dog behind the fence, because something is barking there.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The dog is barking at the gate. “It barks because the mail is coming.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Which planet is nearer to the sun? “Venus, because it goes round faster than Earth.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The show began twenty minutes late. “That was because the singer was stuck in traffic.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Has the show begun? “It must have, because the doors are shut and the hall is dark.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Was this letter written after 1950? “Yes, because it mentions a machine built in 1953.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The tower leans, as you can see. “It leans because the ground under one side is softer.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Is anybody living there? “I think so, because the garden is watered every evening.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Two is a prime number and even. “So it is not true that all primes are odd, because 2 is one that is not.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The team won, as everybody knows. “They won because they had trained the last play for weeks.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Who will win? “The Hawks, because they beat both other teams this month.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Your answer is 41, and it is wrong. “It came out wrong because a 6 was read as a 0.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Is 41 right? “It cannot be, because the sum of two even numbers is even.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The lake is lower than last year. “It sank because hardly any snow fell in the winter.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "“How come the clock is standing still?” “It stopped because the battery is empty.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Is the battery empty? “It is, because the clock has stopped and a new battery made it go.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "You have not seen Ben yet. “Ben is back, because his boots are at the door.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The road looks dry now. “It rained in the night, because the buckets outside are full.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The seller calls the vase old. “It is a copy, because the paint is of a modern kind.”",
+      "g": "show",
+      "e": {
+       "cause": "takes-a-reason-for-a-cause"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "“What made the bread so hard?” “It is hard because it lay open all night.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "“How come the bridge is shut?” “It is shut because a cable has to be replaced.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Both have read that the match is off. “It was canceled because the field is under water.”",
+      "g": "cause",
+      "e": {
+       "show": "takes-because-for-proof"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-premise-nobody-said",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "This bag is made of paper. So it will not survive the rain.",
+      "a": "Paper does not hold up in the rain.",
+      "no": {
+       "All bags in all shops should be made of cloth.": "off-the-track",
+       "Nothing in the world survives rain.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Tarek has lived in Cairo all his life. He can surely tell us where the museum is.",
+      "a": "People who have long lived in a city mostly know its main museum.",
+      "no": {
+       "Everyone who lives in Egypt knows every single building in the country.": "asks-too-much",
+       "Tarek has lived in Cairo.": "says-it-again"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The recipe is in Portuguese. We need Paula.",
+      "a": "Paula can read Portuguese.",
+      "no": {
+       "Paula is the best cook of all.": "off-the-track",
+       "Paula can read every language that is spoken on earth.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "It is Sunday. The bank is closed.",
+      "a": "This bank does not open on Sundays.",
+      "no": {
+       "Every shop in every town is closed on Sundays.": "asks-too-much",
+       "Banks keep money in a safe.": "off-the-track"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ravi did not wave back. He must be angry with me.",
+      "a": "He saw me wave.",
+      "no": {
+       "Ravi has a loud voice.": "off-the-track",
+       "Ravi is angry with me.": "says-it-again"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "This shoe is a size 7. It will not fit Noor.",
+      "a": "Noor does not wear size 7.",
+      "no": {
+       "Size 7 shoes fit nobody at all.": "asks-too-much",
+       "The shoe has red laces and a thin sole.": "off-the-track"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "She has a key. So she is allowed in.",
+      "a": "Only people who are allowed in get a key.",
+      "no": {
+       "She has a key to the house.": "says-it-again",
+       "Keys are made of metal.": "off-the-track"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The film is black and white. It must be old.",
+      "a": "Most black and white films are old.",
+      "no": {
+       "New films are hardly ever as good as old ones.": "off-the-track",
+       "No one can make a black and white film today.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The path is steep. We should not take the stroller.",
+      "a": "A stroller is hard to push on a steep path.",
+      "no": {
+       "Strollers are of no use anywhere outside the house.": "asks-too-much",
+       "The path is steeper than the road.": "off-the-track"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The number is even and larger than 2. It is not prime.",
+      "a": "Every even number above 2 can be divided by 2.",
+      "no": {
+       "All prime numbers are small numbers with one digit.": "off-the-track",
+       "The number is larger than 2 and even.": "says-it-again"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Nobody in the village has heard of him. He cannot be from here.",
+      "a": "In this village people know those who grew up here.",
+      "no": {
+       "He comes from a village far away.": "says-it-again",
+       "All people know the names of all other people around them.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The tent is for three. We are four. We need another one.",
+      "a": "Four do not fit in a tent for three.",
+      "no": {
+       "Tents are cheaper in winter than in summer.": "off-the-track",
+       "We need another tent for the trip.": "says-it-again"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The shop has a sign with a loaf on it. I am sure they sell bread.",
+      "a": "Shops show on their sign what they sell.",
+      "no": {
+       "The sign of the shop shows a loaf of bread.": "says-it-again",
+       "Bread tastes best when fresh.": "off-the-track"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "He has a cast on his right arm. Let him type with the left.",
+      "a": "One cannot type well with an arm in a cast.",
+      "no": {
+       "People should always type with only one hand.": "asks-too-much",
+       "He broke the arm on the stairs.": "off-the-track"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The letter is dated May 40. It is a fake or a joke.",
+      "a": "No month has 40 days.",
+      "no": {
+       "Every letter with a mistake in it is a fake.": "asks-too-much",
+       "The letter has a date on it.": "says-it-again"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The dog did not bark that night. The visitor was somebody it knew.",
+      "a": "This dog barks at strangers.",
+      "no": {
+       "Dogs never make mistakes about people.": "asks-too-much",
+       "The visitor came late at night.": "off-the-track"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Lin read the whole book in a day. It must be exciting.",
+      "a": "When Lin reads that fast, the book is usually exciting.",
+      "no": {
+       "Lin finished reading the whole book within a single day.": "says-it-again",
+       "Books with many pages are heavy.": "off-the-track"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "This is a mammal. So it is warm-blooded.",
+      "a": "Mammals are warm-blooded.",
+      "no": {
+       "Only mammals are warm-blooded.": "asks-too-much",
+       "This animal is a mammal.": "says-it-again"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The bridge was built in 1890. It should be inspected.",
+      "a": "Bridges of that age may have weak spots.",
+      "no": {
+       "All old things are dangerous.": "asks-too-much",
+       "The bridge crosses a wide river.": "off-the-track"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Fatima trains with the national team. Ask her about the rules.",
+      "a": "Players at that level know the rules.",
+      "no": {
+       "Fatima has never made a mistake in a game.": "asks-too-much",
+       "You should ask Fatima about it.": "says-it-again"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The cookies are gone, and only Sam was home. Sam ate them.",
+      "a": "Nobody else could have taken them.",
+      "no": {
+       "Sam eats everything he finds.": "asks-too-much",
+       "The cookies had raisins in them.": "off-the-track"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The poster says “Free entry.” We need no money.",
+      "a": "Nothing else there costs money.",
+      "no": {
+       "Posters are always printed in color.": "off-the-track",
+       "The entry is free for all visitors.": "says-it-again"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Both candidates are lawyers. It makes no difference whom we choose.",
+      "a": "Only their job matters for the choice.",
+      "no": {
+       "Lawyers are bad at every other job.": "asks-too-much",
+       "Each of the two candidates is a lawyer.": "says-it-again"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "This plant has had no water for a month. It is dead.",
+      "a": "This kind cannot go a month without water.",
+      "no": {
+       "Every plant in the world dies after one dry day.": "asks-too-much",
+       "The plant stands in a clay pot.": "off-the-track"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "He was born in 2010. He could not have seen the match of 2006.",
+      "a": "He could only have seen it when it was played.",
+      "no": {
+       "The match was played in the year 2006.": "says-it-again",
+       "People born in 2010 dislike old matches.": "off-the-track"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The sum of the angles is 360 degrees. So the shape is no triangle.",
+      "a": "The angles of a flat triangle add up to 180.",
+      "no": {
+       "All shapes with straight sides have 360 degrees.": "asks-too-much",
+       "The shape is not a triangle.": "says-it-again"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The price has been cut in half. We should buy it now.",
+      "a": "We want it, and it was worth the old price.",
+      "no": {
+       "Whatever is cheaper than before must be bought at once.": "asks-too-much",
+       "The price is half of what it was.": "says-it-again"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "My uncle smoked a pipe and lived to 95. So smoking is not harmful.",
+      "a": "One case is enough to judge what smoking does.",
+      "no": {
+       "My uncle was a cheerful man.": "off-the-track",
+       "My uncle smoked and lived to be 95 years old.": "says-it-again"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The team in blue has won five times in a row. It will win today.",
+      "a": "Today will go as the last five times.",
+      "no": {
+       "Blue is a lucky color for all teams.": "off-the-track",
+       "No team in blue can ever lose a match.": "asks-too-much"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The door was locked from the inside. The thief left by the window.",
+      "a": "There is no other way out.",
+      "no": {
+       "Thieves never use doors.": "asks-too-much",
+       "The door had been locked from the inside.": "says-it-again"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "She speaks with an accent. She must be new here.",
+      "a": "People with an accent came only lately.",
+      "no": {
+       "She speaks in a way that I notice at once.": "says-it-again",
+       "Speaking is harder than writing.": "off-the-track"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The museum is free on Tuesdays. Let us go tomorrow.",
+      "a": "Tomorrow is Tuesday.",
+      "no": {
+       "Museums are free on most days of the year.": "asks-too-much",
+       "We should go to the museum tomorrow.": "says-it-again"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "arrows-from-reasons",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "We should buy the used bike. It costs half as much as a new one, and a mechanic has checked it. Besides, we would keep a good bike out of the trash.",
+      "d": "cheap and checked: each speaks for it, and stronger together; out of the trash is a reason of its own: a second arrow",
+      "q": "the mechanic was the seller's brother: which arrow becomes weaker, which one stays?"
+     },
+     {
+      "a": "The recording cannot be from 1920. You can hear a jet plane in it, and jet planes did not fly before 1939.",
+      "d": "the plane and the year only work together: draw a plus between them and one arrow",
+      "q": "it was not a jet but thunder: what is left of the argument?"
+     },
+     {
+      "a": "Homework should be shorter on Fridays. Many students have matches on Saturday, some work at the weekend, and most teachers do not read it before Tuesday anyway.",
+      "d": "three reasons, three arrows: each speaks for it without the others",
+      "q": "the matches are moved to Sunday: how many arrows are left?"
+     },
+     {
+      "a": "The lake is safe to drink from only if it was tested. Nobody has tested it. So we do not drink from it, and we have to carry water.",
+      "d": "a chain: the first two together give do not drink; that conclusion is a premise for the last: carry water",
+      "q": "a ranger has tested it yesterday: which links of the chain fall?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read: “{a}”",
+   "ask": "write each claim into a box of its own | draw arrows from reason to conclusion; put a plus between reasons that work only together | compare: {d} | now something changes: {q} | choose a letter to the editor or an advertisement and draw its arrows; which box has no arrow going into it and none going out?",
+   "watch": [
+    {
+     "see": "draws an arrow both ways",
+     "means": "then each would prove the other: a circle",
+     "next": "which of the two would a doubter accept first?"
+    },
+    {
+     "see": "gives every reason its own arrow",
+     "means": "fine if each helps alone",
+     "next": "cover one: does the other still say anything?"
+    },
+    {
+     "see": "finds a box without any arrow",
+     "means": "it may be decoration: a joke, praise, a picture",
+     "next": "does it change the case if you strike it?"
+    },
+    {
+     "see": "your drawing differs from the text on the card",
+     "means": "texts can be read in more than one way",
+     "next": "say in one sentence why you drew it so"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-other-side-at-its-best",
+   "can": "side",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "school should start an hour later",
+      "o": "it should stay as it is",
+      "g": "families have to leave for work; the afternoon would end in the dark; clubs and matches would move"
+     },
+     {
+      "c": "the park should be closed to bikes",
+      "o": "bikes should stay allowed",
+      "g": "for many it is the only safe way to school; most ride slowly; a painted lane could solve the trouble"
+     },
+     {
+      "c": "zoos should be closed",
+      "o": "zoos should stay",
+      "g": "some kinds are bred there that have died out in the wild; people learn to care; the animals there could not live free"
+     },
+     {
+      "c": "every pupil should learn an instrument",
+      "o": "it should be a free choice",
+      "g": "who has to play often stops for good; the hours are missing elsewhere; other arts count too"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the claim: {c}",
+   "ask": "first note which side you are nearer to; keep it to yourself if you like | write the best argument for the other side: two premises and a conclusion, in words that its own people would use | if you are for the claim, the other side is: {o}; reasons its people give: {g} | write the premise that your argument leaves unsaid | read it as somebody of that side: would they nod? | last: which single premise would you have to doubt to stay with your own view?",
+   "watch": [
+    {
+     "see": "the other side sounds foolish",
+     "means": "that is a straw figure, easy to push over",
+     "next": "use the reason that gives you the most trouble"
+    },
+    {
+     "see": "only says no, because it is wrong",
+     "means": "that is the conclusion once more",
+     "next": "add one premise with a fact in it"
+    },
+    {
+     "see": "changes your mind a little",
+     "means": "that can happen with a good argument, and it is no defeat",
+     "next": "write down what moved you"
+    },
+    {
+     "see": "keeps your view and knows the best reason against it",
+     "means": "now it stands more firmly",
+     "next": "name what would have to be true for you to give it up"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the conclusion, bare claims, lone if-then sentences": "the twin what-is-an-argument has the games",
+  "fallacies by name": "later pages",
+  "who is right in the four questions": "not scored; each side has serious people behind it",
+  "arguments whose because does both": "some sentences explain and argue at once; the game takes only scenes where it is said what is in doubt"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/logic-informal/",
+  "https://plato.stanford.edu/entries/argument/"
+ ],
+ "lines": {
+  "bec": "what does the part after “because” do here?",
+  "bec.show": "it is a reason to believe the claim: an argument",
+  "bec.cause": "it tells how a known fact came about: an explanation",
+  "bec.r1": "the bike does not bring her home; it lets us know",
+  "bec.r2": "that she is home is known; the canceled class brought it about",
+  "bec.r3": "nobody doubts that it broke; the cat is the cause",
+  "bec.r4": "fur is a sign that the cat was there; it did not bring the cat",
+  "bec.r5": "the digit sum convinces a doubter",
+  "bec.r6": "that you came by train is clear; the reason tells how the choice came about",
+  "bec.r7": "the coins are evidence; they did not bring the Romans",
+  "bec.r8": "the color is plain to see; this tells how it comes about",
+  "bec.r9": "the barking is the reason for believing in the dog",
+  "bec.r10": "the barking is heard by all; the mail set it off",
+  "bec.r11": "its speed is a sign of a nearer path; it backs up a claim",
+  "bec.r12": "the delay is known; traffic brought it about",
+  "bec.r13": "shut doors are signs that it has begun",
+  "bec.r14": "the machine did not cause the letter to be late; it shows it",
+  "bec.r15": "all see that it leans; the ground made it lean",
+  "bec.r16": "the watered garden speaks for a person",
+  "bec.r17": "the 2 proves that the general claim is false",
+  "bec.r18": "the win is settled; training is offered as what led to it",
+  "bec.r19": "the win is still open; the earlier games are reasons for a guess",
+  "bec.r20": "that it is wrong is settled; the slip made it so",
+  "bec.r21": "the rule convinces a doubter that 41 is wrong",
+  "bec.r22": "the lower lake is measured; the lack of snow brought it about",
+  "bec.r23": "we see that it stands still; the battery is the cause",
+  "bec.r24": "the trial shows that the battery was the trouble",
+  "gap.i1": "which unstated premise does this argument need?",
+  "gap.i1.why": "without it, paper would be no reason to fear the rain",
+  "gap.i2": "which unstated premise does this argument need?",
+  "gap.i2.why": "without it, a long life in Cairo would not make him the one to ask",
+  "gap.i3": "which unstated premise does this argument need?",
+  "gap.i3.why": "without it, a recipe in Portuguese would be no reason to need Paula",
+  "gap.i4": "which unstated premise does this argument need?",
+  "gap.i4.why": "without it, the day would tell nothing about this bank",
+  "gap.i5": "which unstated premise does this argument need?",
+  "gap.i5.why": "without it, no wave would be no sign of anger; ask first whether he saw you",
+  "gap.i6": "which unstated premise does this argument need?",
+  "gap.i6.why": "without it, the size alone would tell nothing about Noor",
+  "gap.i7": "which unstated premise does this argument need?",
+  "gap.i7.why": "without it, a key would prove little; she could have found or borrowed it",
+  "gap.i8": "which unstated premise does this argument need?",
+  "gap.i8.why": "without it, the colors would tell nothing about the age; “most” also shows the weak point",
+  "gap.i9": "which unstated premise does this argument need?",
+  "gap.i9.why": "without it, a steep path would not count against the stroller",
+  "gap.i10": "which unstated premise does this argument need?",
+  "gap.i10.why": "without it, even would not lead to not prime; a number with a divisor between 1 and itself is not prime",
+  "gap.i11": "which unstated premise does this argument need?",
+  "gap.i11.why": "without it, a stranger could still be from here; in a big city the step would fail",
+  "gap.i12": "which unstated premise does this argument need?",
+  "gap.i12.why": "without it, three and four would be no reason to need another tent",
+  "gap.i13": "which unstated premise does this argument need?",
+  "gap.i13.why": "without it, the loaf could be mere decoration",
+  "gap.i14": "which unstated premise does this argument need?",
+  "gap.i14.why": "without it, the cast would be no reason to use the left hand",
+  "gap.i15": "which unstated premise does this argument need?",
+  "gap.i15.why": "without it, May 40 could be a real date",
+  "gap.i16": "which unstated premise does this argument need?",
+  "gap.i16.why": "without it, the silence would tell nothing about the visitor",
+  "gap.i17": "which unstated premise does this argument need?",
+  "gap.i17.why": "without it, speed would be no sign of an exciting book; she may have had to finish it for school",
+  "gap.i18": "which unstated premise does this argument need?",
+  "gap.i18.why": "without it, mammal would not lead to warm-blooded; “only mammals” says more, and it is false, since birds are warm-blooded too",
+  "gap.i19": "which unstated premise does this argument need?",
+  "gap.i19.why": "without it, the year would be no reason to inspect the bridge",
+  "gap.i20": "which unstated premise does this argument need?",
+  "gap.i20.why": "without it, training with the team would not make her the one to ask",
+  "gap.i21": "which unstated premise does this argument need?",
+  "gap.i21.why": "without it, Sam alone at home would prove little; the dog could have had them",
+  "gap.i22": "which unstated premise does this argument need?",
+  "gap.i22.why": "without it, free entry would not mean that no money is needed; the bus may cost something",
+  "gap.i23": "which unstated premise does this argument need?",
+  "gap.i23.why": "without it, two lawyers could still want very different things; that is where the step is weak",
+  "gap.i24": "which unstated premise does this argument need?",
+  "gap.i24.why": "without it, a month without water would not mean dead; a cactus could still live",
+  "gap.i25": "which unstated premise does this argument need?",
+  "gap.i25.why": "without it, he could have watched a recording; that is where the step is weak",
+  "gap.i26": "which unstated premise does this argument need?",
+  "gap.i26.why": "without it, 360 degrees would not rule out a triangle",
+  "gap.i27": "which unstated premise does this argument need?",
+  "gap.i27.why": "without it, half the price would still be money spent for nothing",
+  "gap.i28": "which unstated premise does this argument need?",
+  "gap.i28.why": "without it, one uncle would show nothing about smoking; and it is plainly false, since studies of very many people show that smoking does great harm",
+  "gap.i29": "which unstated premise does this argument need?",
+  "gap.i29.why": "without it, five wins would tell nothing about today; another opponent may be stronger",
+  "gap.i30": "which unstated premise does this argument need?",
+  "gap.i30.why": "without it, the thief could have left by a third way, such as the cellar",
+  "gap.i31": "which unstated premise does this argument need?",
+  "gap.i31.why": "without it, an accent would tell nothing about how long she has been here; and it is plainly false, since many people keep an accent for life",
+  "gap.i32": "which unstated premise does this argument need?",
+  "gap.i32.why": "without it, tomorrow would have nothing to do with free",
+  "bec.r25": "the boots do not bring Ben back; they are a sign that he is",
+  "bec.r26": "the full buckets did not make the rain; they show that it fell",
+  "bec.r27": "the paint can convince somebody who believes the seller",
+  "bec.r28": "the hard bread is plain to feel, and the open air dried it",
+  "bec.r29": "the closing is known, and the cable is what led to it",
+  "bec.r30": "that the match is off is known, and the water brought it about"
+ }
+}

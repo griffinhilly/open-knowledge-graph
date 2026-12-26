@@ -1,0 +1,811 @@
+{
+ "topic": "normativity-and-ought",
+ "learner": "self",
+ "understand": {
+  "two": "some sentences report what is so; others say what is right, wrong or allowed",
+  "three": "must, must not and may all set a standard; may says that nobody does wrong either way",
+  "goal": "advice holds for a goal: if you want ripe tomatoes, plant them in the sun; many hold, with Kant, that a moral ought does not ask what you want; some thinkers doubt that",
+  "gap": "from facts alone no should follows by logic; a linking sentence is needed; this goes back to David Hume; thinkers still argue about what it shows",
+  "usual": "usual, natural, old or legal is not yet right; and what would be right does not always happen",
+  "facts": "facts still matter: with a standard they lead to a conclusion"
+ },
+ "can": {
+  "kind": {
+   "claim": "explain",
+   "does": "tells a report, advice for a goal and a moral standard apart"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds whether an argument has a should among its reasons"
+  },
+  "bridge": {
+   "claim": "produce",
+   "does": "writes and tests the missing link between a fact and a should"
+  },
+  "three": {
+   "claim": "transfer",
+   "does": "sorts acts in a place into must, must not and may, and tells custom from duty"
+  }
+ },
+ "errors": {
+  "is-taken-for-ought": {
+   "looks": "takes a report for a demand",
+   "suggests": "may be led by a word such as rule, wrong or must inside a report",
+   "next": "ask: could this sentence be checked by looking or counting?"
+  },
+  "ought-taken-for-is": {
+   "looks": "takes a demand for a report",
+   "suggests": "a demand can be dressed as a plain sentence",
+   "next": "ask: would the sentence be false if nobody acted on it?"
+  },
+  "advice-for-duty": {
+   "looks": "mixes up advice for a goal and a demand that does not ask for goals",
+   "suggests": "both use should or must",
+   "next": "ask: if the person dropped the goal, would the sentence still stand?"
+  },
+  "gap-overlooked": {
+   "looks": "overlooks that the reasons hold only facts",
+   "suggests": "may agree with the conclusion and so miss the jump",
+   "next": "cover the conclusion: does any reason say should, must, right or wrong?"
+  },
+  "bridge-overlooked": {
+   "looks": "sees a jump, though one reason already says what should be",
+   "suggests": "may think that no should can ever be reasoned out",
+   "next": "look for a reason that holds for all such cases"
+  },
+  "wish-for-fact": {
+   "looks": "mixes up a jump from is to ought with a jump from ought to is",
+   "suggests": "may see only that something is wrong with it",
+   "next": "look at the conclusion: does it say what is, or what should be?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "report-advice-or-demand",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "i": "it reports what is so (descriptive)",
+     "a": "it gives advice for a goal",
+     "o": "it says what is right, wrong or allowed (a moral standard)"
+    },
+    "items": [
+     {
+      "t": "Most people keep their promises.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      }
+     },
+     {
+      "t": "In this town lying in court is punished.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Nine out of ten passengers buy a ticket.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      }
+     },
+     {
+      "t": "The old rule said that guests eat first.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      }
+     },
+     {
+      "t": "Many people think that zoos are wrong.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "She believes that one must help strangers.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      }
+     },
+     {
+      "t": "In our street nobody greets anybody.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      }
+     },
+     {
+      "t": "It has been a custom here for three hundred years.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      }
+     },
+     {
+      "t": "The bus is always late on Mondays.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      }
+     },
+     {
+      "t": "Animals of this kind share their food.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      }
+     },
+     {
+      "t": "The new law forbids fires in the park.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      }
+     },
+     {
+      "t": "More people give money in December than in May.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      }
+     },
+     {
+      "t": "He told her that she should say sorry.",
+      "g": "i",
+      "e": {
+       "a": "is-taken-for-ought",
+       "o": "is-taken-for-ought"
+      }
+     },
+     {
+      "t": "If you want ripe tomatoes, you should plant them in the sun.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      }
+     },
+     {
+      "t": "You ought to start early if you want to catch the first boat.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      }
+     },
+     {
+      "t": "Whoever hopes to win at chess must think of the other's move.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      }
+     },
+     {
+      "t": "To keep bread fresh, you should wrap it.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      }
+     },
+     {
+      "t": "You must turn left here if you want to get to the lake.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      }
+     },
+     {
+      "t": "If you wish to be trusted by the club, you had better tell the truth.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "For a loud sound you ought to use the bigger drum.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      }
+     },
+     {
+      "t": "In order to learn the song by Friday, sing it every day.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      }
+     },
+     {
+      "t": "You should oil the chain, or else the bike will squeak.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      }
+     },
+     {
+      "t": "If he wants people to think well of him, he should give more.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "To see the stars you must get away from the lamps.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      }
+     },
+     {
+      "t": "Anybody who wants the job should write a clear letter.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      }
+     },
+     {
+      "t": "You should bring an umbrella if you hate getting wet.",
+      "g": "a",
+      "e": {
+       "i": "ought-taken-for-is",
+       "o": "advice-for-duty"
+      }
+     },
+     {
+      "t": "You ought to keep a promise, also when it no longer suits you.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      }
+     },
+     {
+      "t": "It is wrong to make fun of somebody's name.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      }
+     },
+     {
+      "t": "Nobody may read another person's letters.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      }
+     },
+     {
+      "t": "It is all right to change your mind about a game.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "One must not let another take the blame for what one did.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      }
+     },
+     {
+      "t": "People who can help in an emergency should do so, whether they like it or not.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      }
+     },
+     {
+      "t": "You need not tell everybody what you believe.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A judge ought to hear both sides, even where no law asks for it.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      }
+     },
+     {
+      "t": "That was unfair of him.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      }
+     },
+     {
+      "t": "Cruelty is wrong, whatever the custom.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      }
+     },
+     {
+      "t": "She was right to give the money back.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      }
+     },
+     {
+      "t": "Everybody has a claim to be heard before being blamed.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      }
+     },
+     {
+      "t": "It is no wrong to say no to an invitation.",
+      "g": "o",
+      "e": {
+       "i": "ought-taken-for-is",
+       "a": "advice-for-duty"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-there-a-bridge",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "groups": {
+     "j": "it jumps from what is to what should be",
+     "b": "it has a should among its reasons",
+     "w": "it jumps from what should be to what is"
+    },
+    "items": [
+     {
+      "t": "Everybody in the hall leaves litter. So it is all right to leave litter.",
+      "g": "j",
+      "e": {
+       "b": "gap-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "We have always done it this way. It follows that we should go on doing it.",
+      "g": "j",
+      "e": {
+       "b": "gap-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "Claim: the strong should rule. Reasons: lions eat the weak.",
+      "g": "j",
+      "e": {
+       "b": "gap-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "“Small lies are fine,” says Kim. “After all, most people tell small lies.”",
+      "g": "j",
+      "e": {
+       "b": "gap-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "“The law allows it.” “Then there is nothing wrong with it,” says Ben.",
+      "g": "j",
+      "e": {
+       "b": "gap-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "Why do I say that we should read by candlelight? My grandfather read by candlelight.",
+      "g": "j",
+      "e": {
+       "b": "gap-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "It is natural to put yourself first. So that is what you should do.",
+      "g": "j",
+      "e": {
+       "b": "gap-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "Only three people voted for the ramp. It follows that the ramp should not be built.",
+      "g": "j",
+      "e": {
+       "b": "gap-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "Claim: we should pick it up. Reasons: one should not leave work for others that one can do oneself. This litter is ours.",
+      "g": "b",
+      "e": {
+       "j": "bridge-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "“He should come,” says Kim. “After all, a promise should be kept. Leo promised to come.”",
+      "g": "b",
+      "e": {
+       "j": "bridge-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "“Whoever breaks a thing ought to make it good. Kim broke the cup.” “Then she ought to make it good,” says Ben.",
+      "g": "b",
+      "e": {
+       "j": "bridge-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "Why do I say that nobody may blame him yet? Nobody may be blamed unheard. Omar has not been heard.",
+      "g": "b",
+      "e": {
+       "j": "bridge-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "It is wrong to sell a thing as new if it is old. This bread is old. So it is wrong to sell it as new.",
+      "g": "b",
+      "e": {
+       "j": "bridge-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "What most people do is right. Most people tell small lies. It follows that small lies are right.",
+      "g": "b",
+      "e": {
+       "j": "bridge-overlooked",
+       "w": "wish-for-fact"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Claim: it should be kept. Reasons: old customs should be kept. This custom is old.",
+      "g": "b",
+      "e": {
+       "j": "bridge-overlooked",
+       "w": "wish-for-fact"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“She should be asked,” says Kim. “After all, guests should be asked what they can eat. Mia is a guest.”",
+      "g": "b",
+      "e": {
+       "j": "bridge-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "“People ought to be honest.” “Then he must have told the truth,” says Ben.",
+      "g": "w",
+      "e": {
+       "j": "wish-for-fact",
+       "b": "gap-overlooked"
+      }
+     },
+     {
+      "t": "Why do I say that this doctor did not guess? It would be wrong of a doctor to guess.",
+      "g": "w",
+      "e": {
+       "j": "wish-for-fact",
+       "b": "gap-overlooked"
+      }
+     },
+     {
+      "t": "Nobody should cheat in chess. So there is no cheating in chess.",
+      "g": "w",
+      "e": {
+       "j": "wish-for-fact",
+       "b": "gap-overlooked"
+      }
+     },
+     {
+      "t": "The town should have cleaned the lake. It follows that the lake is clean.",
+      "g": "w",
+      "e": {
+       "j": "wish-for-fact",
+       "b": "gap-overlooked"
+      }
+     },
+     {
+      "t": "Claim: Leo's friends will all stand by him. Reasons: friends ought to stand by each other.",
+      "g": "w",
+      "e": {
+       "j": "wish-for-fact",
+       "b": "gap-overlooked"
+      }
+     },
+     {
+      "t": "“The best team will win,” says Kim. “After all, it would be unfair if the best team lost.”",
+      "g": "w",
+      "e": {
+       "j": "wish-for-fact",
+       "b": "gap-overlooked"
+      }
+     },
+     {
+      "t": "“A judge has to be fair.” “Then the judge in this case was fair,” says Ben.",
+      "g": "w",
+      "e": {
+       "j": "wish-for-fact",
+       "b": "gap-overlooked"
+      }
+     },
+     {
+      "t": "Why do I say that every old book stands on a dry shelf? Every old book deserves a dry shelf.",
+      "g": "w",
+      "e": {
+       "j": "wish-for-fact",
+       "b": "gap-overlooked"
+      }
+     },
+     {
+      "t": "The train has never stopped here. So it would be wrong to let it stop here.",
+      "g": "j",
+      "e": {
+       "b": "gap-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "Claim: pupils should sit in rows. Reasons: pupils sat in rows a hundred years ago.",
+      "g": "j",
+      "e": {
+       "b": "gap-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "Whoever is left out against their wish should be asked in. Ida is left out and wishes to join. So she should be asked in.",
+      "g": "b",
+      "e": {
+       "j": "bridge-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "“They should wait for Paul,” says Kim. “After all, a group should wait for its slowest, and that is Paul.”",
+      "g": "b",
+      "e": {
+       "j": "bridge-overlooked",
+       "w": "wish-for-fact"
+      }
+     },
+     {
+      "t": "People should read a contract before they sign it. So everybody who signed has read it.",
+      "g": "w",
+      "e": {
+       "j": "wish-for-fact",
+       "b": "gap-overlooked"
+      }
+     },
+     {
+      "t": "“The letter is still sealed,” says Ben. “After all, it would be wrong to open it.”",
+      "g": "w",
+      "e": {
+       "j": "wish-for-fact",
+       "b": "gap-overlooked"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-the-bridge",
+   "can": "bridge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "Bees are dying out in this valley.",
+      "c": "We should stop spraying the fields.",
+      "b": "we should not destroy what others will need; or: animals count for their own sake; and a fact is missing too: spraying harms the bees"
+     },
+     {
+      "f": "The new pupil speaks another language.",
+      "c": "We should print the signs in two languages.",
+      "b": "everybody in a school should be able to find the way"
+     },
+     {
+      "f": "Our team has more money than the other one.",
+      "c": "We ought to pay for both buses.",
+      "b": "whoever has more should carry more; or: guests should be treated well"
+     },
+     {
+      "f": "The song was written a hundred years ago.",
+      "c": "Everybody may use it freely.",
+      "b": "after a long time a work should belong to all; and what the law says is a question of fact"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a fact: {f} somebody concludes: “{c}”",
+   "ask": "what is missing between the two? write a sentence with should, may or right that links them | make it general, so that it holds for like cases too | one way: {b} | test your bridge: find a case where it leads to something that you would not accept | mend it | then write another bridge that leads from the same fact to a different conclusion",
+   "watch": [
+    {
+     "see": "your bridge is only the conclusion again",
+     "means": "then it does not carry anything",
+     "next": "begin with: whenever, whoever or everybody"
+    },
+    {
+     "see": "your bridge is another fact",
+     "means": "the gap is still there",
+     "next": "ask: and why should that matter?"
+    },
+    {
+     "see": "you accept the bridge but not the conclusion",
+     "means": "then check the fact, or the bridge is too wide",
+     "next": "add an unless"
+    },
+    {
+     "see": "you can build two bridges to two sides",
+     "means": "that is how thoughtful people come to disagree",
+     "next": "say what each bridge holds dear"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "must-may-or-need-not",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a public library",
+      "x": "must: bring the book back; must not: tear out a page; may: read all day without borrowing anything"
+     },
+     {
+      "p": "a friend's birthday party",
+      "x": "must: keep the surprise if you promised to; must not: read the cards of others; may: go home early"
+     },
+     {
+      "p": "a long train ride",
+      "x": "must: let people off first; must not: take two seats when others stand; may: keep silent all the way"
+     },
+     {
+      "p": "a shared kitchen",
+      "x": "must: clean what you used; must not: eat what is marked with a name; may: cook something that nobody else likes"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the place: {p}",
+   "ask": "write three lists: must, must not, may; at least two in each | some ideas: {x} | for each must, ask where it comes from: a law, a custom, somebody's need, a promise? | cross out what is only usual; what is left? | find one act that is good but not a must, such as doing more than your share | with a partner: compare; where you differ, ask whether it is about what is usual or about what is right",
+   "watch": [
+    {
+     "see": "the list of may stays empty",
+     "means": "then every step would be a duty or a wrong",
+     "next": "think of what is nobody's business"
+    },
+    {
+     "see": "a must turns out to be only a custom",
+     "means": "customs matter too, but not in the same way",
+     "next": "ask: would it be wrong in a place with other customs?"
+    },
+    {
+     "see": "a partner has the same act in another list",
+     "means": "people really differ here",
+     "next": "each says what would go wrong, and for whom"
+    },
+    {
+     "see": "something is good but nobody can demand it",
+     "means": "you have found what thinkers call going beyond duty",
+     "next": "find a second one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the example about losing weight": "taken out: no weight talk for this age",
+  "ought as a guess (the train ought to be here)": "told in the lesson, not scored",
+  "where the standards come from": "normative-vs-metaethical-questions"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/hume-moral/",
+  "https://plato.stanford.edu/entries/metaethics/",
+  "https://plato.stanford.edu/entries/ethics-deontological/",
+  "https://philarchive.org/rec/BARFVO (summary only)"
+ ],
+ "lines": {
+  "kind": "what does this sentence do?",
+  "kind.i": "it can be checked by looking, counting or asking; whether it is good is not said",
+  "kind.w1": "the law is reported; whether it is a good law is not said",
+  "kind.w2": "it reports what people think; it does not say that zoos are wrong",
+  "kind.a": "it holds only for somebody who has this goal; without the goal it falls away",
+  "kind.w3": "it is about honesty, but only as a way to a goal",
+  "kind.w4": "giving is praised here only for what it brings him",
+  "kind.o": "it does not ask what you want; it sets a standard",
+  "kind.w5": "allowed is a standard as well: it says that nobody would do wrong",
+  "kind.w6": "it says what nobody may demand of you",
+  "gap": "how does this argument get to its conclusion?",
+  "gap.j": "all the reasons are facts, and the conclusion says what is right or allowed; a sentence that links the two is missing",
+  "gap.b": "one reason sets a standard and another gives a fact; together they lead to the conclusion; whether the standard is a good one is another question",
+  "gap.w1": "the bridge is there, and it is a poor one; the fault lies in the first sentence, not in a gap",
+  "gap.w2": "there is no gap; you may still doubt the first sentence",
+  "gap.w": "that a thing would be right does not show that it happens"
+ }
+}

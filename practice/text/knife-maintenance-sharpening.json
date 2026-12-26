@@ -1,0 +1,124 @@
+{
+ "title": "Knife care and sharpening",
+ "intro": "You are learning how a knife edge gets dull, and when it needs honing, sharpening or better care.",
+ "errors": {
+  "hones-for-everything": {
+   "means": "You may take honing for sharpening.",
+   "next": "Ask yourself: is there still an edge to touch up?"
+  },
+  "grinds-for-everything": {
+   "means": "You may think dull always means worn away.",
+   "next": "The grown-up tries the lighter step first, then tests the edge on paper."
+  },
+  "overlooks-the-habit": {
+   "means": "You may look at the blade, not at its day.",
+   "next": "Ask yourself: what did the edge touch today?"
+  },
+  "swaps-the-angles": {
+   "means": "You may think larger means sharper.",
+   "next": "Fold two paper wedges and look at the tips."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "hone-sharpen-habit": {
+   "title": "Hone, sharpen or change a habit?",
+   "about": "This checks that you can tell what a tired or damaged knife needs."
+  },
+  "small-or-large-angle": {
+   "title": "Small or large angle?",
+   "about": "This checks that you know what a smaller and a larger angle gain and cost."
+  },
+  "paper-wedges": {
+   "title": "Paper wedges",
+   "materials": "Stiff paper, a protractor, a pencil, tape and modeling clay from a shop",
+   "setup": "You need no knife. Fold paper wedges with {pair}.",
+   "say": "Measure the whole angle at the tip. How much is it for each? Press each into the clay with the same light push. Which goes deeper? {ask2} Write one sentence: “A smaller angle gives ..., and costs ...” Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you added both sides:",
+     "means": "The angle of the edge is the two together.",
+     "next": "Check with the protractor."
+    },
+    {
+     "see": "If both went in equally deep:",
+     "means": "Paper is soft. The push may have differed.",
+     "next": "Lay the same book on each."
+    },
+    {
+     "see": "If your sentence names a gain and a cost:",
+     "means": "That is how a tool maker thinks.",
+     "next": "Find another tool with the same trade: scissors, an axe, a chisel."
+    },
+    {
+     "see": "If you want to try a real edge:",
+     "means": "Not with a finger, never.",
+     "next": "A grown-up tests a blade on a sheet of paper."
+    }
+   ],
+   "safety": "Paper, clay and a protractor only. No knife is needed or fetched.",
+   "values": {
+    "which tip bends first when you press it on the table?": "Which tip bends first when you press it on the table?",
+    "the 30 degree wedge bends first; the 40 degree wedge holds; that is the price of an easy cut": "The 30 degree wedge bends first.\nThe 40 degree wedge holds.\nThat is the price of an easy cut.",
+    "which one would you give to a cook who chops pumpkins?": "Which one would you give to a cook who chops pumpkins?",
+    "the one of 50 degrees in all; the thin one of 20 degrees folds up": "The one of 50 degrees in all.\nThe thin one of 20 degrees folds up.",
+    "which one is slimmer?": "Which one is slimmer?",
+    "the one-sided wedge has 15 degrees in all, half of the other; some Japanese knives are made that way": "The one-sided wedge has 15 degrees in all, half of the other.\nSome Japanese knives are made that way."
+   }
+  },
+  "order-for-the-sharpener": {
+   "title": "Order for the sharpener",
+   "materials": "Paper and a pencil",
+   "setup": "Write an order to a sharpening service for:\n{case}",
+   "say": "What is the knife for? What is wrong, and where? What do you want done? What do you ask them? Then add one line for the family: how will it stay sharp? Who packs it, and how? A grown-up packs it, with the edge in cardboard and tape. Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If a stranger could work from your order:",
+     "means": "That is the test.",
+     "next": "Read it once without the first line."
+    },
+    {
+     "see": "If you wrote only “make it sharp”:",
+     "means": "Sharp for what?",
+     "next": "Add the job and the damage."
+    },
+    {
+     "see": "If the family line is missing:",
+     "means": "The knife will be back in a month.",
+     "next": "Name one habit to change."
+    },
+    {
+     "see": "If you know the angle:",
+     "means": "Tell them, but let them check.",
+     "next": "They measure it on the blade."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "a chef’s knife, dull for a year, a small nick near the tip, washed in the dishwasher": "A chef’s knife, dull for a year, a small nick near the tip, washed in the dishwasher.",
+    "grind out the nick, new edge, 20 degrees; from now on a grown-up washes it by hand": "Grind out the nick, new edge, 20 degrees.\nFrom now on a grown-up washes it by hand.",
+    "a Japanese vegetable knife, chipped in two places after it was used on frozen food": "A Japanese vegetable knife, chipped in two places after it was used on frozen food.",
+    "grind out the chips, 15 degrees, not on a pull-through device; keep it off frozen food": "Grind out the chips, 15 degrees, not on a pull-through device.\nKeep it off frozen food.",
+    "a bread knife with waves, crushes the loaf": "A bread knife with waves, crushes the loaf.",
+    "ask whether they sharpen waved blades; many do not; it needs its own tool": "Ask whether they sharpen waved blades.\nMany do not.\nIt needs its own tool.",
+    "a paring knife, dull, its handle is loose": "A paring knife, dull, its handle is loose.",
+    "first the handle: a loose handle is a danger; perhaps a new knife is cheaper": "First the handle: a loose handle is a danger.\nPerhaps a new knife is cheaper."
+   }
+  }
+ },
+ "lines": {
+  "care": "A grown-up does the work. What does this knife need, above all? Tap one. Then tap the check mark.",
+  "angle": "Think of two paper wedges, with 15 and 20 degrees on each side. Which edge does this fit? Tap one. Then tap the check mark.",
+  "care.h": "The edge is still there and only a little tired. That is what the rod is for.",
+  "care.s": "Metal is missing or the edge is round. Only grinding makes a new one.",
+  "care.c": "Something in its daily use ruins the edge again and again.",
+  "care.w1": "A sharp edge is too thin to reflect light. The line is a flat, worn edge.",
+  "care.w2": "The back of the blade can do that.",
+  "care.w3": "Rust can form, and nobody sees the knife under the foam.",
+  "angle.n": "A narrow wedge parts the food easily, but thin metal bends and chips sooner.",
+  "angle.w": "A wide wedge has more metal behind the edge: it needs more push, but it lasts."
+ }
+}

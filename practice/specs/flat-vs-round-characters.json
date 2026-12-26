@@ -1,0 +1,800 @@
+{
+ "topic": "flat-vs-round-characters",
+ "learner": "self",
+ "understand": {
+  "flat": "a flat character is built round one idea or trait; you could sum it up in one sentence",
+  "round": "a round character has several sides that can pull against each other, and can surprise you and still be believable",
+  "origin": "the two terms were made known by the novelist E. M. Forster in 1927",
+  "use": "flat is no insult: such a figure is quickly known, easily remembered and often funny",
+  "static": "do not mix it up with static and dynamic: that pair asks whether a character changes",
+  "scale": "many characters lie in between; readers may disagree about them",
+  "evidence": "a single scene can show a side, but only the whole story shows how round somebody is"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "says what a passage shows: one trait, two sides, or too little to tell"
+  },
+  "side": {
+   "claim": "explain",
+   "does": "finds the sentence that gives a flat figure a second side; more of the same trait is the counterexample"
+  },
+  "line": {
+   "claim": "transfer",
+   "does": "tests a famous character with the one-sentence test"
+  },
+  "fold": {
+   "claim": "produce",
+   "does": "builds a second side for a flat figure from a scene, without losing the first"
+  }
+ },
+ "errors": {
+  "details-make-round": {
+   "looks": "takes looks, a job or many details for depth",
+   "suggests": "much is told about the figure",
+   "next": "does any of it say what the person is like, or wants?"
+  },
+  "strong-trait-is-round": {
+   "looks": "takes one very strong trait for a round character",
+   "suggests": "the figure is lively, and one remembers it",
+   "next": "is there anything that pulls against it?"
+  },
+  "second-side-missed": {
+   "looks": "does not notice the second side",
+   "suggests": "the first trait is louder",
+   "next": "look for but, only, and yet, or an act that does not fit"
+  },
+  "trait-missed": {
+   "looks": "does not see that the lines show a trait",
+   "suggests": "the trait is shown and not named",
+   "next": "what do all the actions have in common?"
+  },
+  "more-of-the-same": {
+   "looks": "chooses a sentence that repeats the trait more strongly",
+   "suggests": "it is lively and fits well",
+   "next": "does it add a side or only volume?"
+  },
+  "only-outside": {
+   "looks": "chooses a sentence about looks, age or things owned",
+   "suggests": "it is new, and it is about the character",
+   "next": "what does it tell about the inside?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-side-two-sides-or-open",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sign",
+    "groups": {
+     "f": "one trait, and all fits it",
+     "r": "two sides that pull against each other",
+     "o": "only the outside: too little to tell"
+    },
+    "items": [
+     {
+      "t": "Uncle Bo greets you with a price. He knows what your shoes cost. At weddings he counts the forks.",
+      "g": "f",
+      "e": {
+       "r": "strong-trait-is-round",
+       "o": "trait-missed"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Whatever happens, Miss Lark sees the good in it. The roof flies off? “At last, some air!”",
+      "g": "f",
+      "e": {
+       "r": "strong-trait-is-round",
+       "o": "trait-missed"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The guard says no. He says it to the baker, to the duke and to the cat.",
+      "g": "f",
+      "e": {
+       "r": "strong-trait-is-round",
+       "o": "trait-missed"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“Is it safe?” asks Tilo before the bridge, before the soup, before the birthday cake.",
+      "g": "f",
+      "e": {
+       "r": "strong-trait-is-round",
+       "o": "trait-missed"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Wherever Captain Rusk appears, somebody has to listen to the tale of the whale. Even the whale swims off.",
+      "g": "f",
+      "e": {
+       "r": "strong-trait-is-round",
+       "o": "trait-missed"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "She corrects the menu. She corrects the priest. In her sleep she corrects her dreams.",
+      "g": "f",
+      "e": {
+       "r": "strong-trait-is-round",
+       "o": "trait-missed"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Old Finn has lost his hat again. It is on his head. Yesterday it was his glasses, on his nose.",
+      "g": "f",
+      "e": {
+       "r": "strong-trait-is-round",
+       "o": "trait-missed"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Bring Aunt Pia a secret, and by noon the whole street has it, with trimmings.",
+      "g": "f",
+      "e": {
+       "r": "strong-trait-is-round",
+       "o": "trait-missed"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "He bows to the teacher, he bows to her car, and on Sundays he practices in front of the mirror.",
+      "g": "f",
+      "e": {
+       "r": "strong-trait-is-round",
+       "o": "trait-missed"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The bully carries the spider out in his cupped hands and looks round to see that nobody is watching.",
+      "g": "r",
+      "e": {
+       "f": "second-side-missed",
+       "o": "second-side-missed"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Nadia wants to win more than anything. In the last round she shows the other girl the loose board.",
+      "g": "r",
+      "e": {
+       "f": "second-side-missed",
+       "o": "second-side-missed"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "My brother lies as easily as he breathes. Only Grandma he has never lied to, and it costs him something each time.",
+      "g": "r",
+      "e": {
+       "f": "second-side-missed",
+       "o": "second-side-missed"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The judge is known to be hard. Each evening he reads the names of those he has sentenced, half aloud.",
+      "g": "r",
+      "e": {
+       "f": "second-side-missed",
+       "o": "second-side-missed"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Everyone comes to Samir when they need cheering up. He goes to the harbor when he needs it, alone.",
+      "g": "r",
+      "e": {
+       "f": "second-side-missed",
+       "o": "second-side-missed"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "She has given away half her fortune, and she knows to the cent who has not said thank you.",
+      "g": "r",
+      "e": {
+       "f": "second-side-missed",
+       "o": "second-side-missed"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“I hate this town,” says Ines, and paints its rooftops for the fortieth time.",
+      "g": "r",
+      "e": {
+       "f": "second-side-missed",
+       "o": "second-side-missed"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The bravest man of the crew sleeps with a light on. If you ask, he says it is for the others.",
+      "g": "r",
+      "e": {
+       "f": "second-side-missed",
+       "o": "second-side-missed"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Lu longs to go to the party. When the invitation comes, he hides it under the bed and is relieved, and then he is not.",
+      "g": "r",
+      "e": {
+       "f": "second-side-missed",
+       "o": "second-side-missed"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "He was about fifty, wore a gray coat and carried a case made of tin.",
+      "g": "o",
+      "e": {
+       "f": "details-make-round",
+       "r": "details-make-round"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The new teacher came from Lisbon. She had the room at the end of the hall.",
+      "g": "o",
+      "e": {
+       "f": "details-make-round",
+       "r": "details-make-round"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Third from the left in the photo stands my great-aunt, in a white hat.",
+      "g": "o",
+      "e": {
+       "f": "details-make-round",
+       "r": "details-make-round"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Our neighbor is a dentist, has two sons and drives a green car.",
+      "g": "o",
+      "e": {
+       "f": "details-make-round",
+       "r": "details-make-round"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“Tickets, please,” said a woman in uniform, and went on to the next car.",
+      "g": "o",
+      "e": {
+       "f": "details-make-round",
+       "r": "details-make-round"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "On the bench sat two men, one tall, one short, both with newspapers.",
+      "g": "o",
+      "e": {
+       "f": "details-make-round",
+       "r": "details-make-round"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The queen was born in winter, was crowned in spring and had red hair like her father.",
+      "g": "o",
+      "e": {
+       "f": "details-make-round",
+       "r": "details-make-round"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "My cousin Aisha is taller than I am now. Her birthday is in May.",
+      "g": "o",
+      "e": {
+       "f": "details-make-round",
+       "r": "details-make-round"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Somebody with a deep voice answered the phone and passed it on to my mother.",
+      "g": "o",
+      "e": {
+       "f": "details-make-round",
+       "r": "details-make-round"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“I could do that better,” says Brandt at the concert, at the dentist’s and at his own surprise party.",
+      "g": "f",
+      "w": "w28",
+      "e": {
+       "r": "strong-trait-is-round",
+       "o": "trait-missed"
+      }
+     },
+     {
+      "t": "Vera tells every guest that she is never homesick. The clock in her kitchen shows the time in Lagos.",
+      "g": "r",
+      "w": "w29",
+      "e": {
+       "f": "second-side-missed",
+       "o": "second-side-missed"
+      }
+     },
+     {
+      "t": "The man at the counter had a mustache, a red tie and a small dog on a leash.",
+      "g": "o",
+      "w": "w30",
+      "e": {
+       "f": "details-make-round",
+       "r": "details-make-round"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-sentence-that-adds-a-side",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "side",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Mr. Pock is stingy. He dries his tea bags on the line.",
+      "a": "Each month he pays a stranger’s rent and says nothing.",
+      "no": {
+       "He weighs the crumbs before the birds may have them.": "more-of-the-same",
+       "He has a long nose and a house with nine rooms.": "only-outside"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Zora is fearless. She climbs what others only look at.",
+      "a": "She has not opened the letter from the hospital for a week.",
+      "no": {
+       "She has slept alone in the haunted mill and wished the ghost a good night.": "more-of-the-same",
+       "She is thirteen and has short black hair.": "only-outside"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The giant is gentle. He walks on tiptoe because of the ants.",
+      "a": "At night he dreams of stamping, and wakes up glad.",
+      "no": {
+       "He even begs pardon of the grass and of the moss under it.": "more-of-the-same",
+       "He is as tall as two church towers and has hands like barn doors.": "only-outside"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Mrs. Quill is strict. A late pupil has to sing.",
+      "a": "In her desk she keeps every drawing that a pupil ever gave her.",
+      "no": {
+       "A pupil who is late twice has to sing twice.": "more-of-the-same",
+       "She has taught in room twelve since 1980 and has two parrots.": "only-outside"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ben is the class clown. He can make a fire drill funny.",
+      "a": "When his friend is sad, he finds no joke and stays beside her.",
+      "no": {
+       "At his own exam he made the examiner laugh until she cried.": "more-of-the-same",
+       "He has freckles and long legs and sits in the last row near the window.": "only-outside"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The spy trusts nobody. She tastes her own coffee twice.",
+      "a": "She has given her house key to the boy next door.",
+      "no": {
+       "She checks whether the mirror is really a mirror.": "more-of-the-same",
+       "She speaks six languages and owns nine passports.": "only-outside"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Prince Olo is vain. He has a servant to hold the mirror.",
+      "a": "He lets the painter leave in the scar, and will not say why.",
+      "no": {
+       "A second servant holds the first one’s mirror, and a third one dusts it.": "more-of-the-same",
+       "He is the third son of the king of Oru.": "only-outside"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Grandpa Jo is cheerful. He whistles at the dentist’s.",
+      "a": "He stops whistling when somebody mentions his brother.",
+      "no": {
+       "He whistled for three hours when the car broke down in the snow.": "more-of-the-same",
+       "He is eighty-one and lives above the bakery in two small rooms.": "only-outside"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ada is honest. She tells the hairdresser what she thinks.",
+      "a": "She has let her sister believe for years that the cat ran away.",
+      "no": {
+       "She tells the king what she thinks of his hat and then what she thinks of his crown.": "more-of-the-same",
+       "She lives by the sea with her sister.": "only-outside"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The robot obeys. It says “Yes” before the order is finished.",
+      "a": "Of late it waits one second before it says “Yes”.",
+      "no": {
+       "It says “Yes” even to the parrot and to the radio on the wall.": "more-of-the-same",
+       "It was built in Osaka and weighs a ton without its batteries.": "only-outside"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Kofi is lazy. He has invented a way of yawning lying down.",
+      "a": "For his little brother he gets up at five and walks him to the pool.",
+      "no": {
+       "He sends the dog to fetch his slippers, and then the other dog.": "more-of-the-same",
+       "He is sixteen and wears a blue cap.": "only-outside"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The witch is wicked. She puts salt in the sugar bowls.",
+      "a": "She stands at the window whenever the children sing.",
+      "no": {
+       "She has put sugar into the salt mines of three kingdoms, too.": "more-of-the-same",
+       "She lives behind the mill, in a crooked house with nine chimneys.": "only-outside"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Mina is shy. She says “Sorry” to doors.",
+      "a": "On stage, in a mask, she roars so that the lamps shake.",
+      "no": {
+       "She once hid from her own birthday party under the table with the cake.": "more-of-the-same",
+       "She has moved here from Peru with her two brothers.": "only-outside"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The boss is in a hurry. He eats standing up and signs while walking.",
+      "a": "On Fridays he sits by the river for an hour and tells nobody.",
+      "no": {
+       "He has shortened his own name to save time.": "more-of-the-same",
+       "His office is on the ninth floor.": "only-outside"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Sir Dor is loyal. He would follow his king into the sea.",
+      "a": "He has begun to write down the orders of which he is ashamed.",
+      "no": {
+       "He has followed his king into the sea, twice.": "more-of-the-same",
+       "He rides a white horse and carries a red flag with a golden tower on it.": "only-outside"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Lea knows everything better. She has corrected the encyclopedia.",
+      "a": "At home she asks her small brother how one makes friends.",
+      "no": {
+       "She has written to the dictionary about it as well, and to the king.": "more-of-the-same",
+       "She wears glasses, owns a brown coat and has a cat called Comma.": "only-outside"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The thief is greedy. He even steals the doormat.",
+      "a": "He brings the medal back, with a note: “I did not know that it was his.”",
+      "no": {
+       "He steals the welcome mat of the police, too.": "more-of-the-same",
+       "He is thin, and he wears gloves all year.": "only-outside"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Our coach is loud. The gulls fly up when he says good morning.",
+      "a": "To the boy who missed the goal he speaks so softly that we cannot hear it.",
+      "no": {
+       "He has never needed a microphone in his life.": "more-of-the-same",
+       "He used to play for the city, in goal.": "only-outside"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Aunt Vi is superstitious. She will not sit down at a table for thirteen.",
+      "a": "She adopted the black cat that nobody wanted, and she shivers when she feeds it.",
+      "no": {
+       "She walks round every ladder in town.": "more-of-the-same",
+       "She is my father’s elder sister and works in a bank.": "only-outside"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The hermit wants to be alone. He has moved his hut three times.",
+      "a": "He leaves two cups on the table.",
+      "no": {
+       "He has painted “Nobody lives here” on the door.": "more-of-the-same",
+       "His beard goes down to his belt.": "only-outside"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The chess master is cold. He wins against children without a blink.",
+      "a": "He keeps the first pawn he ever lost to his father.",
+      "no": {
+       "He has checkmated his own nephew on his birthday.": "more-of-the-same",
+       "He comes from a small town near the border.": "only-outside"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rosa always says yes. She is on eleven committees.",
+      "a": "She has started a list with the title “No,” and it is still empty.",
+      "no": {
+       "This morning she joined the committee on committees and took the minutes.": "more-of-the-same",
+       "She lives on Mill Street and is a nurse in the big hospital.": "only-outside"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The general loves order. His socks have ranks.",
+      "a": "In his garden he lets one corner grow as it likes.",
+      "no": {
+       "His soups are served in alphabetical order, beginning with asparagus.": "more-of-the-same",
+       "He has a gray mustache and a wooden desk with eleven drawers.": "only-outside"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Pavel boasts. He says that he taught the fish to swim.",
+      "a": "When he really has saved somebody, he does not mention it.",
+      "no": {
+       "He says that the moon asked him for advice last night and thanked him.": "more-of-the-same",
+       "He is a fisherman, like his father before him.": "only-outside"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-one-sentence-test",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Mrs. Bennet in “Pride and Prejudice”",
+      "q": "The business of her life was to get her daughters married: its solace was visiting and news.",
+      "n": "solace means comfort"
+     },
+     {
+      "w": "Scrooge in “A Christmas Carol”, near the beginning",
+      "q": "Darkness is cheap, and Scrooge liked it.",
+      "n": "near the end he calls out: “I am as light as a feather, I am as happy as an angel”"
+     },
+     {
+      "w": "Sherlock Holmes, as Dr. Watson describes him",
+      "q": "He was, I take it, the most perfect reasoning and observing machine that the world has seen.",
+      "n": "Watson says so; is he right about his friend?"
+     },
+     {
+      "w": "a figure from a book, a film or a series that you know well",
+      "q": "(write the one sentence yourself)",
+      "n": "choose somebody you have known for a long time"
+     }
+    ]
+   },
+   "materials": "paper and pencil; if you like, the book, the older ones are free to read at gutenberg.org",
+   "setup": "the character: {w} | one sentence: “{q}” | note: {n}",
+   "ask": "does this one sentence cover all that you know of the character? | make a list of three things the character does; put a check mark by each one that the sentence explains | is there something that it does not explain? is it a second side, or only a detail? | the novelist E. M. Forster asked: can this character surprise you, and do you believe it? answer with a scene | give the character a place on a line from flat to round, and write the reason beside it | with a partner: each one sets the mark alone, then you compare | if you do not know the book: say what you would have to read in order to decide",
+   "watch": [
+    {
+     "see": "says: “This character is flat, so it is badly written”",
+     "means": "flat names a way of building, not a mark",
+     "next": "what would the story lose without this figure?"
+    },
+    {
+     "see": "says “the character changes, so it is a round one”",
+     "means": "change is another question: static or dynamic",
+     "next": "was there a second side before the change?"
+    },
+    {
+     "see": "two people set the mark in different places",
+     "means": "normal: many characters lie in between",
+     "next": "which scene did each of you think of?"
+    },
+    {
+     "see": "judges from the one sentence alone",
+     "means": "one sentence is the test, not the evidence",
+     "next": "which scenes do you know?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "behind-the-door",
+   "can": "fold",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the grumpy bus driver, who is always grumpy",
+      "p": "the last stop, late at night, when the bus is empty"
+     },
+     {
+      "c": "the perfect sister, who does everything right",
+      "p": "the kitchen, five minutes after a phone call"
+     },
+     {
+      "c": "the talkative neighbor, who never stops",
+      "p": "a waiting room where nobody answers"
+     },
+     {
+      "c": "the brave knight, who fears nothing",
+      "p": "the evening before, while the armor is being polished"
+     }
+    ]
+   },
+   "materials": "a sheet of paper folded in half like a door",
+   "setup": "a flat figure: {c} | a place where nobody is watching: {p}",
+   "ask": "outside on the door: write three sentences in which only the known trait shows | inside: write a scene of six to eight sentences in the place where nobody is watching | something has to come to light that pulls against the trait, and yet fits the same person | do not name it; show it by an act, an object or a sentence broken off | now read outside and inside one after the other: does one believe that it is the same person? | with a partner: let them read only the outside first and guess; alone: read it again the next day | last question: would your story be better with the door shut?",
+   "watch": [
+    {
+     "see": "inside is the plain opposite: the grumpy one is really merry",
+     "means": "a turn, but a cheap one",
+     "next": "what could make both true at the same time?"
+    },
+    {
+     "see": "inside is a sad past that explains everything",
+     "means": "often used",
+     "next": "try it with a wish instead of a wound"
+    },
+    {
+     "see": "the trait has gone altogether",
+     "means": "then it is a new figure",
+     "next": "let one grumpy word stay in the scene"
+    },
+    {
+     "see": "the door is better shut",
+     "means": "a good find: not every figure needs an inside",
+     "next": "say what the flat figure does for the story"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether a famous character is flat or round": "readers disagree; on the card, not scored",
+  "change over the story": "page on static and dynamic change",
+  "reasons behind an act": "motivation page"
+ },
+ "sources": [
+  "https://standardebooks.org/ebooks/e-m-forster/aspects-of-the-novel/text/chapter-4",
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/41.html",
+  "https://www.gutenberg.org/ebooks/1342",
+  "https://www.gutenberg.org/ebooks/46",
+  "https://www.gutenberg.org/ebooks/1661"
+ ],
+ "lines": {
+  "sign.w1": "price, cost and counting are all about money",
+  "sign.w2": "the lost roof and “some air” show the same cheer as ever",
+  "sign.w3": "three times “no”, to three quite different guests",
+  "sign.w4": "bridge, soup and cake meet the same caution",
+  "sign.w5": "each meeting ends with the same love of his own tale",
+  "sign.w6": "menu, priest and dreams all meet the same urge to correct",
+  "sign.w7": "hat and glasses both show how forgetful he is",
+  "sign.w8": "the secret, the street and the trimmings all show the gossip",
+  "sign.w9": "teacher, car and mirror all show a man who flatters",
+  "sign.w10": "he is rough to others, and gentle where it is secret",
+  "sign.w11": "the wish to win pulls against her fairness",
+  "sign.w12": "lying comes easily, and yet for one person he does without",
+  "sign.w13": "the hard sentence by day and the names at night do not rest easily together",
+  "sign.w14": "he cheers others, and hides that he needs it himself",
+  "sign.w15": "the open hand pulls against the exact memory",
+  "sign.w16": "what she says and what she paints pull apart",
+  "sign.w17": "He is brave at sea and afraid at night, and he hides the second.",
+  "sign.w18": "he wants to go, he is glad not to, and neither lasts",
+  "sign.w19": "age, coat and case are outside; nothing says what he is like",
+  "sign.w20": "a city and a room tell us where, not who",
+  "sign.w21": "a place in a photo and a hat give no trait",
+  "sign.w22": "job, sons and car are facts about a life, not a character",
+  "sign.w23": "the words belong to the job; anybody would say them",
+  "sign.w24": "height and newspapers do not say what they are like",
+  "sign.w25": "dates and hair, and not one act of her own",
+  "sign.w26": "height and birthday are outside",
+  "sign.w27": "a voice and one everyday act: no trait can be read from it",
+  "sign": "what do these lines show of the character?",
+  "sign.f": "each act or word points to the same trait",
+  "sign.r": "two things in the same person pull in different ways",
+  "sign.o": "looks, job, age or place, but nothing about what the person is like",
+  "side.i1": "which added sentence gives this character a second side?",
+  "side.i1.why": "the secret rent pulls against the tea bags",
+  "side.i2": "which added sentence gives this character a second side?",
+  "side.i2.why": "the unopened letter shows something that she does fear",
+  "side.i3": "which added sentence gives this character a second side?",
+  "side.i3.why": "the dream of stamping pulls against the tiptoes",
+  "side.i4": "which added sentence gives this character a second side?",
+  "side.i4.why": "the drawings show a fondness that she does not let them see",
+  "side.i5": "which added sentence gives this character a second side?",
+  "side.i5.why": "staying without a joke is another Ben",
+  "side.i6": "which added sentence gives this character a second side?",
+  "side.i6.why": "the house key is trust, and it does not fit the coffee",
+  "side.i7": "which added sentence gives this character a second side?",
+  "side.i7.why": "the scar speaks against the vanity",
+  "side.i8": "which added sentence gives this character a second side?",
+  "side.i8.why": "the sudden silence shows something under the cheer",
+  "side.i9": "which added sentence gives this character a second side?",
+  "side.i9.why": "the story of the cat is a lie told out of care",
+  "side.i10": "which added sentence gives this character a second side?",
+  "side.i10.why": "the second of waiting hints at a will of its own",
+  "side.i11": "which added sentence gives this character a second side?",
+  "side.i11.why": "five in the morning does not fit the laziness, but the love explains it",
+  "side.i12": "which added sentence gives this character a second side?",
+  "side.i12.why": "listening to the children shows a longing",
+  "side.i13": "which added sentence gives this character a second side?",
+  "side.i13.why": "the roar comes out of the same shy girl",
+  "side.i14": "which added sentence gives this character a second side?",
+  "side.i14.why": "the hour by the river is what the hurry hides",
+  "side.i15": "which added sentence gives this character a second side?",
+  "side.i15.why": "the list of orders pulls against the loyalty",
+  "side.i16": "which added sentence gives this character a second side?",
+  "side.i16.why": "the question shows what she does not know",
+  "side.i17": "which added sentence gives this character a second side?",
+  "side.i17.why": "the medal and the note show a limit",
+  "side.i18": "which added sentence gives this character a second side?",
+  "side.i18.why": "the soft voice is as true as the loud one",
+  "side.i19": "which added sentence gives this character a second side?",
+  "side.i19.why": "fear and pity meet at the cat’s bowl",
+  "side.i20": "which added sentence gives this character a second side?",
+  "side.i20.why": "the second cup waits for somebody",
+  "side.i21": "which added sentence gives this character a second side?",
+  "side.i21.why": "the pawn shows that one game still moves him",
+  "side.i22": "which added sentence gives this character a second side?",
+  "side.i22.why": "the empty list shows a wish that pulls the other way",
+  "side.i23": "which added sentence gives this character a second side?",
+  "side.i23.why": "the wild corner is the other side of the ranks",
+  "side.i24": "which added sentence gives this character a second side?",
+  "side.i24.why": "his silence about the true deed surprises, and it fits a man who boasts out of shame",
+  "sign.w28": "Concert, dentist and party all bring out the same know-it-all.",
+  "sign.w29": "What she tells her guests and what the clock tells pull apart.",
+  "sign.w30": "Mustache, tie and dog are outside, and no act shows what he is like."
+ }
+}

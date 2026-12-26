@@ -1,0 +1,199 @@
+{
+ "title": "Chat messages and manners",
+ "intro": "You are learning how messages can be read, and what belongs in a chat at all.",
+ "errors": {
+  "too-heavy-for-a-trifle": {
+   "means": "You may be making a big affair of a small thing.",
+   "next": "Ask how long the answer would take."
+  },
+  "chat-for-everything": {
+   "means": "You may be writing what should be said aloud.",
+   "next": "Ask what you would do if the person cried."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  },
+  "passes-it-on": {
+   "means": "You may be passing on what was meant for one person.",
+   "next": "Ask whether the writer would say yes."
+  },
+  "hears-one-tone-only": {
+   "means": "You may be reading the message in one tone only, the one you meant.",
+   "next": "Read it aloud once kindly and once angrily."
+  },
+  "question-in-crumbs": {
+   "means": "You may be sending your question in pieces.",
+   "next": "Put it all into one message."
+  },
+  "silence-is-an-answer": {
+   "means": "You may be taking silence for anger or for a yes.",
+   "next": "Find three other reasons."
+  }
+ },
+ "tasks": {
+  "chat-talk-or-keep": {
+   "title": "Chat, talk or keep?",
+   "about": "This checks that you can choose where something belongs."
+  },
+  "how-can-it-be-read": {
+   "title": "How can it be read?",
+   "about": "This checks that you can predict how a message may be read."
+  },
+  "one-message-instead-of-nine": {
+   "title": "One message instead of nine",
+   "materials": "paper, a pencil",
+   "setup": "Somebody sends this, line by line:\n{m}",
+   "say": "Read one line at a time and say what you think after each. Write one message with all of it, 40 words at most. Does it hold these?\n{n}\nRead it kindly, then annoyed. Which word lets the annoyance in? Change it. A partner answers without asking back, or write your own answer. Now rewrite it for a neighbor.",
+   "safety": "Use made-up messages, and send nothing.",
+   "watch": [
+    {
+     "see": "If it is shorter but the request is missing:",
+     "means": "The reader must guess what you want.",
+     "next": "Underline the question."
+    },
+    {
+     "see": "If it is very polite and very long:",
+     "means": "The question drowns.",
+     "next": "Put it into the first two sentences."
+    },
+    {
+     "see": "If the annoyed voice fits everywhere:",
+     "means": "Then the text is bare.",
+     "next": "Add one friendly word at the start or end."
+    },
+    {
+     "see": "If you leave out by when:",
+     "means": "The reader puts it off, and you wait.",
+     "next": "Add a time and a reason."
+    }
+   ],
+   "values": {
+    "“hi”\n“you there?”\n“about saturday”\n“so”\n“can we use your garage”\n“for the band”\n“2 hours”\n“oh and an amp”": "“hi”\n“you there?”\n“about saturday”\n“so”\n“can we use your garage”\n“for the band”\n“2 hours”\n“oh and an amp”",
+    "who, when from and until, what for, how loud, by when an answer": "who is asking, the start and end times, what for, how loud and by when an answer",
+    "“help”\n“the thing is broken”\n“the project”\n“it’s all gone”\n“due tomorrow!!!”": "“help”\n“the thing is broken”\n“the project”\n“it’s all gone”\n“due tomorrow!!!”",
+    "which file, what the screen says, what you have tried, what you want the other one to do": "which file, what the screen says, what you tried and what you want the reader to do",
+    "“guess what”\n“no”\n“ok”\n“the trip is off”\n“I mean moved”\n“to the 14th”\n“bring money again”": "“guess what”\n“no”\n“ok”\n“the trip is off”\n“I mean moved”\n“to the 14th”\n“bring money again”",
+    "first the news: moved, not off; then the date; then how much and by when": "first that the trip is moved, not off, then the date, then how much money and by when",
+    "“hey”\n“do you like dogs”\n“ours”\n“we are away”\n“a week”\n“july”\n“he is nice”": "“hey”\n“do you like dogs”\n“ours”\n“we are away”\n“a week”\n“july”\n“he is nice”",
+    "the request itself: will you look after him; the days, how often, food, thanks or pay": "the request to look after the dog, the days, how often, food, and thanks or pay"
+   }
+  },
+  "rules-for-our-group": {
+   "title": "Rules for our group",
+   "materials": "paper, a pencil",
+   "setup": "The group: {g}",
+   "say": "Write five rules at most: what for, what not, when quiet, photos, and what if somebody is hurt. Give each a reason. Who suffers most here? Do your rules help them? A catch: {c}. Strike one rule nobody would keep. Write the best sentence for each: “Rules spoil a chat” and “Without rules, the loudest rules.”",
+   "safety": "If somebody in a real group is threatened or teased again and again, tell a grown-up you trust.",
+   "watch": [
+    {
+     "see": "If your rules only forbid things:",
+     "means": "Add what the group is for.",
+     "next": "Begin one rule with “Here you can ...”"
+    },
+    {
+     "see": "If you forget people without a phone:",
+     "means": "They will not write to complain.",
+     "next": "Say how they learn of a changed date."
+    },
+    {
+     "see": "If there is no rule about photos:",
+     "means": "That is the commonest trouble.",
+     "next": "Write “Ask first.”"
+    },
+    {
+     "see": "If somebody has been hurt for a long time:",
+     "means": "That is more than a matter of rules.",
+     "next": "Tell a grown-up you trust."
+    }
+   ],
+   "values": {
+    "a class group, 27 people, 200 messages a day; three have no phone": "a class group of 27 people with 200 messages a day, and three have no phone",
+    "whoever has no phone must get what matters in another way: homework and dates never only in the chat": "those without a phone need another way, so homework and dates are never only in the chat",
+    "a football team, 11 to 15 years old, with the coach and some parents": "a football team aged 11 to 15, with the coach and some parents",
+    "who may write privately to whom? grown-up and child not alone, but in the group or with a parent": "who may write privately to whom: a grown-up and a child never alone, only in the group or with a parent",
+    "a family: grandparents abroad, seven hours later; two cousins who love voice messages": "a family with grandparents abroad, seven hours later, and two cousins who love voice messages",
+    "a grandfather who hears badly needs writing; somebody is asleep at each hour": "a grandfather who hears badly needs writing, and somebody is always asleep",
+    "four friends, one of whom is often teased “for fun”": "four friends, one of whom is often teased “for fun”",
+    "who decides what is fun? the one it is about": "the one being teased decides what counts as fun"
+   }
+  }
+ },
+ "lines": {
+  "place": "Where does this belong? Tap one. Then tap the check mark.",
+  "place.c": "It is short, harmless and can wait a little.",
+  "place.t": "It hurts, is urgent or needs much back and forth.",
+  "place.k": "It was told to you, or it shows somebody else.",
+  "place.w2": "In writing, you can look it up again.",
+  "place.w6": "Everybody can look it up.",
+  "place.w9": "Your voice shows that you mean it.",
+  "place.w10": "Call or visit, and a few written words can come first.",
+  "place.w11": "Stop writing, since a voice clears up what lines do not.",
+  "place.w12": "The others will have questions and feelings.",
+  "place.w13": "A message may not be seen in time, so call.",
+  "place.w14": "It needs much back and forth.",
+  "place.w16": "Call your friend and tell a grown-up at once. In the US call or text 988, or 911 if there is danger now.",
+  "place.w17": "Mia told it to you.",
+  "place.w18": "The classmate has not been asked.",
+  "place.w19": "Ask your friend first.",
+  "place.w20": "Chain letters live on fear, so let it end with you.",
+  "place.w21": "Ask Tom first, who may even be proud of it.",
+  "place.w22": "You do not know it, and it is about a person.",
+  "place.w23": "It hurts people again, so show only a grown-up who must know.",
+  "place.w24": "It is not yours to tell.",
+  "read.i1": "Which message leaves less to guess? Tap one. Then tap the check mark.",
+  "read.i1.why": "The extra words show that you mean it kindly.",
+  "read.i2": "What would have saved Ben ten minutes? Tap one. Then tap the check mark.",
+  "read.i2.why": "Then the reader can answer at once.",
+  "read.i3": "What must the reader ask back? Tap one. Then tap the check mark.",
+  "read.i3.why": "The writer knows what “thing” means, and the reader does not.",
+  "read.i4": "What do you know for sure? Tap one. Then tap the check mark.",
+  "read.i4.why": "Your friend may be on a bus, busy or still thinking.",
+  "read.i5": "How can this be read? Tap one. Then tap the check mark.",
+  "read.i5.why": "Irony needs the voice, so say what you like about it.",
+  "read.i6": "What can make the reader feel attacked? Tap one. Then tap the check mark.",
+  "read.i6.why": "Many read a row of marks as impatience, and one is enough.",
+  "read.i7": "What is a fair guess? Tap one. Then tap the check mark.",
+  "read.i7.why": "Capitals often read as shouting, so see how this person usually writes.",
+  "read.i8": "What does deleting not do? Tap one. Then tap the check mark.",
+  "read.i8.why": "Deleting does not undo reading, so say sorry, aloud if possible.",
+  "read.i9": "Where do you write that? Tap one. Then tap the check mark.",
+  "read.i9.why": "Otherwise 24 people would be called for nothing.",
+  "read.i10": "Why do they feel different? Tap one. Then tap the check mark.",
+  "read.i10.why": "What you know of a person fills the gap.",
+  "read.i11": "Which line helps? Tap one. Then tap the check mark.",
+  "read.i11.why": "A time with a reason is no command and leaves nothing to guess.",
+  "read.i12": "What is considerate? Tap one. Then tap the check mark.",
+  "read.i12.why": "Some phones ring all night, and many apps can send later.",
+  "read.i13": "What helps most? Tap one. Then tap the check mark.",
+  "read.i13.why": "What arrived counts, not only what you meant.",
+  "read.i14": "What may Kim read from the silence? Tap one. Then tap the check mark.",
+  "read.i14.why": "Write “Stop it,” support Kim, and tell a grown-up if it goes on.",
+  "read.i15": "What would have been kinder of the sender? Tap one. Then tap the check mark.",
+  "read.i15.why": "Then you know if it can wait, and others can read it.",
+  "read.i16": "Which beginning fits? Tap one. Then tap the check mark.",
+  "read.i16.why": "Be a little politer than with friends, then follow the teacher’s style.",
+  "read.i17": "What is the trouble for the reader? Tap one. Then tap the check mark.",
+  "read.i17.why": "Write it to the end, then press Send.",
+  "read.i18": "What does it save you both? Tap one. Then tap the check mark.",
+  "read.i18.why": "You may write, and you know when to expect something.",
+  "read.i19": "To which question does the thumb answer safely? Tap one. Then tap the check mark.",
+  "read.i19.why": "A sign is quick, but it can only say yes.",
+  "read.i20": "What is a fair view? Tap one. Then tap the check mark.",
+  "read.i20.why": "Customs differ by age, family and country.",
+  "read.i21": "What is the best next line? Tap one. Then tap the check mark.",
+  "read.i21.why": "If it is true, a quick word prevents a bad guess.",
+  "read.i22": "Which line leaves your friend room? Tap one. Then tap the check mark.",
+  "read.i22.why": "It repeats the question and blames nobody.",
+  "read.i23": "What do you do? Tap one. Then tap the check mark.",
+  "read.i23.why": "This is a common trick, so tell a grown-up.",
+  "read.i24": "What do you do? Tap one. Then tap the check mark.",
+  "read.i24.why": "Somebody who asks for secrecy knows why. It is never your fault, also when you have sent one. In the US call 1-800-843-5678, day and night.",
+  "place.x1": "It is short and useful, and there is time.",
+  "place.x2": "It is your own picture, and your friend asked.",
+  "place.x3": "It may hurt, so your partner should be able to ask you and hear you.",
+  "place.x4": "Your voice helps more here than a second line.",
+  "place.x5": "Never give that to somebody you know only from a game.",
+  "place.x6": "It is about other people, and nobody asked them."
+ }
+}

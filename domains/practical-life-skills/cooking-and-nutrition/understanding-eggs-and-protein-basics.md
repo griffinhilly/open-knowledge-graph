@@ -21,53 +21,77 @@ status: validated
 # Understanding and Cooking Eggs
 
 ## Core Idea
-Eggs are a versatile and nutritious protein source that transform dramatically when cooked. Children learn about different egg parts, multiple cooking methods from scrambling to boiling, and how eggs change from liquid to solid.
+An egg is white, yolk and shell. The white is mostly water and protein, and the yolk also holds fat. Heat turns an egg from liquid to solid, and cooling does not turn it back. In a dish the egg has a job: it holds together, thickens, brings in air, or keeps oil and water mixed. If you eat no eggs, look for something else that does this job.
+
+## How It's Best Learned
+You can do these steps alone or with a partner, on paper.
+
+1. Think of three dishes with egg. For each, name the egg’s job: hold together, thicken, bring in air, or keep oil and water mixed.
+2. List changes you know from a kitchen, such as melting butter and setting egg. Which can be undone?
+3. Choose one dish and plan it without egg. Find something that does the same job.
+4. Ask who will eat it about allergies.
+5. When a grown-up cooks an egg, watch the white and the yolk change. The grown-up handles the heat.
+
+If you are stuck, ask: what would fall apart, sink or separate without the egg?
+
+## Common Misconceptions
+- "A cooked egg turns liquid again when it cools." Its proteins have joined for good.
+- "The yolk has no protein." It has protein too, and it sets.
+- "An egg is only there for the taste." It can hold, thicken, lift or keep a sauce mixed.
 
 ## Questions
 
 ```yaml
-- question: "Why can't you 'uncook' a scrambled egg by cooling it down?"
+- question: "You cool a scrambled egg in the refrigerator. Why does it not turn liquid again?"
   type: multiple-choice
   options:
-    - "Because the pan transfers flavor compounds to the egg permanently during cooking"
-    - "Because cooking causes protein denaturation — an irreversible chemical change in protein structure"
-    - "Because cooling causes a second chemical reaction that hardens the egg further"
-    - "Because scrambling physically breaks cell membranes that cannot reform"
-  answer: 1
-  explanation: "Cooking an egg triggers protein denaturation: heat causes folded protein molecules to unfold and their extended strands to tangle into a permanent solid network. This is a chemical change, not a physical one — there is no reverse reaction that refolds the proteins. Unlike melting ice (a reversible physical change) or dissolving sugar (reversible), cooked egg cannot return to raw egg by removing heat. This irreversibility is why heat level and timing are so critical — you cannot undo overcooking."
+    - "It was not cooled for a long enough time"
+    - "The pan took its water away"
+    - "Its proteins have joined for good"
+    - "Stirring broke its cells"
+  answer: 2
+  explanation: "Heat unfolded the proteins and they joined into a net. Cold does not take the net apart. Butter is different: it only melted."
 
-- question: "A soft-boiled egg has a fully set white but a still-runny yolk. What explains this?"
+- question: "After six minutes in hot water an egg has a firm white and a liquid yolk. Why?"
   type: multiple-choice
   options:
-    - "The yolk contains fat, which prevents protein denaturation from occurring"
-    - "Egg white proteins and yolk proteins denature at different temperatures; the yolk's center hasn't reached its setting temperature yet"
-    - "The yolk is physically shielded by the white, which absorbs all the heat before it reaches the yolk"
-    - "The shell insulates the yolk from heat, keeping it in a raw state"
-  answer: 1
-  explanation: "Egg white proteins begin to set around 62°C and are fully firm by about 80°C. Yolk proteins set in a slightly higher temperature range. In soft-boiling, the outer white (closest to the hot water) reaches its setting temperature first. Heat then penetrates inward, but the center yolk hasn't yet reached its setting temperature when the egg is removed. The same irreversible denaturation is happening — just at different rates in different parts of the egg."
+    - "A yolk can never become firm"
+    - "The yolk has no protein in it"
+    - "Heat reaches the yolk last"
+    - "The shell keeps the yolk cold"
+  answer: 2
+  explanation: "Heat comes from outside, and yolk also needs a little more heat than the first part of the white. A few minutes more, and it is firm, as the FDA advises."
 
 - question: "Cooking an egg is a physical change, similar to melting butter — the process can be reversed by cooling."
   type: true-false
   answer: false
-  explanation: "Cooking an egg is an irreversible chemical change (protein denaturation), not a physical one. Heat permanently alters the protein's folded structure — unfolding the molecules and crosslinking them into a solid network. Cooling a cooked egg does not revert it to liquid. In contrast, melting butter is a reversible physical change (fat transitions between solid and liquid states). The irreversibility of cooking is what makes temperature control so critical: you cannot rescue an overcooked egg."
+  explanation: "Heat unfolds the proteins, and they join into a net. Cooling does not take the net apart. Butter only melts, so it turns hard again in the cold. That is why nobody can make an overcooked egg soft again."
 
 - question: "The yolk's lecithin makes it useful as an emulsifier because lecithin molecules are attracted to both water and fat."
   type: true-false
   answer: true
-  explanation: "Lecithin is an emulsifier precisely because its molecules have both a water-attracting (hydrophilic) end and a fat-attracting (hydrophobic) end. When egg yolk is mixed with fat and water — as in mayonnaise or hollandaise — lecithin molecules bridge the two phases, allowing them to blend into a stable emulsion rather than separating. This is why egg yolks are the foundation for many classic emulsified sauces and why they bind together baked goods."
+  explanation: "One end of lecithin holds on to water, and the other end holds on to fat. So it sits between the two and keeps them mixed. That is how mayonnaise stays one smooth sauce."
 
-- question: "What happens to egg proteins during cooking, and why does this explain why different parts of an egg can set at different times?"
+- question: "A recipe for bean patties uses an egg. Your guest is allergic to eggs. How do you find a replacement?"
   type: short-answer
-  answer: "At room temperature, egg proteins are folded into compact, stable shapes suspended in water. When heat is applied, the proteins absorb energy, their folded structures unfold, and the extended strands tangle together into a solid network — this is denaturation. Different proteins in the white and yolk have different structures, so they denature at different temperatures. The white sets at a lower temperature than the yolk, so in any method where the outside heats first, the white sets before heat has penetrated to the yolk at the center."
-  explanation: "The practical implication: because denaturation is temperature-dependent, you can control texture by controlling temperature. Very gentle heat (low-and-slow scramble) produces soft, small curds before the network sets rigidly. High heat produces tough, rubbery eggs. The soft-boiled egg is the clearest demonstration that denaturation temperature varies by protein type — you can set one protein system while leaving another in its liquid state."
+  answer: "I ask what the egg does: it holds the patties together. Then I take something else that does this, such as mashed potato or ground flax seed with water. Then I ask the guest whether that is safe."
+  explanation: "The job comes first, then the swap. Other foods can cause allergies too, so you ask and read labels."
 ```
 
 ## Explainer
 
-Eggs are one of the best foods for understanding a fundamental truth about cooking: **heat changes food chemically, not just physically**. A raw egg is liquid and clear; a cooked egg is solid and white. Unlike melting ice (which can refreeze) or dissolving sugar (which can recrystallize), this transformation is irreversible — you cannot uncook a scrambled egg. Understanding why this happens gives you control over one of the most versatile ingredients in the kitchen.
+An egg has three parts. The shell is a hard case with tiny holes. The white is about nine tenths water, and the rest is mostly protein. The yolk holds fat, protein and lecithin, a helper that joins oil and water.
 
-The transformation happens because of **protein denaturation**. Eggs are rich in proteins — mostly in the white (called the **albumen**) and in a different form in the yolk. At room temperature, these protein molecules are folded into compact, stable shapes suspended in water, which is why raw egg is liquid and flows freely. When heat is applied, the proteins absorb energy, their folded structures unfold and uncoil, and the now-extended protein strands begin to tangle together. As more strands link up into a network, the egg sets from liquid into a solid. This happens at precise temperatures: egg whites begin to set around 62°C (144°F) and are fully firm by about 80°C; yolks set in a slightly higher range. This is why a soft-boiled egg has a fully set white but a still-runny yolk — the center hasn't reached yolk-setting temperature yet.
+A protein is a long, folded chain. Heat unfolds the chains, and they join, so liquid turns solid. This change goes one way only. Melted butter is different: it turns hard again when it cools.
 
-Different cooking methods control *how* heat reaches the egg, producing very different results. **Scrambled eggs** are stirred constantly while heating over moderate heat — this breaks the protein network into small, soft curds before it can set into a rigid slab, resulting in creamy, tender texture. A **fried egg** receives heat only from below: the white, closest to the heat source, sets first while the yolk, shielded above, can remain runny. **Hard-boiled eggs** are submerged in water long enough that heat penetrates all the way to the center, setting both white and yolk completely. **Soft-boiled eggs** are timed so the white is fully set but the yolk, which is at the center and reaches temperature last, stays gel-like. In every case, the same protein transformation is happening — the only variable is how much of the egg reaches what temperature for how long.
+An egg can do four jobs. It holds bean patties together. It thickens a custard. It brings air into a sponge cake, so the cake rises. It keeps mayonnaise mixed. That is the work of lecithin. One end of it holds water, and the other holds oil.
 
-The **yolk** and **white** have very different compositions, which is why they behave differently and serve different roles in cooking. The white is almost pure protein in water — nearly no fat — which is why it can be whipped into foam (air gets trapped between unfolded protein strands) or used as a clear, neutral binder. The yolk is rich in fat and contains **lecithin**, a natural emulsifier that allows fat and water to blend rather than separate. This is why egg yolks are the basis for sauces like hollandaise and mayonnaise, and why they bind together baked goods: the lecithin helps unite ingredients that would otherwise stay separate.
+**One example.** You want pancakes without egg. The egg’s job here is to lift and to glue a little. Baking powder can lift. Mashed banana can bind. The taste changes. Before anyone cooks, ask your guest about allergies.
+
+The white sets before the yolk. Heat comes from outside, and the yolk needs a little more of it.
+
+Raw egg can carry germs. The FDA, a US food agency, advises firm white and yolk, and 160°F (71°C) for egg dishes. Mayonnaise and sauces that stay raw need pasteurized eggs, which were heated to kill germs. Mayonnaise from a shop is made with pasteurized eggs. Wash your hands with soap after touching raw egg.
+
+Eggs are one source of protein. Beans, lentils, tofu, fish, milk, nuts and meat are others. Each family chooses.
+
+Cooking is for doing with a grown-up in the kitchen. The grown-up handles the heat and the blade. On your own, you plan, read and judge on paper.

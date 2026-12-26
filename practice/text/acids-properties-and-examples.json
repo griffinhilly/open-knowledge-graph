@@ -1,0 +1,240 @@
+{
+ "title": "Acids and their properties",
+ "intro": "You are learning what an acid does in water and how to read the pH scale. You also learn why “strong” and “a lot” are not the same.",
+ "errors": {
+  "takes-the-difference": {
+   "means": "You may be reading the pH scale like a ruler.",
+   "next": "Each step means ten times as many, so multiply by ten once for every step."
+  },
+  "ten-for-each-step-added": {
+   "means": "You may have multiplied 10 by the number of steps.",
+   "next": "Work out two steps: ten times ten is a hundred."
+  },
+  "one-step-off": {
+   "means": "You may have counted the pH numbers instead of the steps between them.",
+   "next": "Count the jumps from one pH to the other."
+  },
+  "moves-the-wrong-way": {
+   "means": "You may think that more acid means a higher pH number.",
+   "next": "Remember that more H⁺ means a lower pH."
+  },
+  "thinks-water-makes-it-neutral": {
+   "means": "You may think that water takes the acid away.",
+   "next": "Picture the H⁺: they are all still there, only farther apart."
+  },
+  "mixes-strong-with-much": {
+   "means": "Everyday speech mixes up “strong” with “a lot”.",
+   "next": "Ask what share of the molecules has split."
+  },
+  "misjudges-the-amount": {
+   "means": "You may take every number to mean an amount.",
+   "next": "Ask: does it tell how much is in the water, or what the molecules do?"
+  },
+  "reads-too-much-into-it": {
+   "means": "You may be waiting for a number before you decide.",
+   "next": "Ask whether the sentence speaks of a share or of an amount."
+  },
+  "calls-it-always-true": {
+   "means": "You may have tried one example that fits and stopped there.",
+   "next": "Look for a case that breaks the claim."
+  },
+  "sees-only-some-cases": {
+   "means": "You may not trust the rule yet, or you took a word in another sense.",
+   "next": "Say the rule, then try the oddest case you can think of."
+  },
+  "rejects-a-true-claim": {
+   "means": "You may have tried only one example that breaks it.",
+   "next": "Look for one case where the claim does hold."
+  }
+ },
+ "tasks": {
+  "draw-the-two-beakers": {
+   "title": "Draw two beakers",
+   "materials": "paper and two colored pencils",
+   "setup": "Draw two equal beakers of water. Draw H⁺ as a small filled dot and its partner ion as an open ring. A molecule that has not split is a dot and a ring joined.\nBeaker 1: {a}.\nBeaker 2: {b}.",
+   "say": "Draw both, then check:\nBeaker 1: {h}.\nBeaker 2: {i}.\nIn which beaker is the share that split larger? In which is the amount put in larger?\nWhich has more free H⁺? That one has the lower pH.\nWrite a sentence for a friend who says that “strong” means “a lot”.\nWhat would you see in beaker 1 after pouring in much more water?",
+   "watch": [
+    {
+     "see": "If you drew more molecules to show a strong acid:",
+     "means": "More molecules show a larger amount.",
+     "next": "Keep the number and change how many of them split."
+    },
+    {
+     "see": "If you drew H⁺ without partner ions:",
+     "means": "The partner ions float there too, and the beaker as a whole is neutral.",
+     "next": "Count as many rings as dots."
+    },
+    {
+     "see": "If your strong acid has fewer free H⁺ than your weak one:",
+     "means": "That can happen, when there is little of the strong acid and much of the weak one.",
+     "next": "Draw a case in which the strong acid has more."
+    },
+    {
+     "see": "If you wrote that more water makes the acid weaker:",
+     "means": "In chemistry it becomes more dilute, which means less acid in the same space.",
+     "next": "Say what stays the same: every molecule of a strong acid is split."
+    }
+   ],
+   "safety": "Use words, paper and food labels only. Test nothing, mix nothing, taste nothing and sniff nothing for this."
+  },
+  "read-the-labels": {
+   "title": "Read the food labels",
+   "materials": "closed food packages with lists of ingredients, or pictures of them, and paper",
+   "setup": "Choose {w}.",
+   "say": "Read the lists and write down every word with “acid” in it. Some lists say “vinegar” or “lemon juice” instead.\nWhat you may find: {h}.\nWhat is each one for: taste, keeping the food longer, or both? Guess and give a reason.\nWhich acids are named after a food?\nWhy does nobody burn their tongue on them? Use the words “dilute” (little acid in much water) and “weak” (only a small share splits).\nWhy is a food label no proof about a bottle from the cleaning shelf?",
+   "watch": [
+    {
+     "see": "If you find no acid at all:",
+     "means": "Some foods have none on the list.",
+     "next": "Read the label of a pickled food or of a lemon drink."
+    },
+    {
+     "see": "If you think that “amino acid” must taste sour:",
+     "means": "The name fits a large family of substances.",
+     "next": "Look for what makes the drink sour."
+    },
+    {
+     "see": "If you wrote that acids are bad for you:",
+     "means": "Many acids are part of ordinary food.",
+     "next": "Name the acid your own body makes in the stomach."
+    },
+    {
+     "see": "If you want to test a liquid with your tongue:",
+     "means": "A tongue is no test for chemicals, and food made for you is another matter.",
+     "next": "Name a safe test, such as litmus paper or pH paper."
+    }
+   ],
+   "safety": "Use food packages only, never the shelf with cleaners, and leave them closed. Taste nothing as a test."
+  },
+  "steps-of-ten": {
+   "title": "Steps of ten",
+   "about": "This checks that you can turn steps on the pH scale into “how many times”."
+  },
+  "strong-or-just-a-lot": {
+   "title": "Strong, or just a lot?",
+   "about": "This checks that you can tell the strength of an acid from its concentration."
+  },
+  "always-sometimes-never": {
+   "title": "Always, sometimes, never",
+   "about": "This checks that you can test a claim about acids with cases."
+  }
+ },
+ "lines": {
+  "ph.i1": "How many times as many free H⁺ as B does A have in each drop? Tap one. Then tap the check mark.",
+  "ph.i1.why": "One step: ten times.",
+  "ph.i2": "How many times as many free H⁺ as B does A have in each drop? Tap one. Then tap the check mark.",
+  "ph.i2.why": "4 steps of ten times: 10 × 10 × 10 × 10 = 10,000.",
+  "ph.i3": "How many times as many free H⁺ as B does A have in each drop? Tap one. Then tap the check mark.",
+  "ph.i3.why": "3 steps of ten times: 10 × 10 × 10 = 1,000.",
+  "ph.i4": "How many times as many free H⁺ as B does A have in each drop? Tap one. Then tap the check mark.",
+  "ph.i4.why": "4 steps of ten times: 10 × 10 × 10 × 10 = 10,000.",
+  "ph.i5": "In a lab a strong acid is thinned with pure water. What is its pH then? Tap one. Then tap the check mark.",
+  "ph.i5.why": "100 times fewer H⁺ in each drop: 2 steps up.",
+  "ph.i6": "In a lab a strong acid is thinned with pure water. What is its pH then? Tap one. Then tap the check mark.",
+  "ph.i6.why": "10 times fewer H⁺ in each drop: 1 step up.",
+  "ph.i7": "In a lab a strong acid is thinned with pure water. What is its pH then? Tap one. Then tap the check mark.",
+  "ph.i7.why": "100 times fewer H⁺ in each drop: 2 steps up.",
+  "ph.i8": "In a lab a strong acid is thinned with pure water. What is its pH then? Tap one. Then tap the check mark.",
+  "ph.i8.why": "10 times fewer H⁺ in each drop: 1 step up.",
+  "ph.i9": "The second sample is richer in H⁺. What is its pH? Tap one. Then tap the check mark.",
+  "ph.i9.why": "More H⁺, lower pH. 100 is 2 steps of ten: 5 − 2 = 3.",
+  "ph.i10": "The second sample is richer in H⁺. What is its pH? Tap one. Then tap the check mark.",
+  "ph.i10.why": "More H⁺, lower pH. 10 is 1 step of ten: 3 − 1 = 2.",
+  "ph.i11": "The second sample is richer in H⁺. What is its pH? Tap one. Then tap the check mark.",
+  "ph.i11.why": "More H⁺, lower pH. 1,000 is 3 steps of ten: 6 − 3 = 3.",
+  "ph.i12": "The second sample is richer in H⁺. What is its pH? Tap one. Then tap the check mark.",
+  "ph.i12.why": "More H⁺, lower pH. 1,000 is 3 steps of ten: 4 − 3 = 1.",
+  "ph.i13": "How many free H⁺ are in an equally small droplet of the other liquid? Tap one. Then tap the check mark.",
+  "ph.i13.why": "2 steps up means 100 times fewer: 70.",
+  "ph.i14": "How many free H⁺ are in an equally small droplet of the other liquid? Tap one. Then tap the check mark.",
+  "ph.i14.why": "1 step up means 10 times fewer: 200.",
+  "ph.i15": "How many free H⁺ are in an equally small droplet of the other liquid? Tap one. Then tap the check mark.",
+  "ph.i15.why": "1 step up means 10 times fewer: 300.",
+  "ph.i16": "How many free H⁺ are in an equally small droplet of the other liquid? Tap one. Then tap the check mark.",
+  "ph.i16.why": "3 steps up means 1,000 times fewer: 6.",
+  "ph.i17": "A pond beside an old mine recovers from acid water. What does the meter show now? Tap one. Then tap the check mark.",
+  "ph.i17.why": "Fewer H⁺, higher pH: 4 + 2 = 6.",
+  "ph.i18": "A pond beside an old mine recovers from acid water. What does the meter show now? Tap one. Then tap the check mark.",
+  "ph.i18.why": "Fewer H⁺, higher pH: 2 + 1 = 3.",
+  "ph.i19": "A pond beside an old mine recovers from acid water. What does the meter show now? Tap one. Then tap the check mark.",
+  "ph.i19.why": "Fewer H⁺, higher pH: 2 + 3 = 5.",
+  "ph.i20": "A pond beside an old mine recovers from acid water. What does the meter show now? Tap one. Then tap the check mark.",
+  "ph.i20.why": "Fewer H⁺, higher pH: 4 + 3 = 7.",
+  "ph.i21": "A chemist wants a strong acid at a higher pH. How many times the volume must it fill? Tap one. Then tap the check mark.",
+  "ph.i21.why": "Each step up needs ten times the volume.",
+  "ph.i22": "A chemist wants a strong acid at a higher pH. How many times the volume must it fill? Tap one. Then tap the check mark.",
+  "ph.i22.why": "Each step up needs ten times the volume: 10 × 10 × 10 = 1,000.",
+  "ph.i23": "A chemist wants a strong acid at a higher pH. How many times the volume must it fill? Tap one. Then tap the check mark.",
+  "ph.i23.why": "Each step up needs ten times the volume: 10 × 10 = 100.",
+  "ph.i24": "A chemist wants a strong acid at a higher pH. How many times the volume must it fill? Tap one. Then tap the check mark.",
+  "ph.i24.why": "Each step up needs ten times the volume.",
+  "box": "What does this tell you about? Tap one. Then tap the check mark.",
+  "box.s": "It says how large a share of the molecules gives off H⁺.",
+  "box.c": "It says how much acid there is in a given volume.",
+  "box.n": "It leaves both open.",
+  "box.r1": "Nearly all: a strong acid.",
+  "box.r2": "A small share: weak.",
+  "box.r3": "Nearly all split.",
+  "box.r4": "Few of them have split.",
+  "box.r5": "A small share splits: weak.",
+  "box.r6": "That is a property of the kind of acid.",
+  "box.r7": "With equal amounts the share makes the difference.",
+  "box.r8": "Complete splitting means strong.",
+  "box.r9": "Amount for each liter.",
+  "box.r10": "The same acid, spread out more.",
+  "box.r11": "5 grams in every 100.",
+  "box.r12": "The same amount in less water.",
+  "box.r13": "More room for the same amount.",
+  "box.r14": "It gives the number of molecules put in.",
+  "box.r15": "More of the same acid.",
+  "box.r16": "The word for little acid in much water.",
+  "box.r17": "Many acids look the same, strong, weak, much or little.",
+  "box.r18": "A little of a strong acid or more of a weak one can give it.",
+  "box.r19": "It gives the size of the bottle and nothing about what is in it.",
+  "box.r20": "It is acidic. The paper does not tell why.",
+  "box.r21": "Its history says nothing of its share or amount.",
+  "box.r22": "Acids of both kinds do.",
+  "box.r23": "Strength shows only in water.",
+  "box.r24": "The nose tells neither share nor amount, and nobody sniffs at unknown liquids.",
+  "claim": "Is this claim always true, true in some cases only, or never true? Tap one. Then tap the check mark.",
+  "claim.always": "It holds in every case.",
+  "claim.some": "One case fits and another breaks it.",
+  "claim.never": "No case fits.",
+  "claim.r1": "That is what the word means here.",
+  "claim.r2": "Ten times as many.",
+  "claim.r3": "Anything below 7 is.",
+  "claim.r4": "The dye answers to H⁺.",
+  "claim.r5": "What is left is one proton, or very rarely a proton with a neutron.",
+  "claim.r6": "That is the meaning of strong.",
+  "claim.r7": "The same acid is spread through more water.",
+  "claim.r8": "An H⁺ keeps no trace of where it came from.",
+  "claim.r9": "It could burn or poison, and there are test papers.",
+  "claim.r10": "Its ions carry the charge.",
+  "claim.r11": "Concentrated sulfuric acid does. The acid of an orange on your hand does not.",
+  "claim.r12": "Citric acid and vitamin C are solids. Hydrogen chloride is a gas.",
+  "claim.r13": "Acetic acid in vinegar is mild. Hydrofluoric acid is weak and very dangerous.",
+  "claim.r14": "Citric acid in fruit yes, battery acid never.",
+  "claim.r15": "Zinc does. Gold does not.",
+  "claim.r16": "With equal amounts yes. A tiny amount of a strong acid can have a higher pH.",
+  "claim.r17": "Citric acid does. Hydrochloric acid does not.",
+  "claim.r18": "Vinegar has it and is one. Sugar has it and is none.",
+  "claim.r19": "Ordinary rain has a pH of about 5.6. Polluted rain can be lower.",
+  "claim.r20": "A little strong acid can give it, and so can more of a weak one.",
+  "claim.r21": "It is the other way round.",
+  "claim.r22": "It has a hundredth of the free H⁺.",
+  "claim.r23": "Lemons, ants and your stomach make them.",
+  "claim.r24": "One is the amount, the other the share that splits.",
+  "claim.r25": "All of it is still split. It is now dilute.",
+  "claim.r26": "A base does that.",
+  "claim.r27": "Hydrochloric acid there helps to digest food.",
+  "claim.r28": "It makes ten times as many.",
+  "claim.r29": "They protect a trained person who knows the liquid.",
+  "claim.r30": "H⁺ and its partner ions are charged.",
+  "box.r25": "All have split: a strong acid.",
+  "box.r26": "A small share splits: weak.",
+  "box.r27": "More acid in each liter.",
+  "box.r28": "Twice the amount in the same mass.",
+  "box.r29": "Where it comes from tells neither share nor amount.",
+  "box.r30": "A cap says nothing about what the molecules do."
+ }
+}

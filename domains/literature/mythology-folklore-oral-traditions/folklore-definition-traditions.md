@@ -21,62 +21,93 @@ status: draft
 # Folklore: Definition and Traditional Knowledge
 
 ## Core Idea
-Folklore encompasses the traditional beliefs, practices, narratives, and customs transmitted orally within communities—a living culture of meaning-making that exists alongside and often beneath official or written culture. Folklore includes jokes, superstitions, craft practices, proverbs, seasonal customs, and stories passed hand-to-hand. Folklore preserves worldviews and practical knowledge specific to particular communities.
+Folklore is what a group of people passes on by itself: things they say, make and do. A rhyme, a joke, a quilt pattern and a birthday custom are all folklore. You learn it by listening, watching and joining in, not in a course. It changes as it goes from one person to the next, so there are many versions. Every group has some, and so does your class.
 
 ## How It's Best Learned
-Collect folklore from communities you have access to. Compare documented folklore collections to see how compilers shape what they record.
+Work alone or with any partner.
+
+1. Choose one thing you learned from friends or neighbors, such as a rhyme, a rule or a way to fold a paper boat.
+2. Write it down exactly.
+3. Note where you learned it. Leave names out.
+4. Ask somebody you know from another place for their version. Ask first whether you may write it down.
+5. Compare the two. What stays, and what changes?
+6. Ask what it does for the group.
+
+If you are stuck, begin with the way you choose who starts a game.
 
 ## Common Misconceptions
-Folklore is only the property of 'folk' (non-educated, rural communities). (All social groups maintain folkloric practices; modern urban culture contains folklore.) Folklore is static and unchanging. (Folklore is inherently mutable; variants emerge as it passes through different tellers.)
+- Folklore does not have to be old: a joke from this week can count.
+- It is not only for villages. Every office, team and school has some.
+- Must it stay the same? Versions are what keeps it alive.
+- The word “folklore” does not mean false. It says how a thing is passed on, not whether it is right.
+- An old remedy is not good just because it is old. Ask a doctor or a pharmacist.
 
 ## Questions
 
 ```yaml
-- question: "Folklore encompasses:"
+- question: "Which of these is folklore?"
   type: multiple-choice
   options:
-    - "Only ancient, written traditions preserved in museums"
-    - "Traditional beliefs, practices, narratives, and customs transmitted orally within communities—a living culture of meaning-making"
-    - "Anything that is old or foreign to dominant culture"
-    - "False beliefs held by uneducated people"
-  answer: 1
-  explanation: "Folklore is contemporary and living, not merely historical. It is orally transmitted culture—beliefs, customs, narratives—that persist within communities. Understanding folklore requires recognizing it as active meaning-making, not passive preservation of ancient practice."
+    - "A clapping game that each town plays its own way"
+    - "The rules that a chess federation has printed"
+    - "A new novel that is on sale in every bookshop"
+    - "A law about bicycles that the whole country follows"
+  answer: 0
+  explanation: "It goes from child to child and has versions; the others are fixed by an office, a firm or one author."
 
-- question: "Folklore exists primarily alongside and beneath official or written culture, representing:"
+- question: "Two schools play the same game with different rules. What does a folklorist say?"
   type: multiple-choice
   options:
-    - "Inferior or false beliefs compared to formal knowledge"
-    - "Alternative knowledge systems and community values maintained through oral transmission"
-    - "Entertainment with no genuine epistemic function"
-    - "Superstition that will disappear with modernization"
-  answer: 1
-  explanation: "Folklore is not subordinate to official culture but an alternative system of meaning-making. It carries knowledge, values, and identity that communities maintain through oral transmission. Understanding folklore requires treating it as epistemologically legitimate."
+    - "One of the schools has it wrong"
+    - "The older school decides the rule"
+    - "Both versions are worth noting"
+    - "It is not folklore at all"
+  answer: 2
+  explanation: "Versions are what you expect when something goes from person to person; nobody has to win."
 
-- question: "Folklore is by definition ancient and no longer actively practiced in modern communities."
-  type: true-false
-  answer: false
-  explanation: "Folklore is living and contemporary. Urban legends, internet memes, modern rituals—all can be folklore. It is not historical remnant but active transmission of community meaning-making."
-
-- question: "Folklore is transmitted primarily through oral means rather than formal written instruction."
+- question: "A joke that is one week old can be folklore."
   type: true-false
   answer: true
-  explanation: "Oral transmission is definitive of folklore—passed through community practice, storytelling, and lived experience rather than formal education or written documentation."
+  explanation: "It counts as soon as people pass it on and change it; age is no condition."
 
-- question: "Explain how folklore functions as a knowledge system distinct from but coexisting with official/formal knowledge."
+- question: "Folklore is always spoken or sung."
+  type: true-false
+  answer: false
+  explanation: "People also hand on crafts, recipes, games and customs, by showing and joining in."
+
+- question: "Somebody says: “That is just folklore, so it is wrong.” How do you answer?"
   type: short-answer
-  answer: "Folklore transmits knowledge, values, and community identity through oral means. It addresses concerns and provides meaning-making frameworks that official systems may not cover. A community's folklore about healing, moral conduct, or supernatural may differ from official medicine or law but serves epistemic and social functions. Folklore persists not because people are uneducated but because it serves community needs that formal systems don't address. Understanding folklore requires treating it as a legitimate knowledge system, not as false belief."
-  explanation: "This epistemological legitimacy is crucial. Folklore has its own logic, values, and functions distinct from (but coexisting with) official knowledge systems."
+  answer: "The word only says how something is passed on; whether it is right has to be checked, and some sayings are right and others are not."
+  explanation: "A good answer keeps the two questions apart; for a remedy it also says who can check it: a doctor or a pharmacist."
 ```
 
 ## Explainer
 
 
-Folklore encompasses the traditional beliefs, practices, narratives, and customs transmitted orally within communities. This includes folktales, proverbs, superstitions, healing practices, rituals, legends, and customary behavior. Folklore is not ancient history but a living culture of meaning-making that persists within communities—sometimes alongside, sometimes beneath official or dominant culture.
+How do you choose who starts a game? Somebody showed you. Nobody gave you a book. In the next town they do it another way.
 
-**Folklore is transmitted orally rather than through formal written instruction.** It passes through community practice, storytelling, lived experience, and informal teaching. This oral transmission gives folklore flexibility; it adapts to communities and moments while maintaining core identity.
+This is “folklore”: what a group passes on by itself. The word is from 1846. The Englishman William Thoms put “folk”, people, and “lore”, knowledge, together. He thought of old country customs that were dying out. Today the field sees it more widely.
 
-**Folklore exists as an alternative knowledge system.** Communities maintain folklore not despite having access to official knowledge (medicine, law, formal education) but alongside it. A community's folklore about healing may coexist with knowledge of official medicine. The folklore persists because it serves functions that official systems don't address—community identity, meaningful explanation of experience, moral guidance rooted in community values.
+There are three kinds:
+- **Said:** jokes, proverbs, riddles, legends, songs.
+- **Made:** quilts, carved sticks, a soup without a written recipe.
+- **Done:** candles and a wish, knocking on wood.
 
-**Folklore is contemporary, not merely historical.** Urban legends, internet memes, modern rituals, and contemporary gossip networks can all be folklore. The category is defined not by age but by function—oral transmission of community meaning-making.
+The group can be a family, a class, a team, a trade or people who meet online.
 
-**Understanding folklore requires treating it as epistemologically legitimate.** Folklore is not false belief held by the uneducated but an alternative system of knowledge maintained by communities. This doesn't require believing all folklore as factually accurate but rather understanding its logic, functions, and meaning within the community that maintains it.
+There are three marks. Folklore is learned by listening, watching and joining in. It has versions. Often nobody knows who began it.
+
+**Worked example: is a counting-out rhyme folklore?**
+
+1. Who has it? Children in a schoolyard.
+2. How do they learn it? From other children.
+3. Are there versions? Yes, one school says other words.
+4. Is there an office that fixes it? No.
+
+So the answer is yes. Now take the rules of a chess federation. They are learned from a text and fixed by an office, so no. The house rules for chess in your club? Yes again.
+
+Folklore does not mean false. It says how something is passed on. A weather saying may be right or wrong, and you can test it.
+
+Be careful with remedies. That something is handed on does not show that it helps. Ask a doctor or a pharmacist.
+
+What does folklore do? It makes people laugh, teaches, marks who belongs, and helps with fear before a test.

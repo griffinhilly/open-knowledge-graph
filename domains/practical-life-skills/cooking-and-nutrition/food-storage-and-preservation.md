@@ -24,61 +24,84 @@ status: validated
 # Food Storage and Preservation
 
 ## Core Idea
-Proper food storage slows microbial growth and oxidation, extending shelf life and preventing illness. The 'temperature danger zone' (4–60°C) is where bacteria multiply fastest; refrigeration (below 4°C) slows this and freezing (below -18°C) halts it. FIFO (first in, first out) is a rotation principle: newer items go behind older ones so older food is used first. Understanding 'use by' (safety deadline) versus 'best by' (quality guideline) prevents both waste and illness.
+You keep food safe by taking away what germs need: warmth, water or time. Acid, or heat and a seal, can stop them too. Germs grow fast between 40°F and 140°F (4 and 60°C). A refrigerator at 40°F (4°C) or below slows them. A freezer at 0°F (-18°C) stops them but does not kill them. Older food goes in front and is eaten first. A jar without air can be dangerous too: a poison called botulism can form there.
 
 ## How It's Best Learned
-Audit a refrigerator and categorize every item by correct storage location (door vs. shelf vs. crisper). Practice labeling leftovers with dates. Learn which foods freeze well and which don't (e.g., cooked grains freeze well; lettuce does not).
+You can do these steps alone or with a partner.
+
+1. Take five foods from a shopping list. Say what keeps each: cold, dryness, acid, or heat and a seal.
+2. Draw a time line for one meal: off the heat, on the table, into the cold.
+3. Mark the limit of 2 hours, or 1 hour above 90°F (32°C).
+4. Write labels with the cooking day and the last day. Leftovers keep 3 to 4 days, boiled eggs 1 week.
+5. Put the oldest in front.
+
+Cooked rice goes into the cold within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F (32°C)). Eat it within a day and heat it once, steaming all through. That is UK advice. The US rule for leftovers is 3 to 4 days. If it was out too long, throw it out, since heating again does not destroy the poison.
+
+If you are stuck, ask only two questions. How long was it warm? How many days was it cold?
 
 ## Common Misconceptions
-- Hot food must cool completely before refrigerating — this delays cooling through the danger zone; refrigerate within 2 hours, in shallow containers to speed cooling.
-- 'Best by' means the food is unsafe after that date — it indicates peak quality, not safety.
+- "Hot food must cool on the counter." It may go in hot, in shallow boxes.
+- "Best-by means unsafe after that day." In the US it is about quality. Only infant formula has a date fixed by federal rule. In some countries, such as the UK, use by is a safety date and is obeyed.
+- "Freezing kills germs." It only stops them.
+- "A jar without air is safe." The botulism germ grows without air.
+- "My nose can tell." Food can be unsafe and smell fine.
 
 ## Questions
 
 ```yaml
-- question: "You make a large pot of chili at 6pm and leave it on the counter to cool. At 9pm it has reached room temperature and you refrigerate it. Was this safe food handling?"
+- question: "Chili comes off the heat at 6 p.m. At 9 p.m. it is lukewarm and goes into the refrigerator. What is right?"
   type: multiple-choice
   options:
-    - "Yes — food should always cool to room temperature before refrigerating to avoid warming up neighboring items"
-    - "Yes — bacteria cannot grow in a covered pot"
-    - "No — the chili spent more than two hours in the temperature danger zone, allowing significant bacterial growth"
-    - "No — chili should always be discarded after cooking and never refrigerated"
-  answer: 2
-  explanation: "The temperature danger zone (4–60°C / 40–140°F) is where foodborne pathogens multiply rapidly — potentially doubling every 20 minutes. Food should not remain in this zone for more than two hours total. By leaving the chili on the counter for three hours, you kept it in the danger zone far past the safe limit. The correct approach is to divide leftovers into shallow containers immediately after cooking and refrigerate within two hours. The fear of warming neighboring items is real but manageable; the bacterial growth inside the food poses a far greater risk."
-
-- question: "What fundamentally distinguishes a 'use by' date from a 'best by' date on packaged food?"
-  type: multiple-choice
-  options:
-    - "Use by dates appear on perishable items; best by dates appear only on non-food products"
-    - "Use by is a safety deadline — consumption after this date poses genuine illness risk; best by is a quality claim that the product is at peak flavor or texture until that date"
-    - "Use by dates are set by government regulators; best by dates are set by the manufacturer"
-    - "They mean the same thing, with different terminology used by different manufacturers"
+    - "It was safe, because it was covered"
+    - "It was out too long and is thrown out"
+    - "It was safe, because it is cold now"
+    - "It is safe again after boiling"
   answer: 1
-  explanation: "A use-by date is a manufacturer's safety assessment: consuming deli meats, prepared salads, or fresh seafood after the use-by date poses genuine illness risk. A best-by (or best-before) date is a quality claim: canned goods, dry pasta, and most pantry staples may be past peak flavor or texture after that date, but are not necessarily unsafe. Conflating these two causes both wasteful discarding of perfectly safe food and, in the opposite direction, occasionally keeping genuinely risky products past their safety threshold."
+  explanation: "Three hours is over the limit of two. The cold only slows what has grown. Boiling does not destroy every poison that germs leave. A lid does not keep germs from growing."
 
-- question: "A jar of peanut butter labeled 'Best By March 2026,' stored unopened in a cool dry pantry, is unsafe to eat in April 2026."
+- question: "In the US, what does “Best if used by June 4” on a box of dry pasta tell you?"
+  type: multiple-choice
+  options:
+    - "It tastes best until about June 4"
+    - "It must be thrown out on June 5"
+    - "The government tested it until June 4"
+    - "It was packed on June 4"
+  answer: 0
+  explanation: "The maker sets this date for quality. Dry pasta in a closed box is not unsafe the next day. An opened or cooked food follows other rules."
+
+- question: "Garlic in oil, made at home, is safe on a shelf because the oil keeps the air out."
   type: true-false
   answer: false
-  explanation: "A 'best by' date is a quality guarantee, not a safety deadline. Peanut butter, like most dry pantry staples, is shelf-stable well beyond its best-by date as long as it has been stored properly. The date means it will be at its best flavor and texture until March 2026 — not that it is dangerous afterward. By contrast, 'use by' dates on deli meats or fresh seafood are safety deadlines where consuming the product past that date poses real illness risk."
+  explanation: "The botulism germ grows where there is no air, and garlic has little acid. Home-made garlic oil stays in the refrigerator and is thrown out after 4 days."
 
 - question: "Dividing hot leftovers into shallow containers before refrigerating is safer than placing a single large pot directly in the refrigerator."
   type: true-false
   answer: true
-  explanation: "Shallow containers maximize surface area, allowing the center of the food to drop through the temperature danger zone quickly. A large pot placed whole in the refrigerator can remain dangerously warm at its core for hours — the outer layers cool, but the interior stays in the danger zone where bacteria multiply. By dividing into shallow containers, you ensure rapid, even cooling throughout, minimizing total time spent in the danger zone."
+  explanation: "A thin layer cools fast right to its middle. In one big pot the middle stays warm for hours, even in the refrigerator, and germs grow there."
 
-- question: "Why does the common practice of letting hot food cool to room temperature before refrigerating it actually increase food safety risk rather than reduce it?"
+- question: "Why is it a bad idea to let hot food cool on the counter before it goes into the refrigerator?"
   type: short-answer
-  answer: "Letting food cool to room temperature before refrigerating extends the time it spends in the temperature danger zone (4–60°C), where bacteria multiply most rapidly. The goal should be to move food through this zone as quickly as possible — not slowly. Refrigerating hot food in shallow containers right away (within two hours) is safer because it minimizes time in the danger zone. The concern about warming the refrigerator is valid but manageable; bacterial growth in the food poses a far greater risk than a temporary rise in refrigerator temperature."
-  explanation: "This question directly tests the key misconception in the topic. Students who believe the 'cool first' rule are thinking about the refrigerator's performance rather than the food's safety. The reasoning must shift from 'what's bad for the fridge?' to 'what's bad for the food?' — and in the food, the danger is time spent in the temperature danger zone."
+  answer: "On the counter the food stays warm for a long time, and germs multiply. Hot food may go straight into the refrigerator in shallow boxes, where it cools fast."
+  explanation: "You may worry about the refrigerator. The FDA says hot food does not harm it. The food is what is in danger."
 ```
 
 ## Explainer
 
-From your kitchen safety training, you know that bacteria are a constant background presence in food environments, and that preventing illness means denying bacteria the conditions they need to multiply. The most important condition you can control is temperature. The **temperature danger zone** — 4°C to 60°C (40°F to 140°F) — is the range in which common foodborne pathogens like Salmonella, E. coli, and Listeria reproduce most rapidly, potentially doubling in population every 20 minutes under ideal conditions. Refrigeration drops food below 4°C, slowing bacterial growth dramatically without killing the bacteria. Freezing at −18°C or below halts reproduction entirely, though bacteria survive and resume activity once food thaws.
+Germs that spoil food or make you ill need warmth, water and time. Most dislike acid.
 
-The most practically useful number to remember is **two hours**: food should not remain in the temperature danger zone for more than two hours total. This means hot leftovers should be refrigerated promptly — not left on the counter to cool, as the common misconception suggests. The concern about putting hot food in the refrigerator (that it will warm up neighboring items) is real but manageable: divide leftovers into shallow containers to maximize surface area, which speeds cooling, and ensures the center of the food drops through the danger zone quickly. A large pot of soup placed whole in the refrigerator can stay warm in its center for hours, well into bacterial growth territory.
+So there are four ways to stop them. Cold works for peas. Taking the water away, by drying, salt or much sugar, works for raisins. Acid keeps pickles. Heat and then a tight seal keeps canned beans.
 
-The distinction between **use-by** and **best-by** dates is rooted in different things. A use-by date is a manufacturer's safety assessment: consuming the product after this date poses a genuine risk of illness. Deli meats, prepared salads, and fresh seafood carry use-by dates. A best-by (or best-before) date is a quality claim: the product will be at its best flavor, texture, or appearance until this date, but it is not necessarily unsafe afterward. Canned goods, dry pasta, and most pantry staples carry best-by dates. Conflating these two causes both wasteful discarding of perfectly safe food and, in the other direction, occasionally keeping genuinely risky products past their safety threshold.
+Food that spoils may be out of the cold for 2 hours at most. Above 90°F (32°C), the limit is 1 hour. A refrigerator is 40°F (4°C) or below, and a freezer 0°F (-18°C). Cold slows germs and freezing stops them, but neither kills them.
 
-**FIFO** — first in, first out — is a rotation system borrowed from commercial food service that works equally well at home. When you buy a new carton of eggs or a fresh bunch of herbs, place them behind the older items in the refrigerator so that the older items are used first. This simple discipline dramatically reduces the amount of food that quietly expires at the back of a shelf. Combined with labeling leftovers with the date stored (any reusable container + a piece of tape + a marker), FIFO creates a refrigerator environment where you always know what needs to be used soonest — turning waste reduction from a matter of memory into a matter of system.
+**One example.** A pot of bean stew comes off the heat at 6:00. A grown-up divides it into flat boxes by 6:30, and they go into the refrigerator. The label says: bean stew, Monday, last day Friday. On Wednesday two boxes go into the freezer. On Thursday the rest is heated to 165°F (74°C). The full pot would have failed, because its middle stays warm for hours.
+
+Botulism is a strong poison. A germ makes it without air, in food with little acid. You cannot be sure by smell or look. If a can or jar bulges, leaks or looks damaged, do not open it and do not taste it. Tell a grown-up, who throws it out unopened. If one spurts when it is opened, keep your hands off and tell a grown-up. If somebody ate from it, call a doctor or Poison Help, 1-800-222-1222, even if nobody feels ill.
+
+Home canning means sealing food in jars yourself. For vegetables, beans, meat and soup it needs a pressure canner and a tested recipe. That is a job for a trained grown-up. A pot of boiling water or an electric multi-cooker will not do. Home-made garlic or herb oil stays in the refrigerator. After day 4 it is thrown away.
+
+After eating, watch for double or blurry vision, drooping eyelids, slurred speech, or trouble swallowing or breathing. This is an emergency: call 911 and do not wait.
+
+In the US, printed dates are about quality, except on infant formula. Other countries have other rules, so read what use by means where you live. Put the oldest food in front.
+
+Cooking is for doing with a grown-up in the kitchen. The grown-up handles the heat, the blade and the raw meat. On your own, you plan, read and judge on paper.
 

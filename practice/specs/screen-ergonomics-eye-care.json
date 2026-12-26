@@ -1,0 +1,798 @@
+{
+ "topic": "screen-ergonomics-eye-care",
+ "learner": "self",
+ "understand": {
+  "word": "ergonomics: fitting the place to the body, not the body to the place",
+  "dry": "at a screen we blink less, so eyes get dry and tired; blink, look away",
+  "twenty": "20-20-20: every 20 minutes look at something about 20 feet (6 meters) away for 20 seconds; it eases tired eyes; it is a habit, not a cure, and the evidence is thin",
+  "harm": "eye doctors say that the light of screens has not been shown to damage eyes; tired eyes mostly recover",
+  "place": "screen straight in front, about an arm’s length away (20 inches or more), its top edge at or a little below your eyes; window to the side",
+  "body": "feet on the floor or on a box, back leaning, shoulders loose, elbows near the body",
+  "move": "no posture is good for hours: change it, stand up",
+  "text": "enlarge the text instead of bending forward",
+  "doctor": "sudden loss of sight, double vision, flashes or strong eye pain: tell an adult and get medical help at once; headaches or blurred sight that keep coming back: an eye doctor checks"
+ },
+ "can": {
+  "fix": {
+   "claim": "recognize",
+   "does": "finds the change that fits a complaint"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tells advice from false promises"
+  },
+  "set": {
+   "claim": "produce",
+   "does": "sets up a place with things at hand"
+  },
+  "odd": {
+   "claim": "transfer",
+   "does": "adapts the rules to a laptop, a phone or a bus seat"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor of the right answer",
+   "suggests": "the two may still be one thing for you",
+   "next": "say in one sentence what the one does and the other does not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not know the word yet",
+   "next": "read the meaning on the page once more, then find the word in the clue that decides"
+  },
+  "believes-the-promise": {
+   "looks": "believes a promise that goes too far",
+   "suggests": "products and headlines promise a lot",
+   "next": "ask: does it say cures, prevents, always?"
+  },
+  "doubts-good-advice": {
+   "looks": "doubts plain advice that eye doctors or work-safety people give",
+   "suggests": "it sounds too simple",
+   "next": "try it for a day and see"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-change-fits",
+   "can": "fix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fix",
+    "pairs": [
+     {
+      "q": "The window behind you is mirrored in the screen.",
+      "a": "turn the screen away from the light",
+      "near": [
+       "make the screen less bright",
+       "put the screen lower"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "A lamp makes a bright spot on the glass.",
+      "a": "turn the screen away from the light",
+      "near": [
+       "make the screen less bright",
+       "put the screen lower"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "In the afternoon the sun shines right onto the screen.",
+      "a": "turn the screen away from the light",
+      "near": [
+       "make the screen less bright",
+       "put the screen lower"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "You bend forward with your nose near the page to read tiny words.",
+      "a": "make the text larger",
+      "near": [
+       "put the screen higher",
+       "make the screen less bright"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "Everything is sharp, but so small that you squint.",
+      "a": "make the text larger",
+      "near": [
+       "put the screen higher",
+       "make the screen less bright"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "From an arm’s length you cannot read the lines; close up you can.",
+      "a": "make the text larger",
+      "near": [
+       "put the screen higher",
+       "make the screen less bright"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "You lift your chin all day to see the top of the screen.",
+      "a": "put the screen lower",
+      "near": [
+       "put the screen higher",
+       "make the text larger"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "The screen stands on a high shelf, and your neck is stiff.",
+      "a": "put the screen lower",
+      "near": [
+       "put the screen higher",
+       "make the text larger"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "Three thick books under the screen put it above your head.",
+      "a": "put the screen lower",
+      "near": [
+       "put the screen higher",
+       "make the text larger"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "Your chin is on your chest, since the laptop is flat on the table.",
+      "a": "put the screen higher",
+      "near": [
+       "put the screen lower",
+       "put a box under your feet"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "As if into a bowl of soup, you look down at the screen.",
+      "a": "put the screen higher",
+      "near": [
+       "put the screen lower",
+       "put a box under your feet"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "The tablet lies flat, and you hang over it for an hour.",
+      "a": "put the screen higher",
+      "near": [
+       "put the screen lower",
+       "put a box under your feet"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "Your eyes burn and feel dry after a long game.",
+      "a": "blink and look far away",
+      "near": [
+       "stand up and move about",
+       "make the text larger"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "You have looked at one spot for forty minutes, and everything is a little blurred.",
+      "a": "blink and look far away",
+      "near": [
+       "stand up and move about",
+       "make the text larger"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "Text, light and distance are fine; only your eyes feel tired.",
+      "a": "blink and look far away",
+      "near": [
+       "stand up and move about",
+       "make the text larger"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "The room is dark, and the screen shines like a lamp.",
+      "a": "make the screen less bright",
+      "near": [
+       "turn the screen away from the light",
+       "blink and look far away"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "In the evening the white page dazzles you.",
+      "a": "make the screen less bright",
+      "near": [
+       "turn the screen away from the light",
+       "blink and look far away"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "At night the phone lights up the whole wall.",
+      "a": "make the screen less bright",
+      "near": [
+       "turn the screen away from the light",
+       "blink and look far away"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "Your feet dangle, and the edge of the seat presses.",
+      "a": "put a box under your feet",
+      "near": [
+       "put the screen lower",
+       "stand up and move about"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "The chair is right for the table, but too high for your legs.",
+      "a": "put a box under your feet",
+      "near": [
+       "put the screen lower",
+       "stand up and move about"
+      ],
+      "w": "w20"
+     },
+     {
+      "q": "To reach the floor with your toes, you sit on the front edge.",
+      "a": "put a box under your feet",
+      "near": [
+       "put the screen lower",
+       "stand up and move about"
+      ],
+      "w": "w21"
+     },
+     {
+      "q": "Chair, table and screen are perfect, and after two hours your back is stiff.",
+      "a": "stand up and move about",
+      "near": [
+       "blink and look far away",
+       "put a box under your feet"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "You have not left the chair since lunch.",
+      "a": "stand up and move about",
+      "near": [
+       "blink and look far away",
+       "put a box under your feet"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "Nothing is wrong with the place, but you feel like a board.",
+      "a": "stand up and move about",
+      "near": [
+       "blink and look far away",
+       "put a box under your feet"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "You see your own bright T-shirt in the dark parts of the picture.",
+      "a": "turn the screen away from the light",
+      "near": [
+       "make the screen less bright",
+       "put the screen lower"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "You hold the phone right in front of your eyes to read the map’s street names.",
+      "a": "make the text larger",
+      "near": [
+       "put the screen higher",
+       "make the screen less bright"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "The TV hangs near the ceiling, and you play with your head bent back.",
+      "a": "put the screen lower",
+      "near": [
+       "put the screen higher",
+       "make the text larger"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "The phone lies on your knees, and your head hangs down.",
+      "a": "put the screen higher",
+      "near": [
+       "put the screen lower",
+       "put a box under your feet"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "You notice that you have stared at the game almost without closing your eyes.",
+      "a": "blink and look far away",
+      "near": [
+       "stand up and move about",
+       "make the text larger"
+      ],
+      "w": "w29"
+     },
+     {
+      "q": "You have sat so long that your legs have gone to sleep.",
+      "a": "stand up and move about",
+      "near": [
+       "blink and look far away",
+       "put a box under your feet"
+      ],
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "advice-or-promise",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "prom",
+    "groups": {
+     "y": "good advice",
+     "n": "goes too far"
+    },
+    "items": [
+     {
+      "t": "Look into the distance now and then; that can ease tired eyes.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Blink on purpose when your eyes feel dry.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Place the screen so that the window is at the side.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The top edge of the screen belongs at or a little below the height of your eyes.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "About an arm’s length is a good distance to a computer screen.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Enlarge the text rather than bending forward.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Match the brightness to the light in the room.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "If your eyes keep getting tired, an eye doctor can check them.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Some people read better with dark letters on white, others the other way round.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "On a laptop, a box under it and a separate keyboard can help the neck.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "You suddenly see double: tell an adult and get medical help at once.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A reminder can help you to take breaks.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Pain in the wrist that lasts for days is a reason to see a doctor.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "20-20-20 prevents every eye disease.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Whoever takes breaks will never need glasses.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The light of a screen burns holes into your eyes.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Blue-light glasses cure headaches from the computer.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Dark mode is healthier for everybody.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Sitting near the screen makes you blind.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "With the right chair you can sit for eight hours without a break.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Sit like a statue: back straight, never lean.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Exactly 25 inches; one inch more and it harms you.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "These drops let you look at the screen all night.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Pain shows that your eyes are getting stronger.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Eye exercises make every pair of glasses needless.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Without a yellow film on the screen you will lose your sight.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Time outdoors each day is good for young eyes.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Change how you sit from time to time.",
+      "g": "y",
+      "e": {
+       "n": "doubts-good-advice"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A phone case with a green stripe rests your eyes while you read.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "One look out of the window makes up for a whole night at the screen.",
+      "g": "n",
+      "e": {
+       "y": "believes-the-promise"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "set-up-with-what-is-there",
+   "can": "set",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a kitchen table and a laptop",
+      "x": "the chair is too low"
+     },
+     {
+      "place": "a desk with a screen by the window",
+      "x": "the sun comes from behind"
+     },
+     {
+      "place": "a small table with a tablet",
+      "x": "there is no stand"
+     },
+     {
+      "place": "a shared desk, set up for somebody taller",
+      "x": "you may not screw anything"
+     }
+    ]
+   },
+   "materials": "things from the room: books, a box, a cushion, a towel; paper and a pencil",
+   "setup": "the place: {place} | the trouble: {x} | draw it on paper, or use the real things; the device stands safe, nothing wobbles, no cord across the way",
+   "ask": "go from the floor up: feet, seat, back, elbows, screen, light | for each: does it fit? if not, which thing in the room mends it? | an arm’s length to the screen, its top edge near the height of your eyes | sit ten minutes, then say what you would change | draw the place with three arrows: what did each thing mend? | what must be put back for the next one?",
+   "watch": [
+    {
+     "see": "begins with the screen",
+     "means": "then the chair changes everything again",
+     "next": "begin with the feet"
+    },
+    {
+     "see": "sits stiff to do it right",
+     "means": "pictures of right posture look stiff",
+     "next": "lean back; then move"
+    },
+    {
+     "see": "stacks books that slide",
+     "means": "a falling device helps nobody",
+     "next": "one wide box is better than five books"
+    },
+    {
+     "see": "something hurts already",
+     "means": "then it is no exercise",
+     "next": "stop; pain that stays: tell somebody and see a doctor"
+    }
+   ],
+   "safety": "no device near water or on a radiator; no cushion or towel under a running laptop: it gets hot; an adult moves heavy screens and furniture"
+  },
+  {
+   "id": "when-the-rule-does-not-fit",
+   "can": "odd",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "on a bus with a phone",
+      "v": "hold it higher, elbows on the bag, listen instead of reading, look out of the window"
+     },
+     {
+      "where": "in bed with a cold, a film on the tablet",
+      "v": "tablet on a tray, head supported, a pause at each half hour"
+     },
+     {
+      "where": "a person in a wheelchair at a fixed school desk",
+      "v": "ask the person what fits; change the table, not the person"
+     },
+     {
+      "where": "a person who sees little and must be close to the screen",
+      "v": "close is right here; large text, a screen on an arm, breaks for the neck"
+     },
+     {
+      "where": "a drawing tablet that lies flat",
+      "v": "tilt it with a folder; change between drawing and standing"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the usual rule: arm’s length, top edge near the eyes, feet on the floor | the case: {where}",
+   "ask": "which part of the rule cannot be kept here? | what is each part good for: neck, eyes, back? | find another way to the same good | one view: {v} | write the rule anew in one sentence that is true for all these cases | test it on a case of your own",
+   "watch": [
+    {
+     "see": "forces the rule onto the case",
+     "means": "may know the rule but not its reason",
+     "next": "ask: what does it protect?"
+    },
+    {
+     "see": "gives up: “Then nothing can be done”",
+     "means": "half a gain is a gain",
+     "next": "ask: what is the smallest change?"
+    },
+    {
+     "see": "decides over the head of the person",
+     "means": "the person knows best what fits",
+     "next": "write the question that you would ask first"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sleep and screens at night": "digital-wellness-and-screen-time-awareness",
+  "taking part with other tools": "digital-accessibility-basics",
+  "more items": "24 and 26; more would repeat the same thought"
+ },
+ "sources": [
+  "https://www.osha.gov/etools/computer-workstations/components/monitors",
+  "https://aao.org/newsroom/news-releases/detail/protect-your-eyes-from-too-much-screen-time (summary only)",
+  "https://aao.org/eye-health/tips-prevention/are-computer-glasses-worth-it (summary only)",
+  "https://pubmed.ncbi.nlm.nih.gov/35963776/ (summary only: 29 people, reminders for 20-20-20, better for the two weeks)",
+  "warning signs (sudden loss of sight, double vision, flashes, strong pain): from memory, cautious choice"
+ ],
+ "lines": {
+  "fix": "what would you change first?",
+  "fix.why": "find the cause in the clue; the change must take away that cause",
+  "fix.w1": "the reflection comes from the window",
+  "fix.w2": "the spot comes from the lamp",
+  "fix.w3": "light should come from the side",
+  "fix.w4": "with large text you can lean back",
+  "fix.w5": "on many computers Ctrl and + does it",
+  "fix.w6": "the distance stays, the letters grow",
+  "fix.w7": "its top edge belongs at or a little below your eyes",
+  "fix.w8": "looking up is hard on the neck",
+  "fix.w9": "take books away",
+  "fix.w10": "books under it, and a keyboard of its own if you have one",
+  "fix.w11": "its top edge belongs near the height of your eyes",
+  "fix.w12": "a stand or some books help",
+  "fix.w13": "at a screen we blink less",
+  "fix.w14": "the eyes were set to near all the time",
+  "fix.w15": "the eyes need a short rest",
+  "fix.w16": "it should fit the light around it",
+  "fix.w17": "or turn on a lamp in the room",
+  "fix.w18": "it is far brighter than the room",
+  "fix.w19": "feet need something to stand on",
+  "fix.w20": "a box or thick books bring the floor up",
+  "fix.w21": "with a box you can lean back",
+  "fix.w22": "no posture is good for hours",
+  "fix.w23": "fetch water, stretch, walk",
+  "fix.w24": "the body wants change",
+  "prom": "good advice, or a promise that goes too far?",
+  "prom.y": "plain advice that eases, from people who know eyes or workplaces",
+  "prom.n": "it promises a cure, frightens without evidence, or makes one rule for all",
+  "prom.w1": "resting the eyes eases them",
+  "prom.w2": "at a screen we blink less",
+  "prom.w3": "then nothing is mirrored",
+  "prom.w4": "that is what work-safety people advise",
+  "prom.w5": "advice says 20 inches or more",
+  "prom.w6": "the neck stays straight",
+  "prom.w7": "a screen should not shine like a lamp",
+  "prom.w8": "perhaps you need glasses",
+  "prom.w9": "people and rooms differ",
+  "prom.w10": "screen and hands then each have their height",
+  "prom.w11": "a sudden change of sight is not from tired eyes alone",
+  "prom.w12": "a small study saw less trouble as long as it reminded people",
+  "prom.w13": "pain that stays is nothing to get used to",
+  "prom.w14": "it eases tired eyes; that is all",
+  "prom.w15": "many things decide that",
+  "prom.w16": "eye doctors know of no such evidence",
+  "prom.w17": "studies do not support it",
+  "prom.w18": "people and rooms differ",
+  "prom.w19": "it can tire you, not blind you",
+  "prom.w20": "the body needs change",
+  "prom.w21": "leaning is fine, stillness is the trouble",
+  "prom.w22": "advice gives a range, about an arm’s length",
+  "prom.w23": "nothing replaces sleep",
+  "prom.w24": "pain is a sign to stop",
+  "prom.w25": "no exercise does that for everybody",
+  "prom.w26": "there is no evidence that the light endangers sight",
+  "fix.w25": "Light falls on you from the front and comes back from the screen.",
+  "fix.w26": "Larger names can be read from farther away.",
+  "fix.w27": "A bent neck tires; the screen should not be above your eyes.",
+  "fix.w28": "Bring the phone up, and the neck can straighten.",
+  "fix.w29": "Blinking wets the eyes again.",
+  "fix.w30": "Moving gets them going again.",
+  "prom.w27": "Studies find that it helps against nearsightedness.",
+  "prom.w28": "No posture is comfortable for hours.",
+  "prom.w29": "A color on the back changes nothing in front.",
+  "prom.w30": "It rests the eyes, but it does not replace sleep."
+ }
+}

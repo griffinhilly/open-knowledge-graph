@@ -17,62 +17,81 @@ status: validated
 # Fungal Biology Overview
 
 ## Core Idea
-Fungi are eukaryotic organisms with cell walls made of chitin — not peptidoglycan (bacteria) or cellulose (plants). They exist in two primary morphologies: yeasts (unicellular, reproduce by budding) and molds (multicellular, grow as branching filaments called hyphae that form a mycelium). Some pathogenic fungi are dimorphic, switching between yeast and mold forms depending on temperature. Fungi reproduce through spores — either sexually (producing genetically diverse offspring) or asexually (producing clones). As heterotrophs, they secrete enzymes externally to digest organic material and absorb the nutrients, making them essential decomposers in ecosystems and critical agents in food production, medicine (penicillin), and disease.
+Fungi are neither plants nor animals, and molds, mushrooms and yeasts belong to them. They cannot make food with light. So they give off juices that break food down and soak up what is set free. Most of a fungus is a net of fine threads that you do not see. A mushroom is only the part that makes spores. Yeasts are fungi of one single cell. Fungi break down dead wood and leaves, and most plants live with fungi at their roots.
 
 ## How It's Best Learned
-Compare fungal cells to bacterial and plant cells side by side to establish what makes fungi unique (eukaryotic but not plants, heterotrophic but not animals). Use microscopy images of yeast budding and hyphal branching to make morphology concrete. Introduce the yeast-mold duality early with real examples: Saccharomyces (baker's yeast) vs. Aspergillus (common mold). Connect spore types to reproduction strategies using life cycle diagrams. Tie in everyday examples — bread mold, mushrooms, athlete's foot — to build relevance before introducing clinical mycology.
+1. Draw a mushroom, and under it a net of threads ten times as wide.
+2. Mark three places: here juices go out, here food comes in, here spores leave.
+3. Make a table with columns for plant, animal and fungus. Add rows for where food comes from, what the cell wall is made of and how it spreads.
+4. Put into it moss, coral, yeast and truffle.
+5. Look for fungi in your kitchen by reading labels: yeast, blue cheese and soy sauce.
+6. Look at wild mushrooms only with your eyes. Grow no mold and taste no wild mushroom.
+
+If you get stuck, first ask whether it makes its own food, swallows it or soaks it up. You can do this alone or with a partner.
 
 ## Common Misconceptions
-- Classifying fungi as plants — fungi lack chlorophyll and cannot photosynthesize; they are a separate kingdom.
-- Thinking all fungi are multicellular — yeasts are single-celled fungi.
-- Assuming all molds are harmful — many are essential decomposers and some produce antibiotics.
-- Confusing fungal spores with bacterial endospores — fungal spores are reproductive structures, while bacterial endospores are survival structures.
+- “Fungi are plants.” They make no food with light and are nearer to animals.
+- “The mushroom is the whole.” Most of it is threads.
+- “Yeast is a bacterium.” It has a nucleus and is a fungus.
+- “Fungi only harm.” Without them, dead wood would pile up.
+- “There is a rule to spot poisonous mushrooms.” There is none. Silver spoons, snails, color and cooking all fail.
+- “A spore is a small seed.” It is one cell, without a young plant and food.
 
 ## Questions
 
 ```yaml
-- question: "A patient has a serious fungal infection. The physician prescribes an antibiotic that works by inhibiting peptidoglycan synthesis. What will happen?"
+- question: "How does a mold on bread get its food?"
   type: multiple-choice
-  options:
-    - "The infection will clear because all microorganisms have cell walls"
-    - "The treatment will fail because fungi use chitin, not peptidoglycan, in their cell walls"
-    - "The treatment will partially work because fungi share some bacterial cell wall components"
-    - "The treatment will work but only against yeast forms, not mold forms"
+  options: ["It makes it with light", "It soaks it up", "It bites off crumbs", "It takes it from the air"]
   answer: 1
-  explanation: "Fungi build their cell walls from chitin, not peptidoglycan — the polymer that bacterial cell wall antibiotics (like penicillin and vancomycin) specifically target. An antibiotic that disrupts peptidoglycan synthesis has no target in a fungal cell. This is precisely why antifungal drugs must exploit other vulnerabilities unique to fungi, such as ergosterol in the fungal membrane. Mixing up the cell wall chemistry leads directly to treatment failure."
+  explanation: "Its threads give off juices that take the bread apart outside the mold. Then the small parts pass in. It needs no light and has no mouth."
 
-- question: "Which of the following correctly describes how fungi differ from both bacteria AND plants?"
+- question: "Which of these is closest kin to a mushroom?"
   type: multiple-choice
-  options:
-    - "Fungi are unicellular and reproduce by binary fission, unlike both bacteria and plants"
-    - "Fungi are eukaryotes that cannot photosynthesize and use absorptive nutrition instead of ingestion"
-    - "Fungi have no cell wall, which is what distinguishes them from the walled cells of bacteria and plants"
-    - "Fungi reproduce exclusively sexually, which sets them apart from the asexual reproduction of bacteria and plants"
-  answer: 1
-  explanation: "Fungi are eukaryotic (unlike bacteria, which are prokaryotic) but cannot photosynthesize (unlike plants). They are heterotrophs that digest food externally and absorb the products — a strategy called absorptive nutrition. Option A is wrong (fungi can be multicellular and don't divide by binary fission). Option C is wrong (fungi have cell walls — made of chitin). Option D is wrong (fungi reproduce both sexually and asexually)."
+  options: ["A moss", "A fern", "A bacterium", "A beetle"]
+  answer: 3
+  explanation: "Genes, chitin and the way they store sugar all show that fungi are nearer to animals than to plants. Moss and fern are plants, and a bacterium has no nucleus."
 
-- question: "Fungal spores and bacterial endospores serve fundamentally different biological functions."
+- question: "If you pick a mushroom, the fungus is usually still alive in the ground."
   type: true-false
   answer: true
-  explanation: "True. Fungal spores are primarily reproductive structures — they disperse the organism and generate new individuals, either as clones (asexual spores) or genetically diverse offspring (sexual spores). Bacterial endospores are survival structures — they are dormant, stress-resistant forms that allow certain bacteria to survive extreme conditions, not to reproduce. Confusing them leads to incorrect predictions about life cycles and antimicrobial strategies."
+  explanation: "The mushroom is the part that makes spores, and the net of threads stays. All the same, look only, since some deadly kinds look like good ones."
 
-- question: "All fungi are multicellular organisms that grow as branching filaments."
+- question: "All fungi are made of many cells."
   type: true-false
   answer: false
-  explanation: "False. Yeasts are unicellular fungi that reproduce primarily by budding rather than growing as filaments. Saccharomyces cerevisiae (baker's yeast) is the canonical example. The distinction between yeast and mold represents two fundamentally different body plans within the fungal kingdom. Some fungi are even dimorphic — capable of switching between yeast (unicellular) and mold (multicellular filamentous) forms depending on temperature."
+  explanation: "Yeasts are single cells, and one buds from another. Most other fungi are threads of many cells."
 
-- question: "Why is the chitin cell wall clinically significant when treating fungal infections?"
+- question: "A wood has no fungi for a hundred years. Name two things that change."
   type: short-answer
-  answer: "Because chitin is chemically distinct from both the peptidoglycan in bacterial cell walls and the cholesterol in human cell membranes, it means standard antibacterial drugs are completely ineffective against fungi. Antifungal drugs must target structures unique to fungi — primarily ergosterol, the sterol in fungal membranes that differs from human cholesterol. The chitin wall also creates structural barriers and contributes to virulence. Understanding the molecular difference is what makes rational antifungal drug design possible."
-  explanation: "The clinical significance of chitin goes beyond just explaining why antibiotics fail — it also explains why developing antifungals is harder than developing antibacterials. Human cells and fungal cells are both eukaryotic and share many molecular targets. Finding a target unique to fungi (like ergosterol vs. cholesterol) is the central challenge, and it flows directly from understanding the cell wall chemistry."
+  answer: "Dead wood and leaves pile up, and minerals stay locked in them. Most trees grow worse, since fungi at their roots no longer bring them water and minerals."
+  explanation: "Bacteria and insects would do part of the work, but hard wood is taken apart mostly by fungi."
 ```
 
 ## Explainer
 
-From cell theory, you know that all living organisms are composed of cells and that cells come in two fundamental architectures: prokaryotic and eukaryotic. Fungi are firmly eukaryotic — they have membrane-bound nuclei, mitochondria, endoplasmic reticulum, and all the other organelles you associate with complex cells. Yet they are neither plants nor animals, and understanding what sets them apart from both is the foundation of mycology. The single most defining feature is the **chitin cell wall**. Plants build their walls from cellulose, bacteria from peptidoglycan, but fungi use chitin — the same tough polysaccharide found in insect exoskeletons. This difference has practical consequences: antibiotics that target peptidoglycan are useless against fungi, and herbicides that disrupt cellulose synthesis do nothing either. Antifungal drugs must exploit other vulnerabilities, like the ergosterol in fungal membranes (targeted by amphotericin B and azoles) that differs from the cholesterol in human membranes.
+In a wood in Oregon lives one of the largest living things on Earth, and hardly anybody notices it. It is a honey mushroom whose threads fill more than 2,000 acres of soil. Its mushrooms are small, and most of it is the net below.
 
-Fungi come in two basic body plans. **Yeasts** are unicellular fungi that reproduce primarily by **budding** — a daughter cell grows as an outgrowth from the parent, pinches off, and becomes independent. *Saccharomyces cerevisiae* (baker's yeast) is the classic example and one of the most important model organisms in biology. **Molds**, by contrast, are multicellular: they grow as long, branching filaments called **hyphae**, which collectively form a tangled network called a **mycelium**. The mycelium is the true "body" of a mold — what you see growing on bread or fruit is the mycelium's surface, while the bulk of the organism extends through the substrate it is digesting. Some medically important fungi are **dimorphic**, meaning they can switch between yeast and mold forms depending on environmental conditions, particularly temperature. *Histoplasma capsulatum*, for instance, grows as a mold in soil at 25°C but converts to yeast form at 37°C inside the human body — a transformation that is critical to its ability to cause disease.
+A fungus, plural fungi, is neither a plant nor an animal. It has no green and no mouth. Its threads are called hyphae, and the whole net of them is the mycelium. A spore is a single cell that travels and starts a new fungus.
 
-Fungi reproduce through **spores**, which are specialized cells adapted for dispersal and survival. Sexual spores (produced by meiosis after fusion of compatible mating types) generate genetic diversity, while asexual spores (produced by mitosis) allow rapid clonal propagation. The type of spore and how it is produced forms the traditional basis for fungal classification: **Zygomycetes** produce zygospores, **Ascomycetes** produce ascospores in sac-like asci (this group includes yeasts, morels, and *Penicillium*), and **Basidiomycetes** produce basidiospores on club-shaped basidia (mushrooms, puffballs, rusts). Spores are remarkably hardy and can survive desiccation, UV exposure, and temperature extremes, which is why mold contamination is so persistent in buildings and why fungal infections can be acquired by inhaling spores from disturbed soil.
+Worked example: a fallen trunk.
 
-Ecologically, fungi are the planet's premier **decomposers**. As **heterotrophs**, they cannot make their own food — they must obtain carbon and energy from organic matter. But unlike animals, which ingest food and digest it internally, fungi practice **absorptive nutrition**: they secrete powerful digestive enzymes (cellulases, proteases, lignin peroxidases) into their surroundings, break down complex organic polymers externally, and then absorb the small molecules through their cell membranes. This strategy makes fungi indispensable for nutrient cycling — they are among the few organisms that can decompose lignin, the tough structural polymer in wood. Beyond decomposition, fungi form **mycorrhizal associations** with the roots of approximately 90% of plant species, dramatically extending the plant's ability to absorb water and minerals in exchange for photosynthetic sugars. Fungi are also the source of penicillin (from *Penicillium*), cyclosporine (the immunosuppressant from *Tolypocladium*), and the fermentation processes behind bread, beer, wine, and cheese — making them among the most practically important organisms in human civilization.
+1. A spore, one cell, lands in a crack.
+2. It grows into a thread.
+3. The thread gives off juices that take wood apart.
+4. Small parts pass in through its wall.
+5. It branches, year after year.
+6. When it is damp, a shelf grows out and lets spores go.
+7. After some decades, most of the trunk has gone into the air as carbon dioxide, and the rest is soil.
+
+A living thing that breaks down dead matter like this is a decomposer.
+
+Some fungi are single cells. A yeast buds, and in dough it gives off carbon dioxide. A mold is a fungus that grows as a fuzz of threads.
+
+Fungal cell walls are made of chitin, as in insect shells. Fungi are nearer to animals than to plants.
+
+About nine in ten kinds of plants live with fungi at their roots. The plant gives sugar and gets minerals. This pair of fungus and root is called mycorrhiza.
+
+Some fungi make plants, animals or people ill, and some are deadly to eat. No rule tells you which wild mushroom is safe, so look and leave it. If somebody has eaten one, call Poison Help, 1-800-222-1222, at once. Do this also when nothing hurts. Do not make them throw up. Call 911 if they collapse, have a seizure, have trouble breathing or cannot be woken.
+
+Fungi also help us with bread, cheese and penicillin.

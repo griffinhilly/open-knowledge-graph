@@ -1,0 +1,199 @@
+{
+ "title": "Digital accessibility tools",
+ "intro": "You are learning how people use one page in different ways, and what its maker must put in for that.",
+ "errors": {
+  "mixes-the-repairs": {
+   "means": "You may be mixing up which repair helps.",
+   "next": "Ask what the person misses: a picture, a sound or the way through."
+  },
+  "thinks-the-tool-sees": {
+   "means": "You may think that a screen reader looks at the picture.",
+   "next": "Ask what is written in the page about it."
+  },
+  "one-tool-for-all": {
+   "means": "You may be taking one tool as the answer for everybody.",
+   "next": "Ask which way in this person uses."
+  },
+  "automatic-is-enough": {
+   "means": "You may be trusting something made automatically because most of it is right.",
+   "next": "Look for the word that turns the meaning round."
+  },
+  "pity-instead-of-asking": {
+   "means": "You may be deciding for the person, although you mean well.",
+   "next": "Ask what the person says."
+  },
+  "only-for-few": {
+   "means": "You may think this concerns hardly anybody.",
+   "next": "Think of a broken arm, bright sun or a loud train."
+  }
+ },
+ "tasks": {
+  "which-repair-does-it-need": {
+   "title": "Which repair does it need?",
+   "about": "This checks that you can tell which repair a page needs."
+  },
+  "how-the-tool-works": {
+   "title": "How does the tool work?",
+   "about": "This checks that you can say what a tool gets from a page."
+  },
+  "mend-these-captions": {
+   "title": "Mend these captions",
+   "materials": "paper, a pencil",
+   "setup": "The scene:\n{s}\nThe automatic captions:\n{w}",
+   "say": "Read only the captions. What would somebody who cannot hear think? Mark what is wrong or missing. Write new, short lines. Say who speaks, and put sounds in brackets, such as [door slams]. Compare with:\n{x}\nWhich sounds did you leave out, and why? Then describe the first moment as a photo, in 25 words at most. Let a partner tell the story from your captions.",
+   "watch": [
+    {
+     "see": "If you write down every noise:",
+     "means": "Then nobody can read that fast.",
+     "next": "Keep the sounds that change the story."
+    },
+    {
+     "see": "If you mend only the words:",
+     "means": "A sound can be the turning point of a scene.",
+     "next": "Ask what a hearing person knows that the reader does not."
+    },
+    {
+     "see": "If your caption tells what comes later:",
+     "means": "A caption says what one hears, not what it means.",
+     "next": "Write only the sound."
+    },
+    {
+     "see": "If you try it by phone with a real video:",
+     "means": "That is fine when the video is your own.",
+     "next": "Read its automatic captions through first."
+    }
+   ],
+   "values": {
+    "a woman in the kitchen; behind her a kettle begins to whistle. she says: “I can’t come now.” from the hall a boy calls: “Then I’ll go alone!” a door slams": "A woman is in the kitchen. Behind her, a kettle begins to whistle. She says, “I can’t come now.” A boy calls from the hall, “Then I’ll go alone!” A door slams.",
+    "“I can come now then I’ll go alone”": "“I can come now then I’ll go alone”",
+    "can’t; two speakers; the kettle; the door": "“can’t,” two speakers, the kettle and the door",
+    "a teacher at a table with a glass. she says quietly: “Don’t mix the two.” it fizzes. she laughs: “Too late.”": "A teacher sits at a table with a glass. She says quietly, “Don’t mix the two.” Something fizzes. She laughs, “Too late.”",
+    "“Mix the two Two late”": "“Mix the two Two late”",
+    "the not; too, not two; it fizzes; quietly; she laughs": "the word “Don’t,” “Too” instead of “Two,” the fizzing, the quiet voice and the laugh",
+    "a sports field, noise of a crowd. a reporter: “Fifteen seconds to go!” a whistle. silence. then cheering": "A crowd is noisy at a sports field. A reporter says, “Fifteen seconds to go!” A whistle blows. Silence, then cheering.",
+    "“Fifty seconds to go”": "“Fifty seconds to go”",
+    "the number; the whistle; the silence; the cheering": "the right number, the whistle, the silence and the cheering",
+    "two brothers in the dark. one whispers: “Did you hear that?” steps come nearer. the other: “It’s only the cat.” a deep growl": "Two brothers are in the dark. One whispers, “Did you hear that?” Steps come nearer. The other says, “It’s only the cat.” Something growls deeply.",
+    "“Did you hear that It’s only the cat”": "“Did you hear that It’s only the cat”",
+    "who speaks; whispering; the steps; the growl": "who speaks, the whispering, the steps and the growl"
+   }
+  },
+  "ask-do-not-guess": {
+   "title": "Ask, do not guess",
+   "materials": "paper, a pencil",
+   "setup": "A made-up plan:\n{p}",
+   "say": "Write your first idea for each person. Turn each idea into a question to them: what do you need and use, and what went wrong elsewhere? Mark what you only assumed. Some points to compare:\n{q}\nWhich change helps others too? Who would test it, and what if they say it fails? Write one question that does not pity.",
+   "safety": "Use made-up people. Do not write about a real person’s disability unless they say yes.",
+   "watch": [
+    {
+     "see": "If you decide everything for these people:",
+     "means": "You mean well, and you may be quite wrong.",
+     "next": "Mark what the person knows better than you."
+    },
+    {
+     "see": "If you write the question “What is wrong with you?”:",
+     "means": "It hurts, and it does not help the plan.",
+     "next": "Ask what the person needs so that it goes well."
+    },
+    {
+     "see": "If you find that captions help half the room:",
+     "means": "Many repairs help more people than expected.",
+     "next": "Say who else gains, and how."
+    },
+    {
+     "see": "If you know somebody and write from that:",
+     "means": "That helps, but no two people are alike.",
+     "next": "Ask this person as well."
+    }
+   ],
+   "values": {
+    "a quiz evening at school; Jonas is deaf and signs and reads; Ella uses a wheelchair and is the best at history": "A quiz evening at school. Jonas is deaf; he signs and reads. Ella uses a wheelchair and is best at history.",
+    "the questions in writing too; does he want an interpreter? is the stage on one level? put them in one team only if they want it": "Give the questions in writing too. Does Jonas want a sign language interpreter? Is the stage on one level? Put the two in one team only if they want it.",
+    "a website for the youth club; one member is blind, two read with effort, many have only a phone": "A website for the youth club. One member is blind, two read with effort, and many have only a phone.",
+    "headings, real text, short sentences, alternative texts; let the three try it before it opens": "Use headings, real text, short sentences and alternative texts. Let those three members try it before it opens.",
+    "a film night; a girl who gets migraine from flicker, a grandfather who hears badly, a boy who cannot sit still for long": "A film night. A girl gets migraine from flicker, a grandfather hears badly, and a boy cannot sit still long.",
+    "captions on for all; say beforehand where it flickers; a door that may be used; the light not quite off": "Put captions on for everybody. Say beforehand where the film flickers. Allow leaving by the door. Keep a little light on.",
+    "an online meeting of a group; one person speaks slowly with a talker, a device that speaks what one types": "An online meeting of a group. One person speaks slowly with a talker, a device that speaks typed words.",
+    "send the points the day before; wait; do not finish the sentence for the person": "Send the points the day before. Wait, and do not finish the person’s sentence."
+   }
+  }
+ },
+ "lines": {
+  "repair": "Which repair does this page need? Tap one. Then tap the check mark.",
+  "repair.t": "Something can only be seen, so it needs an alternative text.",
+  "repair.c": "Something can only be heard, so it needs captions or a transcript.",
+  "repair.s": "Headings, labels, order or keys are missing, so the tool finds no way through.",
+  "repair.w1": "The map has no words of its own.",
+  "repair.w2": "For the tool, a photo of words holds no words.",
+  "repair.w3": "The result must stand in words as well.",
+  "repair.w4": "The drawn house needs the word “Home.”",
+  "repair.w6": "The date and place must also be there as text.",
+  "repair.w7": "These names say nothing, so describe the photos without giving the answer away.",
+  "repair.w10": "A transcript gives in writing all that is said.",
+  "repair.w11": "Sounds that matter belong in the captions.",
+  "repair.w12": "Automatic captions must be read through and mended.",
+  "repair.w15": "Names or dashes can show who is speaking.",
+  "repair.w17": "Each box needs a label.",
+  "repair.w18": "The keys must lead into the menu and out again.",
+  "repair.w19": "Bold is only a look, so the line must be marked as a heading.",
+  "repair.w20": "Everything on the page must work by keys.",
+  "repair.w21": "Each link needs a name that makes sense on its own.",
+  "repair.w22": "The order in the page is wrong.",
+  "repair.w23": "The name you see should be the name stored in the page.",
+  "repair.w24": "A real table has rows and headings that the tool can read.",
+  "tool.i1": "What does a listener learn? Tap one. Then tap the check mark.",
+  "tool.i1.why": "The text should say what matters about the picture for this page.",
+  "tool.i2": "Which alternative text fits? Tap one. Then tap the check mark.",
+  "tool.i2.why": "WebAIM, a group for accessible pages, advises an empty text for decoration.",
+  "tool.i3": "How does she most likely find them? Tap one. Then tap the check mark.",
+  "tool.i3.why": "In a survey, about seven in ten screen reader users named headings first.",
+  "tool.i4": "What is easy to miss? Tap one. Then tap the check mark.",
+  "tool.i4.why": "That is why a message should appear next to what you are doing.",
+  "tool.i5": "What is the tool called? Tap one. Then tap the check mark.",
+  "tool.i5.why": "Windows 11 calls it voice access, and Apple calls it voice control.",
+  "tool.i6": "What does Microsoft’s help say? Tap one. Then tap the check mark.",
+  "tool.i6.why": "The speech is recognized on the device itself.",
+  "tool.i7": "Which one runs along with the picture? Tap one. Then tap the check mark.",
+  "tool.i7.why": "A transcript is one whole text that can be read, searched and turned into braille.",
+  "tool.i8": "What must you look at, then? Tap one. Then tap the check mark.",
+  "tool.i8.why": "Sounds like [doorbell] count for a deaf viewer, and the name does not.",
+  "tool.i9": "What is wrong with that conclusion? Tap one. Then tap the check mark.",
+  "tool.i9.why": "Practiced users listen faster than beginners can follow, so ask one of them.",
+  "tool.i10": "What must a page have for all of them? Tap one. Then tap the check mark.",
+  "tool.i10.why": "One repair can serve many tools.",
+  "tool.i11": "What must you know first? Tap one. Then tap the check mark.",
+  "tool.i11.why": "Touches work differently then, so ask the phone’s owner and learn how to stop it.",
+  "tool.i12": "For whom is it good? Tap one. Then tap the check mark.",
+  "tool.i12.why": "People with the same eye disease may want opposite things, so let them choose.",
+  "tool.i13": "What do the three have in common? Tap one. Then tap the check mark.",
+  "tool.i13.why": "The settings are open to everybody, and some people depend on them daily.",
+  "tool.i14": "Why is that not a small thing? Tap one. Then tap the check mark.",
+  "tool.i14.why": "Automatic captions are only a first draft.",
+  "tool.i15": "Where does its text come from? Tap one. Then tap the check mark.",
+  "tool.i15.why": "The same text can be spoken or felt.",
+  "tool.i16": "Whom does it get in the way of most? Tap one. Then tap the check mark.",
+  "tool.i16.why": "The listener gets two sounds at once, and others may sit in a quiet room.",
+  "tool.i17": "What is missing for somebody who cannot tell red from green? Tap one. Then tap the check mark.",
+  "tool.i17.why": "A screen reader says nothing about the color either.",
+  "tool.i18": "What can the screen reader do besides? Tap one. Then tap the check mark.",
+  "tool.i18.why": "Text to speech reads text aloud, which also helps people who read with effort.",
+  "tool.i19": "What is a fair answer? Tap one. Then tap the check mark.",
+  "tool.i19.why": "Glasses help a person to read as well.",
+  "tool.i20": "What is the best first step? Tap one. Then tap the check mark.",
+  "tool.i20.why": "The person knows best what is needed, and it may be nothing.",
+  "tool.i21": "Who is left out? Tap one. Then tap the check mark.",
+  "tool.i21.why": "The main news should also stand on the poster in large words.",
+  "tool.i22": "What can a setting do for a player whose hand trembles? Tap one. Then tap the check mark.",
+  "tool.i22.why": "Phones and some games have such settings for touch.",
+  "tool.i23": "Is it accessible? Tap one. Then tap the check mark.",
+  "tool.i23.why": "Each repair opens a different door.",
+  "tool.i24": "Whom do you believe about the ticket? Tap one. Then tap the check mark.",
+  "tool.i24.why": "A program can find a missing text but not judge sense, so people must test.",
+  "repair.x1": "Words inside a picture are part of the picture, so write them out as text.",
+  "repair.x2": "The drawing needs the word “rain.”",
+  "repair.x3": "What is said needs live captions, or a transcript afterwards.",
+  "repair.x4": "The answers must stand in writing too.",
+  "repair.x5": "The keys must lead into the small window and out again.",
+  "repair.x6": "The levels should show which part belongs under which."
+ }
+}

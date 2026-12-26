@@ -1,0 +1,209 @@
+{
+ "title": "Electric charge",
+ "intro": "You are learning the two kinds of charge, how things become charged and when they pull or push each other.",
+ "errors": {
+  "takes-only-what-is-left-over": {
+   "means": "You gave the net charge, which counts only what is out of balance.",
+   "next": "Begin with the number of protons."
+  },
+  "takes-the-protons": {
+   "means": "You may have counted protons as the ones that leave.",
+   "next": "Ask how many electrons have no partner."
+  },
+  "gives-all-electrons": {
+   "means": "Taking all electrons away would leave the thing strongly plus.",
+   "next": "Ask how many electrons are too many."
+  },
+  "turns-the-sign": {
+   "means": "You may think that gaining electrons means more, so plus.",
+   "next": "Electrons are minus, so each one gained takes 1 from the charge."
+  },
+  "adds-both-kinds": {
+   "means": "You may have counted all particles together.",
+   "next": "Pair each plus with a minus and see what is left over."
+  },
+  "thinks-everything-is-neutral": {
+   "means": "You may have cancelled every charge.",
+   "next": "Check whether there is a partner for each one."
+  },
+  "counts-it-twice": {
+   "means": "You may have counted one move as both a loss and a gain on the same thing.",
+   "next": "Look at one thing only."
+  },
+  "adds-the-two-balls": {
+   "means": "You gave the total of both balls, which stays the same.",
+   "next": "Follow ball A only."
+  },
+  "thinks-nothing-has-changed": {
+   "means": "You may think that only rubbing changes charge.",
+   "next": "An electron takes its minus along."
+  },
+  "misses-the-shift": {
+   "means": "You may think that both things must be charged.",
+   "next": "Picture the charges in the neutral thing shifting a little."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have the rule the wrong way round.",
+   "next": "Alike push apart, and unlike pull together."
+  },
+  "sees-a-force-without-charge": {
+   "means": "You may think that every material attracts.",
+   "next": "Check whether either side has a charge left over."
+  }
+ },
+ "tasks": {
+  "paper-slips": {
+   "title": "Charges on paper slips",
+   "materials": "8 paper slips marked +, 8 slips of another color marked −, and a sheet of paper as the neutral thing",
+   "setup": "Lay the slips on the sheet in pairs, one + beside one −, spread evenly.\nRule: the + slips stay where they are. The − slips may shift, but not leave the sheet.",
+   "say": "Count: what is the charge of the sheet?\nNow {c}.\nMove the − slips as nature would. Check: {m}.\nCount again. Has the charge of the sheet changed?\nWhich side of the sheet is what now?\nNear charges push and pull more strongly than far ones. What wins? Check: {r}.\nResult: {w}. Then try the other sign for the visitor. What do you notice?\nNow explain why a rubbed comb picks up paper that nobody has rubbed.",
+   "watch": [
+    {
+     "see": "If you moved the + slips:",
+     "means": "In a solid the protons stay in their atoms.",
+     "next": "Move only the − slips."
+    },
+    {
+     "see": "If you wrote that the whole sheet is charged now:",
+     "means": "It still has as many + as −, and only the sides differ.",
+     "next": "Count all the slips on it."
+    },
+    {
+     "see": "When you find a pull both times:",
+     "means": "That is why a pull does not tell which charge a thing has, or whether it has one.",
+     "next": "Name what would tell you: a push."
+    },
+    {
+     "see": "When you wonder why the slips do not run all the way across:",
+     "means": "In paper the electrons shift only inside their atoms, but in metal they run farther.",
+     "next": "Draw both cases."
+    }
+   ],
+   "safety": "Use paper only."
+  },
+  "what-can-you-conclude": {
+   "title": "What can you conclude?",
+   "materials": "paper and pencil",
+   "setup": "Seen:\n“{o}”\nSomebody concludes:\n“{x}”",
+   "say": "Draw plus and minus signs for what may be going on.\nIs this the only way? Try to draw a second one.\nCheck with: {e}.\nIf the conclusion fails, say what else you would have to test.",
+   "watch": [
+    {
+     "see": "If you drew one case and stopped:",
+     "means": "One case that fits proves nothing.",
+     "next": "Look for another drawing that also fits."
+    },
+    {
+     "see": "If you found that only a push proves a charge on both:",
+     "means": "That is the key to all these puzzles.",
+     "next": "Plan a test for an unknown thing, using one rod whose charge you know."
+    },
+    {
+     "see": "If you let protons travel:",
+     "means": "In solids they do not.",
+     "next": "Name what can travel instead."
+    },
+    {
+     "see": "If you agreed with every conclusion:",
+     "means": "Only one of the five cases has a conclusion that holds.",
+     "next": "Look for a second drawing that fits what was seen."
+    }
+   ],
+   "safety": "This is thinking and drawing. Use nothing with a plug, wire or socket."
+  },
+  "count-the-charges": {
+   "title": "Count the charges",
+   "about": "This checks that you can work out a charge from protons and electrons."
+  },
+  "pull-push-or-nothing": {
+   "title": "Pull, push or nothing?",
+   "about": "This checks that you can say whether two things pull or push each other."
+  }
+ },
+ "lines": {
+  "net.i1": "What is the net charge of this speck, counted in charges of one electron? Tap one. Then tap the check mark.",
+  "net.i1.why": "11 of each cancel. 6 protons without a partner.",
+  "net.i2": "What is the net charge of this speck, counted in charges of one electron? Tap one. Then tap the check mark.",
+  "net.i2.why": "14 of each cancel. 7 protons without a partner.",
+  "net.i3": "What is the net charge of this speck, counted in charges of one electron? Tap one. Then tap the check mark.",
+  "net.i3.why": "5 of each cancel. 5 electrons without a partner.",
+  "net.i4": "What is the net charge of this speck, counted in charges of one electron? Tap one. Then tap the check mark.",
+  "net.i4.why": "9 of each cancel. 6 protons without a partner.",
+  "net.i5": "Both were neutral before the rubbing. What is the net charge of the balloon now? Tap one. Then tap the check mark.",
+  "net.i5.why": "It has gained 3 electrons.",
+  "net.i6": "Both were neutral before the rubbing. What is the net charge of the comb now? Tap one. Then tap the check mark.",
+  "net.i6.why": "It has gained 6 electrons.",
+  "net.i7": "Both were neutral before the rubbing. What is the net charge of the cloth now? Tap one. Then tap the check mark.",
+  "net.i7.why": "It has lost 9 electrons: 9 protons have no partner.",
+  "net.i8": "Both were neutral before the rubbing. What is the net charge of the wool now? Tap one. Then tap the check mark.",
+  "net.i8.why": "It has lost 6 electrons: 6 protons have no partner.",
+  "net.i9": "What is the charge of ball A after that? Tap one. Then tap the check mark.",
+  "net.i9.why": "Electrons are minus: A loses 4, so its charge goes up by 4.",
+  "net.i10": "What is the charge of ball A after that? Tap one. Then tap the check mark.",
+  "net.i10.why": "Electrons are minus: A loses 5, so its charge goes up by 5.",
+  "net.i11": "What is the charge of ball A after that? Tap one. Then tap the check mark.",
+  "net.i11.why": "Electrons are minus: A loses 1, so its charge goes up by 1.",
+  "net.i12": "What is the charge of ball A after that? Tap one. Then tap the check mark.",
+  "net.i12.why": "Electrons are minus: A gains 5, so its charge goes down by 5.",
+  "net.i13": "How many electrons does this ion have? Tap one. Then tap the check mark.",
+  "net.i13.why": "2 electrons fewer than protons: 25.",
+  "net.i14": "How many electrons does this ion have? Tap one. Then tap the check mark.",
+  "net.i14.why": "1 electron more than protons: 10.",
+  "net.i15": "How many electrons does this ion have? Tap one. Then tap the check mark.",
+  "net.i15.why": "3 electrons fewer than protons: 18.",
+  "net.i16": "How many electrons does this ion have? Tap one. Then tap the check mark.",
+  "net.i16.why": "2 electrons more than protons: 18.",
+  "net.i17": "Two equal metal balls touch, share their charge equally and part again. What does each have? Tap one. Then tap the check mark.",
+  "net.i17.why": "The total stays −2. Half of it on each.",
+  "net.i18": "Two equal metal balls touch, share their charge equally and part again. What does each have? Tap one. Then tap the check mark.",
+  "net.i18.why": "The total stays +12. Half of it on each.",
+  "net.i19": "Two equal metal balls touch, share their charge equally and part again. What does each have? Tap one. Then tap the check mark.",
+  "net.i19.why": "The total stays +12. Half of it on each.",
+  "net.i20": "Two equal metal balls touch, share their charge equally and part again. What does each have? Tap one. Then tap the check mark.",
+  "net.i20.why": "The total stays +8. Half of it on each.",
+  "net.i21": "How many electrons must it lose to become neutral? Tap one. Then tap the check mark.",
+  "net.i21.why": "26 − 24 = 2 are without a partner.",
+  "net.i22": "How many electrons must it lose to become neutral? Tap one. Then tap the check mark.",
+  "net.i22.why": "16 − 13 = 3 are without a partner.",
+  "net.i23": "How many electrons must it lose to become neutral? Tap one. Then tap the check mark.",
+  "net.i23.why": "33 − 28 = 5 are without a partner.",
+  "net.i24": "How many electrons must it lose to become neutral? Tap one. Then tap the check mark.",
+  "net.i24.why": "17 − 11 = 6 are without a partner.",
+  "pair": "Two things are close together, and at least one can move. What do they do? Tap one. Then tap the check mark.",
+  "pair.t": "Unlike charges, or one charged and one neutral.",
+  "pair.p": "Like charges.",
+  "pair.n": "Neither has a charge left over.",
+  "pair.r1": "Minus and plus.",
+  "pair.r2": "Unlike signs pull.",
+  "pair.r3": "The signs decide the direction, not the size.",
+  "pair.r4": "The electrons in the paper shift away, so plus is nearer.",
+  "pair.r5": "Electrons in the foil come nearer, so minus is nearer.",
+  "pair.r6": "The near side of the wall becomes a little plus.",
+  "pair.r7": "What one lost the other has: plus and minus.",
+  "pair.r8": "The charges in the grain shift a little.",
+  "pair.r9": "Unlike signs pull.",
+  "pair.r10": "Plus and minus.",
+  "pair.r11": "+3 and −3.",
+  "pair.r12": "Treated alike, charged alike.",
+  "pair.r13": "Both plus.",
+  "pair.r14": "Both minus.",
+  "pair.r15": "Both plus. That is why hair stands up.",
+  "pair.r16": "Both minus.",
+  "pair.r17": "+3 and +3.",
+  "pair.r18": "Now both are minus.",
+  "pair.r19": "The same sign on both.",
+  "pair.r20": "Both plus.",
+  "pair.r21": "Both plus.",
+  "pair.r22": "−4 and −1.",
+  "pair.r23": "No charge is left over on either.",
+  "pair.r24": "Equal numbers in both.",
+  "pair.r25": "Both add up to 0.",
+  "pair.r26": "+5 and 5 minus make 0.",
+  "pair.r27": "Nothing left over.",
+  "pair.r28": "The material alone gives no push or pull.",
+  "pair.r29": "It is back to 0.",
+  "pair.r30": "Size is no charge.",
+  "pair.r31": "Both are neutral.",
+  "pair.r32": "Metals too are neutral as a rule.",
+  "pair.r33": "0 and 0."
+ }
+}

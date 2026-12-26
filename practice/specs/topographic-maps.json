@@ -1,0 +1,1001 @@
+{
+ "topic": "topographic-maps",
+ "learner": "self",
+ "understand": {
+  "line": "a contour line joins places of the same height; walk along it and you go neither up nor down",
+  "interval": "from one line to the next the height always changes by the same step, the contour interval; the map states it",
+  "spacing": "close lines: steep; far apart: gentle; that says nothing about how high the place is",
+  "shapes": "closed loops: a hill, or a hollow if small ticks (hachures) point inward; at a stream the lines bend into a V that points upstream",
+  "gradient": "gradient = change in height divided by the distance on the ground",
+  "limits": "between two lines the map only tells that the height lies between them; a small bump lower than one step does not show"
+ },
+ "can": {
+  "steep": {
+   "claim": "recognize",
+   "does": "tells signs of steep and gentle ground from signs of something else"
+  },
+  "names": {
+   "claim": "recognize",
+   "does": "names the part of the map from what it does"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reckons heights and gradients, explains the rules, and finds a wrong reading"
+  },
+  "side": {
+   "claim": "produce",
+   "does": "draws a side view from a row of contour heights"
+  },
+  "way": {
+   "claim": "transfer",
+   "does": "chooses a way with numbers and says for whom it is good"
+  }
+ },
+ "errors": {
+  "takes-close-for-high": {
+   "looks": "takes close lines for high ground",
+   "suggests": "both sound like more",
+   "next": "ask: how far must I walk to climb one step?"
+  },
+  "takes-lines-for-paths": {
+   "looks": "takes contour lines for trails or streams",
+   "suggests": "they look like paths",
+   "next": "ask: what is the same all along this line?"
+  },
+  "turns-the-v-round": {
+   "looks": "reads the V as pointing downstream",
+   "suggests": "an arrow seems to show the flow",
+   "next": "stay at one height near a stream: which way must you go?"
+  },
+  "forgets-the-step": {
+   "looks": "counts lines without the interval",
+   "suggests": "counting feels finished",
+   "next": "ask: how many feet or meters is one step?"
+  },
+  "slips-in-the-numbers": {
+   "looks": "gets the sum or the unit wrong",
+   "suggests": "may have divided the wrong way",
+   "next": "write height ÷ distance with units"
+  },
+  "mixes-up-hill-and-hollow": {
+   "looks": "takes a hollow for a hill, or the other way round",
+   "suggests": "both are closed loops",
+   "next": "look for ticks and for the numbers"
+  },
+  "says-more-than-the-map": {
+   "looks": "reads something the map does not show",
+   "suggests": "the picture looks complete",
+   "next": "ask: which sign on the map tells me this?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in meaning",
+   "suggests": "may mix up two neighbors",
+   "next": "say in one sentence what each of the two does"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "find it on the page and say its job aloud"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or a word is new",
+   "next": "say in one sentence what makes something belong to each group"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "steep-gentle-or-not-told",
+   "can": "steep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "steep",
+    "groups": {
+     "s": "it is steep",
+     "g": "it is gentle or flat",
+     "n": "it does not tell that"
+    },
+    "items": [
+     {
+      "t": "Ten contour lines crowd into the width of a pencil.",
+      "g": "s",
+      "e": {
+       "g": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Three lines run so close that they almost touch.",
+      "g": "s",
+      "e": {
+       "g": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You would climb 300 meters over half a kilometer of ground.",
+      "g": "s",
+      "e": {
+       "g": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "On this side of the hill the lines are packed, on the other side loose. This side:",
+      "g": "s",
+      "e": {
+       "g": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Several contour lines melt into one thick line.",
+      "g": "s",
+      "e": {
+       "g": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The gradient is 400 meters for each kilometer.",
+      "g": "s",
+      "e": {
+       "g": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "In the side view the line shoots up like a wall.",
+      "g": "s",
+      "e": {
+       "g": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A trail climbs in tight zigzags across dense lines.",
+      "g": "s",
+      "e": {
+       "g": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "One line, then nothing for two fingers' width, then the next.",
+      "g": "g",
+      "e": {
+       "s": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Your half-hour walk crosses a single contour line.",
+      "g": "g",
+      "e": {
+       "s": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "You would climb 10 meters over 5 kilometers.",
+      "g": "g",
+      "e": {
+       "s": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A large stretch of the map has no contour lines at all.",
+      "g": "g",
+      "e": {
+       "s": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The gradient is 3 meters for each kilometer.",
+      "g": "g",
+      "e": {
+       "s": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The side view is almost a level line.",
+      "g": "g",
+      "e": {
+       "s": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A river winds in wide bends between lines that lie far apart.",
+      "g": "g",
+      "e": {
+       "s": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Lines on this slope are spread wide, about an inch from each other.",
+      "g": "g",
+      "e": {
+       "s": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The line is labeled 2,400 meters.",
+      "g": "n",
+      "e": {
+       "s": "takes-close-for-high",
+       "g": "says-more-than-the-map"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Every fifth line is printed darker.",
+      "g": "n",
+      "e": {
+       "s": "takes-close-for-high",
+       "g": "says-more-than-the-map"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The contour interval is 20 feet.",
+      "g": "n",
+      "e": {
+       "s": "takes-close-for-high",
+       "g": "says-more-than-the-map"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A closed loop has small ticks on the inside.",
+      "g": "n",
+      "e": {
+       "s": "takes-close-for-high",
+       "g": "says-more-than-the-map"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The V of the line points north.",
+      "g": "n",
+      "e": {
+       "s": "takes-close-for-high",
+       "g": "says-more-than-the-map"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The map is drawn at 1:24,000.",
+      "g": "n",
+      "e": {
+       "s": "takes-close-for-high",
+       "g": "says-more-than-the-map"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Point A lies on the same line as point B.",
+      "g": "n",
+      "e": {
+       "s": "takes-close-for-high",
+       "g": "says-more-than-the-map"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A blue line crosses the brown ones.",
+      "g": "n",
+      "e": {
+       "s": "takes-close-for-high",
+       "g": "says-more-than-the-map"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The height changes by five steps within the width of a fingertip.",
+      "g": "s",
+      "e": {
+       "g": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "On one map the valley wall has a line each millimeter, the meadow one each 2 centimeters. The wall:",
+      "g": "s",
+      "e": {
+       "g": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "From the farm to the road, 3 kilometers away, the height changes evenly by 4 meters.",
+      "g": "g",
+      "e": {
+       "s": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You could walk an hour here and climb only as high as a chair.",
+      "g": "g",
+      "e": {
+       "s": "takes-close-for-high",
+       "n": "wrong-group"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A small triangle with a number marks the top of a peak.",
+      "g": "n",
+      "e": {
+       "s": "takes-close-for-high",
+       "g": "says-more-than-the-map"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The corner of the map says that it was last checked in 2019.",
+      "g": "n",
+      "e": {
+       "s": "takes-close-for-high",
+       "g": "says-more-than-the-map"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sign-and-meaning",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "matchUp",
+   "params": {
+    "silent": true,
+    "ask": "mapsign",
+    "pairs": [
+     {
+      "q": "joins places of the same height",
+      "a": "contour line",
+      "near": [
+       "profile",
+       "index contour"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "if you walked along it, you would go neither up nor down",
+      "a": "contour line",
+      "near": [
+       "gradient",
+       "profile"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "the step of height from one line to the next",
+      "a": "contour interval",
+      "near": [
+       "scale",
+       "gradient"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "“20 feet” in the corner of the map, with no word on distance",
+      "a": "contour interval",
+      "near": [
+       "scale",
+       "index contour"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "each fifth line, dark and with a number",
+      "a": "index contour",
+      "near": [
+       "contour line",
+       "hachures"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "the first line to look for when you want to know a height",
+      "a": "index contour",
+      "near": [
+       "scale",
+       "contour interval"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "short ticks that point into a loop",
+      "a": "hachures",
+      "near": [
+       "index contour",
+       "V-bend"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "they turn a hill into a hollow on the map",
+      "a": "hachures",
+      "near": [
+       "V-bend",
+       "contour interval"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "shows where a stream comes from",
+      "a": "V-bend",
+      "near": [
+       "hachures",
+       "gradient"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "what a line does when it meets a valley with a stream",
+      "a": "V-bend",
+      "near": [
+       "profile",
+       "hachures"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "height gained, divided by the way over the ground",
+      "a": "gradient",
+      "near": [
+       "scale",
+       "contour interval"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "a number for how steep a trail is",
+      "a": "gradient",
+      "near": [
+       "contour interval",
+       "profile"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "the land seen from the side, along one line",
+      "a": "profile",
+      "near": [
+       "gradient",
+       "contour line"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "a drawing in which you see the hill like a cut cake",
+      "a": "profile",
+      "near": [
+       "contour line",
+       "V-bend"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "1 centimeter stands for 240 meters of ground",
+      "a": "scale",
+      "near": [
+       "contour interval",
+       "gradient"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "tells how far, not how high",
+      "a": "scale",
+      "near": [
+       "contour interval",
+       "index contour"
+      ],
+      "w": "w16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-map-say",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "topo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The interval is 20 meters. A dark line is labeled 300. You go up over 3 more lines.",
+      "a": "360 meters",
+      "no": {
+       "303 meters": "forgets-the-step",
+       "320 meters": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The interval is 40 feet. From the lake to the hut you cross 6 lines, all upward, and the hut lies on the sixth. The lake lies on a line too.",
+      "a": "240 feet",
+      "no": {
+       "6 feet": "forgets-the-step",
+       "46 feet": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two dark lines are labeled 500 and 600. There are four light lines between them.",
+      "a": "20",
+      "no": {
+       "25": "slips-in-the-numbers",
+       "100": "forgets-the-step"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A trail goes from 300 to 500 meters over 4 kilometers.",
+      "a": "50 meters per kilometer",
+      "no": {
+       "200 meters per kilometer": "slips-in-the-numbers",
+       "125 meters per kilometer": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Trail A climbs 150 meters in 3 kilometers, trail B 120 meters in 2 kilometers.",
+      "a": "trail B",
+      "no": {
+       "trail A, it climbs more": "slips-in-the-numbers",
+       "both are alike": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "At 1:24,000 one centimeter stands for 240 meters.",
+      "a": "1,200 meters",
+      "no": {
+       "120 meters": "slips-in-the-numbers",
+       "24,000 meters": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A hut lies between the 400 and the 420 line.",
+      "a": "between 400 and 420",
+      "no": {
+       "at exactly 410": "says-more-than-the-map",
+       "at exactly 420": "says-more-than-the-map"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The innermost loop of a hill is labeled 780. The interval is 20.",
+      "a": "from 780 to under 800",
+      "no": {
+       "exactly 780": "says-more-than-the-map",
+       "exactly 800": "says-more-than-the-map"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two contour lines with different heights would cross at one point.",
+      "a": "A point has just one height.",
+      "no": {
+       "Maps leave out such places.": "says-more-than-the-map",
+       "Two trails may not meet there.": "takes-lines-for-paths"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Lines on the north side of a hill are close, on the south side wide apart.",
+      "a": "from the south",
+      "no": {
+       "from the north": "takes-close-for-high",
+       "either way is the same": "forgets-the-step"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Milo: “The lines are packed there, so that is the highest place.”",
+      "a": "steep and high",
+      "no": {
+       "hill and hollow": "mixes-up-hill-and-hollow",
+       "line and trail": "takes-lines-for-paths"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“This brown line must be a trail, it goes all round the hill.”",
+      "a": "It has a height as its label.",
+      "no": {
+       "It never leaves the hill.": "picks-an-odd-reason",
+       "It is longer than any trail.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Where a line crosses a stream, it bends into a V.",
+      "a": "A line must keep its height.",
+      "no": {
+       "Water flows toward the point.": "turns-the-v-round",
+       "It shows the way to the sea.": "turns-the-v-round"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The V of the lines points east where they cross a brook.",
+      "a": "to the west",
+      "no": {
+       "to the east": "turns-the-v-round",
+       "to the north": "turns-the-v-round"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Between two streams the lines also bend, but there is no blue line, and the bends point downhill.",
+      "a": "a ridge",
+      "no": {
+       "a valley": "mixes-up-hill-and-hollow",
+       "a lake": "says-more-than-the-map"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A loop labeled 200 with ticks lies inside a plain loop labeled 200. The interval is 10.",
+      "a": "a little under 200",
+      "no": {
+       "a little over 200": "mixes-up-hill-and-hollow",
+       "exactly 210": "mixes-up-hill-and-hollow"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An island is shown with loops of 10, 20 and 30 meters. The sea rises by 10 meters in a story.",
+      "a": "the 10-meter line",
+      "no": {
+       "the outer edge as before": "forgets-the-step",
+       "the 30-meter line": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A mound 3 meters high stands in a field. The interval of the map is 10 meters.",
+      "a": "It may lie between two lines.",
+      "no": {
+       "It is not steep enough.": "takes-close-for-high",
+       "Mounds are never drawn.": "says-more-than-the-map"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two maps show the same hill, one with an interval of 5 meters, one with 20.",
+      "a": "on the 5-meter map",
+      "no": {
+       "on the 20-meter map": "slips-in-the-numbers",
+       "on both alike": "forgets-the-step"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Lena: 1 A lies on the 500 line. 2 B lies on the 500 line. 3 So the way from A to B is flat.",
+      "a": "step 3",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 2": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A road runs straight across 8 lines. A new one follows the hill and crosses the same 8 lines over three times the distance.",
+      "a": "It is less steep.",
+      "no": {
+       "It climbs less in all.": "slips-in-the-numbers",
+       "It ends up higher.": "takes-close-for-high"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rain falls on a slope and runs off the shortest way down.",
+      "a": "straight across the lines",
+      "no": {
+       "along the nearest line": "takes-lines-for-paths",
+       "toward the closest loops": "takes-close-for-high"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A camp is planned on a flat place near a stream. The next contour line above the water is far away on both sides.",
+      "a": "how high the water can rise",
+      "no": {
+       "whether the hill is too steep": "takes-close-for-high",
+       "which line is the darkest": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A map was made in 1975. Since then a quarry has been dug into the hill.",
+      "a": "the hill as it was",
+      "no": {
+       "the hill as it is now": "says-more-than-the-map",
+       "the depth of the quarry": "says-more-than-the-map"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-above-to-the-side",
+   "can": "side",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "100, 120, 140, 160, 180, 180, 160, 140",
+      "w": "1, 1, 1, 1, 3, 1, 1",
+      "e": "an even climb, a broad top between two lines of 180, an even way down"
+     },
+     {
+      "h": "200, 220, 240, 260, 280, 260, 240, 220",
+      "w": "3, 3, 3, 2, 0.5, 0.5, 0.5",
+      "e": "gentle on the left, almost a wall on the right"
+     },
+     {
+      "h": "300, 280, 260, 240, 240, 260, 280, 300",
+      "w": "0.5, 0.5, 0.5, 4, 0.5, 0.5, 0.5",
+      "e": "a valley with steep sides and a flat floor"
+     }
+    ]
+   },
+   "materials": "squared or plain paper, a ruler, a pencil",
+   "setup": "a line across a map meets these heights in meters: {h} | the gaps between them on paper, in centimeters: {w}",
+   "ask": "draw a level line and mark the points with their gaps | above each point make a dot at its height: 1 centimeter for 20 meters; begin at the lowest height | join the dots with a smooth line | where is it steep? where gentle? check with the gaps | compare: {e} | between two lines of the same height the ground may bulge or dip; draw it so that it stays within one step | now draw the same land from above, as loops or as a valley",
+   "watch": [
+    {
+     "see": "the steep part has wide gaps",
+     "means": "that means the gaps were mixed up with the heights",
+     "next": "next, measure once more from point to point"
+    },
+    {
+     "see": "your top is as pointed as a needle",
+     "means": "that means you joined dots only",
+     "next": "next, ask what may lie between two equal lines"
+    },
+    {
+     "see": "your side view is far steeper than real land",
+     "means": "that means height and way have different scales",
+     "next": "next, write that beside it; most side views do this"
+    },
+    {
+     "see": "your view from above has its lines close where the side view is steep",
+     "means": "that means you can go both ways",
+     "next": "next, invent a land for somebody else"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "plan-a-way",
+   "can": "way",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "2 kilometers, 240 meters up",
+      "b": "6 kilometers, 240 meters up",
+      "g": "A 120 meters per kilometer, B 40",
+      "w": "a class with heavy bags; a person with a stroller; runners who want to train"
+     },
+     {
+      "a": "3 kilometers, 90 meters up, along a stream",
+      "b": "4 kilometers, 60 meters up, over an open ridge",
+      "g": "A 30 meters per kilometer, B 15",
+      "w": "a group in a week of heavy rain; a group on a day with thunderstorms; a group that pulls a heavy cart"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "way A: {a} | way B: {b}",
+   "ask": "work out both gradients; compare: {g} | draw both as side views with the same scale | who is going? {w}: which way fits each of them, and why? | what does the map not tell you that you would have to ask? name three things | write a note of three sentences for one group: which way, how steep, what to look out for",
+   "watch": [
+    {
+     "see": "you choose by length only",
+     "means": "that means the height is missing",
+     "next": "next, look at your two side views"
+    },
+    {
+     "see": "your gradient is height times way",
+     "means": "that means turn it round",
+     "next": "next, ask: how many meters up for one kilometer?"
+    },
+    {
+     "see": "you ask about the weather, the surface or the width of the path",
+     "means": "that means you know the limits of a map",
+     "next": "next, say who could tell you"
+    },
+    {
+     "see": "one way fits all in your note",
+     "means": "that means go through the groups again",
+     "next": "next, find the one with other needs"
+    }
+   ],
+   "safety": "planning on paper only; for a real walk a grown-up comes along, somebody at home knows the way and the time, and nobody stays on a ridge or under a single tree in a thunderstorm"
+  }
+ ],
+ "left_out": {
+  "scale by itself": "scale-drawings-and-maps",
+  "going out with a map": "only with a grown-up; no card sends anybody into the hills",
+  "a generator that draws contour maps": "wanted: numbered loops with points A and B; asks height, higher point, steeper side; a map-scale generator (ratioOf) would fit too once it is registered"
+ },
+ "jobs": {
+  "why always": "ask game: why lines do not cross, why the V points upstream",
+  "find the error": "ask game: worked readings",
+  "new use": "card plan-a-way"
+ },
+ "sources": [
+  "https://www.usgs.gov/faqs/what-a-topographic-map (opened: contours show height and shape)",
+  "https://en.wikipedia.org/wiki/Contour_line (opened: V points upstream; close is steep; lines merge at a cliff; innermost loop is highest; ticks for a hollow)",
+  "the topic page: every fifth line dark and labeled; 1:24,000 gives 240 meters for a centimeter",
+  "own calculation for all sums"
+ ],
+ "lines": {
+  "steep": "what does this tell about how steep the ground is there?",
+  "steep.s": "much height over a short way",
+  "steep.g": "little height over a long way",
+  "steep.n": "it tells of height, shape, water or signs, not of steepness",
+  "steep.w1": "many steps up within a short way",
+  "steep.w2": "nearly a wall",
+  "steep.w3": "600 meters for each kilometer",
+  "steep.w4": "more steps for the same way",
+  "steep.w5": "a cliff: all heights at one place",
+  "steep.w6": "almost half a meter up for each meter ahead",
+  "steep.w7": "much height, little way",
+  "steep.w8": "zigzags make a steep slope walkable",
+  "steep.w9": "a long way for one step",
+  "steep.w10": "one step of height in half an hour",
+  "steep.w11": "2 meters for each kilometer",
+  "steep.w12": "not one full step of height there",
+  "steep.w13": "hardly to be noticed",
+  "steep.w14": "little height over a long way",
+  "steep.w15": "flat valley floor",
+  "steep.w16": "few steps for a long way",
+  "steep.w17": "high, and perhaps flat: a high plain exists",
+  "steep.w18": "only a help for reading",
+  "steep.w19": "the size of a step; one needs the spacing as well",
+  "steep.w20": "it tells of a hollow",
+  "steep.w21": "the stream comes from the north",
+  "steep.w22": "the scale of the whole map",
+  "steep.w23": "the same height; the ground between is another matter",
+  "steep.w24": "a stream",
+  "mapsign": "what is this called?",
+  "mapsign.why": "say the name and what it does together",
+  "mapsign.w1": "nobody can see it on the ground",
+  "mapsign.w2": "one height all along",
+  "mapsign.w3": "the same on the whole map",
+  "mapsign.w4": "a step upward, not a way across",
+  "mapsign.w5": "from here you count on",
+  "mapsign.w6": "it carries the number",
+  "mapsign.w7": "they show that it goes down inside",
+  "mapsign.w8": "without them a loop is a hill",
+  "mapsign.w9": "the point looks upstream",
+  "mapsign.w10": "to stay at one height it must go up the valley and back",
+  "mapsign.w11": "for example 50 meters for each kilometer",
+  "mapsign.w12": "more height or less way makes it larger",
+  "mapsign.w13": "drawn from the heights where the line crosses",
+  "mapsign.w14": "the cut runs along your line",
+  "mapsign.w15": "written 1:24,000",
+  "mapsign.w16": "for ways across the map",
+  "topo.i1": "How high is the third one?",
+  "topo.i1.why": "3 steps of 20, added to 300",
+  "topo.i2": "How much higher is the hut?",
+  "topo.i2.why": "6 steps of 40",
+  "topo.i3": "How large is one step?",
+  "topo.i3.why": "four lines between make five steps: 100 divided by 5",
+  "topo.i4": "What is the gradient?",
+  "topo.i4.why": "200 divided by 4",
+  "topo.i5": "Which one is steeper on average?",
+  "topo.i5.why": "A has 50 for each kilometer, B has 60",
+  "topo.i6": "How far is a way of 5 centimeters?",
+  "topo.i6.why": "5 times 240",
+  "topo.i7": "How high does it lie?",
+  "topo.i7.why": "the map does not tell more than that",
+  "topo.i8": "How high is the top?",
+  "topo.i8.why": "if it reached 800, there would be one more line",
+  "topo.i9": "Why does this not happen on ordinary ground?",
+  "topo.i9.why": "only under an overhang could one place on the map have two heights",
+  "topo.i10": "You want the easy way up. Where do you go?",
+  "topo.i10.why": "wide spacing means gentle",
+  "topo.i11": "What did he mix up?",
+  "topo.i11.why": "a steep bank can lie low down by a river",
+  "topo.i12": "How can you tell that it is a contour line?",
+  "topo.i12.why": "the legend also shows how trails are drawn, often dashed",
+  "topo.i13": "Why does the V point upstream?",
+  "topo.i13.why": "the stream bed is lower than its banks, so the same height is found farther up the valley",
+  "topo.i14": "Which way does the brook flow?",
+  "topo.i14.why": "the point looks to where the water comes from",
+  "topo.i15": "What lies there?",
+  "topo.i15.why": "on a ridge the bends point to lower ground",
+  "topo.i16": "How high is the ground just inside the ticked loop?",
+  "topo.i16.why": "the ticks point down into the hollow",
+  "topo.i17": "Which line is the new shore?",
+  "topo.i17.why": "each contour line is the shore of a higher sea",
+  "topo.i18": "Why might it be missing on the map?",
+  "topo.i18.why": "what is smaller than one step can slip through",
+  "topo.i19": "On which one do the lines lie closer?",
+  "topo.i19.why": "more lines for the same hill; so compare steepness only within one map",
+  "topo.i20": "Which step does not follow?",
+  "topo.i20.why": "there may be a valley or a hill between them; only along the line does the height stay the same",
+  "topo.i21": "What is different about the new road?",
+  "topo.i21.why": "the same height, spread over a longer way",
+  "topo.i22": "How does it run on the map?",
+  "topo.i22.why": "along a line it would not go down at all",
+  "topo.i23": "What should people ask?",
+  "topo.i23.why": "a wide flat floor by a stream can be flooded; the map shows the shape, not the weather",
+  "topo.i24": "What does the map show?",
+  "topo.i24.why": "look for the year of a map",
+  "steep.w25": "Five steps lie very close together there.",
+  "steep.w26": "The lines on the wall are far closer than those on the meadow.",
+  "steep.w27": "This is a little over 1 meter for each kilometer.",
+  "steep.w28": "There is hardly any height over a long way.",
+  "steep.w29": "The number tells how high the top is, not how steep the way is.",
+  "steep.w30": "The date tells how old the map is."
+ }
+}

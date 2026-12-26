@@ -1,0 +1,789 @@
+{
+ "topic": "virtue-and-character-foundations",
+ "learner": "self",
+ "understand": {
+  "what": "a virtue is a good quality of character that sits deep: a person notices, feels, chooses and acts that way, over time and in many places; one good act does not prove it",
+  "mean": "Aristotle: a virtue lies between too little and too much; the right measure is not the exact middle but what fits the person, the time and the reason",
+  "wise": "practical wisdom is seeing what matters in this case; without it honesty can turn cruel and courage rash",
+  "feel": "on this view feeling belongs to it: a generous person gives gladly; doing right against a strong wish is strength of will, good but not the full thing; others, close to Kant, prize just that struggle",
+  "grow": "character grows by doing, with thought; nobody is finished",
+  "world": "Confucian thinkers (humaneness, respect) and many African thinkers also build ethics on character; which virtues count, and how they show, is partly shared and partly different"
+ },
+ "can": {
+  "mean": {
+   "claim": "explain",
+   "does": "tells too little, right measure and too much of a named quality"
+  },
+  "trait": {
+   "claim": "explain",
+   "does": "tells one act, a settled trait and strength of will apart"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "finds both ends and the right measure of a quality and moves it from person to person"
+  },
+  "argue": {
+   "claim": "transfer",
+   "does": "meets an objection to the view with its best answer"
+  }
+ },
+ "errors": {
+  "more-is-better": {
+   "looks": "takes too much of a good thing for the virtue",
+   "suggests": "may think that more courage or more honesty is always better",
+   "next": "ask: what does the overdone act cost, and does it fit the case?"
+  },
+  "modest-means-good": {
+   "looks": "takes too little for just right",
+   "suggests": "may think that holding back is always the good way",
+   "next": "ask: what did the moment call for, and did the person do it?"
+  },
+  "wrong-side-of-the-middle": {
+   "looks": "mixes up too little and too much",
+   "suggests": "may have lost sight of which quality is asked for",
+   "next": "read the word in capitals: is there less of it than needed, or more?"
+  },
+  "fit-taken-for-a-fault": {
+   "looks": "sees a fault where the text shows the right measure",
+   "suggests": "may count how strong the act is and not whether it fits",
+   "next": "look for the words that show why it fits here"
+  },
+  "one-act-is-a-trait": {
+   "looks": "takes one act for a settled quality",
+   "suggests": "may judge a person by one day",
+   "next": "ask: does the text say how often, or in how many places?"
+  },
+  "trait-taken-for-one-act": {
+   "looks": "overlooks the words that show a habit",
+   "suggests": "may pass over always, for years, also when",
+   "next": "mark each word that shows time"
+  },
+  "struggle-taken-for-ease": {
+   "looks": "overlooks the strong wish to do otherwise",
+   "suggests": "may look only at what was done",
+   "next": "ask: what did the person feel like doing?"
+  },
+  "sees-a-struggle": {
+   "looks": "sees a struggle that the text does not tell",
+   "suggests": "may think that good acts are always hard",
+   "next": "which words show a pull the other way?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "too-little-right-too-much",
+   "can": "mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mean",
+    "groups": {
+     "l": "too little of it",
+     "m": "the right measure here (the mean)",
+     "h": "too much of it"
+    },
+    "items": [
+     {
+      "t": "COURAGE: Tim sees the mistake in the plan. He is afraid of a laugh and says nothing. The bridge model falls.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "GENEROSITY: Ida has forty pencils. Her neighbor has none for the test. She looks away.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "HONESTY: Asked who broke the lamp, Jo talks about the weather.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "PATIENCE: The glue needs an hour. After two minutes Max pulls the parts to see if they hold.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "FRIENDLINESS: The new neighbor says good morning. Every day Karl walks by without a word.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "PRIDE IN ONE'S WORK: Lea's map won the vote. She says it is worthless, though she knows that it is good.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "TRUST: Ben asks an old friend to feed the cat, and then calls her nine times to check.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "HUMOR: Everybody laughs kindly about the upside-down cake. Otto is offended for a week.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "CARE: The plants of the class hang down. It is Mina's week, and she shrugs.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "COURAGE: The coach asks who will try the easy first jump. Ana can do it and wants to, but hides.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "GENEROSITY: The guests are hungry. Paul has a full pot and says that there is only a little.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "FIRMNESS: The team agreed on a rule. The first time somebody complains, Rita drops it.",
+      "g": "l",
+      "e": {
+       "m": "modest-means-good",
+       "h": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "COURAGE: Nils is nervous. He knows the facts, so he stands up and corrects the speaker politely.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      }
+     },
+     {
+      "t": "COURAGE: The ice cracks. Sam turns back, though the others call him a coward.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "GENEROSITY: Mei gives away one of her two coats and keeps the one that she needs.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      }
+     },
+     {
+      "t": "HONESTY: She asks how she sang. Leo tells her, alone and kindly, which part was flat.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      }
+     },
+     {
+      "t": "PATIENCE: Kai explains it a third time, then says: let us get help from somebody who knows more.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      }
+     },
+     {
+      "t": "FRIENDLINESS: Rosa greets the visitor, shows her the hall and then lets her look round alone.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      }
+     },
+     {
+      "t": "PRIDE IN ONE'S WORK: Asked about her model, Ada says: it took me a month, and I like it.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      }
+     },
+     {
+      "t": "TRUST: Omar lends his bike to a friend who has always brought things back.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "HUMOR: Lin makes a joke about her own hat, and the tense room relaxes.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      }
+     },
+     {
+      "t": "CARE: Pia helps her grandfather with the stairs and lets him do the buttons himself, as he wishes.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      }
+     },
+     {
+      "t": "FIRMNESS: The guide says no to the short cut, gives her reason and stays friendly.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      }
+     },
+     {
+      "t": "ANGER: A clerk makes fun of an old customer. Tom says loudly and clearly that this is wrong.",
+      "g": "m",
+      "e": {
+       "l": "fit-taken-for-a-fault",
+       "h": "fit-taken-for-a-fault"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "COURAGE: To show off, Rick runs across the thin ice. Nobody needed him to.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "GENEROSITY: Ines gives away the food for the week, also the part that belongs to her sisters.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "HONESTY: Nobody asked. Vera tells the whole bus what is wrong with her friend's hair.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "PATIENCE: For three years the landlord has promised to mend the roof. Sol waits and says nothing.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "FRIENDLINESS: Hugo agrees with everybody, also with two people who say the opposite.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "PRIDE IN ONE'S WORK: Ali talks about his goal through the whole dinner. Nobody else gets a word in.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "TRUST: A stranger at the door says he is from the bank. Uwe hands him the keys.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "HUMOR: At the farewell Gus makes jokes until the one who leaves walks out.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "CARE: Nell ties the shoes of her brother, who is twelve and asks her to stop.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "FIRMNESS: The path is under water. Inga walks on, because the plan says so.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "ANGER: Somebody takes the wrong cup. Bruno shouts for ten minutes.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      }
+     },
+     {
+      "t": "MODESTY: The doctor knows the answer that all are looking for. She says only that others know better.",
+      "g": "h",
+      "e": {
+       "m": "more-is-better",
+       "l": "wrong-side-of-the-middle"
+      },
+      "w": "w4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-day-or-a-settled-trait",
+   "can": "trait",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "trait",
+    "groups": {
+     "o": "one act; more we cannot tell",
+     "t": "a settled trait, done gladly",
+     "s": "the right act against a strong wish (strength of will)"
+    },
+    "items": [
+     {
+      "t": "On Monday Ben held the door for a man with boxes.",
+      "g": "o",
+      "e": {
+       "t": "one-act-is-a-trait",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "Who washed all the pots on the last day of camp? It was Tia.",
+      "g": "o",
+      "e": {
+       "t": "one-act-is-a-trait",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "“He shared his umbrella with me in the rain,” says a stranger. The two never met again.",
+      "g": "o",
+      "e": {
+       "t": "one-act-is-a-trait",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "A rival falls in the final. Sue helps her to her feet, and the crowd claps.",
+      "g": "o",
+      "e": {
+       "t": "one-act-is-a-trait",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "The note reads: “Dear Jan, you found my purse at the fair and brought it back. Thank you!”",
+      "g": "o",
+      "e": {
+       "t": "one-act-is-a-trait",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "A woman spoke up for somebody at the bus stop. The newspaper calls her the bravest person in town.",
+      "g": "o",
+      "e": {
+       "t": "one-act-is-a-trait",
+       "s": "sees-a-struggle"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "This morning Olaf told his boss about his mistake. What he does on other mornings nobody says.",
+      "g": "o",
+      "e": {
+       "t": "one-act-is-a-trait",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "Five dollars lie in the hat of the band. Mia put them there.",
+      "g": "o",
+      "e": {
+       "t": "one-act-is-a-trait",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "For years Ada has told customers the truth about her fish, also on bad days. She would not want it otherwise.",
+      "g": "t",
+      "e": {
+       "o": "trait-taken-for-one-act",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "At home, at work and in the club, Omar shares what he has. It gives him joy.",
+      "g": "t",
+      "e": {
+       "o": "trait-taken-for-one-act",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "Whoever asks Lin gets an honest answer, kindly said. She has done so for as long as they know her.",
+      "g": "t",
+      "e": {
+       "o": "trait-taken-for-one-act",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "Friends, rivals and strangers all say the same: Noor is fair. It comes to her easily.",
+      "g": "t",
+      "e": {
+       "o": "trait-taken-for-one-act",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "With pupils, animals and machines alike, Greta stays patient. She enjoys slow work.",
+      "g": "t",
+      "e": {
+       "o": "trait-taken-for-one-act",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "He gives a tenth of his pay each month, as his faith teaches, and is happy to do it.",
+      "g": "t",
+      "e": {
+       "o": "trait-taken-for-one-act",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "Whether anybody looks or not, Ivo leaves the workshop clean. He likes it that way.",
+      "g": "t",
+      "e": {
+       "o": "trait-taken-for-one-act",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "All her life Sana has welcomed guests, planned or not, with real pleasure.",
+      "g": "t",
+      "e": {
+       "o": "trait-taken-for-one-act",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "Leo longs to keep the money that he found. He grits his teeth and hands it in.",
+      "g": "s",
+      "e": {
+       "o": "struggle-taken-for-ease",
+       "t": "struggle-taken-for-ease"
+      }
+     },
+     {
+      "t": "All in him wants to stay in bed. Still, Max gets up, for he promised to help.",
+      "g": "s",
+      "e": {
+       "o": "struggle-taken-for-ease",
+       "t": "struggle-taken-for-ease"
+      }
+     },
+     {
+      "t": "Ana is furious and wants to shout. She counts to ten and speaks calmly.",
+      "g": "s",
+      "e": {
+       "o": "struggle-taken-for-ease",
+       "t": "struggle-taken-for-ease"
+      }
+     },
+     {
+      "t": "Raj wants the last slice badly. He leaves it for his sister and sighs.",
+      "g": "s",
+      "e": {
+       "o": "struggle-taken-for-ease",
+       "t": "struggle-taken-for-ease"
+      }
+     },
+     {
+      "t": "Tom hates to admit it. After an hour of walking up and down, he says: it was me.",
+      "g": "s",
+      "e": {
+       "o": "struggle-taken-for-ease",
+       "t": "struggle-taken-for-ease"
+      }
+     },
+     {
+      "t": "She dreads the visit and would rather go to the lake. She goes, as she said she would.",
+      "g": "s",
+      "e": {
+       "o": "struggle-taken-for-ease",
+       "t": "struggle-taken-for-ease"
+      }
+     },
+     {
+      "t": "Every step toward the stage is hard for Finn, who wants to run. He goes up and speaks for his friend.",
+      "g": "s",
+      "e": {
+       "o": "struggle-taken-for-ease",
+       "t": "struggle-taken-for-ease"
+      }
+     },
+     {
+      "t": "He gives to the poor every week, and each time he has to fight the wish to keep it.",
+      "g": "s",
+      "e": {
+       "o": "struggle-taken-for-ease",
+       "t": "struggle-taken-for-ease"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "At the last meeting Vito let the others speak first.",
+      "g": "o",
+      "e": {
+       "t": "one-act-is-a-trait",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "Once, on a hike, Carla shared her water with a stranger.",
+      "g": "o",
+      "e": {
+       "t": "one-act-is-a-trait",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "In good years and bad ones Emil pays his helpers fairly, and it pleases him.",
+      "g": "t",
+      "e": {
+       "o": "trait-taken-for-one-act",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "Classmates, cousins, teammates: all know that Yara keeps a secret, and that she does it gladly.",
+      "g": "t",
+      "e": {
+       "o": "trait-taken-for-one-act",
+       "s": "sees-a-struggle"
+      }
+     },
+     {
+      "t": "Pavel would love to tell the news. He bites his lip and keeps the secret.",
+      "g": "s",
+      "e": {
+       "o": "struggle-taken-for-ease",
+       "t": "struggle-taken-for-ease"
+      }
+     },
+     {
+      "t": "Hana is bored by the long game and longs to leave. She stays, because she gave her word.",
+      "g": "s",
+      "e": {
+       "o": "struggle-taken-for-ease",
+       "t": "struggle-taken-for-ease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-line-between",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "honesty",
+      "x": "too little: hides, flatters; too much: tells every thought and every secret; right: true, when it matters, in a kind way"
+     },
+     {
+      "v": "saving money and things",
+      "x": "too little: all is gone on the first day; too much: lets others pay each time; right: keeps enough and gives with sense"
+     },
+     {
+      "v": "helping others",
+      "x": "too little: looks away; too much: takes over what they want to do themselves; right: asks first, then does what is needed"
+     },
+     {
+      "v": "standing up for your view",
+      "x": "too little: nods at everything; too much: cannot hear a good reason; right: says it, listens, and can change"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the quality: {v}",
+   "ask": "draw a line; write too little at one end and too much at the other | tell a short made-up scene for each end and one for the right measure | some thoughts: {x} | now keep the act and change the person: a beginner, somebody old, somebody in a hurry; does the right measure move? | find a case in which the measure lies near one end | last question, for thinking: is there an act that has no right measure at all, such as cruelty?",
+   "watch": [
+    {
+     "see": "the right measure sits exactly in the middle",
+     "means": "on paper it does; in life it moves",
+     "next": "think of training: an athlete and a beginner need different amounts"
+    },
+    {
+     "see": "one end stays empty",
+     "means": "some qualities have no name for one side",
+     "next": "describe it in a sentence"
+    },
+    {
+     "see": "a partner puts the same scene elsewhere",
+     "means": "people and places differ in what they expect",
+     "next": "say what each of you sees as the cost"
+    },
+    {
+     "see": "you say that it depends",
+     "means": "true, and here the work begins",
+     "next": "name the three things it depends on: who, when, what for"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "does-this-break-the-view",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "Good people disagree, so asking what a good person would do gives no answer.",
+      "a": "the view gives hints: do what is honest, avoid what is cruel; and rules can collide as well"
+     },
+     {
+      "o": "Virtues differ from place to place, so none of them holds for all.",
+      "a": "the way of showing respect differs; that respect counts may be shared; Confucian, Greek and African thinkers all speak of character"
+     },
+     {
+      "o": "People act differently in a hurry or in a crowd, so there is no such thing as character.",
+      "a": "studies do show that the situation matters a lot; the view answers that full virtue is rare and has to be built"
+     },
+     {
+      "o": "If a good act gives you pleasure, it does not count.",
+      "a": "Aristotle says the reverse: a generous person likes to give; others, close to Kant, answer that an act done from duty against your wish shows its worth most clearly"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody objects to virtue ethics: “{o}”",
+   "ask": "say the objection in your own words, as strong as you can | what would somebody who holds the view answer? write it before you read on | one answer: {a} | does the answer meet the whole objection, or only a part? | write one sentence for what is left open | with a partner: one attacks, one defends, then change",
+   "watch": [
+    {
+     "see": "your answer attacks the speaker",
+     "means": "the objection still stands",
+     "next": "answer the sentence, not the person"
+    },
+    {
+     "see": "your answer says that all views have this trouble",
+     "means": "that can be a fair point; it does not make the trouble go away",
+     "next": "add what this view does about it"
+    },
+    {
+     "see": "you are convinced by the objection",
+     "means": "that is allowed; many are",
+     "next": "say which part of the view you would still keep"
+    },
+    {
+     "see": "both sides sound right",
+     "means": "then you have understood a real dispute",
+     "next": "ask what fact, if you knew it, would tip you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the learner's own faults": "nobody has to tell about their character; the scenes are made up",
+  "whether virtue ethics is right": "argued, never scored",
+  "how character is taught": "moral-education-development"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/ethics-virtue/",
+  "https://plato.stanford.edu/entries/aristotle-ethics/",
+  "https://plato.stanford.edu/entries/ethics-chinese/",
+  "https://plato.stanford.edu/entries/african-ethics/"
+ ],
+ "lines": {
+  "mean": "by Aristotle's idea of the mean: how much of the quality in capitals does the text show?",
+  "mean.l": "the moment called for it, and the person held back or looked away",
+  "mean.m": "it fits the person, the time and the reason",
+  "mean.w1": "turning back can be brave: he stands the laughter, and the danger is real",
+  "mean.w2": "the trust rests on what he knows of the friend",
+  "mean.w3": "on this view anger too has a right measure: here it is about a real wrong, and it stops at words",
+  "mean.h": "it goes past what fits, and does harm or loses its point",
+  "mean.w4": "the word is modesty: here there is so much of it that others go without help",
+  "trait": "what does the text show?",
+  "trait.o": "the text tells of one day; that is too little to know what somebody is like",
+  "trait.w1": "the newspaper says more than one act can show",
+  "trait.t": "the text shows it over time or in many places, and the person does it willingly",
+  "trait.s": "the person does right and has to hold down a wish to do otherwise; Aristotle calls this strength of will and sets it below full virtue; others admire it more",
+  "trait.w2": "it is a habit, but not a glad one: each time he must hold down the wish"
+ }
+}

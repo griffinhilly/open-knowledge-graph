@@ -1,0 +1,767 @@
+{
+ "topic": "double-subject-pronouns-avoidance",
+ "learner": "self",
+ "understand": {
+  "what": "My brother, he fixed it names the subject twice, once with the noun and once with he",
+  "old": "it is old and normal in talk, in songs and ballads, in stories and in several dialects; there it sets the topic: My father, he was a sailor",
+  "setting": "edited school English names the subject once: My brother fixed it",
+  "own": "My sister called, and she left a message is fine everywhere: she has a verb of its own",
+  "self": "My brother himself fixed it is fine: himself adds weight and is no second subject",
+  "long": "after a long subject it is easy to add a pronoun; look for the verb and ask who does it; no comma goes between subject and verb"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "says what the pronoun does in the sentence"
+  },
+  "edit": {
+   "claim": "produce",
+   "does": "edits for school English and keeps the facts"
+  },
+  "voice": {
+   "claim": "transfer",
+   "does": "uses the form on purpose in a voice, and edits it out in a report"
+  },
+  "listen": {
+   "claim": "explain",
+   "does": "finds out where the form lives and what it does there"
+  }
+ },
+ "errors": {
+  "overlooks-the-second-name": {
+   "looks": "does not see that the subject is named twice",
+   "suggests": "may use this form in talk, as many do",
+   "next": "how many verbs? how many subjects?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "flags-each-pronoun": {
+   "looks": "finds a second subject where the pronoun has its own verb",
+   "suggests": "may stop at the pronoun and not read on",
+   "next": "give each verb its own subject: called: my sister; left: she"
+  },
+  "takes-self-for-a-subject": {
+   "looks": "takes himself or herself for a second subject",
+   "suggests": "may look at the place only",
+   "next": "leave the word out: is the sentence still whole and the same?"
+  },
+  "leaves-a-comma-behind": {
+   "looks": "takes the pronoun out and leaves the comma",
+   "suggests": "very easy to do",
+   "next": "nothing may stand between a subject and its verb, unless it is a pair of commas"
+  },
+  "drops-a-fact": {
+   "looks": "chooses a short version that has lost a fact",
+   "suggests": "may think that shorter is always better",
+   "next": "compare with the first line: who, what, where, when?"
+  },
+  "keeps-both": {
+   "looks": "keeps both names of the subject",
+   "suggests": "it sounds right in talk",
+   "next": "for school English: cross out one of the two"
+  },
+  "loses-the-verb": {
+   "looks": "ends up with no full sentence",
+   "suggests": "may have taken out too much or changed the verb",
+   "next": "read it alone: does it say something?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-pronoun-do",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "t": "it names the same subject twice",
+     "o": "it is the only subject of its verb",
+     "s": "it adds emphasis"
+    },
+    "items": [
+     {
+      "t": "My brother, HE fixed the roof.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-second-name",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "Those shoes, THEY never fit me.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-second-name",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "The man who sold us the boat, HE lives by the harbor.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-second-name",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "The key to the shed, IT hangs by the door.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-second-name",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "Leo and I, WE missed the last bus.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-second-name",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "What she told us, IT made no sense.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-second-name",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "Mom says that the twins, THEY ate it all.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-second-name",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "SHE sings in a choir, my aunt from Peru.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-second-name",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "When the storm came, the goats, THEY ran home.",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-second-name",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "Your father, was HE a sailor?",
+      "g": "t",
+      "e": {
+       "o": "overlooks-the-second-name",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "My brother came, and HE fixed the roof.",
+      "g": "o",
+      "e": {
+       "t": "flags-each-pronoun",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "If shoes hurt, THEY are too small.",
+      "g": "o",
+      "e": {
+       "t": "flags-each-pronoun",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "The man says that HE lives by the harbor.",
+      "g": "o",
+      "e": {
+       "t": "flags-each-pronoun",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "Take the key; IT hangs by the door.",
+      "g": "o",
+      "e": {
+       "t": "flags-each-pronoun",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "Leo and I ran, but WE missed the last bus.",
+      "g": "o",
+      "e": {
+       "t": "flags-each-pronoun",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "What did she mean when SHE told us that?",
+      "g": "o",
+      "e": {
+       "t": "flags-each-pronoun",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "The twins think THEY ate it all.",
+      "g": "o",
+      "e": {
+       "t": "flags-each-pronoun",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "The aunt whom SHE sings with is from Peru.",
+      "g": "o",
+      "e": {
+       "t": "flags-each-pronoun",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "When the goats saw the storm, THEY ran home.",
+      "g": "o",
+      "e": {
+       "t": "flags-each-pronoun",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "Was your father young when HE became a sailor?",
+      "g": "o",
+      "e": {
+       "t": "flags-each-pronoun",
+       "s": "wrong-group"
+      }
+     },
+     {
+      "t": "My brother HIMSELF fixed the roof.",
+      "g": "s",
+      "e": {
+       "t": "takes-self-for-a-subject",
+       "o": "takes-self-for-a-subject"
+      }
+     },
+     {
+      "t": "The shoes THEMSELVES were cheap; the laces cost more.",
+      "g": "s",
+      "e": {
+       "t": "takes-self-for-a-subject",
+       "o": "takes-self-for-a-subject"
+      }
+     },
+     {
+      "t": "The man built the boat HIMSELF.",
+      "g": "s",
+      "e": {
+       "t": "takes-self-for-a-subject",
+       "o": "takes-self-for-a-subject"
+      }
+     },
+     {
+      "t": "Only the door ITSELF was made of glass.",
+      "g": "s",
+      "e": {
+       "t": "takes-self-for-a-subject",
+       "o": "takes-self-for-a-subject"
+      }
+     },
+     {
+      "t": "We grew the beans OURSELVES.",
+      "g": "s",
+      "e": {
+       "t": "takes-self-for-a-subject",
+       "o": "takes-self-for-a-subject"
+      }
+     },
+     {
+      "t": "What she HERSELF said made no sense.",
+      "g": "s",
+      "e": {
+       "t": "takes-self-for-a-subject",
+       "o": "takes-self-for-a-subject"
+      }
+     },
+     {
+      "t": "Mom says that the twins chose it THEMSELVES.",
+      "g": "s",
+      "e": {
+       "t": "takes-self-for-a-subject",
+       "o": "takes-self-for-a-subject"
+      }
+     },
+     {
+      "t": "Did your aunt HERSELF sing?",
+      "g": "s",
+      "e": {
+       "t": "takes-self-for-a-subject",
+       "o": "takes-self-for-a-subject"
+      }
+     },
+     {
+      "t": "When the goats THEMSELVES opened the gate, we laughed.",
+      "g": "s",
+      "e": {
+       "t": "takes-self-for-a-subject",
+       "o": "takes-self-for-a-subject"
+      }
+     },
+     {
+      "t": "It was the king HIMSELF who waved.",
+      "g": "s",
+      "e": {
+       "t": "takes-self-for-a-subject",
+       "o": "takes-self-for-a-subject"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "edit-for-the-school-paper",
+   "can": "edit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "edit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "My brother, he fixed the roof.",
+      "a": "My brother fixed the roof.",
+      "no": {
+       "My brother, fixed the roof.": "leaves-a-comma-behind",
+       "My brother fixed.": "drops-a-fact"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The students, they finished early.",
+      "a": "The students finished early.",
+      "no": {
+       "The students, finished early.": "leaves-a-comma-behind",
+       "The students they finished early.": "keeps-both"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "My friend Omar, he can whistle with two fingers.",
+      "a": "My friend Omar can whistle with two fingers.",
+      "no": {
+       "My friend Omar can whistle.": "drops-a-fact",
+       "My friend Omar, with two fingers.": "loses-the-verb"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The boy with the drums, he lives upstairs.",
+      "a": "The boy with the drums lives upstairs.",
+      "no": {
+       "The boy lives upstairs.": "drops-a-fact",
+       "The boy with the drums upstairs.": "loses-the-verb"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The noise from the street, it woke the baby.",
+      "a": "The noise from the street woke the baby.",
+      "no": {
+       "The noise woke the baby.": "drops-a-fact",
+       "The noise from the street, the baby.": "loses-the-verb"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "My cousins in Texas, they raise goats.",
+      "a": "My cousins in Texas raise goats.",
+      "no": {
+       "My cousins in Texas, raise goats.": "leaves-a-comma-behind",
+       "My cousins raise goats.": "drops-a-fact"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The woman who sold us the house, she called today.",
+      "a": "The woman who sold us the house called today.",
+      "no": {
+       "The woman called today.": "drops-a-fact",
+       "The woman who sold us the house today.": "loses-the-verb"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "My sister, who hates rain, she moved to Oregon.",
+      "a": "My sister, who hates rain, moved to Oregon.",
+      "no": {
+       "My sister moved to Oregon.": "drops-a-fact",
+       "My sister, who hates rain in Oregon.": "loses-the-verb"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The soup you made, it smells good.",
+      "a": "The soup you made smells good.",
+      "no": {
+       "The soup you made, smells good.": "leaves-a-comma-behind",
+       "The soup smells good.": "drops-a-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Anyone who is late, they must sign here.",
+      "a": "Anyone who is late must sign here.",
+      "no": {
+       "Anyone who is late, must sign here.": "leaves-a-comma-behind",
+       "Anyone who is late they must sign here.": "keeps-both"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Learning to swim, it takes time.",
+      "a": "Learning to swim takes time.",
+      "no": {
+       "Learning to swim, takes time.": "leaves-a-comma-behind",
+       "Learning to swim it takes time.": "keeps-both"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "What she said, it surprised me.",
+      "a": "What she said surprised me.",
+      "no": {
+       "What she said it surprised me.": "keeps-both",
+       "She surprised me.": "drops-a-fact"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "That the key was lost, it bothered nobody.",
+      "a": "That the key was lost bothered nobody.",
+      "no": {
+       "That the key was lost, bothered nobody.": "leaves-a-comma-behind",
+       "The key was lost.": "drops-a-fact"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "My mom and I, we built a shed.",
+      "a": "My mom and I built a shed.",
+      "no": {
+       "My mom and I we built a shed.": "keeps-both",
+       "My mom built a shed.": "drops-a-fact"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Neither the cook nor the guard, they heard it.",
+      "a": "Neither the cook nor the guard heard it.",
+      "no": {
+       "Neither the cook nor the guard, heard it.": "leaves-a-comma-behind",
+       "The cook did not hear it.": "drops-a-fact"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Our teacher, he plays the banjo and he sings.",
+      "a": "Our teacher plays the banjo and sings.",
+      "no": {
+       "Our teacher, plays the banjo and sings.": "leaves-a-comma-behind",
+       "Our teacher sings.": "drops-a-fact"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "My uncle bakes, and my aunt, she sells the bread.",
+      "a": "My uncle bakes, and my aunt sells the bread.",
+      "no": {
+       "My uncle bakes, and my aunt, sells the bread.": "leaves-a-comma-behind",
+       "My uncle bakes and sells the bread.": "drops-a-fact"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "I think your dog, it wants to go out.",
+      "a": "I think your dog wants to go out.",
+      "no": {
+       "I think your dog, wants to go out.": "leaves-a-comma-behind",
+       "I think your dog it wants to go out.": "keeps-both"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Because the driver, he was ill, we walked.",
+      "a": "Because the driver was ill, we walked.",
+      "no": {
+       "Because the driver, was ill, we walked.": "leaves-a-comma-behind",
+       "Because the driver ill, we walked.": "loses-the-verb"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Yesterday the lights in the hall, they went out.",
+      "a": "Yesterday the lights in the hall went out.",
+      "no": {
+       "The lights in the hall went out.": "drops-a-fact",
+       "Yesterday the lights out in the hall.": "loses-the-verb"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Your parents, do they know?",
+      "a": "Do your parents know?",
+      "no": {
+       "Your parents, do know?": "leaves-a-comma-behind",
+       "Do your parents they know?": "keeps-both"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rosa, where did she put the map?",
+      "a": "Where did Rosa put the map?",
+      "no": {
+       "Where did Rosa she put the map?": "keeps-both",
+       "Rosa, where the map?": "loses-the-verb"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The house on the corner, nobody lives in it.",
+      "a": "Nobody lives in the house on the corner.",
+      "no": {
+       "The house is on the corner.": "drops-a-fact",
+       "Nobody in the house on the corner.": "loses-the-verb"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "That song, everybody knows it.",
+      "a": "Everybody knows that song.",
+      "no": {
+       "Everybody knows that song it.": "keeps-both",
+       "That song, everybody.": "loses-the-verb"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "She drew this, my little sister.",
+      "a": "My little sister drew this.",
+      "no": {
+       "She my little sister drew this.": "keeps-both",
+       "My little sister, this.": "loses-the-verb"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "They are too small, these boots.",
+      "a": "These boots are too small.",
+      "no": {
+       "These boots they are too small.": "keeps-both",
+       "These boots are small.": "drops-a-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "told-and-reported",
+   "can": "voice",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "how the goat got into the kitchen",
+      "a": "Now that goat, she was no fool.",
+      "b": "The goat opened the door herself."
+     },
+     {
+      "t": "the night the lights went out",
+      "a": "My grandma, she lit forty candles.",
+      "b": "My grandmother lit forty candles."
+     },
+     {
+      "t": "the fish that got away",
+      "a": "That fish, it looked right at me.",
+      "b": "The fish escaped at the shore."
+     },
+     {
+      "t": "the player who scored from the parking lot",
+      "a": "That kid, he never even looked.",
+      "b": "The player scored from far away without looking."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a story: {t}",
+   "ask": "tell it first as somebody who has a big circle of listeners; use the form with two names two or three times, where you bring in somebody new: “{a}” | say it aloud: what does the little stop after the name do? | now write four sentences on the same event for the school paper: “{b}” | in the report, cross out each second name and each comma that is left alone | compare: what does the told version have that the report does not, and the other way round? | write one line about which you would use in: a play, a science report, a song, a letter to the town",
+   "watch": [
+    {
+     "see": "uses the form in each line of the story",
+     "means": "the effect wears off",
+     "next": "keep it for the entrance of somebody important"
+    },
+    {
+     "see": "the report still has a comma after the subject",
+     "means": "the most common leftover",
+     "next": "read from the subject straight to the verb"
+    },
+    {
+     "see": "says that the told version is wrong",
+     "means": "it is a different setting, with its own habits",
+     "next": "ask: would a play be better without it?"
+    },
+    {
+     "see": "the report has lost the fun",
+     "means": "that may be fine for a report",
+     "next": "ask what its reader needs"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-does-it-live",
+   "can": "listen",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "an old ballad or folk song.",
+      "f": "singers use it often; the short word can also help the beat"
+     },
+     {
+      "w": "a play, a film or a comic with much talk.",
+      "f": "it brings a person in and gives the speaker a moment"
+     },
+     {
+      "w": "a sports report on radio or video.",
+      "f": "the name comes first, so listeners know at once who is meant"
+     },
+     {
+      "w": "another language you or somebody near you speaks, or everyday spoken French: “Mon frère, il chante.”",
+      "f": "in everyday spoken French this is very common; formal writing uses it less"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a place to look: {w}",
+   "ask": "be a researcher: look or listen for lines in which somebody is named twice, as in “My father, he was a sailor” | note five of them with their place, or note that you found none and how long you looked | what does the form do there: bring somebody in, set one against another, give a stop, keep the beat? | compare with what is known: {f} | language experts find it in English since the oldest texts; in print it has become rare | write three sentences: where it lives, what it does, and why an editor of a school paper still takes it out",
+   "watch": [
+    {
+     "see": "finds lines such as “he said that he sang”",
+     "means": "there each “he” has a verb of its own",
+     "next": "ask: two names for one verb?"
+    },
+    {
+     "see": "finds none",
+     "means": "a result too",
+     "next": "write down where and how long you looked, then try a song"
+    },
+    {
+     "see": "says that only careless people talk so",
+     "means": "people in all walks of life do, presidents too",
+     "next": "ask what the form does for the listener"
+    },
+    {
+     "see": "finds it in a book",
+     "means": "often in the speech of a person in the story",
+     "next": "look for the quotation marks"
+    }
+   ],
+   "safety": "use songs, plays, films or videos that are open to all; no recording of people without asking them"
+  }
+ ],
+ "left_out": {
+  "which form is better": "neither; the setting decides; the form in talk is never scored as wrong",
+  "it as a stand-in, as in it is raining": "another topic"
+ },
+ "sources": [
+  "https://languagelog.ldc.upenn.edu/nll/?p=629",
+  "https://en.wikipedia.org/wiki/Dislocation_(syntax)"
+ ],
+ "lines": {
+  "job": "look at the pronoun in capitals: what is its job?",
+  "job.t": "a double subject: a pronoun and another phrase both name the subject; usual in talk and songs, not in edited school English",
+  "job.o": "a subject pronoun: it is the only subject of its verb; usual in all English",
+  "job.s": "an intensive pronoun: “-self” or “-selves” stresses a noun or another pronoun; the subject is named once; usual in all English",
+  "edit.i1": "which version fits edited school English and keeps the facts?",
+  "edit.i1.why": "the subject is named once, and no comma parts it from its verb",
+  "edit.i2": "which version fits edited school English and keeps the facts?",
+  "edit.i2.why": "without the comma, “they” is still a second subject",
+  "edit.i3": "which version fits edited school English and keeps the facts?",
+  "edit.i3.why": "“Omar” is the subject of “can whistle”",
+  "edit.i4": "which version fits edited school English and keeps the facts?",
+  "edit.i4.why": "“with the drums” is part of the subject and stays",
+  "edit.i5": "which version fits edited school English and keeps the facts?",
+  "edit.i5.why": "“noise” is the subject of “woke”",
+  "edit.i6": "which version fits edited school English and keeps the facts?",
+  "edit.i6.why": "“in Texas” is part of the subject; no comma follows it",
+  "edit.i7": "which version fits edited school English and keeps the facts?",
+  "edit.i7.why": "the long subject ends at “house”; its verb “called” follows at once",
+  "edit.i8": "which version fits edited school English and keeps the facts?",
+  "edit.i8.why": "here both commas stay: they enclose the extra clause “who hates rain”",
+  "edit.i9": "which version fits edited school English and keeps the facts?",
+  "edit.i9.why": "the subject is “the soup you made”",
+  "edit.i10": "which version fits edited school English and keeps the facts?",
+  "edit.i10.why": "the subject is “anyone who is late”",
+  "edit.i11": "which version fits edited school English and keeps the facts?",
+  "edit.i11.why": "a gerund phrase, “learning to swim”, is the whole subject",
+  "edit.i12": "which version fits edited school English and keeps the facts?",
+  "edit.i12.why": "a whole clause, “what she said”, can be the subject",
+  "edit.i13": "which version fits edited school English and keeps the facts?",
+  "edit.i13.why": "the clause “that the key was lost” is the subject of “bothered”",
+  "edit.i14": "which version fits edited school English and keeps the facts?",
+  "edit.i14.why": "the pair “my mom and I” is one compound subject",
+  "edit.i15": "which version fits edited school English and keeps the facts?",
+  "edit.i15.why": "the pair with “neither” and “nor” is already the subject",
+  "edit.i16": "which version fits edited school English and keeps the facts?",
+  "edit.i16.why": "one subject can have two verbs: “plays” and “sings”",
+  "edit.i17": "which version fits edited school English and keeps the facts?",
+  "edit.i17.why": "the comma before “and” joins two clauses and stays",
+  "edit.i18": "which version fits edited school English and keeps the facts?",
+  "edit.i18.why": "the subject of the inner clause is “your dog”",
+  "edit.i19": "which version fits edited school English and keeps the facts?",
+  "edit.i19.why": "the comma after “ill” ends the opening clause and stays",
+  "edit.i20": "which version fits edited school English and keeps the facts?",
+  "edit.i20.why": "“yesterday” tells the time; “lights” is the subject",
+  "edit.i21": "which version fits edited school English and keeps the facts?",
+  "edit.i21.why": "in a question the noun takes the place of “they”, after “do”",
+  "edit.i22": "which version fits edited school English and keeps the facts?",
+  "edit.i22.why": "“Rosa” moves to the place of “she”",
+  "edit.i23": "which version fits edited school English and keeps the facts?",
+  "edit.i23.why": "here the doubled part is an object: it goes back to its place after “in”",
+  "edit.i24": "which version fits edited school English and keeps the facts?",
+  "edit.i24.why": "here the doubled part is the object of “knows”",
+  "edit.i25": "which version fits edited school English and keeps the facts?",
+  "edit.i25.why": "the name was added at the end; it takes the place of “she”",
+  "edit.i26": "which version fits edited school English and keeps the facts?",
+  "edit.i26.why": "“these boots” takes the place of “they”"
+ }
+}

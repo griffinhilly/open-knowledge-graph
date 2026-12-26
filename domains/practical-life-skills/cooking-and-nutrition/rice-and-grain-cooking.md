@@ -24,61 +24,84 @@ status: validated
 # Rice and Grain Cooking
 
 ## Core Idea
-Cooking rice and grains well comes down to water ratio, heat management, and resting. The absorption method — bringing a measured amount of water and grain to a boil, reducing to a low simmer, covering, and cooking until the water is absorbed — is the most common technique and produces distinct, fluffy grains when the ratio is correct. Different grains require different ratios: long-grain white rice uses roughly 1:1.5 (grain to water), brown rice uses 1:2.5, and quinoa uses 1:2. Resting off heat for 5-10 minutes after cooking allows residual steam to finish the process and makes the grains easier to fluff without becoming mushy.
+In the lid method the water is measured, and the grain takes all of it. A grown-up boils it, covers it and turns it low. The lid stays shut, and the pot rests 10 minutes off the heat. For 1 cup, white rice takes about 1 1/2 to 2 cups of water, by kind. Quinoa takes about 2, and brown rice about 2 1/4, so read your packet. Cooked rice goes into the cold within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F (32°C)).
 
 ## How It's Best Learned
-Master plain white rice first using the absorption method, adjusting the water ratio until results are consistent. Then cook brown rice and quinoa to learn how whole grains and pseudocereals differ in timing and water needs. Practice the pilaf method (toasting grains in fat before adding liquid) to experience how it changes flavor and texture.
+You can do these steps alone or with a partner.
+
+1. Read three packets. What is the ratio of water to grain (how much water for how much grain)?
+2. Work out grain and water for twice as many people.
+3. Put the steps in order and say what each is for.
+4. When a grown-up cooks rice, write down water, minutes, rest and how it came out. The grown-up lifts the lid, away from the face: steam burns.
+5. Change one thing next time, never two.
+6. Plan the end: a flat box, a label, a clock time.
+
+Cooked rice goes into the cold within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F (32°C)). Eat it within a day and heat it once, steaming all through. That is UK advice. The US rule for leftovers is 3 to 4 days. If it was out too long, throw it out, since heating again does not destroy the poison.
+
+If you are stuck: wet means too much water. Hard and dry means too little, or steam got out.
+
+Burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
 
 ## Common Misconceptions
-- All rice cooks the same way — short-grain, long-grain, basmati, jasmine, and arborio each have different starch compositions and require different water ratios and techniques.
-- Lifting the lid to check rice is fine — releasing steam during the absorption method disrupts the cooking environment and can result in undercooked or unevenly cooked grains.
-- Brown rice is just white rice that takes longer — brown rice retains the bran and germ layers, which affect not only cooking time but also water absorption, texture, and nutritional content.
+- "One ratio fits all rice." Bran, size and age of the grain change it.
+- "A quick look does no harm." It lets out the steam that cooks the top.
+- "More time makes up for too little water." The pot is dry, so it does not.
+- "Twice the rice needs twice the time." Each grain is as thick as before.
+- "Frying makes old rice safe." The poison stays.
 
 ## Questions
 
 ```yaml
-- question: "Brown rice requires more water and a longer cooking time than long-grain white rice. What is the primary reason?"
+- question: "Why does brown rice need more water and time than white rice?"
   type: multiple-choice
   options:
-    - "Brown rice has larger grains that take longer to hydrate"
-    - "Brown rice retains the bran and germ layers, which act as a barrier slowing water penetration"
-    - "Brown rice has a higher starch content that requires more water to gelatinize"
-    - "Brown rice and white rice need the same water ratio — you just cook brown rice longer"
-  answer: 1
-  explanation: "The bran layer — the fiber-rich outer coating left intact on brown rice — slows the absorption of water into the starchy interior. This is why both more water (1:2.5 vs 1:1.5) and more time (45 min vs 15–18 min) are needed. It is not simply a matter of grain size or starch content. Option D is the most common misconception: using the same ratio for brown rice will produce underdone, hard results even with extra time."
+    - "Its bran slows the water down"
+    - "Its grains are much bigger and heavier"
+    - "It holds far more starch"
+    - "It is older when it is sold"
+  answer: 0
+  explanation: "Brown rice still has its bran, a tough coat. Water gets through it slowly. White rice has had it milled off."
 
-- question: "Midway through cooking rice with the absorption method, you lift the lid and see the rice looks underdone but nearly all the water is gone. What is the most likely result?"
+- question: "Rice was cooked at 6 p.m. and stood on the stove until 11 p.m. What now?"
   type: multiple-choice
   options:
-    - "The rice will finish cooking fine from the residual heat in the pot"
-    - "The rice will be overcooked because removing the lid accelerated evaporation"
-    - "The rice will be unevenly cooked — lifting the lid released the steam that was finishing the top layer"
-    - "No effect — the lid is only for heat retention, not for cooking"
-  answer: 2
-  explanation: "The steam trapped inside the pot cooks the top layer of rice. Lifting the lid releases that steam, disrupting the controlled cooking environment and leaving the top layer undercooked or unevenly done. The absorption method relies on a closed system where all moisture — both liquid water and steam — stays in the pot. This is why the rule exists to leave the lid alone once the simmer starts."
+    - "Throw it out, it was warm too long"
+    - "Fry it hard, that makes it safe"
+    - "Chill it now and eat it tomorrow at noon"
+    - "Rinse it well and heat it"
+  answer: 0
+  explanation: "Five hours are over the limit. Germs can leave a poison that frying, boiling and rinsing do not remove. The cold does not undo it."
 
-- question: "Brown rice can be cooked using the same water ratio as white rice as long as you increase the cooking time to compensate."
+- question: "Brown rice comes out right with the water of white rice if it only cooks longer."
   type: true-false
   answer: false
-  explanation: "False. The bran layer on brown rice requires more water, not just more time. If you use a 1:1.5 ratio with brown rice and cook it longer, the water will be absorbed or evaporated before the grain is fully cooked, resulting in undercooked, hard rice. Brown rice requires approximately a 1:2.5 ratio to have enough water available throughout the full cooking process."
+  explanation: "Its bran slows the water down, so it cooks longer, and more water turns to steam on the way. It needs more time and more water. The packet gives the ratio."
 
 - question: "The 5–10 minute resting period off heat after cooking rice serves a genuine functional purpose, not just a waiting step."
   type: true-false
   answer: true
-  explanation: "True. After the heat is turned off, residual steam trapped under the lid continues to finish cooking the top layer of rice. The rest period also allows the starch to firm up slightly, so grains separate cleanly when fluffed rather than clumping together. Skipping the rest and fluffing immediately often produces mushier, stickier rice."
+  explanation: "Steam under the lid goes on cooking the top layer, and the moisture spreads evenly. The grains get a little firmer and come apart. Rice that is stirred at once is wet on top and sticky below."
 
 - question: "Why does the absorption method require you to measure the water ratio precisely before cooking begins, unlike boiling pasta where you use excess water and drain it?"
   type: short-answer
-  answer: "In the absorption method, all the water added to the pot gets absorbed by the grain and converted to steam — none is drained off. If the ratio is wrong, you cannot correct it mid-cook: too little water means undercooked grain; too much means mushy grain. With pasta, excess water gives you a buffer because you drain whatever isn't absorbed."
-  explanation: "This distinction captures the fundamental difference between the two methods. The absorption method is a closed system with no correction mechanism: all the water you add is the water the grain gets. Getting it right from the start is essential, which is why different grains require learning their specific ratios rather than just using one universal amount."
+  answer: "In the lid method no water is poured off. The grain takes it up, and a little leaves as steam. Too little water leaves the grain hard, and too much makes it mushy. Pasta water is poured off at the end, so extra water does no harm."
+  explanation: "A full answer says where the water goes in each method. Each grain has its own ratio, so read the packet first."
 ```
 
 ## Explainer
 
-Cooking rice and grains is essentially controlled hydration: you're introducing a precise amount of water into dense, dry starch granules and applying heat to gelatinize them into a tender, cooked state. The **absorption method** — measuring a fixed ratio of grain to water, bringing to a boil, then reducing to a low simmer with the lid on — works because all the water you add gets absorbed and converted to steam, with none wasted. This is different from the pasta method, where you use a large excess of water and drain it off. The absorption method requires you to get the ratio right from the start, which is why ratios are the foundational skill.
+Raw rice is hard and dry. Heat and water make its starch swell and turn soft. Starch is the food store inside the grain.
 
-The ratio varies because different grains have different starch structures and different protective layers that affect water uptake. Long-grain white rice (such as basmati or jasmine) has been milled to remove the bran and germ, leaving only the starchy endosperm. It cooks quickly and absorbs less water, requiring roughly a 1:1.5 ratio (grain to water). Brown rice retains the bran layer — an outer coating of fiber, oils, and nutrients that acts as a partial barrier, slowing water penetration. This requires both more water (1:2.5) and more time (about 45 minutes vs. 15–18 for white rice). Quinoa, technically a seed rather than a true grain, has a protein-rich outer coating (the saponin layer, which should be rinsed off to remove bitterness) and a 1:2 ratio. The broader principle is that more protective outer layers = more water and time needed.
+There are two ways to cook it. A cook can use a lid and measured water. Or the cook boils it in much water and drains it, like pasta.
 
-Heat management is as important as the ratio. The method follows a specific sequence: bring to a full boil uncovered (to establish the cooking temperature quickly), then immediately reduce to the lowest possible simmer and cover tightly. The low simmer provides just enough heat to keep the water slowly absorbed by the grain without boiling it away too fast. The lid traps steam inside the pot, and that steam is part of what cooks the grain — especially the top layer. Lifting the lid releases that steam and disrupts the cooking environment, which is why the rule exists to leave it alone once covered. After the cooking time is up and the liquid appears absorbed, remove from heat and let the rice rest covered for 5–10 minutes. Residual steam finishes the top layer, and the rest period allows the starch to firm up slightly, which makes the grains separate cleanly when you fluff them with a fork rather than clumping together.
+In the lid way, the cook brings rice and water to a boil. Then the cook covers the pot and turns the heat low, so the water goes into the grain. Nobody peeks, because the steam cooks the top. The pot rests 10 minutes off the heat, so the moisture spreads. Then a grown-up lifts the lid, and the rice is loosened with a fork.
 
-A useful extension of these techniques is the **pilaf method**: toast the dry grain in a small amount of fat before adding the liquid. The fat coats each grain and inhibits surface starch from becoming sticky, resulting in grains that stay more separate and have a nuttier, more complex flavor. The water ratio and timing remain the same as the plain absorption method — the only difference is the brief toasting step at the start. This is how most restaurant rice pilaf and many Middle Eastern grain dishes are made, and it demonstrates that the ratio and steam-trapping principles are constant even as the technique adds layers of flavor development.
+**One example.** You plan white rice for 6, and a grown-up cooks. The packet says 1 cup of rice, 1 1/2 cups of water, 18 minutes, serves 3. Twice the people means 2 cups of rice and 3 cups of water. The time is still about 18 minutes. The pot rests until 6:30, and then you eat. What is left goes into a flat box and into the refrigerator by 7:00.
+
+If something went wrong, look for the cause. Wet means too much water. Hard and dry means too little. Hard on top means the steam got out. Burnt below means the heat was too high.
+
+Brown rice keeps its bran, a tough outer coat, so it needs more water and time. Rinse quinoa, because its coat tastes bitter. Toasting the grain in a little oil first gives a nutty taste. Hot oil is a grown-up’s job.
+
+Rice takes up some arsenic, a harmful element, from soil and water. The FDA says cooking it like pasta removes part of it, and part of the added vitamins.
+
+Cooking is for doing with a grown-up in the kitchen. The grown-up handles the heat and the blade. On your own, you plan, read and judge on paper.

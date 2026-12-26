@@ -1,0 +1,793 @@
+{
+ "topic": "getting-help-troubleshooting",
+ "learner": "self",
+ "understand": {
+  "note": "first note the message and save what can be saved; then restart",
+  "why": "a restart clears the working memory and starts all programs anew; it does not mend what is stored wrongly or broken",
+  "state": "so it helps with what has built up while running, and not with a full drive, a wrong setting, a broken part",
+  "test": "each test should rule something out",
+  "stop": "heat, smoke, a swollen battery, a smell, grinding: get away or leave it alone, and tell a grown-up; files that exist only once: no experiments"
+ },
+ "can": {
+  "restart": {
+   "claim": "recognize",
+   "does": "judges whether a restart can help"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "draws the next step from message and test"
+  },
+  "log": {
+   "claim": "produce",
+   "does": "keeps a log of a search"
+  },
+  "decide": {
+   "claim": "explain",
+   "does": "weighs going on against handing over"
+  }
+ },
+ "errors": {
+  "restart-is-superstition": {
+   "looks": "takes the restart for a joke",
+   "suggests": "it sounds too simple",
+   "next": "ask: what is different afterward?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "restart-heals-all": {
+   "looks": "hopes that a restart mends anything",
+   "suggests": "it does help so often",
+   "next": "ask: is the cause in the working memory, or is it stored?"
+  },
+  "loses-the-trace": {
+   "looks": "clicks the message away or restarts before noting anything",
+   "suggests": "the window is in the way",
+   "next": "photograph it or write it down first"
+  },
+  "gives-up-at-once": {
+   "looks": "hands over what is easily tested",
+   "suggests": "it feels like something for experts",
+   "next": "try the harmless test first"
+  },
+  "guesses-on": {
+   "looks": "tries things without a reason",
+   "suggests": "something may help",
+   "next": "ask: what will I know after it?"
+  },
+  "goes-on-in-danger": {
+   "looks": "goes on where one should stop",
+   "suggests": "one is so close to it",
+   "next": "ask: what is the worst that can happen now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-a-restart-help",
+   "can": "restart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "boot",
+    "groups": {
+     "y": "a restart may well help",
+     "n": "a restart will not mend it",
+     "f": "first save or note something"
+    },
+    "items": [
+     {
+      "t": "The laptop has run for three weeks and gets slower day by day. Nothing is open.",
+      "g": "y",
+      "e": {
+       "n": "restart-is-superstition",
+       "f": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The sound was there this morning and is gone; no setting was changed.",
+      "g": "y",
+      "e": {
+       "n": "restart-is-superstition",
+       "f": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A closed program still says “already running” and cannot be opened.",
+      "g": "y",
+      "e": {
+       "n": "restart-is-superstition",
+       "f": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The phone no longer turns the picture when you turn the phone; yesterday it did.",
+      "g": "y",
+      "e": {
+       "n": "restart-is-superstition",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "An update says: “Restart needed to finish.”",
+      "g": "y",
+      "e": {
+       "n": "restart-is-superstition",
+       "f": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The printer is on and joined, but one stuck job blocks all others, even after deleting it.",
+      "g": "y",
+      "e": {
+       "n": "restart-is-superstition",
+       "f": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "After waking from sleep the laptop finds no Wi-Fi; the phone does.",
+      "g": "y",
+      "e": {
+       "n": "restart-is-superstition",
+       "f": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The keyboard on the tablet’s screen does not appear in any app since noon.",
+      "g": "y",
+      "e": {
+       "n": "restart-is-superstition",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "The drive is full: 0 bytes free.",
+      "g": "n",
+      "e": {
+       "y": "restart-heals-all",
+       "f": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The screen has a crack.",
+      "g": "n",
+      "e": {
+       "y": "restart-heals-all",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "A word in your letter is spelled wrong.",
+      "g": "n",
+      "e": {
+       "y": "restart-heals-all",
+       "f": "wrong-group"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The website of the town is down for everybody.",
+      "g": "n",
+      "e": {
+       "y": "restart-heals-all",
+       "f": "wrong-group"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The text is in a language you do not read; somebody has changed the setting.",
+      "g": "n",
+      "e": {
+       "y": "restart-heals-all",
+       "f": "wrong-group"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "You have forgotten the password of your account.",
+      "g": "n",
+      "e": {
+       "y": "restart-heals-all",
+       "f": "wrong-group"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The game needs a newer system than this tablet can have.",
+      "g": "n",
+      "e": {
+       "y": "restart-heals-all",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "You deleted a photo last week and miss it.",
+      "g": "n",
+      "e": {
+       "y": "restart-heals-all",
+       "f": "wrong-group"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The laptop hardly answers. In the window stands an hour of text that was never saved.",
+      "g": "f",
+      "e": {
+       "y": "loses-the-trace",
+       "n": "loses-the-trace"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A window shows: “Error 0x80070057 in module 3”.",
+      "g": "f",
+      "e": {
+       "y": "loses-the-trace",
+       "n": "loses-the-trace"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The game hangs, and its last saving was yesterday. The menu still opens.",
+      "g": "f",
+      "e": {
+       "y": "loses-the-trace",
+       "n": "loses-the-trace"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A form with twenty filled-in boxes does not send.",
+      "g": "f",
+      "e": {
+       "y": "loses-the-trace",
+       "n": "loses-the-trace"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The shared family laptop is stuck; your brother has a drawing open in another window.",
+      "g": "f",
+      "e": {
+       "y": "loses-the-trace",
+       "n": "loses-the-trace"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A download of six hours is at 98 percent; only the sound is missing.",
+      "g": "f",
+      "e": {
+       "y": "loses-the-trace",
+       "n": "loses-the-trace"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The computer reports a fault that comes only once a week. It stands on the screen now.",
+      "g": "f",
+      "e": {
+       "y": "loses-the-trace",
+       "n": "loses-the-trace"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A talk is being recorded on the laptop. The mouse has gone jumpy.",
+      "g": "f",
+      "e": {
+       "y": "loses-the-trace",
+       "n": "loses-the-trace"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The laptop no longer finds the wireless headphones. Yesterday it did, and the phone finds them today.",
+      "g": "y",
+      "e": {
+       "n": "restart-is-superstition",
+       "f": "wrong-group"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "One app has shown only a white page since this morning. Closing it did not help. On other phones it works.",
+      "g": "y",
+      "e": {
+       "n": "restart-is-superstition",
+       "f": "wrong-group"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "The printer says that the black ink is empty.",
+      "g": "n",
+      "e": {
+       "y": "restart-heals-all",
+       "f": "wrong-group"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "The laptop is too full of dust, and the fan is loud every day.",
+      "g": "n",
+      "e": {
+       "y": "restart-heals-all",
+       "f": "wrong-group"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "The laptop wants to restart for an update. A film that you are cutting is open and not saved.",
+      "g": "f",
+      "e": {
+       "y": "loses-the-trace",
+       "n": "loses-the-trace"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "The stopwatch app hangs. It shows the time of a race, and nobody has written it down.",
+      "g": "f",
+      "e": {
+       "y": "loses-the-trace",
+       "n": "loses-the-trace"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-now",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "trace",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A program closes by itself. You start it again: the same, after ten seconds. You restarted the device: the same.",
+      "a": "the cause is stored somewhere, not in the memory",
+      "no": {
+       "one more restart will do it": "restart-heals-all",
+       "the device is broken": "gives-up-at-once"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The program crashes with holiday.docx. With every other file it runs.",
+      "a": "at this one file",
+      "no": {
+       "at the program, which must be reinstalled": "guesses-on",
+       "at the internet": "guesses-on"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The message says: “Cannot save: drive full.”",
+      "a": "make room, or save elsewhere",
+      "no": {
+       "close it and hope": "loses-the-trace",
+       "reinstall the program": "guesses-on"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Access denied: folder belongs to another user.”",
+      "a": "a missing permission",
+      "no": {
+       "a broken drive in the computer": "gives-up-at-once",
+       "a full memory": "restart-heals-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The laptop makes a grinding noise and starts only now and then. Your only photos of a trip are on it.",
+      "a": "switch it off and take it to somebody who knows",
+      "no": {
+       "restart it until it starts for good": "goes-on-in-danger",
+       "try one tip after the other from a forum until one works": "goes-on-in-danger"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The back of a phone bulges, and it is warm.",
+      "a": "keep away and tell a grown-up at once",
+      "no": {
+       "press it flat again": "goes-on-in-danger",
+       "charge it fully, restart it and look again": "goes-on-in-danger"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "It worked yesterday. Today it does not.",
+      "a": "what has changed since then?",
+      "no": {
+       "who made the device, and in what year?": "guesses-on",
+       "how old am I?": "guesses-on"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You have changed four settings. Nothing got better.",
+      "a": "put the four back",
+      "no": {
+       "leave them, they do no harm": "guesses-on",
+       "change them all once more": "guesses-on"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The headphones are silent on the laptop. On the phone they work.",
+      "a": "the headphones",
+      "no": {
+       "the laptop and its settings": "guesses-on",
+       "both of them": "guesses-on"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The headphones are silent on the laptop and on the phone. Other ones work on both.",
+      "a": "in the first headphones",
+      "no": {
+       "in both devices at the same time": "guesses-on",
+       "in the song": "guesses-on"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A message box: long text, two buttons, “OK” and “Details”.",
+      "a": "Details",
+      "no": {
+       "OK, to be rid of it": "loses-the-trace",
+       "neither, pull the plug": "loses-the-trace"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A window beeps: “VIRUS! Call 1-800-... now, do not switch off!”",
+      "a": "ask you to call a number",
+      "no": {
+       "use capital letters and marks": "gives-up-at-once",
+       "appear on a screen": "gives-up-at-once"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The fault comes each day at noon.",
+      "a": "what runs at noon",
+      "no": {
+       "a stronger battery for the day": "guesses-on",
+       "a time without noon": "gives-up-at-once"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A tip says: “Reset the tablet to its state at purchase.”",
+      "a": "that all files have a copy elsewhere",
+      "no": {
+       "that the battery is empty": "goes-on-in-danger",
+       "that it was restarted ten times": "restart-heals-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A restart helps, each time for one day.",
+      "a": "something builds up while it runs",
+      "no": {
+       "the restart was done wrongly": "restart-heals-all",
+       "the fault is imagined": "restart-is-superstition"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The keyboard writes y for z and z for y.",
+      "a": "a setting: another language of the keyboard",
+      "no": {
+       "two broken keys": "gives-up-at-once",
+       "a full drive": "guesses-on"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Tea ran over the laptop. It still runs.",
+      "a": "leave it alone and tell a grown-up at once",
+      "no": {
+       "go on writing until it stops, then dry it with warm air": "goes-on-in-danger",
+       "restart it to test it": "goes-on-in-danger"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The mouse is jumpy on the glass table, calm on a sheet of paper.",
+      "a": "the surface",
+      "no": {
+       "the driver": "guesses-on",
+       "the age of the mouse": "gives-up-at-once"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You cannot get on. Somebody offers to help and asks: “What did it say?”",
+      "a": "the photo of the message",
+      "no": {
+       "“something with error, I think”": "loses-the-trace",
+       "“I clicked it away”": "loses-the-trace"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The school laptop does not start. You have found a video about opening it.",
+      "a": "bring it to the school’s computer staff",
+      "no": {
+       "open it carefully, for the video shows each step": "goes-on-in-danger",
+       "say nothing until the holidays": "gives-up-at-once"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Photos open slowly, texts fast. A friend says: “It is the virus.”",
+      "a": "compare the sizes of the files",
+      "no": {
+       "ask a second friend who knows computers": "guesses-on",
+       "delete all photos": "goes-on-in-danger"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The clock of the computer is wrong each time it was without power.",
+      "a": "no, a small battery inside may be empty",
+      "no": {
+       "yes, a restart or two will set it right again": "restart-heals-all",
+       "yes, and it cannot be mended": "gives-up-at-once"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You have looked for two hours. The task is due tomorrow.",
+      "a": "find another way to do the task, then go on",
+      "no": {
+       "go on until midnight": "guesses-on",
+       "hand in nothing": "gives-up-at-once"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "It works again! You do not know why.",
+      "a": "what you did last, and that you are not sure",
+      "no": {
+       "nothing, it works": "loses-the-trace",
+       "that the last step was the cause": "guesses-on"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-log",
+   "can": "log",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "the printer prints nothing; it is on; the laptop says “offline”; yesterday it worked; in the evening somebody moved the router",
+      "a": "what has changed? the router: so first look whether the printer is in the Wi-Fi"
+     },
+     {
+      "s": "videos have no sound, songs do; it began after a visit from a cousin",
+      "a": "sound works in general: look at the video player, perhaps it is only muted"
+     },
+     {
+      "s": "the laptop is slow every Monday, on other days it is fast",
+      "a": "something runs on Mondays: look at the list of what is running"
+     },
+     {
+      "s": "a USB drive is not found on the left socket; another drive is found there",
+      "a": "the socket is fine: so the drive; try it in a second computer, if its owner agrees"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the case: {s}",
+   "ask": "rule a table with four columns: time, what I tried, what happened, what it rules out | fill in what the case tells already | plan three tests in a good order, the harmless and quick ones first; write into the last column what a yes and a no would mean | a partner makes up the results, or you throw a coin for yes and no; fill them in | one way: {a} | read your table to somebody: where do they ask back? | what would make you stop and hand it over?",
+   "watch": [
+    {
+     "see": "the last column stays empty",
+     "means": "then the test was a guess",
+     "next": "what will you know after it?"
+    },
+    {
+     "see": "begins with the most work",
+     "means": "reinstalling teaches little",
+     "next": "which test takes ten seconds?"
+    },
+    {
+     "see": "writes only what failed",
+     "means": "what works rules out as much",
+     "next": "add one thing that works"
+    },
+    {
+     "see": "two changes in one line",
+     "means": "then one does not know which helped",
+     "next": "make two lines of it"
+    }
+   ],
+   "safety": "on paper; nothing is opened, unplugged or repaired"
+  },
+  {
+   "id": "go-on-or-hand-over",
+   "can": "decide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a grandmother’s laptop shows a black screen; her recipes, sixty years, are only on it",
+      "v": "hand over: the files are worth more than the laptop, and each try can cost them; say to the shop: files first"
+     },
+     {
+      "c": "your own old mouse clicks twice; a new one costs eight dollars",
+      "v": "look for the setting of the double-click, then a new mouse: more is not worth it"
+     },
+     {
+      "c": "the charger of the tablet gets very hot and smells",
+      "v": "stop at once and tell a grown-up; nobody uses it again: no more tests"
+     },
+     {
+      "c": "a program on the school laptop asks for a key; a video offers one for free",
+      "v": "hand over: the school has the right one; the free one is stolen or a trap"
+     }
+    ]
+   },
+   "materials": "pencil",
+   "setup": "the case: {c}",
+   "ask": "judge by four questions: can somebody get hurt? can something be lost that exists only once? whose is it? what is it worth, in money and hours? | decide: go on, hand over, or stop at once | give the strongest reason against your decision | compare: {v} | to whom do you hand it over, and what do you say in three sentences? | change one fact, so that the decision turns round",
+   "watch": [
+    {
+     "see": "wants to try everything first",
+     "means": "curiosity is good, on a device that may break",
+     "next": "what if the try costs the recipes?"
+    },
+    {
+     "see": "hands over everything",
+     "means": "safe, and one learns nothing",
+     "next": "which harmless test could you do before?"
+    },
+    {
+     "see": "looks at the price of the device only",
+     "means": "files, time and danger count too",
+     "next": "what could no money bring back?"
+    },
+    {
+     "see": "stops at once with the hot charger",
+     "means": "just right",
+     "next": "whom do you tell first?"
+    }
+   ],
+   "safety": "heat, smoke, a smell or a swollen battery: get away and tell a grown-up"
+  }
+ ],
+ "left_out": {
+  "searching for help": "finding-and-using-online-help-and-support",
+  "the internet": "diagnosing-and-resolving-internet-problems"
+ },
+ "jobs": {
+  "counterexample": "does-a-restart-help",
+  "find the error": "what-now",
+  "new use": "go-on-or-hand-over",
+  "produce": "the-log"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/protect-yourself-from-tech-support-scams-2ebf91bd-f94c-2a8a-e541-f5c800d18435",
+  "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams"
+ ],
+ "lines": {
+  "boot": "think of what a restart changes. what is right here?",
+  "boot.y": "something has hung itself up while running; it starts anew",
+  "boot.n": "the cause is stored, broken or outside; it is still there afterward",
+  "boot.f": "a restart would take away something you still need",
+  "boot.w1": "working memory fills up over time",
+  "boot.w2": "the part of the system for sound may have stopped",
+  "boot.w3": "a leftover of it still runs",
+  "boot.w5": "the new files come into use only then",
+  "boot.w6": "the queue starts anew",
+  "boot.w7": "the radio part starts anew",
+  "boot.w9": "the files are still there after it",
+  "boot.w11": "it is stored so",
+  "boot.w12": "the cause is on another computer",
+  "boot.w13": "settings are stored",
+  "boot.w14": "the lock is the same afterward",
+  "boot.w16": "look into the trash, not at the power button",
+  "boot.w17": "try Save, or copy the text by hand or as a photo",
+  "boot.w18": "a photo of it: nobody remembers such a number",
+  "boot.w19": "save if the menu allows it",
+  "boot.w20": "copy the answers first; a new start empties the form",
+  "boot.w21": "ask him: it is his work",
+  "boot.w22": "let it finish, the sound can wait",
+  "boot.w23": "you may wait a week for the next chance: note time and words",
+  "boot.w24": "stop and save the recording first",
+  "trace.i1": "what do you know now?",
+  "trace.i1.why": "next: does it happen with another file, too?",
+  "trace.i2": "where do you look?",
+  "trace.i2.why": "make a copy of the file before you try anything on it",
+  "trace.i3": "what does it tell you to do?",
+  "trace.i3.why": "keep the window open: your text is in it",
+  "trace.i4": "what kind of cause is that?",
+  "trace.i4.why": "ask the owner; do not look for a way around it",
+  "trace.i5": "what now?",
+  "trace.i5.why": "each start can cost files; think of the photos before the laptop",
+  "trace.i6": "what now?",
+  "trace.i6.why": "a swollen battery can catch fire: do not press, charge or use it",
+  "trace.i7": "which question brings most?",
+  "trace.i7.why": "an update, a new program, a new cable, another person",
+  "trace.i8": "what do you do before the fifth?",
+  "trace.i8.why": "else you have the old fault and four new ones; so write down each change",
+  "trace.i9": "what have you ruled out?",
+  "trace.i9.why": "next: do other headphones work on the laptop?",
+  "trace.i10": "where is the fault?",
+  "trace.i10.why": "they take the fault along with them",
+  "trace.i11": "which one do you press first?",
+  "trace.i11.why": "and take a photo; private things on the screen should not be in it",
+  "trace.i12": "what does a real message never do?",
+  "trace.i12.why": "The FTC says so. Close the browser, or restart if that fails, and tell a grown-up.",
+  "trace.i13": "what do you look for?",
+  "trace.i13.why": "for instance a planned scan or a copy to the online storage",
+  "trace.i14": "what must be sure before the owner does that?",
+  "trace.i14.why": "it wipes everything; never do it on a device that is not yours",
+  "trace.i15": "what does that tell you?",
+  "trace.i15.why": "see which program grows: in Windows the Task Manager shows how much memory each one uses",
+  "trace.i16": "what is the likely cause?",
+  "trace.i16.why": "German and English keyboards differ in just this",
+  "trace.i17": "what is right?",
+  "trace.i17.why": "liquid and electric current: a grown-up decides about power and repair",
+  "trace.i18": "what was it?",
+  "trace.i18.why": "one thing changed, one thing learned",
+  "trace.i19": "what helps now?",
+  "trace.i19.why": "the exact words are the shortest way",
+  "trace.i20": "what do you do?",
+  "trace.i20.why": "it is not yours, and inside are parts that can hurt you",
+  "trace.i21": "which test could prove the friend wrong?",
+  "trace.i21.why": "a photo of 12 MB simply takes longer than a text of 12 KB",
+  "trace.i22": "is it the working memory?",
+  "trace.i22.why": "a repair shop changes it",
+  "trace.i23": "what is wise?",
+  "trace.i23.why": "another device, the library, by hand; and write to the teacher",
+  "trace.i24": "what do you write into your log?",
+  "trace.i24.why": "if it comes back, you begin from there",
+  "boot.x1": "The part of the system that handles wireless devices may be stuck.",
+  "boot.x2": "Something left over in the working memory may be stuck.",
+  "boot.x3": "No restart fills the ink.",
+  "boot.x4": "The dust is still there afterwards, so tell the owner.",
+  "boot.x5": "The restart would close the program, so save the film first.",
+  "boot.x6": "Write the time down, or take a photo, before it is gone."
+ }
+}

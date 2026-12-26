@@ -1,0 +1,919 @@
+{
+ "topic": "word-order-variation-emphasis",
+ "learner": "self",
+ "understand": {
+  "base": "the usual order is subject, verb, object: My sister had never seen that bird",
+  "front": "a part can go to the front, because it is known already, because it is set against another, or for weight: That bird my sister had never seen",
+  "flip": "after an opening with a negative in it (never, seldom, hardly, not once, only then) the helping verb comes before the subject: Never had she seen it",
+  "noflip": "after an ordinary time, place or object at the front the order stays: In June we left; That film I liked",
+  "place": "after a place, a verb of being or moving may come before a noun: Down the hill rolled the cart; with a pronoun not: Down the hill it rolled",
+  "end": "the news likes the end of the sentence, the known things the beginning"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "sees if a sentence with something at the front needs the helping verb before the subject"
+  },
+  "who": {
+   "claim": "explain",
+   "does": "says who does what when the order is unusual"
+  },
+  "thread": {
+   "claim": "transfer",
+   "does": "orders sentences so that each begins with something known"
+  },
+  "weight": {
+   "claim": "produce",
+   "does": "uses one turned sentence for weight in a text"
+  }
+ },
+ "errors": {
+  "distrusts-each-turn": {
+   "looks": "marks a good turned sentence as wrong",
+   "suggests": "may take the usual order as the only one",
+   "next": "put the opening back: is it a normal sentence? then look at the verb"
+  },
+  "no-flip-after-never": {
+   "looks": "does not see that the helping verb must come first",
+   "suggests": "may keep the usual order, which is right nearly everywhere else",
+   "next": "say it as a question: had she seen it? that order follows never"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "flips-after-everything": {
+   "looks": "turns the order after an ordinary time or place",
+   "suggests": "may have learned the rule for never too widely, or knows it from German or Dutch",
+   "next": "is there a negative word in the opening? if not, keep the usual order"
+  },
+  "first-is-the-doer": {
+   "looks": "takes the first one named as the doer",
+   "suggests": "a good guess in most sentences",
+   "next": "who fits the verb? him, them and me are never the doers"
+  },
+  "changes-the-facts": {
+   "looks": "chooses a line with other facts",
+   "suggests": "may read only the names",
+   "next": "say who does it, what is done, to whom"
+  }
+ },
+ "tasks": [
+  {
+   "id": "something-at-the-front",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "order",
+    "groups": {
+     "k": "the order is right",
+     "n": "it needs inversion: helping verb before subject",
+     "f": "it needs no inversion: subject before verb"
+    },
+    "items": [
+     {
+      "t": "Never have I heard such a noise.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "In June we left the island.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "Down the hill rolled the empty cart.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "That film I could watch every week.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "Hardly had we sat down when the lights went out.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "Because of the storm the ferry stayed in port.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "Only then did she open the letter.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "On the top shelf stood three blue jars.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Not once did he thank the driver.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "Down the hill it rolled.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Seldom does the river freeze.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "Cabbage he hates, but peas he loves.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "Under no condition may you open this door.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "Yesterday the baker sold every loaf.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "Not only did Ana sing, but she also danced.",
+      "g": "k",
+      "e": {
+       "n": "distrusts-each-turn",
+       "f": "distrusts-each-turn"
+      }
+     },
+     {
+      "t": "Never I have heard such a noise.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Hardly we had sat down when the lights went out.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Only then she did open the letter.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Not once he thanked the driver.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Seldom the river does freeze.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Under no condition you may open this door.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Not only Ana did sing, but she also danced.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Rarely a guest has stayed so long.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "At no time we were in danger.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Little he did know what was waiting.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Not until midnight the rain did stop.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Never before so many people had come.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Nowhere you will find a better pie.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "Only once I have seen a wolf.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "In no way this does change our plan.",
+      "g": "n",
+      "e": {
+       "k": "no-flip-after-never",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "In June left we the island.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "Because of the storm stayed the ferry in port.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "Yesterday sold the baker every loaf.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "Cabbage hates he, but peas loves he.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "That film could I watch every week.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "After lunch did we walk to the lake.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "On Mondays has my aunt a day off.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "With a sharp pencil drew Omar the map.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "At six o’clock rang the clerk the bell.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "For my birthday would I like a kite.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "In the evening read we ghost stories.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "Slowly opened the guard the gate.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "This year has the school bought new chairs.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "This song knows my grandmother by heart.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     },
+     {
+      "t": "Without a word took she the key.",
+      "g": "f",
+      "e": {
+       "k": "flips-after-everything",
+       "n": "flips-after-everything"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-does-what-in-old-lines",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The fox the hounds never found.",
+      "a": "The hounds never found the fox.",
+      "no": {
+       "The fox never found the hounds.": "first-is-the-doer",
+       "The hounds found a fox at last.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Him the old king trusted.",
+      "a": "The old king trusted him.",
+      "no": {
+       "He trusted the old king.": "first-is-the-doer",
+       "The old king trusted nobody.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Loud sang the miller’s three sons.",
+      "a": "The miller’s three sons sang loudly.",
+      "no": {
+       "The miller sang loudly to his sons.": "first-is-the-doer",
+       "The miller had three loud songs.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "This secret my brother has kept for years.",
+      "a": "My brother has kept this secret for years.",
+      "no": {
+       "This secret has kept my brother away for years.": "first-is-the-doer",
+       "My brother kept no secrets for years.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Never did the twins thank their aunt.",
+      "a": "The twins never thanked their aunt.",
+      "no": {
+       "Their aunt never thanked the twins.": "first-is-the-doer",
+       "The twins always thanked their aunt.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Them the giant feared most.",
+      "a": "The giant feared them most.",
+      "no": {
+       "They feared the giant most.": "first-is-the-doer",
+       "The giant feared nobody.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Gone were the ships and the sailors.",
+      "a": "The ships and the sailors were gone.",
+      "no": {
+       "The sailors had gone to see the ships.": "changes-the-facts",
+       "The ships had left the sailors behind.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Behind the queen walked a small boy.",
+      "a": "A small boy walked behind the queen.",
+      "no": {
+       "The queen walked behind a small boy.": "first-is-the-doer",
+       "The queen and a small boy walked together.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Me nobody asked.",
+      "a": "Nobody asked me.",
+      "no": {
+       "I asked nobody.": "first-is-the-doer",
+       "Somebody asked me.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The bridge the troll guarded day and night.",
+      "a": "The troll guarded the bridge day and night.",
+      "no": {
+       "The bridge kept the troll safe day and night.": "first-is-the-doer",
+       "The troll guarded the bridge only by night.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Not a word did the captain say to the cook.",
+      "a": "The captain said nothing to the cook.",
+      "no": {
+       "The cook said nothing to the captain.": "first-is-the-doer",
+       "The captain said one word to the cook.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Across the ice came the hunter’s daughter.",
+      "a": "The hunter’s daughter came across the ice.",
+      "no": {
+       "The hunter came across the ice to his daughter.": "first-is-the-doer",
+       "The hunter’s daughter came across a lake.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A kinder man I have never met.",
+      "a": "I have never met a kinder man.",
+      "no": {
+       "A kinder man has never met me.": "first-is-the-doer",
+       "I have met many kinder men than him.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "What the wolf wanted the shepherd knew.",
+      "a": "The shepherd knew what the wolf wanted.",
+      "no": {
+       "The wolf knew what the shepherd wanted.": "first-is-the-doer",
+       "The shepherd wanted the wolf.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "To the youngest the old woman gave the key.",
+      "a": "The old woman gave the youngest the key.",
+      "no": {
+       "The youngest gave the old woman the key.": "first-is-the-doer",
+       "The old woman kept the key from the youngest.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Out of the box jumped a frog, and after it ran the cook.",
+      "a": "The cook ran after the frog.",
+      "no": {
+       "The frog ran after the cook.": "first-is-the-doer",
+       "The cook jumped out of the box.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Hardly had the guest greeted the host when the lamp fell.",
+      "a": "The guest greeted the host, and at once the lamp fell.",
+      "no": {
+       "The host greeted the guest, and at once the lamp fell.": "first-is-the-doer",
+       "The guest hardly spoke, so the lamp fell.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The dragon only the smallest knight could wake.",
+      "a": "Only the smallest knight could wake the dragon.",
+      "no": {
+       "The dragon could wake only the smallest knight.": "first-is-the-doer",
+       "The smallest knight could wake only the dragon.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Three wishes the fish granted the boy.",
+      "a": "The fish granted the boy three wishes.",
+      "no": {
+       "The boy granted the fish three wishes.": "first-is-the-doer",
+       "The fish had three wishes.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "On her shoulder slept the baker’s cat.",
+      "a": "The baker’s cat slept on her shoulder.",
+      "no": {
+       "She slept on the shoulder of the baker.": "first-is-the-doer",
+       "The baker slept beside his cat.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Little did the thief know that the maid was watching.",
+      "a": "The thief had no idea that the maid was watching.",
+      "no": {
+       "The maid had no idea that the thief was watching.": "first-is-the-doer",
+       "The thief knew a little about the maid.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Whom the crowd cheered the judge fined.",
+      "a": "The judge fined the one the crowd cheered.",
+      "no": {
+       "The crowd cheered the judge for the fine.": "first-is-the-doer",
+       "The judge fined the whole crowd.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Only when the bell rang did the old man look up.",
+      "a": "The old man did not look up until the bell rang.",
+      "no": {
+       "The old man rang the bell and looked up.": "first-is-the-doer",
+       "The old man looked up before the bell rang.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Red was the sail, and red was the sun behind it.",
+      "a": "The sail and the sun were red.",
+      "no": {
+       "The red sail hid the red sun.": "changes-the-facts",
+       "The sun turned the sail red.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "From the north came the wind, from the south the birds.",
+      "a": "The birds came from the south.",
+      "no": {
+       "The birds came from the north.": "changes-the-facts",
+       "The wind came from the south.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Neither the rain nor the dark did the messenger fear.",
+      "a": "The messenger feared neither rain nor dark.",
+      "no": {
+       "The rain and the dark made the messenger afraid.": "first-is-the-doer",
+       "The messenger feared the dark, but not the rain.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Up went the flag, and down came the rain.",
+      "a": "The flag rose, and the rain fell.",
+      "no": {
+       "The rain fell because the flag rose.": "changes-the-facts",
+       "The flag fell in the rain.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The song that the sailor sang the captain hated.",
+      "a": "The captain hated the sailor’s song.",
+      "no": {
+       "The sailor hated the captain’s song.": "first-is-the-doer",
+       "The captain hated the sailor.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "So quietly did the owl fly that the mouse heard nothing.",
+      "a": "The mouse did not hear the owl.",
+      "no": {
+       "The owl did not hear the mouse.": "first-is-the-doer",
+       "The mouse flew quietly too.": "changes-the-facts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hand-the-word-on",
+   "can": "thread",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Our town has an old clock tower.",
+      "b": "A baker from the next village built the tower. A family of owls lives in the tower.",
+      "m": "The tower was built by a baker from the next village. In it lives a family of owls."
+     },
+     {
+      "a": "Mei found a tin box in the attic.",
+      "b": "Forty letters lay in the box. A sailor had written the letters.",
+      "m": "In the box lay forty letters. They had been written by a sailor."
+     },
+     {
+      "a": "There is a lake behind the school.",
+      "b": "Two boats lie by the lake. Nobody has used the boats for years.",
+      "m": "By the lake lie two boats. They have not been used for years."
+     },
+     {
+      "a": "Tunde invented a lamp that hums.",
+      "b": "A tiny wheel is driven by the heat of the lamp. The sound comes from the wheel.",
+      "m": "The lamp’s heat drives a tiny wheel. This wheel makes the sound."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a text of three sentences: {a} {b}",
+   "ask": "underline in each sentence what the reader knows already from the sentence before | now turn sentence two and sentence three so that the known part comes first and the news comes last, for example: “{m}” | read both versions aloud; in which one do you have to search less? | write two more sentences that go on in the same way | last question: when would you break this order on purpose?",
+   "watch": [
+    {
+     "see": "each sentence begins with “it” or “they”",
+     "means": "that works too: a pronoun is the shortest known thing",
+     "next": "check that it is clear which thing is meant"
+    },
+    {
+     "see": "a sentence cannot be turned without a strain",
+     "means": "not each one must be",
+     "next": "keep the usual order there; it is the best one most of the time"
+    },
+    {
+     "see": "the facts change in turning",
+     "means": "easy to do: who built, who lives?",
+     "next": "list the facts before and after"
+    },
+    {
+     "see": "says the first version is fine",
+     "means": "it is right, only harder to follow in a long text",
+     "next": "try it with ten sentences"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-turned-line",
+   "can": "weight",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "the last minute of a match",
+      "x": "Never had the hall been so quiet."
+     },
+     {
+      "s": "somebody opens an old door",
+      "x": "Behind it stood a piano."
+     },
+     {
+      "s": "a cook who hates one vegetable",
+      "x": "Soup he loved, cake he loved; celery he threw out of the window."
+     },
+     {
+      "s": "a ship comes home after years",
+      "x": "Up went the hats, down came the rain, and nobody cared."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a scene: {s}",
+   "ask": "write it in five or six sentences, all in the usual order | choose the one moment that should weigh most | turn that one sentence, for example: “{x}” | read it aloud: does the voice slow down there? | now turn all the others too, and read again: what is lost? | keep the version you like best and write one line about why",
+   "watch": [
+    {
+     "see": "all sentences are turned",
+     "means": "then none stands out, and it sounds like an old poem",
+     "next": "keep one"
+    },
+    {
+     "see": "the helping verb is missing after “never”",
+     "means": "the most common slip",
+     "next": "say it as a question first: “had the hall been so quiet?”"
+    },
+    {
+     "see": "the turned line sounds strange",
+     "means": "it may need the line before it",
+     "next": "put the known thing into the sentence before"
+    },
+    {
+     "see": "turns nothing and gets the weight with a short sentence",
+     "means": "a good way of its own",
+     "next": "compare: which of the two is louder?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a good writer would choose": "taste; cards, not scored",
+  "questions": "interrogative sentences have their own page",
+  "it was Mei who": "sentence-variety-and-rhythm"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Inversion_(linguistics)",
+  "https://en.wikipedia.org/wiki/Dislocation_(syntax)"
+ ],
+ "lines": {
+  "order": "something has moved to the front: is the word order after it right?",
+  "order.k": "the opening and the word order after it fit together",
+  "order.n": "after an opening such as “never”, “hardly” or “only then”, the order is that of a question; this is called inversion",
+  "order.f": "after an ordinary time, place, object or reason, the order stays that of a statement",
+  "order.w1": "after a place, a verb of moving may stand before a noun",
+  "order.w2": "after a place, a verb of being or standing may come before a noun",
+  "order.w3": "with a pronoun the subject comes first, also after a place",
+  "order.w4": "“little” means almost nothing here, so it works like “never”",
+  "who.i1": "which plain sentence says the same?",
+  "who.i1.why": "“the hounds” is the subject; the fox was put at the front",
+  "who.i2": "which plain sentence says the same?",
+  "who.i2.why": "“him” can only be the one who is trusted",
+  "who.i3": "which plain sentence says the same?",
+  "who.i3.why": "“sang” comes before the sons, who are the singers",
+  "who.i4": "which plain sentence says the same?",
+  "who.i4.why": "“my brother” is the subject, right before “has kept”",
+  "who.i5": "which plain sentence says the same?",
+  "who.i5.why": "“did” stands before the subject: “the twins”",
+  "who.i6": "which plain sentence says the same?",
+  "who.i6.why": "“them” cannot be the ones who fear",
+  "who.i7": "which plain sentence says the same?",
+  "who.i7.why": "“gone” tells about both; both are the subject",
+  "who.i8": "which plain sentence says the same?",
+  "who.i8.why": "“behind the queen” is the place; the boy walks",
+  "who.i9": "which plain sentence says the same?",
+  "who.i9.why": "“me” is the one who was not asked",
+  "who.i10": "which plain sentence says the same?",
+  "who.i10.why": "the troll guards; the bridge is guarded",
+  "who.i11": "which plain sentence says the same?",
+  "who.i11.why": "“did” stands before the subject: “the captain”",
+  "who.i12": "which plain sentence says the same?",
+  "who.i12.why": "the daughter comes; “hunter’s” only tells whose daughter",
+  "who.i13": "which plain sentence says the same?",
+  "who.i13.why": "“I” is the subject, before “have”",
+  "who.i14": "which plain sentence says the same?",
+  "who.i14.why": "the whole opening is the thing that was known",
+  "who.i15": "which plain sentence says the same?",
+  "who.i15.why": "“to the youngest” tells who gets it",
+  "who.i16": "which plain sentence says the same?",
+  "who.i16.why": "“after it” means “after the frog”; the cook runs",
+  "who.i17": "which plain sentence says the same?",
+  "who.i17.why": "“had” stands before the subject: “the guest”; “hardly ... when”: one thing right after the other",
+  "who.i18": "which plain sentence says the same?",
+  "who.i18.why": "“only” belongs to “the smallest knight”, who does the waking",
+  "who.i19": "which plain sentence says the same?",
+  "who.i19.why": "“the fish” stands right before the verb",
+  "who.i20": "which plain sentence says the same?",
+  "who.i20.why": "the cat sleeps; “baker’s” only tells whose cat",
+  "who.i21": "which plain sentence says the same?",
+  "who.i21.why": "“little did he know” means that he did not know",
+  "who.i22": "which plain sentence says the same?",
+  "who.i22.why": "“whom the crowd cheered” names the one who was fined",
+  "who.i23": "which plain sentence says the same?",
+  "who.i23.why": "“only when”: not earlier than that",
+  "who.i24": "which plain sentence says the same?",
+  "who.i24.why": "“red” tells about both; nothing is said about hiding or turning",
+  "who.i25": "which plain sentence says the same?",
+  "who.i25.why": "the verb “came” is needed twice and said once: “from the south came the birds”",
+  "who.i26": "which plain sentence says the same?",
+  "who.i26.why": "“the messenger” is the one who fears, or does not",
+  "who.i27": "which plain sentence says the same?",
+  "who.i27.why": "“up” belongs to the flag, “down” to the rain",
+  "who.i28": "which plain sentence says the same?",
+  "who.i28.why": "“the song that the sailor sang” is the thing that was hated",
+  "who.i29": "which plain sentence says the same?",
+  "who.i29.why": "the owl flies; the mouse hears nothing"
+ }
+}

@@ -1,0 +1,732 @@
+{
+ "topic": "peer-pressure-and-decision-making",
+ "learner": "self",
+ "understand": {
+  "three": "the pull can be said out loud, shown without a word, or only guessed: everybody surely ...",
+  "guess": "people often guess wrong about the others: in a study, teenagers thought that others took more risks and studied less than they really did",
+  "good": "friends pull toward good things too; the direction is not the question, but whether you can say no",
+  "reason": "one act can have different reasons: what matters to me, what others may think, what will happen",
+  "pause": "a decision gets better with a pause: who is in it, what could happen, what happens if I say no, how do I get out",
+  "fault": "whoever is pressed is not weak; whoever goes along may stop halfway and may tell",
+  "danger": "with danger the pause is short: leave, tell a grown-up, 911 if somebody is in danger"
+ },
+ "can": {
+  "pull": {
+   "claim": "recognize",
+   "does": "finds where the pull comes from"
+  },
+  "why": {
+   "claim": "recognize",
+   "does": "tells which reason somebody gave"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "walks an invented person through a pause"
+  },
+  "flaw": {
+   "claim": "explain",
+   "does": "finds the wrong step in an argument that presses"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "hears-only-words": {
+   "looks": "misses the pull that nobody says",
+   "suggests": "may think that pressure is always a sentence",
+   "next": "ask: what would happen here if somebody did it differently?"
+  },
+  "takes-a-guess-for-a-fact": {
+   "looks": "takes a guess about the others for something they did",
+   "suggests": "nearly everybody does this",
+   "next": "ask: how does this person know? what has been seen?"
+  },
+  "mixes-value-and-fear": {
+   "looks": "takes fear of others’ opinion for something that matters to the person, or the other way round",
+   "suggests": "the act can look the same",
+   "next": "ask: would they do it if nobody ever heard of it?"
+  },
+  "misses-the-forecast": {
+   "looks": "does not see that the reason is about what will happen",
+   "suggests": "may look for a value behind everything",
+   "next": "ask: does the sentence speak about a result?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "said-shown-or-guessed",
+   "can": "pull",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pull",
+    "groups": {
+     "s": "somebody says it",
+     "w": "it is shown without words",
+     "g": "it is guessed about the others"
+    },
+    "items": [
+     {
+      "t": "Come on, just once.",
+      "g": "s"
+     },
+     {
+      "t": "You are the only one who has not signed.",
+      "g": "s"
+     },
+     {
+      "t": "If you do not come today, do not come tomorrow.",
+      "g": "s"
+     },
+     {
+      "t": "Do it, or we tell.",
+      "g": "s"
+     },
+     {
+      "t": "We all chip in. You too, right?",
+      "g": "s"
+     },
+     {
+      "t": "I dare you.",
+      "g": "s"
+     },
+     {
+      "t": "What, are you scared?",
+      "g": "s"
+     },
+     {
+      "t": "Real friends share their answers.",
+      "g": "s"
+     },
+     {
+      "t": "Please, for me.",
+      "g": "s",
+      "w": "w1"
+     },
+     {
+      "t": "Hands up who is in. Kim? Kim?",
+      "g": "s"
+     },
+     {
+      "t": "You would look better with a cap like ours.",
+      "g": "s"
+     },
+     {
+      "t": "Everybody has paid but you.",
+      "g": "s"
+     },
+     {
+      "t": "All turn and look at the one who has not laughed.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "The talk stops when she takes out her lunch.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "Six hands go up, and the last two follow slowly.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "He gets grins for swearing and silence for thank you.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "They roll their eyes at his old phone.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "After her no, nobody in the chat answers.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "The group walks faster when he wants to stop.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "There is suddenly a gap on the bench beside her.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "They clap only for the loud ones.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "One after another gets up, until only he sits.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "Somebody points at the only brown shoes in the row.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "He holds the bottle out and lifts his eyebrows.",
+      "g": "w",
+      "e": {
+       "s": "hears-only-words",
+       "g": "hears-only-words"
+      }
+     },
+     {
+      "t": "Surely all the others have understood it.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "I bet nobody else is nervous.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "She is sure that all would laugh if she sang.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "He thinks that everybody studies less than he does.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "They must all have found it funny.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "I am probably the only one who wants to go home.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "He believes the whole class has seen that film.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "She thinks the others never ask for help.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "Everybody else surely knows what to say.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "He thinks that they all smoke; he has seen one.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "They have all been to such parties, I suppose.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "She imagines what they will think of her coat.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "w": "takes-a-guess-for-a-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-reason-was-given",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "why",
+    "groups": {
+     "v": "a value: what matters to me",
+     "o": "approval: what others may think of me",
+     "r": "a consequence: what will happen"
+    },
+    "items": [
+     {
+      "t": "I gave my brother my word.",
+      "g": "v",
+      "e": {
+       "o": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "I do not want to be somebody who laughs at that.",
+      "g": "v",
+      "e": {
+       "o": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "My faith asks it of me, and I stand by it.",
+      "g": "v",
+      "e": {
+       "o": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "I care about this river.",
+      "g": "v",
+      "e": {
+       "o": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "I would feel like a liar.",
+      "g": "v",
+      "e": {
+       "o": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "I love doing it, with or without them.",
+      "g": "v",
+      "e": {
+       "o": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "Raj should not be left out, so I stay with him.",
+      "g": "v",
+      "e": {
+       "o": "mixes-value-and-fear"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "That is not how I want to treat people.",
+      "g": "v",
+      "e": {
+       "o": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "Honest counts more for me than a good grade.",
+      "g": "v",
+      "e": {
+       "o": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "It is unfair, whoever does it.",
+      "g": "v",
+      "e": {
+       "o": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "I promised myself to stop when I want to stop.",
+      "g": "v",
+      "e": {
+       "o": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "They would think I am strange.",
+      "g": "o",
+      "e": {
+       "v": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "I do not want to be the only one.",
+      "g": "o",
+      "e": {
+       "v": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "Then they will like me.",
+      "g": "o",
+      "e": {
+       "v": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "What would they say tomorrow?",
+      "g": "o",
+      "e": {
+       "v": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "Everybody is wearing it.",
+      "g": "o",
+      "e": {
+       "v": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "I laughed so that nobody would look at me.",
+      "g": "o",
+      "e": {
+       "v": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "If I say no, I am out.",
+      "g": "o",
+      "e": {
+       "v": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "She might think that I am a baby.",
+      "g": "o",
+      "e": {
+       "v": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "I want to look cool.",
+      "g": "o",
+      "e": {
+       "v": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "I said yes, because all had said yes.",
+      "g": "o",
+      "e": {
+       "v": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "They would talk about me.",
+      "g": "o",
+      "e": {
+       "v": "mixes-value-and-fear"
+      }
+     },
+     {
+      "t": "The ice is thin.",
+      "g": "r",
+      "e": {
+       "v": "misses-the-forecast",
+       "o": "misses-the-forecast"
+      }
+     },
+     {
+      "t": "If I lend it, I have no money for the bus.",
+      "g": "r",
+      "e": {
+       "v": "misses-the-forecast",
+       "o": "misses-the-forecast"
+      }
+     },
+     {
+      "t": "I have a test at eight and need sleep.",
+      "g": "r",
+      "e": {
+       "v": "misses-the-forecast",
+       "o": "misses-the-forecast"
+      }
+     },
+     {
+      "t": "That post can be copied for years.",
+      "g": "r",
+      "e": {
+       "v": "misses-the-forecast",
+       "o": "misses-the-forecast"
+      }
+     },
+     {
+      "t": "The last bus goes at nine.",
+      "g": "r",
+      "e": {
+       "v": "misses-the-forecast",
+       "o": "misses-the-forecast"
+      }
+     },
+     {
+      "t": "He has no helmet, and the road is steep.",
+      "g": "r",
+      "e": {
+       "v": "misses-the-forecast",
+       "o": "misses-the-forecast"
+      }
+     },
+     {
+      "t": "It costs more than I have.",
+      "g": "r",
+      "e": {
+       "v": "misses-the-forecast",
+       "o": "misses-the-forecast"
+      }
+     },
+     {
+      "t": "Somebody could get hurt on those stairs.",
+      "g": "r",
+      "e": {
+       "v": "misses-the-forecast",
+       "o": "misses-the-forecast"
+      }
+     },
+     {
+      "t": "Then I would miss the match on Saturday.",
+      "g": "r",
+      "e": {
+       "v": "misses-the-forecast",
+       "o": "misses-the-forecast"
+      }
+     },
+     {
+      "t": "Two of us can carry it, one cannot.",
+      "g": "r",
+      "e": {
+       "v": "misses-the-forecast",
+       "o": "misses-the-forecast"
+      }
+     },
+     {
+      "t": "If we start now, we are done by four.",
+      "g": "r",
+      "e": {
+       "v": "misses-the-forecast",
+       "o": "misses-the-forecast"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-pause-with-four-questions",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Omar’s friends want to swim in the quarry at night. All say: nobody will know.",
+      "n": "danger: he does not go, tells them so, and tells a grown-up before they go; 911 if somebody is in the water and in trouble"
+     },
+     {
+      "s": "Mei’s group wants her to join the debate club. She is shy and curious.",
+      "n": "nothing bad can happen; she can try twice and stop; this pull may be a good one"
+     },
+     {
+      "s": "Raj is asked to send his homework to the whole chat, as all have done it once.",
+      "n": "he can say: I will not send it, but I can explain number three; if they stay angry, that says something about the offer"
+     },
+     {
+      "s": "Ana is offered a drink from a bottle without a label at a party. Everybody watches.",
+      "n": "no; she puts it down, goes to somebody she trusts and calls home; a code word can help"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented scene: {s} | write four questions: Who is pulling, and how? What is the worst that could happen, and to whom? What happens if I say no? How do I get out or change it?",
+   "ask": "answer them for this person in one line each | what is known, and what is only guessed? | then choose: yes, no, or something else, and write the exact words | one way it could go: {n} | last: which of the four answers decided it for you? | with a partner: the partner presses three times, you say your line three times, a little shorter each time",
+   "watch": [
+    {
+     "see": "you separated what is known from what is guessed",
+     "means": "that takes much of the pull away",
+     "next": "next, find one way to check a guess"
+    },
+    {
+     "see": "you say no to everything",
+     "means": "then the good pulls are lost as well",
+     "next": "next, look at the scene with the debate club again"
+    },
+    {
+     "see": "your line has five reasons",
+     "means": "each reason is something they can argue with",
+     "next": "next, keep the no and drop four reasons"
+    },
+    {
+     "see": "you think: “I would go along”",
+     "means": "that is honest; many people would",
+     "next": "next, find the point at which one could still stop: at the door, on the way, in the middle"
+    },
+    {
+     "see": "somebody presses you to do something dangerous or something with your body or pictures",
+     "means": "it is not your fault, also if you have already gone along",
+     "next": "leave if you can, send nothing, tell a grown-up you trust today | pictures: 1-800-843-5678, day and night, or report.cybertip.org; takeitdown.ncmec.org helps to take them down, free | somebody hurts you: Childhelp 1-800-422-4453, call day or night, or text GO; it all gets too much or you think of hurting yourself: call or text 988 in the US, day or night; danger now: 911; you can do each of these yourself"
+    }
+   ],
+   "safety": "invented scenes | somebody collapses, cannot be woken, has trouble breathing or has a seizure, also after drinking or taking something: 911 at once, stay with them if it is safe; not sure what was swallowed: Poison Help 1-800-222-1222, day or night; calling is right even if you were part of it"
+  },
+  {
+   "id": "where-is-the-wrong-step",
+   "can": "flaw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "All do it. What all do is all right. So it is all right.",
+      "f": "the second step: many people can be wrong together; and did anybody count all?"
+     },
+     {
+      "a": "You came along last week. So you cannot say no today.",
+      "f": "a yes last week is a yes for last week; you may change your mind at any time, also in the middle"
+     },
+     {
+      "a": "We are friends. Friends help. So give me the answers.",
+      "f": "help can look different; a friend may also say no"
+     },
+     {
+      "a": "Friends press you, so friends are bad for you.",
+      "f": "some do sometimes; friends also pull toward good things, and many take a no"
+     },
+     {
+      "a": "You did not say no. So you agreed.",
+      "f": "silence can be fear or surprise; only a free yes is a yes; if a grown-up touches you in a sexual way, it is never your fault, also if you said yes"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an argument in steps: “{a}”",
+   "ask": "number the steps | which step is wrong, or does not follow? find a case that breaks it | one answer: {f} | then build the argument again so that it is right; it may end up with a different result | last: why does the wrong one work so well on people?",
+   "watch": [
+    {
+     "see": "you found a case that breaks one exact step",
+     "means": "that is how an argument is tested",
+     "next": "next, make a false argument with the same trick about something harmless, such as pizza"
+    },
+    {
+     "see": "you attacked the person who says it",
+     "means": "the argument is still standing",
+     "next": "next, go to the step, not to the speaker"
+    },
+    {
+     "see": "you say: “It is just wrong”",
+     "means": "your feeling may be right; the reason is missing",
+     "next": "next, change what all do into something silly and see if the step holds"
+    },
+    {
+     "see": "one of these sentences was used on you",
+     "means": "you did not have to see through it at that moment",
+     "next": "what happened is not your fault | if somebody touched you or made you do something: it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "ways to say no": "managing-peer-pressure-basics has them",
+  "a time you were pressed": "the page asked for it; not any more",
+  "why people conform": "conformity-types-and-mechanisms follows"
+ },
+ "sources": [
+  "https://news.stanford.edu/stories/2015/01/teens-peer-perceptions-010715 (summary only)",
+  "https://greatergood.berkeley.edu/article/item/teens_overestimate_bad_behavior_peers (summary only)",
+  "https://takeitdown.ncmec.org/ (not opened again; from bullying-awareness)",
+  "https://988lifeline.org/faq/",
+  "https://www.childhelphotline.org/",
+  "Poison Help and the 911 signs: practice/SAFETY-FACTS.md"
+ ],
+ "lines": {
+  "pull": "an invented scene. where does the pull come from?",
+  "pull.s": "the words themselves push",
+  "pull.w1": "the words themselves push | soft words can push as well",
+  "pull.w": "nobody says anything, and yet it is clear what is expected",
+  "pull.g": "nobody did anything; the person fills in what others think or do, and such guesses are often wrong",
+  "pull.w2": "nobody did anything; the person fills in what others think or do, and such guesses are often wrong | one was seen; all is a guess",
+  "why": "somebody gives a reason for a yes or a no. what kind of reason is it?",
+  "why.v": "the person would hold to it even if nobody ever knew",
+  "why.w1": "the person would hold to it even if nobody ever knew | it is about Raj, not about how it looks",
+  "why.o": "the reason is how others will look at the person",
+  "why.r": "the reason is a result that can be foreseen"
+ }
+}

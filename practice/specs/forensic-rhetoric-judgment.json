@@ -1,0 +1,916 @@
+{
+ "topic": "forensic-rhetoric-judgment",
+ "learner": "self",
+ "understand": {
+  "past": "this kind of argument looks back: what happened, and was it just or unjust?",
+  "trace": "nobody in the room can see the past; they have only traces and people who tell",
+  "three": "a witness can tell three kinds of things: what they saw or heard themselves, what they concluded, what somebody else told them",
+  "gap": "between a trace and a conclusion lies a step that somebody has to defend",
+  "two": "the same traces may allow two stories; good questions find the trace that fits only one of them",
+  "fair": "both sides are heard, and nobody counts as guilty because they are accused"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "tells what a witness saw, concluded or was told"
+  },
+  "step": {
+   "claim": "explain",
+   "does": "finds which conclusion the traces carry, and where a step is missing"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "tells two stories from the same traces and finds the question that parts them"
+  },
+  "speak": {
+   "claim": "produce",
+   "does": "speaks for one side and then for the other"
+  }
+ },
+ "errors": {
+  "takes-a-conclusion-for-a-sight": {
+   "looks": "calls a conclusion something seen",
+   "suggests": "the conclusion may feel like a memory",
+   "next": "ask: what exactly did the eyes or ears take in?"
+  },
+  "takes-a-sight-for-a-conclusion": {
+   "looks": "calls something seen a conclusion",
+   "suggests": "may think that a witness always interprets",
+   "next": "ask: could a camera or a recorder have caught it?"
+  },
+  "overlooks-the-other-teller": {
+   "looks": "does not notice that another person told it",
+   "suggests": "the words sound sure",
+   "next": "who was there? the witness or somebody else?"
+  },
+  "hears-a-report-that-is-not-there": {
+   "looks": "thinks that somebody else told it",
+   "suggests": "may take any talk for a report",
+   "next": "did the witness hear the event itself, or a story about it?"
+  },
+  "goes-beyond-the-traces": {
+   "looks": "picks a conclusion that says more than the traces do",
+   "suggests": "may fill a gap with the likeliest story",
+   "next": "name one other way in which the same trace could arise"
+  },
+  "misses-what-does-follow": {
+   "looks": "picks an answer that denies what the traces show",
+   "suggests": "may have become too careful",
+   "next": "some things do follow: read the traces once more"
+  }
+ },
+ "tasks": [
+  {
+   "id": "saw-concluded-or-was-told",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "witness",
+    "groups": {
+     "s": "The witness saw or heard it",
+     "c": "Inference: the witness concluded it",
+     "r": "Hearsay: somebody else told the witness"
+    },
+    "items": [
+     {
+      "t": "The boy put a red cup on the wall.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "I heard glass break, then two voices.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "The lamp in the shed was on at nine.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "She dropped the bag and ran toward the bus stop.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "There was mud on both of his shoes.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "He said to me, “I will be back at six.”",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "The door was open when I came home.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "A dog barked four times during the night.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "The money box lay empty on the floor.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "Two people carried a long ladder past my window.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "The clock in the hall showed ten past three.",
+      "g": "s",
+      "w": "s11",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "She tore the letter and put the pieces in her pocket.",
+      "g": "s",
+      "w": "s12",
+      "e": {
+       "c": "takes-a-sight-for-a-conclusion",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "The boy wanted to annoy us with that cup.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "The two voices must have been the thieves.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "Somebody was working in the shed that night.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "She ran because she felt guilty.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "With such shoes he had surely been in our garden.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "He never meant to come back at six.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "The last one out forgot to lock the door.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "The dog barked at a stranger.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "The thief was in a hurry, since the box lay on the floor.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "They were going to paint the old barn.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "The clock must have stopped during the storm.",
+      "g": "c",
+      "w": "c11",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "She tore up the letter to hide something.",
+      "g": "c",
+      "w": "c12",
+      "e": {
+       "s": "takes-a-conclusion-for-a-sight",
+       "r": "hears-a-report-that-is-not-there"
+      }
+     },
+     {
+      "t": "My sister says that the boy put it there.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     },
+     {
+      "t": "According to the neighbor, glass broke at about nine.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     },
+     {
+      "t": "I learned from Ruth that the shed was lit all night.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     },
+     {
+      "t": "The driver told me that she ran for the bus.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     },
+     {
+      "t": "People in the shop were saying that he had muddy shoes.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     },
+     {
+      "t": "Word has it that he promised to be back at six.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     },
+     {
+      "t": "Our cousin found the door open, as I heard later.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     },
+     {
+      "t": "The whole street says that the dog barked all night.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     },
+     {
+      "t": "The guard mentioned that the box was empty.",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     },
+     {
+      "t": "As my father tells it, two people carried a ladder.",
+      "g": "r",
+      "w": "r10",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     },
+     {
+      "t": "I read in a message from Lu that the clock was wrong.",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     },
+     {
+      "t": "A friend of hers let slip that she tore up a letter.",
+      "g": "r",
+      "w": "r12",
+      "e": {
+       "s": "overlooks-the-other-teller",
+       "c": "overlooks-the-other-teller"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-the-traces-carry",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "traces",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Wet footprints lead from the pool to the office. The office was locked at noon and found open at one.",
+      "a": "Somebody with wet feet walked to the office.",
+      "no": {
+       "A swimmer opened the office soon after noon.": "goes-beyond-the-traces",
+       "Nobody came near the office.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The library book is missing. The last name on the list is Ivo’s.",
+      "a": "The list has no later loan than Ivo’s.",
+      "no": {
+       "Ivo still has the book at home and forgot it.": "goes-beyond-the-traces",
+       "Ivo never had the book, neither now nor before.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Three cookies are gone. There are crumbs on the cat’s blanket.",
+      "a": "Crumbs got onto the cat’s blanket.",
+      "no": {
+       "The cat ate the three cookies while nobody was there.": "goes-beyond-the-traces",
+       "All three cookies are still in the jar.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The camera shows Pia entering the hall at 4:10. The vase was whole at 4:00 and broken at 4:30.",
+      "a": "Pia was in the hall before the vase was found broken.",
+      "no": {
+       "Pia knocked over the vase.": "goes-beyond-the-traces",
+       "The vase broke in the ten minutes before Pia came in.": "goes-beyond-the-traces"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A message reads: “I am sorry about your bike.” The sender is Sol.",
+      "a": "Sol wrote that he was sorry about the bike.",
+      "no": {
+       "Sol admits that it was he who broke the bike.": "goes-beyond-the-traces",
+       "Sol does not know of the bike.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The gate has a new scratch, blue like Ada’s car. Eleven cars on the street are blue.",
+      "a": "The scratch has the color of eleven cars.",
+      "no": {
+       "Ada’s car scratched the gate when she turned.": "goes-beyond-the-traces",
+       "The scratch cannot come from a car.": "goes-beyond-the-traces"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two pupils have the same wrong answer in line 6. All other lines differ.",
+      "a": "They share one wrong answer.",
+      "no": {
+       "One of them copied line 6 from the other.": "goes-beyond-the-traces",
+       "They share no mistake at all.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The alarm rang at 2:05. The guard signed in at 2:20 and wrote: all quiet.",
+      "a": "The guard’s note was written after the alarm.",
+      "no": {
+       "The guard slept through the alarm and hid it later.": "goes-beyond-the-traces",
+       "The alarm did not ring at any time during that night.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The kitchen floor is wet. The window above it is open, and it rained until ten.",
+      "a": "Rain could have come in by the window.",
+      "no": {
+       "The rain that fell until ten made the floor wet.": "goes-beyond-the-traces",
+       "No water could have come in.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Bo’s jacket hung in the gym on Friday. Bo says that he was not in the gym on Friday.",
+      "a": "Bo’s jacket was there on Friday.",
+      "no": {
+       "Bo is lying, since a jacket cannot walk.": "goes-beyond-the-traces",
+       "The jacket was not in the gym on that day.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The witness stood a hundred yards away at dusk. She says that the runner had a green cap.",
+      "a": "She reports a green cap seen from far off.",
+      "no": {
+       "The runner’s cap was green.": "goes-beyond-the-traces",
+       "There was no runner at all.": "goes-beyond-the-traces"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The parcel was sent on Monday. It arrived on Thursday with a torn corner.",
+      "a": "The corner tore at some time before it was handed over.",
+      "no": {
+       "The mail service tore the corner between Monday and Thursday.": "goes-beyond-the-traces",
+       "The parcel arrived whole.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Lin was the only one with a spare set. The door was opened with a key and not by force.",
+      "a": "A key opened the door.",
+      "no": {
+       "Lin opened the door with her spare set.": "goes-beyond-the-traces",
+       "The door was broken open.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Every witness says that the car was going fast. None of them had measured it.",
+      "a": "All of them found the car fast.",
+      "no": {
+       "The car was driving faster than the law allows.": "goes-beyond-the-traces",
+       "The witnesses contradict one another.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The diary says: “Met R. at the lake.” Rosa and Rafi both know the writer.",
+      "a": "The writer noted a meeting with one R.",
+      "no": {
+       "The writer met Rosa at the lake that day.": "goes-beyond-the-traces",
+       "The writer stayed home that day.": "goes-beyond-the-traces"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The lamp was warm at eight. Lamps of this kind stay warm for an hour.",
+      "a": "The lamp was on at some time after seven.",
+      "no": {
+       "Somebody was still in the room at eight o’clock.": "goes-beyond-the-traces",
+       "The lamp had been off all day, from morning to night.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ten of twelve people on the walk fell ill. All ten had eaten the berry pie.",
+      "a": "All who fell ill had eaten the pie.",
+      "no": {
+       "Somebody had put poison into the berry pie.": "goes-beyond-the-traces",
+       "Nobody who fell ill had eaten any of the pie.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The letter is typed. It ends with the name Theo, also typed.",
+      "a": "The name Theo stands under the letter.",
+      "no": {
+       "Theo wrote the letter.": "goes-beyond-the-traces",
+       "The letter bears no name.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The owner says: “The dog did not bark that night. It always barks at strangers.”",
+      "a": "The owner heard no bark that night.",
+      "no": {
+       "The visitor was a friend whom the dog knew.": "goes-beyond-the-traces",
+       "The dog barked at somebody.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The bill lists four meals. Three friends say that only they sat at the table.",
+      "a": "The bill and the friends do not agree on the number.",
+      "no": {
+       "The restaurant cheated them.": "goes-beyond-the-traces",
+       "The bill lists three meals.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Mara said on Monday: “I will win that prize, whatever it takes.” On Friday the rival’s model was broken.",
+      "a": "Mara said that she wanted to win badly.",
+      "no": {
+       "Mara broke the model.": "goes-beyond-the-traces",
+       "Mara did not care about the prize.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The train left at 5:02. Jun’s ticket was stamped on the platform at 4:58.",
+      "a": "Jun’s ticket was on the platform before the train left.",
+      "no": {
+       "Jun was sitting on the train when it left at 5:02.": "goes-beyond-the-traces",
+       "The stamp came after the train left.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The photo shows Kofi beside the painted wall with a brush in his hand.",
+      "a": "Kofi stood by the wall and held a brush.",
+      "no": {
+       "Kofi painted the wall.": "goes-beyond-the-traces",
+       "Kofi was never at the wall.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Both bikes were gone in the morning. One lock was cut, the other lay open and whole.",
+      "a": "The two locks were left in different states.",
+      "no": {
+       "Two thieves came, each with a tool of his own.": "goes-beyond-the-traces",
+       "Both locks were cut.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The report has a coffee stain on page 3. Only Nell drinks coffee in the office.",
+      "a": "Coffee got onto page 3.",
+      "no": {
+       "Nell read the report.": "goes-beyond-the-traces",
+       "Nobody touched page 3.": "goes-beyond-the-traces"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The last call from his phone was at 11:40. He was seen without it at noon.",
+      "a": "A call left his phone at 11:40.",
+      "no": {
+       "He made a call at 11:40.": "goes-beyond-the-traces",
+       "His phone was off all morning.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The fence was painted gray in May. The gray hand mark on it is dry.",
+      "a": "The mark was made at some time before now.",
+      "no": {
+       "A child touched the wet paint in May and left the mark.": "goes-beyond-the-traces",
+       "There is no mark on the fence.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two witnesses tell the same story in the very same words.",
+      "a": "Their wording is alike.",
+      "no": {
+       "They met beforehand and agreed on a lie.": "goes-beyond-the-traces",
+       "Their stories contradict each other.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The window is broken. Nearly all the glass lies outside on the grass.",
+      "a": "Most of the glass fell outward.",
+      "no": {
+       "A thief broke the glass to get out by the window.": "goes-beyond-the-traces",
+       "Most of the glass fell into the room.": "misses-what-does-follow"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The list says that Ola was present. The teacher ticked the list before the lesson began.",
+      "a": "A tick was put beside Ola’s name.",
+      "no": {
+       "Ola took part in the whole lesson.": "goes-beyond-the-traces",
+       "Ola’s name is not on the list.": "misses-what-does-follow"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-stories-one-set-of-traces",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the empty fish tank",
+      "e": "the tank is empty and dry; the lid is on; a bucket is missing; a note on the calendar for 4 p.m. says: aunt"
+     },
+     {
+      "c": "the lost trophy",
+      "e": "the glass case is shut; there is no dust where the trophy stood; the caretaker has a new box of polish; two people have a way to open the case"
+     },
+     {
+      "c": "the trampled flower bed",
+      "e": "there are prints of a large shoe; a ball lies under the hedge; the gate is tied shut; it rained until noon"
+     },
+     {
+      "c": "the wrong name on the poster",
+      "e": "the poster was printed on Tuesday; Ana handed in the names on Monday; the file was changed once more at night; the wrong name rhymes with the right one"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the case: {c}. what is known: {e}",
+   "ask": "write a story of four sentences in which somebody did wrong; use every trace | now write a second story with the same traces in which nobody did wrong | underline each sentence that no trace carries | find one question whose answer would fit only one of the two stories | alone: read both stories aloud and check the traces one by one; with a partner: let them choose the likelier one and say which trace decided it | does more evidence always settle a case? find an example where it would not",
+   "watch": [
+    {
+     "see": "the second story leaves out a trace",
+     "means": "that trace is the interesting one",
+     "next": "build the story around it"
+    },
+    {
+     "see": "the question fits both stories",
+     "means": "it does not part them",
+     "next": "ask about the trace that you underlined"
+    },
+    {
+     "see": "you grow fond of the first story",
+     "means": "that happens to nearly everybody",
+     "next": "write the second one as if you were paid for it"
+    },
+    {
+     "see": "both stories need luck",
+     "means": "then more facts are missing",
+     "next": "write down what you would ask next"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "speak-for-one-side-then-the-other",
+   "can": "speak",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Goldilocks and the house of the three bears",
+      "a": "she went in without being asked and broke a chair",
+      "d": "the door was open and she was lost and hungry"
+     },
+     {
+      "c": "the fox who praised the crow until it dropped its cheese",
+      "a": "he tricked the crow with words he did not mean",
+      "d": "he took nothing by force; the crow opened its beak itself"
+     },
+     {
+      "c": "the cat that ate the cream left on a low shelf",
+      "a": "it knew that the cream was not for cats",
+      "d": "somebody left the cream where a cat walks"
+     }
+    ]
+   },
+   "materials": "nothing; a timer helps",
+   "setup": "an invented court hears this case: {c}. you may speak, sign or write",
+   "ask": "one minute against: say what happened, then why it was wrong, for example: {a} | one minute in defense: accept or doubt the facts, then say how to see them, for example: {d} | use the word “because” at least twice | which question did you argue on: did it happen, what was it, or was it right? | now be the judge: say your judgment in two sentences and name the reason that decided it | with a partner, share the roles and swap them",
+   "watch": [
+    {
+     "see": "the defense denies everything",
+     "means": "allowed, but then the traces must fit",
+     "next": "try: “Yes, it happened, and here is why”"
+    },
+    {
+     "see": "you judge the person, not the deed",
+     "means": "courts are asked about the deed",
+     "next": "say what was done"
+    },
+    {
+     "see": "one side has no good reason",
+     "means": "rare; look at what the accused could know",
+     "next": "begin with “From where she stood”"
+    },
+    {
+     "see": "you use a trick to win",
+     "means": "a listener who notices it trusts you less",
+     "next": "say it straight and test whether it still works"
+    }
+   ],
+   "safety": "use the invented cases only, not a real accusation against somebody you know"
+  }
+ ],
+ "left_out": {
+  "real trials": "real people and real harm; the lesson keeps to small invented cases",
+  "real court rules on hearsay": "they differ by country and have many exceptions; the game only asks who saw it",
+  "the three kinds of speeches compared": "epideictic-rhetoric-praise-blame",
+  "the four questions": "stasis-theory; used here on the second card"
+ },
+ "sources": [
+  "http://classics.mit.edu/Aristotle/rhetoric.1.i.html",
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/stasis_theory/index.html"
+ ],
+ "lines": {
+  "witness.s1": "The witness saw the boy put the cup there.",
+  "witness.s2": "The witness heard the glass and the voices.",
+  "witness.s3": "The witness saw the light in the shed.",
+  "witness.s4": "The witness saw her drop the bag and run.",
+  "witness.s5": "The witness saw the mud; where it came from is not said.",
+  "witness.s6": "The witness heard these words from his own mouth.",
+  "witness.s7": "The witness saw the open door; who opened it is not said.",
+  "witness.s8": "The witness heard the barking and counted it.",
+  "witness.s9": "The witness saw the empty box on the floor.",
+  "witness.s10": "The witness saw the two people from the window.",
+  "witness.s11": "The witness saw the hands of the clock.",
+  "witness.s12": "The witness saw her tear the letter and keep the pieces.",
+  "witness.c1": "The cup was seen; the wish to annoy was concluded.",
+  "witness.c2": "The voices were heard; the thieves were concluded.",
+  "witness.c3": "The lamp was seen; the work was concluded.",
+  "witness.c4": "The running was seen; the guilt was concluded.",
+  "witness.c5": "The mud was seen; the visit to the garden was concluded.",
+  "witness.c6": "The promise was heard; what he meant was concluded.",
+  "witness.c7": "The open door was seen; the forgetting was concluded.",
+  "witness.c8": "The bark was heard; the stranger was concluded.",
+  "witness.c9": "The box was seen; the hurry was concluded.",
+  "witness.c10": "The ladder was seen; the plan to paint was concluded.",
+  "witness.c11": "The wrong time was seen; the storm as its cause was concluded.",
+  "witness.c12": "The tearing was seen; the wish to hide something was concluded.",
+  "witness.r1": "The sister saw it, not the witness.",
+  "witness.r2": "The neighbor heard it, not the witness.",
+  "witness.r3": "Ruth saw it, not the witness.",
+  "witness.r4": "The driver saw it, not the witness.",
+  "witness.r5": "People in the shop say it, not the witness.",
+  "witness.r6": "Nobody knows who heard it, and the witness did not.",
+  "witness.r7": "The cousin saw it, not the witness.",
+  "witness.r8": "The people on the street say it, not the witness.",
+  "witness.r9": "The guard saw it, not the witness.",
+  "witness.r10": "The father saw it, not the witness.",
+  "witness.r11": "Lu saw it, not the witness.",
+  "witness.r12": "The friend knew it, not the witness.",
+  "witness": "A witness speaks. What kind of sentence is this?",
+  "witness.s": "a camera or a recorder on the spot would have caught the same",
+  "witness.c": "the witness adds a thought about a cause, an aim or a feeling; no camera shows that",
+  "witness.r": "the witness was not there and passes on what another person said",
+  "traces.i1": "What do these traces show, and no more?",
+  "traces.i1.why": "the prints reach the office; who opened it, and when the prints were made, is not shown",
+  "traces.i2": "What do these traces show, and no more?",
+  "traces.i2.why": "he may have brought it back without a note",
+  "traces.i3": "What do these traces show, and no more?",
+  "traces.i3.why": "a person may have sat on the blanket and eaten them",
+  "traces.i4": "What do these traces show, and no more?",
+  "traces.i4.why": "the film shows her coming in, not the fall",
+  "traces.i5": "What do these traces show, and no more?",
+  "traces.i5.why": "one can be sorry for a thing that one did not do",
+  "traces.i6": "What do these traces show, and no more?",
+  "traces.i6.why": "blue alone does not pick out one car",
+  "traces.i7": "What do these traces show, and no more?",
+  "traces.i7.why": "a common mistake can be made twice, each time alone",
+  "traces.i8": "What do these traces show, and no more?",
+  "traces.i8.why": "sleep is one story; a walk in another wing is another",
+  "traces.i9": "What do these traces show, and no more?",
+  "traces.i9.why": "a pipe or a mop could also have done it",
+  "traces.i10": "What do these traces show, and no more?",
+  "traces.i10.why": "he may have left it there on Thursday or lent it to somebody",
+  "traces.i11": "What do these traces show, and no more?",
+  "traces.i11.why": "distance and poor light make a color unsure; her report is still a report",
+  "traces.i12": "What do these traces show, and no more?",
+  "traces.i12.why": "it may have been torn when it was packed",
+  "traces.i13": "What do these traces show, and no more?",
+  "traces.i13.why": "the first set exists too, and a set can be borrowed",
+  "traces.i14": "What do these traces show, and no more?",
+  "traces.i14.why": "fast to the eye is no number",
+  "traces.i15": "What do these traces show, and no more?",
+  "traces.i15.why": "the letter fits two names",
+  "traces.i16": "What do these traces show, and no more?",
+  "traces.i16.why": "warm at eight means on within the last hour, not that anyone was there",
+  "traces.i17": "What do these traces show, and no more?",
+  "traces.i17.why": "The other two may have eaten pie as well, and food can spoil without a poisoner.",
+  "traces.i18": "What do these traces show, and no more?",
+  "traces.i18.why": "anyone can type a name",
+  "traces.i19": "What do these traces show, and no more?",
+  "traces.i19.why": "The dog may have slept or been away, or there was no visitor.",
+  "traces.i20": "What do these traces show, and no more?",
+  "traces.i20.why": "a second helping or a slip would also explain it",
+  "traces.i21": "What do these traces show, and no more?",
+  "traces.i21.why": "a strong wish is no deed",
+  "traces.i22": "What do these traces show, and no more?",
+  "traces.i22.why": "the stamp shows the platform, not the seat",
+  "traces.i23": "What do these traces show, and no more?",
+  "traces.i23.why": "he may have picked it up, or been cleaning it",
+  "traces.i24": "What do these traces show, and no more?",
+  "traces.i24.why": "one owner may not have closed the lock",
+  "traces.i25": "What do these traces show, and no more?",
+  "traces.i25.why": "the cup may have been moved by somebody else, or stood on the desk",
+  "traces.i26": "What do these traces show, and no more?",
+  "traces.i26.why": "someone else may have held the phone",
+  "traces.i27": "What do these traces show, and no more?",
+  "traces.i27.why": "neither the hand nor the month is shown",
+  "traces.i28": "What do these traces show, and no more?",
+  "traces.i28.why": "they may have talked about it, or heard the same report; worth asking",
+  "traces.i29": "What do these traces show, and no more?",
+  "traces.i29.why": "A blow from inside is likely, but not sure; who struck it, and why, stays open.",
+  "traces.i30": "What do these traces show, and no more?",
+  "traces.i30.why": "she may have left, or been ticked by habit"
+ }
+}

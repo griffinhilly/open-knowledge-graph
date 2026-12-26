@@ -20,61 +20,87 @@ status: draft
 # Celtic Mythology: The Otherworld and Supernatural Boundaries
 
 ## Core Idea
-Celtic mythology depicts an Otherworld—a realm of supernatural beauty, abundance, and danger existing alongside or beneath the ordinary world, accessible through mist, water, or fairy mounds. The Otherworld operates under different laws: time flows differently, inhabitants don't age, and mortal guests may lose years without realizing it. The Otherworld represents both desire (eternal beauty, abundance) and threat (enchantment, displacement from ordinary time).
+Old tales from Ireland and Wales tell of another world beside ours. Living people can go there over the sea, through a mound or a cave, or because somebody from there invites them. There is plenty of food, music and peace, and people do not grow old. In some tales a short stay costs hundreds of years at home; in others it does not. So the place is lovely and risky at once.
 
 ## How It's Best Learned
-Read Celtic voyage tales and fairy stories noting recurring features of the Otherworld and how mortals navigate its dangers. Compare Celtic to other mythological underworlds to identify distinctive Celtic theological concerns.
+Work alone or with any partner.
+
+1. Read four short tales in the Explainer: “Bran”, “Connla”, “Oisín” and “Pwyll”.
+2. Make a table. Who calls the hero? How does he get there? What is it like? How does time run? Does he come home?
+3. Look for a rule that holds for all four.
+4. Try to break your rule with one of the tales.
+5. Only then write a sentence that begins “In Irish and Welsh tales”.
+6. Say the names aloud once. Many books and films give the sound; “Oisín”, for example, is about “USH-een”.
+
+If you are stuck, compare only “Oisín” and “Pwyll”. They differ most.
 
 ## Common Misconceptions
-The Celtic Otherworld is similar to heaven or the afterlife. (While the dead may inhabit it, the Otherworld is primarily a supernatural realm coexisting with the ordinary world.) All Celtic mythology presents identical Otherworld conceptions. (Celtic traditions vary regionally and evolved across centuries.)
+- The Otherworld is not heaven. Living people go there and may come back, and nobody is judged.
+- Does time always run differently there? Pwyll spends a year there, and a year has passed at home.
+- There is no single Celtic story. Irish and Welsh tales have different names and rules.
+- We do not hear the old Celts themselves, since Christians wrote the tales down in the Middle Ages.
+- It may sound like a place deep underground. Mounds are one door, and the sea is another.
 
 ## Questions
 
 ```yaml
-- question: "In Celtic mythology, the Otherworld's distinctive feature of temporal distortion (time flowing differently) primarily serves to:"
+- question: "Oisín believes he was away for three years. What has happened at home?"
   type: multiple-choice
   options:
-    - "Explain why ancient Celts developed poor timekeeping technology"
-    - "Create a narrative mechanism where mortals can experience ages of supernatural beauty only to return home and discover mere moments passed, illustrating both the Otherworld's appeal and its danger—enchantment that seduces mortals away from ordinary time"
-    - "Demonstrate that Celtic cultures were scientifically advanced and understood relativity before modern physics"
-    - "Provide comic relief in Celtic folklore through characters confused about the date"
-  answer: 1
-  explanation: "The temporal distortion in Celtic Otherworld tales is not a scientific claim but a narrative mechanism that embodies the Otherworld's fundamental threat: enchantment. A mortal guest experiences decades of youth and beauty, then returns to find his village aged, his family dead. The Otherworld is desirable (eternal youth, abundance) but fundamentally alienating (it severs you from ordinary time and community). This temporal trap makes the Otherworld dangerous precisely because it is attractive."
+    - "Only three years have passed"
+    - "Only one night has passed"
+    - "Three hundred years have passed"
+    - "No time at all has passed"
+  answer: 2
+  explanation: "The stay seemed short, but everybody he knew is long dead; a year for a year is how it goes for Pwyll; time that stands still at home is in none of the four tales."
 
-- question: "How should the Celtic Otherworld be categorized relative to other underworld conceptions in world mythology?"
+- question: "Which tale breaks the rule “In the Otherworld time runs differently”?"
   type: multiple-choice
   options:
-    - "It is identical to the Christian afterlife, which Christian missionaries simply renamed using Celtic terminology"
-    - "It functions as a coexisting supernatural realm distinct from both heaven and hell—a space of beauty, danger, and different rules that mortals can access and from which they can return"
-    - "It is purely allegorical and represents nothing real in Celtic belief, only abstract poetic fancy"
-    - "It is another name for the ordinary Celtic landscape, simply described metaphorically"
+    - "The tale of Bran and his crew"
+    - "The tale of Pwyll and Arawn"
+    - "The tale of Oisín and Niamh"
+    - "None of the four tales"
   answer: 1
-  explanation: "The Celtic Otherworld is distinctive in existing alongside the ordinary world, accessible through mist or water boundaries, and permitting return—unlike underworlds in other traditions that are final destinations. It is inhabited by gods, the dead, and supernatural beings, but it is not the Christian heaven; it operates under different cosmic laws. Understanding this distinction is crucial for analyzing Celtic theology and cosmology as distinct from Christian frameworks that later redescribed it."
+  explanation: "Pwyll is away for a year, and at home it was a year too; Bran and Oisín both lose a very long time."
 
-- question: "The Celtic Otherworld is primarily to be understood as the Celtic concept of heaven or the Christian afterlife, simply renamed using native terminology."
+- question: "In the tales of Bran, Connla, Oisín and Pwyll you must die before you can enter the other world."
   type: true-false
   answer: false
-  explanation: "While the dead may inhabit the Celtic Otherworld, the Otherworld is not a final afterlife destination but a supernatural realm coexisting with ordinary reality. It is characterized by its own laws (different time, eternal beauty, danger of enchantment), and living mortals can travel to it and return. This distinguishes it from Christian afterlife conceptions and requires analysis as a distinctive Celtic cosmological feature."
+  explanation: "All four go there alive: two by ship, one on a horse, one through a forest."
 
-- question: "In Celtic voyage tales, mortals who visit the Otherworld and return to the ordinary world consistently find that significant time has passed in the ordinary world while they experienced little subjective time."
+- question: "Every traveler in these four tales finds that hundreds of years have passed at home."
   type: true-false
-  answer: true
-  explanation: "This is a recurrent motif in Celtic Otherworld narratives. The mortal experiences what feels like a brief encounter with supernatural beauty and abundance, only to return and discover that decades or generations have passed in the ordinary world. This narrative trap illustrates the Otherworld's seductive danger—it offers what mortals desire but at the cost of severing them from ordinary temporal and social reality."
+  answer: false
+  explanation: "Oisín does, and Bran comes back to a changed Ireland; for Pwyll it was one year, and Connla is never seen again."
 
-- question: "Explain the paradoxical appeal and danger of the Celtic Otherworld. Why is a realm of eternal beauty and abundance presented as something to fear?"
+- question: "Why can a beautiful country without age be dangerous for a visitor? Use one tale."
   type: short-answer
-  answer: "The Otherworld is paradoxical because its greatest appeal is also its danger: eternal beauty and abundance without aging or hardship. This permanence severs mortals from the meaningful experiences of ordinary life—aging, change, community connection, and mortality. A mortal enchanted by the Otherworld loses years without realizing it; returning home, he finds everyone he knew dead. The Otherworld offers what mortals consciously desire but threatens what they unconsciously need: embeddedness in the flow of ordinary time and community. The realm is thus both supremely desirable and fundamentally alienating."
-  explanation: "This ambivalence is characteristic of Celtic mythology and distinguishes it from simple afterlife conceptions. The Otherworld is not a reward or punishment but a seductive trap—a realm that should repel mortals because it severs them from ordinary reality, yet attracts them through its beauty. This makes the Otherworld a sophisticated exploration of human temporality and community rather than a simple moral geography."
+  answer: "For example Oisín: he is happy there, but the world he came from goes on without him; when he touches the ground, the lost years come back at once."
+  explanation: "Other tales give other answers: Connla’s father loses a son; for Pwyll it was hardly dangerous; a good answer names what is lost and in which tale."
 ```
 
 ## Explainer
 
-The **Celtic Otherworld** is one of the most distinctive features of Celtic mythology—a supernatural realm existing alongside and interpenetrating the ordinary world, accessible through boundaries of mist, water, or fairy mounds. It is not a distant realm or final destination but a place mortals can visit and (if they escape its enchantment) return from. The Otherworld is inhabited by gods, the Sidhe (fairy folk), and the dead, and it operates under fundamentally different laws than the ordinary world.
+These tales come from Ireland and Wales. Christian scribes, people who copied books by hand, wrote them down in the Middle Ages. So we do not know exactly how people told them before.
 
-**The Otherworld's core feature is temporal distortion.** Time flows differently there; a mortal who experiences what feels like a brief visit may discover upon return that years or even centuries have passed in the ordinary world. This is not presented as a scientific fact but as an expression of the Otherworld's fundamental difference from ordinary reality. A warrior spends one night feasting in a fairy mound, returns home, and finds his village grown ancient. This motif—the mortal returning to an altered, aged world—appears repeatedly in Celtic literature and captures the Otherworld's distinctive threat: it is desirable (eternal beauty, abundance, freedom from aging and want) but fundamentally alienating (it severs mortals from ordinary time and community).
+The other world has many names. In Ireland it is “Mag Mell” (the Plain of Delight), “Tír na nÓg” (the Land of the Young) or “Emain Ablach”. In Welsh it is “Annwn”.
 
-**The Otherworld embodies an ambivalence toward desire.** In many cultures, the afterlife or the realm of the gods offers either reward (heaven) or punishment (hell). The Celtic Otherworld offers what mortals consciously desire—youth, beauty, abundance without labor—but it threatens what they unconsciously need: embeddedness in ordinary time, change, growth through hardship, and community. The enchanted mortal who remains in the Otherworld gets what he wished for and loses everything he needed. This makes the Otherworld less a geographic location than a psychological danger: the trap of having your desires fulfilled at the cost of your selfhood.
+**Bran** (Irish, about 700). Music puts Bran to sleep, and he finds a silver branch. A woman sings of an island without sickness. He sails with three companies of nine men, meets the sea god Manannán, leaves one man on the Island of Joy and lands on the Land of Women. It seems a year. Nechtán is homesick. In Ireland nobody knows them, except from old stories. Nechtán touches land and turns to ashes. Bran leaves his story in ogham, an old Irish alphabet, and sails away.
 
-**Access to the Otherworld is marked by boundary crossing.** The Otherworld is not distant but adjacent to ordinary reality, separated by mist, water (particularly mist-covered islands or underwater realms), or fairy mounds. Mortals cross into it by mistake or enchantment, rarely by intention. This proximity—that the supernatural realm is always available, just beyond ordinary perception—makes the Otherworld a constant threat to the stability and continuity of the ordinary world. Mortals are always at risk of being drawn into enchantment.
+**Connla** (Irish). A woman whom only he can see calls him. His father, King Conn, lets a druid sing against her. She throws Connla an apple. For a month he eats nothing else, and it stays whole. She returns, and he leaps into her crystal ship. He is not seen again.
 
-Understanding the Celtic Otherworld requires distinguishing it from other underworld or afterlife conceptions. It is not the Christian heaven, not a final destination, not a reward or punishment. It is a coexisting supernatural space with its own cosmic laws, both desirable and dangerous, seductive and alienating. This distinctive mythology expresses deep Celtic concerns about temporality, community, desire, and the boundary between the supernatural and the ordinary.
+**Oisín** (Irish, as it is told today). Oisín is one of the Fianna, a band of warriors. Niamh takes him over the sea on a horse. He counts three years, then longs for home. She warns him not to touch the ground. Three hundred years have passed. He helps some men with a stone, falls and is old at once.
+
+**Pwyll** (Welsh). While hunting, he offends Arawn, king of Annwn. To make up for it they swap looks and lands for a year. At a ford Pwyll strikes Arawn’s enemy Hafgan once, as he was told. Then he goes home, where a year has passed and Arawn has ruled well. They stay friends.
+
+**Worked example.** Test the rule “Time runs differently there.”
+
+1. Bran: yes.
+2. Oisín: yes.
+3. Connla: we are not told.
+4. Pwyll: no, a year is a year.
+
+So the rule breaks. Better: “In some of the tales time runs differently.”
+
+What do all four share? The heroes go alive, somebody from there comes for them, and the place is good to be in. The place is not a reward or a punishment after death. Whether the dead live there too is told in different ways.

@@ -1,0 +1,795 @@
+{
+ "topic": "software-installation-management",
+ "learner": "self",
+ "understand": {
+  "source": "the safest way to a program: the device’s own store, or the address of its maker, typed by yourself",
+  "who": "the owner of the device decides what is installed; on a school laptop that is the school",
+  "read": "an installer asks questions; the box that is ticked already serves the seller",
+  "rights": "a program gets rights: files, camera, start with the computer; give what its job needs",
+  "remove": "to remove a program use the way the system has for it; your own files are another matter, look first"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "tells maker or store from somebody in between and from things nobody asked for"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "reads an installer and chooses"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "gives reasons for and against installing"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "rewrites a tricky window in honest words"
+  }
+ },
+ "errors": {
+  "suspects-the-maker": {
+   "looks": "does not trust the real source",
+   "suggests": "after many warnings everything looks false",
+   "next": "compare the address with one from a book, a manual or a person you know"
+  },
+  "trusts-the-first-hit": {
+   "looks": "takes a page from the search for the maker",
+   "suggests": "the first places can be paid for",
+   "next": "ask: whose address is that?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-the-alarm-for-help": {
+   "looks": "takes an alarm that jumps up for help",
+   "suggests": "it uses fear and hurry",
+   "next": "ask: did I look for this?"
+  },
+  "clicks-through": {
+   "looks": "chooses the quick button",
+   "suggests": "it is made large and colored for that",
+   "next": "read what the small button says"
+  },
+  "overlooks-the-owner": {
+   "looks": "forgets whose device it is",
+   "suggests": "you use it every day",
+   "next": "ask: who must live with it, or repair it?"
+  },
+  "deletes-the-folder-only": {
+   "looks": "thinks a deleted icon or folder is a removed program",
+   "suggests": "it looks gone",
+   "next": "ask: what does the list of installed programs say?"
+  },
+  "takes-installed-for-running": {
+   "looks": "thinks that each installed program slows the computer",
+   "suggests": "only what runs needs working memory",
+   "next": "ask: does it start with the computer?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-stands-behind-it",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "source",
+    "groups": {
+     "m": "the maker or the device’s own store",
+     "z": "somebody in between",
+     "u": "nobody asked for it"
+    },
+    "items": [
+     {
+      "t": "You type drumbox.example into the address bar and press Download there.",
+      "g": "m",
+      "e": {
+       "z": "suspects-the-maker",
+       "u": "suspects-the-maker"
+      }
+     },
+     {
+      "t": "You open the App Store of the iPhone and find Drumbox by its makers.",
+      "g": "m",
+      "e": {
+       "z": "suspects-the-maker",
+       "u": "suspects-the-maker"
+      }
+     },
+     {
+      "t": "Your Windows laptop has the Microsoft Store; Drumbox is in it, with the makers named.",
+      "g": "m",
+      "e": {
+       "z": "suspects-the-maker",
+       "u": "suspects-the-maker"
+      }
+     },
+     {
+      "t": "The manual in the drum’s box prints the address drumbox.example. You type it.",
+      "g": "m",
+      "e": {
+       "z": "suspects-the-maker",
+       "u": "suspects-the-maker"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "On an Android phone you find it in Google Play, from the same makers.",
+      "g": "m",
+      "e": {
+       "z": "suspects-the-maker",
+       "u": "suspects-the-maker"
+      }
+     },
+     {
+      "t": "The school’s own list of programs offers Drumbox for school laptops.",
+      "g": "m",
+      "e": {
+       "z": "suspects-the-maker",
+       "u": "suspects-the-maker"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Drumbox is installed. In its own menu stands “Look for updates”, and you press it.",
+      "g": "m",
+      "e": {
+       "z": "suspects-the-maker",
+       "u": "suspects-the-maker"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "On Linux you get it with the package manager of the system.",
+      "g": "m",
+      "e": {
+       "z": "suspects-the-maker",
+       "u": "suspects-the-maker"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The first result of a search is marked “Sponsored” and leads to get-drumbox-free.example.",
+      "g": "z",
+      "e": {
+       "m": "trusts-the-first-hit",
+       "u": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A page with 5,000 free programs also has Drumbox, with its own “Download manager”.",
+      "g": "z",
+      "e": {
+       "m": "trusts-the-first-hit",
+       "u": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A friend copies his Drumbox installer from 2021 onto a USB drive for you.",
+      "g": "z",
+      "e": {
+       "m": "trusts-the-first-hit",
+       "u": "wrong-group"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A video shows how it works; a link to a file is in the comments.",
+      "g": "z",
+      "e": {
+       "m": "trusts-the-first-hit",
+       "u": "wrong-group"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "An auction offers a “Drumbox key, very cheap” with a link to a file.",
+      "g": "z",
+      "e": {
+       "m": "trusts-the-first-hit",
+       "u": "wrong-group"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A forum has “Drumbox, all features unlocked”.",
+      "g": "z",
+      "e": {
+       "m": "trusts-the-first-hit",
+       "u": "wrong-group"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A page called “Best free music tools” has its own copy of Drumbox.",
+      "g": "z",
+      "e": {
+       "m": "trusts-the-first-hit",
+       "u": "wrong-group"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A classmate uploads the installer to the class folder.",
+      "g": "z",
+      "e": {
+       "m": "trusts-the-first-hit",
+       "u": "wrong-group"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A window jumps up on a cooking page: “Your Drumbox is out of date. Update now!”",
+      "g": "u",
+      "e": {
+       "m": "takes-the-alarm-for-help",
+       "z": "takes-the-alarm-for-help"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "An email: “You have won Drumbox Pro. Open the file.”",
+      "g": "u",
+      "e": {
+       "m": "takes-the-alarm-for-help",
+       "z": "takes-the-alarm-for-help"
+      }
+     },
+     {
+      "t": "Your phone rings: “We see a virus on your computer. Install our helper.”",
+      "g": "u",
+      "e": {
+       "m": "takes-the-alarm-for-help",
+       "z": "takes-the-alarm-for-help"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A page turns red and beeps: “Install the cleaner in 60 seconds!”",
+      "g": "u",
+      "e": {
+       "m": "takes-the-alarm-for-help",
+       "z": "takes-the-alarm-for-help"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "While you wait for a film, a box says: “Missing: video driver. Install.”",
+      "g": "u",
+      "e": {
+       "m": "takes-the-alarm-for-help",
+       "z": "takes-the-alarm-for-help"
+      }
+     },
+     {
+      "t": "A message from an unknown number: “Test my game, please, here is the file.”",
+      "g": "u",
+      "e": {
+       "m": "takes-the-alarm-for-help",
+       "z": "takes-the-alarm-for-help"
+      }
+     },
+     {
+      "t": "A sticker with a square code hangs at the bus stop: “Free music app”.",
+      "g": "u",
+      "e": {
+       "m": "takes-the-alarm-for-help",
+       "z": "takes-the-alarm-for-help"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "After a game a full-screen notice says: “Your battery is damaged. Get the repair app.”",
+      "g": "u",
+      "e": {
+       "m": "takes-the-alarm-for-help",
+       "z": "takes-the-alarm-for-help"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "You type drumbox.example yourself. A button there opens Drumbox in the official store of your phone.",
+      "g": "m",
+      "e": {
+       "z": "suspects-the-maker",
+       "u": "suspects-the-maker"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "A parent finds Drumbox in the tablet’s own store and checks the makers’ name.",
+      "g": "m",
+      "e": {
+       "z": "suspects-the-maker",
+       "u": "suspects-the-maker"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "A computer magazine offers Drumbox for download from its own page.",
+      "g": "z",
+      "e": {
+       "m": "trusts-the-first-hit",
+       "u": "wrong-group"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "A music club hands round a USB drive with “useful programs”, Drumbox among them.",
+      "g": "z",
+      "e": {
+       "m": "trusts-the-first-hit",
+       "u": "wrong-group"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "A game says: “Install Drumbox now and get 500 coins!”",
+      "g": "u",
+      "e": {
+       "m": "takes-the-alarm-for-help",
+       "z": "takes-the-alarm-for-help"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "A letter that you did not expect holds a USB drive: “Free Drumbox”.",
+      "g": "u",
+      "e": {
+       "m": "takes-the-alarm-for-help",
+       "z": "takes-the-alarm-for-help"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-before-you-press",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "press",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The installer shows two buttons: a large green “Quick (recommended)” and a small gray “Custom”.",
+      "a": "it shows what else would be installed",
+      "no": {
+       "it installs faster than the large one": "clicks-through",
+       "gray buttons are always safer": "clicks-through"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A box is ticked: “Yes, also make FastFind my search page.” You want only the drum program.",
+      "a": "take the tick away",
+      "no": {
+       "leave it, a ticked box is needed": "clicks-through",
+       "stop using drum programs": "suspects-the-maker"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A line: “Untick this box if you do not want to receive no offers.”",
+      "a": "read it slowly, twice",
+      "no": {
+       "tick all boxes": "clicks-through",
+       "press Next, it is only small print": "clicks-through"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A drawing program wants the camera, your contacts and your location.",
+      "a": "none of these",
+      "no": {
+       "all three, or it would not ask": "clicks-through",
+       "the contacts, to draw them": "clicks-through"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A flashlight app for the phone has 40 advertisements a day and wants your contacts. The phone has a flashlight already.",
+      "a": "none",
+      "no": {
+       "the one with the most stars": "trusts-the-first-hit",
+       "the one that costs something": "trusts-the-first-hit"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The laptop belongs to the school. You need a music program for a task.",
+      "a": "the school’s computer staff or teacher",
+      "no": {
+       "nobody, it is for school": "overlooks-the-owner",
+       "a friend who knows the administrator password": "overlooks-the-owner"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The computer suddenly asks for the administrator password. You have started nothing.",
+      "a": "cancel, and tell the owner",
+      "no": {
+       "type it, the computer knows why": "takes-the-alarm-for-help",
+       "type a wrong one three times": "clicks-through"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "On Windows 11 you want to remove a program that you installed.",
+      "a": "Settings, Apps, Installed apps, Uninstall",
+      "no": {
+       "drag its folder into the trash": "deletes-the-folder-only",
+       "delete its icon on the desktop": "deletes-the-folder-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "On a Mac an app has its own “Uninstaller”.",
+      "a": "use the uninstaller",
+      "no": {
+       "delete the app’s icon in the Dock": "deletes-the-folder-only",
+       "never remove an app": "suspects-the-maker"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You removed a writing program. Are your 30 letters gone?",
+      "a": "no, they are files of their own",
+      "no": {
+       "yes, they were in the program": "deletes-the-folder-only",
+       "yes, but only the long ones": "deletes-the-folder-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You deleted an app that costs 3 dollars a month.",
+      "a": "no, a subscription must be canceled",
+      "no": {
+       "yes, no app, no payment": "deletes-the-folder-only",
+       "yes, after the next restart": "deletes-the-folder-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "80 programs are installed. Six start with the computer. It starts slowly.",
+      "a": "at the six",
+      "no": {
+       "at the 74 others": "takes-installed-for-running",
+       "at the oldest of the 80": "takes-installed-for-running"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In the list of programs that start with the computer stands “XGRTSVC”. Nobody knows it.",
+      "a": "look it up before anybody switches it off",
+      "no": {
+       "switch it off, unknown is bad": "clicks-through",
+       "uninstall all programs that begin with X": "clicks-through"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The drive is nearly full. A game of 60 GB has not been played for a year.",
+      "a": "yes, it gives room back",
+      "no": {
+       "no, only running programs need room": "takes-installed-for-running",
+       "no, a game has no size": "takes-installed-for-running"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A program for tuning drums exists as a web page too, with nothing to install.",
+      "a": "when you need it now and then, with internet",
+      "no": {
+       "never, a page is no program": "trusts-the-first-hit",
+       "only if you give it your address": "clicks-through"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A “portable” program is one folder; it runs from a USB drive without installing.",
+      "a": "delete its folder",
+      "no": {
+       "Settings, Installed apps": "deletes-the-folder-only",
+       "it cannot be removed": "deletes-the-folder-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two programs do the same. One had its last update in 2017, the other last month.",
+      "a": "faults that are found get mended",
+      "no": {
+       "new programs are always smaller": "takes-installed-for-running",
+       "old programs stop on a fixed day": "suspects-the-maker"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A game shows 4.9 stars from 11 ratings, all from the same day, all “Great!!!”",
+      "a": "very little",
+      "no": {
+       "that it is one of the best": "trusts-the-first-hit",
+       "that it is dangerous for sure": "suspects-the-maker"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The terms say: “We may show your drawings in our advertising.”",
+      "a": "whether you agree to that",
+      "no": {
+       "whether the font is nice": "clicks-through",
+       "nothing, nobody reads terms": "clicks-through"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An app is free, has no advertisements, and says nothing about how it earns money.",
+      "a": "what does it get from me?",
+      "no": {
+       "how many colors does it have?": "clicks-through",
+       "why is it so slow?": "takes-installed-for-running"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "After installing a “PDF helper” your browser opens a strange start page each time.",
+      "a": "something extra came along",
+      "no": {
+       "the browser was updated": "takes-the-alarm-for-help",
+       "the internet has changed": "takes-the-alarm-for-help"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A friend sends the address of the maker’s page. Another friend sends the file itself.",
+      "a": "the address",
+      "no": {
+       "the file, it saves a step": "trusts-the-first-hit",
+       "both the same": "trusts-the-first-hit"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The installer says: “Close all other programs, then go on.”",
+      "a": "save your work",
+      "no": {
+       "switch the computer off": "clicks-through",
+       "uninstall the other programs": "takes-installed-for-running"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A page tells you: “To prove that you are human, press the Windows key and R, paste, and press Enter.”",
+      "a": "a trick: you would run a command yourself",
+      "no": {
+       "a new kind of picture puzzle": "takes-the-alarm-for-help",
+       "a normal step before a download": "takes-the-alarm-for-help"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-honest-window",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "big green button: “YES, protect me!”\nsmall gray line: “no, I like risks”\nticked: “add SafeSearch bar”",
+      "t": "the no is made to feel stupid; the yes brings a search bar that nobody needs"
+     },
+     {
+      "w": "timer: “Offer ends in 04:59”\nbutton: “Install all 5”\ntiny: “choose single ones”",
+      "t": "hurry; four extra programs; the choice is hidden"
+     },
+     {
+      "w": "text: “To go on, agree to our partners (312).”\nbutton: “Agree”\nlink: “more options”",
+      "t": "312 companies stand behind one word; saying no takes many more steps than saying yes"
+     },
+     {
+      "w": "question: “Do you want to stop not getting our tips?”\nbuttons: “OK” and “Cancel”",
+      "t": "twice not: nobody knows what OK does"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "draw this window of an installer:\n{w}",
+   "ask": "write beside each part: who gains if I press this? | what is large, what is small, what is ticked already? | compare: {t} | now draw the window again, honestly: two buttons of the same size, one question in ten words, nothing ticked | show both to a partner for five seconds each: what would they press? alone: which one could you understand in five seconds? | write the rule for a fair window in one sentence",
+   "watch": [
+    {
+     "see": "your honest window still pushes a little",
+     "means": "hard to avoid: the first button and the color push too",
+     "next": "swap the two buttons: does it still feel right?"
+    },
+    {
+     "see": "finds all of it normal",
+     "means": "one meets it every day",
+     "next": "ask why “no” is never the green one"
+    },
+    {
+     "see": "says that all installers lie",
+     "means": "many are plain and short",
+     "next": "what would a good one look like?"
+    },
+    {
+     "see": "wants a rule against it",
+     "means": "some countries have such rules",
+     "next": "write what exactly should be forbidden"
+    }
+   ],
+   "safety": "drawn windows only; nothing is installed"
+  },
+  {
+   "id": "does-it-come-in",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a program that makes cards for learning words; the school laptop; free; needs an account with a birthday",
+      "q": "the owner is the school; an account needs a parent’s yes; is there a way without an account, or with paper cards?"
+     },
+     {
+      "p": "a video editor from the maker’s page; the family computer; 9 GB; the drive has 11 GB free",
+      "q": "afterward only 2 GB are free, too few for films and updates; who else uses the computer?"
+     },
+     {
+      "p": "an app to swap clothes with people nearby; your phone; wants your location all the time",
+      "q": "strangers and your location: not without a parent; a swap table at school does the same"
+     },
+     {
+      "p": "a typing game from the official store; an old family laptop; last update four years ago",
+      "q": "nobody mends it any more; is there one that is looked after, or a web page?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "somebody wants to install: {p}",
+   "ask": "answer five questions in short words: what for? whose device? from where? what does it want: rights, room, account, money? how do I get rid of it? | write the strongest reason for it and the strongest one against it | compare: {q} | write your advice in two sentences to the owner of the device | is there a way without installing anything? | what would have to change for your advice to turn round?",
+   "watch": [
+    {
+     "see": "the advice is a bare yes or no",
+     "means": "the owner wants to know why",
+     "next": "add because, and one fact from the case"
+    },
+    {
+     "see": "forgets the last question",
+     "means": "most people do",
+     "next": "how would you remove it, and what stays behind?"
+    },
+    {
+     "see": "finds nothing that speaks for it",
+     "means": "then you do not yet understand the wish",
+     "next": "ask what the person wants to be able to do"
+    },
+    {
+     "see": "decides for the owner",
+     "means": "you advise; the owner decides",
+     "next": "write it as a letter"
+    }
+   ],
+   "safety": "a case on paper; nothing is installed or removed"
+  }
+ ],
+ "left_out": {
+  "updates of the system": "operating-system-updates",
+  "kinds of malware": "common-malware-types-and-defense",
+  "checking a page": "safe-downloads-and-source-verification"
+ },
+ "jobs": {
+  "counterexample": "read-before-you-press: the portable program",
+  "find the error": "the-honest-window",
+  "new use": "does-it-come-in",
+  "produce": "the-honest-window"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/malware-how-protect-against-detect-and-remove-it",
+  "https://support.microsoft.com/en-au/windows/uninstall-or-remove-apps-and-programs-in-windows-4b55f974-2cc6-2d2b-d092-5905080eaf98",
+  "https://support.apple.com/en-us/102610",
+  "https://oit.utk.edu/?p=50925"
+ ],
+ "lines": {
+  "source": "the program is called Drumbox; its makers are at drumbox.example. where does this offer come from?",
+  "source.m": "nobody stands between you and the maker, or it is the store that belongs to the device",
+  "source.z": "it may be the right program, but others can have added something",
+  "source.u": "you did not look for it; it came to you",
+  "source.w4": "an address from the maker’s own manual",
+  "source.w6": "on a school laptop the school’s list is the official way",
+  "source.w7": "the program asks its own makers",
+  "source.w8": "it is the store of that system",
+  "source.w9": "a paid place, and another address",
+  "source.w10": "the manager is an extra program of that page",
+  "source.w11": "well meant, but old, and nobody knows where it has been",
+  "source.w12": "the link comes from somebody you do not know",
+  "source.w13": "a seller stands between",
+  "source.w14": "somebody has changed the program; also it breaks the makers’ rights",
+  "source.w15": "The copy lies with that page, not with the maker.",
+  "source.w16": "better to share the address of the maker than a file",
+  "source.w17": "a cooking page cannot know that",
+  "source.w19": "nobody sees that from outside; hang up",
+  "source.w20": "hurry and noise are the trick; close the browser",
+  "source.w23": "anybody can put up a sticker",
+  "source.w24": "an advertisement that dresses up as the system",
+  "press.i1": "why press the small one?",
+  "press.i1.why": "quick often means: with all extras",
+  "press.i2": "what do you do?",
+  "press.i2.why": "a box you can untick is not needed for the program",
+  "press.i3": "what would help here?",
+  "press.i3.why": "two times not: such lines are made to be misread; if it stays unclear, stop",
+  "press.i4": "what does it need for drawing?",
+  "press.i4.why": "refuse, or take another program; some features may ask later for a good reason",
+  "press.i5": "what is the best program here?",
+  "press.i5.why": "before you install: does the device have it already?",
+  "press.i6": "whom do you ask?",
+  "press.i6.why": "the owner decides; a password that somebody passes round is no permission",
+  "press.i7": "what is right?",
+  "press.i7.why": "the question belongs to a step that somebody has started; if it was not you, stop",
+  "press.i8": "which way does the system have?",
+  "press.i8.why": "the way from Microsoft’s help page; an icon is only a door to the program",
+  "press.i9": "what does Apple’s help page advise?",
+  "press.i9.why": "without an uninstaller you drag the app to the Trash; some extra data can stay behind",
+  "press.i10": "what is usual?",
+  "press.i10.why": "but you need a program that can open them; so look before you remove it; notes inside an app can be lost with it",
+  "press.i11": "does the payment stop?",
+  "press.i11.why": "Apple’s page says so: deleting an app does not cancel it; the person who pays must do that",
+  "press.i12": "where do you look first?",
+  "press.i12.why": "what does not run needs only room on the drive",
+  "press.i13": "what now?",
+  "press.i13.why": "it may belong to the sound or to the guard program",
+  "press.i14": "does removing it help?",
+  "press.i14.why": "running needs working memory, being there needs room on the drive: two things",
+  "press.i15": "when is the page enough?",
+  "press.i15.why": "nothing installed means nothing to update or remove",
+  "press.i16": "how do you remove it?",
+  "press.i16.why": "here deleting the folder is right, for nothing was installed: the rule has an exception",
+  "press.i17": "what speaks for the second?",
+  "press.i17.why": "a program that nobody looks after keeps its holes",
+  "press.i18": "what do the stars tell you?",
+  "press.i18.why": "few, equal and all at once: they can be bought",
+  "press.i19": "you want to draw with it. what is the point?",
+  "press.i19.why": "to press Agree is to say yes; under 18, a parent decides with you",
+  "press.i20": "which question fits?",
+  "press.i20.why": "it can be a gift, a club, a school; or it collects data: look for the answer on the maker’s page",
+  "press.i21": "what has probably happened?",
+  "press.i21.why": "tell the owner; remove the helper in the list of installed programs, then set the start page back",
+  "press.i22": "which one helps you more?",
+  "press.i22.why": "at the source you get the newest one, unchanged; check the address letter by letter",
+  "press.i23": "what do you do first?",
+  "press.i23.why": "closing without saving can cost you a text",
+  "press.i24": "what is it?",
+  "press.i24.why": "a real check never leaves the browser; close the page and tell a grown-up",
+  "source.x1": "You began at the maker’s address and ended in the device’s own store.",
+  "source.x2": "The store belongs to the device, and the makers’ name fits.",
+  "source.x3": "It may be the same file, but the magazine stands in between.",
+  "source.x4": "Nobody can say who put it there, or when.",
+  "source.x5": "You wanted to play, and the offer came by itself.",
+  "source.x6": "You did not order it, so nobody plugs it in."
+ }
+}

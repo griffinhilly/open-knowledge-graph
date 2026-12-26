@@ -1,0 +1,980 @@
+{
+ "topic": "sacred-space-cosmography",
+ "learner": "self",
+ "jobs": {
+  "center-border-direction-path": "the concept, on real places",
+  "what-the-example-does": "counterexample: does a case support, break or miss a claim",
+  "draw-a-world": "produce: draw a world from words",
+  "read-a-plan": "new use: read a real plan, and find what a sign says too much"
+ },
+ "understand": {
+  "sacred": "a sacred place is one that people set apart, because for them it is linked to a god, a spirit, an ancestor or a holy event",
+  "ways": "people show it in four ways: a center, a border, a direction, a path to walk",
+  "axis": "axis mundi, the axis of the world, is a scholar’s name for a mountain, tree or pillar that joins the worlds in a story",
+  "not-all": "many traditions have a center, not all have a tree or three levels; one place that does not fit breaks an all",
+  "now": "many of these places are in use today; people pray and walk there",
+  "words": "myth, symbol and axis are words of people who study; the people whose place it is have words of their own"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "tells how a sacred place is marked: center, border, direction or path"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "says whether an example supports a claim, breaks it or misses it"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a map of a world from a description and marks center, border, direction and path"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "reads a place they know as a visitor would, and corrects a sign that says too much"
+  }
+ },
+ "errors": {
+  "sees-a-center": {
+   "looks": "calls it a center",
+   "suggests": "the place may be important without being the middle",
+   "next": "ask: does the line speak of a middle, a meeting point or a link?"
+  },
+  "sees-a-border": {
+   "looks": "calls it a border",
+   "suggests": "a gate or water may be there, but look at what the line is about",
+   "next": "ask: is something kept apart here?"
+  },
+  "sees-a-direction": {
+   "looks": "calls it a direction",
+   "suggests": "a word like east may not be the point",
+   "next": "ask: is it about which way something faces?"
+  },
+  "sees-a-path": {
+   "looks": "calls it a path",
+   "suggests": "people move in many of these places",
+   "next": "ask: is the walking itself the point?"
+  },
+  "takes-one-case-as-proof": {
+   "looks": "says the example fits the claim",
+   "suggests": "it may be about the same place without fitting",
+   "next": "say the claim in your own words, then lay the example on it"
+  },
+  "sees-a-clash-that-is-not-there": {
+   "looks": "says the example breaks the claim",
+   "suggests": "different is not the same as against",
+   "next": "ask: can both be true together?"
+  },
+  "overlooks-the-link": {
+   "looks": "says the example has nothing to do with it",
+   "suggests": "may miss that it is about the same kind of place",
+   "next": "underline the thing that both sentences talk about"
+  }
+ },
+ "tasks": [
+  {
+   "id": "center-border-direction-path",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mark",
+    "groups": {
+     "c": "by a center or a link",
+     "b": "by a border",
+     "d": "by a direction",
+     "p": "by a path to walk"
+    },
+    "items": [
+     {
+      "t": "Greeks told that two eagles, sent from the two ends of the earth, met over Delphi.",
+      "g": "c",
+      "e": {
+       "b": "sees-a-border",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "In Hindu, Buddhist and Jain teaching, Mount Meru stands in the middle of the world.",
+      "g": "c",
+      "e": {
+       "b": "sees-a-border",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "In the Eddas, the ash Yggdrasil has three roots that reach into three different worlds.",
+      "g": "c",
+      "e": {
+       "b": "sees-a-border",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The highest tower of Angkor Wat rises among four others, like the peaks of Mount Meru.",
+      "g": "c",
+      "e": {
+       "b": "sees-a-border",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "On the round altar in Beijing, rings of nine, eighteen and more stones lie round one plate.",
+      "g": "c",
+      "e": {
+       "b": "sees-a-border",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Some old Chinese texts put Mount Kunlun in the middle of the world.",
+      "g": "c",
+      "e": {
+       "b": "sees-a-border",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "In a world picture from ancient Mexico, one tree joins underworld, earth and sky.",
+      "g": "c",
+      "e": {
+       "b": "sees-a-border",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A carved stone at Delphi was called the navel of the earth.",
+      "g": "c",
+      "e": {
+       "b": "sees-a-border",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "In Yoruba teaching, Ọrunmila climbs an oil palm that links heaven and earth.",
+      "g": "c",
+      "e": {
+       "b": "sees-a-border",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A red gate in Japan shows where the ground of a Shinto shrine begins.",
+      "g": "b",
+      "e": {
+       "c": "sees-a-center",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Wide water lies round Angkor Wat, like the ocean round the world.",
+      "g": "b",
+      "e": {
+       "c": "sees-a-center",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "When the emperor went to the Temple of Heaven, ordinary people were not allowed to watch.",
+      "g": "b",
+      "e": {
+       "c": "sees-a-center",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "At many mosques and temples you take off your shoes before you step inside.",
+      "g": "b",
+      "e": {
+       "c": "sees-a-center",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A low wall runs round a churchyard, and people lower their voices behind it.",
+      "g": "b",
+      "e": {
+       "c": "sees-a-center",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Only the priest goes into the innermost room of the temple.",
+      "g": "b",
+      "e": {
+       "c": "sees-a-center",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A rope of straw is tied round an old tree to show that it is not an everyday tree.",
+      "g": "b",
+      "e": {
+       "c": "sees-a-center",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "At this spring you wash your hands before you go on to the shrine.",
+      "g": "b",
+      "e": {
+       "c": "sees-a-center",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A sign asks visitors not to climb the rock, because it is holy to the people of the land.",
+      "g": "b",
+      "e": {
+       "c": "sees-a-center",
+       "d": "sees-a-direction",
+       "p": "sees-a-path"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The door of a Navajo hogan opens to the east, to meet the rising sun.",
+      "g": "d",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "p": "sees-a-path"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Muslims in all parts of the world turn toward the Kaaba in Mecca when they pray.",
+      "g": "d",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "p": "sees-a-path"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Most Khmer temples look east; Angkor Wat looks west.",
+      "g": "d",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "p": "sees-a-path"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A niche in the wall of a mosque shows which way to face.",
+      "g": "d",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "p": "sees-a-path"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Many old churches were built with the altar at the east end.",
+      "g": "d",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "p": "sees-a-path"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The graves of this village all face the sunrise.",
+      "g": "d",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "p": "sees-a-path"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The first Muslims faced Jerusalem in prayer; later they turned to Mecca.",
+      "g": "d",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "p": "sees-a-path"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A window is placed so that the sun of the shortest day shines on the altar.",
+      "g": "d",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "p": "sees-a-path"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "In this house of prayer the seats are set so that everybody looks toward Jerusalem.",
+      "g": "d",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "p": "sees-a-path"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Pilgrims climb Borobudur gallery by gallery, always with the shrine on their right.",
+      "g": "p",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "d": "sees-a-direction"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "In Mecca pilgrims go round the Kaaba seven times.",
+      "g": "p",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "d": "sees-a-direction"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "On the festival of Vesak, Buddhists in Java walk from Mendut to Pawon to Borobudur.",
+      "g": "p",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "d": "sees-a-direction"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Twice a year the emperor of China went in procession from his palace to the Temple of Heaven.",
+      "g": "p",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "d": "sees-a-direction"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The pictures on the walls are placed in the order in which walkers pass them.",
+      "g": "p",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "d": "sees-a-direction"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "On this holy day families carry lights slowly round the temple three times.",
+      "g": "p",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "d": "sees-a-direction"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "For weeks people go on foot to the shrine; the road counts as much as the arrival.",
+      "g": "p",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "d": "sees-a-direction"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "The maze on the church floor was walked slowly, step by step, in prayer.",
+      "g": "p",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "d": "sees-a-direction"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Stations along the hill tell a story, and people stop and pray at each one.",
+      "g": "p",
+      "e": {
+       "c": "sees-a-center",
+       "b": "sees-a-border",
+       "d": "sees-a-direction"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-example-does",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "test",
+    "groups": {
+     "s": "it fits the claim",
+     "x": "it breaks the claim",
+     "o": "it does not touch the claim"
+    },
+    "items": [
+     {
+      "t": "“Some buildings are models of the world.”\nThe five towers of Angkor Wat stand for the peaks of Mount Meru.",
+      "g": "s",
+      "e": {
+       "x": "sees-a-clash-that-is-not-there",
+       "o": "overlooks-the-link"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“In every place that is the center of a world, something marks the spot.”\nAt Delphi there was a carved stone, the navel of the earth.",
+      "g": "s",
+      "e": {
+       "x": "sees-a-clash-that-is-not-there",
+       "o": "overlooks-the-link"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“All holy places are loved by somebody today.”\nBuddhists meet at Borobudur every year for Vesak.",
+      "g": "s",
+      "e": {
+       "x": "sees-a-clash-that-is-not-there",
+       "o": "overlooks-the-link"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“One mountain can be holy to several religions.”\nHindus and Buddhists both walk to Mount Kailash.",
+      "g": "s",
+      "e": {
+       "x": "sees-a-clash-that-is-not-there",
+       "o": "overlooks-the-link"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“Sacred buildings always tell something by their shape.”\nAt the Temple of Heaven round means heaven and square means earth.",
+      "g": "s",
+      "e": {
+       "x": "sees-a-clash-that-is-not-there",
+       "o": "overlooks-the-link"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“Temples change hands between religions.”\nAngkor Wat was built for Vishnu and is now Buddhist.",
+      "g": "s",
+      "e": {
+       "x": "sees-a-clash-that-is-not-there",
+       "o": "overlooks-the-link"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“The way you face matters more than the walls around you.”\nMuslims pray in any clean place, turned toward Mecca.",
+      "g": "s",
+      "e": {
+       "x": "sees-a-clash-that-is-not-there",
+       "o": "overlooks-the-link"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“People also set apart the place where they live.”\nA Navajo hogan is blessed when it is built.",
+      "g": "s",
+      "e": {
+       "x": "sees-a-clash-that-is-not-there",
+       "o": "overlooks-the-link"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“Behind every center there is a story.”\nTwo eagles met over Delphi, the Greeks told.",
+      "g": "s",
+      "e": {
+       "x": "sees-a-clash-that-is-not-there",
+       "o": "overlooks-the-link"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“Worship is sometimes a walk.”\nPilgrims go round the Kaaba seven times.",
+      "g": "s",
+      "e": {
+       "x": "sees-a-clash-that-is-not-there",
+       "o": "overlooks-the-link"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“Water marks the border of a holy place.”\nThe moat of Angkor Wat stands for the ocean round the world.",
+      "g": "s",
+      "e": {
+       "x": "sees-a-clash-that-is-not-there",
+       "o": "overlooks-the-link"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“All Khmer temples face east.”\nAngkor Wat faces west.",
+      "g": "x",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "o": "overlooks-the-link"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“Only mountains join the worlds.”\nIn the Eddas an ash tree has roots in three worlds.",
+      "g": "x",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "o": "overlooks-the-link"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“Every sacred place is a building.”\nMount Kailash is a mountain that people walk round.",
+      "g": "x",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "o": "overlooks-the-link"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“Angkor Wat has had one religion from the start.”\nIt was built for Vishnu, and Buddhists pray there now.",
+      "g": "x",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "o": "overlooks-the-link"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“No very old holy place is still in use.”\nPilgrims come to the Kaaba every day.",
+      "g": "x",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "o": "overlooks-the-link"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“Navajo builders did not think of the sun.”\nThe door of a hogan opens to the sunrise.",
+      "g": "x",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "o": "overlooks-the-link"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“A Muslim in Indonesia prays toward the east.”\nMecca lies to the west of Indonesia.",
+      "g": "x",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "o": "overlooks-the-link"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“The Greeks had no sacred center.”\nThey called a stone at Delphi the navel of the earth.",
+      "g": "x",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "o": "overlooks-the-link"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“All holy places are closed to visitors.”\nBorobudur lets visitors in with a guide.",
+      "g": "x",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "o": "overlooks-the-link"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“Mount Meru belongs to one religion.”\nHindus, Buddhists and Jains all tell of it.",
+      "g": "x",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "o": "overlooks-the-link"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“At the Temple of Heaven, square means heaven.”\nIts round halls stand for heaven, the square bases for earth.",
+      "g": "x",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "o": "overlooks-the-link"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“All Greeks knew of the center at Delphi.”\nDelphi has a museum today.",
+      "g": "o",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "x": "sees-a-clash-that-is-not-there"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“A hogan is sacred.”\nIts earth walls keep it cool in summer.",
+      "g": "o",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "x": "sees-a-clash-that-is-not-there"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“Every pilgrim at Borobudur walks clockwise.”\nThe building is from about the 9th century.",
+      "g": "o",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "x": "sees-a-clash-that-is-not-there"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“The moat stands for the ocean.”\nMillions of tourists visit Angkor Wat.",
+      "g": "o",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "x": "sees-a-clash-that-is-not-there"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“Muslims everywhere turn to the Kaaba in prayer.”\nThe Kaaba is covered with a black cloth.",
+      "g": "o",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "x": "sees-a-clash-that-is-not-there"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“A torii marks a sacred border.”\nMany torii are painted red.",
+      "g": "o",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "x": "sees-a-clash-that-is-not-there"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“Mount Meru stands in the middle of the world in Buddhist teaching.”\nMount Everest is the highest mountain on earth.",
+      "g": "o",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "x": "sees-a-clash-that-is-not-there"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“The emperor prayed for good harvests.”\nThe hall in which he prayed is round.",
+      "g": "o",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "x": "sees-a-clash-that-is-not-there"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“Yggdrasil joins the worlds.”\nAsh trees grow in Norway.",
+      "g": "o",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "x": "sees-a-clash-that-is-not-there"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "“All old churches face east.”\nSome old churches have two towers.",
+      "g": "o",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "x": "sees-a-clash-that-is-not-there"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "“This shrine has always been holy.”\nIt stands on a hill.",
+      "g": "o",
+      "e": {
+       "s": "takes-one-case-as-proof",
+       "x": "sees-a-clash-that-is-not-there"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-a-world",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "The world of the Eddas",
+      "d": "a great ash tree; three roots; under one a holy well in heaven, under one a well of wisdom among the frost giants, under one the cold land of mist; an eagle at the top; a squirrel that runs up and down",
+      "n": "the text says nine worlds but gives no full list; leave a gap instead of guessing"
+     },
+     {
+      "w": "The world of Mount Meru, as Buddhist texts describe it",
+      "d": "a mountain in the middle; four faces of gold, crystal, blue stone and ruby; the sun and the moon circle round it; the land of human beings lies to the south",
+      "n": "it is a picture of how things hang together, not a road map"
+     },
+     {
+      "w": "The Temple of Heaven in Beijing",
+      "d": "a wall that is round in the north and square in the south; round halls on square bases; an altar with one stone in the middle and nine rings round it",
+      "n": "round stands for heaven and square for earth"
+     },
+     {
+      "w": "Angkor Wat",
+      "d": "one high tower with four round it; walls round the towers; wide water round the walls; the entrance in the west",
+      "n": "towers for the peaks of Mount Meru, walls for mountains, water for the ocean"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the world: {w} | what is told: {d}",
+   "ask": "draw it from the words alone; do not look up a picture first | mark in your drawing: C for a center or link, B for a border, D for a direction, P for a path; use only what is there | write one question that the words do not answer | compare with this note: {n} | say aloud, in two sentences, how somebody would move through this world",
+   "watch": [
+    {
+     "see": "one letter is missing in your drawing",
+     "means": "that means the description does not have it; that is fine",
+     "next": "next, leave it out and do not invent it"
+    },
+    {
+     "see": "you drew more than was told",
+     "means": "that means your head filled a gap",
+     "next": "next, mark the parts that are yours"
+    },
+    {
+     "see": "your drawing looks different from others",
+     "means": "that means words leave room",
+     "next": "next, check only the parts that the words fix"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "read-a-plan",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "a cemetery, a church, a temple, a mosque or another holy place near you, or one from a photo",
+      "s": "In this holy place everything means something.",
+      "f": "some things have a meaning, some are there because the roof must hold; ask or read before you say it"
+     },
+     {
+      "k": "a memorial or a monument near you, or one from a photo",
+      "s": "This place is not sacred, because no god is worshiped here.",
+      "f": "many people set apart places for the dead or for a great event; it depends on what you mean by sacred, so say it"
+     },
+     {
+      "k": "a sports field, a stage or a law court, seen in a photo or a film",
+      "s": "All people of the past thought the world has three floors.",
+      "f": "many did, not all; some put the four directions first; all is too much"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "choose a place: {k}",
+   "ask": "draw a simple plan from memory or from a picture | mark a center, a border, a direction and a path, if you find them | write how people behave differently on the two sides of the border | now read a sign that somebody wrote: {s} | correct it in one sentence, then compare: {f} | write a sign of your own with 40 words that says only what you know",
+   "watch": [
+    {
+     "see": "you find all four marks in a place that is not holy",
+     "means": "that means the marks show that a place is set apart, not why",
+     "next": "next, write why it is set apart"
+    },
+    {
+     "see": "you are not sure what something means",
+     "means": "that means you need somebody who knows the place",
+     "next": "next, write it as a question"
+    },
+    {
+     "see": "your sign says “they believe”",
+     "means": "that means you may be speaking for others",
+     "next": "next, say who tells it: a visitor, the guide or a text"
+    }
+   ],
+   "safety": "choose a photo, or a place where you go anyway. You do not have to say what you believe. If you visit a holy place, follow its rules and do not take photos of people who pray."
+  }
+ ],
+ "left_out": {
+  "which place is truly holy": "a matter of faith; never asked",
+  "Uluru as an axis of the world": "an outsider’s label; the Aṉangu have their own words, see aboriginal-dreamtime-sacred-geography",
+  "ley lines and energy places": "no good source"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Axis_mundi",
+  "https://en.wikipedia.org/wiki/Mount_Meru",
+  "https://en.wikipedia.org/wiki/Angkor_Wat",
+  "https://en.wikipedia.org/wiki/Borobudur",
+  "https://en.wikipedia.org/wiki/Hogan",
+  "https://en.wikipedia.org/wiki/Omphalos_of_Delphi",
+  "https://en.wikipedia.org/wiki/Temple_of_Heaven",
+  "https://en.wikipedia.org/wiki/Kaaba",
+  "https://en.wikipedia.org/wiki/Torii",
+  "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm",
+  "https://nhmu.utah.edu/sites/default/files/attachments/The%20Navajo%20Hooghan.pdf",
+  "https://whc.unesco.org/en/list/592",
+  "https://en.wikipedia.org/wiki/Kunlun_(mythology)"
+ ],
+ "lines": {
+  "mark": "how is the sacred place marked in this line?",
+  "mark.c": "the line names a middle, or something that joins the worlds",
+  "mark.b": "the line names what keeps the place apart, or who may cross",
+  "mark.d": "the line says which way something faces",
+  "mark.p": "the walking itself is part of what people do",
+  "mark.w1": "Delphi is where they met: the middle of the earth in that story",
+  "mark.w2": "the mountain is the middle",
+  "mark.w3": "the tree joins the worlds",
+  "mark.w4": "the tallest tower stands in the middle for the holy mountain",
+  "mark.w5": "all rings lie round one center stone",
+  "mark.w6": "the text says “middle”",
+  "mark.w7": "the tree is the link",
+  "mark.w8": "a navel sits in the middle; the stone marked it",
+  "mark.w9": "the tree is the link",
+  "mark.w10": "the torii marks the step from everyday to sacred ground",
+  "mark.w11": "the moat keeps the temple apart",
+  "mark.w12": "the line tells who is kept out",
+  "mark.w13": "the line is about what happens at the threshold",
+  "mark.w14": "the wall sets the ground apart",
+  "mark.w15": "it tells who may cross",
+  "mark.w16": "the rope sets the tree apart",
+  "mark.w17": "washing marks the change from outside to inside",
+  "mark.w18": "the sign draws a line between visiting and trespassing",
+  "mark.w19": "it tells which way the door faces",
+  "mark.w20": "the prayer has a direction, called qibla",
+  "mark.w21": "the line compares which way they face",
+  "mark.w22": "the niche gives the direction of prayer",
+  "mark.w23": "it tells how the building is turned",
+  "mark.w24": "it tells which way they face",
+  "mark.w25": "what changed is the direction",
+  "mark.w26": "the building is turned toward one sunrise",
+  "mark.w27": "it tells which way people look",
+  "mark.w28": "going round and up is the worship",
+  "mark.w29": "the walk round it, tawaf, is part of the pilgrimage",
+  "mark.w30": "the line follows the walk",
+  "mark.w31": "the journey was part of the ceremony",
+  "mark.w32": "the building is made for walking past",
+  "mark.w33": "the walk itself is the custom",
+  "mark.w34": "the way is what matters here",
+  "mark.w35": "you pray by walking it",
+  "mark.w36": "the path carries the story",
+  "test": "first comes a claim in quotation marks, then an example: what does the example do to the claim?",
+  "test.s": "the example is a case of what the claim says; one case does not prove an all",
+  "test.x": "the example cannot be true together with the claim",
+  "test.o": "both can be true, and one tells you nothing about the other",
+  "test.w1": "a building that shows a world mountain is such a model",
+  "test.w2": "the stone is the mark; other centers would still have to be checked",
+  "test.w3": "this place is in use; one case does not prove it for all",
+  "test.w4": "two religions, one mountain",
+  "test.w5": "here the shape does speak; the word “always” still needs more cases",
+  "test.w6": "the temple moved from one religion to another",
+  "test.w7": "the direction counts here, not the building",
+  "test.w8": "the hogan is a home and is blessed",
+  "test.w9": "this center has its story; others would have to be checked",
+  "test.w10": "here walking is worship",
+  "test.w11": "the water sets the temple apart",
+  "test.w12": "one temple that faces west is enough",
+  "test.w13": "a tree is not a mountain",
+  "test.w14": "a mountain is not a building",
+  "test.w15": "the religion did change",
+  "test.w16": "an old place, full of life",
+  "test.w17": "the door shows that they did think of it",
+  "test.w18": "prayer goes toward Mecca, so to the west there",
+  "test.w19": "the navel is a center",
+  "test.w20": "here visitors may enter",
+  "test.w21": "three religions share it",
+  "test.w22": "the shapes mean the reverse",
+  "test.w23": "a museum of today does not tell what they all knew",
+  "test.w24": "cool walls neither help nor harm the claim",
+  "test.w25": "the date says nothing about the walk",
+  "test.w26": "the number of visitors is another matter",
+  "test.w27": "the cloth does not say which way people face",
+  "test.w28": "the color does not decide what the gate marks",
+  "test.w29": "Meru is not about height records",
+  "test.w30": "the shape does not tell what he prayed for",
+  "test.w31": "real ash trees do not settle what the poem says",
+  "test.w32": "towers and direction are two things",
+  "test.w33": "a hill says nothing about how long it has been holy"
+ }
+}

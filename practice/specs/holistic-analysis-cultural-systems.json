@@ -1,0 +1,902 @@
+{
+ "topic": "holistic-analysis-cultural-systems",
+ "learner": "self",
+ "understand": {
+  "jobs": "one practice can do several jobs at once: feed people, tie families, honor the dead, show rank, give joy",
+  "whole": "holism = to understand a practice, look at everything it is tied to before you explain it",
+  "single": "a single-cause explanation (it is just for money) may be partly true and still too small",
+  "mauss": "Marcel Mauss studied gifts: a gift is economy, friendship, honor and duty at the same time; he called this a total social fact",
+  "limits": "holism does not say that all fits together, that a group is closed off, or that a practice is good",
+  "judge": "understanding comes before judging; it does not replace judging"
+ },
+ "can": {
+  "kind": {
+   "claim": "explain",
+   "does": "tells a single-cause explanation, a holistic one and a judgment apart"
+  },
+  "limit": {
+   "claim": "explain",
+   "does": "finds claims that holism does not support"
+  },
+  "jobs": {
+   "claim": "transfer",
+   "does": "finds the jobs of one practice"
+  },
+  "advice": {
+   "claim": "produce",
+   "does": "writes advice that takes the ties into account"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "count the reasons; then look for a word that praises or blames"
+  },
+  "one-cause-sounds-complete": {
+   "looks": "takes a single cause for the whole",
+   "suggests": "a short answer feels finished",
+   "next": "cross out just, only, nothing but: is it still true?"
+  },
+  "judging-taken-for-explaining": {
+   "looks": "takes a judgment for an explanation",
+   "suggests": "it tells what somebody feels about it",
+   "next": "does it say what the practice does?"
+  },
+  "list-taken-for-judging": {
+   "looks": "takes a list of jobs for praise",
+   "suggests": "many uses sound like a defense",
+   "next": "is there a word such as good, wise, wrong?"
+  },
+  "holism-means-harmony": {
+   "looks": "thinks the whole has no quarrels",
+   "suggests": "whole sounds like peaceful",
+   "next": "who in the group would like it to end?"
+  },
+  "holism-means-approval": {
+   "looks": "thinks understanding means approving",
+   "suggests": "listening feels like agreeing",
+   "next": "can you describe a war without liking it?"
+  },
+  "holism-means-closed": {
+   "looks": "treats a group as cut off from others",
+   "suggests": "maps show it as an island",
+   "next": "what came in from outside, what went out?"
+  },
+  "one-tie-only": {
+   "looks": "sees one job and stops",
+   "suggests": "the first job was easy to see",
+   "next": "who would miss it, and for what?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-explanation",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "s": "one cause is made the whole reason",
+     "w": "several ties are shown",
+     "j": "a judgment, no explanation"
+    },
+    "items": [
+     {
+      "t": "They hold the feast to use up the extra food.",
+      "g": "s",
+      "e": {
+       "w": "one-cause-sounds-complete",
+       "j": "wrong-group"
+      },
+      "w": "s1"
+     },
+     {
+      "t": "People give gifts because they want something back.",
+      "g": "s",
+      "e": {
+       "w": "one-cause-sounds-complete",
+       "j": "wrong-group"
+      },
+      "w": "s2"
+     },
+     {
+      "t": "Tattoos there are nothing but decoration.",
+      "g": "s",
+      "e": {
+       "w": "one-cause-sounds-complete",
+       "j": "wrong-group"
+      },
+      "w": "s3"
+     },
+     {
+      "t": "They hold long funerals to show how rich the family is.",
+      "g": "s",
+      "e": {
+       "w": "one-cause-sounds-complete",
+       "j": "wrong-group"
+      },
+      "w": "s4"
+     },
+     {
+      "t": "Farmers sing at work because it keeps the time.",
+      "g": "s",
+      "e": {
+       "w": "one-cause-sounds-complete",
+       "j": "wrong-group"
+      },
+      "w": "s5"
+     },
+     {
+      "t": "The market exists for buying and selling.",
+      "g": "s",
+      "e": {
+       "w": "one-cause-sounds-complete",
+       "j": "wrong-group"
+      },
+      "w": "s6"
+     },
+     {
+      "t": "They build in wood because wood is cheap.",
+      "g": "s",
+      "e": {
+       "w": "one-cause-sounds-complete",
+       "j": "wrong-group"
+      },
+      "w": "s7"
+     },
+     {
+      "t": "A dowry is simply a payment.",
+      "g": "s",
+      "e": {
+       "w": "one-cause-sounds-complete",
+       "j": "wrong-group"
+      },
+      "w": "s8"
+     },
+     {
+      "t": "The dance is exercise, and that explains it.",
+      "g": "s",
+      "e": {
+       "w": "one-cause-sounds-complete",
+       "j": "wrong-group"
+      },
+      "w": "s9"
+     },
+     {
+      "t": "Masks were made to scare enemies.",
+      "g": "s",
+      "e": {
+       "w": "one-cause-sounds-complete",
+       "j": "wrong-group"
+      },
+      "w": "s10"
+     },
+     {
+      "t": "Every rule about food comes from fear of illness.",
+      "g": "s",
+      "e": {
+       "w": "one-cause-sounds-complete",
+       "j": "wrong-group"
+      },
+      "w": "s11"
+     },
+     {
+      "t": "The feast shares food, thanks the ancestors and brings distant cousins together.",
+      "g": "w",
+      "e": {
+       "s": "one-tie-only",
+       "j": "list-taken-for-judging"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A gift of shells makes a friend, repays a favor and raises the giver's name.",
+      "g": "w",
+      "e": {
+       "s": "one-tie-only",
+       "j": "list-taken-for-judging"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The funeral lets people mourn, and there land and debts are settled too.",
+      "g": "w",
+      "e": {
+       "s": "one-tie-only",
+       "j": "list-taken-for-judging"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Work songs keep the time, tell old stories and tease the boss.",
+      "g": "w",
+      "e": {
+       "s": "one-tie-only",
+       "j": "list-taken-for-judging"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "At the market people trade, look for a partner and hear the news.",
+      "g": "w",
+      "e": {
+       "s": "one-tie-only",
+       "j": "list-taken-for-judging"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Cattle are milk, savings and a wedding gift among many herders.",
+      "g": "w",
+      "e": {
+       "s": "one-tie-only",
+       "j": "list-taken-for-judging"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The house has a door for guests, a place for the shrine and a room to store grain.",
+      "g": "w",
+      "e": {
+       "s": "one-tie-only",
+       "j": "list-taken-for-judging"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The game trains hunters, settles which team hosts the feast and is great fun.",
+      "g": "w",
+      "e": {
+       "s": "one-tie-only",
+       "j": "list-taken-for-judging"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The well gives water and is where the young meet and the old give advice.",
+      "g": "w",
+      "e": {
+       "s": "one-tie-only",
+       "j": "list-taken-for-judging"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The tattoo shows a woman's family and what she has achieved, and it was sung over as it was made.",
+      "g": "w",
+      "e": {
+       "s": "one-tie-only",
+       "j": "list-taken-for-judging"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A shared meal ends the fast, feeds the poor and shows who belongs.",
+      "g": "w",
+      "e": {
+       "s": "one-tie-only",
+       "j": "list-taken-for-judging"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "That custom is a waste of time.",
+      "g": "j",
+      "e": {
+       "s": "judging-taken-for-explaining",
+       "w": "judging-taken-for-explaining"
+      },
+      "w": "j1"
+     },
+     {
+      "t": "Their weddings are far more beautiful than ours.",
+      "g": "j",
+      "e": {
+       "s": "judging-taken-for-explaining",
+       "w": "judging-taken-for-explaining"
+      },
+      "w": "j2"
+     },
+     {
+      "t": "Nobody should have to pay to get married.",
+      "g": "j",
+      "e": {
+       "s": "judging-taken-for-explaining",
+       "w": "judging-taken-for-explaining"
+      },
+      "w": "j3"
+     },
+     {
+      "t": "It is wonderful that they still do this.",
+      "g": "j",
+      "e": {
+       "s": "judging-taken-for-explaining",
+       "w": "judging-taken-for-explaining"
+      },
+      "w": "j4"
+     },
+     {
+      "t": "The feast is silly in modern times.",
+      "g": "j",
+      "e": {
+       "s": "judging-taken-for-explaining",
+       "w": "judging-taken-for-explaining"
+      },
+      "w": "j5"
+     },
+     {
+      "t": "A wise people would have stopped it long ago.",
+      "g": "j",
+      "e": {
+       "s": "judging-taken-for-explaining",
+       "w": "judging-taken-for-explaining"
+      },
+      "w": "j6"
+     },
+     {
+      "t": "Such dances are too wild.",
+      "g": "j",
+      "e": {
+       "s": "judging-taken-for-explaining",
+       "w": "judging-taken-for-explaining"
+      },
+      "w": "j7"
+     },
+     {
+      "t": "It is the finest custom in the whole region.",
+      "g": "j",
+      "e": {
+       "s": "judging-taken-for-explaining",
+       "w": "judging-taken-for-explaining"
+      },
+      "w": "j8"
+     },
+     {
+      "t": "These gifts are embarrassing.",
+      "g": "j",
+      "e": {
+       "s": "judging-taken-for-explaining",
+       "w": "judging-taken-for-explaining"
+      },
+      "w": "j9"
+     },
+     {
+      "t": "They deserve respect for their long funerals.",
+      "g": "j",
+      "e": {
+       "s": "judging-taken-for-explaining",
+       "w": "judging-taken-for-explaining"
+      },
+      "w": "j10"
+     },
+     {
+      "t": "The rule is unfair to younger sons.",
+      "g": "j",
+      "e": {
+       "s": "judging-taken-for-explaining",
+       "w": "judging-taken-for-explaining"
+      },
+      "w": "j11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-holism-does-not-say",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "limit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In some herding societies the groom's family gives cattle to the bride's family. A visitor says: “So they buy wives.”",
+      "a": "the ties and duties that begin with it",
+      "no": {
+       "that cattle are worth a great deal of money": "goes-beyond-the-text",
+       "that a wedding takes place": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The same custom. Some women and men there want it ended, because poor men cannot marry.",
+      "a": "Their criticism is part of the picture.",
+      "no": {
+       "They have not understood their culture.": "holism-means-harmony",
+       "Nobody may criticize a custom.": "holism-means-approval"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Zeynep says: “To understand a custom means to accept it.”",
+      "a": "A historian explains a war and hates it.",
+      "no": {
+       "A cook follows an old recipe and likes it well.": "goes-beyond-the-text",
+       "A guest enjoys a feast and thanks for it.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A text: “Everything in this village fits together perfectly.”",
+      "a": "Two families dispute the same field.",
+      "no": {
+       "Two families share one field.": "holism-means-harmony",
+       "The village has forty houses.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A text: “This people lives untouched by the world.”",
+      "a": "Glass beads from far away in old graves",
+      "no": {
+       "Pots made from the red clay of the valley": "goes-beyond-the-text",
+       "A language with many old words": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A gift arrives. You feel you should give something back some day.",
+      "a": "A gift also makes a duty.",
+      "no": {
+       "A gift is a kind of theft.": "goes-beyond-the-text",
+       "A gift soon ends every tie.": "one-tie-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A company sends every customer a calendar at New Year.",
+      "a": "business, thanks and a wish to be remembered",
+      "no": {
+       "business, and nothing else at all": "one-cause-sounds-complete",
+       "friendship, and nothing else at all": "one-cause-sounds-complete"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Mauss called gift giving a total social fact.",
+      "a": "It touches many parts of life at once.",
+      "no": {
+       "Everybody does it equally often.": "goes-beyond-the-text",
+       "It is a fact that nobody is able to doubt.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Explanation A: “Pilgrims walk for their health.” Explanation B: “They walk for faith, company, a promise and the road itself.”",
+      "a": "It leaves room for several reasons.",
+      "no": {
+       "It proves that faith is the main one.": "goes-beyond-the-text",
+       "It shows that A must be entirely false.": "one-tie-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A planner ends a costly yearly feast. The next year nobody repairs the common road.",
+      "a": "At the feast people shared out the work.",
+      "no": {
+       "Roads do not need any repair.": "goes-beyond-the-text",
+       "Feasts always cost too much.": "judging-taken-for-explaining"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A pupil writes ten uses of a mask and concludes: so masks are good.",
+      "a": "from many uses to good",
+      "no": {
+       "from a mask to its uses": "one-tie-only",
+       "from ten to a list": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A pupil says: “The harvest dance is religion, so I need not look at money.”",
+      "a": "who pays the musicians and sells the food",
+      "no": {
+       "that people dance at the harvest": "goes-beyond-the-text",
+       "that religion can be danced": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two villages have the same wedding gift. In one it seals peace, in the other it is a joke between friends.",
+      "a": "The same act can do different jobs.",
+      "no": {
+       "One of the villages does it the wrong way.": "judging-taken-for-explaining",
+       "The two gifts cannot really look alike.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A film shows a people only in old dress at old feasts.",
+      "a": "school, phones, jobs and quarrels today",
+      "no": {
+       "older dress and older feasts": "holism-means-closed",
+       "the names of the film makers": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Asked why they shake hands, people say: “We always have.”",
+      "a": "watch when it is done and when it is not",
+      "no": {
+       "write down that there is no reason for the custom": "one-tie-only",
+       "tell them the one true reason": "one-cause-sounds-complete"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A report: “The custom is economic,” says the economist. “It is religious,” says the priest.",
+      "a": "both may have hold of one part",
+      "no": {
+       "only one of the two of them can be right": "one-cause-sounds-complete",
+       "neither, for customs have no reasons": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A writer lists the good sides of a harsh rule and stops there.",
+      "a": "what it costs, and whom",
+      "no": {
+       "more good sides of the rule": "holism-means-approval",
+       "the date of the rule": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Holism is like looking at a forest: take one kind of tree away, and others feel it.",
+      "a": "People can discuss and change their rules.",
+      "no": {
+       "Forests have more than one tree.": "goes-beyond-the-text",
+       "Villages have no trees in them.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A researcher speaks only with the chief.",
+      "a": "the view of those with less power",
+      "no": {
+       "the view of the chief and his whole family": "goes-beyond-the-text",
+       "the name of the village": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A text: “To understand their boats, study only boats.”",
+      "a": "who may build, own and launch them",
+      "no": {
+       "how boats float on water": "one-tie-only",
+       "more boats of the same kind": "one-tie-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A pupil: “Everything is linked, so I can never say anything until I know all.”",
+      "a": "Follow the strongest ties first and say so.",
+      "no": {
+       "Give up, for it cannot be done.": "goes-beyond-the-text",
+       "Pick one cause and forget the rest.": "one-cause-sounds-complete"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A charity gives every family its own oven. The shared village oven goes cold.",
+      "a": "What did people do while the bread baked?",
+      "no": {
+       "What does an oven cost to build?": "one-tie-only",
+       "How hot must an oven be?": "one-tie-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Sentence: “Their religion explains their food.” Sentence: “Their food explains their religion.”",
+      "a": "Each may shape the other.",
+      "no": {
+       "The first must be the true one.": "one-cause-sounds-complete",
+       "Food and faith never meet.": "one-tie-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A museum shows a drum with the note: musical instrument.",
+      "a": "who may play it, and at which events",
+      "no": {
+       "that it makes a loud sound when it is struck": "one-tie-only",
+       "that other museums have drums": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A tourist guide says: “They greet so long because they have lots of time.”",
+      "a": "ask after family and show respect",
+      "no": {
+       "fill a day with nothing to do": "one-cause-sounds-complete",
+       "slow down the tourist's day on purpose": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A text: “Holism looks at how the parts are tied together, so every custom is good for all.”",
+      "a": "“good for all”",
+      "no": {
+       "“the parts”": "goes-beyond-the-text",
+       "“tied together”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A pupil says: “Our school play is there for learning lines.”",
+      "a": "It also joins classes, parents and a bit of rivalry.",
+      "no": {
+       "It teaches the lines very well indeed.": "one-tie-only",
+       "It is much better than a lesson.": "judging-taken-for-explaining"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A critic: “Holism makes every custom look necessary.”",
+      "a": "Ask what else could do the same jobs.",
+      "no": {
+       "Every custom is in fact quite necessary.": "holism-means-approval",
+       "Then stop looking at the ties.": "one-tie-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A team wants to help a village and asks: “Which custom should we remove?”",
+      "a": "What do people there want to change?",
+      "no": {
+       "Which custom is the oldest one?": "goes-beyond-the-text",
+       "Which custom looks the strangest to us?": "judging-taken-for-explaining"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A pupil finds three jobs of a feast. A friend finds a fourth.",
+      "a": "It makes it fuller.",
+      "no": {
+       "It makes it all false.": "one-cause-sounds-complete",
+       "It makes it useless.": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-jobs-of-one-thing",
+   "can": "jobs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a school sports day",
+      "one": "it is for exercise"
+     },
+     {
+      "thing": "a town market",
+      "one": "it is for shopping"
+     },
+     {
+      "thing": "a wedding party in a film or a book",
+      "one": "it is for the couple"
+     },
+     {
+      "thing": "a barbershop or hair salon",
+      "one": "it is for hair"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "take {thing}",
+   "ask": "draw it in the middle and find at least five jobs it does for people | use these helpers: living, friends and family, rank, belief or thanks, rules, joy | for each job: who would miss it if the thing were gone? | find somebody for whom it is a burden | write the one-cause sentence ({one}) and say what it leaves out",
+   "watch": [
+    {
+     "see": "you find two jobs and stop",
+     "means": "the first ones are easy to see",
+     "next": "ask who earns, who is honored, who is left out"
+    },
+    {
+     "see": "all jobs are good",
+     "means": "a thing can also hurt or cost",
+     "next": "ask who would be glad if it ended"
+    },
+    {
+     "see": "two jobs are the same in other words",
+     "means": "sort them by who gains",
+     "next": "join them and look for a new one"
+    },
+    {
+     "see": "you say it is only a custom",
+     "means": "that is where the question begins",
+     "next": "ask what happens when somebody does not take part"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "advice-to-a-planner",
+   "can": "advice",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "close the small post office and put up a machine",
+      "job": "somebody notices when an old customer does not come"
+     },
+     {
+      "plan": "end the yearly street feast to save money",
+      "job": "neighbors learn each other's names"
+     },
+     {
+      "plan": "replace the ferry by a bridge",
+      "job": "people talk while they cross"
+     },
+     {
+      "plan": "move all market stalls into one hall",
+      "job": "children play between the stalls and are watched by all"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a town office (made up) plans this: {plan}; you write the office a letter of ten lines",
+   "ask": "say first what the plan would do well | name two jobs of the old thing that the office may not see; one could be {job} | name somebody who would gain and somebody who would lose | propose one change to the plan, or a way to ask people first | end with your own view: go on, change it, or stop; this is where you may judge",
+   "watch": [
+    {
+     "see": "the letter only says no",
+     "means": "the plan may have good reasons",
+     "next": "give it its best reason, then your point"
+    },
+    {
+     "see": "it says the old thing is good because it is old",
+     "means": "age is no job",
+     "next": "name what it does"
+    },
+    {
+     "see": "your view comes first",
+     "means": "the office will stop reading",
+     "next": "show the ties, then judge"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "which-kind-of-explanation",
+  "counterexample": "what-holism-does-not-say",
+  "find the error": "what-holism-does-not-say",
+  "new use": "five-jobs-of-one-thing",
+  "makes something": "advice-to-a-planner"
+ },
+ "left_out": {
+  "how a change spreads": "Culture as a Holistic System",
+  "whether a marriage custom is right": "people in those societies argue about it; named, never scored"
+ },
+ "sources": [
+  "https://openstax.org/books/introduction-anthropology/pages/1-6-cross-cultural-comparison-and-cultural-relativism",
+  "https://en.wikipedia.org/wiki/Bride_price"
+ ],
+ "lines": {
+  "kind": "is this a single cause, a set of ties, or a judgment?",
+  "kind.s": "one cause is made the whole reason",
+  "kind.w": "several ties are shown",
+  "kind.j": "a judgment, no explanation",
+  "kind.s1": "food may play a part; guests, honor and thanks are left out",
+  "kind.s2": "one motive stands for all",
+  "kind.s3": "they may also show family, courage or a promise",
+  "kind.s4": "one job is picked; mourning and meeting are gone",
+  "kind.s5": "true perhaps, and also for joy, memory and news",
+  "kind.s6": "people also meet, court and settle disputes there",
+  "kind.s7": "cheap may be one reason next to skill, faith and beauty",
+  "kind.s8": "the word simply closes the case; it also ties two families",
+  "kind.s9": "it says itself that nothing more is needed",
+  "kind.s10": "one use is given for a thing with many",
+  "kind.s11": "every rule, one cause: that is too small",
+  "kind.w1": "food, faith and family in one act",
+  "kind.w2": "friendship, duty and honor at once",
+  "kind.w3": "grief, property and law meet",
+  "kind.w4": "rhythm, memory and a safe way to complain",
+  "kind.w5": "goods, marriage and talk",
+  "kind.w6": "food, money and family ties",
+  "kind.w7": "one building joins welcome, faith and work",
+  "kind.w8": "skill, order and joy",
+  "kind.w9": "a thing and a meeting place",
+  "kind.w10": "kin, rank and ritual",
+  "kind.w11": "faith, care and membership",
+  "kind.j1": "it tells what the speaker thinks, not what the custom does",
+  "kind.j2": "praise is a judgment too",
+  "kind.j3": "a view one can argue for; it does not explain the custom",
+  "kind.j4": "admiration, but no reason",
+  "kind.j5": "silly to whom? nothing is explained",
+  "kind.j6": "wise is the speaker's measure",
+  "kind.j7": "too is a sign of judging",
+  "kind.j8": "finest ranks",
+  "kind.j9": "a feeling of the visitor",
+  "kind.j10": "that may be so; what the funerals do is not said",
+  "kind.j11": "it may well be; that is a judgment, and it can be argued for",
+  "limit.i1": "what does buying leave out?",
+  "limit.i1.why": "in many places cattle go back if the marriage ends, and the two families owe each other help",
+  "limit.i2": "what does holism say?",
+  "limit.i2.why": "the whole includes those who disagree",
+  "limit.i3": "which case breaks this?",
+  "limit.i3.why": "you can know why something happens and still be against it",
+  "limit.i4": "what would make you doubt it?",
+  "limit.i4.why": "perfect fit is a claim that one quarrel can break",
+  "limit.i5": "which fact breaks it?",
+  "limit.i5.why": "beads traveled along trade routes; groups are rarely closed",
+  "limit.i6": "what did Marcel Mauss find in this?",
+  "limit.i6.why": "to give, to accept, to give back: three duties that tie people",
+  "limit.i7": "which ties can one gift hold?",
+  "limit.i7.why": "the same gift can do several jobs at once",
+  "limit.i8": "what did he mean?",
+  "limit.i8.why": "economy, honor, friendship and faith in one act",
+  "limit.i9": "what is better about B?",
+  "limit.i9.why": "A may be true for some; it is only too small",
+  "limit.i10": "what did the planner miss?",
+  "limit.i10.why": "a job of the feast that could not be seen in the bill",
+  "limit.i11": "which step fails?",
+  "limit.i11.why": "a harmful thing can have many uses too",
+  "limit.i12": "what may be missed?",
+  "limit.i12.why": "a label for one box hides the other jobs",
+  "limit.i13": "what follows?",
+  "limit.i13.why": "look at the ties in each place, not only at the act",
+  "limit.i14": "what is missing from the whole?",
+  "limit.i14.why": "a whole picture includes the present",
+  "limit.i15": "what should a researcher do next?",
+  "limit.i15.why": "people need not know all the jobs of their own custom",
+  "limit.i16": "who is right?",
+  "limit.i16.why": "it can be both; the two answers do not shut each other out",
+  "limit.i17": "what is the list missing?",
+  "limit.i17.why": "the whole has a shadow side too",
+  "limit.i18": "where does the picture fail?",
+  "limit.i18.why": "trees do not hold meetings; every comparison has a limit",
+  "limit.i19": "which part of the whole is likely missing?",
+  "limit.i19.why": "women, the young, the poor and newcomers may see the custom in another way",
+  "limit.i20": "what would you add?",
+  "limit.i20.why": "ownership, skill and ceremony are tied to the boat",
+  "limit.i21": "what is the way out?",
+  "limit.i21.why": "nobody sees the whole; you say what you looked at and what not",
+  "limit.i22": "which question comes too late?",
+  "limit.i22.why": "they talked, helped each other and kept an eye on the old",
+  "limit.i23": "what can a holistic view say?",
+  "limit.i23.why": "ties can run in both directions",
+  "limit.i24": "what could a fuller note add?",
+  "limit.i24.why": "it may call a council, honor a chief or open a rite",
+  "limit.i25": "what may the greeting do that he misses?",
+  "limit.i25.why": "a long greeting can also carry news and settle who is who",
+  "limit.i26": "Which words go too far?",
+  "limit.i26.why": "A custom may serve a few and harm others",
+  "limit.i27": "which answer looks at more of the whole?",
+  "limit.i27.why": "the same kind of look works close to home",
+  "limit.i28": "what is the best answer?",
+  "limit.i28.why": "if people can meet elsewhere, the custom may change without loss",
+  "limit.i29": "which question should come first?",
+  "limit.i29.why": "the people who live with a custom are the first to ask",
+  "limit.i30": "what does this do to the first answer?",
+  "limit.i30.why": "an explanation by ties can grow; a single cause cannot"
+ }
+}

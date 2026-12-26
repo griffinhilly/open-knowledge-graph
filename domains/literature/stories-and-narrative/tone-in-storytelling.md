@@ -19,61 +19,80 @@ status: draft
 # Tone: The Author's Attitude
 
 ## Core Idea
-Tone is the author's attitude toward the subject matter—serious, humorous, sarcastic, sympathetic, critical, etc. Tone is created through word choice, sentence structure, and what the author chooses to emphasize or understate. It colors how readers experience the story and can change from section to section.
+Tone is the attitude that the telling takes: warm, mocking, bitter, admiring or matter-of-fact. You hear it in the choice of words and the length of the sentences. You also hear it in what is made big or small. The same event can be told in many tones. Mood is something else: the feeling that you get while you read.
 
 ## How It's Best Learned
-Identify one passage where the tone is clearly serious and another where it's humorous or ironic. Compare the word choices and descriptions. How do different tones create different emotional effects?
+You can do this alone or with any partner.
+
+1. Read a passage aloud. How does your voice want to sound?
+2. Choose a word for the tone: mocking, tender, dry, bitter, solemn or playful, for example.
+3. Underline the words that led you to it.
+4. Change them for neutral ones. Is the tone gone?
+5. Check: is it the tone of the telling? It may be a character’s feeling, or your own.
+6. Read on. Where does the tone turn, and at which word?
+
+If you are stuck, say the bare facts in one dry sentence. Then compare. Everything that the text adds or leaves out is a trace of its tone.
 
 ## Common Misconceptions
-- Confusing tone with mood; tone is the author's attitude, mood is the emotional feeling created in the reader.
-- Thinking tone must stay consistent; sophisticated stories often shift tone deliberately.
-- Assuming tone is determined primarily by content; the same content can have different tone depending on how it's described.
+- The subject does not set the tone. A funeral can be told as a joke.
+- You mix up tone and mood. A dry telling can make you cry.
+- A character’s anger may not be the anger of the telling. Ask whose words show it.
+- You miss irony, because nobody announces it. Look for two things that do not fit.
+- “Tone has to stay the same.” It may turn, sometimes in one sentence.
 
 ## Questions
 
 ```yaml
-- question: 'A character makes a mistake that has serious consequences. Version A describes this with concern: ''She realized her error too late. The damage was irreversible.'' Version B describes it with dark humor: ''And that was the moment she realized—while face-first in the mud—that perhaps she should have thought things through.'' What''s different about the tone?'
+- question: "“She noticed the mistake too late.” “She noticed the mistake face down in the mud, where she had time to think it over.” What has changed?"
   type: multiple-choice
   options:
-  - The events are identical so tone is the same
-  - The tone differs significantly. Version A uses serious, formal language that conveys gravity. Version B uses irony and dark humor—the physical comedy of falling in mud lightens the moment. The same consequence is treated gravely in A and with ironic humor in B. Tone is the author's attitude toward the material
-  - Tone depends on events, not language
-  - These both have the same tone
+  - "What happened"
+  - "The tone"
+  - "The point of view"
+  - "The character"
   answer: 1
-  explanation: Tone is created through word choice and framing, not content. The same mistake can be described gravely or humorously. The author's choice of language and emphasis reveals their attitude toward the material.
+  explanation: "The mistake is the same. The words “had time to think it over” make a joke of it."
 
-- question: 'A story about serious loss—a character grieving a parent''s death—could have different tones: tragic and reverent (honoring the loss), darkly humorous (using gallows humor to cope), angry (raging at the unfairness), or hopeful (finding meaning in the loss). Can the same subject matter have all these different tones in different contexts?'
+- question: "“The funeral went off well, apart from the band, the dog and the hole.” What does this show about tone?"
   type: multiple-choice
   options:
-  - Loss always has the same tone
-  - Yes, the same subject matter can have very different tones depending on the author's attitude and approach. Grief can be treated gravely, or through dark humor (how people actually cope), or with anger, or with hope. The subject doesn't determine tone; the author's treatment does
-  - Only serious subjects get serious tone
-  - Tone and content are identical
+  - "Sad events always need a sad tone."
+  - "The subject does not decide it."
+  - "Funerals are always funny to tell."
+  - "The tone is that of the dog."
   answer: 1
-  explanation: This demonstrates that tone is authorial choice about how to treat subject matter, not something determined by the subject itself. Understanding this shows readers how authors guide emotional response through tone.
+  explanation: "A sad subject is told here as a joke. The telling chooses its tone."
 
-- question: 'True or False: Tone and mood are the same thing.'
+- question: "A story told in a dry tone can still make a reader cry."
+  type: true-false
+  answer: true
+  explanation: "The tone belongs to the telling and the mood to the reader. They need not agree."
+
+- question: "If a character shouts with anger, the tone of the telling is angry."
   type: true-false
   answer: false
-  explanation: Tone is the author's attitude toward the material. Mood is the emotional feeling created in readers. An author might take a humorous tone toward a sad event (creating dark humor), while the mood is still melancholy or bittersweet. Tone and mood are distinct.
+  explanation: "The narrator may tell it calmly, or laugh at it. The anger is the character’s."
 
-- question: 'True or False: An author must maintain consistent tone throughout a story.'
-  type: true-false
-  answer: false
-  explanation: Sophisticated authors often shift tone deliberately. A tragic story might include moments of humor to provide relief or to show how humans actually respond to tragedy. Shifting tone can create emotional complexity and depth. Consistent tone is a choice, not a requirement.
-
-- question: 'A story includes a scene where a character discovers a betrayal. The narrator describes this moment with clinical distance: ''She learned the truth. She felt nothing.'' Later, the same character recalls this moment with emotional weight: ''I learned who he really was, and it broke something inside me.'' How do the different tones affect how readers understand this moment?'
+- question: "“Certainly you may use my bicycle again. The hospital is quite near.” Name the tone and the words that show it."
   type: short-answer
-  answer: 'The first description, with its clinical distance and numbness, conveys shock and emotional avoidance. The tone suggests the character is using distance to protect themselves. The second description, with emotional language and weight, suggests time has passed and the full impact is now felt. The different tones show the same event experienced differently at different moments. By varying tone, the author shows emotional complexity: first the shock that creates numbness, then the delayed grief and trauma. The shift in tone mirrors emotional development.'
-  explanation: This tests understanding that tone creates emotional subtext. By shifting how material is described—clinically or emotionally, with distance or intimacy—authors show character psychology and development. Tone variation is sophisticated craft that creates layers of meaning.
+  answer: "It is sarcastic. “Certainly” sounds generous, and “The hospital is quite near” takes it back."
+  explanation: "The second sentence does not fit the first. That is how you notice irony."
 ```
 
 ## Explainer
 
-Tone is the author's attitude toward their material. It's how the author feels about what they're describing and how they want readers to feel about it. A serious, tragic tone suggests the author treats the material as significant and wants readers to feel the weight of events. A humorous or ironic tone suggests the author sees absurdity or irony in the material. A sympathetic tone suggests the author identifies with characters and wants readers to care about them. Tone shapes emotional experience.
+Here are three sentences about one dog. “The dog was fat.” “The dog was a well-fed gentleman.” “The dog had been overfed for years, and nobody cared.” The same dog gets three tones: blunt, amused and indignant, which means angry at something unfair.
 
-Tone is created through language choices. Word choice carries tone: "She was irritating" (judgmental) versus "She was energetic" (admiring) versus "She was hyperactive" (clinical). Sentence structure carries tone: short, clipped sentences create urgency and tension, while long, flowing sentences create reflection and calm. What the author emphasizes or downplays carries tone: focusing on characters' suffering creates tragic tone, while focusing on their absurd mistakes creates comic tone. Even punctuation carries tone: an exclamation mark suggests energy and excitement, while a period suggests finality.
+Tone is the attitude of the telling. It is made by the choice of words, called diction. It is also made by what gets big or small and by sentence length. What is set side by side counts too.
 
-Importantly, tone is distinct from mood. Tone is the author's attitude; mood is the reader's emotional response. An author might take a sarcastic tone (the author's attitude is ironic and distanced) while creating a bittersweet mood (the emotional feeling is sad but wry). An author might take a sympathetic tone while creating tragic mood. Understanding this distinction helps readers see that authors deliberately guide emotional response through tone—it's not accidental, it's craft.
+Try one example: “The committee met for six hours. It decided to meet again.”
 
-Tone is also flexible and can shift. A serious story might include moments of humor or lightness. A comic story might include moments of genuine pathos. These shifts create emotional complexity and sophistication. They mirror real life, where people experience multiple emotions simultaneously or in rapid succession. A story that maintains rigidly consistent tone can feel one-dimensional, while a story that varies tone creates the sense that the author is thoughtfully engaging with their material's complexity. Learning to recognize and appreciate tone shifts shows readers how authors create depth and nuance.
+First, take the facts: a long meeting and no result. Next, look for a word of blame. There is none. But six hours and “to meet again” stand side by side. You draw the conclusion yourself. So the tone is dry and mocking.
+
+Now test it. “After six long hours, our tired friends agreed to go on.” This sounds kind, although the facts are the same.
+
+Sometimes the words say one thing and mean another. This is called irony. Jane Austen calls it “a truth universally acknowledged” that a rich single man must want a wife. In fact, it is the neighbors with daughters who think so.
+
+Do not mix up tone and mood. A report that is as dry as a bill can be the saddest page in a book. The tone is dry. The mood is not.
+
+Names for tones overlap. Mocking, teasing and sarcastic are close. Sarcastic words hurt, while teasing need not. You do not have to find the one right word, but you have to point at the text.

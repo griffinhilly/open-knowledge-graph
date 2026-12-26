@@ -1,0 +1,225 @@
+{
+ "title": "Fungi",
+ "intro": "You are learning what fungi are and how they feed, spread and matter. They are neither plants nor animals.",
+ "errors": {
+  "thinks-fungi-are-plants": {
+   "means": "You may be counting fungi as plants, since they stand still and grow from the ground.",
+   "next": "Ask where its food comes from."
+  },
+  "thinks-fungi-are-bacteria": {
+   "means": "You may be counting yeast or mold as bacteria, since all are small and grow on food.",
+   "next": "Ask whether its cell has a nucleus."
+  },
+  "takes-the-mushroom-for-the-whole": {
+   "means": "You may be taking the mushroom for the whole fungus, since it is the part one sees.",
+   "next": "Ask what an apple is to an apple tree."
+  },
+  "takes-spores-for-seeds": {
+   "means": "You may be taking spores for seeds, since both spread.",
+   "next": "Remember that a seed holds a small plant and food, while a spore is one cell."
+  },
+  "thinks-all-fungi-harm": {
+   "means": "Mold and poison may come to mind first, so fungi seem only to harm.",
+   "next": "Ask what a wood would look like without them."
+  },
+  "trusts-a-rule-of-thumb": {
+   "means": "You may be trusting a rule for wild mushrooms that people pass on.",
+   "next": "There is no such rule, so look and leave it."
+  },
+  "slips-in-the-numbers": {
+   "means": "A number has slipped, perhaps between named and estimated kinds.",
+   "next": "Ask whether it was counted or estimated."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or a word may be new to you.",
+   "next": "Say in one sentence what makes something belong to each group."
+  }
+ },
+ "tasks": {
+  "fungus-plant-or-animal": {
+   "title": "Fungus, plant or animal?",
+   "about": "This checks that you can tell fungi from plants and animals by how they live."
+  },
+  "how-does-a-fungus-live": {
+   "title": "How does it live?",
+   "about": "This checks that you can explain how fungi feed, spread and matter, and find a wrong step."
+  },
+  "a-wood-without-fungi": {
+   "title": "A wood without fungi",
+   "materials": "paper and pencil",
+   "setup": "Imagine {p} from which all fungi vanish overnight.",
+   "say": "1. Write what is different after one day, one year and a hundred years.\n2. Beside each line, mark it sure, likely or a guess.\n3. Compare:\n{n}.\n4. Who could take over part of the work: bacteria, insects or people?\n5. Somebody says, “Good riddance, they only cause mold and illness.” Answer in three sentences, granting what is true.",
+   "watch": [
+    {
+     "see": "If you see no change after one day:",
+     "means": "You may be right about that.",
+     "next": "Look at the hundred years."
+    },
+    {
+     "see": "If all your lines are marked sure:",
+     "means": "Some of them are guesses all the same.",
+     "next": "Ask what you would have to measure."
+    },
+    {
+     "see": "If you name only harm:",
+     "means": "Mold and poison came to mind first.",
+     "next": "Ask who takes a dead tree apart."
+    },
+    {
+     "see": "If your answer grants something and then turns it:",
+     "means": "People will listen to such an answer.",
+     "next": "Read it to somebody, or aloud to yourself."
+    }
+   ],
+   "values": {
+    "a wood": "a wood",
+    "a kitchen": "a kitchen",
+    "a hospital": "a hospital",
+    "dead wood and leaves pile up; minerals stay locked in them; most trees lose their root fungi and get less water and minerals": "Dead wood and leaves pile up, and minerals stay locked in them. Most trees lose their root fungi and get less water and minerals",
+    "no bread that rises with yeast, no blue cheese, no mushrooms, no soy sauce; and no bread mold either": "There is no bread that rises with yeast, no blue cheese, no mushrooms and no soy sauce, and no bread mold either",
+    "no fungal illness; but penicillin came from a mold, and so did a medicine that helps after transplants": "There is no fungal illness, but penicillin came from a mold, and so did a medicine that helps after transplants"
+   }
+  },
+  "explain-the-iceberg": {
+   "title": "The hidden part",
+   "materials": "paper and pencil",
+   "setup": "The fungus: {f}.",
+   "say": "1. Draw a line for the surface, with what one sees above it and the hidden part below or inside.\n2. Write in: {z}.\n3. Mark where it feeds, where juices go out and where spores leave.\n4. Write four sentences for an eight-year-old, using “threads” and “spores.”\n5. Read them aloud, and answer a question a child might ask.\n6. Where is an iceberg a bad picture for a fungus?",
+   "watch": [
+    {
+     "see": "If you draw roots:",
+     "means": "The picture of a plant is at work.",
+     "next": "Write beside them that these are threads, and that they feed."
+    },
+    {
+     "see": "If the mushroom is the largest thing in your drawing:",
+     "means": "You have drawn what one sees.",
+     "next": "Make the threads ten times as wide."
+    },
+    {
+     "see": "If you say that ice does not eat its water:",
+     "means": "You have tested the picture.",
+     "next": "Find a better one."
+    },
+    {
+     "see": "If someone wants to go and pick some:",
+     "means": "This is a good time for the rule.",
+     "next": "Say that looking is fine, but touching and tasting are not."
+    }
+   ],
+   "safety": "Only draw. Do not grow mold, and do not open or sniff a moldy box. Pick or taste no wild mushroom. If somebody has eaten one, call Poison Help at once, 1-800-222-1222, also when nothing hurts. Do not make them throw up. Call 911 if they collapse, have a seizure, have trouble breathing or cannot be woken.",
+   "values": {
+    "a honey mushroom in a wood": "a honey mushroom in a wood",
+    "mold on a strawberry": "mold on a strawberry",
+    "a shelf fungus on a beech": "a shelf fungus on a beech",
+    "caps as wide as a hand; the threads of one can fill more than 2,000 acres of soil": "caps as wide as a hand, while the threads of one can fill more than 2,000 acres of soil",
+    "a gray fur a few millimeters high; the threads have gone deep into the soft fruit": "a gray fur a few millimeters high, with threads gone deep into the soft fruit",
+    "a hard shelf as wide as a plate; the threads run through yards of wood": "a hard shelf as wide as a plate, with threads that run through yards of wood"
+   }
+  }
+ },
+ "lines": {
+  "fungus": "What kind of living thing is this? Tap one. Then tap the check mark.",
+  "fungus.f": "It soaks up food through its cell walls and spreads by spores.",
+  "fungus.p": "It makes its own food with light, or is close kin to plants that do.",
+  "fungus.a": "It eats other living things and has no cell walls.",
+  "fungus.w1": "Yeast is a fungus of one single cell.",
+  "fungus.w2": "Mold is a fungus made of threads and spores.",
+  "fungus.w3": "A truffle is the spore body of a fungus that lives with roots underground.",
+  "fungus.w4": "This shelf is a fungus whose threads are in the wood.",
+  "fungus.w5": "This rust is a fungus that lives on the wheat.",
+  "fungus.w6": "The blue veins are a harmless mold, a fungus, put in on purpose.",
+  "fungus.w7": "A fungus that feeds on dead skin causes this itch.",
+  "fungus.w8": "A puffball is a fungus full of spores.",
+  "fungus.w9": "These white threads are the net of a fungus, called mycelium.",
+  "fungus.w10": "A green mold, a fungus, gave us penicillin.",
+  "fungus.w11": "These threads belong to fungi that live with tree roots.",
+  "fungus.w12": "In a lichen, the partner that holds water is a fungus.",
+  "fungus.w13": "Moss is a plant that is green and makes sugar with light.",
+  "fungus.w14": "A fern is a plant, since it is green and makes its own food.",
+  "fungus.w15": "A cactus is a plant with a green stem and spines for leaves.",
+  "fungus.w16": "Mistletoe is a green plant, though it takes water from a tree.",
+  "fungus.w17": "A horsetail is a plant that makes spores and makes sugar.",
+  "fungus.w18": "Duckweed is a plant with tiny green leaves that float.",
+  "fungus.w19": "A Venus flytrap is a plant, since it makes its sugar with light.",
+  "fungus.w20": "An onion is a food store of a green plant.",
+  "fungus.w21": "A pine is a plant that stays green all year.",
+  "fungus.w22": "A carrot is a plant root that stores sugar from the leaves.",
+  "fungus.w23": "This is ghost pipe, a flowering plant that has given up being green.",
+  "fungus.w24": "Coral is made of tiny animals that catch food.",
+  "fungus.w25": "A sponge is an animal that strains food out of the water.",
+  "fungus.w26": "A sea anemone is an animal that looks like a flower and eats fish.",
+  "fungus.w27": "An earthworm is an animal that swallows soil and leaves.",
+  "fungus.w28": "A barnacle is an animal related to crabs.",
+  "fungus.w29": "A flea is an animal that feeds on blood.",
+  "fungus.w30": "A mussel is an animal that filters its food from water.",
+  "fungus.w31": "A maggot is the young of an insect, so it is an animal.",
+  "fungus.w32": "A sea cucumber is an animal that crawls and eats mud.",
+  "fungus.w33": "A tapeworm is an animal that soaks up food in a gut.",
+  "fungus.w34": "A dust mite is an animal related to spiders.",
+  "fun.i1": "Where does its food come from? Tap one. Then tap the check mark.",
+  "fun.i1.why": "The threads break the straw down and soak it up.",
+  "fun.i2": "What does it do first? Tap one. Then tap the check mark.",
+  "fun.i2.why": "Its juices go out, and then small parts of food come in.",
+  "fun.i3": "What is the best reply? Tap one. Then tap the check mark.",
+  "fun.i3.why": "Standing still does not make a plant, since corals stand still too.",
+  "fun.i4": "What is left in the ground? Tap one. Then tap the check mark.",
+  "fun.i4.why": "It is like an apple tree after one apple is picked.",
+  "fun.i5": "What of it is so large? Tap one. Then tap the check mark.",
+  "fun.i5.why": "Small mushrooms show up here and there, and the net is thought to be at least 2,400 years old.",
+  "fun.i6": "Why not? Tap one. Then tap the check mark.",
+  "fun.i6.why": "Huge numbers of spores make up for tiny chances.",
+  "fun.i7": "What does a seed have that a spore lacks? Tap one. Then tap the check mark.",
+  "fun.i7.why": "A spore is a single cell with hardly any store of food.",
+  "fun.i8": "Which step is wrong? Tap one. Then tap the check mark.",
+  "fun.i8.why": "One shared feature is not enough, since ferns are green and make their own food.",
+  "fun.i9": "Why is it still not a bacterium? Tap one. Then tap the check mark.",
+  "fun.i9.why": "Useful bacteria exist too, so the nucleus is what decides.",
+  "fun.i10": "Does it stop athlete's foot? Tap one. Then tap the check mark.",
+  "fun.i10.why": "Fungal walls are made of chitin, and a doctor or pharmacist knows what helps.",
+  "fun.i11": "Choose the best reason. Tap one. Then tap the check mark.",
+  "fun.i11.why": "What hits fungal cells can easily hit ours, so medicines must use small differences.",
+  "fun.i12": "What is right? Tap one. Then tap the check mark.",
+  "fun.i12.why": "Some animals can bear poisons that kill people.",
+  "fun.i13": "What is true of this rule? Tap one. Then tap the check mark.",
+  "fun.i13.why": "Deadly mushrooms do not blacken silver, and cooking does not make them safe.",
+  "fun.i14": "What is right? Tap one. Then tap the check mark.",
+  "fun.i14.why": "Some poisons show only after many hours. So call Poison Help, 1-800-222-1222, day or night, and do not make him throw up. Call 911 if he collapses, has a seizure, has trouble breathing or cannot be woken.",
+  "fun.i15": "Who does most to stop that? Tap one. Then tap the check mark.",
+  "fun.i15.why": "Fungi and bacteria break leaves and wood down to gas, water and minerals.",
+  "fun.i16": "Which living things do most of that work? Tap one. Then tap the check mark.",
+  "fun.i16.why": "Few other living things can take apart what makes wood hard.",
+  "fun.i17": "What may the old soil have brought? Tap one. Then tap the check mark.",
+  "fun.i17.why": "Root fungi pass on water and minerals. The soil may also have added minerals, and a fair test would sort this out.",
+  "fun.i18": "Choose the fair comparison. Tap one. Then tap the check mark.",
+  "fun.i18.why": "Both soils have the same minerals, but only one has living fungi.",
+  "fun.i19": "Which gas is it? Tap one. Then tap the check mark.",
+  "fun.i19.why": "Yeast takes sugar apart instead of building it with light.",
+  "fun.i20": "What was his clever thought? Tap one. Then tap the check mark.",
+  "fun.i20.why": "This led to penicillin, though others needed over ten years to make a medicine of it.",
+  "fun.i21": "Why is cutting off the spot not enough? Tap one. Then tap the check mark.",
+  "fun.i21.why": "You see the spores but not the net inside. So soft moldy food goes into the trash whole, and nobody sniffs it.",
+  "fun.i22": "What follows? Tap one. Then tap the check mark.",
+  "fun.i22.why": "At most about one kind in thirteen has a name.",
+  "fun.i23": "What share is named? Tap one. Then tap the check mark.",
+  "fun.i23.why": "The sum is 150,000 divided by 3,000,000, which is 0.05.",
+  "fun.i24": "What do these facts fit with? Tap one. Then tap the check mark.",
+  "fun.i24.why": "Comparing genes shows the same.",
+  "fun.i25": "What can hikers do? Tap one. Then tap the check mark.",
+  "fun.i25.why": "Wet mud on boots can carry spores from pond to pond.",
+  "fun.i26": "What are the gills good for? Tap one. Then tap the check mark.",
+  "fun.i26.why": "Folds give much surface in little space.",
+  "fun.i27": "How can it be so quick? Tap one. Then tap the check mark.",
+  "fun.i27.why": "A small button was ready below, and it swells after rain.",
+  "fun.i28": "Which step does not follow? Tap one. Then tap the check mark.",
+  "fun.i28.why": "Some is not all, and the mold in blue cheese is a chosen, harmless one, unlike mold on old bread.",
+  "fun.i29": "Why does not everything go moldy? Tap one. Then tap the check mark.",
+  "fun.i29.why": "Mold needs water, which is why airing and drying help.",
+  "fun.i30": "What is it good for? Tap one. Then tap the check mark.",
+  "fun.i30.why": "Such apps make mistakes, and one mistake can kill."
+ }
+}

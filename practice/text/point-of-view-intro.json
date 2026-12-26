@@ -1,0 +1,192 @@
+{
+ "title": "Point of view",
+ "intro": "You are learning to ask who tells a story and whose thoughts you get. The answer decides what you know, and when you learn it.",
+ "errors": {
+  "pronoun-in-speech": {
+   "means": "The quotation marks are easy to pass over, so an “I” inside speech may have misled you.",
+   "next": "Cover the speech. Who is telling now?"
+  },
+  "two-people-two-minds": {
+   "means": "You may be counting the people instead of the thoughts.",
+   "next": "Ask whose thoughts or feelings are told from inside."
+  },
+  "misses-a-second-mind": {
+   "means": "Your eye may have settled on the main character.",
+   "next": "Look for a feeling or thought that belongs to somebody else."
+  },
+  "narrator-for-character": {
+   "means": "A narrator does not have to be a person in the story.",
+   "next": "Does the narrator say “I” outside of speech?"
+  },
+  "guess-for-thought": {
+   "means": "A guess from outside and a look into the head can both speak of a feeling.",
+   "next": "Ask whether the watching character could have seen or heard the sign."
+  },
+  "anything-odd-breaks-it": {
+   "means": "You may be looking for bad style or a surprise.",
+   "next": "Can the watching character know this? Then it may stay."
+  }
+ },
+ "tasks": {
+  "whose-thoughts-do-we-get": {
+   "title": "Whose thoughts do we get?",
+   "about": "This checks that you can name the point of view of a short passage."
+  },
+  "which-sentence-breaks-it": {
+   "title": "Which sentence breaks it?",
+   "about": "This checks that you can spot a sentence that the watching character cannot know."
+  },
+  "same-minute-two-heads": {
+   "title": "Same minute, two heads",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "One minute in a scene:\n{s}",
+   "say": "Write it in six to eight sentences from this point of view:\n{a}\nThen write it again from this one:\n{b}\nThe minute and the spoken words stay the same. Only what the reader learns inside may change.\nPut a check mark over every thought or feeling. Whose is it? Is it allowed there?\nWhat do you know in one version that is hidden in the other?\nLet a partner name the point of view of one, or try it yourself the next day.",
+   "watch": [
+    {
+     "see": "If only the pronoun changes from “I” to “he”:",
+     "means": "The grammar has moved, but the view has not.",
+     "next": "Find something that this person notices and the other never would."
+    },
+    {
+     "see": "If a thought of the wrong person slips in:",
+     "means": "This is a common break.",
+     "next": "Turn it into something that can be seen or heard."
+    },
+    {
+     "see": "If your omniscient version tells everything:",
+     "means": "It may, but it does not have to.",
+     "next": "Choose one thought from each head that clashes with the other."
+    },
+    {
+     "see": "If your teller cannot see something important in the scene:",
+     "means": "The view has limits, as it should.",
+     "next": "Let a sound, a face or another person’s words tell it."
+    }
+   ]
+  },
+  "who-knows-the-secret": {
+   "title": "Who knows the secret?",
+   "materials": "paper and pencil",
+   "setup": "The secret:\n{p}\nWho could carry the point of view:\n{e}",
+   "say": "For each one, write when the reader learns the secret: on page one, in the middle or at the end.\nWhat does the reader feel until then? Puzzled, clever, or worried because the characters do not know?\nWhich one hides the secret without cheating?\nWhich one lets the reader know more than a character does? This is called dramatic irony.\nChoose one. Name the point of view with its school term and write the first three sentences.\nIf you have a partner, each of you defends a different choice.",
+   "watch": [
+    {
+     "see": "If the one who knows the secret tells it with “I” and hides it:",
+     "means": "That can feel like cheating.",
+     "next": "Let that person say something true that can be misread."
+    },
+    {
+     "see": "If you pick omniscient because it knows everything:",
+     "means": "Then the riddle may be gone.",
+     "next": "Ask which question would keep the reader going."
+    },
+    {
+     "see": "If two choices are equally good:",
+     "means": "They make two different stories.",
+     "next": "Say in one word each what the reader feels."
+    },
+    {
+     "see": "If the one who understands least wins:",
+     "means": "A small view can show much.",
+     "next": "Ask what this one sees or hears without understanding it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pov.w1": "“Me” and “us” belong to the one who tells. What Miss Adu thinks is only guessed.",
+  "pov.w2": "In “Call me Ishmael”, the one who tells names himself.",
+  "pov.w3": "Since “We” includes the speaker, a character is telling this.",
+  "pov.w4": "Here “my” and “mine” belong to the teller.",
+  "pov.w5": "“I tell it here” names the teller outright.",
+  "pov.w6": "With “my elbow”, the teller steps into the scene.",
+  "pov.w7": "Only the teller’s mind is open, as “I would give a lot to know” shows.",
+  "pov.w8": "Outside of any speech stands “it was me”, so a character tells this.",
+  "pov.w9": "A diary writer is telling, and calls somebody “my sister”.",
+  "pov.w10": "Outside the speech stands “I was not”, which gives the teller’s inside.",
+  "pov.w11": "Her “I” is only in speech. “She hoped” gives her inside, and Leo’s stays shut.",
+  "pov.w12": "“Omar wondered” gives his inside; Tom’s gladness is only seen.",
+  "pov.w13": "“Amir wished” opens his mind. Of the strangers we get no thought.",
+  "pov.w14": "“She thought” belongs to Ida. The guard is only seen from outside.",
+  "pov.w15": "The lost sentence is in his head; of her we see only the flour.",
+  "pov.w16": "“Knew” and “new to her” give us Hana’s inside, and nobody else’s.",
+  "pov.w17": "“He did not like it” is Karim’s inside. The twins stay a riddle to him.",
+  "pov.w18": "“So he had found the shoe” is what Lu thinks; it is told without “she thought.”",
+  "pov.w19": "“It had hurt” is felt by Vera, and nobody else’s inside is told.",
+  "pov.w20": "“Wanted” and “thought” are told of the dog. Paul is only seen walking.",
+  "pov.w21": "“Ana thought” is one inside, “was ashamed” the other.",
+  "pov.w22": "“Hoped” is told of two people, the captain and the cook.",
+  "pov.w23": "“She was planning” and “he was trying to remember” open two heads.",
+  "pov.w24": "“Believed” is told of the village and of the mayor, so more than one mind is open.",
+  "pov.w25": "“Was sure” gives Ben’s inside, and “enjoyed it” gives Lea’s.",
+  "pov.w26": "“Thought” comes twice, once for each of them.",
+  "pov.w27": "The wishes of the baby and of the mother are both told.",
+  "pov.w28": "“Was proud” is his inside, and “was praying” is hers.",
+  "pov.w29": "“Each believed” opens four heads at once.",
+  "pov.w30": "“Did not dare” is his inside, and “began to be cross” is hers.",
+  "pov": "Going only by these lines, which point of view is this? Tap one. Then tap the check mark.",
+  "pov.f": "A character tells it and says “I” outside of speech.",
+  "pov.l": "A voice outside tells it and gives the inside of one character.",
+  "pov.o": "A voice outside tells it and gives the inside of more than one.",
+  "slip.i1": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i1.why": "Hidden gladness is in Mr. Bell’s head; Mina cannot see it.",
+  "slip.i2": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i2.why": "What happens on board is out of Omar’s sight.",
+  "slip.i3": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i3.why": "With her eyes shut she can hear a clink, but not see a ring.",
+  "slip.i4": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i4.why": "What Karl wonders is closed to the one who tells.",
+  "slip.i5": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i5.why": "A dog can smell wood and see haste, but knows nothing of a dentist.",
+  "slip.i6": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i6.why": "Shame is in Aunt Jo’s head. Through the door Lu can catch only a word and a spoon.",
+  "slip.i7": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i7.why": "A yawn can be seen, a bad night cannot.",
+  "slip.i8": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i8.why": "Vera is at school at noon; she can expect it, but not see it.",
+  "slip.i9": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i9.why": "With a blindfold on, nobody can see a smile.",
+  "slip.i10": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i10.why": "The memory is in the teacher’s head.",
+  "slip.i11": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i11.why": "On the phone Tom can hear breathing, but see no lip.",
+  "slip.i12": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i12.why": "The king sees the bow, not the weeks before it.",
+  "slip.i13": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i13.why": "Nadia is on the bus, so she cannot see her friend’s way home.",
+  "slip.i14": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i14.why": "What the lady wonders is in her head, and the teller was asleep.",
+  "slip.i15": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i15.why": "Nobody has told Juan that it is her first day.",
+  "slip.i16": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i16.why": "Through a wall she can hear, but not see a photo.",
+  "slip.i17": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i17.why": "That the stranger knows it already is hidden from Pedro.",
+  "slip.i18": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i18.why": "Under water he can imagine the boat, but not see what they do.",
+  "slip.i19": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i19.why": "Through a door she can hear a record, but not see a dance.",
+  "slip.i20": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i20.why": "He could see her turn it upside down, but her puzzle stays in her head.",
+  "slip.i21": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i21.why": "The grandmother never spoke of the trip, so nobody can know what she thought on the ship.",
+  "slip.i22": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i22.why": "The horse’s memory is closed to Yan.",
+  "slip.i23": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i23.why": "“Must be” marks the nurse’s guess. The garden itself is only in his mind.",
+  "slip.i24": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i24.why": "The curtain is between her and the two men; she can hear, but not see.",
+  "slip.i25": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i25.why": "A decision that is not spoken cannot be seen from across the board.",
+  "slip.i26": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i26.why": "Nobody remembers being born, though a teller can repeat what a father said.",
+  "slip.i27": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i27.why": "Why they stare is in the boys’ heads.",
+  "slip.i28": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i28.why": "From the roof he hears voices; a pain that nobody mentions he cannot know.",
+  "slip.i29": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i29.why": "What he is thinking of stays in his head. Aisha sees only his hands and the map.",
+  "slip.i30": "The passage keeps to what one person can know; which next sentence breaks that? Tap one. Then tap the check mark.",
+  "slip.i30.why": "Leo is not there that night, so he can only hope for this."
+ }
+}

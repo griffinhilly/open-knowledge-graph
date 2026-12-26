@@ -1,0 +1,899 @@
+{
+ "topic": "geographic-scale-analysis",
+ "learner": "self",
+ "understand": {
+  "levels": "levels people often use: household, neighborhood, town, region, country, world",
+  "links": "events at one level reach others: from wide to local, from local to wide; to study this is multi-scalar analysis",
+  "chain": "to explain an event, follow the chain across levels and give a reason at each step",
+  "same": "the same wide change has different effects, for each place has its own history, work and rules",
+  "speed": "some things move easily across borders (money, news, designs), others slowly (people, houses, schools)",
+  "made": "levels are made by people: borders, districts and unions of states were set up and can change; who decides at which level is often disputed",
+  "twin": "this page: how levels act on each other; Spatial Scale and Geographic Analysis: what one can see at each scale"
+ },
+ "can": {
+  "way": {
+   "claim": "explain",
+   "does": "tells in which direction an effect runs between levels"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "checks a chain of causes across levels"
+  },
+  "thing": {
+   "claim": "transfer",
+   "does": "follows one object through the levels"
+  },
+  "decide": {
+   "claim": "produce",
+   "does": "argues at which level something should be decided, and gives the other side its best reason"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "names another direction, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "where does it start, and where does it arrive?"
+  },
+  "turns-the-arrow-around": {
+   "looks": "takes the start for the end",
+   "suggests": "both levels are in the sentence",
+   "next": "which came first?"
+  },
+  "sees-a-link-where-none-is-shown": {
+   "looks": "joins two things that stand side by side",
+   "suggests": "the mind likes links",
+   "next": "which word tells that one caused the other?"
+  },
+  "link-overlooked": {
+   "looks": "does not see that a link is told",
+   "suggests": "the two places are far apart",
+   "next": "find because, so, after that"
+  },
+  "one-level-explains-all": {
+   "looks": "explains everything from one level",
+   "suggests": "the nearest or the largest cause is easy to see",
+   "next": "what happened one level up, and one level down?"
+  },
+  "same-cause-same-result": {
+   "looks": "thinks a wide change does the same everywhere",
+   "suggests": "the cause is the same",
+   "next": "what was different in the two places before?"
+  },
+  "local-means-cut-off": {
+   "looks": "thinks a local place is cut off",
+   "suggests": "small sounds closed",
+   "next": "what comes in, what goes out?"
+  },
+  "levels-are-nature": {
+   "looks": "takes levels for given by nature",
+   "suggests": "borders are old and drawn on maps",
+   "next": "when was it set up, and by whom?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-does-it-run",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "way",
+    "groups": {
+     "in": "from far or wide to one place",
+     "out": "from one place to far or wide",
+     "no": "two things side by side, no link is told"
+    },
+    "items": [
+     {
+      "t": "The price of coffee rises in the world, and a grower in Peru buys a new roof.",
+      "g": "in",
+      "e": {
+       "out": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "in1"
+     },
+     {
+      "t": "A new national law closes the last mill in the village.",
+      "g": "in",
+      "e": {
+       "out": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "in2"
+     },
+     {
+      "t": "After a drought abroad, bread gets dearer in the corner shop.",
+      "g": "in",
+      "e": {
+       "out": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "in3"
+     },
+     {
+      "t": "A phone maker changes its plans, and the town with the glass works loses 300 jobs.",
+      "g": "in",
+      "e": {
+       "out": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "in4"
+     },
+     {
+      "t": "The country joins a trade agreement, so a small port gets cranes.",
+      "g": "in",
+      "e": {
+       "out": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "in5"
+     },
+     {
+      "t": "Songs from three continents play at the village dance.",
+      "g": "in",
+      "e": {
+       "out": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "in6"
+     },
+     {
+      "t": "A rule for the whole region ends fishing in this bay for a year.",
+      "g": "in",
+      "e": {
+       "out": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "in7"
+     },
+     {
+      "t": "Tourists read about the island online; its only street is now full.",
+      "g": "in",
+      "e": {
+       "out": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "in8"
+     },
+     {
+      "t": "A war far away makes heating dearer, and the library lowers its temperature.",
+      "g": "in",
+      "e": {
+       "out": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "in9"
+     },
+     {
+      "t": "The national bank raises interest, and the Diaz family waits with the house.",
+      "g": "in",
+      "e": {
+       "out": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "in10"
+     },
+     {
+      "t": "A disease of banana plants spreads across countries and reaches one farm in Ecuador.",
+      "g": "in",
+      "e": {
+       "out": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "in11"
+     },
+     {
+      "t": "Pupils of one school plant trees, and two years later the whole country has the project.",
+      "g": "out",
+      "e": {
+       "in": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "out1"
+     },
+     {
+      "t": "A flood in one factory town stops car plants on three continents.",
+      "g": "out",
+      "e": {
+       "in": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "out2"
+     },
+     {
+      "t": "A dance from one city block is now taught all over the world.",
+      "g": "out",
+      "e": {
+       "in": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "out3"
+     },
+     {
+      "t": "One town bans plastic bags; soon the state copies the rule.",
+      "g": "out",
+      "e": {
+       "in": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "out4"
+     },
+     {
+      "t": "A family recipe becomes a dish on every menu in the land.",
+      "g": "out",
+      "e": {
+       "in": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "out5"
+     },
+     {
+      "t": "One blocked canal delays ships all over the world.",
+      "g": "out",
+      "e": {
+       "in": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "out6"
+     },
+     {
+      "t": "A strike in one mine leads to a new law for all mines.",
+      "g": "out",
+      "e": {
+       "in": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "out7"
+     },
+     {
+      "t": "A tune from a village wedding wins fans abroad.",
+      "g": "out",
+      "e": {
+       "in": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "out8"
+     },
+     {
+      "t": "One lab finds a better battery, and factories everywhere change their plans.",
+      "g": "out",
+      "e": {
+       "in": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "out9"
+     },
+     {
+      "t": "Neighbors draw their own map of noise; now the national office uses their method.",
+      "g": "out",
+      "e": {
+       "in": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "out10"
+     },
+     {
+      "t": "A single bakery sues over a label, and the court's answer holds for the whole country.",
+      "g": "out",
+      "e": {
+       "in": "turns-the-arrow-around",
+       "no": "link-overlooked"
+      },
+      "w": "out11"
+     },
+     {
+      "t": "The town has a new mayor. The country has a new coin.",
+      "g": "no",
+      "e": {
+       "in": "sees-a-link-where-none-is-shown",
+       "out": "sees-a-link-where-none-is-shown"
+      },
+      "w": "no1"
+     },
+     {
+      "t": "It rained in the valley while leaders met in the capital.",
+      "g": "no",
+      "e": {
+       "in": "sees-a-link-where-none-is-shown",
+       "out": "sees-a-link-where-none-is-shown"
+      },
+      "w": "no2"
+     },
+     {
+      "t": "The village has 300 people; the world has over eight billion.",
+      "g": "no",
+      "e": {
+       "in": "sees-a-link-where-none-is-shown",
+       "out": "sees-a-link-where-none-is-shown"
+      },
+      "w": "no3"
+     },
+     {
+      "t": "The harbor is old, and world trade is large.",
+      "g": "no",
+      "e": {
+       "in": "sees-a-link-where-none-is-shown",
+       "out": "sees-a-link-where-none-is-shown"
+      },
+      "w": "no4"
+     },
+     {
+      "t": "A baker opened on Monday. A trade agreement began on Monday.",
+      "g": "no",
+      "e": {
+       "in": "sees-a-link-where-none-is-shown",
+       "out": "sees-a-link-where-none-is-shown"
+      },
+      "w": "no5"
+     },
+     {
+      "t": "The country exports steel. Our street has a steel gate.",
+      "g": "no",
+      "e": {
+       "in": "sees-a-link-where-none-is-shown",
+       "out": "sees-a-link-where-none-is-shown"
+      },
+      "w": "no6"
+     },
+     {
+      "t": "The region is known for cheese; the next country is known for watches.",
+      "g": "no",
+      "e": {
+       "in": "sees-a-link-where-none-is-shown",
+       "out": "sees-a-link-where-none-is-shown"
+      },
+      "w": "no7"
+     },
+     {
+      "t": "The school got a new roof in the year of the world championship.",
+      "g": "no",
+      "e": {
+       "in": "sees-a-link-where-none-is-shown",
+       "out": "sees-a-link-where-none-is-shown"
+      },
+      "w": "no8"
+     },
+     {
+      "t": "On our street people speak five languages. In the state, twenty rivers meet.",
+      "g": "no",
+      "e": {
+       "in": "sees-a-link-where-none-is-shown",
+       "out": "sees-a-link-where-none-is-shown"
+      },
+      "w": "no9"
+     },
+     {
+      "t": "The island is small and the ocean is wide.",
+      "g": "no",
+      "e": {
+       "in": "sees-a-link-where-none-is-shown",
+       "out": "sees-a-link-where-none-is-shown"
+      },
+      "w": "no10"
+     },
+     {
+      "t": "The capital has a tall tower, and this town has a low one.",
+      "g": "no",
+      "e": {
+       "in": "sees-a-link-where-none-is-shown",
+       "out": "sees-a-link-where-none-is-shown"
+      },
+      "w": "no11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-chain",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "chain",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A clothing brand moves its orders to another country. A sewing plant closes. The bus line to the plant ends. Old Mr. Bell can no longer reach the clinic.",
+      "a": "the bus line",
+      "no": {
+       "the price of shirts": "goes-beyond-the-text",
+       "the brand's name": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A plant closes in a town. Someone says: “The workers were lazy.”",
+      "a": "Did such plants close elsewhere too?",
+      "no": {
+       "Who was the laziest worker?": "one-level-explains-all",
+       "What was the name of the plant's owner?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Forty plants close in one country. Someone says: “That is world trade, the towns could do nothing.”",
+      "a": "Why did three plants stay open?",
+      "no": {
+       "How much do all countries trade?": "one-level-explains-all",
+       "How did plants do in other countries?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Since 1980 clothing work has shrunk in many old mill towns. In Bangladesh it has grown to about four million jobs.",
+      "a": "One wide change, different results in different places.",
+      "no": {
+       "All textile towns in the world declined.": "same-cause-same-result",
+       "Clothing is no longer made anywhere.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Clothing work brought pay to Bangladesh. It also brought long hours, and in 2013 a building with factories in it fell and killed over a thousand people.",
+      "a": "The change brought gains and heavy costs.",
+      "no": {
+       "The change was good for all.": "one-level-explains-all",
+       "The change had no effect there.": "link-overlooked"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A firm can move its money in a day. A worker has a house, a school for the children and old parents nearby.",
+      "a": "The firm can leave more easily than the worker.",
+      "no": {
+       "The worker can leave quite as easily as the firm.": "goes-beyond-the-text",
+       "Neither of them can ever leave.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Our village is local, so world trade does not touch it.”",
+      "a": "The feed for the cows comes from Brazil.",
+      "no": {
+       "The village has one church and one shop.": "local-means-cut-off",
+       "The village lies in a valley.": "local-means-cut-off"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Countries have always been there.”",
+      "a": "Many states of today are younger than some trees.",
+      "no": {
+       "Every country has a name and a border.": "levels-are-nature",
+       "Some countries are islands.": "levels-are-nature"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Levels are like boxes in boxes, each inside the next.”",
+      "a": "a river basin that lies in five countries",
+      "no": {
+       "a town that lies in one county": "levels-are-nature",
+       "a street that lies in one town": "levels-are-nature"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A people's homeland lies in three counties. The state says: “Bring your claim county by county.”",
+      "a": "Their land is cut into pieces that are not theirs.",
+      "no": {
+       "The state has any counties at all.": "goes-beyond-the-text",
+       "The claim is about land.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A state wants all land claims handled in the same county offices. Some peoples want one claim for a whole homeland.",
+      "a": "One set of offices should treat all claims alike.",
+      "no": {
+       "No people has ever had a homeland.": "goes-beyond-the-text",
+       "Maps cannot show a homeland.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A town wants to ban loud trucks at night. A trucking group wants one rule for the whole country.",
+      "a": "so that drivers need not know a hundred rules",
+      "no": {
+       "so that towns can sleep better": "goes-beyond-the-text",
+       "so that trucks get louder": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "One rule for trucks shall hold for the whole country. A town wants its own rule for the night.",
+      "a": "We know best where people sleep here.",
+      "no": {
+       "Trucks should not be used at all.": "goes-beyond-the-text",
+       "One rule always suits every place best.": "turns-the-arrow-around"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A youth group collects names in one school, then in ten towns, then asks the national parliament.",
+      "a": "raising its cause to a wider level",
+      "no": {
+       "making its cause less important than before": "goes-beyond-the-text",
+       "leaving the first school out": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Frost in Brazil, so coffee gets dearer, so a cafe raises its price, so fewer guests come, so the earth turns more slowly.",
+      "a": "at the last step",
+      "no": {
+       "at the first step": "link-overlooked",
+       "at the third step": "link-overlooked"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A ship blocks a canal, so parts come late, so a plant in Ohio stops for a week, so its canteen buys less bread.",
+      "a": "the canteen and its bread",
+      "no": {
+       "the canal and the large ship": "turns-the-arrow-around",
+       "the parts that come too late": "turns-the-arrow-around"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A drought lifts the price of grain. A family that spends a tenth of its money on food grumbles. A family that spends two thirds goes hungry.",
+      "a": "One price, two very different effects.",
+      "no": {
+       "The price of grain was not the same for both.": "same-cause-same-result",
+       "The drought was in the city.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two harbor towns lose their ship work. One turns its docks into workshops, one stands empty.",
+      "a": "what each had before: owners, skills, plans",
+      "no": {
+       "which of the two has the nicer name": "goes-beyond-the-text",
+       "how far each one is from the capital city": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A headline says: “World prices destroy local shop.” The shop had already lost half its customers when the road was moved.",
+      "a": "a cause from the town itself",
+      "no": {
+       "a cause from the whole wide world": "turns-the-arrow-around",
+       "the fact that shops can close": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A headline says: “Small town stops giant company.” In fact forty towns, two states and a court took part.",
+      "a": "the wider levels",
+      "no": {
+       "the small town itself": "turns-the-arrow-around",
+       "the giant company": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two cities in different countries trade ideas on bus lanes, without asking their governments.",
+      "a": "Links can skip a level.",
+      "no": {
+       "Cities belong to no country.": "levels-are-nature",
+       "Every link must pass the capital.": "levels-are-nature"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "On a poster the levels form a ladder. At the top stands: world, most important.",
+      "a": "Wider does not mean more important.",
+      "no": {
+       "The world is not a level at all.": "goes-beyond-the-text",
+       "A street is in fact wider than the world.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A coast road is planned by the state, paid with a loan from a bank abroad and built by local firms. Then a storm takes a village's beach.",
+      "a": "people at all of these levels",
+      "no": {
+       "only the people of the village": "one-level-explains-all",
+       "only the people at the bank abroad": "one-level-explains-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“The country decided to build the dam.”",
+      "a": "certain people in certain offices",
+      "no": {
+       "everybody who lives there": "levels-are-nature",
+       "nobody, for countries are not able to act": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A world brand sells tea with milk in one land, cold tea in another, and none in a third.",
+      "a": "Even a world brand has to fit local ways.",
+      "no": {
+       "The brand is only a local shop.": "turns-the-arrow-around",
+       "Local ways no longer exist.": "same-cause-same-result"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A rich country stops taking in plastic waste. Heaps grow in a port thousands of miles away.",
+      "a": "Where had the waste gone before, and why?",
+      "no": {
+       "How large is the port?": "goes-beyond-the-text",
+       "Why do ports always lie so near to the water?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A household saves water. The region is still dry, for farms use most of it.",
+      "a": "Action is needed on more than one level.",
+      "no": {
+       "Saving at home is harmful.": "one-level-explains-all",
+       "The region has no farms.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In 1990 a border fence ran through a town (made up). In 2010 the fence was gone, and people shop on both sides.",
+      "a": "what the border means for daily life",
+      "no": {
+       "where north and south are": "goes-beyond-the-text",
+       "how far the shops are from each other": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A study asks only the head office why a plant closed.",
+      "a": "workers, the town, buyers abroad",
+      "no": {
+       "a second person from the head office": "one-level-explains-all",
+       "the person who once built the office": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "People in a village go hungry; bad soil, says a report. Next to it a large farm grows flowers for sale abroad.",
+      "a": "Land and water are there, and used for other things.",
+      "no": {
+       "Flowers do not need any soil.": "goes-beyond-the-text",
+       "Bad soil is good for flowers only.": "one-level-explains-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-thing-through-the-levels",
+   "can": "thing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a cotton shirt",
+      "what": "the ship cannot leave the port"
+     },
+     {
+      "thing": "a bar of chocolate",
+      "what": "the cocoa trees fall ill"
+     },
+     {
+      "thing": "a pencil",
+      "what": "the mill for the wood closes"
+     },
+     {
+      "thing": "a song you hear everywhere",
+      "what": "the platform takes it down"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper with four rings, a pencil",
+   "setup": "follow {thing} through the levels: household, town, country, world",
+   "ask": "write in each ring who has to do with it: who makes, moves, sells, uses, throws away | draw arrows between the rings and write “because” and a reason on each | which arrow would hurt most if it broke? for example: {what} | who earns at which ring? guess, and mark it as a guess | write one question for somebody in the outermost ring; you need not send it",
+   "watch": [
+    {
+     "see": "the outer ring is empty",
+     "means": "things hide where they come from",
+     "next": "look for the words “made in”, or for one raw material"
+    },
+    {
+     "see": "all arrows run inward",
+     "means": "you use the thing, so it seems to come to you",
+     "next": "what goes back out: money, waste, wishes?"
+    },
+    {
+     "see": "you write that the country does something",
+     "means": "a country is not a person",
+     "next": "name an office, a firm or a group"
+    }
+   ],
+   "safety": "look at labels only; open no device and no battery; write to no strangers"
+  },
+  {
+   "id": "who-should-decide",
+   "can": "decide",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "how loud trucks may be at night",
+      "hint": "drivers cross many towns"
+     },
+     {
+      "q": "what is taught in history lessons",
+      "hint": "pupils move, and places have their own past"
+     },
+     {
+      "q": "how much fish may be caught in a bay",
+      "hint": "fish swim across the line"
+     },
+     {
+      "q": "which language is on the street signs",
+      "hint": "visitors, newcomers and old families read them"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a question that people decide at different levels: {q}",
+   "ask": "write the best reason for deciding it in the town | write the best reason for deciding it for the whole country, or for several countries | who gains by each level? one hint: {hint} | propose a way to split it: which part here, which part there? | give the other side one sentence that it would sign | your own view may stand at the end",
+   "watch": [
+    {
+     "see": "one side gets only silly reasons",
+     "means": "you may have made up your mind early",
+     "next": "ask what somebody clever on that side is afraid of"
+    },
+    {
+     "see": "you say the higher level is stronger, so it should decide",
+     "means": "strong is not the same as right",
+     "next": "who knows most, who pays, who has to live with it?"
+    },
+    {
+     "see": "the split is a trick that gives one side all",
+     "means": "check it from the other side",
+     "next": "let each level get something that matters"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "which-way-does-it-run",
+  "counterexample": "follow-the-chain (same change, other result)",
+  "find the error": "follow-the-chain",
+  "new use": "a-thing-through-the-levels",
+  "makes something": "who-should-decide"
+ },
+ "left_out": {
+  "averages that hide": "Spatial Scale and Geographic Analysis",
+  "whether a decision should be local or national": "a political question; the game asks only what each side says"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Scale_(geography)",
+  "https://en.wikipedia.org/wiki/Textile_industry_in_Bangladesh",
+  "https://en.wikipedia.org/wiki/2013_Rana_Plaza_factory_collapse"
+ ],
+ "lines": {
+  "way": "in which direction does the effect run?",
+  "way.in": "from far or wide to one place",
+  "way.out": "from one place to far or wide",
+  "way.no": "two things side by side, no link is told",
+  "way.in1": "a world price arrives at one house",
+  "way.in2": "the law is made for all, the mill feels it",
+  "way.in3": "harvests far away reach one shelf",
+  "way.in4": "a plan for the whole world hits one town",
+  "way.in5": "an agreement of states changes one port",
+  "way.in6": "the wide world comes to one floor",
+  "way.in7": "set for the region, felt in one bay",
+  "way.in8": "news spread wide, and the crowd came to one street",
+  "way.in9": "events abroad reach one building",
+  "way.in10": "one decision for all, felt at one table",
+  "way.in11": "from many lands to one farm",
+  "way.out1": "it began in one yard",
+  "way.out2": "one town made a part that all needed",
+  "way.out3": "from a block to the world",
+  "way.out4": "the town went first",
+  "way.out5": "from one kitchen outward",
+  "way.out6": "a narrow place, wide effects",
+  "way.out7": "the mine set it off",
+  "way.out8": "the village sends, the world listens",
+  "way.out9": "from one room to all",
+  "way.out10": "the street taught the country",
+  "way.out11": "one case, a rule for all",
+  "way.no1": "nothing says that the one led to the other",
+  "way.no2": "at the same time is not because",
+  "way.no3": "two numbers, no effect",
+  "way.no4": "both may be true without a link being told",
+  "way.no5": "the same day proves nothing",
+  "way.no6": "the gate may come from anywhere",
+  "way.no7": "two places are described",
+  "way.no8": "the date is only a way to remember",
+  "way.no9": "two facts of different kinds",
+  "way.no10": "a contrast, not an effect",
+  "way.no11": "a comparison between places",
+  "chain.i1": "which step joins the plant and Mr. Bell?",
+  "chain.i1.why": "each link has to be named, or the story sounds like magic",
+  "chain.i2": "which question looks one level up?",
+  "chain.i2.why": "if forty closed in one year, look beyond the town",
+  "chain.i3": "which question looks one level down?",
+  "chain.i3.why": "local skills, owners and choices matter as well",
+  "chain.i4": "what does this show?",
+  "chain.i4.why": "wages, ports, rules and history differed",
+  "chain.i5": "what is a fair sentence?",
+  "chain.i5.why": "at the level of the country and at the level of a worker's life the picture differs",
+  "chain.i6": "what follows?",
+  "chain.i6.why": "what moves at different speeds is a source of tension",
+  "chain.i7": "which fact breaks this?",
+  "chain.i7.why": "look for what comes in and what goes out",
+  "chain.i8": "which fact breaks this?",
+  "chain.i8.why": "borders were drawn by wars, treaties and votes",
+  "chain.i9": "which case does not fit?",
+  "chain.i9.why": "some things cut across the boxes; the basin has its own needs",
+  "chain.i10": "what may speakers of the people object to?",
+  "chain.i10.why": "the level at which one must ask can shape the answer",
+  "chain.i11": "which reason might the state give?",
+  "chain.i11.why": "both sides have reasons; which should win is a political question",
+  "chain.i12": "why might the group want this?",
+  "chain.i12.why": "who should decide is partly a question of who gains by which level",
+  "chain.i13": "which reason might the town give?",
+  "chain.i13.why": "nearness is a reason for the town, equal rules are a reason for the country",
+  "chain.i14": "what is it doing?",
+  "chain.i14.why": "people build a new level of action by joining up",
+  "chain.i15": "where does the chain break?",
+  "chain.i15.why": "nothing joins guests in a cafe and the turning of the earth",
+  "chain.i16": "which is the most local step?",
+  "chain.i16.why": "from world trade down to one kitchen",
+  "chain.i17": "what does the case show?",
+  "chain.i17.why": "what a wide change does depends on what it meets",
+  "chain.i18": "what would you compare?",
+  "chain.i18.why": "same loss, other answers",
+  "chain.i19": "what did the headline leave out?",
+  "chain.i19.why": "check for causes on every level",
+  "chain.i20": "what did the headline leave out?",
+  "chain.i20.why": "local action often wins when it joins with others",
+  "chain.i21": "what does this show?",
+  "chain.i21.why": "local to local across borders: the national level is left out",
+  "chain.i22": "what is wrong?",
+  "chain.i22.why": "for the question where children can play, the street matters most",
+  "chain.i23": "who should be asked what went wrong?",
+  "chain.i23.why": "each level made a part of the decision",
+  "chain.i24": "who is hidden in “the country”?",
+  "chain.i24.why": "a level does not act; people do, in its name",
+  "chain.i25": "what does it show?",
+  "chain.i25.why": "wide and local shape each other",
+  "chain.i26": "what is the next question?",
+  "chain.i26.why": "following a thing often shows links that nobody mentions",
+  "chain.i27": "what follows?",
+  "chain.i27.why": "small acts count, and they do not replace a rule for the large users",
+  "chain.i28": "what changed?",
+  "chain.i28.why": "borders are made by people and can be made otherwise",
+  "chain.i29": "which voices from other levels are missing?",
+  "chain.i29.why": "each level knows a part of the story",
+  "chain.i30": "what does the farm suggest?",
+  "chain.i30.why": "a local problem may have a cause far away"
+ }
+}

@@ -1,0 +1,813 @@
+{
+ "topic": "reflection-and-refraction-conceptual",
+ "learner": "self",
+ "understand": {
+  "normal": "the normal is a line that stands at right angles on the surface; all angles are measured from it",
+  "reflect": "reflection: the wave turns back; the angle of reflection equals the angle of incidence",
+  "rough": "every surface that is not perfectly black sends light back; a rough one sends it in many directions, though each tiny spot obeys the rule",
+  "refract": "refraction: the wave goes on into another stuff, where it has another speed; at a slant it changes direction",
+  "which": "slower: toward the normal; faster: away from it; head-on or with the same speed: straight on",
+  "both": "at most edges part turns back and part goes on",
+  "waves": "it holds for sea waves and sound too"
+ },
+ "can": {
+  "mirror": {
+   "claim": "produce",
+   "does": "uses the normal and equal angles"
+  },
+  "bend": {
+   "claim": "explain",
+   "does": "uses speed and slant to say which way a wave bends"
+  },
+  "coin": {
+   "claim": "transfer",
+   "does": "makes a hidden coin appear with water and draws why"
+  },
+  "ray": {
+   "claim": "explain",
+   "does": "finds the wrong line in a ray drawing"
+  }
+ },
+ "errors": {
+  "measures-from-the-surface": {
+   "looks": "takes the angle to the glass, not to the normal",
+   "suggests": "may read the drawing from the surface",
+   "next": "draw the normal first, at right angles to the glass"
+  },
+  "doubles-the-angle": {
+   "looks": "gives twice the angle",
+   "suggests": "may take both sides together",
+   "next": "the angle out is measured from the normal, on one side"
+  },
+  "halves-the-angle": {
+   "looks": "gives half the angle",
+   "suggests": "may think that the bounce shares the angle",
+   "next": "in and out are equal"
+  },
+  "takes-one-side-only": {
+   "looks": "gives the angle on one side only",
+   "suggests": "may have stopped at the normal",
+   "next": "from ray to ray you cross both sides"
+  },
+  "subtracts-from-the-wrong-number": {
+   "looks": "takes it away from 180",
+   "suggests": "may think of a straight line",
+   "next": "glass and normal make 90°"
+  },
+  "bends-too-far-in": {
+   "looks": "chooses toward the normal",
+   "suggests": "may think that every edge bends it that way",
+   "next": "does it get slower or faster?"
+  },
+  "bends-too-far-out": {
+   "looks": "chooses away from the normal",
+   "suggests": "may have mixed up the two cases",
+   "next": "slower means toward the normal"
+  },
+  "sees-no-bend": {
+   "looks": "chooses straight on",
+   "suggests": "may miss the slant or the change of speed",
+   "next": "is it at a slant, and are the two speeds different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "angle-at-the-mirror",
+   "can": "mirror",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mirror",
+    "items": [
+     {
+      "id": "i1",
+      "a": "30°",
+      "no": {
+       "60°": "measures-from-the-surface",
+       "15°": "halves-the-angle"
+      },
+      "show": "Angle of incidence: 30°, measured from the normal as always."
+     },
+     {
+      "id": "i2",
+      "a": "70°",
+      "no": {
+       "35°": "halves-the-angle",
+       "20°": "measures-from-the-surface"
+      },
+      "show": "Angle of incidence: 70°, measured from the normal as always."
+     },
+     {
+      "id": "i3",
+      "a": "50°",
+      "no": {
+       "40°": "measures-from-the-surface",
+       "100°": "doubles-the-angle"
+      },
+      "show": "Angle of incidence: 50°, measured from the normal as always."
+     },
+     {
+      "id": "i4",
+      "a": "10°",
+      "no": {
+       "20°": "doubles-the-angle",
+       "80°": "measures-from-the-surface"
+      },
+      "show": "Angle of incidence: 10°, measured from the normal as always."
+     },
+     {
+      "id": "i5",
+      "a": "65°",
+      "no": {
+       "25°": "measures-from-the-surface",
+       "130°": "doubles-the-angle"
+      },
+      "show": "Between the ray that comes in and the glass there are 25°."
+     },
+     {
+      "id": "i6",
+      "a": "40°",
+      "no": {
+       "80°": "doubles-the-angle",
+       "50°": "measures-from-the-surface"
+      },
+      "show": "Between the ray that comes in and the glass there are 50°."
+     },
+     {
+      "id": "i7",
+      "a": "45°",
+      "no": {
+       "90°": "doubles-the-angle",
+       "135°": "subtracts-from-the-wrong-number"
+      },
+      "show": "Between the ray that comes in and the glass there are 45°."
+     },
+     {
+      "id": "i8",
+      "a": "75°",
+      "no": {
+       "15°": "measures-from-the-surface",
+       "165°": "subtracts-from-the-wrong-number"
+      },
+      "show": "Between the ray that comes in and the glass there are 15°."
+     },
+     {
+      "id": "i9",
+      "a": "120°",
+      "no": {
+       "60°": "takes-one-side-only",
+       "30°": "measures-from-the-surface"
+      },
+      "show": "The ray comes in at 60° to the normal."
+     },
+     {
+      "id": "i10",
+      "a": "30°",
+      "no": {
+       "15°": "takes-one-side-only",
+       "75°": "measures-from-the-surface"
+      },
+      "show": "The ray comes in at 15° to the normal."
+     },
+     {
+      "id": "i11",
+      "a": "20°",
+      "no": {
+       "160°": "measures-from-the-surface",
+       "10°": "takes-one-side-only"
+      },
+      "show": "The ray comes in at 10° to the normal."
+     },
+     {
+      "id": "i12",
+      "a": "140°",
+      "no": {
+       "40°": "measures-from-the-surface",
+       "70°": "takes-one-side-only"
+      },
+      "show": "The ray comes in at 70° to the normal."
+     },
+     {
+      "id": "i13",
+      "a": "40°",
+      "no": {
+       "50°": "measures-from-the-surface",
+       "80°": "doubles-the-angle"
+      },
+      "show": "Seen from the mirror, lamp and spot are 80° apart."
+     },
+     {
+      "id": "i14",
+      "a": "55°",
+      "no": {
+       "70°": "subtracts-from-the-wrong-number",
+       "110°": "doubles-the-angle"
+      },
+      "show": "Seen from the mirror, lamp and spot are 110° apart."
+     },
+     {
+      "id": "i15",
+      "a": "25°",
+      "no": {
+       "130°": "subtracts-from-the-wrong-number",
+       "50°": "doubles-the-angle"
+      },
+      "show": "Seen from the mirror, lamp and spot are 50° apart."
+     },
+     {
+      "id": "i16",
+      "a": "65°",
+      "no": {
+       "25°": "measures-from-the-surface",
+       "130°": "doubles-the-angle"
+      },
+      "show": "Seen from the mirror, lamp and spot are 130° apart."
+     },
+     {
+      "id": "i17",
+      "a": "130°",
+      "no": {
+       "65°": "takes-one-side-only",
+       "25°": "measures-from-the-surface"
+      },
+      "show": "The mirror is turned by 65°."
+     },
+     {
+      "id": "i18",
+      "a": "110°",
+      "no": {
+       "35°": "measures-from-the-surface",
+       "55°": "takes-one-side-only"
+      },
+      "show": "The mirror is turned by 55°."
+     },
+     {
+      "id": "i19",
+      "a": "20°",
+      "no": {
+       "5°": "halves-the-angle",
+       "10°": "takes-one-side-only"
+      },
+      "show": "The mirror is turned by 10°."
+     },
+     {
+      "id": "i20",
+      "a": "70°",
+      "no": {
+       "35°": "takes-one-side-only",
+       "55°": "measures-from-the-surface"
+      },
+      "show": "The mirror is turned by 35°."
+     },
+     {
+      "id": "i21",
+      "a": "70°",
+      "no": {
+       "160°": "subtracts-from-the-wrong-number",
+       "40°": "doubles-the-angle"
+      },
+      "show": "At the first mirror the angle of reflection is 20°."
+     },
+     {
+      "id": "i22",
+      "a": "35°",
+      "no": {
+       "55°": "measures-from-the-surface",
+       "110°": "doubles-the-angle"
+      },
+      "show": "At the first mirror the angle of reflection is 55°."
+     },
+     {
+      "id": "i23",
+      "a": "50°",
+      "no": {
+       "80°": "doubles-the-angle",
+       "40°": "measures-from-the-surface"
+      },
+      "show": "At the first mirror the angle of reflection is 40°."
+     },
+     {
+      "id": "i24",
+      "a": "15°",
+      "no": {
+       "75°": "measures-from-the-surface",
+       "105°": "subtracts-from-the-wrong-number"
+      },
+      "show": "At the first mirror the angle of reflection is 75°."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-way-does-it-bend",
+   "can": "bend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bend",
+    "groups": {
+     "t": "it bends toward the normal",
+     "a": "it bends away from the normal",
+     "s": "it goes straight on"
+    },
+    "items": [
+     {
+      "t": "light at a slant from air (300) into water (225)",
+      "g": "t",
+      "e": {
+       "a": "bends-too-far-out",
+       "s": "sees-no-bend"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "light at a slant from air (300) into diamond (125)",
+      "g": "t",
+      "e": {
+       "a": "bends-too-far-out",
+       "s": "sees-no-bend"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "sea waves that run at a slant from deep into shallow water",
+      "g": "t",
+      "e": {
+       "a": "bends-too-far-out",
+       "s": "sees-no-bend"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "a wave of 4 m/s meets, at a slant, a part where it can go only 2 m/s",
+      "g": "t",
+      "e": {
+       "a": "bends-too-far-out",
+       "s": "sees-no-bend"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a flashlight beam enters the side of a fish tank at a slant",
+      "g": "t",
+      "e": {
+       "a": "bends-too-far-out",
+       "s": "sees-no-bend"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "ripples in a tray cross, at a slant, over a sunken sheet that makes the water shallower",
+      "g": "t",
+      "e": {
+       "a": "bends-too-far-out",
+       "s": "sees-no-bend"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "the ray inside this block has a smaller angle of refraction than its angle of incidence",
+      "g": "t",
+      "e": {
+       "a": "bends-too-far-out",
+       "s": "sees-no-bend"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "a row of skaters goes at a slant from smooth ice onto rough ice, as a picture for a wave",
+      "g": "t",
+      "e": {
+       "a": "bends-too-far-out",
+       "s": "sees-no-bend"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "light at a slant from water (225) into air (300)",
+      "g": "a",
+      "e": {
+       "t": "bends-too-far-in",
+       "s": "sees-no-bend"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "a fish tank wall: the ray slants out of the glass (200) into the water (225)",
+      "g": "a",
+      "e": {
+       "t": "bends-too-far-in",
+       "s": "sees-no-bend"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "sea waves leave a shallow bank at a slant and reach deep water",
+      "g": "a",
+      "e": {
+       "t": "bends-too-far-in",
+       "s": "sees-no-bend"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "a wave of 3 m/s meets, at a slant, a part where it can go 5 m/s",
+      "g": "a",
+      "e": {
+       "t": "bends-too-far-in",
+       "s": "sees-no-bend"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "light from a coin under water leaves the surface at a slant toward your eye",
+      "g": "a",
+      "e": {
+       "t": "bends-too-far-in",
+       "s": "sees-no-bend"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "sound at a slant from cool air into warm air",
+      "g": "a",
+      "e": {
+       "t": "bends-too-far-in",
+       "s": "sees-no-bend"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "the angle of refraction comes out larger than the angle of incidence",
+      "g": "a",
+      "e": {
+       "t": "bends-too-far-in",
+       "s": "sees-no-bend"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "the second face of a window pane: the ray goes from glass back into air, at a slant",
+      "g": "a",
+      "e": {
+       "t": "bends-too-far-in",
+       "s": "sees-no-bend"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "light from air (300) falls straight down on water (225)",
+      "g": "s",
+      "e": {
+       "t": "bends-too-far-in",
+       "a": "bends-too-far-out"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "light at a slant from water (225) into a clear jelly, also 225",
+      "g": "s",
+      "e": {
+       "t": "bends-too-far-in",
+       "a": "bends-too-far-out"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "sea waves come from deep water head-on to an edge where it gets shallow",
+      "g": "s",
+      "e": {
+       "t": "bends-too-far-in",
+       "a": "bends-too-far-out"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "an angle of incidence of 0°, whatever the two materials are",
+      "g": "s",
+      "e": {
+       "t": "bends-too-far-in",
+       "a": "bends-too-far-out"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "a wave of 6 m/s meets, at a slant, a part where it also goes 6 m/s",
+      "g": "s",
+      "e": {
+       "t": "bends-too-far-in",
+       "a": "bends-too-far-out"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "a glass rod in an oil in which light is just as fast; the ray comes at a slant",
+      "g": "s",
+      "e": {
+       "t": "bends-too-far-in",
+       "a": "bends-too-far-out"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "light runs at a slant to the walls inside one and the same block of glass",
+      "g": "s",
+      "e": {
+       "t": "bends-too-far-in",
+       "a": "bends-too-far-out"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "you look straight down along a straw that stands upright in water",
+      "g": "s",
+      "e": {
+       "t": "bends-too-far-in",
+       "a": "bends-too-far-out"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "light at a slant from water (225) into glass (200)",
+      "g": "t",
+      "e": {
+       "a": "bends-too-far-out",
+       "s": "sees-no-bend"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "a wave of 9 m/s meets, at a slant, a part where it can go only 6 m/s",
+      "g": "t",
+      "e": {
+       "a": "bends-too-far-out",
+       "s": "sees-no-bend"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "light at a slant from diamond (125) into water (225)",
+      "g": "a",
+      "e": {
+       "t": "bends-too-far-in",
+       "s": "sees-no-bend"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "ripples in a tray run at a slant from the shallow part into the deep part",
+      "g": "a",
+      "e": {
+       "t": "bends-too-far-in",
+       "s": "sees-no-bend"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "a wave drops from 5 m/s to 3 m/s at an edge that it meets head-on",
+      "g": "s",
+      "e": {
+       "t": "bends-too-far-in",
+       "a": "bends-too-far-out"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "light from glass (200) straight out through the pane into air (300), along the normal",
+      "g": "s",
+      "e": {
+       "t": "bends-too-far-in",
+       "a": "bends-too-far-out"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-coin-that-comes-back",
+   "can": "coin",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "pour water in slowly until the coin shows",
+      "r": "the coin comes into sight, though neither you nor the coin has moved",
+      "q": "why does it seem to lie higher than it does?",
+      "p": "tape the coin flat to the bottom of a cup you cannot see through; then move back until the rim just hides the coin, and keep your head still",
+      "o": "the coin"
+     },
+     {
+      "v": "look at the straw from the side, then from above",
+      "r": "it seems to have a kink at the surface",
+      "q": "why does the kink vanish when you look straight down along the straw?",
+      "p": "fill a clear plastic cup half with cold water and stand a straw in it at a slant",
+      "o": "the lower end of the straw"
+     }
+    ]
+   },
+   "materials": "a cup or bowl you cannot see through and a clear plastic cup, a coin, cold water in a plastic bottle, a straw, tape, paper; a helper to pour, or tape the coin down and pour with one hand",
+   "setup": "{p}",
+   "ask": "say what you expect, then {v} | usual result: {r} | draw it from the side: {o}, water, eye | light comes from {o} to the eye: is it slower or faster once it is in the air? which way does it bend? | now draw a straight line back from the eye: there you seem to see it | {q} | where would you have to reach to touch a fish?",
+   "watch": [
+    {
+     "see": "the coin shifts when you pour",
+     "means": "then the test proves nothing",
+     "next": "tape it down again, pour gently at the side"
+    },
+    {
+     "see": "you draw the ray from the eye to the coin",
+     "means": "light travels from the coin to the eye",
+     "next": "turn the arrow round; the path stays the same"
+    },
+    {
+     "see": "you bend the ray the wrong way",
+     "means": "from water to air it gets faster, so away from the normal",
+     "next": "draw the normal at the water surface first"
+    },
+    {
+     "see": "you say that the water magnifies",
+     "means": "the coin may look a bit larger, but that is not why it shows",
+     "next": "what would a straight ray hit?"
+    }
+   ],
+   "safety": "cold water, wipe up spills, empty the cup after | coin away from small children"
+  },
+  {
+   "id": "mend-the-ray",
+   "can": "ray",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a ray meets a mirror at 20° to the normal and leaves at 70° to the normal",
+      "e": "it leaves at 20° to the normal; 70° is the angle to the glass"
+     },
+     {
+      "d": "a ray goes at a slant from air into glass and bends away from the normal",
+      "e": "light is slower in glass, so it bends toward the normal"
+     },
+     {
+      "d": "a ray goes through a flat window pane at a slant and comes out in quite another direction",
+      "e": "it bends toward the normal going in and just as much away going out; it leaves in its old direction, a little shifted"
+     },
+     {
+      "d": "a rough wall: the rays leave in all directions, and a note says that the mirror rule fails here",
+      "e": "at each tiny spot the rule holds; only the normals point in many directions"
+     },
+     {
+      "d": "a ray meets water: all of it goes in, nothing turns back",
+      "e": "part always turns back; that is why you can see trees in a calm lake"
+     }
+    ]
+   },
+   "materials": "paper, ruler, protractor or a folded corner",
+   "setup": "draw this as it is told: “{d}”",
+   "ask": "draw the normal | what is wrong? | draw it anew so that it is right | check with: {e} | write the rule you used in one sentence | make a wrong drawing of your own for a partner to mend",
+   "watch": [
+    {
+     "see": "you have no normal in the drawing",
+     "means": "nearly every slip begins there",
+     "next": "draw it dashed, at right angles to the surface"
+    },
+    {
+     "see": "you say light bends toward the denser stuff",
+     "means": "often so, but speed is what decides",
+     "next": "some oils are less dense than water and yet slower for light"
+    },
+    {
+     "see": "you mend the angle and give no reason",
+     "means": "say equal angles, or slower and faster",
+     "next": "then try the next one"
+    },
+    {
+     "see": "you find two ways of being right",
+     "means": "good: measured from the glass both angles are equal too",
+     "next": "why does everybody agree on the normal? it still works on curved mirrors"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "angle-at-the-mirror",
+  "rule and its limits": "which-way-does-it-bend",
+  "new place": "the-coin-that-comes-back",
+  "find the error": "mend-the-ray"
+ },
+ "left_out": {
+  "Snell and sines": "a later topic",
+  "total reflection": "a later topic; at a great slant from the slower side nothing goes on, so no such angle appears here",
+  "colors in a raindrop": "explainer names them",
+  "mirror pictures": "reflection-of-light",
+  "beams of real light": "left out: no laser, and a flashlight gives no clear ray without a slit"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Refraction",
+  "https://en.wikipedia.org/wiki/Speed_of_light"
+ ],
+ "lines": {
+  "mirror.i1": "what is the angle of reflection?",
+  "mirror.i1.why": "angle of reflection = angle of incidence",
+  "mirror.i2": "what is the angle of reflection?",
+  "mirror.i2.why": "angle of reflection = angle of incidence",
+  "mirror.i3": "what is the angle of reflection?",
+  "mirror.i3.why": "angle of reflection = angle of incidence",
+  "mirror.i4": "what is the angle of reflection?",
+  "mirror.i4.why": "angle of reflection = angle of incidence",
+  "mirror.i5": "at what angle to the normal does the ray leave the mirror?",
+  "mirror.i5.why": "glass and normal make 90°: 90 − 25 = 65; in and out are equal",
+  "mirror.i6": "at what angle to the normal does the ray leave the mirror?",
+  "mirror.i6.why": "glass and normal make 90°: 90 − 50 = 40; in and out are equal",
+  "mirror.i7": "at what angle to the normal does the ray leave the mirror?",
+  "mirror.i7.why": "glass and normal make 90°: 90 − 45 = 45; in and out are equal",
+  "mirror.i8": "at what angle to the normal does the ray leave the mirror?",
+  "mirror.i8.why": "glass and normal make 90°: 90 − 15 = 75; in and out are equal",
+  "mirror.i9": "how wide is the whole angle between the ray in and the ray out?",
+  "mirror.i9.why": "60° on each side of the normal: 120",
+  "mirror.i10": "how wide is the whole angle between the ray in and the ray out?",
+  "mirror.i10.why": "15° on each side of the normal: 30",
+  "mirror.i11": "how wide is the whole angle between the ray in and the ray out?",
+  "mirror.i11.why": "10° on each side of the normal: 20",
+  "mirror.i12": "how wide is the whole angle between the ray in and the ray out?",
+  "mirror.i12.why": "70° on each side of the normal: 140",
+  "mirror.i13": "you want a lamp beam to reach a spot by way of a mirror; which angle of incidence do you need?",
+  "mirror.i13.why": "the normal has to halve the angle: 80 ÷ 2 = 40",
+  "mirror.i14": "you want a lamp beam to reach a spot by way of a mirror; which angle of incidence do you need?",
+  "mirror.i14.why": "the normal has to halve the angle: 110 ÷ 2 = 55",
+  "mirror.i15": "you want a lamp beam to reach a spot by way of a mirror; which angle of incidence do you need?",
+  "mirror.i15.why": "the normal has to halve the angle: 50 ÷ 2 = 25",
+  "mirror.i16": "you want a lamp beam to reach a spot by way of a mirror; which angle of incidence do you need?",
+  "mirror.i16.why": "the normal has to halve the angle: 130 ÷ 2 = 65",
+  "mirror.i17": "a ray hits a mirror head-on and comes straight back; then the mirror is turned. how far off its old path does the ray come back now?",
+  "mirror.i17.why": "the normal turns by 65° too; so 65° in and 65° out: 130",
+  "mirror.i18": "a ray hits a mirror head-on and comes straight back; then the mirror is turned. how far off its old path does the ray come back now?",
+  "mirror.i18.why": "the normal turns by 55° too; so 55° in and 55° out: 110",
+  "mirror.i19": "a ray hits a mirror head-on and comes straight back; then the mirror is turned. how far off its old path does the ray come back now?",
+  "mirror.i19.why": "the normal turns by 10° too; so 10° in and 10° out: 20",
+  "mirror.i20": "a ray hits a mirror head-on and comes straight back; then the mirror is turned. how far off its old path does the ray come back now?",
+  "mirror.i20.why": "the normal turns by 35° too; so 35° in and 35° out: 70",
+  "mirror.i21": "two mirrors stand in a corner at 90°; at what angle to its normal does the ray meet the second one?",
+  "mirror.i21.why": "the two normals stand at 90° to each other: 90 − 20 = 70",
+  "mirror.i22": "two mirrors stand in a corner at 90°; at what angle to its normal does the ray meet the second one?",
+  "mirror.i22.why": "the two normals stand at 90° to each other: 90 − 55 = 35",
+  "mirror.i23": "two mirrors stand in a corner at 90°; at what angle to its normal does the ray meet the second one?",
+  "mirror.i23.why": "the two normals stand at 90° to each other: 90 − 40 = 50",
+  "mirror.i24": "two mirrors stand in a corner at 90°; at what angle to its normal does the ray meet the second one?",
+  "mirror.i24.why": "the two normals stand at 90° to each other: 90 − 75 = 15",
+  "bend": "how does the wave go on? (a number in brackets is the speed of light there, in thousands of km per second)",
+  "bend.t": "it meets the edge at a slant and gets slower",
+  "bend.a": "it meets the edge at a slant and gets faster",
+  "bend.s": "it comes head-on, or its speed does not change",
+  "bend.r1": "it gets slower",
+  "bend.r2": "it gets much slower",
+  "bend.r3": "waves are slower in shallow water; so they line up with the beach",
+  "bend.r4": "half as fast",
+  "bend.r5": "slower in glass and water than in air",
+  "bend.r6": "shallower means slower",
+  "bend.r7": "that is what bending toward the normal means",
+  "bend.r8": "the end that arrives first slows down first",
+  "bend.r9": "it gets faster",
+  "bend.r10": "it gets a little faster",
+  "bend.r11": "faster over deep water",
+  "bend.r12": "it gets faster",
+  "bend.r13": "faster in air, so it leaves flatter",
+  "bend.r14": "sound is faster in warm air",
+  "bend.r15": "that is what bending away from the normal means",
+  "bend.r16": "it gets faster again",
+  "bend.r17": "both sides of the beam slow down at the same moment",
+  "bend.r18": "no change of speed, no bend",
+  "bend.r19": "the whole front slows down together",
+  "bend.r20": "it runs along the normal",
+  "bend.r21": "no change of speed",
+  "bend.r22": "the light does not notice the edge",
+  "bend.r23": "there is no edge on its way",
+  "bend.r24": "the light from it comes up along the normal",
+  "bend.r25": "it gets a little slower",
+  "bend.r26": "it gets slower",
+  "bend.r27": "it gets much faster",
+  "bend.r28": "ripples are faster in deeper water",
+  "bend.r29": "slower, but both sides slow down at the same moment",
+  "bend.r30": "faster, but it came head-on"
+ }
+}

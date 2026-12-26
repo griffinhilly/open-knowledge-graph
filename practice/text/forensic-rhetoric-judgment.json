@@ -1,0 +1,207 @@
+{
+ "title": "Forensic Rhetoric and Judicial Argument",
+ "intro": "You are learning to argue about the past: what happened, and was it just? You sort what was seen from what was concluded or told.",
+ "errors": {
+  "takes-a-conclusion-for-a-sight": {
+   "means": "You called a conclusion something seen. It may have felt like a memory.",
+   "next": "Ask what exactly the eyes or ears took in."
+  },
+  "takes-a-sight-for-a-conclusion": {
+   "means": "You called something seen a conclusion. A witness does not always add a thought.",
+   "next": "Ask whether a camera or a recorder could have caught it."
+  },
+  "overlooks-the-other-teller": {
+   "means": "Another person told this to the witness. The words only sound sure.",
+   "next": "Ask who was there, the witness or somebody else."
+  },
+  "hears-a-report-that-is-not-there": {
+   "means": "You saw a report where there is none. Not all talk is a report.",
+   "next": "Ask whether the witness heard the event itself or a story about it."
+  },
+  "goes-beyond-the-traces": {
+   "means": "This says more than the traces do. It fills a gap with a likely story.",
+   "next": "Name one other way in which the same trace could arise."
+  },
+  "misses-what-does-follow": {
+   "means": "This denies what the traces show. You may have been too careful.",
+   "next": "Read the traces once more, for some things do follow."
+  }
+ },
+ "tasks": {
+  "saw-concluded-or-was-told": {
+   "title": "Saw, concluded or was told?",
+   "about": "You tell what a witness saw, concluded or heard from somebody else."
+  },
+  "what-do-the-traces-carry": {
+   "title": "What do the traces show?",
+   "about": "You find what follows from the traces and where a step is missing."
+  },
+  "two-stories-one-set-of-traces": {
+   "title": "Two stories, one set of traces",
+   "materials": "paper and a pencil",
+   "setup": "The case: {c}.\nWhat is known: {e}.",
+   "say": "Write four sentences in which somebody did wrong. Use every trace.\nWrite a second story with the same traces in which nobody did wrong.\nUnderline each sentence that no trace carries.\nFind a question whose answer fits only one story.\nAlone, read both aloud and check each trace. A partner can choose the likelier story and name the trace that decided it.\nDoes more evidence always settle a case? Find an example where it would not.",
+   "watch": [
+    {
+     "see": "If your second story leaves out a trace:",
+     "means": "That trace is the interesting one.",
+     "next": "Build the story around it."
+    },
+    {
+     "see": "If your question fits both stories:",
+     "means": "It does not part them.",
+     "next": "Ask about a trace that you underlined."
+    },
+    {
+     "see": "If you grow fond of the first story:",
+     "means": "That happens to nearly everybody.",
+     "next": "Write the second one as if you were paid for it."
+    },
+    {
+     "see": "If both stories need luck:",
+     "means": "More facts are missing.",
+     "next": "Write down what you would ask next."
+    }
+   ]
+  },
+  "speak-for-one-side-then-the-other": {
+   "title": "One side, then the other",
+   "materials": "nothing; a timer helps",
+   "setup": "A made-up court hears this case:\n{c}.\nYou may speak, sign or write.",
+   "say": "Speak one minute against. Say what happened and why it was wrong, for example:\n“{a}”\nSpeak one minute in defense. Accept or doubt the facts, then say how to see them, for example:\n“{d}”\nUse “because” at least twice.\nDid you argue whether it happened, what it was, or whether it was right?\nNow be the judge. Give your judgment in two sentences with the deciding reason.\nA partner can take one role; then swap.",
+   "watch": [
+    {
+     "see": "If your defense denies everything:",
+     "means": "That is allowed, but then the traces must fit.",
+     "next": "Try “Yes, it happened, and here is why.”"
+    },
+    {
+     "see": "If you judged the person, not the deed:",
+     "means": "Courts are asked about the deed.",
+     "next": "Say what was done."
+    },
+    {
+     "see": "If one side has no good reason:",
+     "means": "That is rare.",
+     "next": "Look at what the accused could know, and begin with “From where she stood.”"
+    },
+    {
+     "see": "If you used a trick to win:",
+     "means": "A listener who notices it trusts you less.",
+     "next": "Say it straight and test whether it still works."
+    }
+   ],
+   "safety": "Use the made-up cases only, not a real charge against somebody you know.",
+   "values": {
+    "she went in without being asked and broke a chair": "She went in without being asked and broke a chair.",
+    "the door was open and she was lost and hungry": "The door was open, and she was lost and hungry.",
+    "he tricked the crow with words he did not mean": "He tricked the crow with words that he did not mean.",
+    "he took nothing by force; the crow opened its beak itself": "He took nothing by force, since the crow opened its beak itself.",
+    "it knew that the cream was not for cats": "It knew that the cream was not for cats.",
+    "somebody left the cream where a cat walks": "Somebody left the cream where a cat walks."
+   }
+  }
+ },
+ "lines": {
+  "witness.s1": "The witness saw the boy put the cup there.",
+  "witness.s2": "The witness heard the glass and the voices.",
+  "witness.s3": "The witness saw the light in the shed.",
+  "witness.s4": "The witness saw her drop the bag and run.",
+  "witness.s5": "The witness saw the mud; where it came from is not said.",
+  "witness.s6": "The witness heard these words from his own mouth.",
+  "witness.s7": "The witness saw the open door; who opened it is not said.",
+  "witness.s8": "The witness heard the barking and counted it.",
+  "witness.s9": "The witness saw the empty box on the floor.",
+  "witness.s10": "The witness saw the two people from the window.",
+  "witness.s11": "The witness saw the hands of the clock.",
+  "witness.s12": "The witness saw her tear the letter and keep the pieces.",
+  "witness.c1": "The cup was seen; the wish to annoy was concluded.",
+  "witness.c2": "The voices were heard; the thieves were concluded.",
+  "witness.c3": "The lamp was seen; the work was concluded.",
+  "witness.c4": "The running was seen; the guilt was concluded.",
+  "witness.c5": "The mud was seen; the visit to the garden was concluded.",
+  "witness.c6": "The promise was heard; what he meant was concluded.",
+  "witness.c7": "The open door was seen; the forgetting was concluded.",
+  "witness.c8": "The bark was heard; the stranger was concluded.",
+  "witness.c9": "The box was seen; the hurry was concluded.",
+  "witness.c10": "The ladder was seen; the plan to paint was concluded.",
+  "witness.c11": "The wrong time was seen; the storm as its cause was concluded.",
+  "witness.c12": "The tearing was seen; the wish to hide something was concluded.",
+  "witness.r1": "The sister saw it, not the witness.",
+  "witness.r2": "The neighbor heard it, not the witness.",
+  "witness.r3": "Ruth saw it, not the witness.",
+  "witness.r4": "The driver saw it, not the witness.",
+  "witness.r5": "People in the shop say it, not the witness.",
+  "witness.r6": "Nobody knows who heard it, and the witness did not.",
+  "witness.r7": "The cousin saw it, not the witness.",
+  "witness.r8": "The people on the street say it, not the witness.",
+  "witness.r9": "The guard saw it, not the witness.",
+  "witness.r10": "The father saw it, not the witness.",
+  "witness.r11": "Lu saw it, not the witness.",
+  "witness.r12": "The friend knew it, not the witness.",
+  "witness": "A witness speaks. What kind of sentence is this?",
+  "witness.s": "A camera or a recorder on the spot would have caught the same.",
+  "witness.c": "The witness adds a thought about a cause, an aim or a feeling; no camera shows that.",
+  "witness.r": "The witness was not there and passes on what another person said.",
+  "traces.i1": "What do these traces show, and no more?",
+  "traces.i1.why": "The prints reach the office; who opened it, and when the prints were made, is not shown.",
+  "traces.i2": "What do these traces show, and no more?",
+  "traces.i2.why": "He may have brought it back without a note.",
+  "traces.i3": "What do these traces show, and no more?",
+  "traces.i3.why": "A person may have sat on the blanket and eaten them.",
+  "traces.i4": "What do these traces show, and no more?",
+  "traces.i4.why": "The film shows her coming in, not the fall.",
+  "traces.i5": "What do these traces show, and no more?",
+  "traces.i5.why": "One can be sorry for a thing that one did not do.",
+  "traces.i6": "What do these traces show, and no more?",
+  "traces.i6.why": "Blue alone does not pick out one car.",
+  "traces.i7": "What do these traces show, and no more?",
+  "traces.i7.why": "A common mistake can be made twice, each time alone.",
+  "traces.i8": "What do these traces show, and no more?",
+  "traces.i8.why": "Sleep is one story; a walk in another wing is another.",
+  "traces.i9": "What do these traces show, and no more?",
+  "traces.i9.why": "A pipe or a mop could also have done it.",
+  "traces.i10": "What do these traces show, and no more?",
+  "traces.i10.why": "He may have left it there on Thursday or lent it to somebody.",
+  "traces.i11": "What do these traces show, and no more?",
+  "traces.i11.why": "Distance and poor light make a color unsure; her report is still a report.",
+  "traces.i12": "What do these traces show, and no more?",
+  "traces.i12.why": "It may have been torn when it was packed.",
+  "traces.i13": "What do these traces show, and no more?",
+  "traces.i13.why": "The first set exists too, and a set can be borrowed.",
+  "traces.i14": "What do these traces show, and no more?",
+  "traces.i14.why": "Fast to the eye is no number.",
+  "traces.i15": "What do these traces show, and no more?",
+  "traces.i15.why": "The letter fits two names.",
+  "traces.i16": "What do these traces show, and no more?",
+  "traces.i16.why": "Warm at eight means on within the last hour, not that anyone was there.",
+  "traces.i17": "What do these traces show, and no more?",
+  "traces.i17.why": "The other two may have eaten pie as well, and food can spoil without a poisoner.",
+  "traces.i18": "What do these traces show, and no more?",
+  "traces.i18.why": "Anyone can type a name.",
+  "traces.i19": "What do these traces show, and no more?",
+  "traces.i19.why": "The dog may have slept or been away, or there was no visitor.",
+  "traces.i20": "What do these traces show, and no more?",
+  "traces.i20.why": "A second helping or a slip would also explain it.",
+  "traces.i21": "What do these traces show, and no more?",
+  "traces.i21.why": "A strong wish is no deed.",
+  "traces.i22": "What do these traces show, and no more?",
+  "traces.i22.why": "The stamp shows the platform, not the seat.",
+  "traces.i23": "What do these traces show, and no more?",
+  "traces.i23.why": "He may have picked it up, or been cleaning it.",
+  "traces.i24": "What do these traces show, and no more?",
+  "traces.i24.why": "One owner may not have closed the lock.",
+  "traces.i25": "What do these traces show, and no more?",
+  "traces.i25.why": "The cup may have been moved by somebody else, or stood on the desk.",
+  "traces.i26": "What do these traces show, and no more?",
+  "traces.i26.why": "Someone else may have held the phone.",
+  "traces.i27": "What do these traces show, and no more?",
+  "traces.i27.why": "Neither the hand nor the month is shown.",
+  "traces.i28": "What do these traces show, and no more?",
+  "traces.i28.why": "They may have talked about it, or heard the same report; worth asking.",
+  "traces.i29": "What do these traces show, and no more?",
+  "traces.i29.why": "A blow from inside is likely, but not sure; who struck it, and why, stays open.",
+  "traces.i30": "What do these traces show, and no more?",
+  "traces.i30.why": "She may have left, or been ticked by habit."
+ }
+}

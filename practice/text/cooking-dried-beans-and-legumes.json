@@ -1,0 +1,146 @@
+{
+ "title": "Dried beans and lentils",
+ "intro": "You are learning how dry beans become soft and safe to eat, and how to plan the time.",
+ "errors": {
+  "skips-the-boil": {
+   "means": "You may think that soft means safe.",
+   "next": "Ask yourself: when did the pot boil hard, and for how long?"
+  },
+  "heat-mends-all": {
+   "means": "You may think only of living germs.",
+   "next": "Ask yourself: how long was it warm? some germs leave a poison that stays."
+  },
+  "sees-danger-everywhere": {
+   "means": "You may carry the rule for dry kidney beans over to canned beans or lentils.",
+   "next": "Ask yourself: dry or canned? which bean? did it boil hard?"
+  },
+  "misses-the-acid": {
+   "means": "You may think of taste only.",
+   "next": "Taste words help: what in this pot is sour?"
+  },
+  "misses-the-start": {
+   "means": "You may look at the last step only.",
+   "next": "Go back to the dry bean and tell its day from the start."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "safe-pot": {
+   "title": "Safe pot?",
+   "about": "This checks that you can tell whether a pot of beans is safe to serve."
+  },
+  "why-so-hard": {
+   "title": "What went wrong?",
+   "about": "This checks that you can give the likeliest reason for hard or broken beans."
+  },
+  "plan-it-backward": {
+   "title": "Plan it backward",
+   "materials": "Paper and a pencil",
+   "setup": "Plan this dish on paper. A grown-up would cook it.\n{dish}",
+   "say": "Begin at the end and go back: serve, simmer, hard boil, fresh water, soak. Write the clock time beside each step. Where is fresh water needed? What can go in only at the end, because it is sour? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you began with the meal and went back:",
+     "means": "That is how cooks plan.",
+     "next": "Add ten minutes of spare time."
+    },
+    {
+     "see": "If you soaked the lentils:",
+     "means": "It does no harm, but they do not need it.",
+     "next": "Save the hours."
+    },
+    {
+     "see": "If you treated canned beans like dry ones:",
+     "means": "They were cooked in the can.",
+     "next": "Cross out two steps."
+    },
+    {
+     "see": "If the hard boil is missing:",
+     "means": "For kidney beans it is the step that takes out the poison.",
+     "next": "Put it in: 30 minutes, in fresh water."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "chili with dry red kidney beans, on the table at 6:00 in the evening; simmer about 75 minutes": "Chili with dry red kidney beans, on the table at 6:00 in the evening.\nSimmer about 75 minutes.",
+    "hard boil at the latest 4:15 to 4:45, simmer until 6:00, soaking from 11:00 in the morning or the night before": "Hard boil at the latest 4:15 to 4:45, simmer until 6:00, soaking from 11:00 in the morning or the night before.",
+    "white bean soup with dry cannellini beans, at 1:00 at noon; simmer about 60 minutes": "White bean soup with dry cannellini beans, at 1:00 at noon.\nSimmer about 60 minutes.",
+    "simmer from 12:00, hard boil from 11:30, drained and in fresh water on the stove by 11:15; soaking from the night before, or from 6:15 in the morning at the latest: that is 5 hours, the least that is needed": "Simmer from 12:00, hard boil from 11:30, drained and in fresh water on the stove by 11:15.\nSoaking from the night before, or from 6:15 in the morning at the latest: that is 5 hours, the least that is needed.",
+    "lentil soup, at 7:00 in the evening; simmer about 30 minutes": "Lentil soup, at 7:00 in the evening.\nSimmer about 30 minutes.",
+    "no soaking; rinse; on the stove about 6:20": "No soaking.\nRinse.\nOn the stove about 6:20.",
+    "a salad with canned kidney beans, at 6:00 in the evening": "A salad with canned kidney beans, at 6:00 in the evening.",
+    "no soaking and no boiling: rinse, dress, keep cold": "No soaking and no boiling: rinse, dress, keep cold."
+   }
+  },
+  "stop-that-recipe": {
+   "title": "Stop that recipe",
+   "materials": "Paper; a partner if you like",
+   "setup": "You read this post:\n{post}",
+   "say": "Which step is missing? Write a comment of three or four sentences. Say what can happen, why, and how to do it right. Stay polite, because the writer means well. Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you gave the reason and the repair:",
+     "means": "That is a comment people can use.",
+     "next": "Add the easy way out: a can."
+    },
+    {
+     "see": "If you wrote only “dangerous!”:",
+     "means": "Nobody learns what to change.",
+     "next": "Name the step and the minutes."
+    },
+    {
+     "see": "If you warned about all beans:",
+     "means": "Red and white kidney beans are the worst case. Lentils and canned beans are not.",
+     "next": "Name the bean."
+    },
+    {
+     "see": "If you mixed it up with germs:",
+     "means": "This poison is part of the bean itself.",
+     "next": "Say why 165°F (74°C) is not enough here."
+    }
+   ],
+   "safety": "Paper only. Nobody eats a bean to test it. If somebody ate raw or undercooked kidney beans, or feels sick after beans, tell a grown-up. Call Poison Help, 1-800-222-1222.",
+   "values": {
+    "it never boils; soak 5 hours or more, new water, 30 minutes of hard boil, then simmer on the stove until soft; or use canned beans in the slow cooker": "It never boils.\nSoak 5 hours or more, new water, 30 minutes of hard boil, then simmer on the stove until soft.\nOr use canned beans in the slow cooker.",
+    "two minutes are not 30; the quick soak is not for kidney beans": "Two minutes are not 30.\nThe quick soak is not for kidney beans.",
+    "soaking does not destroy the poison; use canned beans": "Soaking does not destroy the poison.\nUse canned beans.",
+    "a few undercooked beans can make you sick; press a cooled one with a fork, taste only when it is soft all through and has boiled 30 minutes": "A few undercooked beans can make you sick.\nPress a cooled one with a fork, taste only when it is soft all through and has boiled 30 minutes."
+   }
+  }
+ },
+ "lines": {
+  "poison": "You read how this pot was made. Can it be served? Tap one. Then tap the check mark.",
+  "why": "The beans did not turn out well. What is the likeliest reason? Tap one. Then tap the check mark.",
+  "poison.y": "The poison is gone: the beans were boiled hard long enough, or they were cooked in the can.",
+  "poison.n": "Dry kidney beans, red or white, need 5 hours of soaking, fresh water and a hard boil for 30 minutes.",
+  "poison.c": "Cooked beans are out of the cold for at most 2 hours, 1 hour above 90°F (32°C). Heating again does not mend it.",
+  "poison.w1": "Canned beans were cooked in the can, so the slow cooker may warm them.",
+  "poison.w2": "Canned beans are already cooked and need no more heat.",
+  "poison.w3": "Lentils hold far less of this poison, and boiling until soft is enough.",
+  "poison.w4": "Canned beans are already cooked.",
+  "poison.w5": "Canned beans are already cooked. The 20 minutes are for the taste.",
+  "poison.w6": "Split peas need no soaking. Boiled until soft, they are ready.",
+  "poison.w7": "Canned chickpeas are already cooked.",
+  "poison.w8": "Soaking alone does not destroy the poison.",
+  "poison.w9": "White kidney beans hold the same poison, and a slow cooker may stay too cool.",
+  "poison.w10": "165°F (74°C) kills germs, but this poison needs real boiling.",
+  "poison.w11": "Soft is not the sign. The pot never boiled.",
+  "poison.w12": "2 minutes of boiling do not destroy the poison.",
+  "poison.w13": "Sprouting does not remove the poison.",
+  "poison.w14": "Tasting too early is how people get sick. Four or five beans can be enough.",
+  "poison.w15": "Above 90°F (32°C) the limit is one hour.",
+  "poison.w16": "Lemon juice on top does not undo hours in the warm.",
+  "why.a": "Acid keeps the walls of the bean cells firm. So tomatoes, vinegar and lemon come in when the beans are soft.",
+  "why.s": "A dry bean must take up water to its middle. Short soaking, old beans or a short simmer leave a hard core.",
+  "why.b": "After the hard boil at the start, a gentle simmer keeps the skins whole.",
+  "why.w1": "Very old beans take up water badly, and some never soften.",
+  "why.w2": "Without a simmer the middle never got its time.",
+  "why.w3": "The top beans lay dry. Soaking needs plenty of water.",
+  "why.w4": "Old beans need longer, so a mixed pot is never done all at once.",
+  "why.w5": "The hard boil makes them safe. Softness needs the simmer after it.",
+  "why.w6": "30 minutes of hard boil are for safety. The rest is a simmer."
+ }
+}

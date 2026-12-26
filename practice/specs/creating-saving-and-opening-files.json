@@ -1,0 +1,791 @@
+{
+ "topic": "creating-saving-and-opening-files",
+ "learner": "self",
+ "understand": {
+  "two": "while you write, there are two versions: the one in the open window (in working memory) and the file in storage",
+  "save": "saving makes the file equal to the window; it has a name and a place",
+  "as": "Save as makes a second file, and you go on in the new one",
+  "auto": "some programs save by themselves, often only for files online; others keep rescue copies every few minutes; look which one yours does",
+  "mistakes": "a program that saves by itself saves your mistakes too: use Undo or the version history"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "says where a piece of work is at this moment"
+  },
+  "line": {
+   "claim": "transfer",
+   "does": "follows a row of steps and says what is in which file"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "finds how much work can be lost and what limits it"
+  },
+  "act": {
+   "claim": "produce",
+   "does": "acts a program out with paper and shows a trap"
+  }
+ },
+ "errors": {
+  "thinks-the-window-is-the-file": {
+   "looks": "takes what is on the screen for saved",
+   "suggests": "one sees it, so it seems to be there",
+   "next": "ask: when was the file last made equal to the window?"
+  },
+  "thinks-all-is-lost": {
+   "looks": "thinks that nothing is left",
+   "suggests": "a crash takes the window, not the file",
+   "next": "ask: what was in the file at the last saving?"
+  },
+  "mixes-close-and-save": {
+   "looks": "takes closing, minimizing or printing for saving",
+   "suggests": "the work seems finished then",
+   "next": "ask: did the file get anything new by that?"
+  },
+  "forgets-the-switch": {
+   "looks": "forgets that after Save as you work in the new file",
+   "suggests": "the window looks the same as before",
+   "next": "read the name at the top of the window"
+  },
+  "trusts-every-autosave": {
+   "looks": "relies on automatic saving",
+   "suggests": "some programs do it, some only online, some every ten minutes",
+   "next": "ask: how do you know that this program does it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "window-file-or-both",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mem",
+    "groups": {
+     "w": "only in the open window",
+     "f": "only in the file",
+     "b": "in both"
+    },
+    "items": [
+     {
+      "t": "You type the first three lines of a new letter. It has no name yet.",
+      "g": "w",
+      "e": {
+       "f": "thinks-the-window-is-the-file",
+       "b": "thinks-the-window-is-the-file"
+      }
+     },
+     {
+      "t": "You saved at four o’clock and have added a verse since. The verse?",
+      "g": "w",
+      "e": {
+       "f": "thinks-the-window-is-the-file",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You print the page without having saved it.",
+      "g": "w",
+      "e": {
+       "f": "thinks-the-window-is-the-file",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "You make the window small and open another program. You had not saved.",
+      "g": "w",
+      "e": {
+       "f": "thinks-the-window-is-the-file",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You copy a paragraph from the web into your unsaved text.",
+      "g": "w",
+      "e": {
+       "f": "thinks-the-window-is-the-file",
+       "b": "thinks-the-window-is-the-file"
+      }
+     },
+     {
+      "t": "You undo a deletion, and a sentence comes back that you had typed after saving.",
+      "g": "w",
+      "e": {
+       "f": "thinks-the-window-is-the-file",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You pressed Save, and a message says: “Not saved: the drive is full.”",
+      "g": "w",
+      "e": {
+       "f": "thinks-the-window-is-the-file",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You close the laptop’s lid for a minute with an unsaved text. It wakes up again and shows the text.",
+      "g": "w",
+      "e": {
+       "f": "thinks-the-window-is-the-file",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "You saved, closed the window and went to lunch.",
+      "g": "f",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You open a saved story, delete its last page in the window, and do not save. The last page?",
+      "g": "f",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The program crashed one second after you saved.",
+      "g": "f",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "You restart the computer. Your text was saved before.",
+      "g": "f",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "b": "thinks-the-window-is-the-file"
+      }
+     },
+     {
+      "t": "You replace the word “lake” by “river” in the window and do not save. The word “lake”?",
+      "g": "f",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Your friend has your saved poem on a USB drive in a pocket.",
+      "g": "f",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "b": "thinks-the-window-is-the-file"
+      }
+     },
+     {
+      "t": "You saved a list yesterday, and have not opened it today.",
+      "g": "f",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "b": "thinks-the-window-is-the-file"
+      }
+     },
+     {
+      "t": "You close the window and answer “Don’t save”. The part you had saved an hour ago?",
+      "g": "f",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "You press Save and do nothing more.",
+      "g": "b",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "f": "mixes-close-and-save"
+      }
+     },
+     {
+      "t": "You open a saved letter and only read it.",
+      "g": "b",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "f": "mixes-close-and-save"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "You saved, then moved the pointer about and scrolled down.",
+      "g": "b",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "f": "mixes-close-and-save"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "You saved, then typed a word and removed it again by Undo. The rest of the text?",
+      "g": "b",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "f": "mixes-close-and-save"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "You press Save three times in a row.",
+      "g": "b",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "f": "mixes-close-and-save"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "You use Save as with a new name and stop there. The text?",
+      "g": "b",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "f": "mixes-close-and-save"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "You press Ctrl and S on Windows, or Command and S on a Mac, right after the last word.",
+      "g": "b",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "f": "mixes-close-and-save"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "You save, and then the internet goes down. The file lies on your own device.",
+      "g": "b",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "f": "mixes-close-and-save"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "You press Close by mistake, then Cancel at the question “Save changes?”. You have never saved this text.",
+      "g": "w",
+      "e": {
+       "f": "thinks-the-window-is-the-file",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "You saved a letter, then typed a last line and left the window open all night. The last line?",
+      "g": "w",
+      "e": {
+       "f": "thinks-the-window-is-the-file",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "Your saved story lies in the folder School. The program is not running.",
+      "g": "f",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "The power failed just after you had saved. The computer is still off.",
+      "g": "f",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "b": "thinks-the-window-is-the-file"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "You open a saved poem and zoom in, so that the words look larger.",
+      "g": "b",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "f": "mixes-close-and-save"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "You saved, then copied a line and have not pasted it anywhere.",
+      "g": "b",
+      "e": {
+       "w": "thinks-all-is-lost",
+       "f": "mixes-close-and-save"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-in-the-file",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "line",
+    "items": [
+     {
+      "id": "i1",
+      "show": "trip.txt holds: “tent”. You open it, add “rope”, press Save, add “lamp”. The power fails.",
+      "a": "tent, rope",
+      "no": {
+       "tent, rope, lamp": "thinks-the-window-is-the-file",
+       "tent": "thinks-all-is-lost"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "trip.txt holds: “tent”. You open it, add “rope”, and use Save as: trip2.txt. You add “lamp” and press Save.",
+      "a": "tent",
+      "no": {
+       "tent, rope": "forgets-the-switch",
+       "tent, rope, lamp": "forgets-the-switch"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "trip.txt holds: “tent”. You open it, add “rope”, and use Save as: trip2.txt. You add “lamp” and press Save.",
+      "a": "tent, rope, lamp",
+      "no": {
+       "rope, lamp": "forgets-the-switch",
+       "tent, rope": "forgets-the-switch"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "list.txt holds: “milk, eggs”. You open it, delete “eggs”, press Save, and close it.",
+      "a": "milk",
+      "no": {
+       "milk, eggs": "thinks-the-window-is-the-file",
+       "nothing": "thinks-all-is-lost"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "list.txt holds: “milk, eggs”. You open it, delete everything, press Undo once, press Save.",
+      "a": "milk, eggs",
+      "no": {
+       "nothing": "thinks-all-is-lost",
+       "milk": "mixes-close-and-save"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You press Save at 3:00, 3:20 and 3:50. At 4:00 the program crashes. It keeps no rescue copies.",
+      "a": "ten minutes",
+      "no": {
+       "an hour": "thinks-all-is-lost",
+       "nothing": "trusts-every-autosave"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A program makes a rescue copy every 10 minutes, the last one at 3:40. You last pressed Save at 3:10. Crash at 3:47.",
+      "a": "seven minutes",
+      "no": {
+       "thirty-seven minutes": "thinks-all-is-lost",
+       "nothing": "trusts-every-autosave"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The same case: rescue copy at 3:40, saved at 3:10, crash at 3:47. This time the rescue copy cannot be opened.",
+      "a": "thirty-seven minutes",
+      "no": {
+       "seven minutes": "trusts-every-autosave",
+       "all of it": "thinks-all-is-lost"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "An online text program shows “Saved”. You delete a page by mistake, and it shows “Saved” again.",
+      "a": "in an older version",
+      "no": {
+       "nowhere, saved is saved": "thinks-all-is-lost",
+       "in the file on your desktop": "thinks-the-window-is-the-file"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Word on a laptop. The file lies on the laptop, not online. You think: it saves by itself.",
+      "a": "AutoSave works for files in OneDrive or SharePoint",
+      "no": {
+       "AutoSave works everywhere and at any time": "trusts-every-autosave",
+       "Word can never save by itself": "mixes-close-and-save"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You open an invitation for Ana and change the name to Ben. You press Save. You wanted to keep both.",
+      "a": "only the one for Ben",
+      "no": {
+       "both, side by side": "forgets-the-switch",
+       "only the one for Ana": "thinks-the-window-is-the-file"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You want an invitation for each of ten people, all from the same text.",
+      "a": "make a copy with a new name",
+      "no": {
+       "press Save twice": "mixes-close-and-save",
+       "close the window without saving": "mixes-close-and-save"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "poem.txt is open in two windows. In the first you add “rain” and save. In the second you add “wind” and save.",
+      "a": "the poem with wind",
+      "no": {
+       "the poem with rain and wind": "thinks-the-window-is-the-file",
+       "the poem with rain": "thinks-the-window-is-the-file"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A window asks: “Save changes? Save / Don’t save / Cancel.” You are not sure whether you changed something by mistake.",
+      "a": "Cancel",
+      "no": {
+       "Don’t save": "mixes-close-and-save",
+       "Save": "thinks-the-window-is-the-file"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You opened a file just to read it. When you close it, the program asks whether to save changes.",
+      "a": "you touched a key",
+      "no": {
+       "the file has changed by itself overnight": "thinks-the-window-is-the-file",
+       "the file has been lost": "thinks-all-is-lost"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You save your talk on a school computer in the folder Temporary. A note says: “Emptied each night.”",
+      "a": "gone",
+      "no": {
+       "in the window": "thinks-the-window-is-the-file",
+       "in the program": "trusts-every-autosave"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A new file. You press Save for the first time.",
+      "a": "it needs a name and a place",
+      "no": {
+       "it wants to know who you are and what you will do with it": "mixes-close-and-save",
+       "it asks for an extension and a password": "mixes-close-and-save"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The second time you press Save, nothing seems to happen.",
+      "a": "it saved to the same name and place",
+      "no": {
+       "the saving failed without a word": "thinks-all-is-lost",
+       "it made a second file that you must look for": "forgets-the-switch"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "At the top of the window stands: “story_v02 – not saved”.",
+      "a": "which file it is, and that it lacks something",
+      "no": {
+       "that the file is empty": "thinks-all-is-lost",
+       "that version 1 has been deleted": "thinks-all-is-lost"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You type in an online text program on a train. The connection breaks. It shows “Offline”.",
+      "a": "wait until it says saved, or copy the text elsewhere",
+      "no": {
+       "close it, online programs lose nothing": "trusts-every-autosave",
+       "shut the device down quickly": "mixes-close-and-save"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You fill in a long form on a website. After an hour you press Send, and an error comes.",
+      "a": "writing it in a text file first",
+      "no": {
+       "typing faster": "mixes-close-and-save",
+       "a larger window": "mixes-close-and-save"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You save every five minutes. A friend saves once an hour. Both computers fail at a random moment.",
+      "a": "about twelve times as much",
+      "no": {
+       "the same, a crash is a crash": "thinks-all-is-lost",
+       "about twice as much": "thinks-the-window-is-the-file"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "report.docx is on a USB drive. You open it, write, press Save, and pull the drive out at once.",
+      "a": "the saving was not finished",
+      "no": {
+       "the text goes back into the window": "thinks-the-window-is-the-file",
+       "the drive forgets its name": "mixes-close-and-save"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You sent essay.docx to your teacher at noon. At one you mend a line and press Save.",
+      "a": "the text from noon",
+      "no": {
+       "the text from one o’clock": "thinks-the-window-is-the-file",
+       "nothing, the file was changed": "thinks-all-is-lost"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You save a file as letter.txt in School. A letter.txt is there already, and the program asks: “Replace?”",
+      "a": "the older letter is gone",
+      "no": {
+       "both lie side by side": "forgets-the-switch",
+       "the two texts are joined": "forgets-the-switch"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "be-the-program",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "type lake\nSave\ntype boat\ncrash",
+      "r": "the envelope holds: lake"
+     },
+     {
+      "o": "type lake\nSave\nSave as second\ntype boat\nSave",
+      "r": "two sheets are in the envelope: lake; and lake, boat"
+     },
+     {
+      "o": "type lake\nSave\ndelete lake\nSave\nUndo",
+      "r": "the window shows lake, the envelope holds an empty sheet: one more Save is needed"
+     },
+     {
+      "o": "type lake\nSave\ntype boat\nclose: Don’t save\nopen",
+      "r": "window and envelope hold: lake"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, a pencil, an eraser, an envelope",
+   "setup": "the sheet on the table is the window, the envelope is the storage | Save means: copy what stands in the window onto a sheet and put it into the envelope; the older sheet of that name comes out | Save as means: a sheet with a new name; the old one stays; from then on you work on the new one | crash means: tear up the window | orders:\n{o}",
+   "ask": "before you begin, bet: what will be in the envelope at the end? | carry out the orders, one after the other; think nothing up | compare: {r} | alone: read an order, carry it out, cross it off; with a partner one gives orders and the other is the program | now invent four orders after which most people would bet wrongly | what is the shortest order that would have saved the lost word?",
+   "watch": [
+    {
+     "see": "puts boat into the envelope without being told to save",
+     "means": "the window and the file melt into one",
+     "next": "ask: which order put it there?"
+    },
+    {
+     "see": "after Save as goes on in the old sheet",
+     "means": "a common slip on screens too",
+     "next": "write the name at the top of the window sheet"
+    },
+    {
+     "see": "takes Undo for a kind of Save",
+     "means": "Undo changes the window only",
+     "next": "open the envelope and look"
+    },
+    {
+     "see": "your trap works on everybody",
+     "means": "good: you know where the thought slips",
+     "next": "write in one sentence what the trap is"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-much-can-you-lose",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "saved at 2:00, 2:15, 2:30, 2:45; no rescue copies",
+      "w": "15 minutes, just before the next saving"
+     },
+     {
+      "p": "saved at 2:00 and at 3:00; rescue copies every 10 minutes",
+      "w": "10 minutes if the rescue works; an hour if it does not"
+     },
+     {
+      "p": "an online program that saves every few seconds; the connection was away from 2:20 to 2:50",
+      "w": "up to 30 minutes, if the program does not keep the text on the device"
+     },
+     {
+      "p": "saved after each paragraph; the paragraphs took 3, 12, 5 and 20 minutes",
+      "w": "20 minutes, at the end of the longest one"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a ruler",
+   "setup": "draw a line for the time from 2:00 to 3:00 and mark each saving: {p}",
+   "ask": "choose a moment at which the power fails: how much is lost? | find the worst moment | compare: at worst {w} | write a rule: what can be lost at most is ... | does the rule also hold when the drive itself breaks? what is missing then? | make a plan for a task of three hours that loses five minutes at most and does not disturb you much",
+   "watch": [
+    {
+     "see": "says: at worst everything",
+     "means": "only if it was never saved, or the storage fails",
+     "next": "point at the last mark on the line"
+    },
+    {
+     "see": "wants to save every second",
+     "means": "possible for a program, tiring for you",
+     "next": "tie it to something: after each paragraph"
+    },
+    {
+     "see": "relies on the rescue copy alone",
+     "means": "it helps after a crash, and not each time",
+     "next": "write both numbers: with it and without it"
+    },
+    {
+     "see": "notices that a broken drive takes the file too",
+     "means": "right: saving does not replace a second copy elsewhere",
+     "next": "add a line for the copy"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names and folders": "file-naming-and-organization-practices, file-management-and-organization",
+  "second copies": "backup-and-data-protection",
+  "which button": "saving-and-opening-files"
+ },
+ "jobs": {
+  "counterexample": "how-much-can-you-lose: does the rule hold when the drive breaks?",
+  "find the error": "what-is-in-the-file",
+  "new use": "what-is-in-the-file: forms, two windows, sent copies",
+  "produce": "be-the-program"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/office/help-protect-your-files-in-case-of-a-crash-551c29b1-6a4b-4415-a3ff-a80415b92f99",
+  "https://support.google.com/docs/answer/190843"
+ ],
+ "lines": {
+  "mem": "this program does not save by itself. where are the words now?",
+  "mem.w": "they were typed or changed after the last saving",
+  "mem.f": "the file has them, and the window does not",
+  "mem.b": "since the last saving nothing has changed in the window",
+  "mem.w2": "the verse came after the saving",
+  "mem.w3": "a print is on paper; the file did not get anything",
+  "mem.w4": "small or large, it is the same window",
+  "mem.w6": "it was never in the file",
+  "mem.w7": "the message says that it failed",
+  "mem.w8": "asleep, the working memory keeps power; the file still knows nothing",
+  "mem.w9": "the window is gone, the file is there",
+  "mem.w10": "the file still has it; the window does not",
+  "mem.w11": "the window went, the file has all of it",
+  "mem.w13": "the file does not know of the change",
+  "mem.w16": "don’t save concerns only what came after the last saving",
+  "mem.w18": "opening brings a copy into the window",
+  "mem.w19": "scrolling changes nothing in the text",
+  "mem.w20": "the window is as it was at the saving",
+  "mem.w21": "the second and third time there is nothing new",
+  "mem.w22": "the window now belongs to the new file, and the two are equal",
+  "mem.w23": "the short way to Save",
+  "mem.w24": "a file on the device does not need the internet",
+  "line.i1": "what does trip.txt hold?",
+  "line.i1.why": "lamp came after the last saving",
+  "line.i2": "what does trip.txt hold?",
+  "line.i2.why": "rope was only in the window when the second file was made; Save went to trip2.txt",
+  "line.i3": "what does trip2.txt hold?",
+  "line.i3.why": "after Save as you go on in the new file",
+  "line.i4": "what does list.txt hold?",
+  "line.i4.why": "saving takes over deletions as well",
+  "line.i5": "what does list.txt hold?",
+  "line.i5.why": "Undo brought the window back before the saving",
+  "line.i6": "how much work is lost?",
+  "line.i6.why": "from the last saving to the crash",
+  "line.i7": "if the rescue works, how much is lost?",
+  "line.i7.why": "the rescue copy knows all until 3:40",
+  "line.i8": "how much is lost?",
+  "line.i8.why": "then only your own saving at 3:10 counts",
+  "line.i9": "where is the page?",
+  "line.i9.why": "it saves mistakes too; Undo or the version history brings the page back",
+  "line.i10": "what does the help page say?",
+  "line.i10.why": "for a file on the laptop you press Save yourself",
+  "line.i11": "what do you have?",
+  "line.i11.why": "Save writes over the same file; make the copy first",
+  "line.i12": "what do you do first each time?",
+  "line.i12.why": "first the copy, then the change: so the pattern stays clean",
+  "line.i13": "the program does not merge. what does poem.txt hold at the end?",
+  "line.i13.why": "the second window had never seen rain; its saving wrote over the first",
+  "line.i14": "which choice loses nothing and lets you look?",
+  "line.i14.why": "Cancel only closes the question; now you can look, or save under a second name",
+  "line.i15": "what probably happened?",
+  "line.i15.why": "if you want nothing new in it: don’t save",
+  "line.i16": "where is the talk tomorrow?",
+  "line.i16.why": "saved is not enough: the place must last",
+  "line.i17": "why does the program ask two things?",
+  "line.i17.why": "the second time it knows both and asks nothing",
+  "line.i18": "what is likely?",
+  "line.i18.why": "many programs show it only by a small sign, or not at all",
+  "line.i19": "what do these words tell you?",
+  "line.i19.why": "the title line is the quickest check",
+  "line.i20": "what do you do before you close it?",
+  "line.i20.why": "what has not reached the service may be only in the window",
+  "line.i21": "what would have saved your text?",
+  "line.i21.why": "a form in a browser is a window without a file",
+  "line.i22": "how much does the friend lose on average, compared with you?",
+  "line.i22.why": "on average half of the gap: 30 minutes against two and a half",
+  "line.i23": "what can go wrong?",
+  "line.i23.why": "use “Eject” and wait for the message, then pull it out",
+  "line.i24": "what does the teacher read?",
+  "line.i24.why": "you sent a copy; it does not follow your file",
+  "line.i25": "what happens if you say yes?",
+  "line.i25.why": "one folder holds one file of that name; choose another name if you need both",
+  "mem.x1": "“Cancel” brought you back to the window, and nothing went into a file.",
+  "mem.x2": "Time saves nothing, so the last line is still only in the window.",
+  "mem.x3": "With the program closed there is no window, only the file.",
+  "mem.x4": "Storage keeps its content without power, and the window is gone.",
+  "mem.x5": "Zoom changes how large you see the words, not the words.",
+  "mem.x6": "Copying changes neither the window nor the file."
+ }
+}

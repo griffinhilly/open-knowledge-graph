@@ -1,0 +1,1071 @@
+{
+ "topic": "main-clause-vs-subordinate-clause",
+ "learner": "self",
+ "understand": {
+  "main": "the main clause can stand alone; it carries the sentence",
+  "lean": "a subordinate clause has a subject and a verb too, but a word such as because, although, which, who or that makes it dependent",
+  "place": "the dependent clause can come first, last or in the middle; in the middle it cuts the main clause in two",
+  "weight": "what the writer puts in the main clause is what the sentence claims first of all; the same two facts can change places",
+  "end": "readers also give weight to what comes last, so main clause and end can pull in two directions",
+  "limit": "the main clause is not always the longer part, nor always the bigger news"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds the main clause wherever it stands"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "says which of two facts the main clause carries"
+  },
+  "news": {
+   "claim": "transfer",
+   "does": "chooses what to put in the main clause for a reader"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "finds the case that breaks a false rule"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-what-comes-first": {
+   "looks": "takes the first part as the main one",
+   "suggests": "may think that the important part comes first",
+   "next": "look for because, although, when or who: what does it lead in?"
+  },
+  "takes-what-comes-last": {
+   "looks": "takes the last part as the main one",
+   "suggests": "may wait for the end",
+   "next": "read the last part alone: can it stand?"
+  },
+  "overlooks-the-cut": {
+   "looks": "does not see that the main clause goes on after the middle part",
+   "suggests": "may stop at the first comma",
+   "next": "cover the middle part and read the rest in one go"
+  },
+  "sees-a-cut-too-often": {
+   "looks": "thinks a part in the middle cuts the sentence although none does",
+   "suggests": "may go by commas only",
+   "next": "read the first part alone: is it whole?"
+  },
+  "takes-the-leaning-part": {
+   "looks": "names the fact in the dependent clause",
+   "suggests": "may choose the bigger news, or the longer part",
+   "next": "which word makes a part dependent? the other one is the main one"
+  },
+  "sees-two-equals": {
+   "looks": "calls the two parts equal",
+   "suggests": "may see two facts and stop there",
+   "next": "say each part alone, with its first word: which one waits for more?"
+  },
+  "overlooks-an-equal": {
+   "looks": "chooses one of two equal parts",
+   "suggests": "may think each sentence has only one main part",
+   "next": "and, but, so and yet, or a semicolon, join equals"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-main-clause",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "find",
+    "groups": {
+     "f": "at the beginning",
+     "l": "at the end",
+     "c": "cut in two by a part in the middle"
+    },
+    "items": [
+     {
+      "t": "Nobody spoke while the old man counted the coins.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "We took the ferry because the bridge had been closed since the flood.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "The goats ran off as soon as somebody opened the gate.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "I will not sign this until you have explained the last line.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Ana laughed although the joke was older than her grandmother.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "The lights went out just when the singer took a breath.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "He keeps the letters where nobody will ever look.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "You can borrow the drum if you bring it back on Monday.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Mei had left before the storm reached the coast.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "The soup burned while we were arguing about the salt.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "They moved to the island after their children had grown up.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "She trained every day so that she could swim across the lake.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "We drove past the house, which looked empty.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Leo waved to his cousin, who did not see him.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "The town has not been the same since the factory closed.",
+      "g": "f",
+      "e": {
+       "l": "takes-what-comes-last",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "While the old man counted the coins, nobody spoke.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Because the bridge had been closed since the flood, we took the ferry.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "As soon as somebody opened the gate, the goats ran off.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Until you have explained the last line, I will not sign this.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Although the joke was older than her grandmother, Ana laughed.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Just when the singer took a breath, the lights went out.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "If you bring it back on Monday, you can borrow the drum.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Before the storm reached the coast, Mei had left.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "While we were arguing about the salt, the soup burned.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "After their children had grown up, they moved to the island.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Since the factory closed, the town has not been the same.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Unless somebody feeds it, the fire goes out.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "When the last guest has gone, lock the door.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Even though he had no map, Omar found the lake.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "Once you have tasted Grandma’s bread, no other bread will do.",
+      "g": "l",
+      "e": {
+       "f": "takes-what-comes-first",
+       "c": "sees-a-cut-too-often"
+      }
+     },
+     {
+      "t": "The old man, who had counted the coins twice, said nothing.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "The bridge, which had been closed since the flood, fell down in May.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "The goat that ate my hat belongs to the mayor.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "Our plan, although nobody liked it, worked.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "The singer, when the lights went out, simply went on.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "Everybody who knows Ana trusts her.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "The letters that he keeps in the attic are from Peru.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "The house where my mother was born is a shop now.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "Mei, because she had seen the clouds, left early.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "The drum, if you still want it, costs ten dollars.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "The people whose cars were stuck helped one another.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "The day when we met was the coldest of the year.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "My cousin, whom you met last summer, is a pilot.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "The soup, while we were arguing, burned.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     },
+     {
+      "t": "The boats that had left at dawn came back empty.",
+      "g": "c",
+      "e": {
+       "f": "overlooks-the-cut",
+       "l": "takes-what-comes-last"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-main-clause-say",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Although the film was long, it was exciting.",
+      "a": "It was exciting.",
+      "no": {
+       "It was long.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Although the film was exciting, it was long.",
+      "a": "It was long.",
+      "no": {
+       "It was exciting.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The film was long, but it was exciting.",
+      "a": "both, side by side",
+      "no": {
+       "It was long.": "overlooks-an-equal",
+       "It was exciting.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The bread, which was a day old, tasted fine.",
+      "a": "The bread tasted fine.",
+      "no": {
+       "The bread was a day old.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The bread, which tasted fine, was a day old.",
+      "a": "The bread was a day old.",
+      "no": {
+       "The bread tasted fine.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The bread was a day old; it tasted fine.",
+      "a": "both, side by side",
+      "no": {
+       "The bread was old.": "overlooks-an-equal",
+       "It tasted fine.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "While the band played, somebody stole the drum.",
+      "a": "Somebody stole the drum.",
+      "no": {
+       "The band played.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The band played while somebody stole the drum.",
+      "a": "The band played.",
+      "no": {
+       "Somebody stole the drum.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The band played, and somebody stole the drum.",
+      "a": "both, side by side",
+      "no": {
+       "The band played.": "overlooks-an-equal",
+       "Somebody stole the drum.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Leo, who had never cooked before, won the contest.",
+      "a": "Leo won the contest.",
+      "no": {
+       "Leo had never cooked before.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Leo, who won the contest, had never cooked before.",
+      "a": "Leo had never cooked before.",
+      "no": {
+       "Leo won the contest.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Leo had never cooked before, yet he won.",
+      "a": "both, side by side",
+      "no": {
+       "He had never cooked before.": "overlooks-an-equal",
+       "He won.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The bridge was closed because the river had risen.",
+      "a": "The bridge was closed.",
+      "no": {
+       "The river had risen.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Because the bridge was closed, we missed the feast.",
+      "a": "We missed the feast.",
+      "no": {
+       "The bridge was closed.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The bridge was closed, so we missed the feast.",
+      "a": "both, side by side",
+      "no": {
+       "The bridge was closed.": "overlooks-an-equal",
+       "We missed the feast.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Even though she was afraid, Noor jumped.",
+      "a": "Noor jumped.",
+      "no": {
+       "She was afraid.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Noor was afraid even though the water was not deep.",
+      "a": "Noor was afraid.",
+      "no": {
+       "The water was not deep.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Noor was afraid, but she jumped.",
+      "a": "both, side by side",
+      "no": {
+       "She was afraid.": "overlooks-an-equal",
+       "She jumped.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "When the lamp went out, everybody laughed.",
+      "a": "Everybody laughed.",
+      "no": {
+       "The lamp went out.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The lamp went out as everybody was laughing.",
+      "a": "The lamp went out.",
+      "no": {
+       "Everybody was laughing.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The lamp went out; everybody laughed.",
+      "a": "both, side by side",
+      "no": {
+       "The lamp went out.": "overlooks-an-equal",
+       "Everybody laughed.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The dog, whose name is Biscuit, ate the letter.",
+      "a": "The dog ate the letter.",
+      "no": {
+       "The dog’s name is Biscuit.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The dog that ate the letter is called Biscuit.",
+      "a": "The dog is called Biscuit.",
+      "no": {
+       "The dog ate the letter.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The dog is called Biscuit, and it ate the letter.",
+      "a": "both, side by side",
+      "no": {
+       "The dog is called Biscuit.": "overlooks-an-equal",
+       "It ate the letter.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Since the shop is small, only ten people can enter.",
+      "a": "Only ten people can enter.",
+      "no": {
+       "The shop is small.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The shop, where only ten people can stand, is famous.",
+      "a": "The shop is famous.",
+      "no": {
+       "Only ten people can stand in it.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The shop is small, but it is famous.",
+      "a": "both, side by side",
+      "no": {
+       "It is small.": "overlooks-an-equal",
+       "It is famous.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Though the tent leaked, we slept well.",
+      "a": "We slept well.",
+      "no": {
+       "The tent leaked.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The tent leaked, though we had mended it twice.",
+      "a": "The tent leaked.",
+      "no": {
+       "We had mended it twice.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The tent leaked, yet we slept well.",
+      "a": "both, side by side",
+      "no": {
+       "The tent leaked.": "overlooks-an-equal",
+       "We slept well.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Omar apologized before anybody had noticed the mistake.",
+      "a": "Omar apologized.",
+      "no": {
+       "Somebody noticed the mistake.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Before Omar apologized, everybody had noticed the mistake.",
+      "a": "Everybody had noticed it.",
+      "no": {
+       "Omar apologized.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Omar apologized, for he had made a mistake.",
+      "a": "both, side by side",
+      "no": {
+       "He apologized.": "overlooks-an-equal",
+       "He had made a mistake.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "The letter that Mei wrote never arrived.",
+      "a": "The letter never arrived.",
+      "no": {
+       "Mei wrote a letter.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Mei wrote a letter that never arrived.",
+      "a": "Mei wrote a letter.",
+      "no": {
+       "The letter never arrived.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Mei wrote a letter, but it never arrived.",
+      "a": "both, side by side",
+      "no": {
+       "Mei wrote a letter.": "overlooks-an-equal",
+       "It never arrived.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "As the town grew, the river became dirty.",
+      "a": "The river became dirty.",
+      "no": {
+       "The town grew.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "The town grew, although its river was dirty.",
+      "a": "The town grew.",
+      "no": {
+       "Its river was dirty.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "The town grew, and its river became dirty.",
+      "a": "both, side by side",
+      "no": {
+       "The town grew.": "overlooks-an-equal",
+       "Its river became dirty.": "overlooks-an-equal"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "After the judge had spoken, nobody moved.",
+      "a": "Nobody moved.",
+      "no": {
+       "The judge had spoken.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "The judge, who rarely smiled, laughed out loud.",
+      "a": "The judge laughed out loud.",
+      "no": {
+       "The judge rarely smiled.": "takes-the-leaning-part",
+       "both, side by side": "sees-two-equals"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "The judge rarely smiled, but today he laughed.",
+      "a": "both, side by side",
+      "no": {
+       "He rarely smiled.": "overlooks-an-equal",
+       "He laughed today.": "overlooks-an-equal"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "put-it-where-it-counts",
+   "can": "news",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "The team lost.",
+      "b": "The team played its best game so far.",
+      "x": "Although the team lost, it played its best game so far.",
+      "y": "Although it played its best game so far, the team lost."
+     },
+     {
+      "a": "The tickets cost more now.",
+      "b": "Children get in for free.",
+      "x": "Although the tickets cost more now, children get in for free.",
+      "y": "Although children get in for free, the tickets cost more now."
+     },
+     {
+      "a": "The bus was late.",
+      "b": "The driver waited for an old man.",
+      "x": "The bus was late because the driver waited for an old man.",
+      "y": "The driver waited for an old man, which made the bus late."
+     },
+     {
+      "a": "The new phone is fast.",
+      "b": "The battery is empty by noon.",
+      "x": "Although its battery is empty by noon, the new phone is fast.",
+      "y": "Although the new phone is fast, its battery is empty by noon."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two facts, both true: 1 {a} | 2 {b}",
+   "ask": "write one sentence with fact 1 in the main clause and one with fact 2 there | two ways: {x} | {y} | ask a partner, or yourself after a break: what does each writer want me to think? | who might write each one: a fan, a rival, the seller, a customer? | then turn both round so that the main clause comes first: does it change the effect? | is it fair to hide a fact in the dependent clause? say when it is and when it is not",
+   "watch": [
+    {
+     "see": "says that both sentences mean the same",
+     "means": "the facts are the same",
+     "next": "ask which one the seller would print"
+    },
+    {
+     "see": "thinks that the last part always wins",
+     "means": "the end does carry weight",
+     "next": "compare the four versions aloud; the two forces can pull in different directions"
+    },
+    {
+     "see": "one fact falls out",
+     "means": "then it is no longer the same report",
+     "next": "tick off both facts"
+    },
+    {
+     "see": "finds a third way with but",
+     "means": "two equals: the reader must decide what counts",
+     "next": "compare it with the two others"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-false-rules",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The main clause is the longer one.",
+      "b": "We left when the man in the green coat began to sing again.",
+      "r": "length says nothing; We left is the main clause"
+     },
+     {
+      "c": "The main clause comes first.",
+      "b": "When it rained, we left.",
+      "r": "it can come first or last, or be cut in two"
+     },
+     {
+      "c": "Every dependent clause begins with a joining word such as because.",
+      "b": "The dog that bit me ran off. The dog I like ran off.",
+      "r": "who, which and that lead in dependent clauses too, and that can be left out"
+     },
+     {
+      "c": "Every sentence has only one main clause.",
+      "b": "The bell rang, and we left.",
+      "r": "two main clauses can stand side by side"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the rule: {c}",
+   "ask": "write a sentence that breaks it before you look | one that does: {b} | mark the main clause in both sentences | why does it break the rule? {r} | write a test that always works, and try it on three long sentences from a book or a newspaper | explain your test to a partner, or write it as a note to yourself",
+   "watch": [
+    {
+     "see": "breaks the rule with a sentence that has no dependent clause",
+     "means": "then the rule was not tested",
+     "next": "add because, when or who"
+    },
+    {
+     "see": "the test is: it makes sense alone",
+     "means": "mostly good; but He said so makes sense only with a sentence before it",
+     "next": "make it: has its own subject and verb, and no word that makes it wait"
+    },
+    {
+     "see": "marks only the first half of a cut main clause",
+     "means": "the middle part hides the rest",
+     "next": "cover the middle and read on"
+    },
+    {
+     "see": "finds a sentence from a book that is only a piece",
+     "means": "writers do that on purpose",
+     "next": "ask what the missing main clause would be"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "jobs of dependent clauses": "dependent-clauses",
+  "building long sentences": "complex-sentence-construction",
+  "a that part as object (I know that you are right)": "the main clause is not whole without it, so the test of standing alone fails; told in the lesson, not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/index.html"
+ ],
+ "lines": {
+  "find": "where does the main clause stand?",
+  "find.f": "The first part can stand alone. What follows is a dependent clause.",
+  "find.l": "The first part is a dependent clause. The last part can stand alone.",
+  "find.c": "cover the middle part: what stands before and after it makes one whole sentence",
+  "claim.i1": "what stands in a main clause: one of the facts, or both?",
+  "claim.i1.why": "“Although” turns the part about the long film into a dependent clause. The other fact stands in the main clause.",
+  "claim.i2": "what stands in a main clause: one of the facts, or both?",
+  "claim.i2.why": "“Although” turns the part about the exciting film into a dependent clause. The other fact stands in the main clause.",
+  "claim.i3": "what stands in a main clause: one of the facts, or both?",
+  "claim.i3.why": "but joins two main parts",
+  "claim.i4": "what stands in a main clause: one of the facts, or both?",
+  "claim.i4.why": "“Which” turns the part about the age into a dependent clause. The other fact stands in the main clause.",
+  "claim.i5": "what stands in a main clause: one of the facts, or both?",
+  "claim.i5.why": "“Which” turns the part about the taste into a dependent clause. The other fact stands in the main clause.",
+  "claim.i6": "what stands in a main clause: one of the facts, or both?",
+  "claim.i6.why": "a semicolon joins two main parts",
+  "claim.i7": "what stands in a main clause: one of the facts, or both?",
+  "claim.i7.why": "“While” turns the part about the playing into a dependent clause. The other fact stands in the main clause.",
+  "claim.i8": "what stands in a main clause: one of the facts, or both?",
+  "claim.i8.why": "“While” turns the part about the theft into a dependent clause. It is dependent even though it is the bigger news.",
+  "claim.i9": "what stands in a main clause: one of the facts, or both?",
+  "claim.i9.why": "and joins two main parts",
+  "claim.i10": "what stands in a main clause: one of the facts, or both?",
+  "claim.i10.why": "“Who” turns the part about the first time into a dependent clause. The other fact stands in the main clause.",
+  "claim.i11": "what stands in a main clause: one of the facts, or both?",
+  "claim.i11.why": "“Who” turns the part about the prize into a dependent clause. The other fact stands in the main clause.",
+  "claim.i12": "what stands in a main clause: one of the facts, or both?",
+  "claim.i12.why": "yet joins two main parts",
+  "claim.i13": "what stands in a main clause: one of the facts, or both?",
+  "claim.i13.why": "“Because” turns the part about the river into a dependent clause. The other fact stands in the main clause.",
+  "claim.i14": "what stands in a main clause: one of the facts, or both?",
+  "claim.i14.why": "“Because” turns the part about the bridge into a dependent clause. The other fact stands in the main clause.",
+  "claim.i15": "what stands in a main clause: one of the facts, or both?",
+  "claim.i15.why": "so joins two main parts in school grammar",
+  "claim.i16": "what stands in a main clause: one of the facts, or both?",
+  "claim.i16.why": "“Even though” turns the part about the fear into a dependent clause. The other fact stands in the main clause.",
+  "claim.i17": "what stands in a main clause: one of the facts, or both?",
+  "claim.i17.why": "“Even though” turns the part about the water into a dependent clause. The other fact stands in the main clause.",
+  "claim.i18": "what stands in a main clause: one of the facts, or both?",
+  "claim.i18.why": "but joins two main parts",
+  "claim.i19": "what stands in a main clause: one of the facts, or both?",
+  "claim.i19.why": "“When” turns the part about the lamp into a dependent clause. The other fact stands in the main clause.",
+  "claim.i20": "what stands in a main clause: one of the facts, or both?",
+  "claim.i20.why": "“As” turns the part about the laughing into a dependent clause. The other fact stands in the main clause.",
+  "claim.i21": "what stands in a main clause: one of the facts, or both?",
+  "claim.i21.why": "a semicolon joins two main parts",
+  "claim.i22": "what stands in a main clause: one of the facts, or both?",
+  "claim.i22.why": "“Whose” turns the part about the name into a dependent clause. The other fact stands in the main clause.",
+  "claim.i23": "what stands in a main clause: one of the facts, or both?",
+  "claim.i23.why": "“That” turns the part about the eating into a dependent clause. The other fact stands in the main clause.",
+  "claim.i24": "what stands in a main clause: one of the facts, or both?",
+  "claim.i24.why": "and joins two main parts",
+  "claim.i25": "what stands in a main clause: one of the facts, or both?",
+  "claim.i25.why": "“Since” turns the part about the size into a dependent clause. The other fact stands in the main clause.",
+  "claim.i26": "what stands in a main clause: one of the facts, or both?",
+  "claim.i26.why": "“Where” turns the part about the room into a dependent clause. The other fact stands in the main clause.",
+  "claim.i27": "what stands in a main clause: one of the facts, or both?",
+  "claim.i27.why": "but joins two main parts",
+  "claim.i28": "what stands in a main clause: one of the facts, or both?",
+  "claim.i28.why": "“Though” turns the part about the leak into a dependent clause. The other fact stands in the main clause.",
+  "claim.i29": "what stands in a main clause: one of the facts, or both?",
+  "claim.i29.why": "“Though” turns the part about the mending into a dependent clause. The other fact stands in the main clause.",
+  "claim.i30": "what stands in a main clause: one of the facts, or both?",
+  "claim.i30.why": "yet joins two main parts",
+  "claim.i31": "what stands in a main clause: one of the facts, or both?",
+  "claim.i31.why": "“Before” turns the part about the noticing into a dependent clause. The other fact stands in the main clause.",
+  "claim.i32": "what stands in a main clause: one of the facts, or both?",
+  "claim.i32.why": "“Before” turns the part about the apology into a dependent clause. The other fact stands in the main clause.",
+  "claim.i33": "what stands in a main clause: one of the facts, or both?",
+  "claim.i33.why": "for joins two main parts here",
+  "claim.i34": "what stands in a main clause: one of the facts, or both?",
+  "claim.i34.why": "“That” turns the part about the writing into a dependent clause. The other fact stands in the main clause.",
+  "claim.i35": "what stands in a main clause: one of the facts, or both?",
+  "claim.i35.why": "“That” turns the part about the loss into a dependent clause. The other fact stands in the main clause.",
+  "claim.i36": "what stands in a main clause: one of the facts, or both?",
+  "claim.i36.why": "but joins two main parts",
+  "claim.i37": "what stands in a main clause: one of the facts, or both?",
+  "claim.i37.why": "“As” turns the part about the growth into a dependent clause. The other fact stands in the main clause.",
+  "claim.i38": "what stands in a main clause: one of the facts, or both?",
+  "claim.i38.why": "“Although” turns the part about the dirt into a dependent clause. The other fact stands in the main clause.",
+  "claim.i39": "what stands in a main clause: one of the facts, or both?",
+  "claim.i39.why": "and joins two main parts",
+  "claim.i40": "what stands in a main clause: one of the facts, or both?",
+  "claim.i40.why": "“After” turns the part about the speech into a dependent clause. The other fact stands in the main clause.",
+  "claim.i41": "what stands in a main clause: one of the facts, or both?",
+  "claim.i41.why": "“Who” turns the part about the habit into a dependent clause. The other fact stands in the main clause.",
+  "claim.i42": "what stands in a main clause: one of the facts, or both?",
+  "claim.i42.why": "but joins two main parts"
+ }
+}

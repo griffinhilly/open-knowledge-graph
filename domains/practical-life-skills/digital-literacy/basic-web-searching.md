@@ -20,61 +20,87 @@ status: validated
 # Basic Web Searching Techniques
 
 ## Core Idea
-Search engines help you find information on the internet. Using clear, specific keywords gets better results than vague searches. Learning to refine searches helps you find exactly what you need.
+A search engine compares your query, the words you type, with a huge list of pages. Choose words that a good page about your question would contain. If too many pages are wrong, add a word, and if there are hardly any, drop or swap one. For a wrong meaning or torn-apart words, use a search sign. The first page in the list is a program’s best guess, not the truest page.
 
 ## How It's Best Learned
-Search for a topic with general terms, then search with more specific keywords. Notice how results change. Try putting phrases in quotes to find exact matches.
+1. Choose a harmless question, such as why a door squeaks.
+2. Write a first draft of two words and look at the results.
+3. Say what is wrong: too wide, too narrow or the wrong meaning?
+4. Change one thing and look again.
+5. Take one new word from a good result and use it.
+6. Try quotation marks around words that belong together. Then try a minus right before a word.
+7. Write down your best draft and why it was best.
+
+Work alone or with any partner. Type nothing about yourself.
+
+Stuck? Ask: which words would stand on the page I wish for?
 
 ## Common Misconceptions
-- The first result is always most accurate. (First results are most popular or relevant by algorithm, not necessarily most accurate.)
-- Searching is free because companies are generous. (Free searches work because companies collect data about you.)
-- You can find a clear answer to anything online. (Some things have no clear answer or multiple conflicting perspectives.)
+- “The first result is the truest.” It is the best guess of a program.
+- “More words are always better.” Each word can shut out good pages.
+- You think a search costs nobody anything. Advertising pays for it, and what you search can be used for that.
+- “Everything has one clear answer online.” Some questions have several, and some have none yet.
+- “If nothing is found, nothing exists.” Try another word.
 
 ## Questions
 
 ```yaml
-- question: "A search for 'help with problem' returns millions of useless results. Which rewritten query will most likely return useful results?"
+- question: "Your kitchen faucet drips. Which search tells the engine most?"
   type: multiple-choice
   options:
-    - "'how do I get help with my problem please'"
-    - "'dripping kitchen faucet two-handle repair'"
-    - "'I need assistance with my water situation at home'"
-    - "'problem fix now'"
+    - "help with a problem at home please"
+    - "kitchen faucet dripping"
+    - "water"
+    - "why does this always happen to me in the kitchen"
   answer: 1
-  explanation: "Search engines match your query against the actual language used in web pages. Specific nouns and technical phrases — like 'dripping kitchen faucet two-handle repair' — appear in how-to articles on that exact topic. Filler words like 'how do I,' 'please,' and 'I need assistance' don't appear in most relevant pages and dilute the match quality."
+  explanation: "The words “kitchen faucet dripping” name the thing and what it does. “Help” and “problem” stand on millions of pages. Whether you ask in a whole sentence matters less than these words."
 
-- question: "You need medical information about a medication dosage. The first search result is a popular health forum with many upvotes. What is the best approach?"
+- question: "You want to know how much of a medicine you may take. A forum stands first and has many likes. What do you do?"
   type: multiple-choice
   options:
-    - "Trust it — a popular result with many upvotes is likely accurate"
-    - "Cross-reference at least two or three authoritative sources, since search ranking reflects popularity and relevance, not accuracy"
-    - "Ignore the first result and only read results from page 3 or later"
-    - "Add the word 'accurate' to your search query to filter for correct results"
-  answer: 1
-  explanation: "Search results are ranked by relevance algorithms — measuring popularity, link structure, and keyword match — not by accuracy. A highly ranked forum post may be wrong, outdated, or apply to a different situation. For health information (and legal or financial information), cross-referencing multiple authoritative sources is essential. The most reliable sources are often not the top result."
+    - "Follow it, since many people liked it"
+    - "Take the middle of three numbers"
+    - "Ask a pharmacist, a doctor or a parent"
+    - "Search again with the word “safe”"
+  answer: 2
+  explanation: "The right amount depends on age, weight and other medicines, and a list of pages does not know you. If too much was taken, in the US call 1-800-222-1222 at once, or 911."
 
-- question: "Search engines rank results from most accurate to least accurate, so the first result is the most reliable source of information."
+- question: "A search engine puts the truest page first."
   type: true-false
   answer: false
-  explanation: "Search results are ranked by relevance algorithms that measure factors like keyword match, page popularity, and inbound links — not factual accuracy. A page can rank first because it is popular and well-linked, even if it contains errors. For factual claims — especially in health, law, and finance — treat search ranking as a starting point, not a quality guarantee, and verify information across multiple credible sources."
+  explanation: "A program guesses what fits your words and what others link to. It does not check what is true."
 
-- question: "Putting a phrase in quotation marks in a search query tells the search engine to find pages that contain those words in that exact order."
+- question: "Quotation marks around words make the search engine look for those words together, in that order."
   type: true-false
   answer: true
-  explanation: "Quoted searches are one of the most useful search operators available. Searching \"supply chain disruption\" (with quotes) finds pages where those three words appear consecutively, filtering out pages that mention supply, chain, and disruption separately in unrelated sentences. This is especially useful for finding exact phrases, titles, or specific technical terms where word order matters."
+  explanation: "This helps when you look for a title or a line that you remember."
 
-- question: "Why do specific keywords produce better search results than typing a full question or vague description, and what makes a keyword 'specific'?"
+- question: "A search for “mercury” shows the planet, a metal and an old god. You want the metal. Name two ways to mend the search."
   type: short-answer
-  answer: "Search engines match queries against the text content of web pages. Specific keywords — precise nouns, technical terms, and phrases that appear in documents on that topic — produce better results because they match the actual language used in relevant pages. A 'specific' keyword is one that distinguishes your topic from unrelated topics. Filler words like 'how do I' or 'I need' don't appear in most relevant pages and dilute the match quality."
-  explanation: "Good searching requires modeling what language the ideal page would use, then querying for that language. If you need to fix a leaking faucet, you want pages written by plumbers and home-repair sites — and those pages use terms like 'dripping faucet,' 'washer replacement,' and 'shutoff valve,' not 'help with water problem at home.' The more you can anticipate the vocabulary of the answer, the better your query will be."
+  answer: "Add a telling word, such as “metal”. Or shut out the others: -planet -god."
+  explanation: "Adding is often easier. The minus stands right before the word, without a space."
 ```
 
 ## Explainer
 
-You know from website anatomy that the web is a vast network of linked pages, each with its own address. A **search engine** is a tool that continuously crawls those pages, indexes their content, and lets you retrieve relevant ones by typing a query. When you search, you're not browsing the live web in real time — you're querying an index of billions of pages that the search engine has already visited and catalogued. Understanding this distinction helps explain both the power and the limits of web search.
+You type “crane” and get building machines, but you wanted the bird. The engine did not misread you. You gave it one word with two meanings.
 
-The quality of your results depends almost entirely on your query. A vague search like "help with problem" returns nearly useless results because those words appear on millions of unrelated pages. Specific searches work better because they match the actual language of the pages you're looking for. If you need to fix a leaking faucet, "leaking faucet repair" is okay, but "how to fix dripping kitchen faucet with two handles" is better because it uses the kind of language that appears in how-to articles on that exact topic. **Keywords** — the specific nouns and phrases that describe your topic — are what search engines match against. Strip out filler words like "the", "how do I", "what is" and put the essential terms first.
+Programs visit pages and enter them in an index, a huge list. Your query, the words you type, is compared with that list, not with the live web. Then another program puts the pages in order. It goes by what fits, what is linked to, what others chose and where you are. It does not measure truth.
 
-A few search techniques dramatically improve results. **Quotation marks** tell the search engine to find those words in that exact order: searching "supply chain disruption" (with quotes) finds pages where those three words appear together, filtering out pages that discuss supply, chain, and disruption separately in unrelated sentences. A **minus sign** before a word excludes it: searching "jaguar -car" finds information about the animal rather than the car brand. Searching **site:example.com topic** limits results to a single website — useful when you know a reliable source exists but can't navigate directly to what you need. These operators are available in most major search engines and take only seconds to use.
+Pick keywords, the words that a good page would contain. Not “my bike is acting up”, but “bike chain slips”. A search is a draft. You have three repairs: add a word, drop or swap a word, or use a sign.
 
-Search results are ranked by **relevance algorithms**, not by accuracy. A page ranked first may be there because it's popular, well-linked, and uses the right keywords — not because it's correct. For factual questions (historical dates, scientific facts, dosages), cross-reference at least two or three sources rather than trusting the first result. Be especially cautious with health, legal, and financial information, where outdated or incorrect content can cause real harm. The most authoritative sources for a given topic (academic papers, official government sites, established reference works) are often not the top result — you may need to scroll or refine your search to find them.
+**Worked example.** How far can an owl turn its head?
+
+1. “head turn” brings exercises for the neck. Too wide.
+2. Add a word: “owl head turn”. Better.
+3. The pages say “rotate” and “degrees”, so swap: “owl head rotation degrees”.
+4. Now the pages give a number.
+5. Compare two pages that did not copy from each other.
+
+Signs help too. Quotation marks keep words together. A minus, as in -car, leaves out pages with “car”. The sign site:, as in site:cityzoo.example owl, searches one site. Put no space after a sign.
+
+Whole questions work too, and the telling words in them do the work. Found nothing? Try fewer words, another word, another language or a library.
+
+Who pays for searching? Mostly advertising. Do not type anything about yourself that a stranger should not know.
+
+Some things are not for the search box: medicine amounts, a strong pain or a poison. Ask people: a parent, a doctor or a pharmacist. For poison or too much medicine, call Poison Help, 1-800-222-1222, at once in the US. If there is danger now, call 911.

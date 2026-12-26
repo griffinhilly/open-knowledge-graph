@@ -1,0 +1,794 @@
+{
+ "topic": "building-a-support-network",
+ "learner": "self",
+ "understand": {
+  "kinds": "three kinds of help: somebody is there and listens; somebody does or lends something; somebody knows something",
+  "more": "several people for several things: one can be away, tired or not the right one",
+  "where": "people can be at home, at school, in a club, a place of worship, next door, at the doctor’s; home is not safe for everybody, so somebody outside counts double",
+  "ladder": "who for what: somebody you know; a trained person such as a counselor, doctor or nurse; 911 or 988 when it cannot wait",
+  "few": "having few people is common and says nothing about your worth; a network begins with one",
+  "back": "you help others too, but help is not a debt, and a young person is not the helper for a grown-up’s troubles",
+  "secret": "a good listener keeps things to themselves, except when somebody is in danger",
+  "online": "somebody known only online is not yet somebody to lean on; no meeting, no pictures, no address"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells the three kinds of help apart"
+  },
+  "whom": {
+   "claim": "transfer",
+   "does": "chooses whom a problem needs first"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds the gap in an invented person’s network"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "writes the first two sentences of asking"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-advice-for-comfort": {
+   "looks": "takes knowing something for being there, or the other way round",
+   "suggests": "both are done with words",
+   "next": "ask: does the person learn something, or are they less alone?"
+  },
+  "overlooks-hands": {
+   "looks": "does not see help that is done with the hands",
+   "suggests": "may think that help is talk",
+   "next": "ask: what is different in the room afterward?"
+  },
+  "waits-with-an-emergency": {
+   "looks": "leaves something urgent to friends or for later",
+   "suggests": "may be afraid of calling for nothing",
+   "next": "calling is right also when you are not sure; they would rather come once too often"
+  },
+  "leaves-it-to-friends": {
+   "looks": "leaves something long or heavy to a friend",
+   "suggests": "may not know who is there for it",
+   "next": "ask: how long has it gone on, and what can the person no longer do?"
+  },
+  "calls-too-high": {
+   "looks": "turns to an office or an emergency line for an everyday thing",
+   "suggests": "means well",
+   "next": "ask: who near this person could do it today?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-help",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "b": "emotional: is there and listens",
+     "d": "practical: does or lends something",
+     "k": "informational: knows something and tells it"
+    },
+    "items": [
+     {
+      "t": "Kim sits beside Leo and says nothing.",
+      "g": "b",
+      "e": {
+       "k": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "An aunt asks: “Do you want to tell me?”",
+      "g": "b",
+      "e": {
+       "k": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "Omar writes: “I am thinking of you today.”",
+      "g": "b",
+      "e": {
+       "k": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "A coach says: “I am glad that you told me.”",
+      "g": "b",
+      "e": {
+       "k": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "Mei stays on the phone until it is better.",
+      "g": "b",
+      "e": {
+       "k": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "A friend cries along at the grave.",
+      "g": "b",
+      "e": {
+       "k": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "Grandfather listens to the whole story twice.",
+      "g": "b",
+      "e": {
+       "k": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "Zoe says: “That sounds hard.”",
+      "g": "b",
+      "e": {
+       "k": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "A neighbor holds her hand.",
+      "g": "b",
+      "e": {
+       "k": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "Tom comes along, only so that Raj is not alone.",
+      "g": "b",
+      "e": {
+       "k": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "A cousin says: “I believe you.”",
+      "g": "b",
+      "e": {
+       "k": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "A neighbor drives them to the doctor.",
+      "g": "d",
+      "e": {
+       "b": "overlooks-hands",
+       "k": "overlooks-hands"
+      }
+     },
+     {
+      "t": "Raj lends Mei his notes.",
+      "g": "d",
+      "e": {
+       "b": "overlooks-hands",
+       "k": "overlooks-hands"
+      }
+     },
+     {
+      "t": "An uncle repairs the bicycle.",
+      "g": "d",
+      "e": {
+       "b": "overlooks-hands",
+       "k": "overlooks-hands"
+      }
+     },
+     {
+      "t": "The class cooks for a family with a sick mother.",
+      "g": "d",
+      "e": {
+       "b": "overlooks-hands",
+       "k": "overlooks-hands"
+      }
+     },
+     {
+      "t": "Ana looks after the little brother for an hour.",
+      "g": "d",
+      "e": {
+       "b": "overlooks-hands",
+       "k": "overlooks-hands"
+      }
+     },
+     {
+      "t": "The teacher moves the date of the test.",
+      "g": "d",
+      "e": {
+       "b": "overlooks-hands",
+       "k": "overlooks-hands"
+      }
+     },
+     {
+      "t": "A friend carries the box up the stairs.",
+      "g": "d",
+      "e": {
+       "b": "overlooks-hands",
+       "k": "overlooks-hands"
+      }
+     },
+     {
+      "t": "The librarian prints the form.",
+      "g": "d",
+      "e": {
+       "b": "overlooks-hands",
+       "k": "overlooks-hands"
+      }
+     },
+     {
+      "t": "Ben brings the homework to the sickbed.",
+      "g": "d",
+      "e": {
+       "b": "overlooks-hands",
+       "k": "overlooks-hands"
+      }
+     },
+     {
+      "t": "Somebody gives them a warm coat.",
+      "g": "d",
+      "e": {
+       "b": "overlooks-hands",
+       "k": "overlooks-hands"
+      }
+     },
+     {
+      "t": "The counselor makes the call together with Lin.",
+      "g": "d",
+      "e": {
+       "b": "overlooks-hands",
+       "k": "overlooks-hands"
+      }
+     },
+     {
+      "t": "The nurse explains what the word means.",
+      "g": "k",
+      "e": {
+       "b": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "Ines shows how the form is filled in.",
+      "g": "k",
+      "e": {
+       "b": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "A cousin tells which bus goes there.",
+      "g": "k",
+      "e": {
+       "b": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "The coach says how to train with a sore foot: “Not at all, and see a doctor.”",
+      "g": "k",
+      "e": {
+       "b": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "The librarian knows a book about it.",
+      "g": "k",
+      "e": {
+       "b": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "An older student tells how the first week went.",
+      "g": "k",
+      "e": {
+       "b": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "The counselor tells what happens after a report.",
+      "g": "k",
+      "e": {
+       "b": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "A neighbor says where one can learn to swim.",
+      "g": "k",
+      "e": {
+       "b": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "The doctor tells how long it usually takes.",
+      "g": "k",
+      "e": {
+       "b": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "A friend’s father explains the letter from the office.",
+      "g": "k",
+      "e": {
+       "b": "takes-advice-for-comfort"
+      }
+     },
+     {
+      "t": "The teacher names three places that help for free.",
+      "g": "k",
+      "e": {
+       "b": "takes-advice-for-comfort"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-comes-first",
+   "can": "whom",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "whom",
+    "groups": {
+     "k": "somebody they know",
+     "t": "a trained person, soon",
+     "n": "911 or 988, now"
+    },
+    "items": [
+     {
+      "t": "Omar lost his notes before the test.",
+      "g": "k",
+      "e": {
+       "t": "calls-too-high",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Mei is sad that the trip was called off.",
+      "g": "k",
+      "e": {
+       "t": "calls-too-high",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Raj would like to learn to skate.",
+      "g": "k",
+      "e": {
+       "t": "calls-too-high",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Ana had a quarrel about a game.",
+      "g": "k",
+      "e": {
+       "t": "calls-too-high",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Leo needs a ride to the match.",
+      "g": "k",
+      "e": {
+       "t": "calls-too-high",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Kim is nervous before her first talk in class.",
+      "g": "k",
+      "e": {
+       "t": "calls-too-high",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Zoe does not know what to give her aunt.",
+      "g": "k",
+      "e": {
+       "t": "calls-too-high",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Ben would like company at lunch today.",
+      "g": "k",
+      "e": {
+       "t": "calls-too-high",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Ines wants somebody to read her story.",
+      "g": "k",
+      "e": {
+       "t": "calls-too-high",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Tom misses his old street now and then.",
+      "g": "k",
+      "e": {
+       "t": "calls-too-high",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Lin needs a hand with a heavy box.",
+      "g": "k",
+      "e": {
+       "t": "calls-too-high",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Omar has slept badly for a month.",
+      "g": "t",
+      "e": {
+       "k": "leaves-it-to-friends",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Mei’s stomach has hurt every morning for three weeks.",
+      "g": "t",
+      "e": {
+       "k": "leaves-it-to-friends",
+       "n": "calls-too-high"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Raj has not enjoyed anything for weeks.",
+      "g": "t",
+      "e": {
+       "k": "leaves-it-to-friends",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Ana gets such panic that she misses school.",
+      "g": "t",
+      "e": {
+       "k": "leaves-it-to-friends",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Leo’s new medicine makes him dizzy.",
+      "g": "t",
+      "e": {
+       "k": "leaves-it-to-friends",
+       "n": "calls-too-high"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Kim can think of nothing else since her parents split up in spring.",
+      "g": "t",
+      "e": {
+       "k": "leaves-it-to-friends",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Zoe has found a lump that was not there before.",
+      "g": "t",
+      "e": {
+       "k": "leaves-it-to-friends",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Ben cannot read the board any more, even in front.",
+      "g": "t",
+      "e": {
+       "k": "leaves-it-to-friends",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Ines has worried all day, every day, since the accident last year.",
+      "g": "t",
+      "e": {
+       "k": "leaves-it-to-friends",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Tom’s family has had too little to eat this month.",
+      "g": "t",
+      "e": {
+       "k": "leaves-it-to-friends",
+       "n": "calls-too-high"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Lin checks the door so often that she is late each day.",
+      "g": "t",
+      "e": {
+       "k": "leaves-it-to-friends",
+       "n": "calls-too-high"
+      }
+     },
+     {
+      "t": "Omar’s friend writes: “Goodbye, I cannot go on.”",
+      "g": "n",
+      "e": {
+       "k": "waits-with-an-emergency",
+       "t": "waits-with-an-emergency"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A man is hitting Mei’s sister right now.",
+      "g": "n",
+      "e": {
+       "k": "waits-with-an-emergency",
+       "t": "waits-with-an-emergency"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Raj cannot wake his brother.",
+      "g": "n",
+      "e": {
+       "k": "waits-with-an-emergency",
+       "t": "waits-with-an-emergency"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Ana’s little cousin swallowed pills and is hard to wake.",
+      "g": "n",
+      "e": {
+       "k": "waits-with-an-emergency",
+       "t": "waits-with-an-emergency"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Leo is thinking tonight of ending his life.",
+      "g": "n",
+      "e": {
+       "k": "waits-with-an-emergency",
+       "t": "waits-with-an-emergency"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Zoe’s aunt struggles for each breath.",
+      "g": "n",
+      "e": {
+       "k": "waits-with-an-emergency",
+       "t": "waits-with-an-emergency"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Ben’s grandfather suddenly speaks oddly and cannot lift one arm.",
+      "g": "n",
+      "e": {
+       "k": "waits-with-an-emergency",
+       "t": "waits-with-an-emergency"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Ines smells smoke and the hall is full of it.",
+      "g": "n",
+      "e": {
+       "k": "waits-with-an-emergency",
+       "t": "waits-with-an-emergency"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Somebody threatens to come tonight and kill Tom.",
+      "g": "n",
+      "e": {
+       "k": "waits-with-an-emergency",
+       "t": "waits-with-an-emergency"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Lin cannot bear it any more and does not know where to turn.",
+      "g": "n",
+      "e": {
+       "k": "waits-with-an-emergency",
+       "t": "waits-with-an-emergency"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Kim slipped with a saw, and the deep cut does not stop bleeding.",
+      "g": "n",
+      "e": {
+       "k": "waits-with-an-emergency",
+       "t": "waits-with-an-emergency"
+      },
+      "w": "w14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-gap",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Mina moved here in March. She writes with two old friends each evening. Her mother works nights.",
+      "g": "nobody near who could come or lend something; first step: one place where the same people meet each week"
+     },
+     {
+      "p": "Tom has a big, warm family and tells them everything. One day the trouble is at home.",
+      "g": "nobody outside the family; first step: one grown-up at school whom he greets by name"
+     },
+     {
+      "p": "Ravi lives in a foster family. He has a caseworker, a coach, and a friend who moves away.",
+      "g": "somebody of his own age, and somebody who stays; first step: ask the coach who else likes chess"
+     },
+     {
+      "p": "Lea has fifty contacts in a game and nobody she has ever met.",
+      "g": "nobody who knows her in life; first step: one person from class or the library; she keeps the game, and does not go to meet anybody from it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person: {p} | draw three circles: is there and listens; does or lends; knows",
+   "ask": "put the people into the circles; one person can be in two | where is the gap? what would happen if the most important person were away for a month? | think of a first step that is small and can be done this week | one idea: {g} | then change sides: what could this person give to somebody else? | last: is this person poor in friends? no; everybody’s circles have gaps, and they change",
+   "watch": [
+    {
+     "see": "you found a small step with a place and a time",
+     "means": "networks grow by meeting again",
+     "next": "next, plan what happens if the first try comes to nothing"
+    },
+    {
+     "see": "your plan is: find a best friend",
+     "means": "nobody can plan that",
+     "next": "next, plan only where this person will meet the same people twice"
+    },
+    {
+     "see": "you put one person in all the circles",
+     "means": "that is a lot for one",
+     "next": "next, move one job to somebody else"
+    },
+    {
+     "see": "you thought of your own circles and found them empty",
+     "means": "that is hard, and common; it is not your fault",
+     "next": "begin with one: a teacher, a nurse, a coach, a librarian | if you have nobody to talk to today: call or text 988 in the US, day or night; you need not be in danger to do so"
+    },
+    {
+     "see": "this makes you think of somebody who hurts, threatens or touches you, at home or anywhere",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "invented people; your own circles are nobody’s business and nobody asks for them"
+  },
+  {
+   "id": "the-first-two-sentences",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Raj wants to tell the school counselor that he has slept badly for a month",
+      "w": "I would like to talk to you. I have slept badly for a month. Do you have time today or tomorrow?"
+     },
+     {
+      "who": "Mei wants to tell her aunt that somebody hurts her",
+      "w": "I need help. Somebody is hurting me. Please do not send me back without a plan."
+     },
+     {
+      "who": "A friend said to Ben: “I do not want to live any more. Tell nobody.”",
+      "w": "My friend said that he does not want to live. I am afraid. We need help now. | Ben says this to a grown-up today; call or text 988 for advice, 911 if there is danger now"
+     },
+     {
+      "who": "Ines wants to ask a teacher for help with money for food",
+      "w": "I have a question that is hard for me. We do not have enough to eat this month. Whom can I ask?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person: {who}",
+   "ask": "write two sentences: what is the matter, and what I need | one way: “{w}” | read them aloud; could a busy person miss that it is serious? | make a second version for a note or a text message | then the hard part: the first one says: “That will pass”; what now? the person goes to the next one, until somebody helps | with a partner: play the busy one once, and then the one who listens",
+   "watch": [
+    {
+     "see": "your first sentence says that it matters",
+     "means": "it stops a busy person",
+     "next": "next, add when: now, today, this week"
+    },
+    {
+     "see": "you began with: it is probably nothing",
+     "means": "many people do; then it is easy to miss",
+     "next": "next, cut that sentence"
+    },
+    {
+     "see": "you think Ben must keep his word",
+     "means": "a promise does not hold when somebody could die",
+     "next": "next, say what Ben can tell his friend: “I told somebody, because I want you to live”"
+    },
+    {
+     "see": "you think one must have proof or the right words",
+     "means": "nobody needs them",
+     "next": "next, say it in five words"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    },
+    {
+     "see": "this makes you think of somebody who hurts, threatens or touches you, at home or anywhere",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "a friend has told you something like this",
+     "means": "your friend trusts you; it is too big for one friend",
+     "next": "you do not have to carry it alone | a grown-up has to know today, also if your friend asked for silence: an angry friend is better than a friend in danger | 911 if there is danger now; stay with your friend if that is safe for you | call or text 988 in the US, day or night, for advice, also when it is about somebody else | somebody hurts your friend: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "invented people | a report is right even if somebody asked for silence"
+  }
+ ],
+ "left_out": {
+  "a map of your own people": "the page asked for it; it hurts whoever has few and can endanger whoever is not safe at home",
+  "what a hotline is": "getting-help-when-needed has the numbers one by one",
+  "therapy": "asking-for-professional-help has it"
+ },
+ "sources": [
+  "https://www.childhelphotline.org/",
+  "https://988lifeline.org/faq/",
+  "https://www.nemours.org/kidshealth/teens/articles/bullies.html",
+  "three kinds of help and the sign of a stroke: from memory, please check",
+  "other emergency lines: practice/SAFETY-FACTS.md"
+ ],
+ "lines": {
+  "kind": "somebody helps an invented person. what kind of help is it?",
+  "kind.b": "the person is less alone with it; nothing had to be solved",
+  "kind.d": "afterward something is done, carried or at hand",
+  "kind.k": "afterward the person knows something new",
+  "whom": "an invented person has a problem. whom do they need first?",
+  "whom.k": "a friend, a relative or a teacher can do this; if it grows or lasts, a trained person can be asked",
+  "whom.t": "a school counselor, a doctor or a nurse can do more here than a friend; a grown-up you trust can help you to get there",
+  "whom.w1": "a school counselor, a doctor or a nurse can do more here than a friend; a grown-up you trust can help you to get there | a doctor finds out what it is; worry and illness can both do that",
+  "whom.w2": "a school counselor, a doctor or a nurse can do more here than a friend; a grown-up you trust can help you to get there | the doctor or the pharmacist, today; nobody stops or changes a medicine alone; if he passes out or struggles for air: 911",
+  "whom.w3": "a school counselor, a doctor or a nurse can do more here than a friend; a grown-up you trust can help you to get there | a school counselor or nurse knows where families get food; nobody has to be ashamed",
+  "whom.n": "call at once; you may call yourself, also when you are not sure; then tell a grown-up",
+  "whom.w4": "call at once; you may call yourself, also when you are not sure; then tell a grown-up | 911 now, and tell where the friend is; 988 by call or text gives advice; tell a grown-up at once",
+  "whom.w5": "call at once; you may call yourself, also when you are not sure; then tell a grown-up | 911; do not step between them; a neighbor can help you to call",
+  "whom.w6": "call at once; you may call yourself, also when you are not sure; then tell a grown-up | 911",
+  "whom.w7": "call at once; you may call yourself, also when you are not sure; then tell a grown-up | hard to wake means 911 now; never make somebody throw up; for somebody who is awake and looks well: Poison Help 1-800-222-1222 at once",
+  "whom.w8": "call at once; you may call yourself, also when you are not sure; then tell a grown-up | call or text 988, day or night; 911 if he is in danger now; go where another person is",
+  "whom.w9": "call at once; you may call yourself, also when you are not sure; then tell a grown-up | 911",
+  "whom.w10": "call at once; you may call yourself, also when you are not sure; then tell a grown-up | it may be a stroke: 911 at once",
+  "whom.w11": "out at once, shut doors behind you, 911 from outside; if smoke or heat blocks the way out: stay behind the shut door, 911, signal at the window",
+  "whom.w12": "call at once; you may call yourself, also when you are not sure; then tell a grown-up | 911; tell a grown-up; do not wait to see if he means it",
+  "whom.w13": "call at once; you may call yourself, also when you are not sure; then tell a grown-up | call or text 988, day or night; it need not be about dying",
+  "whom.w14": "call at once; you may call yourself, also when you are not sure; then tell a grown-up | 911; shout for a grown-up; press a clean cloth on it and keep pressing, do not lift it to look, more cloth on top"
+ }
+}

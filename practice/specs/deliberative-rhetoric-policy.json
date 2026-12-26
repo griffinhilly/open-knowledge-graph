@@ -1,0 +1,847 @@
+{
+ "topic": "deliberative-rhetoric-policy",
+ "learner": "self",
+ "understand": {
+  "ahead": "this kind of argument looks ahead: what should we do?",
+  "chain": "a plan leads to a result only if certain things are true; good arguers name them",
+  "both": "a result alone decides nothing; somebody must also hold it to be worth its cost",
+  "than": "the real question is: better than what? doing nothing is also a plan",
+  "fair": "say the best reason of the other side in words that they would accept, then answer it",
+  "unsure": "nobody knows the future; an honest plan says how one will see whether it works"
+ },
+ "can": {
+  "reason": {
+   "claim": "recognize",
+   "does": "tells a result, a value and a comparison apart"
+  },
+  "needs": {
+   "claim": "explain",
+   "does": "finds what must be true if a plan is to work"
+  },
+  "propose": {
+   "claim": "produce",
+   "does": "makes a proposal that names its cost and its best rival"
+  },
+  "side": {
+   "claim": "transfer",
+   "does": "speaks for a side that is not their own"
+  }
+ },
+ "errors": {
+  "takes-it-for-a-result": {
+   "looks": "calls it a result",
+   "suggests": "may hear any good thing as a result",
+   "next": "could one measure it afterward? then it is a result"
+  },
+  "takes-it-for-a-value": {
+   "looks": "calls it a value",
+   "suggests": "may go by the serious tone",
+   "next": "ask: does it say what is right, or what will happen?"
+  },
+  "misses-the-comparison": {
+   "looks": "does not see that two plans are weighed",
+   "suggests": "the second plan may stand in half a sentence",
+   "next": "count the plans in the sentence"
+  },
+  "nice-but-not-needed": {
+   "looks": "picks something that would help but need not be true",
+   "suggests": "it sounds like good news for the plan",
+   "next": "suppose that it is false: would the plan still work?"
+  },
+  "already-given": {
+   "looks": "picks something that the text has said",
+   "suggests": "it is true, so it tempts",
+   "next": "look for what the text does not say"
+  },
+  "beside-the-point": {
+   "looks": "picks something that has nothing to do with the plan’s way of working",
+   "suggests": "the theme is the same",
+   "next": "draw an arrow from the plan to its goal: where does this stand?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "result-value-or-comparison",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "reason",
+    "groups": {
+     "r": "A result: this is what will come of it",
+     "v": "A value: this is what is right",
+     "c": "A comparison: this plan against another one"
+    },
+    "items": [
+     {
+      "t": "A light at the crossing makes cars slow down.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "The new roof keeps the books dry.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "If the pool opens at six, the early buses will be full.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Longer breaks will leave us less time for music.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "The garden will feed forty people by August.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Rents near the station are going to rise.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Without the fee, three hundred people will come.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "The noise will drive the owls away.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Within a year the paint will peel again.",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "A shared kitchen will bring the two groups to one table.",
+      "g": "r",
+      "w": "r10",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "The dam leaves the lower fields dry.",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Phones in lockers mean fewer calls from home.",
+      "g": "r",
+      "w": "r12",
+      "e": {
+       "v": "takes-it-for-a-value",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Nobody should have to pay for drinking water.",
+      "g": "v",
+      "w": "v1",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "We owe it to those who built the hall.",
+      "g": "v",
+      "w": "v2",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Those who use the road most ought to help repair it.",
+      "g": "v",
+      "w": "v3",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "It will never be fair to break only the promises made to children.",
+      "g": "v",
+      "w": "v4",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "It is wrong to decide this without asking the people who live there.",
+      "g": "v",
+      "w": "v5",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Animals are not ours to use as we like.",
+      "g": "v",
+      "w": "v6",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Everybody deserves a quiet place to read.",
+      "g": "v",
+      "w": "v7",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "A town must not sell what belongs to all.",
+      "g": "v",
+      "w": "v8",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Freedom to choose weighs more than comfort.",
+      "g": "v",
+      "w": "v9",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "The weakest come first.",
+      "g": "v",
+      "w": "v10",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Beauty has a right to a place in a schoolyard.",
+      "g": "v",
+      "w": "v11",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Each person’s vote should count the same.",
+      "g": "v",
+      "w": "v12",
+      "e": {
+       "r": "takes-it-for-a-result",
+       "c": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "A ditch will do the same job as the wall for half the price.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Better a small library that is open than a large one that is shut.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Paint lasts two years; tiles last thirty.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Doing nothing is cheaper than a repair this year, but not in ten years.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "The bus reaches more villages than the train would.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Four short lessons teach more than one long one.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Of the two sites, only the hill stays dry.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Repairing takes a week, buying new takes a month.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Volunteers know the paths; a company would have to learn them.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Last year’s plan failed at the same bridge that this one avoids.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "A rule is quicker than a talk, but a talk holds longer.",
+      "g": "c",
+      "w": "c11",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "For the price of one statue we will get nine benches.",
+      "g": "c",
+      "w": "c12",
+      "e": {
+       "r": "misses-the-comparison",
+       "v": "misses-the-comparison"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-must-be-true",
+   "can": "needs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "needs",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Plan: put up signs so that visitors stop feeding the ducks.",
+      "a": "Visitors read signs and act on them.",
+      "no": {
+       "Visitors like ducks.": "beside-the-point",
+       "Bread is bad for ducks, as the vet of the park has said.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Plan: open the gym at six so that early workers can train before work.",
+      "a": "Some early workers want to train at that hour.",
+      "no": {
+       "The gym has new mirrors on every wall.": "beside-the-point",
+       "Training is fun for everybody.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Plan: plant trees along the street to make it cooler in ten years.",
+      "a": "The trees survive long enough to give shade.",
+      "no": {
+       "People on the street like the look of trees.": "nice-but-not-needed",
+       "The street is hot in summer.": "already-given"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Plan: lend out tools for free so that people buy fewer new ones.",
+      "a": "People who can borrow a tool do without buying it.",
+      "no": {
+       "Everybody in town already owns a hammer.": "beside-the-point",
+       "The tools are painted green so that one knows them.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Plan: a quiz night to earn 300 dollars for the choir.",
+      "a": "What comes in is at least 300 more than what is spent.",
+      "no": {
+       "The questions are hard.": "beside-the-point",
+       "The choir has sung well this year and has many friends.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Plan: move the meeting to Sunday so that more members come.",
+      "a": "More members are free on Sunday than now.",
+      "no": {
+       "Sunday is the last day of the weekend for most people.": "beside-the-point",
+       "The members like one another and often eat together.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Plan: give each house a bin for food scraps so that less goes to the dump.",
+      "a": "People put their scraps into the new bin.",
+      "no": {
+       "Food scraps smell in summer, above all near the coast.": "beside-the-point",
+       "The bins are cheap and come in three cheerful colors.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Plan: teach first aid to all bus drivers so that hurt riders get help sooner.",
+      "a": "Drivers remember what to do when it counts.",
+      "no": {
+       "Most bus drivers enjoy going to a course.": "nice-but-not-needed",
+       "Riders sometimes get hurt.": "already-given"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Plan: a lower speed limit so that the street gets quieter.",
+      "a": "Drivers keep to the new limit.",
+      "no": {
+       "The people on the street have asked for it many times.": "beside-the-point",
+       "The old limit on this street was higher than the new one.": "already-given"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Plan: show the film in the park so that people who cannot pay see it too.",
+      "a": "Those people hear of it and can get there.",
+      "no": {
+       "The film has won a prize and lasts two hours.": "beside-the-point",
+       "The night is warm, and the sky over the park is full of stars.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Plan: tutors from the upper classes help the younger ones to pass math.",
+      "a": "The tutors can explain the math in question.",
+      "no": {
+       "The tutors get a letter of thanks at the end of the year.": "nice-but-not-needed",
+       "The younger ones find some of the teachers too strict.": "beside-the-point"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Plan: a bridge for toads so that fewer die on the road.",
+      "a": "The toads use the bridge.",
+      "no": {
+       "Toads are older than humans.": "beside-the-point",
+       "Drivers find toads interesting and slow down to look.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Plan: print the menu in three languages so that all guests can order alone.",
+      "a": "The guests read one of the three.",
+      "no": {
+       "The cook speaks all three languages quite well.": "beside-the-point",
+       "The new menu looks nice and has a drawing on each page.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Plan: pay for the trip by selling the old piano.",
+      "a": "Somebody will give enough for the piano.",
+      "no": {
+       "Nobody has played the piano since the winter concert.": "nice-but-not-needed",
+       "The trip costs money.": "already-given"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Plan: ban cars near the school so that more children walk.",
+      "a": "Enough children live close enough to walk.",
+      "no": {
+       "Walking is good for the heart and for the mood.": "beside-the-point",
+       "The teachers are in favor of it.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Plan: a phone line for lonely people, staffed at night.",
+      "a": "Lonely people are willing to call a stranger.",
+      "no": {
+       "The line has an easy number with many sevens.": "nice-but-not-needed",
+       "Nights are longer in winter.": "beside-the-point"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Plan: feed the soil with compost so that the beans grow better.",
+      "a": "The beans lack something that compost gives.",
+      "no": {
+       "Beans are a favorite dish in our town.": "beside-the-point",
+       "Compost costs next to nothing and does not smell.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Plan: record the lessons so that sick pupils do not fall behind.",
+      "a": "Sick pupils can watch them at home.",
+      "no": {
+       "The teacher has a pleasant voice.": "nice-but-not-needed",
+       "Some pupils were sick last winter and missed three weeks.": "beside-the-point"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Plan: a fine for late books so that they come back in time.",
+      "a": "The fine matters to those who are late.",
+      "no": {
+       "Most books in the library are novels and guides.": "beside-the-point",
+       "The library needs new shelves and a better lamp at the desk.": "beside-the-point"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Plan: a second exit so that the hall empties faster.",
+      "a": "People see the second exit and use it.",
+      "no": {
+       "The first exit has a heavy door made of oak.": "beside-the-point",
+       "The hall holds two hundred people when all seats are taken.": "beside-the-point"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Plan: an app that reminds people to water the street trees.",
+      "a": "People who get the reminder go out and water.",
+      "no": {
+       "The app has a leaf as its sign and is free.": "nice-but-not-needed",
+       "Trees need water.": "already-given"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Plan: let the class vote on the books so that they read more.",
+      "a": "They read more when they have chosen the book.",
+      "no": {
+       "A vote takes ten minutes of one lesson.": "beside-the-point",
+       "All agree on the same book at once.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Plan: raise the price of plastic bags so that fewer are used.",
+      "a": "Some buyers do without a bag when it costs more.",
+      "no": {
+       "Paper bags are brown and tear in the rain.": "beside-the-point",
+       "The shops earn more by it.": "nice-but-not-needed"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Plan: a map at the station so that strangers find the museum.",
+      "a": "The strangers pass the place where the map hangs.",
+      "no": {
+       "The museum has a famous clock and a small garden.": "beside-the-point",
+       "The map is colorful.": "nice-but-not-needed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-proposal-with-its-price",
+   "can": "propose",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a club has 200 dollars and two wishes: a trip or new drums"
+     },
+     {
+      "p": "a street has one free plot: a garden or a place for bikes"
+     },
+     {
+      "p": "a school day could start an hour later"
+     },
+     {
+      "p": "a library must close on one day of the week and has to choose which"
+     }
+    ]
+   },
+   "materials": "paper or a blank document",
+   "setup": "the case, invented: {p}",
+   "ask": "write a proposal of about 120 words | 1 what exactly should be done, by whom, by when? | 2 one result you expect, and what must be true for it | 3 one value that speaks for it | 4 what it costs: money, time, or something that gets lost | 5 the best rival plan, in words that its friends would accept, and why yours is still better | 6 how would you see after three months that it does not work? | read it aloud, as if to people who must vote tonight",
+   "watch": [
+    {
+     "see": "the cost is missing",
+     "means": "every plan has one",
+     "next": "ask who has to get up earlier, pay or give something up"
+    },
+    {
+     "see": "the rival plan sounds silly",
+     "means": "then it is not the best one",
+     "next": "ask somebody who likes it to write that sentence"
+    },
+    {
+     "see": "there is a value but no result, or the reverse",
+     "means": "many listeners need both",
+     "next": "add the missing half"
+    },
+    {
+     "see": "you promise too much",
+     "means": "nobody can know the future",
+     "next": "write “I expect ..., because ...”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "argue-for-the-other-side",
+   "can": "side",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "homework only on weekdays",
+      "r": "weekends belong to rest and to friends / some want one long quiet day to work"
+     },
+     {
+      "p": "a ban on balloons at the town feast",
+      "r": "string and rubber end up in the river / small shops live from the sale"
+     },
+     {
+      "p": "one common lunch table for all",
+      "r": "nobody sits alone / some need a quiet corner"
+     },
+     {
+      "p": "no lights on the sports field after nine",
+      "r": "neighbors and bats need the dark / workers can only train late"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a coin",
+   "setup": "the plan: {p}. two starting points: {r}",
+   "ask": "first note which side you lean to, and hide the note | toss a coin: it gives you the side for which you speak | find three reasons: a result, a value, a comparison | say, sign or write them in one minute | now answer yourself from the other side, beginning with: you are right that | look at your note: has anything moved? both yes and no are fine | which sentence of the other side could you not answer? that is the one to think about",
+   "watch": [
+    {
+     "see": "you make the other side weak",
+     "means": "easy to do without noticing",
+     "next": "would a friend of that side sign your sentence?"
+    },
+    {
+     "see": "three results and no value",
+     "means": "the plan sounds like arithmetic",
+     "next": "ask: why should anybody care about this result?"
+    },
+    {
+     "see": "you feel torn",
+     "means": "a sign that both sides have a case",
+     "next": "write down what fact would tip the scale"
+    },
+    {
+     "see": "with a partner it gets heated",
+     "means": "the coin chose the side, not you",
+     "next": "swap sides and go on"
+    }
+   ],
+   "safety": "keep to the small cases on the card; you need not tell anybody what you or your family think about politics"
+  }
+ ],
+ "left_out": {
+  "real parties and politicians": "none are named",
+  "which plan is right": "not scored",
+  "where two sides differ": "stasis-theory",
+  "the three kinds of speech compared": "epideictic-rhetoric-praise-blame"
+ },
+ "sources": [
+  "http://classics.mit.edu/Aristotle/rhetoric.1.i.html",
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/stasis_theory/index.html"
+ ],
+ "lines": {
+  "reason.r1": "One could measure later whether the cars are slower.",
+  "reason.r2": "One could look later whether the books are dry.",
+  "reason.r3": "One could count later whether the buses are full.",
+  "reason.r4": "One could count later how much music time is lost; a bad result is a result too.",
+  "reason.r5": "One could count in August whether forty people were fed.",
+  "reason.r6": "One could check later whether the rents went up.",
+  "reason.r7": "One could count later whether three hundred people came.",
+  "reason.r8": "One could look later whether the owls are gone.",
+  "reason.r9": "One could look after a year whether the paint peels.",
+  "reason.r10": "One could see later whether the two groups sit together.",
+  "reason.r11": "One could look later whether the fields are dry.",
+  "reason.r12": "One could count later whether there are fewer calls.",
+  "reason.v1": "It says what is due to everybody: water without pay.",
+  "reason.v2": "It says what is owed to the builders: honor.",
+  "reason.v3": "It says what is fair: users help to repair.",
+  "reason.v4": "It says what is unfair, though the word “will” sounds like a forecast.",
+  "reason.v5": "It says what is wrong: a decision without the people who live there.",
+  "reason.v6": "It says what we may not do with animals.",
+  "reason.v7": "It says what everybody deserves: a quiet place.",
+  "reason.v8": "It says what a town may not do with common things.",
+  "reason.v9": "It says what matters more, freedom or comfort; it weighs two goods, not two plans.",
+  "reason.v10": "It says who should come first: the weakest.",
+  "reason.v11": "It says what is due to beauty: a place in the yard.",
+  "reason.v12": "It says what is fair: equal votes.",
+  "reason.c1": "It weighs a ditch against a wall.",
+  "reason.c2": "It weighs small and open against large and shut.",
+  "reason.c3": "It weighs paint against tiles, though no word says “better.”",
+  "reason.c4": "It weighs doing nothing against a repair.",
+  "reason.c5": "It weighs the bus against the train.",
+  "reason.c6": "It weighs four short lessons against one long one.",
+  "reason.c7": "It weighs one site against the other.",
+  "reason.c8": "It weighs repairing against buying new.",
+  "reason.c9": "It weighs volunteers against a company.",
+  "reason.c10": "It weighs last year’s plan against this one.",
+  "reason.c11": "It weighs a rule against a talk.",
+  "reason.c12": "It weighs a statue against benches.",
+  "reason": "What kind of reason is this?",
+  "reason.r": "it says what will happen; one could check it later",
+  "reason.v": "it says what is fair, owed or due; no count could settle it",
+  "reason.c": "two ways are weighed against each other",
+  "needs.i1": "What must be true if this plan is to reach its goal?",
+  "needs.i1.why": "suppose that nobody reads signs: the plan fails",
+  "needs.i2": "What must be true if this plan is to reach its goal?",
+  "needs.i2.why": "if nobody wants to come at six, the gym stays empty",
+  "needs.i3": "What must be true if this plan is to reach its goal?",
+  "needs.i3.why": "young trees that die give no shade",
+  "needs.i4": "What must be true if this plan is to reach its goal?",
+  "needs.i4.why": "if they buy all the same, the goal is missed",
+  "needs.i5": "What must be true if this plan is to reach its goal?",
+  "needs.i5.why": "if the hall costs more than the tickets bring, nothing is left",
+  "needs.i6": "What must be true if this plan is to reach its goal?",
+  "needs.i6.why": "if fewer are free, the plan works backward",
+  "needs.i7": "What must be true if this plan is to reach its goal?",
+  "needs.i7.why": "a bin that nobody uses changes nothing",
+  "needs.i8": "What must be true if this plan is to reach its goal?",
+  "needs.i8.why": "what is forgotten cannot help",
+  "needs.i9": "What must be true if this plan is to reach its goal?",
+  "needs.i9.why": "a limit that nobody keeps makes no quiet",
+  "needs.i10": "What must be true if this plan is to reach its goal?",
+  "needs.i10.why": "whoever does not hear of it does not come",
+  "needs.i11": "What must be true if this plan is to reach its goal?",
+  "needs.i11.why": "a tutor who cannot explain it does not help, however kind",
+  "needs.i12": "What must be true if this plan is to reach its goal?",
+  "needs.i12.why": "if they hop past it, the road stays deadly",
+  "needs.i13": "What must be true if this plan is to reach its goal?",
+  "needs.i13.why": "a guest who reads none of them is no better off",
+  "needs.i14": "What must be true if this plan is to reach its goal?",
+  "needs.i14.why": "without a buyer at that price there is no trip",
+  "needs.i15": "What must be true if this plan is to reach its goal?",
+  "needs.i15.why": "if they live too far away, they cannot walk, ban or no ban",
+  "needs.i16": "What must be true if this plan is to reach its goal?",
+  "needs.i16.why": "if nobody dares to call, the line stays silent",
+  "needs.i17": "What must be true if this plan is to reach its goal?",
+  "needs.i17.why": "if they lack sun, compost will not help",
+  "needs.i18": "What must be true if this plan is to reach its goal?",
+  "needs.i18.why": "without a screen, or when too ill to watch, they fall behind all the same",
+  "needs.i19": "What must be true if this plan is to reach its goal?",
+  "needs.i19.why": "if they pay gladly, the books still come late",
+  "needs.i20": "What must be true if this plan is to reach its goal?",
+  "needs.i20.why": "if all crowd at the old door, nothing is gained",
+  "needs.i21": "What must be true if this plan is to reach its goal?",
+  "needs.i21.why": "a reminder waters nothing by itself",
+  "needs.i22": "What must be true if this plan is to reach its goal?",
+  "needs.i22.why": "if choice makes no difference to them, the vote does not either",
+  "needs.i23": "What must be true if this plan is to reach its goal?",
+  "needs.i23.why": "if all pay the price, as many are used as before",
+  "needs.i24": "What must be true if this plan is to reach its goal?",
+  "needs.i24.why": "a map in the wrong corner is seen by nobody"
+ }
+}

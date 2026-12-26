@@ -1,0 +1,744 @@
+{
+ "topic": "operating-system-updates",
+ "learner": "self",
+ "understand": {
+  "why": "programs have faults; some are holes through which others can get in; an update closes them",
+  "kinds": "security fixes, repairs, new features, and a new main version: they differ in hurry and in risk",
+  "done": "an update has three steps: fetched, installed, restarted; often only the last one makes it work",
+  "real": "a real update comes through the settings of the device, never from a web page or a caller",
+  "end": "one day the maker stops: the device still runs, but new holes stay open"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells what kind of change a line in the notes describes"
+  },
+  "state": {
+   "claim": "transfer",
+   "does": "judges how safe a device is now and what comes next"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "makes a plan for updates that disturbs nobody"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "weighs updating at once against waiting"
+  }
+ },
+ "errors": {
+  "takes-repair-for-hole": {
+   "looks": "takes a repair for a security fix, or the other way round",
+   "suggests": "both begin with: fixed",
+   "next": "ask: does it annoy you, or does it let somebody in?"
+  },
+  "takes-new-for-safe": {
+   "looks": "takes a new feature for a safety fix",
+   "suggests": "both come in the same package",
+   "next": "ask: what could somebody have done before?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "thinks-fetched-is-done": {
+   "looks": "thinks that a downloaded update protects already",
+   "suggests": "the bar was full",
+   "next": "ask: is the old program still running?"
+  },
+  "fears-each-update": {
+   "looks": "thinks that updates only do harm",
+   "suggests": "now and then one does cause trouble",
+   "next": "ask: which risk grows with each week of waiting?"
+  },
+  "follows-the-loud-window": {
+   "looks": "takes an update from a page or a caller",
+   "suggests": "it looks like the system",
+   "next": "open the settings yourself: does it say the same there?"
+  },
+  "waits-for-ever": {
+   "looks": "puts it off without a date",
+   "suggests": "it never suits",
+   "next": "choose an hour at which nobody needs the device"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-change",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "note",
+    "groups": {
+     "s": "it closes a security hole",
+     "r": "it repairs a fault",
+     "n": "it brings something new"
+    },
+    "items": [
+     {
+      "t": "A prepared picture could run a program without asking.",
+      "g": "s",
+      "e": {
+       "r": "takes-repair-for-hole",
+       "n": "takes-new-for-safe"
+      }
+     },
+     {
+      "t": "An app could read messages without permission.",
+      "g": "s",
+      "e": {
+       "r": "takes-repair-for-hole",
+       "n": "takes-new-for-safe"
+      }
+     },
+     {
+      "t": "Anyone nearby could join by Bluetooth without a code.",
+      "g": "s",
+      "e": {
+       "r": "takes-repair-for-hole",
+       "n": "takes-new-for-safe"
+      }
+     },
+     {
+      "t": "With a trick, the lock screen could be passed.",
+      "g": "s",
+      "e": {
+       "r": "takes-repair-for-hole",
+       "n": "takes-new-for-safe"
+      }
+     },
+     {
+      "t": "A web page could switch on the microphone.",
+      "g": "s",
+      "e": {
+       "r": "takes-repair-for-hole",
+       "n": "takes-new-for-safe"
+      }
+     },
+     {
+      "t": "A guest account could change the owner’s files.",
+      "g": "s",
+      "e": {
+       "r": "takes-repair-for-hole",
+       "n": "takes-new-for-safe"
+      }
+     },
+     {
+      "t": "Passwords were stored so that other programs could read them.",
+      "g": "s",
+      "e": {
+       "r": "takes-repair-for-hole",
+       "n": "takes-new-for-safe"
+      }
+     },
+     {
+      "t": "An attacker in the same Wi-Fi could replace a download.",
+      "g": "s",
+      "e": {
+       "r": "takes-repair-for-hole",
+       "n": "takes-new-for-safe"
+      }
+     },
+     {
+      "t": "A prepared email could start a program when it was only shown.",
+      "g": "s",
+      "e": {
+       "r": "takes-repair-for-hole",
+       "n": "takes-new-for-safe"
+      }
+     },
+     {
+      "t": "An app could find out where you are, although you had refused.",
+      "g": "s",
+      "e": {
+       "r": "takes-repair-for-hole",
+       "n": "takes-new-for-safe"
+      }
+     },
+     {
+      "t": "The alarm rang an hour late after the clock change.",
+      "g": "r",
+      "e": {
+       "s": "takes-repair-for-hole",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The sound was missing when a second screen was plugged in.",
+      "g": "r",
+      "e": {
+       "s": "takes-repair-for-hole",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The letter ß was printed as a square.",
+      "g": "r",
+      "e": {
+       "s": "takes-repair-for-hole",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The battery showed 100 percent for hours and then dropped to 60.",
+      "g": "r",
+      "e": {
+       "s": "takes-repair-for-hole",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The calculator closed when you turned the phone.",
+      "g": "r",
+      "e": {
+       "s": "takes-repair-for-hole",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Photos appeared upside down in the list.",
+      "g": "r",
+      "e": {
+       "s": "takes-repair-for-hole",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The printer took two sheets for one page.",
+      "g": "r",
+      "e": {
+       "s": "takes-repair-for-hole",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Typing was slow in very long texts.",
+      "g": "r",
+      "e": {
+       "s": "takes-repair-for-hole",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The weather showed the town of last week.",
+      "g": "r",
+      "e": {
+       "s": "takes-repair-for-hole",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The screen reader skipped the third line of a list.",
+      "g": "r",
+      "e": {
+       "s": "takes-repair-for-hole",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Emojis: a goose, a harp and a shovel.",
+      "g": "n",
+      "e": {
+       "s": "takes-new-for-safe",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "The desktop can turn dark in the evening.",
+      "g": "n",
+      "e": {
+       "s": "takes-new-for-safe",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "Two windows can now be glued side by side.",
+      "g": "n",
+      "e": {
+       "s": "takes-new-for-safe",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "Captions can be shown for every video on the device.",
+      "g": "n",
+      "e": {
+       "s": "takes-new-for-safe",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "The menu has rounded corners.",
+      "g": "n",
+      "e": {
+       "s": "takes-new-for-safe",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "You can sign a PDF with your finger.",
+      "g": "n",
+      "e": {
+       "s": "takes-new-for-safe",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "The keyboard now knows Welsh.",
+      "g": "n",
+      "e": {
+       "s": "takes-new-for-safe",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "A second clock for another time zone fits on the start screen.",
+      "g": "n",
+      "e": {
+       "s": "takes-new-for-safe",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "The camera has a mode for documents.",
+      "g": "n",
+      "e": {
+       "s": "takes-new-for-safe",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "Folders can have colors.",
+      "g": "n",
+      "e": {
+       "s": "takes-new-for-safe",
+       "r": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-it-in-force",
+   "can": "state",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "force",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The laptop says: “Update installed. Restart needed.” You work on for a week.",
+      "a": "mostly still the old one",
+      "no": {
+       "the new one, it says installed": "thinks-fetched-is-done",
+       "none, both are switched off": "fears-each-update"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The bar shows “Downloading: 100%”.",
+      "a": "it has been fetched, not yet installed",
+      "no": {
+       "everything": "thinks-fetched-is-done",
+       "nothing, a bar means nothing": "fears-each-update"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A page about recipes shows: “Your system is out of date! Press here!”",
+      "a": "close the page, then look into the settings",
+      "no": {
+       "press the button, for updates are important": "follows-the-loud-window",
+       "write the page an email": "follows-the-loud-window"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A man phones: “I am from your computer company. I will do the update for you, give me access.”",
+      "a": "hang up and tell a grown-up",
+      "no": {
+       "give access, but watch him closely": "follows-the-loud-window",
+       "ask him to call again tomorrow": "follows-the-loud-window"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The note says: “This hole is already being used by attackers.”",
+      "a": "today",
+      "no": {
+       "at the next holiday": "waits-for-ever",
+       "when a friend has tried it": "waits-for-ever"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A new main version came out yesterday. Your old one still gets security fixes. You have an exam on the laptop tomorrow.",
+      "a": "take the fixes, wait with the new version",
+      "no": {
+       "install the new version tonight": "thinks-fetched-is-done",
+       "switch off all updates for a year": "fears-each-update"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "On March 1 a fix comes out. Attackers read the fix to learn where the hole was.",
+      "a": "who has not installed it",
+      "no": {
+       "who has installed it": "fears-each-update",
+       "everybody alike": "waits-for-ever"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An old tablet has got no updates since 2021. It still runs.",
+      "a": "holes found since then are still open",
+      "no": {
+       "it runs without trouble, so it must be safe": "waits-for-ever",
+       "nobody attacks old devices": "waits-for-ever"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Support for Windows 10 ended on October 14, 2025.",
+      "a": "no free fixes in the normal way any more",
+      "no": {
+       "it switched itself off on that day and cannot be started again": "fears-each-update",
+       "nothing, it goes on as before": "waits-for-ever"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Your phone has 1 GB of free room. The update needs 5 GB.",
+      "a": "making room",
+      "no": {
+       "pressing the button again and again": "waits-for-ever",
+       "buying a new phone": "fears-each-update"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An update runs: “Do not switch off.” The battery is at 6 percent.",
+      "a": "the charger",
+      "no": {
+       "a restart": "thinks-fetched-is-done",
+       "a second update": "follows-the-loud-window"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Automatic updates are on. The laptop lies switched off in a drawer for two months.",
+      "a": "no, switched off it fetches nothing",
+      "no": {
+       "yes, automatic means that nobody has to do anything": "thinks-fetched-is-done",
+       "yes, if the drawer is dry": "thinks-fetched-is-done"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "After an update the printer no longer prints. Everything else works.",
+      "a": "look for a newer driver from the printer’s maker",
+      "no": {
+       "never update again": "fears-each-update",
+       "install the repair tool that a pop-up on some page offers you": "follows-the-loud-window"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ivo says: “I have had no update for three years and nothing has happened.”",
+      "a": "some break-ins are never noticed",
+      "no": {
+       "three years are too short a time to be sure of anything": "waits-for-ever",
+       "nothing, it is a proof": "waits-for-ever"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Lin says: “An update once broke my sound, so updates are more dangerous than holes.”",
+      "a": "a comparison of the two risks",
+      "no": {
+       "the name of the song": "fears-each-update",
+       "a louder speaker": "fears-each-update"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The browser has a small arrow: “Restart to update”. The system itself is up to date.",
+      "a": "yes, it meets strange pages all day",
+      "no": {
+       "no, the system covers it": "thinks-fetched-is-done",
+       "no, browsers have no faults": "waits-for-ever"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The Wi-Fi router in the hall is eight years old. Nobody has ever thought of it.",
+      "a": "yes, it is a small computer",
+      "no": {
+       "no, it is only a box with a few lights and cables": "waits-for-ever",
+       "no, the laptop updates it": "thinks-fetched-is-done"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A school laptop says: “Your organization manages updates.”",
+      "a": "restart when it asks",
+      "no": {
+       "switch the updates off": "fears-each-update",
+       "fetch them from some page yourself": "follows-the-loud-window"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You read: version 14.2.1 follows version 14.2.",
+      "a": "small fixes",
+      "no": {
+       "a wholly new system": "takes-new-for-safe",
+       "nothing": "waits-for-ever"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Of 138 holes that were attacked in 2023, 97 were used before there was a fix, Google’s researchers counted.",
+      "a": "updates help much, but do not cover all",
+      "no": {
+       "updates are useless": "fears-each-update",
+       "after an update nothing bad can happen to you any more": "takes-new-for-safe"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Of the holes that were first attacked after the fix came out, more than half were attacked within a month (2023).",
+      "a": "installing within days",
+      "no": {
+       "installing once a year": "waits-for-ever",
+       "installing after half a year": "waits-for-ever"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The update asks: “Now, tonight, or remind me later?” You are in the middle of a talk.",
+      "a": "tonight",
+      "no": {
+       "remind me later, each day anew": "waits-for-ever",
+       "now, in front of everybody": "thinks-fetched-is-done"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A window says: “Update ready.” You are not sure if it is real.",
+      "a": "open the settings yourself and look there",
+      "no": {
+       "press the button in the window and see what happens then": "follows-the-loud-window",
+       "call the number in the window": "follows-the-loud-window"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The new version wants a face scan for unlocking. You would rather not.",
+      "a": "no, a code usually still works",
+      "no": {
+       "yes, an update is an order": "fears-each-update",
+       "yes, or no more fixes come": "fears-each-update"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "an-hour-that-suits",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "a laptop for three people: a school report until nine in the evening, a parent’s shift plan at six in the morning, films on Sunday",
+      "g": "at night on a weekday after nine, plugged in; the report saved; done before six"
+     },
+     {
+      "h": "a phone that is also the alarm clock, with 2 GB of room left",
+      "g": "in the afternoon, not at night; make room first; check the alarm afterward"
+     },
+     {
+      "h": "a library with ten public computers, open from ten to six",
+      "g": "before ten; one computer first, the others when it works"
+     },
+     {
+      "h": "a tablet with which a grandmother reads the news; it asks for a restart every day, and she always presses “later”",
+      "g": "choose a fixed hour with her; show where the real notice stands; she keeps control"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the case: {h}",
+   "ask": "make a small plan: who must be asked? what must be saved? is it plugged in, is there room, is there Wi-Fi? at what hour? | what do you check when it is done: name three things | one plan: {g} | what if it goes wrong: who can help, and where is the second copy? | write the note that you would stick on the device, in ten words | how would the plan change if the notes say: “already being used by attackers”?",
+   "watch": [
+    {
+     "see": "the hour suits only you",
+     "means": "then somebody else presses “later”",
+     "next": "ask who uses it before breakfast"
+    },
+    {
+     "see": "forgets the restart",
+     "means": "then the old version still runs",
+     "next": "put it into the plan as a step of its own"
+    },
+    {
+     "see": "wants to do it behind the owner’s back",
+     "means": "well meant, but it is not your device",
+     "next": "write what you would say to the person"
+    },
+    {
+     "see": "has no check at the end",
+     "means": "one trusts the bar",
+     "next": "sound, printer, alarm: which one would hurt most if it failed?"
+    }
+   ],
+   "safety": "a plan on paper; nobody updates a device without its owner"
+  },
+  {
+   "id": "now-or-later",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "u": "a small package: “closes two security holes”",
+      "a": "little can go wrong, and the hole is open meanwhile: at once, or tonight"
+     },
+     {
+      "u": "a new main version, out for three days; the old one still gets fixes",
+      "a": "waiting some weeks costs little; first a second copy of the files"
+     },
+     {
+      "u": "a new main version; for the old one the fixes end next month",
+      "a": "plan it within the month: copy, a free afternoon, somebody to help"
+     },
+     {
+      "u": "a package with a new look and one closed hole, together",
+      "a": "the hole decides: take it; one gets used to the look"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, pencil",
+   "setup": "the update: {u}",
+   "ask": "sheet one: three reasons for doing it at once; sheet two: three reasons for waiting | argue both sides as well as you can, aloud or with a partner; change sides after two minutes | which reason would still stand if the other side is right? | give your call and the day by which it must be done | compare: {a} | what news would turn your call round?",
+   "watch": [
+    {
+     "see": "one sheet stays empty",
+     "means": "then you know only your own side",
+     "next": "think of somebody whose exam is tomorrow, and of somebody whose data were stolen"
+    },
+    {
+     "see": "says “later” without a day",
+     "means": "later is not a plan",
+     "next": "write a date"
+    },
+    {
+     "see": "treats all updates alike",
+     "means": "they differ in hurry and in risk",
+     "next": "which of the three kinds is in the package?"
+    },
+    {
+     "see": "says that the makers only want to sell new devices",
+     "means": "a fair question; it does not close the hole",
+     "next": "look at which updates this holds for, and for which not"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "installing programs": "software-installation-management",
+  "copies before a big change": "system-backup-and-recovery",
+  "the router": "wifi-and-network-basics"
+ },
+ "jobs": {
+  "counterexample": "is-it-in-force: automatic, but in the drawer",
+  "find the error": "is-it-in-force: two weak arguments",
+  "new use": "an-hour-that-suits",
+  "produce": "an-hour-that-suits"
+ },
+ "sources": [
+  "https://www.cisa.gov/secure-our-world/update-software",
+  "https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281",
+  "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023?hl=en",
+  "https://support.microsoft.com/en-us/windows/protect-yourself-from-tech-support-scams-2ebf91bd-f94c-2a8a-e541-f5c800d18435"
+ ],
+ "lines": {
+  "note": "a line from the notes of an update. what kind of change is it?",
+  "note.s": "somebody could have got in, read or changed something without being allowed to",
+  "note.r": "something did not work as it should; nobody could get in by it",
+  "note.n": "the device can do something, or shows something, that it did not before",
+  "force.i1": "which version runs in this week?",
+  "force.i1.why": "parts that are in use can only be swapped at a restart",
+  "force.i2": "what is done?",
+  "force.i2.why": "fetch, install, restart: three steps",
+  "force.i3": "what do you do?",
+  "force.i3.why": "the device itself knows whether it needs an update",
+  "force.i4": "what is right?",
+  "force.i4.why": "Microsoft and the consumer office FTC say it plainly: such calls are a trick",
+  "force.i5": "how soon?",
+  "force.i5.why": "somebody is already trying the door",
+  "force.i6": "what is sensible?",
+  "force.i6.why": "the large change can wait until you have time and a second copy of your files",
+  "force.i7": "who is worse off from that day on?",
+  "force.i7.why": "the fix also shows the way to the hole",
+  "force.i8": "what is true?",
+  "force.i8.why": "that it runs says nothing about holes",
+  "force.i9": "what does that mean for a computer with it?",
+  "force.i9.why": "Microsoft offers extra security updates for a time and a newer Windows; the owner has to decide",
+  "force.i10": "what comes first?",
+  "force.i10.why": "with its owner: move films to another place first",
+  "force.i11": "what is needed at once?",
+  "force.i11.why": "power that fails in the middle can leave a device that does not start; so plug it in before you begin",
+  "force.i12": "is it up to date?",
+  "force.i12.why": "after a long rest: let it update first",
+  "force.i13": "what is a good next step?",
+  "force.i13.why": "one fault, one repair; without updates the holes stay",
+  "force.i14": "what is weak in this argument?",
+  "force.i14.why": "and luck until now does not close a hole",
+  "force.i15": "what is missing?",
+  "force.i15.why": "one bad case shows that it happens, not how often, nor what the other side costs",
+  "force.i16": "does the browser matter too?",
+  "force.i16.why": "programs have their own updates",
+  "force.i17": "does it need updates?",
+  "force.i17.why": "tell the person who looks after it; its maker’s page says how",
+  "force.i18": "what is your part?",
+  "force.i18.why": "the school chooses; without the restart it does not work",
+  "force.i19": "what is most likely in it?",
+  "force.i19.why": "many makers count so: the last number for small steps; what is in it stands in the notes",
+  "force.i20": "what follows for you?",
+  "force.i20.why": "the other 41 were used after the fix was out: against those the update helps; care is needed besides",
+  "force.i21": "which habit fits best?",
+  "force.i21.why": "a month is too long already",
+  "force.i22": "what is best?",
+  "force.i22.why": "a fixed hour is better than later; save your work and plug the device in",
+  "force.i23": "how can you find out?",
+  "force.i23.why": "the way you go yourself cannot be faked by a window",
+  "force.i24": "must you?",
+  "force.i24.why": "new features can mostly be refused; the fixes come all the same"
+ }
+}

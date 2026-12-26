@@ -1,0 +1,853 @@
+{
+ "topic": "writing-and-sending-an-email",
+ "learner": "self",
+ "understand": {
+  "exact": "an address must match in every sign; one wrong letter is another address, or none",
+  "form": "an address has a name, one @, and a place with a dot in it; no spaces",
+  "order": "write the text first and put the address in last: an unfinished email cannot leave without one",
+  "window": "some programs hold an email back for a few seconds so that you can undo; after that it is with the other person",
+  "reader": "the reader has only what you wrote: what, when, where, who you are, what you want"
+ },
+ "can": {
+  "addr": {
+   "claim": "recognize",
+   "does": "tells a right address from a slip and from something that cannot be an address"
+  },
+  "after": {
+   "claim": "explain",
+   "does": "says what can still be changed at each moment, and what the reader is missing"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes an email that needs no question back"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "finds the faults in a finished draft"
+  }
+ },
+ "errors": {
+  "suspects-a-right-one": {
+   "looks": "sees a slip where there is none",
+   "suggests": "may expect a fault in each line",
+   "next": "put the two under each other and touch each sign"
+  },
+  "overlooks-the-slip": {
+   "looks": "calls a changed address right",
+   "suggests": "may read the word as a whole and not letter by letter",
+   "next": "compare from the end to the beginning, sign by sign"
+  },
+  "mixes-slip-and-impossible": {
+   "looks": "mixes an address that belongs to nobody or somebody else with one that has no address form",
+   "suggests": "both are wrong; only one can be sent off at all",
+   "next": "ask: one @, a dot after it, no space?"
+  },
+  "believes-in-calling-back": {
+   "looks": "thinks a sent email can still be changed or fetched",
+   "suggests": "some programs give a few seconds; that is all you can count on",
+   "next": "ask: where is the email now?"
+  },
+  "trusts-the-program": {
+   "looks": "thinks the program notices the mistake",
+   "suggests": "it checks the form of an address, not whom you mean",
+   "next": "ask: how could it know whom you meant?"
+  },
+  "misses-the-gap": {
+   "looks": "does not see what the reader lacks",
+   "suggests": "may know it and so read it into the text",
+   "next": "read it as somebody who knows nothing"
+  },
+  "asks-for-too-much": {
+   "looks": "wants something the reader does not need",
+   "suggests": "more words do not make it clearer",
+   "next": "ask: what will the reader do with that?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "right-slip-or-impossible",
+   "can": "addr",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "addr",
+    "groups": {
+     "r": "the same address",
+     "s": "a slip: another address",
+     "n": "no address: it cannot be sent"
+    },
+    "items": [
+     {
+      "t": "ana.lopez@hill.example → ana.lopez@hill.example",
+      "g": "r",
+      "e": {
+       "s": "suspects-a-right-one",
+       "n": "suspects-a-right-one"
+      }
+     },
+     {
+      "t": "li-wen@town.example → li-wen@town.example",
+      "g": "r",
+      "e": {
+       "s": "suspects-a-right-one",
+       "n": "suspects-a-right-one"
+      }
+     },
+     {
+      "t": "m.okafor7@mail.example → m.okafor7@mail.example",
+      "g": "r",
+      "e": {
+       "s": "suspects-a-right-one",
+       "n": "suspects-a-right-one"
+      }
+     },
+     {
+      "t": "choir2027@song.example → choir2027@song.example",
+      "g": "r",
+      "e": {
+       "s": "suspects-a-right-one",
+       "n": "suspects-a-right-one"
+      }
+     },
+     {
+      "t": "info@north-library.example → info@north-library.example",
+      "g": "r",
+      "e": {
+       "s": "suspects-a-right-one",
+       "n": "suspects-a-right-one"
+      }
+     },
+     {
+      "t": "sam.o.neil@hill.example → sam.o.neil@hill.example",
+      "g": "r",
+      "e": {
+       "s": "suspects-a-right-one",
+       "n": "suspects-a-right-one"
+      }
+     },
+     {
+      "t": "b11@bus.example → b11@bus.example",
+      "g": "r",
+      "e": {
+       "s": "suspects-a-right-one",
+       "n": "suspects-a-right-one"
+      }
+     },
+     {
+      "t": "room.101@school.example → room.101@school.example",
+      "g": "r",
+      "e": {
+       "s": "suspects-a-right-one",
+       "n": "suspects-a-right-one"
+      }
+     },
+     {
+      "t": "tom_reed@lake.example → tom-reed@lake.example",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-slip",
+       "n": "mixes-slip-and-impossible"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "li-wen@town.example → liwen@town.example",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-slip",
+       "n": "mixes-slip-and-impossible"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "m.okafor7@mail.example → m.okafor1@mail.example",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-slip",
+       "n": "mixes-slip-and-impossible"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "choir2027@song.example → choir2072@song.example",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-slip",
+       "n": "mixes-slip-and-impossible"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "info@north-library.example → info@north-libary.example",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-slip",
+       "n": "mixes-slip-and-impossible"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "sam.o.neil@hill.example → sam.o.niel@hill.example",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-slip",
+       "n": "mixes-slip-and-impossible"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "b11@bus.example → bll@bus.example",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-slip",
+       "n": "mixes-slip-and-impossible"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "room.101@school.example → room.1O1@school.example",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-slip",
+       "n": "mixes-slip-and-impossible"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "ana.lopez@hill.example → ana.lopez.hill.example",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-slip",
+       "s": "mixes-slip-and-impossible"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "li-wen@town.example → li-wen@",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-slip",
+       "s": "mixes-slip-and-impossible"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "m.okafor7@mail.example → m.okafor7@@mail.example",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-slip",
+       "s": "mixes-slip-and-impossible"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "choir2027@song.example → choir2027@song example",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-slip",
+       "s": "mixes-slip-and-impossible"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "info@north-library.example → info(at)north-library.example",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-slip",
+       "s": "mixes-slip-and-impossible"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "sam.o.neil@hill.example → Sam O. Neil",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-slip",
+       "s": "mixes-slip-and-impossible"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "b11@bus.example → b11@bus,example",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-slip",
+       "s": "mixes-slip-and-impossible"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "jj.jansen@mail.example → www.mail.example/jj.jansen",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-slip",
+       "s": "mixes-slip-and-impossible"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "a_b.reyes@lake.example → a_b.reyes@lake.example",
+      "g": "r",
+      "e": {
+       "s": "suspects-a-right-one",
+       "n": "suspects-a-right-one"
+      }
+     },
+     {
+      "t": "team-22@garden.example → team-22@garden.example",
+      "g": "r",
+      "e": {
+       "s": "suspects-a-right-one",
+       "n": "suspects-a-right-one"
+      }
+     },
+     {
+      "t": "nora.king@hill.example → nora.knig@hill.example",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-slip",
+       "n": "mixes-slip-and-impossible"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "office@lake-club.example → office@lake-club.example.net",
+      "g": "s",
+      "e": {
+       "r": "overlooks-the-slip",
+       "n": "mixes-slip-and-impossible"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "team-22@garden.example → team-22 @garden.example",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-slip",
+       "s": "mixes-slip-and-impossible"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "nora.king@hill.example → @hill.example",
+      "g": "n",
+      "e": {
+       "r": "overlooks-the-slip",
+       "s": "mixes-slip-and-impossible"
+      },
+      "w": "x4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-now",
+   "can": "after",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "now",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Your program keeps emails for 10 seconds with an Undo button. You sent one 4 seconds ago to the wrong person.",
+      "a": "press Undo and correct the address",
+      "no": {
+       "edit it in the Sent folder": "believes-in-calling-back",
+       "wait until the program notices the mistake": "trusts-the-program"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Your program keeps emails for 10 seconds with an Undo button. You sent one an hour ago to the wrong person.",
+      "a": "write to that person and say so",
+      "no": {
+       "press Undo and correct the address": "believes-in-calling-back",
+       "change the address of the email in the Sent folder": "believes-in-calling-back"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You delete an email from your own Sent folder one day after sending it.",
+      "a": "nothing: it stays there",
+      "no": {
+       "it disappears there as well": "believes-in-calling-back",
+       "it turns into an empty email": "believes-in-calling-back"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You type ben@lake.example, but Ben’s address is ben.k@lake.example. Somebody else owns the first one.",
+      "a": "to the stranger",
+      "no": {
+       "to Ben, he is the nearest match": "trusts-the-program",
+       "nowhere, the program stops it": "trusts-the-program"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You sent an email to an address that nobody owns.",
+      "a": "an automatic message that it could not be delivered",
+      "no": {
+       "nothing: an email like that simply disappears": "trusts-the-program",
+       "the email goes to the most similar address": "trusts-the-program"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You type the first letters, and the program offers: Maria Gomez, Maria Goss. You want Maria Goss.",
+      "a": "the address after the name",
+      "no": {
+       "that the name begins with Maria": "trusts-the-program",
+       "nothing: it knows your contacts better than you": "trusts-the-program"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Subject: Saturday\nText: Can you bring them? Thanks, Eli",
+      "a": "what “them” are",
+      "no": {
+       "who has written this": "misses-the-gap",
+       "how Eli is": "asks-for-too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Subject: Library card\nText: Hello, I lost my card. What does a new one cost, and when are you open? — sent to the town library, with no name",
+      "a": "who is writing",
+      "no": {
+       "what the writer wants": "misses-the-gap",
+       "why the card was lost": "asks-for-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Subject: Practice moved\nText: Practice is at the small gym this week, not the large one. Same time. Coach Dee",
+      "a": "nothing: it is complete",
+      "no": {
+       "at what time it begins": "misses-the-gap",
+       "why it was moved": "asks-for-too-much"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Subject: (empty)\nText: The meeting is on May 4 at five in room 12. Please say by Monday if you can come. Noor",
+      "a": "write a subject line",
+      "no": {
+       "add more reasons": "asks-for-too-much",
+       "nothing at all": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Subject: Question\nText: Dear Ms. Bell, may I hand in the map on Thursday? I was ill until today. Thank you, Theo Park, class 7b",
+      "a": "the subject line",
+      "no": {
+       "the line that gives the name": "misses-the-gap",
+       "the reason": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Subject: Book swap\nText: Hi all, we swap books on Friday. Bring one or two that you have finished. Rosa",
+      "a": "at what time and where",
+      "no": {
+       "who has written it": "misses-the-gap",
+       "which color the covers of the books have": "asks-for-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You write: “I have attached the poem.” Then you press Send. You never added the file.",
+      "a": "your text without the poem",
+      "no": {
+       "your text with the poem, because you named it": "trusts-the-program",
+       "a question from the program": "trusts-the-program"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An email is half written. The address is in already. Your elbow hits Send.",
+      "a": "putting the address in last",
+      "no": {
+       "a longer and clearer subject line": "misses-the-gap",
+       "writing faster": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You write to a shop. Your text ends: “Please call me.”",
+      "a": "a number that a grown-up allows you to give",
+      "no": {
+       "your address, your birthday and a photo of you": "asks-for-too-much",
+       "nothing more": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Kim answers your email. In the answer you see your own address.",
+      "a": "every email shows who sent it",
+      "no": {
+       "Kim guessed it": "misses-the-gap",
+       "Kim opened your account": "trusts-the-program"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You wrote “See you on Monday, June 3”. June 3 is a Tuesday. You sent it yesterday.",
+      "a": "send a second, short email with the right day",
+      "no": {
+       "correct the sent one": "believes-in-calling-back",
+       "wait and see on which of the two days people come": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Subject: Bus 11, Tuesday: left my gray hat\nText: It was on the back seat at about four. Did somebody find it? Lena Ott",
+      "a": "what it is about, and when",
+      "no": {
+       "nothing useful": "misses-the-gap",
+       "who has the hat": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You want to send the same invitation to a friend and to a neighbor. Your draft says: “You know where I live.”",
+      "a": "for anybody who has never been there",
+      "no": {
+       "for nobody": "misses-the-gap",
+       "for both, always": "asks-for-too-much"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A work mailbox has a Recall button. You wrote from it to a friend at another service.",
+      "a": "no, it only works inside one organization",
+      "no": {
+       "yes, from everywhere": "believes-in-calling-back",
+       "yes, if you are quick": "believes-in-calling-back"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Text: Hi, it is me again. As I said, the thing has changed. Could you do it the other way? Bye",
+      "a": "none of these",
+      "no": {
+       "what has changed": "misses-the-gap",
+       "who is writing": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Subject: Two tickets left for Sunday\nText: The play starts at six. Who wants them? First answer gets them. Ada",
+      "a": "an answer from people who want to go",
+      "no": {
+       "help with the costumes for the play on Sunday": "misses-the-gap",
+       "money for old tickets": "asks-for-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You read your draft aloud and stumble twice in the same sentence.",
+      "a": "the reader may stumble there too",
+      "no": {
+       "your voice is tired": "misses-the-gap",
+       "the email is too short": "asks-for-too-much"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An unfinished email lies in the Drafts folder.",
+      "a": "only somebody who gets into your mailbox",
+      "no": {
+       "the person whose address is in the To line": "trusts-the-program",
+       "everybody in your contacts": "trusts-the-program"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You find a spelling mistake in an email you sent this morning. The sense is clear.",
+      "a": "leave it",
+      "no": {
+       "correct it in the Sent folder": "believes-in-calling-back",
+       "send it three more times": "asks-for-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The To line holds the right name, but the address behind it is an old one that nobody reads any more.",
+      "a": "your friend does not see the email",
+      "no": {
+       "the program finds the new address by itself": "trusts-the-program",
+       "it waits until the friend looks": "trusts-the-program"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Subject: Help!!!\nText: The tap in the club kitchen drips. Could somebody look at it this week? Jon",
+      "a": "Club kitchen: tap drips",
+      "no": {
+       "HELP ME NOW": "misses-the-gap",
+       "Hello from Jon": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Your message has four questions in one long paragraph. The reader answers only the first.",
+      "a": "number the questions",
+      "no": {
+       "ask them in capitals": "misses-the-gap",
+       "send it again unchanged": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You press Send. The device has no internet at that moment.",
+      "a": "waiting in your device",
+      "no": {
+       "with the reader": "trusts-the-program",
+       "lost for good": "misses-the-gap"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Subject: Thanks\nText: Dear Mr. Cho, thank you for the tour of the bakery. We liked the big oven most. Class 6a",
+      "a": "nothing",
+      "no": {
+       "send more bread": "asks-for-too-much",
+       "answer within a day": "asks-for-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "an-email-on-paper",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "you want to know whether a chess club takes beginners",
+      "r": "club office",
+      "m": "who you are, that you are a beginner, day and cost, whom to answer"
+     },
+     {
+      "c": "you left a blue bag in the sports hall",
+      "r": "the caretaker",
+      "m": "what, where, when, what is special about it, when you can fetch it"
+     },
+     {
+      "c": "you cannot come to a group meeting, and you have the poster",
+      "r": "your group",
+      "m": "that you are missing, where the poster is, who can fetch it and until when"
+     },
+     {
+      "c": "you would like one more week to return a library book",
+      "r": "the library",
+      "m": "title, the day it is due, the day you ask for, your name"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "case: {c} | reader: {r} | draw a frame with three fields: To, Subject, text | no device, no real address: invent one that ends in .example",
+   "ask": "write the text first, then the subject, and the address last | say it aloud as the reader, who knows nothing of you | mark each spot where the reader would have to ask back | compare: a reader needs {m} | mend it | then try to make it shorter by a third without losing anything | with a partner: they answer only what your email makes clear",
+   "watch": [
+    {
+     "see": "the wish stands in the last line",
+     "means": "the reader has to dig for it",
+     "next": "move it to the first or second sentence"
+    },
+    {
+     "see": "no name at the end",
+     "means": "the reader sees only an address",
+     "next": "add your name, and your class or group if it matters"
+    },
+    {
+     "see": "more about you than the reader needs",
+     "means": "home address, birthday and photos do not belong in a first email",
+     "next": "cross out what the reader will not use"
+    },
+    {
+     "see": "your order or greeting differs from the card",
+     "means": "fine; greetings differ between families, languages and countries",
+     "next": "check only whether anything is missing"
+    }
+   ],
+   "safety": "nothing is sent; no real address, number or password on the sheet"
+  },
+  {
+   "id": "the-last-look",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "To: coach.dee@lakeclub.example (the real one: coach.dee@lake-club.example)\nSubject: Hi\nText: I can not come on Saturday. I have attached the form. Bo\nno file is attached",
+      "f": "address: the hyphen is missing; subject says nothing; the form is not attached"
+     },
+     {
+      "d": "To: (three friends)\nSubject: Film night\nText: Film night is on Friday the 13th at my place. Bring a pillow!\nthe 13th is a Saturday, and there is no name",
+      "f": "day and date do not fit; no time; no name"
+     },
+     {
+      "d": "To: info@museum.example\nSubject: Visit of class 7c on May 9\nText: Dear Sir or Madam, we are 24 people. Is a tour possible at ten? What does it cost? Thank you, Ines Brandt, class 7c",
+      "f": "no fault: it can go off as it is"
+     },
+     {
+      "d": "To: nadia@home.example\nSubject: Re: Re: Fwd: cake\nText: ok but not the other one, he is allergic",
+      "f": "which one? who is allergic, and to what? for food this must be exact: write it out in full"
+     }
+    ]
+   },
+   "materials": "pencil",
+   "setup": "read this draft:\n{d}",
+   "ask": "you have half a minute before it goes off | look in this order: address, subject, day and time, file, name | write down what you would change | compare: {f} | which of the faults could the program have noticed? | why can it not notice the others? | make your own list of five looks, in five words",
+   "watch": [
+    {
+     "see": "finds a fault in the draft that has none",
+     "means": "you may expect one each time",
+     "next": "ask of each change: what goes wrong without it?"
+    },
+    {
+     "see": "reads only the text",
+     "means": "most costly slips stand above it",
+     "next": "begin at the address"
+    },
+    {
+     "see": "says that the program will warn you",
+     "means": "it knows the form of an address, not your friend",
+     "next": "ask what it would have to know"
+    },
+    {
+     "see": "your list is longer than five",
+     "means": "a long list is not used",
+     "next": "keep the looks that would have caught something"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "To, Cc, Bcc": "email-fundamentals",
+  "reply, forward, search, folders": "email-composition-and-sending",
+  "tone": "email-etiquette",
+  "false emails": "phishing-and-scams"
+ },
+ "jobs": {
+  "counterexample": "the-last-look, third row: a draft without a fault",
+  "find the error": "the-last-look",
+  "new use": "what-now",
+  "produce": "an-email-on-paper"
+ },
+ "sources": [
+  "https://support.google.com/mail/answer/2819488",
+  "https://support.microsoft.com/office/recall-an-outlook-email-message-35027f88-d655-4554-b4f8-6c0729a723a0"
+ ],
+ "lines": {
+  "addr": "the arrow shows whom you mean and what was typed. what happens to it?",
+  "addr.r": "every sign is the same",
+  "addr.s": "it has the form of an address, but it is not the one you mean",
+  "addr.n": "an address needs a name, one @ and a place with a dot, and no spaces",
+  "addr.w9": "an underscore is not a hyphen",
+  "addr.w10": "the hyphen is missing",
+  "addr.w11": "7 has become 1",
+  "addr.w12": "two digits have changed places",
+  "addr.w13": "an r is missing in library",
+  "addr.w14": "e and i have changed places",
+  "addr.w15": "two letters l stand for the two ones",
+  "addr.w16": "a letter O stands for the zero",
+  "addr.w17": "there is no @",
+  "addr.w18": "no place stands after the @",
+  "addr.w19": "there are two @",
+  "addr.w20": "a space stands where the dot should be",
+  "addr.w21": "(at) is written so that machines do not collect the address; you must type @",
+  "addr.w22": "a name is not an address; a program can only offer you a stored one",
+  "addr.w23": "a comma stands where the dot should be",
+  "addr.w24": "this has the form of a web address",
+  "now.i1": "what can you do?",
+  "now.i1.why": "inside the ten seconds it has not left yet",
+  "now.i2": "what can you do?",
+  "now.i2.why": "the ten seconds are over; the email is with the other person",
+  "now.i3": "what happens to the copy the other person has?",
+  "now.i3.why": "you delete your own copy; the other mailbox is not yours",
+  "now.i4": "where does your email go?",
+  "now.i4.why": "the program checks the form of the address, not whom you mean",
+  "now.i5": "what do you usually see next?",
+  "now.i5.why": "many mail systems send such a notice back; read it before you try again",
+  "now.i6": "what do you check before you send?",
+  "now.i6.why": "the offer is a guess from the first letters",
+  "now.i7": "what must the reader ask back?",
+  "now.i7.why": "the text never says what to bring; Eli knows it and forgot that you do not",
+  "now.i8": "what is missing?",
+  "now.i8.why": "the library cannot look up a card without a name",
+  "now.i9": "what must the reader ask back?",
+  "now.i9.why": "same time answers the question of when; the reason is not needed to come",
+  "now.i10": "what would you mend first?",
+  "now.i10.why": "without a subject the reader sees no topic in the list of emails",
+  "now.i11": "which part helps the reader least?",
+  "now.i11.why": "Question could be about anything; Map: one day more? tells it at once",
+  "now.i12": "what will people ask back?",
+  "now.i12.why": "a meeting needs a day, a time and a place",
+  "now.i13": "what does the reader get?",
+  "now.i13.why": "some programs warn you, but none can be relied on; add the file before you write about it",
+  "now.i14": "what would have prevented this?",
+  "now.i14.why": "without an address the program cannot send it",
+  "now.i15": "what does the shop need?",
+  "now.i15.why": "they cannot call without one; you give out no more than is needed",
+  "now.i16": "why?",
+  "now.i16.why": "the sender’s address travels with each email",
+  "now.i17": "what is best now?",
+  "now.i17.why": "a sent email cannot be corrected; a new one can put it right",
+  "now.i18": "what does the reader know from the subject alone?",
+  "now.i18.why": "line, day and thing stand there; the rest is in the text",
+  "now.i19": "for whom does it fail?",
+  "now.i19.why": "a line can be clear for one reader and useless for another",
+  "now.i20": "does Recall fetch it back?",
+  "now.i20.why": "the help page of that program says so: same organization, and usually not opened yet",
+  "now.i21": "which question can the reader answer from it?",
+  "now.i21.why": "me, the thing and the other way all point to something the reader cannot see",
+  "now.i22": "what does Ada want?",
+  "now.i22.why": "the question and the rule stand in the text",
+  "now.i23": "what does that tell you?",
+  "now.i23.why": "make two sentences of it",
+  "now.i24": "who can read it?",
+  "now.i24.why": "a draft has not been sent",
+  "now.i25": "what is a good next step?",
+  "now.i25.why": "a second email is for wrong facts, not for a letter",
+  "now.i26": "what happens?",
+  "now.i26.why": "the address decides, not the name in front of it",
+  "now.i27": "which subject would fit better?",
+  "now.i27.why": "it says what and where, and it does not frighten anybody",
+  "now.i28": "what would you change next time?",
+  "now.i28.why": "numbers show that there are four, and the reader can answer one by one",
+  "now.i29": "where is the email?",
+  "now.i29.why": "most programs keep it in a folder called Outbox and send it later",
+  "now.i30": "what does Mr. Cho have to do?",
+  "now.i30.why": "not every email asks for something",
+  "addr.x1": "The “i” and the “n” have changed places.",
+  "addr.x2": "Something was added at the end, so it is another place.",
+  "addr.x3": "There is a space in front of the @.",
+  "addr.x4": "The name in front of the @ is missing."
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "title": "Spatial scale",
+ "intro": "You are learning how the size of the area you look at changes what you see. A number for a large area can hide small places.",
+ "errors": {
+  "takes-the-middle-district": {
+   "means": "You took a district in the middle for the whole. It looks typical.",
+   "next": "Add up all districts, then share."
+  },
+  "takes-the-loudest-district": {
+   "means": "You took the highest number for the whole. It stands out.",
+   "next": "Count how many districts there are in all."
+  },
+  "adds-percents": {
+   "means": "You added the percents of the districts. Totals can be added, shares cannot.",
+   "next": "Ask whether more than 100 of 100 can be out of work."
+  },
+  "small-counts-as-much-as-large": {
+   "means": "You gave a small place the same weight as a large one, by averaging the two numbers.",
+   "next": "Count people, not places."
+  },
+  "whole-fits-every-part": {
+   "means": "You may think each part has the number of the whole. An average sounds like a typical case.",
+   "next": "Ask whether one street could have 0 and one 20."
+  },
+  "part-stands-for-whole": {
+   "means": "You took one place for the whole. It may be well known or close by.",
+   "next": "Ask how the place was chosen."
+  },
+  "bigger-is-truer": {
+   "means": "You may think the wider view is always better. More data sounds better.",
+   "next": "Ask what can no longer be seen from there."
+  },
+  "borders-do-not-matter": {
+   "means": "You may think lines on the map change nothing. The people stay the same.",
+   "next": "Draw the line elsewhere and count again."
+  },
+  "map-word-mix-up": {
+   "means": "You mixed up the two uses of “large scale.” The words are used in opposite ways.",
+   "next": "Ask whether it means a small area in detail, or a wide area."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "what-the-whole-number-hides": {
+   "title": "What does it hide?",
+   "about": "This checks that you can work out a number for a whole area and see what it hides."
+  },
+  "does-it-follow": {
+   "title": "Does it follow?",
+   "about": "This checks that you can tell what a number at one scale lets you say."
+  },
+  "zoom-in-zoom-out": {
+   "title": "Zoom in, zoom out",
+   "materials": "paper with three frames: small, larger, largest",
+   "setup": "Look at one subject at three scales: {subject}.",
+   "say": "Frame 1 is one street or building. What do you see, and whom could you ask?\nFrame 2 is the whole town. What becomes visible, and what is gone?\nFrame 3 is the country or the world. Ask the same two questions.\nUnder each, write a sentence that is true only at that scale.\nWhich frame would you show to {who}, and why?",
+   "watch": [
+    {
+     "see": "If the three frames say the same:",
+     "means": "The subject has not changed its look yet.",
+     "next": "Ask for one name in frame 1 and one number in frame 3."
+    },
+    {
+     "see": "If frame 3 seems the most important:",
+     "means": "It can look like the whole truth.",
+     "next": "Ask what nobody can see from there."
+    },
+    {
+     "see": "If you do not know the numbers:",
+     "means": "Nobody expects you to.",
+     "next": "Write which number you would look up."
+    }
+   ]
+  },
+  "two-headlines": {
+   "title": "Two headlines",
+   "materials": "paper and pencil",
+   "setup": "A made-up town has three parts with equally many people.\n{data}.",
+   "say": "Work out the number for the whole town.\nWrite headline A from the whole number, true and calm.\nWrite headline B from one part, true and loud.\nWrite one honest sentence that holds both.\nWho would like A, and who would like B?\nAnswer to check: {check}.",
+   "watch": [
+    {
+     "see": "If a headline is false:",
+     "means": "It has slipped from one scale to the other.",
+     "next": "Put the place into the headline: “in the town” or “in the south.”"
+    },
+    {
+     "see": "If your honest sentence is very long:",
+     "means": "Two scales need two halves.",
+     "next": "Try “On average …, but in …”"
+    },
+    {
+     "see": "If headline A looks like the lie:",
+     "means": "It is true as well.",
+     "next": "Ask what it is silent about."
+    }
+   ],
+   "values": {
+    "new homes this year: north 2, middle 4, south 60": "New homes this year: north 2, middle 4, south 60",
+    "shops closed: north 1, middle 0, south 14": "Shops closed: north 1, middle 0, south 14",
+    "buses in an hour: north 12, middle 8, south 1": "Buses in an hour: north 12, middle 8, south 1",
+    "families without a doctor nearby, in percent: north 3, middle 6, south 36": "Families without a doctor nearby, in percent: north 3, middle 6, south 36"
+   }
+  }
+ },
+ "lines": {
+  "average.i1": "What share of the workers in the town is out of work? Tap one. Then tap the check mark.",
+  "average.i1.why": "32 + 3 + 3 + 2 = 40 of 400 workers.\nThat is 10 of 100. No district has exactly this number.",
+  "average.i2": "What share of the workers in the valley is out of work? Tap one. Then tap the check mark.",
+  "average.i2.why": "28 + 6 + 2 + 4 = 40 of 400 workers.\nThat is 10 of 100. No district has exactly this number.",
+  "average.i3": "What share of the workers in the county is out of work? Tap one. Then tap the check mark.",
+  "average.i3.why": "14 + 1 + 12 + 21 = 48 of 400 workers.\nThat is 12 of 100. Only one district has exactly this number.",
+  "average.i4": "What share of the workers on the island is out of work? Tap one. Then tap the check mark.",
+  "average.i4.why": "9 + 5 + 26 + 0 = 40 of 400 workers.\nThat is 10 of 100. No district has exactly this number.",
+  "average.i5": "And in both together? Tap one. Then tap the check mark.",
+  "average.i5.why": "45 and 25 are 70 of 1,000 workers, that is 7 of 100. The city counts more, for it has more people.",
+  "average.i6": "And in both together? Tap one. Then tap the check mark.",
+  "average.i6.why": "160 and 20 are 180 of 1,000 workers, that is 18 of 100. The city counts more, for it has more people.",
+  "average.i7": "And in both together? Tap one. Then tap the check mark.",
+  "average.i7.why": "12 and 24 are 36 of 400 workers, that is 9 of 100. The city counts more, for it has more people.",
+  "average.i8": "And in both together? Tap one. Then tap the check mark.",
+  "average.i8.why": "72 and 8 are 80 of 800 workers, that is 10 of 100. The city counts more, for it has more people.",
+  "average.i9": "What percent of the homes are empty in the fourth part? Tap one. Then tap the check mark.",
+  "average.i9.why": "Four parts make 4 × 10 = 40.\n40 − 22 = 18.",
+  "average.i10": "What percent of the homes are empty in the fourth part? Tap one. Then tap the check mark.",
+  "average.i10.why": "Four parts make 4 × 8 = 32.\n32 − 31 = 1.",
+  "average.i11": "What percent of the homes are empty in the fourth part? Tap one. Then tap the check mark.",
+  "average.i11.why": "Four parts make 4 × 15 = 60.\n60 − 24 = 36.",
+  "average.i12": "What percent of the homes are empty in the fourth part? Tap one. Then tap the check mark.",
+  "average.i12.why": "Four parts make 4 × 12 = 48.\n48 − 43 = 5.",
+  "average.i13": "How many of the five lie above their average? Tap one. Then tap the check mark.",
+  "average.i13.why": "The average is 8. Only a count shows how many lie above it, and it need not be half.",
+  "average.i14": "How many of the five lie above their average? Tap one. Then tap the check mark.",
+  "average.i14.why": "The average is 16. Only a count shows how many lie above it, and it need not be half.",
+  "average.i15": "How many of the five lie above their average? Tap one. Then tap the check mark.",
+  "average.i15.why": "The average is 20. Only a count shows how many lie above it, and it need not be half.",
+  "average.i16": "How many of the five lie above their average? Tap one. Then tap the check mark.",
+  "average.i16.why": "The average is 10. Only a count shows how many lie above it, and it need not be half.",
+  "average.i17": "What is the new average for a block in the north? Tap one. Then tap the check mark.",
+  "average.i17.why": "(2 + 4) / 2 = 3.\nBefore it was 12.\nNo home was repaired or broken.",
+  "average.i18": "What is the new average for a block in the north? Tap one. Then tap the check mark.",
+  "average.i18.why": "(10 + 12) / 2 = 11.\nBefore it was 8.\nNo home was repaired or broken.",
+  "average.i19": "What is the new average for a block in the north? Tap one. Then tap the check mark.",
+  "average.i19.why": "(6 + 8) / 2 = 7.\nBefore it was 12.\nNo home was repaired or broken.",
+  "average.i20": "What is the new average for a block in the north? Tap one. Then tap the check mark.",
+  "average.i20.why": "(20 + 16) / 2 = 18.\nBefore it was 13.\nNo home was repaired or broken.",
+  "average.i21": "How many people are there for each doctor in the whole area? Tap one. Then tap the check mark.",
+  "average.i21.why": "2,000 / 4 = 500.\nThe number hides that two villages have none.",
+  "average.i22": "How many people are there for each music teacher in the whole area? Tap one. Then tap the check mark.",
+  "average.i22.why": "3,000 / 5 = 600.\nThe number hides that two villages have none.",
+  "average.i23": "How many people are there for each dentist in the whole area? Tap one. Then tap the check mark.",
+  "average.i23.why": "2,400 / 6 = 400.\nThe number hides that two villages have none.",
+  "average.i24": "How many people are there for each nurse in the whole area? Tap one. Then tap the check mark.",
+  "average.i24.why": "3,600 / 9 = 400.\nThe number hides that two villages have none.",
+  "follow.i1": "What may a reporter write? Tap one. Then tap the check mark.",
+  "follow.i1.why": "The national number is an average. One place can lie far above it.",
+  "follow.i2": "What follows for Ana? Tap one. Then tap the check mark.",
+  "follow.i2.why": "To conclude from an area to a person is called the ecological fallacy.",
+  "follow.i3": "What follows for the whole country? Tap one. Then tap the check mark.",
+  "follow.i3.why": "One street is one street. You need many, chosen fairly.",
+  "follow.i4": "Which scale fits? Tap one. Then tap the check mark.",
+  "follow.i4.why": "On a city map the square is a dot.",
+  "follow.i5": "Which scale fits? Tap one. Then tap the check mark.",
+  "follow.i5.why": "A street would show a few families, not the wide pattern.",
+  "follow.i6": "Which map is wrong? Tap one. Then tap the check mark.",
+  "follow.i6.why": "The wide map shows the average, the close one shows the parts.",
+  "follow.i7": "What does it mean? Tap one. Then tap the check mark.",
+  "follow.i7.why": "On such a map one inch stands for few steps. In everyday talk “large-scale” means wide.",
+  "follow.i8": "What does “large-scale” mean here? Tap one. Then tap the check mark.",
+  "follow.i8.why": "The everyday sense is the opposite of the mapmaker's sense.",
+  "follow.i9": "What do you need to know for this school? Tap one. Then tap the check mark.",
+  "follow.i9.why": "For one place, measure at that place.",
+  "follow.i10": "What is lost? Tap one. Then tap the check mark.",
+  "follow.i10.why": "Each step out swallows detail.",
+  "follow.i11": "What does this view miss? Tap one. Then tap the check mark.",
+  "follow.i11.why": "One closed mill looks like bad luck. Fifty show a pattern.",
+  "follow.i12": "What does the yearly number hide? Tap one. Then tap the check mark.",
+  "follow.i12.why": "A number can hide differences in time as well as in space.",
+  "follow.i13": "What follows for a person who buys books? Tap one. Then tap the check mark.",
+  "follow.i13.why": "What is true of areas need not be true of persons.",
+  "follow.i14": "Who needs more than the number for the city? Tap one. Then tap the check mark.",
+  "follow.i14.why": "Schools are needed where the people are.",
+  "follow.i15": "What does the regional number hide here? Tap one. Then tap the check mark.",
+  "follow.i15.why": "Sometimes the average is a fair picture. Check the parts.",
+  "follow.i16": "How can that be? Tap one. Then tap the check mark.",
+  "follow.i16.why": "Steady at one scale can be movement at another.",
+  "follow.i17": "Which scale is wise? Tap one. Then tap the check mark.",
+  "follow.i17.why": "A coarser scale can protect people.",
+  "follow.i18": "What should a careful reader ask for? Tap one. Then tap the check mark.",
+  "follow.i18.why": "Which scale is shown is a choice. The parts may tell another story.",
+  "follow.i19": "Which question belongs to it? Tap one. Then tap the check mark.",
+  "follow.i19.why": "One very high salary can pull the average up.",
+  "follow.i20": "Must it be so in every street? Tap one. Then tap the check mark.",
+  "follow.i20.why": "Check at the scale you talk about.",
+  "follow.i21": "What do you need for a fair comparison? Tap one. Then tap the check mark.",
+  "follow.i21.why": "A number without the number of people says little.",
+  "follow.i22": "What will it hide? Tap one. Then tap the check mark.",
+  "follow.i22.why": "One color for one country is a coarse scale.",
+  "follow.i23": "Who needs the finer map most? Tap one. Then tap the check mark.",
+  "follow.i23.why": "Help must know the valley.",
+  "follow.i24": "What is the lesson? Tap one. Then tap the check mark.",
+  "follow.i24.why": "It happens with real census figures too. Always say how the areas were made.",
+  "follow.i25": "What is the shortest honest sentence? Tap one. Then tap the check mark.",
+  "follow.i25.why": "Say what you saw at the scale at which you saw it.",
+  "follow.i26": "What can you not see on it? Tap one. Then tap the check mark.",
+  "follow.i26.why": "Dark does not mean empty.",
+  "follow.i27": "Can both be right? Tap one. Then tap the check mark.",
+  "follow.i27.why": "An average can fall while one part rises.",
+  "follow.i28": "Which is the best choice? Tap one. Then tap the check mark.",
+  "follow.i28.why": "One step in or out often shows the link you need."
+ }
+}

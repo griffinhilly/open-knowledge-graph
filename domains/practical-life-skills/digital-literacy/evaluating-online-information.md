@@ -22,61 +22,88 @@ status: validated
 # Evaluating Credibility of Online Information
 
 ## Core Idea
-Not all internet information is accurate or trustworthy. Check who wrote it, if they're an expert, if other sources confirm it, and whether there's obvious bias. Evaluating sources prevents believing false information.
+Anybody can put anything online, and can make it look good. The quickest check is to leave the page. Open a new tab and look what others say about the site and the claim, which is called lateral reading. Ask who is behind it, what the evidence is and what others say. Twenty copies are one source, and “I do not know yet” is a fair result.
 
 ## How It's Best Learned
-Find the same information from different sources (news site, social media, blog) and compare. Look for author credentials and publication date. Check for obvious bias or financial motive.
+1. Take a harmless claim, such as “owls can turn their heads all the way round”.
+2. Before you read on, open a new tab and look up the site. Who runs it?
+3. Open another tab for the claim.
+4. Find the origin: who found it out, and how?
+5. Look for a second source that did not copy the first.
+6. Write down how sure you are, from 1 to 5, and what is missing.
+7. Do the same with a claim that you like.
+
+Work alone or with any partner.
+
+Stuck? Ask: how do they know?
 
 ## Common Misconceptions
-- Anything written by many people must be true. (Misinformation spreads easily online.)
-- Professional-looking websites contain accurate information. (Professional sites can contain false information.)
-- Older information is less reliable than new. (Some old information is reliable; some new information is wrong.)
+- “So many sites cannot be wrong.” They may all have copied one.
+- You think a neat page is a careful one. Looks are cheap.
+- “Old is wrong and new is right.” It depends on whether the thing changes.
+- “Whoever has an interest is lying.” An interest is a reason to look twice, not a proof.
+- “Checking means reading the page slowly.” Others can tell you more about it.
+- You think only other people fall for things. We all check less when we like a claim.
 
 ## Questions
 
 ```yaml
-- question: "A student finds a health claim repeated across 20 different websites and concludes it must be accurate because 'so many sources agree.' What is the critical flaw in this reasoning?"
+- question: "Twenty sites report the same surprising number. What do you check first?"
   type: multiple-choice
   options:
-    - "The student should require at least 50 sources before drawing conclusions"
-    - "Misinformation spreads rapidly online, so 20 sites may all trace back to a single false original source — repetition reflects spread, not verification"
-    - "Only government websites can be counted as valid sources for health information"
-    - "The student is correct that high repetition across sites indicates reliability"
-  answer: 1
-  explanation: "This is the central misconception the topic is designed to correct. A false claim can appear on hundreds of websites within hours of originating from a single source. What matters is whether multiple *independent, credible* sources with different institutional perspectives agree — not how many sites repeat the claim. Repetition is a feature of how the internet distributes content, not a measure of truth."
+    - "Whether they all took it from one place"
+    - "Whether it is more than thirty by now"
+    - "Which site has the best design"
+    - "Which site is listed first in the search"
+  answer: 0
+  explanation: "If all copied from one, you have one source, not twenty. The question is how that one knows."
 
-- question: "What is 'lateral reading,' and why do professional fact-checkers prefer it over reading a source deeply?"
+- question: "What is “lateral reading”?"
   type: multiple-choice
   options:
-    - "Reading a document multiple times at different levels of detail to catch subtle inaccuracies"
-    - "Comparing two articles on the same topic side by side to identify differences"
-    - "Searching for what other sources say about a website or author rather than reading the source itself"
-    - "Reading only the headline and first paragraph to quickly assess an article's reliability"
+    - "Reading one page several times, very slowly"
+    - "Putting two pages side by side to spot gaps"
+    - "Looking what others say about the site"
+    - "Reading only the headline and the start"
   answer: 2
-  explanation: "Lateral reading means leaving a website immediately and searching for what others say *about* it — its track record, known biases, institutional affiliations, or history of misinformation. This is more efficient than trying to evaluate credibility from within the source, because a well-designed misleading site can look as authoritative as a legitimate one. Fact-checkers use lateral reading because outsider assessments are harder to fake than internal presentation."
+  explanation: "You open new tabs and look up who runs the site. A false page can look good, but it cannot control what others say."
 
-- question: "A professional-looking, well-designed website with citations and a formal tone is likely to contain accurate information."
+- question: "A site has a neat design and eleven footnotes. This alone shows that its claims are true."
   type: true-false
   answer: false
-  explanation: "Professional appearance is not a reliable indicator of accuracy. Misinformation sites regularly use polished designs, credentialed-sounding language, and even fabricated citations to appear authoritative. The Core Idea explicitly lists this as a common misconception. Credibility must be assessed through authorship, institutional accountability, and corroboration from independent credible sources — not visual presentation."
+  explanation: "Both can be made by anybody. Open two of the footnotes. Do they exist, and do they say what is claimed?"
 
-- question: "The most reliable way to evaluate a website's credibility is to read it carefully and thoroughly from beginning to end, looking for internal inconsistencies."
+- question: "You do not know a site. It is a good idea to leave it before you have read it."
   type: true-false
-  answer: false
-  explanation: "Lateral reading — searching for what others say about the source rather than reading it deeply — is generally faster and more reliable. Reading a source internally means you're trying to evaluate it using the source itself, which is circular. A skilled misinformation site will have no obvious internal inconsistencies. Lateral reading gives you external, independent assessments that are much harder to fabricate."
+  answer: true
+  explanation: "In a new tab you see in a minute what others say about it. Then you know whether reading is worth your time. Professional fact checkers did this in a study."
 
-- question: "Why is corroboration from multiple independent sources more meaningful than finding the same claim repeated on many websites? What makes a source 'independent' in the relevant sense?"
+- question: "Two pages agree. How can you find out whether they are independent of each other?"
   type: short-answer
-  answer: "Multiple websites repeating a claim doesn't establish corroboration if they all trace back to the same original source — each is just re-publishing, not independently verifying. True corroboration means that sources with different institutional affiliations, different methodologies, and different motivations have separately arrived at the same conclusion. Independence means the sources did not simply copy from each other. For example, if a scientific finding is reported by a peer-reviewed journal, confirmed by a separate research team, and covered by health reporters at multiple news organizations, the convergence is meaningful because these sources have different standards, incentives, and review processes."
-  explanation: "The key distinction is between spread and verification. Information can spread to many sites from a single origin without any additional checking. Corroboration requires that independent actors — who could have reached different conclusions — reached the same one through their own processes. This is why the Explainer emphasizes 'credible, independent sources with different institutional perspectives.'"
+  answer: "I look where each has it from. If both name the same origin or use the same sentences, it is one source. If each found it out by itself, they are independent."
+  explanation: "Independent sources could have come to different results. That is why it counts when they agree."
 ```
 
 ## Explainer
 
-When you search for something online, you are not searching through information that has been verified or ranked by accuracy — you are searching through an enormous collection of content produced by anyone, for any purpose. Search engines rank results by predicted relevance and engagement, not by truth. This means the first result for a health question could be a legitimate medical institution, a well-designed misinformation site, a sponsored advertisement, or a blog post written by someone with no expertise. The skill of **evaluating credibility** is how you navigate this environment without being misled.
+A page says: “Owls can turn their heads all the way round.” It is neat and has a photo. Is it true?
 
-The most reliable single question to ask about any source is: **who wrote this, and what do they know?** An article about vaccine safety written by an immunologist at a university research hospital carries more authority than one written by an anonymous blogger. An article about a legal dispute written by a lawyer is more reliable than one written by someone with a clear stake in the outcome. Look for authorship: is a name attached? Can you find out who that person is? Are they affiliated with an institution that has accountability — a university, a hospital, a recognized news organization? Anonymous content is not automatically false, but the absence of attribution removes one of your key ways to assess reliability.
+Most of us read on and look for signs on the page. But the page is made by those who want to be believed. In a study, professional fact checkers did better than historians and students. They left the page quickly and opened new tabs. This is called lateral reading, because you move sideways.
 
-The next step is **corroboration**: does more than one independent, credible source make the same claim? A claim that appears on many websites is not automatically verified — misinformation spreads rapidly and can appear on hundreds of sites within hours of originating from a single false source. What matters is whether credible, independent sources with different institutional perspectives agree. If a medical claim is backed by a peer-reviewed study, reported by multiple health journalists, and confirmed by a major health organization, that convergence is meaningful. If it appears only on advocacy sites, social media, and blogs, the convergence reflects spread, not verification.
+There are three questions. Who is behind it? What is the evidence, the facts that back it? What do others say?
 
-**Lateral reading** is a technique fact-checkers use: rather than reading a website deeply to evaluate it, search for what others say *about* that website or source. Type the name of the publication or author into a search engine alongside terms like "reliability," "bias," or "misinformation" and see what comes up. This is more efficient than trying to assess credibility from inside the source itself — you can quickly learn whether an outlet has a track record of inaccuracy, a known ideological slant, or a financial incentive to mislead. Combined with checking publication dates (outdated information can be wrong for good reasons), these practices form a repeatable system for evaluating claims that you can apply every time you encounter unfamiliar information online.
+**Worked example.**
+
+1. In a new tab, look up the name of the site. It sells owl posters. That is no proof against it, but a reason to look twice.
+2. In another tab, look up the claim. A museum and a bird book say about 270 degrees.
+3. All the way round would be 360.
+4. Did one copy from the other? The book names bones that were studied.
+5. Verdict: very far, but not all the way. Sure: 4 of 5. Missing: you have not seen the study.
+
+A number needs a “how counted”, a quotation needs its whole sentence, and a photo needs its first use. Sources are independent when each found the thing out by itself. Twenty copies are one source.
+
+Old or new? Bus times age quickly, but a letter from 1920 does not. An interest, such as money or a cause, is a reason to look twice. It does not make a claim false.
+
+Be fair: check what you like as strictly as what you dislike. You need not check everything. Ask what happens if it is wrong. For health, money and safety, check more, and ask people who know.
+
+“I do not know yet” is a good end. Then do not pass the claim on as true.

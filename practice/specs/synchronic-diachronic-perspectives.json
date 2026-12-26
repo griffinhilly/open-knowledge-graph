@@ -1,0 +1,856 @@
+{
+ "topic": "synchronic-diachronic-perspectives",
+ "learner": "self",
+ "understand": {
+  "syn": "synchronic = how does it work at one time? the parts side by side, like one frame",
+  "dia": "diachronic = how did it get this way? the same thing at two or more times, like a film",
+  "question": "the question decides, not the date: a study of the year 1300 can be synchronic",
+  "both": "neither is better; one shows how the parts fit, the other how they came about",
+  "traps": "how it began does not tell what it means now; a snapshot is not a claim that nothing changes; change is not progress",
+  "words": "the pair comes from the linguist Ferdinand de Saussure (book of 1916); Greek: syn together, dia through, chronos time"
+ },
+ "can": {
+  "tell": {
+   "claim": "explain",
+   "does": "tells the two kinds of question apart"
+  },
+  "limits": {
+   "claim": "explain",
+   "does": "says what each kind of study can show and what not"
+  },
+  "both": {
+   "claim": "transfer",
+   "does": "asks both questions about one thing"
+  },
+  "film": {
+   "claim": "produce",
+   "does": "makes a snapshot and a film strip of the same thing"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in the other group, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "one time, or two times compared?"
+  },
+  "old-means-diachronic": {
+   "looks": "takes any question about the past for a diachronic one",
+   "suggests": "the date sounds like history",
+   "next": "does it compare two times, or look at one?"
+  },
+  "long-work-means-diachronic": {
+   "looks": "takes a long study for a study of change",
+   "suggests": "the research took years",
+   "next": "what is the question: how it works, or how it changed?"
+  },
+  "now-means-synchronic": {
+   "looks": "takes the word today for a sign of one time",
+   "suggests": "today sounds like a snapshot",
+   "next": "is today compared with another time?"
+  },
+  "origin-is-meaning": {
+   "looks": "thinks the beginning tells what a thing means now",
+   "suggests": "origins sound like the truth",
+   "next": "do people who use it today know the beginning?"
+  },
+  "snapshot-is-standing-still": {
+   "looks": "thinks a snapshot says nothing changes",
+   "suggests": "a photo is still",
+   "next": "does the study say never, or only at this time?"
+  },
+  "change-is-progress": {
+   "looks": "takes later for better",
+   "suggests": "we know the later form well",
+   "next": "better for whom, and by which measure?"
+  },
+  "after-so-because": {
+   "looks": "takes order in time for a cause",
+   "suggests": "the film shows one thing after the other",
+   "next": "what joins the two?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-time-or-through-time",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "tell",
+    "groups": {
+     "s": "synchronic: at one time",
+     "d": "diachronic: through time"
+    },
+    "items": [
+     {
+      "t": "In the year 1300, who had to greet whom first in this town?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s1"
+     },
+     {
+      "t": "Which rooms of the house are for guests and which are not?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s2"
+     },
+     {
+      "t": "How do the four dances of the feast fit together?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s3"
+     },
+     {
+      "t": "For two years a researcher writes down which clans may marry each other today.",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s4"
+     },
+     {
+      "t": "What is the difference between tu and vous in French now?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s5"
+     },
+     {
+      "t": "How was a day divided in a Roman army camp around the year 100?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s6"
+     },
+     {
+      "t": "Which foods go with mourning in this village, and which with joy?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s7"
+     },
+     {
+      "t": "Who sat where at the king's table in 1650?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s8"
+     },
+     {
+      "t": "What does a red ribbon mean next to a white one at this feast?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s9"
+     },
+     {
+      "t": "How do the rules for lending tools hang together in this street?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s10"
+     },
+     {
+      "t": "Which words for snow does this speaker use, and how do they differ?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s11"
+     },
+     {
+      "t": "How are jobs shared out on a sailing ship of 1800?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s12"
+     },
+     {
+      "t": "In the school of 1950, what could a pupil do that a teacher could not?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s13"
+     },
+     {
+      "t": "How do the masks of the winter play differ from one another?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s14"
+     },
+     {
+      "t": "Which gifts are too large and which too small among these friends?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s15"
+     },
+     {
+      "t": "How did the market of 1420 divide its stalls among the trades?",
+      "g": "s",
+      "e": {
+       "d": "wrong-group"
+      },
+      "w": "s16"
+     },
+     {
+      "t": "Why is the feast now held in May and no longer in March?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d1"
+     },
+     {
+      "t": "How has the word “nice” changed from “foolish” to “friendly”?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d2"
+     },
+     {
+      "t": "When did people here stop wearing hats indoors?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d3"
+     },
+     {
+      "t": "How has the house of today grown out of the longhouse?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d4"
+     },
+     {
+      "t": "Which steps led from the first market to the fair of today?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d5"
+     },
+     {
+      "t": "Why do fewer people know the harvest songs than fifty years ago?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d6"
+     },
+     {
+      "t": "How did a war dance turn into a wedding dance?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d7"
+     },
+     {
+      "t": "Since when have women sat on the village council?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d8"
+     },
+     {
+      "t": "How did the clan names spread from the coast to the hills?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d9"
+     },
+     {
+      "t": "What did the rule look like before the fire, and what afterward?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d10"
+     },
+     {
+      "t": "How have the masks of the winter play changed since 1900?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d11"
+     },
+     {
+      "t": "Why did the greeting lose its bow?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d12"
+     },
+     {
+      "t": "How do the grandparents' wedding photos differ from those of last year?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d13"
+     },
+     {
+      "t": "Which borrowed words entered the language after the harbor was built?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d14"
+     },
+     {
+      "t": "How has the number of stalls grown, year by year?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d15"
+     },
+     {
+      "t": "How did tea become the usual drink here?",
+      "g": "d",
+      "e": {
+       "s": "wrong-group"
+      },
+      "w": "d16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows-from-it",
+   "can": "limits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "limits",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The word “nice” once meant “foolish”. Ben says: “So nice people are really foolish.”",
+      "a": "An old meaning is not today's meaning.",
+      "no": {
+       "The word nice never changed.": "goes-beyond-the-text",
+       "Old meanings are the true ones.": "origin-is-meaning"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A study describes how a village shared its water in 2020.",
+      "a": "that it was always so",
+      "no": {
+       "that there are rules": "goes-beyond-the-text",
+       "that people share water": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A pupil says: “A synchronic study is bad, for everything changes.”",
+      "a": "One film frame can be worth a close look.",
+      "no": {
+       "Right, nothing can be said about one single time.": "snapshot-is-standing-still",
+       "Wrong, nothing really changes.": "snapshot-is-standing-still"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A study of a village in 2020 notes: the young and the old quarrel about the feast.",
+      "a": "Yes, it shows a tension at one time.",
+      "no": {
+       "No, a quarrel always means that things change.": "snapshot-is-standing-still",
+       "No, for old people know the past.": "old-means-diachronic"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A film of a dance: 1920, 1960, 2000. The steps get faster. The narrator says: “The dance got better and better.”",
+      "a": "“better”",
+      "no": {
+       "“faster”": "goes-beyond-the-text",
+       "“dance”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "To learn chess you need the rules of today. The history of the queen piece is another story.",
+      "a": "You can know how a thing works without its past.",
+      "no": {
+       "The past of chess is not known.": "goes-beyond-the-text",
+       "The rules of chess have never changed.": "snapshot-is-standing-still"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You know every step by which a bus line grew since 1930.",
+      "a": "how people use the line today",
+      "no": {
+       "when the line was opened": "goes-beyond-the-text",
+       "whether the line has ever changed": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A bride throws flowers. Somebody finds that the custom began for luck. A bride says: “I do it because it is fun.”",
+      "a": "Each answers another question.",
+      "no": {
+       "Only the first one is.": "origin-is-meaning",
+       "Only the second one is.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A report compares the school timetable of 1990 with that of 2020.",
+      "a": "the same things looked at in both years",
+      "no": {
+       "as many pupils as possible": "long-work-means-diachronic",
+       "only documents from 1990": "old-means-diachronic"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Dana lived three years in a town to find out who greets whom.",
+      "a": "her question",
+      "no": {
+       "her three years": "long-work-means-diachronic",
+       "her age": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A map shows the city in 1700.",
+      "a": "Which streets met at the square?",
+      "no": {
+       "Why did the city grow later?": "old-means-diachronic",
+       "When was the bridge pulled down?": "old-means-diachronic"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two maps show the city in 1700 and in 1900.",
+      "a": "Which streets are new by 1900?",
+      "no": {
+       "Why were the new streets built?": "after-so-because",
+       "Who lived in the new streets?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In 1950 the village got a road. In 1960 the feast was shorter.",
+      "a": "First the road, then the shorter feast.",
+      "no": {
+       "The road made the feast shorter.": "after-so-because",
+       "The feast was better before.": "change-is-progress"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A guide: “The rite is a leftover from old times and has no meaning today.”",
+      "a": "ask what people do with it now",
+      "no": {
+       "find an even older form of it": "origin-is-meaning",
+       "explain that it should be stopped": "change-is-progress"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Old theory: all peoples pass from step one to step three.",
+      "a": "a story of change told as a climb",
+      "no": {
+       "a snapshot with far too many details in it": "snapshot-is-standing-still",
+       "a study of one single year": "now-means-synchronic"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A study asks: “In 1300, how did monks divide the day?”",
+      "a": "It looks at one time only.",
+      "no": {
+       "It looks at the past.": "old-means-diachronic",
+       "It looks at the clock.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A study asks: “How has our lunch break changed since last year?”",
+      "a": "It compares two times.",
+      "no": {
+       "It is about the past only.": "old-means-diachronic",
+       "It took the whole year.": "long-work-means-diachronic"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Mei draws who sits with whom in the lunchroom on Monday.",
+      "a": "the same drawing again in June",
+      "no": {
+       "a drawing with more color in it": "goes-beyond-the-text",
+       "a second lunchroom on Monday": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A pupil compares lunchrooms in two towns this week.",
+      "a": "a comparison of places at one time",
+      "no": {
+       "a study of change through time": "now-means-synchronic",
+       "a history of the lunchroom": "old-means-diachronic"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A linguist lists the sounds of English in 1400. Another lists those of 1400, 1600 and 1800.",
+      "a": "the second",
+      "no": {
+       "the first": "old-means-diachronic",
+       "neither of them": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Red means stop on our roads.",
+      "a": "All drivers read it the same way today.",
+      "no": {
+       "Red was chosen by the railways very long ago.": "origin-is-meaning",
+       "Red has always meant stop.": "snapshot-is-standing-still"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A text about caste in India says: “It works by rules of purity.” Another adds: “Rulers and laws changed it over the centuries.”",
+      "a": "The second shows how the rules came to be.",
+      "no": {
+       "The second proves that the rules are good.": "change-is-progress",
+       "The first proves that nothing changed.": "snapshot-is-standing-still"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A museum has ten combs from ten centuries in a row.",
+      "a": "How did combs change?",
+      "no": {
+       "How did one family share its combs?": "now-means-synchronic",
+       "Which comb belonged to which rite?": "now-means-synchronic"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A museum has all that lay in one room on one day in 1850.",
+      "a": "What was used together?",
+      "no": {
+       "Which form of cup came first?": "old-means-diachronic",
+       "How did rooms change?": "old-means-diachronic"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A pupil writes: “Today the shop sells phones.” Conclusion: it is a synchronic study. The next line says: “Before, it sold hats.”",
+      "a": "It has begun to compare two times.",
+      "no": {
+       "It is still about one time, today.": "now-means-synchronic",
+       "It is about hats, so about neither.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A researcher uses only interviews about the past. People tell it in a smoother way than letters of that time do.",
+      "a": "Memory changes the film.",
+      "no": {
+       "Letters are always wrong.": "goes-beyond-the-text",
+       "The past cannot be studied.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A city wants to know if its new bike lanes work.",
+      "a": "count bikes before and after",
+      "no": {
+       "count bikes after, on one day": "now-means-synchronic",
+       "ask when bikes were invented": "old-means-diachronic"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A new cook wants to know who does what in the kitchen tonight.",
+      "a": "draw the kitchen and its jobs tonight",
+      "no": {
+       "write the story of the restaurant": "origin-is-meaning",
+       "compare the menus of ten years": "old-means-diachronic"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A rule book of 1900 and one of 2000 are both described. No line is compared.",
+      "a": "two snapshots",
+      "no": {
+       "a full history": "goes-beyond-the-text",
+       "a single snapshot": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A pupil: “Diachronic studies are deeper than synchronic ones.”",
+      "a": "Deeper for one question, useless for the other.",
+      "no": {
+       "Yes, the past explains everything.": "origin-is-meaning",
+       "No, only the present is real.": "snapshot-is-standing-still"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask-it-both-ways",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the way people line up at a bus stop",
+      "s": "who may go first?",
+      "d": "were there always lines here?"
+     },
+     {
+      "thing": "the letters on a keyboard",
+      "s": "which fingers do most of the work?",
+      "d": "why do the letters not follow the alphabet?"
+     },
+     {
+      "thing": "the rules of a ball game",
+      "s": "what may a goalkeeper do that others may not?",
+      "d": "which rule was added last?"
+     },
+     {
+      "thing": "a town square",
+      "s": "who uses which corner at noon?",
+      "d": "what stood here a hundred years ago?"
+     }
+    ]
+   },
+   "materials": "paper with two columns",
+   "setup": "take {thing}",
+   "ask": "left column: three questions about how it works at one time; one of them: {s} | right column: three questions about how it got that way; one of them: {d} | choose one question from each side and say how you could find out: watch, count, ask, look at old pictures | which answer would a newcomer need tomorrow? | which answer would help somebody who wants to change it?",
+   "watch": [
+    {
+     "see": "a question on the left has a since or no longer in it",
+     "means": "it compares two times",
+     "next": "move it over"
+    },
+    {
+     "see": "all questions on the right ask when it began",
+     "means": "the beginning is only one frame",
+     "next": "ask what happened in the middle"
+    },
+    {
+     "see": "you find the right side more important",
+     "means": "origins sound deep",
+     "next": "try to use the thing with that answer alone"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-frame-and-a-film",
+   "can": "film",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a kitchen",
+      "start": "where does the water come from, then and now?"
+     },
+     {
+      "thing": "a classroom",
+      "start": "where does the teacher stand?"
+     },
+     {
+      "thing": "a street corner",
+      "start": "who has the right of way?"
+     },
+     {
+      "thing": "a way of sending news",
+      "start": "who has to carry it?"
+     }
+    ]
+   },
+   "materials": "a sheet of paper for the frame, a long strip for the film",
+   "setup": "you draw the same thing twice: {thing}",
+   "ask": "the frame: one moment, with all parts and lines between those that belong together | the film: five small pictures from different times; under each a date, or a guess with a question mark | mark on the film what stayed the same from first to last | write under the frame what it cannot show, and under the film what it cannot show | a place to start: {start}",
+   "watch": [
+    {
+     "see": "the frame has parts but no lines",
+     "means": "then it is a list",
+     "next": "show who needs what"
+    },
+    {
+     "see": "the film gets better from left to right",
+     "means": "that is a judgment",
+     "next": "write what was gained and what was lost"
+    },
+    {
+     "see": "dates look sure but are guesses",
+     "means": "honest work marks this",
+     "next": "add a question mark and where one could look it up"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "one-time-or-through-time",
+  "counterexample": "what-follows-from-it (origin is not meaning)",
+  "find the error": "what-follows-from-it",
+  "new use": "ask-it-both-ways",
+  "makes something": "a-frame-and-a-film"
+ },
+ "left_out": {
+  "structuralism, raw and cooked": "later pages",
+  "whether history or structure matters more": "scholars argue; not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Diachrony_and_synchrony"
+ ],
+ "lines": {
+  "tell": "is it about how something works at one time, or how it changed through time?",
+  "tell.s": "synchronic: at one time",
+  "tell.d": "diachronic: through time",
+  "tell.s1": "1300 is one time; the past alone does not make it a study of change",
+  "tell.s2": "it asks how the parts are ordered now",
+  "tell.s3": "parts side by side",
+  "tell.s4": "the work is long, the question is about one time",
+  "tell.s5": "two words in one system",
+  "tell.s6": "one time, though far away",
+  "tell.s7": "an order that holds at one time",
+  "tell.s8": "one table, one time",
+  "tell.s9": "the meaning comes from the contrast",
+  "tell.s10": "rules that work side by side",
+  "tell.s11": "the words are compared with one another, not with older ones",
+  "tell.s12": "a snapshot of one ship",
+  "tell.s13": "one school, one time, two roles",
+  "tell.s14": "they are compared within one play",
+  "tell.s15": "a scale that holds among them now",
+  "tell.s16": "a past time, but only one",
+  "tell.d1": "two times are compared",
+  "tell.d2": "the same word at several times",
+  "tell.d3": "it looks for the moment of a change",
+  "tell.d4": "it follows one form into another",
+  "tell.d5": "a chain in time",
+  "tell.d6": "now against then",
+  "tell.d7": "one use becomes another",
+  "tell.d8": "it asks for a turning point",
+  "tell.d9": "spreading takes time",
+  "tell.d10": "before and after: two times",
+  "tell.d11": "the same masks at different times",
+  "tell.d12": "something was there and has gone",
+  "tell.d13": "two sets, two times",
+  "tell.d14": "it follows the language across an event",
+  "tell.d15": "a row of years",
+  "tell.d16": "it asks for the way to the present state",
+  "limits.i1": "what goes wrong?",
+  "limits.i1.why": "speakers today do not use the old sense",
+  "limits.i2": "what does the study not claim?",
+  "limits.i2.why": "a snapshot is silent about before and after",
+  "limits.i3": "which reply is best?",
+  "limits.i3.why": "to see how parts fit, you hold the time still for a while",
+  "limits.i4": "is it still synchronic?",
+  "limits.i4.why": "a snapshot can show pulls in different directions",
+  "limits.i5": "which word is not shown?",
+  "limits.i5.why": "change is shown; better needs a judge",
+  "limits.i6": "what does the example show?",
+  "limits.i6.why": "both are worth knowing, and they answer different questions",
+  "limits.i7": "what do you still not know?",
+  "limits.i7.why": "a history does not tell how things work now",
+  "limits.i8": "which answer is right?",
+  "limits.i8.why": "how did it start? and what does it mean to her?",
+  "limits.i9": "what does it need to be a study of change?",
+  "limits.i9.why": "you can compare only what was noted in both",
+  "limits.i10": "what decides whether her study is diachronic?",
+  "limits.i10.why": "who greets whom now is a question about one time",
+  "limits.i11": "which question can the map alone answer?",
+  "limits.i11.why": "one map, one time",
+  "limits.i12": "which question can the two maps answer?",
+  "limits.i12.why": "two times show that something changed, not why",
+  "limits.i13": "what may you say from this alone?",
+  "limits.i13.why": "order in time is not yet a cause",
+  "limits.i14": "what should the guide do first?",
+  "limits.i14.why": "people do not keep up a rite for its age alone",
+  "limits.i15": "what kind of error is it?",
+  "limits.i15.why": "following change is fine; a fixed goal is not",
+  "limits.i16": "why is it synchronic?",
+  "limits.i16.why": "the past can be a snapshot as well",
+  "limits.i17": "why is it diachronic?",
+  "limits.i17.why": "even a short span is through time",
+  "limits.i18": "what would turn it into a study of change?",
+  "limits.i18.why": "the same place at another time; a second place would compare places",
+  "limits.i19": "which kind is it?",
+  "limits.i19.why": "two places are not two times",
+  "limits.i20": "which one can show how the sounds moved?",
+  "limits.i20.why": "it takes at least two times to see a change",
+  "limits.i21": "what explains why red works?",
+  "limits.i21.why": "the railway story tells why red and not blue; it works because all share it",
+  "limits.i22": "how do the two fit?",
+  "limits.i22.why": "both are partial; and people inside India argue strongly against caste",
+  "limits.i23": "which question fits the row best?",
+  "limits.i23.why": "a row through time",
+  "limits.i24": "which question fits it best?",
+  "limits.i24.why": "one room, one day: parts side by side",
+  "limits.i25": "what now?",
+  "limits.i25.why": "the word today does not settle it",
+  "limits.i26": "what is this a warning about?",
+  "limits.i26.why": "use sources from the time itself as well",
+  "limits.i27": "which plan is best?",
+  "limits.i27.why": "the question is about a change, so two times are needed",
+  "limits.i28": "which plan is best?",
+  "limits.i28.why": "for tonight a snapshot is what helps",
+  "limits.i29": "what do you have?",
+  "limits.i29.why": "the film begins when you say what stayed and what changed",
+  "limits.i30": "which reply is best?",
+  "limits.i30.why": "choose the tool after you have the question"
+ }
+}

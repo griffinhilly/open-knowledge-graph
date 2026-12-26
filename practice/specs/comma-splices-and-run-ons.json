@@ -1,0 +1,1023 @@
+{
+ "topic": "comma-splices-and-run-ons",
+ "learner": "self",
+ "understand": {
+  "two": "two whole sentences need more than a comma between them in school writing: a period, a semicolon, a comma with and, but, or, so, yet, or one part made into a dependent clause",
+  "adverb": "however, therefore, then, also, instead do not join like but; you can move them: We, however, stayed; so a period or a semicolon stands before them",
+  "not": "not every comma between two verbs is a splice: a dependent clause, a quoted line, a small question at the end, or three short sentences in a row",
+  "relation": "the repair also tells how the two belong together; because, so and although make different claims",
+  "choice": "some good writers join two very short sentences with a comma on purpose; many guides allow it in stories; school papers mark it"
+ },
+ "can": {
+  "spot": {
+   "claim": "recognize",
+   "does": "tells a comma splice from commas that are right"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "checks whether a repair works and keeps the sense"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "shows why however does not join like but"
+  },
+  "relation": {
+   "claim": "transfer",
+   "does": "chooses the repair that says what is meant"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "trusts-however": {
+   "looks": "takes however, therefore or instead for a joining word",
+   "suggests": "may hear that it links two thoughts",
+   "next": "move the word to the middle: We, however, stayed; does it still work? then it does not join"
+  },
+  "overlooks-the-second-sentence": {
+   "looks": "sees no fault",
+   "suggests": "may hear a short stop and be satisfied",
+   "next": "cut at the comma: can both sides stand alone?"
+  },
+  "suspects-each-comma": {
+   "looks": "calls a right sentence a splice",
+   "suggests": "may look at the comma only",
+   "next": "cut at the comma: is one side a dependent clause?"
+  },
+  "mixes-the-two-names": {
+   "looks": "mixes the one with a comma and the one without",
+   "suggests": "knows that it is wrong; the names are not settled yet",
+   "next": "is there a comma at the seam?"
+  },
+  "trusts-a-new-mark": {
+   "looks": "calls it mended because something was changed",
+   "suggests": "may see the change and stop there",
+   "next": "cut at the seam once more"
+  },
+  "misses-the-new-claim": {
+   "looks": "does not see that the sense has changed",
+   "suggests": "may check only the marks",
+   "next": "what did we know before? what is claimed now?"
+  },
+  "sees-a-new-claim": {
+   "looks": "thinks the sense has changed though it has not",
+   "suggests": "may take each new word for a new claim",
+   "next": "was that link in the first version already?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "splice-or-fine",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "spot",
+    "groups": {
+     "k": "right as it is",
+     "c": "comma splice: only a comma at the seam",
+     "f": "run together: no mark at the seam"
+    },
+    "items": [
+     {
+      "t": "The bus was late; however, we got there.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "We, however, had no umbrella.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The bus was late, but we got there.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Although the bus was late, we got there.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“The bus is late,” said Mei.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The bus is late, isn’t it?",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "I came, I saw, I went home again.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The longer we waited, the colder it got.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The bus, which was late, was also full.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "After the bus had left, Omar came running.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "We waited an hour, then another.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "If it rains, then we stay in.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Leo opened the box, looked inside and closed it.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "It was late, so we took a taxi.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The bus left; then the rain began.",
+      "g": "k",
+      "e": {
+       "c": "suspects-each-comma",
+       "f": "suspects-each-comma"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The bus was late, however, we got there.",
+      "g": "c",
+      "e": {
+       "k": "trusts-however",
+       "f": "mixes-the-two-names"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The rain began, the bus left.",
+      "g": "c",
+      "e": {
+       "k": "trusts-however",
+       "f": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "The film was long, it was never dull.",
+      "g": "c",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "f": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "We had no map, therefore we asked a farmer.",
+      "g": "c",
+      "e": {
+       "k": "trusts-however",
+       "f": "mixes-the-two-names"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "My sister paints, my brother breaks the frames.",
+      "g": "c",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "f": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "The soup was cold, nevertheless he ate it all.",
+      "g": "c",
+      "e": {
+       "k": "trusts-however",
+       "f": "mixes-the-two-names"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "It is only a dog, it looks like a wolf.",
+      "g": "c",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "f": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "The door was open, nobody was at home.",
+      "g": "c",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "f": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "She did not call, instead she sent a drawing.",
+      "g": "c",
+      "e": {
+       "k": "trusts-however",
+       "f": "mixes-the-two-names"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Kofi knows the way, he has been there twice.",
+      "g": "c",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "f": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "The lamp fell, luckily it did not break.",
+      "g": "c",
+      "e": {
+       "k": "trusts-however",
+       "f": "mixes-the-two-names"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "These plums are sour, those are sweet.",
+      "g": "c",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "f": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "I love this song, it reminds me of my aunt.",
+      "g": "c",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "f": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "First we ate, afterward we washed up.",
+      "g": "c",
+      "e": {
+       "k": "trusts-however",
+       "f": "mixes-the-two-names"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The hall was full, also the balcony was packed.",
+      "g": "c",
+      "e": {
+       "k": "trusts-however",
+       "f": "mixes-the-two-names"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The bus was late we got there anyway.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "The film was long it was never dull.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "It is not a dog it is a wolf.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "My sister paints my brother breaks the frames.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "The door was open nobody was at home.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "Kofi knows the way he has been there twice.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "The soup was cold nevertheless he ate it all.",
+      "g": "f",
+      "e": {
+       "k": "trusts-however",
+       "c": "mixes-the-two-names"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "These plums are sour those are sweet.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "We had no map therefore we asked a farmer.",
+      "g": "f",
+      "e": {
+       "k": "trusts-however",
+       "c": "mixes-the-two-names"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "I love this song it reminds me of my aunt.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "The rain began we ran home.",
+      "g": "f",
+      "e": {
+       "k": "trusts-however",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "The horse was tired the rider got down.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "Nobody moved the owl flew over our heads.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "She lost the race she won our hearts.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     },
+     {
+      "t": "The moon was bright we needed no lamp.",
+      "g": "f",
+      "e": {
+       "k": "overlooks-the-second-sentence",
+       "c": "mixes-the-two-names"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-it-mended",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "judge",
+    "groups": {
+     "y": "mended, and it says the same",
+     "n": "not mended yet",
+     "s": "mended, but now it says something else"
+    },
+    "items": [
+     {
+      "t": "“It rained, we stayed in for that reason.”\nbecomes\n“It rained, so we stayed in.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“The film was long, still it was never dull.”\nbecomes\n“The film was long, but it was never dull.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“The bus was late, however, we got there.”\nbecomes\n“The bus was late; however, we got there.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“These plums are sour, those are sweet.”\nbecomes\n“These plums are sour; those are sweet.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“The rain began, after that the bus left.”\nbecomes\n“The rain began. After that, the bus left.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“He was ill, still he sang.”\nbecomes\n“Although he was ill, he sang.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“It is not a dog, it is a wolf.”\nbecomes\n“It is not a dog. It is a wolf.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“We ate, after that we washed up.”\nbecomes\n“After we ate, we washed up.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“Mei found a key, it was made of brass.”\nbecomes\n“Mei found a key that was made of brass.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“I called, nobody came, though.”\nbecomes\n“I called, but nobody came.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“My sister paints, my brother cooks.”\nbecomes\n“My sister paints, and my brother cooks.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“We had no map, therefore we asked.”\nbecomes\n“We had no map; therefore, we asked.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“The bell rang, at that moment we ran out.”\nbecomes\n“When the bell rang, we ran out.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“Take the bus, or else you will be late, I warn you.”\nbecomes\n“Take the bus, or you will be late.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“Leo has a drum, he plays it at night.”\nbecomes\n“Leo has a drum. He plays it at night.”",
+      "g": "y",
+      "e": {
+       "n": "suspects-each-comma",
+       "s": "sees-a-new-claim"
+      }
+     },
+     {
+      "t": "“It rained, we stayed in.”\nbecomes\n“It rained, therefore we stayed in.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“The film was long, it was never dull.”\nbecomes\n“The film was long, however it was never dull.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“The soup was cold, he ate it.”\nbecomes\n“The soup was cold, he ate it anyway.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“These plums are sour, those are sweet.”\nbecomes\n“These plums are sour those are sweet.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“The rain began, the bus left.”\nbecomes\n“The rain began, at once the bus left.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“It was late we went home.”\nbecomes\n“It was late, we went home.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“Mei found a key, it was brass.”\nbecomes\n“Mei found a key, the key was brass.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“I called, nobody came.”\nbecomes\n“I called, nevertheless nobody came.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“My sister paints, my brother cooks.”\nbecomes\n“My sister paints, meanwhile my brother cooks.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“The door was open nobody was there.”\nbecomes\n“The door was open, nobody was there at all.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“Leo has a drum, he plays it.”\nbecomes\n“Leo has a drum, also he plays it.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“We had no map, we asked.”\nbecomes\n“We had no map, as a result we asked.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“She did not call, she wrote.”\nbecomes\n“She did not call, instead she wrote.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“The lamp fell, it did not break.”\nbecomes\n“The lamp fell, luckily it did not break.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“The horse was tired the rider got down.”\nbecomes\n“The horse was tired, the rider then got down.”",
+      "g": "n",
+      "e": {
+       "y": "trusts-a-new-mark",
+       "s": "trusts-a-new-mark"
+      }
+     },
+     {
+      "t": "“The film was long, it was never dull.”\nbecomes\n“The film was never dull because it was long.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“It rained, we stayed in for that reason.”\nbecomes\n“Although it rained, we stayed in.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“My sister paints, my brother cooks.”\nbecomes\n“My sister paints because my brother cooks.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“These plums are sour, those are sweet.”\nbecomes\n“These plums are sour, and those are sour too.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“The rain began, after that the bus left.”\nbecomes\n“The bus left, and after that the rain began.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“The lamp fell, luckily it did not break.”\nbecomes\n“The lamp fell, so it broke.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“Leo has a drum, he plays it at night.”\nbecomes\n“If Leo had a drum, he would play it at night.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“He was ill, still he sang.”\nbecomes\n“He was ill because he sang.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“We had no map, we asked.”\nbecomes\n“We had no map, but we did not ask.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“I called, nobody came.”\nbecomes\n“I called because nobody came.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“She did not call, she wrote.”\nbecomes\n“She neither called nor wrote.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“It is not a dog, it is a wolf.”\nbecomes\n“It is a dog, or it is a wolf.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“The bell rang, we ran out.”\nbecomes\n“We ran out before the bell rang.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“Kofi knows the way, he has been there twice.”\nbecomes\n“Kofi knows the way, but he has been there only once.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     },
+     {
+      "t": "“The door was open, nobody was at home.”\nbecomes\n“The door was open unless nobody was at home.”",
+      "g": "s",
+      "e": {
+       "y": "misses-the-new-claim",
+       "n": "suspects-each-comma"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "however-is-not-but",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "however",
+      "m": "We, however, stayed. We stayed, however.",
+      "j": "but: We, but, stayed fails"
+     },
+     {
+      "w": "therefore",
+      "m": "We therefore stayed.",
+      "j": "so: We so stayed fails"
+     },
+     {
+      "w": "then",
+      "m": "We then stayed for tea. Some guides do accept a comma before then; many teachers mark it.",
+      "j": "and: We and stayed fails"
+     },
+     {
+      "w": "instead",
+      "m": "We stayed instead.",
+      "j": "or: We or stayed fails"
+     }
+    ]
+   },
+   "materials": "slips of paper, a pencil",
+   "setup": "write: It rained. We stayed. | take the word: {w}",
+   "ask": "put it at the beginning of the second sentence, then move it to other places inside it | what works: {m} | do the same with a real joining word: {j} | what is the difference? finish the sentence: a word that can move about in its own sentence cannot ... | now explain to somebody why It rained, however we stayed is marked in a school paper; use your cards or slips, no grammar terms | alone: write it as a message to yourself",
+   "watch": [
+    {
+     "see": "thinks that so can move: so we stayed",
+     "means": "it only stands first, where it joins",
+     "next": "try it in the middle or at the end"
+    },
+    {
+     "see": "says: but we also begins sentences in books",
+     "means": "it does, and many good writers do so; then a period stands before it",
+     "next": "ask what stands at the seam"
+    },
+    {
+     "see": "finds that therefore needs no comma",
+     "means": "right: writers differ on the comma after or around it",
+     "next": "the mark before it is what counts"
+    },
+    {
+     "see": "explains it with a rule only",
+     "means": "true but not yet a reason",
+     "next": "show the moving word on slips of paper"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-repair-says-it",
+   "can": "relation",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Ana left, Leo came in.",
+      "p": "the leaving is the reason; or it only happened at the same time; or it was in spite of something",
+      "x": "Because Ana left, Leo came in. / As Ana left, Leo came in. / Ana left, but Leo came in."
+     },
+     {
+      "l": "The shop closed, the street changed.",
+      "p": "one caused the other; or first one, then the other; or two separate changes",
+      "x": "The shop closed, so the street changed. / The shop closed; then the street changed. / The shop closed, and the street changed."
+     },
+     {
+      "l": "He smiled, nobody answered.",
+      "p": "they saw it and kept still; or he smiled because they kept still",
+      "x": "He smiled, but nobody answered. / He smiled because nobody answered."
+     },
+     {
+      "l": "The dog barked, the baby laughed.",
+      "p": "the bark made it laugh; or both went on at once",
+      "x": "The dog barked, so the baby laughed. / While the dog barked, the baby laughed."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write: {l}",
+   "ask": "a comma alone does not say how the two belong together | find at least two stories behind it: {p} | write a repair for each: {x} | let a partner tell you which story they hear | which repair leaves it open? (a period or a semicolon) | when would you want that?",
+   "watch": [
+    {
+     "see": "only puts periods",
+     "means": "always right, and it leaves the link open",
+     "next": "ask what the reader does not learn"
+    },
+    {
+     "see": "claims a reason that nobody knows",
+     "means": "because is a strong word",
+     "next": "ask: how do you know?"
+    },
+    {
+     "see": "leaves the comma in a story and defends it",
+     "means": "some writers do that on purpose with short sentences",
+     "next": "ask if a teacher who does not know you could see that it was on purpose"
+    },
+    {
+     "see": "joins them with which",
+     "means": "sometimes it works: which made the baby laugh",
+     "next": "check what which points to"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the seam": "run-on-sentences-and-fragments has the game",
+  "four ways to mend": "run-on-sentences-and-fragments has the card",
+  "two very short sentences with a comma in a story": "guides differ; told, and never scored as bad style",
+  "comma before then": "guides differ (Chicago Q&A treats it as short for and then); told, not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/runonsentences.html",
+  "https://en.wikipedia.org/wiki/Comma_splice"
+ ],
+ "lines": {
+  "spot": "how would a school paper be marked here?",
+  "spot.k": "the comma does not stand alone between two whole sentences",
+  "spot.c": "both sides can stand alone, and only a comma stands between them",
+  "spot.f": "two whole sentences follow each other with nothing in between",
+  "spot.w1": "a semicolon stands at the seam; however only comments",
+  "spot.w2": "one sentence; however is put in, so it has two commas",
+  "spot.w3": "but joins, with a comma before it",
+  "spot.w4": "“Although” turns the first part into a dependent clause.",
+  "spot.w5": "the spoken line and its tag belong together",
+  "spot.w6": "a small question may hang on with a comma",
+  "spot.w7": "three short ones in a row may stand with commas",
+  "spot.w8": "a fixed pair: the longer, the colder; neither half stands alone",
+  "spot.w9": "which was late is put in; one sentence is left",
+  "spot.w10": "“After” turns the first part into a dependent clause.",
+  "spot.w11": "then another is no whole sentence",
+  "spot.w12": "“If” turns the first part into a dependent clause, and “then” only answers it.",
+  "spot.w13": "one subject with three verbs",
+  "spot.w14": "so joins, with a comma before it",
+  "spot.w15": "a semicolon stands at the seam",
+  "spot.w16": "however does not join; both sides can stand alone",
+  "spot.w18": "therefore does not join; both sides can stand alone",
+  "spot.w19": "nevertheless does not join; both sides can stand alone",
+  "spot.w20": "instead does not join; both sides can stand alone",
+  "spot.w21": "luckily only comments; both sides can stand alone",
+  "spot.w22": "afterward does not join; both sides can stand alone",
+  "spot.w23": "also does not join; both sides can stand alone",
+  "spot.w24": "nevertheless does not join, and there is no mark at all",
+  "spot.w25": "therefore does not join, and there is no mark at all",
+  "judge": "somebody mended a sentence: did it work?",
+  "judge.y": "the seam is closed in a way school writing accepts, and nothing new is claimed",
+  "judge.n": "both sides can still stand alone, and the seam still has too little",
+  "judge.s": "the marks are right now, but the new word makes a claim that was not there or turns the sense round"
+ }
+}

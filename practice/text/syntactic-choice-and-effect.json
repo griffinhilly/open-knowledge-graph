@@ -1,0 +1,161 @@
+{
+ "title": "Syntactic Choice and Effect",
+ "intro": "You are learning what the build of a sentence says, beyond its facts. Syntax is the way a sentence is built.",
+ "errors": {
+  "leans-the-wrong-way": {
+   "means": "You chose the fact that the writer puts back. It may be named first or in stronger words.",
+   "next": "Strike out the dependent clause, or the part before “but,” and see what remains."
+  },
+  "sees-a-lean-that-is-not-there": {
+   "means": "This sentence takes no side. You may be weighing the facts yourself.",
+   "next": "Look for a joining word that ranks the two."
+  },
+  "misses-the-lean": {
+   "means": "The sentence takes a side, though both facts are named.",
+   "next": "Find the joining word that stands there."
+  },
+  "takes-the-receiver-for-the-doer": {
+   "means": "You chose the one to whom it happens. It stands where doers mostly stand.",
+   "next": "Ask who acts and who gets it."
+  },
+  "misses-the-doer": {
+   "means": "There is a doer here, though the place is easy to overlook.",
+   "next": "Read the last words, then the first ones."
+  },
+  "sees-a-doer-that-is-not-there": {
+   "means": "No doer is named here. “By” can also tell a time, a place or a way.",
+   "next": "Ask whether a person, an animal or a force acts."
+  }
+ },
+ "tasks": {
+  "which-fact-comes-forward": {
+   "title": "Which fact comes forward?",
+   "about": "You tell which fact the build of a sentence brings forward."
+  },
+  "where-is-the-doer": {
+   "title": "Where is the doer?",
+   "about": "You see whether the doer comes first, comes late or is missing."
+  },
+  "four-builds-of-the-same-facts": {
+   "title": "Four builds of the same facts",
+   "materials": "paper, or a blank document",
+   "setup": "Three facts:\n{f}",
+   "say": "Build 1: three short sentences.\nBuild 2: one complex sentence with “because,” “although” or “when.” Such a sentence has a part that cannot stand alone.\nBuild 3: a long sentence, then a very short one.\nBuild 4: like 3, but end with a fragment, a piece that is no full sentence.\nRead all four aloud. Which fact stands out in each?\nWhere did you add something, such as a cause?\nWhich build suits a report, which a story, and why?",
+   "watch": [
+    {
+     "see": "If build 2 claims a cause:",
+     "means": "“Because” says more than “and.”",
+     "next": "Check whether it is true, since the facts do not say so."
+    },
+    {
+     "see": "If build 4 looks like a mistake:",
+     "means": "A fragment must be clear and come at the right moment.",
+     "next": "Put it after a full, long sentence."
+    },
+    {
+     "see": "If your short sentence holds the dullest fact:",
+     "means": "The weight falls in the wrong place.",
+     "next": "Give the short sentence to the fact that matters."
+    },
+    {
+     "see": "If all four sound right:",
+     "means": "They are, and they do different things.",
+     "next": "Ask what the reader should remember."
+    }
+   ],
+   "values": {
+    "the old bus broke down / the class walked / they saw a fox": "“The old bus broke down.”\n“The class walked.”\n“They saw a fox.”",
+    "the soup was cold / the guests were happy / the cook cried": "“The soup was cold.”\n“The guests were happy.”\n“The cook cried.”",
+    "it snowed in May / the plums froze / the neighbors shared their jam": "“It snowed in May.”\n“The plums froze.”\n“The neighbors shared their jam.”",
+    "the band lost its singer / the drummer sang / nobody left": "“The band lost its singer.”\n“The drummer sang.”\n“Nobody left.”"
+   }
+  },
+  "who-did-it-says-the-message": {
+   "title": "What does the message hide?",
+   "materials": "paper and a pencil",
+   "setup": "A message {r}:\n“{m}”",
+   "say": "Who did it? Find where the passive voice keeps silent.\nWrite it again in the active voice, with the doer first.\nWhat changes for the reader?\nGive two cases where it is fair to leave the doer out, such as when nobody knows who.\nSo is it true that “The passive voice is always a trick”?\nWrite an honest apology in two sentences: what I did and what I will do.\nIf it has “but,” which fact does it bring forward?",
+   "watch": [
+    {
+     "see": "If your apology says “I am sorry, but ...”:",
+     "means": "“But” brings the excuse forward.",
+     "next": "End the sentence before “but.”"
+    },
+    {
+     "see": "If you named somebody else as the doer:",
+     "means": "That may be true, but it may not be yours to tell.",
+     "next": "Say your own part."
+    },
+    {
+     "see": "If you find the first version kinder:",
+     "means": "Sometimes it is.",
+     "next": "Ask who gains by it: the hurt one or the one who did it."
+    },
+    {
+     "see": "If every sentence now begins with “I”:",
+     "means": "That is clear, but heavy.",
+     "next": "Let one begin with the other person."
+    }
+   ],
+   "safety": "The messages are made up. You need not write about a quarrel of your own."
+  }
+ },
+ "lines": {
+  "lean.g1": "“Although” puts the weight of the tent back.",
+  "lean.g2": "“But” brings the light forward.",
+  "lean.g3": "“Even though” puts the wrong notes back.",
+  "lean.g4": "“Yet” brings the taste forward.",
+  "lean.g5": "“Despite” puts the noise back.",
+  "lean.g6": "“Still” brings the pleasure forward.",
+  "lean.g7": "“Old as it is” puts the age back.",
+  "lean.g8": "“Or not” puts the mistakes back.",
+  "lean.b1": "“Although” puts the light weight back.",
+  "lean.b2": "“But” brings the danger forward.",
+  "lean.b3": "“Even though” puts the work back.",
+  "lean.b4": "“Yet” brings the pain forward.",
+  "lean.b5": "“Despite” puts the people back.",
+  "lean.b6": "“Still” brings the slowness forward.",
+  "lean.b7": "“New as it looks” puts the fine look back.",
+  "lean.b8": "“May be” and “all the same” put the beauty back.",
+  "lean.o1": "Two sentences side by side rank nothing.",
+  "lean.o2": "“And” adds the second fact and ranks nothing.",
+  "lean.o3": "A semicolon joins and ranks nothing.",
+  "lean.o4": "“Both” and “and” give two words the same rank.",
+  "lean.o5": "Two days in the same build rank nothing.",
+  "lean.o6": "Two labels in the same build rank nothing.",
+  "lean.o7": "The same opening twice ranks nothing.",
+  "lean.o8": "“And” joins two things of the same rank.",
+  "lean": "Go only by the build of the sentence. Which fact does it bring forward?",
+  "lean.g": "The good fact stands in the main clause, or after a word such as “but.”",
+  "lean.b": "The bad fact stands in the main clause, or after a word such as “but.”",
+  "lean.o": "No joining word ranks the two facts.",
+  "doer.f1": "The doers are “two boys”; “by noon” is a time.",
+  "doer.f2": "The doer is “the committee.”",
+  "doer.f3": "The doer is “my sister”; she loses them.",
+  "doer.f4": "The doer is “a storm”; a force can act too.",
+  "doer.f5": "The doers are “goats.”",
+  "doer.f6": "The doer is “somebody in this room”: vague, but named first.",
+  "doer.f7": "The doers are “three nurses”; “by hand” tells how.",
+  "doer.f8": "The doer is “the river.”",
+  "doer.l1": "The doers are “two girls,” named after “by.”",
+  "doer.l2": "The doer is “a horse”; it comes.",
+  "doer.l3": "The doer is “somebody’s goat,” named after “by.”",
+  "doer.l4": "The doer is “my uncle”; he stands there.",
+  "doer.l5": "The doer is “one orange”; it rolls.",
+  "doer.l6": "The doer is “the cat,” kept for the end.",
+  "doer.l7": "The doer is “Ida”; “it” only holds the place before her.",
+  "doer.l8": "The doer is “my aunt,” named after “by.”",
+  "doer.n1": "No painter is named; “by noon” is a time.",
+  "doer.n2": "Nobody is named who made them.",
+  "doer.n3": "Nobody is named who lost them.",
+  "doer.n4": "Nobody is named who stood at the stove.",
+  "doer.n5": "No editor is named; “by mistake” tells how.",
+  "doer.n6": "Nobody is named who closes it.",
+  "doer.n7": "Nobody is named who decided; “it” only holds the place.",
+  "doer.n8": "Nobody is named who forbids it.",
+  "doer": "Who does it? Where does the sentence put the doer?",
+  "doer.f": "The sentence begins with the one who acts.",
+  "doer.l": "First you hear what happens, then who does it.",
+  "doer.n": "You learn that it happened, but not who did it."
+ }
+}

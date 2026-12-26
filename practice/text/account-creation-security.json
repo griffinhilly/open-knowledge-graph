@@ -1,0 +1,159 @@
+{
+ "title": "Making an account safely",
+ "intro": "You are learning what to check before, while and after you open an account. That protects your facts and your way back in.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two ideas that sit close together may still be one thing for you.",
+   "next": "Say in one sentence what the one does and the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this word yet.",
+   "next": "Read its meaning on the page once more. Then find the word in the clue that decides."
+  },
+  "goes-on-too-soon": {
+   "means": "The button is right there, and something had to be settled first.",
+   "next": "Ask yourself: which question did I skip?"
+  },
+  "leaves-too-soon": {
+   "means": "You may be taking each question for a trap.",
+   "next": "Ask: does the site need this for its job?"
+  }
+ },
+ "tasks": {
+  "go-on-ask-or-leave": {
+   "title": "Go on, ask or leave?",
+   "about": "This checks that you can decide whether to go on, ask a parent or leave."
+  },
+  "which-proof-is-it": {
+   "title": "Which proof is it?",
+   "about": "This checks that you know the kinds of proof at sign-in and their weak points."
+  },
+  "the-sign-up-sheet": {
+   "title": "The sign-up sheet",
+   "materials": "One sheet of paper and a pencil.",
+   "setup": "Write a sheet for {for}.\nMind this: {x}.",
+   "say": "Draw three boxes: “before”, “while” and “after”.\nWrite at most three lines in each. Begin each line with a verb.\nBefore: Do I need it? Is it the real site? Am I old enough?\nWhile: a password of its own, only the required facts, no permission without need.\nAfter: a second step, a way back, and who can see me and write to me.\nCross out the line that matters least, and defend your choice.\nRead the sheet as that person. Which word is unclear?",
+   "watch": [
+    {
+     "see": "If your sheet has fifteen lines.",
+     "means": "Nobody will read them all.",
+     "next": "Ask: which three prevent the most harm?"
+    },
+    {
+     "see": "If the way back is missing.",
+     "means": "A missing way back is the most common reason for a lost account.",
+     "next": "Ask: what if the phone sinks?"
+    },
+    {
+     "see": "If you would write the same sheet for everybody.",
+     "means": "The neighbor has no app.",
+     "next": "Ask: which second step fits this person?"
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts. Open no account for this.",
+   "values": {
+    "a neighbor of 70 who opens a first mail account": "a neighbor of 70 who is opening a first mail account"
+   }
+  },
+  "read-the-sign-up-page": {
+   "title": "Judge a sign-up page",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw the sign-up page of a made-up game, with this on it:\n{page}",
+   "say": "Put a plus by what speaks for the site, and a minus by what speaks against it.\nThen compare with this view: {v}.\nWhat does the site gain from each field?\nRedraw the page so that it is fair and short.\nWhich fields are left? Why each of them?\nSay when you would leave the page without an account.",
+   "watch": [
+    {
+     "see": "If you marked everything with a minus.",
+     "means": "A site needs something to know you again.",
+     "next": "Ask: which field can it not do without?"
+    },
+    {
+     "see": "If you found everything fine.",
+     "means": "People get used to pages like this.",
+     "next": "Ask: what happens to the school name?"
+    },
+    {
+     "see": "If you would type a false birthday to get on.",
+     "means": "Many people do, and it can cost the account and the protection for young people.",
+     "next": "Ask a parent, or choose another site."
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts. On paper only. If a site or a person wants a picture of you or a secret, leave. A picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid; you may still tell and get help. What you can do alone: send nothing more, pay nothing, do not go to meet them; report the account to the site, then block it; keep your profile and the messages; do not copy the picture or send it on. With an adult you trust: tell one today; if the first one does not help, tell another. In the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org. Free help to take pictures down without uploading them: takeitdown.ncmec.org. A person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number; a shared device can show what was looked at. Thoughts of dying or of hurting yourself: call or text 988, day or night. 911 if there is danger now.",
+   "values": {
+    "name, email, birthday, phone, school; all with a star; “By going on you accept everything”": "“name”, “email”, “birthday”, “phone”, “school”, all with a star\n“By going on you accept everything”",
+    "nickname and email; “Under 13? Ask a parent to sign up”; a link to the privacy page in plain words": "“nickname” and “email”\n“Under 13? Ask a parent to sign up”\na link to a privacy page in plain words"
+   }
+  }
+ },
+ "lines": {
+  "go": "You are 12 and live in the US. You sign up for something. What now? Tap one. Then tap the check mark.",
+  "go.g": "This is a normal step, and it asks for nothing special.",
+  "go.p": "The rules on age, money or contracts need an adult.",
+  "go.l": "No honest site asks for this.",
+  "go.w1": "Reading needs no sign-up.",
+  "go.w2": "The school has set it up.",
+  "go.w3": "A drawing shows nothing about you.",
+  "go.w4": "Optional means that you may skip it.",
+  "go.w5": "Refusing is allowed.",
+  "go.w6": "That makes the account safer.",
+  "go.w7": "Long and random is what you want.",
+  "go.w8": "Without an account you give nothing.",
+  "go.w9": "At 12 you do not meet the rule, and a false birthday is no way round it.",
+  "go.w10": "The parent must know and agree; it is not for you to do alone.",
+  "go.w11": "Money and a contract belong to an adult.",
+  "go.w12": "A card is an adult’s matter.",
+  "go.w13": "Ticking it without asking would be untrue.",
+  "go.w14": "A parent looks at who can reach you.",
+  "go.w15": "Address and order go through a parent.",
+  "go.w16": "A picture of you is given only with a parent’s yes.",
+  "go.w17": "No other site needs that password.",
+  "go.w18": "Honest sites want no secrets from parents.",
+  "go.w19": "A password is never a price.",
+  "go.w20": "It may be a copy made to collect data.",
+  "go.w21": "The code would open your own account.",
+  "go.w22": "Never. It is against the law to ask. It is not your fault, and an adult you trust should hear of it.",
+  "go.w23": "Close the browser; do not call the number.",
+  "go.w24": "An honest site never needs that.",
+  "proof": "You are signing in. Which kind of proof is this? Tap one. Then tap the check mark.",
+  "proof.why": "Ask what you know, what you hold, and who could copy it.",
+  "proof.w1": "It comes through the phone network.",
+  "proof.w2": "That is its weak point; it is still better than none.",
+  "proof.w3": "It has to be sent to you.",
+  "proof.w4": "The digits are made on the device.",
+  "proof.w5": "Nothing has to be sent.",
+  "proof.w6": "The digits never travel through the phone network.",
+  "proof.w7": "It is a device made only for signing in.",
+  "proof.w8": "You need the thing itself.",
+  "proof.w9": "There is no code that could be stolen.",
+  "proof.w10": "It replaces the password.",
+  "proof.w11": "The site gets only a proof.",
+  "proof.w12": "The device compares the address.",
+  "proof.w13": "They are for the day the phone is lost.",
+  "proof.w14": "They are the way back in.",
+  "proof.w15": "Each works once.",
+  "proof.w16": "Many people may know the answer.",
+  "proof.w17": "That is why it is weak.",
+  "proof.w18": "A made-up answer cannot be looked up.",
+  "go.w25": "The app works, and it learns less about you.",
+  "go.w26": "A nickname tells nothing about you.",
+  "go.w27": "Buying is a matter for the adult who pays.",
+  "go.w28": "A parent can judge whether the number is needed.",
+  "go.w29": "Nobody honest collects other people’s passwords.",
+  "go.w30": "A threat with a clock is meant to stop you from thinking.",
+  "proof.w19": "They still go to the old number.",
+  "proof.w20": "The site sends it to your phone number.",
+  "proof.w21": "The phone works them out by itself.",
+  "proof.w22": "One program can make the digits for many sites.",
+  "proof.w23": "It is an object, so it can be lost.",
+  "proof.w24": "Some work without a plug, by being held close.",
+  "proof.w25": "Unlocking the device is all you do.",
+  "proof.w26": "The secret part stays with you, not with the site.",
+  "proof.w27": "They are made ahead of time, for an emergency.",
+  "proof.w28": "Each one is used up when it has worked.",
+  "proof.w29": "Relatives and old posts can give the answer.",
+  "proof.w30": "Facts about you are not secrets."
+ }
+}

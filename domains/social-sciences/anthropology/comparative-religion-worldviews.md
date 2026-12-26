@@ -21,61 +21,86 @@ status: validated
 # Comparative Religion and Diverse Worldviews
 
 ## Core Idea
-Comparing religious systems and cosmologies cross-culturally reveals both common patterns and stunning diversity in how humans address fundamental questions about meaning, morality, the divine, and human nature. Comparative approaches identify variations in concepts of deity, soul, afterlife, and causality, while also recognizing that 'religion' is a Western category not equally applicable to all cultures. Understanding religious diversity expands our sense of possible worldviews.
+A worldview is a basic picture of what the world is, what matters and how to live. It may include gods, spirits, ancestors, or none of these. People everywhere ask large questions, such as why there is suffering, and they answer in very different ways. When you compare, put the same open question to each, and do not measure all by one. In many places, one act can be prayer, family duty, healing and law. Understanding a view does not mean that you share it.
 
 ## How It's Best Learned
-Compare cosmologies across religions—how they explain creation, evil, human nature, and proper ethical conduct. Examine how worldviews influence practical institutions like kinship, governance, and medicine.
+1. Choose one open question, such as: “How do people welcome a new baby?”
+2. Read about it in two traditions. Take pages written by members where you can.
+3. Write one sentence for each: “Many …” or “In this tradition …”
+4. Check every word. Would a member nod?
+5. Look for likeness and for difference, and name both.
+6. Ask whether your question fits both, or was made for one.
+
+If you cannot find an answer, your question may be too narrow. Ask what is honored instead of which god. You never have to say what you believe yourself.
 
 ## Common Misconceptions
-- Assuming all cultures have 'religion' as a distinct domain; religion and politics, economy, and knowledge are often integrated.
-- Treating comparative religion as establishing a hierarchy of sophistication among religions.
-- Using Western monotheistic concepts as the standard against which to measure others.
+- “Every culture keeps religion in a separate box.” In many places it is part of family, healing, law and farming.
+- “To compare is to find the best.” To compare is to see more clearly.
+- A god, a holy book and a creed belong to one kind of tradition. Do not expect them everywhere.
+- “All members of a religion agree.” Every tradition has groups and arguments.
+- “All religions are the same underneath.” Members often name real differences.
 
 ## Questions
 
 ```yaml
-- question: "An anthropologist describes a community's rituals involving ancestors as belonging to 'the religious domain' and notes that they seem separate from political and economic life. What assumption does this framing reveal?"
+- question: "In one community people honor their ancestors before planting, before a wedding and before a village meeting. A visitor files this under religion only. What does the visitor miss?"
   type: multiple-choice
   options:
-    - "The anthropologist is correctly identifying a cross-cultural universal — all humans separate sacred from secular life"
-    - "The anthropologist is imposing a historically specific Western Christian category onto a culture where religious, political, and economic practices are integrated"
-    - "The anthropologist is using an emic framing by adopting the community's own categories"
-    - "The anthropologist is applying the etic approach correctly, since outsider categories are necessary for comparison"
+    - "That the ancestors are only a story"
+    - "That it is also farming, family and politics"
+    - "That a real religion needs a temple"
+    - "That planting has nothing to do with belief"
   answer: 1
-  explanation: "The assumption that 'religion' is a distinct domain separable from kinship, governance, and economy is itself a product of European Christian experience — it is not a cross-cultural universal. In many societies, what we might call religious practices are woven continuously into political authority, agricultural cycles, and medical healing. Treating the category as self-evident imports an ethnocentric framework before the analysis has even begun."
+  explanation: "The same act belongs to several parts of life. One box hides that. A temple is not a test, and whether the ancestors are real is not what is asked."
 
-- question: "A student studying world religions concludes that traditions emphasizing doctrinal belief and propositional faith are 'more sophisticated' than traditions centered on communal ritual and practice. What methodological error is being made?"
+- question: "A student writes: “A religion with a clear creed is higher than one that is mostly dance and shared meals.” What goes wrong?"
   type: multiple-choice
   options:
-    - "Using emic framing instead of etic analysis"
-    - "Ignoring soteriology as a comparative category"
-    - "Applying a Protestant Christian framework as an implicit standard against which other traditions are measured"
-    - "Failing to account for the evolutionary origins of religious behavior"
+    - "Dance is never part of a religion"
+    - "A creed is never important"
+    - "One kind of religion is used to measure all"
+    - "The student should have counted the members"
   answer: 2
-  explanation: "This ranking error uses a Protestant Christian framework — in which individual doctrinal belief is the core of religion — as the implicit standard. For many traditions, practice, ritual participation, and community membership matter far more than propositional belief. Comparative religion's methodological commitment is precisely to avoid this: understand what religion is and does in each tradition on its own terms (emic) before applying outsider analytical categories (etic)."
+  explanation: "For some traditions the creed is central, for others what people do together. “Higher” needs a yardstick, and it was taken from one side."
 
-- question: "In all known human cultures, religious practice exists as a distinct domain of life separate from political authority, economic activity, and kinship obligations."
+- question: "In every culture religion is a part of life that people keep separate from family, law and healing."
   type: true-false
   answer: false
-  explanation: "This is the central misconception comparative religion aims to correct. The category of 'religion' as a distinct domain is historically specific to European Christian experience. In many cultures — including many Indigenous, traditional African, and pre-modern agricultural societies — what we might call religious practices (spirit interactions, ancestor relations, cosmic forces) are inseparable from governance, medicine, and family structure. Assuming separation as a universal distorts the analysis from the start."
+  explanation: "In many places these belong together. Keeping them apart is one way to divide life, not the only one."
 
-- question: "Emic analysis, as used in comparative religion, means understanding a religious practice from the perspective of its participants before applying external analytical categories."
+- question: "You can describe a belief fairly without sharing it."
   type: true-false
   answer: true
-  explanation: "Emic framing prioritizes the insider's understanding — what do practitioners themselves believe they are doing, and what meanings do they assign to their practices? This contrasts with etic framing, which applies outsider analytical categories. The emic-first commitment guards against the ethnocentric error of asking 'but do they really believe this?' — a question that already imports a Protestant emphasis on propositional belief as the essence of religion."
+  explanation: "You say who holds it and what it means to them. Scholars call the view from inside emic and the view from outside etic."
 
-- question: "Why does soteriology — what humans need to be saved or liberated from, and how — vary so dramatically across religious traditions, and what does this variation reveal about the comparative study of religion?"
+- question: "Christians speak of sin and forgiveness, Buddhists of suffering and its end. Write one question that is fair to both, and say why it is fair."
   type: short-answer
-  answer: "Soteriological variation reflects fundamentally different diagnoses of what is wrong with the human condition: sin requiring redemption (Christianity), suffering caused by attachment requiring liberation (Buddhism), broken ancestral relationships requiring social repair (many African traditions). This variation shows that religions are not addressing an identical universal problem but are shaped by distinct cultural, social, and philosophical contexts — which means comparison cannot use one tradition's framework as the baseline."
-  explanation: "The variation in soteriology is not merely theological disagreement — it shapes practical institutions. Whether illness is caused by personal sin or broken social relationships with ancestors determines who treats it, how treatment works, and what counts as healing. Recognizing this depth of variation is what comparative religion means by expanding our 'sense of possible worldviews.'"
+  answer: "For example: “What do they see as the deepest trouble of human life, and what helps?” It is fair because it uses the main word of neither side."
+  explanation: "A question such as “How are sins forgiven in Buddhism?” would bring the answer of one side into the question."
 ```
 
 ## Explainer
 
-Religion is often treated as a universal human category — a distinct sphere of life dealing with the sacred, the supernatural, and ultimate meaning. But this categorization is itself historically specific, emerging from European Christian experience. In many cultures, what we translate as "religion" is not a separable domain at all; practices involving spirits, ancestors, cosmic forces, or divine beings are woven continuously into kinship obligations, political authority, agricultural cycles, and medicine. Approaching world religious traditions comparatively means first suspending the assumption that "religion" is a self-evident cross-cultural category.
+A worldview is a picture of what is, what matters and how to live. Everybody has one, with or without gods.
 
-What comparative analysis reveals is remarkable diversity in how humans have addressed fundamental questions. **Cosmological frameworks** — explanations of how the universe came to exist, why it is ordered as it is, and what humanity's place within it is — vary enormously. Abrahamic traditions (Judaism, Christianity, Islam) typically posit a personal creator God who stands outside and above creation. Hindu cosmology involves cyclical creation and dissolution across vast time scales, with divine reality expressed through multiple manifestations. Buddhist traditions in some schools are explicitly non-theistic, treating the question of a creator god as unanswerable and unhelpful. Many Indigenous cosmologies conceive of a world populated by persons who are not necessarily human — spirits, ancestors, animals, and places with whom humans must maintain reciprocal relationships.
+Many people share some large questions. How did the world begin? Why is there suffering? How should we live? What happens after death?
 
-The concept of **soteriology** — what humans are saved or liberated from, and how — also varies widely. Christian soteriology centers on sin and redemption through Christ's sacrifice. Buddhist soteriology centers on suffering caused by attachment, and liberation through the cessation of craving via the Eightfold Path. In many traditional African religions, misfortune is not a product of personal sin but of broken relationships with ancestors, and healing involves social rather than individual repair. These differences are not merely theological — they shape practical institutions. How a society understands the cause of illness determines who treats it, what treatment looks like, and what social restoration is required.
+The answers differ. Jews, Christians and Muslims speak of one God who made the world. In many Hindu traditions, worlds arise and pass away in great cycles. Buddhists put suffering and its end in the center, and most do not speak of a creator. For many Indigenous peoples, animals, places and ancestors are relatives to whom people owe care.
 
-A key methodological commitment of comparative religion is the distinction between **emic** and **etic** framing — understanding religious practice first from the insider's perspective (emic) before applying outsider analytical categories (etic). The scholar who asks "but do they really believe this?" is usually importing a Protestant framework that treats doctrinal belief as the core of religion. For many traditions, practice, participation, and community membership matter far more than propositional belief. Recognizing this prevents the ethnocentric error of ranking traditions by how well they approximate an implied standard, and opens the deeper question: what are the irreducible human needs and questions that religious life everywhere seems to address?
+The word “religion” can mislead. In many places there is no wall between it and family, healing, law and farming.
+
+Watch for three kinds of sentence:
+“God is one.” This is said from inside.
+“Muslims hold that God is one.” This is a report.
+“A faith with one god is higher.” This is a ranking.
+Comparing needs the second kind, and it listens to the first.
+
+Here is one example from start to end. You ask, “Which god do they pray to?”
+
+1. Try it on Buddhism. It does not fit well.
+2. The question brings one kind of religion along.
+3. Make it wider: “What do people honor, and how?”
+4. Now each can answer. A Muslim may say, “God alone, in prayer five times a day.” A Buddhist may say, “The Buddha, his teaching and the community, for example with flowers and a bow.”
+5. Say “many” and “in this tradition,” for members differ.
+
+Comparing cannot tell you which one is true. That is a question for each person. You can understand a view, disagree with it and still describe it fairly.

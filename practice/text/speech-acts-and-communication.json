@@ -1,0 +1,194 @@
+{
+ "title": "What we do with words",
+ "intro": "You are learning that people do things with words, such as promising, asking and warning. Each of these is called a speech act.",
+ "errors": {
+  "goes-by-the-form": {
+   "means": "A question can be a request, and a statement can be a promise. You may have gone by the form of the sentence.",
+   "next": "Ask what the speaker is after: that you know, do, count on or feel something, or that something is now so."
+  },
+  "mixes-the-kinds": {
+   "means": "Several kinds of act can sound alike.",
+   "next": "Ask who has to do something afterwards: the hearer, the speaker or nobody."
+  },
+  "takes-effect-for-act": {
+   "means": "What was done and what came of it both follow the words.",
+   "next": "Could it have been done although the hearer did not react? Then it is the act."
+  },
+  "takes-words-for-act": {
+   "means": "The words and what is done with them come together.",
+   "next": "Could one do the same thing with other words?"
+  }
+ },
+ "tasks": {
+  "what-is-being-done": {
+   "title": "What is being done?",
+   "about": "This checks that you can say what kind of speech act, something done with words, a sentence is."
+  },
+  "words-act-or-effect": {
+   "title": "Words, act or effect?",
+   "about": "This checks that you can keep the words, the act and the effect apart."
+  },
+  "one-sentence-five-scenes": {
+   "title": "One sentence, five scenes",
+   "materials": "paper and pencil, and a partner or a mirror",
+   "setup": "The sentence:\n“{s}”",
+   "say": "Think of five scenes in which this sentence does five different things.\nFor each, write who speaks to whom, where, and which speech act it is. A speech act is what is done with words.\nThree to compare:\n{a}\n{b}\n{c}\nSay the sentence for each scene. What do voice, face and pauses change?\nWrite for each scene the plain sentence that would do the same thing without a hint.\nIn which scene is the hint kinder, and in which is the plain sentence better?",
+   "watch": [
+    {
+     "see": "If all five are reports:",
+     "means": "The form of the sentence holds you fast.",
+     "next": "Ask who wants something from whom."
+    },
+    {
+     "see": "If your partner guesses another scene:",
+     "means": "A hint can be read in several ways.",
+     "next": "Ask what would have helped: more words, another tone or a question."
+    },
+    {
+     "see": "If you think that people should always speak plainly:",
+     "means": "Much speaks for it, and hints also leave the other a way out.",
+     "next": "Find a scene for each."
+    },
+    {
+     "see": "If hints are hard to read for you:",
+     "means": "They are hard for many people.",
+     "next": "Ask “Do you want me to do something?”"
+    }
+   ],
+   "values": {
+    "The door is open.": "The door is open.",
+    "a report: a guard writes it into the log": "A report: a guard writes it into the log.",
+    "an invitation: to somebody who has knocked": "An invitation to somebody who has knocked.",
+    "a warning: the cat could get out": "A warning: the cat could get out.",
+    "It is ten o'clock.": "It is ten o'clock.",
+    "an answer to “what time is it?”": "An answer to “What time is it?”",
+    "a request: the guests should go home": "A request: the guests should go home.",
+    "a complaint: you said nine": "A complaint: you said nine.",
+    "You are early.": "You are early.",
+    "praise: for somebody who is often late": "Praise for somebody who is often late.",
+    "a complaint: the table is not set yet": "A complaint: the table is not set yet.",
+    "a report in the list of arrivals": "A report in the list of arrivals.",
+    "I will be back.": "I will be back.",
+    "a promise to a small brother": "A promise to a small brother.",
+    "a threat in a play": "A threat in a play.",
+    "a plain piece of news at the counter": "A plain piece of news at the counter."
+   }
+  },
+  "why-did-it-not-work": {
+   "title": "Why did it not work?",
+   "materials": "paper and pencil",
+   "setup": "What happened:\n{f}",
+   "say": "Which words were said, and which speech act, something done with words, was meant?\nWas it done after all, or not at all?\nWhat was missing: the right person, the right place, a yes from the other, the honest will, or that the other understood?\nCompare:\n{w}\n{k}\nWhat could one say now?\n{h}\nInvent a case of your own in which a thank-you, an apology or an order fails.",
+   "watch": [
+    {
+     "see": "If you think that a promise not meant is no promise:",
+     "means": "Nobody could then rely on one.",
+     "next": "Ask who carries the harm if it does not count."
+    },
+    {
+     "see": "If you blame the hearer who missed the hint:",
+     "means": "The speaker chose the hint.",
+     "next": "Ask how it would go in plain words."
+    },
+    {
+     "see": "If you find a case that is partly done:",
+     "means": "There are such cases.",
+     "next": "Say what stands and what does not."
+    },
+    {
+     "see": "If you ask what counts online:",
+     "means": "Good question: a click on “I agree” can bind.",
+     "next": "Ask who says it there, and to whom."
+    }
+   ],
+   "values": {
+    "A visitor in the stands shouts “Out!” The player stays in.": "A visitor in the stands shouts “Out!” The player stays in.",
+    "only the umpire can call a player out": "Only the umpire can call a player out.",
+    "nothing was done: the setting was wrong": "Nothing was done, because the setting was wrong.",
+    "a visitor can still complain or hope": "A visitor can still complain or hope.",
+    "Ben says “I promise,” and he already knows that he will not do it.": "Ben says “I promise,” and he already knows that he will not do it.",
+    "he does not mean it": "He does not mean it.",
+    "the promise stands all the same; it was given in bad faith": "The promise stands all the same, though it was given in bad faith.",
+    "he owes it, or an honest word": "He owes what he promised, or an honest word.",
+    "Mia says “It is loud in here.” Jo answers “Yes, 70 decibels,” and lets the radio play.": "Mia says “It is loud in here.” Jo answers “Yes, 70 decibels,” and lets the radio play.",
+    "Jo took the request for a report": "Jo took the request for a report.",
+    "the request did not get across; nobody is to blame": "The request did not get across, and nobody is to blame.",
+    "Mia says “Please turn it down”": "Mia can say “Please turn it down.”",
+    "Two actors marry in a play. After the show nobody calls them a couple.": "Two actors marry in a play. After the show nobody calls them a couple.",
+    "on a stage the words do not count for life": "On a stage the words do not count for life.",
+    "nothing was done outside the play": "Nothing was done outside the play.",
+    "the play may go on": "The play may go on.",
+    "Omar says “I bet a dollar that it will rain.” Nobody answers.": "Omar says “I bet a dollar that it will rain.” Nobody answers.",
+    "a bet needs somebody who takes it": "A bet needs somebody who takes it.",
+    "no bet came about": "No bet came about.",
+    "he can offer it again and wait for a yes": "He can offer it again and wait for a yes."
+   }
+  }
+ },
+ "lines": {
+  "do": "Which speech act, something done with words, is this most of all? Tap one. Then tap the check mark.",
+  "do.tell": "It says how things are. So it is a statement.",
+  "do.get": "The hearer is to act. So it is a directive.",
+  "do.bind": "The speaker is bound. So it is a commitment.",
+  "do.feel": "It shows a feeling. So it is an expressive.",
+  "do.make": "Saying it makes it so. So it is a declaration.",
+  "do.r1": "The group is to know how old the tower is. So it is a statement.",
+  "do.r2": "The hearers are to know how the weather will be. So it is a statement.",
+  "do.r3": "The court is to know what the car looked like. So it is a statement.",
+  "do.r4": "The other is to know where she is. So it is a statement.",
+  "do.r5": "The friend is to know how long it is. So it is a statement.",
+  "do.r6": "The visitor is to know where the counter is. So it is a statement.",
+  "do.r7": "The hearer is to pass the salt, though it sounds like a question. So it is a directive.",
+  "do.r8": "The players are to run. So it is a directive.",
+  "do.r9": "The visitor is to knock. So it is a directive.",
+  "do.r10": "The other is to open the door. So it is a directive.",
+  "do.r11": "The stranger is to move a foot, though it sounds like a report. So it is a directive.",
+  "do.r12": "The hearer is to start with the edges, though it sounds like a report. So it is a directive.",
+  "do.r13": "The speaker now owes the book by tomorrow. So it is a commitment.",
+  "do.r14": "The speakers now owe a dime if they lose. So it is a commitment.",
+  "do.r15": "The speaker now owes the repair. So it is a commitment.",
+  "do.r16": "The speaker now owes the shift. So it is a commitment.",
+  "do.r17": "The speaker now owes the truth. So it is a commitment.",
+  "do.r18": "The speaker now owes the money by May. So it is a commitment.",
+  "do.r19": "The speaker shows thanks. So it is an expressive.",
+  "do.r20": "The speaker shows regret. So it is an expressive.",
+  "do.r21": "The speaker shows joy for the other. So it is an expressive.",
+  "do.r22": "The speaker shows pain. So it is an expressive.",
+  "do.r23": "The speaker shows delight. So it is an expressive.",
+  "do.r24": "The speaker shows annoyance, with a joke. So it is an expressive.",
+  "do.r25": "By these words the player is out. So it is a declaration.",
+  "do.r26": "By these words the meeting is over. So it is a declaration.",
+  "do.r27": "By these words the bridge is open. So it is a declaration.",
+  "do.r28": "By these words the fine is due. So it is a declaration.",
+  "do.r29": "By these words the ship has its name. So it is a declaration.",
+  "do.r30": "By these words the game is over. So it is a declaration.",
+  "three": "Which of the three does the last sentence tell? Tap one. Then tap the check mark.",
+  "three.words": "Only the words are told, and other words could have done the same. So these are the words.",
+  "three.act": "The act is told, and it is done even if the hearer does not react. So this is the act.",
+  "three.effect": "The result is told, and it could also have failed to come. So this is the effect.",
+  "three.r1": "Only the words are told, and other words could have done the same. So these are the words.",
+  "three.r2": "The act is told, and it is done even if the hearer does not react. So this is the act.",
+  "three.r3": "The result is told, and it could also have failed to come. So this is the effect.",
+  "three.r4": "Only the words are told, and other words could have done the same. So these are the words.",
+  "three.r5": "The act is told, and it is done even if the hearer does not react. So this is the act.",
+  "three.r6": "The result is told, and it could also have failed to come. So this is the effect.",
+  "three.r7": "Only the words are told, and other words could have done the same. So these are the words.",
+  "three.r8": "The act is told, and it is done even if the hearer does not react. So this is the act.",
+  "three.r9": "The result is told, and it could also have failed to come. So this is the effect.",
+  "three.r10": "Only the words are told, and other words could have done the same. So these are the words.",
+  "three.r11": "The act is told, and it is done even if the hearer does not react. So this is the act.",
+  "three.r12": "The result is told, and it could also have failed to come. So this is the effect.",
+  "three.r13": "Only the words are told, and other words could have done the same. So these are the words.",
+  "three.r14": "The act is told, and it is done even if the hearer does not react. So this is the act.",
+  "three.r15": "The result is told, and it could also have failed to come. So this is the effect.",
+  "three.r16": "Only the words are told, and other words could have done the same. So these are the words.",
+  "three.r17": "The act is told, and it is done even if the hearer does not react. So this is the act.",
+  "three.r18": "The result is told, and it could also have failed to come. So this is the effect.",
+  "three.r19": "Only the words are told, and other words could have done the same. So these are the words.",
+  "three.r20": "The act is told, and it is done even if the hearer does not react. So this is the act.",
+  "three.r21": "The result is told, and it could also have failed to come. So this is the effect.",
+  "three.r22": "Only the words are told, and other words could have done the same. So these are the words.",
+  "three.r23": "The act is told, and it is done even if the hearer does not react. So this is the act.",
+  "three.r24": "The result is told, and it could also have failed to come. So this is the effect."
+ }
+}

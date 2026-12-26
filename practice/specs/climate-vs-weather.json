@@ -1,0 +1,815 @@
+{
+ "topic": "climate-vs-weather",
+ "learner": "self",
+ "understand": {
+  "weather": "weather is the state of the air at one place at one time, up to days",
+  "climate": "climate is the pattern of the weather over many years, mostly 30: the average, but also how far it swings and how often extremes come",
+  "one-day": "one day fits many climates; it neither proves nor disproves a change",
+  "change": "a climate change is a shift of the whole pattern, seen by comparing long spans",
+  "now": "the Earth has warmed by about 1 degree Celsius or a little more since the late 1800s, mainly through human activity; in the past natural causes changed the climate too, mostly much more slowly",
+  "forecast": "a forecast says which day, and gets unsure after a week or so; a climate statement says how often"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells weather, climate and a change of climate apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reads numbers, and says what one day, one year and thirty years can show"
+  },
+  "die": {
+   "claim": "explain",
+   "does": "shows with dice how a pattern shifts while single cases stay open"
+  },
+  "talk": {
+   "claim": "transfer",
+   "does": "answers a claim about climate with what the data show and no more"
+  }
+ },
+ "errors": {
+  "takes-a-day-for-the-pattern": {
+   "looks": "takes one day or one storm for the climate",
+   "suggests": "one strong day is easy to remember",
+   "next": "ask: how many years does it cover?"
+  },
+  "takes-the-pattern-for-a-day": {
+   "looks": "takes a climate statement for a promise about one day",
+   "suggests": "usual sounds like always",
+   "next": "ask: which day does it name?"
+  },
+  "takes-the-usual-for-a-change": {
+   "looks": "sees a change where only the usual pattern is told",
+   "suggests": "the word climate is mostly heard with change",
+   "next": "ask: are two long spans compared?"
+  },
+  "overlooks-the-change": {
+   "looks": "overlooks that two long spans are compared",
+   "suggests": "may read only the first number",
+   "next": "look for a then and a now"
+  },
+  "says-more-than-the-data": {
+   "looks": "says more than the numbers show",
+   "suggests": "wants a clear answer",
+   "next": "ask: what exactly was measured, and for how long?"
+  },
+  "slips-in-the-numbers": {
+   "looks": "gets the average or the share wrong",
+   "suggests": "may have added without dividing",
+   "next": "write the sum, then divide by how many"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "weather-climate-or-change",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "clim",
+    "groups": {
+     "w": "weather",
+     "c": "climate",
+     "x": "a change of climate"
+    },
+    "items": [
+     {
+      "t": "It is pouring in Lima right now.",
+      "g": "w",
+      "e": {
+       "c": "takes-a-day-for-the-pattern",
+       "x": "takes-a-day-for-the-pattern"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Last Tuesday hail broke two windows.",
+      "g": "w",
+      "e": {
+       "c": "takes-a-day-for-the-pattern",
+       "x": "takes-a-day-for-the-pattern"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A thunderstorm will reach the city by six.",
+      "g": "w",
+      "e": {
+       "c": "takes-a-day-for-the-pattern",
+       "x": "takes-a-day-for-the-pattern"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "One day in May it was 84 degrees Fahrenheit in Oslo.",
+      "g": "w",
+      "e": {
+       "c": "takes-a-day-for-the-pattern",
+       "x": "takes-a-day-for-the-pattern"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The fog lifted at ten this morning.",
+      "g": "w",
+      "e": {
+       "c": "takes-a-day-for-the-pattern",
+       "x": "takes-a-day-for-the-pattern"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A heat wave has lasted nine days so far.",
+      "g": "w",
+      "e": {
+       "c": "takes-a-day-for-the-pattern",
+       "x": "takes-a-day-for-the-pattern"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Snow fell in the desert last night.",
+      "g": "w",
+      "e": {
+       "c": "takes-a-day-for-the-pattern",
+       "x": "takes-a-day-for-the-pattern"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The storm of October 1987 tore up millions of trees in England.",
+      "g": "w",
+      "e": {
+       "c": "takes-a-day-for-the-pattern",
+       "x": "takes-a-day-for-the-pattern"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The pressure is falling, so rain is likely tonight.",
+      "g": "w",
+      "e": {
+       "c": "takes-a-day-for-the-pattern",
+       "x": "takes-a-day-for-the-pattern"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "It was the coldest Christmas Day in memory.",
+      "g": "w",
+      "e": {
+       "c": "takes-a-day-for-the-pattern",
+       "x": "takes-a-day-for-the-pattern"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Phoenix is hot and dry.",
+      "g": "c",
+      "e": {
+       "w": "takes-the-pattern-for-a-day",
+       "x": "takes-the-usual-for-a-change"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "In Singapore it rains on about half of all days.",
+      "g": "c",
+      "e": {
+       "w": "takes-the-pattern-for-a-day",
+       "x": "takes-the-usual-for-a-change"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Parts of the Sahara get less than an inch of rain in most years.",
+      "g": "c",
+      "e": {
+       "w": "takes-the-pattern-for-a-day",
+       "x": "takes-the-usual-for-a-change"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Winters in central Canada are long and cold.",
+      "g": "c",
+      "e": {
+       "w": "takes-the-pattern-for-a-day",
+       "x": "takes-the-usual-for-a-change"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Most of the rain in Mumbai falls from June to September.",
+      "g": "c",
+      "e": {
+       "w": "takes-the-pattern-for-a-day",
+       "x": "takes-the-usual-for-a-change"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The average for March, taken over 30 years, is 9 degrees Celsius.",
+      "g": "c",
+      "e": {
+       "w": "takes-the-pattern-for-a-day",
+       "x": "takes-the-usual-for-a-change"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "On this coast frost comes about once in ten winters.",
+      "g": "c",
+      "e": {
+       "w": "takes-the-pattern-for-a-day",
+       "x": "takes-the-usual-for-a-change"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The hottest day of a year here is mostly near 100 degrees Fahrenheit.",
+      "g": "c",
+      "e": {
+       "w": "takes-the-pattern-for-a-day",
+       "x": "takes-the-usual-for-a-change"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Storms hit this island most often in September.",
+      "g": "c",
+      "e": {
+       "w": "takes-the-pattern-for-a-day",
+       "x": "takes-the-usual-for-a-change"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "One can expect cold nights up here in every month.",
+      "g": "c",
+      "e": {
+       "w": "takes-the-pattern-for-a-day",
+       "x": "takes-the-usual-for-a-change"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "From 1991 to 2020 the town was 1 degree warmer than from 1901 to 1930.",
+      "g": "x",
+      "e": {
+       "w": "overlooks-the-change",
+       "c": "overlooks-the-change"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Twenty thousand years ago ice lay over Chicago; today it does not.",
+      "g": "x",
+      "e": {
+       "w": "overlooks-the-change",
+       "c": "overlooks-the-change"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The lake used to freeze in 9 winters out of 10, now in 4.",
+      "g": "x",
+      "e": {
+       "w": "overlooks-the-change",
+       "c": "overlooks-the-change"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The Sahara was green 8,000 years ago.",
+      "g": "x",
+      "e": {
+       "w": "overlooks-the-change",
+       "c": "overlooks-the-change"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Over 100 years the snow season here has become two weeks shorter.",
+      "g": "x",
+      "e": {
+       "w": "overlooks-the-change",
+       "c": "overlooks-the-change"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "All of the ten warmest years from 1880 to 2025 came after 2014.",
+      "g": "x",
+      "e": {
+       "w": "overlooks-the-change",
+       "c": "overlooks-the-change"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Cherry trees in Kyoto now bloom days earlier than in past centuries.",
+      "g": "x",
+      "e": {
+       "w": "overlooks-the-change",
+       "c": "overlooks-the-change"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Most glaciers are shorter than they were 100 years ago.",
+      "g": "x",
+      "e": {
+       "w": "overlooks-the-change",
+       "c": "overlooks-the-change"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Decade by decade, heat waves have become more frequent since the 1960s.",
+      "g": "x",
+      "e": {
+       "w": "overlooks-the-change",
+       "c": "overlooks-the-change"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "For 800,000 years ice ages and warmer times took turns.",
+      "g": "x",
+      "e": {
+       "w": "overlooks-the-change",
+       "c": "overlooks-the-change"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-you-conclude",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "concl",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“It snowed in April, so the Earth is not warming.”",
+      "a": "One snowy day does not make a pattern.",
+      "no": {
+       "It never snows in April.": "says-more-than-the-data",
+       "Snow has nothing to do with it.": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Today is the hottest day ever here. That proves climate change.”",
+      "a": "One day proves neither.",
+      "no": {
+       "One day is enough only in summer.": "takes-a-day-for-the-pattern",
+       "One town is enough only by the sea.": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You pack a suitcase for Cairo in July, three months ahead.",
+      "a": "the climate there",
+      "no": {
+       "a forecast for each day": "takes-the-pattern-for-a-day",
+       "today's weather": "takes-a-day-for-the-pattern"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Five Januaries: 2, 4, -1, 3, 2 degrees Celsius.",
+      "a": "2",
+      "no": {
+       "10": "slips-in-the-numbers",
+       "4": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Town A has about 15 degrees Celsius all year. Town B has -5 in winter and 35 in summer. Both average 15.",
+      "a": "how far the temperature swings",
+      "no": {
+       "which town is larger": "picks-an-odd-reason",
+       "that B is hot all year": "takes-the-pattern-for-a-day"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Rain in ten years, in centimeters: nine years with 1, one year with 91.",
+      "a": "Nearly all years are very dry.",
+      "no": {
+       "Each year brings 10.": "takes-the-pattern-for-a-day",
+       "It is a wet place.": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Forecasts for 5 days ahead are right about 90 times in 100, for 10 days about 50.",
+      "a": "about as good as a coin",
+      "no": {
+       "right on every second hour": "slips-in-the-numbers",
+       "wrong by half each time": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“They cannot forecast two weeks, so they cannot say anything about 50 years.”",
+      "a": "Those are two different questions.",
+      "no": {
+       "They can forecast each day.": "takes-the-pattern-for-a-day",
+       "They guess in both cases.": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You cannot say what the next roll of a die will be.",
+      "a": "about 1,000 sixes",
+      "no": {
+       "exactly 1,000 sixes": "slips-in-the-numbers",
+       "nothing at all, as with one": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Lena: 1 Summer is warmer than winter. 2 That is a change of temperature. 3 So the climate changes every year.",
+      "a": "step 3",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 2": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“The climate has always changed, so people cannot be the cause today.”",
+      "a": "Today's cause can be a new one.",
+      "no": {
+       "It has never changed before.": "says-more-than-the-data",
+       "Old changes had no cause.": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Scientists look for the cause of the warming since the 1800s.",
+      "a": "test each known cause against the data",
+      "no": {
+       "ask those who have studied longest": "picks-an-odd-reason",
+       "study last week's weather": "takes-a-day-for-the-pattern"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "If a stronger Sun were the cause, the air high up would warm too. It has cooled.",
+      "a": "the Sun as the main cause today",
+      "no": {
+       "greenhouse gases as a cause": "says-more-than-the-data",
+       "any warming of the ground": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "2025 was 1.19 degrees Celsius warmer than the average of 1951 to 1980.",
+      "a": "the whole Earth in one year",
+      "no": {
+       "each town on each of its days": "takes-the-pattern-for-a-day",
+       "every country by the same amount": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In a row that has risen for 50 years, one year is a little cooler than the year before.",
+      "a": "little; look at the row",
+      "no": {
+       "the rise has ended for good": "takes-a-day-for-the-pattern",
+       "the row was measured badly": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A town averaged 8.0 degrees Celsius from 1901 to 1930, and 9.2 from 1991 to 2020.",
+      "a": "1.2 degrees",
+      "no": {
+       "17.2 degrees": "slips-in-the-numbers",
+       "0.12 degrees": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A town grew into a city, and cities are warmer than fields. Its thermometer shows a rise.",
+      "a": "with stations far from cities",
+      "no": {
+       "with one hot day in the city": "takes-a-day-for-the-pattern",
+       "with a second one next to it": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Climate averages are mostly taken over 30 years.",
+      "a": "Odd years even out.",
+      "no": {
+       "Weather lasts 30 years.": "takes-a-day-for-the-pattern",
+       "The seasons need that long.": "takes-the-usual-for-a-change"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Three cold winters come in a row.",
+      "a": "Three winters were cold.",
+      "no": {
+       "The climate is now colder.": "takes-a-day-for-the-pattern",
+       "A fourth one will follow.": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A flood that is expected once in 100 years came twice in ten years.",
+      "a": "It is a hint, not a proof.",
+      "no": {
+       "The old number was false.": "says-more-than-the-data",
+       "A third one is now impossible.": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The average of all summer days moves up by 1 degree.",
+      "a": "They get more common than before.",
+      "no": {
+       "They stay just as rare.": "overlooks-the-change",
+       "They get one degree cooler.": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In the 1950s the US had about as many record highs as record lows. From 2000 to 2009 there were about twice as many highs.",
+      "a": "The pattern has shifted to warm.",
+      "no": {
+       "Cold days have ended.": "says-more-than-the-data",
+       "Nothing: records are weather.": "overlooks-the-change"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Tree rings and ice cores are studied in laboratories.",
+      "a": "climate before thermometers",
+      "no": {
+       "next week's weather": "takes-the-pattern-for-a-day",
+       "today's wind": "takes-a-day-for-the-pattern"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "After the last ice age it took on average more than 1,000 years for one degree. Lately about 100 years were enough.",
+      "a": "how fast the change goes, not that it happens",
+      "no": {
+       "that it changes at all": "overlooks-the-change",
+       "that it is getting colder": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two scientists disagree about how much wetter one region will get. Both say that the Earth is warming.",
+      "a": "how much more rain one region will get",
+      "no": {
+       "whether the Earth warms": "says-more-than-the-data",
+       "whether rain can be measured": "picks-an-odd-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-shifted-die",
+   "can": "die",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a 1 counts as a 6",
+      "m": "4.3",
+      "s": "sixes come twice as often as before"
+     },
+     {
+      "r": "a 1 counts as a 3 and a 2 counts as a 6",
+      "m": "4.5",
+      "s": "ones and twos never come; threes and sixes come twice as often"
+     },
+     {
+      "r": "a 6 counts as a 1",
+      "m": "2.7",
+      "s": "ones come twice as often, sixes never: a shift to the cold side"
+     }
+    ]
+   },
+   "materials": "one die, paper and pencil",
+   "setup": "each roll is one summer: 1 very cool, 6 very hot",
+   "ask": "roll 30 times and note each number; that is the old climate | work out the average; a fair die gives about 3.5 in the long run | now the rule changes: {r} | roll 30 more and work out the average again; expected in the long run: {m} | draw both rows of 30 as dots, one above the other | could you have told from one roll which rule was at work? after how many did you see it? | say what the model shows, {s}, and what it does not: real climates shift slowly",
+   "watch": [
+    {
+     "see": "your averages are not 3.5 and {m}",
+     "means": "that means chance: 30 rolls are few",
+     "next": "next, put your numbers and those of somebody else together"
+    },
+    {
+     "see": "you say: a 2 came, so nothing has changed",
+     "means": "that means one roll has taken over",
+     "next": "next, count how often instead"
+    },
+    {
+     "see": "the two rows look alike",
+     "means": "that means it takes more rolls",
+     "next": "next, add 30 to each and look again"
+    },
+    {
+     "see": "you say why 30 years and not 3",
+     "means": "that means you have carried it over from dice to climate",
+     "next": "next, explain it in two sentences to somebody"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "answer-fairly",
+   "can": "talk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "It was freezing in Texas in February. So much for warming.",
+      "t": "cold spells are real and can be dangerous",
+      "f": "one spell is weather; over the whole Earth all of the ten warmest years from 1880 to 2025 came after 2014"
+     },
+     {
+      "c": "This storm was caused by climate change, full stop.",
+      "t": "warmer air can hold more water, so heavy rain can get heavier",
+      "f": "storms came before too; for one storm scientists work out how much likelier or stronger it has become"
+     },
+     {
+      "c": "The climate has always changed.",
+      "t": "right: ice ages came and went",
+      "f": "those changes had causes too, and mostly took thousands of years; today the main cause is the gases people add, and it goes much faster"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{c}”",
+   "ask": "write what is true in it; a start: {t} | write which question the sentence mixes up: one day or many years? one place or the Earth? | use the facts: {f} | write an answer of three or four sentences: first what is true, then what is missing | underline each word that claims more than you know, such as “always”, “proves”, “never” | read it to somebody, or aloud to yourself: would you go on listening?",
+   "watch": [
+    {
+     "see": "you begin with: wrong!",
+     "means": "that means the other one stops listening",
+     "next": "next, begin with the true part"
+    },
+    {
+     "see": "you prove warming with one hot day",
+     "means": "that means the same slip in the other direction",
+     "next": "next, take a long row of years"
+    },
+    {
+     "see": "you say what people should do about it",
+     "means": "that means you have left the question of facts",
+     "next": "next, mark that sentence: this is what I value"
+    },
+    {
+     "see": "the topic makes you sad or afraid",
+     "means": "that means you are not alone with it",
+     "next": "next, talk about it with someone you trust"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what weather is made of": "what-is-weather",
+  "why there are seasons": "what-causes-seasons",
+  "what should be done about it": "values and politics: not scored and not told",
+  "climate zones": "climate-zones-and-biomes"
+ },
+ "jobs": {
+  "where does it fail": "ask game: what one cold day can and cannot show",
+  "find the error": "ask game: worked arguments",
+  "new use": "card the-shifted-die"
+ },
+ "sources": [
+  "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals (opened: 30-year normals, now 1991 to 2020, renewed every ten years)",
+  "https://www.nesdis.noaa.gov/about/k-12-education/weather-forecasting/how-reliable-are-weather-forecasts (opened: right about 90 percent of the time at 5 days, 80 at 7 days, half at 10 days or more)",
+  "https://science.nasa.gov/earth/explore/earth-indicators/global-temperature/ (opened: 2025 1.19 degrees Celsius above 1951 to 1980; 2024 the warmest year since 1880; the ten most recent years are the warmest)",
+  "https://science.nasa.gov/climate-change/evidence/ (opened: human activity is the main cause; rate not seen in 10,000 years; eight ice-age cycles in 800,000 years)",
+  "from memory: rainfall and temperatures of places; much of the Sahara gets under 10 centimeters a year, the dry center under 2.5; tree rings and ice cores; US record highs now about twice as many as record lows; cooling of the upper air"
+ ],
+ "lines": {
+  "clim": "what does this sentence speak about?",
+  "clim.w": "one time, one place, hours to days",
+  "clim.c": "what is usual over many years",
+  "clim.x": "the pattern of one long span is compared with another",
+  "clim.w1": "now and here",
+  "clim.w2": "one day in the past is weather too",
+  "clim.w3": "the next few hours",
+  "clim.w4": "one odd day",
+  "clim.w5": "one morning",
+  "clim.w6": "long for weather, but still days",
+  "clim.w7": "one night does not make a climate",
+  "clim.w8": "famous, and still one storm",
+  "clim.w9": "a forecast for one night",
+  "clim.w10": "a record, and still one day",
+  "clim.w11": "what is usual there",
+  "clim.w12": "counted over many years",
+  "clim.w13": "most years: a pattern",
+  "clim.w14": "a pattern that comes back each year",
+  "clim.w15": "the same months again and again",
+  "clim.w16": "30 years is the usual span",
+  "clim.w17": "how often: that belongs to climate",
+  "clim.w18": "even extremes have a pattern",
+  "clim.w19": "how often, over many years",
+  "clim.w20": "what is usual, not what is certain",
+  "clim.w21": "two spans of 30 years",
+  "clim.w22": "a very long comparison",
+  "clim.w23": "how often has changed",
+  "clim.w24": "the pattern was another one",
+  "clim.w25": "a shift over a long time",
+  "clim.w26": "then and now, all over the Earth",
+  "clim.w27": "records over many hundred years",
+  "clim.w28": "ice sums up many years",
+  "clim.w29": "how often, then and now",
+  "clim.w30": "natural changes, many times over",
+  "concl.i1": "What is wrong with that?",
+  "concl.i1.why": "cold days still come in a warmer climate, only less often",
+  "concl.i2": "What is wrong with that?",
+  "concl.i2.why": "the same rule holds for both sides; many such days over many years are another matter",
+  "concl.i3": "What helps you most?",
+  "concl.i3.why": "nobody can forecast a day three months ahead, but July is hot there",
+  "concl.i4": "What is the average?",
+  "concl.i4.why": "the sum is 10, divided by 5",
+  "concl.i5": "What does the average hide?",
+  "concl.i5.why": "climate is more than an average",
+  "concl.i6": "What would you tell a farmer?",
+  "concl.i6.why": "the average is 10 and still misleads; say how often",
+  "concl.i7": "How good is a forecast for 10 days?",
+  "concl.i7.why": "beyond that, the usual climate is the better guide",
+  "concl.i8": "What is the best reply?",
+  "concl.i8.why": "on which day it rains is one question, how often it rains is another",
+  "concl.i9": "What can you say about 6,000 rolls?",
+  "concl.i9.why": "single cases are open, large numbers have a pattern",
+  "concl.i10": "Which step is wrong?",
+  "concl.i10.why": "the seasons are part of the climate; they come back",
+  "concl.i11": "Where is the gap?",
+  "concl.i11.why": "forests burned before there were matches; that does not clear a person with a match",
+  "concl.i12": "What is the best way?",
+  "concl.i12.why": "sun, volcanoes and natural swings do not explain it; the added greenhouse gases do",
+  "concl.i13": "What does that speak against?",
+  "concl.i13.why": "different causes leave different traces",
+  "concl.i14": "What does the number describe?",
+  "concl.i14.why": "some places warmed more, some less",
+  "concl.i15": "What does that tell you?",
+  "concl.i15.why": "years jump up and down around the trend",
+  "concl.i16": "By how much did it change?",
+  "concl.i16.why": "9.2 minus 8.0",
+  "concl.i17": "How can you check whether the region warmed too?",
+  "concl.i17.why": "such checks were made; land far from cities and the sea have warmed as well",
+  "concl.i18": "Why so long?",
+  "concl.i18.why": "the number is an agreement, long enough for a steady picture",
+  "concl.i19": "What may you say for sure?",
+  "concl.i19.why": "three are few; wait, or look at more places",
+  "concl.i20": "What does this show by itself?",
+  "concl.i20.why": "chance can do that; many rivers over many years would tell more",
+  "concl.i21": "What happens to very hot days?",
+  "concl.i21.why": "a small shift of the middle changes the edges a lot",
+  "concl.i22": "What does this show?",
+  "concl.i22.why": "counted over many stations and years, single days do make a pattern",
+  "concl.i23": "What can they tell us?",
+  "concl.i23.why": "each layer keeps a trace of a warm or cold, wet or dry year",
+  "concl.i24": "What stands out today?",
+  "concl.i24.why": "the climate changed before, but mostly much more slowly",
+  "concl.i25": "What are they unsure about?",
+  "concl.i25.why": "a doubt about one part is not a doubt about all"
+ }
+}

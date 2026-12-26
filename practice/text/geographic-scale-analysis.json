@@ -1,0 +1,198 @@
+{
+ "title": "How levels act on each other",
+ "intro": "You are learning to follow causes across levels, from a household to the world. At each step you look for a reason.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing the direction.",
+   "next": "Ask where it starts and where it arrives."
+  },
+  "turns-the-arrow-around": {
+   "means": "You took the start for the end. Both levels are in the sentence.",
+   "next": "Ask which came first."
+  },
+  "sees-a-link-where-none-is-shown": {
+   "means": "You joined two things that stand side by side. The mind likes links.",
+   "next": "Find a word that tells that one caused the other."
+  },
+  "link-overlooked": {
+   "means": "You may have missed a link that is told. The two places are far apart.",
+   "next": "Look for “because,” “so” and “after that.”"
+  },
+  "one-level-explains-all": {
+   "means": "You explained everything from one level. The nearest or largest cause is easy to see.",
+   "next": "Ask what happened one level up and one level down."
+  },
+  "same-cause-same-result": {
+   "means": "You may think a wide change does the same everywhere. The cause is the same.",
+   "next": "Ask what was different in the two places before."
+  },
+  "local-means-cut-off": {
+   "means": "You may think a local place is cut off. Small can sound closed.",
+   "next": "Ask what comes in and what goes out."
+  },
+  "levels-are-nature": {
+   "means": "You took levels for given by nature. Borders can be old and drawn on maps.",
+   "next": "Ask when it was set up, and by whom."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "which-way-does-it-run": {
+   "title": "Which way does it run?",
+   "about": "This checks that you can tell which direction an effect runs, or that no link is told."
+  },
+  "follow-the-chain": {
+   "title": "Follow the chain",
+   "about": "This checks that you can follow causes from level to level."
+  },
+  "a-thing-through-the-levels": {
+   "title": "Follow one thing",
+   "materials": "a large sheet of paper with four rings, and a pencil",
+   "setup": "Follow {thing} through the levels: household, town, country, world.",
+   "say": "In each ring, write who has to do with it: who makes, moves, sells, uses or throws it away.\nDraw arrows between the rings. Write “because” and a reason on each.\nWhich arrow would hurt most if it broke? For example, {what}.\nWho earns at which ring? Mark your answer as a guess.\nWrite one question for somebody in the outer ring. You need not send it.",
+   "safety": "Look at labels only. Open no device and no battery, and do not write to strangers.",
+   "watch": [
+    {
+     "see": "If the outer ring is empty:",
+     "means": "Things hide where they come from.",
+     "next": "Look for the words “made in,” or for one raw material."
+    },
+    {
+     "see": "If all arrows run inward:",
+     "means": "You use the thing, so it seems to come to you.",
+     "next": "Ask what goes back out: money, waste or wishes."
+    },
+    {
+     "see": "If you write that the country does something:",
+     "means": "A country is not a person.",
+     "next": "Name an office, a firm or a group."
+    }
+   ]
+  },
+  "who-should-decide": {
+   "title": "Who should decide?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "People decide this question at different levels: {q}.",
+   "say": "Write the best reason for deciding it in the town.\nWrite the best reason for deciding it for the whole country, or for several countries.\nWho gains by each level? One hint: {hint}.\nPropose a split: which part here, which part there?\nGive the other side one sentence that it would sign.\nYour own view may stand at the end.",
+   "watch": [
+    {
+     "see": "If one side gets only silly reasons:",
+     "means": "You may have made up your mind early.",
+     "next": "Ask what somebody clever on that side is afraid of."
+    },
+    {
+     "see": "If you say the higher level is stronger, so it should decide:",
+     "means": "Strong is not the same as right.",
+     "next": "Ask who knows most, who pays and who has to live with it."
+    },
+    {
+     "see": "If your split gives one side all:",
+     "means": "It may be a trick.",
+     "next": "Let each level get something that matters."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "way": "In which direction does the effect run? Tap one. Then tap the check mark.",
+  "way.in": "From far or wide to one place.",
+  "way.out": "From one place to far or wide.",
+  "way.no": "Two things side by side, no link is told.",
+  "way.in1": "A world price arrives at one house.",
+  "way.in2": "The law is made for all, and the mill feels it.",
+  "way.in3": "Harvests far away reach one shelf.",
+  "way.in4": "A plan for the whole world hits one town.",
+  "way.in5": "An agreement of states changes one port.",
+  "way.in6": "The wide world comes to one floor.",
+  "way.in7": "Set for the region, felt in one bay.",
+  "way.in8": "News spread wide, and the crowd came to one street.",
+  "way.in9": "Events abroad reach one building.",
+  "way.in10": "One decision for all, felt at one table.",
+  "way.in11": "From many lands to one farm.",
+  "way.out1": "It began in one yard.",
+  "way.out2": "One town made a part that all needed.",
+  "way.out3": "From a block to the world.",
+  "way.out4": "The town went first.",
+  "way.out5": "From one kitchen outward.",
+  "way.out6": "A narrow place, wide effects.",
+  "way.out7": "The mine set it off.",
+  "way.out8": "The village sends, and the world listens.",
+  "way.out9": "From one room to all.",
+  "way.out10": "The street taught the country.",
+  "way.out11": "One case, a rule for all.",
+  "way.no1": "Nothing says that the one led to the other.",
+  "way.no2": "“At the same time” is not “because.”",
+  "way.no3": "Two numbers, no effect.",
+  "way.no4": "Both may be true without a link being told.",
+  "way.no5": "The same day proves nothing.",
+  "way.no6": "The gate may come from anywhere.",
+  "way.no7": "Two places are described.",
+  "way.no8": "The date is only a way to remember.",
+  "way.no9": "Two facts of different kinds.",
+  "way.no10": "A contrast, not an effect.",
+  "way.no11": "A comparison between places.",
+  "chain.i1": "Which step joins the plant and Mr. Bell? Tap one. Then tap the check mark.",
+  "chain.i1.why": "Each link has to be named, or the story sounds like magic.",
+  "chain.i2": "Which question looks one level up? Tap one. Then tap the check mark.",
+  "chain.i2.why": "If forty closed in one year, look beyond the town.",
+  "chain.i3": "Which question looks one level down? Tap one. Then tap the check mark.",
+  "chain.i3.why": "Local skills, owners and choices matter as well.",
+  "chain.i4": "What does this show? Tap one. Then tap the check mark.",
+  "chain.i4.why": "Wages, ports, rules and history differed.",
+  "chain.i5": "What is a fair sentence? Tap one. Then tap the check mark.",
+  "chain.i5.why": "At the level of the country and at the level of a worker's life the picture differs.",
+  "chain.i6": "What follows? Tap one. Then tap the check mark.",
+  "chain.i6.why": "What moves at different speeds is a source of tension.",
+  "chain.i7": "Which fact breaks this? Tap one. Then tap the check mark.",
+  "chain.i7.why": "Look for what comes in and what goes out.",
+  "chain.i8": "Which fact breaks this? Tap one. Then tap the check mark.",
+  "chain.i8.why": "Borders were drawn by wars, treaties and votes.",
+  "chain.i9": "Which case does not fit? Tap one. Then tap the check mark.",
+  "chain.i9.why": "Some things cut across the boxes. The basin has its own needs.",
+  "chain.i10": "What may speakers of the people object to? Tap one. Then tap the check mark.",
+  "chain.i10.why": "The level at which one must ask can shape the answer.",
+  "chain.i11": "Which reason might the state give? Tap one. Then tap the check mark.",
+  "chain.i11.why": "Both sides have reasons. Which should win is a political question.",
+  "chain.i12": "Why might the group want this? Tap one. Then tap the check mark.",
+  "chain.i12.why": "Who should decide is partly a question of who gains by which level.",
+  "chain.i13": "Which reason might the town give? Tap one. Then tap the check mark.",
+  "chain.i13.why": "Nearness is a reason for the town, equal rules are a reason for the country.",
+  "chain.i14": "What is it doing? Tap one. Then tap the check mark.",
+  "chain.i14.why": "People build a new level of action by joining up.",
+  "chain.i15": "Where does the chain break? Tap one. Then tap the check mark.",
+  "chain.i15.why": "Nothing joins guests in a cafe and the turning of the earth.",
+  "chain.i16": "Which is the most local step? Tap one. Then tap the check mark.",
+  "chain.i16.why": "From world trade down to one kitchen.",
+  "chain.i17": "What does the case show? Tap one. Then tap the check mark.",
+  "chain.i17.why": "What a wide change does depends on what it meets.",
+  "chain.i18": "What would you compare? Tap one. Then tap the check mark.",
+  "chain.i18.why": "Same loss, other answers.",
+  "chain.i19": "What did the headline leave out? Tap one. Then tap the check mark.",
+  "chain.i19.why": "Check for causes on every level.",
+  "chain.i20": "What did the headline leave out? Tap one. Then tap the check mark.",
+  "chain.i20.why": "Local action often wins when it joins with others.",
+  "chain.i21": "What does this show? Tap one. Then tap the check mark.",
+  "chain.i21.why": "Local to local across borders: the national level is left out.",
+  "chain.i22": "What is wrong? Tap one. Then tap the check mark.",
+  "chain.i22.why": "For the question where children can play, the street matters most.",
+  "chain.i23": "Who should be asked what went wrong? Tap one. Then tap the check mark.",
+  "chain.i23.why": "Each level made a part of the decision.",
+  "chain.i24": "Who is hidden in “the country”? Tap one. Then tap the check mark.",
+  "chain.i24.why": "A level does not act. People do, in its name.",
+  "chain.i25": "What does it show? Tap one. Then tap the check mark.",
+  "chain.i25.why": "Wide and local shape each other.",
+  "chain.i26": "What is the next question? Tap one. Then tap the check mark.",
+  "chain.i26.why": "Following a thing often shows links that nobody mentions.",
+  "chain.i27": "What follows? Tap one. Then tap the check mark.",
+  "chain.i27.why": "Small acts count, and they do not replace a rule for the large users.",
+  "chain.i28": "What changed? Tap one. Then tap the check mark.",
+  "chain.i28.why": "Borders are made by people and can be made otherwise.",
+  "chain.i29": "Which voices from other levels are missing? Tap one. Then tap the check mark.",
+  "chain.i29.why": "Each level knows a part of the story.",
+  "chain.i30": "What does the farm suggest? Tap one. Then tap the check mark.",
+  "chain.i30.why": "A local problem may have a cause far away."
+ }
+}

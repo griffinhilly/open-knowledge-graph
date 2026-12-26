@@ -1,0 +1,866 @@
+{
+ "topic": "medieval-world-definition-periodization",
+ "learner": "self",
+ "understand": {
+  "span": "medieval stands for about 500 to 1500, and it was cut to fit Western Europe",
+  "name": "the name says: in the middle, between old Rome and us; it grew from 1469 on, among scholars who loved old Rome; it became the usual school division in the 17th century",
+  "inside": "nobody then thought of living in a middle; many Christian writers thought they lived in the last age of the world",
+  "edges": "for the beginning people name 476, for the end 1453, 1492 or 1517; each fits another question",
+  "others": "the lines at 500 and 1500 cut right through other histories: Song China, Mali, the Ottoman Empire; for these there are better lines",
+  "dark": "Dark Ages is a scolding that most historians now avoid"
+ },
+ "can": {
+  "cut": {
+   "claim": "recognize",
+   "does": "sees through which histories a dividing line cuts"
+  },
+  "wide": {
+   "claim": "explain",
+   "does": "tells a fair sentence about the period from one that is too wide or wrong"
+  },
+  "strips": {
+   "claim": "produce",
+   "does": "lays the histories of four regions side by side"
+  },
+  "whose": {
+   "claim": "transfer",
+   "does": "asks of a sentence: where, and for whom?"
+  }
+ },
+ "errors": {
+  "before-or-after": {
+   "looks": "chooses a strip that ends before the year or begins after it",
+   "suggests": "may have read only one of the two dates",
+   "next": "is the year larger than the first number and smaller than the second?"
+  },
+  "europe-as-the-measure": {
+   "looks": "chooses the line that is best known in Europe",
+   "suggests": "it feels like the natural end",
+   "next": "what happened in the place that the chapter is about?"
+  },
+  "another-place": {
+   "looks": "chooses a line that belongs to another place",
+   "suggests": "a big event, but elsewhere",
+   "next": "read the name of the place once more"
+  },
+  "too-wide-passes": {
+   "looks": "takes a sentence for fair that says too much",
+   "suggests": "it is true somewhere, so it sounds right",
+   "next": "put everywhere or always to the test: name one place where it fails"
+  },
+  "fair-seems-wrong": {
+   "looks": "rejects a fair sentence",
+   "suggests": "it may go against a familiar picture",
+   "next": "which word would have to be false?"
+  },
+  "wrong-or-wide": {
+   "looks": "mixes up false and too wide",
+   "suggests": "both fail, for different reasons",
+   "next": "would it be true if you added in Western Europe? then it was too wide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-line-fall",
+   "can": "cut",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cut",
+    "items": [
+     {
+      "id": "i1",
+      "show": "the caliphs in Baghdad: 762 to 1258; Muslim rule in Spain: 711 to 1492; the Inca Empire: 1438 to 1533",
+      "a": "the Inca Empire",
+      "no": {
+       "Muslim rule in Spain": "before-or-after",
+       "the caliphs in Baghdad": "before-or-after"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "907: the Tang dynasty ends; 1279: the Song dynasty ends; 1453: the Ottomans take Constantinople",
+      "a": "1279",
+      "no": {
+       "907": "another-place",
+       "1453": "europe-as-the-measure"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Tang China: 618 to 907; Classic Maya cities: 250 to 900; the Inca Empire: 1438 to 1533",
+      "a": "the Inca Empire",
+      "no": {
+       "Classic Maya cities": "before-or-after",
+       "Tang China": "before-or-after"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "the Ottoman Empire: 1299 to 1922; Muslim rule in Spain: 711 to 1492; the caliphs in Baghdad: 762 to 1258",
+      "a": "the Ottoman Empire",
+      "no": {
+       "Muslim rule in Spain": "before-or-after",
+       "the caliphs in Baghdad": "before-or-after"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "the caliphs in Baghdad: 762 to 1258; Tang China: 618 to 907; the Mali Empire: 1235 to 1610",
+      "a": "Tang China",
+      "no": {
+       "the Mali Empire": "before-or-after",
+       "the caliphs in Baghdad": "before-or-after"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Classic Maya cities: 250 to 900; the caliphs in Baghdad: 762 to 1258; the Inca Empire: 1438 to 1533",
+      "a": "Classic Maya cities",
+      "no": {
+       "the Inca Empire": "before-or-after",
+       "the caliphs in Baghdad": "before-or-after"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Classic Maya cities: 250 to 900; the Heian period in Japan: 794 to 1185; Muslim rule in Spain: 711 to 1492",
+      "a": "the Heian period in Japan",
+      "no": {
+       "Muslim rule in Spain": "before-or-after",
+       "Classic Maya cities": "before-or-after"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "the Heian period in Japan: 794 to 1185; Classic Maya cities: 250 to 900; Muslim rule in Spain: 711 to 1492",
+      "a": "Muslim rule in Spain",
+      "no": {
+       "the Heian period in Japan": "before-or-after",
+       "Classic Maya cities": "before-or-after"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "the Mali Empire: 1235 to 1610; Muslim rule in Spain: 711 to 1492; Song China: 960 to 1279",
+      "a": "Song China",
+      "no": {
+       "the Mali Empire": "before-or-after",
+       "Muslim rule in Spain": "before-or-after"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "the Ottoman Empire: 1299 to 1922; Tang China: 618 to 907; Song China: 960 to 1279",
+      "a": "Tang China",
+      "no": {
+       "the Ottoman Empire": "before-or-after",
+       "Song China": "before-or-after"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1258: Mongols take Baghdad; 1453: the Ottomans take Constantinople; 1492: Granada, the last Muslim state in Spain, falls",
+      "a": "1492",
+      "no": {
+       "1258": "another-place",
+       "1453": "europe-as-the-measure"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "the Inca Empire: 1438 to 1533; Song China: 960 to 1279; the Ottoman Empire: 1299 to 1922",
+      "a": "Song China",
+      "no": {
+       "the Inca Empire": "before-or-after",
+       "the Ottoman Empire": "before-or-after"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "1492: Granada, the last Muslim state in Spain, falls; 1521: the Aztec capital falls to the Spanish and their allies; 1533: the Spanish take the Inca capital",
+      "a": "1521",
+      "no": {
+       "1492": "europe-as-the-measure",
+       "1533": "another-place"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "the Mali Empire: 1235 to 1610; the Inca Empire: 1438 to 1533; Tang China: 618 to 907",
+      "a": "the Mali Empire",
+      "no": {
+       "Tang China": "before-or-after",
+       "the Inca Empire": "before-or-after"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1279: the Song dynasty ends; 1492: Granada, the last Muslim state in Spain, falls; 1868: the last shogun of Japan loses power",
+      "a": "1868",
+      "no": {
+       "1279": "another-place",
+       "1492": "europe-as-the-measure"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1492: Granada, the last Muslim state in Spain, falls; 1521: the Aztec capital falls to the Spanish and their allies; 1533: the Spanish take the Inca capital",
+      "a": "1533",
+      "no": {
+       "1492": "europe-as-the-measure",
+       "1521": "another-place"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "the Inca Empire: 1438 to 1533; the Ottoman Empire: 1299 to 1922; the caliphs in Baghdad: 762 to 1258",
+      "a": "the caliphs in Baghdad",
+      "no": {
+       "the Ottoman Empire": "before-or-after",
+       "the Inca Empire": "before-or-after"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Muslim rule in Spain: 711 to 1492; the Ottoman Empire: 1299 to 1922; the Mali Empire: 1235 to 1610",
+      "a": "Muslim rule in Spain",
+      "no": {
+       "the Mali Empire": "before-or-after",
+       "the Ottoman Empire": "before-or-after"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "the Mongol Empire: 1206 to 1368; Classic Maya cities: 250 to 900; the caliphs in Baghdad: 762 to 1258",
+      "a": "the Mongol Empire",
+      "no": {
+       "the caliphs in Baghdad": "before-or-after",
+       "Classic Maya cities": "before-or-after"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "476: the last emperor in Rome is removed; 1453: the Ottomans take Constantinople; 1517: Luther's protest begins",
+      "a": "1453",
+      "no": {
+       "476": "europe-as-the-measure",
+       "1517": "europe-as-the-measure"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1258: Mongols take Baghdad; 1453: the Ottomans take Constantinople; 1492: Granada, the last Muslim state in Spain, falls",
+      "a": "1258",
+      "no": {
+       "1453": "europe-as-the-measure",
+       "1492": "europe-as-the-measure"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1453: the Ottomans take Constantinople; 1492: Granada, the last Muslim state in Spain, falls; 1517: Luther's protest begins",
+      "a": "1517",
+      "no": {
+       "1453": "europe-as-the-measure",
+       "1492": "europe-as-the-measure"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "the Mongol Empire: 1206 to 1368; Tang China: 618 to 907; the Heian period in Japan: 794 to 1185",
+      "a": "the Mongol Empire",
+      "no": {
+       "the Heian period in Japan": "before-or-after",
+       "Tang China": "before-or-after"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Song China: 960 to 1279; the Mongol Empire: 1206 to 1368; Classic Maya cities: 250 to 900",
+      "a": "Classic Maya cities",
+      "no": {
+       "the Mongol Empire": "before-or-after",
+       "Song China": "before-or-after"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fair-too-wide-or-false",
+   "can": "wide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fair",
+    "groups": {
+     "fair": "fair: it says no more than it can",
+     "wide": "too wide: true for some places, said of all",
+     "false": "false: it is not true anywhere"
+    },
+    "items": [
+     {
+      "t": "In Western Europe towns grew between 1000 and 1300.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Universities arose in Bologna, Paris and Oxford before 1200.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Eyeglasses were made in Italy by about 1300.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The oldest printed book with a date comes from China, from 868.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Mansa Musa of Mali traveled to Mecca in the 1320s.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The rulers in Constantinople called themselves Romans.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Scholars gave the Middle Ages their name afterwards.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "In 1279 the Song dynasty in China came to an end.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Educated people in medieval Europe mostly knew that the earth is round.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Song China used paper money.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Around 820 a scholar in Baghdad wrote the book that gave algebra its name.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Some historians let the Middle Ages end in 1453, others in 1492 or 1517.",
+      "g": "fair",
+      "e": {
+       "wide": "fair-seems-wrong",
+       "false": "fair-seems-wrong"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "In the Middle Ages people lived under knights and lords.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "After 476 learning declined.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Around 1500 a new age began for the world.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Medieval people were Christians.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Cities shrank after the year 500.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Books were copied by hand until 1450.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Before 1492 people knew nothing of America.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "In the Middle Ages trade was only local.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Medieval rulers were kings with castles.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Medieval buildings are Gothic.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "In medieval times the pope decided about faith.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "In the Middle Ages a village had a church in its middle.",
+      "g": "wide",
+      "e": {
+       "fair": "too-wide-passes",
+       "false": "wrong-or-wide"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "In 476 people noticed that the Middle Ages had begun.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The name Middle Ages was invented by knights.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Constantinople fell to the Mongols in 1453.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The Song dynasty ruled in Japan.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Baghdad was founded by the Romans.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Mansa Musa was an emperor of China.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Medieval sailors proved that the earth is flat.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The printing of books was invented in Paris in 1100.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "The Inca Empire ended in the year 500.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Petrarch used the word dark as praise for his own time.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "The Ottoman Empire ended in 1500.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "The University of Bologna was founded after 1492.",
+      "g": "false",
+      "e": {
+       "fair": "too-wide-passes",
+       "wide": "wrong-or-wide"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-strips-two-lines",
+   "can": "strips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Western Europe: 476 last emperor in Rome; 800 Charlemagne crowned; 1088 first university; 1348 plague; 1517 Luther",
+      "b": "China: 618 Tang; 907 end of the Tang; 960 Song; 1279 Mongol rule; 1368 Ming",
+      "c": "Baghdad and Cairo: 762 Baghdad founded; about 820 the book on algebra; 1258 Mongols take Baghdad; 1517 Ottomans take Cairo",
+      "d": "West Africa: about 1235 Mali; 1324 Mansa Musa's journey; about 1352 Ibn Battuta's visit; about 1610 end of Mali"
+     },
+     {
+      "a": "Constantinople: 537 the great church of Hagia Sophia; 1204 plundered by crusaders; 1453 Ottoman conquest",
+      "b": "Japan: 794 Heian; about 1008 the Tale of Genji; 1185 rule by shoguns begins",
+      "c": "Mexico: about 550 Teotihuacan declines; about 900 end of many Maya cities; about 1325 the Aztec capital is founded; 1521 it falls",
+      "d": "Spain: 711 Muslim conquest; 1085 Toledo changes hands; 1492 Granada falls"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, ruler, pencil, scissors",
+   "setup": "four strips from 400 to 1600, all to one scale: an inch for a hundred years. A: {a}. B: {b}. C: {c}. D: {d}",
+   "ask": "draw the four strips under one another and enter the dates | draw one line down at 500 and one at 1500 | say for each strip what the two lines cut through | color for each strip the stretch that belongs together best, in your view | give each stretch a name that says something about the place | would one pair of lines suit all four? write your answer with two dates as reasons",
+   "watch": [
+    {
+     "see": "the colored stretches do not match",
+     "means": "that is what the strips show",
+     "next": "where do two of them match nevertheless, and is there a link?"
+    },
+    {
+     "see": "a strip looks empty",
+     "means": "that shows what the card tells, not what happened",
+     "next": "find one more date for it in a book"
+    },
+    {
+     "see": "calls the stretch in China medieval too",
+     "means": "some historians do, and say why; others do not",
+     "next": "what would be in the middle between what?"
+    },
+    {
+     "see": "the Mongols turn up in two strips",
+     "means": "a link between regions",
+     "next": "follow it: in which years, from where to where?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ended-where-for-whom",
+   "can": "whose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "The Middle Ages ended in 1500.",
+      "w": "Western Europe; people who study states, trade by sea and the church",
+      "r": "In Western Europe much changed around 1500: printed books, voyages across the Atlantic, a split in the church. In China the Ming ruled on."
+     },
+     {
+      "s": "In the Dark Ages knowledge was lost.",
+      "w": "parts of the old western empire in the first centuries after 476",
+      "r": "In parts of Western Europe fewer people could read after 500. In Constantinople the old books went on being copied, and from the 700s on many were put into Arabic in Baghdad."
+     },
+     {
+      "s": "In 1492 the New World was discovered.",
+      "w": "Europeans; not the people who lived there",
+      "r": "In 1492 Columbus reached islands where people had lived for thousands of years. For them a time of invasion and disease began."
+     },
+     {
+      "s": "Medieval man lived in a small world.",
+      "w": "many villagers, women and men, in many lands",
+      "r": "Many villagers rarely went far. Traders, pilgrims and envoys did: Ibn Battuta from Morocco saw Mali, India and China."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a sentence from an old schoolbook: “{s}”",
+   "ask": "ask: where? for whom? who is missing? | compare: {w} | rewrite it in two or three sentences that hold; one way: {r} | did your text become longer? which words can go again? | find a sentence of this kind on a poster, in a film or in a book, and do the same",
+   "watch": [
+    {
+     "see": "strikes the sentence out altogether",
+     "means": "most have a true core",
+     "next": "what is true, and where?"
+    },
+    {
+     "see": "writes maybe and perhaps everywhere",
+     "means": "then it says nothing any more",
+     "next": "name place and time, then you can be firm"
+    },
+    {
+     "see": "blames the writer",
+     "means": "each time asks its own questions",
+     "next": "what did the writer want to know?"
+    },
+    {
+     "see": "finds that our own names will look odd one day",
+     "means": "very likely",
+     "next": "which one would you bet on?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "knights and lords as a system": "the page on feudalism; historians argue about the word",
+  "who was more advanced": "a ranking; not asked",
+  "what the House of Wisdom was": "argued about: library, translation office or both; the text speaks of scholars in Baghdad",
+  "Great Zimbabwe as an empire": "a city and state, not an empire"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Middle_Ages",
+  "https://en.wikipedia.org/wiki/Dark_Ages_(historiography)",
+  "https://en.wikipedia.org/wiki/Tang_dynasty",
+  "https://en.wikipedia.org/wiki/Song_dynasty",
+  "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+  "https://en.wikipedia.org/wiki/Byzantine_Empire",
+  "https://en.wikipedia.org/wiki/Mali_Empire",
+  "https://en.wikipedia.org/wiki/Mongol_Empire",
+  "https://en.wikipedia.org/wiki/Mesoamerican_chronology",
+  "https://en.wikipedia.org/wiki/House_of_Wisdom",
+  "https://en.wikipedia.org/wiki/Charlemagne",
+  "https://en.wikipedia.org/wiki/Hagia_Sophia",
+  "https://en.wikipedia.org/wiki/Toledo,_Spain",
+  "https://en.wikipedia.org/wiki/Tenochtitlan",
+  "https://en.wikipedia.org/wiki/Ottoman%E2%80%93Mamluk_War_(1516%E2%80%931517)"
+ ],
+ "lines": {
+  "cut.i1": "which of these had not yet begun in the year 1400?",
+  "cut.i1.why": "it begins only in 1438, after 1400; the other two began earlier",
+  "cut.i2": "which event ended the rule of the Song in China?",
+  "cut.i2.why": "1279: the Song dynasty ends; the other two are real turning points, but for other places or questions",
+  "cut.i3": "a line at the year 1500: which of these three does it cut in two?",
+  "cut.i3.why": "1438 is before 1500 and 1533 after it: the line falls in the middle of this history",
+  "cut.i4": "which of these had not yet begun in the year 1050?",
+  "cut.i4.why": "it begins only in 1299, after 1050; the other two began earlier",
+  "cut.i5": "which of these was already over in the year 1220?",
+  "cut.i5.why": "it ends in 907, before 1220; the other two end later",
+  "cut.i6": "a line at the year 500: which of these three does it cut in two?",
+  "cut.i6.why": "250 is before 500 and 900 after it: the line falls in the middle of this history",
+  "cut.i7": "which of these had not yet begun in the year 750?",
+  "cut.i7.why": "it begins only in 794, after 750; the other two began earlier",
+  "cut.i8": "a line at the year 1453: which of these three does it cut in two?",
+  "cut.i8.why": "711 is before 1453 and 1492 after it: the line falls in the middle of this history",
+  "cut.i9": "which of these was already over in the year 1300?",
+  "cut.i9.why": "it ends in 1279, before 1300; the other two end later",
+  "cut.i10": "a merchant sets out in the year 850. Which of these could the merchant still find?",
+  "cut.i10.why": "618 to 907 takes in the year 850; the other two had not begun or were over",
+  "cut.i11": "you write a chapter on Muslim states in Spain: where does it end best?",
+  "cut.i11.why": "1492: Granada, the last Muslim state in Spain, falls; the other two are real turning points, but for other places or questions",
+  "cut.i12": "a merchant sets out in the year 1100. Which of these could the merchant still find?",
+  "cut.i12.why": "960 to 1279 takes in the year 1100; the other two had not begun or were over",
+  "cut.i13": "you write a chapter on the Aztec state: where does it end best?",
+  "cut.i13.why": "1521: the Aztec capital falls to the Spanish and their allies; the other two are real turning points, but for other places or questions",
+  "cut.i14": "a merchant sets out in the year 1250. Which of these could the merchant still find?",
+  "cut.i14.why": "1235 to 1610 takes in the year 1250; the other two had not begun or were over",
+  "cut.i15": "you write a chapter on Japan under the shoguns: where does it end best?",
+  "cut.i15.why": "1868: the last shogun of Japan loses power; the other two are real turning points, but for other places or questions",
+  "cut.i16": "which event ended the Inca state in Peru?",
+  "cut.i16.why": "1533: the Spanish take the Inca capital; the other two are real turning points, but for other places or questions",
+  "cut.i17": "a line at the year 1000: which of these three does it cut in two?",
+  "cut.i17.why": "762 is before 1000 and 1258 after it: the line falls in the middle of this history",
+  "cut.i18": "which of these was already over in the year 1550?",
+  "cut.i18.why": "it ends in 1492, before 1550; the other two end later",
+  "cut.i19": "which of these had not yet begun in the year 1200?",
+  "cut.i19.why": "it begins only in 1206, after 1200; the other two began earlier",
+  "cut.i20": "which event ended the state that called itself Roman and ruled from Constantinople?",
+  "cut.i20.why": "1453: the Ottomans take Constantinople; the other two are real turning points, but for other places or questions",
+  "cut.i21": "you write a chapter on the caliphs in Baghdad: where does it end best?",
+  "cut.i21.why": "1258: Mongols take Baghdad; the other two are real turning points, but for other places or questions",
+  "cut.i22": "which event began the split between Catholics and Protestants?",
+  "cut.i22.why": "1517: Luther's protest begins; the other two are real turning points, but for other places or questions",
+  "cut.i23": "a merchant sets out in the year 1350. Which of these could the merchant still find?",
+  "cut.i23.why": "1206 to 1368 takes in the year 1350; the other two had not begun or were over",
+  "cut.i24": "which of these was already over in the year 950?",
+  "cut.i24.why": "it ends in 900, before 950; the other two end later",
+  "fair": "how does this sentence hold up?",
+  "fair.fair": "fair: it says no more than it can",
+  "fair.wide": "too wide: true for some places, said of all",
+  "fair.false": "false: it is not true anywhere",
+  "fair.r1": "place and time are named, and it holds",
+  "fair.r2": "Bologna is usually dated 1088, Paris about 1150, Oxford 1167",
+  "fair.r3": "they turn up there about 1290",
+  "fair.r4": "it is the Diamond Sutra",
+  "fair.r5": "Arabic writers of the century report it",
+  "fair.r6": "the name Byzantine came later",
+  "fair.r7": "the first like it is from 1469",
+  "fair.r8": "the Mongols defeated it in that year",
+  "fair.r9": "the flat-earth story was spread in the 19th century",
+  "fair.r10": "it did, centuries before Europe",
+  "fair.r11": "al-Khwarizmi; al-jabr stands in the title",
+  "fair.r12": "all these dates are in use",
+  "fair.r13": "true for parts of Europe; Song China was run by officials who had passed exams",
+  "fair.r14": "in parts of the West, yes; not in Constantinople, and later not in Baghdad or China",
+  "fair.r15": "for the Atlantic coasts, yes; for many places nothing changed that year",
+  "fair.r16": "in much of Europe; not in Baghdad, Mali, China, Japan or Mexico, and there were Jews and Muslims in Europe too",
+  "fair.r17": "in the West many did; Chang'an in Tang China was huge",
+  "fair.r18": "in Europe mostly; China had been printing for centuries",
+  "fair.r19": "most Europeans did not; the millions of people who lived there did",
+  "fair.r20": "for many villages; gold from Mali and silk from China went very far",
+  "fair.r21": "in parts of Europe; elsewhere caliphs, khans, emperors and city councils ruled",
+  "fair.r22": "some in Europe from the 1100s on; not the mosques of Cairo or the temples of Mexico",
+  "fair.r23": "in the western church; not for eastern Christians, Muslims, Buddhists and others",
+  "fair.r24": "for many villages in Western Europe, yes; not in China, Mali or Mexico",
+  "fair.r25": "nobody knew the name; it is about 1,000 years younger",
+  "fair.r26": "scholars who admired old Rome shaped it",
+  "fair.r27": "it was the Ottomans",
+  "fair.r28": "it ruled in China",
+  "fair.r29": "a caliph founded it in 762",
+  "fair.r30": "he ruled Mali in West Africa",
+  "fair.r31": "it is not flat, and educated people knew that",
+  "fair.r32": "printing with blocks is older and comes from East Asia",
+  "fair.r33": "it only began to grow about 1438",
+  "fair.r34": "he complained of darkness",
+  "fair.r35": "it lasted until 1922",
+  "fair.r36": "it is about 400 years older"
+ }
+}

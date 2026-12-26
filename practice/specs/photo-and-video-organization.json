@@ -1,0 +1,898 @@
+{
+ "topic": "photo-and-video-organization",
+ "learner": "self",
+ "understand": {
+  "mirror": "most photo services mirror: delete it in one place and it goes in the other, after some days in a trash",
+  "copy": "a copy that nothing changes by itself, such as one on a drive, stays when the mirror loses it",
+  "inside": "a photo file can carry metadata: date, time, camera and location, stored inside the file; an app can read them, also after you send it",
+  "group": "time and event are enough for most people: year, then event",
+  "few": "fewer and better: choose, do not only store"
+ },
+ "can": {
+  "where": {
+   "claim": "transfer",
+   "does": "says where a photo still is after a step"
+  },
+  "inside": {
+   "claim": "explain",
+   "does": "knows what a photo file tells and what only you know"
+  },
+  "pick": {
+   "claim": "produce",
+   "does": "chooses and orders a set of pictures"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "weighs who may see a picture"
+  }
+ },
+ "errors": {
+  "fears-each-step": {
+   "looks": "thinks everything is gone at once",
+   "suggests": "may have lost something once",
+   "next": "ask: is there a trash? is there a copy that does not match by itself?"
+  },
+  "mixes-the-two-places": {
+   "looks": "mixes up what stays on the phone and what stays online",
+   "suggests": "two buttons with similar names do different things",
+   "next": "draw two boxes and cross out the photo where it goes"
+  },
+  "mirror-is-a-backup": {
+   "looks": "thinks the online photos stay when you delete them on the phone",
+   "suggests": "the word backup in the app sounds like it",
+   "next": "ask: does it match by itself? then it matches your mistake too"
+  },
+  "believes-the-file": {
+   "looks": "thinks the file knows who, why or what",
+   "suggests": "it holds what the camera measured",
+   "next": "ask: which sensor could know that?"
+  },
+  "overlooks-what-is-inside": {
+   "looks": "does not think of the date and place in the file",
+   "suggests": "it cannot be seen in the picture",
+   "next": "ask: how can the app show it on a map?"
+  },
+  "keeps-or-sends-all": {
+   "looks": "takes the biggest heap for the best album",
+   "suggests": "choosing costs time, and so does searching",
+   "next": "ask: which one would you show?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-it-still",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "left",
+    "groups": {
+     "b": "still on the phone and online",
+     "o": "in one of the two places only",
+     "t": "in the trash for now, and gone after that"
+    },
+    "items": [
+     {
+      "t": "You put it into the album Lake.",
+      "g": "b",
+      "e": {
+       "o": "fears-each-step",
+       "t": "fears-each-step"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You take it out of the album, and do not press Delete.",
+      "g": "b",
+      "e": {
+       "o": "fears-each-step",
+       "t": "fears-each-step"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You mark it with a heart.",
+      "g": "b",
+      "e": {
+       "o": "fears-each-step",
+       "t": "fears-each-step"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "You send it to a friend in a chat.",
+      "g": "b",
+      "e": {
+       "o": "fears-each-step",
+       "t": "fears-each-step"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You turn it by a quarter.",
+      "g": "b",
+      "e": {
+       "o": "fears-each-step",
+       "t": "fears-each-step"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You look for “dog”, and the app does not show it.",
+      "g": "b",
+      "e": {
+       "o": "fears-each-step",
+       "t": "fears-each-step"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You copy it to a USB drive.",
+      "g": "b",
+      "e": {
+       "o": "fears-each-step",
+       "t": "fears-each-step"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You restart the phone.",
+      "g": "b",
+      "e": {
+       "o": "fears-each-step",
+       "t": "fears-each-step"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "You print it at a shop.",
+      "g": "b",
+      "e": {
+       "o": "fears-each-step",
+       "t": "fears-each-step"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You change its date, because the camera had the wrong day.",
+      "g": "b",
+      "e": {
+       "o": "fears-each-step",
+       "t": "fears-each-step"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "You turn on airplane mode for an hour and do nothing else.",
+      "g": "b",
+      "e": {
+       "o": "fears-each-step",
+       "t": "fears-each-step"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The app offers “Delete from device”, and says that it is backed up. You press it.",
+      "g": "o",
+      "e": {
+       "b": "mixes-the-two-places",
+       "t": "mixes-the-two-places"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The phone is lost. The photo had been saved online before.",
+      "g": "o",
+      "e": {
+       "b": "mixes-the-two-places",
+       "t": "mixes-the-two-places"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The app offers to free up space on the phone. You agree.",
+      "g": "o",
+      "e": {
+       "b": "mixes-the-two-places",
+       "t": "mixes-the-two-places"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "You are offline and take a new photo. It has not been saved online yet.",
+      "g": "o",
+      "e": {
+       "b": "mixes-the-two-places",
+       "t": "mixes-the-two-places"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "You turn off the backup, then take another photo.",
+      "g": "o",
+      "e": {
+       "b": "mixes-the-two-places",
+       "t": "mixes-the-two-places"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Your storage online is full. You take one more photo.",
+      "g": "o",
+      "e": {
+       "b": "mixes-the-two-places",
+       "t": "mixes-the-two-places"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "You turn off the backup first. Then you delete it on the website.",
+      "g": "o",
+      "e": {
+       "b": "mixes-the-two-places",
+       "t": "mixes-the-two-places"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "You get a new phone, sign in, and it shows the online photos over the internet. The old phone is wiped.",
+      "g": "o",
+      "e": {
+       "b": "mixes-the-two-places",
+       "t": "mixes-the-two-places"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The phone breaks for good. The photo was online.",
+      "g": "o",
+      "e": {
+       "b": "mixes-the-two-places",
+       "t": "mixes-the-two-places"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "You press “Undo backup” in the settings.",
+      "g": "o",
+      "e": {
+       "b": "mixes-the-two-places",
+       "t": "mixes-the-two-places"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Your phone saves pictures online only on Wi-Fi. You are on a hike without it and take one.",
+      "g": "o",
+      "e": {
+       "b": "mixes-the-two-places",
+       "t": "mixes-the-two-places"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "You press Delete on the phone.",
+      "g": "t",
+      "e": {
+       "b": "mirror-is-a-backup",
+       "o": "mirror-is-a-backup"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "You press Delete on the website, with the backup on.",
+      "g": "t",
+      "e": {
+       "b": "mirror-is-a-backup",
+       "o": "mirror-is-a-backup"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "You press Delete on a tablet that uses the same account.",
+      "g": "t",
+      "e": {
+       "b": "mirror-is-a-backup",
+       "o": "mirror-is-a-backup"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "You select a whole month and press Delete, to make the phone tidy.",
+      "g": "t",
+      "e": {
+       "b": "mirror-is-a-backup",
+       "o": "mirror-is-a-backup"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Your little brother plays with the phone and deletes it.",
+      "g": "t",
+      "e": {
+       "b": "mirror-is-a-backup",
+       "o": "mirror-is-a-backup"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You think: “Online it is safe,” and press Delete on the phone.",
+      "g": "t",
+      "e": {
+       "b": "mirror-is-a-backup",
+       "o": "mirror-is-a-backup"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "You press Delete and turn the phone off at once.",
+      "g": "t",
+      "e": {
+       "b": "mirror-is-a-backup",
+       "o": "mirror-is-a-backup"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "You delete it from “Recents” with the button Delete.",
+      "g": "t",
+      "e": {
+       "b": "mirror-is-a-backup",
+       "o": "mirror-is-a-backup"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "You delete it while you clear out screenshots, by mistake.",
+      "g": "t",
+      "e": {
+       "b": "mirror-is-a-backup",
+       "o": "mirror-is-a-backup"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "You press Delete, and the app asks: “Remove it everywhere?” You say yes.",
+      "g": "t",
+      "e": {
+       "b": "mirror-is-a-backup",
+       "o": "mirror-is-a-backup"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "A friend tidies your phone and deletes pictures that look alike.",
+      "g": "t",
+      "e": {
+       "b": "mirror-is-a-backup",
+       "o": "mirror-is-a-backup"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-know",
+   "can": "inside",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "exif",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An app shows your photos on a map.",
+      "a": "the place is written in the file",
+      "no": {
+       "it recognizes the trees and the houses in them": "believes-the-file",
+       "you must have typed it": "overlooks-what-is-inside"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A photo is called IMG_7843. You rename it lake.jpg.",
+      "a": "it stays",
+      "no": {
+       "it becomes the day of the renaming": "overlooks-what-is-inside",
+       "it is deleted with the old name": "overlooks-what-is-inside"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A camera’s clock was set to 2019. The photos are from today.",
+      "a": "under 2019",
+      "no": {
+       "under today, it can see the light": "believes-the-file",
+       "nowhere": "believes-the-file"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You scan a photo of your grandmother from 1962.",
+      "a": "the day of the scan",
+      "no": {
+       "1962": "believes-the-file",
+       "the birthday of your grandmother, 1941": "believes-the-file"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A photo shows three people at a table.",
+      "a": "who they are",
+      "no": {
+       "the hour": "overlooks-what-is-inside",
+       "the kind of camera": "overlooks-what-is-inside"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You want to send a photo of a bicycle for sale to a stranger. You took it in front of your home.",
+      "a": "the place where it was taken",
+      "no": {
+       "the price of the bicycle": "believes-the-file",
+       "your password for the shop": "believes-the-file"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A picture shows a street sign and a house number. The stored location has been removed.",
+      "a": "yes, from the picture itself",
+      "no": {
+       "no, the location has been removed": "overlooks-what-is-inside",
+       "only the police can": "overlooks-what-is-inside"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You take a screenshot of a photo.",
+      "a": "the time of the screenshot, no camera place",
+      "no": {
+       "the same as the photo": "believes-the-file",
+       "the time and location of the oldest picture you have": "believes-the-file"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You have 4,000 pictures in one heap, all with right dates inside.",
+      "a": "sort them by day",
+      "no": {
+       "say which was the best trip": "believes-the-file",
+       "name each friend’s birthday": "believes-the-file"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two folders: 2026-06_lake and 2026-06_choir. Both events were in June.",
+      "a": "the event",
+      "no": {
+       "the month": "overlooks-what-is-inside",
+       "the size of the files": "overlooks-what-is-inside"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A free photo service stores a smaller version of very large pictures, if you choose “Storage saver”.",
+      "a": "some fine detail",
+      "no": {
+       "the colors": "fears-each-step",
+       "nothing, that cannot be": "mirror-is-a-backup"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You believe your service is free without limit. The help page says that all new pictures count toward your storage.",
+      "a": "it is full, and new ones stay behind",
+      "no": {
+       "it deletes your oldest pictures one by one": "fears-each-step",
+       "nothing, free is free": "mirror-is-a-backup"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Your photos are online, on the phone, and since May on a drive in a drawer.",
+      "a": "on the drive",
+      "no": {
+       "online": "mirror-is-a-backup",
+       "nowhere, it has been too long": "fears-each-step"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You want to keep 20 pictures out of 300 from a trip.",
+      "a": "take out the blurred and the double ones",
+      "no": {
+       "look for the one best picture of all": "keeps-or-sends-all",
+       "print all 300 and decide then": "keeps-or-sends-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "There are nine pictures of the same jump.",
+      "a": "one or two",
+      "no": {
+       "nine": "keeps-or-sends-all",
+       "none, a jump cannot be shown": "keeps-or-sends-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You make an album for your grandfather, who was not there.",
+      "a": "a line on who and where",
+      "no": {
+       "more pictures of the same thing": "keeps-or-sends-all",
+       "the size of each file": "keeps-or-sends-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The trip had a bus, a hike, a storm and a soup. All your 30 pictures show the lake.",
+      "a": "the rest of the day",
+      "no": {
+       "a better lake": "keeps-or-sends-all",
+       "a map of all lakes": "keeps-or-sends-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A picture is unclear, but it is the only one with your aunt in it.",
+      "a": "yes: nothing can take its place",
+      "no": {
+       "no, unclear is unclear": "keeps-or-sends-all",
+       "only if it is made sharp first": "keeps-or-sends-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A friend in the picture pulls a face and says: “Please do not show that.”",
+      "a": "leave it out",
+      "no": {
+       "put it in, it is your photo": "keeps-or-sends-all",
+       "put it in and write “funny”": "keeps-or-sends-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A video of two minutes takes far more room than a photo.",
+      "a": "it holds many pictures a second, and sound",
+      "no": {
+       "it is longer to look at": "believes-the-file",
+       "its name is longer, and names take up room": "believes-the-file"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Folders: 2025, 2026, Lake, Family, 2026 new.",
+      "a": "time and topic stand side by side",
+      "no": {
+       "too many years": "keeps-or-sends-all",
+       "too few photos": "keeps-or-sends-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A website loads your picture up. Its page says that it removes the place from each picture.",
+      "a": "whether it keeps the place for itself",
+      "no": {
+       "whether the picture has colors": "believes-the-file",
+       "whether you pressed the button": "believes-the-file"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You move a photo from the phone’s camera folder to a folder on a laptop with a cable, by cut and paste.",
+      "a": "on the laptop only",
+      "no": {
+       "on both": "mirror-is-a-backup",
+       "on neither": "fears-each-step"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A chat app saves every picture from every group on your phone.",
+      "a": "switch off the automatic saving",
+      "no": {
+       "delete them each evening, one after the other": "keeps-or-sends-all",
+       "make an album for each group": "keeps-or-sends-all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You find a photo named beach.jpg. Its metadata say: 2026-07-04, 09:12. Your notebook says: “July 4, nine o’clock: dentist.”",
+      "a": "the camera’s clock or your note is wrong",
+      "no": {
+       "the dentist is on the beach": "believes-the-file",
+       "the new name has changed the date inside the file": "overlooks-what-is-inside"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You post a photo of an empty room and write: “Home alone all week.”",
+      "a": "the words tell strangers about you",
+      "no": {
+       "the room is too dark": "believes-the-file",
+       "the file is too large": "believes-the-file"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You keep the only copy of 5 years of photos on one phone.",
+      "a": "a second copy in another place",
+      "no": {
+       "a nicer order": "keeps-or-sends-all",
+       "a new name for each picture": "keeps-or-sends-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "An app shows “memories” from four years ago. A picture makes you sad.",
+      "a": "hide this day or person from the memories",
+      "no": {
+       "nothing, the app decides": "fears-each-step",
+       "delete all the photos of that year": "fears-each-step"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two apps on one phone show the same photo.",
+      "a": "perhaps only one",
+      "no": {
+       "always two": "mixes-the-two-places",
+       "none, both only pretend": "mixes-the-two-places"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A photo is called 2024/2024-06_lake/03.jpg on your drive. You send only 03.jpg.",
+      "a": "almost nothing",
+      "no": {
+       "the year and the lake": "overlooks-what-is-inside",
+       "your whole tree of folders": "overlooks-what-is-inside"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "eight-out-of-thirty",
+   "can": "pick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "a day at a lake: bus, hike, lunch, a storm, the way home; 30 pictures: 14 of the lake, 6 of lunch, 5 of clouds, 3 of people from behind, 2 of a boot",
+      "w": "a friend who was ill that day"
+     },
+     {
+      "e": "a play at school: painting the set, a rehearsal, the night, the applause; 30 pictures: 18 of the stage from far away, 7 of paint pots, 4 of the audience, 1 of somebody’s hands before the start",
+      "w": "the people who sewed the costumes"
+     },
+     {
+      "e": "a garden from March to August; 30 pictures: 20 of tomatoes in August, 4 of bare soil, 5 of a snail, 1 of all the neighbors",
+      "w": "somebody who wants to start a garden"
+     },
+     {
+      "e": "a drum from a tree trunk to a concert; 30 pictures: 3 of the wood, 16 of carving, 9 of the skin being stretched, 2 of the concert",
+      "w": "a person who has never seen a drum made"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "event: {e} | the album is for: {w} | no photos needed: draw a small frame for each picture that you choose and write in it what it shows",
+   "ask": "choose eight; you may choose only from what there is | put them in order: by time, or another order that tells it better? | write one line under each: what can the reader not see? | which part of the story has no picture? write what you would take next time | name the folder and the file of the first one: year, month, event, number",
+   "watch": [
+    {
+     "see": "five of the eight are of the same thing",
+     "means": "the heap was largest there",
+     "next": "ask what the reader would miss without the fifth"
+    },
+    {
+     "see": "the lines repeat the picture: a lake",
+     "means": "the reader sees that",
+     "next": "write who, when, or what happened just before"
+    },
+    {
+     "see": "the order is not by time",
+     "means": "can be stronger",
+     "next": "ask whether the reader gets lost"
+    },
+    {
+     "see": "you would rather use your own pictures",
+     "means": "good",
+     "next": "leave out pictures of people who would not want it; ask them"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "before-it-leaves",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a photo of your cat on a balcony; in the back a street sign and the number 14",
+      "t": "a public page on cats",
+      "c": "the picture itself shows where you live; cut out the back or take another; and take the stored location out"
+     },
+     {
+      "p": "a group photo from a party; one friend looks away with red eyes",
+      "t": "the chat of the class",
+      "c": "ask the friend; somebody who was not asked cannot say no"
+     },
+     {
+      "p": "a photo of a page from a library book",
+      "t": "two partners in a school project",
+      "c": "little speaks against it; name the book"
+     },
+     {
+      "p": "a film of a small cousin in the paddling pool",
+      "t": "relatives, in a group of 40 people",
+      "c": "a small child cannot decide; the parents do; and it is not for 40 people"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "picture: {p} | it should go to: {t}",
+   "ask": "write four short answers: what can be seen? what is stored in the file unseen? who is in it, and were they asked? where could it travel from there? | decide: send, change first, or do not send | compare: {c} | what would change your answer: other people, another place, another picture? | make your own three questions for the next time",
+   "watch": [
+    {
+     "see": "thinks only of the stored location",
+     "means": "sign, uniform or window tell it too",
+     "next": "look at the edges of the picture"
+    },
+    {
+     "see": "says: it is only the class",
+     "means": "a picture can be sent on by each of them",
+     "next": "ask how many people that could be"
+    },
+    {
+     "see": "always says do not send",
+     "means": "safe, but sharing can be a joy",
+     "next": "ask what small change would make it fine"
+    },
+    {
+     "see": "comes to another answer",
+     "means": "fine if you can say who might mind, and why",
+     "next": "ask that person in your mind: what would they say?"
+    }
+   ],
+   "safety": "made-up pictures only; nothing is sent. If somebody asks you for pictures of your body, or threatens you with a picture: send nothing more, pay nothing, keep the messages, report the account to the site, then block it, and tell a grown-up you trust today. It is never your fault, also when you have sent something. In the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org. Free help to take pictures down without uploading them: takeitdown.ncmec.org."
+  }
+ ],
+ "left_out": {
+  "folders in general": "file-management-and-organization",
+  "the 3-2-1 rule": "personal-file-backup-best-practices",
+  "settings of apps": "app-permissions-and-privacy"
+ },
+ "jobs": {
+  "counterexample": "where-is-it-still: Delete from device against Delete",
+  "find the error": "what-does-it-know",
+  "new use": "before-it-leaves",
+  "produce": "eight-out-of-thirty"
+ },
+ "sources": [
+  "https://support.google.com/photos/answer/6128858",
+  "https://support.google.com/photos/answer/6220791",
+  "https://support.apple.com/en-us/104967"
+ ],
+ "lines": {
+  "left": "a photo is on your phone and online. the app keeps both the same. where is the photo after this step?",
+  "left.b": "the step deletes no picture",
+  "left.o": "the step takes it out of one place on purpose",
+  "left.t": "the app matches both places, so it is deleted in both, and waits in the trash for some days",
+  "left.w1": "an album is a list; the photo stays where it is",
+  "left.w2": "it leaves the list, not the phone",
+  "left.w3": "a mark is added",
+  "left.w4": "your friend gets a further copy",
+  "left.w5": "the picture is changed in both places, and it is still there",
+  "left.w6": "a search shows less; it deletes nothing",
+  "left.w7": "now there is a third place as well",
+  "left.w8": "photos lie in storage that stays",
+  "left.w9": "a print takes nothing away",
+  "left.w10": "it only moves in the list",
+  "left.w11": "both places keep what they have",
+  "left.w12": "only the phone’s copy goes; it stays online",
+  "left.w13": "online it is still there",
+  "left.w14": "it takes copies off the phone that are online",
+  "left.w15": "only the phone has it",
+  "left.w16": "the new one is on the phone alone",
+  "left.w17": "nothing new goes up when it is full",
+  "left.w18": "the help page names this way to keep it on the phone alone",
+  "left.w19": "they lie online until you load them",
+  "left.w20": "the online copy does not hang on the phone",
+  "left.w21": "by the help page this takes the pictures out of the online place and keeps them on the phone",
+  "left.w22": "it goes up later",
+  "left.w23": "the app matches both places; Google and Apple keep it in a trash for 30 days",
+  "left.w24": "the phone follows",
+  "left.w25": "all devices of the account match",
+  "left.w26": "tidy on the phone means deleted online as well",
+  "left.w27": "the app cannot know that it was a slip",
+  "left.w28": "the online place is a mirror, not a safe",
+  "left.w29": "the other place follows as soon as the phone is on and online again",
+  "left.w30": "Recents shows the one real picture, not a second one",
+  "left.w31": "look into the trash soon",
+  "left.w32": "the question said it",
+  "left.w33": "they go in both places",
+  "exif.i1": "how does it know the places?",
+  "exif.i1.why": "many phones store the place if the camera is allowed to use it",
+  "exif.i2": "what happens to the date inside?",
+  "exif.i2.why": "name and metadata are two things",
+  "exif.i3": "where does the app put them?",
+  "exif.i3.why": "the file holds what the clock said, right or wrong",
+  "exif.i4": "which date does the file carry?",
+  "exif.i4.why": "the scanner cannot know it; write 1962 into the name",
+  "exif.i5": "what is not in the file by itself?",
+  "exif.i5.why": "a camera measures time and light; names come from people",
+  "exif.i6": "what could go along unseen?",
+  "exif.i6.why": "some apps take it out, some do not; the share menu of many phones can leave it out",
+  "exif.i7": "can somebody still find the place?",
+  "exif.i7.why": "look at what can be seen, not only at what is stored",
+  "exif.i8": "which date and place does the new picture have?",
+  "exif.i8.why": "a screenshot is a new file",
+  "exif.i9": "what can an app do without your help?",
+  "exif.i9.why": "the day stands in the file; what it meant does not",
+  "exif.i10": "what does the name add that the file does not know?",
+  "exif.i10.why": "the month is in the file already; lake and choir come from you",
+  "exif.i11": "what have you lost?",
+  "exif.i11.why": "by the help page of Google Photos, photos above 16 megapixels are made smaller; on a phone screen you hardly see it",
+  "exif.i12": "what will happen some day?",
+  "exif.i12.why": "look at how full it is before a long trip",
+  "exif.i13": "you delete a photo from April by mistake and notice in August. where is it?",
+  "exif.i13.why": "the drive does not match by itself; the trash was emptied after 30 days",
+  "exif.i14": "what is a good first round?",
+  "exif.i14.why": "the easy choices first; the heap gets small fast",
+  "exif.i15": "how many tell the story?",
+  "exif.i15.why": "choose the clearest; the others say the same",
+  "exif.i16": "what does he need that you do not?",
+  "exif.i16.why": "you remember it; he sees only strangers by a lake",
+  "exif.i17": "what does the album lack?",
+  "exif.i17.why": "an album tells what happened; next time take one of each part",
+  "exif.i18": "keep it?",
+  "exif.i18.why": "what counts is not only how sharp it is",
+  "exif.i19": "what about the album for the class?",
+  "exif.i19.why": "you took it, but it shows somebody who said no",
+  "exif.i20": "why?",
+  "exif.i20.why": "so look at the videos first when a phone is full",
+  "exif.i21": "what is the fault?",
+  "exif.i21.why": "year on the top, the event inside: 2026/2026-06_lake",
+  "exif.i22": "what can you still not know from your side?",
+  "exif.i22.why": "you see what others see; take the place out before you load it up",
+  "exif.i23": "where is it now?",
+  "exif.i23.why": "cut takes it away; copy would leave it",
+  "exif.i24": "which step helps for good?",
+  "exif.i24.why": "turn it off at the source; the setting is in the app",
+  "exif.i25": "what is likely?",
+  "exif.i25.why": "metadata are clues, not proof; compare with others",
+  "exif.i26": "what is the danger?",
+  "exif.i26.why": "no camera data needed: the text gives it away",
+  "exif.i27": "which is the best first step?",
+  "exif.i27.why": "order can wait; a lost phone cannot",
+  "exif.i28": "what can you do in many photo apps?",
+  "exif.i28.why": "the app chooses by date and looks; it does not know what a picture means to you",
+  "exif.i29": "how many files are there?",
+  "exif.i29.why": "both can look into the same place; deleting it in one can take it from both",
+  "exif.i30": "what does the other person learn from the name?",
+  "exif.i30.why": "the folders do not travel with a single file"
+ }
+}

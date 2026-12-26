@@ -1,0 +1,761 @@
+{
+ "topic": "browser-bookmarks-and-favorites-management",
+ "learner": "self",
+ "understand": {
+  "what": "a bookmark is a saved address with a name; it does not save the page: the page can change or vanish",
+  "pick": "save what you will open again and could not find quickly: a hard address, a regular visit, a page to sign in",
+  "name": "a good name says what you find there: “Bus 7 times”, not “Home” or “Welcome”",
+  "folder": "folders by use, few of them; a name that you would look for",
+  "safe": "a bookmark to a sign-in page that you made on the right page is a guard against false links",
+  "move": "on your other devices only if you are signed in to the browser and sync (sharing between your devices) is on; you can export the list, that is save it as a file, and import it, that is read it into another browser",
+  "tidy": "once in a while: dead ones out, doubles out, names mended"
+ },
+ "can": {
+  "pick": {
+   "claim": "explain",
+   "does": "chooses what is worth a bookmark, for a reason"
+  },
+  "claim": {
+   "claim": "recognize",
+   "does": "knows what a bookmark is and is not"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "builds folders and names that another person can use"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses a bookmark as a guard and as a shared list"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "saves-to-be-safe": {
+   "looks": "would save a page that nobody opens again",
+   "suggests": "may fear to lose it",
+   "next": "ask: on which day will you open it?"
+  },
+  "searches-each-time": {
+   "looks": "would not save a page that is needed again and again",
+   "suggests": "searching feels quick, until you add it up",
+   "next": "ask: how often this month?"
+  },
+  "takes-it-for-a-copy": {
+   "looks": "believes that a bookmark does more than hold an address",
+   "suggests": "the word “save” suggests a copy",
+   "next": "say: it is a note with the address, not the house"
+  },
+  "thinks-too-little-of-it": {
+   "looks": "does not believe something that is so",
+   "suggests": "may never have tried it",
+   "next": "look into the bookmark list of your browser"
+  }
+ },
+ "tasks": [
+  {
+   "id": "worth-a-bookmark",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "worth",
+    "groups": {
+     "y": "yes, save it",
+     "n": "no, not needed"
+    },
+    "items": [
+     {
+      "t": "your mail sign-in page, opened from the known address",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a bus timetable that you read every week",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "the task page of your math course, for the whole term",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "irregular verbs in a table that you use for each essay",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "your club’s dates, hidden four clicks deep",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "a sewing pattern that you will use in May",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "three sources that you will quote next week",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "a map of forest paths that took you an hour to find",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "the form to report a broken street light in your town",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "instructions for the washing machine at home",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "a drawing course with twelve lessons; you did the first",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "the lunch menu of the school kitchen, new each Monday",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "a sewing club’s help page that no search finds",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "rules of the science fair, open until March",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "the site where you practice typing for ten minutes a day",
+      "g": "y",
+      "e": {
+       "n": "searches-each-time"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "today’s weather, which you have read",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "the height of Mount Fuji",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "a joke that made you laugh",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "results of yesterday’s game",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "a page that you did not like",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "a list of search results",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Thank you for your order”",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "an offer that ends tonight and that you do not want",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "a news story, read to the end, that you will not quote",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "the same timetable that you saved last week",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "a well-known site whose short address you know by heart",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "an advertisement that opened by itself",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "a quiz that you will never do again",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "the spelling of one word",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "a sign-in page that a stranger’s message led you to",
+      "g": "n",
+      "e": {
+       "y": "saves-to-be-safe"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "true-of-bookmarks",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "bm",
+    "groups": {
+     "y": "right",
+     "n": "wrong"
+    },
+    "items": [
+     {
+      "t": "You can give a bookmark another name than the page has.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Sometimes a bookmark leads to a page that no longer exists.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The page behind it can look different tomorrow.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "600 bookmarks take up hardly any room on the device.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Two folders can each hold a bookmark to the same page.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Saved on the laptop without sync, it does not show on your phone.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "One browser can export its bookmarks, and another can import them.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "If you delete a bookmark, the page itself stays on the web.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "On a shared browser others can open your bookmarks.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Clearing the browsing history leaves the bookmarks where they are.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "What you bookmark in a private window is still there afterward.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Favorites is another name for bookmarks.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The browser keeps a copy of the page in case it disappears.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Without internet, a bookmark still opens the page.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The owner of a site is told when you save a bookmark.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Bookmarks run out after a year and must be renewed.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Every bookmark appears on all your devices by itself.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Many bookmarks fill the disk and slow the computer down.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "If a shop changes its price, your bookmark still shows the old one.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Having a bookmark proves that the page is honest.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "You can only save the first page of a site.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "When you rename a bookmark, the page gets a new title too.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Moving it to another folder changes the address.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Deleting the history deletes all bookmarks.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "You can put one folder of bookmarks inside another.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A bookmark can lead to one page deep inside a site.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Two bookmarks may have the same name and lead to different pages.",
+      "g": "y",
+      "e": {
+       "n": "thinks-too-little-of-it"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A bookmark signs you in to the site.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Whoever has your bookmark can read your mail.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A bookmark follows a page when the page moves to a new address.",
+      "g": "n",
+      "e": {
+       "y": "takes-it-for-a-copy"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "names-and-folders",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "list": "“Welcome”, “Home”, “Timetable line 7”, “Welcome to our library”, “Login”, “How to tie a bowline”, “Page 3”, “Index”",
+      "who": "you, in half a year"
+     },
+     {
+      "list": "“Untitled”, “Lesson 4”, “Lesson 4 (2)”, “Forms”, “My account”, “Map”, “News”, “Map old”",
+      "who": "a new member of your club"
+     },
+     {
+      "list": "“Start”, “Results”, “Rules 2025”, “Rules 2026”, “Contact”, “Photos”, “Sign in”, “Sign in”",
+      "who": "a grandparent"
+     },
+     {
+      "list": "“Video”, “Video”, “Video about owls”, “Owls: a list”, “Test”, “Sources”, “To read”, “To do”",
+      "who": "a partner in a school project"
+     }
+    ]
+   },
+   "materials": "eight slips of paper, a pencil",
+   "setup": "copy these eight bookmark names onto slips, one each: {list} | the reader: {who}",
+   "ask": "invent for each slip what page it could be | give it a name that says what one finds there, in five words or fewer | sort the slips into three or four folders by use | put the ones used weekly on the bar at the top, five or six at most | what goes to the trash? | test: the reader, or you with a clock, finds four things; where was the wrong turn? mend that name",
+   "watch": [
+    {
+     "see": "makes a folder for each slip",
+     "means": "then the folders must be searched",
+     "next": "join two: what are they used for?"
+    },
+    {
+     "see": "names after the site",
+     "means": "fine if the reader knows the site",
+     "next": "add what one does there"
+    },
+    {
+     "see": "a folder called “Other” grows",
+     "means": "happens to everybody",
+     "next": "take three things out of it and ask where one would look"
+    }
+   ],
+   "safety": "made-up pages"
+  },
+  {
+   "id": "a-list-that-helps-others",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "for": "a new student in your school",
+      "t": "timetable, lunch menu, library, who to ask"
+     },
+     {
+      "for": "a grandparent who gets false messages from a bank",
+      "t": "the real sign-in page, its address typed with care from the bank’s letter, saved with a clear name"
+     },
+     {
+      "for": "a group that prepares a talk about bees",
+      "t": "five sources, each with one line: who wrote it, what it is good for"
+     },
+     {
+      "for": "somebody who learns to knit",
+      "t": "first stitches, a pattern, mending mistakes"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "on paper, make a list of five bookmarks for {for} | think of: {t}",
+   "ask": "write for each: the name you give it, one line why it is in, how often it is needed | put them in the order of use | which one could be out of date in a year? how would the reader notice? | why is a saved sign-in page safer than a link in a message? answer: it was made on the right page, nobody sent it | hand the list to a partner, or read it aloud as the reader",
+   "watch": [
+    {
+     "see": "ten bookmarks instead of five",
+     "means": "choosing is the work",
+     "next": "ask: which one would nobody miss?"
+    },
+    {
+     "see": "no reason beside them",
+     "means": "a bare list tells little",
+     "next": "add who made the page and when"
+    },
+    {
+     "see": "saves the sign-in page from a message",
+     "means": "then the bookmark guards nothing",
+     "next": "go there from the letter or the card, then save"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts"
+  }
+ ],
+ "left_out": {
+  "tabs or bookmarks": "browser-tabs-and-window-organization",
+  "using the star at all": "web-browser-basics",
+  "more true-or-false items": "24; more would repeat the same thought"
+ },
+ "sources": [
+  "https://support.google.com/chrome/answer/188842",
+  "https://support.google.com/chrome/answer/157179",
+  "https://support.google.com/chrome/answer/9845881",
+  "export and import: from memory; the page opened only links to it"
+ ],
+ "lines": {
+  "worth": "is this page worth a bookmark?",
+  "worth.y": "it will be opened again and is slow or risky to search for",
+  "worth.n": "it is done, out of date soon, or found again at once",
+  "worth.w1": "from your own bookmark you never land on a false copy",
+  "worth.w2": "it is a regular visit",
+  "worth.w3": "it is a regular visit with a long address",
+  "worth.w4": "you come back often",
+  "worth.w5": "they are slow to find",
+  "worth.w6": "it is needed later, and hard to find again",
+  "worth.w7": "you must find the very same pages",
+  "worth.w8": "an hour is too long for a second time",
+  "worth.w9": "it is rare, but long to find when needed",
+  "worth.w10": "they are needed again, with a long address",
+  "worth.w11": "you will be back eleven times",
+  "worth.w12": "it has the same address each week",
+  "worth.w13": "without the address it is lost",
+  "worth.w14": "you will check them more than once",
+  "worth.w15": "it is a daily visit",
+  "worth.w16": "tomorrow it is old",
+  "worth.w17": "a search finds it in a second",
+  "worth.w18": "once is enough for most jokes",
+  "worth.w19": "you know them",
+  "worth.w20": "nothing calls you back",
+  "worth.w21": "the list changes; save the good page instead",
+  "worth.w22": "the page is done; the shop sends a mail",
+  "worth.w23": "it is gone tomorrow",
+  "worth.w24": "it is read",
+  "worth.w25": "one is enough",
+  "worth.w26": "typing is just as quick",
+  "worth.w27": "nobody asked for it",
+  "worth.w28": "it is done",
+  "worth.w29": "a search finds it in a second",
+  "worth.w30": "never save it; close it and go there your own way",
+  "bm": "right or wrong?",
+  "bm.y": "a bookmark is an address with a name, kept in the browser",
+  "bm.n": "a bookmark holds only an address and a name",
+  "bm.w1": "the name is yours to choose",
+  "bm.w2": "the address stays, the page may go",
+  "bm.w3": "the address was saved, not the look",
+  "bm.w4": "each is one line of text",
+  "bm.w5": "it is only an address",
+  "bm.w6": "the browsers must share it through an account",
+  "bm.w7": "the list travels as a file",
+  "bm.w8": "only your note is gone",
+  "bm.w9": "they belong to the browser, not to one person",
+  "bm.w10": "they are stored apart",
+  "bm.w11": "the browser keeps bookmarks, as you asked",
+  "bm.w12": "some browsers use that word",
+  "bm.w13": "only the address is kept; for a copy, print it or save it as a file",
+  "bm.w14": "the page must be fetched",
+  "bm.w15": "the note stays in your browser",
+  "bm.w16": "they stay until you delete them",
+  "bm.w17": "sync must be on, and you must be signed in",
+  "bm.w18": "they are tiny; the cost is your searching",
+  "bm.w19": "you see the page as it is now",
+  "bm.w20": "it proves only that you saved it",
+  "bm.w21": "any page with an address of its own can be saved",
+  "bm.w22": "only your note has the new name",
+  "bm.w23": "only its place in your list changes",
+  "bm.w24": "these are two stores",
+  "bm.w25": "Folders can hold folders.",
+  "bm.w26": "Each page with its own address can be saved.",
+  "bm.w27": "The address decides, not the name.",
+  "bm.w28": "It only opens the address; the sign-in is another matter.",
+  "bm.w29": "An address opens no account.",
+  "bm.w30": "It keeps the old address, unless the site sends you on."
+ }
+}

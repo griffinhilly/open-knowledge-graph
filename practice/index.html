@@ -22,7 +22,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid
 .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin-bottom:16px; }
 .card header { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; margin-bottom:8px; }
 .card h3 { font-size:19px; line-height:1.3; }
-.card p { margin:8px 0; max-width:62ch; white-space:pre-line; }
+.card p { margin:8px 0; max-width:62ch; white-space:pre-line; overflow-wrap:anywhere; }
 .more { flex:none; min-height:44px; padding:8px 14px; border:1px solid var(--blue); border-radius:22px; background:none; color:var(--blue); font-size:15px; }
 .materials { color:var(--soft); }
 .say { background:var(--blue-soft); border-radius:10px; padding:12px 14px; font-size:18px; }
@@ -115,7 +115,7 @@ svg { display:block; width:100%; height:100%; }
 .digit { height:52px; border:1px solid var(--line); border-radius:12px; background:var(--card); font-size:26px; }
 .digit:active { background:var(--blue-soft); }
 .steps { list-style:none; padding:0; margin:0; font-size:22px; line-height:1.6; text-align:center; font-variant-numeric:tabular-nums; }
-.words { font-size:20px; line-height:1.35; color:var(--ink); }
+.words { font-size:20px; line-height:1.35; color:var(--ink); white-space:pre-line; }
 .show.words { text-align:center; } .show.words .words { font-size:26px; font-weight:600; }
 .mark { color:var(--blue); text-decoration:underline; text-underline-offset:.14em; text-decoration-thickness:.07em; }
 .frac { display:inline-flex; flex-direction:column; font-size:min(11vw,52px); line-height:1.1; text-align:center; color:var(--ink); } .frac span:first-child { border-bottom:3px solid currentColor; padding:0 .2em; }
@@ -170,6 +170,13 @@ svg { display:block; width:100%; height:100%; }
 .big { font-size:120px; line-height:1; }
 .summary { margin:0 auto 30px; max-width:520px; width:92%; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; font-size:16px; }
 .summary p { margin-top:8px; }
+/* ages 11 to 15: formulas, drawings to scale, a pad with more signs (engine/faces.js) */
+.math { text-align:center; line-height:1.6; font-variant-numeric:tabular-nums; } .math > div { white-space:nowrap; } .fr { display:inline-flex; flex-direction:column; vertical-align:middle; font-size:.72em; line-height:1.15; text-align:center; margin:0 .12em; } .fr span:first-child { border-bottom:1.5px solid currentColor; padding:0 .15em; }
+.sketch .curve { fill:none; stroke:var(--blue); stroke-width:2.2; stroke-linejoin:round; stroke-linecap:round; } .sketch .curve.two { stroke:#b8590f; } .sketch .curve.dash { stroke-dasharray:6 5; stroke-linecap:butt; } .half { fill:var(--blue); opacity:.22; } .ring { fill:var(--card); stroke:var(--blue); stroke-width:2.2; } .num.small { font-size:8.5px; paint-order:stroke; stroke:var(--bg); stroke-width:2.5px; stroke-opacity:.85; } .sketch .num.big { font-size:11.5px; }
+.show.sketch { max-width:min(88vw,360px); } .show.sketch svg { height:auto; max-height:29vh; } .reads .show.sketch ~ .pad { gap:6px; } .reads .show.sketch ~ .pad .digit { height:min(42px,5.4vh); } .reads:has(.show.sketch) .go, .reads:has(.show.pairs) .go { width:64px; height:64px; } .reads:has(.show.sketch) .caption { font-size:18.5px; line-height:1.3; } .show.intline, .show.rays { max-width:480px; } .opt .sketch { height:auto; }
+.opts.graphs, .opts.four.graphs { grid-template-columns:repeat(2,1fr); max-width:min(88vw,400px,58vh); gap:8px; } .opts.graphs .opt { aspect-ratio:1; padding:4px; min-height:0; } .opts.lines, .opts.four.lines { grid-template-columns:1fr; } .opts.lines .opt .sketch { width:100%; max-width:300px; max-height:48px; display:block; margin:auto; } .reads .opts.tight { gap:6px; max-width:320px; } .reads .opts.tight .opt { min-height:44px; padding:6px; }
+.pairs, .matrix, .stems { margin:auto; border-collapse:collapse; font-size:min(24px,3vh); font-variant-numeric:tabular-nums; } .pairs th, .pairs td { padding:2px 18px; text-align:right; } .pairs tr:first-child th { border-bottom:1.5px solid var(--ink); } .pairs td + td, .pairs th + th { border-left:1.5px solid var(--ink); } .matrix { margin:0; border-collapse:separate; border-spacing:0; border:solid var(--ink); border-width:0 2px; border-radius:12px; } .matrix td { padding:2px 9px; text-align:right; } .matrices { display:flex; align-items:center; justify-content:center; gap:10px; font-size:24px; } .stems th { padding:1px 12px; border-right:1.5px solid var(--ink); text-align:right; } .stems td { padding:1px 12px; text-align:left; }
+.pad.wide { width:min(92vw,400px); gap:7px; } .pad.wide .sign { background:var(--blue-soft); }
 @media (prefers-reduced-motion:no-preference) { .sounding { transition:transform .12s; } }
 </style>
 </head>
@@ -180,6 +187,11 @@ svg { display:block; width:100%; height:100%; }
 <script src="engine/numbers.js"></script>
 <script src="engine/drawings.js"></script>
 <script src="engine/charts.js"></script>
+<script src="engine/algebra.js"></script>
+<script src="engine/equations.js"></script>
+<script src="engine/figures.js"></script>
+<script src="engine/geometry.js"></script>
+<script src="engine/faces.js"></script>
 <script src="runner.js"></script>
 </body>
 </html>

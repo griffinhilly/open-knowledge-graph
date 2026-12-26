@@ -1,0 +1,202 @@
+{
+ "title": "Troubleshooting and getting help",
+ "intro": "You are learning to find a fault step by step, and to know when to stop or ask.",
+ "errors": {
+  "restart-is-superstition": {
+   "means": "You may be taking the restart for a joke because it sounds too simple.",
+   "next": "Ask what is different afterwards."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  },
+  "restart-heals-all": {
+   "means": "You may be hoping that a restart mends anything.",
+   "next": "Ask whether the cause is in working memory or stored."
+  },
+  "loses-the-trace": {
+   "means": "You may be clicking the message away, or restarting before noting anything.",
+   "next": "Photograph it or write it down first."
+  },
+  "gives-up-at-once": {
+   "means": "You may be handing over what is easy to test yourself.",
+   "next": "Try the harmless test first."
+  },
+  "guesses-on": {
+   "means": "You may be trying things without a reason.",
+   "next": "Ask what you will know after the step."
+  },
+  "goes-on-in-danger": {
+   "means": "You may be going on where you should stop.",
+   "next": "Ask what is the worst that can happen now."
+  }
+ },
+ "tasks": {
+  "does-a-restart-help": {
+   "title": "Does a restart help?",
+   "about": "This checks that you can tell what a restart mends, and what to save first."
+  },
+  "what-now": {
+   "title": "What now?",
+   "about": "This checks that you can choose a sensible next step when something fails."
+  },
+  "the-log": {
+   "title": "The log",
+   "materials": "paper, a pencil",
+   "setup": "The case: {s}",
+   "say": "Make four columns: time, tried, happened, rules out. Fill in what you know. Plan three tests, quick and harmless first. For each, write what a yes and a no would mean. A partner invents the results, or toss a coin. Fill them in. One way:\n{a}\nWhere would a reader ask back? What would make you stop and hand it over?",
+   "safety": "Do this on paper. Open, unplug or repair nothing.",
+   "watch": [
+    {
+     "see": "If your last column stays empty:",
+     "means": "Then the test was a guess.",
+     "next": "Say what you will know after it."
+    },
+    {
+     "see": "If you begin with the most work:",
+     "means": "Reinstalling a program teaches little.",
+     "next": "Find the test that takes ten seconds."
+    },
+    {
+     "see": "If you write only what failed:",
+     "means": "What works rules out just as much.",
+     "next": "Add one thing that works."
+    },
+    {
+     "see": "If one line holds two changes:",
+     "means": "Then you cannot know which one helped.",
+     "next": "Make two lines of it."
+    }
+   ],
+   "values": {
+    "the printer prints nothing; it is on; the laptop says “offline”; yesterday it worked; in the evening somebody moved the router": "The printer prints nothing, though it is on. The laptop says “offline.” Yesterday it worked. In the evening somebody moved the router.",
+    "what has changed? the router: so first look whether the printer is in the Wi-Fi": "The router has changed place. So first check whether the printer is on the Wi-Fi.",
+    "videos have no sound, songs do; it began after a visit from a cousin": "Videos have no sound, but songs do. It began after a cousin’s visit.",
+    "sound works in general: look at the video player, perhaps it is only muted": "Sound works in general. Check the video player, which may only be muted.",
+    "the laptop is slow every Monday, on other days it is fast": "The laptop is slow every Monday and fast on other days.",
+    "something runs on Mondays: look at the list of what is running": "Something runs on Mondays. Look at the list of running programs.",
+    "a USB drive is not found on the left socket; another drive is found there": "A USB drive is not found in the left socket, but another drive is.",
+    "the socket is fine: so the drive; try it in a second computer, if its owner agrees": "The socket is fine, so suspect the drive. Try it in a second computer if its owner agrees."
+   }
+  },
+  "go-on-or-hand-over": {
+   "title": "Go on or hand over?",
+   "materials": "a pencil",
+   "setup": "The case: {c}",
+   "say": "Ask four things: Can somebody get hurt? Can something that exists only once be lost? Whose is it? What is it worth in money and hours? Decide: go on, hand over or stop at once. Argue against yourself. Compare:\n{v}\nTo whom do you hand over, in which three sentences? Change one fact so your decision turns round.",
+   "safety": "With heat, smoke, a smell or a swollen battery, get away and tell a grown-up.",
+   "watch": [
+    {
+     "see": "If you want to try everything first:",
+     "means": "Curiosity is good, but the device may break.",
+     "next": "Ask what happens if a try costs the recipes."
+    },
+    {
+     "see": "If you hand over everything:",
+     "means": "That is safe, but you learn nothing.",
+     "next": "Name a harmless test you could do first."
+    },
+    {
+     "see": "If you look only at the device’s price:",
+     "means": "Files, time and danger count too.",
+     "next": "Say what no money could bring back."
+    },
+    {
+     "see": "If you stop at once with the hot charger:",
+     "means": "That is just right.",
+     "next": "Say whom you tell first."
+    }
+   ],
+   "values": {
+    "a grandmother’s laptop shows a black screen; her recipes, sixty years, are only on it": "A grandmother’s laptop shows a black screen. Sixty years of her recipes are only on it.",
+    "hand over: the files are worth more than the laptop, and each try can cost them; say to the shop: files first": "Hand it over. The files are worth more than the laptop, and each try risks them. Tell the shop: files first.",
+    "your own old mouse clicks twice; a new one costs eight dollars": "Your own old mouse clicks twice. A new one costs eight dollars.",
+    "look for the setting of the double-click, then a new mouse: more is not worth it": "Check the double-click setting, then buy a new mouse. More is not worth it.",
+    "the charger of the tablet gets very hot and smells": "The tablet’s charger gets very hot and smells.",
+    "stop at once and tell a grown-up; nobody uses it again: no more tests": "Stop at once and tell a grown-up. Nobody uses it again, and there are no more tests.",
+    "a program on the school laptop asks for a key; a video offers one for free": "A program on the school laptop asks for a key. A video offers one for free.",
+    "hand over: the school has the right one; the free one is stolen or a trap": "Hand it over, since the school has the right key. The free one is stolen or a trap."
+   }
+  }
+ },
+ "lines": {
+  "boot": "Think of what a restart changes. What is right here? Tap one. Then tap the check mark.",
+  "boot.y": "Something got stuck while running, and a restart begins it anew.",
+  "boot.n": "The cause is stored, broken or outside, so it stays.",
+  "boot.f": "A restart would take away something you still need.",
+  "boot.w1": "Working memory fills up over time.",
+  "boot.w2": "The part of the system that handles sound may have stopped.",
+  "boot.w3": "A leftover of the program is still running.",
+  "boot.w5": "The new files are used only after the restart.",
+  "boot.w6": "The restart starts the printing queue anew.",
+  "boot.w7": "The part that handles Wi-Fi starts anew.",
+  "boot.w9": "The files are still there after a restart.",
+  "boot.w11": "The word is stored that way.",
+  "boot.w12": "The cause is on another computer.",
+  "boot.w13": "Settings are stored, so they stay.",
+  "boot.w14": "The lock is the same afterwards.",
+  "boot.w16": "Look in the trash, not at the power button.",
+  "boot.w17": "Try “Save,” or copy the text by hand or as a photo.",
+  "boot.w18": "Take a photo first, because nobody remembers such a number.",
+  "boot.w19": "Save if the menu allows it.",
+  "boot.w20": "Copy your answers first, since a new start empties the form.",
+  "boot.w21": "Ask your brother, because it is his work.",
+  "boot.w22": "Let it finish, since the sound can wait.",
+  "boot.w23": "The next chance may be a week off, so note time and words.",
+  "boot.w24": "Stop and save the recording first.",
+  "trace.i1": "What do you know now? Tap one. Then tap the check mark.",
+  "trace.i1.why": "Next, check whether it happens with another file too.",
+  "trace.i2": "Where do you look? Tap one. Then tap the check mark.",
+  "trace.i2.why": "Make a copy of the file before you try anything on it.",
+  "trace.i3": "What does it tell you to do? Tap one. Then tap the check mark.",
+  "trace.i3.why": "Keep the window open, since your text is in it.",
+  "trace.i4": "What kind of cause is that? Tap one. Then tap the check mark.",
+  "trace.i4.why": "Ask the owner, and do not look for a way around it.",
+  "trace.i5": "What do you do now? Tap one. Then tap the check mark.",
+  "trace.i5.why": "Each start can cost files, so think of the photos first.",
+  "trace.i6": "What do you do now? Tap one. Then tap the check mark.",
+  "trace.i6.why": "A swollen battery can catch fire, so do not press or charge it.",
+  "trace.i7": "Which question brings most? Tap one. Then tap the check mark.",
+  "trace.i7.why": "It may be an update, a program, a cable or another person.",
+  "trace.i8": "What do you do before the fifth change? Tap one. Then tap the check mark.",
+  "trace.i8.why": "Otherwise you add four new faults, so write down each change.",
+  "trace.i9": "What have you ruled out? Tap one. Then tap the check mark.",
+  "trace.i9.why": "Next, check whether other headphones work on the laptop.",
+  "trace.i10": "Where is the fault? Tap one. Then tap the check mark.",
+  "trace.i10.why": "The first headphones take the fault along with them.",
+  "trace.i11": "Which one do you press first? Tap one. Then tap the check mark.",
+  "trace.i11.why": "Take a photo too, without private things on the screen.",
+  "trace.i12": "What does a real message never do? Tap one. Then tap the check mark.",
+  "trace.i12.why": "The FTC says so. Close the browser, or restart if that fails, and tell a grown-up.",
+  "trace.i13": "What do you look for? Tap one. Then tap the check mark.",
+  "trace.i13.why": "It may be a planned scan or a copy to online storage.",
+  "trace.i14": "What must be sure before the owner does that? Tap one. Then tap the check mark.",
+  "trace.i14.why": "It wipes everything, so never do it on another’s device.",
+  "trace.i15": "What does that tell you? Tap one. Then tap the check mark.",
+  "trace.i15.why": "In Windows, Task Manager shows how much memory each program uses.",
+  "trace.i16": "What is the likely cause? Tap one. Then tap the check mark.",
+  "trace.i16.why": "German and English keyboards differ in just this.",
+  "trace.i17": "What is right? Tap one. Then tap the check mark.",
+  "trace.i17.why": "Liquid and current are risky, so a grown-up decides about power.",
+  "trace.i18": "What was it? Tap one. Then tap the check mark.",
+  "trace.i18.why": "One thing changed, so you learned one thing.",
+  "trace.i19": "What helps now? Tap one. Then tap the check mark.",
+  "trace.i19.why": "The exact words are the shortest way.",
+  "trace.i20": "What do you do? Tap one. Then tap the check mark.",
+  "trace.i20.why": "It is not yours, and parts inside can hurt you.",
+  "trace.i21": "Which test could prove your friend wrong? Tap one. Then tap the check mark.",
+  "trace.i21.why": "A photo of 12 MB simply takes longer than a text of 12 KB.",
+  "trace.i22": "Is it the working memory? Tap one. Then tap the check mark.",
+  "trace.i22.why": "A repair shop can change the battery.",
+  "trace.i23": "What is wise? Tap one. Then tap the check mark.",
+  "trace.i23.why": "Use another device, the library or your hand, and tell the teacher.",
+  "trace.i24": "What do you write into your log? Tap one. Then tap the check mark.",
+  "trace.i24.why": "If it comes back, you can begin from there.",
+  "boot.x1": "The part of the system that handles wireless devices may be stuck.",
+  "boot.x2": "Something left over in the working memory may be stuck.",
+  "boot.x3": "No restart fills the ink.",
+  "boot.x4": "The dust is still there afterwards, so tell the owner.",
+  "boot.x5": "The restart would close the program, so save the film first.",
+  "boot.x6": "Write the time down, or take a photo, before it is gone."
+ }
+}

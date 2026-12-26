@@ -1,0 +1,178 @@
+{
+ "title": "Prewriting and Idea Generation",
+ "intro": "You are learning what to do before the first draft, your first try at a text. You gather, group, choose and order, one job at a time.",
+ "errors": {
+  "misses-the-point": {
+   "means": "Many notes may look like a finished plan. A main point is missing.",
+   "next": "Say what all these notes add up to."
+  },
+  "misses-the-example": {
+   "means": "The claim may sound right, but nothing shows it.",
+   "next": "Ask “For example?”, “When?” and “Who?”"
+  },
+  "misses-the-order": {
+   "means": "Only the order is missing. You may be looking for more notes out of habit.",
+   "next": "Check for a point and examples; if both are there, look at the order."
+  },
+  "moves-a-note-that-fits": {
+   "means": "This note belongs on the branch, though it may look unusual.",
+   "next": "Read the branch name and then the note as one sentence."
+  }
+ },
+ "tasks": {
+  "what-is-still-missing": {
+   "title": "What is still missing?",
+   "about": "You find whether a plan lacks a point, an example or an order."
+  },
+  "which-note-sits-wrong": {
+   "title": "Which note sits wrong?",
+   "about": "You find the note that is on the wrong branch of a map."
+  },
+  "from-topic-to-five-lines": {
+   "title": "From a topic to five lines",
+   "materials": "paper and a pencil; small slips of paper help",
+   "setup": "The topic: {t}.",
+   "say": "1. Gather: write ten notes in five minutes, one per slip. Silly ones count.\n2. Group the slips that belong together, and name each group.\n3. Choose a group that you would like to tell somebody about.\n4. Write what this group shows in one sentence.\n5. Put three slips in a row. Say why the first goes first.\n6. Write the plan: point, first, then, last, end.\nSay or sign the plan in one minute. Where you get stuck, you need a note.",
+   "watch": [
+    {
+     "see": "If you stop at four notes:",
+     "means": "The easy ones are gone, and good ones often come later.",
+     "next": "Ask when, where and who hates it."
+    },
+    {
+     "see": "If your groups are “good” and “bad”:",
+     "means": "That cut works for nearly everything.",
+     "next": "Try another: by place, by person or by time."
+    },
+    {
+     "see": "If you like a slip that fits nowhere:",
+     "means": "It can serve another text.",
+     "next": "Write it on a list for later."
+    },
+    {
+     "see": "If you want to write at once:",
+     "means": "That is fine, since some people sort afterward.",
+     "next": "Write, then pull the slips out of the draft."
+    }
+   ]
+  },
+  "two-tools-one-topic": {
+   "title": "Two tools, one topic",
+   "materials": "paper, a pencil and a timer",
+   "setup": "The topic: {t}.\nTool 1: {a}.\nTool 2: {b}.",
+   "say": "Use tool 1 for four minutes. Take a short break. Then use tool 2 for four minutes.\nCount the notes from each.\nRing the notes that surprised you.\nWhich tool gave more notes, and which gave better ones?\nThe second tool came when you were warm. How would you make the test fairer?\nWrite one line: “Next time I begin with ..., because ...”\nSomebody says: “The map is the best tool for everybody.” What finding would speak against that?",
+   "watch": [
+    {
+     "see": "If both tools gave the same notes:",
+     "means": "The topic may be small.",
+     "next": "Take another topic and swap the order."
+    },
+    {
+     "see": "If the first tool wins by number:",
+     "means": "More is not the same as better.",
+     "next": "Look at the ringed notes."
+    },
+    {
+     "see": "If you dislike one tool:",
+     "means": "That is good to know.",
+     "next": "Use it once more in a month, then decide."
+    },
+    {
+     "see": "If writing by hand is slow or hard for you:",
+     "means": "The tool should fit you.",
+     "next": "Type, draw or record instead."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "lack.p1": "The scenes are there, but no sentence says what they show.",
+  "lack.p2": "The notes are there, but “bridges” is only a topic.",
+  "lack.p3": "The facts are there, but no sentence answers “So what?”",
+  "lack.p4": "The photos and dates are there, but no sentence says what they show.",
+  "lack.p5": "The events are there, but no sentence says why they matter.",
+  "lack.p6": "The day is there, but no sentence says what it means.",
+  "lack.p7": "The facts are there, but no sentence says what the comparison is for.",
+  "lack.p8": "The notes are there, but no sentence joins them.",
+  "lack.p9": "The stories are there, but she has not chosen what they show.",
+  "lack.p10": "The witnesses are there, but no sentence says what he concludes.",
+  "lack.p11": "The numbers are there, but no sentence uses them.",
+  "lack.p12": "The quotes are there, but “many things” is no main idea.",
+  "lack.e1": "The point is there, but nobody is shown being unfriendly.",
+  "lack.e2": "The point is there, but no table is shown.",
+  "lack.e3": "The point is there, but “everybody knows” shows nothing.",
+  "lack.e4": "The point is there, but no brave moment is shown.",
+  "lack.e5": "The point is there, but no game is shown.",
+  "lack.e6": "The point is there five times, but nothing of the lake is shown.",
+  "lack.e7": "The point is there, but no map that lies is shown.",
+  "lack.e8": "The point is there, but nothing shows why trains are better.",
+  "lack.e9": "The point is there three times, but no clever cat is shown.",
+  "lack.e10": "The point is there, but exclamation marks show nothing.",
+  "lack.e11": "The point is there, but no saved life is shown.",
+  "lack.e12": "The point is there, but nothing shows what the storm did.",
+  "lack.o1": "The claim and the cases are there, but they jump about.",
+  "lack.o2": "The cards are all there, but they lie in no row.",
+  "lack.o3": "The point and the proof are there, but the answer comes before its question.",
+  "lack.o4": "The steps are all there, but the oven comes too late.",
+  "lack.o5": "The point and the stories are there, but no story has its place yet.",
+  "lack.o6": "The claim and the count are there, but the number comes before the thing counted.",
+  "lack.o7": "The reasons and examples are there, but they are not side by side.",
+  "lack.o8": "The three parts are there, but the end stands in the middle.",
+  "lack.o9": "The claim and the proofs are there, but the answer comes before the objection.",
+  "lack.o10": "The result and the measurements are there, but they stand in the order of finding.",
+  "lack.o11": "The point and the proof are there, but the explanation comes too late.",
+  "lack.o12": "The paragraphs are all there, but none leads to the next.",
+  "lack": "Somebody is planning a text. What do they lack now?",
+  "lack.p": "There is material, but no sentence that says what it shows.",
+  "lack.e": "There is a point, but nothing one could see or count.",
+  "lack.o": "Point and examples are there, but not in a row that a reader can follow.",
+  "branch.i1": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i1.why": "Names are not something that rain does.",
+  "branch.i2": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i2.why": "A clock tower is a sight, no reason to move.",
+  "branch.i3": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i3.why": "Why somebody writes is another branch.",
+  "branch.i4": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i4.why": "A smell is not a sound.",
+  "branch.i5": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i5.why": "The view is a reward.",
+  "branch.i6": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i6.why": "The view costs nothing.",
+  "branch.i7": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i7.why": "Flour is a thing.",
+  "branch.i8": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i8.why": "That is how things are, not a reason for the change.",
+  "branch.i9": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i9.why": "Eggs have nothing to do with hunting.",
+  "branch.i10": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i10.why": "A meeting is a gain or an event, no loss.",
+  "branch.i11": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i11.why": "Where salt is found is not a use.",
+  "branch.i12": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i12.why": "A place on the map is not a deed.",
+  "branch.i13": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i13.why": "The opening did not make it fall.",
+  "branch.i14": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i14.why": "That says when, not how to help.",
+  "branch.i15": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i15.why": "Clapping comes at the end.",
+  "branch.i16": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i16.why": "There they differ.",
+  "branch.i17": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i17.why": "Room for cars speaks for it.",
+  "branch.i18": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i18.why": "A snowman stands when winter is there.",
+  "branch.i19": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i19.why": "Patience is not a tool that lies on the table.",
+  "branch.i20": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i20.why": "That is known already.",
+  "branch.i21": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i21.why": "A shout is heard, not seen.",
+  "branch.i22": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i22.why": "Who wins is no rule.",
+  "branch.i23": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i23.why": "The sender did not make it late.",
+  "branch.i24": "One note sits on the wrong branch of this map. Which one?",
+  "branch.i24.why": "Clothes are no gift of the forest."
+ }
+}

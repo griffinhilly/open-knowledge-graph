@@ -1,0 +1,174 @@
+{
+ "title": "What a verb needs",
+ "intro": "You are learning what many verbs need after them, and what job those words do.",
+ "errors": {
+  "object-and-result-mixed-up": {
+   "means": "Both kinds of words can stand after the object.",
+   "next": "Put “is” between them. “The cook is a cake”? “The cook is captain”?"
+  },
+  "sees-a-link": {
+   "means": "You may be looking at the last word only.",
+   "next": "Check for another person or thing between the verb and the last words."
+  },
+  "result-read-as-gift": {
+   "means": "You may be looking for somebody who gets something.",
+   "next": "Put “to be” between them: “they called him to be a hero.”"
+  },
+  "misses-the-link": {
+   "means": "You may be taking each noun after a verb as an object.",
+   "next": "Put “is” in the place of the verb. Is it still true?"
+  },
+  "sense-without-pattern": {
+   "means": "Each verb goes its own way, and other languages go other ways.",
+   "next": "Say it with “me” and “it.” Does your verb allow that?"
+  },
+  "pattern-without-sense": {
+   "means": "You may be listening to the sound only.",
+   "next": "Ask what happens in the scene."
+  }
+ },
+ "tasks": {
+  "what-do-the-last-words-do": {
+   "title": "What do the last words do?",
+   "about": "This checks that you can tell which of three jobs the last words do."
+  },
+  "which-verb-lets-you": {
+   "title": "Which verb fits?",
+   "about": "This checks that you can choose the verb that fits the pattern."
+  },
+  "call-me-a-taxi": {
+   "title": "Call me a taxi",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "An old kind of joke:\n{j}",
+   "say": "Tell the joke to a partner, or say both voices aloud.\nWrite the two senses in plain words: {w}.\nIn which one does somebody get something? In which one do the last words tell what somebody is?\nDraw both pictures.\nNow build your own joke on this line:\n“{n}”\nExplain in two sentences why this kind of joke works on paper with verbs such as “call,” “make” or “find.”",
+   "watch": [
+    {
+     "see": "If you laugh but cannot say why:",
+     "means": "The ear is quicker than the explanation.",
+     "next": "Put “is” between the last two words, as in “you are a taxi.”"
+    },
+    {
+     "see": "If you think that one of the senses is wrong grammar:",
+     "means": "Both are right, and that is why the joke works.",
+     "next": "Write a scene in which the silly one is meant."
+    },
+    {
+     "see": "If your new joke needs a long explanation:",
+     "means": "The second sense lies too far away.",
+     "next": "Try a thing that could also be a name."
+    },
+    {
+     "see": "If nobody laughs:",
+     "means": "A joke is hard to test on paper.",
+     "next": "Change the answer, not the question."
+    }
+   ]
+  },
+  "atlas-of-one-verb": {
+   "title": "An atlas of one verb",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A verb with many lives: “{v}”",
+   "say": "Collect sentences with “{v}” for one day, from a book, a sign, a song or a talk. Aim at eight.\nSort them by what follows the verb: nothing, one thing or two things. Make groups for an object complement (a word about the object) and for other cases.\nCompare your groups with these:\n{p}\nGive each group a short name and a tiny drawing.\nWhich group did you never notice before? Which one would puzzle a learner of English, and why?\nWrite one sentence that fits into two of your groups, or explain why there is none.",
+   "watch": [
+    {
+     "see": "If you sorted by the sense only:",
+     "means": "That makes another good atlas.",
+     "next": "Cover the words and look at the order: verb, thing, word about it."
+    },
+    {
+     "see": "If you find a group that is not in the list:",
+     "means": "You are very likely right, since such verbs have more.",
+     "next": "Name it and look it up."
+    },
+    {
+     "see": "If most of your finds belong to one group:",
+     "means": "That is normal, since one use is the everyday one.",
+     "next": "Look in a dictionary, where the examples often stand in groups."
+    },
+    {
+     "see": "If you put “make up” or “leave out” into the list:",
+     "means": "With a particle it is another verb.",
+     "next": "Put them on a page of their own."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "Look at the words in capitals: what is their job in the sentence? Tap one. Then tap the check mark.",
+  "kind.g": "The verb has two objects: an indirect one, who gets something, and this direct one, what they get.",
+  "kind.r": "The verb has an object, and these words tell what that object is, is called or becomes.",
+  "kind.s": "The verb links, as “be” does, and these words tell what the subject is, is like or becomes.",
+  "verb.i1": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i1.why": "“Tell somebody something”; “explain something to somebody.”",
+  "verb.i2": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i2.why": "“Explain something to somebody”; “inform somebody of something.”",
+  "verb.i3": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i3.why": "“Put something somewhere”; “give somebody something”; “thank somebody.”",
+  "verb.i4": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i4.why": "“Fill something with something”; “pour something into something.”",
+  "verb.i5": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i5.why": "“Tell somebody that”; “say that, or say to somebody that.”",
+  "verb.i6": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i6.why": "“Say that”; “tell somebody that”; “speak to somebody.”",
+  "verb.i7": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i7.why": "“Make somebody something.”",
+  "verb.i8": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i8.why": "“Thank somebody for something.”",
+  "verb.i9": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i9.why": "“Give somebody something.”",
+  "verb.i10": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i10.why": "“Make somebody do”; “cause somebody to do.”",
+  "verb.i11": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i11.why": "“Cause somebody to do”; “make somebody do, without to.”",
+  "verb.i12": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i12.why": "“Let somebody do”; “allow somebody to do.”",
+  "verb.i13": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i13.why": "“Ask somebody to do”; “let somebody do, without to.”",
+  "verb.i14": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i14.why": "“Agree to a plan”; “accept a plan.”",
+  "verb.i15": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i15.why": "“Accept something”; “consent to it”; “object to it.”",
+  "verb.i16": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i16.why": "“Resemble somebody”; “look like somebody.”",
+  "verb.i17": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i17.why": "“Look alike”; “resemble somebody”; “copy somebody.”",
+  "verb.i18": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i18.why": "“Warn somebody of something”; “explain something to somebody.”",
+  "verb.i19": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i19.why": "“Show something to somebody”; “warn somebody of something.”",
+  "verb.i20": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i20.why": "“Remind somebody of something”; “mention something to somebody.”",
+  "verb.i21": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i21.why": "“Mention something to somebody”; “remind somebody of something.”",
+  "verb.i22": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i22.why": "“Await something”; “wait for something”; “hope for something.”",
+  "verb.i23": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i23.why": "“Wait for something”; “await something”; “expect something.”",
+  "verb.i24": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i24.why": "“Smell of something.”",
+  "verb.i25": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i25.why": "“Rob somebody of something”; “steal something from somebody.”",
+  "verb.i26": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i26.why": "“Steal something from somebody”; “rob somebody of something.”",
+  "verb.i27": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i27.why": "“Tap on something”; “touch something”; “break something.”",
+  "verb.i28": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i28.why": "“Touch something”; “listen at it”; “look at it.”",
+  "verb.i29": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i29.why": "“Do somebody a favor”; “make somebody a cake.”",
+  "verb.i30": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i30.why": "“Bake somebody something”; “thank somebody”; “help somebody.”",
+  "verb.i31": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i31.why": "“Choose somebody as something”; “call somebody something.”",
+  "verb.i32": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i32.why": "“Call somebody something”; “regard or see somebody as something.”",
+  "verb.i33": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i33.why": "“Hope that you will”; “want you to win.”",
+  "verb.i34": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i34.why": "“Want somebody to do”; “hope that somebody will.”",
+  "verb.i35": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i35.why": "“Keep somebody from doing”; “tell somebody to do”; “let somebody do.”",
+  "verb.i36": "Which verb fits the sense and the pattern in school English? Tap one. Then tap the check mark.",
+  "verb.i36.why": "“Forbid somebody to do”; “keep or prevent somebody from doing.”"
+ }
+}

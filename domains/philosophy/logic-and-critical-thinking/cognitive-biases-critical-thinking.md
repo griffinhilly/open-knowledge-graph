@@ -20,53 +20,90 @@ status: validated
 # Cognitive Biases and Critical Thinking
 
 ## Core Idea
-Cognitive biases are systematic patterns in human information processing that lead to reasoning errors. Confirmation bias (seeking confirming evidence), availability heuristic (overweighting easily recalled information), and anchoring bias (fixating on initial information) are common. Recognizing these patterns helps us reason more carefully.
+A bias is a tilt: the judgments of many people go wrong in the same direction. A number you just met pulls your estimate toward it, which is called anchoring. What comes to mind easily seems frequent, which is called availability. We collect what fits our view and overlook the rest, which is confirmation bias. Knowing these names is not enough, so use a fixed step, such as counting or asking what would prove you wrong.
+
+## How It's Best Learned
+You can work alone or with any partner.
+
+1. Before you look up a number, write your own estimate. Then look.
+2. Pick a claim you believe, such as “my bus is usually late.”
+3. Write down what you would expect to see if the claim were wrong.
+4. Count every case for a week, also the dull ones.
+5. Make up a rule for three numbers. Then list rows that your first guess would forbid, and test one.
+6. Argue for the other side for two minutes, as well as you can.
+7. Next time a number comes first, such as a price before a sale, say what you would have guessed without it.
+
+If you are stuck, ask: “What would I see if I were wrong?” Then go and look for just that.
+
+## Common Misconceptions
+- People who know the names of the biases are safe from them. Knowing a name changes little; a step that you take helps.
+- “Only careless people lean like this.” Careful people do too, and a tilt shows up in the averages of many.
+- A test that says yes proves your guess. A wider rule may say yes to the same test, so also try what your guess forbids.
+- Every famous finding about biases is solid. Some did not hold up when other researchers repeated them.
 
 ## Questions
 
 ```yaml
-- question: "You evaluate two structurally identical arguments — one supporting a policy you already believe in, one opposing it. Research on confirmation bias predicts you will most likely:"
+- question: "You think that a hidden rule is: even numbers. 4, 10 and 22 have all been allowed. What should you test next?"
   type: multiple-choice
   options:
-    - "Rate both arguments equally, since their logical structure is identical"
-    - "Rate the argument against your position as stronger, since you'd want to consider counterarguments"
-    - "Find the argument supporting your position more logically compelling, applying more generous standards to it"
-    - "Find both arguments weaker, because you'd scrutinize any argument about a topic you care about"
-  answer: 2
-  explanation: "Confirmation bias causes us to apply asymmetric scrutiny: generous evaluation for arguments that confirm what we already believe, harsh scrutiny for arguments that challenge it. This happens even when the logical structure is identical. This is why 'I'll just evaluate arguments on their merits' is not a reliable safeguard — the bias operates below the level of conscious deliberation, shaping what feels compelling before we reason explicitly."
+    - "16, because your idea says yes to it"
+    - "7, because your idea says no to it"
+    - "100, because it is much larger"
+    - "4 again, in case of a mistake"
+  answer: 1
+  explanation: "If 7 is allowed too, your idea is too narrow. Your idea and many wider rules would say yes to 16, to 100 and to another try with 4."
 
-- question: "A person refuses to fly after seeing dramatic media coverage of several plane crashes, but readily drives long distances. Which bias best explains this judgment?"
+- question: "Two groups estimate the length of a river. Group 1 was first asked: longer than 200 miles? Group 2: longer than 5,000 miles? What do big studies of this kind find?"
   type: multiple-choice
   options:
-    - "Anchoring bias — their estimate of flight risk was anchored to the first crash they heard about"
-    - "Confirmation bias — they selectively sought out information confirming that flying is dangerous"
-    - "Availability heuristic — vivid, easily recalled plane crashes inflate their perceived probability of crashing"
-    - "This is rational risk assessment — the media coverage reflects actual statistical danger"
-  answer: 2
-  explanation: "The availability heuristic causes probability judgments to be driven by how easily examples come to mind, not by actual base rates. Plane crashes are dramatic, heavily covered, and vivid — they're highly 'available.' Car accidents are statistically far more likely to kill you per mile traveled, but they're mundane and forgettable. The heuristic makes the rarer event feel more probable because it's more mentally accessible."
+    - "Both groups give the same average"
+    - "Group 2 gives higher estimates on average"
+    - "Group 1 gives higher estimates, to make up for the low number"
+    - "Everybody in group 2 says about 5,000"
+  answer: 1
+  explanation: "The number in the question pulls the estimates toward it, also when it says nothing about the river. It is a difference of averages, and some people are not pulled."
 
-- question: "Being aware that confirmation bias exists reliably protects you from its influence when you evaluate arguments about topics you care about."
+- question: "Once you know about confirmation bias, it no longer affects you."
   type: true-false
   answer: false
-  explanation: "The explainer is explicit: 'Recognizing the pattern is not the same as overcoming it.' Awareness is the indispensable first step, but knowledge of the bias doesn't neutralize it automatically. You can understand confirmation bias in detail and still unconsciously apply harsher scrutiny to arguments you dislike. Active countermeasures — like deliberately constructing the strongest possible case against your own position (steelmanning) — are required, and even then the bias isn't fully eliminated."
+  explanation: "Knowing the name changes little by itself. What helps is a step that you really take, such as looking for the best case against your view."
 
-- question: "Because cognitive biases are systematic rather than random, they are more predictable and therefore more exploitable by people who understand them."
+- question: "If a study finds a bias on average, every person in the study showed it."
   type: true-false
-  answer: true
-  explanation: "Systematic means the errors are directional and predictable — they reliably tilt judgment a certain way. This makes them dangerous precisely because they don't feel like errors; they feel like normal reasoning. And because the direction of the error is predictable, advertisers, politicians, and negotiators can deliberately engineer situations to exploit them. A negotiator who names an extreme first offer exploits anchoring. A politician who invokes vivid anecdotes rather than statistics exploits the availability heuristic. Random errors average out; systematic biases don't, and they can be weaponized."
+  answer: false
+  explanation: "An average can move although many people were not pulled at all. So you cannot say of one person that the study proves a bias in them."
 
-- question: "Why is the fact that cognitive biases are systematic (rather than random) both their most important characteristic and their most dangerous feature?"
+- question: "Kai says: “The bus is always late.” How could he find out whether that is so, and what might fool him?"
   type: short-answer
-  answer: "Systematic means the errors are predictable and directional — not noise, but consistent tilts in a particular direction. This is important because it makes the biases identifiable and studyable. It's dangerous for two reasons: first, systematic errors don't feel like errors — they feel like sound, reasonable thinking, so we can't detect them through introspection alone. Second, because the direction is predictable, others can exploit them deliberately. A random error can't be exploited; a systematic bias can be triggered on demand by someone who understands it. Confirmation bias, availability, and anchoring are not quirks — they are reliable mechanisms that shape judgment in ways that can be engineered."
-  explanation: "This is why the study of cognitive biases is not merely interesting psychology but directly relevant to critical thinking and argumentation. Understanding that biases are systematic means understanding that they can be used against you — and that recognizing them in yourself requires more than intention; it requires deliberate techniques (steelmanning, seeking base rates, noticing first impressions) that counteract the predictable direction of the error."
+  answer: "Write down every bus for two weeks, on time or late. Late ones stick in the memory, so they seem more frequent. And once he believes it, he may note only the late ones."
+  explanation: "Counting all cases, also those that do not fit, guards against both pulls."
 ```
 
 ## Explainer
 
-From your work with arguments and premises, you know that good reasoning requires evaluating evidence fairly and following it wherever it leads. Cognitive biases are the systematic ways our minds fail to do this — not through laziness or dishonesty, but through mental shortcuts (heuristics) that evolved to work well in many situations but misfire in others. Understanding them is not a detour from critical thinking; it is the self-knowledge that makes critical thinking possible.
+Guess in five seconds. Look at an ordinary English page: do more of its words begin with K, or do more have K as the third letter?
 
-**Confirmation bias** is the most pervasive. When we hold a belief, we naturally seek evidence that supports it and discount or ignore evidence that challenges it. This is not random error — we tend to ask questions structured to yield confirming answers, to remember confirming instances more vividly, and to scrutinize disconfirming evidence far more skeptically. In argument evaluation, this means we often accept a weak argument for a conclusion we like while rejecting a structurally identical argument for a conclusion we dislike. The antidote is to deliberately construct the strongest possible case against your own position — a practice called **steelmanning**.
+Most people say “begin”. “Key”, “kind” and “keep” come at once. But think of “like”, “make”, “take” and “ask”. On most pages K stands third more often.
 
-The **availability heuristic** causes us to judge probability by how easily examples come to mind. Plane crashes are easier to recall than car accidents, so many people judge flying as more dangerous than driving — the statistical opposite of reality. In argumentation, this means vivid anecdotes and emotionally salient cases distort our probability estimates in ways that can't be fixed by simply "being careful." Recognizing the bias means asking: is my estimate here driven by actual base-rate information, or by the ease with which certain examples come to mind?
+What comes easily to mind seems frequent. Psychologists call that availability. A repeat of the test in 2016 with about 2,900 people found it again.
 
-**Anchoring bias** describes how the first number, claim, or framing we encounter creates a reference point that exerts disproportionate influence on our subsequent judgments. In salary negotiation, whoever names a number first anchors the range. In argument evaluation, the order in which premises are presented can influence how compelling the overall argument seems, independent of its logical structure. These biases compound each other: confirmation bias shapes what evidence we seek; availability bias shapes how we weight it; anchoring shapes the frame within which we do both. Recognizing the pattern is not the same as overcoming it — but it is the indispensable first step, and it makes you a harder target for manipulation by others who understand these mechanisms well.
+A bias is such a tilt: many people lean in the same direction.
+
+A second one is anchoring, the pull of a first number. In a large study, several thousand people estimated the height of Mount Everest. Half first heard the number 2,000 feet, and half heard 45,500. The average guesses were about 12,000 and about 35,000 feet. The true height is about 29,000 feet.
+
+A third one is confirmation bias: we look for what fits our view.
+
+Here is an example. There is a hidden rule for three numbers, and “2, 4, 6” fits it. Ana guesses that the numbers go up by 2.
+
+She tests “8, 10, 12” and hears yes. She tests “20, 22, 24” and hears yes. She is sure.
+
+But the rule is: any numbers that go up. Only a test that her idea forbids could show it. She tries “1, 2, 9” and hears yes. Now she knows that her guess was too narrow.
+
+In the first study, in 1960, only about 1 in 5 found the rule at the first try. In a later one, 19 of 61 did.
+
+Testing what fits is not foolish, and it often works. It fails when the truth is wider than your idea.
+
+What helps? Make your own estimate before you hear one. Count, and do not trust memory. Ask what you would expect to see if you were wrong. Let somebody argue the other side.
+
+Be careful with this subject too. These are averages, not a verdict on one person. And some famous findings did not hold up when they were repeated, for example that people always overrate dramatic dangers.

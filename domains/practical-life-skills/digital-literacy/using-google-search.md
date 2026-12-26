@@ -26,61 +26,88 @@ status: validated
 # Using a Search Engine
 
 ## Core Idea
-Search engines like Google let you find information on the internet by typing words about what you're looking for. When you search for something, you get a list of websites that might have the answer. The first results are usually the most relevant to your search.
+A search engine is a site that finds pages for your words, and Google is one of several. The results page mixes paid places, results and often an answer written by AI. Each result shows a title, an address and a snippet, two lines cut out of the page. Read the list before you open one: does it answer your question, who writes, and how old is it? The first one is a program’s guess, not always the best for you.
 
 ## How It's Best Learned
-Go to Google.com with children. Type in something they want to know about (like 'how do butterflies fly'). Show them the search results and click on one.
+1. Choose a harmless question, such as how butterflies fly.
+2. Search, and do not click yet.
+3. Look for the word “Sponsored”.
+4. For the first five results, read title, address and snippet. Give each a plus or a minus for your question.
+5. Open the one with the best marks, not simply the first.
+6. Does it answer your question? If not, go back and take the next one.
+7. If there is an answer by AI, compare one fact in it with the page it names.
+
+Work alone or with any partner.
+
+Stuck? Ask: which of these was written for somebody like me?
 
 ## Common Misconceptions
-- Thinking Google is the only search engine available.
-- Not knowing how to spell words correctly affects search results.
-- Thinking the first result is always the best answer.
+- “Google is the only search engine.” There are others, and each ranks in its own way.
+- “The first result is the best.” It is a guess, and the top can be paid for.
+- You think one spelling mistake ruins a search. Engines often guess the word, but look what they searched for.
+- “The snippet is the answer.” It is cut out, and the “but” may be missing.
+- You think an expert wrote the answer at the top. Often a program made it.
 
 ## Questions
 
 ```yaml
-- question: "You search for 'headache' but get hundreds of general articles about headaches, none of which match your specific situation. What is the best next step?"
+- question: "You search “crane” for a report on birds and get building machines. What is the best next step?"
   type: multiple-choice
   options:
-    - "Try a completely different search engine"
-    - "Add more specific terms describing your situation, like 'headache behind eyes after reading'"
-    - "Keep clicking through the results until you find the right one"
-    - "Put quotation marks around the single word 'headache'"
+    - "Open the results one after the other"
+    - "Add “bird” and search again"
+    - "Go to page 5 of the results"
+    - "Write “crane” in capitals"
   answer: 1
-  explanation: "More specific search terms give the search engine better clues and produce more targeted results. A single broad word matches millions of pages; a specific phrase narrows the field dramatically. Quotation marks around a single word have minimal effect. Switching search engines rarely helps when the real issue is the query itself."
+  explanation: "One telling word sorts out the machines at once."
 
-- question: "At the top of your search results, you notice several entries labeled 'Sponsored.' What does this indicate, and how should it affect your decision about which result to use?"
+- question: "The first result carries the word “Sponsored”. What does it tell you?"
   type: multiple-choice
   options:
-    - "These results have been verified as accurate by Google's editorial team"
-    - "These are paid placements — companies paid to appear here — and they may prioritize their own interests over being the most useful answer to your question"
-    - "These are the most visited pages on the internet and therefore the most reliable"
-    - "These results are from government or educational sources"
+    - "Experts have checked the page"
+    - "Somebody paid for this place"
+    - "It is the page most people open"
+    - "The page is false or dangerous"
   answer: 1
-  explanation: "Sponsored (or Ad) results are paid placements, not organic search results ranked by relevance and credibility. A company paying for a top slot does not mean their content is the most accurate or helpful — it means they paid for visibility. For questions requiring neutral, authoritative information (medical questions, legal questions, product research), sponsored results may have conflicts of interest and should be evaluated critically rather than automatically trusted."
+  explanation: "It says that somebody paid, and nothing about true or false. The page may be useful, but it wants to sell or to win you over."
 
-- question: "Reading the snippet (the short text preview beneath a search result's title) before clicking can help you decide whether the page is likely to answer your question."
+- question: "The two lines under a title can help you decide whether to open the page."
   type: true-false
   answer: true
-  explanation: "The snippet is a preview of the page's content, generated by the search engine. If the snippet doesn't address your question, the page probably won't either — saving you the time of loading it and reading further. Scanning snippets is one of the most efficient habits in web searching: it lets you quickly triage many results without opening each one."
+  explanation: "They are called the snippet. They are cut out of the page, so open it before you believe them."
 
-- question: "The first search result on Google is always the best and most accurate answer to any question."
+- question: "The third result can be better for you than the first."
   type: true-false
-  answer: false
-  explanation: "Google ranks results by estimated relevance and authority, but 'best' depends on the type of question. For medical questions, a government health page or medical journal may be more authoritative than a popular blog that ranks higher. For current events, a reputable news outlet matters more than a high-traffic site that hasn't updated. Additionally, the very top results may be sponsored (ads). Part of using search effectively is choosing the right type of source for your specific question."
+  answer: true
+  explanation: "The order is made for many people. You know what you want, how old you are and what you know already."
 
-- question: "If your first search doesn't find what you need, what should you try, and why?"
+- question: "A snippet says: “... helps against rust ...” Why should you open the page before you believe it?"
   type: short-answer
-  answer: "Try different words: use synonyms, add more specific details, rephrase as a direct question, or include context (like a location or time frame). Different words match different pages, so changing your terms exposes a different set of results. What you're really doing is giving the search engine new clues about what you're looking for."
-  explanation: "Search engines match your words against indexed pages — they can only find what matches your input. If your terms are too broad, you get too many general results; if they're too specialized, you get nothing. Experimenting with different phrasings is the core skill of effective searching. Experienced searchers treat a first search as a draft: if it doesn't work, revise the query just like you'd revise a piece of writing."
+  answer: "The line is cut out. The page may say: “Many think it helps against rust, but it does not.”"
+  explanation: "A small word before or after the cut can turn the meaning round."
 ```
 
 ## Explainer
 
-A search engine is an intermediary between your question and the internet's answers: you type words describing what you want to know, and the engine returns a ranked list of web pages it judges most likely to help. You already know how to open a browser, type on a keyboard, and click links — which means you have everything you need to begin. The skill here is understanding what search engines look for so you can work with them rather than against them.
+You search, and in half a second the page is full. What did you get there?
 
-When you type words into Google, the engine matches them against billions of catalogued web pages and ranks the results by relevance and credibility. More specific words produce more specific results. "Headache" returns general medical information; "headache behind eyes with nausea" returns pages addressing that exact symptom combination. Think of each search as giving the engine clues: the more precise your clues, the better it can narrow things down. If your first search doesn't find what you need, try different words — synonyms, more detail, or phrasing it as a direct question.
+At the top there are often places that are paid for. They carry the word “Sponsored” or “Ad”. Then perhaps comes an answer written by AI. A program made it from many pages. It can be right or wrong, and it always sounds sure.
 
-The list you see after searching is called the **search results page**. Each entry has a title (a clickable blue link), a URL (the web address), and a short **snippet** — a preview of the page's content. Reading snippets before clicking saves time: if the snippet doesn't match what you're looking for, the page probably won't either. The first few results are usually the most relevant, but watch for results labeled "Sponsored" or "Ad" at the top — these are paid placements and may not be the most authoritative source for your question.
+Then come the results. Each has a title, made to be clicked, and an address, which shows whose page it is. It also has a snippet, two lines cut out of the page.
 
-The first result isn't always the best answer for every question. A recipe from a cooking site ranks well for cooking searches; a government health page ranks well for medical questions; a reputable news outlet ranks well for current events. Part of using search effectively is recognizing which kind of source fits your question and choosing results accordingly. Over time, you'll develop a feel for which sites tend to be reliable for which topics — that judgment builds naturally with practice.
+Who made the order? A program. It looks at words, links, place, language and more. It does not check what is true.
+
+**Worked example.** You search “bike chain slips”.
+
+1. First comes a shop, marked “Sponsored”. It wants to sell a chain.
+2. The AI answer says, “The chain is worn out.” That is possible, but there may be other reasons.
+3. The second result is a video. It is long, but it shows the thing.
+4. The third is a cycling club: “Five reasons why a chain slips, with photos”. It fits best.
+5. You open it.
+6. It says to look at the gears first. So the shop would have sold you a chain that you did not need.
+
+If no result fits, change the words. That is the next skill.
+
+The row at the top, with “Images”, “News” and “Maps”, changes the kind of results. Under the tools you can choose a time. The same search can look different on your friend’s phone. There are other search engines, and you can choose one in the settings of the browser.
+
+For pain, pills or poison, do not search. Ask a parent, a doctor or a pharmacist. For poison or too much medicine, call Poison Help, 1-800-222-1222, at once in the US. If there is danger now, call 911.

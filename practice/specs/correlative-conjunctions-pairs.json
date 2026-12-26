@@ -1,0 +1,778 @@
+{
+ "topic": "correlative-conjunctions-pairs",
+ "learner": "self",
+ "understand": {
+  "both": "both ... and: each of the two is so",
+  "either": "either ... or: at least one; mostly just one is meant, but the words alone do not always say so",
+  "neither": "neither ... nor: not the one and not the other",
+  "notonly": "not only ... but also: both, with more weight on the second",
+  "front": "neither, nor and not only at the front bring the helping verb before the subject: Not only did she sing, she also danced",
+  "even": "what follows the first word should have the same form as what follows the second: She both sings and dances",
+  "phrase": "She not only runs but also is a swimmer is even: two verbs with what belongs to them"
+ },
+ "can": {
+  "follows": {
+   "claim": "explain",
+   "does": "says what follows from a pair and one more fact"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "joins two sentences with the pair that keeps the facts"
+  },
+  "rule": {
+   "claim": "transfer",
+   "does": "writes and tests a rule with a pair"
+  },
+  "weight": {
+   "claim": "produce",
+   "does": "uses a pair to give weight"
+  }
+ },
+ "errors": {
+  "one-no-is-enough": {
+   "looks": "takes a no for one of the two only",
+   "suggests": "may forget that neither covers both",
+   "next": "write the two sentences: not A; not B"
+  },
+  "misses-what-follows": {
+   "looks": "does not see that something follows",
+   "suggests": "may stop at I do not know",
+   "next": "cross out the one that is ruled out: what is left?"
+  },
+  "claims-more-than-it-says": {
+   "looks": "claims more than the sentence says",
+   "suggests": "may add what is usual",
+   "next": "cover the sentence: which words told you so?"
+  },
+  "either-means-both": {
+   "looks": "takes either ... or for both",
+   "suggests": "may not look at the second word",
+   "next": "ask: could the sentence be true with only one of them?"
+  },
+  "pair-with-another-sense": {
+   "looks": "chooses a pair that changes the facts",
+   "suggests": "may listen to the sound",
+   "next": "how many of the two are true?"
+  },
+  "mixes-the-partners": {
+   "looks": "mixes the partners of two pairs, or puts one no too many",
+   "suggests": "easy when speaking",
+   "next": "say the pairs: either or, neither nor, both and"
+  },
+  "wrong-order-at-the-front": {
+   "looks": "leaves the usual order after a no at the front",
+   "suggests": "right in most sentences",
+   "next": "say it as a question: did she sing?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "a-pair-and-one-more-fact",
+   "can": "follows",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "follows",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Either Mei or Omar has the key. Omar does not have it.",
+      "a": "Mei has the key.",
+      "no": {
+       "Nobody has it.": "one-no-is-enough",
+       "We cannot know who has it.": "misses-what-follows"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Neither Mei nor Omar has the key.",
+      "a": "Omar does not have it.",
+      "no": {
+       "One of the two has it.": "one-no-is-enough",
+       "Somebody else has it.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Both Mei and Omar have a key.",
+      "a": "Mei has a key, and Omar has a key.",
+      "no": {
+       "They share a single key.": "claims-more-than-it-says",
+       "Either Mei or Omar has none.": "one-no-is-enough"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ana plays not only the drum but also the harp.",
+      "a": "She plays at least two instruments.",
+      "no": {
+       "She plays the harp better than the drum.": "claims-more-than-it-says",
+       "She does not play the drum.": "one-no-is-enough"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Either the bus is late or my watch is wrong. My watch is right.",
+      "a": "The bus is late.",
+      "no": {
+       "The bus is on time.": "one-no-is-enough",
+       "Nothing follows from that.": "misses-what-follows"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You need both a ticket and a stamp. Leo has a ticket.",
+      "a": "Leo still needs a stamp.",
+      "no": {
+       "Leo can go in.": "either-means-both",
+       "Leo has a stamp, too.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You need either a ticket or a stamp. Leo has a ticket.",
+      "a": "Leo has what he needs.",
+      "no": {
+       "Leo needs a stamp, too.": "either-means-both",
+       "Leo has no stamp.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rosa will come both on Monday and on Friday.",
+      "a": "On Friday she will be here.",
+      "no": {
+       "She will come on one of the two days.": "either-means-both",
+       "She will stay from Monday to Friday.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Not only the twins but also their aunt can swim.",
+      "a": "Their aunt can swim.",
+      "no": {
+       "The twins cannot swim.": "one-no-is-enough",
+       "Nobody else in the family can swim.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Either it rained or somebody watered the grass. It did not rain.",
+      "a": "Somebody must have watered the grass.",
+      "no": {
+       "The grass is dry.": "one-no-is-enough",
+       "Nobody watered the grass.": "one-no-is-enough"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The guide speaks neither French nor Greek.",
+      "a": "You cannot talk to her in Greek.",
+      "no": {
+       "She speaks one of the two.": "one-no-is-enough",
+       "She speaks only English.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Both doors and windows were shut.",
+      "a": "The windows were shut.",
+      "no": {
+       "Either the doors or the windows were open.": "one-no-is-enough",
+       "The house was locked.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You may take neither bags nor phones into the hall.",
+      "a": "A phone has to stay outside.",
+      "no": {
+       "You may take one of the two.": "one-no-is-enough",
+       "You may take nothing at all into the hall.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Tunde forgot not only his hat but also his shoes.",
+      "a": "Tunde forgot his hat.",
+      "no": {
+       "Tunde forgot just his shoes.": "one-no-is-enough",
+       "Tunde forgot his hat on purpose.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Either the baker or his son opens the shop each day. Today the baker is ill in bed.",
+      "a": "His son opened it today.",
+      "no": {
+       "The shop stayed shut today.": "one-no-is-enough",
+       "The baker opened it today.": "misses-what-follows"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "This door opens only if both the red key and the blue key are turned. You have only the red key.",
+      "a": "You cannot open it yet with what you have.",
+      "no": {
+       "The red key opens it.": "either-means-both",
+       "The blue key is lost.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Each guest must bring either bread or cheese. Lena brings bread.",
+      "a": "She has done what was asked.",
+      "no": {
+       "She has to bring cheese as well.": "either-means-both",
+       "She is the only one with bread.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Neither of the two roads is safe. One leads to the mill.",
+      "a": "The road to the mill is not safe.",
+      "no": {
+       "The other road is safe.": "one-no-is-enough",
+       "The mill is dangerous.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Pia is both the captain and the cook.",
+      "a": "The cook and the captain are one person.",
+      "no": {
+       "Pia is either captain or cook.": "either-means-both",
+       "The ship has two cooks.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Not only did the lamp break, but the chair broke too.",
+      "a": "Two things broke.",
+      "no": {
+       "Only the chair broke.": "one-no-is-enough",
+       "The lamp fell on the chair.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Either both twins come or neither comes. One twin is here.",
+      "a": "The other twin comes, too.",
+      "no": {
+       "The other twin stays at home.": "one-no-is-enough",
+       "We cannot know.": "misses-what-follows"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Either Ivy or her brother has to stay, but not both. Ivy stays.",
+      "a": "Her brother is free to go.",
+      "no": {
+       "Her brother has to stay, too.": "either-means-both",
+       "Both are free to go.": "one-no-is-enough"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Whether it rains or not, the match is played. It rains.",
+      "a": "The match is played.",
+      "no": {
+       "The match is off.": "one-no-is-enough",
+       "Nobody will come to the match.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Uma is as tall as Ben. Ben is taller than Max.",
+      "a": "Uma is taller than Max.",
+      "no": {
+       "Max is as tall as Uma.": "misses-what-follows",
+       "Uma is taller than Ben.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The higher they climbed, the colder it got. At noon they were at the top.",
+      "a": "At the top it was coldest.",
+      "no": {
+       "At the top it was warm at last.": "one-no-is-enough",
+       "They turned back because of the cold.": "claims-more-than-it-says"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Hugo likes both tea and milk, but not together.",
+      "a": "Hugo likes milk.",
+      "no": {
+       "Hugo likes milk in his tea.": "claims-more-than-it-says",
+       "Hugo likes one of the two.": "either-means-both"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "join-them-with-a-pair",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "join",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Mei sings. Omar sings.",
+      "a": "Both Mei and Omar sing.",
+      "no": {
+       "Either Mei or Omar sings.": "pair-with-another-sense",
+       "Both Mei or Omar sing.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Mei does not sing. Omar does not sing.",
+      "a": "Neither Mei nor Omar sings.",
+      "no": {
+       "Not neither Mei nor Omar sings.": "mixes-the-partners",
+       "Not only Mei but also Omar sings.": "pair-with-another-sense"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "We walk, or we take the bus. We do one of the two.",
+      "a": "We either walk or take the bus.",
+      "no": {
+       "We both walk and take the bus.": "pair-with-another-sense",
+       "We either walk nor take the bus.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "She sang. What is more, she danced.",
+      "a": "Not only did she sing, but she also danced.",
+      "no": {
+       "Not only she sang, but she also danced.": "wrong-order-at-the-front",
+       "She neither sang nor danced.": "pair-with-another-sense"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "He lost his hat. He even lost his shoes.",
+      "a": "He lost not only his hat but also his shoes.",
+      "no": {
+       "He lost either his hat or his shoes.": "pair-with-another-sense",
+       "He lost not only his hat and his shoes.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The cat may be in the shed. It may be on the roof. It is nowhere else.",
+      "a": "The cat is either in the shed or on the roof.",
+      "no": {
+       "The cat is both in the shed and on the roof.": "pair-with-another-sense",
+       "The cat is either in the shed and on the roof.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Leo cannot swim. Leo cannot ride a bike.",
+      "a": "Leo can neither swim nor ride a bike.",
+      "no": {
+       "Leo cannot neither swim nor ride a bike.": "mixes-the-partners",
+       "Leo can not only swim but also ride a bike.": "pair-with-another-sense"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The room is small. The room is dark.",
+      "a": "The room is both small and dark.",
+      "no": {
+       "The room is neither small nor dark.": "pair-with-another-sense",
+       "The room is both small as dark.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "It rained. It snowed, too.",
+      "a": "Not only did it rain, but it also snowed.",
+      "no": {
+       "Not only it rained, but it also snowed.": "wrong-order-at-the-front",
+       "Either it rained or it snowed.": "pair-with-another-sense"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You can pay by card. You can pay in cash. You need only one.",
+      "a": "You can pay either by card or in cash.",
+      "no": {
+       "You can pay neither by card nor in cash.": "pair-with-another-sense",
+       "You can pay either by card nor in cash.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The bridge is old. More than that, it is unsafe.",
+      "a": "The bridge is not only old but also unsafe.",
+      "no": {
+       "The bridge is either old or unsafe.": "pair-with-another-sense",
+       "The bridge is not only old or also unsafe.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "My uncle bakes. My aunt bakes as well.",
+      "a": "Both my uncle and my aunt bake.",
+      "no": {
+       "Neither my uncle nor my aunt bakes.": "pair-with-another-sense",
+       "Both my uncle or my aunt bake.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "It may rain. It may not. We go anyway.",
+      "a": "We go whether it rains or not.",
+      "no": {
+       "We go neither if it rains nor if it does not.": "pair-with-another-sense",
+       "We go whether it rains nor not.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Uma is tall. Ben is just that tall.",
+      "a": "Ben is as tall as Uma.",
+      "no": {
+       "Ben is not only taller but also Uma.": "mixes-the-partners",
+       "Ben is not as tall as Uma.": "pair-with-another-sense"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "It got darker. We walked faster. It went on like that.",
+      "a": "The darker it got, the faster we walked.",
+      "no": {
+       "The darker it got, so we walked faster.": "mixes-the-partners",
+       "It got neither darker, nor did we walk faster.": "pair-with-another-sense"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "We saw no bears. We saw no wolves.",
+      "a": "We saw neither bears nor wolves.",
+      "no": {
+       "We saw not only bears but also wolves.": "pair-with-another-sense",
+       "We did not see neither bears nor wolves.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The key is lost. If not, somebody has taken it.",
+      "a": "Either the key is lost or somebody has taken it.",
+      "no": {
+       "Both the key is lost and somebody has taken it.": "pair-with-another-sense",
+       "Either the key is lost nor somebody has taken it.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "She has won the race. She has set a record. That is the greater thing.",
+      "a": "Not only has she won the race, but she has also set a record.",
+      "no": {
+       "Not only she has won the race, but she has also set a record.": "wrong-order-at-the-front",
+       "She has neither won the race nor set a record.": "pair-with-another-sense"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "This lamp works with a cord. It works with a battery as well.",
+      "a": "This lamp works both with a cord and with a battery.",
+      "no": {
+       "This lamp works neither with a cord nor with a battery.": "pair-with-another-sense",
+       "This lamp works both with a cord or with a battery.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "I do not sing. I do not dance.",
+      "a": "I neither sing nor dance.",
+      "no": {
+       "I either sing or dance.": "pair-with-another-sense",
+       "I neither sing and dance.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Kofi mended the roof. He also built a stove.",
+      "a": "Kofi not only mended the roof but also built a stove.",
+      "no": {
+       "Kofi either mended the roof or built a stove.": "pair-with-another-sense",
+       "Kofi not only mended the roof and also a stove.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The shop does not open on Sunday. It does not open on Monday.",
+      "a": "The shop opens neither on Sunday nor on Monday.",
+      "no": {
+       "The shop opens either on Sunday or on Monday.": "pair-with-another-sense",
+       "The shop opens neither on Sunday or not on Monday.": "mixes-the-partners"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The goat ate the cake. Worse, it ate the plate.",
+      "a": "Not only did the goat eat the cake, but it also ate the plate.",
+      "no": {
+       "Not only the goat did eat the cake, but it also ate the plate.": "wrong-order-at-the-front",
+       "The goat ate either the cake or the plate.": "pair-with-another-sense"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "They heard the owl. They even saw it.",
+      "a": "They not only heard the owl but also saw it.",
+      "no": {
+       "They neither heard the owl nor saw it.": "pair-with-another-sense",
+       "They not only heard the owl or also saw it.": "mixes-the-partners"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-rule-machine",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "You may take either an apple or a pear.",
+      "q": "may you take both? the rule does not say so clearly; add “but not both” or “or both”",
+      "p": "a snack table"
+     },
+     {
+      "r": "Bring both a pen and a pencil.",
+      "q": "is a pen that is also a pencil enough? the rule thinks of two things",
+      "p": "a drawing class"
+     },
+     {
+      "r": "Neither food nor drinks may be left here.",
+      "q": "what about chewing gum, or an empty cup?",
+      "p": "a cloakroom"
+     },
+     {
+      "r": "You must either sing or tell a joke, or do both.",
+      "q": "who has done enough? one of the two, or the two: only somebody who does nothing has not",
+      "p": "a party"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a rule for {p}: “{r}”",
+   "ask": "make a table with four lines: only the first; only the second; both; none | mark for each line: allowed or not? | where do you hesitate? {q} | rewrite the rule so that each line has a clear answer | now play the rule machine: a partner, or you with four cards, says what somebody did, and you answer at once: allowed or not | last: turn your rule into its opposite; which pair do you need now?",
+   "watch": [
+    {
+     "see": "marks both as forbidden at once",
+     "means": "many people hear “either ... or” like that; the words alone leave it open",
+     "next": "add “but not both” and compare"
+    },
+    {
+     "see": "the opposite of “either ... or” is given as “either not ... or not”",
+     "means": "that lets one of them through",
+     "next": "try “neither ... nor” in the table"
+    },
+    {
+     "see": "the table has no line for none",
+     "means": "the easiest one to forget",
+     "next": "ask: what if somebody does nothing?"
+    },
+    {
+     "see": "the rule grows long",
+     "means": "clear and short pull against each other",
+     "next": "ask which line will really happen"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "not-only-a-cook",
+   "can": "weight",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a neighbor who can do everything",
+      "x": "Not only does she mend clocks, but she also feeds every cat on the street."
+     },
+     {
+      "p": "a vacation on which everything went wrong",
+      "x": "We had neither a map nor an umbrella, and we needed both."
+     },
+     {
+      "p": "a machine nobody asked for",
+      "x": "It is both too big for the kitchen and too loud for the garden."
+     },
+     {
+      "p": "a choice between two bad roads",
+      "x": "Either you wade through the mud or you climb over the goat."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write a short speech about {p}",
+   "ask": "five or six sentences; use two different pairs, each once; example: “{x}” | put the stronger thing second: what happens if you change the two round? | say it aloud and lift a hand at each word of the pair | now say the same without any pair, with “and” and “also”: what is lost, what is better? | check one thing: what stands after the first word of the pair, and what after the second? the same form? | give the speech, or read it to yourself with a clock: under a minute",
+   "watch": [
+    {
+     "see": "the second part is the weaker one",
+     "means": "the pair promises more and gives less",
+     "next": "change them round"
+    },
+    {
+     "see": "each sentence has a pair",
+     "means": "the drum beats all the time",
+     "next": "keep two"
+    },
+    {
+     "see": "the forms do not match: “not only sings but also a dancer”",
+     "means": "the beat stumbles",
+     "next": "write the parts under one another"
+    },
+    {
+     "see": "“not only” at the front with the usual order",
+     "means": "it needs “does” or “did” before the person",
+     "next": "say it as a question first"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "where the first word stands": "parallel-structure has the game",
+  "is or are after or, nor": "subject-agreement-and-or-connectors",
+  "neither ... or": "found in older and some informal texts; school English asks for nor"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Conjunction_(grammar)"
+ ],
+ "lines": {
+  "follows.i1": "all of this is true: what follows?",
+  "follows.i1.why": "one of the two has it; Omar is ruled out",
+  "follows.i2": "all of this is true: what follows?",
+  "follows.i2.why": "“neither” covers both; if anybody has it, we are not told",
+  "follows.i3": "all of this is true: what follows?",
+  "follows.i3.why": "“both”: it is so for each of the two",
+  "follows.i4": "all of this is true: what follows?",
+  "follows.i4.why": "“not only” adds; it denies nothing",
+  "follows.i5": "all of this is true: what follows?",
+  "follows.i5.why": "one of the two is so; the second is ruled out",
+  "follows.i6": "all of this is true: what follows?",
+  "follows.i6.why": "both are needed; one is there",
+  "follows.i7": "all of this is true: what follows?",
+  "follows.i7.why": "one of the two is enough",
+  "follows.i8": "all of this is true: what follows?",
+  "follows.i8.why": "“both”: each of the two days",
+  "follows.i9": "all of this is true: what follows?",
+  "follows.i9.why": "“not only” adds the aunt to the twins",
+  "follows.i10": "all of this is true: what follows?",
+  "follows.i10.why": "the grass must have got its water in one of the two ways",
+  "follows.i11": "all of this is true: what follows?",
+  "follows.i11.why": "both are denied; other languages are left open",
+  "follows.i12": "all of this is true: what follows?",
+  "follows.i12.why": "“both”: doors, and windows as well; shut is not yet locked",
+  "follows.i13": "all of this is true: what follows?",
+  "follows.i13.why": "both things are forbidden; about other things we are not told",
+  "follows.i14": "all of this is true: what follows?",
+  "follows.i14.why": "two things were forgotten; the second is the surprise",
+  "follows.i15": "all of this is true: what follows?",
+  "follows.i15.why": "one of the two opens it each day; the baker cannot",
+  "follows.i16": "all of this is true: what follows?",
+  "follows.i16.why": "both must be turned, and one is missing",
+  "follows.i17": "all of this is true: what follows?",
+  "follows.i17.why": "one of the two is enough",
+  "follows.i18": "all of this is true: what follows?",
+  "follows.i18.why": "“neither”: not the one, not the other",
+  "follows.i19": "all of this is true: what follows?",
+  "follows.i19.why": "one person does both",
+  "follows.i20": "all of this is true: what follows?",
+  "follows.i20.why": "the lamp and the chair broke; nothing is said about how",
+  "follows.i21": "all of this is true: what follows?",
+  "follows.i21.why": "one is here, so “neither comes” is ruled out; “both come” is left",
+  "follows.i22": "all of this is true: what follows?",
+  "follows.i22.why": "“but not both” shuts out the second",
+  "follows.i23": "all of this is true: what follows?",
+  "follows.i23.why": "“whether ... or not”: the rain changes nothing",
+  "follows.i24": "all of this is true: what follows?",
+  "follows.i24.why": "“as ... as”: Uma and Ben have the same height",
+  "follows.i25": "all of this is true: what follows?",
+  "follows.i25.why": "“the higher ... the colder”: both grow together",
+  "follows.i26": "all of this is true: what follows?",
+  "follows.i26.why": "he likes each of them; “not together” is told as well",
+  "join.i1": "which sentence joins them in school English and keeps the facts?",
+  "join.i1.why": "each of the two does it",
+  "join.i2": "which sentence joins them in school English and keeps the facts?",
+  "join.i2.why": "“neither ... nor” denies both",
+  "join.i3": "which sentence joins them in school English and keeps the facts?",
+  "join.i3.why": "one of the two",
+  "join.i4": "which sentence joins them in school English and keeps the facts?",
+  "join.i4.why": "with “not only” at the front, “did” comes before “she”",
+  "join.i5": "which sentence joins them in school English and keeps the facts?",
+  "join.i5.why": "both are lost; the shoes weigh more",
+  "join.i6": "which sentence joins them in school English and keeps the facts?",
+  "join.i6.why": "one place only",
+  "join.i7": "which sentence joins them in school English and keeps the facts?",
+  "join.i7.why": "“neither” is negative already, so “cannot” becomes “can”",
+  "join.i8": "which sentence joins them in school English and keeps the facts?",
+  "join.i8.why": "the two are true together",
+  "join.i9": "which sentence joins them in school English and keeps the facts?",
+  "join.i9.why": "after “not only” at the front: “did it rain”",
+  "join.i10": "which sentence joins them in school English and keeps the facts?",
+  "join.i10.why": "one of the two is enough",
+  "join.i11": "which sentence joins them in school English and keeps the facts?",
+  "join.i11.why": "“but also” brings in the weightier one",
+  "join.i12": "which sentence joins them in school English and keeps the facts?",
+  "join.i12.why": "“both” goes with “and”",
+  "join.i13": "which sentence joins them in school English and keeps the facts?",
+  "join.i13.why": "“whether ... or” covers both cases",
+  "join.i14": "which sentence joins them in school English and keeps the facts?",
+  "join.i14.why": "“as ... as” tells that the two are the same",
+  "join.i15": "which sentence joins them in school English and keeps the facts?",
+  "join.i15.why": "“the darker ... the faster”: the two grow together",
+  "join.i16": "which sentence joins them in school English and keeps the facts?",
+  "join.i16.why": "one negative is enough in school English",
+  "join.i17": "which sentence joins them in school English and keeps the facts?",
+  "join.i17.why": "one of the two must be so",
+  "join.i18": "which sentence joins them in school English and keeps the facts?",
+  "join.i18.why": "“has” comes before “she”",
+  "join.i19": "which sentence joins them in school English and keeps the facts?",
+  "join.i19.why": "the two ways are both there",
+  "join.i20": "which sentence joins them in school English and keeps the facts?",
+  "join.i20.why": "“neither” goes with “nor” and denies both",
+  "join.i21": "which sentence joins them in school English and keeps the facts?",
+  "join.i21.why": "“but also” takes up “not only”, with a verb after each",
+  "join.i22": "which sentence joins them in school English and keeps the facts?",
+  "join.i22.why": "“neither on ... nor on”",
+  "join.i23": "which sentence joins them in school English and keeps the facts?",
+  "join.i23.why": "“did” stands before the goat",
+  "join.i24": "which sentence joins them in school English and keeps the facts?",
+  "join.i24.why": "the seeing is the greater thing"
+ }
+}

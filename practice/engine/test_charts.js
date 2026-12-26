@@ -1,0 +1,14 @@
+// Property tests for engine/charts.js, run by test_generators.js.
+const assert = require('assert');
+module.exports = (PG, run, share) => { const eq = assert.strictEqual, sum = (v) => v.reduce((a, b) => a + b, 0), L = ['cats', 'dogs', 'birds', 'fish', 'frogs'];
+  const typed = (ts, find) => { for (const t of ts) { eq(t.answer, String(find(t)), JSON.stringify(t)); assert(t.why && t.steps.length && t.steps.every((s) => !/[a-z]/i.test(s))); assert(t.wrong.length && t.wrong.every(([v]) => String(v) !== t.answer && /^\d+$/.test(String(v))), JSON.stringify(t.wrong)); } return ts; };
+  const rows = (t, v) => { const { names } = t.stim.show, { a, b } = t.say.vars, at = (n) => v[names.indexOf(n)], { ask } = t.features; return ask === 'read' ? at(a) : ask === 'more' ? at(a) - at(b) : sum(v); };
+  return {
+    starGraph() { for (const p of [{ worth: [2, 5, 10], half: true }, { worth: [3, 4], half: false }]) for (const t of typed(run('starGraph', { labels: L, tall: [1, 6], asks: ['read', 'more', 'all'], ...p }), (t) => rows(t, t.stim.show.hs.map((h) => h * t.stim.show.w)))) assert(t.stim.show.hs.every((h) => h > 0 && h <= 6 && (Number.isInteger(h) || t.stim.show.w % 2 === 0))); },
+    tallyChart() { for (const r of [3, 4]) typed(run('tallyChart', { labels: L, rows: r, max: 19, asks: ['read', 'more', 'all'] }), (t) => rows(t, t.stim.show.v)); },
+    linePlot() { for (const [per, asks] of [[1, ['count', 'longer', 'all', 'spread']], [2, ['count', 'longer', 'all']], [4, ['count', 'longer', 'all']]]) typed(run('linePlot', { per, from: [0, 6], wholes: per === 1 ? 8 : per === 2 ? 5 : 3, asks }), (t) => { const { c, lo } = t.stim.show, X = c.flatMap((k, i) => Array(k).fill(lo + i / per)), x = t.say.vars.x.replace(/[¼½¾]/, (g) => '.' + { '¼': 25, '½': 5, '¾': 75 }[g]), a = t.features.ask; return a === 'count' ? X.filter((v) => v === +x).length : a === 'longer' ? X.filter((v) => v > +x).length : a === 'all' ? X.length : Math.max(...X) - Math.min(...X); }); },
+    gridLetter() { const lone = run('gridLetter', { max: 8 }); for (const k of [0, 1]) assert(share(lone, (t) => t.stim.show.pts.filter((q) => q[k] === [t.say.vars.x, t.say.vars.y][k]).length > 1) === 1, 'one number alone finds the letter');
+      for (const axis of [0, .4]) { const ts = run('gridLetter', { max: 8, axis }); for (const t of ts) { const { x, y } = t.say.vars, hit = t.stim.show.pts.filter(([a, b]) => a === x && b === y); eq(hit.length, 1); eq(hit[0][2], t.options[t.answer].value); assert(t.stim.show.pts.every(([a, b]) => a >= 0 && b >= 0 && a <= 8 && b <= 8)); } for (let i = 0; i < 4; i++) { const q = share(ts, (t) => t.answer === i); assert(Math.abs(q - .25) < .05); }
+      for (const [name, f] of [['right', (q) => q[0]], ['left', (q) => -q[0]], ['high', (q) => q[1]], ['low', (q) => -q[1]]]) { const q = share(ts, (t) => { const v = t.stim.show.pts.map(f); return v[t.answer] === Math.max(...v); }); assert(q < .5, name + ' ' + q); } } },
+  };
+};

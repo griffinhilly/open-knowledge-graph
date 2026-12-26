@@ -1,0 +1,875 @@
+{
+ "topic": "food-temperature-safety",
+ "learner": "self",
+ "understand": {
+  "zone": "germs grow fastest between 40°F and 140°F (4 and 60°C)",
+  "clock": "the time out of the cold adds up over the whole meal: 2 hours in all, 1 hour above 90°F (32°C)",
+  "poison": "some germs leave a poison that heat does not destroy, so heating again does not rescue food",
+  "proof": "only a thermometer shows the inside: safe inside temperatures, food thermometer in the thickest part, away from bone, while the food is still on the heat: poultry, also ground, 165°F (74°C); leftovers and casseroles 165°F (74°C); ground beef and pork 160°F (71°C); egg dishes 160°F (71°C); fish 145°F (63°C) or until it is opaque and flakes; whole cuts of beef, pork, veal and lamb 145°F (63°C), then 3 minutes of rest",
+  "signs": "smell, taste and looks prove nothing"
+ },
+ "can": {
+  "clock": {
+   "claim": "transfer",
+   "does": "adds up the time out of the cold and applies the limit"
+  },
+  "proof": {
+   "claim": "explain",
+   "does": "tells proof from a sign that proves nothing"
+  },
+  "line": {
+   "claim": "produce",
+   "does": "draws a time line of a meal and changes one thing to bring it under the limit"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why heating again does not always make food safe"
+  }
+ },
+ "errors": {
+  "heat-mends-all": {
+   "looks": "thinks that heating rescues food",
+   "suggests": "may think only of living germs",
+   "next": "ask: what have the germs left behind?"
+  },
+  "starts-the-clock-late": {
+   "looks": "counts only the last stretch of time",
+   "suggests": "may start again at zero when the food goes back into the cold",
+   "next": "add all the times out of the cold on one line"
+  },
+  "forgets-the-hot-day": {
+   "looks": "uses 2 hours on a very hot day",
+   "suggests": "may know one number only",
+   "next": "ask first: is it hotter than 90°F (32°C) there?"
+  },
+  "sees-danger-everywhere": {
+   "looks": "calls food unsafe though the time was short or it was cold or hot enough",
+   "suggests": "may think that any time at room warmth spoils food",
+   "next": "write the minutes down and compare them with the limit"
+  },
+  "trusts-the-senses": {
+   "looks": "goes by smell, color or steam",
+   "suggests": "may trust what works for burnt or stale food",
+   "next": "ask: could a germ be there and change nothing you can see?"
+  },
+  "wrong-number": {
+   "looks": "takes the number of another food",
+   "suggests": "may have mixed up whole, ground and poultry",
+   "next": "ask: is it a bird, is it ground, or is it one whole piece?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "add-up-the-clock",
+   "can": "clock",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "clock",
+    "groups": {
+     "k": "within the limit",
+     "o": "over the limit: throw it out",
+     "n": "the clock has not started: it is cold or hot enough"
+    },
+    "items": [
+     {
+      "t": "Potato salad: 40 minutes on the table, back into the cold, 30 minutes on the table at supper. Room: 70°F.",
+      "g": "k",
+      "e": {
+       "o": "sees-danger-everywhere",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Soup: off the heat at 5:10, into the refrigerator at 6:30. Kitchen: 72°F.",
+      "g": "k",
+      "e": {
+       "o": "sees-danger-everywhere",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Cooked beans: 25 minutes to cool, 50 minutes at the meal, 20 minutes to clear up. Room: 68°F.",
+      "g": "k",
+      "e": {
+       "o": "sees-danger-everywhere",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Milk: 15 minutes in the shopping bag, 30 minutes on the table. Room: 74°F.",
+      "g": "k",
+      "e": {
+       "o": "sees-danger-everywhere",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Egg salad at a picnic: 45 minutes out of the ice box. Outside: 93°F.",
+      "g": "k",
+      "e": {
+       "o": "sees-danger-everywhere",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Leftover curry: 1 hour at the table, 30 minutes on the counter. Room: 71°F.",
+      "g": "k",
+      "e": {
+       "o": "sees-danger-everywhere",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Yogurt dip: out from 3:00 to 4:40. Room: 70°F.",
+      "g": "k",
+      "e": {
+       "o": "sees-danger-everywhere",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Sliced turkey: 20 minutes at noon, 20 minutes at three, 20 minutes at six. Room: 73°F.",
+      "g": "k",
+      "e": {
+       "o": "sees-danger-everywhere",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Shopping bag with chicken: 50 minutes from the shop to the refrigerator. Car: 75°F.",
+      "g": "k",
+      "e": {
+       "o": "sees-danger-everywhere",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Cooked pasta with cheese: 1 hour 45 minutes on the table. Room: 69°F.",
+      "g": "k",
+      "e": {
+       "o": "sees-danger-everywhere",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Cut fruit in a yard: 35 minutes. Outside: 96°F.",
+      "g": "k",
+      "e": {
+       "o": "sees-danger-everywhere",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Egg salad at a picnic: 1 hour 30 minutes on the blanket. Outside: 94°F.",
+      "g": "o",
+      "e": {
+       "k": "forgets-the-hot-day",
+       "n": "forgets-the-hot-day"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Rice: 1 hour at the meal, 1 hour 30 minutes on the stove, heat off. Room: 70°F.",
+      "g": "o",
+      "e": {
+       "k": "starts-the-clock-late",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Potato salad: 1 hour at noon, back into the cold, 1 hour 20 minutes at supper. Room: 72°F.",
+      "g": "o",
+      "e": {
+       "k": "starts-the-clock-late",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Chicken soup: 4 hours on the table, then boiled hard. Room: 70°F.",
+      "g": "o",
+      "e": {
+       "k": "starts-the-clock-late",
+       "n": "starts-the-clock-late"
+      }
+     },
+     {
+      "t": "Pizza: from 9:00 in the evening to 7:00 in the morning. Room: 66°F.",
+      "g": "o",
+      "e": {
+       "k": "starts-the-clock-late",
+       "n": "starts-the-clock-late"
+      }
+     },
+     {
+      "t": "Shopping bag with ground beef: 1 hour 15 minutes in a parked car. Car: 98°F.",
+      "g": "o",
+      "e": {
+       "k": "forgets-the-hot-day",
+       "n": "forgets-the-hot-day"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Cream cake: out from 2:00 to 4:30. Room: 71°F.",
+      "g": "o",
+      "e": {
+       "k": "starts-the-clock-late",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Cooked beans: 50 minutes to cool, 45 minutes at the meal, 40 minutes to clear up. Room: 72°F.",
+      "g": "o",
+      "e": {
+       "k": "starts-the-clock-late",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Cut melon: 40 minutes at ten, 40 minutes at noon, 45 minutes at three. Room: 75°F.",
+      "g": "o",
+      "e": {
+       "k": "starts-the-clock-late",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Ham sandwich, no ice pack: packed at 7:30, eaten at 12:00. Bag: 72°F.",
+      "g": "o",
+      "e": {
+       "k": "starts-the-clock-late",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Fried fish: out from 6:00 to 8:45. Room: 70°F.",
+      "g": "o",
+      "e": {
+       "k": "starts-the-clock-late",
+       "n": "starts-the-clock-late"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Stew in a slow cooker, set to keep warm, 150°F in the pot for three hours.",
+      "g": "n",
+      "e": {
+       "k": "wrong-group",
+       "o": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Yogurt in the refrigerator since yesterday, thermometer at 38°F.",
+      "g": "n",
+      "e": {
+       "k": "wrong-group",
+       "o": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Soup on a low flame through a long party, 160°F when measured.",
+      "g": "n",
+      "e": {
+       "k": "wrong-group",
+       "o": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Lunch box with an ice pack, 39°F when opened at noon.",
+      "g": "n",
+      "e": {
+       "k": "wrong-group",
+       "o": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Frozen soup in a freezer at 0°F since March.",
+      "g": "n",
+      "e": {
+       "k": "wrong-group",
+       "o": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Rice kept hot in a rice cooker for an hour, 145°F in the middle.",
+      "g": "n",
+      "e": {
+       "k": "wrong-group",
+       "o": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Fish on fresh ice at the market, 34°F.",
+      "g": "n",
+      "e": {
+       "k": "wrong-group",
+       "o": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Baked beans at a buffet, 142°F when measured twice.",
+      "g": "n",
+      "e": {
+       "k": "wrong-group",
+       "o": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Cooked chicken overnight in a refrigerator at 37°F.",
+      "g": "n",
+      "e": {
+       "k": "wrong-group",
+       "o": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Potato salad in a bowl set in ice, 40°F all through the picnic.",
+      "g": "n",
+      "e": {
+       "k": "wrong-group",
+       "o": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Lasagna waiting in a warm oven, 155°F in the middle.",
+      "g": "n",
+      "e": {
+       "k": "wrong-group",
+       "o": "sees-danger-everywhere"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-prove",
+   "can": "proof",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "proof",
+    "groups": {
+     "y": "shown to be safe",
+     "n": "shown not to be hot enough yet",
+     "q": "not shown either way",
+     "x": "no heat can make it safe"
+    },
+    "items": [
+     {
+      "t": "Chicken thigh, still a bit pink at the bone, 168°F.",
+      "g": "y",
+      "e": {
+       "n": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Turkey burger, 166°F.",
+      "g": "y",
+      "e": {
+       "n": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Beef burger, 161°F.",
+      "g": "y",
+      "e": {
+       "n": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Pork chop, 146°F over the flame, then three minutes of rest.",
+      "g": "y",
+      "e": {
+       "n": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Leftover stew, stirred, 167°F.",
+      "g": "y",
+      "e": {
+       "n": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Frittata, a thick baked omelet, 162°F in the center.",
+      "g": "y",
+      "e": {
+       "n": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Salmon fillet, 147°F.",
+      "g": "y",
+      "e": {
+       "n": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Beef roast, rosy inside, 149°F in the oven, rested ten minutes.",
+      "g": "y",
+      "e": {
+       "n": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Chicken breast, white all through, 158°F.",
+      "g": "n",
+      "e": {
+       "y": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Beef burger, brown inside, 150°F.",
+      "g": "n",
+      "e": {
+       "y": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Turkey burger, 160°F.",
+      "g": "n",
+      "e": {
+       "y": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Pork roast, 138°F, the crust is dark.",
+      "g": "n",
+      "e": {
+       "y": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Leftover soup, steaming at the edge, 120°F in the middle.",
+      "g": "n",
+      "e": {
+       "y": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Frittata, firm on top, 145°F in the center.",
+      "g": "n",
+      "e": {
+       "y": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Fish fillet, still glassy, 125°F.",
+      "g": "n",
+      "e": {
+       "y": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Ground pork patties, 152°F.",
+      "g": "n",
+      "e": {
+       "y": "wrong-number",
+       "q": "wrong-number",
+       "x": "wrong-number"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A burger that is brown all through.",
+      "g": "q",
+      "e": {
+       "y": "trusts-the-senses",
+       "n": "trusts-the-senses",
+       "x": "trusts-the-senses"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Chicken whose juice runs clear.",
+      "g": "q",
+      "e": {
+       "y": "trusts-the-senses",
+       "n": "trusts-the-senses",
+       "x": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "Leftover rice that steams on top.",
+      "g": "q",
+      "e": {
+       "y": "trusts-the-senses",
+       "n": "trusts-the-senses",
+       "x": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "A pork chop that feels firm.",
+      "g": "q",
+      "e": {
+       "y": "trusts-the-senses",
+       "n": "trusts-the-senses",
+       "x": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "Chicken that baked as long as the recipe says.",
+      "g": "q",
+      "e": {
+       "y": "trusts-the-senses",
+       "n": "trusts-the-senses",
+       "x": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "Leftover curry, two minutes in the microwave, the plate is hot.",
+      "g": "q",
+      "e": {
+       "y": "trusts-the-senses",
+       "n": "trusts-the-senses",
+       "x": "trusts-the-senses"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A roast with a dark crust.",
+      "g": "q",
+      "e": {
+       "y": "trusts-the-senses",
+       "n": "trusts-the-senses",
+       "x": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "A burger that shrank and sizzles.",
+      "g": "q",
+      "e": {
+       "y": "trusts-the-senses",
+       "n": "trusts-the-senses",
+       "x": "trusts-the-senses"
+      }
+     },
+     {
+      "t": "Rice left on the stove all night, then fried hard.",
+      "g": "x",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "heat-mends-all",
+       "q": "heat-mends-all"
+      }
+     },
+     {
+      "t": "Soup that stood for five hours, then boiled.",
+      "g": "x",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "heat-mends-all",
+       "q": "heat-mends-all"
+      }
+     },
+     {
+      "t": "Cream sauce, six hours on the counter, heated to 170°F.",
+      "g": "x",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "heat-mends-all",
+       "q": "heat-mends-all"
+      }
+     },
+     {
+      "t": "Chicken stew from the hot car, two hours, then 180°F.",
+      "g": "x",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "heat-mends-all",
+       "q": "heat-mends-all"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Party meatballs, out since yesterday, heated to 165°F.",
+      "g": "x",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "heat-mends-all",
+       "q": "heat-mends-all"
+      }
+     },
+     {
+      "t": "Cooked beans, warm all night, smelling fresh, boiled again.",
+      "g": "x",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "heat-mends-all",
+       "q": "heat-mends-all"
+      }
+     },
+     {
+      "t": "Pasta with egg sauce, on the table from noon to six, then baked.",
+      "g": "x",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "heat-mends-all",
+       "q": "heat-mends-all"
+      }
+     },
+     {
+      "t": "A ham sandwich, all day in a warm bag, then toasted.",
+      "g": "x",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "heat-mends-all",
+       "q": "heat-mends-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-meal-on-a-line",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "meal": "rice off the heat at 5:30; on the table 6:00 to 7:00; everybody talks; into the refrigerator 8:15",
+      "key": "2 hours 45 minutes, too long; with 7:00 it is 1 hour 30 minutes; for rice 1 hour is the aim"
+     },
+     {
+      "meal": "potato salad out of the refrigerator at 11:30 for a picnic at 95°F; eaten at 12:15; the rest packed on ice at 1:00",
+      "key": "1 hour 30 minutes, and at 95°F the limit is 1 hour; keep the bowl on ice"
+     },
+     {
+      "meal": "chicken stew off the heat at 6:00, eaten until 6:50, the full pot into the refrigerator at 7:00",
+      "key": "the clock looks good, but the middle of a full pot stays warm for hours; flat boxes"
+     },
+     {
+      "meal": "a birthday cake with cream out at 2:00, back at 2:50, out again at 5:00, back at 6:30",
+      "key": "50 minutes and 90 minutes make 2 hours 20 minutes; cut what you need and put the rest back at once"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "draw a line with hours on it and mark this meal: {meal}",
+   "ask": "color the stretches between 40°F and 140°F (4 and 60°C) | how long are they together? | is that within the limit? | change one thing so that it works | one answer: {key}",
+   "watch": [
+    {
+     "see": "If you added every warm stretch",
+     "means": "That is how the rule works.",
+     "next": "Look for the longest one and shorten that."
+    },
+    {
+     "see": "If you counted only the time at the table",
+     "means": "The time on the stove, heat off, counts too.",
+     "next": "Start at the moment the heat goes off."
+    },
+    {
+     "see": "If you set the clock back to zero in the refrigerator",
+     "means": "Cold slows the growth, but it does not take it back.",
+     "next": "Add the times."
+    },
+    {
+     "see": "If you changed the menu instead of the clock",
+     "means": "That can work, but it was not the question.",
+     "next": "Move one time or add ice."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "why-boiling-is-too-late",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "an uncle who says: “I boil it again, then everything in it is dead.”",
+      "turn": "dead germs can leave poison behind"
+     },
+     {
+      "who": "a friend who says: “It smells fine, so nothing grew.”",
+      "turn": "the germs that make you ill often leave no smell"
+     },
+     {
+      "who": "a cook who says: “The two hours start again each time I chill it.”",
+      "turn": "what grew the first time is still there"
+     },
+     {
+      "who": "a neighbor who says: “The microwave kills everything, the plate was burning hot.”",
+      "turn": "it heats unevenly, and cold spots stay"
+     }
+    ]
+   },
+   "materials": "paper; a partner if you like",
+   "setup": "you write a note of four sentences to {who}",
+   "ask": "use the numbers 40, 140 and 2 | give the reason, not only the rule | the point that must be in it: {turn} | read it once as the other person: what would they still ask?",
+   "watch": [
+    {
+     "see": "If you wrote germs and poison as two things",
+     "means": "That is the key to it.",
+     "next": "Add one food as an example."
+    },
+    {
+     "see": "If you only wrote the rule",
+     "means": "A rule without a reason is soon forgotten.",
+     "next": "Add what happens in the food during those hours."
+    },
+    {
+     "see": "If your note sounds like scolding",
+     "means": "People stop reading.",
+     "next": "Begin with what the person gets right."
+    },
+    {
+     "see": "If you mixed up the numbers",
+     "means": "40 and 140 are temperatures, 2 is hours.",
+     "next": "Write the unit behind each number."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "measuring real food": "with raw or hot food only beside a grown-up; not a task here",
+  "generator wanted": "time out of the cold added up"
+ },
+ "lines": {
+  "clock": "a food that spoils: what does the clock say?",
+  "clock.k": "all the time between 40°F and 140°F (4 and 60°C) together stays within 2 hours, or 1 hour above 90°F (32°C)",
+  "clock.o": "the times out of the cold add up to more than the limit, and heating again does not mend it",
+  "clock.n": "at 40°F (4°C) or below, and at 140°F (60°C) or above, germs hardly grow",
+  "clock.w1": "40 + 30 = 70 minutes, which is under 2 hours",
+  "clock.w2": "80 minutes, which is under 2 hours",
+  "clock.w3": "25 + 50 + 20 = 95 minutes, which is under 2 hours",
+  "clock.w4": "45 minutes together",
+  "clock.w5": "above 90°F (32°C) the limit is 1 hour, and this was 45 minutes",
+  "clock.w6": "90 minutes together",
+  "clock.w7": "100 minutes, which is under 2 hours",
+  "clock.w8": "the three times add up to 60 minutes",
+  "clock.w9": "50 minutes, and the car was not hot",
+  "clock.w10": "105 minutes, just under 2 hours",
+  "clock.w11": "above 90°F (32°C) the limit is 1 hour, and this was 35 minutes",
+  "clock.w12": "above 90°F (32°C) the limit is 1 hour, not 2",
+  "clock.w13": "1 hour and 1 hour 30 minutes make 2 hours 30 minutes",
+  "clock.w14": "the cold stops the clock but does not turn it back: 2 hours 20 minutes",
+  "clock.w15": "above 90°F (32°C) the limit is 1 hour",
+  "clock.w16": "2 hours 30 minutes",
+  "clock.w17": "50 + 45 + 40 = 135 minutes, over 120",
+  "clock.w18": "together 125 minutes, over 120",
+  "clock.w19": "four and a half hours; an ice pack would have kept it cold",
+  "clock.w20": "2 hours 45 minutes",
+  "proof": "is the food safe to eat now? the food was fresh and never stood out, unless the text says so",
+  "proof.y": "a thermometer in the thickest part shows the number for this food",
+  "proof.n": "the thermometer is below the number for this food, so it goes on cooking",
+  "proof.q": "a look, a smell, a clock or a feeling is not a temperature",
+  "proof.x": "it was warm too long; the poison some germs leave stays when it is heated",
+  "proof.w1": "poultry needs 165°F (74°C); pink near the bone does not matter then",
+  "proof.w2": "ground poultry needs 165°F (74°C)",
+  "proof.w3": "ground beef needs 160°F (71°C)",
+  "proof.w4": "a whole cut needs 145°F (63°C) and 3 minutes of rest",
+  "proof.w5": "leftovers need 165°F (74°C)",
+  "proof.w6": "egg dishes need 160°F (71°C)",
+  "proof.w7": "fish needs 145°F (63°C)",
+  "proof.w8": "a whole cut needs 145°F (63°C) and 3 minutes of rest; rosy does not matter then",
+  "proof.w9": "poultry needs 165°F (74°C), and white meat proves nothing",
+  "proof.w10": "ground beef needs 160°F (71°C); 145°F is only for whole cuts",
+  "proof.w11": "ground poultry is still poultry: 165°F (74°C)",
+  "proof.w12": "a whole cut needs 145°F (63°C) and 3 minutes of rest",
+  "proof.w13": "leftovers need 165°F (74°C) all through",
+  "proof.w14": "egg dishes need 160°F (71°C)",
+  "proof.w15": "fish needs 145°F (63°C), or until it is opaque and flakes",
+  "proof.w16": "ground pork needs 160°F (71°C)",
+  "proof.w17": "many burgers turn brown before they reach 160°F (71°C)",
+  "proof.w18": "a microwave heats unevenly; the plate can be hot while the middle is cold",
+  "proof.w19": "above 90°F (32°C) the limit is one hour; the number on the thermometer comes too late"
+ },
+ "sources": [
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
+  "https://www.cdc.gov/food-safety/foods/chicken.html",
+  "heat-stable poison: https://www.fda.gov/media/83271/download (Bad Bug Book, chapter Staphylococcus aureus, not read, read); practice/SAFETY-FACTS.md (rice)"
+ ]
+}

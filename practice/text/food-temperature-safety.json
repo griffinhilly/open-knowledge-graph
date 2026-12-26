@@ -1,0 +1,168 @@
+{
+ "title": "Food temperature safety",
+ "intro": "You are learning when food is safe: how long it may stay out of the cold, and how hot it must get inside.",
+ "errors": {
+  "heat-mends-all": {
+   "means": "You may think only of living germs.",
+   "next": "Ask yourself: what have the germs left behind?"
+  },
+  "starts-the-clock-late": {
+   "means": "You may start again at zero when the food goes back into the cold.",
+   "next": "Add all the times out of the cold on one line."
+  },
+  "forgets-the-hot-day": {
+   "means": "You may know one number only.",
+   "next": "First ask yourself: is it hotter than 90°F (32°C) there?"
+  },
+  "sees-danger-everywhere": {
+   "means": "You may think that any time at room warmth spoils food.",
+   "next": "Write the minutes down and compare them with the limit."
+  },
+  "trusts-the-senses": {
+   "means": "You may trust what works for burnt or stale food.",
+   "next": "Ask yourself: could a germ be there and change nothing you can see?"
+  },
+  "wrong-number": {
+   "means": "You may have mixed up whole, ground and poultry.",
+   "next": "Ask yourself: is it a bird, is it ground, or is it one whole piece?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "add-up-the-clock": {
+   "title": "Add up the clock",
+   "about": "This checks that you can add up time out of the cold and apply the limit."
+  },
+  "what-does-it-prove": {
+   "title": "What does it prove?",
+   "about": "This checks that you can tell proof from a sign that proves nothing."
+  },
+  "one-meal-on-a-line": {
+   "title": "One meal on a line",
+   "materials": "Paper and a pencil",
+   "setup": "Draw a line with hours on it. Mark this meal on it:\n{meal}",
+   "say": "Color the stretches when the food was between 40°F and 140°F (4 and 60°C). How long are they together? Is that within the limit? Change one thing so that it works. Then compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you added every warm stretch:",
+     "means": "That is how the rule works.",
+     "next": "Look for the longest one and shorten that."
+    },
+    {
+     "see": "If you counted only the time at the table:",
+     "means": "The time on the stove, heat off, counts too.",
+     "next": "Start at the moment the heat goes off."
+    },
+    {
+     "see": "If you set the clock back to zero in the refrigerator:",
+     "means": "Cold slows the growth, but it does not take it back.",
+     "next": "Add the times."
+    },
+    {
+     "see": "If you changed the menu instead of the clock:",
+     "means": "That can work, but it was not the question.",
+     "next": "Move one time or add ice."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "rice off the heat at 5:30; on the table 6:00 to 7:00; everybody talks; into the refrigerator 8:15": "Rice off the heat at 5:30.\nOn the table 6:00 to 7:00.\nEverybody talks.\nInto the refrigerator 8:15.",
+    "2 hours 45 minutes, too long; with 7:00 it is 1 hour 30 minutes; for rice 1 hour is the aim": "2 hours 45 minutes, too long.\nWith 7:00 it is 1 hour 30 minutes.\nFor rice 1 hour is the aim.",
+    "potato salad out of the refrigerator at 11:30 for a picnic at 95°F; eaten at 12:15; the rest packed on ice at 1:00": "Potato salad out of the refrigerator at 11:30 for a picnic at 95°F.\nEaten at 12:15.\nThe rest packed on ice at 1:00.",
+    "1 hour 30 minutes, and at 95°F the limit is 1 hour; keep the bowl on ice": "1 hour 30 minutes, and at 95°F the limit is 1 hour.\nKeep the bowl on ice.",
+    "chicken stew off the heat at 6:00, eaten until 6:50, the full pot into the refrigerator at 7:00": "Chicken stew off the heat at 6:00, eaten until 6:50, the full pot into the refrigerator at 7:00.",
+    "the clock looks good, but the middle of a full pot stays warm for hours; flat boxes": "The clock looks good, but the middle of a full pot stays warm for hours.\nFlat boxes.",
+    "a birthday cake with cream out at 2:00, back at 2:50, out again at 5:00, back at 6:30": "A birthday cake with cream out at 2:00, back at 2:50, out again at 5:00, back at 6:30.",
+    "50 minutes and 90 minutes make 2 hours 20 minutes; cut what you need and put the rest back at once": "50 minutes and 90 minutes make 2 hours 20 minutes.\nCut what you need and put the rest back at once."
+   }
+  },
+  "why-boiling-is-too-late": {
+   "title": "Why boiling is too late",
+   "materials": "Paper; a partner if you like",
+   "setup": "You write a note of four sentences to {who}",
+   "say": "Use the numbers 40°F, 140°F (4 and 60°C) and 2 hours. Give the reason, not only the rule. This point must be in your note:\n{turn}\nRead the note once as the other person. What would they still ask?",
+   "watch": [
+    {
+     "see": "If you wrote germs and poison as two things:",
+     "means": "That is the key to it.",
+     "next": "Add one food as an example."
+    },
+    {
+     "see": "If you only wrote the rule:",
+     "means": "A rule without a reason is soon forgotten.",
+     "next": "Add what happens in the food during those hours."
+    },
+    {
+     "see": "If your note sounds like scolding:",
+     "means": "People stop reading.",
+     "next": "Begin with what the person gets right."
+    },
+    {
+     "see": "If you mixed up the numbers:",
+     "means": "40 and 140 are temperatures, 2 is hours.",
+     "next": "Write the unit behind each number."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "dead germs can leave poison behind": "Dead germs can leave poison behind.",
+    "the germs that make you ill often leave no smell": "The germs that make you ill often leave no smell.",
+    "what grew the first time is still there": "What grew the first time is still there.",
+    "it heats unevenly, and cold spots stay": "It heats unevenly, and cold spots stay."
+   }
+  }
+ },
+ "lines": {
+  "clock": "This food can spoil. What does the clock say about it? Tap one. Then tap the check mark.",
+  "proof": "Is the food safe to eat now? It was fresh and never stood out, unless the text says so. Tap one. Then tap the check mark.",
+  "clock.k": "All the time between 40°F and 140°F (4 and 60°C) stays within 2 hours. Above 90°F (32°C), the limit is 1 hour.",
+  "clock.o": "The times out of the cold add up to more than the limit, and heating again does not mend it.",
+  "clock.n": "At 40°F (4°C) or below, and at 140°F (60°C) or above, germs hardly grow.",
+  "clock.w1": "40 + 30 = 70 minutes, which is under 2 hours.",
+  "clock.w2": "80 minutes, which is under 2 hours.",
+  "clock.w3": "25 + 50 + 20 = 95 minutes, which is under 2 hours.",
+  "clock.w4": "The two stretches make 45 minutes together.",
+  "clock.w5": "Above 90°F (32°C) the limit is 1 hour, and this was 45 minutes.",
+  "clock.w6": "The two stretches make 90 minutes together.",
+  "clock.w7": "100 minutes, which is under 2 hours.",
+  "clock.w8": "The three times add up to 60 minutes.",
+  "clock.w9": "50 minutes, and the car was not hot.",
+  "clock.w10": "105 minutes, just under 2 hours.",
+  "clock.w11": "Above 90°F (32°C) the limit is 1 hour, and this was 35 minutes.",
+  "clock.w12": "Above 90°F (32°C) the limit is 1 hour, not 2.",
+  "clock.w13": "1 hour and 1 hour 30 minutes make 2 hours 30 minutes.",
+  "clock.w14": "The cold stops the clock but does not turn it back: 2 hours 20 minutes.",
+  "clock.w15": "Above 90°F (32°C) the limit is 1 hour, and this was 1 hour 15 minutes.",
+  "clock.w16": "The time out is 2 hours 30 minutes, which is over 2 hours.",
+  "clock.w17": "50 + 45 + 40 = 135 minutes, over 120.",
+  "clock.w18": "Together 125 minutes, over 120.",
+  "clock.w19": "The sandwich was out for four and a half hours. An ice pack would have kept it cold.",
+  "clock.w20": "The time out is 2 hours 45 minutes, which is over 2 hours.",
+  "proof.y": "A thermometer in the thickest part shows the number for this food.",
+  "proof.n": "The thermometer is below the number for this food, so it goes on cooking.",
+  "proof.q": "A look, a smell, a clock or a feeling is not a temperature.",
+  "proof.x": "It was warm too long. The poison some germs leave stays when it is heated.",
+  "proof.w1": "Poultry needs 165°F (74°C). Pink near the bone does not matter then.",
+  "proof.w2": "Ground poultry needs 165°F (74°C).",
+  "proof.w3": "Ground beef needs 160°F (71°C).",
+  "proof.w4": "A whole cut needs 145°F (63°C) and 3 minutes of rest.",
+  "proof.w5": "Leftovers need 165°F (74°C).",
+  "proof.w6": "Egg dishes need 160°F (71°C).",
+  "proof.w7": "Fish needs 145°F (63°C).",
+  "proof.w8": "A whole cut needs 145°F (63°C) and 3 minutes of rest. Rosy does not matter then.",
+  "proof.w9": "Poultry needs 165°F (74°C), and white meat proves nothing.",
+  "proof.w10": "Ground beef needs 160°F (71°C). 145°F (63°C) is only for whole cuts.",
+  "proof.w11": "Ground poultry is still poultry: 165°F (74°C).",
+  "proof.w12": "A whole cut needs 145°F (63°C) and 3 minutes of rest.",
+  "proof.w13": "Leftovers need 165°F (74°C) all through.",
+  "proof.w14": "Egg dishes need 160°F (71°C).",
+  "proof.w15": "Fish needs 145°F (63°C), or until it is opaque and flakes.",
+  "proof.w16": "Ground pork needs 160°F (71°C).",
+  "proof.w17": "Many burgers turn brown before they reach 160°F (71°C).",
+  "proof.w18": "A microwave heats unevenly. The plate can be hot while the middle is cold.",
+  "proof.w19": "Above 90°F (32°C) the limit is 1 hour. The number on the thermometer comes too late."
+ }
+}

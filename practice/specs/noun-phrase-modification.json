@@ -1,0 +1,755 @@
+{
+ "topic": "noun-phrase-modification",
+ "learner": "self",
+ "understand": {
+  "head": "a group around a noun can be long: the last noun before of, with, who and the like is the thing itself: a chocolate cake recipe book is a book",
+  "front": "before it stand words such as the, two, old, and other nouns that tell the kind: school bus driver",
+  "back": "after it stand groups such as on the hill, with red hair, who sings, written in green ink",
+  "chain": "groups at the back can hang on the nearest noun or on an earlier one: the key to the shed that is made of brass",
+  "check": "sense, the verb (is, are) or he, she, it can show which noun is meant; if nothing shows it, rewrite",
+  "load": "a string of nouns is short but hard: open it with of, for, that"
+ },
+ "can": {
+  "head": {
+   "claim": "recognize",
+   "does": "says what thing a string of nouns names"
+  },
+  "tie": {
+   "claim": "explain",
+   "does": "says which noun the last part belongs to, or that one cannot know"
+  },
+  "open": {
+   "claim": "transfer",
+   "does": "opens a string of nouns for a reader and packs one for a label"
+  },
+  "grow": {
+   "claim": "produce",
+   "does": "grows a group on both sides and stops in time"
+  }
+ },
+ "errors": {
+  "stops-in-the-middle": {
+   "looks": "stops at a noun in the middle",
+   "suggests": "may read only as far as a word one knows",
+   "next": "which thing could you point at? in a row it is the last noun; before “of”, “with”, “on”, “that” or “who” it is the first"
+  },
+  "takes-the-first-noun": {
+   "looks": "takes the first noun for the thing itself",
+   "suggests": "in many languages it stands first",
+   "next": "what could you point at? read the last noun first"
+  },
+  "ties-to-the-first": {
+   "looks": "ties the last part to the first noun",
+   "suggests": "may think of the main person or thing",
+   "next": "try it with the nearest noun"
+  },
+  "sees-doubt-where-none-is": {
+   "looks": "finds it unclear",
+   "suggests": "may have become careful",
+   "next": "look for a clue: is or are, who or which, what makes sense"
+  },
+  "ties-to-the-nearest": {
+   "looks": "ties the last part to the nearest noun",
+   "suggests": "often right, but not here",
+   "next": "try it: can that thing do or be this?"
+  },
+  "does-not-see-two-readings": {
+   "looks": "sees one reading only",
+   "suggests": "the first one that comes often hides the other",
+   "next": "try both: does either one fail?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-in-the-end",
+   "can": "head",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "head",
+    "items": [
+     {
+      "id": "i1",
+      "show": "a chocolate cake recipe book",
+      "a": "a book with recipes for chocolate cake",
+      "no": {
+       "a cake made from a recipe in a book": "stops-in-the-middle",
+       "chocolate in the shape of a book": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "the school bus driver training",
+      "a": "lessons for people who drive school buses",
+      "no": {
+       "a person who drives a school bus": "stops-in-the-middle",
+       "a school for buses": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "a horse race winner",
+      "a": "one who has won a race of horses",
+      "no": {
+       "a race that horses have won": "stops-in-the-middle",
+       "a horse that is raced by a winner": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "a race car",
+      "a": "a car for races",
+      "no": {
+       "a race for cars": "takes-the-first-noun",
+       "a race that a car has won": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "a car race",
+      "a": "a race for cars",
+      "no": {
+       "a car for races": "takes-the-first-noun",
+       "a car that has won a race": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "a garden shed door key",
+      "a": "a key for the door of a garden shed",
+      "no": {
+       "a door of a shed in a garden": "stops-in-the-middle",
+       "a garden with a shed": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "an apple tree",
+      "a": "a tree on which apples grow",
+      "no": {
+       "an apple that fell off a tree": "takes-the-first-noun",
+       "an apple in the shape of a tree": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "the ticket office window cleaner",
+      "a": "a person who cleans office windows",
+      "no": {
+       "a window in an office for tickets": "stops-in-the-middle",
+       "a ticket for the cleaner": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "a paper cup factory",
+      "a": "a place where paper cups are made",
+      "no": {
+       "a cup from a factory for paper": "stops-in-the-middle",
+       "paper from a cup factory": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "a cup paper factory",
+      "a": "a place where paper for cups is made",
+      "no": {
+       "paper from which cups are made": "stops-in-the-middle",
+       "a cup that is made of paper": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "a fish soup pot lid",
+      "a": "a lid for a pot in which one cooks fish soup",
+      "no": {
+       "a pot in which one cooks soup": "stops-in-the-middle",
+       "a fish on a lid": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "a case for a violin with a lock on it",
+      "a": "a case",
+      "no": {
+       "a lock": "stops-in-the-middle",
+       "a violin": "stops-in-the-middle"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "the book on the recipe for chocolate cake",
+      "a": "a book",
+      "no": {
+       "a recipe": "stops-in-the-middle",
+       "a cake": "stops-in-the-middle"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "the door of the shed in the garden",
+      "a": "a door",
+      "no": {
+       "a shed": "stops-in-the-middle",
+       "a garden": "stops-in-the-middle"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "the horse of the queen’s sister",
+      "a": "a horse",
+      "no": {
+       "a sister": "stops-in-the-middle",
+       "a queen": "stops-in-the-middle"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "the queen’s sister’s horse",
+      "a": "a horse",
+      "no": {
+       "a queen with a horse": "takes-the-first-noun",
+       "a sister": "stops-in-the-middle"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "a photo of a painting of a dog",
+      "a": "a photo",
+      "no": {
+       "a painting": "stops-in-the-middle",
+       "a dog that is in a photo": "stops-in-the-middle"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "the man who sold my aunt a car",
+      "a": "a man",
+      "no": {
+       "an aunt with a new car": "stops-in-the-middle",
+       "a car": "stops-in-the-middle"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "something cold to drink with a straw in it",
+      "a": "a cold drink",
+      "no": {
+       "a straw": "stops-in-the-middle",
+       "a cold straw": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "a flower garden",
+      "a": "a garden full of flowers",
+      "no": {
+       "a flower that grows in a garden": "takes-the-first-noun",
+       "a flower in the shape of a garden": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "a garden flower",
+      "a": "a flower that grows in gardens",
+      "no": {
+       "a garden full of flowers": "takes-the-first-noun",
+       "a garden in the shape of a flower": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "the lake boat rental shop sign",
+      "a": "a sign of a shop that rents out boats on a lake",
+      "no": {
+       "a shop that rents out boats": "stops-in-the-middle",
+       "a lake with a boat": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "a milk chocolate bar",
+      "a": "a bar of chocolate made with milk",
+      "no": {
+       "milk with a bar of chocolate in it": "takes-the-first-noun",
+       "milk that is flavored with chocolate": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "chocolate milk",
+      "a": "milk with chocolate in it",
+      "no": {
+       "chocolate with milk in it": "takes-the-first-noun",
+       "a chocolate bar beside a glass of milk": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "a bicycle chain oil bottle",
+      "a": "a bottle of oil for chains",
+      "no": {
+       "oil for a chain": "stops-in-the-middle",
+       "a bicycle": "takes-the-first-noun"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "the football team bus driver’s hat",
+      "a": "a hat that belongs to a driver",
+      "no": {
+       "the driver of a bus": "stops-in-the-middle",
+       "a team that plays football": "takes-the-first-noun"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-noun-does-it-hang-on",
+   "can": "tie",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tie",
+    "groups": {
+     "n": "the noun right before it",
+     "f": "the noun further back",
+     "e": "either one: it is ambiguous"
+    },
+    "items": [
+     {
+      "t": "the lid of the pot WITH SOUP IN IT",
+      "g": "n",
+      "e": {
+       "f": "ties-to-the-first",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "the owner of the dogs THAT ARE BARKING",
+      "g": "n",
+      "e": {
+       "f": "ties-to-the-first",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "a letter from a friend WHO LIVES IN MAINE",
+      "g": "n",
+      "e": {
+       "f": "ties-to-the-first",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "the shelf over the sink THAT LEAKS",
+      "g": "n",
+      "e": {
+       "f": "ties-to-the-first",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "We met the driver of a bus WITH FORTY SEATS.",
+      "g": "n",
+      "e": {
+       "f": "ties-to-the-first",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "Who has the keys to the shed BUILT IN 1920?",
+      "g": "n",
+      "e": {
+       "f": "ties-to-the-first",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "She sang about a ship THAT SANK.",
+      "g": "n",
+      "e": {
+       "f": "ties-to-the-first",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "The cat slept under a car WITH NO WHEELS.",
+      "g": "n",
+      "e": {
+       "f": "ties-to-the-first",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "There is a hole in the coat I BOUGHT YESTERDAY.",
+      "g": "n",
+      "e": {
+       "f": "ties-to-the-first",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "She drew the crown of a queen WHO RULED LONG AGO.",
+      "g": "n",
+      "e": {
+       "f": "ties-to-the-first",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "the recipe for the soup WRITTEN BY MY AUNT",
+      "g": "f",
+      "e": {
+       "n": "ties-to-the-nearest",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "the owner of the dogs WHO IS WAVING HER HAT",
+      "g": "f",
+      "e": {
+       "n": "ties-to-the-nearest",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "a letter from a friend WRITTEN IN INK",
+      "g": "f",
+      "e": {
+       "n": "ties-to-the-nearest",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "the shelf over the sink FULL OF BOOKS",
+      "g": "f",
+      "e": {
+       "n": "ties-to-the-nearest",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "We heard the driver of the bus HUMMING A SONG.",
+      "g": "f",
+      "e": {
+       "n": "ties-to-the-nearest",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "Who has a map of the island FOLDED TWICE?",
+      "g": "f",
+      "e": {
+       "n": "ties-to-the-nearest",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "She sang a song about a ship IN THREE VERSES.",
+      "g": "f",
+      "e": {
+       "n": "ties-to-the-nearest",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "A smell of bread COMING UP THE STAIRS woke us.",
+      "g": "f",
+      "e": {
+       "n": "ties-to-the-nearest",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "There is a hole in the fence AS SMALL AS A COIN.",
+      "g": "f",
+      "e": {
+       "n": "ties-to-the-nearest",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "I dropped the box of pencils WITH THE BROKEN HINGE.",
+      "g": "f",
+      "e": {
+       "n": "ties-to-the-nearest",
+       "e": "sees-doubt-where-none-is"
+      }
+     },
+     {
+      "t": "the brother of the singer WHO LIVES NEXT DOOR",
+      "g": "e",
+      "e": {
+       "n": "does-not-see-two-readings",
+       "f": "does-not-see-two-readings"
+      }
+     },
+     {
+      "t": "the lid of the box MADE OF WOOD",
+      "g": "e",
+      "e": {
+       "n": "does-not-see-two-readings",
+       "f": "does-not-see-two-readings"
+      }
+     },
+     {
+      "t": "a photo of a car FROM 1950",
+      "g": "e",
+      "e": {
+       "n": "does-not-see-two-readings",
+       "f": "does-not-see-two-readings"
+      }
+     },
+     {
+      "t": "the cup beside the plate WITH THE GOLD RIM",
+      "g": "e",
+      "e": {
+       "n": "does-not-see-two-readings",
+       "f": "does-not-see-two-readings"
+      }
+     },
+     {
+      "t": "We met the coach of the player FROM CHILE.",
+      "g": "e",
+      "e": {
+       "n": "does-not-see-two-readings",
+       "f": "does-not-see-two-readings"
+      }
+     },
+     {
+      "t": "Who knows the boy next to the teacher WHO IS LAUGHING?",
+      "g": "e",
+      "e": {
+       "n": "does-not-see-two-readings",
+       "f": "does-not-see-two-readings"
+      }
+     },
+     {
+      "t": "She painted the dog behind the farmer STANDING IN THE DOORWAY.",
+      "g": "e",
+      "e": {
+       "n": "does-not-see-two-readings",
+       "f": "does-not-see-two-readings"
+      }
+     },
+     {
+      "t": "I like the cover of the book YOU GAVE ME.",
+      "g": "e",
+      "e": {
+       "n": "does-not-see-two-readings",
+       "f": "does-not-see-two-readings"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The sister of the pilot IN THE RED COAT waved.",
+      "g": "e",
+      "e": {
+       "n": "does-not-see-two-readings",
+       "f": "does-not-see-two-readings"
+      }
+     },
+     {
+      "t": "We wrote to the friend of my cousin WHO PLAYS CHESS.",
+      "g": "e",
+      "e": {
+       "n": "does-not-see-two-readings",
+       "f": "does-not-see-two-readings"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "open-the-string",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the town hall clock repair plan meeting",
+      "o": "the meeting about the plan to repair the clock on the town hall"
+     },
+     {
+      "p": "a student library card renewal form",
+      "o": "a form with which students renew their library cards"
+     },
+     {
+      "p": "the river bridge school bus delay notice",
+      "o": "a notice that school buses are late because of the bridge over the river"
+     },
+     {
+      "p": "a rainwater garden tank lid",
+      "o": "the lid of a tank that collects rainwater for the garden"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "from an office: “{p}”",
+   "ask": "find the head, the noun that names the thing itself: here it is the last noun | open the string from the back, noun by noun, with “of”, “for”, “on”, “that” or “because”, for example: “{o}” | did you have to guess? mark the spot; the string hid something there | now the other way: pack this into three nouns for a label: “a box for keeping the lids of jars” | rule for your own texts: how many nouns in a row would you allow? give a reason and one exception | read the string to somebody once; what do they remember? alone: read it, wait a minute, write it down",
+   "watch": [
+    {
+     "see": "starts from the first noun",
+     "means": "the reader of English must wait for the last one",
+     "next": "ask: what could you point at?"
+    },
+    {
+     "see": "two openings are possible",
+     "means": "then the string was unclear",
+     "next": "say which facts would decide"
+    },
+    {
+     "see": "finds the string better",
+     "means": "it is short, and good on a label",
+     "next": "ask: is there room for the longer one?"
+    },
+    {
+     "see": "the packed label puzzles a partner",
+     "means": "one noun too many, or in the wrong order",
+     "next": "take one out"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "grow-it-until-it-breaks",
+   "can": "grow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "dog",
+      "x": "the small brown dog with one white ear that sleeps on our steps"
+     },
+     {
+      "n": "letter",
+      "x": "the long letter from my aunt that nobody could read"
+     },
+     {
+      "n": "bridge",
+      "x": "the old stone bridge over the river behind the mill"
+     },
+     {
+      "n": "idea",
+      "x": "the best idea for a rainy day that anyone in our street has had"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a single noun: “{n}”",
+   "ask": "add one word or phrase after the other, before it and behind it, in turn; write each stage under the last one | after each stage ask: which dogs, letters, bridges or ideas are now left out? | example of a middle stage: “{x}” | go on until it breaks: a part hangs on the wrong noun, or nobody can remember the beginning | take out the part that broke it; put it into a sentence of its own | compare with a partner, or with a sentence from a book: how much do good writers hang on one noun?",
+   "watch": [
+    {
+     "see": "adds only words before the noun",
+     "means": "the space behind it is larger",
+     "next": "try “with”, “on”, “that” or “who”"
+    },
+    {
+     "see": "each part adds beauty, but does not narrow it down",
+     "means": "description is a use as well",
+     "next": "ask: which one do I mean?"
+    },
+    {
+     "see": "a clause with “that” at the end belongs to the wrong noun",
+     "means": "the usual breaking point",
+     "next": "read only the last noun and that part"
+    },
+    {
+     "see": "it never breaks",
+     "means": "well built",
+     "next": "read it aloud once to somebody and ask what it was about"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the order of adjectives": "adjective-order-and-coordination",
+  "where the group begins and ends": "noun-phrases",
+  "a part tied to the wrong word": "misplaced-modifiers"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Noun_phrase"
+ ],
+ "lines": {
+  "head.i1": "what does the whole noun phrase name?",
+  "head.i1.why": "the head is the last noun, “book”",
+  "head.i2": "what does the whole noun phrase name?",
+  "head.i2.why": "the head is the last noun, “training”: something one takes part in",
+  "head.i3": "what does the whole noun phrase name?",
+  "head.i3.why": "the head is the last noun, “winner”",
+  "head.i4": "what does the whole noun phrase name?",
+  "head.i4.why": "the head is the last noun, “car”",
+  "head.i5": "what does the whole noun phrase name?",
+  "head.i5.why": "the head is the last noun, “race”",
+  "head.i6": "what does the whole noun phrase name?",
+  "head.i6.why": "the head is the last noun, “key”; all the rest tells which key",
+  "head.i7": "what does the whole noun phrase name?",
+  "head.i7.why": "the head is the last noun, “tree”",
+  "head.i8": "what does the whole noun phrase name?",
+  "head.i8.why": "the head is the last noun, “cleaner”",
+  "head.i9": "what does the whole noun phrase name?",
+  "head.i9.why": "the head is the last noun, “factory”",
+  "head.i10": "what does the whole noun phrase name?",
+  "head.i10.why": "the head is the last noun, “factory”, and paper is what it makes",
+  "head.i11": "what does the whole noun phrase name?",
+  "head.i11.why": "the head is the last noun, “lid”",
+  "head.i12": "what does the whole noun phrase name?",
+  "head.i12.why": "the head stands first here, before “for” and “with”",
+  "head.i13": "what does the whole noun phrase name?",
+  "head.i13.why": "the head stands before “on”; all that follows modifies it",
+  "head.i14": "what does the whole noun phrase name?",
+  "head.i14.why": "the head stands before “of”",
+  "head.i15": "what does the whole noun phrase name?",
+  "head.i15.why": "the head stands before “of”",
+  "head.i16": "what does the whole noun phrase name?",
+  "head.i16.why": "the head is the last noun; each “’s” tells whose",
+  "head.i17": "what does the whole noun phrase name?",
+  "head.i17.why": "the head stands before the first “of”",
+  "head.i18": "what does the whole noun phrase name?",
+  "head.i18.why": "the head stands before the relative clause",
+  "head.i19": "what does the whole noun phrase name?",
+  "head.i19.why": "the head is “something”; the rest follows it",
+  "head.i20": "what does the whole noun phrase name?",
+  "head.i20.why": "the head is the last noun, “garden”",
+  "head.i21": "what does the whole noun phrase name?",
+  "head.i21.why": "the head is the last noun, “flower”",
+  "head.i22": "what does the whole noun phrase name?",
+  "head.i22.why": "the head is the last noun, “sign”",
+  "head.i23": "what does the whole noun phrase name?",
+  "head.i23.why": "the head is the last noun, “bar”",
+  "head.i24": "what does the whole noun phrase name?",
+  "head.i24.why": "the head is the last noun, “milk”",
+  "head.i25": "what does the whole noun phrase name?",
+  "head.i25.why": "the head is the last noun, “bottle”",
+  "head.i26": "what does the whole noun phrase name?",
+  "head.i26.why": "the head is the last noun, “hat”; “driver’s” tells whose",
+  "tie": "look at the modifier in capitals: which noun does it modify?",
+  "tie.n": "clear: the sense or the verb form fits only the nearest noun",
+  "tie.f": "clear: the sense or the verb form fits only the earlier noun",
+  "tie.e": "ambiguous: the sense and the verb form fit both nouns, so a reader cannot tell",
+  "tie.w1": "ambiguous: you may have given me the cover or the whole book"
+ }
+}

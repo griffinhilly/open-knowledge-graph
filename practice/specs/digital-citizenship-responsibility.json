@@ -1,0 +1,783 @@
+{
+ "topic": "digital-citizenship-responsibility",
+ "learner": "self",
+ "understand": {
+  "same": "behind each screen is a person; what hurts at a table hurts in a chat",
+  "spread": "passing on is an act of your own: a laugh, a like, a forward add to it",
+  "help": "three things nearly everybody can do: write to the one who is hurt, do not pass it on, tell an adult",
+  "copyright": "copyright: a picture, text or song belongs to its maker from the moment it is made, also without a sign; facts and ideas are free",
+  "license": "a license is a permission with conditions, such as Creative Commons “BY”: use it and name the maker; public domain: free for all",
+  "credit": "naming the maker is honest; it does not replace the permission",
+  "exceptions": "the law allows some uses without asking (short quotes, some uses in class); where the line runs differs by country and case",
+  "repair": "made a mistake? take it down, say sorry to the person, put it right where it was seen"
+ },
+ "can": {
+  "use": {
+   "claim": "explain",
+   "does": "tells what may be used, under which condition"
+  },
+  "chat": {
+   "claim": "recognize",
+   "does": "sees which act helps and which adds to the harm"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes messages that help and that repair"
+  },
+  "rules": {
+   "claim": "transfer",
+   "does": "makes rules for a group chat that hold in hard cases"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "visible-means-free": {
+   "looks": "thinks that what can be seen or credited may be used",
+   "suggests": "copying takes one click",
+   "next": "ask: who made it, and what did they allow?"
+  },
+  "asks-without-need": {
+   "looks": "would ask although it is free or already allowed",
+   "suggests": "better than the other way round",
+   "next": "read the permission once more"
+  },
+  "overlooks-the-harm": {
+   "looks": "takes an act for harmless or helpful that adds to the harm",
+   "suggests": "it feels small from the outside",
+   "next": "ask: how does it look to the one it is about?"
+  },
+  "overlooks-the-help": {
+   "looks": "does not see that a small act helps",
+   "suggests": "help is often quiet",
+   "next": "ask: is the person less alone now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "may-i-use-it",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "use",
+    "groups": {
+     "f": "free to use",
+     "c": "allowed, if you keep the condition",
+     "a": "ask first"
+    },
+    "items": [
+     {
+      "t": "a photo that you took of your own bicycle",
+      "g": "f",
+      "e": {
+       "a": "asks-without-need"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the fact that owls can turn their heads very far",
+      "g": "f",
+      "e": {
+       "a": "asks-without-need"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "a poem from 1820, copied word for word",
+      "g": "f",
+      "e": {
+       "a": "asks-without-need"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "a drawing that you made yourself with a pencil",
+      "g": "f",
+      "e": {
+       "a": "asks-without-need"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "a picture marked “public domain” by the museum that owns it",
+      "g": "f",
+      "e": {
+       "a": "asks-without-need"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "your own words about a book you have read",
+      "g": "f",
+      "e": {
+       "a": "asks-without-need"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "the date of the town festival",
+      "g": "f",
+      "e": {
+       "a": "asks-without-need"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "an idea for a game that you heard, told in your own words and with your own pictures",
+      "g": "f",
+      "e": {
+       "a": "asks-without-need"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "a photo with the sign “CC BY”; you write the photographer’s name under it",
+      "g": "c",
+      "e": {
+       "f": "visible-means-free",
+       "a": "asks-without-need"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "music: “Free for clubs, if you link to my page”",
+      "g": "c",
+      "e": {
+       "f": "visible-means-free",
+       "a": "asks-without-need"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "a drawing marked “CC BY-NC” on your club’s page without money",
+      "g": "c",
+      "e": {
+       "f": "visible-means-free",
+       "a": "asks-without-need"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Aunt Rosa says: “Take my photo, but write that it is mine.”",
+      "g": "c",
+      "e": {
+       "f": "visible-means-free",
+       "a": "asks-without-need"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "a pattern: “Copy as you like, but do not change it”",
+      "g": "c",
+      "e": {
+       "f": "visible-means-free",
+       "a": "asks-without-need"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "a font: “Free, if the license text stays with it”",
+      "g": "c",
+      "e": {
+       "f": "visible-means-free",
+       "a": "asks-without-need"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "a map site that asks for the line “© the map makers” under each map",
+      "g": "c",
+      "e": {
+       "f": "visible-means-free",
+       "a": "asks-without-need"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "icons from a site: “Use them, name us at the bottom of the page”",
+      "g": "c",
+      "e": {
+       "f": "visible-means-free",
+       "a": "asks-without-need"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "a photo from a search for pictures, without any sign",
+      "g": "a",
+      "e": {
+       "f": "visible-means-free",
+       "c": "visible-means-free"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "a comic from a site; the maker’s name would stand under it",
+      "g": "a",
+      "e": {
+       "f": "visible-means-free",
+       "c": "visible-means-free"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "the newest song of a famous band, behind your video",
+      "g": "a",
+      "e": {
+       "f": "visible-means-free",
+       "c": "visible-means-free"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "a classmate’s painting that hangs in the hallway",
+      "g": "a",
+      "e": {
+       "f": "visible-means-free",
+       "c": "visible-means-free"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "two pages from a cookbook that you bought",
+      "g": "a",
+      "e": {
+       "f": "visible-means-free",
+       "c": "visible-means-free"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "a photo that shows your friend asleep on the bus",
+      "g": "a",
+      "e": {
+       "f": "visible-means-free",
+       "c": "visible-means-free"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "a drawing that somebody posted with “Look what I made!”",
+      "g": "a",
+      "e": {
+       "f": "visible-means-free",
+       "c": "visible-means-free"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "a picture with a watermark of an agency across it",
+      "g": "a",
+      "e": {
+       "f": "visible-means-free",
+       "c": "visible-means-free"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "a tune that you made up and recorded yourself",
+      "g": "f",
+      "e": {
+       "a": "asks-without-need"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "the number of days in a leap year",
+      "g": "f",
+      "e": {
+       "a": "asks-without-need"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "a sound marked “Free to use, but not for sale”",
+      "g": "c",
+      "e": {
+       "a": "asks-without-need",
+       "f": "visible-means-free"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "a photo from the school paper: “Yes, if you print our name under it”",
+      "g": "c",
+      "e": {
+       "a": "asks-without-need",
+       "f": "visible-means-free"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "a chapter from a novel that came out last year",
+      "g": "a",
+      "e": {
+       "c": "visible-means-free",
+       "f": "visible-means-free"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "a voice message from your friend, for the opening of your video",
+      "g": "a",
+      "e": {
+       "c": "visible-means-free",
+       "f": "visible-means-free"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "helps-or-adds",
+   "can": "chat",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "chat",
+    "groups": {
+     "h": "it helps",
+     "a": "it adds to the harm"
+    },
+    "items": [
+     {
+      "t": "You write to Kim alone: “That was unfair. Do you want to sit with us?”",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Lin does not forward the photo.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Somebody writes in the chat: “Stop, that is not OK.”",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Ben keeps pictures of the messages, without the photo, and shows them to a teacher.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Aya asks Kim what would help.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The one who posted it deletes it and says sorry to Kim.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Two people change the subject and speak about the match.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You tell an adult, although nobody asked you to.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Mia uses the report button of the site.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "On the way home Tom walks with Kim.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Leo leaves the group after saying why.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Ana writes only “haha”.",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Somebody sends it on, “but only to my best friend”.",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "You press Like and mean nothing by it.",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Paul posts a worse photo of the one who began.",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A friend asks in front of everybody: “Kim, are you crying?”",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "One writes: “It is only a joke, don’t be so touchy.”",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Somebody makes a sticker from the photo.",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The group votes on the funniest comment.",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A boy threatens the one who posted it.",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "You post the story, with Kim’s name, to warn others.",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The photo is copied to a second group, “to keep it as proof”.",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Before lunch somebody saves Kim a seat.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Sam asks everybody in private to delete the photo.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A friend goes with Kim to a teacher.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Nora blocks the sticker and reports it to the site.",
+      "g": "h",
+      "e": {
+       "a": "overlooks-the-help"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Somebody writes: “Send it to me too, I missed it.”",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "One person posts a clown face under the photo.",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A new chat is opened without Kim, only to talk about Kim.",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Somebody tells Kim: “You should not have let them take it.”",
+      "g": "a",
+      "e": {
+       "h": "overlooks-the-harm"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-messages",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "you laughed along in the chat, and in the evening it bothers you",
+      "t": "the one who was laughed at"
+     },
+     {
+      "r": "you passed on a story that turned out to be false",
+      "t": "the group that read it"
+     },
+     {
+      "r": "you used a drawing from the net on a poster without asking",
+      "t": "the person who drew it"
+     },
+     {
+      "r": "a friend posts mean comments and thinks it is fun",
+      "t": "the friend, in private"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a made-up case: {r} | you write to {t}",
+   "ask": "first draft: just write | then check: does it say what happened, without “but” and “only”? does it say what you do now? does it ask for nothing in return? | cut it to four sentences | read it as the other person: which word stings? | when is a talk better than a message? | say what you would do if no answer comes",
+   "watch": [
+    {
+     "see": "“Sorry if you felt hurt”",
+     "means": "it puts the matter on the other one",
+     "next": "write: “I did ...; that was wrong”"
+    },
+    {
+     "see": "a long story about oneself",
+     "means": "an apology is for the other one",
+     "next": "keep one sentence about yourself"
+    },
+    {
+     "see": "nothing about putting it right",
+     "means": "words without a step",
+     "next": "ask: who else saw it, and what do they need to know?"
+    }
+   ],
+   "safety": "made-up case; send nothing | somebody is hurt or in danger for real: tell an adult you trust; it all gets too much: call or text 988 in the US, day or night; danger now: 911"
+  },
+  {
+   "id": "rules-that-hold",
+   "can": "rules",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a class chat of 24 people",
+      "h": "at eleven at night somebody writes 60 messages"
+     },
+     {
+      "g": "a chat of a sports team",
+      "h": "one player was left out of the group, “by mistake”"
+     },
+     {
+      "g": "a group for a school project",
+      "h": "somebody puts in a text from the net as his own"
+     },
+     {
+      "g": "a family chat",
+      "h": "an uncle passes on a frightening warning that is not true"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "you write the rules for {g}",
+   "ask": "at most five rules; each says what one does, not only what is forbidden | test them on this case: {h} | which rule helps, and which is missing? | what happens when somebody breaks a rule? something fair and small | who may change the rules? | argue the other side: a person says, “We need no rules, we are friends”; what is right in that?",
+   "watch": [
+    {
+     "see": "writes only bans",
+     "means": "the usual start",
+     "next": "turn one round: “Ask before you post a photo”"
+    },
+    {
+     "see": "the rule is too wide: “Be nice”",
+     "means": "all agree, and nothing follows",
+     "next": "ask: what would one see somebody do?"
+    },
+    {
+     "see": "wants to throw people out at once",
+     "means": "one mistake is not the end",
+     "next": "find a step before that"
+    }
+   ],
+   "safety": "made-up group"
+  }
+ ],
+ "left_out": {
+  "bullying and help in full": "understanding-bullying",
+  "posts and feeds": "social-media-literacy",
+  "exceptions in copyright law": "differ by country and case; not scored"
+ },
+ "sources": [
+  "https://www.copyright.gov/help/faq/faq-general.html",
+  "https://www.stopbullying.gov/cyberbullying/how-to-report (refused; summary only)",
+  "Creative Commons signs BY and NC: from memory"
+ ],
+ "lines": {
+  "use": "you want it on the public page of your club. What holds?",
+  "use.f": "it is yours, or nobody has a right to it any more, or it is no work of anybody",
+  "use.c": "the maker has said yes and named a condition",
+  "use.a": "the maker has not said yes; that it can be seen changes nothing",
+  "use.w1": "you are the maker",
+  "use.w2": "facts belong to nobody",
+  "use.w3": "the right has run out long ago",
+  "use.w4": "you are the maker",
+  "use.w5": "free for all, as the sign says",
+  "use.w6": "your words are yours",
+  "use.w7": "a date is a fact",
+  "use.w8": "ideas are free, the way they are told is not",
+  "use.w9": "the condition is the name",
+  "use.w10": "put the link there",
+  "use.w11": "name the maker; no business use",
+  "use.w12": "she has said yes, with a condition",
+  "use.w13": "leave it as it is",
+  "use.w14": "keep the text",
+  "use.w15": "write the line",
+  "use.w16": "name the site at the bottom",
+  "use.w17": "no sign does not mean yes",
+  "use.w18": "the name is honest, but it is no permission",
+  "use.w19": "ask the owner; many sites also check for that",
+  "use.w20": "ask the classmate",
+  "use.w21": "you own the book, not the text",
+  "use.w22": "you took it, but ask your friend; a no is a no",
+  "use.w23": "showing is not giving",
+  "use.w24": "the mark says whom to ask",
+  "chat": "in the class chat Kim is laughed at because of a photo. What does this do?",
+  "chat.h": "Kim is less alone, or it spreads less",
+  "chat.a": "it spreads further, or Kim stands more alone",
+  "chat.w1": "one friendly line counts",
+  "chat.w2": "the chain ends there",
+  "chat.w3": "a calm word gives others courage",
+  "chat.w4": "that is proof, not gossip",
+  "chat.w5": "Kim decides about Kim",
+  "chat.w6": "that repairs a part",
+  "chat.w7": "it takes away the audience",
+  "chat.w8": "telling to help is no telling tales",
+  "chat.w9": "the site can take it down",
+  "chat.w10": "being near helps, without big words",
+  "chat.w11": "he shows that it is not all right",
+  "chat.w12": "the laughing gets louder by one",
+  "chat.w13": "that is how it goes round",
+  "chat.w14": "Kim sees one more name",
+  "chat.w15": "now two are hurt",
+  "chat.w16": "a question that shows Kim up",
+  "chat.w17": "it makes Kim’s hurt look like a fault",
+  "chat.w18": "now it can be used again and again",
+  "chat.w19": "a game is made of it",
+  "chat.w20": "a threat is new harm, also for a good cause",
+  "chat.w21": "now many more know it",
+  "chat.w22": "more people see it; words and names are enough as proof",
+  "use.w25": "You are the maker.",
+  "use.w26": "A number like this is a fact.",
+  "use.w27": "Use it, and do not sell it.",
+  "use.w28": "They have said yes, with a condition.",
+  "use.w29": "The writer has not said yes.",
+  "use.w30": "It is your friend’s voice, so your friend decides.",
+  "chat.w23": "Kim is not alone in the room.",
+  "chat.w24": "Fewer copies are left.",
+  "chat.w25": "Telling is easier with somebody beside you.",
+  "chat.w26": "She does not pass it on, and the site can act.",
+  "chat.w27": "That asks for one more copy.",
+  "chat.w28": "One small sign makes the laughing louder.",
+  "chat.w29": "Now Kim is laughed at and shut out.",
+  "chat.w30": "That puts the blame on Kim."
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "title": "Search history and settings",
+ "intro": "You are learning where a search is recorded and which setting changes what. Then you can choose what to keep.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two ideas that sit close together may still be one thing for you.",
+   "next": "Say in one sentence what the one does and the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this word yet.",
+   "next": "Read its meaning on the page once more. Then find the word in the clue that decides."
+  },
+  "takes-the-device-for-all": {
+   "means": "You may think that the record is only on this device. The list in the browser is the only one we see.",
+   "next": "Ask: would another device of yours show it too?"
+  },
+  "mixes-account-and-outside": {
+   "means": "You mixed up what your account keeps and what others keep. Both lie on far computers.",
+   "next": "Ask: can you open it and delete it yourself?"
+  },
+  "picks-the-neighbor-setting": {
+   "means": "You picked a place or setting that does something similar. The names are close.",
+   "next": "Say what should be different tomorrow. Then look which one does that."
+  }
+ },
+ "tasks": {
+  "where-is-it-written": {
+   "title": "Where is it recorded?",
+   "about": "This checks that you know in which of three places a record lies."
+  },
+  "which-setting": {
+   "title": "Which step?",
+   "about": "This checks that you can pick the setting that does what somebody wants."
+  },
+  "the-way-of-one-search": {
+   "title": "The way of a search",
+   "materials": "A large sheet of paper and a pencil.",
+   "setup": "The search: {s}\nWhere: {k}.",
+   "say": "Draw the device, the account, the network, the internet provider and the search site. Join them with lines.\nFollow the search with your finger. Put a dot wherever a record can remain.\nCircle in one color what you can delete yourself, and in another what you cannot.\nCross out the dots that a private window leaves out.\nSay in two sentences what this drawing taught you.",
+   "watch": [
+    {
+     "see": "If you put one dot only, on the device.",
+     "means": "The list we see hides the others.",
+     "next": "Ask: how did the answer reach the device?"
+    },
+    {
+     "see": "If you put a dot in the account although nobody was signed in.",
+     "means": "An account records only for people who are signed in.",
+     "next": "Read the case again."
+    },
+    {
+     "see": "If the many dots worry you.",
+     "means": "That is natural.",
+     "next": "Remember: you may choose what you give, and much is never read by a person."
+    }
+   ],
+   "safety": "Invented searches; you need not tell a partner what you really look for."
+  },
+  "good-for-whom": {
+   "title": "Good for whom?",
+   "materials": "Paper and a pencil.",
+   "setup": "A record: {r}.",
+   "say": "Write the best case for keeping it, in two sentences. One point: {p}.\nWrite the best case against it. One point: {c}.\nIs there a middle way, such as a shorter time, only some of it or a second account?\nChoose for a made-up person, Kim, 14, who shares a tablet with a brother.\nWhat would have to change for Kim to choose the other way?",
+   "watch": [
+    {
+     "see": "If you find only points against it.",
+     "means": "You may think privacy means keeping nothing.",
+     "next": "Ask: what would Kim miss after a week?"
+    },
+    {
+     "see": "If you said “I have nothing to hide.”",
+     "means": "That is an honest thought, but privacy is about choosing, not about guilt.",
+     "next": "Ask: would you want each search read aloud on the bus?"
+    },
+    {
+     "see": "If you found a middle way.",
+     "means": "That is often the best answer.",
+     "next": "Write down which setting does that."
+    }
+   ],
+   "safety": "Made-up person; speak about Kim, not about your own searches."
+  }
+ },
+ "lines": {
+  "rec": "Where does this record lie? Tap one. Then tap the check mark.",
+  "rec.d": "The browser recorded it here; clear it in the browser.",
+  "rec.a": "The account recorded it because you were signed in; look in the settings of the account.",
+  "rec.o": "Somebody else recorded it; your settings do not reach it.",
+  "rec.w1": "The address bar searches the history of this browser.",
+  "rec.w2": "He reads the history on this device.",
+  "rec.w3": "The browser kept what was typed here.",
+  "rec.w4": "The list is on the device.",
+  "rec.w5": "The visitor did not clear the browser history.",
+  "rec.w6": "The browser keeps that list too.",
+  "rec.w7": "The browser compares them with its history.",
+  "rec.w8": "It was recorded on the tablet.",
+  "rec.w9": "They came from this browser only.",
+  "rec.w10": "Both devices are signed in to one account.",
+  "rec.w11": "The page belongs to your account.",
+  "rec.w12": "The account had kept them.",
+  "rec.w13": "All three were signed in to one account.",
+  "rec.w14": "They came with the account.",
+  "rec.w15": "The account carried them over.",
+  "rec.w16": "The switch belongs to the account.",
+  "rec.w17": "The list hangs on the sign-in.",
+  "rec.w18": "Your account in the shop kept it.",
+  "rec.w19": "The network recorded it.",
+  "rec.w20": "The traffic goes through its lines.",
+  "rec.w21": "The site keeps its own records.",
+  "rec.w22": "Its records are its own.",
+  "rec.w23": "The advertiser keeps its own list.",
+  "rec.w24": "The photo lies on the friend’s phone.",
+  "rec.w25": "A picture in the mail was fetched from the sender.",
+  "rec.w26": "The network belongs to the café.",
+  "rec.w27": "Others copied it.",
+  "set": "Which step does what this person wants? Tap one. Then tap the check mark.",
+  "set.why": "Say what should be different tomorrow. Only one step does that.",
+  "set.w1": "Only one line is to go, and the others may stay.",
+  "set.w2": "She wants one entry gone, not the whole list.",
+  "set.w3": "One page of one day is one line.",
+  "set.w4": "He passes the device on, so the whole list on it must go.",
+  "set.w5": "All the old suggestions come from this list.",
+  "set.w6": "The next user should find nothing at all on this list.",
+  "set.w7": "The browser is empty; what is left is in the account.",
+  "set.w8": "The searches came with the sign-in, so they are in the account.",
+  "set.w9": "A list that follows him to every device is in the account.",
+  "set.w10": "It deletes by itself what is older than the time she sets.",
+  "set.w11": "It does the tidying that he forgets.",
+  "set.w12": "New lines still help, and old ones go by themselves.",
+  "set.w13": "Pausing stops new lines from now on.",
+  "set.w14": "While it is paused, the cousin’s videos are not recorded.",
+  "set.w15": "Pausing stops the new ones and leaves the old ones.",
+  "set.w16": "What is never recorded need not be deleted.",
+  "set.w17": "The window writes nothing into the friend’s list.",
+  "set.w18": "The page never gets onto the list that his sister sees.",
+  "set.w19": "Without the permission, the game no longer gets the place.",
+  "set.w20": "A light needs no contacts.",
+  "set.w21": "Without the permission, the app cannot use the microphone.",
+  "set.w22": "Signing out closes the mail for the next person.",
+  "set.w23": "Without her sign-in, the friend does not get to her messages.",
+  "set.w24": "After signing out, the page asks for a name again.",
+  "rec.w28": "This browser kept what was typed here.",
+  "rec.w29": "The songs were recorded under your sign-in.",
+  "rec.w30": "The note is hers, not yours.",
+  "set.w25": "One page is to go, and the rest may stay.",
+  "set.w26": "The whole list on this device is to go.",
+  "set.w27": "The list is in the account, so it shows on both.",
+  "set.w28": "Pausing stops new lines and leaves the old ones.",
+  "set.w29": "The app loses what it does not need.",
+  "set.w30": "Otherwise the friend’s next click opens his mail."
+ }
+}

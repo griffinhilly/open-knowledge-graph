@@ -1,0 +1,163 @@
+{
+ "title": "History, cache and cookies",
+ "intro": "You are learning the three things your browser keeps while you visit pages. That tells you which one to clear, and what happens then.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "cache-holds-the-sign-in": {
+   "means": "You may think the cache keeps you signed in. People often say “clear your cache” when they mean cookies.",
+   "next": "Say: the cache copies pictures, and cookies know who you are."
+  },
+  "mixes-list-and-notes": {
+   "means": "You may be mixing up the list of pages and the notes of the sites. Both speak of the past.",
+   "next": "Ask: who wrote it, the browser or the site?"
+  },
+  "expects-too-much": {
+   "means": "You expect more from clearing than it does. “Clear browsing data” sounds like a clean slate.",
+   "next": "Ask: which store does this lie in, or is it outside the browser?"
+  },
+  "does-not-trust-the-limit": {
+   "means": "You may think that clearing one store hits everything.",
+   "next": "Say what each store holds: a list, copies or notes."
+  },
+  "copies-or-list": {
+   "means": "You may be mixing up copies of page parts and the list of addresses. Visiting pages makes both.",
+   "next": "Ask: does it hold a picture or an address?"
+  }
+ },
+ "tasks": {
+  "history-cache-or-cookie": {
+   "title": "History, cache or cookies?",
+   "about": "This checks that you can tell the three stores apart by what they do."
+  },
+  "what-follows": {
+   "title": "What follows?",
+   "about": "This checks that you can choose what to clear and say what will happen."
+  },
+  "play-the-browser": {
+   "title": "Play the browser",
+   "materials": "Slips of paper, a pencil, three cups and a sheet of paper as the site.",
+   "setup": "Label the three cups “history”, “cache” and “cookies”.\nThe sheet across the table is the site, with its own notebook.\nYou are the browser. A partner is the site, or you play both.\nThis round you will empty {clear}.",
+   "say": "First visit: write the address on a slip for the history cup.\nDraw a tiny picture for the cache cup.\nThe site gives you a note with a number for the cookie cup. It writes the number in its own book.\nSecond visit: what need not cross the table now?\nNow empty {clear} and visit once more.\nSay what happens. Then check: {see}.\nWhat stood in the site’s book the whole time?",
+   "watch": [
+    {
+     "see": "If you emptied the site’s book too.",
+     "means": "Clearing does not reach the site.",
+     "next": "Ask: whose table does the book lie on?"
+    },
+    {
+     "see": "If you put the note into the history cup.",
+     "means": "The list and the note got mixed up.",
+     "next": "Ask: who wrote it, you or the site?"
+    },
+    {
+     "see": "If you see that the picture did not travel twice.",
+     "means": "That is the point of the cache.",
+     "next": "Ask: when does an old copy do harm?"
+    }
+   ],
+   "safety": "On paper; a number stands for the visitor, no real name.",
+   "values": {
+    "all three": "all three cups"
+   }
+  },
+  "the-smallest-broom": {
+   "title": "The smallest step",
+   "materials": "Paper and a pencil.",
+   "setup": "A friend writes to you:\n“{call}”",
+   "say": "Answer in three sentences: which store it is, the smallest step that may help, and what follows for your friend.\nThen compare with this view: {v}.\nWhy not simply clear everything? Name two things that would be lost.\nIf the device belongs to a parent or a school, ask first.",
+   "watch": [
+    {
+     "see": "If you said “Clear everything”.",
+     "means": "That often works, but it costs much.",
+     "next": "Ask: what must your friend type again afterward?"
+    },
+    {
+     "see": "If you named the store but not what follows.",
+     "means": "Your friend gets only half the help.",
+     "next": "Add a sentence that begins “Afterward you will”."
+    },
+    {
+     "see": "If you asked a question back.",
+     "means": "Good helpers do that.",
+     "next": "Ask which question would settle it fastest."
+    }
+   ],
+   "safety": "Made-up messages; change nothing on a device that is not yours without asking."
+  }
+ },
+ "lines": {
+  "three": "Which store of the browser is at work here? Tap one. Then tap the check mark.",
+  "three.h": "The browser keeps a list of the pages you opened, with the time.",
+  "three.c": "The browser keeps copies of page parts, so that it need not fetch them again.",
+  "three.k": "The site left a small note in the browser and reads it again next time.",
+  "three.w1": "The address bar searches the list of visited pages.",
+  "three.w2": "Only the list has day and time.",
+  "three.w3": "She reads the list.",
+  "three.w4": "Titles stand in the list.",
+  "three.w5": "The browser compares them with its list.",
+  "three.w6": "The list has a line for each visit.",
+  "three.w7": "You took it out of the list.",
+  "three.w8": "It counts the lines in the list.",
+  "three.w9": "The list keeps the time.",
+  "three.w10": "That is the list itself.",
+  "three.w11": "The list is shared through your account.",
+  "three.w12": "The photos were copied the first time.",
+  "three.w13": "Your browser shows its old copy.",
+  "three.w14": "They come from your own device.",
+  "three.w15": "The copies must be fetched again.",
+  "three.w16": "It has copies of the others.",
+  "three.w17": "Some old copies do not fit any more.",
+  "three.w18": "Old copies were replaced.",
+  "three.w19": "The browser limits the copies.",
+  "three.w20": "One copy serves all pages.",
+  "three.w21": "Most parts are there already.",
+  "three.w22": "A copy is quicker than the way through the net.",
+  "three.w23": "The note says who you are.",
+  "three.w24": "The note holds the number of your cart.",
+  "three.w25": "Your choice stands in the note.",
+  "three.w26": "The notes that knew you are gone.",
+  "three.w27": "The note with your answer is gone.",
+  "three.w28": "Notes of advertisers can be read on many sites.",
+  "three.w29": "It found no note.",
+  "three.w30": "It wrote that down in a note.",
+  "three.w31": "The town stands in the note.",
+  "three.w32": "Your choice stands in the note.",
+  "three.w33": "The note has a number, not a name.",
+  "follow": "Somebody says what will happen. Right or wrong? Tap one. Then tap the check mark.",
+  "follow.y": "That is what this store does.",
+  "follow.n": "That belongs to another store, or lies outside the browser.",
+  "follow.w1": "Sign-ins hang on cookies.",
+  "follow.w2": "The copies must be fetched again.",
+  "follow.w3": "Your choice stood in the note.",
+  "follow.w4": "It searches the list.",
+  "follow.w5": "The record is not in Kim’s browser.",
+  "follow.w6": "So it is when they share it through an account.",
+  "follow.w7": "The list lets you choose.",
+  "follow.w8": "They are another store.",
+  "follow.w9": "It hits everybody who uses that browser.",
+  "follow.w10": "The browser must fetch the new parts.",
+  "follow.w11": "The note with its number is gone.",
+  "follow.w12": "The list goes, the files stay.",
+  "follow.w13": "That is what clearing cookies does.",
+  "follow.w14": "The order lies with the shop.",
+  "follow.w15": "The list is the history.",
+  "follow.w16": "The network keeps its own records.",
+  "follow.w17": "Copies speed pages up.",
+  "follow.w18": "The copies are in the cache.",
+  "follow.w19": "Use a protection program, and ask somebody who knows.",
+  "follow.w20": "They lie on the site; delete them there.",
+  "follow.w21": "Passwords are changed on the site.",
+  "follow.w22": "Old pictures sit in the cache.",
+  "follow.w23": "That list is the history.",
+  "follow.w24": "It clears your browser, not the net.",
+  "follow.w25": "Each site has its own notes.",
+  "follow.w26": "The list begins anew with the next visit.",
+  "follow.w27": "The pictures travel once more.",
+  "follow.w28": "The album lies with the site, not in the list.",
+  "follow.w29": "Your mail address has nothing to do with cookies.",
+  "follow.w30": "The mistake stands on the company’s site; you only fetch the page again."
+ }
+}

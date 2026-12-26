@@ -1,0 +1,776 @@
+{
+ "topic": "diagnosing-and-resolving-internet-problems",
+ "learner": "self",
+ "understand": {
+  "chain": "device, router, provider, website: a chain, and one link has failed",
+  "halve": "a good test cuts the chain in two: whatever it shows, one half is ruled out",
+  "shared": "if one thing fails, look at what it has alone; if all fail, look at what they share",
+  "one": "change one thing at a time, and test after it",
+  "who": "restarting router and modem takes everybody offline: only the person who looks after them does it, after asking"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "finds the link of the chain from two or three observations"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "chooses the test that rules out most"
+  },
+  "report": {
+   "claim": "produce",
+   "does": "writes a report for the person who can mend it"
+  },
+  "solve": {
+   "claim": "transfer",
+   "does": "leads a search from beginning to end"
+  }
+ },
+ "errors": {
+  "blames-the-line": {
+   "looks": "blames the provider at once",
+   "suggests": "it is out of your hands, and does fail now and then",
+   "next": "ask: does another device work on the same Wi-Fi?"
+  },
+  "misses-the-single-site": {
+   "looks": "takes one dead site for a dead internet",
+   "suggests": "it was the first page you opened",
+   "next": "open a second site"
+  },
+  "blames-the-device": {
+   "looks": "blames your own device though others fail as well",
+   "suggests": "it is the one in front of you",
+   "next": "ask: what do all that fail have in common?"
+  },
+  "test-tells-nothing": {
+   "looks": "chooses a test whose result changes nothing",
+   "suggests": "it feels like doing something",
+   "next": "ask: what will you do if it says yes, and what if it says no?"
+  },
+  "restarts-before-testing": {
+   "looks": "restarts before testing",
+   "suggests": "it helps often, and one learns nothing from it",
+   "next": "ask: whom does it put offline?"
+  },
+  "changes-two-things": {
+   "looks": "changes several things at once",
+   "suggests": "one is in a hurry",
+   "next": "ask: which one of them did it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-link-has-failed",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "link",
+    "groups": {
+     "d": "in this one device",
+     "n": "in the router or the line",
+     "s": "at the website or service"
+    },
+    "items": [
+     {
+      "t": "The laptop opens no page. The phone, on the same Wi-Fi, opens all.",
+      "g": "d",
+      "e": {
+       "n": "blames-the-line",
+       "s": "misses-the-single-site"
+      }
+     },
+     {
+      "t": "Your tablet shows an airplane sign. Everybody else is online.",
+      "g": "d",
+      "e": {
+       "n": "blames-the-line",
+       "s": "misses-the-single-site"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Only the old laptop asks for the Wi-Fi password again and again.",
+      "g": "d",
+      "e": {
+       "n": "blames-the-line",
+       "s": "misses-the-single-site"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "By cable the laptop works, by Wi-Fi it does not; the phones have no trouble with the Wi-Fi.",
+      "g": "d",
+      "e": {
+       "n": "blames-the-line",
+       "s": "misses-the-single-site"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Every page on the laptop says “certificate not valid”. Its clock shows the year 2009. The phone is fine.",
+      "g": "d",
+      "e": {
+       "n": "blames-the-line",
+       "s": "misses-the-single-site"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Your phone has stopped at “Joining ...” for ten minutes. Three others joined at once.",
+      "g": "d",
+      "e": {
+       "n": "blames-the-line",
+       "s": "misses-the-single-site"
+      }
+     },
+     {
+      "t": "One laptop is slow: it is fetching an update of 6 GB. The TV plays a film without a break.",
+      "g": "d",
+      "e": {
+       "n": "blames-the-line",
+       "s": "misses-the-single-site"
+      }
+     },
+     {
+      "t": "The computer finds no Wi-Fi at all, also not at a friend’s home.",
+      "g": "d",
+      "e": {
+       "n": "blames-the-line",
+       "s": "misses-the-single-site"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Laptop, phone and TV: nothing loads. All say “Connected, no internet”.",
+      "g": "n",
+      "e": {
+       "d": "blames-the-device",
+       "s": "misses-the-single-site"
+      }
+     },
+     {
+      "t": "The router’s light for the internet is red, and no device gets a page.",
+      "g": "n",
+      "e": {
+       "d": "blames-the-device",
+       "s": "misses-the-single-site"
+      }
+     },
+     {
+      "t": "The whole street is offline; the neighbors say so too.",
+      "g": "n",
+      "e": {
+       "d": "blames-the-device",
+       "s": "misses-the-single-site"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "By cable and by Wi-Fi the same: no page opens on any of three devices.",
+      "g": "n",
+      "e": {
+       "d": "blames-the-device",
+       "s": "misses-the-single-site"
+      }
+     },
+     {
+      "t": "On Wi-Fi no page opens on two phones; with mobile data both open every page.",
+      "g": "n",
+      "e": {
+       "d": "blames-the-device",
+       "s": "misses-the-single-site"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "At eight each evening every device at home gets slow, on every site.",
+      "g": "n",
+      "e": {
+       "d": "blames-the-device",
+       "s": "misses-the-single-site"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The Wi-Fi’s name has vanished from the lists of all devices.",
+      "g": "n",
+      "e": {
+       "d": "blames-the-device",
+       "s": "misses-the-single-site"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Laptop and printer still find each other, but no device reaches any site.",
+      "g": "n",
+      "e": {
+       "d": "blames-the-device",
+       "s": "misses-the-single-site"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The game’s server says “Maintenance until six”. Everything else works.",
+      "g": "s",
+      "e": {
+       "d": "blames-the-device",
+       "n": "blames-the-line"
+      }
+     },
+     {
+      "t": "The school’s page shows “Error 503”. News, maps and videos open.",
+      "g": "s",
+      "e": {
+       "d": "blames-the-device",
+       "n": "blames-the-line"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "One video page loads for nobody in the class, wherever they live.",
+      "g": "s",
+      "e": {
+       "d": "blames-the-device",
+       "n": "blames-the-line"
+      }
+     },
+     {
+      "t": "Your mail does not come. Other pages open, and a status page says “We are working on it”.",
+      "g": "s",
+      "e": {
+       "d": "blames-the-device",
+       "n": "blames-the-line"
+      }
+     },
+     {
+      "t": "A shop’s page is slow on the laptop, on the phone, and with mobile data as well.",
+      "g": "s",
+      "e": {
+       "d": "blames-the-device",
+       "n": "blames-the-line"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "One page says “404: not found”. The rest of the same site opens.",
+      "g": "s",
+      "e": {
+       "d": "blames-the-device",
+       "n": "blames-the-line"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The weather app is empty on all phones. All else on them works.",
+      "g": "s",
+      "e": {
+       "d": "blames-the-device",
+       "n": "blames-the-line"
+      }
+     },
+     {
+      "t": "A friend in another country cannot open the page either. You can both open others.",
+      "g": "s",
+      "e": {
+       "d": "blames-the-device",
+       "n": "blames-the-line"
+      }
+     },
+     {
+      "t": "Somebody has tapped “Forget this network” on your phone. The other phones are still online.",
+      "g": "d",
+      "e": {
+       "n": "blames-the-line",
+       "s": "misses-the-single-site"
+      },
+      "w": "x1"
+     },
+     {
+      "t": "One app on the tablet finds no internet. The same app works on a phone on the same Wi-Fi.",
+      "g": "d",
+      "e": {
+       "n": "blames-the-line",
+       "s": "misses-the-single-site"
+      },
+      "w": "x2"
+     },
+     {
+      "t": "After a storm no device at home gets a page. The modem’s light for the line blinks.",
+      "g": "n",
+      "e": {
+       "d": "blames-the-device",
+       "s": "misses-the-single-site"
+      },
+      "w": "x3"
+     },
+     {
+      "t": "The router was unplugged for cleaning. Now no device gets online.",
+      "g": "n",
+      "e": {
+       "d": "blames-the-device",
+       "s": "misses-the-single-site"
+      },
+      "w": "x4"
+     },
+     {
+      "t": "The library’s page opens, but its catalog says “Closed for repair until noon”. Other sites work.",
+      "g": "s",
+      "e": {
+       "d": "blames-the-device",
+       "n": "blames-the-line"
+      },
+      "w": "x5"
+     },
+     {
+      "t": "A new film is out. Its site crawls for everybody, and other film sites are fast.",
+      "g": "s",
+      "e": {
+       "d": "blames-the-device",
+       "n": "blames-the-line"
+      },
+      "w": "x6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-best-next-test",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The laptop opens no page. You know nothing else.",
+      "a": "try a phone on the same Wi-Fi",
+      "no": {
+       "reinstall the browser": "test-tells-nothing",
+       "call the provider and wait for the technician": "blames-the-line"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A page does not open. You have tried only this one.",
+      "a": "open a second site",
+      "no": {
+       "restart the router": "restarts-before-testing",
+       "look for a new laptop": "blames-the-device"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The phone opens all pages. You notice that its Wi-Fi is off.",
+      "a": "nothing",
+      "no": {
+       "that the router works": "test-tells-nothing",
+       "that the router is broken": "test-tells-nothing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "No device at home gets a page. The grown-up who looks after the router is in the next room, in a video call by mobile data.",
+      "a": "tell them what you have tested",
+      "no": {
+       "restart the router while nobody looks": "restarts-before-testing",
+       "change settings in the laptop until it works": "blames-the-device"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Modem and router are two boxes. The person who looks after them restarts both.",
+      "a": "the modem",
+      "no": {
+       "the router": "changes-two-things",
+       "both at the same second": "changes-two-things"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Restart or factory reset: on the back of a router is a tiny hole with the word “Reset”.",
+      "a": "it wipes all settings",
+      "no": {
+       "it makes the light turn green too early": "test-tells-nothing",
+       "it only turns the box off and on again": "restarts-before-testing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You switched the Wi-Fi off and on, changed the browser, and moved nearer to the router. Now it works.",
+      "a": "one cannot tell",
+      "no": {
+       "the browser": "changes-two-things",
+       "the last step always": "changes-two-things"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "It works beside the router, not in the kitchen.",
+      "a": "the radio stretch",
+      "no": {
+       "the website": "misses-the-single-site",
+       "the provider’s line": "blames-the-line"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Pages with names do not open. A friend says that the “phone book” of the internet is out, which turns names into numbers.",
+      "a": "DNS",
+      "no": {
+       "HTTPS": "test-tells-nothing",
+       "GPS": "test-tells-nothing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The café’s Wi-Fi: connected, but each page leads to a white window.",
+      "a": "the café’s own start page, with “I agree”",
+      "no": {
+       "a new battery": "blames-the-device",
+       "a new address for the website that you want": "misses-the-single-site"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A status page of the game says: “All is well.” The game still does not start for you, and it does for your friend.",
+      "a": "a failure of the whole service",
+      "no": {
+       "a fault in your device": "blames-the-device",
+       "a fault in your home’s line": "blames-the-line"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Speed test on Wi-Fi: 6. On cable: 95. The plan says 100.",
+      "a": "the provider",
+      "no": {
+       "the person who looks after the router": "blames-the-line",
+       "anybody at all, 6 is fine for a home": "test-tells-nothing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Speed test by cable, three times: 2, 3, 2. The plan says 100. The other devices are off.",
+      "a": "the three numbers, with times",
+      "no": {
+       "the sentence “it is slow, please hurry”": "test-tells-nothing",
+       "the color of the cable": "test-tells-nothing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You think: “It is the browser.”",
+      "a": "try the same page in another browser",
+      "no": {
+       "open the same page in the same browser once more": "test-tells-nothing",
+       "ask a friend whether browsers are bad": "test-tells-nothing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The laptop: “Wrong password.” Yesterday it worked. The phone was joined last week and still is.",
+      "a": "a typing slip or a forgotten entry on the laptop",
+      "no": {
+       "a failure at the provider that shuts out your laptop": "blames-the-line",
+       "a failure of all websites": "misses-the-single-site"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The web page on your screen says: “No connection? Call this number.”",
+      "a": "a page came, so there is a connection",
+      "no": {
+       "the number is too short": "test-tells-nothing",
+       "nothing, help is help": "blames-the-line"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You restarted the laptop, and the internet is back. The next day it is gone again.",
+      "a": "the restart only covered the cause",
+      "no": {
+       "the laptop needs a restart every day, that is normal": "restarts-before-testing",
+       "the website was the cause": "misses-the-single-site"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The light on the modem named “DSL” or “Online” blinks and never stays on.",
+      "a": "it finds no line to the provider",
+      "no": {
+       "the laptop has the wrong time": "blames-the-device",
+       "the Wi-Fi password is wrong": "blames-the-device"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "It has been out for two hours. You want to look up whether others have it too.",
+      "a": "by mobile data, or ask a neighbor",
+      "no": {
+       "on the laptop at home, by the same Wi-Fi": "test-tells-nothing",
+       "it cannot be done": "test-tells-nothing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Three devices fail. They have in common: the router. A fourth, on a cable at the same router, works.",
+      "a": "the Wi-Fi of the router",
+      "no": {
+       "the provider": "blames-the-line",
+       "all three devices at once": "blames-the-device"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Your cousin says: “Set your DNS to other numbers, it always helps.”",
+      "a": "whether DNS is the fault, and how to undo it",
+      "no": {
+       "whether the numbers are easy to remember and to type": "test-tells-nothing",
+       "nothing, trying costs nothing": "changes-two-things"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You want to test the Wi-Fi of the router. The phone is far away, in the garden.",
+      "a": "two things differ: device and distance",
+      "no": {
+       "gardens have no internet, whatever you do": "test-tells-nothing",
+       "phones are always slower": "blames-the-device"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The person who looks after the router has restarted it. How long do you wait before you say that it did not help?",
+      "a": "some minutes, until its lights are steady",
+      "no": {
+       "three seconds": "restarts-before-testing",
+       "a day": "test-tells-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A game lags. The speed test shows 90. Voices come late as well.",
+      "a": "the delay",
+      "no": {
+       "the plan": "test-tells-nothing",
+       "the color of the bars": "test-tells-nothing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-hidden-link",
+   "can": "solve",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "the laptop’s Wi-Fi switch is off",
+      "a": "phone works, printer works, all sites dead on the laptop; laptop by cable: works"
+     },
+     {
+      "f": "the router’s Wi-Fi has hung itself up",
+      "a": "laptop dead, phone dead; laptop by cable: works; the light for the internet is green"
+     },
+     {
+      "f": "the line in the street is cut",
+      "a": "all dead by Wi-Fi and by cable; printing works; the neighbor is offline too; mobile data works"
+     },
+     {
+      "f": "the video site is down",
+      "a": "this site is dead on each device, and by mobile data as well; all other sites open"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "with a partner: one reads the rest of this line in secret and answers only what is asked: {f}; {a} | alone: cover the line, write the questions first, then look up the answers",
+   "ask": "the seeker says: “The laptop opens no page.” | the seeker asks for one test at a time; before each: what will I know if it says yes, what if no? | cross off the links that are ruled out: device, router, line, site | count the tests until the answer is sure | play it again: can it be done in fewer? | write the first two tests that you would always begin with",
+   "watch": [
+    {
+     "see": "asks: is the router broken?",
+     "means": "that is a guess, not a test",
+     "next": "what could one do or look at?"
+    },
+    {
+     "see": "asks for a test and crosses nothing off",
+     "means": "then it was not worth it",
+     "next": "choose one that halves the chain"
+    },
+    {
+     "see": "is ready after two tests",
+     "means": "very good, if it is also sure",
+     "next": "which other fault would give the same two answers?"
+    },
+    {
+     "see": "begins with a restart",
+     "means": "may help, and shows nothing",
+     "next": "keep it for the end, with the person who looks after the box"
+    }
+   ],
+   "safety": "a game on paper; nobody unplugs a box"
+  },
+  {
+   "id": "the-report",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "since Tuesday; laptop, phone and TV; evenings only; by cable 3 of 100, in the morning 96",
+      "m": "the line is busy in the evening: three measurements by cable at eight, three at eight in the morning"
+     },
+     {
+      "s": "since this morning; only the laptop; the phone is fine; it had an update last night",
+      "m": "the laptop alone; the update is the first suspect"
+     },
+     {
+      "s": "for an hour; everything; the light named Internet is red; the neighbor is online with another provider",
+      "m": "own line or modem; the neighbor’s line proves nothing, for it is another provider"
+     },
+     {
+      "s": "for a week, now and then; always when somebody heats food in the microwave oven; near the kitchen only",
+      "m": "the radio is disturbed; an example of two things that happen together: test it with the oven off and on"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your notes: {s}",
+   "ask": "write a report in five lines for the person who can mend it: since when; what fails, what works; tested how; numbers or exact words; what you suspect | leave out: anger, guesses without a sign, passwords | compare: {m} | read it aloud: which question would the person still have to ask? | write the one test that should come next | which of your lines is an observation, which a guess? mark the guesses",
+   "watch": [
+    {
+     "see": "writes: the internet is broken again",
+     "means": "nobody can begin with that",
+     "next": "what does work?"
+    },
+    {
+     "see": "gives a guess as a fact",
+     "means": "then the helper looks in the wrong place",
+     "next": "begin the line with: I suspect"
+    },
+    {
+     "see": "forgets what works",
+     "means": "it rules out half",
+     "next": "add one thing that works"
+    },
+    {
+     "see": "takes the microwave oven for a joke",
+     "means": "it can disturb some Wi-Fi radio nearby",
+     "next": "how would you test whether it is the cause?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the chain itself": "internet-connectivity-basics",
+  "locks": "wifi-and-network-basics",
+  "other faults": "getting-help-troubleshooting"
+ },
+ "jobs": {
+  "counterexample": "the-best-next-test: phone on mobile data shows nothing",
+  "find the error": "the-hidden-link",
+  "new use": "the-report",
+  "produce": "the-report"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/protect-yourself-from-tech-support-scams-2ebf91bd-f94c-2a8a-e541-f5c800d18435",
+  "https://www.intel.com/content/www/us/en/support/articles/000058982/wireless.html",
+  "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams"
+ ],
+ "lines": {
+  "link": "where is the fault most likely?",
+  "link.d": "others on the same Wi-Fi work",
+  "link.n": "all devices on this Wi-Fi fail, on all sites",
+  "link.s": "other sites work on the same device",
+  "link.w2": "airplane mode cuts off this device",
+  "link.w3": "the others got in with it",
+  "link.w4": "the router’s Wi-Fi works for the phones, so it is the laptop’s own",
+  "link.w5": "a wrong clock makes valid certificates look out of date",
+  "link.w8": "it fails in two places, so it takes the fault along",
+  "link.w11": "the line outside serves all of them",
+  "link.w13": "phones and sites are fine; what is left is the way over the router",
+  "link.w14": "many people use the line at that hour",
+  "link.w15": "the router sends nothing",
+  "link.w16": "the local network works; the way out does not",
+  "link.w18": "numbers beginning with 5 mean trouble on the side of the site",
+  "link.w21": "three ways lead there, and all are slow at the end",
+  "link.w22": "the server answers: this page is not there; perhaps the address is mistyped",
+  "next.i1": "which test tells most?",
+  "next.i1.why": "works or not, half of the chain is ruled out",
+  "next.i2": "what first?",
+  "next.i2.why": "five seconds, and nobody is put offline",
+  "next.i3": "what did your test with the phone show about the router?",
+  "next.i3.why": "the phone used mobile data; turn that off for the test",
+  "next.i4": "what next?",
+  "next.i4.why": "it is their box; your tests save them time",
+  "next.i5": "which one goes on first?",
+  "next.i5.why": "the router asks the modem for the line; many homes have one box that is both, then the question falls away",
+  "next.i6": "why leave it alone?",
+  "next.i6.why": "a restart keeps the settings; a reset brings the box back to the day of purchase",
+  "next.i7": "what helped?",
+  "next.i7.why": "one thing at a time, and a test after each",
+  "next.i8": "which link is weak?",
+  "next.i8.why": "only the distance has changed",
+  "next.i9": "what is it called?",
+  "next.i9.why": "the domain name system; if it fails, the line may be fine and still no name is found",
+  "next.i10": "what is often missing?",
+  "next.i10.why": "many public networks want a click on such a page first",
+  "next.i11": "what does that rule out?",
+  "next.i11.why": "now look nearer to you",
+  "next.i12": "whom do you not need to call?",
+  "next.i12.why": "the line brings what it should; the Wi-Fi is the narrow place",
+  "next.i13": "what do you give the provider?",
+  "next.i13.why": "numbers by cable cannot be put down to your Wi-Fi",
+  "next.i14": "which test could prove you wrong?",
+  "next.i14.why": "if it fails there too, the browser is cleared",
+  "next.i15": "what may have happened?",
+  "next.i15.why": "had the Wi-Fi password been changed, the phone would be out as well",
+  "next.i16": "what is odd about it?",
+  "next.i16.why": "A real warning never asks you to call a number, so call nobody, close it and tell a grown-up.",
+  "next.i17": "what do you know now?",
+  "next.i17.why": "note when it happens and what runs then",
+  "next.i18": "what does it tell?",
+  "next.i18.why": "the meaning of the lights stands in the manual; tell the person who looks after it",
+  "next.i19": "how, without the home’s internet?",
+  "next.i19.why": "the provider often has a page about failures; the number stands on the bill",
+  "next.i20": "what is left?",
+  "next.i20.why": "the cable shows that router and line are fine",
+  "next.i21": "what should you know first?",
+  "next.i21.why": "it changes a setting of the device; ask its owner and note the old one",
+  "next.i22": "why is that a poor test?",
+  "next.i22.why": "stand at the same place, then only the device differs",
+  "next.i23": "what fits?",
+  "next.i23.why": "the box must find the line and wake its Wi-Fi first",
+  "next.i24": "what does the number not show?",
+  "next.i24.why": "speed says how much comes in a second, delay (ping) how long each answer takes; many tests show both",
+  "link.x1": "Your phone has lost the password, and the others still have it.",
+  "link.x2": "The same app works next to it, so look at the tablet and its settings.",
+  "link.x3": "The blinking light says that the modem finds no line.",
+  "link.x4": "Without power the router sends out nothing.",
+  "link.x5": "The library’s own page tells you where the fault is.",
+  "link.x6": "Too many visitors at once slow down that one site."
+ }
+}

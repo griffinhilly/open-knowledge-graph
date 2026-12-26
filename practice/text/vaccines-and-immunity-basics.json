@@ -1,0 +1,156 @@
+{
+ "title": "Vaccines and immunity",
+ "intro": "You are learning how your body remembers germs, and how to weigh a claim about vaccines.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say the reason for each one aloud."
+  },
+  "swaps-lock-and-fit": {
+   "means": "The two words sound alike, and you may have swapped them.",
+   "next": "Remember that the antigen comes from the germ, and the body makes the antibody."
+  },
+  "gives-memory-to-antibodies": {
+   "means": "The protein was taken for the cell that remembers. Both stay after an illness.",
+   "next": "Ask whether it is a cell or a protein."
+  },
+  "misses-the-always": {
+   "means": "The direction is right, so it sounds right, but one word goes too far.",
+   "next": "Look for “all”, “none”, “always” or “at once”."
+  },
+  "calls-it-false-for-an-exception": {
+   "means": "This is said with care. You may know one exception.",
+   "next": "Look for “most”, “some” or “usually”."
+  },
+  "believes-a-common-rumor": {
+   "means": "This claim is heard often, but it is false.",
+   "next": "Ask what would have to happen in the body for this to be so."
+  }
+ },
+ "tasks": {
+  "antigen-antibody-memory": {
+   "title": "Three words to tell apart",
+   "about": "This checks that you can tell antigen, antibody and memory cell apart."
+  },
+  "right-too-strong-or-false": {
+   "title": "Right, too strong or false?",
+   "about": "This checks that you can find claims that go too far or are false."
+  },
+  "two-hills-on-one-sheet": {
+   "title": "Two hills on one sheet",
+   "materials": "paper and two pencils",
+   "setup": "Draw two lines: time goes across, and the amount of antibodies goes up. The first meeting: nothing for some days, then a low hill, highest after about two weeks, then down, but not to zero. Now:\n{e}",
+   "say": "Draw what you expect next, and write why. Then compare:\n{a}\nMark when the person feels ill and when memory cells work. Explain why somebody can fall ill in the first week after a shot, though the vaccine works. With a partner, cover the reason and let them guess the story from the hills.",
+   "watch": [
+    {
+     "see": "If your second hill is steeper, and you say why:",
+     "means": "You have put memory into the picture.",
+     "next": "Draw somebody whose body answers only weakly."
+    },
+    {
+     "see": "If you let the first hill begin on day one:",
+     "means": "Most people do.",
+     "next": "Ask what has to be made before the first antibody is there."
+    },
+    {
+     "see": "If your line goes back to zero, or stays at the top for good:",
+     "means": "It falls, but some stays, and the cells stay as well.",
+     "next": "Draw the booster into it."
+    },
+    {
+     "see": "If you are ill or cannot get vaccines:",
+     "means": "Then your own picture may look different.",
+     "next": "Ask your doctor what holds for you. You owe nobody an explanation."
+    }
+   ],
+   "values": {
+    "the same germ comes back after two years": "The same germ comes back after two years.",
+    "a vaccine came first, then the real germ": "A vaccine came first, then the real germ.",
+    "after two years a different germ comes": "After two years a different germ comes.",
+    "the flu virus comes back, but its surface has changed": "The flu virus comes back, but its surface has changed.",
+    "the second hill rises within days, is higher, and stays longer": "The second hill rises within days, is higher and stays longer.",
+    "the first hill comes from the vaccine, without the illness; the second is fast and high": "The first hill comes from the vaccine, without the illness. The second is fast and high.",
+    "a new low, slow hill, as if for the first time: memory fits one kind only": "There is a new low, slow hill, as if for the first time, because memory fits one kind only.",
+    "somewhere in between: memory fits only in part; so the vaccine is renewed": "It is somewhere in between, because memory fits only in part. So the vaccine is renewed."
+   }
+  },
+  "a-worry-and-an-answer": {
+   "title": "A worry and an answer",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{w}”",
+   "say": "First write what is true or understandable in it. Then one fact, with “most”, “some” or “rarely” where it belongs. Then a question you would ask, and who would know the answer. One way:\n{a}\nRead it as the other person. Do you feel laughed at? Change that line.\nLast, argue against your own answer: what is its weakest point?",
+   "watch": [
+    {
+     "see": "If you began with what is right in the worry:",
+     "means": "Then people listen.",
+     "next": "Shorten the answer to two sentences."
+    },
+    {
+     "see": "If you wrote “never”, “always” or “stupid”:",
+     "means": "Then the other stops listening, and it is not exact.",
+     "next": "Put in the word that fits: “rarely” or “most”."
+    },
+    {
+     "see": "If you do not know an answer:",
+     "means": "That is honest.",
+     "next": "Write “I do not know. I will ask the nurse.”"
+    },
+    {
+     "see": "If you want to decide about a vaccine for yourself:",
+     "means": "Your questions count.",
+     "next": "Ask your doctor or nurse, also alone. What the young may decide by themselves differs from place to place."
+    },
+    {
+     "see": "If after a shot somebody has a swollen face or throat, hard breathing, or gets faint or dizzy:",
+     "means": "It may be a severe allergic reaction, which is rare and needs help at once.",
+     "next": "Tell a grown-up at once. Use epinephrine at once if it is there, then call 911. If no grown-up is near, call 911 yourself. Lie down, or sit up if breathing is hard. Somebody pregnant lies on the left side. Do not stand or walk, even when better. If you are no better after 5 minutes, use a second dose, if there is one. Go to the hospital even when better. Allergy pills never replace epinephrine."
+    }
+   ],
+   "safety": "You need not tell a partner or classmates whether you are vaccinated.",
+   "values": {
+    "My cousin was tired and had a fever after a shot. So it made her ill.": "My cousin was tired and had a fever after a shot. So it made her ill.",
+    "My little brother has leukemia and cannot get some shots. What can be done for him?": "My little brother has leukemia and cannot get some shots. What can be done for him?",
+    "I would rather get the illness; that is natural.": "I would rather get the illness; that is natural.",
+    "I am so afraid of the needle.": "I am so afraid of the needle.",
+    "what is true: she did feel ill; what it may be: her body answering, which most often passes in a day or two; what to ask: how long, how high; a doctor or nurse knows when it is something else": "It is true that she felt ill. It may be her body answering, which most often passes in a day or two. Ask how long and how high. A doctor or nurse knows when it is something else.",
+    "people around him who are immune, and staying away when ill, make it harder for germs to reach him; his doctors plan the rest": "People around him who are immune, and who stay away when ill, make it harder for germs to reach him. His doctors plan the rest.",
+    "what is true: an illness can leave protection; what weighs against it: measles can harm lungs and brain, and nobody knows beforehand whom": "It is true that an illness can leave protection. Against it: measles can harm lungs and brain, and nobody knows beforehand whom.",
+    "that is common; say it beforehand, sit or lie down, look away, bring somebody along; fainting can happen, so one stays sitting for about 15 minutes": "That is common. Say it beforehand, sit or lie down, look away and bring somebody along. Fainting can happen, so stay sitting for about 15 minutes."
+   }
+  }
+ },
+ "lines": {
+  "name": "Which of the three is meant? Tap one. Then tap the check mark.",
+  "name.g": "It belongs to the germ, or a vaccine shows it.",
+  "name.b": "The body makes it, and it sticks to one kind of antigen.",
+  "name.w1": "An antigen is whatever the defense recognizes. Here it is a part of the pollen, not of a germ.",
+  "name.m": "It lives on long after and answers fast at the next meeting.",
+  "claim": "This is a claim about vaccines. How does it stand? Tap one. Then tap the check mark.",
+  "claim.r": "It is said with the care that the facts need.",
+  "claim.s": "There is something in it, but one word goes too far.",
+  "claim.f": "It does not work like that.",
+  "claim.w1": "It is said with the care that the facts need. A doctor finds out what it was and what is possible.",
+  "claim.w2": "There is something in it, but one word goes too far. It protects most, not all.",
+  "claim.w3": "There is something in it, but one word goes too far. Serious ones are rare, not never, and mild ones are common.",
+  "claim.w4": "There is something in it, but one word goes too far. Some vaccines need several doses.",
+  "claim.w5": "There is something in it, but one word goes too far. Outbreaks get less likely, not impossible.",
+  "claim.w6": "There is something in it, but one word goes too far. Some do; others hold dead germs, parts, or a plan for a part.",
+  "claim.w7": "There is something in it, but one word goes too far. Most people can get most vaccines.",
+  "claim.w8": "There is something in it, but one word goes too far. For some illnesses there is no vaccine yet.",
+  "claim.w9": "There is something in it, but one word goes too far. Some lower the passing on much, some little.",
+  "claim.w10": "There is something in it, but one word goes too far. Tetanus comes from soil and dirty wounds, not from people.",
+  "claim.w11": "There is something in it, but one word goes too far. Vaccines ended smallpox and pushed others back. Clean water, better homes and medicines did much as well.",
+  "claim.w12": "There is something in it, but one word goes too far. This is true for some illnesses in most people, not for all.",
+  "claim.w13": "It does not work like that. Vaccines train the body. Traces of an antibiotic can be left in some from the making, but they are not what works.",
+  "claim.w14": "It does not work like that. Dead germs cannot multiply.",
+  "claim.w15": "It does not work like that. The shot holds no living virus, and feeling tired is the body’s answer.",
+  "claim.w16": "It does not work like that. It does not get into the core of the cell where the genes are, and it is soon broken down.",
+  "claim.w17": "It does not work like that. Vaccines are for people who have not met the germ.",
+  "claim.w18": "It does not work like that. Antibodies are proteins that the body makes.",
+  "claim.w19": "It does not work like that. Vaccines leave memory cells, not a coat.",
+  "claim.w20": "It does not work like that. Memory cells can stay for years.",
+  "claim.w21": "It does not work like that. Measles is one of the most catching illnesses.",
+  "claim.w22": "It does not work like that. Antibiotics work on bacteria, not on viruses.",
+  "claim.w23": "It does not work like that. The body needs days to weeks."
+ }
+}

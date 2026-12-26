@@ -21,61 +21,84 @@ status: validated
 # Browser History and Cache
 
 ## Core Idea
-Your browser stores a record of every page you visit (history), copies of page elements like images and scripts (cache), and small data files from websites (cookies). The cache speeds up repeat visits by loading stored content instead of re-downloading it, while cookies maintain login sessions and site preferences. Understanding how to view, clear, and manage this stored data is essential for both performance troubleshooting and privacy — anyone with access to your device can see your browsing history unless you clear it or use private browsing mode.
+Your browser keeps three things while you visit pages. History lists the pages you opened, and the cache holds copies of page parts, so pages load faster. Cookies are small notes that a site leaves to know this browser again. You can clear each one alone, with a different effect. Clearing does not change the records of sites or the network.
 
 ## How It's Best Learned
-Open your browser's history and cache settings. Clear the cache for a site you visit frequently, then reload it and notice how it takes slightly longer. Try opening a private/incognito window and verify that no history is saved after closing it. Check how much disk space your cache is using.
+1. Take three cups or draw three boxes: history, cache and cookies.
+2. For one visit, put a slip into each: an address, a small picture and a note with a number.
+3. Empty one box and say what changes at the next visit.
+4. On a device that is yours, open the history and look. Delete nothing yet.
+5. Find where the browser lets you choose what to clear. Read each choice before you tick it.
+6. Ask first if the device is shared. Clearing cookies signs everybody out of that browser.
+
+Work alone or with any partner.
+
+Stuck? Ask: is it a list, a copy or a note?
 
 ## Common Misconceptions
-- Private browsing (incognito mode) does not make you invisible online — it only prevents your local browser from saving history; your employer, ISP, and the websites themselves can still see your activity.
-- Clearing your cache will log you out of most websites because it removes the cookies that maintain your sessions.
-- A large browser cache does not slow down your computer in most cases — browsers manage cache size automatically, and the speed benefit of cached content usually outweighs the storage cost.
+- “Clearing the cache signs me out.” Cookies do that, though many menus tick both boxes at once.
+- “Clearing the history deletes the visit.” The site and the network keep their own records.
+- You think a large cache makes a computer slow. Browsers limit it themselves, and copies make pages quicker.
+- “Cookies are programs or viruses.” They are small notes, some useful and some for advertising.
+- “Clearing everything is the best cure.” It costs you every sign-in.
 
 ## Questions
 
 ```yaml
-- question: "You clear your browser's cache but not your cookies. What is the most likely result?"
+- question: "You clear the cache, but not the cookies. What will you notice?"
   type: multiple-choice
   options:
-    - "You are logged out of all your websites because the cache stores login data"
-    - "Your browsing history is erased along with the cached files"
-    - "You remain logged into websites but some pages may reload slightly slower on first visit"
-    - "Websites can no longer track your activity across sessions"
+    - "You must sign in everywhere again"
+    - "The list of visited pages is empty"
+    - "Pages load slower at first"
+    - "Shops forget your cart"
   answer: 2
-  explanation: "The cache stores copies of page resources (images, scripts, CSS) for performance — not login credentials. Clearing it removes those performance copies, so pages that were cached will need to re-download their resources on the next visit, causing a brief slowdown. You stay logged in because login state is stored in cookies, which you did not clear. Option A is the most common misconception: people conflate cache and cookies, but they serve entirely different purposes."
+  explanation: "The copies are gone and must be fetched once more. Sign-ins and carts hang on cookies, and the list of pages is the history."
 
-- question: "You use incognito/private browsing mode for an entire work session on your employer's network. Which parties can still see which websites you visited?"
+- question: "A club site has a new poster, but you still see the old one. A friend sees the new one. What do you clear?"
   type: multiple-choice
   options:
-    - "Nobody — incognito mode encrypts all traffic and makes browsing invisible to external parties"
-    - "Only the websites themselves, since incognito blocks network-level logging"
-    - "Your employer's network administrator and your ISP, but not the websites you visited"
-    - "Your employer's network administrator, your ISP, and the websites you visited"
-  answer: 3
-  explanation: "Incognito mode only prevents your local browser from saving history, cookies, and cache to your device. It has no effect on what is visible to parties outside your machine. Your employer's network can log all DNS requests and traffic passing through it; your ISP sees your traffic at the network level; and the websites themselves receive and log your requests just as in normal mode. Incognito protects you from someone who later picks up your physical device — not from network observers."
+    - "The history"
+    - "The cache"
+    - "The cookies"
+    - "The bookmarks"
+  answer: 1
+  explanation: "Your browser shows an old copy. Reload the page first. If that does not help, clear the cache, and you stay signed in."
 
-- question: "Clearing your browser cookies will log you out of most websites."
+- question: "If you clear your cookies, most websites will sign you out."
   type: true-false
   answer: true
-  explanation: "Session cookies are what keep you logged in after you enter your password — they hold a token the server uses to verify your identity without requiring you to re-enter credentials on every page. When you delete cookies, those tokens are gone, and the server treats you as a new, unidentified visitor. This is why tech support's advice to 'clear your cache' usually clarifies 'but you'll have to log back in everywhere' — though strictly speaking, it's the cookies, not the cache, that cause the logout."
+  explanation: "A cookie is the note by which a site knows that you signed in. Clearing the cache does not sign you out."
 
-- question: "A large browser cache slows down your computer because it consumes disk space and requires extra memory to manage."
+- question: "A large cache is sure to make your computer slow."
   type: true-false
   answer: false
-  explanation: "Browsers manage cache size automatically, evicting least-recently-used files when the cache reaches its limit, so it doesn't grow without bound. The cache's purpose is to speed up repeat visits by loading stored resources from local disk instead of making network requests — so the speed benefit of a populated cache typically outweighs its storage cost. A large cache is generally a sign of active, efficient use, not a performance problem. The misconception likely stems from confusing disk usage with RAM usage or assuming that 'more files = slower.'"
+  explanation: "The browser limits the size itself and throws old copies away. The copies help pages load faster."
 
-- question: "What is the difference between browser cache and cookies, and why does clearing one but not the other have such different effects on your browsing experience?"
+- question: "A helper says: “Clear your cookies, then the page will load its new pictures.” What is wrong with this advice, and what does it cost?"
   type: short-answer
-  answer: "The cache stores copies of page resources (images, scripts, CSS files) as a performance optimization — the browser saves these files locally so repeat visits load faster without re-downloading unchanged content. Cookies are small data files that websites deliberately write to your browser to store state: session tokens (keeping you logged in), preferences, and tracking data. Clearing the cache removes performance copies but leaves authentication intact, so you stay logged in but pages may reload slower. Clearing cookies removes session tokens, so servers can no longer verify your identity, logging you out everywhere — even though no page resources were touched."
-  explanation: "The distinction matters because people often conflate cache and cookies as 'browser junk to clear.' They are architecturally different: the cache is a read-through layer the browser manages transparently; cookies are explicitly written by websites to persist state. Knowing which does what helps you diagnose specific problems — stale page content (clear cache), persistent login issues (clear cookies), privacy concerns about identity tracking (clear cookies) — rather than blindly clearing everything."
+  answer: "Old pictures sit in the cache, not in the cookies. The advice will not help, and it signs you out of your sites."
+  explanation: "Cookies tell a site who you are. The cache holds copies of page parts."
 ```
 
 ## Explainer
 
-From your understanding of file systems, you know that computers store information in files organized within folders on persistent storage like a hard drive. Your browser does exactly the same thing for its data — it maintains several kinds of files on your local drive — but manages them automatically in the background, outside the normal folder structure you browse in. Understanding what gets stored, where, and why helps you make informed decisions about both performance and privacy.
+The second visit to a page is often quicker than the first, and the site still knows you. Two different stores do this. Your browser has a third one too.
 
-**Browser history** is the simplest: a log of every URL you visited, in order, with timestamps. When you type a partial address in the address bar and the browser auto-completes to a site you visited before, it's reading this log. History is stored locally on your device only — clearing it removes it from your machine, but it never affected what your internet service provider, employer network, or the visited websites recorded on their own servers. Private browsing (incognito) mode prevents history from being saved to your local machine, but does not prevent those external parties from seeing your traffic.
+**History** is the list: the browser writes down the address, title and time of each page. That is why it can suggest a page after two letters. If you use an account for the browser, your devices may share the list. Delete it on one, and it goes on all of them.
 
-The **cache** is a performance optimization. When you first visit a webpage, your browser downloads its HTML, images, CSS stylesheets, and JavaScript from a remote server — each file is an individual network request. If you revisit the same page tomorrow and none of those files have changed, re-downloading everything wastes time and bandwidth. Instead, the browser checks its cache first: "do I have a recent, still-valid copy of this image?" If yes, it loads from local disk, which is far faster than a network round-trip. This is why the second visit to a page typically loads faster than the first. Browsers manage cache size automatically, evicting the least-recently-used files when the cache reaches its limit, so you generally don't need to manage it manually — but clearing it can resolve display bugs when a site updates its files and the browser is still serving a stale cached version.
+**The cache** (say “cash”) holds copies of pictures, letters and other parts, kept on your device. The browser throws the oldest ones away by itself.
 
-**Cookies** are different from both history and cache: they are small text files that websites explicitly write to your browser to store state. A **session cookie** is what keeps you logged in after you enter your password — it holds a token the server can verify to confirm "this browser authenticated as user X." **Preference cookies** remember settings like language or theme. **Tracking cookies** record your activity across multiple websites to build an advertising profile. When you clear your cookies, you delete these tokens, which is why logging out of all your websites is the reliable consequence — the browser no longer has the credentials to prove your identity to those sites. Clearing only the cache (not cookies) usually leaves you logged in, which explains why "clear your cache" advice from tech support rarely logs you out.
+**Cookies** are small notes that a site writes and reads again. Without them you would have to sign in on each page. Advertisers use them too, to follow you from site to site.
+
+**Worked example.** The page of your chess club shows last year’s poster, while a friend sees the new one.
+
+1. What is wrong? A picture is old.
+2. Which store holds pictures? The cache.
+3. The smallest step is to reload the page.
+4. Still old? Clear the cache, and only the cache. Look which boxes are ticked, because menus often tick cookies too.
+5. What follows: pages load a bit slower once, and you stay signed in.
+
+Had you cleared the cookies instead, the poster would still be old and you would be signed out.
+
+Clearing is not hiding. A program that watches the device still sees what you do, and a shared device can show what was looked at. If somebody frightens you with it, use another device and tell an adult you trust, or call Childhelp, 1-800-422-4453, or text GO to that number. If there is danger now, call 911. The site, the network and your account may have their own records. On a family or school device, ask before you clear.

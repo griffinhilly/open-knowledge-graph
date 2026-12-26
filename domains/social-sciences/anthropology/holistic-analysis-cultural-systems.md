@@ -22,63 +22,80 @@ status: validated
 # Holism and Integrated Cultural Systems
 
 ## Core Idea
-Holism in anthropology means understanding cultures as integrated wholes where economic systems, kinship, religion, politics, and aesthetics are deeply interconnected. No cultural practice can be fully understood in isolation from its broader context and connections to other domains. This perspective contrasts sharply with reductionist approaches that treat social phenomena as independent variables.
+One practice can do many jobs at once. A feast can feed people, honor ancestors, join families and settle who helps whom. Holism means that you look at all these ties before you explain it. An answer such as “it is just for money” may be partly true, but it is too small. Understanding does not mean that you approve. You can judge better once you know what a practice does.
 
 ## How It's Best Learned
-Trace how a single practice (e.g., bride price) connects across multiple cultural domains: kinship relations, property concepts, gender roles, ritual, and prestige systems. Compare how the same practice might serve different functions across cultures.
+1. Take one practice, such as a street feast.
+2. Write down the first reason that comes to mind.
+3. Now look for four more: living, friends and family, rank, belief or thanks, rules, joy.
+4. Ask who would miss it, and who would be glad if it ended.
+5. Cross out “just” and “only” in your sentences.
+6. Only then say what you think of it.
+
+If you are stuck, ask what happens to somebody who does not take part.
 
 ## Common Misconceptions
-- Assuming holism means cultures are static or internally consistent with no contradictions.
-- Using holism to justify cultural relativism in ways that preclude critique.
-- Viewing cultures as hermetically sealed units rather than as permeable systems engaged with others.
+- “One good reason is enough.” Ask for a second and a third.
+- Holism does not say that all fits together. Quarrels belong to the whole.
+- “A people lives closed off.” Goods, words and ideas come and go.
+- “To understand is to approve.” A historian can explain a war and hate it.
+- “Many uses make a thing good.” Harm can have uses too.
 
 ## Questions
 
 ```yaml
-- question: "An NGO plans to eliminate bride price in a pastoral community, reasoning that it commodifies women. An anthropologist warns the intervention will likely fail or cause unintended harm. The anthropologist's concern is BEST described as:"
+- question: "A town ends its yearly feast to save money. The next year nobody mends the common path. What did the town overlook?"
   type: multiple-choice
   options:
-    - "The NGO is being ethnocentric and should never critique practices in other cultures"
-    - "Bride price has economic benefits that the NGO is ignoring"
-    - "Removing bride price will disrupt the lineage alliances, property arrangements, and dispute resolution systems it connects to across multiple cultural domains"
-    - "Women in the community support bride price, so outside intervention is illegitimate"
-  answer: 2
-  explanation: "The holistic concern is not that the practice is good or beyond criticism, but that it is embedded in a web of other institutions — kinship alliances, property rights, labor arrangements, ritual, dispute resolution. Eliminating it without addressing those connections will produce unintended ripple effects across the system. This is holism's practical implication: interventions that treat one thread of the cultural fabric in isolation typically fail or cause harm."
-
-- question: "What does Marcel Mauss mean by calling gift exchange a 'total social fact'?"
-  type: multiple-choice
-  options:
-    - "Gift exchange occurs in every known human society, making it a universal social fact"
-    - "Gift exchange simultaneously expresses and organizes economic, kinship, political, and ritual life — it cannot be assigned to just one domain"
-    - "Gift exchange contains all the factual information needed to understand a society"
-    - "Total social facts are practices that all members of a society participate in equally"
+    - "That feasts are always cheap"
+    - "That the work was shared out at the feast"
+    - "That a common path does not need any mending"
+    - "That old customs must never end"
   answer: 1
-  explanation: "Mauss's 'total social fact' concept captures holism precisely: some institutions are simultaneously economic acts, ritual acts, political acts, and kinship acts. Gift exchange is not 'primarily economic' with ritual aspects — it is all of these at once, and its meaning derives from that integration. Reducing it to one category misses what makes it culturally significant. This is why holism insists on mapping connections across domains rather than assigning a practice to one category."
+  explanation: "The feast had a job that was not on the bill. That does not mean it could never end, only that the job needs a new place."
 
-- question: "Holism in anthropology implies that cultures are internally consistent, harmonious wholes with no internal contradictions or competing values."
-  type: true-false
-  answer: false
-  explanation: "This is a crucial clarification: holism is a methodological commitment to analyze the whole, not a substantive claim that wholes are unified or harmonious. Real cultural systems contain tensions, competing values, and ongoing negotiations. Holism insists that those contradictions are themselves part of the system to be understood — the 'whole' includes conflicts, not just coherence. Mistaking holism for a claim about cultural harmony leads to naive romanticization of cultures."
+- question: "Marcel Mauss studied gifts in many societies. What did he show?"
+  type: multiple-choice
+  options:
+    - "A gift is always a trick to get more"
+    - "A gift ends the tie between the two people for good"
+    - "A gift can be friendship, honor and duty in one"
+    - "A gift is a matter of money alone"
+  answer: 2
+  explanation: "You give, the other accepts and will give back some day. So a gift makes a tie. Mauss called such things total social facts."
 
-- question: "A holistic analysis of a cultural practice asks what would be disrupted in other domains if that practice changed or disappeared, rather than looking for a single determining cause."
+- question: "A holistic explanation has to include people who dislike the custom."
   type: true-false
   answer: true
-  explanation: "This is the systems-thinking move that defines holism as an analytical method. Instead of asking 'what caused this practice?' (reductionist), holistic analysis asks 'what is this practice's position in the larger system, and what depends on it?' This is the same logic used in ecology with keystone species. Understanding the system position of a practice is a prerequisite for evaluating or changing it effectively."
+  explanation: "They are part of the whole. A picture without them is too smooth."
 
-- question: "How does holism change what counts as an 'explanation' of a cultural practice? Contrast the holistic approach with a reductionist one."
+- question: "If you understand why people keep a custom, you have to approve of it."
+  type: true-false
+  answer: false
+  explanation: "First understand, then judge. The first does not decide the second."
+
+- question: "Somebody says: “People go to the market just to shop.” Give a fuller explanation."
   type: short-answer
-  answer: "A reductionist explanation identifies a single cause (e.g., 'bride price exists because of economic need'). A holistic explanation maps the practice's position in the larger system — what it connects to, what it would disrupt if removed, what else would need to change to accommodate its change. The explanation is a description of relationships, not a single causal arrow."
-  explanation: "This contrast is important for understanding what anthropological analysis actually does. Holism does not deny causation but insists that practices are overdetermined — maintained by multiple interlocking connections — so no single cause fully explains them. This is why development interventions based on single-cause diagnoses so often fail: they address one thread without recognizing how many other threads depend on it."
+  answer: "For example: they also meet friends, hear news, show what they grow, earn a living and keep up a habit of the week. For some it is hard work."
+  explanation: "“Just” made one job the whole. The fuller answer does not say that shopping is false, only that it is not all."
 ```
 
 ## Explainer
 
-The most common mistake students make when encountering an unfamiliar cultural practice is to evaluate it in isolation — to ask "why would anyone do that?" as if the practice existed in a vacuum. **Holism** is the antidote to this mistake. It is the anthropological commitment to understanding any practice only within the full web of relationships it belongs to: economic arrangements, kinship rules, cosmological beliefs, political structures, and aesthetic norms are all threads in the same fabric, and pulling on one moves the others.
+Why do people shake hands, bring gifts and hold long funerals? The first answer that comes to mind is usually one reason.
 
-Consider bride price (bridewealth) — the transfer of goods or cattle from a groom's family to a bride's family at marriage. Evaluated in isolation, it might look like commodifying women. But analyzed holistically, it does very different work depending on context. In some pastoral societies, it creates alliances between lineages, establishes paternity rights over children, compensates the bride's family for lost labor, and is returned if the marriage fails. The practice links economics (property and cattle), kinship (lineage alliances and descent), gender relations, ritual, and dispute resolution into a single institution. You cannot change one thread without affecting the others — which is why development interventions that ignore these linkages so often fail.
+Holism means looking at everything a practice is tied to: living, family, rank, belief, rules and joy.
 
-The key analytical move holism demands is **mapping connections across domains** rather than assigning a practice to one category (religious, economic, political) and stopping there. Anthropologists call this "total social fact" analysis, a term from Marcel Mauss: some institutions are total in the sense that they simultaneously express and organize the full range of social life. Gift exchange, sacrifice, feasting — these are never just economic acts or just ritual acts. They are both, and their meaning derives from that integration.
+Here is one example: cattle at a wedding. In some herding societies in Africa, the groom's family gives cattle to the bride's family.
 
-Holism also reconfigures what counts as an "explanation." A reductionist explanation says "this practice exists because of X cause." A holistic explanation asks instead: what is the position of this practice in the larger system? What would be disrupted if it disappeared? What would need to change elsewhere in the system to accommodate its change? This is systems thinking applied to culture — the same logic used in ecology, where the removal of a keystone species ripples through the entire ecosystem.
+1. A first answer from outside is “They buy a wife.”
+2. Now look for ties. The gift joins two families who then owe each other help. It can give the children a place in the father's family. It thanks the bride's family. If the marriage ends, cattle may go back.
+3. Look at the shadow side. Poor men cannot marry, and families fall into debt. Some women and men there want the custom changed or ended.
+4. So “buying a wife” is too small. “A fine old custom” is too small as well.
+5. Now you can judge. You also know what would have to take over the custom's jobs.
 
-One crucial clarification: holism does **not** mean that cultures are harmonious wholes with no internal contradictions. Real cultural systems contain tensions, competing values, and ongoing negotiations. Holism simply insists that those contradictions are themselves part of the system to be understood, not evidence that analysis failed. It is a methodological commitment — analyze the whole — not a substantive claim that wholes are unified. And it does not prohibit critique: understanding a practice in its full context is the prerequisite for evaluating it rigorously, not an excuse to suspend judgment indefinitely.
+Think of gifts too. Marcel Mauss found that giving, accepting and giving back tie people together. One act holds economy, honor and friendship.
+
+Holism does not say that all fits. It does not say that a people is closed off, or that a custom is good.
+
+Nobody sees the whole. Say which ties you looked at.

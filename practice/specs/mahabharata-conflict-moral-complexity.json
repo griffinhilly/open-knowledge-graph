@@ -1,0 +1,708 @@
+{
+ "topic": "mahabharata-conflict-moral-complexity",
+ "learner": "self",
+ "jobs": {
+  "kind-of-reason": "tell kinds of moral reasons apart, on the epic and on new cases",
+  "chain-of-events": "the chain of cause and effect",
+  "half-a-truth": "find the error in an excuse; argue both sides",
+  "the-dog-at-the-gate": "new use: invent a test of character"
+ },
+ "understand": {
+  "plot": "two groups of cousins, the Pandavas and the Kauravas, fight over a kingdom; a dice game, an exile, a failed peace and an eighteen-day war follow",
+  "complex": "good people do doubtful things, and people on the wrong side can be loyal and brave",
+  "kinds": "a reason can look at a role, at a bond, at the result, or at a rule that holds for all; to argue well you must see which kind it is",
+  "gita": "before the battle Arjuna does not want to fight; his talk with Krishna is the Bhagavad Gita, a holy book for Hindus; for many Hindus Krishna is God",
+  "living": "tradition names Vyasa as the author; the epic has more than 100,000 couplets and is told, danced and filmed to this day"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells four kinds of moral reason apart"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "puts events in order by cause and effect"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the weak point in an excuse and gives both sides a fair case"
+  },
+  "invent": {
+   "claim": "transfer",
+   "does": "invents a test that shows what a person holds fast to"
+  }
+ },
+ "errors": {
+  "hears-a-role": {
+   "looks": "hears the duty of a role",
+   "suggests": "the person may have a role that is not the point",
+   "next": "ask: is the job, the rank or the task given as the reason?"
+  },
+  "hears-a-tie": {
+   "looks": "hears the tie to a person",
+   "suggests": "a relative or friend may only be mentioned",
+   "next": "ask: is closeness itself the reason?"
+  },
+  "hears-the-result": {
+   "looks": "hears that the result counts",
+   "suggests": "something will happen, but is it the reason?",
+   "next": "look for what is won, saved or lost in the end"
+  },
+  "hears-a-rule": {
+   "looks": "hears a rule that holds for all",
+   "suggests": "the line may sound strict",
+   "next": "ask: would it hold also for a stranger and also if it costs the victory?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in the opposite order",
+   "suggests": "may read the question as from last to first",
+   "next": "say which step could not happen without the other two"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may know the parts but not the link between them",
+   "next": "ask of each pair: which one makes the other possible?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "kind-of-reason",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "r": "my role asks for it",
+     "t": "I owe it to this person",
+     "e": "look at how it will end",
+     "u": "a rule that holds for all"
+    },
+    "items": [
+     {
+      "t": "“You are a warrior, Arjuna. A warrior stands up when the cause is right.”",
+      "g": "r",
+      "e": {
+       "t": "hears-a-tie",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Bhishma leads the army of a prince whom he thinks wrong: he serves whoever sits on this throne.",
+      "g": "r",
+      "e": {
+       "t": "hears-a-tie",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“I am the goalkeeper; I stay in the goal, even when it is boring.”",
+      "g": "r",
+      "e": {
+       "t": "hears-a-tie",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A king answered a challenge to dice: refusing was not done by a man of his rank.",
+      "g": "r",
+      "e": {
+       "t": "hears-a-tie",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“As treasurer I have to ask for every receipt, even from the principal.”",
+      "g": "r",
+      "e": {
+       "t": "hears-a-tie",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The interpreter translates the insult word for word. Translating is what she is there for.",
+      "g": "r",
+      "e": {
+       "t": "hears-a-tie",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“The night nurse does not leave the ward. That is what a night nurse is.”",
+      "g": "r",
+      "e": {
+       "t": "hears-a-tie",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The eldest signs the paper; in this house the eldest speaks for all of them.",
+      "g": "r",
+      "e": {
+       "t": "hears-a-tie",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“I may not say what I think of the plan. Today I only lead the meeting.”",
+      "g": "r",
+      "e": {
+       "t": "hears-a-tie",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Karna will not change sides: Duryodhana was his friend when everybody laughed at him.",
+      "g": "t",
+      "e": {
+       "r": "hears-a-role",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“How can I shoot at the men who taught me and held me on their knees?” asks Arjuna.",
+      "g": "t",
+      "e": {
+       "r": "hears-a-role",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“She lent me her bicycle all summer. Now I help her move.”",
+      "g": "t",
+      "e": {
+       "r": "hears-a-role",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The brothers accept the exile together, for they will not leave Yudhishthira alone.",
+      "g": "t",
+      "e": {
+       "r": "hears-a-role",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“I know he is hard to bear, but he is my uncle.”",
+      "g": "t",
+      "e": {
+       "r": "hears-a-role",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Radha raised me, says Karna; I will not call another woman mother for a throne.",
+      "g": "t",
+      "e": {
+       "r": "hears-a-role",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“I vote for Emma. We have sat next to each other since first grade.”",
+      "g": "t",
+      "e": {
+       "r": "hears-a-role",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "He sells his car to pay for his sister’s trip home. She is his sister.",
+      "g": "t",
+      "e": {
+       "r": "hears-a-role",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“My old coach called. For him I drive all night.”",
+      "g": "t",
+      "e": {
+       "r": "hears-a-role",
+       "e": "hears-the-result",
+       "u": "hears-a-rule"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“If we do not fight, a cruel man will rule for years.”",
+      "g": "e",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "u": "hears-a-rule"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "One village may be given up, says a counselor, if that saves the whole land.",
+      "g": "e",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "u": "hears-a-rule"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“Tell him the lie. As long as he fights, we lose hundreds every hour.”",
+      "g": "e",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "u": "hears-a-rule"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“What is a kingdom good for when everybody is dead with whom I would share it?”",
+      "g": "e",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "u": "hears-a-rule"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“Let us stop arguing; otherwise the shop closes and nobody gets anything.”",
+      "g": "e",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "u": "hears-a-rule"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "She gives everyone a small prize, not one winner a big one, so that more children will come again.",
+      "g": "e",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "u": "hears-a-rule"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“If I tell on him, he will never trust anybody again.”",
+      "g": "e",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "u": "hears-a-rule"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The city builds the bridge here, because it will save an hour for ten thousand people.",
+      "g": "e",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "u": "hears-a-rule"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Krishna pleads for peace: a share of the land would cost Duryodhana little, and a war may cost him everybody.",
+      "g": "e",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "u": "hears-a-rule"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“You do not strike a man who has put down his weapons, not even now.”",
+      "g": "u",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "e": "hears-the-result"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Yudhishthira will not enter heaven without the dog: whoever has sought shelter is never to be sent away.",
+      "g": "u",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "e": "hears-the-result"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“A half-truth that is meant to deceive is a lie, even when it helps us.”",
+      "g": "u",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "e": "hears-the-result"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“Everybody waits in line, even the mayor.”",
+      "g": "u",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "e": "hears-the-result"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Nobody may fight ten against one; both sides had agreed on that before the first day.",
+      "g": "u",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "e": "hears-the-result"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "“I would not read his diary even if I were sure that nobody finds out.”",
+      "g": "u",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "e": "hears-the-result"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "The runner stops: he started before the signal, although no judge has seen it.",
+      "g": "u",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "e": "hears-the-result"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "“Whoever is asleep is not to be attacked, friend or enemy.”",
+      "g": "u",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "e": "hears-the-result"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "“People are not to be used as a stake in a game, by anybody.”",
+      "g": "u",
+      "e": {
+       "r": "hears-a-role",
+       "t": "hears-a-tie",
+       "e": "hears-the-result"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chain-of-events",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "the blind Dhritarashtra rules in place of his dead brother Pandu",
+       "his sons and Pandu’s sons grow up as rivals",
+       "a house is set on fire to kill the Pandavas",
+       "the Pandavas escape and win strong friends",
+       "the kingdom is divided between the cousins",
+       "Duryodhana sees their splendid new city and is full of envy"
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "Yudhishthira is invited to play dice",
+       "he plays against Shakuni, a master of the game",
+       "he loses his kingdom, his brothers and himself",
+       "Queen Draupadi is insulted before the whole court",
+       "a new game is played with exile as the stake",
+       "the Pandavas leave for thirteen years"
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "the thirteen years are over",
+       "the Pandavas ask for their share of the kingdom",
+       "Duryodhana refuses",
+       "Krishna goes to his court to ask for peace",
+       "the talks fail",
+       "both sides call their friends to the field of battle"
+      ]
+     },
+     {
+      "id": "order4",
+      "steps": [
+       "Arjuna asks to be driven between the two armies",
+       "he sees teachers, cousins and friends on the other side",
+       "he drops his bow and says that he will not fight",
+       "Krishna speaks with him about duty and the soul",
+       "Krishna tells him to think it over and to choose",
+       "Arjuna stands up and takes his bow"
+      ]
+     },
+     {
+      "id": "order5",
+      "steps": [
+       "nobody can stop Drona, the great teacher",
+       "an elephant with the name of his son is killed",
+       "the call goes up that Ashwatthama is dead",
+       "Drona asks Yudhishthira, who never lies",
+       "Yudhishthira says yes and adds very softly that it was an elephant",
+       "Drona lays down his weapons"
+      ]
+     },
+     {
+      "id": "order6",
+      "steps": [
+       "the war ends, and hardly anybody is left",
+       "Yudhishthira becomes king with a heavy heart",
+       "he rules for many years",
+       "the brothers and Draupadi set out for the mountains",
+       "one after another falls on the way",
+       "Yudhishthira stands at the gate of heaven with a dog"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "half-a-truth",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Yudhishthira tells Drona that Ashwatthama is dead, and softly adds that it was the elephant. Drona thinks of his son and stops fighting.",
+      "x": "Every word I said was true, so it was no lie.",
+      "f": "he spoke so that Drona would believe something false; true words can deceive"
+     },
+     {
+      "c": "You are asked who broke the cup. You say “I was not in the kitchen after lunch.” You broke it before lunch.",
+      "x": "Nobody asked me about the morning.",
+      "f": "you knew what the question was about and steered away from it"
+     },
+     {
+      "c": "A seller says that the bicycle has had one owner only. He does not say that it was in an accident.",
+      "x": "The buyer did not ask.",
+      "f": "he knew what the buyer would want to know; silence can deceive too"
+     },
+     {
+      "c": "A friend asks whether you liked her song. You say “I have never heard anything like it.”",
+      "x": "I wanted to be kind.",
+      "f": "the kindness is real, and she still believes something that is not so; a true and kind sentence may exist"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the case: {c}",
+   "ask": "write the best defense for the speaker in three sentences | write the best accusation in three sentences | the speaker says: “{x}” where is the weak point? | compare: {f} | write what the speaker could have said instead | decide: allowed, not allowed, or allowed only if; finish the sentence",
+   "watch": [
+    {
+     "see": "your defense only speaks of the good result",
+     "means": "that means one kind of reason stands alone",
+     "next": "next, add one about a role or a tie"
+    },
+    {
+     "see": "your new sentence deceives as well",
+     "means": "that means the wish to deceive is still there",
+     "next": "next, ask what the other one will believe afterward"
+    },
+    {
+     "see": "you end with “it depends”",
+     "means": "that means you are halfway",
+     "next": "next, say on what it depends"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-dog-at-the-gate",
+   "can": "invent",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a school team before the final",
+      "g": "they may play if they leave one player out without telling her"
+     },
+     {
+      "w": "a young singer before a big contract",
+      "g": "she gets it if she says that the song was hers alone"
+     },
+     {
+      "w": "a crew in a space film",
+      "g": "they may fly home if the old robot stays behind"
+     },
+     {
+      "w": "a village in a dry summer",
+      "g": "it gets water if it closes its gate to strangers"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the old scene: at the end of his life Yudhishthira stands at the gate of heaven; a dog has followed him all the way; the god Indra says that dogs may not enter; Yudhishthira would rather stay outside; then the dog shows itself as the god Dharma: it was a test | your new place: {w} | the offer: {g}",
+   "ask": "write a scene of 120 to 180 words in which somebody gets this offer | the person must really want what is offered | give one good reason for saying yes | let the person decide | choose an end: was it a test or not? say why you chose so | write one line on what your person holds fast to",
+   "watch": [
+    {
+     "see": "the offer is easy to refuse",
+     "means": "that means there is no test",
+     "next": "next, make the wish bigger"
+    },
+    {
+     "see": "everybody in the scene says what is right",
+     "means": "that means it preaches",
+     "next": "next, let the act show it"
+    },
+    {
+     "see": "your person says yes",
+     "means": "that means your story asks another question",
+     "next": "next, show what it costs"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what the Gita teaches in full": "a holy book with many readings; the lesson gives the scene and two lines, and scores nothing about faith",
+  "caste and birth": "Karna’s fate touches it; too large for one lesson",
+  "the scene in the gambling hall": "told in half a sentence: she is insulted"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mahabharata",
+  "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+  "https://www.gutenberg.org/ebooks/2388",
+  "https://en.wikipedia.org/wiki/Drona",
+  "https://en.wikipedia.org/wiki/Karna",
+  "https://en.wikipedia.org/wiki/Mahaprasthanika_Parva",
+  "https://sacred-texts.com/hin/m07/m07190.htm",
+  "https://sacred-texts.com/hin/m17/m17003.htm",
+  "https://sacred-texts.com/hin/m06/m06001.htm"
+ ],
+ "lines": {
+  "kind": "what kind of reason is this?",
+  "kind.r": "a rank, a job or a task is given as the reason",
+  "kind.t": "a tie of family, friendship or thanks is the reason",
+  "kind.e": "the reason is what will be won, saved or lost",
+  "kind.u": "the act itself is called fair or unfair, whoever does it and whatever follows",
+  "kind.w1": "being a warrior is the reason",
+  "kind.w2": "his office at the throne binds him",
+  "kind.w3": "the position asks for it",
+  "kind.w4": "the rank is given as the reason",
+  "kind.w5": "the post of treasurer asks for it",
+  "kind.w6": "her task is the reason",
+  "kind.w7": "the job is the reason",
+  "kind.w8": "the place as eldest asks for it",
+  "kind.w9": "leading the meeting is a role with limits",
+  "kind.w10": "thanks to a friend keeps him there",
+  "kind.w11": "teachers and grandfather are close to him",
+  "kind.w12": "he owes her thanks",
+  "kind.w13": "the tie between brothers is the reason",
+  "kind.w14": "being related is the reason",
+  "kind.w15": "the tie to the woman who raised him counts more",
+  "kind.w16": "friendship decides, not the program",
+  "kind.w17": "the tie is the whole reason",
+  "kind.w18": "the reason is the coach himself",
+  "kind.w19": "it points to what comes after",
+  "kind.w20": "it weighs a loss against a gain",
+  "kind.w21": "the saved lives are the reason",
+  "kind.w22": "it looks at the end of the war",
+  "kind.w23": "the empty hands at the end are the reason",
+  "kind.w24": "more children is the hoped-for result",
+  "kind.w25": "what will become of him is the reason",
+  "kind.w26": "the gain is counted",
+  "kind.w27": "he compares what war and peace would bring",
+  "kind.w28": "the rule holds in every case",
+  "kind.w29": "The rule about shelter holds for everyone; the reward does not change that.",
+  "kind.w30": "the act itself is judged, not the gain",
+  "kind.w31": "the rule makes no exception",
+  "kind.w32": "a rule of fair fighting for both sides",
+  "kind.w33": "the act is wrong, seen or unseen",
+  "kind.w34": "Fair is fair, seen or unseen.",
+  "kind.w35": "it holds for friend and enemy alike",
+  "kind.w36": "it holds for every person and every player",
+  "order1": "How the quarrel begins: in which order does it happen?",
+  "order1.why": "the cousins are rivals before the kingdom is divided, and the division makes new envy",
+  "order2": "The dice game: in which order does it happen?",
+  "order2.why": "everything is lost step by step; the exile is the price of the last game",
+  "order3": "From exile to war: in which order does it happen?",
+  "order3.why": "war comes only after the offers of peace have failed",
+  "order4": "Arjuna before the battle: in which order does it happen?",
+  "order4.why": "his doubt starts the talk, and the choice comes at its end",
+  "order5": "The fall of Drona: in which order does it happen?",
+  "order5.why": "the lie works because it comes from the one man who never lies",
+  "order6": "After the war: in which order does it happen?",
+  "order6.why": "he has to rule before he can give up ruling, and the test stands at the very end"
+ }
+}

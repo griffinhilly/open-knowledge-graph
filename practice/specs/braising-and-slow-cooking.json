@@ -1,0 +1,779 @@
+{
+ "topic": "braising-and-slow-cooking",
+ "learner": "self",
+ "understand": {
+  "collagen": "tough pieces hold much collagen; moist heat over hours turns it to gelatin; tender pieces hold little and only dry out",
+  "two": "safe comes long before tender: the safe number is reached early, the soft bite takes hours",
+  "time": "more heat does not replace time",
+  "cooker": "slow cooker (USDA): thaw meat first, lid on, half to two thirds full, high for the first hour if possible; never dry kidney beans; leftovers are heated on the stove first; power out while nobody was home: throw it out",
+  "plants": "roots, cabbage, beans and jackfruit are braised too"
+ },
+ "can": {
+  "cooker": {
+   "claim": "transfer",
+   "does": "judges a plan for the slow cooker"
+  },
+  "cut": {
+   "claim": "recognize",
+   "does": "chooses long moist heat or short heat for a food"
+  },
+  "curve": {
+   "claim": "explain",
+   "does": "reads a table and explains why safe and tender are not the same"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans a slow meal for a real day with clock times"
+  }
+ },
+ "errors": {
+  "wants-more-heat": {
+   "looks": "turns the heat up to save time",
+   "suggests": "may think of boiling as faster cooking",
+   "next": "ask: what does strong heat do to the meat fibers?"
+  },
+  "picks-the-tender-cut": {
+   "looks": "chooses the tender piece",
+   "suggests": "may think that better meat makes a better stew",
+   "next": "ask: where is the collagen?"
+  },
+  "trusts-the-cooker": {
+   "looks": "thinks the slow cooker makes everything safe",
+   "suggests": "may think long means hot",
+   "next": "ask: how fast does the middle get warm? did it boil?"
+  },
+  "fears-the-cooker": {
+   "looks": "calls a sound use unsafe",
+   "suggests": "may think low heat never kills germs",
+   "next": "say: thawed, lid on, plugged in, 170 to 280°F: that is hot enough"
+  }
+ },
+ "tasks": [
+  {
+   "id": "slow-cooker-check",
+   "can": "cooker",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cooker",
+    "groups": {
+     "y": "fine",
+     "t": "no: it stays lukewarm too long",
+     "k": "no: this needs real boiling on the stove",
+     "p": "no: throw it out"
+    },
+    "items": [
+     {
+      "t": "Thawed chicken thighs, broth, lid on, high for an hour, then low.",
+      "g": "y",
+      "e": {
+       "t": "fears-the-cooker",
+       "k": "fears-the-cooker",
+       "p": "fears-the-cooker"
+      }
+     },
+     {
+      "t": "Carrots at the bottom, thawed beef on top, broth halfway up.",
+      "g": "y",
+      "e": {
+       "t": "fears-the-cooker",
+       "k": "fears-the-cooker",
+       "p": "fears-the-cooker"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Canned beans, corn and tomatoes on low for four hours.",
+      "g": "y",
+      "e": {
+       "t": "fears-the-cooker",
+       "k": "fears-the-cooker",
+       "p": "fears-the-cooker"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Soup boiled on the stove, then kept hot in a warmed cooker, 150°F.",
+      "g": "y",
+      "e": {
+       "t": "fears-the-cooker",
+       "k": "fears-the-cooker",
+       "p": "fears-the-cooker"
+      }
+     },
+     {
+      "t": "Meat and vegetables cut the evening before, kept in the refrigerator in two separate boxes, into the cooker at seven.",
+      "g": "y",
+      "e": {
+       "t": "fears-the-cooker",
+       "k": "fears-the-cooker",
+       "p": "fears-the-cooker"
+      }
+     },
+     {
+      "t": "Lentils with plenty of water, on high until soft.",
+      "g": "y",
+      "e": {
+       "t": "fears-the-cooker",
+       "k": "fears-the-cooker",
+       "p": "fears-the-cooker"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A pork shoulder, thawed, the pot two thirds full, on low for the whole workday.",
+      "g": "y",
+      "e": {
+       "t": "fears-the-cooker",
+       "k": "fears-the-cooker",
+       "p": "fears-the-cooker"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Chicken stew: the thermometer shows 185°F after six hours.",
+      "g": "y",
+      "e": {
+       "t": "fears-the-cooker",
+       "k": "fears-the-cooker",
+       "p": "fears-the-cooker"
+      }
+     },
+     {
+      "t": "A frozen block of chicken, on low.",
+      "g": "t",
+      "e": {
+       "y": "trusts-the-cooker",
+       "k": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "Frozen beef roast in the evening, so that it is ready by morning.",
+      "g": "t",
+      "e": {
+       "y": "trusts-the-cooker",
+       "k": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "Cold leftover stew from the refrigerator, on low until dinner.",
+      "g": "t",
+      "e": {
+       "y": "trusts-the-cooker",
+       "k": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The lid is lifted every ten minutes to stir.",
+      "g": "t",
+      "e": {
+       "y": "trusts-the-cooker",
+       "k": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Raw chicken is set to start in six hours by a timer; until then it waits in the pot.",
+      "g": "t",
+      "e": {
+       "y": "trusts-the-cooker",
+       "k": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "A whole frozen turkey breast in cold broth.",
+      "g": "t",
+      "e": {
+       "y": "trusts-the-cooker",
+       "k": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "The cooker is filled to the rim with cold meat and vegetables.",
+      "g": "t",
+      "e": {
+       "y": "trusts-the-cooker",
+       "k": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Cold cooked rice and chicken, on the keep-warm setting for three hours.",
+      "g": "t",
+      "e": {
+       "y": "trusts-the-cooker",
+       "k": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Dry red kidney beans and water, eight hours on low.",
+      "g": "k",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "Chili with soaked, raw kidney beans, on high from the start.",
+      "g": "k",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Dry cannellini beans with garlic and broth, overnight.",
+      "g": "k",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "Dry kidney beans in a meatless stew; the packet says nothing.",
+      "g": "k",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "Kidney beans, two minutes of boiling, then the slow cooker.",
+      "g": "k",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A bag of mixed dry beans, red kidney beans among them, straight into the pot.",
+      "g": "k",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "Kidney beans on low; after nine hours they are soft and look done.",
+      "g": "k",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Dry red kidney beans, rinsed three times, cooker on high.",
+      "g": "k",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "p": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "The power failed while everybody was out; the stew looks done.",
+      "g": "p",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "k": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "The plug fell out at breakfast; at supper the pot is lukewarm.",
+      "g": "p",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "k": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "Dinner was at six; the switched-off cooker is still full at midnight.",
+      "g": "p",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "k": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "The clock on the cooker blinks when the family comes home; nobody knows for how long there was no power.",
+      "g": "p",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "k": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "Yesterday’s pot, off since last night, smells fine.",
+      "g": "p",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "k": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "Cooked beef, cooker off, three hours at a party in a warm room.",
+      "g": "p",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "k": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "Switched on this morning, but the dial was at off: raw chicken, eight hours at room temperature.",
+      "g": "p",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "k": "trusts-the-cooker"
+      }
+     },
+     {
+      "t": "Pulled pork, switched off at noon, lukewarm at six, to be made hot again in the same pot.",
+      "g": "p",
+      "e": {
+       "y": "trusts-the-cooker",
+       "t": "trusts-the-cooker",
+       "k": "trusts-the-cooker"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "braise-or-quick",
+   "can": "cut",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cut",
+    "groups": {
+     "l": "long, gentle and moist",
+     "q": "short and hot, or just until done"
+    },
+    "items": [
+     {
+      "t": "beef chuck, from the shoulder",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "lamb shank",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "pork shoulder",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "short ribs with much white tissue",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "oxtail",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "turkey legs with strong tendons",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "a tough old hen",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "beef cheek",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "goat stew meat",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "red cabbage in wedges",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "beef shin with a bone in the middle",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "brisket",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "whole turnips",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "veal shank in slices",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "celery root in big pieces",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "meat with many white strands that you cannot pull apart",
+      "g": "l",
+      "e": {
+       "q": "wants-more-heat"
+      }
+     },
+     {
+      "t": "beef tenderloin",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "shrimp",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "fish fillet",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "asparagus",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "chicken breast, thin slices",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "baby spinach",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "pork tenderloin",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "snow peas",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "sirloin steak",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "lamb chops from the rib",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "scallops",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "firm tofu in cubes",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "zucchini slices",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "sweet corn, fresh",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      }
+     },
+     {
+      "t": "bean sprouts, cooked until steaming hot",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "ground beef patties",
+      "g": "q",
+      "e": {
+       "l": "picks-the-tender-cut"
+      },
+      "w": "w5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hour-by-hour",
+   "can": "curve",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "beef chuck",
+      "log": "after 1 hour 150°F, tough; after 2 hours 185°F, still chewy; after 3 hours 195°F, falls apart",
+      "key": "above 145°F after an hour, so safe with 3 minutes of rest; tender only after three hours: the collagen needed the time"
+     },
+     {
+      "dish": "pork shoulder",
+      "log": "after 2 hours 155°F, tough; after 5 hours 190°F, soft; the heat stayed low",
+      "key": "safe after two hours, soft after five"
+     },
+     {
+      "dish": "chicken thighs",
+      "log": "after 30 minutes 160°F, firm; after 40 minutes 170°F, firm; after 75 minutes 190°F, soft",
+      "key": "not safe at 30 minutes: 165°F is needed; safe at 40; softer at 75"
+     },
+     {
+      "dish": "beef tenderloin",
+      "log": "after 20 minutes 145°F, tender; after 3 hours 195°F, dry and stringy",
+      "key": "it has little collagen, so the hours only dried it out"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "somebody braised {dish} and wrote: {log}",
+   "ask": "draw a line for the temperature and mark where it is safe | mark where it is good to eat | why do the two marks lie apart, or not? | what would you tell a cook who wants to save an hour with more heat? | compare: {key}",
+   "watch": [
+    {
+     "see": "If your two marks lie far apart",
+     "means": "You have seen what braising is about.",
+     "next": "Say what happens between them."
+    },
+    {
+     "see": "If you put safe at the end",
+     "means": "Safe comes with the number, long before soft.",
+     "next": "Look for 145°F (63°C), 160°F (71°C) or 165°F (74°C), depending on the food."
+    },
+    {
+     "see": "If you would turn up the heat",
+     "means": "Strong heat squeezes the fibers dry before the collagen has melted.",
+     "next": "Use time, or a smaller piece."
+    },
+    {
+     "see": "If you do not eat meat",
+     "means": "Red cabbage or beans can be drawn the same way.",
+     "next": "For canned beans only the soft mark is left."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "which-pot-tonight",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "day": "home at 3:30 with a grown-up; dinner at 7:00; beef stew in the oven, 2 1/2 hours",
+      "key": "cut and brown by 4:15, in the oven 4:15 to 6:45, a check at 6:30"
+     },
+     {
+      "day": "nobody at home from 8:00 to 5:00; dinner at 6:00; chicken in the slow cooker, 6 to 8 hours",
+      "key": "chicken thawed in the refrigerator since the day before; a grown-up fills and starts it before 8:00; it switches to warm, not off"
+     },
+     {
+      "day": "guests at 1:00 on Sunday; vegetable and chickpea stew with canned chickpeas, 1 hour",
+      "key": "cut the evening before, on the stove by 11:45, chickpeas for the last 20 minutes"
+     },
+     {
+      "day": "the slow cooker is wanted for a chili with dry kidney beans, dinner at 6:00",
+      "key": "no slow cooker for dry kidney beans, says the FDA: canned beans go in; or soak the beans the night before, boil them hard 30 minutes in fresh water, and simmer the chili on the stove"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the day: {day}",
+   "ask": "go backward from dinner | who is at home when the heat is on, and who does the hot steps? | what must be thawed, and since when? | what happens with the rest after dinner? | compare: {key}",
+   "watch": [
+    {
+     "see": "If your plan names a person for each hot step",
+     "means": "Then it can really be cooked.",
+     "next": "Add the clock time for the leftovers."
+    },
+    {
+     "see": "If something frozen goes into the pot",
+     "means": "It would stay lukewarm for hours.",
+     "next": "Thaw it in the refrigerator a day ahead."
+    },
+    {
+     "see": "If the timer starts raw meat later",
+     "means": "Raw meat may not wait in a warm pot.",
+     "next": "Start it before everybody leaves."
+    },
+    {
+     "see": "If the kidney beans go in raw",
+     "means": "A slow cooker may not destroy their poison.",
+     "next": "Take canned beans. Or plan 5 hours of soaking, fresh water and a hard boil of 30 minutes on the stove."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "searing": "hot fat: a grown-up does it",
+  "wine in the pot": "left out; broth or tomatoes do the job"
+ },
+ "lines": {
+  "cooker": "a grown-up plans this with a slow cooker. what do you say?",
+  "cooker.y": "thawed food, enough liquid and a closed lid: it gets hot enough and stays hot",
+  "cooker.t": "the food needs hours to leave the range from 40°F to 140°F (4 to 60°C), and germs use them",
+  "cooker.k": "dry kidney beans, red or white, hold a poison that a slow cooker may not destroy",
+  "cooker.p": "nobody knows how long it was warm, or it was too long; heating again does not mend that",
+  "cooker.w1": "roots cook more slowly than meat, so they go in first",
+  "cooker.w2": "canned beans were cooked in the can",
+  "cooker.w3": "lentils hold little of the bean poison, and on high they come to a simmer",
+  "cooker.w4": "the USDA says low the whole time is safe when you must leave",
+  "cooker.w5": "leftovers are heated to 165°F (74°C) on the stove, in the oven or microwave first",
+  "cooker.w6": "each look lets the heat out, and the pot falls behind",
+  "cooker.w7": "too full, it heats too slowly: half to two thirds is right",
+  "cooker.w8": "keep-warm is for food that is hot already",
+  "cooker.w9": "soaking does not destroy the poison, and high may not boil them",
+  "cooker.w10": "two minutes are not 30",
+  "cooker.w11": "soft is not the sign; the beans never boiled",
+  "cut": "which way of cooking suits this food?",
+  "cut.l": "it is tough or hard: hours of moist heat turn collagen to gelatin or soften the fibers",
+  "cut.q": "it is tender already; long cooking would only make it dry or mushy",
+  "cut.w1": "plant fibers have no collagen, but they too get soft with time and moisture",
+  "cut.w2": "done as soon as it shows 165°F (74°C); longer only dries it out",
+  "cut.w3": "done at 145°F (63°C) and 3 minutes of rest",
+  "cut.w4": "raw sprouts can carry germs; a few minutes of strong heat are enough",
+  "cut.w5": "grinding has cut the tough strands already; done at 160°F (71°C)"
+ },
+ "sources": [
+  "https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo30229/pdf/GOVPUB-A110-PURL-gpo30229.pdf (USDA, Slow Cookers and Food Safety, read)",
+  "https://extension.umaine.edu/food-health/2023/10/19/slow-cooker-8-steps-for-success-safety/",
+  "https://www.fda.gov/media/83271/download (Bad Bug Book, chapter Phytohaemagglutinin, read)",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "collagen, cuts: page and general knowledge, from memory",
+  "https://www.americastestkitchen.com/how-tos/6353-braising-101 (summary only: collagen turns between 140 and 200°F)",
+  "collagen begins to turn above about 160°F, oven 300 to 325°F: https://kvalifood.com/wiki/braising/ (opened by the second reader)",
+  "slow cooker, 170 to 280°F, thaw first, half to two thirds full, power out, no reheating: https://hgic.clemson.edu/factsheet/slow-cooker-food-safety/ (opened by the second reader; it cites the USDA, whose own page refused)"
+ ]
+}

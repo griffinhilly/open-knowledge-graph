@@ -1,0 +1,231 @@
+{
+ "title": "Writing and sorting email",
+ "intro": "You are learning who should get an answer, what to put first and how to find emails again.",
+ "errors": {
+  "leaves-people-out": {
+   "means": "You may be answering only the sender although all are waiting.",
+   "next": "Ask who has made plans on the old news."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  },
+  "tells-everybody": {
+   "means": "You may be sending everyone what only one person needs.",
+   "next": "Ask who will do something with it."
+  },
+  "misses-the-newcomer": {
+   "means": "You may have missed that somebody new has to get it.",
+   "next": "Ask whether this person is on the list already."
+  },
+  "hides-a-new-topic": {
+   "means": "You may be putting a new topic under an old subject.",
+   "next": "Ask under which word you would search for it later."
+  },
+  "searches-with-common-words": {
+   "means": "You may be searching with a word that many emails have.",
+   "next": "Ask which word stands in hardly any other email."
+  },
+  "mixes-the-places": {
+   "means": "You may be mixing up archive, trash and spam.",
+   "next": "Ask whether it will still be there next year."
+  },
+  "buries-the-wish": {
+   "means": "You may not see that the wish comes too late.",
+   "next": "Read two lines, stop, and say what you know."
+  }
+ },
+ "tasks": {
+  "which-way-out": {
+   "title": "Which way out?",
+   "about": "This checks that you can choose Reply, Reply all, Forward or a new email."
+  },
+  "find-it-again": {
+   "title": "Find it again",
+   "about": "This checks that you can search, sort and handle emails sensibly."
+  },
+  "the-wish-to-the-top": {
+   "title": "The wish to the top",
+   "materials": "paper, scissors, a pencil",
+   "setup": "Copy each sentence onto its own strip:\n“{e}”",
+   "say": "Lay the strip with your wish on top. Under it, put the strips needed to say yes or no. Keep at most one friendly one, at the end. Remove the rest. Write it new with a subject. One way:\n“{g}”\nRead only the subject and first line to a partner, or cover the rest. What do you know now?",
+   "safety": "Nothing is sent. Use a made-up name if you write your own.",
+   "watch": [
+    {
+     "see": "If everything goes, even the friendly line:",
+     "means": "Short is good, but bare can sound cold.",
+     "next": "Keep one line that belongs to this person."
+    },
+    {
+     "see": "If your reason stands before the wish:",
+     "means": "That can be right when the wish would surprise.",
+     "next": "Try both orders and say which you would rather get."
+    },
+    {
+     "see": "If your subject repeats the whole email:",
+     "means": "A subject is a sign, not a letter.",
+     "next": "Use three to seven words."
+    },
+    {
+     "see": "If your version differs from the one here:",
+     "means": "That is fine if wish, day and name are in it.",
+     "next": "Check those three."
+    }
+   ],
+   "values": {
+    "Hi everyone, what a day! First the bus was late, then it rained. Well, the hall is locked on Friday, so we meet at the pool café instead. At five as always. Bring the notes. Jun": "Hi everyone, what a day! First the bus was late, then it rained. Well, the hall is locked on Friday, so we meet at the pool café instead. At five as always. Bring the notes. Jun",
+    "Friday we meet at the pool café, not in the hall. Five o’clock as always. Bring the notes. Jun": "Friday we meet at the pool café, not in the hall. Five o’clock as always. Bring the notes. Jun",
+    "Dear Aunt Vera, thank you for the parcel. School is fine. The cat is fat. I need a photo of Grandpa’s boat for a talk, by the 12th if you can. It may be old. Love, Pia": "Dear Aunt Vera, thank you for the parcel. School is fine. The cat is fat. I need a photo of Grandpa’s boat for a talk, by the 12th if you can. It may be old. Love, Pia",
+    "Dear Aunt Vera, do you have a photo of Grandpa’s boat? I need it by the 12th for a talk. Thank you for the parcel! Love, Pia": "Dear Aunt Vera, do you have a photo of Grandpa’s boat? I need it by the 12th for a talk. Thank you for the parcel! Love, Pia",
+    "Hello, I bought a lamp in your shop. It is green. I like green. My brother said I should write. When I switch it on it hums. I have the receipt. Can I bring it back? T. Moss": "Hello, I bought a lamp in your shop. It is green. I like green. My brother said I should write. When I switch it on it hums. I have the receipt. Can I bring it back? T. Moss",
+    "Can I bring a lamp back? It hums when it is on. I have the receipt. T. Moss": "Can I bring a lamp back? It hums when it is on. I have the receipt. T. Moss",
+    "Hello Mr. Hale, my name is Sol and I go to the school by the river. Our class has a project about bees. Our teacher found your name on a list. We have read two books. Could we visit your hives with our teacher, Ms. Brandt? We are free on Thursdays. Sol Reyes": "Hello Mr. Hale, my name is Sol and I go to the school by the river. Our class has a project about bees. Our teacher found your name on a list. We have read two books. Could we visit your hives with our teacher, Ms. Brandt? We are free on Thursdays. Sol Reyes",
+    "Could our class visit your hives on a Thursday, with our teacher, Ms. Brandt? We go to the river school and have a project about bees. Sol Reyes": "Could our class visit your hives on a Thursday, with our teacher, Ms. Brandt? We go to the river school and have a project about bees. Sol Reyes"
+   }
+  },
+  "what-hangs-below": {
+   "title": "What hangs below",
+   "materials": "a pencil",
+   "setup": "An email with older ones below:\n{c}\nSomebody new wants it: {w}",
+   "say": "Read from the bottom to the top. Strike out what the new reader should not get, and say why. Compare:\n{x}\nThen choose: forward, cut first, or write a new email. Whom would you ask before passing on their words? Which line of yours would you not want passed on?",
+   "safety": "Use only made-up emails, not a real one.",
+   "watch": [
+    {
+     "see": "If you read only the top lines:",
+     "means": "The whole chain goes along with it.",
+     "next": "Begin at the bottom."
+    },
+    {
+     "see": "If you want to cut everything:",
+     "means": "Then the reader lacks the facts.",
+     "next": "Write down what the new reader has to do."
+    },
+    {
+     "see": "If you say that Lea is to blame:",
+     "means": "Perhaps, but you are the one who presses the button.",
+     "next": "Ask what Ravi would feel, and what Lea expected."
+    },
+    {
+     "see": "If you choose a new email each time:",
+     "means": "That is safe and often best.",
+     "next": "Say when the original is worth sending, such as a booking."
+    }
+   ],
+   "values": {
+    "top: Can Ravi join us on Sunday?\nbelow: Lea: He was so annoying last time.\nbelow: Tom: The boat leaves at 9 from pier 4.": "Top: “Can Ravi join us on Sunday?”\nBelow, Lea: “He was so annoying last time.”\nBelow, Tom: “The boat leaves at 9 from pier 4.”",
+    "Ravi, who wants the time": "Ravi, who wants the time",
+    "the line by Lea; Ravi needs only 9 o’clock, pier 4": "Cut Lea’s line. Ravi needs only 9 o’clock and pier 4.",
+    "top: The shirts are ready.\nbelow: Sizes: Ana S, Bo XXL, Cem M.\nbelow: Pick up at Mill Street 5, until six.": "Top: “The shirts are ready.”\nBelow: “Sizes: Ana S, Bo XXL, Cem M.”\nBelow: “Pick up at Mill Street 5, until six.”",
+    "a friend who fetches the shirts": "a friend who fetches the shirts",
+    "the sizes are nobody else’s business; the address and the hour are needed, and how many shirts": "The sizes are nobody else’s business. The friend needs the address, the hour and how many shirts.",
+    "top: Here is the recipe.\nbelow: Oma: My knee is worse, do not tell the others.\nbelow: 300 g flour, 4 eggs ...": "Top: “Here is the recipe.”\nBelow, Oma: “My knee is worse, do not tell the others.”\nBelow: “300 g flour, 4 eggs ...”",
+    "a cousin who wants to bake": "a cousin who wants to bake",
+    "the line about the knee; copy the recipe into a new email": "Cut the line about the knee. Copy the recipe into a new email.",
+    "top: Museum: your booking for 12 people on May 3 at ten is confirmed, number 4471.\nbelow: your own question from April": "Top, from the museum: “Your booking for 12 people on May 3 at ten is confirmed, number 4471.”\nBelow: your own question from April.",
+    "the driver of the bus": "the driver of the bus",
+    "nothing private in it: it may go on as it is": "Nothing in it is private, so it may go on as it is."
+   }
+  }
+ },
+ "lines": {
+  "path": "Which way fits? Tap one. Then tap the check mark.",
+  "path.r": "Only the sender needs it.",
+  "path.a": "Everybody on the email needs it.",
+  "path.f": "Somebody who is not on the email needs what stands in it.",
+  "path.n": "The topic is new.",
+  "path.w1": "The others must know that it is settled.",
+  "path.w2": "The sender has asked for it.",
+  "path.w3": "Four people have the old day in mind.",
+  "path.w4": "Only the club can answer, and the other members do not need it.",
+  "path.w5": "Your aunt needs exactly what stands in it.",
+  "path.w6": "Nobody would look for a scarf under “concert.”",
+  "path.w7": "Your partners should see that it is done.",
+  "path.w8": "Your mother was not on the email.",
+  "path.w9": "Only the leader has to know.",
+  "path.w10": "Everybody has the wrong time.",
+  "path.w11": "A new topic gets a new subject.",
+  "path.w12": "Kim is not on the email.",
+  "path.w13": "The thanks are for one person, and hundreds would get it otherwise.",
+  "path.w14": "All three now owe you a share, so all must know.",
+  "path.w15": "The leader can mend it, and the others cannot help.",
+  "path.w16": "There is no email to answer.",
+  "path.w17": "Ravi was not on the answer.",
+  "path.w18": "The owner needs the photo and the number with it.",
+  "path.w19": "Here everybody needs to compare the answers.",
+  "path.w20": "Your question is meant for one person.",
+  "path.w21": "Skates filed under “homework” would never be found again.",
+  "path.w22": "The form has to reach your parent.",
+  "path.w23": "It is another topic, and perhaps another person there.",
+  "path.w24": "All five have to find the room.",
+  "path.w25": "Your friend counts the guests, and the others do not.",
+  "path.w26": "The number stands in an email your sister does not have.",
+  "path.w27": "Each month with its own subject can be found again.",
+  "path.w28": "The teacher can correct it once for everybody.",
+  "path.w29": "Both others are still working for the fair.",
+  "path.w30": "A birthday does not belong under “fence.”",
+  "path.w31": "Your father needs the day and hour.",
+  "path.w32": "Your grandfather cooks, so each wish goes to him.",
+  "find.i1": "Which search is best? Tap one. Then tap the check mark.",
+  "find.i1.why": "A rare name and the thing you need together leave few emails.",
+  "find.i2": "Which search is best? Tap one. Then tap the check mark.",
+  "find.i2.why": "The sender and the date narrow it down.",
+  "find.i3": "Where is it? Tap one. Then tap the check mark.",
+  "find.i3.why": "Archiving only takes it out of the inbox, and search still finds it.",
+  "find.i4": "Is there a chance? Tap one. Then tap the check mark.",
+  "find.i4.why": "Gmail keeps it in the trash for up to 30 days, others differ.",
+  "find.i5": "Is it still in the trash? Tap one. Then tap the check mark.",
+  "find.i5.why": "Gmail’s help page says it is deleted for good after 30 days.",
+  "find.i6": "Where do you look next? Tap one. Then tap the check mark.",
+  "find.i6.why": "A filter sometimes takes a real email for junk.",
+  "find.i7": "What is wrong with it? Tap one. Then tap the check mark.",
+  "find.i7.why": "A person who reads only the beginning misses the cat.",
+  "find.i8": "After two sentences, what does the reader know? Tap one. Then tap the check mark.",
+  "find.i8.why": "What matters stands first, and the chat may follow.",
+  "find.i9": "What works? Tap one. Then tap the check mark.",
+  "find.i9.why": "Even half of the film is far too big, and a link carries no file.",
+  "find.i10": "Do they fit? Tap one. Then tap the check mark.",
+  "find.i10.why": "Three times four is 12. Sending makes files about a third larger, and that still fits.",
+  "find.i11": "Who can read those nine? Tap one. Then tap the check mark.",
+  "find.i11.why": "Forwarding hands on the whole chain, so cut what is not for them.",
+  "find.i12": "What about passing it on? Tap one. Then tap the check mark.",
+  "find.i12.why": "The words belong to Jo, and Jo has asked you.",
+  "find.i13": "What would help people searching later? Tap one. Then tap the check mark.",
+  "find.i13.why": "Search looks at subjects, and “zoo” stands nowhere in this one.",
+  "find.i14": "What speaks against it? Tap one. Then tap the check mark.",
+  "find.i14.why": "Three or four folders and a good search are enough for few emails.",
+  "find.i15": "Will it find the ferry email in Trips? Tap one. Then tap the check mark.",
+  "find.i15.why": "The search covers what you tell it to cover.",
+  "find.i16": "About how many emails does each person get from that? Tap one. Then tap the check mark.",
+  "find.i16.why": "Every reply to all lands in every mailbox.",
+  "find.i17": "What is the honest next step? Tap one. Then tap the check mark.",
+  "find.i17.why": "It has reached everybody, and deleting your copy changes nothing there.",
+  "find.i18": "What makes it easy to answer? Tap one. Then tap the check mark.",
+  "find.i18.why": "You see at once how many answers are wanted, and by when.",
+  "find.i19": "What next? Tap one. Then tap the check mark.",
+  "find.i19.why": "Each further rare word makes the pile smaller.",
+  "find.i20": "What stops it at the source? Tap one. Then tap the check mark.",
+  "find.i20.why": "The trash only hides the next one, and never press links in strangers’ junk.",
+  "find.i21": "What will the reader have to ask? Tap one. Then tap the check mark.",
+  "find.i21.why": "Send one file, or add one line saying which is valid.",
+  "find.i22": "What is special about that place? Tap one. Then tap the check mark.",
+  "find.i22.why": "A draft waits, so you can read it again tomorrow.",
+  "find.i23": "Which search is best? Tap one. Then tap the check mark.",
+  "find.i23.why": "Two conditions at once leave only what fits both.",
+  "find.i24": "What does that do? Tap one. Then tap the check mark.",
+  "find.i24.why": "Later emails of that kind go to the spam folder sooner.",
+  "find.i25": "What would you change? Tap one. Then tap the check mark.",
+  "find.i25.why": "The one new fact belongs where everybody looks.",
+  "find.i26": "What do you learn? Tap one. Then tap the check mark.",
+  "find.i26.why": "Look the time up for your own service.",
+  "find.i27": "What does the reader need as well? Tap one. Then tap the check mark.",
+  "find.i27.why": "A yes without its question can be misread.",
+  "find.i28": "Which one still asks for something? Tap one. Then tap the check mark.",
+  "find.i28.why": "If you archive the other two, the inbox shows what is open.",
+  "find.i29": "Which search is best? Tap one. Then tap the check mark.",
+  "find.i29.why": "A search finds the letters in the email, not what it is about.",
+  "find.i30": "What is best? Tap one. Then tap the check mark.",
+  "find.i30.why": "Hand on what is needed, not whatever happens to stand there.",
+  "find.i31": "What is likely to happen? Tap one. Then tap the check mark.",
+  "find.i31.why": "Use one topic for each email, or number the points."
+ }
+}

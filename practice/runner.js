@@ -117,6 +117,7 @@
     swatch: (f) => svg('svg', { viewBox: '0 0 100 100', role: 'img', 'aria-label': 'a color' }, piece(f)),
     bin: (f) => svg('svg', { viewBox: '0 0 100 100', role: 'img', 'aria-label': 'a group' }, ...f.items.map((x, i) => svg('g', { transform: `translate(${[4, 52, 28][i]} ${[4, 4, 52][i]}) scale(.44)` }, piece(x)))),
   };
+  if (PG.faces) Object.assign(FACE, PG.faces({ el, svg })); // formulas and drawings for ages 11 to 15 (engine/faces.js)
   const show = (words, box) => { const c = box.closest('.reads') && box.closest('.reads').querySelector('.caption'); if (c) c.textContent = words; return words; }; // children who read see the reason too
   let WORDS = {}; // a text file can reword what a spec puts on the screen
   const draw = (f) => FACE[f.type](f);
@@ -170,9 +171,10 @@
       ctx.ask(key, show); },
     // A typed answer: big buttons, no phone keyboard. A real keyboard works too.
     type(box, t, ctx) { let v = ''; const { key: prompt } = t.say, out = el('div', { class: 'typed', 'aria-live': 'polite' }), show = () => { out.textContent = v || '\u00a0'; ctx.ready(v ? () => v : null); };
-      const press = (k) => { if (!ctx.live()) return; if (k === '⌫') v = v.slice(0, -1); else if (v.length < 15) v += k; show(); }, extra = (t.keys || '').split('');
-      const pad = el('div', { class: 'pad' }, [...'123456789', extra[0] || '', '0', '⌫'].map((k) => (k ? el('button', { class: 'digit', 'data-k': k, 'aria-label': k === '⌫' ? 'delete' : k, onclick: () => press(k) }, k) : el('span'))));
-      box.tabIndex = -1; box.addEventListener('keydown', (e) => { const { key: k } = e; if (/^\d$/.test(k) || extra.includes(k)) press(k); else if (k === 'Backspace') press('⌫'); else if (k === 'Enter' && v && !e.target.closest('button')) ctx.submit(); });
+      const press = (k) => { if (!ctx.live()) return; if (k === '⌫') v = v.slice(0, -1); else if (v.length < (t.judge ? 24 : 15)) v += k; show(); }, extra = (t.keys || '').split('');
+      const big = extra.length > 1 && PG.padKeys(extra); // more than one extra sign: extra columns on the right
+      const pad = big ? el('div', { class: 'pad wide', style: `grid-template-columns:repeat(${big.cols},1fr)` }, big.keys.map((k) => (k ? el('button', { class: extra.includes(k) ? 'digit sign' : 'digit', 'data-k': k, 'aria-label': PG.signName[k] || k, onclick: () => press(k) }, k === '-' ? '−' : k) : el('span')))) : el('div', { class: 'pad' }, [...'123456789', extra[0] || '', '0', '⌫'].map((k) => (k ? el('button', { class: 'digit', 'data-k': k, 'aria-label': k === '⌫' ? 'delete' : k === '-' ? 'minus' : k, onclick: () => press(k) }, k === '-' ? '−' : k) : el('span'))));
+      box.tabIndex = -1; box.addEventListener('keydown', (e) => { const { key: k } = e; if (/^\d$/.test(k) || extra.includes(k)) press(k); else if (t.judge && PG.fromKeyboard(k, extra)) press(PG.fromKeyboard(k, extra)); else if (k === 'Backspace') press('⌫'); else if (k === 'Enter' && v && !e.target.closest('button')) ctx.submit(); });
       if (t.stim.show) box.append(el('div', { class: 'show ' + t.stim.show.type }, draw(t.stim.show))); box.append(out, pad); show(); box.focus({ preventScroll: true }); ctx.ask(prompt); },
     order(box, t, ctx) { const line = [], { key } = t.say, bs = t.options.map((o, i) => el('button', { class: 'opt', 'data-i': i, onclick: () => { const k = line.indexOf(i); if (k >= 0) line.splice(k); else line.push(i);
         bs.forEach((b, j) => { const n = line.indexOf(j); b.classList.toggle('on', n >= 0); if (n >= 0) b.dataset.n = n + 1; else delete b.dataset.n; }); ctx.ready(line.length === bs.length ? () => line.slice() : null); } }, draw(o.face)));
@@ -228,7 +230,7 @@
   }
 
   // A question does not come back until every other one the game can find has been seen (order of the options does not count).
-  const seenIn = {}, sameAs = (t) => JSON.stringify([t.stim, t.say.vars, (t.options || []).map((o) => JSON.stringify(o.value === undefined ? o : o.value)).sort()]);
+  const seenIn = {}, sameAs = PG.sameQuestion; // engine/algebra.js
   function fresh(task) {
     const seen = seenIn[task.id] = seenIn[task.id] || new Set(); let t, k;
     for (let i = 0; i < 60; i++) { t = PG.gen(task.gen, task.params, nextSeed()); k = sameAs(t); if (!seen.has(k)) break; }
@@ -242,7 +244,7 @@
     const stop = () => { alive = false; hush(); host.hidden = true; host.replaceChildren(); document.body.classList.remove('playing'); };
     host.hidden = false; document.body.classList.add('playing');
     const end = () => { if (!log.length) return stop(); speak(ui.finished);
-      const v = PG.verdict(log), p = PG.pattern(log), e = p && text.errors[p.id]; window.__last = { ...v, pattern: p && p.id };
+      const v = PG.verdict(log), p = PG.pattern(log), e = p && (text.errors[p.id] || (shared.errors || {})[p.id]); window.__last = { ...v, pattern: p && p.id };
       host.replaceChildren(el('div', { class: 'stage' }, el('div', { class: 'big' }, '🌟'), el('button', { class: 'go', onclick: stop, 'aria-label': 'close' }, '✓')),
         el('details', { class: 'summary' }, el('summary', {}, ui.results), el('p', {}, `${v.right} / ${v.of}. ${ui['result.' + v.level]}`), e ? el('p', {}, `${fill(ui['result.pattern'], { hits: p.hits, of: p.of })} ${e.means} ${e.next}`) : null)); };
     const step = () => { if (!alive) return; if (log.length >= task.items || shown >= task.items * 2) return end();

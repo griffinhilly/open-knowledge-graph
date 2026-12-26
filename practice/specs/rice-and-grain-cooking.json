@@ -1,0 +1,814 @@
+{
+ "topic": "rice-and-grain-cooking",
+ "learner": "self",
+ "understand": {
+  "ratio": "in the lid method the water you measure is the water the grain gets; white long-grain about 1 to 1 1/2, quinoa about 1 to 2, brown rice 1 to 2 or a little more; the packet decides",
+  "steam": "the lid keeps steam in, and the steam cooks the top",
+  "rest": "ten minutes off the heat let the moisture spread",
+  "after": "cooked rice goes into the cold within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F); eat it within a day and heat it once, steaming all through (UK advice); the US rule for leftovers is 3 to 4 days; out too long: throw it out, since heating again does not destroy the poison",
+  "pasta way": "rice can also be boiled in much water and drained; that takes out part of the arsenic, and part of the added vitamins"
+ },
+ "can": {
+  "fault": {
+   "claim": "transfer",
+   "does": "finds the cause of a pot of rice that failed"
+  },
+  "after": {
+   "claim": "transfer",
+   "does": "decides what happens with cooked rice by hours and days"
+  },
+  "scale": {
+   "claim": "produce",
+   "does": "works out water and time for another number of people"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why old rice cannot be saved by frying"
+  }
+ },
+ "errors": {
+  "turns-the-ratio": {
+   "looks": "mixes up too much and too little water",
+   "suggests": "may forget which number is the water",
+   "next": "say: a wet, sticky pot had too much"
+  },
+  "blames-the-water": {
+   "looks": "blames the water for everything",
+   "suggests": "may know only the ratio",
+   "next": "ask: was the lid on, was the heat low, did it rest?"
+  },
+  "misses-the-steam": {
+   "looks": "overlooks lid, heat or rest",
+   "suggests": "may think water alone does it",
+   "next": "ask: what cooks the top layer?"
+  },
+  "heats-it-again": {
+   "looks": "thinks that frying or boiling makes old rice safe",
+   "suggests": "may know that heat kills germs",
+   "next": "say: the poison stays; how long was it warm?"
+  },
+  "sees-danger-everywhere": {
+   "looks": "throws out rice that was cooled in time",
+   "suggests": "may fear all leftover rice",
+   "next": "ask: how soon was it in the cold, and since when?"
+  },
+  "trusts-the-refrigerator": {
+   "looks": "thinks the cold keeps rice for any time",
+   "suggests": "may think that cold kills germs",
+   "next": "say: cold only slows them; count the days"
+  },
+  "counts-days-only": {
+   "looks": "overlooks the first hours",
+   "suggests": "may think the refrigerator makes up for them",
+   "next": "begin with the moment the heat went off"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-went-wrong",
+   "can": "fault",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fault",
+    "groups": {
+     "m": "too much water",
+     "l": "too little water",
+     "s": "lid, heat or rest"
+    },
+    "items": [
+     {
+      "t": "White rice, 1 cup with 3 cups of water: a sticky heap.",
+      "g": "m",
+      "e": {
+       "l": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "Quinoa, cooked and rested; a puddle still stands in the pot.",
+      "g": "m",
+      "e": {
+       "l": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "The packet says 1 1/2 cups of water. The cook read 2 1/2.",
+      "g": "m",
+      "e": {
+       "l": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "The rice was soaked for an hour, then got the full amount of water: too soft.",
+      "g": "m",
+      "e": {
+       "l": "turns-the-ratio",
+       "s": "misses-the-steam"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Grains burst open, the pot is a porridge; the packet’s time was kept.",
+      "g": "m",
+      "e": {
+       "l": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "Couscous, 1 cup with 4 cups of water: a soup.",
+      "g": "m",
+      "e": {
+       "l": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "The cook measured the rice in a small cup and the water in a big one. The rice is mush.",
+      "g": "m",
+      "e": {
+       "l": "turns-the-ratio",
+       "s": "misses-the-steam"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Leftover vegetables with much juice went into the measured water: wet rice.",
+      "g": "m",
+      "e": {
+       "l": "turns-the-ratio",
+       "s": "misses-the-steam"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "After the rest you tip the pot, and water runs to one side.",
+      "g": "m",
+      "e": {
+       "l": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "The cook doubled the water but not the rice.",
+      "g": "m",
+      "e": {
+       "l": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "White rice was cooked by the recipe for brown rice, with 2 1/2 cups of water.",
+      "g": "m",
+      "e": {
+       "l": "turns-the-ratio",
+       "s": "misses-the-steam"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Brown rice, 1 cup with 1 1/2 cups of water: dry pot, hard grains.",
+      "g": "l",
+      "e": {
+       "m": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "The cook doubled the rice but not the water: a hard core.",
+      "g": "l",
+      "e": {
+       "m": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "The pot is dry, the bottom smells toasted, and the grains crunch; the lid never moved.",
+      "g": "l",
+      "e": {
+       "m": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "The packet says 2 cups. The cook filled the cup only halfway, twice.",
+      "g": "l",
+      "e": {
+       "m": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "Quinoa, 1 cup with 3/4 cup of water: it cracks between the teeth.",
+      "g": "l",
+      "e": {
+       "m": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "Brown rice was cooked with the amount for white rice, only longer: hard.",
+      "g": "l",
+      "e": {
+       "m": "turns-the-ratio",
+       "s": "misses-the-steam"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A cup of dried vegetables went in with the rice, and no more water: hard rice.",
+      "g": "l",
+      "e": {
+       "m": "turns-the-ratio",
+       "s": "misses-the-steam"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "One cup of bulgur took up all the water in five minutes and is still gritty.",
+      "g": "l",
+      "e": {
+       "m": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "Rice for eight, water for four.",
+      "g": "l",
+      "e": {
+       "m": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "The cook poured off water before it boiled, because it looked like a lot; hard grains.",
+      "g": "l",
+      "e": {
+       "m": "turns-the-ratio",
+       "s": "misses-the-steam"
+      }
+     },
+     {
+      "t": "Barley, 1 cup with 1 cup of water: tough, and the pot is dry.",
+      "g": "l",
+      "e": {
+       "m": "turns-the-ratio",
+       "s": "misses-the-steam"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The lid was lifted six times to look; the top layer is hard.",
+      "g": "s",
+      "e": {
+       "m": "blames-the-water",
+       "l": "blames-the-water"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The heat stayed on high under the lid: burnt below, hard on top.",
+      "g": "s",
+      "e": {
+       "m": "blames-the-water",
+       "l": "blames-the-water"
+      }
+     },
+     {
+      "t": "Right water, right time, stirred at once: the top is a bit wet, the bottom sticky.",
+      "g": "s",
+      "e": {
+       "m": "blames-the-water",
+       "l": "blames-the-water"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The pot has no lid; the kitchen is full of steam, and the rice is hard.",
+      "g": "s",
+      "e": {
+       "m": "blames-the-water",
+       "l": "blames-the-water"
+      }
+     },
+     {
+      "t": "Somebody turned the burner off after five minutes and on again after ten.",
+      "g": "s",
+      "e": {
+       "m": "blames-the-water",
+       "l": "blames-the-water"
+      }
+     },
+     {
+      "t": "The lid is too small and sits crooked; the packet’s water did not reach.",
+      "g": "s",
+      "e": {
+       "m": "blames-the-water",
+       "l": "blames-the-water"
+      }
+     },
+     {
+      "t": "Water measured, lid on, but the pot never came to a boil before it was turned low: pale, half raw grains.",
+      "g": "s",
+      "e": {
+       "m": "blames-the-water",
+       "l": "blames-the-water"
+      }
+     },
+     {
+      "t": "Stirred every two minutes: a creamy paste, though the water was right.",
+      "g": "s",
+      "e": {
+       "m": "blames-the-water",
+       "l": "blames-the-water"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The rice was served the second the timer rang: wet on top, dry below.",
+      "g": "s",
+      "e": {
+       "m": "blames-the-water",
+       "l": "blames-the-water"
+      }
+     },
+     {
+      "t": "A flame that licks up the sides of a small pot: the edge is brown, the middle hard.",
+      "g": "s",
+      "e": {
+       "m": "blames-the-water",
+       "l": "blames-the-water"
+      }
+     },
+     {
+      "t": "The cook followed the packet to the drop, then left the lid beside the pot.",
+      "g": "s",
+      "e": {
+       "m": "blames-the-water",
+       "l": "blames-the-water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-this-rice",
+   "can": "after",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "after",
+    "groups": {
+     "e": "it can be eaten",
+     "w": "out: it was warm too long",
+     "d": "out: it was kept too many days"
+    },
+    "items": [
+     {
+      "t": "Off the heat at 6:00, in a flat box in the cold at 6:40, lunch the next day.",
+      "g": "e",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Spread on a tray, cold after 30 minutes, in the refrigerator, fried the next noon.",
+      "g": "e",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Frozen flat within the hour, heated two weeks later until it steams.",
+      "g": "e",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Rice salad, cooled at once, kept on ice, eaten the same evening.",
+      "g": "e",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Kept hot in the rice cooker at 150°F, dinner an hour later.",
+      "g": "e",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Two portions packed at the table, cold within 45 minutes, warmed through at noon the next day.",
+      "g": "e",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Rice pudding, chilled right after cooking, eaten the next morning.",
+      "g": "e",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Sushi made with fresh rice and cucumber, eaten 40 minutes later.",
+      "g": "e",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Fresh from the pot, still steaming.",
+      "g": "e",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Cooked for a soup at 5:00, served in the soup at 5:30.",
+      "g": "e",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Takeout rice, brought home hot, eaten at once.",
+      "g": "e",
+      "e": {
+       "w": "sees-danger-everywhere",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "On the stove overnight, lid on, heat off.",
+      "g": "w",
+      "e": {
+       "e": "heats-it-again",
+       "d": "counts-days-only"
+      }
+     },
+     {
+      "t": "Six hours in the pot, then fried hard with egg.",
+      "g": "w",
+      "e": {
+       "e": "heats-it-again",
+       "d": "counts-days-only"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Out from lunch to supper, then into the refrigerator.",
+      "g": "w",
+      "e": {
+       "e": "heats-it-again",
+       "d": "counts-days-only"
+      }
+     },
+     {
+      "t": "Three hours on the buffet, just lukewarm.",
+      "g": "w",
+      "e": {
+       "e": "heats-it-again",
+       "d": "counts-days-only"
+      }
+     },
+     {
+      "t": "Rice in a lunch bag from 7:30 to 12:30, no ice, no thermos.",
+      "g": "w",
+      "e": {
+       "e": "heats-it-again",
+       "d": "counts-days-only"
+      }
+     },
+     {
+      "t": "Left in a hot car at 100°F for an hour and a half.",
+      "g": "w",
+      "e": {
+       "e": "heats-it-again",
+       "d": "counts-days-only"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A big pot, put aside to cool at noon, boxed at five.",
+      "g": "w",
+      "e": {
+       "e": "heats-it-again",
+       "d": "counts-days-only"
+      }
+     },
+     {
+      "t": "Rice balls packed in the morning, eaten after the game at four, never cold.",
+      "g": "w",
+      "e": {
+       "e": "heats-it-again",
+       "d": "counts-days-only"
+      }
+     },
+     {
+      "t": "The rice cooker was unplugged at eight in the evening; now it is breakfast.",
+      "g": "w",
+      "e": {
+       "e": "heats-it-again",
+       "d": "counts-days-only"
+      }
+     },
+     {
+      "t": "It smells fresh, it looks white; it stood out all day.",
+      "g": "w",
+      "e": {
+       "e": "heats-it-again",
+       "d": "counts-days-only"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Forgotten on the counter for five hours, then rinsed under cold water.",
+      "g": "w",
+      "e": {
+       "e": "heats-it-again",
+       "d": "counts-days-only"
+      }
+     },
+     {
+      "t": "Cold within the hour, found again after eight days.",
+      "g": "d",
+      "e": {
+       "e": "trusts-the-refrigerator",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "A box with a label: cooked March 2. Today is March 12.",
+      "g": "d",
+      "e": {
+       "e": "trusts-the-refrigerator",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Chilled fast, warmed up on the sixth day.",
+      "g": "d",
+      "e": {
+       "e": "trusts-the-refrigerator",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "From last week’s dinner, always at 38°F.",
+      "g": "d",
+      "e": {
+       "e": "trusts-the-refrigerator",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Two weeks in the refrigerator, tightly closed.",
+      "g": "d",
+      "e": {
+       "e": "trusts-the-refrigerator",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Thawed in the refrigerator last Sunday; today is Saturday.",
+      "g": "d",
+      "e": {
+       "e": "trusts-the-refrigerator",
+       "w": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Cooled in 20 minutes, kept for a whole vacation week.",
+      "g": "d",
+      "e": {
+       "e": "trusts-the-refrigerator",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Rice salad with a date: ten days ago.",
+      "g": "d",
+      "e": {
+       "e": "trusts-the-refrigerator",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Nobody knows when it was cooked, only that it was before last weekend; today is Friday.",
+      "g": "d",
+      "e": {
+       "e": "trusts-the-refrigerator",
+       "w": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Cooked on the 1st, chilled at once, planned for the 9th.",
+      "g": "d",
+      "e": {
+       "e": "trusts-the-refrigerator",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "In the cold since the start of the month; now the month ends.",
+      "g": "d",
+      "e": {
+       "e": "trusts-the-refrigerator",
+       "w": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-packet",
+   "can": "scale",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pack": "white rice: 1 cup of rice, 1 1/2 cups of water, 18 minutes, serves 3",
+      "for": "6 people",
+      "key": "2 cups of rice, 3 cups of water; the time stays about the same"
+     },
+     {
+      "pack": "brown rice: 1 cup of rice, 2 1/4 cups of water, 45 minutes, serves 3",
+      "for": "9 people",
+      "key": "3 cups of rice, 6 3/4 cups of water; about the same time, a bigger pot"
+     },
+     {
+      "pack": "quinoa: 1 cup of quinoa, 2 cups of water, 15 minutes, serves 4",
+      "for": "2 people",
+      "key": "1/2 cup of quinoa, 1 cup of water; about the same time"
+     },
+     {
+      "pack": "couscous: 1 cup of couscous, 1 1/4 cups of boiling water, 5 minutes off the heat, serves 4",
+      "for": "8 people",
+      "key": "2 cups of couscous, 2 1/2 cups of water; 5 minutes"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the packet says: {pack} | you plan for {for}",
+   "ask": "how much grain, how much water? | does the time grow too? why, or why not? | then plan the end: when is the leftover rice or grain in the cold? | compare: {key}",
+   "watch": [
+    {
+     "see": "If grain and water grew by the same factor",
+     "means": "The ratio stayed as it was.",
+     "next": "Check: water divided by grain is the same number as before."
+    },
+    {
+     "see": "If you also doubled the time",
+     "means": "Each grain is as thick as before, so it needs the same time.",
+     "next": "A big pot only takes longer to come to a boil."
+    },
+    {
+     "see": "If you added the same amount to both",
+     "means": "Then the ratio changed.",
+     "next": "Multiply both."
+    },
+    {
+     "see": "If your plan ends at the table",
+     "means": "The last step is the box in the refrigerator.",
+     "next": "Write the clock time beside it."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "the-fried-rice-question",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "say": "“The pan is over 300°F. Nothing survives that.”",
+      "key": "the germs do not survive, the poison they made does"
+     },
+     {
+      "say": "“Rice is dry, nothing can grow in it.”",
+      "key": "dry rice in the bag, yes; cooked rice is full of water"
+     },
+     {
+      "say": "“I put it into the refrigerator before bed.”",
+      "key": "dinner was at six, bed at ten: four hours in the warm"
+     },
+     {
+      "say": "“Restaurants use day-old rice.”",
+      "key": "day-old, yes, but chilled fast and kept cold; the age is not the problem, the warm hours are"
+     }
+    ]
+   },
+   "materials": "paper; a partner if you like",
+   "setup": "the rice stood on the stove all evening; somebody wants to fry it and says: {say}",
+   "ask": "what is true in it? | what does it leave out? | draw the rice’s evening as a line with clock times | write what you would say, in three sentences | compare: {key}",
+   "watch": [
+    {
+     "see": "If you separated germs from their poison",
+     "means": "That is the point on which it turns.",
+     "next": "Use the same thought for soup or stew."
+    },
+    {
+     "see": "If you said that rice is dangerous",
+     "means": "Fresh or quickly cooled rice is a daily food for half the world.",
+     "next": "Say what makes it risky: hours in the warm."
+    },
+    {
+     "see": "If you only said “throw it out”",
+     "means": "It is right, but nobody will know why.",
+     "next": "Add one sentence with because."
+    },
+    {
+     "see": "If you suggested a plan for next time",
+     "means": "That helps more than blame.",
+     "next": "Flat box, within the hour."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "cooking rice": "boiling water and steam: a grown-up cooks",
+  "arsenic in detail": "one line on the page; amounts and limits are not for this age"
+ },
+ "lines": {
+  "fault": "lid method: grain and water are measured, boiled, covered and turned low. what went wrong?",
+  "fault.m": "the grain had taken up all it could, and the rest made it wet and sticky",
+  "fault.l": "the water was gone before the middle of the grain was soft",
+  "fault.s": "the amount of water was right, but the steam got out, the heat was wrong, or the rest was missing",
+  "fault.w1": "soaked rice has already taken up part of its water",
+  "fault.w2": "the cup must be the same for both",
+  "fault.w3": "juice counts as water",
+  "fault.w4": "white rice has no bran and takes up less",
+  "fault.w5": "more time does not help when the water is gone",
+  "fault.w6": "dry vegetables drink water too",
+  "fault.w7": "barley needs 2 to 3 cups of water",
+  "fault.w8": "each look lets steam out, and the steam cooks the top",
+  "fault.w9": "ten minutes of rest let the moisture spread",
+  "fault.w10": "stirring rubs starch off the grains; for creamy rice dishes cooks want just that",
+  "after": "cooked rice: what happens to it?",
+  "after.e": "it was in the cold within the limit, and it is not old; heated once, until it steams all through",
+  "after.w": "germs can leave a poison in warm rice, and no heat takes it away",
+  "after.d": "the US limit is 3 to 4 days in the cold; UK advice is one day",
+  "after.w1": "freezing stops the germs, and it was cold in time",
+  "after.w2": "above 140°F (60°C) germs hardly grow",
+  "after.w3": "the pan kills germs, but not the poison they left",
+  "after.w4": "above 90°F (32°C) the limit is one hour",
+  "after.w5": "this poison has no smell and no color",
+  "after.w6": "once thawed, the days count again",
+  "after.w7": "nobody has a date, and it is at least a week old: it goes out"
+ },
+ "sources": [
+  "practice/SAFETY-FACTS.md (rice)",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.fda.gov/food/metals-and-your-food/what-you-can-do-limit-exposure-arsenic",
+  "water ratios: packets differ, from memory",
+  "https://www.usarice.com/thinkrice/how-to/how-to-cook-rice (opened)"
+ ]
+}

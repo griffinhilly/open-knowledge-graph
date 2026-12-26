@@ -18,61 +18,83 @@ status: validated
 # Hyphenation in Compound Words and Numbers
 
 ## Core Idea
-Hyphens are used in compound adjectives before nouns (a well-known author, a thirty-year-old person) and compound numbers from twenty-one to ninety-nine (forty-five, ninety-nine). Some compound nouns are hyphenated (mother-in-law, merry-go-round), while others have become single words (baseball, textbook) or two words (ice cream). Different style guides have slightly different rules, but the goal is always to clarify meaning and improve readability.
+A hyphen ties words into one: “a man-eating shark” is not “a man eating shark.” A compound adjective is a pair of words that describe a noun together. Right before the noun it mostly gets a hyphen, as in “a five-dollar ticket.” After the noun such words mostly stand open: “the ticket costs five dollars.” Numbers in words get one from “twenty-one” to “ninety-nine.” For compound nouns, such as “ice cream” or “toothbrush,” look in a dictionary.
 
 ## How It's Best Learned
-Start with pairs where the hyphen changes the meaning: "a man-eating shark" versus "a man eating shark," and "twenty-odd students" versus "twenty odd students." Then move each compound modifier after a linking verb ("a well-known author," "the author is well known") and compare. For numbers, write 21, 45, 100 and 125 in words and mark which parts take a hyphen.
+1. Look at the words before a noun and try each one alone with it. “A five ticket”? “A dollar ticket”? If they work only together, tie them.
+2. If one of them is an adverb with “-ly,” set no hyphen: “a badly painted fence.”
+3. Move the words behind the noun: “the singer is well known.” They mostly stay open there.
+4. Write 21, 45, 100 and 125 in words. Tie only the tens and ones.
+5. Write an age in both ways: “a six-year-old girl” and “the girl is six years old.”
+6. For the name of a thing, ask a dictionary: “ice cream,” “toothbrush,” “mother-in-law.”
+
+If you are stuck, draw what the words say with the tie and without it.
 
 ## Common Misconceptions
-- Every two-word modifier before a noun needs a hyphen, as in "a highly-skilled worker." (Adverbs ending in -ly are not hyphenated to the word they modify, because the -ly already shows how the words group: "a highly skilled worker.")
-- Every number written in words takes a hyphen, as in "one-hundred." (The hyphen joins tens and units from twenty-one to ninety-nine. "One hundred" is open, and "one hundred twenty-five" hyphenates only "twenty-five.")
-- A hyphen and a dash are the same mark. (A hyphen joins words or parts of words. The en dash and em dash are longer marks, used for ranges and for breaks in a sentence.)
+- “A highly-skilled worker” may look tidy, but the hyphen goes. The “-ly” already shows which words belong together.
+- You write “one-hundred.” Only tens and ones are tied, so “one hundred twenty-five” has one hyphen.
+- A hyphen and a dash can look alike. A hyphen joins words or parts of words. A dash is longer and marks a range or a break.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following sentences is correctly hyphenated?"
+- question: "Which one says that each jug holds ten gallons?"
   type: multiple-choice
   options:
-    - "She wrote a well written essay on the subject."
-    - "The essay was well-written and carefully argued."
-    - "She wrote a well-written essay on the subject."
-    - "The well written essay earned the highest mark."
-  answer: 2
-  explanation: "The compound modifier rule is position-dependent: when two or more words function as a joint adjective *before* the noun they modify, hyphenate them. In option C, 'well-written' comes before 'essay' — correct. Option A is wrong because 'well written' precedes 'essay' without a hyphen. Option B is wrong because when the modifier follows a linking verb (predicate position — 'the essay *was* well-written'), the hyphen is dropped since there's no ambiguity about what modifies what. Option D has the same error as option A."
+    - "ten two-gallon jugs"
+    - "ten two gallon-jugs"
+    - "two-ten gallon jugs"
+    - "two ten-gallon jugs"
+  answer: 3
+  explanation: "The hyphen ties “ten” to “gallon,” so it tells how big each jug is, and “two” counts the jugs. “Ten two-gallon jugs” are ten smaller ones."
 
-- question: "According to standard usage, which of the following correctly applies the rule for compound numbers written out in words?"
+- question: "Which number is written with the right hyphens?"
   type: multiple-choice
   options:
-    - "The room held twenty five people and forty-two chairs."
-    - "The room held twenty-five people and forty-two chairs."
-    - "The room held twenty-five people and fortytwo chairs."
-    - "Spelled-out numbers never require hyphens; use '25 people and 42 chairs' instead."
+    - "one-hundred twenty-five"
+    - "one hundred twenty-five"
+    - "one-hundred-twenty-five"
+    - "one hundred twenty five"
   answer: 1
-  explanation: "Compound numbers from twenty-one to ninety-nine always take hyphens when written out, regardless of their grammatical role. 'Twenty-five' and 'forty-two' are both correct in option B. Option A omits the hyphen in 'twenty five' (wrong). Option C omits it in 'fortytwo' (also wrong). Option D raises a separate question about when to use numerals versus words, but when numbers in this range are spelled out, the hyphen is required."
+  explanation: "Only the tens and ones are tied, from “twenty-one” to “ninety-nine,” and “one hundred” stays open. British writers say “one hundred and twenty-five,” with the same hyphen."
 
-- question: "The phrase 'a well-known fact' requires a hyphen, but 'the fact is well known' does not, because in the second example the modifier follows a linking verb and the meaning is unambiguous."
+- question: "“A well-known fact” has a hyphen, but “the fact is well known” needs none."
   type: true-false
   answer: true
-  explanation: "This is the core position-dependency rule for compound modifiers. Before the noun, 'well-known' functions as a single compound adjective and needs a hyphen to signal that the words form a unit modifying 'fact.' After a linking verb like 'is' (predicate position), 'well known' modifies the subject from a distance, and there is no risk that 'well' will be read as modifying something else — so the hyphen is unnecessary. This applies broadly: 'a high-quality product' but 'the product is high quality.'"
+  explanation: "Before the noun, the two words describe it as one, so a hyphen ties them. After “is” they mostly stand open. Some guides differ here."
 
-- question: "Whether a compound noun is written as two separate words, with a hyphen, or as a single solid word is entirely arbitrary and depends only on tradition, not on any underlying principle."
+- question: "A rule always tells you if a compound noun is open, closed or has a hyphen."
   type: true-false
   answer: false
-  explanation: "Compound noun spelling follows a general pattern of consolidation over time: new compounds start as two words (web site), gain a hyphen as they become established (web-site), and often merge into a single word as the compound becomes widely used (website). This reflects the underlying principle that spelling tracks conceptual fusion — the more fully two words have merged into a single concept, the more their spelling reflects that merger. The current stage for any specific word should still be verified in a current dictionary."
+  explanation: "“Toothbrush,” “ice cream” and “mother-in-law” follow no single rule. Writers look in a dictionary, and dictionaries sometimes differ or change."
 
-- question: "Explain why 'a small business owner' could be ambiguous and how a hyphen resolves the ambiguity. What general principle does this illustrate about when to hyphenate compound modifiers?"
+- question: "A headline says: “Small business owner wins prize.” How can it be read, and what does a hyphen do?"
   type: short-answer
-  answer: "Without a hyphen, 'a small business owner' can be parsed two ways: a small person who owns a business (where 'small' modifies 'owner'), or the owner of a small business (where 'small business' is a compound modifier). Adding a hyphen — 'a small-business owner' — signals that 'small' and 'business' form a unit modifying 'owner,' eliminating the ambiguity. The general principle is that hyphens prevent misreading: when two or more words work together as a single modifier before a noun, the hyphen signals they form a team."
-  explanation: "This clarity-through-hyphenation principle is the reason the compound modifier rule exists. It is not a bureaucratic formality; it solves a real ambiguity problem created by English's flexibility in using nouns and adjectives interchangeably as modifiers. When a reader might parse the words differently depending on whether they read them as a compound or as separate modifiers, a hyphen clarifies the intended reading instantly."
+  answer: "It can mean a small person who owns a business, or somebody who owns a small business. “Small-business owner” ties “small” to “business,” so only the second reading is left."
+  explanation: "Without a hyphen the reader has to guess. Another good repair is “Owner of small business wins prize.”"
 ```
 
 ## Explainer
 
-The hyphen's core job is to prevent misreading. When two or more words work together as a single modifier before a noun, a hyphen signals that they form a unit. Consider "a small business owner" versus "a small-business owner." Without the hyphen, a reader might parse "small" as modifying "owner" (a petite person who owns a business). With the hyphen, "small-business" clearly forms a single compound adjective modifying "owner." This **compound modifier** (also called a **compound adjective**) rule is the most consistently applied hyphen rule in modern writing: if two or more words function as a joint adjective *before* the noun they modify, hyphenate them.
+A sign in a harbor says: “Man eating shark.” Do you leave the water, or do you wish the man a good meal?
 
-The position of the compound matters. When the same modifier comes *after* the noun, the hyphen is usually dropped: "the owner is well known" (no hyphen) but "a well-known owner" (hyphen). After a linking verb, the modifier is in **predicate position** and the hyphen becomes unnecessary because there's no ambiguity about what modifies what. This is why "a well-written essay" takes a hyphen but "the essay was well written" does not.
+With a **hyphen** it is clear: “man-eating shark.” The little mark ties two words into one. That is its whole job: it shows which words belong together.
 
-**Compound numbers** from twenty-one to ninety-nine always take hyphens when written out, regardless of their grammatical role. This is one of the few mechanical hyphen rules without exceptions: forty-five, sixty-three, ninety-nine. Fractions used as adjectives are also hyphenated (a two-thirds majority), though this varies by style guide. **Compound nouns** are trickier because they exist along a spectrum of consolidation: new compounds start as two separate words (web site), gain a hyphen as they become established (web-site), and often merge into a single word over time (website). Whether a compound noun is hyphenated, solid, or open today depends on usage frequency and your style guide — when in doubt, check a current dictionary.
+An **adjective** describes a noun. A **compound adjective** is two words that describe the noun only as a pair. Before the noun, such a pair is tied: “a five-dollar ticket.” “A five ticket” makes no sense, and “a dollar ticket” costs less.
 
-The underlying principle in all these cases is the same you learned with compound nouns: when words fuse into a single concept, spelling reflects that fusion. Hyphens are the intermediate stage — the orthographic signal that these words are working as a team but haven't yet merged completely. A reader who sees a hyphen should think: these pieces belong together.
+Work through this example: “a new five dollar ticket for a highly skilled cook.”
+
+1. “New ticket” works alone, so “new” stays free.
+2. “Five ticket” does not work. “Five” and “dollar” belong together: “five-dollar.”
+3. In “highly skilled,” the ending “-ly” shows already what belongs together. So there is no hyphen.
+4. The result: “a new five-dollar ticket for a highly skilled cook.”
+
+After the noun, most pairs stand open: “The ticket costs five dollars.” “The girl is six years old.” Before the noun it is “a six-year-old girl,” tied twice.
+
+In numbers written as words, tie the tens and the ones: “twenty-one,” “ninety-nine,” “one hundred twenty-five.” Nothing else in the number is tied.
+
+**Compound nouns**, names of things made of two or more words, are another matter: “toothbrush,” “ice cream,” “mother-in-law.” No rule tells you, so look them up.
+
+Guides differ in many small cases, such as “well written” after a verb. Choose one guide and stay with it.
+
+If in doubt, ask: could a reader tie the wrong words together? Then help your reader.

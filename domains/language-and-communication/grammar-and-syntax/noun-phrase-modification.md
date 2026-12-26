@@ -26,60 +26,86 @@ status: validated
 # Noun Phrase Modification and Expansion
 
 ## Core Idea
-A noun phrase can grow far beyond a single noun by stacking modifiers before and after the head noun. Pre-modifiers include determiners, adjectives, and other nouns used as modifiers (the old brick house), while post-modifiers include prepositional phrases (the house on the hill) and relative clauses. Understanding the order and layering of these modifiers is essential for building precise, information-rich sentences without sacrificing clarity.
+You can hang words on a noun, before it and behind it: “the old brick house on the hill.” The head of a noun phrase is the noun that names the thing. When nouns stand in a row, the last one is the head, so “a cake recipe book” is a book. The modifiers behind it, the parts that tell more, can hang on the nearest noun or on one further back. If your reader could choose the wrong one, change the sentence.
 
 ## How It's Best Learned
-Start with a bare noun and progressively add modifiers — first a determiner, then an adjective, then a prepositional phrase — observing how each layer narrows or enriches meaning. Diagram or color-code the layers in published sentences to see how professional writers pack information into noun phrases.
+1. Find the head, the thing itself. It is the last noun of a row, or the noun before “of,” “with,” “on,” “that” or “who.”
+2. Say the phrase with this noun only: “a book.”
+3. Add the other words one at a time: “a recipe book,” “a cake recipe book.”
+4. Take each part at the back and ask which noun it tells about. Try both.
+5. If both can be meant, turn it round or cut it in two: “the singer’s brother, who lives next door.”
+6. Open long rows with “of,” “for” or “that.”
+
+If you are stuck, ask what you could point at.
 
 ## Common Misconceptions
-- Stacking too many pre-modifiers without punctuation or logical ordering, creating noun pileups that readers cannot parse (the large old red Italian leather racing car seat).
-- Treating noun-noun compounds (chicken soup, bus stop) as adjective + noun pairs, when the first noun actually classifies the type rather than describing a quality.
+- You take the first noun of a row for the head. “A car race” is a race, and “a race car” is a car.
+- You think that “chicken” in “chicken soup” tells what the soup is like. It tells what kind it is.
+- You always tie the last part to the nearest noun. In “the letter to my aunt written in ink,” the ink belongs to the letter.
+- You pack all you know before the noun. Open the string: “a plan for the repair of the roof.”
+- You think that long means exact. One good word behind the noun can do more than five before it.
 
 ## Questions
 
 ```yaml
-- question: "A student writes: 'the Italian old lovely small clock.' Why does this sound awkward to native English speakers?"
+- question: "What is “a garden shed door key”?"
   type: multiple-choice
   options:
-    - "Too many adjectives have been used — English allows at most two pre-modifiers before a noun"
-    - "The adjectives violate the natural order English speakers follow: opinion before size before age before origin — it should be 'the lovely small old Italian clock'"
-    - "Italian adjectives must always follow the noun in English, not precede it"
-    - "Adjectival modifiers must be converted to prepositional phrases when more than two are used"
-  answer: 1
-  explanation: "English pre-modifiers follow a fixed natural hierarchy: opinion/evaluation first, then size, then age, then shape, then color, then origin, then material, then purpose. 'Lovely' (opinion) must come before 'small' (size), which must come before 'old' (age), which must come before 'Italian' (origin). The correct order is 'the lovely small old Italian clock.' The awkwardness is not about quantity but about violating the deeply embedded ordering rules English speakers follow intuitively."
+    - "a door"
+    - "a shed"
+    - "a garden"
+    - "a key"
+  answer: 3
+  explanation: "In a row of nouns the last one is the head. The others tell which key: the one for the door of the shed in the garden."
 
-- question: "What is the key semantic difference between pre-modifiers (adjectives before the noun) and post-modifiers (prepositional phrases after the noun)?"
+- question: "“The letter to my aunt written in green ink was lost.” What was written in green ink?"
   type: multiple-choice
   options:
-    - "Pre-modifiers express permanent properties; post-modifiers express temporary or situational ones"
-    - "Pre-modifiers describe inherent qualities in a fixed hierarchical order; post-modifiers express relational information connecting the noun to other things"
-    - "Pre-modifiers are always single-word adjectives; post-modifiers are always multi-word clauses"
-    - "Pre-modifiers narrow the reference of the noun; post-modifiers broaden it beyond the sentence"
+    - "my aunt"
+    - "the letter"
+    - "both"
+    - "nobody can tell"
   answer: 1
-  explanation: "Pre-modifiers — adjectives, nouns used as classifiers — describe qualities ordered by how inherent they are to the noun's nature. Post-modifiers like prepositional phrases ('the house on the hill,' 'a girl with red hair') identify the noun through its relationships to other things. This relational function is why post-modifiers tend to carry more contextual, referential information rather than describing intrinsic qualities."
+  explanation: "An aunt is not written, so the sense ties the last part to the noun further back. In “the brother of the singer who lives next door,” nobody can tell."
 
-- question: "In English, the adjective that describes material (e.g., 'leather') should come closer to the head noun than the adjective that describes color (e.g., 'red'), making 'red leather jacket' more natural than 'leather red jacket.'"
-  type: true-false
-  answer: true
-  explanation: "Material modifiers sit closer to the noun because they classify what kind of thing it fundamentally is — a leather jacket is a type of jacket defined by its material. Color is a more incidental quality and therefore sits further from the noun in the pre-modifier sequence. The rule is: more classifying (inherent to the noun's essence) → closer to the noun; more evaluative (an added quality) → further from the noun."
-
-- question: "In a noun-noun compound like 'chicken soup' or 'bus stop,' the first noun functions as an adjective describing a quality of the second noun."
+- question: "In “the brother of the singer who lives next door,” it is clear that the singer lives next door."
   type: true-false
   answer: false
-  explanation: "Noun-noun compounds work differently from adjective + noun constructions. The first noun classifies the type of the second noun — it doesn't describe a quality. 'Chicken soup' is soup of the chicken variety, not soup that possesses some quality of being chicken-like. Unlike 'red soup' (which is paraphraseable as 'soup that is red'), 'chicken soup' is not paraphraseable as 'soup that is chicken.' This classifying function is distinct from adjectival modification."
+  explanation: "It may be the brother or the singer. To mend it, write “the singer’s brother, who lives next door” or “the brother of my neighbor, the singer.”"
 
-- question: "Why does English have a fixed natural order for pre-modifiers, and what principle determines which modifiers appear closest to the head noun?"
+- question: "In “chicken soup,” the first noun tells what kind of soup it is."
+  type: true-false
+  answer: true
+  explanation: "It does not describe the soup as cold or salty. It names the kind, as in “bus stop” and “garden gate.”"
+
+- question: "Open this string of nouns for a reader: “the village library roof repair fund.” Start with the thing itself."
   type: short-answer
-  answer: "The fixed order reflects how closely each modifier type relates to the noun's essential nature. Modifiers that classify what kind of thing the noun is — material (leather), purpose (racing), origin (French) — sit closest to the noun because they are most definitional. Modifiers that add incidental qualities — opinion (lovely), size (big), age (old) — sit further away because they say something about the noun without defining its type. Determiners come first to establish reference before qualities are added."
-  explanation: "The order is not arbitrary — it mirrors a semantic hierarchy from most-evaluative to most-classifying. This is why 'the lovely old Italian leather racing jacket' sounds natural while scrambling those modifiers sounds wrong, even though the same words appear. Recognizing this hierarchy helps writers place modifiers correctly and helps readers parse dense noun phrases."
+  answer: "“The fund for repairing the roof of the village library.” The thing itself is the last noun, “fund,” money put aside."
+  explanation: "Other openings are fine, for example “the money for the repair of the roof.” The test is that the reader meets the thing first."
 ```
 
 ## Explainer
 
-From your study of noun phrases, you know that a noun phrase is built around a head noun with optional components. The interesting question is how many layers of information those optional components can carry, and in what order. A fully expanded noun phrase can pack a remarkable amount of information into a tightly structured unit — and understanding this structure is what separates writers who construct precise noun phrases from those who resort to awkward verb-heavy constructions.
+A note on a door says: “Village library roof repair fund meeting.” What is it? Not a village and not a roof. It is a meeting.
 
-**Pre-modifiers** come before the head noun in a fixed natural order. English speakers follow this order intuitively: determiner first (the, a, those), then opinion/evaluation (lovely, awful), then size (big, tiny), then age (old, new), then shape (round, square), then color (red, blue), then origin (French, Italian), then material (wooden, leather), then purpose (racing, cooking), and finally the head noun. "The lovely old rectangular green French leather whittling knife" sounds strange only because real noun phrases rarely stack more than three or four pre-modifiers. This hierarchy is not arbitrary — it reflects how closely each modifier type relates to the noun's essential nature, with more classifying modifiers positioned closest to the noun.
+A **noun** names a person or a thing. A noun can carry a great deal, before it and behind it. The noun with all that hangs on it is a **noun phrase**.
 
-**Post-modifiers** follow the head noun and expand the noun phrase in a different direction — they tend to express relational information rather than inherent qualities. You already know prepositional phrases from your prerequisites: "the house on the hill," "a girl with red hair." These identify the noun through its relationships to other things. Participial phrases and relative clauses add further layers: "the letter written last Tuesday," "the candidate who won the primary." Post-modifiers can nest — "the letter written by the professor who taught the seminar" — which is why complex noun phrases require care to keep the head noun clearly connected to its intended modifiers.
+Before the noun can stand “the,” “two” or “old.” Other nouns can stand there and tell the kind: “cake recipe,” “bus stop.”
 
-The practical skill is recognizing when a noun phrase is carrying the right amount of weight versus too much. A noun phrase like "the sudden announcement of the merger late last Tuesday" compresses relational information efficiently. But "the large old red brick corner building renovation project" piles up pre-modifiers until the head noun ("project") feels disconnected from the rest. When noun phrases become opaque, restructure: move some modifiers into a relative clause, or break the thought into two sentences. The noun phrase is a tool for compression — use it when compression serves clarity, not as a default.
+Here is the rule for reading a row of nouns. The last one is the **head**, the thing itself. “A race car” is a car, and “a car race” is a race.
+
+Behind the noun stand phrases with “on,” “of” or “with”: “the house on the hill.” Clauses with “that” or “who” stand there too: “the girl who sings.” There the head comes first. Your reader has to see what each **modifier**, each part that tells more, hangs on.
+
+Work through this example: “the keys to the shed that are in my hand.”
+
+1. Find the head: “keys.”
+2. Find the modifiers behind it: “to the shed” and “that are in my hand.”
+3. What is in my hand? Try the shed: no. Try the keys: yes.
+4. The verb helps too. “Are” goes with “keys,” not with “shed.”
+5. So the phrase is clear enough.
+
+Now try “the brother of the singer who lives next door.” Both readings fit, and there is no clue. It is **ambiguous**, open to two readings. A careful writer mends it: “the singer’s brother, who lives next door.”
+
+Long rows save space on labels and in headlines. In a text they cost your reader time. Open them: “the plan for the repair of the roof.”
+
+How much is too much? Read it aloud once. If a listener cannot name the thing, move one part into its own sentence.

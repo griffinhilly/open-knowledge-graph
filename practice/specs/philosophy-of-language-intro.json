@@ -1,0 +1,718 @@
+{
+ "topic": "philosophy-of-language-intro",
+ "learner": "self",
+ "understand": {
+  "question": "the big question: how do sounds and marks come to be about something?",
+  "label": "the simplest answer: words are labels, and the meaning is the thing they stand for, the reference; it works well for names",
+  "trouble1": "trouble 1: two labels, one thing: “Everest is Everest” says nothing new, “Everest is Chomolungma” can teach you something",
+  "trouble2": "trouble 2: a label without a thing: you understand a sentence about Sherlock Holmes",
+  "trouble3": "trouble 3: words for many things, such as “tiger”; and words that move, such as “I” and “here”",
+  "frege": "Gottlob Frege proposed in 1892 to tell apart what a word stands for (reference) and the way in which it is given (sense); many follow him, others object: the matter is open"
+ },
+ "can": {
+  "news": {
+   "claim": "recognize",
+   "does": "tells a sentence that is clear from its words alone from one that can teach something"
+  },
+  "trouble": {
+   "claim": "explain",
+   "does": "says which trouble a word makes for the label picture"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "swaps two names for one thing and sees where it goes wrong"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "tests the label picture on a page of text"
+  }
+ },
+ "errors": {
+  "same-thing-same-news": {
+   "looks": "thinks that a sentence with two names says nothing new, because both name one thing",
+   "suggests": "you happen to know both names",
+   "next": "think of somebody who knows only one of them"
+  },
+  "long-means-new": {
+   "looks": "takes a sentence for news that follows from its words",
+   "suggests": "it sounds learned",
+   "next": "can one understand all the words and still be surprised?"
+  },
+  "mixes-the-troubles": {
+   "looks": "names another trouble",
+   "suggests": "each word can seem odd in several ways",
+   "next": "ask in turn: is there anything there? one or many? does it change with the speaker?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "clear-from-the-words-alone",
+   "can": "news",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "news",
+    "groups": {
+     "words": "no: the words alone make it true",
+     "news": "yes: it can be news"
+    },
+    "items": [
+     {
+      "t": "Venus is Venus.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A square has four sides.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Whoever is alone has nobody with them.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "She was once married, for she is a widow.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "If today is Monday, then today is Monday.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Every twin has or had a brother or a sister.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "What is past is over.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Nothing was left in the empty box.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The author of the book wrote the book.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Your grandmother is the mother of one of your parents.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Either it is raining or it is not.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Red things have a color.",
+      "g": "words",
+      "e": {
+       "news": "long-means-new"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The morning star is the evening star.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Mount Everest is Chomolungma.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Samuel Clemens wrote under the name Mark Twain.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Istanbul was once called Constantinople.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "It is the new neighbor who is standing at the door.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The tallest mountain on earth lies on the border of Nepal.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Table salt is sodium chloride.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "No planet of our sun is larger than Jupiter.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The writer George Eliot was a woman named Mary Ann Evans.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "My math teacher married your uncle.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "That noise in the attic comes from the wind.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Behind our house and past your school flows the same river.",
+      "g": "news",
+      "e": {
+       "words": "same-thing-same-news"
+      },
+      "w": "r24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-trouble-does-it-make",
+   "can": "trouble",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 12,
+   "params": {
+    "silent": true,
+    "ask": "trou",
+    "groups": {
+     "double": "two labels, one thing",
+     "empty": "a label without a thing",
+     "many": "one label, many things",
+     "shift": "the label moves with the speaker"
+    },
+    "items": [
+     {
+      "t": "“Mount Everest” and “Chomolungma”",
+      "g": "double",
+      "e": {
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "“the morning star” and “the evening star”",
+      "g": "double",
+      "e": {
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "“Mark Twain” and “Samuel Clemens”",
+      "g": "double",
+      "e": {
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "“Istanbul”, once “Constantinople”",
+      "g": "double",
+      "e": {
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "“Germany”, in German “Deutschland”",
+      "g": "double",
+      "e": {
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "“12” in our numerals, “XII” in Roman ones",
+      "g": "double",
+      "e": {
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "“Sherlock Holmes”",
+      "g": "empty",
+      "e": {
+       "double": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "“the largest prime number”",
+      "g": "empty",
+      "e": {
+       "double": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "“the thirteenth month of our calendar”",
+      "g": "empty",
+      "e": {
+       "double": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "“Vulcan”, the name of a planet once looked for near the sun",
+      "g": "empty",
+      "e": {
+       "double": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "“the last digit of the number pi”",
+      "g": "empty",
+      "e": {
+       "double": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "“the emperor of the United States”",
+      "g": "empty",
+      "e": {
+       "double": "mixes-the-troubles",
+       "many": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "“tiger”",
+      "g": "many",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "“chair”",
+      "g": "many",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "“red”",
+      "g": "many",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "“river”",
+      "g": "many",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "“to run”",
+      "g": "many",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "“round”",
+      "g": "many",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "shift": "mixes-the-troubles"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "“I”",
+      "g": "shift",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "“here”",
+      "g": "shift",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "“tomorrow”",
+      "g": "shift",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "“you”",
+      "g": "shift",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "“this one”, with a finger pointing",
+      "g": "shift",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "“my house”",
+      "g": "shift",
+      "e": {
+       "double": "mixes-the-troubles",
+       "empty": "mixes-the-troubles",
+       "many": "mixes-the-troubles"
+      },
+      "w": "r24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-swap-test",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“Mark Twain”",
+      "b": "“Samuel Clemens”",
+      "x": "Mark Twain was born in Missouri.",
+      "y": "Pia believes that Mark Twain wrote about a boy and a raft."
+     },
+     {
+      "a": "“Mount Everest”",
+      "b": "“Chomolungma”",
+      "x": "Mount Everest is more than 29,000 feet high.",
+      "y": "Ravi knows that Mount Everest lies in the Himalayas."
+     },
+     {
+      "a": "“the evening star”",
+      "b": "“the morning star”",
+      "x": "The evening star is a planet.",
+      "y": "Lin believes that the evening star is a planet."
+     },
+     {
+      "a": "“Lewis Carroll”",
+      "b": "“Charles Dodgson”",
+      "x": "Lewis Carroll was born in England.",
+      "y": "Omar knows that Lewis Carroll wrote about a girl named Alice."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "two names for one thing: {a} and {b}",
+   "ask": "sentence 1: “{x}” Put {b} in place of {a}: can a true sentence become false by that? | sentence 2: “{y}” Swap again. Imagine that the person has never heard that both are the same: is the sentence still true? | what is the difference between the two sentences? look for a word such as “believes” or “knows” | write two sentences of each kind yourself | explain in three sentences to somebody younger why the meaning of a name cannot simply be the thing; or defend the label picture: what could its friends answer?",
+   "watch": [
+    {
+     "see": "says that sentence 2 stays true, since it is the same thing after all",
+     "means": "some philosophers say just that",
+     "next": "would the person nod if you read them the new sentence?"
+    },
+    {
+     "see": "says that the person is simply wrong",
+     "means": "they lack a piece of knowledge; about the thing they may be right",
+     "next": "what exactly do they not know?"
+    },
+    {
+     "see": "finds that “hopes”, “fears” and “wants” behave like “believes”",
+     "means": "good find",
+     "next": "what do these words have in common?"
+    },
+    {
+     "see": "asks what the meaning is, then",
+     "means": "philosophers go on arguing about that",
+     "next": "try Frege's answer: the way in which the thing is given to you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "stick-labels-on-a-page",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "the first ten lines of a story",
+      "n": "which names stand for nobody real? do you understand them all the same?"
+     },
+     {
+      "t": "a weather report",
+      "n": "do “today”, “here” or “we” turn up? what happens to them if you read it next year?"
+     },
+     {
+      "t": "a recipe",
+      "n": "which words stand for things, which for doing, which for neither, such as “until” and “not”?"
+     },
+     {
+      "t": "a sports report",
+      "n": "who is named in two or three ways: by name, by number, by job?"
+     }
+    ]
+   },
+   "materials": "a page that you may write on, four colors",
+   "setup": "your text: {t}",
+   "ask": "color 1: words that stand for one single thing | color 2: words that fit many things | color 3: words that change with the speaker or the day | color 4: words that stand for nothing you could point at: “and”, “not”, “if”, “very” | look closer: {n} | count roughly: for what part of the words does the label picture work? | choose one word of color 4 and explain what it does, without naming a thing",
+   "watch": [
+    {
+     "see": "looks for a thing for the word “not”",
+     "means": "there is none to point at, and yet it changes the whole sentence",
+     "next": "leave it out: what happens?"
+    },
+    {
+     "see": "a word fits two colors",
+     "means": "that happens; the use decides",
+     "next": "write the reason in the margin"
+    },
+    {
+     "see": "finds hardly any color 1",
+     "means": "that is common",
+     "next": "what could a language of names only not say?"
+    },
+    {
+     "see": "explains a word by its use",
+     "means": "some philosophers hold that this is the meaning",
+     "next": "try the same with “hello”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "extension, intension, cognitive significance": "college terms; sense and reference are said once",
+  "whether the swap test proves anything": "argued about; not scored",
+  "who first knew that the morning and the evening star are one": "a Babylonian text suggests that it was known there very early; the text says many people, not all",
+  "number sentences such as 7 + 5 = 12": "whether they are news is argued about",
+  "which name of a place is the right one": "a political matter; the game says only that both names are or were in use"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/reference/",
+  "https://plato.stanford.edu/entries/frege/",
+  "https://en.wikipedia.org/wiki/Venus",
+  "https://en.wikipedia.org/wiki/Mount_Everest",
+  "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)",
+  "https://en.wikipedia.org/wiki/Lewis_Carroll",
+  "https://en.wikipedia.org/wiki/Mark_Twain",
+  "https://en.wikipedia.org/wiki/George_Eliot"
+ ],
+ "lines": {
+  "news": "could somebody understand every word here and still learn something?",
+  "news.words": "no: the words alone make it true",
+  "news.news": "yes: it can be news",
+  "news.r1": "the same name stands there twice",
+  "news.r2": "“square” says it already",
+  "news.r3": "“alone” says it already",
+  "news.r4": "“widow” says it already",
+  "news.r5": "the same claim stands there twice",
+  "news.r6": "“twin” says it already",
+  "news.r7": "“past” says it already",
+  "news.r8": "“empty” says it already",
+  "news.r9": "“author” says it already",
+  "news.r10": "“grandmother” says it already",
+  "news.r11": "one of the two holds in any weather",
+  "news.r12": "“red” says it already",
+  "news.r13": "one must watch the sky to learn it",
+  "news.r14": "one must ask or read to learn it",
+  "news.r15": "one must hear about him to learn it",
+  "news.r16": "one must know some history to learn it",
+  "news.r17": "one must open the door to learn it",
+  "news.r18": "one must look at a map to learn it",
+  "news.r19": "one must do chemistry to learn it",
+  "news.r20": "one must measure to learn it",
+  "news.r21": "one must hear about her to learn it",
+  "news.r22": "one must be told to learn it",
+  "news.r23": "one must go up and look to learn it",
+  "news.r24": "one must walk along it to learn it",
+  "trou": "suppose that a word were only a label stuck on one thing. Which trouble turns up here?",
+  "trou.double": "two labels, one thing",
+  "trou.empty": "a label without a thing",
+  "trou.many": "one label, many things",
+  "trou.shift": "the label moves with the speaker",
+  "trou.r1": "both stand for one mountain",
+  "trou.r2": "both stand for one planet, Venus",
+  "trou.r3": "both stand for one writer",
+  "trou.r4": "both stand for one city",
+  "trou.r5": "both stand for one country",
+  "trou.r6": "both stand for one number",
+  "trou.r7": "nobody outside the stories is meant by it",
+  "trou.r8": "no number fits it: the primes never end",
+  "trou.r9": "no month fits it: there are twelve",
+  "trou.r10": "no planet was ever found for it",
+  "trou.r11": "no digit fits it: they never end",
+  "trou.r12": "no person holds such an office",
+  "trou.r13": "it fits every tiger there is",
+  "trou.r14": "it fits countless pieces of furniture",
+  "trou.r15": "it fits roses, bricks and fire trucks",
+  "trou.r16": "it fits the Nile, the Amazon and many more",
+  "trou.r17": "it fits what very many people and animals do",
+  "trou.r18": "it fits plates, wheels and coins",
+  "trou.r19": "it changes with the person who speaks",
+  "trou.r20": "it changes with the place of the speaker",
+  "trou.r21": "it changes with the day of speaking",
+  "trou.r22": "it changes with the person spoken to",
+  "trou.r23": "it changes with the direction of the finger",
+  "trou.r24": "it changes with the person who speaks"
+ }
+}

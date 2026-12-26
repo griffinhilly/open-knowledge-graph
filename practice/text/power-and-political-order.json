@@ -1,0 +1,128 @@
+{
+ "title": "Power and political order",
+ "intro": "You are learning the ways in which people get others to act, and how that power can be limited.",
+ "errors": {
+  "all-power-is-force": {
+   "means": "You may think that power always means threats.",
+   "next": "Ask: is anybody threatened here?"
+  },
+  "force-overlooked": {
+   "means": "A threat can be spoken softly.",
+   "next": "Ask: what happens to them if they say no?"
+  },
+  "mixes-the-kinds": {
+   "means": "In life the kinds of power often come together.",
+   "next": "Ask why they do it: fear, gain, a reason, the office, or a choice they never saw."
+  },
+  "office-for-reasons": {
+   "means": "Following an office and being convinced both happen without a threat.",
+   "next": "Ask: would they also do it if somebody else had said it?"
+  },
+  "agenda-overlooked": {
+   "means": "Hiding a choice is the quietest kind of power.",
+   "next": "Ask which option nobody mentions, and who saw to that."
+  },
+  "mixes-the-limits": {
+   "means": "Good orders use several limits at once.",
+   "next": "Ask: is power divided, ended after a time, or looked over by others?"
+  }
+ },
+ "tasks": {
+  "how-does-the-power-work": {
+   "title": "How does it work?",
+   "about": "This checks whether you can name how somebody gets others to act."
+  },
+  "what-holds-power-back": {
+   "title": "What holds power back?",
+   "about": "This checks whether you can tell three limits on power apart."
+  },
+  "map-the-power": {
+   "title": "Map the power",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Draw a map of power for this case: {p}",
+   "say": "Put everybody who has a say in circles, and those without a say too. Draw an arrow for each: who can move whom, and by what? Use threat, reward, reasons, office or a hidden choice.\nSome help:\n{x}\nCircle the quietest power on your map. Then add one limit: share it out, end it after a time, or let others look and object.\nWho would be against your limit, and why?",
+   "watch": [
+    {
+     "see": "If all arrows go from the top down:",
+     "means": "People below can move things too: they can stop, leave, vote or talk.",
+     "next": "Draw one arrow upward."
+    },
+    {
+     "see": "If you find only force:",
+     "means": "Force is the loudest kind, not the most common.",
+     "next": "Ask who pays and who is listened to."
+    },
+    {
+     "see": "If somebody has no arrow at all:",
+     "means": "Perhaps nobody asked them.",
+     "next": "Write what would give them one."
+    },
+    {
+     "see": "If the map looks unfair:",
+     "means": "A map shows what is, and whether it should be so is the next question.",
+     "next": "Write one sentence on each."
+    }
+   ],
+   "values": {
+    "a made-up harbor town wants to build a new pier": "A made-up harbor town wants to build a new pier.",
+    "mayor (office), bank (money), the fishers (know the sea, can strike), the newspaper (what is talked about), the court (can stop it)": "Mayor (office), bank (money), the fishers (know the sea, can strike), the newspaper (what is talked about), the court (can stop it).",
+    "a sports club chooses its new shirts": "A sports club chooses its new shirts.",
+    "chair (office), the one who pays for the shirts (reward), the star player (is listened to), the one who writes the list of designs (agenda)": "Chair (office), the one who pays for the shirts (reward), the star player (is listened to), the one who writes the list of designs (agenda).",
+    "a story or film that you know, with a ruler or a leader": "A story or film that you know, with a ruler or a leader.",
+    "who can threaten, who pays, who convinces, who holds the office, who decides what is not talked about?": "Who can threaten, who pays, who convinces, who holds the office, who decides what is not talked about?",
+    "two made-up lands quarrel about a river": "Two made-up lands quarrel about a river.",
+    "who is upstream, who has soldiers, who sells the grain, whose friends are strong, who can call a neutral judge?": "Who is upstream, who has soldiers, who sells the grain, whose friends are strong, who can call a neutral judge?"
+   }
+  },
+  "is-that-all-of-power": {
+   "title": "Is that all of power?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody says:\n“{s}”",
+   "say": "Find a case that does not fit before you read on. One case:\n{b}\nWhat could the speaker answer? One answer:\n{o}\nWrite a better sentence, one that both could sign.\nThen explain the difference between power and authority to somebody who has never heard of it. Use an example of your own.",
+   "watch": [
+    {
+     "see": "If your example of authority has a threat in it:",
+     "means": "Offices often have force in reserve.",
+     "next": "Ask: would most people follow even without it?"
+    },
+    {
+     "see": "If your sentence begins with “always”:",
+     "means": "Then one case can break it.",
+     "next": "Try “often” or “when.”"
+    },
+    {
+     "see": "If you find the first speaker partly right:",
+     "means": "So do many thinkers.",
+     "next": "Say exactly which part."
+    },
+    {
+     "see": "If your example is about a person you are afraid of:",
+     "means": "You need not work with that one, and if somebody makes you afraid in real life, tell a grown-up you trust.",
+     "next": "Take a made-up person."
+    }
+   ],
+   "values": {
+    "the referee has no weapon, and the game stops": "The referee has no weapon, and the game stops.",
+    "if all else fails, somebody may still be led off the field; so some say that force stands behind every order": "If all else fails, somebody may still be led off the field. So some say that force stands behind every order.",
+    "a robber has power over the one who is robbed, and no right": "A robber has power over the one who is robbed, and no right.",
+    "one that keeps the peace for a long time is often accepted in the end": "One that keeps the peace for a long time is often accepted in the end.",
+    "whoever is to stop a fire, a flood or a cheat needs power too": "Whoever is to stop a fire, a flood or a cheat needs power too.",
+    "those who have it are easily tempted; so it needs limits": "Those who have it are easily tempted. So it needs limits.",
+    "Thomas Hobbes, who wrote during the English Civil War, feared a life without a common power more than a hard ruler": "Thomas Hobbes, who wrote during the English Civil War, feared a life without a common power more than a hard ruler.",
+    "fishers in some places share the good spots by rules that they made themselves, and no ruler gave the order": "Fishers in some places share the good spots by rules that they made themselves. No ruler gave the order."
+   }
+  }
+ },
+ "lines": {
+  "kind": "By what does somebody get others to do something here? Tap one. Then tap the check mark.",
+  "kind.f": "They do it because something bad would follow.",
+  "kind.g": "They do it because they get something for it.",
+  "kind.c": "They do it because they have been convinced.",
+  "kind.o": "They do it because they hold that this person may decide it.",
+  "kind.h": "They do it because somebody saw to it that they know no other way.",
+  "limit": "In what way is power limited here? Tap one. Then tap the check mark.",
+  "limit.s": "Several people or bodies each hold a part, so nobody can do it alone.",
+  "limit.e": "The office is lent for a time and then has to be given back.",
+  "limit.w": "Somebody outside can check, publish, complain or overturn."
+ }
+}

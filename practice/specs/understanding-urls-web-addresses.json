@@ -1,0 +1,782 @@
+{
+ "topic": "understanding-urls-web-addresses",
+ "learner": "self",
+ "understand": {
+  "parts": "https is the way of travel; then comes the domain name (the name of the site); after the first single slash comes the path (the page)",
+  "cut": "to find the owner: skip https://, cut at the first single slash, read the last parts of what is left: name and ending. In shop.bluebird.example/hats it is bluebird.example",
+  "front": "the owner may put any words in front of the name or behind the slash, also the name of somebody else",
+  "two": "some endings have two parts, such as .co.uk; then the name is the part before them: bluebird.co.uk",
+  "lock": "https or a padlock says that nobody on the way can read along; it does not say that the owner is honest",
+  "way": "an address in a message is never as safe as the one you type yourself or saved earlier"
+ },
+ "can": {
+  "owner": {
+   "claim": "recognize",
+   "does": "finds the name that owns a site inside a long address"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tells what an address can show and what it cannot"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a false address on paper and explains the trick"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses the rule on endings of two parts and on short links"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor of the right answer",
+   "suggests": "the two may still be one thing for you",
+   "next": "say in one sentence what the one does and the other does not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not know the word yet",
+   "next": "read the meaning on the page once more, then find the word in the clue that decides"
+  },
+  "trusts-the-address-too-far": {
+   "looks": "believes that an address proves honesty, truth or safety",
+   "suggests": "may take a padlock or a tidy name for a certificate",
+   "next": "ask: could a cheat buy this too?"
+  },
+  "trusts-the-address-too-little": {
+   "looks": "doubts something that the address does show",
+   "suggests": "may have learned only that everything can be faked",
+   "next": "cut at the slash: that part cannot be borrowed"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-page-is-it",
+   "can": "owner",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "own",
+    "pairs": [
+     {
+      "q": "https://www.bluebird.example/songs/owl",
+      "a": "bluebird.example",
+      "w": "w1"
+     },
+     {
+      "q": "https://www.cityzoo.example/tickets",
+      "a": "cityzoo.example",
+      "w": "w2"
+     },
+     {
+      "q": "https://www.moss-books.example/new/comics",
+      "a": "moss-books.example",
+      "w": "w3"
+     },
+     {
+      "q": "https://www.riverbus.example/times?day=friday",
+      "a": "riverbus.example",
+      "w": "w4"
+     },
+     {
+      "q": "https://www.paycheck-desk.example/forms",
+      "a": "paycheck-desk.example",
+      "w": "w5"
+     },
+     {
+      "q": "https://www.login-help.example/start",
+      "a": "login-help.example",
+      "w": "w6"
+     },
+     {
+      "q": "https://shop.bluebird.example/hats",
+      "a": "bluebird.example",
+      "w": "w7"
+     },
+     {
+      "q": "https://map.cityzoo.example/lions",
+      "a": "cityzoo.example",
+      "w": "w8"
+     },
+     {
+      "q": "https://help.moss-books.example/returns",
+      "a": "moss-books.example",
+      "w": "w9"
+     },
+     {
+      "q": "https://night.riverbus.example/line7",
+      "a": "riverbus.example",
+      "w": "w10"
+     },
+     {
+      "q": "https://my.paycheck-desk.example/hours",
+      "a": "paycheck-desk.example",
+      "w": "w11"
+     },
+     {
+      "q": "https://en.login-help.example/faq",
+      "a": "login-help.example",
+      "w": "w12"
+     },
+     {
+      "q": "https://bluebird.example.login-help.example/account",
+      "a": "login-help.example",
+      "near": [
+       "bluebird.example"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "https://cityzoo.example.paycheck-desk.example/win",
+      "a": "paycheck-desk.example",
+      "near": [
+       "cityzoo.example"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "https://moss-books.example.riverbus.example/sign-in",
+      "a": "riverbus.example",
+      "near": [
+       "moss-books.example"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "https://riverbus.example.bluebird.example/pay",
+      "a": "bluebird.example",
+      "near": [
+       "riverbus.example"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "https://paycheck-desk.example.cityzoo.example/code",
+      "a": "cityzoo.example",
+      "near": [
+       "paycheck-desk.example"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "https://login-help.example.moss-books.example/card",
+      "a": "moss-books.example",
+      "near": [
+       "login-help.example"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "https://login-help.example/cityzoo.example/login",
+      "a": "login-help.example",
+      "near": [
+       "cityzoo.example"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "https://paycheck-desk.example/bluebird.example/login",
+      "a": "paycheck-desk.example",
+      "near": [
+       "bluebird.example"
+      ],
+      "w": "w20"
+     },
+     {
+      "q": "https://riverbus.example/paycheck-desk.example/login",
+      "a": "riverbus.example",
+      "near": [
+       "paycheck-desk.example"
+      ],
+      "w": "w21"
+     },
+     {
+      "q": "https://bluebird.example/login-help.example/login",
+      "a": "bluebird.example",
+      "near": [
+       "login-help.example"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "https://cityzoo.example/moss-books.example/login",
+      "a": "cityzoo.example",
+      "near": [
+       "moss-books.example"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "https://moss-books.example/riverbus.example/login",
+      "a": "moss-books.example",
+      "near": [
+       "riverbus.example"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "https://login-help.example/go?to=moss-books.example",
+      "a": "login-help.example",
+      "near": [
+       "moss-books.example"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "https://paycheck-desk.example/go?to=riverbus.example",
+      "a": "paycheck-desk.example",
+      "near": [
+       "riverbus.example"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "https://riverbus.example/go?to=cityzoo.example",
+      "a": "riverbus.example",
+      "near": [
+       "cityzoo.example"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "https://bluebird.example/go?to=paycheck-desk.example",
+      "a": "bluebird.example",
+      "near": [
+       "paycheck-desk.example"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "https://cityzoo.example/go?to=login-help.example",
+      "a": "cityzoo.example",
+      "near": [
+       "login-help.example"
+      ],
+      "w": "w29"
+     },
+     {
+      "q": "https://moss-books.example/go?to=bluebird.example",
+      "a": "moss-books.example",
+      "near": [
+       "bluebird.example"
+      ],
+      "w": "w30"
+     },
+     {
+      "q": "https://secure.riverbus.login-help.example/",
+      "a": "login-help.example",
+      "near": [
+       "riverbus.example"
+      ],
+      "w": "w31"
+     },
+     {
+      "q": "https://secure.moss-books.paycheck-desk.example/",
+      "a": "paycheck-desk.example",
+      "near": [
+       "moss-books.example"
+      ],
+      "w": "w32"
+     },
+     {
+      "q": "https://secure.bluebird.riverbus.example/",
+      "a": "riverbus.example",
+      "near": [
+       "bluebird.example"
+      ],
+      "w": "w33"
+     },
+     {
+      "q": "https://secure.cityzoo.bluebird.example/",
+      "a": "bluebird.example",
+      "near": [
+       "cityzoo.example"
+      ],
+      "w": "w34"
+     },
+     {
+      "q": "https://secure.bluebird.cityzoo.example/",
+      "a": "cityzoo.example",
+      "near": [
+       "bluebird.example"
+      ],
+      "w": "w35"
+     },
+     {
+      "q": "https://secure.paycheck-desk.moss-books.example/",
+      "a": "moss-books.example",
+      "near": [
+       "paycheck-desk.example"
+      ],
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-an-address-can-tell",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "y": "yes, the address shows it",
+     "n": "no, the address cannot show it"
+    },
+    "items": [
+     {
+      "t": "Does what I send travel in secret code?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Which domain name was registered?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Do these two pages belong to the same registered name?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Is one letter different from the name I know?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "What ending does the name have?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The name I trust: is it before the slash or behind it?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "After three clicks, am I still on the site where I began?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Does “shop.bluebird.example” belong to bluebird.example?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Who owns “bluebird.example.pay.example”?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Are “bluebird-help.example” and “bluebird.example” two names?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Was a search word added at the end?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Is there a zero where a letter o should be?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Is the owner honest?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Will the shop send what I paid for?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "This article: true or false?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Does the writer know the subject?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "How large is the company?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Did somebody change the page today?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "What did the owner do to deserve the padlock?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Can I open this download without danger?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "How many people come here each day?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Did my friend really send this link?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Will they keep my email address to themselves?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Are the reviews on the page real?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Is there a hyphen in the site’s name?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Does the address lead to the first page or to a page deeper in the site?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Does this address begin with http or with https?",
+      "g": "y",
+      "e": {
+       "n": "trusts-the-address-too-little"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Did a grown-up or a child write this page?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Are the prices here fair?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Will this page still be there next year?",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-address-too-far"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-the-trick",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "real": "cityzoo.example",
+      "bait": "you won two tickets",
+      "c": "cityzoo.example.free-tickets.example/win"
+     },
+     {
+      "real": "moss-books.example",
+      "bait": "your parcel is stuck",
+      "c": "parcel-post.example/moss-books.example"
+     },
+     {
+      "real": "riverbus.example",
+      "bait": "your bus pass ends today",
+      "c": "riverbus-pass.example/renew"
+     },
+     {
+      "real": "bluebird.example",
+      "bait": "somebody signed in as you",
+      "c": "secure.bluebird.sign-check.example"
+     }
+    ]
+   },
+   "materials": "paper and a pencil in two colors",
+   "setup": "on paper only | the honest site is {real} | a cheat sends the message: “{bait}”",
+   "ask": "write one address that would fool a hurried reader; use only names that end in .example, an ending that is kept for examples and belongs to nobody | one possible answer: {c} | mark the first single slash; underline the last two parts before it in the second color: that is the owner | write under it, in one sentence, why the trick works: we read from the left and stop when we know a word | now write the rule that beats it, in ten words or fewer | what would you do instead of using the link? go to the site your own way",
+   "watch": [
+    {
+     "see": "underlines the first name",
+     "means": "the habit of reading from the left",
+     "next": "begin at the slash and go left"
+    },
+    {
+     "see": "says: “https is missing, so it is false”",
+     "means": "a cheat can have https too",
+     "next": "add https:// to your trick: is it honest now?"
+    },
+    {
+     "see": "the trick uses a hyphen",
+     "means": "a good one: riverbus-pass is a new name",
+     "next": "ask: who could have registered it?"
+    },
+    {
+     "see": "tries the address in a browser",
+     "means": "not needed; it stays on paper",
+     "next": "cut and underline instead"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts | the false address stays on paper: type it nowhere and send it to nobody"
+  },
+  {
+   "id": "where-the-rule-needs-care",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "https://shop.bluebird.co.example/hats (imagine an ending in two parts, .co.example, as .co.uk is in Britain)",
+      "v": "the ending is .co.example, in two parts, so the name is bluebird.co.example"
+     },
+     {
+      "case": "a short link such as sho.example/7Qx on a poster",
+      "v": "the owner is sho.example, a link shortener; where it leads cannot be seen; look the event up yourself"
+     },
+     {
+      "case": "a square code on a sticker at a bus stop",
+      "v": "it is an address in a picture; a sticker can cover the real one; read the address that your device shows before you open it, or type the known one"
+     },
+     {
+      "case": "a button that says bluebird.example but leads to moss-books.example",
+      "v": "the words on a link and its address are two things; on a computer, rest the mouse on it and read the address in the corner; on a phone, go there your own way"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a rule is good when you know where it fails | the rule: cut at the first single slash and read the last two parts | the hard case: {case}",
+   "ask": "say or write what the plain rule gives here | then what is really so: {v} | add one line to the rule, so that it covers this case | find one more case that could break your new rule",
+   "watch": [
+    {
+     "see": "says that co.example is the owner",
+     "means": "the plain rule taken by the letter",
+     "next": "ask: could one shop own every address in a country?"
+    },
+    {
+     "see": "says the rule is useless",
+     "means": "one hard case has not killed it",
+     "next": "count: how many addresses does it solve?"
+    },
+    {
+     "see": "wants to open it to find out",
+     "means": "opening is what the sender wants",
+     "next": "find a way that starts from you"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts | open no strange link and no strange code to test the rule"
+  }
+ ],
+ "left_out": {
+  "typing an address": "typing-a-web-address",
+  "the signs of a false message": "phishing-and-scams",
+  "a game that makes new addresses each time": "no such generator; 36 written ones"
+ },
+ "sources": [
+  "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL",
+  "https://support.google.com/chrome/answer/95617",
+  "https://www.rfc-editor.org/rfc/rfc2606 (opened for typing-a-web-address: .example is kept for examples)",
+  "https://publicsuffix.org/ (from memory: list of endings such as .co.uk)"
+ ],
+ "lines": {
+  "own": "which name owns the site behind this address?",
+  "own.why": "cut at the first single slash after https://, then read the last two parts that are left",
+  "own.w1": "cut at the first single slash; the last two parts that are left are bluebird.example",
+  "own.w2": "cut at the first single slash; the last two parts that are left are cityzoo.example",
+  "own.w3": "cut at the first single slash; the last two parts that are left are moss-books.example",
+  "own.w4": "cut at the first single slash; the last two parts that are left are riverbus.example",
+  "own.w5": "cut at the first single slash; the last two parts that are left are paycheck-desk.example",
+  "own.w6": "cut at the first single slash; the last two parts that are left are login-help.example",
+  "own.w7": "cut at the first single slash; the last two parts that are left are bluebird.example; shop is a part of the same site",
+  "own.w8": "cut at the first single slash; the last two parts that are left are cityzoo.example; map is a part of the same site",
+  "own.w9": "cut at the first single slash; the last two parts that are left are moss-books.example; help is a part of the same site",
+  "own.w10": "cut at the first single slash; the last two parts that are left are riverbus.example; night is a part of the same site",
+  "own.w11": "cut at the first single slash; the last two parts that are left are paycheck-desk.example; my is a part of the same site",
+  "own.w12": "cut at the first single slash; the last two parts that are left are login-help.example; en is a part of the same site",
+  "own.w13": "cut at the first single slash; the last two parts that are left are login-help.example; bluebird.example was only put in front, and anybody can do that",
+  "own.w14": "cut at the first single slash; the last two parts that are left are paycheck-desk.example; cityzoo.example was only put in front, and anybody can do that",
+  "own.w15": "cut at the first single slash; the last two parts that are left are riverbus.example; moss-books.example was only put in front, and anybody can do that",
+  "own.w16": "cut at the first single slash; the last two parts that are left are bluebird.example; riverbus.example was only put in front, and anybody can do that",
+  "own.w17": "cut at the first single slash; the last two parts that are left are cityzoo.example; paycheck-desk.example was only put in front, and anybody can do that",
+  "own.w18": "cut at the first single slash; the last two parts that are left are moss-books.example; login-help.example was only put in front, and anybody can do that",
+  "own.w19": "cut at the first single slash; the last two parts that are left are login-help.example; cityzoo.example stands after the slash, so it is only a name for a page",
+  "own.w20": "cut at the first single slash; the last two parts that are left are paycheck-desk.example; bluebird.example stands after the slash, so it is only a name for a page",
+  "own.w21": "cut at the first single slash; the last two parts that are left are riverbus.example; paycheck-desk.example stands after the slash, so it is only a name for a page",
+  "own.w22": "cut at the first single slash; the last two parts that are left are bluebird.example; login-help.example stands after the slash, so it is only a name for a page",
+  "own.w23": "cut at the first single slash; the last two parts that are left are cityzoo.example; moss-books.example stands after the slash, so it is only a name for a page",
+  "own.w24": "cut at the first single slash; the last two parts that are left are moss-books.example; riverbus.example stands after the slash, so it is only a name for a page",
+  "own.w25": "cut at the first single slash; the last two parts that are left are login-help.example; moss-books.example stands in the notes behind the question mark",
+  "own.w26": "cut at the first single slash; the last two parts that are left are paycheck-desk.example; riverbus.example stands in the notes behind the question mark",
+  "own.w27": "cut at the first single slash; the last two parts that are left are riverbus.example; cityzoo.example stands in the notes behind the question mark",
+  "own.w28": "cut at the first single slash; the last two parts that are left are bluebird.example; paycheck-desk.example stands in the notes behind the question mark",
+  "own.w29": "cut at the first single slash; the last two parts that are left are cityzoo.example; login-help.example stands in the notes behind the question mark",
+  "own.w30": "cut at the first single slash; the last two parts that are left are moss-books.example; bluebird.example stands in the notes behind the question mark",
+  "own.w31": "cut at the first single slash; the last two parts that are left are login-help.example; riverbus and secure are words that the owner may choose freely",
+  "own.w32": "cut at the first single slash; the last two parts that are left are paycheck-desk.example; moss-books and secure are words that the owner may choose freely",
+  "own.w33": "cut at the first single slash; the last two parts that are left are riverbus.example; bluebird and secure are words that the owner may choose freely",
+  "own.w34": "cut at the first single slash; the last two parts that are left are bluebird.example; cityzoo and secure are words that the owner may choose freely",
+  "own.w35": "cut at the first single slash; the last two parts that are left are cityzoo.example; bluebird and secure are words that the owner may choose freely",
+  "own.w36": "cut at the first single slash; the last two parts that are left are moss-books.example; paycheck-desk and secure are words that the owner may choose freely",
+  "tell": "can you know this from the address alone?",
+  "tell.y": "this can be read off the address itself",
+  "tell.n": "an address names a place; it says nothing about the people or the truth behind it",
+  "tell.w1": "“https” at the front says so",
+  "tell.w2": "the last parts before the first single slash",
+  "tell.w3": "compare the last parts before the slash",
+  "tell.w4": "compare it letter by letter",
+  "tell.w5": ".com, .org and .net stand right at the end of the name",
+  "tell.w6": "behind the slash it is only a page name",
+  "tell.w7": "the registered name is the same or it is not",
+  "tell.w8": "words in front with a dot belong to the name behind them",
+  "tell.w9": "the last two parts are pay.example",
+  "tell.w10": "a hyphen makes a new name",
+  "tell.w11": "it stands after the question mark",
+  "tell.w12": "look slowly, or copy it into a large font",
+  "tell.w13": "honest people and cheats can both register a name",
+  "tell.w14": "only its record with other buyers can tell",
+  "tell.w15": "both can stand on the same site",
+  "tell.w16": "look for the writer somewhere else",
+  "tell.w17": "anybody can register a name for little money",
+  "tell.w18": "a date in the address can be old or invented",
+  "tell.w19": "it stands for a private connection, not for good conduct",
+  "tell.w20": "the name does not check files",
+  "tell.w21": "no address counts visitors",
+  "tell.w22": "the address says where it leads, not who sent it",
+  "tell.w23": "read the privacy page, and give less",
+  "tell.w24": "anyone can write praise on their own page",
+  "tell.w25": "It stands in the name, before the first single slash.",
+  "tell.w26": "Words after the slash name a page.",
+  "tell.w27": "It stands at the very front.",
+  "tell.w28": "No address says who sat at the keyboard.",
+  "tell.w29": "For that you must compare shops.",
+  "tell.w30": "An address does not promise to stay."
+ }
+}

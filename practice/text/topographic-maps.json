@@ -1,0 +1,244 @@
+{
+ "title": "Topographic maps",
+ "intro": "You are learning to read a topographic map, which shows the height and shape of land with lines.",
+ "errors": {
+  "takes-close-for-high": {
+   "means": "You may be taking close lines for high ground, since both sound like more.",
+   "next": "Ask how far you must walk to climb one step."
+  },
+  "takes-lines-for-paths": {
+   "means": "Contour lines can look like trails or streams.",
+   "next": "Ask what is the same all along this line."
+  },
+  "turns-the-v-round": {
+   "means": "You may be reading the V as an arrow that points downstream.",
+   "next": "Stay at one height near a stream and ask which way you must go."
+  },
+  "forgets-the-step": {
+   "means": "Counting lines can feel finished without the size of a step.",
+   "next": "Ask how many feet or meters one step is."
+  },
+  "slips-in-the-numbers": {
+   "means": "A sum or a unit has slipped, perhaps by dividing the wrong way.",
+   "next": "Write height ÷ distance with the units."
+  },
+  "mixes-up-hill-and-hollow": {
+   "means": "A hill and a hollow are both closed loops, so they are easy to swap.",
+   "next": "Look for ticks and at the numbers."
+  },
+  "says-more-than-the-map": {
+   "means": "The picture looks complete, so you may read more than it shows.",
+   "next": "Ask which sign on the map tells you this."
+  },
+  "mixes-up-near-ones": {
+   "means": "You may be mixing up two names that are close in meaning.",
+   "next": "Say in one sentence what each of the two does."
+  },
+  "does-not-know-it-yet": {
+   "means": "This name may be new to you, or you tapped too fast.",
+   "next": "Find it on the page and say its job aloud."
+  },
+  "wrong-group": {
+   "means": "It is in another group, perhaps by a guess or because a word is new.",
+   "next": "Say in one sentence what puts something in each group."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "steep-gentle-or-not-told": {
+   "title": "Steep, gentle or not told?",
+   "about": "This checks that you can tell signs of steep and gentle ground from other signs."
+  },
+  "sign-and-meaning": {
+   "title": "Sign and meaning",
+   "about": "This checks that you can name a part of the map from what it does."
+  },
+  "what-does-the-map-say": {
+   "title": "What does the map say?",
+   "about": "This checks that you can work out heights and gradients, and find a wrong reading."
+  },
+  "from-above-to-the-side": {
+   "title": "From above to the side",
+   "materials": "squared or plain paper, ruler, pencil",
+   "setup": "Heights met along a line across a map, in meters: {h}.\nGaps between them on paper, in centimeters: {w}.",
+   "say": "1. Draw a level line and mark the points by their gaps.\n2. Dot each height above: 1 centimeter for 20 meters, starting at the lowest.\n3. Join the dots smoothly.\n4. Where is it steep or gentle? Check the gaps.\n5. Compare: {e}.\n6. Draw a bulge or dip between equal heights, within one step.\n7. Draw this land from above again.",
+   "watch": [
+    {
+     "see": "If the steep part has wide gaps:",
+     "means": "The gaps got mixed up with the heights.",
+     "next": "Measure once more from point to point."
+    },
+    {
+     "see": "If your top is as pointed as a needle:",
+     "means": "You only joined the dots.",
+     "next": "Ask what may lie between two equal lines."
+    },
+    {
+     "see": "If your side view is far steeper than real land:",
+     "means": "Height and way have different scales, as in most side views.",
+     "next": "Write that beside it."
+    },
+    {
+     "see": "If your view from above has close lines where the side view is steep:",
+     "means": "You can go both ways.",
+     "next": "Invent a land for somebody else."
+    }
+   ],
+   "values": {
+    "100, 120, 140, 160, 180, 180, 160, 140": "100, 120, 140, 160, 180, 180, 160, 140",
+    "200, 220, 240, 260, 280, 260, 240, 220": "200, 220, 240, 260, 280, 260, 240, 220",
+    "300, 280, 260, 240, 240, 260, 280, 300": "300, 280, 260, 240, 240, 260, 280, 300",
+    "1, 1, 1, 1, 3, 1, 1": "1, 1, 1, 1, 3, 1, 1",
+    "3, 3, 3, 2, 0.5, 0.5, 0.5": "3, 3, 3, 2, 0.5, 0.5, 0.5",
+    "0.5, 0.5, 0.5, 4, 0.5, 0.5, 0.5": "0.5, 0.5, 0.5, 4, 0.5, 0.5, 0.5",
+    "an even climb, a broad top between two lines of 180, an even way down": "an even climb, a broad top between two lines of 180 and an even way down",
+    "gentle on the left, almost a wall on the right": "gentle on the left, almost a wall on the right",
+    "a valley with steep sides and a flat floor": "a valley with steep sides and a flat floor"
+   }
+  },
+  "plan-a-way": {
+   "title": "Plan a way",
+   "materials": "paper and pencil",
+   "setup": "Way A: {a}.\nWay B: {b}.",
+   "say": "1. Work out both gradients. Compare: {g}.\n2. Draw both as side views with the same scale.\n3. Who is going? {w}. Which way fits each, and why?\n4. Name three things to ask that the map does not tell you.\n5. For one group, write three sentences: which way, how steep, what to watch for.",
+   "watch": [
+    {
+     "see": "If you choose by length only:",
+     "means": "The height is missing.",
+     "next": "Look at your two side views."
+    },
+    {
+     "see": "If your gradient is height times way:",
+     "means": "The sum is the wrong way round.",
+     "next": "Ask how many meters up come for one kilometer."
+    },
+    {
+     "see": "If you ask about the weather, the surface or the width of the path:",
+     "means": "You know the limits of a map.",
+     "next": "Say who could tell you."
+    },
+    {
+     "see": "If one way fits all in your note:",
+     "means": "A group with other needs may be hiding.",
+     "next": "Go through the groups again and find it."
+    }
+   ],
+   "safety": "Planning on paper only. For a real walk a grown-up comes along, and somebody at home knows the way and the time. In a thunderstorm nobody stays on a ridge or under a tree.",
+   "values": {
+    "2 kilometers, 240 meters up": "2 kilometers, 240 meters up",
+    "3 kilometers, 90 meters up, along a stream": "3 kilometers, 90 meters up, along a stream",
+    "6 kilometers, 240 meters up": "6 kilometers, 240 meters up",
+    "4 kilometers, 60 meters up, over an open ridge": "4 kilometers, 60 meters up, over an open ridge",
+    "A 120 meters per kilometer, B 40": "A 120 meters per kilometer, B 40",
+    "A 30 meters per kilometer, B 15": "A 30 meters per kilometer, B 15",
+    "a class with heavy bags; a person with a stroller; runners who want to train": "A class with heavy bags, a person with a stroller and runners who want to train",
+    "a group in a week of heavy rain; a group on a day with thunderstorms; a group that pulls a heavy cart": "A group in a week of heavy rain, a group on a day with thunderstorms and a group that pulls a heavy cart"
+   }
+  }
+ },
+ "lines": {
+  "steep": "What does this tell about how steep the ground is there? Tap one. Then tap the check mark.",
+  "steep.s": "It is steep.",
+  "steep.g": "It is gentle or flat.",
+  "steep.n": "It does not tell how steep the ground is.",
+  "steep.w1": "Many steps up come within a short way.",
+  "steep.w2": "Lines that almost touch mean the ground is nearly a wall.",
+  "steep.w3": "This is 600 meters up for each kilometer.",
+  "steep.w4": "Packed lines mean more steps for the same way.",
+  "steep.w5": "Many heights in one place make a cliff.",
+  "steep.w6": "This is almost half a meter up for each meter ahead.",
+  "steep.w7": "The side view shows much height over a little way.",
+  "steep.w8": "Zigzags across dense lines make a steep slope walkable.",
+  "steep.w9": "It is a long way for one step.",
+  "steep.w10": "There is only one step of height in half an hour.",
+  "steep.w11": "This is 2 meters up for each kilometer.",
+  "steep.w12": "Not one full step of height is crossed there.",
+  "steep.w13": "A rise of 3 meters for each kilometer is hardly noticed.",
+  "steep.w14": "The side view shows little height over a long way.",
+  "steep.w15": "Lines far apart along the river show a flat valley floor.",
+  "steep.w16": "There are few steps for a long way.",
+  "steep.w17": "The label tells the height, and high ground may be flat.",
+  "steep.w18": "Darker lines are only a help for reading.",
+  "steep.w19": "The size of a step says nothing until you know the spacing.",
+  "steep.w20": "The ticks tell of a hollow.",
+  "steep.w21": "The V tells where the stream comes from.",
+  "steep.w22": "The scale belongs to the whole map.",
+  "steep.w23": "The two points are at the same height, but the ground between is unknown.",
+  "steep.w24": "A blue line shows a stream.",
+  "mapsign": "What is this called? Tap one. Then tap the check mark.",
+  "mapsign.why": "Say the name and what it does together.",
+  "mapsign.w1": "Nobody can see a contour line on the ground.",
+  "mapsign.w2": "A contour line keeps one height all along.",
+  "mapsign.w3": "The contour interval is the same on the whole map.",
+  "mapsign.w4": "The contour interval is a step upward, not a distance across.",
+  "mapsign.w5": "You count on from an index contour.",
+  "mapsign.w6": "The index contour carries the number.",
+  "mapsign.w7": "Hachures show that the ground goes down inside.",
+  "mapsign.w8": "Without hachures a loop is a hill.",
+  "mapsign.w9": "The point of the V-bend looks upstream.",
+  "mapsign.w10": "To stay at one height, the line makes a V-bend up the valley and back.",
+  "mapsign.w11": "A gradient is, for example, 50 meters for each kilometer.",
+  "mapsign.w12": "More height or less way makes the gradient larger.",
+  "mapsign.w13": "A profile is drawn from the heights where your line crosses.",
+  "mapsign.w14": "In a profile the cut runs along your line.",
+  "mapsign.w15": "A scale can be written as 1:24,000.",
+  "mapsign.w16": "The scale is for distances across the map.",
+  "topo.i1": "How high is the third one? Tap one. Then tap the check mark.",
+  "topo.i1.why": "The sum is 3 steps of 20, added to 300.",
+  "topo.i2": "How much higher is the hut? Tap one. Then tap the check mark.",
+  "topo.i2.why": "The sum is 6 steps of 40.",
+  "topo.i3": "How large is one step? Tap one. Then tap the check mark.",
+  "topo.i3.why": "Four lines between make five steps, so divide 100 by 5.",
+  "topo.i4": "What is the gradient? Tap one. Then tap the check mark.",
+  "topo.i4.why": "The sum is 200 meters divided by 4 kilometers.",
+  "topo.i5": "Which one is steeper on average? Tap one. Then tap the check mark.",
+  "topo.i5.why": "Trail A climbs 50 meters for each kilometer and trail B climbs 60.",
+  "topo.i6": "How far is a way of 5 centimeters? Tap one. Then tap the check mark.",
+  "topo.i6.why": "The sum is 5 times 240 meters.",
+  "topo.i7": "How high does it lie? Tap one. Then tap the check mark.",
+  "topo.i7.why": "The map does not tell more than that.",
+  "topo.i8": "How high is the top? Tap one. Then tap the check mark.",
+  "topo.i8.why": "If it reached 800, there would be one more line.",
+  "topo.i9": "Why does this not happen on ordinary ground? Tap one. Then tap the check mark.",
+  "topo.i9.why": "Only under an overhang could one place on the map have two heights.",
+  "topo.i10": "You want the easy way up. Where do you go? Tap one. Then tap the check mark.",
+  "topo.i10.why": "Wide spacing means gentle ground.",
+  "topo.i11": "What did he mix up? Tap one. Then tap the check mark.",
+  "topo.i11.why": "A steep bank can lie low down by a river.",
+  "topo.i12": "How can you tell that it is a contour line? Tap one. Then tap the check mark.",
+  "topo.i12.why": "The legend also shows how trails are drawn, often dashed.",
+  "topo.i13": "Why does the V point upstream? Tap one. Then tap the check mark.",
+  "topo.i13.why": "The stream bed is lower than its banks, so the same height lies farther up.",
+  "topo.i14": "Which way does the brook flow? Tap one. Then tap the check mark.",
+  "topo.i14.why": "The point looks to where the water comes from.",
+  "topo.i15": "What lies there? Tap one. Then tap the check mark.",
+  "topo.i15.why": "On a ridge the bends point to lower ground.",
+  "topo.i16": "How high is the ground just inside the ticked loop? Tap one. Then tap the check mark.",
+  "topo.i16.why": "The ticks point down into the hollow.",
+  "topo.i17": "Which line is the new shore? Tap one. Then tap the check mark.",
+  "topo.i17.why": "Each contour line is the shore of a higher sea.",
+  "topo.i18": "Why might it be missing on the map? Tap one. Then tap the check mark.",
+  "topo.i18.why": "What is smaller than one step can slip through.",
+  "topo.i19": "On which one do the lines lie closer? Tap one. Then tap the check mark.",
+  "topo.i19.why": "The same hill gets more lines, so compare steepness only within one map.",
+  "topo.i20": "Which step does not follow? Tap one. Then tap the check mark.",
+  "topo.i20.why": "A valley or hill may lie between, since height stays the same only along the line.",
+  "topo.i21": "What is different about the new road? Tap one. Then tap the check mark.",
+  "topo.i21.why": "The same height is spread over a longer way.",
+  "topo.i22": "How does it run on the map? Tap one. Then tap the check mark.",
+  "topo.i22.why": "Along a line the water would not go down at all.",
+  "topo.i23": "What should people ask? Tap one. Then tap the check mark.",
+  "topo.i23.why": "A wide flat floor by a stream can flood, and the map shows shape, not weather.",
+  "topo.i24": "What does the map show? Tap one. Then tap the check mark.",
+  "topo.i24.why": "A map shows its own year, so look for the date.",
+  "steep.w25": "Five steps lie very close together there.",
+  "steep.w26": "The lines on the wall are far closer than those on the meadow.",
+  "steep.w27": "This is a little over 1 meter for each kilometer.",
+  "steep.w28": "There is hardly any height over a long way.",
+  "steep.w29": "The number tells how high the top is, not how steep the way is.",
+  "steep.w30": "The date tells how old the map is."
+ }
+}

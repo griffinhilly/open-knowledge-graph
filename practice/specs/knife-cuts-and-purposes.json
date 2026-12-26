@@ -1,0 +1,809 @@
+{
+ "topic": "knife-cuts-and-purposes",
+ "learner": "self",
+ "understand": {
+  "names": "julienne: thin sticks; brunoise: tiny cubes, about 3 mm; dice: cubes; chiffonade: thin ribbons of leaves; mince: as fine as possible",
+  "size": "heat goes in from outside, so thickness decides the time",
+  "even": "pieces of one size are done together",
+  "surface": "smaller pieces have more outside for the same weight: they brown, season and also dry out faster",
+  "math": "a 2 cm cube cut into 1 cm cubes: 8 cubes, twice the outside"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names a cut from what it does or how it looks"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "judges whether a cut fits the time and the dish"
+  },
+  "surface": {
+   "claim": "explain",
+   "does": "calculates how cutting changes the outside of the food"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "writes cutting orders that leave nothing to guess"
+  }
+ },
+ "errors": {
+  "mixes-two-cuts": {
+   "looks": "mixes up two cuts",
+   "suggests": "may know the word, not the shape",
+   "next": "draw both and write the size beside them"
+  },
+  "small-is-always-better": {
+   "looks": "wants the smallest cut everywhere",
+   "suggests": "may think quicker is better",
+   "next": "ask: how long does the dish cook, and should the piece still be there?"
+  },
+  "goes-by-looks": {
+   "looks": "chooses the cut for looks",
+   "suggests": "may think of the plate only",
+   "next": "ask: when will the middle be soft?"
+  },
+  "blames-the-heat": {
+   "looks": "looks for the fault in the heat or the time",
+   "suggests": "may not think of the size",
+   "next": "ask: were the pieces alike?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-cut-is-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "name",
+    "groups": {
+     "j": "julienne: thin sticks",
+     "b": "brunoise: tiny cubes",
+     "c": "chiffonade: thin ribbons",
+     "l": "large dice: big cubes"
+    },
+    "items": [
+     {
+      "t": "carrots like matches in a spring roll",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "3 mm by 3 mm by 5 cm",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "thin potato sticks for a crisp nest",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "cucumber sticks laid across cold noodles",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "peppers in fine strips, flash-fried for one minute",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "ginger like a bundle of needles on steamed fish",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "the step just before the tiniest cubes",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "celery root in fine sticks for a raw salad",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "carrot bits like grains of coarse salt in a clear soup",
+      "g": "b",
+      "e": {
+       "j": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "3 mm on every side",
+      "g": "b",
+      "e": {
+       "j": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "shallots that almost vanish in a quick sauce",
+      "g": "b",
+      "e": {
+       "j": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "sticks lined up and cut across",
+      "g": "b",
+      "e": {
+       "j": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "tiny red pepper cubes scattered over a dip",
+      "g": "b",
+      "e": {
+       "j": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "cubes so small that they are soft in three minutes",
+      "g": "b",
+      "e": {
+       "j": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "apple, chopped into even specks for a relish",
+      "g": "b",
+      "e": {
+       "j": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "the smallest cube with a name of its own",
+      "g": "b",
+      "e": {
+       "j": "mixes-two-cuts",
+       "c": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "basil in fine green strips on tomatoes",
+      "g": "c",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "cabbage leaves, rolled like a carpet and sliced",
+      "g": "c",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "mint in threads over fruit",
+      "g": "c",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "spinach ribbons in a broth",
+      "g": "c",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "only for flat, soft leaves",
+      "g": "c",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "lettuce cut to a loose green tangle for tacos",
+      "g": "c",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "sage leaves, stacked and rolled before the cut",
+      "g": "c",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "kale without its stem, rolled up tight, in thin strips",
+      "g": "c",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "l": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "potatoes for a stew of 45 minutes",
+      "g": "l",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "2 cm on every side",
+      "g": "l",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "squash pieces for a slow roast",
+      "g": "l",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "carrots that must stay whole in a pot for an hour",
+      "g": "l",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "turnip blocks beside a braise",
+      "g": "l",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "cubes as big as a game die or a bit bigger",
+      "g": "l",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "sweet potato chunks, brown outside, soft inside",
+      "g": "l",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts"
+      }
+     },
+     {
+      "t": "beets in blocks for a long simmer",
+      "g": "l",
+      "e": {
+       "j": "mixes-two-cuts",
+       "b": "mixes-two-cuts",
+       "c": "mixes-two-cuts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fits-the-dish",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "groups": {
+     "y": "it fits",
+     "s": "too small: soft or burnt too soon",
+     "b": "too big: hard in the middle",
+     "u": "uneven: some mush, some hard"
+    },
+    "items": [
+     {
+      "t": "carrots as thick as a thumb, stew of 40 minutes",
+      "g": "y",
+      "e": {
+       "s": "goes-by-looks",
+       "b": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "thin pepper strips, two minutes in a hot wok",
+      "g": "y",
+      "e": {
+       "s": "goes-by-looks",
+       "b": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "tiny onion cubes in a sauce of five minutes",
+      "g": "y",
+      "e": {
+       "s": "goes-by-looks",
+       "b": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "even potato wedges on a tray for 35 minutes",
+      "g": "y",
+      "e": {
+       "s": "goes-by-looks",
+       "b": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "basil ribbons, strewn over the plate at the end",
+      "g": "y",
+      "e": {
+       "s": "goes-by-looks",
+       "b": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "big squash cubes, slow oven, 45 minutes",
+      "g": "y",
+      "e": {
+       "s": "goes-by-looks",
+       "b": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "thin raw carrot sticks in a salad",
+      "g": "y",
+      "e": {
+       "s": "goes-by-looks",
+       "b": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "cauliflower in pieces of one size, steamed for eight minutes",
+      "g": "y",
+      "e": {
+       "s": "goes-by-looks",
+       "b": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "potato matchsticks in a stew of an hour",
+      "g": "s",
+      "e": {
+       "y": "small-is-always-better",
+       "b": "small-is-always-better",
+       "u": "small-is-always-better"
+      }
+     },
+     {
+      "t": "minced garlic, first into the hot oil, twenty minutes of frying",
+      "g": "s",
+      "e": {
+       "y": "small-is-always-better",
+       "b": "small-is-always-better",
+       "u": "small-is-always-better"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "carrot specks in a roasting pan for 50 minutes",
+      "g": "s",
+      "e": {
+       "y": "small-is-always-better",
+       "b": "small-is-always-better",
+       "u": "small-is-always-better"
+      }
+     },
+     {
+      "t": "basil ribbons, simmered in the sauce for an hour",
+      "g": "s",
+      "e": {
+       "y": "small-is-always-better",
+       "b": "small-is-always-better",
+       "u": "small-is-always-better"
+      }
+     },
+     {
+      "t": "zucchini, thin as a coin, in a soup of 45 minutes",
+      "g": "s",
+      "e": {
+       "y": "small-is-always-better",
+       "b": "small-is-always-better",
+       "u": "small-is-always-better"
+      }
+     },
+     {
+      "t": "tiny apple cubes in a pie that bakes for 70 minutes, to be bitten into",
+      "g": "s",
+      "e": {
+       "y": "small-is-always-better",
+       "b": "small-is-always-better",
+       "u": "small-is-always-better"
+      }
+     },
+     {
+      "t": "onion shreds beside a roast for two hours, dry and black",
+      "g": "s",
+      "e": {
+       "y": "small-is-always-better",
+       "b": "small-is-always-better",
+       "u": "small-is-always-better"
+      }
+     },
+     {
+      "t": "sweet potato, sliced paper-thin, tray in the oven for 40 minutes",
+      "g": "s",
+      "e": {
+       "y": "small-is-always-better",
+       "b": "small-is-always-better",
+       "u": "small-is-always-better"
+      }
+     },
+     {
+      "t": "half potatoes in a soup of 15 minutes",
+      "g": "b",
+      "e": {
+       "y": "goes-by-looks",
+       "s": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "whole carrots, three minutes in the wok",
+      "g": "b",
+      "e": {
+       "y": "goes-by-looks",
+       "s": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "big beet blocks, steamed for ten minutes",
+      "g": "b",
+      "e": {
+       "y": "goes-by-looks",
+       "s": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "thick broccoli stems, whole, steamed for three minutes",
+      "g": "b",
+      "e": {
+       "y": "goes-by-looks",
+       "s": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "a quarter of a cabbage in a five-minute noodle dish",
+      "g": "b",
+      "e": {
+       "y": "goes-by-looks",
+       "s": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "turnip chunks for a salad, raw and as big as an egg",
+      "g": "b",
+      "e": {
+       "y": "goes-by-looks",
+       "s": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "eggplant halves in a quick curry of 12 minutes",
+      "g": "b",
+      "e": {
+       "y": "goes-by-looks",
+       "s": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "thick raw onion wedges in a sauce that is ready in four minutes",
+      "g": "b",
+      "e": {
+       "y": "goes-by-looks",
+       "s": "goes-by-looks",
+       "u": "goes-by-looks"
+      }
+     },
+     {
+      "t": "potatoes: some whole, some in thin slices, one pot",
+      "g": "u",
+      "e": {
+       "y": "blames-the-heat",
+       "s": "blames-the-heat",
+       "b": "blames-the-heat"
+      }
+     },
+     {
+      "t": "carrots, sliced from thick end to thin end, coins from 2 cm to 5 mm",
+      "g": "u",
+      "e": {
+       "y": "blames-the-heat",
+       "s": "blames-the-heat",
+       "b": "blames-the-heat"
+      }
+     },
+     {
+      "t": "the first ten beans are cut in thirds, the rest are whole",
+      "g": "u",
+      "e": {
+       "y": "blames-the-heat",
+       "s": "blames-the-heat",
+       "b": "blames-the-heat"
+      }
+     },
+     {
+      "t": "squash, chopped at random, one tray",
+      "g": "u",
+      "e": {
+       "y": "blames-the-heat",
+       "s": "blames-the-heat",
+       "b": "blames-the-heat"
+      }
+     },
+     {
+      "t": "three cooks cut the turnips, each to their own size",
+      "g": "u",
+      "e": {
+       "y": "blames-the-heat",
+       "s": "blames-the-heat",
+       "b": "blames-the-heat"
+      }
+     },
+     {
+      "t": "the pan has crisp black bits and pale raw lumps; the oven is fine",
+      "g": "u",
+      "e": {
+       "y": "blames-the-heat",
+       "s": "blames-the-heat",
+       "b": "blames-the-heat"
+      }
+     },
+     {
+      "t": "a soup in which one bite is mush and the next one crunches",
+      "g": "u",
+      "e": {
+       "y": "blames-the-heat",
+       "s": "blames-the-heat",
+       "b": "blames-the-heat"
+      }
+     },
+     {
+      "t": "cauliflower: half in crumbs, half in fists",
+      "g": "u",
+      "e": {
+       "y": "blames-the-heat",
+       "s": "blames-the-heat",
+       "b": "blames-the-heat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-the-cube-on-paper",
+   "can": "surface",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cube": "a cube of 2 cm, cut into cubes of 1 cm",
+      "key": "8 cubes; outside before 24 square cm, after 48: twice as much"
+     },
+     {
+      "cube": "a cube of 3 cm, cut into cubes of 1 cm",
+      "key": "27 cubes; outside before 54 square cm, after 162: three times as much"
+     },
+     {
+      "cube": "a cube of 4 cm, cut into cubes of 2 cm",
+      "key": "8 cubes; outside before 96 square cm, after 192: twice as much"
+     },
+     {
+      "cube": "a cube of 4 cm, cut into cubes of 1 cm",
+      "key": "64 cubes; outside before 96 square cm, after 384: four times as much"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "no knife: draw {cube}",
+   "ask": "how many small cubes are there? | how big is the outside of the large cube, and of all the small ones together? | is there more food now? | how far is it from the outside to the middle, before and after? | which rule do you see: cut each edge into n parts, and the outside grows by ... | compare: {key}",
+   "watch": [
+    {
+     "see": "If your outside grew by the number of parts on an edge",
+     "means": "That is the rule: n times.",
+     "next": "Prove it: n times n times n cubes, each with an outside n times n times smaller."
+    },
+    {
+     "see": "If you counted only the cubes",
+     "means": "Many cubes do not yet mean much outside.",
+     "next": "Work out one small cube: six sides."
+    },
+    {
+     "see": "If you think there is more food",
+     "means": "Weight stays the same; only new outside appears.",
+     "next": "That is why it browns and dries faster."
+    },
+    {
+     "see": "If the distance surprised you",
+     "means": "Half the edge, half the way for the heat.",
+     "next": "Use it: which piece will be soft first?"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "order-to-the-kitchen",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "a vegetable stew, 45 minutes: carrots, potatoes, onions",
+      "key": "carrots and potatoes in cubes of about 2 cm, onions smaller since they may melt away"
+     },
+     {
+      "dish": "a quick pan, 4 minutes: peppers, carrots, cabbage",
+      "key": "peppers and carrots in sticks of about 3 mm, cabbage in ribbons"
+     },
+     {
+      "dish": "a raw salad: cucumber, kale, apple",
+      "key": "cucumber in thin sticks, kale in ribbons, apple in small cubes, cut last because it turns brown"
+     },
+     {
+      "dish": "a tray from the oven, 30 minutes: squash, beets, onions",
+      "key": "beets in 1.5 cm cubes because they are hard, squash in 2.5 cm cubes, onions in thick wedges"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "you plan, a cook will cut: {dish}",
+   "ask": "write for each vegetable: shape, size in mm or cm, and why | hard ones and soft ones share one pan: how do you make them ready together? | read your order aloud: could two cooks understand it in two ways? | compare: {key}",
+   "watch": [
+    {
+     "see": "If hard things are smaller than soft ones",
+     "means": "Then they finish together.",
+     "next": "Say it as a rule."
+    },
+    {
+     "see": "If you wrote “small” or “thin”",
+     "means": "Each cook hears something else.",
+     "next": "Put a number on it."
+    },
+    {
+     "see": "If all pieces have one size",
+     "means": "Good for one vegetable; a mix needs more thought.",
+     "next": "Which is hardest? Make it smaller, or start it earlier."
+    },
+    {
+     "see": "If you are itching to cut",
+     "means": "With a grown-up beside you who stays, and the knife and food they choose.",
+     "next": "Today the paper is the work."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "cutting real food": "a blade: only beside a grown-up, see the page on knife skills",
+  "French names beyond four": "not needed"
+ },
+ "lines": {
+  "name": "which cut is this?",
+  "name.j": "long, thin sticks, about 3 mm thick",
+  "name.b": "julienne sticks cut across: cubes of about 3 mm",
+  "name.c": "leaves are stacked, rolled up and cut across",
+  "name.l": "cubes of about 2 cm, for a long time in the pot",
+  "fit": "does the cut fit the dish?",
+  "fit.y": "the size matches the time: the middle is done when the outside is right",
+  "fit.s": "thin pieces are done in minutes, and the dish goes on much longer",
+  "fit.b": "the heat does not reach the middle in this short time",
+  "fit.u": "thick and thin pieces need different times in the same pan",
+  "fit.w1": "tiny garlic burns within a minute or two and turns bitter"
+ },
+ "sources": [
+  "sizes of cuts: page and general cooking knowledge, from memory; schools differ by a millimeter or two",
+  "surface sums: own calculation, checked by script",
+  "https://extension.usu.edu/fscreate/files/handout_knife_skills.pdf and https://en.wikipedia.org/wiki/List_of_culinary_knife_cuts (summary only: 1/8 inch and 3/4 inch)",
+  "https://www.webstaurantstore.com/article/796/types-of-knife-cuts.html (opened by the second reader: julienne and brunoise 1/8 inch, about 3 mm; large dice 3/4 inch, about 2 cm)"
+ ]
+}

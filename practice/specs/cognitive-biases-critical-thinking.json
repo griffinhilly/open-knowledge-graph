@@ -1,0 +1,916 @@
+{
+ "topic": "cognitive-biases-critical-thinking",
+ "learner": "self",
+ "understand": {
+  "what": "a bias tilts judgments in one direction, in many people; one person on one day may show nothing of it",
+  "anchor": "a number you have just met pulls your estimate toward it; in a replication with about 5,000 people the guess for the height of Mount Everest was about 11,800 feet after a low number (2,000) and about 34,500 feet after a high one (45,500); true: about 29,000",
+  "easy": "what comes to mind easily seems more frequent: words that begin with K come easily, words with K in third place do not; repeated in 2016 with 2,902 people, a middle-sized effect",
+  "others": "we guess that more people choose as we do: in a study with 7,205 people those who said yes guessed 69 in 100 would, those who said no guessed 43 in 100",
+  "fit": "we test an idea with cases that fit it; in the number task of 1960 only 1 in 5 found the rule at the first try, in a later study 19 of 61",
+  "guard": "knowing the name is little help; a step helps: make your own estimate first, count, ask for the opposite, test a case that your idea forbids",
+  "size": "these are averages; much that is told about biases did not hold up when it was repeated"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the pull that is at work in a described scene"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "chooses the test that could show an idea to be wrong"
+  },
+  "try": {
+   "claim": "transfer",
+   "does": "runs a small, fair trial with others and reads the result with care"
+  },
+  "count": {
+   "claim": "produce",
+   "does": "checks an impression by counting"
+  }
+ },
+ "errors": {
+  "mixes-the-pulls": {
+   "looks": "names another pull",
+   "suggests": "several can seem to fit",
+   "next": "ask: is there a first number? an easy memory? a belief that is being fed? a guess about others?"
+  },
+  "tests-what-it-expects": {
+   "looks": "chooses a row that the guess allows, with the answer yes",
+   "suggests": "it feels natural to look for a yes; a yes was to be expected, so nothing new is learned",
+   "next": "ask what the guess says about this row; only a surprise shows something"
+  },
+  "fits-the-guess": {
+   "looks": "chooses a result that the guess or idea foretold",
+   "suggests": "it agrees with the guess, so it cannot speak against it",
+   "next": "say what the guess expects, then look for the opposite"
+  },
+  "mixes-wide-and-narrow": {
+   "looks": "chooses a result that shows the other fault",
+   "suggests": "the guess would be wrong here too, but in the other direction",
+   "next": "yes to a forbidden row: the rule is wider; no to an allowed row: the rule is narrower"
+  },
+  "beside-the-idea": {
+   "looks": "chooses a case that the idea does not speak about",
+   "suggests": "it sounds like the opposite, but the idea says nothing about it",
+   "next": "read the idea again: about which days, people or things does it speak?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-pull-is-at-work",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pull",
+    "groups": {
+     "num": "anchoring: the pull of a first number",
+     "easy": "availability: what comes to mind easily seems frequent",
+     "feed": "confirmation bias: only what fits is collected",
+     "like": "false consensus: others are taken to be like oneself"
+    },
+    "items": [
+     {
+      "t": "The seller says 90 dollars. Bo says later that 60 would be fair. Others, who heard 40 first, find 45 fair.",
+      "g": "num",
+      "e": {
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "One group is asked: is the tower higher than 10 meters? The other: higher than 200? Then both estimate. The second group gives far higher estimates.",
+      "g": "num",
+      "e": {
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Before guessing how many beans are in the jar, Ada hears somebody say 900. She says 850. Alone she would have said 400.",
+      "g": "num",
+      "e": {
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The form already has 20 dollars in the box for a gift. Most people give 20 or close to it.",
+      "g": "num",
+      "e": {
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Two classes estimate 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 in five seconds. The class that sees it start with 1 × 2 × 3 gives lower guesses.",
+      "g": "num",
+      "e": {
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A judge of cakes sees that the judge before her gave 9 points. She gives 8, though her own notes say 6.",
+      "g": "num",
+      "e": {
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Leo first reads that a trip takes 10 hours. When he plans it himself he writes 9, and it takes 5.",
+      "g": "num",
+      "e": {
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "“Was the bridge built before or after 1700?” asks the guide. Guesses gather around 1700, although it is from 1930.",
+      "g": "num",
+      "e": {
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Rents in the first ad were 2,000. After that, 1,700 looks cheap to Dana, though the street's average is 1,300.",
+      "g": "num",
+      "e": {
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Tim is asked for more words that begin with R or that have R as their third letter. He says: begin with R. Those just come more quickly to him.",
+      "g": "easy",
+      "e": {
+       "num": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "After two reports of a stolen bike this week, Mia thinks that bikes are stolen here every day. The list says four a year.",
+      "g": "easy",
+      "e": {
+       "num": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Each of two roommates says: I do most of the cleaning. Each remembers their own cleaning well and the other's hardly at all.",
+      "g": "easy",
+      "e": {
+       "num": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Nia works beside the band room and hears music all day. She plays nothing herself. She thinks that most students here play an instrument. It is 1 in 6.",
+      "g": "easy",
+      "e": {
+       "num": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Ana says red cars are more common than gray ones. She can recall many red ones. A count shows three times as many gray ones.",
+      "g": "easy",
+      "e": {
+       "num": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Asked how often it rained on their trips, they say nearly always. The one trip with a flood comes up at once. The diary says 2 of 11.",
+      "g": "easy",
+      "e": {
+       "num": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A coach says that late goals decide most games. He names three he will never forget. In the records it is 6 of 50.",
+      "g": "easy",
+      "e": {
+       "num": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Kai counts from memory who arrives late: “It is always Jo.” He remembers Jo's loud entrances. The list shows that Pat is late more often.",
+      "g": "easy",
+      "e": {
+       "num": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Because the word is hard to spell, Lin remembers each time it came up. She thinks it is a common word. It stands on 1 page in 200.",
+      "g": "easy",
+      "e": {
+       "num": "mixes-the-pulls",
+       "feed": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Omar believes that he sleeps worse at full moon. He writes down each bad night with a full moon and no other nights.",
+      "g": "feed",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Rita thinks her new neighbor is unfriendly. When he greets her, she thinks: he only wants something.",
+      "g": "feed",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "To find out whether a shop is good, Max searches for “why this shop is great.”",
+      "g": "feed",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Two reports have the same flaw. Kim finds it only in the one that speaks against her view.",
+      "g": "feed",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Jon thinks the rule is even numbers. He tests 4, 10 and 22, gets yes three times, and is sure. He never tries 7.",
+      "g": "feed",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A detective is sure that it was the gardener. She asks each witness only: did you see the gardener near the house?",
+      "g": "feed",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Pia believes that her lucky pen helps. She remembers the three good tests with it and says that the bad one does not count.",
+      "g": "feed",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Ed is for the new road. He reads four articles for it to the end and stops after one line of the one against it.",
+      "g": "feed",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A teacher thinks that Ty does not listen. When Ty answers well, she calls it luck; when he errs, she says: you see.",
+      "g": "feed",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "like": "mixes-the-pulls"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Lou likes loud music in the morning. He says: surely most people here do. In a vote it is 3 of 20.",
+      "g": "like",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Asked to wear a silly hat for an hour, some say yes, some no. Those who say yes guess that most would; those who say no guess that few would.",
+      "g": "like",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Ines never reads the rules of a game first. “Nobody does,” she says. In her club half of them do.",
+      "g": "like",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Ben would hand in a found wallet at once. He guesses that 95 of 100 people would. His sister would wait for a day and guesses 40.",
+      "g": "like",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Zoe hates coconut. She plans the party cake without asking: everybody hates coconut.",
+      "g": "like",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "He would take the window seat. He writes in the plan that everyone wants a window. Most ask for the aisle.",
+      "g": "like",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Those who like the new timetable think that most of the school likes it. Those who dislike it think that most dislike it.",
+      "g": "like",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "Uma walks to work and thinks that most people in her office do. Of 60 people, 9 walk.",
+      "g": "like",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "Dev finds the test easy. He tells the teacher that it must have been easy for all. The average is 11 of 30 points.",
+      "g": "like",
+      "e": {
+       "num": "mixes-the-pulls",
+       "easy": "mixes-the-pulls",
+       "feed": "mixes-the-pulls"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-test-could-prove-you-wrong",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A hidden rule for rows of three numbers. 28, 30, 32 fits it. Your guess: each number is 2 more than the one before.",
+      "a": "25, 38, 52 – the answer is yes",
+      "no": {
+       "25, 38, 52 – the answer is no": "fits-the-guess",
+       "2, 4, 6 – the answer is yes": "tests-what-it-expects",
+       "2, 4, 6 – the answer is no": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A hidden rule for rows of three numbers. 26, 40, 36 fits it. Your guess: all three numbers are even.",
+      "a": "28, 60, 14 – the answer is no",
+      "no": {
+       "28, 60, 14 – the answer is yes": "tests-what-it-expects",
+       "14, 27, 30 – the answer is no": "fits-the-guess",
+       "14, 27, 30 – the answer is yes": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A hidden rule for rows of three numbers. 19, 7, 16 fits it. Your guess: all three numbers are less than 20.",
+      "a": "14, 9, 4 – the answer is no",
+      "no": {
+       "14, 9, 4 – the answer is yes": "tests-what-it-expects",
+       "18, 51, 60 – the answer is no": "fits-the-guess",
+       "18, 51, 60 – the answer is yes": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A hidden rule for rows of three numbers. 36, 48, 30 fits it. Your guess: all three can be divided by 3.",
+      "a": "13, 15, 46 – the answer is yes",
+      "no": {
+       "13, 15, 46 – the answer is no": "fits-the-guess",
+       "3, 42, 9 – the answer is yes": "tests-what-it-expects",
+       "3, 42, 9 – the answer is no": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A hidden rule for rows of three numbers. 25, 35, 15 fits it. Your guess: all three numbers end in 5.",
+      "a": "25, 45, 75 – the answer is no",
+      "no": {
+       "25, 45, 75 – the answer is yes": "tests-what-it-expects",
+       "23, 48, 13 – the answer is no": "fits-the-guess",
+       "23, 48, 13 – the answer is yes": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A hidden rule for rows of three numbers. 6, 11, 16 fits it. Your guess: each number is 5 more than the one before.",
+      "a": "7, 43, 27 – the answer is yes",
+      "no": {
+       "7, 43, 27 – the answer is no": "fits-the-guess",
+       "7, 12, 17 – the answer is yes": "tests-what-it-expects",
+       "7, 12, 17 – the answer is no": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A hidden rule for rows of three numbers. 7, 17, 27 fits it. Your guess: the numbers go up by equal steps.",
+      "a": "21, 33, 45 – the answer is no",
+      "no": {
+       "21, 33, 45 – the answer is yes": "tests-what-it-expects",
+       "17, 59, 80 – the answer is no": "fits-the-guess",
+       "17, 59, 80 – the answer is yes": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A hidden rule for rows of three numbers. 23, 24, 47 fits it. Your guess: the third number is the sum of the first two.",
+      "a": "15, 35, 50 – the answer is no",
+      "no": {
+       "15, 35, 50 – the answer is yes": "tests-what-it-expects",
+       "2, 24, 68 – the answer is no": "fits-the-guess",
+       "2, 24, 68 – the answer is yes": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A hidden rule for rows of three numbers. 33, 6, 9 fits it. Your guess: all three can be divided by 3.",
+      "a": "6, 27, 60 – the answer is no",
+      "no": {
+       "6, 27, 60 – the answer is yes": "tests-what-it-expects",
+       "20, 27, 47 – the answer is no": "fits-the-guess",
+       "20, 27, 47 – the answer is yes": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A hidden rule for rows of three numbers. 2, 40, 34 fits it. Your guess: all three numbers are even.",
+      "a": "10, 26, 55 – the answer is yes",
+      "no": {
+       "10, 26, 55 – the answer is no": "fits-the-guess",
+       "38, 4, 78 – the answer is yes": "tests-what-it-expects",
+       "38, 4, 78 – the answer is no": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A hidden rule for rows of three numbers. 23, 24, 43 fits it. Your guess: the numbers go up.",
+      "a": "34, 10, 25 – the answer is yes",
+      "no": {
+       "34, 10, 25 – the answer is no": "fits-the-guess",
+       "28, 37, 72 – the answer is yes": "tests-what-it-expects",
+       "28, 37, 72 – the answer is no": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A hidden rule for rows of three numbers. 16, 3, 10 fits it. Your guess: all three numbers are less than 20.",
+      "a": "11, 25, 56 – the answer is yes",
+      "no": {
+       "11, 25, 56 – the answer is no": "fits-the-guess",
+       "3, 17, 6 – the answer is yes": "tests-what-it-expects",
+       "3, 17, 6 – the answer is no": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A hidden rule for rows of three numbers. 22, 35, 40 fits it. Your guess: the numbers go up.",
+      "a": "15, 48, 77 – the answer is no",
+      "no": {
+       "15, 48, 77 – the answer is yes": "tests-what-it-expects",
+       "36, 54, 17 – the answer is no": "fits-the-guess",
+       "36, 54, 17 – the answer is yes": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A hidden rule for rows of three numbers. 7, 14, 28 fits it. Your guess: each number is twice the one before.",
+      "a": "40, 6, 5 – the answer is yes",
+      "no": {
+       "40, 6, 5 – the answer is no": "fits-the-guess",
+       "16, 32, 64 – the answer is yes": "tests-what-it-expects",
+       "16, 32, 64 – the answer is no": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A hidden rule for rows of three numbers. 8, 16, 32 fits it. Your guess: each number is twice the one before.",
+      "a": "13, 26, 52 – the answer is no",
+      "no": {
+       "13, 26, 52 – the answer is yes": "tests-what-it-expects",
+       "39, 29, 79 – the answer is no": "fits-the-guess",
+       "39, 29, 79 – the answer is yes": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A hidden rule for rows of three numbers. 2, 19, 21 fits it. Your guess: the third number is the sum of the first two.",
+      "a": "6, 20, 38 – the answer is yes",
+      "no": {
+       "6, 20, 38 – the answer is no": "fits-the-guess",
+       "30, 39, 69 – the answer is yes": "tests-what-it-expects",
+       "30, 39, 69 – the answer is no": "mixes-wide-and-narrow"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "An idea: this shop is always closed on Mondays.",
+      "a": "On a Monday it is open.",
+      "no": {
+       "On a Monday it is closed.": "fits-the-guess",
+       "On a Tuesday it is open.": "beside-the-idea"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "An idea: whenever I take my umbrella, it stays dry.",
+      "a": "I have the umbrella, and it rains.",
+      "no": {
+       "I have the umbrella, and it stays dry.": "fits-the-guess",
+       "I have no umbrella, and it rains.": "beside-the-idea"
+      }
+     },
+     {
+      "id": "i43",
+      "show": "An idea: all swans on this lake are white.",
+      "a": "A black swan lands on the lake.",
+      "no": {
+       "Ten more white swans land there.": "fits-the-guess",
+       "A black goose lands on the lake.": "beside-the-idea"
+      }
+     },
+     {
+      "id": "i44",
+      "show": "An idea: bus 12 is always late.",
+      "a": "Bus 12 comes on time.",
+      "no": {
+       "Bus 12 comes ten minutes late.": "fits-the-guess",
+       "Bus 14 comes on time.": "beside-the-idea"
+      }
+     },
+     {
+      "id": "i45",
+      "show": "An idea: Jo never answers on the same day.",
+      "a": "A note from this morning is answered at noon.",
+      "no": {
+       "A note from Monday is answered on Friday.": "fits-the-guess",
+       "A note from Jo comes on Friday.": "beside-the-idea"
+      }
+     },
+     {
+      "id": "i46",
+      "show": "An idea: every number that 4 divides ends in 4 or 8.",
+      "a": "4 divides 12, and it ends in 2.",
+      "no": {
+       "4 divides 28, and it ends in 8.": "fits-the-guess",
+       "4 does not divide 22, and it ends in 2.": "beside-the-idea"
+      }
+     },
+     {
+      "id": "i47",
+      "show": "An idea: nobody in the club plays the drums.",
+      "a": "Uma from the club plays the drums.",
+      "no": {
+       "Omar from the club plays the flute.": "fits-the-guess",
+       "Rita, who is not in the club, plays the drums.": "beside-the-idea"
+      }
+     },
+     {
+      "id": "i48",
+      "show": "An idea: beans grow taller with this plant food.",
+      "a": "Beans without it grow just as tall.",
+      "no": {
+       "Beans without it stay shorter.": "fits-the-guess",
+       "Beans with it have more leaves.": "beside-the-idea"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-groups-one-question",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "a first number",
+      "p": "write two slips. Slip 1: Is Mount Everest higher or lower than 2,000 feet? How high do you think it is? Slip 2: the same with 45,500 feet",
+      "d": "half of the people get slip 1, half slip 2, by drawing lots; nobody sees that there are two",
+      "m": "compare the middle guess of each group",
+      "r": "with several thousand people the averages were about 12,000 and 35,000 feet; the mountain is about 29,000 feet high"
+     },
+     {
+      "k": "a guess about others",
+      "p": "ask each person: a shop offers you 5 dollars off if it may film you while you shop; would you agree? how many of 100 people would agree?",
+      "d": "everybody writes both answers down before anybody speaks",
+      "m": "compare the guesses of the yes people with those of the no people",
+      "r": "with 7,205 people and a like story, those who agreed guessed 69 in 100, the others 43"
+     },
+     {
+      "k": "a number in the question",
+      "p": "write two slips. Slip 1: Is it farther or less far than 1,500 miles from San Francisco to New York? How far? Slip 2: the same with 6,000 miles",
+      "d": "draw lots who gets which slip",
+      "m": "compare the middle guess of each group",
+      "r": "in the big study the averages were about 2,900 and 4,000 miles; by air it is about 2,600"
+     }
+    ]
+   },
+   "materials": "paper slips, a bag for the lots, six or more people you know who agree to take part; alone: read the results on the card and draw them as two columns",
+   "setup": "a trial about {k}: {p}",
+   "ask": "say beforehand what you expect, and what result would speak against it | {d} | collect the answers without names | {m} | then tell everybody what the trial was about; who does not want their answer used gets it back | compare with the big study: {r} | write two sentences: what your numbers show, and what so few people cannot show",
+   "watch": [
+    {
+     "see": "there is no difference between your groups",
+     "means": "that is common with six or ten people",
+     "next": "write it down all the same; hiding it would be collecting only what fits"
+    },
+    {
+     "see": "there is a big difference",
+     "means": "it fits the big study, but with so few people chance can do that too",
+     "next": "say: my trial points the same way"
+    },
+    {
+     "see": "somebody knows the true height or distance",
+     "means": "a number that one knows cannot be pulled much",
+     "next": "note it; choose another question for that person"
+    },
+    {
+     "see": "somebody feels tricked",
+     "means": "being pulled is no sign of being stupid; it happens to most",
+     "next": "say so, and let them run the trial with you"
+    }
+   ],
+   "safety": "only people you know, only with their yes, no names on the slips, and no questions about body, money, family or faith"
+  },
+  {
+   "id": "impression-or-count",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "R",
+      "w": "red, road, run",
+      "x": "car, for, more, part"
+     },
+     {
+      "l": "N",
+      "w": "now, new, night",
+      "x": "can, hand, line, want"
+     },
+     {
+      "l": "L",
+      "w": "long, let, love",
+      "x": "all, tell, only, help"
+     },
+     {
+      "l": "V",
+      "w": "very, voice, visit",
+      "x": "give, have, live, seven"
+     }
+    ]
+   },
+   "materials": "one printed page of a book or a long article, paper and pencil",
+   "setup": "the letter is {l}. Are there more words that begin with {l}, or more with {l} as the third letter?",
+   "ask": "write your guess in five seconds | find as many of each kind as you can in one minute: which kind came more easily? | now count on the page, only words of three letters or more: begins with {l} like {w}; third letter {l} like {x} | compare the count with your guess | say in one sentence why the one kind comes to mind more easily | choose something else you believe is always so or never so, and plan how you would count it for a week",
+   "watch": [
+    {
+     "see": "the count goes against the guess",
+     "means": "that is the usual result for these letters",
+     "next": "which did you trust while guessing: the number, or the ease?"
+    },
+    {
+     "see": "the count agrees with the guess",
+     "means": "one page can do that",
+     "next": "count a second page from another book"
+    },
+    {
+     "see": "counts are both tiny",
+     "means": "the page is too short for a rare letter",
+     "next": "take three pages, or put your counts together with a partner"
+    },
+    {
+     "see": "finds an own always that turns out to be sometimes",
+     "means": "the memory kept the striking days",
+     "next": "say the number from now on, not always"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "plane crashes seem likelier because the news shows them": "the study of 1978 behind this was tested again with newer data and pooled data; dramatic causes were not overrated as a rule (Pachur 2024); it leaves the page",
+  "corrections make people believe the error more (backfire)": "did not hold up in large studies",
+  "does knowing about a bias protect you": "said with care; no number",
+  "other biases by name": "only the four whose studies were opened"
+ },
+ "sources": [
+  "https://uni-potsdam.de/fileadmin/projects/krahe-sozialpsychologie/images/pdf/ML2.manuscript.pdf",
+  "https://escholarship.org/content/qt6gp475nf/qt6gp475nf.pdf",
+  "https://www.lesswrong.com/posts/eXwpbnSeRHTahvJAx/is-anchoring-a-reliable-cognitive-bias",
+  "https://forrt.org/flora-replication-atlas/doi/10.1016/0010-0285(73)90033-9/",
+  "https://www.eurekalert.org/news-releases/1044969",
+  "https://en.wikipedia.org/wiki/Confirmation_bias"
+ ],
+ "lines": {
+  "pull": "what pulls the judgment off here?",
+  "pull.num": "anchoring: the pull of a first number",
+  "pull.easy": "availability: what comes to mind easily seems frequent",
+  "pull.feed": "confirmation bias: only what fits is collected",
+  "pull.like": "false consensus: others are taken to be like oneself",
+  "pull.r1": "the first number heard sets the place where the thinking starts",
+  "pull.r2": "the number in the question pulled the estimates",
+  "pull.r3": "the 900 was no information, but her guess moved to it",
+  "pull.r4": "the number that stands there is the starting point",
+  "pull.r5": "the first small products pull the estimate down",
+  "pull.r6": "the 9 pulled her number up",
+  "pull.r7": "he moved a little way from the first number and stopped",
+  "pull.r8": "the year in the question became the center of the guesses",
+  "pull.r9": "she measures against the first number, not against the average",
+  "pull.r10": "quick to find is not the same as frequent",
+  "pull.r11": "two fresh cases came to mind and stood in for the count",
+  "pull.r12": "your own work comes to mind more easily",
+  "pull.r13": "the players are the ones she hears and remembers",
+  "pull.r14": "red ones stick in the mind, gray ones do not",
+  "pull.r15": "the striking trip came to mind first and seemed typical",
+  "pull.r16": "unforgettable is not frequent",
+  "pull.r17": "loud entrances are easy to recall",
+  "pull.r18": "the trouble made it easy to recall, not frequent",
+  "pull.r19": "he collects only what fits; good nights at full moon are never counted",
+  "pull.r20": "even the greeting is read so that it fits the belief",
+  "pull.r21": "the search can only bring one side",
+  "pull.r22": "she looks harder at what she does not like",
+  "pull.r23": "he tested only what his idea allows",
+  "pull.r24": "the question can turn up only one name",
+  "pull.r25": "the case that does not fit is thrown out",
+  "pull.r26": "he feeds the view that he has already",
+  "pull.r27": "both results are read as support",
+  "pull.r28": "he took his own choice as a sign of what others choose",
+  "pull.r29": "each side takes its own answer for the usual one",
+  "pull.r30": "what she does herself seems to her what all do",
+  "pull.r31": "both guesses lean toward what they would do themselves",
+  "pull.r32": "she takes her own taste for that of all",
+  "pull.r33": "he guessed from his own wish",
+  "pull.r34": "the same school, two guesses, each like the person who guesses",
+  "pull.r35": "she took her own way for the usual one",
+  "pull.r36": "he judged the others by himself",
+  "rule.i1": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it?",
+  "rule.i1.why": "the guess forbids 25, 38, 52, and the rule allows it; so the rule is wider than the guess",
+  "rule.i2": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it?",
+  "rule.i2.why": "the guess allows 28, 60, 14, and the rule forbids it; so the rule is narrower than the guess",
+  "rule.i3": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it?",
+  "rule.i3.why": "the guess allows 14, 9, 4, and the rule forbids it; so the rule is narrower than the guess",
+  "rule.i4": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it?",
+  "rule.i4.why": "the guess forbids 13, 15, 46, and the rule allows it; so the rule is wider than the guess",
+  "rule.i5": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it?",
+  "rule.i5.why": "the guess allows 25, 45, 75, and the rule forbids it; so the rule is narrower than the guess",
+  "rule.i6": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it?",
+  "rule.i6.why": "the guess forbids 7, 43, 27, and the rule allows it; so the rule is wider than the guess",
+  "rule.i9": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it?",
+  "rule.i9.why": "the guess allows 21, 33, 45, and the rule forbids it; so the rule is narrower than the guess",
+  "rule.i11": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it?",
+  "rule.i11.why": "the guess allows 15, 35, 50, and the rule forbids it; so the rule is narrower than the guess",
+  "rule.i12": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it?",
+  "rule.i12.why": "the guess allows 6, 27, 60, and the rule forbids it; so the rule is narrower than the guess",
+  "rule.i13": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it?",
+  "rule.i13.why": "the guess forbids 10, 26, 55, and the rule allows it; so the rule is wider than the guess",
+  "rule.i14": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it?",
+  "rule.i14.why": "the guess forbids 34, 10, 25, and the rule allows it; so the rule is wider than the guess",
+  "rule.i15": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it?",
+  "rule.i15.why": "the guess forbids 11, 25, 56, and the rule allows it; so the rule is wider than the guess",
+  "rule.i16": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it?",
+  "rule.i16.why": "the guess allows 15, 48, 77, and the rule forbids it; so the rule is narrower than the guess",
+  "rule.i18": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it?",
+  "rule.i18.why": "the guess forbids 40, 6, 5, and the rule allows it; so the rule is wider than the guess",
+  "rule.i21": "Suppose the hidden rule allows fewer rows than your guess does. Which test and answer would show it?",
+  "rule.i21.why": "the guess allows 13, 26, 52, and the rule forbids it; so the rule is narrower than the guess",
+  "rule.i23": "Suppose the hidden rule allows more rows than your guess does. Which test and answer would show it?",
+  "rule.i23.why": "the guess forbids 6, 20, 38, and the rule allows it; so the rule is wider than the guess",
+  "rule.i41": "which case would show that the idea is wrong?",
+  "rule.i41.why": "the idea speaks of Mondays and says closed; an open Monday breaks it",
+  "rule.i42": "which case would show that the idea is wrong?",
+  "rule.i42.why": "the idea speaks of days with the umbrella; rain on such a day breaks it",
+  "rule.i43": "which case would show that the idea is wrong?",
+  "rule.i43.why": "the idea speaks of swans; one that is not white breaks it",
+  "rule.i44": "which case would show that the idea is wrong?",
+  "rule.i44.why": "the idea speaks of bus 12 and says always; one time on time breaks it",
+  "rule.i45": "which case would show that the idea is wrong?",
+  "rule.i45.why": "the idea says never; one answer on the same day breaks it",
+  "rule.i46": "which case would show that the idea is wrong?",
+  "rule.i46.why": "the idea speaks of numbers that 4 divides; 12 is one and ends in 2",
+  "rule.i47": "which case would show that the idea is wrong?",
+  "rule.i47.why": "the idea speaks of people in the club; one drummer among them breaks it",
+  "rule.i48": "which case would show that the idea is wrong?",
+  "rule.i48.why": "the idea compares height with and without; equal height speaks against it"
+ }
+}

@@ -1,0 +1,976 @@
+{
+ "topic": "pronoun-case-usage",
+ "learner": "self",
+ "understand": {
+  "job": "the job of the pronoun in its own small part of the sentence decides: subject: I, he, she, we, they, who; object: me, him, her, us, them, whom",
+  "own": "look only at its own part: Ask whoever knows; whoever is the subject of knows, although it follows ask",
+  "lift": "words such as I think or they say can stand in between; lift them out: the man who (I think) won",
+  "than": "after than, finishing the sentence shows two meanings: She trusts Leo more than I do; She trusts Leo more than she trusts me",
+  "extra": "between you and I and whom I think won come from trying to be extra correct",
+  "guides": "than me and it is me are normal English for most people, and many guides accept them; strict school books ask for than I; who instead of whom is normal in talk; after a preposition formal English keeps whom: to whom"
+ },
+ "can": {
+  "who": {
+   "claim": "produce",
+   "does": "chooses who or whom by its job in its own part"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "checks both the word and the reason that somebody gives"
+  },
+  "than": {
+   "claim": "explain",
+   "does": "finds the two meanings behind a short comparison"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "explains why whom is not simply the finer word"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "follows-the-preposition": {
+   "looks": "chooses whom because about or to stands before it",
+   "suggests": "may look at the word before, or at I think, and not at the job in its own part",
+   "next": "lift out I think or they say, cover all up to the gap: who does the next verb?"
+  },
+  "drops-whom": {
+   "looks": "chooses who where formal English has whom",
+   "suggests": "may never use whom in talk, and most people do not",
+   "next": "put him in: to him, so to whom"
+  },
+  "trusts-the-reason": {
+   "looks": "accepts a right word with a false reason",
+   "suggests": "may check only the word",
+   "next": "use the same reason on another sentence: does it still work?"
+  },
+  "trusts-the-sound": {
+   "looks": "accepts a wrong word that sounds fine or polite",
+   "suggests": "may go by the sound of the pair",
+   "next": "leave the other person out and listen"
+  },
+  "doubts-a-right-word": {
+   "looks": "calls a right word wrong",
+   "suggests": "may think that I or whom is always finer",
+   "next": "leave the other person out and listen"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-in-its-own-part",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "groups": {
+     "o": "who",
+     "m": "whom"
+    },
+    "items": [
+     {
+      "t": "We argued about ___ should pay.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Nobody agreed on ___ had won.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The story is about ___ gets the last seat.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "She is the swimmer ___ I think will win.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "This is the man ___ they say found the ring.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "We need a guide ___ we know speaks Arabic.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "It depends on ___ comes first.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Ana is the one ___ everybody hoped would sing.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "I have no idea ___ sent these plums.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      }
+     },
+     {
+      "t": "They were surprised by ___ turned up.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The woman ___ repaired our roof keeps bees.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      }
+     },
+     {
+      "t": "Ask the girl ___ you believe saw it.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Think about ___ will read your letter.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The players ___ the coach said were ready went on.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The reward goes to the person ___ finds the dog.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      }
+     },
+     {
+      "t": "There was a quarrel over ___ broke the jug.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "He is the only cook ___ has never burned the rice.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      }
+     },
+     {
+      "t": "We talked with a man ___ claimed to be a king.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      }
+     },
+     {
+      "t": "The boy ___ my aunt thinks is so polite threw the ball.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Her question was about ___ owns the river.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "I wonder ___ taught him to whistle.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      }
+     },
+     {
+      "t": "Leo, ___ I am sure knows the way, will lead.",
+      "g": "o",
+      "e": {
+       "m": "follows-the-preposition"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The friend to ___ I wrote never answered.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "The runner behind ___ I finished was my cousin.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "With ___ did the queen dance?",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "The people for ___ we cooked had already left.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "To ___ does this coat belong?",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "The aunt from ___ I got the ring lives in Rome.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "She has two brothers, both of ___ are bakers.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "About ___ is this song?",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "The boy next to ___ I sat never spoke.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "We met four sailors, none of ___ could swim.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "By ___ was the letter signed?",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "The neighbor against ___ they played chess always won.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "From ___ did you hear that?",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "The twins, one of ___ is deaf, both sign well.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "He is a man in ___ everybody trusts.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "At ___ are they laughing?",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "The teacher without ___ I would have given up has moved.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "She thanked the nurse, beside ___ stood a tall man.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "For ___ is the third plate?",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "The poet after ___ our street is named was born here.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "We had six guests, most of ___ stayed until midnight.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     },
+     {
+      "t": "The people among ___ she grew up speak three languages.",
+      "g": "m",
+      "e": {
+       "o": "drops-whom"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "right-word-right-reason",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reason",
+    "groups": {
+     "a": "word and reason are right",
+     "r": "right word, wrong reason",
+     "w": "the word is wrong"
+    },
+    "items": [
+     {
+      "t": "“Between you and ME”\nThe reason: it follows “between,” so it is an object.",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“Sam and I left.”\nThe reason: alone it is “I left.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“They invited Ana and HIM.”\nThe reason: alone it is “invited him.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“WE runners were cold.”\nThe reason: without “runners” it is “we were cold.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“The prize went to US twins.”\nThe reason: without “twins” it is “to us.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“She is faster than I am.”\nThe reason: “I” is the subject of “am.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“Give it to WHOEVER asks.”\nThe reason: it is the subject of “asks.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“He and SHE cook.”\nThe reason: alone it is “she cooks.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“The dog barked at Leo and ME.”\nThe reason: alone it is “barked at me.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“To WHOM did you write?”\nThe reason: it is the object of “to.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“My aunt and THEY agree.”\nThe reason: alone it is “they agree.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“It was hard for Mei and HER.”\nThe reason: alone it is “for her.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“The twins and WE sing.”\nThe reason: alone it is “we sing.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“He looked behind Omar and THEM.”\nThe reason: alone it is “behind them.”",
+      "g": "a",
+      "e": {
+       "r": "wrong-group",
+       "w": "doubts-a-right-word"
+      }
+     },
+     {
+      "t": "“Between you and ME”\nThe reason: “me” is always more modest than “I.”",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Sam and I left.”\nThe reason: “I” is always right after “and.”",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“They invited Ana and HIM.”\nThe reason: “him” must come last in a pair.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“WE runners were cold.”\nThe reason: “we” is the word for more than one.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“To WHOM did you write?”\nThe reason: “whom” is the polite form.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“He and SHE cook.”\nThe reason: “she” matches “he.”",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Give it to Leo and ME.”\nThe reason: “me” is the right word after “and.”",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“WHO called?”\nThe reason: “who” always stands first.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“She sat near HIM.”\nThe reason: “him” is used for people nearby.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“My aunt and THEY agree.”\nThe reason: “they” is for people we do not know.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“Dad drove Ana and ME.”\nThe reason: “me” is used when you do nothing.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“The gift is for HER.”\nThe reason: “her” shows that she owns it.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“Leo is older than I am.”\nThe reason: “I” sounds better at the end.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“It was sent to US all.”\nThe reason: “us” is the word for a group.",
+      "g": "r",
+      "e": {
+       "a": "trusts-the-reason",
+       "w": "doubts-a-right-word"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“Between you and I”\nThe reason: “I” is the formal word.",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“Give it to Ana and I.”\nThe reason: a pair takes “I.”",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“HIM and Sam left early.”\nThe reason: alone it is “him who left.”",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“US runners were cold.”\nThe reason: “us” stands before a noun.",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“They saw Leo and SHE.”\nThe reason: alone it is “she.”",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“WHOM called you?”\nThe reason: it is the object of “called.”",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“The letter was for my sister and I.”\nThe reason: “my sister” comes first.",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Ask WHOMEVER knows.”\nThe reason: it is the object of “ask.”",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“Ana and HER sing well.”\nThe reason: “her” matches “Ana.”",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“It was a gift from Omar and THEY.”\nThe reason: “they” is for two or more.",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“The man WHOM I think won is here.”\nThe reason: it is the object of “think.”",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“Behind Mei and HE stood a goat.”\nThe reason: it is the subject of “stood.”",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“My cousin and ME built it.”\nThe reason: “me” is modest.",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“The guards let Rosa and I in.”\nThe reason: “Rosa and I” belong together.",
+      "g": "w",
+      "e": {
+       "a": "trusts-the-sound",
+       "r": "trusts-the-sound"
+      },
+      "w": "w28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-ends-one-start",
+   "can": "than",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Ana trusts Leo more than me.",
+      "a": "Ana trusts Leo more than she trusts me.",
+      "b": "Ana trusts Leo more than I trust him."
+     },
+     {
+      "s": "The dog likes my brother better than me.",
+      "a": "The dog likes him better than it likes me.",
+      "b": "The dog likes him better than I do."
+     },
+     {
+      "s": "Mei calls Grandma more often than him.",
+      "a": "Mei calls Grandma more often than she calls him.",
+      "b": "Mei calls Grandma more often than he does."
+     },
+     {
+      "s": "I know that song as well as her.",
+      "a": "I know the song, and I know her just as well.",
+      "b": "I know that song as well as she does."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "read: {s}",
+   "ask": "find two things it can mean, and write each out in full | one: {a} | the other: {b} | draw a small arrow for each: who does it, to whom? | strict school books keep than me for the first and ask for than I for the second; in talk most people say than me for both, and many guides accept it | so in writing: finish the sentence, then nobody has to guess | write a message of your own that could cause a quarrel in this way, then mend it",
+   "watch": [
+    {
+     "see": "finds only one meaning",
+     "means": "the likely one hides the other",
+     "next": "ask: who could be jealous here?"
+    },
+    {
+     "see": "says than me is always wrong",
+     "means": "an old school rule; many guides do not share it",
+     "next": "the test is whether the reader can tell what you mean"
+    },
+    {
+     "see": "writes than I and stops",
+     "means": "right in a strict school book, though it sounds stiff to many",
+     "next": "add am or do: more than I do"
+    },
+    {
+     "see": "does not know which one the writer meant",
+     "means": "nobody can know; that is the point",
+     "next": "ask the writer, or finish it for them"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "whom-is-not-a-tie",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Whom is calling, please?",
+      "m": "who",
+      "g": "who is the subject of is calling"
+     },
+     {
+      "l": "I voted for the man whom I think will win.",
+      "m": "who",
+      "g": "lift out I think: who will win"
+     },
+     {
+      "l": "We will take whomever comes first.",
+      "m": "whoever",
+      "g": "whoever is the subject of comes"
+     },
+     {
+      "l": "The girl whom sold me the bike has moved.",
+      "m": "who",
+      "g": "who is the subject of sold"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a friend wrote in a formal letter: {l}",
+   "ask": "the friend says: whom is like a tie, you put it on when it is formal | explain in a short message what is right in that and what is not | your proof: {g}; so here it must be {m} | give your friend a test that works each time: put he or him in the place | then write one formal sentence where whom is right, with a small word such as to, for or with before it | say also when you would write who in its place: in a message to a friend nearly everybody does",
+   "watch": [
+    {
+     "see": "tells the friend that whom is dead",
+     "means": "in talk nearly so; in formal writing after to, for and with it lives on",
+     "next": "find one sentence in a law, a speech or an old song"
+    },
+    {
+     "see": "puts he or him in the wrong part",
+     "means": "may take the whole sentence",
+     "next": "cut out only the part that begins with who"
+    },
+    {
+     "see": "laughs at the friend",
+     "means": "the mistake comes from care",
+     "next": "begin the message with what the friend got right"
+    },
+    {
+     "see": "the test fails with she and her",
+     "means": "her can be two things",
+     "next": "take he and him, or they and them"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "pairs one at a time": "pronoun-case has the game and the card",
+  "than me against than I, it is me": "guides differ; card only, not scored",
+  "whom without a small word before it (the man whom I met)": "many guides accept who; not scored",
+  "myself for me": "pronoun-types-and-usage"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Who_(pronoun)",
+  "https://en.wikipedia.org/wiki/English_personal_pronouns"
+ ],
+ "lines": {
+  "who": "which one does formal school English ask for?",
+  "who.o": "it is the subject of the verb in its own part: he or they would fit there",
+  "who.m": "It is the object of the preposition, the small word before it. “Him” or “them” would fit there.",
+  "who.w1": "about governs the whole part; inside it, who is the subject of should pay",
+  "who.w2": "inside its part it is the subject of had won",
+  "who.w3": "inside its part it is the subject of gets",
+  "who.w4": "lift out I think: who will win",
+  "who.w5": "lift out they say: who found the ring",
+  "who.w6": "lift out we know: who speaks Arabic",
+  "who.w7": "inside its part it is the subject of comes",
+  "who.w8": "lift out everybody hoped: who would sing",
+  "who.w9": "inside its part it is the subject of turned up",
+  "who.w10": "lift out you believe: who saw it",
+  "who.w11": "inside its part it is the subject of will read",
+  "who.w12": "lift out the coach said: who were ready",
+  "who.w13": "inside its part it is the subject of broke",
+  "who.w14": "lift out my aunt thinks: who is so polite",
+  "who.w15": "inside its part it is the subject of owns",
+  "who.w16": "lift out I am sure: who knows the way",
+  "reason": "somebody explains the word in capitals, for a formal text; what do you say?",
+  "reason.a": "leave the other person out, or finish the sentence: the word fits, and the reason names its job",
+  "reason.r": "the word fits, but the reason would fail in another sentence",
+  "reason.w": "leave the other person out: the other form is needed",
+  "reason.w1": "the word is right because it follows between; modesty decides nothing",
+  "reason.w2": "right, because I is the subject; after to it would be to Sam and me",
+  "reason.w3": "right, because him is the object of invited; the place in the pair decides nothing",
+  "reason.w4": "right, because it is the subject; us is also for more than one",
+  "reason.w5": "right, because it follows to; whom left? would be just as wrong when polite",
+  "reason.w6": "right, because she is a subject; I saw him and her shows the pair changing together",
+  "reason.w7": "right, because of to; in Leo and I sing it is I after and",
+  "reason.w8": "right, because it is the subject; whom can stand first too: Whom did she call?",
+  "reason.w9": "right, because it follows near as its object; nearness decides nothing",
+  "reason.w10": "right, because it is the subject of agree",
+  "reason.w11": "right, because it is the object of drove; in I was driven, I do nothing either and I is right",
+  "reason.w12": "right, because it follows for; owning decides nothing",
+  "reason.w13": "right, because it is the subject of am",
+  "reason.w14": "right, because it follows to; we is for a group too",
+  "reason.w15": "between takes an object: between you and me",
+  "reason.w16": "alone it is to me, so to Ana and me",
+  "reason.w17": "alone it is he left",
+  "reason.w18": "without runners it is we were cold",
+  "reason.w19": "alone it is saw her",
+  "reason.w20": "it is the subject of called: he called, so who",
+  "reason.w21": "the order is fine; alone it is for me",
+  "reason.w22": "inside its part it is the subject of knows: whoever",
+  "reason.w23": "alone it is she sings",
+  "reason.w24": "alone it is from them",
+  "reason.w25": "lift out I think: who won",
+  "reason.w26": "the goat is the subject; behind takes an object: behind him",
+  "reason.w27": "in a formal report it is I, since alone it is I built it; in talk many people say me",
+  "reason.w28": "alone it is let me in"
+ }
+}

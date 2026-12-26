@@ -1,0 +1,915 @@
+{
+ "topic": "auxiliary-verbs-and-modality",
+ "learner": "self",
+ "understand": {
+  "help": "a helping verb stands before another verb: is running, has eaten, does not know; can, may, must, should, will, would, might, could, shall are modal verbs: helping verbs with a shade of meaning",
+  "form": "after them comes the base form: she can swim; no “-s”, no “to”; have to and ought to are different: they have to",
+  "three": "they speak about being able (she can swim), about what is allowed or required (you may go), or about how sure one is (it may rain)",
+  "scene": "the same word can do several of these jobs; the scene decides: He must be home by ten; He must be home, the light is on",
+  "not": "must not: it is forbidden; do not have to: it is not needed, but you may",
+  "back": "looking back: must have, may have, cannot have tell how sure one is about the past"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells which of three jobs the word does in this scene"
+  },
+  "follow": {
+   "claim": "explain",
+   "does": "says what follows from a rule or a guess"
+  },
+  "charter": {
+   "claim": "transfer",
+   "does": "writes rules with the right strength"
+  },
+  "guess": {
+   "claim": "produce",
+   "does": "says how sure one is, and why"
+  }
+ },
+ "errors": {
+  "goes-by-the-word": {
+   "looks": "goes by the word and not by the scene",
+   "suggests": "may have learned one sense for each word",
+   "next": "say it in other words: is able to, is allowed to, or probably?"
+  },
+  "rule-read-as-guess": {
+   "looks": "takes a rule for a guess",
+   "suggests": "may think of the weather kind of may and must",
+   "next": "who could be angry if it is not done? then it is a rule"
+  },
+  "guess-read-as-rule": {
+   "looks": "takes a guess for a rule",
+   "suggests": "may know must best from rules",
+   "next": "look for a clue in the sentence: the light is on"
+  },
+  "must-not-is-need-not": {
+   "looks": "mixes up forbidden and not needed",
+   "suggests": "very common; other languages build it in another way",
+   "next": "may I do it all the same? then it is only not needed"
+  },
+  "too-sure": {
+   "looks": "makes it surer or stronger than it is",
+   "suggests": "may skip the modal verb",
+   "next": "put them on a line: might, may, should, must"
+  },
+  "not-sure-enough": {
+   "looks": "makes it weaker than it is",
+   "suggests": "may take must as a polite word",
+   "next": "put them on a line: might, may, should, must"
+  }
+ },
+ "tasks": [
+  {
+   "id": "able-allowed-or-likely",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "a": "ability: somebody can do it",
+     "r": "obligation, permission or advice",
+     "s": "probability: how sure the speaker is"
+    },
+    "items": [
+     {
+      "t": "My little cousin CAN swim across the lake.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "At four, she COULD read without help.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "I CANNOT lift this box; it is too heavy.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "From the tower you CAN see the sea.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "He COULD not sleep because of the noise.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "Owls CAN turn their heads very far.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "My grandmother COULD dance on a rope.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "She CAN hold her breath for a minute.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "The old man CAN still name each star.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "I CANNOT hear you; the train is too loud.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "This crane CAN lift ten tons.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "He tried hard, but he COULD not open the jar.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "CAN you whistle with two fingers?",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "Once he COULD run a mile in six minutes.",
+      "g": "a",
+      "e": {
+       "r": "goes-by-the-word",
+       "s": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "You MUST show your ticket at the gate.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "Visitors MAY take pictures, but not with a flash.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "You CANNOT park here; it is a bus stop.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "“You MUST be home by ten,” says her mother.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "Players MAY use only one hand.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "CAN I go now, or is there more homework?",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "Guests MUST NOT feed the seals.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "You MAY leave the table when all have finished.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "The rules say that nobody MAY enter twice.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "You SHOULD thank your aunt for the gift.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "“Members CAN bring one friend for free,” says the card.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "Drivers MUST stop at a red light.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "Each pupil MAY borrow three books.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "You SHOULD NOT read other people’s letters.",
+      "g": "r",
+      "e": {
+       "a": "goes-by-the-word",
+       "s": "rule-read-as-guess"
+      }
+     },
+     {
+      "t": "The light is on, so she MUST be home.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "Take a coat: it MAY rain.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "That CANNOT be Leo; he is in Peru.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "She MIGHT come later, but do not wait.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "You have walked all day; you MUST be tired.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "The bus left at noon, so it SHOULD be here soon.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "The ring is gone; it MAY have rolled under the bed.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "Nobody answers. They COULD be in the garden.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "This MUST be the place: here is the green door.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "He MAY know the answer; let us ask.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "The plate is empty, so the dog MUST have been here.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "It CANNOT be noon yet; the bell has not rung.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "The clouds are thin, so it SHOULD be dry tomorrow.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     },
+     {
+      "t": "Do not worry: she MIGHT have missed the train.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-word",
+       "r": "guess-read-as-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows-from-it",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "follow",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You do not have to bring food.",
+      "a": "Food is welcome, but not needed.",
+      "no": {
+       "Food is forbidden.": "must-not-is-need-not",
+       "Everybody has to bring some food with them.": "too-sure"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You must not bring food.",
+      "a": "No food may come in with you, not even an apple.",
+      "no": {
+       "Food is not needed, but you may bring it.": "must-not-is-need-not",
+       "It would be nicer without food.": "not-sure-enough"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Dogs may come in.",
+      "a": "Dogs are allowed.",
+      "no": {
+       "Each visitor needs a dog.": "too-sure",
+       "Dogs are only allowed to wait outside.": "must-not-is-need-not"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ana might be in the library.",
+      "a": "She is there or somewhere else.",
+      "no": {
+       "She is there.": "too-sure",
+       "She has permission to be there.": "guess-read-as-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The lamp is warm, so somebody must have been here.",
+      "a": "The speaker feels quite sure.",
+      "no": {
+       "Somebody had a duty to come.": "guess-read-as-rule",
+       "The speaker has seen the person.": "too-sure"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You should wear a hat.",
+      "a": "It is good advice, and you decide for yourself if you follow it.",
+      "no": {
+       "You will be sent home without one.": "too-sure",
+       "You are not allowed to wear a hat in there.": "must-not-is-need-not"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Members must sign the book.",
+      "a": "Whoever is a member has to sign.",
+      "no": {
+       "A member may sign or leave it.": "not-sure-enough",
+       "Only members are able to write in it.": "goes-by-the-word"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You need not wait for me.",
+      "a": "You can go, or wait if you like.",
+      "no": {
+       "You are not allowed to wait for me here.": "must-not-is-need-not",
+       "You have to go at once.": "too-sure"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "He cannot have taken the key; he was at sea.",
+      "a": "He did not take it.",
+      "no": {
+       "He was not allowed to take it.": "guess-read-as-rule",
+       "He may have taken it.": "not-sure-enough"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "It may snow tonight.",
+      "a": "Snow is possible, and so is a night without any snow.",
+      "no": {
+       "Snow is certain.": "too-sure",
+       "Snow is very unlikely, so forget about it.": "not-sure-enough"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "No one may touch the statue.",
+      "a": "Touching it is forbidden.",
+      "no": {
+       "Nobody is strong enough to touch it.": "goes-by-the-word",
+       "Some people might touch it, others will not.": "rule-read-as-guess"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You may take two apples.",
+      "a": "One apple is fine as well.",
+      "no": {
+       "Two apples have to be taken.": "too-sure",
+       "You might find two apples somewhere.": "rule-read-as-guess"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The keys could be in the car.",
+      "a": "It is worth a look, but they may be elsewhere.",
+      "no": {
+       "They are in the car.": "too-sure",
+       "They cannot be anywhere else.": "too-sure"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You must be joking!",
+      "a": "The speaker does not believe it.",
+      "no": {
+       "The speaker orders a joke.": "guess-read-as-rule",
+       "The speaker did not hear it.": "not-sure-enough"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Children under six do not have to pay.",
+      "a": "A small child gets in free.",
+      "no": {
+       "Children under six are not let in.": "must-not-is-need-not",
+       "Children under six pay half.": "not-sure-enough"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "I am still waiting. The train should be here by now.",
+      "a": "The speaker expected it to have come already.",
+      "no": {
+       "It is here.": "too-sure",
+       "It has no permission to be late.": "guess-read-as-rule"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Riders must not talk to the driver.",
+      "a": "Talking to the driver is not allowed.",
+      "no": {
+       "Riders may choose whether to talk.": "must-not-is-need-not",
+       "The driver is unable to hear them.": "goes-by-the-word"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "That could have been Mei, but I only saw a hat.",
+      "a": "The speaker is unsure who it was.",
+      "no": {
+       "It was Mei.": "too-sure",
+       "Mei had permission to wear the hat.": "guess-read-as-rule"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You can bring a friend.",
+      "a": "It is allowed, not required.",
+      "no": {
+       "You must not come alone.": "too-sure",
+       "You have at least one friend.": "goes-by-the-word"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Omar must have forgotten; he never comes late.",
+      "a": "It is a guess.",
+      "no": {
+       "Omar had to forget.": "guess-read-as-rule",
+       "Omar said that he forgot.": "too-sure"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "They may not have seen the sign.",
+      "a": "Perhaps they missed it.",
+      "no": {
+       "They were forbidden to look.": "guess-read-as-rule",
+       "They did not see it, that is certain.": "too-sure"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You had better ask first.",
+      "a": "Asking first is wise.",
+      "no": {
+       "You are better at asking than others.": "goes-by-the-word",
+       "You have asked already, before all others.": "too-sure"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Bags must be left at the desk.",
+      "a": "No bag goes further than the desk.",
+      "no": {
+       "A bag may be left there if you like.": "not-sure-enough",
+       "You have to bring a bag along.": "too-sure"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You do not have to finish the book.",
+      "a": "You may stop, or read to the end.",
+      "no": {
+       "You must stop now.": "must-not-is-need-not",
+       "You have not been able to finish it.": "not-sure-enough"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "She would help if she had time.",
+      "a": "She has no time now, or else she would do it.",
+      "no": {
+       "She is helping.": "too-sure",
+       "She does not want to help.": "goes-by-the-word"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "He may well win.",
+      "a": "The speaker finds it likely, but not certain.",
+      "no": {
+       "He will win, no doubt.": "too-sure",
+       "He is allowed to win.": "guess-read-as-rule"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Phones must be off during the test.",
+      "a": "A phone that is on breaks the rule.",
+      "no": {
+       "Each person has to own a phone.": "too-sure",
+       "It is better, but not required, to turn it off.": "not-sure-enough"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You cannot be hungry; you just ate six pancakes.",
+      "a": "The speaker does not believe it.",
+      "no": {
+       "You are not allowed to be hungry.": "guess-read-as-rule",
+       "You may be hungry.": "not-sure-enough"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Visitors may leave by either gate.",
+      "a": "They can choose one of the two gates as they please.",
+      "no": {
+       "They have to use both gates.": "too-sure",
+       "They might leave, but we do not know.": "rule-read-as-guess"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "It might not be too late.",
+      "a": "There is hope.",
+      "no": {
+       "It is too late.": "too-sure",
+       "There is plenty of time.": "too-sure"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "You must see this film!",
+      "a": "The speaker loves it.",
+      "no": {
+       "The law requires it.": "guess-read-as-rule",
+       "You have probably seen it already.": "rule-read-as-guess"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The baker does not have to get up early on Sundays.",
+      "a": "On Sundays he may get up early or late.",
+      "no": {
+       "On Sundays he is forbidden to get up early.": "must-not-is-need-not",
+       "On Sundays he gets up late.": "too-sure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "charter-of-a-tree-house",
+   "can": "charter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a tree house for eight people",
+      "x": "must: close the hatch. should: bring a cushion. may: paint one board. do not have to: pay"
+     },
+     {
+      "p": "a shared bike for a whole street",
+      "x": "must: bring it back by six. should: wipe it after rain. may: ring the bell. do not have to: ask first"
+     },
+     {
+      "p": "a band with only one drum",
+      "x": "must: take turns. should: practice at home. may: tap on the table. do not have to: read music"
+     },
+     {
+      "p": "a kitchen of a school club",
+      "x": "must: wash hands. should: label the jars. may: try a new soup. do not have to: like it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write the rules for {p}",
+   "ask": "draw four columns: “must”, “should”, “may”, “do not have to” | write two rules in each; an example: {x} | now somebody tries to get round them: for each rule ask, what happens if I do not do it? | if nothing at all happens, “must” was too strong; if somebody gets hurt or cheated, “should” was too weak; change it | turn one “must” into “must not”, and one “do not have to” into “must not”: what has become of your place? | let a partner, or yourself tomorrow, read one rule and say what is still allowed",
+   "watch": [
+    {
+     "see": "nearly each rule has “must”",
+     "means": "then nobody can see which one matters",
+     "next": "keep three"
+    },
+    {
+     "see": "“must not” and “do not have to” are mixed up",
+     "means": "the most common slip in English",
+     "next": "ask: may I do it all the same?"
+    },
+    {
+     "see": "“should” is read as an order",
+     "means": "some people say it that way",
+     "next": "add a word: “it would be nice if”, or “you have to”"
+    },
+    {
+     "see": "a rule has no verb after “must”",
+     "means": "the base form is missing",
+     "next": "ask: “must do what?”"
+    }
+   ],
+   "safety": "a place on paper; build and cook nothing alone"
+  },
+  {
+   "id": "how-sure-is-the-detective",
+   "can": "guess",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a wet umbrella in a dry hall; two cups on the table; the radio is on",
+      "x": "Somebody must have come in from the rain. There may have been two people. They cannot have been gone for long."
+     },
+     {
+      "c": "a snowman with a new hat; big footprints; a missing hat upstairs",
+      "x": "Somebody must have taken the hat. It might have been Grandpa. It cannot have been the cat."
+     },
+     {
+      "c": "an open window; a feather on the desk; the seeds are gone",
+      "x": "A bird may have come in. It must have been hungry. It could still be here."
+     },
+     {
+      "c": "a cake with one slice missing; a clean knife; crumbs on the stairs",
+      "x": "Somebody must have cut the cake neatly. They might have gone upstairs. The dog cannot have used a knife."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a room and its clues: {c}",
+   "ask": "write five conclusions; use “must have”, “may have”, “might have”, “could have” and “cannot have”, each once | examples: “{x}” | under each one write the clue it rests on | order them from sure to unsure on a line | now add one new clue that knocks over your surest conclusion; write what you must change | one more: write a sentence with “must” that is a rule in this room; how can a reader tell the two kinds of “must” apart?",
+   "watch": [
+    {
+     "see": "“must have” for a mere guess",
+     "means": "too strong for the clue",
+     "next": "ask: could there be another reason?"
+    },
+    {
+     "see": "the conclusions come without a clue",
+     "means": "they may be good, but nobody can check them",
+     "next": "write “because”"
+    },
+    {
+     "see": "writes “must of”",
+     "means": "it sounds like that in quick talk",
+     "next": "write “must have”"
+    },
+    {
+     "see": "all of them say “might”",
+     "means": "very careful",
+     "next": "find one that has to be so if the clue is true"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "can I or may I": "both are used to ask for permission; may sounds more formal; not scored",
+  "must or have to": "the difference is slight and differs by place; not scored",
+  "shall or will": "differs by place and age"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_modal_auxiliary_verbs"
+ ],
+ "lines": {
+  "job": "what does the modal verb in capitals express here?",
+  "job.a": "the sentence tells what somebody has the skill, the strength or the chance to do",
+  "job.r": "the sentence tells what somebody has to do, should do, may do or must not do",
+  "job.s": "the sentence tells what somebody takes to be certain, likely or possible",
+  "follow.i1": "what follows from it?",
+  "follow.i1.why": "“do not have to” takes away the duty and forbids nothing",
+  "follow.i2": "what follows from it?",
+  "follow.i2.why": "“must not” forbids it",
+  "follow.i3": "what follows from it?",
+  "follow.i3.why": "“may” opens the door; it orders nothing",
+  "follow.i4": "what follows from it?",
+  "follow.i4.why": "“might” is a guess with much room",
+  "follow.i5": "what follows from it?",
+  "follow.i5.why": "“must have” draws a conclusion from a clue",
+  "follow.i6": "what follows from it?",
+  "follow.i6.why": "“should” advises; it is weaker than “must”",
+  "follow.i7": "what follows from it?",
+  "follow.i7.why": "“must” leaves no choice",
+  "follow.i8": "what follows from it?",
+  "follow.i8.why": "“need not” is like “do not have to”",
+  "follow.i9": "what follows from it?",
+  "follow.i9.why": "“cannot have”: it is impossible that he did",
+  "follow.i10": "what follows from it?",
+  "follow.i10.why": "“may” leaves both open",
+  "follow.i11": "what follows from it?",
+  "follow.i11.why": "“no one may”: nobody is allowed",
+  "follow.i12": "what follows from it?",
+  "follow.i12.why": "permission for two leaves you free to take fewer",
+  "follow.i13": "what follows from it?",
+  "follow.i13.why": "“could” points to one of several places",
+  "follow.i14": "what follows from it?",
+  "follow.i14.why": "“must” draws a conclusion here: that can only be a joke",
+  "follow.i15": "what follows from it?",
+  "follow.i15.why": "no duty to pay, and nothing is forbidden",
+  "follow.i16": "what follows from it?",
+  "follow.i16.why": "“should” tells what one expects, and it has not happened yet",
+  "follow.i17": "what follows from it?",
+  "follow.i17.why": "“must not” forbids",
+  "follow.i18": "what follows from it?",
+  "follow.i18.why": "“could have” leaves it open",
+  "follow.i19": "what follows from it?",
+  "follow.i19.why": "“can” gives permission here",
+  "follow.i20": "what follows from it?",
+  "follow.i20.why": "nobody has told the speaker; it is worked out from his habits",
+  "follow.i21": "what follows from it?",
+  "follow.i21.why": "“may not have”: it is possible that they did not",
+  "follow.i22": "what follows from it?",
+  "follow.i22.why": "“had better” warns: otherwise there could be trouble",
+  "follow.i23": "what follows from it?",
+  "follow.i23.why": "the rule speaks of bags that come, and leaves them no choice",
+  "follow.i24": "what follows from it?",
+  "follow.i24.why": "no duty to finish; reading on is fine",
+  "follow.i25": "what follows from it?",
+  "follow.i25.why": "“would” with “if” tells of a dream, not of a fact",
+  "follow.i26": "what follows from it?",
+  "follow.i26.why": "“may well” is stronger than “may” and weaker than “will”",
+  "follow.i27": "what follows from it?",
+  "follow.i27.why": "the rule is about phones in the room",
+  "follow.i28": "what follows from it?",
+  "follow.i28.why": "“cannot be”: the speaker rules it out",
+  "follow.i29": "what follows from it?",
+  "follow.i29.why": "permission with a choice of two",
+  "follow.i30": "what follows from it?",
+  "follow.i30.why": "“might not” leaves a small chance open",
+  "follow.i31": "what follows from it?",
+  "follow.i31.why": "friends use “must” to press you, not to give orders",
+  "follow.i32": "what follows from it?",
+  "follow.i32.why": "we hear what he is free to do, not what he does"
+ }
+}

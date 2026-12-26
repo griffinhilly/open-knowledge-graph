@@ -1,0 +1,841 @@
+{
+ "topic": "supply-and-demand-basics",
+ "learner": "self",
+ "understand": {
+  "demand": "law of demand: if the price rises and all else stays the same, buyers want less; the demand curve falls",
+  "supply": "law of supply: if the price rises and all else stays the same, sellers offer more; the supply curve rises",
+  "along": "a change of the good's own price moves you along a curve: quantity demanded or quantity supplied changes",
+  "shift": "anything else that matters shifts the whole curve: demand or supply changes",
+  "dshift": "demand shifters: income, tastes, number of buyers, prices of related goods (substitutes, complements), expectations",
+  "sshift": "supply shifters: costs of inputs, technology, weather, taxes and subsidies, number of sellers",
+  "meet": "where both quantities are equal the price can stay; above it there is a surplus, below it a shortage",
+  "chain": "order of thought: what happened, whom does it touch, which curve, which way, then price and quantity"
+ },
+ "can": {
+  "curve": {
+   "claim": "explain",
+   "does": "tells a shift of demand, a shift of supply and movements along the curves apart"
+  },
+  "market": {
+   "claim": "produce",
+   "does": "reads a table, finds the price where both sides meet, and predicts what a shift does"
+  },
+  "news": {
+   "claim": "transfer",
+   "does": "explains a price in the news step by step"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "builds a market with numbers"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "names another change, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "whom does it touch: buyers or sellers?"
+  },
+  "price-shifts-the-curve": {
+   "looks": "takes a change of the price for a shift",
+   "suggests": "more or less is bought in both cases",
+   "next": "was it the good's own price?"
+  },
+  "shift-taken-for-movement": {
+   "looks": "takes a shift for a movement along the curve",
+   "suggests": "the quantity changes in both cases",
+   "next": "would buyers want another amount at the old price?"
+  },
+  "buyers-and-sellers-mixed": {
+   "looks": "puts the event on the other side of the market",
+   "suggests": "one event is felt by both in the end",
+   "next": "who feels it first?"
+  },
+  "direction-turned": {
+   "looks": "turns the direction around",
+   "suggests": "more and less are close together",
+   "next": "more sellers' goods: does the price go up or down?"
+  },
+  "related-goods-mixed": {
+   "looks": "mixes up goods used together and goods used instead",
+   "suggests": "both are related",
+   "next": "instead of it, or along with it?"
+  },
+  "shortage-surplus-mixed": {
+   "looks": "mixes up shortage and surplus",
+   "suggests": "both mean that the sides do not match",
+   "next": "who goes home empty: buyers or sellers?"
+  },
+  "adds-or-takes-one-side": {
+   "looks": "takes one column for the answer",
+   "suggests": "the number stands in the table",
+   "next": "compare both columns"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "curve-or-point",
+   "can": "curve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "curve",
+    "groups": {
+     "D": "demand: the whole demand curve shifts",
+     "S": "supply: the whole supply curve shifts",
+     "d": "quantity demanded: along the demand curve",
+     "s": "quantity supplied: along the supply curve"
+    },
+    "items": [
+     {
+      "t": "A star is seen in green boots; now many want green boots.",
+      "g": "D",
+      "e": {
+       "S": "buyers-and-sellers-mixed",
+       "d": "shift-taken-for-movement",
+       "s": "wrong-group"
+      },
+      "w": "D1"
+     },
+     {
+      "t": "A heat wave comes, and everyone wants ice cream.",
+      "g": "D",
+      "e": {
+       "S": "buyers-and-sellers-mixed",
+       "d": "shift-taken-for-movement",
+       "s": "wrong-group"
+      },
+      "w": "D2"
+     },
+     {
+      "t": "A new school opens beside the snack bar.",
+      "g": "D",
+      "e": {
+       "S": "buyers-and-sellers-mixed",
+       "d": "shift-taken-for-movement",
+       "s": "wrong-group"
+      },
+      "w": "D3"
+     },
+     {
+      "t": "Tea gets dearer, so many people turn to coffee. (market: coffee)",
+      "g": "D",
+      "e": {
+       "S": "buyers-and-sellers-mixed",
+       "d": "shift-taken-for-movement",
+       "s": "wrong-group"
+      },
+      "w": "D4"
+     },
+     {
+      "t": "Families in town earn more and eat out more often.",
+      "g": "D",
+      "e": {
+       "S": "buyers-and-sellers-mixed",
+       "d": "shift-taken-for-movement",
+       "s": "wrong-group"
+      },
+      "w": "D5"
+     },
+     {
+      "t": "People hear that lamps will cost more next month and want them now.",
+      "g": "D",
+      "e": {
+       "S": "buyers-and-sellers-mixed",
+       "d": "shift-taken-for-movement",
+       "s": "wrong-group"
+      },
+      "w": "D6"
+     },
+     {
+      "t": "Printers become cheap, and more people need ink. (market: ink)",
+      "g": "D",
+      "e": {
+       "S": "buyers-and-sellers-mixed",
+       "d": "shift-taken-for-movement",
+       "s": "wrong-group"
+      },
+      "w": "D7"
+     },
+     {
+      "t": "Knitting comes into fashion, and shops run out of yarn. (market: yarn)",
+      "g": "D",
+      "e": {
+       "S": "buyers-and-sellers-mixed",
+       "d": "shift-taken-for-movement",
+       "s": "wrong-group"
+      },
+      "w": "D8"
+     },
+     {
+      "t": "Frost destroys half of the orange crop.",
+      "g": "S",
+      "e": {
+       "D": "buyers-and-sellers-mixed",
+       "s": "shift-taken-for-movement",
+       "d": "wrong-group"
+      },
+      "w": "S1"
+     },
+     {
+      "t": "Flour gets cheaper for the bakers. (market: bread)",
+      "g": "S",
+      "e": {
+       "D": "buyers-and-sellers-mixed",
+       "s": "shift-taken-for-movement",
+       "d": "wrong-group"
+      },
+      "w": "S2"
+     },
+     {
+      "t": "A new machine sews shirts twice as fast.",
+      "g": "S",
+      "e": {
+       "D": "buyers-and-sellers-mixed",
+       "s": "shift-taken-for-movement",
+       "d": "wrong-group"
+      },
+      "w": "S3"
+     },
+     {
+      "t": "Three more farms begin to grow berries.",
+      "g": "S",
+      "e": {
+       "D": "buyers-and-sellers-mixed",
+       "s": "shift-taken-for-movement",
+       "d": "wrong-group"
+      },
+      "w": "S4"
+     },
+     {
+      "t": "The state puts a tax on each can that a drinks maker sells.",
+      "g": "S",
+      "e": {
+       "D": "buyers-and-sellers-mixed",
+       "s": "shift-taken-for-movement",
+       "d": "wrong-group"
+      },
+      "w": "S5"
+     },
+     {
+      "t": "Wages for bike mechanics rise. (market: bike repairs)",
+      "g": "S",
+      "e": {
+       "D": "buyers-and-sellers-mixed",
+       "s": "shift-taken-for-movement",
+       "d": "wrong-group"
+      },
+      "w": "S6"
+     },
+     {
+      "t": "Bees thrive this year, and hives give more honey.",
+      "g": "S",
+      "e": {
+       "D": "buyers-and-sellers-mixed",
+       "s": "shift-taken-for-movement",
+       "d": "wrong-group"
+      },
+      "w": "S7"
+     },
+     {
+      "t": "Two bakeries in town close for good. (market: bread)",
+      "g": "S",
+      "e": {
+       "D": "buyers-and-sellers-mixed",
+       "s": "shift-taken-for-movement",
+       "d": "wrong-group"
+      },
+      "w": "S8"
+     },
+     {
+      "t": "The price of movie tickets falls, and people go more often.",
+      "g": "d",
+      "e": {
+       "D": "price-shifts-the-curve",
+       "s": "buyers-and-sellers-mixed",
+       "S": "wrong-group"
+      },
+      "w": "d1"
+     },
+     {
+      "t": "Strawberries get dearer, and Kim buys one box, not two.",
+      "g": "d",
+      "e": {
+       "D": "price-shifts-the-curve",
+       "s": "buyers-and-sellers-mixed",
+       "S": "wrong-group"
+      },
+      "w": "d2"
+     },
+     {
+      "t": "A shop marks its scarves down; twice as many are bought.",
+      "g": "d",
+      "e": {
+       "D": "price-shifts-the-curve",
+       "s": "buyers-and-sellers-mixed",
+       "S": "wrong-group"
+      },
+      "w": "d3"
+     },
+     {
+      "t": "Bus fares go up, and fewer rides are taken.",
+      "g": "d",
+      "e": {
+       "D": "price-shifts-the-curve",
+       "s": "buyers-and-sellers-mixed",
+       "S": "wrong-group"
+      },
+      "w": "d4"
+     },
+     {
+      "t": "Pizza costs $2 less on Tuesday, and the line is longer.",
+      "g": "d",
+      "e": {
+       "D": "price-shifts-the-curve",
+       "s": "buyers-and-sellers-mixed",
+       "S": "wrong-group"
+      },
+      "w": "d5"
+     },
+     {
+      "t": "Batteries become dearer, and people buy fewer of them.",
+      "g": "d",
+      "e": {
+       "D": "price-shifts-the-curve",
+       "s": "buyers-and-sellers-mixed",
+       "S": "wrong-group"
+      },
+      "w": "d6"
+     },
+     {
+      "t": "A museum halves its entry price, and more visitors come.",
+      "g": "d",
+      "e": {
+       "D": "price-shifts-the-curve",
+       "s": "buyers-and-sellers-mixed",
+       "S": "wrong-group"
+      },
+      "w": "d7"
+     },
+     {
+      "t": "Eggs fetch a higher price, and farmers bring more to the market.",
+      "g": "s",
+      "e": {
+       "S": "price-shifts-the-curve",
+       "d": "buyers-and-sellers-mixed",
+       "D": "wrong-group"
+      },
+      "w": "s1"
+     },
+     {
+      "t": "The price of old phones falls, and fewer people offer theirs.",
+      "g": "s",
+      "e": {
+       "S": "price-shifts-the-curve",
+       "d": "buyers-and-sellers-mixed",
+       "D": "wrong-group"
+      },
+      "w": "s2"
+     },
+     {
+      "t": "Lawn mowing pays better, and Ben offers two more afternoons.",
+      "g": "s",
+      "e": {
+       "S": "price-shifts-the-curve",
+       "d": "buyers-and-sellers-mixed",
+       "D": "wrong-group"
+      },
+      "w": "s3"
+     },
+     {
+      "t": "Honey sells for less, and a beekeeper brings fewer jars.",
+      "g": "s",
+      "e": {
+       "S": "price-shifts-the-curve",
+       "d": "buyers-and-sellers-mixed",
+       "D": "wrong-group"
+      },
+      "w": "s4"
+     },
+     {
+      "t": "Wool gets dearer, and shepherds offer the wool from their stores as well.",
+      "g": "s",
+      "e": {
+       "S": "price-shifts-the-curve",
+       "d": "buyers-and-sellers-mixed",
+       "D": "wrong-group"
+      },
+      "w": "s5"
+     },
+     {
+      "t": "The price of rides falls at noon, and some drivers go home.",
+      "g": "s",
+      "e": {
+       "S": "price-shifts-the-curve",
+       "d": "buyers-and-sellers-mixed",
+       "D": "wrong-group"
+      },
+      "w": "s6"
+     },
+     {
+      "t": "Handmade cups now sell for $15, not $10; the potter makes more.",
+      "g": "s",
+      "e": {
+       "S": "price-shifts-the-curve",
+       "d": "buyers-and-sellers-mixed",
+       "D": "wrong-group"
+      },
+      "w": "s7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "work-out-the-market",
+   "can": "market",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "market",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Scarves, price, wanted, offered: $4: 50 and 10, $6: 40 and 25, $8: 30 and 30, $10: 20 and 45.",
+      "a": "$8",
+      "no": {
+       "$4": "adds-or-takes-one-side",
+       "$10": "adds-or-takes-one-side"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Melons, price, wanted, offered: $2: 80 and 20, $3: 60 and 60, $4: 45 and 70, $5: 30 and 90.",
+      "a": "$3",
+      "no": {
+       "$2": "adds-or-takes-one-side",
+       "$4": "adds-or-takes-one-side"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Kites, price, wanted, offered: $5: 70 and 10, $10: 55 and 20, $15: 40 and 22, $20: 25 and 25.",
+      "a": "$20",
+      "no": {
+       "$10": "adds-or-takes-one-side",
+       "$15": "adds-or-takes-one-side"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Mugs, price, wanted, offered: $3: 36 and 36, $5: 30 and 42, $7: 20 and 50, $9: 10 and 60.",
+      "a": "$3",
+      "no": {
+       "$5": "adds-or-takes-one-side",
+       "$9": "adds-or-takes-one-side"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Scarves, price, wanted, offered: $4: 50 and 10, $6: 40 and 25, $8: 30 and 30, $10: 20 and 45.",
+      "a": "a shortage of 40",
+      "no": {
+       "a surplus of 40": "shortage-surplus-mixed",
+       "a shortage of 10": "adds-or-takes-one-side"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Melons, price, wanted, offered: $2: 80 and 20, $3: 60 and 60, $4: 45 and 70, $5: 30 and 90.",
+      "a": "a surplus of 60",
+      "no": {
+       "a shortage of 60": "shortage-surplus-mixed",
+       "a surplus of 90": "adds-or-takes-one-side"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Kites, price, wanted, offered: $5: 70 and 10, $10: 55 and 20, $15: 40 and 22, $20: 25 and 25.",
+      "a": "a shortage of 35",
+      "no": {
+       "a surplus of 35": "shortage-surplus-mixed",
+       "a shortage of 20": "adds-or-takes-one-side"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Mugs, price, wanted, offered: $3: 36 and 36, $5: 30 and 42, $7: 20 and 50, $9: 10 and 60.",
+      "a": "a surplus of 30",
+      "no": {
+       "a shortage of 30": "shortage-surplus-mixed",
+       "a surplus of 50": "adds-or-takes-one-side"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Frost destroys half of the oranges. Market: orange juice. All else stays the same.",
+      "a": "The price rises, less is sold.",
+      "no": {
+       "The price falls, more is sold.": "direction-turned",
+       "The price rises, more is sold.": "buyers-and-sellers-mixed"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A new machine halves the cost of making pens. Market: pens. All else stays the same.",
+      "a": "The price falls, more is sold.",
+      "no": {
+       "The price rises, less is sold.": "direction-turned",
+       "The price falls, less is sold.": "buyers-and-sellers-mixed"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A doctor on TV praises walnuts, and many now want them. Market: walnuts. All else stays the same.",
+      "a": "The price rises, more is sold.",
+      "no": {
+       "The price falls, less is sold.": "direction-turned",
+       "The price rises, less is sold.": "buyers-and-sellers-mixed"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Everybody has seen the film by now. Market: tickets for this film. All else stays the same.",
+      "a": "The price falls, less is sold.",
+      "no": {
+       "The price rises, more is sold.": "direction-turned",
+       "The price falls, more is sold.": "buyers-and-sellers-mixed"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Buses become much cheaper. Some people used to take a taxi.",
+      "a": "Demand for taxis falls.",
+      "no": {
+       "Demand for taxis rises.": "related-goods-mixed",
+       "Demand for buses rises.": "price-shifts-the-curve"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Game consoles become much dearer. Games run only on consoles.",
+      "a": "Demand for games falls.",
+      "no": {
+       "Demand for games rises.": "related-goods-mixed",
+       "Demand for consoles falls.": "price-shifts-the-curve"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Butter becomes dearer. Many people can use margarine instead.",
+      "a": "Demand for margarine rises.",
+      "no": {
+       "Demand for margarine falls.": "related-goods-mixed",
+       "Demand for butter falls.": "price-shifts-the-curve"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Cameras for film become fashionable and sell well. They need rolls of film.",
+      "a": "Demand for film rises.",
+      "no": {
+       "Demand for film falls.": "related-goods-mixed",
+       "Supply of film rises.": "buyers-and-sellers-mixed"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The price of apples fell, so demand for apples rose.”",
+      "a": "The quantity demanded rose.",
+      "no": {
+       "The demand curve shifted right.": "price-shifts-the-curve",
+       "The supply of apples rose.": "buyers-and-sellers-mixed"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Supply rises, so there is more, so the price must rise too.”",
+      "a": "More for sale tends to lower the price.",
+      "no": {
+       "Supply can never rise.": "goes-beyond-the-text",
+       "More for sale means more buyers.": "buyers-and-sellers-mixed"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In July umbrellas are cheap and few are bought. In November they are dearer and many are bought.",
+      "a": "No, demand itself shifted with the weather.",
+      "no": {
+       "Yes, people like high prices.": "price-shifts-the-curve",
+       "Yes, for the price rose first.": "price-shifts-the-curve"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Families earn more. They buy more fresh fruit and fewer instant noodles.",
+      "a": "an inferior good",
+      "no": {
+       "a normal good": "direction-turned",
+       "a substitute for income": "related-goods-mixed"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A concert has 500 seats. At $20 some 900 people want to go.",
+      "a": "400 people go without a seat.",
+      "no": {
+       "500 people get a seat.": "adds-or-takes-one-side",
+       "All seats have one price.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Oil becomes dearer. One paper says: “There is less supply.” Another says: “There is more demand.”",
+      "a": "whether more or less oil is sold now",
+      "no": {
+       "whether oil is black or brown": "goes-beyond-the-text",
+       "whether the price has risen": "direction-turned"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A baker sells 80 rolls at 50 cents. On a rainy day the baker sells 50, at the same price.",
+      "a": "Demand shifted to the left.",
+      "no": {
+       "Quantity demanded moved along the curve.": "shift-taken-for-movement",
+       "Supply shifted to the left.": "buyers-and-sellers-mixed"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Prices are simply made by greedy sellers.” One seller asks $9 for a melon that costs $3 next door.",
+      "a": "Buyers can walk away.",
+      "no": {
+       "Sellers can ask what they like and get it.": "goes-beyond-the-text",
+       "Melons have no price at all.": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "news-of-the-day",
+   "can": "news",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "news": "a disease strikes the hens",
+      "market": "eggs",
+      "check": "supply to the left, price up, quantity down"
+     },
+     {
+      "news": "a new series makes chess popular",
+      "market": "chess sets",
+      "check": "demand to the right, price up, quantity up"
+     },
+     {
+      "news": "solar panels can be made with half the material",
+      "market": "solar panels",
+      "check": "supply to the right, price down, quantity up"
+     },
+     {
+      "news": "the factory in town closes, and many earn less",
+      "market": "restaurant meals",
+      "check": "demand to the left, price down, quantity down"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "made-up news: {news}; the market is {market}",
+   "ask": "whom does it touch first, buyers or sellers? | is it the good's own price or something else? | draw a falling line for demand, a rising one for supply, and mark where they meet | draw the line that shifts, left or right | read off: price up or down, quantity up or down? | write it as a chain of three sentences with so | name one thing that could make it come out otherwise | check: {check}",
+   "watch": [
+    {
+     "see": "both lines move",
+     "means": "one event is felt by all in the end",
+     "next": "move only the one that is touched first"
+    },
+    {
+     "see": "the line moves because the price changed",
+     "means": "the price is the result here",
+     "next": "begin with the event, not with the price"
+    },
+    {
+     "see": "you cannot tell left from right",
+     "means": "the picture is new",
+     "next": "right: more at each price; left: less at each price"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-market-on-paper",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "good": "rides on a dragon",
+      "news": "two dragons catch a cold"
+     },
+     {
+      "good": "umbrellas on a rainy island",
+      "news": "the dry season begins"
+     },
+     {
+      "good": "moon cheese",
+      "news": "a faster rocket brings it down"
+     },
+     {
+      "good": "tickets to an underwater theater",
+      "news": "a famous seal joins the cast"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, a second color",
+   "setup": "invent a market for {good}",
+   "ask": "make a table with five prices; write how many are wanted and how many are offered at each | check: wanted goes down, offered goes up | draw both curves, price upward, quantity to the right | mark the price where they meet, a shortage and a surplus | write a piece of news that shifts one curve, for example: {news} | draw the new curve in the second color and write the new price | last sentence: who is glad, who is not?",
+   "watch": [
+    {
+     "see": "the curves do not meet",
+     "means": "the numbers lie too far apart",
+     "next": "bring the middle row together"
+    },
+    {
+     "see": "the new price is where the old one was",
+     "means": "only one point was moved",
+     "next": "move every point of the curve by the same amount"
+    },
+    {
+     "see": "all are glad",
+     "means": "a price has two sides",
+     "next": "ask a buyer and a seller"
+    }
+   ],
+   "safety": "invent the market; sell nothing and advise nobody to buy"
+  }
+ ],
+ "jobs": {
+  "definition or rule": "curve-or-point",
+  "counterexample": "work-out-the-market",
+  "find the error": "work-out-the-market",
+  "new use": "news-of-the-day",
+  "makes something": "a-market-on-paper"
+ },
+ "left_out": {
+  "elasticity, price ceilings": "later pages",
+  "both curves at once": "later",
+  "whether a price is fair": "values; not scored",
+  "advice on buying shares or coins": "not on this site"
+ },
+ "sources": [
+  "https://openstax.org/books/principles-economics-3e/pages/3-2-shifts-in-demand-and-supply-for-goods-and-services",
+  "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services"
+ ],
+ "lines": {
+  "curve": "what changes first?",
+  "curve.D": "demand: the whole demand curve shifts",
+  "curve.S": "supply: the whole supply curve shifts",
+  "curve.d": "quantity demanded: along the demand curve",
+  "curve.s": "quantity supplied: along the supply curve",
+  "curve.D1": "tastes change; at each price more are wanted",
+  "curve.D2": "buyers want more at the same price",
+  "curve.D3": "more buyers at each price",
+  "curve.D4": "the price of a substitute has changed, not that of coffee",
+  "curve.D5": "income changes what people want at each price",
+  "curve.D6": "an expectation of buyers",
+  "curve.D7": "ink is used together with printers",
+  "curve.S1": "sellers can offer less at each price",
+  "curve.S2": "the cost of an input falls",
+  "curve.S3": "technology lets sellers offer more",
+  "curve.S4": "more sellers at each price",
+  "curve.S5": "each can now costs the maker more",
+  "curve.S6": "an input of the sellers has become dearer",
+  "curve.S7": "nature lets sellers offer more",
+  "curve.d1": "the good's own price changed",
+  "curve.d2": "along the same curve, less is bought",
+  "curve.d3": "cheaper, so more is wanted",
+  "curve.d4": "the price of the ride itself changed",
+  "curve.d5": "the price brought the buyers",
+  "curve.d6": "own price up, quantity demanded down",
+  "curve.d7": "nothing changed but the price",
+  "curve.s1": "the price makes sellers offer more",
+  "curve.s2": "own price down, quantity supplied down",
+  "curve.s3": "he answers to the price",
+  "curve.s4": "the hives are as before; the price is lower",
+  "curve.s5": "a higher price draws out more",
+  "curve.s6": "less is offered at the lower price",
+  "curve.s7": "the price moved the potter along the curve",
+  "market.i1": "At which price do both sides match?",
+  "market.i1.why": "at $8 buyers want 30 and sellers offer 30; this is called the equilibrium price",
+  "market.i2": "At which price do both sides match?",
+  "market.i2.why": "at $3 buyers want 60 and sellers offer 60; this is called the equilibrium price",
+  "market.i3": "At which price do both sides match?",
+  "market.i3.why": "at $20 buyers want 25 and sellers offer 25; this is called the equilibrium price",
+  "market.i4": "At which price do both sides match?",
+  "market.i4.why": "at $3 buyers want 36 and sellers offer 36; this is called the equilibrium price",
+  "market.i5": "What is there at a price of $4?",
+  "market.i5.why": "wanted 50, offered 10: buyers go home empty",
+  "market.i6": "What is there at a price of $5?",
+  "market.i6.why": "wanted 30, offered 90: sellers keep goods",
+  "market.i7": "What is there at a price of $10?",
+  "market.i7.why": "wanted 55, offered 20: buyers go home empty",
+  "market.i8": "What is there at a price of $7?",
+  "market.i8.why": "wanted 20, offered 50: sellers keep goods",
+  "market.i9": "What do supply and demand lead you to expect?",
+  "market.i9.why": "supply shifts to the left; at the old price there is now a shortage",
+  "market.i10": "What do supply and demand lead you to expect?",
+  "market.i10.why": "supply shifts to the right; sellers offer more at each price",
+  "market.i11": "What do supply and demand lead you to expect?",
+  "market.i11.why": "demand shifts to the right; buyers want more at each price",
+  "market.i12": "What do supply and demand lead you to expect?",
+  "market.i12.why": "demand shifts to the left; fewer want to go at each price",
+  "market.i13": "Which sentence is right?",
+  "market.i13.why": "bus and taxi are substitutes; for buses only the quantity demanded changes, for it is their own price",
+  "market.i14": "Which sentence is right?",
+  "market.i14.why": "they are complements, used together; for consoles it is a movement along the curve",
+  "market.i15": "Which sentence is right?",
+  "market.i15.why": "a substitute is wanted more; for butter only the quantity demanded falls",
+  "market.i16": "Which sentence is right?",
+  "market.i16.why": "camera and film are complements; sellers may later answer to a higher price, along their curve",
+  "market.i17": "How would an economist say it?",
+  "market.i17.why": "the own price moves you along the curve; “demand” means the whole curve",
+  "market.i18": "Where is the slip?",
+  "market.i18.why": "at the old price goods would be left over, so sellers go down with the price",
+  "market.i19": "Does this break the law of demand?",
+  "market.i19.why": "the law holds when all else stays the same; here the rain changed",
+  "market.i20": "What are instant noodles for them?",
+  "market.i20.why": "“inferior” is only a term: demand falls when income rises; it does not say that the food is bad",
+  "market.i21": "What tells you that $20 is below the price where both sides match?",
+  "market.i21.why": "a shortage; the organizers may still choose $20, so that more people can afford it",
+  "market.i22": "What helps you decide?",
+  "market.i22.why": "price up and quantity down points to supply; price up and quantity up points to demand",
+  "market.i23": "What has happened?",
+  "market.i23.why": "the price did not change, so it cannot be a movement along the curve",
+  "market.i24": "What does the case show?",
+  "market.i24.why": "with many sellers no one alone sets the price; with a single seller it is different",
+  "curve.D8": "Tastes change. At each price more yarn is wanted",
+  "curve.S8": "There are fewer sellers at each price"
+ }
+}

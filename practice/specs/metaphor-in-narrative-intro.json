@@ -1,0 +1,949 @@
+{
+ "topic": "metaphor-in-narrative-intro",
+ "learner": "self",
+ "understand": {
+  "what": "a metaphor speaks of one thing as if it were another, unlike thing: “the city was an oven”",
+  "simile": "a simile sets the two side by side and says so, mostly with “like” or “as”: “the city was like an oven”",
+  "trap": "“like” and “as” alone prove nothing: “She looks like her aunt” compares two people, “I like soup” compares nothing",
+  "verb": "the picture may hide in a verb: “The news flew through the village”",
+  "part": "only some features are carried over; the words around it show which",
+  "long": "a metaphor can run on through a passage: then all the words come from the same picture"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells metaphor, simile and plain speech apart, also where “like” misleads"
+  },
+  "share": {
+   "claim": "explain",
+   "does": "says which likeness the passage itself brings out"
+  },
+  "stretch": {
+   "claim": "transfer",
+   "does": "finds where a common metaphor helps and where it breaks: the counterexample task"
+  },
+  "choose": {
+   "claim": "produce",
+   "does": "writes the same moment in two different pictures and compares what they do"
+  }
+ },
+ "errors": {
+  "like-means-simile": {
+   "looks": "calls every sentence with “like” or “as” a simile",
+   "suggests": "the rule “look for like” is simple and often works",
+   "next": "are two unlike things being compared? leave out “like”: what is left?"
+  },
+  "misses-the-hidden-picture": {
+   "looks": "takes a metaphor for plain speech",
+   "suggests": "it may stand in a verb, or be so common that it goes unnoticed",
+   "next": "could it happen exactly as it is said?"
+  },
+  "odd-means-metaphor": {
+   "looks": "calls a plain sentence a metaphor because it is strange or lovely",
+   "suggests": "may go by the feeling",
+   "next": "can it be true word for word in this story?"
+  },
+  "simile-metaphor-swap": {
+   "looks": "mixes up simile and metaphor",
+   "suggests": "both compare",
+   "next": "is the comparison said openly, or is one thing simply called the other?"
+  },
+  "true-but-not-here": {
+   "looks": "names a feature that the thing really has, but that the passage does not use",
+   "suggests": "may think of the thing and not of the passage",
+   "next": "which words after the picture go on with it?"
+  },
+  "takes-it-literally": {
+   "looks": "takes the picture at its word",
+   "suggests": "may have lost sight of what is being talked about",
+   "next": "who or what is meant? would that be possible?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "metaphor-simile-or-plain",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "m": "metaphor: one thing spoken of as another",
+     "s": "simile: the comparison is said openly",
+     "p": "plain: meant word for word"
+    },
+    "items": [
+     {
+      "t": "The classroom was a beehive that morning.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The news flew through the village.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "He has a heart of stone.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Her words were knives.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The moon hung its lantern over the barn.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "My brother is the brakes in our family.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The road snaked up to the pass.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Between us stood a wall, although we sat at one table.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The old bus coughed and died at the corner.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "That exam was a mountain.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Grief sat down beside her and did not leave.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The city never closes its eyes.",
+      "g": "m",
+      "e": {
+       "s": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The lake was as smooth as a tabletop.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "He eats like a wolf.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Her laugh was like a door that sticks.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The clouds hung there like wet sheets.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Your hands are colder than a fish.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The crowd parted as if someone had pulled a zipper.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The secret was like a hot coin in his pocket.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "She was as quiet as a shoe.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "His voice was like gravel in a bucket.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The train was as long as a wet Sunday.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "My thoughts ran round like chickens at feeding time.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The snow squeaked like new boots.",
+      "g": "s",
+      "e": {
+       "m": "simile-metaphor-swap",
+       "p": "misses-the-hidden-picture"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "She looks like her aunt.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "I like soup with a lot of pepper.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "He worked as a cook on a ship.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "It smells as if something is burning in the kitchen.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The wall between the gardens was made of gray stone.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "As she came in, the lights went out.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "My sister is as tall as I am.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The green parrot told the captain good morning.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Bring something warm, like a sweater.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "A thousand candles were burning in the hall.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "The lake was red that evening, for the sun was going down.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "It took him longer than an hour to cross the snow.",
+      "g": "p",
+      "e": {
+       "m": "odd-means-metaphor",
+       "s": "like-means-simile"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-picture-carries",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "share",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Our street is a river at eight. You step in, and it takes you along to the station whether you want to or not.",
+      "a": "it carries you along",
+      "no": {
+       "it is full of water from bank to bank": "takes-it-literally",
+       "it is cold and deep all through the year": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Mr. Oduya is a dictionary. Ask him anything, and he opens, answers, and closes again.",
+      "a": "he gives short answers when asked",
+      "no": {
+       "he is thick and heavy to carry about": "true-but-not-here",
+       "he is made of paper": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The attic was a museum. Nobody was allowed to touch a thing.",
+      "a": "things are not to be touched",
+      "no": {
+       "it costs money to get in": "true-but-not-here",
+       "it has guards in uniform": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "My cousin is a weather vane. On Monday he was for the bridge, on Tuesday, after the mayor’s visit, against it.",
+      "a": "he turns with the wind",
+      "no": {
+       "he stands on a roof": "takes-it-literally",
+       "he is made of thin metal": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Her patience is a candle. By Friday there is only a little left.",
+      "a": "it gets less and less",
+      "no": {
+       "it gives a warm light": "true-but-not-here",
+       "it can be bought": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The office is an aquarium. We open and shut our mouths, and behind the glass the boss sees that we are moving.",
+      "a": "one is seen, but not heard",
+      "no": {
+       "it is wet everywhere": "takes-it-literally",
+       "it is lovely to look at": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "This suitcase is a stubborn donkey. Every ten steps it stops and wants to go the other way.",
+      "a": "it will not go where it should",
+      "no": {
+       "it has long ears": "takes-it-literally",
+       "it can carry a lot on its back": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Grandmother’s kitchen is a harbor. In the evening one after another comes in, tired, and ties up at the table.",
+      "a": "they all come in to rest there",
+      "no": {
+       "it smells of fish and of old rope": "true-but-not-here",
+       "big ships lie in it": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The rumor was a snowball. When it reached the school, it was as big as a house.",
+      "a": "it grew on its way",
+      "no": {
+       "it was cold and white": "true-but-not-here",
+       "it melted in the sun": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Uncle Bo is an umbrella. He opens up only when things go badly.",
+      "a": "he is there for you in bad times",
+      "no": {
+       "he is often wet when it rains": "true-but-not-here",
+       "he has a handle to hold him by, bent at the end": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The new law is a net with large holes. The big fish swim through it, and the small ones are not even noticed.",
+      "a": "hardly anybody is caught",
+      "no": {
+       "it was made by fishermen": "takes-it-literally",
+       "it is hard to carry when it is wet": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Homework is a hydra: I finish one page, and two more are there. (The hydra is a snake with many heads; two grow for each one cut off.)",
+      "a": "more comes after each one",
+      "no": {
+       "it has poisonous breath": "true-but-not-here",
+       "it lives in a swamp": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Her memory is a sieve. The big things stay in it, the names run through.",
+      "a": "some things stay, some are lost",
+      "no": {
+       "it is made of wire": "takes-it-literally",
+       "it hangs in the kitchen": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The first day was a pair of new shoes. By noon everything hurt.",
+      "a": "it was not comfortable yet",
+      "no": {
+       "it was clean and shiny": "true-but-not-here",
+       "it cost a lot of money": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "His apology was a coat of paint. The crack was still there.",
+      "a": "it only covered things up",
+      "no": {
+       "it smelled for days": "true-but-not-here",
+       "it was put on with a brush": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The choir is one animal. When it breathes in, the whole hall waits.",
+      "a": "they act as if they were one body",
+      "no": {
+       "it has fur and claws": "takes-it-literally",
+       "it has to be fed each day and brushed": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "My alarm clock is a woodpecker. Always the same spot, and it is my head.",
+      "a": "it knocks away at one spot",
+      "no": {
+       "it lives in a hollow tree in the wood": "takes-it-literally",
+       "it is black, white and red": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "That friendship was a bridge of ice. We knew that we had to be across before noon.",
+      "a": "it would not last long",
+      "no": {
+       "it was a cold one to the touch": "true-but-not-here",
+       "it was fun to slide on in the sunshine": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The library is a pharmacy. The librarian looks at you, thinks, and hands you exactly one book.",
+      "a": "you get the thing that will help you",
+      "no": {
+       "it sells pills and drops against a cough": "takes-it-literally",
+       "it is clean and white": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The debt was a dog. It was asleep all day, and at night it barked.",
+      "a": "it troubled him at night",
+      "no": {
+       "it was loyal to its master": "true-but-not-here",
+       "it had four legs and a tail that wagged": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Our team was a drawer after a move. Everything was there, and nobody could find it.",
+      "a": "it had good parts, but no order",
+      "no": {
+       "it was made of wood": "takes-it-literally",
+       "it could be locked": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The speech was a train without stations.",
+      "a": "there was no chance to get off",
+      "no": {
+       "it ran on rails": "takes-it-literally",
+       "it was very loud": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "His smile is a shop sign. At six he switches it off.",
+      "a": "it is only there for business",
+      "no": {
+       "it hangs above a door on the main street": "takes-it-literally",
+       "it has many colors and can be seen from far away": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The two sisters are a pair of scissors. Whoever gets between them is sorry.",
+      "a": "together they are sharp",
+      "no": {
+       "they are made of steel": "takes-it-literally",
+       "they lie in a sewing box with thread and needles": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The town had been a watch. Now somebody had taken out one small wheel.",
+      "a": "everything hung together",
+      "no": {
+       "it could be worn on the arm": "takes-it-literally",
+       "it was made of gold": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Sleep was a cat that night. The more I called, the farther it went.",
+      "a": "it did not come when called",
+      "no": {
+       "it had soft fur and a long tail": "true-but-not-here",
+       "it ate a mouse behind the stove that night": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Father’s advice is a spare tire. You forget it is there until you need it.",
+      "a": "you think of it only in need",
+      "no": {
+       "it is round and black": "takes-it-literally",
+       "it is hard to change on a dark road": "true-but-not-here"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The meeting was a merry-go-round. After two hours we got off where we had got on.",
+      "a": "they made no progress at all",
+      "no": {
+       "it was great fun for children": "true-but-not-here",
+       "it had wooden horses": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "His anger was a summer storm. Ten minutes later you could sit outside again.",
+      "a": "it was soon over",
+      "no": {
+       "it was warm and wet": "true-but-not-here",
+       "it hurt the roof": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Hope was the last match in the box. Nobody dared to strike it.",
+      "a": "there was very little of it",
+      "no": {
+       "it was kept in a kitchen": "true-but-not-here",
+       "it was made of wood with a red head": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The boy was a question mark. Even his back was bent into one.",
+      "a": "his shape was like one",
+      "no": {
+       "he came at the end": "true-but-not-here",
+       "he was printed on paper": "takes-it-literally"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The village was a held breath until the boat came round the rocks.",
+      "a": "everyone waited, tense",
+      "no": {
+       "the air there was very bad": "true-but-not-here",
+       "nobody was able to breathe": "takes-it-literally"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stretch-it-till-it-breaks",
+   "can": "stretch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "Life is a journey",
+      "f": "there are crossroads, companions, detours",
+      "x": "on a journey you know the destination and can go back"
+     },
+     {
+      "m": "The brain is a computer",
+      "f": "both store things and work things out",
+      "x": "nobody has to eat, sleep or be glad to keep a computer running"
+     },
+     {
+      "m": "Time is money",
+      "f": "you can spend it, waste it, give it to somebody",
+      "x": "you cannot save it up for next year, and nobody can pay it back"
+     },
+     {
+      "m": "An argument is a fight",
+      "f": "there are attack and defense, winners and losers",
+      "x": "after a good argument both can know more than before"
+     }
+    ]
+   },
+   "materials": "paper with two columns: it fits, it does not fit",
+   "setup": "a common metaphor: {m}",
+   "ask": "left column: at least four things that fit; for a start: {f} | right column: at least three that do not; one idea: {x} | circle the point at which the picture leads you wrong: what would somebody do who takes it too seriously? | find another picture for the same thing, one that gets right what this one gets wrong | write two sentences: ... is a ..., as long as you mean ... But ... | with a partner: one defends the old picture, one the new one",
+   "watch": [
+    {
+     "see": "the right column stays empty",
+     "means": "the picture is so common that one no longer sees it",
+     "next": "take it at its word: what would have to be there, a ticket, a coin, a wound?"
+    },
+    {
+     "see": "throws the metaphor out because it breaks",
+     "means": "every one breaks somewhere",
+     "next": "what is it still good for?"
+    },
+    {
+     "see": "the new picture says the same as the old",
+     "means": "maybe it comes from the same corner",
+     "next": "choose something from a kitchen, a garden or a game"
+    },
+    {
+     "see": "notices that people talk like this without thinking",
+     "means": "“spend time”, “win an argument”: yes",
+     "next": "listen for three more today"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-pictures-one-moment",
+   "can": "choose",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a girl waits outside the office for an answer",
+      "a": "the corridor as a tunnel",
+      "b": "the corridor as a stage"
+     },
+     {
+      "s": "two friends make up after a quarrel",
+      "a": "as people who mend a net",
+      "b": "as people who cross thin ice"
+     },
+     {
+      "s": "a boy hears applause for the first time",
+      "a": "the applause as rain",
+      "b": "the applause as a wave"
+     },
+     {
+      "s": "an old man leaves the house he was born in",
+      "a": "the house as an old coat",
+      "b": "the house as a ship"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the moment: {s}",
+   "ask": "write four sentences with this picture: {a} | the picture runs through: at least three words come from it, one of them a verb | do not use “like” or “as” | now the same moment with this picture: {b} | lay the two side by side: what is hopeful, dangerous or funny in one and not in the other? | which would you put into a story, and what would have to happen next? | read both aloud; let a partner say what is going to happen after each one",
+   "watch": [
+    {
+     "see": "net, ship and fire all in one text",
+     "means": "mixed pictures get in each other’s way",
+     "next": "choose one and strike the words from the others"
+    },
+    {
+     "see": "the picture is explained: “that means she was nervous”",
+     "means": "the picture has said it",
+     "next": "strike the explanation and read it again"
+    },
+    {
+     "see": "only the first sentence has the picture",
+     "means": "the picture has stopped",
+     "next": "what else belongs to the picture: a floor, a sound, a person?"
+    },
+    {
+     "see": "both versions feel the same",
+     "means": "the verbs may be the same",
+     "next": "change the verbs first"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which metaphor is better": "argued on the cards",
+  "a thing in the story that stands for something": "symbolism page",
+  "personification and other names": "pages on figurative language; here such sentences count as metaphor in the wide sense"
+ },
+ "sources": [
+  "https://courses.lumenlearning.com/suny-introliterature/chapter/literary-terms-2/",
+  "https://en.wikipedia.org/wiki/Metaphor",
+  "https://www.gutenberg.org/ebooks/46"
+ ],
+ "lines": {
+  "kind.w1": "a room is not a beehive; no word says that it is compared",
+  "kind.w2": "news has no wings; the picture sits in the verb",
+  "kind.w3": "nobody has a stone in the chest",
+  "kind.w4": "words do not cut skin",
+  "kind.w5": "the moon has no lantern; its light is called one",
+  "kind.w6": "he is called a part of a car",
+  "kind.w7": "a road does not move; the verb brings in the snake",
+  "kind.w8": "no wall can stand there; the distance is meant",
+  "kind.w9": "a bus has no lungs and no life",
+  "kind.w10": "an exam is not made of rock",
+  "kind.w11": "grief is no guest; it is spoken of as one",
+  "kind.w12": "a city has no eyes",
+  "kind.w13": "lake and table are compared with “as”",
+  "kind.w14": "a boy and a wolf are compared with “like”",
+  "kind.w15": "a sound and a door are compared with “like”",
+  "kind.w16": "clouds and sheets are compared with “like”",
+  "kind.w17": "hands and a fish are compared with “than”",
+  "kind.w18": "a crowd and a zipper are compared with “as if”",
+  "kind.w19": "Secret and coin are compared with “like”.",
+  "kind.w20": "a person and a shoe are compared with “as”",
+  "kind.w21": "a voice and gravel are compared with “like”",
+  "kind.w22": "a train and a day are compared with “as”",
+  "kind.w23": "thoughts and chickens are compared with “like”",
+  "kind.w24": "snow and boots are compared with “like”",
+  "kind.w25": "two people are really alike; nothing is spoken of in a picture",
+  "kind.w26": "“like” is a verb here and means to enjoy",
+  "kind.w27": "“as” names the job he really had",
+  "kind.w28": "nothing stands for something else; it can be exactly so",
+  "kind.w29": "the wall is a real wall, made of stone",
+  "kind.w30": "“as” means while here",
+  "kind.w31": "two people measured against each other, word for word",
+  "kind.w32": "odd, but parrots do say such things",
+  "kind.w33": "“like” introduces an example here",
+  "kind.w34": "there are many of them, but they can really be there",
+  "kind.w35": "the color can really be seen",
+  "kind.w36": "“than” compares two real lengths of time",
+  "kind": "how is this sentence meant?",
+  "kind.m": "two unlike things, and no word that says it is a comparison",
+  "kind.s": "two unlike things, and like, as or than says that they are compared",
+  "kind.p": "it can be true word for word, or it compares things of one kind",
+  "share.i1": "which likeness do the words of the passage bring out?",
+  "share.i1.why": "Street and river both take you along, “whether you want to or not”.",
+  "share.i2": "which likeness do the words of the passage bring out?",
+  "share.i2.why": "“opens, answers, and closes again” fits the man and the book",
+  "share.i3": "which likeness do the words of the passage bring out?",
+  "share.i3.why": "“Nobody was allowed to touch” is the rule in both places",
+  "share.i4": "which likeness do the words of the passage bring out?",
+  "share.i4.why": "He is against the bridge as soon as the mayor has come, so he turns as the wind blows.",
+  "share.i5": "which likeness do the words of the passage bring out?",
+  "share.i5.why": "“only a little left” fits the patience and the candle",
+  "share.i6": "which likeness do the words of the passage bring out?",
+  "share.i6.why": "Behind the glass the mouths move, but no sound gets through.",
+  "share.i7": "which likeness do the words of the passage bring out?",
+  "share.i7.why": "The suitcase “wants to go the other way”, as if it had a donkey’s will.",
+  "share.i8": "which likeness do the words of the passage bring out?",
+  "share.i8.why": "“Comes in, tired, and ties up” makes ships of the family.",
+  "share.i9": "which likeness do the words of the passage bring out?",
+  "share.i9.why": "“As big as a house” shows how much it has grown on the way.",
+  "share.i10": "which likeness do the words of the passage bring out?",
+  "share.i10.why": "Uncle and umbrella both open “only when things go badly”.",
+  "share.i11": "which likeness do the words of the passage bring out?",
+  "share.i11.why": "The big ones swim through and the small ones go unnoticed, so almost nobody is caught.",
+  "share.i12": "which likeness do the words of the passage bring out?",
+  "share.i12.why": "For each page that is finished, two more appear, like the heads.",
+  "share.i13": "which likeness do the words of the passage bring out?",
+  "share.i13.why": "“stay in it” and “run through” sort big things from names",
+  "share.i14": "which likeness do the words of the passage bring out?",
+  "share.i14.why": "“everything hurt” fits the feet and the day",
+  "share.i15": "which likeness do the words of the passage bring out?",
+  "share.i15.why": "“The crack was still there” says that nothing was mended",
+  "share.i16": "which likeness do the words of the passage bring out?",
+  "share.i16.why": "Many singers breathe in together, as one body does.",
+  "share.i17": "which likeness do the words of the passage bring out?",
+  "share.i17.why": "“Always the same spot” fits the bird and the ringing",
+  "share.i18": "which likeness do the words of the passage bring out?",
+  "share.i18.why": "Ice melts by noon, and the friendship would end just as soon.",
+  "share.i19": "which likeness do the words of the passage bring out?",
+  "share.i19.why": "The librarian chooses “exactly one book” for you, as one chooses a medicine.",
+  "share.i20": "which likeness do the words of the passage bring out?",
+  "share.i20.why": "The debt “barked” at night, so that was when it gave him no peace.",
+  "share.i21": "which likeness do the words of the passage bring out?",
+  "share.i21.why": "“nobody could find it” fits a drawer in a mess and a team without order",
+  "share.i22": "which likeness do the words of the passage bring out?",
+  "share.i22.why": "Without stations a train does not stop, and nobody can get off.",
+  "share.i23": "which likeness do the words of the passage bring out?",
+  "share.i23.why": "“At six he switches it off” ties the smile to the opening hours",
+  "share.i24": "which likeness do the words of the passage bring out?",
+  "share.i24.why": "Whoever gets between two blades is cut, and so it is with the sisters.",
+  "share.i25": "which likeness do the words of the passage bring out?",
+  "share.i25.why": "One small wheel is gone, and then the whole watch stands still.",
+  "share.i26": "which likeness do the words of the passage bring out?",
+  "share.i26.why": "The more a cat is called, the farther it may go, and so did sleep.",
+  "share.i27": "which likeness do the words of the passage bring out?",
+  "share.i27.why": "“until you need it” fits the tire and the advice",
+  "share.i28": "which likeness do the words of the passage bring out?",
+  "share.i28.why": "“got off where we had got on” says that they only went round",
+  "share.i29": "which likeness do the words of the passage bring out?",
+  "share.i29.why": "“Ten minutes later” all was over, the rain and the anger",
+  "share.i30": "which likeness do the words of the passage bring out?",
+  "share.i30.why": "After the last match there is no other, so nobody wants to waste it.",
+  "share.i31": "which likeness do the words of the passage bring out?",
+  "share.i31.why": "His back was bent, so he had the shape of the mark.",
+  "share.i32": "which likeness do the words of the passage bring out?",
+  "share.i32.why": "“Until the boat came” tells that the waiting was tense and then ended."
+ }
+}

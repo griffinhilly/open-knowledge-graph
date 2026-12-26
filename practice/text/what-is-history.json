@@ -1,0 +1,200 @@
+{
+ "title": "What is history?",
+ "intro": "You are learning two things that are easy to mix up. The past is what happened. History is what we can work out about it from what is left.",
+ "errors": {
+  "calls-a-choice-a-fact": {
+   "means": "The accounts tell different things, and neither shuts the other out.",
+   "next": "Can both be true at once? Then they do not clash about a fact."
+  },
+  "calls-a-cause-a-fact": {
+   "means": "Both accounts agree on what happened. They differ on why.",
+   "next": "What would a single paper have to say to settle it?"
+  },
+  "calls-a-fact-a-view": {
+   "means": "This is a question of fact. You may think that in history everything is opinion.",
+   "next": "Is there a paper or a thing that could settle it?"
+  },
+  "mixes-choice-and-cause": {
+   "means": "You mixed up what is told with why it happened. Both are interpretation, the part that a historian argues for.",
+   "next": "Look for “because”, “led to” or “thanks to”. Then the difference is about the cause."
+  },
+  "takes-a-trace-for-history": {
+   "means": "A trace, something left over, is not yet an account. It says little until somebody asks it.",
+   "next": "Was it there at the time, or did somebody work it out later?"
+  },
+  "takes-a-finding-for-a-view": {
+   "means": "This is a finding. It can be checked against sources.",
+   "next": "Could one look it up, count it or date it?"
+  },
+  "takes-a-view-for-a-finding": {
+   "means": "This is an interpretation, even if it sounds certain.",
+   "next": "Words such as “main cause”, “turning point” and “great” need an argument."
+  }
+ },
+ "tasks": {
+  "where-do-they-differ": {
+   "title": "Where do they differ?",
+   "about": "This checks that you can say whether two accounts differ in a fact, in the choice or in the explanation."
+  },
+  "trace-finding-or-view": {
+   "title": "Trace, finding or view?",
+   "about": "This checks that you can tell a trace, a finding and an interpretation apart."
+  },
+  "two-true-accounts": {
+   "title": "Two true accounts",
+   "materials": "paper and pencil",
+   "setup": "The subject:\n{e}",
+   "say": "Write down six facts that nobody would dispute.\nAccount A: write four sentences {a}. Use four of the facts.\nAccount B: write four sentences {b}. Make every sentence true again.\nMark in both: which facts are left out? Which word gives praise or blame?\nA trace is something left over. Which of these traces could show in 100 years what happened, and what would be missing?\n{w}\nWrite a third account of three sentences that readers of A and of B would both accept.",
+   "watch": [
+    {
+     "see": "If something in one account is false:",
+     "means": "It is then a mistake, not a second view.",
+     "next": "Strike it and choose among true facts."
+    },
+    {
+     "see": "If the two accounts sound the same:",
+     "means": "Your choice of facts has not changed.",
+     "next": "Begin each with another person."
+    },
+    {
+     "see": "If the third account is dull:",
+     "means": "It says only what all accept.",
+     "next": "Add one explanation and the reason for it."
+    },
+    {
+     "see": "If you think “So everybody has their own truth.”:",
+     "means": "The six facts did not change.",
+     "next": "Ask which account would break if one of them were false."
+    }
+   ],
+   "safety": "Take a day or an event that you do not mind talking about.",
+   "values": {
+    "one school day last week": "one school day last week",
+    "from the view of somebody who loves sports": "from the view of somebody who loves sports",
+    "from the view of the person who cleans the building": "from the view of the person who cleans the building",
+    "the timetable, a photo of the board, what the class chat says": "“the timetable”\n“a photo of the board”\n“what the class chat says”",
+    "a match or a contest that you saw": "a match or a contest that you saw",
+    "for the paper of the winners": "for the paper of the winners",
+    "for the paper of the losers": "for the paper of the losers",
+    "the score sheet, a film, two witnesses": "“the score sheet”\n“a film”\n“two witnesses”",
+    "the last big storm where you live": "the last big storm where you live",
+    "with the weather in the first place": "with the weather in the first place",
+    "with the neighbors in the first place": "with the neighbors in the first place",
+    "the weather record, a photo, a note from the power company": "“the weather record”\n“a photo”\n“a note from the power company”",
+    "the building of something in your town": "the building of something in your town",
+    "as a success": "that show it as a success",
+    "as a loss for somebody": "that show it as a loss for somebody",
+    "old and new photos, the plan, a letter to the paper": "“old and new photos”\n“the plan”\n“a letter to the paper”"
+   }
+  },
+  "three-witnesses-one-night": {
+   "title": "Three witnesses",
+   "materials": "paper and pencil",
+   "setup": "The question:\n“{q}”\nWhat is left:\n{s}",
+   "say": "Each thing left over is a trace. For each one: who made it, when and what for? Or did nature make it?\nWhat does each show by itself, and what does it not show?\nPut them together and write your answer with a “because”.\nNow compare:\n{r}\nOne more step:\n“{x}”\nWhich find would make you change your mind?",
+   "watch": [
+    {
+     "see": "If you trust only the written trace:",
+     "means": "Writing can lie or be wrong.",
+     "next": "Look for something that nobody made in order to convince you."
+    },
+    {
+     "see": "If you threw out a trace because it is one-sided:",
+     "means": "A one-sided trace still tells about the person who made it.",
+     "next": "Ask what they wanted people to believe."
+    },
+    {
+     "see": "If your answer is more certain than the traces:",
+     "means": "Say how sure you are.",
+     "next": "Use “surely”, “probably” or “perhaps”."
+    },
+    {
+     "see": "If you wrote that nobody can know, because nobody was there:",
+     "means": "Traces that do not depend on each other can agree.",
+     "next": "Ask how likely that is by chance."
+    }
+   ],
+   "values": {
+    "when did the great earthquake off the coast of Washington and Oregon happen?": "When did the great earthquake off the coast of Washington and Oregon happen?",
+    "dead cedars whose last ring grew in 1699; stories on the coast of a night when the sea came in, with no year; Japanese harbor reports of waves on January 27 and 28, 1700, with no earthquake felt there": "1. Dead cedars whose last ring grew in 1699.\n2. Stories on the coast of a night when the sea came in, with no year.\n3. Japanese harbor reports of waves on January 27 and 28, 1700, with no earthquake felt there.",
+    "the evening of January 26, 1700; the trees give the year, the reports the day, the stories the night": "It happened on the evening of January 26, 1700. The trees give the year, the reports the day and the stories the night.",
+    "which source would have been enough alone?": "Which source would have been enough alone?",
+    "who built the stone walls of Great Zimbabwe?": "Who built the stone walls of Great Zimbabwe?",
+    "pottery and house floors like those of the Shona; pieces of Chinese bowls and glass beads; books by colonial writers who said that Phoenicians or Arabs had built them": "1. Pottery and house floors like those of the Shona.\n2. Pieces of Chinese bowls and glass beads.\n3. Books by colonial writers who said that Phoenicians or Arabs had built the walls.",
+    "ancestors of the Shona, from the 11th century on; the bowls came by trade; the books show what the colonial rulers wanted to believe": "Ancestors of the Shona built them, from the 11th century on. The bowls came by trade. The books show what the colonial rulers wanted to believe.",
+    "why does the book still belong in the case, although it is wrong?": "Why do the books still belong in the case, although they are wrong?",
+    "is the paper real in which the emperor Constantine gives land and power to the pope?": "Is the paper real in which the emperor Constantine gives land and power to the pope?",
+    "the paper is dated by two consuls who never held office together; it uses the word for a fief, which did not exist in his time; popes later pointed to it": "1. The paper is dated by two consuls, high officials, who never held office together.\n2. It uses the word for a fief, land held for service. That word did not exist in his time.\n3. Popes later pointed to the paper.",
+    "no; it was forged, probably in the 8th century; Lorenzo Valla showed it in 1440 from its language": "No. It was forged, probably in the 8th century. Lorenzo Valla showed this in 1440 from its language.",
+    "what does the forgery tell about the 8th century?": "What does the forgery tell about the 8th century?"
+   }
+  }
+ },
+ "lines": {
+  "dif": "Two accounts of one invented town or land. What do they differ about? Tap one. Then tap the check mark.",
+  "dif.fact": "A source could settle it. This is a clash about a fact.",
+  "dif.choice": "Both can be true. This is a difference in choice.",
+  "dif.why": "It has to be argued. This is a difference about why or how much.",
+  "dif.r1": "The mill burned once, and a newspaper or insurance paper could settle the year. This is a clash about a fact.",
+  "dif.r2": "Both agree on a strike and differ on what drove it. This is a difference about why or how much.",
+  "dif.r3": "Both can be true, since each looks at other people. This is a difference in choice.",
+  "dif.r4": "A count from that year could settle the number. This is a clash about a fact.",
+  "dif.r5": "The failing is agreed and the cause is not. This is a difference about why or how much.",
+  "dif.r6": "Both agree on barn and building and choose where to begin. This is a difference in choice.",
+  "dif.r7": "The handwriting could show which of the two wrote it. This is a clash about a fact.",
+  "dif.r8": "They weigh effects differently, and no single paper settles that. This is a difference about why or how much.",
+  "dif.r9": "One account zooms in and the other zooms out. This is a difference in choice.",
+  "dif.r10": "Finds of salt or an account book could decide it. This is a clash about a fact.",
+  "dif.r11": "That she gave way is agreed and her reasons are argued. This is a difference about why or how much.",
+  "dif.r12": "The same campaign is seen from two places. This is a difference in choice.",
+  "dif.r13": "Both say that people left and differ on what made them go. This is a difference about why or how much.",
+  "dif.r14": "They judge how much the printer mattered, which has to be argued. This is a difference about why or how much.",
+  "dif.r15": "Other sources let other people speak. This is a difference in choice.",
+  "dif.r16": "Payments to masons or the layers of the wall could show it. This is a clash about a fact.",
+  "dif.r17": "Each title says what is put first, and both report both things. This is a difference in choice.",
+  "dif.r18": "The facts are the same and each story ends in another year. This is a difference in choice.",
+  "dif.r19": "A wreck, a list or a report could settle the count. This is a clash about a fact.",
+  "dif.r20": "They agree that both came together and differ on which led to which. This is a difference about why or how much.",
+  "dif.r21": "How much room somebody gets is a matter of choosing. This is a difference in choice.",
+  "dif.r22": "Its rooms, its lamp or an order could show its use. This is a clash about a fact.",
+  "dif.r23": "The closing is agreed and why it came is not. This is a difference about why or how much.",
+  "dif.r24": "A photo, letter or guest book from 1902 could decide it. This is a clash about a fact.",
+  "lay": "What is this? Tap one. Then tap the check mark.",
+  "lay.trace": "It is something left from the past. So it is a source.",
+  "lay.find": "Sources can settle it. So it is a finding.",
+  "lay.view": "It needs an argument. So it is an interpretation.",
+  "lay.r1": "These trees are left from the event itself. So it is a source.",
+  "lay.r2": "Wave reports, tree rings and soil show it, and this can be checked again. So it is a finding.",
+  "lay.r3": "People wrote this report at the time. So it is a source.",
+  "lay.r4": "It judges what would have happened, which needs an argument. So it is an interpretation.",
+  "lay.r5": "This spoken memory is left from the past. So it is a source.",
+  "lay.r6": "The place and the year are on record. So it is a finding.",
+  "lay.r7": "This thing comes from the voyage itself. So it is a source.",
+  "lay.r8": "“Main cause” weighs one cause against others. So it is an interpretation.",
+  "lay.r9": "The walls themselves are left from that time. So it is a source.",
+  "lay.r10": "Finds at the place settle who built it. So it is a finding.",
+  "lay.r11": "“Most important” depends on what you measure and compare. So it is an interpretation.",
+  "lay.r12": "This thing lay there. So it is a source.",
+  "lay.r13": "The pieces of bowls show that goods arrived. So it is a finding.",
+  "lay.r14": "“Real reason” picks one cause among several. So it is an interpretation.",
+  "lay.r15": "Writers of that century report the journey, and their reports agree. So it is a finding.",
+  "lay.r16": "This text of that time has come down to us. So it is a source.",
+  "lay.r17": "“Greatest” needs a measure and an argument. So it is an interpretation.",
+  "lay.r18": "This handed-down song has to be weighed like any other trace. So it is a source.",
+  "lay.r19": "Words and dates in the paper do not fit his time. So it is a finding.",
+  "lay.r20": "Even a copy of a forgery is left from its time and tells about it. So it is a source.",
+  "lay.r21": "“More than” calls for weighing and arguing. So it is an interpretation.",
+  "lay.r22": "This tablet was in use at that time. So it is a source.",
+  "lay.r23": "One can count what the tablets are about. So it is a finding.",
+  "lay.r24": "This is a judgment on worth that tablets alone cannot settle. So it is an interpretation.",
+  "lay.r25": "This small list comes from the time itself. So it is a source.",
+  "lay.r26": "One can look the bakeries up and count them. So it is a finding.",
+  "lay.r27": "“Happier” leaves open for whom and how to measure it. So it is an interpretation.",
+  "lay.r28": "This photo was made at the time. So it is a source.",
+  "lay.r29": "One can count the children. So it is a finding.",
+  "lay.r30": "“Too strict” sets a measure that has to be argued. So it is an interpretation.",
+  "lay.r31": "These marks in nature are left over from the past. So it is a source.",
+  "lay.r32": "“Turning point” says that this change counts more than others. So it is an interpretation.",
+  "lay.r33": "A dated report from that very week gives the day. So it is a finding."
+ }
+}

@@ -1,0 +1,841 @@
+{
+ "topic": "epideictic-rhetoric-praise-blame",
+ "learner": "self",
+ "understand": {
+  "now": "a speech of praise or blame does not ask for a vote or a verdict; it says what we honor, here and now",
+  "three": "three kinds of speech: what shall we do (future), was it just (past), what deserves honor or blame (present)",
+  "show": "praise convinces when it shows a small true scene, not when it adds bigger adjectives",
+  "share": "the listeners mostly share the value already; the speech makes it clear and strong",
+  "fair": "blame speaks of a deed and its harm, not of what somebody is; praise does not lie either",
+  "why": "what a group praises again and again shapes what its members try to be"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells the three kinds of public speech apart"
+  },
+  "detail": {
+   "claim": "explain",
+   "does": "finds the scene that shows a quality"
+  },
+  "praise": {
+   "claim": "produce",
+   "does": "gives a one-minute speech of praise with one true scene"
+  },
+  "ground": {
+   "claim": "transfer",
+   "does": "finds the value behind a famous ceremonial speech"
+  }
+ },
+ "errors": {
+  "hears-a-plan": {
+   "looks": "takes it for a speech about what to do",
+   "suggests": "may hear any strong wish as a plan",
+   "next": "is there a decision that the listeners can take?"
+  },
+  "hears-a-trial": {
+   "looks": "takes it for a speech about what happened",
+   "suggests": "may go by the past tense",
+   "next": "is something in doubt that must be judged, or do all agree and honor it?"
+  },
+  "hears-praise-or-blame": {
+   "looks": "takes it for praise or blame",
+   "suggests": "may go by the warm or angry tone",
+   "next": "ask: what do the listeners have to do afterward: decide, judge, or honor?"
+  },
+  "names-it-again": {
+   "looks": "picks another general word of praise",
+   "suggests": "bigger words feel stronger",
+   "next": "could you film it? if not, it is still only a name"
+  },
+  "shows-another-quality": {
+   "looks": "picks a scene that shows something else",
+   "suggests": "the scene is vivid, so it tempts",
+   "next": "ask which quality a stranger would name after this scene"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-three-kinds",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "f": "It asks what we should do",
+     "p": "It asks what happened, and was it just",
+     "n": "It honors or blames"
+    },
+    "items": [
+     {
+      "t": "“Vote for the bridge, and the two villages will be neighbors.”",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“If we wait another year, the roof will not wait with us.”",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“I ask you to give this money to the night school.”",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“Two roads are open to this town, and one is cheaper.”",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“Let the market stay on the square, for the shops live from it.”",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“With a second nurse, nobody would have to wait until noon.”",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“Before you sign, think of those who will pay in ten years.”",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“We could plant the hill now or pay for the mud later.”",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“Say no tonight, and you can still say yes in spring.”",
+      "g": "f",
+      "w": "f9",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“Our children will thank us for a clean river, so begin.”",
+      "g": "f",
+      "w": "f10",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“The team needs a new captain by Friday; I propose Ada.”",
+      "g": "f",
+      "w": "f11",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“Close the old mine and train the miners first.”",
+      "g": "f",
+      "w": "f12",
+      "e": {
+       "p": "hears-a-trial",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“She was at the lake that night, and three people saw her.”",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“He signed the paper, but nobody had told him what it said.”",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“My client took the bread; he did not break the door.”",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“The letter is false, and I shall show you who wrote it.”",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“You have heard two stories; only one fits the lock.”",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“What she did was hard, but the law allowed it.”",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“The company knew of the leak in May and told no one.”",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“Look at the date: the promise was made before the sale.”",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“He struck first. The scar on her arm says so.”",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“Nobody saw him leave, so nobody can say when he left.”",
+      "g": "p",
+      "w": "p10",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“The goats were his. The fence that failed was not.”",
+      "g": "p",
+      "w": "p11",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“Find her not guilty, for the money was a gift.”",
+      "g": "p",
+      "w": "p12",
+      "e": {
+       "f": "hears-a-plan",
+       "n": "hears-praise-or-blame"
+      }
+     },
+     {
+      "t": "“For forty years she opened this library before the sun was up.”",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     },
+     {
+      "t": "“Here is a man who shared his last coat.”",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     },
+     {
+      "t": "“Shame on a hand that strikes a sleeping dog.”",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     },
+     {
+      "t": "“Today we name this bridge after the woman who dreamed it.”",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     },
+     {
+      "t": "“Graduates, you kept going when the lights went out.”",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     },
+     {
+      "t": "“No prize is big enough for a friend like this.”",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     },
+     {
+      "t": "“They were called too slow. They crossed the desert.”",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     },
+     {
+      "t": "“To mock the weak is the habit of the small.”",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     },
+     {
+      "t": "“We are gathered to say thank you, and thank you is too short.”",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     },
+     {
+      "t": "“He never missed a rehearsal, and he never said so.”",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     },
+     {
+      "t": "“This cup goes to the team that lost with a song.”",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     },
+     {
+      "t": "“Let us be silent for those who built this wall.”",
+      "g": "n",
+      "w": "n12",
+      "e": {
+       "f": "hears-a-plan",
+       "p": "hears-a-trial"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-scene-shows-it",
+   "can": "detail",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "scene",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Praise: an uncle. Quality: patience.",
+      "a": "He tied the same shoe eleven times that morning.",
+      "no": {
+       "He was the most patient man I ever knew.": "names-it-again",
+       "He lifted a piano on his own.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Praise: a neighbor. Quality: courage.",
+      "a": "She knocked at the angry man’s door, alone.",
+      "no": {
+       "Her courage was truly great and rare.": "names-it-again",
+       "She knew the names of all the birds on our street.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Praise: a cook. Quality: generosity.",
+      "a": "He set a plate for whoever might still come.",
+      "no": {
+       "His heart was as big as a house, and everybody knew it.": "names-it-again",
+       "He never burned a single loaf in thirty years.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Blame: a landlord. Quality: carelessness.",
+      "a": "The third step was loose from May to November.",
+      "no": {
+       "He was careless beyond all words.": "names-it-again",
+       "He raised the rent twice.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Praise: a teacher. Quality: fairness.",
+      "a": "She put her own son’s paper back in the pile.",
+      "no": {
+       "Fairness was the law of her whole life.": "names-it-again",
+       "She could sing the capitals of all countries by heart.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Praise: a goalkeeper. Quality: modesty.",
+      "a": "She pointed at the defenders when we cheered.",
+      "no": {
+       "She was modest and humble in everything that she did.": "names-it-again",
+       "She trained in the rain, in the snow and in the dark.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Praise: a bus driver. Quality: kindness.",
+      "a": "He waited while an old man counted his coins.",
+      "no": {
+       "A kinder soul has never lived in this town.": "names-it-again",
+       "He knew every street without looking at a map.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Praise: an engineer. Quality: care.",
+      "a": "She checked each bolt twice, and then once more.",
+      "no": {
+       "Her care was beyond any praise of mine.": "names-it-again",
+       "She spoke five languages.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Blame: a guide. Quality: cowardice.",
+      "a": "He was the first one in the only boat.",
+      "no": {
+       "He was a coward through and through.": "names-it-again",
+       "He forgot the bread.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Praise: a sister. Quality: humor.",
+      "a": "She named our broken car Tomorrow.",
+      "no": {
+       "Nobody was ever funnier than she was.": "names-it-again",
+       "She repaired our broken car with a spoon.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Praise: a janitor. Quality: loyalty.",
+      "a": "He came to every game, also when we had lost ten.",
+      "no": {
+       "He was as loyal as a man can be.": "names-it-again",
+       "He could open any lock in the building within a minute.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Praise: a poet. Quality: honesty.",
+      "a": "She printed the letter in which she was wrong.",
+      "no": {
+       "Truth itself spoke through her pen.": "names-it-again",
+       "She wrote four hundred poems, most of them at night.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Praise: a nurse. Quality: calm.",
+      "a": "He hummed while the lamp swung and the ship rolled.",
+      "no": {
+       "His calm was famous among all who met him.": "names-it-again",
+       "He had once won a race against a horse.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Blame: a town. Quality: coldness.",
+      "a": "Nine doors opened a crack and shut again.",
+      "no": {
+       "It was the coldest town that one can imagine.": "names-it-again",
+       "The streets were narrow and the shops closed at five.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Praise: a grandmother. Quality: curiosity.",
+      "a": "At ninety she took the radio apart to find the voice.",
+      "no": {
+       "Her curious mind never slept, not even for one hour.": "names-it-again",
+       "She gave each of us a coin on Sundays.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Praise: a runner. Quality: fair play.",
+      "a": "He stopped to help up the man he had to beat.",
+      "no": {
+       "Fair play was in his blood.": "names-it-again",
+       "He ran the last mile faster than anyone before him.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Praise: a farmer. Quality: hope.",
+      "a": "She sowed again in the week after the flood.",
+      "no": {
+       "Hope was her second name.": "names-it-again",
+       "She owned the oldest tractor in the whole valley.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Praise: a carpenter. Quality: precision.",
+      "a": "You could not slide a hair between his boards.",
+      "no": {
+       "His precision was without equal in the whole wide land.": "names-it-again",
+       "He worked for free when the school burned down.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Blame: a king. Quality: greed.",
+      "a": "He counted the spoons after his own wedding.",
+      "no": {
+       "His greed knew no limits and no shame.": "names-it-again",
+       "He was afraid of cats, owls and thunder.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Praise: a librarian. Quality: discretion.",
+      "a": "She turned your book face down on the desk.",
+      "no": {
+       "One could trust her, always and fully.": "names-it-again",
+       "She read three novels a week.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Praise: a miner. Quality: humility.",
+      "a": "He wore his medal once, to please his mother.",
+      "no": {
+       "He was the humblest hero of all the heroes of our town.": "names-it-again",
+       "He could tell by the smell which way the air was moving.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Praise: a tailor. Quality: thrift.",
+      "a": "He kept the buttons of coats long gone.",
+      "no": {
+       "Thrift was his guiding star from his first day to his last.": "names-it-again",
+       "He taught his trade to two boys from the next village.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Praise: an old team mate. Quality: team spirit.",
+      "a": "She carried the water when she could not play.",
+      "no": {
+       "Team spirit was everything to her.": "names-it-again",
+       "She scored forty goals in a single season with one good knee.": "shows-another-quality"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Praise: a scientist. Quality: openness to doubt.",
+      "a": "On her wall hung a list: What I got wrong.",
+      "no": {
+       "She had the most open mind in all of science.": "names-it-again",
+       "She worked with a microscope older than herself.": "shows-another-quality"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-minute-of-praise",
+   "can": "praise",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "somebody whose work nobody notices",
+      "e": "the person who salts the steps at five in the morning"
+     },
+     {
+      "w": "a thing that has served for years",
+      "e": "an old backpack with a mended strap"
+     },
+     {
+      "w": "a character from a book",
+      "e": "the friend of the hero who carries the bags"
+     },
+     {
+      "w": "a tree, an animal or a place",
+      "e": "the bench where everybody waits"
+     }
+    ]
+   },
+   "materials": "paper; a timer",
+   "setup": "praise {w}, for example: {e}",
+   "ask": "write the quality in one word on the back of the sheet | write one scene in which it can be seen; do not use the word | say what would be missing without it | end with a line that others could say along | speak or sign for one minute; with a partner: can they name the word on the back? alone: record it, play it back after an hour and name it | what makes this a speech of praise and not of advice? nobody has to decide anything afterward",
+   "watch": [
+    {
+     "see": "the partner names another quality",
+     "means": "the scene shows that one more clearly",
+     "next": "keep it and change your word, or change the scene"
+    },
+    {
+     "see": "it is a list of good qualities",
+     "means": "each one stays pale",
+     "next": "keep one and give it a scene"
+    },
+    {
+     "see": "you make it bigger than it was",
+     "means": "listeners who know it stop believing",
+     "next": "take the true small detail; it is enough"
+    },
+    {
+     "see": "your voice shakes or it makes you laugh",
+     "means": "both belong to such speeches",
+     "next": "pause, breathe out, go on"
+    }
+   ],
+   "safety": "choose whom or what you praise freely; nobody has to speak about a loss or about family; do not record other people without asking them"
+  },
+  {
+   "id": "what-did-lincoln-honor",
+   "can": "ground",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "“The world will little note nor long remember what we say here, but it can never forget what they did here.”",
+      "h": "what does he set against what?"
+     },
+     {
+      "q": "“But in a larger sense, we cannot dedicate, we cannot consecrate, we cannot hallow this ground.”",
+      "h": "why does he say no three times to the very thing they came for?"
+     },
+     {
+      "q": "“It is for us the living rather to be dedicated here to the unfinished work”",
+      "h": "where does he turn from the dead to the listeners?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "In 1863, in the middle of the American Civil War, President Abraham Lincoln spoke for about two minutes at the opening of a cemetery for fallen soldiers. One line: {q}",
+   "ask": "say the line in your own words; hallow means to make holy | {h} | which value does the line hold up? | the audience did not have to vote or judge: so what was the speech for? | a counterexample to a neat box: Lincoln also asks the living to go on with a task; so a speech of honor can look ahead too | write a line of your own for a small occasion, with the same turn: not our words, but their deed",
+   "watch": [
+    {
+     "see": "you name the value as courage",
+     "means": "one good answer; sacrifice, equality and duty fit too",
+     "next": "give the words in the line that carry it"
+    },
+    {
+     "see": "you say that he makes a plan",
+     "means": "the task he names is a value, not a measure to vote on",
+     "next": "what exactly would the listeners decide?"
+    },
+    {
+     "see": "old words stop you",
+     "means": "normal after so many years",
+     "next": "put a word of today in its place, then read again"
+    },
+    {
+     "see": "you disagree with a thought in it",
+     "means": "allowed; first say what the line does",
+     "next": "then answer it in a sentence of your own"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "funeral speeches as a writing task": "nobody has to write about a loss",
+  "courtroom and policy speeches in detail": "forensic-rhetoric-judgment, deliberative-rhetoric-policy",
+  "whether somebody deserved praise": "not scored"
+ },
+ "sources": [
+  "http://classics.mit.edu/Aristotle/rhetoric.1.i.html",
+  "https://avalon.law.yale.edu/19th_century/gettyb.asp"
+ ],
+ "lines": {
+  "kind.f1": "The listeners can still decide about the bridge.",
+  "kind.f2": "The listeners can still decide whether to wait.",
+  "kind.f3": "The listeners can still decide who gets the money.",
+  "kind.f4": "The listeners can still decide between two roads.",
+  "kind.f5": "The listeners can still decide where the market will be.",
+  "kind.f6": "The listeners can still decide about a second nurse.",
+  "kind.f7": "The listeners can still decide whether to sign.",
+  "kind.f8": "The listeners can still decide whether to plant the hill.",
+  "kind.f9": "The listeners can still decide between no and yes.",
+  "kind.f10": "The listeners can still decide to begin with the river.",
+  "kind.f11": "The listeners can still decide who will be captain.",
+  "kind.f12": "The listeners can still decide what happens to the mine.",
+  "kind.p1": "The listeners must judge where she was that night.",
+  "kind.p2": "The listeners must judge whether he is to blame for signing.",
+  "kind.p3": "The listeners must judge which deeds he did.",
+  "kind.p4": "The listeners must judge who wrote the letter.",
+  "kind.p5": "The listeners must judge which story is true.",
+  "kind.p6": "The listeners must judge whether the deed was lawful.",
+  "kind.p7": "The listeners must judge whether the company hid the leak.",
+  "kind.p8": "The listeners must judge which came first, promise or sale.",
+  "kind.p9": "The listeners must judge who struck first.",
+  "kind.p10": "The listeners must judge whether the time can be proved.",
+  "kind.p11": "The listeners must judge who answers for the damage.",
+  "kind.p12": "The listeners must judge whether she is guilty.",
+  "kind.n1": "The line honors her work; it is in the past, but nobody doubts it.",
+  "kind.n2": "The line honors a man for sharing.",
+  "kind.n3": "The line blames cruelty; there is nothing to vote on.",
+  "kind.n4": "The line honors the woman; the name is already chosen.",
+  "kind.n5": "The line honors the graduates for keeping on.",
+  "kind.n6": "The line honors a friend; no real prize is being decided.",
+  "kind.n7": "The line honors people by contrast: called slow, they crossed the desert.",
+  "kind.n8": "The line blames a habit; there is nothing to vote on.",
+  "kind.n9": "The line honors somebody with thanks.",
+  "kind.n10": "The line honors him for work without boasting.",
+  "kind.n11": "The line honors a team; the cup is already given.",
+  "kind.n12": "The line honors the builders; the silence is a sign, not a plan.",
+  "kind": "One line from a speech. Which kind of speech is it?",
+  "kind.f": "a choice lies ahead, and the listeners can decide it",
+  "kind.p": "something is in doubt or on trial, and the listeners judge it",
+  "kind.n": "nothing has to be decided; the speaker says what deserves honor or shame",
+  "scene.i1": "Which sentence shows the quality, so that you can see it?",
+  "scene.i1.why": "You can count the eleven times, and that is patience.",
+  "scene.i2": "Which sentence shows the quality, so that you can see it?",
+  "scene.i2.why": "You can picture her at the door, and “alone” shows the risk.",
+  "scene.i3": "Which sentence shows the quality, so that you can see it?",
+  "scene.i3.why": "You can picture the extra plate, and it is there for a stranger.",
+  "scene.i4": "Which sentence shows the quality, so that you can see it?",
+  "scene.i4.why": "You can picture the loose step, and nobody mends it for half a year.",
+  "scene.i5": "Which sentence shows the quality, so that you can see it?",
+  "scene.i5.why": "You can picture the paper going back, and her son waits like the others.",
+  "scene.i6": "Which sentence shows the quality, so that you can see it?",
+  "scene.i6.why": "You can picture the finger, and it points away from herself.",
+  "scene.i7": "Which sentence shows the quality, so that you can see it?",
+  "scene.i7.why": "You can picture him waiting, and it costs him time.",
+  "scene.i8": "Which sentence shows the quality, so that you can see it?",
+  "scene.i8.why": "You can count the checks, and there are three for each bolt.",
+  "scene.i9": "Which sentence shows the quality, so that you can see it?",
+  "scene.i9.why": "You can picture the boat, and he thinks of himself first.",
+  "scene.i10": "Which sentence shows the quality, so that you can see it?",
+  "scene.i10.why": "You can hear the joke, and it makes a broken car funny.",
+  "scene.i11": "Which sentence shows the quality, so that you can see it?",
+  "scene.i11.why": "You can picture him there, and ten defeats do not keep him away.",
+  "scene.i12": "Which sentence shows the quality, so that you can see it?",
+  "scene.i12.why": "You can picture the printed letter, and it shows her own mistake.",
+  "scene.i13": "Which sentence shows the quality, so that you can see it?",
+  "scene.i13.why": "You can hear the hum, and it goes on in the storm.",
+  "scene.i14": "Which sentence shows the quality, so that you can see it?",
+  "scene.i14.why": "You can hear the nine doors, and not one stays open.",
+  "scene.i15": "Which sentence shows the quality, so that you can see it?",
+  "scene.i15.why": "You can picture the open radio, and she is ninety.",
+  "scene.i16": "Which sentence shows the quality, so that you can see it?",
+  "scene.i16.why": "You can picture him stop, and he gives up time for a rival.",
+  "scene.i17": "Which sentence shows the quality, so that you can see it?",
+  "scene.i17.why": "You can picture her sowing, and the flood was only a week ago.",
+  "scene.i18": "Which sentence shows the quality, so that you can see it?",
+  "scene.i18.why": "You can picture the hair, and it finds no gap.",
+  "scene.i19": "Which sentence shows the quality, so that you can see it?",
+  "scene.i19.why": "You can picture him counting, and it is his own wedding.",
+  "scene.i20": "Which sentence shows the quality, so that you can see it?",
+  "scene.i20.why": "You can picture the book, and she keeps its title to herself.",
+  "scene.i21": "Which sentence shows the quality, so that you can see it?",
+  "scene.i21.why": "You can picture the medal, and he wore it only for his mother.",
+  "scene.i22": "Which sentence shows the quality, so that you can see it?",
+  "scene.i22.why": "You can picture the old buttons, and he throws none away.",
+  "scene.i23": "Which sentence shows the quality, so that you can see it?",
+  "scene.i23.why": "You can picture her with the water, and she helps without playing.",
+  "scene.i24": "Which sentence shows the quality, so that you can see it?",
+  "scene.i24.why": "You can picture the list, and everybody can read her mistakes."
+ }
+}

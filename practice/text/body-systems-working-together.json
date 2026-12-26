@@ -1,0 +1,211 @@
+{
+ "title": "Body systems working together",
+ "intro": "You are learning how organ systems, teams of organs with one job, depend on one another.",
+ "errors": {
+  "names-the-wrong-system": {
+   "means": "You may be giving the job to a system that sits close by.",
+   "next": "Ask what goes into that system and what comes out."
+  },
+  "thinks-systems-work-alone": {
+   "means": "You may be seeing one system only, as they are often learned one at a time.",
+   "next": "Ask where that system got what it uses."
+  },
+  "thinks-only-of-exercise": {
+   "means": "You may think systems work together mostly in sport.",
+   "next": "Ask what goes on during sleep."
+  },
+  "turns-the-feedback-round": {
+   "means": "The arrows may have turned round, so that the body seems to push a change further.",
+   "next": "Ask whether there is too much or too little, and what brings it back."
+  },
+  "expects-an-exact-number": {
+   "means": "You may expect the body to keep one exact number.",
+   "next": "Ask what range is usual."
+  },
+  "slips-in-the-numbers": {
+   "means": "A sum has slipped, perhaps between beats and liters.",
+   "next": "Write the units beside each number."
+  },
+  "thinks-one-loss-stops-all": {
+   "means": "It may seem that one change stops the whole body, like a row of dominoes.",
+   "next": "Ask what could take over a part of the job."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "which-link-is-this": {
+   "title": "Which link is this?",
+   "about": "This checks that you can tell carrying, controlling and trading with the outside apart."
+  },
+  "what-does-the-other-one-do": {
+   "title": "What happens next?",
+   "about": "This checks that you can follow a change from system to system."
+  },
+  "one-hour-many-systems": {
+   "title": "One hour, many systems",
+   "materials": "paper and pencil",
+   "setup": "The hour: {h}.",
+   "say": "1. Draw a box for each system that takes part. Find five or more. Some that belong: {s}.\n2. Draw arrows. On each, write what is handed over: oxygen, sugar, heat or a signal.\n3. Which box has the most arrows? Why?\n4. Cover one box. Which arrows end nowhere? What could take over?\n5. Tell it in one minute, starting with a cell in your little finger.",
+   "watch": [
+    {
+     "see": "If your arrows have no words:",
+     "means": "You know that the systems work together, but not yet how.",
+     "next": "Write a thing or a signal on each arrow."
+    },
+    {
+     "see": "If all your arrows go through the blood:",
+     "means": "You have found one road, and there is a second one.",
+     "next": "Add what goes by nerve."
+    },
+    {
+     "see": "If your story is about the muscles only:",
+     "means": "Moving is the part that is easy to see.",
+     "next": "Add one system that nobody notices."
+    },
+    {
+     "see": "If a part of your body works another way, or with help:",
+     "means": "The drawing can show that too, if you like, though nobody has to.",
+     "next": "Draw the aid or the medicine as a box of its own."
+    }
+   ],
+   "safety": "This is only thinking and drawing. Do not race, and do not measure your body.",
+   "values": {
+    "teeth and gut, blood, brain, hand muscles, eyes": "teeth and gut, blood, brain, hand muscles and eyes",
+    "skin, nerves, brain, muscles that shiver, blood vessels, food as fuel": "skin, nerves, brain, muscles that shiver, blood vessels and food as fuel",
+    "brain stem, lungs, heart, gut, kidneys, defense, growing bones": "brain stem, lungs, heart, gut, kidneys, defense and growing bones",
+    "lungs, voice, ears, brain, blood, muscles of the ribs": "lungs, voice, ears, brain, blood and muscles of the ribs"
+   }
+  },
+  "draw-the-loop": {
+   "title": "Draw the loop",
+   "materials": "paper and pencil",
+   "setup": "The case: {b}.",
+   "say": "1. Draw a circle of four boxes: what changes, who notices, who compares, who acts.\n2. Fill them. The sensor: {s}. Those who act: {a}.\n3. On the last arrow, write that this makes the first change smaller.\n4. Draw the same circle for {m}.\n5. What does the machine have that your body lacks, and the other way round?\n6. Break one arrow. What happens to the value?",
+   "watch": [
+    {
+     "see": "If your last arrow makes the change larger:",
+     "means": "The loop is turned round.",
+     "next": "Say aloud, “Too warm, so cooler.”"
+    },
+    {
+     "see": "If your sensor also does the work:",
+     "means": "Two boxes have melted into one.",
+     "next": "Ask which part only notices."
+    },
+    {
+     "see": "If you write one exact number:",
+     "means": "Books often do this too, but the body keeps a range.",
+     "next": "Write a range."
+    },
+    {
+     "see": "If your loop fits the machine without a change:",
+     "means": "You have seen the pattern.",
+     "next": "Find another loop at home."
+    }
+   ],
+   "safety": "Do not look into a lamp or at the sun to see your pupils move. Drawing is enough."
+  }
+ },
+ "lines": {
+  "link": "Which part of the teamwork is this? Tap one. Then tap the check mark.",
+  "link.c": "The blood takes something from one place to another.",
+  "link.s": "A nerve or a hormone tells another part what to do.",
+  "link.x": "Something comes into the body or leaves it.",
+  "link.w1": "Red blood cells carry the oxygen along.",
+  "link.w2": "The blood carries the sugar, as it is the road that goes everywhere.",
+  "link.w3": "Warm blood carries the heat to the skin.",
+  "link.w4": "The blood carries the carbon dioxide, which leaves the body later.",
+  "link.w5": "The blood carries the white cells to the cut.",
+  "link.w6": "The blood carries the waste, and the kidneys take it out.",
+  "link.w7": "The blood carries the calcium to the bone cells.",
+  "link.w8": "The blood carries the water, which is a large part of it.",
+  "link.w9": "The blood carries the medicine to the head.",
+  "link.w10": "The new red cells travel in the blood from the marrow to where they are used.",
+  "link.w11": "The blood carries the fatty acids from the store to the muscle.",
+  "link.w12": "A nerve signal speeds the heart before the legs move.",
+  "link.w13": "The hormone insulin is a message that tells cells what to do.",
+  "link.w14": "A nerve signal makes the muscle shorten.",
+  "link.w15": "The brain stem sends the signal, and nobody has to think of it.",
+  "link.w16": "Nerves and hormones send the message that the gut is full.",
+  "link.w17": "A nerve signal widens the pupils, faster than thought.",
+  "link.w18": "The brain sends the order, and the sweat comes after it.",
+  "link.w19": "A hormone tells the kidneys to keep water back.",
+  "link.w20": "A report goes to the brain, and an order to shiver comes out.",
+  "link.w21": "Growth hormone is a message that tells the bones to grow.",
+  "link.w22": "Nerves send a report that will lead to an order.",
+  "link.w23": "Air comes into the body and brings oxygen.",
+  "link.w24": "Heat and water leave the body as sweat dries.",
+  "link.w25": "Water and waste leave the body as urine.",
+  "link.w26": "Food comes into the body through the mouth.",
+  "link.w27": "Water leaves the body with each breath.",
+  "link.w28": "Fiber leaves the body and was never really inside it.",
+  "link.w29": "Water comes into the body.",
+  "link.w30": "Carbon dioxide leaves the body at the end of its way.",
+  "link.w31": "Heat leaves the body and goes into the air.",
+  "link.w32": "Water and salt leave the body in tears.",
+  "link.w33": "Food leaves one body and comes into another.",
+  "team.i1": "How much blood is that in a minute? Tap one. Then tap the check mark.",
+  "team.i1.why": "The sum is 70 times 70, which is 4,900 milliliters or 4.9 liters.",
+  "team.i2": "How much is that in a minute? Tap one. Then tap the check mark.",
+  "team.i2.why": "The sum is 150 times 130, which is 19,500 milliliters, about four times the amount at rest.",
+  "team.i3": "What would go wrong? Tap one. Then tap the check mark.",
+  "team.i3.why": "Without faster blood, the extra air is of little use.",
+  "team.i4": "Which systems work together now? Tap one. Then tap the check mark.",
+  "team.i4.why": "Heart, lungs, gut, kidneys, defense and brain go on, while bones and muscles are repaired.",
+  "team.i5": "What does the body do next? Tap one. Then tap the check mark.",
+  "team.i5.why": "Sweating works against the change and cools the body.",
+  "team.i6": "What does the body do? Tap one. Then tap the check mark.",
+  "team.i6.why": "Shivering muscles make heat, and less blood goes to the skin.",
+  "team.i7": "What does the hormone insulin do? Tap one. Then tap the check mark.",
+  "team.i7.why": "Cells take up sugar, so the level in the blood returns to its usual range.",
+  "team.i8": "Where does new sugar come from? Tap one. Then tap the check mark.",
+  "team.i8.why": "The liver gives out sugar when another hormone, glucagon, signals it.",
+  "team.i9": "What is wrong with this? Tap one. Then tap the check mark.",
+  "team.i9.why": "Temperature is lower in the early morning than in the evening, and people differ too.",
+  "team.i10": "What is missing? Tap one. Then tap the check mark.",
+  "team.i10.why": "The heart and the blood vessels are the road from lungs to muscles.",
+  "team.i11": "What does this show? Tap one. Then tap the check mark.",
+  "team.i11.why": "Bone, lungs, heart and spleen all serve one small cell.",
+  "team.i12": "What do the kidneys do? Tap one. Then tap the check mark.",
+  "team.i12.why": "A hormone from the brain signals them, and the urine gets darker and less.",
+  "team.i13": "What did the body need a moment for? Tap one. Then tap the check mark.",
+  "team.i13.why": "Sensors notice, vessels tighten and the heart speeds up. Anyone who often feels dizzy or falls should ask a doctor.",
+  "team.i14": "Which part of the body's control is like the thermometer? Tap one. Then tap the check mark.",
+  "team.i14.why": "A sensor only notices, while muscles and glands act.",
+  "team.i15": "Which part of the body is like the heater? Tap one. Then tap the check mark.",
+  "team.i15.why": "A shivering muscle is the part that acts against the cold.",
+  "team.i16": "Which system started it? Tap one. Then tap the check mark.",
+  "team.i16.why": "A thought is enough to start a nerve signal, and hormones make it take longer to fade.",
+  "team.i17": "What do the nerves do? Tap one. Then tap the check mark.",
+  "team.i17.why": "Pain keeps the bone still, while blood brings cells and minerals and bone cells build.",
+  "team.i18": "Which part gains in the end? Tap one. Then tap the check mark.",
+  "team.i18.why": "Skin, gut, blood and bone form one chain, and the bone gets the calcium.",
+  "team.i19": "What do the new red cells help with? Tap one. Then tap the check mark.",
+  "team.i19.why": "The bone marrow helps where the lungs find less oxygen.",
+  "team.i20": "How can that be? Tap one. Then tap the check mark.",
+  "team.i20.why": "The body has reserves, so one gap does not stop everything.",
+  "team.i21": "Which step goes wrong? Tap one. Then tap the check mark.",
+  "team.i21.why": "The gut gets less for a while, and after a meal it gets more again.",
+  "team.i22": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "team.i22.why": "Nobody moves on purpose in sleep, yet the brain stem gives the orders to breathe.",
+  "team.i23": "What is the picture good for? Tap one. Then tap the check mark.",
+  "team.i23.why": "A change in one part moves the others, though a tent cannot heal or adjust as a body can.",
+  "team.i24": "What is the blood doing there? Tap one. Then tap the check mark.",
+  "team.i24.why": "Blood near the skin can give heat to the air, also in dark skin, where it shows less.",
+  "team.i25": "What may the body be doing? Tap one. Then tap the check mark.",
+  "team.i25.why": "Signals from white blood cells reach the brain while the body uses energy to defend itself.",
+  "team.i26": "Why does the sugar not fall and fall? Tap one. Then tap the check mark.",
+  "team.i26.why": "As the sugar falls, the insulin signal gets weaker too, and this is called feedback.",
+  "team.i27": "What ends this loop? Tap one. Then tap the check mark.",
+  "team.i27.why": "A loop that pushes a change further needs an end from outside.",
+  "team.i28": "About how long does one round take on average? Tap one. Then tap the check mark.",
+  "team.i28.why": "The sum is 5 liters divided by 5 liters a minute, which is one minute.",
+  "team.i29": "How many times as much do the muscles get? Tap one. Then tap the check mark.",
+  "team.i29.why": "They go from 1 to 16 liters, partly because other parts get less for a while.",
+  "team.i30": "Which system can the body do without for good? Tap one. Then tap the check mark.",
+  "team.i30.why": "Each main system gives something the others need. Medicine can do some jobs, such as the cleaning of the kidneys."
+ }
+}

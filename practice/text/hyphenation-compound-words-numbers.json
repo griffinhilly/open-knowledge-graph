@@ -1,0 +1,188 @@
+{
+ "title": "Hyphens in words and numbers",
+ "intro": "You are learning where a hyphen ties words into one, in descriptions before a noun and in numbers.",
+ "errors": {
+  "hyphen-by-habit": {
+   "means": "You may set one wherever two words describe together.",
+   "next": "Look: does a word end in “-ly”? Do they stand after the noun? Is it a round hundred?"
+  },
+  "leaves-the-pair-open": {
+   "means": "You may hear no difference, and there is none to hear.",
+   "next": "Ask which words belong together, and put a finger on each pair."
+  },
+  "ties-too-much": {
+   "means": "You may tie all the words in the group.",
+   "next": "Try each word alone with the noun. “A new ticket” works, so “new” stays free."
+  },
+  "reads-past-the-hyphen": {
+   "means": "It is a small mark and easy to pass.",
+   "next": "Say the tied words as one, then the noun."
+  },
+  "adds-a-third-story": {
+   "means": "You may be guessing.",
+   "next": "Ask what the thing is, then which kind."
+  },
+  "ties-in-the-head": {
+   "means": "The sense suggests a tie that is not on the page.",
+   "next": "Read each word alone with the noun."
+  }
+ },
+ "tasks": {
+  "how-many-hyphens": {
+   "title": "How many hyphens?",
+   "about": "This checks that you can set the right number of hyphens."
+  },
+  "what-is-tied-together": {
+   "title": "What is tied together?",
+   "about": "This checks that you can say what a hyphen does to the sense."
+  },
+  "headline-hospital": {
+   "title": "Headline hospital",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A headline: “{h}”",
+   "say": "Find each way to read it, and draw a tiny picture for each: {r}.\nWhich one did the writer mean? You cannot know, so choose one.\nMend it with a hyphen so that only your reading is left:\n{m}\nNow mend it a second time without any hyphen, with other words.\nInvent a headline of your own that falls apart without its hyphen.\nDecide: when is a hyphen enough, and when are new words better?",
+   "watch": [
+    {
+     "see": "If you find one reading only:",
+     "means": "The other one is hidden by the sense.",
+     "next": "Read the first two words, stop, then read the last two."
+    },
+    {
+     "see": "If you tie all the words with hyphens:",
+     "means": "Then the reader must guess again.",
+     "next": "Use one tie for one pair."
+    },
+    {
+     "see": "If your mended line is longer:",
+     "means": "That is often worth it.",
+     "next": "Check whether it would fit on a poster."
+    },
+    {
+     "see": "If you said that nobody would misread it:",
+     "means": "That is mostly true, but a reader may stumble for a second.",
+     "next": "Ask what a stumble costs in a headline."
+    }
+   ]
+  },
+  "the-number-rule-on-trial": {
+   "title": "The number rule on trial",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write these numbers in words: {n}",
+   "say": "Compare with these: {a}. British writers add “and” after “hundred,” and that changes no hyphen.\nWhich of them has a hyphen? Say the rule in one sentence that would let a robot do it.\nTry to break your rule with 20, 21, 99, 100 and 101.\nHow many numbers from 1 to 100 have a hyphen? Find a way without writing them all. Then check your way: it should give 72, eight tens with nine each.\nNow put an age before a noun, as in “a forty-five-year-old tree,” and count its hyphens.",
+   "watch": [
+    {
+     "see": "If you set a hyphen in “one hundred”:",
+     "means": "The two words look like one number, but no tie goes there.",
+     "next": "Tie only tens and ones."
+    },
+    {
+     "see": "If your rule says “two words, one hyphen”:",
+     "means": "“One hundred” breaks it.",
+     "next": "Ask: which two words?"
+    },
+    {
+     "see": "If you count 81 numbers:",
+     "means": "The numbers from ten to nineteen have words of their own.",
+     "next": "Write 11 to 19 in words."
+    },
+    {
+     "see": "If you wrote “fourty”:",
+     "means": "The word “forty” has no u.",
+     "next": "Cover it and write it again."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "count": "How many hyphens are missing? Tap one. Then tap the check mark.",
+  "count.n": "No compound adjective before a noun and no number that takes a hyphen.",
+  "count.o": "One compound adjective before a noun, or one number that takes a hyphen.",
+  "count.t": "A compound of three parts, or two pairs that each take a hyphen.",
+  "count.w1": "“Highly” ends in “-ly” and shows already that it belongs to “skilled.”",
+  "count.w2": "It stands after the noun, as an ordinary part of the sentence.",
+  "count.w3": "A round hundred has no hyphen; only “twenty-one” to “ninety-nine” do.",
+  "count.w4": "“Five dollars” is no description of another noun here.",
+  "count.w5": "“Badly” ends in “-ly” and shows already that it belongs to “painted.”",
+  "count.w6": "“Big” and “red” each describe the balloon; they do not work as one.",
+  "count.w7": "The numbers up to twenty are single words.",
+  "count.w8": "“Four hours” is no description of another noun here.",
+  "count.w9": "“Freshly” ends in “-ly” and shows already that it belongs to “baked.”",
+  "count.w10": "“Cold” and “wet” each describe the morning; a comma may stand between them, but no hyphen.",
+  "count.w11": "It stands after the noun, as an ordinary part of the sentence.",
+  "count.w12": "“Twelve” is a single word, and a hundred is not tied.",
+  "count.w13": "Numbers from “twenty-one” to “ninety-nine” get one: “twenty-five.”",
+  "count.w14": "“Five” and “dollar” describe the ticket together: “five-dollar.”",
+  "count.w15": "Only the last pair is tied: “thirty-two.”",
+  "count.w16": "“Well” and “known” describe the singer together: “well-known.”",
+  "count.w17": "“Ten” and “foot” describe the rope together: “ten-foot.”",
+  "count.w18": "Numbers from “twenty-one” to “ninety-nine” get one: “sixty-eight.”",
+  "count.w19": "“Four” and “hour” describe the walk together: “four-hour.”",
+  "count.w20": "“Green” tells about the eyes, not the cat: “green-eyed.”",
+  "count.w21": "“Three” and “wheel” belong together; “new” stays free: “three-wheel.”",
+  "count.w22": "“Good” and “looking” describe the hat together: “good-looking.”",
+  "count.w23": "“Slow” and “moving” describe the train together: “slow-moving.”",
+  "count.w24": "“One” and “eyed” belong together; “old” stays free: “one-eyed.”",
+  "count.w25": "All three words describe the girl as one: “six-year-old.”",
+  "count.w26": "“Twenty-five” is tied, and it is tied to “dollar”: “twenty-five-dollar.”",
+  "count.w27": "Each number has its own: “seventy-one,” “seventy-two.”",
+  "count.w28": "All three words describe the tree as one: “hundred-year-old.”",
+  "count.w29": "The family word has two: “father-in-law.”",
+  "count.w30": "All three words describe the fish as one: “two-foot-long.”",
+  "count.w31": "“Forty-five” is tied, and it is tied to “minute”: “forty-five-minute.”",
+  "count.w32": "All three words describe the map as one: “up-to-date.”",
+  "count.w33": "Two pairs: “red-haired,” “green-eyed.”",
+  "count.w34": "Each number has its own: “thirty-three,” “forty-four.”",
+  "count.w35": "All three words describe the kitten as one: “three-week-old.”",
+  "count.w36": "Two pairs: “one-eyed,” “two-headed.”",
+  "sense.i1": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i1.why": "“Man-eating” is tied: it tells what kind of shark.",
+  "sense.i2": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i2.why": "Nothing is tied: “a man,” and what he eats.",
+  "sense.i3": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i3.why": "“Two-gallon” tells how big each jug is.",
+  "sense.i4": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i4.why": "“Ten-gallon” tells how big each jug is.",
+  "sense.i5": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i5.why": "“Small” is tied to “town.”",
+  "sense.i6": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i6.why": "“Light” is tied to “blue”: it tells about the color.",
+  "sense.i7": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i7.why": "All is tied: it tells what each bill comes to.",
+  "sense.i8": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i8.why": "“One-dollar” is tied; “twenty” counts them.",
+  "sense.i9": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i9.why": "“Old” is tied to “book.”",
+  "sense.i10": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i10.why": "“Old” is not tied, so it tells about the seller.",
+  "sense.i11": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i11.why": "“Slow” is tied to “cooked.”",
+  "sense.i12": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i12.why": "“Hot” is tied to “soup.”",
+  "sense.i13": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i13.why": "“Loud” is tied to “music.”",
+  "sense.i14": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i14.why": "“Wild” is tied to “goose.”",
+  "sense.i15": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i15.why": "“Goose” is tied to “hunter,” so “wild” tells about the person.",
+  "sense.i16": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i16.why": "“Foreign” is tied to “language.”",
+  "sense.i17": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i17.why": "“Three” is tied to “legged.”",
+  "sense.i18": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i18.why": "Nothing is tied: “three” counts the stools.",
+  "sense.i19": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i19.why": "“Sweet” is tied to “potato.”",
+  "sense.i20": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i20.why": "The hyphen keeps “re-” apart: cover it again; “recover” means to get something back.",
+  "sense.i21": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i21.why": "“Little” is tied to “known.”",
+  "sense.i22": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i22.why": "The hyphen keeps “re-” apart: do it again; “resign” means to give up a job.",
+  "sense.i23": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i23.why": "“Deep” is tied to “sea.”",
+  "sense.i24": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i24.why": "“Used” is tied to “car.”",
+  "sense.i25": "What do the words say, just as they are written? Tap one. Then tap the check mark.",
+  "sense.i25.why": "“Silver” is tied to “spoon.”"
+ }
+}

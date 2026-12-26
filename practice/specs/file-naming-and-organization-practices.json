@@ -1,0 +1,810 @@
+{
+ "topic": "file-naming-and-organization-practices",
+ "learner": "self",
+ "understand": {
+  "tell": "a name says what is in the file before it is opened: what, when, which version",
+  "sort": "many programs sort names character by character, so 10 comes before 2; 02 and 10 stand right everywhere",
+  "date": "year-month-day sorts like time: 2026-03-05",
+  "signs": "Windows does not allow < > : \" / \\ | ? * in a name; letters, digits, hyphen and underscore work everywhere",
+  "version": "number the versions from the first one: v01, v02; final says nothing about what comes next"
+ },
+ "can": {
+  "judge": {
+   "claim": "recognize",
+   "does": "tells a name that says enough from one that says too little and one that Windows refuses"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "predicts how names are sorted and mends them"
+  },
+  "rule": {
+   "claim": "produce",
+   "does": "makes a rule for names and tests it on others"
+  },
+  "versions": {
+   "claim": "explain",
+   "does": "finds the valid version and says what the names should have been"
+  }
+ },
+ "errors": {
+  "asks-too-much": {
+   "looks": "calls a clear name empty",
+   "suggests": "a name need not tell everything",
+   "next": "ask: could you choose it from a list?"
+  },
+  "forbids-too-much": {
+   "looks": "thinks a harmless character is forbidden",
+   "suggests": "spaces and hyphens are allowed; some old tools stumble over spaces",
+   "next": "know the nine characters: < > : \" / \\ | ? *"
+  },
+  "knows-it-today": {
+   "looks": "finds an empty name good enough",
+   "suggests": "today you still know what final2 is",
+   "next": "ask: what would a stranger think is in it?"
+  },
+  "overlooks-the-sign": {
+   "looks": "does not see the forbidden character",
+   "suggests": "on a phone or a Mac some of them work",
+   "next": "go through the name character by character"
+  },
+  "reads-numbers-as-wholes": {
+   "looks": "sorts by the size of the number, or by time",
+   "suggests": "some programs do that, but many compare character by character",
+   "next": "cover all but the first character that differs"
+  },
+  "trusts-the-word-final": {
+   "looks": "takes the word final for the newest",
+   "suggests": "final is what somebody hoped that day",
+   "next": "look at the date or at a number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "says-enough",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "name",
+    "groups": {
+     "g": "fine: it says what it is",
+     "p": "allowed, but it says too little",
+     "x": "Windows refuses it"
+    },
+    "items": [
+     {
+      "t": "2026-05-02_choir-program.pdf",
+      "g": "g",
+      "e": {
+       "p": "asks-too-much",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "bicycle-receipt_2025.pdf",
+      "g": "g",
+      "e": {
+       "p": "asks-too-much",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "volcano-talk_v02.pptx",
+      "g": "g",
+      "e": {
+       "p": "asks-too-much",
+       "x": "forbids-too-much"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "soup recipe Grandma.docx",
+      "g": "g",
+      "e": {
+       "p": "asks-too-much",
+       "x": "forbids-too-much"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "2027-01_member-list.xlsx",
+      "g": "g",
+      "e": {
+       "p": "asks-too-much",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "map_lake-path.jpg",
+      "g": "g",
+      "e": {
+       "p": "asks-too-much",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "letter-to-library_2026-03-11.docx",
+      "g": "g",
+      "e": {
+       "p": "asks-too-much",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "Drums_part-2_slow.mp3",
+      "g": "g",
+      "e": {
+       "p": "asks-too-much",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "garden-plan_north-bed.png",
+      "g": "g",
+      "e": {
+       "p": "asks-too-much",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "history_essay_bridges_v03.docx",
+      "g": "g",
+      "e": {
+       "p": "asks-too-much",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "bus-times_line-12.pdf",
+      "g": "g",
+      "e": {
+       "p": "asks-too-much",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "document1.docx",
+      "g": "p",
+      "e": {
+       "g": "knows-it-today",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "final.docx",
+      "g": "p",
+      "e": {
+       "g": "knows-it-today",
+       "x": "forbids-too-much"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "new2.pdf",
+      "g": "p",
+      "e": {
+       "g": "knows-it-today",
+       "x": "forbids-too-much"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "IMG_4471.jpg",
+      "g": "p",
+      "e": {
+       "g": "knows-it-today",
+       "x": "forbids-too-much"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "stuff.zip",
+      "g": "p",
+      "e": {
+       "g": "knows-it-today",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "asdf.txt",
+      "g": "p",
+      "e": {
+       "g": "knows-it-today",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "scan0003.pdf",
+      "g": "p",
+      "e": {
+       "g": "knows-it-today",
+       "x": "forbids-too-much"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "untitled.png",
+      "g": "p",
+      "e": {
+       "g": "knows-it-today",
+       "x": "forbids-too-much"
+      }
+     },
+     {
+      "t": "homework.docx",
+      "g": "p",
+      "e": {
+       "g": "knows-it-today",
+       "x": "forbids-too-much"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "the_right_one.mp3",
+      "g": "p",
+      "e": {
+       "g": "knows-it-today",
+       "x": "forbids-too-much"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "2026-05-02.pdf",
+      "g": "p",
+      "e": {
+       "g": "knows-it-today",
+       "x": "forbids-too-much"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "choir: program.pdf",
+      "g": "x",
+      "e": {
+       "g": "overlooks-the-sign",
+       "p": "overlooks-the-sign"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "May/June_plan.xlsx",
+      "g": "x",
+      "e": {
+       "g": "overlooks-the-sign",
+       "p": "overlooks-the-sign"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "who-comes?.docx",
+      "g": "x",
+      "e": {
+       "g": "overlooks-the-sign",
+       "p": "overlooks-the-sign"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "*important*_map.jpg",
+      "g": "x",
+      "e": {
+       "g": "overlooks-the-sign",
+       "p": "overlooks-the-sign"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "essay \"bridges\".docx",
+      "g": "x",
+      "e": {
+       "g": "overlooks-the-sign",
+       "p": "overlooks-the-sign"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "soup|cake.txt",
+      "g": "x",
+      "e": {
+       "g": "overlooks-the-sign",
+       "p": "overlooks-the-sign"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "temperature<10.csv",
+      "g": "x",
+      "e": {
+       "g": "overlooks-the-sign",
+       "p": "overlooks-the-sign"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "route A>B.gpx",
+      "g": "x",
+      "e": {
+       "g": "overlooks-the-sign",
+       "p": "overlooks-the-sign"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "10:30_bus.pdf",
+      "g": "x",
+      "e": {
+       "g": "overlooks-the-sign",
+       "p": "overlooks-the-sign"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "AC\\DC_song.mp3",
+      "g": "x",
+      "e": {
+       "g": "overlooks-the-sign",
+       "p": "overlooks-the-sign"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "3/4-time_drums.mp3",
+      "g": "x",
+      "e": {
+       "g": "overlooks-the-sign",
+       "p": "overlooks-the-sign"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-stands-first",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sort",
+    "items": [
+     {
+      "id": "i1",
+      "show": "plan2 / plan10 / plan1",
+      "a": "plan2",
+      "no": {
+       "plan10": "reads-numbers-as-wholes",
+       "plan1": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "song9 / song12 / song3",
+      "a": "song12",
+      "no": {
+       "song9": "reads-numbers-as-wholes",
+       "song3": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "12-1-2026 / 3-5-2026 / 1-9-2027",
+      "a": "3-5-2026",
+      "no": {
+       "12-1-2026": "reads-numbers-as-wholes",
+       "1-9-2027": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "2026-03-05 / 2026-02-28 / 2026-11-01",
+      "a": "2026-02-28",
+      "no": {
+       "2026-03-05": "reads-numbers-as-wholes",
+       "2026-11-01": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "5-6-2027 / 25-1-2026 / 4-12-2026",
+      "a": "25-1-2026",
+      "no": {
+       "5-6-2027": "reads-numbers-as-wholes",
+       "4-12-2026": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "part03 / part11 / part10",
+      "a": "part03",
+      "no": {
+       "part11": "reads-numbers-as-wholes",
+       "part10": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "part3 / part11 / part10",
+      "a": "part10",
+      "no": {
+       "part3": "reads-numbers-as-wholes",
+       "part11": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "may-2026 / april-2027 / june-2025",
+      "a": "april-2027",
+      "no": {
+       "may-2026": "reads-numbers-as-wholes",
+       "june-2025": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "draft07 / draft60 / draft08",
+      "a": "draft60",
+      "no": {
+       "draft07": "reads-numbers-as-wholes",
+       "draft08": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "page100 / page20 / page3",
+      "a": "page100",
+      "no": {
+       "page20": "reads-numbers-as-wholes",
+       "page3": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "monday / friday / tuesday",
+      "a": "friday",
+      "no": {
+       "monday": "reads-numbers-as-wholes",
+       "tuesday": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1-monday / 5-friday / 2-tuesday",
+      "a": "5-friday",
+      "no": {
+       "1-monday": "reads-numbers-as-wholes",
+       "2-tuesday": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Newer Windows and Mac windows sort song2 before song10. A website sorts song10 before song2.",
+      "a": "song02 and song10",
+      "no": {
+       "song2 and song10": "reads-numbers-as-wholes",
+       "song-2 and song-10": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Files: report_final, report_final2, report_FINAL_new, report_v04.",
+      "a": "the names cannot tell",
+      "no": {
+       "report_FINAL_new": "trusts-the-word-final",
+       "report_final2": "trusts-the-word-final"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Files: report_v01, report_v02, report_v03, all by one person who counts up.",
+      "a": "report_v03",
+      "no": {
+       "the names cannot tell": "trusts-the-word-final",
+       "report_v01": "trusts-the-word-final"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A date is written 04-05-2026 in a file name.",
+      "a": "April 5 or May 4",
+      "no": {
+       "April 5, everywhere": "reads-numbers-as-wholes",
+       "May 4, everywhere": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Photos of a class trip should stand in the order of the day: first the lake, then the bus, then the gate.",
+      "a": "01_lake, 02_bus, 03_gate",
+      "no": {
+       "lake, bus, gate": "reads-numbers-as-wholes",
+       "start_lake, middle_bus, end_gate": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A file is called notes.docx. You rename it notes.pdf.",
+      "a": "a text file with a wrong label",
+      "no": {
+       "a real PDF": "forbids-too-much",
+       "two files, one of each kind": "forbids-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Folder Math: math_homework_math_week1, math_homework_math_week2.",
+      "a": "math, the folder says it",
+      "no": {
+       "week1 and week2, they are too short": "asks-too-much",
+       "the underscores": "forbids-too-much"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You send resume.pdf to someone who gets forty of them.",
+      "a": "your name in the file name",
+      "no": {
+       "the word final": "trusts-the-word-final",
+       "the word important": "trusts-the-word-final"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The team wants names such as 2026-03-05_lake_v02.",
+      "a": "the place: lake",
+      "no": {
+       "the version": "trusts-the-word-final",
+       "always the date": "reads-numbers-as-wholes"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A name: 2026-03-05_minutes-of-the-meeting-in-the-small-room-about-the-new-lamps-and-the-old-chairs_v02.",
+      "a": "a list cuts it off",
+      "no": {
+       "a hyphen is not allowed": "forbids-too-much",
+       "it has a date in it": "asks-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You change your rule for names after 200 files.",
+      "a": "use it from now on, and note since when",
+      "no": {
+       "mix both as it comes": "knows-it-today",
+       "never change a rule, not even a bad one": "asks-too-much"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "On a computer with Windows there is Plan.txt. You save plan.txt into the same folder.",
+      "a": "Windows takes them for the same name",
+      "no": {
+       "you get two files": "forbids-too-much",
+       "capital letters are refused": "forbids-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-rule-for-strangers",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a photo of a red kite on the beach, May 4, 2026; the same kite on May 6; a drawing of a kite; a receipt for string, April 30",
+      "s": "the photo from May 6",
+      "b": "2026-05-06_kite-beach_photo"
+     },
+     {
+      "f": "three drafts of a letter to the town about a crossing, March 2 to March 20, 2027; the answer of the town, April 2",
+      "s": "the newest draft",
+      "b": "2027-03-20_crossing-letter_v03"
+     },
+     {
+      "f": "the parts for drum, flute and voice of a song called River; an older version of the flute part",
+      "s": "the valid flute part",
+      "b": "river_flute_v02"
+     },
+     {
+      "f": "lists of who brings what to a picnic in June, July and August 2026; a map; a weather table",
+      "s": "the July list",
+      "b": "2026-07_picnic_list"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "files: {f}",
+   "ask": "make a rule: which parts, in which order, joined how? write it as a pattern, for example date_topic_version | name all files by your rule | sort the names as a program would, character by character | test: a partner who knows only the names finds {s}; alone: look at the list again tomorrow and find it | a possible name: {b} | which part did nobody need? take it out",
+   "watch": [
+    {
+     "see": "the pattern has six parts",
+     "means": "nobody keeps to it",
+     "next": "keep the two or three that tell files apart"
+    },
+    {
+     "see": "dates such as 5-6",
+     "means": "it can be read as May or June, and it sorts badly",
+     "next": "write 2026-05-06"
+    },
+    {
+     "see": "the partner needs to ask",
+     "means": "the name lacks what tells the two apart",
+     "next": "compare the two names: where do they differ?"
+    },
+    {
+     "see": "another order than here",
+     "means": "fine: what you look for most stands first",
+     "next": "say why you chose it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-one-counts",
+   "can": "versions",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "poster.png (Monday), poster_final.png (Tuesday), poster_final2.png (Wednesday), poster_ok.png (Tuesday evening)",
+      "n": "poster_final2, if the days are right; ok and final do not tell",
+      "g": "poster_v01 to poster_v04"
+     },
+     {
+      "l": "speech_Ana.docx (3 pages), speech_Ben.docx (4 pages), speech.docx (3 pages); Ana and Ben each changed the first one",
+      "n": "none: two people changed one text at the same time; the changes must be put together",
+      "g": "speech_v01, speech_v02-ana, speech_v02-ben, speech_v03"
+     },
+     {
+      "l": "list_v1, list_v2, list_v10, list_v9",
+      "n": "list_v10; sorted character by character it stands before v2",
+      "g": "list_v01, v02, v09, v10"
+     },
+     {
+      "l": "budget_2026.xlsx, budget_2026_corrected.xlsx, budget_2026_corrected_old.xlsx",
+      "n": "budget_2026_corrected, most likely; ask or open them, since old was added later",
+      "g": "budget-2026_v01, v02, v03, with a line in the file saying what changed"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "these lie in one folder: {l}",
+   "ask": "which one counts? write down your guess and how sure you are | compare: {n} | rename them so that nobody has to guess | one way: {g} | what must everybody in a team do so that the numbers stay true? | when is a number not enough, and a word on what changed is needed?",
+   "watch": [
+    {
+     "see": "trusts final",
+     "means": "the word was true for one evening",
+     "next": "ask what the next one will be called"
+    },
+    {
+     "see": "wants to delete all but one",
+     "means": "perhaps later",
+     "next": "first put the older ones into a folder Old, and open the one that counts"
+    },
+    {
+     "see": "uses dates and not numbers",
+     "means": "also good; two versions on one day need something more",
+     "next": "what would you add?"
+    },
+    {
+     "see": "says that a shared document needs no versions",
+     "means": "often right: it keeps its own history",
+     "next": "ask what happens when a copy is sent out as a file"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "folders and trees": "file-management-and-organization",
+  "what an extension is": "file-types-and-extensions",
+  "downloaded names": "download-location-and-file-retrieval"
+ },
+ "jobs": {
+  "counterexample": "which-one-counts, second row: no version counts",
+  "find the error": "who-stands-first",
+  "new use": "who-stands-first",
+  "produce": "a-rule-for-strangers"
+ },
+ "sources": [
+  "https://datamanagement.hms.harvard.edu/plan-design/file-naming-conventions",
+  "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file",
+  "https://learn.microsoft.com/en-us/windows/win32/api/shlwapi/nf-shlwapi-strcmplogicalw"
+ ],
+ "lines": {
+  "name": "a name for a file on a Windows computer:",
+  "name.g": "you know what is in it before you open it, and every character is allowed",
+  "name.p": "the computer takes it, but in a year you must open it to know",
+  "name.x": "it holds one of the nine characters < > : \" / \\ | ? *",
+  "name.w3": "topic and version",
+  "name.w4": "spaces are allowed; some older tools stumble over them",
+  "name.w13": "final what?",
+  "name.w14": "new at that time, and what is it?",
+  "name.w15": "a camera counts; it does not tell",
+  "name.w18": "it says how it was made, not what it is",
+  "name.w20": "which subject, which week? after ten of them it says nothing",
+  "name.w21": "right for what?",
+  "name.w22": "a day without a topic",
+  "name.w23": "the colon is not allowed",
+  "name.w24": "the slash separates folders",
+  "name.w25": "the question mark is not allowed",
+  "name.w26": "the asterisk is not allowed",
+  "name.w27": "straight quotation marks are not allowed",
+  "name.w28": "the vertical bar is not allowed",
+  "name.w29": "the sign for less is not allowed",
+  "name.w30": "the sign for more is not allowed",
+  "name.w31": "the colon in the time is not allowed; write 10-30",
+  "name.w32": "the backslash separates folders in Windows",
+  "name.w33": "the slash is not allowed; write 3-4-time",
+  "sort.i1": "a program sorts these by name, character by character. which one stands last?",
+  "sort.i1.why": "character by character the order is plan1, plan10, plan2",
+  "sort.i2": "a program sorts these by name, character by character. which one stands first?",
+  "sort.i2.why": "character by character the order is song12, song3, song9",
+  "sort.i3": "a program sorts these by name, character by character. which one stands last?",
+  "sort.i3.why": "character by character the order is 1-9-2027, 12-1-2026, 3-5-2026",
+  "sort.i4": "a program sorts these by name, character by character. which one stands first?",
+  "sort.i4.why": "character by character the order is 2026-02-28, 2026-03-05, 2026-11-01",
+  "sort.i5": "a program sorts these by name, character by character. which one stands first?",
+  "sort.i5.why": "character by character the order is 25-1-2026, 4-12-2026, 5-6-2027",
+  "sort.i6": "a program sorts these by name, character by character. which one stands first?",
+  "sort.i6.why": "character by character the order is part03, part10, part11",
+  "sort.i7": "a program sorts these by name, character by character. which one stands first?",
+  "sort.i7.why": "character by character the order is part10, part11, part3",
+  "sort.i8": "a program sorts these by name, character by character. which one stands first?",
+  "sort.i8.why": "character by character the order is april-2027, june-2025, may-2026",
+  "sort.i9": "a program sorts these by name, character by character. which one stands last?",
+  "sort.i9.why": "character by character the order is draft07, draft08, draft60",
+  "sort.i10": "a program sorts these by name, character by character. which one stands first?",
+  "sort.i10.why": "character by character the order is page100, page20, page3",
+  "sort.i11": "a program sorts these by name, character by character. which one stands first?",
+  "sort.i11.why": "character by character the order is friday, monday, tuesday",
+  "sort.i12": "a program sorts these by name, character by character. which one stands last?",
+  "sort.i12.why": "character by character the order is 1-monday, 2-tuesday, 5-friday",
+  "sort.i13": "which names stand right in both?",
+  "sort.i13.why": "with a zero in front, both ways give the same order",
+  "sort.i14": "which one is the newest?",
+  "sort.i14.why": "each was new once; only the date or the text tells",
+  "sort.i15": "which one is the newest?",
+  "sort.i15.why": "a count that always goes up tells the order",
+  "sort.i16": "which day is it?",
+  "sort.i16.why": "countries write it in different orders; 2026-04-05 is read alike",
+  "sort.i17": "which names do it?",
+  "sort.i17.why": "The first characters decide the order, so number them. By letters, “bus” or “end” would come first.",
+  "sort.i18": "what is it now?",
+  "sort.i18.why": "the part after the last dot is a label for the kind; change only what stands before it",
+  "sort.i19": "what can go?",
+  "sort.i19.why": "say in the name what the folder does not say; but add it when you send the file away",
+  "sort.i20": "what helps that person?",
+  "sort.i20.why": "the reader has forty files with the same name",
+  "sort.i21": "what should come first if you mostly look by place?",
+  "sort.i21.why": "the first part decides the order; put there what you look for",
+  "sort.i22": "what is the trouble?",
+  "sort.i22.why": "a data office at Harvard advises about 40 to 50 characters",
+  "sort.i23": "what is sensible?",
+  "sort.i23.why": "renaming 200 files is often not worth it; a note explains the break",
+  "sort.i24": "what happens usually?",
+  "sort.i24.why": "other systems can keep both; so never let only a capital letter make the difference"
+ }
+}

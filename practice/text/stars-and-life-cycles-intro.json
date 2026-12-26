@@ -1,0 +1,208 @@
+{
+ "title": "Stars and their lives",
+ "intro": "You are learning what a star is and why it shines. You also learn how its mass decides the way it lives and ends.",
+ "errors": {
+  "thinks-more-fuel-lasts-longer": {
+   "means": "You may expect the heavy star to live longer, as a larger tank lasts longer in daily life.",
+   "next": "Ask how much it uses each second."
+  },
+  "thinks-stars-burn-like-fire": {
+   "means": "People say that stars “burn,” but fusion is not a fire.",
+   "next": "Ask where the oxygen would come from."
+  },
+  "mixes-up-the-colors": {
+   "means": "You may be taking red for hot and blue for cool, as taps are marked.",
+   "next": "Think of iron, which glows red first, then yellow, then white."
+  },
+  "mixes-up-the-ends": {
+   "means": "You may be giving a star the end of another kind of star.",
+   "next": "Ask first how heavy it is."
+  },
+  "mixes-up-the-order": {
+   "means": "The stages may be in the wrong order, perhaps learned as names without reasons.",
+   "next": "Ask what the star is using up at this stage."
+  },
+  "slips-in-the-numbers": {
+   "means": "A number has slipped, as millions and billions sound alike.",
+   "next": "Remember that a billion is a thousand millions."
+  },
+  "says-more-than-is-known": {
+   "means": "The answer says more than the facts give.",
+   "next": "Ask whether it is all of it or most of it."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "which-star-is-meant": {
+   "title": "Which star?",
+   "about": "This checks that you can tell a small red star, one like the Sun and a heavy blue one apart."
+  },
+  "why-does-the-star-do-that": {
+   "title": "Why does it do that?",
+   "about": "This checks that you can explain lives and ends of stars and find a wrong step."
+  },
+  "many-trees-one-hour": {
+   "title": "Many trees, one hour",
+   "materials": "paper, pencil, five slips",
+   "setup": "Write or draw each on its own slip:\n{s}.",
+   "say": "1. Shuffle the slips face up.\n2. How could a visitor with one hour in a forest find out how trees grow?\n3. Order the slips the same way. Write between them what is used up and what gives way.\n4. Compare: {k}.\n5. Draw a long line by the longest stage.\n6. Which stage will you see most often among many stars? Why?",
+   "watch": [
+    {
+     "see": "If your order is right but the reasons are missing:",
+     "means": "You remember a picture.",
+     "next": "Write at each step whether gravity or pressure is winning."
+    },
+    {
+     "see": "If the red star comes first:",
+     "means": "A red star may look young or cool to you.",
+     "next": "Ask what must be used up before a star swells."
+    },
+    {
+     "see": "If you say that the longest stage is seen most often:",
+     "means": "You are thinking like an astronomer.",
+     "next": "Use the idea on a street: which age of people do you meet most?"
+    },
+    {
+     "see": "If both kinds of star end the same way:",
+     "means": "The mass is missing.",
+     "next": "Write the mass beside each star."
+    }
+   ],
+   "safety": "The pictures are in your head or in a book. Never look at the Sun, not through dark glasses, binoculars or a telescope either.",
+   "values": {
+    "a cloud of gas; a small steady yellow-white star; a swollen red one; a round shell of gas with a tiny hot point in it; a lone white dwarf": "a cloud of gas, a small steady yellow-white star, a swollen red one, a round shell of gas with a tiny hot point in it and a lone white dwarf",
+    "in just this order: a star like the Sun": "a star like the Sun goes in just the order of the list",
+    "a cloud of gas; a bright blue star; a huge red one; a sudden flash; a ragged cloud with a tiny fast-turning star in it": "a cloud of gas, a bright blue star, a huge red one, a sudden flash and a ragged cloud with a tiny fast-turning star in it",
+    "in just this order: a heavy star, a supernova, a neutron star": "the list is already in order for a heavy star, a supernova and a neutron star"
+   }
+  },
+  "life-on-a-strip": {
+   "title": "Life on a strip",
+   "materials": "strips of paper, ruler, pencil",
+   "setup": "Scale: 1 centimeter for 100 million years.\nThe star: {t}. It lasts {l}.",
+   "say": "1. How long must its strip be? Compare: {c}.\n2. Make it, or name something near you about that long.\n3. Mark on it: {x}.\n4. Write two sentences on why a heavy star's strip would be the shortest.\n5. Which star suits a planet where life needs 4 billion years?\n6. Explain it with two cars: a large tank and a small one.",
+   "watch": [
+    {
+     "see": "If your strip for the heavy star is the longest:",
+     "means": "More fuel seemed to win.",
+     "next": "Ask how much it uses in a second."
+    },
+    {
+     "see": "If millions and billions got mixed up:",
+     "means": "This happens to nearly everybody.",
+     "next": "Write the zeros one below the other."
+    },
+    {
+     "see": "If you leave out the red star because planets near it may get flares:",
+     "means": "You know more than the card says.",
+     "next": "Write it down as an open question."
+    },
+    {
+     "see": "If your car story has numbers in it:",
+     "means": "It can be checked.",
+     "next": "Let another person work it out."
+    }
+   ],
+   "values": {
+    "the Sun": "the Sun",
+    "a star of 10 Sun masses": "a star of 10 Sun masses",
+    "a small red star": "a small red star",
+    "10 billion years": "10 billion years",
+    "about 30 million years": "about 30 million years",
+    "over 1,000 billion years": "over 1,000 billion years",
+    "today is at 46 centimeters": "today, at 46 centimeters",
+    "the last dinosaurs lived about 66 million years ago: longer than its whole life": "the time since the last dinosaurs, about 66 million years: longer than its whole life",
+    "the universe so far would be only 1 meter 38": "the age of the universe, only 1.38 meters"
+   }
+  }
+ },
+ "lines": {
+  "star": "Which star does this fit? Tap one. Then tap the check mark.",
+  "star.r": "It is light, cool and thrifty, and lives for trillions of years.",
+  "star.s": "It is in between, lasts about 10 billion years and ends as a white dwarf.",
+  "star.b": "It has at least ten times the Sun's mass, and is hot, bright and short-lived.",
+  "star.w1": "Small red stars are many, though too faint to see with the naked eye.",
+  "star.w2": "Small red stars live trillions of years, and the universe is only 13.8 billion years old.",
+  "star.w3": "A small red star is light and cool for a star.",
+  "star.w4": "A small red star has little fuel but uses far less of it.",
+  "star.w5": "The nearest star after the Sun is a small red one, Proxima Centauri.",
+  "star.w6": "The small red star is the smallest kind of true star.",
+  "star.w7": "A small red star gives off little heat.",
+  "star.w8": "Only a small red star would still be in its first long stage.",
+  "star.w9": "A star like the Sun has a steady main stage of about 10 billion years.",
+  "star.w10": "A star like the Sun becomes a red giant, and ours is about halfway there.",
+  "star.w11": "A star like the Sun leaves its hot core behind as a white dwarf.",
+  "star.w12": "A star like the Sun has a surface between red hot and blue hot.",
+  "star.w13": "Stars like the Sun are not as common as people think.",
+  "star.w14": "A star like the Sun sheds this gas, which has nothing to do with planets.",
+  "star.w15": "A star like the Sun outshines most stars, which are small and red.",
+  "star.w16": "The only life known so far is beside a star of this kind, our Sun.",
+  "star.w17": "A heavy blue star has much fuel but uses it far faster.",
+  "star.w18": "A heavy blue star ends when its core falls in, in a supernova.",
+  "star.w19": "Only the heaviest stars can leave a black hole.",
+  "star.w20": "The heavy blue star is the hottest of the three.",
+  "star.w21": "A heavy blue star dies before it can travel far from its cloud.",
+  "star.w22": "Heavy blue stars are rare but very bright, so they are easy to see.",
+  "star.w23": "Only heavy blue stars get hot enough to fuse elements up to iron.",
+  "star.w24": "A heavy blue star can leave its core behind as a neutron star.",
+  "starwhy.i1": "How long does star A last? Tap one. Then tap the check mark.",
+  "starwhy.i1.why": "The sum is 10 divided by 3,000, which is 1/300 of 10 billion years.",
+  "starwhy.i2": "Which drives longer? Tap one. Then tap the check mark.",
+  "starwhy.i2.why": "Car A drives 2 hours and car B 10, and stars behave in the same way.",
+  "starwhy.i3": "What is wrong with that? Tap one. Then tap the check mark.",
+  "starwhy.i3.why": "A fire of that size would have gone out after some thousands of years.",
+  "starwhy.i4": "Why does it not fall in on itself? Tap one. Then tap the check mark.",
+  "starwhy.i4.why": "Pressure pushing out and gravity pulling in are even.",
+  "starwhy.i5": "What happens next? Tap one. Then tap the check mark.",
+  "starwhy.i5.why": "The core shrinks and gets hotter, and the outer layers swell.",
+  "starwhy.i6": "Why not? Tap one. Then tap the check mark.",
+  "starwhy.i6.why": "A supernova would take about 7 or 8 times its mass.",
+  "starwhy.i7": "Why does the star collapse now? Tap one. Then tap the check mark.",
+  "starwhy.i7.why": "Nothing holds against gravity any more, and the core falls in within a second or so.",
+  "starwhy.i8": "What does the color tell you? Tap one. Then tap the check mark.",
+  "starwhy.i8.why": "A blue-white surface is hotter than a reddish one.",
+  "starwhy.i9": "Which star is like the poker at its hottest? Tap one. Then tap the check mark.",
+  "starwhy.i9.why": "Even hotter things than the poker shine blue-white.",
+  "starwhy.i10": "How can that be? Tap one. Then tap the check mark.",
+  "starwhy.i10.why": "Each patch gives less light, but there are thousands of times as many patches.",
+  "starwhy.i11": "How do we know the order of stages? Tap one. Then tap the check mark.",
+  "starwhy.i11.why": "It is like learning how trees grow in a single day in a forest.",
+  "starwhy.i12": "What does that tell you? Tap one. Then tap the check mark.",
+  "starwhy.i12.why": "The heavy blue stars die first.",
+  "starwhy.i13": "What do you conclude? Tap one. Then tap the check mark.",
+  "starwhy.i13.why": "Bright blue stars last only some million years.",
+  "starwhy.i14": "What is right? Tap one. Then tap the check mark.",
+  "starwhy.i14.why": "Hydrogen is from the beginning of the universe, and much carbon came from stars that did not explode.",
+  "starwhy.i15": "When did the light that we see tonight set out? Tap one. Then tap the check mark.",
+  "starwhy.i15.why": "A light-year is how far light goes in one year.",
+  "starwhy.i16": "How likely is that? Tap one. Then tap the check mark.",
+  "starwhy.i16.why": "Five hundred years are a tiny part of its life.",
+  "starwhy.i17": "How much is left? Tap one. Then tap the check mark.",
+  "starwhy.i17.why": "The sum is 10 minus 4.6, so nobody has to worry about it.",
+  "starwhy.i18": "Why does it still shine? Tap one. Then tap the check mark.",
+  "starwhy.i18.why": "It cools for billions of years, like an iron taken from the fire.",
+  "starwhy.i19": "What follows about its matter? Tap one. Then tap the check mark.",
+  "starwhy.i19.why": "A teaspoon of it would weigh tons on Earth.",
+  "starwhy.i20": "Which step is wrong? Tap one. Then tap the check mark.",
+  "starwhy.i20.why": "It is gas that an old star has shed, and the name is an old mistake.",
+  "starwhy.i21": "What comes third? Tap one. Then tap the check mark.",
+  "starwhy.i21.why": "The order is cloud, steady star, red giant and white dwarf.",
+  "starwhy.i22": "What happens in its middle? Tap one. Then tap the check mark.",
+  "starwhy.i22.why": "Squeezed gas heats up, and at about 10 million degrees Celsius fusion begins.",
+  "starwhy.i23": "What will it become? Tap one. Then tap the check mark.",
+  "starwhy.i23.why": "A true star needs about a twelfth of the Sun's mass to fuse ordinary hydrogen.",
+  "starwhy.i24": "What had they seen? Tap one. Then tap the check mark.",
+  "starwhy.i24.why": "It was a supernova, and the cloud, the Crab Nebula, is still flying apart.",
+  "starwhy.i25": "What is a fairer sentence? Tap one. Then tap the check mark.",
+  "starwhy.i25.why": "About three of four stars are small, faint red ones, and a few are far larger.",
+  "star.w25": "A small red star is stirred right down to its core, which helps it last so long.",
+  "star.w26": "A small red star has a cool surface, so its light is faint and reddish.",
+  "star.w27": "A star like the Sun swells into a red giant, and ours will take in Mercury and Venus.",
+  "star.w28": "A star like the Sun lies between the small red one and the heavy blue one.",
+  "star.w29": "Few heavy stars are born, and each lives only a short time.",
+  "star.w30": "Only a heavy star ends in a supernova as bright as that."
+ }
+}

@@ -1,0 +1,813 @@
+{
+ "topic": "inertia-and-mass",
+ "learner": "self",
+ "understand": {
+  "what": "inertia: a thing keeps its motion, resting or moving straight on at a steady speed, until a force that is left over changes it",
+  "mass": "mass measures inertia: twice the mass, half the change of speed for the same push in the same time",
+  "not": "inertia is no force; it does not push anything along",
+  "all": "it holds for starting, stopping and turning",
+  "place": "mass, and so inertia, is the same on Earth, on the Moon and in orbit; weight is not",
+  "rest": "a resting thing has as much inertia as the same thing in motion"
+ },
+ "can": {
+  "push": {
+   "claim": "produce",
+   "does": "finds an unknown mass or force from how the motion changes"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests a claim about inertia with cases, and finds the case that breaks it"
+  },
+  "coin": {
+   "claim": "explain",
+   "does": "explains a small experiment and mends a wrong explanation"
+  },
+  "orbit": {
+   "claim": "transfer",
+   "does": "invents a way to compare masses where scales do not work"
+  }
+ },
+ "errors": {
+  "forgets-the-sled": {
+   "looks": "gives the total instead of the load",
+   "suggests": "may have stopped one step early",
+   "next": "the sled itself is part of the mass"
+  },
+  "turns-the-ratio-round": {
+   "looks": "gives the cart that gains more speed the larger mass",
+   "suggests": "may link large with large",
+   "next": "same push: the cart that is hard to move gains less speed"
+  },
+  "subtracts-instead": {
+   "looks": "uses the difference between the numbers",
+   "suggests": "may miss that the rule is about how many times",
+   "next": "ask: how many times as much?"
+  },
+  "thinks-the-same-push-means-the-same-mass": {
+   "looks": "repeats the number of the first cart",
+   "suggests": "may think that equal pushes do equal things",
+   "next": "compare an empty and a full cart"
+  },
+  "one-step-off": {
+   "looks": "is off by the share of one kilogram",
+   "suggests": "may be a slip in the multiplying",
+   "next": "work out the force for one kilogram again"
+  },
+  "calls-it-always-true": {
+   "looks": "calls a claim always true when a case breaks it",
+   "suggests": "may have tried one fitting example only",
+   "next": "look for a case that breaks it"
+  },
+  "sees-only-some-cases": {
+   "looks": "says some cases only, though it holds always or never",
+   "suggests": "may not trust the rule, or thinks of another meaning of a word",
+   "next": "say the rule, then try the oddest case you can think of"
+  },
+  "rejects-a-true-claim": {
+   "looks": "calls a claim never true though a case fits",
+   "suggests": "may have tried one breaking example only",
+   "next": "look for one case where it does hold"
+  }
+ },
+ "tasks": [
+  {
+   "id": "weigh-it-with-a-push",
+   "can": "push",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "push",
+    "items": [
+     {
+      "id": "i1",
+      "a": "16 kg",
+      "no": {
+       "4 kg": "thinks-the-same-push-means-the-same-mass",
+       "20 kg": "one-step-off"
+      },
+      "show": "Cart A: 4 kg, gains 8 cm/s. Cart B: ? kg, gains 2 cm/s."
+     },
+     {
+      "id": "i2",
+      "a": "4 kg",
+      "no": {
+       "5 kg": "one-step-off",
+       "1 kg": "thinks-the-same-push-means-the-same-mass"
+      },
+      "show": "Cart A: 1 kg, gains 8 cm/s. Cart B: ? kg, gains 2 cm/s."
+     },
+     {
+      "id": "i3",
+      "a": "18 kg",
+      "no": {
+       "6 kg": "thinks-the-same-push-means-the-same-mass",
+       "10 kg": "subtracts-instead"
+      },
+      "show": "Cart A: 6 kg, gains 6 cm/s. Cart B: ? kg, gains 2 cm/s."
+     },
+     {
+      "id": "i4",
+      "a": "6 kg",
+      "no": {
+       "9 kg": "one-step-off",
+       "8 kg": "subtracts-instead"
+      },
+      "show": "Cart A: 3 kg, gains 10 cm/s. Cart B: ? kg, gains 5 cm/s."
+     },
+     {
+      "id": "i5",
+      "a": "7 cm/s",
+      "no": {
+       "6 cm/s": "one-step-off",
+       "28 cm/s": "turns-the-ratio-round"
+      },
+      "show": "Empty: 5 kg, gains 14 cm/s. Loaded: 10 kg in all."
+     },
+     {
+      "id": "i6",
+      "a": "7 cm/s",
+      "no": {
+       "112 cm/s": "turns-the-ratio-round",
+       "28 cm/s": "thinks-the-same-push-means-the-same-mass"
+      },
+      "show": "Empty: 1 kg, gains 28 cm/s. Loaded: 4 kg in all."
+     },
+     {
+      "id": "i7",
+      "a": "7 cm/s",
+      "no": {
+       "14 cm/s": "thinks-the-same-push-means-the-same-mass",
+       "6 cm/s": "one-step-off"
+      },
+      "show": "Empty: 2 kg, gains 14 cm/s. Loaded: 4 kg in all."
+     },
+     {
+      "id": "i8",
+      "a": "3 cm/s",
+      "no": {
+       "9 cm/s": "thinks-the-same-push-means-the-same-mass",
+       "27 cm/s": "turns-the-ratio-round"
+      },
+      "show": "Empty: 1 kg, gains 9 cm/s. Loaded: 3 kg in all."
+     },
+     {
+      "id": "i9",
+      "a": "63 N",
+      "no": {
+       "36 N": "thinks-the-same-push-means-the-same-mass",
+       "39 N": "subtracts-instead"
+      },
+      "show": "Wagon A: 4 kg, needs 36 N. Wagon B: 7 kg."
+     },
+     {
+      "id": "i10",
+      "a": "27 N",
+      "no": {
+       "36 N": "one-step-off",
+       "18 N": "one-step-off"
+      },
+      "show": "Wagon A: 6 kg, needs 54 N. Wagon B: 3 kg."
+     },
+     {
+      "id": "i11",
+      "a": "56 N",
+      "no": {
+       "48 N": "one-step-off",
+       "35 N": "subtracts-instead"
+      },
+      "show": "Wagon A: 4 kg, needs 32 N. Wagon B: 7 kg."
+     },
+     {
+      "id": "i12",
+      "a": "42 N",
+      "no": {
+       "27 N": "subtracts-instead",
+       "24 N": "thinks-the-same-push-means-the-same-mass"
+      },
+      "show": "Wagon A: 4 kg, needs 24 N. Wagon B: 7 kg."
+     },
+     {
+      "id": "i13",
+      "a": "18 kg",
+      "no": {
+       "8 kg": "subtracts-instead",
+       "36 kg": "one-step-off"
+      },
+      "show": "The empty sled, 9 kg, gains 12 cm/s. Wanted: a gain of 4 cm/s."
+     },
+     {
+      "id": "i14",
+      "a": "14 kg",
+      "no": {
+       "28 kg": "one-step-off",
+       "21 kg": "forgets-the-sled"
+      },
+      "show": "The empty sled, 7 kg, gains 12 cm/s. Wanted: a gain of 4 cm/s."
+     },
+     {
+      "id": "i15",
+      "a": "5 kg",
+      "no": {
+       "10 kg": "forgets-the-sled",
+       "6 kg": "subtracts-instead"
+      },
+      "show": "The empty sled, 5 kg, gains 12 cm/s. Wanted: a gain of 6 cm/s."
+     },
+     {
+      "id": "i16",
+      "a": "18 kg",
+      "no": {
+       "36 kg": "one-step-off",
+       "10 kg": "subtracts-instead"
+      },
+      "show": "The empty sled, 9 kg, gains 15 cm/s. Wanted: a gain of 5 cm/s."
+     },
+     {
+      "id": "i17",
+      "a": "3 m/s",
+      "no": {
+       "12 m/s": "turns-the-ratio-round",
+       "4 m/s": "one-step-off"
+      },
+      "show": "First skater: 50 kg, glides off at 6 m/s. Second skater: 100 kg."
+     },
+     {
+      "id": "i18",
+      "a": "3 m/s",
+      "no": {
+       "5 m/s": "one-step-off",
+       "27 m/s": "turns-the-ratio-round"
+      },
+      "show": "First skater: 40 kg, glides off at 9 m/s. Second skater: 120 kg."
+     },
+     {
+      "id": "i19",
+      "a": "2 m/s",
+      "no": {
+       "4 m/s": "thinks-the-same-push-means-the-same-mass",
+       "3 m/s": "one-step-off"
+      },
+      "show": "First skater: 40 kg, glides off at 4 m/s. Second skater: 80 kg."
+     },
+     {
+      "id": "i20",
+      "a": "3 m/s",
+      "no": {
+       "12 m/s": "turns-the-ratio-round",
+       "6 m/s": "thinks-the-same-push-means-the-same-mass"
+      },
+      "show": "First skater: 60 kg, glides off at 6 m/s. Second skater: 120 kg."
+     },
+     {
+      "id": "i21",
+      "a": "6 cm/s",
+      "no": {
+       "4 cm/s": "one-step-off",
+       "2 cm/s": "thinks-the-same-push-means-the-same-mass"
+      },
+      "show": "With its bricks, 15 kg in all, it gained 2 cm/s. 10 kg of bricks are gone."
+     },
+     {
+      "id": "i22",
+      "a": "10 cm/s",
+      "no": {
+       "8 cm/s": "one-step-off",
+       "2 cm/s": "thinks-the-same-push-means-the-same-mass"
+      },
+      "show": "With its bricks, 35 kg in all, it gained 2 cm/s. 28 kg of bricks are gone."
+     },
+     {
+      "id": "i23",
+      "a": "12 cm/s",
+      "no": {
+       "9 cm/s": "one-step-off",
+       "15 cm/s": "subtracts-instead"
+      },
+      "show": "With its bricks, 16 kg in all, it gained 3 cm/s. 12 kg of bricks are gone."
+     },
+     {
+      "id": "i24",
+      "a": "16 cm/s",
+      "no": {
+       "8 cm/s": "thinks-the-same-push-means-the-same-mass",
+       "11 cm/s": "subtracts-instead"
+      },
+      "show": "With its bricks, 6 kg in all, it gained 8 cm/s. 3 kg of bricks are gone."
+     }
+    ]
+   }
+  },
+  {
+   "id": "always-sometimes-never",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "groups": {
+     "always": "always true",
+     "some": "true in some cases only",
+     "never": "never true"
+    },
+    "items": [
+     {
+      "t": "A body with more mass has more inertia.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The same truck has the same inertia parked and moving.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "To change a speed, some force must be left over.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Turning a corner needs a force, even at steady speed.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A spacecraft far from every star has inertia.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "At equal speed, the greater mass is harder to stop.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Two bodies of equal mass have equal inertia.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Adding cargo adds to the inertia of a ship.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A body with no leftover force on it keeps its velocity.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Half the mass of a loaf has half the inertia of the whole loaf.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The larger of two boxes has more inertia.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A moving thing slows down when nobody pushes it.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A thing that moves has a force pushing it forward.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Two boxes of the same size have the same inertia.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Two carts given the same push speed up equally.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The heavier-looking bag is harder to swing.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A loose bag slides forward on the seat when a bus brakes.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Doubling the push doubles the change of speed.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It takes a force to keep a sled going at steady speed.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A body that weighs less has less inertia.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Inertia is the force that keeps a ball rolling.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A resting stone has no inertia.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "In orbit a satellite loses its inertia.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The less mass a body has, the more it resists a push.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A brake works by using up the inertia of a train.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Painting a ball red changes its inertia by its color.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Things stop because their inertia runs out.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A steady push makes a lighter cart gain less speed than a heavier one.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "On the Moon a hammer has less mass than on Earth.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A puck that glides straight at steady speed shows a force left over.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-coin-and-the-story",
+   "can": "coin",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "do": "a card lies on a cup, a coin on the card; flick the card away level and fast",
+      "r": "the coin drops into the cup",
+      "x": "The flick had so much inertia that it threw the coin down.",
+      "g": "the card slides away so fast that friction pulls on the coin only for a moment; the coin hardly moves sideways; then nothing holds it up, and its weight takes it down",
+      "n": "now do it slowly: why does the slow way fail?"
+     },
+     {
+      "do": "a coin lies on the end of a paper strip that hangs over the table edge; pull the strip away level and fast",
+      "r": "the coin stays almost where it was",
+      "x": "Inertia held the coin down like glue.",
+      "g": "the friction from the strip acts for too short a time to change the motion of the coin much; nothing holds it down",
+      "n": "now do it slowly: why does the slow way fail?"
+     },
+     {
+      "do": "push an empty box and then the same box full of books across the floor, let go, and watch how each one starts and stops",
+      "r": "the full one is harder to get going",
+      "x": "It is only harder because of friction.",
+      "g": "friction is larger too, but even on wheels or in space the full box would gain less speed from the same push",
+      "n": "now take out half of the books: what do you expect, and why?"
+     }
+    ]
+   },
+   "materials": "for the coin: a plastic cup, a stiff card, a strip of paper, a coin; for the box: a light box and some books",
+   "setup": "do this: {do}",
+   "ask": "say first what you expect | try it five times; usual result: {r} | somebody explains it like this: “{x}” | find what is wrong, and say it better | check with: {g} | {n}",
+   "watch": [
+    {
+     "see": "you say that inertia pushes or pulls",
+     "means": "that makes inertia a force",
+     "next": "name the real forces: friction, weight, the push of the table"
+    },
+    {
+     "see": "the coin moves along with the card",
+     "means": "the pull was too slow or tilted, so friction had time",
+     "next": "keep it level and quicker"
+    },
+    {
+     "see": "you explain the slow way too: friction acts for longer",
+     "means": "you have the whole idea: the change needs force and time",
+     "next": "use it for a passenger in a bus that starts gently and one that starts with a jerk"
+    },
+    {
+     "see": "you say only: it is inertia",
+     "means": "a name is no explanation",
+     "next": "say which force is missing and what the coin therefore keeps doing"
+    }
+   ],
+   "safety": "coins: keep away from small children, they can choke on them | flick along the table, not toward a face | lift books a few at a time"
+  },
+  {
+   "id": "mass-without-a-scale",
+   "can": "orbit",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "an astronaut in orbit",
+      "job": "find out which of two closed boxes has more mass",
+      "w": "a scale shows nothing there, since the box, the scale and the astronaut all fall around Earth together"
+     },
+     {
+      "who": "a museum guard",
+      "job": "find out, without lifting, whether a statue on wheels is solid or hollow",
+      "w": "the floor is level and the wheels run freely"
+     },
+     {
+      "who": "a game designer",
+      "job": "let players feel, in a game with no weight, that one crate has more mass",
+      "w": "the game can show only pushes, speeds and crashes"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you help {who} to {job}; note: {w}",
+   "ask": "draw your test and write it in at most five steps | what stays the same in both tries? what do you measure? | which result would show more mass? | what could spoil the test? change one step to prevent it | explain in one sentence why the test measures inertia and not weight",
+   "watch": [
+    {
+     "see": "the two pushes are not equal",
+     "means": "then the result says nothing",
+     "next": "use the same squeezed sponge, the same time or the same helper for both"
+    },
+    {
+     "see": "you push both and compare the gain in speed",
+     "means": "this is the idea that instruments in orbit use too, with a shaking or a pulling spring",
+     "next": "say why the slower one has more mass"
+    },
+    {
+     "see": "you lift or drop things",
+     "means": "that uses weight",
+     "next": "ask: would it work far from Earth?"
+    },
+    {
+     "see": "you shake the boxes to and fro and feel the difference",
+     "means": "that is a good test: every turn is a change of motion",
+     "next": "say what your hand feels at the turning points"
+    }
+   ],
+   "safety": "thinking and drawing only; do not climb on or push heavy furniture or statues"
+  }
+ ],
+ "jobs": {
+  "number": "weigh-it-with-a-push",
+  "counterexample": "always-sometimes-never",
+  "new place": "mass-without-a-scale",
+  "find the error": "the-coin-and-the-story"
+ },
+ "left_out": {
+  "force = mass × acceleration as a formula": "a later topic; here only how many times",
+  "friction in detail": "friction pages",
+  "which cart speeds up faster": "force-and-mass, for ages 7 to 11"
+ },
+ "sources": [
+  "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+  "https://arxiv.org/pdf/1009.5524 (summary only)",
+  "https://eduhk.hk/apfslt/v6_issue1/chanmt/abstract.htm (summary only)"
+ ],
+ "lines": {
+  "push.i1": "the same push, for the same time, on two carts that roll freely; how much mass has cart B?",
+  "push.i1.why": "B gains 1/4 of the speed, so it has 4 times the mass: 4 × 4 = 16",
+  "push.i2": "the same push, for the same time, on two carts that roll freely; how much mass has cart B?",
+  "push.i2.why": "B gains 1/4 of the speed, so it has 4 times the mass: 1 × 4 = 4",
+  "push.i3": "the same push, for the same time, on two carts that roll freely; how much mass has cart B?",
+  "push.i3.why": "B gains 1/3 of the speed, so it has 3 times the mass: 6 × 3 = 18",
+  "push.i4": "the same push, for the same time, on two carts that roll freely; how much mass has cart B?",
+  "push.i4.why": "B gains 1/2 of the speed, so it has 2 times the mass: 3 × 2 = 6",
+  "push.i5": "a trolley is pushed empty, then loaded, with equal pushes; how much speed does it gain when loaded?",
+  "push.i5.why": "2 times the mass, so 1/2 of the gain: 14 ÷ 2 = 7",
+  "push.i6": "a trolley is pushed empty, then loaded, with equal pushes; how much speed does it gain when loaded?",
+  "push.i6.why": "4 times the mass, so 1/4 of the gain: 28 ÷ 4 = 7",
+  "push.i7": "a trolley is pushed empty, then loaded, with equal pushes; how much speed does it gain when loaded?",
+  "push.i7.why": "2 times the mass, so 1/2 of the gain: 14 ÷ 2 = 7",
+  "push.i8": "a trolley is pushed empty, then loaded, with equal pushes; how much speed does it gain when loaded?",
+  "push.i8.why": "3 times the mass, so 1/3 of the gain: 9 ÷ 3 = 3",
+  "push.i9": "two wagons roll equally fast and must stop in the same time; what force stops wagon B?",
+  "push.i9.why": "36 ÷ 4 = 9 N for each kilogram; 7 × 9 = 63",
+  "push.i10": "two wagons roll equally fast and must stop in the same time; what force stops wagon B?",
+  "push.i10.why": "54 ÷ 6 = 9 N for each kilogram; 3 × 9 = 27",
+  "push.i11": "two wagons roll equally fast and must stop in the same time; what force stops wagon B?",
+  "push.i11.why": "32 ÷ 4 = 8 N for each kilogram; 7 × 8 = 56",
+  "push.i12": "two wagons roll equally fast and must stop in the same time; what force stops wagon B?",
+  "push.i12.why": "24 ÷ 4 = 6 N for each kilogram; 7 × 6 = 42",
+  "push.i13": "what load must go on the sled so that the same push gives it the smaller gain?",
+  "push.i13.why": "the total must be 3 times 9, that is 27; the sled itself is 9 of it",
+  "push.i14": "what load must go on the sled so that the same push gives it the smaller gain?",
+  "push.i14.why": "the total must be 3 times 7, that is 21; the sled itself is 7 of it",
+  "push.i15": "what load must go on the sled so that the same push gives it the smaller gain?",
+  "push.i15.why": "the total must be 2 times 5, that is 10; the sled itself is 5 of it",
+  "push.i16": "what load must go on the sled so that the same push gives it the smaller gain?",
+  "push.i16.why": "the total must be 3 times 9, that is 27; the sled itself is 9 of it",
+  "push.i17": "two skaters at rest push off from each other; how fast does the second one glide away?",
+  "push.i17.why": "the push on both is equal, so mass times speed is equal: 50 × 6 = 300 = 100 × 3",
+  "push.i18": "two skaters at rest push off from each other; how fast does the second one glide away?",
+  "push.i18.why": "the push on both is equal, so mass times speed is equal: 40 × 9 = 360 = 120 × 3",
+  "push.i19": "two skaters at rest push off from each other; how fast does the second one glide away?",
+  "push.i19.why": "the push on both is equal, so mass times speed is equal: 40 × 4 = 160 = 80 × 2",
+  "push.i20": "two skaters at rest push off from each other; how fast does the second one glide away?",
+  "push.i20.why": "the push on both is equal, so mass times speed is equal: 60 × 6 = 360 = 120 × 3",
+  "push.i21": "some bricks are taken out; what gain does the same push give the cart now?",
+  "push.i21.why": "5 kg are left, 1/3 of 15; so the gain is 3 times 2",
+  "push.i22": "some bricks are taken out; what gain does the same push give the cart now?",
+  "push.i22.why": "7 kg are left, 1/5 of 35; so the gain is 5 times 2",
+  "push.i23": "some bricks are taken out; what gain does the same push give the cart now?",
+  "push.i23.why": "4 kg are left, 1/4 of 16; so the gain is 4 times 3",
+  "push.i24": "some bricks are taken out; what gain does the same push give the cart now?",
+  "push.i24.why": "3 kg are left, 1/2 of 6; so the gain is 2 times 8",
+  "claim": "is this claim always true, true in some cases only, or never true?",
+  "claim.always": "it holds in every case",
+  "claim.some": "one case fits and another breaks it",
+  "claim.never": "no case fits",
+  "claim.r1": "mass is the measure of inertia",
+  "claim.r2": "everyday speeds do not change its mass",
+  "claim.r3": "without a leftover force the motion stays as it is",
+  "claim.r4": "the direction changes, and that is a change of motion",
+  "claim.r5": "it has mass, so it has inertia",
+  "claim.r6": "the same change of speed takes more force or more time",
+  "claim.r7": "size, shape and stuff do not count",
+  "claim.r8": "the mass grows, so the inertia grows",
+  "claim.r9": "resting stays resting, moving goes straight on",
+  "claim.r10": "half the mass is half the inertia",
+  "claim.r11": "a large box of foam can have less mass than a small box of nails",
+  "claim.r12": "on the floor friction slows it; in empty space nothing does",
+  "claim.r13": "a car with its engine on does; a gliding puck does not",
+  "claim.r14": "only if their masses are equal; one may hold feathers, one books",
+  "claim.r15": "only if their masses are equal",
+  "claim.r16": "looks can deceive; mass decides",
+  "claim.r17": "with enough friction it stays; on a smooth seat it goes on",
+  "claim.r18": "only if the mass and the time stay the same and nothing rubs",
+  "claim.r19": "on snow it must balance friction; with no friction none is needed",
+  "claim.r20": "in one place yes; the same rock weighs less on the Moon with the same inertia",
+  "claim.r21": "inertia is no force; the ball goes on because nothing stops it",
+  "claim.r22": "it resists being moved, and that is inertia",
+  "claim.r23": "its mass is still there; it is as hard to push as on the ground",
+  "claim.r24": "it is the other way round",
+  "claim.r25": "it lowers the speed; the mass and so the inertia stay",
+  "claim.r26": "color as such does nothing; only the mass counts",
+  "claim.r27": "inertia does not run out; friction or another force stops them",
+  "claim.r28": "with the same push for the same time the lighter one gains more",
+  "claim.r29": "it weighs less there; the mass is the same",
+  "claim.r30": "a leftover force would change its speed or its path"
+ }
+}

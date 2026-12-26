@@ -1,0 +1,220 @@
+{
+ "title": "The immune system",
+ "intro": "You are learning how your immune system, the body's defense against germs, works in layers.",
+ "errors": {
+  "takes-the-barrier-for-the-fight": {
+   "means": "You may be mixing up a barrier with the work of cells, since both keep you well.",
+   "next": "Ask whether it keeps germs out or meets them inside."
+  },
+  "mixes-fast-and-learned": {
+   "means": "You may be mixing up the fast defense with the one that learns, since both use white blood cells.",
+   "next": "Ask whether it fits one certain germ only."
+  },
+  "thinks-one-shield-fits-all": {
+   "means": "The word “immune” can sound like safety from everything.",
+   "next": "Ask which shape the memory knows."
+  },
+  "thinks-a-vaccine-is-a-medicine": {
+   "means": "You may think a vaccine heals an illness or kills germs itself.",
+   "next": "Ask who does the work, the shot or the body."
+  },
+  "expects-all-or-nothing": {
+   "means": "A protection that is not total may look like none at all.",
+   "next": "Compare how many of 100 fall ill with it and without it."
+  },
+  "thinks-antibiotics-kill-viruses": {
+   "means": "You may be giving antibiotics against a virus.",
+   "next": "Ask whether it is a bacterium or a virus."
+  },
+  "takes-fever-for-the-germ": {
+   "means": "You may be taking fever for the germ's attack, since they come together.",
+   "next": "Ask who turns up the heat."
+  },
+  "mixes-up-sums": {
+   "means": "The numbers of large and small groups are easy to mix up.",
+   "next": "Write how many out of 100 there are in each group."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "which-layer-is-at-work": {
+   "title": "Which layer?",
+   "about": "This checks that you can tell barriers, the fast defense and the learned defense apart."
+  },
+  "what-would-you-expect": {
+   "title": "What would you expect?",
+   "about": "This checks that you can predict what the defense does and find a weak step."
+  },
+  "lock-and-shape": {
+   "title": "Lock and shape",
+   "materials": "paper, scissors, pencil",
+   "setup": "Cut out a germ with this coat: {g}.\nCut ten small pieces of many shapes. They are cells that each fit one shape.",
+   "say": "1. Find the piece that fits, lay it aside and make eight copies. This takes days.\n2. Keep two copies in a corner. That is the memory.\n3. The germ comes again, but {c}.\n4. Try the memory pieces first. What happens?\n5. Compare: {r}.\n6. Why does chickenpox memory not help against mumps?\n7. Name one thing wrong with this model.",
+   "watch": [
+    {
+     "see": "If you say that the memory is a list of names:",
+     "means": "That is close, but it is a stock of cells that fit.",
+     "next": "Show where they are on your table."
+    },
+    {
+     "see": "If you say that any piece will do if you press hard:",
+     "means": "The idea of fit is not clear yet.",
+     "next": "Change one corner and try again."
+    },
+    {
+     "see": "If you name a fault, such as that real cells are not flat:",
+     "means": "You can use a model without believing all of it.",
+     "next": "Say what it does show well."
+    }
+   ],
+   "safety": "Use blunt scissors. Sit down, cut away from yourself and put them down before you get up.",
+   "values": {
+    "a coat with three triangles": "a coat with three triangles",
+    "a coat with one star": "a coat with one star",
+    "a coat with two squares and a circle": "a coat with two squares and a circle",
+    "one triangle becomes a half circle": "one triangle has become a half circle",
+    "the star becomes a square": "the star has become a square",
+    "nothing changes; the same germ comes back": "nothing has changed, and the same germ comes back",
+    "two of three still fit: a weaker hold; that is about how last year's flu memory can still help a little": "two of three still fit, a weaker hold, which is how last year's flu memory can still help a little",
+    "nothing fits any more: the body has to learn again": "nothing fits any more, so the body has to learn again",
+    "all fit at once: that is why the second time goes fast": "all fit at once, which is why the second time goes fast"
+   }
+  },
+  "answer-with-numbers": {
+   "title": "Answer with numbers",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{c}”",
+   "say": "1. Write what is true or understandable in it.\n2. Then the facts: {f}.\n3. Say what stays open: {l}.\n4. Write a three-sentence answer you would like to get: no mocking, one number, one limit.\n5. Read it aloud or to a partner. Where would you stop listening?",
+   "watch": [
+    {
+     "see": "If your answer begins with “That is stupid”:",
+     "means": "The talk ends there.",
+     "next": "Begin with what is true in it."
+    },
+    {
+     "see": "If you promise total safety:",
+     "means": "That is more than the numbers say.",
+     "next": "Put in a number out of 100."
+    },
+    {
+     "see": "If you leave the limit out:",
+     "means": "The answer may look stronger, but people notice the gap.",
+     "next": "Say the limit yourself first."
+    },
+    {
+     "see": "If somebody asks what you or others have had:",
+     "means": "That is private.",
+     "next": "Say so and go back to the numbers."
+    }
+   ],
+   "safety": "Nobody has to say what illnesses or shots they have had. Take questions about your own health to a doctor.",
+   "values": {
+    "It is not 100 percent, so it is useless.": "It is not 100 percent, so it is useless.",
+    "I had the flu shot and still caught something, so it does not work.": "I had the flu shot and still caught something, so it does not work.",
+    "Nobody here has measles any more, so nobody needs the shot.": "Nobody here has measles any more, so nobody needs the shot.",
+    "measles: with one shot about 93 of 100 are protected, with two about 97 of 100": "with one measles shot about 93 of 100 are protected, and with two about 97 of 100",
+    "a few fall ill all the same": "a few fall ill all the same",
+    "many viruses cause coughs and fevers; the flu shot is for flu, and flu viruses change": "many viruses cause coughs and fevers, the flu shot is for flu, and flu viruses change",
+    "in some years it fits better than in others": "in some years the shot fits better than in others",
+    "measles is rare where most people are protected; when fewer are, outbreaks come back": "measles is rare where most people are protected, and when fewer are, outbreaks come back",
+    "a few people cannot have the shot for medical reasons; they depend on the others": "a few people cannot have the shot for medical reasons and depend on the others"
+   }
+  }
+ },
+ "lines": {
+  "layer": "Which layer is at work here? Tap one. Then tap the check mark.",
+  "layer.b": "It stops or washes away germs before they get in.",
+  "layer.f": "It begins within hours and does not ask which germ it is.",
+  "layer.l": "It fits one germ, needs days the first time and is quick later.",
+  "layer.w1": "Whole skin keeps most germs from getting in.",
+  "layer.w2": "Slime catches germs before they reach the lungs.",
+  "layer.w3": "Tears rinse germs away, and an enzyme in them breaks up bacteria.",
+  "layer.w4": "Stomach acid stops most germs before they reach the gut alive.",
+  "layer.w5": "The tiny hairs carry dirt up and out before it gets deeper.",
+  "layer.w6": "A sneeze throws dust out before it gets in.",
+  "layer.w7": "Wax and hairs catch dust and germs at the ear.",
+  "layer.w8": "Saliva washes germs away and holds an enzyme against bacteria.",
+  "layer.w9": "Harmless bacteria keep newcomers from finding a place.",
+  "layer.w10": "A scab shuts the hole in the skin.",
+  "layer.w11": "A cough carries germs out with the slime.",
+  "layer.w12": "This white blood cell takes any germ, right away.",
+  "layer.w13": "More blood quickly brings more white cells, for any germ.",
+  "layer.w14": "White cells come at once, for any germ.",
+  "layer.w15": "Pus is the leftovers of the first, fast fight.",
+  "layer.w16": "This alarm works quickly against any virus.",
+  "layer.w17": "Fever comes with many different germs.",
+  "layer.w18": "Swelling is the same fast answer to every germ.",
+  "layer.w19": "These white cells eat what does not belong without asking what it is.",
+  "layer.w20": "This cell needs no training for one certain germ.",
+  "layer.w21": "Minutes are far too few for anything newly learned.",
+  "layer.w22": "These big cells eat dust or germ alike, day and night.",
+  "layer.w23": "These antibodies fit one shape only.",
+  "layer.w24": "The few cells that fit have divided again and again for this one germ.",
+  "layer.w25": "These memory cells remember one certain germ.",
+  "layer.w26": "Memory of this one virus makes the answer quick.",
+  "layer.w27": "The vaccine trained the body on one shape only.",
+  "layer.w28": "The cells learned one shape, which no longer fits.",
+  "layer.w29": "Days, not hours, show that this was a first lesson about one germ.",
+  "layer.w30": "These cells know one sign of one certain virus.",
+  "layer.w31": "These cells keep the pattern of that one germ.",
+  "layer.w32": "A booster repeats the lesson for one germ.",
+  "layer.w33": "The antibodies that fit that one germ are still there.",
+  "expect.i1": "How does the second answer differ? Tap one. Then tap the check mark.",
+  "expect.i1.why": "Memory cells for this virus are already there.",
+  "expect.i2": "Is he protected from measles by that? Tap one. Then tap the check mark.",
+  "expect.i2.why": "Memory fits one germ, even if two illnesses both give spots.",
+  "expect.i3": "What is right? Tap one. Then tap the check mark.",
+  "expect.i3.why": "The shot only shows the pattern, and the body's cells learn from it.",
+  "expect.i4": "Why can the illness still come? Tap one. Then tap the check mark.",
+  "expect.i4.why": "The cells that fit must first become many.",
+  "expect.i5": "Why? Tap one. Then tap the check mark.",
+  "expect.i5.why": "Small changes in the virus's coat make old antibodies fit less well.",
+  "expect.i6": "What does that mean for a crowd of 1,000 with two shots? Tap one. Then tap the check mark.",
+  "expect.i6.why": "If 3 of 100 are not protected, that is 30 of 1,000.",
+  "expect.i7": "What must you compare? Tap one. Then tap the check mark.",
+  "expect.i7.why": "No protection is total, so ask how much rarer illness is with it.",
+  "expect.i8": "Who was at greater risk? Tap one. Then tap the check mark.",
+  "expect.i8.why": "Without the shot 25 of 50 fell ill, and with it about 1 in 100.",
+  "expect.i9": "Why are most of the ill people vaccinated? Tap one. Then tap the check mark.",
+  "expect.i9.why": "With the shot about 1 in 80 fell ill, and without it more than half.",
+  "expect.i10": "Why does she give no antibiotic? Tap one. Then tap the check mark.",
+  "expect.i10.why": "Antibiotics hit parts that bacteria have and viruses lack.",
+  "expect.i11": "What did most of the work? Tap one. Then tap the check mark.",
+  "expect.i11.why": "Colds come from viruses, and nobody should take leftover pills, since a doctor decides.",
+  "expect.i12": "Who turns up the heat? Tap one. Then tap the check mark.",
+  "expect.i12.why": "Signals from white cells reach the brain, and it sets a higher temperature.",
+  "expect.i13": "What do you learn from this? Tap one. Then tap the check mark.",
+  "expect.i13.why": "Call 911 for a person with a fever who is confused or hard to wake. Do the same for trouble breathing, blue lips, a stiff neck or a seizure. For a baby of three months or younger, 100.4 degrees Fahrenheit (38 Celsius) is already enough to call a doctor at once.",
+  "expect.i14": "What is this called? Tap one. Then tap the check mark.",
+  "expect.i14.why": "The body takes a harmless thing for a danger, and nobody can help having this.",
+  "expect.i15": "Which step is wrong? Tap one. Then tap the check mark.",
+  "expect.i15.why": "A new shape needs a new fit, though the old one sometimes still helps a little.",
+  "expect.i16": "What did she overlook? Tap one. Then tap the check mark.",
+  "expect.i16.why": "More than a hundred kinds of virus cause colds, and last year's memory fits one.",
+  "expect.i17": "How does that help the baby? Tap one. Then tap the check mark.",
+  "expect.i17.why": "A germ that finds no way through the others hardly reaches the baby.",
+  "expect.i18": "Which layer failed first? Tap one. Then tap the check mark.",
+  "expect.i18.why": "Whole skin is the wall, and the next layers begin behind it.",
+  "expect.i19": "What does that show? Tap one. Then tap the check mark.",
+  "expect.i19.why": "Each layer catches most of what the one before let through.",
+  "expect.i20": "What for? Tap one. Then tap the check mark.",
+  "expect.i20.why": "Some memory fades, and a reminder brings the numbers up.",
+  "expect.i21": "What do they all have in common? Tap one. Then tap the check mark.",
+  "expect.i21.why": "The pattern of the germ is what the cells learn.",
+  "expect.i22": "What is the most likely reason? Tap one. Then tap the check mark.",
+  "expect.i22.why": "This is common for a day or two. A grown-up asks a doctor if it gets worse or lasts longer.",
+  "expect.i23": "How many might there be after 5 days? Tap one. Then tap the check mark.",
+  "expect.i23.why": "Ten doublings give 2, 4, 8, 16, 32, 64, 128, 256, 512 and 1,024, so it takes days.",
+  "expect.i24": "Where does the picture fail? Tap one. Then tap the check mark.",
+  "expect.i24.why": "Germs have no plan, they multiply where they can, and most kinds do us no harm.",
+  "expect.i25": "What is the most likely course? Tap one. Then tap the check mark.",
+  "expect.i25.why": "Most likely is not certain, but memory gives a head start.",
+  "expect.i26": "Choose one. Tap one. Then tap the check mark.",
+  "expect.i26.why": "The test shows an earlier meeting, through illness or a vaccine.",
+  "expect.i27": "Which of them trains memory cells? Tap one. Then tap the check mark.",
+  "expect.i27.why": "The other two keep germs away, which helps too."
+ }
+}

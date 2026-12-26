@@ -23,44 +23,65 @@ status: validated
 # Inertia and Mass
 
 ## Core Idea
-Inertia is the tendency of an object to resist any change in its motion. An object at rest wants to stay at rest, and an object moving wants to keep moving at the same speed and direction. Mass is the measure of how much inertia an object has — the more mass, the harder it is to start, stop, or change the object's motion.
+A thing at rest stays at rest, and a moving thing goes straight on at the same speed. Only a force that is left over changes that. This is called inertia, and it is no force. Mass measures inertia: the more mass, the harder it is to start, stop or turn a thing.
 
 ## How It's Best Learned
-Push objects of different masses (like an empty cart vs. a loaded cart) and feel how much harder it is to get heavier objects moving. Roll a tennis ball and a soccer ball at the same slow speed into an empty cardboard box and see which pushes it farther. A bowling ball is only talked about; nobody stops one with hands or feet.
+Do these steps alone or with a partner.
+
+1. Slide a coin over a smooth table and over a towel. What stops it sooner?
+2. Put a coin on a card on a cup and flick the card away. What does the coin do?
+3. Roll a light ball and a heavier ball equally slowly into an empty cardboard box. Which one moves the box farther? A tennis ball and a soccer ball will do. Only talk about a bowling ball, and never stop one with hands or feet.
+4. For each case, say which force changed the motion. What would have happened without it?
+5. If you are stuck, take friction away in your head. Picture the same scene on perfectly smooth ice.
+
+Keep coins away from small children.
 
 ## Common Misconceptions
-- Inertia is a force. (Inertia is not a force — it is a property of matter. It describes resistance to change, not a push or pull.)
-- Heavier objects are harder to move because of friction alone. (Even in space with no friction, more massive objects still resist changes in motion more than less massive ones.)
-- An object at rest has no inertia. (A stationary object has just as much inertia as when it is moving — inertia resists any change, including going from rest to motion.)
-- Inertia and weight are the same thing. (Weight depends on gravity and changes on different planets; inertia depends on mass and stays the same everywhere.)
+- “Inertia is a force.” It is the name for keeping the motion, and no force is needed for that.
+- “A moving thing needs a push to keep going.” It needs one only to make up for friction.
+- It is easy to believe that a thing at rest has no inertia. It has just as much as when it moves.
+- “Heavy things are hard to move only because of friction.” Without friction they still gain less speed from the same push.
+- “Inertia and weight are the same.” On the Moon the weight is smaller, but the mass and the inertia are not.
 
 ## Questions
 
 ```yaml
-- question: "A hockey puck slides across ice with very little friction. Why does it keep moving?"
+- question: "A puck glides over very smooth ice. Which force keeps it going?"
   type: multiple-choice
-  options: ["A force keeps pushing it forward", "Its inertia keeps it in motion", "The ice pulls it along", "Air pressure pushes it"]
+  options: ["The push of the stick, which is still in the puck", "None: it goes on because hardly anything slows it", "Its inertia, a force that points forward", "The ice, which carries it along"]
   answer: 1
-  explanation: "Once the puck is set in motion, its inertia — its resistance to changing its state of motion — keeps it sliding. No force is needed to maintain constant motion."
+  explanation: "The push ended when the stick let go. Inertia is no force. The ice holds the puck up but does not drive it. Without friction it would glide on and on."
 
 - question: "An object with more mass has more inertia."
   type: true-false
   answer: true
   explanation: "Mass is the measure of inertia. More mass means greater resistance to any change in motion."
 
-- question: "Why is it harder to push a full shopping cart than an empty one?"
+- question: "A friend says: a full cart is harder to get going only because it rubs more. What do you answer?"
   type: short-answer
-  answer: "The full cart has more mass and therefore more inertia, so it resists changes in motion more than the empty cart."
-  explanation: "Greater mass means greater inertia, which means more force is needed to produce the same change in motion."
+  answer: "Even with no rubbing, the full cart gains less speed from the same push, because it has more mass and so more inertia"
+  explanation: "Friction is larger too, so both play a part on a real floor. Think of two satellites: nothing rubs, and the one with more mass is still harder to push."
 ```
 
 ## Explainer
-Imagine an empty cart. If someone gives it a gentle push, it starts rolling. Now imagine a huge bag of sand in that same cart. The same gentle push barely gets it moving. The difference is **inertia** — the cart's resistance to being set in motion increased because its total **mass** went up.
+An empty cart and a cart with a bag of sand get the same push for the same time. The empty one rolls off. The full one creeps. Why?
 
-**Inertia** is not a force. It is a property that every object with mass possesses. It simply means that objects "want" to keep doing what they are already doing. A parked car wants to stay parked. A moving train wants to keep moving. To change either situation, you need to apply a force — and the more mass involved, the more force you need.
+A thing keeps its motion until some force is left over to change it. A resting thing stays resting. A moving thing goes straight on at the same speed. This is **inertia**.
 
-Think about a bowling ball and a soccer ball sitting side by side on a smooth floor. If each one gets the same push, the soccer ball rolls across the room while the bowling ball barely budges. The bowling ball has much more mass and therefore much more inertia. It takes a much greater force to give it the same change in speed.
+It looks different every day because **friction**, the rubbing between surfaces, stops things. On ice a puck glides far. Far out in space a probe goes on with its engine off.
 
-This relationship between mass and inertia is one of the most important ideas in physics. It tells us that mass is not just about how heavy something feels — it is fundamentally about how much an object resists being accelerated, slowed down, or turned. Astronauts in space still experience inertia even though they feel weightless. A massive satellite is just as hard to push and get moving in orbit as it would be on Earth, because its mass — and therefore its inertia — has not changed.
+Inertia is no force. To find a force, ask who or what pushes. If nobody and nothing does, there is no force.
 
-Understanding inertia helps explain everyday experiences, from why you lurch forward when a car brakes suddenly (your body's inertia keeps you moving forward even though the car has stopped) to why a coin on a card stays behind when the card is flicked away (the coin's inertia resists the brief sideways pull).
+**Mass** measures inertia. The more mass a thing has, the harder it is to change its motion.
+
+**Worked example.** Two carts roll freely. Each gets the same push for the same time.
+
+Cart A has 2 kg and gains 12 cm/s.
+Cart B gains 4 cm/s.
+12 is 3 times 4, so B gains a third as much.
+So B has 3 times the mass: 2 × 3 = 6 kg.
+Check: 2 × 12 = 24 and 6 × 4 = 24.
+
+Now think of a bus that brakes. The bus slows, but your body goes on. The seat, the floor and the strap or belt slow you down. Nothing throws you forward.
+
+Mass is not **weight**, the pull on a thing. On the Moon a hammer weighs less. It is as hard to shake to and fro there as on Earth.

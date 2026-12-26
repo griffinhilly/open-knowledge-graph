@@ -1,0 +1,205 @@
+{
+ "title": "Flashback and memory",
+ "intro": "You are learning about flashbacks: scenes that take a story back to an earlier time. You also learn to ask why they stand where they do.",
+ "errors": {
+  "any-past-tense": {
+   "means": "Most stories tell the now in the past tense, which can mislead you.",
+   "next": "Which moment is the now of this story? What lies before it?"
+  },
+  "wrong-door": {
+   "means": "You may have found the change of time but not its direction.",
+   "next": "Ask where we are before these words, and where we are after them."
+  },
+  "inside-the-scene": {
+   "means": "The scene is vivid there, but the time may not have changed at that spot.",
+   "next": "Did the time change just here?"
+  },
+  "mention-is-a-scene": {
+   "means": "You may be looking only at the time and not at how it is told.",
+   "next": "Can you see and hear a single moment, step by step?"
+  },
+  "now-is-past": {
+   "means": "The past tense may have misled you.",
+   "next": "Ask whether it happens before the moment in which the story stands."
+  }
+ },
+ "tasks": {
+  "doors-in-time": {
+   "title": "Doors in time",
+   "about": "This checks that you can find the words that lead into the past and back again."
+  },
+  "scene-mention-or-now": {
+   "title": "Scene, mention or now?",
+   "about": "This checks that you can tell an earlier scene from a mention and from the now."
+  },
+  "door-in-door-out": {
+   "title": "Door in, door out",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The now of the story:\n{n}\nThe way into the past:\n{d}",
+   "say": "Invent the person, since nothing from your own life has to go in.\nWrite three sentences in the now.\nLet the door open with something that is in both times.\nWrite the earlier moment as a scene of five to eight sentences: one place, one moment, and somebody speaks.\nUse “had” for the first step or two, then go on in the plain past.\nCome back with a sound, a voice or a movement from the now.\nLast sentence: what does the person do differently because of what came back?",
+   "watch": [
+    {
+     "see": "If “had” stands in every sentence:",
+     "means": "Grammar allows it, but it gets heavy.",
+     "next": "Keep it in the first two, strike the rest and check that it is still clear."
+    },
+    {
+     "see": "If you tell the past in one line:",
+     "means": "That is a mention, not a scene.",
+     "next": "Choose one minute of it and stay there."
+    },
+    {
+     "see": "If a reader does not notice the way back:",
+     "means": "Both times look alike there.",
+     "next": "Name a thing that exists only in the now."
+    },
+    {
+     "see": "If your last sentence could stand there without the scene:",
+     "means": "The look back has no effect yet.",
+     "next": "Ask which question about the person it answers."
+    }
+   ]
+  },
+  "three-places-for-one-scene": {
+   "title": "Three places for one scene",
+   "materials": "four cards for the story and one in another color for the scene",
+   "setup": "The story:\n{m}\nThe scene from the past:\n{f}",
+   "say": "Lay the four story cards in a row.\nPut the colored card before 1. What does the reader know from the start, and no longer wonder about?\nPut it between 2 and 3. What does the reader now think of the people?\nPut it at the very end. What did the reader believe up to there?\nLeave it out. Does the story still work, and what stays a riddle?\nChoose a place and give your reason in two sentences.\nWith a partner, argue for the place that you did not choose.",
+   "watch": [
+    {
+     "see": "If you find that early is always clearer:",
+     "means": "It is clear, but the question that pulls the reader on is gone.",
+     "next": "Ask what you would wonder about without the colored card."
+    },
+    {
+     "see": "If you put it at the end every time:",
+     "means": "A surprise at the end is one effect among several.",
+     "next": "Find a sentence before it that a reader would misunderstand, and ask if you want that."
+    },
+    {
+     "see": "If you want to leave it out:",
+     "means": "That is a serious choice.",
+     "next": "Check whether part 4 can still be understood."
+    },
+    {
+     "see": "If your scene explains everything:",
+     "means": "It may be doing too much.",
+     "next": "Let it show without explaining, and cut its last sentence."
+    }
+   ],
+   "values": {
+    "as a boy he let go of an oar, and his brother drifted out for a whole night; he came back safe": "As a boy he let go of an oar, and his brother drifted out for a whole night; he came back safe.",
+    "on the day of the contest she had seen his answer sheet lying on the floor": "On the day of the contest she had seen his answer sheet lying on the floor.",
+    "years ago the guest had left a loaf at his door every morning": "Years ago the guest had left a loaf at his door every morning.",
+    "the lamp stood in the window on the night when the woman first came to this town": "The lamp stood in the window on the night when the woman first came to this town.",
+    "1 A man refuses to get into a boat. 2 His friends laugh and row off. 3 A child calls for help from the water. 4 He gets into the boat.": "1. A man refuses to get into a boat.\n2. His friends laugh and row off.\n3. A child calls for help from the water.\n4. He gets into the boat.",
+    "1 A girl returns a prize. 2 The school asks why. 3 She keeps silent. 4 She writes a letter to a boy in another town.": "1. A girl returns a prize.\n2. The school asks why.\n3. She keeps silent.\n4. She writes a letter to a boy in another town.",
+    "1 A baker opens at midnight. 2 One guest comes each time. 3 One night he stays away. 4 The baker carries the bread to him.": "1. A baker opens at midnight.\n2. One guest comes each time.\n3. One night he stays away.\n4. The baker carries the bread to him.",
+    "1 A woman buys back an ugly lamp. 2 Her daughter cannot believe it. 3 The lamp breaks. 4 The daughter glues it.": "1. A woman buys back an ugly lamp.\n2. Her daughter cannot believe it.\n3. The lamp breaks.\n4. The daughter glues it."
+   }
+  }
+ },
+ "lines": {
+  "door.i1": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i1.why": "Up to the shell we are in the now; with these words the other time begins.",
+  "door.i2": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i2.why": "The time is named, and from there on we are with Sami.",
+  "door.i3": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i3.why": "The spoon sounds the same in both times, and the sound carries us over.",
+  "door.i4": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i4.why": "With “had” the step back begins; then the scene goes on.",
+  "door.i5": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i5.why": "The voice belongs to the now and calls her back.",
+  "door.i6": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i6.why": "The kettle stands in the kitchen of today.",
+  "door.i7": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i7.why": "This sentence looks at the scene from a distance and leads back.",
+  "door.i8": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i8.why": "The door belongs to the shop in which she works today.",
+  "door.i9": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i9.why": "With “had needed” we are at the day of the climb.",
+  "door.i10": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i10.why": "The quiet of now leads to the quiet of then.",
+  "door.i11": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i11.why": "The grandmother speaks out of the past, and with “again” we stand in it.",
+  "door.i12": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i12.why": "The name opens the door to the back step.",
+  "door.i13": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i13.why": "The photo is in the hand today; the bicycle was then.",
+  "door.i14": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i14.why": "The driver stands in the bus of today.",
+  "door.i15": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i15.why": "In the now there is no ladder; with it the other time begins.",
+  "door.i16": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i16.why": "The evening is named; then we hear the voice.",
+  "door.i17": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i17.why": "The first year is named, and the spoon follows.",
+  "door.i18": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i18.why": "The owner scratches at the fence of today.",
+  "door.i19": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i19.why": "The ship in the window leads to the ship of then.",
+  "door.i20": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i20.why": "The call belongs to the train of today.",
+  "door.i21": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i21.why": "The word “too” joins the two thunders, and we go over to the older one.",
+  "door.i22": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i22.why": "“All that is left” is what Hana sees today.",
+  "door.i23": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i23.why": "The twelfth stair is the same; “had sat” brings the older night.",
+  "door.i24": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i24.why": "The phrase “then, too” leads from this photo to the older one.",
+  "door.i25": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i25.why": "The smell is in both times and joins them.",
+  "door.i26": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i26.why": "The band was then; the record turns in the room of today.",
+  "door.i27": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i27.why": "The grade names the time, and the waiting is the same.",
+  "door.i28": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i28.why": "The blanket is in the now.",
+  "door.i29": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i29.why": "The same words, spoken by somebody else at another time.",
+  "door.i30": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i30.why": "“The first one” is the border that lies further back.",
+  "door.i31": "Which words bring us back to the now? Tap one. Then tap the check mark.",
+  "door.i31.why": "With the knock the dance is over; it was long ago.",
+  "door.i32": "Which words take us back into the past? Tap one. Then tap the check mark.",
+  "door.i32.why": "The teller sits and writes today; with these words he turns to the old days.",
+  "time.w1": "One spring day, step by step: the hand, the knock.",
+  "time.w2": "An earlier moment with voices and a look.",
+  "time.w3": "A talk on that first day, word by word.",
+  "time.w4": "We see what she did with the orange.",
+  "time.w5": "Told in the present tense, but it is years ago.",
+  "time.w6": "One moment at the pier with words and an answer.",
+  "time.w7": "The picture of one moment on that day.",
+  "time.w8": "Step by step, on the day she left.",
+  "time.w9": "“That morning” is a school morning, long before the storm.",
+  "time.w10": "One moment with ladder and bucket.",
+  "time.w11": "We stand at the door on that night in May.",
+  "time.w12": "One fact about earlier years; no moment is shown.",
+  "time.w13": "The past counts here, but no moment of it is shown.",
+  "time.w14": "Many years go by in one line, and no moment is shown.",
+  "time.w15": "A piece of history in one sentence, and no moment is shown.",
+  "time.w16": "Thirty years of trips are named, and not one of them is shown.",
+  "time.w17": "We learn it, but we see no lesson.",
+  "time.w18": "“Every summer” tells of a habit, not of one moment.",
+  "time.w19": "The quarrel is named, not shown.",
+  "time.w20": "A line about the coat, no scene at the border.",
+  "time.w21": "A list of what has been, and no moment is shown.",
+  "time.w22": "How it used to be, in one line.",
+  "time.w23": "The tile falls on this evening.",
+  "time.w24": "Past tense, but it is the evening of the storm.",
+  "time.w25": "The talk is going on while the shutters bang.",
+  "time.w26": "He stands there now, in the storm.",
+  "time.w27": "It happens before our eyes on this evening.",
+  "time.w28": "The photo shows the past, but she takes it now.",
+  "time.w29": "Eight o’clock belongs to this evening, so to the now.",
+  "time.w30": "He speaks of his father, but he speaks now.",
+  "time.w31": "It is the end of the same night, so still the now.",
+  "time.w32": "Remembering is something he does now; no earlier scene follows.",
+  "time.w33": "The word “had” points back, but the striking happens now.",
+  "time": "The story stands on the evening of the storm; what is this passage? Tap one. Then tap the check mark.",
+  "time.s": "We are in one earlier moment and see it step by step.",
+  "time.m": "We are told that something was so, but we are not there.",
+  "time.o": "It happens on the evening of the storm."
+ }
+}

@@ -1,0 +1,743 @@
+{
+ "topic": "emotional-regulation-strategies",
+ "learner": "self",
+ "understand": {
+  "four": "four places to act: the situation; what you look at; what you think about it; the body",
+  "fit": "no way works always: if you can change something, change it; if not, ease it and wait",
+  "theirs": "if somebody hurts, threatens or shames you, your feeling is not the problem to be mended; others have to stop it",
+  "anger": "a review of 154 studies found that calming the body lowered anger, and that letting it out by hitting things or running did not, on average",
+  "all": "feelings may be there and may be seen; crying is no failure of control",
+  "time": "looking away helps for the moment; if it is always the only way, the matter stays",
+  "help": "if it stays strong for two weeks, or keeps you from sleep, food or school: a doctor or counselor"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "finds where a step acts"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "tells what can be changed, what can only be eased and what others must stop"
+  },
+  "fail": {
+   "claim": "explain",
+   "does": "finds a case where a way fails"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "writes other honest readings of an event"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-looking-for-thinking": {
+   "looks": "mixes up looking elsewhere and thinking differently",
+   "suggests": "both happen in the head",
+   "next": "ask: is the thing still thought about, only in a new way?"
+  },
+  "overlooks-the-situation": {
+   "looks": "does not see that something outside was changed",
+   "suggests": "may think that calming down happens only inside",
+   "next": "ask: would a camera see a change in the room or the plan?"
+  },
+  "soothes-what-must-stop": {
+   "looks": "wants to calm somebody who is being hurt",
+   "suggests": "may have learned that feelings are always one’s own job",
+   "next": "ask: who does this to them? that person has to stop, and a grown-up has to see to it"
+  },
+  "fights-what-is-over": {
+   "looks": "wants to change what cannot be changed",
+   "suggests": "waiting is hard",
+   "next": "ask: what could still be done about it today? if nothing: ease and wait"
+  },
+  "puts-up-with-it": {
+   "looks": "puts up with what could be changed",
+   "suggests": "may think that being calm is the goal",
+   "next": "ask: what small thing could this person do or ask for?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-step-act",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "place",
+    "groups": {
+     "s": "on the situation",
+     "a": "on attention: what they look or listen to",
+     "t": "on the thought about it (reappraisal)",
+     "b": "on the body"
+    },
+    "items": [
+     {
+      "t": "Omar moves to a quieter table.",
+      "g": "s",
+      "e": {
+       "a": "overlooks-the-situation",
+       "t": "overlooks-the-situation",
+       "b": "overlooks-the-situation"
+      }
+     },
+     {
+      "t": "Mei asks for a later date for her talk.",
+      "g": "s",
+      "e": {
+       "a": "overlooks-the-situation",
+       "t": "overlooks-the-situation",
+       "b": "overlooks-the-situation"
+      }
+     },
+     {
+      "t": "Raj leaves the party early.",
+      "g": "s",
+      "e": {
+       "a": "overlooks-the-situation",
+       "t": "overlooks-the-situation",
+       "b": "overlooks-the-situation"
+      }
+     },
+     {
+      "t": "Leo asks his brother to knock.",
+      "g": "s",
+      "e": {
+       "a": "overlooks-the-situation",
+       "t": "overlooks-the-situation",
+       "b": "overlooks-the-situation"
+      }
+     },
+     {
+      "t": "Kim packs her bag the night before.",
+      "g": "s",
+      "e": {
+       "a": "overlooks-the-situation",
+       "t": "overlooks-the-situation",
+       "b": "overlooks-the-situation"
+      }
+     },
+     {
+      "t": "Zoe tells the teacher that a group teases her.",
+      "g": "s",
+      "e": {
+       "a": "overlooks-the-situation",
+       "t": "overlooks-the-situation",
+       "b": "overlooks-the-situation"
+      }
+     },
+     {
+      "t": "Ben takes the other way home.",
+      "g": "s",
+      "e": {
+       "a": "overlooks-the-situation",
+       "t": "overlooks-the-situation",
+       "b": "overlooks-the-situation"
+      }
+     },
+     {
+      "t": "Ines shuts the window against the noise.",
+      "g": "s",
+      "e": {
+       "a": "overlooks-the-situation",
+       "t": "overlooks-the-situation",
+       "b": "overlooks-the-situation"
+      }
+     },
+     {
+      "t": "Tom asks for the rules in writing.",
+      "g": "s",
+      "e": {
+       "a": "overlooks-the-situation",
+       "t": "overlooks-the-situation",
+       "b": "overlooks-the-situation"
+      }
+     },
+     {
+      "t": "Omar counts the blue things in the room.",
+      "g": "a",
+      "e": {
+       "t": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Mei listens only to the piano.",
+      "g": "a",
+      "e": {
+       "t": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Raj does a crossword while he waits.",
+      "g": "a",
+      "e": {
+       "t": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Ana looks at the far hills instead of down.",
+      "g": "a",
+      "e": {
+       "t": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Kim watches the teacher, not the row that giggles.",
+      "g": "a",
+      "e": {
+       "t": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Zoe reads a comic until the bus comes.",
+      "g": "a",
+      "e": {
+       "t": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Ben names five sounds that he hears.",
+      "g": "a",
+      "e": {
+       "t": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Ines goes through the words of a song in her head.",
+      "g": "a",
+      "e": {
+       "t": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Tom thinks of his dog during the blood test.",
+      "g": "a",
+      "e": {
+       "t": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Omar thinks: “One bad mark is not the whole year.”",
+      "g": "t",
+      "e": {
+       "a": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Mei tells herself: “Nervous also means that I care.”",
+      "g": "t",
+      "e": {
+       "a": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Raj wonders if she simply did not hear him.",
+      "g": "t",
+      "e": {
+       "a": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Ana asks: “What would I tell a friend?”",
+      "g": "t",
+      "e": {
+       "a": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Leo thinks: “This is practice, not the real match.”",
+      "g": "t",
+      "e": {
+       "a": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Kim says to herself: “I have done this before.”",
+      "g": "t",
+      "e": {
+       "a": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Zoe thinks: “Perhaps his bus was late.”",
+      "g": "t",
+      "e": {
+       "a": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Ben asks: “Will it matter in a month?”",
+      "g": "t",
+      "e": {
+       "a": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Ines thinks: “The mistake shows what to practice.”",
+      "g": "t",
+      "e": {
+       "a": "takes-looking-for-thinking"
+      }
+     },
+     {
+      "t": "Omar breathes out slowly a few times.",
+      "g": "b"
+     },
+     {
+      "t": "Mei lets her shoulders drop.",
+      "g": "b"
+     },
+     {
+      "t": "Raj opens his fists.",
+      "g": "b"
+     },
+     {
+      "t": "Ana lies down for ten minutes.",
+      "g": "b"
+     },
+     {
+      "t": "Leo stretches his arms and yawns.",
+      "g": "b"
+     },
+     {
+      "t": "Kim sits down and lets her legs go heavy.",
+      "g": "b"
+     },
+     {
+      "t": "Zoe loosens her jaw.",
+      "g": "b"
+     },
+     {
+      "t": "Ben wraps himself in a blanket until he stops shaking.",
+      "g": "b"
+     },
+     {
+      "t": "Ines lets the tears come.",
+      "g": "b",
+      "w": "w1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "change-ease-or-tell",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fit",
+    "groups": {
+     "c": "change something about it",
+     "e": "ease it and give it time",
+     "o": "somebody else must stop it: tell"
+    },
+    "items": [
+     {
+      "t": "His talk is on Friday, and Omar has not begun.",
+      "g": "c",
+      "e": {
+       "e": "puts-up-with-it"
+      }
+     },
+     {
+      "t": "Raj always gets the broken chair.",
+      "g": "c",
+      "e": {
+       "e": "puts-up-with-it"
+      }
+     },
+     {
+      "t": "Ana is cross, because the rules of the game are not clear.",
+      "g": "c",
+      "e": {
+       "e": "puts-up-with-it"
+      }
+     },
+     {
+      "t": "Leo keeps thinking of a message he has not answered.",
+      "g": "c",
+      "e": {
+       "e": "puts-up-with-it"
+      }
+     },
+     {
+      "t": "Kim said something unkind to a friend and feels bad.",
+      "g": "c",
+      "e": {
+       "e": "puts-up-with-it"
+      }
+     },
+     {
+      "t": "Zoe is nervous, because she does not know the way.",
+      "g": "c",
+      "e": {
+       "e": "puts-up-with-it"
+      }
+     },
+     {
+      "t": "Ben is hungry and snaps at everybody.",
+      "g": "c",
+      "e": {
+       "e": "puts-up-with-it"
+      }
+     },
+     {
+      "t": "Ines is annoyed by the pings of her phone.",
+      "g": "c",
+      "e": {
+       "e": "puts-up-with-it"
+      }
+     },
+     {
+      "t": "Tom is not sure that he wrote down the right homework.",
+      "g": "c",
+      "e": {
+       "e": "puts-up-with-it"
+      }
+     },
+     {
+      "t": "Lin’s bag is so heavy that she dreads the walk.",
+      "g": "c",
+      "e": {
+       "e": "puts-up-with-it"
+      }
+     },
+     {
+      "t": "Mei gets tense, as her desk is under a buzzing lamp.",
+      "g": "c",
+      "e": {
+       "e": "puts-up-with-it"
+      }
+     },
+     {
+      "t": "Omar waits for the result of yesterday’s test.",
+      "g": "e",
+      "e": {
+       "c": "fights-what-is-over"
+      }
+     },
+     {
+      "t": "It rains on the day of Mei’s picnic.",
+      "g": "e",
+      "e": {
+       "c": "fights-what-is-over"
+      }
+     },
+     {
+      "t": "Raj’s grandfather died in spring.",
+      "g": "e",
+      "e": {
+       "c": "fights-what-is-over"
+      }
+     },
+     {
+      "t": "Ana’s best friend has moved away.",
+      "g": "e",
+      "e": {
+       "c": "fights-what-is-over"
+      }
+     },
+     {
+      "t": "Leo’s team lost last night.",
+      "g": "e",
+      "e": {
+       "c": "fights-what-is-over"
+      }
+     },
+     {
+      "t": "Zoe’s plane is two hours late.",
+      "g": "e",
+      "e": {
+       "c": "fights-what-is-over"
+      }
+     },
+     {
+      "t": "Ben is on in one minute, and his heart beats fast.",
+      "g": "e",
+      "e": {
+       "c": "fights-what-is-over"
+      }
+     },
+     {
+      "t": "Ines misses the old house.",
+      "g": "e",
+      "e": {
+       "c": "fights-what-is-over"
+      }
+     },
+     {
+      "t": "Tom’s favorite series has ended.",
+      "g": "e",
+      "e": {
+       "c": "fights-what-is-over"
+      }
+     },
+     {
+      "t": "Lin’s cat is very old and will not get well.",
+      "g": "e",
+      "e": {
+       "c": "fights-what-is-over"
+      }
+     },
+     {
+      "t": "Kim sees her father only in summer, and summer is over.",
+      "g": "e",
+      "e": {
+       "c": "fights-what-is-over"
+      }
+     },
+     {
+      "t": "Somebody hits Omar at home.",
+      "g": "o",
+      "e": {
+       "c": "soothes-what-must-stop",
+       "e": "soothes-what-must-stop"
+      }
+     },
+     {
+      "t": "Three boys wait for Mei after school each day.",
+      "g": "o",
+      "e": {
+       "c": "soothes-what-must-stop",
+       "e": "soothes-what-must-stop"
+      }
+     },
+     {
+      "t": "Raj’s uncle reads all his messages and threatens him.",
+      "g": "o",
+      "e": {
+       "c": "soothes-what-must-stop",
+       "e": "soothes-what-must-stop"
+      }
+     },
+     {
+      "t": "A coach calls Ana worthless at every practice.",
+      "g": "o",
+      "e": {
+       "c": "soothes-what-must-stop",
+       "e": "soothes-what-must-stop"
+      }
+     },
+     {
+      "t": "Somebody sends Leo threats at night.",
+      "g": "o",
+      "e": {
+       "c": "soothes-what-must-stop",
+       "e": "soothes-what-must-stop"
+      }
+     },
+     {
+      "t": "A grown-up touches Kim and says: “Our secret.”",
+      "g": "o",
+      "e": {
+       "c": "soothes-what-must-stop",
+       "e": "soothes-what-must-stop"
+      }
+     },
+     {
+      "t": "Zoe’s stepbrother locks her in when nobody is home.",
+      "g": "o",
+      "e": {
+       "c": "soothes-what-must-stop",
+       "e": "soothes-what-must-stop"
+      }
+     },
+     {
+      "t": "Night after night a parent screams at Ben for hours.",
+      "g": "o",
+      "e": {
+       "c": "soothes-what-must-stop",
+       "e": "soothes-what-must-stop"
+      }
+     },
+     {
+      "t": "A teacher mocks how Ines speaks, again and again.",
+      "g": "o",
+      "e": {
+       "c": "soothes-what-must-stop",
+       "e": "soothes-what-must-stop"
+      }
+     },
+     {
+      "t": "Somebody takes Tom’s lunch every day.",
+      "g": "o",
+      "e": {
+       "c": "soothes-what-must-stop",
+       "e": "soothes-what-must-stop"
+      }
+     },
+     {
+      "t": "Older girls make Lin pay to use the bathroom.",
+      "g": "o",
+      "e": {
+       "c": "soothes-what-must-stop",
+       "e": "soothes-what-must-stop"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-it-fail",
+   "can": "fail",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Slow breathing always helps.",
+      "k": "helps some people when the heart races; fails if the talk is tomorrow and nothing is prepared, and some people feel worse when they watch their breath"
+     },
+     {
+      "c": "Think of something else, and it is gone.",
+      "k": "good at the dentist; fails if the unanswered message is still there tonight"
+     },
+     {
+      "c": "Let your anger out: hit something, and you feel better.",
+      "k": "it may feel good; but in a review of 154 studies, hitting and running did not lower anger on average, and calming the body did"
+     },
+     {
+      "c": "Look at the bright side.",
+      "k": "can help with a lost match; fails with a death, and it hurts when somebody is being harmed"
+     },
+     {
+      "c": "If you were calm enough, nothing could hurt you.",
+      "k": "false: some things are wrong, and strong feelings show it; others have to stop them"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a piece of advice: “{c}”",
+   "ask": "write down one case in which it helps | then one in which it fails | why does it fail there: is the wrong place chosen, the wrong time, or is it not this person’s job? | compare: {k} | then write the advice again so that it is true: it helps when ..., it does not when ... | with a partner: one defends the old line, one the new",
+   "watch": [
+    {
+     "see": "you found a case that breaks it and said why",
+     "means": "one case is enough against always",
+     "next": "next, find the way that would fit that case"
+    },
+    {
+     "see": "your case breaks it, but only because somebody did it badly",
+     "means": "that is a fault of the doing, not of the way",
+     "next": "next, find a case where it is done well and still does not fit"
+    },
+    {
+     "see": "you say: “Nothing works for me”",
+     "means": "it can feel like that, and it is worth telling somebody",
+     "next": "talk to a grown-up you trust, a counselor or a doctor, above all after two weeks | somebody hurts you: Childhelp 1-800-422-4453, call day or night, or text GO; it all gets too much or you think of hurting yourself: call or text 988 in the US, day or night; danger now: 911; you can do each of these yourself"
+    },
+    {
+     "see": "you try the breathing and get dizzy or uneasy",
+     "means": "it does not suit everybody",
+     "next": "stop and breathe as usual; look round the room or move a little instead"
+    },
+    {
+     "see": "this makes you think of somebody who hurts, threatens or touches you, at home or anywhere",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "nobody has to try anything here; if you try breathing: a few ordinary breaths, out slowly, no holding, sitting down; stop if dizzy or tingly"
+  },
+  {
+   "id": "three-honest-readings",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "Mei waves. Her friend walks past.",
+      "f": "“She hates me.”"
+     },
+     {
+      "e": "Omar’s name is not on the team list.",
+      "f": "“I am no good at anything.”"
+     },
+     {
+      "e": "Nobody has answered Ana’s message for three hours.",
+      "f": "“I have said something wrong.”"
+     },
+     {
+      "e": "The teacher says to Ben: see me after class.",
+      "f": "“I am in trouble.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "what happened: {e} | the first thought: {f}",
+   "ask": "write two other readings that could be true; not sweet ones, honest ones | which facts speak for each, the first one too? | how could the person find out? write one question or one step | then rate each reading: likely, possible, unlikely | last: suppose the first thought was right after all; what would be a good next step then?",
+   "watch": [
+    {
+     "see": "your readings could all be true, and you weigh them",
+     "means": "that is another thing than thinking positive",
+     "next": "next, find a fact that would settle it"
+    },
+    {
+     "see": "one reading is: everything is wonderful",
+     "means": "a nice wish does not calm anybody for long",
+     "next": "next, find a dull reading: she had no glasses on"
+    },
+    {
+     "see": "you cannot let go of the first thought",
+     "means": "it came first and it is loud",
+     "next": "next, write what would have to be seen if it were true"
+    },
+    {
+     "see": "the first thought turns out to be right",
+     "means": "it can be",
+     "next": "then this method has done its job: now the person knows what to deal with, and may ask somebody for help"
+    }
+   ],
+   "safety": "invented scenes"
+  }
+ ],
+ "left_out": {
+  "your own strong moments": "the page asked for a journal of them; nobody has to",
+  "triggers": "recognizing-your-triggers has them",
+  "cold water, muscle tensing, hard exercise as a cure": "left out: not safe or not helpful for everybody"
+ },
+ "sources": [
+  "https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/ (summary only)",
+  "https://www.vcuhealth.org/news/chilling-out-rather-than-blowing-off-steam-is-a-better-way-to-manage-anger-new-review (summary only)",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11486788/ (summary only)",
+  "the four places follow the well-known model by James Gross: from memory",
+  "https://988lifeline.org/faq/",
+  "https://www.childhelphotline.org/"
+ ],
+ "lines": {
+  "place": "an invented person has a strong feeling and does this. where does the step act?",
+  "place.s": "something outside is different afterward",
+  "place.a": "the matter is the same, but eyes, ears or mind are elsewhere for a while",
+  "place.t": "the same thing is seen in another way",
+  "place.b": "the body gets a little calmer, and the head often follows",
+  "place.w1": "the body gets a little calmer, and the head often follows | crying is no failure; it is something the body does",
+  "fit": "an invented person has a strong feeling about this. what fits best?",
+  "fit.c": "there is something this person can do or ask for",
+  "fit.e": "it cannot be changed now; company, rest or something to do makes it easier",
+  "fit.o": "this is not a feeling to be managed; somebody does wrong; tell a grown-up, and the next one if the first does not help | danger now: 911 | somebody hurts or touches you: Childhelp 1-800-422-4453, call day or night, or text GO"
+ }
+}

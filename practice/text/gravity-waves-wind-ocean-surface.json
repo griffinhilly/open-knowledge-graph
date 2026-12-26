@@ -1,0 +1,226 @@
+{
+ "title": "Wind waves at sea",
+ "intro": "You are learning how wind makes sea waves, what limits their size and how fast they cross the ocean.",
+ "errors": {
+  "takes-the-rule-for-length": {
+   "means": "You multiplied by the period twice, which gives the wavelength.",
+   "next": "For the speed, multiply by the period once."
+  },
+  "divides-instead": {
+   "means": "You may have turned the rule round.",
+   "next": "A longer period means a faster wave."
+  },
+  "adds-instead": {
+   "means": "You may be trying any calculation.",
+   "next": "Read the rule aloud."
+  },
+  "takes-the-whole-wavelength": {
+   "means": "You gave the whole wavelength, but the motion is nearly gone earlier.",
+   "next": "Take half of it."
+  },
+  "doubles-it": {
+   "means": "You may have turned half into double.",
+   "next": "The depth you want is shallower, not deeper."
+  },
+  "thinks-waves-are-skin-deep": {
+   "means": "You may think that waves are only on top.",
+   "next": "Long waves reach deep."
+  },
+  "gives-the-count": {
+   "means": "You gave the number of waves.",
+   "next": "Work out how long one wave takes."
+  },
+  "gives-the-whole-time": {
+   "means": "You gave the time for all the waves.",
+   "next": "Work out how long one wave takes."
+  },
+  "multiplies-instead": {
+   "means": "You multiplied by 0.8, but the depth must be larger than the wave is high.",
+   "next": "Divide the height by 0.8."
+  },
+  "takes-the-height-itself": {
+   "means": "You took the height for the depth, but the wave breaks a little earlier.",
+   "next": "The height is 0.8 of the depth."
+  },
+  "forgets-the-square": {
+   "means": "You may think that length and period grow alike.",
+   "next": "Multiply 2 × 2."
+  },
+  "thinks-length-is-fixed": {
+   "means": "You kept the length, but another period means another wave.",
+   "next": "Both speed and time grow."
+  },
+  "goes-one-power-too-far": {
+   "means": "You may have doubled three times.",
+   "next": "Squared means a number times itself: 2 × 2."
+  },
+  "goes-by-height": {
+   "means": "Tall waves look strong, but height does not decide.",
+   "next": "Find the longest period."
+  },
+  "blames-the-wind-speed": {
+   "means": "Wind speed is the best known of the three, but it may not be the one lacking.",
+   "next": "Ask whether the wind is weak in this story."
+  },
+  "blames-the-time": {
+   "means": "You may have missed how many hours the wind has blown.",
+   "next": "Ask whether it has blown long enough."
+  },
+  "blames-the-fetch": {
+   "means": "You may have missed the distance.",
+   "next": "Ask how much open water lies in the way of the wind."
+  }
+ },
+ "tasks": {
+  "the-cork": {
+   "title": "Watch the cork",
+   "materials": "a wide plastic tub on a towel, with cold water about 5 cm deep, and a cork or small bits of cork",
+   "setup": "Let the water come to rest. Put in {t}.",
+   "say": "Say what you expect.\nPress a flat hand gently down and up at one end, once.\nWatch the cork, not the crest, the top of the wave.\nWhat you may see: {e}.\nThen ask yourself: {q}\nDo it five times. Does the cork slowly drift after all? Where might that come from?\nA surfer does travel with the wave. What is different there?",
+   "watch": [
+    {
+     "see": "If the cork was carried to the side:",
+     "means": "Waves come back from the wall, or your hand pushed the water along.",
+     "next": "Wait until the water rests, then press straight down, gently."
+    },
+    {
+     "see": "If you wrote that the water moves over there:",
+     "means": "The cork shows what the water does.",
+     "next": "Say what arrives at the far side: water, or motion."
+    },
+    {
+     "see": "When the cork creeps on a little with many waves:",
+     "means": "This happens at sea too, because the circles do not quite close.",
+     "next": "Compare it with the speed of the crests."
+    },
+    {
+     "see": "If you think that the surfer proves it wrong:",
+     "means": "The surfboard slides down the front of a breaking wave.",
+     "next": "Say what a duck would do in deep water, before the wave breaks."
+    }
+   ],
+   "safety": "Stay with the tub. Empty it right away, so that no water is left standing where small children are. Wipe up spills. Keep cork bits away from small children."
+  },
+  "the-swell-report": {
+   "title": "The swell report",
+   "materials": "paper, a pencil and a calculator",
+   "setup": "A storm {d} away sends out swell, long even waves, with periods of {a} and {b}. The period is the time from one crest to the next.\nSingle crests run at 1.56 × the period, in meters a second. A whole group of waves moves on at half of that.",
+   "say": "Work out the speed of the group for both periods, and how far each gets in a day of 86,400 seconds.\nCheck: {r}.\nWhen does each reach your beach? Check: {z}.\nDraw time to the right and distance upward: two straight lines from one corner.\nWhat happens to the gap between them if the storm is twice as far away?\nHow could you tell from the gap how far away a storm was?",
+   "watch": [
+    {
+     "see": "If you took the speed of the crests:",
+     "means": "Then the swell seems to arrive twice too early, because crests run through the group and die out at its front.",
+     "next": "Halve the speed."
+    },
+    {
+     "see": "If you think that the higher swell arrives first:",
+     "means": "Height is not in the rule.",
+     "next": "Look for the period."
+    },
+    {
+     "see": "If your numbers differ a little:",
+     "means": "That comes from rounding.",
+     "next": "Check that your days are right."
+    },
+    {
+     "see": "When you see that the gap grows with the distance:",
+     "means": "This sorting of long and short waves is called dispersion.",
+     "next": "Describe the sea near the storm and far from it."
+    }
+   ],
+   "safety": "This is a calculation for your desk. Long swell can reach high up a beach without warning, so look at real surf from well back."
+  },
+  "reckon-with-waves": {
+   "title": "Work out waves",
+   "about": "This checks that you can use the simple wave rules with numbers."
+  },
+  "what-holds-the-waves-down": {
+   "title": "What holds the waves down?",
+   "about": "This checks that you can tell which of wind speed, time or fetch sets the limit."
+  }
+ },
+ "lines": {
+  "reckon.i1": "How fast does a single crest run in deep water, in meters a second? Tap one. Then tap the check mark.",
+  "reckon.i1.why": "1.56 × 16 = 25.0.",
+  "reckon.i2": "How fast does a single crest run in deep water, in meters a second? Tap one. Then tap the check mark.",
+  "reckon.i2.why": "1.56 × 14 = 21.8.",
+  "reckon.i3": "How fast does a single crest run in deep water, in meters a second? Tap one. Then tap the check mark.",
+  "reckon.i3.why": "1.56 × 7 = 10.9.",
+  "reckon.i4": "How fast does a single crest run in deep water, in meters a second? Tap one. Then tap the check mark.",
+  "reckon.i4.why": "1.56 × 8 = 12.5.",
+  "reckon.i5": "At about what depth does a diver hardly feel this swell any more? Tap one. Then tap the check mark.",
+  "reckon.i5.why": "Half the wavelength: 140 ÷ 2 = 70.",
+  "reckon.i6": "At about what depth does a diver hardly feel this swell any more? Tap one. Then tap the check mark.",
+  "reckon.i6.why": "Half the wavelength: 210 ÷ 2 = 105.",
+  "reckon.i7": "At about what depth does a diver hardly feel this swell any more? Tap one. Then tap the check mark.",
+  "reckon.i7.why": "Half the wavelength: 70 ÷ 2 = 35.",
+  "reckon.i8": "At about what depth does a diver hardly feel this swell any more? Tap one. Then tap the check mark.",
+  "reckon.i8.why": "Half the wavelength: 50 ÷ 2 = 25.",
+  "reckon.i9": "What is the period of these waves? Tap one. Then tap the check mark.",
+  "reckon.i9.why": "156 ÷ 13 = 12.",
+  "reckon.i10": "What is the period of these waves? Tap one. Then tap the check mark.",
+  "reckon.i10.why": "154 ÷ 11 = 14.",
+  "reckon.i11": "What is the period of these waves? Tap one. Then tap the check mark.",
+  "reckon.i11.why": "120 ÷ 10 = 12.",
+  "reckon.i12": "What is the period of these waves? Tap one. Then tap the check mark.",
+  "reckon.i12.why": "50 ÷ 5 = 10.",
+  "reckon.i13": "At about what depth of water does this wave break? Tap one. Then tap the check mark.",
+  "reckon.i13.why": "4.0 ÷ 0.8 = 5.",
+  "reckon.i14": "At about what depth of water does this wave break? Tap one. Then tap the check mark.",
+  "reckon.i14.why": "0.8 ÷ 0.8 = 1.",
+  "reckon.i15": "At about what depth of water does this wave break? Tap one. Then tap the check mark.",
+  "reckon.i15.why": "4.8 ÷ 0.8 = 6.",
+  "reckon.i16": "At about what depth of water does this wave break? Tap one. Then tap the check mark.",
+  "reckon.i16.why": "2.4 ÷ 0.8 = 3.",
+  "reckon.i17": "The period doubles. How long is the wave now? Tap one. Then tap the check mark.",
+  "reckon.i17.why": "2 × 2 = 4 times as long: 14 × 4 = 56.",
+  "reckon.i18": "The period doubles. How long is the wave now? Tap one. Then tap the check mark.",
+  "reckon.i18.why": "2 × 2 = 4 times as long: 100 × 4 = 400.",
+  "reckon.i19": "The period doubles. How long is the wave now? Tap one. Then tap the check mark.",
+  "reckon.i19.why": "2 × 2 = 4 times as long: 56 × 4 = 224.",
+  "reckon.i20": "The period doubles. How long is the wave now? Tap one. Then tap the check mark.",
+  "reckon.i20.why": "2 × 2 = 4 times as long: 25 × 4 = 100.",
+  "reckon.i21": "Three swells leave one storm together. Which one reaches a far shore first? Tap one. Then tap the check mark.",
+  "reckon.i21.why": "The longest period runs fastest, crests and whole groups alike. Height does not decide.",
+  "reckon.i22": "Three swells leave one storm together. Which one reaches a far shore first? Tap one. Then tap the check mark.",
+  "reckon.i22.why": "The longest period runs fastest, crests and whole groups alike. Height does not decide.",
+  "reckon.i23": "Three swells leave one storm together. Which one reaches a far shore first? Tap one. Then tap the check mark.",
+  "reckon.i23.why": "The longest period runs fastest, crests and whole groups alike. Height does not decide.",
+  "reckon.i24": "Three swells leave one storm together. Which one reaches a far shore first? Tap one. Then tap the check mark.",
+  "reckon.i24.why": "The longest period runs fastest, crests and whole groups alike. Height does not decide.",
+  "limit": "The waves stay smaller than they could be. What is lacking most? Tap one. Then tap the check mark.",
+  "limit.w": "The wind is weak, though it has time and room.",
+  "limit.t": "The wind has not blown long enough.",
+  "limit.f": "There is too little open water in the way of the wind.",
+  "limit.r1": "Room and time in plenty.",
+  "limit.r2": "Time and room, but no push.",
+  "limit.r3": "Only the speed is small.",
+  "limit.r4": "A wide sea without wind.",
+  "limit.r5": "Long and wide, but gentle.",
+  "limit.r6": "A whole ocean of room.",
+  "limit.r7": "Nowhere is there more room.",
+  "limit.r8": "Too weak.",
+  "limit.r9": "Strong and wide, but short.",
+  "limit.r10": "No time to build waves.",
+  "limit.r11": "In ten hours the waves will be far higher.",
+  "limit.r12": "Half an hour is little.",
+  "limit.r13": "A minute raises ripples and spray.",
+  "limit.r14": "It never pushes the same waves for long.",
+  "limit.r15": "Each spot gets little time.",
+  "limit.r16": "Waves are still growing.",
+  "limit.r17": "The far shore comes too soon.",
+  "limit.r18": "Right at the shore the fetch is nearly nothing.",
+  "limit.r19": "A few hundred meters.",
+  "limit.r20": "Across it there is no room.",
+  "limit.r21": "The island cuts the way short.",
+  "limit.r22": "A few meters of water.",
+  "limit.r23": "Soon there is land again.",
+  "limit.r24": "The wind has only the bay itself.",
+  "limit.r25": "Time and room, but a soft push.",
+  "limit.r26": "Only the speed is missing.",
+  "limit.r27": "A quarter of an hour is not enough.",
+  "limit.r28": "Room and force, but only minutes.",
+  "limit.r29": "After 2 km the water ends.",
+  "limit.r30": "Only 4 km of water lie in its way."
+ }
+}

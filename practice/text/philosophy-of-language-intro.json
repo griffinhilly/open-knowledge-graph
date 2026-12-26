@@ -1,0 +1,170 @@
+{
+ "title": "Words and what they stand for",
+ "intro": "You are learning how words come to be about things, and where the idea of words as labels runs into trouble.",
+ "errors": {
+  "same-thing-same-news": {
+   "means": "Both names name one thing. You happen to know both of them.",
+   "next": "Think of somebody who knows only one of them."
+  },
+  "long-means-new": {
+   "means": "A sentence can sound learned and still follow from its words.",
+   "next": "Can one understand all the words and still be surprised?"
+  },
+  "mixes-the-troubles": {
+   "means": "Each word can seem odd in several ways. You named another trouble.",
+   "next": "Ask in turn: is there anything there, one or many, and does it change with the speaker?"
+  }
+ },
+ "tasks": {
+  "clear-from-the-words-alone": {
+   "title": "Clear from the words?",
+   "about": "This checks that you can tell a sentence that is clear from its words alone from one that can teach something."
+  },
+  "which-trouble-does-it-make": {
+   "title": "Which trouble?",
+   "about": "This checks that you can say which trouble a word makes for the idea that words are labels."
+  },
+  "the-swap-test": {
+   "title": "The swap test",
+   "materials": "paper and pencil",
+   "setup": "Here are two names for one thing: {a} and {b}.",
+   "say": "Sentence 1:\n{x}\nPut {b} in place of {a}. Can a true sentence become false by that?\nSentence 2:\n{y}\nSwap again. Imagine that the person has never heard that both are the same. Is the sentence still true?\nWhat is the difference between the two sentences? Look for a word such as “believes” or “knows”.\nWrite two sentences of each kind yourself.\nExplain in three sentences to somebody younger why the meaning of a name cannot simply be the thing. Or defend the label picture: what could its friends answer?",
+   "watch": [
+    {
+     "see": "If you say that sentence 2 stays true, since it is the same thing after all:",
+     "means": "Some philosophers say just that.",
+     "next": "Ask whether the person would nod if you read them the new sentence."
+    },
+    {
+     "see": "If you say that the person is simply wrong:",
+     "means": "They lack a piece of knowledge, though about the thing they may be right.",
+     "next": "Say what exactly they do not know."
+    },
+    {
+     "see": "If you find that “hopes”, “fears” and “wants” behave like “believes”:",
+     "means": "Good find.",
+     "next": "Ask what these words have in common."
+    },
+    {
+     "see": "If you ask what the meaning is, then:",
+     "means": "Philosophers go on arguing about that.",
+     "next": "Try Frege's answer: the way in which the thing is given to you."
+    }
+   ],
+   "values": {
+    "“Mark Twain”": "“Mark Twain”",
+    "“Samuel Clemens”": "“Samuel Clemens”",
+    "Mark Twain was born in Missouri.": "“Mark Twain was born in Missouri.”",
+    "Pia believes that Mark Twain wrote about a boy and a raft.": "“Pia believes that Mark Twain wrote about a boy and a raft.”",
+    "“Mount Everest”": "“Mount Everest”",
+    "“Chomolungma”": "“Chomolungma”",
+    "Mount Everest is more than 29,000 feet high.": "“Mount Everest is more than 29,000 feet high.”",
+    "Ravi knows that Mount Everest lies in the Himalayas.": "“Ravi knows that Mount Everest lies in the Himalayas.”",
+    "“the evening star”": "“the evening star”",
+    "“the morning star”": "“the morning star”",
+    "The evening star is a planet.": "“The evening star is a planet.”",
+    "Lin believes that the evening star is a planet.": "“Lin believes that the evening star is a planet.”",
+    "“Lewis Carroll”": "“Lewis Carroll”",
+    "“Charles Dodgson”": "“Charles Dodgson”",
+    "Lewis Carroll was born in England.": "“Lewis Carroll was born in England.”",
+    "Omar knows that Lewis Carroll wrote about a girl named Alice.": "“Omar knows that Lewis Carroll wrote about a girl named Alice.”"
+   }
+  },
+  "stick-labels-on-a-page": {
+   "title": "Labels on a page",
+   "materials": "a page that you may write on, and four colors",
+   "setup": "Your text is {t}.",
+   "say": "Color 1: words that stand for one single thing.\nColor 2: words that fit many things.\nColor 3: words that change with the speaker or the day.\nColor 4: words that stand for nothing you could point at, such as “and”, “not”, “if” and “very”.\nLook closer:\n{n}\nCount roughly. For what part of the words does the label picture, one label for one thing, work?\nChoose one word of color 4 and explain what it does, without naming a thing.",
+   "watch": [
+    {
+     "see": "If you looked for a thing for the word “not”:",
+     "means": "There is none to point at, and yet the word changes the whole sentence.",
+     "next": "Leave it out and see what happens."
+    },
+    {
+     "see": "If a word fits two colors:",
+     "means": "That happens, and the use decides.",
+     "next": "Write the reason in the margin."
+    },
+    {
+     "see": "If you find hardly any color 1:",
+     "means": "This is common.",
+     "next": "Ask what a language of names only could not say."
+    },
+    {
+     "see": "If you explained a word by its use:",
+     "means": "Some philosophers hold that the use is the meaning.",
+     "next": "Try the same with “hello”."
+    }
+   ],
+   "values": {
+    "the first ten lines of a story": "the first ten lines of a story",
+    "which names stand for nobody real? do you understand them all the same?": "Which names stand for nobody real? Do you understand them all the same?",
+    "a weather report": "a weather report",
+    "do “today”, “here” or “we” turn up? what happens to them if you read it next year?": "Do “today”, “here” or “we” turn up? What happens to them if you read the report next year?",
+    "a recipe": "a recipe",
+    "which words stand for things, which for doing, which for neither, such as “until” and “not”?": "Which words stand for things, which for doing, and which for neither, such as “until” and “not”?",
+    "a sports report": "a sports report",
+    "who is named in two or three ways: by name, by number, by job?": "Who is named in two or three ways: by name, by number, by job?"
+   }
+  }
+ },
+ "lines": {
+  "news": "Could somebody understand every word here and still learn something? Tap one. Then tap the check mark.",
+  "news.words": "The words alone make it true. So it cannot be news.",
+  "news.news": "The words alone do not settle it. So it can be news.",
+  "news.r1": "The same name stands there twice. So it cannot be news.",
+  "news.r2": "The word “square” says it already. So it cannot be news.",
+  "news.r3": "The word “alone” says it already. So it cannot be news.",
+  "news.r4": "The word “widow” says it already. So it cannot be news.",
+  "news.r5": "The same claim stands there twice. So it cannot be news.",
+  "news.r6": "The word “twin” says it already. So it cannot be news.",
+  "news.r7": "The word “past” says it already. So it cannot be news.",
+  "news.r8": "The word “empty” says it already. So it cannot be news.",
+  "news.r9": "The word “author” says it already. So it cannot be news.",
+  "news.r10": "The word “grandmother” says it already. So it cannot be news.",
+  "news.r11": "One of the two holds in any weather. So it cannot be news.",
+  "news.r12": "The word “red” says it already. So it cannot be news.",
+  "news.r13": "One must watch the sky to learn it. So it can be news.",
+  "news.r14": "One must ask or read to learn it. So it can be news.",
+  "news.r15": "One must hear about him to learn it. So it can be news.",
+  "news.r16": "One must know some history to learn it. So it can be news.",
+  "news.r17": "One must open the door to learn it. So it can be news.",
+  "news.r18": "One must look at a map to learn it. So it can be news.",
+  "news.r19": "One must do chemistry to learn it. So it can be news.",
+  "news.r20": "One must measure to learn it. So it can be news.",
+  "news.r21": "One must hear about her to learn it. So it can be news.",
+  "news.r22": "One must be told to learn it. So it can be news.",
+  "news.r23": "One must go up and look to learn it. So it can be news.",
+  "news.r24": "One must walk along the river to learn it. So it can be news.",
+  "trou": "Suppose that a word were only a label stuck on one thing. Which trouble turns up here? Tap one. Then tap the check mark.",
+  "trou.double": "Two labels stand for one thing. So it is two labels for one thing.",
+  "trou.empty": "The label has nothing to stand for. So it is a label without a thing.",
+  "trou.many": "The label fits many things. So it is one label for many things.",
+  "trou.shift": "What it stands for changes with the speaker. So it is a label that moves.",
+  "trou.r1": "Both stand for one mountain. So it is two labels for one thing.",
+  "trou.r2": "Both stand for one planet, Venus. So it is two labels for one thing.",
+  "trou.r3": "Both stand for one writer. So it is two labels for one thing.",
+  "trou.r4": "Both stand for one city. So it is two labels for one thing.",
+  "trou.r5": "Both stand for one country. So it is two labels for one thing.",
+  "trou.r6": "Both stand for one number. So it is two labels for one thing.",
+  "trou.r7": "Nobody outside the stories is meant by it. So it is a label without a thing.",
+  "trou.r8": "No number fits it, since the primes never end. So it is a label without a thing.",
+  "trou.r9": "No month fits it, since there are twelve. So it is a label without a thing.",
+  "trou.r10": "No planet was ever found for it. So it is a label without a thing.",
+  "trou.r11": "No digit fits it, since the digits never end. So it is a label without a thing.",
+  "trou.r12": "No person holds such an office. So it is a label without a thing.",
+  "trou.r13": "It fits every tiger there is. So it is one label for many things.",
+  "trou.r14": "It fits countless pieces of furniture. So it is one label for many things.",
+  "trou.r15": "It fits roses, bricks and fire trucks. So it is one label for many things.",
+  "trou.r16": "It fits the Nile, the Amazon and many more. So it is one label for many things.",
+  "trou.r17": "It fits what very many people and animals do. So it is one label for many things.",
+  "trou.r18": "It fits plates, wheels and coins. So it is one label for many things.",
+  "trou.r19": "It changes with the person who speaks. So it is a label that moves.",
+  "trou.r20": "It changes with the place of the speaker. So it is a label that moves.",
+  "trou.r21": "It changes with the day of speaking. So it is a label that moves.",
+  "trou.r22": "It changes with the person spoken to. So it is a label that moves.",
+  "trou.r23": "It changes with the direction of the finger. So it is a label that moves.",
+  "trou.r24": "It changes with the person who speaks. So it is a label that moves."
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "title": "Idioms",
+ "intro": "You are learning idioms, groups of words with a sense of their own. You will tell them from words meant as they stand.",
+ "errors": {
+  "takes-the-words-one-by-one": {
+   "means": "You may not know this idiom yet, and nobody knows them all.",
+   "next": "Ask: would that make sense in this scene?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "sees-an-idiom-everywhere": {
+   "means": "You may know the idiom and stop reading there.",
+   "next": "Read to the end. Is there a real thing on a real floor?"
+  },
+  "accepts-a-swapped-word": {
+   "means": "The sense shines through, so this is easy to miss.",
+   "next": "Say the idiom as you know it, then compare word by word."
+  },
+  "goes-half-way": {
+   "means": "You may be guessing from the picture, which is a fair way to begin.",
+   "next": "Look at what happens next in the scene."
+  }
+ },
+ "tasks": {
+  "beans-on-the-floor": {
+   "title": "Beans on the floor",
+   "about": "This checks that you can tell an idiom from plain words and from an idiom with a changed key word."
+  },
+  "what-does-the-speaker-mean": {
+   "title": "What does the speaker mean?",
+   "about": "This checks that you can say what a speaker means by an idiom."
+  },
+  "a-notice-for-everybody": {
+   "title": "A notice for everybody",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A notice on a school door:\n“{n}”",
+   "say": "A reader has learned English for one year and looks up every single word. What will they think it says?\nUnderline each group of words that has a sense of its own.\nRewrite the notice so that this reader understands it at once. For example:\n“{p}”\nWhat did the first version have that yours lacks? Keep one idiom only if the rest explains it.\nWhere would you use the idioms gladly: in a chat, a speech or a story?",
+   "watch": [
+    {
+     "see": "If your plain version loses a fact:",
+     "means": "The idiom carried a fact, not only a mood.",
+     "next": "Compare with the notice: date, price and what to do."
+    },
+    {
+     "see": "If you find idioms that the example has not touched:",
+     "means": "You are very likely right, since English is full of them.",
+     "next": "Ask: would the words one by one say it?"
+    },
+    {
+     "see": "If you said that everybody knows these:",
+     "means": "Many readers do not, and native speakers miss some too.",
+     "next": "Think of a phrase that you learned only this year."
+    },
+    {
+     "see": "If your new notice sounds cold:",
+     "means": "Plain need not be cold.",
+     "next": "Add a friendly word such as “please” or “welcome.”"
+    }
+   ]
+  },
+  "ropes-from-the-sky": {
+   "title": "Ropes from the sky",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Word for word from another language: {l}",
+   "say": "Guess what it means before you read on.\nThe answer: {a}\nWhat in the picture helped you, and what could have misled you?\nNow make a phrase of your own. {s}\nPut it into a line of talk, so that a stranger could guess the sense from the scene.\nTest it on a partner, or put it away and read it again tomorrow.\nDo you know a phrase like this from another language, or from an older person? Write it down word for word.",
+   "watch": [
+    {
+     "see": "If you guess the picture phrase at once:",
+     "means": "Some pictures are easy to see through.",
+     "next": "Ask which word gave it away."
+    },
+    {
+     "see": "If your new phrase says the thing straight out:",
+     "means": "It is a plain sentence, not yet a picture.",
+     "next": "Start from a thing you can see."
+    },
+    {
+     "see": "If nobody can guess your new phrase:",
+     "means": "So it is with many real idioms.",
+     "next": "Build the scene around it a little more."
+    },
+    {
+     "see": "If one of the languages sounds strange to you:",
+     "means": "Each language looks like that from outside.",
+     "next": "Say an English one word for word: “it costs an arm and a leg.”"
+    }
+   ],
+   "values": {
+    "it is raining very hard": "It is raining very hard.",
+    "write one for: it is terribly hot": "Write one for: it is terribly hot.",
+    "both mean to die; English says “kick the bucket”": "Both mean to die; English says “kick the bucket.”",
+    "write one for: the machine stopped working for good": "Write one for: the machine stopped working for good.",
+    "two results from one effort; English has almost the same picture": "Two results from one effort; English has almost the same picture.",
+    "write one for: one mistake that causes two problems": "Write one for: one mistake that causes two problems.",
+    "in the same difficult situation; English has the same picture": "In the same difficult situation; English has the same picture.",
+    "write one for: they do not want to share the blame": "Write one for: they do not want to share the blame."
+   }
+  }
+ },
+ "lines": {
+  "tell": "Is this an idiom, or do the words mean just what they say? Tap one. Then tap the check mark.",
+  "tell.i": "The figurative sense is meant, and each key word is the usual one.",
+  "tell.w": "The literal sense is meant: the sentence shows a real thing or a real action.",
+  "tell.b": "The figurative sense is meant, but one key word is not the usual one.",
+  "sense.i1": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i1.why": "“Keep your chin up”: stay hopeful after something bad.",
+  "sense.i2": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i2.why": "“Play it by ear”: act without a fixed plan.",
+  "sense.i3": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i3.why": "The bridge stands for a problem that is not here yet.",
+  "sense.i4": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i4.why": "“Give somebody the cold shoulder”: be unfriendly by paying no attention.",
+  "sense.i5": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i5.why": "“Hit the books”: study with effort.",
+  "sense.i6": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i6.why": "“Ring a bell”: seem a little familiar, no more.",
+  "sense.i7": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i7.why": "“Face the music”: accept the unpleasant results of your own acts.",
+  "sense.i8": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i8.why": "“All ears”: eager to listen.",
+  "sense.i9": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i9.why": "“Hard to swallow”: hard to believe or accept.",
+  "sense.i10": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i10.why": "“Hang by a thread”: be in danger of ending.",
+  "sense.i11": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i11.why": "“Off the table”: no longer possible or open to discussion.",
+  "sense.i12": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i12.why": "It is said of somebody who is grumpy from the morning on.",
+  "sense.i13": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i13.why": "“Get to the point”: stop the long way round.",
+  "sense.i14": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i14.why": "“Put your foot in your mouth”: say something that hurts or embarrasses.",
+  "sense.i15": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i15.why": "The phrase tells how heavy the rain is.",
+  "sense.i16": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i16.why": "“Up in the air”: not settled yet, neither yes nor no.",
+  "sense.i17": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i17.why": "“Out of the woods”: past the difficult part.",
+  "sense.i18": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i18.why": "The bite stands for a task that is too big.",
+  "sense.i19": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i19.why": "“Cut corners”: save time or money by doing a job less well.",
+  "sense.i20": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i20.why": "“Hold your horses”: do not rush.",
+  "sense.i21": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i21.why": "“Back on your feet”: healthy, or doing well, after a hard time.",
+  "sense.i22": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i22.why": "“Steal the show”: get the most attention and praise.",
+  "sense.i23": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i23.why": "“Sleep on it”: wait a night before you decide.",
+  "sense.i24": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i24.why": "It is a friendly way of saying that neither of us knows.",
+  "sense.i25": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i25.why": "“Clear the air”: talk until bad feelings are gone.",
+  "sense.i26": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i26.why": "“The last straw”: one more small trouble after many.",
+  "sense.i27": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i27.why": "In a ball game, the one who has the ball must move next.",
+  "sense.i28": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i28.why": "“Turn a blind eye”: choose not to notice.",
+  "sense.i29": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i29.why": "“On the fence”: between two sides.",
+  "sense.i30": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i30.why": "“Outside the box”: not in the usual way.",
+  "sense.i31": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i31.why": "The two speakers had the same thought.",
+  "sense.i32": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i32.why": "“Slip your mind”: be forgotten.",
+  "sense.i33": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i33.why": "The pond stands for the group or town.",
+  "sense.i34": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i34.why": "“Bite the bullet”: do something hard that you have put off.",
+  "sense.i35": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i35.why": "Mostly British: to understand something quite wrongly.",
+  "sense.i36": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "sense.i36.why": "“Kill two birds with one stone”: get two results from one effort."
+ }
+}

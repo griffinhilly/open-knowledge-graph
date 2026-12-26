@@ -1,0 +1,752 @@
+{
+ "topic": "understanding-emotions-in-media",
+ "learner": "self",
+ "understand": {
+  "made": "films, news, songs and ads are made by people who choose; the choices move feelings, and that is often the point",
+  "means": "four means: sound, picture (camera, light, color), words, and the choice of what is shown or left out",
+  "study": "in a study people saw the same film scene with sad music, tense music or none; what they thought of the man and his plans changed",
+  "three": "a line can state a fact that can be checked, aim at a feeling, or want you to do something",
+  "not_bad": "being moved is no mistake; a sad song can do good; the question is what it is used for",
+  "true": "a line that moves you can be true, and a dry one can be false: check",
+  "stop": "you may stop, look away or leave whenever you want; if something you saw stays with you, tell somebody"
+ },
+ "can": {
+  "means": {
+   "claim": "recognize",
+   "does": "names the means that does most of the work"
+  },
+  "aim": {
+   "claim": "recognize",
+   "does": "tells a fact, a feeling and a call to act apart"
+  },
+  "swap": {
+   "claim": "explain",
+   "does": "predicts how another sound changes one scene"
+  },
+  "head": {
+   "claim": "produce",
+   "does": "writes one event in three tones and finds what is missing"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "credits-the-picture": {
+   "looks": "names the picture where sound, words or the choice does it",
+   "suggests": "may take media for something one looks at",
+   "next": "ask: what would be left with closed eyes?"
+  },
+  "overlooks-what-is-missing": {
+   "looks": "does not see that something was left out",
+   "suggests": "what is missing is hard to see",
+   "next": "ask: what would somebody who was there add?"
+  },
+  "takes-feeling-for-fact": {
+   "looks": "takes a line that moves for one that can be checked",
+   "suggests": "may hear certainty in it",
+   "next": "ask: how would you find out whether it is true?"
+  },
+  "misses-the-call": {
+   "looks": "does not see that something is wanted from the viewer",
+   "suggests": "may read it as information",
+   "next": "look for the verb: buy, tap, share, vote"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-work",
+   "can": "means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "means",
+    "groups": {
+     "s": "sound",
+     "p": "camera, light or color",
+     "w": "the choice of words",
+     "c": "selection: what is shown and what is left out"
+    },
+    "items": [
+     {
+      "t": "A low hum grows before the door opens.",
+      "g": "s",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The music stops all at once.",
+      "g": "s",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "People are heard laughing after the line.",
+      "g": "s",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "A heartbeat is heard under the talk.",
+      "g": "s",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "A violin plays alone at the farewell.",
+      "g": "s",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "A fast drum sets in at the chase.",
+      "g": "s",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The cheers of the crowd are turned up.",
+      "g": "s",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "A soft piano plays under the insurance ad.",
+      "g": "s",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The wind howls, though no tree moves.",
+      "g": "s",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "A bell rings far off while nobody speaks.",
+      "g": "s",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The camera looks up at the giant from the floor.",
+      "g": "p"
+     },
+     {
+      "t": "The whole scene is in cold blue.",
+      "g": "p"
+     },
+     {
+      "t": "Only half of the face is in the light.",
+      "g": "p"
+     },
+     {
+      "t": "The bread is filmed from very near, with steam.",
+      "g": "p"
+     },
+     {
+      "t": "The camera shakes as he runs.",
+      "g": "p"
+     },
+     {
+      "t": "The town turns gray when the hero leaves.",
+      "g": "p"
+     },
+     {
+      "t": "She stands tiny in a huge empty hall.",
+      "g": "p"
+     },
+     {
+      "t": "Golden evening light falls on the table.",
+      "g": "p"
+     },
+     {
+      "t": "The face fills the whole screen.",
+      "g": "p"
+     },
+     {
+      "t": "Everything behind him is blurred.",
+      "g": "p"
+     },
+     {
+      "t": "The headline says chaos instead of delay.",
+      "g": "w",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The ad says: “Only for people like you.”",
+      "g": "w",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The report writes “he admitted” where “he said” would do.",
+      "g": "w",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The low price is called a gift.",
+      "g": "w",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "A storm is called a monster.",
+      "g": "w",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The title asks: “Is your water safe?”",
+      "g": "w",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The line says: “You will not believe this.”",
+      "g": "w",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The speaker calls the players warriors.",
+      "g": "w",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The label says: “From grandmother’s kitchen.”",
+      "g": "w",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The report calls ten people a mob.",
+      "g": "w",
+      "e": {
+       "p": "credits-the-picture"
+      }
+     },
+     {
+      "t": "The film shows the win, not the ten lost matches.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-what-is-missing",
+       "p": "overlooks-what-is-missing",
+       "w": "overlooks-what-is-missing"
+      }
+     },
+     {
+      "t": "The report asks only people who are angry.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-what-is-missing",
+       "p": "overlooks-what-is-missing",
+       "w": "overlooks-what-is-missing"
+      }
+     },
+     {
+      "t": "The travel clip leaves out the building site.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-what-is-missing",
+       "p": "overlooks-what-is-missing",
+       "w": "overlooks-what-is-missing"
+      }
+     },
+     {
+      "t": "Of 200 photos one was posted.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-what-is-missing",
+       "p": "overlooks-what-is-missing",
+       "w": "overlooks-what-is-missing"
+      }
+     },
+     {
+      "t": "The trailer has all the good jokes of the film in it.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-what-is-missing",
+       "p": "overlooks-what-is-missing",
+       "w": "overlooks-what-is-missing"
+      }
+     },
+     {
+      "t": "The clip ends just before he helps her up.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-what-is-missing",
+       "p": "overlooks-what-is-missing",
+       "w": "overlooks-what-is-missing"
+      }
+     },
+     {
+      "t": "The report shows the one broken window, not the street.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-what-is-missing",
+       "p": "overlooks-what-is-missing",
+       "w": "overlooks-what-is-missing"
+      }
+     },
+     {
+      "t": "Nobody says that the test was done with six people.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-what-is-missing",
+       "p": "overlooks-what-is-missing",
+       "w": "overlooks-what-is-missing"
+      }
+     },
+     {
+      "t": "The show cuts out the long pauses.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-what-is-missing",
+       "p": "overlooks-what-is-missing",
+       "w": "overlooks-what-is-missing"
+      }
+     },
+     {
+      "t": "The ad does not mention the second bill.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-what-is-missing",
+       "p": "overlooks-what-is-missing",
+       "w": "overlooks-what-is-missing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fact-feeling-or-call",
+   "can": "aim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "aim",
+    "groups": {
+     "f": "a statement you can check",
+     "m": "a line that aims at a feeling",
+     "a": "a call to do something"
+    },
+    "items": [
+     {
+      "t": "The bridge was closed on May 3.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "This film lasts 104 minutes.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "One shoe weighs 280 grams.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "Our team won 2 to 1.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "Her song came out in 2019.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "It is a series in eight parts.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "There are two hospitals in town.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "On Mondays the museum is closed.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "Nine out of ten people in our test liked it.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-fact"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The moon is made of cheese.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-fact"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The bus was 40 minutes late.",
+      "g": "f",
+      "e": {
+       "m": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "Nothing will ever be the same again.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "You deserve this moment.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "A night that breaks your heart.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "The dark secret of your kitchen.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "The loneliest night of all.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "Pure joy in a box.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "The summer of your life.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "Nowhere are you safe any more.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "Because home is a feeling.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "What he does next is unbelievable.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "Small moments. Big love.",
+      "g": "m",
+      "e": {
+       "f": "takes-feeling-for-fact"
+      }
+     },
+     {
+      "t": "Share this before it is deleted.",
+      "g": "a",
+      "e": {
+       "f": "misses-the-call",
+       "m": "misses-the-call"
+      }
+     },
+     {
+      "t": "Tap here.",
+      "g": "a",
+      "e": {
+       "f": "misses-the-call",
+       "m": "misses-the-call"
+      }
+     },
+     {
+      "t": "Only two left: order today.",
+      "g": "a",
+      "e": {
+       "f": "misses-the-call",
+       "m": "misses-the-call"
+      }
+     },
+     {
+      "t": "Vote for her now.",
+      "g": "a",
+      "e": {
+       "f": "misses-the-call",
+       "m": "misses-the-call"
+      }
+     },
+     {
+      "t": "Follow us and miss nothing.",
+      "g": "a",
+      "e": {
+       "f": "misses-the-call",
+       "m": "misses-the-call"
+      }
+     },
+     {
+      "t": "Tag a friend.",
+      "g": "a",
+      "e": {
+       "f": "misses-the-call",
+       "m": "misses-the-call"
+      }
+     },
+     {
+      "t": "Get yours by Sunday.",
+      "g": "a",
+      "e": {
+       "f": "misses-the-call",
+       "m": "misses-the-call"
+      }
+     },
+     {
+      "t": "Sign up with your email.",
+      "g": "a",
+      "e": {
+       "f": "misses-the-call",
+       "m": "misses-the-call"
+      }
+     },
+     {
+      "t": "Turn on the bell.",
+      "g": "a",
+      "e": {
+       "f": "misses-the-call",
+       "m": "misses-the-call"
+      }
+     },
+     {
+      "t": "Do not scroll on; write a comment.",
+      "g": "a",
+      "e": {
+       "f": "misses-the-call",
+       "m": "misses-the-call"
+      }
+     },
+     {
+      "t": "Send it to ten people, or bad luck will come.",
+      "g": "a",
+      "e": {
+       "f": "misses-the-call",
+       "m": "misses-the-call"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-scene-three-sounds",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A woman walks along a hall, stops at a door and puts her hand on the handle."
+     },
+     {
+      "c": "A boy sits alone on a bench and looks at his watch."
+     },
+     {
+      "c": "A man fills two glasses, looks round and puts one of them back."
+     },
+     {
+      "c": "A dog lies in front of a closed shop and lifts its head."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a scene with no sound: {c}",
+   "ask": "write under it three sounds: slow and sad; low and tense; light and quick | for each: what does the viewer think of the person? what will happen next? | nothing in the picture has changed: what did the sound add? | in a study people saw one film scene with sad music, tense music or only the noises of the place; with the sad music they felt more for the man, with the tense music more people thought that he planned something bad | then break the idea: write a scene in which no music could change what people think | alone: say the three versions aloud in three voices",
+   "watch": [
+    {
+     "see": "your three endings are really different",
+     "means": "you use sound as a tool",
+     "next": "next, choose a sound that does not fit at all; what happens?"
+    },
+    {
+     "see": "you changed the picture as well",
+     "means": "then you cannot tell what did it",
+     "next": "next, keep the picture word for word and change only one thing"
+    },
+    {
+     "see": "you say: “Music cannot do that to me”",
+     "means": "many people think so, and it may be small",
+     "next": "next, watch a scene you know without sound, or remember one"
+    },
+    {
+     "see": "you say: “Then all of it is a trick”",
+     "means": "stories have used voices and drums for thousands of years; being moved can be good",
+     "next": "next, name a song that moves people, and say what it is good for"
+    }
+   ],
+   "safety": "only scenes meant for your age; you may stop at any time"
+  },
+  {
+   "id": "one-event-three-headlines",
+   "can": "head",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "A storm took down 14 trees in a town. Nobody was hurt. Two roads were closed until noon.",
+      "l": "how big the town is; whether such storms are common there"
+     },
+     {
+      "e": "A school changed its lunch hour from 45 to 35 minutes. 60 of 400 students signed against it.",
+      "l": "why it was changed; what the other 340 think"
+     },
+     {
+      "e": "A team lost 0 to 1 in the last minute. It was the first loss in nine matches.",
+      "l": "who played; how the other team did it"
+     },
+     {
+      "e": "A test with 12 people found that a new pillow helped 7 of them to sleep better.",
+      "l": "how many sleep better with any new pillow; who paid for the test"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the facts: {e}",
+   "ask": "write three headlines: one that frightens, one that gives hope, one that only informs | none of them may be false | then mark which word does the work in each | what is left out in each? | nobody knows it from these facts: {l} | last: which headline would be tapped most, and which would you want to read if it were about your street?",
+   "watch": [
+    {
+     "see": "all three are true and feel different",
+     "means": "that is what framing means: a true frame can still mislead",
+     "next": "next, write a fourth one that is true and very misleading"
+    },
+    {
+     "see": "one of your headlines adds something that is not in the facts",
+     "means": "that slips in easily",
+     "next": "next, cross out each word that the facts do not carry"
+    },
+    {
+     "see": "you think the one that informs has no frame",
+     "means": "it also chooses what comes first",
+     "next": "next, begin it with another fact and compare"
+    },
+    {
+     "see": "something you saw in the news or online does not leave you",
+     "means": "that happens to people of all ages; you are not too soft",
+     "next": "stop watching it; tell somebody you trust what you saw; if a picture shows somebody under 18 without clothes: do not copy, keep or send it, tell a grown-up; report.cybertip.org or 1-800-843-5678, day and night"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust today | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented facts; no real accounts are needed"
+  }
+ ],
+ "left_out": {
+  "how media make you feel about your looks": "never asked; healthy-body-image has the topic with care",
+  "how feeds choose": "social-media-literacy has it",
+  "your own accounts": "not needed for any task"
+ },
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7575867 (summary only)",
+  "https://core.ac.uk/works/10769571 (summary only)",
+  "https://988lifeline.org/faq/",
+  "report.cybertip.org and 1-800-843-5678: from bullying-awareness"
+ ],
+ "lines": {
+  "means": "from invented films, news and ads. what does most of the work here?",
+  "means.s": "with closed eyes it would still work",
+  "means.p": "the same thing filmed in another way would feel different",
+  "means.w": "the same fact in other words would feel different",
+  "means.c": "what you do not see changes what you believe",
+  "aim": "an invented line from a post, a poster or the news. what is it mainly?",
+  "aim.f": "it may be true or false; there is a way to find out",
+  "aim.w1": "it may be true or false; there is a way to find out | it can be checked: who was asked, and how many?",
+  "aim.w2": "it may be true or false; there is a way to find out | it can be checked, and it is false; a statement need not be true",
+  "aim.m": "there is nothing in it to check",
+  "aim.a": "it wants you to do something, now if possible"
+ }
+}

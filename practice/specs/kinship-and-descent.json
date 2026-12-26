@@ -1,0 +1,842 @@
+{
+ "topic": "kinship-and-descent",
+ "learner": "self",
+ "understand": {
+  "kin": "kinship = who counts as a relative, and what relatives owe each other; people make it by birth, marriage, adoption, care and promise",
+  "descent": "descent rule = how membership in a group such as a clan is passed on",
+  "rules": "patrilineal: through the father; matrilineal: through the mother; bilateral: both sides count",
+  "one-step": "to find somebody's clan, go up one step only: to the mother or to the father, by the rule",
+  "power": "a rule of membership does not say who leads; matrilineal is not rule by women",
+  "names": "words for relatives (kinship terms) sort people differently: one word for father and father's brother is a system, not a mistake"
+ },
+ "can": {
+  "clan": {
+   "claim": "produce",
+   "does": "works out a person's clan by either rule, over three generations"
+  },
+  "words": {
+   "claim": "explain",
+   "does": "says what a kinship word means and what it does not"
+  },
+  "island": {
+   "claim": "transfer",
+   "does": "applies a rule to cases it did not foresee"
+  },
+  "chart": {
+   "claim": "produce",
+   "does": "draws a chart of made-up relatives by one rule"
+  }
+ },
+ "errors": {
+  "mixes-up-the-two-rules": {
+   "looks": "follows the other rule",
+   "suggests": "matri and patri look alike",
+   "next": "matri: think of mother; patri: think of father"
+  },
+  "takes-a-clan-from-outside": {
+   "looks": "names a clan or a person from outside the line",
+   "suggests": "the chart has many names",
+   "next": "put a finger on the person and go up one step"
+  },
+  "only-daughters-or-only-sons": {
+   "looks": "gives sons and daughters different clans",
+   "suggests": "the names of the rules sound like that",
+   "next": "the rule looks at the parent, not at the son or daughter"
+  },
+  "descent-is-power": {
+   "looks": "takes membership for power",
+   "suggests": "the words sound like rule",
+   "next": "who belongs? and, a new question: who decides?"
+  },
+  "only-birth-counts": {
+   "looks": "counts only birth",
+   "suggests": "many books begin there",
+   "next": "what do adoption papers, a marriage or years of care make?"
+  },
+  "own-words-are-the-measure": {
+   "looks": "takes other words for relatives as a mistake",
+   "suggests": "our own words feel natural",
+   "next": "does English have one word for mother's brother and father's brother?"
+  },
+  "family-form-as-fault": {
+   "looks": "treats one family form as less than another",
+   "suggests": "stories often show one form",
+   "next": "what do these people do for each other?"
+  },
+  "rule-is-everything": {
+   "looks": "thinks people always follow the rule",
+   "suggests": "a rule looks firm on paper",
+   "next": "rules leave room: what happens in hard cases?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-clan",
+   "can": "clan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "clan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A matrilineal group. The mother, Kaya (Otter), and the father, Teo (Wolf), have a son, Bruno, and a daughter, Amma.",
+      "a": "Otter",
+      "no": {
+       "Wolf": "mixes-up-the-two-rules",
+       "no clan yet": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A patrilineal group. The mother, Kaya (Salmon), and the father, Bruno (Fox), have a son, Ivo, and a daughter, Dilek.",
+      "a": "Fox",
+      "no": {
+       "Salmon": "mixes-up-the-two-rules",
+       "no clan yet": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A matrilineal group. The mother, Tala (Fox), and the father, Teo (Salmon), have a son, Aron, and a daughter, Nuria.",
+      "a": "Fox",
+      "no": {
+       "Salmon": "mixes-up-the-two-rules",
+       "no clan yet": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A patrilineal group. The mother, Kaya (Bear), and the father, Hugo (Raven), have a son, Bruno, and a daughter, Dilek.",
+      "a": "Raven",
+      "no": {
+       "Bear": "mixes-up-the-two-rules",
+       "no clan yet": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Clans pass through the mother. Sefa, the mother, is Owl, and Tarek, the father, is Raven. Their daughter Nuria marries Aron, who is Bear. Nuria and Aron have a child, Sky.",
+      "a": "Owl",
+      "no": {
+       "Raven": "takes-a-clan-from-outside",
+       "Bear": "mixes-up-the-two-rules"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Clans pass through the father. Yara, the mother, is Bear, and Jonas, the father, is Wolf. Their son Teo marries Runa, who is Salmon. Teo and Runa have a child, Sol.",
+      "a": "Wolf",
+      "no": {
+       "Bear": "takes-a-clan-from-outside",
+       "Salmon": "mixes-up-the-two-rules"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Clans pass through the mother. Nuria, the mother, is Otter, and Oren, the father, is Bear. Their son Teo marries Mara, who is Turtle. Teo and Mara have a child, Sol.",
+      "a": "Turtle",
+      "no": {
+       "Otter": "takes-a-clan-from-outside",
+       "Bear": "mixes-up-the-two-rules"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Clans pass through the father. Sefa, the mother, is Turtle, and Kofi, the father, is Wolf. Their daughter Mara marries Hugo, who is Fox. Mara and Hugo have a child, Jo.",
+      "a": "Fox",
+      "no": {
+       "Turtle": "mixes-up-the-two-rules",
+       "Wolf": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Noa's mother is Mara, and Mara has a brother, Tarek. Noa's father is Kofi, and Kofi has a sister, Oda. Mara's family is Fox, Kofi's family is Wolf.",
+      "a": "Tarek",
+      "no": {
+       "Oda": "mixes-up-the-two-rules",
+       "Kofi": "mixes-up-the-two-rules"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Jo's mother is Lena, and Lena has a brother, Hugo. Jo's father is Oren, and Oren has a sister, Kaya. Lena's family is Salmon, Oren's family is Fox.",
+      "a": "Kaya",
+      "no": {
+       "Hugo": "mixes-up-the-two-rules",
+       "Lena": "mixes-up-the-two-rules"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ari's mother is Dilek, and Dilek has a brother, Malik. Ari's father is Aron, and Aron has a sister, Ines. Dilek's family is Fox, Aron's family is Raven.",
+      "a": "Malik",
+      "no": {
+       "Ines": "mixes-up-the-two-rules",
+       "Aron": "mixes-up-the-two-rules"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Robin's mother is Yara, and Yara has a brother, Kofi. Robin's father is Oren, and Oren has a sister, Lena. Yara's family is Fox, Oren's family is Owl.",
+      "a": "Lena",
+      "no": {
+       "Kofi": "mixes-up-the-two-rules",
+       "Yara": "mixes-up-the-two-rules"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "All you know: Alex belongs to the Salmon clan, and the group is matrilineal.",
+      "a": "Alex's mother",
+      "no": {
+       "Alex's father": "mixes-up-the-two-rules",
+       "both parents": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "All you know: Noa belongs to the Bear clan, and the group is patrilineal.",
+      "a": "Noa's father",
+      "no": {
+       "Noa's mother": "mixes-up-the-two-rules",
+       "both parents": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "All you know: Lou belongs to the Otter clan, and the group is matrilineal.",
+      "a": "the mother's mother",
+      "no": {
+       "the father's father": "mixes-up-the-two-rules",
+       "the mother's father": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "All you know: Niki belongs to the Owl clan, and the group is patrilineal.",
+      "a": "the father's father",
+      "no": {
+       "the mother's mother": "mixes-up-the-two-rules",
+       "the father's mother": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Sefa is Salmon. Her husband Jonas is Otter. Their child Robin is Otter.",
+      "a": "through the father",
+      "no": {
+       "through the mother": "mixes-up-the-two-rules",
+       "you cannot tell": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Jo is Wolf, like the mother, Oda. The father, Kofi, is Turtle.",
+      "a": "through the mother",
+      "no": {
+       "through the father": "mixes-up-the-two-rules",
+       "you cannot tell": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Lena, Malik and their child Sky are all Wolf.",
+      "a": "you cannot tell",
+      "no": {
+       "through the mother": "takes-a-clan-from-outside",
+       "through the father": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ivo is Raven. His son Jo is Bear, and so is the brother of Ivo's wife.",
+      "a": "through the mother",
+      "no": {
+       "through the father": "mixes-up-the-two-rules",
+       "you cannot tell": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The mother, Tala (Fox), and the father, Jonas (Bear), have one daughter and two sons. Clans here are matrilineal.",
+      "a": "4",
+      "no": {
+       "2": "only-daughters-or-only-sons",
+       "5": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The mother, Lena (Otter), and the father, Bruno (Owl), have three daughters and one son. Clans here are patrilineal.",
+      "a": "5",
+      "no": {
+       "2": "only-daughters-or-only-sons",
+       "6": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The mother, Mara (Turtle), and the father, Oren (Wolf), have two daughters and three sons. Clans here are matrilineal.",
+      "a": "6",
+      "no": {
+       "3": "only-daughters-or-only-sons",
+       "7": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The mother, Nuria (Fox), and the father, Jonas (Bear), have two daughters and two sons. Clans here are patrilineal.",
+      "a": "5",
+      "no": {
+       "3": "only-daughters-or-only-sons",
+       "6": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Rule: matrilineal. A worked answer: “Pavel is Salmon, so his child Sky is Salmon.”",
+      "a": "It goes up to the father.",
+      "no": {
+       "It goes up too many steps.": "takes-a-clan-from-outside",
+       "It forgets that fathers have clans.": "descent-is-power"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Rule: patrilineal. A worked answer: “Runa is Fox. She marries, so now she is in her husband's clan.”",
+      "a": "It changes a clan by marriage.",
+      "no": {
+       "It gives a woman a clan.": "descent-is-power",
+       "It should name her mother.": "mixes-up-the-two-rules"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Rule: matrilineal. A worked answer: “Dilek's daughter is Wolf like Dilek. Dilek's son is Fox like his father.”",
+      "a": "It treats the son in another way.",
+      "no": {
+       "It treats the daughter wrongly.": "only-daughters-or-only-sons",
+       "It should put both with the father.": "mixes-up-the-two-rules"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Rule: patrilineal. A worked answer: “Niki's mother's father is Salmon, so Niki is Salmon.”",
+      "a": "It takes the wrong grandfather.",
+      "no": {
+       "It should take a grandmother.": "mixes-up-the-two-rules",
+       "Grandfathers never count here.": "takes-a-clan-from-outside"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-word-does-not-say",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "words",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In a matrilineal group a man leads the council.",
+      "a": "Yes, the rule says who belongs, not who leads.",
+      "no": {
+       "No, in such a group women must rule.": "descent-is-power",
+       "No, men have no clan there.": "descent-is-power"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The clan of a Navajo (Diné) person comes from the mother. The father's clan is named too when people introduce themselves.",
+      "a": "The father's side counts in another way.",
+      "no": {
+       "The father's side does not matter.": "descent-is-power",
+       "The mother's side always leads in all things.": "descent-is-power"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A group uses one word for father and father's brother. A visitor says: “They do not know who the father is.”",
+      "a": "The word names a role, not a doubt.",
+      "no": {
+       "They have too few words in general.": "own-words-are-the-measure",
+       "The two men must be twins.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "English has one word, “uncle”, for mother's brother and father's brother.",
+      "a": "that English mixes up two people",
+      "no": {
+       "that English people have no uncles": "goes-beyond-the-text",
+       "that uncles do not matter to anybody": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two parents adopt a baby. A neighbor says: “So it is not their real child.”",
+      "a": "Law and care make kin, as birth does.",
+      "no": {
+       "Adoption counts only after many years.": "only-birth-counts",
+       "Real kin must look alike.": "only-birth-counts"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Bilateral means that both sides count. In the United States most people reckon in this way.",
+      "a": "Cousins on both sides are cousins.",
+      "no": {
+       "Only cousins with the same last name count.": "mixes-up-the-two-rules",
+       "Cousins on the mother's side do not count.": "mixes-up-the-two-rules"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A child gets the father's last name. Both grandmothers are called grandma.",
+      "a": "No, one custom follows a line, the rest does not.",
+      "no": {
+       "Yes, the last name decides everything.": "rule-is-everything",
+       "Yes, for grandmothers have no names.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In a matrilineal group an old man wants his field to stay in his own clan.",
+      "a": "his sister's daughter",
+      "no": {
+       "his own eldest daughter": "mixes-up-the-two-rules",
+       "his wife's youngest sister": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In a patrilineal group a woman marries a man from another clan. Her brother's son and her own son grow up together.",
+      "a": "her brother's son",
+      "no": {
+       "her own son": "mixes-up-the-two-rules",
+       "both of the two boys": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Matrilineal peoples trace descent through women because they have no fathers.”",
+      "a": "“no”",
+      "no": {
+       "“women”": "goes-beyond-the-text",
+       "“peoples”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In a story, three friends promise to be brothers for life and care for each other's parents.",
+      "a": "In many places it counts as made kinship.",
+      "no": {
+       "Never, for they were not born as brothers.": "only-birth-counts",
+       "Only if one of them is married.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "On a chart somebody has left out a father who has died.",
+      "a": "him, with a sign that he has died",
+      "no": {
+       "an empty place without any name": "goes-beyond-the-text",
+       "the next man in the family": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A child is raised by her grandmother. A form has lines for mother and father only.",
+      "a": "The form knows one kind of family only.",
+      "no": {
+       "The child has filled in the form wrongly.": "family-form-as-fault",
+       "The grandmother is not a relative.": "only-birth-counts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Many groups say: “You must marry outside your clan.”",
+      "a": "It ties different clans together.",
+      "no": {
+       "It makes all clans the same.": "goes-beyond-the-text",
+       "It ends all the clans after a time.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The rule says that the field goes to the sister's son. In fact one family gave it to a daughter.",
+      "a": "People bend rules in single cases.",
+      "no": {
+       "The group has no rules.": "rule-is-everything",
+       "The researcher made it up.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Among the Minangkabau of Indonesia houses and rice land pass from mother to daughter. More of the religious and political offices are held by men.",
+      "a": "Matrilineal means that women rule.",
+      "no": {
+       "Land can pass from mother to daughter.": "goes-beyond-the-text",
+       "Men can hold an office.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“A clan is a very large household.”",
+      "a": "clan members who live in ten towns",
+      "no": {
+       "clan members who share a meal": "goes-beyond-the-text",
+       "clan members who like each other well": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Kin are people of the same blood, and nobody else.”",
+      "a": "a husband and his wife's sister",
+      "no": {
+       "a brother and his sister": "only-birth-counts",
+       "a man and his mother's old father": "only-birth-counts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One child has two mothers, one has a father only, one lives with an aunt.",
+      "a": "Someone is there who cares for them as family.",
+      "no": {
+       "Something is missing in each family.": "family-form-as-fault",
+       "They must belong to one clan.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Kinship charts use triangles, circles, squares and equal signs.",
+      "a": "to compare groups in one common way",
+      "no": {
+       "to show how people look": "goes-beyond-the-text",
+       "to show who is loved most": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“A brother and a sister with the same two parents are in the same clan, by either rule.”",
+      "a": "Yes, they have the same mother and the same father.",
+      "no": {
+       "No, the brother follows the father only.": "only-daughters-or-only-sons",
+       "No, the sister changes her clan at birth.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Father and child are always in the same clan.”",
+      "a": "matrilineal",
+      "no": {
+       "patrilineal only": "mixes-up-the-two-rules",
+       "neither of the two": "takes-a-clan-from-outside"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An uncle gives advice, pays for school and settles quarrels for his sister's children.",
+      "a": "An uncle can have duties like those of a father.",
+      "no": {
+       "The father must have left them.": "family-form-as-fault",
+       "The uncle must be their real father.": "only-birth-counts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A town office counts who lives together. A researcher asks who eats, works and mourns together.",
+      "a": "Kin ties reach beyond one roof.",
+      "no": {
+       "The office cannot count.": "goes-beyond-the-text",
+       "The researcher asks the wrong people.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A language has six words for cousins. Somebody says: “That is far too complicated.”",
+      "a": "To its speakers the words are easy and useful.",
+      "no": {
+       "Yes, one word would be more modern.": "own-words-are-the-measure",
+       "Yes, nobody can learn six words.": "own-words-are-the-measure"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A matrilineal clan has no daughters left. The elders adopt a girl from another clan.",
+      "a": "so that the clan goes on",
+      "no": {
+       "so that a boy can lead the clan": "descent-is-power",
+       "so that the old rule ends": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Our way of counting kin is the natural one.”",
+      "a": "Each way seems natural to its own people.",
+      "no": {
+       "Nature has made only one way, and we have it.": "own-words-are-the-measure",
+       "Counting kin is not done at all in most places.": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "an-island-with-a-rule",
+   "can": "island",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "everybody belongs to the mother's clan",
+      "case": "a couple has only sons, so who carries on her clan?"
+     },
+     {
+      "rule": "everybody belongs to the father's clan",
+      "case": "a couple has only daughters, so who carries on his clan?"
+     },
+     {
+      "rule": "each couple chooses one clan for all its children",
+      "case": "the couple cannot agree"
+     },
+     {
+      "rule": "daughters belong to the mother's clan, sons to the father's",
+      "case": "a brother and sister find that they may not sit together at the feast"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up island; its rule: {rule}; four clans: Bear, Fox, Owl, Salmon; use invented people only",
+   "ask": "make a couple from two clans, give them a daughter and a son; both marry and have children | write the clan beside each name | now three hard cases: {case}; and somebody marries into the island from outside; and two islanders adopt a baby found in a boat | write the shortest addition to the rule that settles all three | who gains by your addition, and who may object?",
+   "watch": [
+    {
+     "see": "sons and daughters get different clans, though your rule treats them alike",
+     "means": "the rule looks at the parent, not at the child",
+     "next": "go up one step for each"
+    },
+    {
+     "see": "you change the rule itself",
+     "means": "the hard case felt unfair",
+     "next": "keep the rule, add one line"
+    },
+    {
+     "see": "the adopted baby gets no clan",
+     "means": "then it would stand outside",
+     "next": "most groups have a way to make a full member"
+    },
+    {
+     "see": "you begin to tell about your own family",
+     "means": "you may, and you need not",
+     "next": "go back to the island whenever you like"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-chart-that-tells-a-story",
+   "can": "chart",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "a fairy tale with a king, a queen and three children",
+      "tie": "a brother nobody speaks of"
+     },
+     {
+      "story": "a book or a series you like",
+      "tie": "an adoption"
+     },
+     {
+      "story": "a village of twelve people that you make up",
+      "tie": "two people who promised to be sisters"
+     },
+     {
+      "story": "a family of animals that can talk",
+      "tie": "an uncle who raised them"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper, a pencil, a second color",
+   "setup": "draw the relatives in {story}; no real family is needed",
+   "ask": "signs: triangle for a man, circle for a woman, square for anybody else or not known; an equal sign joins a couple, a line down leads to children, a line on top joins brothers and sisters; dotted for adoption; a stroke through the sign for somebody who has died | color all who are in one clan by the matrilineal rule | on a copy, color them by the patrilineal rule | write two sentences: who is in one clan by one rule and not by the other? | hide one tie, such as {tie}, and let the chart hint at it",
+   "watch": [
+    {
+     "see": "the chart becomes a tangle",
+     "means": "many ties cross",
+     "next": "put each generation on its own level"
+    },
+    {
+     "see": "color jumps to a wife or husband",
+     "means": "marriage does not change the clan here",
+     "next": "color only downward from the parent"
+    },
+    {
+     "see": "somebody does not fit any sign",
+     "means": "signs are an agreement",
+     "next": "invent one and explain it below"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "whose-clan (made by program from names, clans and two rules: 7 kinds of question, 4 of each)",
+  "counterexample": "what-the-word-does-not-say",
+  "find the error": "what-the-word-does-not-say",
+  "new use": "an-island-with-a-rule",
+  "makes something": "a-chart-that-tells-a-story"
+ },
+ "left_out": {
+  "the learner's own family": "never asked for; every task uses made-up people or a story",
+  "which family form is best": "not a question for a score",
+  "cousin marriage rules": "later page on marriage",
+  "double descent": "named only in the lesson"
+ },
+ "sources": [
+  "https://openstax.org/books/introduction-anthropology/pages/11-1-what-is-kinship",
+  "https://openstax.org/books/introduction-anthropology/pages/11-3-reckoning-kinship-across-cultures",
+  "https://en.wikipedia.org/wiki/Matrilineality",
+  "https://en.wikipedia.org/wiki/Kinship_terminology"
+ ],
+ "lines": {
+  "clan.i1": "Which clan is Bruno in?",
+  "clan.i1.why": "matrilineal: the mother's clan, for sons and daughters alike",
+  "clan.i2": "Which clan is Dilek in?",
+  "clan.i2.why": "patrilineal: the father's clan, for sons and daughters alike",
+  "clan.i3": "Which clan is Nuria in?",
+  "clan.i3.why": "matrilineal: the mother's clan, for sons and daughters alike",
+  "clan.i4": "Which clan is Bruno in?",
+  "clan.i4.why": "patrilineal: the father's clan, for sons and daughters alike",
+  "clan.i5": "Which clan is Sky in?",
+  "clan.i5.why": "one step up to the mother, Nuria, who is Owl, from Sefa",
+  "clan.i6": "Which clan is Sol in?",
+  "clan.i6.why": "one step up to the father, Teo, who is Wolf, from Jonas",
+  "clan.i7": "Which clan is Sol in?",
+  "clan.i7.why": "one step up to the mother, Mara, who is Turtle; Teo's clan does not pass to Sol",
+  "clan.i8": "Which clan is Jo in?",
+  "clan.i8.why": "one step up to the father, Hugo, who is Fox; Mara's clan does not pass to Jo",
+  "clan.i9": "By the matrilineal rule, who is in the same clan as Noa?",
+  "clan.i9.why": "Noa belongs with the mother, Mara; Tarek is in Mara's clan",
+  "clan.i10": "By the patrilineal rule, who is in the same clan as Jo?",
+  "clan.i10.why": "Jo belongs with the father, Oren; Kaya is in Oren's clan",
+  "clan.i11": "By the matrilineal rule, who is in the same clan as Ari?",
+  "clan.i11.why": "Ari belongs with the mother, Dilek; Malik is in Dilek's clan",
+  "clan.i12": "By the patrilineal rule, who is in the same clan as Robin?",
+  "clan.i12.why": "Robin belongs with the father, Oren; Lena is in Oren's clan",
+  "clan.i13": "Who else must be Salmon?",
+  "clan.i13.why": "membership came down through the mother",
+  "clan.i14": "Who else must be Bear?",
+  "clan.i14.why": "membership came down through the father",
+  "clan.i15": "Which grandparent must be Otter?",
+  "clan.i15.why": "membership came down through the mother, and to the mother through the mother before",
+  "clan.i16": "Which grandparent must be Owl?",
+  "clan.i16.why": "membership came down through the father, and to the father through the father before",
+  "clan.i17": "How are clans passed on here?",
+  "clan.i17.why": "the child has the father's clan and not the mother's",
+  "clan.i18": "How are clans passed on here?",
+  "clan.i18.why": "the child has the mother's clan and not the father's",
+  "clan.i19": "How are clans passed on here?",
+  "clan.i19.why": "both parents have the same clan, so both rules give the same answer",
+  "clan.i20": "How are clans passed on here?",
+  "clan.i20.why": "the son is not in his father's clan; he shares the clan of his mother's brother",
+  "clan.i21": "How many of the family are Fox, parents counted?",
+  "clan.i21.why": "the mother and all 3 children; sons and daughters count alike",
+  "clan.i22": "How many of the family are Owl, parents counted?",
+  "clan.i22.why": "the father and all 4 children; sons and daughters count alike",
+  "clan.i23": "How many of the family are Turtle, parents counted?",
+  "clan.i23.why": "the mother and all 5 children; sons and daughters count alike",
+  "clan.i24": "How many of the family are Bear, parents counted?",
+  "clan.i24.why": "the father and all 4 children; sons and daughters count alike",
+  "clan.i25": "What is the slip?",
+  "clan.i25.why": "matrilineal: only the mother's clan passes on",
+  "clan.i26": "What is the slip?",
+  "clan.i26.why": "by the plain rule membership comes from a parent and stays; some real groups do change it at marriage, but then the rule says so",
+  "clan.i27": "What is the slip?",
+  "clan.i27.why": "one rule for all children; the son is in his mother's clan too",
+  "clan.i28": "What is the slip?",
+  "clan.i28.why": "the line runs from the father's father to the father to the child",
+  "words.i1": "does this fit?",
+  "words.i1.why": "membership through the mother and power are two questions",
+  "words.i2": "which sentence fits?",
+  "words.i2.why": "membership comes through one side, ties through both",
+  "words.i3": "what is wrong?",
+  "words.i3.why": "both men have like duties to the child; people know very well who is who",
+  "words.i4": "what might somebody think whose language has two words?",
+  "words.i4.why": "each language sorts relatives in its own way",
+  "words.i5": "what does the neighbor overlook?",
+  "words.i5.why": "adopted children are their parents' children, in law and in life",
+  "words.i6": "what follows for cousins?",
+  "words.i6.why": "a last name may follow one line, the relatives do not",
+  "words.i7": "is the family patrilineal in all things?",
+  "words.i7.why": "last names and kinship can follow different rules",
+  "words.i8": "to whom may he leave it?",
+  "words.i8.why": "his children are in their mother's clan; his sister's children are in his",
+  "words.i9": "who is in her father's clan?",
+  "words.i9.why": "her own son belongs to his father's clan",
+  "words.i10": "which word is wrong for sure?",
+  "words.i10.why": "fathers are there, loved and busy; clan membership only runs through the mother",
+  "words.i11": "is this kinship?",
+  "words.i11.why": "a promise with duties can make relatives",
+  "words.i12": "what should the chart show?",
+  "words.i12.why": "a person who has died is still a relative; charts often use a line through the sign",
+  "words.i13": "what is the trouble?",
+  "words.i13.why": "who cares for a child and what a form expects are two things",
+  "words.i14": "what does this do besides ruling out some people?",
+  "words.i14.why": "each marriage makes in-laws in another clan",
+  "words.i15": "what does the case show?",
+  "words.i15.why": "always ask what people say and what they do",
+  "words.i16": "which claim does the case break?",
+  "words.i16.why": "property, membership and office can follow different paths",
+  "words.i17": "which case breaks this?",
+  "words.i17.why": "a clan is about membership, not about one roof",
+  "words.i18": "who does not fit this?",
+  "words.i18.why": "she is his relative by marriage",
+  "words.i19": "what do the three have in common?",
+  "words.i19.why": "families have many forms, and none is half a family",
+  "words.i20": "what are such signs for?",
+  "words.i20.why": "signs are an agreement; a square can stand for somebody whose sign is not known or for whom neither fits",
+  "words.i21": "is it right?",
+  "words.i21.why": "the rule looks at the parent, not at the child being a boy or a girl",
+  "words.i22": "for which rule is this false when the parents come from two clans?",
+  "words.i22.why": "by the mother's rule the child is in the mother's clan, not in the father's",
+  "words.i23": "what does this show?",
+  "words.i23.why": "for many Akan people in Ghana the mother's brother is such a person",
+  "words.i24": "why may the answers differ?",
+  "words.i24.why": "a household is who lives together; kin are more, or others",
+  "words.i25": "which reply is best?",
+  "words.i25.why": "the words show who has which duties",
+  "words.i26": "why do they do it?",
+  "words.i26.why": "only daughters pass on membership there; adoption makes a full member",
+  "words.i27": "what speaks against it?",
+  "words.i27.why": "all start from birth and marriage, and then sort differently"
+ }
+}

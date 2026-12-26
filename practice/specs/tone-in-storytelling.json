@@ -1,0 +1,862 @@
+{
+ "topic": "tone-in-storytelling",
+ "learner": "self",
+ "understand": {
+  "what": "tone is the attitude that the telling takes toward its subject or its reader: warm, mocking, admiring, bitter, matter-of-fact",
+  "how": "tone is made by word choice (diction), by what gets a joke or a pause, by sentence length and by exaggeration or understatement",
+  "same": "the same event can be told in any tone",
+  "mood": "tone belongs to the telling, mood is the feeling that the reader gets; they often agree and can differ",
+  "who": "the attitude of a character is not always that of the telling",
+  "irony": "irony: the words say one thing, the telling lets you see that another is meant",
+  "shift": "tone can change; look for the sentence where it turns"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the tone of a short passage and the words that make it"
+  },
+  "apart": {
+   "claim": "explain",
+   "does": "tells the attitude of the telling from the feeling of a character and of a reader"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "tells one plain report in three tones"
+  },
+  "five": {
+   "claim": "transfer",
+   "does": "turns the tone of an everyday text by changing five words"
+  }
+ },
+ "errors": {
+  "subject-sets-the-tone": {
+   "looks": "goes by the subject: funerals are sad, parties are cheerful",
+   "suggests": "the subject is the first thing one sees",
+   "next": "how is it told? which words could have been different?"
+  },
+  "character-for-telling": {
+   "looks": "takes the attitude of a character for that of the telling",
+   "suggests": "the character is louder",
+   "next": "what does the narrator’s own choice of words say?"
+  },
+  "words-at-face-value": {
+   "looks": "takes praise or calm at its word although it is ironic",
+   "suggests": "the irony is not announced",
+   "next": "does the second half fit the first?"
+  },
+  "reader-for-telling": {
+   "looks": "takes what a reader feels for the tone",
+   "suggests": "tone and mood are often taught together",
+   "next": "whose feeling is it: of the one who tells, or of the one who reads?"
+  },
+  "character-overlooked": {
+   "looks": "misses that the sentence is about a character’s feeling",
+   "suggests": "may go by the feeling word alone",
+   "next": "who has this feeling? is it a person in the story?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-tone-is-this",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tone",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Uncle Ted’s car is not dirty. It is a garden that has wheels.",
+      "a": "mocking, but friendly",
+      "no": {
+       "cold and matter-of-fact": "words-at-face-value",
+       "bitter": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The committee met for six hours. It decided to meet again.",
+      "a": "dry and mocking",
+      "no": {
+       "full of admiration": "words-at-face-value",
+       "sad and tender": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The patient was admitted at 9:10. He asked for water. He died at 9:40.",
+      "a": "matter-of-fact",
+      "no": {
+       "tender and sad": "subject-sets-the-tone",
+       "mocking": "words-at-face-value"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "She had hands that could calm a horse, a child or a storm; I have seen all three.",
+      "a": "admiring",
+      "no": {
+       "envious of her": "subject-sets-the-tone",
+       "matter-of-fact, without a feeling": "words-at-face-value"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Of course the rich man’s street was cleared of snow first. It always is. Our street can wait. It is used to it.",
+      "a": "bitter",
+      "no": {
+       "calm and content": "words-at-face-value",
+       "playful, as in a children’s game": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Little by little the old dog gave up the stairs, then the sofa, then the walk to the gate. But he never gave up the tail.",
+      "a": "tender",
+      "no": {
+       "mocking": "character-for-telling",
+       "angry at the dog": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Oh! But he was a tight-fisted hand at the grind-stone, Scrooge! a squeezing, wrenching, grasping, scraping, clutching, covetous, old sinner! (Charles Dickens)",
+      "a": "scolding with great pleasure",
+      "no": {
+       "matter-of-fact": "subject-sets-the-tone",
+       "full of pity for him": "reader-for-telling"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife. (Jane Austen)",
+      "a": "ironic",
+      "no": {
+       "in full earnest, like a law": "words-at-face-value",
+       "full of sorrow": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The funeral went off well, apart from the band, the dog and the hole, which was too short.",
+      "a": "darkly funny",
+      "no": {
+       "full of deep mourning": "subject-sets-the-tone",
+       "solemn, as in a church": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "It was our last summer in that house. We did not know it, and so we wasted it, splendidly, day by day.",
+      "a": "wistful, with a smile",
+      "no": {
+       "angry at the waste": "words-at-face-value",
+       "bored": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Remove the lid. Do not look into it. If you have looked into it, sit down and wait.",
+      "a": "playing at being stern",
+      "no": {
+       "friendly and warm, like a host": "subject-sets-the-tone",
+       "sad": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "What a day! The bread rose, the baby slept, and even the tax man smiled!",
+      "a": "delighted",
+      "no": {
+       "worried about money": "subject-sets-the-tone",
+       "dry and matter-of-fact": "words-at-face-value"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "He was, they say, a great general. The villages he passed through no longer say anything.",
+      "a": "accusing, in a quiet voice",
+      "no": {
+       "full of admiration for him": "words-at-face-value",
+       "playful": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "My sister has a system for her desk. Archaeologists will be grateful for it.",
+      "a": "teasing",
+      "no": {
+       "full of scientific respect": "words-at-face-value",
+       "bitter": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You there, on the last page before the exam: breathe. You know more than you think.",
+      "a": "encouraging",
+      "no": {
+       "threatening": "subject-sets-the-tone",
+       "mocking, from above": "character-for-telling"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The prince said, with tears in his eyes, that no one suffered as he did. His cushion was being changed at that moment.",
+      "a": "mocking",
+      "no": {
+       "full of pity for the prince": "character-for-telling",
+       "solemn": "words-at-face-value"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The lake lay still. Nothing on it moved, and nothing in it did, any more.",
+      "a": "grave",
+      "no": {
+       "cheerful, like a holiday": "subject-sets-the-tone",
+       "joking": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Nobody has ever been so ill as my father with a cold. He asked us to forgive him everything.",
+      "a": "amused",
+      "no": {
+       "seriously worried about him": "subject-sets-the-tone",
+       "cold and scornful": "character-for-telling"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One learns to be careful with a person who thanks you for things you have not done yet.",
+      "a": "wary",
+      "no": {
+       "grateful from the heart": "words-at-face-value",
+       "full of delight": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "There was no money, there was no coal, and there was Aunt Bee, who had bought tulips.",
+      "a": "affectionate",
+      "no": {
+       "angry about the waste": "subject-sets-the-tone",
+       "cold and scornful": "words-at-face-value"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Certainly you may use my bicycle again. The hospital is quite near.",
+      "a": "sarcastic",
+      "no": {
+       "generous and glad to help": "words-at-face-value",
+       "sad": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "They took the bell, the doors, the seed for the spring. They left us the snow.",
+      "a": "bitter",
+      "no": {
+       "grateful for the snow": "words-at-face-value",
+       "amused by it all": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Behold the hero! He has found his left sock.",
+      "a": "mock-solemn",
+      "no": {
+       "full of real awe": "words-at-face-value",
+       "gloomy": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "If you should ever come to our valley, come in May, come on foot, and do not tell anyone.",
+      "a": "loving and protective",
+      "no": {
+       "unfriendly to all guests": "words-at-face-value",
+       "matter-of-fact": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The machine has seventeen buttons. Sixteen of them do nothing. The last one was pressed on Monday, and we are still looking for the roof.",
+      "a": "deadpan: a joke with a straight face",
+      "no": {
+       "thrilled by the machine": "subject-sets-the-tone",
+       "full of fear": "character-for-telling"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "She said that she was fine. She said it to the wall, to the kettle and to the three of us.",
+      "a": "full of concern for her",
+      "no": {
+       "sure that all is well": "words-at-face-value",
+       "bored by her talk": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "No, the poor are not lazy. Try to live on that street for one week, and then come and say it again.",
+      "a": "indignant",
+      "no": {
+       "in the best of moods": "subject-sets-the-tone",
+       "dreamy": "subject-sets-the-tone"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Three men in fine coats came to explain to the farmer what rain is.",
+      "a": "scornful of the three",
+      "no": {
+       "full of respect for them": "words-at-face-value",
+       "grateful to them": "character-for-telling"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "I remember the smell of the ink, and Miss Oduya’s chalky sleeve, and that I was sure I would always be nine.",
+      "a": "nostalgic",
+      "no": {
+       "glad that it is over": "subject-sets-the-tone",
+       "sarcastic": "words-at-face-value"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "We regret to inform you that your letter has been eaten. The goat has been spoken to.",
+      "a": "official, and joking",
+      "no": {
+       "truly sorry for the loss": "words-at-face-value",
+       "furious": "subject-sets-the-tone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "telling-character-or-reader",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "apart",
+    "groups": {
+     "t": "the tone of the telling",
+     "c": "the feeling of a character",
+     "m": "the mood: what a reader feels"
+    },
+    "items": [
+     {
+      "t": "The narrator makes fun of the mayor’s hat.",
+      "g": "t",
+      "e": {
+       "c": "character-for-telling",
+       "m": "reader-for-telling"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The storm is described as coolly as a train schedule.",
+      "g": "t",
+      "e": {
+       "c": "character-for-telling",
+       "m": "reader-for-telling"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Each sentence about the grandmother is full of respect.",
+      "g": "t",
+      "e": {
+       "c": "character-for-telling",
+       "m": "reader-for-telling"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The war is told without one loud word.",
+      "g": "t",
+      "e": {
+       "c": "character-for-telling",
+       "m": "reader-for-telling"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "From page forty on the voice becomes more bitter.",
+      "g": "t",
+      "e": {
+       "c": "character-for-telling",
+       "m": "reader-for-telling"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The thief is spoken of as warmly as an old friend.",
+      "g": "t",
+      "e": {
+       "c": "character-for-telling",
+       "m": "reader-for-telling"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Solemn words are used for a stolen sausage, with a wink.",
+      "g": "t",
+      "e": {
+       "c": "character-for-telling",
+       "m": "reader-for-telling"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The text praises the king so loudly that one can hear the irony.",
+      "g": "t",
+      "e": {
+       "c": "character-for-telling",
+       "m": "reader-for-telling"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The report on the accident sounds dry and exact.",
+      "g": "t",
+      "e": {
+       "c": "character-for-telling",
+       "m": "reader-for-telling"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The telling never laughs at the children, it only smiles at them.",
+      "g": "t",
+      "e": {
+       "c": "character-for-telling",
+       "m": "reader-for-telling"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The mayor is offended because nobody greets his hat.",
+      "g": "c",
+      "e": {
+       "t": "character-overlooked",
+       "m": "character-overlooked"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Ida is furious with the storm and shakes her fist at it.",
+      "g": "c",
+      "e": {
+       "t": "character-overlooked",
+       "m": "character-overlooked"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The grandmother despises the new neighbors.",
+      "g": "c",
+      "e": {
+       "t": "character-overlooked",
+       "m": "character-overlooked"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The soldier is ashamed that he ran away.",
+      "g": "c",
+      "e": {
+       "t": "character-overlooked",
+       "m": "character-overlooked"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "By page forty the captain has lost all hope.",
+      "g": "c",
+      "e": {
+       "t": "character-overlooked",
+       "m": "character-overlooked"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The thief feels sorry for the man whom he has robbed.",
+      "g": "c",
+      "e": {
+       "t": "character-overlooked",
+       "m": "character-overlooked"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Nobody at the table takes the sausage as seriously as Uncle Bo.",
+      "g": "c",
+      "e": {
+       "t": "character-overlooked",
+       "m": "character-overlooked"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The king enjoys the praise and does not notice anything.",
+      "g": "c",
+      "e": {
+       "t": "character-overlooked",
+       "m": "character-overlooked"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The driver tells the police calmly what he saw.",
+      "g": "c",
+      "e": {
+       "t": "character-overlooked",
+       "m": "character-overlooked"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The children laugh at the teacher behind her back.",
+      "g": "c",
+      "e": {
+       "t": "character-overlooked",
+       "m": "character-overlooked"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "It made me uneasy, although nothing bad happens.",
+      "g": "m",
+      "e": {
+       "t": "reader-for-telling",
+       "c": "reader-for-telling"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "You close the book and want to call somebody.",
+      "g": "m",
+      "e": {
+       "t": "reader-for-telling",
+       "c": "reader-for-telling"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "In the chapter with the storm you hold your breath.",
+      "g": "m",
+      "e": {
+       "t": "reader-for-telling",
+       "c": "reader-for-telling"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "I cried over the dog and had to put the book down.",
+      "g": "m",
+      "e": {
+       "t": "reader-for-telling",
+       "c": "reader-for-telling"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "After the first page a chill stays with you.",
+      "g": "m",
+      "e": {
+       "t": "reader-for-telling",
+       "c": "reader-for-telling"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Most of my class found the end comforting.",
+      "g": "m",
+      "e": {
+       "t": "reader-for-telling",
+       "c": "reader-for-telling"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "One gets hungry from the second chapter.",
+      "g": "m",
+      "e": {
+       "t": "reader-for-telling",
+       "c": "reader-for-telling"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The long silence in the last scene is hard to bear when you read it.",
+      "g": "m",
+      "e": {
+       "t": "reader-for-telling",
+       "c": "reader-for-telling"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "I laughed, and I felt a little guilty about it.",
+      "g": "m",
+      "e": {
+       "t": "reader-for-telling",
+       "c": "reader-for-telling"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "It leaves one with a feeling like the last day of vacation.",
+      "g": "m",
+      "e": {
+       "t": "reader-for-telling",
+       "c": "reader-for-telling"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-report-three-tones",
+   "can": "three",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "On Saturday a duck walked into the town hall. It stayed for two hours. Nobody was hurt.",
+      "x": "admiring, indignant, mock-solemn"
+     },
+     {
+      "r": "The school play began forty minutes late. The moon fell down in the second act. The audience clapped.",
+      "x": "tender, sarcastic, matter-of-fact"
+     },
+     {
+      "r": "The last bakery on Mill Street closed on Friday. The baker gave away what was left.",
+      "x": "nostalgic, bitter, cheerful"
+     },
+     {
+      "r": "A man has walked round the lake every day for thirty years. On Sunday he walked round it the other way.",
+      "x": "excited, worried, dry"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the report: {r} | three tones: {x}",
+   "ask": "write the report three times, four to six sentences each, once in each tone | the facts stay the same | the name of the tone must not appear | read all three aloud; a partner says which is which, and which words gave it away | alone: underline in each version the three words that carry the tone most | which tone does the event seem to ask for? what is exciting about going against it?",
+   "watch": [
+    {
+     "see": "the facts change: the duck bites somebody",
+     "means": "the event does the work of the tone",
+     "next": "back to the report; change only words, order and length"
+    },
+    {
+     "see": "one version only has more exclamation marks",
+     "means": "they are loud, but not yet a tone",
+     "next": "choose other verbs"
+    },
+    {
+     "see": "admiring and mock-solemn sound the same",
+     "means": "both use big words",
+     "next": "in the second, let a very small thing stand beside a very big word"
+    },
+    {
+     "see": "the dry version makes people laugh most",
+     "means": "that happens: nothing tells them that they may",
+     "next": "say why"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "five-words-turn-it",
+   "can": "five",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Dear neighbors, unfortunately somebody has again left a stroller on the stairs. We would like to remind everyone that the stairs belong to all of us.",
+      "a": "kinder",
+      "b": "more threatening"
+     },
+     {
+      "t": "Our team lost again on Sunday. The defense slept, the goalkeeper prayed, and the coach has promised to think about it.",
+      "a": "more hopeful",
+      "b": "colder"
+     },
+     {
+      "t": "The library now closes at five. Anyone who works until five may look at the books through the window.",
+      "a": "neutral",
+      "b": "more indignant"
+     },
+     {
+      "t": "Grandpa has bought a telephone. He holds it like a fish and shouts into the wrong end.",
+      "a": "more respectful",
+      "b": "more mocking, but not cruel"
+     }
+    ]
+   },
+   "materials": "the text, written out twice; a pen",
+   "setup": "the text: {t}",
+   "ask": "which tone does it have now? which three words make it? | change at most five words so that it becomes: {a} | take the first text again and change at most five words so that it becomes: {b} | compare the words you exchanged: verbs, small words like “again” and “unfortunately”, comparisons? | say how somebody who gets the text would take each version | look at a message you want to send today: which word sets its tone?",
+   "watch": [
+    {
+     "see": "changes a whole sentence",
+     "means": "then it is hard to see what did it",
+     "next": "go back; one word at a time"
+    },
+    {
+     "see": "strikes a word without putting in another",
+     "means": "allowed, and often the strongest move",
+     "next": "read the text without it and listen for the difference"
+    },
+    {
+     "see": "more threatening becomes an insult",
+     "means": "a threat can be polite",
+     "next": "try it with a very friendly word"
+    },
+    {
+     "see": "two readers disagree about the tone",
+     "means": "a tone can be heard in two ways, above all in a message",
+     "next": "which word would settle it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "mood in depth": "mood page",
+  "what single words do": "close reading page",
+  "fine shades of tone": "only clear cases are scored; names for tones overlap"
+ },
+ "sources": [
+  "https://courses.lumenlearning.com/suny-introliterature/chapter/literary-terms-2/",
+  "https://www.hunter.cuny.edu/rwc/repository/files/WAC/Glossary-of-Literary-Terms.pdf/at_download/file (summary only)",
+  "https://www.gutenberg.org/ebooks/46",
+  "https://www.gutenberg.org/ebooks/55",
+  "https://www.gutenberg.org/ebooks/1342",
+  "https://www.gutenberg.org/ebooks/76"
+ ],
+ "lines": {
+  "tone.i1": "which tone does the telling take?",
+  "tone.i1.why": "“A garden that has wheels” is a joke that hurts nobody.",
+  "tone.i2": "which tone does the telling take?",
+  "tone.i2.why": "six hours and “to meet again” stand side by side without a comment",
+  "tone.i3": "which tone does the telling take?",
+  "tone.i3.why": "the times and the short sentences keep every feeling out",
+  "tone.i4": "which tone does the telling take?",
+  "tone.i4.why": "“I have seen all three” vouches for the praise",
+  "tone.i5": "which tone does the telling take?",
+  "tone.i5.why": "“Of course” and “It is used to it” sound calm, but an old anger stands behind them.",
+  "tone.i6": "which tone does the telling take?",
+  "tone.i6.why": "the tail that goes on wagging is told with love",
+  "tone.i7": "which tone does the telling take?",
+  "tone.i7.why": "“Oh!” and the long row of insults show how much fun the scolding is",
+  "tone.i8": "which tone does the telling take?",
+  "tone.i8.why": "“a truth universally acknowledged” is far too grand for a piece of gossip",
+  "tone.i9": "which tone does the telling take?",
+  "tone.i9.why": "“Apart from” makes it sound like a small matter, and then the list spoils everything.",
+  "tone.i10": "which tone does the telling take?",
+  "tone.i10.why": "“splendidly” takes back the blame in “wasted”",
+  "tone.i11": "which tone does the telling take?",
+  "tone.i11.why": "it sounds like instructions, and then “sit down and wait” makes a riddle of them",
+  "tone.i12": "which tone does the telling take?",
+  "tone.i12.why": "“What a day!”, “even” and the exclamation marks overflow",
+  "tone.i13": "which tone does the telling take?",
+  "tone.i13.why": "“no longer say anything” tells what became of the villages",
+  "tone.i14": "which tone does the telling take?",
+  "tone.i14.why": "“Archaeologists” makes a dig out of the mess",
+  "tone.i15": "which tone does the telling take?",
+  "tone.i15.why": "“breathe” and “You know more” speak to somebody in a fright",
+  "tone.i16": "which tone does the telling take?",
+  "tone.i16.why": "The tears are the prince’s. The telling sets a cushion beside them, and that makes them small.",
+  "tone.i17": "which tone does the telling take?",
+  "tone.i17.why": "“any more” turns a calm picture into a loss",
+  "tone.i18": "which tone does the telling take?",
+  "tone.i18.why": "“Ever” and “everything” are far too big for a cold.",
+  "tone.i19": "which tone does the telling take?",
+  "tone.i19.why": "“One learns to be careful” is the voice of experience",
+  "tone.i20": "which tone does the telling take?",
+  "tone.i20.why": "After “no money” and “no coal”, the tulips are useless and lovely, and so is Aunt Bee.",
+  "tone.i21": "which tone does the telling take?",
+  "tone.i21.why": "“The hospital is quite near” takes back the “Certainly”",
+  "tone.i22": "which tone does the telling take?",
+  "tone.i22.why": "“They left us” sounds like a gift, but all that is left is snow.",
+  "tone.i23": "which tone does the telling take?",
+  "tone.i23.why": "“Behold” belongs to great deeds, not to a sock",
+  "tone.i24": "which tone does the telling take?",
+  "tone.i24.why": "“Come” is said three times, and “do not tell anyone” guards the place like a treasure.",
+  "tone.i25": "which tone does the telling take?",
+  "tone.i25.why": "It is told as calmly as a manual, and that is why the missing roof is funny.",
+  "tone.i26": "which tone does the telling take?",
+  "tone.i26.why": "the telling counts how often she says it, and to whom",
+  "tone.i27": "which tone does the telling take?",
+  "tone.i27.why": "“No” and “then come and say it again” answer an insult",
+  "tone.i28": "which tone does the telling take?",
+  "tone.i28.why": "nobody has to explain rain to a farmer",
+  "tone.i29": "which tone does the telling take?",
+  "tone.i29.why": "“I remember” and “always be nine” look back with longing",
+  "tone.i30": "which tone does the telling take?",
+  "tone.i30.why": "“We regret to inform you” is office language, and a goat does not belong in it.",
+  "apart.w1": "The one who makes fun here is the narrator.",
+  "apart.w2": "“described as coolly” is about the way of telling",
+  "apart.w3": "the respect is in the sentences",
+  "apart.w4": "“Told without one loud word” is about the voice of the telling.",
+  "apart.w5": "“The voice” is the voice of the telling, and it changes.",
+  "apart.w6": "“spoken of as warmly” is what the narrator does",
+  "apart.w7": "the wink belongs to the one who chooses the words",
+  "apart.w8": "It is the text that praises, and the irony is in its words.",
+  "apart.w9": "“Sounds” is about the way the report is written.",
+  "apart.w10": "smiling at them is done by the telling",
+  "apart.w11": "the mayor is a person in the story",
+  "apart.w12": "the anger is Ida’s",
+  "apart.w13": "The grandmother is the one who despises, inside the story.",
+  "apart.w14": "the shame is the soldier’s",
+  "apart.w15": "the captain loses it, not the reader",
+  "apart.w16": "the pity is the thief’s",
+  "apart.w17": "Uncle Bo sits at the table in the story",
+  "apart.w18": "the king is part of the story",
+  "apart.w19": "the calm is the driver’s, and he is in the story",
+  "apart.w20": "the children in the book laugh, not the narrator",
+  "apart.w21": "“Made me uneasy” is said by somebody who reads.",
+  "apart.w22": "“You” is the reader",
+  "apart.w23": "you, who read, hold your breath",
+  "apart.w24": "The tears are those of a reader.",
+  "apart.w25": "“You” is the one who reads, and the chill is what you feel.",
+  "apart.w26": "the class has read it",
+  "apart.w27": "the hunger comes from reading",
+  "apart.w28": "“when you read it” names the reader",
+  "apart.w29": "laughing and guilt are the reader’s",
+  "apart.w30": "“Leaves one with a feeling” tells of the effect on a reader.",
+  "apart": "a sentence about a story: whose attitude or feeling is it about?",
+  "apart.t": "it speaks of how the narrator tells it",
+  "apart.c": "it speaks of somebody inside the story",
+  "apart.m": "it speaks of the effect on somebody who reads"
+ }
+}

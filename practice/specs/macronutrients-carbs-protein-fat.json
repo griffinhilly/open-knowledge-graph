@@ -1,0 +1,697 @@
+{
+ "topic": "macronutrients-carbs-protein-fat",
+ "learner": "self",
+ "understand": {
+  "three": "carbohydrate, protein and fat: the three kinds of stuff that food holds in grams, not in tiny traces",
+  "jobs": "carbohydrate: mostly fuel, and fiber for the gut; protein: building and repair, enzymes, defense; fat: stored fuel, membranes around cells, padding, a carrier for vitamins A, D, E and K",
+  "mixed": "most foods hold two or three of them, and water",
+  "blocks": "protein is made of amino acids; some have to come from food; beans, grains, nuts, eggs, milk, fish or meat can bring them, plants too in a mix",
+  "energy": "all three can give energy; fat holds more than twice as much per gram",
+  "words": "none of the three is good or bad; how much somebody needs differs, and doctors help where an illness changes it",
+  "custom": "people leave out foods for reasons of faith, allergy, illness or conscience; other foods can bring the same stuff"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells from a clue which of the three is meant"
+  },
+  "table": {
+   "claim": "explain",
+   "does": "tells what a row of numbers shows and what it does not"
+  },
+  "spot": {
+   "claim": "transfer",
+   "does": "uses a grease spot as a test and knows its limits"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "finds the wrong step in a saying about food"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "gives-all-energy-to-carbs": {
+   "looks": "takes every clue about energy for carbohydrate",
+   "suggests": "has learned that it is the quick fuel",
+   "next": "ask: which of the three holds the most per gram?"
+  },
+  "takes-building-for-fat": {
+   "looks": "gives building jobs to fat, or fat’s jobs to protein",
+   "suggests": "both are found in the body itself",
+   "next": "ask: is it built from amino acids?"
+  },
+  "reads-the-wrong-column": {
+   "looks": "reads a number from another column",
+   "suggests": "three numbers stand close together",
+   "next": "put a finger on the word first, then on the number"
+  },
+  "reads-more-than-is-there": {
+   "looks": "takes a claim for shown that the row does not speak about",
+   "suggests": "may know it from elsewhere, or like it",
+   "next": "ask: which number says that?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-three",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "job",
+    "groups": {
+     "c": "carbohydrate",
+     "p": "protein",
+     "f": "fat"
+    },
+    "items": [
+     {
+      "t": "Starch in rice belongs to it.",
+      "g": "c"
+     },
+     {
+      "t": "It is broken down to glucose.",
+      "g": "c"
+     },
+     {
+      "t": "Lactose in milk is one.",
+      "g": "c",
+      "w": "w1"
+     },
+     {
+      "t": "Fiber belongs to it.",
+      "g": "c",
+      "w": "w2"
+     },
+     {
+      "t": "The liver stores a little of it for the hours between meals.",
+      "g": "c"
+     },
+     {
+      "t": "Table sugar is nothing else.",
+      "g": "c"
+     },
+     {
+      "t": "Potatoes hold most of theirs as starch.",
+      "g": "c"
+     },
+     {
+      "t": "Bread begins to taste sweet when you chew it long.",
+      "g": "c"
+     },
+     {
+      "t": "Plants make it from air, water and light.",
+      "g": "c",
+      "w": "w3"
+     },
+     {
+      "t": "Paper and cotton are made of one kind of it.",
+      "g": "c"
+     },
+     {
+      "t": "The sweet taste of a ripe pear comes from it.",
+      "g": "c"
+     },
+     {
+      "t": "It is made of amino acids.",
+      "g": "p",
+      "e": {
+       "f": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "Hair and nails consist mostly of it.",
+      "g": "p",
+      "e": {
+       "f": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "The stuff in blood that carries oxygen is one.",
+      "g": "p",
+      "e": {
+       "f": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "Antibodies are made of it.",
+      "g": "p",
+      "e": {
+       "f": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "Enzymes, which break down food, are made of it.",
+      "g": "p",
+      "e": {
+       "f": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "It is nearly all that egg white holds besides water.",
+      "g": "p",
+      "e": {
+       "f": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "Tofu and lentils are rich in it.",
+      "g": "p",
+      "e": {
+       "f": "takes-building-for-fat"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Muscle is built with it.",
+      "g": "p",
+      "e": {
+       "f": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "It always contains nitrogen.",
+      "g": "p",
+      "e": {
+       "f": "takes-building-for-fat"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Nine of its twenty building blocks have to come from food.",
+      "g": "p",
+      "e": {
+       "f": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "Gluten in wheat is one.",
+      "g": "p",
+      "e": {
+       "f": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "It holds the most energy per gram.",
+      "g": "f",
+      "e": {
+       "c": "gives-all-energy-to-carbs",
+       "p": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "It helps the body to take up vitamin D.",
+      "g": "f",
+      "e": {
+       "c": "gives-all-energy-to-carbs",
+       "p": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "Olive oil is nothing else.",
+      "g": "f",
+      "e": {
+       "c": "gives-all-energy-to-carbs",
+       "p": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "It floats on soup in little round eyes.",
+      "g": "f",
+      "e": {
+       "c": "gives-all-energy-to-carbs",
+       "p": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "It leaves a see-through spot on paper.",
+      "g": "f",
+      "e": {
+       "c": "gives-all-energy-to-carbs",
+       "p": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "A layer of it under the skin keeps warmth in.",
+      "g": "f",
+      "e": {
+       "c": "gives-all-energy-to-carbs",
+       "p": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "It pads the kidneys.",
+      "g": "f",
+      "e": {
+       "c": "gives-all-energy-to-carbs",
+       "p": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "The thin skin around each cell (the membrane) is built with it.",
+      "g": "f",
+      "e": {
+       "c": "gives-all-energy-to-carbs",
+       "p": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "Butter is mostly this.",
+      "g": "f",
+      "e": {
+       "c": "gives-all-energy-to-carbs",
+       "p": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "It is called saturated or unsaturated.",
+      "g": "f",
+      "e": {
+       "c": "gives-all-energy-to-carbs",
+       "p": "takes-building-for-fat"
+      }
+     },
+     {
+      "t": "Walnuts and olives are rich in it.",
+      "g": "f",
+      "e": {
+       "c": "gives-all-energy-to-carbs",
+       "p": "takes-building-for-fat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-row-say",
+   "can": "table",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "table",
+    "groups": {
+     "y": "yes, the row shows it",
+     "n": "no, the row shows the opposite",
+     "o": "the row does not tell"
+    },
+    "items": [
+     {
+      "t": "Cooked lentils, 100 g\ncarbohydrate 20 g, protein 9 g, fat 0.4 g\n“Protein comes before fat here.”",
+      "g": "y",
+      "e": {
+       "n": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Cooked white rice, 100 g\ncarbohydrate 28 g, protein 3 g, fat 0.3 g\n“It has far more carbohydrate than protein.”",
+      "g": "y",
+      "e": {
+       "n": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Whole milk, 100 g\ncarbohydrate 5 g, protein 3 g, fat 3.3 g\n“Its three numbers together are far below 100 g.”",
+      "g": "y",
+      "e": {
+       "n": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Boiled egg, 100 g\ncarbohydrate 1 g, protein 13 g, fat 11 g\n“There is almost no carbohydrate in it.”",
+      "g": "y",
+      "e": {
+       "n": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Avocado, 100 g\ncarbohydrate 9 g, protein 2 g, fat 15 g\n“Fat is its largest part of the three.”",
+      "g": "y",
+      "e": {
+       "n": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "White bread, 100 g\ncarbohydrate 49 g, protein 9 g, fat 3 g\n“More than half of the three together is carbohydrate.”",
+      "g": "y",
+      "e": {
+       "n": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Firm tofu, 100 g\ncarbohydrate 3 g, protein 17 g, fat 9 g\n“Protein beats carbohydrate by far.”",
+      "g": "y",
+      "e": {
+       "n": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Olive oil, 100 g\ncarbohydrate 0 g, protein 0 g, fat 100 g\n“Only one of the three is in it.”",
+      "g": "y",
+      "e": {
+       "n": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Cooked lentils, 100 g\ncarbohydrate 20 g, protein 9 g, fat 0.4 g\n“Protein is missing.”",
+      "g": "n",
+      "e": {
+       "y": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Cooked white rice, 100 g\ncarbohydrate 28 g, protein 3 g, fat 0.3 g\n“Fat and carbohydrate are equal.”",
+      "g": "n",
+      "e": {
+       "y": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Whole milk, 100 g\ncarbohydrate 5 g, protein 3 g, fat 3.3 g\n“It has no fat.”",
+      "g": "n",
+      "e": {
+       "y": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Boiled egg, 100 g\ncarbohydrate 1 g, protein 13 g, fat 11 g\n“Carbohydrate is its largest part.”",
+      "g": "n",
+      "e": {
+       "y": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Avocado, 100 g\ncarbohydrate 9 g, protein 2 g, fat 15 g\n“Protein is its largest part.”",
+      "g": "n",
+      "e": {
+       "y": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "White bread, 100 g\ncarbohydrate 49 g, protein 9 g, fat 3 g\n“Most of it is protein.”",
+      "g": "n",
+      "e": {
+       "y": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Firm tofu, 100 g\ncarbohydrate 3 g, protein 17 g, fat 9 g\n“Carbohydrate is missing altogether.”",
+      "g": "n",
+      "e": {
+       "y": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Olive oil, 100 g\ncarbohydrate 0 g, protein 0 g, fat 100 g\n“A little protein is in it.”",
+      "g": "n",
+      "e": {
+       "y": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "Cooked lentils, 100 g\ncarbohydrate 20 g, protein 9 g, fat 0.4 g\n“Iron is plentiful in it.”",
+      "g": "o",
+      "e": {
+       "y": "reads-more-than-is-there",
+       "n": "reads-more-than-is-there"
+      }
+     },
+     {
+      "t": "Cooked white rice, 100 g\ncarbohydrate 28 g, protein 3 g, fat 0.3 g\n“It tastes better than brown rice.”",
+      "g": "o",
+      "e": {
+       "y": "reads-more-than-is-there",
+       "n": "reads-more-than-is-there"
+      }
+     },
+     {
+      "t": "Whole milk, 100 g\ncarbohydrate 5 g, protein 3 g, fat 3.3 g\n“Everybody can digest it well.”",
+      "g": "o",
+      "e": {
+       "y": "reads-more-than-is-there",
+       "n": "reads-more-than-is-there"
+      }
+     },
+     {
+      "t": "Boiled egg, 100 g\ncarbohydrate 1 g, protein 13 g, fat 11 g\n“It comes from a small farm.”",
+      "g": "o",
+      "e": {
+       "y": "reads-more-than-is-there",
+       "n": "reads-more-than-is-there"
+      }
+     },
+     {
+      "t": "Avocado, 100 g\ncarbohydrate 9 g, protein 2 g, fat 15 g\n“It is the best food for lunch.”",
+      "g": "o",
+      "e": {
+       "y": "reads-more-than-is-there",
+       "n": "reads-more-than-is-there"
+      }
+     },
+     {
+      "t": "White bread, 100 g\ncarbohydrate 49 g, protein 9 g, fat 3 g\n“It is cheap.”",
+      "g": "o",
+      "e": {
+       "y": "reads-more-than-is-there",
+       "n": "reads-more-than-is-there"
+      }
+     },
+     {
+      "t": "Firm tofu, 100 g\ncarbohydrate 3 g, protein 17 g, fat 9 g\n“It is good for everybody.”",
+      "g": "o",
+      "e": {
+       "y": "reads-more-than-is-there",
+       "n": "reads-more-than-is-there"
+      }
+     },
+     {
+      "t": "Olive oil, 100 g\ncarbohydrate 0 g, protein 0 g, fat 100 g\n“It is better than butter.”",
+      "g": "o",
+      "e": {
+       "y": "reads-more-than-is-there",
+       "n": "reads-more-than-is-there"
+      }
+     },
+     {
+      "t": "An invented soup, 100 g\ncarbohydrate 8 g, protein 4 g, fat 2 g\n“It has twice as much protein as fat.”",
+      "g": "y",
+      "e": {
+       "n": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "An invented soup, 100 g\ncarbohydrate 8 g, protein 4 g, fat 2 g\n“Fat is its largest part of the three.”",
+      "g": "n",
+      "e": {
+       "y": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "An invented soup, 100 g\ncarbohydrate 8 g, protein 4 g, fat 2 g\n“There is a lot of salt in it.”",
+      "g": "o",
+      "e": {
+       "y": "reads-more-than-is-there",
+       "n": "reads-more-than-is-there"
+      }
+     },
+     {
+      "t": "An invented cracker, 100 g\ncarbohydrate 60 g, protein 10 g, fat 20 g\n“Carbohydrate is twice the other two together.”",
+      "g": "y",
+      "e": {
+       "n": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "An invented cracker, 100 g\ncarbohydrate 60 g, protein 10 g, fat 20 g\n“It has more protein than fat.”",
+      "g": "n",
+      "e": {
+       "y": "reads-the-wrong-column",
+       "o": "reads-the-wrong-column"
+      }
+     },
+     {
+      "t": "An invented cracker, 100 g\ncarbohydrate 60 g, protein 10 g, fat 20 g\n“Children like it.”",
+      "g": "o",
+      "e": {
+       "y": "reads-more-than-is-there",
+       "n": "reads-more-than-is-there"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-spot-on-the-paper",
+   "can": "spot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a drop of cooking oil",
+      "b": "a drop of water",
+      "r": "at first both let light through; when they are dry, only the oil spot still does"
+     },
+     {
+      "a": "a crumb of cheese",
+      "b": "a slice of cucumber",
+      "r": "the cheese leaves a lasting spot; the cucumber spot dries and is gone"
+     },
+     {
+      "a": "a bit of butter or margarine",
+      "b": "a bit of jam",
+      "r": "the butter spot lets light through; jam sticks and colors, but gives no clear window"
+     }
+    ]
+   },
+   "materials": "thin plain paper, a pencil, {a}, {b}; a window in daylight",
+   "setup": "draw two circles on the paper and label them | put {a} into one, {b} into the other | wait until both look dry, up to an hour, and wipe off what is left",
+   "ask": "before you look: which one will still let light through, and why? | hold the paper up to a bright window, not toward the sun | usually: {r} | why does the spot stay? water goes off into the air, fat does not | now find the limits: what can this test not tell? it does not tell how much fat, nor whether there is protein or sugar | plan a test that would compare two kinds of cheese fairly",
+   "watch": [
+    {
+     "see": "you waited until the water was dry",
+     "means": "then the test speaks about fat",
+     "next": "next, think: what would you have concluded after one minute?"
+    },
+    {
+     "see": "there is no spot, though the food holds fat",
+     "means": "there may be too little, or it is locked in",
+     "next": "next, press it longer or crush it; then write “not shown”, and not “no fat”"
+    },
+    {
+     "see": "you say: a spot means that the food is bad",
+     "means": "the spot tells of fat, and the body needs fat",
+     "next": "next, name two jobs of fat"
+    },
+    {
+     "see": "no such food in the house, or you do not handle it",
+     "means": "nothing is lost",
+     "next": "use the two drops, water and oil, or explain the test on paper"
+    }
+   ],
+   "safety": "only foods that nobody near is allergic to; no nuts at school | what was on the paper is not eaten; paper away from lamps and heat; wipe up oil on the floor at once: it is slippery | never look at the sun"
+  },
+  {
+   "id": "sayings-about-food",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Fat in food is bad.",
+      "a": "the body needs some: for the membranes around cells and to take up vitamins A, D, E and K; kinds differ: most health offices advise more often unsaturated ones, as in fish, nuts and plant oils"
+     },
+     {
+      "s": "Carbohydrate is only in sweet things.",
+      "a": "bread, beans, milk and carrots hold it; starch and fiber do not taste sweet"
+     },
+     {
+      "s": "Without meat there is no protein.",
+      "a": "beans, lentils, tofu, nuts, grains, eggs and milk bring it; plant foods in a mix bring all building blocks"
+     },
+     {
+      "s": "The more protein, the more muscle.",
+      "a": "muscle grows when it is used and has enough of everything; extra protein is used as fuel or stored; powders are not needed, and a doctor should be asked first"
+     },
+     {
+      "s": "Natural sugar in fruit is another thing than sugar.",
+      "a": "the sugars are the same kinds; what differs is what comes with them: water, fiber, vitamins"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a saying: “{s}”",
+   "ask": "what is true in it? | which word makes it false? | find one food or one job in the body that breaks it | compare: {a} | write it again in one true sentence | last: why do such short sayings spread so well?",
+   "watch": [
+    {
+     "see": "you broke it with one good example",
+     "means": "that is all an only or an always needs",
+     "next": "next, find what is true in it, and keep that"
+    },
+    {
+     "see": "you put another only in its place",
+     "means": "that happens fast",
+     "next": "next, look for a food that breaks your new sentence"
+    },
+    {
+     "see": "you say: “My family eats it differently”",
+     "means": "many ways of eating work, with meat and without, with fasting days and without",
+     "next": "next, ask which job of the three is done by which food there"
+    },
+    {
+     "see": "thinking about food makes you anxious, or you are afraid to eat",
+     "means": "that is common, it is not your fault, and it can be treated",
+     "next": "stop the exercise; tell a grown-up you trust and ask a doctor or the school nurse; it need not be bad enough first | faint, chest pain or cannot keep anything down: medical help at once | somebody hurts you: Childhelp 1-800-422-4453, call day or night, or text GO; it all gets too much or you think of hurting yourself: call or text 988 in the US, day or night; danger now: 911; you can do each of these yourself"
+    }
+   ],
+   "safety": "no judging of what anybody eats; nobody leaves out a food because of this card"
+  }
+ ],
+ "left_out": {
+  "how much to eat": "no amounts, no plan, no counting; that depends on the person",
+  "reading labels": "reading-food-labels follows",
+  "vitamins and minerals": "vitamins-and-minerals-basics has them",
+  "your own meals": "never asked"
+ },
+ "sources": [
+  "https://medlineplus.gov/carbohydrates.html",
+  "https://medlineplus.gov/dietaryproteins.html",
+  "https://medlineplus.gov/dietaryfats.html",
+  "https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry",
+  "grams per 100 g of the twelve foods: rounded, from memory of the USDA tables; please check"
+ ],
+ "lines": {
+  "job": "which of the three does the clue belong to?",
+  "job.c": "sugars, starch and fiber are carbohydrate; plants make them, and milk has one too",
+  "job.w1": "sugars, starch and fiber are carbohydrate; plants make them, and milk has one too | lactose is a sugar; not only sweet foods hold carbohydrate",
+  "job.w2": "sugars, starch and fiber are carbohydrate; plants make them, and milk has one too | fiber is one, though the body can hardly break it down",
+  "job.w3": "sugars, starch and fiber are carbohydrate; plants make them, and milk has one too | first of all plants make sugar",
+  "job.p": "protein is a chain of amino acids; it builds, carries, defends and speeds up",
+  "job.w4": "protein is a chain of amino acids; it builds, carries, defends and speeds up | plants bring it too",
+  "job.w5": "protein is a chain of amino acids; it builds, carries, defends and speeds up | the other two do not have to",
+  "job.f": "fats do not mix with water, hold much energy, and carry some vitamins",
+  "table": "read the row. does it show the claim?",
+  "table.y": "the numbers are enough to see it",
+  "table.n": "a number in the row speaks against it",
+  "table.o": "no number in the row speaks about it; it may be true or not"
+ }
+}

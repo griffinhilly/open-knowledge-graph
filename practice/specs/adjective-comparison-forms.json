@@ -1,0 +1,885 @@
+{
+ "topic": "adjective-comparison-forms",
+ "learner": "self",
+ "understand": {
+  "forms": "one beat: -er, -est; three beats or more: more, most; two beats: it depends: happier, more careful; some take both: quieter, more quiet; good, better, best; bad, worse, worst",
+  "once": "school English marks it once: louder, not more louder; Shakespeare wrote doubles, and some kinds of English use them today for weight",
+  "like": "compare like with like: Our winters are colder than those of Peru, not than Peru",
+  "self": "nothing can be taller than itself: taller than any other girl in her class",
+  "than": "a comparison without its second half says little: 20 percent cleaner: than what?",
+  "guides": "the better of two or the best of two; farther or further; more unique: careful writers differ"
+ },
+ "can": {
+  "row": {
+   "claim": "produce",
+   "does": "builds both forms and puts each in its place"
+  },
+  "like": {
+   "claim": "explain",
+   "does": "finds comparisons that do not work"
+  },
+  "ad": {
+   "claim": "transfer",
+   "does": "questions a comparison in an advertisement"
+  },
+  "survey": {
+   "claim": "explain",
+   "does": "finds out how words of two beats behave"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-two-and-many": {
+   "looks": "swaps the two forms",
+   "suggests": "may not look at the than",
+   "next": "the form with than sets one beside another; the needs the end of the row"
+  },
+  "marks-it-twice": {
+   "looks": "marks the comparison twice",
+   "suggests": "may want to make it stronger; usual in some kinds of English",
+   "next": "school writing marks it once; for more strength: much louder"
+  },
+  "builds-a-form-of-its-own": {
+   "looks": "adds -er or -est where English does not",
+   "suggests": "follows the rule for short words",
+   "next": "clap the beats: three or more take more and most"
+  },
+  "knows-what-is-meant": {
+   "looks": "calls it fine because the sense is clear",
+   "suggests": "reads what is meant, as most readers do",
+   "next": "write out both sides: what stands left, what right?"
+  },
+  "overlooks-other": {
+   "looks": "does not see that something is compared with itself",
+   "suggests": "the word other is small and easily missed",
+   "next": "ask: is she herself in that group?"
+  },
+  "sees-a-fault-in-a-right-one": {
+   "looks": "calls a right comparison wrong",
+   "suggests": "may be careful with each than",
+   "next": "write out both sides"
+  },
+  "mixes-the-two-faults": {
+   "looks": "sees a fault, but the other kind",
+   "suggests": "may not have written out both sides yet",
+   "next": "is the first thing part of the second?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-row-two-forms",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "row",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The second hill is ___ than the first, but the view from the third is the ___ of all.",
+      "a": "steeper … best",
+      "no": {
+       "steepest … better": "mixes-two-and-many",
+       "more steeper … most best": "marks-it-twice",
+       "steeper … goodest": "builds-a-form-of-its-own"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Of my five cousins, Ana is the ___, yet she is ___ than her brother.",
+      "a": "youngest … taller",
+      "no": {
+       "younger … tallest": "mixes-two-and-many",
+       "most youngest … more taller": "marks-it-twice",
+       "younger … taller": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The new drum is ___ than the old one and ___ than the trumpet.",
+      "a": "louder … heavier",
+      "no": {
+       "loudest … heaviest": "mixes-two-and-many",
+       "more louder … more heavier": "marks-it-twice",
+       "louder … heaviest": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The ___ joke of all came from the ___ of the nine guests.",
+      "a": "funniest … oldest",
+      "no": {
+       "funnier … older": "mixes-two-and-many",
+       "most funniest … most oldest": "marks-it-twice",
+       "funnier … oldest": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "My bag is ___ than yours, because it holds the ___ book in the library.",
+      "a": "heavier … thickest",
+      "no": {
+       "heaviest … thicker": "mixes-two-and-many",
+       "more heavier … most thickest": "marks-it-twice",
+       "heavier … thicker": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "January was ___ than December, and the ___ day of all came at the end.",
+      "a": "colder … windiest",
+      "no": {
+       "coldest … windier": "mixes-two-and-many",
+       "more colder … most windiest": "marks-it-twice",
+       "coldest … windiest": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Nobody sings a ___ note than Omar, but Mei has the ___ voice of us all.",
+      "a": "lower … clearest",
+      "no": {
+       "lowest … clearer": "mixes-two-and-many",
+       "more lower … most clearest": "marks-it-twice",
+       "lower … clearer": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "This puzzle looks ___ than that one, yet it took us the ___ time of all.",
+      "a": "easier … longest",
+      "no": {
+       "easiest … longer": "mixes-two-and-many",
+       "more easier … most longest": "marks-it-twice",
+       "easiest … longest": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The ___ of all our streets is also the ___ one in town to cross.",
+      "a": "noisiest … most dangerous",
+      "no": {
+       "noisier … more dangerous": "mixes-two-and-many",
+       "most noisiest … most dangerousest": "marks-it-twice",
+       "noisiest … dangerousest": "builds-a-form-of-its-own"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Grandpa’s map is ___ than mine, but mine is ___ than his.",
+      "a": "older … more useful",
+      "no": {
+       "oldest … most useful": "mixes-two-and-many",
+       "more older … more usefuller": "marks-it-twice",
+       "older … usefuller": "builds-a-form-of-its-own"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "That was the ___ film I have ever seen, and the book was even ___.",
+      "a": "most boring … worse",
+      "no": {
+       "more boring … worst": "mixes-two-and-many",
+       "most boring … more worse": "marks-it-twice",
+       "most boring … badder": "builds-a-form-of-its-own"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Her second speech was ___ than her first, and her third was the ___ of the year.",
+      "a": "shorter … most convincing",
+      "no": {
+       "shortest … more convincing": "mixes-two-and-many",
+       "more shorter … most convincingest": "marks-it-twice",
+       "shorter … convincingest": "builds-a-form-of-its-own"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A ___ rope than this one would break, so take the ___ one of all.",
+      "a": "thinner … strongest",
+      "no": {
+       "thinnest … stronger": "mixes-two-and-many",
+       "more thinner … most strongest": "marks-it-twice",
+       "thinner … stronger": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Of the three plans, the first is the ___ and the last is the ___.",
+      "a": "cheapest … worst",
+      "no": {
+       "cheaper … worse": "mixes-two-and-many",
+       "most cheapest … most worst": "marks-it-twice",
+       "cheapest … baddest": "builds-a-form-of-its-own"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The lake is ___ here than at the pier, and it is ___ than the river too.",
+      "a": "deeper … colder",
+      "no": {
+       "deepest … coldest": "mixes-two-and-many",
+       "more deeper … more colder": "marks-it-twice",
+       "deeper … coldest": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The ___ of all the players is also ___ than everybody thinks.",
+      "a": "fastest … more nervous",
+      "no": {
+       "faster … most nervous": "mixes-two-and-many",
+       "most fastest … more nervous": "marks-it-twice",
+       "faster … more nervous": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "This chair is ___ than the sofa, though it is the ___ thing in the shop.",
+      "a": "more comfortable … cheapest",
+      "no": {
+       "most comfortable … cheaper": "mixes-two-and-many",
+       "more comfortabler … most cheapest": "marks-it-twice",
+       "comfortabler … cheapest": "builds-a-form-of-its-own"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "My handwriting is ___ than it was last year, but Zara’s is still the ___ in our school.",
+      "a": "neater … most beautiful",
+      "no": {
+       "neatest … more beautiful": "mixes-two-and-many",
+       "more neater … most beautifullest": "marks-it-twice",
+       "neater … beautifullest": "builds-a-form-of-its-own"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Of the six goats, the ___ one got the ___ share of all.",
+      "a": "greediest … biggest",
+      "no": {
+       "greedier … bigger": "mixes-two-and-many",
+       "most greediest … most biggest": "marks-it-twice",
+       "greediest … bigger": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The story is ___ than its title, and the last chapter is the ___ of all.",
+      "a": "more interesting … best",
+      "no": {
+       "most interesting … better": "mixes-two-and-many",
+       "more interestinger … most best": "marks-it-twice",
+       "interestinger … goodest": "builds-a-form-of-its-own"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Is the red hat ___ than the green one, or is it only the ___ hat in the shop?",
+      "a": "uglier … most expensive",
+      "no": {
+       "ugliest … more expensive": "mixes-two-and-many",
+       "more uglier … most expensivest": "marks-it-twice",
+       "uglier … expensivest": "builds-a-form-of-its-own"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The coast road is ___ than the hill road, but it has the ___ bends of all.",
+      "a": "longer … sharpest",
+      "no": {
+       "longest … sharper": "mixes-two-and-many",
+       "more longer … most sharpest": "marks-it-twice",
+       "longest … sharpest": "mixes-two-and-many"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The plums are ___ than last year’s, but the pears are the ___ in ten years.",
+      "a": "sweeter … worst",
+      "no": {
+       "sweetest … worse": "mixes-two-and-many",
+       "more sweeter … most worst": "marks-it-twice",
+       "sweeter … baddest": "builds-a-form-of-its-own"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The first hour was the ___ of the whole trip, but the food was even ___.",
+      "a": "most difficult … worse",
+      "no": {
+       "more difficult … worst": "mixes-two-and-many",
+       "most difficultest … more worse": "marks-it-twice",
+       "difficultest … badder": "builds-a-form-of-its-own"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-set-beside-what",
+   "can": "like",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "like",
+    "groups": {
+     "k": "it works",
+     "u": "two different kinds of things are compared",
+     "s": "something is compared with itself"
+    },
+    "items": [
+     {
+      "t": "Our winters are colder than those of Peru, where my cousin lives.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "Ana is taller than any other girl in her class.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "Leo’s handwriting is clearer than mine, even when he is in a hurry.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "The new bridge is wider than the old one.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "My soup is saltier than Grandma’s, though I used her recipe.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "This river is longer than any other river in the country.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "The voice of the owl is deeper than that of the dove.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "She swims faster than anybody else on her team.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "The rents here are lower than those in the city.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "Omar’s jokes are worse than his uncle’s.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "Mars is smaller than the earth.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "The ears of a rabbit are longer than a mouse’s.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "Our school is older than all the other schools in town.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "It is easier to swim than to dive.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "Mei’s bike is lighter than her brother’s.",
+      "g": "k",
+      "e": {
+       "u": "sees-a-fault-in-a-right-one",
+       "s": "sees-a-fault-in-a-right-one"
+      }
+     },
+     {
+      "t": "Our winters are colder than Peru.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "Leo’s handwriting is clearer than me, even when he is in a hurry.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "My soup is saltier than Grandma, though I used her recipe.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "The voice of the owl is deeper than the dove.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "The rents here are lower than the city.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "Omar’s jokes are worse than his uncle, and he tells them twice.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "The ears of a rabbit are longer than a mouse.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "Mei’s bike is lighter than her brother.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "The streets of our town are narrower than your town.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "The price of plums at our market is higher than apples.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "His shoes are bigger than his father.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "The songs of this band are shorter than the other band.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "The stairs of the tower are steeper than the castle.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "The population of Lima is larger than Rome.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "The teeth of a shark are sharper than a dog.",
+      "g": "u",
+      "e": {
+       "k": "knows-what-is-meant",
+       "s": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "Ana, who is in class 7, is taller than anyone in class 7.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "This river is longer than any river on earth.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "Rosa is on our team and swims faster than all of our team.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "Our school is older than all the schools in our town.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "My uncle is louder than everybody in his own family.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "This goat is greedier than any goat in the world.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "Lake Blue is deeper than any lake on earth, said its owner.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "The oak in our yard is older than every tree in our yard.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "Kofi plays better than anybody in his own band.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "Our cat is lazier than all the cats on our street.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "This plum is sweeter than any plum on earth.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "Sunday is quieter than any day of the week.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "The last chapter is better than every chapter in the book.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "Noor is older than all the children of her parents.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     },
+     {
+      "t": "December is darker than any month of our year.",
+      "g": "s",
+      "e": {
+       "k": "overlooks-other",
+       "u": "mixes-the-two-faults"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "than-what",
+   "can": "ad",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Now 30 percent fresher!",
+      "q": "fresher than what? how do you measure fresh?",
+      "h": "fresher than last month’s bread, perhaps"
+     },
+     {
+      "a": "Our batteries last longer.",
+      "q": "longer than which ones? in what device?",
+      "h": "longer than our own old ones, perhaps"
+     },
+     {
+      "a": "The best soup in town.",
+      "q": "who tasted all of them? who decided?",
+      "h": "an opinion that nobody can prove"
+     },
+     {
+      "a": "Up to 50 percent quieter.",
+      "q": "up to: how much at the usual speed? quieter than what?",
+      "h": "half as loud in one single test, perhaps"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an advertisement says: {a}",
+   "ask": "write down what is missing: {q} | what may be true at the least: {h} | write the honest version: with than, with a number, and with the way it was measured; make up the facts and say so | then find two real comparisons on a package, a poster or in a newspaper and ask the same questions | is something false in the first version, or only left out? discuss it, or write two sentences",
+   "watch": [
+    {
+     "see": "says that advertisements always lie",
+     "means": "often nothing in them is false; a half is missing",
+     "next": "ask: which sentence could you prove wrong?"
+    },
+    {
+     "see": "the honest version still has no than",
+     "means": "the usual gap",
+     "next": "ask: beside what?"
+    },
+    {
+     "see": "thinks 50 percent quieter is easy to measure",
+     "means": "loudness is a hard thing to put in percent",
+     "next": "ask how one would do it"
+    },
+    {
+     "see": "finds a comparison that is complete",
+     "means": "good find",
+     "next": "ask who measured it"
+    }
+   ],
+   "safety": "use packages and posters that are at hand; buy nothing for it"
+  },
+  {
+   "id": "two-beats-two-ways",
+   "can": "survey",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "quiet, clever, narrow, simple, polite",
+      "n": "both ways are in good dictionaries: quieter and more quiet, politer and more polite"
+     },
+     {
+      "w": "happy, noisy, ugly, early, lazy",
+      "n": "words in -y mostly take -er: happier; more happy is rarer but it exists"
+     },
+     {
+      "w": "careful, useful, boring, famous, modern",
+      "n": "these mostly take more: more careful, more boring"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "five words of two beats: {w}",
+   "ask": "write down for each what you would say yourself before you ask anybody | ask three people, in a sentence such as: this one is ... than that one; do not say what you expect | look each word up in a dictionary | what is known: {n} | write a rule for two-beat words that says mostly, and name one word that does not obey | also collect: do people say the best of two or the better of two? school books often ask for better; in everyday English best is common, and both are old",
+   "watch": [
+    {
+     "see": "people give different answers",
+     "means": "that is a result, not a failure",
+     "next": "write down the numbers"
+    },
+    {
+     "see": "somebody says more quieter",
+     "means": "marks it twice, which some kinds of English do for weight",
+     "next": "note it as heard; no correcting"
+    },
+    {
+     "see": "the rule has no exception",
+     "means": "look again at the list",
+     "next": "try clever, stupid, tired"
+    },
+    {
+     "see": "finds a word that nobody would compare",
+     "means": "such as wooden or weekly",
+     "next": "ask why"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "better or best of two; farther or further; more unique": "guides differ; told, not scored",
+  "words of two beats that take both forms": "not in the game; card only",
+  "as big as": "neighbors for younger learners"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Comparison_(grammar)"
+ ],
+ "lines": {
+  "row.i1": "which two forms fit, in school English?",
+  "row.i2": "which two forms fit, in school English?",
+  "row.i3": "which two forms fit, in school English?",
+  "row.i4": "which two forms fit, in school English?",
+  "row.i5": "which two forms fit, in school English?",
+  "row.i6": "which two forms fit, in school English?",
+  "row.i7": "which two forms fit, in school English?",
+  "row.i8": "which two forms fit, in school English?",
+  "row.i9": "which two forms fit, in school English?",
+  "row.i10": "which two forms fit, in school English?",
+  "row.i11": "which two forms fit, in school English?",
+  "row.i12": "which two forms fit, in school English?",
+  "row.i13": "which two forms fit, in school English?",
+  "row.i14": "which two forms fit, in school English?",
+  "row.i15": "which two forms fit, in school English?",
+  "row.i16": "which two forms fit, in school English?",
+  "row.i17": "which two forms fit, in school English?",
+  "row.i18": "which two forms fit, in school English?",
+  "row.i19": "which two forms fit, in school English?",
+  "row.i20": "which two forms fit, in school English?",
+  "row.i21": "which two forms fit, in school English?",
+  "row.i22": "which two forms fit, in school English?",
+  "row.i23": "which two forms fit, in school English?",
+  "row.i24": "which two forms fit, in school English?",
+  "like": "take each word exactly: does the comparison work?",
+  "like.k": "left and right are of the same kind, and nothing is compared with itself",
+  "like.u": "write out both sides: a part or a sound or a price stands on one side, and a whole person, place or thing on the other",
+  "like.s": "the first one belongs to the group on the right; the word other or else is missing",
+  "row.i1.why": "“Than” sets one hill beside another: “steeper.” “Of all” asks for the end of the row: “best.”",
+  "row.i2.why": "Ana stands at the end of a row of five: “youngest.” Then “than” sets her beside one person: “taller.”",
+  "row.i3.why": "“Than” stands behind both gaps, so both take the comparative.",
+  "row.i4.why": "Both gaps name the end of a row, one of jokes and one of guests.",
+  "row.i5.why": "Two bags are compared: “heavier.” One book is picked out of a whole library: “thickest.”",
+  "row.i6.why": "Two months stand side by side: “colder.” One day stands out from all: “windiest.”",
+  "row.i7.why": "“Than Omar” asks for “lower.” “Of us all” asks for “clearest.”",
+  "row.i8.why": "“Than that one” compares two puzzles: “easier.” “Of all” names the end of the row: “longest.”",
+  "row.i9.why": "One street is picked out of all, both times. “Dangerous” is long, so it takes “most.”",
+  "row.i10.why": "Two maps are compared twice. “Old” takes “-er,” and “useful” mostly takes “more.”",
+  "row.i11.why": "“I have ever seen” takes in all films: “most boring.” “Even” sets the book beside the film: “worse.”",
+  "row.i12.why": "Two speeches are compared first: “shorter.” Then one is picked out of a whole year: “most convincing.”",
+  "row.i13.why": "“Than this one” asks for “thinner.” “Of all” asks for “strongest.”",
+  "row.i14.why": "Three plans make a row, and each gap names one end of it. “Bad” has a form of its own: “worst.”",
+  "row.i15.why": "Each gap has its own “than,” so both take the comparative.",
+  "row.i16.why": "“Of all the players” asks for “fastest.” “Than everybody thinks” asks for “more nervous.”",
+  "row.i17.why": "Chair and sofa are two: “more comfortable.” The whole shop is a row: “cheapest.”",
+  "row.i18.why": "Now is set beside last year: “neater.” Zara’s stands out from a whole school: “most beautiful.”",
+  "row.i19.why": "Six goats and all the shares are two rows. Each gap names the end of one.",
+  "row.i20.why": "Story and title are two things: “more interesting.” The chapters are a row: “best.”",
+  "row.i21.why": "Two hats are compared first: “uglier.” Then one is picked out of the whole shop: “most expensive.”",
+  "row.i22.why": "Two roads stand side by side: “longer.” The bends are a row, and these stand at its end: “sharpest.”",
+  "row.i23.why": "This year is set beside last year: “sweeter.” Ten years make a row: “worst.”",
+  "row.i24.why": "One hour is picked out of a whole trip: “most difficult.” “Even” sets the food beside it: “worse.”"
+ }
+}

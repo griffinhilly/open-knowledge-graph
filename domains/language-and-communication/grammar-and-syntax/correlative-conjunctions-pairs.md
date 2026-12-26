@@ -22,59 +22,89 @@ status: validated
 # Correlative Conjunctions: Paired Connectors
 
 ## Core Idea
-Correlative conjunctions are pairs of conjunctions that work together to join parallel words or phrases: both...and, either...or, neither...nor, not only...but also. The key rule is that whatever grammatical structure comes after the first part of the pair must have the same structure after the second part. For example: 'Both Mary and John are coming' (both noun and noun) or 'She not only sang but also danced' (both past tense verb and past tense verb).
+Some conjunctions, joining words, work in pairs, called correlative conjunctions. Examples are “both … and,” “either … or,” “neither … nor” and “not only … but also.” With “both … and,” each of the two is so, and with “neither … nor,” neither of the two is. “Either … or” means one of them, or at least one. “Not only … but also” gives more weight to the second. The parts after the two words have the same form: “She both sings and dances.”
 
 ## How It's Best Learned
-Present correlative conjunction pairs with their meanings and functions. Use parallel sentence structures to demonstrate correct pairing. Compare correct and incorrect examples to highlight the parallelism requirement.
+1. Write two short sentences: “The soup is hot. The soup is good.”
+2. Ask how many of them are true: both, one or none.
+3. Choose the pair: “both … and,” “either … or” or “neither … nor.”
+4. Join them and cross out what is said twice.
+5. Check the form. What follows the first word, and what follows the second?
+6. If you want more weight on the second, use “not only … but also.” At the front it needs the order of a question: “Not only is the soup hot, but it is also good.”
+
+If you are stuck, put the two parts under one another and read only their first words.
 
 ## Common Misconceptions
-Students often break the parallelism rule, using different grammatical structures after each element ('Both a book and writing stories' instead of 'Both reading books and writing stories'). They may not recognize correlative pairs as requiring parallel structure. Some confuse when to use 'either...or' versus 'neither...nor'.
+- You think that “either … or” always means “not both.” Often it does, but a rule should say so: “but not both.”
+- You use “or” after “neither.” School English has “neither … nor.”
+- You put a second no beside “neither,” as in “we did not see neither.” In school English one negative does it. Many languages, and many kinds of English, use two.
+- You write “Not only she sang.” At the front it is “Not only did she sing.”
+- You think that the parts must be of the same length. Only their form must match: “both small and full of old lamps.”
 
 ## Questions
 
 ```yaml
-- question: "Which of the following sentences correctly uses a correlative conjunction pair?"
+- question: "Which sentence has a pair with the wrong partner?"
   type: multiple-choice
   options:
-    - "She not only runs marathons but also is a dedicated swimmer."
-    - "She not only runs marathons but also swims competitively."
-    - "Both quickly and with great accuracy, she finished the task."
-    - "Neither the speed or the accuracy of his work was impressive."
-  answer: 1
-  explanation: "Option B is correct because 'not only' and 'but also' are each followed by a verb phrase: 'runs marathons' and 'swims competitively' — both are simple present-tense verbs with objects. Option A breaks parallelism: 'runs marathons' (verb phrase) vs. 'is a dedicated swimmer' (linking verb + noun phrase). Option C mixes an adverb ('quickly') with a prepositional phrase ('with great accuracy'). Option D uses 'or' instead of 'nor' — the correct pair is 'neither...nor'."
+    - "Either we walk or we take the bus."
+    - "Neither the cat nor the dog heard me."
+    - "Both the cat or the dog heard me."
+    - "She not only runs but also swims."
+  answer: 2
+  explanation: "“Both” goes with “and.” With “or,” the reader does not know if one or two heard me."
 
-- question: "What is the key difference in meaning between 'both...and' and 'neither...nor'?"
+- question: "“Either Mei or Omar has the key, and Omar does not have it.” What follows?"
   type: multiple-choice
   options:
-    - "Both...and joins nouns; neither...nor joins verbs"
-    - "Both...and affirms both elements; neither...nor denies both elements simultaneously"
-    - "Both...and requires parallel structure; neither...nor does not"
-    - "Both...and is formal; neither...nor is informal"
-  answer: 1
-  explanation: "The meaning distinction is crucial: 'both...and' is additive — it asserts that both elements are true or apply ('Both Maria and John are present'). 'Neither...nor' is the double negative of 'either...or' — it denies both elements at once ('Neither Maria nor John is present'). They are semantic opposites, not stylistic variants. Both require parallel structure (option C is wrong about neither...nor). Both are used in formal writing (option D is false)."
+    - "Mei has the key."
+    - "Nobody has the key."
+    - "They share the key."
+    - "We cannot know."
+  answer: 0
+  explanation: "One of the two has the key, and one of them is ruled out. With “neither … nor,” neither of the two would have it."
 
-- question: "The correlative pair 'either...or' can be substituted for 'both...and' whenever two elements are both true, since both conjunctions join two items."
+- question: "“The soup is neither hot nor cold” tells you that the soup is one of the two."
   type: true-false
   answer: false
-  explanation: "These pairs have distinct meanings that cannot be interchanged. 'Both...and' asserts that both elements are true simultaneously. 'Either...or' presents a disjunction — one or the other (or possibly both, in the inclusive sense). 'Both Maria and John sang' means they both sang. 'Either Maria or John sang' means at least one of them sang, with the implication that this is uncertain or conditional. Substituting one for the other changes the meaning of the sentence, not just its style."
+  explanation: "“Neither” says no to both: the soup is not hot, and it is not cold. Perhaps it is just warm."
 
-- question: "In a sentence using 'not only...but also,' the grammatical structure following 'not only' must match the grammatical structure following 'but also.'"
+- question: "The parts after “both” and “and” need the same form, but not the same length."
   type: true-false
   answer: true
-  explanation: "This is the parallelism rule that governs all correlative conjunctions. Because the two parts of the pair function as bookends — each introducing one element of the pair — the grammatical category following each part must match. If 'not only' is followed by a verb ('sings'), 'but also' must be followed by a verb ('dances'). This is the same parallel structure principle that governs lists, but for correlative conjunctions it is a hard grammatical requirement, not just a stylistic preference."
+  explanation: "“Both small and full of old lamps” is fine: it has two descriptions, one short and one long. “Both small and it has lamps” is not."
 
-- question: "What is the parallelism rule for correlative conjunctions, and how would you test whether a sentence using them is grammatically correct?"
+- question: "Join with a pair that starts the sentence, and give weight to the second fact: “She mends clocks. She builds boats.”"
   type: short-answer
-  answer: "The parallelism rule states that the grammatical structure following the first word of a correlative pair must match the grammatical structure following the second word. To test a sentence, identify what grammatical category immediately follows each part of the pair — noun, verb phrase, adjective, prepositional phrase, etc. — and check that both are the same category. For example, in 'Both the speed and the accuracy were impressive,' both slots contain noun phrases. If the slots don't match (e.g., noun vs. verb phrase), the sentence violates parallelism and should be revised."
-  explanation: "This test works because correlative conjunctions signal to the reader that two parallel elements are being joined. When the structures don't match, the reader experiences a grammatical jolt — the sentence promises symmetry and delivers asymmetry. The revision strategy is to pick one structure for both slots: either make both nouns, both verb phrases, both adjectives, etc. This same parallelism skill applies to coordinated lists and many formal sentence constructions."
+  answer: "Not only does she mend clocks, but she also builds boats. After “not only” at the front, the helping verb “does” comes before “she.”"
+  explanation: "“Not only does she mend clocks; she builds boats, too” is fine as well."
 ```
 
 ## Explainer
 
-Correlative conjunctions are a step up from the coordinating conjunctions you've already learned. Where a coordinating conjunction like "and" or "but" simply joins two elements, a correlative pair uses two words — one placed before each element — to create a tighter, more emphatic relationship. The most common pairs in English are **both...and**, **either...or**, **neither...nor**, and **not only...but also**. Think of them as bookends: the first word signals that a pair is coming; the second word closes the pairing.
+“Either you wash the pots or you dry them.” How much do you have to do? The joining words decide.
 
-The central rule for correlative conjunctions is **parallelism** — the grammatical structure following the first word of the pair must match the grammatical structure following the second word. This is the same kind of parallel structure you encounter in coordinated lists, but here it is a hard requirement, not a stylistic preference. In "She not only sings but also dances," both "sings" and "dances" are present-tense verbs — perfectly parallel. A violation like "She not only sings but also is a dancer" breaks the match: verb versus noun phrase.
+Joining words are called **conjunctions**. Some come in pairs, called **correlative conjunctions**. The first word says: wait, there is a second part.
 
-The meaning distinctions between the pairs are worth internalizing. **Both...and** is additive: it asserts that both elements are true. **Either...or** is disjunctive: one or the other (possibly both). **Neither...nor** is the double negative of either...or: it denies both elements at once. This is why "neither...nor" requires careful handling — combining it with another negative ("I don't have neither") creates an accidental double negation that undermines the intended meaning. **Not only...but also** is emphatic addition: it signals that the second element is surprising or particularly noteworthy beyond the first.
+“Both … and” is two times yes. “Neither … nor” is two times no. “Either … or” is one of the two. “Not only … but also” is two times yes, and the second is the greater.
 
-A practical test for correct usage: after each word in the pair, ask what grammatical category follows — noun, verb phrase, adjective, prepositional phrase? Both slots must match. "Both the speed and the accuracy were impressive" pairs two noun phrases. "Both quickly and accurately" pairs two adverbs. "Both ran quickly and jumped high" pairs two verb phrases. If the slots don't match, revise until they do. This parallelism check is the same skill that will serve you in constructing parallel lists and balanced sentences throughout academic and professional writing.
+Does “either … or” forbid both? Often one thinks so, but the words leave it open. A good rule adds “but not both” or “or both.”
+
+Work through this example: “The bridge is old. More than that, it is unsafe.”
+
+1. How many are true? Both.
+2. Is one of them the greater thing? Yes, the second.
+3. So the pair is “not only … but also.”
+4. Join them: “The bridge is not only old but also unsafe.”
+5. Check the form. “Old” and “unsafe” are two adjectives, words that describe.
+6. Now try it at the front: “Not only is the bridge old, but it is also unsafe.” Here “is” comes before the bridge.
+
+That last step is like a question. The same happens with “neither” at the front and with “nor”: “I do not sing, nor do I dance.”
+
+The form should match, not the length: “She both sings and plays an old harp from Wales.”
+
+In school English one no is enough: “We saw neither bears nor wolves.” Many other languages and many kinds of English double it.
+
+There are more pairs: “whether it rains or not,” “as tall as Ben,” “the darker it got, the faster we walked.”
+
+Use a pair when you want your reader to weigh two things. Often “and” is enough.

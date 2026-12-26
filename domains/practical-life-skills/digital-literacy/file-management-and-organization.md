@@ -32,61 +32,85 @@ status: validated
 # File Management and Organization
 
 ## Core Idea
-Effective file organization uses a logical folder structure and consistent naming conventions to make documents easy to find and back up. A well-organized system saves time searching for files and reduces the risk of losing important documents. Key practices include creating meaningful folder hierarchies, using descriptive file names with dates, and regularly cleaning up duplicates.
+For your own files, any folder works for the computer, though maybe not for you. Leave the folders of programs and of the system where they are. Give each of your files one obvious home, and sort one level of folders by one question. Open a file before you delete it, since one called “old” may be what you need.
 
 ## How It's Best Learned
-Audit your current file system and identify what's disorganized. Create a new folder structure for a specific area of your life (work, finances, photos) and move existing files into it following a consistent naming system.
+1. Write the names of ten to fifteen files on slips of paper. They can be real or made up.
+2. Lay them in groups and name each group. These are your folders.
+3. Test: ask for three files. Does your finger go to the right heap at once?
+4. Change whatever failed the test.
+5. Only then, if you have files on a device you may use, make the folders and move one topic.
+6. Move, but do not delete. Decide about deleting on another day, with each file open before you.
+
+If you get stuck, put the file where you looked for it first. A partner can ask for the files, but you can also test yourself.
 
 ## Common Misconceptions
-- It doesn't matter how files are organized as long as you can find them.
-- Keeping everything on your Desktop is a reasonable system.
-- File names can be vague because you'll remember what's in them.
+- “Search makes folders useless.” Search finds a file by its words, but a folder holds a whole topic together.
+- “More folders mean more order.” A folder with one file in it hides it.
+- “(1) or copy in a name means it can go.” It may be the newer one.
+- There is no one right tree. The right one is where you find things at the first try.
+- “The desktop is bad.” It is a table, fine for today and poor for a year.
 
 ## Questions
 
 ```yaml
-- question: "A colleague keeps all their files in a single folder and says 'I never lose anything — the search function always finds what I need.' What is the critical flaw in this strategy?"
+- question: "Mara keeps all files in one place and always uses search. When does that fail her?"
   type: multiple-choice
   options:
-    - "Search functions use excessive CPU and slow down the computer"
-    - "The operating system cannot index files that aren't in organized folders"
-    - "Search works fine for personal use, but the system breaks down when sharing files, backing up selectively, or reconstructing file relationships after data loss"
-    - "Files stored in a single folder are more vulnerable to corruption"
-  answer: 2
-  explanation: "Search-based retrieval works until it doesn't: when you need to share a project's files with a colleague (who needs a coherent folder, not a search query), when you need to back up only one category of files, or when you're restoring from backup and need to understand what goes where. File organization is not about retrieval speed — it's about making the system legible to other people and your future self under adverse conditions."
-
-- question: "Why is '2024-03-15_tax-return-federal.pdf' a better filename than 'tax return final.pdf'?"
-  type: multiple-choice
-  options:
-    - "It avoids using spaces, which can cause errors in some systems and scripts"
-    - "The ISO date format at the start causes files to sort chronologically automatically in any file browser, and the content is identifiable without opening the file"
-    - "Longer filenames are indexed faster by the operating system"
-    - "The hyphen separator prevents accidental overwriting of files with the same name"
+    - "When a file has a rare word in its long name"
+    - "When she must hand over all files of one project"
+    - "When she has fewer than ten files"
+    - "When she wants to open a file twice"
   answer: 1
-  explanation: "Both factors matter, but the key insight is the ISO date (YYYY-MM-DD): because file browsers sort filenames alphabetically, a date at the start means chronological sorting is automatic. '2024' comes before '2025'; '2024-01' before '2024-03' — no manual sorting needed. The descriptive name ('tax-return-federal') means you don't need to open the file to know what it contains. Together these properties make the filename do useful work even in a folder with dozens of similar documents."
+  explanation: "Search finds files by words, and it does not know what belongs to one project. A rare word is just where search is strong."
 
-- question: "File organization exists entirely for human benefit — the operating system can retrieve any file regardless of where it sits in the folder hierarchy."
+- question: "Top folders: School, 2026, Photos, Important. Why is a school photo from 2026 hard to file?"
+  type: multiple-choice
+  options:
+    - "It fits into all four"
+    - "It fits into none of them"
+    - "Photos may not lie in folders"
+    - "The folder names are too short"
+  answer: 0
+  explanation: "The four folders answer four different questions: topic, year, kind and rank. Sort one level by one question."
+
+- question: "For your own texts and photos, any folder works for the computer. The order is for you."
   type: true-false
   answer: true
-  explanation: "This is a key insight: the operating system tracks every file's physical location on disk and can find any file through search regardless of its folder location. The folder hierarchy does nothing for the computer — it exists so that humans can navigate, share, back up, and make sense of their files without running a search every time. Understanding this clarifies why 'I can find it with search' doesn't constitute a real organizational system — it outsources human decision-making to a tool that may not always be available."
+  explanation: "The computer can find your files wherever you put them. Programs and the system need their folders where they are, so leave those alone."
 
-- question: "Keeping frequently-used files on your Desktop is a reasonable long-term file organization strategy because it keeps them immediately accessible."
+- question: "A file called essay (1).docx is an exact copy of essay.docx and can be deleted without a look."
   type: true-false
   answer: false
-  explanation: "The Desktop as permanent storage creates the same problem as any undifferentiated pile: files accumulate without hierarchy or naming convention, making the Desktop increasingly unusable over time. Each file placed on the Desktop without filing is a deferred decision that compounds. Good practice is to file immediately and use the Desktop only as a temporary staging area. Accessibility doesn't require Desktop storage — pinned folders, bookmarks, or 'Recent files' in apps provide fast access without the organizational cost."
+  explanation: "The (1) says only that the name was taken when it was saved. The text inside may be newer, so open both."
 
-- question: "What makes a file name 'good,' and why does this matter more in a folder with many files than in a folder with only a few?"
+- question: "Sort these by topic, then by kind: a script, a song and twelve photos for a film; a script for a play; photos of a dog. When is each way better?"
   type: short-answer
-  answer: "A good file name identifies the content without opening the file, includes a date in ISO format (YYYY-MM-DD) for automatic chronological sorting, uses consistent structure across similar files, and avoids spaces in favor of hyphens or underscores. It matters more in crowded folders because scanning dozens of undifferentiated names ('document1', 'final', 'v2_revised') requires opening each file to identify it — whereas consistent descriptive names let you locate what you need at a glance. Consistency across a naming convention also enables pattern-based searches and batch operations."
-  explanation: "The cost of a bad filename is low when a folder has three files and high when it has three hundred. Naming conventions become infrastructure: the investment in consistent names pays dividends every time you or anyone else needs to find, share, or back up a specific category of files."
+  answer: "By topic: Film, Play, Dog. By kind: Texts, Sounds, Photos. By topic is better when you work on the film and need all its parts. By kind is better when you want to print all photos."
+  explanation: "Ask what you need together. No tree is best for every use."
 ```
 
 ## Explainer
 
-From your understanding of operating systems and the file system, you know that your computer uses a hierarchical structure to store all data on its drive — every document, photo, program, and setting lives somewhere in that tree of folders and files. File management is the practice of using that structure deliberately, rather than letting files accumulate wherever they happen to land. The analogy to a physical office is exact: a desk covered in unorganized papers technically contains everything, but finding anything requires searching through all of it every time.
+A computer can find your own files wherever they lie. The order is for you, and for people who share files with you.
 
-The foundation of good file organization is the **folder hierarchy** — nested folders that group related files together at increasing levels of specificity. A sensible top level might have folders for Work, Personal, and Finance. Inside Work, you might have a folder for each project or client. Inside each project folder, you might separate Documents, Images, and Correspondence. The key design principle is that every file should have an obvious home — a location where both your current self and your future self, searching months later, would naturally look first. When you're unsure where something belongs, that uncertainty is a signal the hierarchy needs another folder.
+Give each file one obvious home. Ask where you would look first in a year, and put it there. Your folders form a tree: folders inside folders.
 
-**Naming conventions** do the other half of the work. File names should be descriptive enough to identify the content without opening the file. A name like "document1.docx" fails this test; "2024-03-15_tax-return-federal.pdf" passes it clearly. Including a date in ISO format (YYYY-MM-DD) at the start of the name means files automatically sort chronologically in any file browser. Using hyphens or underscores instead of spaces avoids problems in systems and scripts that treat spaces awkwardly. Consistent naming is most valuable in folders with many files — if every budget file follows the pattern "YYYY-MM_budget-category.xlsx", finding February's grocery budget takes seconds rather than a scroll through undifferentiated filenames.
+Sort one level by one question: by topic, by year or by person. Mix them, and one file gets several homes.
 
-The third discipline is **regular maintenance**: deleting duplicates, archiving completed projects into a separate folder or external drive, and reviewing what can be removed. Equally important is filing immediately rather than staging files in a Downloads folder or on the Desktop. Every file that lands on the Desktop without being filed is a small decision deferred — and deferred decisions accumulate into the chaotic desktop that eventually requires hours to sort out. The deeper principle connecting back to your file system prerequisite: the operating system will retrieve any file regardless of where it's stored. The organization is entirely for the human who needs to find things quickly, share files coherently with others, and maintain backups that make sense when disaster strikes.
+Here is an example. A film project has a script, a song, twelve photos and a list of actors.
+
+1. By kind, you make Texts, Sounds and Photos. Now the project lies in three places.
+2. By topic, you make one folder, Film-project, with all of it. You find it at once.
+3. Are twelve photos in there too many? Make one folder, Photos, inside.
+4. Test: ask for the song. You open Film-project, then song.mp3. That is two steps.
+
+Do not make the tree too deep. A level that sorts nothing only costs clicks.
+
+Do not make too many folders. Make one when a list is too long to look over, not before.
+
+Some people go through their folders, and others search at once. Try which way finds your files faster.
+
+When you clean up, moving loses nothing, but deleting can. Open a file before you delete it. Leave files alone that you do not know or that are not yours. A finished project goes into a folder called Archive, with the year in its name.
+
+You can plan all this with slips of paper.

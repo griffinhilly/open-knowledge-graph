@@ -25,60 +25,84 @@ status: validated
 # Cooking Doneness and Temperature Indicators
 
 ## Core Idea
-Cooking time varies by food size, type, heat, and individual oven/burner differences. Recipes give approximate times, but you must check doneness: always a thermometer for meat, poultry, fish and egg dishes; look and fork test for vegetables and bread. Undercooked food is unsafe (raw meat) or mushy (vegetables); overcooked is tough or dry. Learning to judge doneness makes you confident and prevents food waste.
+The time in a recipe is a guess, because size, pan, oven and cold food change it. So you check the food, not the clock. Meat, poultry, fish, egg dishes and leftovers always need a food thermometer. For vegetables, bread and cake, use a fork, a toothpick, the color or the sound.
 
 ## How It's Best Learned
-The adult reads the thermometer aloud and the learner writes a table: food, thickness, time, temperature on the heat, temperature after the rest. An adult cooks and puts the thermometer in.
+You can do these steps alone or with a partner.
 
-The safe temperature is measured while the meat is still on the heat; the later rise is not counted for safety. So: poultry stays on until 165°F (74°C), ground meat until 160°F (71°C), whole cuts until 145°F (63°C), then 3 minutes of rest. Pulling early is only for a target above that, for example a roast wanted at 155°F (68°C) and pulled at 148°F (64°C).
+1. Take one recipe and underline each time in it.
+2. For each time, write which sign would show that the food is done.
+3. Sort the signs: safety or taste.
+4. Change one thing in your mind: thicker, colder or a fuller pan. Say: longer or shorter?
+5. When a grown-up cooks carrots, ask for three cooled pieces: early, right and late. Compare how they bite.
 
-Nobody tastes undercooked meat, poultry or egg. Hands, board and thermometer are washed after raw meat. Compare undercooked, right and overcooked with carrots.
+The grown-up works the stove and the thermometer. If you are stuck, ask: could this food make someone ill if the middle is not hot?
+
+Burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+## Common Misconceptions
+- "When the time is up, the food is done." The time was a guess, so check the food.
+- "Brown means done." Color does not show that meat is safe.
+- "The thermometer can go right next to the bone." Bone heats differently, so measure away from it.
 
 ## Questions
 
 ```yaml
-- question: "You pull a large beef roast from the oven when the thermometer reads 148°F, even though you want it at 155°F. A friend says you've made a mistake and need to put it back. Who is right?"
+- question: "You want a roast at 155°F. A grown-up takes it out at 148°F to rest. Was that all right?"
   type: multiple-choice
   options:
-    - "The friend — the roast must reach 155°F in the oven or it will be undercooked"
-    - "You — carry-over cooking will raise the internal temperature another 5–10°F as the roast rests"
-    - "The friend — thermometers are inaccurate and you should leave it in longer to be safe"
-    - "You — the target temperature only needs to be reached at the surface, not the center"
-  answer: 1
-  explanation: "Carry-over cooking is the key insight: when you remove a large piece of meat from heat, the exterior is hotter than the interior and heat continues flowing inward for several minutes. A large roast will typically rise 5–10°F after removal. It was already above the safe 145°F when it left the oven; resting takes it to about 155°F. Leaving it in until 155°F would give 160–165°F. The safe temperature is measured while the meat is still on the heat; the later rise is not counted for safety. So: poultry stays on until 165°F (74°C), ground meat until 160°F (71°C), whole cuts until 145°F (63°C), then 3 minutes of rest. Pulling early is only for a target above that, for example a roast wanted at 155°F (68°C) and pulled at 148°F (64°C)."
+    - "No, it must reach 155°F in the oven"
+    - "No, resting makes meat colder at once"
+    - "Yes, roasts are safe at any temperature inside"
+    - "Yes, it was already above the safe 145°F"
+  answer: 3
+  explanation: "A whole beef roast is safe at 145°F (63°C) with 3 minutes of rest. From 148°F it may climb toward 155°F. For chicken this would be wrong: it stays on the heat until 165°F (74°C)."
 
-- question: "A recipe says to bake chicken for 25 minutes. At 25 minutes, the chicken looks pale and the juices are still pink. What is the correct response?"
+- question: "The recipe says 25 minutes. After 25 minutes the chicken shows 150°F. What does the cook do?"
   type: multiple-choice
   options:
-    - "Remove it immediately — the recipe time is authoritative"
-    - "Add exactly 5 more minutes, then remove regardless"
-    - "Cook on to 165°F by thermometer in the thickest part"
-    - "Turn up the heat to compensate for the extra time needed"
-  answer: 2
-  explanation: "Recipe times are approximations, not guarantees. Oven calibration, food thickness, starting temperature (refrigerator-cold vs. room temperature), and pan material all affect actual cooking time. The correct approach is to use the recipe time as a starting point but verify doneness directly — with a thermometer: poultry must reach 165°F. Clear juice and firmness do not show it."
+    - "Take it out, the time is over"
+    - "Cut it open and look at the color"
+    - "Let it rest until it shows 165°F"
+    - "Leave it in until it shows 165°F"
+  answer: 3
+  explanation: "The time was a guess, the thermometer is not. A rise on the plate is not counted. Color proves nothing."
 
 - question: "A recipe's stated cooking time guarantees the food will be done at that point, assuming the oven is preheated to the correct temperature."
   type: true-false
   answer: false
-  explanation: "Recipe times are estimates based on typical conditions, but food doneness depends on many variables: the actual calibration of your oven, the thickness and starting temperature of the food, the type of pan, and altitude. A refrigerator-cold chicken breast needs more time than a room-temperature one even in an identical oven. Always check the food itself: a thermometer for meat, poultry, fish and egg dishes; look and touch for vegetables and bread."
+  explanation: "A recipe time is a guess. Your oven, the thickness of the food, its start temperature and the pan all change it. A cold casserole from the refrigerator needs longer than one just put together."
 
-- question: "When using a meat thermometer, you should insert it near the bone for the most accurate internal temperature reading."
+- question: "The best place for the thermometer is close to the bone."
   type: true-false
   answer: false
-  explanation: "Bone conducts heat differently than meat — it heats up faster and retains heat longer, so a reading near bone will be falsely high and will not represent the temperature of the surrounding meat. Insert the thermometer into the thickest part of the meat, away from bone, fat, and gristle, to get an accurate reading of the actual internal temperature."
+  explanation: "Bone heats differently from meat, so the reading there can mislead. The tip goes into the thickest part, away from bone and fat."
 
 - question: "What is carry-over cooking, and why does it matter when deciding when to pull food off the heat?"
   type: short-answer
-  answer: "Carry-over cooking is the continued rise in internal temperature that occurs after food is removed from heat. The exterior of cooked food is hotter than the interior; once off heat, that thermal gradient causes heat to keep flowing inward for several minutes. For large cuts of meat, this can mean a 5–10°F rise after removal. This matters because if you cook until the thermometer hits your target temperature, carry-over will push the food past it, resulting in overcooked meat. The solution is to pull large cuts a little early, but never below the safe temperature. The safe temperature is measured while the meat is still on the heat; the later rise is not counted for safety. So: poultry stays on until 165°F (74°C), ground meat until 160°F (71°C), whole cuts until 145°F (63°C), then 3 minutes of rest. Pulling early is only for a target above that, for example a roast wanted at 155°F (68°C) and pulled at 148°F (64°C)."
-  explanation: "Carry-over is more significant for large, dense cuts (whole roasts, turkeys, thick pork loins) than for smaller items like fish fillets or chicken breasts, where the interior heats more uniformly. Resting also allows juices to redistribute throughout the meat, improving texture and reducing juice loss when carved."
+  answer: "Carry-over cooking means that the middle gets hotter after the food leaves the heat. The outside is hotter, so heat keeps moving inward. A big roast can rise 5 to 10°F. It may come off a little early only for a target above the safe number. A roast wanted at 155°F (68°C) can come out at 148°F (64°C). The safe number is read while the food is still on the heat."
+  explanation: "Poultry stays on until 165°F (74°C) and ground meat until 160°F (71°C). Whole cuts stay on until 145°F (63°C), then rest 3 minutes. The later rise never counts for safety. Thin pieces rise very little."
 ```
 
 ## Explainer
 
-You've learned to control oven temperature and burner heat, but those tell you about the *cooking environment*, not the food itself. Doneness is about what's happening inside the food — and time alone is never the full answer. Ovens vary, food thickness varies, a refrigerator-cold chicken breast takes longer than a room-temperature one. Recipe times are starting points, not facts. The skill you're building here is reading the food directly rather than trusting the clock.
+A recipe was tested in somebody else’s kitchen. Your food may be thicker or start colder. Your pan may be full, your oven may be off, and your pan itself may differ. All of these change the time.
 
-**Visual and tactile cues** are your first line of feedback. Raw meat is soft and springy, releasing easily from a poke; fully cooked meat firms up significantly as proteins denature and contract. A perfectly cooked piece of fish will flake cleanly when prodded with a fork — the muscle fibers separate because their connective tissue has broken down. Vegetables shift from bright and firm (undercooked) through tender and vibrant (ideal) to dull and mushy (overcooked) as cell walls break down. Bread is done when the crust is golden and a tap on the bottom produces a hollow sound — the interior has dried out and set. For vegetables and bread these signs are enough. For meat, poultry and fish they do not show that it is safe: use a thermometer every time.
+So ask two questions. Is it safe? Is it as I like it?
 
-**Internal temperature** is the most reliable doneness indicator for meat and poultry, where the stakes include food safety. The danger zone — where pathogens multiply — is 40°F to 140°F (4°C to 60°C), so you want to move through it quickly and confirm the interior has reached a safe temperature. Chicken must reach 165°F (74°C) throughout. Whole cuts of beef, pork, veal and lamb need 145°F (63°C) and 3 minutes of rest; searing alone is not enough for the official limit. Ground beef must reach 160°F (71°C) since grinding mixes surface bacteria throughout. Fish needs 145°F (63°C) and egg dishes 160°F (71°C). A thermometer removes guesswork entirely; insert it into the thickest part, away from bone (which conducts heat differently and will give a falsely high reading).
+For safety, a food thermometer goes into the thickest part, away from bone, while the food is still on the heat.
 
-Carry-over cooking is the detail that trips up beginners even after they learn to use a thermometer. When you pull food off heat, the exterior is hotter than the interior, and heat continues flowing inward for several minutes. A large roast pulled from the oven at 148°F will rise another 5–10°F as it rests. The safe temperature is measured while the meat is still on the heat; the later rise is not counted for safety. So: poultry stays on until 165°F (74°C), ground meat until 160°F (71°C), whole cuts until 145°F (63°C), then 3 minutes of rest. Pulling early is only for a target above that, for example a roast wanted at 155°F (68°C) and pulled at 148°F (64°C). For smaller foods like fish or chicken breasts, carry-over is modest, but for a large leg of lamb or pork loin it is significant enough to make the difference between perfectly cooked and overcooked.
+- Poultry (birds), also ground, and leftovers and casseroles: 165°F (74°C).
+- Ground beef and pork, and egg dishes: 160°F (71°C).
+- Fish: 145°F (63°C), or until it is opaque (no longer glassy) and flakes.
+- Whole cuts of beef, pork, veal and lamb: 145°F (63°C), then 3 minutes of rest.
+
+Color, clear juice, a brown crust and firmness do not show that meat is safe. Only the thermometer does.
+
+For taste, use your senses. A fork goes into a done potato. A toothpick comes out of a done cake clean. Done bread has a golden crust and sounds hollow. Done rice has no hard core.
+
+**One example.** Chicken thighs and carrots share one tray. The recipe says 35 minutes. At 30 minutes the cook looks. The carrots are soft, but a thigh shows 152°F. The carrots come out and the thighs stay. At 40 minutes a thigh shows 166°F, so they are done. The clock was wrong for one food and late for the other. The signs were right.
+
+Heat keeps moving inward after the oven, but that does not count for safety. Write your own times beside the recipe. Then your kitchen is the one that was tested.
+
+Cooking is for doing with a grown-up in the kitchen. The grown-up handles the heat, the blade and the raw meat. On your own, you plan, read and judge on paper.

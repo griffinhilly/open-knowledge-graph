@@ -1,0 +1,758 @@
+{
+ "topic": "understanding-eggs-and-protein-basics",
+ "learner": "self",
+ "understand": {
+  "parts": "white: water and protein, hardly any fat; yolk: fat, protein, lecithin; shell: a hard case with tiny holes",
+  "jobs": "eggs bind, set, foam, join oil and water, and brown",
+  "one way": "setting is one way: cooling does not undo it; melting butter is not",
+  "other": "who eats no eggs can take something else that does the same job"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "names the job an egg does in a dish"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "tells a lasting change from one that can be undone"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "finds a replacement that does the same job as the egg"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "explains why the white sets before the yolk"
+  }
+ },
+ "errors": {
+  "mixes-two-jobs": {
+   "looks": "names another job of the egg",
+   "suggests": "may think eggs just belong in recipes",
+   "next": "ask: what would fall apart, sink or separate without it?"
+  },
+  "thinks-of-taste-only": {
+   "looks": "looks for flavor or looks",
+   "suggests": "may think of eating only",
+   "next": "ask what holds, lifts or joins here"
+  },
+  "calls-all-change-lasting": {
+   "looks": "takes melting or dissolving for a lasting change",
+   "suggests": "may think each change by heat is for good",
+   "next": "ask: cool it down; does the old thing come back?"
+  },
+  "calls-setting-reversible": {
+   "looks": "thinks that a set thing can be turned back",
+   "suggests": "may compare it with melting",
+   "next": "ask: have you ever seen a cooked egg run again?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-its-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "b": "it holds things together",
+     "s": "it thickens a liquid",
+     "f": "it brings in air",
+     "j": "it keeps oil and water mixed"
+    },
+    "items": [
+     {
+      "t": "Without egg, these bean patties crumble in the pan.",
+      "g": "b",
+      "e": {
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Grated potatoes stay together as one pancake.",
+      "g": "b",
+      "e": {
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Bread crumbs stick to a slice of eggplant.",
+      "g": "b",
+      "e": {
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "A nut loaf can be cut without falling apart.",
+      "g": "b",
+      "e": {
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Chopped vegetables and rice become firm little balls.",
+      "g": "b",
+      "e": {
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Meat loaf comes out as slices, not as crumbs.",
+      "g": "b",
+      "e": {
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Fish cakes keep their shape when they are turned.",
+      "g": "b",
+      "e": {
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Seeds stay on top of a roll that was brushed with egg.",
+      "g": "b",
+      "e": {
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Milk and egg, baked gently, turn into a custard that wobbles.",
+      "g": "s",
+      "e": {
+       "b": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "The filling of a quiche can be cut.",
+      "g": "s",
+      "e": {
+       "b": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "A vanilla sauce runs slowly from the spoon, though there is no flour in it.",
+      "g": "s",
+      "e": {
+       "b": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Lemon juice, sugar and egg become a thick curd.",
+      "g": "s",
+      "e": {
+       "b": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Hot soup, stirred with a beaten egg, turns creamy.",
+      "g": "s",
+      "e": {
+       "b": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The middle of a pumpkin pie is firm when it is cold.",
+      "g": "s",
+      "e": {
+       "b": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Bread and milk with egg bake into a pudding that stands up.",
+      "g": "s",
+      "e": {
+       "b": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "A flan holds its shape on the plate.",
+      "g": "s",
+      "e": {
+       "b": "mixes-two-jobs",
+       "f": "mixes-two-jobs",
+       "j": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "A sponge cake rises without baking powder.",
+      "g": "f",
+      "e": {
+       "b": "thinks-of-taste-only",
+       "s": "thinks-of-taste-only",
+       "j": "thinks-of-taste-only"
+      }
+     },
+     {
+      "t": "Egg whites grow from a puddle to a white mountain.",
+      "g": "f",
+      "e": {
+       "b": "thinks-of-taste-only",
+       "s": "thinks-of-taste-only",
+       "j": "thinks-of-taste-only"
+      }
+     },
+     {
+      "t": "A soufflé climbs over the edge of its dish.",
+      "g": "f",
+      "e": {
+       "b": "thinks-of-taste-only",
+       "s": "thinks-of-taste-only",
+       "j": "thinks-of-taste-only"
+      }
+     },
+     {
+      "t": "Meringue is mostly air when you bite it.",
+      "g": "f",
+      "e": {
+       "b": "thinks-of-taste-only",
+       "s": "thinks-of-taste-only",
+       "j": "thinks-of-taste-only"
+      }
+     },
+     {
+      "t": "Whites folded into pancake batter make tall, light pancakes.",
+      "g": "f",
+      "e": {
+       "b": "thinks-of-taste-only",
+       "s": "thinks-of-taste-only",
+       "j": "thinks-of-taste-only"
+      }
+     },
+     {
+      "t": "Angel food cake has nothing else in it that lifts it.",
+      "g": "f",
+      "e": {
+       "b": "thinks-of-taste-only",
+       "s": "thinks-of-taste-only",
+       "j": "thinks-of-taste-only"
+      }
+     },
+     {
+      "t": "Whole eggs and sugar, beaten ten minutes, turn pale and thick as cream.",
+      "g": "f",
+      "e": {
+       "b": "thinks-of-taste-only",
+       "s": "thinks-of-taste-only",
+       "j": "thinks-of-taste-only"
+      }
+     },
+     {
+      "t": "A flat cake: the cook stirred the beaten whites until they were liquid again.",
+      "g": "f",
+      "e": {
+       "b": "thinks-of-taste-only",
+       "s": "thinks-of-taste-only",
+       "j": "thinks-of-taste-only"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Mayonnaise is half a bowl of oil that does not float on top.",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-jobs",
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Lemon juice and melted butter stay one smooth sauce over the asparagus.",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-jobs",
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "The salad dressing with yolk does not split overnight.",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-jobs",
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Oil goes in drop by drop, and the sauce gets thicker, not oily.",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-jobs",
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "A creamy garlic sauce: oil, lemon, yolk.",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-jobs",
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "Butter and milk do not separate in a cake batter.",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-jobs",
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "A split sauce comes together again when it is beaten into a fresh yolk.",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-jobs",
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs"
+      }
+     },
+     {
+      "t": "An ice cream base stays smooth: the fat does not gather in lumps.",
+      "g": "j",
+      "e": {
+       "b": "mixes-two-jobs",
+       "s": "mixes-two-jobs",
+       "f": "mixes-two-jobs"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-way-or-back",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "change",
+    "groups": {
+     "l": "no, it lasts",
+     "u": "yes, it can be undone"
+    },
+    "items": [
+     {
+      "t": "An egg white turns from clear to white in the pan.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "A runny egg yolk becomes firm in boiling water.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "Toast gets brown.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "Cake batter becomes cake.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "Milk with lemon juice forms lumps.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Fish turns from glassy to white in the pan.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "A steak changes from red to brown.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "Bread dough becomes a crust.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "Sugar in a pan turns to dark caramel.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A potato goes soft in boiling water.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A custard sets in the oven.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "An onion fries until it is golden.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "Yeast dough smells sour the next day.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "A cut apple turns brown.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "Raw rice swells and gets soft.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A match burns down.",
+      "g": "l",
+      "e": {
+       "u": "calls-setting-reversible"
+      }
+     },
+     {
+      "t": "Butter melts in a warm dish.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     },
+     {
+      "t": "Salt disappears in soup water.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     },
+     {
+      "t": "Water freezes to an ice cube.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     },
+     {
+      "t": "Chocolate goes soft in a pocket.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Steam makes the window wet.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     },
+     {
+      "t": "Broth from bones turns to jelly in the refrigerator.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Sugar dissolves in tea.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     },
+     {
+      "t": "Coconut oil turns white and hard on a cold day.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     },
+     {
+      "t": "Ice cream melts to a puddle.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A raw egg gets cold in the refrigerator.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     },
+     {
+      "t": "Bacon fat turns stiff when the pan is cold.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     },
+     {
+      "t": "Honey thickens in the cold.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     },
+     {
+      "t": "A pot lid drips with water.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     },
+     {
+      "t": "Frost forms on frozen peas.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     },
+     {
+      "t": "Cheese sauce thickens as it cools.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Salt crystals stay behind when sea water dries up.",
+      "g": "u",
+      "e": {
+       "l": "calls-all-change-lasting"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "do-it-without",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "vegetable patties for a friend who is allergic to eggs",
+      "key": "job: hold together; mashed potato, or ground flax seed stirred with water"
+     },
+     {
+      "dish": "a creamy salad dressing for someone who eats no animal foods",
+      "key": "job: keep oil and water mixed; mustard, or the thick water from a can of chickpeas"
+     },
+     {
+      "dish": "light pancakes when the egg carton is empty",
+      "key": "job: lift; baking powder and a little vinegar in the milk"
+     },
+     {
+      "dish": "a thick vanilla sauce without eggs",
+      "key": "job: thicken; cornstarch, stirred into cold milk first"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "plan this: {dish}",
+   "ask": "first: what is the egg’s job in this dish? | then: what else can do that job? | what will be different in taste or color? | what must you ask the person before you cook? | compare: {key}",
+   "watch": [
+    {
+     "see": "If you named the job first",
+     "means": "Then the swap almost finds itself.",
+     "next": "Try the same dish with a second swap."
+    },
+    {
+     "see": "If you left the egg out and put nothing in",
+     "means": "Sometimes that works; here something falls apart or splits.",
+     "next": "Say which."
+    },
+    {
+     "see": "If you found another swap than the one given",
+     "means": "There are many.",
+     "next": "Check that it does the same job."
+    },
+    {
+     "see": "If you forgot to ask about allergies",
+     "means": "Flax, mustard, milk and soy can also be a problem.",
+     "next": "Write the question you would ask."
+    }
+   ],
+   "safety": "paper only | food for a person with an allergy is planned with a grown-up, and every label is read; swelling, a tight throat or hard breathing after eating: tell a grown-up at once, use the epinephrine if it is there, call 911"
+  },
+  {
+   "id": "soft-white-hard-white",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "an egg boiled 6 minutes: firm white, liquid yolk",
+      "key": "the heat comes from outside, and the yolk sits in the middle; and yolk sets at a somewhat higher temperature"
+     },
+     {
+      "case": "an egg in a warm bath of 149°F (65°C) for an hour: thick yolk, white still loose",
+      "key": "after an hour every part has the same temperature; part of the white needs much more heat to turn firm, so distance is not the whole story"
+     },
+     {
+      "case": "a fried egg: white firm below, clear jelly near the yolk",
+      "key": "heat comes only from below, and the thick white near the yolk is reached last"
+     },
+     {
+      "case": "a yolk without its white, dropped into hot water: firm in two minutes",
+      "key": "nothing shields it now, so the heat gets in at once"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "draw this egg cut through the middle: {case}",
+   "ask": "where does the heat come from? draw arrows | which part is reached last? | does distance explain it all, or also what each part is made of? | what would you change to test your answer? | compare: {key}",
+   "watch": [
+    {
+     "see": "If your arrows start outside",
+     "means": "That is where heat enters.",
+     "next": "Mark the last spot they reach."
+    },
+    {
+     "see": "If you said yolk is liquid because it is fat",
+     "means": "Yolk has proteins too, and they set.",
+     "next": "Think of a boiled egg with a firm yolk."
+    },
+    {
+     "see": "If you kept both causes",
+     "means": "Good: distance and the kind of protein.",
+     "next": "Find a case in which only one can count."
+    },
+    {
+     "see": "If you would now like to test it",
+     "means": "A grown-up cooks.",
+     "next": "Eggs to eat are cooked until white and yolk are firm."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "separating or whipping raw eggs": "raw egg: with a grown-up",
+  "eating eggs": "nobody has to"
+ },
+ "lines": {
+  "job": "what is the egg doing here, above all?",
+  "job.b": "the proteins set and glue the pieces to one another",
+  "job.s": "the proteins set all through the liquid and turn it soft or firm",
+  "job.f": "beaten egg traps bubbles; they grow in the heat and lift the food",
+  "job.j": "lecithin in the yolk holds on to oil on one side and water on the other",
+  "job.w1": "the thin egg layer sets and glues the seeds on; it also shines",
+  "job.w2": "the egg sets in tiny threads all through the soup; the cook stirs, or it curdles",
+  "job.w3": "the air was stirred out, and with it the lift",
+  "change": "can this change be undone by warming, cooling, or adding or drying up water?",
+  "change.l": "new bonds have formed or old stuff has turned into new stuff; the old one does not come back",
+  "change.u": "the stuff stayed the same and only changed its form or its place",
+  "change.w1": "acid can set proteins too, not only heat",
+  "change.w2": "melting alone would turn back; browning makes new stuff",
+  "change.w3": "its cell walls have come loose and do not grow back",
+  "change.w4": "its starch has swollen and burst; dried again, it is not the old grain",
+  "change.w5": "it sets again when it cools; it may look dull, but it is still chocolate",
+  "change.w6": "warm it, and it runs again; gelatin joins weakly, egg protein does not",
+  "change.w7": "frozen again it is less fluffy, since air is lost, but it is the same stuff",
+  "change.w8": "gentle warming makes it flow again"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+  "setting temperatures of white and yolk, lecithin, jobs of eggs: general food science, from memory"
+ ]
+}

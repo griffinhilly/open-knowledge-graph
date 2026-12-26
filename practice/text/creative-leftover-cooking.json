@@ -1,0 +1,128 @@
+{
+ "title": "Cooking with leftovers",
+ "intro": "You are learning how to check a leftover first, and then turn it into a new dish.",
+ "errors": {
+  "idea-before-clock": {
+   "means": "You may be led by the recipe.",
+   "next": "First ask yourself: how long was it warm, and since when is it cold?"
+  },
+  "fears-leftovers": {
+   "means": "You may count each leftover as old.",
+   "next": "Write down the hours and the days. Compare them with 2 and 4."
+  },
+  "sees-only-what-it-was": {
+   "means": "You may think a leftover belongs to its first dish.",
+   "next": "Say what it is without its old name: soft, dry, crunchy, salty."
+  },
+  "misses-the-gap": {
+   "means": "You may not look at the parts one by one.",
+   "next": "Cover the names: filling, protein, vegetable, sauce. Which box is empty?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "clock-first": {
+   "title": "Clock first",
+   "about": "This checks that you can judge a leftover by its warm hours and its days."
+  },
+  "what-is-missing": {
+   "title": "What is missing?",
+   "about": "This checks that you can find the missing part of a dish."
+  },
+  "three-boxes": {
+   "title": "Three boxes",
+   "materials": "Paper and a pencil",
+   "setup": "Here are three boxes, all two days old or less and always cold:\n{boxes}",
+   "say": "Invent two dishes, one cold and one hot. Fill in: filling part, protein, vegetable, sauce. What do you change: the shape, the partner or the seasoning? Write the safe number for the hot one. Who eats with you? Is there an allergy, or a food they do not eat? Compare with this one way:\n{key}",
+   "watch": [
+    {
+     "see": "If your dish no longer reminds of the first one:",
+     "means": "Then you have made something new.",
+     "next": "Give it a name."
+    },
+    {
+     "see": "If you only put all three on a plate:",
+     "means": "A fine meal, but not a new one yet.",
+     "next": "Change the shape or the seasoning of one part."
+    },
+    {
+     "see": "If the number is missing:",
+     "means": "Hot leftovers reach 165°F (74°C) in the middle.",
+     "next": "Write it on the plan."
+    },
+    {
+     "see": "If a guest cannot eat one part:",
+     "means": "Put it in a bowl of its own.",
+     "next": "Plan the rest so that it stands without it."
+    }
+   ],
+   "safety": "Paper only. Hot pans are for a grown-up. The dish is cooked together, and leftovers are heated only once.",
+   "values": {
+    "rice from last night, chilled fast; roast peppers; black beans": "Rice from last night, chilled fast.\nRoast peppers.\nBlack beans.",
+    "hot: burritos or fried rice with beans, heated once to 165°F (74°C); cold: rice and bean salad with lime, eaten today": "Hot: burritos or fried rice with beans, heated once to 165°F (74°C).\nCold: rice and bean salad with lime, eaten today.",
+    "boiled potatoes; green beans; a boiled egg": "Boiled potatoes.\nGreen beans.\nA boiled egg.",
+    "cold: a salad with mustard dressing, at 40°F (4°C) or below until lunch; hot: a potato and bean pan with the egg chopped in, 165°F (74°C)": "Cold: a salad with mustard dressing, at 40°F (4°C) or below until lunch.\nHot: a potato and bean pan with the egg chopped in, 165°F (74°C).",
+    "cooked chicken or tofu; noodles; half a cabbage": "Cooked chicken or tofu.\nNoodles.\nHalf a cabbage.",
+    "hot: noodle soup, brought to a boil; cold: a noodle salad with raw cabbage": "Hot: noodle soup, brought to a boil.\nCold: a noodle salad with raw cabbage.",
+    "lentil stew; a flatbread; yogurt": "Lentil stew.\nA flatbread.\nYogurt.",
+    "hot: stew cooked down as a filling, 165°F (74°C), yogurt on top; cold: a lentil spread with yogurt on the bread": "Hot: stew cooked down as a filling, 165°F (74°C), yogurt on top.\nCold: a lentil spread with yogurt on the bread.",
+    "roast vegetables; a handful of cheese; stale bread": "Roast vegetables.\nA handful of cheese.\nStale bread.",
+    "hot: a baked bread dish with eggs and the vegetables, 165°F (74°C) in the center, since leftovers are in it; cold: a bread salad with vegetables and cheese": "Hot: a baked bread dish with eggs and the vegetables, 165°F (74°C) in the center, since leftovers are in it.\nCold: a bread salad with vegetables and cheese."
+   }
+  },
+  "the-fourth-day": {
+   "title": "The fourth day",
+   "materials": "A partner for the second voice, or two colors of ink",
+   "setup": "Two people stand at the refrigerator:\n{talk}",
+   "say": "Write what matters to each of them. Who is right about safety, and which number shows it? Find a plan for next time that serves both: no waste, no risk. Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your plan begins on the day of cooking:",
+     "means": "That is where waste is won or lost.",
+     "next": "Write: cook, chill, label, freeze."
+    },
+    {
+     "see": "If you let the thrifty one win:",
+     "means": "Thrift is good, sickness costs more.",
+     "next": "Bring in the number of days."
+    },
+    {
+     "see": "If you made one of them stupid:",
+     "means": "Both have a reason.",
+     "next": "Write it so that each would nod."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "both have a point: today the stew goes out; next time a box goes into the freezer on day one": "Both have a point: today the stew goes out.\nNext time a box goes into the freezer on day one.",
+    "Mo: the poison stays; saving a dollar of rice is not worth a sick day": "Mo: the poison stays.\nSaving a dollar of rice is not worth a sick day.",
+    "Sun: one day old and chilled fast is good food": "Sun: one day old and chilled fast is good food.",
+    "Tom: the nose cannot tell; no date, no use; next time a label": "Tom: the nose cannot tell.\nNo date, no use.\nNext time a label."
+   }
+  }
+ },
+ "lines": {
+  "clock": "Today is Thursday noon, and the room is 70°F (21°C). What do you do with this leftover? Tap one. Then tap the check mark.",
+  "gap": "A dish has a filling part, protein, a vegetable and a sauce. Which one is missing here? Tap one. Then tap the check mark.",
+  "clock.c": "It was in the cold within 2 hours, and it is no more than 3 to 4 days old.",
+  "clock.f": "Its last day in the refrigerator is here. The freezer stops the clock.",
+  "clock.o": "It was warm too long or is too old. A new dish does not make it safe.",
+  "clock.w1": "Rice is best eaten within a day, heated once until it steams all through.",
+  "clock.w2": "Boiled eggs keep a week.",
+  "clock.w3": "Sunday to Thursday is four days.",
+  "clock.w4": "Sunday to Thursday is four days.",
+  "clock.w5": "96 hours are four days.",
+  "clock.w6": "That was Sunday, four days ago.",
+  "clock.w7": "Seven days are too many.",
+  "clock.w8": "The pan kills germs, but not the poison they left.",
+  "clock.w9": "When nobody knows the hours, it goes out.",
+  "clock.w10": "An odd smell is reason enough, whatever the date says.",
+  "gap.f": "There is nothing like rice, bread, noodles, potato or grain in it yet.",
+  "gap.p": "Beans, eggs, tofu, fish, meat, cheese or nuts are missing.",
+  "gap.v": "Nothing green, crunchy or juicy is in it yet.",
+  "gap.s": "The parts are there, but dry and apart. A dressing, salsa or broth joins them."
+ }
+}

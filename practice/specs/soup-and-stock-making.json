@@ -1,0 +1,750 @@
+{
+ "topic": "soup-and-stock-making",
+ "learner": "self",
+ "understand": {
+  "stock": "water takes flavor and gelatin out of bones or vegetables; gently, over time",
+  "simmer": "small bubbles keep it clear; a wild boil beats fat into the water: cloudy, not dangerous",
+  "order": "what takes longest goes in first",
+  "salt": "water steams off, salt stays",
+  "cool": "a big pot cools slowly in the middle: divide into flat boxes, into the cold within 2 hours; 3 to 4 days; heat to a boil again",
+  "words": "cooks do not agree on stock and broth"
+ },
+ "can": {
+  "keep": {
+   "claim": "recognize",
+   "does": "tells a harmless flaw from soup that must go"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "puts foods into a soup at the right moment"
+  },
+  "salt": {
+   "claim": "explain",
+   "does": "works out why soup gets saltier as it cooks down"
+  },
+  "cool": {
+   "claim": "transfer",
+   "does": "plans how a big pot gets cold in time"
+  }
+ },
+ "errors": {
+  "fears-the-cloud": {
+   "looks": "takes a cloudy or stiff stock for spoiled",
+   "suggests": "may link looks with danger",
+   "next": "ask: how long was it warm, and how many days was it cold?"
+  },
+  "trusts-the-reboil": {
+   "looks": "thinks a new boil makes it safe",
+   "suggests": "may know that heat kills germs",
+   "next": "say: the poison some germs leave stays"
+  },
+  "same-time-for-all": {
+   "looks": "puts everything in at once",
+   "suggests": "may think soup is one long cooking",
+   "next": "ask: which piece is soft after five minutes, which after thirty?"
+  },
+  "goes-by-taste": {
+   "looks": "orders the food by taste or color",
+   "suggests": "may not think of thickness",
+   "next": "picture the piece: how far must the heat go?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "good-soup-bad-soup",
+   "can": "keep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "keep",
+    "groups": {
+     "g": "good, and it looks good",
+     "f": "good, though it looks odd",
+     "o": "out with it"
+    },
+    "items": [
+     {
+      "t": "Clear vegetable stock, in flat boxes in the refrigerator within an hour, used the next day.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Chicken soup, kept at 160°F on the stove until the last guest has eaten.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Lentil soup, frozen on the day it was made, heated to a boil a month later.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Tomato soup, two days old, always cold, now boiling again.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Stock cooled in a sink of ice water, stirred, cold in half an hour.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "o": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Minestrone in a thermos, filled boiling hot at seven, still 150°F at noon.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Fish soup, eaten twenty minutes after it was done.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Clear beef stock, strained, divided into four small boxes, cold an hour later.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Bean soup: made at noon, cold by one o’clock, supper on the following day.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Pumpkin soup from the freezer, thawed in the refrigerator overnight.",
+      "g": "g",
+      "e": {
+       "f": "wrong-group",
+       "o": "wrong-group"
+      }
+     },
+     {
+      "t": "Cold chicken stock that wobbles like jelly.",
+      "g": "f",
+      "e": {
+       "g": "fears-the-cloud",
+       "o": "fears-the-cloud"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Cloudy stock: it boiled hard for half an hour, then was chilled fast.",
+      "g": "f",
+      "e": {
+       "g": "fears-the-cloud",
+       "o": "fears-the-cloud"
+      }
+     },
+     {
+      "t": "A white lid of fat on the cold stock from yesterday.",
+      "g": "f",
+      "e": {
+       "g": "fears-the-cloud",
+       "o": "fears-the-cloud"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Soup that got too salty, because it cooked down to half.",
+      "g": "f",
+      "e": {
+       "g": "fears-the-cloud",
+       "o": "fears-the-cloud"
+      }
+     },
+     {
+      "t": "Gray foam rose on top while the bones began to simmer.",
+      "g": "f",
+      "e": {
+       "g": "fears-the-cloud",
+       "o": "fears-the-cloud"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Stock, brown and strong: the onion skins were cooked with it.",
+      "g": "f",
+      "e": {
+       "g": "fears-the-cloud",
+       "o": "fears-the-cloud"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Lentil soup so thick after a night in the refrigerator that the spoon stands.",
+      "g": "f",
+      "e": {
+       "g": "fears-the-cloud",
+       "o": "fears-the-cloud"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Noodles that drank up half the soup overnight in the cold.",
+      "g": "f",
+      "e": {
+       "g": "fears-the-cloud",
+       "o": "fears-the-cloud"
+      }
+     },
+     {
+      "t": "Beet soup that turned everything pink.",
+      "g": "f",
+      "e": {
+       "g": "fears-the-cloud",
+       "o": "fears-the-cloud"
+      }
+     },
+     {
+      "t": "Pea soup with a skin on top; it is ten minutes old.",
+      "g": "f",
+      "e": {
+       "g": "fears-the-cloud",
+       "o": "fears-the-cloud"
+      }
+     },
+     {
+      "t": "A full pot of stock left on the stove all night to cool.",
+      "g": "o",
+      "e": {
+       "g": "trusts-the-reboil",
+       "f": "trusts-the-reboil"
+      }
+     },
+     {
+      "t": "Chicken soup from noon, still lukewarm at five, boiled again for supper.",
+      "g": "o",
+      "e": {
+       "g": "trusts-the-reboil",
+       "f": "trusts-the-reboil"
+      }
+     },
+     {
+      "t": "Broth, chilled at once, eleven days in the refrigerator.",
+      "g": "o",
+      "e": {
+       "g": "trusts-the-reboil",
+       "f": "trusts-the-reboil"
+      }
+     },
+     {
+      "t": "The big pot went hot into the refrigerator at nine; at midnight the middle was still 95°F.",
+      "g": "o",
+      "e": {
+       "g": "trusts-the-reboil",
+       "f": "trusts-the-reboil"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Soup in a thermos that was lukewarm when it was filled at seven; now it is noon.",
+      "g": "o",
+      "e": {
+       "g": "trusts-the-reboil",
+       "f": "trusts-the-reboil"
+      }
+     },
+     {
+      "t": "Bean soup, out during the party from four to eight.",
+      "g": "o",
+      "e": {
+       "g": "trusts-the-reboil",
+       "f": "trusts-the-reboil"
+      }
+     },
+     {
+      "t": "Stock on the cold porch, 55°F outside, since yesterday.",
+      "g": "o",
+      "e": {
+       "g": "trusts-the-reboil",
+       "f": "trusts-the-reboil"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Vegetable soup: power out for a day, refrigerator at 60°F.",
+      "g": "o",
+      "e": {
+       "g": "trusts-the-reboil",
+       "f": "trusts-the-reboil"
+      }
+     },
+     {
+      "t": "It smells wonderful; it stood on the counter for six hours.",
+      "g": "o",
+      "e": {
+       "g": "trusts-the-reboil",
+       "f": "trusts-the-reboil"
+      }
+     },
+     {
+      "t": "A slow cooker with chicken soup, unplugged by mistake in the morning, found in the evening.",
+      "g": "o",
+      "e": {
+       "g": "trusts-the-reboil",
+       "f": "trusts-the-reboil"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-does-it-go-in",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "order",
+    "groups": {
+     "a": "at the start",
+     "m": "about 10 to 15 minutes before the end",
+     "e": "in the last minutes"
+    },
+    "items": [
+     {
+      "t": "onion, chopped",
+      "g": "a",
+      "e": {
+       "m": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "carrots in thick slices",
+      "g": "a",
+      "e": {
+       "m": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "bones for flavor",
+      "g": "a",
+      "e": {
+       "m": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "potato in big chunks",
+      "g": "a",
+      "e": {
+       "m": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "dry brown lentils",
+      "g": "a",
+      "e": {
+       "m": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "celery stalks, sliced thick",
+      "g": "a",
+      "e": {
+       "m": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "a bay leaf, taken out before serving",
+      "g": "a",
+      "e": {
+       "m": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "turnip in cubes",
+      "g": "a",
+      "e": {
+       "m": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "parsnip in thick pieces",
+      "g": "a",
+      "e": {
+       "m": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "soaked barley",
+      "g": "a",
+      "e": {
+       "m": "same-time-for-all",
+       "e": "same-time-for-all"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "small pasta shapes",
+      "g": "m",
+      "e": {
+       "a": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "zucchini in cubes",
+      "g": "m",
+      "e": {
+       "a": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "green beans in short pieces",
+      "g": "m",
+      "e": {
+       "a": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "dry white rice",
+      "g": "m",
+      "e": {
+       "a": "same-time-for-all",
+       "e": "same-time-for-all"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "potato in tiny cubes",
+      "g": "m",
+      "e": {
+       "a": "same-time-for-all",
+       "e": "same-time-for-all"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "cauliflower in small pieces",
+      "g": "m",
+      "e": {
+       "a": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "sweet pepper in strips",
+      "g": "m",
+      "e": {
+       "a": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "broccoli stems in thin slices",
+      "g": "m",
+      "e": {
+       "a": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "red split lentils",
+      "g": "m",
+      "e": {
+       "a": "same-time-for-all",
+       "e": "same-time-for-all"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "cabbage in thin strips",
+      "g": "m",
+      "e": {
+       "a": "same-time-for-all",
+       "e": "same-time-for-all"
+      }
+     },
+     {
+      "t": "baby spinach",
+      "g": "e",
+      "e": {
+       "a": "goes-by-taste",
+       "m": "goes-by-taste"
+      }
+     },
+     {
+      "t": "chopped parsley",
+      "g": "e",
+      "e": {
+       "a": "goes-by-taste",
+       "m": "goes-by-taste"
+      }
+     },
+     {
+      "t": "frozen peas",
+      "g": "e",
+      "e": {
+       "a": "goes-by-taste",
+       "m": "goes-by-taste"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "lemon juice",
+      "g": "e",
+      "e": {
+       "a": "goes-by-taste",
+       "m": "goes-by-taste"
+      }
+     },
+     {
+      "t": "leftover cooked chicken in strips",
+      "g": "e",
+      "e": {
+       "a": "goes-by-taste",
+       "m": "goes-by-taste"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "canned beans",
+      "g": "e",
+      "e": {
+       "a": "goes-by-taste",
+       "m": "goes-by-taste"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "a spoonful of cream",
+      "g": "e",
+      "e": {
+       "a": "goes-by-taste",
+       "m": "goes-by-taste"
+      }
+     },
+     {
+      "t": "fresh basil leaves",
+      "g": "e",
+      "e": {
+       "a": "goes-by-taste",
+       "m": "goes-by-taste"
+      }
+     },
+     {
+      "t": "cooked rice from the refrigerator",
+      "g": "e",
+      "e": {
+       "a": "goes-by-taste",
+       "m": "goes-by-taste"
+      }
+     },
+     {
+      "t": "the last pinch of salt",
+      "g": "e",
+      "e": {
+       "a": "goes-by-taste",
+       "m": "goes-by-taste"
+      },
+      "w": "w8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "salt-does-not-steam-away",
+   "can": "salt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pot": "8 cups of soup with 4 teaspoons of salt; it cooks down to 4 cups",
+      "key": "first 1/2 teaspoon in a cup, in the end 1 teaspoon in a cup: twice as salty"
+     },
+     {
+      "pot": "6 cups of soup with 3 teaspoons of salt; it cooks down to 5 cups",
+      "key": "first 1/2 teaspoon in a cup, in the end 3/5 teaspoon: a fifth more"
+     },
+     {
+      "pot": "10 cups of stock with no salt; it cooks down to 5 cups, then 2 teaspoons go in",
+      "key": "first none, in the end 2/5 teaspoon in a cup; that is why stock is often left unsalted"
+     },
+     {
+      "pot": "4 cups of soup with 2 teaspoons of salt; it cooks down to 3 cups, then 1 cup of water goes in",
+      "key": "1/2, then 2/3, then 1/2 again: water brings it back"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a sum about this pot: {pot}",
+   "ask": "how much salt is in one cup at the start? | and in the end? | where did the water go, and where did the salt go? | what rule for the cook follows from it? | compare: {key}",
+   "watch": [
+    {
+     "see": "If you divided salt by cups both times",
+     "means": "The salt stays the same, only the cups change.",
+     "next": "Say the rule in one sentence."
+    },
+    {
+     "see": "If you made the salt less too",
+     "means": "Steam is water; the salt stays in the pot.",
+     "next": "Think of the crust in a pot that boiled dry."
+    },
+    {
+     "see": "If you would throw in a potato to take out salt",
+     "means": "It drinks salty water, but it does not pick out the salt.",
+     "next": "More water, or more unsalted food, does it."
+    },
+    {
+     "see": "If your rule says never salt early",
+     "means": "A little early is fine.",
+     "next": "Say when the last salt goes in."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "the-pot-at-nine-oclock",
+   "can": "cool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pot": "6 quarts of chicken stock, done at 9:00 in the evening",
+      "tools": "five flat boxes, a sink, ice",
+      "key": "a grown-up strains and divides it into the flat boxes, about 2 inches deep; into the refrigerator by 9:45"
+     },
+     {
+      "pot": "3 quarts of bean soup, done at 6:30, eaten until 7:15",
+      "tools": "two flat dishes, a small refrigerator",
+      "key": "two flat dishes, side by side, not stacked; cold place by 7:30"
+     },
+     {
+      "pot": "4 quarts of vegetable soup, done at noon, room at 92°F",
+      "tools": "three bowls, ice, a cooler",
+      "key": "above 90°F there is only one hour: divide at once, bowls on ice, then into the cold"
+     },
+     {
+      "pot": "8 quarts of beef soup for a party the next day, done at 5:00",
+      "tools": "one freezer shelf, eight one-quart boxes",
+      "key": "eight boxes, not filled to the rim, side by side with gaps: some in the refrigerator, some in the freezer, all by 6:00; tomorrow back to a full boil"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the pot: {pot} | the kitchen has: {tools}",
+   "ask": "draw what a grown-up does with the hot soup, step by step, with clock times | why is one full pot in the refrigerator not enough? | what is written on the boxes? | compare: {key}",
+   "watch": [
+    {
+     "see": "If you made it flat",
+     "means": "A thin layer loses its heat fast.",
+     "next": "Say how deep: about 2 inches (5 cm)."
+    },
+    {
+     "see": "If you put the whole pot outside",
+     "means": "A cool night is rarely below 40°F (4°C), and animals come.",
+     "next": "Use the refrigerator."
+    },
+    {
+     "see": "If you waited until it was cool",
+     "means": "Those hours count.",
+     "next": "Start when the heat goes off."
+    },
+    {
+     "see": "If your drawing shows you with the pot",
+     "means": "Hot soup is heavy and burns.",
+     "next": "Give that job to a grown-up; yours are the labels and the clock."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "making stock": "hours of heat and raw bones: with a grown-up",
+  "stock against broth": "cooks and shops use the words differently: not scored"
+ },
+ "lines": {
+  "keep": "what do you say to this soup or stock? if the text gives no times, it was cold within an hour and is a day old",
+  "keep.g": "it was cooked gently and was cold in time",
+  "keep.f": "cloud, jelly, fat or salt are matters of looks and taste; it was cold in time",
+  "keep.o": "it was between 40°F and 140°F (4 and 60°C) too long, or it is too old; a new boil does not mend that",
+  "keep.w1": "cooks do this for big pots; the ice water stays outside the pot",
+  "keep.w2": "that is gelatin from the bones; it melts when it is warm",
+  "keep.w3": "fat floats up and gets stiff in the cold; it can be lifted off",
+  "keep.w4": "that is protein from the bones; cooks skim it off for a clear stock",
+  "keep.w5": "clean onion skins color a stock",
+  "keep.w6": "starch goes on taking up water; add some",
+  "keep.w7": "a full pot cools too slowly; it should have been divided into flat boxes",
+  "keep.w8": "55°F (13°C) is above 40°F (4°C): a cool porch is no refrigerator",
+  "order": "a soup simmers for 40 minutes. when does this go in?",
+  "order.a": "thick, hard or tough things need the whole time to turn soft or give off their taste",
+  "order.m": "small or half-soft things are done by then and would fall apart if they cooked from the start",
+  "order.e": "tender leaves, cooked food and sour or fresh things lose color or taste, or fall apart, if they cook long",
+  "order.w1": "barley takes about 40 minutes",
+  "order.w2": "rice takes about 15 to 18 minutes",
+  "order.w3": "small cubes are soft in about 10 to 12 minutes; big chunks need the start",
+  "order.w4": "split lentils are soft in about 15 minutes, whole brown ones are not",
+  "order.w5": "they were heated briefly before they were frozen and only need warming",
+  "order.w6": "it is already cooked and gets dry; it must only get hot: 165°F (74°C)",
+  "order.w7": "they are already cooked and only need to get hot",
+  "order.w8": "water has steamed off by then, so only now does the taste show how much is missing"
+ },
+ "sources": [
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
+  "times in the pot: general cooking knowledge, from memory",
+  "https://extension.psu.edu/preparing-and-preserving-your-own-chicken-or-turkey-stock (opened): 30 to 45 minutes for poultry"
+ ]
+}

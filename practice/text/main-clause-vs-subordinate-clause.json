@@ -1,0 +1,202 @@
+{
+ "title": "Main clauses and dependent clauses",
+ "intro": "You are learning to tell a main clause, which can stand alone, from a dependent clause, which cannot. Then you use that to guide your reader.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "takes-what-comes-first": {
+   "means": "You took the first part as the main clause. You may think the important part comes first.",
+   "next": "Look for “because,” “although,” “when” or “who.” What does it lead in?"
+  },
+  "takes-what-comes-last": {
+   "means": "You took the last part as the main clause. You may be waiting for the end.",
+   "next": "Read the last part alone. Can it stand?"
+  },
+  "overlooks-the-cut": {
+   "means": "The main clause goes on after the middle part. You may have stopped at the first comma.",
+   "next": "Cover the middle part and read the rest in one go."
+  },
+  "sees-a-cut-too-often": {
+   "means": "No part cuts this sentence in the middle. You may be going by commas only.",
+   "next": "Read the first part alone. Is it whole?"
+  },
+  "takes-the-leaning-part": {
+   "means": "You named the fact in the dependent clause. You may have chosen the bigger news or the longer part.",
+   "next": "Which word makes a part dependent? The other part is the main clause."
+  },
+  "sees-two-equals": {
+   "means": "You called the two parts equal. You may have stopped at seeing two facts.",
+   "next": "Say each part alone, with its first word. Which one waits for more?"
+  },
+  "overlooks-an-equal": {
+   "means": "These two parts are equal. You may think each sentence has only one main clause.",
+   "next": "“And,” “but,” “so,” “yet” or a semicolon join equals."
+  }
+ },
+ "tasks": {
+  "where-is-the-main-clause": {
+   "title": "Where is the main clause?",
+   "about": "This checks that you can find the main clause wherever it stands."
+  },
+  "what-does-the-main-clause-say": {
+   "title": "What is claimed?",
+   "about": "This checks that you can tell which fact the main clause carries."
+  },
+  "put-it-where-it-counts": {
+   "title": "Put it where it counts",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two facts, both true:\n1. “{a}”\n2. “{b}”",
+   "say": "Write one sentence with fact 1 in the main clause and one with fact 2 there. For example:\n“{x}”\n“{y}”\nAsk a partner, or yourself after a break, what each writer wants you to think. Who might write each: a fan, a rival, the seller or a customer? Now put the main clause first in both. Does the effect change? Is it fair to hide a fact in the dependent clause? Say when it is and when not.",
+   "watch": [
+    {
+     "see": "If you wrote that both sentences mean the same.",
+     "means": "You saw that the facts are the same.",
+     "next": "Ask which one the seller would print."
+    },
+    {
+     "see": "If the last part seems to win each time.",
+     "means": "You felt the weight the end carries.",
+     "next": "Compare all four versions aloud, since end and main clause can pull apart."
+    },
+    {
+     "see": "If one fact has fallen out.",
+     "means": "It is no longer the same report.",
+     "next": "Tick off both facts."
+    },
+    {
+     "see": "When you find a third way with “but.”",
+     "means": "You made two equals, so the reader must decide what counts.",
+     "next": "Compare it with the other two."
+    }
+   ]
+  },
+  "three-false-rules": {
+   "title": "False rules",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The rule:\n“{c}”",
+   "say": "Before you look, write a sentence that breaks the rule. Here is one that does:\n“{b}”\nMark the main clause in both. Why does it break the rule?\n{r}\nNext, write a test that always works. Try it on three long sentences from a book or newspaper. Explain your test to a partner, or write it as a note to yourself.",
+   "watch": [
+    {
+     "see": "If your sentence has no dependent clause.",
+     "means": "The rule was not tested yet.",
+     "next": "Add “because,” “when” or “who.”"
+    },
+    {
+     "see": "If your test is “It makes sense alone.”",
+     "means": "It mostly works, but “He said so” needs a sentence before it.",
+     "next": "Test for its own subject and verb, and no word that makes it wait."
+    },
+    {
+     "see": "If you marked only the first half of a cut main clause.",
+     "means": "The middle part hid the rest.",
+     "next": "Cover the middle and read on."
+    },
+    {
+     "see": "When a sentence from a book is only a fragment.",
+     "means": "The writer did it on purpose, as writers do.",
+     "next": "Ask what the missing main clause would be."
+    }
+   ],
+   "values": {
+    "Every dependent clause begins with a joining word such as because.": "Every dependent clause begins with a joining word such as “because.”",
+    "The dog that bit me ran off. The dog I like ran off.": "The dog that bit me ran off.\nThe dog I like ran off.",
+    "length says nothing; We left is the main clause": "Length says nothing. “We left” is the main clause.",
+    "it can come first or last, or be cut in two": "It can come first or last, or be cut in two.",
+    "who, which and that lead in dependent clauses too, and that can be left out": "“Who,” “which” and “that” lead in dependent clauses too, and “that” can be left out.",
+    "two main clauses can stand side by side": "Two main clauses can stand side by side."
+   }
+  }
+ },
+ "lines": {
+  "find": "Where does the main clause stand? Tap one. Then tap the check mark.",
+  "find.f": "The first part can stand alone. What follows is a dependent clause.",
+  "find.l": "The first part is a dependent clause. The last part can stand alone.",
+  "find.c": "Cover the middle part. What stands before and after it makes one whole sentence.",
+  "claim.i1": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i1.why": "“Although” turns the part about the long film into a dependent clause. The other fact stands in the main clause.",
+  "claim.i2": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i2.why": "“Although” turns the part about the exciting film into a dependent clause. The other fact stands in the main clause.",
+  "claim.i3": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i3.why": "“But” joins two main clauses, so both facts stand side by side.",
+  "claim.i4": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i4.why": "“Which” turns the part about the age into a dependent clause. The other fact stands in the main clause.",
+  "claim.i5": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i5.why": "“Which” turns the part about the taste into a dependent clause. The other fact stands in the main clause.",
+  "claim.i6": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i6.why": "A semicolon joins two main clauses, so both facts stand side by side.",
+  "claim.i7": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i7.why": "“While” turns the part about the playing into a dependent clause. The other fact stands in the main clause.",
+  "claim.i8": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i8.why": "“While” turns the part about the theft into a dependent clause. It is dependent even though it is the bigger news.",
+  "claim.i9": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i9.why": "“And” joins two main clauses, so both facts stand side by side.",
+  "claim.i10": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i10.why": "“Who” turns the part about the first time into a dependent clause. The other fact stands in the main clause.",
+  "claim.i11": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i11.why": "“Who” turns the part about the prize into a dependent clause. The other fact stands in the main clause.",
+  "claim.i12": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i12.why": "“Yet” joins two main clauses, so both facts stand side by side.",
+  "claim.i13": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i13.why": "“Because” turns the part about the river into a dependent clause. The other fact stands in the main clause.",
+  "claim.i14": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i14.why": "“Because” turns the part about the bridge into a dependent clause. The other fact stands in the main clause.",
+  "claim.i15": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i15.why": "“So” joins two main clauses in school grammar, so both facts stand side by side.",
+  "claim.i16": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i16.why": "“Even though” turns the part about the fear into a dependent clause. The other fact stands in the main clause.",
+  "claim.i17": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i17.why": "“Even though” turns the part about the water into a dependent clause. The other fact stands in the main clause.",
+  "claim.i18": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i18.why": "“But” joins two main clauses, so both facts stand side by side.",
+  "claim.i19": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i19.why": "“When” turns the part about the lamp into a dependent clause. The other fact stands in the main clause.",
+  "claim.i20": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i20.why": "“As” turns the part about the laughing into a dependent clause. The other fact stands in the main clause.",
+  "claim.i21": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i21.why": "A semicolon joins two main clauses, so both facts stand side by side.",
+  "claim.i22": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i22.why": "“Whose” turns the part about the name into a dependent clause. The other fact stands in the main clause.",
+  "claim.i23": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i23.why": "“That” turns the part about the eating into a dependent clause. The other fact stands in the main clause.",
+  "claim.i24": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i24.why": "“And” joins two main clauses, so both facts stand side by side.",
+  "claim.i25": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i25.why": "“Since” turns the part about the size into a dependent clause. The other fact stands in the main clause.",
+  "claim.i26": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i26.why": "“Where” turns the part about the room into a dependent clause. The other fact stands in the main clause.",
+  "claim.i27": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i27.why": "“But” joins two main clauses, so both facts stand side by side.",
+  "claim.i28": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i28.why": "“Though” turns the part about the leak into a dependent clause. The other fact stands in the main clause.",
+  "claim.i29": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i29.why": "“Though” turns the part about the mending into a dependent clause. The other fact stands in the main clause.",
+  "claim.i30": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i30.why": "“Yet” joins two main clauses, so both facts stand side by side.",
+  "claim.i31": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i31.why": "“Before” turns the part about the noticing into a dependent clause. The other fact stands in the main clause.",
+  "claim.i32": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i32.why": "“Before” turns the part about the apology into a dependent clause. The other fact stands in the main clause.",
+  "claim.i33": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i33.why": "“For” joins two main clauses here, so both facts stand side by side.",
+  "claim.i34": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i34.why": "“That” turns the part about the writing into a dependent clause. The other fact stands in the main clause.",
+  "claim.i35": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i35.why": "“That” turns the part about the loss into a dependent clause. The other fact stands in the main clause.",
+  "claim.i36": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i36.why": "“But” joins two main clauses, so both facts stand side by side.",
+  "claim.i37": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i37.why": "“As” turns the part about the growth into a dependent clause. The other fact stands in the main clause.",
+  "claim.i38": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i38.why": "“Although” turns the part about the dirt into a dependent clause. The other fact stands in the main clause.",
+  "claim.i39": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i39.why": "“And” joins two main clauses, so both facts stand side by side.",
+  "claim.i40": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i40.why": "“After” turns the part about the speech into a dependent clause. The other fact stands in the main clause.",
+  "claim.i41": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i41.why": "“Who” turns the part about the habit into a dependent clause. The other fact stands in the main clause.",
+  "claim.i42": "What stands in a main clause: one of the facts, or both? Tap one. Then tap the check mark.",
+  "claim.i42.why": "“But” joins two main clauses, so both facts stand side by side."
+ }
+}

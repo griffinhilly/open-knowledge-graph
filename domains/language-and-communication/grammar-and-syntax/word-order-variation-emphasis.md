@@ -20,60 +20,84 @@ status: validated
 # Word Order Variation for Emphasis and Meaning
 
 ## Core Idea
-Although English prefers SVO order, speakers can move elements to the sentence front for emphasis or to focus on what they're discussing. "Bone, the dog ate" fronts the object for emphasis; "That manuscript, she finally finished" fronts a specific object. These variations change what information is highlighted and can affect rhythm and emotional impact.
+The usual order in English is subject, verb, object, as in “My sister had never seen that bird.” You can put another part first, to give it weight or to link back: “That bird my sister had never seen.” After “never,” “hardly” or “only then,” the helping verb comes before the subject: “Never had she seen it.” Who does what stays the same, but what your reader notices first and last changes.
 
 ## How It's Best Learned
-Compare standard SVO sentences with variations: "Dogs love meat" vs. "Meat, dogs love." Notice how moving the object to the front shifts emphasis. Experiment with moving different sentence elements forward and observe the effect.
+1. Write a sentence in the usual order and mark its parts: who, does, what, when, where.
+2. Put one part after the other at the front, and read each version aloud.
+3. Look for a negative or limiting word in the opening, such as “never,” “seldom,” “hardly,” “not once” or “only then.” If there is one, use the order of a question (inversion).
+4. Write the sentence that comes before. Which version follows best?
+5. Keep the usual order unless the turned one does a job: it ties, sets against or gives weight.
+
+If you are stuck, say it as a question first: “had she seen it?” Then put “never” in front.
 
 ## Common Misconceptions
-- Thinking all word order variations are errors (many are stylistic or emphatic choices).
-- Not recognizing that some variations require special intonation or punctuation to sound natural.
+- You think that each unusual order is an error. Many are old, good English.
+- You write “Never I have seen.” After “never” the helping verb comes first: “Never have I seen.”
+- You use that order after each opening. “In June we left” stays as it is.
+- You take the first one named as the doer, the subject. In “The fox the hounds never found,” the hounds do the looking.
+- You turn many sentences to sound grand. One is noticed, but ten are tiring.
 
 ## Questions
 
 ```yaml
-- question: "A writer produces the sentence: 'That treaty, historians have debated for decades.' When is this fronted word order most effective?"
+- question: "I like most vegetables. Which sentence goes on best if you want to set one of them against the rest?"
   type: multiple-choice
   options:
-    - "When the writer wants to sound formal and demonstrate stylistic sophistication"
-    - "When 'that treaty' has already been introduced in the preceding text and the writer wants to continue discussing it as the topic"
-    - "When 'that treaty' is being mentioned for the first time, to create intrigue"
-    - "When the writer wants to hide who is performing the action"
-  answer: 1
-  explanation: "Topicalization — fronting an element to sentence-initial position — works best when the fronted element is already established information (old information) that the reader is already tracking. The fronted element becomes the topic ('what this sentence is about'), and the rest of the sentence delivers the new information (the comment). Fronting something the reader hasn't encountered yet is disorienting — it presents something as a topic before any context makes it trackable. The technique signals 'we're continuing to talk about this thing you already know about,' not 'here's something surprising.'"
+    - "Celery I cannot stand."
+    - "I cannot stand it at all."
+    - "Stand celery I cannot."
+    - "Cannot I stand celery."
+  answer: 0
+  explanation: "“Celery” at the front stands against the other vegetables. “I cannot stand it at all” does not say which one. “Stand celery I cannot” and “Cannot I stand celery” are not an English order."
 
-- question: "A student marks the sentence 'Never have I encountered such a thorough analysis' as a grammatical error because the subject and verb are inverted. What is the correct assessment?"
+- question: "Which sentence has a right order after its first words?"
   type: multiple-choice
   options:
-    - "The student is correct — English requires the subject to precede the verb in all sentences"
-    - "The inversion is acceptable in speech but should be corrected in formal writing"
-    - "The inversion is a deliberate stylistic choice that creates emphasis and formal register, triggered by the negative adverb 'never' at the sentence start"
-    - "The sentence has a different error — 'never' should be replaced with 'not ever' for grammatical correctness"
+    - "Never I have heard such a noise."
+    - "Hardly we had sat down."
+    - "Not once did he thank us."
+    - "Only then she did smile."
   answer: 2
-  explanation: "Subject-auxiliary inversion after fronted negative adverbs (never, rarely, seldom, not only, hardly) is a grammatical construction in English, not an error. It is not a departure from the rules but the application of a specific rule: negative adverb fronting triggers inversion for emphasis and elevated register. The result is more formal and emphatic than the standard 'I have never encountered...' The student's error is treating SVO as the only acceptable pattern, when in fact English has several grammatical word-order constructions for specific rhetorical purposes."
+  explanation: "After “never,” “hardly,” “not once” and “only then,” the helping verb comes before the subject. Only “Not once did he thank us” has that order."
 
-- question: "In English sentences, the element placed at the end typically carries the new, most important information — while the beginning sets up the topic."
+- question: "In many good texts, a sentence begins with something the reader knows and ends with what is new."
   type: true-false
   answer: true
-  explanation: "This is the old-before-new principle (also called topic-comment structure). Readers process sentences by treating sentence-initial elements as the topic — what the sentence is 'about' — and sentence-final elements as the comment — what is being claimed or what is new. End position carries the most communicative weight because it is where readers expect the new information to arrive. Good prose writers exploit this: they manage what the reader holds in memory at the start of each sentence and what they receive as news at the end."
+  explanation: "It is a habit that helps the reader, not a law. A writer can break it to surprise."
 
-- question: "Variations from standard SVO order in English (such as fronting an object or inverting subject and verb) are purely decorative — they change the rhythm but not the logical or informational structure of the sentence."
+- question: "In “The fox the hounds never found,” “the fox” was looking for “the hounds.”"
   type: true-false
   answer: false
-  explanation: "Word order variation directly changes informational structure, not just rhythm. Fronting an element shifts it from comment position (where new information belongs) to topic position (where old, already-established information belongs). This changes what the reader perceives as the sentence's topic, how the sentence connects to what precedes it, and what the reader processes as news. 'The chef cooked the fish' and 'The fish, the chef cooked' contain the same facts but deliver them differently — the first is about the chef, the second is about the fish. The structure, not just the sound, has changed."
+  explanation: "“The hounds” stands right before the verb and is the subject. “The fox” is the one that was not found, and it was put at the front for weight."
 
-- question: "What is the old-before-new principle, and how does it explain why a writer might front an element in a sentence?"
+- question: "Turn this sentence so that it begins with “hardly”: “We had hardly sat down when the lights went out.” What else changes?"
   type: short-answer
-  answer: "The old-before-new principle states that readers process sentences most naturally when established (old) information appears at the beginning and new information appears at the end. A writer fronts an element — moves it to sentence-initial position — when that element is already established in the reader's working memory and should serve as the topic (what the sentence is about), rather than as new information. Fronting aligns the topic position with already-established content, ensuring smooth information flow across sentences."
-  explanation: "Understanding this principle reframes word order variation from 'decoration' to 'structural information management.' Writers who control topic-comment structure can guide what readers hold in working memory, what they receive as surprising, and how each sentence connects to the one before it. The technique is most visible when something feels off: a sentence that fronts new, unknown information as if it were the topic feels disorienting because it violates the reader's expectation of where old and new information belong."
+  answer: "“Hardly had we sat down when the lights went out.” The helping verb “had” now stands before the subject “we.”"
+  explanation: "It is the order of a question (inversion), though nobody asks. The facts are the same, but the sentence sounds more sudden."
 ```
 
 ## Explainer
 
-You know that English defaults to Subject-Verb-Object order: "The chef cooked the fish." This is the baseline — the word order your reader or listener expects. Understanding what happens when you deviate from it is the key to using variation intentionally rather than accidentally, because every departure from SVO sends a signal about what deserves attention.
+Read two lines: “My sister had never seen that bird.” “That bird my sister had never seen.” The facts are the same. What is different?
 
-Information at the beginning and end of a sentence receives more attention than information in the middle. The beginning sets the **topic** (what the sentence is "about"); the end carries the **comment** (what is being claimed about the topic). This is sometimes called **topic-comment structure**. In "The chef cooked the fish," the chef is the topic and the cooking of the fish is the comment — the new information. If you front the object — "The fish, the chef cooked" — you've shifted the topic: now the sentence is about the fish, and what's new is who cooked it. This technique, called **topicalization**, is most useful when the fronted element has already been introduced in the preceding sentence and you want to continue on that thread. Fronting something the reader hasn't encountered yet is disorienting; fronting something they're already tracking confirms they're in the right place.
+The first line begins with “my sister.” The second puts the bird before your eyes.
 
-**Inversion** — reversing the typical subject-verb order — creates a stronger emphatic effect. "Never have I seen such courage" is more formal and emphatic than "I have never seen such courage." Inversions occur naturally after negative adverbs (never, rarely, seldom, not only) placed at the sentence start, and they signal elevated register and high emphasis. A subtler version is the **existential "there"** construction: "There is a problem with this approach" has the same information as "A problem exists with this approach" but uses an expletive subject to delay the real subject and bring it into comment position, where it receives more stress.
+The usual order is **subject** (who does it), **verb**, **object** (what it is done to). There are three reasons to put another part at the front. It is known from the sentence before. It stands against something else: “Peas I like, celery I hate.” Or it should weigh more.
 
-Good prose manages **information flow** across sentences by moving from old (already-established) information at the start to new information at the end. Word order variation is often in service of this old-before-new principle: you front an element not for dramatic effect but to ensure the sentence's topic aligns with what the reader is already tracking. When you understand this, word order variation stops feeling like decoration and becomes a structural choice — a way of managing what readers hold in working memory and what they receive as news.
+A negative or limiting word at the front does something special: “never,” “seldom,” “hardly,” “not once,” “only then.” After these comes the order of a question, called **inversion**.
+
+Work through this example: “I have seldom laughed so much.” You want “seldom” to go first.
+
+1. Take it to the front: “Seldom I have laughed so much.”
+2. Is it a negative or limiting word? “Seldom” means “not often,” so yes.
+3. So the helping verb goes before the subject: “Seldom have I laughed so much.”
+4. If there is no helping verb, “do” steps in. “She seldom laughs” becomes “Seldom does she laugh.”
+
+With an ordinary opening, nothing else moves: “In June we left,” not “In June left we.” German and Dutch do turn it there, but English mostly does not.
+
+Places are special. “Down the hill rolled the cart” is fine with a noun. With a **pronoun**, a word such as “it,” you write “Down the hill it rolled.”
+
+Who does what? In turned lines, look at the word right before the verb. If only a place or an adverb stands there, look right after it. Look also at “him,” “her” and “them,” which are never the doers.
+
+The usual order is still the best one most of the time. A turned line is a spotlight: it works because the rest of the stage is dark.

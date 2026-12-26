@@ -1,0 +1,214 @@
+{
+ "title": "Is or are with and, or, nor",
+ "intro": "You are learning which verb follows a compound subject, two names joined by “and,” “or” or “nor.” Word order matters too.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "adds-them-up": {
+   "means": "You took the plural after “or” or “nor.” You may be counting everybody named.",
+   "next": "Ask: does the sentence speak of both together, or of one or the other?"
+  },
+  "takes-the-far-one": {
+   "means": "You went by the one farther from the verb. You may be looking at the first one.",
+   "next": "Put a finger on the verb. Who stands next to it?"
+  },
+  "goes-by-the-last-name": {
+   "means": "You went by the last one after “and.” You may be using the rule for “or.”",
+   "next": "“And” adds. How many are there together?"
+  },
+  "misses-each": {
+   "means": "You took the plural although “each” or “every” stands there. You may see only the “and.”",
+   "next": "“Each” and “every” look at one at a time."
+  },
+  "keeps-the-old-verb": {
+   "means": "You changed the words but kept the old verb.",
+   "next": "Put a finger on the verb. Who stands next to it now?"
+  },
+  "wrong-pair-word": {
+   "means": "You mixed “either” with “nor,” or “neither” with “or.” The pairs may not sound like pairs yet.",
+   "next": "Say them together: “either, or” and “neither, nor.”"
+  }
+ },
+ "tasks": {
+  "is-or-are-with-a-twist": {
+   "title": "Is or are?",
+   "about": "This checks that you can choose the verb after “and,” “or” and “nor.”"
+  },
+  "change-one-thing": {
+   "title": "Change one thing",
+   "about": "This checks that you keep the verb right when the words or the order change."
+  },
+  "one-thing-or-two": {
+   "title": "One thing or two?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write both:\n1. “{a}”\n2. {b}",
+   "say": "The same two names with “and” get two verbs. What do you picture each time? Draw both. The answer:\n{n}\nSo finish this rule: “and” takes the plural, unless … Find three more pairs that people treat as one thing. A partner can show one finger or two as you say each. Some people say “are” for both, and that is no mistake, since they see two things.",
+   "watch": [
+    {
+     "see": "If you hear no difference.",
+     "means": "You may always say “are,” as many do.",
+     "next": "Ask only for the picture: one plate or two pots?"
+    },
+    {
+     "see": "If you called the first line a mistake.",
+     "means": "You follow the plain rule, but the meaning says otherwise.",
+     "next": "Ask how many dinners there are."
+    },
+    {
+     "see": "If you listed pairs such as “cats and dogs.”",
+     "means": "Two groups stay two.",
+     "next": "Ask if one name on a menu would fit."
+    },
+    {
+     "see": "If you turned the names round, as in “jelly and peanut butter.”",
+     "means": "The fixed name is gone and “are” sounds better.",
+     "next": "Note that the order is part of the name."
+    }
+   ],
+   "safety": "Name foods only. Nobody has to taste anything.",
+   "values": {
+    "one dish on one plate; two things in two pots": "One dish on one plate, or two things in two pots.",
+    "one person with two jobs; two people, because my stands twice": "One person with two jobs, or two people, because “my” stands twice.",
+    "one filling; two jars": "One filling, or two jars.",
+    "Peanut butter and jelly stand on the shelf.": "“Peanut butter and jelly stand on the shelf.”",
+    "Rice and beans are cooked in two pots.": "“Rice and beans are cooked in two pots.”",
+    "My friend and my coach are here.": "“My friend and my coach are here.”",
+    "one way of working; two words that are counted": "One way of working, or two words that are counted."
+   }
+  },
+  "sign-without-a-stumble": {
+   "title": "A sign without a stumble",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A sign says:\n“{l}”",
+   "say": "Mend the verb by the school rule:\n“{r}”\nRead it aloud. Do you still stumble? Many people do. Now write a sign that no reader stumbles on, keeping the message. For example:\n“{d}”\nTricks: put the many last, use “must” or “can,” say it with “and,” or make two short sentences. Show your sign for three seconds. What did your partner understand? Alone, reread it later.",
+   "watch": [
+    {
+     "see": "If your new sign says something else.",
+     "means": "A choice became both, or the other way round.",
+     "next": "Ask who must do what now."
+    },
+    {
+     "see": "If you think the first sign was good enough.",
+     "means": "Everybody would understand it.",
+     "next": "Ask who might judge the writer by it, and whether that is fair."
+    },
+    {
+     "see": "If you found only one trick.",
+     "means": "One is enough for a sign.",
+     "next": "Try “must” or “can” as well."
+    },
+    {
+     "see": "If the mended verb sounds wrong to you.",
+     "means": "The rule and the ear do not always agree.",
+     "next": "Write it another way for that reason."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "choose": "Which verb does school English ask for? Tap one. Then tap the check mark.",
+  "choose.i": "The one that decides is one.",
+  "choose.a": "The one that decides, or both together, are more than one.",
+  "choose.w1": "With “nor,” the nearer one decides: “the owl.”",
+  "choose.w2": "With “or,” the nearer one decides: “their mother.”",
+  "choose.w3": "“Every” looks at one at a time, even with “and.”",
+  "choose.w4": "“Each” looks at one at a time.",
+  "choose.w5": "“Or” offers a choice between two single things, so one decides.",
+  "choose.w6": "With “nor,” the nearer one, “milk,” takes “is.”",
+  "choose.w7": "In the question “the owl” stands next to the verb.",
+  "choose.w8": "The sentence is about “the coach.” “Not the players” takes them out.",
+  "choose.w9": "“Or” means one or the other, so one decides.",
+  "choose.w10": "The nearer one decides: “the roof.”",
+  "choose.w11": "“Every” looks at one at a time.",
+  "choose.w12": "With “or,” the nearer one decides: “one big lamp.”",
+  "choose.w13": "In the question “the drum” stands next to the verb.",
+  "choose.w14": "With “nor” and two single people, the nearer one decides.",
+  "choose.w15": "“Each” looks at one at a time.",
+  "choose.w16": "With “nor,” the nearer one decides: “the parcel.”",
+  "choose.w17": "With “or,” the nearer one decides: “the goat.”",
+  "choose.w19": "“Or” picks one of the two, so the verb is for one.",
+  "choose.w20": "“Or” means one or the other, and the nearer one is one.",
+  "choose.w21": "The nearer one decides: “my aunt.”",
+  "choose.w22": "“Every” looks at one at a time, even with three things.",
+  "choose.w23": "With “nor,” the nearer one decides: “the mice.”",
+  "choose.w24": "With “or,” the nearer ones decide: “the twins.”",
+  "choose.w25": "“And” adds: two things together.",
+  "choose.w26": "“And” adds: two things together.",
+  "choose.w27": "In the question “the mice” stand next to the verb.",
+  "choose.w28": "The sentence is about “the players.” “Not the coach” takes that one out.",
+  "choose.w29": "The nearer ones decide: “the walls.”",
+  "choose.w30": "“Both … and” adds two together.",
+  "choose.w31": "With “or,” the nearer ones decide: “two small lamps.”",
+  "choose.w32": "In the question “the trumpets” stand next to the verb.",
+  "choose.w33": "“My” stands twice, so these are two people.",
+  "choose.w34": "With “nor,” the nearer ones decide: “the sailors.”",
+  "choose.w35": "“And” adds: two things together.",
+  "choose.w36": "With “nor,” the nearer ones decide: “the letters.”",
+  "choose.w37": "With “or,” the nearer ones decide: “the dogs.”",
+  "choose.w38": "“And” adds: two things together.",
+  "choose.w39": "“And” adds, also in a question.",
+  "choose.w40": "“And” adds: two things together.",
+  "choose.w41": "The nearer ones decide: “my uncles.”",
+  "choose.w42": "“And” adds: here are three things.",
+  "choose.w43": "With “nor” and two groups, the nearer one is more than one.",
+  "choose.w44": "“And” adds: here are two things to learn.",
+  "change.i1": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i1.why": "Now “the owl” stands next to the verb, and it is one.",
+  "change.i2": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i2.why": "Now “my cousins” stand next to the verb, and they are many.",
+  "change.i3": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i3.why": "Now “the sailors” stand next to the verb, and they are many.",
+  "change.i4": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i4.why": "Now “the nurses” stand next to the verb, and they are many.",
+  "change.i5": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i5.why": "“The coach” stands next to the verb now, and it is one.",
+  "change.i6": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i6.why": "“The singer” stands next to the verb now, and it is one.",
+  "change.i7": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i7.why": "“The baker” stands next to the verb now, and it is one.",
+  "change.i8": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i8.why": "“The owner” stands next to the verb now, and it is one.",
+  "change.i9": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i9.why": "“The students” stand next to the verb, and they are many.",
+  "change.i10": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i10.why": "“The waiters” stand next to the verb, and they are many.",
+  "change.i11": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i11.why": "“The voters” stand next to the verb, and they are many.",
+  "change.i12": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i12.why": "“The trumpets” stand next to the verb, and they are many.",
+  "change.i13": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i13.why": "In the question “the cook” stands next to the verb, and that is one.",
+  "change.i14": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i14.why": "In the question “the twins” stand next to the verb, and they are two.",
+  "change.i15": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i15.why": "In the question “the lamp” stands next to the verb, and it is one.",
+  "change.i16": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i16.why": "In the question “the maps” stand next to the verb, and they are many.",
+  "change.i17": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i17.why": "“Every” looks at one at a time, even with “and.”",
+  "change.i18": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i18.why": "“Each” looks at one at a time, so the verb is for one.",
+  "change.i19": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i19.why": "After “every,” the names and the verb are for one.",
+  "change.i20": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i20.why": "After “each,” the names and the verb are for one.",
+  "change.i21": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i21.why": "“My” stands only once, so one person is both.",
+  "change.i22": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i22.why": "“The” stands only once, so one person does both.",
+  "change.i23": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i23.why": "“Our” stands twice now, so “and” adds two people.",
+  "change.i24": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i24.why": "“Her” stands twice now, so “and” adds two people.",
+  "change.i25": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i25.why": "“And” adds, so two animals are awake together.",
+  "change.i26": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i26.why": "“And” adds, so two of them leave.",
+  "change.i27": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i27.why": "“Or” offers a choice between two single things, so one decides.",
+  "change.i28": "Change the sentence as it says. Which one is right in school English? Tap one. Then tap the check mark.",
+  "change.i28.why": "“Or” speaks of one or the other, so the verb is for one."
+ }
+}

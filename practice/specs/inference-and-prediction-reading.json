@@ -1,0 +1,741 @@
+{
+ "topic": "inference-and-prediction-reading",
+ "learner": "self",
+ "understand": {
+  "formula": "an inference joins a clue in the text with something you know about the world",
+  "strength": "inferences have strengths: must be so, is likely, is possible; do not claim more than the clues carry",
+  "clash": "one line that speaks against it can bring an inference down",
+  "knowledge": "often the hidden part is the piece of knowledge; name it, and you can check it",
+  "predict": "a prediction is an inference about what comes next; it uses clues, and also what such stories often do",
+  "wrong": "a prediction can be well reasoned and still not come true"
+ },
+ "can": {
+  "far": {
+   "claim": "recognize",
+   "does": "chooses the conclusion that goes as far as the clues and no farther"
+  },
+  "bridge": {
+   "claim": "explain",
+   "does": "names the piece of knowledge that joins clue and conclusion"
+  },
+  "ladder": {
+   "claim": "produce",
+   "does": "sorts own conclusions by strength and writes the clue that would raise or sink them"
+  },
+  "twist": {
+   "claim": "transfer",
+   "does": "finds out why a good prediction failed"
+  }
+ },
+ "errors": {
+  "goes-too-far": {
+   "looks": "chooses a conclusion that says more than the clues",
+   "suggests": "the strongest claim sounds the smartest",
+   "next": "could the clues be true and this still be false? how easily?"
+  },
+  "against-the-text": {
+   "looks": "chooses something that a line in the text shuts out",
+   "suggests": "may have missed a small word",
+   "next": "read once more: which line does not fit?"
+  },
+  "only-repeats": {
+   "looks": "repeats the clue instead of naming what one has to know",
+   "suggests": "the knowledge is so ordinary that it goes unnoticed",
+   "next": "what would somebody from another planet not understand here?"
+  },
+  "true-but-no-bridge": {
+   "looks": "names something true that does not lead from the clue to the conclusion",
+   "suggests": "it has the same topic",
+   "next": "say: clue, and because ..., therefore ... does it work?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "as-far-as-the-clues-go",
+   "can": "far",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "far",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two plates in the sink, two cups on the table. Lena lives alone.",
+      "a": "Somebody has probably eaten with Lena.",
+      "no": {
+       "Lena has a new friend who cooks for her.": "goes-too-far",
+       "Lena has not eaten at home for a week.": "against-the-text"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The old man reads the menu at arm’s length and then asks for “the soup, whatever it is.”",
+      "a": "He has trouble reading the menu.",
+      "no": {
+       "He is nearly blind.": "goes-too-far",
+       "He is not hungry at all.": "against-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "When the teacher says “partners,” Omar begins to look for something in his bag.",
+      "a": "Omar may be afraid of finding no partner.",
+      "no": {
+       "Nobody in the class likes Omar.": "goes-too-far",
+       "Omar has not heard the teacher.": "against-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The snow in front of the door is smooth. The light in the hall is on.",
+      "a": "Nobody has used this door since the snow.",
+      "no": {
+       "The whole family is away on vacation.": "goes-too-far",
+       "Somebody has just come in here.": "against-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Vera signs the paper without reading it, and hands the pen back with the wrong end first.",
+      "a": "Her mind seems to be somewhere else.",
+      "no": {
+       "She is signing away her house to a stranger.": "goes-too-far",
+       "She is checking each word with care.": "against-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The baker writes “closed” on the door, crosses it out, writes “back soon,” and crosses that out, too.",
+      "a": "He is not sure whether he will be back.",
+      "no": {
+       "He is on the run from the police.": "goes-too-far",
+       "He is sure that he will be back at noon.": "against-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Mina’s shoes stand by the bed, one of them wet. It has not rained for a week.",
+      "a": "One of her feet has been in water.",
+      "no": {
+       "She fell into the lake last night.": "goes-too-far",
+       "She was caught in the rain.": "against-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The dog has not touched its food. It lies with its nose to the gap under the door.",
+      "a": "The dog is waiting for somebody.",
+      "no": {
+       "The dog will never eat again as long as it lives.": "goes-too-far",
+       "The dog is lying in its basket.": "against-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“I have never been here,” says the guest. He ducks under the low beam in the dark hallway.",
+      "a": "He probably knows this house.",
+      "no": {
+       "He grew up in this house.": "goes-too-far",
+       "He has hit his head on the beam.": "against-the-text"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "All the clocks in the shop show another time. The clockmaker asks a customer how late it is.",
+      "a": "He does not trust his own clocks.",
+      "no": {
+       "He has never mended a clock in his life.": "goes-too-far",
+       "All of his clocks are right.": "against-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The boy counts the coins once more. Then he puts one of the two apples back.",
+      "a": "He cannot pay for both apples.",
+      "no": {
+       "His family has nothing to eat at home.": "goes-too-far",
+       "He has more money than he needs.": "against-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Hana hears the car, turns off the radio, and sits down at her homework.",
+      "a": "She wants to be found at her work.",
+      "no": {
+       "She has been working for hours.": "against-the-text",
+       "Her father has forbidden the radio forever.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The letter begins “Dear Sir” and ends “Your loving daughter.”",
+      "a": "Something is wrong between the two.",
+      "no": {
+       "She has not seen her father for ten years.": "goes-too-far",
+       "She writes to a man she does not know.": "against-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The guide lets the group go ahead and walks last. Every few minutes she counts under her breath.",
+      "a": "She wants to make sure that all are there.",
+      "no": {
+       "Somebody was lost on her last tour.": "goes-too-far",
+       "She does not know how many they are.": "against-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Three umbrellas hang in the hall. It is raining, and Paul comes home soaked.",
+      "a": "He did not take an umbrella along.",
+      "no": {
+       "He lost his umbrella on the bus.": "goes-too-far",
+       "There was no umbrella in the house.": "against-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The singer smiles at the audience. Behind her back her fingers are tearing a program into strips.",
+      "a": "She is more nervous than she shows.",
+      "no": {
+       "She will forget her words tonight.": "goes-too-far",
+       "She is quite calm all evening.": "against-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In the photo everybody looks at the camera, only Aunt Rosa looks at Uncle Max.",
+      "a": "He mattered to her at that moment.",
+      "no": {
+       "They got married soon afterward.": "goes-too-far",
+       "She was not there when it was taken.": "against-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The suitcase is light when he leaves and light when he comes back. The customs man lets him pass both times with a nod.",
+      "a": "The customs man seems to know him.",
+      "no": {
+       "He is smuggling diamonds.": "goes-too-far",
+       "He had to open the suitcase twice at the border.": "against-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "At the end of the meeting the chair asks for questions and is already putting on his coat.",
+      "a": "He does not want any questions.",
+      "no": {
+       "He is about to lose his job.": "goes-too-far",
+       "He has time for a long talk.": "against-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Sam says that he liked the soup. The plant beside his chair is standing in a puddle with noodles.",
+      "a": "Sam did not eat the soup.",
+      "no": {
+       "Sam cannot stand any soup.": "goes-too-far",
+       "Sam has asked for a second plate.": "against-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The new neighbor greets everyone on the stairs by name on the very first day.",
+      "a": "He has found out about them beforehand.",
+      "no": {
+       "He is a spy from another country.": "goes-too-far",
+       "He has been living here for years.": "against-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Grandmother puts the photo away when the bell rings, and takes it out again when the guest has gone.",
+      "a": "She does not want the guest to see it.",
+      "no": {
+       "The guest is the one in the photo.": "goes-too-far",
+       "She has shown it to the guest.": "against-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The runner looks back twice in the last hundred yards. There is nobody behind him.",
+      "a": "He is not sure of his win.",
+      "no": {
+       "He has cheated in this race.": "goes-too-far",
+       "Somebody is right on his heels.": "against-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Aisha has written the invitation five times. The fifth lies in the wastebasket like the others.",
+      "a": "She cannot find the right words.",
+      "no": {
+       "She hates the people she is inviting.": "goes-too-far",
+       "She has mailed the invitation.": "against-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-hidden-bridge",
+   "can": "bridge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bridge",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Clue: There was frost on the inside of the window.\nConclusion: The room had not been heated.",
+      "a": "Frost forms only where it is freezing cold.",
+      "no": {
+       "A window is made out of thin glass.": "true-but-no-bridge",
+       "There was frost on the inside.": "only-repeats"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Clue: The candle was an inch shorter than at supper.\nConclusion: It had been burning for a while.",
+      "a": "A candle gets shorter as it burns.",
+      "no": {
+       "Candles are often white.": "true-but-no-bridge",
+       "The candle was shorter than before.": "only-repeats"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Clue: She carried the baby’s shoes to the attic.\nConclusion: The baby had grown.",
+      "a": "Small children soon outgrow their shoes.",
+      "no": {
+       "An attic lies under the roof of a house.": "true-but-no-bridge",
+       "She took the shoes upstairs and left them there.": "only-repeats"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Clue: His tan stopped at the wrist.\nConclusion: He had worked outside in long sleeves.",
+      "a": "Skin tans only where the sun reaches it.",
+      "no": {
+       "A wrist joins hand and arm and has many bones.": "true-but-no-bridge",
+       "His hands were darker than his arms that summer.": "only-repeats"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Clue: The moss on the step was unbroken.\nConclusion: Nobody had walked there for a long time.",
+      "a": "Feet wear moss away.",
+      "no": {
+       "Moss is a small green plant.": "true-but-no-bridge",
+       "There was moss on the step, all over it.": "only-repeats"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Clue: She tore the letter up before she cried.\nConclusion: The letter was the reason.",
+      "a": "People often react to what they have just read.",
+      "no": {
+       "Letters are put into envelopes and carried by the mail.": "true-but-no-bridge",
+       "First she tore it, and then she cried.": "only-repeats"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Clue: The horses were wet, but the road was dry.\nConclusion: They had been ridden hard.",
+      "a": "Horses sweat when they run.",
+      "no": {
+       "Horses have four legs and a tail.": "true-but-no-bridge",
+       "The road was dry that day.": "only-repeats"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Clue: There was dust on every book but one.\nConclusion: That one had been taken out lately.",
+      "a": "Dust settles on things that nobody touches.",
+      "no": {
+       "Books are printed on paper, mostly in black ink.": "true-but-no-bridge",
+       "One book had no dust on it at all.": "only-repeats"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Clue: The milk at the door was sour, all four bottles.\nConclusion: Nobody had been home for days.",
+      "a": "Milk is taken in daily, and it sours in time.",
+      "no": {
+       "Milk comes from cows and goats.": "true-but-no-bridge",
+       "Four bottles stood in a row at the door.": "only-repeats"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Clue: He knew the way to the bathroom.\nConclusion: He had been in this house before.",
+      "a": "Inside a strange house one has to ask or search.",
+      "no": {
+       "Most houses have a bathroom with a door that one can lock.": "true-but-no-bridge",
+       "He did not ask for the way to the bathroom.": "only-repeats"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Clue: The bread was still warm.\nConclusion: The baker could not be far.",
+      "a": "Bread cools down within a few hours.",
+      "no": {
+       "Bread is made of flour and water.": "true-but-no-bridge",
+       "The bread had not become cold.": "only-repeats"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Clue: Every glass but his had been drunk from.\nConclusion: He may have known about the poison.",
+      "a": "Nobody drinks what he believes to be poisoned.",
+      "no": {
+       "A glass can break when it falls on a stone floor.": "true-but-no-bridge",
+       "His glass was still full.": "only-repeats"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Clue: The tracks went to the river and stopped.\nConclusion: The fox had gone into the water.",
+      "a": "Water does not keep any tracks.",
+      "no": {
+       "Foxes hunt mostly at night and sleep by day.": "true-but-no-bridge",
+       "The tracks ended at the river and went no farther.": "only-repeats"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Clue: She answered in the language he had whispered in.\nConclusion: She had understood him all along.",
+      "a": "One has to know a language to answer in it.",
+      "no": {
+       "There are thousands of languages spoken in the world.": "true-but-no-bridge",
+       "He had whispered, and she answered.": "only-repeats"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Clue: The stamp was from Oslo, the postmark from Lima.\nConclusion: Somebody had glued the stamp on for show.",
+      "a": "A letter needs a stamp of the land it is mailed in.",
+      "no": {
+       "Oslo is colder than Lima.": "true-but-no-bridge",
+       "Stamp and postmark were not from the same place.": "only-repeats"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Clue: The shadow of the tower pointed east.\nConclusion: It was afternoon.",
+      "a": "In the afternoon the sun stands in the west.",
+      "no": {
+       "A tower is higher than a house.": "true-but-no-bridge",
+       "The shadow pointed to the east side.": "only-repeats"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Clue: Her hair was wet, and the towel was dry.\nConclusion: She had not just come from the shower.",
+      "a": "After a shower one dries oneself.",
+      "no": {
+       "Towels hang in the bathroom next to the mirror.": "true-but-no-bridge",
+       "The hair was wet, and the towel was not.": "only-repeats"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Clue: The nest was empty, and the shells lay below.\nConclusion: The young birds had hatched.",
+      "a": "Shells break open when birds hatch.",
+      "no": {
+       "Birds build nests out of twigs in spring.": "true-but-no-bridge",
+       "There were shells under the nest that morning.": "only-repeats"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Clue: He set the table with his left hand over his right.\nConclusion: He was hiding something on his right hand.",
+      "a": "People cover what they do not want seen.",
+      "no": {
+       "Most people are right-handed.": "true-but-no-bridge",
+       "One hand lay over the other while he set the table.": "only-repeats"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Clue: The ink had run in one place only.\nConclusion: A drop had fallen on the page.",
+      "a": "Water makes some inks run.",
+      "no": {
+       "Ink can be blue or black.": "true-but-no-bridge",
+       "At one spot the ink had run.": "only-repeats"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Clue: The guard dog was found asleep beside a piece of sausage.\nConclusion: Somebody had drugged it.",
+      "a": "A healthy guard dog does not sleep beside meat it could eat.",
+      "no": {
+       "Dogs like the smell of meat.": "true-but-no-bridge",
+       "A sausage lay beside the dog.": "only-repeats"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Clue: The lake had a white line on the rocks, a yard above the water.\nConclusion: The water had once stood higher.",
+      "a": "Standing water leaves a line of minerals on rock.",
+      "no": {
+       "Lakes can be very deep and very cold.": "true-but-no-bridge",
+       "There was a white line on the rocks.": "only-repeats"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Clue: Only the left half of the garden was green.\nConclusion: The hose did not reach the right half.",
+      "a": "In a dry summer grass needs watering.",
+      "no": {
+       "Grass is a plant.": "true-but-no-bridge",
+       "One half was not green.": "only-repeats"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Clue: The whole class looked at Ben when the window broke.\nConclusion: They thought that he had done it.",
+      "a": "People look at the one they suspect.",
+      "no": {
+       "Glass breaks into sharp pieces.": "true-but-no-bridge",
+       "All eyes were on Ben when the window broke.": "only-repeats"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sure-likely-possible",
+   "can": "ladder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "On the kitchen table: a train ticket for one, half a sandwich, a note that says only “Sorry.” The cat has been fed.",
+      "u": "the ticket is from last year",
+      "d": "the ticket is for today, and the train left an hour ago"
+     },
+     {
+      "t": "The principal walks through the yard with a stranger. The stranger measures the old oak with his arms and writes something down. The caretaker looks away.",
+      "u": "the stranger wears a jacket that says “Tree Doctor”",
+      "d": "the stranger has a price list for firewood"
+     },
+     {
+      "t": "Mr. Silva comes to the dance in his work clothes. He stands by the door until the third song. Then he puts a chair in front of the piano and sits down.",
+      "u": "he opens the lid and shuts it again",
+      "d": "there is tape on the piano: “Do not use”"
+     },
+     {
+      "t": "The phone rings each evening at eight. Grandpa says nothing, listens, says “Thank you” and hangs up. On Thursday it does not ring, and he puts on his coat.",
+      "u": "on his way out he takes a lantern",
+      "d": "he has told nobody that his phone was broken"
+     }
+    ]
+   },
+   "materials": "paper with three steps drawn like a ladder: sure, likely, possible",
+   "setup": "read twice: {t}",
+   "ask": "write at least two conclusions on each step | beside each one write the clue and the piece of knowledge that joins them | now a new line is added: {u} | which conclusions go up a step, which go down, which fall off? | instead of that line take this one: {d} | what changes now? | write a line of your own that would make your favorite conclusion fall | with a partner: compare the ladders; where do you differ by one step, and why?",
+   "watch": [
+    {
+     "see": "all conclusions stand on “sure”",
+     "means": "the word is used too quickly",
+     "next": "try to think of a case in which the clues are true and the conclusion false"
+    },
+    {
+     "see": "nothing stands on “sure”",
+     "means": "careful, but some things have to be so",
+     "next": "what does the text say outright?"
+    },
+    {
+     "see": "an idea with no clue",
+     "means": "a guess; good for stories, not for the ladder",
+     "next": "put it beside the ladder and wait for a clue"
+    },
+    {
+     "see": "two readers have different steps",
+     "means": "they may bring different knowledge",
+     "next": "say the piece of knowledge aloud and check it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-good-guess-that-failed",
+   "can": "twist",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Every night somebody took one apple from old Hana’s tree. She sat down in the dark with a stick, a lamp and a bell. At two o’clock there was a rustling.",
+      "e": "It was her neighbor. He was tying apples back on the branches, bought ones, because his goat had eaten hers."
+     },
+     {
+      "t": "The two best swimmers of the school had not spoken for a year. In the final they lay in lanes four and five. Ten yards before the end both were level.",
+      "e": "Both stopped to let the other win, and the girl in lane one came first."
+     },
+     {
+      "t": "The king promised half his land to whoever could make him laugh. Clowns came, and jugglers, and a man with a singing pig. The king yawned. In the end a kitchen boy walked in with a tray.",
+      "e": "The boy put the tray down, looked at the row of clowns, and yawned as well. The king laughed until he fell off his chair."
+     },
+     {
+      "t": "All week Paul had saved for the big blue kite. On Saturday he ran to the shop. The window was empty. His brother stood outside with his hands behind his back.",
+      "e": "His brother had bought the kite to sell it to him for twice the price. Then the wind took it."
+     }
+    ]
+   },
+   "materials": "paper and pencil; cover the ending",
+   "setup": "read up to here: {t}",
+   "ask": "write down what will probably happen, with two reasons: one clue from the text, and one thing that such stories often do | now uncover the ending: {e} | if your guess was right: which clue was the strongest? | if not: was your reasoning bad, or did the story use your expectation? | look for the word that you had read past | write another ending that keeps to all the clues and would surprise somebody else | with a partner: one writes the ending, the other guesses",
+   "watch": [
+    {
+     "see": "strikes out the wrong guess",
+     "means": "it is the useful part",
+     "next": "leave it, and write beside it: right clue, other turn"
+    },
+    {
+     "see": "says: “Nobody could have known that”",
+     "means": "maybe; then check",
+     "next": "is there a line that does fit the ending after all?"
+    },
+    {
+     "see": "the reason is only: “It is always like that”",
+     "means": "knowing what such stories do is half of a prediction",
+     "next": "add a clue from this text"
+    },
+    {
+     "see": "the new ending needs a person who was not there",
+     "means": "that surprises, but it feels unfair",
+     "next": "use only what is already on the page"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why a character does something": "motivation page",
+  "details planted for later": "foreshadowing page",
+  "which words show it": "close reading page; finished pages for younger readers ask for the clue"
+ },
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5547909/",
+  "https://journals.ub.uni-koeln.de/index.php/IJRLD/article/view/1889 (summary only)"
+ ],
+ "lines": {
+  "far.i1": "which conclusion do the clues carry best?",
+  "far.i1.why": "two of everything and a woman who lives alone: a guest is likely, but not who it was",
+  "far.i2": "which conclusion do the clues carry best?",
+  "far.i2.why": "arm’s length and “whatever it is” point to the eyes; how bad they are stays open",
+  "far.i3": "which conclusion do the clues carry best?",
+  "far.i3.why": "the search begins just at that word; what the others think, we are not told",
+  "far.i4": "which conclusion do the clues carry best?",
+  "far.i4.why": "smooth snow means no steps; the house may still have people in it",
+  "far.i5": "which conclusion do the clues carry best?",
+  "far.i5.why": "not reading and the pen the wrong way round: not with it; what she signs is not said",
+  "far.i6": "which conclusion do the clues carry best?",
+  "far.i6.why": "he takes back both sentences; the reason stays open",
+  "far.i7": "which conclusion do the clues carry best?",
+  "far.i7.why": "one wet shoe carries one wet foot, and rain is shut out",
+  "far.i8": "which conclusion do the clues carry best?",
+  "far.i8.why": "nose to the gap: something out there matters more than food",
+  "far.i9": "which conclusion do the clues carry best?",
+  "far.i9.why": "in the dark one ducks only if one knows; for how long he has known it stays open",
+  "far.i10": "which conclusion do the clues carry best?",
+  "far.i10.why": "he owns the clocks and still asks; it says nothing about his whole life",
+  "far.i11": "which conclusion do the clues carry best?",
+  "far.i11.why": "the coins decide it at the till; about home we learn nothing",
+  "far.i12": "which conclusion do the clues carry best?",
+  "far.i12.why": "the car brings about the change; which rules there are is not said",
+  "far.i13": "which conclusion do the clues carry best?",
+  "far.i13.why": "“Sir” is cold and “loving” is warm; for how long and why, the text does not say",
+  "far.i14": "which conclusion do the clues carry best?",
+  "far.i14.why": "walking last and counting is watching over; an accident is only one possible reason",
+  "far.i15": "which conclusion do the clues carry best?",
+  "far.i15.why": "they hang there, and he is wet; a fourth one on the bus would be invented",
+  "far.i16": "which conclusion do the clues carry best?",
+  "far.i16.why": "the hands do what the face hides; how the evening goes is open",
+  "far.i17": "which conclusion do the clues carry best?",
+  "far.i17.why": "a look shows where the mind is, for one moment",
+  "far.i18": "which conclusion do the clues carry best?",
+  "far.i18.why": "a nod goes to somebody one knows; what is in the suitcase nobody has seen",
+  "far.i19": "which conclusion do the clues carry best?",
+  "far.i19.why": "the coat says the opposite of the words",
+  "far.i20": "which conclusion do the clues carry best?",
+  "far.i20.why": "the soup is with the plant; about other soups we know nothing",
+  "far.i21": "which conclusion do the clues carry best?",
+  "far.i21.why": "names have to come from somewhere, perhaps from the mailboxes; more is not in it",
+  "far.i22": "which conclusion do the clues carry best?",
+  "far.i22.why": "away and out again fits the guest’s visit; who is in it is not said",
+  "far.i23": "which conclusion do the clues carry best?",
+  "far.i23.why": "the look back shows worry, although nobody is there",
+  "far.i24": "which conclusion do the clues carry best?",
+  "far.i24.why": "five tries show trouble with the writing; the reason stays open",
+  "bridge.i1": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i1.why": "with frost inside, the room itself has to be that cold",
+  "bridge.i2": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i2.why": "only burning turns the lost inch into time",
+  "bridge.i3": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i3.why": "shoes are put away when they no longer fit",
+  "bridge.i4": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i4.why": "the sleeve kept the sun away from the arm",
+  "bridge.i5": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i5.why": "whole moss means: no feet",
+  "bridge.i6": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i6.why": "the order alone proves little; the usual way of people makes it likely",
+  "bridge.i7": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i7.why": "rain is shut out by the dry road, so it is sweat",
+  "bridge.i8": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i8.why": "no dust means that a hand was there",
+  "bridge.i9": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i9.why": "whoever is at home takes the bottle in",
+  "bridge.i10": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i10.why": "whoever does not have to ask knows it already",
+  "bridge.i11": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i11.why": "warm bread means a short time, and a short time a short way",
+  "bridge.i12": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i12.why": "a full glass becomes a sign only through this knowledge",
+  "bridge.i13": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i13.why": "an animal cannot vanish; its tracks can",
+  "bridge.i14": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i14.why": "her answer proves that she knew it before",
+  "bridge.i15": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i15.why": "the wrong stamp cannot have paid for the mail",
+  "bridge.i16": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i16.why": "a shadow points away from the sun",
+  "bridge.i17": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i17.why": "a dry towel speaks against the shower",
+  "bridge.i18": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i18.why": "an egg thief could also leave shells; so the conclusion is likely, not sure",
+  "bridge.i19": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i19.why": "setting a table that way is hard, so there must be a reason",
+  "bridge.i20": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i20.why": "one small spot fits one drop, not rain",
+  "bridge.i21": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i21.why": "Meat keeps a dog awake, so this sleep is probably not a natural one.",
+  "bridge.i22": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i22.why": "the line shows where the surface used to be",
+  "bridge.i23": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i23.why": "without the need for water the two halves would look alike",
+  "bridge.i24": "which piece of knowledge leads from the clue to the conclusion?",
+  "bridge.i24.why": "looks show what they think, not what happened"
+ }
+}

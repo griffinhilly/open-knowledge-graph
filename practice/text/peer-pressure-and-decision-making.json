@@ -1,0 +1,133 @@
+{
+ "title": "Peer pressure and deciding",
+ "intro": "You are learning where a pull comes from, and how to take a pause before you decide.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say the reason for each one aloud."
+  },
+  "hears-only-words": {
+   "means": "A pull that nobody says was missed. Pressure need not be a sentence.",
+   "next": "Ask what would happen here if somebody did it differently."
+  },
+  "takes-a-guess-for-a-fact": {
+   "means": "A guess about the others was taken for something they did. Nearly everybody does this.",
+   "next": "Ask how this person knows, and what has been seen."
+  },
+  "mixes-value-and-fear": {
+   "means": "Fear of what others think and something that matters to you can lead to the same act.",
+   "next": "Ask whether they would do it if nobody ever heard of it."
+  },
+  "misses-the-forecast": {
+   "means": "This reason is about what will happen, not about a value.",
+   "next": "Ask whether the sentence speaks about a result."
+  }
+ },
+ "tasks": {
+  "said-shown-or-guessed": {
+   "title": "Said, shown or guessed?",
+   "about": "This checks that you can find where a pull comes from."
+  },
+  "which-reason-was-given": {
+   "title": "Which reason was given?",
+   "about": "This checks that you can tell which kind of reason somebody gave."
+  },
+  "a-pause-with-four-questions": {
+   "title": "A pause with four questions",
+   "materials": "paper and pencil",
+   "setup": "An invented scene:\n{s}\nWrite four questions:\nWho is pulling, and how?\nWhat is the worst that could happen, and to whom?\nWhat happens if I say no?\nHow do I get out or change it?",
+   "say": "Answer each in one line. Choose yes, no or something else, and write the exact words.\nOne way it could go:\n{n}\nWhich answer decided it? A partner may press three times while you answer, shorter each time.",
+   "watch": [
+    {
+     "see": "If you separated what is known from what is guessed:",
+     "means": "That takes much of the pull away.",
+     "next": "Find one way to check a guess."
+    },
+    {
+     "see": "If you say no to everything:",
+     "means": "Then the good pulls are lost as well.",
+     "next": "Look at the scene with the debate club again."
+    },
+    {
+     "see": "If your line has five reasons:",
+     "means": "Each reason is something they can argue with.",
+     "next": "Keep the no and drop four reasons."
+    },
+    {
+     "see": "If you think “I would go along”:",
+     "means": "That is honest, and many people would.",
+     "next": "Find the point at which one could still stop: at the door, on the way or in the middle."
+    },
+    {
+     "see": "If somebody presses you to do something dangerous, or something with your body or pictures:",
+     "means": "It is not your fault, also if you have already gone along.",
+     "next": "Leave if you can, send nothing and tell a grown-up you trust today. For pictures, call 1-800-843-5678, day and night, or go to report.cybertip.org. At takeitdown.ncmec.org, free help takes them down. If somebody hurts you, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. If there is danger now, call 911. You can do each of these yourself."
+    }
+   ],
+   "safety": "The scenes are invented. If somebody collapses, cannot be woken, has trouble breathing or has a seizure, also after drinking or taking something, call 911 at once. Stay with them if it is safe. If you are not sure what was swallowed, call Poison Help at 1-800-222-1222, day or night. Calling is right even if you were part of it.",
+   "values": {
+    "Omar’s friends want to swim in the quarry at night. All say: nobody will know.": "Omar’s friends want to swim in the quarry at night. All say, “Nobody will know.”",
+    "Mei’s group wants her to join the debate club. She is shy and curious.": "Mei’s group wants her to join the debate club. She is shy and curious.",
+    "Raj is asked to send his homework to the whole chat, as all have done it once.": "Raj is asked to send his homework to the whole chat, as all have done it once.",
+    "Ana is offered a drink from a bottle without a label at a party. Everybody watches.": "At a party, Ana is offered a drink from a bottle without a label. Everybody watches.",
+    "danger: he does not go, tells them so, and tells a grown-up before they go; 911 if somebody is in the water and in trouble": "This is danger. He does not go, tells them so, and tells a grown-up before they go. He calls 911 if somebody is in the water and in trouble.",
+    "nothing bad can happen; she can try twice and stop; this pull may be a good one": "Nothing bad can happen. She can try twice and stop. This pull may be a good one.",
+    "he can say: I will not send it, but I can explain number three; if they stay angry, that says something about the offer": "He can say, “I will not send it, but I can explain number three.” If they stay angry, that says something about the offer.",
+    "no; she puts it down, goes to somebody she trusts and calls home; a code word can help": "No. She puts it down, goes to somebody she trusts and calls home. A code word can help."
+   }
+  },
+  "where-is-the-wrong-step": {
+   "title": "Where is the wrong step?",
+   "materials": "paper and pencil",
+   "setup": "An argument in steps:\n“{a}”",
+   "say": "Number the steps. Which step is wrong, or does not follow? Find a case that breaks it. One answer:\n{f}\nThen build the argument again so that it is right. It may end with a different result.\nLast, why does the wrong one work so well on people?",
+   "watch": [
+    {
+     "see": "If you found a case that breaks one exact step:",
+     "means": "That is how an argument is tested.",
+     "next": "Make a false argument with the same trick about something harmless, such as pizza."
+    },
+    {
+     "see": "If you attacked the person who says it:",
+     "means": "The argument is still standing.",
+     "next": "Go to the step, not to the speaker."
+    },
+    {
+     "see": "If you say “it is just wrong”:",
+     "means": "Your feeling may be right, but the reason is missing.",
+     "next": "Change what all do into something silly and see whether the step holds."
+    },
+    {
+     "see": "If one of these sentences was used on you:",
+     "means": "You did not have to see through it at that moment, and what happened is not your fault.",
+     "next": "If somebody touched you or made you do something, it is not your fault. You may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence. Call 911 if there is danger now. Tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does. To find the number of child-protection services or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "values": {
+    "All do it. What all do is all right. So it is all right.": "All do it. What all do is all right. So it is all right.",
+    "You came along last week. So you cannot say no today.": "You came along last week. So you cannot say no today.",
+    "We are friends. Friends help. So give me the answers.": "We are friends. Friends help. So give me the answers.",
+    "Friends press you, so friends are bad for you.": "Friends press you, so friends are bad for you.",
+    "You did not say no. So you agreed.": "You did not say no. So you agreed.",
+    "the second step: many people can be wrong together; and did anybody count all?": "The second step is wrong, since many people can be wrong together. And did anybody count all of them?",
+    "a yes last week is a yes for last week; you may change your mind at any time, also in the middle": "A yes last week is a yes for last week. You may change your mind at any time, also in the middle.",
+    "help can look different; a friend may also say no": "Help can look different, and a friend may also say no.",
+    "some do sometimes; friends also pull toward good things, and many take a no": "Some do sometimes. Friends also pull toward good things, and many take a no.",
+    "silence can be fear or surprise; only a free yes is a yes; if a grown-up touches you in a sexual way, it is never your fault, also if you said yes": "Silence can be fear or surprise. Only a free yes is a yes. If a grown-up touches you in a sexual way, it is never your fault, also if you said yes."
+   }
+  }
+ },
+ "lines": {
+  "pull": "In an invented scene, where does the pull come from? Tap one. Then tap the check mark.",
+  "pull.s": "The words themselves push.",
+  "pull.w1": "The words themselves push. Soft words can push as well.",
+  "pull.w": "Nobody says anything, and yet it is clear what is expected.",
+  "pull.g": "Nobody did anything; the person fills in what others think or do, and such guesses are often wrong.",
+  "pull.w2": "Nobody did anything; the person fills in what others think or do, and such guesses are often wrong. One person was seen, and “all” is a guess.",
+  "why": "Somebody gives a reason for a yes or a no. What kind of reason is it? Tap one. Then tap the check mark.",
+  "why.v": "The person would hold to it even if nobody ever knew.",
+  "why.w1": "The person would hold to it even if nobody ever knew. It is about Raj, not about how it looks.",
+  "why.o": "The reason is how others will look at the person.",
+  "why.r": "The reason is a result that can be foreseen."
+ }
+}

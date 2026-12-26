@@ -1,0 +1,195 @@
+{
+ "title": "Wi-Fi and networks",
+ "intro": "You are learning how your devices reach the internet, and what each of three locks protects.",
+ "errors": {
+  "mixes-the-two-passwords": {
+   "means": "You may be mixing up the Wi-Fi password and the admin password.",
+   "next": "Ask whether you want to join or to change the router."
+  },
+  "one-lock-for-all": {
+   "means": "You may think one password protects against everything.",
+   "next": "Ask against whom it guards, and where it stands."
+  },
+  "wifi-is-the-internet": {
+   "means": "You may be taking the Wi-Fi for the internet.",
+   "next": "Ask what still works when the outside line is cut."
+  },
+  "bars-are-speed": {
+   "means": "You may be reading the bars as speed.",
+   "next": "Ask which part of the way they measure."
+  },
+  "https-means-honest": {
+   "means": "You may be taking HTTPS as a sign of honesty.",
+   "next": "Ask who is at the other end of that closed way."
+  },
+  "fears-every-public-net": {
+   "means": "You may think every public Wi-Fi is a trap.",
+   "next": "Ask what somebody could see today, and what they could not."
+  }
+ },
+ "tasks": {
+  "which-lock-does-the-job": {
+   "title": "Which lock does the job?",
+   "about": "This checks that you know which of three locks protects what."
+  },
+  "net-or-internet": {
+   "title": "Local network or internet?",
+   "about": "This checks that you can tell your home network from the internet."
+  },
+  "map-with-three-locks": {
+   "title": "A map with three locks",
+   "materials": "paper, two colored pencils",
+   "setup": "The case: {h}",
+   "say": "Draw the router in the middle, devices round it and a line to the provider. Mark local network, internet and the three locks. Cut the provider line: what still works? Where is the weak spot? Compare:\n{w}\nWrite the router’s owner what, why and how urgent, with no password.",
+   "safety": "This is only a drawing. Nobody changes a router, and no real password goes on the sheet.",
+   "watch": [
+    {
+     "see": "If you draw the Wi-Fi as the internet:",
+     "means": "That is a common mix-up.",
+     "next": "Ask which lines are left when the outer one is cut."
+    },
+    {
+     "see": "If you put HTTPS on the router:",
+     "means": "It runs from the browser right through to the website.",
+     "next": "Draw it as a tube along the whole way."
+    },
+    {
+     "see": "If you want to change the router alone:",
+     "means": "One wrong setting can put everybody offline.",
+     "next": "Write whom you ask, and what."
+    },
+    {
+     "see": "If you draw your own home:",
+     "means": "That is fine without passwords or addresses.",
+     "next": "Throw the sheet away afterwards, or keep it at home."
+    }
+   ],
+   "values": {
+    "a flat: router in the hall, two laptops, three phones, a printer, a TV; the admin password is still the printed one": "A flat has a router in the hall, two laptops, three phones, a printer and a TV. The admin password is still the printed one.",
+    "the admin password: whoever is in can change the box; tell the person who looks after it": "The weak spot is the admin password. Whoever is in can change the box, so tell the person who looks after it.",
+    "a small shop: one network for the cash desk and for all customers; the password hangs on the door": "A small shop has one network for its cash desk and all customers. The password hangs on the door.",
+    "customers and cash desk share one local network: a guest network would keep them apart": "Customers and cash desk share one local network. A guest network would keep them apart.",
+    "a house share: seven people have moved out in three years; the Wi-Fi password was never changed": "In a house share, seven people have moved out in three years. The Wi-Fi password was never changed.",
+    "nobody knows who can still join: a new Wi-Fi password, given only to those who live there": "Nobody knows who can still join. A new Wi-Fi password should go only to those who live there.",
+    "a home with a camera, a lamp and a loudspeaker on the Wi-Fi; none has had an update since it was bought": "A home has a camera, a lamp and a loudspeaker on the Wi-Fi. None has had an update since it was bought.",
+    "Old small devices are inside the network. The owner can update them, or put them on a guest network.": "Old small devices are inside the network. The owner can update them, or put them on a guest network."
+   }
+  },
+  "may-i-use-this-network": {
+   "title": "May I use this network?",
+   "materials": "paper, a pencil",
+   "setup": "Place and plan: {p}",
+   "say": "Who runs this network, and how do you know? What will you do, and what if somebody saw it? Which lock helps here? Decide, and give one reason. Compare:\n{v}\nChange one thing so you would decide otherwise. A friend says public Wi-Fi is always dangerous. Answer in two sentences.",
+   "safety": "These are cases on paper.",
+   "watch": [
+    {
+     "see": "If you say never to all of them:",
+     "means": "That advice was right years ago.",
+     "next": "Ask what has changed, since most sites use HTTPS."
+    },
+    {
+     "see": "If you say a lock means it is fine:",
+     "means": "The lock tells about the way, not the other end.",
+     "next": "Ask who made the page."
+    },
+    {
+     "see": "If you decide by the network’s name:",
+     "means": "Names are free to choose.",
+     "next": "Find where else you could see the real name."
+    },
+    {
+     "see": "If you think of mobile data:",
+     "means": "It is a good second way, if your plan has room.",
+     "next": "Say when you would choose it."
+    }
+   ],
+   "values": {
+    "the library; the name stands on a sign; you want to read the news": "At the library the name is on a sign, and you want to read the news.",
+    "fine: the right network, pages with HTTPS, nothing secret typed in": "It is fine: the right network, pages with HTTPS and nothing secret typed.",
+    "a square in town; “FREE_WIFI_fast”, no sign anywhere; it wants your birthday and a password": "On a town square, “FREE_WIFI_fast” has no sign and wants your birthday and a password.",
+    "leave it: nobody knows who runs it, and it asks for things that no network needs": "Leave it. Nobody knows who runs it, and it asks for things no network needs.",
+    "a train; the name is printed on the seat; you must hand in homework on the school’s page today": "On a train the name is printed on the seat. You must hand in homework on the school’s page today.",
+    "fine: type the address yourself, look for a warning of the browser; your own mobile data would do as well": "It is fine. Type the address yourself and heed any browser warning. Your own mobile data would also do.",
+    "a friend’s home; the friend is about to type the password into your phone": "At a friend’s home, your friend is about to type the password into your phone.",
+    "fine: ask the grown-ups there, use the guest network if there is one": "It is fine. Ask the grown-ups there, and use the guest network if there is one."
+   }
+  }
+ },
+ "lines": {
+  "lock": "Which of the three locks matters here? Tap one. Then tap the check mark.",
+  "lock.w": "It decides who may join the network.",
+  "lock.a": "It decides who may change the settings of the router.",
+  "lock.h": "It closes the traffic between your browser and the website.",
+  "lock.w2": "The visitor wants to join.",
+  "lock.w4": "With a new Wi-Fi password, old devices stay out until they get it.",
+  "lock.w6": "Change it, and give it only to those who live there.",
+  "lock.w7": "A guest network has a Wi-Fi password of its own.",
+  "lock.w9": "Joining is not the same as being allowed to change.",
+  "lock.w10": "Such hours are a setting of the router.",
+  "lock.w11": "Whoever knows that login can change the router.",
+  "lock.w12": "Where names lead is a setting of the router.",
+  "lock.w13": "The list is in the router’s settings.",
+  "lock.w15": "Setting up a guest network changes the router.",
+  "lock.w16": "It is in the Wi-Fi already, so only the admin password stops it.",
+  "lock.w17": "The way is closed from your browser to the website.",
+  "lock.w20": "The owner may still see which site you visit.",
+  "lock.w21": "The site’s name may still be seen, but not the text.",
+  "lock.w22": "What is closed cannot be changed unseen.",
+  "lock.w23": "This page is without HTTPS, so type nothing in.",
+  "lock.w24": "Both know the Wi-Fi password.",
+  "net.i1": "How can that be? Tap one. Then tap the check mark.",
+  "net.i1.why": "The local network does not need the internet.",
+  "net.i2": "Where is the narrow place? Tap one. Then tap the check mark.",
+  "net.i2.why": "The bars show only the radio stretch, and the cable skips it.",
+  "net.i3": "What is the narrow place? Tap one. Then tap the check mark.",
+  "net.i3.why": "Line and site are the same, so only the distance has changed.",
+  "net.i4": "Why do the two not get mixed up? Tap one. Then tap the check mark.",
+  "net.i4.why": "It is like room 23 in two hotels.",
+  "net.i5": "Who knows that the page is for the tablet? Tap one. Then tap the check mark.",
+  "net.i5.why": "The router remembers who asked for what; this is network address translation.",
+  "net.i6": "What does the password do? Tap one. Then tap the check mark.",
+  "net.i6.why": "All guests know it, so HTTPS is what closes your traffic.",
+  "net.i7": "What do you know for sure? Tap one. Then tap the check mark.",
+  "net.i7.why": "Tricksters use HTTPS as well.",
+  "net.i8": "How do you find the right one? Tap one. Then tap the check mark.",
+  "net.i8.why": "Anybody can give a network any name.",
+  "net.i9": "What does the FTC, a US consumer agency, say today? Tap one. Then tap the check mark.",
+  "net.i9.why": "The old advice dates from before most sites used HTTPS.",
+  "net.i10": "What do you do? Tap one. Then tap the check mark.",
+  "net.i10.why": "No Wi-Fi needs the password of your email.",
+  "net.i11": "What is the use of the guest network? Tap one. Then tap the check mark.",
+  "net.i11.why": "It is a second local network, so your printer and folders stay apart.",
+  "net.i12": "What does the laptop need? Tap one. Then tap the check mark.",
+  "net.i12.why": "It still tries the old password.",
+  "net.i13": "Which one is the best of them? Tap one. Then tap the check mark.",
+  "net.i13.why": "The FTC advises WPA3 or WPA2, and WEP is long broken.",
+  "net.i14": "What will better help the radio? Tap one. Then tap the check mark.",
+  "net.i14.why": "Metal and walls weaken it, and the router’s owner decides on moving.",
+  "net.i15": "Does this page pass your home’s router? Tap one. Then tap the check mark.",
+  "net.i15.why": "Internet without Wi-Fi shows again that the two differ.",
+  "net.i16": "Which part works? Tap one. Then tap the check mark.",
+  "net.i16.why": "You are on the local network, but nothing comes from outside.",
+  "net.i17": "How good is this lock? Tap one. Then tap the check mark.",
+  "net.i17.why": "Simple programs show hidden networks, so use a password with WPA3 or WPA2.",
+  "net.i18": "What can the owner still see? Tap one. Then tap the check mark.",
+  "net.i18.why": "The contents are closed, but the address on the envelope is not.",
+  "net.i19": "Why does it matter to your laptop? Tap one. Then tap the check mark.",
+  "net.i19.why": "It is a door on the inside, and a guest network separates it.",
+  "net.i20": "What follows? Tap one. Then tap the check mark.",
+  "net.i20.why": "The cable leaves out the radio stretch.",
+  "net.i21": "Why is the homework page slow? Tap one. Then tap the check mark.",
+  "net.i21.why": "A large update can wait until night.",
+  "net.i22": "Who can join now? Tap one. Then tap the check mark.",
+  "net.i22.why": "One must be within reach of the radio.",
+  "net.i23": "Is there a way? Tap one. Then tap the check mark.",
+  "net.i23.why": "With sharing set up, the two find each other through the router.",
+  "net.i24": "What do you do? Tap one. Then tap the check mark.",
+  "net.i24.why": "The browser cannot confirm who is at the other end.",
+  "lock.x1": "Joining is what this password is for.",
+  "lock.x2": "It decides who may join.",
+  "lock.x3": "The name is a setting of the router.",
+  "lock.x4": "The version stands in the router’s settings.",
+  "lock.x5": "The way is closed from your browser to the town’s page.",
+  "lock.x6": "The router passes it on, but cannot read what is closed."
+ }
+}

@@ -1,0 +1,722 @@
+{
+ "topic": "calories-and-energy",
+ "learner": "self",
+ "understand": {
+  "unit": "a calorie is a unit of energy, as a meter is a unit of length; it is nothing that is in food like salt",
+  "define": "1 calorie warms 1 gram of water by 1 degree Celsius; it is 4.184 joules; the Calorie or kcal on food is 1,000 of them",
+  "forms": "energy can be stored, as in wood, starch or a stretched spring, or show itself as motion or as heat; it changes form and is not lost",
+  "body": "the body gets the energy out of food step by step, with no flame; it uses it to keep warm, to move, to think, to build and to grow, also asleep",
+  "three": "energy, amount of stuff and power are three things: kcal or joule, gram, watt",
+  "gram": "per gram, carbohydrate and protein give about 4 kcal, fat about 9",
+  "not": "the number tells nothing about vitamins, taste, or whether somebody should eat something; it is no grade for a food and none for a person"
+ },
+ "can": {
+  "form": {
+   "claim": "recognize",
+   "does": "finds where the energy is"
+  },
+  "unit": {
+   "claim": "recognize",
+   "does": "tells energy, amount and power apart"
+  },
+  "water": {
+   "claim": "transfer",
+   "does": "calculates the heat for warming water"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "explains how energy in food is measured and where the picture fails"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "overlooks-stored-energy": {
+   "looks": "does not see energy where nothing moves or is warm",
+   "suggests": "may think that energy has to show",
+   "next": "ask: what could happen here if it were set free?"
+  },
+  "mixes-heat-and-motion": {
+   "looks": "mixes up motion and heat",
+   "suggests": "they often come together",
+   "next": "ask: does the thing change its place, or does it get warmer?"
+  },
+  "takes-energy-for-stuff": {
+   "looks": "takes the unit for a kind of stuff",
+   "suggests": "people say: there are calories in it",
+   "next": "ask: could you put it on a plate by itself?"
+  },
+  "forgets-the-time": {
+   "looks": "mixes up energy and power",
+   "suggests": "the words are used loosely",
+   "next": "ask: is it an amount, or an amount per second?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-energy",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "form",
+    "groups": {
+     "s": "stored (potential energy)",
+     "m": "in motion (kinetic energy)",
+     "h": "as heat, on its way out"
+    },
+    "items": [
+     {
+      "t": "a dry log before the fire",
+      "g": "s",
+      "e": {
+       "m": "overlooks-stored-energy",
+       "h": "overlooks-stored-energy"
+      }
+     },
+     {
+      "t": "the starch in a potato",
+      "g": "s",
+      "e": {
+       "m": "overlooks-stored-energy",
+       "h": "overlooks-stored-energy"
+      }
+     },
+     {
+      "t": "a stretched spring",
+      "g": "s",
+      "e": {
+       "m": "overlooks-stored-energy",
+       "h": "overlooks-stored-energy"
+      }
+     },
+     {
+      "t": "a full battery on the shelf",
+      "g": "s",
+      "e": {
+       "m": "overlooks-stored-energy",
+       "h": "overlooks-stored-energy"
+      }
+     },
+     {
+      "t": "the oil in a sunflower seed",
+      "g": "s",
+      "e": {
+       "m": "overlooks-stored-energy",
+       "h": "overlooks-stored-energy"
+      }
+     },
+     {
+      "t": "water behind a dam",
+      "g": "s",
+      "e": {
+       "m": "overlooks-stored-energy",
+       "h": "overlooks-stored-energy"
+      }
+     },
+     {
+      "t": "a wound-up toy car, held still",
+      "g": "s",
+      "e": {
+       "m": "overlooks-stored-energy",
+       "h": "overlooks-stored-energy"
+      }
+     },
+     {
+      "t": "sugar in a bowl",
+      "g": "s",
+      "e": {
+       "m": "overlooks-stored-energy",
+       "h": "overlooks-stored-energy"
+      }
+     },
+     {
+      "t": "the wax of a candle that is not lit",
+      "g": "s",
+      "e": {
+       "m": "overlooks-stored-energy",
+       "h": "overlooks-stored-energy"
+      }
+     },
+     {
+      "t": "a book high up on a shelf",
+      "g": "s",
+      "e": {
+       "m": "overlooks-stored-energy",
+       "h": "overlooks-stored-energy"
+      }
+     },
+     {
+      "t": "a stretched rubber band, held still",
+      "g": "s",
+      "e": {
+       "m": "overlooks-stored-energy",
+       "h": "overlooks-stored-energy"
+      }
+     },
+     {
+      "t": "a ball in flight",
+      "g": "m",
+      "e": {
+       "h": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "wind in the trees",
+      "g": "m",
+      "e": {
+       "h": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a wheel that spins",
+      "g": "m",
+      "e": {
+       "h": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a wave that runs up the beach",
+      "g": "m",
+      "e": {
+       "h": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a swing at its lowest point",
+      "g": "m",
+      "e": {
+       "h": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a falling stone just above the ground",
+      "g": "m",
+      "e": {
+       "h": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "blood that shoots through the large artery",
+      "g": "m",
+      "e": {
+       "h": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a skater who glides",
+      "g": "m",
+      "e": {
+       "h": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "an arrow on its way",
+      "g": "m",
+      "e": {
+       "h": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a river after the rain",
+      "g": "m",
+      "e": {
+       "h": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a door that is swinging shut",
+      "g": "m",
+      "e": {
+       "h": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "tea that is getting cool",
+      "g": "h",
+      "e": {
+       "m": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a radiator in winter",
+      "g": "h",
+      "e": {
+       "m": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a hand that warms a cold cup",
+      "g": "h",
+      "e": {
+       "m": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "the sidewalk after a hot day",
+      "g": "h",
+      "e": {
+       "m": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "brakes after a long way down",
+      "g": "h",
+      "e": {
+       "m": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a laptop’s warm underside",
+      "g": "h",
+      "e": {
+       "m": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "warm air over a heater",
+      "g": "h",
+      "e": {
+       "m": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a lamp that has been on for hours",
+      "g": "h",
+      "e": {
+       "m": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "a body under a blanket",
+      "g": "h",
+      "e": {
+       "m": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "compost that steams in the cold",
+      "g": "h",
+      "e": {
+       "m": "mixes-heat-and-motion"
+      }
+     },
+     {
+      "t": "bread fresh from the oven on a rack",
+      "g": "h",
+      "e": {
+       "m": "mixes-heat-and-motion"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "energy-stuff-or-power",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "unit",
+    "groups": {
+     "e": "an amount of energy",
+     "g": "an amount of stuff",
+     "p": "power: energy per time"
+    },
+    "items": [
+     {
+      "t": "4.184 joules",
+      "g": "e",
+      "e": {
+       "g": "takes-energy-for-stuff",
+       "p": "forgets-the-time"
+      }
+     },
+     {
+      "t": "1 kcal",
+      "g": "e",
+      "e": {
+       "g": "takes-energy-for-stuff",
+       "p": "forgets-the-time"
+      }
+     },
+     {
+      "t": "the heat that warms 1 gram of water by 1 degree Celsius",
+      "g": "e",
+      "e": {
+       "g": "takes-energy-for-stuff",
+       "p": "forgets-the-time"
+      }
+     },
+     {
+      "t": "2 kilowatt-hours on the electric bill",
+      "g": "e",
+      "e": {
+       "g": "takes-energy-for-stuff",
+       "p": "forgets-the-time"
+      }
+     },
+     {
+      "t": "250 joules to lift a heavy box",
+      "g": "e",
+      "e": {
+       "g": "takes-energy-for-stuff",
+       "p": "forgets-the-time"
+      }
+     },
+     {
+      "t": "what a calorimeter finds out about a cracker",
+      "g": "e",
+      "e": {
+       "g": "takes-energy-for-stuff",
+       "p": "forgets-the-time"
+      }
+     },
+     {
+      "t": "1,000 small calories",
+      "g": "e",
+      "e": {
+       "g": "takes-energy-for-stuff",
+       "p": "forgets-the-time"
+      }
+     },
+     {
+      "t": "how much heat it takes to melt an ice cube",
+      "g": "e",
+      "e": {
+       "g": "takes-energy-for-stuff",
+       "p": "forgets-the-time"
+      }
+     },
+     {
+      "t": "what a battery can give in all",
+      "g": "e",
+      "e": {
+       "g": "takes-energy-for-stuff",
+       "p": "forgets-the-time"
+      }
+     },
+     {
+      "t": "9 kcal, set free by one gram of oil",
+      "g": "e",
+      "e": {
+       "g": "takes-energy-for-stuff",
+       "p": "forgets-the-time"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "what a log gives off until it has burned down",
+      "g": "e",
+      "e": {
+       "g": "takes-energy-for-stuff",
+       "p": "forgets-the-time"
+      }
+     },
+     {
+      "t": "30 grams of oats",
+      "g": "g",
+      "e": {
+       "e": "takes-energy-for-stuff"
+      }
+     },
+     {
+      "t": "half a liter of milk",
+      "g": "g",
+      "e": {
+       "e": "takes-energy-for-stuff"
+      }
+     },
+     {
+      "t": "twelve walnuts",
+      "g": "g",
+      "e": {
+       "e": "takes-energy-for-stuff"
+      }
+     },
+     {
+      "t": "a cup of rice",
+      "g": "g",
+      "e": {
+       "e": "takes-energy-for-stuff"
+      }
+     },
+     {
+      "t": "5 grams of salt",
+      "g": "g",
+      "e": {
+       "e": "takes-energy-for-stuff"
+      }
+     },
+     {
+      "t": "3 grams of fiber",
+      "g": "g",
+      "e": {
+       "e": "takes-energy-for-stuff"
+      }
+     },
+     {
+      "t": "two slices of bread",
+      "g": "g",
+      "e": {
+       "e": "takes-energy-for-stuff"
+      }
+     },
+     {
+      "t": "40 grams of water in a pear",
+      "g": "g",
+      "e": {
+       "e": "takes-energy-for-stuff"
+      }
+     },
+     {
+      "t": "a kilogram of coal",
+      "g": "g",
+      "e": {
+       "e": "takes-energy-for-stuff"
+      }
+     },
+     {
+      "t": "20 grams of starch",
+      "g": "g",
+      "e": {
+       "e": "takes-energy-for-stuff"
+      }
+     },
+     {
+      "t": "a spoonful of honey",
+      "g": "g",
+      "e": {
+       "e": "takes-energy-for-stuff"
+      }
+     },
+     {
+      "t": "a 60 watt lamp",
+      "g": "p",
+      "e": {
+       "e": "forgets-the-time"
+      }
+     },
+     {
+      "t": "3 joules per second",
+      "g": "p",
+      "e": {
+       "e": "forgets-the-time"
+      }
+     },
+     {
+      "t": "a 2,000 watt kettle",
+      "g": "p",
+      "e": {
+       "e": "forgets-the-time"
+      }
+     },
+     {
+      "t": "10 joules per minute",
+      "g": "p",
+      "e": {
+       "e": "forgets-the-time"
+      }
+     },
+     {
+      "t": "how fast a heater gives off heat",
+      "g": "p",
+      "e": {
+       "e": "forgets-the-time"
+      }
+     },
+     {
+      "t": "a motor with 500 watts",
+      "g": "p",
+      "e": {
+       "e": "forgets-the-time"
+      }
+     },
+     {
+      "t": "what the sun sends to a roof each second",
+      "g": "p",
+      "e": {
+       "e": "forgets-the-time"
+      }
+     },
+     {
+      "t": "500 joules per hour",
+      "g": "p",
+      "e": {
+       "e": "forgets-the-time"
+      }
+     },
+     {
+      "t": "how fast a battery is drained",
+      "g": "p",
+      "e": {
+       "e": "forgets-the-time"
+      }
+     },
+     {
+      "t": "10 kilowatt-hours per day for a house",
+      "g": "p",
+      "e": {
+       "e": "forgets-the-time"
+      }
+     },
+     {
+      "t": "a charger that gives 20 watts",
+      "g": "p",
+      "e": {
+       "e": "forgets-the-time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "warm-the-water-on-paper",
+   "can": "water",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "200 grams of water, from 20 to 30 degrees Celsius",
+      "k": "200 × 10 = 2,000 calories = 2 kcal = 8,368 joules",
+      "x": "“200 × 30 = 6,000, so 6,000 kcal.” Two mistakes: 30 is the end, not the rise; and calories were taken for kcal"
+     },
+     {
+      "t": "500 grams of water, from 15 to 35 degrees Celsius",
+      "k": "500 × 20 = 10,000 calories = 10 kcal = 41,840 joules",
+      "x": "“10,000 calories, that is 10,000 kcal.” The unit was read wrongly by a factor of 1,000"
+     },
+     {
+      "t": "50 grams of water, from 22 to 26 degrees Celsius",
+      "k": "50 × 4 = 200 calories = 0.2 kcal = 836.8 joules",
+      "x": "“50 × 4 = 200, so 200 joules.” One calorie is 4.184 joules"
+     },
+     {
+      "t": "1,000 grams of water, from 10 to 18 degrees Celsius",
+      "k": "1,000 × 8 = 8,000 calories = 8 kcal = 33,472 joules",
+      "x": "“1,000 × 18 = 18,000 calories.” The water did not begin at 0 degrees"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a calculator if you like",
+   "setup": "on paper only: {t}",
+   "ask": "by how many degrees does it rise? | how many calories does that take? how many kcal, how many joules? | answer: {k} | now somebody else’s work: {x} | explain to this person in one sentence what went wrong | then the other way round: 3 kcal go into 300 grams of water at 20 degrees; how warm does it get? answer: 30 degrees",
+   "watch": [
+    {
+     "see": "you multiplied grams by the rise",
+     "means": "you use what a calorie means",
+     "next": "next, make a problem in which the rise is asked for"
+    },
+    {
+     "see": "you multiplied by the end temperature",
+     "means": "the most common slip",
+     "next": "next, ask: how much has to be added, if it is already 20 degrees warm?"
+    },
+    {
+     "see": "you are off by 1,000",
+     "means": "Calorie and calorie look almost the same",
+     "next": "next, write kcal each time"
+    },
+    {
+     "see": "your joules differ a little",
+     "means": "that comes from rounding: 4.2 in place of 4.184",
+     "next": "fine; say how you rounded"
+    }
+   ],
+   "safety": "paper only: nothing is heated"
+  },
+  {
+   "id": "a-cracker-in-a-steel-pot",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Why can water tell how much energy was in a cracker?",
+      "a": "all the heat goes into the water; its rise and its grams give the calories"
+     },
+     {
+      "q": "The cracker holds fiber, which burns well. What is different in the body?",
+      "a": "the body gets little out of fiber, so the pot shows more than the body gets; labels allow for that"
+     },
+     {
+      "q": "Some of the heat escapes through the lid. Is the result too large or too small?",
+      "a": "too small: the water rises less than it should"
+     },
+     {
+      "q": "The body has no flame. How can it be the same energy?",
+      "a": "start and end are nearly the same: food and oxygen, then carbon dioxide and water; the body only goes in many small steps"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw it: a closed steel vessel with a dry cracker and oxygen; around it a bath with a known amount of water and a thermometer; the cracker is burned in there by trained people in a laboratory | question: {q}",
+   "ask": "write your guess with a because | compare: {a} | then find two things the number does not tell: for example how it tastes, what vitamins are in it, who should eat it | last: somebody says: “There are calories in the cracker”. Say it more exactly in one sentence | one way: when the cracker is used up, so much energy is set free",
+   "watch": [
+    {
+     "see": "you explained it with the water",
+     "means": "you know what is really measured",
+     "next": "next, say what happens to the result if there is twice as much water"
+    },
+    {
+     "see": "you say: “The body burns food with fire”",
+     "means": "burning is a picture; there is no flame, and the steps are slow",
+     "next": "next, find what is the same at the start and at the end"
+    },
+    {
+     "see": "you say: “So a food with a small number is better”",
+     "means": "the number is about energy, and energy is what a body lives on; it is no grade",
+     "next": "next, name two things a food brings that have no number in kcal"
+    },
+    {
+     "see": "thinking about food, numbers or eating makes you anxious, or you are afraid to eat",
+     "means": "that is common, it is not your fault, and it can be treated",
+     "next": "stop the exercise; tell a grown-up you trust and ask a doctor or the school nurse; it need not be bad enough first | faint, chest pain or cannot keep anything down: medical help at once | somebody hurts you: Childhelp 1-800-422-4453, call day or night, or text GO; it all gets too much or you think of hurting yourself: call or text 988 in the US, day or night; danger now: 911; you can do each of these yourself"
+    }
+   ],
+   "safety": "draw it only: nobody burns food at home | no numbers about your own food or body are needed"
+  }
+ ],
+ "left_out": {
+  "how much energy a person needs or eats": "left out on purpose: no targets, no counting, no weight",
+  "food against minutes of exercise": "the page had it; it is wrong as a rule and does harm",
+  "warming real water": "heat is not for a learner alone"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry",
+  "https://medlineplus.gov/dietaryfats.html",
+  "fiber counted lower on labels; heat, motion and power examples: textbook knowledge, from memory"
+ ],
+ "lines": {
+  "form": "where is the energy here, above all?",
+  "form.s": "nothing moves and nothing is warm, yet it could be set free",
+  "form.m": "something moves; the faster it is, the more energy it has",
+  "form.h": "something warm gives it off to what is around it",
+  "unit": "what is given here?",
+  "unit.e": "it says how much energy there is in all; joule, calorie, kcal and kilowatt-hour are units for that",
+  "unit.w1": "it says how much energy there is in all; joule, calorie, kcal and kilowatt-hour are units for that | the gram says how much oil; what is given is the energy",
+  "unit.g": "gram, liter and pieces say how much stuff there is",
+  "unit.p": "it says how fast energy flows; watt means joule per second, and per hour or per day also gives a pace"
+ }
+}

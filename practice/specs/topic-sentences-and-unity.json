@@ -1,0 +1,723 @@
+{
+ "topic": "topic-sentences-and-unity",
+ "learner": "self",
+ "understand": {
+  "one": "a paragraph follows one idea; the topic sentence says which one",
+  "roof": "the topic sentence is a roof: every other sentence must stand under it, and the roof must not be larger than the house",
+  "drift": "a sentence can share the subject and still belong to another idea",
+  "mend": "a stray sentence is moved, cut, or the topic sentence is changed",
+  "place": "it often stands first; it may stand last, or not be written at all, as long as the reader could say it",
+  "row": "read only the topic sentences of a text: they should tell its line of thought"
+ },
+ "can": {
+  "under": {
+   "claim": "recognize",
+   "does": "tells whether a sentence serves the topic sentence"
+  },
+  "roof": {
+   "claim": "explain",
+   "does": "finds the sentence that covers all details and no more"
+  },
+  "audit": {
+   "claim": "transfer",
+   "does": "checks a paragraph for unity and mends it"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "builds two paragraphs from one pile of notes"
+  }
+ },
+ "errors": {
+  "goes-by-the-subject": {
+   "looks": "lets a sentence in because it has the same subject",
+   "suggests": "a shared word feels like a shared idea",
+   "next": "put because or for example between the two: does it hold?"
+  },
+  "shuts-out-a-helper": {
+   "looks": "shuts out a sentence that supports the idea",
+   "suggests": "it may not repeat a word of the topic sentence",
+   "next": "ask: does it make the topic sentence easier to believe?"
+  },
+  "takes-an-echo-for-support": {
+   "looks": "takes a repetition for support",
+   "suggests": "saying it twice feels stronger",
+   "next": "what do you know now that you did not know before?"
+  },
+  "misses-the-echo": {
+   "looks": "does not see that the sentence only repeats",
+   "suggests": "the words are different",
+   "next": "say both in five words: are they the same?"
+  },
+  "roof-too-wide": {
+   "looks": "chooses a sentence that covers far more",
+   "suggests": "a wide sentence is never wrong, so it tempts",
+   "next": "what else would fit under it? if nearly anything, it is too wide"
+  },
+  "covers-one-detail-only": {
+   "looks": "chooses a sentence that covers one detail",
+   "suggests": "that detail was the most vivid",
+   "next": "check it against each of the others"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-serve",
+   "can": "under",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "under",
+    "groups": {
+     "s": "Supporting sentence: it backs up the first",
+     "o": "Off topic: same subject, another idea",
+     "e": "Repetition: it only says the first again"
+    },
+    "items": [
+     {
+      "t": "Crows are clever. … One of them bent a wire into a hook.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "o": "shuts-out-a-helper",
+       "e": "takes-an-echo-for-support"
+      }
+     },
+     {
+      "t": "Our street is loud. … Trucks pass at five in the morning.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "o": "shuts-out-a-helper",
+       "e": "takes-an-echo-for-support"
+      }
+     },
+     {
+      "t": "The old mill is dangerous. … Two of its floors have fallen in.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "o": "shuts-out-a-helper",
+       "e": "takes-an-echo-for-support"
+      }
+     },
+     {
+      "t": "My aunt is thrifty. … She turns old shirts into dishcloths.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "o": "shuts-out-a-helper",
+       "e": "takes-an-echo-for-support"
+      }
+     },
+     {
+      "t": "The museum is made for touching. … A bell at the door says: ring me.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "o": "shuts-out-a-helper",
+       "e": "takes-an-echo-for-support"
+      }
+     },
+     {
+      "t": "Snow makes the town quiet. … Tires roll as if on wool.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "o": "shuts-out-a-helper",
+       "e": "takes-an-echo-for-support"
+      }
+     },
+     {
+      "t": "Bread needs time. … The dough has to rise before it is baked.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "o": "shuts-out-a-helper",
+       "e": "takes-an-echo-for-support"
+      }
+     },
+     {
+      "t": "The coach was fair. … His own daughter sat on the bench when others were better.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "o": "shuts-out-a-helper",
+       "e": "takes-an-echo-for-support"
+      }
+     },
+     {
+      "t": "Crows are clever. … Their eggs are bluish green with dark spots.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "s": "goes-by-the-subject",
+       "e": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Our street is loud. … It was named after a painter.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "s": "goes-by-the-subject",
+       "e": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "The old mill is dangerous. … It once made flour for six villages.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "s": "goes-by-the-subject",
+       "e": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "My aunt is thrifty. … She was born by the sea.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "s": "goes-by-the-subject",
+       "e": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "The museum is made for touching. … It is closed on Mondays.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "s": "goes-by-the-subject",
+       "e": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Snow makes the town quiet. … Snowflakes are made of small ice crystals.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "s": "goes-by-the-subject",
+       "e": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Bread needs time. … In many countries it is eaten with salt.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "s": "goes-by-the-subject",
+       "e": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "The coach was fair. … He had once been a sailor.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "s": "goes-by-the-subject",
+       "e": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Crows are clever. … These birds have a good brain.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "s": "takes-an-echo-for-support",
+       "o": "misses-the-echo"
+      }
+     },
+     {
+      "t": "Our street is loud. … There is a lot of noise where we live.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "s": "takes-an-echo-for-support",
+       "o": "misses-the-echo"
+      }
+     },
+     {
+      "t": "The old mill is dangerous. … It is not a safe building.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "s": "takes-an-echo-for-support",
+       "o": "misses-the-echo"
+      }
+     },
+     {
+      "t": "My aunt is thrifty. … She does not like to spend.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "s": "takes-an-echo-for-support",
+       "o": "misses-the-echo"
+      }
+     },
+     {
+      "t": "The museum is made for touching. … It is a place where hands are welcome.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "s": "takes-an-echo-for-support",
+       "o": "misses-the-echo"
+      }
+     },
+     {
+      "t": "Snow makes the town quiet. … When it snows, the streets fall silent.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "s": "takes-an-echo-for-support",
+       "o": "misses-the-echo"
+      }
+     },
+     {
+      "t": "Bread needs time. … A loaf cannot be hurried.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "s": "takes-an-echo-for-support",
+       "o": "misses-the-echo"
+      }
+     },
+     {
+      "t": "The coach was fair. … He treated all players alike.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "s": "takes-an-echo-for-support",
+       "o": "misses-the-echo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-roof",
+   "can": "roof",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "roof",
+    "items": [
+     {
+      "id": "i1",
+      "show": "It eats kitchen scraps. It gives eggs. It scratches up weeds.",
+      "a": "A hen is a useful animal to keep.",
+      "no": {
+       "Animals are a part of our lives.": "roof-too-wide",
+       "Eggs are the best thing about a hen.": "covers-one-detail-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The seats fold. The roof opens. The table turns into a bed.",
+      "a": "The van can change its shape.",
+      "no": {
+       "You can sleep in the van.": "covers-one-detail-only",
+       "Cars come in many forms and colors today.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "She hides letters. She changes her name. She leaves by the back door.",
+      "a": "The heroine has something to hide.",
+      "no": {
+       "The heroine is an interesting person in many ways.": "roof-too-wide",
+       "The heroine gets letters.": "covers-one-detail-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Frost cracked the pipes. Snow closed the pass. Ice brought down the wires.",
+      "a": "That winter cut the village off from supplies.",
+      "no": {
+       "Winter is a season with cold and short days.": "roof-too-wide",
+       "The pass was closed by snow.": "covers-one-detail-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "It needs no power. It fits into a pocket. It works in the rain.",
+      "a": "A whistle is a good signal for a hike.",
+      "no": {
+       "A whistle can be put in a pocket.": "covers-one-detail-only",
+       "There are many things that one can take along.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The cook sings. The waiter juggles spoons. The guests clap.",
+      "a": "Dinner there is a show.",
+      "no": {
+       "The food there is cooked by a singer.": "covers-one-detail-only",
+       "Restaurants differ from one another.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Roots hold the soil. Leaves slow the rain. Fallen trunks stop the mud.",
+      "a": "A forest protects the slope below it.",
+      "no": {
+       "Forests are very important for our planet and for us.": "roof-too-wide",
+       "Roots keep soil in its place.": "covers-one-detail-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "He misread the map. He forgot the rope. He lost the food.",
+      "a": "The guide was badly prepared.",
+      "no": {
+       "The guide could not read.": "covers-one-detail-only",
+       "People make mistakes.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The bell rings late. The doors stick. The clock stands still.",
+      "a": "The old school is falling behind on repairs.",
+      "no": {
+       "The school clock has stopped.": "covers-one-detail-only",
+       "Schools have a long and interesting history.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Bees dance to point the way. Ants leave a scent. Whales call for miles.",
+      "a": "Animals tell one another things without words.",
+      "no": {
+       "Bees have a dance that shows the way.": "covers-one-detail-only",
+       "Nature is full of wonders.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The letters are large. The lines are short. The pictures explain the words.",
+      "a": "The book is made for new readers.",
+      "no": {
+       "The book has large letters.": "covers-one-detail-only",
+       "Books are made for many kinds of people and uses.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "It was cheap. It was quick to build. It kept out the wind.",
+      "a": "The hut was a sensible answer to a hard winter.",
+      "no": {
+       "The hut cost little money.": "covers-one-detail-only",
+       "Houses have changed over time.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Some fish glow. Some have huge eyes. Some hunt by smell.",
+      "a": "Deep-sea fish can live in the dark.",
+      "no": {
+       "Fish live in rivers, lakes and seas all over the world.": "roof-too-wide",
+       "Some deep-sea fish give off light.": "covers-one-detail-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The first bus is full. The second is late. The third never comes.",
+      "a": "You cannot rely on the morning bus.",
+      "no": {
+       "Traffic is a problem of our time.": "roof-too-wide",
+       "One of the buses is late.": "covers-one-detail-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "He thanked the band. He helped to stack the chairs. He switched off the lights.",
+      "a": "The star left like one of the crew.",
+      "no": {
+       "The star had a long career on many stages.": "roof-too-wide",
+       "The star thanked the musicians.": "covers-one-detail-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Milk turns sour. Bread grows mold. Butter goes bad.",
+      "a": "Fresh food does not keep for long.",
+      "no": {
+       "Food matters to everybody.": "roof-too-wide",
+       "Milk does not stay fresh for long without a refrigerator.": "covers-one-detail-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "It floats. It burns slowly. It can be carved.",
+      "a": "Wood served the islanders in many ways.",
+      "no": {
+       "Wood floats on water.": "covers-one-detail-only",
+       "People have always used what they found around them.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Players must be silent. They must write each move. They must shake hands.",
+      "a": "A chess match has strict manners.",
+      "no": {
+       "Sport and games have rules.": "roof-too-wide",
+       "In a chess match you write down what you have played.": "covers-one-detail-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One key opens all doors. The code is the date of birth. The window never closes.",
+      "a": "The house is easy to enter.",
+      "no": {
+       "The code of the house is a birthday.": "covers-one-detail-only",
+       "Safety is something that we should all think about more.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The bark is used for boats. The sap is sweet. The leaves feed deer.",
+      "a": "People and animals live from the birch.",
+      "no": {
+       "The sap of the birch tastes sweet.": "covers-one-detail-only",
+       "Trees are plants.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "He reads the end first. He skips the descriptions. He never finishes.",
+      "a": "My brother reads in his own way.",
+      "no": {
+       "My brother likes to know the end.": "covers-one-detail-only",
+       "Reading is good for you, as every teacher will tell you.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "It hung in a kitchen. It was sold for a chair. It was found under paint.",
+      "a": "The painting had a rough life.",
+      "no": {
+       "Paintings can be found in many places.": "roof-too-wide",
+       "The painting once hung in a kitchen beside the stove.": "covers-one-detail-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "She learned at night. She built her own lens. She named nine stars.",
+      "a": "She became an astronomer by her own effort.",
+      "no": {
+       "She gave names to stars.": "covers-one-detail-only",
+       "Science has had many great people.": "roof-too-wide"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The colors run in the wash. The seams open. The buttons fall off.",
+      "a": "The shirt is badly made.",
+      "no": {
+       "Clothes say a lot about the people who wear them.": "roof-too-wide",
+       "The shirt loses its buttons.": "covers-one-detail-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-roof-test",
+   "can": "audit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "1 Our town pool is more than a place to swim. 2 On Mondays a choir practices there, because of the echo. 3 The water is changed twice a year. 4 Old men play cards on the steps. 5 It is a meeting place, not just a pool.",
+      "a": "3 is off topic: water care is another idea. 5 says 1 again: cut it, or keep it as an end if you like the circle."
+     },
+     {
+      "p": "1 Goats are excellent climbers. 2 Their hooves have a soft middle that grips the rock. 3 Goat cheese is popular in France. 4 Some goats even stand in trees to reach the leaves. 5 Their stomach has four chambers.",
+      "a": "3 and 5 are off topic: cheese and stomach do not help with climbing."
+     },
+     {
+      "p": "1 The night shift has its own rules. 2 Nobody asks how you are before the first coffee. 3 Jokes are told in a whisper. 4 The building was finished in 1964. 5 Whoever finds a cookie shares it.",
+      "a": "4 is off topic: the year is no rule of the night."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a paragraph with numbered sentences: {p}",
+   "ask": "read sentence 1 and cover the rest | uncover one sentence at a time and ask: do I believe sentence 1 more easily now? | mark each: support, off topic, or repetition | look at the answer: {a} | mend it: cut the off-topic sentence, move it, or change sentence 1 so that it covers it | which of the three did you choose, and why? | now take a paragraph of your own and do the same; begin with the sentence that you like most, for it is often off topic",
+   "watch": [
+    {
+     "see": "you keep an off-topic sentence because it is interesting",
+     "means": "interesting is not the same as helpful",
+     "next": "give it a paragraph of its own"
+    },
+    {
+     "see": "you change sentence 1 until everything fits",
+     "means": "the topic sentence may have become too broad",
+     "next": "what else would fit under it now?"
+    },
+    {
+     "see": "you cut a sentence that helped",
+     "means": "it may share no word with sentence 1",
+     "next": "say: for example, and read it again"
+    },
+    {
+     "see": "a paragraph has no topic sentence at all",
+     "means": "allowed, if you can say it",
+     "next": "say it in one line; if you cannot, the paragraph wants two things"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-pile-two-paragraphs",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "the bicycle",
+      "n": "needs no gas / rusts in the rain / parks anywhere / hard work uphill / cheap to repair / no room for a sofa"
+     },
+     {
+      "t": "an old house",
+      "n": "thick walls / cold floors / stories in every room / crooked doors / big garden / long way to the bus"
+     },
+     {
+      "t": "the night",
+      "n": "quiet / hard to find the way / stars / owls / tired eyes / no line at the bakery"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "notes on {t}: {n}",
+   "ask": "sort the notes into two piles, each with one idea | write a topic sentence for each pile: it covers all notes in it and no more | write both paragraphs, three or four sentences each | put the topic sentence of the second paragraph at its end: what changes for the reader? | cover everything but the two topic sentences: do they tell the line of thought? | is there a note that fits into neither? leave it out",
+   "watch": [
+    {
+     "see": "the piles are: good and bad",
+     "means": "works, but it is the first idea",
+     "next": "try: for whom? when? what does it cost?"
+    },
+    {
+     "see": "a topic sentence covers one note only",
+     "means": "too narrow; the other notes have no place",
+     "next": "name what the notes share"
+    },
+    {
+     "see": "the two topic sentences could change places",
+     "means": "then they stand side by side with no link",
+     "next": "add but, therefore or later"
+    },
+    {
+     "see": "every sentence begins with the same word",
+     "means": "the unity is there, the tune is not",
+     "next": "join two of them"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "where to break a long text": "paragraphing-strategy",
+  "the sentence that leads the whole essay": "thesis-statement-development",
+  "first place as a rule": "customs differ; not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "https://en.wikipedia.org/wiki/New_Caledonian_crow",
+  "https://en.wikipedia.org/wiki/Goat"
+ ],
+ "lines": {
+  "under.s1": "It gives an example: a hook made by a crow.",
+  "under.s2": "It gives a reason: the trucks make the noise.",
+  "under.s3": "It gives a reason: floors can fall in.",
+  "under.s4": "It gives an example: old shirts are used again.",
+  "under.s5": "It gives an example: a bell that visitors may ring.",
+  "under.s6": "It gives an example: tires that make hardly a sound.",
+  "under.s7": "It gives a reason: the dough has to rise.",
+  "under.s8": "It gives an example: no favor for his own daughter.",
+  "under.o1": "It tells of eggs, and they show nothing about cleverness.",
+  "under.o2": "It tells of the name, and that makes no noise.",
+  "under.o3": "It tells of the past, and that is no danger.",
+  "under.o4": "It tells of her birthplace, and that shows no thrift.",
+  "under.o5": "It tells of opening days, and they show nothing about touching.",
+  "under.o6": "It tells what snow is made of, and that does not explain the quiet.",
+  "under.o7": "It tells how bread is eaten, and that does not explain the time.",
+  "under.o8": "It tells of an old job, and that shows no fairness.",
+  "under.e1": "It says “clever” again: “have a good brain.”",
+  "under.e2": "It says “loud” again: “a lot of noise.”",
+  "under.e3": "It says “dangerous” again: “not a safe building.”",
+  "under.e4": "It says “thrifty” again: “does not like to spend.”",
+  "under.e5": "It says “made for touching” again: “hands are welcome.”",
+  "under.e6": "It says “quiet” again: “fall silent.”",
+  "under.e7": "It says “needs time” again: “cannot be hurried.”",
+  "under.e8": "It says “fair” again: “treated all players alike.”",
+  "under": "The first sentence leads the paragraph. What does the second one do?",
+  "under.s": "it gives an example, a reason or a proof; you believe the first sentence more easily now",
+  "under.o": "the subject is shared, but the first sentence gains nothing by it",
+  "under.e": "other words, but nothing new to know",
+  "roof.i1": "Which topic sentence covers all three details and no more?",
+  "roof.i1.why": "Scraps, eggs and weeds are three uses.",
+  "roof.i2": "Which topic sentence covers all three details and no more?",
+  "roof.i2.why": "seats, roof and table all change",
+  "roof.i3": "Which topic sentence covers all three details and no more?",
+  "roof.i3.why": "three signs of a secret",
+  "roof.i4": "Which topic sentence covers all three details and no more?",
+  "roof.i4.why": "water, road and power: all cut off",
+  "roof.i5": "Which topic sentence covers all three details and no more?",
+  "roof.i5.why": "three reasons for the hike",
+  "roof.i6": "Which topic sentence covers all three details and no more?",
+  "roof.i6.why": "song, juggling and applause belong to a show",
+  "roof.i7": "Which topic sentence covers all three details and no more?",
+  "roof.i7.why": "all three keep the slope from sliding",
+  "roof.i8": "Which topic sentence covers all three details and no more?",
+  "roof.i8.why": "map, rope and food are his failures as a guide",
+  "roof.i9": "Which topic sentence covers all three details and no more?",
+  "roof.i9.why": "three things that need repair",
+  "roof.i10": "Which topic sentence covers all three details and no more?",
+  "roof.i10.why": "dance, scent and call are three ways to tell",
+  "roof.i11": "Which topic sentence covers all three details and no more?",
+  "roof.i11.why": "each feature helps a beginner",
+  "roof.i12": "Which topic sentence covers all three details and no more?",
+  "roof.i12.why": "price, speed and warmth are what one needs then",
+  "roof.i13": "Which topic sentence covers all three details and no more?",
+  "roof.i13.why": "light, eyes and smell all help in the dark",
+  "roof.i14": "Which topic sentence covers all three details and no more?",
+  "roof.i14.why": "three ways to be let down",
+  "roof.i15": "Which topic sentence covers all three details and no more?",
+  "roof.i15.why": "each act is that of a helper",
+  "roof.i16": "Which topic sentence covers all three details and no more?",
+  "roof.i16.why": "milk, bread and butter are three cases of spoiling",
+  "roof.i17": "Which topic sentence covers all three details and no more?",
+  "roof.i17.why": "boat, fire and tools: three uses of wood",
+  "roof.i18": "Which topic sentence covers all three details and no more?",
+  "roof.i18.why": "three rules of behavior in one game",
+  "roof.i19": "Which topic sentence covers all three details and no more?",
+  "roof.i19.why": "key, code and window let anyone in",
+  "roof.i20": "Which topic sentence covers all three details and no more?",
+  "roof.i20.why": "bark, sap and leaves are all of use",
+  "roof.i21": "Which topic sentence covers all three details and no more?",
+  "roof.i21.why": "three odd habits of one reader",
+  "roof.i22": "Which topic sentence covers all three details and no more?",
+  "roof.i22.why": "kitchen, swap and overpainting: rough treatment",
+  "roof.i23": "Which topic sentence covers all three details and no more?",
+  "roof.i23.why": "night study, lens and finds belong to one path",
+  "roof.i24": "Which topic sentence covers all three details and no more?",
+  "roof.i24.why": "color, seams and buttons: three faults"
+ }
+}

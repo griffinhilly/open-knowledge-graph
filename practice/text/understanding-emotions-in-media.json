@@ -1,0 +1,128 @@
+{
+ "title": "Feelings in media",
+ "intro": "You are learning how films, songs, ads and news move feelings, and what you can check.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say the reason for each one aloud."
+  },
+  "credits-the-picture": {
+   "means": "The picture got the credit where something else does the work. Media is not only for looking.",
+   "next": "Ask what would be left with closed eyes."
+  },
+  "overlooks-what-is-missing": {
+   "means": "Something was left out, and what is missing is hard to see.",
+   "next": "Ask what somebody who was there would add."
+  },
+  "takes-feeling-for-fact": {
+   "means": "A line that moves you was taken for one that can be checked. It may sound certain.",
+   "next": "Ask how you would find out whether it is true."
+  },
+  "misses-the-call": {
+   "means": "Something is wanted from the viewer, and you may have read it as information.",
+   "next": "Look for the verb, such as “buy”, “tap”, “share” or “vote”."
+  }
+ },
+ "tasks": {
+  "what-does-the-work": {
+   "title": "What does the work?",
+   "about": "This checks that you can name what does most of the work in a scene or line."
+  },
+  "fact-feeling-or-call": {
+   "title": "Fact, feeling or call?",
+   "about": "This checks that you can tell a fact, a feeling and a call to act apart."
+  },
+  "one-scene-three-sounds": {
+   "title": "One scene, three sounds",
+   "materials": "paper and pencil",
+   "setup": "A scene with no sound:\n{c}",
+   "say": "Write under it three sounds: slow and sad, low and tense, light and quick. For each, what does the viewer think of the person, and what happens next? The picture has not changed. What did the sound add?\nIn a study, people saw one film scene with sad music, tense music or only the noises there. With sad music they felt more for the man. With tense music more people thought that he planned something bad. Now write a scene where no music could change that. Alone, say the three versions in three voices.",
+   "watch": [
+    {
+     "see": "If your three endings are really different:",
+     "means": "You use sound as a tool.",
+     "next": "Choose a sound that does not fit at all and see what happens."
+    },
+    {
+     "see": "If you changed the picture as well:",
+     "means": "Then you cannot tell what did it.",
+     "next": "Keep the picture word for word and change only one thing."
+    },
+    {
+     "see": "If you say “music cannot do that to me”:",
+     "means": "Many people think so, and it may be small.",
+     "next": "Watch a scene you know without sound, or remember one."
+    },
+    {
+     "see": "If you say “then all of it is a trick”:",
+     "means": "Stories have used voices and drums for thousands of years, and being moved can be good.",
+     "next": "Name a song that moves people, and say what it is good for."
+    }
+   ],
+   "safety": "Use only scenes meant for your age. You may stop at any time.",
+   "values": {
+    "A woman walks along a hall, stops at a door and puts her hand on the handle.": "A woman walks along a hall, stops at a door and puts her hand on the handle.",
+    "A boy sits alone on a bench and looks at his watch.": "A boy sits alone on a bench and looks at his watch.",
+    "A man fills two glasses, looks round and puts one of them back.": "A man fills two glasses, looks round and puts one of them back.",
+    "A dog lies in front of a closed shop and lifts its head.": "A dog lies in front of a closed shop and lifts its head."
+   }
+  },
+  "one-event-three-headlines": {
+   "title": "One event, three headlines",
+   "materials": "paper and pencil",
+   "setup": "The facts:\n{e}",
+   "say": "Write three headlines: one that frightens, one that gives hope and one that only informs. None may be false. Mark which word does the work in each. What is left out in each?\nNobody knows this from these facts:\n{l}\nLast, which headline would be tapped most? Which would you want to read if it were about your street?",
+   "watch": [
+    {
+     "see": "If all three are true and feel different:",
+     "means": "That is what framing means: a true frame can still mislead.",
+     "next": "Write a fourth one that is true and very misleading."
+    },
+    {
+     "see": "If one of your headlines adds something that is not in the facts:",
+     "means": "That slips in easily.",
+     "next": "Cross out each word that the facts do not carry."
+    },
+    {
+     "see": "If you think the one that informs has no frame:",
+     "means": "It also chooses what comes first.",
+     "next": "Begin it with another fact and compare."
+    },
+    {
+     "see": "If something you saw in the news or online does not leave you:",
+     "means": "That happens to people of all ages, and you are not too soft.",
+     "next": "Stop watching it and tell somebody you trust what you saw. If a picture shows somebody under 18 without clothes, do not copy, keep or send it, and tell a grown-up. Report it at report.cybertip.org or 1-800-843-5678, day and night."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more:",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now. If you swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe. Go where another person is, away from anything that could hurt you. Call or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough. Then tell a grown-up you trust today. Outside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "The facts are invented, and no real accounts are needed.",
+   "values": {
+    "A storm took down 14 trees in a town. Nobody was hurt. Two roads were closed until noon.": "A storm took down 14 trees in a town. Nobody was hurt. Two roads were closed until noon.",
+    "A school changed its lunch hour from 45 to 35 minutes. 60 of 400 students signed against it.": "A school changed its lunch hour from 45 to 35 minutes. 60 of 400 students signed against it.",
+    "A team lost 0 to 1 in the last minute. It was the first loss in nine matches.": "A team lost 0 to 1 in the last minute. It was the first loss in nine matches.",
+    "A test with 12 people found that a new pillow helped 7 of them to sleep better.": "A test with 12 people found that a new pillow helped 7 of them to sleep better.",
+    "how big the town is; whether such storms are common there": "How big is the town? Are such storms common there?",
+    "why it was changed; what the other 340 think": "Why was it changed? What do the other 340 think?",
+    "who played; how the other team did it": "Who played? How did the other team do it?",
+    "how many sleep better with any new pillow; who paid for the test": "How many sleep better with any new pillow? Who paid for the test?"
+   }
+  }
+ },
+ "lines": {
+  "means": "This is from an invented film, news story or ad. What does most of the work here? Tap one. Then tap the check mark.",
+  "means.s": "With closed eyes it would still work.",
+  "means.p": "The same thing filmed in another way would feel different.",
+  "means.w": "The same fact in other words would feel different.",
+  "means.c": "What you do not see changes what you believe.",
+  "aim": "An invented line from a post, a poster or the news. What is it mainly? Tap one. Then tap the check mark.",
+  "aim.f": "It may be true or false, and there is a way to find out.",
+  "aim.w1": "It may be true or false, and there is a way to find out. You can ask who was asked, and how many.",
+  "aim.w2": "It may be true or false, and there is a way to find out. It is false, since a statement need not be true.",
+  "aim.m": "There is nothing in it to check.",
+  "aim.a": "It wants you to do something, now if possible."
+ }
+}

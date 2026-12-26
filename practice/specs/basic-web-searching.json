@@ -1,0 +1,741 @@
+{
+ "topic": "basic-web-searching",
+ "learner": "self",
+ "understand": {
+  "index": "a search engine does not look through the live web; it looks through an index, a huge list of pages that it visited before",
+  "words": "query: the words you type; keywords: the words that a good page about it would contain",
+  "three": "a search is a draft: too many wrong pages: add a word that tells apart; nearly none: drop or swap a word; words torn apart or a wrong meaning: use a sign",
+  "signs": "operators: “ ” keeps words together in this order; a minus right before a word leaves it out; site: stays on one site, with no space after it",
+  "question": "a whole question works too in many search engines today; what counts are the telling words in it",
+  "rank": "the order is made by a program that guesses what fits; it does not check what is true",
+  "health": "how much of a medicine to take is no question for a search: ask a doctor or a pharmacist"
+ },
+ "can": {
+  "mend": {
+   "claim": "recognize",
+   "does": "sees what a failed search needs"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "knows how a search engine works and where it ends"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "improves a query step by step"
+  },
+  "riddle": {
+   "claim": "transfer",
+   "does": "finds the name of a thing that one can only describe"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "adds-when-it-should-drop": {
+   "looks": "makes the search narrower although hardly anything was found",
+   "suggests": "more words feel more exact",
+   "next": "ask: how many pages can contain all these words?"
+  },
+  "drops-when-it-should-add": {
+   "looks": "makes the search wider although too much was found",
+   "suggests": "may have learned only that short is good",
+   "next": "ask: which word tells yours from the others?"
+  },
+  "expects-understanding": {
+   "looks": "believes that the engine knows or checks more than it does",
+   "suggests": "it answers as if it understood",
+   "next": "ask: what does the program have: your words, or your mind?"
+  },
+  "expects-too-little": {
+   "looks": "doubts something that search engines do",
+   "suggests": "may know older ones",
+   "next": "try it with a harmless search"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-need",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "groups": {
+     "a": "add a telling word",
+     "d": "drop or swap a word",
+     "s": "use a search sign"
+    },
+    "items": [
+     {
+      "t": "“crane” shows building machines; you want the bird.",
+      "g": "a",
+      "e": {
+       "d": "drops-when-it-should-add"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“jaguar speed” shows cars and cats; you want the cat.",
+      "g": "a",
+      "e": {
+       "d": "drops-when-it-should-add"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“recipe” brings millions of pages; you have only rice and eggs.",
+      "g": "a",
+      "e": {
+       "d": "drops-when-it-should-add"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Kim types “bus times” and gets towns all over the country.",
+      "g": "a",
+      "e": {
+       "d": "drops-when-it-should-add"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You want the film from 1961, but “owl island film” shows the new one.",
+      "g": "a",
+      "e": {
+       "d": "drops-when-it-should-add"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“bike broken” shows everything from tires to lamps; it is the chain.",
+      "g": "a",
+      "e": {
+       "d": "drops-when-it-should-add"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "For a report on bees in winter, “bees” is far too wide.",
+      "g": "a",
+      "e": {
+       "d": "drops-when-it-should-add"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“knots” leads to boats, hair and speed; you want to tie a shoe.",
+      "g": "a",
+      "e": {
+       "d": "drops-when-it-should-add"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“why does my small old green bike make a funny noise on Mondays” finds nothing useful.",
+      "g": "d",
+      "e": {
+       "a": "adds-when-it-should-drop"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Nothing fits “car doctor for loud pipe”; mechanics say “exhaust”.",
+      "g": "d",
+      "e": {
+       "a": "adds-when-it-should-drop"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“tummy bone” finds jokes; books say “rib”.",
+      "g": "d",
+      "e": {
+       "a": "adds-when-it-should-drop"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Only two pages come for “best cheap light blue left-handed scissors 2019 Mossville”.",
+      "g": "d",
+      "e": {
+       "a": "adds-when-it-should-drop"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Ben spelled it “rinosorus”, and the engine found no better word.",
+      "g": "d",
+      "e": {
+       "a": "adds-when-it-should-drop"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“thing that measures wind” finds little; the pages say “anemometer”.",
+      "g": "d",
+      "e": {
+       "a": "adds-when-it-should-drop"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Three pages, none good: “volcano homework grade 7 Mrs. Ortega page 34”.",
+      "g": "d",
+      "e": {
+       "a": "adds-when-it-should-drop"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“Handy repair” finds nothing in English; people there say “cell phone”.",
+      "g": "d",
+      "e": {
+       "a": "adds-when-it-should-drop"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "You know one line of a poem, but the results tear the words apart.",
+      "g": "s",
+      "w": "w17"
+     },
+     {
+      "t": "“jaguar” still shows cars after you added “animal”; the word “car” is everywhere.",
+      "g": "s",
+      "w": "w18"
+     },
+     {
+      "t": "The museum’s own search is poor, and you want only its pages on owls.",
+      "g": "s",
+      "w": "w19"
+     },
+     {
+      "t": "Exactly the title “The Last Lamp” is wanted, not pages with “last” and with “lamp”.",
+      "g": "s",
+      "w": "w20"
+     },
+     {
+      "t": "“mercury planet” still brings tales about the old god of that name.",
+      "g": "s",
+      "w": "w21"
+     },
+     {
+      "t": "You remember reading it on the zoo’s site, but not on which page.",
+      "g": "s",
+      "w": "w22"
+     },
+     {
+      "t": "The error text on the screen has seven words, and you need pages with just this text.",
+      "g": "s",
+      "w": "w23"
+     },
+     {
+      "t": "“Pumpkin soup” brings one with coconut each time, and you must not have coconut.",
+      "g": "s",
+      "w": "w24"
+     },
+     {
+      "t": "“turkey” shows a country and a bird; you want to cook.",
+      "g": "a",
+      "e": {
+       "d": "drops-when-it-should-add"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“python” brings a programming language; you want the snake.",
+      "g": "a",
+      "e": {
+       "d": "drops-when-it-should-add"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“plant with leaves that fold up when you touch them quickly at night in June” brings nothing good.",
+      "g": "d",
+      "e": {
+       "a": "adds-when-it-should-drop"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You look for “sweater” on a British shop’s site and find none; the shop says “jumper”.",
+      "g": "d",
+      "e": {
+       "a": "adds-when-it-should-drop"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "You want only the pages that the town library itself has on story hour.",
+      "g": "s",
+      "w": "w29"
+     },
+     {
+      "t": "You look for the band “Paper Moon Nine”. Pages come with “paper”, with “moon” and with “nine”.",
+      "g": "s",
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-a-search-engine-does",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "eng",
+    "groups": {
+     "y": "right",
+     "n": "wrong"
+    },
+    "items": [
+     {
+      "t": "It searches a list of pages that it visited earlier.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A page put up a minute ago may still be missing.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The same words can bring you and a friend different results.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Often it finds pages in spite of a small spelling mistake.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A minus must stand right before the word, without a space.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "What stands behind a password is mostly not found.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Two search engines can rank the same page differently.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Quotation marks make a search narrower.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Capital letters mostly make no difference.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "If you know the right technical word, you find better pages.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A whole question can work as well as keywords.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Many searches are paid for by the advertising around them.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The order goes from the truest page to the least true.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "If nothing is found, there is no answer in the world.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The engine asks experts before it shows a page.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Whoever writes “please” gets better results.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Adding “true” to a search leaves only true pages.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Ten words always beat three.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "It searches the whole live web while you wait.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "What stands on page 2 of the results is false.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "For each question there is one right answer online.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "To learn how many pills to take, a search is enough.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The number of results shows how sure something is.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Everything ever printed is in it.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A page can ask search engines not to list it.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A page that many others link to can move up in the list.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A paid place can stand above the page that fits best.",
+      "g": "y",
+      "e": {
+       "n": "expects-too-little"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The engine wrote all the pages that it shows.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "If a page is taken off the web, it vanishes from the results in the same second.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The engine knows which of two meanings you have in mind.",
+      "g": "n",
+      "e": {
+       "y": "expects-understanding"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-drafts-of-one-search",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a film from long ago in which a boy keeps an owl on a boat",
+      "f": "owl film",
+      "v": "owl film; boy owl boat film; old film boy owl boat 1960s; “owl on a boat” film"
+     },
+     {
+      "w": "how to stop a wooden door from squeaking",
+      "f": "door noise",
+      "v": "door noise; squeaky door; squeaky door hinge fix; squeaky wooden door hinge without oil"
+     },
+     {
+      "w": "why the moon looks large when it is low",
+      "f": "big moon",
+      "v": "big moon; moon looks bigger near horizon; “moon illusion”; moon illusion explained"
+     },
+     {
+      "w": "games for ten people without any material",
+      "f": "games",
+      "v": "games; group games ten people; group games no equipment; group games no equipment indoors -video"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; a device if you like",
+   "setup": "you want to find: {w} | the first draft is “{f}”",
+   "ask": "write what the first draft would bring that you do not want | write draft two, three and four; change one thing each time: add, drop, swap or a sign | say behind each what you changed and why | one possible chain: {v} | if you try it out: which draft was best? what new word did the results teach you? | which word would have helped at once, had you known it?",
+   "watch": [
+    {
+     "see": "changes everything at once",
+     "means": "then you do not learn what helped",
+     "next": "one change, one look"
+    },
+    {
+     "see": "each draft gets longer",
+     "means": "narrower is not always better",
+     "next": "try one draft with a word less"
+    },
+    {
+     "see": "takes a word from the results for the next draft",
+     "means": "that is what skilled searchers do",
+     "next": "write down where you found it"
+    }
+   ],
+   "safety": "harmless topics; type nothing about yourself into a search | a real pain, a pill or a poison is no search exercise; pain or pills: ask a parent, a doctor or a pharmacist; poison or too much medicine: call Poison Help, 1-800-222-1222, at once in the US; danger now: 911"
+  },
+  {
+   "id": "you-know-it-but-not-its-name",
+   "can": "riddle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "the little plastic piece at the end of a shoelace",
+      "n": "aglet"
+     },
+     {
+      "d": "the smell when rain falls on dry ground",
+      "n": "petrichor"
+     },
+     {
+      "d": "the dot over the letter i",
+      "n": "tittle"
+     },
+     {
+      "d": "the feeling that you have been in this moment before",
+      "n": "déjà vu"
+     },
+     {
+      "d": "the bone that you hit when you bump your elbow and it tingles; in truth it is a nerve",
+      "n": "ulnar nerve, called funny bone"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; a device if you like",
+   "setup": "you can describe a thing, but you do not know its name: {d}",
+   "ask": "write two queries that could lead to the name | which words of your description would stand on a page about it? cross out the rest | the name: {n} | now write a query with the name: what can you find now that you could not find before? | invent a riddle of this kind for somebody else",
+   "watch": [
+    {
+     "see": "writes only the thing next to it, such as “shoelace”",
+     "means": "too wide",
+     "next": "add the part: end, tip, plastic"
+    },
+    {
+     "see": "begins with “what is it called”",
+     "means": "works in many engines; the telling words do the work",
+     "next": "underline the telling words"
+    },
+    {
+     "see": "already knows the name",
+     "means": "then the riddle is too easy",
+     "next": "take another one"
+    }
+   ],
+   "safety": "harmless topics"
+  }
+ ],
+ "left_out": {
+  "the results page: ads, short lines, AI answers": "using-google-search",
+  "first steps for ages 7 to 11": "effective-web-searching",
+  "judging a page": "evaluating-online-information"
+ },
+ "sources": [
+  "https://support.google.com/websearch/answer/2466433",
+  "https://support.google.com/websearch/answer/12412910",
+  "how an index works: from memory",
+  "the names in the riddle card: from memory, common dictionary words"
+ ],
+ "lines": {
+  "mend": "this search failed. What helps most?",
+  "mend.a": "there are too many pages, and one more word tells yours from the rest",
+  "mend.d": "too few pages contain all these words, or the good pages use another word",
+  "mend.s": "the words themselves are right; they must stay together, stay out, or stay on one site",
+  "mend.w1": "add “bird”",
+  "mend.w2": "add “animal”",
+  "mend.w3": "add “rice egg”",
+  "mend.w4": "add the name of the town",
+  "mend.w5": "add “1961”",
+  "mend.w6": "add “chain”",
+  "mend.w7": "add “winter”",
+  "mend.w8": "add “shoelace”",
+  "mend.w9": "drop “small”, “old”, “green” and “Mondays”",
+  "mend.w10": "swap “pipe” for “exhaust”",
+  "mend.w11": "swap to the word that books use",
+  "mend.w12": "drop what matters least",
+  "mend.w13": "swap in another spelling, or describe the animal",
+  "mend.w14": "once you know the word, swap it in",
+  "mend.w15": "the web does not know your homework; drop the last words",
+  "mend.w16": "swap in the word of that country",
+  "mend.w17": "put the line in quotation marks",
+  "mend.w18": "write -car",
+  "mend.w19": "write site: and the museum’s address, then owls",
+  "mend.w20": "quotation marks keep them side by side",
+  "mend.w21": "write -god",
+  "mend.w22": "site: searches only there",
+  "mend.w23": "put it in quotation marks",
+  "mend.w24": "write -coconut, and still read the list of ingredients",
+  "eng": "right or wrong about search engines?",
+  "eng.y": "that is how a search engine works",
+  "eng.n": "the engine compares words and guesses; it does not check, know or see everything",
+  "eng.w1": "the list is called an index",
+  "eng.w2": "the engine must visit it first",
+  "eng.w3": "place, language and earlier searches can count",
+  "eng.w4": "it offers the likely word",
+  "eng.w5": "with a space it is read otherwise",
+  "eng.w6": "the engine has no password",
+  "eng.w7": "each has its own program",
+  "eng.w8": "fewer pages have just these words in this order",
+  "eng.w9": "“owl” and “Owl” bring the same",
+  "eng.w10": "experts write with it",
+  "eng.w11": "engines pick out the telling words",
+  "eng.w12": "companies pay for places",
+  "eng.w13": "it goes by what seems to fit",
+  "eng.w14": "it may stand in a book, or under another word",
+  "eng.w15": "a program does the ranking",
+  "eng.w16": "politeness tells no pages apart",
+  "eng.w17": "anybody can write this word",
+  "eng.w18": "each extra word can shut out good pages",
+  "eng.w19": "that would take far too long",
+  "eng.w20": "it was only ranked lower",
+  "eng.w21": "some have several views, some have none yet",
+  "eng.w22": "ask a doctor or a pharmacist; it depends on the person",
+  "eng.w23": "it counts pages, and false things are copied too",
+  "eng.w24": "many books and papers are not on the open web",
+  "mend.w25": "Add “recipe”.",
+  "mend.w26": "Add “snake”.",
+  "mend.w27": "Drop “quickly”, “at night” and “in June”.",
+  "mend.w28": "Swap in the word that the shop uses.",
+  "mend.w29": "Write site: and the library’s address, then story hour.",
+  "mend.w30": "Quotation marks keep the three words together.",
+  "eng.w25": "Many engines follow such a request.",
+  "eng.w26": "Links are one of the signs that engines use.",
+  "eng.w27": "The place was bought; look for “Sponsored”.",
+  "eng.w28": "Other people made most of them; the engine lists them.",
+  "eng.w29": "The engine notices only at its next visit.",
+  "eng.w30": "It guesses from your words, so add one that tells."
+ }
+}

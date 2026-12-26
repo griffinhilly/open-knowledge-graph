@@ -1,0 +1,826 @@
+{
+ "topic": "nervous-system-overview-hf",
+ "learner": "self",
+ "understand": {
+  "parts": "central: brain and spinal cord; peripheral: all nerves outside them",
+  "ways": "sensory signals run toward the brain or spinal cord; motor signals run out to muscles and glands; between the two, cells pass on, compare and decide",
+  "signal": "along a nerve cell the signal is electrical; from cell to cell it is mostly passed on by a chemical",
+  "speed": "nerves differ widely: the fastest about 120 meters per second (about 270 miles per hour), slow pain fibers about 1 meter per second (about 2 miles per hour)",
+  "reflex": "a reflex is a quick fixed answer; many run through the spinal cord, some, such as blinking, through the brain stem; you feel it a moment later",
+  "auto": "heart, gut and glands are steered without your will; breathing runs by itself and can also be steered",
+  "differ": "nerves do not work the same in everybody: some people cannot see, hear, feel or move a part, and the rest of the system works on"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells which way a signal runs"
+  },
+  "will": {
+   "claim": "recognize",
+   "does": "tells will, reflex and steady steering apart"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "puts the steps of a response in order"
+  },
+  "time": {
+   "claim": "transfer",
+   "does": "uses the time a signal needs"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "predicts what a break in the path does"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-in-and-out": {
+   "looks": "swaps signals that go in and signals that go out",
+   "suggests": "may look at the body part and not at the direction",
+   "next": "ask: does the brain learn something, or does a part do something?"
+  },
+  "gives-it-to-the-brain": {
+   "looks": "takes the work in between for a signal on its way",
+   "suggests": "the brain is part of both ways",
+   "next": "ask: is anything on its way here, or is something compared?"
+  },
+  "takes-reflex-for-will": {
+   "looks": "takes a reflex for something decided",
+   "suggests": "the movement looks the same",
+   "next": "ask: could you leave it undone if you wanted?"
+  },
+  "takes-steady-for-reflex": {
+   "looks": "mixes up steady steering and a quick answer",
+   "suggests": "both happen without will",
+   "next": "ask: does it go on all the time, or does it answer one event?"
+  },
+  "swaps-two-steps": {
+   "looks": "two steps in the wrong order",
+   "suggests": "may know the parts, not the path",
+   "next": "follow one signal with a finger from the skin"
+  },
+  "starts-at-the-end": {
+   "looks": "begins at the end",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: what happens first in the world outside?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "in-out-or-between",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "way",
+    "groups": {
+     "i": "sensory: on its way in",
+     "o": "motor: on its way out",
+     "b": "work in the brain"
+    },
+    "items": [
+     {
+      "t": "Light from a lamp sets off cells in the eye.",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "The skin picks up that a wall is cold.",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A high tone reaches the inner ear.",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You taste that the milk is sour.",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "The full bladder makes itself felt.",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "With closed eyes you feel how far your knee is bent.",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Smoke gets into your nose, and you smell it.",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A tooth begins to hurt.",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "The inner ear picks up that you are tilting.",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You feel that the cloth is rough.",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A meal stretches the stomach wall, and you feel full.",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "Your thumb presses a button.",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "The calf pushes you off the ground.",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "The mouth waters.",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You shut one eye.",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "The tongue shapes an L.",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "Sweat comes out on the forehead.",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The heart beats faster before a race.",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "Your fingers let go of a rope.",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "The eyes turn to the left.",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "The diaphragm pulls down for a breath.",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You nod.",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You compare two melodies in your head.",
+      "g": "b",
+      "e": {
+       "i": "gives-it-to-the-brain",
+       "o": "gives-it-to-the-brain"
+      }
+     },
+     {
+      "t": "A phone number comes back to you.",
+      "g": "b",
+      "e": {
+       "i": "gives-it-to-the-brain",
+       "o": "gives-it-to-the-brain"
+      }
+     },
+     {
+      "t": "You make up your mind to wait.",
+      "g": "b",
+      "e": {
+       "i": "gives-it-to-the-brain",
+       "o": "gives-it-to-the-brain"
+      }
+     },
+     {
+      "t": "A face in the crowd turns out to be your cousin’s.",
+      "g": "b",
+      "e": {
+       "i": "gives-it-to-the-brain",
+       "o": "gives-it-to-the-brain"
+      }
+     },
+     {
+      "t": "A plan forms: first the bank, then the library.",
+      "g": "b",
+      "e": {
+       "i": "gives-it-to-the-brain",
+       "o": "gives-it-to-the-brain"
+      }
+     },
+     {
+      "t": "You work out 7 times 8 without a word.",
+      "g": "b",
+      "e": {
+       "i": "gives-it-to-the-brain",
+       "o": "gives-it-to-the-brain"
+      }
+     },
+     {
+      "t": "It strikes you that a word is misspelled.",
+      "g": "b",
+      "e": {
+       "i": "gives-it-to-the-brain",
+       "o": "gives-it-to-the-brain"
+      }
+     },
+     {
+      "t": "The place where the ball will land is worked out.",
+      "g": "b",
+      "e": {
+       "i": "gives-it-to-the-brain",
+       "o": "gives-it-to-the-brain"
+      }
+     },
+     {
+      "t": "You imagine a red cube.",
+      "g": "b",
+      "e": {
+       "i": "gives-it-to-the-brain",
+       "o": "gives-it-to-the-brain"
+      }
+     },
+     {
+      "t": "The point of a joke becomes clear.",
+      "g": "b",
+      "e": {
+       "i": "gives-it-to-the-brain",
+       "o": "gives-it-to-the-brain"
+      }
+     },
+     {
+      "t": "Two offers are weighed against each other.",
+      "g": "b",
+      "e": {
+       "i": "gives-it-to-the-brain",
+       "o": "gives-it-to-the-brain"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "will-reflex-or-steady",
+   "can": "will",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "will",
+    "groups": {
+     "w": "voluntary: you decide to do it",
+     "r": "a reflex: a quick answer to one thing",
+     "s": "steady steering without your will (autonomic)"
+    },
+    "items": [
+     {
+      "t": "Your hand waves to a friend.",
+      "g": "w",
+      "e": {
+       "r": "takes-reflex-for-will"
+      }
+     },
+     {
+      "t": "The pen writes your name.",
+      "g": "w",
+      "e": {
+       "r": "takes-reflex-for-will"
+      }
+     },
+     {
+      "t": "You whistle a tune.",
+      "g": "w",
+      "e": {
+       "r": "takes-reflex-for-will"
+      }
+     },
+     {
+      "t": "The fingers turn a page.",
+      "g": "w",
+      "e": {
+       "r": "takes-reflex-for-will"
+      }
+     },
+     {
+      "t": "A foot kicks the ball into the goal.",
+      "g": "w",
+      "e": {
+       "r": "takes-reflex-for-will"
+      }
+     },
+     {
+      "t": "For the singing teacher you take one deep breath.",
+      "g": "w",
+      "e": {
+       "r": "takes-reflex-for-will"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The mouth says your name.",
+      "g": "w",
+      "e": {
+       "r": "takes-reflex-for-will"
+      }
+     },
+     {
+      "t": "Ten fingers type a word.",
+      "g": "w",
+      "e": {
+       "r": "takes-reflex-for-will"
+      }
+     },
+     {
+      "t": "The eyes are shut to make a wish.",
+      "g": "w",
+      "e": {
+       "r": "takes-reflex-for-will"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Your hand goes up to ask something.",
+      "g": "w",
+      "e": {
+       "r": "takes-reflex-for-will"
+      }
+     },
+     {
+      "t": "You stand on one leg for a photo.",
+      "g": "w",
+      "e": {
+       "r": "takes-reflex-for-will"
+      }
+     },
+     {
+      "t": "The lids close as a puff of air hits the eye.",
+      "g": "r",
+      "e": {
+       "w": "takes-reflex-for-will",
+       "s": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The lower leg jumps after a tap below the knee.",
+      "g": "r",
+      "e": {
+       "w": "takes-reflex-for-will",
+       "s": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The hand jerks back from a thorn.",
+      "g": "r",
+      "e": {
+       "w": "takes-reflex-for-will",
+       "s": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The pupils get small when a light goes on.",
+      "g": "r",
+      "e": {
+       "w": "takes-reflex-for-will",
+       "s": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "Pepper makes you sneeze.",
+      "g": "r",
+      "e": {
+       "w": "takes-reflex-for-will",
+       "s": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "A crumb in the windpipe makes you cough.",
+      "g": "r",
+      "e": {
+       "w": "takes-reflex-for-will",
+       "s": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The foot lifts off a sharp stone.",
+      "g": "r",
+      "e": {
+       "w": "takes-reflex-for-will",
+       "s": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "A loud bang makes you jump.",
+      "g": "r",
+      "e": {
+       "w": "takes-reflex-for-will",
+       "s": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "A cold shower makes you gasp.",
+      "g": "r",
+      "e": {
+       "w": "takes-reflex-for-will",
+       "s": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "Lemon on the tongue makes the mouth water.",
+      "g": "r",
+      "e": {
+       "w": "takes-reflex-for-will",
+       "s": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "You stumble, and your arms fly out.",
+      "g": "r",
+      "e": {
+       "w": "takes-reflex-for-will",
+       "s": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The heart keeps its beat.",
+      "g": "s",
+      "e": {
+       "r": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The gut pushes food along.",
+      "g": "s",
+      "e": {
+       "r": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "Breathing goes on while you sleep.",
+      "g": "s",
+      "e": {
+       "r": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The body is kept at about the same warmth.",
+      "g": "s",
+      "e": {
+       "r": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The vessels are kept at the right width.",
+      "g": "s",
+      "e": {
+       "r": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The stomach makes its juice for meals.",
+      "g": "s",
+      "e": {
+       "r": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The liver lets out sugar between meals.",
+      "g": "s",
+      "e": {
+       "r": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The eyes are kept moist.",
+      "g": "s",
+      "e": {
+       "r": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "Blood pressure is kept up while you sit.",
+      "g": "s",
+      "e": {
+       "r": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The mouth is kept moist between meals.",
+      "g": "s",
+      "e": {
+       "r": "takes-steady-for-reflex"
+      }
+     },
+     {
+      "t": "The airways in the lungs are kept open.",
+      "g": "s",
+      "e": {
+       "r": "takes-steady-for-reflex"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-signal-from-start-to-end",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "chainBall",
+      "steps": [
+       "Light from the ball falls into the eye.",
+       "The optic nerve carries signals to the brain.",
+       "The brain works out where the ball will be.",
+       "Signals run down the spinal cord.",
+       "Nerves carry them to arm and hand.",
+       "The fingers close."
+      ]
+     },
+     {
+      "id": "chainThorn",
+      "steps": [
+       "The thorn presses into the skin.",
+       "A nerve carries the signal to the spinal cord.",
+       "The spinal cord passes it to a motor nerve.",
+       "The arm muscle pulls the hand back.",
+       "You feel the pain."
+      ]
+     },
+     {
+      "id": "chainName",
+      "steps": [
+       "Air trembles between caller and ear.",
+       "The eardrum moves.",
+       "The inner ear turns it into nerve signals.",
+       "The brain recognizes your name.",
+       "Motor signals run to the neck.",
+       "Your head turns."
+      ]
+     },
+     {
+      "id": "chainText",
+      "steps": [
+       "Light from the page falls into the eye.",
+       "Signals reach the back of the brain.",
+       "The brain recognizes the word.",
+       "The brain plans the sounds.",
+       "Nerves carry orders to tongue and lips.",
+       "The word can be heard."
+      ]
+     },
+     {
+      "id": "chainCell",
+      "steps": [
+       "The cell is set off.",
+       "An electrical signal runs along its long fiber.",
+       "It reaches the end of the fiber.",
+       "A chemical is let out into the tiny gap.",
+       "It lands on the next cell."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-long-does-it-take",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "10, 14, 11, 13 and 12 cm",
+      "m": "12 cm",
+      "t": "0.16 second",
+      "q": "why is the fifth try no better than the first?"
+     },
+     {
+      "d": "20, 24, 18, 22 and 21 cm",
+      "m": "21 cm",
+      "t": "0.21 second",
+      "q": "the catcher was talking to somebody meanwhile; what took longer, the nerves or the brain?"
+     },
+     {
+      "d": "16, 5, 17, 15 and 17 cm",
+      "m": "14 cm",
+      "t": "0.17 second",
+      "q": "what may have happened with the 5?"
+     },
+     {
+      "d": "15, 16, 14, 17 and 13 cm",
+      "m": "15 cm",
+      "t": "0.17 second",
+      "q": "the ruler was dropped after: three, two, one, now! what does the test show then?"
+     }
+    ]
+   },
+   "materials": "paper and pencil; if you try it with a partner: a light 30 cm ruler",
+   "setup": "the ruler test: one person holds a ruler upright, the other holds thumb and finger open at 0; it is dropped without a word, and the catcher closes the fingers | made-up results: {d} | table: 5 cm = 0.10 second, 10 cm = 0.14, 15 cm = 0.17, 20 cm = 0.20, 25 cm = 0.23, 30 cm = 0.25",
+   "ask": "work out the mean of the five | mean: {m}; time: about {t} | what happens in that time? write the path: eye, nerve, brain, spinal cord, nerve, muscle | a signal at 100 meters per second needs about 0.01 second for one meter; so where does most of the time go? | answer: mostly into the work of eye, brain and muscle, not into the way | then: {q} | plan a fairer test",
+   "watch": [
+    {
+     "see": "you see that the way takes only a small part of the time",
+     "means": "you calculated instead of guessing",
+     "next": "next, how long would a slow pain fiber need, at 1 meter per second, from toe to spine? about one second"
+    },
+    {
+     "see": "you say: “Slow catchers have slow nerves”",
+     "means": "attention, practice, sleep and the size of the hand play a part",
+     "next": "next, find two reasons in the made-up numbers"
+    },
+    {
+     "see": "you find that a guess can beat the time",
+     "means": "whoever guesses does not react",
+     "next": "next, find a rule that catches guessers"
+    },
+    {
+     "see": "holding or catching a ruler is not possible for you or your partner",
+     "means": "the thinking is the same",
+     "next": "use the made-up numbers only; that is the full task"
+    }
+   ],
+   "safety": "a light ruler, nothing sharp or heavy | no ranking of people: the numbers say little about anybody"
+  },
+  {
+   "id": "where-is-the-break",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a person moves the hand well but feels nothing in two fingertips",
+      "a": "on the way in, from those fingertips; the way out works"
+     },
+     {
+      "c": "a person feels a touch on the foot but cannot lift the foot",
+      "a": "on the way out to the foot; the way in works"
+     },
+     {
+      "c": "after an accident a person neither feels nor moves the legs; the arms work",
+      "a": "in the spinal cord, below the place where the nerves for the arms leave it"
+     },
+     {
+      "c": "a person sees letters clearly but can no longer read them after a stroke",
+      "a": "in the work in between: the eye and its nerve are fine"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented case: {c}",
+   "ask": "draw a body as a simple outline: brain, spinal cord, one nerve in, one nerve out | where could the break be? put a cross | say what must still work, and how you know | one answer: {a} | then predict: would the knee still jump after a tap in this person? what would you need to know?",
+   "watch": [
+    {
+     "see": "you used what still works to find the break",
+     "means": "that is how doctors think too",
+     "next": "next, invent a case for a partner"
+    },
+    {
+     "see": "you put the cross into the finger because the finger is numb",
+     "means": "the place of the trouble and the place of the break can lie apart",
+     "next": "next, follow the nerve up to the spine"
+    },
+    {
+     "see": "you think that a person with a break is ill in all of the body",
+     "means": "the rest works on; many people live a full life with a wheelchair, a cane or without feeling in a part",
+     "next": "next, name three things that are not touched by the break"
+    },
+    {
+     "see": "you have numbness, weakness or a hurt back yourself",
+     "means": "that is for a doctor, not for a card",
+     "next": "sudden weakness or numbness, trouble with speaking, or an injured neck or back: 911; after a fall or a crash nobody lifts, bends or turns the person or the head, and nobody lets them get up or walk; anything else: tell a grown-up and ask a doctor"
+    }
+   ],
+   "safety": "invented cases; do not test anybody’s body"
+  }
+ ],
+ "left_out": {
+  "the five senses one by one": "the-five-senses has them",
+  "names of brain parts": "brain-anatomy-and-functional-organization follows",
+  "touching something hot or sharp": "never tried out"
+ },
+ "sources": [
+  "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10380260/table/ijms-24-11825-t001 (summary only: C fibers 0.5 to 2 m/s)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3620683 (summary only)",
+  "fall times of the ruler: computed from the law of falling; steady steering and nerve cell steps: textbook knowledge, from memory"
+ ],
+ "lines": {
+  "way": "what kind of signal or work is this?",
+  "way.i": "the brain or the spinal cord learns something",
+  "way.w1": "the brain or the spinal cord learns something | the knee has sensors of its own",
+  "way.o": "a muscle or a gland is told to do something",
+  "way.w2": "a muscle or a gland is told to do something | glands get orders just as muscles do",
+  "way.w3": "a muscle or a gland is told to do something | glands get orders just as muscles do",
+  "way.b": "signals are compared, stored or planned; nothing is told to a muscle yet",
+  "will": "how does the nervous system run this?",
+  "will.w": "you can leave it undone",
+  "will.w1": "you can leave it undone | breathing runs by itself, but here you take over for a moment",
+  "will.w2": "you can leave it undone | the same muscles as in a blink, but decided",
+  "will.r": "one event sets it off, and it comes before you have decided",
+  "will.s": "it goes on day and night, awake or asleep",
+  "chainBall": "a ball comes flying and you catch it. put these steps in order.",
+  "chainBall.why": "the picture goes in, the brain works out where the ball will be, and the order goes out to the hand",
+  "chainThorn": "your finger touches a thorn. put these steps in order.",
+  "chainThorn.why": "the spinal cord answers at once; the signal for pain reaches the brain later than the order reaches the arm",
+  "chainName": "somebody calls your name and you turn round. put these steps in order.",
+  "chainName.why": "sound becomes a nerve signal in the inner ear; only the brain knows that it is your name",
+  "chainText": "you read a word aloud. put these steps in order.",
+  "chainText.why": "seeing comes in, understanding is work in between, speaking goes out",
+  "chainCell": "one nerve cell passes a signal on to the next. put these steps in order.",
+  "chainCell.why": "electrical along the cell, chemical across the gap"
+ }
+}

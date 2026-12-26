@@ -1,0 +1,827 @@
+{
+ "topic": "browser-history-and-cache",
+ "learner": "self",
+ "understand": {
+  "three": "history: the list of pages you opened | cache (say: cash): copies of pictures and other parts, kept so that pages load faster | cookies: small notes that a site leaves, by which it knows this browser again",
+  "clear": "clear history: the list is gone | clear cache: pages load slower once, then normal; sign-ins stay | clear cookies: you are signed out, and sites forget your choices",
+  "which": "stale or broken page: cache | sign-in trouble, or a site should forget this browser: cookies | the next user should not see the list: history",
+  "sync": "if history is shared between your devices through an account, deleting it on one deletes it on the others too",
+  "else": "clearing changes only your browser and its account; sites and networks keep their own records",
+  "ask": "on a device that belongs to somebody else, or to the family, ask the owner before you clear; signed out means that passwords are needed again"
+ },
+ "can": {
+  "what": {
+   "claim": "recognize",
+   "does": "tells history, cache and cookies apart by what they do"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "chooses which one to clear, and foresees what follows"
+  },
+  "act": {
+   "claim": "produce",
+   "does": "plays the browser with slips of paper"
+  },
+  "help": {
+   "claim": "transfer",
+   "does": "answers a call for help without clearing everything"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "cache-holds-the-sign-in": {
+   "looks": "takes the cache for the thing that keeps you signed in",
+   "suggests": "people say clear your cache when they mean cookies",
+   "next": "say: cache copies pictures, cookies know who you are"
+  },
+  "mixes-list-and-notes": {
+   "looks": "mixes up the list of pages and the notes of the sites",
+   "suggests": "both speak of the past",
+   "next": "ask: who wrote it, the browser or the site?"
+  },
+  "expects-too-much": {
+   "looks": "expects more from clearing than it does",
+   "suggests": "“clear browsing data” sounds like a clean slate",
+   "next": "ask: in which store does this lie, or is it outside the browser?"
+  },
+  "does-not-trust-the-limit": {
+   "looks": "does not believe that a store does only its own job",
+   "suggests": "may think that clearing hits everything",
+   "next": "say what each store holds: a list, copies, notes"
+  },
+  "copies-or-list": {
+   "looks": "mixes up copies of page parts and the list of addresses",
+   "suggests": "both are made by visiting pages",
+   "next": "ask: does it hold a picture or an address?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "history-cache-or-cookie",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "three",
+    "groups": {
+     "h": "history",
+     "c": "cache",
+     "k": "cookies"
+    },
+    "items": [
+     {
+      "t": "You type two letters, and the page from yesterday is suggested.",
+      "g": "h",
+      "e": {
+       "c": "copies-or-list",
+       "k": "mixes-list-and-notes"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You find the article from last Tuesday by its day.",
+      "g": "h",
+      "e": {
+       "c": "copies-or-list",
+       "k": "mixes-list-and-notes"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Your sister sees which pages were opened this morning.",
+      "g": "h",
+      "e": {
+       "c": "copies-or-list",
+       "k": "mixes-list-and-notes"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "You look for a word in the titles of the pages you have opened.",
+      "g": "h",
+      "e": {
+       "c": "copies-or-list",
+       "k": "mixes-list-and-notes"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Links that you have opened before have another color.",
+      "g": "h",
+      "e": {
+       "c": "copies-or-list",
+       "k": "mixes-list-and-notes"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You see that you opened the same game page nine times.",
+      "g": "h",
+      "e": {
+       "c": "copies-or-list",
+       "k": "mixes-list-and-notes"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You delete one line, and that page is no longer suggested.",
+      "g": "h",
+      "e": {
+       "c": "copies-or-list",
+       "k": "mixes-list-and-notes"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The browser shows the pages you open most often on a new tab.",
+      "g": "h",
+      "e": {
+       "c": "copies-or-list",
+       "k": "mixes-list-and-notes"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "You want to know when you read the page about whales.",
+      "g": "h",
+      "e": {
+       "c": "copies-or-list",
+       "k": "mixes-list-and-notes"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You press Ctrl+H and see addresses with times.",
+      "g": "h",
+      "e": {
+       "c": "copies-or-list",
+       "k": "mixes-list-and-notes"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "On the phone you see the pages that you opened on the laptop.",
+      "g": "h",
+      "e": {
+       "c": "copies-or-list",
+       "k": "mixes-list-and-notes"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The second visit to a page with many photos is much faster.",
+      "g": "c",
+      "e": {
+       "h": "copies-or-list",
+       "k": "cache-holds-the-sign-in"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A site has a new logo, but you still see the old one.",
+      "g": "c",
+      "e": {
+       "h": "copies-or-list",
+       "k": "cache-holds-the-sign-in"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The page of a museum shows large pictures at once, though the line is slow.",
+      "g": "c",
+      "e": {
+       "h": "copies-or-list",
+       "k": "cache-holds-the-sign-in"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "After you clear one store, all pages load slower, once.",
+      "g": "c",
+      "e": {
+       "h": "copies-or-list",
+       "k": "cache-holds-the-sign-in"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The browser asks the site only for the parts that have changed.",
+      "g": "c",
+      "e": {
+       "h": "copies-or-list",
+       "k": "cache-holds-the-sign-in"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A page looks broken because old and new parts are mixed.",
+      "g": "c",
+      "e": {
+       "h": "copies-or-list",
+       "k": "cache-holds-the-sign-in"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Reloading with fresh parts mends the look of a page.",
+      "g": "c",
+      "e": {
+       "h": "copies-or-list",
+       "k": "cache-holds-the-sign-in"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A store grows to hundreds of megabytes of pictures and then clears its oldest ones itself.",
+      "g": "c",
+      "e": {
+       "h": "copies-or-list",
+       "k": "cache-holds-the-sign-in"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The same letters and icons on every page of a site are fetched only once.",
+      "g": "c",
+      "e": {
+       "h": "copies-or-list",
+       "k": "cache-holds-the-sign-in"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "On an expensive mobile line, a second look at a page costs less data.",
+      "g": "c",
+      "e": {
+       "h": "copies-or-list",
+       "k": "cache-holds-the-sign-in"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The browser has a copy of the header picture and does not ask for it again.",
+      "g": "c",
+      "e": {
+       "h": "copies-or-list",
+       "k": "cache-holds-the-sign-in"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "You open the site the next day and are still signed in.",
+      "g": "k",
+      "e": {
+       "h": "mixes-list-and-notes",
+       "c": "cache-holds-the-sign-in"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A shop remembers your cart, though you have no account there.",
+      "g": "k",
+      "e": {
+       "h": "mixes-list-and-notes",
+       "c": "cache-holds-the-sign-in"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A site shows itself in Spanish, as you chose last month.",
+      "g": "k",
+      "e": {
+       "h": "mixes-list-and-notes",
+       "c": "cache-holds-the-sign-in"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "After you clear one store, you must type your password everywhere.",
+      "g": "k",
+      "e": {
+       "h": "mixes-list-and-notes",
+       "c": "cache-holds-the-sign-in"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A page asks you again whether you accept its rules, after you cleared something.",
+      "g": "k",
+      "e": {
+       "h": "mixes-list-and-notes",
+       "c": "cache-holds-the-sign-in"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "An advertisement for the shoes you looked at follows you to another site.",
+      "g": "k",
+      "e": {
+       "h": "mixes-list-and-notes",
+       "c": "cache-holds-the-sign-in"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The site counts you as a new visitor after you cleared something.",
+      "g": "k",
+      "e": {
+       "h": "mixes-list-and-notes",
+       "c": "cache-holds-the-sign-in"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A news site knows that you have read three articles this month.",
+      "g": "k",
+      "e": {
+       "h": "mixes-list-and-notes",
+       "c": "cache-holds-the-sign-in"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The weather page remembers your town, without an account.",
+      "g": "k",
+      "e": {
+       "h": "mixes-list-and-notes",
+       "c": "cache-holds-the-sign-in"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Dark colors stay chosen on a site when you come back.",
+      "g": "k",
+      "e": {
+       "h": "mixes-list-and-notes",
+       "c": "cache-holds-the-sign-in"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The site knows that this browser was here before, though you never gave a name.",
+      "g": "k",
+      "e": {
+       "h": "mixes-list-and-notes",
+       "c": "cache-holds-the-sign-in"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "follow",
+    "groups": {
+     "y": "right",
+     "n": "wrong"
+    },
+    "items": [
+     {
+      "t": "“I cleared only the cache, and I am still signed in everywhere.”",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "After the cache is emptied, the first visit to each page takes longer.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Without its cookie, a site shows itself in the wrong language again.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "An empty history means fewer suggestions in the address bar.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The library site still has its own record, whatever Kim clears at home.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Delete the list on the laptop, and it can vanish on the phone too.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "You can remove one line and keep the others.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Bookmarks survive all three brooms.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Clearing cookies on the family computer may sign your sister out too.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A stale page may look right again once the cache is empty.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A cart without an account may be empty when the cookies are gone.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Files that you downloaded stay, even with an empty history.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“Clear your cache, then you are signed out of everything.”",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "With an empty history, the shop no longer knows your order.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "No cookies, no list of visited pages.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The school network forgets your visits as soon as you clear the history.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "An old computer becomes twice as fast if the cache is emptied each day.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Pages load slower because the history is gone.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "To get rid of a virus, throw away the cookies.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Your comments disappear from a site together with your history.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Whoever empties the cache has a new password.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Old logos turn into new ones when cookies are deleted.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Yesterday’s pages are off the list once the cache is empty.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "All traces on the net are gone after “Clear browsing data”.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Clear the cookies of one site only, and you stay signed in on the others.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A page that you open again after clearing the history is on the list again.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "With an empty cache, the next visit uses a little more mobile data.",
+      "g": "y",
+      "e": {
+       "n": "does-not-trust-the-limit"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Delete the history, and the photos in your online album are gone.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "After the cookies are cleared, nobody can send you mail any more.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Clear the cache, and a mistake in the bus company’s timetable is mended.",
+      "g": "n",
+      "e": {
+       "y": "expects-too-much"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "play-the-browser",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "clear": "the cache",
+      "see": "pictures are fetched again; the name is still known"
+     },
+     {
+      "clear": "the cookies",
+      "see": "the site asks: who are you? the pictures are still quick"
+     },
+     {
+      "clear": "the history",
+      "see": "no list any more; site and pictures work as before"
+     },
+     {
+      "clear": "all three",
+      "see": "everything starts from zero, only the site keeps its own book"
+     }
+    ]
+   },
+   "materials": "slips of paper, a pencil, three cups, a sheet as the site",
+   "setup": "three cups: history, cache, cookies | the sheet across the table is the site; it has its own notebook | you are the browser; a partner is the site, or you play both",
+   "ask": "first visit: write the address on a slip for the history cup; draw a tiny picture for the cache cup; the site gives you a note with a number for the cookie cup and writes the number in its own book | second visit: what need not cross the table now? | now empty {clear} and visit once more | what happens: {see} | what stood in the book of the site the whole time?",
+   "watch": [
+    {
+     "see": "empties the book of the site too",
+     "means": "thinks that clearing reaches the site",
+     "next": "ask: whose table does the book lie on?"
+    },
+    {
+     "see": "puts the note into the history cup",
+     "means": "mixes list and note",
+     "next": "ask: who wrote it, you or the site?"
+    },
+    {
+     "see": "sees that the picture did not travel twice",
+     "means": "has the point of the cache",
+     "next": "ask: when does an old copy do harm?"
+    }
+   ],
+   "safety": "on paper; a number stands for the visitor, no real name"
+  },
+  {
+   "id": "the-smallest-broom",
+   "can": "help",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "call": "The page of my club still shows last year’s poster.",
+      "v": "cache; reload first; clear the cache for that site if that does not help"
+     },
+     {
+      "call": "I sign in, and the page throws me out again and again.",
+      "v": "the cookies of that one site; you then sign in once more"
+     },
+     {
+      "call": "I looked for a present, and it pops up when Mom types.",
+      "v": "the lines in the history for that shop; next time a private window"
+     },
+     {
+      "call": "Somebody told me to clear everything each week so that nobody can follow me.",
+      "v": "it signs you out and slows pages, and sites keep their records; fewer cookies from other sites is a setting of its own"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a friend writes: “{call}”",
+   "ask": "answer in three sentences: which store it is, the smallest step that may help, what the friend will notice afterward | one view: {v} | why not simply clear everything? name two things that would be lost | if the device belongs to a parent or a school: ask first",
+   "watch": [
+    {
+     "see": "says: “Clear everything”",
+     "means": "a big broom works often and costs much",
+     "next": "ask: what must your friend type again afterward?"
+    },
+    {
+     "see": "names the store but not what follows",
+     "means": "half a help",
+     "next": "add: “Afterward you will ...”"
+    },
+    {
+     "see": "asks a question back",
+     "means": "good helpers do",
+     "next": "which question would settle it fastest?"
+    }
+   ],
+   "safety": "made-up messages; change nothing on a device that is not yours without asking"
+  }
+ ],
+ "left_out": {
+  "who else keeps records": "search-history-and-privacy-settings",
+  "private windows": "private-browsing-and-incognito-mode"
+ },
+ "sources": [
+  "https://support.google.com/chrome/answer/95589",
+  "https://support.google.com/accounts/answer/465",
+  "https://support.google.com/chrome/answer/157179",
+  "https://web.dev/articles/howbrowserswork (opened for web-browser-essentials)",
+  "what cache and cookies do: general knowledge, partly from memory"
+ ],
+ "lines": {
+  "three": "which store of the browser is at work here?",
+  "three.h": "the browser keeps a list of the pages you opened, with the time",
+  "three.c": "the browser keeps copies of page parts, so that it need not fetch them again",
+  "three.k": "the site left a small note in the browser and reads it again next time",
+  "three.w1": "the address bar searches the list of visited pages",
+  "three.w2": "only the list has day and time",
+  "three.w3": "she reads the list",
+  "three.w4": "titles stand in the list",
+  "three.w5": "the browser compares them with its list",
+  "three.w6": "the list has a line for each visit",
+  "three.w7": "you took it out of the list",
+  "three.w8": "it counts the lines in the list",
+  "three.w9": "the list keeps the time",
+  "three.w10": "that is the list itself",
+  "three.w11": "the list is shared through your account",
+  "three.w12": "the photos were copied the first time",
+  "three.w13": "your browser shows its old copy",
+  "three.w14": "they come from your own device",
+  "three.w15": "the copies must be fetched again",
+  "three.w16": "it has copies of the others",
+  "three.w17": "some old copies do not fit any more",
+  "three.w18": "old copies were replaced",
+  "three.w19": "the browser limits the copies",
+  "three.w20": "one copy serves all pages",
+  "three.w21": "most parts are there already",
+  "three.w22": "a copy is quicker than the way through the net",
+  "three.w23": "the note says who you are",
+  "three.w24": "the note holds the number of your cart",
+  "three.w25": "your choice stands in the note",
+  "three.w26": "the notes that knew you are gone",
+  "three.w27": "the note with your answer is gone",
+  "three.w28": "notes of advertisers can be read on many sites",
+  "three.w29": "it found no note",
+  "three.w30": "it wrote that down in a note",
+  "three.w31": "the town stands in the note",
+  "three.w32": "your choice stands in the note",
+  "three.w33": "the note has a number, not a name",
+  "follow": "somebody says what will happen. Right or wrong?",
+  "follow.y": "that is what this store does",
+  "follow.n": "that belongs to another store, or lies outside the browser",
+  "follow.w1": "sign-ins hang on cookies",
+  "follow.w2": "the copies must be fetched again",
+  "follow.w3": "your choice stood in the note",
+  "follow.w4": "it searches the list",
+  "follow.w5": "the record is not in Kim’s browser",
+  "follow.w6": "so it is when they share it through an account",
+  "follow.w7": "the list lets you choose",
+  "follow.w8": "they are another store",
+  "follow.w9": "it hits everybody who uses that browser",
+  "follow.w10": "the browser must fetch the new parts",
+  "follow.w11": "the note with its number is gone",
+  "follow.w12": "the list goes, the files stay",
+  "follow.w13": "that is what clearing cookies does",
+  "follow.w14": "the order lies with the shop",
+  "follow.w15": "the list is the history",
+  "follow.w16": "the network keeps its own records",
+  "follow.w17": "copies speed pages up",
+  "follow.w18": "the copies are in the cache",
+  "follow.w19": "use a protection program, and ask somebody who knows",
+  "follow.w20": "they lie on the site; delete them there",
+  "follow.w21": "passwords are changed on the site",
+  "follow.w22": "old pictures sit in the cache",
+  "follow.w23": "that list is the history",
+  "follow.w24": "it clears your browser, not the net",
+  "follow.w25": "Each site has its own notes.",
+  "follow.w26": "The list begins anew with the next visit.",
+  "follow.w27": "The pictures travel once more.",
+  "follow.w28": "The album lies with the site, not in the list.",
+  "follow.w29": "Your mail address has nothing to do with cookies.",
+  "follow.w30": "The mistake stands on the company’s site; you only fetch the page again."
+ }
+}

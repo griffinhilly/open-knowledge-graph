@@ -1,0 +1,126 @@
+{
+ "title": "Moral emotions",
+ "intro": "You are learning about feelings that are about right and wrong. They can show you things, move you to act and also mislead you.",
+ "errors": {
+  "guilt-for-shame": {
+   "means": "Many people use the two words for the same thing.",
+   "next": "Ask: is it about what I did, or about how I appear as a whole?"
+  },
+  "whose-act-is-it": {
+   "means": "You may be looking at the wrong only, and not at who did it.",
+   "next": "Ask: who did it, and who feels it?"
+  },
+  "pity-for-anger": {
+   "means": "Feeling with somebody and anger at a wrong often come together.",
+   "next": "Ask: does the feeling look at the person in need or at the one who did wrong?"
+  },
+  "thanks-for-something-else": {
+   "means": "You may be going by the friendly tone.",
+   "next": "Ask: did somebody do this person a good turn?"
+  },
+  "noticing-for-pushing": {
+   "means": "A feeling often does both of these things.",
+   "next": "Ask: is the text about seeing something, or about getting up and acting?"
+  },
+  "overlooks-the-tilt": {
+   "means": "You may be trusting every strong feeling.",
+   "next": "Ask: would the person judge the same with another face or another mood?"
+  },
+  "sees-a-tilt": {
+   "means": "You may think that feelings always blur things.",
+   "next": "Name the mistake the feeling is said to cause. Is there one in the text?"
+  }
+ },
+ "tasks": {
+  "which-feeling-is-it": {
+   "title": "Which feeling is it?",
+   "about": "This checks whether you can name a moral feeling by what it is about."
+  },
+  "what-does-the-feeling-do": {
+   "title": "What does the feeling do?",
+   "about": "This checks whether you can tell noticing, acting and bending apart."
+  },
+  "from-the-pang-to-the-reason": {
+   "title": "From feeling to reason",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up scene: {f}",
+   "say": "Name the feeling and what it is about. Write what it may have noticed, and how it could be wrong here.\nSome questions that test it:\n{q}\nNow give the best advice: act on it, wait, find something out, or let it go. Say why.\nThen test your advice. Change the person or swap the sides. Does your advice stay the same?",
+   "watch": [
+    {
+     "see": "If you trust the feeling at once:",
+     "means": "It may be right, but you have not tested it yet.",
+     "next": "Swap the two people and ask again."
+    },
+    {
+     "see": "If you throw the feeling out because it is only a feeling:",
+     "means": "It may have seen what a list leaves out.",
+     "next": "Ask: what was it pointing at?"
+    },
+    {
+     "see": "If two feelings pull apart:",
+     "means": "That is common and no mistake.",
+     "next": "Say what each one looks at."
+    },
+    {
+     "see": "If you would rather take a scene of your own:",
+     "means": "You may, and you need not tell anybody about it.",
+     "next": "Use a made-up scene instead if you like, since it teaches the same."
+    }
+   ],
+   "values": {
+    "how often did each choose? was there an agreement? would she be angry if she had chosen three times?": "How often did each choose? Was there an agreement? Would she be angry if she had chosen three times?",
+    "did he do anything wrong? was the game fair? feeling with a friend is not the same as having wronged him": "Did he do anything wrong? Was the game fair? Feeling with a friend is not the same as having wronged him.",
+    "who runs the ad? where does the money go? are there others in need who have no photo?": "Who runs the ad? Where does the money go? Are there others in need who have no photo?",
+    "who is not mentioned? who pays? what was promised? whom would he not like to tell about it?": "Who is not mentioned? Who pays? What was promised? Whom would he not like to tell about it?"
+   }
+  },
+  "head-and-heart-each-speak": {
+   "title": "Head and heart speak",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A real dispute: {c}",
+   "say": "One side:\n{h}\nThe other side:\n{r}\nTell each side again in your own words, as strong as you can.\nFind one everyday case that speaks for the first side, and one for the second.\nIs there a middle way? Write it in two sentences.\nWith a partner, draw lots for the side that you defend.",
+   "watch": [
+    {
+     "see": "If one side gets only one weak sentence:",
+     "means": "You may already lean the other way.",
+     "next": "Ask what a clever holder of that side would add."
+    },
+    {
+     "see": "If your middle way only says that both are right:",
+     "means": "It does not yet say what each is right about.",
+     "next": "Say which job feeling does and which job thinking does."
+    },
+    {
+     "see": "If you say that a person who shows little feeling cannot be good:",
+     "means": "People feel and show feelings in very different ways.",
+     "next": "Look at what the person does and cares about, not at the face."
+    },
+    {
+     "see": "If your case works for both sides:",
+     "means": "Then it is a rich case.",
+     "next": "Say what each side sees in it."
+    }
+   ],
+   "values": {
+    "Hume: reason tells what is so and what follows, but it does not move us; that a thing is wrong we feel; we correct the feeling by looking from a common point of view": "Hume: reason tells what is so and what follows, but it does not move us. That a thing is wrong we feel. We correct the feeling by looking from a common point of view.",
+    "in the line of Kant: feelings come and go; that nobody may be used as a mere tool can be seen by thinking; respect for this can move us too": "In the line of Kant: feelings come and go. That nobody may be used as a mere tool can be seen by thinking. Respect for this can move us too.",
+    "Mencius: feeling for others grows from the start we all have, and it rightly begins with those close to us": "Mencius: feeling for others grows from the start we all have, and it rightly begins with those close to us.",
+    "the Mohists: everybody's need counts alike; whoever cares only for their own lets the strong rob the weak": "The Mohists: everybody's need counts alike. Whoever cares only for their own lets the strong rob the weak.",
+    "anger shows that a wrong matters to us, and it gives courage to speak": "Anger shows that a wrong matters to us, and it gives courage to speak.",
+    "many Buddhists and Stoics: anger clouds the eye and wants to hurt; one can stop a wrong with a calm mind": "Many Buddhists and Stoics: anger clouds the eye and wants to hurt. One can stop a wrong with a calm mind."
+   }
+  }
+ },
+ "lines": {
+  "name": "Which feeling does the text describe? Tap one. Then tap the check mark.",
+  "name.g": "The person looks at a thing they did or failed to do, and wants to put it right.",
+  "name.s": "The person looks at how they appear as a whole and would like to be out of sight. It feels as if one act were all of them, and it is not.",
+  "name.i": "The person looks at a wrong that somebody else did, and is angry about it.",
+  "name.c": "The person looks at another’s need or pain, and wants to ease it.",
+  "name.t": "The person looks at a good turn somebody did them, and sees it as a gift.",
+  "job": "What does the feeling do in this text? Tap one. Then tap the check mark.",
+  "job.n": "Through the feeling, the person becomes aware of something that others pass by.",
+  "job.p": "The person knew it already. The feeling turns knowing into doing.",
+  "job.b": "The feeling bends the judgment. The person treats like cases differently, or sees blame where there is none. Or the person believes or overlooks something without good reason."
+ }
+}

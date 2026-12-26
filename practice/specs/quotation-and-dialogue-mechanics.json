@@ -1,0 +1,1166 @@
+{
+ "topic": "quotation-and-dialogue-mechanics",
+ "learner": "self",
+ "understand": {
+  "tag": "a tag tells who speaks (said Ana); it belongs to the spoken sentence, so a comma, not a period, joins them: “I will wait,” said Ana.",
+  "beat": "an action is a sentence of its own: “I will wait.” Ana sat down.",
+  "split": "after a tag in the middle: a comma and a small letter if the same sentence goes on; a period and a capital if a new one begins",
+  "ask": "a question mark stands inside the marks when the spoken words ask, outside when only the whole sentence asks: Did Ana say, “I am tired”?",
+  "line": "each new speaker gets a new paragraph; one speaker with an action stays in one",
+  "told": "told speech has no marks: Ana said that she would wait",
+  "countries": "American books mostly use “ ” and put periods and commas inside; many British books use ‘ ’ and put them outside when they do not belong to the quoted words; neither is wrong, stay with one"
+ },
+ "can": {
+  "mark": {
+   "claim": "produce",
+   "does": "chooses the mark at each joint of a quoted sentence"
+  },
+  "edit": {
+   "claim": "explain",
+   "does": "finds which rule a line of dialogue breaks"
+  },
+  "scene": {
+   "claim": "produce",
+   "does": "turns told speech into a scene"
+  },
+  "timing": {
+   "claim": "transfer",
+   "does": "moves the tag to change what the reader feels"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "ends-before-the-tag": {
+   "looks": "puts a period before said Ana",
+   "suggests": "may see that the spoken words are a whole sentence and close it",
+   "next": "cover the spoken words: can said Ana stand alone?"
+  },
+  "treats-an-action-as-a-tag": {
+   "looks": "puts a comma before an action",
+   "suggests": "may think that whatever follows the marks is a tag",
+   "next": "ask: can you speak words by sitting down?"
+  },
+  "joins-two-spoken-sentences": {
+   "looks": "puts a comma after the tag though a new sentence begins",
+   "suggests": "may not have checked if the second part can stand alone",
+   "next": "read only the spoken words in one go: one sentence or two?"
+  },
+  "cuts-one-spoken-sentence": {
+   "looks": "puts a period in the middle of a spoken sentence",
+   "suggests": "may take each tag as an end",
+   "next": "read only the spoken words in one go"
+  },
+  "misses-the-question": {
+   "looks": "sees no question",
+   "suggests": "may look only at the spoken words, or only at the frame",
+   "next": "ask: who is asking, the speaker or the writer?"
+  },
+  "marks-told-speech": {
+   "looks": "puts a mark into told speech",
+   "suggests": "may take each said for a tag",
+   "next": "are these the exact words, or a report of them?"
+  },
+  "looks-at-marks-only": {
+   "looks": "looks for the mark and overlooks a letter or a line",
+   "suggests": "may check one thing at a time",
+   "next": "read once for marks, once for capitals, once for speakers"
+  },
+  "finds-fault-with-a-right-one": {
+   "looks": "sees a mistake in a right line",
+   "suggests": "may know only the simplest pattern",
+   "next": "say which rule it would break"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-stands-at-the-joint",
+   "can": "mark",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mark",
+    "groups": {
+     "c": "a comma",
+     "p": "a period",
+     "q": "a question mark",
+     "n": "no mark"
+    },
+    "items": [
+     {
+      "t": "“I will wait___” said Ana.",
+      "g": "c",
+      "e": {
+       "p": "ends-before-the-tag",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“The bridge is closed___” the guard told us.",
+      "g": "c",
+      "e": {
+       "p": "ends-before-the-tag",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Omar whispered___ “Nobody has seen us.”",
+      "g": "c",
+      "e": {
+       "p": "ends-before-the-tag",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“My brother,” said Mei___ “has never been late.”",
+      "g": "c",
+      "e": {
+       "p": "cuts-one-spoken-sentence",
+       "n": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“If you hurry,” Sam called___ “you can still catch it.”",
+      "g": "c",
+      "e": {
+       "p": "cuts-one-spoken-sentence",
+       "n": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“We found it under the stairs___” Rosa explained.",
+      "g": "c",
+      "e": {
+       "p": "ends-before-the-tag",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "The coach said___ “We start again on Monday.”",
+      "g": "c",
+      "e": {
+       "p": "ends-before-the-tag",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“When the lights go out,” she said___ “count to ten.”",
+      "g": "c",
+      "e": {
+       "p": "cuts-one-spoken-sentence",
+       "n": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“That hat belongs to my uncle___” Kofi replied.",
+      "g": "c",
+      "e": {
+       "p": "ends-before-the-tag",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Grandma answered___ “The soup needs more salt.”",
+      "g": "c",
+      "e": {
+       "p": "ends-before-the-tag",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“The answer,” Leo said slowly___ “is in the old map.”",
+      "g": "c",
+      "e": {
+       "p": "cuts-one-spoken-sentence",
+       "n": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“It is only the wind___” murmured Zara.",
+      "g": "c",
+      "e": {
+       "p": "ends-before-the-tag",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "“I will wait___” Ana sat down on the step.",
+      "g": "p",
+      "e": {
+       "c": "treats-an-action-as-a-tag"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“The bridge is closed___” The guard pointed at the sign.",
+      "g": "p",
+      "e": {
+       "c": "treats-an-action-as-a-tag"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Nobody has seen us,” Omar whispered___ “We can go.”",
+      "g": "p",
+      "e": {
+       "c": "joins-two-spoken-sentences"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“My brother is late,” said Mei___ “He missed the bus.”",
+      "g": "p",
+      "e": {
+       "c": "joins-two-spoken-sentences"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“We found it under the stairs___” Rosa held up a rusty key.",
+      "g": "p",
+      "e": {
+       "c": "treats-an-action-as-a-tag"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“Turn left here,” Sam called___ “The road ahead is flooded.”",
+      "g": "p",
+      "e": {
+       "c": "joins-two-spoken-sentences"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“The soup needs more salt___” Grandma reached for the jar.",
+      "g": "p",
+      "e": {
+       "c": "treats-an-action-as-a-tag"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“It is only the wind,” murmured Zara___ “Go back to sleep.”",
+      "g": "p",
+      "e": {
+       "c": "joins-two-spoken-sentences"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“That hat belongs to my uncle___” Kofi blushed.",
+      "g": "p",
+      "e": {
+       "c": "treats-an-action-as-a-tag"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“We start again on Monday,” the coach said___ “Bring your shoes.”",
+      "g": "p",
+      "e": {
+       "c": "joins-two-spoken-sentences"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“I have read your story___” Noor closed the folder.",
+      "g": "p",
+      "e": {
+       "c": "treats-an-action-as-a-tag"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“The answer is in the map,” Leo said___ “Look at the river.”",
+      "g": "p",
+      "e": {
+       "c": "joins-two-spoken-sentences"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“Will you wait___” asked Ana.",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      }
+     },
+     {
+      "t": "“Is the bridge closed___” Omar said.",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Did Ana say, “I will wait”___",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“Where did you find it___” Rosa held up the key.",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Who wrote the line “The wind has no home”___",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“Why,” said Mei, “is my brother always late___”",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Did the guard really shout, “Everybody out”___",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“Does the soup need more salt___” Grandma wondered.",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      }
+     },
+     {
+      "t": "“Has anybody,” Sam called, “seen my left shoe___”",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Which of you said, “It is only the wind”___",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“When do we start___” The coach looked at the clock.",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“Whose hat is this___” Kofi called.",
+      "g": "q",
+      "e": {
+       "p": "misses-the-question",
+       "c": "misses-the-question",
+       "n": "misses-the-question"
+      }
+     },
+     {
+      "t": "Ana said___ that she would wait.",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      }
+     },
+     {
+      "t": "The guard told us___ the bridge was closed.",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      }
+     },
+     {
+      "t": "Omar asked___ whether anybody had seen us.",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      }
+     },
+     {
+      "t": "Mei explained___ why her brother was late.",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      }
+     },
+     {
+      "t": "Zara called the noise___ “a bad joke.”",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The coach promised___ to start again on Monday.",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      }
+     },
+     {
+      "t": "Grandma thinks___ that the soup needs salt.",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      }
+     },
+     {
+      "t": "The sign says___ that dogs must stay outside.",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      }
+     },
+     {
+      "t": "Leo wondered___ where the old map had gone.",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      }
+     },
+     {
+      "t": "Kofi said that the hat was___ “older than the house.”",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Rosa asked me___ if I had found the key.",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      }
+     },
+     {
+      "t": "Noor described the story as___ “short but wild.”",
+      "g": "n",
+      "e": {
+       "c": "marks-told-speech",
+       "p": "marks-told-speech",
+       "q": "marks-told-speech"
+      },
+      "w": "w28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-an-editor-mark",
+   "can": "edit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "edit",
+    "groups": {
+     "k": "nothing: it is right",
+     "m": "a wrong mark",
+     "c": "a wrong capital or small letter",
+     "l": "a new line is missing"
+    },
+    "items": [
+     {
+      "t": "“I will wait,” said Ana.",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "“Will you wait?” asked Ana.",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“I know.” She shut the book.",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“The boat,” he said, “is gone.”",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "“The boat is gone,” he said. “Look.”",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“Ready?”\n“No.”\n“Come anyway.”",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Leo asked if we were ready.",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Did Zara say, “The boat is gone”?",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Stop!” cried Omar.",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“I am tired.” Mei yawned. “Let us go.”",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "She called the plan “a small miracle.”",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“We won!” shouted Noor.\n“By one point,” said Sam.",
+      "g": "k",
+      "e": {
+       "m": "finds-fault-with-a-right-one",
+       "c": "finds-fault-with-a-right-one",
+       "l": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "“I will wait.” said Ana.",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“I know,” she shut the book.",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“The boat is gone,” he said, “Look over there.”",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“Will you wait,” asked Ana.",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Leo asked if we were ready?",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“The soup is cold.” complained Kofi.",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "She said that, “the boat was gone.”",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“Because it rained.” said Mei, “we stayed in.”",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“I heard you,” Omar nodded twice.",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Did Zara say, “The boat is gone.”",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“Come in,” Rosa opened the door.",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“We won.” shouted the twins.",
+      "g": "m",
+      "e": {
+       "k": "treats-an-action-as-a-tag"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Will you wait?” Asked Ana.",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“The boat,” he said, “Is gone.”",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“The boat is gone,” he said. “look over there.”",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Ana said, “we will wait.”",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“Stop!” Cried Omar.",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“I think,” said Leo, “That we are lost.”",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“If it rains,” Mei said, “We stay in.”",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "She called the plan “A small miracle.”",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“Where is it?” She whispered.",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“I am tired,” said Kofi. “let us go.”",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The sign said, “keep off the grass.”",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "“My aunt,” said Noor, “Has two goats.”",
+      "g": "c",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "“Are you coming?” asked Ana. “No,” said Omar.",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      }
+     },
+     {
+      "t": "“I saw it first.” “You did not,” said Mei.",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      }
+     },
+     {
+      "t": "“Where is the key?” Sam asked. Rosa shook her head. “I never had it.”",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "“We won!” shouted Noor. “By one point,” Sam said.",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      }
+     },
+     {
+      "t": "“Who is there?” “Only me,” said Leo.",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      }
+     },
+     {
+      "t": "“It is late,” said Grandma. “Five more minutes,” Kofi begged.",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      }
+     },
+     {
+      "t": "The guard said, “Tickets, please.” “I lost mine,” I said.",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      }
+     },
+     {
+      "t": "“Is it deep?” Zara asked. “Try it,” said her cousin.",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      }
+     },
+     {
+      "t": "“You are late.” Mei looked up. “The bus was late,” said Ben.",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "“Did you hear that?” whispered Ana. “Hear what?” Omar whispered back.",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      }
+     },
+     {
+      "t": "“Sit down,” said the nurse. “I would rather stand,” said Lin.",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      }
+     },
+     {
+      "t": "“That is my hat,” said Uncle Joe. The girl laughed. “Then catch me!”",
+      "g": "l",
+      "e": {
+       "k": "looks-at-marks-only",
+       "m": "looks-at-marks-only"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-report-to-scene",
+   "can": "scene",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "Mei asked Omar where the key was. He said that he did not know, but he looked away.",
+      "n": "the look away: is it a tag or an action?"
+     },
+     {
+      "r": "The guard told the twins that the bridge was closed. They asked why. He only pointed at the river.",
+      "n": "the guard answers without a word: does he need marks?"
+     },
+     {
+      "r": "Rosa promised to come at six. At seven she called and said that she was still at home.",
+      "n": "an hour lies between the two lines: how will the reader know?"
+     },
+     {
+      "r": "Kofi told his aunt that he had fixed the lamp. She asked why it was dark, then.",
+      "n": "who speaks last, and is it a joke or a quarrel?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "read the report: {r}",
+   "ask": "write it as a scene of six to ten lines, with the exact words of each person | use at least one tag, one tag in the middle of a sentence, and one action | think about: {n} | check in three rounds: marks; capitals; a new line for each speaker | let a partner read it aloud with you, or read it aloud in two voices | last: which line needs no tag, because everybody knows who speaks?",
+   "watch": [
+    {
+     "see": "a comma stands before an action",
+     "means": "may take each word after the marks as a tag",
+     "next": "ask: can you say words by pointing?"
+    },
+    {
+     "see": "each line has a tag",
+     "means": "clear, but it slows the reader",
+     "next": "cross out half of them: do we still know who speaks?"
+    },
+    {
+     "see": "the marks are single, or a comma stands outside",
+     "means": "many British books do it so",
+     "next": "stay with one way in the whole scene; school may ask for the American one"
+    },
+    {
+     "see": "both people speak on one line",
+     "means": "easy to do in a fast quarrel",
+     "next": "draw a slash at each change of speaker, then begin a new line there"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "move-the-tag",
+   "can": "timing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "I know who took the boat.",
+      "e": "“I know,” said Ana, “who took the boat.”"
+     },
+     {
+      "s": "There is somebody behind the door.",
+      "e": "“There is somebody,” Omar whispered, “behind the door.”"
+     },
+     {
+      "s": "You were right, and I am sorry.",
+      "e": "“You were right,” Mei said, “and I am sorry.”"
+     },
+     {
+      "s": "If you open it, everything will change.",
+      "e": "“If you open it,” said the old man, “everything will change.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the spoken words: {s}",
+   "ask": "write them three times: with the tag first, last and in the middle, for example: {e} | then once with an action instead of a tag | read all four aloud; where does the listener have to wait? | choose one for a tense moment and one for a hurried one, and say why | a partner may choose otherwise; compare the reasons",
+   "watch": [
+    {
+     "see": "the tag cuts a small group of words, such as behind",
+     "means": "the",
+     "next": "door"
+    },
+    {
+     "see": "a capital stands after the middle tag",
+     "means": "may think each opening mark brings a capital",
+     "next": "read only the spoken words: one sentence"
+    },
+    {
+     "see": "says that all four are the same",
+     "means": "the facts are the same; the wait is not",
+     "next": "read them to somebody and watch their face"
+    },
+    {
+     "see": "puts said last each time",
+     "means": "the usual place, and never wrong",
+     "next": "try one line where the last word should ring"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "periods and commas inside or outside in other cases": "American and British books differ; told, not scored",
+  "finding who speaks, mood of a line": "character-dialogue",
+  "titles in marks or in italics": "books of rules differ",
+  "three dots and brackets inside a quotation": "ellipses-and-brackets-in-quotations"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/punctuation/quotation_marks/index.html",
+  "https://en.wikipedia.org/wiki/Quotation_marks_in_English"
+ ],
+ "lines": {
+  "mark": "in American school style, which mark belongs at the line?",
+  "mark.c": "the spoken sentence and the tag belong together, so a comma joins them",
+  "mark.p": "one whole sentence ends here",
+  "mark.q": "somebody asks here",
+  "mark.n": "the words are only told or built into the sentence; nothing is cut off here",
+  "mark.w1": "the same spoken sentence goes on after the tag: My brother has never been late",
+  "mark.w2": "the same spoken sentence goes on: If you hurry, you can still catch it",
+  "mark.w3": "the same spoken sentence goes on: When the lights go out, count to ten",
+  "mark.w4": "the same spoken sentence goes on: The answer is in the old map",
+  "mark.w5": "sitting down is an action, not a way of speaking; it is a sentence of its own",
+  "mark.w6": "pointing is an action, and The has a capital: a new sentence begins",
+  "mark.w7": "We can go is a new spoken sentence, so the first one ends after the tag",
+  "mark.w8": "He missed the bus is a new spoken sentence",
+  "mark.w9": "holding up a key is an action, not a way of speaking",
+  "mark.w10": "a new spoken sentence begins after the tag",
+  "mark.w11": "reaching is an action, not a way of speaking",
+  "mark.w12": "Go back to sleep is a new sentence, a command",
+  "mark.w13": "blushing is no way of speaking; it is a sentence of its own",
+  "mark.w14": "a new spoken sentence begins",
+  "mark.w15": "closing a folder is an action, not a way of speaking",
+  "mark.w16": "Look at the river is a new spoken sentence",
+  "mark.w17": "the spoken words ask, so the mark is a question mark, also before said",
+  "mark.w18": "the spoken words tell; the whole sentence asks, so its mark comes at the very end",
+  "mark.w19": "the spoken words ask; the action follows as a new sentence",
+  "mark.w20": "the line itself does not ask; the whole sentence does",
+  "mark.w21": "the spoken sentence ends here, and it is a question",
+  "mark.w22": "the whole sentence asks whether he shouted it",
+  "mark.w23": "the spoken question ends here",
+  "mark.w24": "the whole sentence asks; the spoken words tell",
+  "mark.w25": "the spoken words ask; the look is an action after it",
+  "mark.w26": "a bad joke is built into the sentence; no comma cuts the verb from its object",
+  "mark.w27": "the quoted words finish the writer’s own sentence, so nothing is cut",
+  "mark.w28": "the quoted words finish the writer’s own sentence",
+  "edit": "what would an editor of an American book mark?",
+  "edit.k": "marks, letters and lines are as school English asks",
+  "edit.m": "the mark between spoken words and the rest is the wrong one",
+  "edit.c": "small if the same sentence or the tag goes on; capital if a new spoken sentence begins",
+  "edit.l": "somebody else begins to speak, so a new line begins",
+  "edit.w1": "the question mark takes the place of the comma, and asked stays small",
+  "edit.w2": "shutting a book is an action, so the period and the capital are right",
+  "edit.w3": "two spoken sentences: the period and the capital are right",
+  "edit.w4": "three lines, two people in turns; tags are not needed",
+  "edit.w5": "told speech needs no marks and no question mark",
+  "edit.w6": "the whole sentence asks, so the mark stands outside",
+  "edit.w7": "the exclamation point takes the place of the comma",
+  "edit.w8": "one speaker with an action in the middle stays on one line",
+  "edit.w9": "the quoted words are built in, so no comma and no capital",
+  "edit.w10": "said Ana belongs to the spoken sentence: a comma, not a period",
+  "edit.w11": "shutting a book is no way of speaking: a period, and She",
+  "edit.w12": "two spoken sentences: a period after he said",
+  "edit.w13": "the spoken words ask: a question mark",
+  "edit.w14": "the sentence tells that Leo asked: a period",
+  "edit.w15": "complained Kofi is a tag: a comma, not a period",
+  "edit.w16": "told speech with that: no comma and no marks",
+  "edit.w17": "the same spoken sentence goes on: a comma after rained",
+  "edit.w18": "nodding is an action: a period after you",
+  "edit.w19": "the whole sentence asks and has no question mark",
+  "edit.w20": "opening a door is an action: a period after in",
+  "edit.w21": "shouted the twins is a tag: a comma or an exclamation point",
+  "edit.w22": "asked Ana is a tag and stays small, also after a question mark",
+  "edit.w23": "the same spoken sentence goes on: small is",
+  "edit.w24": "a new spoken sentence: capital Look",
+  "edit.w25": "the spoken words are a whole sentence: capital We",
+  "edit.w26": "cried Omar is a tag and stays small",
+  "edit.w27": "the same sentence goes on: small that",
+  "edit.w28": "the same sentence goes on: small we",
+  "edit.w29": "the quoted words are built into her sentence: small a",
+  "edit.w30": "she whispered is a tag: small she",
+  "edit.w31": "a new spoken sentence: capital Let",
+  "edit.w32": "the words on the sign are a whole sentence: capital Keep",
+  "edit.w33": "the same sentence goes on: small has",
+  "edit.w34": "Rosa acts and speaks: her part begins a new line",
+  "edit.w35": "Ben is a new speaker",
+  "edit.w36": "the girl acts and speaks: her part begins a new line"
+ }
+}

@@ -1,0 +1,713 @@
+{
+ "topic": "syntactic-choice-and-effect",
+ "learner": "self",
+ "understand": {
+  "same": "syntax is the way a sentence is built; the same facts can be built in several ways, and the build says something too",
+  "lean": "an opening with “although” puts its fact in the dependent clause and the other fact in the main clause; “but” brings the next fact forward; “and” ranks nothing",
+  "doer": "active voice names the doer as subject; passive voice can name the doer late or leave them out",
+  "honest": "leaving out the doer can be fair (nobody knows who) or a way to hide",
+  "length": "a short sentence stands out after long ones; a fragment can work if it is clearly meant",
+  "limit": "no build has one fixed effect; words, reader and neighbors take part"
+ },
+ "can": {
+  "lean": {
+   "claim": "explain",
+   "does": "tells which fact a sentence brings forward"
+  },
+  "doer": {
+   "claim": "recognize",
+   "does": "sees whether the doer is first, late or missing"
+  },
+  "rebuild": {
+   "claim": "produce",
+   "does": "builds the same facts in four ways"
+  },
+  "apology": {
+   "claim": "transfer",
+   "does": "judges what a sentence hides in a message"
+  }
+ },
+ "errors": {
+  "leans-the-wrong-way": {
+   "looks": "chooses the fact that the writer puts back",
+   "suggests": "it may be named first or in stronger words",
+   "next": "strike out the dependent clause, or the part before “but”: what remains?"
+  },
+  "sees-a-lean-that-is-not-there": {
+   "looks": "finds a side where the sentence takes none",
+   "suggests": "you may be weighing the facts yourself",
+   "next": "is there a joining word that ranks the two?"
+  },
+  "misses-the-lean": {
+   "looks": "sees no side although the sentence takes one",
+   "suggests": "both facts are named, so it sounds balanced",
+   "next": "which joining word stands there?"
+  },
+  "takes-the-receiver-for-the-doer": {
+   "looks": "takes the one to whom it happens for the doer",
+   "suggests": "it stands where doers mostly stand",
+   "next": "who acts, and who gets it?"
+  },
+  "misses-the-doer": {
+   "looks": "says that nobody is named, but there is a doer",
+   "suggests": "the place is easily overlooked",
+   "next": "read the last words, then the first ones"
+  },
+  "sees-a-doer-that-is-not-there": {
+   "looks": "finds a doer where none is named",
+   "suggests": "“by” can also tell a time, a place or a way",
+   "next": "is there a person, an animal or a force that acts?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-fact-comes-forward",
+   "can": "lean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "lean",
+    "groups": {
+     "g": "The good fact",
+     "b": "The bad fact",
+     "o": "Neither: it ranks them alike"
+    },
+    "items": [
+     {
+      "t": "Although the tent is heavy, it keeps the rain out.",
+      "g": "g",
+      "w": "g1",
+      "e": {
+       "b": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "The room is small, but it has the best light in the house.",
+      "g": "g",
+      "w": "g2",
+      "e": {
+       "b": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "Even though he sings out of tune, people stay to listen.",
+      "g": "g",
+      "w": "g3",
+      "e": {
+       "b": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "The soup looks gray, yet it tastes wonderful.",
+      "g": "g",
+      "w": "g4",
+      "e": {
+       "b": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "Despite the noise, the market is a friendly place.",
+      "g": "g",
+      "w": "g5",
+      "e": {
+       "b": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "The book starts slowly; still, you cannot put it down.",
+      "g": "g",
+      "w": "g6",
+      "e": {
+       "b": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "Old as it is, the bike runs like new.",
+      "g": "g",
+      "w": "g7",
+      "e": {
+       "b": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "Your letter does its job, two spelling mistakes or not.",
+      "g": "g",
+      "w": "g8",
+      "e": {
+       "b": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "Although it is light, the tent lets the rain in.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "g": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "The view is grand, but the path is dangerous.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "g": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "Even though she did the work of three, she arrived late.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "g": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "The shoes look fine, yet they hurt.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "g": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "Despite the friendly people, the market is too loud.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "g": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "The bus never breaks down; still, it is slow.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "g": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "New as it looks, the lamp is falling apart.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "g": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "The hall may be beautiful; it is freezing all the same.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "g": "leans-the-wrong-way",
+       "o": "misses-the-lean"
+      }
+     },
+     {
+      "t": "The kite is torn. It flies well.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "g": "sees-a-lean-that-is-not-there",
+       "b": "sees-a-lean-that-is-not-there"
+      }
+     },
+     {
+      "t": "The cellar is damp, and it is quiet.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "g": "sees-a-lean-that-is-not-there",
+       "b": "sees-a-lean-that-is-not-there"
+      }
+     },
+     {
+      "t": "The dog barks a lot; it guards the house.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "g": "sees-a-lean-that-is-not-there",
+       "b": "sees-a-lean-that-is-not-there"
+      }
+     },
+     {
+      "t": "The cake is both dry and delicious.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "g": "sees-a-lean-that-is-not-there",
+       "b": "sees-a-lean-that-is-not-there"
+      }
+     },
+     {
+      "t": "On Monday she was rude; on Tuesday she was kind.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "g": "sees-a-lean-that-is-not-there",
+       "b": "sees-a-lean-that-is-not-there"
+      }
+     },
+     {
+      "t": "The good news: we won. The bad news: we lost the cup.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "g": "sees-a-lean-that-is-not-there",
+       "b": "sees-a-lean-that-is-not-there"
+      }
+     },
+     {
+      "t": "Some days the river stinks. Some days it shines.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "g": "sees-a-lean-that-is-not-there",
+       "b": "sees-a-lean-that-is-not-there"
+      }
+     },
+     {
+      "t": "The camp has cold showers and warm people.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "g": "sees-a-lean-that-is-not-there",
+       "b": "sees-a-lean-that-is-not-there"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-doer",
+   "can": "doer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "doer",
+    "groups": {
+     "f": "The doer comes first",
+     "l": "The doer comes late",
+     "n": "No doer is named"
+    },
+    "items": [
+     {
+      "t": "Two boys painted the gate by noon.",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "l": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "The committee has made a mistake.",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "l": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "My sister lost the keys that were left on the shelf.",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "l": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "A storm tore the roof off the barn.",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "l": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "Goats ate the flowers beside the town hall.",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "l": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "Somebody in this room broke the lamp.",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "l": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "Three nurses wrote the report by hand.",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "l": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "The river carried the bridge away.",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "l": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "The fence was painted by two girls.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "Out of the fog came a horse.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "The roses had been eaten by somebody’s goat.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "Behind the curtain stood my uncle.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "Down the stairs rolled one orange.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "What broke the lamp was the cat.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "It was Ida who found the key.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "This song, unlike the others, was written by my aunt.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "n": "misses-the-doer"
+      }
+     },
+     {
+      "t": "The shed was painted by noon.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "l": "sees-a-doer-that-is-not-there"
+      }
+     },
+     {
+      "t": "Mistakes were made.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "l": "sees-a-doer-that-is-not-there"
+      }
+     },
+     {
+      "t": "The keys got lost on the way.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "l": "sees-a-doer-that-is-not-there"
+      }
+     },
+     {
+      "t": "The rice has been burned again.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "l": "sees-a-doer-that-is-not-there"
+      }
+     },
+     {
+      "t": "The last chapter was cut by mistake.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "l": "sees-a-doer-that-is-not-there"
+      }
+     },
+     {
+      "t": "The pool will be closed until further notice.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "l": "sees-a-doer-that-is-not-there"
+      }
+     },
+     {
+      "t": "It was decided to wait.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "l": "sees-a-doer-that-is-not-there"
+      }
+     },
+     {
+      "t": "No dogs allowed.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "f": "takes-the-receiver-for-the-doer",
+       "l": "sees-a-doer-that-is-not-there"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-builds-of-the-same-facts",
+   "can": "rebuild",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "the old bus broke down / the class walked / they saw a fox"
+     },
+     {
+      "f": "the soup was cold / the guests were happy / the cook cried"
+     },
+     {
+      "f": "it snowed in May / the plums froze / the neighbors shared their jam"
+     },
+     {
+      "f": "the band lost its singer / the drummer sang / nobody left"
+     }
+    ]
+   },
+   "materials": "paper or a blank document",
+   "setup": "three facts: {f}",
+   "ask": "build 1: three short sentences | build 2: one complex sentence with “because,” “although” or “when” | build 3: a long sentence, then a very short one | build 4: like 3, but the last one is only a fragment, for example two words | read all four aloud; which fact stands out in each? | where did you add something that the facts do not say, such as a cause? | which build would you choose for a report, which for a story, and why?",
+   "watch": [
+    {
+     "see": "build 2 claims a cause",
+     "means": "“because” says more than “and”",
+     "next": "is it true? the facts do not say so"
+    },
+    {
+     "see": "build 4 looks like a mistake",
+     "means": "a fragment must be clear and come at the right moment",
+     "next": "put it after a full, long sentence"
+    },
+    {
+     "see": "the short sentence holds the dullest fact",
+     "means": "then the weight falls in the wrong place",
+     "next": "give the short one to the fact that matters"
+    },
+    {
+     "see": "all sound right",
+     "means": "they are; they do different things",
+     "next": "ask what the reader should remember"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-did-it-says-the-message",
+   "can": "apology",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "Your bike was damaged in my yard.",
+      "r": "to a friend"
+     },
+     {
+      "m": "It was decided that the trip will not take place.",
+      "r": "to a class"
+     },
+     {
+      "m": "Some words were said that should not have been said.",
+      "r": "to a teammate"
+     },
+     {
+      "m": "The file was deleted by mistake.",
+      "r": "to a group that worked on it"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a message {r}: “{m}”",
+   "ask": "who did it? the passive voice keeps silent about it: find the place | write it again in the active voice, with the doer first | what changes for the reader? | give two cases in which it is fair to leave the doer out, for example: nobody knows who; the person needs protection | so is this true: “The passive voice is always a trick”? | write an honest apology in two sentences: what I did, and what I will do | look for “but” in it: which fact does it bring forward?",
+   "watch": [
+    {
+     "see": "the apology says: “I am sorry, but ...”",
+     "means": "“but” brings the excuse forward",
+     "next": "end the sentence before “but”"
+    },
+    {
+     "see": "you name somebody else as the doer",
+     "means": "perhaps true; is it yours to tell?",
+     "next": "say your own part"
+    },
+    {
+     "see": "you find the first version kinder",
+     "means": "sometimes it is",
+     "next": "who gains by it: the hurt one or the one who did it?"
+    },
+    {
+     "see": "every sentence now begins with “I”",
+     "means": "clear, but heavy",
+     "next": "let one begin with the other person"
+    }
+   ],
+   "safety": "the messages are invented; you need not write about a quarrel of your own"
+  }
+ ],
+ "left_out": {
+  "“although” at the end of a sentence": "the last place gives it weight again, so the lean is less clear; not scored",
+  "what a build makes every reader feel": "not scored; readers differ",
+  "whether the passive voice is bad": "guides differ; not scored",
+  "where the main clause stands": "periodic-sentence-structure",
+  "more items": "24 in each game: more would repeat the same frames"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Periodic_sentence",
+  "plain reasoning; own examples"
+ ],
+ "lines": {
+  "lean.g1": "“although” puts the weight of the tent back",
+  "lean.g2": "“but” brings the light forward",
+  "lean.g3": "“even though” puts the wrong notes back",
+  "lean.g4": "“yet” brings the taste forward",
+  "lean.g5": "“despite” puts the noise back",
+  "lean.g6": "“still” brings the pleasure forward",
+  "lean.g7": "“old as it is” puts the age back",
+  "lean.g8": "“or not” puts the mistakes back",
+  "lean.b1": "“although” puts the light weight back",
+  "lean.b2": "“but” brings the danger forward",
+  "lean.b3": "“even though” puts the work back",
+  "lean.b4": "“yet” brings the pain forward",
+  "lean.b5": "“despite” puts the people back",
+  "lean.b6": "“still” brings the slowness forward",
+  "lean.b7": "“new as it looks” puts the fine look back",
+  "lean.b8": "“may be” and “all the same” put the beauty back",
+  "lean.o1": "two sentences side by side rank nothing",
+  "lean.o2": "“and” adds the second fact and ranks nothing",
+  "lean.o3": "a semicolon joins and ranks nothing",
+  "lean.o4": "“both” and “and” give two words the same rank",
+  "lean.o5": "two days in the same build rank nothing",
+  "lean.o6": "two labels in the same build rank nothing",
+  "lean.o7": "the same opening twice ranks nothing",
+  "lean.o8": "“and” joins two things of the same rank",
+  "lean": "Go only by the build of the sentence. Which fact does it bring forward?",
+  "lean.g": "the good fact stands in the main clause, or after a word such as “but”",
+  "lean.b": "the bad fact stands in the main clause, or after a word such as “but”",
+  "lean.o": "no joining word ranks the two facts",
+  "doer.f1": "the doers are “two boys”; “by noon” is a time",
+  "doer.f2": "the doer is “the committee”",
+  "doer.f3": "the doer is “my sister”; she loses them",
+  "doer.f4": "the doer is “a storm”; a force can act too",
+  "doer.f5": "the doers are “goats”",
+  "doer.f6": "the doer is “somebody in this room”: vague, but named first",
+  "doer.f7": "the doers are “three nurses”; “by hand” tells how",
+  "doer.f8": "the doer is “the river”",
+  "doer.l1": "the doers are “two girls,” named after “by”",
+  "doer.l2": "the doer is “a horse”; it comes",
+  "doer.l3": "the doer is “somebody’s goat,” named after “by”",
+  "doer.l4": "the doer is “my uncle”; he stands there",
+  "doer.l5": "the doer is “one orange”; it rolls",
+  "doer.l6": "the doer is “the cat,” kept for the end",
+  "doer.l7": "the doer is “Ida”; “it” only holds the place before her",
+  "doer.l8": "the doer is “my aunt,” named after “by”",
+  "doer.n1": "no painter is named; “by noon” is a time",
+  "doer.n2": "nobody is named who made them",
+  "doer.n3": "nobody is named who lost them",
+  "doer.n4": "nobody is named who stood at the stove",
+  "doer.n5": "no editor is named; “by mistake” tells how",
+  "doer.n6": "nobody is named who closes it",
+  "doer.n7": "nobody is named who decided; “it” only holds the place",
+  "doer.n8": "nobody is named who forbids it",
+  "doer": "Who does it? Where does the sentence put the doer?",
+  "doer.f": "the sentence begins with the one who acts",
+  "doer.l": "first you hear what happens, then who does it",
+  "doer.n": "you learn that it happened, but not who did it"
+ }
+}

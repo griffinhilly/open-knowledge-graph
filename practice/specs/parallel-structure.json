@@ -1,0 +1,1035 @@
+{
+ "topic": "parallel-structure",
+ "learner": "self",
+ "understand": {
+  "same": "things joined by and, or, but, than or a comma list get the same form: to read, to draw and to sing",
+  "start": "look at the first word of each part: that shows the form",
+  "pairs": "both ... and, either ... or, neither ... nor, not only ... but also: what follows the first word must match what follows the second",
+  "place": "often it is enough to move the first pair word: She both sings and dances; not: Both she sings and dances",
+  "sense": "the form changes, the message does not",
+  "effect": "the same form helps the reader to see what belongs together, and it gives a beat; one part that breaks the row on purpose stands out"
+ },
+ "can": {
+  "finish": {
+   "claim": "produce",
+   "does": "finishes a row in its own form"
+  },
+  "find": {
+   "claim": "explain",
+   "does": "says whether a row breaks, or a pair word stands in the wrong place"
+  },
+  "list": {
+   "claim": "transfer",
+   "does": "mends a list of steps"
+  },
+  "speech": {
+   "claim": "produce",
+   "does": "writes a line in three parts and breaks one on purpose"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "changes-the-form": {
+   "looks": "chooses a part in another form",
+   "suggests": "may listen to the sense only",
+   "next": "put the parts under one another and look at their first words"
+  },
+  "adds-a-whole-sentence": {
+   "looks": "adds a whole sentence to a row of parts",
+   "suggests": "may have begun a new thought",
+   "next": "which word do all the parts hang on? say it before each one"
+  },
+  "overlooks-the-break": {
+   "looks": "calls a broken row even",
+   "suggests": "the sense is clear, so the break is easy to miss",
+   "next": "write the parts under one another"
+  },
+  "overlooks-the-pair-word": {
+   "looks": "does not see where the pair word stands",
+   "suggests": "may look at the parts only",
+   "next": "what follows both? what follows and?"
+  },
+  "finds-a-break-in-an-even-row": {
+   "looks": "calls an even row broken",
+   "suggests": "may think that the parts must be of the same length",
+   "next": "only the form must match, not the length"
+  }
+ },
+ "tasks": [
+  {
+   "id": "finish-the-row",
+   "can": "finish",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "finish",
+    "items": [
+     {
+      "id": "i1",
+      "show": "She likes to read, to draw and ___",
+      "a": "to sing in the kitchen.",
+      "no": {
+       "singing.": "changes-the-form",
+       "she sings.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "She likes reading, drawing and ___",
+      "a": "singing with her friends.",
+      "no": {
+       "to sing.": "changes-the-form",
+       "songs that she sings.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The guide spoke slowly, clearly and ___",
+      "a": "very politely to us all.",
+      "no": {
+       "in a polite way.": "changes-the-form",
+       "she was polite.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The room was cold, dark and ___",
+      "a": "damp from floor to roof.",
+      "no": {
+       "it had no window.": "adds-a-whole-sentence",
+       "with no window.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "We looked under the bed, behind the door and ___",
+      "a": "in the oven.",
+      "no": {
+       "the oven too.": "changes-the-form",
+       "we checked the oven.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "He promised to call, to write and ___",
+      "a": "to come back.",
+      "no": {
+       "that he would come back.": "changes-the-form",
+       "coming back.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The coach told us to sleep, eat well and ___",
+      "a": "arrive early.",
+      "no": {
+       "arriving early.": "changes-the-form",
+       "that we should arrive early.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Mei opened the box, read the letter and ___",
+      "a": "burst out laughing.",
+      "no": {
+       "laughter was heard.": "adds-a-whole-sentence",
+       "laughing out loud.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The job needs patience, skill and ___",
+      "a": "a steady hand.",
+      "no": {
+       "you must be steady.": "adds-a-whole-sentence",
+       "to be steady.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "I know what he wants, where he lives and ___",
+      "a": "whom he fears.",
+      "no": {
+       "his fears.": "changes-the-form",
+       "to be afraid of him.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "It is easier to begin than ___",
+      "a": "to stop.",
+      "no": {
+       "stopping.": "changes-the-form",
+       "when you stop.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Swimming is harder than ___",
+      "a": "floating on your back.",
+      "no": {
+       "to float.": "changes-the-form",
+       "if you float.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "He is both a cook and ___",
+      "a": "a poet with three books.",
+      "no": {
+       "writes poems.": "changes-the-form",
+       "poetic.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "She is not only quick but also ___",
+      "a": "careful with old things.",
+      "no": {
+       "with care.": "changes-the-form",
+       "she takes care.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Either take the bus or ___",
+      "a": "walk along the river.",
+      "no": {
+       "walking.": "changes-the-form",
+       "you could walk.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You can pay either by card or ___",
+      "a": "in cash.",
+      "no": {
+       "cash is fine.": "adds-a-whole-sentence",
+       "paying cash.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Neither the rain nor ___",
+      "a": "the cold stopped us.",
+      "no": {
+       "because it was cold did we stop.": "changes-the-form",
+       "to be cold stopped us.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The new law is fair, simple and ___",
+      "a": "easy to follow.",
+      "no": {
+       "people can follow it.": "adds-a-whole-sentence",
+       "it helps.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ana writes to explain, to amuse and ___",
+      "a": "to warn her readers.",
+      "no": {
+       "as a warning.": "changes-the-form",
+       "warnings.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "They came by train, by boat and ___",
+      "a": "on foot.",
+      "no": {
+       "walking.": "changes-the-form",
+       "some walked.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The goat ate my hat, my lunch and ___",
+      "a": "half of my homework.",
+      "no": {
+       "it chewed my homework.": "adds-a-whole-sentence",
+       "chewing on homework.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Think before you speak, before you sign and ___",
+      "a": "before you send.",
+      "no": {
+       "when sending.": "changes-the-form",
+       "prior to a message.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The soup was too hot to eat and ___",
+      "a": "too good to leave.",
+      "no": {
+       "nobody could leave it.": "adds-a-whole-sentence",
+       "leaving it was hard.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Her plan saves time, saves water and ___",
+      "a": "costs nothing.",
+      "no": {
+       "free.": "changes-the-form",
+       "without any cost.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "He wanted a dog that was small, that was calm and ___",
+      "a": "that never barked.",
+      "no": {
+       "no barking.": "changes-the-form",
+       "not a barker.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "I would rather lose than ___",
+      "a": "cheat in front of my sister.",
+      "no": {
+       "cheating.": "changes-the-form",
+       "to be cheating.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Being early is better than ___",
+      "a": "being sorry.",
+      "no": {
+       "to be sorry.": "changes-the-form",
+       "you are sorry.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The box holds nails, screws and ___",
+      "a": "three old keys.",
+      "no": {
+       "it also has keys.": "adds-a-whole-sentence",
+       "to find keys.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "We want streets that are clean, safe and ___",
+      "a": "quiet at night.",
+      "no": {
+       "no noise at night.": "changes-the-form",
+       "to sleep at night.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The old man smiled, nodded and ___",
+      "a": "closed the shop.",
+      "no": {
+       "the shop closed.": "adds-a-whole-sentence",
+       "closing the shop.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Not the size of the drum but ___",
+      "a": "the skill of the player counts.",
+      "no": {
+       "how skillful the player is counts.": "changes-the-form",
+       "to be skillful counts.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "She worked in the morning, in the evening and ___",
+      "a": "on Sundays.",
+      "no": {
+       "she had no Sundays.": "adds-a-whole-sentence",
+       "Sundays as well.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "The judge asked who had called, when they had called and ___",
+      "a": "why nobody had answered.",
+      "no": {
+       "the reason for no answer.": "changes-the-form",
+       "about the silence.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "To give up now would be ___",
+      "a": "to waste a year.",
+      "no": {
+       "wasting a year.": "changes-the-form",
+       "a year is wasted.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "The path leads through a wood, over a bridge and ___",
+      "a": "past the old mill.",
+      "no": {
+       "there is a mill.": "adds-a-whole-sentence",
+       "passing the mill.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "The film is long, loud and ___",
+      "a": "far too serious.",
+      "no": {
+       "it bored me.": "adds-a-whole-sentence",
+       "with no jokes.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Both what you say and ___",
+      "a": "how you say it matter.",
+      "no": {
+       "your voice matter.": "changes-the-form",
+       "to say it well matter.": "changes-the-form"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "He spent the day fishing, reading and ___",
+      "a": "doing nothing.",
+      "no": {
+       "nothing at all.": "changes-the-form",
+       "he did nothing.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Wash the plums, dry them and ___",
+      "a": "cut them in half.",
+      "no": {
+       "cutting them in half.": "changes-the-form",
+       "they are cut in half.": "adds-a-whole-sentence"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "The new bridge is wider than, but not as strong as, ___",
+      "a": "the old one.",
+      "no": {
+       "how the old one was.": "changes-the-form",
+       "it used to be old.": "adds-a-whole-sentence"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-the-row-break",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "find",
+    "groups": {
+     "k": "even: the parts match",
+     "l": "one part has another form",
+     "p": "a pair word stands in the wrong place"
+    },
+    "items": [
+     {
+      "t": "She both sings and dances.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "He is either very brave or very foolish.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "We neither saw the owl nor heard it.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "The trip was long, wet and wonderful.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "They told us where to wait and what to bring.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "She not only wrote the song but also played it.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "To ask is better than to guess.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "He came early, ate quickly and left without a word.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "The shop sells maps, old coins and stamps from nine countries.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "You can come either by bus or by bike.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "I like walking in the rain and sleeping by the fire.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "Neither my aunt nor her neighbor has a key.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "Both in Lima and in Rome he felt at home.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "The rule is short, clear and hard to break.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "He would rather walk ten miles than ask for a ride.",
+      "g": "k",
+      "e": {
+       "l": "finds-a-break-in-an-even-row",
+       "p": "finds-a-break-in-an-even-row"
+      }
+     },
+     {
+      "t": "The trip was long, wet and we had fun.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "She likes to swim, to ski and going for walks.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "They told us where to wait and the things to bring.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "To ask is better than guessing.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "He came early, ate quickly and without a word.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "The shop sells maps, coins and it repairs clocks.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "I like walking in the rain and to sleep by the fire.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "The rule is short, clear and nobody breaks it.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "The nurse was kind, patient and with a soft voice.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "He would rather walk ten miles than asking for a ride.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "We were told to be quiet, to sit down and that we should wait.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "The knife is old, rusty and has no handle left on it at all.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Her job is to feed the goats, to sweep the barn and checking the gate.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "The book is about a king, his cook and how they got lost.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Mei writes with speed, with wit and carefully.",
+      "g": "l",
+      "e": {
+       "k": "overlooks-the-break",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "She both is a singer and a dancer.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "Either he is very brave or very foolish.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "We neither saw the owl nor the fox.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "She not only wrote a song but also a play.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "You can either come by bus or by bike.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "He both speaks Arabic and French.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "I neither like tea nor coffee.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "They not only sold the boat but also the house.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "Either you must call or write.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "He both fed the dogs and the cats.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "She neither trusts her map nor her guide.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "The rain not only ruined the hay but also the roof.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "She both works in May and in June.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "The bus either stops at the mill or at the bridge.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     },
+     {
+      "t": "He not only is deaf to jokes but also to music.",
+      "g": "p",
+      "e": {
+       "k": "overlooks-the-pair-word",
+       "l": "overlooks-the-pair-word"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-steps",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "planting a bean",
+      "l": "1 Fill the pot with soil. 2 The bean goes one inch deep. 3 Watering it. 4 You should wait a week.",
+      "g": "Fill the pot. Plant the bean one inch deep. Water it. Wait a week."
+     },
+     {
+      "t": "borrowing a book",
+      "l": "1 Finding the shelf. 2 Take the book to the desk. 3 Your card is needed. 4 To bring it back in time.",
+      "g": "Find the shelf. Take the book to the desk. Show your card. Bring it back in time."
+     },
+     {
+      "t": "what we expect of a coach",
+      "l": "1 patience 2 that they listen 3 being on time 4 knows the rules",
+      "g": "patience, good ears, a sense of time, knowledge of the rules"
+     },
+     {
+      "t": "the duties of a goat sitter",
+      "l": "1 to feed them 2 closing the gate 3 clean water 4 you never leave hats around",
+      "g": "feed them, close the gate, change the water, hide all hats"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a list in a hurry, on {t}: {l}",
+   "ask": "read only the first word of each line: what do you notice? | give all lines one form, for example: {g} | then try a second form: all with to, or all with -ing | which one is best for somebody who has the list in one hand and the work in the other? | write a list of your own with five lines for something you know how to do | a partner follows it to the letter; or do it yourself tomorrow and note where you stumble",
+   "watch": [
+    {
+     "see": "a line loses a fact",
+     "means": "easy when it is made short",
+     "next": "compare it with the first list"
+    },
+    {
+     "see": "the lines are of equal length but not of equal form",
+     "means": "length does not matter",
+     "next": "look at the first words"
+    },
+    {
+     "see": "mixes orders and descriptions",
+     "means": "both can be right, but not in one list",
+     "next": "ask: do I tell somebody what to do, or what there is?"
+    },
+    {
+     "see": "finds the even list boring",
+     "means": "in a list that is a strength",
+     "next": "keep the surprise for a story"
+    }
+   ],
+   "safety": "choose something harmless for your own list: no stove, no sharp tools; wash your hands after touching soil"
+  },
+  {
+   "id": "three-beats-and-a-break",
+   "can": "speech",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "why your town needs a bench",
+      "x": "We need a place to sit, a place to talk, a place to do nothing.",
+      "y": "We need a place to sit, a place to talk, and fewer speeches."
+     },
+     {
+      "t": "a farewell to an old bike",
+      "x": "You carried me to school, you carried me to the lake, you carried me home.",
+      "y": "You carried me to school, you carried me to the lake, and then you let me fall."
+     },
+     {
+      "t": "in praise of soup",
+      "x": "It warms the hands, it warms the face, it warms the evening.",
+      "y": "It warms the hands, it warms the face, and it ruins the shirt."
+     },
+     {
+      "t": "against early mornings",
+      "x": "Too dark to read, too cold to talk, too early to be true.",
+      "y": "Too dark to read, too cold to talk, and still somebody sings."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "choose: {t}, or something of your own",
+   "ask": "write one line in three parts, all in the same form: {x} | read it aloud and tap the beat | now write it again and break the third part on purpose: {y} | what does the break do: a joke, a stop, a sting? | listen for such threes in a speech, a song or an advertisement, and write one down | use your line as the first or the last sentence of a short talk of one minute",
+   "watch": [
+    {
+     "see": "the parts match in length but not in form",
+     "means": "the ear notices it a little later",
+     "next": "write them under one another"
+    },
+    {
+     "see": "the break looks like a slip",
+     "means": "it needs a clear row before it",
+     "next": "make the first two parts still more alike"
+    },
+    {
+     "see": "all sentences in the talk have three parts",
+     "means": "it soon sounds like a poster",
+     "next": "keep one"
+    },
+    {
+     "see": "finds a famous three",
+     "means": "many speeches have them",
+     "next": "say who said it, and where you found it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "both ... and in the wrong place in talk": "usual in talk and in many good books; the game asks only where the parts do not match",
+  "finding the joining pairs": "conjunction pages",
+  "which version sounds best": "a matter of taste; card"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/mechanics/parallel_structure.html"
+ ],
+ "lines": {
+  "finish.i1": "which ending keeps the form of the row?",
+  "finish.i1.why": "three times to and a verb",
+  "finish.i2": "which ending keeps the form of the row?",
+  "finish.i2.why": "three words with -ing",
+  "finish.i3": "which ending keeps the form of the row?",
+  "finish.i3.why": "All three parts tell how the guide spoke.",
+  "finish.i4": "which ending keeps the form of the row?",
+  "finish.i4.why": "All three parts tell what the room was like.",
+  "finish.i5": "which ending keeps the form of the row?",
+  "finish.i5.why": "three times a place with its small word",
+  "finish.i6": "which ending keeps the form of the row?",
+  "finish.i6.why": "The row has “to” and a verb three times.",
+  "finish.i7": "which ending keeps the form of the row?",
+  "finish.i7.why": "after to come three plain verbs",
+  "finish.i8": "which ending keeps the form of the row?",
+  "finish.i8.why": "three verbs in the past, all done by Mei",
+  "finish.i9": "which ending keeps the form of the row?",
+  "finish.i9.why": "three things that the job needs",
+  "finish.i10": "which ending keeps the form of the row?",
+  "finish.i10.why": "three small parts that begin with a question word",
+  "finish.i11": "which ending keeps the form of the row?",
+  "finish.i11.why": "to begin on one side, to stop on the other",
+  "finish.i12": "which ending keeps the form of the row?",
+  "finish.i12.why": "-ing on both sides of than",
+  "finish.i13": "which ending keeps the form of the row?",
+  "finish.i13.why": "a person on both sides",
+  "finish.i14": "which ending keeps the form of the row?",
+  "finish.i14.why": "Each side has an adjective that tells what she is like.",
+  "finish.i15": "which ending keeps the form of the row?",
+  "finish.i15.why": "an order on both sides",
+  "finish.i16": "which ending keeps the form of the row?",
+  "finish.i16.why": "a small word and a thing on both sides",
+  "finish.i17": "which ending keeps the form of the row?",
+  "finish.i17.why": "a thing on both sides",
+  "finish.i18": "which ending keeps the form of the row?",
+  "finish.i18.why": "All three parts tell what the law is like.",
+  "finish.i19": "which ending keeps the form of the row?",
+  "finish.i19.why": "The row has “to” and a verb three times.",
+  "finish.i20": "which ending keeps the form of the row?",
+  "finish.i20.why": "three ways to come, each with its small word",
+  "finish.i21": "which ending keeps the form of the row?",
+  "finish.i21.why": "three things that it ate",
+  "finish.i22": "which ending keeps the form of the row?",
+  "finish.i22.why": "three parts with before you",
+  "finish.i23": "which ending keeps the form of the row?",
+  "finish.i23.why": "too and to on both sides",
+  "finish.i24": "which ending keeps the form of the row?",
+  "finish.i24.why": "three verbs that go with her plan",
+  "finish.i25": "which ending keeps the form of the row?",
+  "finish.i25.why": "three parts with that",
+  "finish.i26": "which ending keeps the form of the row?",
+  "finish.i26.why": "a plain verb on both sides",
+  "finish.i27": "which ending keeps the form of the row?",
+  "finish.i27.why": "being on both sides",
+  "finish.i28": "which ending keeps the form of the row?",
+  "finish.i28.why": "three kinds of things in the box",
+  "finish.i29": "which ending keeps the form of the row?",
+  "finish.i29.why": "All three parts tell what the streets are like.",
+  "finish.i30": "which ending keeps the form of the row?",
+  "finish.i30.why": "three things he did",
+  "finish.i31": "which ending keeps the form of the row?",
+  "finish.i31.why": "the and a noun with of on both sides",
+  "finish.i32": "which ending keeps the form of the row?",
+  "finish.i32.why": "three times a small word and a time",
+  "finish.i33": "which ending keeps the form of the row?",
+  "finish.i33.why": "three small parts that begin with a question word",
+  "finish.i34": "which ending keeps the form of the row?",
+  "finish.i34.why": "to and a verb on both sides of would be",
+  "finish.i35": "which ending keeps the form of the row?",
+  "finish.i35.why": "three small words with a place",
+  "finish.i36": "which ending keeps the form of the row?",
+  "finish.i36.why": "All three parts tell what the film is like.",
+  "finish.i37": "which ending keeps the form of the row?",
+  "finish.i37.why": "a small part with a question word on both sides",
+  "finish.i38": "which ending keeps the form of the row?",
+  "finish.i38.why": "The row has three words with “-ing.”",
+  "finish.i39": "which ending keeps the form of the row?",
+  "finish.i39.why": "three orders",
+  "finish.i40": "which ending keeps the form of the row?",
+  "finish.i40.why": "a thing follows both than and as",
+  "find": "look at the form of the joined parts: is the row even?",
+  "find.k": "put the parts under one another: they begin in the same form",
+  "find.l": "one part of the list or comparison begins in another form than the rest",
+  "find.p": "what follows the first pair word does not match what follows the second; move the first one"
+ }
+}

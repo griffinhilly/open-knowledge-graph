@@ -1,0 +1,228 @@
+{
+ "title": "Extinction",
+ "intro": "You are learning what it means for a kind of living thing to be extinct. You learn why kinds die out, and how some have been saved.",
+ "errors": {
+  "takes-local-for-global": {
+   "means": "You may be calling a kind extinct when it is only gone from one place.",
+   "next": "Ask whether one still lives anywhere."
+  },
+  "thinks-rare-is-extinct": {
+   "means": "You may be calling a rare kind extinct, since both sound final.",
+   "next": "Ask whether one is still alive."
+  },
+  "thinks-it-can-come-back": {
+   "means": "It may seem that a lost kind can come again by itself, because similar shapes have.",
+   "next": "Remember that similar is not the same kind."
+  },
+  "blames-only-people": {
+   "means": "You may be giving people as the cause of every extinction, as they are often in the news.",
+   "next": "Ask whether there were people then."
+  },
+  "thinks-it-is-always-sudden": {
+   "means": "You may expect a disaster in every case, as in the famous asteroid story.",
+   "next": "Ask how many years it took."
+  },
+  "thinks-animals-adapt-at-will": {
+   "means": "You may think animals could simply have adapted, as people say in daily talk.",
+   "next": "Ask whether some already fitted the new world, and whether there was time for many generations."
+  },
+  "thinks-lost-kinds-were-bad": {
+   "means": "It is easy to think that lost kinds were weak or badly made.",
+   "next": "Ask how long they had lived before."
+  },
+  "slips-in-the-numbers": {
+   "means": "A wrong number or a wrong sum may have slipped in.",
+   "next": "Write down what is asked before you work it out."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or a word may be new to you.",
+   "next": "Say in one sentence what makes something belong to each group."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "gone-gone-here-or-still-there": {
+   "title": "Gone, or still there?",
+   "about": "This checks that you can tell extinct, gone from one place and rare but alive apart."
+  },
+  "why-did-it-end": {
+   "title": "Why did it end?",
+   "about": "This checks that you can explain why kinds end, read numbers and find a wrong step."
+  },
+  "what-tipped-the-scale": {
+   "title": "What tipped the scale?",
+   "materials": "paper and pencil",
+   "setup": "The case: {n}.\nWhat is known: {f}.",
+   "say": "1. Draw a scale. Add each cause as a block, as heavy as you think it was.\n2. Mark each block sudden or slow, by nature or by people.\n3. Take one block away. Does the kind survive? Say why.\n4. Think about this: {q}\n5. Write three sentences for a museum sign: what it was, why it is gone, what is not certain.",
+   "watch": [
+    {
+     "see": "If you have one block only:",
+     "means": "You like a clear story.",
+     "next": "Find a second cause in the facts."
+    },
+    {
+     "see": "If you wrote that it was too stupid:",
+     "means": "You are judging from the end.",
+     "next": "Write how long it had lived well before."
+    },
+    {
+     "see": "If you wrote that it could not adapt:",
+     "means": "Only half of the story is told.",
+     "next": "Add how fast the change was, in generations."
+    },
+    {
+     "see": "If you are unsure how heavy a block is:",
+     "means": "You are reading well, since experts differ too.",
+     "next": "Say what find would make it heavier."
+    }
+   ],
+   "safety": "Some people find these stories sad. You can choose another case or stop.",
+   "values": {
+    "the passenger pigeon": "the passenger pigeon",
+    "about 3 to 5 billion around 1800; nested in huge crowds; one egg at a time; from about 1850 on trains and the telegraph told hunters where the crowds were; forests were cut for farms; the last wild ones were shot around 1900; the last bird died in 1914": "About 3 to 5 billion lived around 1800, nesting in huge crowds and laying one egg at a time. From about 1850, trains and the telegraph told hunters where the crowds were. Forests were cut for farms. The last wild ones were shot around 1900, and the last bird died in 1914",
+    "why did the last few thousand not recover, though hunting them hardly paid any more?": "why did the last few thousand not recover, though hunting them hardly paid any more?",
+    "the dodo": "the dodo",
+    "a bird that could not fly, only on Mauritius; no hunters on the island before people came; written about in 1598; sailors ate some; rats, pigs and monkeys came with the ships and ate eggs; forest was cut; last accepted sighting 1662": "A bird that could not fly lived only on Mauritius, with no hunters on the island before people came. It was written about in 1598. Sailors ate some. Rats, pigs and monkeys came with the ships and ate eggs, and forest was cut. The last accepted sighting was in 1662",
+    "if sailors had eaten none, might it still have vanished?": "if sailors had eaten none, might it still have vanished?",
+    "the great dinosaurs": "the great dinosaurs",
+    "an asteroid about 10 kilometers wide hit Mexico 66 million years ago; dust and soot dimmed the sun; huge volcanoes in India had been active for a long time; about 76 of 100 kinds vanished; small birds, mammals and crocodiles lived on": "An asteroid about 10 kilometers wide hit Mexico 66 million years ago, and dust and soot dimmed the sun. Huge volcanoes in India had been active for a long time. About 76 of 100 kinds vanished, while small birds, mammals and crocodiles lived on",
+    "what may small size and little need for food have to do with it?": "what may small size and little need for food have to do with it?"
+   }
+  },
+  "back-from-the-edge": {
+   "title": "Back from the edge",
+   "materials": "paper and pencil",
+   "setup": "{n}.",
+   "say": "1. Write the cause in one line: what kills them, or stops the young?\n2. Write three steps. The first must act on the cause, not the number.\n3. Which step costs money, and who has to agree?\n4. Argue against your plan: why would somebody spend the money elsewhere?\n5. Answer that in two sentences.\n6. Name one number that shows after five years whether it works.",
+   "watch": [
+    {
+     "see": "If your first step is a zoo or a seed bank:",
+     "means": "You save time, but the cause is still there.",
+     "next": "Put a step against the cause before it."
+    },
+    {
+     "see": "If your argument against the plan is silly:",
+     "means": "It is too easy to beat.",
+     "next": "Write one that you could be proud of."
+    },
+    {
+     "see": "If your number is only how many there are:",
+     "means": "You will learn late whether the plan works.",
+     "next": "Count the young ones too."
+    },
+    {
+     "see": "If you find the plan hopeless:",
+     "means": "You are taking it seriously.",
+     "next": "Think of the condors: 22 in the wild in 1982, and 561 in all in 2022."
+    }
+   ],
+   "values": {
+    "a ground-nesting sea bird: 60 pairs left on one island; rats eat the eggs": "A ground-nesting sea bird has 60 pairs left on one island, and rats eat the eggs",
+    "a river fish: 300 left; a dam blocks the way to the place where it lays eggs": "A river fish has 300 left, and a dam blocks the way to the place where it lays eggs",
+    "a meadow flower: 40 plants left; the meadow is mown each May, before the seeds are ripe": "A meadow flower has 40 plants left, and the meadow is mown each May, before the seeds are ripe"
+   }
+  }
+ },
+ "lines": {
+  "state": "How do things stand with this kind? Tap one. Then tap the check mark.",
+  "state.x": "No living one is left anywhere.",
+  "state.h": "The kind lives on in another place.",
+  "state.r": "Some still live there.",
+  "state.w1": "No dodo is left, and the last accepted sighting was in 1662.",
+  "state.w2": "No passenger pigeon is left after the last one, named Martha, died.",
+  "state.w3": "No trilobite has lived for about 250 million years.",
+  "state.w4": "No great auk is left, and the last pair known was killed in 1844.",
+  "state.w5": "No mammoth is left, and elephants are only relatives.",
+  "state.w6": "No T. rex is left, and birds are other dinosaurs.",
+  "state.w7": "No snail of this kind is left, since it lived nowhere else.",
+  "state.w8": "No sea cow of this kind is left, gone by 1768 after it was found in 1741.",
+  "state.w9": "No frog of this kind is left, neither in another place nor in captivity.",
+  "state.w10": "No moa has lived for hundreds of years.",
+  "state.w11": "No saber-toothed cat is left, and today's tigers are not their children.",
+  "state.w12": "The wolf is gone from one country but alive in another.",
+  "state.w13": "The lion lost ground but still lives in other places.",
+  "state.w14": "The butterfly is gone from one valley but alive in the next.",
+  "state.w15": "The elk is gone from one state but alive in another.",
+  "state.w16": "The beaver was gone from one country but alive next door.",
+  "state.w17": "The fish is gone from one river but alive in three others.",
+  "state.w18": "The wild horse is gone from one plain but alive on another.",
+  "state.w19": "The oyster is gone from one bay but alive in the next.",
+  "state.w20": "The owl is gone from the island but alive on the mainland.",
+  "state.w21": "The brown bear is gone from one range but alive in Alaska.",
+  "state.w22": "The orchid is gone from one meadow but alive in twenty others.",
+  "state.w23": "About thirty birds are few, but they live there.",
+  "state.w24": "Two hundred living fish are not none.",
+  "state.w25": "Fewer than a hundred rhinos are few, but they live in the park.",
+  "state.w26": "Fifty trees are few, but they still grow there.",
+  "state.w27": "Twenty-two condors were very few, but alive, and the kind came back.",
+  "state.w28": "Nine frogs in the old stream show that the kind was alive after all.",
+  "state.w29": "It was a coelacanth, so this group, thought gone for 66 million years, still lives.",
+  "state.w30": "Four hundred parrots are alive in their old home.",
+  "state.w31": "A few dozen cats are still left in their hills.",
+  "state.w32": "Twelve giant clams are alive in the bay.",
+  "state.w33": "Eighty foxes are left where they always lived.",
+  "why.i1": "Why does it die out though it was well fitted? Tap one. Then tap the check mark.",
+  "why.i1.why": "It fitted the old place, and thirty years are only a few generations.",
+  "why.i2": "What is wrong with this advice? Tap one. Then tap the check mark.",
+  "why.i2.why": "A group changes over many generations, and only if some already differ in the right way.",
+  "why.i3": "Is the old deer back? Tap one. Then tap the check mark.",
+  "why.i3.why": "The old line of parents and young has been cut, and similar looks do not mend it.",
+  "why.i4": "Which cause can be ruled out? Tap one. Then tap the check mark.",
+  "why.i4.why": "The first people of our kind lived about 300,000 years ago, long after the trilobites.",
+  "why.i5": "What do most scientists give as the main cause? Tap one. Then tap the check mark.",
+  "why.i5.why": "Dust and soot shut out sunlight, so plants died and food ran out, and volcanoes may have added to it.",
+  "why.i6": "What happens in the long run? Tap one. Then tap the check mark.",
+  "why.i6.why": "Each year 20 birds are missing, so no disaster is needed.",
+  "why.i7": "Which case shows that Mira is wrong? Tap one. Then tap the check mark.",
+  "why.i7.why": "Many kinds shrink slowly over thousands of years.",
+  "why.i8": "What does this show? Tap one. Then tap the check mark.",
+  "why.i8.why": "They nested in huge crowds, so hunters could take millions while forests were cut.",
+  "why.i9": "About how many times as many is that? Tap one. Then tap the check mark.",
+  "why.i9.why": "The sum is 561 divided by 22, which is a little over 25.",
+  "why.i10": "What is the fairest summary? Tap one. Then tap the check mark.",
+  "why.i10.why": "There were once tens of millions, and only about 31,000 live wild today.",
+  "why.i11": "What can be said? Tap one. Then tap the check mark.",
+  "why.i11.why": "While they live the kind is not extinct, but without females no young can come.",
+  "why.i12": "What should they do before calling it extinct? Tap one. Then tap the check mark.",
+  "why.i12.why": "Coelacanths were known only as fossils until one was caught in 1938.",
+  "why.i13": "Which of the two was the harder blow? Tap one. Then tap the check mark.",
+  "why.i13.why": "About four kinds in a hundred were left in the sea, though numbers so old are estimates.",
+  "why.i14": "What does that show? Tap one. Then tap the check mark.",
+  "why.i14.why": "Mammals and dinosaurs had lived side by side for over 100 million years, and then space opened.",
+  "why.i15": "What is the best reply? Tap one. Then tap the check mark.",
+  "why.i15.why": "Our kind is about 300,000 years old, and one branch of the dinosaurs still flies as birds.",
+  "why.i16": "Why are these birds in special danger? Tap one. Then tap the check mark.",
+  "why.i16.why": "No hunter had lived there, so nothing in their ways protects the nest.",
+  "why.i17": "Which one is in more danger from one bad storm? Tap one. Then tap the check mark.",
+  "why.i17.why": "A storm can hit a whole hill, but not three continents at once.",
+  "why.i18": "Which step does not follow? Tap one. Then tap the check mark.",
+  "why.i18.why": "A fire can start by lightning, and another by a match.",
+  "why.i19": "Which step is wrong? Tap one. Then tap the check mark.",
+  "why.i19.why": "In danger is not the same as gone, and about 1,900 wild pandas were counted.",
+  "why.i20": "Which sentence says the same? Tap one. Then tap the check mark.",
+  "why.i20.why": "It compares speeds and does not say when all would be gone.",
+  "why.i21": "What follows? Tap one. Then tap the check mark.",
+  "why.i21.why": "We are far from the mark but moving faster than usual, and both are true.",
+  "why.i22": "What made the difference? Tap one. Then tap the check mark.",
+  "why.i22.why": "This is like the humpback whales of the western South Atlantic, which recovered once hunting stopped.",
+  "why.i23": "What must happen before they go home? Tap one. Then tap the check mark.",
+  "why.i23.why": "As long as the cause is there, it will act again.",
+  "why.i24": "What may happen to the flower? Tap one. Then tap the check mark.",
+  "why.i24.why": "Without its visitor no seeds are made, so one loss can pull another after it.",
+  "why.i25": "What does this show? Tap one. Then tap the check mark.",
+  "why.i25.why": "What is too dry for one kind is just right for another.",
+  "why.i26": "What does the thin layer mark? Tap one. Then tap the check mark.",
+  "why.i26.why": "The metal iridium is rare on Earth and common in asteroids, and the layer is found around the world.",
+  "why.i27": "What is missing? Tap one. Then tap the check mark.",
+  "why.i27.why": "A kind lives on only through its young.",
+  "why.i28": "Did the kind come back to life? Tap one. Then tap the check mark.",
+  "why.i28.why": "Nobody had looked in the right place.",
+  "why.i29": "What can you say from this? Tap one. Then tap the check mark.",
+  "why.i29.why": "An average says nothing about the day on which a kind ends.",
+  "why.i30": "Has the lizard kind become extinct? Tap one. Then tap the check mark.",
+  "why.i30.why": "The kind is gone from one island but alive on the other."
+ }
+}

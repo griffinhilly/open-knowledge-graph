@@ -24,60 +24,98 @@ status: validated
 # Topic Sentences and Paragraph Unity
 
 ## Core Idea
-A topic sentence introduces the controlling idea of a paragraph and signals its relationship to the essay's thesis. Paragraph unity means every sentence in the paragraph develops that single controlling idea and nothing else. When a paragraph drifts into a second idea, it either needs to be split or refocused. Strong topic sentences are both specific enough to govern the paragraph and general enough to require the sentences that follow.
+A paragraph follows one idea, and the topic sentence says which one.
+Think of a roof: every sentence of the paragraph stands under it.
+A sentence with the same subject but another idea is off topic, and a paragraph without such sentences has unity.
+The roof must not be too small or far too large, since “Dogs are animals” covers everything and says nothing.
 
 ## How It's Best Learned
-Practice the 'paragraph audit': read only the topic sentences of a multi-paragraph essay to verify they form a coherent outline. Then check each body paragraph by deleting every sentence that could exist in a different paragraph — anything that survives is extraneous.
+1. Read the topic sentence and say it in five words.
+2. Go through the other sentences one at a time.
+3. Ask: does it make the topic sentence easier to believe?
+4. Mark each: support, off topic or repetition.
+5. Cut the off-topic sentence, move it or change the topic sentence.
+6. At the end, read only the topic sentences of the whole text. Do they tell your line of thought?
+
+If you are stuck, put “for example” or “because” between the topic sentence and the next one. If neither works, look closer.
+You can do this alone. A partner can guess your topic sentence from the rest.
 
 ## Common Misconceptions
-- The topic sentence must always be the first sentence; while that is the most common and readable position, it can appear mid-paragraph as a pivot.
-- Topic sentences restate the thesis; they should instead extend and subdivide it.
+- “Same subject, same idea.” “Crows are clever” and “Crows lay blue-green eggs” are two ideas.
+- “The topic sentence must come first.” It often does, but it may stand last, or the reader can work it out.
+- Saying the idea again does not support it. Only an example, a reason or a proof does.
+- “Each topic sentence should repeat the thesis.” The thesis is the main claim of your text. Each topic sentence takes one step of it.
 
 ## Questions
 
 ```yaml
-- question: "A student writes a paragraph with this topic sentence: 'Shakespeare was a great writer.' The paragraph then discusses iambic pentameter, lists his plays, mentions the Globe Theatre, and quotes a sonnet. What is the primary structural problem?"
+- question: "The details: “The oven smokes. The door sticks. The tap drips.” Which topic sentence covers them?"
   type: multiple-choice
   options:
-    - "The topic sentence is too specific — it limits the paragraph to only one aspect of Shakespeare"
-    - "The paragraph lacks unity because the topic sentence is too broad to govern any one controlling idea, and the sentences go in multiple directions"
-    - "The topic sentence should be moved to the end of the paragraph"
-    - "The paragraph needs more supporting evidence before it can be considered unified"
-  answer: 1
-  explanation: "A topic sentence that says 'Shakespeare was a great writer' is so vague it cannot govern a paragraph — anything about Shakespeare could technically follow it. The result is a paragraph with no controlling idea, so the sentences scatter in multiple directions. This is both a topic-sentence problem (too general) and a unity problem (no single idea is being developed). A better topic sentence would name one specific claim, like how Shakespeare's use of iambic pentameter creates emotional tension."
-
-- question: "A student is writing a paragraph with the topic sentence: 'Social media has fundamentally changed how teenagers form friendships.' Which sentence does NOT belong in this paragraph?"
-  type: multiple-choice
-  options:
-    - "Many teens report feeling closer to online friends than to classmates they see daily"
-    - "Platforms create pressure to curate an idealized public image that affects self-esteem"
-    - "Mark Zuckerberg founded Facebook in 2004 while attending Harvard University"
-    - "Parasocial relationships with influencers can partially substitute for peer connection"
+    - "Kitchens are important rooms."
+    - "The tap in our kitchen drips."
+    - "Our kitchen needs repairs."
+    - "Our kitchen is painted yellow."
   answer: 2
-  explanation: "The founding date of Facebook is a biographical fact about a company, not a claim about how teenagers form friendships. It may be related to the topic of social media broadly, but it does not develop the controlling idea of the paragraph. All the other options directly address how social media shapes friendship formation. This is what breaking paragraph unity looks like: the sentence could exist in a different paragraph (about the history of social media) without any adjustment."
+  explanation: "“Kitchens are important rooms” fits any kitchen, the tap is one detail and the yellow paint covers none. Repairs cover oven, door and tap."
 
-- question: "A strong topic sentence restates the essay's thesis in slightly different words, so the reader is reminded of the main argument throughout."
+- question: "Topic sentence: “Our train station is hard to use with a wheelchair.” Which sentence is off topic?"
+  type: multiple-choice
+  options:
+    - "The elevator has been broken since June."
+    - "The ticket window is above eye level."
+    - "The station was built in 1911."
+    - "Two platforms can only be reached by stairs."
+  answer: 2
+  explanation: "The year alone does not say why the station is hard to use. The other sentences each name an obstacle."
+
+- question: "Every topic sentence of an essay should say the thesis again in other words."
   type: true-false
   answer: false
-  explanation: "Topic sentences should extend and subdivide the thesis, not restate it. The thesis covers the essay's entire argument; each topic sentence covers one segment of that argument, advancing it in a new direction. If every topic sentence merely restates the thesis, the paragraphs are all saying the same thing rather than building a cumulative case. The paragraph audit test makes this failure visible: topic sentences that could be swapped for each other reveal an essay that is repeating, not progressing."
+  explanation: "Then all paragraphs would say the same. Each topic sentence takes one step of the way."
 
-- question: "If you can read only the topic sentences of a well-structured essay and still follow the argument's logical progression, the essay's structure is sound."
+- question: "A sentence can have the same subject as the topic sentence and still not belong in the paragraph."
   type: true-false
   answer: true
-  explanation: "This is the paragraph audit test described in the Core Idea. In a well-organized argumentative essay, the topic sentences form a coherent outline — each one advances the thesis in a distinct direction, and together they trace the essay's reasoning. If the topic sentences can be reordered without loss of coherence, the essay is organized by association rather than argument. The audit works because topic sentences are the structural skeleton; if the skeleton is sound, the paragraphs built on it will be too."
+  explanation: "“Goats climb well.” “Goat cheese is popular.” Both speak of goats, but the cheese does not help with climbing."
 
-- question: "Why must a good topic sentence be both specific enough to govern the paragraph AND general enough to require the sentences that follow? What goes wrong when it is only one of these?"
+- question: "Topic sentence: “Our village is small.” The paragraph tells that everybody knows your name, that news travels in an hour and that nobody locks the door. Why is this topic sentence not good, and what would be better?"
   type: short-answer
-  answer: "If a topic sentence is too general ('Shakespeare is important'), it cannot govern the paragraph because anything could follow it — there is no controlling idea to test other sentences against. If it is too specific ('Shakespeare used the word 'love' 2,137 times'), it states a complete fact with no interpretive claim, leaving nothing for supporting sentences to develop or demonstrate. A good topic sentence makes a specific but arguable claim (a 'mini-thesis') that points toward the evidence and explanation the paragraph will provide."
-  explanation: "The specificity-generality balance is the core technical skill of topic sentence writing. Too broad and the sentence controls nothing; too narrow and it answers itself. The test: does the topic sentence raise a question in the reader's mind that the paragraph will answer? 'Shakespeare used iambic pentameter in Hamlet to create tension between formal control and emotional instability' is specific enough to name a claim and general enough that the reader wonders: how? what evidence? The supporting sentences provide the answer."
+  answer: "“Small” is a fact and does not say what the details share. Better: “In our village, nobody is a stranger.”"
+  explanation: "Names, news and open doors all speak of closeness, not of size."
 ```
 
 ## Explainer
 
-From your work on paragraph structure, you know what a paragraph is: a unit of thought organized around a single controlling idea. The topic sentence makes that idea explicit and governs everything that follows. Think of it as a contract with your reader — the topic sentence promises a certain territory, and every subsequent sentence in the paragraph is bound by that promise.
+You read a paragraph about owls. They hunt at night. In some owls one ear sits higher than the other. An owl was once a school mascot. At the mascot you stop: what has that to do with it?
 
-A **topic sentence** must do two things simultaneously: be specific enough to actually govern the paragraph, and be general enough to require the sentences that follow. "Shakespeare is a great writer" fails the specificity test — no single paragraph could develop such a large claim. "Shakespeare's use of iambic pentameter in *Hamlet* creates a tension between formal control and emotional instability" is specific enough to govern a paragraph and general enough that the reader expects supporting evidence. Think of the topic sentence as a mini-thesis: just as the essay's thesis promises what the whole argument will demonstrate, the topic sentence promises what this one paragraph will demonstrate. The body sentences are the proof; the topic sentence states the claim.
+A paragraph has one idea, and the **topic sentence** says it: “Owls hunt with their ears.”
 
-**Paragraph unity** is the discipline of holding to that promise. Every sentence in a unified paragraph should answer the question: "Does this develop the controlling idea stated in the topic sentence?" A sentence that introduces a new claim, opens a digression, or makes a point without tying back to the topic sentence breaks unity. When you find yourself writing a sentence that doesn't fit, it usually signals that you've discovered a second idea deserving its own paragraph — or that your topic sentence is too narrow for what you actually want to argue and needs revision.
+**The roof picture.** Who stands under this roof? The ears do. Soft feathers that make no noise, so that the owl can hear, do too. The mascot does not.
 
-The **paragraph audit** is the most useful diagnostic tool: read only the topic sentences of a multi-paragraph essay, in order. If those sentences alone form a coherent, sequential argument — each advancing the essay's thesis in a distinct direction — the essay is structurally sound. If the topic sentences could be reordered without confusion, the essay lacks logical progression: the paragraphs are associated by topic rather than linked by argument. Running this audit on your own drafts before revision quickly surfaces structural problems that line-level editing will not fix. Applied to texts you read, the same technique reveals whether a writer is actually making an argument or merely organizing information by category.
+**Three kinds of sentences**
+
+- A supporting sentence: “In some owls one ear sits higher than the other.”
+- An off-topic sentence: “An owl was once a school mascot.”
+- A repetition: “Hearing matters to an owl.”
+
+When all supporting sentences serve the topic sentence, the paragraph has **unity**.
+
+**Too broad, too narrow.** “Owls are birds” covers all and says nothing. “One owl ear sits higher than the other” leaves nothing more to say. The right size makes you ask “How?”
+
+**A worked example.** You have notes on a bus driver:
+greets people by name
+waits for the late ones
+has driven for 20 years
+knows who gets off where
+
+1. What do most notes share? The driver pays attention to people.
+2. The topic sentence: “Our driver looks after the riders.”
+3. Test each note. The names fit, the waiting fits and the stops fit. The 20 years do not.
+4. Cut the 20 years, or tie them in: “After 20 years, our driver knows who gets off where.” Now they help.
+
+An off-topic sentence can be cut, moved or tied in. Or it can tell you that your topic sentence is wrong.
+
+**Place.** The topic sentence often comes first, because the reader then knows what to look for. Sometimes it comes last, like the end of a riddle.
+
+Read only the topic sentences of a whole text, one after another. If they tell the line of thought, the text holds.

@@ -1,0 +1,211 @@
+{
+ "title": "At one time, through time",
+ "intro": "You are learning two ways to study a thing. One asks how it works at one time. The other asks how it got that way.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which kind it is.",
+   "next": "Ask whether it looks at one time, or compares two."
+  },
+  "old-means-diachronic": {
+   "means": "You took a question about the past for a diachronic one. The date sounds like history.",
+   "next": "Ask whether it compares two times, or looks at one."
+  },
+  "long-work-means-diachronic": {
+   "means": "You took a long study for a study of change. The research took years.",
+   "next": "Ask whether the question is how it works or how it changed."
+  },
+  "now-means-synchronic": {
+   "means": "You took the word “today” for a sign of one time. It sounds like a snapshot.",
+   "next": "Ask whether today is compared with another time."
+  },
+  "origin-is-meaning": {
+   "means": "You may think the beginning tells what a thing means now. Origins sound like the truth.",
+   "next": "Ask whether people who use it today know the beginning."
+  },
+  "snapshot-is-standing-still": {
+   "means": "You may think a snapshot says nothing changes. A photo is still.",
+   "next": "Ask whether the study says “never,” or only “at this time.”"
+  },
+  "change-is-progress": {
+   "means": "You took later for better. We know the later form well.",
+   "next": "Ask: better for whom, and by which measure?"
+  },
+  "after-so-because": {
+   "means": "You took order in time for a cause. The film shows one thing after the other.",
+   "next": "Ask what joins the two."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "one-time-or-through-time": {
+   "title": "One time or through time?",
+   "about": "This checks that you can tell a synchronic question from a diachronic one."
+  },
+  "what-follows-from-it": {
+   "title": "What follows from it?",
+   "about": "This checks that you can tell what each kind of study can and cannot show."
+  },
+  "ask-it-both-ways": {
+   "title": "Ask it both ways",
+   "materials": "paper with two columns",
+   "setup": "Take {thing}.",
+   "say": "On the left, write three questions about how it works at one time. One of them: {s}\nOn the right, write three questions about how it got that way. One of them: {d}\nChoose one from each side. How could you find out: watch, count, ask or look at old pictures?\nWhich answer would a newcomer need tomorrow?\nWhich answer would help somebody who wants to change it?",
+   "watch": [
+    {
+     "see": "If a question on the left has “since” or “no longer” in it:",
+     "means": "It compares two times.",
+     "next": "Move it over."
+    },
+    {
+     "see": "If all questions on the right ask when it began:",
+     "means": "The beginning is only one frame.",
+     "next": "Ask what happened in the middle."
+    },
+    {
+     "see": "If you find the right side more important:",
+     "means": "Origins sound deep.",
+     "next": "Try to use the thing with that answer alone."
+    }
+   ],
+   "values": {
+    "who may go first?": "Who may go first?",
+    "which fingers do most of the work?": "Which fingers do most of the work?",
+    "what may a goalkeeper do that others may not?": "What may a goalkeeper do that others may not?",
+    "who uses which corner at noon?": "Who uses which corner at noon?",
+    "were there always lines here?": "Were there always lines here?",
+    "why do the letters not follow the alphabet?": "Why do the letters not follow the alphabet?",
+    "which rule was added last?": "Which rule was added last?",
+    "what stood here a hundred years ago?": "What stood here a hundred years ago?"
+   }
+  },
+  "a-frame-and-a-film": {
+   "title": "A frame and a film",
+   "materials": "a sheet of paper for the frame and a long strip for the film",
+   "setup": "Draw the same thing twice: {thing}.",
+   "say": "The frame shows one moment. Draw all parts, with lines between those that belong together.\nThe film is five small pictures from different times. Under each, write a date, or a guess with a question mark.\nMark what stayed the same from first to last.\nUnder each drawing, write what it cannot show.\nA place to start: {start}",
+   "watch": [
+    {
+     "see": "If the frame has parts but no lines:",
+     "means": "Then it is a list.",
+     "next": "Show who needs what."
+    },
+    {
+     "see": "If the film gets better from left to right:",
+     "means": "That is a judgment.",
+     "next": "Write what was gained and what was lost."
+    },
+    {
+     "see": "If dates look sure but are guesses:",
+     "means": "Honest work marks this.",
+     "next": "Add a question mark and where one could look it up."
+    }
+   ],
+   "values": {
+    "where does the water come from, then and now?": "Where does the water come from, then and now?",
+    "where does the teacher stand?": "Where does the teacher stand?",
+    "who has the right of way?": "Who has the right of way?",
+    "who has to carry it?": "Who has to carry it?"
+   }
+  }
+ },
+ "lines": {
+  "tell": "Is it about how something works at one time, or how it changed through time? Tap one. Then tap the check mark.",
+  "tell.s": "Synchronic: at one time.",
+  "tell.d": "Diachronic: through time.",
+  "tell.s1": "1300 is one time. The past alone does not make it a study of change.",
+  "tell.s2": "It asks how the parts are ordered now.",
+  "tell.s3": "Parts side by side.",
+  "tell.s4": "The work is long, the question is about one time.",
+  "tell.s5": "Two words in one system.",
+  "tell.s6": "One time, though far away.",
+  "tell.s7": "An order that holds at one time.",
+  "tell.s8": "One table, one time.",
+  "tell.s9": "The meaning comes from the contrast.",
+  "tell.s10": "Rules that work side by side.",
+  "tell.s11": "The words are compared with one another, not with older ones.",
+  "tell.s12": "A snapshot of one ship.",
+  "tell.s13": "One school, one time, two roles.",
+  "tell.s14": "They are compared within one play.",
+  "tell.s15": "A scale that holds among them now.",
+  "tell.s16": "A past time, but only one.",
+  "tell.d1": "Two times are compared.",
+  "tell.d2": "The same word at several times.",
+  "tell.d3": "It looks for the moment of a change.",
+  "tell.d4": "It follows one form into another.",
+  "tell.d5": "A chain in time.",
+  "tell.d6": "Now against then.",
+  "tell.d7": "One use becomes another.",
+  "tell.d8": "It asks for a turning point.",
+  "tell.d9": "Spreading takes time.",
+  "tell.d10": "Before and after: two times.",
+  "tell.d11": "The same masks at different times.",
+  "tell.d12": "Something was there and has gone.",
+  "tell.d13": "Two sets, two times.",
+  "tell.d14": "It follows the language across an event.",
+  "tell.d15": "A row of years.",
+  "tell.d16": "It asks for the way to the present state.",
+  "limits.i1": "What goes wrong? Tap one. Then tap the check mark.",
+  "limits.i1.why": "Speakers today do not use the old sense.",
+  "limits.i2": "What does the study not claim? Tap one. Then tap the check mark.",
+  "limits.i2.why": "A snapshot is silent about before and after.",
+  "limits.i3": "Which reply is best? Tap one. Then tap the check mark.",
+  "limits.i3.why": "To see how parts fit, you hold the time still for a while.",
+  "limits.i4": "Is it still synchronic? Tap one. Then tap the check mark.",
+  "limits.i4.why": "A snapshot can show pulls in different directions.",
+  "limits.i5": "Which word is not shown? Tap one. Then tap the check mark.",
+  "limits.i5.why": "Change is shown. Better needs a judge.",
+  "limits.i6": "What does the example show? Tap one. Then tap the check mark.",
+  "limits.i6.why": "Both are worth knowing, and they answer different questions.",
+  "limits.i7": "What do you still not know? Tap one. Then tap the check mark.",
+  "limits.i7.why": "A history does not tell how things work now.",
+  "limits.i8": "Which answer is right? Tap one. Then tap the check mark.",
+  "limits.i8.why": "The two questions are “How did it start?” and “What does it mean to her?”",
+  "limits.i9": "What does it need to be a study of change? Tap one. Then tap the check mark.",
+  "limits.i9.why": "You can compare only what was noted in both.",
+  "limits.i10": "What decides whether her study is diachronic? Tap one. Then tap the check mark.",
+  "limits.i10.why": "Who greets whom now is a question about one time.",
+  "limits.i11": "Which question can the map alone answer? Tap one. Then tap the check mark.",
+  "limits.i11.why": "One map, one time.",
+  "limits.i12": "Which question can the two maps answer? Tap one. Then tap the check mark.",
+  "limits.i12.why": "Two times show that something changed, not why.",
+  "limits.i13": "What may you say from this alone? Tap one. Then tap the check mark.",
+  "limits.i13.why": "Order in time is not yet a cause.",
+  "limits.i14": "What should the guide do first? Tap one. Then tap the check mark.",
+  "limits.i14.why": "People do not keep up a rite for its age alone.",
+  "limits.i15": "What kind of error is it? Tap one. Then tap the check mark.",
+  "limits.i15.why": "Following change is fine. A fixed goal is not.",
+  "limits.i16": "Why is it synchronic? Tap one. Then tap the check mark.",
+  "limits.i16.why": "The past can be a snapshot as well.",
+  "limits.i17": "Why is it diachronic? Tap one. Then tap the check mark.",
+  "limits.i17.why": "Even a short span is through time.",
+  "limits.i18": "What would turn it into a study of change? Tap one. Then tap the check mark.",
+  "limits.i18.why": "The same place at another time. A second place would compare places.",
+  "limits.i19": "Which kind is it? Tap one. Then tap the check mark.",
+  "limits.i19.why": "Two places are not two times.",
+  "limits.i20": "Which one can show how the sounds moved? Tap one. Then tap the check mark.",
+  "limits.i20.why": "It takes at least two times to see a change.",
+  "limits.i21": "What explains why red works? Tap one. Then tap the check mark.",
+  "limits.i21.why": "The railway story tells why red and not blue. It works because all share it.",
+  "limits.i22": "How do the two fit? Tap one. Then tap the check mark.",
+  "limits.i22.why": "Both are partial. India's constitution bans discrimination by caste, and many people there fight against it.",
+  "limits.i23": "Which question fits the row best? Tap one. Then tap the check mark.",
+  "limits.i23.why": "A row through time.",
+  "limits.i24": "Which question fits it best? Tap one. Then tap the check mark.",
+  "limits.i24.why": "One room, one day: parts side by side.",
+  "limits.i25": "What now? Tap one. Then tap the check mark.",
+  "limits.i25.why": "The word today does not settle it.",
+  "limits.i26": "What is this a warning about? Tap one. Then tap the check mark.",
+  "limits.i26.why": "Use sources from the time itself as well.",
+  "limits.i27": "Which plan is best? Tap one. Then tap the check mark.",
+  "limits.i27.why": "The question is about a change, so two times are needed.",
+  "limits.i28": "Which plan is best? Tap one. Then tap the check mark.",
+  "limits.i28.why": "For tonight a snapshot is what helps.",
+  "limits.i29": "What do you have? Tap one. Then tap the check mark.",
+  "limits.i29.why": "The film begins when you say what stayed and what changed.",
+  "limits.i30": "Which reply is best? Tap one. Then tap the check mark.",
+  "limits.i30.why": "Choose the tool after you have the question."
+ }
+}

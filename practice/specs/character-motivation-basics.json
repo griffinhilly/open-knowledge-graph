@@ -1,0 +1,949 @@
+{
+ "topic": "character-motivation-basics",
+ "learner": "self",
+ "understand": {
+  "why": "motivation is what moves a character to act: a wish, a fear, a duty, a value",
+  "whole": "a good explanation fits everything the character does and says, not only one thing",
+  "test": "a claim about a reason can be tested: some details support it, some speak against it, some have nothing to do with it",
+  "price": "what a character gives up shows what matters more",
+  "many": "a character can want two things that do not go together",
+  "open": "sometimes the text leaves the reason open; then say which reasons fit and which do not"
+ },
+ "can": {
+  "fits": {
+   "claim": "recognize",
+   "does": "chooses the reason that fits all the details"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "says whether a new detail supports a claimed reason, speaks against it or does not touch it; here a wrong explanation meets its counterexample"
+  },
+  "price": {
+   "claim": "transfer",
+   "does": "finds out what a character values by raising the price"
+  },
+  "hidden": {
+   "claim": "produce",
+   "does": "writes a scene in which the said reason is not the real one"
+  }
+ },
+ "errors": {
+  "fits-one-detail": {
+   "looks": "chooses a reason that explains only one detail",
+   "suggests": "may have stopped at the first clue",
+   "next": "go through the details one by one: does the reason explain each?"
+  },
+  "takes-the-words": {
+   "looks": "believes what the character says, against what the character does",
+   "suggests": "may not have set the words beside the deeds",
+   "next": "what would somebody do who really wanted that?"
+  },
+  "not-in-the-text": {
+   "looks": "chooses a reason for which there is no sign",
+   "suggests": "may think of what people usually want",
+   "next": "which words would you point to?"
+  },
+  "support-for-against": {
+   "looks": "takes a detail that speaks against the claim for one that supports it, or the other way round",
+   "suggests": "may go by the topic of the detail, not by what it shows",
+   "next": "suppose the claim is true: would you expect this detail?"
+  },
+  "sees-a-link-everywhere": {
+   "looks": "thinks a detail bears on the claim though it does not",
+   "suggests": "the detail stands next to the person, and that feels like a link",
+   "next": "would the claim be more or less likely without this detail? if not, it does not count"
+  },
+  "misses-the-bearing": {
+   "looks": "thinks a detail has nothing to do with the claim though it has",
+   "suggests": "may need one more step of thinking",
+   "next": "what would this person do if the claim were true?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-reason-that-fits-it-all",
+   "can": "fits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fits",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Nadia tells everyone she loves the new house. Each evening she takes the bus back to her old street and sits on the wall there.",
+      "a": "she misses the old place",
+      "no": {
+       "she likes the new house": "takes-the-words",
+       "she enjoys riding on a bus": "fits-one-detail"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Eli offers to carry the old man’s bags. He looks at the name tag, writes the name down around the corner, and never comes again.",
+      "a": "he wants to find out who the man is",
+      "no": {
+       "he wants to help the man with the bags": "takes-the-words",
+       "he needs money for a trip he has planned": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ruth lets her brother win at chess, but only on the days when he comes home silent.",
+      "a": "she wants to cheer him up",
+      "no": {
+       "she is a weak chess player": "fits-one-detail",
+       "she wants him to owe her something": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The baker gives the boy yesterday’s bread for free. He does it when no one is looking, and he growls if the boy says thank you.",
+      "a": "he does not want to be caught being kind",
+      "no": {
+       "he wants to get rid of old bread that nobody buys": "fits-one-detail",
+       "he cannot stand the boy": "takes-the-words"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Hana trains before sunrise. On her wall hangs a photo of the runner who beat her by a step, and she has turned it so that she sees it from the bed.",
+      "a": "she wants to beat that runner",
+      "no": {
+       "she likes the quiet of the morning": "fits-one-detail",
+       "she admires good photographs of runners": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Tom says he has lost the letter. He says it before anyone asks, and he pats his jacket while he speaks.",
+      "a": "he wants to hide what it says",
+      "no": {
+       "he wants help finding the letter": "takes-the-words",
+       "he is worried that they think him untidy": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Old Mrs. Kaya complains about the noisy children under her window. In winter, when they stay away, she leaves the window open and listens.",
+      "a": "she likes hearing the children",
+      "no": {
+       "she wants to have silence": "takes-the-words",
+       "she needs a lot of fresh air": "fits-one-detail"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Jonas joins the choir in March. He cannot sing. He always stands where he can see the door through which Mira comes in.",
+      "a": "he hopes to be near Mira",
+      "no": {
+       "he wants to learn to sing": "fits-one-detail",
+       "he was sent there by his music teacher": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The captain reads the storm warning aloud, laughs, and folds the paper very small. Then he checks every rope himself, twice.",
+      "a": "he is afraid and does not show it",
+      "no": {
+       "he does not believe the warning, not one word": "takes-the-words",
+       "he does not trust the man who made the ropes": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ana returns the wallet with all the money in it. She asks that her name should not be in the paper.",
+      "a": "she thinks it was simply right",
+      "no": {
+       "she hopes to become famous for it": "not-in-the-text",
+       "she did not see the money": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Viktor gives a long speech about how little prizes mean. During it he moves the vase so that everybody can see the cup behind it.",
+      "a": "he is proud of the cup",
+      "no": {
+       "he thinks little of prizes": "takes-the-words",
+       "he does not like the vase": "fits-one-detail"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Leyla does her cousin’s homework for a week. After that she asks to borrow the red bicycle, and not before.",
+      "a": "she wants something in return",
+      "no": {
+       "she finds the homework great fun": "not-in-the-text",
+       "her cousin is ill that week": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Marco walks the long way to school, past the bakery, the park and the bridge. When the dog on Mill Street died, he took the short way again.",
+      "a": "he was avoiding the dog",
+      "no": {
+       "he likes to walk in the park": "fits-one-detail",
+       "he buys bread every morning": "fits-one-detail"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Every spring the widow plants two rows of peas. She does not eat peas. Her neighbor’s late husband was the one who loved them, and the neighbor comes over to pick.",
+      "a": "she does it for the neighbor",
+      "no": {
+       "she likes the taste of fresh peas": "not-in-the-text",
+       "she wants to sell the peas at the market": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Sam votes against the trip. “Too expensive,” he says. Later he asks, very quietly, whether the boat has railings.",
+      "a": "he is afraid of the boat",
+      "no": {
+       "he wants to save his money": "takes-the-words",
+       "he would like a longer trip on the boat": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The prince refuses the crown, then stays up all night drawing plans for schools, wells and roads.",
+      "a": "he cares, but doubts he is fit to rule",
+      "no": {
+       "he does not care what becomes of the land": "takes-the-words",
+       "he wants to work as a painter": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Aisha tells the new girl where to sit, whom to avoid, and which stairs are quick. At her last school nobody had spoken to Aisha for a month.",
+      "a": "she wants to spare her what she went through",
+      "no": {
+       "she wants to be in charge of others": "fits-one-detail",
+       "she was told by a teacher to show her round": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ben practices his excuse in the mirror. Then he meets his grandmother, says one word of it and tells her everything.",
+      "a": "he cannot lie to her",
+      "no": {
+       "he has forgotten the excuse": "fits-one-detail",
+       "she saw him in front of the mirror": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The inventor burns her drawings the day after the general’s visit. She keeps the one of the bread oven.",
+      "a": "she does not want to help build weapons",
+      "no": {
+       "she is ashamed of drawings that turned out badly": "fits-one-detail",
+       "she needs to heat her workshop": "fits-one-detail"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Farid leaves the last page of the book unread. He has done that with every book by this writer since the news of her death.",
+      "a": "he does not want it to be over",
+      "no": {
+       "he finds her books long and boring": "fits-one-detail",
+       "he already knows the ending": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Each night the guard leaves the side gate unlocked for ten minutes. At that time his daughter comes home from her job across the river.",
+      "a": "he wants her to get in safely",
+      "no": {
+       "he is careless with keys and forgets the gate": "fits-one-detail",
+       "he plans to help thieves": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Grandpa says the hill has grown steeper. He stops at each bench and tells a story about it, and he talks until his breath is back.",
+      "a": "he does not want his weakness noticed",
+      "no": {
+       "he wants to teach the others some history": "fits-one-detail",
+       "he thinks that hills can grow": "takes-the-words"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Paula sells her guitar on Monday. On Tuesday her sister’s school trip, long unpaid, is paid.",
+      "a": "she gave it up for her sister",
+      "no": {
+       "she has lost all interest in music": "not-in-the-text",
+       "she wants a better guitar": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The twins swear they did not plan it. They wear the same scarf, bought in two different towns, and neither will take hers off.",
+      "a": "neither wants to be the one who gives way",
+      "no": {
+       "they wanted to look alike and planned it for weeks": "fits-one-detail",
+       "they feel cold indoors": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The clerk stamps the paper without reading it. He has seen the woman’s worn shoes and the word refused on her other three papers.",
+      "a": "he wants to let her through",
+      "no": {
+       "he is bored by reading": "fits-one-detail",
+       "he cannot read well": "fits-one-detail"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Kim laughs louder than anyone at the joke about dropouts. On the way home she counts the weeks she has missed.",
+      "a": "she is afraid of being found out",
+      "no": {
+       "she thinks the joke is very good": "takes-the-words",
+       "she wants to leave school early like her friends": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Oscar repairs the neighbor’s fence at night. He is the one who had backed the truck into it.",
+      "a": "he wants to make up for the damage",
+      "no": {
+       "he likes to work after dark": "fits-one-detail",
+       "he wants to be paid for it": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The queen invites her rival to sit beside her at dinner. She has the seats changed so that the rival faces no one else all evening.",
+      "a": "she wants to keep an eye on her",
+      "no": {
+       "she wants to honor a friend": "takes-the-words",
+       "she has too few chairs": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Ivo asks the teacher for harder problems. When he solves one, he slides the sheet a little toward the desk where his father’s old class photo hangs.",
+      "a": "he wants his father’s respect",
+      "no": {
+       "he wants to finish school sooner": "not-in-the-text",
+       "he finds the easy ones dull": "fits-one-detail"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Dora waters the plastic plant in the hall. She knows it is plastic. Her roommate, who gave it to her, does not know that she knows.",
+      "a": "she wants to spare her roommate’s feelings",
+      "no": {
+       "she thinks that the plant is real": "takes-the-words",
+       "she wants to clean the dust off its leaves": "fits-one-detail"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The mountain guide turns back an hour below the top. The guests shout at him. That night he says only: “My brother went on.”",
+      "a": "he will not take a risk that cost him his brother",
+      "no": {
+       "he is too tired to climb for another hour": "fits-one-detail",
+       "he is angry at the guests": "not-in-the-text"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Rosa applauds the winner longest of all. In her pocket she has crushed the speech she had written for herself.",
+      "a": "she hides how much she had hoped to win",
+      "no": {
+       "she never cared about the prize in the first place": "takes-the-words",
+       "she wants to be the winner’s friend": "not-in-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "for-against-or-beside-the-point",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "test",
+    "groups": {
+     "s": "it supports the claim",
+     "a": "it speaks against the claim",
+     "n": "it does not touch the claim"
+    },
+    "items": [
+     {
+      "t": "Claim: Mia saves money because she wants to visit her father.\nDetail: a train timetable hangs over her bed.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Claim: Mia saves money because she wants to visit her father.\nDetail: she sends his ticket back.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Claim: Mia saves money because she wants to visit her father.\nDetail: she keeps the coins in a blue tin.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Claim: the farmer hates the railroad.\nDetail: he moves a fence at night to block the surveyors.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Claim: the farmer hates the railroad.\nDetail: he bought shares in the railroad last week.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Claim: the farmer hates the railroad.\nDetail: his farm has forty cows.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Claim: Tariq quit the team out of pride.\nDetail: he quit an hour after being told to sit on the bench.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Claim: Tariq quit the team out of pride.\nDetail: a week before, he had asked to be left out so as to care for his mother.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Claim: Tariq quit the team out of pride.\nDetail: the team plays in yellow.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Claim: the maid steals the spoon to help someone.\nDetail: the same day a doctor’s bill in her brother’s name is paid.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Claim: the maid steals the spoon to help someone.\nDetail: she wears a new silk scarf the next day and tells no one where it is from.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Claim: the maid steals the spoon to help someone.\nDetail: the spoon was a wedding present.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Claim: Lars wants to be forgiven.\nDetail: he stands in the rain outside the door until the light goes out.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Claim: Lars wants to be forgiven.\nDetail: he tells the story at dinner and makes her look foolish again.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Claim: Lars wants to be forgiven.\nDetail: the house has a green door.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Claim: the queen fears her brother.\nDetail: she has his food brought in first and watches him eat it.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Claim: the queen fears her brother.\nDetail: she gives him command of her own guard.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Claim: the queen fears her brother.\nDetail: he was born in the same month as she was.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Claim: Bo learns the violin only to please his aunt.\nDetail: he stops practicing the day she moves away.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Claim: Bo learns the violin only to please his aunt.\nDetail: at night he plays on, when nobody can hear him.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Claim: Bo learns the violin only to please his aunt.\nDetail: the violin is older than the house.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Claim: the detective suspects the gardener.\nDetail: she asks three people when the gardener came home.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Claim: the detective suspects the gardener.\nDetail: she leaves him alone with the only proof.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Claim: the detective suspects the gardener.\nDetail: the garden is famous for its roses.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Claim: Jun wants to leave the village.\nDetail: he has learned the language spoken across the border.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Claim: Jun wants to leave the village.\nDetail: he plants a tree that will bear fruit in ten years and builds a bench beside it.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Claim: Jun wants to leave the village.\nDetail: the village has one church and two wells.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Claim: Edda keeps the secret out of loyalty.\nDetail: she is offered a job for telling it, and turns the job down.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Claim: Edda keeps the secret out of loyalty.\nDetail: she writes to the owner and asks what her silence is worth.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Claim: Edda keeps the secret out of loyalty.\nDetail: she heard the secret on a Thursday.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Claim: the clown is lonely.\nDetail: after the show he sets the table for two and eats alone.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Claim: the clown is lonely.\nDetail: he has to hide in the wagon to get one hour without visitors.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Claim: the clown is lonely.\nDetail: his shoes are three sizes too big.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Claim: Pia ran into the smoke to save the dog.\nDetail: she called its name the whole way.",
+      "g": "s",
+      "e": {
+       "a": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Claim: Pia ran into the smoke to save the dog.\nDetail: she knew that the dog was at the neighbor’s house.",
+      "g": "a",
+      "e": {
+       "s": "support-for-against",
+       "n": "misses-the-bearing"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Claim: Pia ran into the smoke to save the dog.\nDetail: the dog has one white ear.",
+      "g": "n",
+      "e": {
+       "s": "sees-a-link-everywhere",
+       "a": "sees-a-link-everywhere"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raise-the-price",
+   "can": "price",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a girl who says that winning the race is everything",
+      "a": "her shoe breaks: she could borrow one and be late for dinner",
+      "b": "she could win if she kept silent about a wrong measurement",
+      "c": "her friend falls beside her, ten steps before the end"
+     },
+     {
+      "p": "a cook who says that he never gives his recipe away",
+      "a": "a guest offers him a good meal for it",
+      "b": "a newspaper offers to print his name in large letters",
+      "c": "his old teacher is ill and wants to taste the dish once more; a neighbor could cook it"
+     },
+     {
+      "p": "a boy who says that he does not care what the others think",
+      "a": "he is asked to wear a silly hat for a day",
+      "b": "he hears them laugh, and does not know at what",
+      "c": "he may join them if he stops greeting the new boy"
+     },
+     {
+      "p": "a mayor who says that the truth matters most",
+      "a": "a small mistake in a speech could be corrected or left",
+      "b": "the correction would cost the town festival a sponsor",
+      "c": "the truth would show that the mayor’s own brother built the bridge badly"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a character: {p}",
+   "ask": "first price, small: {a} What does the character do? | second price, higher: {b} And now? | third price: {c} And now? | for each answer write one line: what does the character give up, and for what? | at which price does the said wish give way? what stands behind it? | write one sentence: “What this character really holds on to is ...” | with a partner: each decides alone, then compare; two different answers can both be good if each fits all three choices",
+   "watch": [
+    {
+     "see": "the character does the noble thing each time",
+     "means": "that is possible, but nothing has been tested yet",
+     "next": "raise the price until it hurts"
+    },
+    {
+     "see": "the third answer does not fit the first two",
+     "means": "maybe the person has two wishes",
+     "next": "name both, and say which one wins, and when"
+    },
+    {
+     "see": "you answer for yourself",
+     "means": "easy to do",
+     "next": "what do you know about this person that is not true of you?"
+    },
+    {
+     "see": "you cannot decide",
+     "means": "then the two wishes weigh nearly the same: a good place for a story",
+     "next": "write the moment before the choice"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-reasons-in-one-scene",
+   "can": "hidden",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a man comes to return a ladder",
+      "r": "he wants to know whether his neighbors have heard about his job"
+     },
+     {
+      "w": "a girl offers to walk her sister to the station",
+      "r": "she hopes that the train will be missed"
+     },
+     {
+      "w": "a boy asks his uncle about the war medal",
+      "r": "he wants to know why his uncle left the family for a year"
+     },
+     {
+      "w": "a woman wants to buy an old clock",
+      "r": "she thinks it was once stolen from her house"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "what the person says: {w} | what the person really wants, and does not say: {r}",
+   "ask": "write ten to fifteen lines | the real reason is never named; let it show in three places: in something the person looks at, in a question that comes too early or too late, and in when the person leaves | put it away for an hour, then underline your three places | read it to a partner without the second line, and ask: what does this person want? which words told you? | alone: cover the task and ask yourself whether a stranger could find the reason in your text",
+   "watch": [
+    {
+     "see": "the reader finds the reason at once",
+     "means": "one place may say too much",
+     "next": "take that one out and see whether the other two are enough"
+    },
+    {
+     "see": "the reader finds quite another reason",
+     "means": "maybe your text supports it too",
+     "next": "go through the three places: do they fit both? sharpen one"
+    },
+    {
+     "see": "a sentence says: “secretly he wanted”",
+     "means": "that tells it",
+     "next": "give him something to do instead"
+    },
+    {
+     "see": "the other person in the scene notices something",
+     "means": "a strong move",
+     "next": "let that show too, in what is not said"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "working out feelings from clues": "inference page and the finished pages for younger readers",
+  "how a character changes": "character development page",
+  "two characters who want different things": "conflict pages"
+ },
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5547909/",
+  "https://www-archiv.fdm.uni-hamburg.de/lhn/node/41.html",
+  "https://www.nfer.ac.uk/assessment-hub/a-closer-focus-inference/ (summary only)"
+ ],
+ "lines": {
+  "fits.i1": "which reason fits everything in the text?",
+  "fits.i1.why": "the evenings on the old wall do not fit with loving the new house, and a bus ride alone does not explain the wall",
+  "fits.i2": "which reason fits everything in the text?",
+  "fits.i2.why": "writing down the name is what he came for; helping does not explain it",
+  "fits.i3": "which reason fits everything in the text?",
+  "fits.i3.why": "She does it only on the days when he is silent, and that pattern gives the reason.",
+  "fits.i4": "which reason fits everything in the text?",
+  "fits.i4.why": "the secrecy and the growl fit with a kindness he hides",
+  "fits.i5": "which reason fits everything in the text?",
+  "fits.i5.why": "the photo she sees first each day gives the reason for the early training",
+  "fits.i6": "which reason fits everything in the text?",
+  "fits.i6.why": "he brings it up himself and touches the jacket: the letter is there",
+  "fits.i7": "which reason fits everything in the text?",
+  "fits.i7.why": "She opens a window in winter just to listen for them.",
+  "fits.i8": "which reason fits everything in the text?",
+  "fits.i8.why": "the place he chooses is about the door, not about the music",
+  "fits.i9": "which reason fits everything in the text?",
+  "fits.i9.why": "he laughs, but his hands prepare for the storm",
+  "fits.i10": "which reason fits everything in the text?",
+  "fits.i10.why": "she wants neither the money nor the praise",
+  "fits.i11": "which reason fits everything in the text?",
+  "fits.i11.why": "the hand shows the cup while the mouth plays it down",
+  "fits.i12": "which reason fits everything in the text?",
+  "fits.i12.why": "She asks only when her cousin owes her something.",
+  "fits.i13": "which reason fits everything in the text?",
+  "fits.i13.why": "once the dog is gone, the detour stops",
+  "fits.i14": "which reason fits everything in the text?",
+  "fits.i14.why": "she does not eat them, and the neighbor does the picking",
+  "fits.i15": "which reason fits everything in the text?",
+  "fits.i15.why": "the quiet question shows what is on his mind",
+  "fits.i16": "which reason fits everything in the text?",
+  "fits.i16.why": "nobody plans wells all night for a land that means nothing to him; still he refuses",
+  "fits.i17": "which reason fits everything in the text?",
+  "fits.i17.why": "the last sentence gives the reason for the first",
+  "fits.i18": "which reason fits everything in the text?",
+  "fits.i18.why": "he had it ready; in front of her it falls apart",
+  "fits.i19": "which reason fits everything in the text?",
+  "fits.i19.why": "the visitor is a general, and only the harmless drawing survives",
+  "fits.i20": "which reason fits everything in the text?",
+  "fits.i20.why": "There will be no more of her books, so he keeps one page back each time.",
+  "fits.i21": "which reason fits everything in the text?",
+  "fits.i21.why": "the ten minutes match her way home",
+  "fits.i22": "which reason fits everything in the text?",
+  "fits.i22.why": "the stories last exactly as long as he needs to breathe",
+  "fits.i23": "which reason fits everything in the text?",
+  "fits.i23.why": "the money turns up where the sister needed it",
+  "fits.i24": "which reason fits everything in the text?",
+  "fits.i24.why": "they had no plan, and still neither of them gives in",
+  "fits.i25": "which reason fits everything in the text?",
+  "fits.i25.why": "he did look closely, at the shoes and at the refusals",
+  "fits.i26": "which reason fits everything in the text?",
+  "fits.i26.why": "the counting shows that the joke is about her",
+  "fits.i27": "which reason fits everything in the text?",
+  "fits.i27.why": "he broke it; the night keeps it from coming out",
+  "fits.i28": "which reason fits everything in the text?",
+  "fits.i28.why": "The seats are arranged so that the rival can talk to nobody but the queen.",
+  "fits.i29": "which reason fits everything in the text?",
+  "fits.i29.why": "he shows the solved sheet to the photo",
+  "fits.i30": "which reason fits everything in the text?",
+  "fits.i30.why": "she knows the truth, and she plays along",
+  "fits.i31": "which reason fits everything in the text?",
+  "fits.i31.why": "one sentence explains the turning back",
+  "fits.i32": "which reason fits everything in the text?",
+  "fits.i32.why": "a speech in the pocket, crushed, tells what the hands do not",
+  "test.w1": "the timetable fits a planned visit",
+  "test.w2": "whoever wants to visit does not send the ticket back",
+  "test.w3": "What the coins are kept in says nothing about the reason for saving.",
+  "test.w4": "he acts against it, and in secret",
+  "test.w5": "shares pay if the railroad does well",
+  "test.w6": "many farmers have cows, for or against railroads",
+  "test.w7": "being put on the bench can hurt pride, and the time fits",
+  "test.w8": "there was another reason, and an earlier one",
+  "test.w9": "the color has nothing to do with his leaving",
+  "test.w10": "the money went to somebody else",
+  "test.w11": "the money seems to have gone to herself",
+  "test.w12": "that tells about the spoon, not about her reason",
+  "test.w13": "he waits for her although it costs him something",
+  "test.w14": "he does the same thing once more",
+  "test.w15": "the door tells nothing about his wish",
+  "test.w16": "she expects that something may be wrong with the food",
+  "test.w17": "nobody puts her life into the hands of a man she fears",
+  "test.w18": "The month of his birth shows neither fear nor trust.",
+  "test.w19": "without her the reason is gone",
+  "test.w20": "nobody hears it, so it is not for somebody",
+  "test.w21": "how old it is does not say why he plays",
+  "test.w22": "she checks where he was",
+  "test.w23": "a suspect would not be left alone with it",
+  "test.w24": "roses do not show whom she suspects",
+  "test.w25": "he prepares for life elsewhere",
+  "test.w26": "he makes plans for staying",
+  "test.w27": "that describes the village, not his wish",
+  "test.w28": "she pays a price for her silence",
+  "test.w29": "she wants to sell her silence",
+  "test.w30": "the day does not matter for the reason",
+  "test.w31": "The second plate shows that he wishes for company.",
+  "test.w32": "he has more company than he wants",
+  "test.w33": "clowns wear big shoes, lonely or not",
+  "test.w34": "she was looking for the dog",
+  "test.w35": "she knew that it was safe, so there was another reason",
+  "test.w36": "the ear tells nothing about why she ran",
+  "test": "a claim about a character, and one more detail: what does the detail do to the claim?",
+  "test.s": "you would expect this detail if the claim were true",
+  "test.a": "you would not expect this detail if the claim were true",
+  "test.n": "the claim is as likely with this detail as without it"
+ }
+}

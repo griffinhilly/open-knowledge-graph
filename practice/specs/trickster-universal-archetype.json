@@ -1,0 +1,848 @@
+{
+ "topic": "trickster-universal-archetype",
+ "learner": "self",
+ "jobs": {
+  "who-has-the-gain": "the double nature of tricks, on new scenes",
+  "all-some-or-none": "counterexample to “all tricksters”",
+  "defend-and-accuse": "argue two sides",
+  "test-the-label": "new use: test the label on a figure; find the error"
+ },
+ "understand": {
+  "what": "a trickster is a figure who gets on by tricks and breaks rules; “trickster” is a word made by scholars, not by the peoples who tell the stories",
+  "both": "a trickster can be clever and foolish, helpful and harmful, sometimes in one story",
+  "own": "Anansi, Raven, Hermes and Loki each belong to their own people and stories, and they differ a lot",
+  "claim": "that every people has a trickster is a claim, not a fact; a wide word finds a lot",
+  "respect": "some of these stories belong to clans or are sacred; say whose story it is, and do not call it a joke"
+ },
+ "can": {
+  "gain": {
+   "claim": "recognize",
+   "does": "tells how a trick ends and for whom"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "tests a statement about tricksters on four figures"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "speaks for and against a trickster with reasons"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "tests whether a label fits a figure and what it hides"
+  }
+ },
+ "errors": {
+  "sees-gain-for-the-trickster": {
+   "looks": "says the trickster gets what he wants",
+   "suggests": "he may have it only for a moment",
+   "next": "read the last thing that happens"
+  },
+  "sees-the-trick-turn": {
+   "looks": "says the trick turns against him",
+   "suggests": "he may be in danger and still come out well",
+   "next": "ask: is he worse off at the end than before?"
+  },
+  "sees-gain-for-others": {
+   "looks": "says others gain by it",
+   "suggests": "others may be there without getting anything",
+   "next": "ask: what do they have now that they did not have before?"
+  },
+  "makes-a-rule-of-one": {
+   "looks": "says it holds for all four",
+   "suggests": "one or two come to mind at once",
+   "next": "go through the four and look for the one that breaks it"
+  },
+  "gives-up-the-common-part": {
+   "looks": "says it holds for some only",
+   "suggests": "you may expect no common ground, or no gap",
+   "next": "name the one that breaks it; if there is none, it holds for all"
+  },
+  "overlooks-one": {
+   "looks": "says none of them has it",
+   "suggests": "one of the four may have it",
+   "next": "go through the four one by one"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-has-the-gain",
+   "can": "gain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gain",
+    "groups": {
+     "t": "the trickster gets what he wants",
+     "b": "the trick turns against him",
+     "o": "others gain by it"
+    },
+    "items": [
+     {
+      "t": "A crow opens her beak to sing, and the fox walks off with the cheese.",
+      "g": "t",
+      "e": {
+       "b": "sees-the-trick-turn",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Please do not throw me into the thorns!” begs Br’er Rabbit. They do, and he is at home there.",
+      "g": "t",
+      "e": {
+       "b": "sees-the-trick-turn",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Hermes, one day old, gives Apollo a lyre and may keep the stolen cattle.",
+      "g": "t",
+      "e": {
+       "b": "sees-the-trick-turn",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The hare tells the lion that a rival sits in the well. The lion jumps in, and the hare walks home.",
+      "g": "t",
+      "e": {
+       "b": "sees-the-trick-turn",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“It is raining!” Anansi calls to the hornets, and offers them a dry gourd. He shuts it: one more part of his price is paid.",
+      "g": "t",
+      "e": {
+       "b": "sees-the-trick-turn",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“Whom do you believe, the donkey or me?” asks Nasreddin, and he does not have to lend the donkey.",
+      "g": "t",
+      "e": {
+       "b": "sees-the-trick-turn",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The beggar sells the innkeeper a “soup stone” and eats well for a week.",
+      "g": "t",
+      "e": {
+       "b": "sees-the-trick-turn",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A monkey on a crocodile’s back says that his heart is at home in the tree. So he gets back to land.",
+      "g": "t",
+      "e": {
+       "b": "sees-the-trick-turn",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The cat puts on glasses, reads out a false will, and moves into the big house.",
+      "g": "t",
+      "e": {
+       "b": "sees-the-trick-turn",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "He sells his only mirror as a window to a house where the sun always shines, and keeps the coins.",
+      "g": "t",
+      "e": {
+       "b": "sees-the-trick-turn",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Anansi hides hot beans under his hat. Soon he has to throw off hat and beans before everybody.",
+      "g": "b",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A fox talks a stork into a silly dinner and later sits hungry before a tall jar.",
+      "g": "b",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Anansi wants to hang all wisdom in a tree; his son knows better how to climb, and the pot breaks.",
+      "g": "b",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Loki’s part in the death of Baldr comes out. The gods hunt him down and bind him.",
+      "g": "b",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A donkey in a lion’s skin enjoys the fear of all, until it brays.",
+      "g": "b",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "He sells his neighbor a blind horse; in the evening his own father has bought it back.",
+      "g": "b",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A boy cries “Fire!” to clear the bench. Everybody runs, even the man who was bringing his ice cream.",
+      "g": "b",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "To be taken for a guest, the jackal dyes his fur blue. When the others howl, he howls too.",
+      "g": "b",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The thief paints footprints that lead to the river, and falls in while painting the last one.",
+      "g": "b",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“There is peace now!” calls the fox. “Good, here come the dogs to hear of it,” says the rooster. The fox runs.",
+      "g": "b",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "o": "sees-gain-for-others"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Raven flies off with the box of daylight and breaks it open. Since then there is day in the world.",
+      "g": "o",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "b": "sees-the-trick-turn"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Māui and his brothers catch the sun with ropes and make it go slowly: now the days are long enough for work.",
+      "g": "o",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "b": "sees-the-trick-turn"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "In stories from several peoples of western North America, Coyote gets fire from those who kept it for themselves.",
+      "g": "o",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "b": "sees-the-trick-turn"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The pot breaks, rain washes the wisdom into the rivers, and everybody gets a little.",
+      "g": "o",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "b": "sees-the-trick-turn"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A girl tells the tax collector that the plague is in the village. He turns round, and the grain stays.",
+      "g": "o",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "b": "sees-the-trick-turn"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "He swaps the king’s list for a cooking recipe, and forty prisoners go free.",
+      "g": "o",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "b": "sees-the-trick-turn"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A fool sells the rich man a “rain drum”. With the money the village digs a well.",
+      "g": "o",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "b": "sees-the-trick-turn"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The jester makes the king laugh until he signs the peace.",
+      "g": "o",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "b": "sees-the-trick-turn"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "She bets the giant that he cannot carry the hill away. He carries it, and the valley has sun.",
+      "g": "o",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "b": "sees-the-trick-turn"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "She tricks the storm into a jar, and all the boats can go out again.",
+      "g": "o",
+      "e": {
+       "t": "sees-gain-for-the-trickster",
+       "b": "sees-the-trick-turn"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "all-some-or-none",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "groups": {
+     "a": "in all four",
+     "s": "in some, not in all",
+     "n": "in none"
+    },
+    "items": [
+     {
+      "t": "Somebody is deceived.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-common-part",
+       "n": "overlooks-one"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A weaker one gets the better of a stronger one.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-common-part",
+       "n": "overlooks-one"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A male figure plays the trick.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-common-part",
+       "n": "overlooks-one"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Wit does more than muscle.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-common-part",
+       "n": "overlooks-one"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "More than human powers take part.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-common-part",
+       "n": "overlooks-one"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The story is older than its written form.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-common-part",
+       "n": "overlooks-one"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The trick works, at least for the moment.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-common-part",
+       "n": "overlooks-one"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "There is something that the trickster wants or needs badly.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-common-part",
+       "n": "overlooks-one"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The trickster does more than talk: he carries out a plan.",
+      "g": "a",
+      "e": {
+       "s": "gives-up-the-common-part",
+       "n": "overlooks-one"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The hero is a god.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "n": "overlooks-one"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "He changes his shape.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "n": "overlooks-one"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Somebody asks a price, and he pays it.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "n": "overlooks-one"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "He is a baby at the time of the trick.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "n": "overlooks-one"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "People have something good from it to this day.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "n": "overlooks-one"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Music plays a part.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "n": "overlooks-one"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "He acts because others threaten him.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "n": "overlooks-one"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "He steals.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "n": "overlooks-one"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A close relative helps him with good advice.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "n": "overlooks-one"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A horse is in the story.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "n": "overlooks-one"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The one who is deceived is a god.",
+      "g": "s",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "n": "overlooks-one"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "In the end he is sorry and promises never to do it again.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "s": "gives-up-the-common-part"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The trickster is a woman.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "s": "gives-up-the-common-part"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "He wins by a fair fight with a sword.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "s": "gives-up-the-common-part"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "We know the name of the person who made up the story.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "s": "gives-up-the-common-part"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "He gives up as soon as the first difficulty comes.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "s": "gives-up-the-common-part"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "He does it because a school or a law has taught him to.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "s": "gives-up-the-common-part"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Everybody knows about the trick from the beginning.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "s": "gives-up-the-common-part"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "He becomes king of all the gods.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "s": "gives-up-the-common-part"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "He warns the other one honestly beforehand.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "s": "gives-up-the-common-part"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "An army helps him.",
+      "g": "n",
+      "e": {
+       "a": "makes-a-rule-of-one",
+       "s": "gives-up-the-common-part"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "defend-and-accuse",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "Raven, as the Tsimshian writer Henry W. Tate wrote it down: a chief kept the daylight in his house; Raven let himself be born there as a child, cried for the box of daylight and flew away with it",
+      "a": "he deceived a family that loved him",
+      "d": "the whole world was dark"
+     },
+     {
+      "f": "Hermes, in a Greek hymn: one day old, he stole Apollo’s cattle, made them walk backward so that the tracks were wrong, and denied everything",
+      "a": "he stole and lied",
+      "d": "he was a younger son with nothing; he made peace with a gift, the lyre"
+     },
+     {
+      "f": "Anansi, as Akan people in Ghana tell it: he caught a python, hornets, a leopard and a dwarf by tricks, to pay for Nyame’s stories",
+      "a": "the creatures had done nothing to him",
+      "d": "he was small, he kept the bargain, and all people have the stories"
+     },
+     {
+      "f": "Loki, in the Edda: he advised the gods to accept a builder’s bargain; when the builder was about to win, he lured the horse away",
+      "a": "he helped to break a promise",
+      "d": "the gods had threatened him, and the price would have been the sun, the moon and Freyja"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the case: {f}",
+   "ask": "write the accusation in 50 words; one point must be this: {a} | write the defense in 50 words; one point must be this: {d} | be the judge: who was harmed, who gained, what would a fair price be? | say in one sentence why listeners may like him all the same",
+   "watch": [
+    {
+     "see": "your judge only says good or bad",
+     "means": "that means one half of the figure is lost",
+     "next": "next, use both words in one sentence"
+    },
+    {
+     "see": "you call the story silly",
+     "means": "that means you forgot whose it is",
+     "next": "next, begin with “the Tsimshian tell” or “in a Greek hymn”"
+    },
+    {
+     "see": "your defense says that everybody does it",
+     "means": "that means it is an excuse, not a reason",
+     "next": "next, name what would have happened without the trick"
+    }
+   ],
+   "safety": "Raven stories can belong to a clan. Here only a printed one is used, in short. Do not make a play or a mask of it."
+  },
+  {
+   "id": "test-the-label",
+   "can": "test",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a figure from a film or a series",
+      "c": "He tells jokes, so he is a trickster.",
+      "k": "jokes are not tricks; ask whether he breaks a rule and gets on by it"
+     },
+     {
+      "w": "a figure from a tale of the place where you live",
+      "c": "Every people has a trickster, so this must be ours.",
+      "k": "that is a claim; you may also find that the label does not fit"
+     },
+     {
+      "w": "a person from the news or from history",
+      "c": "He cheated thousands, so he is a trickster like Anansi.",
+      "k": "a cheat who harms people is a cheat; tricksters live in stories, where nobody is really hurt"
+     },
+     {
+      "w": "a cartoon animal",
+      "c": "All cartoon rabbits come from Br’er Rabbit.",
+      "k": "perhaps some do; that needs dates and names, not just ears"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "choose: {w}",
+   "ask": "write three marks of a trickster in your own words | test your figure on each: yes, no, or only half | write what the label helps you see | write what it hides: what is special about this figure? | somebody says: “{c}” what is the mistake? | compare: {k}",
+   "watch": [
+    {
+     "see": "each mark is a yes at once",
+     "means": "that means your marks may be too wide",
+     "next": "next, test them on a figure who is surely no trickster"
+    },
+    {
+     "see": "your figure fits only half",
+     "means": "that means the label has edges",
+     "next": "next, keep the half and say so"
+    },
+    {
+     "see": "you wrote “like all tricksters”",
+     "means": "that means four figures have become all",
+     "next": "next, name the ones that you know"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Loki as a mare and what follows": "only “lured the horse away” is told",
+  "sacred and owned Raven stories": "one printed Tsimshian story in short, named as such; no others",
+  "why there are tricksters": "several theories, none proven; see archetype-universal-pattern"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Trickster",
+  "https://en.wikipedia.org/wiki/Anansi",
+  "https://en.wikipedia.org/wiki/Raven_Tales",
+  "https://en.wikipedia.org/wiki/Hermes",
+  "https://en.wikipedia.org/wiki/Loki",
+  "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm",
+  "https://en.wikipedia.org/wiki/Coyote_(mythology)",
+  "https://en.wikipedia.org/wiki/M%C4%81ui_(mythology)",
+  "https://en.wikipedia.org/wiki/Br%27er_Rabbit",
+  "https://archive.org/details/tsimshianmytholo00boas (F. Boas, Tsimshian Mythology, 1916, texts recorded by Henry W. Tate, pp. 60 to 62)"
+ ],
+ "lines": {
+  "gain": "who has the gain at the end of this trick?",
+  "gain.t": "he ends up better off, and nobody else is said to gain",
+  "gain.b": "he ends up worse off than before",
+  "gain.o": "people have something new or good afterward",
+  "gain.w1": "the fox has the cheese; she has nothing",
+  "gain.w2": "he is free, as he had planned",
+  "gain.w3": "he comes out of it with cattle and honor",
+  "gain.w4": "he has saved his own skin",
+  "gain.w5": "He needs the hornets for his bargain, and now he has them.",
+  "gain.w6": "he keeps what he wanted to keep",
+  "gain.w7": "he is fed, and the innkeeper has a stone",
+  "gain.w8": "he is safe through his trick",
+  "gain.w9": "the house is hers now",
+  "gain.w10": "he loses the meal and is ashamed",
+  "gain.w11": "he gets his own trick back",
+  "gain.w12": "the plan is ruined, and he looks foolish",
+  "gain.w13": "the trick costs him his freedom",
+  "gain.w14": "the voice gives it away, and it is driven off",
+  "gain.w15": "the family pays for the trick",
+  "gain.w16": "he has a bench and no ice cream, which he wanted most",
+  "gain.w17": "the howl gives him away, and he must flee",
+  "gain.w18": "his own trick makes him wet and easy to catch",
+  "gain.w19": "so the Tsimshian tell it: the light is there for all",
+  "gain.w20": "people have more daylight",
+  "gain.w21": "from then on people have fire",
+  "gain.w22": "everybody has a share now",
+  "gain.w23": "the whole village keeps its food",
+  "gain.w24": "forty people have their freedom",
+  "gain.w25": "the village has water",
+  "gain.w26": "two countries have peace",
+  "gain.w27": "the people in the valley have sun now",
+  "rule": "think of the four stories in the lesson: Anansi and the stories, Raven and the light, Hermes and the cattle, Loki and the wall. Is this so in all four, in some, or in none?",
+  "rule.a": "you can go through the four stories and none breaks it",
+  "rule.s": "at least one story has it and at least one does not",
+  "rule.n": "not one of the four stories has it",
+  "rule.w1": "the creatures, the chief, Apollo, and the builder",
+  "rule.w2": "spider, baby, newborn; and Loki against a giant",
+  "rule.w3": "all four are told as he; that is so in these four, not everywhere",
+  "rule.w4": "none of them wins by force",
+  "rule.w5": "a sky god, a light in a box, gods on Olympus, giants",
+  "rule.w6": "voices carried all four before somebody wrote them down",
+  "rule.w7": "each of them gets through with it",
+  "rule.w8": "the stories, the light, the cattle, his own safety",
+  "rule.w9": "he catches, turns himself, drives cattle, lures a horse",
+  "rule.w10": "Hermes is one, and Loki lives among the gods; Anansi is a spider, Raven a being of his own kind",
+  "rule.w11": "Raven becomes a cedar leaf and then a child; Anansi needs no such change.",
+  "rule.w12": "Anansi brings what Nyame asks for; Raven simply flies off",
+  "rule.w13": "Hermes is, and so is Raven for a while; Anansi and Loki are not",
+  "rule.w14": "light and stories; Hermes keeps his gain",
+  "rule.w15": "only with Hermes, who has made a lyre",
+  "rule.w16": "Loki does: the gods blame him for the bargain",
+  "rule.w17": "Raven and Hermes do; Anansi earns his prize by the four captures",
+  "rule.w18": "Anansi’s wife Aso does; Hermes acts alone",
+  "rule.w19": "only in the story of Loki and the wall",
+  "rule.w20": "none of the four does so",
+  "rule.w21": "not in these four; there are such figures elsewhere",
+  "rule.w22": "wit decides, not weapons",
+  "rule.w23": "no first teller is known",
+  "rule.w24": "each of them goes on",
+  "rule.w25": "nobody sends or teaches him",
+  "rule.w26": "then it could not work",
+  "rule.w27": "no story ends in this way",
+  "rule.w28": "a warning would spoil the trick",
+  "gain.w28": "he has the money, and the buyer has only a mirror",
+  "gain.w29": "his own lie drives him off, hungry",
+  "gain.w30": "the whole harbor can fish",
+  "rule.w29": "Apollo is one; the python and the builder are not",
+  "rule.w30": "each works alone or with very little help"
+ }
+}

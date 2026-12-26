@@ -1,0 +1,850 @@
+{
+ "topic": "phrasal-verbs-verb-particles",
+ "learner": "self",
+ "understand": {
+  "what": "a verb and a particle (a particle such as up, off, out, down, on) that make one sense together: put off is postpone",
+  "sense": "some can be seen through (sit down), some follow a loose pattern (eat up, use up: until nothing is left), some must be learned (give up)",
+  "many": "one pair can have several senses: a plane takes off, you take off a coat, a song takes off",
+  "it": "with turn off, it goes in the middle: turn it off; with look after it goes to the end: look after it",
+  "long": "a noun can stand in both places with turn off; a very long one is better at the end",
+  "tone": "a single word such as postpone often sounds more formal; both are good English"
+ },
+ "can": {
+  "it": {
+   "claim": "produce",
+   "does": "puts it in the right place"
+  },
+  "sense": {
+   "claim": "explain",
+   "does": "finds the sense of the pair in this sentence"
+  },
+  "tone": {
+   "claim": "transfer",
+   "does": "changes the tone of a text by changing its verbs"
+  },
+  "family": {
+   "claim": "explain",
+   "does": "tests a pattern and finds where it breaks"
+  }
+ },
+ "errors": {
+  "it-at-the-end": {
+   "looks": "puts it after the particle",
+   "suggests": "that is right for nouns: turn off the lamp",
+   "next": "say it aloud with a short word: turn off it; does it stop your tongue?"
+  },
+  "splits-each-pair": {
+   "looks": "puts it in the middle of a pair that stays together",
+   "suggests": "may have learned the rule for turn it off too widely",
+   "next": "try a noun in the middle: look the baby after; does anybody say that?"
+  },
+  "another-sense-of-the-pair": {
+   "looks": "chooses another sense of the same pair",
+   "suggests": "knows the pair, but this sentence uses it in another way",
+   "next": "read the rest of the sentence"
+  },
+  "takes-the-words-one-by-one": {
+   "looks": "takes the words one by one",
+   "suggests": "may not know this pair yet",
+   "next": "what happens in the scene? what single word would fit?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-go",
+   "can": "it",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "it",
+    "groups": {
+     "m": "between the verb and the particle",
+     "e": "after the verb and its preposition"
+    },
+    "items": [
+     {
+      "t": "The lamp is still on. TURN OFF + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "The word is new to me. I will LOOK UP + it in a dictionary.",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "Your coat is wet. TAKE OFF + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "The form is empty. FILL IN + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "The meeting is too early. Let us PUT OFF + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "There is a bag on the floor. PICK UP + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "The milk is sour. THROW OUT + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "I heard a story, but she had MADE UP + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "Here is my number. WRITE DOWN + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "The old barn is not safe. They will PULL DOWN + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "You borrowed a book. GIVE BACK + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "The game was rained out. They CALLED OFF + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "The fire is small now. PUT OUT + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "We have a plan. Let us TALK OVER + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "The puzzle is hard, but I will WORK OUT + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "The alarm is ringing. SWITCH OFF + it",
+      "g": "m",
+      "e": {
+       "e": "it-at-the-end"
+      }
+     },
+     {
+      "t": "The baby is asleep. Please LOOK AFTER + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "Where is my key? I will LOOK FOR + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "That noise is awful. How do you PUT UP WITH + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "The bus is leaving. RUN AFTER + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "I love this song. LISTEN TO + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "The trip starts soon. I LOOK FORWARD TO + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "A police officer has the case. She will LOOK INTO + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "We found the cave by chance. We CAME ACROSS + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "The team made a promise. They must STICK TO + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "The box is full of paint. Do not STEP ON + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "He had a cold for weeks. At last he GOT OVER + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "The bread is gone. We RAN OUT OF + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "She has a good idea. We all AGREE WITH + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "The gate is low. You can CLIMB OVER + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "This old bus is safe. You can COUNT ON + it",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     },
+     {
+      "t": "Your answer is good. I cannot THINK OF + it without a smile.",
+      "g": "e",
+      "e": {
+       "m": "splits-each-pair"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-pair-many-senses",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sense",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The plane TOOK OFF at noon.",
+      "a": "left the ground",
+      "no": {
+       "undressed": "another-sense-of-the-pair",
+       "carried": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "He TOOK OFF his wet boots.",
+      "a": "removed",
+      "no": {
+       "flew away": "another-sense-of-the-pair",
+       "carried": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "After one video, her song really TOOK OFF.",
+      "a": "became popular",
+      "no": {
+       "was removed": "another-sense-of-the-pair",
+       "rose into the air": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "I LOOKED UP the word in a big dictionary.",
+      "a": "searched for",
+      "no": {
+       "raised my eyes to": "takes-the-words-one-by-one",
+       "respected": "another-sense-of-the-pair"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Things are LOOKING UP: the rain has stopped.",
+      "a": "getting better",
+      "no": {
+       "searching": "another-sense-of-the-pair",
+       "facing the sky": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "She did not GIVE UP after two falls.",
+      "a": "stop trying",
+      "no": {
+       "hand it over": "another-sense-of-the-pair",
+       "throw it high": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Please GIVE UP your seat for the old man.",
+      "a": "let somebody have",
+      "no": {
+       "stop trying": "another-sense-of-the-pair",
+       "lift": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The car BROKE DOWN on the bridge.",
+      "a": "stopped working",
+      "no": {
+       "began to cry": "another-sense-of-the-pair",
+       "fell off": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "When he read the letter, he BROKE DOWN.",
+      "a": "began to cry",
+      "no": {
+       "stopped working for good": "another-sense-of-the-pair",
+       "fell off a step": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Let us PUT OFF the picnic until Sunday.",
+      "a": "postpone",
+      "no": {
+       "switch off": "another-sense-of-the-pair",
+       "set on the floor": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The smell PUT me OFF my soup.",
+      "a": "made me dislike",
+      "no": {
+       "made later": "another-sense-of-the-pair",
+       "set down beside": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "She MADE UP a story about a frog.",
+      "a": "invented",
+      "no": {
+       "became friends again over": "another-sense-of-the-pair",
+       "built higher": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "After the quarrel they MADE UP.",
+      "a": "became friends again",
+      "no": {
+       "invented a tale": "another-sense-of-the-pair",
+       "climbed higher": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "I RAN INTO my old teacher at the market.",
+      "a": "met by chance",
+      "no": {
+       "hit with my car": "another-sense-of-the-pair",
+       "raced": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The van RAN INTO a wall.",
+      "a": "hit",
+      "no": {
+       "met by chance": "another-sense-of-the-pair",
+       "jogged past": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Somebody in London says: “The milk has GONE OFF.”",
+      "a": "turned sour",
+      "no": {
+       "rung loudly": "another-sense-of-the-pair",
+       "left the house": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The alarm WENT OFF at six.",
+      "a": "rang",
+      "no": {
+       "turned sour": "another-sense-of-the-pair",
+       "left": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "We RAN OUT OF paper.",
+      "a": "had none left",
+      "no": {
+       "left the room with": "takes-the-words-one-by-one",
+       "tore": "another-sense-of-the-pair"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Can you WORK OUT the answer?",
+      "a": "find by thinking",
+      "no": {
+       "train your body for": "another-sense-of-the-pair",
+       "carry outside": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "They WORK OUT in the gym.",
+      "a": "exercise",
+      "no": {
+       "solve sums": "another-sense-of-the-pair",
+       "do their job outdoors": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The meeting was CALLED OFF.",
+      "a": "canceled",
+      "no": {
+       "shouted about": "takes-the-words-one-by-one",
+       "made louder": "another-sense-of-the-pair"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "He TURNED DOWN the job.",
+      "a": "said no to",
+      "no": {
+       "made less loud": "another-sense-of-the-pair",
+       "bent": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "She TURNED DOWN the music.",
+      "a": "made quieter",
+      "no": {
+       "said no to": "another-sense-of-the-pair",
+       "bent": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Fifty people TURNED UP.",
+      "a": "came",
+      "no": {
+       "made louder": "another-sense-of-the-pair",
+       "looked at the sky": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "We SET OUT at dawn.",
+      "a": "began the journey",
+      "no": {
+       "arranged on a table": "another-sense-of-the-pair",
+       "sat outside": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "She SET OUT the plates.",
+      "a": "arranged",
+      "no": {
+       "began a journey": "another-sense-of-the-pair",
+       "threw away": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The two sisters GET ALONG well.",
+      "a": "are friendly with each other",
+      "no": {
+       "walk side by side": "takes-the-words-one-by-one",
+       "climb to the top": "another-sense-of-the-pair"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Do not LET your team DOWN.",
+      "a": "disappoint",
+      "no": {
+       "lower on a rope": "takes-the-words-one-by-one",
+       "make longer": "another-sense-of-the-pair"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "I cannot MAKE OUT that tiny sign.",
+      "a": "read clearly",
+      "no": {
+       "write by hand": "another-sense-of-the-pair",
+       "build outside": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The shop SOLD OUT of umbrellas in an hour.",
+      "a": "had no more",
+      "no": {
+       "moved outdoors": "takes-the-words-one-by-one",
+       "betrayed its friends": "another-sense-of-the-pair"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Omar CAME ACROSS a coin in the garden.",
+      "a": "found by chance",
+      "no": {
+       "walked over the street with": "takes-the-words-one-by-one",
+       "seemed like": "another-sense-of-the-pair"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "He COMES ACROSS as shy.",
+      "a": "seems",
+      "no": {
+       "finds by chance": "another-sense-of-the-pair",
+       "crosses over": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "The teacher POINTED OUT a mistake.",
+      "a": "drew attention to",
+      "no": {
+       "threw outside": "takes-the-words-one-by-one",
+       "made sharper": "another-sense-of-the-pair"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Rosa TAKES AFTER her grandmother.",
+      "a": "is like",
+      "no": {
+       "runs behind": "takes-the-words-one-by-one",
+       "cares for": "another-sense-of-the-pair"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Tunde LOOKS AFTER his little brother.",
+      "a": "takes care of",
+      "no": {
+       "follows with his eyes": "takes-the-words-one-by-one",
+       "is like": "another-sense-of-the-pair"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "The company TOOK OVER the old mill.",
+      "a": "got control of",
+      "no": {
+       "carried across": "takes-the-words-one-by-one",
+       "began to like": "another-sense-of-the-pair"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dear-principal-hi-ben",
+   "can": "tone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "We put off the party because the heater broke down.",
+      "f": "We postponed the party because the heater failed.",
+      "t": "a letter to the principal"
+     },
+     {
+      "l": "The police are looking into it and will get back to us.",
+      "f": "The police are investigating it and will reply to us.",
+      "t": "a report for the school paper"
+     },
+     {
+      "l": "They turned down our idea, but we did not give up.",
+      "f": "They rejected our idea, but we continued.",
+      "t": "a speech to a committee"
+     },
+     {
+      "l": "She came up with a plan and carried it out.",
+      "f": "She devised a plan and executed it.",
+      "t": "a prize certificate"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a line from a message to a friend: “{l}”",
+   "ask": "underline each verb that has a particle as its partner | rewrite the line for {t}; find single words, for example: “{f}” | read both lines aloud; what kind of person speaks in each? | now go the other way: make one of the lines still more relaxed, for a friend | decide: does the formal line need all the single words, or would one phrasal verb be clearer? | look up one pair of words, such as “put off” and “postpone”, in a dictionary: does it give a label such as “informal”?",
+   "watch": [
+    {
+     "see": "the formal line sounds stiff",
+     "means": "too many long words at once",
+     "next": "put one phrasal verb back"
+    },
+    {
+     "see": "says phrasal verbs are wrong in school",
+     "means": "they are correct; many are at home in formal texts too, such as “carry out”",
+     "next": "look for one in a newspaper"
+    },
+    {
+     "see": "finds a single word with a slightly different sense",
+     "means": "few pairs match exactly",
+     "next": "say what the difference is"
+    },
+    {
+     "see": "finds no single word",
+     "means": "some have none that is any good",
+     "next": "keep the phrasal verb"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-does-up-do",
+   "can": "family",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "up",
+      "x": "“eat up,” “use up,” “fill up,” “drink up.”",
+      "c": "until nothing is left, or until it is full",
+      "b": "“look up,” “give up,” “cheer up.”"
+     },
+     {
+      "p": "off",
+      "x": "“cut off,” “break off,” “peel off,” “take off.”",
+      "c": "away from the thing it was on",
+      "b": "“show off,” “put off,” “go off” (an alarm)."
+     },
+     {
+      "p": "out",
+      "x": "“wear out,” “sell out,” “burn out,” “run out.”",
+      "c": "until there is no more",
+      "b": "“find out,” “make out” (see clearly), “work out.”"
+     },
+     {
+      "p": "down",
+      "x": "“calm down,” “slow down,” “cool down,” “turn down.”",
+      "c": "less than before",
+      "b": "“write down,” “let down,” “track down.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a particle with a habit: “{p}”. A family of verbs: {x}",
+   "ask": "what does “{p}” add to each verb? say it in one line, then compare: {c} | add two verbs that fit your line | now try to break it: find verbs with “{p}” where your line does not help, for example: {b} | decide: is it a rule, a habit or an accident? write your claim so that it is true, with “many” or “some” | make up a new verb with “{p}” that a reader would understand at once, and use it in a sentence",
+   "watch": [
+    {
+     "see": "finds a sense that covers all of them",
+     "means": "perhaps so wide that it says nothing",
+     "next": "ask: could it be wrong for any verb?"
+    },
+    {
+     "see": "gives up after the first verb that does not fit",
+     "means": "a habit may have exceptions and still help",
+     "next": "count: how many fit, how many do not?"
+    },
+    {
+     "see": "the made-up verb is understood at once",
+     "means": "the habit is real: the reader used it",
+     "next": "ask the reader how they knew"
+    },
+    {
+     "see": "mixes in lines such as “run up the hill”",
+     "means": "there “up” is a preposition, with “the hill” as its object",
+     "next": "ask: “up what?”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which pairs are phrasal verbs and which are verb and preposition": "books draw the line in different places; look after is counted in different ways; only the place of it is scored",
+  "prepositions with a noun": "prepositional-phrases",
+  "pairs that differ between countries": "fill in or fill out a form; not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_phrasal_verbs",
+  "https://www.ldoceonline.com/dictionary/put-off",
+  "https://www.ldoceonline.com/dictionary/get-along",
+  "https://www.ldoceonline.com/dictionary/go-off"
+ ],
+ "lines": {
+  "it": "put the pronoun “it” into the sentence: where does it go?",
+  "it.m": "this phrasal verb is separable: its particle can move, and a pronoun must stand before it",
+  "it.e": "this verb goes with a preposition; the two stay side by side, and the pronoun stands after them",
+  "sense.i1": "which single word or phrase fits here?",
+  "sense.i1.why": "a plane that takes off rises into the air",
+  "sense.i2": "which single word or phrase fits here?",
+  "sense.i2.why": "boots do not fly; he pulls them from his feet",
+  "sense.i3": "which single word or phrase fits here?",
+  "sense.i3.why": "a song that takes off is suddenly liked by many",
+  "sense.i4": "which single word or phrase fits here?",
+  "sense.i4.why": "you search for a word in a dictionary",
+  "sense.i5": "which single word or phrase fits here?",
+  "sense.i5.why": "things have no eyes; the sentence speaks of a change for the better",
+  "sense.i6": "which single word or phrase fits here?",
+  "sense.i6.why": "two falls, and she goes on trying",
+  "sense.i7": "which single word or phrase fits here?",
+  "sense.i7.why": "the seat goes to him",
+  "sense.i8": "which single word or phrase fits here?",
+  "sense.i8.why": "cars break down when a part fails",
+  "sense.i9": "which single word or phrase fits here?",
+  "sense.i9.why": "here a person is overcome by feeling",
+  "sense.i10": "which single word or phrase fits here?",
+  "sense.i10.why": "“until Sunday” shows that it will be later",
+  "sense.i11": "which single word or phrase fits here?",
+  "sense.i11.why": "the smell spoiled the soup for me",
+  "sense.i12": "which single word or phrase fits here?",
+  "sense.i12.why": "the story comes from her own head",
+  "sense.i13": "which single word or phrase fits here?",
+  "sense.i13.why": "after a quarrel, people may make peace",
+  "sense.i14": "which single word or phrase fits here?",
+  "sense.i14.why": "at the market you meet people without a plan",
+  "sense.i15": "which single word or phrase fits here?",
+  "sense.i15.why": "a van that runs into a wall crashes",
+  "sense.i16": "which single word or phrase fits here?",
+  "sense.i16.why": "British English mostly: food that goes off is no longer good",
+  "sense.i17": "which single word or phrase fits here?",
+  "sense.i17.why": "an alarm that goes off makes its noise",
+  "sense.i18": "which single word or phrase fits here?",
+  "sense.i18.why": "the paper was used up",
+  "sense.i19": "which single word or phrase fits here?",
+  "sense.i19.why": "an answer is found by thinking or counting",
+  "sense.i20": "which single word or phrase fits here?",
+  "sense.i20.why": "in the gym you train your body",
+  "sense.i21": "which single word or phrase fits here?",
+  "sense.i21.why": "it will not take place",
+  "sense.i22": "which single word or phrase fits here?",
+  "sense.i22.why": "a job can be refused, not made quieter",
+  "sense.i23": "which single word or phrase fits here?",
+  "sense.i23.why": "music has a loudness",
+  "sense.i24": "which single word or phrase fits here?",
+  "sense.i24.why": "they appeared at the place",
+  "sense.i25": "which single word or phrase fits here?",
+  "sense.i25.why": "“at dawn” speaks of a start",
+  "sense.i26": "which single word or phrase fits here?",
+  "sense.i26.why": "plates are placed on the table",
+  "sense.i27": "which single word or phrase fits here?",
+  "sense.i27.why": "“well” tells how they live with each other",
+  "sense.i28": "which single word or phrase fits here?",
+  "sense.i28.why": "the team counts on you",
+  "sense.i29": "which single word or phrase fits here?",
+  "sense.i29.why": "“tiny” shows that it is hard to see",
+  "sense.i30": "which single word or phrase fits here?",
+  "sense.i30.why": "each umbrella was bought",
+  "sense.i31": "which single word or phrase fits here?",
+  "sense.i31.why": "he was not looking for it",
+  "sense.i32": "which single word or phrase fits here?",
+  "sense.i32.why": "it tells what others think when they meet him",
+  "sense.i33": "which single word or phrase fits here?",
+  "sense.i33.why": "she let others notice it",
+  "sense.i34": "which single word or phrase fits here?",
+  "sense.i34.why": "it speaks of looks or character in a family",
+  "sense.i35": "which single word or phrase fits here?",
+  "sense.i35.why": "he sees to it that his brother is well",
+  "sense.i36": "which single word or phrase fits here?",
+  "sense.i36.why": "it owns or runs the mill now"
+ }
+}

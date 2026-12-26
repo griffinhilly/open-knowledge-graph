@@ -1,0 +1,131 @@
+{
+ "title": "Who, which and that",
+ "intro": "You are learning about relative clauses, parts that begin with words such as “who” or “which.” Commas change what they mean.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "misses-the-commas": {
+   "means": "You read a part between commas as if it picked some out. You may take commas as pauses only.",
+   "next": "Lift the part out. Is it still said of the whole group?"
+  },
+  "adds-what-is-not-said": {
+   "means": "You read a part without commas as if it spoke of all. You may have skipped a small part.",
+   "next": "Ask: were there others too?"
+  },
+  "commas-by-habit": {
+   "means": "This part picks one out. You may have set commas where your voice stops.",
+   "next": "Leave the part out. Do you still know which one is meant?"
+  },
+  "leaves-commas-out": {
+   "means": "You already know who is meant, so the part only adds. You may think commas are decoration.",
+   "next": "Count: how many are there?"
+  },
+  "closes-only-one-side": {
+   "means": "You chose the wrong number of commas. You may not have seen where the sentence ends.",
+   "next": "Does the sentence go on after the part?"
+  }
+ },
+ "tasks": {
+  "all-or-only-some": {
+   "title": "All, or only some?",
+   "about": "This checks that you can say what the commas claim about the group."
+  },
+  "how-many-commas": {
+   "title": "How many commas?",
+   "about": "This checks that you can set commas from what you already know."
+  },
+  "a-rule-with-no-way-out": {
+   "title": "A rule with no way out",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A notice says:\n“{l}”",
+   "say": "Say who is meant:\n{a}\nNow read it with commas:\n“{b}”\nWho is meant now?\n{c}\nPretend you want a ticket or want to keep a bike. How would you argue with each version? A partner can play the club. Then write a rule for a made-up club that nobody can read two ways. Try words such as “only” or “all.” Give it to somebody, or reread it tomorrow, and hunt for a way out.",
+   "watch": [
+    {
+     "see": "If both versions sound the same aloud.",
+     "means": "Your voice has not yet shown it with two small stops.",
+     "next": "Read the second with the added part lower."
+    },
+    {
+     "see": "If you think nobody reads commas like that.",
+     "means": "In a quarrel about money, people do.",
+     "next": "Ask what a judge would go by."
+    },
+    {
+     "see": "If your new rule has another hole.",
+     "means": "Yours is like nearly all rules.",
+     "next": "Mend it and test it again."
+    },
+    {
+     "see": "If you used “that” with commas.",
+     "means": "The two signs quarrel, since “that” only picks out.",
+     "next": "Choose “which” with commas, or “that” without."
+    }
+   ],
+   "safety": "Make up the club. Use no names of real people.",
+   "values": {
+    "only those who pay by May get one": "Only those who pay by May get one.",
+    "all members get one, and it is said that all pay by May": "All members get one, and it is said that all pay by May.",
+    "only the rooms with no windows are closed": "Only the rooms with no windows are closed.",
+    "none of the rooms has a window, and none is rented": "None of the rooms has a window, and none is rented.",
+    "only the younger players need one": "Only the younger players need one.",
+    "all players are under twelve, and all need one": "All players are under twelve, and all need one.",
+    "only the bikes by the gate": "Only the bikes by the gate.",
+    "all the bikes; they happen to stand by the gate": "All the bikes are meant. They happen to stand by the gate."
+   }
+  },
+  "do-writers-obey": {
+   "title": "Do writers obey?",
+   "materials": "two printed or online texts by good writers, paper and pencil",
+   "setup": "A book of rules says:\n“{r}”",
+   "say": "Be a researcher. Take two texts by good writers, if you can one American and one British. Look for this:\n{w}\nRead at least ten pages or five articles. Note each find with its sentence and place. How often is the rule kept, and how often not? What is known:\n{f}\nWrite three sentences on what you found and in how much text. Say whether you will follow the rule at school.",
+   "watch": [
+    {
+     "see": "If you find nothing in ten pages.",
+     "means": "You have a find of its own.",
+     "next": "Write “none in ten pages” and take another kind of text."
+    },
+    {
+     "see": "If you counted “that” as in “I know that.”",
+     "means": "You took another “that,” which does not belong.",
+     "next": "Count it only when it tells about a thing named just before."
+    },
+    {
+     "see": "If you wrote that the rule is nonsense.",
+     "means": "Your school may still ask for it.",
+     "next": "Ask who will read the text."
+    },
+    {
+     "see": "If you stopped after one break.",
+     "means": "You showed that it happens, not how often.",
+     "next": "Count both sides."
+    }
+   ],
+   "safety": "Use books, newspapers or school sites. You need no sign-up.",
+   "values": {
+    "For things that are picked out, write that and never which.": "For things that are picked out, write “that” and never “which.”",
+    "Whose is only for people.": "“Whose” is only for people.",
+    "Never leave that out.": "Never leave “that” out.",
+    "Who is for people, that is not.": "“Who” is for people, “that” is not.",
+    "which without a comma before it, where that would fit too": "“which” without a comma before it, where “that” would fit too",
+    "whose after a thing: a car whose battery was dead": "“whose” after a thing, as in “a car whose battery was dead”",
+    "places where that is missing: the book I read": "places where “that” is missing, as in “the book I read”",
+    "that after a person: the man that called": "“that” after a person, as in “the man that called”",
+    "many American guides ask for it; much good writing, British above all, uses both; language experts do not find it in older good writing": "Many American guides ask for it.\nMuch good writing, British above all, uses both.\nLanguage experts do not find the rule in older good writing.",
+    "whose has long been used for things; of which is often clumsy": "“Whose” has long been used for things.\n“Of which” is often clumsy.",
+    "it may go when it is not the subject: the book (that) I read; but the book that fell": "It may go when it is not the subject: “the book (that) I read.”\nIt must stay in “the book that fell.”",
+    "both have been used for people for centuries; many guides prefer who": "Both have been used for people for centuries.\nMany guides prefer “who.”"
+   }
+  }
+ },
+ "lines": {
+  "all": "Does the sentence say it of all of them, or does it pick some out? Tap one. Then tap the check mark.",
+  "all.a": "The part between commas only adds, to a group that is already clear. So it is said of all.",
+  "all.s": "Without commas the part is restrictive: it tells which ones are meant. Others may be different.",
+  "commas": "Read both sentences. How many commas does the second one need? Tap one. Then tap the check mark.",
+  "commas.t": "You already know which one is meant. The part only adds, and the sentence goes on after it.",
+  "commas.o": "The part only adds, and it stands at the end. Put one comma before it, then the period.",
+  "commas.n": "The first sentence names several. The part tells which one, so use no commas."
+ }
+}

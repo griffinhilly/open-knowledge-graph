@@ -1,0 +1,208 @@
+{
+ "title": "Pairs of joining words",
+ "intro": "You are learning what pairs such as “either … or” and “neither … nor” say, and how to build sentences with them.",
+ "errors": {
+  "one-no-is-enough": {
+   "means": "You may have missed that “neither” covers both.",
+   "next": "Write two sentences: “not A” and “not B.”"
+  },
+  "misses-what-follows": {
+   "means": "You may have stopped at “I do not know.”",
+   "next": "Cross out the one that is ruled out. What is left?"
+  },
+  "claims-more-than-it-says": {
+   "means": "You may be adding what is usually true.",
+   "next": "Cover the sentence and ask which words told you so."
+  },
+  "either-means-both": {
+   "means": "You may not have looked at the second word.",
+   "next": "Ask: could the sentence be true with only one of them?"
+  },
+  "pair-with-another-sense": {
+   "means": "You may be listening to the sound of the sentence.",
+   "next": "Ask how many of the two are true."
+  },
+  "mixes-the-partners": {
+   "means": "This is easy to do when you speak.",
+   "next": "Say the pairs: “either or,” “neither nor,” “both and.”"
+  },
+  "wrong-order-at-the-front": {
+   "means": "You used the order that is right in most sentences.",
+   "next": "Say it as a question first: “did she sing?”"
+  }
+ },
+ "tasks": {
+  "a-pair-and-one-more-fact": {
+   "title": "A pair and one more fact",
+   "about": "This checks that you can say what follows from a pair and one more fact."
+  },
+  "join-them-with-a-pair": {
+   "title": "Join them with a pair",
+   "about": "This checks that you can join two sentences with the pair that keeps the facts."
+  },
+  "the-rule-machine": {
+   "title": "The rule machine",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A rule for {p}: “{r}”",
+   "say": "Make a table with four lines: only the first, only the second, both, none. Mark for each line whether it is allowed.\nWhere do you hesitate? {q}\nRewrite the rule so that each line has a clear answer.\nNow play the rule machine. A partner, or you with four cards, says what somebody did. Answer at once: allowed or not.\nLast, turn your rule into its opposite. Which pair do you need now?",
+   "watch": [
+    {
+     "see": "If you marked “both” as forbidden at once:",
+     "means": "Many people hear “either … or” like that, but the words alone leave it open.",
+     "next": "Add “but not both” and compare."
+    },
+    {
+     "see": "If you wrote the opposite of “either … or” as “either not … or not”:",
+     "means": "That lets one of the two through.",
+     "next": "Try “neither … nor” in your table."
+    },
+    {
+     "see": "If your table has no line for “none”:",
+     "means": "It is the easiest line to forget.",
+     "next": "Ask: what if somebody does nothing?"
+    },
+    {
+     "see": "If your rule grows long:",
+     "means": "Clear and short pull against each other.",
+     "next": "Ask which line will really happen."
+    }
+   ],
+   "values": {
+    "may you take both? the rule does not say so clearly; add “but not both” or “or both”": "May you take both? The rule does not say so clearly. Add “but not both” or “or both.”",
+    "is a pen that is also a pencil enough? the rule thinks of two things": "Is a pen that is also a pencil enough? The rule thinks of two things.",
+    "what about chewing gum, or an empty cup?": "What about chewing gum, or an empty cup?",
+    "who has done enough? one of the two, or the two: only somebody who does nothing has not": "Who has done enough? One of the two is enough, and so are both. Only somebody who does nothing has not."
+   }
+  },
+  "not-only-a-cook": {
+   "title": "Not only a cook",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write a short speech about {p}.",
+   "say": "Write five or six sentences. Use two different pairs, each once. For example:\n“{x}”\nPut the stronger thing second. What happens if you change the two round?\nSay it aloud and lift a hand at each word of the pair.\nNow say the same with no pair, with “and” and “also.” What is lost, and what is better?\nCheck what stands after the first word of the pair and after the second. Is the form the same?\nGive the speech, or read it to yourself with a clock. Keep it under a minute.",
+   "watch": [
+    {
+     "see": "If your second part is the weaker one:",
+     "means": "The pair promises more and gives less.",
+     "next": "Change the two round."
+    },
+    {
+     "see": "If each sentence has a pair:",
+     "means": "The drum beats all the time.",
+     "next": "Keep two of them."
+    },
+    {
+     "see": "If the forms do not match, as in “not only sings but also a dancer”:",
+     "means": "The beat stumbles there.",
+     "next": "Write the parts under one another."
+    },
+    {
+     "see": "If you put “not only” at the front with the usual order:",
+     "means": "It needs “does” or “did” before the person.",
+     "next": "Say it as a question first."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "follows.i1": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i1.why": "One of the two has it; Omar is ruled out.",
+  "follows.i2": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i2.why": "“Neither” covers both; if anybody has it, we are not told.",
+  "follows.i3": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i3.why": "“Both”: it is so for each of the two.",
+  "follows.i4": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i4.why": "“Not only” adds; it denies nothing.",
+  "follows.i5": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i5.why": "One of the two is so; the second is ruled out.",
+  "follows.i6": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i6.why": "Both are needed; one is there.",
+  "follows.i7": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i7.why": "One of the two is enough.",
+  "follows.i8": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i8.why": "“Both”: each of the two days.",
+  "follows.i9": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i9.why": "“Not only” adds the aunt to the twins.",
+  "follows.i10": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i10.why": "The grass must have got its water in one of the two ways.",
+  "follows.i11": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i11.why": "Both are denied; other languages are left open.",
+  "follows.i12": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i12.why": "“Both”: doors, and windows as well; shut is not yet locked.",
+  "follows.i13": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i13.why": "Both things are forbidden; about other things we are not told.",
+  "follows.i14": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i14.why": "Two things were forgotten; the second is the surprise.",
+  "follows.i15": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i15.why": "One of the two opens it each day; the baker cannot.",
+  "follows.i16": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i16.why": "Both must be turned, and one is missing.",
+  "follows.i17": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i17.why": "One of the two is enough.",
+  "follows.i18": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i18.why": "“Neither”: not the one, not the other.",
+  "follows.i19": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i19.why": "One person does both.",
+  "follows.i20": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i20.why": "The lamp and the chair broke; nothing is said about how.",
+  "follows.i21": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i21.why": "One is here, so “neither comes” is ruled out; “both come” is left.",
+  "follows.i22": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i22.why": "“But not both” shuts out the second.",
+  "follows.i23": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i23.why": "“Whether ... or not”: the rain changes nothing.",
+  "follows.i24": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i24.why": "“As ... as”: Uma and Ben have the same height.",
+  "follows.i25": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i25.why": "“The higher ... the colder”: both grow together.",
+  "follows.i26": "All of this is true: what follows? Tap one. Then tap the check mark.",
+  "follows.i26.why": "He likes each of them; “not together” is told as well.",
+  "join.i1": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i1.why": "Each of the two does it.",
+  "join.i2": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i2.why": "“Neither ... nor” denies both.",
+  "join.i3": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i3.why": "One of the two.",
+  "join.i4": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i4.why": "With “not only” at the front, “did” comes before “she.”",
+  "join.i5": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i5.why": "Both are lost; the shoes weigh more.",
+  "join.i6": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i6.why": "One place only.",
+  "join.i7": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i7.why": "“Neither” is negative already, so “cannot” becomes “can.”",
+  "join.i8": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i8.why": "The two are true together.",
+  "join.i9": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i9.why": "After “not only” at the front: “did it rain.”",
+  "join.i10": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i10.why": "One of the two is enough.",
+  "join.i11": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i11.why": "“But also” brings in the weightier one.",
+  "join.i12": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i12.why": "“Both” goes with “and.”",
+  "join.i13": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i13.why": "“Whether ... or” covers both cases.",
+  "join.i14": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i14.why": "“As ... as” tells that the two are the same.",
+  "join.i15": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i15.why": "“The darker ... the faster”: the two grow together.",
+  "join.i16": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i16.why": "One negative is enough in school English.",
+  "join.i17": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i17.why": "One of the two must be so.",
+  "join.i18": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i18.why": "“Has” comes before “she.”",
+  "join.i19": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i19.why": "The two ways are both there.",
+  "join.i20": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i20.why": "“Neither” goes with “nor” and denies both.",
+  "join.i21": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i21.why": "“But also” takes up “not only,” with a verb after each.",
+  "join.i22": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i22.why": "“Neither on ... nor on.”",
+  "join.i23": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i23.why": "“Did” stands before the goat.",
+  "join.i24": "Which sentence joins them in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i24.why": "The seeing is the greater thing."
+ }
+}

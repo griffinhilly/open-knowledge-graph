@@ -26,60 +26,85 @@ status: validated
 # Adjectives and Adverbs: How They Differ
 
 ## Core Idea
-Adjectives modify (describe) nouns and pronouns, answering questions like 'what kind?' or 'how many?', while adverbs modify verbs, adjectives, or other adverbs, answering questions like 'how?', 'when?', or 'where?'. Learning this distinction prevents misplacement and ensures you're using the right word form.
+An adjective tells about a person or thing, as in “a careful cook.” An adverb tells about nearly everything else: how, when, where or how much. “She cooks carefully and very slowly.” The ending of a word is only a clue, so ask what the word tells about. After verbs such as “is,” “seems” or “tastes,” the word mostly tells about the subject, so it is an adjective.
 
 ## How It's Best Learned
-In sentences you encounter, identify the adjectives by finding the nouns and asking 'what kind?' or 'how many?', then find the adverbs by identifying the verbs and asking 'how?', 'when?', or 'where?'
+1. Point to the word and ask: what does it tell about?
+2. If it tells about a person or a thing, it is an adjective. If it tells about anything else, it is an adverb.
+3. After “looks,” “feels,” “smells,” “sounds,” “tastes,” “grew” or “turned,” put “is” or “was” there. If it fits, use the adjective.
+4. If somebody really does the looking or tasting, ask how. Then use an adverb.
+5. Write two sentences with the same verb, one of each kind.
+
+You can work alone or with any partner. If you are stuck, leave the ending aside. Draw an arrow from the word to what it tells about, and then decide.
 
 ## Common Misconceptions
-- Adverbs always end in '-ly'; many adverbs do, but not all (e.g., 'fast', 'hard', 'well').
-- You should always use an adverb after a verb; state-of-being verbs are followed by adjectives (e.g., 'The music sounds beautiful').
+- You may go by “-ly.” “Friendly” and “ugly” are adjectives, and “fast” and “well” can be adverbs.
+- You may put an adverb after each verb. “The soup tastes good” is right.
+- You may think “looked” always links. In “He looked angrily at the lock,” looking is something he does.
+- You may think “hardly” is the adverb of “hard.” It means “almost not.”
+- You may think “drive slow” is simply wrong. It is old, normal English, though many school books prefer “slowly.”
 
 ## Questions
 
 ```yaml
-- question: "A student writes: 'After the concert, the crowd felt joyously.' Is this sentence correct?"
+- question: "“The cook ___ the soup and said it tasted ___.”"
   type: multiple-choice
   options:
-    - "Yes — 'joyously' correctly describes the manner in which the crowd experienced the feeling"
-    - "No — 'felt' is a linking verb describing the crowd's emotional state, so the predicate adjective 'joyous' is required, not the adverb 'joyously'"
-    - "Yes — adverbs are appropriate after any verb, whether action or linking"
-    - "No — 'joyously' should be moved before 'felt' to correct the placement"
+    - "stirred careful … good"
+    - "stirred carefully … good"
+    - "stirred carefully … goodly"
+    - "stirred careful … goodly"
   answer: 1
-  explanation: "The error is using an adverb after a linking verb. 'Felt' here describes an emotional state, not a physical action. After a linking verb, the modifier describes the subject (the crowd), not the manner of an action — so an adjective is required: 'The crowd felt joyous.' The test: substitute 'seemed' — 'the crowd seemed joyous' works naturally, confirming the adjective is correct. Moving 'joyously' (Option D) doesn't fix the fundamental problem."
+  explanation: "Stirring is something the cook does, so the word for how is “carefully.” “Tasted” links to the soup, so it takes “good.”"
 
-- question: "In 'She works hard and sleeps well,' what grammatical function do 'hard' and 'well' perform?"
+- question: "In which sentence is the last word an adverb?"
   type: multiple-choice
   options:
-    - "Adjectives — because neither 'hard' nor 'well' ends in the '-ly' suffix typical of adverbs"
-    - "Adverbs — both modify verbs ('works' and 'sleeps') by answering 'how?', despite lacking the '-ly' suffix"
-    - "Adjectives — because they describe qualities of the subject 'she,' not the actions themselves"
-    - "'Hard' is an adjective while 'well' is always an adverb, making this a mixed case"
-  answer: 1
-  explanation: "Both 'hard' and 'well' are adverbs here, answering 'how does she work?' and 'how does she sleep?' The '-ly' ending is a common but unreliable signal — many high-frequency adverbs lack it: fast, hard, late, early, straight, well, long. The reliable test is always to identify the word being modified. 'Hard' modifies the verb 'works'; 'well' modifies the verb 'sleeps.' Since both modify verbs, they are adverbs. Relying on '-ly' alone will mislead you."
+    - "The dog looks friendly."
+    - "The street seems ugly."
+    - "The bus came early."
+    - "The island was lonely."
+  answer: 2
+  explanation: "“Early” tells when the bus came. The other words tell about the dog, the street and the island, although they all end in “-ly.”"
 
-- question: "Words ending in '-ly' are always adverbs — the suffix reliably identifies adverbs and distinguishes them from adjectives."
+- question: "Every word that ends in “-ly” is an adverb."
   type: true-false
   answer: false
-  explanation: "'-ly' is a useful but unreliable signal. Many common adjectives end in '-ly': friendly, lively, lovely, elderly, lonely, cowardly, scholarly. These describe qualities of nouns, not manner of actions. Conversely, many common adverbs lack '-ly' entirely: fast, hard, late, well. The only reliable method is to identify the word being modified: if it modifies a noun or pronoun, it's an adjective; if it modifies a verb, adjective, or other adverb, it's an adverb."
+  explanation: "“Friendly” and “lonely” are adjectives. “Fast” and “well” can be adverbs. Ask what the word tells about."
 
-- question: "After a linking verb like 'seem,' 'appear,' or 'taste,' a predicate adjective is the grammatically correct choice, because the adjective describes the subject's state rather than the manner of an action."
+- question: "After “looked” you always need an adjective."
   type: true-false
-  answer: true
-  explanation: "Linking verbs connect the subject to a description of its state. 'The soup tastes good' means the soup is good — 'good' describes the soup, not how tasting is performed. 'The soup tastes well' would imply the soup has functioning taste buds. The test: substitute 'is' or 'seems' — 'The soup is good' works, confirming the predicate adjective. This linking-verb rule is the most important exception to the intuition that 'verbs take adverbs.'"
+  answer: false
+  explanation: "In “He looked angry,” the word tells about him. In “He looked angrily at the lock,” it tells how he did it."
 
-- question: "Explain why 'The answer seems correctly' is grammatically incorrect. What test determines whether to use an adjective or adverb after a verb like 'seems'?"
+- question: "“Leo felt ___ (nervous, nervously) in his pocket for the key.” Which one, and how can you prove it?"
   type: short-answer
-  answer: "'Seems' is a linking verb that describes a state, not an action. It connects the subject ('the answer') to a description of that subject. The required modifier is a predicate adjective ('correct'), not an adverb ('correctly'). The test: substitute 'is' — 'The answer is correct' works naturally; 'The answer is correctly' is clearly wrong. Whenever 'is' or 'seems' can replace the verb without changing the meaning, the modifier after it must be an adjective."
-  explanation: "The deeper principle is that adverbs describe *how actions are performed*, while adjectives describe *what subjects are like*. Linking verbs don't describe actions — they describe states. So the modifier after them answers 'what is the subject like?' not 'how did it do something?' Always identify: (1) is this a linking verb? (2) does the modifier describe the subject's state, or the manner of an action?"
+  answer: "“Nervously.” Here Leo does something with his hand, and the word tells how. The test: “Leo was in his pocket for the key” makes no sense, so “felt” does not link."
+  explanation: "Compare “Leo felt nervous.” There “was” fits in its place."
 ```
 
 ## Explainer
 
-The clearest way to sort adjectives from adverbs is to ask what the word is modifying. **Adjectives** attach to nouns and pronouns — they answer "what kind?" or "how many?" about a thing. **Adverbs** attach to almost everything else: verbs, adjectives, and even other adverbs — they answer "how?", "when?", "where?", or "to what degree?" about an action or quality. In "the *fast* runner crossed the line *quickly*," *fast* modifies the noun *runner* (adjective) while *quickly* modifies the verb *crossed* (adverb). Same root concept, two different grammatical jobs.
+“The cook looked angry.” “The cook looked angrily at the pan.” Only one ending differs. In the first you see a face, and in the second an action.
 
-The "-ly" ending is a useful but unreliable signal. Many adverbs do end in -ly (*slowly*, *carefully*, *extremely*), but a significant class of adverbs does not: *fast*, *hard*, *late*, *early*, *straight*, and *well* can all function as adverbs without any suffix. Conversely, some -ly words are adjectives, not adverbs — *friendly*, *lively*, *lovely*, *elderly*. Relying on the ending alone will mislead you; the safer habit is always to locate the word being modified.
+One question decides which you need: what does the word tell about?
 
-The trickiest cases involve **linking verbs** — verbs like *be*, *seem*, *appear*, *become*, *feel*, *look*, *smell*, *sound*, and *taste*. These verbs don't describe actions; they describe states. After a linking verb, you need an adjective (describing the subject's state), not an adverb (describing how an action is done). "The soup tastes *good*" is correct because *good* describes the soup, not the manner of tasting. "The soup tastes *well*" would suggest the soup has functioning taste buds. The test: can you substitute *is* or *seems*? "The soup *is* good" works — so *good* is right.
+If it tells about a person or thing, it is an adjective, as in “an angry cook.”
 
-To apply this confidently, build the habit of first identifying the word being modified, then choosing the form accordingly. When you write "She ran quick" or "He spoke careful," the error becomes visible the moment you ask: what is being modified? The verbs *ran* and *spoke* — so you need adverbs: *quickly*, *carefully*. When you write "The answer seems correctly," the same test reveals the error: *seems* is a linking verb, so the adjective *correct* is what's needed. The distinction is not a matter of style; it signals different grammatical relationships, and getting it right keeps meaning unambiguous.
+A verb is a word for doing or being. If the word tells about a verb, it is an adverb: “looked angrily.” It is also an adverb if it tells about an adjective, as in “very angry.” So is a word about another adverb, or about a whole sentence: “Luckily nobody saw it.”
+
+The ending is a clue, not proof. “Friendly,” “ugly” and “lonely” are adjectives. “Fast,” “late,” “hard” and “well” can be adverbs.
+
+Here is a worked example: “The plums tasted ___ (bitter, bitterly), so we chewed ___ (cautious, cautiously).”
+
+1. Look at “tasted.” Do the plums taste something? No. Put “were” in its place: “The plums were bitter.” It fits, so “tasted” links to the plums. Choose “bitter.”
+2. Look at “chewed.” We do the chewing. How do we do it? “Cautiously.”
+3. Check the whole: “The plums tasted bitter, so we chewed cautiously.”
+
+The same verb can do both jobs. In “She tasted the sauce carefully,” she does the tasting.
+
+Watch for false twins. “I worked hard” does not mean “I hardly worked.” “They came late” does not mean “They came lately.”
+
+People differ on some points. “Drive slow” stands on road signs. “Slow” has long been used as an adverb, and dictionaries list it. Many school books still want “slowly.” “I feel good” and “I feel well” are both fine.
+
+In a school text, use the “-ly” form to say how. Keep the short form where you know it is usual, as in “run fast.”

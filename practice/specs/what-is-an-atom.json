@@ -1,0 +1,856 @@
+{
+ "topic": "what-is-an-atom",
+ "learner": "self",
+ "understand": {
+  "what": "an atom is the smallest bit of an element that is still that element",
+  "parts": "in the middle a tiny nucleus of protons and, nearly always, neutrons, with almost all the mass; around it electrons",
+  "cloud": "electrons do not run on rings like planets; a model today shows a cloud of places where they are likely to be",
+  "name": "the number of protons, the atomic number, decides which element it is; protons and neutrons together give the mass number; atoms of one element with other numbers of neutrons are isotopes; losing electrons makes an ion, not another element",
+  "size": "about a ten-millionth of a millimeter wide; the nucleus is about 10,000 times or more narrower",
+  "crowd": "one atom has no color, no hardness and does not melt: such things belong to crowds of atoms"
+ },
+ "can": {
+  "parts": {
+   "claim": "produce",
+   "does": "works out protons, neutrons, electrons and a scale model"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests a claim about atoms with cases"
+  },
+  "walk": {
+   "claim": "transfer",
+   "does": "builds or works out a true-to-scale model"
+  },
+  "picture": {
+   "claim": "explain",
+   "does": "says what a model shows and what it gets wrong"
+  }
+ },
+ "errors": {
+  "gives-the-electrons": {
+   "looks": "gives the electrons",
+   "suggests": "in an ion the numbers differ",
+   "next": "plus means electrons are missing"
+  },
+  "turns-the-sign": {
+   "looks": "goes the wrong way",
+   "suggests": "may read plus as extra electrons",
+   "next": "plus: fewer electrons than protons"
+  },
+  "thinks-isotopes-are-alike": {
+   "looks": "repeats the first atom",
+   "suggests": "atoms of one element can differ in neutrons",
+   "next": "mass number minus protons"
+  },
+  "takes-the-neutrons": {
+   "looks": "gives the neutrons",
+   "suggests": "they have no charge",
+   "next": "which part is plus, and what balances it?"
+  },
+  "takes-the-protons": {
+   "looks": "gives the protons",
+   "suggests": "the question is about the rest of the nucleus",
+   "next": "total minus protons"
+  },
+  "adds-protons-and-neutrons": {
+   "looks": "gives all the parts of the nucleus",
+   "suggests": "may have counted what is heavy",
+   "next": "electrons balance only the plus"
+  },
+  "subtracts-the-wrong-things": {
+   "looks": "takes the difference",
+   "suggests": "may look for any sum",
+   "next": "how many plus? then as many minus"
+  },
+  "counts-one-kind-twice": {
+   "looks": "doubles the number",
+   "suggests": "may have counted plus and minus together",
+   "next": "only the electrons are asked for"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "one of them is part of the other already",
+   "next": "total minus protons"
+  },
+  "repeats-the-total": {
+   "looks": "gives the total",
+   "suggests": "it holds the protons too",
+   "next": "take them away"
+  },
+  "one-off": {
+   "looks": "is one or two off",
+   "suggests": "a slip in the subtracting",
+   "next": "add back: do you get the total?"
+  },
+  "lets-the-nucleus-change": {
+   "looks": "changes the number of protons",
+   "suggests": "may think that losing something makes another element",
+   "next": "electrons sit outside the nucleus"
+  },
+  "one-step-of-ten-off": {
+   "looks": "is a step of ten off",
+   "suggests": "a slip with the zeros",
+   "next": "1,000 mm make 1 m; 10,000 mm make 10 m"
+  },
+  "forgets-the-millimeters": {
+   "looks": "forgets to change millimeters into meters",
+   "suggests": "may have stopped after multiplying",
+   "next": "how many millimeters make a meter?"
+  },
+  "calls-it-always-true": {
+   "looks": "calls a claim always true when a case breaks it",
+   "suggests": "may have tried one fitting example only",
+   "next": "look for a case that breaks it"
+  },
+  "sees-only-some-cases": {
+   "looks": "says some cases only, though it holds always or never",
+   "suggests": "may not trust the rule, or thinks of another meaning of a word",
+   "next": "say the rule, then try the oddest case you can think of"
+  },
+  "rejects-a-true-claim": {
+   "looks": "calls a claim never true though a case fits",
+   "suggests": "may have tried one breaking example only",
+   "next": "look for one case where it does hold"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-the-parts",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "parts",
+    "items": [
+     {
+      "id": "i1",
+      "a": "26",
+      "no": {
+       "4": "subtracts-the-wrong-things",
+       "52": "counts-one-kind-twice"
+      },
+      "show": "iron: 26 protons, 30 neutrons"
+     },
+     {
+      "id": "i2",
+      "a": "11",
+      "no": {
+       "12": "takes-the-neutrons",
+       "23": "adds-protons-and-neutrons"
+      },
+      "show": "sodium: 11 protons, 12 neutrons"
+     },
+     {
+      "id": "i3",
+      "a": "29",
+      "no": {
+       "7": "subtracts-the-wrong-things",
+       "36": "takes-the-neutrons"
+      },
+      "show": "copper: 29 protons, 36 neutrons"
+     },
+     {
+      "id": "i4",
+      "a": "47",
+      "no": {
+       "60": "takes-the-neutrons",
+       "94": "counts-one-kind-twice"
+      },
+      "show": "silver: 47 protons, 60 neutrons"
+     },
+     {
+      "id": "i5",
+      "a": "20",
+      "no": {
+       "19": "one-off",
+       "54": "adds-instead"
+      },
+      "show": "chlorine: atomic number 17, mass number 37"
+     },
+     {
+      "id": "i6",
+      "a": "118",
+      "no": {
+       "117": "one-off",
+       "276": "adds-instead"
+      },
+      "show": "gold: atomic number 79, mass number 197"
+     },
+     {
+      "id": "i7",
+      "a": "34",
+      "no": {
+       "29": "takes-the-protons",
+       "33": "one-off"
+      },
+      "show": "copper: atomic number 29, mass number 63"
+     },
+     {
+      "id": "i8",
+      "a": "16",
+      "no": {
+       "31": "repeats-the-total",
+       "46": "adds-instead"
+      },
+      "show": "phosphorus: atomic number 15, mass number 31"
+     },
+     {
+      "id": "i9",
+      "a": "29",
+      "no": {
+       "27": "lets-the-nucleus-change",
+       "28": "lets-the-nucleus-change"
+      },
+      "show": "a copper atom with 29 protons loses 1 electron"
+     },
+     {
+      "id": "i10",
+      "a": "13",
+      "no": {
+       "10": "lets-the-nucleus-change",
+       "16": "lets-the-nucleus-change"
+      },
+      "show": "an aluminum atom with 13 protons loses 3 electrons"
+     },
+     {
+      "id": "i11",
+      "a": "12",
+      "no": {
+       "10": "lets-the-nucleus-change",
+       "14": "lets-the-nucleus-change"
+      },
+      "show": "a magnesium atom with 12 protons loses 2 electrons"
+     },
+     {
+      "id": "i12",
+      "a": "26",
+      "no": {
+       "23": "lets-the-nucleus-change",
+       "29": "lets-the-nucleus-change"
+      },
+      "show": "an iron atom with 26 protons loses 3 electrons"
+     },
+     {
+      "id": "i13",
+      "a": "50 m",
+      "no": {
+       "50,000 m": "forgets-the-millimeters",
+       "500 m": "one-step-of-ten-off"
+      },
+      "show": "In the model the nucleus is a bead 5 mm wide."
+     },
+     {
+      "id": "i14",
+      "a": "80 m",
+      "no": {
+       "800 m": "one-step-of-ten-off",
+       "8 m": "one-step-of-ten-off"
+      },
+      "show": "In the model the nucleus is a bead 8 mm wide."
+     },
+     {
+      "id": "i15",
+      "a": "40 m",
+      "no": {
+       "400 m": "one-step-of-ten-off",
+       "40,000 m": "forgets-the-millimeters"
+      },
+      "show": "In the model the nucleus is a bead 4 mm wide."
+     },
+     {
+      "id": "i16",
+      "a": "70 m",
+      "no": {
+       "700 m": "one-step-of-ten-off",
+       "70,000 m": "forgets-the-millimeters"
+      },
+      "show": "In the model the nucleus is a bead 7 mm wide."
+     },
+     {
+      "id": "i17",
+      "a": "11",
+      "no": {
+       "9": "turns-the-sign",
+       "10": "gives-the-electrons"
+      },
+      "show": "an ion with 10 electrons and a charge of +1"
+     },
+     {
+      "id": "i18",
+      "a": "30",
+      "no": {
+       "26": "turns-the-sign",
+       "28": "gives-the-electrons"
+      },
+      "show": "an ion with 28 electrons and a charge of +2"
+     },
+     {
+      "id": "i19",
+      "a": "20",
+      "no": {
+       "16": "turns-the-sign",
+       "18": "gives-the-electrons"
+      },
+      "show": "an ion with 18 electrons and a charge of +2"
+     },
+     {
+      "id": "i20",
+      "a": "13",
+      "no": {
+       "7": "turns-the-sign",
+       "10": "gives-the-electrons"
+      },
+      "show": "an ion with 10 electrons and a charge of +3"
+     },
+     {
+      "id": "i21",
+      "a": "62",
+      "no": {
+       "60": "thinks-isotopes-are-alike",
+       "63": "one-off"
+      },
+      "show": "First silver atom: 47 protons, 60 neutrons. The second has mass number 109."
+     },
+     {
+      "id": "i22",
+      "a": "17",
+      "no": {
+       "16": "thinks-isotopes-are-alike",
+       "18": "one-off"
+      },
+      "show": "First sulfur atom: 16 protons, 16 neutrons. The second has mass number 33."
+     },
+     {
+      "id": "i23",
+      "a": "8",
+      "no": {
+       "6": "thinks-isotopes-are-alike",
+       "14": "repeats-the-total"
+      },
+      "show": "First carbon atom: 6 protons, 6 neutrons. The second has mass number 14."
+     },
+     {
+      "id": "i24",
+      "a": "33",
+      "no": {
+       "34": "one-off",
+       "59": "repeats-the-total"
+      },
+      "show": "First iron atom: 26 protons, 30 neutrons. The second has mass number 59."
+     }
+    ]
+   }
+  },
+  {
+   "id": "always-sometimes-never",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "groups": {
+     "always": "always true",
+     "some": "true in some cases only",
+     "never": "never true"
+    },
+    "items": [
+     {
+      "t": "A gold atom has 79 protons.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Nearly all the mass of an atom is in its nucleus.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "An atom with 8 protons is oxygen.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A neutral atom has as many electrons as protons.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A nucleus is far smaller than its atom.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Two atoms with different numbers of protons are of different elements.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Atoms are too small for a microscope that works with visible light.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A drawing of an atom leaves something out.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Half of a gold atom would no longer be gold.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "An electron carries a minus charge.",
+      "g": "always",
+      "e": {
+       "some": "sees-only-some-cases",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "An atom has as many neutrons as protons.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "An atom is neutral.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Two carbon atoms have the same number of neutrons.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Atoms are joined to other atoms.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "An atom has neutrons in its nucleus.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Two atoms of the same element have the same mass.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A pure substance consists of one kind of atom only.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "An atom keeps all its electrons when it meets others.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The atoms in a solid all belong to one element.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "An atom has more neutrons than protons.",
+      "g": "some",
+      "e": {
+       "always": "calls-it-always-true",
+       "never": "rejects-a-true-claim"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A single copper atom is reddish and shiny.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "When ice melts, its atoms melt.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A warmed rod gets longer because its atoms swell.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Electrons run round the nucleus on fixed rings, like planets.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "An atom that loses an electron becomes another element.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Living things are made of living atoms.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Between the atoms of a gas there is air.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A proton is lighter than an electron.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "There are more kinds of protons than of elements.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "An atom ends in a firm skin.",
+      "g": "never",
+      "e": {
+       "always": "calls-it-always-true",
+       "some": "sees-only-some-cases"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "walk-to-the-edge",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a poppy seed, about 1 mm wide",
+      "w": "about 10 m wide: the edge is 5 m from the seed",
+      "o": "in the middle of a large room or a yard"
+     },
+     {
+      "m": "a pea, about 8 mm wide",
+      "w": "about 80 m wide: the edge is 40 m from the pea",
+      "o": "in the middle of a sports field, or worked out on a map"
+     },
+     {
+      "m": "a ball, about 7 cm wide",
+      "w": "about 700 m wide: the edge is 350 m from the ball",
+      "o": "on a map of your town, not on foot"
+     }
+    ]
+   },
+   "materials": "the thing named, or a drawn dot of that size; a map or a long tape measure; paper",
+   "setup": "the nucleus is {m}; an atom is about 10,000 times as wide as its nucleus, some even more",
+   "ask": "work out the width of the whole atom | check with: {w} | show it {o} | an electron is far too small to be shown: what do you say to somebody who asks where it is? | take a strip of paper 10 cm long and cut it in half again and again: how many cuts can you do? about 30 would take you to one atom | what does the drawing in a book get wrong, and why is it drawn so all the same?",
+   "watch": [
+    {
+     "see": "you say that the rest is air",
+     "means": "air is made of atoms",
+     "next": "there is no stuff there; it is the region where the electrons may be found"
+    },
+    {
+     "see": "you find the drawing in the book too small for the truth",
+     "means": "right: at the true scale the nucleus could not be seen",
+     "next": "what is that drawing good for?"
+    },
+    {
+     "see": "you get about eight cuts",
+     "means": "more is hardly possible by hand",
+     "next": "work out on paper: 10 cm halved 30 times"
+    },
+    {
+     "see": "you say an electron is on a ring at the edge",
+     "means": "the ring is a help for counting",
+     "next": "say: likely here, less likely there"
+    }
+   ],
+   "safety": "no walking near a road or alone where you may not go: use the map | small things away from small children"
+  },
+  {
+   "id": "what-is-wrong-with-the-picture",
+   "can": "picture",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a dot in the middle and dots on rings around it, like planets",
+      "g": "the counting of the electrons, and which are farther out",
+      "b": "there are no rings, and the sizes are far from true"
+     },
+     {
+      "p": "a small hard ball",
+      "g": "how atoms pack in a solid, how gases bounce",
+      "b": "it has no parts and seems to have a skin"
+     },
+     {
+      "p": "a fuzzy cloud with a point in it",
+      "g": "where electrons are likely to be",
+      "b": "single electrons cannot be counted; the point is still drawn far too large"
+     },
+     {
+      "p": "colored balls joined by sticks",
+      "g": "which atoms are joined, and in what shape",
+      "b": "atoms have no colors, and there are no sticks"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a carbon atom, 6 protons, 6 neutrons, 6 electrons, or a water molecule, in this way: {p}",
+   "ask": "what is this picture good for? | what does it get wrong? | check with: good for {g}; wrong: {b} | which question could you answer with it, and which not? | choose the picture you would use to explain why helium is another stuff than carbon, and say why",
+   "watch": [
+    {
+     "see": "you call the picture false and throw it away",
+     "means": "every model is false somewhere and useful somewhere",
+     "next": "what is it good for?"
+    },
+    {
+     "see": "you take one picture for the real one",
+     "means": "nobody can draw an atom as it is",
+     "next": "compare two pictures of the same atom"
+    },
+    {
+     "see": "you use the number of protons to explain helium and carbon",
+     "means": "that is what counts",
+     "next": "which picture shows protons at all?"
+    },
+    {
+     "see": "you ask how anybody knows",
+     "means": "good question",
+     "next": "instruments with a very fine tip feel out atom after atom on a surface"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "count-the-parts",
+  "counterexample": "always-sometimes-never",
+  "new place": "walk-to-the-edge",
+  "find the error": "what-is-wrong-with-the-picture"
+ },
+ "left_out": {
+  "the table of elements, bonds": "later topics",
+  "pulling and pushing charges": "electric-charge-conceptual"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Atom",
+  "https://edu.rsc.org/resources/chemical-structure/1139.article (summary only)",
+  "https://edu.rsc.org/education-research/help-learners-understand-and-compare-the-bohr-and-electron-cloud-models/4020013.article (summary only)"
+ ],
+ "lines": {
+  "parts.i1": "how many electrons does this neutral atom have?",
+  "parts.i1.why": "neutral: one minus for each plus, so 26",
+  "parts.i2": "how many electrons does this neutral atom have?",
+  "parts.i2.why": "neutral: one minus for each plus, so 11",
+  "parts.i3": "how many electrons does this neutral atom have?",
+  "parts.i3.why": "neutral: one minus for each plus, so 29",
+  "parts.i4": "how many electrons does this neutral atom have?",
+  "parts.i4.why": "neutral: one minus for each plus, so 47",
+  "parts.i5": "the mass number counts protons and neutrons together; how many neutrons are there?",
+  "parts.i5.why": "37 − 17 = 20",
+  "parts.i6": "the mass number counts protons and neutrons together; how many neutrons are there?",
+  "parts.i6.why": "197 − 79 = 118",
+  "parts.i7": "the mass number counts protons and neutrons together; how many neutrons are there?",
+  "parts.i7.why": "63 − 29 = 34",
+  "parts.i8": "the mass number counts protons and neutrons together; how many neutrons are there?",
+  "parts.i8.why": "31 − 15 = 16",
+  "parts.i9": "electrons get lost on the way; how many protons does the ion have?",
+  "parts.i9.why": "electrons leave from outside; the nucleus keeps 29, so it is still copper",
+  "parts.i10": "electrons get lost on the way; how many protons does the ion have?",
+  "parts.i10.why": "electrons leave from outside; the nucleus keeps 13, so it is still aluminum",
+  "parts.i11": "electrons get lost on the way; how many protons does the ion have?",
+  "parts.i11.why": "electrons leave from outside; the nucleus keeps 12, so it is still magnesium",
+  "parts.i12": "electrons get lost on the way; how many protons does the ion have?",
+  "parts.i12.why": "electrons leave from outside; the nucleus keeps 26, so it is still iron",
+  "parts.i13": "an atom is about 10,000 times as wide as its nucleus; how wide is the whole model?",
+  "parts.i13.why": "50,000 mm are 50 m",
+  "parts.i14": "an atom is about 10,000 times as wide as its nucleus; how wide is the whole model?",
+  "parts.i14.why": "80,000 mm are 80 m",
+  "parts.i15": "an atom is about 10,000 times as wide as its nucleus; how wide is the whole model?",
+  "parts.i15.why": "40,000 mm are 40 m",
+  "parts.i16": "an atom is about 10,000 times as wide as its nucleus; how wide is the whole model?",
+  "parts.i16.why": "70,000 mm are 70 m",
+  "parts.i17": "what is its atomic number, that is, its number of protons?",
+  "parts.i17.why": "1 more plus than minus: 10 + 1 = 11, which is sodium",
+  "parts.i18": "what is its atomic number, that is, its number of protons?",
+  "parts.i18.why": "2 more plus than minus: 28 + 2 = 30, which is zinc",
+  "parts.i19": "what is its atomic number, that is, its number of protons?",
+  "parts.i19.why": "2 more plus than minus: 18 + 2 = 20, which is calcium",
+  "parts.i20": "what is its atomic number, that is, its number of protons?",
+  "parts.i20.why": "3 more plus than minus: 10 + 3 = 13, which is aluminum",
+  "parts.i21": "a second atom of the same element is a little heavier; how many neutrons has it?",
+  "parts.i21.why": "The protons stay 47: 109 − 47 = 62.",
+  "parts.i22": "a second atom of the same element is a little heavier; how many neutrons has it?",
+  "parts.i22.why": "the protons stay 16: 33 − 16 = 17",
+  "parts.i23": "a second atom of the same element is a little heavier; how many neutrons has it?",
+  "parts.i23.why": "The protons stay 6: 14 − 6 = 8.",
+  "parts.i24": "a second atom of the same element is a little heavier; how many neutrons has it?",
+  "parts.i24.why": "the protons stay 26: 59 − 26 = 33",
+  "claim": "is this claim always true, true in some cases only, or never true?",
+  "claim.always": "it holds in every case",
+  "claim.some": "one case fits and another breaks it",
+  "claim.never": "no case fits",
+  "claim.r1": "the number of protons makes it gold",
+  "claim.r2": "electrons are nearly two thousand times lighter than a proton",
+  "claim.r3": "8 is the number of oxygen, whatever else is there",
+  "claim.r4": "that is what neutral means",
+  "claim.r5": "at least some thousand times narrower",
+  "claim.r6": "the number of protons is the name",
+  "claim.r7": "light waves are thousands of times longer than an atom is wide",
+  "claim.r8": "every drawing is a model",
+  "claim.r9": "it would have fewer protons",
+  "claim.r10": "every one of them, in every atom",
+  "claim.r11": "carbon often 6 and 6; aluminum 13 and 14",
+  "claim.r12": "many are; one that has lost or gained an electron is not",
+  "claim.r13": "most have 6, some have 8",
+  "claim.r14": "in water they are; in helium gas each is alone",
+  "claim.r15": "nearly all have; the commonest hydrogen has none",
+  "claim.r16": "with another number of neutrons the mass differs",
+  "claim.r17": "copper does; water does not",
+  "claim.r18": "sodium gives one away to chlorine; helium keeps its two",
+  "claim.r19": "in pure gold yes, in table salt no",
+  "claim.r20": "aluminum has 14 and 13; helium mostly has 2 and 2",
+  "claim.r21": "color and shine come from very many atoms together",
+  "claim.r22": "they stay as they are and only move past one another",
+  "claim.r23": "the atoms move more and keep more distance; they do not swell",
+  "claim.r24": "there are no such paths; one can only say where they are likely to be",
+  "claim.r25": "the protons decide, and they are all still there",
+  "claim.r26": "the carbon in a leaf is the same as in soot",
+  "claim.r27": "there is nothing; air itself is made of atoms and molecules",
+  "claim.r28": "it is nearly two thousand times heavier",
+  "claim.r29": "a proton in gold is the same as one in oxygen",
+  "claim.r30": "the cloud of its electrons thins out, without an edge"
+ }
+}

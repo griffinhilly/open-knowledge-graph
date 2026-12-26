@@ -1,0 +1,168 @@
+{
+ "title": "Reading web addresses",
+ "intro": "You are learning the parts of a web address and how to find who owns a site. That helps you spot a false page.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two ideas that sit close together may still be one thing for you.",
+   "next": "Say in one sentence what the one does and the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this word yet.",
+   "next": "Read its meaning on the page once more. Then find the word in the clue that decides."
+  },
+  "trusts-the-address-too-far": {
+   "means": "You may believe that an address proves honesty, truth or safety. A padlock or a tidy name can look like a certificate.",
+   "next": "Ask: could a cheat buy this too?"
+  },
+  "trusts-the-address-too-little": {
+   "means": "You doubted something that the address does show. Not everything in it can be faked.",
+   "next": "Cut at the first single slash. The name before it cannot be borrowed."
+  }
+ },
+ "tasks": {
+  "whose-page-is-it": {
+   "title": "Whose page is it?",
+   "about": "This checks that you can find the name that owns a site inside a long address."
+  },
+  "what-an-address-can-tell": {
+   "title": "What can it tell?",
+   "about": "This checks that you know what an address can show and what it cannot."
+  },
+  "build-the-trick": {
+   "title": "Build the trick",
+   "materials": "Paper and a pencil in two colors.",
+   "setup": "Work on paper only.\nThe honest site is {real}.\nA cheat sends the message: “{bait}”",
+   "say": "Write one address that would fool a hurried reader. Use only names that end in .example, an ending that is kept for examples and belongs to nobody.\nThen compare with one possible answer:\n{c}\nMark the first single slash. In the second color, underline the last two parts before it. That is the owner.\nWrite under it, in one sentence, why the trick works. We read from the left and stop when we know a word.\nNow write the rule that beats it, in ten words or fewer.\nWhat would you do instead of using the link? Go to the site your own way.",
+   "watch": [
+    {
+     "see": "If you underline the first name.",
+     "means": "That is the habit of reading from the left.",
+     "next": "Begin at the slash and go left."
+    },
+    {
+     "see": "If you said it is false because https is missing.",
+     "means": "A cheat can have https too.",
+     "next": "Add https:// to your trick. Is it honest now?"
+    },
+    {
+     "see": "If your trick uses a hyphen.",
+     "means": "That is a good one, since the whole hyphen word is a new name.",
+     "next": "Ask: who could have registered it?"
+    },
+    {
+     "see": "If you want to try the address in a browser.",
+     "means": "That is not needed, because it stays on paper.",
+     "next": "Cut and underline instead."
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts. The false address stays on paper: type it nowhere and send it to nobody."
+  },
+  "where-the-rule-needs-care": {
+   "title": "Where the rule breaks",
+   "materials": "Paper and a pencil.",
+   "setup": "A rule is good when you know where it fails.\nThe rule: cut at the first single slash and read the last two parts.\nThe hard case: {case}.",
+   "say": "Say or write what the plain rule gives here.\nThen compare with what is really so: {v}.\nAdd one line to the rule, so that it covers this case.\nFind one more case that could break your new rule.",
+   "watch": [
+    {
+     "see": "If you say that “co.example” is the owner.",
+     "means": "That takes the plain rule by the letter.",
+     "next": "Ask: could one shop own every address in a country?"
+    },
+    {
+     "see": "If you say the rule is useless.",
+     "means": "One hard case has not killed it.",
+     "next": "Count how many addresses it does solve."
+    },
+    {
+     "see": "If you want to open it to find out.",
+     "means": "Opening is what the sender wants.",
+     "next": "Find a way that starts from you."
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts. Open no strange link and no strange code to test the rule.",
+   "values": {
+    "the owner is sho.example, a link shortener; where it leads cannot be seen; look the event up yourself": "the owner is sho.example, a link shortener. Where it leads cannot be seen, so look the event up yourself",
+    "it is an address in a picture; a sticker can cover the real one; read the address that your device shows before you open it, or type the known one": "it is an address in a picture, and a sticker can cover the real one. Read the address that your device shows before you open it, or type the known one",
+    "the words on a link and its address are two things; on a computer, rest the mouse on it and read the address in the corner; on a phone, go there your own way": "the words on a link and its address are two things. On a computer, rest the mouse on it and read the address in the corner. On a phone, go there your own way",
+    "the ending is .co.example, in two parts, so the name is bluebird.co.example": "the ending is .co.example, in two parts, so the name is bluebird.co.example"
+   }
+  }
+ },
+ "lines": {
+  "own": "Which name owns the site behind this address? Tap one. Then tap the check mark.",
+  "own.why": "Cut at the first single slash after https://. Then read the last two parts that are left.",
+  "own.w1": "Cut at the first single slash. The last two parts that are left are bluebird.example.",
+  "own.w2": "Cut at the first single slash. The last two parts that are left are cityzoo.example.",
+  "own.w3": "Cut at the first single slash. The last two parts that are left are moss-books.example.",
+  "own.w4": "Cut at the first single slash. The last two parts that are left are riverbus.example.",
+  "own.w5": "Cut at the first single slash. The last two parts that are left are paycheck-desk.example.",
+  "own.w6": "Cut at the first single slash. The last two parts that are left are login-help.example.",
+  "own.w7": "Cut at the first single slash. The last two parts that are left are bluebird.example. The part “shop” belongs to the same site.",
+  "own.w8": "Cut at the first single slash. The last two parts that are left are cityzoo.example. The part “map” belongs to the same site.",
+  "own.w9": "Cut at the first single slash. The last two parts that are left are moss-books.example. The part “help” belongs to the same site.",
+  "own.w10": "Cut at the first single slash. The last two parts that are left are riverbus.example. The part “night” belongs to the same site.",
+  "own.w11": "Cut at the first single slash. The last two parts that are left are paycheck-desk.example. The part “my” belongs to the same site.",
+  "own.w12": "Cut at the first single slash. The last two parts that are left are login-help.example. The part “en” belongs to the same site.",
+  "own.w13": "Cut at the first single slash. The last two parts that are left are login-help.example. The name bluebird.example was only put in front, and anybody can do that.",
+  "own.w14": "Cut at the first single slash. The last two parts that are left are paycheck-desk.example. The name cityzoo.example was only put in front, and anybody can do that.",
+  "own.w15": "Cut at the first single slash. The last two parts that are left are riverbus.example. The name moss-books.example was only put in front, and anybody can do that.",
+  "own.w16": "Cut at the first single slash. The last two parts that are left are bluebird.example. The name riverbus.example was only put in front, and anybody can do that.",
+  "own.w17": "Cut at the first single slash. The last two parts that are left are cityzoo.example. The name paycheck-desk.example was only put in front, and anybody can do that.",
+  "own.w18": "Cut at the first single slash. The last two parts that are left are moss-books.example. The name login-help.example was only put in front, and anybody can do that.",
+  "own.w19": "Cut at the first single slash. The last two parts that are left are login-help.example. The name cityzoo.example stands after the slash, so it is only a name for a page.",
+  "own.w20": "Cut at the first single slash. The last two parts that are left are paycheck-desk.example. The name bluebird.example stands after the slash, so it is only a name for a page.",
+  "own.w21": "Cut at the first single slash. The last two parts that are left are riverbus.example. The name paycheck-desk.example stands after the slash, so it is only a name for a page.",
+  "own.w22": "Cut at the first single slash. The last two parts that are left are bluebird.example. The name login-help.example stands after the slash, so it is only a name for a page.",
+  "own.w23": "Cut at the first single slash. The last two parts that are left are cityzoo.example. The name moss-books.example stands after the slash, so it is only a name for a page.",
+  "own.w24": "Cut at the first single slash. The last two parts that are left are moss-books.example. The name riverbus.example stands after the slash, so it is only a name for a page.",
+  "own.w25": "Cut at the first single slash. The last two parts that are left are login-help.example. The name moss-books.example stands in the notes behind the question mark.",
+  "own.w26": "Cut at the first single slash. The last two parts that are left are paycheck-desk.example. The name riverbus.example stands in the notes behind the question mark.",
+  "own.w27": "Cut at the first single slash. The last two parts that are left are riverbus.example. The name cityzoo.example stands in the notes behind the question mark.",
+  "own.w28": "Cut at the first single slash. The last two parts that are left are bluebird.example. The name paycheck-desk.example stands in the notes behind the question mark.",
+  "own.w29": "Cut at the first single slash. The last two parts that are left are cityzoo.example. The name login-help.example stands in the notes behind the question mark.",
+  "own.w30": "Cut at the first single slash. The last two parts that are left are moss-books.example. The name bluebird.example stands in the notes behind the question mark.",
+  "own.w31": "Cut at the first single slash. The last two parts that are left are login-help.example. The words “riverbus” and “secure” may be chosen freely by the owner.",
+  "own.w32": "Cut at the first single slash. The last two parts that are left are paycheck-desk.example. The words “moss-books” and “secure” may be chosen freely by the owner.",
+  "own.w33": "Cut at the first single slash. The last two parts that are left are riverbus.example. The words “bluebird” and “secure” may be chosen freely by the owner.",
+  "own.w34": "Cut at the first single slash. The last two parts that are left are bluebird.example. The words “cityzoo” and “secure” may be chosen freely by the owner.",
+  "own.w35": "Cut at the first single slash. The last two parts that are left are cityzoo.example. The words “bluebird” and “secure” may be chosen freely by the owner.",
+  "own.w36": "Cut at the first single slash. The last two parts that are left are moss-books.example. The words “paycheck-desk” and “secure” may be chosen freely by the owner.",
+  "tell": "Can you know this from the address alone? Tap one. Then tap the check mark.",
+  "tell.y": "This can be read off the address itself.",
+  "tell.n": "An address names a place; it says nothing about the people or the truth behind it.",
+  "tell.w1": "“https” at the front says so.",
+  "tell.w2": "The last parts before the first single slash.",
+  "tell.w3": "Compare the last parts before the slash.",
+  "tell.w4": "Compare it letter by letter.",
+  "tell.w5": ".com, .org and .net stand right at the end of the name.",
+  "tell.w6": "Behind the slash it is only a page name.",
+  "tell.w7": "The registered name is the same or it is not.",
+  "tell.w8": "Words in front with a dot belong to the name behind them.",
+  "tell.w9": "The last two parts are pay.example.",
+  "tell.w10": "A hyphen makes a new name.",
+  "tell.w11": "It stands after the question mark.",
+  "tell.w12": "Look slowly, or copy it into a large font.",
+  "tell.w13": "Honest people and cheats can both register a name.",
+  "tell.w14": "Only its record with other buyers can tell.",
+  "tell.w15": "Both can stand on the same site.",
+  "tell.w16": "Look for the writer somewhere else.",
+  "tell.w17": "Anybody can register a name for little money.",
+  "tell.w18": "A date in the address can be old or invented.",
+  "tell.w19": "It stands for a private connection, not for good conduct.",
+  "tell.w20": "The name does not check files.",
+  "tell.w21": "No address counts visitors.",
+  "tell.w22": "The address says where it leads, not who sent it.",
+  "tell.w23": "Read the privacy page, and give less.",
+  "tell.w24": "Anyone can write praise on their own page.",
+  "tell.w25": "It stands in the name, before the first single slash.",
+  "tell.w26": "Words after the slash name a page.",
+  "tell.w27": "It stands at the very front.",
+  "tell.w28": "No address says who sat at the keyboard.",
+  "tell.w29": "For that you must compare shops.",
+  "tell.w30": "An address does not promise to stay."
+ }
+}

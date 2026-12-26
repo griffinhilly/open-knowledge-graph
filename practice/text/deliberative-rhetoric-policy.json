@@ -1,0 +1,193 @@
+{
+ "title": "Deliberative Rhetoric and Policy Argument",
+ "intro": "You are learning to argue about what should be done next. A good proposal names a result, a value and a cost.",
+ "errors": {
+  "takes-it-for-a-result": {
+   "means": "You called it a result. A good thing is not always a result.",
+   "next": "Ask whether anybody could measure it afterward."
+  },
+  "takes-it-for-a-value": {
+   "means": "You called it a value. The serious tone may have led you.",
+   "next": "Ask whether it says what is right or what will happen."
+  },
+  "misses-the-comparison": {
+   "means": "Two plans are weighed here. The second may stand in half a sentence.",
+   "next": "Count the plans in the sentence."
+  },
+  "nice-but-not-needed": {
+   "means": "This would help the plan, but the plan can work without it.",
+   "next": "Suppose that it is false, and ask whether the plan still works."
+  },
+  "already-given": {
+   "means": "This is true, but the text has said it already.",
+   "next": "Look for what the text does not say."
+  },
+  "beside-the-point": {
+   "means": "This shares the theme, but not the way the plan works.",
+   "next": "Draw an arrow from the plan to its goal and see where this stands."
+  }
+ },
+ "tasks": {
+  "result-value-or-comparison": {
+   "title": "Result, value or comparison?",
+   "about": "You tell three kinds of reasons apart."
+  },
+  "what-must-be-true": {
+   "title": "What must be true?",
+   "about": "You find what a plan needs in order to work."
+  },
+  "a-proposal-with-its-price": {
+   "title": "A proposal with its price",
+   "materials": "paper, or a blank document",
+   "setup": "A made-up case:\n{p}.",
+   "say": "Write a proposal, a suggested plan, of about 120 words.\n1. Who should do what, by when?\n2. What result do you expect, and what must be true for it?\n3. Which value speaks for it?\n4. What does it cost in money, time or something lost?\n5. What is the best rival plan, in words its friends would accept? Why is yours better?\n6. How would you see after three months that it fails?\nRead it aloud, as if to people who vote tonight.",
+   "watch": [
+    {
+     "see": "If the cost is missing:",
+     "means": "Every plan has a cost.",
+     "next": "Ask who has to get up earlier, pay or give something up."
+    },
+    {
+     "see": "If the rival plan sounds silly:",
+     "means": "Then it is not the best rival.",
+     "next": "Ask somebody who likes it to write that sentence."
+    },
+    {
+     "see": "If you gave a value without a result, or a result without a value:",
+     "means": "Many listeners need both.",
+     "next": "Add the missing half."
+    },
+    {
+     "see": "If you promised too much:",
+     "means": "Nobody can know the future.",
+     "next": "Write “I expect ..., because ...” in your own words."
+    }
+   ]
+  },
+  "argue-for-the-other-side": {
+   "title": "Speak for the side that the coin picks",
+   "materials": "paper, a pencil and a coin",
+   "setup": "The plan: {p}.\nTwo starting points:\n{r}",
+   "say": "Note which side you lean to, and hide the note.\nToss a coin to get the side you speak for.\nFind a result, a value and a comparison.\nSay, sign or write them in one minute.\nNow answer from the other side. Begin with “You are right that ...”\nLook at your note. Has anything moved? Both yes and no are fine.\nWhich point could you not answer? Think about that one.",
+   "watch": [
+    {
+     "see": "If you made the other side weak:",
+     "means": "This happens easily without anybody meaning it.",
+     "next": "Ask whether a friend of that side would sign your sentence."
+    },
+    {
+     "see": "If you gave three results and no value:",
+     "means": "The plan sounds like arithmetic.",
+     "next": "Say why anybody should care about this result."
+    },
+    {
+     "see": "If you feel torn:",
+     "means": "That is a sign that both sides have a case.",
+     "next": "Write down what fact would tip the scale."
+    },
+    {
+     "see": "When it gets heated with a partner:",
+     "means": "The coin chose the side, not you.",
+     "next": "Swap sides and go on."
+    }
+   ],
+   "safety": "Keep to the small cases on the card. You need not tell anybody what you or your family think about politics.",
+   "values": {
+    "weekends belong to rest and to friends / some want one long quiet day to work": "“Weekends belong to rest and to friends.”\n“Some want one long quiet day to work.”",
+    "string and rubber end up in the river / small shops live from the sale": "“String and rubber end up in the river.”\n“Small shops live from the sale.”",
+    "nobody sits alone / some need a quiet corner": "“Nobody sits alone.”\n“Some need a quiet corner.”",
+    "neighbors and bats need the dark / workers can only train late": "“Neighbors and bats need the dark.”\n“Workers can only train late.”"
+   }
+  }
+ },
+ "lines": {
+  "reason.r1": "One could measure later whether the cars are slower.",
+  "reason.r2": "One could look later whether the books are dry.",
+  "reason.r3": "One could count later whether the buses are full.",
+  "reason.r4": "One could count later how much music time is lost; a bad result is a result too.",
+  "reason.r5": "One could count in August whether forty people were fed.",
+  "reason.r6": "One could check later whether the rents went up.",
+  "reason.r7": "One could count later whether three hundred people came.",
+  "reason.r8": "One could look later whether the owls are gone.",
+  "reason.r9": "One could look after a year whether the paint peels.",
+  "reason.r10": "One could see later whether the two groups sit together.",
+  "reason.r11": "One could look later whether the fields are dry.",
+  "reason.r12": "One could count later whether there are fewer calls.",
+  "reason.v1": "It says what is due to everybody: water without pay.",
+  "reason.v2": "It says what is owed to the builders: honor.",
+  "reason.v3": "It says what is fair: users help to repair.",
+  "reason.v4": "It says what is unfair, though the word “will” sounds like a forecast.",
+  "reason.v5": "It says what is wrong: a decision without the people who live there.",
+  "reason.v6": "It says what we may not do with animals.",
+  "reason.v7": "It says what everybody deserves: a quiet place.",
+  "reason.v8": "It says what a town may not do with common things.",
+  "reason.v9": "It says what matters more, freedom or comfort; it weighs two goods, not two plans.",
+  "reason.v10": "It says who should come first: the weakest.",
+  "reason.v11": "It says what is due to beauty: a place in the yard.",
+  "reason.v12": "It says what is fair: equal votes.",
+  "reason.c1": "It weighs a ditch against a wall.",
+  "reason.c2": "It weighs small and open against large and shut.",
+  "reason.c3": "It weighs paint against tiles, though no word says “better.”",
+  "reason.c4": "It weighs doing nothing against a repair.",
+  "reason.c5": "It weighs the bus against the train.",
+  "reason.c6": "It weighs four short lessons against one long one.",
+  "reason.c7": "It weighs one site against the other.",
+  "reason.c8": "It weighs repairing against buying new.",
+  "reason.c9": "It weighs volunteers against a company.",
+  "reason.c10": "It weighs last year’s plan against this one.",
+  "reason.c11": "It weighs a rule against a talk.",
+  "reason.c12": "It weighs a statue against benches.",
+  "reason": "What kind of reason is this?",
+  "reason.r": "It says what will happen; one could check it later.",
+  "reason.v": "It says what is fair, owed or due; no count could settle it.",
+  "reason.c": "Two ways are weighed against each other.",
+  "needs.i1": "What must be true if this plan is to reach its goal?",
+  "needs.i1.why": "Suppose that nobody reads signs: the plan fails.",
+  "needs.i2": "What must be true if this plan is to reach its goal?",
+  "needs.i2.why": "If nobody wants to come at six, the gym stays empty.",
+  "needs.i3": "What must be true if this plan is to reach its goal?",
+  "needs.i3.why": "Young trees that die give no shade.",
+  "needs.i4": "What must be true if this plan is to reach its goal?",
+  "needs.i4.why": "If they buy all the same, the goal is missed.",
+  "needs.i5": "What must be true if this plan is to reach its goal?",
+  "needs.i5.why": "If the hall costs more than the tickets bring, nothing is left.",
+  "needs.i6": "What must be true if this plan is to reach its goal?",
+  "needs.i6.why": "If fewer are free, the plan works backward.",
+  "needs.i7": "What must be true if this plan is to reach its goal?",
+  "needs.i7.why": "A bin that nobody uses changes nothing.",
+  "needs.i8": "What must be true if this plan is to reach its goal?",
+  "needs.i8.why": "What is forgotten cannot help.",
+  "needs.i9": "What must be true if this plan is to reach its goal?",
+  "needs.i9.why": "A limit that nobody keeps makes no quiet.",
+  "needs.i10": "What must be true if this plan is to reach its goal?",
+  "needs.i10.why": "Whoever does not hear of it does not come.",
+  "needs.i11": "What must be true if this plan is to reach its goal?",
+  "needs.i11.why": "A tutor who cannot explain it does not help, however kind.",
+  "needs.i12": "What must be true if this plan is to reach its goal?",
+  "needs.i12.why": "If they hop past it, the road stays deadly.",
+  "needs.i13": "What must be true if this plan is to reach its goal?",
+  "needs.i13.why": "A guest who reads none of them is no better off.",
+  "needs.i14": "What must be true if this plan is to reach its goal?",
+  "needs.i14.why": "Without a buyer at that price there is no trip.",
+  "needs.i15": "What must be true if this plan is to reach its goal?",
+  "needs.i15.why": "If they live too far away, they cannot walk, ban or no ban.",
+  "needs.i16": "What must be true if this plan is to reach its goal?",
+  "needs.i16.why": "If nobody dares to call, the line stays silent.",
+  "needs.i17": "What must be true if this plan is to reach its goal?",
+  "needs.i17.why": "If they lack sun, compost will not help.",
+  "needs.i18": "What must be true if this plan is to reach its goal?",
+  "needs.i18.why": "Without a screen, or when too ill to watch, they fall behind all the same.",
+  "needs.i19": "What must be true if this plan is to reach its goal?",
+  "needs.i19.why": "If they pay gladly, the books still come late.",
+  "needs.i20": "What must be true if this plan is to reach its goal?",
+  "needs.i20.why": "If all crowd at the old door, nothing is gained.",
+  "needs.i21": "What must be true if this plan is to reach its goal?",
+  "needs.i21.why": "A reminder waters nothing by itself.",
+  "needs.i22": "What must be true if this plan is to reach its goal?",
+  "needs.i22.why": "If choice makes no difference to them, the vote does not either.",
+  "needs.i23": "What must be true if this plan is to reach its goal?",
+  "needs.i23.why": "If all pay the price, as many are used as before.",
+  "needs.i24": "What must be true if this plan is to reach its goal?",
+  "needs.i24.why": "A map in the wrong corner is seen by nobody."
+ }
+}

@@ -1,0 +1,988 @@
+{
+ "topic": "fixed-idioms-and-expressions",
+ "learner": "self",
+ "understand": {
+  "what": "an idiom is a group of words that has a sense of its own: to spill the beans is to tell a secret",
+  "hint": "some idioms can be half guessed from their picture (in the same boat), others not at all (kick the bucket: die); knowing each word is no safe guide",
+  "bend": "the verb changes with the time: she spilled the beans; the key words mostly stay: not she spilled the lentils",
+  "both": "the same words can also be meant word for word: she spilled the beans on the floor; the sentence around them decides",
+  "world": "most idioms do not go word for word into another language; a few pictures are shared by many languages",
+  "reader": "a reader who does not know the idiom is lost: in a notice, plain words are kinder"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells an idiom, the same words meant word for word, and an idiom that has lost a key word"
+  },
+  "sense": {
+   "claim": "explain",
+   "does": "says what a speaker means by an idiom"
+  },
+  "plain": {
+   "claim": "transfer",
+   "does": "rewrites a notice for readers who do not know the idioms"
+  },
+  "picture": {
+   "claim": "produce",
+   "does": "explains a picture phrase from another language and makes a new one"
+  }
+ },
+ "errors": {
+  "takes-the-words-one-by-one": {
+   "looks": "takes the words one by one",
+   "suggests": "may not know this idiom yet; nobody knows them all",
+   "next": "ask: would that make sense in this scene?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "sees-an-idiom-everywhere": {
+   "looks": "sees an idiom where the words mean what they say",
+   "suggests": "may know the idiom and stop reading there",
+   "next": "read to the end: is there a real thing on a real floor?"
+  },
+  "accepts-a-swapped-word": {
+   "looks": "does not notice that a key word was swapped",
+   "suggests": "the sense shines through, so it is easy to miss",
+   "next": "say the idiom as you know it, then compare word by word"
+  },
+  "goes-half-way": {
+   "looks": "chooses a sense that lies close by",
+   "suggests": "may guess from the picture, which is a fair way to begin",
+   "next": "look at what happens next in the scene"
+  }
+ },
+ "tasks": [
+  {
+   "id": "beans-on-the-floor",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "i": "an idiom in its usual words",
+     "w": "literal: just what the words say",
+     "b": "an idiom with a key word changed"
+    },
+    "items": [
+     {
+      "t": "She spilled the beans about the surprise party.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "We played a silly game to break the ice.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "That new phone cost an arm and a leg.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "The exam was a piece of cake; I was done in ten minutes.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Omar let the cat out of the bag about our trip.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "I was feeling under the weather, so I stayed in bed.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "He is pulling your leg; there is no shark in the pool.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "We are all in the same boat: nobody has finished the essay.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "She hit the nail on the head with that answer.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Once in a blue moon, my uncle writes a letter.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "Ana got cold feet and did not go on stage.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "They called it a day at five and went home.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "He was over the moon about his prize.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "You are barking up the wrong tree; I did not take it.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "The twins do not see eye to eye about music.",
+      "g": "i",
+      "e": {
+       "w": "takes-the-words-one-by-one",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "She spilled the beans, and they rolled under the stove.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "The ship had to break the ice to reach the harbor.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "On the statue, an arm and a leg were missing.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "There is a piece of cake for you in the kitchen.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "Please let the cat out of the bag before she scratches it.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "The boat was pulled up on the sand with a rope.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "He is pulling your leg out of the mud.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "We were all in the same boat when it began to leak.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "She hit the nail on the head, and it went into the board.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "The painter put a blue moon above the church.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "I got cold feet in the snow without my boots.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "She called it a day to remember.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "The rocket flew over the moon and took pictures.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "The dog is barking up a tree at a squirrel.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "On the ladder, the keeper and the giraffe were eye to eye.",
+      "g": "w",
+      "e": {
+       "i": "sees-an-idiom-everywhere",
+       "b": "sees-an-idiom-everywhere"
+      }
+     },
+     {
+      "t": "She spilled the lentils about the surprise party.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "We played a silly game to break the frost.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "That new phone cost an arm and a foot.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "The exam was a slice of pie; I was done in ten minutes.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "Omar let the dog out of the bag about our trip.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "I was feeling under the climate, so I stayed in bed.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "He is pulling your arm; there is no shark in the pool.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "We are all in the same ship: nobody has finished the essay.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "She hit the screw on the head with that answer.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "Once in a green moon, my uncle writes a letter.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "Ana got cold toes and did not go on stage.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "They called it a noon at five and went home.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "He was over the sun about his prize.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "You are barking up the wrong bush; I did not take it.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "t": "The twins do not see nose to nose about music.",
+      "g": "b",
+      "e": {
+       "i": "accepts-a-swapped-word",
+       "w": "takes-the-words-one-by-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-speaker-mean",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sense",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The coach says: “We lost, but keep your chin up.”",
+      "a": "Do not lose heart.",
+      "no": {
+       "Look at the ceiling.": "takes-the-words-one-by-one",
+       "Hold your head still.": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rosa says: “I will play it by ear and see who comes.”",
+      "a": "I will decide as things happen.",
+      "no": {
+       "I will listen to music.": "takes-the-words-one-by-one",
+       "I have made a careful plan.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Dad says: “Let us not cross that bridge until we come to it.”",
+      "a": "We will worry about that later, if it happens.",
+      "no": {
+       "We will take another road.": "takes-the-words-one-by-one",
+       "That problem is too hard for us.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Leo says: “My sister gave me the cold shoulder all day.”",
+      "a": "She ignored me.",
+      "no": {
+       "She gave me some cold meat.": "takes-the-words-one-by-one",
+       "She was sick.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The teacher says: “You hit the books hard this week.”",
+      "a": "You studied a lot.",
+      "no": {
+       "You damaged the books.": "takes-the-words-one-by-one",
+       "You disliked reading.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Noor says: “That name rings a bell.”",
+      "a": "I think I have heard it before.",
+      "no": {
+       "It sounds like metal.": "takes-the-words-one-by-one",
+       "I know that person very well.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The captain says: “It is time to face the music.”",
+      "a": "We must accept what follows from what we did.",
+      "no": {
+       "We should turn to the band.": "takes-the-words-one-by-one",
+       "We can enjoy ourselves now.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Mei says: “I am all ears.”",
+      "a": "I am listening carefully.",
+      "no": {
+       "My ears are big.": "takes-the-words-one-by-one",
+       "I have heard enough.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Grandpa says: “That story is hard to swallow.”",
+      "a": "I can hardly believe it.",
+      "no": {
+       "It hurts my throat.": "takes-the-words-one-by-one",
+       "It is too long.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Kofi says: “My job hangs by a thread.”",
+      "a": "I may lose it.",
+      "no": {
+       "I sew all day.": "takes-the-words-one-by-one",
+       "It is easy work.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The cook says: “We ran out of flour, so that is off the table.”",
+      "a": "We cannot do that now.",
+      "no": {
+       "Somebody has cleared the table.": "takes-the-words-one-by-one",
+       "We will do it very soon.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Zara says: “He got up on the wrong side of the bed.”",
+      "a": "He is in a bad mood today.",
+      "no": {
+       "His bed stands by the wall.": "takes-the-words-one-by-one",
+       "He slept too long.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The editor says: “Get to the point.”",
+      "a": "Say the main thing now.",
+      "no": {
+       "Walk to the corner.": "takes-the-words-one-by-one",
+       "Tell us some more details.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ben says: “I put my foot in my mouth again.”",
+      "a": "I said something awkward.",
+      "no": {
+       "I did my stretches.": "takes-the-words-one-by-one",
+       "I ate too fast.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Aunt May says: “It is raining cats and dogs.”",
+      "a": "It is raining very hard.",
+      "no": {
+       "Animals are getting wet.": "takes-the-words-one-by-one",
+       "The rain is about to stop.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Sam says: “Their plan is up in the air.”",
+      "a": "Nothing has been decided.",
+      "no": {
+       "They are going to fly.": "takes-the-words-one-by-one",
+       "It has failed.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The guide says: “We are not out of the woods yet.”",
+      "a": "There may be more trouble.",
+      "no": {
+       "We should have brought a map.": "takes-the-words-one-by-one",
+       "All of our problems are over.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ivy says: “I bit off more than I could chew.”",
+      "a": "I took on too much.",
+      "no": {
+       "I was very hungry.": "takes-the-words-one-by-one",
+       "I finished it all easily.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The baker says: “My helper cut corners.”",
+      "a": "He did a hasty job.",
+      "no": {
+       "He made the cake round.": "takes-the-words-one-by-one",
+       "He worked with great care.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ola says: “Hold your horses.”",
+      "a": "Wait a moment.",
+      "no": {
+       "Look after the animals.": "takes-the-words-one-by-one",
+       "Go as fast as you can.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The nurse says: “He is back on his feet.”",
+      "a": "He is well again.",
+      "no": {
+       "He is standing in the hall.": "takes-the-words-one-by-one",
+       "He has just become ill again.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Tariq says: “She stole the show.”",
+      "a": "Everybody watched her most of all.",
+      "no": {
+       "She took something that was not hers.": "takes-the-words-one-by-one",
+       "She left before the end.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Mom says: “I will sleep on it.”",
+      "a": "I will decide tomorrow.",
+      "no": {
+       "I need a softer pillow.": "takes-the-words-one-by-one",
+       "I have already said yes to it.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The clerk says: “Your guess is as good as mine.”",
+      "a": "I do not know either.",
+      "no": {
+       "You guess very well.": "takes-the-words-one-by-one",
+       "You are quite right about it.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Lena says: “We should clear the air.”",
+      "a": "We should talk it through.",
+      "no": {
+       "We should open a window.": "takes-the-words-one-by-one",
+       "We should not speak about it at all.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Raj says: “That was the last straw.”",
+      "a": "After all the rest, that was too much.",
+      "no": {
+       "There are no straws left.": "takes-the-words-one-by-one",
+       "That was the best thing of all.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The mayor says: “The ball is in your court.”",
+      "a": "It is your turn to act.",
+      "no": {
+       "Come and play tennis.": "takes-the-words-one-by-one",
+       "You have already lost the game.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Eva says: “He turned a blind eye.”",
+      "a": "He saw it and did nothing.",
+      "no": {
+       "He cannot see well.": "takes-the-words-one-by-one",
+       "He never knew about it.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Finn says: “I am on the fence.”",
+      "a": "I cannot decide yet.",
+      "no": {
+       "I am sitting outside.": "takes-the-words-one-by-one",
+       "I am against the whole idea.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The boss says: “Think outside the box.”",
+      "a": "Look for an unusual idea.",
+      "no": {
+       "Work in the open air.": "takes-the-words-one-by-one",
+       "Follow the usual steps.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Uma says: “You took the words right out of my mouth.”",
+      "a": "I was about to say the same.",
+      "no": {
+       "You did not let me speak at all.": "goes-half-way",
+       "You made me forget my words.": "takes-the-words-one-by-one"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Hugo says: “It slipped my mind.”",
+      "a": "I forgot it.",
+      "no": {
+       "I fell on the ice.": "takes-the-words-one-by-one",
+       "I changed my mind about it.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Pia says: “He is a big fish in a small pond.”",
+      "a": "He is important, but only in a small group.",
+      "no": {
+       "He swims well.": "takes-the-words-one-by-one",
+       "He is famous everywhere.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Theo says: “Bite the bullet and call them.”",
+      "a": "Do the unpleasant thing now.",
+      "no": {
+       "Do not eat before you call them.": "takes-the-words-one-by-one",
+       "Wait until it feels easy.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Gita says: “I got the wrong end of the stick.”",
+      "a": "I misunderstood.",
+      "no": {
+       "I hurt my hand.": "takes-the-words-one-by-one",
+       "I was treated badly.": "goes-half-way"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Max says: “We killed two birds with one stone.”",
+      "a": "One action solved two problems.",
+      "no": {
+       "We went hunting.": "takes-the-words-one-by-one",
+       "We did the same job twice.": "goes-half-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-notice-for-everybody",
+   "can": "plain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "Tryouts are Friday. Do not get cold feet! It is a piece of cake, and if you miss it, you have missed the boat.",
+      "p": "Tryouts are Friday. Do not be afraid to come. It is easy. There will be no second date."
+     },
+     {
+      "n": "The library is in hot water: many books are late. Bring them back and we will wipe the slate clean.",
+      "p": "The library has a problem: many books are late. Bring them back, and you will pay nothing."
+     },
+     {
+      "n": "Our bake sale went through the roof. Hats off to all who went the extra mile.",
+      "p": "Our bake sale made far more than we expected. Thank you to all who did more than they had to."
+     },
+     {
+      "n": "The trip is up in the air. Hold your horses, and we will keep you in the loop.",
+      "p": "We do not know yet if the trip will take place. Please wait. We will tell you as soon as we know."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a notice on a school door: “{n}”",
+   "ask": "a reader has learned English for one year and looks up every single word: what will they think it says? | underline each group of words that has a sense of its own | rewrite the notice so that this reader understands it at once, for example: “{p}” | what did the first version have that yours lacks? keep one idiom only if the rest explains it | where would you use the idioms gladly: a chat, a speech, a story?",
+   "watch": [
+    {
+     "see": "the plain version loses a fact",
+     "means": "the idiom carried a fact, not only a mood",
+     "next": "compare it with the notice: date, price, what to do"
+    },
+    {
+     "see": "finds idioms that the example has not touched",
+     "means": "very likely right: English is full of them",
+     "next": "ask: would the words one by one say it?"
+    },
+    {
+     "see": "says that everybody knows these",
+     "means": "many readers do not, and also native speakers miss some",
+     "next": "think of a phrase that you learned only this year"
+    },
+    {
+     "see": "the new notice sounds cold",
+     "means": "plain need not be cold",
+     "next": "add a friendly word such as “please” or “welcome”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ropes-from-the-sky",
+   "can": "picture",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "French: “it is raining ropes.”",
+      "a": "it is raining very hard",
+      "s": "write one for: it is terribly hot"
+     },
+     {
+      "l": "Polish: “kick the calendar”; French: “break your pipe.”",
+      "a": "both mean to die; English says “kick the bucket”",
+      "s": "write one for: the machine stopped working for good"
+     },
+     {
+      "l": "Japanese: “one stone, two birds.”",
+      "a": "two results from one effort; English has almost the same picture",
+      "s": "write one for: one mistake that causes two problems"
+     },
+     {
+      "l": "Arabic: “in the same boat.”",
+      "a": "in the same difficult situation; English has the same picture",
+      "s": "write one for: they do not want to share the blame"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "word for word from another language: {l}",
+   "ask": "guess what it means before you read on | answer: {a} | what in the picture helped you, and what could have misled you? | now make a phrase of your own: {s} | put it into a line of talk, so that a stranger could guess the sense from the scene | test it on a partner, or put it away and read it again tomorrow | do you know a phrase like this from another language, or from an older person? write it down word for word",
+   "watch": [
+    {
+     "see": "guesses the picture phrase at once",
+     "means": "some pictures are easy to see through",
+     "next": "ask which word gave it away"
+    },
+    {
+     "see": "the new phrase says it straight out",
+     "means": "it is a plain sentence, not yet a picture",
+     "next": "start from a thing you can see"
+    },
+    {
+     "see": "nobody can guess the new phrase",
+     "means": "so it is with many real idioms",
+     "next": "build the scene around it a little more"
+    },
+    {
+     "see": "thinks one of the languages is strange",
+     "means": "each language looks like that from outside",
+     "next": "say an English one word for word: “it costs an arm and a leg”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which idioms are old-fashioned or rude": "differs by place and age; card, not scored",
+  "comparisons with like or as": "another page",
+  "where an idiom comes from": "many of the stories told about it are guesses; not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Idiom",
+  "https://www.ldoceonline.com/dictionary/swallow",
+  "https://www.ldoceonline.com/dictionary/box",
+  "https://www.ldoceonline.com/dictionary/get-out-of-bed-on-the-wrong-side",
+  "https://www.ldoceonline.com/dictionary/hit",
+  "https://www.ldoceonline.com/dictionary/slip",
+  "https://www.ldoceonline.com/dictionary/word"
+ ],
+ "lines": {
+  "tell": "is this an idiom, or do the words mean just what they say?",
+  "tell.i": "the figurative sense is meant, and each key word is the usual one",
+  "tell.w": "the literal sense is meant: the sentence shows a real thing or a real action",
+  "tell.b": "the figurative sense is meant, but one key word is not the usual one",
+  "sense.i1": "what does the speaker mean?",
+  "sense.i1.why": "“keep your chin up”: stay hopeful after something bad",
+  "sense.i2": "what does the speaker mean?",
+  "sense.i2.why": "“play it by ear”: act without a fixed plan",
+  "sense.i3": "what does the speaker mean?",
+  "sense.i3.why": "the bridge stands for a problem that is not here yet",
+  "sense.i4": "what does the speaker mean?",
+  "sense.i4.why": "“give somebody the cold shoulder”: be unfriendly by paying no attention",
+  "sense.i5": "what does the speaker mean?",
+  "sense.i5.why": "“hit the books”: study with effort",
+  "sense.i6": "what does the speaker mean?",
+  "sense.i6.why": "“ring a bell”: seem a little familiar, no more",
+  "sense.i7": "what does the speaker mean?",
+  "sense.i7.why": "“face the music”: accept the unpleasant results of your own acts",
+  "sense.i8": "what does the speaker mean?",
+  "sense.i8.why": "“all ears”: eager to listen",
+  "sense.i9": "what does the speaker mean?",
+  "sense.i9.why": "“hard to swallow”: hard to believe or accept",
+  "sense.i10": "what does the speaker mean?",
+  "sense.i10.why": "“hang by a thread”: be in danger of ending",
+  "sense.i11": "what does the speaker mean?",
+  "sense.i11.why": "“off the table”: no longer possible or open to discussion",
+  "sense.i12": "what does the speaker mean?",
+  "sense.i12.why": "it is said of somebody who is grumpy from the morning on",
+  "sense.i13": "what does the speaker mean?",
+  "sense.i13.why": "“get to the point”: stop the long way round",
+  "sense.i14": "what does the speaker mean?",
+  "sense.i14.why": "“put your foot in your mouth”: say something that hurts or embarrasses",
+  "sense.i15": "what does the speaker mean?",
+  "sense.i15.why": "the phrase tells how heavy the rain is",
+  "sense.i16": "what does the speaker mean?",
+  "sense.i16.why": "“up in the air”: not settled yet, neither yes nor no",
+  "sense.i17": "what does the speaker mean?",
+  "sense.i17.why": "“out of the woods”: past the difficult part",
+  "sense.i18": "what does the speaker mean?",
+  "sense.i18.why": "the bite stands for a task that is too big",
+  "sense.i19": "what does the speaker mean?",
+  "sense.i19.why": "“cut corners”: save time or money by doing a job less well",
+  "sense.i20": "what does the speaker mean?",
+  "sense.i20.why": "“hold your horses”: do not rush",
+  "sense.i21": "what does the speaker mean?",
+  "sense.i21.why": "“back on your feet”: healthy, or doing well, after a hard time",
+  "sense.i22": "what does the speaker mean?",
+  "sense.i22.why": "“steal the show”: get the most attention and praise",
+  "sense.i23": "what does the speaker mean?",
+  "sense.i23.why": "“sleep on it”: wait a night before you decide",
+  "sense.i24": "what does the speaker mean?",
+  "sense.i24.why": "it is a friendly way of saying that neither of us knows",
+  "sense.i25": "what does the speaker mean?",
+  "sense.i25.why": "“clear the air”: talk until bad feelings are gone",
+  "sense.i26": "what does the speaker mean?",
+  "sense.i26.why": "“the last straw”: one more small trouble after many",
+  "sense.i27": "what does the speaker mean?",
+  "sense.i27.why": "in a ball game, the one who has the ball must move next",
+  "sense.i28": "what does the speaker mean?",
+  "sense.i28.why": "“turn a blind eye”: choose not to notice",
+  "sense.i29": "what does the speaker mean?",
+  "sense.i29.why": "“on the fence”: between two sides",
+  "sense.i30": "what does the speaker mean?",
+  "sense.i30.why": "“outside the box”: not in the usual way",
+  "sense.i31": "what does the speaker mean?",
+  "sense.i31.why": "the two speakers had the same thought",
+  "sense.i32": "what does the speaker mean?",
+  "sense.i32.why": "“slip your mind”: be forgotten",
+  "sense.i33": "what does the speaker mean?",
+  "sense.i33.why": "the pond stands for the group or town",
+  "sense.i34": "what does the speaker mean?",
+  "sense.i34.why": "“bite the bullet”: do something hard that you have put off",
+  "sense.i35": "what does the speaker mean?",
+  "sense.i35.why": "mostly British: to understand something quite wrongly",
+  "sense.i36": "what does the speaker mean?",
+  "sense.i36.why": "“kill two birds with one stone”: get two results from one effort"
+ }
+}

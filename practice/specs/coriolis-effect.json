@@ -1,0 +1,790 @@
+{
+ "topic": "coriolis-effect",
+ "learner": "self",
+ "understand": {
+  "what": "whatever moves freely over a long way across the turning Earth seems to bend, seen from the ground",
+  "side": "to the right of its motion in the northern hemisphere, to the left in the southern",
+  "why": "the ground turns under it: seen from above the North Pole counterclockwise, from above the South Pole clockwise",
+  "where": "nothing for level motion at the equator, strongest at the poles",
+  "scale": "it counts for winds, storms and currents over hundreds of kilometers and many hours; in a sink it is far too small",
+  "storm": "air streams toward a low and is turned aside: counterclockwise around a low in the north, clockwise in the south"
+ },
+ "can": {
+  "bend": {
+   "claim": "produce",
+   "does": "uses side, hemisphere and latitude to predict the bend"
+  },
+  "scale": {
+   "claim": "explain",
+   "does": "decides whether the effect counts, from size, time and latitude"
+  },
+  "disc": {
+   "claim": "explain",
+   "does": "shows with a turning disc why a straight path looks bent"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds and mends a false sentence about winds and storms"
+  }
+ },
+ "errors": {
+  "turns-to-the-other-side": {
+   "looks": "takes the wrong side",
+   "suggests": "may have mixed up the hemispheres, or looked from the front",
+   "next": "stand in the wind so that it pushes your back; north: right hand"
+  },
+  "sees-no-turn": {
+   "looks": "lets it run straight on",
+   "suggests": "may think that air follows only the pressure",
+   "next": "how far and how long does it travel?"
+  },
+  "thinks-it-is-equal-everywhere": {
+   "looks": "takes it as equal at all latitudes or speeds",
+   "suggests": "may know only the side",
+   "next": "how fast does the ground turn like a disc there?"
+  },
+  "sees-it-near-the-equator": {
+   "looks": "takes it to be strongest near the equator",
+   "suggests": "the ground moves fastest there",
+   "next": "it is the turning like a disc that counts: none there for level motion"
+  },
+  "thinks-it-always-counts": {
+   "looks": "says it matters",
+   "suggests": "the rule holds everywhere, after all",
+   "next": "how long does the motion last?"
+  },
+  "thinks-it-never-counts": {
+   "looks": "says it is far too little",
+   "suggests": "may know the sink story and widen it",
+   "next": "hundreds of kilometers, many hours?"
+  },
+  "thinks-there-is-none": {
+   "looks": "says none at all",
+   "suggests": "may mix up tiny and zero",
+   "next": "is it moving, and is it away from the equator?"
+  },
+  "mixes-up-the-cause": {
+   "looks": "names another cause",
+   "suggests": "wind has many",
+   "next": "what would change if the Earth stood still?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-does-it-bend",
+   "can": "bend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bend",
+    "items": [
+     {
+      "id": "i1",
+      "a": "toward the east",
+      "no": {
+       "toward the west": "turns-to-the-other-side",
+       "not at all": "sees-no-turn"
+      },
+      "show": "It blows toward the north, in the northern hemisphere."
+     },
+     {
+      "id": "i2",
+      "a": "toward the west",
+      "no": {
+       "toward the east": "turns-to-the-other-side",
+       "not at all": "sees-no-turn"
+      },
+      "show": "It blows toward the south, in the northern hemisphere."
+     },
+     {
+      "id": "i3",
+      "a": "toward the west",
+      "no": {
+       "toward the east": "turns-to-the-other-side",
+       "not at all": "sees-no-turn"
+      },
+      "show": "It blows toward the north, in the southern hemisphere."
+     },
+     {
+      "id": "i4",
+      "a": "toward the north",
+      "no": {
+       "toward the south": "turns-to-the-other-side",
+       "not at all": "sees-no-turn"
+      },
+      "show": "It blows toward the east, in the southern hemisphere."
+     },
+     {
+      "id": "i5",
+      "a": "in the northern",
+      "no": {
+       "in the southern": "turns-to-the-other-side",
+       "that cannot be told": "thinks-it-is-equal-everywhere"
+      },
+      "show": "A buoy sets out toward the west and is turned more and more toward the north."
+     },
+     {
+      "id": "i6",
+      "a": "in the southern",
+      "no": {
+       "in the northern": "turns-to-the-other-side",
+       "that cannot be told": "thinks-it-is-equal-everywhere"
+      },
+      "show": "An ice floe sets out toward the south and is turned toward the east."
+     },
+     {
+      "id": "i7",
+      "a": "north of the equator",
+      "no": {
+       "south of the equator": "turns-to-the-other-side",
+       "exactly on the equator": "sees-it-near-the-equator"
+      },
+      "show": "Water that starts eastward is turned toward the south."
+     },
+     {
+      "id": "i8",
+      "a": "counterclockwise",
+      "no": {
+       "clockwise": "turns-to-the-other-side",
+       "straight into the middle": "sees-no-turn"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "clockwise",
+      "no": {
+       "counterclockwise": "turns-to-the-other-side",
+       "straight into the middle": "sees-no-turn"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "clockwise",
+      "no": {
+       "counterclockwise": "turns-to-the-other-side",
+       "straight outward": "sees-no-turn"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "in the southern hemisphere",
+      "no": {
+       "in the northern hemisphere": "turns-to-the-other-side",
+       "it could be either": "thinks-it-is-equal-everywhere"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "the one at 60°",
+      "no": {
+       "the one at 15°": "sees-it-near-the-equator",
+       "both equally": "thinks-it-is-equal-everywhere"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "at the equator",
+      "no": {
+       "at the poles": "sees-it-near-the-equator",
+       "in the middle latitudes": "thinks-it-is-equal-everywhere"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "the faster one",
+      "no": {
+       "the slower one": "mixes-up-the-cause",
+       "both equally": "thinks-it-is-equal-everywhere"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "zero, as it does not move",
+      "no": {
+       "as strong as on a wind there": "thinks-it-is-equal-everywhere",
+       "stronger, as it is heavier": "mixes-up-the-cause"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "from the northeast",
+      "no": {
+       "from the northwest": "turns-to-the-other-side",
+       "exactly from the north": "sees-no-turn"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "from the southeast",
+      "no": {
+       "from the southwest": "turns-to-the-other-side",
+       "exactly from the south": "sees-no-turn"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "enough Coriolis effect to set the air circling",
+      "no": {
+       "warm water": "mixes-up-the-cause",
+       "moist air": "mixes-up-the-cause"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "almost straight in",
+      "no": {
+       "in a circle, as now": "mixes-up-the-cause",
+       "it would not move at all": "mixes-up-the-cause"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "the side: left in the north, right in the south",
+      "no": {
+       "nothing": "thinks-it-is-equal-everywhere",
+       "only the strength": "mixes-up-the-cause"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "they are turned aside more strongly",
+      "no": {
+       "they are turned aside less": "mixes-up-the-cause",
+       "the same as on Earth": "thinks-it-is-equal-everywhere"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "it keeps its direction over the ground turning below",
+      "no": {
+       "it is pushed aside by the air": "mixes-up-the-cause",
+       "it circles once a day": "mixes-up-the-cause"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "it bends to the right",
+      "no": {
+       "it bends to the left": "turns-to-the-other-side",
+       "it stays straight": "sees-no-turn"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "the southern hemisphere, from above its pole",
+      "no": {
+       "the northern one at night": "turns-to-the-other-side",
+       "the equator": "sees-it-near-the-equator"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-matter-here",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "scale",
+    "groups": {
+     "y": "yes, it shapes what happens",
+     "l": "it is there, but far too small",
+     "z": "there is none at all"
+    },
+    "items": [
+     {
+      "t": "A winter storm 1,000 kilometers wide crosses the Atlantic.",
+      "g": "y",
+      "e": {
+       "l": "thinks-it-never-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The trade winds blow toward the equator for thousands of kilometers.",
+      "g": "y",
+      "e": {
+       "l": "thinks-it-never-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A hurricane circles off Florida.",
+      "g": "y",
+      "e": {
+       "l": "thinks-it-never-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A great ocean current circles through the North Pacific.",
+      "g": "y",
+      "e": {
+       "l": "thinks-it-never-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Drifting sea ice in the Arctic moves to the right of the wind.",
+      "g": "y",
+      "e": {
+       "l": "thinks-it-never-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Air streams from a high over Siberia for several days.",
+      "g": "y",
+      "e": {
+       "l": "thinks-it-never-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Wind along a coast drives surface water out to sea, off to the side of the wind.",
+      "g": "y",
+      "e": {
+       "l": "thinks-it-never-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "High up, air between a high and a low blows along the lines of equal pressure.",
+      "g": "y",
+      "e": {
+       "l": "thinks-it-never-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Water runs out of a bathtub in Oslo.",
+      "g": "l",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "You flush a toilet in Sydney.",
+      "g": "l",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "You throw a ball to a friend on a field.",
+      "g": "l",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A dust whirl spins across a parking lot.",
+      "g": "l",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A fan blows air through a room in Boston.",
+      "g": "l",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Tea turns in a cup after stirring.",
+      "g": "l",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A paper boat drifts across a pond in ten minutes.",
+      "g": "l",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A cyclist rides once around the block in Berlin.",
+      "g": "l",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A rock rests on a hillside in Norway.",
+      "g": "z",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "l": "thinks-there-is-none"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A lake at 40° north lies perfectly still.",
+      "g": "z",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "l": "thinks-there-is-none"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A balloon drifts level along the equator toward the west.",
+      "g": "z",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "l": "thinks-there-is-none"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A parked truck in Canada stands there for a week.",
+      "g": "z",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "l": "thinks-there-is-none"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A ship glides level across the equator, at the very moment of crossing.",
+      "g": "z",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "l": "thinks-there-is-none"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A tower at the South Pole sways not at all.",
+      "g": "z",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "l": "thinks-there-is-none"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Air lies calm over a valley in Peru at 12° south.",
+      "g": "z",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "l": "thinks-there-is-none"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A buoy at anchor in still water keeps its place.",
+      "g": "z",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "l": "thinks-there-is-none"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Surface water spreads from the Gulf Stream over the North Atlantic for weeks.",
+      "g": "y",
+      "e": {
+       "l": "thinks-it-never-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A great storm south of Australia circles clockwise for five days.",
+      "g": "y",
+      "e": {
+       "l": "thinks-it-never-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A paper plane glides through a classroom in Toronto.",
+      "g": "l",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Water swirls down a kitchen sink in Cape Town.",
+      "g": "l",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "z": "thinks-there-is-none"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A boulder has lain in one place in Iceland for a thousand years.",
+      "g": "z",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "l": "thinks-there-is-none"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A drone hovers over one spot in Finland.",
+      "g": "z",
+      "e": {
+       "y": "thinks-it-always-counts",
+       "l": "thinks-there-is-none"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-the-paper",
+   "can": "disc",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "counterclockwise",
+      "h": "northern",
+      "s": "right"
+     },
+     {
+      "t": "clockwise",
+      "h": "southern",
+      "s": "left"
+     }
+    ]
+   },
+   "materials": "a circle of paper, folded four times into 16 equal slices and opened again; a larger sheet of paper; two colored pencils; a ruler",
+   "setup": "lay the circle on the larger sheet and draw round it, so that it can turn in its place | make one mark on the larger sheet, just outside the circle: the straight path, as seen from space, runs from the middle to this mark",
+   "ask": "lay the ruler from the middle to the mark; put a dot on the circle 1 cm from the middle | turn the circle {t} by one slice; ruler to the same mark again, dot at 2 cm | go on like this to the edge, then join the dots | walk along the line in your mind, from the middle outward: to which side does it bend? expected: {s} | this is the {h} hemisphere, seen from above its pole | do it again in the other color for a slower thing: two slices for each dot; what changes? | who sees a straight line, and who a bent one? | what does the disc not show? think of the equator",
+   "watch": [
+    {
+     "see": "the line comes out straight",
+     "means": "the circle was not turned between the dots",
+     "next": "turn it by one slice, and lay the ruler to the same mark, before each dot"
+    },
+    {
+     "see": "you read left for right",
+     "means": "follow the line with your finger from its start, as if you walked it",
+     "next": "turn the paper so that you look ahead"
+    },
+    {
+     "see": "you say that something pushed the line aside",
+     "means": "every dot lies on the straight way to the mark",
+     "next": "who turned? that is the answer"
+    },
+    {
+     "see": "the slower thing bends more",
+     "means": "right: the disc turns farther in the meantime",
+     "next": "why is a thrown ball hardly turned, and a storm so much?"
+    }
+   ],
+   "safety": "pencil flat, not toward your face"
+  },
+  {
+   "id": "mend-the-weather-text",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "In Australia sinks drain the other way round, because of the Coriolis effect.",
+      "e": "a sink is too small and drains too fast; shape and leftover swirl decide, there as here"
+     },
+     {
+      "x": "The Coriolis effect sets the wind going.",
+      "e": "differences in pressure set the air going; the turning Earth only turns it aside"
+     },
+     {
+      "x": "Hurricanes are strongest right on the equator, where it is hottest.",
+      "e": "they hardly form there: without the Coriolis effect the air does not begin to circle"
+     },
+     {
+      "x": "North of the equator everything that moves turns to the east.",
+      "e": "it turns to its own right; a wind toward the south is turned toward the west"
+     },
+     {
+      "x": "Air flows straight from high to low pressure.",
+      "e": "over long distances it is turned aside until it circles round the low; near the ground it slants inward"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a weather page says: “{x}”",
+   "ask": "what is wrong? draw a small map with arrows | say what is true, with side, place and size | check with: {e} | write the sentence so that it is right and as short | give an example in which the sentence would fail",
+   "watch": [
+    {
+     "see": "you turn the side round and leave the rest",
+     "means": "sometimes the size or the cause is wrong, not the side",
+     "next": "ask: how large, how long, what drives it?"
+    },
+    {
+     "see": "you say right and mean east",
+     "means": "right depends on where it is heading",
+     "next": "draw the arrow and stand on it"
+    },
+    {
+     "see": "you mend it with not always",
+     "means": "say when and where",
+     "next": "name latitude or size"
+    },
+    {
+     "see": "you ask why water in a film turned differently on the two sides of the equator",
+     "means": "the person pouring gave it a twist",
+     "next": "how could you test that fairly?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "rule in use": "which-way-does-it-bend",
+  "counterexample and limits": "does-it-matter-here",
+  "new place": "turn-the-paper",
+  "find the error": "mend-the-weather-text"
+ },
+ "left_out": {
+  "formula with sine": "only: zero at the equator, largest at the poles",
+  "force or no force": "named once in the explainer: you need it when you describe things from the turning ground",
+  "motion straight up at the equator": "left out; all tasks say level"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Coriolis_force",
+  "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html",
+  "https://en.wikipedia.org/wiki/Trade_winds"
+ ],
+ "lines": {
+  "bend.i1": "which way does this wind turn aside?",
+  "bend.i1.why": "facing north, your right hand points east",
+  "bend.i2": "which way does this wind turn aside?",
+  "bend.i2.why": "facing south, your right hand points west",
+  "bend.i3": "which way does this wind turn aside?",
+  "bend.i3.why": "south of the equator it is the left hand: west",
+  "bend.i4": "which way does this wind turn aside?",
+  "bend.i4.why": "facing east, your left hand points north",
+  "bend.i5": "in which hemisphere does it drift?",
+  "bend.i5.why": "facing west, north is on the right: northern hemisphere",
+  "bend.i6": "in which hemisphere does it drift?",
+  "bend.i6.why": "facing south, east is on the left: southern hemisphere",
+  "bend.i7": "where has the ship measured?",
+  "bend.i7.why": "facing east, south is on the right",
+  "bend.i8": "air streams toward a low in Canada. how does it end up circling?",
+  "bend.i8.why": "each stream is turned to its right and so passes the middle on one side",
+  "bend.i9": "air streams toward a low off Chile. how does it end up circling?",
+  "bend.i9.why": "in the south each stream is turned to its left",
+  "bend.i10": "air streams out of a high over France. how does it circle?",
+  "bend.i10.why": "outward and to the right makes clockwise",
+  "bend.i11": "a satellite picture shows a storm that turns clockwise around its low. where is it?",
+  "bend.i11.why": "lows turn clockwise only south of the equator, when they are large",
+  "bend.i12": "two equal winds blow, at 15° and at 60° north. which one is turned more strongly?",
+  "bend.i12.why": "the effect grows toward the pole",
+  "bend.i13": "where is a level wind not turned aside at all?",
+  "bend.i13.why": "there the ground does not turn like a disc under it",
+  "bend.i14": "at the same place one wind blows at 5 meters a second, another at 20. which feels the larger Coriolis force?",
+  "bend.i14.why": "it grows in step with the speed",
+  "bend.i15": "a stone lies on the ground at 50° north. how strong is the Coriolis force on it?",
+  "bend.i15.why": "only what moves over the ground is turned aside",
+  "bend.i16": "air streams toward the equator from the north. from where do these trade winds blow?",
+  "bend.i16.why": "heading south, turned to the right, that is toward the west",
+  "bend.i17": "south of the equator air streams toward it too. from where do the trade winds blow there?",
+  "bend.i17.why": "heading north, turned to the left, that is toward the west",
+  "bend.i18": "hurricanes hardly ever form within a few degrees of the equator. what is missing there?",
+  "bend.i18.why": "warmth and moisture are there in plenty",
+  "bend.i19": "if the Earth stood still, how would air move toward a low?",
+  "bend.i19.why": "the pressure still pushes it; only the turning aside is gone",
+  "bend.i20": "if the Earth turned the other way, what would change?",
+  "bend.i20.why": "the side comes from the sense of the turning",
+  "bend.i21": "a day on Jupiter takes about 10 hours. what do you expect for its winds?",
+  "bend.i21.why": "the faster a planet turns, the stronger the effect at the same speed and latitude",
+  "bend.i22": "seen from space, what does a freely flying ball do while the ground turns below it?",
+  "bend.i22.why": "the bend is seen by those who turn along with the ground",
+  "bend.i23": "you draw a line outward along a ruler while the disc under it turns counterclockwise. what does the line do on the disc?",
+  "bend.i23.why": "like the northern hemisphere seen from above the pole",
+  "bend.i24": "the disc now turns clockwise. what does it stand for?",
+  "bend.i24.why": "seen from above the South Pole the Earth turns clockwise",
+  "scale": "does the Coriolis effect play a part that you would notice?",
+  "scale.y": "a long way, many hours, away from the equator",
+  "scale.l": "too short a way or too short a time",
+  "scale.z": "nothing moves over the ground, or it moves level at the equator",
+  "scale.r1": "days of motion over a great distance",
+  "scale.r2": "they come from the northeast and the southeast",
+  "scale.r3": "large and lasting for days",
+  "scale.r4": "it moves slowly, but for months",
+  "scale.r5": "near the pole, for many days",
+  "scale.r6": "long way, high latitude",
+  "scale.r7": "for days at a time; so cold water wells up",
+  "scale.r8": "pressure and Coriolis force balance",
+  "scale.r9": "the leftover swirl from filling is far stronger",
+  "scale.r10": "the jets in the bowl set the direction",
+  "scale.r11": "a second or two is far too short",
+  "scale.r12": "a few meters wide; it can turn either way",
+  "scale.r13": "a few meters",
+  "scale.r14": "the spoon decides",
+  "scale.r15": "wind and shores decide",
+  "scale.r16": "there is a sideways force, but tires hold against far more",
+  "scale.r17": "it does not move over the ground",
+  "scale.r18": "no motion, no turning aside",
+  "scale.r19": "level motion there is not turned to either side",
+  "scale.r20": "heavy, but at rest",
+  "scale.r21": "there the effect passes through zero",
+  "scale.r22": "highest latitude, but no motion",
+  "scale.r23": "calm air is not turned aside",
+  "scale.r24": "nothing moves over the ground",
+  "scale.r25": "a long way and much time",
+  "scale.r26": "large, lasting, and far from the equator",
+  "scale.r27": "a few seconds and a few meters",
+  "scale.r28": "the sink is too small, and the leftover swirl decides",
+  "scale.r29": "it does not move over the ground",
+  "scale.r30": "over the ground it stands still"
+ }
+}

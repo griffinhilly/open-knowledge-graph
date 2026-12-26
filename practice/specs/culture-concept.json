@@ -1,0 +1,913 @@
+{
+ "topic": "culture-concept",
+ "learner": "self",
+ "understand": {
+  "culture": "culture in anthropology = what people learn as members of a group and share: meanings, rules, skills, stories, things made with them",
+  "tests": "two tests: is it learned from others? is it shared in a group? both must be yes",
+  "not": "not in the genes; not one person's habit; not only fine art; not the same as a country or a race",
+  "mixed": "a group is never of one mind: people argue, borrow, drop and invent",
+  "many": "one person belongs to several cultures at once: a town, a trade, a language, a team",
+  "could": "cultural means it could be otherwise; it does not mean it is good, bad or easy to change"
+ },
+ "can": {
+  "tests": {
+   "claim": "explain",
+   "does": "uses the two tests: learned? shared?"
+  },
+  "claims": {
+   "claim": "explain",
+   "does": "finds the word that makes a sentence about a culture false"
+  },
+  "group": {
+   "claim": "transfer",
+   "does": "describes the culture of a small group"
+  },
+  "guide": {
+   "claim": "produce",
+   "does": "writes what a newcomer needs to know and nobody says"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "ask two things: learned from others? shared?"
+  },
+  "born-with-it": {
+   "looks": "calls something learned a thing of the body",
+   "suggests": "it feels so natural that it seems inborn",
+   "next": "would a baby raised elsewhere do it?"
+  },
+  "body-taken-for-culture": {
+   "looks": "calls a thing of the body culture",
+   "suggests": "people everywhere have customs around it",
+   "next": "take the custom away: what is left?"
+  },
+  "one-person-is-not-a-group": {
+   "looks": "takes one person's habit for culture",
+   "suggests": "it is learned, but is it shared?",
+   "next": "who else does it, and did they learn it from each other?"
+  },
+  "culture-taken-for-habit": {
+   "looks": "takes a shared custom for a private habit",
+   "suggests": "may look at the one person in the sentence",
+   "next": "would others in the group understand it at once?"
+  },
+  "all-the-same": {
+   "looks": "says something of everybody in a group",
+   "suggests": "may know one member",
+   "next": "who in the group would disagree?"
+  },
+  "country-is-culture": {
+   "looks": "makes country, race and culture one",
+   "suggests": "maps show clear borders",
+   "next": "which people share it across the border?"
+  },
+  "never-changes": {
+   "looks": "thinks a culture stands still",
+   "suggests": "old things are easy to see",
+   "next": "when did it begin? what came before?"
+  },
+  "only-fine-art": {
+   "looks": "thinks culture means music and museums",
+   "suggests": "the word is used that way too",
+   "next": "what about how to stand in line?"
+  },
+  "explained-so-fixed": {
+   "looks": "thinks cultural means it must be so, or must be good",
+   "suggests": "mixes explaining and judging",
+   "next": "could people do it in another way?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "body-habit-or-culture",
+   "can": "tests",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "tests",
+    "groups": {
+     "c": "culture: learned and shared",
+     "h": "one person's own habit",
+     "b": "the body does it, nobody had to teach it"
+    },
+    "items": [
+     {
+      "t": "Tom nods to say yes.",
+      "g": "c",
+      "e": {
+       "h": "culture-taken-for-habit",
+       "b": "born-with-it"
+      },
+      "w": "c1"
+     },
+     {
+      "t": "feeling that a guest should be offered a drink",
+      "g": "c",
+      "e": {
+       "h": "culture-taken-for-habit",
+       "b": "born-with-it"
+      },
+      "w": "c2"
+     },
+     {
+      "t": "Aisha reads her Arabic book from right to left.",
+      "g": "c",
+      "e": {
+       "h": "culture-taken-for-habit",
+       "b": "born-with-it"
+      },
+      "w": "c3"
+     },
+     {
+      "t": "finding insects tasty, or finding them disgusting",
+      "g": "c",
+      "e": {
+       "h": "culture-taken-for-habit",
+       "b": "born-with-it"
+      },
+      "w": "c4"
+     },
+     {
+      "t": "the distance people keep when they talk",
+      "g": "c",
+      "e": {
+       "h": "culture-taken-for-habit",
+       "b": "born-with-it"
+      },
+      "w": "c5"
+     },
+     {
+      "t": "Olga wears black at a funeral, like the other guests.",
+      "g": "c",
+      "e": {
+       "h": "culture-taken-for-habit",
+       "b": "born-with-it"
+      },
+      "w": "c6"
+     },
+     {
+      "t": "knowing when a joke is rude",
+      "g": "c",
+      "e": {
+       "h": "culture-taken-for-habit",
+       "b": "born-with-it"
+      },
+      "w": "c7"
+     },
+     {
+      "t": "Karl counts on his fingers and starts with the thumb, as people do where he lives.",
+      "g": "c",
+      "e": {
+       "h": "culture-taken-for-habit",
+       "b": "born-with-it"
+      },
+      "w": "c8"
+     },
+     {
+      "t": "Mina bows a little lower to an older person.",
+      "g": "c",
+      "e": {
+       "h": "culture-taken-for-habit",
+       "b": "born-with-it"
+      },
+      "w": "c9"
+     },
+     {
+      "t": "the hand signs that all players on a team know",
+      "g": "c",
+      "e": {
+       "h": "culture-taken-for-habit",
+       "b": "born-with-it"
+      },
+      "w": "c10"
+     },
+     {
+      "t": "Ben says “bless you” when a stranger sneezes.",
+      "g": "c",
+      "e": {
+       "h": "culture-taken-for-habit",
+       "b": "born-with-it"
+      },
+      "w": "c11"
+     },
+     {
+      "t": "lining up your pencils by length, as nobody around you does",
+      "g": "h",
+      "e": {
+       "c": "one-person-is-not-a-group",
+       "b": "wrong-group"
+      },
+      "w": "h1"
+     },
+     {
+      "t": "Aisha hums one made-up tune while she ties her shoes.",
+      "g": "h",
+      "e": {
+       "c": "one-person-is-not-a-group",
+       "b": "wrong-group"
+      },
+      "w": "h2"
+     },
+     {
+      "t": "always sleeping with one sock on, which nobody expects of you",
+      "g": "h",
+      "e": {
+       "c": "one-person-is-not-a-group",
+       "b": "wrong-group"
+      },
+      "w": "h3"
+     },
+     {
+      "t": "Mina gives each of her plants a secret name.",
+      "g": "h",
+      "e": {
+       "c": "one-person-is-not-a-group",
+       "b": "wrong-group"
+      },
+      "w": "h4"
+     },
+     {
+      "t": "Karl eats his toast from the middle outward.",
+      "g": "h",
+      "e": {
+       "c": "one-person-is-not-a-group",
+       "b": "wrong-group"
+      },
+      "w": "h5"
+     },
+     {
+      "t": "Noor writes shopping lists in the shape of a snail.",
+      "g": "h",
+      "e": {
+       "c": "one-person-is-not-a-group",
+       "b": "wrong-group"
+      },
+      "w": "h6"
+     },
+     {
+      "t": "taking the stairs two at a time, but only on Mondays",
+      "g": "h",
+      "e": {
+       "c": "one-person-is-not-a-group",
+       "b": "wrong-group"
+      },
+      "w": "h7"
+     },
+     {
+      "t": "Ada folds every train ticket into a tiny boat.",
+      "g": "h",
+      "e": {
+       "c": "one-person-is-not-a-group",
+       "b": "wrong-group"
+      },
+      "w": "h8"
+     },
+     {
+      "t": "tapping your desk three times before each test, as only you do",
+      "g": "h",
+      "e": {
+       "c": "one-person-is-not-a-group",
+       "b": "wrong-group"
+      },
+      "w": "h9"
+     },
+     {
+      "t": "Olga keeps her keys in the fridge so that she finds them.",
+      "g": "h",
+      "e": {
+       "c": "one-person-is-not-a-group",
+       "b": "wrong-group"
+      },
+      "w": "h10"
+     },
+     {
+      "t": "Sam sings the alphabet backward when he is bored.",
+      "g": "h",
+      "e": {
+       "c": "one-person-is-not-a-group",
+       "b": "wrong-group"
+      },
+      "w": "h11"
+     },
+     {
+      "t": "Leo shivers in the cold.",
+      "g": "b",
+      "e": {
+       "c": "body-taken-for-culture",
+       "h": "wrong-group"
+      },
+      "w": "b1"
+     },
+     {
+      "t": "Ada blinks when dust flies at her eye.",
+      "g": "b",
+      "e": {
+       "c": "body-taken-for-culture",
+       "h": "wrong-group"
+      },
+      "w": "b2"
+     },
+     {
+      "t": "Noor has blood of type A.",
+      "g": "b",
+      "e": {
+       "c": "body-taken-for-culture",
+       "h": "wrong-group"
+      },
+      "w": "b3"
+     },
+     {
+      "t": "a baby's grip around your finger",
+      "g": "b",
+      "e": {
+       "c": "body-taken-for-culture",
+       "h": "wrong-group"
+      },
+      "w": "b4"
+     },
+     {
+      "t": "growing taller at the age of twelve",
+      "g": "b",
+      "e": {
+       "c": "body-taken-for-culture",
+       "h": "wrong-group"
+      },
+      "w": "b5"
+     },
+     {
+      "t": "feeling hungry after a day without food",
+      "g": "b",
+      "e": {
+       "c": "body-taken-for-culture",
+       "h": "wrong-group"
+      },
+      "w": "b6"
+     },
+     {
+      "t": "Ravi sweats in the heat.",
+      "g": "b",
+      "e": {
+       "c": "body-taken-for-culture",
+       "h": "wrong-group"
+      },
+      "w": "b7"
+     },
+     {
+      "t": "Sam sneezes when pepper gets into his nose.",
+      "g": "b",
+      "e": {
+       "c": "body-taken-for-culture",
+       "h": "wrong-group"
+      },
+      "w": "b8"
+     },
+     {
+      "t": "the color of a person's eyes",
+      "g": "b",
+      "e": {
+       "c": "body-taken-for-culture",
+       "h": "wrong-group"
+      },
+      "w": "b9"
+     },
+     {
+      "t": "pulling the hand back from something hot",
+      "g": "b",
+      "e": {
+       "c": "body-taken-for-culture",
+       "h": "wrong-group"
+      },
+      "w": "b10"
+     },
+     {
+      "t": "Aisha needs sleep after a long day.",
+      "g": "b",
+      "e": {
+       "c": "body-taken-for-culture",
+       "h": "wrong-group"
+      },
+      "w": "b11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-word-too-far",
+   "can": "claims",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Japanese culture is what all Japanese people do.",
+      "a": "“all Japanese people”",
+      "no": {
+       "“Japanese culture”": "goes-beyond-the-text",
+       "“is what”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Tea came to Britain from China in the 1600s. Today it is called typically British.",
+      "a": "Typical things can be borrowed.",
+      "no": {
+       "Tea has always been a British plant.": "never-changes",
+       "The British have no culture.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A baby is born in Peru and grows up in Norway.",
+      "a": "the one spoken around it",
+      "no": {
+       "the one of its birthplace": "country-is-culture",
+       "the one in its genes": "born-with-it"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A text: “The custom is cultural, so people cannot help it.”",
+      "a": "Learned things can be done differently.",
+      "no": {
+       "Customs are always in the genes.": "born-with-it",
+       "No custom was ever learned.": "born-with-it"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A text: “It is part of their culture, so nobody may question it.”",
+      "a": "explaining and approving",
+      "no": {
+       "old and new": "never-changes",
+       "food and music": "only-fine-art"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Lina says: “Our town has no culture. We have no theater.”",
+      "a": "fine art only",
+      "no": {
+       "shared ways of living": "goes-beyond-the-text",
+       "things that are inborn": "born-with-it"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The word OK was a joke in American newspapers in 1839. Now it is known almost everywhere.",
+      "a": "Culture travels and changes.",
+      "no": {
+       "Words belong to one race only.": "country-is-culture",
+       "Jokes are inborn.": "born-with-it"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Grandparents and grandchildren in one village disagree about how to dress for a feast.",
+      "a": "One culture can hold an argument.",
+      "no": {
+       "The village has lost its culture.": "never-changes",
+       "The young do not belong to it.": "all-the-same"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Kurdish people live in Turkey, Iraq, Iran and Syria.",
+      "a": "one country, one culture",
+      "no": {
+       "culture is learned": "goes-beyond-the-text",
+       "culture can change": "never-changes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In Switzerland people speak German, French, Italian or Romansh.",
+      "a": "one country, one culture",
+      "no": {
+       "all children learn to speak": "born-with-it",
+       "a language can be shared": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Identical twins are adopted by families in two countries. One loves chili, one cannot stand it.",
+      "a": "What they grew up eating plays a part.",
+      "no": {
+       "One of them has the wrong genes.": "born-with-it",
+       "Taste can have nothing to do with habit.": "born-with-it"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A coach says: “On this team we never blame the goalkeeper aloud.”",
+      "a": "It is learned and shared by the team.",
+      "no": {
+       "It is written into the law.": "goes-beyond-the-text",
+       "It is decided by each one alone.": "one-person-is-not-a-group"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ed starts to wear two scarves. In spring half the school does.",
+      "a": "when others took it up from him",
+      "no": {
+       "when he bought the second scarf": "one-person-is-not-a-group",
+       "when the weather got colder": "body-taken-for-culture"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A sign says: “Real Italians never put cream in this dish.”",
+      "a": "drawing a border inside the group",
+      "no": {
+       "giving a cooking time": "goes-beyond-the-text",
+       "showing that all Italians now agree": "all-the-same"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Deaf people who sign share jokes, stories and customs.",
+      "a": "a culture inside a larger society",
+      "no": {
+       "a habit of single persons": "one-person-is-not-a-group",
+       "a thing that only the human body does": "body-taken-for-culture"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A text: “Men there do not cry, it is in their nature.”",
+      "a": "whether men elsewhere cry more openly",
+      "no": {
+       "whether tears are salty": "goes-beyond-the-text",
+       "whether men have eyes": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Maria speaks Spanish at home, plays in a brass band and works as a nurse.",
+      "a": "several at once",
+      "no": {
+       "exactly one, that of her country": "country-is-culture",
+       "none, for they are mixed": "never-changes"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A film from 1950 shows a village feast. A visitor today says: “They have forgotten the true feast.”",
+      "a": "that 1950 was its true form",
+      "no": {
+       "that a feast can change over time": "goes-beyond-the-text",
+       "that most villages have feasts": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Yawning is found all over the world. Covering the mouth is not.",
+      "a": "covering the mouth",
+      "no": {
+       "yawning": "body-taken-for-culture",
+       "both in the same way": "body-taken-for-culture"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two schools: in one you stand up when a teacher comes in, in the other you do not.",
+      "a": "Respect can be shown in more than one way.",
+      "no": {
+       "One school has no respect.": "explained-so-fixed",
+       "Standing up is inborn.": "born-with-it"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A text: “People of this race are good at drumming.”",
+      "a": "A learned skill is tied to looks.",
+      "no": {
+       "Drumming is not really a skill at all.": "only-fine-art",
+       "Good and bad drummers do not exist.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Online players in forty countries use the same short words and rules.",
+      "a": "A culture need not live in one place.",
+      "no": {
+       "Forty countries have become one country.": "country-is-culture",
+       "Games are part of the genes.": "born-with-it"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A guide says: “In this land people are friendly.”",
+      "a": "It cannot be true of everyone there.",
+      "no": {
+       "It is far too long for a guide.": "goes-beyond-the-text",
+       "It says something about a land.": "country-is-culture"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Someone sees a red light on an empty road at night and stops.",
+      "a": "a learned sign",
+      "no": {
+       "red as an inborn stop": "born-with-it",
+       "a private habit": "culture-taken-for-habit"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The definition: culture is what people learn as members of a group.",
+      "a": "the color of your eyes",
+      "no": {
+       "the way you greet": "culture-taken-for-habit",
+       "the rules of chess": "only-fine-art"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A pupil's definition: culture is everything people do.",
+      "a": "sneezing",
+      "no": {
+       "singing a song together": "only-fine-art",
+       "cooking dinner": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A pupil's definition: culture is art, music and books.",
+      "a": "how to stand in line",
+      "no": {
+       "how to play the violin": "only-fine-art",
+       "how to write a long novel": "only-fine-art"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A pupil's definition: culture is what a country has in common.",
+      "a": "a language spoken in ten countries",
+      "no": {
+       "a flag that stands for one country": "country-is-culture",
+       "a law that holds in one country": "country-is-culture"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A company says: “Our culture is honesty.” In fact people hide mistakes there.",
+      "a": "both what is said and what is done",
+      "no": {
+       "only what the company says": "goes-beyond-the-text",
+       "only what is allowed by law": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A text: “Their culture died when they got phones.”",
+      "a": "Taking up new things does not end a culture.",
+      "no": {
+       "Yes, a culture must stay as it was.": "never-changes",
+       "Phones are not used in any culture.": "only-fine-art"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "culture-of-a-small-group",
+   "can": "group",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "group": "a sports team",
+      "ask": "what would they do if a guest broke a rule?"
+     },
+     {
+      "group": "people who wait at a bus stop every morning",
+      "ask": "how would you notice that somebody is new?"
+     },
+     {
+      "group": "the crew of a ship in a film or a book",
+      "ask": "which rule has a reason of safety, and which has not?"
+     },
+     {
+      "group": "players of one board or card game",
+      "ask": "which rule is not in the rule book?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "choose a small group you can watch in public or know from a book or film: {group}; describe what is shared, name no person",
+   "ask": "write five things people there learn and share: a word, a sign, a rule nobody wrote, a joke or story, a thing they use | for each: how does a newcomer learn it? | find one thing on which members differ | test each with the two questions: learned? shared? | last question: {ask}",
+   "watch": [
+    {
+     "see": "all five are things you can touch",
+     "means": "things are easiest to see",
+     "next": "add a rule that you notice only when somebody breaks it"
+    },
+    {
+     "see": "one of them is a private habit",
+     "means": "learned, but not shared",
+     "next": "ask who else does it"
+    },
+    {
+     "see": "you write they are ...",
+     "means": "that turns a way of doing into a kind of people",
+     "next": "write they often ..., or here it is usual to ..."
+    },
+    {
+     "see": "you find no difference inside the group",
+     "means": "you may see it from far away",
+     "next": "look at new and old members"
+    }
+   ],
+   "safety": "watch only in places where you are allowed to be; take no pictures of people and write down no names"
+  },
+  {
+   "id": "a-guide-for-a-newcomer",
+   "can": "guide",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a school lunchroom",
+      "odd": "how people know where to sit"
+     },
+     {
+      "place": "a public library",
+      "odd": "how loud is too loud"
+     },
+     {
+      "place": "a crowded elevator",
+      "odd": "where people look"
+     },
+     {
+      "place": "a sports field on a Saturday",
+      "odd": "when it is fine to shout"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody from far away comes to {place} for the first time; everything is new",
+   "ask": "write a guide of eight lines: what to do, what to say, where to stand | no word may mean “normal”; say “here people usually ...” | mark one line that others in the same place would dispute | add a line about {odd} | then read it as if you came from far away: which line looks strangest, and why had you never noticed?",
+   "watch": [
+    {
+     "see": "the guide is a list of written rules",
+     "means": "those are the easy part",
+     "next": "write down what nobody would tell you"
+    },
+    {
+     "see": "you write of course or normal",
+     "means": "the custom feels like nature",
+     "next": "take the word out and tell what people do"
+    },
+    {
+     "see": "it sounds as if all people there were alike",
+     "means": "a guide makes things look smooth",
+     "next": "put usually or many"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "body-habit-or-culture (the two tests)",
+  "counterexample": "one-word-too-far",
+  "find the error": "one-word-too-far",
+  "new use": "culture-of-a-small-group",
+  "makes something": "a-guide-for-a-newcomer"
+ },
+ "left_out": {
+  "material and nonmaterial culture, norm, value, symbol": "practiced on the page Culture and Society for younger readers",
+  "how the parts hang together": "Culture as a Holistic System",
+  "the learner's own family customs": "never asked for"
+ },
+ "sources": [
+  "https://openstax.org/books/introduction-anthropology/pages/3-1-the-homeyness-of-culture",
+  "https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology"
+ ],
+ "lines": {
+  "tests": "is this culture, one person's habit, or a thing of the body?",
+  "tests.c": "culture: learned and shared",
+  "tests.h": "one person's own habit",
+  "tests.b": "the body does it, nobody had to teach it",
+  "tests.c1": "in parts of Bulgaria a nod can mean no; the sign has to be learned",
+  "tests.c2": "the feeling is learned with the rule",
+  "tests.c3": "every reader of Arabic learned it from others",
+  "tests.c4": "babies do not know; groups teach it",
+  "tests.c5": "nobody says it aloud, yet a group shares it",
+  "tests.c6": "the color of mourning differs from group to group",
+  "tests.c7": "the line is drawn by a group",
+  "tests.c8": "some groups start with the thumb, others with the index finger",
+  "tests.c9": "how low is learned by watching",
+  "tests.c10": "a small group can have a culture too",
+  "tests.c11": "the sneeze is the body, the words are shared custom",
+  "tests.h1": "learned or not, nobody shares it",
+  "tests.h2": "it is hers alone",
+  "tests.h3": "no group expects it of him",
+  "tests.h4": "secret, so nobody can share it",
+  "tests.h5": "no one taught it, and no one copies it",
+  "tests.h6": "funny and learned by nobody else",
+  "tests.h7": "One person's own rule",
+  "tests.h8": "if her friends took it up, it could become shared",
+  "tests.h9": "no one else in class does it or knows why",
+  "tests.h10": "clever, and hers only",
+  "tests.h11": "the alphabet is shared, singing it backward is his own idea",
+  "tests.b1": "muscles do it by themselves; the warm coat would be culture",
+  "tests.b2": "no lesson is needed",
+  "tests.b3": "it comes with the genes; nobody learns it",
+  "tests.b4": "newborns do it before they learn anything",
+  "tests.b5": "the body does it; the birthday party is culture",
+  "tests.b6": "hunger is the body; what counts as food is learned",
+  "tests.b7": "nobody shows you how",
+  "tests.b8": "the body acts; what people say afterward is learned",
+  "tests.b9": "genes, not lessons",
+  "tests.b10": "faster than any thought or rule",
+  "tests.b11": "the need is the body's; bedtime is a custom",
+  "claim.i1": "which words make it false?",
+  "claim.i1.why": "people in Japan differ, and people elsewhere share Japanese customs",
+  "claim.i2": "what does this show?",
+  "claim.i2.why": "a group takes something over and makes it its own",
+  "claim.i3": "which language will it speak first?",
+  "claim.i3.why": "culture comes by learning, not by birth",
+  "claim.i4": "what goes wrong?",
+  "claim.i4.why": "cultural explains where it comes from; it does not lock the door",
+  "claim.i5": "what does this mix up?",
+  "claim.i5.why": "members of the culture question it too",
+  "claim.i6": "what does she mean by culture?",
+  "claim.i6.why": "in anthropology her town is full of culture: greetings, jokes, feasts, rules",
+  "claim.i7": "which idea fits?",
+  "claim.i7.why": "a sign can spread far beyond the group that made it",
+  "claim.i8": "what follows?",
+  "claim.i8.why": "arguing about a rule is a sign that people share it",
+  "claim.i9": "what does the case break?",
+  "claim.i9.why": "borders on a map and shared ways of life do not match",
+  "claim.i10": "what does the case break?",
+  "claim.i10.why": "one country holds several cultures",
+  "claim.i11": "what is the best guess?",
+  "claim.i11.why": "their genes are alike, their tables were not",
+  "claim.i12": "why is this culture?",
+  "claim.i12.why": "a group of twelve can have a culture",
+  "claim.i13": "when did it become culture?",
+  "claim.i13.why": "shared and learned from each other: now it is a fashion",
+  "claim.i14": "what is the word real doing?",
+  "claim.i14.why": "some cooks in Italy may do it; the word shuts them out",
+  "claim.i15": "what is this an example of?",
+  "claim.i15.why": "sign languages are learned and handed on in a group",
+  "claim.i16": "what would you test first?",
+  "claim.i16.why": "if it differs from place to place, it is learned",
+  "claim.i17": "how many cultures does she take part in?",
+  "claim.i17.why": "home language, band and job each have shared ways",
+  "claim.i18": "what does the visitor take for granted?",
+  "claim.i18.why": "the feast of 1950 had changed as well",
+  "claim.i19": "which of the two is cultural?",
+  "claim.i19.why": "the body yawns; the hand follows a rule",
+  "claim.i20": "what follows?",
+  "claim.i20.why": "the same value can have different signs",
+  "claim.i21": "what is wrong?",
+  "claim.i21.why": "who drums well depends on who taught and how much they practiced",
+  "claim.i22": "what does it show?",
+  "claim.i22.why": "shared and learned is enough",
+  "claim.i23": "what makes the sentence weak?",
+  "claim.i23.why": "better: strangers often greet you here",
+  "claim.i24": "what makes the foot brake?",
+  "claim.i24.why": "red could mean go, if all had learned it so",
+  "claim.i25": "which case does it shut out?",
+  "claim.i25.why": "eye color is not learned",
+  "claim.i26": "which case shows that it is too wide?",
+  "claim.i26.why": "people sneeze, but nobody learns it",
+  "claim.i27": "which case shows that it is too narrow?",
+  "claim.i27.why": "standing in line is learned and shared, but it is no art",
+  "claim.i28": "which case breaks it?",
+  "claim.i28.why": "what is shared can be larger or smaller than a country",
+  "claim.i29": "what would an anthropologist write down?",
+  "claim.i29.why": "the gap between the two is part of the culture",
+  "claim.i30": "which reply is best?",
+  "claim.i30.why": "people use phones to sing, joke and speak their own language"
+ }
+}

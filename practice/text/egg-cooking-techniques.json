@@ -1,0 +1,142 @@
+{
+ "title": "Cooking eggs",
+ "intro": "You are learning what heat does to an egg, how to mend common flaws, and which eggs are safe.",
+ "errors": {
+  "takes-ugly-for-unsafe": {
+   "means": "You may link strange looks with illness.",
+   "next": "Ask yourself: what made it look like that: heat, or germs?"
+  },
+  "takes-pretty-for-safe": {
+   "means": "You may have seen it on pictures of food.",
+   "next": "Ask yourself: are white and yolk firm, or were the eggs pasteurized?"
+  },
+  "thinks-hotter-is-quicker": {
+   "means": "You may think heat only saves time.",
+   "next": "Ask yourself: what does the outside do while the middle warms up?"
+  },
+  "blames-the-egg": {
+   "means": "You may not see what the heat did.",
+   "next": "Tell yourself: the same egg, less heat; what changes?"
+  },
+  "forgets-the-carry": {
+   "means": "You may think cooking ends with the burner.",
+   "next": "Ask yourself: how hot is the middle when it leaves the water?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "flaw-or-risk": {
+   "title": "Flaw or risk?",
+   "about": "This checks that you can tell a spoiled look from a risk to health."
+  },
+  "what-would-help": {
+   "title": "What would help?",
+   "about": "This checks that you can pick the change that mends an egg next time."
+  },
+  "two-pans": {
+   "title": "Two pans",
+   "materials": "Paper and two colors",
+   "setup": "Draw two pictures:\n{one}\nand beside it:\n{two}",
+   "say": "Draw the proteins as threads and the water as dots. Where are the dots in each picture? Write one sentence under each: “The net is ..., so the egg is ...” Why can nobody turn the second into the first? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If the dots sit inside a loose net:",
+     "means": "You have drawn why it is moist.",
+     "next": "Use the drawing for cheese or meat: what is alike?"
+    },
+    {
+     "see": "If you drew only brown and yellow:",
+     "means": "Color is the result.",
+     "next": "Ask what the threads did."
+    },
+    {
+     "see": "If you wrote that the water dried up:",
+     "means": "Some does, but much is pressed out and lies in the pan.",
+     "next": "Draw it beside the net."
+    },
+    {
+     "see": "If you wrote that cooling turns it back:",
+     "means": "A cooked net does not come apart in the cold.",
+     "next": "Compare it with melted butter, which does turn back."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "scrambled eggs on low heat, stirred slowly": "Scrambled eggs on low heat, stirred slowly.",
+    "scrambled eggs on high heat": "Scrambled eggs on high heat.",
+    "a loose net full of water; a tight net and a puddle beside it": "A loose net full of water.\nA tight net and a puddle beside it.",
+    "a boiled egg, cooled in ice water": "A boiled egg, cooled in ice water.",
+    "the same egg left in the hot water": "The same egg left in the hot water.",
+    "yellow yolk; gray-green ring and dry yolk": "Yellow yolk.\nGray-green ring and dry yolk.",
+    "a custard, warmed gently": "A custard, warmed gently.",
+    "a custard, brought to a wild boil": "A custard, brought to a wild boil.",
+    "one smooth net; lumps swimming in thin liquid": "One smooth net.\nLumps swimming in thin liquid.",
+    "an egg fried under a lid on low heat": "An egg fried under a lid on low heat.",
+    "an egg fried on high without a lid": "An egg fried on high without a lid.",
+    "white and yolk set at about the same time; hard lace outside, wet white in the middle": "White and yolk set at about the same time.\nHard lace outside, wet white in the middle."
+   }
+  },
+  "mend-the-instructions": {
+   "title": "Mend the instructions",
+   "materials": "Paper and a pencil",
+   "setup": "A family cookbook says:\n{line}",
+   "say": "What is missing or wrong? Write it anew: heat, sign, and what comes after. Is your change about taste or about safety? Say so. Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your line has a sign, not only minutes:",
+     "means": "Pans and eggs differ.",
+     "next": "Keep both: when to look and what to see."
+    },
+    {
+     "see": "If you left the runny yolk in:",
+     "means": "A runny yolk can hold germs. The FDA advises firm yolks or pasteurized eggs.",
+     "next": "Write the safe line: white and yolk firm."
+    },
+    {
+     "see": "If you changed the taste only:",
+     "means": "Look again for safety.",
+     "next": "Is everything firm, and how long is it out?"
+    },
+    {
+     "see": "If you do not eat eggs:",
+     "means": "You can still mend the line.",
+     "next": "Write what a cook could use in place of the egg."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "a number of minutes from the moment the water simmers, then ice water; a firm yolk": "A number of minutes from the moment the water simmers, then ice water.\nA firm yolk.",
+    "medium-low heat, a lid, until white and yolk are firm": "Medium-low heat, a lid, until white and yolk are firm.",
+    "until a thermometer shows 160°F (71°C) in the center": "Until a thermometer shows 160°F (71°C) in the center.",
+    "use pasteurized eggs, or cook the sauce to 160°F (71°C)": "Use pasteurized eggs, or cook the sauce to 160°F (71°C).",
+    "out for 2 hours at most, then into the refrigerator, eaten within a week": "Out for 2 hours at most, then into the refrigerator, eaten within a week."
+   }
+  }
+ },
+ "lines": {
+  "judge": "These are ordinary eggs, not pasteurized, unless the text says so. What is this? Tap one. Then tap the check mark.",
+  "mend": "Next time, which change helps most? Tap one. Then tap the check mark.",
+  "judge.f": "Too much heat or a clumsy hand spoiled the look or the bite. The egg is firm and was kept cold.",
+  "judge.r": "Part of the egg is liquid, the shell was broken, or it was out too long. Germs may live in it.",
+  "judge.g": "White and yolk are firm, or the eggs were pasteurized, and it was kept cold.",
+  "judge.w1": "Iron and sulfur from the egg made the color. It is harmless.",
+  "judge.w2": "Too much heat pressed the water out.",
+  "judge.w3": "Long heat sets free a little sulfur. A rotten egg smells far stronger, also raw.",
+  "judge.w4": "The yolks are never heated. With pasteurized eggs it would be fine.",
+  "judge.w5": "Germs can get in through a crack.",
+  "judge.w6": "Raw flour can carry germs too.",
+  "judge.w7": "Above 90°F (32°C) the limit is one hour.",
+  "judge.w8": "Egg dishes need 160°F (71°C).",
+  "judge.w9": "Pasteurized eggs were heated just enough to kill germs.",
+  "judge.w10": "Boiled eggs keep one week in the cold.",
+  "judge.w11": "The color of the shell depends on the hen, not on the food inside.",
+  "mend.l": "The outside was done long before the middle. Gentle heat lets both keep pace.",
+  "mend.t": "The heat was fine, but the middle had not set yet.",
+  "mend.c": "The egg was hot when it left the pan or the pot, and it went on cooking.",
+  "mend.w1": "A bigger egg has a longer way to the middle.",
+  "mend.w2": "Water boils at a lower temperature up there."
+ }
+}

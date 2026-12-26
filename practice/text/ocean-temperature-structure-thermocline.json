@@ -1,0 +1,209 @@
+{
+ "title": "The thermocline",
+ "intro": "You are learning how temperature changes from the top of the sea to the bottom, and why that matters for life.",
+ "errors": {
+  "takes-the-mixed-layer": {
+   "means": "You may think that the thermocline is the warm part.",
+   "next": "Find where the temperature changes most."
+  },
+  "takes-the-deep-layer": {
+   "means": "You may have picked the longest piece.",
+   "next": "Compare the degrees lost for each 100 m."
+  },
+  "takes-the-end-of-the-thermocline": {
+   "means": "You may have read one row too far.",
+   "next": "Find how far down the temperature is the same as on top."
+  },
+  "takes-the-thermocline-itself": {
+   "means": "You gave the thickness of the next layer down.",
+   "next": "Begin at the surface."
+  },
+  "gives-the-whole-drop": {
+   "means": "You gave the whole drop in temperature.",
+   "next": "Count how many hundreds of meters it is spread over."
+  },
+  "one-off": {
+   "means": "This looks like a small slip.",
+   "next": "Check by multiplying."
+  },
+  "gives-the-hundreds": {
+   "means": "You used the number of 100 m steps as degrees.",
+   "next": "Ask what each step costs in degrees."
+  },
+  "mixes-up-the-places": {
+   "means": "Several seas look alike on top.",
+   "next": "Compare top and bottom first."
+  },
+  "counts-from-the-surface": {
+   "means": "You may have started counting at the surface.",
+   "next": "Start where the mixed layer ends."
+  },
+  "calls-it-always-true": {
+   "means": "You may have tried one example that fits and stopped there.",
+   "next": "Look for a case that breaks the claim."
+  },
+  "sees-only-some-cases": {
+   "means": "You may not trust the rule yet, or you took a word in another sense.",
+   "next": "Say the rule, then try the oddest case you can think of."
+  },
+  "rejects-a-true-claim": {
+   "means": "You may have tried only one example that breaks it.",
+   "next": "Look for one case where the claim does hold."
+  }
+ },
+ "tasks": {
+  "draw-the-profile": {
+   "title": "Draw the profile",
+   "materials": "squared paper, a pencil and a ruler",
+   "setup": "A made-up station, a measuring place at sea, with typical numbers.\n{s}",
+   "say": "Draw depth downward and temperature to the right. Such a graph is called a profile.\nPlot the points and join them.\nMark the three layers, if there are three.\nCheck: {l}.\nWork out the degrees for each 100 m in the steepest part and in the deepest part.\nSay in two sentences how this sea would look after a month of winter storms.",
+   "watch": [
+    {
+     "see": "If you drew depth upward:",
+     "means": "Then the sea stands on its head.",
+     "next": "Put zero on top and 2,000 m at the bottom."
+    },
+    {
+     "see": "If you marked the lowest layer as the thermocline because it is coldest:",
+     "means": "The quick change counts, not the cold.",
+     "next": "Find where the temperature changes most over a short depth."
+    },
+    {
+     "see": "If you wanted to mark three layers in the polar sea:",
+     "means": "Not every sea has all three.",
+     "next": "Say why this one does not."
+    },
+    {
+     "see": "If you squeezed 0 to 100 m into one square:",
+     "means": "Then the main thing gets lost.",
+     "next": "Use another scale for the top part and write it down."
+    }
+   ],
+   "values": {
+    "Tropics: 0 m 27 °C, 60 m 27, 150 m 18, 300 m 11, 500 m 8, 1,000 m 5, 2,000 m 3": "Tropics:\n0 m 27 °C, 60 m 27 °C, 150 m 18 °C, 300 m 11 °C, 500 m 8 °C, 1,000 m 5 °C, 2,000 m 3 °C",
+    "Middle latitudes in summer: 0 m 18 °C, 20 m 18, 40 m 12, 100 m 10, 500 m 8, 1,000 m 5, 2,000 m 3": "Middle latitudes in summer:\n0 m 18 °C, 20 m 18 °C, 40 m 12 °C, 100 m 10 °C, 500 m 8 °C, 1,000 m 5 °C, 2,000 m 3 °C",
+    "Polar winter: 0 m −1 °C, 100 m −1, 500 m 0, 1,000 m 0, 2,000 m 0": "Polar winter:\n0 m −1 °C, 100 m −1 °C, 500 m 0 °C, 1,000 m 0 °C, 2,000 m 0 °C"
+   }
+  },
+  "a-year-in-the-sea": {
+   "title": "A year in the sea",
+   "materials": "paper and two colors",
+   "setup": "Think of {a}.",
+   "say": "Draw four small pictures, one for each season. Color the warm layer in one color and the cold water in the other.\nWrite into each: much or little light, many or few nutrients.\nIn which season do most algae grow? Give the reason.\nCompare: {e}.\nWhat would change if the summers grew longer and hotter?\nWhich measurement would show whether you are right?",
+   "watch": [
+    {
+     "see": "If you put the burst of algae, the bloom, in high summer because it is warmest:",
+     "means": "Light alone does not feed algae.",
+     "next": "Ask what they have used up by then."
+    },
+    {
+     "see": "If you put the bloom in winter, when nutrients are plentiful:",
+     "means": "There is too little light then, and storms carry algae down.",
+     "next": "Look for a time with both light and nutrients."
+    },
+    {
+     "see": "If you wrote that heat kills the algae:",
+     "means": "They starve rather than die of heat.",
+     "next": "Name what lies between them and their food."
+    },
+    {
+     "see": "If you drew the same picture four times for the tropics:",
+     "means": "The changes there are small, so that can be right.",
+     "next": "Say why the seasons change so little."
+    }
+   ]
+  },
+  "read-the-profile": {
+   "title": "Read the profile",
+   "about": "This checks that you can read layers and temperatures from depth numbers."
+  },
+  "always-sometimes-never": {
+   "title": "Always, sometimes, never",
+   "about": "This checks that you can test a claim about sea temperature with cases."
+  }
+ },
+ "lines": {
+  "profile.i1": "Between which two depths does the thermocline lie? Tap one. Then tap the check mark.",
+  "profile.i1.why": "There it falls from 28 to 7 °C. Above nothing changes, below only 5 degrees.",
+  "profile.i2": "Between which two depths does the thermocline lie? Tap one. Then tap the check mark.",
+  "profile.i2.why": "There it falls from 29 to 7 °C. Above nothing changes, below only 3 degrees.",
+  "profile.i3": "Between which two depths does the thermocline lie? Tap one. Then tap the check mark.",
+  "profile.i3.why": "There it falls from 24 to 9 °C. Above nothing changes, below only 7 degrees.",
+  "profile.i4": "Between which two depths does the thermocline lie? Tap one. Then tap the check mark.",
+  "profile.i4.why": "There it falls from 26 to 6 °C. Above nothing changes, below only 3 degrees.",
+  "profile.i5": "How thick is the mixed layer, stirred by the wind? Tap one. Then tap the check mark.",
+  "profile.i5.why": "Down to 80 m the temperature is the same.",
+  "profile.i6": "How thick is the mixed layer, stirred by the wind? Tap one. Then tap the check mark.",
+  "profile.i6.why": "Down to 60 m the temperature is the same.",
+  "profile.i7": "How thick is the mixed layer, stirred by the wind? Tap one. Then tap the check mark.",
+  "profile.i7.why": "Down to 80 m the temperature is the same.",
+  "profile.i8": "How thick is the mixed layer, stirred by the wind? Tap one. Then tap the check mark.",
+  "profile.i8.why": "Down to 120 m the temperature is the same.",
+  "profile.i9": "By how many degrees does it get colder for each 100 m of the thermocline? Tap one. Then tap the check mark.",
+  "profile.i9.why": "4 degrees over 100 m: 4 ÷ 1 = 4.",
+  "profile.i10": "By how many degrees does it get colder for each 100 m of the thermocline? Tap one. Then tap the check mark.",
+  "profile.i10.why": "6 degrees over 100 m: 6 ÷ 1 = 6.",
+  "profile.i11": "By how many degrees does it get colder for each 100 m of the thermocline? Tap one. Then tap the check mark.",
+  "profile.i11.why": "4 degrees over 200 m: 4 ÷ 2 = 2.",
+  "profile.i12": "By how many degrees does it get colder for each 100 m of the thermocline? Tap one. Then tap the check mark.",
+  "profile.i12.why": "6 degrees over 200 m: 6 ÷ 2 = 3.",
+  "profile.i13": "Which sea has been measured here? Tap one. Then tap the check mark.",
+  "profile.i13.why": "Very warm on top, with a strong drop down to 400 m.",
+  "profile.i14": "Which sea has been measured here? Tap one. Then tap the check mark.",
+  "profile.i14.why": "Winter storms have mixed the upper 200 m.",
+  "profile.i15": "Which sea has been measured here? Tap one. Then tap the check mark.",
+  "profile.i15.why": "Cold from top to bottom, hardly any thermocline.",
+  "profile.i16": "Which sea has been measured here? Tap one. Then tap the check mark.",
+  "profile.i16.why": "A thin warm layer on top and a sharp drop in the first 50 m: the summer thermocline.",
+  "profile.i17": "The mixed layer ends and it gets steadily colder. How warm is it at the lower depth? Tap one. Then tap the check mark.",
+  "profile.i17.why": "3 steps of 6 degrees: 26 − 18 = 8.",
+  "profile.i18": "The mixed layer ends and it gets steadily colder. How warm is it at the lower depth? Tap one. Then tap the check mark.",
+  "profile.i18.why": "2 steps of 5 degrees: 21 − 10 = 11.",
+  "profile.i19": "The mixed layer ends and it gets steadily colder. How warm is it at the lower depth? Tap one. Then tap the check mark.",
+  "profile.i19.why": "2 steps of 8 degrees: 22 − 16 = 6.",
+  "profile.i20": "The mixed layer ends and it gets steadily colder. How warm is it at the lower depth? Tap one. Then tap the check mark.",
+  "profile.i20.why": "3 steps of 3 degrees: 20 − 9 = 11.",
+  "profile.i21": "A float sinks through the thermocline. At what depth does it meet the colder water? Tap one. Then tap the check mark.",
+  "profile.i21.why": "18 degrees less is 3 steps of 100 m below 70 m.",
+  "profile.i22": "A float sinks through the thermocline. At what depth does it meet the colder water? Tap one. Then tap the check mark.",
+  "profile.i22.why": "12 degrees less is 4 steps of 100 m below 30 m.",
+  "profile.i23": "A float sinks through the thermocline. At what depth does it meet the colder water? Tap one. Then tap the check mark.",
+  "profile.i23.why": "4 degrees less is 1 step of 100 m below 70 m.",
+  "profile.i24": "A float sinks through the thermocline. At what depth does it meet the colder water? Tap one. Then tap the check mark.",
+  "profile.i24.why": "10 degrees less is 2 steps of 100 m below 30 m.",
+  "claim": "Is this claim always true, true in some cases only, or never true? Tap one. Then tap the check mark.",
+  "claim.always": "It holds in every case.",
+  "claim.some": "One case fits and another breaks it.",
+  "claim.never": "No case fits.",
+  "claim.r1": "That is what the word means.",
+  "claim.r2": "Hardly any light gets there.",
+  "claim.r3": "Its push comes from above.",
+  "claim.r4": "The lighter water would have to be pushed down.",
+  "claim.r5": "One number has no shape.",
+  "claim.r6": "From wind, tides or waves.",
+  "claim.r7": "Stirring evens it out.",
+  "claim.r8": "Deep below nothing warms it quickly.",
+  "claim.r9": "The tropical Pacific yes. A polar sea in winter hardly.",
+  "claim.r10": "In the tropics it is. In the North Sea it comes in spring and goes in fall.",
+  "claim.r11": "Nearly everywhere. Under polar ice the surface can be colder.",
+  "claim.r12": "A long strong one does. A short weak one over a sharp thermocline hardly.",
+  "claim.r13": "Often in winter, seldom in summer.",
+  "claim.r14": "Deep ones in summer do, shallow windy ones do not.",
+  "claim.r15": "Where nutrients come up, yes. Over a strong lasting thermocline few.",
+  "claim.r16": "If the thermocline lies above that depth. In a winter sea not.",
+  "claim.r17": "Fast in the thermocline, hardly at all below.",
+  "claim.r18": "At 2,000 meters it is only a few degrees above zero, there too.",
+  "claim.r19": "It is water, only with a quick change.",
+  "claim.r20": "The water there is cold from top to bottom.",
+  "claim.r21": "It is full of water that sank from cold surfaces.",
+  "claim.r22": "The warm top layer is lighter and resists.",
+  "claim.r23": "It stays a little above its freezing point.",
+  "claim.r24": "It hinders the mixing that would bring them.",
+  "claim.r25": "The wind stirs from above.",
+  "claim.r26": "No difference, so no change on average.",
+  "claim.r27": "Often in summer. After winter storms it is much thicker.",
+  "claim.r28": "In a strong thermocline yes, in the deep ocean no.",
+  "claim.r29": "It is a range of depth in which the temperature changes quickly.",
+  "claim.r30": "Most of the fall lies in the upper part. Below it is only a few degrees."
+ }
+}

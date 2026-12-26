@@ -1,0 +1,787 @@
+{
+ "topic": "using-google-search",
+ "learner": "self",
+ "understand": {
+  "page": "results page: ads marked “Sponsored”, sometimes an answer written by AI, then the results, each with title, address and snippet",
+  "snippet": "snippet: two lines cut out of the page; helps to choose, is no answer",
+  "ad": "“Sponsored” or “Ad”: a company paid for the place; the page may still be useful, but it wants something from you",
+  "ai": "an AI answer is put together by a program; it can be wrong in a sure voice; open the pages it names",
+  "choose": "read the list before you open: who writes, for whom, when, for what purpose? first is not always best for you",
+  "engines": "there are several search engines; each ranks in its own way; a browser lets you choose",
+  "back": "the page does not fit: back to the list, open the next one or change the words"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "names the parts of a results page and what they can tell"
+  },
+  "pick": {
+   "claim": "explain",
+   "does": "decides from the list what to open"
+  },
+  "design": {
+   "claim": "produce",
+   "does": "draws a results page that shows honestly what is what"
+  },
+  "ai": {
+   "claim": "transfer",
+   "does": "checks a ready-made answer against the pages"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor of the right answer",
+   "suggests": "the two may still be one thing for you",
+   "next": "say in one sentence what the one does and the other does not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not know the word yet",
+   "next": "read the meaning on the page once more, then find the word in the clue that decides"
+  },
+  "opens-too-soon": {
+   "looks": "would open or believe something that does not fit",
+   "suggests": "one word matched",
+   "next": "ask: does it answer my question, and what does it want?"
+  },
+  "skips-the-good-one": {
+   "looks": "passes over a result that fits",
+   "suggests": "it looks plain, or stands low",
+   "next": "read title, address and lines once more, slowly"
+  }
+ },
+ "tasks": [
+  {
+   "id": "part-of-the-results-page",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "res",
+    "pairs": [
+     {
+      "q": "“How owls turn their heads”, in large letters; you click on it.",
+      "a": "title",
+      "near": [
+       "snippet",
+       "address"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "It is written by the makers of the page, and can promise more than the page holds.",
+      "a": "title",
+      "near": [
+       "snippet",
+       "address"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "Two results have the same big blue line, word for word; perhaps one copied.",
+      "a": "title",
+      "near": [
+       "snippet",
+       "address"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "cityzoo.example, in small letters.",
+      "a": "address",
+      "near": [
+       "title",
+       "snippet"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "Here you see whose page it is, before you open it.",
+      "a": "address",
+      "near": [
+       "title",
+       "snippet"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "You look here to find out whether the result is really the zoo’s own page.",
+      "a": "address",
+      "near": [
+       "title",
+       "snippet"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "Two gray lines under the link, with your search words in bold.",
+      "a": "snippet",
+      "near": [
+       "title",
+       "answer by AI"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "“... can turn it by 270 degrees, but ...”: the end is missing.",
+      "a": "snippet",
+      "near": [
+       "title",
+       "answer by AI"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "These two lines help you to choose, but they are not yet the answer.",
+      "a": "snippet",
+      "near": [
+       "title",
+       "answer by AI"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "“Sponsored” stands above it.",
+      "a": "paid place",
+      "near": [
+       "title",
+       "answer by AI"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "A shoe shop stands first, since it gave money for the word “shoes”.",
+      "a": "paid place",
+      "near": [
+       "title",
+       "answer by AI"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "It looks nearly like the others; only one small word tells the difference.",
+      "a": "paid place",
+      "near": [
+       "title",
+       "answer by AI"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "A whole paragraph at the top, in a sure voice, with small links to pages.",
+      "a": "answer by AI",
+      "near": [
+       "snippet",
+       "paid place"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "Nobody wrote these sentences; a program made them from many pages.",
+      "a": "answer by AI",
+      "near": [
+       "snippet",
+       "paid place"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "If it is wrong, it sounds just as sure as when it is right.",
+      "a": "answer by AI",
+      "near": [
+       "snippet",
+       "paid place"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "“Images”, “News”, “Maps”, in one row.",
+      "a": "filters",
+      "near": [
+       "paid place",
+       "title"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "You press here to see only pages from the last month.",
+      "a": "filters",
+      "near": [
+       "paid place",
+       "title"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "With one click you get pictures of owls instead of pages.",
+      "a": "filters",
+      "near": [
+       "paid place",
+       "title"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "“Ten facts about owls”: the blue line that opens the page.",
+      "a": "title",
+      "near": [
+       "snippet",
+       "address"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "It says “The BEST soup in the world”, and the page has a plain recipe.",
+      "a": "title",
+      "near": [
+       "snippet",
+       "address"
+      ],
+      "w": "w20"
+     },
+     {
+      "q": "The headline says “City Zoo”, but in small letters stands tickets-now.example.",
+      "a": "address",
+      "near": [
+       "title",
+       "snippet"
+      ],
+      "w": "w21"
+     },
+     {
+      "q": "You compare it letter by letter with the name of the site you know.",
+      "a": "address",
+      "near": [
+       "title",
+       "snippet"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "“... opens at 9 on weekdays ...”: two lines taken from the page.",
+      "a": "snippet",
+      "near": [
+       "title",
+       "answer by AI"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "Two lines under the link show that the page speaks of wool.",
+      "a": "snippet",
+      "near": [
+       "title",
+       "answer by AI"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "A hotel pays each time somebody clicks on it here.",
+      "a": "paid place",
+      "near": [
+       "title",
+       "answer by AI"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "For the word “bike”, a shop stands above the cycling club, with “Ad” beside it.",
+      "a": "paid place",
+      "near": [
+       "title",
+       "answer by AI"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "It mixes facts from three pages into one text.",
+      "a": "answer by AI",
+      "near": [
+       "snippet",
+       "paid place"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "It is newly made for your question and stands on none of the pages in just these words.",
+      "a": "answer by AI",
+      "near": [
+       "snippet",
+       "paid place"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "You want a map, not a page of text, and press one word in the row.",
+      "a": "filters",
+      "near": [
+       "paid place",
+       "title"
+      ],
+      "w": "w29"
+     },
+     {
+      "q": "You choose “Videos” and see only films about owls.",
+      "a": "filters",
+      "near": [
+       "paid place",
+       "title"
+      ],
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "open-it-or-not",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "pick",
+    "groups": {
+     "y": "yes, it fits",
+     "n": "no, look further"
+    },
+    "items": [
+     {
+      "t": "It is January. When does the pool open on Sunday? Result: the pool’s own page, “Opening hours, winter”.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A report on bees in winter: “What honeybees do from November to March”, by a beekeepers’ club.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "How do you fold a paper crane? A page with twelve photos, step by step.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Your question: who built the old bridge in Mossville? Found: “History of the bridge”, town museum.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "To compare two bikes, you find a test by a cycling club that names good and bad points of both.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Meaning of “tittle”: a dictionary.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The bus was changed last week; the bus company’s notice is from Tuesday.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You are 12 and want to understand volcanoes; “Volcanoes explained, ages 10 to 14”.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Fourth in the list, plain title: “Table of tides, June, Moss Bay”. You need the tides at Moss Bay in June.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "What do the critics say about the film? A page that collects twenty reviews.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "For a talk on the year 1920 you find letters from 1920 in a library’s collection.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Is the library closed on May 1? “Closed days this year”, on the library’s site.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "What do crane birds eat? “Cranes for rent, by the day”.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Which bike is best? “Why our bike is best”, by its maker, marked “Sponsored”.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Bus times for this summer; the page says “valid until 2017”.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "You look for a poem by heart; the page sells a T-shirt with one line of it.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "How does the heart pump? “Ten love songs for a broken heart”.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Homework on frogs: “Cardiac tissue of Anura, conference paper”.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Does the tea help you sleep? “Buy now: the tea that lets everybody sleep”.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Weather in Paris, Texas: “Paris, France, seven days”.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "You want to know how to feed a hedgehog; the first hit is a game called “Hungry Hedgehog”.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“You will not believe what this owl did!” You asked how far owls can turn their heads.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Help with a game account: a phone number under “Sponsored”, not from the maker of the game.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The snippet says: “... this does not work with wool.” Your sweater is wool.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "You want to know whether the museum lets dogs in: “Visitor rules”, the museum’s own page.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "How do you say “thank you” in Turkish? “First words in Turkish, with sound”.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A tire is flat: “Mend a bicycle tire in six steps, with pictures”.",
+      "g": "y",
+      "e": {
+       "n": "skips-the-good-one"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You need the date of this year’s town fair; the result is “Photos of the fair, 2014”.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "How tall is a giraffe? “Giraffe pajamas, sizes 4 to 12”.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "What is a black hole? “Black hole: the new song by our band”.",
+      "g": "n",
+      "e": {
+       "y": "opens-too-soon"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "an-honest-results-page",
+   "can": "design",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "best shoes for running",
+      "s": "a shoe shop that pays, a running club, a doctor for feet, a boy who tested three pairs"
+     },
+     {
+      "q": "how to train a dog",
+      "s": "a dog school that pays, an animal shelter, a book from 1950, a woman with forty years of practice"
+     },
+     {
+      "q": "what to see in Mossville",
+      "s": "a hotel that pays, the town, a travel writer, a girl who lives there"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "you are the search engine; somebody searches for “{q}” | you have four pages: {s}",
+   "ask": "put them in an order and write why | write a title and a snippet of 15 words for each; the snippet must not promise more than the page holds | where does the paid one stand, and how can everybody see that it is paid? | now think as the shop or the hotel: what would you wish? as the reader? | which order would be best for a child of eight, which for an expert? | say in one sentence why there is no single right order",
+   "watch": [
+    {
+     "see": "the paid one stands on top without a sign",
+     "means": "readers would take it for the best",
+     "next": "how large must the word “Sponsored” be?"
+    },
+    {
+     "see": "leaves out the paid one",
+     "means": "then ask who pays for the machine",
+     "next": "find another way to pay, and name its drawback"
+    },
+    {
+     "see": "orders by “truth”",
+     "means": "a fine wish; how would a program know?",
+     "next": "write what it would have to check"
+    }
+   ],
+   "safety": "made-up pages"
+  },
+  {
+   "id": "check-the-ready-answer",
+   "can": "ai",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“Owls can turn their heads all the way round, 360 degrees.”",
+      "p": "“Owls can turn their heads up to 270 degrees.”",
+      "v": "it does not hold: 270 is three quarters of a turn"
+     },
+     {
+      "a": "“The pool is open on Sunday from 9 to 5.”",
+      "p": "“Sunday 9 to 5. From October to April closed on Sundays.”",
+      "v": "half of it: in winter it is wrong"
+     },
+     {
+      "a": "“The bridge was built in 1911 by Ada Example.”",
+      "p": "“Ada Example drew the first plan in 1908. The bridge of 1911 follows a plan by Leo Sample.”",
+      "v": "two people were mixed up"
+     },
+     {
+      "a": "“Bees sleep through the winter.”",
+      "p": "“In winter the bees sit close together and keep each other warm.”",
+      "v": "honeybees do not sleep through it; the page says something else"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "at the top stands an answer by AI: {a} | the page that it names says: {p}",
+   "ask": "underline in both what can be compared: a number, a name, a time, a word such as “only” or “not” | does the answer hold, does half of it hold, or not? | here: {v} | write the answer anew, so that it fits the page | what would you need in order to know whether the page itself is right? | for which questions is a ready answer good enough for you, for which not?",
+   "watch": [
+    {
+     "see": "believes the longer one",
+     "means": "length is no proof",
+     "next": "compare one fact at a time"
+    },
+    {
+     "see": "throws out all AI answers",
+     "means": "many are right",
+     "next": "ask: what does it cost me if this one is wrong?"
+    },
+    {
+     "see": "believes the page at once",
+     "means": "the page can be wrong too",
+     "next": "look for a second one that did not copy"
+    }
+   ],
+   "safety": "a real pain, a pill or a poison is no search exercise; pain or pills: ask a parent, a doctor or a pharmacist; poison or too much medicine: call Poison Help, 1-800-222-1222, at once in the US; danger now: 911"
+  }
+ ],
+ "left_out": {
+  "choosing and mending the words": "basic-web-searching",
+  "who stands behind a page": "evaluating-online-information",
+  "what the engine keeps about you": "search-history-and-privacy-settings"
+ },
+ "sources": [
+  "https://support.google.com/websearch/answer/2466433",
+  "https://support.google.com/websearch/answer/12412910",
+  "https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information (opened for digital-privacy-fundamentals)",
+  "how an AI answer is made and that it can be wrong: general knowledge",
+  "owl 270 degrees and bees in winter: from memory, common animal books"
+ ],
+ "lines": {
+  "res": "which part of a results page is meant?",
+  "res.why": "each part tells you something else: who, where, what, paid or not",
+  "res.w1": "it is the link to the page",
+  "res.w2": "a headline wants to be clicked",
+  "res.w3": "the same headline stands on both",
+  "res.w4": "it names the site",
+  "res.w5": "the domain name tells the site",
+  "res.w6": "anybody can write “zoo” in a headline",
+  "res.w7": "they are cut out of the page",
+  "res.w8": "a cut can hide the “but”",
+  "res.w9": "open the page for the whole sentence",
+  "res.w10": "a company paid to stand here",
+  "res.w11": "money bought the place",
+  "res.w12": "the word is “Sponsored” or “Ad”",
+  "res.w13": "a program put it together",
+  "res.w14": "it can mix things up",
+  "res.w15": "so open the pages it names",
+  "res.w16": "they change the kind of results",
+  "res.w17": "a tool for time belongs to them",
+  "res.w18": "they sort by kind",
+  "pick": "made-up results. Do you open this one first?",
+  "pick.y": "topic, reader and time fit your question, as far as the list shows",
+  "pick.n": "it is about something else, too old, or it mainly wants to sell",
+  "pick.w1": "the pool knows best, and it is winter",
+  "pick.w2": "topic and time of year are right",
+  "pick.w3": "just what you need for folding",
+  "pick.w4": "a museum in the same town",
+  "pick.w5": "both sides are named",
+  "pick.w6": "a dictionary is made for that",
+  "pick.w7": "new enough, and from the source",
+  "pick.w8": "it is written for you",
+  "pick.w9": "low in the list, but exact",
+  "pick.w10": "many voices instead of one",
+  "pick.w11": "old is right here",
+  "pick.w12": "this year, from the library itself",
+  "pick.w13": "that is the machine",
+  "pick.w14": "the maker praises its own",
+  "pick.w15": "far too old",
+  "pick.w16": "it has only one line",
+  "pick.w17": "the same word, another meaning",
+  "pick.w18": "written for experts; try an easier one first",
+  "pick.w19": "it wants to sell",
+  "pick.w20": "another town",
+  "pick.w21": "a game is no advice",
+  "pick.w22": "it promises a surprise and does not say what",
+  "pick.w23": "false helpers buy such places; use the maker’s own page",
+  "pick.w24": "the line itself tells you that it does not fit",
+  "res.w19": "It is the link to the page.",
+  "res.w20": "A headline may promise too much.",
+  "res.w21": "The small letters tell whose page it is.",
+  "res.w22": "It shows the name of the site.",
+  "res.w23": "They are a piece of the page, shown as a preview.",
+  "res.w24": "The lines show a bit of what the page says.",
+  "res.w25": "That is how advertising in a search is often sold.",
+  "res.w26": "The word “Ad” shows that it was bought.",
+  "res.w27": "A program put the text together.",
+  "res.w28": "A program writes it for your search.",
+  "res.w29": "They change the kind of results.",
+  "res.w30": "They leave only one kind.",
+  "pick.w25": "The museum makes the rules.",
+  "pick.w26": "It has the words, and you can hear them.",
+  "pick.w27": "It shows just this job.",
+  "pick.w28": "It is about another year.",
+  "pick.w29": "That is a shop for clothes.",
+  "pick.w30": "The words are the same, and the topic is another."
+ }
+}

@@ -1,0 +1,775 @@
+{
+ "topic": "normative-ethics-overview",
+ "learner": "self",
+ "understand": {
+  "q": "normative ethics asks what one should do, what is good, and what kind of person to be; it looks for general answers",
+  "near": "applied ethics asks about one practical field; how people in fact behave is a question for surveys and history; what right and wrong are at all is asked by metaethics (its own topic)",
+  "results": "consequentialism: what makes an act right is, in the end, what comes of it for everybody",
+  "duty": "deontology: some acts are required or forbidden as such; a person may not be used only as a tool; results count too, but within these limits",
+  "virtue": "virtue ethics: begin with character; what would an honest, just, brave and wise person do? Aristotle is its best known voice in the West; Confucius and many African thinkers also put character at the center",
+  "care": "care ethics: begin with ties and needs; who depends on whom, and what do they need?",
+  "more": "many people draw on a faith, and religious ethics can hold duties, virtues and results together; many people use more than one view",
+  "agree": "the views often reach the same answer for different reasons; hard cases show the difference"
+ },
+ "can": {
+  "kind": {
+   "claim": "explain",
+   "does": "tells a general question of right and wrong from one about a practical field and from one about what people do"
+  },
+  "view": {
+   "claim": "explain",
+   "does": "finds the reason that a given view would offer"
+  },
+  "voices": {
+   "claim": "transfer",
+   "does": "speaks to a new case in four voices"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "mends an unfair summary so that a holder would sign it"
+  }
+ },
+ "errors": {
+  "takes-another-view": {
+   "looks": "picks a reason that belongs to another view",
+   "suggests": "may go by whether the reason is good, not by whose it is",
+   "next": "ask what the reason looks at: results, a duty or right, or the kind of person"
+  },
+  "one-case-for-a-theory": {
+   "looks": "mixes up a question about one case and a question about all cases",
+   "suggests": "may see that both ask for what is right and stop there",
+   "next": "ask: does it name a place, a thing or a job? or does it ask what makes any act right?"
+  },
+  "what-people-do-for-what-is-right": {
+   "looks": "mixes up what people do or think and what is right",
+   "suggests": "may pass over words such as how many or do most people",
+   "next": "ask: could a count or a survey answer it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-question",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "t": "about right and wrong in general (theory)",
+     "c": "what is right in one practical field (applied ethics)",
+     "f": "what people in fact do or think (descriptive)"
+    },
+    "items": [
+     {
+      "t": "What makes an act right?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Do results alone decide what is right?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Is there anything that one may never do, whatever comes of it?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Which matters more in a good life: rules or character?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Do we owe more to those close to us than to strangers?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Is it enough to do no harm, or must one also help?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "What makes a person good?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "When two duties collide, how should one choose?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Should everybody's good count the same?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Is a right act still right if it is done for show?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Are there duties toward oneself?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Can a good aim make up for a bad result?",
+      "g": "t",
+      "e": {
+       "c": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "May a shop film its workers in the break room?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Should a zoo keep elephants?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Should a doctor tell a patient news that he asked not to hear?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "May a newspaper print a private letter?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Should this town spend its money on a pool or a library?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "May a company sell the data of its customers?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Should a museum give a mask back to the people who made it?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "May scientists test shampoo on rabbits?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Is it fair when a program decides who gets a job interview?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Is it right to build a road through this forest?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "A reporter wants to pay a witness. Is that all right?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "The coach could read the messages of the players. Would that be wrong?",
+      "g": "c",
+      "e": {
+       "t": "one-case-for-a-theory",
+       "f": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "How many people in this town give to charity?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Do most people think that zoos are wrong?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "What did the ancient Greeks say about courage?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Do people lie more often by phone or by letter?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "At what age do children begin to share?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Which country has the most volunteers?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Do people keep promises more often when somebody watches?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Has the view of zoos changed in fifty years?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "How many doctors say that they always tell patients the truth?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "What do shop owners think about cameras?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Do rich people give a larger share than poor people?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      }
+     },
+     {
+      "t": "Why did this town vote for the library?",
+      "g": "f",
+      "e": {
+       "t": "what-people-do-for-what-is-right",
+       "c": "what-people-do-for-what-is-right"
+      },
+      "w": "w1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "whose-reason-is-it",
+   "can": "view",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "view",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The case: keep a promise to help paint a fence, though a friend now offers a movie ticket. Now speaks a consequentialist, who looks at results.",
+      "a": "Otherwise the fence stays half done, and trust is lost for the next time.",
+      "no": {
+       "The word was given, and a promise binds.": "takes-another-view",
+       "A reliable person stands by her friends.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Somebody thinks about whether to keep a promise to help paint a fence, though a friend now offers a movie ticket. The advice comes from a deontologist, who looks at duties and rights.",
+      "a": "The word was given, and a promise binds.",
+      "no": {
+       "Otherwise the fence stays half done, and trust is lost for the next time.": "takes-another-view",
+       "A reliable person stands by her friends.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "To tell a neighbor that one has scratched his gate: yes or no? You ask a deontologist. That is a person who looks at duties and rights.",
+      "a": "He has a right to know what was done to his gate.",
+      "no": {
+       "He can mend it before the rust spreads, and both sleep better.": "takes-another-view",
+       "An honest person owns up without being asked.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A class talks about this step: to tell a neighbor that one has scratched his gate. One guest is a virtue ethicist and starts from character.",
+      "a": "An honest person owns up without being asked.",
+      "no": {
+       "He can mend it before the rust spreads, and both sleep better.": "takes-another-view",
+       "He has a right to know what was done to his gate.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Letter to the editor: should one share the last seats on the bus with people who are tired? The answer is signed by a virtue ethicist, who thinks first of character.",
+      "a": "It is what a considerate person does.",
+      "no": {
+       "Rested people get home safely, and standing costs the others little.": "takes-another-view",
+       "Everybody in need has the same claim to a seat.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "On a card stands: to share the last seats on the bus with people who are tired. Play the part of a consequentialist and argue from results.",
+      "a": "Rested people get home safely, and standing costs the others little.",
+      "no": {
+       "Everybody in need has the same claim to a seat.": "takes-another-view",
+       "It is what a considerate person does.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The case: read a letter that was put into the wrong box. Now speaks a consequentialist, who looks at results.",
+      "a": "Opening it would upset the sender and help nobody.",
+      "no": {
+       "It is addressed to another, and that is theirs to open.": "takes-another-view",
+       "Somebody with respect for others does not pry.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Somebody thinks about whether to read a letter that was put into the wrong box. The advice comes from a deontologist, who looks at duties and rights.",
+      "a": "It is addressed to another, and that is theirs to open.",
+      "no": {
+       "Opening it would upset the sender and help nobody.": "takes-another-view",
+       "Somebody with respect for others does not pry.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "To give back too much change at the market: yes or no? You ask a deontologist. That is a person who looks at duties and rights.",
+      "a": "The money is not yours, however little it is.",
+      "no": {
+       "The seller would be short tonight, and that loss is bigger than your gain.": "takes-another-view",
+       "A fair person would not feel at ease keeping it.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A class talks about this step: to give back too much change at the market. One guest is a virtue ethicist and starts from character.",
+      "a": "A fair person would not feel at ease keeping it.",
+      "no": {
+       "The seller would be short tonight, and that loss is bigger than your gain.": "takes-another-view",
+       "The money is not yours, however little it is.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Letter to the editor: should one take credit for an idea that came from somebody else? The answer is signed by a virtue ethicist, who thinks first of character.",
+      "a": "That would be the act of a vain person, not of a truthful one.",
+      "no": {
+       "Soon nobody would share ideas, and all would lose by it.": "takes-another-view",
+       "You owe it to people to name their work.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "On a card stands: to take credit for an idea that came from somebody else. Play the part of a consequentialist and argue from results.",
+      "a": "Soon nobody would share ideas, and all would lose by it.",
+      "no": {
+       "You owe it to people to name their work.": "takes-another-view",
+       "That would be the act of a vain person, not of a truthful one.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The case: speak up when a rule is unfair to a new player. Now speaks a consequentialist, who looks at results.",
+      "a": "More people will join and enjoy the game if it is mended.",
+      "no": {
+       "Each player must be treated as an equal.": "takes-another-view",
+       "It takes courage, and a brave person finds it.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Somebody thinks about whether to speak up when a rule is unfair to a new player. The advice comes from a deontologist, who looks at duties and rights.",
+      "a": "Each player must be treated as an equal.",
+      "no": {
+       "More people will join and enjoy the game if it is mended.": "takes-another-view",
+       "It takes courage, and a brave person finds it.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "To tell a friend that her speech is too long: yes or no? You ask a deontologist. That is a person who looks at duties and rights.",
+      "a": "She asked, and you must not deceive her.",
+      "no": {
+       "She will do better tomorrow, and the audience will thank her.": "takes-another-view",
+       "A true friend is frank and kind at once.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A class talks about this step: to tell a friend that her speech is too long. One guest is a virtue ethicist and starts from character.",
+      "a": "A true friend is frank and kind at once.",
+      "no": {
+       "She will do better tomorrow, and the audience will thank her.": "takes-another-view",
+       "She asked, and you must not deceive her.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Letter to the editor: should one water a neighbor's garden as agreed, though rain may come? The answer is signed by a virtue ethicist, who thinks first of character.",
+      "a": "A careful person looks after what is trusted to him.",
+      "no": {
+       "If the rain stays away, a year of work dries up.": "takes-another-view",
+       "An agreement holds until both change it.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On a card stands: to water a neighbor's garden as agreed, though rain may come. Play the part of a consequentialist and argue from results.",
+      "a": "If the rain stays away, a year of work dries up.",
+      "no": {
+       "An agreement holds until both change it.": "takes-another-view",
+       "A careful person looks after what is trusted to him.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The case: use a photo of somebody on a poster without asking. Now speaks a consequentialist, who looks at results.",
+      "a": "It could cause trouble for the person for years.",
+      "no": {
+       "Nobody may be used without having said yes.": "takes-another-view",
+       "A decent person asks first, as a matter of course.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Somebody thinks about whether to use a photo of somebody on a poster without asking. The advice comes from a deontologist, who looks at duties and rights.",
+      "a": "Nobody may be used without having said yes.",
+      "no": {
+       "It could cause trouble for the person for years.": "takes-another-view",
+       "A decent person asks first, as a matter of course.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "To help clean the hall after the feast: yes or no? You ask a deontologist. That is a person who looks at duties and rights.",
+      "a": "All ate, so all owe a share of the work.",
+      "no": {
+       "With ten helpers it takes twenty minutes and no one is worn out.": "takes-another-view",
+       "Somebody generous does not wait to be told.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A class talks about this step: to help clean the hall after the feast. One guest is a virtue ethicist and starts from character.",
+      "a": "Somebody generous does not wait to be told.",
+      "no": {
+       "With ten helpers it takes twenty minutes and no one is worn out.": "takes-another-view",
+       "All ate, so all owe a share of the work.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Letter to the editor: should one stop a joke that makes one person the target? The answer is signed by a virtue ethicist, who thinks first of character.",
+      "a": "A kind person would not enjoy it.",
+      "no": {
+       "The hurt lasts longer than the laugh.": "takes-another-view",
+       "Every person deserves respect, also when absent.": "takes-another-view"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "On a card stands: to stop a joke that makes one person the target. Play the part of a consequentialist and argue from results.",
+      "a": "The hurt lasts longer than the laugh.",
+      "no": {
+       "Every person deserves respect, also when absent.": "takes-another-view",
+       "A kind person would not enjoy it.": "takes-another-view"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-case-four-voices",
+   "can": "voices",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A baker can hire her nephew or a stranger who bakes better.",
+      "x": "results: who makes the shop and its customers better off? duty: did she promise all a fair chance? character: what would a fair and loyal person do? care: who depends on her, and what does the tie to her nephew ask?"
+     },
+     {
+      "c": "A friend asks what you think of his song. You find it dull.",
+      "x": "results: what helps him and his next song? duty: he asked for your view, and you must not deceive him; character: honest and kind at once; care: how is he today, and what does he need from you?"
+     },
+     {
+      "c": "A village has one well and a dry summer. Travelers ask for water.",
+      "x": "results: how much is there, and who needs it most? duty: do all people have a claim to water? character: what is generous, and what is wasteful? care: guests and neighbors both need an answer"
+     },
+     {
+      "c": "A team finds out that it won because of a mistake by the judge.",
+      "x": "results: what comes of speaking up, and of silence? duty: do the others have a right to the prize? character: what do honest players do? care: how can it be told without shaming the judge?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the case: {c}",
+   "ask": "take four voices, one after another, two sentences each: results, duty, character, care | speak each one as if it were your own | some thoughts: {x} | mark where two voices say the same for different reasons | which voice was hardest to do well? give it one more sentence | you need not say which voice is yours",
+   "watch": [
+    {
+     "see": "one voice sounds silly",
+     "means": "you may not agree with it, and it shows",
+     "next": "ask: what does it see that the others miss?"
+    },
+    {
+     "see": "results and character say the same thing",
+     "means": "that is common; the reasons differ",
+     "next": "change the case until they part"
+    },
+    {
+     "see": "a voice says: it depends",
+     "means": "fair, but on what?",
+     "next": "finish the sentence: it depends on whether"
+    },
+    {
+     "see": "you know a voice that is missing, such as a faith or a saying from home",
+     "means": "there are more than four",
+     "next": "give it two sentences too, if you like"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-summary",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Whoever judges by results does not care about promises.",
+      "m": "they do care: broken promises have bad results; many also keep firm rules because rules turn out well"
+     },
+     {
+      "s": "Whoever believes in duties does not care what comes of an act.",
+      "m": "most do care about results; they add that some things may not be done even for a good result"
+     },
+     {
+      "s": "Virtue ethics only says: be nice.",
+      "m": "it asks what a brave, just, honest and wise person would do here; that can be hard and not nice at all"
+     },
+     {
+      "s": "An ethics of care is for women.",
+      "m": "it says that ties, needs and depending on each other matter for everybody; everybody is cared for, and everybody can care"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a poor summary of a view: “{s}”",
+   "ask": "would somebody who holds the view sign it? | find the word that spoils it | write it again, so that a holder would nod | one way: {m} | then add one real difficulty of the view; results: far effects are hard to know; duty: two duties can collide; character: good people may still differ; care: what about strangers? | with a partner: they judge only whether your summary is fair",
+   "watch": [
+    {
+     "see": "your summary has an insult hidden in it",
+     "means": "you argue already",
+     "next": "first tell, then argue"
+    },
+    {
+     "see": "your summary is so polite that it says nothing",
+     "means": "then nobody could disagree with it",
+     "next": "name what the view says that others deny"
+    },
+    {
+     "see": "you found a difficulty that holds for every view",
+     "means": "also worth knowing",
+     "next": "say how each of them deals with it"
+    },
+    {
+     "see": "your partner signs it without knowing the view",
+     "means": "a yes is easy to get",
+     "next": "let them say it back in their own words"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which view is right": "never scored",
+  "one saved against five": "left out: life and death puzzles are not needed to see the difference",
+  "what right and wrong are at all": "normative-vs-metaethical-questions",
+  "too little and too much": "virtue-and-character-foundations"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/ethics-virtue/",
+  "https://plato.stanford.edu/entries/ethics-deontological/",
+  "https://plato.stanford.edu/entries/consequentialism/",
+  "https://plato.stanford.edu/entries/feminism-ethics/",
+  "https://plato.stanford.edu/entries/african-ethics/",
+  "https://plato.stanford.edu/entries/ethics-chinese/",
+  "https://plato.stanford.edu/entries/kant-moral/"
+ ],
+ "lines": {
+  "kind": "what kind of question is this?",
+  "kind.t": "it asks what makes acts right or people good, whatever the case",
+  "kind.c": "it asks what should be done about one thing, place or job; people call this applied ethics",
+  "kind.f": "a count, a survey or a look into history could answer it",
+  "kind.w1": "why asks here for causes that a survey could find, not for what would be right",
+  "view.i1": "which reason would this thinker give?",
+  "view.i1.why": "it says what will come of it; the other two answer another question",
+  "view.i2": "which reason would this thinker give?",
+  "view.i2.why": "it names a duty, a right or an agreement that holds whatever comes of it; the other two answer another question",
+  "view.i3": "which reason would this thinker give?",
+  "view.i3.why": "it names a duty, a right or an agreement that holds whatever comes of it; the other two answer another question",
+  "view.i4": "which reason would this thinker give?",
+  "view.i4.why": "it asks what kind of person acts so; the other two answer another question",
+  "view.i5": "which reason would this thinker give?",
+  "view.i5.why": "it asks what kind of person acts so; the other two answer another question",
+  "view.i6": "which reason would this thinker give?",
+  "view.i6.why": "it says what will come of it; the other two answer another question",
+  "view.i7": "which reason would this thinker give?",
+  "view.i7.why": "it says what will come of it; the other two answer another question",
+  "view.i8": "which reason would this thinker give?",
+  "view.i8.why": "it names a duty, a right or an agreement that holds whatever comes of it; the other two answer another question",
+  "view.i9": "which reason would this thinker give?",
+  "view.i9.why": "it names a duty, a right or an agreement that holds whatever comes of it; the other two answer another question",
+  "view.i10": "which reason would this thinker give?",
+  "view.i10.why": "it asks what kind of person acts so; the other two answer another question",
+  "view.i11": "which reason would this thinker give?",
+  "view.i11.why": "it asks what kind of person acts so; the other two answer another question",
+  "view.i12": "which reason would this thinker give?",
+  "view.i12.why": "it says what will come of it; the other two answer another question",
+  "view.i13": "which reason would this thinker give?",
+  "view.i13.why": "it says what will come of it; the other two answer another question",
+  "view.i14": "which reason would this thinker give?",
+  "view.i14.why": "it names a duty, a right or an agreement that holds whatever comes of it; the other two answer another question",
+  "view.i15": "which reason would this thinker give?",
+  "view.i15.why": "it names a duty, a right or an agreement that holds whatever comes of it; the other two answer another question",
+  "view.i16": "which reason would this thinker give?",
+  "view.i16.why": "it asks what kind of person acts so; the other two answer another question",
+  "view.i17": "which reason would this thinker give?",
+  "view.i17.why": "it asks what kind of person acts so; the other two answer another question",
+  "view.i18": "which reason would this thinker give?",
+  "view.i18.why": "it says what will come of it; the other two answer another question",
+  "view.i19": "which reason would this thinker give?",
+  "view.i19.why": "it says what will come of it; the other two answer another question",
+  "view.i20": "which reason would this thinker give?",
+  "view.i20.why": "it names a duty, a right or an agreement that holds whatever comes of it; the other two answer another question",
+  "view.i21": "which reason would this thinker give?",
+  "view.i21.why": "it names a duty, a right or an agreement that holds whatever comes of it; the other two answer another question",
+  "view.i22": "which reason would this thinker give?",
+  "view.i22.why": "it asks what kind of person acts so; the other two answer another question",
+  "view.i23": "which reason would this thinker give?",
+  "view.i23.why": "it asks what kind of person acts so; the other two answer another question",
+  "view.i24": "which reason would this thinker give?",
+  "view.i24.why": "it says what will come of it; the other two answer another question"
+ }
+}

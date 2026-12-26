@@ -20,59 +20,84 @@ status: validated
 # Browser Bookmarks and Favorites Management
 
 ## Core Idea
-Bookmarks (or favorites) save website addresses so you can return to them quickly without typing URLs. You can organize bookmarks into folders, rename them for clarity, and access them from a toolbar or menu. A well-organized bookmark collection saves time and reduces searching for sites you visit regularly.
+A bookmark, also called a favorite, is a saved address with a name. It does not save the page, which may change or vanish. Save what you will open again and could not find quickly. Good names and a few folders keep the list useful, also in half a year.
 
 ## How It's Best Learned
-Bookmark several websites you visit regularly. Organize them into folders like 'News', 'Shopping', 'Learning'. Practice accessing them from different methods (toolbar, menu, keyboard shortcuts).
+1. List five pages that you opened more than once this week.
+2. Save those that are slow to find.
+3. Give each a name that says what is there.
+4. Make two or three folders by use, for example “School”, “Bus and trips” and “Hobbies”.
+5. Put the weekly ones on the bar.
+6. A week later, look: which did you not open? Delete it.
+
+Work alone or with any partner. On a shared browser, others see the list.
+
+Stuck? Ask: which word would I look for in June? Use that as the name.
 
 ## Common Misconceptions
-- Bookmarks take up storage (they're just saved URLs, using minimal space). - You should bookmark everything you might need later (selective bookmarking is more useful). - Bookmarks sync automatically everywhere (they often don't; you may need to enable sync).
+- “A bookmark saves the page.” Only its address is.
+- You think more bookmarks are better. A list that must be searched is no shortcut.
+- “Bookmarks fill up the device.” They are tiny.
+- “My bookmarks are on every device.” That happens only if you are signed in to the browser and sync is on.
+- You think a deleted bookmark can always be brought back. In some browsers it cannot.
 
 ## Questions
 
 ```yaml
-- question: "A user has saved 600 bookmarks over two years and now finds it takes longer to locate a bookmark than to just search the web. What is the core problem?"
+- question: "Lin has 600 bookmarks and finds nothing. Which first step helps most?"
   type: multiple-choice
   options:
-    - "Bookmarks are consuming too much browser storage and slowing it down"
-    - "The user bookmarked indiscriminately without organization, making the collection as hard to navigate as the open web"
-    - "The browser's bookmark feature is not designed for collections this large"
-    - "Bookmarks expire after a period of time and need to be renewed"
-  answer: 1
-  explanation: "Bookmarks are just saved URLs — they consume negligible storage and don't slow down the browser. The real issue is indiscriminate saving without a folder structure or selectivity discipline. When every page gets bookmarked 'just in case,' the collection loses its purpose as a quick-navigation shortcut. The solution is selective bookmarking (only pages you will genuinely return to) combined with folder organization by function."
+    - "Buying a device with more room for them"
+    - "Deleting all 600 at once"
+    - "Pulling out the ten used each week"
+    - "Making a folder for every site"
+  answer: 2
+  explanation: "The weekly ones give the most use for the least work. Bookmarks are tiny, so room is not the trouble."
 
-- question: "What is the primary purpose of keeping only six to ten items on the bookmarks toolbar, while storing everything else in the bookmarks menu?"
+- question: "A page that you saved last year now shows “not found”. Why did the bookmark not help?"
   type: multiple-choice
   options:
-    - "The toolbar has a technical limit of ten bookmarks"
-    - "The toolbar is visible at all times, so it should contain only your most frequently used bookmarks for instant one-click access"
-    - "Items on the toolbar sync faster across devices"
-    - "The bookmarks menu cannot hold more than a few hundred bookmarks"
+    - "It ran out after a year"
+    - "It holds the address, not the page"
+    - "It was lost when the history was cleared"
+    - "The site locked you out"
   answer: 1
-  explanation: "The bookmarks toolbar is persistently visible below the address bar, making it ideal for the handful of sites you use daily or multiple times per week. Crowding it with rarely-used items defeats its purpose — a cluttered toolbar is nearly as slow to scan as the full bookmarks menu. The toolbar is prime real estate; everything else belongs in organized folders in the menu or manager. There is no technical limit to toolbar size, but usability degrades quickly past eight to ten visible items."
+  explanation: "The page was moved or taken away. If you must keep a page, print it or save it as a file."
 
-- question: "A bookmark saved on your laptop will automatically appear on your phone as long as you use the same browser on both devices."
+- question: "A bookmark that you save on a laptop shows up on your phone by itself, if both use the same browser."
   type: true-false
   answer: false
-  explanation: "Bookmark sync requires that you be signed into a browser account (Google Account for Chrome, Firefox Account for Firefox, Apple ID for Safari) on both devices AND that sync is explicitly enabled in the settings. Many people assume sync works by default, then discover their phone and laptop have entirely separate bookmark collections. Always verify sync is active on each device rather than assuming it."
+  explanation: "You must be signed in to the browser on both, with a Google Account, a Mozilla account or an Apple Account. Sync, the sharing between devices, must also be on."
 
-- question: "Bookmarks exported as an HTML file can be imported into any browser, making them a portable backup of your bookmark collection."
+- question: "You can save your bookmarks as a file and read that file into another browser."
   type: true-false
   answer: true
-  explanation: "All major browsers support exporting bookmarks as an HTML file and importing from such a file. This makes bookmarks portable across browsers and devices, and protects against losing a carefully organized collection when switching browsers or reinstalling an operating system. Exporting periodically is good practice — especially before major changes to your computing setup."
+  explanation: "Saving them is called export, and reading them in is called import. It helps when you get a new device."
 
-- question: "Explain the principle of selective bookmarking. Why is it more useful to bookmark fewer pages rather than bookmarking anything you might want to revisit?"
+- question: "Your grandfather gets messages that look as if they came from his bank. How can one bookmark protect him, and what must be right when he makes it?"
   type: short-answer
-  answer: "Selective bookmarking preserves the collection's value as a fast-navigation shortcut. Bookmarking everything creates a collection that is as large and unsorted as the web itself — requiring the same searching effort you were trying to avoid. A good test: if you can find the page again in 30 seconds with a search, don't bookmark it. Reserve bookmarks for pages with hard-to-remember URLs, tools you use weekly, and reference pages you return to repeatedly."
-  explanation: "The value of a bookmark is that it gets you somewhere faster than searching. That value disappears when the collection is so large it requires its own searching. Selective bookmarking treats the bookmark collection as a curated navigation tool rather than a personal web archive. Browser history and search engines handle the 'might want again someday' use case adequately for most content."
+  answer: "He always opens the bank from the bookmark, never from a message. It must be made on the real page, reached by typing the address from the bank card or a letter."
+  explanation: "A false link cannot change a bookmark that he made himself."
 ```
 
 ## Explainer
 
-From your experience with web browsers, you know that every page on the internet has a unique address — a **URL** (Uniform Resource Locator) — that tells the browser exactly where to retrieve it. A bookmark is simply a saved copy of that URL, paired with a label you can read. When you click the bookmark, the browser loads the saved URL as if you had typed it. This sounds trivial, but the value compounds: the web contains billions of pages, and without a personal navigation system, returning to a specific page depends either on remembering its exact address or repeating the search that found it originally. Bookmarks solve this by converting a momentary find into a permanent shortcut.
+You found the perfect page about knots. A week later you search for half an hour to find it again. A bookmark would have been one click.
 
-The key skill is **selective, organized bookmarking** rather than indiscriminate saving. Bookmarking everything you might conceivably revisit creates a collection that becomes as hard to search as the open web. The discipline is to bookmark only pages you will genuinely return to — not every article you read, but the tool you use weekly, the reference page you keep consulting, the account login page for a service without a memorable URL. For everything else, your browser history and search engines are sufficient. A useful mental test: if you couldn't find this page again in 30 seconds with a search, bookmark it. Otherwise, don't.
+A bookmark is an address with a name, like a line in a phone book. It is not the house. So the page can change, move or vanish. If you must have it, print it or save it as a file.
 
-Organize bookmarks into **folders** from the start, before the collection grows unwieldy. Group by function rather than by when you saved them: folders like "Work tools," "Learning resources," "Shopping," and "Banking" are more navigable than a flat list of 200 items. The **bookmarks toolbar** — the bar visible just below the address bar — should contain only your most-used six to ten bookmarks and folders; everything else lives in the bookmarks menu or manager. Rename bookmarks when the default page title is verbose or cryptic ("Amazon - order history" is more useful than "Your Account - Amazon.com").
+What deserves a bookmark? A page that you will come back to and that is slow to find. A sign-in page deserves one too.
 
-Modern browsers support **sync** across devices when you are signed into a browser account (Google Account for Chrome, Firefox Account for Firefox, Apple ID for Safari). This means bookmarks saved on your laptop appear on your phone — but only if sync is enabled and you are signed in on all devices. Check this setting explicitly rather than assuming it works. Additionally, browsers offer **export** as an HTML file, which creates a portable backup that any browser can import. Exporting your bookmarks periodically — especially before switching browsers or computers — prevents losing a carefully built collection.
+**Worked example.** Ben’s list says “Home”, “Welcome”, “Login” and “Lesson 4”.
+
+1. He opens each and asks: what do I do here?
+2. “Home” becomes “Swim club dates”. “Welcome” becomes “Library, renew books”. “Login” becomes “School mail”. He will not need “Lesson 4” again, so he deletes it.
+3. He makes two folders: “School” and “Free time”.
+4. “School mail” goes on the bar, the row at the top, as he needs it daily.
+5. His sister finds each one in five seconds. The test is passed.
+
+A bookmark can also guard you. Make one for a sign-in page while you are on the right page. Then you need no link from a message, and a false link cannot fool you.
+
+The list reaches your other devices only if you are signed in to the browser there and sync is on. Sync means sharing between your devices. Most browsers can export the list, which means saving it as a file. You can import that file, or read it in, on a new device or in another browser.
+
+On a shared browser everybody sees your list. Tidy it now and then: dead, double and forgotten ones go.

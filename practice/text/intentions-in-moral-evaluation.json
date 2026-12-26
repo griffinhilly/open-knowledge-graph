@@ -1,0 +1,133 @@
+{
+ "title": "Intentions and moral judgment",
+ "intro": "You are learning about intentions, what a person is trying to do. The same harm can be meant, careless or an accident.",
+ "errors": {
+  "accident-taken-for-aim": {
+   "means": "You may be reading the aim off the result.",
+   "next": "Ask: what was the person trying to do just then?"
+  },
+  "aim-taken-for-accident": {
+   "means": "You may be looking only at how it turned out.",
+   "next": "Look for words that show a plan, such as “so that” or “in order to.”"
+  },
+  "misses-the-known-risk": {
+   "means": "You may think that “not meant” is the end of the matter.",
+   "next": "Ask: what did the person know or notice before?"
+  },
+  "sees-a-risk-nobody-could-know": {
+   "means": "You may be judging by the result.",
+   "next": "Ask: which sign could the person have seen?"
+  },
+  "mixes-aim-and-reason": {
+   "means": "The aim and the reason behind it often stand in one sentence.",
+   "next": "Ask first: trying to do what? Then ask: why that?"
+  },
+  "mixes-aim-and-side-effect": {
+   "means": "You may think that whoever expects a thing also aims at it.",
+   "next": "Ask: if this part did not happen, would the plan have failed?"
+  },
+  "mixes-reason-and-side-effect": {
+   "means": "You may see both as something behind the act.",
+   "next": "Ask: did this get the person going, or does it only come along?"
+  }
+ },
+ "tasks": {
+  "meant-careless-or-accident": {
+   "title": "Meant, careless or accident?",
+   "about": "This checks whether you can tell the three apart by what the text shows."
+  },
+  "aim-reason-or-side-effect": {
+   "title": "Aim, reason or side effect?",
+   "about": "This checks whether you can tell what somebody aims at from why, and from what comes along."
+  },
+  "same-act-other-mind": {
+   "title": "Same act, other mind",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "One act, and the result stays the same: {a}",
+   "say": "Write the act three times: meant, careless, and a pure accident. Change only what the person aims at, knows or could have noticed. One way:\n{x}\nMark the words that carry the difference. For each version, say what the person still owes, such as a sorry, a repair or a change.\nThen write two sentences for somebody who says that only the result counts.\nWith a partner, read one version aloud and let them say which it is.",
+   "watch": [
+    {
+     "see": "If you changed what happens, not what the person knew:",
+     "means": "Then two things differ, and you cannot see which one matters.",
+     "next": "Put the result back and change only the mind."
+    },
+    {
+     "see": "If your careless one reads like an accident:",
+     "means": "The warning is missing.",
+     "next": "Add one thing the person was told or saw."
+    },
+    {
+     "see": "If you owe nothing after an accident:",
+     "means": "Some see it so, and many say that you still help and say sorry.",
+     "next": "Ask what the other person needs now, whoever is to blame."
+    },
+    {
+     "see": "If one or two words tell the three apart:",
+     "means": "You have found what a judge, a teacher or a friend looks for.",
+     "next": "Try an act that turned out well, with a bad aim."
+    }
+   ],
+   "values": {
+    "meant: she sees him and lets go to annoy him; careless: she never looks back at a busy door; accident: a gust tears it from her hand": "Meant: she sees him and lets go to annoy him.\nCareless: she never looks back at a busy door.\nAccident: a gust tears it from her hand.",
+    "meant: he tells it to hurt; careless: he talks about it on a full bus; accident: somebody finds the letter that he had locked away": "Meant: he tells it to hurt.\nCareless: he talks about it on a full bus.\nAccident: somebody finds the letter that he had locked away.",
+    "meant: the neighbor wants it gone and gives no water; careless: he forgets the date that he wrote down; accident: he waters it, and it had a hidden disease": "Meant: the neighbor wants it gone and gives no water.\nCareless: he forgets the date that he wrote down.\nAccident: he waters it, and it had a hidden disease.",
+    "meant: she picks the one joke that will sting; careless: she was asked before to leave that subject; accident: nobody could know about it": "Meant: she picks the one joke that will sting.\nCareless: she was asked before to leave that subject.\nAccident: nobody could know about it."
+   }
+  },
+  "find-the-weak-step": {
+   "title": "Find the weak step",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody says:\n“{c}”",
+   "say": "Say what is right in it. Then find a case that makes trouble for it before you read on. One case:\n{b}\nSay the claim again so that it is more careful. One way:\n{r}\nNow be fair to the first speaker. Write two sentences on how they would answer your case. With a partner, change sides.",
+   "watch": [
+    {
+     "see": "If you only say that the claim is wrong:",
+     "means": "A case shows more than a “no.”",
+     "next": "Tell a short story in which the claim sounds odd."
+    },
+    {
+     "see": "If your case also supports the claim:",
+     "means": "That happens when the story lacks the one thing that counts.",
+     "next": "Ask which word in the claim is too strong, such as “nobody,” “ever” or “so.”"
+    },
+    {
+     "see": "If your new sentence says “always” or “never”:",
+     "means": "It may be too strong as well.",
+     "next": "Look for a case against your own sentence."
+    },
+    {
+     "see": "If you find a good answer for the first speaker:",
+     "means": "A fair thinker does that.",
+     "next": "Keep both, and say what would settle it for you."
+    }
+   ],
+   "values": {
+    "a good aim counts for you; whether you took care counts too": "“A good aim counts for you. Whether you took care counts too.”",
+    "we cannot look inside, and we can be wrong; still, plans, words and habits give evidence": "“We cannot look inside, and we can be wrong. Still, plans, words and habits give evidence.”",
+    "the result was good; whether the act was right is a second question, and thinkers differ on how much the result decides": "“The result was good. Whether the act was right is a second question, and thinkers differ on how much the result decides.”",
+    "to expect a thing is not to aim at it; you may still have to answer for what you expected": "“To expect a thing is not to aim at it. You may still have to answer for what you expected.”"
+   }
+  }
+ },
+ "lines": {
+  "tell": "What does the text show about the harm? Tap one. Then tap the check mark.",
+  "tell.m": "The text shows a plan. The person did it so that this would happen.",
+  "tell.w1": "The text shows a plan, since Finn tried twice. The first miss changes nothing about the aim.",
+  "tell.w2": "The text shows a plan made for a week. Saying sorry afterward does not undo it.",
+  "tell.c": "Nobody aimed at the harm. But the person knew or was told of the risk, or could easily see it, and went on.",
+  "tell.w3": "Nobody aimed at the harm. But Pat could see the risk of looking away while pushing a cart.",
+  "tell.w4": "Nobody aimed at the harm, and the aim was good. But the label would have warned Amir.",
+  "tell.w5": "Nobody aimed at the harm. But anybody can see that nine plates are too many to carry.",
+  "tell.w6": "Nobody aimed at the harm. But the guest had told Eva of the danger, and she did not check.",
+  "tell.w7": "Nobody aimed at the harm, and the aim was kind. But one look at the door would have told Sam.",
+  "tell.a": "Nobody aimed at it, and the text shows no warning that anybody could have seen.",
+  "tell.w8": "Nobody aimed at it, and Noor did check. The mistake was printed on the tin.",
+  "tell.w9": "Nobody aimed at it. Otto disliked the lamp, but a dislike is not a plan, and the wind did it.",
+  "parts": "Look at the part in capital letters. What is it in this act? Tap one. Then tap the check mark.",
+  "parts.i": "This is what the person sets out to bring about. If it failed, the plan would have failed.",
+  "parts.w1": "This is what the person is set on doing. Wishing for sleep is one thing, and the fence is the aim.",
+  "parts.r": "This is what makes the person want it: a feeling, a hope or a belief.",
+  "parts.w2": "The fondness is what makes her want it. Learning to sign is what she sets out to do.",
+  "parts.s": "The person sees this coming but does not try for it. The plan would work without it."
+ }
+}

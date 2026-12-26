@@ -1,0 +1,862 @@
+{
+ "topic": "thesis-statement-development",
+ "learner": "self",
+ "understand": {
+  "say": "a thesis is one sentence that says what your text will show",
+  "test": "test 1: could a fair person say no? test 2: could you give a because? test 3: can your notes cover every word of it?",
+  "topic": "a topic names a field; a fact can be looked up; a thesis needs reasons",
+  "against": "a good thesis can be hurt: you can say what finding would speak against it",
+  "place": "in school essays it often stands at the end of the first paragraph; other places are allowed",
+  "moves": "it may change while you write; then the beginning is changed too",
+  "kinds": "a text that explains or takes something apart also has such a sentence, though nobody may want to quarrel about it"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a topic, a fact and a claim apart"
+  },
+  "against": {
+   "claim": "explain",
+   "does": "finds what would speak against a thesis"
+  },
+  "grow": {
+   "claim": "produce",
+   "does": "turns a topic into a thesis in steps"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "cuts a thesis down to what the notes can cover"
+  }
+ },
+ "errors": {
+  "takes-a-topic-for-a-claim": {
+   "looks": "calls a topic or a plan a claim",
+   "suggests": "it sounds like the start of an essay",
+   "next": "say: that is not true! does that make sense as an answer?"
+  },
+  "takes-a-fact-for-a-claim": {
+   "looks": "calls a fact a claim",
+   "suggests": "may know the fact only now",
+   "next": "could you look it up or measure it and be done?"
+  },
+  "takes-a-claim-for-a-fact": {
+   "looks": "calls a claim a fact",
+   "suggests": "may agree with it strongly",
+   "next": "could a fair person say no and give a reason?"
+  },
+  "overlooks-the-statement": {
+   "looks": "calls a full statement a mere topic",
+   "suggests": "may miss the verb that says something",
+   "next": "what is said about the thing?"
+  },
+  "picks-what-speaks-for-it": {
+   "looks": "picks evidence that supports the thesis",
+   "suggests": "support is easier to spot",
+   "next": "ask: would the author be glad to read this?"
+  },
+  "picks-what-does-not-touch-it": {
+   "looks": "picks something on the same subject that leaves the thesis as it was",
+   "suggests": "the subject matches",
+   "next": "does it make the thesis less likely, or not?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "topic-fact-or-claim",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "tell",
+    "groups": {
+     "t": "A topic or a plan: it says nothing yet",
+     "f": "A fact: you can look it up or count it",
+     "c": "A claim that needs reasons"
+    },
+    "items": [
+     {
+      "t": "The role of the nurse in Romeo and Juliet",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "This essay is about wolves in Europe.",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "I am going to write about the history of the bicycle.",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "How bridges are built",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "Zoos, their past and their future",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "In the following I will look at three kinds of clouds.",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "Reasons for and against school gardens",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "Music and memory",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "My paper deals with the question of why people collect things.",
+      "g": "t",
+      "w": "t9",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "The life of Frederick Douglass from 1818 to 1895",
+      "g": "t",
+      "w": "t10",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "Some thoughts on rain",
+      "g": "t",
+      "w": "t11",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "What everybody should know about bees",
+      "g": "t",
+      "w": "t12",
+      "e": {
+       "f": "overlooks-the-statement",
+       "c": "takes-a-topic-for-a-claim"
+      }
+     },
+     {
+      "t": "Romeo and Juliet was printed in 1597.",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "Wolves live in packs of different sizes.",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "A bicycle has fewer wheels than most cars.",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "The Golden Gate Bridge opened in 1937.",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "Some zoos breed animals that are rare in the wild.",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "Clouds are made of water drops, of ice, or of both.",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "Our school garden has eleven beds.",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "A piano has more strings than a violin.",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "Many people collect stamps.",
+      "g": "f",
+      "w": "f9",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "Frederick Douglass wrote three books about his own life.",
+      "g": "f",
+      "w": "f10",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "More rain falls in Seattle than in Phoenix.",
+      "g": "f",
+      "w": "f11",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "Bees visit flowers for nectar and pollen.",
+      "g": "f",
+      "w": "f12",
+      "e": {
+       "t": "overlooks-the-statement",
+       "c": "takes-a-fact-for-a-claim"
+      }
+     },
+     {
+      "t": "The nurse does more harm to Juliet than Juliet’s father does.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     },
+     {
+      "t": "Fear of wolves says more about people than about wolves.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     },
+     {
+      "t": "The bicycle changed women’s lives more than the car did.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     },
+     {
+      "t": "A bridge should be beautiful even if that costs more.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     },
+     {
+      "t": "A zoo that breeds rare animals can still treat them badly.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     },
+     {
+      "t": "Learning the names of clouds makes a walk richer.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     },
+     {
+      "t": "Our school garden teaches patience better than any lesson.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     },
+     {
+      "t": "A tune helps the memory only if you sing it yourself.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     },
+     {
+      "t": "People collect things in order to tell a story about themselves.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     },
+     {
+      "t": "Douglass’s strongest weapon was his plain style.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     },
+     {
+      "t": "A city that hides its rain in pipes wastes a gift.",
+      "g": "c",
+      "w": "c11",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     },
+     {
+      "t": "Wild bees deserve more help than honeybees.",
+      "g": "c",
+      "w": "c12",
+      "e": {
+       "t": "overlooks-the-statement",
+       "f": "takes-a-claim-for-a-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-speak-against-it",
+   "can": "against",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "against",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Thesis: Short breaks help our class to work better.",
+      "a": "After short breaks we made more mistakes.",
+      "no": {
+       "After short breaks we were quicker.": "picks-what-speaks-for-it",
+       "Our breaks last ten minutes, and the bell rings twice.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Thesis: The town square is empty because there is no shade.",
+      "a": "It is just as empty on cloudy days.",
+      "no": {
+       "On hot days people stand under the only tree.": "picks-what-speaks-for-it",
+       "The square is two hundred years old.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Thesis: Old fairy tales are crueler than new ones.",
+      "a": "A list of new tales holds more deaths than the old list.",
+      "no": {
+       "In one old tale a wolf eats two people.": "picks-what-speaks-for-it",
+       "Fairy tales often begin with “Once upon a time.”": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Thesis: Our library is used mostly by older people.",
+      "a": "Most cards used last month belong to people under 20.",
+      "no": {
+       "The chess club for seniors meets there each week.": "picks-what-speaks-for-it",
+       "The library has two floors and a room for newspapers.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Thesis: Handwritten notes are remembered better than typed ones.",
+      "a": "In our test the typing group remembered more.",
+      "no": {
+       "By hand we recalled nine facts, by typing six.": "picks-what-speaks-for-it",
+       "Typed notes are easier to share with a friend who was ill.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Thesis: The captain in this story acts out of fear.",
+      "a": "He goes back alone when nobody forces him to.",
+      "no": {
+       "His hands shake before each decision.": "picks-what-speaks-for-it",
+       "The story takes place in winter, on a long river.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Thesis: The new path made the walk to school safer.",
+      "a": "Two falls a year before, five a year since.",
+      "no": {
+       "There has been no accident since it opened.": "picks-what-speaks-for-it",
+       "The path is made of light gravel and leads past a pond.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Thesis: Cats choose the person who feeds them.",
+      "a": "Our cat sleeps beside my sister, and I feed it.",
+      "no": {
+       "The cat runs to my father, who fills the bowl.": "picks-what-speaks-for-it",
+       "Cats can see well in dim light.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Thesis: The song became famous because of its film.",
+      "a": "It was number one a year before the film.",
+      "no": {
+       "Sales of the song doubled in the week after the film.": "picks-what-speaks-for-it",
+       "The singer also paints and has shown her pictures in Rome.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Thesis: Everybody in our class likes group work.",
+      "a": "Two of us asked to work alone.",
+      "no": {
+       "Most of the class cheered when groups were announced.": "picks-what-speaks-for-it",
+       "The groups have four members each, as a rule.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Thesis: Salt water kills this plant.",
+      "a": "The plant on the salty side is still green after a year.",
+      "no": {
+       "The plant near the salt pond dried up.": "picks-what-speaks-for-it",
+       "The plant has round leaves and small white flowers.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Thesis: The poem praises war.",
+      "a": "Its last lines count the empty chairs at home.",
+      "no": {
+       "Its first lines call the drums sweet.": "picks-what-speaks-for-it",
+       "It has four stanzas with four lines each.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Thesis: A four-day week would leave the shops empty on Fridays.",
+      "a": "In the next town Fridays became the busiest day.",
+      "no": {
+       "On holidays few people come into the shops here.": "picks-what-speaks-for-it",
+       "The shops sell bread, books, shoes and flowers.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Thesis: The river is cleaner than it was ten years ago.",
+      "a": "Fish counted in 2016: 900; in 2026: 300.",
+      "no": {
+       "Swimming has been allowed again since the summer of last year.": "picks-what-speaks-for-it",
+       "The river is ninety miles long.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Thesis: The author wants us to pity the thief.",
+      "a": "The only funny scenes are at the thief’s expense.",
+      "no": {
+       "We learn early that the thief is hungry.": "picks-what-speaks-for-it",
+       "The thief is called Tam and has a brother.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Thesis: Paper maps are safer than phones in the mountains.",
+      "a": "Three rescued hikers had misread their paper maps.",
+      "no": {
+       "Phones lose power quickly in the cold, and maps never do.": "picks-what-speaks-for-it",
+       "Paper was first made in China.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Thesis: Learning an instrument takes talent, not practice.",
+      "a": "Twins with the same start differ after a year of practice.",
+      "no": {
+       "One boy played well on his first day.": "picks-what-speaks-for-it",
+       "The violin has four strings, no frets and a bow of horsehair.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Thesis: The mayor’s clock is the oldest in the country.",
+      "a": "A clock in the next town was built forty years earlier.",
+      "no": {
+       "A letter of 1580 mentions the mayor’s clock.": "picks-what-speaks-for-it",
+       "The clock strikes every hour and can be heard at the river.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Thesis: The bakery failed because of the new supermarket.",
+      "a": "It had closed two months before the supermarket opened.",
+      "no": {
+       "Half of its customers now buy their bread at the supermarket.": "picks-what-speaks-for-it",
+       "The baker had learned the trade from her aunt.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Thesis: Games on paper are more social than games on a screen.",
+      "a": "Groups at the screen talked twice as much.",
+      "no": {
+       "Card players laughed and talked all evening.": "picks-what-speaks-for-it",
+       "Some games on paper need two dice and a pencil.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Thesis: Nobody in the novel tells the truth.",
+      "a": "The boy admits that he broke the bell.",
+      "no": {
+       "The aunt lies about her age.": "picks-what-speaks-for-it",
+       "The novel has thirty chapters and a map.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Thesis: The strike was popular in the town.",
+      "a": "Shops put up signs against it.",
+      "no": {
+       "Neighbors brought the strikers soup.": "picks-what-speaks-for-it",
+       "The strike began on a Monday in March.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Thesis: A hero must be brave.",
+      "a": "Readers call Odd a hero, and he runs from everything.",
+      "no": {
+       "The hero of the tale faces a dragon.": "picks-what-speaks-for-it",
+       "Many heroes have a horse, a sword or a song.": "picks-what-does-not-touch-it"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Thesis: Early risers get better grades.",
+      "a": "The ten best grades belong to late risers.",
+      "no": {
+       "Ana gets up at five and has had top grades for years.": "picks-what-speaks-for-it",
+       "The sun rises earlier in June than in January.": "picks-what-does-not-touch-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-a-topic-to-a-thesis",
+   "can": "grow",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "shoes",
+      "q": "why do people keep shoes that hurt?",
+      "c": "We keep shoes that hurt because they remind us of who we wanted to be."
+     },
+     {
+      "t": "waiting",
+      "q": "when is waiting a good thing?",
+      "c": "A line at the bakery does more for a street than a street party."
+     },
+     {
+      "t": "maps",
+      "q": "what does a map leave out?",
+      "c": "A map is useful because of what it leaves out."
+     },
+     {
+      "t": "silence",
+      "q": "is a silent room a friendly room?",
+      "c": "Silence in a classroom can be a sign of trust, not of fear."
+     }
+    ]
+   },
+   "materials": "paper or a blank document",
+   "setup": "the topic: {t}",
+   "ask": "ask five questions about it; one could be: {q} | choose the question that you would like to know the answer to | answer it in one sentence; for example: {c} | test 1: could a fair person say no? write that no down | test 2: add because, and give two reasons | test 3: what finding would speak against you? | change the sentence until it passes all three | say the topic, the question and the thesis one after another: hear how it gets sharper",
+   "watch": [
+    {
+     "see": "the sentence begins with: I will write about",
+     "means": "it is still a plan",
+     "next": "cross out up to about and say what you think of it"
+    },
+    {
+     "see": "nobody could say no",
+     "means": "it may be a fact",
+     "next": "ask: so what? answer that"
+    },
+    {
+     "see": "it says always or everybody",
+     "means": "one exception breaks it",
+     "next": "try: often, in our class, for me"
+    },
+    {
+     "see": "you no longer believe it after the second reason",
+     "means": "a real discovery",
+     "next": "change the thesis, not the reasons"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "cut-it-to-fit",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "three interviews with people who take the night bus in our town; two rode it for work",
+      "w": "Public transport is important for society.",
+      "g": "In our town, the night bus carries people to work, not only home from parties."
+     },
+     {
+      "n": "notes on two scenes in which the giant in a story is gentle",
+      "w": "All monsters in literature are really good.",
+      "g": "In these two scenes the giant is gentler than the people who hunt him."
+     },
+     {
+      "n": "a count of what thirty classmates threw away at lunch in one week",
+      "w": "Humankind wastes far too much food.",
+      "g": "In one week our lunch table threw away more bread than fruit."
+     },
+     {
+      "n": "old photos of one street from 1950 and from today",
+      "w": "Everything was better in the past.",
+      "g": "Our street has lost its trees and gained places to sit."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "somebody’s notes: {n}. their thesis: {w}",
+   "ask": "put a finger on each word of the thesis and ask: which note covers this word? | cross out what no note covers | write a thesis that the notes can carry; one possible answer, look later: {g} | what further notes would you need for the wide version? | is a narrow thesis weaker? give a reason for your answer | do the same with a text of your own",
+   "watch": [
+    {
+     "see": "the new thesis is only a fact",
+     "means": "you cut too far",
+     "next": "say what the notes mean, not only what they hold"
+    },
+    {
+     "see": "you keep the wide thesis and look for more notes",
+     "means": "also a way, if you have the time",
+     "next": "count how many you would need"
+    },
+    {
+     "see": "a note has no place under the thesis",
+     "means": "then it goes, or the thesis changes",
+     "next": "decide which of the two is more interesting"
+    },
+    {
+     "see": "your answer differs from the one given",
+     "means": "several fit",
+     "next": "test each word once more"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "where a thesis must stand": "customs differ; not scored",
+  "whether a thesis is true": "not scored; only its kind and what would hurt it",
+  "sentences that lead one paragraph": "topic-sentences-and-unity",
+  "finding ideas": "prewriting-and-idea-generation"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/thesis_statement_tips.html",
+  "https://en.wikipedia.org/wiki/Romeo_and_Juliet",
+  "https://en.wikipedia.org/wiki/Frederick_Douglass",
+  "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+ ],
+ "lines": {
+  "tell.t1": "It names the role, but says nothing about it.",
+  "tell.t2": "It names wolves, but says nothing that the essay will show.",
+  "tell.t3": "It names a plan, but says nothing about the bicycle.",
+  "tell.t4": "It names a process, but says nothing about it.",
+  "tell.t5": "It names zoos and two times, but says nothing about them.",
+  "tell.t6": "It names three kinds of clouds, but says nothing about them.",
+  "tell.t7": "It names reasons, but says nothing about which side is right.",
+  "tell.t8": "It names two things, but says nothing about their link.",
+  "tell.t9": "It names a question, but says nothing that answers it.",
+  "tell.t10": "It names a life and its years, but says nothing about them.",
+  "tell.t11": "It names rain, but says none of the thoughts.",
+  "tell.t12": "It names bees, but says nothing yet of what one should know.",
+  "tell.f1": "A book on the play settles it.",
+  "tell.f2": "Watching and counting settles it.",
+  "tell.f3": "Counting the wheels settles it.",
+  "tell.f4": "A date in a record settles it.",
+  "tell.f5": "One example settles it.",
+  "tell.f6": "A science book settles it.",
+  "tell.f7": "A walk through the garden settles it.",
+  "tell.f8": "A look inside settles it.",
+  "tell.f9": "A few collectors settle it.",
+  "tell.f10": "A library list settles it.",
+  "tell.f11": "Rain measured every year settles it.",
+  "tell.f12": "Watching bees settles it.",
+  "tell.c1": "A fair person could say that the father does more harm.",
+  "tell.c2": "A fair person could say that the fear comes from real attacks.",
+  "tell.c3": "A fair person could say that the car changed more.",
+  "tell.c4": "A fair person could say that the money is needed elsewhere.",
+  "tell.c5": "A fair person could say that breeding rare animals is good treatment.",
+  "tell.c6": "A fair person could say that names spoil the view.",
+  "tell.c7": "A fair person could say that other lessons teach patience as well.",
+  "tell.c8": "A fair person could say that listening is enough.",
+  "tell.c9": "A fair person could say that people collect for money or for fun.",
+  "tell.c10": "A fair person could say that his courage was stronger.",
+  "tell.c11": "A fair person could say that the pipes keep the streets dry.",
+  "tell.c12": "A fair person could say that honeybees need help just as much.",
+  "tell": "What is it?",
+  "tell.t": "Nobody could answer: “That is not true.”",
+  "tell.f": "one look, one count or one book settles it",
+  "tell.c": "A fair person could say no, and you could answer with “because.”",
+  "against.i1": "Which finding would speak against this thesis?",
+  "against.i1.why": "more mistakes make better work less likely",
+  "against.i2": "Which finding would speak against this thesis?",
+  "against.i2.why": "without sun, shade cannot be the reason",
+  "against.i3": "Which finding would speak against this thesis?",
+  "against.i3.why": "the comparison turns the other way",
+  "against.i4": "Which finding would speak against this thesis?",
+  "against.i4.why": "mostly means more than half; the count says otherwise",
+  "against.i5": "Which finding would speak against this thesis?",
+  "against.i5.why": "one test does not end the matter, but it speaks against the thesis",
+  "against.i6": "Which finding would speak against this thesis?",
+  "against.i6.why": "a free and risky act does not fit fear",
+  "against.i7": "Which finding would speak against this thesis?",
+  "against.i7.why": "more falls mean less safe",
+  "against.i8": "Which finding would speak against this thesis?",
+  "against.i8.why": "a cat that chooses somebody else is a counterexample",
+  "against.i9": "Which finding would speak against this thesis?",
+  "against.i9.why": "what comes later cannot be the cause of what came before",
+  "against.i10": "Which finding would speak against this thesis?",
+  "against.i10.why": "“Everybody” falls with a single exception.",
+  "against.i11": "Which finding would speak against this thesis?",
+  "against.i11.why": "it lives where it should have died",
+  "against.i12": "Which finding would speak against this thesis?",
+  "against.i12.why": "the empty chairs show what war takes; that does not sound like praise",
+  "against.i13": "Which finding would speak against this thesis?",
+  "against.i13.why": "a town that tried it saw the reverse",
+  "against.i14": "Which finding would speak against this thesis?",
+  "against.i14.why": "fewer fish do not prove dirt, but they speak against cleaner water",
+  "against.i15": "Which finding would speak against this thesis?",
+  "against.i15.why": "laughing at somebody works against pity",
+  "against.i16": "Which finding would speak against this thesis?",
+  "against.i16.why": "here the paper map led people wrong",
+  "against.i17": "Which finding would speak against this thesis?",
+  "against.i17.why": "practice made a difference, and the thesis denies that",
+  "against.i18": "Which finding would speak against this thesis?",
+  "against.i18.why": "one older clock is enough",
+  "against.i19": "Which finding would speak against this thesis?",
+  "against.i19.why": "the cause cannot come after the effect",
+  "against.i20": "Which finding would speak against this thesis?",
+  "against.i20.why": "more talk at the screen turns the comparison round",
+  "against.i21": "Which finding would speak against this thesis?",
+  "against.i21.why": "One honest sentence breaks “nobody.”",
+  "against.i22": "Which finding would speak against this thesis?",
+  "against.i22.why": "the signs show that some were against it; popular becomes less sure",
+  "against.i23": "Which finding would speak against this thesis?",
+  "against.i23.why": "a hero without courage would break the must",
+  "against.i24": "Which finding would speak against this thesis?",
+  "against.i24.why": "the best ones do not fit the claim"
+ }
+}

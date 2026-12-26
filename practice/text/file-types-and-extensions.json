@@ -1,0 +1,214 @@
+{
+ "title": "File types and extensions",
+ "intro": "You are learning what the letters after the last dot tell you, and what they do not.",
+ "errors": {
+  "mixes-the-kinds": {
+   "means": "You may be putting it with another kind of file.",
+   "next": "Learn a few extensions you meet often, and look up the others."
+  },
+  "reads-the-first-ending": {
+   "means": "You may be going by the first ending or a word in the name.",
+   "next": "Cover everything before the last dot."
+  },
+  "renaming-converts": {
+   "means": "You may think a new extension makes a new kind of file.",
+   "next": "Ask who has rewritten the data."
+  },
+  "thinks-it-is-destroyed": {
+   "means": "You may think a wrong label destroys the content.",
+   "next": "Put the old extension back."
+  },
+  "forgets-the-loss": {
+   "means": "You may not see what converting loses.",
+   "next": "Ask what you can no longer do with the new file."
+  },
+  "any-format-will-do": {
+   "means": "You may be choosing a format by habit.",
+   "next": "Ask what the other person will do with it."
+  }
+ },
+ "tasks": {
+  "what-is-it-most-likely": {
+   "title": "What is it most likely?",
+   "about": "This checks that you can read a file’s kind from its last extension."
+  },
+  "label-or-content": {
+   "title": "Label or content?",
+   "about": "This checks that you can tell a file’s label from what is inside it."
+  },
+  "five-friends-five-formats": {
+   "title": "Five friends, five formats",
+   "materials": "paper, a pencil",
+   "setup": "You made: {w}\nPeople want it: {p}",
+   "say": "For each person, what will they do: read, print, change, calculate or listen? Write a format beside each, and what gets lost. Compare:\n{v}\nFrom which file could you make all the others? That is your original, so never delete it. Which conversion cannot be undone? If you do not know what somebody can open, write your question.",
+   "watch": [
+    {
+     "see": "If you send everybody the same PDF:",
+     "means": "It is fine for reading and printing, but not for changing.",
+     "next": "Ask what your friend who corrects would have to do."
+    },
+    {
+     "see": "If your format differs from the card’s:",
+     "means": "That is often right too, since programs and habits differ.",
+     "next": "Check that it does the job and keeps what they need."
+    },
+    {
+     "see": "If you change only the ending of the name:",
+     "means": "That is a new label on the old thing.",
+     "next": "Say who rewrites the data."
+    },
+    {
+     "see": "If you forget to keep the original:",
+     "means": "That is the most common loss.",
+     "next": "Mark it with a star on your sheet."
+    }
+   ],
+   "values": {
+    "a poster for a play: text, two photos, a drawn frame": "a poster for a play with text, two photos and a drawn frame",
+    "a print shop; a friend who still corrects the text; a phone chat; your own archive": "a print shop, a friend who will correct the text, a phone chat and your own archive",
+    "print shop: PDF; friend: the text document; chat: JPG or PNG; archive: the file it was made in, and a PDF": "Print shop: PDF. Friend: the text document. Chat: JPG or PNG. Archive: the file it was made in, plus a PDF.",
+    "a song that you recorded": "a song that you recorded",
+    "a friend who wants to mix it; a phone with little room; a page where people only listen": "a friend who wants to mix it, a phone with little room and a page where people only listen",
+    "mixing: WAV; phone: MP3; page: MP3 or what the page asks for": "Mixing: WAV. Phone: MP3. Page: MP3, or whatever the page asks for.",
+    "a table with rain in twelve months": "a table of rain over twelve months",
+    "somebody who calculates on; a printed school paper; a slide in a talk": "somebody who will calculate with it, a printed school paper and a slide in a talk",
+    "calculating: XLSX or CSV; paper: PDF; slide: a chart as PNG": "Calculating: XLSX or CSV. Paper: PDF. Slide: a chart as PNG.",
+    "a recipe with a photo": "a recipe with a photo",
+    "a grandparent who prints it; a cousin who changes it; somebody whose program only reads plain text": "a grandparent who prints it, a cousin who changes it and someone whose program reads only plain text",
+    "printing: PDF; changing: a text document; plain: TXT, the photo separately": "Printing: PDF. Changing: a text document. Plain: TXT, with the photo sent separately."
+   }
+  },
+  "it-will-not-open": {
+   "title": "It will not open",
+   "materials": "a pencil",
+   "setup": "Case: {c}",
+   "say": "There are four suspects: a wrong label, a missing program, an empty or half file, or another device’s format. Which do you ask first, and why? A clue: {t}. Write your next step, and the one after. Compare:\n{a}\nWhy try a new extension only on a copy? Make a case with one clue for a partner.",
+   "safety": "These are cases on paper, so open no strange file.",
+   "watch": [
+    {
+     "see": "If you begin by renaming the file:",
+     "means": "That helps in only one of the four cases.",
+     "next": "Ask what the size of the file tells you."
+    },
+    {
+     "see": "If you say the file is broken and delete it:",
+     "means": "Three of the four files are whole.",
+     "next": "Name a clue that would show it is really broken."
+    },
+    {
+     "see": "If you want to use an online converter:",
+     "means": "That can do for things that are not private.",
+     "next": "Ask who gets a copy."
+    },
+    {
+     "see": "If you know the extension by heart:",
+     "means": "Good, now explain the clue to somebody who does not.",
+     "next": "Say how that person could find it out."
+    }
+   ],
+   "values": {
+    "song.txt, 4 MB; opened as text it shows a jumble": "song.txt, 4 MB. Opened as text, it shows a jumble.",
+    "a text of 4 MB would be thicker than a novel": "a text of 4 MB would be longer than a thick novel",
+    "most likely a song with a wrong label; try .mp3 on a copy": "Most likely a song with a wrong label. Try .mp3 on a copy.",
+    "essay.pdf, 0 KB": "essay.pdf, 0 KB",
+    "nothing in it": "there is nothing in it",
+    "the saving or the download failed; get it again; no new name helps": "Saving or downloading failed. Get it again, since no new name helps.",
+    "plan.odt; your phone says: no app can open it": "plan.odt. Your phone says no app can open it.",
+    "the label may be right": "the label may be right",
+    "the device lacks a program; ask for a PDF, or open it on another device": "The device lacks a program. Ask for a PDF, or open it on another device.",
+    "photo.heic from an iPhone; an old computer does not show it": "photo.heic from an iPhone. An old computer does not show it.",
+    "a newer picture format": "it is a newer picture format",
+    "export it as JPG on the phone; renaming does not help": "Export it as JPG on the phone, since renaming does not help."
+   }
+  }
+ },
+ "lines": {
+  "kind": "Go by the name alone. What is this file most likely? Tap one. Then tap the check mark.",
+  "kind.t": "The extension stands for writing or numbers.",
+  "kind.m": "The extension stands for something to look at or listen to.",
+  "kind.r": "The extension stands for a program or an installer.",
+  "kind.z": "The extension stands for an archive that holds files.",
+  "kind.w1": ".docx is a Word document.",
+  "kind.w2": ".txt is plain text without any layout.",
+  "kind.w3": ".pdf is a page with a fixed layout.",
+  "kind.w4": ".csv is a table with commas between the values.",
+  "kind.w5": ".txt stands last, so it is a text, perhaps the song’s words.",
+  "kind.w6": ".xlsx is a table, and the word “photo” is only the name.",
+  "kind.w7": ".pdf is a page, and “zip” belongs to the name.",
+  "kind.w8": ".pdf is a page, and “program” means the plan of the evening.",
+  "kind.w9": ".jpg is a photo.",
+  "kind.w10": ".wav is sound.",
+  "kind.w11": ".mp4 is a film.",
+  "kind.w12": ".png is a picture.",
+  "kind.w13": ".jpg is a picture, here perhaps of a letter.",
+  "kind.w14": ".png is a picture, whatever it shows.",
+  "kind.w15": ".gif is a picture, often a moving one.",
+  "kind.w16": ".mp4 is a film, and “setup” is only a word in the name.",
+  "kind.w17": ".exe is a program for Windows.",
+  "kind.w18": ".exe stands last, so it is a program with a photo’s name.",
+  "kind.w19": ".bat stands last, so it is a list of commands to carry out.",
+  "kind.w20": ".msi is an installer for Windows.",
+  "kind.w21": ".msi stands last, so it is an installer, not a song.",
+  "kind.w22": ".apk is an app package for Android.",
+  "kind.w23": ".exe is a program, though the name sounds like a text.",
+  "kind.w24": ".exe stands last, so it is a program, not an archive.",
+  "kind.w25": ".zip is an archive.",
+  "kind.w26": ".7z is an archive.",
+  "kind.w27": ".rar is an archive.",
+  "kind.w28": ".zip stands last, so it is an archive with an essay inside.",
+  "kind.w29": ".zip is an archive, and “mp3” belongs to the name.",
+  "kind.w30": ".tar is an archive.",
+  "kind.w31": ".zip stands last, so it is an archive with pictures.",
+  "kind.w32": ".zip is an archive, and you see its contents only inside.",
+  "label.i1": "What do you see? Tap one. Then tap the check mark.",
+  "label.i1.why": "The text program shows a photo’s data as if they were letters.",
+  "label.i2": "How do you get the photo back? Tap one. Then tap the check mark.",
+  "label.i2.why": "The data were never changed.",
+  "label.i3": "How many files are there now? Tap one. Then tap the check mark.",
+  "label.i3.why": "Converting writes a new file.",
+  "label.i4": "What would have been easier to use? Tap one. Then tap the check mark.",
+  "label.i4.why": "A PDF fixes the look and is made for reading and printing.",
+  "label.i5": "Which format do you send? Tap one. Then tap the check mark.",
+  "label.i5.why": "A picture or a fixed page holds no numbers a program can calculate with.",
+  "label.i6": "Which format do you send? Tap one. Then tap the check mark.",
+  "label.i6.why": "The layout stays fixed in a PDF.",
+  "label.i7": "Which picture format fits? Tap one. Then tap the check mark.",
+  "label.i7.why": "PNG keeps every point, while JPG drops some detail to save room.",
+  "label.i8": "Which format is common? Tap one. Then tap the check mark.",
+  "label.i8.why": "JPG was made for photos and is much smaller, with little visible loss.",
+  "label.i9": "What is lost? Tap one. Then tap the check mark.",
+  "label.i9.why": ".txt holds bare characters.",
+  "label.i10": "What may you see? Tap one. Then tap the check mark.",
+  "label.i10.why": "Each saving as JPG can drop a little, so keep the first file.",
+  "label.i11": "Does it get sharper? Tap one. Then tap the check mark.",
+  "label.i11.why": "PNG keeps exactly what it is given, the blur as well.",
+  "label.i12": "What is missing? Tap one. Then tap the check mark.",
+  "label.i12.why": "The data may be fine, so ask the maker what it was.",
+  "label.i13": "Why is that risky? Tap one. Then tap the check mark.",
+  "label.i13.why": "Show extensions; in Windows 11 choose View, Show, File name extensions.",
+  "label.i14": "What do you send? Tap one. Then tap the check mark.",
+  "label.i14.why": "Export writes a new format, and a new name does not.",
+  "label.i15": "What will the website’s reader see? Tap one. Then tap the check mark.",
+  "label.i15.why": "Use “Save as” or “Export” in the text program.",
+  "label.i16": "What do you change? Tap one. Then tap the check mark.",
+  "label.i16.why": "Which program opens an extension is a setting.",
+  "label.i17": "What is different? Tap one. Then tap the check mark.",
+  "label.i17.why": "The file is the same, but each device has its own program list.",
+  "label.i18": "Where did the rest go? Tap one. Then tap the check mark.",
+  "label.i18.why": "MP3 is lossy, so keep the .wav if you want to work more.",
+  "label.i19": "What is the trouble? Tap one. Then tap the check mark.",
+  "label.i19.why": "Convert private papers on your own device, or not at all.",
+  "label.i20": "What does that warning mean? Tap one. Then tap the check mark.",
+  "label.i20.why": "The label would be wrong, and putting it right opens it again.",
+  "label.i21": "Which file helps most? Tap one. Then tap the check mark.",
+  "label.i21.why": "In a text document, somebody can write and comment.",
+  "label.i22": "Is it broken? Tap one. Then tap the check mark.",
+  "label.i22.why": "A table program puts the same values into boxes.",
+  "label.i23": "What is wrong with that claim? Tap one. Then tap the check mark.",
+  "label.i23.why": "Many programs you use are .exe files, and a document can hold traps.",
+  "label.i24": "What do you conclude? Tap one. Then tap the check mark.",
+  "label.i24.why": "No label can help an empty file, so scan it again.",
+  "label.i25": "Why can the search not find it? Tap one. Then tap the check mark.",
+  "label.i25.why": "Some programs can read the letters out of such a picture."
+ }
+}

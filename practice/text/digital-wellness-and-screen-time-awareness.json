@@ -1,0 +1,161 @@
+{
+ "title": "Screens and feeling well",
+ "intro": "You are learning to ask what you do on a screen, how you feel and what falls away for it. Then you can change one thing around you.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two ideas that sit close together may still be one thing for you.",
+   "next": "Say in one sentence what the one does and the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this word yet.",
+   "next": "Read its meaning on the page once more. Then find the word in the clue that decides."
+  },
+  "says-too-much": {
+   "means": "You took a loose or open finding for a fact. Headlines often speak that way.",
+   "next": "Ask: who was compared with whom?"
+  },
+  "says-too-little": {
+   "means": "You doubted something that is well supported. After many false alarms, one may doubt everything.",
+   "next": "Ask: did several studies or a large group of experts agree?"
+  }
+ },
+ "tasks": {
+  "what-keeps-you-there": {
+   "title": "What keeps you there?",
+   "about": "This checks that you can see which design feature keeps people on a screen."
+  },
+  "how-sure-is-that": {
+   "title": "How sure is that?",
+   "about": "This checks that you can say how well a statement about screens is supported."
+  },
+  "move-one-thing": {
+   "title": "Move one thing",
+   "materials": "Paper and a pencil.",
+   "setup": "Kim is a made-up person. Kim {who}.",
+   "say": "What does Kim like about it? Take that seriously.\nWhich design feature or which thing in the room helps the habit along?\nChange one thing in the surroundings, not Kim.\nThen compare with this idea: {v}.\nWhat else could give Kim the same good feeling?\nHow will Kim see after a week whether it was worth it?\nIf you like, do the same for yourself. You do not have to show it to anyone.",
+   "watch": [
+    {
+     "see": "If you said “Kim must just want it.”",
+     "means": "The will is tired in the evening.",
+     "next": "Ask: what could already be done in the afternoon?"
+    },
+    {
+     "see": "If you forbid the phone.",
+     "means": "That is a big step, and it often fails.",
+     "next": "Find the smallest step that helps."
+    },
+    {
+     "see": "If you forget what is good about it.",
+     "means": "Then the plan will not last.",
+     "next": "Ask: is it friends, rest or fun?"
+    },
+    {
+     "see": "When Kim feels low for days, or cannot stop although it hurts.",
+     "means": "That is more than a habit.",
+     "next": "Kim talks to somebody they trust or a doctor. If it all gets too much: call or text 988 in the US, day or night."
+    }
+   ],
+   "safety": "Speak about Kim; nobody has to show their own screen time. No shame, no contest."
+  },
+  "three-questions-instead-of-a-number": {
+   "title": "Three questions",
+   "materials": "Paper and a pencil.",
+   "setup": "Kim is a made-up person. Kim {case}.",
+   "say": "Answer three questions: What does Kim do there? How does Kim feel afterward? What falls away?\nThen judge in two sentences, without a number of hours.\nThen compare with this view: {v}.\nInvent a case with few hours that is not good, and one with many hours that is fine.\nWrite to somebody who says “Two hours are the limit for all.” What is right in it, and what is missing?",
+   "watch": [
+    {
+     "see": "If you asked at once “How many hours?”",
+     "means": "That is the most common yardstick.",
+     "next": "Ask: what would the number tell you, and what would it not tell?"
+    },
+    {
+     "see": "If you said “Everybody must know for themselves.”",
+     "means": "That is true, but it ends the thinking.",
+     "next": "Ask: what would you notice in a friend?"
+    },
+    {
+     "see": "If you compare Kim with your own family.",
+     "means": "That is fine to think, and you need not say it.",
+     "next": "Go back to Kim."
+    }
+   ],
+   "safety": "Made-up cases; nobody has to tell about home.",
+   "values": {
+    "works on a computer all day and wants to rest with a film": "works on a computer all day and wants to rest with a film",
+    "fine, if the body has moved and the night is long enough": "it is fine if the body has moved and the night is long enough",
+    "the sleep falls away: that comes first": "sleep falls away, and that comes first"
+   }
+  }
+ },
+ "lines": {
+  "hook": "Which design feature is at work here? Tap one. Then tap the check mark.",
+  "hook.why": "Each feature takes away a moment when you would stop, or gives you a reason to come back.",
+  "hook.w1": "You would have to act in order to stop.",
+  "hook.w2": "Nobody asked you.",
+  "hook.w3": "The site presses Play for you.",
+  "hook.w4": "The natural end is missing.",
+  "hook.w5": "There is no last one.",
+  "hook.w6": "No end means no moment to decide.",
+  "hook.w7": "You come back so as not to lose the number.",
+  "hook.w8": "The fear of losing works more than the lesson.",
+  "hook.w9": "The number has become the reason.",
+  "hook.w10": "The unbroken row counts, not the game.",
+  "hook.w11": "It calls you back when you are gone.",
+  "hook.w12": "It reaches you while you do something else.",
+  "hook.w13": "It calls you back into the game.",
+  "hook.w14": "The number of others becomes the prize.",
+  "hook.w15": "The count was taken for its worth.",
+  "hook.w16": "We compare numbers without meaning to.",
+  "hook.w17": "Not knowing makes us try again.",
+  "hook.w18": "The rare win keeps us trying.",
+  "hook.w19": "The “maybe” is the pull.",
+  "hook.w20": "A clock leaves no time to think.",
+  "hook.w21": "The last chance comes every day.",
+  "hook.w22": "It makes a wish feel urgent.",
+  "hook.w23": "It decides for you when you play.",
+  "hook.w24": "Turn off those that are not from people you know.",
+  "sure": "You read this about screens. How well is it supported? Tap one. Then tap the check mark.",
+  "sure.w": "Reviews or groups of experts say so, or it follows from how the thing works.",
+  "sure.o": "It says more than anybody has shown, or makes a rule for all out of a finding on some.",
+  "sure.w1": "A group of sleep experts agreed on this in 2024.",
+  "sure.w2": "The sleep experts voted in 2024 and found no agreement on light.",
+  "sure.w3": "Their association says that evidence for one number is missing.",
+  "sure.w4": "A review of many studies compared guesses with logs.",
+  "sure.w5": "What you do counts, not only the time.",
+  "sure.w6": "A link can run in both directions.",
+  "sure.w7": "That is plain arithmetic.",
+  "sure.w8": "That is how it is built.",
+  "sure.w9": "That follows from how they work.",
+  "sure.w10": "The doctors’ association sums up the research this way.",
+  "sure.w11": "One repeat found nothing, and reviews differ.",
+  "sure.w12": "Studies find both; age, content and situation count.",
+  "sure.w13": "No evidence draws such a line.",
+  "sure.w14": "No study shows that.",
+  "sure.w15": "Experts do not agree even on whether light matters here.",
+  "sure.w16": "Some guess too low, some too high.",
+  "sure.w17": "Results differ from study to study.",
+  "sure.w18": "Effects differ from person to person.",
+  "sure.w19": "Many other things count for happiness.",
+  "sure.w20": "One must know what is done and what falls away.",
+  "sure.w21": "No study shows such a cure; low mood that stays is a matter for a doctor.",
+  "sure.w22": "The color does not give back the hours.",
+  "sure.w23": "The apps are built to make stopping hard.",
+  "sure.w24": "Many know it from themselves.",
+  "hook.w25": "The player went on without him.",
+  "hook.w26": "The end keeps moving away.",
+  "hook.w27": "A long row is hard to give up.",
+  "hook.w28": "The count has become the aim.",
+  "hook.w29": "You never know which try will win.",
+  "hook.w30": "It calls you back into the app.",
+  "sure.w25": "A number of hours does not say what was done.",
+  "sure.w26": "It shows two things together, not which came first.",
+  "sure.w27": "A day has 24 hours for everybody.",
+  "sure.w28": "Grades can fall for many reasons.",
+  "sure.w29": "Many people have learned that way.",
+  "sure.w30": "Late hours count, also with a calm app."
+ }
+}

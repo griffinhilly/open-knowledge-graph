@@ -1,0 +1,804 @@
+{
+ "topic": "economic-systems-resource-allocation",
+ "learner": "self",
+ "understand": {
+  "three": "every society answers three questions: what to produce, how, and for whom",
+  "trad": "traditional economy: custom answers",
+  "comm": "command economy: a central office answers",
+  "mark": "market economy: buyers and sellers answer through prices",
+  "mixed": "nearly all countries today are mixed; they differ in the mix",
+  "plan": "for planning, its defenders say: it can turn all means to one goal and look after those with little money; the trouble: the knowledge is spread over millions of people",
+  "market": "for markets, their defenders say: prices carry knowledge and people choose freely; the trouble: those with little money count little, and harm to others, such as smoke, is not in the price",
+  "custom": "for custom: it is clear, known to all and has often kept land and water in use for a long time; the trouble: it changes slowly, and a role may be fixed by birth",
+  "fair": "which mix is best is a question of facts and of values; no system is scored as the right one"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells whether custom, a central office or prices answer a question"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "checks an argument for or against a system, whichever side it is on"
+  },
+  "island": {
+   "claim": "transfer",
+   "does": "applies all three ways to one good"
+  },
+  "letters": {
+   "claim": "produce",
+   "does": "states two sides at their best"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "names another way of deciding, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "custom, an office, or buyers and sellers?"
+  },
+  "law-is-command": {
+   "looks": "takes every rule of a government for a command economy",
+   "suggests": "the state appears in it",
+   "next": "does it set a frame, or say who makes how much?"
+  },
+  "money-is-market": {
+   "looks": "takes every payment for a market",
+   "suggests": "money is used in all systems",
+   "next": "who set the price and the amount?"
+  },
+  "old-is-traditional": {
+   "looks": "takes everything old or rural for a traditional economy",
+   "suggests": "custom sounds like the past",
+   "next": "what decides: habit, or price?"
+  },
+  "pure-systems": {
+   "looks": "thinks a country is all of one kind",
+   "suggests": "names in books are clear-cut",
+   "next": "find one part that works otherwise"
+  },
+  "one-side-only": {
+   "looks": "sees only the good or only the bad of a system",
+   "suggests": "one example is strong",
+   "next": "what would its best critic, or its best friend, say?"
+  },
+  "planners-are-fools": {
+   "looks": "thinks planning has trouble only because of bad planners",
+   "suggests": "stories blame persons",
+   "next": "how would the best planner know what you want?"
+  },
+  "markets-see-all": {
+   "looks": "thinks a price contains everything",
+   "suggests": "prices do carry much",
+   "next": "who is harmed and gets nothing? who cannot pay?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-answers",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "who",
+    "groups": {
+     "t": "custom (traditional)",
+     "c": "a central office (command)",
+     "m": "prices, buyers and sellers (market)"
+    },
+    "items": [
+     {
+      "t": "The eldest daughter becomes a potter, as in every generation before.",
+      "g": "t",
+      "e": {
+       "c": "wrong-group",
+       "m": "wrong-group"
+      },
+      "w": "t1"
+     },
+     {
+      "t": "The hunters share the meat by a rule that everybody knows from their grandparents.",
+      "g": "t",
+      "e": {
+       "c": "wrong-group",
+       "m": "wrong-group"
+      },
+      "w": "t2"
+     },
+     {
+      "t": "On this slope only barley is sown; that is how it has always been done.",
+      "g": "t",
+      "e": {
+       "c": "wrong-group",
+       "m": "wrong-group"
+      },
+      "w": "t3"
+     },
+     {
+      "t": "Each family may take water on the day its forebears took it.",
+      "g": "t",
+      "e": {
+       "c": "wrong-group",
+       "m": "wrong-group"
+      },
+      "w": "t4"
+     },
+     {
+      "t": "The boat is built in the way that uncles teach their nephews.",
+      "g": "t",
+      "e": {
+       "c": "wrong-group",
+       "m": "wrong-group"
+      },
+      "w": "t5"
+     },
+     {
+      "t": "At the harvest feast the oldest are served first, then the guests.",
+      "g": "t",
+      "e": {
+       "c": "wrong-group",
+       "m": "wrong-group"
+      },
+      "w": "t6"
+     },
+     {
+      "t": "Nobody sells the common meadow; each household grazes three cows, as ever.",
+      "g": "t",
+      "e": {
+       "c": "wrong-group",
+       "m": "wrong-group"
+      },
+      "w": "t7"
+     },
+     {
+      "t": "A smith's son takes over the forge, for so it is done in the valley.",
+      "g": "t",
+      "e": {
+       "c": "wrong-group",
+       "m": "wrong-group"
+      },
+      "w": "t8"
+     },
+     {
+      "t": "When a house burns down, all neighbors bring wood, as they have done for ages.",
+      "g": "t",
+      "e": {
+       "c": "wrong-group",
+       "m": "wrong-group"
+      },
+      "w": "t9"
+     },
+     {
+      "t": "The families who have always cleaned the well clean it again this spring.",
+      "g": "t",
+      "e": {
+       "c": "wrong-group",
+       "m": "wrong-group"
+      },
+      "w": "t10"
+     },
+     {
+      "t": "An office in the capital orders 40,000 tractors for next year.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "m": "money-is-market"
+      },
+      "w": "c1"
+     },
+     {
+      "t": "The ministry sets the price of bread for the whole country.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "m": "money-is-market"
+      },
+      "w": "c2"
+     },
+     {
+      "t": "In wartime a board decides that the car plant shall make tanks.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "m": "money-is-market"
+      },
+      "w": "c3"
+     },
+     {
+      "t": "A plan tells each mine how much coal it has to deliver.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "m": "money-is-market"
+      },
+      "w": "c4"
+     },
+     {
+      "t": "Every family gets a card for two pounds of sugar a month.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "m": "money-is-market"
+      },
+      "w": "c5"
+     },
+     {
+      "t": "The state places each graduate in a job.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "m": "money-is-market"
+      },
+      "w": "c6"
+     },
+     {
+      "t": "A committee chooses which of the two methods all steel mills must use.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "m": "money-is-market"
+      },
+      "w": "c7"
+     },
+     {
+      "t": "The housing office gives out the apartments by its own list.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "m": "money-is-market"
+      },
+      "w": "c8"
+     },
+     {
+      "t": "The army's supply office tells its own bakery how many loaves to bake.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "m": "money-is-market"
+      },
+      "w": "c9"
+     },
+     {
+      "t": "The ministry decides how many doctors each district gets.",
+      "g": "c",
+      "e": {
+       "t": "wrong-group",
+       "m": "money-is-market"
+      },
+      "w": "c10"
+     },
+     {
+      "t": "A bakery bakes more rye bread because it sells out by ten.",
+      "g": "m",
+      "e": {
+       "t": "old-is-traditional",
+       "c": "wrong-group"
+      },
+      "w": "m1"
+     },
+     {
+      "t": "Rents rise, and a builder puts up new houses.",
+      "g": "m",
+      "e": {
+       "t": "old-is-traditional",
+       "c": "wrong-group"
+      },
+      "w": "m2"
+     },
+     {
+      "t": "The band raises its fee, and fewer people book it.",
+      "g": "m",
+      "e": {
+       "t": "old-is-traditional",
+       "c": "wrong-group"
+      },
+      "w": "m3"
+     },
+     {
+      "t": "A farmer plants beans this year, for they bring more than corn.",
+      "g": "m",
+      "e": {
+       "t": "old-is-traditional",
+       "c": "wrong-group"
+      },
+      "w": "m4"
+     },
+     {
+      "t": "Two shops lower the price of umbrellas after a dry month.",
+      "g": "m",
+      "e": {
+       "t": "old-is-traditional",
+       "c": "wrong-group"
+      },
+      "w": "m5"
+     },
+     {
+      "t": "Steel gets dearer, so a maker of bikes turns to aluminum.",
+      "g": "m",
+      "e": {
+       "t": "old-is-traditional",
+       "c": "wrong-group"
+      },
+      "w": "m6"
+     },
+     {
+      "t": "At the village market an old woman sells eggs to whoever offers enough.",
+      "g": "m",
+      "e": {
+       "t": "old-is-traditional",
+       "c": "wrong-group"
+      },
+      "w": "m7"
+     },
+     {
+      "t": "A phone nobody wants is no longer made.",
+      "g": "m",
+      "e": {
+       "t": "old-is-traditional",
+       "c": "wrong-group"
+      },
+      "w": "m8"
+     },
+     {
+      "t": "A nurse takes a job in the next town because it pays more.",
+      "g": "m",
+      "e": {
+       "t": "old-is-traditional",
+       "c": "wrong-group"
+      },
+      "w": "m9"
+     },
+     {
+      "t": "The last ticket goes to the person who offers the most.",
+      "g": "m",
+      "e": {
+       "t": "old-is-traditional",
+       "c": "wrong-group"
+      },
+      "w": "m10"
+     }
+    ]
+   }
+  },
+  {
+   "id": "weigh-the-argument",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "weigh",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A country has private shops, public schools, a tax on fuel and a village that shares its meadow by old custom.",
+      "a": "a mixed one",
+      "no": {
+       "a pure market economy": "pure-systems",
+       "a pure command economy": "pure-systems"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“In a market economy there are no rules.”",
+      "a": "Courts there make people keep contracts.",
+      "no": {
+       "Shops there close at night.": "goes-beyond-the-text",
+       "Prices there can fall.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Central planning had trouble only because the planners were lazy.”",
+      "a": "Even good planners lack the knowledge.",
+      "no": {
+       "Lazy people never do become planners.": "planners-are-fools",
+       "Planners never had any trouble.": "one-side-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Prices tell us everything that matters.” A factory's smoke makes people downwind ill.",
+      "a": "the harm to the people downwind",
+      "no": {
+       "the pay of the factory's workers": "markets-see-all",
+       "the cost of all the coal that it burns": "markets-see-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Medicine goes to whoever pays most. A poor family needs it more urgently than a rich one.",
+      "a": "Wants without money do not count.",
+      "no": {
+       "Prices for medicine are always too low.": "goes-beyond-the-text",
+       "Medicine cannot be sold.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In the 1930s the Soviet plan built many steel works within a few years. In the same years millions of people died of hunger.",
+      "a": "One goal was reached, and the cost was terrible.",
+      "no": {
+       "The plan was a success in all things.": "one-side-only",
+       "The plan did not really build anything at all.": "one-side-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A plan orders a nail factory to deliver ten tons of nails. The factory makes a few huge nails.",
+      "a": "A target can be met without meeting the need.",
+      "no": {
+       "Nails cannot be made by a plan.": "planners-are-fools",
+       "Heavy nails are what people want.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A phone company buys up all others and doubles its price.",
+      "a": "a choice between sellers",
+      "no": {
+       "the money of all the buyers": "goes-beyond-the-text",
+       "the use of phones": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Traditional economies are backward.”",
+      "a": "Custom has strengths and weak sides, as others do.",
+      "no": {
+       "Yes, for they are older than the others.": "old-is-traditional",
+       "No, for they never change at all.": "old-is-traditional"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A government says that cars must have seat belts. Firms decide how many cars to build.",
+      "a": "No, it sets a rule and leaves the amount open.",
+      "no": {
+       "Yes, for the government says something.": "law-is-command",
+       "Yes, for cars are made in a factory.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In a planned economy people pay for bread with money.",
+      "a": "No, for an office sets price and amount.",
+      "no": {
+       "Yes, where there is money there is a market.": "money-is-market",
+       "Yes, for bread is always sold in some market.": "money-is-market"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A large firm tells each of its departments what to do. It sells its goods in shops.",
+      "a": "command inside, market outside",
+      "no": {
+       "market inside, command outside": "wrong-group",
+       "custom inside and custom outside": "wrong-group"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A flood hits a town. For a week the mayor's office gives out water, one can for each person.",
+      "a": "Higher prices would draw in more water.",
+      "no": {
+       "Nobody needs water in a flood.": "goes-beyond-the-text",
+       "Offices are not able to count so many cans.": "one-side-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The same flood, the same week, one can of water for each person.",
+      "a": "Those without money must drink too.",
+      "no": {
+       "Water is not worth anything.": "goes-beyond-the-text",
+       "Prices never move anybody to do anything.": "one-side-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A school allots places in its music class: first by lot, next year by a fee, the year after by an office that looks at need.",
+      "a": "Each has to deal with too few places.",
+      "no": {
+       "Each gives a place to everyone who asks.": "goes-beyond-the-text",
+       "Each is used by markets only.": "money-is-market"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“My country has public libraries, so it has a command economy.”",
+      "a": "One public service does not make the whole.",
+      "no": {
+       "Libraries belong to markets only.": "pure-systems",
+       "Books are never public goods.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Our country is richer than theirs, so our system is better.”",
+      "a": "What else differs between the two?",
+      "no": {
+       "Which of the flags is the nicer one?": "goes-beyond-the-text",
+       "How many people live in that other country?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A price of tomatoes rises after a bad harvest. Nobody gives an order, yet cooks use fewer and far farmers send more.",
+      "a": "It carried a message to many people.",
+      "no": {
+       "It proved that somebody had been greedy.": "goes-beyond-the-text",
+       "It ended the shortage at once.": "markets-see-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A town builds a lighthouse and pays for it with a tax. No shipowner had built one, for all ships would see the light for free.",
+      "a": "Some useful things are hard to sell.",
+      "no": {
+       "Shipowners do not like light.": "goes-beyond-the-text",
+       "Taxes are always the very best way.": "one-side-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A valley's custom gives fishing places by age. Young people leave the valley.",
+      "a": "It may leave little room for newcomers.",
+      "no": {
+       "It is never known to anybody.": "goes-beyond-the-text",
+       "It is changed each morning.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Mixed economy means that half is market and half is state.”",
+      "a": "The shares differ from country to country.",
+      "no": {
+       "Mixed means that nothing at all is private.": "pure-systems",
+       "Mixed means that nobody decides.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A family shares its food without prices. Each member's job is settled by talk or by habit.",
+      "a": "Not everything in them runs by prices.",
+      "no": {
+       "Families there break the law.": "goes-beyond-the-text",
+       "Families are command economies by law.": "law-is-command"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two economists agree on all figures and still disagree on how large the state's part should be.",
+      "a": "They weigh freedom, fairness and safety differently.",
+      "no": {
+       "One of them must have the figures wrong.": "goes-beyond-the-text",
+       "Economists never look at figures.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A computer now collects data on every sale. Someone says: “So a planner could know all that is needed.”",
+      "a": "Does it know wants that were never for sale?",
+      "no": {
+       "Can a computer add up large numbers?": "planners-are-fools",
+       "Are computers sold in shops?": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "bread-for-an-island",
+   "can": "island",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fact": "one mill",
+      "event": "half of the grain gets wet"
+     },
+     {
+      "fact": "two bakers who do not talk to each other",
+      "event": "thirty guests arrive for a month"
+     },
+     {
+      "fact": "more fish than grain",
+      "event": "a new kind of grain gives twice as much"
+     },
+     {
+      "fact": "ten old people who live alone",
+      "event": "one baker falls ill for a week"
+     }
+    ]
+   },
+   "materials": "paper folded into three",
+   "setup": "an island with 100 people and {fact}; who gets how much bread?",
+   "ask": "column 1: custom decides; invent an old rule | column 2: an office decides; write its plan for a week | column 3: buyers and sellers decide; choose a price and see who buys | in each column answer: what is made, how, for whom? | now {event}: what happens in each column, and how fast? | write one person who does well and one who does badly in each",
+   "watch": [
+    {
+     "see": "one column has only winners",
+     "means": "you may like it best",
+     "next": "who has no money, no vote or no old right?"
+    },
+    {
+     "see": "the office knows all by itself",
+     "means": "it is a person at a desk",
+     "next": "how did it find out what people want?"
+    },
+    {
+     "see": "the price jumps at once and all is well",
+     "means": "some still get no bread",
+     "next": "what do they do that day?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-honest-letters",
+   "can": "letters",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "who may park in the crowded center",
+      "hint": "a price for most, free places for some"
+     },
+     {
+      "q": "who gets the 30 garden plots that 90 people want",
+      "hint": "a lot, a fee or a waiting list can be joined"
+     },
+     {
+      "q": "how water is shared in a dry summer",
+      "hint": "a first amount for all, a price for more"
+     },
+     {
+      "q": "how the only sports hall is used in the evening",
+      "hint": "fixed hours for some groups, the rest for hire"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a town must settle this: {q}",
+   "ask": "letter A, from somebody who wants prices to settle it: two good reasons and an example | letter B, from somebody who wants the town to settle it: two good reasons and an example | each letter names one weak point of its own idea | read both: would a supporter of each side sign it? | write a proposal that takes something from both; a hint: {hint} | your own view may come last, or stay with you",
+   "watch": [
+    {
+     "see": "one letter is silly",
+     "means": "you wrote it as its opponent",
+     "next": "ask what a kind and clever person would see in it"
+    },
+    {
+     "see": "the letters call the others bad",
+     "means": "that saves giving reasons",
+     "next": "cross out every word about the people, keep the matter"
+    },
+    {
+     "see": "the proposal is only A or only B",
+     "means": "the two can be mixed",
+     "next": "who sets the frame, who chooses within it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "who-answers",
+  "counterexample": "weigh-the-argument (a mixed case)",
+  "find the error": "weigh-the-argument",
+  "new use": "bread-for-an-island",
+  "makes something": "two-honest-letters"
+ },
+ "left_out": {
+  "which system or party is right": "not scored; each is described by its strong and weak sides",
+  "living politicians and countries as good or bad cases": "left out",
+  "socialism and capitalism as names": "used in so many ways that the game asks about who decides instead"
+ },
+ "sources": [
+  "https://openstax.org/books/principles-economics-3e/pages/1-4-how-to-organize-economies-an-overview-of-economic-systems"
+ ],
+ "lines": {
+  "who": "what decides here?",
+  "who.t": "custom (traditional)",
+  "who.c": "a central office (command)",
+  "who.m": "prices, buyers and sellers (market)",
+  "who.t1": "the role is handed down",
+  "who.t2": "a known rule says who gets what",
+  "who.t3": "habit answers what to grow",
+  "who.t4": "an old right settles it",
+  "who.t5": "the how comes from custom",
+  "who.t6": "custom settles for whom",
+  "who.t7": "an old agreement, not a price",
+  "who.t8": "birth and habit decide who works where",
+  "who.t9": "help follows custom",
+  "who.c1": "a plan sets the amount",
+  "who.c2": "the price is ordered, not formed",
+  "who.c3": "an office answers what to make",
+  "who.c4": "targets come from above",
+  "who.c5": "an office settles who gets how much",
+  "who.c6": "an office says who works where",
+  "who.c7": "the how is ordered for all",
+  "who.c8": "a list, not a price or a custom",
+  "who.c9": "inside this organization there is a command",
+  "who.m1": "buyers show what they want",
+  "who.m2": "a price makes somebody act",
+  "who.m3": "price and demand decide",
+  "who.m4": "prices answer what to grow",
+  "who.m5": "sellers react to buyers",
+  "who.m6": "a price changes the how",
+  "who.m7": "old and rural, and still a market",
+  "who.m8": "buyers have decided",
+  "who.m9": "a wage is a price for work",
+  "who.m10": "the price settles for whom",
+  "weigh.i1": "what kind of economy is this?",
+  "weigh.i1.why": "three ways of deciding live side by side, as in nearly all countries",
+  "weigh.i2": "which fact breaks this?",
+  "weigh.i2.why": "without property rights and contracts few would dare to trade",
+  "weigh.i3": "what does this overlook?",
+  "weigh.i3.why": "wants and costs are spread over millions of heads; Friedrich Hayek wrote about this in 1945",
+  "weigh.i4": "what is missing in the factory's price?",
+  "weigh.i4.why": "economists call this an externality, a cost that falls on others",
+  "weigh.i5": "which weakness of markets does this show?",
+  "weigh.i5.why": "need and ability to pay are two things",
+  "weigh.i6": "which sentence is fair?",
+  "weigh.i6.why": "planning can push one goal; ask what was given up, and by whom",
+  "weigh.i7": "what does the story show?",
+  "weigh.i7.why": "an old joke with a serious point: a number is not the same as a want",
+  "weigh.i8": "which part of a working market is gone?",
+  "weigh.i8.why": "without competition a high price no longer draws in others; many countries have laws on this",
+  "weigh.i9": "which reply is fair?",
+  "weigh.i9.why": "some groups have shared water or pasture well for centuries; roles fixed by birth can also hold people back",
+  "weigh.i10": "is this a command economy?",
+  "weigh.i10.why": "a frame for all is not a plan for each firm",
+  "weigh.i11": "is it a market because of that?",
+  "weigh.i11.why": "ask who decides, not how it is paid",
+  "weigh.i12": "what do you find here?",
+  "weigh.i12.why": "both ways of deciding can meet at one gate",
+  "weigh.i13": "what may a defender of markets say?",
+  "weigh.i13.why": "the argument: a price brings sellers from far away",
+  "weigh.i14": "what may a defender of the mayor's plan say?",
+  "weigh.i14.why": "the argument: in need each person counts alike; people weigh the two reasons differently",
+  "weigh.i15": "what do the three ways share?",
+  "weigh.i15.why": "scarcity stays; only the way of choosing changes",
+  "weigh.i16": "what is wrong?",
+  "weigh.i16.why": "look at how most things are decided",
+  "weigh.i17": "which question belongs here?",
+  "weigh.i17.why": "land, war, trade, schooling and time differ as well",
+  "weigh.i18": "what did the price do?",
+  "weigh.i18.why": "this is the point that friends of markets make most often",
+  "weigh.i19": "what does this show?",
+  "weigh.i19.why": "economists call such things public goods; there were also lighthouses paid by harbor fees",
+  "weigh.i20": "which weak side of custom may this show?",
+  "weigh.i20.why": "its strong side: everybody knows the rule, and few quarrel",
+  "weigh.i21": "what is wrong?",
+  "weigh.i21.why": "people argue in elections about how the mix should look",
+  "weigh.i22": "what does this show about market countries?",
+  "weigh.i22.why": "home, clubs and volunteers follow other rules",
+  "weigh.i23": "how can that be?",
+  "weigh.i23.why": "figures tell what follows; what is worth more is a question of values",
+  "weigh.i24": "which question is still open?",
+  "weigh.i24.why": "people argue about this today; data help, and changing wishes stay hard to know",
+  "who.t10": "Old habit settles who does the work",
+  "who.c10": "An office settles who gets how many"
+ }
+}

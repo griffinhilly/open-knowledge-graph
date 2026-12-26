@@ -1,0 +1,203 @@
+{
+ "title": "Installing and removing programs",
+ "intro": "You are learning where programs should come from, what installers ask and how to remove them.",
+ "errors": {
+  "suspects-the-maker": {
+   "means": "You may be doubting the real source after many warnings.",
+   "next": "Compare the address with a manual, a book or someone you know."
+  },
+  "trusts-the-first-hit": {
+   "means": "You may be taking a search result for the maker.",
+   "next": "Ask whose address it is, since first places can be paid for."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  },
+  "takes-the-alarm-for-help": {
+   "means": "You may be taking a jumping alarm for help.",
+   "next": "Ask yourself whether you looked for it."
+  },
+  "clicks-through": {
+   "means": "You may be choosing the quick button.",
+   "next": "Read what the small button says."
+  },
+  "overlooks-the-owner": {
+   "means": "You may be forgetting whose device this is.",
+   "next": "Ask who must live with it, or repair it."
+  },
+  "deletes-the-folder-only": {
+   "means": "You may think a deleted icon or folder means the program is gone.",
+   "next": "Check the list of installed programs."
+  },
+  "takes-installed-for-running": {
+   "means": "You may think every installed program slows the computer.",
+   "next": "Ask whether it starts with the computer."
+  }
+ },
+ "tasks": {
+  "who-stands-behind-it": {
+   "title": "Who stands behind it?",
+   "about": "This checks that you can tell where an offer comes from."
+  },
+  "read-before-you-press": {
+   "title": "Read before you press",
+   "about": "This checks that you can handle installers, rights and removing programs."
+  },
+  "the-honest-window": {
+   "title": "The honest window",
+   "materials": "paper, a pencil",
+   "setup": "Draw this window of an installer:\n{w}",
+   "say": "Beside each part, write who gains if you press it. What is large, small or already ticked? Compare:\n{t}\nRedraw it honestly: two equal buttons, a ten-word question, nothing ticked. Would a partner, or you alone, understand it in five seconds? Write one rule for a fair window.",
+   "safety": "Use drawn windows only, and install nothing.",
+   "watch": [
+    {
+     "see": "If your honest window still pushes a little:",
+     "means": "That is hard to avoid, since position and color push too.",
+     "next": "Swap the two buttons and check whether it still feels right."
+    },
+    {
+     "see": "If you find all of it normal:",
+     "means": "One meets it every day.",
+     "next": "Ask why “no” is never the green button."
+    },
+    {
+     "see": "If you say that all installers lie:",
+     "means": "Many are plain and short.",
+     "next": "Describe what a good one looks like."
+    },
+    {
+     "see": "If you want a rule against it:",
+     "means": "Some countries have such rules.",
+     "next": "Write exactly what should be forbidden."
+    }
+   ],
+   "values": {
+    "big green button: “YES, protect me!”\nsmall gray line: “no, I like risks”\nticked: “add SafeSearch bar”": "a big green button, “YES, protect me!”; a small gray line, “no, I like risks”; a ticked box, “add SafeSearch bar.”",
+    "the no is made to feel stupid; the yes brings a search bar that nobody needs": "The “no” is made to feel stupid, and the “yes” adds a search bar nobody needs.",
+    "timer: “Offer ends in 04:59”\nbutton: “Install all 5”\ntiny: “choose single ones”": "a timer, “Offer ends in 04:59”; a button, “Install all 5”; tiny words, “choose single ones.”",
+    "hurry; four extra programs; the choice is hidden": "It hurries you, adds four extra programs and hides the choice.",
+    "text: “To go on, agree to our partners (312).”\nbutton: “Agree”\nlink: “more options”": "the text “To go on, agree to our partners (312)”, an “Agree” button and a “more options” link.",
+    "312 companies stand behind one word; saying no takes many more steps than saying yes": "One word stands for 312 companies, and saying no takes many more steps.",
+    "question: “Do you want to stop not getting our tips?”\nbuttons: “OK” and “Cancel”": "the question “Do you want to stop not getting our tips?” with “OK” and “Cancel” buttons.",
+    "twice not: nobody knows what OK does": "It says “not” in a twisted way, so nobody knows what “OK” does."
+   }
+  },
+  "does-it-come-in": {
+   "title": "Does it come in?",
+   "materials": "paper, a pencil",
+   "setup": "Somebody wants to install: {p}",
+   "say": "Answer briefly: What for? Whose device? From where? What does it want: rights, room, account or money? How do you remove it? Give the strongest reason for and against. Compare:\n{q}\nWrite two sentences of advice to the owner. Is there a way without installing? What would change your advice?",
+   "safety": "This is a case on paper. Install and remove nothing.",
+   "watch": [
+    {
+     "see": "If your advice is a bare yes or no:",
+     "means": "The owner wants to know why.",
+     "next": "Add “because” and one fact from the case."
+    },
+    {
+     "see": "If you forget the question about removing it:",
+     "means": "Most people do.",
+     "next": "Say how you would remove it, and what stays behind."
+    },
+    {
+     "see": "If you find nothing that speaks for it:",
+     "means": "Then you may not understand the wish yet.",
+     "next": "Ask what the person wants to be able to do."
+    },
+    {
+     "see": "If you decide for the owner:",
+     "means": "You advise, and the owner decides.",
+     "next": "Write your advice as a letter."
+    }
+   ],
+   "values": {
+    "a program that makes cards for learning words; the school laptop; free; needs an account with a birthday": "a free program for word cards, on the school laptop, that needs an account with a birthday.",
+    "the owner is the school; an account needs a parent’s yes; is there a way without an account, or with paper cards?": "The school owns the laptop, and an account needs a parent’s yes. Could you use paper cards or no account?",
+    "a video editor from the maker’s page; the family computer; 9 GB; the drive has 11 GB free": "a video editor from the maker’s page, for the family computer. It takes 9 GB, and the drive has 11 GB free.",
+    "afterward only 2 GB are free, too few for films and updates; who else uses the computer?": "Only 2 GB would stay free, too few for films and updates. Who else uses the computer?",
+    "an app to swap clothes with people nearby; your phone; wants your location all the time": "an app for swapping clothes with people nearby, on your phone, that wants your location all the time.",
+    "strangers and your location: not without a parent; a swap table at school does the same": "Strangers and your location call for a parent. A swap table at school does the same job.",
+    "a typing game from the official store; an old family laptop; last update four years ago": "a typing game from the official store, last updated four years ago, for an old family laptop.",
+    "nobody mends it any more; is there one that is looked after, or a web page?": "Nobody mends it any more. Is there a cared-for one, or a web page?"
+   }
+  }
+ },
+ "lines": {
+  "source": "The program is Drumbox, and its makers are at drumbox.example. Where does this offer come from? Tap one. Then tap the check mark.",
+  "source.m": "It comes from the maker, or from the device’s own official store.",
+  "source.z": "It may be the right program, but others could have added something.",
+  "source.u": "You did not look for it, but it came to you.",
+  "source.w4": "The address comes from the maker’s own manual.",
+  "source.w6": "On a school laptop, the school’s list is the official way.",
+  "source.w7": "The program asks its own makers.",
+  "source.w8": "It is the store of that system.",
+  "source.w9": "It is a paid place with another address.",
+  "source.w10": "The manager is an extra program of that page.",
+  "source.w11": "It is well meant, but old, and nobody knows where it has been.",
+  "source.w12": "The link comes from somebody you do not know.",
+  "source.w13": "A seller stands between you and the maker.",
+  "source.w14": "Somebody has changed the program and broken the makers’ rights.",
+  "source.w15": "The copy lies with that page, not with the maker.",
+  "source.w16": "Sharing the maker’s address is better than sharing a file.",
+  "source.w17": "A cooking page cannot know that.",
+  "source.w19": "Nobody can see that from outside, so hang up.",
+  "source.w20": "Hurry and noise are the trick, so close the browser.",
+  "source.w23": "Anybody can put up a sticker.",
+  "source.w24": "It is an advertisement dressed up as the system.",
+  "press.i1": "Why press the small button? Tap one. Then tap the check mark.",
+  "press.i1.why": "“Quick” often means with all the extras.",
+  "press.i2": "What do you do? Tap one. Then tap the check mark.",
+  "press.i2.why": "A box you can untick is not needed for the program.",
+  "press.i3": "What would help here? Tap one. Then tap the check mark.",
+  "press.i3.why": "Lines like this are made to be misread, so stop if unclear.",
+  "press.i4": "What does it need for drawing? Tap one. Then tap the check mark.",
+  "press.i4.why": "Refuse or choose another, though some features may ask later for good reason.",
+  "press.i5": "What is the best program here? Tap one. Then tap the check mark.",
+  "press.i5.why": "Before you install, check whether the device has it already.",
+  "press.i6": "Whom do you ask? Tap one. Then tap the check mark.",
+  "press.i6.why": "The owner decides, and a passed-round password is no permission.",
+  "press.i7": "What is right? Tap one. Then tap the check mark.",
+  "press.i7.why": "The question belongs to a step somebody started, so stop.",
+  "press.i8": "Which way does the system have? Tap one. Then tap the check mark.",
+  "press.i8.why": "This is Microsoft’s way, since an icon only opens the program.",
+  "press.i9": "What does Apple’s help page advise? Tap one. Then tap the check mark.",
+  "press.i9.why": "Without one you drag the app to the Trash, and data may remain.",
+  "press.i10": "What is usual? Tap one. Then tap the check mark.",
+  "press.i10.why": "Before removing it, check you can still open them and keep notes.",
+  "press.i11": "Does the payment stop? Tap one. Then tap the check mark.",
+  "press.i11.why": "Apple says deleting an app does not cancel it, so cancel it.",
+  "press.i12": "Where do you look first? Tap one. Then tap the check mark.",
+  "press.i12.why": "What does not run needs only room on the drive.",
+  "press.i13": "What now? Tap one. Then tap the check mark.",
+  "press.i13.why": "It may belong to the sound or to the guard program.",
+  "press.i14": "Does removing it help? Tap one. Then tap the check mark.",
+  "press.i14.why": "Running uses working memory, and being there uses room on the drive.",
+  "press.i15": "When is the web page enough? Tap one. Then tap the check mark.",
+  "press.i15.why": "With nothing installed, there is nothing to update or remove.",
+  "press.i16": "How do you remove it? Tap one. Then tap the check mark.",
+  "press.i16.why": "Nothing was installed here, so deleting the folder is right.",
+  "press.i17": "What speaks for the second? Tap one. Then tap the check mark.",
+  "press.i17.why": "A program nobody looks after keeps its holes.",
+  "press.i18": "What do the stars tell you? Tap one. Then tap the check mark.",
+  "press.i18.why": "Few, equal ratings all at once can be bought.",
+  "press.i19": "You want to draw with it. What is the point? Tap one. Then tap the check mark.",
+  "press.i19.why": "Pressing Agree says yes, and under 18 a parent decides with you.",
+  "press.i20": "Which question fits? Tap one. Then tap the check mark.",
+  "press.i20.why": "It may be a gift or a club, or it may collect data.",
+  "press.i21": "What has probably happened? Tap one. Then tap the check mark.",
+  "press.i21.why": "Tell the owner, who can remove it and reset the start page.",
+  "press.i22": "Which one helps you more? Tap one. Then tap the check mark.",
+  "press.i22.why": "At the source you get it unchanged, so check each letter.",
+  "press.i23": "What do you do first? Tap one. Then tap the check mark.",
+  "press.i23.why": "Closing without saving can cost you a text.",
+  "press.i24": "What is it? Tap one. Then tap the check mark.",
+  "press.i24.why": "A real check stays in the browser, so close and tell a grown-up.",
+  "source.x1": "You began at the maker’s address and ended in the device’s own store.",
+  "source.x2": "The store belongs to the device, and the makers’ name fits.",
+  "source.x3": "It may be the same file, but the magazine stands in between.",
+  "source.x4": "Nobody can say who put it there, or when.",
+  "source.x5": "You wanted to play, and the offer came by itself.",
+  "source.x6": "You did not order it, so nobody plugs it in."
+ }
+}

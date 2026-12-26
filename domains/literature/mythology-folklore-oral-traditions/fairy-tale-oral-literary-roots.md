@@ -24,66 +24,86 @@ status: draft
 # Fairy Tales: Oral Roots and Literary Evolution
 
 ## Core Idea
-Fairy tales emerge from oral folk traditions but were collected, edited, and published as literature from the 16th century onward. Oral fairy tales contain magic and reward virtue or punish vice, often exploring how individuals navigate danger and rise in status. Literary versions altered oral tales through selective emphasis, moralization, and stylization. Understanding fairy tales requires tracing the dynamic between oral transmission and literary adaptation.
+A fairy tale is a tale of wonder: magic happens, and nobody in the tale is surprised. Fairies are not needed. People told such tales aloud, writers wrote them, and each side took from the other. The best known collections are by Perrault, from 1697, and the Brothers Grimm, from 1812. The Grimms changed their tales from edition to edition.
 
 ## How It's Best Learned
-Collect oral and published versions of a single tale type and map how each version's emphasis and morality shift. Research how compilers selected, edited, and published tales.
+Work alone or with any partner.
+
+1. Take the tale “Little Red Riding Hood”.
+2. Read the version by Perrault, then the one by the Grimms, for example on the folktexts pages of D. L. Ashliman.
+3. Make a table. Who warns? Who acts? Who saves? How does it end?
+4. Add a third version from another country.
+5. Ask what each one wants from its listeners.
+6. Old versions can be cruel. Stop when you do not like what you read.
+
+If you are stuck, compare only the last paragraph of each.
 
 ## Common Misconceptions
-Grimm and Perrault tales are authentic folk traditions. (Both compilers heavily edited oral material; their versions are literary reconstructions.) Fairy tales are children's literature. (While now associated with children, fairy tales addressed mixed audiences and contained sophisticated social commentary.)
+- There is no one original of a tale that we can point to, only versions.
+- The Grimms did not write down farmers word for word. Many of their tellers were educated young women, and the brothers rewrote the texts.
+- Were fairy tales made for children only? At first adults listened and read too.
+- A tale may be much older than its first print.
+- Most fairy tales have no fairy at all.
 
 ## Questions
 
 ```yaml
-- question: "Fairy tales emerge from oral folk traditions but differ from their oral origins because:"
+- question: "How does “Little Red Riding Hood” end in Perrault’s book of 1697?"
   type: multiple-choice
   options:
-    - "They were translated into different languages"
-    - "They were collected, edited, and published as literature, modifying structure, morality, and content from oral versions"
-    - "Oral fairy tales contained no magic or supernatural elements"
-    - "Modern versions are identical to ancient oral versions"
-  answer: 1
-  explanation: "Literary publication transformed fairy tales. Oral versions were adapted for print audiences; morality was shifted; structure was standardized. The Grimm Brothers and Perrault edited tales they collected, creating the literary versions we know. Understanding fairy tales requires acknowledging this transformation from oral to literary."
+    - "A huntsman comes and frees her"
+    - "She runs home thanks to a trick"
+    - "The wolf wins, and a rhyme warns"
+    - "The wolf is sorry and lets her go"
+  answer: 2
+  explanation: "The huntsman is in the Grimms’ version; the trick is in a French telling written down about 1870."
 
-- question: "In oral fairy tales, magic and supernatural reward typically function to:"
+- question: "A tale was first printed in 1634. What do you know about its age?"
   type: multiple-choice
   options:
-    - "Provide scientifically accurate explanations of natural phenomena"
-    - "Illustrate reward for virtue and punishment for vice within the narrative logic"
-    - "Entertain without any moral or pedagogical function"
-    - "Obscure the tale's actual meaning"
-  answer: 1
-  explanation: "Oral fairy tales use magic to enforce moral outcomes. The virtuous are rewarded supernaturally; the wicked are punished. This magical enforcement of morality distinguishes fairy tales from realistic fiction and makes them pedagogical."
+    - "It is at least that old"
+    - "It was made up that year"
+    - "It is as old as its writer"
+    - "It comes from the Stone Age"
+  answer: 0
+  explanation: "Print shows that it was there by then; people may have told it long before."
 
-- question: "Fairy tales in their oral form and their published literary form are essentially identical narratives."
-  type: true-false
-  answer: false
-  explanation: "Literary publication significantly modified oral tales. Editors shaped structure, emphasized morality, and altered content for print audiences. Published versions differ substantially from oral originals."
-
-- question: "Magic and supernatural elements in fairy tales serve to reward virtue and punish vice within the narrative logic."
+- question: "The Brothers Grimm changed their tales between the first edition and the last."
   type: true-false
   answer: true
-  explanation: "In many fairy tales, magical help and good fortune come to characters who are kind, patient or clever, while cruelty and greed bring magical punishment. Magic is the means by which the story delivers its moral outcome, though not every tale uses it this way."
+  explanation: "For example, the cruel mother of Snow White became a stepmother."
 
-- question: "Explain the significance of the transition from oral fairy tales to published literary versions. How did this transformation change the tales?"
+- question: "Tales went only from mouth to book, never from book to mouth."
+  type: true-false
+  answer: false
+  explanation: "Printed tales were read aloud and told on; the Grimms’ tellers knew French books."
+
+- question: "What does the tale gain and what does it lose when a huntsman saves Little Red Riding Hood?"
   type: short-answer
-  answer: "Oral tales were adapted for publication: structure was standardized, morality was made more explicit, content was modified for print audiences. Editors shaped the tales. This is why modern versions differ from oral originals. Understanding fairy tales requires recognizing that published versions are literary reconstructions, not unmediated transmissions."
-  explanation: "Published fairy tales are artifacts of literary editing, reflecting publication-era values and editorial decisions."
+  answer: "It gains a rescue and a sense that help comes; it loses the girl who helps herself."
+  explanation: "A good answer names both and points to a version."
 ```
 
 ## Explainer
 
 
-Fairy tales emerge from oral folk traditions but the fairy tales we know are literary versions shaped by editing and publication. The Grimm Brothers collected and published German oral tales; Perrault published French tales. These published versions differ significantly from their oral origins.
+Do you know how “Little Red Riding Hood” ends? It depends on whom you ask.
 
-Oral fairy tales are structured around magic and supernatural reward. Virtue is rewarded supernaturally; vice is punished. This magical enforcement of morality makes fairy tales pedagogical—teaching moral principles through narrative that transcends realistic causation.
+A fairy tale is a tale of wonder. The name comes from the French writer Marie-Catherine d’Aulnoy, who spoke of “contes de fées”, tales of fairies, in 1697. But most have no fairy.
 
-Literary publication transformed oral tales. Editors standardized structure, emphasized moral lessons, modified content for print audiences, and removed elements considered inappropriate. Modern fairy tales are literary reconstructions, not unmediated folklore.
+**The books.** Straparola wrote in Italy about 1550 and Basile in Naples in the 1630s. Perrault’s book came out in Paris in 1697. The Brothers Grimm printed theirs in Germany from 1812, with a last edition in 1857.
 
-The distinction matters for analysis. Understanding fairy tales requires recognizing both their folk origins and their literary transformation.
+**Worked example: one tale, three versions.**
 
-The literary history starts well before the Grimms. In sixteenth-century Venice, Giovan Francesco Straparola included magic tales in his story collection *The Pleasant Nights*. Giambattista Basile's Neapolitan collection, published in the 1630s, contains early literary versions of tales such as Cinderella. Perrault's *Histoires ou contes du temps passé* appeared in 1697. The Grimms' *Children's and Household Tales* followed in 1812 and went through seven editions by 1857. Across those editions Wilhelm Grimm smoothed the style, added moral and Christian touches, and toned down sexual content. In the first edition, Rapunzel's remark that her clothes have grown tight reveals a pregnancy; later editions removed it.
+1. Perrault, 1697: the wolf wins. A rhyme warns of smooth talkers. It was written for elegant readers.
+2. The Grimms, 1812: a huntsman saves the girl. She will never leave the path again. It was a book for the household and for scholars. Later editions were shaped more and more for children.
+3. A telling from France, written down about 1870: she says she must go outside. The wolf, here a “bzou” (a werewolf), ties a thread to her. She ties it to a plum tree and runs home.
+4. What stays? The girl, the wolf and the grandmother.
+5. What changes? Who is clever, who saves, and what you should learn.
+6. What do we not know? Which is oldest. The third was written down last, but it may be older than Perrault.
 
-Little Red Riding Hood shows these layers side by side. In French oral versions recorded from the late nineteenth century onward, often called "The Story of Grandmother," the wolf tricks the girl into eating her grandmother's flesh, but she escapes by her own wit. Perrault's version ends with the wolf eating the girl, followed by a verse moral warning young women about smooth-talking "wolves." The Grimms added a huntsman who cuts the wolf open and rescues the girl and her grandmother. Because the oral versions were written down long after Perrault, scholars debate how far they preserve older tradition. Even so, the comparison shows one plot carrying three different lessons.
+**Mouth and book.** Tales were told, printed, read aloud and told again. The Grimms’ tellers were often educated young women, some from families with French forebears. So French books may have come into German tales.
 
-The traffic also ran the other way. Printed tales circulated in cheap editions and were retold aloud, so some "oral" versions that collectors later recorded already show the influence of print. Tracing a fairy tale means following this back-and-forth rather than searching for one pure original.
+**The Grimms as editors.** Snow White’s cruel mother became a stepmother. Some punishments grew harsher. “Puss in Boots” was dropped as too French.
+
+**How old are the tales?** Some studies compare hundreds of versions by computer and guess thousands of years. Others say that much came from books. The question is open.

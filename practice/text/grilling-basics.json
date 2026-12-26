@@ -1,0 +1,139 @@
+{
+ "title": "Grilling basics",
+ "intro": "You are learning, on paper, where a grill may stand and how food on it gets done safely.",
+ "errors": {
+  "brings-it-under-a-roof": {
+   "means": "You may think that an open door is enough air.",
+   "next": "Tell yourself: 10 feet from any building, nothing above."
+  },
+  "forgets-the-raw-plate": {
+   "means": "You may think fire cleans all.",
+   "next": "Follow the raw juice with your finger on the plan."
+  },
+  "one-heat-for-all": {
+   "means": "You may think grilling is only high heat.",
+   "next": "Ask yourself: is it done inside before it is black outside?"
+  },
+  "too-careful": {
+   "means": "You may see only the danger.",
+   "next": "Ask yourself: how thick is it?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "hot-side-cool-side": {
+   "title": "Hot side, cool side",
+   "about": "This checks that you can plan where on the grill a food should cook."
+  },
+  "grill-inspector": {
+   "title": "Grill inspector",
+   "about": "This checks that you can spot an unsafe place, unsafe food handling or an unsafe cook."
+  },
+  "plan-the-yard": {
+   "title": "Plan the yard",
+   "materials": "Paper, a ruler and a pencil",
+   "setup": "Plan this one:\n{yard}",
+   "say": "Draw it to scale. Where does the grill stand, where do people sit, where do small ones play? Mark the way of the raw food in red and of the cooked food in blue. Do they cross? Who stays at the grill the whole time? What is the plan if it rains? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If the grill stands 10 feet from everything:",
+     "means": "You used the main rule.",
+     "next": "Now look up: is there a branch or a roof?"
+    },
+    {
+     "see": "If red and blue cross:",
+     "means": "Raw juice meets cooked food there.",
+     "next": "Second plate, second tongs."
+    },
+    {
+     "see": "If your rain plan is the garage:",
+     "means": "People have died that way: the gas has no smell.",
+     "next": "A grown-up cooks inside on the stove, or you all wait for another day."
+    },
+    {
+     "see": "If you gave yourself a job at the grill:",
+     "means": "Your jobs are the plan, the cold food and the table.",
+     "next": "A grown-up works at the fire."
+    }
+   ],
+   "safety": "Paper only. Nobody goes near a grill for this.",
+   "values": {
+    "a yard of 40 by 30 feet, house on one side, a shed, a tree with low branches, six guests, two toddlers": "A yard of 40 by 30 feet, house on one side, a shed, a tree with low branches, six guests, two toddlers.",
+    "grill at least 10 feet from house and shed, not under the tree; play corner on the far side; table between": "Grill at least 10 feet from house and shed, not under the tree.\nPlay corner on the far side.\nTable between.",
+    "a park with tables, trees and a fixed grill, eight guests, a cooler, no tap": "A park with tables, trees and a fixed grill, eight guests, a cooler, no tap.",
+    "two coolers, one for raw meat; hand wipes and water in a can; clean plate packed on top": "Two coolers, one for raw meat.\nHand wipes and water in a can.\nClean plate packed on top.",
+    "a flat with a roofed balcony, four guests, a small charcoal grill": "A flat with a roofed balcony, four guests, a small charcoal grill.",
+    "no grill here: a roof and walls hold gas and heat; oven or pan inside with a grown-up, or a public grill place": "No grill here: a roof and walls hold gas and heat.\nOven or pan inside with a grown-up, or a public grill place.",
+    "a yard at 96°F, ten guests, chicken, corn, potato salad, a guest who eats no meat": "A yard at 96°F, ten guests, chicken, corn, potato salad, a guest who eats no meat.",
+    "cold food on ice, one hour at most; corn on a clean grate or foil before the chicken; own tongs": "Cold food on ice, one hour at most.\nCorn on a clean grate or foil before the chicken.\nOwn tongs."
+   }
+  },
+  "explain-the-two-zones": {
+   "title": "Two lines over time",
+   "materials": "Paper and a pencil",
+   "setup": "This is a cook’s log:\n{log}",
+   "say": "Draw two lines over time, one for outside and one for inside. When is the food safe, and when is it burnt? Do the lines leave a gap in which it is good? What does the cool side do to the two lines? Write two sentences for the cook. Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your two lines run apart:",
+     "means": "That is the trouble with thick food.",
+     "next": "Show how the cool side brings them together."
+    },
+    {
+     "see": "If you called it done because it is black:",
+     "means": "Color is the outside.",
+     "next": "Look at the inside line and at the number."
+    },
+    {
+     "see": "If you would only lower the flame:",
+     "means": "It works, but then nothing browns.",
+     "next": "Two zones give both."
+    },
+    {
+     "see": "If you eat no meat:",
+     "means": "Take a thick slab of squash: brown outside, hard inside.",
+     "next": "The lines look the same."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "chicken thigh over the hot side: after 5 minutes brown and 70°F inside; after 15 minutes black and 120°F inside": "Chicken thigh over the hot side: after 5 minutes brown and 70°F inside.\nAfter 15 minutes black and 120°F inside.",
+    "the outside runs ahead; after browning it belongs on the cool side, lid shut, until 165°F": "The outside runs ahead.\nAfter browning it belongs on the cool side, lid shut, until 165°F (74°C).",
+    "thin zucchini on the cool side: after 5 minutes pale; after 15 minutes limp and gray": "Thin zucchini on the cool side: after 5 minutes pale.\nAfter 15 minutes limp and gray.",
+    "it is thin: the hot side browns it before it goes limp": "It is thin: the hot side browns it before it goes limp.",
+    "a thick chop, hot side 3 minutes a turn, then cool side with lid: 12 minutes later 146°F, brown": "A thick chop, hot side 3 minutes a turn, then cool side with lid: 12 minutes later 146°F, brown.",
+    "just right: color first, then the middle; 145°F and 3 minutes of rest": "Just right: color first, then the middle.\n145°F (63°C) and 3 minutes of rest.",
+    "chicken with sweet sauce over the hot side: black after 4 minutes, 60°F inside": "Chicken with sweet sauce over the hot side: black after 4 minutes, 60°F inside.",
+    "sugar burns early; cool side first, sauce at the end": "Sugar burns early.\nCool side first, sauce at the end."
+   }
+  }
+ },
+ "lines": {
+  "zone": "A grill has a hot side and a cooler side with a lid. What is the cook’s plan for this food? Tap one. Then tap the check mark.",
+  "inspect": "You read a report about a barbecue. What must change? Tap one. Then tap the check mark.",
+  "zone.h": "It is thin or tender, so the middle is done before the outside burns.",
+  "zone.t": "It is thick: over strong heat alone it would be black outside and raw inside.",
+  "zone.k": "It needs long, or it would burn, melt or dry out over strong heat.",
+  "zone.w1": "It is browned first, then it softens inside where it is cooler.",
+  "zone.w2": "Sugar burns before the chicken is done. Other cooks add the sauce at the very end.",
+  "inspect.o": "A grill needs open air on all sides, at least 10 feet (3 meters) from any building: its gas can kill, and its heat can set things on fire.",
+  "inspect.g": "Raw juices, or hours in the warm, bring germs to food that nobody cooks again.",
+  "inspect.w": "A grown-up stays with a hot grill, and nobody else comes near. It stays hot long after the meal.",
+  "inspect.n": "The place, the food and the people are as they should be.",
+  "inspect.w1": "An open garage door does not let enough of the gas out.",
+  "inspect.w2": "Open windows are not enough. Carbon monoxide has no smell.",
+  "inspect.w3": "Charcoal gives off carbon monoxide as long as it glows, and the gas can kill people in their sleep.",
+  "inspect.w4": "Coals give off carbon monoxide until they are quite cold.",
+  "inspect.w5": "Above 90°F (32°C) the limit is one hour.",
+  "inspect.w6": "Half-cooked meat stays warm for hours. Food cooked in two steps goes straight from one step to the next.",
+  "inspect.w7": "Ground beef needs 160°F (71°C). Brown proves nothing.",
+  "inspect.w8": "Poultry needs 165°F (74°C).",
+  "inspect.w9": "The flame can jump back along the stream.",
+  "inspect.w10": "Gas collects under a shut lid and can blow up.",
+  "inspect.w11": "Water makes burning fat spray. The grown-up shuts the lid and the burners if that is safe.",
+  "inspect.w12": "Coals can glow inside the ash overnight and longer: a grown-up leaves them two days."
+ }
+}

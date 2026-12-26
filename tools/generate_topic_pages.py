@@ -701,7 +701,8 @@ def copy_practice():
         return
     import shutil
     dst = OUTPUT_DIR / "practice"
-    for rel in ("index.html", "runner.js", "engine/generators.js", "engine/numbers.js", "engine/drawings.js", "engine/charts.js"):
+    for rel in ("index.html", "runner.js", "engine/generators.js", "engine/numbers.js", "engine/drawings.js", "engine/charts.js",
+                "engine/algebra.js", "engine/equations.js", "engine/figures.js", "engine/geometry.js", "engine/faces.js"):
         (dst / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(PRACTICE_DIR / rel, dst / rel)
     ready = {f.name for f in (PRACTICE_DIR / "specs").glob("*.json")} & {f.name for f in (PRACTICE_DIR / "text").glob("*.json")}

@@ -22,47 +22,71 @@ status: validated
 # Audience and Purpose in Writing
 
 ## Core Idea
-Every piece of writing exists within a rhetorical situation defined by its audience (who will read it), purpose (what the writer wants to accomplish), and context (when, where, and why the text is produced). Skilled writers adjust tone, diction, evidence, and structure based on who they are addressing and what they need that audience to think, feel, or do. Ignoring audience leads to writing that is technically correct but rhetorically ineffective.
+Before you write, ask two questions: Who will read this? What should they know, feel or do when they have finished?
+The answers decide which words you use, what you explain and what comes first.
+Readers differ in what they know and care about, not only in age.
+A correct text can still fail if your reader does not know what to do.
 
 ## How It's Best Learned
-Practice by rewriting the same short message for two very different audiences — a peer versus a school administrator, for example — and comparing the changes in word choice, formality, and detail. Annotating published texts to identify the intended audience and stated or implied purpose builds analytical habit.
+1. Write the name of one reader at the top of your sheet.
+2. Answer three questions. What do they know already? What do they care about? What should they do?
+3. Say or sign your message, as if this reader sat in front of you. Then write down what you said.
+4. Read it as this reader. Where would you have to ask back?
+5. Write the same message for a very different reader, such as a small child instead of a grown-up.
+6. Compare the two. Look at the words, the order and the facts that you explain.
+
+If you are stuck, begin with “I want you to know that ...” and cross out these words later. A partner can read your message and tell you what they understood.
 
 ## Common Misconceptions
-- Audience is only about age or reading level; in reality it includes values, prior knowledge, and stake in the topic.
-- Purpose is always obvious; often a text has a primary purpose (inform) and a secondary one (persuade) operating simultaneously.
+- “Audience just means how old the readers are.” It also means what they know, want and expect.
+- “A text has one aim.” A package can inform you and also sell to you.
+- “Long words make me sound clever.” A reader who has to look them up stops reading.
+- Your own gaps are hard to see. You know what is missing, so your eye jumps over it. Ask a reader.
 
 ## Questions
 
 ```yaml
-- question: "A student writes a complaint about cafeteria food. They use slang, make jokes, and assume the reader already knows the specific problems. Their teacher says the writing is technically correct but ineffective. What is the most likely cause?"
+- question: "A note to a new neighbor says: “Put the bins out as usual.” What is the problem?"
   type: multiple-choice
   options:
-    - "The student used too many paragraphs"
-    - "The student ignored their audience — the complaint is written for peers but would go to an administrator who expects formal, specific language"
-    - "The student's purpose was unclear because complaints should always be informal"
-    - "The student wrote too much detail about the food itself"
+    - "The word “bins” is too hard."
+    - "A newcomer does not know what is usual."
+    - "The note is not polite enough."
+    - "A note should have three sentences."
   answer: 1
-  explanation: "Rhetorical effectiveness depends on matching tone, diction, and evidence to the actual audience. A school administrator expects formal register, specific evidence, and a clear request — not in-jokes and assumptions of shared frustration. The writing may be grammatically correct, but rhetoric is about achieving an effect on a reader, and that requires knowing who the reader is."
+  explanation: "The words and the tone are fine. A fact is missing: which bin, and which day? A newcomer cannot know what is usual."
 
-- question: "A text generally has exactly one purpose; if its primary purpose is to inform, it cannot also be persuading the reader."
+- question: "A text can inform you and try to win you over at the same time."
   type: true-false
-  answer: false
-  explanation: "Texts routinely carry multiple simultaneous purposes. A news article may primarily inform readers about a policy but simultaneously frame the issue in a way that shapes opinion (implicit persuasion). A nature documentary informs and entertains at once. Recognizing layered purposes is essential for both writing effectively (designing your text to accomplish what you actually want) and reading critically (identifying purposes the author may not have stated)."
+  answer: true
+  explanation: "It can. A package tells you what is inside and also why you should like it."
 
-- question: "A writer is preparing a report on climate change, one version for a scientific journal and one for a general-audience magazine. What specific changes should they make, and why does audience require these changes?"
+- question: "You want to explain a card game to a child of six and to a grown-up who plays often. Name two things that you would change, and one that stays the same."
   type: short-answer
-  answer: "For the scientific journal: use technical terminology, cite primary research, assume statistical literacy, and focus on methodology and findings. For the magazine: define key terms, use analogies, foreground real-world implications rather than data, and adopt a more narrative structure. Audience includes prior knowledge, values, and stake in the topic — a general reader needs different scaffolding than an expert, and the same evidence that convinces a scientist may alienate or confuse a non-specialist."
-  explanation: "This question tests the full scope of audience analysis beyond surface-level adjustments. Audience is not just about reading level — it includes what the reader already knows, what they care about, and what kind of evidence they find credible. Effective writers anticipate these dimensions and make deliberate choices at the level of word choice, structure, and evidence selection."
+  answer: "For the child, show the game with open cards and use short sentences without special terms. For the grown-up, say only what differs from games they know. The rules themselves stay the same."
+  explanation: "The facts are the core. Your words, your order and your examples follow the reader."
 ```
 
 ## Explainer
 
-Every act of writing is also an act of communication — and communication always happens between a specific writer and a specific reader, in a specific situation, for a specific reason. When we talk about the **rhetorical situation**, we mean precisely this constellation of factors: Who is writing? To whom? For what purpose? In what context? These questions are not just background; they are the primary constraints that shape every effective writing decision.
+Two notes hang on a door. One says “Back in 5.” The other says “The office is closed until 2 p.m.; please use the box.” Both say that nobody is here. Each fits another reader.
 
-**Audience** is the most consequential factor. It is tempting to think of audience as simply a matter of reading level — younger readers get shorter sentences, experts get jargon. But audience analysis runs much deeper. Your audience brings values, prior knowledge, assumptions, and a stake (or lack of stake) in the topic you are addressing. A parent reading about school policy is not just a "general reader" — they have a specific interest and emotional investment. A scientist reading a research paper shares technical vocabulary with the author and expects citations and hedged claims. Writing that ignores these dimensions may be grammatically perfect and still fail to persuade, inform, or connect. Rhetorically ineffective writing is, by definition, failed writing.
+**Question 1: Who reads this?** Your audience is the people who read your text. Ask what they know, what they care about and what they expect.
 
-**Purpose** is what you want your writing to accomplish. The most common purposes are to inform, to persuade, to analyze, or to entertain — but real texts rarely serve only one. A college essay informs an admissions committee about your background, but its deeper purpose is to persuade them to admit you. A piece of political journalism may inform readers about a legislative vote while simultaneously framing the issue in a way that nudges opinion. Being clear about your own purpose — including any secondary purposes — helps you make consistent decisions about what to include, what to emphasize, and what to leave out.
+**Question 2: What should happen?** Your purpose is your aim. Should the reader know something, feel something or do something? A text can have two aims at once.
 
-A useful practice is to write the same message twice for two very different audiences. Imagine you want to ask for an extension on an assignment. Written to a close friend (as a text message), the request is casual, brief, and assumes goodwill. Written to a professor (as an email), the same request shifts in register, length, formality, and the kind of reasoning you provide. The underlying request is identical; the rhetorical execution is entirely different. This exercise makes visible how much of writing is audience-driven adjustment rather than content generation.
+**A worked example.** Your chess club needs a new room.
 
-As you move into more advanced rhetorical analysis, you will encounter the idea that the relationship between writer, audience, and purpose is not static — audiences can be constructed (called "invoked") through the choices a text makes, rather than simply described in advance. For now, the foundation is this: before you write a single sentence, ask yourself who will read this and what you need them to think, feel, or do when they are done. Every other decision — word choice, structure, evidence, tone — flows from those two questions.
+Reader 1 is the members. They know the club, so two lines are enough:
+“We lose our room in June. Any ideas?”
+
+Reader 2 is a librarian. What does she know? Nothing about your club. What does she care about? Quiet, order and visitors. What should she do? Offer room 3 on Fridays. So you write:
+“Could our chess club use room 3 on Fridays from four to five? We are twelve people and play in silence.”
+
+Compare the two. The core is the same: we need a room. The order, the facts and the greeting differ.
+
+**Gaps.** You know your own story, so you do not see what is missing. The writing center of the University of North Carolina advises you to let somebody read your draft. A draft is a first try. If your reader asks many simple questions, explain more. If they look bored, explain less.
+
+**Tone.** Tone is how your words sound to the reader. Read your text aloud as if a stranger said it to you.
+
+**What stays.** The facts do not change. You may choose other words for another reader, but not another truth.

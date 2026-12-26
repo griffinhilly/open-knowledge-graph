@@ -1,0 +1,834 @@
+{
+ "topic": "meat-and-protein-doneness",
+ "learner": "self",
+ "understand": {
+  "numbers": "safe inside temperatures, food thermometer in the thickest part, away from bone, while the food is still on the heat: poultry, also ground, 165°F (74°C); leftovers and casseroles 165°F (74°C); ground beef and pork 160°F (71°C); egg dishes 160°F (71°C); fish 145°F (63°C) or until it is opaque and flakes; whole cuts of beef, pork, veal and lamb 145°F (63°C), then 3 minutes of rest",
+  "why": "on one whole piece the germs sit outside; grinding mixes them in; stuffing, rolling or needles carry them inside",
+  "before": "the number is read while the meat is still on the heat; the later rise does not count for safety",
+  "taste": "above the safe number, how done it should be is a matter of taste",
+  "plants": "eggs, fish and plant foods have their own signs and numbers; no meat is needed to learn this"
+ },
+ "can": {
+  "number": {
+   "claim": "recognize",
+   "does": "finds the safe number for a food and knows why"
+  },
+  "now": {
+   "claim": "transfer",
+   "does": "reads a report from the stove and says what the cook does next"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains with a drawing why ground meat needs more heat than a whole cut"
+  },
+  "repair": {
+   "claim": "transfer",
+   "does": "finds the unsafe line in a recipe and writes it anew"
+  }
+ },
+ "errors": {
+  "whole-for-ground": {
+   "looks": "treats ground meat like a whole cut",
+   "suggests": "may think of the kind of animal only",
+   "next": "ask: where are the outside germs now?"
+  },
+  "forgets-the-bird": {
+   "looks": "gives poultry the number for red meat",
+   "suggests": "may go by whole or ground only",
+   "next": "ask first: is it a bird?"
+  },
+  "too-strict": {
+   "looks": "asks for more heat than needed",
+   "suggests": "may use the highest number for all",
+   "next": "fine for safety; now find the number that is enough"
+  },
+  "counts-the-rise": {
+   "looks": "counts on the heat that comes later",
+   "suggests": "may have learned about carryover in cooking tips",
+   "next": "say: the number counts while it is still on the heat"
+  },
+  "trusts-the-look": {
+   "looks": "goes by color, juice or feel",
+   "suggests": "may have seen cooks do it",
+   "next": "ask: what does the thermometer say?"
+  },
+  "misreads-the-spot": {
+   "looks": "misses that the tip was in the wrong place",
+   "suggests": "may trust any number",
+   "next": "ask: where did the tip sit?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-number",
+   "can": "number",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "number",
+    "groups": {
+     "a": "145°F (63°C)",
+     "b": "160°F (71°C)",
+     "c": "165°F (74°C)"
+    },
+    "items": [
+     {
+      "t": "beef steak, one whole piece",
+      "g": "a",
+      "e": {
+       "b": "too-strict",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "pork chop",
+      "g": "a",
+      "e": {
+       "b": "too-strict",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "leg of lamb",
+      "g": "a",
+      "e": {
+       "b": "too-strict",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "veal cutlet, not ground",
+      "g": "a",
+      "e": {
+       "b": "too-strict",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "beef roast, one piece",
+      "g": "a",
+      "e": {
+       "b": "too-strict",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "pork tenderloin",
+      "g": "a",
+      "e": {
+       "b": "too-strict",
+       "c": "too-strict"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "salmon fillet",
+      "g": "a",
+      "e": {
+       "b": "too-strict",
+       "c": "too-strict"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "cod in a paper parcel",
+      "g": "a",
+      "e": {
+       "b": "too-strict",
+       "c": "too-strict"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "lamb chops",
+      "g": "a",
+      "e": {
+       "b": "too-strict",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "trout, whole",
+      "g": "a",
+      "e": {
+       "b": "too-strict",
+       "c": "too-strict"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "fresh ham, raw, one piece",
+      "g": "a",
+      "e": {
+       "b": "too-strict",
+       "c": "too-strict"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "beef burger",
+      "g": "b",
+      "e": {
+       "a": "whole-for-ground",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "lamb kebab made of ground meat",
+      "g": "b",
+      "e": {
+       "a": "whole-for-ground",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "pork meatballs",
+      "g": "b",
+      "e": {
+       "a": "whole-for-ground",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "fresh pork sausage",
+      "g": "b",
+      "e": {
+       "a": "whole-for-ground",
+       "c": "too-strict"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "meat loaf of beef and pork",
+      "g": "b",
+      "e": {
+       "a": "whole-for-ground",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "ground beef for tacos",
+      "g": "b",
+      "e": {
+       "a": "whole-for-ground",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "frittata, a baked omelet, with vegetables",
+      "g": "b",
+      "e": {
+       "a": "whole-for-ground",
+       "c": "too-strict"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "veal patties, ground",
+      "g": "b",
+      "e": {
+       "a": "whole-for-ground",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "quiche with spinach",
+      "g": "b",
+      "e": {
+       "a": "whole-for-ground",
+       "c": "too-strict"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "French toast",
+      "g": "b",
+      "e": {
+       "a": "whole-for-ground",
+       "c": "too-strict"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "beef kofta, ground and spiced",
+      "g": "b",
+      "e": {
+       "a": "whole-for-ground",
+       "c": "too-strict"
+      }
+     },
+     {
+      "t": "chicken breast",
+      "g": "c",
+      "e": {
+       "a": "forgets-the-bird",
+       "b": "forgets-the-bird"
+      }
+     },
+     {
+      "t": "turkey burger",
+      "g": "c",
+      "e": {
+       "a": "forgets-the-bird",
+       "b": "forgets-the-bird"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "duck leg",
+      "g": "c",
+      "e": {
+       "a": "forgets-the-bird",
+       "b": "forgets-the-bird"
+      }
+     },
+     {
+      "t": "whole roast chicken",
+      "g": "c",
+      "e": {
+       "a": "forgets-the-bird",
+       "b": "forgets-the-bird"
+      }
+     },
+     {
+      "t": "chicken sausage",
+      "g": "c",
+      "e": {
+       "a": "forgets-the-bird",
+       "b": "forgets-the-bird"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "leftover beef stew",
+      "g": "c",
+      "e": {
+       "a": "forgets-the-bird",
+       "b": "forgets-the-bird"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "stuffing from inside a turkey",
+      "g": "c",
+      "e": {
+       "a": "forgets-the-bird",
+       "b": "forgets-the-bird"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "goose breast",
+      "g": "c",
+      "e": {
+       "a": "forgets-the-bird",
+       "b": "forgets-the-bird"
+      }
+     },
+     {
+      "t": "chicken nuggets, raw inside",
+      "g": "c",
+      "e": {
+       "a": "forgets-the-bird",
+       "b": "forgets-the-bird"
+      }
+     },
+     {
+      "t": "leftover vegetable lasagna",
+      "g": "c",
+      "e": {
+       "a": "forgets-the-bird",
+       "b": "forgets-the-bird"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "tuna noodle casserole",
+      "g": "c",
+      "e": {
+       "a": "forgets-the-bird",
+       "b": "forgets-the-bird"
+      },
+      "w": "w15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-now",
+   "can": "now",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "now",
+    "groups": {
+     "e": "ready: serve it, after 3 minutes of rest for a whole cut",
+     "m": "leave it on the heat and measure again",
+     "r": "measure once more, in the right way"
+    },
+    "items": [
+     {
+      "t": "Chicken thigh: 167°F in the thickest part. A little pink shows at the bone.",
+      "g": "e",
+      "e": {
+       "m": "too-strict",
+       "r": "too-strict"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Pork loin: 147°F in the middle, over the heat. The slice will be rosy.",
+      "g": "e",
+      "e": {
+       "m": "too-strict",
+       "r": "too-strict"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Beef burger: 162°F, the tip pushed in from the side.",
+      "g": "e",
+      "e": {
+       "m": "too-strict",
+       "r": "too-strict"
+      }
+     },
+     {
+      "t": "Lamb leg: 152°F in three places.",
+      "g": "e",
+      "e": {
+       "m": "too-strict",
+       "r": "too-strict"
+      }
+     },
+     {
+      "t": "Turkey patties: 165°F, each one measured.",
+      "g": "e",
+      "e": {
+       "m": "too-strict",
+       "r": "too-strict"
+      }
+     },
+     {
+      "t": "Cod: it flakes, is opaque all through, and reads 146°F.",
+      "g": "e",
+      "e": {
+       "m": "too-strict",
+       "r": "too-strict"
+      }
+     },
+     {
+      "t": "Beef roast: 150°F in the middle, away from the bone.",
+      "g": "e",
+      "e": {
+       "m": "too-strict",
+       "r": "too-strict"
+      }
+     },
+     {
+      "t": "Meatballs of pork: 161°F in the biggest one.",
+      "g": "e",
+      "e": {
+       "m": "too-strict",
+       "r": "too-strict"
+      }
+     },
+     {
+      "t": "Duck breast: 166°F, still juicy.",
+      "g": "e",
+      "e": {
+       "m": "too-strict",
+       "r": "too-strict"
+      }
+     },
+     {
+      "t": "Leftover chicken curry: stirred, 168°F in the middle and at the edge.",
+      "g": "e",
+      "e": {
+       "m": "too-strict",
+       "r": "too-strict"
+      }
+     },
+     {
+      "t": "Quiche: 163°F in the center.",
+      "g": "e",
+      "e": {
+       "m": "too-strict",
+       "r": "too-strict"
+      }
+     },
+     {
+      "t": "Chicken breast: 161°F. The recipe says: it will rise 5 degrees while it rests.",
+      "g": "m",
+      "e": {
+       "e": "counts-the-rise",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "Beef burger: 155°F, brown to the middle.",
+      "g": "m",
+      "e": {
+       "e": "counts-the-rise",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "Turkey patties: 160°F. Beef patties beside them were done at that number.",
+      "g": "m",
+      "e": {
+       "e": "counts-the-rise",
+       "r": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Pork loin: 139°F, five minutes before dinner.",
+      "g": "m",
+      "e": {
+       "e": "counts-the-rise",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "Meat loaf: 146°F in the center, the crust is dark.",
+      "g": "m",
+      "e": {
+       "e": "counts-the-rise",
+       "r": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Whole chicken: 170°F in the breast, 156°F in the thigh.",
+      "g": "m",
+      "e": {
+       "e": "counts-the-rise",
+       "r": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Leftover rice and beans: 130°F in the middle, bubbling at the edge.",
+      "g": "m",
+      "e": {
+       "e": "counts-the-rise",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "Lamb kofta: 149°F, firm to the touch.",
+      "g": "m",
+      "e": {
+       "e": "counts-the-rise",
+       "r": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Salmon: 128°F, glassy in the middle.",
+      "g": "m",
+      "e": {
+       "e": "counts-the-rise",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "Quiche: 148°F, golden on top.",
+      "g": "m",
+      "e": {
+       "e": "counts-the-rise",
+       "r": "wrong-group"
+      }
+     },
+     {
+      "t": "Chicken sausages: 160°F, browned on all sides.",
+      "g": "m",
+      "e": {
+       "e": "counts-the-rise",
+       "r": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Chicken leg: 171°F, the tip rests on the bone.",
+      "g": "r",
+      "e": {
+       "e": "trusts-the-look",
+       "m": "misreads-the-spot"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Steak: “It feels like the ball of my thumb.”",
+      "g": "r",
+      "e": {
+       "e": "trusts-the-look",
+       "m": "misreads-the-spot"
+      }
+     },
+     {
+      "t": "Burger: the tip went in from the top and out at the bottom onto the pan.",
+      "g": "r",
+      "e": {
+       "e": "trusts-the-look",
+       "m": "misreads-the-spot"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Whole chicken: the juice runs clear.",
+      "g": "r",
+      "e": {
+       "e": "trusts-the-look",
+       "m": "misreads-the-spot"
+      }
+     },
+     {
+      "t": "Pork chop: the cook cut it open and looked.",
+      "g": "r",
+      "e": {
+       "e": "trusts-the-look",
+       "m": "misreads-the-spot"
+      }
+     },
+     {
+      "t": "Roast: 158°F, just under the crust.",
+      "g": "r",
+      "e": {
+       "e": "trusts-the-look",
+       "m": "misreads-the-spot"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Meatballs: the smallest one was measured, 160°F.",
+      "g": "r",
+      "e": {
+       "e": "trusts-the-look",
+       "m": "misreads-the-spot"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Turkey: the little button in the breast has popped up.",
+      "g": "r",
+      "e": {
+       "e": "trusts-the-look",
+       "m": "misreads-the-spot"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Lamb leg: the recipe’s time is over.",
+      "g": "r",
+      "e": {
+       "e": "trusts-the-look",
+       "m": "misreads-the-spot"
+      }
+     },
+     {
+      "t": "Chicken breast: 165°F on the packet, that is what it should be.",
+      "g": "r",
+      "e": {
+       "e": "trusts-the-look",
+       "m": "misreads-the-spot"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Leftover soup: it steams.",
+      "g": "r",
+      "e": {
+       "e": "trusts-the-look",
+       "m": "misreads-the-spot"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-not-one-number",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a steak",
+      "b": "a burger",
+      "key": "dots only around the steak; dots all through the burger"
+     },
+     {
+      "a": "a pork chop",
+      "b": "a pork sausage",
+      "key": "dots around the chop; dots all through the sausage"
+     },
+     {
+      "a": "a beef roast",
+      "b": "a beef roast that was cut open, stuffed and rolled",
+      "key": "dots around the first; in the second the outside has been rolled into the middle"
+     },
+     {
+      "a": "a lamb chop",
+      "b": "a lamb kebab of ground meat",
+      "key": "dots around the chop; dots all through the kebab"
+     }
+    ]
+   },
+   "materials": "paper, two pencils of different colors",
+   "setup": "draw two shapes side by side: {a} and {b} | put small dots where germs from outside can be",
+   "ask": "where do the dots go? | color how far the heat must reach in each | write one sentence that starts: “The second needs more heat inside, because ...” | compare: {key} | then a harder one: why does a chicken breast, one whole piece, still need 165°F?",
+   "watch": [
+    {
+     "see": "If your dots follow the old outside",
+     "means": "You have found the reason behind the numbers.",
+     "next": "Use it for a food that is not in the table."
+    },
+    {
+     "see": "If you explained it with the thickness",
+     "means": "Thickness changes the time, not the number.",
+     "next": "Ask where the germs are."
+    },
+    {
+     "see": "If the chicken question stopped you",
+     "means": "The rule for birds is stricter: germs can sit deeper in a bird.",
+     "next": "Note it as a rule of its own."
+    },
+    {
+     "see": "If you drew dots inside the steak",
+     "means": "That is right for a steak that was pierced by needles in the shop; a label says so.",
+     "next": "Then it follows the label."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "repair-the-recipe",
+   "can": "repair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "“Take the chicken off at 160°F; it climbs to 165°F on the plate.”",
+      "fix": "leave it on until the thermometer shows 165°F"
+     },
+     {
+      "line": "“Fry the burgers until they are no longer pink.”",
+      "fix": "until 160°F in the middle, tip in from the side; pink or not"
+     },
+     {
+      "line": "“Rinse the chicken well, then dry it.”",
+      "fix": "do not wash it: water splashes germs about; cooking to 165°F kills them"
+     },
+     {
+      "line": "“Put the cooked kebabs back on the plate and serve.”",
+      "fix": "on a clean plate: the first one held raw meat"
+     },
+     {
+      "line": "“Brush on the marinade from the raw chicken just before serving.”",
+      "fix": "set some aside before the chicken goes in, or boil the used one first"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a recipe has this line: {line}",
+   "ask": "what could go wrong? | write the line anew, so that a cook can follow it without guessing | read it as a cook in a hurry: is there one way only to understand it? | one good line: {fix}",
+   "watch": [
+    {
+     "see": "If your line has a number and a place",
+     "means": "A cook can check both.",
+     "next": "Add who measures and when."
+    },
+    {
+     "see": "If your line says “until done”",
+     "means": "Done looks different to everybody.",
+     "next": "Put in the number."
+    },
+    {
+     "see": "If you changed the whole recipe",
+     "means": "One line was the trouble.",
+     "next": "Keep the rest and mend that line."
+    },
+    {
+     "see": "If you doubt the number",
+     "means": "Doubt is good here.",
+     "next": "Look at the table of the FDA or the CDC, not at a video."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "cooking or measuring meat": "raw meat and heat: a grown-up does it",
+  "rare meat and runny eggs": "some grown-ups choose them; the page gives the safe numbers and does not argue"
+ },
+ "lines": {
+  "number": "how hot must the thickest part be, at the least?",
+  "number.a": "one whole piece of beef, pork, veal or lamb: germs sit outside, so 145°F (63°C) inside and then 3 minutes of rest are enough",
+  "number.b": "grinding carries germs from the outside into the middle, so the middle needs 160°F (71°C)",
+  "number.c": "every bird, whole, in pieces or ground, needs 165°F (74°C)",
+  "number.w1": "pork needs no more than beef: 145°F (63°C) and 3 minutes of rest",
+  "number.w2": "fish needs 145°F (63°C), or it is done when it is opaque and flakes",
+  "number.w3": "fish needs 145°F (63°C), or it is done when it is opaque and flakes",
+  "number.w4": "fish needs 145°F (63°C), or it is done when it is opaque and flakes",
+  "number.w5": "raw ham is a whole cut of pork: 145°F (63°C) and 3 minutes of rest",
+  "number.w6": "sausage is ground meat in a skin",
+  "number.w7": "egg dishes need 160°F (71°C), with or without meat",
+  "number.w8": "egg dishes need 160°F (71°C), with or without meat",
+  "number.w9": "egg dishes need 160°F (71°C), with or without meat",
+  "number.w10": "ground, but above all a bird: 165°F (74°C)",
+  "number.w11": "sausage from a bird follows the bird: 165°F (74°C)",
+  "number.w12": "leftovers need 165°F (74°C), whatever is in them",
+  "number.w13": "stuffing touches raw juices and needs 165°F (74°C)",
+  "number.w14": "leftovers need 165°F (74°C), also without meat",
+  "number.w15": "casseroles need 165°F (74°C)",
+  "now": "a grown-up cooks; you read the report. what does the cook do?",
+  "now.e": "the right number was read in the thickest part while the food was on the heat",
+  "now.m": "the number for this food has not been reached, and a later rise does not count",
+  "now.r": "there is no number yet, or the tip was in the wrong place",
+  "now.w1": "165°F (74°C) is reached; pink at the bone proves nothing",
+  "now.w2": "a whole cut is safe at 145°F (63°C) and 3 minutes of rest, rosy or not",
+  "now.w3": "a bird needs 165°F (74°C), ground or not",
+  "now.w4": "145°F is for whole cuts; ground meat needs 160°F (71°C)",
+  "now.w5": "the lowest reading decides, and the thigh is under 165°F (74°C)",
+  "now.w6": "kofta is ground meat and needs 160°F (71°C)",
+  "now.w7": "sausage from a bird needs 165°F (74°C)",
+  "now.w8": "bone can be hotter or cooler than the meat around it",
+  "now.w9": "it measured the pan, not the meat",
+  "now.w10": "near the crust it is hotter than in the middle",
+  "now.w11": "the biggest one takes longest",
+  "now.w12": "a pop-up button sits in one place only; a food thermometer checks the thickest parts",
+  "now.w13": "the packet says the goal; nobody has measured yet"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.cdc.gov/food-safety/foods/chicken.html",
+  "https://www.americastestkitchen.com/articles/5710-resting-meat-is-worth-it-and-we-ve-got-the-data-to-prove-it"
+ ]
+}

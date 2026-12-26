@@ -1,0 +1,1114 @@
+{
+ "topic": "fragments-and-run-ons-correction",
+ "learner": "self",
+ "understand": {
+  "test": "a whole sentence has a subject, a full verb, and no word at its head that makes it wait",
+  "kinds": "a fragment can lack its subject (Was late again), its full verb (The man with the green hat), or its main clause (Because the bus was late)",
+  "ing": "a word such as running or broken is no full verb alone: The children running in the yard; The children were running",
+  "neighbor": "in your own text a fragment mostly belongs to the sentence before or after it; the sense tells which",
+  "both": "a run-on is the opposite slip: two whole sentences with too little between them",
+  "choice": "writers use fragments on purpose, for speed or weight: Not a sound.; talk is full of them; a school report asks for whole sentences"
+ },
+ "can": {
+  "home": {
+   "claim": "produce",
+   "does": "finds where a fragment in a text belongs"
+  },
+  "lack": {
+   "claim": "explain",
+   "does": "says what a piece lacks"
+  },
+  "purpose": {
+   "claim": "transfer",
+   "does": "tells a fragment on purpose from a slip, and turns one text into the other kind"
+  },
+  "plant": {
+   "claim": "produce",
+   "does": "builds a text with planted slips and a true answer sheet"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-a-piece-for-whole": {
+   "looks": "calls a piece whole",
+   "suggests": "may hear the neighbor sentence along with it",
+   "next": "read only the capitals aloud to somebody who does not know the text"
+  },
+  "joins-the-wrong-neighbor": {
+   "looks": "ties the piece to the wrong neighbor",
+   "suggests": "may go by the order, not by the sense",
+   "next": "read it with each neighbor in turn: which one makes sense?"
+  },
+  "overlooks-the-seam": {
+   "looks": "does not see two sentences in one",
+   "suggests": "may read on without a stop",
+   "next": "look for a second subject with its own verb"
+  },
+  "breaks-a-whole-one": {
+   "looks": "calls a whole sentence a piece",
+   "suggests": "may think that short means unfinished",
+   "next": "ask: who or what? does or is what? does it wait for more?"
+  },
+  "takes-ing-for-a-verb": {
+   "looks": "does not miss the full verb",
+   "suggests": "may take running or broken for a full verb",
+   "next": "put yesterday in front: can you say it so? The children running yesterday ... still waits"
+  },
+  "mixes-what-is-missing": {
+   "looks": "names another missing part",
+   "suggests": "sees that it is a piece, but not yet why",
+   "next": "ask in order: who? does what? does a word at the head make it wait?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-belong",
+   "can": "home",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "home",
+    "groups": {
+     "k": "nothing: it is one whole sentence",
+     "b": "join it to the sentence before",
+     "a": "join it to the sentence after",
+     "r": "cut it: two sentences run together"
+    },
+    "items": [
+     {
+      "t": "The runners trained every day. HOPING TO WIN THE CUP. Lunch was at noon.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "We stayed in. BECAUSE THE ROAD WAS FLOODED. The house has nine rooms.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "Mei collects old maps. SUCH AS THE ONE ABOVE HER DESK. She sells none of them.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "The shop closed in May. WHICH SURPRISED NOBODY. A bakery opened there.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "Omar found a letter. STUCK BETWEEN TWO BRICKS. He read it twice.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "We need a new coach. SOMEBODY WHO LISTENS. The meeting is on Friday.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "I like most fruit. ESPECIALLY PLUMS. My sister likes none.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "The lake never freezes. EXCEPT IN VERY COLD YEARS. It is deep and salty.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "He opened the box. USING AN OLD SPOON. It was empty.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "She has three jobs. BAKER, DRIVER AND NIGHT GUARD. Her day begins at four.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "Nobody spoke. UNTIL THE JUDGE HAD LEFT. The hall is very old.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "Leo sold his drum. TO A MAN FROM LIMA. Now he plays the flute.",
+      "g": "b",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "a": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "The song is old. WHEN THE LIGHTS WENT OUT. Everybody sang it.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "I like Noor. ALTHOUGH THE SOUP WAS COLD. She praised the cook.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "The rules are old. IF YOU LOSE YOUR TICKET. You pay five dollars.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "Rosa has a key. RUNNING FOR THE BUS. She dropped it.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "The hill is steep. TO GET A BETTER VIEW. Kofi climbed it.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "The town is small. BECAUSE THE BRIDGE IS CLOSED. All trucks go through our street.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "Grandpa has a goat. AFTER EATING MY HAT. It looked quite pleased.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "My aunt wrote this book. WITHOUT ITS LAST CHAPTER. It would be half as good.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "My aunt is a pilot. BEFORE SHE LEARNED TO DRIVE. She could already fly.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "The box is from Peru. WHILE ANA LOOKED FOR THE KEY. Leo picked it up and shook it.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "The day began badly. TIRED AND WET. We came to the wrong station.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "The bell is broken. SINCE NOBODY CAN HEAR US. We throw small stones at the wall.",
+      "g": "a",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "b": "joins-the-wrong-neighbor"
+      }
+     },
+     {
+      "t": "It was late. SHE SMILED. Then she shut the door.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The road was flooded. WE STAYED IN. The cat was glad.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The hall was dark. NOBODY MOVED. The judge had left.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "He has a drum. BECAUSE IT IS LOUD, HE PLAYS OUTSIDE. The birds have left.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The soup was cold. NOOR, WHO IS POLITE, PRAISED THE COOK. We ate bread.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The bus was full. ALL OF US WALKED. It took an hour.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "I looked up. THERE WAS THE OWL. It blinked.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Leo is patient. HIS SISTER IS NOT. They share a room.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The key was gone. WHO HAD TAKEN IT? We asked the guard.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "We heard steps. STAY CALM. That was all he said.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "She has three jobs. THE DAY OF A BAKER, A DRIVER AND A GUARD IS LONG. She naps at noon.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The box was open. THE LETTER THAT MEI HAD HIDDEN WAS GONE. She sat down.",
+      "g": "k",
+      "e": {
+       "b": "breaks-a-whole-one",
+       "a": "breaks-a-whole-one",
+       "r": "breaks-a-whole-one"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The bus was full. WE WALKED IT TOOK AN HOUR. My feet hurt.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      }
+     },
+     {
+      "t": "The road was flooded. WE STAYED IN THE CAT WAS GLAD. Dinner was late.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      }
+     },
+     {
+      "t": "Leo is patient. HIS SISTER IS NOT THEY SHARE A ROOM. It is a loud one.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      }
+     },
+     {
+      "t": "The box was open. THE LETTER WAS GONE MEI SAT DOWN. Nobody spoke.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      }
+     },
+     {
+      "t": "It was dark. SHE LIT A LAMP THE OWL BLINKED. We held our breath.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      }
+     },
+     {
+      "t": "We were hungry. THE SHOP WAS CLOSED, WE ATE DRY BREAD. It tasted of nothing.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "He has a drum. IT IS LOUD, HE PLAYS OUTSIDE. The birds have left.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The film ended. THE LIGHTS WENT ON WE LOOKED FOR OUR COATS. Mine was gone.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      }
+     },
+     {
+      "t": "My aunt is a pilot. SHE FLIES AT NIGHT, SHE SLEEPS AT NOON. I never call her.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The guard was new. HE KNEW NOBODY HE ASKED EACH OF US. It took a while.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      }
+     },
+     {
+      "t": "The day began badly. THE TRAIN WAS LATE, THE BUS BROKE DOWN. We walked.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Kofi climbed the hill. HE SAW THE SEA HE CALLED US. We ran.",
+      "g": "r",
+      "e": {
+       "k": "overlooks-the-seam",
+       "b": "overlooks-the-seam",
+       "a": "overlooks-the-seam"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-missing",
+   "can": "lack",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lack",
+    "groups": {
+     "s": "the subject: who or what?",
+     "v": "a full verb: does or is what?",
+     "m": "the main clause: it waits for more",
+     "k": "nothing"
+    },
+    "items": [
+     {
+      "t": "Was late again on Monday.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Then ran down the hill with both shoes in his hand.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "And never came back to our town.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Has been closed since the flood.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Looked at the map for an hour and said nothing.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Is much too small for a horse.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Also sells maps, stamps and old coins.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Were asleep when the bell rang.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Never forgets a face or a song.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "But could not find the key anywhere.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Knows every street in Lima by name.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Usually begins at eight in the big hall.",
+      "g": "s",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "v": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "The man with the green hat and the two goats.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "The children running in the yard behind our school.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "A letter written in blue ink on very thin paper.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "The oldest of the seven bridges over our river.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "My cousin from Peru, the one with the drum.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "A long, cold evening without lamps, books or songs.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "The boats lying in the harbor since October.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Every single window on the third floor of the old hotel.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "The road to the lake, usually closed in winter.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Two owls sitting side by side on the church roof.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "The girl waving from the last car of the train.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Three broken chairs, a rusty bell and a parrot.",
+      "g": "v",
+      "e": {
+       "k": "takes-ing-for-a-verb",
+       "s": "mixes-what-is-missing",
+       "m": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Because the bridge had been closed since the flood.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "If you ever lose the key to the shed.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Although nobody had asked him for his opinion.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "When the last guest had gone home at midnight.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Until somebody explains this sign to us.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "While the band was still looking for its drummer.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Unless the wind turns before the evening.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "After she had read the letter for the third time.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "As soon as the paint on the fence is dry.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Since my aunt sold her boat last spring.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Even though the soup was cold and far too salty.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "Before anybody could stop the goat.",
+      "g": "m",
+      "e": {
+       "k": "takes-a-piece-for-whole",
+       "s": "mixes-what-is-missing",
+       "v": "mixes-what-is-missing"
+      }
+     },
+     {
+      "t": "It rained.",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     },
+     {
+      "t": "The man with the green hat sold both goats.",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     },
+     {
+      "t": "The children were running in the yard.",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     },
+     {
+      "t": "Nobody knows.",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     },
+     {
+      "t": "The letter was written in blue ink.",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     },
+     {
+      "t": "Behind the hotel sleeps an old gray dog.",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     },
+     {
+      "t": "If you lose the key, call me.",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     },
+     {
+      "t": "What a cook says is not always true.",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     },
+     {
+      "t": "The road to the lake is closed.",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     },
+     {
+      "t": "Who took my hat?",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     },
+     {
+      "t": "Two owls sat side by side on the roof.",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     },
+     {
+      "t": "The girl waving from the train is my sister.",
+      "g": "k",
+      "e": {
+       "s": "breaks-a-whole-one",
+       "v": "breaks-a-whole-one",
+       "m": "breaks-a-whole-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "on-purpose-or-by-accident",
+   "can": "purpose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Midnight. Not a sound. Then steps on the stairs.",
+      "r": "At midnight there was not a sound. Then we heard steps on the stairs."
+     },
+     {
+      "p": "Our bread. Baked at four. Gone by nine.",
+      "r": "Our bread is baked at four and gone by nine."
+     },
+     {
+      "p": "We looked everywhere. Under the bed. In the oven. Even in the piano. No cat.",
+      "r": "We looked everywhere: under the bed, in the oven and even in the piano. We did not find the cat."
+     },
+     {
+      "p": "Five minutes to go. One goal behind. No goalkeeper.",
+      "r": "There were five minutes to go. We were one goal behind and had no goalkeeper."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "read aloud: {p}",
+   "ask": "ring each fragment | what does the text gain by them: speed, a slow step, weight? what does it lose? | write it as a report, whole sentences only: {r} | then go the other way: take a dull report of yours (three lines about your morning, or made up) and write it with fragments | read both to a partner and ask where they would expect each one | write down: how can a reader tell that a fragment is there on purpose?",
+   "watch": [
+    {
+     "see": "every line becomes a fragment",
+     "means": "then nothing stands out any more",
+     "next": "leave one whole sentence between two of them"
+    },
+    {
+     "see": "says that a fragment is always wrong",
+     "means": "school reports ask for whole sentences; stories, ads and talk do not",
+     "next": "ask what the first text would lose"
+    },
+    {
+     "see": "the report has a new fact",
+     "means": "easy to do while mending",
+     "next": "tick off the facts"
+    },
+    {
+     "see": "says that a teacher will not see that it was on purpose",
+     "means": "often true",
+     "next": "keep them for stories, or ask first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "plant-five-slips",
+   "can": "plant",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "how to lose a hat",
+      "e": "We went to the lake. Because it was hot. (fragment, belongs before) My hat was new it was also too big. (run-on: cut after new)"
+     },
+     {
+      "t": "a very bad concert",
+      "e": "The singer waved. Standing on a broken chair. (fragment, belongs before) The band was late, the crowd sang alone. (comma splice)"
+     },
+     {
+      "t": "the night when the goat got into the kitchen",
+      "e": "After eating all the bread. (fragment, belongs after) It looked at us. We ran it stayed. (run-on: cut after ran)"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write about 120 words on: {t} | or on something of your own",
+   "ask": "first write it all in whole sentences | then plant five slips: two or three fragments and two or three run-ons, of different kinds | for example: {e} | make an answer sheet: which one, what kind, how to mend it | let a partner hunt; or put it away for a day and hunt yourself | method for the hunter: read from the last sentence to the first | compare: who found something that was not planted?",
+   "watch": [
+    {
+     "see": "the hunter marks a sentence that is right",
+     "means": "may go by length or by its first word",
+     "next": "let the writer prove that it is whole"
+    },
+    {
+     "see": "the planted slip can be mended in two ways",
+     "means": "usual; both count",
+     "next": "add the second way to the answer sheet"
+    },
+    {
+     "see": "all slips are of one kind",
+     "means": "the easiest to make",
+     "next": "plant one with a missing verb: The goat in the kitchen"
+    },
+    {
+     "see": "finds slips that nobody planted",
+     "means": "that is the best find",
+     "next": "thank the hunter, mend it, and look for its twin"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "tapping the seam, reading from the end as a drill": "run-on-sentences-and-fragments",
+  "however and then": "comma-splices-and-run-ons",
+  "pieces that lack both subject and verb (in the old house)": "the answer would not be single, so they are not in the second game"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_fragments.html",
+  "https://owl.purdue.edu/owl/general_writing/punctuation/independent_and_dependent_clauses/index.html"
+ ],
+ "lines": {
+  "home": "look at the part in capitals: what does it need, for a school report?",
+  "home.k": "it has its own subject and full verb, and nothing makes it wait",
+  "home.b": "it cannot stand alone, and its sense belongs to what was just said",
+  "home.a": "it cannot stand alone, and its sense belongs to what comes next",
+  "home.r": "two subjects each have their own full verb, with too little between them",
+  "home.w1": "short, but she is the subject and smiled is a full verb",
+  "home.w2": "short, but it has a subject and a full verb",
+  "home.w3": "two words are enough: nobody, moved",
+  "home.w4": "it begins with because, but the main clause follows: he plays outside",
+  "home.w5": "one sentence with a part put in",
+  "home.w6": "all of us is the subject, walked is a full verb",
+  "home.w7": "the owl is the subject and comes after the verb",
+  "home.w8": "short, but whole: his sister, is not",
+  "home.w9": "a question is whole too",
+  "home.w10": "an order: the subject is the listener and is not said",
+  "home.w11": "long, with one subject, the day, and one verb, is",
+  "home.w12": "one sentence: the letter was gone",
+  "home.w13": "a comma alone does not join two whole sentences",
+  "home.w14": "a comma alone does not join two whole sentences",
+  "home.w15": "a comma alone does not join two whole sentences",
+  "home.w16": "a comma alone does not join two whole sentences",
+  "lack": "read it alone, as a sentence in a school report: what is missing?",
+  "lack.s": "there is a full verb, but nobody is named who does it",
+  "lack.v": "somebody or something is named, but no full verb tells what it does or is",
+  "lack.m": "subject and verb are there, but the first word makes it wait",
+  "lack.k": "subject and full verb are there, and nothing makes it wait"
+ }
+}

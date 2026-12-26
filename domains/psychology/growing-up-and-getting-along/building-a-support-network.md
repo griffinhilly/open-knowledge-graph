@@ -20,63 +20,82 @@ status: draft
 # Building a Support Network
 
 ## Core Idea
-A support network is the group of people you can turn to for different kinds of help — emotional support (someone who listens), practical support (someone who helps you solve problems), and informational support (someone who gives good advice). No single person can meet all your needs, which is why a network matters. Building a support network is intentional — it means investing in relationships, being willing to be vulnerable, and also being a reliable source of support for others.
+A support network is the people you can turn to, each for something. One listens, one does or lends something, and one knows something. Nobody can be all of it, so several people help. It can begin with one person, and it changes over the years. Some things need a trained person, and some cannot wait. Call 911 for danger. Call or text 988 when it all gets too much.
 
 ## How It's Best Learned
-Map your current support network: who do you go to for emotional support, practical help, advice, fun, and honest feedback? Identify gaps — are there needs not being met? Discuss how to strengthen existing relationships and build new ones. Practice being a good support person for someone else — because support networks are reciprocal.
+1. Invent a person and draw three circles: listens, does, knows.
+2. Put people in, and look for the gap.
+3. Find a small first step: a place where the same people meet again.
+4. Write two sentences with which this person could ask.
+5. Plan the second try, if the first person does not help.
+
+If you like, think of your own people, in your head only. If you are stuck, remember that a teacher, a nurse, a coach, a librarian and a neighbor count. Having few or no people is common and not your fault. You can call or text 988 in the US, day or night, also just to talk.
+
+If home is where the trouble is, find somebody outside home. If somebody hurts you, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. If there is danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
-- Thinking that needing a support network means you are not independent; the strongest people are those who know when and how to lean on others.
-- Believing your support network should only include people your own age; mentors, family members, coaches, and counselors can all play important roles.
-- Assuming a support network forms automatically; meaningful support relationships require effort, vulnerability, and reciprocity to develop.
+- “Asking for help is weak.” Everybody needs it at times.
+- “Only friends of my age count.” A nurse, coach or neighbor counts.
+- “Having few people means that something is wrong with me.” It does not.
+- “Help has to be paid back.” You may give when you can.
+- “A good friend keeps every secret.” Not when somebody is in danger.
+- “A hotline is only for dying.” You can call or text 988 also when it all gets too much.
 
 ## Questions
 
 ```yaml
-- question: "What makes a good support network?"
+- question: "Omar has slept badly for a month and can hardly follow in class. Who can do most for him?"
   type: multiple-choice
   options:
-    - "Only adults who make decisions for you"
-    - "A mix of people — friends, family, mentors, teachers — who listen and care about you"
-    - "People who agree with everything you say"
-    - "As many people as possible"
+    - "A friend who has slept badly once too"
+    - "A school nurse or a doctor"
+    - "Nobody, since sleep comes back by itself"
+    - "A game contact who knows about sleep"
   answer: 1
-  explanation: "A strong support network includes diverse people from different parts of your life who listen, care, and offer different perspectives and skills."
+  explanation: "It has lasted for weeks and stops him from learning, so a trained person should look at it. The friend can still be there for him. Somebody known only online cannot be checked."
 
-- question: "You can have only one person in your support network — your best friend."
+- question: "If you have only one person you can turn to, you have done something wrong."
   type: true-false
   answer: false
-  explanation: "False. A healthy support network includes multiple people: friends, family, teachers, coaches, or mentors. Relying on one person puts too much pressure on them."
+  explanation: "Many people have few, and it says nothing about them. A second person helps when the first is away or tired, and that can grow slowly."
 
-- question: "Having a support network means you should tell everyone about everything happening in your life."
+- question: "You promised a friend to keep it secret that somebody hurts them. You may still tell a grown-up."
   type: true-false
-  answer: false
-  explanation: "False. A healthy network means you can be selective — sharing different things with different people based on trust, what they understand, and what kind of help you need."
+  answer: true
+  explanation: "A promise does not hold when somebody is in danger. Telling is right even if your friend asked for silence. Childhelp gives advice at 1-800-422-4453, day or night, or text GO to that number."
 
-- question: "Which is an example of building your support network?"
+- question: "Mina is new in town and knows nobody. Which first step is most likely to lead to people she can turn to?"
   type: multiple-choice
   options:
-    - "Joining a club where you meet people with shared interests"
-    - "Keeping all your feelings bottled up inside"
-    - "Only spending time with people who are exactly like you"
-    - "Avoiding adults because they can't understand"
-  answer: 0
-  explanation: "Joining clubs, teams, or groups helps you connect with people, build friendships, and find mentors — all parts of a strong support network."
+    - "Wait until somebody at school talks to her"
+    - "Go to the same library group every Tuesday"
+    - "Tell her worst worry to the first person who smiles"
+    - "Go to meet somebody she knows only from a game"
+  answer: 1
+  explanation: "She meets the same people again, so trust can grow. A first stranger may not be safe with a big worry. Going to meet somebody known only online is dangerous."
 
-- question: "Describe one person you could add to your support network and why they would be helpful."
+- question: "Raj wants to tell a teacher that he is afraid to go home. Write the two sentences with which he could begin."
   type: short-answer
-  answer: "Examples: a teacher who understands you, an older sibling, a coach, a family friend, a school counselor, a friend's parent, or a mentor in an activity you care about."
-  explanation: "Good answers show why that specific person is valuable — because they listen, share your interests, have experience, or bring a perspective you trust."
+  answer: "For example: I need to talk to you alone. I am afraid to go home today."
+  explanation: "A good answer says that it matters and what it is. He needs no proof. If the teacher does not help, he tells the next grown-up. If he is in danger now, he calls 911."
 ```
 
 ## Explainer
 
-A **support network** is a group of people you can turn to for different kinds of help — advice, encouragement, someone to talk to, or a shoulder to lean on. You don't build it all at once; it grows over time as you meet new people and deepen friendships. The key is having **variety** — friends your age who get what you're going through, adults who've been through more life experiences, people who know your interests, and people who just make you feel accepted.
+A **support network** is the people you can turn to, each for something.
 
-**Different people play different roles**. You might go to your best friend when you want to vent about a small conflict, your parent or guardian when you need actual advice or help with something bigger, a teacher or coach when you want mentorship, and a peer counselor or therapist when you need professional perspective. None of these people replaces the others — they each bring something unique to your life.
+There are three kinds of help. Somebody is there and listens. Somebody does or lends something. Somebody knows something.
 
-**Building a network takes intentional effort**. This might mean joining a team, club, or activity where you meet people with shared interests. It means saying yes to invitations, reaching out to people you admire, and being willing to be a good friend yourself. It also means staying in touch with people even when things are going well, not just when you need help.
+**Example.** Mina moved here in March. Two old friends listen, by message. Her teacher knows things. Nobody near does or lends anything. In May she is ill and nobody brings her homework. Now the gap shows. Her step is the library group on Tuesdays. The first Tuesday, nobody talks to her. The third Tuesday, a boy asks what she reads. In June he brings her the homework, and she lends him her comics.
 
-**Quality matters more than quantity**. You don't need dozens of people in your support network. You need people who actually listen, who don't judge you, who keep your confidence, and who show up when they say they will. A small group of genuinely caring people is far more valuable than lots of casual connections.
+The gap was not a lack of friends. It was one kind of help, and filling it took several tries.
 
-**Your network changes over time, and that's normal**. Some friendships will be close for a season and then naturally drift. Some adult mentors will matter a lot, then less. That doesn't mean those relationships failed — it means you're both growing and your needs are changing. The goal is to always have **several people you can reach out to**, so you never feel completely alone.
+Go to somebody you know for everyday things. Go to a counselor, doctor or nurse for what lasts for weeks, or stops you from sleeping, eating or going to school. For what cannot wait, call 911 in danger, or call or text 988 when it all gets too much.
+
+To ask, two sentences are enough: what is the matter, and what you need. If the first person does not help, ask the next, until somebody does. When home is the trouble, find a grown-up outside it. When a friend tells you about danger, tell a grown-up, also if you promised not to.
+
+You are not the helper for a grown-up’s troubles. They need other grown-ups. Do not go to meet people you know only online. If somebody asks to meet, tell a grown-up you trust. Send no pictures or address. Some people stay in your life for years, some for a season.
+
+**If you are in danger.** Call 911 or go to the emergency room now if you have hurt yourself or are in danger now. If you swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe. Go where another person is, away from anything that could hurt you. Call or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough. Then tell a grown-up you trust today. Outside the US, call your country’s emergency number.
+
+**If somebody hurts you.** It is not your fault. You may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence. Call 911 if there is danger now. Tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does. To find the number of child-protection services or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof.

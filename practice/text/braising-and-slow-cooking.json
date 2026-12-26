@@ -1,0 +1,140 @@
+{
+ "title": "Braising and slow cooking",
+ "intro": "You are learning why tough food turns soft with slow, moist heat, and how to use a slow cooker safely.",
+ "errors": {
+  "wants-more-heat": {
+   "means": "You may think of boiling as faster cooking.",
+   "next": "Ask yourself: what does strong heat do to the meat fibers?"
+  },
+  "picks-the-tender-cut": {
+   "means": "You may think that better meat makes a better stew.",
+   "next": "Ask yourself: where is the collagen?"
+  },
+  "trusts-the-cooker": {
+   "means": "You may think long means hot.",
+   "next": "Ask yourself: how fast does the middle get warm? did it boil?"
+  },
+  "fears-the-cooker": {
+   "means": "You may think low heat never kills germs.",
+   "next": "Tell yourself: thawed, lid on, plugged in, 170 to 280°F: that is hot enough."
+  }
+ },
+ "tasks": {
+  "slow-cooker-check": {
+   "title": "Slow cooker check",
+   "about": "This checks that you can judge a plan for a slow cooker."
+  },
+  "braise-or-quick": {
+   "title": "Braise or quick?",
+   "about": "This checks that you can tell which food gains from long cooking."
+  },
+  "hour-by-hour": {
+   "title": "Hour by hour",
+   "materials": "Paper and a pencil",
+   "setup": "Somebody braised this:\n{dish}\nThey wrote:\n{log}",
+   "say": "Draw a line for the temperature and mark where the food is safe. Mark where it is good to eat. Why do the two marks lie apart, or not? What would you tell a cook who wants to save an hour with more heat? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your two marks lie far apart:",
+     "means": "You have seen what braising is about.",
+     "next": "Say what happens between them."
+    },
+    {
+     "see": "If you put safe at the end:",
+     "means": "Safe comes with the number, long before soft.",
+     "next": "Look for 145°F (63°C), 160°F (71°C) or 165°F (74°C), depending on the food."
+    },
+    {
+     "see": "If you would turn up the heat:",
+     "means": "Strong heat squeezes the fibers dry before the collagen has melted.",
+     "next": "Use time, or a smaller piece."
+    },
+    {
+     "see": "If you do not eat meat:",
+     "means": "Red cabbage or beans can be drawn the same way.",
+     "next": "For canned beans only the soft mark is left."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "beef chuck": "Beef chuck.",
+    "after 1 hour 150°F, tough; after 2 hours 185°F, still chewy; after 3 hours 195°F, falls apart": "After 1 hour 150°F, tough.\nAfter 2 hours 185°F, still chewy.\nAfter 3 hours 195°F, falls apart.",
+    "above 145°F after an hour, so safe with 3 minutes of rest; tender only after three hours: the collagen needed the time": "Above 145°F (63°C) after an hour, so safe with 3 minutes of rest.\nTender only after three hours: the collagen needed the time.",
+    "pork shoulder": "Pork shoulder.",
+    "after 2 hours 155°F, tough; after 5 hours 190°F, soft; the heat stayed low": "After 2 hours 155°F, tough.\nAfter 5 hours 190°F, soft.\nThe heat stayed low.",
+    "safe after two hours, soft after five": "Safe after two hours, soft after five.",
+    "chicken thighs": "Chicken thighs.",
+    "after 30 minutes 160°F, firm; after 40 minutes 170°F, firm; after 75 minutes 190°F, soft": "After 30 minutes 160°F (71°C), firm.\nAfter 40 minutes 170°F, firm.\nAfter 75 minutes 190°F, soft.",
+    "not safe at 30 minutes: 165°F is needed; safe at 40; softer at 75": "Not safe at 30 minutes: 165°F (74°C) is needed.\nSafe at 40.\nSofter at 75.",
+    "beef tenderloin": "Beef tenderloin.",
+    "after 20 minutes 145°F, tender; after 3 hours 195°F, dry and stringy": "After 20 minutes 145°F (63°C), tender.\nAfter 3 hours 195°F, dry and stringy.",
+    "it has little collagen, so the hours only dried it out": "It has little collagen, so the hours only dried it out."
+   }
+  },
+  "which-pot-tonight": {
+   "title": "Which pot tonight?",
+   "materials": "Paper and a pencil",
+   "setup": "This is the day:\n{day}",
+   "say": "Go backward from dinner. Who is at home when the heat is on, and who does the hot steps? What must be thawed, and since when? What happens with the rest after dinner? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If your plan names a person for each hot step:",
+     "means": "Then it can really be cooked.",
+     "next": "Add the clock time for the leftovers."
+    },
+    {
+     "see": "If something frozen goes into the pot:",
+     "means": "It would stay lukewarm for hours.",
+     "next": "Thaw it in the refrigerator a day ahead."
+    },
+    {
+     "see": "If the timer starts raw meat later:",
+     "means": "Raw meat may not wait in a warm pot.",
+     "next": "Start it before everybody leaves."
+    },
+    {
+     "see": "If the kidney beans go in raw:",
+     "means": "A slow cooker may not destroy their poison.",
+     "next": "Take canned beans. Or plan 5 hours of soaking, fresh water and a hard boil of 30 minutes on the stove."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "home at 3:30 with a grown-up; dinner at 7:00; beef stew in the oven, 2 1/2 hours": "Home at 3:30 with a grown-up.\nDinner at 7:00.\nBeef stew in the oven, 2 1/2 hours.",
+    "cut and brown by 4:15, in the oven 4:15 to 6:45, a check at 6:30": "Cut and brown by 4:15, in the oven 4:15 to 6:45, a check at 6:30.",
+    "nobody at home from 8:00 to 5:00; dinner at 6:00; chicken in the slow cooker, 6 to 8 hours": "Nobody at home from 8:00 to 5:00.\nDinner at 6:00.\nChicken in the slow cooker, 6 to 8 hours.",
+    "chicken thawed in the refrigerator since the day before; a grown-up fills and starts it before 8:00; it switches to warm, not off": "Chicken thawed in the refrigerator since the day before.\nA grown-up fills and starts it before 8:00.\nIt switches to warm, not off.",
+    "guests at 1:00 on Sunday; vegetable and chickpea stew with canned chickpeas, 1 hour": "Guests at 1:00 on Sunday.\nVegetable and chickpea stew with canned chickpeas, 1 hour.",
+    "cut the evening before, on the stove by 11:45, chickpeas for the last 20 minutes": "Cut the evening before, on the stove by 11:45, chickpeas for the last 20 minutes.",
+    "the slow cooker is wanted for a chili with dry kidney beans, dinner at 6:00": "The slow cooker is wanted for a chili with dry kidney beans, dinner at 6:00.",
+    "no slow cooker for dry kidney beans, says the FDA: canned beans go in; or soak the beans the night before, boil them hard 30 minutes in fresh water, and simmer the chili on the stove": "No slow cooker for dry kidney beans, says the FDA: canned beans go in.\nOr soak the beans the night before, boil them hard 30 minutes in fresh water, and simmer the chili on the stove."
+   }
+  }
+ },
+ "lines": {
+  "cooker": "A grown-up plans this with a slow cooker. What do you say? Tap one. Then tap the check mark.",
+  "cut": "Which way of cooking suits this food? Tap one. Then tap the check mark.",
+  "cooker.y": "Thawed food, enough liquid and a closed lid: it gets hot enough and stays hot.",
+  "cooker.t": "The food needs hours to leave the range from 40°F to 140°F (4 to 60°C), and germs use them.",
+  "cooker.k": "Dry kidney beans, red or white, hold a poison that a slow cooker may not destroy.",
+  "cooker.p": "Nobody knows how long it was warm, or it was too long. Heating again does not mend that.",
+  "cooker.w1": "Roots cook more slowly than meat, so they go in first.",
+  "cooker.w2": "Canned beans were cooked in the can.",
+  "cooker.w3": "Lentils hold little of the bean poison, and on high they come to a simmer.",
+  "cooker.w4": "The USDA says low the whole time is safe when you must leave.",
+  "cooker.w5": "Leftovers are heated to 165°F (74°C) on the stove, in the oven or microwave first.",
+  "cooker.w6": "Each look lets the heat out, and the pot falls behind.",
+  "cooker.w7": "Too full, it heats too slowly: half to two thirds is right.",
+  "cooker.w8": "Keep-warm is for food that is hot already.",
+  "cooker.w9": "Soaking does not destroy the poison, and high may not boil them.",
+  "cooker.w10": "Two minutes are not 30.",
+  "cooker.w11": "Soft is not the sign. The beans never boiled.",
+  "cut.l": "It is tough or hard: hours of moist heat turn collagen to gelatin or soften the fibers.",
+  "cut.q": "It is tender already. Long cooking would only make it dry or mushy.",
+  "cut.w1": "Plant fibers have no collagen, but they too get soft with time and moisture.",
+  "cut.w2": "Done as soon as it shows 165°F (74°C). Longer only dries it out.",
+  "cut.w3": "Pork tenderloin is done at 145°F (63°C) and 3 minutes of rest.",
+  "cut.w4": "Raw sprouts can carry germs. A few minutes of strong heat are enough.",
+  "cut.w5": "Grinding has cut the tough strands already. It is done at 160°F (71°C)."
+ }
+}

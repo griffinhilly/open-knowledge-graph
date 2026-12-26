@@ -1,0 +1,827 @@
+{
+ "topic": "nonverbal-communication-in-speaking",
+ "learner": "self",
+ "understand": {
+  "what": "listeners also take in how you stand, look, move and sound: nonverbal communication, communication without words",
+  "myth": "the claim that 93 percent of communication is nonverbal is false: the numbers come from tests on feelings and attitudes, and the researcher himself says that they do not apply to other talk",
+  "see": "an observation (looks at the floor) is not an interpretation (is lying)",
+  "differ": "eye contact and gestures mean different things in different cultures, and people differ: looking away can be the way somebody listens; blind speakers and listeners do without eye contact",
+  "serve": "a gesture helps when it shows the thing you talk about",
+  "choice": "there is no one right way to stand and look; there are several ways to be clear and to reach people",
+  "all": "say aloud what you show, so that nobody is left out"
+ },
+ "can": {
+  "seen": {
+   "claim": "recognize",
+   "does": "tells an observation from an interpretation and from a false rule"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "chooses a gesture or aid that carries the meaning, and mends bad advice"
+  },
+  "silent": {
+   "claim": "produce",
+   "does": "speaks with and without hands and compares"
+  },
+  "feedback": {
+   "claim": "transfer",
+   "does": "gives and takes notes that help"
+  }
+ },
+ "errors": {
+  "takes-a-guess-for-a-sight": {
+   "looks": "takes an interpretation for an observation",
+   "suggests": "the guess comes at once and feels like seeing",
+   "next": "what exactly did the camera record?"
+  },
+  "takes-a-sight-for-a-guess": {
+   "looks": "takes an observation for an interpretation",
+   "suggests": "may think that all remarks on a body are guesses",
+   "next": "could two people check it on a film?"
+  },
+  "believes-a-rule-for-all": {
+   "looks": "takes a false rule for an observation or a guess",
+   "suggests": "it sounds like experience",
+   "next": "who would be an exception?"
+  },
+  "sees-a-rule-that-is-not-there": {
+   "looks": "hears a rule where one person is meant",
+   "suggests": "the tone is sure",
+   "next": "is it about one person or about people in general?"
+  },
+  "movement-without-meaning": {
+   "looks": "picks a movement that shows nothing of the content",
+   "suggests": "it looks lively",
+   "next": "what would somebody who hears no words understand by it?"
+  },
+  "shows-something-else": {
+   "looks": "picks a movement or advice that carries another meaning",
+   "suggests": "it is a clear sign, but for another thing",
+   "next": "say the sentence and make the movement at the same time"
+  },
+  "one-way-for-all": {
+   "looks": "picks advice that forces one way on everybody",
+   "suggests": "it is often heard",
+   "next": "whom would it leave out or hurt?"
+  },
+  "gives-up-the-body": {
+   "looks": "picks advice that forbids all movement or contact",
+   "suggests": "it seems safe",
+   "next": "what would help the listeners?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "observation-interpretation-or-rule",
+   "can": "seen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "seen",
+    "groups": {
+     "c": "Observation: one could see or hear it",
+     "g": "Interpretation: a guess about the inside",
+     "r": "A false rule about people in general"
+    },
+    "items": [
+     {
+      "t": "She looked at her notes eleven times.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "g": "takes-a-sight-for-a-guess",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "His right hand was in his pocket until the second picture.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "g": "takes-a-sight-for-a-guess",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "He turned his back to us while he read the slide.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "g": "takes-a-sight-for-a-guess",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "Her voice got lower at the end of each sentence.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "g": "takes-a-sight-for-a-guess",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "“Here,” she said, and pointed at the map.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "g": "takes-a-sight-for-a-guess",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "Between the two parts there were four seconds of silence.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "g": "takes-a-sight-for-a-guess",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "Three fingers went up for the three steps.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "g": "takes-a-sight-for-a-guess",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "A pen clicked during the first minute.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "g": "takes-a-sight-for-a-guess",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "He smiled when the dog came on the screen.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "g": "takes-a-sight-for-a-guess",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "She spoke from her wheelchair, beside the screen, not in front of it.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "g": "takes-a-sight-for-a-guess",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "His eyes went over our heads to the clock.",
+      "g": "c",
+      "w": "c11",
+      "e": {
+       "g": "takes-a-sight-for-a-guess",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "She was not sure of her facts.",
+      "g": "g",
+      "w": "g1",
+      "e": {
+       "c": "takes-a-guess-for-a-sight",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "He could not care less about us.",
+      "g": "g",
+      "w": "g2",
+      "e": {
+       "c": "takes-a-guess-for-a-sight",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "He was hiding something.",
+      "g": "g",
+      "w": "g3",
+      "e": {
+       "c": "takes-a-guess-for-a-sight",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "Her interest was gone by the end.",
+      "g": "g",
+      "w": "g4",
+      "e": {
+       "c": "takes-a-guess-for-a-sight",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "She felt at home with the subject.",
+      "g": "g",
+      "w": "g5",
+      "e": {
+       "c": "takes-a-guess-for-a-sight",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "The desk was his shield, because he was afraid.",
+      "g": "g",
+      "w": "g6",
+      "e": {
+       "c": "takes-a-guess-for-a-sight",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "She had forgotten her text.",
+      "g": "g",
+      "w": "g7",
+      "e": {
+       "c": "takes-a-guess-for-a-sight",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "He was only pretending to be glad.",
+      "g": "g",
+      "w": "g8",
+      "e": {
+       "c": "takes-a-guess-for-a-sight",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "Modest, that is what she wanted to seem.",
+      "g": "g",
+      "w": "g9",
+      "e": {
+       "c": "takes-a-guess-for-a-sight",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "Talking to us was the last thing he wanted.",
+      "g": "g",
+      "w": "g10",
+      "e": {
+       "c": "takes-a-guess-for-a-sight",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "Deep down she is a shy person.",
+      "g": "g",
+      "w": "g11",
+      "e": {
+       "c": "takes-a-guess-for-a-sight",
+       "r": "sees-a-rule-that-is-not-there"
+      }
+     },
+     {
+      "t": "People who look away are lying.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "c": "believes-a-rule-for-all",
+       "g": "believes-a-rule-for-all"
+      }
+     },
+     {
+      "t": "93 percent of what we say is body language.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "c": "believes-a-rule-for-all",
+       "g": "believes-a-rule-for-all"
+      }
+     },
+     {
+      "t": "Crossed arms mean: keep out.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "c": "believes-a-rule-for-all",
+       "g": "believes-a-rule-for-all"
+      }
+     },
+     {
+      "t": "A good speaker looks everybody in the eye.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "c": "believes-a-rule-for-all",
+       "g": "believes-a-rule-for-all"
+      }
+     },
+     {
+      "t": "Whoever stands still is afraid.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "c": "believes-a-rule-for-all",
+       "g": "believes-a-rule-for-all"
+      }
+     },
+     {
+      "t": "A thumbs-up is friendly all over the world.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "c": "believes-a-rule-for-all",
+       "g": "believes-a-rule-for-all"
+      }
+     },
+     {
+      "t": "Honest people have quiet hands.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "c": "believes-a-rule-for-all",
+       "g": "believes-a-rule-for-all"
+      }
+     },
+     {
+      "t": "Those who stutter are just nervous.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "c": "believes-a-rule-for-all",
+       "g": "believes-a-rule-for-all"
+      }
+     },
+     {
+      "t": "You must never look at your notes.",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "c": "believes-a-rule-for-all",
+       "g": "believes-a-rule-for-all"
+      }
+     },
+     {
+      "t": "Every listener wants to be looked at.",
+      "g": "r",
+      "w": "r10",
+      "e": {
+       "c": "believes-a-rule-for-all",
+       "g": "believes-a-rule-for-all"
+      }
+     },
+     {
+      "t": "Eye contact shows respect, wherever you go.",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "c": "believes-a-rule-for-all",
+       "g": "believes-a-rule-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-carries-the-meaning",
+   "can": "show",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "show",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“The crack grew from the width of a hair to the width of a hand.”",
+      "a": "two fingers that move apart to a hand’s width",
+      "no": {
+       "a hand that goes through the hair again and again": "movement-without-meaning",
+       "a nod": "shows-something-else"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“There are three reasons.”",
+      "a": "three fingers, one more with each reason",
+      "no": {
+       "both hands folded": "movement-without-meaning",
+       "a step back": "shows-something-else"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The river makes a sharp turn here.”",
+      "a": "a hand that glides along and bends",
+      "no": {
+       "a finger that points at the ceiling": "shows-something-else",
+       "a shrug with both shoulders, hands held open": "shows-something-else"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Before the flood it was so, after the flood it was so.”",
+      "a": "one place for before, another for after",
+      "no": {
+       "walking up and down all the time": "movement-without-meaning",
+       "a wave": "shows-something-else"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“And then: nothing. No sound.”",
+      "a": "a pause of two seconds",
+      "no": {
+       "a louder voice with every word": "shows-something-else",
+       "rocking from foot to foot": "movement-without-meaning"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“It is a tiny beetle, as long as a grain of rice.”",
+      "a": "a grain of rice held up, or drawn large",
+      "no": {
+       "arms spread wide": "shows-something-else",
+       "fingers that drum on the desk": "movement-without-meaning"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“The two rivers meet and go on as one.”",
+      "a": "two hands that come together and move on",
+      "no": {
+       "two hands that start together and then drift apart": "shows-something-else",
+       "a hand on the collar of the shirt, pulling at it": "movement-without-meaning"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The price went up, year after year.”",
+      "a": "a hand that rises step by step",
+      "no": {
+       "a hand that sinks slowly to the desk": "shows-something-else",
+       "a pen turned round and round in the fingers": "movement-without-meaning"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“The bird does not flap; it glides.”",
+      "a": "a flat hand that moves slowly forward",
+      "no": {
+       "two arms that beat up and down quickly": "shows-something-else",
+       "a tug at the sleeve, now on the left, now on the right": "movement-without-meaning"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“All of us did it together.”",
+      "a": "an open arm that takes in the group",
+      "no": {
+       "a finger that points at one person": "shows-something-else",
+       "a look at the watch": "shows-something-else"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“The circle is not quite closed.”",
+      "a": "a finger that draws a circle and stops before the end",
+      "no": {
+       "a finger that draws a square": "shows-something-else",
+       "a cough": "movement-without-meaning"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“It is as heavy as a full bucket.”",
+      "a": "an arm that seems to carry weight",
+      "no": {
+       "an arm that floats up lightly": "shows-something-else",
+       "a scratch at the ear": "movement-without-meaning"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“The mast swings, but the hull stays still.”",
+      "a": "one arm swings, the other stays at rest",
+      "no": {
+       "both arms swing to and fro at the same speed": "shows-something-else",
+       "the speaker walks to the window and back": "movement-without-meaning"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“This is the sound it makes.”",
+      "a": "the sound itself, from the thing or the voice",
+      "no": {
+       "a wide smile": "movement-without-meaning",
+       "a picture of an ear": "shows-something-else"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Look everybody in the eye, or they will think that you lie.”",
+      "a": "“Turn to the listeners in a way that suits you.”",
+      "no": {
+       "“Look at one person the whole time, and do not blink.”": "one-way-for-all",
+       "“Look at the floor the whole time, then nobody can mind.”": "gives-up-the-body"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Do not use your hands. It looks nervous.”",
+      "a": "“Let your hands show what you talk about.”",
+      "no": {
+       "“Raise both hands at every third word, no matter what you say.”": "movement-without-meaning",
+       "“Tie them behind you.”": "gives-up-the-body"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“93 percent is body language, so the words hardly matter.”",
+      "a": "“Get the words right; let body and voice support them.”",
+      "no": {
+       "“Then speak nonsense, but with a straight back.”": "one-way-for-all",
+       "“Then stand there like a post.”": "gives-up-the-body"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Stand up straight and walk about, as all good speakers do.”",
+      "a": "“Sit or stand so that people can see and hear you.”",
+      "no": {
+       "“Walk up and down without a stop, for that keeps people awake.”": "movement-without-meaning",
+       "“Hide behind the screen.”": "gives-up-the-body"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“If you stutter, somebody else should speak for you.”",
+      "a": "“Take your time; we will wait.”",
+      "no": {
+       "“Speak faster, then it will be over soon and nobody will notice it.”": "one-way-for-all",
+       "“Then hand out a sheet and stay silent.”": "gives-up-the-body"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Just say: as you can see, it goes from there to there.”",
+      "a": "“Say: the line rises from 10 in May to 40 in June.”",
+      "no": {
+       "“Say: as you can all see very clearly here, it goes up from there.”": "one-way-for-all",
+       "“Say nothing about the picture.”": "gives-up-the-body"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Smile the whole time.”",
+      "a": "“Let your face go with what you tell.”",
+      "no": {
+       "“Smile more at the sad parts, so that people feel better.”": "shows-something-else",
+       "“Keep your face quite still, so that nobody can read it.”": "gives-up-the-body"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Greet guests from anywhere with a thumbs-up.”",
+      "a": "“Ask which signs are friendly there.”",
+      "no": {
+       "“Give it with both hands, then nobody can misunderstand it.”": "one-way-for-all",
+       "“Do not greet them.”": "gives-up-the-body"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“If they do not look at you, they are not listening: stop.”",
+      "a": "“Ask them what they took from it.”",
+      "no": {
+       "“Tell them to look at you first, and speak only after that.”": "one-way-for-all",
+       "“Do not talk to them again.”": "gives-up-the-body"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Learn each gesture by heart in front of a mirror.”",
+      "a": "“Practice the talk aloud; keep the gestures that help.”",
+      "no": {
+       "“Copy each gesture of a famous speaker, one after another, exactly.”": "one-way-for-all",
+       "“Learn to have none.”": "gives-up-the-body"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "with-hands-and-without",
+   "can": "silent",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "how to tie a shoe"
+     },
+     {
+      "t": "the way from your door to the nearest corner"
+     },
+     {
+      "t": "how a spider builds a web"
+     },
+     {
+      "t": "how a zipper works"
+     }
+    ]
+   },
+   "materials": "nothing; a partner, a mirror or a film of yourself helps",
+   "setup": "explain in one minute: {t}. if you sign, use only signs in round 1; in round 2, add a sketch or a thing",
+   "ask": "round 1: explain it with your hands at rest | round 2: explain it again and let your hands do what they like | what did you say in round 1 that you showed in round 2? | which gesture showed something, and which only happened? | round 3: speak or write for a listener who cannot see you; with a partner: they turn their back: what must you now say? | keep the best of all three for a last round | somebody claims: “Hands must be still.” what did you find?",
+   "watch": [
+    {
+     "see": "round 1 uses many more words",
+     "means": "they are precise, or they stumble",
+     "next": "keep the precise ones for listeners who do not see you"
+    },
+    {
+     "see": "your hands do not move in round 2 either",
+     "means": "many people talk like that",
+     "next": "use a thing, a sketch or a pause in place of it"
+    },
+    {
+     "see": "your hands move all the time",
+     "means": "not wrong in itself",
+     "next": "choose one place in which they must show something"
+    },
+    {
+     "see": "the listener cannot follow round 3",
+     "means": "words such as “here” and “there” are left",
+     "next": "say “left,” “up,” “as long as a finger”"
+    }
+   ],
+   "safety": "a film of yourself stays with you, and you delete it if you like; no home address in a film"
+  },
+  {
+   "id": "notes-that-help",
+   "can": "feedback",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "“You were so nervous!”",
+      "b": "“You spoke the first three sentences very fast; after that I could follow.”"
+     },
+     {
+      "g": "“You did not care about us.”",
+      "b": "“You read from the slide with your back to us; I could not hear the ends.”"
+     },
+     {
+      "g": "“You are a born speaker.”",
+      "b": "“When you held up the shell, everybody looked. Do that again.”"
+     }
+    ]
+   },
+   "materials": "a short talk: your own, a partner’s, or a recorded one from a library or a museum page",
+   "setup": "two remarks on the same talk. A: {g} B: {b}",
+   "ask": "what can the speaker do with A, and what with B? | listen to a talk of two minutes and write three notes of kind B: what you observed, what it did for you, what to keep or change | cross out each interpretation, each guess about the inside | is one of your notes a custom of yours, such as “look at me”? then ask first what the speaker prefers | if it was your own talk, write the notes as if to a friend | is praise such as “well done” of no use at all? argue for and against",
+   "watch": [
+    {
+     "see": "all notes are about faults",
+     "means": "a speaker also needs to know what worked",
+     "next": "write one more: “Keep this.”"
+    },
+    {
+     "see": "a note says “seemed” or “felt”",
+     "means": "allowed if you say that it is your guess",
+     "next": "add what you saw"
+    },
+    {
+     "see": "a note is about looks, clothes or an accent",
+     "means": "that does not belong here",
+     "next": "write about what helped you to understand"
+    },
+    {
+     "see": "the speaker stutters, moves in their own way or does not look at you",
+     "means": "no fault",
+     "next": "write about the content and what reached you"
+    }
+   ],
+   "safety": "film or record others only if they say yes, and delete it afterward if they wish; no uploading"
+  }
+ ],
+ "left_out": {
+  "how much of a message is nonverbal": "no number is true for all talks",
+  "which posture is best": "not scored",
+  "the voice in detail": "vocal-delivery-techniques",
+  "fear of speaking": "speech-anxiety-management",
+  "more gestures": "24 items in all: more would repeat one frame"
+ },
+ "sources": [
+  "http://www.kaaj.com/psych/smorder.html",
+  "https://reframingautism.org.au/understanding-autistic-differences-in-eye-contact/",
+  "https://www.nidcd.nih.gov/health/stuttering",
+  "https://en.wikipedia.org/wiki/Thumb_signal"
+ ],
+ "lines": {
+  "seen.c1": "a film shows the looks, and one can count them",
+  "seen.c2": "a film shows the hand and the time",
+  "seen.c3": "a film shows the direction",
+  "seen.c4": "a recording has the voice",
+  "seen.c5": "a film shows the word and the gesture together",
+  "seen.c6": "a recording gives the length",
+  "seen.c7": "a film shows the fingers",
+  "seen.c8": "a recording has the clicks",
+  "seen.c9": "a film shows the smile, though not what he felt",
+  "seen.c10": "a film shows the place",
+  "seen.c11": "a film shows the direction, though not the reason",
+  "seen.g1": "No film shows doubt.",
+  "seen.g2": "No film shows what somebody cares about.",
+  "seen.g3": "No film shows a secret.",
+  "seen.g4": "No film shows interest; one can only see or hear signs and guess.",
+  "seen.g5": "No film shows a feeling, not even a good one.",
+  "seen.g6": "No film shows fear; it only shows him at the desk.",
+  "seen.g7": "No film shows forgetting; it only shows that she stopped.",
+  "seen.g8": "No film shows what is behind a smile.",
+  "seen.g9": "No film shows how somebody wants to seem.",
+  "seen.g10": "No film shows a wish.",
+  "seen.g11": "No film shows what somebody is deep down.",
+  "seen.r1": "many people look away to think or to listen",
+  "seen.r2": "many talks cannot be followed with the sound off; the number comes from tests on feelings",
+  "seen.r3": "many people cross their arms because they are cold or comfortable",
+  "seen.r4": "many good speakers do not, such as blind and some autistic speakers",
+  "seen.r5": "many people are calm when they stand still, and some cannot walk about",
+  "seen.r6": "The thumbs up has been an insult in some countries, such as Iran.",
+  "seen.r7": "many honest people talk with their hands",
+  "seen.r8": "in most cases nerves are not the cause of stuttering",
+  "seen.r9": "many good speakers look at their notes",
+  "seen.r10": "many listeners find a long look unpleasant, and in some cultures it is rude",
+  "seen.r11": "in some cultures looking down shows respect",
+  "seen": "Somebody comments on a talk. What kind of remark is it?",
+  "seen.c": "two people could check it on a film",
+  "seen.g": "it says what the speaker feels, wants or is; a film does not show that",
+  "seen.r": "it speaks of people in general, and there are many exceptions",
+  "show.i1": "Which gesture or aid shows what the sentence says?",
+  "show.i1.why": "the gap between the fingers shows the growing crack",
+  "show.i2": "Which gesture or aid shows what the sentence says?",
+  "show.i2.why": "the fingers show the number",
+  "show.i3": "Which gesture or aid shows what the sentence says?",
+  "show.i3.why": "the hand shows the way of the water",
+  "show.i4": "Which gesture or aid shows what the sentence says?",
+  "show.i4.why": "the two places show the two times",
+  "show.i5": "Which gesture or aid shows what the sentence says?",
+  "show.i5.why": "the pause shows the silence",
+  "show.i6": "Which gesture or aid shows what the sentence says?",
+  "show.i6.why": "the grain shows the real size",
+  "show.i7": "Which gesture or aid shows what the sentence says?",
+  "show.i7.why": "the two hands show the two rivers",
+  "show.i8": "Which gesture or aid shows what the sentence says?",
+  "show.i8.why": "the steps of the hand show the years",
+  "show.i9": "Which gesture or aid shows what the sentence says?",
+  "show.i9.why": "the flat, quiet hand shows the gliding",
+  "show.i10": "Which gesture or aid shows what the sentence says?",
+  "show.i10.why": "the open arm shows the whole group",
+  "show.i11": "Which gesture or aid shows what the sentence says?",
+  "show.i11.why": "the finger shows the gap",
+  "show.i12": "Which gesture or aid shows what the sentence says?",
+  "show.i12.why": "the arm shows the weight",
+  "show.i13": "Which gesture or aid shows what the sentence says?",
+  "show.i13.why": "the two arms show moving and still side by side",
+  "show.i14": "Which gesture or aid shows what the sentence says?",
+  "show.i14.why": "the sound shows itself best",
+  "show.i15": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i15.why": "people can turn to listeners with or without a look into their eyes",
+  "show.i16": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i16.why": "hands can help when they show something",
+  "show.i17": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i17.why": "words carry the content, and the number is false",
+  "show.i18": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i18.why": "people give good talks sitting, standing and from a wheelchair",
+  "show.i19": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i19.why": "speakers decide themselves how they give their talk, and listeners can wait",
+  "show.i20": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i20.why": "words with numbers also reach people who do not see the picture",
+  "show.i21": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i21.why": "a face can go with the content, and a smile at sad news can hurt",
+  "show.i22": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i22.why": "hand signs differ from place to place, and one can ask",
+  "show.i23": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i23.why": "many people listen better when they look away, and one can ask",
+  "show.i24": "Somebody gives this advice to all speakers. Which advice should replace it?",
+  "show.i24.why": "gestures that grow out of the content fit it better"
+ }
+}

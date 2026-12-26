@@ -22,62 +22,90 @@ status: validated
 # Subject-Verb Agreement in Complex Constructions
 
 ## Core Idea
-Basic subject-verb agreement is straightforward, but several constructions complicate the match. Compound subjects joined by "and" usually take a plural verb, while subjects joined by "or" or "nor" agree with the nearer subject. Intervening prepositional phrases (The box of chocolates is here) do not change the subject's number. In inverted sentences (There are many reasons), the true subject follows the verb and controls agreement. Mastering these patterns requires looking past surface word order to find the actual subject.
+The verb goes with the word the sentence is really about, its subject. Other words may stand in between, as in “The list of names is long.” The subject may also come after the verb: “Under the bridge are two boats.” Find the verb, ask who or what, and cross out the rest.
 
 ## How It's Best Learned
-Strip sentences down to their core subject and verb by mentally crossing out prepositional phrases and other intervening material. Practice with sentences where the subject and verb are separated by several words, checking agreement after each reduction.
+1. Underline the verb.
+2. Ask who or what does it.
+3. Cross out the pieces that begin with “of,” “in,” “with,” “behind,” “who” or “that.” Read what is left. But after “most,” “all” or “some,” the word behind “of” decides.
+4. After “there is,” “here is” or “where is,” the subject comes later. Find it first.
+5. With “each,” “everyone,” “nobody” or “neither of them,” count one.
+6. In a long sentence, check each verb, not only the first.
+
+You can work alone or with any partner. If you are stuck, ask a question about the subject. “What is long?” “The list.”
 
 ## Common Misconceptions
-- Matching the verb to the nearest noun rather than the true subject, especially when a prepositional phrase intervenes (The list of items are wrong — should be "is wrong").
-- Treating collective nouns (team, committee, jury) as always singular or always plural; in American English they are usually singular, but they take plural verbs when the members act individually.
+- You may let the neighbor of the verb decide, as in “The list of names are long.” The list is long.
+- You may say “there is” before you know what comes, as in “There is seven eggs.” In school writing, write “There are.”
+- You may think “everyone” means many. School English counts one: “Everyone sings.”
+- You may count “along with two players” as part of the subject. It adds nobody.
+- You may think “the team are” is wrong. In Britain it is normal, while American school English mostly has “the team is.”
+- You may think a slip shows that somebody does not know the rule. Long sentences trip nearly everybody.
 
 ## Questions
 
 ```yaml
-- question: "Which sentence demonstrates correct subject-verb agreement?"
+- question: "Which sentence is right in school English?"
   type: multiple-choice
   options:
-    - "The list of requirements for new applicants are posted online."
-    - "Neither the manager nor the employees was consulted about the change."
-    - "There is many solutions to consider before deciding."
-    - "The team of researchers has published three papers this year."
-  answer: 3
-  explanation: "Option D is correct: 'team' is the subject (a collective noun, singular in American English), and 'has' agrees with it. The prepositional phrase 'of researchers' does not change the subject's number. Option A is wrong: 'list' is the subject, so 'are' should be 'is.' Option B is wrong: the proximity rule applies to 'or/nor' — the subject nearest the verb is 'employees' (plural), so the verb should be 'were.' Option C is wrong: 'there' is a dummy subject; the real subject is 'solutions' (plural), requiring 'are.'"
+    - "The price of these new shoes have gone up."
+    - "Under the stairs lives two bats."
+    - "The coach, along with two players, is late."
+    - "Each of the twins have a key."
+  answer: 2
+  explanation: "“Along with” adds nobody to the subject, so the coach is late. In the others, the price has gone up, two bats live there and each has a key."
 
-- question: "A student writes: 'Neither the principal nor the teachers was happy with the decision.' A grammar teacher says the verb is wrong. What is the correct verb and why?"
+- question: "“The sound of the bells ___ the baby, and there ___ two babies in the house.” Which verbs fit?"
   type: multiple-choice
   options:
-    - "'Was' is correct — 'neither...nor' always takes a singular verb regardless of the subjects"
-    - "'Were' is correct — the proximity rule says the verb agrees with the subject nearest to it, and 'teachers' is plural"
-    - "'Was' is correct — agreement follows the first subject listed ('principal'), which is singular"
-    - "'Are' is correct — any sentence with 'neither' requires a plural verb"
+    - "wake … is"
+    - "wakes … are"
+    - "wake … are"
+    - "wakes … is"
   answer: 1
-  explanation: "The proximity rule governs 'or' and 'nor' constructions: the verb agrees with the subject immediately before it. 'Teachers' is the subject nearest the verb and is plural, so 'were' is correct. Option A invents a nonexistent rule — there is no rule requiring singular for all neither/nor constructions. Option C is wrong because the relevant subject for proximity agreement is the nearest one to the verb, not the first one listed. Reordering the subjects changes the correct verb: 'Neither the teachers nor the principal was happy' would be correct."
+  explanation: "“The sound” is one, so it “wakes.” “Two babies” follow the second verb, so “there are.”"
 
-- question: "In the sentence 'There are three possible explanations,' the word 'there' is the grammatical subject controlling verb agreement."
+- question: "In “There are seven eggs in the basket,” the verb goes with the word “there.”"
   type: true-false
   answer: false
-  explanation: "'There' is a dummy subject — it occupies the subject position grammatically but has no referential content and does not control agreement. The real subject is 'explanations' (plural), which controls the plural verb 'are.' To identify the true subject in a there-construction, ask 'there are what?' The answer is the real subject. Applying this test: 'There is/are what? — three possible explanations' — and 'explanations' is plural, requiring 'are.'"
+  explanation: "It goes with “seven eggs,” which come after the verb. With one egg you would write “There is an egg.”"
 
-- question: "A prepositional phrase that comes between a subject and its verb does not change the number of the subject for agreement purposes."
+- question: "In “The box of chocolates is here,” the words “of chocolates” do not change the verb."
   type: true-false
   answer: true
-  explanation: "This is the core rule for handling intervening phrases. In 'The box of chocolates is here,' the subject is 'box' (singular) and the verb is 'is.' The phrase 'of chocolates' modifies 'box' but is not the subject and does not change its number. The error is matching the verb to 'chocolates' (the nearest noun) rather than 'box' (the actual subject). The strategy is always the same: mentally bracket out the prepositional phrase and apply the rule to the remaining skeleton."
+  explanation: "The subject is “the box,” which is one. Cross out “of chocolates” and read: “The box is here.”"
 
-- question: "A student writes: 'The list of students who need extra help are required to attend.' Identify the agreement error and explain the strategy for finding the correct subject."
+- question: "“The list of students who need extra help are required.” What went wrong, and why is it such an easy slip?"
   type: short-answer
-  answer: "The error is 'are' — it should be 'is.' The subject is 'list' (singular), not 'students.' The strategy is to mentally strip out the intervening material: 'The list [of students who need extra help] is required to attend.' The phrase 'of students who need extra help' is a prepositional phrase plus relative clause modifying 'list'; it has no bearing on agreement. Once you see the skeleton 'The list is required,' the correct verb is obvious."
-  explanation: "This is the most common agreement error in complex constructions: matching the verb to the nearest or most prominent noun rather than the actual subject. The fix is structural — identify the head noun of the subject noun phrase, not the last noun before the verb. Bracketing intervening phrases is the diagnostic technique: whatever you can bracket out without losing the main subject-verb relationship is modifying material, not the subject itself."
+  answer: "“The list” is one, so it “is required.” The words “of students who need extra help” stand between list and verb. Students are many, so the ear hears many."
+  explanation: "Cross out “of students who need extra help,” and you have “The list is required.”"
 ```
 
 ## Explainer
 
-You already know the basic rule: subjects and verbs must agree in number. The challenge in complex constructions is not the rule itself — it is **finding the actual subject** when syntax places other nouns between the subject and the verb. The strategy is always the same: strip the sentence down to its grammatical skeleton by mentally removing everything that is not the subject, and then apply the basic rule you already know.
+A newspaper wrote: “The price of these shoes have gone up.” Hardly anybody noticed. Why?
 
-**Intervening prepositional phrases** are the most common obstacle. "The list of all required items" looks plural because *items* is the nearest noun before the verb — but *list* is the subject. The phrase "of all required items" modifies *list*; it has no bearing on agreement. Bracket it out: [The list] [of all required items] is complete. Once you see the skeleton, the agreement is obvious. This is why prepositional phrases (your prerequisite topic) matter so much: recognizing them as modifiers rather than subjects is the key diagnostic move.
+“Shoes” stands right next to the verb, and shoes are many. But what has gone up? The price.
 
-**Compound subjects** introduce a genuine choice. Subjects joined by *and* are typically plural because they name two separate entities doing something together: "The mayor and the council have decided." But *or* and *nor* follow a different logic — they present alternatives, not combinations. Agreement goes with the subject closest to the verb: "Neither the players nor the coach was prepared" (verb agrees with *coach*); "Neither the coach nor the players were prepared" (verb agrees with *players*). This is called the **proximity rule**, and it applies whenever *or* or *nor* connects subjects of different numbers.
+The word a sentence is about is the subject. The verb goes with it, however far away it stands.
 
-**Inverted sentences** require finding the true subject after the verb. In "There are many reasons to consider," the word *there* is a dummy subject — it occupies the subject position but has no grammatical content. The real subject is *reasons*, which follows the verb and controls agreement: "There **are** many reasons" (not "there is"). Existential *there*-constructions are common and almost always involve this inversion. The test: ask "there are *what*?" The answer is the true subject.
+Here is a worked example: “The keys to the box behind the old books ___ lost.”
 
-**Collective nouns** (team, committee, jury, faculty, family) are grammatically singular in American English — they name a single unit, so the verb is usually singular. "The committee has reached its decision." But when the sentence emphasizes individual members acting separately, plural agreement is acceptable: "The jury were unable to agree." The practical guidance: default to singular for American English collective nouns, and only use plural when the sentence explicitly focuses on the members as individuals. The goal in all these cases is the same — match the verb to the real subject, not to the nearest or the most prominent noun.
+1. Find the gap for the verb. The choice is “is” or “are.”
+2. Ask what is lost. “The keys,” not “the box” and not “the books.”
+3. Cross out “to the box” and “behind the old books.”
+4. Read what is left: “The keys are lost.”
+
+Some sentences are turned round. Take “Under the bridge ___ two boats.” What is under the bridge? Two boats, so write “are.” It is the same after “there”: “There are two boats.”
+
+In talk many people say “There is two boats” or “There’s two boats.” School writing asks for “are.”
+
+Some words count as one in school English: “each,” “everyone,” “nobody” and “neither of them.”
+
+“Along with,” “as well as” and “like” bring in others, but they do not join them to the subject.
+
+Writers differ on some things. You will see “the team is” and “the team are,” and “none is” and “none are.” Choose one and stay with it.
+
+Other kinds of English have their own patterns for the verb, and they are complete. This page is about the one that school writing uses.
+
+The longer the tower of words between subject and verb, the easier the slip. When you check your text, look at your long sentences first.

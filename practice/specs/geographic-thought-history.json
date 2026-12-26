@@ -1,0 +1,908 @@
+{
+ "topic": "geographic-thought-history",
+ "learner": "self",
+ "understand": {
+  "question": "geographers have asked the same question in different ways: why are places as they are?",
+  "det": "environmental determinism (late 1800s to 1920s): nature makes people what they are; given up, and it was used to excuse rule over others",
+  "pos": "possibilism (from the early 1900s, linked with Paul Vidal de la Blache in France): nature sets limits and offers chances, people choose",
+  "quant": "quantitative geography (1950s and 60s): measure, count, look for patterns and test them",
+  "hum": "humanistic geography (1970s, Yi-Fu Tuan): what a place means to those who live there",
+  "crit": "critical geography (1970s, David Harvey and others): who has the power to shape places, who gains and who loses",
+  "today": "later ways did not simply wipe out earlier ones: counting, meaning and power are all studied today"
+ },
+ "can": {
+  "school": {
+   "claim": "recognize",
+   "does": "matches a question or a sentence with a way of thinking"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "tests an argument of each school"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "asks the questions of all schools about one place"
+  },
+  "talk": {
+   "claim": "produce",
+   "does": "lets two schools talk, each at its best"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "names another school, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "nature, choice, numbers, meaning or power: which is it about?"
+  },
+  "nature-orders-or-allows": {
+   "looks": "mixes up nature orders and nature allows",
+   "suggests": "both speak of climate and land",
+   "next": "must they, or may they?"
+  },
+  "number-or-power": {
+   "looks": "mixes up counting and asking who gains",
+   "suggests": "both may use the same figures",
+   "next": "does the sentence ask how much, or who decided it?"
+  },
+  "feeling-overlooked": {
+   "looks": "does not notice that a place means something",
+   "suggests": "feelings do not look like geography",
+   "next": "who says this, and what is the place to them?"
+  },
+  "new-is-right": {
+   "looks": "thinks the newest idea must be the true one",
+   "suggests": "later sounds better informed",
+   "next": "what question can the older way still answer?"
+  },
+  "old-idea-passes": {
+   "looks": "lets a claim of determinism pass",
+   "suggests": "it sounds like science",
+   "next": "find people in the same climate who live otherwise"
+  },
+  "one-tool-for-all": {
+   "looks": "wants one way of thinking for every question",
+   "suggests": "one key is easier to carry",
+   "next": "what can this way not see?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-would-ask-this",
+   "can": "school",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "school",
+    "groups": {
+     "d": "environmental determinism: nature decides",
+     "p": "possibilism: nature allows, people choose",
+     "q": "quantitative: count and test",
+     "h": "humanistic: what a place means",
+     "c": "critical: who has the power"
+    },
+    "items": [
+     {
+      "t": "Mountain air makes people brave.",
+      "g": "d",
+      "e": {
+       "p": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "d1"
+     },
+     {
+      "t": "Where winters are cold, people must become hardworking.",
+      "g": "d",
+      "e": {
+       "p": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "d2"
+     },
+     {
+      "t": "The heat explains why this people never built an empire.",
+      "g": "d",
+      "e": {
+       "p": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "d3"
+     },
+     {
+      "t": "Island peoples are born sailors; the sea makes them so.",
+      "g": "d",
+      "e": {
+       "p": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "d4"
+     },
+     {
+      "t": "Tell me the climate, and I will tell you what the people are like.",
+      "g": "d",
+      "e": {
+       "p": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "d5"
+     },
+     {
+      "t": "Rocky soil gives rise to stubborn nations.",
+      "g": "d",
+      "e": {
+       "p": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "d6"
+     },
+     {
+      "t": "Along the same river one town chose to fish and the next chose to trade.",
+      "g": "p",
+      "e": {
+       "d": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "p1"
+     },
+     {
+      "t": "The valley offers wheat or vines; the farmers took vines.",
+      "g": "p",
+      "e": {
+       "d": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "p2"
+     },
+     {
+      "t": "Snow lies here for five months, and people have answered it with sledges, skis or a long rest.",
+      "g": "p",
+      "e": {
+       "d": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "p3"
+     },
+     {
+      "t": "The coast has a fine harbor that nobody used for a thousand years.",
+      "g": "p",
+      "e": {
+       "d": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "p4"
+     },
+     {
+      "t": "Dry land limits what can grow, but not whether people trade, herd or dig wells.",
+      "g": "p",
+      "e": {
+       "d": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "p5"
+     },
+     {
+      "t": "The land proposes, and its people decide.",
+      "g": "p",
+      "e": {
+       "d": "nature-orders-or-allows",
+       "q": "wrong-group",
+       "h": "wrong-group",
+       "c": "wrong-group"
+      },
+      "w": "p6"
+     },
+     {
+      "t": "Let us measure how far people travel to each of forty shops.",
+      "g": "q",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "h": "wrong-group",
+       "c": "number-or-power"
+      },
+      "w": "q1"
+     },
+     {
+      "t": "With each mile from the center, rents fall by about the same share.",
+      "g": "q",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "h": "wrong-group",
+       "c": "number-or-power"
+      },
+      "w": "q2"
+     },
+     {
+      "t": "Can we predict traffic between two cities from their size and distance?",
+      "g": "q",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "h": "wrong-group",
+       "c": "number-or-power"
+      },
+      "w": "q3"
+     },
+     {
+      "t": "We need the same data for all 200 districts before we say anything.",
+      "g": "q",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "h": "wrong-group",
+       "c": "number-or-power"
+      },
+      "w": "q4"
+     },
+     {
+      "t": "Plot every case of the illness and see where the points crowd together.",
+      "g": "q",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "h": "wrong-group",
+       "c": "number-or-power"
+      },
+      "w": "q5"
+     },
+     {
+      "t": "This formula fits thirty towns; let us try it on thirty more.",
+      "g": "q",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "h": "wrong-group",
+       "c": "number-or-power"
+      },
+      "w": "q6"
+     },
+     {
+      "t": "For her the empty lot is where she learned to ride a bike.",
+      "g": "h",
+      "e": {
+       "d": "feeling-overlooked",
+       "p": "feeling-overlooked",
+       "q": "feeling-overlooked",
+       "c": "feeling-overlooked"
+      },
+      "w": "h1"
+     },
+     {
+      "t": "Why do people love a village that has nothing special in it?",
+      "g": "h",
+      "e": {
+       "d": "feeling-overlooked",
+       "p": "feeling-overlooked",
+       "q": "feeling-overlooked",
+       "c": "feeling-overlooked"
+      },
+      "w": "h2"
+     },
+     {
+      "t": "A house becomes a home; when does that happen?",
+      "g": "h",
+      "e": {
+       "d": "feeling-overlooked",
+       "p": "feeling-overlooked",
+       "q": "feeling-overlooked",
+       "c": "feeling-overlooked"
+      },
+      "w": "h3"
+     },
+     {
+      "t": "He walks a longer way so that he passes the old tree.",
+      "g": "h",
+      "e": {
+       "d": "feeling-overlooked",
+       "p": "feeling-overlooked",
+       "q": "feeling-overlooked",
+       "c": "feeling-overlooked"
+      },
+      "w": "h4"
+     },
+     {
+      "t": "Newcomers call it a wasteland, those who grew up there call it the wild meadow.",
+      "g": "h",
+      "e": {
+       "d": "feeling-overlooked",
+       "p": "feeling-overlooked",
+       "q": "feeling-overlooked",
+       "c": "feeling-overlooked"
+      },
+      "w": "h5"
+     },
+     {
+      "t": "What does the word “homesick” tell us about places?",
+      "g": "h",
+      "e": {
+       "d": "feeling-overlooked",
+       "p": "feeling-overlooked",
+       "q": "feeling-overlooked",
+       "c": "feeling-overlooked"
+      },
+      "w": "h6"
+     },
+     {
+      "t": "Who decided that the highway should cut through this part of town?",
+      "g": "c",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "q": "number-or-power",
+       "h": "wrong-group"
+      },
+      "w": "c1"
+     },
+     {
+      "t": "Who gains when the harbor becomes a row of expensive flats?",
+      "g": "c",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "q": "number-or-power",
+       "h": "wrong-group"
+      },
+      "w": "c2"
+     },
+     {
+      "t": "Why do the pipes end where the poorer streets begin?",
+      "g": "c",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "q": "number-or-power",
+       "h": "wrong-group"
+      },
+      "w": "c3"
+     },
+     {
+      "t": "Whose names are on the street signs, and who chose them?",
+      "g": "c",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "q": "number-or-power",
+       "h": "wrong-group"
+      },
+      "w": "c4"
+     },
+     {
+      "t": "The map leaves out the camp; who drew the map?",
+      "g": "c",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "q": "number-or-power",
+       "h": "wrong-group"
+      },
+      "w": "c5"
+     },
+     {
+      "t": "The land was called empty so that it could be taken.",
+      "g": "c",
+      "e": {
+       "d": "wrong-group",
+       "p": "wrong-group",
+       "q": "number-or-power",
+       "h": "wrong-group"
+      },
+      "w": "c6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "test-the-argument",
+   "can": "argue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "argue",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Hot climates make people unfit to govern themselves.” Such claims were common around 1910.",
+      "a": "Strong states grew up in hot lands.",
+      "no": {
+       "Some hot lands have long dry seasons.": "goes-beyond-the-text",
+       "Climate can be measured well.": "old-idea-passes"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A writer of 1910 ranks peoples by climate. The temperatures in the table are right.",
+      "a": "No, the step from heat to character is not shown.",
+      "no": {
+       "Yes, true numbers make a true ranking.": "old-idea-passes",
+       "No, for no temperature can be measured.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Why did claims about climate and character please the empires of the time?",
+      "a": "They made rule over others look natural.",
+      "no": {
+       "They made ships sail faster.": "goes-beyond-the-text",
+       "They proved that no empire can ever last.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Hippocrates, a Greek doctor, already linked climate and character. So did a writer in old China.",
+      "a": "The idea is old and came up more than once.",
+      "no": {
+       "An idea that is so old must surely be true.": "old-idea-passes",
+       "The Greeks copied it from China.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Vidal de la Blache never used the word “possibilism” himself.",
+      "a": "Others named the way of thinking later.",
+      "no": {
+       "He was always against the idea of choice.": "goes-beyond-the-text",
+       "The way of thinking never existed.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The coast allows fishing, farming and trade; the town chose trade. Someone asks: “Who in the town chose?”",
+      "a": "critical geography",
+      "no": {
+       "environmental determinism": "nature-orders-or-allows",
+       "humanistic geography": "feeling-overlooked"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A model predicts how many people move between two towns, from size and distance. For one pair it is far off. A border lies between them.",
+      "a": "The model leaves something out.",
+      "no": {
+       "Models like this are always useless.": "one-tool-for-all",
+       "Borders are not things of any weight.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Counting is cold, so it cannot help people.”",
+      "a": "a map that showed which pump made people ill",
+      "no": {
+       "a map with a wrong number of streets": "goes-beyond-the-text",
+       "a count of stars on a clear night": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Rents near the park have doubled. One geographer asks how fast.",
+      "a": "Who has to move away?",
+      "no": {
+       "How large is the park?": "number-or-power",
+       "How warm is the park in summer?": "nature-orders-or-allows"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The old market hall is to be torn down. Numbers on stalls and buyers are ready.",
+      "a": "What do old customers feel is lost?",
+      "no": {
+       "What does a stall cost now?": "feeling-overlooked",
+       "Who owns the ground?": "number-or-power"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Each new school proves the last one wrong.”",
+      "a": "Geographers today still count and map.",
+      "no": {
+       "Determinism has been given up.": "new-is-right",
+       "Schools have different names.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "David Harvey wrote a book on exact method in 1969. In 1973 he wrote on justice and the city.",
+      "a": "One person can change the question.",
+      "no": {
+       "The first book was a forgery.": "goes-beyond-the-text",
+       "Exact method forbids talk of justice.": "one-tool-for-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A planner has perfect numbers on a street and wants to widen it. Residents say: “This is where we sit in the evening.”",
+      "a": "what the street is to them",
+      "no": {
+       "how wide the street is today": "feeling-overlooked",
+       "how many cars use it": "feeling-overlooked"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Deserts have few towns, so nature decides after all.”",
+      "a": "Limits are real, but they are not orders.",
+      "no": {
+       "Yes, nature gives the orders.": "nature-orders-or-allows",
+       "No, deserts have no limits.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“People can choose anything, whatever the land is like.”",
+      "a": "a possibilist, for the land has limits",
+      "no": {
+       "a possibilist, for people never choose": "nature-orders-or-allows",
+       "nobody, for this is possibilism": "nature-orders-or-allows"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An old textbook lists peoples with one trait each: proud, lazy, merry.",
+      "a": "Read it as a source about its writers.",
+      "no": {
+       "Learn the list, for it may still be useful.": "old-idea-passes",
+       "Correct the traits one by one.": "old-idea-passes"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Critical geographers find everything bad, as the name says.”",
+      "a": "asking how it came about and whom it serves",
+      "no": {
+       "writing bad reviews of places": "goes-beyond-the-text",
+       "refusing all maps and numbers": "one-tool-for-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two maps show one city: one by income, one with the places people love.",
+      "a": "Both, they answer different questions.",
+      "no": {
+       "The first, for only money can be counted.": "one-tool-for-all",
+       "The second, for love matters more than money.": "one-tool-for-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A new book says that coasts, climate and disease help to explain why some countries are rich.",
+      "a": "Which countries do not fit, and why?",
+      "no": {
+       "Which country has the very best climate?": "old-idea-passes",
+       "Which country would you like to visit?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Four geographers study a fishing town: one maps catches, one listens to songs, one reads who owns the boats, one compares two bays.",
+      "a": "Several ways can add up.",
+      "no": {
+       "Only one of them is a geographer.": "one-tool-for-all",
+       "Three of them waste their time.": "one-tool-for-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The Nile made Egypt.”",
+      "a": "The Nile offered chances that Egyptians used.",
+      "no": {
+       "The Nile forced Egyptians to be great.": "nature-orders-or-allows",
+       "The Nile had nothing at all to do with it.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A survey finds that streets with trees have fewer sick people.",
+      "a": "whether the trees are the reason",
+      "no": {
+       "which streets have trees": "goes-beyond-the-text",
+       "how many of the people were asked": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A school atlas from 1900 colors some lands as empty. People lived there.",
+      "a": "Who gained from calling them empty?",
+      "no": {
+       "Which color is used for the sea?": "goes-beyond-the-text",
+       "How many of these lands were really empty?": "number-or-power"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“I only look at facts, I have no way of thinking.”",
+      "a": "The facts you look for show your way of thinking.",
+      "no": {
+       "Good, then you cannot be wrong.": "one-tool-for-all",
+       "Bad, then you have no facts.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Yi-Fu Tuan wrote about topophilia, the love of place.",
+      "a": "a sailor who misses the harbor",
+      "no": {
+       "a harbor that is forty feet deep": "feeling-overlooked",
+       "a harbor that earns very much money": "feeling-overlooked"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A geographer counts benches, then asks who removed three of them and why.",
+      "a": "quantitative and critical",
+      "no": {
+       "determinism and humanistic": "wrong-group",
+       "possibilism and determinism": "wrong-group"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Ideas in geography come from pure thought alone.”",
+      "a": "Ideas fitted the wishes of their time.",
+      "no": {
+       "Ideas were written in books.": "goes-beyond-the-text",
+       "Ideas have several authors.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Since ideas fit their time, none can be better than another.”",
+      "a": "They can still be tested, and some fail.",
+      "no": {
+       "Then all are equally true.": "one-tool-for-all",
+       "Then only the oldest is true.": "old-idea-passes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-place-four-questions",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a parking lot",
+      "start": "who may park, and for how long?"
+     },
+     {
+      "place": "a river bank",
+      "start": "is the water a border or a way?"
+     },
+     {
+      "place": "a school yard",
+      "start": "which corner belongs to whom?"
+     },
+     {
+      "place": "a main street",
+      "start": "which shop is always full?"
+     }
+    ]
+   },
+   "materials": "paper folded into four",
+   "setup": "take {place}, real, from a photo or from a map; look at it for five minutes",
+   "ask": "corner 1, chance and choice: what does the land allow here, and what did people pick? | corner 2, count: what could you count in ten minutes, and what would it show? | corner 3, meaning: for whom is this place special? you can imagine a person | corner 4, power: who decided that it looks like this; who gains, who has to stay away? | one start: {start} | which corner told you something new?",
+   "watch": [
+    {
+     "see": "corner 1 says that the land made it so",
+     "means": "that is the old idea of orders",
+     "next": "name something else the land would allow"
+    },
+    {
+     "see": "corner 4 is empty",
+     "means": "decisions leave no sign",
+     "next": "look for fences, prices, names, opening hours"
+    },
+    {
+     "see": "corner 3 is about you only",
+     "means": "that counts, and others see it otherwise",
+     "next": "add somebody older, younger or new here"
+    }
+   ],
+   "safety": "look from a public place where you may stand; keep off roads, river edges and building sites; ask no strangers"
+  },
+  {
+   "id": "a-talk-across-time",
+   "can": "talk",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "one who counts and one who listens to stories",
+      "topic": "why people stay in a village that floods"
+     },
+     {
+      "pair": "one who says the land allows many things and one who asks who had the say",
+      "topic": "a new dam"
+     },
+     {
+      "pair": "one who maps numbers and one who asks who gains",
+      "topic": "a bus line that is to be closed"
+     },
+     {
+      "pair": "one who loves old places and one who tests models",
+      "topic": "where to put a new market"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two geographers meet: {pair}; they talk about {topic}",
+   "ask": "write twelve lines, six for each | each is at their best: a good reason, a good example, no fool | each asks one question that the other cannot answer well | one of them changes their mind a little; about what? | end with a question that both would like to study",
+   "watch": [
+    {
+     "see": "one only makes mistakes",
+     "means": "then you learn nothing about the idea",
+     "next": "give that side its strongest example"
+    },
+    {
+     "see": "they talk about their schools",
+     "means": "people talk about places",
+     "next": "let them point at something"
+    },
+    {
+     "see": "both agree at once",
+     "means": "the difference is lost",
+     "next": "ask what each would do on the first day of work there"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "who-would-ask-this",
+  "counterexample": "test-the-argument",
+  "find the error": "test-the-argument",
+  "new use": "one-place-four-questions",
+  "makes something": "a-talk-across-time"
+ },
+ "left_out": {
+  "which of the living schools is right": "geographers argue; only the claim that climate makes character is called failed",
+  "Marxism, feminism, postcolonial theory by name": "later pages; the question who gains is enough here"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Environmental_determinism",
+  "https://en.wikipedia.org/wiki/Paul_Vidal_de_La_Blache",
+  "https://en.wikipedia.org/wiki/Quantitative_revolution",
+  "https://en.wikipedia.org/wiki/Yi-Fu_Tuan",
+  "https://socialsci.libretexts.org/Courses/Coalinga_College/Cultural_Geography__(C-ID_GEOG_120)/01%3A_Introduction_to_Cultural_Geography/1.03%3A_Paradigm_Wars"
+ ],
+ "lines": {
+  "school": "which way of thinking speaks here?",
+  "school.d": "environmental determinism: nature decides",
+  "school.p": "possibilism: nature allows, people choose",
+  "school.q": "quantitative: count and test",
+  "school.h": "humanistic: what a place means",
+  "school.c": "critical: who has the power",
+  "school.d1": "a land feature is said to make a character",
+  "school.d2": "“must”: climate gives the order",
+  "school.d3": "one cause in nature for a whole history",
+  "school.d4": "the sea does it, not training or trade",
+  "school.d5": "climate alone is said to settle it",
+  "school.d6": "soil turned into character",
+  "school.p1": "one river, two choices",
+  "school.p2": "the land allowed both",
+  "school.p3": "one limit, three answers",
+  "school.p4": "a chance is not yet a choice",
+  "school.p5": "limits, with room inside them",
+  "school.p6": "that is the whole idea in one line",
+  "school.q1": "distance is measured and compared",
+  "school.q2": "a pattern in numbers",
+  "school.q3": "a model that can be tested",
+  "school.q4": "like must be compared with like",
+  "school.q5": "a pattern shows on the map",
+  "school.q6": "a rule is tested on new cases",
+  "school.h1": "the place holds a memory",
+  "school.h2": "love of a place is the question",
+  "school.h3": "from a building to a meaning",
+  "school.h4": "what the tree means to him decides the way",
+  "school.h5": "the same ground means two things",
+  "school.h6": "the tie between person and place",
+  "school.c1": "it asks who had the say",
+  "school.c2": "gain and loss are the question",
+  "school.c3": "it looks for a decision behind a pattern",
+  "school.c4": "signs show who had the power to name",
+  "school.c5": "a map is seen as somebody's work",
+  "school.c6": "a word served those with power",
+  "argue.i1": "which fact breaks the claim?",
+  "argue.i1.why": "think of Mali, the Maya cities or the Khmer state",
+  "argue.i2": "is the ranking scientific?",
+  "argue.i2.why": "good numbers do not save a bad conclusion",
+  "argue.i3": "which answer fits?",
+  "argue.i3.why": "when an idea is handy for the powerful, test it twice",
+  "argue.i4": "what does this show?",
+  "argue.i4.why": "age does not prove an idea",
+  "argue.i5": "what follows?",
+  "argue.i5.why": "names of schools often come from later writers",
+  "argue.i6": "which way of thinking asks this?",
+  "argue.i6.why": "“people chose” hides that some choose for others",
+  "argue.i7": "what does this show?",
+  "argue.i7.why": "a miss can teach where to look",
+  "argue.i8": "which case breaks it?",
+  "argue.i8.why": "in London in 1854 John Snow mapped cholera around a water pump",
+  "argue.i9": "what would a critical geographer add?",
+  "argue.i9.why": "who gains and who loses",
+  "argue.i10": "what would a humanistic geographer add?",
+  "argue.i10.why": "what the place means to those who used it",
+  "argue.i11": "which case breaks it?",
+  "argue.i11.why": "maps by computer are used in nearly every branch, together with other questions",
+  "argue.i12": "what does this show?",
+  "argue.i12.why": "he came to think that method alone was not enough",
+  "argue.i13": "what do the numbers miss?",
+  "argue.i13.why": "nobody had counted sitting",
+  "argue.i14": "which reply would a possibilist give?",
+  "argue.i14.why": "large desert cities exist, at a price for water",
+  "argue.i15": "who would object?",
+  "argue.i15.why": "possible does not mean everything",
+  "argue.i16": "what should you do with it?",
+  "argue.i16.why": "it tells more about those who made the list",
+  "argue.i17": "what does “critical” mean here?",
+  "argue.i17.why": "many critical studies are full of figures",
+  "argue.i18": "which one is true?",
+  "argue.i18.why": "choose the map after the question",
+  "argue.i19": "what should you ask so that it does not slip into determinism?",
+  "argue.i19.why": "land can matter without deciding; look for laws, trade and history too",
+  "argue.i20": "what do they show together?",
+  "argue.i20.why": "each sees what the others miss",
+  "argue.i21": "which wording would a possibilist choose?",
+  "argue.i21.why": "the river mattered, and so did canals, rules and work",
+  "argue.i22": "what can the survey alone not tell?",
+  "argue.i22.why": "richer streets may have more trees and better care",
+  "argue.i23": "what would a critical geographer ask?",
+  "argue.i23.why": "maps are made by somebody, for something",
+  "argue.i24": "which reply is best?",
+  "argue.i24.why": "to count shops or to ask for memories is a choice already",
+  "argue.i25": "which example fits?",
+  "argue.i25.why": "Greek: topos place, philia love",
+  "argue.i26": "which two ways are joined?",
+  "argue.i26.why": "good studies often join two ways",
+  "argue.i27": "what speaks against it?",
+  "argue.i27.why": "empires, wars, computers and protest each left a mark on the questions asked",
+  "argue.i28": "which reply is right?",
+  "argue.i28.why": "the claim that climate makes character failed its test"
+ }
+}

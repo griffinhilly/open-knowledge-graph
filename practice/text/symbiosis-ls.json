@@ -1,0 +1,223 @@
+{
+ "title": "Symbiosis",
+ "intro": "You are learning about symbiosis, two different kinds living closely together for a long time. You learn to tell who gains.",
+ "errors": {
+  "thinks-symbiosis-is-friendship": {
+   "means": "You may be giving both a gain where one is harmed, since symbiosis is often heard as teamwork.",
+   "next": "Ask whether the second partner is better or worse off."
+  },
+  "overlooks-the-second-gain": {
+   "means": "You may see a gain for one side only.",
+   "next": "Ask what the other one gets."
+  },
+  "overlooks-the-harm": {
+   "means": "A small harm is easy to miss, so the host may look untouched.",
+   "next": "Ask what the host loses."
+  },
+  "thinks-using-is-harming": {
+   "means": "You may be calling it harm because one uses the other.",
+   "next": "Ask what exactly the other loses."
+  },
+  "takes-a-meal-for-symbiosis": {
+   "means": "You may be taking a hunt for a partnership or a parasite.",
+   "next": "Ask whether they live together for long."
+  },
+  "thinks-animals-make-a-plan": {
+   "means": "You may be saying that the animals agreed or want to help.",
+   "next": "Ask how it helps its own young."
+  },
+  "claims-more-than-was-seen": {
+   "means": "The answer says more than the notes show, since a good story is tempting.",
+   "next": "Ask what was counted or measured."
+  },
+  "picks-an-odd-reason": {
+   "means": "The answer you chose does not follow from the text.",
+   "next": "Read the text again and point to the words that decide."
+  }
+ },
+ "tasks": {
+  "plus-zero-or-minus": {
+   "title": "Plus, zero or minus?",
+   "about": "This checks that you can find the sign for each partner."
+  },
+  "read-the-notes-on-two-partners": {
+   "title": "Read the notes",
+   "about": "This checks that you can decide what kind of partnership it is, and where an argument breaks."
+  },
+  "ask-both-partners": {
+   "title": "Ask both partners",
+   "materials": "paper and pencil",
+   "setup": "The pair: {p}.\nNotes: {n}.",
+   "say": "1. For each partner write what it gets from the other and what it pays.\n2. Give each a sign: +, 0 or -.\n3. Rate how sure you are of each, 1 to 5, and say why not higher.\n4. Compare: {s}.\n5. Plan a test: take one partner away. What would you count, and what stays the same?",
+   "watch": [
+    {
+     "see": "If you wrote a sign for one side only:",
+     "means": "You stopped halfway.",
+     "next": "Tell the story again as the other partner."
+    },
+    {
+     "see": "If you gave a 0 with 5 points:",
+     "means": "You are trusting a calm look.",
+     "next": "Ask who measured it."
+    },
+    {
+     "see": "If you wrote that one wants to help:",
+     "means": "The sentence gives it a plan.",
+     "next": "Say what its own young get from it."
+    },
+    {
+     "see": "If your sign differs from the comparison, with a good reason from the notes:",
+     "means": "This may be a gray case.",
+     "next": "Write down what new fact would settle it."
+    }
+   ],
+   "values": {
+    "a shrimp and a fish share one burrow": "a shrimp and a fish share one burrow",
+    "the shrimp digs and keeps the burrow open; it sees badly; the fish stands at the door and darts in when danger comes, and then the shrimp stays in too": "the shrimp digs, keeps the burrow open and sees badly. The fish stands at the door and darts in when danger comes, and then the shrimp stays in too",
+    "fish +, shrimp +": "fish +, shrimp +",
+    "a small slim fish hides inside a sea cucumber": "a small slim fish hides inside a sea cucumber",
+    "by day the fish slips into the back end of the sea cucumber; at night it goes out to feed; most sea cucumbers show no wounds; some kinds of this fish nibble at their host": "by day the fish slips into the back end of the sea cucumber, and at night it goes out to feed. Most sea cucumbers show no wounds, but some kinds of this fish nibble at their host",
+    "fish +, sea cucumber 0, or - where it nibbles": "fish +, sea cucumber 0, or - where the fish nibbles",
+    "a yellow vine on nettles": "a yellow vine on nettles",
+    "the vine has no green leaves; its small pegs grow into the stems of the nettles; nettles under it are shorter and make fewer seeds": "the vine has no green leaves, and its small pegs grow into the stems of the nettles. Nettles under it are shorter and make fewer seeds",
+    "vine +, nettles -": "vine +, nettles -",
+    "a honeyguide bird and people in parts of Africa": "a honeyguide bird and people in parts of Africa",
+    "the bird calls and flies ahead to wild bee nests; people open the nest and take honey; the bird eats the wax that is left": "the bird calls and flies ahead to wild bee nests. People open the nest and take honey, and the bird eats the wax that is left",
+    "both +; since they meet only for a while, not all would call it symbiosis": "both +. They meet only for a while, so not all would call it symbiosis"
+   }
+  },
+  "when-the-sign-flips": {
+   "title": "When the sign flips",
+   "materials": "paper and pencil",
+   "setup": "The pair: {p}.",
+   "say": "1. Write the two signs as things stand.\n2. Now something changes: {c}.\n3. Write the signs again. A hint: {h}.\n4. Draw a line with -, 0 and + and move a dot for each partner.\n5. Write a rule: the sign belongs not only to the pair, but also to …\n6. Find an example from nature, not from people you know.",
+   "watch": [
+    {
+     "see": "If your dots do not move:",
+     "means": "You are looking at the pair only.",
+     "next": "Ask what the change does to the cost."
+    },
+    {
+     "see": "If your sentence ends with the place, the time or the number:",
+     "means": "You have found the rule.",
+     "next": "Tell it to somebody with your own example."
+    },
+    {
+     "see": "If both dots move to the right each time:",
+     "means": "You are hoping for a good end.",
+     "next": "Look for the partner that pays."
+    }
+   ],
+   "values": {
+    "ants and a tree that feeds them; leaf eaters are common": "ants and a tree that feeds them, where leaf eaters are common",
+    "the leaf eaters are gone for twenty years": "the leaf eaters are gone for twenty years",
+    "the guard is not needed, but the food still costs the tree sugar": "the guard is not needed, but the food still costs the tree sugar",
+    "one orchid on a strong branch": "one orchid on a strong branch",
+    "there are three hundred of them, full of rain water": "there are three hundred of them, full of rain water",
+    "weight and shade begin to matter": "weight and shade begin to matter",
+    "bacteria that live on healthy skin and do no harm": "bacteria that live on healthy skin and do no harm",
+    "some get into a deep cut": "some get into a deep cut",
+    "in the wrong place a harmless guest can make a person ill": "in the wrong place a harmless guest can make a person ill"
+   }
+  }
+ },
+ "lines": {
+  "sign": "What is it for the two partners? Tap one. Then tap the check mark.",
+  "sign.pp": "Each is better off with the other.",
+  "sign.po": "One is better off, and no real cost or gain is known for the other.",
+  "sign.pm": "One lives at the cost of the other.",
+  "sign.w1": "One gets shelter and the other gets protection.",
+  "sign.w2": "One gets food and the other gets a home.",
+  "sign.w3": "Both get to live on wood, which neither could do alone.",
+  "sign.w4": "One gets water and shelter and the other gets sugar.",
+  "sign.w5": "One gets nitrogen and the other gets sugar.",
+  "sign.w6": "One gets food and room and the other gets a guard.",
+  "sign.w7": "One gets a meal and the other gets rid of pests.",
+  "sign.w8": "One gets water and the other gets sugar.",
+  "sign.w9": "One gets sweet food and the other gets protection.",
+  "sign.w10": "One gets a place to grow and the other gets its pollen carried.",
+  "sign.w11": "One gets vitamins and the other gets warmth and food.",
+  "sign.w12": "The orchid gets light, and the branch hardly notices.",
+  "sign.w13": "The bird gets a safe place, and the oak pays no known cost.",
+  "sign.w14": "The crab gets a safe tunnel, and the worm seems to lose nothing.",
+  "sign.w15": "The bird gets more insects, and the cow loses nothing.",
+  "sign.w16": "The moss gets a damp place, and the bark stays whole.",
+  "sign.w17": "The fern gets a place in the light, and the tree loses nothing.",
+  "sign.w18": "The spider gets a pole, and the stem loses nothing.",
+  "sign.w19": "The mites get a ride, and the beetle flies on as before.",
+  "sign.w20": "The owl gets a home, and the first owner is gone.",
+  "sign.w21": "The swallows get a dry room, and the horses get nothing either way.",
+  "sign.w22": "The seed gets a ride, and the fox hardly feels it.",
+  "sign.w23": "The tick gets blood, and the dog loses it and may catch an illness.",
+  "sign.w24": "The worm gets fed, and the cow loses food.",
+  "sign.w25": "The fleas get fed, and the cat gets bites and loses blood.",
+  "sign.w26": "The mistletoe gets water, and the tree pays for it.",
+  "sign.w27": "The cuckoo chick gets fed, and the small birds lose their young.",
+  "sign.w28": "The fungus gets food, and the person gets sore skin.",
+  "sign.w29": "The lice get food, and the hen's feathers get thin.",
+  "sign.w30": "The vine gets sugar, and the clover loses it.",
+  "sign.w31": "The parasites get a place to grow, and the person falls ill.",
+  "sign.w32": "The worm gets food, and the fish stays thin.",
+  "sign.w33": "The young wasps get food, and the caterpillar is killed in the end.",
+  "pairs.i1": "Which pair shows that she is wrong? Tap one. Then tap the check mark.",
+  "pairs.i1.why": "The word only says that two kinds live closely together.",
+  "pairs.i2": "Why is this not called parasitism? Tap one. Then tap the check mark.",
+  "pairs.i2.why": "A parasite stays on or in its host, while the hunt is over in a minute.",
+  "pairs.i3": "What does this show? Tap one. Then tap the check mark.",
+  "pairs.i3.why": "Taking one partner away shows what it did for the other.",
+  "pairs.i4": "What has the 0 turned into? Tap one. Then tap the check mark.",
+  "pairs.i4.why": "The sign can change with numbers.",
+  "pairs.i5": "Which reason fits best? Tap one. Then tap the check mark.",
+  "pairs.i5.why": "Parasites that kept a living host had more time to spread their young.",
+  "pairs.i6": "What follows? Tap one. Then tap the check mark.",
+  "pairs.i6.why": "What counts is whether enough young reach a new host.",
+  "pairs.i7": "What does that show? Tap one. Then tap the check mark.",
+  "pairs.i7.why": "Most of the food goes with the algae, and corals can recover if the heat ends soon.",
+  "pairs.i8": "Which step does not fit the notes? Tap one. Then tap the check mark.",
+  "pairs.i8.why": "Oxpeckers do both, and scientists still argue whether the ox gains or loses in the end.",
+  "pairs.i9": "What did the test compare? Tap one. Then tap the check mark.",
+  "pairs.i9.why": "Only one thing differed, so it is a fair test of the partner.",
+  "pairs.i10": "What has changed? Tap one. Then tap the check mark.",
+  "pairs.i10.why": "Where nitrogen is plentiful, the sugar paid to the bacteria buys little.",
+  "pairs.i11": "How sure is the zero? Tap one. Then tap the check mark.",
+  "pairs.i11.why": "No complaint is not the same as no cost, and heavy barnacles may slow a whale.",
+  "pairs.i12": "Is it a parasite? Tap one. Then tap the check mark.",
+  "pairs.i12.why": "Making some of its own food does not undo the taking.",
+  "pairs.i13": "Why do the ants do that? Tap one. Then tap the check mark.",
+  "pairs.i13.why": "Ants that defended their home kept food and room for their own young.",
+  "pairs.i14": "What did the ants give the tree? Tap one. Then tap the check mark.",
+  "pairs.i14.why": "With the guards gone, the leaves are eaten.",
+  "pairs.i15": "What does that tell us? Tap one. Then tap the check mark.",
+  "pairs.i15.why": "Without leaf eaters the guard is worth less, so the partnership depends on its surroundings.",
+  "pairs.i16": "What would you write? Tap one. Then tap the check mark.",
+  "pairs.i16.why": "Both get what they lack.",
+  "pairs.i17": "What would you write? Tap one. Then tap the check mark.",
+  "pairs.i17.why": "The food goes to the worm.",
+  "pairs.i18": "Why is this no symbiosis at all? Tap one. Then tap the check mark.",
+  "pairs.i18.why": "Symbiosis takes two living kinds.",
+  "pairs.i19": "Why is this no symbiosis? Tap one. Then tap the check mark.",
+  "pairs.i19.why": "Symbiosis is between different kinds.",
+  "pairs.i20": "What is beyond dispute? Tap one. Then tap the check mark.",
+  "pairs.i20.why": "Books differ on whether short visits are symbiosis, but that both gain is clear.",
+  "pairs.i21": "What does that hint at? Tap one. Then tap the check mark.",
+  "pairs.i21.why": "It is a hint and not a proof, since the medicine can also act by itself.",
+  "pairs.i22": "What will the trees lack? Tap one. Then tap the check mark.",
+  "pairs.i22.why": "Only the fig wasp carries the fig's pollen.",
+  "pairs.i23": "What does the first half of the notes show? Tap one. Then tap the check mark.",
+  "pairs.i23.why": "Many algae in lichens can live alone, but “prisoner” is a picture and not a finding.",
+  "pairs.i24": "What happens to that louse? Tap one. Then tap the check mark.",
+  "pairs.i24.why": "When a host is gone, so is all that lives only on it.",
+  "pairs.i25": "Who gains? Tap one. Then tap the check mark.",
+  "pairs.i25.why": "The crab gets protection, and the anemones get rides and food.",
+  "pairs.i26": "What is a better sentence? Tap one. Then tap the check mark.",
+  "pairs.i26.why": "Those whose ways fitted a partner had more young, and that is all it takes.",
+  "pairs.i27": "What might the 0 of the shark become? Tap one. Then tap the check mark.",
+  "pairs.i27.why": "New facts can move a pair to another group.",
+  "pairs.i28": "What must she find out before calling it + +? Tap one. Then tap the check mark.",
+  "pairs.i28.why": "Living inside shows only closeness, and the signs need proof.",
+  "pairs.i29": "What should he correct? Tap one. Then tap the check mark.",
+  "pairs.i29.why": "A small loss would already be a minus.",
+  "pairs.i30": "Which sentence is true? Tap one. Then tap the check mark.",
+  "pairs.i30.why": "Head lice walk from hair to hair and do not care how clean it is. So nobody has to be ashamed."
+ }
+}

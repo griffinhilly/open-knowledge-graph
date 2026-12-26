@@ -23,30 +23,40 @@ status: validated
 # Wave Properties: Amplitude, Frequency, and Wavelength
 
 ## Core Idea
-Waves carry energy from one place to another without moving matter permanently. Every wave has three key properties: amplitude (how tall the wave is, related to energy and loudness/brightness), frequency (how many wave cycles pass a point per second, measured in hertz), and wavelength (the distance from one crest to the next). These three properties fully describe a wave's shape and behavior.
+A wave carries energy along, while the stuff it runs through only swings to and fro. Amplitude is how far it swings from the resting line. Frequency is how many waves pass in one second, counted in hertz. Wavelength is the distance from crest to crest. Speed = frequency × wavelength.
 
 ## How It's Best Learned
-Use a Slinky or rope to create waves and change their amplitude (shake harder) and frequency (shake faster). Observe that faster shaking makes shorter wavelengths. Use an oscilloscope app to visualize sound waves and see how pitch corresponds to frequency and volume corresponds to amplitude.
+Do these steps alone or with a partner.
+
+1. Lay a rope or a long scarf flat on the floor and move one end from side to side. Look at the bumps from above.
+2. Keep the same beat and swing wider. What changes?
+3. Keep the same width and use a quicker beat. What changes?
+4. Draw what you saw. Draw the resting line first, then mark amplitude and wavelength.
+5. Count how many bumps you make in ten seconds and divide by ten. That is the frequency in hertz.
+6. If you are stuck, ask about every number: is it a height, a length along the way, a count for each second, or a speed?
+
+Clear the floor. Keep the rope low and around nobody’s neck, and put it away after.
 
 ## Common Misconceptions
-- Waves carry matter from one place to another. (Waves carry energy, not matter. Water molecules in an ocean wave move up and down but do not travel with the wave.)
-- Higher frequency means bigger amplitude. (Frequency and amplitude are independent. You can have a high-frequency, low-amplitude wave or a low-frequency, high-amplitude wave.)
-- Wavelength is the height of the wave. (Wavelength is the horizontal distance between identical points on consecutive cycles — like crest to crest. The height is the amplitude.)
-- All waves have the same speed, so frequency and wavelength are the same thing. (Different waves travel at different speeds, and for any given wave, higher frequency means shorter wavelength.)
+- “A wave takes the stuff along.” The stuff swings about its place and only the energy goes on.
+- “Quicker shaking makes the wave travel faster.” The rope sets the speed, and the waves just get shorter.
+- It is easy to believe that amplitude is measured from trough, the bottom, to crest. It is from the resting line to the crest, half of that.
+- “A high note is a loud one.” High is frequency, loud is amplitude.
+- “Wavelength is a height.” It lies along the way.
 
 ## Questions
 
 ```yaml
-- question: "If you shake a rope faster, what happens to the wavelength of the waves you create?"
+- question: "You shake the same rope, just as tight, twice as often. What happens to the wave?"
   type: multiple-choice
-  options: ["Wavelength increases", "Wavelength decreases", "Wavelength stays the same", "Wavelength becomes zero"]
+  options: ["It travels twice as fast, and each wave is as long as before", "It travels as fast as before, and each wave is half as long", "Each wave is twice as long", "Each wave is twice as tall"]
   answer: 1
-  explanation: "For a wave on a rope (where speed is roughly constant), increasing the frequency means each wave cycle takes less distance to complete, so the wavelength decreases."
+  explanation: "The rope sets the speed. Twice as many waves must fit into the same way, so each is half as long. The height depends on how wide you shake."
 
-- question: "The amplitude of a wave determines its loudness (for sound) or brightness (for light)."
+- question: "A loud sound always has a higher frequency than a quiet one."
   type: true-false
-  answer: true
-  explanation: "Amplitude measures the energy carried by a wave. For sound waves, greater amplitude means louder sound. For light waves, greater amplitude means brighter light."
+  answer: false
+  explanation: "Loud goes with amplitude, high with frequency. A loud drum can be low and a quiet flute high."
 
 - question: "What is the difference between frequency and wavelength?"
   type: short-answer
@@ -55,12 +65,28 @@ Use a Slinky or rope to create waves and change their amplitude (shake harder) a
 ```
 
 ## Explainer
-Drop a pebble into a pond and ripples spread outward in circles. Those ripples are **waves**, and they carry energy from the point of impact to the shore. But here is the key: the water itself does not travel to the shore. Each water molecule simply bobs up and down as the wave passes through. Waves are disturbances that transport energy without permanently moving matter.
+A leaf lies on a pond. Ripples pass, and the leaf bobs but stays nearly where it was. A **wave** carries energy, not stuff.
 
-Every wave can be described by three fundamental properties. **Amplitude** is the maximum displacement from the resting position — essentially, how "tall" the wave is. For a sound wave, amplitude determines loudness: a loud shout has a large amplitude, while a whisper has a small one. For a light wave, amplitude relates to brightness. Amplitude is directly connected to the energy a wave carries — double the amplitude and you quadruple the energy.
+Draw a wave with its resting line through the middle. There are three measures to start with.
 
-**Frequency** is the number of complete wave cycles that pass a given point each second. It is measured in **hertz** (Hz), where 1 Hz means one cycle per second. A tuning fork vibrating at 440 Hz produces 440 complete sound wave cycles every second — the musical note A above middle C. Higher frequency means higher pitch for sound and bluer color for visible light.
+- **Amplitude**: from the resting line to a crest, the top of a wave.
+- **Wavelength**: from one crest to the next.
+- **Frequency**: how many waves pass in one second. You count it rather than measure it with a ruler. One wave a second is 1 **hertz**.
 
-**Wavelength** is the distance from one crest to the next crest (or one trough to the next trough, or any point to the next identical point). It is measured in meters, though for light waves it is often given in nanometers (billionths of a meter). Wavelength and frequency are inversely related: when frequency goes up, wavelength goes down, as long as the wave speed stays constant.
+You can notice these. A louder sound or a brighter light has more amplitude. A higher tone has more frequency. From red to violet light the frequency goes up.
 
-These three properties are not just abstract numbers. They connect directly to your everyday experience. When you turn up the volume on a speaker, you are increasing the amplitude. When you change radio stations, you are selecting a different frequency. When you see a rainbow, you are seeing different wavelengths of light separated out by water droplets. Understanding these properties is the foundation for studying all wave phenomena — from sound and music to light, radio, and beyond.
+The fourth measure is speed:
+
+speed = frequency × wavelength
+
+Why? If 5 waves pass in a second and each is 2 m long, 10 m of wave go by.
+
+**Worked example.** A toy spring carries a wave of 2 hertz with a wavelength of 0.9 m.
+
+2 × 0.9 = 1.8 m in one second
+
+Now shake at 4 hertz, with the spring stretched the same. The speed stays 1.8 m/s, so the wavelength is 1.8 ÷ 4 = 0.45 m. Twice as often, half as long.
+
+The stuff sets the speed. A tighter rope is faster. Shaking harder or quicker does not change it.
+
+Sound, light, sea waves and earthquake waves are all described with these measures.

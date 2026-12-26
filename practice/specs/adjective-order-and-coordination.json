@@ -1,0 +1,705 @@
+{
+ "topic": "adjective-order-and-coordination",
+ "learner": "self",
+ "understand": {
+  "order": "when several adjectives stand before a noun, most speakers use one order: opinion, size, age, color, origin, material: a lovely little old French clock",
+  "habit": "it is a strong habit, not a law: books differ about the place of shape, and people break it to point something out: the RED big one, not the blue big one",
+  "sense": "sometimes the order changes the sense: a fake old coin, an old fake coin",
+  "comma": "a comma stands between two adjectives of equal rank: a cold, wet wind; test: and fits between them, and they can change places",
+  "none": "no comma where the second word belongs closely to the noun: a tall oak tree; the test fails: a tall and oak tree",
+  "both": "for some pairs careful writers differ; the two tests give a good answer most of the time"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "chooses the order most speakers use"
+  },
+  "comma": {
+   "claim": "produce",
+   "does": "decides about the comma with the two tests"
+  },
+  "sense": {
+   "claim": "explain",
+   "does": "shows how a new order changes the sense or points something out"
+  },
+  "label": {
+   "claim": "transfer",
+   "does": "writes a description that is rich and still easy to read"
+  }
+ },
+ "errors": {
+  "near-word-too-far": {
+   "looks": "puts the word for the material, the place or the kind too far from the noun",
+   "suggests": "may list the words as they come to mind",
+   "next": "which word says what kind of thing it is? it stays beside the noun"
+  },
+  "opinion-too-late": {
+   "looks": "puts the opinion after a fact such as size or color",
+   "suggests": "may start with what can be seen",
+   "next": "say it aloud: which version have you heard before?"
+  },
+  "no-comma-between-equals": {
+   "looks": "leaves out the comma between equals",
+   "suggests": "may hear no stop there",
+   "next": "try “and” between them: does it work? then a comma may stand there"
+  },
+  "comma-by-habit": {
+   "looks": "sets a comma because there are two adjectives",
+   "suggests": "may have learned: two adjectives, one comma",
+   "next": "try “and” between them, then change their places"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-order-most-people-use",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "order",
+    "items": [
+     {
+      "id": "i1",
+      "show": "He wore ___ jacket.",
+      "a": "a nice red leather",
+      "no": {
+       "a nice leather red": "near-word-too-far",
+       "a red nice leather": "opinion-too-late"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "On the shelf ticked ___ clock.",
+      "a": "a lovely old French",
+      "no": {
+       "a lovely French old": "near-word-too-far",
+       "a French lovely old": "opinion-too-late"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Mei carried ___ boxes.",
+      "a": "three small wooden",
+      "no": {
+       "three wooden small": "near-word-too-far",
+       "wooden three small": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "We were followed by ___ dog.",
+      "a": "an ugly big brown",
+      "no": {
+       "an ugly brown big": "near-word-too-far",
+       "a big brown ugly": "opinion-too-late"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Who has seen my ___ spoons?",
+      "a": "six tiny silver",
+      "no": {
+       "six silver tiny": "near-word-too-far",
+       "silver six tiny": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "They came in ___ car.",
+      "a": "a horrible old green",
+      "no": {
+       "a horrible green old": "near-word-too-far",
+       "a green horrible old": "opinion-too-late"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Above the hill flew ___ kite.",
+      "a": "a huge yellow paper",
+      "no": {
+       "a huge paper yellow": "near-word-too-far",
+       "a yellow paper huge": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "I need ___ gloves.",
+      "a": "warm black wool",
+      "no": {
+       "warm wool black": "near-word-too-far",
+       "black wool warm": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "He drinks out of ___ cup.",
+      "a": "a strange white plastic",
+      "no": {
+       "a strange plastic white": "near-word-too-far",
+       "a white strange plastic": "opinion-too-late"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "She read us ___ poem.",
+      "a": "a funny short Russian",
+      "no": {
+       "a funny Russian short": "near-word-too-far",
+       "a short Russian funny": "opinion-too-late"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "It took a day to move ___ tables.",
+      "a": "four heavy iron garden",
+      "no": {
+       "four iron garden heavy": "near-word-too-far",
+       "four garden heavy iron": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Is that ___ hat yours?",
+      "a": "awful purple straw",
+      "no": {
+       "awful straw purple": "near-word-too-far",
+       "purple awful straw": "opinion-too-late"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Never lend anybody your ___ boots.",
+      "a": "expensive brown hiking",
+      "no": {
+       "expensive hiking brown": "near-word-too-far",
+       "brown hiking expensive": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "At the corner stood ___ bus.",
+      "a": "a big red London",
+      "no": {
+       "a big London red": "near-word-too-far",
+       "a red London big": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "What the cook wants is ___ knife.",
+      "a": "a good small bread",
+      "no": {
+       "a good bread small": "near-word-too-far",
+       "a bread good small": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In the sand lay ___ rings.",
+      "a": "two thin gold",
+      "no": {
+       "two gold thin": "near-word-too-far",
+       "thin gold two": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Leo is writing ___ story.",
+      "a": "a silly new pirate",
+      "no": {
+       "a silly pirate new": "near-word-too-far",
+       "a pirate silly new": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Knock at ___ door.",
+      "a": "a tall white wooden",
+      "no": {
+       "a tall wooden white": "near-word-too-far",
+       "a white wooden tall": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Omar found ___ socks.",
+      "a": "his smelly green football",
+      "no": {
+       "his smelly football green": "near-word-too-far",
+       "his football green smelly": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "For sale: ___ teapot",
+      "a": "a charming tiny Chinese",
+      "no": {
+       "a charming Chinese tiny": "near-word-too-far",
+       "a Chinese charming tiny": "opinion-too-late"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Aunt May knitted ___ sweater.",
+      "a": "an itchy gray wool",
+      "no": {
+       "an itchy wool gray": "near-word-too-far",
+       "a gray wool itchy": "opinion-too-late"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "What rang was ___ bell.",
+      "a": "a heavy brass school",
+      "no": {
+       "a heavy school brass": "near-word-too-far",
+       "a school brass heavy": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The box held ___ letters.",
+      "a": "many long handwritten love",
+      "no": {
+       "many long love handwritten": "near-word-too-far",
+       "many love long handwritten": "near-word-too-far"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "They climbed ___ mountain.",
+      "a": "an amazing high Swiss",
+      "no": {
+       "an amazing Swiss high": "near-word-too-far",
+       "a Swiss amazing high": "opinion-too-late"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Omar bought ___ lamp.",
+      "a": "a cheap black metal",
+      "no": {
+       "a cheap metal black": "near-word-too-far",
+       "a black metal cheap": "near-word-too-far"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "comma-between-them",
+   "can": "comma",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "comma",
+    "groups": {
+     "c": "yes, a comma",
+     "n": "no comma"
+    },
+    "items": [
+     {
+      "t": "It was a long boring speech.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "A rude selfish guest ate all the cake.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "Who left this dark dusty attic open?",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "She gave me a clear simple answer.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "We climbed a narrow slippery path.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "A greedy cruel king once ruled the island.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "Ask for Mr. Osei, an honest hardworking baker.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "It takes a patient careful hand to mend a watch.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "The nurse has a gentle soothing voice.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "What a loud silly quarrel!",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "After a slow painful climb we saw the sea.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "He is not a careless lazy worker.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "They live on a noisy crowded street.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "A proud stubborn goat blocked the road.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "Her kind quiet manner calmed the horse.",
+      "g": "c",
+      "e": {
+       "n": "no-comma-between-equals"
+      }
+     },
+     {
+      "t": "We sat under a tall oak tree.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "A famous Greek poet slept in this bed.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "Who left this broken kitchen chair here?",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "She gave me a small wooden box.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "The new bus driver sings.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "A long train ride makes him hungry.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "Ask for a large tomato soup.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "It takes a sharp steel knife to cut it.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "The town has a good public library.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "What a big brass band!",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "On a hot summer night we heard the owl.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "He is not a young math student.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "A loud fire alarm woke the guests.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "Behind the ivy she found a rusty garden gate.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     },
+     {
+      "t": "Grandpa wears an old straw hat.",
+      "g": "n",
+      "e": {
+       "c": "comma-by-habit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-other-way-round",
+   "can": "sense",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a fake old coin",
+      "b": "an old fake coin",
+      "d": "the first is new and only looks old; the second is a fake that was made long ago"
+     },
+     {
+      "a": "the big red one",
+      "b": "the red big one",
+      "d": "the second needs a loud red: there are several big ones, and you mean the red one"
+     },
+     {
+      "a": "my first bad year",
+      "b": "my bad first year",
+      "d": "in the first there were good years before it; in the second it was the very first year, and it was bad"
+     },
+     {
+      "a": "the last three pages",
+      "b": "the three last pages",
+      "d": "mostly the same; the first is usual; the second may also mean three pages that are each a last page"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two orders: “{a}”; “{b}”",
+   "ask": "what does each one say? draw them or tell a tiny story for each | compare with this: {d} | write a line of talk in which the second order is just what is needed | now find a pair of your own in which the order makes a difference, or in which it makes none | say in one sentence: when may a speaker break the usual order?",
+   "watch": [
+    {
+     "see": "finds no difference",
+     "means": "some pairs differ only by what is stressed",
+     "next": "read the second aloud with a loud first word"
+    },
+    {
+     "see": "says that the second is always wrong",
+     "means": "it is rarer, not wrong",
+     "next": "ask what question it could answer: “which one?”"
+    },
+    {
+     "see": "the drawing for both is the same",
+     "means": "the words also sort a group",
+     "next": "draw all the things from which one is chosen"
+    },
+    {
+     "see": "finds a new pair",
+     "means": "a good find",
+     "next": "test it: does another reader see the same difference?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "for-the-catalog",
+   "can": "label",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a teapot nobody has bought for ten years",
+      "x": "A charming tiny Chinese teapot with a cracked lid"
+     },
+     {
+      "t": "a coat with eleven pockets",
+      "x": "A heavy green winter coat with eleven deep pockets"
+     },
+     {
+      "t": "a lamp that hums",
+      "x": "An odd little brass lamp that hums when it is cold"
+     },
+     {
+      "t": "a boat for one person and one dog",
+      "x": "A light blue rowing boat for one rower and a calm, patient dog"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write the catalog text for: {t}",
+   "ask": "list ten words that describe it: opinion, size, age, color, origin (where from), material (made of), purpose (what kind) | choose three for the place before the noun, and put them in the order that sounds usual | put one more fact after the noun, with “with”, “that” or “for”; example: “{x}” | check each pair of adjectives: does “and” fit between them? then think about a comma | write a second text with all ten words before the noun, and read both aloud: which one sells the thing?",
+   "watch": [
+    {
+     "see": "five adjectives in a row",
+     "means": "right perhaps, but heavy",
+     "next": "move two of them behind the noun"
+    },
+    {
+     "see": "all words are opinions",
+     "means": "the reader still cannot see it",
+     "next": "trade two of them for facts"
+    },
+    {
+     "see": "a comma before the noun",
+     "means": "never there: the last adjective goes straight on to the noun",
+     "next": "cover the noun: the comma has nothing to divide"
+    },
+    {
+     "see": "unsure about a comma",
+     "means": "with some pairs good writers differ",
+     "next": "use the two tests and write down what they say"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "shape and age": "books give them in different orders; not scored",
+  "two adjectives of the same kind, little old, big fat": "habits differ; not scored",
+  "comma before the last and": "style guides differ"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Adjective",
+  "https://owl.purdue.edu/owl/general_writing/punctuation/commas/extended_rules_for_commas.html"
+ ],
+ "lines": {
+  "order.i1": "which order of the adjectives would most speakers of English use?",
+  "order.i1.why": "opinion, color, material",
+  "order.i2": "which order of the adjectives would most speakers of English use?",
+  "order.i2.why": "opinion, age, origin",
+  "order.i3": "which order of the adjectives would most speakers of English use?",
+  "order.i3.why": "number, size, material",
+  "order.i4": "which order of the adjectives would most speakers of English use?",
+  "order.i4.why": "opinion, size, color",
+  "order.i5": "which order of the adjectives would most speakers of English use?",
+  "order.i5.why": "number, size, material",
+  "order.i6": "which order of the adjectives would most speakers of English use?",
+  "order.i6.why": "opinion, age, color",
+  "order.i7": "which order of the adjectives would most speakers of English use?",
+  "order.i7.why": "size, color, material",
+  "order.i8": "which order of the adjectives would most speakers of English use?",
+  "order.i8.why": "quality, color, material",
+  "order.i9": "which order of the adjectives would most speakers of English use?",
+  "order.i9.why": "opinion, color, material",
+  "order.i10": "which order of the adjectives would most speakers of English use?",
+  "order.i10.why": "opinion, length, origin",
+  "order.i11": "which order of the adjectives would most speakers of English use?",
+  "order.i11.why": "number, weight, material, purpose",
+  "order.i12": "which order of the adjectives would most speakers of English use?",
+  "order.i12.why": "opinion, color, material",
+  "order.i13": "which order of the adjectives would most speakers of English use?",
+  "order.i13.why": "opinion, color, purpose",
+  "order.i14": "which order of the adjectives would most speakers of English use?",
+  "order.i14.why": "size, color, origin",
+  "order.i15": "which order of the adjectives would most speakers of English use?",
+  "order.i15.why": "opinion, size, purpose",
+  "order.i16": "which order of the adjectives would most speakers of English use?",
+  "order.i16.why": "number, thickness, material",
+  "order.i17": "which order of the adjectives would most speakers of English use?",
+  "order.i17.why": "opinion, age, type",
+  "order.i18": "which order of the adjectives would most speakers of English use?",
+  "order.i18.why": "size, color, material",
+  "order.i19": "which order of the adjectives would most speakers of English use?",
+  "order.i19.why": "whose, opinion, color, purpose",
+  "order.i20": "which order of the adjectives would most speakers of English use?",
+  "order.i20.why": "opinion, size, origin",
+  "order.i21": "which order of the adjectives would most speakers of English use?",
+  "order.i21.why": "opinion, color, material",
+  "order.i22": "which order of the adjectives would most speakers of English use?",
+  "order.i22.why": "weight, material, purpose",
+  "order.i23": "which order of the adjectives would most speakers of English use?",
+  "order.i23.why": "number, length, how made, type",
+  "order.i24": "which order of the adjectives would most speakers of English use?",
+  "order.i24.why": "opinion, size, origin",
+  "order.i25": "which order of the adjectives would most speakers of English use?",
+  "order.i25.why": "price, color, material",
+  "comma": "put “and” between the two adjectives, then swap them: does a comma belong between them?",
+  "comma.c": "coordinate adjectives: each describes the noun by itself, so “and” fits between them and they can swap places",
+  "comma.n": "cumulative adjectives: the second forms a unit with the noun, so “and” does not fit and they cannot swap places"
+ }
+}

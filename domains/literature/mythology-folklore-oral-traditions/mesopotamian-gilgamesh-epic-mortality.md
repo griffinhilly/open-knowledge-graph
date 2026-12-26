@@ -22,63 +22,85 @@ status: draft
 # Gilgamesh and Mesopotamian Mortality: The Quest for Immortality
 
 ## Core Idea
-The Epic of Gilgamesh, one of the world's oldest surviving literary works, narrates the Sumerian king's quest for immortality after his friend Enkidu's death. Despite finding a plant that restores youth, Gilgamesh loses it and comes to accept mortality as the human condition. The epic explores friendship, grief, and the limits of human ambition, ultimately affirming life's meaning despite inevitable death.
+The “Epic of Gilgamesh”, from the land between the Tigris and the Euphrates, is one of the oldest long poems we have. King Gilgamesh loses his friend Enkidu and is afraid that he too must die. He goes to the end of the world to find life without end, and comes home without it. The poem lets several people answer his question. What you make of the ending is up to you.
 
 ## How It's Best Learned
-Read the Gilgamesh epic in its entirety, tracing Gilgamesh's psychological journey from denial of mortality to acceptance. Research Mesopotamian afterlife beliefs and how they shape the epic's themes.
+Work alone or with any partner.
+
+1. Read the story in the Explainer.
+2. Make four columns: “look for a way round death”, “enjoy the days”, “leave something” and “keep hold of the one you lost”.
+3. Put into each column one moment from the poem.
+4. Read the last lines in a translation. Notice where the king points.
+5. Write one sentence that begins with “I read the ending as”.
+
+The story is about loss. If that is too near today, take another lesson or talk with somebody you trust. If you are stuck, begin with Siduri.
 
 ## Common Misconceptions
-Gilgamesh succeeds by finding immortality. (The epic's resolution involves accepting mortality; the plant's loss is teaching.) Gilgamesh is a historical figure. (While based on a Sumerian king, Gilgamesh is primarily mythic, shaped by theology and philosophy.)
+- Gilgamesh does not win life without end, for a snake eats the plant.
+- Does the poem say that he is at peace? It shows him pointing at the wall, and readers conclude the rest.
+- It was not one book by one author. It grew for about a thousand years, from Sumerian poems to the Standard version.
+- We do not have all of it: about a third is lost.
+- The monsters fill only the first half. The question of death fills the second.
 
 ## Questions
 
 ```yaml
-- question: What transforms Gilgamesh's motivation from tyrannical kingship to the quest for immortality?
+- question: "Why does Gilgamesh set out for Utnapishtim?"
   type: multiple-choice
   options:
-  - A warning from the gods that he will lose his kingdom
-  - The death of his friend and companion Enkidu, which confronts him with mortality
-  - A prophecy that reveals his shameful deeds as king
-  - Desire to become a warrior and conquer neighboring lands
-  answer: 1
-  explanation: Gilgamesh's friendship with Enkidu is the emotional and narrative pivot of the epic. When Enkidu dies, Gilgamesh is seized by grief and the realization of human mortality. This personal loss drives him to seek immortality, transforming his quest from personal glory to metaphysical denial of death itself.
-
-- question: What does Gilgamesh's loss of the plant that restores youth represent philosophically in the epic's resolution?
-  type: multiple-choice
-  options:
-  - A punishment for his arrogance and hybris
-  - Evidence that the gods have abandoned him
-  - An inevitable teaching that mortality cannot be escaped and must be accepted
-  - A temporary setback before he finds another path to immortality
+    - "He wants to thank him for a gift"
+    - "He is looking for new cedar trees"
+    - "He is afraid of dying like Enkidu"
+    - "He has been driven out of Uruk"
   answer: 2
-  explanation: The plant's loss is structural to the epic's meaning. Gilgamesh reaches the plant but fails to keep it (while he bathes in a pool, a snake steals it and sheds its skin). This is not arbitrary misfortune but the narrative mechanism by which the epic teaches acceptance. The loss completes his journey from denial of mortality to wisdom about the human condition.
+  explanation: "Utnapishtim is the man to whom the gods have given life without end; the trees belong to the earlier journey."
 
-- question: The Epic of Gilgamesh is primarily a historical record of a Sumerian king's actual military conquests and achievements.
+- question: "What happens in the last scene on the eleventh tablet?"
+  type: multiple-choice
+  options:
+    - "He shows the ferryman the walls"
+    - "He eats the plant and grows young"
+    - "He dies in a battle far from home"
+    - "He goes to the forest with Enkidu"
+  answer: 0
+  explanation: "He has come home without the plant; what the walls mean to him the poem does not say."
+
+- question: "The poem gives one clear answer to what people should do since they must die."
   type: true-false
   answer: false
-  explanation: While Gilgamesh may have been based on a historical Sumerian ruler, the epic is fundamentally theological and philosophical, not historical chronicle. The narrative is shaped by Mesopotamian religious concepts and existential questions about mortality, not by historical documentation of actual events.
+  explanation: "Siduri, Utnapishtim and Gilgamesh himself point in different directions."
 
-- question: Mesopotamian afterlife beliefs in the Gilgamesh epic emphasize a joyful reunion with departed loved ones in a heavenly realm.
+- question: "We have the whole text of the Epic of Gilgamesh."
   type: true-false
   answer: false
-  explanation: 'Mesopotamian underworld belief, as reflected in Gilgamesh, depicts the afterlife as a shadowy, diminished existence—not rewarding or joyful. This view of the afterlife intensifies the epic''s meditation on mortality: death is not a transition to a better place but an unavoidable diminishment.'
+  explanation: "About two thirds of the Standard version survive; new pieces are still being found."
 
-- question: Explain how the theme of friendship in Gilgamesh's relationship with Enkidu serves the epic's larger exploration of mortality and acceptance.
+- question: "Gilgamesh points at the walls of Uruk. Give two ways to read this moment."
   type: short-answer
-  answer: "Enkidu is Gilgamesh's equal and closest companion, so his death makes mortality personal rather than abstract and drives Gilgamesh's search for immortality. When Gilgamesh finally accepts death, he accepts the human condition he shared with Enkidu, so the friendship carries the epic from denial to acceptance."
-  explanation: Enkidu serves as Gilgamesh's other self—his equal, his complement, his mirror. Their friendship transforms Gilgamesh from a solitary, tyrannical king into someone capable of love and vulnerability. When Enkidu dies, Gilgamesh's grief is not merely personal—it is existential. Enkidu's death teaches Gilgamesh that even bonds of intimate friendship cannot protect against mortality. The epic uses this particular loss (not abstract philosophical reflection) to motivate Gilgamesh's desperate quest. By the epic's end, when Gilgamesh accepts mortality, he does so with the memory of Enkidu embedded in that acceptance. He cannot have Enkidu back, but he can honor him by accepting the human condition they share. The friendship is thus the mechanism by which the epic moves from denial to wisdom.
+  answer: "For example: he has found something that lasts longer than he does; or: he is back where he began and holds on to what he knows."
+  explanation: "Both are readings; a good answer names what in the scene speaks for them."
 ```
 
 ## Explainer
 
-The Epic of Gilgamesh is one of humanity's oldest surviving literary works, preserved on Sumerian and Babylonian clay tablets. The epic narrates the journey of Gilgamesh, a king of superhuman strength and arrogance, who becomes the vehicle for profound meditation on mortality, friendship, and the meaning of human life. The narrative arc is one of the most influential in Western literature: it moves from denial of human limits, through desperate struggle, to acceptance of inevitable death.
+About four thousand years ago people pressed a question into clay: what shall I do, since I must die one day?
 
-Initially, Gilgamesh is described as an oppressive king—overbearing, lustful, tyrannical. His humanity is incomplete. The story introduces Enkidu, a wild man created by the gods as a counterweight to Gilgamesh's excess. Rather than becoming enemies, Gilgamesh and Enkidu become companions and lovers (in various interpretations). This friendship transforms both men, drawing them into acts of heroic adventure against monsters. But friendship also creates vulnerability: when Enkidu dies—as punishment from the gods—Gilgamesh is undone. He is confronted not with abstract knowledge but with the lived reality that even the strongest, most loving bonds cannot prevent death.
+**The story.** Gilgamesh, king of Uruk in what is now Iraq, is strong and hard on his people. The gods make Enkidu, who grows up with the wild animals. The two wrestle and become friends. They kill Humbaba, the guardian of the Cedar Forest, and the Bull of Heaven, which the goddess Ishtar sends against Uruk. The gods decide that Enkidu must die. Gilgamesh weeps for him and will not let him go.
 
-This confrontation drives the second half of the epic. Gilgamesh embarks on a desperate quest for immortality, traveling to the far edges of the world, seeking the plant or secret that will grant eternal life. He meets the survivor of the great flood, Utnapishtim, who holds the secret of immortality but tells Gilgamesh that mortality is the human condition—even Utnapishtim, granted immortality by the gods, is an exception, not a promise. When Gilgamesh finally finds a plant that restores youth, he loses it: while he bathes in a pool, a snake steals it and sheds its skin. The loss is the turning point.
+Then he is afraid for himself. He goes through the dark tunnel of the sun, comes to Siduri, who keeps an inn by the sea, and crosses the waters of death with the ferryman Urshanabi. So he reaches Utnapishtim. This man lived through the great flood and never dies. He tells the king to stay awake for six days and seven nights. Gilgamesh falls asleep at once. He gets a plant that makes the old young, and a snake eats it. He goes home and shows the ferryman the walls of Uruk.
 
-Gilgamesh returns to his city, Uruk, and the epic's final lines report that he gazed upon his city's walls—beautiful and enduring—and accepted his humanity. This acceptance is not resignation or despair but a form of wisdom. Gilgamesh cannot have immortality, but he has built something that will outlast him. He has loved and been loved. The meaning of life, the epic suggests, does not lie in escape from mortality but in the quality of bonds formed, the works created, and the cities built within the span of a mortal life.
+**Worked example: what answers does the poem give?**
 
-The Mesopotamian afterlife in Gilgamesh's world is not comforting. Death leads to a shadowy underworld where the dead exist diminished and without agency. This bleak vision of what lies beyond makes the epic's acceptance more profound: it is not based on hope for a better life hereafter but on recognition that mortality is inevitable and that life's meaning exists within mortality, not despite it. The epic thus addresses a fundamental human problem—how to live meaningfully given certain death—and locates the answer not in supernatural escape but in human connection and creative contribution.
+1. Look for a way round: the journey and the plant. Both fail.
+2. Enjoy the days: Siduri says it in the older version. Eat, dance, wear clean clothes, look at the child who holds your hand.
+3. Leave something: the walls, and the name he wanted to win in the forest.
+4. Keep hold of the one you lost: the statue of Enkidu and the call to all to weep.
+5. Which one wins? The poem does not say. It shows him before the wall.
+
+So be careful. “He points at the walls” is in the text. “He accepts death” is a reading. Many share it, and you may argue for another.
+
+**A long history.** First came Sumerian poems from about 2100 BCE, then a Babylonian version from about 1800 BCE. The Standard version dates from between 1300 and 1000 BCE. Tradition gives it to the scribe Sîn-lēqi-unninni. It has twelve tablets, and the twelfth stands apart.
+
+A king in Nineveh kept tablets of it in his library. The city fell, and the clay lay in its ruins until the 19th century. In 1872 George Smith read the story of the flood to an audience in London. About a third is still missing.
 
 

@@ -1,0 +1,191 @@
+{
+ "title": "Managing notifications",
+ "intro": "You are learning which alerts to get at once, which later and which not at all.",
+ "errors": {
+  "bundles-what-cannot-wait": {
+   "means": "You may be putting off something that has a time limit.",
+   "next": "Ask when it becomes useless."
+  },
+  "silences-people": {
+   "means": "You may be shutting out people who need you.",
+   "next": "Ask who must be able to reach you tonight."
+  },
+  "loud-means-urgent": {
+   "means": "You may be taking loud words for urgent ones.",
+   "next": "Ask what happens if you see it in three hours."
+  },
+  "all-or-nothing": {
+   "means": "You may know only on and off.",
+   "next": "Look for bundle, silent, badge and hours."
+  },
+  "mixes-off-with-gone": {
+   "means": "You may think a message is gone when its sound is off.",
+   "next": "Ask where it lies now."
+  },
+  "reads-more-than-stands-there": {
+   "means": "You may be making a law of one study or one number.",
+   "next": "Ask who was studied, how long and compared with what."
+  }
+ },
+ "tasks": {
+  "use-this-rule": {
+   "title": "Use this rule",
+   "about": "This checks that you can use a rule to sort notifications."
+  },
+  "settings-and-evidence": {
+   "title": "Settings and evidence",
+   "about": "This checks that you understand settings and can weigh a claim."
+  },
+  "a-plan-for-one-day": {
+   "title": "A plan for one day",
+   "materials": "paper, a pencil",
+   "setup": "This person: {d}",
+   "say": "Make three columns: at once, bundle and off. Put each source in one. Set at most three bundle hours. Who and what always gets through? Would the worst missed thing get through? A catch:\n{t}\nWhat must the person tell others, so nobody waits in vain? Write one sentence asking whether the plan suits them.",
+   "safety": "Emergency alerts and medicine alarms stay on in every plan.",
+   "watch": [
+    {
+     "see": "If everything goes to off:",
+     "means": "It is quiet, and somebody waits outside the door.",
+     "next": "Say who must get through."
+    },
+    {
+     "see": "If everything goes to at once:",
+     "means": "Then nothing has changed.",
+     "next": "Take one source and ask what happens after three hours."
+    },
+    {
+     "see": "If you plan without asking the person:",
+     "means": "It is their day and their choice.",
+     "next": "Write two questions for them."
+    },
+    {
+     "see": "If you ask what the school allows:",
+     "means": "That is good, since its rules come first.",
+     "next": "Add them as a line in the plan."
+    }
+   ],
+   "values": {
+    "Noor, 14: school until three, violin at five, a small brother who comes home alone at one; bus app, class group, two games, a shop, family chat": "Noor, 14, has school until three and violin at five. A small brother comes home alone at one. There is a bus app, a class group, two games, a shop and a family chat.",
+    "the brother can reach Noor at school only as the school allows: ask the parents for a second person": "At school the brother can reach Noor only as the school allows. Ask the parents for a second person.",
+    "Timo, 13: ill in bed, bored, friends in a game chat, a grandmother who calls in the afternoon; medicine at eight and at four": "Timo, 13, is ill in bed and bored. Friends are in a game chat, and a grandmother calls in the afternoon. Medicine is due at eight and at four.",
+    "the medicine alarm must break through any quiet; friends may be welcome today": "The medicine alarm must break through any quiet. Friends may be welcome today.",
+    "Ayo, 15: exam on Friday, football team, a phone that is also the alarm clock; three chat groups, news, videos": "Ayo, 15, has an exam on Friday, a football team and a phone that is also the alarm clock. There are three chat groups, news and videos.",
+    "the alarm is an exception; the team’s group perhaps only with a mention of the name": "The alarm is an exception. The team’s group might alert only when Ayo is named.",
+    "a grandfather with a new phone: 60 notifications a day, he reads each; he waits for calls from the clinic": "A grandfather with a new phone gets 60 notifications a day and reads each. He is waiting for calls from the clinic.",
+    "an unknown number can be the clinic: so do not shut out unknown callers this week": "An unknown number could be the clinic. Do not shut out unknown callers this week."
+   }
+  },
+  "is-it-true-for-me": {
+   "title": "Is it true for me?",
+   "materials": "paper, a pencil, a clock",
+   "setup": "Claim: “{c}”",
+   "say": "Write first: true, partly true or false for me? Plan a small test. One way:\n{w}\nWhat must stay the same in both rounds? Does the order make a difference? Do it and note the numbers. What do they show, and what not? What might you change? How would a whole class test it?",
+   "safety": "Nobody reads another person’s messages.",
+   "watch": [
+    {
+     "see": "If you only look for what fits your guess:",
+     "means": "Everybody does that.",
+     "next": "Before testing, write which number would show you wrong."
+    },
+    {
+     "see": "If your second round is better:",
+     "means": "That may be practice.",
+     "next": "Do a third round in the first way."
+    },
+    {
+     "see": "If you make a law of it:",
+     "means": "It is one test with one person.",
+     "next": "Say “for me, today, with this task.”"
+    },
+    {
+     "see": "If you find no difference:",
+     "means": "That is a result too.",
+     "next": "Ask whether the task was hard enough."
+    }
+   ],
+   "values": {
+    "an interruption costs only the seconds it takes": "An interruption costs only the seconds it takes.",
+    "copy a page of text, ten minutes; in one round a partner or a timer interrupts five times with a question; count the lines and the slips": "Copy a page of text for ten minutes. In one round, a partner or a timer interrupts five times with a question. Count lines and slips.",
+    "I notice each time I pick up a phone": "I notice each time I pick up a phone.",
+    "write a guess in the morning; make a mark each time; or let somebody count for an hour": "Write a guess in the morning, then make a mark each time. Or let somebody count for an hour.",
+    "most of my notifications come from people": "Most of my notifications come from people.",
+    "write down the next 20: person or app? no phone: count 20 on the phone of somebody who agrees, without reading them": "Note the next 20 as person or app. Without a phone, count 20 on the phone of somebody who agrees, without reading them.",
+    "music with words does not disturb me when I read": "Music with words does not disturb me when I read.",
+    "two texts of the same length, one with and one without; five questions about each, made by a partner": "Take two texts of one length, one read with music and one without. A partner writes five questions about each."
+   }
+  }
+ },
+ "lines": {
+  "rule": "Rule: at once if a person needs you within three hours, or a clock runs. Bundle if useful but it can wait. Off if it only wants you in an app. What does the rule say? Tap one. Then tap the check mark.",
+  "rule.n": "A person needs you soon, or it is useless in three hours.",
+  "rule.b": "It is useful, and just as good in three hours.",
+  "rule.o": "Nobody needs you, and it wants you to open the app.",
+  "rule.w2": "At six o’clock it is useless.",
+  "rule.w3": "A clock runs, and such warnings stay on.",
+  "rule.w4": "A clock runs.",
+  "rule.w6": "A person needs you soon.",
+  "rule.w9": "It is useful, and there are four days.",
+  "rule.w10": "It is nice, and just as nice tonight.",
+  "rule.w13": "You want it, but it does not run away.",
+  "rule.w17": "The village is a program.",
+  "rule.w18": "The last chance comes again each day.",
+  "rule.w20": "The message does not come from Jo.",
+  "rule.w21": "An app has no feelings, and it wants to be opened.",
+  "rule.w22": "The game made up that clock, so nothing real hangs on it.",
+  "rule.w23": "It hides what it is about, so that you open it.",
+  "study.i1": "Where do its messages go? Tap one. Then tap the check mark.",
+  "study.i1.why": "You see them when you look.",
+  "study.i2": "What happens inside the app? Tap one. Then tap the check mark.",
+  "study.i2.why": "Only the call to come and look is gone.",
+  "study.i3": "Who gets through? Tap one. Then tap the check mark.",
+  "study.i3.why": "Google’s help says so, and it is good for emergencies.",
+  "study.i4": "What do you check beforehand? Tap one. Then tap the check mark.",
+  "study.i4.why": "Alarms mostly are, but it is a setting, so try it once.",
+  "study.i5": "What fits better than leaving everything on? Tap one. Then tap the check mark.",
+  "study.i5.why": "The exception makes the quiet possible.",
+  "study.i6": "What is it called, and can it go? Tap one. Then tap the check mark.",
+  "study.i6.why": "Sound, banner and badge are separate switches in most systems.",
+  "study.i7": "Which group reported better attention and mood? Tap one. Then tap the check mark.",
+  "study.i7.why": "This is the finding of Fitz and others, 2019.",
+  "study.i8": "What did they report? Tap one. Then tap the check mark.",
+  "study.i8.why": "Off is not always calmer, so a bundle is worth a try.",
+  "study.i9": "What can it not tell you? Tap one. Then tap the check mark.",
+  "study.i9.why": "It is an average of others over a short time.",
+  "study.i10": "What would you ask? Tap one. Then tap the check mark.",
+  "study.i10.why": "Researchers followed 36 office workers for three days and took an average, not every message.",
+  "study.i11": "What part is that? Tap one. Then tap the check mark.",
+  "study.i11.why": "90 divided by 6 is 15.",
+  "study.i12": "What does this sum leave out? Tap one. Then tap the check mark.",
+  "study.i12.why": "How long that takes differs, so measure it for yourself.",
+  "study.i13": "Which answer is easy to change later? Tap one. Then tap the check mark.",
+  "study.i13.why": "The settings keep the switch, and “no” is a calm start.",
+  "study.i14": "What does the plan need? Tap one. Then tap the check mark.",
+  "study.i14.why": "People could come at once, or friends could call when urgent.",
+  "study.i15": "Which setting may fit? Tap one. Then tap the check mark.",
+  "study.i15.why": "Many chat apps offer it, often under “Mentions.”",
+  "study.i16": "What do the settings not reach? Tap one. Then tap the check mark.",
+  "study.i16.why": "Try another place for the phone, or a set time to look.",
+  "study.i17": "What do you conclude? Tap one. Then tap the check mark.",
+  "study.i17.why": "A last chance that comes daily is not the last.",
+  "study.i18": "What is a fair answer? Tap one. Then tap the check mark.",
+  "study.i18.why": "An alarm serves you, but for many apps your time is income.",
+  "study.i19": "Is it a good idea to switch them off? Tap one. Then tap the check mark.",
+  "study.i19.why": "They are rare, so keep them on.",
+  "study.i20": "What can you do without touching the school’s settings? Tap one. Then tap the check mark.",
+  "study.i20.why": "Most systems have Do Not Disturb or Focus, sometimes switching on by itself.",
+  "study.i21": "Whose notifications does it show? Tap one. Then tap the check mark.",
+  "study.i21.why": "Others can read previews on the lock screen, and you can hide the text.",
+  "study.i22": "Which setting helps? Tap one. Then tap the check mark.",
+  "study.i22.why": "Then the screen only says that a new message came.",
+  "study.i23": "What is a good next step? Tap one. Then tap the check mark.",
+  "study.i23.why": "One miss calls for one change.",
+  "study.i24": "Who is right? Tap one. Then tap the check mark.",
+  "study.i24.why": "The rule is a tool, and you decide what matters to you.",
+  "rule.x1": "A person needs you now.",
+  "rule.x2": "After 7:30 it would be too late.",
+  "rule.x3": "A person asks, but not for an answer within three hours.",
+  "rule.x4": "It is useful, and nine days are left.",
+  "rule.x5": "The app uses your friends to bring you back.",
+  "rule.x6": "Nobody needs you, and the clips are there whenever you look."
+ }
+}

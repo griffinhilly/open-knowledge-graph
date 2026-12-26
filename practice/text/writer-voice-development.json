@@ -1,0 +1,167 @@
+{
+ "title": "Writer's Voice Development",
+ "intro": "You are learning about voice, the habits by which readers can know a writer. You find your own habits and try new ones.",
+ "errors": {
+  "overlooks-the-comparison": {
+   "means": "There is a comparison here. Small words such as “like” or “as if” can hide it.",
+   "next": "Ask whether one thing is seen as another."
+  },
+  "overlooks-the-second-thought": {
+   "means": "The writer corrects what was just said. It may sound like a stumble.",
+   "next": "Check whether the sentence takes something back."
+  },
+  "overlooks-the-exact-detail": {
+   "means": "There is an exact number or name here. It may look like plain information.",
+   "next": "Ask whether it could have been said less exactly."
+  },
+  "takes-a-repair-for-a-loss": {
+   "means": "Only a slip was repaired. Not every edit harms a voice.",
+   "next": "Look for anything gone that belonged to the writer."
+  },
+  "misses-the-flattening": {
+   "means": "A habit was smoothed away, though the new line is correct and polite.",
+   "next": "Ask what one could know the writer by before, and now."
+  },
+  "misses-the-new-message": {
+   "means": "The new line says something else. The change may be small.",
+   "next": "Ask whether both sentences could be true on the same day."
+  }
+ },
+ "tasks": {
+  "who-wrote-this": {
+   "title": "Who wrote this?",
+   "about": "You know a writer again by a habit."
+  },
+  "what-did-the-edit-do": {
+   "title": "What did the edit do?",
+   "about": "You tell whether an edit repaired a slip, lost the voice or changed the message."
+  },
+  "one-scene-three-habits": {
+   "title": "One scene, three habits",
+   "materials": "paper, or a blank document",
+   "setup": "The scene: {s}.",
+   "say": "Write it in four or five sentences, just as it comes.\nWrite it again with habit 1: count and name things exactly.\nAgain with habit 2: see one thing as another.\nAgain with habit 3: say something, then correct it.\nWhich version felt like your own, and which like a borrowed coat?\nKeep one sentence from each borrowed version that you would use again.\nThink of one more habit from a book and try it for two sentences.",
+   "watch": [
+    {
+     "see": "If all your versions sound alike:",
+     "means": "The habit is only used once.",
+     "next": "Use it three times, even if that is too much."
+    },
+    {
+     "see": "If one version feels wrong:",
+     "means": "That tells you something about your own habits.",
+     "next": "Say what you would never write."
+    },
+    {
+     "see": "If it turns into a parody, a comic copy:",
+     "means": "That is good practice.",
+     "next": "Now use half as much."
+    },
+    {
+     "see": "If you copy sentences from a book:",
+     "means": "You may borrow the habit, but not the sentences.",
+     "next": "Close the book and make your own."
+    }
+   ]
+  },
+  "find-your-own-habits": {
+   "title": "Find your own habits",
+   "materials": "three texts of your own, and a pencil",
+   "setup": "Lay side by side {a}.\nIf you have no texts, write for five minutes each on three small things.",
+   "say": "Count the words in ten sentences. Are they mostly short, long or mixed?\nUnderline words that you use often.\nRing comparisons, numbers, questions, jokes and second thoughts.\nWrite two sentences: “I often ...” and “I hardly ever ...”\nWhat is still there in the most formal text? That part is voice, and what changed is tone.\nChoose one habit to keep and one to use less.\nFind a place where a habit of yours gets in the reader’s way.",
+   "watch": [
+    {
+     "see": "If you find only mistakes:",
+     "means": "You are reading like a corrector.",
+     "next": "Put the pencil down and ask who is talking."
+    },
+    {
+     "see": "If you find nothing special:",
+     "means": "What is usual for you is hard to see.",
+     "next": "Ask a friend which line sounds like you."
+    },
+    {
+     "see": "If the formal text has no trace of you:",
+     "means": "The cause may be a rule of the class or a fear of mistakes.",
+     "next": "Put back one habit that does no harm."
+    },
+    {
+     "see": "If you do not like your habits:",
+     "means": "Many writers say that, and habits can be changed.",
+     "next": "Try another one for a week."
+    }
+   ],
+   "safety": "Choose texts that you do not mind reading again. Nobody else has to see them."
+  }
+ },
+ "lines": {
+  "habit.x1": "The exact details are “nineteen minutes” and “the third lamp.”",
+  "habit.x2": "The exact details are the blue cup, the dead wasp and half a lemon.",
+  "habit.x3": "The exact details are “four hats” and “the brown one.”",
+  "habit.x4": "The exact details are “7:12” and “one glove.”",
+  "habit.x5": "The exact details are the 212 steps and the 213th.",
+  "habit.x6": "The exact details are two buttons, a coin from Peru and row F.",
+  "habit.x7": "The exact detail is “eleven bags,” where others would say “many.”",
+  "habit.x8": "The exact details are six people and five chairs.",
+  "habit.x9": "The exact details are three carrots, one leek and the pinch of pepper.",
+  "habit.x10": "The exact details are nine houses and eight with a dog.",
+  "habit.x11": "The exact details are two alarms and the name of the bell.",
+  "habit.x12": "The exact details are one page and three folds.",
+  "habit.l1": "The rain is seen as children running out of school.",
+  "habit.l2": "The beard is seen as a hedge, without the word “like.”",
+  "habit.l3": "The bus is seen as a tired person who coughs and sighs.",
+  "habit.l4": "The silence is seen as a piece of furniture.",
+  "habit.l5": "The steps are seen as a ladder for giants.",
+  "habit.l6": "The drum is seen as a sleeping animal.",
+  "habit.l7": "The oak is seen as a grandfather who mutters.",
+  "habit.l8": "The meeting is seen as a soup.",
+  "habit.l9": "The laugh is seen as a kite.",
+  "habit.l10": "The town is seen as a drawer of spoons.",
+  "habit.l11": "The alarm clock is seen as a rooster.",
+  "habit.l12": "The words are seen as men who lean in the wind.",
+  "habit.b1": "“Or no” takes back the rain.",
+  "habit.b2": "“Well” takes back a part of the hate.",
+  "habit.b3": "“If ten past is late” takes back the word “late.”",
+  "habit.b4": "“At least a lot” takes back the hundreds.",
+  "habit.b5": "“I should say” takes back the word “never.”",
+  "habit.b6": "“Almost” takes back a part of “empty.”",
+  "habit.b7": "“Though like is not the word” takes back “like.”",
+  "habit.b8": "“Or rather” takes back the winning.",
+  "habit.b9": "“Unless” takes back a part of “nobody.”",
+  "habit.b10": "“No, that is unfair” takes back the judgment on the town.",
+  "habit.b11": "“By which I mean” takes back a part of “early.”",
+  "habit.b12": "“Then not angry” takes back the anger, and the next step takes back more.",
+  "habit": "Three writers, three habits. Who wrote this line?",
+  "habit.x": "An exact number, name or measure stands where most people would say some or a lot.",
+  "habit.l": "Something is compared with something quite different.",
+  "habit.b": "She says something, then takes a part of it back.",
+  "edit.r1": "Only “they’re” became “their,” and the cat stays.",
+  "edit.r2": "Only a typing slip is gone, and the second thought stays.",
+  "edit.r3": "Only “leafs” became “leaves,” and the joke about the back stays.",
+  "edit.r4": "Only “than” became “then,” and the cough stays.",
+  "edit.r5": "Only “need” became “needs,” and the gate stays.",
+  "edit.r6": "Only “too” became “two,” and the short pieces stay.",
+  "edit.r7": "Only a period was added, and the question and the goat stay.",
+  "edit.r8": "Only a doubled “at” is gone, and the lost moon stays.",
+  "edit.f1": "The fog is still there, but the cat is gone.",
+  "edit.f2": "The dislike is still there, but the second thought is gone.",
+  "edit.f3": "The eleven bags are still there, but the joke about the back is gone.",
+  "edit.f4": "The broken bus is still there, but the cough is gone.",
+  "edit.f5": "The laugh is still there, but the gate is gone.",
+  "edit.f6": "The two notes are still there, but the pause between two short pieces is gone.",
+  "edit.f7": "The small town is still there, but the question and the goat are gone.",
+  "edit.f8": "The moon is still there, but its lost look is gone.",
+  "edit.m1": "Fog became smoke, and that is another event.",
+  "edit.m2": "“Hated” became “loved,” and that is another feeling.",
+  "edit.m3": "Eleven became seven, and that is another number.",
+  "edit.m4": "“Died” became “drove on,” and that is another end.",
+  "edit.m5": "“Laughs” became “sings,” and that is another action.",
+  "edit.m6": "“Always” became “never,” and that is the reverse.",
+  "edit.m7": "“No” became “many,” and that is the reverse.",
+  "edit.m8": "The moon became a boy, and that is another scene.",
+  "edit": "Before → after. What did the edit do?",
+  "edit.r": "Only a slip in spelling, word form or punctuation is gone; you can still recognize the writer.",
+  "edit.f": "The facts stay, but the habit by which one knew the writer is gone.",
+  "edit.m": "The new line says something else about the world."
+ }
+}

@@ -1,0 +1,938 @@
+{
+ "topic": "power-and-political-order",
+ "learner": "self",
+ "understand": {
+  "power": "power is being able to get others to do something or to shape what happens",
+  "kinds": "it can work by threat, by reward, by good reasons, by an accepted office, or by keeping a choice out of sight",
+  "auth": "authority is power that people accept as rightful; strong is not yet rightful",
+  "order": "a political order is a lasting way to settle who decides what; without one, disputes can turn into fights; Hobbes thought so, writing during the English Civil War; others point to groups that settle things without a ruler",
+  "limits": "power can be limited: share it out, end it after a time, let others look and object",
+  "both": "those below have power too: they can refuse, leave, vote, talk to each other"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "names how somebody gets others to act"
+  },
+  "limit": {
+   "claim": "explain",
+   "does": "tells three ways to limit power apart"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws who can move whom, and by what"
+  },
+  "argue": {
+   "claim": "transfer",
+   "does": "breaks a claim about power, hears the answer and writes a better sentence"
+  }
+ },
+ "errors": {
+  "all-power-is-force": {
+   "looks": "takes another kind of power for force",
+   "suggests": "may think that power always means threats",
+   "next": "ask: is anybody threatened here?"
+  },
+  "force-overlooked": {
+   "looks": "overlooks the threat",
+   "suggests": "a threat can be spoken softly",
+   "next": "ask: what happens to them if they say no?"
+  },
+  "mixes-the-kinds": {
+   "looks": "names another kind of power",
+   "suggests": "in life the kinds often come together",
+   "next": "ask: why do they do it: fear, gain, a reason, the office, or because they never saw another way?"
+  },
+  "office-for-reasons": {
+   "looks": "mixes up following an office and being convinced",
+   "suggests": "both happen without a threat",
+   "next": "ask: would they also do it if somebody else had said it?"
+  },
+  "agenda-overlooked": {
+   "looks": "overlooks that a choice was kept out of sight",
+   "suggests": "it is the quietest kind of power",
+   "next": "ask: which option does nobody mention, and who saw to that?"
+  },
+  "mixes-the-limits": {
+   "looks": "names another kind of limit",
+   "suggests": "good orders use several at once",
+   "next": "ask: is power divided, ended after a time, or looked over by others?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-does-the-power-work",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "f": "by threat or force (coercion)",
+     "g": "by a reward (incentive)",
+     "c": "by good reasons (persuasion)",
+     "o": "by an accepted office (authority)",
+     "h": "by hiding the choice (control of the agenda)"
+    },
+    "items": [
+     {
+      "t": "“Sign, or your shop will have no windows tomorrow.”",
+      "g": "f",
+      "e": {
+       "g": "force-overlooked",
+       "c": "force-overlooked",
+       "o": "force-overlooked",
+       "h": "force-overlooked"
+      }
+     },
+     {
+      "t": "The duke's men stand at the bridge with spears. The farmers turn back.",
+      "g": "f",
+      "e": {
+       "g": "force-overlooked",
+       "c": "force-overlooked",
+       "o": "force-overlooked",
+       "h": "force-overlooked"
+      }
+     },
+     {
+      "t": "Whoever speaks at the meeting loses his job. So all keep silent.",
+      "g": "f",
+      "e": {
+       "g": "force-overlooked",
+       "c": "force-overlooked",
+       "o": "force-overlooked",
+       "h": "force-overlooked"
+      }
+     },
+     {
+      "t": "“It would be a pity if your boat got a hole,” says the harbor boss softly. They pay.",
+      "g": "f",
+      "e": {
+       "g": "force-overlooked",
+       "c": "force-overlooked",
+       "o": "force-overlooked",
+       "h": "force-overlooked"
+      }
+     },
+     {
+      "t": "The strikers go back to work, because the army has been called.",
+      "g": "f",
+      "e": {
+       "g": "force-overlooked",
+       "c": "force-overlooked",
+       "o": "force-overlooked",
+       "h": "force-overlooked"
+      }
+     },
+     {
+      "t": "The king has the bridges closed until the city gives in.",
+      "g": "f",
+      "e": {
+       "g": "force-overlooked",
+       "c": "force-overlooked",
+       "o": "force-overlooked",
+       "h": "force-overlooked"
+      }
+     },
+     {
+      "t": "He opens the door, because they said that they would break it down.",
+      "g": "f",
+      "e": {
+       "g": "force-overlooked",
+       "c": "force-overlooked",
+       "o": "force-overlooked",
+       "h": "force-overlooked"
+      }
+     },
+     {
+      "t": "They hand over the map. The pirate has not put his sword away.",
+      "g": "f",
+      "e": {
+       "g": "force-overlooked",
+       "c": "force-overlooked",
+       "o": "force-overlooked",
+       "h": "force-overlooked"
+      }
+     },
+     {
+      "t": "The town pays each family ten dollars to save water, and they do.",
+      "g": "g",
+      "e": {
+       "f": "all-power-is-force",
+       "c": "mixes-the-kinds",
+       "o": "mixes-the-kinds",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "“Vote for the new hall, and your street will get a park.”",
+      "g": "g",
+      "e": {
+       "f": "all-power-is-force",
+       "c": "mixes-the-kinds",
+       "o": "mixes-the-kinds",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The company offers a bonus to all who move to the north. Forty people pack.",
+      "g": "g",
+      "e": {
+       "f": "all-power-is-force",
+       "c": "mixes-the-kinds",
+       "o": "mixes-the-kinds",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Farmers plant trees now: for each tree there is money from the state.",
+      "g": "g",
+      "e": {
+       "f": "all-power-is-force",
+       "c": "mixes-the-kinds",
+       "o": "mixes-the-kinds",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The queen gives land to the lords who support her. Many support her.",
+      "g": "g",
+      "e": {
+       "f": "all-power-is-force",
+       "c": "mixes-the-kinds",
+       "o": "mixes-the-kinds",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Who brings back ten bottles gets a free ride. The streets are clean.",
+      "g": "g",
+      "e": {
+       "f": "all-power-is-force",
+       "c": "mixes-the-kinds",
+       "o": "mixes-the-kinds",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The small country opens its ports. In return it gets cheap grain.",
+      "g": "g",
+      "e": {
+       "f": "all-power-is-force",
+       "c": "mixes-the-kinds",
+       "o": "mixes-the-kinds",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The coach promises a trip to the sea if they all come to practice. All come.",
+      "g": "g",
+      "e": {
+       "f": "all-power-is-force",
+       "c": "mixes-the-kinds",
+       "o": "mixes-the-kinds",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "After the talk about the river the farmers see why the ditch must go, and they fill it in.",
+      "g": "c",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "o": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Ada shows the council her numbers. Two members change their minds.",
+      "g": "c",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "o": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The nurse explains why hands must be washed. From then on they do it, also when she is away.",
+      "g": "c",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "o": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A letter in the newspaper makes people think. The next day hundreds plant beans.",
+      "g": "c",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "o": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "He holds no office and promises nothing. But what he says makes sense, so they follow his plan.",
+      "g": "c",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "o": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The two villages talk for a week. In the end both hold that sharing the well is better.",
+      "g": "c",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "o": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "She asks one good question, and the whole room sees that the plan cannot work.",
+      "g": "c",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "o": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "By her speech Mina wins them over: they now want the school too.",
+      "g": "c",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "o": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The referee whistles, and the game stops. Hardly anybody wonders why.",
+      "g": "o",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "c": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "“The judge has decided,” they say, and both sides go home.",
+      "g": "o",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "c": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The captain orders all to the left side. It is hers to decide, and they move.",
+      "g": "o",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "c": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The chair of the club calls for silence. It gets quiet, for that is the job of the chair.",
+      "g": "o",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "c": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The mayor closes the street for the race. Drivers sigh and take another way. She may do that.",
+      "g": "o",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "c": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The council of elders names the day of the feast. All keep to it, as they hold the council has the right.",
+      "g": "o",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "c": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The teacher on duty sends the ball players to the other yard, and they go. “She is on duty.”",
+      "g": "o",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "c": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The conductor lowers her hand, and eighty musicians fall silent.",
+      "g": "o",
+      "e": {
+       "f": "all-power-is-force",
+       "g": "mixes-the-kinds",
+       "c": "office-for-reasons",
+       "h": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The council talks for hours about the color of the hall. That one could do without a hall is on no list.",
+      "g": "h",
+      "e": {
+       "f": "agenda-overlooked",
+       "g": "agenda-overlooked",
+       "c": "agenda-overlooked",
+       "o": "agenda-overlooked"
+      }
+     },
+     {
+      "t": "The company knows of a cheaper pill and keeps quiet. People buy the dear one.",
+      "g": "h",
+      "e": {
+       "f": "agenda-overlooked",
+       "g": "agenda-overlooked",
+       "c": "agenda-overlooked",
+       "o": "agenda-overlooked"
+      }
+     },
+     {
+      "t": "For years the papers wrote that the dam was the only way. Nobody asked about others.",
+      "g": "h",
+      "e": {
+       "f": "agenda-overlooked",
+       "g": "agenda-overlooked",
+       "c": "agenda-overlooked",
+       "o": "agenda-overlooked"
+      }
+     },
+     {
+      "t": "The chair leaves Nora's plan off the agenda. Nobody votes on it, since nobody has heard of it.",
+      "g": "h",
+      "e": {
+       "f": "agenda-overlooked",
+       "g": "agenda-overlooked",
+       "c": "agenda-overlooked",
+       "o": "agenda-overlooked"
+      }
+     },
+     {
+      "t": "The workers do not know that others earn double. The boss has asked everybody not to talk about pay.",
+      "g": "h",
+      "e": {
+       "f": "agenda-overlooked",
+       "g": "agenda-overlooked",
+       "c": "agenda-overlooked",
+       "o": "agenda-overlooked"
+      }
+     },
+     {
+      "t": "The form has two boxes, A and B. In small print on page nine there is a C.",
+      "g": "h",
+      "e": {
+       "f": "agenda-overlooked",
+       "g": "agenda-overlooked",
+       "c": "agenda-overlooked",
+       "o": "agenda-overlooked"
+      }
+     },
+     {
+      "t": "The old map shows no road through the hills. The lords had it drawn that way, and so all pay at the bridge.",
+      "g": "h",
+      "e": {
+       "f": "agenda-overlooked",
+       "g": "agenda-overlooked",
+       "c": "agenda-overlooked",
+       "o": "agenda-overlooked"
+      }
+     },
+     {
+      "t": "School books in the made-up land of Tarn never mention that people once chose their leaders. No one asks for a vote.",
+      "g": "h",
+      "e": {
+       "f": "agenda-overlooked",
+       "g": "agenda-overlooked",
+       "c": "agenda-overlooked",
+       "o": "agenda-overlooked"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-holds-power-back",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "limit",
+    "groups": {
+     "s": "it is shared out (division of power)",
+     "e": "it ends after a time (limited term)",
+     "w": "others may look and object (oversight)"
+    },
+    "items": [
+     {
+      "t": "One house of the parliament cannot pass a law without the other.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "Three people have a key to the safe. It opens only with all three.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The states decide on schools, the whole country on the army.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The mayor plans the money, but the council has to agree.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The king leads the army. Only the lords can give him money for it.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The club has a chair for the games and another one for the cash.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The villages of the valley each send one voice, and no village can decide alone.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "Whoever makes the law may not carry it out, and whoever carries it out may not make it.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The two captains lead together. An order counts when both have given it.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "City and county run the park, half and half.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "No party won. Two had to form the government together and divide the offices.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The founder gave each of her five heirs one vote on the company.",
+      "g": "s",
+      "e": {
+       "e": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "After four years the president has to stand for election again.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "Nobody may be mayor more than twice.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The chair of the class council changes each month.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "In a flood the governor gets special powers. They run out after thirty days.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "In old Rome a consul held office for one year.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The key to the club house goes to somebody else every spring.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "Judges in this land step down at seventy.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The captain leads for one voyage. On land he is a sailor like the others.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The committee was set up for the feast. When the feast is over, it is dissolved.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "On the first of January the staff goes to the next family in line.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The regent rules until the prince is of age, and not a day longer.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The law on the fence is valid for five years. Then it lapses unless it is renewed.",
+      "g": "e",
+      "e": {
+       "s": "mixes-the-limits",
+       "w": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "A newspaper prints what the minister spent on dinners.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "Any citizen can go to court against an order of the police.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "Once a year strangers to the club go through its books.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "A group of citizens reads the governor's orders and objects to one in public.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "In question hour the members ask, and the minister has to answer.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The meeting is open. People sit at the back and take notes.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "An office takes complaints about the prison and may enter at any time.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The law on open files lets a farmer read the letters about the dam.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "Ten thousand people march and hold up signs against the tax.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "Observers from abroad stand beside the ballot boxes.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The auditor finds a hole in the accounts and tells everybody.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     },
+     {
+      "t": "The union puts the boss's plan on the internet, with its own remarks.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-limits",
+       "e": "mixes-the-limits"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "map-the-power",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a made-up harbor town wants to build a new pier",
+      "x": "mayor (office), bank (money), the fishers (know the sea, can strike), the newspaper (what is talked about), the court (can stop it)"
+     },
+     {
+      "p": "a sports club chooses its new shirts",
+      "x": "chair (office), the one who pays for the shirts (reward), the star player (is listened to), the one who writes the list of designs (agenda)"
+     },
+     {
+      "p": "a story or film that you know, with a ruler or a leader",
+      "x": "who can threaten, who pays, who convinces, who holds the office, who decides what is not talked about?"
+     },
+     {
+      "p": "two made-up lands quarrel about a river",
+      "x": "who is upstream, who has soldiers, who sells the grain, whose friends are strong, who can call a neutral judge?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "draw a map of power for this case: {p}",
+   "ask": "put everybody who has a say in circles, and those without a say too | draw an arrow for each: who can move whom, and by what: threat, reward, reasons, office, or hiding a choice? | some help: {x} | circle the quietest power on your map | then add one limit: share it out, end it after a time, or let others look and object | who would be against your limit, and why?",
+   "watch": [
+    {
+     "see": "all arrows go from the top down",
+     "means": "also those below can move things: they can stop, leave, vote or talk",
+     "next": "draw one arrow upward"
+    },
+    {
+     "see": "you find only force",
+     "means": "force is the loudest kind, not the most common",
+     "next": "ask who pays and who is listened to"
+    },
+    {
+     "see": "somebody has no arrow at all",
+     "means": "perhaps nobody asked them",
+     "next": "write what would give them one"
+    },
+    {
+     "see": "the map looks unfair",
+     "means": "a map shows what is; whether it should be so is the next question",
+     "next": "write one sentence on each"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-all-of-power",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Power always means force.",
+      "b": "the referee has no weapon, and the game stops",
+      "o": "if all else fails, somebody may still be led off the field; so some say that force stands behind every order"
+     },
+     {
+      "s": "Without a strong ruler there is only chaos.",
+      "b": "fishers in some places share the good spots by rules that they made themselves, and no ruler gave the order",
+      "o": "Thomas Hobbes, who wrote during the English Civil War, feared a life without a common power more than a hard ruler"
+     },
+     {
+      "s": "Whoever has the power also has the right.",
+      "b": "a robber has power over the one who is robbed, and no right",
+      "o": "one that keeps the peace for a long time is often accepted in the end"
+     },
+     {
+      "s": "Power is bad.",
+      "b": "whoever is to stop a fire, a flood or a cheat needs power too",
+      "o": "those who have it are easily tempted; so it needs limits"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody says: “{s}”",
+   "ask": "find a case that does not fit before you read on | one case: {b} | what could the speaker answer? | one answer: {o} | write a better sentence, one that both could sign | then explain the difference between power and authority to somebody who has never heard of it, with an example of your own",
+   "watch": [
+    {
+     "see": "your example of authority has a threat in it",
+     "means": "offices often have force in reserve",
+     "next": "ask: would most people follow even without it?"
+    },
+    {
+     "see": "your sentence begins with always",
+     "means": "then one case can break it",
+     "next": "try: often, or: when"
+    },
+    {
+     "see": "you find the first speaker partly right",
+     "means": "so do many thinkers",
+     "next": "say exactly which part"
+    },
+    {
+     "see": "your example is about a person you are afraid of",
+     "means": "you need not work with that; take a made-up one",
+     "next": "if somebody makes you afraid in real life, tell a grown-up you trust"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "today's rulers and parties": "left out on purpose",
+  "on what ground somebody may govern": "political-legitimacy-consent",
+  "the robber at gunpoint": "told in one harmless line, not acted out"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/authority/",
+  "https://plato.stanford.edu/entries/weber/",
+  "https://plato.stanford.edu/entries/legitimacy/",
+  "https://kpu.pressbooks.pub/developingwisdom/chapter/dimensions-of-power/ (summary only)",
+  "https://iep.utm.edu/hobmoral/",
+  "https://plato.stanford.edu/entries/hobbes-moral/",
+  "https://en.wikipedia.org/wiki/Elinor_Ostrom"
+ ],
+ "lines": {
+  "kind": "by what does somebody get others to do something here?",
+  "kind.f": "they do it because something bad would follow",
+  "kind.g": "they do it because they get something for it",
+  "kind.c": "they do it because they have been convinced",
+  "kind.o": "they do it because they hold that this person may decide it: authority",
+  "kind.h": "they do it because they do not know that there is another way, and somebody saw to that",
+  "limit": "in what way is power limited here?",
+  "limit.s": "several people or bodies each hold a part, so nobody can do it alone",
+  "limit.e": "the office is lent for a time and then has to be given back",
+  "limit.w": "somebody outside can check, publish, complain or overturn"
+ }
+}

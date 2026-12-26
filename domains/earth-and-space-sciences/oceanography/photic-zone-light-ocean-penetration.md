@@ -22,61 +22,81 @@ status: validated
 # Photic Zone and Light Penetration in the Ocean
 
 ## Core Idea
-Light in seawater is rapidly absorbed by water molecules and suspended particles, with red wavelengths disappearing in the upper 10 m and blue-green light penetrating deepest (typically to 50–200 m). The photic (euphotic) zone—where light is sufficient for net photosynthesis—varies with water clarity and season; below this zone, the deep ocean is dark and depends on sinking organic matter for food energy.
+Water swallows light, a share of it in every meter. The photic zone is the upper part, where algae can live on light. It ends where about 1 percent of the light is left: up to about 200 m in the clearest sea, but a few meters or less in muddy water. Red goes first and blue gets deepest. Most life below this zone lives on what sinks from above.
 
 ## How It's Best Learned
-Use the exponential decay of light, I = I₀e^(−Kz), to find the depth where 1% of surface light remains: z = ln(100)/K ≈ 4.6/K. Clear water with K = 0.03 per meter gives about 150 m. Turbid coastal water with K = 0.3 per meter gives about 15 m. Lowering a Secchi disk in clear and murky water makes the same contrast visible.
+Do these steps alone or with a partner.
+
+1. Halve 100 again and again: 50, 25, 12.5 and so on. After how many halvings are you near 1? The answer is about 7.
+2. In clear water half the light is gone after 20 m, in murky water after 2 m. Work out both depths for 7 halvings.
+3. Throw paper chips marked on one side. About half stay each time. Count them and draw the counts.
+4. Look at photos that divers took without a lamp at 5 and at 30 m. Which color is missing?
+5. If you are stuck, always take half of what is left, not of what you began with.
 
 ## Common Misconceptions
-- Red light reaches deepest because its wavelength is longest. (Water absorbs red light most strongly, so red is gone within about the top 10 m. Blue and green light reach deepest.)
-- The open ocean looks blue because it reflects the sky. (Sky reflection adds some color at the surface, but the deep blue comes mainly from water absorbing red and yellow light and scattering blue light back up.)
-- The photic zone is a fixed layer about 200 m thick. (Its depth depends on water clarity and season. It can reach about 200 m in clear open ocean and only 10–20 m in turbid coastal water.)
+- “Red light gets deepest.” Water swallows red first.
+- “The sea is blue only from the sky.” The water itself swallows red and sends blue back.
+- It is easy to believe that the photic zone is always 200 m deep. Mud and algae make it far shallower.
+- “Light goes down evenly to zero.” Each layer takes the same share of what is left.
+- “The deep sea is empty.” Its life lives on what sinks down.
 
 ## Questions
 
 ```yaml
-- question: "A research vessel samples phytoplankton in two locations: the clear subtropical open ocean and a turbid river-influenced coastal zone. Where would you expect the photic zone to be deepest, and why?"
+- question: "Where does the photic zone reach deepest?"
   type: multiple-choice
-  options:
-    - "The coastal zone — higher nutrient concentrations support more phytoplankton near the surface"
-    - "The open ocean — clearer water allows light to penetrate farther before reaching 1% of surface intensity"
-    - "Both locations have similar photic zones because the same amount of sunlight enters the surface"
-    - "The coastal zone — shallower water means light reaches the bottom and reflects upward"
+  options: ["In a muddy bay near a river", "In clear water far out at sea", "In a bay full of growing algae", "In shallow water with sand below"]
   answer: 1
-  explanation: "The photic zone's depth is determined by how far light travels before being absorbed and scattered to 1% of surface intensity. Clear, particle-poor open-ocean water absorbs light slowly, allowing it to reach 150–200 m. Turbid coastal water loaded with sediment, dissolved organic matter, and dense phytoplankton absorbs light rapidly — sometimes limiting the photic zone to as little as 10–20 m. The same sunlight enters both, but the optical properties of the water determine how far it travels."
+  explanation: "The zone ends where about 1 percent of the light is left. Clear water swallows less in each meter, so that line lies deeper."
 
-- question: "Why does deep open-ocean water appear blue when viewed from above?"
+- question: "In a clear sea half of the light is gone after 20 m. How much of it is left at 60 m?"
   type: multiple-choice
-  options:
-    - "Blue pigments from phytoplankton color the water"
-    - "Red and yellow wavelengths are absorbed within the upper tens of meters, leaving blue-green light to scatter back toward the observer"
-    - "The ocean reflects the blue color of the sky"
-    - "Blue light has more energy and is produced by deep-sea bioluminescence"
+  options: ["None", "12.5 percent", "25 percent", "33 percent"]
   answer: 1
-  explanation: "Red, orange, and yellow wavelengths are absorbed within the first 10–30 meters of seawater. Blue and green wavelengths penetrate the deepest and are the most likely to scatter back upward toward an observer. The ocean's blue appearance is therefore a consequence of selective wavelength absorption, not reflection of the sky or pigmentation. In waters containing significant chlorophyll, green light also scatters back, giving coastal or productive waters a green or green-brown tint."
+  explanation: "There are three halvings: 50, 25, 12.5. Each layer takes half of what is left."
 
-- question: "Red light penetrates more deeply into seawater than blue light because its longer wavelength carries more energy through the water column."
+- question: "A red fish at 300 m in a clear sea looks bright red to a hunter that has no lamp of its own."
   type: true-false
   answer: false
-  explanation: "This reverses the actual relationship. Red wavelengths are absorbed within the top 10 meters of seawater — they disappear shallowest of all visible wavelengths. Blue and green wavelengths penetrate the deepest, reaching 100–200 meters in clear open-ocean water. The common intuition that longer or more energetic wavelengths penetrate more deeply does not apply here; what matters is the absorption coefficient of water for each wavelength, and water absorbs red light far more readily than blue."
+  explanation: "No red light gets that deep, so the fish has nothing red to send back and looks black."
 
-- question: "A phytoplankton bloom can shrink the photic zone by shading the water below the growing population."
+- question: "A great crowd of algae can make the photic zone shallower."
   type: true-false
   answer: true
-  explanation: "Phytoplankton blooms are self-limiting in part because the cells themselves absorb and scatter light. As a bloom intensifies, the dense population near the surface absorbs light rapidly, reducing penetration depth and shading the water below. This restricts the photic zone until nutrients are exhausted and the bloom collapses. It is an example of how the biological community and the physical light environment interact: biology modifies the very physical conditions that determine its own limits."
+  explanation: "The algae near the top take up light, so less gets down. This is called self-shading."
 
-- question: "Explain why scientists describe the deep ocean (below the photic zone) as almost entirely dependent on the thin sunlit surface layer above."
+- question: "Where does the food of animals in the dark deep sea come from?"
   type: short-answer
-  answer: "No photosynthesis occurs below the photic zone because light is insufficient. Nearly all organic matter that fuels deep-ocean life originates in the sunlit surface layer and reaches depth through sinking — as dead cells, fecal pellets, and aggregates collectively called marine snow. Without this downward rain of organic matter from surface photosynthesis, most deep-ocean communities would have no energy source. The main exceptions are chemosynthetic communities at hydrothermal vents and cold seeps."
-  explanation: "This illustrates the photic zone's disproportionate importance: though it constitutes only a small fraction of the ocean's total volume, it is the engine that powers the entire system. The aphotic zone — the vast majority of the ocean by volume — is permanently dark and produces almost no new organic matter, apart from chemosynthesis at vents and seeps. Nearly every organism in the deep ocean, from bacteria to fish, ultimately traces its energy back to photosynthesis in the thin sunlit layer above."
+  answer: "Most of it was made in the light above and sank"
+  explanation: "No light is there to live on. Dead matter sinks from the sunlit zone. At vents, bacteria also make food from chemicals."
 ```
 
 ## Explainer
 
-Sunlight enters the ocean surface at full intensity, but water is a far more effective light absorber than air. Within the first few meters, infrared radiation — the wavelengths you feel as heat — is almost entirely absorbed and converted to warmth. Visible light persists deeper, but not equally across the spectrum. **Red wavelengths** are absorbed within the top 10 meters. Orange and yellow follow within 20–30 meters. **Blue and green wavelengths** penetrate the farthest, reaching 100–200 meters in the clearest open-ocean water. This is why deep water appears blue when viewed from above — blue light is the last to be absorbed and the most likely to scatter back toward your eyes.
+Dive down in a clear sea. First the red goes, then everything turns blue, and at last it is black.
 
-The **photic zone** (also called the **euphotic zone**) is defined functionally: it is the layer where enough light remains for photosynthesis to exceed respiration, allowing phytoplankton to achieve net growth. The conventional boundary is where light intensity falls to 1% of its surface value. In the gin-clear waters of the subtropical open ocean, this can be as deep as 200 meters. In turbid coastal waters loaded with sediment, dissolved organic matter, and plankton, it may be as shallow as 10–20 meters. A useful analogy is the difference between looking down into a mountain lake versus a muddy river — the same sunlight enters both, but particles and dissolved substances dramatically change how far it reaches.
+Each meter of water swallows the same **share** of the light that reaches it, not the same amount. That is why the light never ends all at once.
 
-Below the photic zone, light fades through a dim twilight layer, too faint for net photosynthesis, into the **aphotic zone** — permanently dark except for bioluminescence. This is the vast majority of the ocean by volume. Without enough sunlight, no photosynthesis occurs, and nearly every organism in the deep ocean depends on organic matter produced in the thin sunlit layer above (chemosynthetic communities at hydrothermal vents and cold seeps are the main exception). This material sinks as dead cells, fecal pellets, and aggregates — collectively called **marine snow** — forming the biological pump that transfers energy from the surface to the abyss. The depth of the photic zone therefore determines far more than just where algae grow; it sets the fundamental boundary between the ocean's self-sustaining productive layer and the enormous dark interior that depends almost entirely on what rains down from above.
+**Worked example.** Half of the light is gone after 20 m.
 
-Several factors shift the photic zone's depth. Seasonal changes in sun angle and day length alter how much light enters the surface. Phytoplankton blooms are self-limiting — as cells multiply, they shade the water below them, shrinking the photic zone until nutrients are exhausted and the bloom collapses. River plumes carry sediment and colored dissolved organic matter that can reduce light penetration dramatically near coastlines. Understanding these controls on light availability is the essential first step before studying marine primary production, because the photic zone defines the stage on which essentially all ocean life ultimately depends.
+20 m: 50 percent
+40 m: 25 percent
+60 m: 12.5 percent
+80 m: about 6 percent
+100 m: about 3 percent
+120 m: about 1.6 percent
+140 m: about 0.8 percent
+
+So the 1 percent line lies a little above 140 m. In a murky bay, where half is gone after 2 m, it lies at about 14 m.
+
+Why 1 percent? About there, **algae**, tiny plant-like living things, make only as much food as they use up. Below it they cannot live for long. The part above is the **photic zone**.
+
+Colors fade one by one. The part of sunlight that carries warmth goes first. Red goes within the first tens of meters, and blue gets deepest. Far down, red cloth looks gray or black.
+
+In a clear sea there are three zones. The sunlight zone reaches to about 200 m. The twilight zone goes to about 1,000 m. Below it is dark.
+
+The depth changes. A **bloom**, a great crowd of algae, shades itself. Rivers bring mud.
+
+A **Secchi disk** shows this. It is a white disk as wide as a plate, lowered until it goes out of sight.
+
+What feeds the deep? Dead matter that sinks. At vents, openings in the sea floor, bacteria live on chemicals.

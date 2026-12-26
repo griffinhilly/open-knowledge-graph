@@ -1,0 +1,137 @@
+{
+ "title": "Virtue and character",
+ "intro": "You are learning about virtues, good qualities of character that sit deep. They show over time, in what a person notices, feels and does.",
+ "errors": {
+  "more-is-better": {
+   "means": "You may think that more courage or more honesty is always better.",
+   "next": "Ask: what does the overdone act cost, and does it fit the case?"
+  },
+  "modest-means-good": {
+   "means": "You may think that holding back is always the good way.",
+   "next": "Ask: what did the moment call for, and did the person do it?"
+  },
+  "wrong-side-of-the-middle": {
+   "means": "You may have lost sight of which quality is asked for.",
+   "next": "Read the word in capitals. Is there less of it than needed, or more?"
+  },
+  "fit-taken-for-a-fault": {
+   "means": "You may be counting how strong the act is, not whether it fits.",
+   "next": "Look for the words that show why it fits here."
+  },
+  "one-act-is-a-trait": {
+   "means": "You may be judging a person by one day.",
+   "next": "Ask: does the text say how often, or in how many places?"
+  },
+  "trait-taken-for-one-act": {
+   "means": "You may be passing over words such as “always” or “for years.”",
+   "next": "Mark each word that shows time."
+  },
+  "struggle-taken-for-ease": {
+   "means": "You may be looking only at what was done.",
+   "next": "Ask: what did the person feel like doing?"
+  },
+  "sees-a-struggle": {
+   "means": "You may think that good acts are always hard.",
+   "next": "Ask: which words show a pull the other way?"
+  }
+ },
+ "tasks": {
+  "too-little-right-too-much": {
+   "title": "Too little or too much?",
+   "about": "This checks whether you can tell too little, right measure and too much apart."
+  },
+  "one-day-or-a-settled-trait": {
+   "title": "One day or a trait?",
+   "about": "This checks whether you can tell one act, a settled trait and strength of will apart."
+  },
+  "draw-the-line-between": {
+   "title": "Draw the line between",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The quality: {v}",
+   "say": "Draw a line. Write “too little” at one end and “too much” at the other. Tell a short made-up scene for each end and one for the right measure.\nSome thoughts:\n{x}\nKeep the act and change the person: a beginner, somebody old, somebody in a hurry. Does the right measure move?\nFind a case where it lies near one end.\nLast, to think about: is there an act with no right measure at all, such as cruelty?",
+   "watch": [
+    {
+     "see": "If your right measure sits exactly in the middle:",
+     "means": "On paper it does, and in life it moves.",
+     "next": "Think of training, since an athlete and a beginner need different amounts."
+    },
+    {
+     "see": "If one end stays empty:",
+     "means": "Some qualities have no name for one side.",
+     "next": "Describe that side in a sentence."
+    },
+    {
+     "see": "If a partner puts the same scene elsewhere:",
+     "means": "People and places differ in what they expect.",
+     "next": "Let each of you say what you see as the cost."
+    },
+    {
+     "see": "If you say that it depends:",
+     "means": "That is true, and here the work begins.",
+     "next": "Name the three things it depends on: who, when and what for."
+    }
+   ],
+   "values": {
+    "too little: hides, flatters; too much: tells every thought and every secret; right: true, when it matters, in a kind way": "Too little: Hides, flatters.\nToo much: Tells every thought and every secret.\nRight: True, when it matters, in a kind way.",
+    "too little: all is gone on the first day; too much: lets others pay each time; right: keeps enough and gives with sense": "Too little: All is gone on the first day.\nToo much: Lets others pay each time.\nRight: Keeps enough and gives with sense.",
+    "too little: looks away; too much: takes over what they want to do themselves; right: asks first, then does what is needed": "Too little: Looks away.\nToo much: Takes over what they want to do themselves.\nRight: Asks first, then does what is needed.",
+    "too little: nods at everything; too much: cannot hear a good reason; right: says it, listens, and can change": "Too little: Nods at everything.\nToo much: Cannot hear a good reason.\nRight: Says it, listens, and can change."
+   }
+  },
+  "does-this-break-the-view": {
+   "title": "Does it break the view?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody objects to virtue ethics:\n“{o}”",
+   "say": "Say the objection in your own words, as strong as you can. What would somebody who holds the view answer? Write it before you read on.\nOne answer:\n{a}\nDoes the answer meet the whole objection, or only a part? Write one sentence for what is left open.\nWith a partner, one attacks and one defends. Then change.",
+   "watch": [
+    {
+     "see": "If your answer attacks the speaker:",
+     "means": "The objection still stands.",
+     "next": "Answer the sentence, not the person."
+    },
+    {
+     "see": "If your answer says that all views have this trouble:",
+     "means": "That can be a fair point, but it does not make the trouble go away.",
+     "next": "Add what this view does about it."
+    },
+    {
+     "see": "If you are convinced by the objection:",
+     "means": "That is allowed, and many are.",
+     "next": "Say which part of the view you would still keep."
+    },
+    {
+     "see": "If both sides sound right:",
+     "means": "Then you have understood a real dispute.",
+     "next": "Ask what fact, if you knew it, would tip you."
+    }
+   ],
+   "values": {
+    "the view gives hints: do what is honest, avoid what is cruel; and rules can collide as well": "The view gives hints: do what is honest, avoid what is cruel. And rules can collide as well.",
+    "the way of showing respect differs; that respect counts may be shared; Confucian, Greek and African thinkers all speak of character": "The way of showing respect differs. That respect counts may be shared. Confucian, Greek and African thinkers all speak of character.",
+    "studies do show that the situation matters a lot; the view answers that full virtue is rare and has to be built": "Studies do show that the situation matters a lot. The view answers that full virtue is rare and has to be built.",
+    "Aristotle says the reverse: a generous person likes to give; others, close to Kant, answer that an act done from duty against your wish shows its worth most clearly": "Aristotle says the reverse: a generous person likes to give. Others, close to Kant, answer that an act done from duty against your wish shows its worth most clearly."
+   }
+  }
+ },
+ "lines": {
+  "mean": "By Aristotle’s mean, how much of the quality in capitals does the text show? Tap one. Then tap the check mark.",
+  "mean.l": "The moment called for it, and the person held back or looked away.",
+  "mean.m": "It fits the person, the time and the reason.",
+  "mean.w1": "It fits here, since turning back can be brave: he stands the laughter, and the danger is real.",
+  "mean.w2": "It fits here, since the trust rests on what he knows of the friend.",
+  "mean.w3": "It fits here: on this view anger too has a right measure. It is about a real wrong and stops at words.",
+  "mean.h": "It goes past what fits, and does harm or loses its point.",
+  "mean.w4": "It goes past what fits: so much modesty that others go without help.",
+  "trait": "What does the text show? Tap one. Then tap the check mark.",
+  "trait.o": "The text tells of one day. That is too little to know what somebody is like.",
+  "trait.w1": "The text tells of one act. The newspaper says more than one act can show.",
+  "trait.t": "The text shows it over time or in many places, and the person does it willingly.",
+  "trait.s": "The person does right against a wish. Aristotle calls this strength of will, below full virtue. Others admire it more.",
+  "trait.w2": "The person does it out of habit but not gladly, since each time a wish must be held down."
+ },
+ "words": {
+  "PATIENCE: Kai explains it a third time, then says: let us get help from somebody who knows more.": "PATIENCE: Kai explains it a third time, then says: “Let us get help from somebody who knows more.”",
+  "PRIDE IN ONE'S WORK: Asked about her model, Ada says: it took me a month, and I like it.": "PRIDE IN ONE'S WORK: Asked about her model, Ada says: “It took me a month, and I like it.”",
+  "Tom hates to admit it. After an hour of walking up and down, he says: it was me.": "Tom hates to admit it. After an hour of walking up and down, he says: “It was me.”"
+ }
+}

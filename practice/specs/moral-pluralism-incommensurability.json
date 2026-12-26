@@ -1,0 +1,811 @@
+{
+ "topic": "moral-pluralism-incommensurability",
+ "learner": "self",
+ "understand": {
+  "many": "pluralism: several values are real for everybody (freedom, fairness, loyalty, kindness ...), none is always on top, and they cannot be traced back to one",
+  "one": "monism: one value lies behind all others; its strong point is a clear measure for choices",
+  "not": "pluralism is not relativism, which says that values hold only for a group or person",
+  "scale": "incommensurable: no common unit; many pluralists hold that values are like that, not all; that does not mean that one can never judge; many judge case by case and give reasons; some hold that a few things cannot be compared at all",
+  "loss": "even a right choice can leave a real loss; one may still owe something",
+  "word": "thinkers use the long word in more than one way"
+ },
+ "can": {
+  "view": {
+   "claim": "explain",
+   "does": "tells many values, one value and values of a group apart"
+  },
+  "scale": {
+   "claim": "explain",
+   "does": "tells one unit, a judgment without a unit and no comparison apart"
+  },
+  "loss": {
+   "claim": "transfer",
+   "does": "names what a right choice still costs"
+  },
+  "voices": {
+   "claim": "produce",
+   "does": "argues one case in three voices, each with its difficulty"
+  }
+ },
+ "errors": {
+  "many-taken-for-anything-goes": {
+   "looks": "mixes up many values and right only for a group",
+   "suggests": "both deny one single measure",
+   "next": "ask: does the speaker say that the values count for everybody, or only for those who hold them?"
+  },
+  "one-behind-the-many": {
+   "looks": "overlooks that the speaker traces everything back to one value",
+   "suggests": "may count the values that are named",
+   "next": "ask: why does each of them matter, in the speaker's words?"
+  },
+  "many-taken-for-one": {
+   "looks": "sees one highest value where the speaker names several",
+   "suggests": "may take the value that wins this time for the one that always wins",
+   "next": "ask: does it always win, or only here?"
+  },
+  "no-scale-means-no-choice": {
+   "looks": "thinks that without a common unit nothing can be compared",
+   "suggests": "this is the usual slip",
+   "next": "look: does the text still judge which matters more here, and give a reason?"
+  },
+  "choice-means-scale": {
+   "looks": "thinks that a judgment proves a common unit",
+   "suggests": "may think that comparing always means measuring",
+   "next": "ask: in which unit was it measured?"
+  },
+  "scale-overlooked": {
+   "looks": "overlooks that both things are given in one unit",
+   "suggests": "may go by the difference between the two things",
+   "next": "look for a number or a unit that fits both"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-many-or-only-for-us",
+   "can": "view",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "view",
+    "groups": {
+     "m": "several values count, none always on top (pluralism)",
+     "o": "one value lies behind all others (monism)",
+     "r": "what counts depends on the group or person (relativism)"
+    },
+    "items": [
+     {
+      "t": "Freedom counts, and so does fairness. Neither is only a road to the other.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Everybody everywhere should respect both truth and mercy. Sometimes they collide.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "I gave up the prize to help a friend. Friendship and doing well are two goods, and neither is a form of the other.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Loyalty matters, justice matters. Which goes first I must see case by case.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "To lie for fun is wrong anywhere, and to be cruel is wrong anywhere, for two different reasons that do not come down to one.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Today honesty weighed more. Tomorrow kindness may. Both are always real.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Whoever thinks that only happiness counts forgets that truth is worth something by itself.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Two goods can pull apart, for they are goods of different kinds, and neither comes from the other.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Cruelty is wrong for all people. But the good has many faces, not one.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "He chose his family over his art. Both are worth something to anybody, each in its own right.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Duties of thanks, of repair and of help stand side by side. None is the mother of the others.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Even the best choice can leave a loss, for a good of one kind does not make up for a good of another.",
+      "g": "m",
+      "e": {
+       "o": "many-taken-for-one",
+       "r": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Freedom is good because it makes people happy. So are truth and friendship. Happiness is all that counts in the end.",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "Behind every virtue stands love. Whoever has love needs no second rule.",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "Honesty, courage, thrift: each is worth just as much as the good it brings to all.",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "If two duties collide, ask which adds more to human well-being. That always settles it.",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "All rules come down to one: treat persons never merely as tools.",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "Justice matters, yes, but only because life goes better with it.",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "There is one highest good, and everything else serves it.",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "Name any value you like. I will show you that it is respect in another dress.",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "Whatever pulls apart on the surface can be weighed in one currency: less suffering.",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "An act is right when it makes life better for people, and wrong when it makes it worse. There is no second test.",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "In the end only one question counts: does it help people to live well?",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "Truth has no worth of its own. It is worth something when it makes life better.",
+      "g": "o",
+      "e": {
+       "m": "one-behind-the-many",
+       "r": "one-behind-the-many"
+      }
+     },
+     {
+      "t": "Among them it is right, among us it is wrong. More cannot be said.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Fairness is a value for people who were raised with it. For others it is none.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "No people is mistaken about right and wrong. Each has its own.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "If I think it is right, it is right for me. If you do not, it is wrong for you.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "There is no value that holds for every human being.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "You cannot call the old custom wrong. By their measure it was right, and there is no other measure.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Honesty counts here because we made it count. Elsewhere it need not.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "What is good changes with the border, like the money.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Outside of a group and its customs the word wrong has no meaning.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Freedom is good for you, order is good for them. Neither holds for everybody.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "Moral rules are like table manners: right where they are used.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     },
+     {
+      "t": "A thousand years ago it was right. Today it is wrong. Both are true, each for its time.",
+      "g": "r",
+      "e": {
+       "m": "many-taken-for-anything-goes",
+       "o": "many-taken-for-anything-goes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-there-one-scale",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "scale",
+    "groups": {
+     "u": "in one unit",
+     "j": "without a unit, but with a reason",
+     "n": "not at all: the speaker says that it cannot be done"
+    },
+    "items": [
+     {
+      "t": "The oak is 12 meters high, the pine 15. The pine is higher.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "Route one takes 40 minutes, route two 55.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "The red box weighs two pounds more than the blue one.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "By train it costs 30 dollars, by bus 18. We take the bus, for only the price matters today.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "Both roofs will do. This one lasts 20 years, that one 35.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "The hall seats 200, the tent 350. We expect 300, so the tent.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "She ran it in 58 seconds, her sister in 61.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "One lamp uses 9 watts, the other 60. I take the one that uses less.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "The first jug holds 3 pints, the second 5.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "Team A has 21 points, team B 19.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "The song is 3 minutes long, the poem 2. For a gap of 2 minutes we take the poem.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "This path climbs 300 feet, that one 900. My knee votes for the first.",
+      "g": "u",
+      "e": {
+       "j": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "A visit to my sick aunt or a concert? The concert would be fine, but she has nobody else today. I go to her.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "The mill is old and dear to all. The clinic will save lives. Here the clinic matters more.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Honesty and kindness pull apart. He asked for the truth because he has to decide tomorrow. So I tell him.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "We could save the painting or the letters. The letters exist only once and tell of people whom nobody else remembers.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Freedom to make noise, or sleep for the baby next door? At midnight the sleep goes first.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "I owe her loyalty, and I owe the others the truth. The danger is great, so the truth wins this time.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "A fast road or a quiet valley: there is no sum for it. But the old road does the job, so keep the valley.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Art or bread? In a year of hunger bread comes first; nobody would say so in every year.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "He wants to be a cook or a sailor. The sea scares him and the kitchen makes him glad, so: the kitchen.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "The strict teacher or the merry one for the camp? With a lake close by, the careful one.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "The custom deserves respect. The girl deserves to be asked. Here being asked weighs more, for it is her life.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Two duties, no scale. I promised first, and he can wait an hour. The promise it is.",
+      "g": "j",
+      "e": {
+       "u": "choice-means-scale",
+       "n": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Mozart or a mountain at dawn? Neither is better, and they are not equal either. I just pick.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Life as a lawyer or as a clarinet player: nobody can say that one is the better life, nor that they tie.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Is a good friend worth more than a good book? The question makes no sense to me. There is no answer.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "You ask whether courage or a sense of humor is greater. I say that there is nothing to compare.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "The sea or the forest? Neither is better, and they are not even. I toss a coin.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Is this poem or that bridge the greater work? Neither, and it is no tie.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "A year in the desert, a year with my cousins. Not better, not worse, not the same. I chose one and made it mine.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Some things stand side by side and no judgment reaches from one to the other: music and football, say.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Is it better to be wise or to be loved? I hold that there is no answer, not even a hidden one.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "No reason speaks for painting over dancing. And no reason says that they are even.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Which matters more, the language of my mother or that of my father? That cannot be weighed, and I will not try.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     },
+     {
+      "t": "Between these two lives no comparison holds. Whoever chooses, chooses without one.",
+      "g": "n",
+      "e": {
+       "u": "scale-overlooked",
+       "j": "no-scale-means-no-choice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-was-lost",
+   "can": "loss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Rosa tells the coach that her best friend broke the rule.",
+      "x": "chosen: fairness to all; given up: a friend's trust; owed: a talk with the friend, before or after"
+     },
+     {
+      "a": "The town builds the clinic where the old mill stood.",
+      "x": "chosen: health; given up: a place that people loved; owed: pictures, a sign, a part of the wall kept"
+     },
+     {
+      "a": "Omar stays home with his sister and misses the final.",
+      "x": "chosen: care; given up: a dream and his word to the team; owed: an explanation to the team"
+     },
+     {
+      "a": "The museum gives the mask back to the people who made it.",
+      "x": "chosen: justice; given up: many visitors can no longer see it; owed: perhaps a copy, if the makers agree"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody has decided, and let us suppose that it was the right decision: {a}",
+   "ask": "name the value that won and the one that had to give way | was something real lost, though the decision was right? | some thoughts: {x} | what does the person still owe? | now answer as somebody who says: if it was right, nothing was lost; give the best reason for it | last: change one detail so that the other value should win",
+   "watch": [
+    {
+     "see": "you say that the losing value did not count",
+     "means": "some thinkers would agree; others say that the regret shows that it does",
+     "next": "ask: would you say sorry to anybody here?"
+    },
+    {
+     "see": "you owe nothing",
+     "means": "perhaps; look at who is worse off now",
+     "next": "a word of explanation is also something"
+    },
+    {
+     "see": "no detail turns it round",
+     "means": "then one value may be on top for you in such cases",
+     "next": "try a far bigger loss on the other side"
+    },
+    {
+     "see": "two people end with different winners",
+     "means": "without one scale that can happen among fair people",
+     "next": "compare the reasons, not only the results"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-voices-one-case",
+   "can": "voices",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A festival could be free for all, or cost money and pay the musicians well.",
+      "x": "one value: what makes the most people happy over the years? several: sharing and fair pay both count, and one of them will lose a little; only for us: here free feasts are the custom, elsewhere not"
+     },
+     {
+      "c": "A friend asks you to keep a secret that makes another friend look guilty.",
+      "x": "one value: which way leaves less harm? several: loyalty and justice both count, and I must see what weighs more here; only for us: in our circle secrets are holy, in others not"
+     },
+     {
+      "c": "A village may keep its old language in school or teach a world language in those hours.",
+      "x": "one value: which one lets people live better? several: roots and open doors both count; only for us: it is right for this village if this village thinks so"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a case: {c}",
+   "ask": "speak as three people: one believes that one value lies behind all, one that there are several, one that right holds only for a group | some help: {x} | which question does each one ask first? | give each a real difficulty; one value: does it leave something out? several: how do you choose without a scale? only for a group: can a group ever be wrong or get better? | you need not tell which voice is yours",
+   "watch": [
+    {
+     "see": "the second and the third voice sound alike",
+     "means": "this is the usual mix-up",
+     "next": "the second says: these count for everybody; the third says: only for us"
+    },
+    {
+     "see": "the voice of one value sounds cold",
+     "means": "its holders have a strong point: only one measure makes choices clear and fair",
+     "next": "let it say so"
+    },
+    {
+     "see": "the second voice never decides",
+     "means": "it does decide, by judging the case",
+     "next": "add: here this weighs more, because"
+    },
+    {
+     "see": "the third voice says that you may do anything",
+     "means": "not quite: it holds you to the rules of your group",
+     "next": "ask what it would say to somebody who breaks them"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which view is right": "never scored",
+  "which value should win": "never scored",
+  "the word tragedy for everyday choices": "the page used it; told as loss"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/value-pluralism/",
+  "https://plato.stanford.edu/entries/value-incommensurable/",
+  "https://plato.stanford.edu/entries/metaethics/",
+  "https://plato.stanford.edu/entries/berlin/"
+ ],
+ "lines": {
+  "view": "what does this speaker hold about values?",
+  "view.m": "pluralism: the values are real for all, and they cannot be traced back to one",
+  "view.o": "monism: whatever else is named matters only for the sake of the one",
+  "view.r": "relativism: right and wrong hold only for those who share the view",
+  "scale": "how are the two things compared in this text?",
+  "scale.u": "both are given in the same unit, so one can count or subtract",
+  "scale.j": "no common measure is named; still the speaker judges which matters more here, and says why",
+  "scale.n": "the speaker says that the two cannot be compared, not even as a tie; one can still pick"
+ }
+}

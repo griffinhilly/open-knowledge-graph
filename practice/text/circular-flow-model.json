@@ -1,0 +1,219 @@
+{
+ "title": "The circular flow model",
+ "intro": "You are learning how money, work and goods move between households and firms. You also learn what a simple diagram leaves out.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which arrow it is.",
+   "next": "Ask who gives, who gets, and whether it is money."
+  },
+  "money-and-thing-mixed": {
+   "means": "You may have taken the money for the thing, or the thing for the money. Both belong to one deal.",
+   "next": "Find what is handed over in this sentence."
+  },
+  "markets-mixed": {
+   "means": "You may have mixed up the product market and the factor market. Both are places of buying.",
+   "next": "Check whether a product is sold, or work, land or capital."
+  },
+  "who-is-who-mixed": {
+   "means": "You may have mixed up households and firms. People work in firms and live in households.",
+   "next": "Ask whether they buy for themselves in this deal, or act as a firm."
+  },
+  "leak-and-injection-mixed": {
+   "means": "You may have mixed up what leaves and what enters. Both cross the edge of the loop.",
+   "next": "Ask whether the money comes in or goes out."
+  },
+  "every-payment-leaves": {
+   "means": "You may think money leaves the loop when somebody spends it. It only leaves that purse.",
+   "next": "Ask whose income it is now."
+  },
+  "forgets-a-flow": {
+   "means": "You may have left out one amount. The list is long.",
+   "next": "Tick each amount as you use it."
+  },
+  "adds-instead-of-subtracting": {
+   "means": "You may have added an amount that goes off.",
+   "next": "Ask whether this amount leaves or arrives."
+  },
+  "model-is-the-world": {
+   "means": "You may take the diagram for the whole economy. It looks complete.",
+   "next": "Ask who is not in the picture."
+  }
+ },
+ "tasks": {
+  "which-arrow": {
+   "title": "Which arrow?",
+   "about": "This checks that you can put a deal on the right arrow of the diagram."
+  },
+  "in-or-out-of-the-loop": {
+   "title": "In or out?",
+   "about": "This checks that you can tell leakage, injection and spending inside the loop apart."
+  },
+  "follow-the-money": {
+   "title": "Follow the money",
+   "about": "This checks that you can work out a missing flow and find slips."
+  },
+  "one-dollar-goes-around": {
+   "title": "One bill goes around",
+   "materials": "paper and pencil",
+   "setup": "A twenty-dollar bill starts {start}.",
+   "say": "Write six stops: who has it, whom do they pay, and for what?\nMark each stop as household or firm.\nMark each deal as product market or factor market.\nBeside each arrow, draw what went the other way.\nAt one stop, {twist}. Does the bill leave the loop? How could it come back?\nAdd up how much all the stops sold with this one bill.",
+   "watch": [
+    {
+     "see": "If two households stand in a row:",
+     "means": "A gift is no market deal.",
+     "next": "Let the next one buy something from a firm."
+    },
+    {
+     "see": "If the bill ends at the shop:",
+     "means": "Spending can look like an end.",
+     "next": "Ask whom the shop has to pay."
+    },
+    {
+     "see": "If your sum is only $20:",
+     "means": "The same bill paid for each deal.",
+     "next": "Add each sale once."
+    }
+   ]
+  },
+  "draw-a-small-economy": {
+   "title": "Draw a small economy",
+   "materials": "a large sheet of paper and two colors",
+   "setup": "The place is {place}. It has five households and three firms. Use amounts for one month.",
+   "say": "Draw households on one side and firms on the other.\nUse one color for money: wages, rent and profit go one way, spending the other.\nUse the second color for real things: work and land one way, goods the other.\nWrite an amount on each money arrow, so that income equals spending.\nNow {event}. Which arrows change first, and which next?\nBelow, write: “My drawing leaves out …”",
+   "watch": [
+    {
+     "see": "If the sums do not match:",
+     "means": "One flow is missing.",
+     "next": "Add up what households get and what they pay."
+    },
+    {
+     "see": "If all arrows have one color:",
+     "means": "Money and things look like one deal.",
+     "next": "Ask what is handed over."
+    },
+    {
+     "see": "If the change stops after one arrow:",
+     "means": "The first effect is the easiest to see.",
+     "next": "Ask whose income just changed and what they do now."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "arrow": "Which arrow of the diagram is it? Tap one. Then tap the check mark.",
+  "arrow.w": "Work, land or capital to firms.",
+  "arrow.i": "Income to households.",
+  "arrow.s": "Spending to firms.",
+  "arrow.p": "Goods and services to households.",
+  "arrow.w1": "She gives work to a firm.",
+  "arrow.w2": "Land goes to a firm.",
+  "arrow.w3": "Work goes to a firm.",
+  "arrow.w4": "Capital goes to a firm.",
+  "arrow.w5": "Work is supplied to a firm.",
+  "arrow.w6": "The use of land and a building goes to a firm.",
+  "arrow.w7": "Planning is work too.",
+  "arrow.i1": "Pay for work reaches a household.",
+  "arrow.i2": "Rent is income from land.",
+  "arrow.i3": "Interest is income from capital.",
+  "arrow.i4": "Profit is income of a household.",
+  "arrow.i5": "Wages arrive at a household.",
+  "arrow.i6": "This is income for work.",
+  "arrow.i7": "A share of profit goes to a household.",
+  "arrow.s1": "Money goes from a household to a firm.",
+  "arrow.s2": "A service is paid for.",
+  "arrow.s3": "Spending reaches the theater.",
+  "arrow.s4": "A household spends on a service.",
+  "arrow.s5": "This is money for a product.",
+  "arrow.s6": "This is spending on a service.",
+  "arrow.s7": "A household buys, a firm gets the money.",
+  "arrow.p1": "A good goes to a household.",
+  "arrow.p2": "A service goes to a household.",
+  "arrow.p3": "The show is a service that a household receives.",
+  "arrow.p4": "A ride is a service.",
+  "arrow.p5": "The product reaches a household.",
+  "arrow.p6": "A service is delivered.",
+  "arrow.p7": "The good goes to the buyer.",
+  "loop": "What does this do to the loop of our country's households and firms? Tap one. Then tap the check mark.",
+  "loop.l": "Leakage: it leaves the loop.",
+  "loop.j": "Injection: it enters the loop.",
+  "loop.s": "It stays in the loop.",
+  "loop.l1": "Saved income is not spent on output now.",
+  "loop.l2": "The money goes to the government first.",
+  "loop.l3": "This is an import. The money goes to a foreign maker.",
+  "loop.l4": "Spending on foreign services is an import.",
+  "loop.l5": "What is not spent stops going around.",
+  "loop.l6": "The tax part goes to the government.",
+  "loop.l7": "The grower abroad gets the money.",
+  "loop.l8": "Saving leaves the loop for now.",
+  "loop.j1": "This is an export. Money comes in from abroad.",
+  "loop.j2": "This is government spending on output.",
+  "loop.j3": "This is investment. The spending does not come from this month's household income.",
+  "loop.j4": "A service sold to foreigners is an export.",
+  "loop.j5": "Government spending reaches a firm.",
+  "loop.j6": "Foreign money buys our output.",
+  "loop.j7": "Firms that buy equipment invest.",
+  "loop.j8": "A foreign payment for our service.",
+  "loop.s1": "Household spending becomes a firm's income.",
+  "loop.s2": "A firm's payment becomes household income.",
+  "loop.s3": "This is spending on a service made here.",
+  "loop.s4": "This is income for a household.",
+  "loop.s5": "Their money is now the diner's income.",
+  "loop.s6": "Profit is household income.",
+  "loop.s7": "This is spending on output of the country.",
+  "loop.s8": "Wages stay between firm and household.",
+  "sums.i1": "How much can households spend? Tap one. Then tap the check mark.",
+  "sums.i1.why": "500 + 120 + 30 + 150 = 800.\nAll four are income of households.",
+  "sums.i2": "How much can households spend? Tap one. Then tap the check mark.",
+  "sums.i2.why": "640 + 80 + 20 + 60 = 800.\nAll four are income of households.",
+  "sums.i3": "How large is the profit? Tap one. Then tap the check mark.",
+  "sums.i3.why": "500 − 300 − 90 − 60 = 50.\nProfit goes to the owners, so all $500 becomes household income.",
+  "sums.i4": "How large is the profit? Tap one. Then tap the check mark.",
+  "sums.i4.why": "1,000 − 720 − 100 − 40 = 140.\nProfit goes to the owners, so all $1,000 becomes household income.",
+  "sums.i5": "How much do the country's firms receive from them? Tap one. Then tap the check mark.",
+  "sums.i5.why": "900 − 90 − 150 − 60 = 600.\nThe three leakages make $300.",
+  "sums.i6": "How much do the country's firms receive from them? Tap one. Then tap the check mark.",
+  "sums.i6.why": "1,200 − 200 − 250 − 50 = 700.\nThe three leakages make $500.",
+  "sums.i7": "How much do the country's firms receive from them? Tap one. Then tap the check mark.",
+  "sums.i7.why": "800 − 40 − 160 − 100 = 500.\nThe three leakages make $300.",
+  "sums.i8": "How much do the country's firms receive from them? Tap one. Then tap the check mark.",
+  "sums.i8.why": "1,500 − 150 − 300 − 150 = 900.\nThe three leakages make $600.",
+  "sums.i9": "How much of this came in as injections? Tap one. Then tap the check mark.",
+  "sums.i9.why": "100 + 150 + 50 = 300.\nThese are investment, government spending and exports. The $600 went around inside the loop.",
+  "sums.i10": "How much of this came in as injections? Tap one. Then tap the check mark.",
+  "sums.i10.why": "60 + 200 + 90 = 350.\nThese are investment, government spending and exports. The $850 went around inside the loop.",
+  "sums.i11": "How much of this came in as injections? Tap one. Then tap the check mark.",
+  "sums.i11.why": "80 + 90 + 30 = 200.\nThese are investment, government spending and exports. The $400 went around inside the loop.",
+  "sums.i12": "How much of this came in as injections? Tap one. Then tap the check mark.",
+  "sums.i12.why": "150 + 250 + 100 = 500.\nThese are investment, government spending and exports. The $1,000 went around inside the loop.",
+  "sums.i13": "What does the simple model expect next? Tap one. Then tap the check mark.",
+  "sums.i13.why": "Out is $350 and in is $310. More leaves than enters.",
+  "sums.i14": "What does the simple model expect next? Tap one. Then tap the check mark.",
+  "sums.i14.why": "Out is $300 and in is $350. More enters than leaves.",
+  "sums.i15": "What does the simple model expect next? Tap one. Then tap the check mark.",
+  "sums.i15.why": "Out is $300 and in is $300. Both are alike, so the loop is in balance.",
+  "sums.i16": "What does the simple model expect next? Tap one. Then tap the check mark.",
+  "sums.i16.why": "Out is $340 and in is $310. More leaves than enters.",
+  "sums.i17": "What is the slip? Tap one. Then tap the check mark.",
+  "sums.i17.why": "Firms pay for work. The work runs the other way.",
+  "sums.i18": "What is the slip? Tap one. Then tap the check mark.",
+  "sums.i18.why": "The buyer gives money and gets bread.",
+  "sums.i19": "What is the slip? Tap one. Then tap the check mark.",
+  "sums.i19.why": "Households sell work in the factor market and buy goods in the product market.",
+  "sums.i20": "What is the best reply? Tap one. Then tap the check mark.",
+  "sums.i20.why": "What counts is who pays whom.",
+  "sums.i21": "When does she act as a household? Tap one. Then tap the check mark.",
+  "sums.i21.why": "One person can act for a firm and for a household.",
+  "sums.i22": "What is the best reply? Tap one. Then tap the check mark.",
+  "sums.i22.why": "The baker pays wages, rent or suppliers with it.",
+  "sums.i23": "Which event can it not show? Tap one. Then tap the check mark.",
+  "sums.i23.why": "Banks, government and foreign trade are added in the larger version.",
+  "sums.i24": "What is the best reply? Tap one. Then tap the check mark.",
+  "sums.i24.why": "A subway map leaves out streets and is still useful."
+ },
+ "words": {
+  "Out: saving $100, taxes $200, imports $50. In: investment $80, government $180, exports $50.": "Out: saving $100, taxes $200, imports $50.\nIn: investment $80, government $180, exports $50.",
+  "Out: saving $60, taxes $150, imports $90. In: investment $100, government $170, exports $80.": "Out: saving $60, taxes $150, imports $90.\nIn: investment $100, government $170, exports $80.",
+  "Out: saving $120, taxes $130, imports $50. In: investment $120, government $140, exports $40.": "Out: saving $120, taxes $130, imports $50.\nIn: investment $120, government $140, exports $40.",
+  "Out: saving $90, taxes $210, imports $40. In: investment $70, government $200, exports $40.": "Out: saving $90, taxes $210, imports $40.\nIn: investment $70, government $200, exports $40."
+ }
+}

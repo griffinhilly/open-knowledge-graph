@@ -1,0 +1,819 @@
+{
+ "topic": "fossil-fuels-basics",
+ "learner": "self",
+ "understand": {
+  "from": "coal comes mostly from swamp plants, oil and most gas from tiny sea life; hardly anything from dinosaurs",
+  "how": "it was buried without much oxygen, then pressed and heated for millions of years; oil needs a certain warmth, more heat gives gas",
+  "where": "oil and gas sit in tiny spaces of rock under a dense layer, not in lakes",
+  "energy": "the energy came from sunlight that plants and algae stored",
+  "carbon": "burning joins the carbon with oxygen to carbon dioxide; carbon that was locked away for millions of years gets into the air within a few hundred",
+  "amounts": "coal gives off nearly twice as much carbon dioxide as natural gas for the same heat; how long the stores last depends on use, price and new finds",
+  "use": "they supply about four fifths of the energy in the world: easy to store and carry, and a cause of warming and of dirty air"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells what belongs to coal, what to oil and gas, and what is no fossil fuel"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains where fuel and gas come from, reckons with them, and finds the wrong step"
+  },
+  "atom": {
+   "claim": "explain",
+   "does": "tells the way of one carbon atom with places and spans of time"
+  },
+  "voices": {
+   "claim": "transfer",
+   "does": "gives several interests their best case and keeps facts and values apart"
+  }
+ },
+ "errors": {
+  "thinks-it-was-dinosaurs": {
+   "looks": "traces fuel back to dinosaurs",
+   "suggests": "the word fossil brings them to mind",
+   "next": "ask: what lived in huge numbers in swamps and seas?"
+  },
+  "mixes-up-coal-and-oil": {
+   "looks": "mixes up the story of coal and that of oil",
+   "suggests": "both lay buried for long",
+   "next": "land plants or tiny sea life?"
+  },
+  "thinks-it-is-a-lake": {
+   "looks": "pictures oil as an underground lake",
+   "suggests": "drawings show a black pool",
+   "next": "think of a sponge made of stone"
+  },
+  "takes-any-fuel-for-fossil": {
+   "looks": "counts any fuel, or anything from the ground, as fossil",
+   "suggests": "it burns or is dug up",
+   "next": "ask: did it live, and was it buried for millions of years?"
+  },
+  "loses-the-carbon": {
+   "looks": "lets carbon vanish or appear",
+   "suggests": "the gas cannot be seen",
+   "next": "ask: where is each carbon atom now?"
+  },
+  "mixes-up-the-time": {
+   "looks": "mixes up hundreds and millions of years",
+   "suggests": "large numbers blur",
+   "next": "write the zeros one below the other"
+  },
+  "slips-in-the-numbers": {
+   "looks": "gets the sum wrong",
+   "suggests": "may have mixed up the rows",
+   "next": "write the unit beside each number"
+  },
+  "says-more-than-the-data": {
+   "looks": "says more than the facts show",
+   "suggests": "wants a clear winner",
+   "next": "ask: for which use, and measured how?"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or a word is new",
+   "next": "say in one sentence what makes something belong to each group"
+  }
+ },
+ "tasks": [
+  {
+   "id": "coal-oil-or-neither",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "fossil",
+    "groups": {
+     "c": "coal",
+     "o": "oil or natural gas",
+     "n": "not a fossil fuel"
+    },
+    "items": [
+     {
+      "t": "A black rock with the print of a fern in it",
+      "g": "c",
+      "e": {
+       "o": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "It began as peat in a swamp.",
+      "g": "c",
+      "e": {
+       "o": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Miners dig it out of seams between layers of stone.",
+      "g": "c",
+      "e": {
+       "o": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Lignite, brown and crumbly, is a young kind of it.",
+      "g": "c",
+      "e": {
+       "o": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Anthracite is its hardest kind, up to 97 percent carbon.",
+      "g": "c",
+      "e": {
+       "o": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Trees like giant club mosses turned into it.",
+      "g": "c",
+      "e": {
+       "o": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "It was shoveled into steam engines.",
+      "g": "c",
+      "e": {
+       "o": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "For the same heat it gives off more carbon dioxide than its two relatives.",
+      "g": "c",
+      "e": {
+       "o": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Steelworks bake it into coke.",
+      "g": "c",
+      "e": {
+       "o": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "One finds petrified roots in the clay just below it.",
+      "g": "c",
+      "e": {
+       "o": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Tiny drifting sea life sank into mud.",
+      "g": "o",
+      "e": {
+       "c": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "It fills the small spaces in sandstone.",
+      "g": "o",
+      "e": {
+       "c": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "It rises until a dense layer of rock stops it.",
+      "g": "o",
+      "e": {
+       "c": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Gasoline and jet fuel are made from it.",
+      "g": "o",
+      "e": {
+       "c": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "It is mostly methane, formed deep in old sea mud.",
+      "g": "o",
+      "e": {
+       "c": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Most plastic starts from it.",
+      "g": "o",
+      "e": {
+       "c": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "It is cooled until liquid and shipped in round tanks.",
+      "g": "o",
+      "e": {
+       "c": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Mud from an old sea floor was heated slowly to about 100 degrees Celsius.",
+      "g": "o",
+      "e": {
+       "c": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Wells are drilled for it into rock below the sea.",
+      "g": "o",
+      "e": {
+       "c": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Many kitchen stoves burn it with a blue flame.",
+      "g": "o",
+      "e": {
+       "c": "mixes-up-coal-and-oil",
+       "n": "wrong-group"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Firewood from a tree cut last year",
+      "g": "n",
+      "e": {
+       "c": "takes-any-fuel-for-fossil",
+       "o": "takes-any-fuel-for-fossil"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Uranium for a nuclear plant",
+      "g": "n",
+      "e": {
+       "c": "takes-any-fuel-for-fossil",
+       "o": "takes-any-fuel-for-fossil"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The bone of a dinosaur in a museum",
+      "g": "n",
+      "e": {
+       "c": "takes-any-fuel-for-fossil",
+       "o": "takes-any-fuel-for-fossil"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Lava from a volcano",
+      "g": "n",
+      "e": {
+       "c": "takes-any-fuel-for-fossil",
+       "o": "takes-any-fuel-for-fossil"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Alcohol made from this year's corn",
+      "g": "n",
+      "e": {
+       "c": "takes-any-fuel-for-fossil",
+       "o": "takes-any-fuel-for-fossil"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Hot water from deep below Iceland",
+      "g": "n",
+      "e": {
+       "c": "takes-any-fuel-for-fossil",
+       "o": "takes-any-fuel-for-fossil"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Hydrogen split from water",
+      "g": "n",
+      "e": {
+       "c": "takes-any-fuel-for-fossil",
+       "o": "takes-any-fuel-for-fossil"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Limestone made of old seashells",
+      "g": "n",
+      "e": {
+       "c": "takes-any-fuel-for-fossil",
+       "o": "takes-any-fuel-for-fossil"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Gas from the rotting waste of a farm",
+      "g": "n",
+      "e": {
+       "c": "takes-any-fuel-for-fossil",
+       "o": "takes-any-fuel-for-fossil"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Wind that turns the blades of a tower",
+      "g": "n",
+      "e": {
+       "c": "takes-any-fuel-for-fossil",
+       "o": "takes-any-fuel-for-fossil"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-carbon",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "fos",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“The gas in our car is made of dinosaurs.”",
+      "a": "tiny life that drifted in the sea",
+      "no": {
+       "large sea reptiles": "thinks-it-was-dinosaurs",
+       "bones of land animals": "thinks-it-was-dinosaurs"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In most places dead leaves rot away. In a swamp they pile up as peat.",
+      "a": "oxygen",
+      "no": {
+       "carbon": "loses-the-carbon",
+       "living things": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Coal burns hot.",
+      "a": "from sunlight that plants had stored",
+      "no": {
+       "from the hot rock around it": "picks-an-odd-reason",
+       "from the weight above it": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Peat grows about 1 millimeter a year.",
+      "a": "3,000 years",
+      "no": {
+       "300 years": "mixes-up-the-time",
+       "3 million years": "mixes-up-the-time"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Say ten feet of peat are pressed into one foot of coal. A seam is 6 feet thick.",
+      "a": "60 feet",
+      "no": {
+       "16 feet": "slips-in-the-numbers",
+       "6 feet": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "An oil field is given up after 40 years of pumping.",
+      "a": "rock with small spaces",
+      "no": {
+       "a huge empty cave": "thinks-it-is-a-lake",
+       "a dry lake bed": "thinks-it-is-a-lake"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Oil is lighter than the water in the rock, so it moves up.",
+      "a": "A dense layer of rock holds it.",
+      "no": {
+       "It lies in closed lakes.": "thinks-it-is-a-lake",
+       "It turned to coal on the way.": "mixes-up-coal-and-oil"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "12 grams of carbon burn to 44 grams of carbon dioxide.",
+      "a": "oxygen taken from the air",
+      "no": {
+       "the heat of the flame": "loses-the-carbon",
+       "water in the fuel": "loses-the-carbon"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The carbon dioxide from a tank of gasoline weighs about three times as much as the gasoline.",
+      "a": "Yes, oxygen is added.",
+      "no": {
+       "No, burning makes things lighter.": "loses-the-carbon",
+       "No, a gas has no weight.": "loses-the-carbon"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "For the same heat coal gives off 96 kilograms of carbon dioxide, natural gas 53.",
+      "a": "a little over half",
+      "no": {
+       "about a tenth": "slips-in-the-numbers",
+       "about nine tenths": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Natural gas gives off less carbon dioxide than coal. But methane that leaks out unburned warms strongly.",
+      "a": "count the leaks as well",
+      "no": {
+       "leave gas out of it": "says-more-than-the-data",
+       "count only the burning": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Omar: 1 Plants took this carbon from the air. 2 Burning gives it back. 3 So nothing changes for us.",
+      "a": "that it goes back far faster than it came",
+      "no": {
+       "that plants need no carbon": "loses-the-carbon",
+       "that burning destroys carbon": "loses-the-carbon"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In 1750 about 280 of a million parts of air were carbon dioxide, in 2026 about 427.",
+      "a": "about half as much again",
+      "no": {
+       "about twice as much": "slips-in-the-numbers",
+       "about a tenth more": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“427 in a million is so little that it cannot matter.”",
+      "a": "Small amounts can do a lot.",
+      "no": {
+       "It is really half the air.": "slips-in-the-numbers",
+       "Yes, only large shares act.": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Very old carbon lacks a rare kind of carbon that living plants have. In the air the share of this rare kind was falling before the 1950s.",
+      "a": "Old carbon was added.",
+      "no": {
+       "Plants had stopped growing.": "says-more-than-the-data",
+       "The air had lost its carbon.": "loses-the-carbon"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The known stores of a fuel are 1,000 units. 20 are used each year.",
+      "a": "50 years",
+      "no": {
+       "20,000 years": "slips-in-the-numbers",
+       "980 years": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Around 1980 the known oil was said to last about 30 years. It is still being pumped.",
+      "a": "New finds have been added.",
+      "no": {
+       "New oil formed quickly.": "mixes-up-the-time",
+       "The sum had been a trick.": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Some peat is turning into coal at this moment.",
+      "a": "No, not at our pace.",
+      "no": {
+       "Yes, since it still forms.": "mixes-up-the-time",
+       "Yes, within a lifetime.": "mixes-up-the-time"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Lena: 1 Limestone is made of old shells. 2 Shells come from living things. 3 So limestone is a fossil fuel.",
+      "a": "It must also burn.",
+      "no": {
+       "It must also be black.": "picks-an-odd-reason",
+       "It must come from plants.": "mixes-up-coal-and-oil"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A coal seam lies under the ice of Antarctica.",
+      "a": "Many plants grew there once.",
+      "no": {
+       "Dinosaurs died there.": "thinks-it-was-dinosaurs",
+       "A sea of oil was there.": "mixes-up-coal-and-oil"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Oil forms from about 60 degrees Celsius. At much more than 150 it breaks up into smaller parts.",
+      "a": "mostly gas",
+      "no": {
+       "mostly coal": "mixes-up-coal-and-oil",
+       "mostly thick oil": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Coal, oil and gas supply about four fifths of the world's energy.",
+      "a": "They pack much energy tightly.",
+      "no": {
+       "Nothing else gives power.": "says-more-than-the-data",
+       "They leave no waste.": "loses-the-carbon"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A town wants to replace its coal plant.",
+      "a": "How much power does it use?",
+      "no": {
+       "Is a fine view worth more money?": "says-more-than-the-data",
+       "Who deserves the new jobs most?": "says-more-than-the-data"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Soot from coal and traffic harms the lungs of people near by.",
+      "a": "No, it is a second effect.",
+      "no": {
+       "Yes, soot is what warms us.": "says-more-than-the-data",
+       "Yes, both end within days.": "mixes-up-the-time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-carbon-atom",
+   "can": "atom",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a giant swamp plant, 310 million years ago",
+      "w": "air, plant, peat, coal, power plant, air"
+     },
+     {
+      "s": "a tiny alga in a warm sea, 100 million years ago",
+      "w": "air, sea water, alga, mud, oil in sandstone, gasoline, exhaust, air"
+     },
+     {
+      "s": "a tree planted in 1960 and used as firewood",
+      "w": "air, wood, stove, air: about 60 years, so no fossil fuel"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, a pencil",
+   "setup": "your atom starts in {s}",
+   "ask": "draw the stations: {w} | write beside each how long the atom stays: a day, a few years, millions of years | give each million years one millimeter; how long would the strip have to be? where does the time of cars and power plants go on it? | where could the atom go next? find three ways: a leaf, the sea, it stays in the air | write four sentences as if the atom told them, but without wishes: it wants nothing",
+   "watch": [
+    {
+     "see": "your atom vanishes in the fire",
+     "means": "that means a common slip",
+     "next": "next, let it leave through the chimney with two oxygens"
+    },
+    {
+     "see": "the time of cars is thinner than your pencil line",
+     "means": "that means your scale is right",
+     "next": "next, say what this has to do with the word fast"
+    },
+    {
+     "see": "your atom turns into energy",
+     "means": "that means matter and energy are mixed",
+     "next": "next, draw the energy as a second line, from the Sun to the heat"
+    },
+    {
+     "see": "the firewood atom looks like the coal atom",
+     "means": "that means the time is missing",
+     "next": "next, compare the millimeters"
+    }
+   ],
+   "safety": "only drawing: nothing is burned"
+  },
+  {
+   "id": "three-voices",
+   "can": "voices",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "a town decides whether to close its coal plant in five or in twenty years",
+      "v": "a worker at the plant, somebody who lives beside it, somebody who pays the power bill from little money",
+      "f": "coal gives off nearly twice as much carbon dioxide as gas for the same heat; new plants take years to build"
+     },
+     {
+      "q": "a poor country has found gas off its coast",
+      "v": "somebody without power at home, a fisher, somebody on a low island far away",
+      "f": "rich countries have burned far more per person so far; methane that leaks warms strongly"
+     },
+     {
+      "q": "a family needs a new heater",
+      "v": "the one who pays, the one who is always cold, the one who thinks of the year 2060",
+      "f": "a heater lasts about 15 to 20 years; prices of gas and power change"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the question: {q}",
+   "ask": "give each voice three sentences, as strong as you can: {v} | underline what can be checked; circle what is a wish or a value | some facts: {f} | name one fact that you would have to look up before you decide | look for a way that gives something to two of the voices | say what you lean to, and what could change your mind; there is no key to this one",
+   "watch": [
+    {
+     "see": "one voice sounds silly",
+     "means": "that means you do not agree with it",
+     "next": "next, let it speak as somebody you like"
+    },
+    {
+     "see": "everything is underlined",
+     "means": "that means wishes have slipped in",
+     "next": "next, ask of each: how would one measure it?"
+    },
+    {
+     "see": "you cannot decide",
+     "means": "that means it is hard, for grown-ups too",
+     "next": "next, write what you would need to know"
+    },
+    {
+     "see": "you know one of these jobs from close by",
+     "means": "that means you know something others do not",
+     "next": "next, put it in, if you like"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the page of the US energy agency says that oil is older than the dinosaurs, Wikipedia that most of it comes from their time": "both opened, and they differ; no question hangs on it",
+  "what should be done": "values: only on a card without a score",
+  "burning or smelling samples": "no live hazard; no fuel is handled",
+  "which sources run out": "renewable-vs-nonrenewable-resources"
+ },
+ "jobs": {
+  "why always": "ask game: why the carbon must go somewhere",
+  "find the error": "ask game: worked arguments",
+  "new use": "card three-voices"
+ },
+ "sources": [
+  "https://www.eia.gov/energyexplained/oil-and-petroleum-products/ (opened: tiny sea plants and animals; oil in small spaces of rock)",
+  "https://www.eia.gov/energyexplained/coal/ (opened: kinds of coal and their share of carbon)",
+  "https://www.eia.gov/environment/emissions/co2_vol_mass.php (opened: carbon dioxide per million Btu: coal 211.63 pounds, natural gas 116.65, gasoline 155.77)",
+  "https://ourworldindata.org/fossil-fuels (opened: about four fifths of the energy of the world; known stores change with price and finds)",
+  "https://en.wikipedia.org/wiki/Petroleum (opened: about 70 percent of oil from the Mesozoic, 20 from the Cenozoic, 10 from the Paleozoic; oil from about 60 degrees Celsius)",
+  "https://science.nasa.gov/earth/explore/earth-indicators/carbon-dioxide/ (opened: 427 parts in a million; half as much again as in 1750)",
+  "from memory: coal also from the age of dinosaurs and later, for example in the western US; 12 grams of carbon give 44 grams of carbon dioxide; peat grows about 1 millimeter a year; the rare carbon-14 is missing in old carbon"
+ ],
+ "lines": {
+  "fossil": "what does this describe?",
+  "fossil.c": "from land plants in swamps, now a rock",
+  "fossil.o": "mostly from tiny sea life, now a liquid or a gas in rock",
+  "fossil.n": "not a fuel from life buried for millions of years",
+  "fossil.w1": "land plants",
+  "fossil.w2": "dead plants under water",
+  "fossil.w3": "solid, in layers",
+  "fossil.w4": "the first stage after peat",
+  "fossil.w5": "almost all carbon",
+  "fossil.w6": "swamp forests about 300 million years ago",
+  "fossil.w7": "a solid fuel",
+  "fossil.w8": "almost all of its energy comes from carbon",
+  "fossil.w9": "nearly pure carbon",
+  "fossil.w10": "the swamp floor",
+  "fossil.w11": "plankton",
+  "fossil.w12": "like water in a sponge of stone",
+  "fossil.w13": "lighter than the water in the rock",
+  "fossil.w14": "parted by boiling",
+  "fossil.w15": "natural gas",
+  "fossil.w16": "not only a fuel",
+  "fossil.w17": "natural gas",
+  "fossil.w18": "the warmth at which oil forms",
+  "fossil.w19": "rigs",
+  "fossil.w20": "natural gas",
+  "fossil.w21": "it lived, but was not buried for millions of years",
+  "fossil.w22": "a metal that was never alive",
+  "fossil.w23": "a fossil, but no fuel",
+  "fossil.w24": "molten rock",
+  "fossil.w25": "a fuel from plants of today",
+  "fossil.w26": "heat of the Earth",
+  "fossil.w27": "it was never alive",
+  "fossil.w28": "from living things, but it does not burn",
+  "fossil.w29": "methane too, but only weeks old",
+  "fossil.w30": "moving air",
+  "fos.i1": "What is it mostly made of?",
+  "fos.i1.why": "there was far more plankton than big animals, and it sank into mud",
+  "fos.i2": "What is missing in the swamp water?",
+  "fos.i2.why": "without it the small creatures that break leaves down can do little",
+  "fos.i3": "Where did its energy come from in the first place?",
+  "fos.i3.why": "plants stored it when they built sugar and wood",
+  "fos.i4": "How long does a layer of 3 meters take?",
+  "fos.i4.why": "3 meters are 3,000 millimeters",
+  "fos.i5": "How thick was the peat?",
+  "fos.i5.why": "6 times 10; real numbers differ from place to place",
+  "fos.i6": "What is left underground?",
+  "fos.i6.why": "water moves into the spaces, and much oil stays behind",
+  "fos.i7": "Why has it not all come to the surface?",
+  "fos.i7.why": "where no such layer lies above, it has seeped out long ago",
+  "fos.i8": "Where do the other 32 grams come from?",
+  "fos.i8.why": "each carbon takes on two oxygens",
+  "fos.i9": "Can that be right?",
+  "fos.i9.why": "the fuel joins with oxygen from the air",
+  "fos.i10": "How much is that of the coal's amount?",
+  "fos.i10.why": "53 divided by 96 is about 0.55",
+  "fos.i11": "What must a fair comparison do?",
+  "fos.i11.why": "a comparison is fair only if all parts are in it",
+  "fos.i12": "What did he overlook?",
+  "fos.i12.why": "taken out over millions of years, given back within a few hundred",
+  "fos.i13": "How much more is that?",
+  "fos.i13.why": "147 more; 147 divided by 280 is a little over a half",
+  "fos.i14": "What is the best reply?",
+  "fos.i14.why": "a tiny amount of dye colors a glass of water; what counts is what the gas does with heat",
+  "fos.i15": "What does that hint at?",
+  "fos.i15.why": "it is one of the ways to tell where the added gas comes from",
+  "fos.i16": "How long do they last at this pace?",
+  "fos.i16.why": "1,000 divided by 20",
+  "fos.i17": "Why?",
+  "fos.i17.why": "the number means: what is known and pays today, at the use of today",
+  "fos.i18": "Does that make coal renewable?",
+  "fos.i18.why": "we use it up far, far faster than it forms",
+  "fos.i19": "What did she forget?",
+  "fos.i19.why": "the remains must still hold energy",
+  "fos.i20": "What does that tell about the past?",
+  "fos.i20.why": "the land was warmer, partly because it lay elsewhere",
+  "fos.i21": "What do very deep, hot rocks hold?",
+  "fos.i21.why": "the deeper, the hotter; the smallest parts are natural gas",
+  "fos.i22": "Which reason explains it best?",
+  "fos.i22.why": "also easy to carry and store; and engines, roads and plants have been built for them",
+  "fos.i23": "Which question can be settled by measuring?",
+  "fos.i23.why": "the other two ask what people value; both kinds belong in a decision",
+  "fos.i24": "Is that the same as warming?",
+  "fos.i24.why": "soot acts near the source within days, carbon dioxide all over the Earth for very long"
+ }
+}

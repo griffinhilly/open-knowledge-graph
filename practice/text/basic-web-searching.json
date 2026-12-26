@@ -1,0 +1,162 @@
+{
+ "title": "Searching the web",
+ "intro": "You are learning how a search engine works and how to mend a search that fails. That gets you useful pages sooner.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "adds-when-it-should-drop": {
+   "means": "You made the search narrower, although hardly anything was found. More words can feel more exact.",
+   "next": "Ask: how many pages can contain all these words?"
+  },
+  "drops-when-it-should-add": {
+   "means": "You made the search wider, although too much was found. Short is not always good.",
+   "next": "Ask: which word tells your pages from the others?"
+  },
+  "expects-understanding": {
+   "means": "You may believe that the engine knows or checks more than it does.",
+   "next": "Ask: what does the program have, your words or your mind?"
+  },
+  "expects-too-little": {
+   "means": "You doubted something that search engines do. You may know older ones.",
+   "next": "Try it with a harmless search."
+  }
+ },
+ "tasks": {
+  "what-does-it-need": {
+   "title": "What does it need?",
+   "about": "This checks that you can see what a failed search needs."
+  },
+  "what-a-search-engine-does": {
+   "title": "What a search engine does",
+   "about": "This checks that you know how a search engine works and where it stops."
+  },
+  "four-drafts-of-one-search": {
+   "title": "Four drafts",
+   "materials": "Paper and a pencil. A device if you like.",
+   "setup": "You want to find {w}.\nThe first draft is “{f}”.",
+   "say": "Write what the first draft would bring that you do not want.\nWrite drafts two, three and four. Change one thing each time: add, drop, swap or use a sign.\nBehind each draft, write what you changed and why.\nThen compare with this possible chain:\n{v}\nIf you try it out: which draft was best? What new word did the results teach you?\nWhich word would have helped at once, had you known it?",
+   "watch": [
+    {
+     "see": "If you changed everything at once.",
+     "means": "You cannot tell what helped.",
+     "next": "Make one change, then look once."
+    },
+    {
+     "see": "If each of your drafts gets longer.",
+     "means": "A narrower search is not always a better one.",
+     "next": "Try one draft with a word less."
+    },
+    {
+     "see": "If you take a word from the results for your next draft.",
+     "means": "Skilled searchers do exactly that.",
+     "next": "Write down where you found the word."
+    }
+   ],
+   "safety": "Harmless topics. Type nothing about yourself into a search. A real pain, a pill or a poison is no search exercise. For pain or pills, ask a parent, a doctor or a pharmacist. Poison or too much medicine: call Poison Help, 1-800-222-1222, at once in the US. If there is danger now, call 911.",
+   "values": {
+    "owl film; boy owl boat film; old film boy owl boat 1960s; “owl on a boat” film": "“owl film”\n“boy owl boat film”\n“old film boy owl boat 1960s”\n“owl on a boat” film",
+    "door noise; squeaky door; squeaky door hinge fix; squeaky wooden door hinge without oil": "“door noise”\n“squeaky door”\n“squeaky door hinge fix”\n“squeaky wooden door hinge without oil”",
+    "big moon; moon looks bigger near horizon; “moon illusion”; moon illusion explained": "“big moon”\n“moon looks bigger near horizon”\n“moon illusion”\n“moon illusion explained”",
+    "games; group games ten people; group games no equipment; group games no equipment indoors -video": "“games”\n“group games ten people”\n“group games no equipment”\n“group games no equipment indoors -video”"
+   }
+  },
+  "you-know-it-but-not-its-name": {
+   "title": "A thing without a name",
+   "materials": "Paper and a pencil. A device if you like.",
+   "setup": "You can describe a thing, but you do not know its name:\n{d}",
+   "say": "Write two queries that could lead to the name. A query is what you type into a search.\nWhich words of your description would stand on a page about it? Cross out the rest.\nThe name is “{n}”. Now write a query with the name.\nWhat can you find now that you could not find before?\nInvent a riddle of this kind for somebody else.",
+   "watch": [
+    {
+     "see": "If you wrote only the thing next to it, such as “shoelace”.",
+     "means": "That search is too wide.",
+     "next": "Add the part you mean, such as “end”, “tip” or “plastic”."
+    },
+    {
+     "see": "If you began with “what is it called”.",
+     "means": "That works in many engines, and the telling words do the work.",
+     "next": "Underline the telling words."
+    },
+    {
+     "see": "If you already know the name.",
+     "means": "Then the riddle is too easy for you.",
+     "next": "Take another one."
+    }
+   ],
+   "safety": "Harmless topics.",
+   "values": {
+    "ulnar nerve, called funny bone": "ulnar nerve, also called the funny bone"
+   }
+  }
+ },
+ "lines": {
+  "mend": "This search failed. What helps most? Tap one. Then tap the check mark.",
+  "mend.a": "There are too many pages, and one more word tells yours from the rest.",
+  "mend.d": "Too few pages contain all these words, or the good pages use another word.",
+  "mend.s": "The words themselves are right; they must stay together, stay out, or stay on one site.",
+  "mend.w1": "Add “bird”.",
+  "mend.w2": "Add “animal”.",
+  "mend.w3": "Add “rice egg”.",
+  "mend.w4": "Add the name of the town.",
+  "mend.w5": "Add “1961”.",
+  "mend.w6": "Add “chain”.",
+  "mend.w7": "Add “winter”.",
+  "mend.w8": "Add “shoelace”.",
+  "mend.w9": "Drop “small”, “old”, “green” and “Mondays”.",
+  "mend.w10": "Swap “pipe” for “exhaust”.",
+  "mend.w11": "Swap to the word that books use.",
+  "mend.w12": "Drop what matters least.",
+  "mend.w13": "Swap in another spelling, or describe the animal.",
+  "mend.w14": "Once you know the word, swap it in.",
+  "mend.w15": "The web does not know your homework; drop the last words.",
+  "mend.w16": "Swap in the word of that country.",
+  "mend.w17": "Put the line in quotation marks.",
+  "mend.w18": "Write -car.",
+  "mend.w19": "Write site: and the museum’s address, then owls.",
+  "mend.w20": "Quotation marks keep them side by side.",
+  "mend.w21": "Write -god.",
+  "mend.w22": "site: searches only there.",
+  "mend.w23": "Put it in quotation marks.",
+  "mend.w24": "Write -coconut, and still read the list of ingredients.",
+  "eng": "Is this right or wrong about search engines? Tap one. Then tap the check mark.",
+  "eng.y": "That is how a search engine works.",
+  "eng.n": "The engine compares words and guesses; it does not check, know or see everything.",
+  "eng.w1": "The list is called an index.",
+  "eng.w2": "The engine must visit it first.",
+  "eng.w3": "Place, language and earlier searches can count.",
+  "eng.w4": "It offers the likely word.",
+  "eng.w5": "With a space it is read otherwise.",
+  "eng.w6": "The engine has no password.",
+  "eng.w7": "Each has its own program.",
+  "eng.w8": "Fewer pages have just these words in this order.",
+  "eng.w9": "“owl” and “Owl” bring the same.",
+  "eng.w10": "Experts write with it.",
+  "eng.w11": "Engines pick out the telling words.",
+  "eng.w12": "Companies pay for places.",
+  "eng.w13": "It goes by what seems to fit.",
+  "eng.w14": "It may stand in a book, or under another word.",
+  "eng.w15": "A program does the ranking.",
+  "eng.w16": "Politeness tells no pages apart.",
+  "eng.w17": "Anybody can write this word.",
+  "eng.w18": "Each extra word can shut out good pages.",
+  "eng.w19": "That would take far too long.",
+  "eng.w20": "It was only ranked lower.",
+  "eng.w21": "Some have several views, some have none yet.",
+  "eng.w22": "Ask a doctor or a pharmacist; it depends on the person.",
+  "eng.w23": "It counts pages, and false things are copied too.",
+  "eng.w24": "Many books and papers are not on the open web.",
+  "mend.w25": "Add “recipe”.",
+  "mend.w26": "Add “snake”.",
+  "mend.w27": "Drop “quickly”, “at night” and “in June”.",
+  "mend.w28": "Swap in the word that the shop uses.",
+  "mend.w29": "Write site: and the library’s address, then story hour.",
+  "mend.w30": "Quotation marks keep the three words together.",
+  "eng.w25": "Many engines follow such a request.",
+  "eng.w26": "Links are one of the signs that engines use.",
+  "eng.w27": "The place was bought; look for “Sponsored”.",
+  "eng.w28": "Other people made most of them; the engine lists them.",
+  "eng.w29": "The engine notices only at its next visit.",
+  "eng.w30": "It guesses from your words, so add one that tells."
+ }
+}

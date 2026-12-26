@@ -23,64 +23,88 @@ status: draft
 # Fable: Moral Instruction Through Animal Characters
 
 ## Core Idea
-A fable is a brief narrative, typically featuring animals with human characteristics, that demonstrates a moral principle or practical wisdom. Fables function as condensed vehicles for ethical instruction—their brevity and memorable animal figures make moral lessons portable and repeatable. Unlike myths, which establish cosmological truths, fables teach behavioral rules and social wisdom through simplified exemplary situations.
+A fable is a very short story that is told to make a point. Often animals talk and act like people. The point is called the moral, and it must follow from what happens. Printed morals were often added later, and two books may give the same story different ones. So you can test a moral, and you can argue with it.
 
 ## How It's Best Learned
-Compare fables across cultures and time periods to identify recurring morals and character types. Analyze how translation and adaptation reshape fables' moral messages.
+Work alone or with any partner.
+
+1. Read three fables in a free collection, for example the one by Joseph Jacobs at Project Gutenberg.
+2. Cover each moral with your hand.
+3. Write your own moral.
+4. Compare the two. If they differ, look for the event that carries each one.
+5. Look up the same fable in another collection.
+6. Write a fable without its moral and let somebody guess it.
+
+If you are stuck, begin with “The Crow and the Pitcher”.
 
 ## Common Misconceptions
-Fables are children's literature with simple morals. (Fables encode sophisticated social commentary; their simplicity is rhetorical strategy.) The moral of a fable is always explicit. (Some fables embed morals implicitly in plot structure, requiring interpretation.)
+- A fable can carry more than one moral. Collections print different ones, or none.
+- You may disagree with a moral, even a printed one.
+- Were fables only for small children? Grown people used them in speeches and quarrels.
+- The fox is not always sly: in “The Fox and the Cat” he is the fool.
+- No book by Aesop is known. Others collected the fables later.
 
 ## Questions
 
 ```yaml
-- question: "Fables are designed as an efficient form of moral instruction, combining:"
+- question: "A crow drops pebbles into a jar until she can drink. Which moral does the plot carry?"
   type: multiple-choice
   options:
-    - "Long complex narratives that require extensive interpretation"
-    - "Brief narratives with animal type-characters and explicit morals, making them memorable and actionable"
-    - "Realistic depictions of actual animal behavior for natural history teaching"
-    - "Entertainment with no pedagogical purpose"
-  answer: 1
-  explanation: "Fables' efficiency comes from brevity (memorability), animal types (vivid embodiment of moral qualities), and explicit morals (clear ethical instruction). Together these make fables powerful mnemonic devices for moral teaching."
+    - "Never drink from a strange jar"
+    - "Work goes better with friends"
+    - "Small steps can solve a problem"
+    - "Birds are wiser than people"
+  answer: 2
+  explanation: "Pebble after pebble the water rises; no friend helps her, nothing speaks of strange jars, and no human being is in the story."
 
-- question: "The explicit moral at the end of a fable ('Slow and steady wins the race') is:"
+- question: "Two collections print different morals under the same fable. What does that tell you?"
   type: multiple-choice
   options:
-    - "A description of natural occurrence"
-    - "A behavioral rule taught through narrative illustration"
-    - "Poetic decoration"
-    - "Unrelated to the story"
+    - "One of them was copied badly"
+    - "Morals were added by collectors"
+    - "Aesop changed the ending later"
+    - "The fable has no real meaning"
   answer: 1
-  explanation: "The explicit moral is the fable's primary pedagogical content—a behavioral rule about how mortals should act, not a description of what naturally happens."
+  explanation: "The plot was handed on, and each collector wrote what he saw in it; more than one moral can fit."
 
-- question: "Fables are brief, memorable narratives designed to teach ethical principles through explicit moral lessons."
+- question: "A moral can be good advice and still not fit the fable."
   type: true-false
   answer: true
-  explanation: "Brevity makes a fable easy to remember and retell, and a stated moral turns the story into a lesson the listener can apply. Some fables leave the moral for the listener to infer, but the form as a whole aims at ethical or practical instruction."
+  explanation: "“Share your food” is good advice, but nothing in “The Fox and the Grapes” speaks of sharing."
 
-- question: "Animal characters in fables are meant to be realistic portrayals of actual animal behavior."
+- question: "The fox is the clever winner in every fable."
   type: true-false
   answer: false
-  explanation: "Animals in fables are type-characters embodying moral qualities, not realistic portrayals. The fox is cunning, the ant industrious—these are pedagogical abstractions, not natural history."
+  explanation: "A cat with one trick gets away while the fox with a hundred is caught."
 
-- question: "Explain why fables have remained an enduring form of moral instruction across cultures and centuries."
+- question: "The ants send the hungry grasshopper away. Write two morals, one for each side."
   type: short-answer
-  answer: "Fables combine three elements optimized for teaching: brevity ensures memorability; animal types embody moral qualities vividly; explicit morals translate narrative into actionable principles. These create mnemonic devices that learners carry throughout life. The form is highly efficient at making abstract morals concrete and memorable."
-  explanation: "This efficiency is why fables persist—not as historical artifacts but as pedagogically optimal forms."
+  answer: "For example: “Prepare for winter while it is summer” and “Being right is no reason to let somebody starve.”"
+  explanation: "Each moral looks at one side; check that an event in the story carries it."
 ```
 
 ## Explainer
 
 
-A fable is a brief narrative, usually with animal characters and a stated moral lesson. Fables are deliberately constructed pedagogical forms—not merely entertaining stories but optimized vehicles for moral instruction.
+A story of six sentences can stay in your head for a lifetime. That is the craft of the fable.
 
-The brevity of fables matters: short enough to remember, long enough to illustrate. Animal characters are moral types: the fox is cunning, the ant industrious, the lion strong. These types make morals vivid and unambiguous. The explicit moral translates narrative into a behavioral rule: "work hard," "keep promises," "be humble." Together, these features create a mnemonic device: when facing a moral choice, the memory of the fable serves as a behavioral reference point.
+A fable is very short. Often its animals talk. There is one choice, one consequence (what follows from the choice) and one point. The point is called the “moral”. The animals stand for kinds of behavior, not for real animals. That saves words.
 
-Fables operate within a moral framework where consequences reinforce rules. The industrious prosper; the lazy suffer. This is not description of reality but illustration of ethical principles. The form is optimized for teaching and remembering moral rules, which explains why fables have endured for millennia.
+**Worked example: “The Dog and the Shadow”.**
 
-Most fables have two parts: a short story and a moral that states its lesson. A moral placed after the story is called an epimythium; one placed before it is a promythium. In the Greek tradition linked to Aesop, many morals were attached by later collectors, so the same story can carry different lessons in different collections. A good habit is to test each moral against the story and ask whether the plot actually supports it.
+A dog with a piece of meat crosses a bridge. It sees another dog with meat in the water. It snaps at it, and its own piece falls in.
 
-Animal characters do two jobs. They are instantly readable, because the audience already knows the fox as sly and the lion as powerful. They also give the teller distance. In "The Wolf and the Lamb," the wolf accuses the lamb of muddying his drinking water; the lamb points out that it is drinking downstream, and the wolf eats it anyway. The lesson is that the powerful will find an excuse for what they already intend. A story like this can describe how rulers behave without naming any real ruler. Some fables warn rather than reward: they show how the world works so the listener is ready for it.
+1. What does the dog want? More.
+2. What does it choose? To snap.
+3. What follows? It has nothing.
+4. A moral that fits: “Whoever grabs at more may lose what he has.”
+5. A moral that does not fit: “Look before you cross a bridge.” The bridge does no harm.
+6. The printed one, in the book of Joseph Jacobs: “Beware lest you lose the substance by grasping at the shadow.” “Substance” means the real thing.
 
-The form appears in many cultures. The Sanskrit Panchatantra frames its animal stories as lessons in practical conduct and statecraft for young princes. In seventeenth-century France, Jean de La Fontaine retold Aesopic fables in verse, often with an edge aimed at court society. Each tradition adapts the same tool, a brief animal story with a portable lesson, to its own audience.
+**Who made them?** Old writers tell of an enslaved man named Aesop, about 600 BCE. No book of his is known. Others collected fables under his name, such as Phaedrus and Babrius in Roman times. William Caxton printed them in English in 1484.
+
+India has the “Panchatantra”. In it a teacher uses animal stories to teach three princes how to live and rule. Translators carried it into Persian, Arabic and many other languages.
+
+**The morals differ.** Under “The Crow and the Pitcher” one book prints “Little by little does the trick”. Another prints “Necessity is the mother of invention”. Both fit: one looks at patience, the other at the idea.
+
+You may also argue with a moral. Why do the ants not share?

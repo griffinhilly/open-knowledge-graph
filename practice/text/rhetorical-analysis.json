@@ -1,0 +1,181 @@
+{
+ "title": "Rhetorical Analysis",
+ "intro": "You are learning to see how a text works on its readers. That also helps you to notice when somebody wants to persuade you.",
+ "errors": {
+  "takes-summary-for-analysis": {
+   "means": "This is a summary. It is about the text, but it does not say how the text works.",
+   "next": "Ask whether it says what the writer does, or only what the writer says."
+  },
+  "takes-opinion-for-analysis": {
+   "means": "This is an opinion. A strong view can sound like analysis.",
+   "next": "Ask whether it is about the thing or about the words."
+  },
+  "takes-analysis-for-summary": {
+   "means": "This also mentions what the text says, but it goes further.",
+   "next": "Look for a choice and an effect."
+  },
+  "takes-analysis-for-opinion": {
+   "means": "This judges an effect, not who is right about the subject.",
+   "next": "Ask whether it says that the writer is right."
+  },
+  "mixes-summary-and-opinion": {
+   "means": "Summary and opinion both leave out how the text works.",
+   "next": "Ask whether the speaker agrees or disagrees, or only reports."
+  },
+  "names-a-choice-that-is-not-there": {
+   "means": "This name may sound familiar, but the line does not show it.",
+   "next": "Point to the very words that do it."
+  }
+ },
+ "tasks": {
+  "summary-opinion-or-analysis": {
+   "title": "Summary, opinion or analysis?",
+   "about": "You tell how a text works apart from what it says and who is right."
+  },
+  "which-choice-is-at-work": {
+   "title": "Which choice is at work?",
+   "about": "You name what a writer does in one line."
+  },
+  "three-links-in-one-sentence": {
+   "title": "Three links in one sentence",
+   "materials": "paper and a pencil",
+   "setup": "The line:\n{l}\nIt speaks to {r}.",
+   "say": "Link 1, evidence: copy the words that strike you.\nLink 2, choice: what does the writer do with them?\nLink 3, effect: what may that do to these readers?\nWrite a plain version of the line. What is gone?\nNow join all three: “By ..., the writer ..., so that ...”\nSomebody writes: “This line uses pathos,” an appeal to feeling. What is missing?\nName readers on whom the line would fail.",
+   "watch": [
+    {
+     "see": "If your sentence retells the line:",
+     "means": "Link 2 is missing.",
+     "next": "Begin with “By” and a word that ends in “-ing.”"
+    },
+    {
+     "see": "If you wrote “It makes it interesting”:",
+     "means": "That is true of anything.",
+     "next": "Say what the reader expects, sees or fears."
+    },
+    {
+     "see": "If you said that every reader feels it:",
+     "means": "Nobody can know that.",
+     "next": "Write “may,” or name the readers."
+    },
+    {
+     "see": "If you said whether the line is right:",
+     "means": "That is a second step.",
+     "next": "Finish the three links first."
+    }
+   ]
+  },
+  "take-a-package-apart": {
+   "title": "Take a package apart",
+   "materials": "the object, or a photo of it",
+   "setup": "Take {o}.",
+   "say": "Cover it, then look for three seconds. What did you see first, and why?\nFind a choice in the words, one in the picture or color and one in the order.\nWhat else could have stood there? What does each choice do?\nDoes it appeal to trust (ethos), feeling (pathos), reasons (logos) or several?\nWhat does it not tell you?\nIs it well made? Is it right or good for you? Answer these apart.\nSay your analysis in three sentences.",
+   "watch": [
+    {
+     "see": "If you only listed things such as “red, large, funny”:",
+     "means": "These are choices without effects.",
+     "next": "Add “so that” to each."
+    },
+    {
+     "see": "If you found only tricks:",
+     "means": "A clear label is a choice too.",
+     "next": "Name one choice that helps you."
+    },
+    {
+     "see": "If you like it and so call it well made:",
+     "means": "Liking and working are two things.",
+     "next": "Say for whom it would not work."
+    },
+    {
+     "see": "If you see nothing special:",
+     "means": "You may be too used to it.",
+     "next": "Change one thing in your mind and compare."
+    }
+   ],
+   "safety": "Look at what you have at home or in a library. There is no need to buy or order anything."
+  }
+ },
+ "lines": {
+  "kind.s1": "It reports the wish of the letter.",
+  "kind.s2": "It reports the order of the parts, but no effect.",
+  "kind.s3": "It reports a fact from the poster.",
+  "kind.s4": "It reports the reasons, but no effect.",
+  "kind.s5": "It reports what stands at the end.",
+  "kind.s6": "It reports the author’s view and does not answer it.",
+  "kind.s7": "It reports the subject of the speech.",
+  "kind.s8": "It reports what the ad shows.",
+  "kind.s9": "It reports the result.",
+  "kind.s10": "It reports the preference and does not answer it.",
+  "kind.j1": "It answers the question of the bridge itself.",
+  "kind.j2": "It disputes the matter of the flood.",
+  "kind.j3": "It judges the date.",
+  "kind.j4": "It doubts the claim about bees.",
+  "kind.j5": "It takes a side on zoos.",
+  "kind.j6": "It judges the deed.",
+  "kind.j7": "It judges the food, not the ad.",
+  "kind.j8": "It agrees on the matter of the wells.",
+  "kind.j9": "It judges the sailor’s decision.",
+  "kind.j10": "It takes a side on towns.",
+  "kind.h1": "It names a word and its effect.",
+  "kind.h2": "It names an order and its effect.",
+  "kind.h3": "It names a size and its effect.",
+  "kind.h4": "It names a row of three and its effect.",
+  "kind.h5": "It names a place in the text and its effect.",
+  "kind.h6": "It names a concession, a point that is granted, and its effect.",
+  "kind.h7": "It names a missing part and its effect.",
+  "kind.h8": "It names a color and its effect.",
+  "kind.h9": "It names a wording and its effect.",
+  "kind.h10": "It names a change of speed and its effect.",
+  "kind": "Somebody writes about a text. What does this sentence do?",
+  "kind.s": "You learn what stands in the text, not how it works.",
+  "kind.j": "It answers the text and speaks about the matter itself.",
+  "kind.h": "It names a choice of the writer and what the choice does.",
+  "choice.i1": "Which rhetorical choice is at work in this line?",
+  "choice.i1.why": "The words “we cannot” open each part.",
+  "choice.i2": "Which rhetorical choice is at work in this line?",
+  "choice.i2.why": "The words “malice” and “none” stand against “charity” and “all.”",
+  "choice.i3": "Which rhetorical choice is at work in this line?",
+  "choice.i3.why": "The words “what we say here” stand against “what they did here.”",
+  "choice.i4": "Which rhetorical choice is at work in this line?",
+  "choice.i4.why": "The words “do you want” leave only one easy answer.",
+  "choice.i5": "Which rhetorical choice is at work in this line?",
+  "choice.i5.why": "The word “yes” grants the price before the answer comes.",
+  "choice.i6": "Which rhetorical choice is at work in this line?",
+  "choice.i6.why": "The words “wet coats and oranges” speak to the nose.",
+  "choice.i7": "Which rhetorical choice is at work in this line?",
+  "choice.i7.why": "The number “312” is exact, and “you can count them” offers a test.",
+  "choice.i8": "Which rhetorical choice is at work in this line?",
+  "choice.i8.why": "The words “for thirty years” show practice.",
+  "choice.i9": "Which rhetorical choice is at work in this line?",
+  "choice.i9.why": "The words “a coat” are said of a town.",
+  "choice.i10": "Which rhetorical choice is at work in this line?",
+  "choice.i10.why": "The row “mill,” “shop,” “school” comes closer to the children.",
+  "choice.i11": "Which rhetorical choice is at work in this line?",
+  "choice.i11.why": "The name “Ida” gives a problem of many people a face.",
+  "choice.i12": "Which rhetorical choice is at work in this line?",
+  "choice.i12.why": "The words “we all” count the reader in.",
+  "choice.i13": "Which rhetorical choice is at work in this line?",
+  "choice.i13.why": "The word “swamp” stands against “home.”",
+  "choice.i14": "Which rhetorical choice is at work in this line?",
+  "choice.i14.why": "The words “so can” carry the case from the child to the city.",
+  "choice.i15": "Which rhetorical choice is at work in this line?",
+  "choice.i15.why": "The word “bridge” returns, but only on a sign.",
+  "choice.i16": "Which rhetorical choice is at work in this line?",
+  "choice.i16.why": "The words “until I walked” begin a small story.",
+  "choice.i17": "Which rhetorical choice is at work in this line?",
+  "choice.i17.why": "The word “choice” takes the place of “mistake.”",
+  "choice.i18": "Which rhetorical choice is at work in this line?",
+  "choice.i18.why": "The word “cold” is said of soup and of a welcome.",
+  "choice.i19": "Which rhetorical choice is at work in this line?",
+  "choice.i19.why": "The word “who” opens each question.",
+  "choice.i20": "Which rhetorical choice is at work in this line?",
+  "choice.i20.why": "The verbs “go,” “take” and “vote” tell the reader what to do.",
+  "choice.i21": "Which rhetorical choice is at work in this line?",
+  "choice.i21.why": "The words “you will say” speak the reader’s objection.",
+  "choice.i22": "Which rhetorical choice is at work in this line?",
+  "choice.i22.why": "The words “this time” stand alone and take back the calm.",
+  "choice.i23": "Which rhetorical choice is at work in this line?",
+  "choice.i23.why": "The words “groans” and “wakes” treat a bridge like a person.",
+  "choice.i24": "Which rhetorical choice is at work in this line?",
+  "choice.i24.why": "The words “a thousand times” are not a count."
+ }
+}

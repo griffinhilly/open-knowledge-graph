@@ -1,0 +1,197 @@
+{
+ "title": "Inertia and mass",
+ "intro": "You are learning why things keep their motion until something changes it, and how mass tells how hard that change is.",
+ "errors": {
+  "forgets-the-sled": {
+   "means": "You gave the total, but the question asks for the load.",
+   "next": "Take away the mass of the sled itself."
+  },
+  "turns-the-ratio-round": {
+   "means": "You may link a large gain in speed with a large mass.",
+   "next": "With the same push, the cart that is hard to move gains less speed."
+  },
+  "subtracts-instead": {
+   "means": "You may have used the difference between the numbers.",
+   "next": "Ask how many times as much."
+  },
+  "thinks-the-same-push-means-the-same-mass": {
+   "means": "You may think that equal pushes do equal things to any cart.",
+   "next": "Compare an empty cart with a full one."
+  },
+  "one-step-off": {
+   "means": "This may be a slip in the multiplying.",
+   "next": "Work out the force for one kilogram again."
+  },
+  "calls-it-always-true": {
+   "means": "You may have tried one example that fits and stopped there.",
+   "next": "Look for a case that breaks the claim."
+  },
+  "sees-only-some-cases": {
+   "means": "You may not trust the rule yet, or you took a word in another sense.",
+   "next": "Say the rule, then try the oddest case you can think of."
+  },
+  "rejects-a-true-claim": {
+   "means": "You may have tried only one example that breaks it.",
+   "next": "Look for one case where the claim does hold."
+  }
+ },
+ "tasks": {
+  "the-coin-and-the-story": {
+   "title": "The coin and the story",
+   "materials": "for the coin: a plastic cup, a stiff card, a strip of paper and a coin. For the box: a light box and some books.",
+   "setup": "Do this:\n{do}.",
+   "say": "First say what you expect.\nTry it five times. The usual result: {r}.\nSomebody explains it like this:\n“{x}”\nFind what is wrong and say it better. Check with: {g}.\n{n}",
+   "watch": [
+    {
+     "see": "If you wrote that inertia pushes or pulls:",
+     "means": "That turns inertia into a force, which it is not.",
+     "next": "Name the real forces: friction, weight, the push of the table."
+    },
+    {
+     "see": "If the coin moved along with the card or paper:",
+     "means": "The pull was too slow or tilted, so friction had time.",
+     "next": "Keep it level and pull more quickly."
+    },
+    {
+     "see": "If you explained that in the slow way friction acts for longer:",
+     "means": "You have the whole idea: a change of motion needs force and time.",
+     "next": "Use it for a bus that starts gently and one that starts with a jerk."
+    },
+    {
+     "see": "If you only wrote “it is inertia”:",
+     "means": "A name is no explanation.",
+     "next": "Say which force is missing and what the coin therefore keeps doing."
+    }
+   ],
+   "safety": "Keep coins away from small children, who can choke on them. Flick along the table, not toward a face. Lift books a few at a time.",
+   "values": {
+    "now do it slowly: why does the slow way fail?": "Now do it slowly. Why does the slow way fail?",
+    "now take out half of the books: what do you expect, and why?": "Now take out half of the books. What do you expect, and why?",
+    "a card lies on a cup, a coin on the card; flick the card away level and fast": "A card lies on a cup, a coin on the card; flick the card away level and fast",
+    "a coin lies on the end of a paper strip that hangs over the table edge; pull the strip away level and fast": "A coin lies on the end of a paper strip that hangs over the table edge; pull the strip away level and fast",
+    "push an empty box and then the same box full of books across the floor, let go, and watch how each one starts and stops": "Push an empty box and then the same box full of books across the floor, let go, and watch how each one starts and stops"
+   }
+  },
+  "mass-without-a-scale": {
+   "title": "Mass without a scale",
+   "materials": "paper and pencil",
+   "setup": "You help {who} to {job}.\nNote: {w}.",
+   "say": "Draw your test and write it in five steps at most.\nWhat stays the same in both tries? What do you measure?\nWhich result would show more mass?\nWhat could spoil the test? Change one step to prevent it.\nExplain in one sentence why the test measures inertia and not weight.",
+   "watch": [
+    {
+     "see": "If your two pushes are not equal:",
+     "means": "Then the result says nothing.",
+     "next": "Use the same squeezed sponge, the same time or the same helper for both."
+    },
+    {
+     "see": "If you push both and compare the gain in speed:",
+     "means": "Instruments in orbit use this idea too, with a spring that shakes or pulls.",
+     "next": "Say why the slower one has more mass."
+    },
+    {
+     "see": "If your test lifts or drops things:",
+     "means": "That uses weight.",
+     "next": "Ask whether it would work far from Earth."
+    },
+    {
+     "see": "If you shake the boxes to and fro and feel the difference:",
+     "means": "That is a good test, because every turn is a change of motion.",
+     "next": "Say what your hand feels at the turning points."
+    }
+   ],
+   "safety": "This is thinking and drawing only. Do not climb on or push heavy furniture or statues."
+  },
+  "weigh-it-with-a-push": {
+   "title": "Find mass with a push",
+   "about": "This checks that you can work out mass from the way speed changes."
+  },
+  "always-sometimes-never": {
+   "title": "Always, sometimes, never",
+   "about": "This checks that you can test a claim about inertia with cases."
+  }
+ },
+ "lines": {
+  "push.i1": "The same push, for the same time, on two carts that roll freely. How much mass has cart B? Tap one. Then tap the check mark.",
+  "push.i1.why": "B gains 1/4 of the speed, so it has 4 times the mass: 4 × 4 = 16.",
+  "push.i2": "The same push, for the same time, on two carts that roll freely. How much mass has cart B? Tap one. Then tap the check mark.",
+  "push.i2.why": "B gains 1/4 of the speed, so it has 4 times the mass: 1 × 4 = 4.",
+  "push.i3": "The same push, for the same time, on two carts that roll freely. How much mass has cart B? Tap one. Then tap the check mark.",
+  "push.i3.why": "B gains 1/3 of the speed, so it has 3 times the mass: 6 × 3 = 18.",
+  "push.i4": "The same push, for the same time, on two carts that roll freely. How much mass has cart B? Tap one. Then tap the check mark.",
+  "push.i4.why": "B gains 1/2 of the speed, so it has 2 times the mass: 3 × 2 = 6.",
+  "push.i5": "A trolley is pushed empty, then loaded, with equal pushes. How much speed does it gain when loaded? Tap one. Then tap the check mark.",
+  "push.i5.why": "2 times the mass, so 1/2 of the gain: 14 ÷ 2 = 7.",
+  "push.i6": "A trolley is pushed empty, then loaded, with equal pushes. How much speed does it gain when loaded? Tap one. Then tap the check mark.",
+  "push.i6.why": "4 times the mass, so 1/4 of the gain: 28 ÷ 4 = 7.",
+  "push.i7": "A trolley is pushed empty, then loaded, with equal pushes. How much speed does it gain when loaded? Tap one. Then tap the check mark.",
+  "push.i7.why": "2 times the mass, so 1/2 of the gain: 14 ÷ 2 = 7.",
+  "push.i8": "A trolley is pushed empty, then loaded, with equal pushes. How much speed does it gain when loaded? Tap one. Then tap the check mark.",
+  "push.i8.why": "3 times the mass, so 1/3 of the gain: 9 ÷ 3 = 3.",
+  "push.i9": "Two wagons roll equally fast and must stop in the same time. What force stops wagon B? Tap one. Then tap the check mark.",
+  "push.i9.why": "36 ÷ 4 = 9 N for each kilogram. 7 × 9 = 63.",
+  "push.i10": "Two wagons roll equally fast and must stop in the same time. What force stops wagon B? Tap one. Then tap the check mark.",
+  "push.i10.why": "54 ÷ 6 = 9 N for each kilogram. 3 × 9 = 27.",
+  "push.i11": "Two wagons roll equally fast and must stop in the same time. What force stops wagon B? Tap one. Then tap the check mark.",
+  "push.i11.why": "32 ÷ 4 = 8 N for each kilogram. 7 × 8 = 56.",
+  "push.i12": "Two wagons roll equally fast and must stop in the same time. What force stops wagon B? Tap one. Then tap the check mark.",
+  "push.i12.why": "24 ÷ 4 = 6 N for each kilogram. 7 × 6 = 42.",
+  "push.i13": "What load must go on the sled so that the same push gives it the smaller gain? Tap one. Then tap the check mark.",
+  "push.i13.why": "The total must be 3 times 9, that is 27. The sled itself is 9 of it.",
+  "push.i14": "What load must go on the sled so that the same push gives it the smaller gain? Tap one. Then tap the check mark.",
+  "push.i14.why": "The total must be 3 times 7, that is 21. The sled itself is 7 of it.",
+  "push.i15": "What load must go on the sled so that the same push gives it the smaller gain? Tap one. Then tap the check mark.",
+  "push.i15.why": "The total must be 2 times 5, that is 10. The sled itself is 5 of it.",
+  "push.i16": "What load must go on the sled so that the same push gives it the smaller gain? Tap one. Then tap the check mark.",
+  "push.i16.why": "The total must be 3 times 9, that is 27. The sled itself is 9 of it.",
+  "push.i17": "Two skaters at rest push off from each other. How fast does the second one glide away? Tap one. Then tap the check mark.",
+  "push.i17.why": "The push on both is equal, so mass times speed is equal: 50 × 6 = 300 = 100 × 3.",
+  "push.i18": "Two skaters at rest push off from each other. How fast does the second one glide away? Tap one. Then tap the check mark.",
+  "push.i18.why": "The push on both is equal, so mass times speed is equal: 40 × 9 = 360 = 120 × 3.",
+  "push.i19": "Two skaters at rest push off from each other. How fast does the second one glide away? Tap one. Then tap the check mark.",
+  "push.i19.why": "The push on both is equal, so mass times speed is equal: 40 × 4 = 160 = 80 × 2.",
+  "push.i20": "Two skaters at rest push off from each other. How fast does the second one glide away? Tap one. Then tap the check mark.",
+  "push.i20.why": "The push on both is equal, so mass times speed is equal: 60 × 6 = 360 = 120 × 3.",
+  "push.i21": "Some bricks are taken out. What gain does the same push give the cart now? Tap one. Then tap the check mark.",
+  "push.i21.why": "5 kg are left, 1/3 of 15. So the gain is 3 times 2.",
+  "push.i22": "Some bricks are taken out. What gain does the same push give the cart now? Tap one. Then tap the check mark.",
+  "push.i22.why": "7 kg are left, 1/5 of 35. So the gain is 5 times 2.",
+  "push.i23": "Some bricks are taken out. What gain does the same push give the cart now? Tap one. Then tap the check mark.",
+  "push.i23.why": "4 kg are left, 1/4 of 16. So the gain is 4 times 3.",
+  "push.i24": "Some bricks are taken out. What gain does the same push give the cart now? Tap one. Then tap the check mark.",
+  "push.i24.why": "3 kg are left, 1/2 of 6. So the gain is 2 times 8.",
+  "claim": "Is this claim always true, true in some cases only, or never true? Tap one. Then tap the check mark.",
+  "claim.always": "It holds in every case.",
+  "claim.some": "One case fits and another breaks it.",
+  "claim.never": "No case fits.",
+  "claim.r1": "Mass is the measure of inertia.",
+  "claim.r2": "Everyday speeds do not change its mass.",
+  "claim.r3": "Without a leftover force the motion stays as it is.",
+  "claim.r4": "The direction changes, and that is a change of motion.",
+  "claim.r5": "It has mass, so it has inertia.",
+  "claim.r6": "The same change of speed takes more force or more time.",
+  "claim.r7": "Size, shape and stuff do not count.",
+  "claim.r8": "The mass grows, so the inertia grows.",
+  "claim.r9": "Resting stays resting, moving goes straight on.",
+  "claim.r10": "Half the mass is half the inertia.",
+  "claim.r11": "A large box of foam can have less mass than a small box of nails.",
+  "claim.r12": "On the floor friction slows it. In empty space nothing does.",
+  "claim.r13": "A car with its engine on does. A gliding puck does not.",
+  "claim.r14": "Only if their masses are equal. One may hold feathers, one books.",
+  "claim.r15": "Only if their masses are equal.",
+  "claim.r16": "Looks can deceive. Mass decides.",
+  "claim.r17": "With enough friction it stays. On a smooth seat it goes on.",
+  "claim.r18": "Only if the mass and the time stay the same and nothing rubs.",
+  "claim.r19": "On snow it must balance friction. With no friction none is needed.",
+  "claim.r20": "In one place yes. The same rock weighs less on the Moon with the same inertia.",
+  "claim.r21": "Inertia is no force. The ball goes on because nothing stops it.",
+  "claim.r22": "It resists being moved, and that is inertia.",
+  "claim.r23": "Its mass is still there. It is as hard to push as on the ground.",
+  "claim.r24": "It is the other way round.",
+  "claim.r25": "It lowers the speed. The mass and so the inertia stay.",
+  "claim.r26": "Color as such does nothing. Only the mass counts.",
+  "claim.r27": "Inertia does not run out. Friction or another force stops them.",
+  "claim.r28": "With the same push for the same time the lighter one gains more.",
+  "claim.r29": "It weighs less there. The mass is the same.",
+  "claim.r30": "A leftover force would change its speed or its path."
+ }
+}

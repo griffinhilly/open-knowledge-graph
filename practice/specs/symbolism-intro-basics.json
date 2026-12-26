@@ -1,0 +1,944 @@
+{
+ "topic": "symbolism-intro-basics",
+ "learner": "self",
+ "understand": {
+  "what": "a symbol is a real thing in the story that also stands for something more",
+  "signs": "signs that a thing may be one: it comes back, it changes along with a person, it stands at a turning point, people treat it as more than a thing",
+  "argue": "what it stands for is argued, with places from the text; two readings can both be good",
+  "limit": "a reading is weak if no place supports it or if a place speaks against it",
+  "notfixed": "there is no fixed list: the same thing can stand for different things in different stories and places",
+  "notall": "most things in a story are simply things"
+ },
+ "can": {
+  "treat": {
+   "claim": "recognize",
+   "does": "says what a story does with a thing: once, often but always the same, or changing along with a person"
+  },
+  "back": {
+   "claim": "explain",
+   "does": "finds the place in the text that supports somebody’s reading of a thing, and drops the places that do not"
+  },
+  "argue": {
+   "claim": "produce",
+   "does": "argues for two readings of the same thing and says where each one reaches its limit"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "changes the story so that the same thing says something else"
+  }
+ },
+ "errors": {
+  "once-is-enough": {
+   "looks": "treats a thing that is only mentioned once as if the story followed it",
+   "suggests": "may know the thing as a famous symbol",
+   "next": "how often does it come, and what is done with it?"
+  },
+  "often-is-enough": {
+   "looks": "thinks that a thing changes with the person because it comes often",
+   "suggests": "coming back is a sign, but only the first one",
+   "next": "is the thing the same each time? does the person treat it the same way?"
+  },
+  "misses-the-change": {
+   "looks": "does not see that the thing changes together with somebody",
+   "suggests": "may have looked at the thing alone",
+   "next": "write two columns: how is the thing? how is the person?"
+  },
+  "backs-only-the-thing": {
+   "looks": "chooses a place that shows the thing but does not support this reading",
+   "suggests": "any place with the thing in it seems to do",
+   "next": "would the place also fit the opposite reading?"
+  },
+  "speaks-against": {
+   "looks": "chooses a place that speaks against the reading",
+   "suggests": "may have heard only the feeling",
+   "next": "read the reading and the place one after the other: do they agree?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-place-backs-it",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "back",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A lamp.\nReader: The lamp stands for her hope that he will come back.",
+      "a": "she lights it on each evening that he is away",
+      "no": {
+       "she bought it at a market years ago and paid very little for it": "backs-only-the-thing",
+       "she lights it to read by, also when he is at home": "speaks-against"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A fence.\nReader: The fence stands for the quarrel between the brothers.",
+      "a": "they built it on the day they stopped speaking",
+      "no": {
+       "it is made of oak, and it is painted green on both of its sides": "backs-only-the-thing",
+       "they lean on it and talk while the sun goes down": "speaks-against"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A violin.\nReader: The violin stands for the home they left.",
+      "a": "in the new land, she plays only the old songs on it",
+      "no": {
+       "it has four strings and a crack": "backs-only-the-thing",
+       "she learns to play it in the new city": "speaks-against"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A coat that is too big.\nReader: The coat stands for a task he does not feel ready for.",
+      "a": "he wears it when he has to speak in his father’s place",
+      "no": {
+       "it was bought in a shop by the harbor and has six dark buttons on it": "backs-only-the-thing",
+       "it fits him well from the start": "speaks-against"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A river.\nReader: The river stands for the change she is afraid of.",
+      "a": "she stops at its bank before each new beginning",
+      "no": {
+       "it flows past the mill and the school before it gets to the town": "backs-only-the-thing",
+       "she swims in it every day for fun": "speaks-against"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A clock that has stopped.\nReader: It stands for a grief that does not pass.",
+      "a": "he will not let anybody wind it since the funeral",
+      "no": {
+       "it hangs between two windows opposite the kitchen door": "backs-only-the-thing",
+       "it had stopped years before the death": "speaks-against"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A key.\nReader: The key stands for trust.",
+      "a": "she gives it to him after he has told her the truth",
+      "no": {
+       "it is made of iron and is as long as a finger with a round head and three teeth": "backs-only-the-thing",
+       "she changes the lock on the very next day, before breakfast": "speaks-against"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A kite.\nReader: The kite stands for his wish to get away.",
+      "a": "he cuts the string on the day he packs his bag",
+      "no": {
+       "he made it out of newspaper and two thin sticks from the shed": "backs-only-the-thing",
+       "he ties it to the gate so that it will stay": "speaks-against"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A garden.\nReader: The garden stands for the friendship of the two women.",
+      "a": "it runs wild in the year they do not visit each other",
+      "no": {
+       "there are beans and roses in it and a pear tree by the back wall": "backs-only-the-thing",
+       "it is at its best while they are not speaking": "speaks-against"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A mirror.\nReader: The mirror stands for the truth about himself that he avoids.",
+      "a": "he hangs a cloth over it after each lie",
+      "no": {
+       "it came from his aunt’s house": "backs-only-the-thing",
+       "he likes to look into it in the evening": "speaks-against"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A pair of red shoes.\nReader: They stand for her courage.",
+      "a": "she puts them on when she says no for the first time",
+      "no": {
+       "they were on sale in June in a shop by the station, the last pair they had": "backs-only-the-thing",
+       "she wears them on the day she runs and hides": "speaks-against"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A dog without a name.\nReader: The dog stands for the boy himself, who belongs to nobody.",
+      "a": "both get a name on the same day",
+      "no": {
+       "the dog is brown and rather fast": "backs-only-the-thing",
+       "the boy has a large family that loves him": "speaks-against"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A bridge.\nReader: The bridge stands for peace between the villages.",
+      "a": "it is begun when the first two families marry",
+      "no": {
+       "it is eighty feet long and rests on three pillars": "backs-only-the-thing",
+       "the soldiers use it to attack the smaller village": "speaks-against"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A birdcage.\nReader: The empty cage stands for the freedom she has won.",
+      "a": "she opens it on the morning she quits",
+      "no": {
+       "it stood in the hall for years beside the coats and the hats": "backs-only-the-thing",
+       "she buys a new bird on the very same evening": "speaks-against"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Bread.\nReader: The bread stands for the care in this house.",
+      "a": "whoever is sad gets the first slice",
+      "no": {
+       "it is baked in the evening and sold at the market on Fridays": "backs-only-the-thing",
+       "it is counted each night and then locked away": "speaks-against"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A map with a hole.\nReader: The hole stands for what the family does not speak about.",
+      "a": "everyone changes the subject when a finger comes near it",
+      "no": {
+       "the map is older than the house": "backs-only-the-thing",
+       "they like to tell how the hole was made": "speaks-against"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Snow.\nReader: The snow stands for forgetting.",
+      "a": "with each snowfall the old names are used less",
+      "no": {
+       "it falls from December to March and it is deepest on the north side": "backs-only-the-thing",
+       "in the snow every old track can be seen for days": "speaks-against"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A chair at the table.\nReader: The empty chair stands for the brother who is missed.",
+      "a": "nobody may put a bag on it",
+      "no": {
+       "it has a high back and no arms": "backs-only-the-thing",
+       "it is given away on the day after he left": "speaks-against"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A chess game.\nReader: The game stands for the struggle over the farm.",
+      "a": "with each piece she loses, he sells a field",
+      "no": {
+       "the pieces are made of bone and kept in a wooden box": "backs-only-the-thing",
+       "they laugh and never count who wins": "speaks-against"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A tree.\nReader: The tree stands for the family and its past.",
+      "a": "a name is cut into it at each birth",
+      "no": {
+       "it throws its shade on the road and the well": "backs-only-the-thing",
+       "nobody knows who planted it, and nobody cares": "speaks-against"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A ring that is too tight.\nReader: The ring stands for a promise that has become too narrow for her.",
+      "a": "she turns it round and round when she talks of the wedding",
+      "no": {
+       "it has a small blue stone that came from a shop in the next town": "backs-only-the-thing",
+       "she cannot wait to wear it": "speaks-against"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A boat that is being mended.\nReader: The boat stands for their friendship, which is being mended too.",
+      "a": "each plank is put in after one of them says sorry",
+      "no": {
+       "the boat is twelve feet long": "backs-only-the-thing",
+       "they mend it so that one of them can leave for good": "speaks-against"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A candle in the window.\nReader: It stands for a welcome to strangers.",
+      "a": "whoever knocks when it burns is let in",
+      "no": {
+       "it burns for four hours and smells of honey": "backs-only-the-thing",
+       "it is lit to tell the guards about strangers": "speaks-against"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A broken cup, glued.\nReader: The cup stands for the way he has gone on after the loss.",
+      "a": "he says of it: it leaks a little, but it holds",
+      "no": {
+       "it used to have a gold rim and a picture of a ship on one side": "backs-only-the-thing",
+       "he throws it out": "speaks-against"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A stone in the pocket.\nReader: The stone stands for his guilt.",
+      "a": "he throws it into the sea after he has owned up",
+      "no": {
+       "he found it on a beach when he was ten": "backs-only-the-thing",
+       "he shows it round and is proud of it": "speaks-against"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The song of a blackbird.\nReader: It stands for the morning on which everything was still well.",
+      "a": "she stops whatever she is doing when she hears it",
+      "no": {
+       "blackbirds sing early in the day": "backs-only-the-thing",
+       "she does not remember any birds from that time": "speaks-against"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A wall.\nReader: The wall stands for the king’s fear.",
+      "a": "he has it built higher after every bad dream",
+      "no": {
+       "there are two gates in it and a walk along the top for the guards": "backs-only-the-thing",
+       "he has it torn down when he feels weak": "speaks-against"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A suitcase that is never unpacked.\nReader: It stands for the feeling of not having arrived.",
+      "a": "she unpacks it on the day she first says: we, here",
+      "no": {
+       "it was a gift from her uncle who had used it on two journeys by sea": "backs-only-the-thing",
+       "she lost it at the station": "speaks-against"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A field of sunflowers.\nReader: The flowers stand for people who follow the powerful.",
+      "a": "the narrator says: they turned, like the crowd",
+      "no": {
+       "the field lies behind the town hall": "backs-only-the-thing",
+       "the flowers there turn away from the light": "speaks-against"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A scarf that gets longer and longer.\nReader: It stands for the time of waiting.",
+      "a": "she knits one row for each day without news",
+      "no": {
+       "the wool is gray and blue and has a stripe of white at each end": "backs-only-the-thing",
+       "she knits it in one night": "speaks-against"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A white wall.\nReader: It stands for the fact that nobody in this town asks questions.",
+      "a": "each question painted on it is gone by morning",
+      "no": {
+       "the wall belongs to the school": "backs-only-the-thing",
+       "everybody may write on it": "speaks-against"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "An old radio.\nReader: The radio stands for the grandfather’s youth.",
+      "a": "he stands up straight when it plays",
+      "no": {
+       "it needs a new cable and a better knob for the sound": "backs-only-the-thing",
+       "he bought it last week and dislikes it": "speaks-against"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-story-do-with-it",
+   "can": "treat",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "treat",
+    "groups": {
+     "x": "it changes along with a person",
+     "y": "it comes often, always the same way",
+     "z": "it is there once, and that is all"
+    },
+    "items": [
+     {
+      "t": "A plant: green when Ida moves in, brown while she is ill, and with a new leaf when she first goes out again.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A piano: open while the son lives there, shut after he goes, open again on the day he calls.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A pair of boots: too big in the first chapter, tight in the last, when the boy no longer asks for leave.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A window: painted over in the week of the lie, scratched clear a little more with each true word.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A flag: carried high at first, then used as a blanket, in the end cut up for bandages, as the soldier’s pride wears off.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A dog: it growls at the captain, then follows him, then lies at his door, as he becomes gentler.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A garden gate: locked, then on the latch, then without a lock, while the widow gets used to visitors.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A notebook: neat, then full of blots, then with pages torn out, as the spy loses her nerve.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A coat: he gives away one button in each town, and with each he has one friend more.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A lake: frozen when they stop talking, cracking when he writes, open when she answers.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A sword: heavy at first, light when he is angry, and heavy again when he has understood what it does.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A photo: face down in the drawer, then on the shelf, then on the table with flowers, as she comes to terms with the past.",
+      "g": "x",
+      "e": {
+       "y": "misses-the-change",
+       "z": "misses-the-change"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A bell: it rings for lunch in every chapter.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A bus: the red bus takes Omar to school each morning.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A hat: the detective puts his hat on whenever he goes out, from the first page to the last.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A pipe: grandfather lights it after each meal.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A cat: it sleeps on the counter in every scene in the shop.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A staircase: they climb the four flights each evening.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A cup of tea: the inspector is offered one in each house and always says no.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A clock: it hangs in the office, and each scene there begins with the time.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A bicycle: the mail comes by bicycle on every second page.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A song: the same tune plays each time the elevator opens.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A lamp: the guard switches it on at seven, each night of the story.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A newspaper: the uncle reads it at breakfast in all nine chapters.",
+      "g": "y",
+      "e": {
+       "x": "often-is-enough",
+       "z": "often-is-enough"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A vase: on the shelf stood a vase, two books and a box of nails.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A rose: somebody sells roses at the corner while they walk to the station.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A dove: a dove sat on the roof as the truck was unloaded.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A mirror: in the hotel room there were a bed, a mirror and a chair.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A storm: it stormed on the day they bought the car; on the next page the sun shines.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A key: she laid the car key on the counter and asked for a coffee.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A black cat: a black cat ran across the yard in chapter two and was not seen again.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "An umbrella: he left an umbrella on the train and never thought of it again.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "A ladder: a ladder leaned against the barn when they arrived.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "An apple: she ate an apple while the others looked for the map.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "A bridge: the bus crossed a bridge, and they were in the city.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "A candle: there was a candle on each table in the restaurant.",
+      "g": "z",
+      "e": {
+       "x": "once-is-enough",
+       "y": "once-is-enough"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-readings-one-thing",
+   "can": "argue",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Each autumn Marta paints her front door in another color. The year her sister moves in across the street, she leaves it as it is.",
+      "a": "the door stands for her loneliness: she paints to be noticed",
+      "b": "the door stands for her freedom: now somebody is watching, and she stops"
+     },
+     {
+      "s": "A boy carries a jar of water from the old village to the new one. On the way he gives some to a tired dog. He arrives with half, and pours it on the first tree they plant.",
+      "a": "the water stands for what they lost",
+      "b": "the water stands for what they can still give"
+     },
+     {
+      "s": "The lighthouse has not been needed for years. Old Pedro lights it every evening. When he is ill, the whole village takes turns.",
+      "a": "the light stands for the past, which nobody wants to let go",
+      "b": "the light stands for the way they look after one another"
+     },
+     {
+      "s": "She was given a white stone when she won, and a black one when she lost. In the end she put both into the same pocket.",
+      "a": "the stones stand for judgments that others make about her",
+      "b": "the stones stand for a life in which both have a place"
+     }
+    ]
+   },
+   "materials": "paper with a line down the middle",
+   "setup": "read twice: {s}",
+   "ask": "left side: {a} | right side: {b} | for each side write down the places in the text that support it, in the words of the text | for each side write down one place that does not fit so well | which side do you find stronger here, and why? a third reading is allowed if you can point at a place | with a partner: each argues for one side for a minute, then change sides | alone: write two sentences for the side that you like less",
+   "watch": [
+    {
+     "see": "says: “It can mean anything”",
+     "means": "then try: “The door stands for the price of fish”",
+     "next": "test that with a silly reading: “It stands for the price of fish”; no place supports it"
+    },
+    {
+     "see": "takes over a fixed meaning, such as “white means innocence”",
+     "means": "in some places and times; not everywhere, and not in every story",
+     "next": "what does this story do with the thing?"
+    },
+    {
+     "see": "asks which one is right",
+     "means": "here both can be argued",
+     "next": "ask instead: which one explains more places?"
+    },
+    {
+     "see": "a reading with a place that you did not think of",
+     "means": "that is what the talk is for",
+     "next": "write the place down and see what it does to the other side"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-thing-other-story",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "an umbrella",
+      "a": "being looked after",
+      "b": "being shut off from others"
+     },
+     {
+      "t": "a ladder",
+      "a": "ambition",
+      "b": "help"
+     },
+     {
+      "t": "a fire in a stove",
+      "a": "home",
+      "b": "something that must be fed and never has enough"
+     },
+     {
+      "t": "a bird that sings at night",
+      "a": "comfort",
+      "b": "a warning"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the thing: {t}",
+   "ask": "write a tiny story of six sentences in which the thing could stand for this: {a} | the word itself must not appear in the story | the thing comes three times, and one time it is changed | now change as little as possible so that the same thing could stand for this: {b} | which sentences did you have to change? there the meaning is made | do you know this thing with a fixed meaning, from a flag, a custom or a road sign? does the story follow it or go against it?",
+   "watch": [
+    {
+     "see": "the word slips in after all",
+     "means": "then the thing has nothing left to do",
+     "next": "strike it and see whether the text still says so"
+    },
+    {
+     "see": "only the last sentence was changed",
+     "means": "the end has much weight",
+     "next": "would a change in the middle do it too?"
+    },
+    {
+     "see": "the thing appears once",
+     "means": "a reader will hardly stop there",
+     "next": "let somebody look for it, lose it or lend it"
+    },
+    {
+     "see": "another reader finds a third meaning",
+     "means": "that can happen, and it may be good",
+     "next": "which place suggested it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a symbol really means": "argued on a card, never scored",
+  "symbols of religions and states": "named only as an example that signs differ from place to place",
+  "comparing two things in a sentence": "metaphor page"
+ },
+ "sources": [
+  "https://courses.lumenlearning.com/suny-introliterature/chapter/literary-terms-2/",
+  "https://srlevine.people.stanford.edu/sites/g/files/sbiybj25166/files/media/file/reading_research_quarterly_2014_levine.pdf (summary only)",
+  "https://indigo.uic.edu/articles/journal_contribution/Developing_Symbolic_Interpretation_Through_Literary_Argumentation_/10750901 (summary only)"
+ ],
+ "lines": {
+  "back.i1": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i1.why": "The lamp burns exactly as long as she waits.",
+  "back.i2": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i2.why": "fence and quarrel begin on the same day",
+  "back.i3": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i3.why": "the songs come from there, and they come with the violin",
+  "back.i4": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i4.why": "too big a coat and too big a place come together",
+  "back.i5": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i5.why": "she hesitates there each time something new is about to start",
+  "back.i6": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i6.why": "the clock is kept still from that day on",
+  "back.i7": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i7.why": "truth first, then the key",
+  "back.i8": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i8.why": "He lets the kite go on the day on which he goes himself.",
+  "back.i9": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i9.why": "when the visits stop, the garden suffers",
+  "back.i10": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i10.why": "after a lie he does not want to see himself",
+  "back.i11": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i11.why": "shoes and brave act come together",
+  "back.i12": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i12.why": "what happens to one happens to the other",
+  "back.i13": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i13.why": "bridge and marriage join the two sides",
+  "back.i14": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i14.why": "the bird leaves when she leaves",
+  "back.i15": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i15.why": "the first slice goes to the one who needs it",
+  "back.i16": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i16.why": "the hole and the silence are at the same place",
+  "back.i17": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i17.why": "snow covers the ground as time covers the names",
+  "back.i18": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i18.why": "The place is kept free, as if he might come back.",
+  "back.i19": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i19.why": "Each loss on the board goes with a loss of land.",
+  "back.i20": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i20.why": "the tree carries the names",
+  "back.i21": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i21.why": "the ring troubles her just when the promise is spoken of",
+  "back.i22": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i22.why": "plank and apology go together",
+  "back.i23": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i23.why": "the light means that the door will open",
+  "back.i24": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i24.why": "what he says of the cup fits him too",
+  "back.i25": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i25.why": "when the guilt has been told, the stone can go",
+  "back.i26": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i26.why": "it takes her back each time",
+  "back.i27": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i27.why": "the more fear there is, the higher the wall gets",
+  "back.i28": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i28.why": "When she first feels at home, the suitcase is unpacked.",
+  "back.i29": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i29.why": "the text itself puts flowers and crowd side by side",
+  "back.i30": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i30.why": "the length shows the days",
+  "back.i31": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i31.why": "Someone wipes the questions off, so none can stay.",
+  "back.i32": "the reader needs a place from the story; which one supports this reading best?",
+  "back.i32.why": "with the music he moves like a young man",
+  "treat.w1": "plant and person are well and ill at the same times",
+  "treat.w2": "the lid follows his going and calling",
+  "treat.w3": "the boots tell how he grows",
+  "treat.w4": "the more truth, the clearer the glass",
+  "treat.w5": "the use of the flag changes with him",
+  "treat.w6": "the dog answers to what he is becoming",
+  "treat.w7": "gate and widow open together",
+  "treat.w8": "the writing falls apart with her",
+  "treat.w9": "the fewer buttons, the more friends",
+  "treat.w10": "ice and silence go together",
+  "treat.w11": "the weight is what he feels about it",
+  "treat.w12": "the photo gets a better place as she does",
+  "treat.w13": "often, but it does the same job each time",
+  "treat.w14": "it comes daily and stays a bus",
+  "treat.w15": "a habit that marks him, with no change",
+  "treat.w16": "the same act each time",
+  "treat.w17": "it is always there, always asleep",
+  "treat.w18": "the way home, always the same",
+  "treat.w19": "a running joke; neither tea nor inspector changes",
+  "treat.w20": "it tells the time each time",
+  "treat.w21": "often, and always in the same use",
+  "treat.w22": "The elevator has not changed, nor has the person in it.",
+  "treat.w23": "the same hour, the same movement",
+  "treat.w24": "it is part of his morning, and it stays the same",
+  "treat.w25": "it is one of several things on a shelf, named once",
+  "treat.w26": "roses may be famous for love, but here one is only passed by",
+  "treat.w27": "a dove stands for peace elsewhere; here it sits there once",
+  "treat.w28": "it stands in a list of furniture, named once",
+  "treat.w29": "it is the weather of one day, named once",
+  "treat.w30": "it is a thing one has in the hand, named once",
+  "treat.w31": "it comes once, and nothing hangs on it",
+  "treat.w32": "the text itself says that it did not matter to him",
+  "treat.w33": "it is one part of the picture, named once",
+  "treat.w34": "an apple can mean much in old stories; this one is eaten",
+  "treat.w35": "the way led over it, and that is all",
+  "treat.w36": "it only shows how the place looks",
+  "treat": "what does this story do with the thing?",
+  "treat.x": "the state of the thing and the state of the person move together",
+  "treat.y": "the thing keeps coming back, but nothing about it or its use changes",
+  "treat.z": "the thing belongs to the place and does not come back"
+ }
+}

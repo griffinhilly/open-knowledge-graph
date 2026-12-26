@@ -1,0 +1,129 @@
+{
+ "title": "Commas after an opening part",
+ "intro": "You are learning where the comma goes after a dependent clause, a part that cannot stand alone, opens a sentence.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "taps-another-word": {
+   "means": "You may be guessing, or the question may not be clear yet.",
+   "next": "Read the sentence aloud and ask the question again, word by word."
+  },
+  "comma-after-the-first-word": {
+   "means": "You tapped the joining word. You may think that “although” or “when” is set off by a comma.",
+   "next": "Read on. Where does the opening part end?"
+  },
+  "stops-too-soon": {
+   "means": "You may have taken the first place that sounds complete.",
+   "next": "Find where the main clause begins. The comma stands just before it."
+  },
+  "reads-on-too-far": {
+   "means": "You may have read two parts as one, as a hurried reader does.",
+   "next": "Cover the opening part. What is left must be a whole sentence."
+  },
+  "each-opening-gets-one": {
+   "means": "This opening is the subject. You may be going by the first word only.",
+   "next": "Find the verb of the whole sentence. Who or what does it?"
+  },
+  "order-does-not-matter": {
+   "means": "The dependent clause comes last here. You may tie the comma to the word, not to the place.",
+   "next": "Turn the sentence round and compare."
+  },
+  "misses-the-opening": {
+   "means": "There is an opening part here. You may hear no stop when you read it aloud.",
+   "next": "Find where the main clause begins and look just before it."
+  }
+ },
+ "tasks": {
+  "where-does-the-opening-end": {
+   "title": "Where does it end?",
+   "about": "This checks that you can find the exact place where the comma belongs."
+  },
+  "comma-or-not-and-why": {
+   "title": "Comma or not, and why",
+   "about": "This checks that you can tell an opening part from a subject and from a part at the end."
+  },
+  "send-a-reader-the-wrong-way": {
+   "title": "The wrong road",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Copy this line without a comma:\n“{l}”",
+   "say": "Ask a partner to read it aloud at once, or read it aloud yourself at full speed. Mark where the reader stops or goes back. The wrong road here:\n{w}\nMended:\n“{a}”\nNow write two lines of your own that trip a reader. The trick: end the opening part with a verb that could take the next word along. Test your lines, then mend them.",
+   "watch": [
+    {
+     "see": "If your reader does not trip.",
+     "means": "Some readers look ahead and mend it by themselves.",
+     "next": "Ask what they thought the third or fourth word belonged to."
+    },
+    {
+     "see": "If your own line trips nobody.",
+     "means": "The last verb may not fit the next word.",
+     "next": "Use “eat,” “paint,” “leave,” “wash” or “call,” then a person or thing."
+    },
+    {
+     "see": "If you put the comma after “while” or “when.”",
+     "means": "You may be setting off the joining word.",
+     "next": "Read only the opening part and find where it ends."
+    },
+    {
+     "see": "If you mended it by turning the parts round.",
+     "means": "You are right, and no comma is needed then.",
+     "next": "Say what your reader hears first now."
+    }
+   ],
+   "values": {
+    "for a moment somebody eats the cat": "For a moment, somebody eats the cat.",
+    "for a moment Grandma is in the pot": "For a moment, Grandma is in the pot.",
+    "climbed the ladder reads like one piece, and then began has no subject": "“Climbed the ladder” reads like one piece, and then “began” has no subject.",
+    "woke up my brother reads like one piece": "“Woke up my brother” reads like one piece.",
+    "cook smoke reads like one piece, and then fills has no subject": "“Cook smoke” reads like one piece, and then “fills” has no subject."
+   }
+  },
+  "break-the-rule": {
+   "title": "Break the rule",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody told you this rule:\n“{c}”",
+   "say": "Find one sentence that breaks it before you read on. Here is one that does:\n“{b}”\nSay the rule again so that it is true:\n{r}\nThen write a short note to the person who told you. Name what is right in the rule, and show the sentence that breaks it. A partner can defend the rule as long as possible.",
+   "watch": [
+    {
+     "see": "If you find no sentence that breaks it.",
+     "means": "You may be looking only for sentences that fit.",
+     "next": "Begin with “what,” “whoever” or “when,” and make that part the subject."
+    },
+    {
+     "see": "If your sentence has no such part.",
+     "means": "The rule was not about it.",
+     "next": "Read the rule again and ask what kind of sentence it speaks of."
+    },
+    {
+     "see": "If you wrote that writers do as they like.",
+     "means": "You are partly right, since some commas are a choice.",
+     "next": "Ask which comma a reader needs here so as not to trip."
+    },
+    {
+     "see": "If your new rule is too strong as well.",
+     "means": "That happens to rule makers too.",
+     "next": "Look for a sentence that breaks the new one."
+    }
+   ],
+   "values": {
+    "the comma comes after an opening part, not after a subject": "The comma comes after an opening part, not after a subject.",
+    "when the because part comes last, mostly no comma": "When the “because” part comes last, mostly use no comma.",
+    "a breath may come anywhere; the comma marks where a part ends": "A breath may come anywhere. The comma marks where a part ends.",
+    "the comma comes where the whole opening part ends, and it may hold two verbs": "The comma comes where the whole opening part ends. That part may hold two verbs.",
+    "A sentence that begins with when always has a comma.": "A sentence that begins with “when” always has a comma.",
+    "There is always a comma before or after because.": "There is always a comma before or after “because.”"
+   }
+  }
+ },
+ "lines": {
+  "place": "One comma is missing. Tap the word that it comes after. Tap one. Then tap the check mark.",
+  "place.why": "The comma stands where the opening part ends. What follows is a whole sentence. An order such as “read his note” is one too.",
+  "decide": "Look at the part in capitals. Does a comma belong at the line? Tap one. Then tap the check mark.",
+  "decide.c": "The part in capitals opens the sentence, and a main part with its own subject follows.",
+  "decide.s": "The part in capitals is the subject. Put it in its place and the sentence still works. Do not part subject and verb.",
+  "decide.l": "The main part comes first, so you already have it. Mostly no comma is needed.",
+  "decide.w1": "“What he says” is only a piece inside the “if” part. That part ends after “true.”",
+  "decide.w2": "Try “it” in place of the opening: “It the water is deep” fails. So this is an opening, not a subject."
+ }
+}

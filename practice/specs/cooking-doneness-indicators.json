@@ -1,0 +1,793 @@
+{
+ "topic": "cooking-doneness-indicators",
+ "learner": "self",
+ "understand": {
+  "two": "two questions: is it safe? is it as you like it? the first needs a thermometer for meat, poultry, fish and egg dishes; the second needs eyes, fork, ear",
+  "time": "the time in a recipe is a guess about another kitchen; size, start temperature, pan and oven change it",
+  "signs": "bread: golden and hollow when tapped, 190 to 210°F inside; cake: a toothpick comes out clean; vegetables: a fork slides in; rice: no hard core",
+  "numbers": "safe inside temperatures, food thermometer in the thickest part, away from bone, while the food is still on the heat: poultry, also ground, 165°F (74°C); leftovers and casseroles 165°F (74°C); ground beef and pork 160°F (71°C); egg dishes 160°F (71°C); fish 145°F (63°C) or until it is opaque and flakes; whole cuts of beef, pork, veal and lamb 145°F (63°C), then 3 minutes of rest"
+ },
+ "can": {
+  "check": {
+   "claim": "recognize",
+   "does": "picks the check that settles whether a food is done"
+  },
+  "time": {
+   "claim": "transfer",
+   "does": "predicts how a change moves the cooking time"
+  },
+  "line": {
+   "claim": "produce",
+   "does": "writes a recipe line that says how to know it is done"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "weighs two cooks who judge the same food in different ways"
+  }
+ },
+ "errors": {
+  "looks-at-meat": {
+   "looks": "uses a look or a touch for meat",
+   "suggests": "may carry a good sign for bread over to meat",
+   "next": "ask: can this food make somebody ill if it is not hot enough inside?"
+  },
+  "measures-everything": {
+   "looks": "wants a thermometer where a look is enough",
+   "suggests": "is careful, but slow",
+   "next": "ask: what happens if a carrot is a little too firm?"
+  },
+  "wrong-direction": {
+   "looks": "says slower where it goes faster, or the other way",
+   "suggests": "may think of the heat only",
+   "next": "ask: how far must the heat travel, and from what start?"
+  },
+  "thinks-it-changes-nothing": {
+   "looks": "says the time stays the same",
+   "suggests": "may think only the dial counts",
+   "next": "change one thing and picture two pans side by side"
+  },
+  "sees-a-change-everywhere": {
+   "looks": "expects a change where nothing counts",
+   "suggests": "may take each detail for a clue",
+   "next": "ask: does it change the way the heat takes to the middle?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-check",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "check",
+    "groups": {
+     "t": "a thermometer",
+     "f": "a fork, a toothpick or a bite once it is cool",
+     "l": "a look or a sound"
+    },
+    "items": [
+     {
+      "t": "roast chicken with crisp skin",
+      "g": "t",
+      "e": {
+       "f": "looks-at-meat",
+       "l": "looks-at-meat"
+      }
+     },
+     {
+      "t": "meat loaf",
+      "g": "t",
+      "e": {
+       "f": "looks-at-meat",
+       "l": "looks-at-meat"
+      }
+     },
+     {
+      "t": "beef burgers",
+      "g": "t",
+      "e": {
+       "f": "looks-at-meat",
+       "l": "looks-at-meat"
+      }
+     },
+     {
+      "t": "egg and cheese casserole",
+      "g": "t",
+      "e": {
+       "f": "looks-at-meat",
+       "l": "looks-at-meat"
+      }
+     },
+     {
+      "t": "a thick pork roast",
+      "g": "t",
+      "e": {
+       "f": "looks-at-meat",
+       "l": "looks-at-meat"
+      }
+     },
+     {
+      "t": "turkey meatballs in tomato sauce",
+      "g": "t",
+      "e": {
+       "f": "looks-at-meat",
+       "l": "looks-at-meat"
+      }
+     },
+     {
+      "t": "stuffing cooked inside a bird",
+      "g": "t",
+      "e": {
+       "f": "looks-at-meat",
+       "l": "looks-at-meat"
+      }
+     },
+     {
+      "t": "leftover chili from the refrigerator",
+      "g": "t",
+      "e": {
+       "f": "looks-at-meat",
+       "l": "looks-at-meat"
+      }
+     },
+     {
+      "t": "lamb leg",
+      "g": "t",
+      "e": {
+       "f": "looks-at-meat",
+       "l": "looks-at-meat"
+      }
+     },
+     {
+      "t": "sausages from a package marked raw",
+      "g": "t",
+      "e": {
+       "f": "looks-at-meat",
+       "l": "looks-at-meat"
+      }
+     },
+     {
+      "t": "fresh chicken pie",
+      "g": "t",
+      "e": {
+       "f": "looks-at-meat",
+       "l": "looks-at-meat"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "potatoes for a mash",
+      "g": "f",
+      "e": {
+       "t": "measures-everything",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "carrots in a stew without meat",
+      "g": "f",
+      "e": {
+       "t": "measures-everything",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "a chocolate cake",
+      "g": "f",
+      "e": {
+       "t": "measures-everything",
+       "l": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "spaghetti",
+      "g": "f",
+      "e": {
+       "t": "measures-everything",
+       "l": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "baked apples",
+      "g": "f",
+      "e": {
+       "t": "measures-everything",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "beets boiled whole",
+      "g": "f",
+      "e": {
+       "t": "measures-everything",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "corn muffins",
+      "g": "f",
+      "e": {
+       "t": "measures-everything",
+       "l": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "brown rice",
+      "g": "f",
+      "e": {
+       "t": "measures-everything",
+       "l": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "roast pumpkin",
+      "g": "f",
+      "e": {
+       "t": "measures-everything",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "canned chickpeas simmered in a sauce",
+      "g": "f",
+      "e": {
+       "t": "measures-everything",
+       "l": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "broccoli stems, steamed",
+      "g": "f",
+      "e": {
+       "t": "measures-everything",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "toast",
+      "g": "l",
+      "e": {
+       "t": "measures-everything",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "popcorn, when it is time to stop",
+      "g": "l",
+      "e": {
+       "t": "measures-everything",
+       "f": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "cheese on a vegetable pizza",
+      "g": "l",
+      "e": {
+       "t": "measures-everything",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "water for pasta, coming to a boil",
+      "g": "l",
+      "e": {
+       "t": "measures-everything",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "butter that is to melt but not turn brown",
+      "g": "l",
+      "e": {
+       "t": "measures-everything",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "bread crumbs turning golden in a pan",
+      "g": "l",
+      "e": {
+       "t": "measures-everything",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "sesame seeds toasting",
+      "g": "l",
+      "e": {
+       "t": "measures-everything",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "sugar cookies at the edge",
+      "g": "l",
+      "e": {
+       "t": "measures-everything",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "onions that should be golden",
+      "g": "l",
+      "e": {
+       "t": "measures-everything",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "tortillas getting brown spots",
+      "g": "l",
+      "e": {
+       "t": "measures-everything",
+       "f": "wrong-group"
+      }
+     },
+     {
+      "t": "marshmallow topping under heat",
+      "g": "l",
+      "e": {
+       "t": "measures-everything",
+       "f": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "longer-or-shorter",
+   "can": "time",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "time",
+    "groups": {
+     "m": "longer than the recipe",
+     "s": "shorter than the recipe",
+     "n": "about the same"
+    },
+    "items": [
+     {
+      "t": "The potatoes are boiled whole, not in cubes.",
+      "g": "m",
+      "e": {
+       "s": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The casserole comes straight from the refrigerator; the recipe bakes it just put together, still warm.",
+      "g": "m",
+      "e": {
+       "s": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "One big loaf is baked, not eight rolls.",
+      "g": "m",
+      "e": {
+       "s": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The oven runs 25°F cooler than its dial.",
+      "g": "m",
+      "e": {
+       "s": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The pan is packed tight, so the vegetables steam.",
+      "g": "m",
+      "e": {
+       "s": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The chicken pieces are twice as thick.",
+      "g": "m",
+      "e": {
+       "s": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The oven door is opened every five minutes.",
+      "g": "m",
+      "e": {
+       "s": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The casserole goes in frozen.",
+      "g": "m",
+      "e": {
+       "s": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The cake batter goes into a smaller, deeper pan.",
+      "g": "m",
+      "e": {
+       "s": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The town lies high in the mountains; the beans boil in an open pot.",
+      "g": "m",
+      "e": {
+       "s": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The lid stays off the rice pot, and the water cools down.",
+      "g": "m",
+      "e": {
+       "s": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The carrots are cut half as thick.",
+      "g": "s",
+      "e": {
+       "m": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The dough becomes twelve rolls, not one loaf.",
+      "g": "s",
+      "e": {
+       "m": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The oven runs 25°F hotter than its dial.",
+      "g": "s",
+      "e": {
+       "m": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The stew goes into the oven already hot; the recipe starts it cold.",
+      "g": "s",
+      "e": {
+       "m": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The cake batter is spread on a wide sheet, thin as a finger.",
+      "g": "s",
+      "e": {
+       "m": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The potato is cut into eight wedges, not two halves.",
+      "g": "s",
+      "e": {
+       "m": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The oven fan is on; the recipe was tested without a fan.",
+      "g": "s",
+      "e": {
+       "m": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The fish fillets are thin tail pieces, not thick middle ones.",
+      "g": "s",
+      "e": {
+       "m": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The leftover soup is warmed in two shallow pans, not one deep pot.",
+      "g": "s",
+      "e": {
+       "m": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "The lentils are red and split, not whole and brown.",
+      "g": "s",
+      "e": {
+       "m": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The cookies are half the size.",
+      "g": "s",
+      "e": {
+       "m": "wrong-direction",
+       "n": "thinks-it-changes-nothing"
+      }
+     },
+     {
+      "t": "Six potatoes of one size boil in the pot, not three; the water never stops boiling.",
+      "g": "n",
+      "e": {
+       "m": "sees-a-change-everywhere",
+       "s": "sees-a-change-everywhere"
+      }
+     },
+     {
+      "t": "The muffins get raisins on top.",
+      "g": "n",
+      "e": {
+       "m": "sees-a-change-everywhere",
+       "s": "sees-a-change-everywhere"
+      }
+     },
+     {
+      "t": "Salt is added to the potato water.",
+      "g": "n",
+      "e": {
+       "m": "sees-a-change-everywhere",
+       "s": "sees-a-change-everywhere"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The pot holds twice as much boiling water; the pasta is the same.",
+      "g": "n",
+      "e": {
+       "m": "sees-a-change-everywhere",
+       "s": "sees-a-change-everywhere"
+      }
+     },
+     {
+      "t": "A second tray of the same cookies goes in after the first one has come out.",
+      "g": "n",
+      "e": {
+       "m": "sees-a-change-everywhere",
+       "s": "sees-a-change-everywhere"
+      }
+     },
+     {
+      "t": "The chicken is rubbed with paprika.",
+      "g": "n",
+      "e": {
+       "m": "sees-a-change-everywhere",
+       "s": "sees-a-change-everywhere"
+      }
+     },
+     {
+      "t": "The oven is electric; the recipe was tested in gas at the same real temperature.",
+      "g": "n",
+      "e": {
+       "m": "sees-a-change-everywhere",
+       "s": "sees-a-change-everywhere"
+      }
+     },
+     {
+      "t": "The water was cold, not warm, when it was put on; the pasta went in once it boiled.",
+      "g": "n",
+      "e": {
+       "m": "sees-a-change-everywhere",
+       "s": "sees-a-change-everywhere"
+      }
+     },
+     {
+      "t": "The carrots are purple, not orange, and cut to the same size.",
+      "g": "n",
+      "e": {
+       "m": "sees-a-change-everywhere",
+       "s": "sees-a-change-everywhere"
+      }
+     },
+     {
+      "t": "The rolls are brushed with milk for color.",
+      "g": "n",
+      "e": {
+       "m": "sees-a-change-everywhere",
+       "s": "sees-a-change-everywhere"
+      }
+     },
+     {
+      "t": "The boiling water bubbles wildly, not gently; the potatoes are the same.",
+      "g": "n",
+      "e": {
+       "m": "sees-a-change-everywhere",
+       "s": "sees-a-change-everywhere"
+      },
+      "w": "w6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-the-missing-line",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "carrot muffins",
+      "old": "“Bake 20 minutes.”",
+      "key": "after 18 minutes a toothpick from the middle comes out clean; if not, 2 more minutes"
+     },
+     {
+      "food": "chicken thighs",
+      "old": "“Bake until the juices run clear.”",
+      "key": "until 165°F (74°C) in the thickest part, away from the bone; clear juice proves nothing"
+     },
+     {
+      "food": "boiled potatoes",
+      "old": "“Cook until done.”",
+      "key": "after 15 minutes a fork slides into the biggest piece"
+     },
+     {
+      "food": "turkey burgers",
+      "old": "“Fry 5 minutes per side.”",
+      "key": "until 165°F (74°C), tip in from the side; the time depends on thickness"
+     },
+     {
+      "food": "a loaf of bread",
+      "old": "“Bake until brown.”",
+      "key": "deep golden, and hollow when a grown-up taps the bottom; a thermometer shows about 200°F (93°C)"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a recipe for {food} says only: {old}",
+   "ask": "write a better line: when does the cook look first, what shows that it is done, what if it is not? | is safety part of it, or only taste? | one good line: {key}",
+   "watch": [
+    {
+     "see": "If your line has a time and a sign",
+     "means": "The time says when to look, the sign says when to stop.",
+     "next": "Add what to do if the sign is not there."
+    },
+    {
+     "see": "If you gave meat a color",
+     "means": "Color does not show safety.",
+     "next": "Put the number in."
+    },
+    {
+     "see": "If you gave the potatoes a temperature",
+     "means": "It would work, but a fork is faster.",
+     "next": "Save the thermometer for food that can make people ill."
+    },
+    {
+     "see": "If your line is long",
+     "means": "A cook reads it with full hands.",
+     "next": "Cut it to two sentences."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "who-is-right",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "talk": "Ana: “The timer rang, so the bread is done.” Ben: “It is still pale and sounds dull.”",
+      "key": "Ben: the sign beats the clock"
+     },
+     {
+      "talk": "Mia: “The chicken is golden, take it out.” Leo: “It shows 152°F.”",
+      "key": "Leo: for poultry only 165°F counts"
+     },
+     {
+      "talk": "Sam: “I want 165°F for the carrots, to be safe.” Kim: “A fork goes in, that is enough.”",
+      "key": "Kim: a carrot needs no safe number; softness is the question"
+     },
+     {
+      "talk": "Ida: “My roast shows 146°F and is pink, so it is raw.” Omar: “After three minutes of rest it is safe; brown is a matter of taste.”",
+      "key": "Omar: safe at 145°F and 3 minutes; Ida may still like it browner"
+     }
+    ]
+   },
+   "materials": "a partner for the second voice, or two colors of ink",
+   "setup": "two cooks talk: {talk}",
+   "ask": "who is right about safety? | who is right about taste? | what would each have to show the other? | write the next two lines of the talk | then compare: {key}",
+   "watch": [
+    {
+     "see": "If you kept safety and taste apart",
+     "means": "Most kitchen quarrels end there.",
+     "next": "Say which of the two this one is about."
+    },
+    {
+     "see": "If you sided with the more careful one",
+     "means": "Careful is not always right: a carrot needs no thermometer.",
+     "next": "Ask what could happen to the eater."
+    },
+    {
+     "see": "If you wrote that both are right",
+     "means": "That can be true when one means taste.",
+     "next": "Say what each one means."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "poking, tapping and measuring real food": "heat: a grown-up does it",
+  "milk and altitude tables": "not needed"
+ },
+ "lines": {
+  "check": "which check settles whether it is done?",
+  "check.t": "here an undercooked middle can make people ill, and no look shows it",
+  "check.f": "softness or a dry middle is the whole question here, and that can be felt",
+  "check.l": "what you want is a color, a melt, a boil or a sound, and that can be seen or heard",
+  "check.w1": "the crust can be golden while the chicken inside is not at 165°F (74°C)",
+  "check.w2": "a toothpick shows whether the middle is still wet batter",
+  "check.w3": "cooks fish out one strand, let it cool and bite: no hard core",
+  "check.w4": "a toothpick from the middle comes out clean",
+  "check.w5": "a cooled spoonful shows whether the grain still has a hard core",
+  "check.w6": "canned chickpeas are already cooked; only the softness is a matter of taste",
+  "check.w7": "the pops grow rare: two or three seconds between them",
+  "time": "the recipe was tested one way; this cook changes one thing. compared with the recipe, how long will it take?",
+  "time.m": "the heat has farther to go, starts from colder food, or is weaker",
+  "time.s": "the heat has a shorter way, starts from warmer food, or is stronger",
+  "time.n": "the pieces and the heat around them are the same, so the way to the middle is the same",
+  "time.w1": "crowded vegetables give off steam, and the pan stays cooler",
+  "time.w2": "high up water boils at a lower temperature, so boiling cooks more slowly",
+  "time.w3": "moving air carries heat to the food faster; many recipes then lower the oven by about 25°F",
+  "time.w4": "split lentils have lost their skins and are thinner",
+  "time.w5": "the little salt that cooks use changes the boiling point by far less than a degree",
+  "time.w6": "boiling water stays at the same temperature, however wildly it bubbles"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "bread 190 to 210°F, effect of size, fan and altitude: general cooking knowledge, from memory"
+ ]
+}

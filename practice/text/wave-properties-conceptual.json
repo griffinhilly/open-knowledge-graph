@@ -1,0 +1,211 @@
+{
+ "title": "Measuring a wave",
+ "intro": "You are learning the four measures of a wave, amplitude, frequency, wavelength and speed, and how they fit together.",
+ "errors": {
+  "forgets-the-time": {
+   "means": "You may have stopped at the speed.",
+   "next": "Ask how many seconds the wave travels."
+  },
+  "forgets-the-frequency": {
+   "means": "You may be counting one wave for each second.",
+   "next": "Ask how many waves pass in one second."
+  },
+  "adds-instead": {
+   "means": "You may be trying any calculation.",
+   "next": "Ask how many waves pass in one second and how long each is."
+  },
+  "one-wave-off": {
+   "means": "This may be a slip of one wave in the multiplying.",
+   "next": "Work it out again for one second and count the waves."
+  },
+  "repeats-a-number": {
+   "means": "You may have stopped too early.",
+   "next": "Ask which of the three measures is still missing."
+  },
+  "multiplies-instead-of-dividing": {
+   "means": "You may multiply whatever numbers are there.",
+   "next": "Check your answer: does frequency × wavelength give the speed?"
+  },
+  "lets-both-grow": {
+   "means": "You may think that frequency and wavelength grow together.",
+   "next": "At the same speed, more waves must fit into the same way."
+  },
+  "keeps-the-length": {
+   "means": "You may think that only the speed changes.",
+   "next": "The rope sets the speed, so ask what must change."
+  },
+  "says-height": {
+   "means": "You may take every size for the height.",
+   "next": "Ask whether it is measured up from the resting line or along the way."
+  },
+  "says-count": {
+   "means": "You may have heard “fast” and thought of “often”.",
+   "next": "Ask: is it how often, or how far?"
+  },
+  "says-length": {
+   "means": "You may take every distance for the wavelength.",
+   "next": "Ask from where to where it is measured."
+  },
+  "says-speed": {
+   "means": "You may hear quick shaking as quick travel.",
+   "next": "Ask whether it is how fast the crest gets there, or how often it comes."
+  }
+ },
+ "tasks": {
+  "pen-and-paper-strip": {
+   "title": "Pen and paper strip",
+   "materials": "a long strip of paper, made of sheets taped together, a pen, a ruler and a steady beat, such as counting aloud",
+   "setup": "One hand moves the pen to and fro across the strip in a steady beat. The other hand, or a partner, pulls the strip along under it.",
+   "say": "Make a first wave. Mark one wavelength and one amplitude on it.\nSay what you expect if you {c}.\nTry it.\nThe usual result: {r}.\nYou changed one of the measures yourself: {p}. Which one changed as a result?\nWrite one sentence that begins: “If the speed stays the same, …”\nWhat on a real rope does the job of the pulling hand?",
+   "watch": [
+    {
+     "see": "If your waves are uneven:",
+     "means": "The pull or the beat was not steady.",
+     "next": "Count aloud, let a partner pull, and use the best stretch."
+    },
+    {
+     "see": "If you measured from top to bottom and called it amplitude:",
+     "means": "That is twice the amplitude.",
+     "next": "Draw the resting line first."
+    },
+    {
+     "see": "If you wrote that faster shaking makes the wave run faster:",
+     "means": "On the strip the pull sets the speed.",
+     "next": "Say which hand you changed."
+    },
+    {
+     "see": "If you wrote that a rope sets the speed by how tight and heavy it is:",
+     "means": "You have carried the model over to real waves.",
+     "next": "Ask what sets the speed for sound."
+    }
+   ]
+  },
+  "mend-the-wave-sentence": {
+   "title": "Mend the wave sentence",
+   "materials": "paper and pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "Think of one case in which it is false, and draw it.\nCheck with: {e}.\nRewrite the sentence so that it always holds.\nIs there a case in which the first sentence seemed true? What made it look so?",
+   "watch": [
+    {
+     "see": "If you only said that it is wrong:",
+     "means": "A rule falls only when a case breaks it.",
+     "next": "Draw a case that anybody can check."
+    },
+    {
+     "see": "If your new sentence says more than you can show:",
+     "means": "Words such as “always” and “only” claim a lot.",
+     "next": "Try it on sound, on a rope and on light."
+    },
+    {
+     "see": "If you mixed up “often” and “quick”:",
+     "means": "How often is frequency, and how quick is speed.",
+     "next": "Count for the first and picture a race for the second."
+    },
+    {
+     "see": "When you find why it seemed true:",
+     "means": "That is what a good teacher does.",
+     "next": "Try the next sentence."
+    }
+   ]
+  },
+  "speed-length-and-count": {
+   "title": "Speed, length and count",
+   "about": "This checks that you can use speed = frequency × wavelength."
+  },
+  "which-property-is-it": {
+   "title": "Which measure is it?",
+   "about": "This checks that you can tell amplitude, frequency, wavelength and speed apart."
+  }
+ },
+ "lines": {
+  "calc.i1": "How fast does this wave travel? Tap one. Then tap the check mark.",
+  "calc.i1.why": "3 waves pass in one second, each 4 cm long: 3 × 4 = 12.",
+  "calc.i2": "How fast does this wave travel? Tap one. Then tap the check mark.",
+  "calc.i2.why": "2 waves pass in one second, each 12 cm long: 2 × 12 = 24.",
+  "calc.i3": "How fast does this wave travel? Tap one. Then tap the check mark.",
+  "calc.i3.why": "8 waves pass in one second, each 5 cm long: 8 × 5 = 40.",
+  "calc.i4": "How fast does this wave travel? Tap one. Then tap the check mark.",
+  "calc.i4.why": "9 waves pass in one second, each 11 cm long: 9 × 11 = 99.",
+  "calc.i5": "A post stands in the water. How many crests pass it each second? Tap one. Then tap the check mark.",
+  "calc.i5.why": "12 cm of wave pass in a second, in pieces of 4 cm: 12 ÷ 4 = 3.",
+  "calc.i6": "A post stands in the water. How many crests pass it each second? Tap one. Then tap the check mark.",
+  "calc.i6.why": "25 cm of wave pass in a second, in pieces of 5 cm: 25 ÷ 5 = 5.",
+  "calc.i7": "A post stands in the water. How many crests pass it each second? Tap one. Then tap the check mark.",
+  "calc.i7.why": "16 cm of wave pass in a second, in pieces of 2 cm: 16 ÷ 2 = 8.",
+  "calc.i8": "A post stands in the water. How many crests pass it each second? Tap one. Then tap the check mark.",
+  "calc.i8.why": "18 cm of wave pass in a second, in pieces of 2 cm: 18 ÷ 2 = 9.",
+  "calc.i9": "What is the wavelength? Tap one. Then tap the check mark.",
+  "calc.i9.why": "4 waves share 32 m: 32 ÷ 4 = 8.",
+  "calc.i10": "What is the wavelength? Tap one. Then tap the check mark.",
+  "calc.i10.why": "2 waves share 4 m: 4 ÷ 2 = 2.",
+  "calc.i11": "What is the wavelength? Tap one. Then tap the check mark.",
+  "calc.i11.why": "5 waves share 10 m: 10 ÷ 5 = 2.",
+  "calc.i12": "What is the wavelength? Tap one. Then tap the check mark.",
+  "calc.i12.why": "4 waves share 36 m: 36 ÷ 4 = 9.",
+  "calc.i13": "Your hand now shakes the same rope faster. How long is one wave now? Tap one. Then tap the check mark.",
+  "calc.i13.why": "The rope sets the speed. 4 times as many waves share the same way: 20 ÷ 4 = 5.",
+  "calc.i14": "Your hand now shakes the same rope faster. How long is one wave now? Tap one. Then tap the check mark.",
+  "calc.i14.why": "The rope sets the speed. 2 times as many waves share the same way: 6 ÷ 2 = 3.",
+  "calc.i15": "Your hand now shakes the same rope faster. How long is one wave now? Tap one. Then tap the check mark.",
+  "calc.i15.why": "The rope sets the speed. 4 times as many waves share the same way: 12 ÷ 4 = 3.",
+  "calc.i16": "Your hand now shakes the same rope faster. How long is one wave now? Tap one. Then tap the check mark.",
+  "calc.i16.why": "The rope sets the speed. 4 times as many waves share the same way: 20 ÷ 4 = 5.",
+  "calc.i17": "What is the frequency, in hertz? Tap one. Then tap the check mark.",
+  "calc.i17.why": "Hertz means waves in one second: 32 ÷ 4 = 8.",
+  "calc.i18": "What is the frequency, in hertz? Tap one. Then tap the check mark.",
+  "calc.i18.why": "Hertz means waves in one second: 24 ÷ 3 = 8.",
+  "calc.i19": "What is the frequency, in hertz? Tap one. Then tap the check mark.",
+  "calc.i19.why": "Hertz means waves in one second: 18 ÷ 3 = 6.",
+  "calc.i20": "What is the frequency, in hertz? Tap one. Then tap the check mark.",
+  "calc.i20.why": "Hertz means waves in one second: 24 ÷ 6 = 4.",
+  "calc.i21": "How far does one crest get in that time? Tap one. Then tap the check mark.",
+  "calc.i21.why": "Speed 5 × 8 = 40 cm/s. In 4 seconds 160 cm.",
+  "calc.i22": "How far does one crest get in that time? Tap one. Then tap the check mark.",
+  "calc.i22.why": "Speed 3 × 3 = 9 cm/s. In 5 seconds 45 cm.",
+  "calc.i23": "How far does one crest get in that time? Tap one. Then tap the check mark.",
+  "calc.i23.why": "Speed 5 × 7 = 35 cm/s. In 3 seconds 105 cm.",
+  "calc.i24": "How far does one crest get in that time? Tap one. Then tap the check mark.",
+  "calc.i24.why": "Speed 2 × 5 = 10 cm/s. In 5 seconds 50 cm.",
+  "prop": "Which property of the wave is this about? Tap one. Then tap the check mark.",
+  "prop.a": "How far it swings from the resting line.",
+  "prop.f": "How many come in one second.",
+  "prop.l": "The distance from one crest to the next.",
+  "prop.s": "How far a crest travels in one second.",
+  "prop.r1": "Louder means that the air swings farther.",
+  "prop.r2": "Less bright means less swing, not another count.",
+  "prop.r3": "From the resting line to the crest.",
+  "prop.r4": "Wider from the middle to the side.",
+  "prop.r5": "The depth of the trough counts as well as the height of the crest.",
+  "prop.r6": "The ground swings farther.",
+  "prop.r7": "Only the reach of the hand has changed.",
+  "prop.r8": "The resting line is in the middle.",
+  "prop.r9": "It swings less and less, just as often.",
+  "prop.r10": "How often, not how far.",
+  "prop.r11": "Counted in hertz.",
+  "prop.r12": "More waves are made in each second.",
+  "prop.r13": "A higher note is more swings in one second.",
+  "prop.r14": "Hertz means per second.",
+  "prop.r15": "How often in one second.",
+  "prop.r16": "A count for a stretch of time.",
+  "prop.r17": "More beats in one second.",
+  "prop.r18": "The source sets how many come.",
+  "prop.r19": "Measured along the way of the wave.",
+  "prop.r20": "One crest and one trough together.",
+  "prop.r21": "In sound the squeezed places play the part of crests.",
+  "prop.r22": "Less room from crest to crest.",
+  "prop.r23": "Trough to trough is as good as crest to crest.",
+  "prop.r24": "A distance along the sea.",
+  "prop.r25": "Crest to next crest.",
+  "prop.r26": "From crest to crest.",
+  "prop.r27": "2 m for each.",
+  "prop.r28": "A way divided by a time.",
+  "prop.r29": "Sound needs more time for the same way than light.",
+  "prop.r30": "The crest gets there in less time.",
+  "prop.r31": "It covers more way in one second in water.",
+  "prop.r32": "Compared with a runner: way for each second.",
+  "prop.r33": "A way and a time.",
+  "prop.r34": "340 m there and back in one second.",
+  "prop.r35": "How long the way takes.",
+  "prop.r36": "In air they cover the same way in one second."
+ }
+}

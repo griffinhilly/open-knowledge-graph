@@ -1,0 +1,750 @@
+{
+ "topic": "identity-and-self-concept",
+ "learner": "self",
+ "understand": {
+  "two": "identity = the answer to: who am I? self-concept = the picture somebody has of themselves; it can fit the facts or miss them",
+  "parts": "one person has many parts at once: ties to others, what matters to them, what they like and can do",
+  "three_views": "my picture of me, others’ pictures of me, and what can be seen or counted are three things; none of them is the whole person",
+  "both": "studies over years find both: some parts change in the teen years, and much stays the same",
+  "kept": "something taken over from family, faith or culture can be fully your own; so can something you found yourself",
+  "known": "some people have known for long who they are; others are still finding out; neither is late, and neither is a phase by rule",
+  "private": "nobody has to explain who they are to somebody who asks; it may be told to few, to many or to nobody"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "names what a sentence tells about a person"
+  },
+  "view": {
+   "claim": "recognize",
+   "does": "tells a self-picture from others’ pictures and from facts"
+  },
+  "rooms": {
+   "claim": "transfer",
+   "does": "describes one invented person in several places"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "weighs a common saying about identity from two sides"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-doing-for-valuing": {
+   "looks": "takes what somebody likes or can do for what matters to them",
+   "suggests": "may hear praise in both",
+   "next": "ask: would they give something up for it, or do they only enjoy it?"
+  },
+  "takes-a-tie-for-a-skill": {
+   "looks": "takes a tie to others for a skill or a value",
+   "suggests": "may look at the activity in the sentence",
+   "next": "ask: who else has to exist for this sentence to be true?"
+  },
+  "takes-a-view-for-a-fact": {
+   "looks": "takes an opinion for something that was counted",
+   "suggests": "may trust it because it sounds sure",
+   "next": "ask: could a camera have recorded it?"
+  },
+  "mixes-up-the-speaker": {
+   "looks": "mixes up whose picture it is",
+   "suggests": "may read the name that comes first and stop",
+   "next": "ask: who thinks this?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-tell",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "part",
+    "groups": {
+     "r": "a role or a tie to other people",
+     "v": "a value: what matters to them",
+     "i": "something they like or can do"
+    },
+    "items": [
+     {
+      "t": "I am the oldest of four.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      }
+     },
+     {
+      "t": "Sam is my stepbrother.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      }
+     },
+     {
+      "t": "At fourteen I already have a niece.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      }
+     },
+     {
+      "t": "My class chose me to speak for it.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      }
+     },
+     {
+      "t": "I belong to the youth group of my mosque.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "My grandmother brought me up.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      }
+     },
+     {
+      "t": "Nadia and I have been friends since first grade.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      }
+     },
+     {
+      "t": "My parents adopted me and my two brothers.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      }
+     },
+     {
+      "t": "Two countries count me as their citizen.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "I live with a foster family.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      }
+     },
+     {
+      "t": "In the choir I am the youngest.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      }
+     },
+     {
+      "t": "Neighbors come to me when something is broken.",
+      "g": "r",
+      "e": {
+       "v": "takes-a-tie-for-a-skill",
+       "i": "takes-a-tie-for-a-skill"
+      }
+     },
+     {
+      "t": "I would rather lose than cheat.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "A promise is a promise for me.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I want nobody to sit alone.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "It matters to me to keep the fast.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "I think that animals should not suffer for us.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I do not talk about people behind their backs.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "Honest counts more for me than liked.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I leave a place cleaner than I found it, on principle.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "Our family’s language must not get lost.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "What is unfair to one is unfair to all, I think.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I owe people the truth, even when it is awkward.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I decide for myself what I am called.",
+      "g": "v",
+      "e": {
+       "i": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I can draw faces from memory.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I like old maps.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I can whistle with two fingers.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I know all the bus lines by heart.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I spend hours on chess puzzles.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I like to bake bread.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I can speak three languages.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "I can fix a bicycle chain.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I read everything about sharks.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I am quick at sums.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I play the drum by ear.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      }
+     },
+     {
+      "t": "I enjoy being alone in the woods.",
+      "g": "i",
+      "e": {
+       "v": "takes-doing-for-valuing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "whose-picture-is-it",
+   "can": "view",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "view",
+    "groups": {
+     "s": "their own picture: self-concept",
+     "o": "somebody else’s picture of them",
+     "f": "seen or counted"
+    },
+    "items": [
+     {
+      "t": "Mei: “I am hopeless at sports.”",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Leo: “I am a boring person.”",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Ana: “I am somebody who keeps going.”",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Omar thinks of himself as shy.",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Kim: “I am good with small children.”",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Raj calls himself a slow reader.",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Zoe feels that she is the calm one at home.",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Ben: “I have never had luck with friends.”",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Ines sees herself as an artist.",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Tom: “Deep down I am careful.”",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Priya thinks that she is bad at math.",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Lin believes that she talks too much.",
+      "g": "s",
+      "e": {
+       "o": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Mei’s coach: “She is our steadiest player.”",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Leo’s sister: “He tells the best stories.”",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Ana’s neighbor finds her stubborn.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Omar’s class calls him the quiet one.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Kim’s aunt says: “She has a gift for this.”",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Raj’s teacher: “He reads with great care.”",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Zoe’s brother: “She loses her temper faster than anybody.”",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Ben’s lab partner finds him easy to work with.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Ines’s uncle calls her a dreamer.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Tom’s friends say he is the bravest of them.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Priya’s cousin takes her for a math genius.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Lin’s grandmother finds her too quiet.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-the-speaker",
+       "f": "takes-a-view-for-a-fact"
+      }
+     },
+     {
+      "t": "Mei came to 19 of 20 practices.",
+      "g": "f"
+     },
+     {
+      "t": "Leo told four stories at the camp fire.",
+      "g": "f"
+     },
+     {
+      "t": "Ana finished the race in the rain.",
+      "g": "f"
+     },
+     {
+      "t": "Omar spoke twice in today’s lesson.",
+      "g": "f"
+     },
+     {
+      "t": "Kim looked after her cousins on six Saturdays.",
+      "g": "f"
+     },
+     {
+      "t": "Raj read two books in May.",
+      "g": "f"
+     },
+     {
+      "t": "Zoe slammed one door this week.",
+      "g": "f"
+     },
+     {
+      "t": "Ben ate lunch with three classmates on Friday.",
+      "g": "f"
+     },
+     {
+      "t": "Ines has filled five sketchbooks.",
+      "g": "f"
+     },
+     {
+      "t": "Tom asked two questions before he jumped.",
+      "g": "f"
+     },
+     {
+      "t": "Priya solved 14 of 16 problems.",
+      "g": "f"
+     },
+     {
+      "t": "Lin spoke for one minute in the meeting.",
+      "g": "f"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-person-three-places",
+   "can": "rooms",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Samira, 13: jokes all day with her cousins, hardly speaks in class, prays with her grandmother",
+      "q": "is the quiet Samira less real than the joking one?"
+     },
+     {
+      "who": "Jonas, 14: careful goalkeeper, wild drummer, patient with his little brother",
+      "q": "which of the three would his brother name first?"
+     },
+     {
+      "who": "Alex, 12: is called by one name at school and by another at an aunt’s house, and likes only one of them",
+      "q": "who decides which name fits?"
+     },
+     {
+      "who": "Mina, 15: adopted as a baby, loves chess, wonders about her birth country on some days and not on others",
+      "q": "does Mina have to choose one answer to: where are you from?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person: {who} | draw three circles for three places and put the person’s name in the middle",
+   "ask": "write in each circle what others would see there | underline what is the same in all three; you may invent it | then answer: {q} | finish the sentence: “Somebody can be different in two places and still” ... | with a partner: compare which things you underlined; two answers can both be right | if you like, think of your own circles, only in your head; you owe them to nobody",
+   "watch": [
+    {
+     "see": "you found something that stays the same under different behavior",
+     "means": "you look below the surface",
+     "next": "next, invent a fourth place that would surprise the others"
+    },
+    {
+     "see": "you decided that one circle is the real person and the rest is fake",
+     "means": "people do hide sometimes; but fitting in to a place is not lying",
+     "next": "next, ask: does this person pretend, or only show another part?"
+    },
+    {
+     "see": "you wrote that others must be told",
+     "means": "openness can be good; but the person decides what is told to whom",
+     "next": "next, say who would be safe to tell, and who decides that"
+    },
+    {
+     "see": "you began to think about yourself and it felt heavy",
+     "means": "big questions can do that; you need no answer today",
+     "next": "next, put the pencil down; talk to somebody you trust if it stays heavy | somebody hurts you: Childhelp 1-800-422-4453, call day or night, or text GO; it all gets too much or you think of hurting yourself: call or text 988 in the US, day or night; danger now: 911; you can do each of these yourself"
+    }
+   ],
+   "safety": "invented people; your own answers are private and nobody scores them"
+  },
+  {
+   "id": "both-sides-of-a-saying",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "say": "You have to find out who you are while you are young.",
+      "pro": "many people do think hard about it in these years",
+      "con": "there is no deadline; some have long known, some find out later, and parts can change at 40"
+     },
+     {
+      "say": "If you change your mind about yourself, you were fake before.",
+      "pro": "some people do pretend in order to please",
+      "con": "you can be honest on both days; new things were learned in between"
+     },
+     {
+      "say": "What you took over from your family is not really yours.",
+      "pro": "something never thought about can sit loosely",
+      "con": "a faith, a language or a habit can be taken over and then chosen, held and loved as your own"
+     },
+     {
+      "say": "Others know you better than you know yourself.",
+      "pro": "others see things that you cannot see, such as how you look when you talk",
+      "con": "they do not feel what you feel, and they see you only in some places"
+     }
+    ]
+   },
+   "materials": "none; paper if you like",
+   "setup": "a saying: “{say}”",
+   "ask": "first say the best that can be said for it, as somebody who believes it | then say where it fails; one case is enough | compare: for it: {pro}; against it: {con} | last, rewrite the saying so that it is true: add some, can or often | with a partner: draw lots for the side you argue",
+   "watch": [
+    {
+     "see": "you built a fair case for the side you do not like",
+     "means": "that is the skill",
+     "next": "next, let the case you built answer your own attack"
+    },
+    {
+     "see": "you found a single case that breaks the saying",
+     "means": "one counterexample is enough against always and everybody",
+     "next": "next, check whether the rewritten saying survives it"
+    },
+    {
+     "see": "you made fun of the people who believe it",
+     "means": "then you have not met their best reason yet",
+     "next": "next, start again with: it is true that ..."
+    },
+    {
+     "see": "your rewritten saying is so careful that it says nothing",
+     "means": "too many maybes",
+     "next": "next, take one away and see if it still holds"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a map of your own identity": "the page used to ask for it; a reader who is not safe at home, or not ready, must not have to write it down",
+  "what you are good at": "self-esteem-what-you-are-good-at has it",
+  "culture and belonging": "cultural-identity-and-belonging follows"
+ },
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298910/ (summary only)",
+  "https://link.springer.com/article/10.1007/s10964-009-9401-4 (summary only)",
+  "https://eric.ed.gov/?id=EJ929099 (summary only)"
+ ],
+ "lines": {
+  "part": "invented people describe themselves. what does the sentence tell most directly?",
+  "part.r": "the sentence needs other people to be true",
+  "part.w1": "the sentence needs other people to be true | belonging is a tie; what this person believes is another part",
+  "part.w2": "the sentence needs other people to be true | being a citizen ties somebody to a whole people",
+  "part.v": "it says what they hold to, also when it costs something",
+  "part.w3": "it says what they hold to, also when it costs something | it says what this person holds to",
+  "part.w4": "it says what they hold to, also when it costs something | a wish that this person stands up for",
+  "part.i": "it tells of a liking or a skill",
+  "part.w5": "it tells of a liking or a skill | a skill; what the languages mean to this person is not said",
+  "view": "about invented people. is this their own picture, somebody else’s picture, or something that was seen or counted?",
+  "view.s": "the person thinks it about themselves; it may fit or not",
+  "view.o": "another person sees it that way; it may fit or not",
+  "view.f": "anybody who was there could check it"
+ }
+}

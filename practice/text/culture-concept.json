@@ -1,0 +1,217 @@
+{
+ "title": "What culture is",
+ "intro": "You are learning what anthropologists mean by culture: what people learn as members of a group and share. You learn to test whether something is culture.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing which group it is.",
+   "next": "Ask two things: is it learned from others, and is it shared?"
+  },
+  "born-with-it": {
+   "means": "You called something learned a thing of the body. It can feel so natural that it seems inborn.",
+   "next": "Ask whether a baby raised elsewhere would do it."
+  },
+  "body-taken-for-culture": {
+   "means": "You called a thing of the body culture. People everywhere have customs around it.",
+   "next": "Take the custom away and see what is left."
+  },
+  "one-person-is-not-a-group": {
+   "means": "You took one person's habit for culture. It may be learned, but is it shared?",
+   "next": "Ask who else does it, and whether they learned it from each other."
+  },
+  "culture-taken-for-habit": {
+   "means": "You took a shared custom for a private habit. You may have looked at the one person only.",
+   "next": "Ask whether others in the group would understand it at once."
+  },
+  "all-the-same": {
+   "means": "You said something of everybody in a group. You may know one member.",
+   "next": "Ask who in the group would disagree."
+  },
+  "country-is-culture": {
+   "means": "You may have made country, race and culture one. Maps show clear borders.",
+   "next": "Ask which people share it across the border."
+  },
+  "never-changes": {
+   "means": "You may think a culture stands still. Old things are easy to see.",
+   "next": "Ask when it began and what came before."
+  },
+  "only-fine-art": {
+   "means": "You may think culture means music and museums. The word is used that way too.",
+   "next": "Think about how to stand in line."
+  },
+  "explained-so-fixed": {
+   "means": "You may think cultural means it must be so, or must be good. Explaining is not judging.",
+   "next": "Ask whether people could do it another way."
+  },
+  "goes-beyond-the-text": {
+   "means": "You claimed more than the text says. You may have added something from memory.",
+   "next": "Point to the words that show it."
+  }
+ },
+ "tasks": {
+  "body-habit-or-culture": {
+   "title": "Body, habit or culture?",
+   "about": "This checks that you can tell culture from one person's habit and a thing of the body."
+  },
+  "one-word-too-far": {
+   "title": "One word too far",
+   "about": "This checks that you can find a claim about culture that goes too far."
+  },
+  "culture-of-a-small-group": {
+   "title": "A small group's culture",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Choose a small group you can watch in public or know from a book or film: {group}. Describe what is shared and name no person.",
+   "say": "Write five things people there learn and share. Try a word, a sign, an unwritten rule, a joke or story, a thing they use.\nFor each, how does a newcomer learn it?\nFind one thing on which members differ.\nTest each with two questions: “Is it learned?” and “Is it shared?”\nLast, ask: “{ask}”",
+   "safety": "Watch only in places where you are allowed to be. Take no pictures of people and write down no names.",
+   "watch": [
+    {
+     "see": "If all five are things you can touch:",
+     "means": "Things are easiest to see.",
+     "next": "Add a rule you notice only when somebody breaks it."
+    },
+    {
+     "see": "If one of them is a private habit:",
+     "means": "It is learned, but not shared.",
+     "next": "Ask who else does it."
+    },
+    {
+     "see": "If you write “they are …”:",
+     "means": "That turns a way of doing into a kind of people.",
+     "next": "Write “they often …” or “here it is usual to …” instead."
+    },
+    {
+     "see": "If you find no difference inside the group:",
+     "means": "You may see it from far away.",
+     "next": "Look at new and old members."
+    }
+   ],
+   "values": {
+    "what would they do if a guest broke a rule?": "What would they do if a guest broke a rule?",
+    "how would you notice that somebody is new?": "How would you notice that somebody is new?",
+    "which rule has a reason of safety, and which has not?": "Which rule has a reason of safety, and which has not?",
+    "which rule is not in the rule book?": "Which rule is not in the rule book?"
+   }
+  },
+  "a-guide-for-a-newcomer": {
+   "title": "A guide for a newcomer",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody from far away comes to {place} for the first time. Everything is new.",
+   "say": "Write a guide of eight lines: what to do, what to say and where to stand.\nUse no word that means “normal.” Say “here people usually …”\nMark one line that others in the same place would dispute.\nAdd a line about {odd}.\nThen read it as if you came from far away. Which line looks strangest, and why had you never noticed?",
+   "watch": [
+    {
+     "see": "If your guide is a list of written rules:",
+     "means": "Those are the easy part.",
+     "next": "Write down what nobody would tell you."
+    },
+    {
+     "see": "If you write “of course” or “normal”:",
+     "means": "The custom feels like nature.",
+     "next": "Take the word out and tell what people do."
+    },
+    {
+     "see": "If it sounds as if all people there were alike:",
+     "means": "A guide makes things look smooth.",
+     "next": "Put in “usually” or “many.”"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "tests": "Is this culture, one person's habit, or a thing of the body? Tap one. Then tap the check mark.",
+  "tests.c": "Culture: learned and shared.",
+  "tests.h": "One person's own habit.",
+  "tests.b": "The body does it, nobody had to teach it.",
+  "tests.c1": "In parts of Bulgaria a nod can mean no. The sign has to be learned.",
+  "tests.c2": "The feeling is learned with the rule.",
+  "tests.c3": "Every reader of Arabic learned it from others.",
+  "tests.c4": "Babies do not know. Groups teach it.",
+  "tests.c5": "Nobody says it aloud, yet a group shares it.",
+  "tests.c6": "The color of mourning differs from group to group.",
+  "tests.c7": "The line is drawn by a group.",
+  "tests.c8": "Some groups start with the thumb, others with the index finger.",
+  "tests.c9": "How low is learned by watching.",
+  "tests.c10": "A small group can have a culture too.",
+  "tests.c11": "The sneeze is the body, the words are shared custom.",
+  "tests.h1": "Learned or not, nobody shares it.",
+  "tests.h2": "It is hers alone.",
+  "tests.h3": "No group expects it of him.",
+  "tests.h4": "It is secret, so nobody can share it.",
+  "tests.h5": "No one taught it, and no one copies it.",
+  "tests.h6": "It is funny, and nobody else has learned it.",
+  "tests.h7": "One person's own rule.",
+  "tests.h8": "If her friends took it up, it could become shared.",
+  "tests.h9": "No one else in class does it or knows why.",
+  "tests.h10": "It is clever, and hers only.",
+  "tests.h11": "The alphabet is shared, singing it backward is his own idea.",
+  "tests.b1": "Muscles do it by themselves. The warm coat would be culture.",
+  "tests.b2": "No lesson is needed.",
+  "tests.b3": "It comes with the genes. Nobody learns it.",
+  "tests.b4": "Newborns do it before they learn anything.",
+  "tests.b5": "The body does it. The birthday party is culture.",
+  "tests.b6": "Hunger is the body. What counts as food is learned.",
+  "tests.b7": "Nobody shows you how.",
+  "tests.b8": "The body acts. What people say afterward is learned.",
+  "tests.b9": "Genes, not lessons.",
+  "tests.b10": "Faster than any thought or rule.",
+  "tests.b11": "The need is the body's. Bedtime is a custom.",
+  "claim.i1": "Which words make it false? Tap one. Then tap the check mark.",
+  "claim.i1.why": "People in Japan differ, and people elsewhere share Japanese customs.",
+  "claim.i2": "What does this show? Tap one. Then tap the check mark.",
+  "claim.i2.why": "A group takes something over and makes it its own.",
+  "claim.i3": "Which language will it speak first? Tap one. Then tap the check mark.",
+  "claim.i3.why": "Culture comes by learning, not by birth.",
+  "claim.i4": "What goes wrong? Tap one. Then tap the check mark.",
+  "claim.i4.why": "“Cultural” explains where it comes from. It does not lock the door.",
+  "claim.i5": "What does this mix up? Tap one. Then tap the check mark.",
+  "claim.i5.why": "Members of the culture question it too.",
+  "claim.i6": "What does she mean by culture? Tap one. Then tap the check mark.",
+  "claim.i6.why": "In anthropology her town is full of culture: greetings, jokes, feasts, rules.",
+  "claim.i7": "Which idea fits? Tap one. Then tap the check mark.",
+  "claim.i7.why": "A sign can spread far beyond the group that made it.",
+  "claim.i8": "What follows? Tap one. Then tap the check mark.",
+  "claim.i8.why": "Arguing about a rule is a sign that people share it.",
+  "claim.i9": "What does the case break? Tap one. Then tap the check mark.",
+  "claim.i9.why": "Borders on a map and shared ways of life do not match.",
+  "claim.i10": "What does the case break? Tap one. Then tap the check mark.",
+  "claim.i10.why": "One country holds several cultures.",
+  "claim.i11": "What is the best guess? Tap one. Then tap the check mark.",
+  "claim.i11.why": "Their genes are alike, their tables were not.",
+  "claim.i12": "Why is this culture? Tap one. Then tap the check mark.",
+  "claim.i12.why": "A group of twelve can have a culture.",
+  "claim.i13": "When did it become culture? Tap one. Then tap the check mark.",
+  "claim.i13.why": "It is shared and learned from each other. Now it is a fashion.",
+  "claim.i14": "What is the word real doing? Tap one. Then tap the check mark.",
+  "claim.i14.why": "Some cooks in Italy may do it. The word shuts them out.",
+  "claim.i15": "What is this an example of? Tap one. Then tap the check mark.",
+  "claim.i15.why": "Sign languages are learned and handed on in a group.",
+  "claim.i16": "What would you test first? Tap one. Then tap the check mark.",
+  "claim.i16.why": "If it differs from place to place, it is learned.",
+  "claim.i17": "How many cultures does she take part in? Tap one. Then tap the check mark.",
+  "claim.i17.why": "Home language, band and job each have shared ways.",
+  "claim.i18": "What does the visitor take for granted? Tap one. Then tap the check mark.",
+  "claim.i18.why": "The feast of 1950 had changed as well.",
+  "claim.i19": "Which of the two is cultural? Tap one. Then tap the check mark.",
+  "claim.i19.why": "The body yawns. The hand follows a rule.",
+  "claim.i20": "What follows? Tap one. Then tap the check mark.",
+  "claim.i20.why": "The same value can have different signs.",
+  "claim.i21": "What is wrong? Tap one. Then tap the check mark.",
+  "claim.i21.why": "Who drums well depends on who taught and how much they practiced.",
+  "claim.i22": "What does it show? Tap one. Then tap the check mark.",
+  "claim.i22.why": "Shared and learned is enough.",
+  "claim.i23": "What makes the sentence weak? Tap one. Then tap the check mark.",
+  "claim.i23.why": "A better sentence is “Strangers often greet you here.”",
+  "claim.i24": "What makes the foot brake? Tap one. Then tap the check mark.",
+  "claim.i24.why": "Red could mean go, if all had learned it so.",
+  "claim.i25": "Which case does it shut out? Tap one. Then tap the check mark.",
+  "claim.i25.why": "Eye color is not learned.",
+  "claim.i26": "Which case shows that it is too wide? Tap one. Then tap the check mark.",
+  "claim.i26.why": "People sneeze, but nobody learns it.",
+  "claim.i27": "Which case shows that it is too narrow? Tap one. Then tap the check mark.",
+  "claim.i27.why": "Standing in line is learned and shared, but it is no art.",
+  "claim.i28": "Which case breaks it? Tap one. Then tap the check mark.",
+  "claim.i28.why": "What is shared can be larger or smaller than a country.",
+  "claim.i29": "What would an anthropologist write down? Tap one. Then tap the check mark.",
+  "claim.i29.why": "The gap between the two is part of the culture.",
+  "claim.i30": "Which reply is best? Tap one. Then tap the check mark.",
+  "claim.i30.why": "People use phones to sing, joke and speak their own language."
+ }
+}

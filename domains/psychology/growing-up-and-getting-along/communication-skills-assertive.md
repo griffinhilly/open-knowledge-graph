@@ -24,63 +24,90 @@ status: draft
 # Communication Styles: Assertive, Aggressive, and Passive
 
 ## Core Idea
-There are three main communication styles: passive (not expressing your needs to avoid conflict), aggressive (expressing your needs at others' expense), and assertive (expressing your needs clearly while respecting others). Assertive communication is the sweet spot — it means saying what you think and feel honestly without putting others down. Learning to be assertive helps you stand up for yourself, resolve conflicts, and build relationships based on mutual respect.
+You can hide a wish, force it, or say it plainly, and these ways are called passive, aggressive and assertive. Plain means that the other knows what you want or do not want, and nobody is put down. It can be soft, short or roundabout, as is polite where you live. The other may still say no. If somebody threatens or hurts you, you need no good sentence: get away and tell a grown-up.
 
 ## How It's Best Learned
-Give examples of the same message delivered passively ('It's fine, I guess...'), aggressively ('Give me that NOW!'), and assertively ('I would like a turn, please'). Role-play scenarios and practice assertive responses. Discuss why passive and aggressive styles feel easier in the moment but cause problems long-term, while assertive communication builds trust.
+1. Take a line that hides or attacks.
+2. Ask: what does this person want?
+3. Say what a camera would show.
+4. Say how it was, in one word.
+5. Ask for one thing that can be done.
+6. Cut “always”, “never” and “you are”.
+7. Say it once more as it is polite in your family.
+
+Practice aloud alone, or with a partner who says no. If you are stuck, begin with “I would like”.
+
+First ask whether it is safe. If it is not, no sentence is needed. If somebody hurts you, call Childhelp at 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. If there is danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
-- Thinking assertive communication is the same as being pushy or rude; assertiveness is about honesty and respect, not dominance.
-- Believing passive communication is the same as being nice; constantly suppressing your needs leads to resentment and burnout.
-- Assuming you should always use the same communication style; sometimes situations call for flexibility, though assertive is the best default.
+- “Plain is rude.” Firm words with nobody put down are not an attack.
+- “Silence is always weak.” It can be polite, wise or a way to stay safe.
+- Starting with “I feel” does not make everything a feeling. “I feel that you are selfish” is a judgment.
+- “Saying it well means getting it.” The other may say no.
+- “People are one type.” The same person hides, attacks and speaks plainly in one day.
+- “Everybody must say it straight out.” In many places a softer way is the clear one.
 
 ## Questions
 
 ```yaml
-- question: "What does assertive communication mean?"
+- question: "Your friend sits on your jacket. Which line is plain speech?"
   type: multiple-choice
   options:
-    - "Being aggressive and bossy"
-    - "Speaking up for yourself respectfully while respecting others"
-    - "Never disagreeing with anyone"
-    - "Staying quiet to avoid conflict"
+    - "Oh, never mind, it is an old jacket anyway."
+    - "You are sitting on my jacket. Please get up."
+    - "Can you not look where you sit, you elephant?"
+    - "Some people sit wherever they like, I see."
   answer: 1
-  explanation: "Assertive communication is clear, honest, and respectful — you express your needs without being mean and listen to others' needs too."
+  explanation: "It says what is so and what is wanted. The line about an old jacket and the line about some people hide the wish, and one of them stings. The elephant line attacks the person."
 
-- question: "Being assertive means you will hurt people's feelings or make them angry."
+- question: "If you say your wish plainly and politely, the other person may still be annoyed."
+  type: true-false
+  answer: true
+  explanation: "Your part is to be clear and fair. How the other feels about it is not in your hands, and they may also say no."
+
+- question: "“I feel that you are lazy” is a feeling, because it begins with “I feel”."
   type: true-false
   answer: false
-  explanation: "False. Assertive communication can sometimes make people uncomfortable, but it's respectful. It's actually dishonest, unclear communication that often creates more conflict."
+  explanation: "It says what the other is, so it is a judgment. A feeling would be “I am annoyed” or “I am tired”."
 
-- question: "If you disagree with a friend, assertive communication requires you to win the argument."
-  type: true-false
-  answer: false
-  explanation: "False. Assertive communication is about expressing your view clearly and listening to theirs, not about winning. It often leads to understanding, compromise, or agreeing to disagree."
-
-- question: "A friend keeps borrowing money and never pays you back. An assertive response would be:"
+- question: "A friend has borrowed five dollars three times and not paid back. Which line says it plainly?"
   type: multiple-choice
   options:
-    - "I'm bad at friendship and should avoid them forever"
-    - "I've noticed you haven't paid me back. I don't want to lend money anymore, and I'd like you to repay what you owe"
-    - "Just keep lending without saying anything"
-    - "Complain to other friends about them"
+    - "You are a thief, and everybody should know it."
+    - "I would like the fifteen dollars back by Friday."
+    - "It is only money; one gets used to losing it."
+    - "I feel that you never think about other people."
   answer: 1
-  explanation: "This response is clear, respectful, honest about your needs, and directly addresses the problem without being mean or avoidant."
+  explanation: "It names the sum and the day. Calling someone a thief is an attack. Getting used to it hides the wish. The line about other people is a judgment that begins with “I feel”."
 
-- question: "Write an assertive response to a situation where someone hurt your feelings."
+- question: "Turn this line into plain speech: “You never let me finish, you are so rude!”"
   type: short-answer
-  answer: "Example: 'When you interrupted me in front of everyone, I felt embarrassed and disrespected. I'd appreciate if you'd let me finish talking, or if something's urgent, you could pull me aside quietly.'"
-  explanation: "Good responses: state what happened, say how you felt, and request what you need going forward — all in a calm, respectful way."
+  answer: "For example: You spoke while I was still speaking. Please let me finish."
+  explanation: "A good answer says what a camera would show and asks for one thing. “Never” and “rude” are gone. You may add how it was for you: that annoyed me."
 ```
 
 ## Explainer
 
-**Assertive communication** is the Goldilocks of expressing yourself: not too passive, not too aggressive, but *just right*. When you're passive, you stay quiet even when something bothers you, letting the other person's needs always come first. When you're aggressive, you dominate and disrespect the other person's perspective. Assertive communication means being clear about your needs *and* respecting theirs.
+A wish can be hidden, forced or said. Hidden: “It is fine, do whatever you want.” Forced: “Give me that, you idiot.” Said: “I was using that, please give it back.”
 
-**The basic formula**: Describe what happened, say how you felt, and ask for what you need. 'When you [specific behavior], I felt [emotion], and I'd like [what you need].' This is clear, it's honest, and it gives the other person actual information instead of just blame or silence. For example: 'When you didn't text me back all day, I felt worried. I'd appreciate if you could give me a heads-up if you're going to be offline.'
+These are called **passive**, **aggressive** and **assertive**. They are ways of speaking in one moment, not kinds of people.
 
-**It's not about being perfect or people-pleasing**. Teens (and adults!) often worry that being assertive will make people mad or hurt their feelings. Sometimes it will, temporarily. But people-pleasing — staying silent, saying yes when you mean no, hiding your real needs — usually creates way more resentment and conflict later. Assertive communication is actually the kindest way to communicate, because it's honest.
+**Example.** Leo wants the computer. First he sighs: “I suppose I can wait, again.” His sister does not notice. Then he shouts: “You always hog it!” She shouts back. Then he takes it apart piece by piece.
 
-**Assertive communication includes listening too**. You're not just waiting for your turn to talk. You actually hear what the other person is saying, ask clarifying questions, and try to understand their perspective. A good conversation is back-and-forth, with both people feeling heard. That's what assertiveness creates: mutual respect instead of one person controlling or both people avoiding.
+What would a camera show? She has had it since four. How is it for him? He is nervous about his homework. What does he ask? To have it at five.
 
-**Practice builds confidence**. If assertive communication feels hard or scary, start small. Maybe it's saying 'no' to an invitation you don't want, or politely disagreeing in class. The more you practice, the more normal it feels, and the more you realize that respectful honesty actually *improves* your relationships instead of damaging them.
+He says: “You have had it since four, and I need it for my homework. Could I have it at five?” She says: “At half past.” He says: “All right.”
+
+He did not get all he wanted. Still, both now know what the other needs.
+
+Watch for a trap. “I feel that you are selfish” sounds like a feeling. Cross out “I feel that”. What is left is “you are selfish”. So it is a judgment, a claim about what the other person is like.
+
+Plain is not the same everywhere. In some families one says, “It is getting late,” and all know it means “please go”. If it is understood, it is clear.
+
+Listening is part of it. The other person has wishes too, and may say no.
+
+A stop is different. If you do not want to be touched, that is not a wish somebody may turn down. They have to stop, also if you could not say it.
+
+A good sentence is the wrong tool if somebody threatens you, hurts you, or uses power over you. Then get away and tell a grown-up. Staying silent to stay safe is no fault.
+
+**If somebody hurts you.** It is not your fault. You may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence. Call 911 if there is danger now. Tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does. To find the number of child-protection services or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof.

@@ -22,44 +22,73 @@ status: validated
 # Systematic Listing
 
 ## Core Idea
-Systematic listing is the strategy of organizing all possible cases in a structured way to ensure nothing is missed. Rather than listing possibilities randomly and hoping to find them all, you follow a systematic rule — alphabetical order, increasing size, fixing one variable at a time — that guarantees completeness. This strategy is the foundation of proof by exhaustion (checking every case) and combinatorial reasoning (counting all possibilities). The key insight: if your listing method is systematic, you can be confident your enumeration is complete.
+A list made as cases come to mind leaves you unsure whether one is missing. A system is a rule that tells you which case comes next. The usual one holds the first choice still, runs through all the others, then changes the first choice. With a system you can say why nothing is missing and nothing comes twice. A full list can prove a claim about all cases, if you check each one.
 
 ## How It's Best Learned
-Start with a concrete problem: "How many ways can you make 25 cents using pennies, nickels, and dimes?" List systematically by starting with the largest coin: 2 dimes + 1 nickel, 2 dimes + 5 pennies, 1 dime + 3 nickels, ... down to 25 pennies. Then introduce tree diagrams for counting ordered outcomes (e.g., outfits from 3 shirts and 2 pants). Emphasize the discipline: fix one choice, list all options for the remaining choices, then change the fixed choice.
+You can work alone or with any partner.
+
+1. Settle two things: does the order count, and may a thing come twice?
+2. Choose what you hold still, for example the first digit or the largest coin.
+3. List everything that goes with it. Then move it one step.
+4. Try 25¢ from dimes, nickels and pennies. With 2 dimes there are 2 ways, with 1 dime 4 ways, with none 6 ways: 12.
+5. Draw a tree when each case is a row of choices: 3 shirts and 2 pairs of pants give 6 ends.
+6. Look for a case that fits two headings.
+
+If you are stuck, make the problem smaller, such as 15¢, or three friends and not six. List that, then grow it.
 
 ## Common Misconceptions
-- Believing you can just "think of all the cases" without a system. For small problems this works, but for anything with more than a handful of cases, unsystematic listing misses possibilities.
-- Counting the same case twice because it appears under different headings. A good systematic listing has non-overlapping categories.
-- Confusing listing (writing out every case) with counting (determining how many cases exist). Listing is sometimes necessary, but often you can count without listing by using multiplication rules.
+- You stop when no more cases come to mind. That shows only that you are tired. A system tells you when you are done.
+- Two headings cannot hold the same case. “Numbers that 2 divides” and “numbers that 3 divides” both hold 6.
+- AB and BA are always one case. They are one pair of friends, but with 1 and 2 they are two different numbers. Settle first whether the order counts.
+- You must always write out the list. Often you can count: 3 shirts with 2 pairs of pants each give 6.
+- There is one right system. Any system will do that reaches every case once.
 
 ## Questions
 
 ```yaml
-- question: "How many two-digit numbers can be formed using the digits {1, 2, 3} if digits can be repeated?"
+- question: "How many two-digit numbers can you make from the digits 1, 2 and 3 if both digits must differ?"
   type: multiple-choice
-  options: ["3", "6", "9", "12"]
+  options:
+    - "3"
+    - "5"
+    - "6"
+    - "9"
   answer: 2
-  explanation: "Systematically: fix the first digit and list all second digits. First digit 1: 11, 12, 13. First digit 2: 21, 22, 23. First digit 3: 31, 32, 33. That is 9 numbers total. Alternatively, 3 choices for the first digit × 3 choices for the second digit = 9. The systematic listing confirms the multiplication principle."
+  explanation: "The numbers are 12, 13, 21, 23, 31 and 32. A count of 9 would take in 11, 22 and 33 too. A count of 3 would count 12 and 21 as one. A count of 5 adds 3 and 2."
 
-- question: "When listing all possible outcomes systematically, the order in which you list them affects whether the list is complete."
+- question: "A list can be complete only if it goes from the smallest case to the largest."
   type: true-false
   answer: false
-  explanation: "Any systematic order (alphabetical, numerical, by fixed variable) will produce the same complete list — the order of listing does not change what is on the list. What matters is that the system covers every possibility without gaps or duplicates. Different orderings are equally valid as long as they are exhaustive."
+  explanation: "Any order works if its rule reaches every case once: by last digit, by the largest coin or by the alphabet."
 
-- question: "List all subsets of {a, b, c} systematically."
+- question: "List all ways to choose toppings from cheese, corn and peppers. No topping is allowed too. Which system did you use?"
   type: short-answer
-  answer: "Systematically by size: Size 0: {}. Size 1: {a}, {b}, {c}. Size 2: {a,b}, {a,c}, {b,c}. Size 3: {a,b,c}. Total: 8 subsets."
-  explanation: "Organizing by size guarantees completeness. Within each size, listing in alphabetical order ensures no subset is missed or duplicated. The total count 2³ = 8 confirms the listing is complete. This systematic approach — fix one organizing principle (size), then systematically vary within that (alphabetical order) — scales to larger sets."
+  answer: "By size: none; cheese; corn; peppers; cheese and corn; cheese and peppers; corn and peppers; all three. That makes 8 ways."
+  explanation: "Another good system says yes or no to each topping in turn. Two answers, three times: 2 × 2 × 2 = 8. The case that is most often forgotten is no topping."
 ```
 
 ## Explainer
 
-Systematic listing is less a mathematical technique and more a mathematical habit of mind. It is the discipline of organizing possibilities so that you can be certain your enumeration is complete. In everyday life, you might list grocery items by wandering the aisles; in mathematics, you need a system that guarantees nothing is missed.
+You want to see three pictures, 1, 2 and 3, in every order on a shelf. You try orders at random and forget which ones you had.
 
-The simplest systematic strategy is fixing and varying. Suppose you want to list all two-letter "words" from the alphabet {A, B, C}. Fix the first letter as A and vary the second: AA, AB, AC. Fix the first letter as B: BA, BB, BC. Fix the first letter as C: CA, CB, CC. Nine words, systematically arranged, with no gaps and no duplicates. The key is that you exhausted all choices for the second letter before moving to the next choice for the first letter.
+With a system, a rule for what comes next, you need only six: 123, 132, 213, 231, 312, 321. The rule holds the first number still, runs through the rest, then moves the first number on.
 
-Tree diagrams make this strategy visual. Each branch of the tree represents a choice, and each path from root to leaf represents one complete outcome. For the two-letter words, the tree has three branches at the top level (A, B, C) and each branches into three again (A, B, C). The number of leaves — 3 × 3 = 9 — is the count of outcomes. Tree diagrams scale well because the branching structure automatically enforces the fix-and-vary strategy.
+Before you begin, ask two questions. Does the order count? May a thing come twice?
 
-Why does this matter for reasoning and proof? Because proof by exhaustion requires checking every case, and you cannot check every case unless you can list every case. If someone asks "prove that no two-digit number formed from {1, 2, 3} with repeated digits is divisible by 7," your systematic listing gives you the nine candidates (11, 12, 13, 21, 22, 23, 31, 32, 33), and you can check each one. Without the systematic list, you might miss a case and leave a hole in your proof.
+Here is one to work through: in how many ways can you make 25¢ from dimes, nickels and pennies? The order in which you lay the coins does not count, and coins may repeat.
 
-Systematic listing also reveals when counting shortcuts are available. If you have 5 shirts and 4 pants, listing all 20 outfits is tedious but possible. The multiplication principle (5 × 4 = 20) gives the count instantly. But the multiplication principle is trustworthy only because the underlying listing is systematic — each shirt pairs with each pair of pants exactly once. The shortcut works because the systematic structure guarantees it. As problems get larger, you will rely increasingly on counting principles rather than explicit listing, but the systematic listing remains the conceptual foundation that makes those principles valid.
+Begin with the most dimes.
+
+2 dimes leave 5¢. You can take 1 nickel or 0 nickels: 2 ways.
+1 dime leaves 15¢. You can take 3, 2, 1 or 0 nickels: 4 ways.
+No dime leaves 25¢. You can take 5, 4, 3, 2, 1 or 0 nickels: 6 ways.
+
+The pennies fill up the rest each time. So there are 2 + 4 + 6 = 12 ways.
+
+Why is nothing missing? Every way has 2, 1 or 0 dimes, and for each we took every possible number of nickels. Why is nothing double? Two lines always differ in dimes or nickels.
+
+What is a full list good for? Take a claim: no two-digit number made of the digits 1, 2 and 3 can be divided by 7.
+
+List them: 11, 12, 13, 21, 22, 23, 31, 32, 33. Check each. 21 is 3 times 7, so the claim is false. Without the list you might have missed it. When nothing breaks a claim, the full list is a proof.
+
+Big lists can often be counted. 5 shirts and 4 pairs of pants give 5 × 4 = 20 outfits, because each shirt goes with each pair once. The count works because the list behind it is orderly.

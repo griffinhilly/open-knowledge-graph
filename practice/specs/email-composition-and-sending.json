@@ -1,0 +1,943 @@
+{
+ "topic": "email-composition-and-sending",
+ "learner": "self",
+ "understand": {
+  "who": "before each answer decide who needs it: the sender, everybody, somebody new, or a fresh email",
+  "chain": "forwarding hands on everything that stands below, also what others wrote",
+  "first": "the wish stands in the first two lines; the reader decides there",
+  "find": "an email is found again by sender, by a rare word or by date; a few folders are enough",
+  "gone": "archive, trash and spam are three places; what lies in the trash is deleted after a time"
+ },
+ "can": {
+  "path": {
+   "claim": "recognize",
+   "does": "chooses reply, reply all, forward or a new email"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds emails again and knows what each place does"
+  },
+  "top": {
+   "claim": "produce",
+   "does": "moves the wish to the top and cuts"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "sees what a forwarded chain gives away"
+  }
+ },
+ "errors": {
+  "leaves-people-out": {
+   "looks": "answers only the sender though all wait for it",
+   "suggests": "may think that the sender passes it on",
+   "next": "ask: who made plans on the old news?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "tells-everybody": {
+   "looks": "sends to all what one person needs",
+   "suggests": "may take the largest button for the polite one",
+   "next": "ask: who will do something with it?"
+  },
+  "misses-the-newcomer": {
+   "looks": "does not see that somebody new must get it",
+   "suggests": "reply only reaches people who are on the email",
+   "next": "ask: is this person on the list already?"
+  },
+  "hides-a-new-topic": {
+   "looks": "puts a new topic under an old subject",
+   "suggests": "it is quick; later nobody finds it",
+   "next": "ask: under which word would you search for it?"
+  },
+  "searches-with-common-words": {
+   "looks": "searches with a word that stands in every email",
+   "suggests": "may take the topic, not the rare word",
+   "next": "ask: which word stands in hardly any other email?"
+  },
+  "mixes-the-places": {
+   "looks": "mixes up archive, trash and spam",
+   "suggests": "all three take the email out of sight",
+   "next": "ask: will it still be there next year?"
+  },
+  "buries-the-wish": {
+   "looks": "does not see that the wish comes too late",
+   "suggests": "may read to the end because it is a task here",
+   "next": "read two lines and stop: what do you know?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-out",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "path",
+    "groups": {
+     "r": "Reply: only the sender",
+     "a": "Reply all: everybody on it",
+     "f": "Forward: somebody new",
+     "n": "a new email"
+    },
+    "items": [
+     {
+      "t": "The coach asks the whole team: “Who can bring water?” You can.",
+      "g": "a",
+      "e": {
+       "r": "leaves-people-out",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A cousin invites 20 people and writes: “Please answer only to me.”",
+      "g": "r",
+      "e": {
+       "a": "tells-everybody",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Four of you plan a poster by email. You found a better day for all.",
+      "g": "a",
+      "e": {
+       "r": "leaves-people-out",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The club writes to 90 members. You want to know what size your own shirt is.",
+      "g": "r",
+      "e": {
+       "a": "tells-everybody",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The museum sent you the opening hours. Your aunt, who is not on it, wants them.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-newcomer",
+       "a": "misses-the-newcomer",
+       "n": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You got an email about the concert. You want to ask the same person about a lost scarf.",
+      "g": "n",
+      "e": {
+       "r": "hides-a-new-topic",
+       "a": "hides-a-new-topic",
+       "f": "hides-a-new-topic"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The teacher wrote to you and your two partners: “Which topic do you take?” All three agreed, and you answer.",
+      "g": "a",
+      "e": {
+       "r": "leaves-people-out",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A shop sent you a receipt. Your mother paid and needs it.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-newcomer",
+       "a": "misses-the-newcomer",
+       "n": "wrong-group"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The whole choir gets the song list. You are ill and will miss Tuesday.",
+      "g": "r",
+      "e": {
+       "a": "tells-everybody",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The time in an invitation is wrong. You organize it together with the sender, and everybody got it.",
+      "g": "a",
+      "e": {
+       "r": "leaves-people-out",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "You last wrote with Omar in March about a bike. Now you want to invite him to a play.",
+      "g": "n",
+      "e": {
+       "r": "hides-a-new-topic",
+       "a": "hides-a-new-topic",
+       "f": "hides-a-new-topic"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A friend sent the way to the lake to you. Kim comes along and does not know the way.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-newcomer",
+       "a": "misses-the-newcomer",
+       "n": "wrong-group"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The library writes to all readers. You want to thank the person who wrote it.",
+      "g": "r",
+      "e": {
+       "a": "tells-everybody",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Three friends and you share the cost of a gift. You write that you have paid the shop for all of you.",
+      "g": "a",
+      "e": {
+       "r": "leaves-people-out",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The leader asks the group: “Does the file open for you?” For you it does not.",
+      "g": "r",
+      "e": {
+       "a": "tells-everybody",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "You need the plan for the trip from the office. You never had an email about it.",
+      "g": "n",
+      "e": {
+       "r": "hides-a-new-topic",
+       "a": "hides-a-new-topic",
+       "f": "hides-a-new-topic"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Your group got an answer from the zoo. Ravi joined the group after that.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-newcomer",
+       "a": "misses-the-newcomer",
+       "n": "wrong-group"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A neighbor sent a photo of a dog that was found. You know whose dog it is. The owner has not seen the email.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-newcomer",
+       "a": "misses-the-newcomer",
+       "n": "wrong-group"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Someone asks ten people: “Which day suits you?” The day is found by comparing.",
+      "g": "a",
+      "e": {
+       "r": "leaves-people-out",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The band leader sends the plan to all. Your question: “May I have my part in larger print?”",
+      "g": "r",
+      "e": {
+       "a": "tells-everybody",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "You finished talking about homework by email with Lea. Now you want to sell her your skates.",
+      "g": "n",
+      "e": {
+       "r": "hides-a-new-topic",
+       "a": "hides-a-new-topic",
+       "f": "hides-a-new-topic"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The trainer sent you a form that a parent must sign. The parent is not on the email.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-newcomer",
+       "a": "misses-the-newcomer",
+       "n": "wrong-group"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "You want to ask the town office about swimming lessons. Last year they wrote to you about a bus card.",
+      "g": "n",
+      "e": {
+       "r": "hides-a-new-topic",
+       "a": "hides-a-new-topic",
+       "f": "hides-a-new-topic"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The group of five waits for you to say which of two rooms you booked.",
+      "g": "a",
+      "e": {
+       "r": "leaves-people-out",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A friend invites 30 people. You cannot come.",
+      "g": "r",
+      "e": {
+       "a": "tells-everybody",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The bakery confirmed the cake. Your sister will fetch it and needs the order number.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-newcomer",
+       "a": "misses-the-newcomer",
+       "n": "wrong-group"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "You were asked to send a report each month. The email from last month is about last month.",
+      "g": "n",
+      "e": {
+       "r": "hides-a-new-topic",
+       "a": "hides-a-new-topic",
+       "f": "hides-a-new-topic"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The teacher sends the reading list to the class and their parents. You think one title is misspelled.",
+      "g": "r",
+      "e": {
+       "a": "tells-everybody",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "You and two others write about a science fair. The fair has been canceled. You learn it first.",
+      "g": "a",
+      "e": {
+       "r": "leaves-people-out",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "You want to wish an old neighbor a happy birthday. The last email was about a broken fence.",
+      "g": "n",
+      "e": {
+       "r": "hides-a-new-topic",
+       "a": "hides-a-new-topic",
+       "f": "hides-a-new-topic"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The dentist’s office wrote the new time to you. Your father drives you and has not seen it.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-newcomer",
+       "a": "misses-the-newcomer",
+       "n": "wrong-group"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Your grandfather asks you and your four cousins what each of you would like to eat.",
+      "g": "r",
+      "e": {
+       "a": "tells-everybody",
+       "f": "wrong-group",
+       "n": "wrong-group"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-it-again",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "find",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You look for the email with the door code of the holiday house. It came from Ms. Quist in June. Every email from her begins with “Hello”.",
+      "a": "Quist code",
+      "no": {
+       "hello": "searches-with-common-words",
+       "the house": "searches-with-common-words"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You remember only this: it had a file attached, and it came last week from the choir.",
+      "a": "the choir’s address, sorted by date",
+      "no": {
+       "the word file, sorted by size": "searches-with-common-words",
+       "the word week": "searches-with-common-words"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "An email from January is not in the inbox. You remember that you archived it.",
+      "a": "kept, out of the inbox",
+      "no": {
+       "in the trash, and it will soon be deleted": "mixes-the-places",
+       "deleted": "mixes-the-places"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In Gmail you deleted an email 12 days ago. You need it now.",
+      "a": "yes, look in the trash",
+      "no": {
+       "no, deleted is deleted": "mixes-the-places",
+       "yes, but only if it was in the archive": "mixes-the-places"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In Gmail you deleted an email 12 weeks ago.",
+      "a": "no, the 30 days are over",
+      "no": {
+       "yes, it stays for good": "mixes-the-places",
+       "yes, if it was important": "mixes-the-places"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A club wrote that it answered you. Your inbox shows nothing.",
+      "a": "in the spam folder",
+      "no": {
+       "in the drafts": "mixes-the-places",
+       "in the sent emails": "mixes-the-places"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Email:\n“Hello! I hope you are well. We had a lovely summer. The weather was hot. By the way, can you feed the cat from Friday? Bea”",
+      "a": "the wish comes last",
+      "no": {
+       "it does not begin with a greeting": "buries-the-wish",
+       "it is too short": "buries-the-wish"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Email:\n“Can you feed our cat from Friday to Sunday? Food and key are with Mr. Lim. We had a lovely summer, more when we meet! Bea”",
+      "a": "the wish, the days and where the key is",
+      "no": {
+       "only that Bea is well and had a hot summer": "buries-the-wish",
+       "nothing yet": "buries-the-wish"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A film of 300 MB should go to your cousin. The program allows 25 MB for each email.",
+      "a": "share a link to the file",
+      "no": {
+       "cut it into two emails of the same size": "buries-the-wish",
+       "write “large” in the subject": "buries-the-wish"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The limit is 25 MB for each email. You have three photos of 4 MB each.",
+      "a": "yes: about 12 MB",
+      "no": {
+       "no, only one file for each email is allowed": "mixes-the-places",
+       "no, that makes 34 MB": "searches-with-common-words"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You forward an email. Under your two lines stand nine older messages of other people.",
+      "a": "the new reader",
+      "no": {
+       "nobody, they are hidden": "misses-the-newcomer",
+       "only the people who wrote them at that time": "misses-the-newcomer"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Jo wrote to you: “Please keep this between us.” Now Max asks you what Jo said.",
+      "a": "do not; ask Jo first",
+      "no": {
+       "do it, but shorten the subject": "misses-the-newcomer",
+       "do it with Jo in the To line": "tells-everybody"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Subject: Re: Re: Re: Pizza. The talk is about the bus to the zoo by now.",
+      "a": "a new email with the subject Bus to the zoo",
+      "no": {
+       "one more Re:": "hides-a-new-topic",
+       "the same subject once more, with three marks: Pizza!!!": "hides-a-new-topic"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You get about five emails a day. Somebody advises you to make forty folders.",
+      "a": "with forty you forget where you put things",
+      "no": {
+       "each folder makes the mailbox cost more money": "mixes-the-places",
+       "a folder deletes emails": "mixes-the-places"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You put an email into the folder Trips. Your search for “ferry” does not look only into the inbox.",
+      "a": "yes, it searches the folders too",
+      "no": {
+       "no, folders are closed": "mixes-the-places",
+       "only after you move it back": "mixes-the-places"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Forty people get an invitation. Thirty of them press Reply all and write “Thanks!”",
+      "a": "thirty",
+      "no": {
+       "one": "tells-everybody",
+       "none": "tells-everybody"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You pressed Reply all by mistake. In the email you complain about one person on the list.",
+      "a": "say sorry to that person",
+      "no": {
+       "delete it quickly from your Sent folder": "mixes-the-places",
+       "send it once more": "tells-everybody"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Email:\n“Two things: 1 Who brings the tent? 2 Who has a map? Please answer by Wednesday. Ines”",
+      "a": "the numbers and the day",
+      "no": {
+       "the length": "buries-the-wish",
+       "the missing greeting": "buries-the-wish"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You search for “ticket” and get 212 emails. You know it was a boat ticket in August.",
+      "a": "add a second word or a month",
+      "no": {
+       "read all 212 from the top": "searches-with-common-words",
+       "search for “the”": "searches-with-common-words"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A newsletter you once wanted comes every day. You never read it.",
+      "a": "its own unsubscribe link, if you know the sender",
+      "no": {
+       "moving each one to the trash as soon as it comes, every day": "mixes-the-places",
+       "forwarding it": "misses-the-newcomer"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Email:\n“As discussed, I attach the plan. — there are two files: plan.pdf and plan_new.pdf”",
+      "a": "which of the two counts",
+      "no": {
+       "what the plan is for": "buries-the-wish",
+       "who drew it": "buries-the-wish"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You wrote an email last night in anger. It lies in the drafts.",
+      "a": "nobody has got it yet",
+      "no": {
+       "it goes off at midnight": "mixes-the-places",
+       "the other person can see that you write": "misses-the-newcomer"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You want to find all emails with the word “piano” that came from your teacher, not the ones from your friends.",
+      "a": "the teacher’s name and piano",
+      "no": {
+       "piano": "searches-with-common-words",
+       "music and lessons and friends": "searches-with-common-words"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A junk email has landed in the inbox. You mark it as spam.",
+      "a": "it moves, and the filter learns",
+      "no": {
+       "it writes an answer to the sender": "misses-the-newcomer",
+       "it archives the email": "mixes-the-places"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Subject: Meeting. Text, line 14: ... so the meeting is not in room 2 but in room 9.",
+      "a": "put room 9 into the subject",
+      "no": {
+       "make the text longer": "buries-the-wish",
+       "send it to more people": "tells-everybody"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Your school service keeps deleted emails for 14 days, says its help page. Your friend’s service keeps them for 30.",
+      "a": "the time depends on the service",
+      "no": {
+       "one of the two pages must be wrong": "mixes-the-places",
+       "deleted emails stay everywhere": "mixes-the-places"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You answer a long email. Your answer is: “Yes, that works.”",
+      "a": "which of the points you mean",
+      "no": {
+       "a longer greeting": "buries-the-wish",
+       "the whole old email, copied in twice": "buries-the-wish"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Three emails are in the inbox: a question for you, a finished talk, a thank-you.",
+      "a": "the question",
+      "no": {
+       "the finished talk": "buries-the-wish",
+       "the thank-you": "buries-the-wish"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You remember a word from the email exactly: “marzipan”. You do not remember who wrote it.",
+      "a": "marzipan",
+      "no": {
+       "cake": "searches-with-common-words",
+       "a recipe for my aunt": "searches-with-common-words"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You forward an email with a stranger’s phone number in its last line. The new reader needs only the date.",
+      "a": "write the date in a new email",
+      "no": {
+       "forward all of it": "misses-the-newcomer",
+       "forward it and ask the reader not to look": "misses-the-newcomer"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "One email of yours holds a party plan, a lost key and a question about math.",
+      "a": "one of the three is not answered",
+      "no": {
+       "all three are answered twice": "hides-a-new-topic",
+       "it lands in the trash by itself": "mixes-the-places"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-wish-to-the-top",
+   "can": "top",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "Hello Mr. Hale, my name is Sol and I go to the school by the river. Our class has a project about bees. Our teacher found your name on a list. We have read two books. Could we visit your hives with our teacher, Ms. Brandt? We are free on Thursdays. Sol Reyes",
+      "g": "Could our class visit your hives on a Thursday, with our teacher, Ms. Brandt? We go to the river school and have a project about bees. Sol Reyes"
+     },
+     {
+      "e": "Hi everyone, what a day! First the bus was late, then it rained. Well, the hall is locked on Friday, so we meet at the pool café instead. At five as always. Bring the notes. Jun",
+      "g": "Friday we meet at the pool café, not in the hall. Five o’clock as always. Bring the notes. Jun"
+     },
+     {
+      "e": "Dear Aunt Vera, thank you for the parcel. School is fine. The cat is fat. I need a photo of Grandpa’s boat for a talk, by the 12th if you can. It may be old. Love, Pia",
+      "g": "Dear Aunt Vera, do you have a photo of Grandpa’s boat? I need it by the 12th for a talk. Thank you for the parcel! Love, Pia"
+     },
+     {
+      "e": "Hello, I bought a lamp in your shop. It is green. I like green. My brother said I should write. When I switch it on it hums. I have the receipt. Can I bring it back? T. Moss",
+      "g": "Can I bring a lamp back? It hums when it is on. I have the receipt. T. Moss"
+     }
+    ]
+   },
+   "materials": "paper, scissors, pencil",
+   "setup": "copy this email, one sentence on each strip of paper:\n“{e}”",
+   "ask": "find the strip with the wish and lay it on top | which strips does the reader need to say yes or no? lay them below | which are only friendly? one may stay at the end | take the rest away | write it out new, with a subject line | one way: “{g}” | read only the subject and the first line to a partner, or cover the rest: what do you know now?",
+   "watch": [
+    {
+     "see": "everything goes, also the friendly line",
+     "means": "short is good, bare can sound cold",
+     "next": "keep one line that belongs to this person"
+    },
+    {
+     "see": "the reason stands before the wish",
+     "means": "that can be right when the wish would surprise",
+     "next": "try both orders and say which you would rather get"
+    },
+    {
+     "see": "the subject repeats the whole email",
+     "means": "a subject is a sign, not a letter",
+     "next": "three to seven words"
+    },
+    {
+     "see": "your version differs from the one here",
+     "means": "fine if wish, day and name are in it",
+     "next": "check these three"
+    }
+   ],
+   "safety": "nothing is sent; use a made-up name if you write your own"
+  },
+  {
+   "id": "what-hangs-below",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "top: Can Ravi join us on Sunday?\nbelow: Lea: He was so annoying last time.\nbelow: Tom: The boat leaves at 9 from pier 4.",
+      "w": "Ravi, who wants the time",
+      "x": "the line by Lea; Ravi needs only 9 o’clock, pier 4"
+     },
+     {
+      "c": "top: The shirts are ready.\nbelow: Sizes: Ana S, Bo XXL, Cem M.\nbelow: Pick up at Mill Street 5, until six.",
+      "w": "a friend who fetches the shirts",
+      "x": "the sizes are nobody else’s business; the address and the hour are needed, and how many shirts"
+     },
+     {
+      "c": "top: Here is the recipe.\nbelow: Oma: My knee is worse, do not tell the others.\nbelow: 300 g flour, 4 eggs ...",
+      "w": "a cousin who wants to bake",
+      "x": "the line about the knee; copy the recipe into a new email"
+     },
+     {
+      "c": "top: Museum: your booking for 12 people on May 3 at ten is confirmed, number 4471.\nbelow: your own question from April",
+      "w": "the driver of the bus",
+      "x": "nothing private in it: it may go on as it is"
+     }
+    ]
+   },
+   "materials": "pencil",
+   "setup": "this is an email with older ones below it:\n{c} | somebody new wants it: {w}",
+   "ask": "read it from the bottom to the top | strike out what the new reader should not get, and say why | compare: {x} | now decide: forward, forward after cutting, or a new email? | who should be asked before you hand on their words? | think of the other side: which line of yours would you not want to see forwarded?",
+   "watch": [
+    {
+     "see": "reads only the top lines",
+     "means": "the chain goes along with it",
+     "next": "begin at the bottom"
+    },
+    {
+     "see": "wants to cut everything",
+     "means": "then the reader lacks the facts",
+     "next": "write down what the new reader has to do"
+    },
+    {
+     "see": "says that Lea is to blame",
+     "means": "perhaps, but you hold the button",
+     "next": "ask what Ravi would feel, and what Lea expected"
+    },
+    {
+     "see": "chooses a new email each time",
+     "means": "safe and often best",
+     "next": "ask when the original is worth having: a booking, a form"
+    }
+   ],
+   "safety": "made-up emails only; do not use a real one"
+  }
+ ],
+ "left_out": {
+  "address and first draft": "writing-and-sending-an-email",
+  "To, Cc, Bcc": "email-fundamentals",
+  "tone at work": "email-security-and-professional-tone"
+ },
+ "jobs": {
+  "counterexample": "what-hangs-below, fourth row",
+  "find the error": "find-it-again",
+  "new use": "find-it-again",
+  "produce": "the-wish-to-the-top"
+ },
+ "sources": [
+  "https://support.google.com/mail/answer/7401",
+  "https://support.google.com/mail/answer/6584",
+  "https://support.google.com/mail/answer/2819488"
+ ],
+ "lines": {
+  "path": "which way fits?",
+  "path.r": "only the sender needs it",
+  "path.a": "everybody on the email needs it",
+  "path.f": "somebody who is not on the email needs what stands in it",
+  "path.n": "the topic is new",
+  "path.w1": "the others must know that it is settled",
+  "path.w2": "the sender has asked for it",
+  "path.w3": "four people have the old day in mind",
+  "path.w4": "only the club can answer, and 89 people do not need it",
+  "path.w5": "she needs exactly what stands in it",
+  "path.w6": "under “concert” nobody will look for a scarf",
+  "path.w7": "your partners see that it is done",
+  "path.w8": "she was not on the email",
+  "path.w9": "only the leader has to know",
+  "path.w10": "everybody has the wrong time",
+  "path.w11": "a new topic gets a new subject",
+  "path.w12": "Kim is not on the email",
+  "path.w13": "thanks to one person; hundreds would get it otherwise",
+  "path.w14": "all three now owe you a part, so all must know",
+  "path.w15": "the leader mends it; the others cannot help",
+  "path.w16": "there is nothing to answer",
+  "path.w17": "Ravi was not on it",
+  "path.w18": "the owner needs the photo and the number in it",
+  "path.w19": "here everybody compares the answers",
+  "path.w20": "it is for one person",
+  "path.w21": "skates under “homework” are never found again",
+  "path.w22": "the form has to reach the parent",
+  "path.w23": "another topic, perhaps another person there",
+  "path.w24": "all five have to find the room",
+  "path.w25": "the friend counts the guests; the others do not",
+  "path.w26": "the number stands in the email she does not have",
+  "path.w27": "each month with its own subject can be found again",
+  "path.w28": "the teacher can correct it once for all",
+  "path.w29": "both others are still working for it",
+  "path.w30": "a birthday does not belong under “fence”",
+  "path.w31": "he needs day and hour",
+  "path.w32": "he cooks; each wish goes to him",
+  "find.i1": "which search is best?",
+  "find.i1.why": "a rare name and the thing you need together leave few emails",
+  "find.i2": "which search is best?",
+  "find.i2.why": "sender and date narrow it down",
+  "find.i3": "where is it?",
+  "find.i3.why": "archiving only takes it out of the inbox; search finds it",
+  "find.i4": "is there a chance?",
+  "find.i4.why": "Gmail keeps it there for up to 30 days; other services have other times",
+  "find.i5": "is it still in the trash?",
+  "find.i5.why": "the help page says: after 30 days it is deleted for good",
+  "find.i6": "where do you look next?",
+  "find.i6.why": "a filter sometimes takes a real email for junk",
+  "find.i7": "what is wrong with it?",
+  "find.i7.why": "who reads only the beginning misses the cat",
+  "find.i8": "after two sentences, what does the reader know?",
+  "find.i8.why": "what matters stands first; the chat may follow",
+  "find.i9": "what works?",
+  "find.i9.why": "half of 300 is 150, still far too much; a link sends no large file",
+  "find.i10": "do they fit?",
+  "find.i10.why": "Three times four is 12. Sending makes files about a third larger, and that still fits.",
+  "find.i11": "who can read those nine?",
+  "find.i11.why": "forwarding hands on the whole chain; cut what is not for them",
+  "find.i12": "what about forwarding it?",
+  "find.i12.why": "the words belong to Jo, and Jo has asked you",
+  "find.i13": "what would help later searchers?",
+  "find.i13.why": "search looks at subjects; zoo stands nowhere in it",
+  "find.i14": "what speaks against it?",
+  "find.i14.why": "three or four folders and a good search are enough for few emails",
+  "find.i15": "will it find the ferry email in Trips?",
+  "find.i15.why": "the search covers what you tell it to cover",
+  "find.i16": "how many emails does each person get from that, about?",
+  "find.i16.why": "every reply to all lands in every mailbox",
+  "find.i17": "what is the honest next step?",
+  "find.i17.why": "it has arrived with all; deleting your copy changes nothing there",
+  "find.i18": "what makes it easy to answer?",
+  "find.i18.why": "you see at once how many answers are wanted and until when",
+  "find.i19": "what next?",
+  "find.i19.why": "each further rare word cuts the pile",
+  "find.i20": "what stops it at the source?",
+  "find.i20.why": "the trash only hides the next one; in junk from strangers press no link at all",
+  "find.i21": "what must the reader ask?",
+  "find.i21.why": "one file, or one line that says which is the valid one",
+  "find.i22": "what is special about that place?",
+  "find.i22.why": "a draft waits; you can read it again tomorrow",
+  "find.i23": "which search is best?",
+  "find.i23.why": "two conditions at once leave only what fits both",
+  "find.i24": "what does that do?",
+  "find.i24.why": "later ones of that kind go to the spam folder sooner",
+  "find.i25": "what would you change?",
+  "find.i25.why": "the one new fact belongs where everybody looks",
+  "find.i26": "what do you learn?",
+  "find.i26.why": "look it up for your own service",
+  "find.i27": "what does the reader need as well?",
+  "find.i27.why": "a yes without its question can be misread",
+  "find.i28": "which one still asks for something?",
+  "find.i28.why": "archive the other two, and the inbox shows what is open",
+  "find.i29": "which search is best?",
+  "find.i29.why": "a search finds the letters that stand in the email, not what they are about",
+  "find.i30": "what is best?",
+  "find.i30.why": "hand on what is needed, not what happens to stand there",
+  "find.i31": "what is likely to happen?",
+  "find.i31.why": "one topic for each email, or numbers"
+ }
+}

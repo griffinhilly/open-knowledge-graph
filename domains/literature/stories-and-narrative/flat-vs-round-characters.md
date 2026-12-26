@@ -19,61 +19,81 @@ status: draft
 # Flat vs. Round Characters: Complexity and Depth
 
 ## Core Idea
-A round character is complex and multidimensional—they have conflicting desires, surprising qualities, and realistic depth. A flat character is simpler, defined primarily by one or two traits, and changes little. Both types have roles in stories: round characters often drive main plots, while flat characters can serve as foils, comic relief, or supporting roles.
+A flat character is built around one idea or trait, and one sentence sums it up. A round character has several sides, and some pull against each other. A round character can surprise you, and you still believe it. Flat is not bad, and round is not good, for they do different jobs.
 
 ## How It's Best Learned
-Identify a round character (complex motivations, inner conflicts, depth) and a flat character (one-note, consistent) from the same story or different stories. Discuss why the author used flat characters for some roles and reserved round development for others.
+You can do this alone or with any partner.
+
+1. Choose a character and sum it up in one sentence.
+2. List three things that the character does.
+3. Does the sentence explain all three? Then the character is flat so far.
+4. Look for something that pulls against it: an act, a wish or a fear.
+5. Does the character surprise you, and do you believe it? That is a sign of a round character.
+6. Put the character on a line from flat to round.
+7. Ask what this way of building does for the story.
+
+If you are stuck, imagine the character alone in a room. Does the text tell you anything about that?
 
 ## Common Misconceptions
-- Thinking flat characters are bad writing; flat characters are efficient and often crucial to a story.
-- Confusing flat with unlikeable; a flat character can be endearing, funny, or wise.
-- Assuming all important characters must be round; secondary characters are often flat by design and necessity.
+- Flat does not mean badly written. A flat figure can be funny, sharp and never forgotten.
+- You mix up flat with static. “Flat” asks how many sides, and “static” asks whether somebody changes.
+- Many details do not make somebody round. Coat, job and age are only the outside.
+- You think one very strong trait is depth. Look for something that pulls against it.
+- “Every character is one or the other.” Many lie in between.
 
 ## Questions
 
 ```yaml
-- question: 'In a story, the main character (a lawyer fighting for justice) is round: they have doubts about their career, struggle with the ethical gray areas of their work, fear that their personal ambitions are selfish, and grapple with whether justice is even possible. A secondary character (the lawyer''s supportive spouse) is flat: they are consistently loving, supportive, and wise, with no internal conflict or character arc. Is using a flat character for the spouse problematic?'
+- question: "“The guard says no. He says it to the baker, to the duke and to the cat.” Why is this a flat character so far?"
   type: multiple-choice
   options:
-  - Yes, all characters should be round and complex
-  - No, flat characters are appropriate for supporting roles. The spouse's consistency and unwavering support actually serve the story—they provide stability against the protagonist's doubt. Not every character needs complexity; the story's focus and length determine which characters deserve round development
-  - Flat characters are always bad
-  - Only the protagonist can be round
+  - "He has only a very small part."
+  - "One trait explains all he does."
+  - "He is not a friendly man at all."
+  - "We do not learn what his name is."
   answer: 1
-  explanation: Flat characters are an efficient, valid choice. Using them for secondary roles allows the author to focus development on main characters. A flat supporting character isn't a failure—it's a strategic choice. Round characters require significant narrative space; flat characters allow that space for characters where complexity matters more.
+  explanation: "Flat means built around one trait. Small parts and unfriendly people can be round."
 
-- question: A comic relief character in an adventure story always makes jokes, provides lighthearted moments, and never shows vulnerability, doubt, or growth. By the story's end, readers still don't understand their deeper motivations or fears. Is this good character design?
+- question: "Miss Lark always sees the good in everything. Which sentence gives her a second side?"
   type: multiple-choice
   options:
-  - No, this character should have had a full arc with emotional depth
-  - 'Yes, for a comic relief role in a fast-paced adventure story. A flat character serves a specific function: entertainment and tonal contrast. Developing them fully would slow the story and shift focus. Flatness is appropriate to their role'
-  - All characters must have equal development
-  - Flat characters can't be funny
+  - "She laughs even in the pouring rain."
+  - "She burns one letter every May."
+  - "She wears a yellow raincoat with big pockets."
+  - "She sings on the way to work."
   answer: 1
-  explanation: Flat characters are fit-for-purpose. A comic relief character who suddenly becomes complex might lose their effectiveness. Stories have limited space; authors choose where to invest in round character development. Flat characters allow this focus by handling other roles efficiently.
+  explanation: "The burned letter hints at something that her cheer does not cover. Rain and song are more of the same, and the coat is only the outside."
 
-- question: 'True or False: A flat character cannot be a protagonist.'
+- question: "A flat character is the same as a static character."
   type: true-false
   answer: false
-  explanation: A flat character can be a protagonist, especially in certain genres. Some stories feature a simple, unchanging hero who faces external challenges without internal transformation. Fairy tale heroes are sometimes flat. Modern literary fiction usually prefers round protagonists, but it's not a requirement.
+  explanation: "“Flat” asks how many sides somebody has. “Static” asks whether somebody changes."
 
-- question: 'True or False: A round character is always superior storytelling to a flat character.'
+- question: "A round character may surprise you and still be believable."
   type: true-false
-  answer: false
-  explanation: Neither is superior—they serve different purposes. Round characters create psychological depth and emotional complexity. Flat characters create efficiency, quick understanding, and specific tonal effects. The best stories often use both, deploying each type strategically.
+  answer: true
+  explanation: "That is the test of E. M. Forster: to surprise in a convincing way."
 
-- question: 'A character begins as flat: the loyal friend who is always present, supportive, and one-dimensional. Midway through the story, readers discover the character harbors jealousy and resentment toward the protagonist that''s been hidden beneath the loyalty. By the end, they understand the friend''s complexity and conflicting motivations. Did the author add depth that wasn''t there before, or reveal depth that existed?'
+- question: "“Our coach is loud. The gulls fly up when he says good morning.” Add one sentence that gives him a second side, and say what pulls against what."
   type: short-answer
-  answer: The author revealed depth that existed. The character wasn't suddenly given complexity—they always had it, but it was hidden. The flatness was what the protagonist perceived or what the character projected, not the character's complete reality. This technique transforms a flat character into a round character by revealing hidden dimensions. It's often more powerful than gradual character development because it shocks readers into reassessment and makes them question what they thought they knew.
-  explanation: This tests understanding that flatness and roundness relate to narrative revelation, not to whether depth exists. A character can appear flat to the reader until their complexity is revealed. This technique creates surprise and complexity while maintaining the flatness served earlier in the story.
+  answer: "For example: “To the boy who missed the goal he speaks so softly that we cannot hear it.” The soft voice pulls against the loud one."
+  explanation: "A louder shout would be more of the same trait. A gray beard would be only the outside."
 ```
 
 ## Explainer
 
-Flat and round characters are tools, not judgments. A flat character isn't a failure of characterization; it's a choice. Some characters don't need complexity because their role in the story doesn't demand it. The comic relief who makes people laugh, the loyal friend who provides support, the villain who represents an ideology—these characters can function perfectly well as flat, defined by one or two consistent traits.
+Read this: “Uncle Bo greets you with a price. He knows what your shoes cost. At weddings he counts the forks.” You know him at once, and you expect to know him in every scene. He is a flat character, built around one trait.
 
-Round characters, by contrast, are complex and multidimensional. They have conflicting desires, surprising qualities, and authentic depth. A round character might want success and want to be a good parent—and these desires conflict. They might be confident in some areas and terrified in others. They might hold contradictory beliefs. They seem real because humans are contradictory and complex. Round characters generate emotional investment because readers understand them deeply and watch them struggle with real, internal conflicts.
+Now add one sentence: “Each month he pays the rent of a man who once laughed at him.” You stop, because now he has a second side.
 
-The key distinction is function. Main protagonists usually benefit from being round because readers invest emotionally in their journey and want to understand them deeply. Secondary characters often work better as flat because giving them full complexity would dilute focus and slow the story. Imagine if every secondary character in a novel had a full inner life with conflicting desires—the story would become unwieldy and the protagonist's journey would compete for attention.
+The novelist E. M. Forster made the two terms known in a book of 1927. He said that flat characters are constructed around a single idea or quality. His test for a round one was whether it can surprise in a convincing way. Both words count: surprise, and convincing.
 
-Excellent stories use both types strategically. The protagonist might be round (complex, conflicting, growing) while secondary characters are flat (consistent, clear, functional). This isn't lazy writing—it's disciplined writing. Authors choose where to invest development. A flat character allows space for a round character to be fully realized. Understanding this distinction helps readers appreciate what a character is designed to do rather than judge all characters by the same standard. A perfectly executed flat character is a success, not a failure. The question isn't "Is this character flat?" but "Is this character appropriate to their role in the story?"
+Try one example: “The bully carries the spider out in his cupped hands and looks round to see that nobody is watching.”
+
+First, name the trait that you know: he is rough. Next, look at the act: it is gentle. Does it pull against the trait? Yes. Do you believe it? He looks round, so he is ashamed of it, and that fits a bully. So one person has two sides, a sign of a round character.
+
+Flat figures are useful. You know them at once, they make you laugh and they leave room for others. Mrs. Bennet in “Pride and Prejudice” wants to get her daughters married, and nearly all she does comes from that.
+
+Do not mix this up with static and dynamic, which ask whether somebody changes. A round character can stay the same, and a spell can turn a flat one around.
+
+One scene is not enough. Read on before you decide.

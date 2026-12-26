@@ -1,0 +1,133 @@
+{
+ "title": "Mending a dangling opening",
+ "intro": "You are learning to spot a dangling modifier, an opening that leaves out who does it. You will mend it without changing the facts.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "reads-what-is-meant": {
+   "means": "You saw no fault. You know what is meant, as nearly every reader does.",
+   "next": "Who does it? Is that one the subject after the comma?"
+  },
+  "trusts-any-change": {
+   "means": "You called it mended because something changed or moved.",
+   "next": "Ask again: who does it, and who is the subject now?"
+  },
+  "overlooks-a-new-fact": {
+   "means": "Now somebody else does it. You may have checked the grammar only.",
+   "next": "Compare who did what before with who does it now."
+  },
+  "suspects-each-opening": {
+   "means": "This one is fine. You may distrust all such openings now.",
+   "next": "Who does it? Look right after the comma."
+  },
+  "sees-a-change-of-facts": {
+   "means": "The facts did not change. You may be taking each new word for a new fact.",
+   "next": "List who does what in both versions."
+  },
+  "overlooks-its-own-subject": {
+   "means": "The opening has a subject of its own. You may think each part without a full verb dangles.",
+   "next": "Look inside the opening. Is somebody or something named that does or is it?"
+  }
+ },
+ "tasks": {
+  "did-the-repair-work": {
+   "title": "Did the repair work?",
+   "about": "This checks that a repair works and keeps the facts."
+  },
+  "does-it-hang": {
+   "title": "Does it dangle?",
+   "about": "This checks that you can tell a dangling modifier from two kinds of opening that are fine."
+  },
+  "two-repairs-one-text": {
+   "title": "Two repairs, one story",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two lines from a story:\n“{l}”",
+   "say": "Mend the first line in both ways. First, make the doer the subject:\n“{a}”\nThen give the opening its own subject:\n“{b}”\nCompare with this thought:\n{n}\nRead each repair with the line that follows. Which fits better, and why? Now move the opening to the end. Does it still say who does it? A science report may say:\n“Using a ruler, the line was measured.”\nSome guides accept that and others do not. Which reader could be puzzled?",
+   "watch": [
+    {
+     "see": "If you only moved the opening.",
+     "means": "The doer is still missing.",
+     "next": "Ask: who does it?"
+    },
+    {
+     "see": "If you added “because” without knowing.",
+     "means": "A claim has crept in.",
+     "next": "Ask: do you know that it was the reason?"
+    },
+    {
+     "see": "If both repairs sound fine.",
+     "means": "They mostly are.",
+     "next": "Let the following line decide."
+    },
+    {
+     "see": "If everybody understands the first version.",
+     "means": "Mostly yes, though a reader may still stumble or laugh.",
+     "next": "Ask where a laugh would hurt, such as in a report of an accident."
+    }
+   ],
+   "values": {
+    "the first keeps us at the center; the second gives the rain its entrance": "The first keeps us at the center. The second gives the rain its entrance.",
+    "the second says that one is the reason for the other; is that known?": "The second says that one is the reason for the other. Is that known?",
+    "the first tells who swept; the second still hides it a little": "The first tells who swept. The second still hides it a little.",
+    "the second keeps the surprise short": "The second keeps the surprise short."
+   }
+  },
+  "the-hanging-news": {
+   "title": "News that dangles",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Write a page of news about {t}. Use made-up people only.",
+   "say": "Write three headlines or first sentences with a dangling modifier that makes a silly picture. For example:\n“{x}”\nUnder each one, print the correction, such as:\n“{s}”\nDraw one of the pictures. A partner can read your silly lines with a serious face and say who does what. Or come back in a day and see which still make you laugh. Why is it only funny when you take the grammar at its word?",
+   "watch": [
+    {
+     "see": "If your line is silly but does not dangle.",
+     "means": "The subject really does it, as in a tale.",
+     "next": "Ask who the opening speaks of."
+    },
+    {
+     "see": "If your correction still dangles.",
+     "means": "You wrote the same opening in new words.",
+     "next": "Name the doer."
+    },
+    {
+     "see": "If nobody sees the silly picture.",
+     "means": "The sense was too strong.",
+     "next": "Choose a subject that could never do it."
+    },
+    {
+     "see": "If you made fun of a real person.",
+     "means": "The joke does not need that.",
+     "next": "Use a cow, a chair or a cloud instead."
+    }
+   ],
+   "safety": "Use made-up people only."
+  }
+ },
+ "lines": {
+  "judge": "Somebody mended the sentence. Did it work? Tap one. Then tap the check mark.",
+  "judge.y": "The doer is named, in the opening or right after the comma, and the facts are kept.",
+  "judge.n": "The one who does it is still not the subject. A thing or somebody else stands there.",
+  "judge.s": "The grammar is right now, but somebody else does it, or something else happens.",
+  "kind": "Look at the opening. Does it dangle? Tap one. Then tap the check mark.",
+  "kind.h": "The one who does it is not the one named right after the comma.",
+  "kind.t": "The one named right after the comma does what the opening says, or is like that.",
+  "kind.o": "The opening has its own subject, or it is a fixed way of speaking.",
+  "kind.w1": "In an order the subject is “you,” and you are the one who wants to hear the owl.",
+  "kind.w2": "“The film” is the subject inside the opening.",
+  "kind.w3": "“Generally speaking” is a fixed way of speaking.",
+  "kind.w4": "“Her hands” are the subject inside the opening.",
+  "kind.w5": "“Judging by” is a fixed way of speaking.",
+  "kind.w6": "“The bridge” is the subject inside the opening.",
+  "kind.w7": "“Considering” works like a small joining word here.",
+  "kind.w8": "“His work” is the subject inside the opening.",
+  "kind.w9": "“To be honest” is a fixed way of speaking.",
+  "kind.w10": "“The sun” is the subject inside the opening.",
+  "kind.w11": "“According to” works like a small word, with no doer needed.",
+  "kind.w12": "“Weather” is the subject inside a fixed phrase.",
+  "kind.w13": "“Strictly speaking” is a fixed way of speaking.",
+  "kind.w14": "“Both arms” are the subject inside the opening.",
+  "kind.w15": "“To make a long story short” is a fixed way of speaking.",
+  "kind.w16": "“All things” is the subject inside a fixed phrase."
+ }
+}

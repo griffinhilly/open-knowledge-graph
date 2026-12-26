@@ -19,61 +19,86 @@ status: validated
 # Consequences and Moral Evaluation
 
 ## Core Idea
-Consequences—the outcomes and results of actions—play a central role in moral evaluation for many ethical frameworks. Whether an action is morally good often depends partly on what happens as a result: actions that relieve suffering are better, all else equal, than actions that cause suffering.
+Consequences are what comes of an act: who is helped or harmed, how much and for how long. Nearly every view of right and wrong gives them some weight. Some views say they are all that counts. Others add promises, rights or character. Luck plays a part, so what happened and what you could expect are two different things.
 
 ## How It's Best Learned
-Compare two scenarios: a lie told to save a life versus a lie that harms someone. The same action (lying) seems to differ morally based on consequences. Reflect on whether consequences are the only morally relevant factor or just one among others.
+You can do this alone or with any partner.
+
+1. Take a plan, and list everybody whom it touches.
+2. For each one, write one good and one bad result.
+3. Mark each result as “certain,” “likely” or “a guess.”
+4. Answer once by adding everything up. Answer again by asking who is worst off. Compare the two answers.
+5. Take a story and cover its ending. Was the choice sensible with what was known then?
+6. Look for a reason that is not about results, such as a promise or a right.
+
+If you get stuck, finish the sentence “and because of that ...” three times in a row.
 
 ## Common Misconceptions
-- Assuming consequences are the only thing that matters morally (many non-consequentialist theories accept that consequences matter, just not exclusively). - Thinking consequentialist evaluation is straightforward (determining all relevant consequences, especially long-term, is often impossible). - Confusing expected consequences with actual consequences (moral evaluation uses different standards depending on what the agent knew).
+- “Whoever counts results counts nothing else.” Most views count results and something more.
+- “It ended well, so it was a good choice.” It may have been luck.
+- “It ended badly, so somebody was careless.” Ask what could be known.
+- “Adding up results is easy.” You must first say what counts, and for whom.
+- “Judging by results means doing what is good for me.” Most consequentialists, and all utilitarians, count everybody.
 
 ## Questions
 
 ```yaml
-- question: "Two doctors each prescribe the same medication in good faith with the same information. One patient recovers; the other has an unforeseeable adverse reaction and dies. Did one doctor act more morally than the other?"
+- question: "Two cooks check every label. One tin was labeled wrong, and a guest falls ill. What differs between the two cooks?"
   type: multiple-choice
   options:
-    - "Yes — the doctor whose patient died acted less morally because their action caused harm"
-    - "No — both acted with the same intentions and knowledge; the divergence in outcomes is a matter of luck, not moral difference"
-    - "Yes — the doctor whose patient recovered acted more morally because good consequences validate the choice"
-    - "No — because consequences are irrelevant to the moral evaluation of medical decisions"
-  answer: 1
-  explanation: "This is the moral luck puzzle. When we evaluate agents (rather than outcomes), we hold them responsible for the consequences they could reasonably have anticipated — expected consequences — not the actual consequences that luck produced. Both doctors had identical epistemic situations. The difference in outcomes tells us something about the world but nothing different about the doctors. Option A conflates moral evaluation of the agent with evaluation of the outcome; option D goes too far in the other direction by dismissing consequences entirely."
+    - "how careful they were"
+    - "what they knew"
+    - "how it turned out"
+    - "what they wanted"
+  answer: 2
+  explanation: "Both cooks checked, both knew the same and both wanted a good meal. Only the outcome differs. Whether that should change how we judge them is debated under the name moral luck."
 
-- question: "A driver runs a red light and happens to make it across safely, with no harm done. How should this action be evaluated morally?"
+- question: "Which reason is about what could be expected, not about what happened?"
   type: multiple-choice
   options:
-    - "Morally permissible — the actual consequences were fine, and consequences are what matters"
-    - "Morally wrong — the expected consequences were bad, and agents are held responsible for what they could reasonably have anticipated"
-    - "Morally neutral — the action's status cannot be determined without knowing whether anyone was harmed"
-    - "Morally praiseworthy — risk-taking that turns out well demonstrates competence"
-  answer: 1
-  explanation: "Running a red light creates a predictable risk of serious harm — the driver could and should have anticipated bad consequences. The fact that no harm actually resulted is luck. Morally evaluating the agent means asking: what consequences could a reasonable person in this situation have anticipated? The answer here is: injury or death to other drivers or pedestrians. Option A is the standard consequentialist error of focusing only on actual outcomes; it would have to excuse reckless behavior whenever it luckily turns out well."
+    - "She knew that the ice was thin."
+    - "The boat sank, so it was wrong."
+    - "Nobody was hurt, so it was fine."
+    - "She had promised to stay on land."
+  answer: 0
+  explanation: "Thin ice is a risk that could be seen before. The sunken boat and the unhurt people use the ending. The reason about staying on land uses a promise."
 
-- question: "Two people can perform the identical action with identical intentions and knowledge, yet one suffers much worse consequences than the other — a phenomenon that creates pressure to focus moral evaluation on expected rather than actual consequences."
+- question: "Two people can make the same choice with the same knowledge and still get different results."
   type: true-false
   answer: true
-  explanation: "This is precisely the moral luck problem. When circumstances (luck, unforeseeable events) cause identical actions to produce wildly different outcomes, basing moral evaluation entirely on actual consequences means judging people for things they couldn't control. Focusing on expected consequences — what the agent could reasonably have anticipated — provides a more coherent basis for moral responsibility and avoids punishing or praising people simply for being unlucky or lucky."
+  explanation: "Two hikers ignore the same warning. One gets rain, the other sun. The difference is luck."
 
-- question: "Most ethical theories hold that the moral worth of an action is fully and exclusively determined by its consequences."
+- question: "Every view of right and wrong says that results are all that counts."
   type: true-false
   answer: false
-  explanation: "Only strict consequentialism (like classical utilitarianism) holds that consequences are the sole determinant of moral worth. Most other ethical frameworks — deontology, virtue ethics, contractualism — accept that consequences are relevant but not exclusively determinative. Even most people's moral intuitions suggest that some actions are wrong even when their consequences are good (a lie that saves a life still involves deception), and some actions are right even when their consequences are bad (keeping a promise to a dying friend at cost to yourself). Consequences are one morally relevant factor among several."
+  explanation: "Consequentialists say so. Others give results some weight and add duties, rights or character."
 
-- question: "Why is the distinction between expected consequences and actual consequences important in moral evaluation? What goes wrong if we ignore it?"
+- question: "Plan A saves 3 people 20 minutes each. Plan B saves 10 people 5 minutes each. Which plan wins if you add up minutes, and which if you count people?"
   type: short-answer
-  answer: "Actual consequences are often unknowable in advance and partly determined by chance. Holding agents responsible for actual consequences means judging them for outcomes they couldn't control — moral luck. When evaluating agents rather than outcomes, focusing on expected consequences (what a reasonable person in that situation could have anticipated) is fairer and more coherent. If we ignore this distinction, we end up praising reckless drivers who luckily cause no harm and punishing cautious doctors whose patients unexpectedly die, which severs the connection between moral responsibility and what the agent actually controlled."
-  explanation: "The distinction matters practically in law as well as ethics: negligence standards ask whether the defendant could have foreseen the harm, not just whether harm resulted. A doctor who followed best practice is not negligent when a patient unexpectedly dies; a driver who ran a red light is not absolved when they happen not to cause an accident. Moral responsibility tracks what was foreseeable and controllable, not merely what happened."
+  answer: "By minutes, plan A wins: 60 against 50. By people, plan B wins: 10 against 3."
+  explanation: "Both ways look only at results and still disagree. So whoever judges by results must also say what is counted."
 ```
 
 ## Explainer
 
-Suppose two doctors both prescribe the same medication in good faith. One patient recovers; the other has an unforeseeable adverse reaction and dies. Did one doctor act more morally than the other? Most people's intuition: no — both acted the same way, with the same intentions and the same epistemic situation. Yet the consequences diverged radically. This puzzle is at the heart of why consequences matter in moral evaluation — and why they're not the only thing that matters.
+A town has money for one new bus line. Line A saves 3 people 20 minutes each. Line B saves 10 people 5 minutes each. Which is better?
 
-**Consequences** are the outcomes and effects that an action produces in the world: who is helped or harmed, by how much, for how long, and with what downstream effects. Nearly every moral framework grants that consequences are *relevant* to moral evaluation. What varies is how much weight to give them relative to other factors. A framework like utilitarianism says consequences are *all* that matters — an action is right if and only if it produces the best overall consequences. But most people also believe that some actions are wrong even when their consequences are good (a lie that saves a life still involves deception), and some actions are right even when their consequences are bad (keeping a promise to a dying friend even when breaking it would cause no harm). This suggests consequences are one morally relevant factor among several, not the only one.
+You are now asking about **consequences**, which means what comes of a choice: for whom, how much and for how long.
 
-The **distinction between expected and actual consequences** is practically important. Actual consequences are what actually happens as a result of your action — often unknowable in advance and partly dependent on luck. **Expected consequences** are what a reasonable person in your situation could have anticipated. When we morally evaluate an agent (rather than an outcome), we typically hold them responsible for expected rather than actual consequences. The doctor who couldn't have known about the adverse reaction is not guilty of negligence. But the driver who ran a red light and happened to reach the other side safely is not morally innocent — the expected consequences were bad even if the actual consequences were fine. This distinction matters enormously in ethics because it separates moral luck (what accidentally happened) from moral responsibility (what the agent was accountable for given what they knew or should have known).
+Try it from start to end. First add up the minutes. For A, 3 times 20 is 60. For B, 10 times 5 is 50. So A wins. Now count the people instead: 10 against 3. So B wins. Last, ask who has the hardest way now. Suppose that person lives on line A. Then A wins.
 
-A third layer: even when everyone agrees that consequences matter, there is deep disagreement about *which* consequences to count, *whose* consequences to count, and over *what time frame*. Should you count only the direct effects on identifiable people, or long-term systemic effects on institutions and norms? Should you count the preferences of animals and future people equally with present humans? Should you discount consequences that are probabilistic or distant? These questions have no easy answers, and different approaches to them produce different moral verdicts for the same action. Recognizing that "consequences matter" is a starting point, not a conclusion — it opens a set of further questions about measurement, scope, and priority.
+All three ways of counting are about results, and they do not agree. So whoever judges by results must say what counts and how it is put together.
+
+The view that results are what decides in the end is called **consequentialism**. Its best known kind, **utilitarianism**, adds up the good for everybody alike. Its holders ask: what else could matter more than how people fare?
+
+Others answer that results matter, but so do promises, rights and character. You may not use one person only as a tool, even for a good sum.
+
+This argument is old. In ancient China, the Mohists wanted equal concern for all and asked what benefits everybody. Confucians answered that care rightly begins with those close to you.
+
+There is one more difference. What did happen is called the **actual consequences**. What could be expected beforehand is called the **expected consequences**.
+
+Two hikers ignore the same storm warning. One has sun. Did that hiker choose better? Many say no: judge a choice by what could be known then. Others say that the result still leaves something to answer for. Thinkers call this puzzle **moral luck**.
+
+Nobody can see all the far results. So many who judge by results keep to tested rules in daily life, such as telling the truth.
 
 

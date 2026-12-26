@@ -1,0 +1,679 @@
+{
+ "topic": "linking-verb-subject-complement-agreement",
+ "learner": "self",
+ "understand": {
+  "link": "a verb such as is, became, seems, turned links the subject with a word that tells what it is or is like",
+  "agree": "the verb goes with the subject, not with what comes after: Our main problem is the holes; The holes are our main problem",
+  "turn": "turn the sentence round, and the verb may change: Apples are my lunch; My lunch is apples",
+  "two": "many verbs have two lives: The milk turned sour (it was sour then); She turned the key (she did something to it)",
+  "test": "test: put “was” in the place of the verb: the milk was sour works; she was the key does not",
+  "smooth": "if the right version sounds bumpy, build it anew: The holes cause most of the trouble"
+ },
+ "can": {
+  "agree": {
+   "claim": "produce",
+   "does": "chooses the verb by the subject when both sides differ in number"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a name, a description and an object after the same verb"
+  },
+  "equals": {
+   "claim": "transfer",
+   "does": "writes a poem of equals and keeps the verbs right"
+  },
+  "lives": {
+   "claim": "explain",
+   "does": "shows two lives of a verb and explains the test"
+  }
+ },
+ "errors": {
+  "goes-with-what-follows": {
+   "looks": "lets the verb go with the word after it",
+   "suggests": "that word stands right beside the verb",
+   "next": "cover all that comes after the gap"
+  },
+  "name-or-quality": {
+   "looks": "mixes up what it is and what it is like",
+   "suggests": "both tell about the subject",
+   "next": "can you put a or the before it? then it names"
+  },
+  "misses-the-link": {
+   "looks": "does not see the link",
+   "suggests": "may know this verb as an action",
+   "next": "put was in its place: is it still true?"
+  },
+  "takes-an-object-for-a-link": {
+   "looks": "sees a link where something is done to an object",
+   "suggests": "may know this verb as a link",
+   "next": "put was in its place: she was the key?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-sides-one-verb",
+   "can": "agree",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "agree",
+    "groups": {
+     "i": "singular: is",
+     "a": "plural: are"
+    },
+    "items": [
+     {
+      "t": "My favorite lunch ___ cold apples.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Our main problem ___ the holes in the roof.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Her only company ___ two goats.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "The cause of the delays ___ two cows on the road.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "___ the best part of the feast the songs?",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "I think the first prize ___ free tickets for the zoo.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Because his great love ___ old clocks, he is never late.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "The noise that keeps us awake ___ frogs.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Without a doubt, the biggest danger for the boat ___ the rocks.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "The only light in the hall ___ two candles, so watch your step.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Ask her why the town’s pride ___ its seven bridges.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "The answer to both questions ___ the numbers on the door.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Our team’s strength, everybody says, ___ its fast runners.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "The secret of her soup ___ three kinds of onions.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "For my uncle the best gift ___ warm socks.",
+      "g": "i",
+      "e": {
+       "a": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Cold apples ___ my favorite lunch.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "The holes in the roof ___ our main problem.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Two goats ___ her only company.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Two cows on the road ___ the cause of the delay.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "___ the songs the best part of the feast?",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "I think free tickets for the zoo ___ the first prize.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Because old clocks ___ his great love, he is never late.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "The frogs that live in the pond ___ the noise you hear.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Without a doubt, the rocks near the harbor ___ the biggest danger.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "The two candles ___ the only light in the hall, so watch your step.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Ask her why seven bridges ___ the pride of the town.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "The numbers on the door ___ the answer to both questions.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "The fast runners, everybody says, ___ our team’s strength.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "Three kinds of onions ___ the secret of her soup.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     },
+     {
+      "t": "For my uncle warm socks ___ the best gift.",
+      "g": "a",
+      "e": {
+       "i": "goes-with-what-follows"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "name-quality-or-object",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "n": "predicate noun: it names the subject",
+     "q": "predicate adjective: it describes the subject",
+     "o": "direct object: it receives the action"
+    },
+    "items": [
+     {
+      "t": "The old barn became A THEATER.",
+      "g": "n",
+      "e": {
+       "q": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "Is your aunt THE CAPTAIN?",
+      "g": "n",
+      "e": {
+       "q": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "The two of them remained FRIENDS, even after the match.",
+      "g": "n",
+      "e": {
+       "q": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "The little bump turned out to be A MOLE.",
+      "g": "n",
+      "e": {
+       "q": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "Since whales are MAMMALS, they need air.",
+      "g": "n",
+      "e": {
+       "q": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "The stranger proved to be HER COUSIN.",
+      "g": "n",
+      "e": {
+       "q": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "Do not become A PIRATE.",
+      "g": "n",
+      "e": {
+       "q": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "What a surprise: the winner is A GIRL FROM PERU!",
+      "g": "n",
+      "e": {
+       "q": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "For years the island stayed A SECRET.",
+      "g": "n",
+      "e": {
+       "q": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "My neighbor was once A DANCER.",
+      "g": "n",
+      "e": {
+       "q": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "The milk turned SOUR.",
+      "g": "q",
+      "e": {
+       "n": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "Does the soup taste SALTY?",
+      "g": "q",
+      "e": {
+       "n": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "The road got WIDER, and we drove on.",
+      "g": "q",
+      "e": {
+       "n": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "The rumor turned out to be TRUE.",
+      "g": "q",
+      "e": {
+       "n": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "Since the well ran DRY, we carry water.",
+      "g": "q",
+      "e": {
+       "n": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "The plan proved USELESS.",
+      "g": "q",
+      "e": {
+       "n": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "Do not look so SLEEPY.",
+      "g": "q",
+      "e": {
+       "n": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "What a surprise: the bell sounds CRACKED!",
+      "g": "q",
+      "e": {
+       "n": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "For a minute the crowd went SILENT.",
+      "g": "q",
+      "e": {
+       "n": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "The attic feels DAMP.",
+      "g": "q",
+      "e": {
+       "n": "name-or-quality",
+       "o": "misses-the-link"
+      }
+     },
+     {
+      "t": "She turned THE KEY.",
+      "g": "o",
+      "e": {
+       "n": "takes-an-object-for-a-link",
+       "q": "takes-an-object-for-a-link"
+      }
+     },
+     {
+      "t": "Did the guard smell THE SMOKE?",
+      "g": "o",
+      "e": {
+       "n": "takes-an-object-for-a-link",
+       "q": "takes-an-object-for-a-link"
+      }
+     },
+     {
+      "t": "The dog got A BONE, and he ran off.",
+      "g": "o",
+      "e": {
+       "n": "takes-an-object-for-a-link",
+       "q": "takes-an-object-for-a-link"
+      }
+     },
+     {
+      "t": "My cousin wants to keep BEES.",
+      "g": "o",
+      "e": {
+       "n": "takes-an-object-for-a-link",
+       "q": "takes-an-object-for-a-link"
+      }
+     },
+     {
+      "t": "Since my aunt runs A BAKERY, we eat well.",
+      "g": "o",
+      "e": {
+       "n": "takes-an-object-for-a-link",
+       "q": "takes-an-object-for-a-link"
+      }
+     },
+     {
+      "t": "The lawyer proved HER POINT.",
+      "g": "o",
+      "e": {
+       "n": "takes-an-object-for-a-link",
+       "q": "takes-an-object-for-a-link"
+      }
+     },
+     {
+      "t": "Do not sound THE ALARM.",
+      "g": "o",
+      "e": {
+       "n": "takes-an-object-for-a-link",
+       "q": "takes-an-object-for-a-link"
+      }
+     },
+     {
+      "t": "What a surprise: the cat caught A MOLE!",
+      "g": "o",
+      "e": {
+       "n": "takes-an-object-for-a-link",
+       "q": "takes-an-object-for-a-link"
+      }
+     },
+     {
+      "t": "For an hour he felt THE ROPE in his hand.",
+      "g": "o",
+      "e": {
+       "n": "takes-an-object-for-a-link",
+       "q": "takes-an-object-for-a-link"
+      }
+     },
+     {
+      "t": "My neighbor felt A DROP OF RAIN.",
+      "g": "o",
+      "e": {
+       "n": "takes-an-object-for-a-link",
+       "q": "takes-an-object-for-a-link"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "my-lunch-is-the-moon",
+   "can": "equals",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a street in summer",
+      "x": "The street is a frying pan. The windows are eyes. My shoes are two boats."
+     },
+     {
+      "t": "a grandmother or an old neighbor",
+      "x": "Her pockets are a shop. Her laugh is three bells. Her house is spoons and radios."
+     },
+     {
+      "t": "the sea at night",
+      "x": "The sea is a thousand hands. The boats are its rings. Its voice is stones."
+     },
+     {
+      "t": "a bus full of people",
+      "x": "The bus is a whale. We are its fish. Its breath is wet coats."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write a poem of equals about {t}",
+   "ask": "six to eight lines; each one says that something is something else; use “is” or “are”, and once “became” or “seems” | let one side be one thing and the other side many, in at least three lines | example: “{x}” | check each verb: cover all that comes after it; does it fit what stands before? | turn one line round so that it begins with the other side: what happens to the verb, and to the picture? | read it aloud, or copy it out large",
+   "watch": [
+    {
+     "see": "the verb goes with the second half",
+     "means": "the ear follows the nearest word",
+     "next": "cover the second half and read again"
+    },
+    {
+     "see": "all lines begin with the same word",
+     "means": "a drumbeat, perhaps wanted",
+     "next": "turn two of them round"
+    },
+    {
+     "see": "writes “like” in each line",
+     "means": "then it is a comparison; also fine",
+     "next": "take “like” out once: which is stronger?"
+    },
+    {
+     "see": "a line sounds bumpy with one side many",
+     "means": "the rule is kept, the ear is not pleased",
+     "next": "use “became”, “seems” or “needs”, or turn it round"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "five-verbs-two-lives",
+   "can": "lives",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "turn",
+      "a": "The leaves turned red.",
+      "b": "Ana turned the page."
+     },
+     {
+      "v": "grow",
+      "a": "The sky grew dark.",
+      "b": "My uncle grows beans."
+     },
+     {
+      "v": "sound",
+      "a": "The plan sounds good.",
+      "b": "The guard sounded the horn."
+     },
+     {
+      "v": "prove",
+      "a": "The rope proved too short.",
+      "b": "Noor proved her claim."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a verb with two lives: “{v}”",
+   "ask": "two sentences: 1 “{a}” 2 “{b}” | try the test: put “was” or “were” in the place of the verb; which sentence keeps its sense? | explain why the test works: what does the verb do in 1, what in 2? | test the test: does it fail for “He looked well” or “She stayed at home”? what would you add to it? | write two sentences of your own for “keep”, “get” and “run”, one for each life | make a question for a partner, or for yourself tomorrow: a sentence in which one cannot tell at first",
+   "watch": [
+    {
+     "see": "the test fits both",
+     "means": "“was” can also stand for a new event",
+     "next": "ask: does it still speak of the same thing?"
+    },
+    {
+     "see": "explains it with “is an action”, “is no action”",
+     "means": "“growing dark” is an event as well",
+     "next": "say: it tells what the subject becomes"
+    },
+    {
+     "see": "“She stayed at home” puzzles",
+     "means": "“at home” tells where, not what she is like; books sort it in different ways",
+     "next": "note it as an open case"
+    },
+    {
+     "see": "finds a third life",
+     "means": "such as “run a race”, “run a shop”, “run dry”",
+     "next": "give it a line of its own"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what we need is or are": "both are found; not scored",
+  "it is I or it is me": "both are English; not scored",
+  "there is or there are": "another page",
+  "looked angry or angrily": "adjectives-and-adverbs-distinction"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Subject_complement"
+ ],
+ "lines": {
+  "agree": "the subject and its complement differ in number: which verb agrees?",
+  "agree.i": "the subject is singular; the plural complement does not count",
+  "agree.a": "the subject is plural; the singular complement does not count",
+  "kind": "look at the words in capitals: what is their job after the verb?",
+  "kind.n": "a linking verb; the words tell what the subject is",
+  "kind.q": "a linking verb; the words tell what the subject is like",
+  "kind.o": "an action verb; the words tell what the action is done to"
+ }
+}

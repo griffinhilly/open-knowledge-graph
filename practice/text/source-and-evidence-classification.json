@@ -1,0 +1,200 @@
+{
+ "title": "Sources and evidence",
+ "intro": "You are learning the kinds of traces that the past leaves. You also learn when a source is primary or secondary for your question.",
+ "errors": {
+  "looks-at-the-material": {
+   "means": "You may be going by what the thing is made of. One thing can carry several kinds of trace.",
+   "next": "Ask what you are reading from it: words, shape, picture, voice or nature?"
+  },
+  "old-means-primary": {
+   "means": "A source can be old and still be made long after the time you ask about.",
+   "next": "Is it from the time that the question is about?"
+  },
+  "new-means-secondary": {
+   "means": "A book or film of any age is primary for a question about its own time.",
+   "next": "Which time does the question ask about?"
+  },
+  "about-means-from": {
+   "means": "A later account is about that time. It does not come from it.",
+   "next": "When was it made, and could its maker have been there?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "five-kinds-of-traces": {
+   "title": "Five kinds of traces",
+   "about": "This checks that you can sort traces, things left from the past, by kind."
+  },
+  "primary-or-secondary-here": {
+   "title": "Primary or secondary?",
+   "about": "This checks that you can say what a source is for one given question."
+  },
+  "one-question-four-kinds": {
+   "title": "One question, many kinds",
+   "materials": "paper and pencil",
+   "setup": "The question:\n“{q}”",
+   "say": "Make a table with five columns: written, made thing, picture, spoken memory and nature.\nWrite one source for each kind that could help. You need not fill every column.\nBeside each, note what it can show and what it cannot show.\nNow compare:\n{a}\nWhat stays dark?\n{m}\nIf you could have only two of them, choose two that do not depend on each other. Say why.",
+   "watch": [
+    {
+     "see": "If you wrote down the internet as a source:",
+     "means": "The internet is only the place where you found it.",
+     "next": "Ask who made it, when and from what."
+    },
+    {
+     "see": "If you put written sources first in every case:",
+     "means": "This may be habit.",
+     "next": "Ask whose voice is missing in the papers."
+    },
+    {
+     "see": "If you chose two that copy from each other:",
+     "means": "Two copies count as only one source.",
+     "next": "Ask where each one knows it from."
+    },
+    {
+     "see": "If you found a source that is not in the list:",
+     "means": "It counts if it is from the time or explains it.",
+     "next": "Add what it cannot show."
+    }
+   ],
+   "values": {
+    "how did ordinary farmers live in an English village about 1450?": "How did ordinary farmers live in an English village about 1450?",
+    "court rolls: who rented, died, was fined, but only what the lord wanted noted; pots, tools and house floors: daily life, but no names or thoughts; bones: food and illness; church paintings: how others saw them": "1. Court rolls show who rented, died or was fined, but only what the lord wanted noted.\n2. Pots, tools and house floors show daily life, but no names or thoughts.\n3. Bones show food and illness.\n4. Church paintings show how others saw the farmers.",
+    "letters in their own hand are rare; most could not write": "Letters in their own hand are rare, since most could not write.",
+    "what was the empire of Mali like about 1330?": "What was the empire of Mali like about 1330?",
+    "Arabic writers of that century: names and trade, seen by visitors or at second hand; songs of the griots: how people of Mali remember it, shaped by many tellings; digs: houses and goods": "1. Arabic writers of that century give names and trade, seen by visitors or heard from others.\n2. Songs of the griots, or singers, show how people of Mali remember it, shaped by many tellings.\n3. Digs show houses and goods.",
+    "texts by people from Mali of that century are scarce": "Texts by people from Mali of that century are scarce.",
+    "what did children play here a hundred years ago?": "What did children play here a hundred years ago?",
+    "marbles and dolls in museums, mostly of richer homes; photos, often posed; interviews recorded long ago; school rules that forbid certain games": "1. Museums hold marbles and dolls, mostly from richer homes.\n2. Photos show children, who were often posed.\n3. Interviews recorded long ago tell of games.\n4. School rules forbid certain games.",
+    "games that need no things leave hardly a trace": "Games that need no things leave hardly a trace.",
+    "did a great wave hit this coast before anybody here wrote?": "Did a great wave hit this coast before anybody here wrote?",
+    "sand layers in the ground; drowned trees with their rings; stories handed down; reports from the other side of the ocean": "1. Sand layers in the ground.\n2. Drowned trees with their rings.\n3. Stories handed down.\n4. Reports from the other side of the ocean.",
+    "what people felt that night, except in the stories": "What people felt that night stays dark, except in the stories."
+   }
+  },
+  "what-will-be-left-of-this-room": {
+   "title": "What will be left?",
+   "materials": "paper and pencil",
+   "setup": "Think of {r} that nobody opens again for 500 years.",
+   "say": "Draw two columns: “likely left” and “likely gone”.\nNow compare. Left:\n“{l}”\nGone:\n“{g}”\nPlay the historian of the year 2526. Write three sentences only from what is left.\nWhich mistake might that historian make? For example, the historian {w}.\nWhich one thing would you put there on purpose, so that they understand it better?\nLast: which real group of people is known to us mainly by the first column?",
+   "watch": [
+    {
+     "see": "If you put phones and drives under “likely left”:",
+     "means": "The case may last, but reading it is another matter.",
+     "next": "Ask what one would need to read it."
+    },
+    {
+     "see": "If your historian of 2526 guesses everything right:",
+     "means": "You know too much.",
+     "next": "Cross out every sentence that no thing in the first column shows."
+    },
+    {
+     "see": "If you named people who did not write, or whose papers were burned:",
+     "means": "You are right that what is left is no fair sample.",
+     "next": "Ask what could make up for it."
+    }
+   ],
+   "values": {
+    "a kitchen": "a kitchen",
+    "a classroom": "a classroom",
+    "a workshop": "a workshop",
+    "a bus": "a bus",
+    "spoons, broken plates, tiles, glass": "spoons, broken plates, tiles and glass",
+    "food, wooden boards, paper lists, voices": "food, wooden boards, paper lists and voices",
+    "thinks that the row of magnets on the refrigerator was used for prayer": "might think that the row of magnets on the refrigerator was used for prayer",
+    "metal legs of chairs, glass, ceramic tiles, plastic pens": "metal legs of chairs, glass, ceramic tiles and plastic pens",
+    "paper, chalk marks, noise, jokes": "paper, chalk marks, noise and jokes",
+    "thinks that everybody had to sit all day without talking": "might think that everybody had to sit all day without talking",
+    "steel tools, screws, glass jars": "steel tools, screws and glass jars",
+    "wooden handles, drawings, the knowledge how to use the tools": "wooden handles, drawings and the knowledge of how to use the tools",
+    "thinks that the pegboard was a map": "might think that the pegboard was a map",
+    "metal frame, window glass, rubber parts": "metal frame, window glass and rubber parts",
+    "tickets, seats, the reason why people were on their way": "tickets, seats and the reason why people were on their way",
+    "thinks that people lived in it": "might think that people lived in it"
+   }
+  }
+ },
+ "lines": {
+  "kind": "Which kind of trace is it, going by what it can tell here? Tap one. Then tap the check mark.",
+  "kind.w": "People wrote it down. So it is a written source.",
+  "kind.o": "People made it and its form tells. So it is a made thing.",
+  "kind.p": "It shows something to the eye. So it is a picture.",
+  "kind.s": "It is told from memory. So it is spoken memory.",
+  "kind.n": "Nature left it or keeps it. So it is a mark in nature.",
+  "kind.r1": "We read what the soldier's words say. So it is a written source.",
+  "kind.r2": "The law speaks through its words. So it is a written source.",
+  "kind.r3": "The entries are a written record. So it is a written source.",
+  "kind.r4": "Marks for goods and numbers count as writing. So it is a written source.",
+  "kind.r5": "The daily notes tell the story. So it is a written source.",
+  "kind.r6": "The words are what counts here. So it is a written source.",
+  "kind.r7": "Even a gap belongs to what was written. So it is a written source.",
+  "kind.r8": "Writing need not be on paper. So it is a written source.",
+  "kind.r9": "Its shape and wear show how it was used. So it is a made thing.",
+  "kind.r10": "The building itself tells here. So it is a made thing.",
+  "kind.r11": "A tool tells about work. So it is a made thing.",
+  "kind.r12": "The beads themselves show trade and wealth. So it is a made thing.",
+  "kind.r13": "Remains of a house were made by people. So it is a made thing.",
+  "kind.r14": "The mending shows how precious it was. So it is a made thing.",
+  "kind.r15": "Here the metal counts and not the writing. So it is a made thing.",
+  "kind.r16": "The key is an object left from a lost door. So it is a made thing.",
+  "kind.r17": "It shows how somebody wanted a harvest to look. So it is a picture.",
+  "kind.r18": "It shows one moment from one place. So it is a picture.",
+  "kind.r19": "A carved scene shows something even in stone. So it is a picture.",
+  "kind.r20": "A drawn map shows how the world was seen. So it is a picture.",
+  "kind.r21": "Moving images show what was seen. So it is a picture.",
+  "kind.r22": "The drawing shows what the child found important. So it is a picture.",
+  "kind.r23": "The drawing carries the message. So it is a picture.",
+  "kind.r24": "It shows how the king wanted to be seen. So it is a picture.",
+  "kind.r25": "The voice and memory tell, though a machine kept them. So it is spoken memory.",
+  "kind.r26": "The song is handed on by voice. So it is spoken memory.",
+  "kind.r27": "Living memory tells about that winter. So it is spoken memory.",
+  "kind.r28": "The story is told from one generation to the next. So it is spoken memory.",
+  "kind.r29": "Somebody who was there tells it. So it is spoken memory.",
+  "kind.r30": "The nurse is asked and tells. So it is spoken memory.",
+  "kind.r31": "The rhyme is learned by ear and passed on by voice. So it is spoken memory.",
+  "kind.r32": "Three people tell what they remember. So it is spoken memory.",
+  "kind.r33": "Nobody put it there on purpose, and it shows which plants grew. So it is a mark in nature.",
+  "kind.r34": "The rings show good and bad years. So it is a mark in nature.",
+  "kind.r35": "The sea laid this layer. So it is a mark in nature.",
+  "kind.r36": "Nature kept the date of the ash. So it is a mark in nature.",
+  "kind.r37": "The body keeps what no letter tells. So it is a mark in nature.",
+  "kind.r38": "Plant remains show what was eaten or grown. So it is a mark in nature.",
+  "kind.r39": "An animal left these marks. So it is a mark in nature.",
+  "kind.r40": "The drowned trees show that the land sank. So it is a mark in nature.",
+  "role": "For this question, is the source primary (from the time or people you ask about) or secondary (made later about them)? Tap one. Then tap the check mark.",
+  "role.pri": "It comes from the time or people asked about. So it is primary here.",
+  "role.sec": "It was made later about them. So it is secondary here.",
+  "role.r1": "It was made in the time you ask about. So it is primary here.",
+  "role.r2": "Gibbon wrote 1,300 years later, from other sources. So it is secondary here.",
+  "role.r3": "The movie is itself what you ask about. So it is primary here.",
+  "role.r4": "It was made about the Romans long after their time. So it is secondary here.",
+  "role.r5": "The writer collected what people in Cairo remembered. So it is primary here.",
+  "role.r6": "The schoolbook draws on older reports. So it is secondary here.",
+  "role.r7": "The schoolbook itself is what you study. So it is primary here.",
+  "role.r8": "The report was made there and then. So it is primary here.",
+  "role.r9": "The article works out the date later from traces. So it is secondary here.",
+  "role.r10": "Now the article itself shows how they argue. So it is primary here.",
+  "role.r11": "The people concerned kept this roll at the time. So it is primary here.",
+  "role.r12": "The history was written 490 years too late to see it. So it is secondary here.",
+  "role.r13": "The history comes from the very people you ask about. So it is primary here.",
+  "role.r14": "The photo was taken at the moment itself. So it is primary here.",
+  "role.r15": "The painting was made later from another source. So it is secondary here.",
+  "role.r16": "These are the nurse's own words from the time. So it is primary here.",
+  "role.r17": "The novel was made up later, however well it is told. So it is secondary here.",
+  "role.r18": "You ask about her memory and the interview holds it. So it is primary here.",
+  "role.r19": "The paper is false about Constantine but shows what the forger wanted. So it is primary here.",
+  "role.r20": "The count was made at the time for this purpose. So it is primary here.",
+  "role.r21": "The book took its numbers from elsewhere. So it is secondary here.",
+  "role.r22": "One of the travelers you ask about is speaking. So it is primary here.",
+  "role.r23": "The plants themselves left this pollen at that time. So it is primary here.",
+  "role.r24": "The website was put together from older sources. So it is secondary here.",
+  "role.r25": "The model shows what researchers of 1964 had worked out. So it is secondary here.",
+  "role.r26": "The engineer worked from plans and photos long after. So it is secondary here.",
+  "role.r27": "The play was written a hundred years after the council. So it is secondary here.",
+  "role.r28": "The book was put together long after from older sources. So it is secondary here.",
+  "role.r29": "The handbook was written 370 years too late. So it is secondary here.",
+  "role.r30": "The painter could not have seen the fire. So it is secondary here."
+ }
+}

@@ -1,0 +1,788 @@
+{
+ "topic": "cooking-dried-beans-and-legumes",
+ "learner": "self",
+ "understand": {
+  "poison": "dry kidney beans, red or white (cannellini), hold a natural poison (a lectin): soak them at least 5 hours, throw that water away, boil them hard in fresh water for 30 minutes (FDA), only then simmer until soft; never cook them from raw in a slow cooker: it does not get hot enough; as few as four or five raw beans can make a person very sick; canned beans are already cooked; after the boil they simmer on the stove, not in a slow cooker (FDA: no slow cooker for these beans or dishes with them)",
+  "order": "soak, pour the water away, fresh water, hard boil, then simmer until soft; acid foods such as tomatoes come late",
+  "which": "lentils and split peas need no soaking; chickpeas and beans gain from it",
+  "salt": "salt early does not make beans tough; acid and very hard water slow the softening",
+  "age": "old beans take longer, some never soften"
+ },
+ "can": {
+  "poison": {
+   "claim": "recognize",
+   "does": "tells a safe pot of beans from an unsafe one"
+  },
+  "why": {
+   "claim": "transfer",
+   "does": "finds the reason why beans came out as they did"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans a bean meal backward from the time of the meal"
+  },
+  "stop": {
+   "claim": "explain",
+   "does": "explains to somebody why a bean recipe is dangerous and mends it"
+  }
+ },
+ "errors": {
+  "skips-the-boil": {
+   "looks": "thinks that soaking or slow heat is enough",
+   "suggests": "may think that soft means safe",
+   "next": "ask: when did the pot boil hard, and for how long?"
+  },
+  "heat-mends-all": {
+   "looks": "thinks that cooking again saves old beans",
+   "suggests": "may think only of living germs",
+   "next": "ask: how long was it warm? some germs leave a poison that stays"
+  },
+  "sees-danger-everywhere": {
+   "looks": "calls a safe pot unsafe",
+   "suggests": "may carry the rule for dry kidney beans over to canned beans or lentils",
+   "next": "ask: dry or canned? which bean? did it boil hard?"
+  },
+  "misses-the-acid": {
+   "looks": "does not see the acid",
+   "suggests": "may think of taste only",
+   "next": "taste words help: what in this pot is sour?"
+  },
+  "misses-the-start": {
+   "looks": "overlooks soaking, age or heat",
+   "suggests": "may look at the last step only",
+   "next": "go back to the dry bean and tell its day from the start"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "safe-pot",
+   "can": "poison",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "poison",
+    "groups": {
+     "y": "yes",
+     "n": "no, the poison may still be there",
+     "c": "no, it stood warm too long"
+    },
+    "items": [
+     {
+      "t": "Red kidney beans: soaked overnight, drained, 30 minutes of hard boil in fresh water, then simmered soft.",
+      "g": "y",
+      "e": {
+       "n": "sees-danger-everywhere",
+       "c": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Canned kidney beans, rinsed, warmed in a slow cooker with corn.",
+      "g": "y",
+      "e": {
+       "n": "sees-danger-everywhere",
+       "c": "sees-danger-everywhere"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "White cannellini beans: soaked 10 hours, new water, hard boil 35 minutes, then an hour of simmering until soft.",
+      "g": "y",
+      "e": {
+       "n": "sees-danger-everywhere",
+       "c": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Canned white beans, cold, in a salad.",
+      "g": "y",
+      "e": {
+       "n": "sees-danger-everywhere",
+       "c": "sees-danger-everywhere"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Red lentils, boiled and simmered until they fall apart.",
+      "g": "y",
+      "e": {
+       "n": "sees-danger-everywhere",
+       "c": "sees-danger-everywhere"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Bean dip made from a can, straight from the refrigerator.",
+      "g": "y",
+      "e": {
+       "n": "sees-danger-everywhere",
+       "c": "sees-danger-everywhere"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Kidney beans: soaked 6 hours, drained, boiled hard for 30 minutes, frozen, warmed to 165°F.",
+      "g": "y",
+      "e": {
+       "n": "sees-danger-everywhere",
+       "c": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Black beans: soaked, drained, boiled hard in fresh water, simmered until soft all through.",
+      "g": "y",
+      "e": {
+       "n": "sees-danger-everywhere",
+       "c": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Chili with two cans of kidney beans, simmered 20 minutes.",
+      "g": "y",
+      "e": {
+       "n": "sees-danger-everywhere",
+       "c": "sees-danger-everywhere"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Split pea soup, boiled, then simmered to a cream.",
+      "g": "y",
+      "e": {
+       "n": "sees-danger-everywhere",
+       "c": "sees-danger-everywhere"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Canned chickpeas, roasted in the oven.",
+      "g": "y",
+      "e": {
+       "n": "sees-danger-everywhere",
+       "c": "sees-danger-everywhere"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Dry red kidney beans and water, eight hours in a slow cooker on low.",
+      "g": "n",
+      "e": {
+       "y": "skips-the-boil",
+       "c": "skips-the-boil"
+      }
+     },
+     {
+      "t": "Kidney beans: soaked overnight, then simmered at 175°F, never boiling.",
+      "g": "n",
+      "e": {
+       "y": "skips-the-boil",
+       "c": "skips-the-boil"
+      }
+     },
+     {
+      "t": "Kidney beans, soaked 12 hours, tossed raw into a salad.",
+      "g": "n",
+      "e": {
+       "y": "skips-the-boil",
+       "c": "skips-the-boil"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Dry cannellini beans, slow cooker on high from the start.",
+      "g": "n",
+      "e": {
+       "y": "skips-the-boil",
+       "c": "skips-the-boil"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Kidney beans: 5 minutes of boiling, still firm, stirred into rice.",
+      "g": "n",
+      "e": {
+       "y": "skips-the-boil",
+       "c": "skips-the-boil"
+      }
+     },
+     {
+      "t": "Red kidney beans, soaked, cooked in a casserole in a low oven, 165°F in the middle.",
+      "g": "n",
+      "e": {
+       "y": "skips-the-boil",
+       "c": "skips-the-boil"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Chili with soaked kidney beans, slow cooker, soft after ten hours.",
+      "g": "n",
+      "e": {
+       "y": "skips-the-boil",
+       "c": "skips-the-boil"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Kidney beans: the quick soak of 2 minutes of boiling and one hour of rest, then slow cooker.",
+      "g": "n",
+      "e": {
+       "y": "skips-the-boil",
+       "c": "skips-the-boil"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Sprouted red kidney beans, eaten raw.",
+      "g": "n",
+      "e": {
+       "y": "skips-the-boil",
+       "c": "skips-the-boil"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Dry kidney beans, soaked 1 hour, boiled 8 minutes, sampled for softness.",
+      "g": "n",
+      "e": {
+       "y": "skips-the-boil",
+       "c": "skips-the-boil"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Dry kidney beans and water, a day in a rice cooker on its keep-warm setting.",
+      "g": "n",
+      "e": {
+       "y": "skips-the-boil",
+       "c": "skips-the-boil"
+      }
+     },
+     {
+      "t": "Well-cooked black beans, on the stove with the heat off since last night.",
+      "g": "c",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Kidney beans, boiled hard for 30 minutes yesterday noon, never put into the cold.",
+      "g": "c",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Bean stew from a warm car, three hours on the road.",
+      "g": "c",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Lentil soup: cooked at noon, on the counter until eight in the evening.",
+      "g": "c",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Refried beans, on a party table from 5:00 to 9:00.",
+      "g": "c",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Chickpea curry, four hours on the counter, boiled again.",
+      "g": "c",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Canned beans, opened at breakfast, left open on the table until supper.",
+      "g": "c",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Bean salad at a picnic at 95°F, two hours in the bowl.",
+      "g": "c",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "wrong-group"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Bean soup, left all night to cool in the big pot.",
+      "g": "c",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "Baked beans, half a day in a lunch bag, no ice.",
+      "g": "c",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "wrong-group"
+      }
+     },
+     {
+      "t": "White bean dip, out since the afternoon, stirred with fresh lemon.",
+      "g": "c",
+      "e": {
+       "y": "heat-mends-all",
+       "n": "wrong-group"
+      },
+      "w": "w16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-so-hard",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "groups": {
+     "a": "acid came too early",
+     "s": "the beans did not get enough water or time first",
+     "b": "the pot boiled wildly to the end"
+    },
+    "items": [
+     {
+      "t": "Black beans, soaked 10 hours, simmered 2 hours with canned tomatoes from the start: still firm.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-acid",
+       "b": "misses-the-acid"
+      }
+     },
+     {
+      "t": "White beans with the juice of two lemons in the water: chalky after 90 minutes.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-acid",
+       "b": "misses-the-acid"
+      }
+     },
+     {
+      "t": "Chickpeas, soaked overnight, cooked in a sour tamarind broth: hard.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-acid",
+       "b": "misses-the-acid"
+      }
+     },
+     {
+      "t": "Two pots, same beans, same time. Pot A has vinegar in it and is firm; pot B is soft.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-acid",
+       "b": "misses-the-acid"
+      }
+     },
+     {
+      "t": "Bean stew: tomato paste in at minute 5; the beans stay tough, the carrots are soft.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-acid",
+       "b": "misses-the-acid"
+      }
+     },
+     {
+      "t": "Pinto beans in green tomatillo sauce for two hours: firm.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-acid",
+       "b": "misses-the-acid"
+      }
+     },
+     {
+      "t": "A cook added a cup of wine at the start; the beans will not soften.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-acid",
+       "b": "misses-the-acid"
+      }
+     },
+     {
+      "t": "Beans in tomato sauce took three hours; last week in water, one hour.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-acid",
+       "b": "misses-the-acid"
+      }
+     },
+     {
+      "t": "Soaked beans went into yesterday’s sweet and sour sauce: no change after an hour.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-acid",
+       "b": "misses-the-acid"
+      }
+     },
+     {
+      "t": "Lentils in tomato juice: whole and firm after 50 minutes; lentils in water were done after 25.",
+      "g": "a",
+      "e": {
+       "s": "misses-the-acid",
+       "b": "misses-the-acid"
+      }
+     },
+     {
+      "t": "Chickpeas, not soaked, simmered 45 minutes: a hard white core.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-start",
+       "b": "misses-the-start"
+      }
+     },
+     {
+      "t": "Pinto beans found at the back of the cupboard, eight years old: hard after 3 hours in plain water.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-start",
+       "b": "misses-the-start"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Beans soaked 30 minutes: soft outside, hard inside.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-start",
+       "b": "misses-the-start"
+      }
+     },
+     {
+      "t": "Navy beans, boiled hard at the start, then the heat was switched off for the last hour.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-start",
+       "b": "misses-the-start"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Half the soaking water was gone by morning; the beans on top are wrinkled and stay hard.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-start",
+       "b": "misses-the-start"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Black beans, soaked well, taken off after 20 minutes: they crunch.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-start",
+       "b": "misses-the-start"
+      }
+     },
+     {
+      "t": "Two bags mixed, one new and one very old: half the beans are soft, half are hard.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-start",
+       "b": "misses-the-start"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Large lima beans, straight from the bag into the pot, one hour: skins loose, middle hard.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-start",
+       "b": "misses-the-start"
+      }
+     },
+     {
+      "t": "The recipe was for red lentils; the cook used dry chickpeas and the same 20 minutes.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-start",
+       "b": "misses-the-start"
+      }
+     },
+     {
+      "t": "Kidney beans: soaked, drained, boiled hard for 30 minutes, then served at once: safe but still firm.",
+      "g": "s",
+      "e": {
+       "a": "misses-the-start",
+       "b": "misses-the-start"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The beans are soft, but most skins float loose, and the pot is mush.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-start",
+       "s": "misses-the-start"
+      }
+     },
+     {
+      "t": "Chickpeas went in whole and came out split, after two hours at full heat.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-start",
+       "s": "misses-the-start"
+      }
+     },
+     {
+      "t": "White beans for a salad: tender, but broken into halves; the lid danced the whole time.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-start",
+       "s": "misses-the-start"
+      }
+     },
+     {
+      "t": "A thick paste at the bottom, beans in pieces; the cook never turned the heat down.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-start",
+       "s": "misses-the-start"
+      }
+     },
+     {
+      "t": "Black beans knocked against each other for 90 minutes, and few are whole.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-start",
+       "s": "misses-the-start"
+      }
+     },
+     {
+      "t": "The bean water is cloudy with bits of bean; big bubbles until the end.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-start",
+       "s": "misses-the-start"
+      }
+     },
+     {
+      "t": "Same beans, same time: the gentle pot has whole beans, the wild pot has burst ones.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-start",
+       "s": "misses-the-start"
+      }
+     },
+     {
+      "t": "Half the water boiled away in 20 minutes, and the beans tore at the edges.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-start",
+       "s": "misses-the-start"
+      }
+     },
+     {
+      "t": "The cook wanted whole beans for a picture but got soup; the flame stood at high all along.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-start",
+       "s": "misses-the-start"
+      }
+     },
+     {
+      "t": "Cannellini beans, well soaked, boiled hard for two hours, not 30 minutes: soft, ragged, in pieces.",
+      "g": "b",
+      "e": {
+       "a": "misses-the-start",
+       "s": "misses-the-start"
+      },
+      "w": "w6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-it-backward",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "chili with dry red kidney beans, on the table at 6:00 in the evening; simmer about 75 minutes",
+      "key": "hard boil at the latest 4:15 to 4:45, simmer until 6:00, soaking from 11:00 in the morning or the night before"
+     },
+     {
+      "dish": "white bean soup with dry cannellini beans, at 1:00 at noon; simmer about 60 minutes",
+      "key": "simmer from 12:00, hard boil from 11:30, drained and in fresh water on the stove by 11:15; soaking from the night before, or from 6:15 in the morning at the latest: that is 5 hours, the least that is needed"
+     },
+     {
+      "dish": "lentil soup, at 7:00 in the evening; simmer about 30 minutes",
+      "key": "no soaking; rinse; on the stove about 6:20"
+     },
+     {
+      "dish": "a salad with canned kidney beans, at 6:00 in the evening",
+      "key": "no soaking and no boiling: rinse, dress, keep cold"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "plan this on paper; a grown-up would cook it: {dish}",
+   "ask": "begin at the end and go back: serve, simmer, hard boil, fresh water, soak | write the clock time beside each step | where is fresh water needed? | what can go in only at the end, because it is sour? | compare: {key}",
+   "watch": [
+    {
+     "see": "If you began with the meal and went back",
+     "means": "That is how cooks plan.",
+     "next": "Add ten minutes of spare time."
+    },
+    {
+     "see": "If you soaked the lentils",
+     "means": "It does no harm, but they do not need it.",
+     "next": "Save the hours."
+    },
+    {
+     "see": "If you treated canned beans like dry ones",
+     "means": "They were cooked in the can.",
+     "next": "Cross out two steps."
+    },
+    {
+     "see": "If the hard boil is missing",
+     "means": "For kidney beans it is the step that takes out the poison.",
+     "next": "Put it in: 30 minutes, in fresh water."
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "stop-that-recipe",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "post": "“Dump and go! One bag of dry red kidney beans, water, spices, slow cooker, 8 hours on low. Done!”",
+      "key": "it never boils; soak 5 hours or more, new water, 30 minutes of hard boil, then simmer on the stove until soft; or use canned beans in the slow cooker"
+     },
+     {
+      "post": "“No time? Two minutes of boiling, one hour of rest, then kidney beans into the slow cooker.”",
+      "key": "two minutes are not 30; the quick soak is not for kidney beans"
+     },
+     {
+      "post": "“Raw power salad: soaked red beans, crunchy and fresh.”",
+      "key": "soaking does not destroy the poison; use canned beans"
+     },
+     {
+      "post": "“Test the kidney beans every ten minutes by eating one.”",
+      "key": "a few undercooked beans can make you sick; press a cooled one with a fork, taste only when it is soft all through and has boiled 30 minutes"
+     }
+    ]
+   },
+   "materials": "paper; a partner if you like",
+   "setup": "you read this post: {post}",
+   "ask": "which step is missing? | write a comment of three or four sentences: what can happen, why, and how to do it right | stay polite: the writer means well | compare: {key}",
+   "watch": [
+    {
+     "see": "If you gave the reason and the repair",
+     "means": "That is a comment people can use.",
+     "next": "Add the easy way out: a can."
+    },
+    {
+     "see": "If you wrote only “dangerous!”",
+     "means": "Nobody learns what to change.",
+     "next": "Name the step and the minutes."
+    },
+    {
+     "see": "If you warned about all beans",
+     "means": "Red and white kidney beans are the worst case; lentils and canned beans are not.",
+     "next": "Name the bean."
+    },
+    {
+     "see": "If you mixed it up with germs",
+     "means": "This poison is part of the bean itself.",
+     "next": "Say why 165°F is not enough here."
+    }
+   ],
+   "safety": "paper only; nobody eats a bean to test it | somebody ate raw or undercooked kidney beans, or feels sick after beans: tell a grown-up and call Poison Help, 1-800-222-1222"
+  }
+ ],
+ "left_out": {
+  "cooking beans": "boiling water: a grown-up cooks",
+  "gas and digestion": "one line on the page only",
+  "pressure cookers": "a machine for grown-ups; its booklet rules"
+ },
+ "lines": {
+  "poison": "you read how this pot was made. can it be served?",
+  "poison.y": "the poison is gone: the beans were boiled hard long enough, or they were cooked in the can",
+  "poison.n": "dry kidney beans, red or white, need 5 hours of soaking, fresh water and a hard boil for 30 minutes",
+  "poison.c": "cooked beans are out of the cold for at most 2 hours, 1 hour above 90°F (32°C); heating again does not mend it",
+  "poison.w1": "canned beans were cooked in the can, so the slow cooker may warm them",
+  "poison.w2": "canned beans are already cooked and need no more heat",
+  "poison.w3": "lentils hold far less of this poison, and boiling until soft is enough",
+  "poison.w4": "canned beans are already cooked",
+  "poison.w5": "canned beans are already cooked; the 20 minutes are for the taste",
+  "poison.w6": "split peas need no soaking; boiled until soft, they are ready",
+  "poison.w7": "canned chickpeas are already cooked",
+  "poison.w8": "soaking alone does not destroy the poison",
+  "poison.w9": "white kidney beans hold the same poison, and a slow cooker may stay too cool",
+  "poison.w10": "165°F kills germs, but this poison needs real boiling",
+  "poison.w11": "soft is not the sign; the pot never boiled",
+  "poison.w12": "2 minutes of boiling do not destroy the poison",
+  "poison.w13": "sprouting does not remove the poison",
+  "poison.w14": "tasting too early is how people get sick; four or five beans can be enough",
+  "poison.w15": "above 90°F (32°C) the limit is one hour",
+  "poison.w16": "lemon juice on top does not undo hours in the warm",
+  "why": "the beans did not turn out well. what is the likeliest reason?",
+  "why.a": "acid keeps the walls of the bean cells firm, so tomatoes, vinegar and lemon come in when the beans are soft",
+  "why.s": "a dry bean must take up water to its middle; short soaking, old beans or a short simmer leave a hard core",
+  "why.b": "after the hard boil at the start, a gentle simmer keeps the skins whole",
+  "why.w1": "very old beans take up water badly, and some never soften",
+  "why.w2": "without a simmer the middle never got its time",
+  "why.w3": "the top beans lay dry; soaking needs plenty of water",
+  "why.w4": "old beans need longer, so a mixed pot is never done all at once",
+  "why.w5": "the hard boil makes them safe; softness needs the simmer after it",
+  "why.w6": "30 minutes of hard boil are for safety; the rest is a simmer"
+ },
+ "sources": [
+  "https://www.fda.gov/media/83271/download (Bad Bug Book, chapter Phytohaemagglutinin, read)",
+  "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "salt, acid, old beans, lentils: general cooking knowledge, from memory",
+  "https://food.unl.edu/article/how-cook-dry-beans-scratch (opened)",
+  "https://extension.colostate.edu/resource/cooking-with-dry-beans-and-other-pulses (opened)"
+ ]
+}

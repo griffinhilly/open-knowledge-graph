@@ -1,0 +1,189 @@
+{
+ "title": "Genres and what they promise",
+ "intro": "You are learning what a genre is: a group of stories with shared habits. Knowing the habits tells you what to expect.",
+ "errors": {
+  "prop-for-genre": {
+   "means": "You may be going by a thing that is often seen in one genre.",
+   "next": "Ask whether the genre would change if this thing were another."
+  },
+  "magic-or-invention": {
+   "means": "In fantasy and in science fiction, things happen that are not possible today.",
+   "next": "How does the text explain it: by a spell, or by a machine or a science?"
+  },
+  "misses-the-riddle": {
+   "means": "The time or the place may have drawn your eye away from the question.",
+   "next": "What do you want to find out?"
+  },
+  "old-means-fantasy": {
+   "means": "A real past time and a fairy-tale time can both seem far away.",
+   "next": "Look for a date, a real place or a real event."
+  },
+  "names-a-kept-one": {
+   "means": "You may have picked the most familiar convention, although the story keeps it.",
+   "next": "Check it against the text. Does it happen or not?"
+  },
+  "names-no-convention": {
+   "means": "You may know this from one single story.",
+   "next": "Check whether it is in the list of conventions given in the text."
+  }
+ },
+ "tasks": {
+  "what-the-opening-signals": {
+   "title": "What does the opening signal?",
+   "about": "This checks that you can name the genre that a first line points to."
+  },
+  "which-convention-is-broken": {
+   "title": "Which convention is broken?",
+   "about": "This checks that you can find the habit of a genre that a story breaks."
+  },
+  "keep-two-break-one": {
+   "title": "Keep two, break one",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Genre: {g}\nThree conventions:\n1. {a}\n2. {b}\n3. {c}",
+   "say": "Choose one of the three to break, and keep the other two.\nWrite twelve sentences at most. The first two should make your reader sure of the genre.\nLet the break come late, since it needs the expectation.\nAfter it, write two more sentences: what becomes of the story now?\nLet a partner say at which word the expectation broke, or mark the word yourself.\nThen ask: does the break mean something, or is it only a joke? Both are allowed.",
+   "watch": [
+    {
+     "see": "If you break all three at once:",
+     "means": "Nobody then expects anything.",
+     "next": "Put two of them back."
+    },
+    {
+     "see": "If the break comes in the first sentence:",
+     "means": "The reader had no time to expect anything.",
+     "next": "Build the genre up first, with things that are typical of it."
+    },
+    {
+     "see": "If your story ends with the break:",
+     "means": "A joke can end that way.",
+     "next": "Try two more sentences about who has to live with it."
+    },
+    {
+     "see": "If your reader does not notice the break:",
+     "means": "The convention was perhaps unknown.",
+     "next": "Let the text show what would be usual."
+    }
+   ]
+  },
+  "two-covers-one-story": {
+   "title": "Two covers, one story",
+   "materials": "two sheets of paper, one for each cover",
+   "setup": "The story:\n{s}\nTwo genres: {g}",
+   "say": "For each of the two genres, write a blurb of three to five sentences. A blurb is the short text on the back of a book.\nBoth must be true to the story. You only choose what to show and what to leave out.\nGive each one a title.\nAsk somebody what they expect from each book, or list what each blurb promises.\nWhich reader would be disappointed, and by what?\nLook at a real book or film. Which genre does its cover promise?",
+   "watch": [
+    {
+     "see": "If one of your blurbs invents something:",
+     "means": "It then says what is not true of the book.",
+     "next": "Go back to the story and only choose."
+    },
+    {
+     "see": "If both blurbs sound alike:",
+     "means": "The words of the genre are missing.",
+     "next": "Collect five words for each genre that belong to it."
+    },
+    {
+     "see": "If your blurb gives away the ending:",
+     "means": "It tells too much.",
+     "next": "Stop at the question."
+    },
+    {
+     "see": "If your reader says “But it is really a different genre”:",
+     "means": "People can argue about that, since many stories blend genres.",
+     "next": "Ask what takes up most of the space."
+    }
+   ],
+   "values": {
+    "A girl finds out that her grandmother’s recipe book is written in code. The recipes lead to an island. There lives the sister whom Grandmother never mentioned.": "“A girl finds out that her grandmother’s recipe book is written in code. The recipes lead to an island. There lives the sister whom Grandmother never mentioned.”",
+    "A boy repairs an old radio and hears the news of tomorrow. He warns his town of a flood. Nobody believes him but the girl who cannot stand him.": "“A boy repairs an old radio and hears the news of tomorrow. He warns his town of a flood. Nobody believes him but the girl who cannot stand him.”",
+    "Two cooks have to serve the king a dish that he has never tasted. One of them can talk with the fire. The king is dying of boredom.": "“Two cooks have to serve the king a dish that he has never tasted. One of them can talk with the fire. The king is dying of boredom.”",
+    "In 1890 a teacher travels alone to a school in the mountains. The last three teachers left without a word. The children are too polite.": "“In 1890 a teacher travels alone to a school in the mountains. The last three teachers left without a word. The children are too polite.”"
+   }
+  }
+ },
+ "lines": {
+  "genre.w1": "The phrase “locked from the inside” makes a riddle, and the diamond is gone.",
+  "genre.w2": "The captain wants to know “who”, and all are suspects.",
+  "genre.w3": "The word “alibis” and an inspector point to a case.",
+  "genre.w4": "The writer of the letters hides, and the stamp is a clue.",
+  "genre.w5": "The swept spot is a clue, and Lin begins to search.",
+  "genre.w6": "A false painting raises the question who exchanged it.",
+  "genre.w7": "The ninth name is a question that has to be answered.",
+  "genre.w8": "A river that is offended is magic, and no machine explains it.",
+  "genre.w9": "Choosing a shadow is a wonder that all there take for granted.",
+  "genre.w10": "Trolls are simply part of the family there.",
+  "genre.w11": "A house that grows a door does so by magic.",
+  "genre.w12": "Wishes and a frog with opinions belong to magic.",
+  "genre.w13": "The market “behind the moon” follows magic rules.",
+  "genre.w14": "A sword that chooses has magic in it.",
+  "genre.w15": "An elevator into space is an invention not yet built.",
+  "genre.w16": "“Update” makes a program out of the talking kitchen.",
+  "genre.w17": "A settled Mars is a future world.",
+  "genre.w18": "A “field” in a laboratory, not a spell, turns time round.",
+  "genre.w19": "The device in the ear and the visitors are the science in it.",
+  "genre.w20": "A forest from a tank answers a future without rain.",
+  "genre.w21": "A “memory backup” is a technology that somebody might invent one day.",
+  "genre.w22": "Year, city and tea point to a real event, the Boston Tea Party.",
+  "genre.w23": "The first trains fix a real time in the past.",
+  "genre.w24": "The year and the ship fit the real “Titanic.”",
+  "genre.w25": "Telegrams and a long war set it in a real past.",
+  "genre.w26": "A workshop in ancient Egypt, and nothing magic in it.",
+  "genre.w27": "The year belongs to the gold rush in California.",
+  "genre.w28": "Such pay and the strike belong to the early factories.",
+  "genre": "Which genre does this opening signal most clearly? Tap one. Then tap the check mark.",
+  "genre.m": "A riddle or a crime is set up, and somebody wants to solve it.",
+  "genre.f": "Magic or a magical being is simply there.",
+  "genre.s": "An invention, a science or a future world makes it possible.",
+  "genre.h": "A real time in the past is the ground on which it stands.",
+  "broken.i1": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i1.why": "The shrug on the last page leaves the case open.",
+  "broken.i2": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i2.why": "All three brothers fail, and the horse wins instead of the youngest.",
+  "broken.i3": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i3.why": "The phrase “as if nothing had been” says that he is the same.",
+  "broken.i4": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i4.why": "Here it is the ghost that is afraid.",
+  "broken.i5": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i5.why": "The name on the mailbox gives everything away.",
+  "broken.i6": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i6.why": "The phrase “very good neighbors” takes the place of the happy couple.",
+  "broken.i7": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i7.why": "The garden stands where one expects the takeover.",
+  "broken.i8": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i8.why": "“Make of it what you like” refuses to give the moral.",
+  "broken.i9": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i9.why": "The note lies where the treasure should be.",
+  "broken.i10": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i10.why": "Tara manages “alone, rather well”, so no friendship is needed.",
+  "broken.i11": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i11.why": "Whoever opens a bakery stays.",
+  "broken.i12": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i12.why": "Counting together takes the place of the fight.",
+  "broken.i13": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i13.why": "Here the helper explains and the great one listens.",
+  "broken.i14": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i14.why": "The beetle dies, and nothing changes.",
+  "broken.i15": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i15.why": "Nine to nothing is the opposite of the big win.",
+  "broken.i16": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i16.why": "They do listen, and so nobody disappears.",
+  "broken.i17": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i17.why": "The god asks for lessons, so no punishment comes.",
+  "broken.i18": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i18.why": "The phrase “hello, Mother” shows that somebody reads along.",
+  "broken.i19": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i19.why": "Half of the town can wear it.",
+  "broken.i20": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i20.why": "The ship is there, but she does not want the rescue.",
+  "broken.i21": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i21.why": "The phrase “as honest as bread” shuts out the traitor.",
+  "broken.i22": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i22.why": "The giggling teller spoils the straight face.",
+  "broken.i23": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i23.why": "A captain who asks how one has slept is not feared.",
+  "broken.i24": "Which convention does this story break? Tap one. Then tap the check mark.",
+  "broken.i24.why": "The world is saved, but by the aunt.",
+  "genre.w29": "A letter that nobody admits to writing sets a riddle.",
+  "genre.w30": "Bread that makes people tell the truth is magic, and no science explains it.",
+  "genre.w31": "The robot and its battery belong to an invented technology.",
+  "genre.w32": "Year, city and glass hall point to a real event, the Great Exhibition."
+ }
+}

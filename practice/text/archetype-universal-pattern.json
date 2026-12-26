@@ -1,0 +1,202 @@
+{
+ "title": "Archetypes: patterns that stories share",
+ "intro": "You are learning about figures and plots that turn up in stories from many places. You will weigh the explanations people give for them.",
+ "errors": {
+  "hears-jung": {
+   "means": "The line may only say that something is found in many places.",
+   "next": "Ask whether it says that people are born with it."
+  },
+  "hears-travel": {
+   "means": "Two places may be named with no contact between them.",
+   "next": "Look for people who carried the tale: traders, books or families."
+  },
+  "hears-same-life": {
+   "means": "You may be hearing people’s lives where the line gives another cause, or none.",
+   "next": "Ask whether a problem is named that people must solve."
+  },
+  "hears-no-cause": {
+   "means": "A reason is given, perhaps in a small word.",
+   "next": "Look for “because”, “so” or “comes from”."
+  },
+  "suspects-the-choice": {
+   "means": "Check whether any cases were really left out.",
+   "next": "Ask which stories the speaker looked at."
+  },
+  "suspects-it-cannot-fail": {
+   "means": "This claim may well be one that a story could break.",
+   "next": "Name a story that would show it is false. If you can, the claim can fail."
+  },
+  "suspects-forgotten-contact": {
+   "means": "Contact matters when a likeness is given as proof of an inborn pattern.",
+   "next": "Ask whether a book or a traveler could have carried the tale."
+  },
+  "lets-it-pass": {
+   "means": "The step sounds reasonable at first.",
+   "next": "Say what was looked at, and what was concluded from it."
+  }
+ },
+ "tasks": {
+  "who-explains-how": {
+   "title": "Who explains how?",
+   "about": "This checks that you can tell which cause a line gives for a likeness."
+  },
+  "where-the-argument-slips": {
+   "title": "Where does the argument slip?",
+   "about": "This checks that you can find the weak step in an argument about patterns."
+  },
+  "both-sides": {
+   "title": "Both sides",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The likeness:\n{l}",
+   "say": "Write the best case for this explanation in about 50 words:\n{a}\nNow write the best case for this one in about 50 words:\n{b}\nWrite both as if you held them. Then say which kind of evidence would help to decide. You can start with this question:\n{q}\nEnd with one sentence of your own. “Not sure” is allowed if you say why.",
+   "watch": [
+    {
+     "see": "If one side is much weaker:",
+     "means": "You wrote it as its opponent.",
+     "next": "Ask what a person who believes it would say first."
+    },
+    {
+     "see": "If you wrote “It is proven”:",
+     "means": "A claim stands in for evidence.",
+     "next": "Write who holds it and why."
+    },
+    {
+     "see": "If both explanations seem partly right:",
+     "means": "Many scholars say that too.",
+     "next": "Write which part of the likeness each one covers best."
+    }
+   ],
+   "values": {
+    "born with it: the flood stands for a fear that is in every mind": "People are born with it: the flood stands for a fear that is in every mind.",
+    "similar lives: most peoples lived near water, and rivers do flood": "People have similar lives: most peoples lived near water, and rivers do flood.",
+    "are there peoples near water who tell no flood story?": "Are there peoples near water who tell no flood story?",
+    "it traveled: people were taken or moved, and took their tales along": "It traveled: people were taken or moved, and took their tales along.",
+    "similar lives: those who have no power enjoy a small winner": "People have similar lives: those who have no power enjoy a small winner.",
+    "which of the tales are older than the contact?": "Which of the tales are older than the contact?",
+    "born with it: it is Campbell’s hero’s journey, built on Jung": "People are born with it: it is Campbell’s hero’s journey, built on Jung’s ideas.",
+    "similar lives: growing up works like that for many people": "People have similar lives: growing up works like that for many of them.",
+    "how many tales did we leave out because nobody travels?": "How many tales did we leave out because nobody travels?",
+    "born with it: Jung’s wise old man": "People are born with it: this is Jung’s wise old man.",
+    "similar lives: older people often do know more, and somebody has to teach": "People have similar lives: older people often do know more, and somebody has to teach.",
+    "how often is the helper a child, an animal or a fool?": "How often is the helper a child, an animal or a fool?"
+   }
+  },
+  "the-story-that-does-not-fit": {
+   "title": "The story that does not fit",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The pattern:\n{p}",
+   "say": "Choose three stories that you know well, such as a tale, a film or a book. Before you check, bet which one will fit best. Check each step of the pattern and write “yes”, “no” or “only if I stretch the word”. Then look for this kind of case:\n{t}\nWrite a report of five sentences. Say what the pattern showed you, and what it made you overlook.",
+   "watch": [
+    {
+     "see": "If every step is a yes:",
+     "means": "You may be stretching the words.",
+     "next": "Ask a friend who knows the story, or wait a day and check again."
+    },
+    {
+     "see": "If the pattern misses the best part of the story:",
+     "means": "A pattern is one way of looking among several.",
+     "next": "Write what you would ask instead."
+    },
+    {
+     "see": "If you like the story less when it does not fit:",
+     "means": "The pattern has become a rule for you.",
+     "next": "Name what the story does well without it."
+    }
+   ],
+   "values": {
+    "the hero’s journey in three steps: leaves home, is tested, returns": "The hero’s journey in three steps: leaves home, is tested, returns.",
+    "a story in which nobody leaves, or nobody returns": "A story in which nobody leaves, or nobody returns.",
+    "the wise helper who gives advice or a gift": "The wise helper who gives advice or a gift.",
+    "a story in which the advice is wrong, or nobody helps": "A story in which the advice is wrong, or nobody helps.",
+    "the shadow: an enemy who is like the hero": "The shadow: an enemy who is like the hero.",
+    "a story in which the trouble is a storm, an illness or a mistake": "A story in which the trouble is a storm, an illness or a mistake.",
+    "the trickster who breaks the rules": "The trickster who breaks the rules.",
+    "a story in which the rules are fine, or everybody breaks them": "A story in which the rules are fine, or everybody breaks them."
+   }
+  }
+ },
+ "lines": {
+  "why": "Stories from different places are alike. What does this speaker say about the cause?",
+  "why.d": "The line describes; it does not say why.",
+  "why.j": "The cause is inside every person from birth; this is Jung’s idea.",
+  "why.t": "The cause is contact: somebody carried the story.",
+  "why.l": "The cause is a problem or an experience that people meet everywhere.",
+  "why.w1": "It only says what is found.",
+  "why.w2": "It counts, but gives no cause.",
+  "why.w3": "A list of likenesses, no cause.",
+  "why.w4": "A pattern in words; why it is so is open.",
+  "why.w5": "A likeness, no cause.",
+  "why.w6": "A count, no cause.",
+  "why.w7": "It says “often”, not why.",
+  "why.w8": "What is there, not why.",
+  "why.w9": "A fact about tales, no cause.",
+  "why.w10": "“At birth”: that is Jung’s idea.",
+  "why.w11": "Inside from the start means inborn.",
+  "why.w12": "The collective unconscious, in Jung’s words.",
+  "why.w13": "Jung took this as a sign of inborn patterns.",
+  "why.w14": "It compares the pattern to an instinct.",
+  "why.w15": "By nature, in every mind: Jung.",
+  "why.w16": "The cause is in the mind, not in contact.",
+  "why.w17": "Inherited form is Jung’s explanation.",
+  "why.w18": "Came with means inborn.",
+  "why.w19": "The route carries the tale.",
+  "why.w20": "Translations carried it.",
+  "why.w21": "People carried the tales with them.",
+  "why.w22": "The book carried it.",
+  "why.w23": "Neighbors pass on tales.",
+  "why.w24": "The film carried it.",
+  "why.w25": "Visitors may have carried it.",
+  "why.w26": "The ships carried it.",
+  "why.w27": "Dates and a route point to travel.",
+  "why.w28": "A shared task makes similar figures.",
+  "why.w29": "A similar danger, similar stories.",
+  "why.w30": "A shared situation is the cause.",
+  "why.w31": "A shared experience is the cause.",
+  "why.w32": "A step that most lives have.",
+  "why.w33": "Hunger is the cause here.",
+  "why.w34": "An experience that everybody has had.",
+  "why.w35": "Living together is the cause.",
+  "why.w36": "The same danger in many places.",
+  "slip": "Is the step in this argument fair? If not, what is wrong with it?",
+  "slip.f": "The speaker concludes no more than was looked at.",
+  "slip.c": "Cases that do not fit are left out or were never looked at.",
+  "slip.n": "Whatever you bring, the speaker has an answer; so it says nothing.",
+  "slip.k": "The stories may be alike because they traveled, and nobody asked.",
+  "slip.w1": "It speaks only of the twenty.",
+  "slip.w2": "It leaves the cause open.",
+  "slip.w3": "The writer says so himself.",
+  "slip.w4": "One case that fails breaks a claim about all.",
+  "slip.w5": "It reports the idea and its standing.",
+  "slip.w6": "It asked about contact and ruled it out.",
+  "slip.w7": "The two cases carry the point.",
+  "slip.w8": "It reports both, the one without too.",
+  "slip.w9": "It keeps a wide word from doing too much.",
+  "slip.w10": "The left out ones are the test.",
+  "slip.w11": "Who looks only for them finds only them.",
+  "slip.w12": "Six were picked; what about the others?",
+  "slip.w13": "The version that fits was chosen.",
+  "slip.w14": "The list was made without heroines.",
+  "slip.w15": "The part that does not fit is dropped.",
+  "slip.w16": "Cases against were thrown out.",
+  "slip.w17": "Favorites are not a fair sample.",
+  "slip.w18": "The question brought in only one kind.",
+  "slip.w19": "Both ends count as a yes.",
+  "slip.w20": "A no is turned into a yes.",
+  "slip.w21": "The word is so wide that nothing can fall outside.",
+  "slip.w22": "Nothing could count against it.",
+  "slip.w23": "Even sitting still would count.",
+  "slip.w24": "The doubt itself is used as proof.",
+  "slip.w25": "Anything at all can be the threshold.",
+  "slip.w26": "Good and bad both count as a yes.",
+  "slip.w27": "If nobody can show it, nobody can test it.",
+  "slip.w28": "Neighbors and printed books carry tales.",
+  "slip.w29": "The book was translated from Arabic into Spanish.",
+  "slip.w30": "People from Ghana were taken to Jamaica.",
+  "slip.w31": "The second one may simply know the first.",
+  "slip.w32": "They have seen the same films.",
+  "slip.w33": "The Romans knew the Greek stories.",
+  "slip.w34": "The islanders are related and sailed from one to the other.",
+  "slip.w35": "French settlers and books brought it.",
+  "slip.w36": "The next village is a walk away."
+ }
+}

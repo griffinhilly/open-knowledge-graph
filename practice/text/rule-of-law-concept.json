@@ -1,0 +1,134 @@
+{
+ "title": "The rule of law",
+ "intro": "You are learning about the rule of law: those who hold power must keep to the law, like everybody else.",
+ "errors": {
+  "mixes-the-tests": {
+   "means": "The four tests are neighbors, and a bad case can feel wrong as a whole.",
+   "next": "Ask one after another: could they know it? Does it speak to all? Is it used alike? Who judges?"
+  },
+  "known-in-time-overlooked": {
+   "means": "You may be looking only at who was hit by the rule.",
+   "next": "Ask: on the day of the act, could the person have read this rule?"
+  },
+  "aimed-overlooked": {
+   "means": "In both cases one person gets the worst of it.",
+   "next": "Read the words of the rule. Is the person in the rule, or only in how it is used?"
+  },
+  "who-rules-for-how": {
+   "means": "Democracy and the rule of law often come together.",
+   "next": "Ask: is it about how the rulers got there, or about what binds them?"
+  },
+  "good-law-for-bound-power": {
+   "means": "You may think that a bad law cannot be used by the book.",
+   "next": "Ask: would the text be the same if the law demanded something else?"
+  }
+ },
+ "tasks": {
+  "which-test-does-it-fail": {
+   "title": "Which test fails?",
+   "about": "This checks whether you can find which test of the rule of law fails."
+  },
+  "who-how-or-what": {
+   "title": "Who, how or what?",
+   "about": "This checks whether you can tell bound power, democracy and good laws apart."
+  },
+  "the-powerful-and-the-park": {
+   "title": "The powerful and the park",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up town makes this rule for its park:\n{r}",
+   "say": "Ask four questions. Can people know it in time? Does it speak to all? Will it be used alike? Who decides in a dispute, and are they free to rule against the powerful?\nWrite a better rule. One try:\n{x}\nThen play the mayor. Find a gap in your new rule, use it for yourself, and close it.\nLast, answer in one sentence: is your rule also a good rule?",
+   "watch": [
+    {
+     "see": "If your rule needs ten sentences:",
+     "means": "A rule that is too long is also hard to know.",
+     "next": "Keep the sentences that change what somebody may do."
+    },
+    {
+     "see": "If you leave no room at all for special cases:",
+     "means": "Then the rule can be hard on somebody.",
+     "next": "Name who may allow an exception, and by what reason."
+    },
+    {
+     "see": "If you find no gap:",
+     "means": "Powerful people are inventive.",
+     "next": "Ask: who appoints the ones that decide?"
+    },
+    {
+     "see": "If your rule is fair in form and still bad:",
+     "means": "You have seen the difference that thinkers argue about.",
+     "next": "Say what you would change in what it demands."
+    }
+   ],
+   "values": {
+    "Whoever annoys the council may not enter the park.": "“Whoever annoys the council may not enter the park.”",
+    "annoys is not clear, and the council judges in its own cause; better: whoever breaks the lamps or benches may not enter for a month; the court decides": "Annoys is not clear, and the council judges in its own cause. Better: whoever breaks the lamps or benches may not enter for a month. The court decides.",
+    "From last summer on, ball games cost two dollars.": "“From last summer on, ball games cost two dollars.”",
+    "nobody could know it last summer; better: from the first of next month, with a sign at each gate": "Nobody could know it last summer. Better: from the first of next month, with a sign at each gate.",
+    "Everybody pays, except friends of the park.": "“Everybody pays, except friends of the park.”",
+    "who is a friend, and who says so? better: a group that anybody can check, such as all under ten": "Who is a friend, and who says so? Better: a group that anybody can check, such as all under ten.",
+    "The guard decides about each penalty, and that is final.": "“The guard decides about each penalty, and that is final.”",
+    "one person makes, uses and judges the rule; better: a list of fixed penalties and a board that hears both sides": "One person makes, uses and judges the rule. Better: a list of fixed penalties and a board that hears both sides."
+   }
+  },
+  "with-and-without": {
+   "title": "With and without",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Somebody says:\n“{c}”",
+   "say": "What is true in it? Then answer it. One answer:\n{a}\nOne point for the other side:\n{o}\nTell a small story twice. In one the law binds the powerful, in the other it does not. Who can plan the next year, and who cannot?\nSome hold that the rule of law is only about form: known, general, the same for all. Others add good content, such as human rights. Give one reason for each.",
+   "watch": [
+    {
+     "see": "If your answer is only “that is dangerous”:",
+     "means": "That does not yet say for whom, or how.",
+     "next": "Name one person whom it would hit."
+    },
+    {
+     "see": "If you use a real politician as the example:",
+     "means": "Then the talk turns to that person.",
+     "next": "Take a made-up land."
+    },
+    {
+     "see": "If both versions of your story end well:",
+     "means": "Then the ruler happened to be kind.",
+     "next": "Change the ruler and tell it again."
+    },
+    {
+     "see": "If you say that the content belongs to the rule of law:",
+     "means": "Many thinkers say so, and others want to keep the two questions apart.",
+     "next": "Say what each side gains."
+    }
+   ],
+   "values": {
+    "who checks that the ruler is honest, and who comes after?": "Who checks that the ruler is honest, and who comes after?",
+    "rules can be stiff; there must be room for judgment": "Rules can be stiff. There must be room for judgment.",
+    "the vote says who governs; the law says how; tomorrow others may win": "The vote says who governs. The law says how. Tomorrow others may win.",
+    "courts should not decide what the voters should decide": "Courts should not decide what the voters should decide.",
+    "laws can plan for danger: for a short time, for a named purpose, checked by others": "Laws can plan for danger: for a short time, for a named purpose, checked by others.",
+    "in a flood there is no time for ten forms": "In a flood there is no time for ten forms.",
+    "laws that shut people out by race or sex were also used by the book": "Laws that shut people out by race or sex were also used by the book.",
+    "to follow known rules is still worth something: people could at least see and attack them": "To follow known rules is still worth something: people could at least see and attack them."
+   }
+  }
+ },
+ "lines": {
+  "test": "Which test fails in this made-up place? Tap one. Then tap the check mark.",
+  "test.k": "People can follow only a rule that is public, clear and made before the act.",
+  "test.a": "The words of the rule pick out a person or a hidden few. A law should speak to all.",
+  "test.w1": "The rule sounds general, but it is cut to fit one shop. A law should speak to all.",
+  "test.u": "The rule itself speaks to all, but some are let off and others are not.",
+  "test.j": "The one who decides is a party, is under pressure or never hears the other side.",
+  "what": "What is this sentence about? Tap one. Then tap the check mark.",
+  "what.l": "It is about how power is used: by known rules, also against the powerful.",
+  "what.w1": "It is about whether law binds him. Whether people chose him is another question.",
+  "what.w2": "It is about what he does with the courts, though the text says that he was elected.",
+  "what.d": "It is about how the rulers got there and how they can be voted out: democracy.",
+  "what.c": "It is about what the law demands: is it just, wise, kind?",
+  "what.w3": "It is about what the law demands. The law is public and used by the book.",
+  "what.w4": "It is about what the law demands. It speaks to all, and one can still ask if it is just."
+ },
+ "words": {
+  "The rule says: do nothing unsuitable. Nobody can tell what that means.": "The rule says: “Do nothing unsuitable.” Nobody can tell what that means.",
+  "The guard says: you broke a secret rule. I may not tell you which.": "The guard says: “You broke a secret rule. I may not tell you which.”",
+  "The statute says: the mayor's brother need not pay the fee.": "The statute says: “The mayor's brother need not pay the fee.”",
+  "The rule says: helmets for all. The guard stops only riders on old bikes.": "The rule says: “Helmets for all.” The guard stops only riders on old bikes."
+ }
+}

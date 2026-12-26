@@ -1,0 +1,206 @@
+{
+ "title": "Early large societies",
+ "intro": "You are learning about large societies with cities, often called civilizations. You also learn what finds can show and what is only a guess.",
+ "errors": {
+  "reads-too-much": {
+   "means": "A find can hint at several things. You chose one that it does not show most directly.",
+   "next": "Ask what must have been there for this thing to exist at all."
+  },
+  "takes-a-fitting-case": {
+   "means": "A case that fits the claim does not harm it.",
+   "next": "Look for a place that has the first part and not the second."
+  }
+ },
+ "tasks": {
+  "what-does-the-find-speak-for": {
+   "title": "What does the find show?",
+   "about": "This checks that you can say what a find can speak for."
+  },
+  "which-case-breaks-the-claim": {
+   "title": "Which case breaks it?",
+   "about": "This checks that you can find the case that knocks down a general claim."
+  },
+  "three-places-one-table": {
+   "title": "Three places, one table",
+   "materials": "paper, ruler and pencil",
+   "setup": "You compare three places:\n{a}\n{b}\n{c}",
+   "say": "Draw a table with three columns. Make these rows: living close together, special trades, large works, records, rulers and trade.\nFill it in from these notes.\n{a}:\n{af}\n{b}:\n{bf}\n{c}:\n{cf}\nWrite “yes”, “no” or “not known”, and leave no cell empty.\nFind one row in which they differ, and one in which all agree. Write two sentences that compare without “better”, “higher” or “further”.\nWhat would you have to dig up to replace one “not known”?",
+   "watch": [
+    {
+     "see": "If you wrote “no” where the notes say nothing:",
+     "means": "Not found is not the same as not there.",
+     "next": "Change it to “not known”."
+    },
+    {
+     "see": "If you added up the “yes” cells and named a winner:",
+     "means": "The table is no contest, since we chose the rows ourselves.",
+     "next": "Ask which row these people would have put in."
+    },
+    {
+     "see": "If you took the numbers of people as counted:",
+     "means": "They are estimates from houses and area, and books differ widely.",
+     "next": "Write “about” before each number."
+    },
+    {
+     "see": "If all three places have large works:",
+     "means": "Large works are one reason why we know these places so well.",
+     "next": "Ask who leaves no such traces and is easily overlooked."
+    }
+   ],
+   "values": {
+    "Uruk about 3100 BC": "Uruk about 3100 BC",
+    "perhaps 40,000 people; temples; clay tablets with accounts of grain; rulers shown in pictures": "perhaps 40,000 people, temples, clay tablets with accounts of grain, rulers shown in pictures",
+    "the Indus cities about 2300 BC": "the Indus cities about 2300 BC",
+    "perhaps 30,000 to 60,000 people in the largest; brick drains; the same weights in many towns; signs nobody can read; no sure palace": "perhaps 30,000 to 60,000 people in the largest, brick drains, the same weights in many towns, signs nobody can read, no sure palace",
+    "the Inca Empire about 1500": "the Inca Empire about 1500",
+    "millions of people; roads, storehouses, work owed to the state; knotted cords, no writing; no carts": "millions of people, roads, storehouses, work owed to the state, knotted cords, no writing, no carts",
+    "Great Zimbabwe about 1300": "Great Zimbabwe about 1300",
+    "up to about 10,000 people; stone walls without mortar; cattle; gold trade, bowls from China; no writing of its own": "up to about 10,000 people, stone walls without mortar, cattle, gold trade, bowls from China, no writing of its own",
+    "Cahokia about 1100": "Cahokia about 1100",
+    "perhaps 15,000 people; about 120 mounds; a wide open square; shells from the far coast; no writing": "perhaps 15,000 people, about 120 mounds, a wide open square, shells from the far coast, no writing",
+    "Shang China about 1200 BC": "Shang China about 1200 BC",
+    "a large capital; bronze casting; kings; writing on bones; chariots": "a large capital, bronze casting, kings, writing on bones, chariots",
+    "Caral about 2600 BC": "Caral about 2600 BC",
+    "nobody knows how many people; large mounds; cotton and fish traded between coast and valley; no pottery": "nobody knows how many people, large mounds, cotton and fish traded between coast and valley, no pottery",
+    "Teotihuacan about 400": "Teotihuacan about 400",
+    "25,000 to 250,000 people, by different estimates; pyramids; apartment houses; workshops for sharp stone blades; no king surely shown": "25,000 to 250,000 people by different estimates, pyramids, apartment houses, workshops for sharp stone blades, no king surely shown",
+    "Egypt about 2500 BC": "Egypt about 2500 BC",
+    "kings; pyramids; writing; most people farmed along the river": "kings, pyramids, writing, most people farmed along the river"
+   }
+  },
+  "a-word-with-a-past": {
+   "title": "A word with a past",
+   "materials": "paper and pencil",
+   "setup": "A sentence as it could stand in an old book:\n“{s}”",
+   "say": "Which word ranks people? Compare:\n{h}\nWhat does the sentence claim as a fact, apart from the ranking?\nRewrite it so that a descendant of these people could read it aloud. One way:\n“{r}”\nWhat has your sentence gained in information?\nNow decide for yourself: would you go on using the word “civilization”? Give one reason for and one against. There are historians on both sides.",
+   "watch": [
+    {
+     "see": "If you only swapped the word for “complex society”:",
+     "means": "The new words can hide the same ladder.",
+     "next": "Say what was there: cities, taxes, roads."
+    },
+    {
+     "see": "If you made the new sentence full of praise:",
+     "means": "Praise ranks people as well, only the other way.",
+     "next": "Take the praise out and put facts in."
+    },
+    {
+     "see": "If you want to forbid the word:",
+     "means": "One can, though many books and course titles still use it.",
+     "next": "Ask how you would tell a reader what you mean instead."
+    },
+    {
+     "see": "If you keep the word and explain it:",
+     "means": "This is also a careful way.",
+     "next": "Ask whether your explanation shuts out the Inca, and whether you want that."
+    }
+   ],
+   "safety": "Speak about books and sentences, not about where somebody in the room comes from.",
+   "values": {
+    "The Inca were highly civilized although they could not write.": "The Inca were highly civilized although they could not write.",
+    "although makes writing the measure": "The word “although” makes writing the measure.",
+    "The Inca governed millions of people and kept accounts with knotted cords.": "The Inca governed millions of people and kept accounts with knotted cords.",
+    "Around 3000 BC, mankind rose from savagery to civilization in Egypt.": "Around 3000 BC, mankind rose from savagery to civilization in Egypt.",
+    "rose puts all others below; savagery is an insult": "The word “rose” puts all others below, and “savagery” is an insult.",
+    "Around 3000 BC, a state with kings, writing and large works took shape in Egypt.": "Around 3000 BC, a state with kings, writing and large works took shape in Egypt.",
+    "Great Zimbabwe is so well built that outsiders must have helped.": "Great Zimbabwe is so well built that outsiders must have helped.",
+    "it denies the builders their work; colonial rulers said so for decades": "The sentence denies the builders their work. Colonial rulers said so for decades.",
+    "Great Zimbabwe was built by ancestors of the Shona, who laid the stones without mortar.": "Great Zimbabwe was built by ancestors of the Shona, who laid the stones without mortar.",
+    "The herders of the steppe never reached the stage of civilization.": "The herders of the steppe never reached the stage of civilization.",
+    "stage draws a ladder that all have to climb": "The word “stage” draws a ladder that all have to climb.",
+    "The herders of the steppe lived without cities, moved with their animals and linked far-off lands by trade.": "The herders of the steppe lived without cities, moved with their animals and linked far-off lands by trade."
+   }
+  }
+ },
+ "lines": {
+  "sign": "What does this find speak for most directly? Tap one. Then tap the check mark.",
+  "sign.live": "It shows homes or graves of many. So it speaks for people living close together.",
+  "sign.job": "It shows work of one kind. So it speaks for a special trade.",
+  "sign.rec": "It shows a count or a note. So it speaks for keeping records.",
+  "sign.pow": "It shows work or rules over a wide area. So it speaks for organizing many people.",
+  "sign.r1": "Many houses stood close together. So it speaks for people living close together.",
+  "sign.r2": "Many households drew water in little space. So it speaks for people living close together.",
+  "sign.r3": "Many people left this waste over a long time. So it speaks for people living close together.",
+  "sign.r4": "Door stood beside door along the lanes. So it speaks for people living close together.",
+  "sign.r5": "Hundreds of people lived door to door. So it speaks for people living close together.",
+  "sign.r6": "Each hearth stands for a household. So it speaks for people living close together.",
+  "sign.r7": "The homes stood densely in one place. So it speaks for people living close together.",
+  "sign.r8": "The many dead speak for many living. So it speaks for people living close together.",
+  "sign.r9": "A large place was lived in without a break. So it speaks for people living close together.",
+  "sign.r10": "Somebody made bowls for many others. So it speaks for a special trade.",
+  "sign.r11": "A workshop made one product. So it speaks for a special trade.",
+  "sign.r12": "A metalworker cast the same thing again and again. So it speaks for a special trade.",
+  "sign.r13": "Weavers worked in this quarter. So it speaks for a special trade.",
+  "sign.r14": "Dyers worked at these pots. So it speaks for a special trade.",
+  "sign.r15": "This person worked as a goldsmith. So it speaks for a special trade.",
+  "sign.r16": "Eight people shaped pots in one room. So it speaks for a special trade.",
+  "sign.r17": "A shoemaker worked in this house. So it speaks for a special trade.",
+  "sign.r18": "Bakers baked for other people. So it speaks for a special trade.",
+  "sign.r19": "The Inca kept numbers in cords called quipu. So it speaks for keeping records.",
+  "sign.r20": "Signs and strokes make an account of goods. So it speaks for keeping records.",
+  "sign.r21": "The marks note whose goods these are. So it speaks for keeping records.",
+  "sign.r22": "Shang kings had their questions to ancestors written down. So it speaks for keeping records.",
+  "sign.r23": "The Maya fixed events in writing. So it speaks for keeping records.",
+  "sign.r24": "Each side keeps the same count. So it speaks for keeping records.",
+  "sign.r25": "The strokes count the grain, kind by kind. So it speaks for keeping records.",
+  "sign.r26": "The board keeps count of the days. So it speaks for keeping records.",
+  "sign.r27": "People kept count before there were written tablets. So it speaks for keeping records.",
+  "sign.r28": "Thousands had to be brought together, fed and directed. So it speaks for organizing many people.",
+  "sign.r29": "Somebody planned and kept up roads across many places. So it speaks for organizing many people.",
+  "sign.r30": "A common rule held over a wide area. So it speaks for organizing many people.",
+  "sign.r31": "Many hands worked and somebody called them together. So it speaks for organizing many people.",
+  "sign.r32": "Villages had to agree or obey. So it speaks for organizing many people.",
+  "sign.r33": "One power claimed all the towns. So it speaks for organizing many people.",
+  "sign.r34": "Somebody collected grain from a whole province. So it speaks for organizing many people.",
+  "sign.r35": "Hundreds had to pull together on one plan. So it speaks for organizing many people.",
+  "sign.r36": "One plan covered a whole border. So it speaks for organizing many people.",
+  "brk.i1": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i1.why": "The Inca ruled millions of people with knotted cords and no writing. So a large empire can be run without it.",
+  "brk.i2": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i2.why": "The mounds of Cahokia are great buildings made of earth. So not all great buildings of early times are of stone.",
+  "brk.i3": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i3.why": "Caral had large mounds before it had pottery. So pottery need not come first.",
+  "brk.i4": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i4.why": "Tens of thousands lived in the Indus cities, and no sign of a king is sure. So the two need not go together.",
+  "brk.i5": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i5.why": "Caral has large mounds, and no writing is known from there. So great buildings are possible without writing.",
+  "brk.i6": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i6.why": "Great Zimbabwe stands on a high plain and not beside a big river. So a big river is not needed.",
+  "brk.i7": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i7.why": "The pillars of Göbekli Tepe stood before there was pottery there. So pottery need not come first.",
+  "brk.i8": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i8.why": "The Maya cut stone for their pyramids with tools of stone. So metal tools are not needed.",
+  "brk.i9": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i9.why": "The temples of Uruk were great buildings of mud brick. So not all great buildings of early times are of stone.",
+  "brk.i10": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i10.why": "The Inca had large cities, and llamas and people carried the loads. So carts are not needed.",
+  "brk.i13": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i13.why": "The people of Cahokia put up about 120 mounds and had no writing. So great buildings are possible without it.",
+  "brk.i15": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i15.why": "The Inca built in stone on a great scale and had no writing. So great buildings are possible without it.",
+  "brk.i16": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i16.why": "The people of the Indus cities left signs, and nobody can read them so far. So signs alone are not enough.",
+  "brk.i17": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i17.why": "Tens of thousands lived in Teotihuacan, and no king is surely shown. So the two need not go together.",
+  "brk.i24": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i24.why": "Maya cities were large and had no carts. So carts are not needed.",
+  "brk.i26": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i26.why": "Göbekli Tepe stands on a dry ridge and not beside a big river. So a big river is not needed.",
+  "brk.i28": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i28.why": "The pillars of Göbekli Tepe were cut with tools of flint. So metal tools are not needed.",
+  "brk.i30": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i30.why": "The builders of Göbekli Tepe hunted and gathered. So people without sure signs of farming can put up great stone works.",
+  "brk.i38": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i38.why": "The Inca kept accounts in knotted cords and had no writing. The other two cases show no accounts, so they do not break the claim.",
+  "brk.i39": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i39.why": "Teotihuacan was a large city in Mexico. So large cities grew up outside Asia too.",
+  "brk.i40": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i40.why": "Uruk was a large city and is empty today. So a large old city can die out.",
+  "brk.i41": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i41.why": "The oldest long texts of Shang China are questions to ancestors. So the oldest texts need not be lists of goods.",
+  "brk.i42": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i42.why": "In Çatalhöyük the houses stood wall against wall, and people walked over the roofs. So close houses need no streets.",
+  "brk.i43": "Which case knocks down the claim? All dates are rounded. Tap one. Then tap the check mark.",
+  "brk.i43.why": "The walls of Great Zimbabwe are 36 feet high and have no mortar. So high walls can stand without it."
+ }
+}

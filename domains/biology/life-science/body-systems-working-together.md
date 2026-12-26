@@ -31,42 +31,63 @@ status: validated
 # Body Systems Working Together
 
 ## Core Idea
-No organ system works alone — the body functions because its systems cooperate. The digestive system breaks down food into nutrients; the circulatory system delivers those nutrients (and oxygen from the respiratory system) to every cell; the nervous system coordinates it all. When you exercise, the respiratory system breathes faster to bring in more oxygen, the circulatory system pumps blood faster to deliver it, the muscular system moves the bones of the skeletal system, and the nervous system orchestrates the entire response. This interdependence means that a problem in one system can affect the whole body.
+Each system in your body needs the others. The gut takes in sugar, the lungs take in oxygen, and the blood brings both to every cell. Nerves and hormones match the systems to one another, mostly without your noticing. Some things, such as your temperature, are kept within a range. When you get too warm, your body acts to cool you, and the other way round. This goes on all the time, also while you sleep.
 
 ## How It's Best Learned
-Use a scenario-based approach: "What happens inside your body when you run a race?" Trace the contributions of each system: nervous system signals the start, muscular system moves legs, skeletal system provides leverage, respiratory system increases breathing rate, circulatory system delivers more oxygen and nutrients, digestive system has already processed the fuel. Create a concept map showing arrows between systems. Emphasize that no system is independent — ask students to identify what would go wrong if any one system failed during the race.
+1. Choose one ordinary minute, such as waking up, chewing or reading.
+2. Name five systems that take part.
+3. Draw arrows between them, and write on each what is handed over.
+4. Look for the road, which is the blood, and for the signals from nerves and hormones.
+5. Choose one thing that is kept steady. Draw its loop: it changes, is noticed, is compared and is set right.
+6. Check a number: 70 beats of 70 milliliters make about 5 liters a minute.
+
+If you get stuck, follow one thing only, such as oxygen from the air to a toe and back. You can do all of this alone or with a partner.
 
 ## Common Misconceptions
-- Thinking each body system operates independently — every system depends on at least one other system.
-- Believing the nervous system only controls voluntary movement — it also regulates heart rate, breathing, digestion, and immune responses.
-- Assuming the body only coordinates during exercise — even at rest, systems are constantly communicating and adjusting.
+- “Each system works for itself.” What one gives out, another takes in.
+- “Systems work together only in sport.” Most of it happens without your noticing, also in sleep.
+- “The nervous system is only for moving.” With hormones, it also sets heartbeat, breathing and digestion.
+- “The body keeps one exact number.” It keeps a range, which differs between people and over the day.
+- “One change stops everything.” Bodies have reserves, and aids and medicine can do part of the work.
 
 ## Questions
 
 ```yaml
-- question: "When you eat a meal and then walk to class, which systems are working together?"
+- question: "You eat a sandwich and walk to school. How does the sugar from the bread get to your leg muscles?"
   type: multiple-choice
-  options: ["Only the digestive and muscular systems", "Only the skeletal and muscular systems", "The digestive, circulatory, respiratory, muscular, skeletal, and nervous systems", "Only the nervous system"]
-  answer: 2
-  explanation: "The digestive system is breaking down the meal into nutrients. The circulatory system is carrying those nutrients (and oxygen from the respiratory system) to muscle cells. The muscular system moves your legs, pulling on bones of the skeletal system. The nervous system coordinates the walking motion and regulates digestion, breathing rate, and heart rate. All these systems work simultaneously."
+  options: ["Through the nerves", "Through the blood", "Through the bones", "Through the windpipe"]
+  answer: 1
+  explanation: "The sugar passes through the wall of the small intestine into the blood, and the heart moves it on. Nerves only carry signals."
 
-- question: "The circulatory system can function normally without the respiratory system."
+- question: "If the lungs take in more air, the cells get more oxygen, whether or not the heart beats faster."
   type: true-false
   answer: false
-  explanation: "The circulatory system depends on the respiratory system to supply oxygen to the blood and remove carbon dioxide. Without the lungs performing gas exchange, the blood circulating through the body would carry no oxygen to the cells, and cells would die within minutes. These two systems are deeply interdependent."
+  explanation: "At rest the blood that leaves the lungs is already nearly full of oxygen. To bring more to the cells, more blood must flow, so heart and lungs speed up together."
 
-- question: "Explain what would happen to the body's cells if the circulatory system stopped working, and why other systems could not compensate."
+- question: "Why does the body need blood, though it has lungs for oxygen and a gut for food?"
   type: short-answer
-  answer: "If the circulatory system stopped, cells would no longer receive oxygen or nutrients, and waste products like carbon dioxide would build up. Cells would begin to die within minutes. Other systems cannot compensate because the circulatory system is the only delivery network — the respiratory system can bring oxygen into the lungs, and the digestive system can absorb nutrients, but without blood flow, those supplies cannot reach the cells."
-  explanation: "This highlights the interdependence of body systems. The circulatory system is the bridge connecting the respiratory and digestive systems to every cell. Without it, intake systems still work but delivery fails — showing that the body's design requires cooperation, not independence."
+  answer: "Lungs and gut are each in one place, but cells are everywhere. The blood carries oxygen and food to them and takes waste away."
+  explanation: "The systems that take in and the cells that use are linked only by the blood. It also carries heat, hormones and white blood cells."
 ```
 
 ## Explainer
 
-If you have studied the individual body systems — digestive, respiratory, circulatory, skeletal, muscular, nervous, and immune — you might imagine them as separate departments that each do their own thing. But the truth is more like a team sport: every system depends on other systems, and the body works only because they all cooperate constantly.
+You sit quietly and read for a minute. Five systems and more are busy. An organ system is a team of organs with one job.
 
-Consider what happens when you eat an apple and then go play outside. The digestive system breaks the apple down into glucose (sugar) and other nutrients, which are absorbed into the bloodstream in the small intestine. The circulatory system — heart, arteries, veins, capillaries — carries that glucose-rich blood to muscle cells throughout the body. But glucose alone is useless without oxygen. The respiratory system brings oxygen into the lungs, where it diffuses into the blood. Now the blood carries both fuel (glucose) and oxygen to the muscle cells, which use both to produce the energy needed for movement. The muscular system pulls on bones of the skeletal system to move your arms and legs. And the nervous system orchestrates everything — it signals muscles to contract in the right sequence, tells the heart to beat faster, tells the lungs to breathe deeper, and even manages the digestive system's rhythmic contractions.
+The digestive system, with its gut, takes in food. The respiratory system, with its lungs, takes in oxygen. The circulatory system, the heart and blood, carries both. Your cells use them. Lungs and kidneys take waste out.
 
-This interdependence also means that failure in one system cascades to others. If the respiratory system cannot deliver enough oxygen (as in severe asthma), muscle cells cannot produce enough energy and the person feels weak and exhausted. If the circulatory system is impaired (as in severe blood loss), oxygen and nutrients cannot reach cells even if the lungs and digestive system are working perfectly. If the nervous system is damaged (as in a spinal cord injury), the brain's commands cannot reach the muscles below the injury.
+Two kinds of messages keep the systems in step. The nervous system sends quick signals along nerves. A hormone is a message carried in the blood, which is slower and lasts longer.
 
-The body's ability to keep all systems coordinated is called homeostasis — maintaining a stable internal environment despite changing external conditions. When you exercise, your body temperature rises, so sweat glands activate (integumentary system), blood vessels near the skin dilate (circulatory), and breathing rate increases (respiratory). When you stop exercising, everything gradually returns to baseline. This constant adjustment happens without you thinking about it, coordinated by the nervous system and chemical signals called hormones. The human body is not a collection of independent machines — it is a deeply integrated system where every part depends on every other part.
+Worked example: you begin to run.
+
+1. Your brain signals your leg muscles, and your heart gets faster.
+2. The muscles use more oxygen and sugar. They give off heat and carbon dioxide.
+3. Your brain makes you breathe deeper, so more oxygen comes in and more carbon dioxide leaves.
+4. At rest, a heart moves about 70 milliliters at each of about 70 beats, about 5 liters a minute. In hard running, 150 beats of 130 milliliters make 19.5 liters, about four times as much.
+5. Blood vessels in the muscles open, and those in the gut get narrower.
+6. You get warm, your brain notices, and you sweat.
+7. You stop, and everything goes back.
+
+Steps 6 and 7 are part of a loop. Something changes, a sensor notices, a center compares, and something acts against the change. This loop is called feedback. Keeping things within limits in this way is called homeostasis. The body does not keep one exact number. Temperature is lower in the morning than in the evening.
+
+Bodies differ. A part that works less, or in another way, can often get help. It may come from other parts, training, medicine or an aid.

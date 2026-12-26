@@ -1,0 +1,896 @@
+{
+ "topic": "rule-of-law-concept",
+ "learner": "self",
+ "understand": {
+  "core": "the rule of law: those who hold power are bound by law like everybody else; they rule by known rules and not by whim",
+  "tests": "four tests: people can know the law in time (public, clear, made before the act); it speaks to all who do a certain thing; it is used alike for all; independent judges decide after hearing both sides",
+  "not": "it is not the same as democracy (who chooses the rulers) nor as justice (whether the law is good); the three help each other",
+  "dispute": "some thinkers keep it to form and procedure; others say that basic rights belong to it",
+  "worth": "what for: people can plan, power is held back, everybody is treated as somebody who can understand and answer",
+  "critics": "critics: rules can be stiff, some judgment is always needed, and laws can be used as a tool by the powerful"
+ },
+ "can": {
+  "test": {
+   "claim": "explain",
+   "does": "finds which test of the rule of law fails"
+  },
+  "what": {
+   "claim": "explain",
+   "does": "tells bound power, democracy and good laws apart"
+  },
+  "rewrite": {
+   "claim": "produce",
+   "does": "mends a rule so that it passes the tests, and attacks its own rule"
+  },
+  "defend": {
+   "claim": "transfer",
+   "does": "answers a claim against the rule of law and gives the other side its point"
+  }
+ },
+ "errors": {
+  "mixes-the-tests": {
+   "looks": "names another of the four tests",
+   "suggests": "the tests are neighbors, and a bad case can feel wrong as a whole",
+   "next": "ask one after another: could they know it? does it speak to all? is it used alike? who judges?"
+  },
+  "known-in-time-overlooked": {
+   "looks": "overlooks that nobody could know the rule in time",
+   "suggests": "may look only at who was hit by it",
+   "next": "ask: on the day of the act, could they have read this rule?"
+  },
+  "aimed-overlooked": {
+   "looks": "mixes up a rule that names one person and a rule that is used unevenly",
+   "suggests": "in both one person gets the worst of it",
+   "next": "read the words of the rule: is the person in the rule, or only in the way it is used?"
+  },
+  "who-rules-for-how": {
+   "looks": "mixes up who rules and how they rule",
+   "suggests": "democracy and the rule of law often come together",
+   "next": "ask: is it about how the rulers got there, or about what binds them?"
+  },
+  "good-law-for-bound-power": {
+   "looks": "mixes up what a law demands and whether power is bound by law",
+   "suggests": "may think that a bad law cannot be used by the book",
+   "next": "ask: would the text be the same with another content of the law?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-test-does-it-fail",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "test",
+    "groups": {
+     "k": "people could not know it in time",
+     "a": "it is aimed at certain persons",
+     "u": "it is not used alike for all",
+     "j": "no independent judge hears both sides"
+    },
+    "items": [
+     {
+      "t": "In May a rule comes out: whoever fished in April must pay.",
+      "g": "k",
+      "e": {
+       "u": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "known-in-time-overlooked"
+      }
+     },
+     {
+      "t": "The law is kept in a locked drawer. You hear of it when you are fined.",
+      "g": "k",
+      "e": {
+       "u": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "known-in-time-overlooked"
+      }
+     },
+     {
+      "t": "The rule says: do nothing unsuitable. Nobody can tell what that means.",
+      "g": "k",
+      "e": {
+       "u": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "known-in-time-overlooked"
+      }
+     },
+     {
+      "t": "The parking rule changes every morning, and the sign is put up at noon.",
+      "g": "k",
+      "e": {
+       "u": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "known-in-time-overlooked"
+      }
+     },
+     {
+      "t": "The new fee also covers last year. Nobody had heard of it then.",
+      "g": "k",
+      "e": {
+       "u": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "known-in-time-overlooked"
+      }
+     },
+     {
+      "t": "The order is written only in a language that nobody in the valley reads.",
+      "g": "k",
+      "e": {
+       "u": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "known-in-time-overlooked"
+      }
+     },
+     {
+      "t": "The rule was changed on Friday. The news reaches the valley a month later, together with the first fines.",
+      "g": "k",
+      "e": {
+       "u": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "known-in-time-overlooked"
+      }
+     },
+     {
+      "t": "After the match the council makes a law against whistling, and fines all who whistled.",
+      "g": "k",
+      "e": {
+       "u": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "known-in-time-overlooked"
+      }
+     },
+     {
+      "t": "The guard says: you broke a secret rule. I may not tell you which.",
+      "g": "k",
+      "e": {
+       "u": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "known-in-time-overlooked"
+      }
+     },
+     {
+      "t": "The tax for the harvest is set after it is sold, and it counts for the past three years.",
+      "g": "k",
+      "e": {
+       "u": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "known-in-time-overlooked"
+      }
+     },
+     {
+      "t": "The new law reads: Mr. Brill may not own a boat.",
+      "g": "a",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "u": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "The rule: anybody may sell bread, but not the family from house number 7.",
+      "g": "a",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "u": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "A law gives one named company the right to use the road for nothing.",
+      "g": "a",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "u": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "The statute says: the mayor's brother need not pay the fee.",
+      "g": "a",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "u": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "The rule forbids shops with green doors. There is just one, and the council knows it.",
+      "g": "a",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "u": "aimed-overlooked"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The decree: Dr. Vale is guilty of a crime and loses her house.",
+      "g": "a",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "u": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "The law: whoever was born on the third of May in the mill may not vote. That is one man.",
+      "g": "a",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "u": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "The order says that only Ina Stern must report to the office each day.",
+      "g": "a",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "u": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "The club law: all members may speak, except Oren.",
+      "g": "a",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "u": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "By law the land of the widow Marsh now belongs to the town. No other land is named.",
+      "g": "a",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "u": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "Everybody must pay for parking. The friends of the chief never get a ticket.",
+      "g": "u",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "The law against noise holds for all. It is used only on the street where the critics live.",
+      "g": "u",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "Two bakers sell short bread. The one who praises the governor is let off.",
+      "g": "u",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "The rule says: helmets for all. The guard stops only riders on old bikes.",
+      "g": "u",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "Both newspapers printed the same mistake. Only the one that mocks the minister is fined.",
+      "g": "u",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "Speeding costs 50 dollars. The judge's son gets a friendly word.",
+      "g": "u",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "All must open their bags. In fact only one group is ever asked.",
+      "g": "u",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "Building in the park is forbidden. The rich man's house there is overlooked for ten years.",
+      "g": "u",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "The deadline is noon for everyone. For a cousin of the clerk the office stays open.",
+      "g": "u",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "Each trader must have a license. The police ask for it only at the stalls of newcomers.",
+      "g": "u",
+      "e": {
+       "k": "mixes-the-tests",
+       "j": "mixes-the-tests",
+       "a": "aimed-overlooked"
+      }
+     },
+     {
+      "t": "The mayor is accused, and the mayor himself decides the case.",
+      "g": "j",
+      "e": {
+       "k": "mixes-the-tests",
+       "a": "mixes-the-tests",
+       "u": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The judge will lose her post if she rules against the governor. All know it.",
+      "g": "j",
+      "e": {
+       "k": "mixes-the-tests",
+       "a": "mixes-the-tests",
+       "u": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The man is locked up for months. No court ever looks at his case.",
+      "g": "j",
+      "e": {
+       "k": "mixes-the-tests",
+       "a": "mixes-the-tests",
+       "u": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The verdict was typed before the hearing began.",
+      "g": "j",
+      "e": {
+       "k": "mixes-the-tests",
+       "a": "mixes-the-tests",
+       "u": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The owner of the mill pays the judge's rent. Today the judge decides about the mill.",
+      "g": "j",
+      "e": {
+       "k": "mixes-the-tests",
+       "a": "mixes-the-tests",
+       "u": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "She is not allowed to answer. The court hears only the police.",
+      "g": "j",
+      "e": {
+       "k": "mixes-the-tests",
+       "a": "mixes-the-tests",
+       "u": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "A minister phones the court and says how the case has to end. It ends that way.",
+      "g": "j",
+      "e": {
+       "k": "mixes-the-tests",
+       "a": "mixes-the-tests",
+       "u": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "Three judges ruled against the king. By evening they are replaced, and the case is tried again.",
+      "g": "j",
+      "e": {
+       "k": "mixes-the-tests",
+       "a": "mixes-the-tests",
+       "u": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The officer who arrested him is also the one who sentences him.",
+      "g": "j",
+      "e": {
+       "k": "mixes-the-tests",
+       "a": "mixes-the-tests",
+       "u": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The prisoner is sentenced by a letter from the minister. No judge has heard him.",
+      "g": "j",
+      "e": {
+       "k": "mixes-the-tests",
+       "a": "mixes-the-tests",
+       "u": "mixes-the-tests"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-how-or-what",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "what",
+    "groups": {
+     "l": "whether power is bound by law (rule of law)",
+     "d": "who chooses the rulers (democracy or not)",
+     "c": "whether the law itself is good (justice)"
+    },
+    "items": [
+     {
+      "t": "The queen loses her case in court, and she pays.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      }
+     },
+     {
+      "t": "Nobody chose the prince, yet he keeps to the laws that he has made public.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The president was elected and ignores every court.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Even the police need a written order to enter a house.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      }
+     },
+     {
+      "t": "What the minister may do is written down, and she does no more.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      }
+     },
+     {
+      "t": "The governor fines a man because he does not like his face. No rule allows it.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      }
+     },
+     {
+      "t": "The army must answer to the courts like everybody else.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      }
+     },
+     {
+      "t": "A clerk tells the mayor: the law does not let you do that. And the mayor stops.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      }
+     },
+     {
+      "t": "The council won the vote and then broke its own rules the next day.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      }
+     },
+     {
+      "t": "In this land a farmer can take the government to court and win.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      }
+     },
+     {
+      "t": "The chief changes the penalty as he likes, from case to case.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      }
+     },
+     {
+      "t": "No one, not even the head of the state, is above the law.",
+      "g": "l",
+      "e": {
+       "d": "who-rules-for-how",
+       "c": "good-law-for-bound-power"
+      }
+     },
+     {
+      "t": "Every adult has one vote, and the votes are counted in public.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The son of the king becomes king. Nobody is asked.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "Every four years the people can send the government home.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "Half of the people may not vote at all.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "Two parties stood for election, and the one that lost handed over the offices.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The generals took over at night without any election.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The council is chosen by lot from all who live here.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "Women fought for years to get the vote.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The people decide on the new constitution themselves.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The president has put off the election for the fifth time.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The village meets under the tree, and whoever lives here may raise a hand.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The leader of the party is the only name on the list.",
+      "g": "d",
+      "e": {
+       "l": "who-rules-for-how",
+       "c": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The law forbids people of one faith to own land. It is public and is used by the book.",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The tax takes the same sum from a rich man and a poor one. Many call that unfair.",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The new law gives every worker a day of rest. Good!",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "It is a cruel law, though everybody knows it and every court applies it.",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The law lets factories poison the river. It should not.",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "Thanks to this law blind people can use every station. It was high time.",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The penalty for stealing an apple is ten years. That is far too hard.",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The law treats a wife as her husband's property. That was wrong from the start.",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The rule on water is wise: it leaves enough for the farms downstream.",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The law says that animals may be kept without light. People ask whether that is right.",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The school law gives each child a free meal. Is that a good use of the money?",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "The law forbids all dogs in shops, also the guide dogs of blind people.",
+      "g": "c",
+      "e": {
+       "l": "good-law-for-bound-power",
+       "d": "mixes-the-tests"
+      },
+      "w": "w4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-powerful-and-the-park",
+   "can": "rewrite",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "Whoever annoys the council may not enter the park.",
+      "x": "annoys is not clear, and the council judges in its own cause; better: whoever breaks the lamps or benches may not enter for a month; the court decides"
+     },
+     {
+      "r": "From last summer on, ball games cost two dollars.",
+      "x": "nobody could know it last summer; better: from the first of next month, with a sign at each gate"
+     },
+     {
+      "r": "Everybody pays, except friends of the park.",
+      "x": "who is a friend, and who says so? better: a group that anybody can check, such as all under ten"
+     },
+     {
+      "r": "The guard decides about each penalty, and that is final.",
+      "x": "one person makes, uses and judges the rule; better: a list of fixed penalties and a board that hears both sides"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up town makes this rule for its park: {r}",
+   "ask": "test it with four questions: can people know it in time? does it speak to all? will it be used alike? who decides in a dispute, and are they free to decide against the powerful? | write a better rule | one try: {x} | then play the mayor: find a gap in your new rule and use it for yourself; close the gap | last question: your rule may pass all four tests; is it also a good rule? that is another question; answer it in one sentence",
+   "watch": [
+    {
+     "see": "your rule needs ten sentences",
+     "means": "too long is also hard to know",
+     "next": "keep the ones that change what somebody may do"
+    },
+    {
+     "see": "you leave no room at all for special cases",
+     "means": "then the rule can be hard on somebody",
+     "next": "name who may allow an exception, and by what reason"
+    },
+    {
+     "see": "you find no gap",
+     "means": "powerful people are inventive",
+     "next": "ask: who appoints the ones that decide?"
+    },
+    {
+     "see": "your rule is fair in form and still bad",
+     "means": "you have seen the difference that thinkers argue about",
+     "next": "say what you would change in what it demands"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "with-and-without",
+   "can": "defend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "An honest ruler does not need laws. Laws only slow good people down.",
+      "a": "who checks that the ruler is honest, and who comes after?",
+      "o": "rules can be stiff; there must be room for judgment"
+     },
+     {
+      "c": "We won the election, so we may do whatever we like.",
+      "a": "the vote says who governs; the law says how; tomorrow others may win",
+      "o": "courts should not decide what the voters should decide"
+     },
+     {
+      "c": "In danger one must be free to act outside the law.",
+      "a": "laws can plan for danger: for a short time, for a named purpose, checked by others",
+      "o": "in a flood there is no time for ten forms"
+     },
+     {
+      "c": "The law was used by the book, so it was just.",
+      "a": "laws that shut people out by race or sex were also used by the book",
+      "o": "to follow known rules is still worth something: people could at least see and attack them"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "somebody says: “{c}”",
+   "ask": "what is true in it? | then answer it | one answer: {a} | one point for the other side: {o} | make a small story in two versions: in one the law binds the powerful, in the other it does not; who can plan the next year, and who cannot? | thinkers disagree whether the rule of law is only about form (known, general, the same for all) or also about good content such as human rights; give one reason for each",
+   "watch": [
+    {
+     "see": "your answer is only: that is dangerous",
+     "means": "for whom, and how?",
+     "next": "name one person whom it would hit"
+    },
+    {
+     "see": "you use a real politician as the example",
+     "means": "then the talk turns to that person",
+     "next": "take a made-up land"
+    },
+    {
+     "see": "both versions of your story end well",
+     "means": "then the ruler happened to be kind",
+     "next": "change the ruler and tell it again"
+    },
+    {
+     "see": "you say that the content belongs to it",
+     "means": "many thinkers say so; others want to keep the two questions apart",
+     "next": "say what each side gains"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "real governments of today": "left out on purpose",
+  "whether an undemocratic state can have it": "thinkers differ; it is told, and the game asks only what a sentence is about",
+  "who makes, carries out and judges laws": "laws-and-government-basics",
+  "mending a house rule": "fairness-and-rules"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/rule-of-law/"
+ ],
+ "lines": {
+  "test": "in these made-up places, which test fails?",
+  "test.k": "people can follow only a rule that is public, clear and made before the act",
+  "test.a": "the words of the rule pick out a person or a hidden few; a law should speak to all who do a certain thing",
+  "test.w1": "it sounds general, but it is cut to fit one shop",
+  "test.u": "the rule itself speaks to all, but some are let off and others are not",
+  "test.j": "the one who decides is a party, is under pressure, or never hears the other side",
+  "what": "what is this sentence about?",
+  "what.l": "it is about how power is used: by known rules, also against the powerful",
+  "what.w1": "whether people chose him is one question; whether law binds him is another",
+  "what.w2": "the text says elected, but the point is what he does with the courts",
+  "what.d": "it is about how the rulers got there and how they can be voted out: democracy",
+  "what.c": "it is about what the law demands: is it just, wise, kind?",
+  "what.w3": "it is public and used by the book; what one can object to lies in what it demands",
+  "what.w4": "it speaks to all, and one can still ask whether it is just"
+ }
+}

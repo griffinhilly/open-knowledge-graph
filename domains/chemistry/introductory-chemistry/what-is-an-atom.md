@@ -20,44 +20,67 @@ status: validated
 # What Is an Atom?
 
 ## Core Idea
-An atom is the smallest particle of an element that still has the properties of that element. Everything around you — the air you breathe, the water you drink, the metal in a coin — is made of atoms. Atoms are far too small to see with your eyes or even with most microscopes, but scientists have developed models and tools that confirm their existence. Understanding atoms is the key to understanding why substances behave the way they do.
+An atom is the smallest bit of an element that still is that element. It has a tiny, heavy nucleus of protons and neutrons, with light electrons around it. The number of protons says which element it is. You, the air, water and metal are all made of atoms, far too small for your eye.
 
 ## How It's Best Learned
-Start with observable matter (a piece of copper wire, a glass of water) and ask: "What would happen if I kept cutting this into smaller and smaller pieces?" Use animations or simulations that zoom in from everyday objects to the atomic scale to build intuition about just how small atoms really are.
+Do these steps alone or with a partner.
+
+1. Cut a strip of paper 10 cm long in half as often as you can, and count. About 30 halvings lead to the width of an atom.
+2. Draw a carbon atom as dots on rings, then as a cloud. Write under each what it is good for.
+3. For each part of the atom, learn three facts: where it is, what charge it has, and whether it is light or heavy.
+4. Take a neutral atom with 11 protons and 12 neutrons. Say how many electrons it has and which element it is: sodium.
+5. If you are stuck, ask first for the number of protons.
+
+If you watch an animation, look for what it gets wrong in size.
 
 ## Common Misconceptions
-- Atoms are not the smallest things that exist — they are made of even smaller particles (protons, neutrons, and electrons), but they are the smallest unit that keeps an element's identity.
-- Atoms are not like tiny solid balls — most of an atom is actually empty space.
-- Atoms do not look like the miniature solar-system diagrams often shown in textbooks — those are simplified models.
-- You cannot see individual atoms with a regular microscope, but specialized instruments like scanning tunneling microscopes can image them.
+- “An atom looks like a small solar system.” Electrons have no such paths, and one can only say where they are likely to be.
+- “A copper atom is a tiny piece of shiny red metal.” Color and shine need very many atoms.
+- It is easy to believe that an atom that loses an electron is another element. Only the number of protons counts.
+- “There is air between the parts of an atom.” Air itself is made of atoms.
+- “No instrument can show atoms.” Some feel them out one by one with a very fine tip.
 
 ## Questions
 
 ```yaml
-- question: "What is the smallest particle of an element that still has the properties of that element?"
+- question: "An atom has 11 protons, 12 neutrons and 10 electrons. What is it?"
   type: multiple-choice
-  options: ["A molecule", "An atom", "An electron", "A cell"]
-  answer: 1
-  explanation: "An atom is the smallest unit of an element that retains the chemical identity of that element. Molecules are made of atoms bonded together, electrons are subatomic particles inside atoms, and cells are biological structures made of many molecules."
+  options: ["Sodium, with one electron too few", "Neon, since it has 10 electrons", "A neutral atom, since 11 and 12 balance", "Magnesium, since it has 12 neutrons"]
+  answer: 0
+  explanation: "11 protons make it sodium. One plus has no partner, so it is an ion of sodium. Neither electrons nor neutrons give the name."
 
-- question: "Atoms are the smallest things that exist in nature."
+- question: "A single gold atom is a tiny piece of yellow, shiny metal."
   type: true-false
   answer: false
-  explanation: "Atoms are made of even smaller subatomic particles — protons, neutrons, and electrons. However, atoms are the smallest unit that still has the chemical properties of a particular element."
+  explanation: "Color and shine come from very many atoms together. One atom is gold because of its 79 protons."
 
 - question: "Why can't you see individual atoms with a regular optical microscope?"
   type: short-answer
   answer: "Atoms are far too small — they are smaller than the wavelengths of visible light, so optical microscopes cannot resolve them."
-  explanation: "Visible light has wavelengths hundreds of times larger than an atom. Since optical microscopes work by focusing light, they cannot produce images of objects smaller than those wavelengths. Specialized instruments like electron microscopes or scanning tunneling microscopes use different methods to image atoms."
+  explanation: "Visible light has wavelengths thousands of times larger than an atom. Since optical microscopes work by focusing light, they cannot produce images of objects smaller than those wavelengths. Specialized instruments like electron microscopes or scanning tunneling microscopes use different methods to image atoms."
 ```
 
 ## Explainer
-You already know that matter can be classified as pure substances or mixtures, and that matter can undergo physical and chemical changes. But what is matter actually made of at the tiniest level? The answer is **atoms** — incredibly small particles that are the building blocks of every element.
+Cut a strip of copper in half, again and again. Is there an end? Yes: one atom.
 
-Imagine taking a piece of aluminum foil and tearing it in half, then in half again, over and over. Eventually — long before you could actually do this by hand — you would reach a single **atom** of aluminum. That atom is the smallest piece that is still aluminum. If you broke it apart further, you would no longer have aluminum; you would have the subatomic particles that make up all atoms.
+An **atom** is the smallest bit of an element that is still that element. It is about a ten-millionth of a millimeter wide. Ten million side by side make one millimeter. A human hair is about a million carbon atoms wide.
 
-How small are atoms? A single sheet of paper is about a million atoms thick. If you lined up atoms side by side, it would take roughly 10 million of them to span one millimeter. Scientists cannot see atoms with ordinary light, but they know atoms exist because of overwhelming evidence: the way gases behave, the patterns that appear when X-rays pass through crystals, and images from modern instruments that can detect individual atoms on a surface.
+Inside is a **nucleus** of **protons**, with plus charge, and **neutrons**, with no charge. Around it are **electrons**, with minus charge. Nearly all the mass is in the nucleus.
 
-The idea of atoms has been around for more than two thousand years — ancient Greek philosophers proposed that matter might be made of tiny, indivisible particles. But it was not until the 1800s that scientists like John Dalton gathered experimental evidence showing that elements combine in fixed ratios, which only makes sense if matter is made of discrete particles. Today, the **atomic model** has been refined far beyond Dalton's original idea, but the core concept remains: atoms are the fundamental units of elements.
+The name comes from the protons. An atom with 6 is carbon, with 8 oxygen, with 29 copper and with 79 gold. This number is the **atomic number**.
 
-Understanding atoms opens the door to explaining nearly everything in chemistry. Why does iron rust? Why does salt dissolve in water? Why is diamond so hard? The answers all come back to what atoms are, how they are arranged, and how they interact with each other. As you learn more about the particles inside atoms and how atoms bond together, the behavior of the materials in your everyday life will start to make much more sense.
+**Worked example.** A neutral atom has 29 protons and 34 neutrons.
+
+Name: copper.
+Electrons: 29, so that plus and minus balance.
+Mass number, protons and neutrons together: 29 + 34 = 63.
+It loses 2 electrons: still copper, now an **ion** with a charge of +2.
+Another atom has 36 neutrons: also copper, a little heavier. The two are **isotopes**.
+
+Electrons do not run on rings like planets. A model today shows a cloud of places where they are likely to be.
+
+How large is the nucleus? If it were a pea, the atom would be as wide as a sports field.
+
+How do we know about atoms? Elements join in fixed amounts, which John Dalton explained with atoms. Today instruments show single atoms on a surface.
+
+One atom has no color and does not melt. Such things need crowds of atoms.

@@ -1,0 +1,810 @@
+{
+ "topic": "account-creation-security",
+ "learner": "self",
+ "understand": {
+  "need": "first question: do I need an account at all? many pages work without one",
+  "age": "accounts have a minimum age: often 13 in the US, up to 16 in some countries, 18 for some services; under it only with a parent; a false birthday can cost you the account and its protection for young people",
+  "order": "before: real site, age, what it wants to know | while: own random password, few facts, no permission it does not need | after: second step, recovery address, backup codes, privacy settings",
+  "second": "second step, from good to best: a code by text message, an authenticator app (makes codes on your device), a security key (a small device); a passkey replaces the password: your device signs in for you and only on the real site",
+  "questions": "security questions are weak: others can find out the answers; give a made-up answer and keep it in the manager",
+  "perm": "a permission lets an app use something, such as camera, place or contacts; refuse what the job does not need"
+ },
+ "can": {
+  "go": {
+   "claim": "explain",
+   "does": "decides whether to go on, to ask a parent or to leave"
+  },
+  "step": {
+   "claim": "recognize",
+   "does": "knows the kinds of proof at sign-in and their weak points"
+  },
+  "sheet": {
+   "claim": "produce",
+   "does": "writes a sign-up sheet for others"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "judges a sign-up page"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor of the right answer",
+   "suggests": "the two may still be one thing for you",
+   "next": "say in one sentence what the one does and the other does not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not know the word yet",
+   "next": "read the meaning on the page once more, then find the word in the clue that decides"
+  },
+  "goes-on-too-soon": {
+   "looks": "would go on although something must be settled first",
+   "suggests": "the button is right there",
+   "next": "ask: which question was skipped?"
+  },
+  "leaves-too-soon": {
+   "looks": "would leave although it is a normal step",
+   "suggests": "may take each question for a trap",
+   "next": "ask: does the site need this for its job?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "go-on-ask-or-leave",
+   "can": "go",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "go",
+    "groups": {
+     "g": "go on",
+     "p": "stop, a parent decides",
+     "l": "leave the page"
+    },
+    "items": [
+     {
+      "t": "You read a page of the public library; no account is needed.",
+      "g": "g",
+      "e": {
+       "p": "leaves-too-soon",
+       "l": "leaves-too-soon"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Your teacher gave the class accounts for the math site; you choose a nickname.",
+      "g": "g",
+      "e": {
+       "p": "leaves-too-soon",
+       "l": "leaves-too-soon"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Your parent set the account up with you; now you choose a picture of a fox.",
+      "g": "g",
+      "e": {
+       "p": "leaves-too-soon",
+       "l": "leaves-too-soon"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The box for a middle name says “optional”; you leave it empty.",
+      "g": "g",
+      "e": {
+       "p": "leaves-too-soon",
+       "l": "leaves-too-soon"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A pop-up asks for your contacts; you tap “Don’t allow” and the app goes on.",
+      "g": "g",
+      "e": {
+       "p": "leaves-too-soon",
+       "l": "leaves-too-soon"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "At the end the site you set up with a parent offers a second step; you both turn it on.",
+      "g": "g",
+      "e": {
+       "p": "leaves-too-soon",
+       "l": "leaves-too-soon"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The manager suggests a random password of 18 characters.",
+      "g": "g",
+      "e": {
+       "p": "leaves-too-soon",
+       "l": "leaves-too-soon"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "An educational game lets you play as a guest.",
+      "g": "g",
+      "e": {
+       "p": "leaves-too-soon",
+       "l": "leaves-too-soon"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The site says: “You must be 13 or older.”",
+      "g": "p",
+      "e": {
+       "g": "goes-on-too-soon"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "To go on, you must enter a parent’s email.",
+      "g": "p",
+      "e": {
+       "g": "goes-on-too-soon"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "After a free week the app will take $8 a month.",
+      "g": "p",
+      "e": {
+       "g": "goes-on-too-soon"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The page asks for a card number to check the age.",
+      "g": "p",
+      "e": {
+       "g": "goes-on-too-soon"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A box says: “I am 18 or have my parents’ permission.”",
+      "g": "p",
+      "e": {
+       "g": "goes-on-too-soon"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The chat site for hobbies lets grown-ups who are strangers write to you.",
+      "g": "p",
+      "e": {
+       "g": "goes-on-too-soon"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A shop wants your home address to send a poster.",
+      "g": "p",
+      "e": {
+       "g": "goes-on-too-soon"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The contest asks for a photo of you.",
+      "g": "p",
+      "e": {
+       "g": "goes-on-too-soon"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The page asks for the password of your mail, “to connect faster”.",
+      "g": "l",
+      "e": {
+       "g": "goes-on-too-soon",
+       "p": "goes-on-too-soon"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“Tell nobody at home that you joined,” says the welcome text.",
+      "g": "l",
+      "e": {
+       "g": "goes-on-too-soon",
+       "p": "goes-on-too-soon"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "You win a phone if you type in your password from school.",
+      "g": "l",
+      "e": {
+       "g": "goes-on-too-soon",
+       "p": "goes-on-too-soon"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The address is one letter off from the site you know.",
+      "g": "l",
+      "e": {
+       "g": "goes-on-too-soon",
+       "p": "goes-on-too-soon"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Somebody in the chat offers to sign you up if you send the code you just got.",
+      "g": "l",
+      "e": {
+       "g": "goes-on-too-soon",
+       "p": "goes-on-too-soon"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "To join, you should send a picture without clothes, “to prove your age”.",
+      "g": "l",
+      "e": {
+       "g": "goes-on-too-soon",
+       "p": "goes-on-too-soon"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The page will not close and shouts that your device is infected.",
+      "g": "l",
+      "e": {
+       "g": "goes-on-too-soon",
+       "p": "goes-on-too-soon"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The sign-up asks you to turn off the protection of your computer first.",
+      "g": "l",
+      "e": {
+       "g": "goes-on-too-soon",
+       "p": "goes-on-too-soon"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A weather app asks for your place; you type the name of a town instead.",
+      "g": "g",
+      "e": {
+       "l": "leaves-too-soon",
+       "p": "leaves-too-soon"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The game asks what to call you; you type “foxglove9”.",
+      "g": "g",
+      "e": {
+       "l": "leaves-too-soon",
+       "p": "leaves-too-soon"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The game is free, but each new level costs “gems” that one buys.",
+      "g": "p",
+      "e": {
+       "g": "goes-on-too-soon"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "To go on, you must give a phone number, “to protect your account”.",
+      "g": "p",
+      "e": {
+       "g": "goes-on-too-soon"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A box says: “Type in your friend’s password too, and you both get a prize.”",
+      "g": "l",
+      "e": {
+       "g": "goes-on-too-soon",
+       "p": "goes-on-too-soon"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The page says: “Sign up in 60 seconds, or your photos will be deleted.”",
+      "g": "l",
+      "e": {
+       "g": "goes-on-too-soon",
+       "p": "goes-on-too-soon"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-proof-is-it",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "proof",
+    "pairs": [
+     {
+      "q": "Six digits arrive as a text message on your phone.",
+      "a": "code by text message",
+      "near": [
+       "authenticator app",
+       "backup codes"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "Somebody who takes over your phone number gets it too.",
+      "a": "code by text message",
+      "near": [
+       "authenticator app",
+       "backup codes"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "Without a phone signal it does not reach you.",
+      "a": "code by text message",
+      "near": [
+       "authenticator app",
+       "backup codes"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "A program on your phone shows new digits every half minute, also without a signal.",
+      "a": "authenticator app",
+      "near": [
+       "code by text message",
+       "security key"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "You scan a square code once; from then on the phone makes the digits itself.",
+      "a": "authenticator app",
+      "near": [
+       "code by text message",
+       "security key"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "Its digits keep changing, and whoever takes over your phone number does not get them.",
+      "a": "authenticator app",
+      "near": [
+       "code by text message",
+       "security key"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "You plug a small thing into the computer and touch it.",
+      "a": "security key",
+      "near": [
+       "passkey",
+       "authenticator app"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "It hangs on the key ring and has no screen and no digits.",
+      "a": "security key",
+      "near": [
+       "passkey",
+       "authenticator app"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "The Federal Trade Commission calls it the strongest second step.",
+      "a": "security key",
+      "near": [
+       "passkey",
+       "authenticator app"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "There is no password at all; your device signs in after you unlock it.",
+      "a": "passkey",
+      "near": [
+       "security key",
+       "authenticator app"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "You unlock with a finger or a PIN, and the finger stays on the device.",
+      "a": "passkey",
+      "near": [
+       "security key",
+       "authenticator app"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "It takes the place of the password, and a false page cannot use it.",
+      "a": "passkey",
+      "near": [
+       "security key",
+       "authenticator app"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "Ten numbers on paper, each good for one time, lie in a drawer.",
+      "a": "backup codes",
+      "near": [
+       "code by text message",
+       "security question"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "You print them when you turn on the second step, and hope never to need them.",
+      "a": "backup codes",
+      "near": [
+       "code by text message",
+       "security question"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "One is crossed out: he used it when his phone fell into the lake.",
+      "a": "backup codes",
+      "near": [
+       "code by text message",
+       "security question"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "“What was the name of your first pet?”",
+      "a": "security question",
+      "near": [
+       "backup codes",
+       "passkey"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "An old classmate could answer it for you.",
+      "a": "security question",
+      "near": [
+       "backup codes",
+       "passkey"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "You type a made-up answer, “lamp seventeen”, and keep it in the manager.",
+      "a": "security question",
+      "near": [
+       "backup codes",
+       "passkey"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "You change your phone number and forget to tell the site. Now no digits reach you.",
+      "a": "code by text message",
+      "near": [
+       "authenticator app",
+       "backup codes"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "The site writes: “We have sent six digits to the number ending in 42.”",
+      "a": "code by text message",
+      "near": [
+       "authenticator app",
+       "backup codes"
+      ],
+      "w": "w20"
+     },
+     {
+      "q": "In a plane without any connection, your phone still shows fresh digits.",
+      "a": "authenticator app",
+      "near": [
+       "code by text message",
+       "security key"
+      ],
+      "w": "w21"
+     },
+     {
+      "q": "Your phone keeps a short list of sites, each with digits that soon change.",
+      "a": "authenticator app",
+      "near": [
+       "code by text message",
+       "security key"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "He keeps a second one at home, in case the small thing on his key ring gets lost.",
+      "a": "security key",
+      "near": [
+       "passkey",
+       "authenticator app"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "She holds a small tag against the back of the phone to finish signing in.",
+      "a": "security key",
+      "near": [
+       "passkey",
+       "authenticator app"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "You sign in with the same look at the camera that unlocks your phone. You typed nothing.",
+      "a": "passkey",
+      "near": [
+       "security key",
+       "authenticator app"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "The site is robbed. It never had a password of yours, only a part that is useless to thieves.",
+      "a": "passkey",
+      "near": [
+       "security key",
+       "authenticator app"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "The site shows ten numbers once and says: “Keep these in a safe place.”",
+      "a": "backup codes",
+      "near": [
+       "code by text message",
+       "security question"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "Seven of the ten are left on the sheet.",
+      "a": "backup codes",
+      "near": [
+       "code by text message",
+       "security question"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "“In which town was your mother born?”",
+      "a": "security question",
+      "near": [
+       "backup codes",
+       "passkey"
+      ],
+      "w": "w29"
+     },
+     {
+      "q": "A stranger finds the answer in an old birthday post.",
+      "a": "security question",
+      "near": [
+       "backup codes",
+       "passkey"
+      ],
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-sign-up-sheet",
+   "can": "sheet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "for": "a cousin of 13 who wants an account on a drawing site",
+      "x": "strangers can write comments there"
+     },
+     {
+      "for": "a neighbor of 70 who opens a first mail account",
+      "x": "has a phone with keys only, no smartphone"
+     },
+     {
+      "for": "a class that will share one account for a robot club",
+      "x": "six people know the password"
+     },
+     {
+      "for": "a friend who opens an account for each game and forgets it",
+      "x": "has 40 old accounts"
+     }
+    ]
+   },
+   "materials": "one sheet of paper and a pencil",
+   "setup": "write a sheet for {for} | mind this: {x}",
+   "ask": "three boxes: before, while, after | at most three lines in each, each begins with a verb | before: do I need it, is it the real site, am I old enough? | while: a password of its own, only the required facts, no permission without need | after: second step, a way back, who can see me and write to me? | now cross out the line that matters least, and defend your choice | read the sheet as the person: which word is unclear?",
+   "watch": [
+    {
+     "see": "fifteen lines",
+     "means": "nobody will read them",
+     "next": "ask: which three prevent most harm?"
+    },
+    {
+     "see": "forgets the way back",
+     "means": "the most common reason for a lost account",
+     "next": "ask: what if the phone sinks?"
+    },
+    {
+     "see": "writes the same sheet for all",
+     "means": "the neighbor has no app",
+     "next": "ask: which second step fits this person?"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts | open no account for this"
+  },
+  {
+   "id": "read-the-sign-up-page",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "page": "name, email, birthday, phone, school; all with a star; “By going on you accept everything”",
+      "v": "phone and school are not needed to play; no choice is offered; ask or look for another game"
+     },
+     {
+      "page": "nickname and email; “Under 13? Ask a parent to sign up”; a link to the privacy page in plain words",
+      "v": "little is asked, the age is taken seriously; a parent can look at it with you"
+     },
+     {
+      "page": "a big button “Accept all”, and in small gray letters “Choose”",
+      "v": "the design pushes; take the small one"
+     },
+     {
+      "page": "a box already ticked: “Yes, share my contacts so that friends find me”",
+      "v": "it gives away other people’s numbers; untick it"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "draw the sign-up page of a made-up game, with: {page}",
+   "ask": "mark with a plus what speaks for the site, with a minus what speaks against it | one view: {v} | what does the site gain from each field? | redraw the page so that it is fair and short | which fields are left? why each of them? | say when you would leave the page without an account",
+   "watch": [
+    {
+     "see": "all minus",
+     "means": "a site needs something to know you again",
+     "next": "ask: which field can it not do without?"
+    },
+    {
+     "see": "all fine",
+     "means": "we are used to such pages",
+     "next": "ask: what happens to the school name?"
+    },
+    {
+     "see": "enters a false birthday to get on",
+     "means": "many do; it can cost the account and the protection for young people",
+     "next": "ask a parent, or choose another site"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts | on paper only | a site or a person that wants a picture of you or a secret: a picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid; you may still tell and get help | what you can do alone: send nothing more, pay nothing, do not go to meet them; report the account to the site, then block it; keep your profile and the messages; do not copy the picture or send it on | with an adult you trust: tell one today; if the first one does not help, tell another | in the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org | free help to take pictures down without uploading them: takeitdown.ncmec.org | a person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number; a shared device can show what was looked at | thoughts of dying or of hurting yourself: call or text 988, day or night | 911 if there is danger now"
+  }
+ ],
+ "left_out": {
+  "making the password": "creating-strong-unique-passwords",
+  "after a leak": "password-management-and-accounts",
+  "getting back in": "account-login-and-password-recovery",
+  "which fields to fill": "form-filling-and-data-entry-safety"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/creating-strong-passwords-and-other-ways-protect-your-accounts",
+  "https://consumer.ftc.gov/articles/use-two-factor-authentication-protect-your-accounts",
+  "https://support.google.com/accounts/answer/1350409",
+  "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online",
+  "https://pages.nist.gov/800-63-4/sp800-63b.html",
+  "https://www.ncsc.gov.uk/passkeys (opened for password-security)"
+ ],
+ "lines": {
+  "go": "you are 12 and live in the US. You sign up for something. What now?",
+  "go.g": "this is a normal step, and it asks for nothing special",
+  "go.p": "the rules on age, money or contracts need an adult",
+  "go.l": "no honest site asks for this",
+  "go.w1": "reading needs no sign-up",
+  "go.w2": "the school has set it up",
+  "go.w3": "a drawing shows nothing about you",
+  "go.w4": "optional means that you may skip it",
+  "go.w5": "refusing is allowed",
+  "go.w6": "that makes the account safer",
+  "go.w7": "long and random is what you want",
+  "go.w8": "without an account you give nothing",
+  "go.w9": "at 12 the rule is not met; a false birthday is no way round it",
+  "go.w10": "the parent must know and agree; it is not for you to do alone",
+  "go.w11": "money and a contract belong to an adult",
+  "go.w12": "a card is an adult’s matter",
+  "go.w13": "ticking it without asking would be untrue",
+  "go.w14": "a parent looks at who can reach you",
+  "go.w15": "address and order go through a parent",
+  "go.w16": "a picture of you is given only with a parent’s yes",
+  "go.w17": "no other site needs that password",
+  "go.w18": "honest sites want no secrets from parents",
+  "go.w19": "a password is never a price",
+  "go.w20": "it may be a copy made to collect data",
+  "go.w21": "the code would open your own account",
+  "go.w22": "never; it is against the law to ask, it is not your fault, tell an adult you trust",
+  "go.w23": "close the browser; do not call the number",
+  "go.w24": "an honest site never needs that",
+  "proof": "signing in: which kind of proof is this?",
+  "proof.why": "ask what you know, what you hold, and who could copy it",
+  "proof.w1": "it comes through the phone network",
+  "proof.w2": "that is its weak point; it is still better than none",
+  "proof.w3": "it has to be sent to you",
+  "proof.w4": "the digits are made on the device",
+  "proof.w5": "nothing has to be sent",
+  "proof.w6": "the digits never travel through the phone network",
+  "proof.w7": "it is a device made only for signing in",
+  "proof.w8": "you need the thing itself",
+  "proof.w9": "there is no code that could be stolen",
+  "proof.w10": "it replaces the password",
+  "proof.w11": "the site gets only a proof",
+  "proof.w12": "the device compares the address",
+  "proof.w13": "they are for the day the phone is lost",
+  "proof.w14": "they are the way back in",
+  "proof.w15": "each works once",
+  "proof.w16": "many people may know the answer",
+  "proof.w17": "that is why it is weak",
+  "proof.w18": "a made-up answer cannot be looked up",
+  "go.w25": "The app works, and it learns less about you.",
+  "go.w26": "A nickname tells nothing about you.",
+  "go.w27": "Buying is a matter for the adult who pays.",
+  "go.w28": "A parent can judge whether the number is needed.",
+  "go.w29": "Nobody honest collects other people’s passwords.",
+  "go.w30": "A threat with a clock is meant to stop you from thinking.",
+  "proof.w19": "They still go to the old number.",
+  "proof.w20": "The site sends it to your phone number.",
+  "proof.w21": "The phone works them out by itself.",
+  "proof.w22": "One program can make the digits for many sites.",
+  "proof.w23": "It is an object, so it can be lost.",
+  "proof.w24": "Some work without a plug, by being held close.",
+  "proof.w25": "Unlocking the device is all you do.",
+  "proof.w26": "The secret part stays with you, not with the site.",
+  "proof.w27": "They are made ahead of time, for an emergency.",
+  "proof.w28": "Each one is used up when it has worked.",
+  "proof.w29": "Relatives and old posts can give the answer.",
+  "proof.w30": "Facts about you are not secrets."
+ }
+}

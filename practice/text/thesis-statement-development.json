@@ -1,0 +1,192 @@
+{
+ "title": "Developing a Thesis Statement",
+ "intro": "You are learning to write a thesis, one sentence that says what your text will show.",
+ "errors": {
+  "takes-a-topic-for-a-claim": {
+   "means": "This is a topic or a plan. It may sound like the start of an essay.",
+   "next": "Answer it with “That is not true!” and see whether that makes sense."
+  },
+  "takes-a-fact-for-a-claim": {
+   "means": "This is a fact, though you may know it only now.",
+   "next": "Ask whether you could look it up or measure it and be done."
+  },
+  "takes-a-claim-for-a-fact": {
+   "means": "This is a claim, though you may agree with it strongly.",
+   "next": "Ask whether a fair person could say no and give a reason."
+  },
+  "overlooks-the-statement": {
+   "means": "This is a full statement, not only a topic.",
+   "next": "Find what is said about the thing."
+  },
+  "picks-what-speaks-for-it": {
+   "means": "This finding supports the thesis. Support is easier to spot.",
+   "next": "Ask whether the author would be glad to read it."
+  },
+  "picks-what-does-not-touch-it": {
+   "means": "This is on the same subject, but it leaves the thesis as it was.",
+   "next": "Ask whether it makes the thesis less likely."
+  }
+ },
+ "tasks": {
+  "topic-fact-or-claim": {
+   "title": "Topic, fact or claim?",
+   "about": "You tell a topic, a fact and a claim apart."
+  },
+  "what-would-speak-against-it": {
+   "title": "What would speak against it?",
+   "about": "You find a finding that could hurt a thesis."
+  },
+  "from-a-topic-to-a-thesis": {
+   "title": "From a topic to a thesis",
+   "materials": "paper, or a blank document",
+   "setup": "The topic: {t}.",
+   "say": "Ask five questions about it. One could be:\n“{q}”\nChoose the one whose answer you want to know.\nAnswer it in one sentence, for example:\n“{c}”\nTest 1: could a fair person say no? Write that no down.\nTest 2: add “because” and two reasons.\nTest 3: what finding would speak against you?\nChange the sentence until it passes all three.\nSay topic, question and thesis, and hear it get sharper.",
+   "watch": [
+    {
+     "see": "If your sentence begins “I will write about”:",
+     "means": "It is still a plan.",
+     "next": "Cross out those words and say what you think of the thing."
+    },
+    {
+     "see": "If nobody could say no:",
+     "means": "It may be a fact.",
+     "next": "Ask “So what?” and answer that."
+    },
+    {
+     "see": "If it says “always” or “everybody”:",
+     "means": "One exception breaks it.",
+     "next": "Try “often,” “in our class” or “for me.”"
+    },
+    {
+     "see": "If you no longer believe it after the second reason:",
+     "means": "That is a real discovery.",
+     "next": "Change the thesis, not the reasons."
+    }
+   ],
+   "values": {
+    "why do people keep shoes that hurt?": "Why do people keep shoes that hurt?",
+    "when is waiting a good thing?": "When is waiting a good thing?",
+    "what does a map leave out?": "What does a map leave out?",
+    "is a silent room a friendly room?": "Is a silent room a friendly room?"
+   }
+  },
+  "cut-it-to-fit": {
+   "title": "Cut it to fit",
+   "materials": "paper and a pencil",
+   "setup": "Somebody’s notes: {n}.\nTheir thesis:\n“{w}”",
+   "say": "Put a finger on each word of the thesis. Which note covers it?\nCross out what no note covers.\nWrite a thesis that the notes can carry.\nThen look at one possible answer:\n“{g}”\nWhat more notes would the wide version need?\nIs a narrow thesis weaker? Give a reason.\nDo the same with a text of your own.",
+   "watch": [
+    {
+     "see": "If your new thesis is only a fact:",
+     "means": "You cut too far.",
+     "next": "Say what the notes mean, not only what they hold."
+    },
+    {
+     "see": "If you keep the wide thesis and look for more notes:",
+     "means": "That is also a way, if you have the time.",
+     "next": "Count how many you would need."
+    },
+    {
+     "see": "If a note has no place under the thesis:",
+     "means": "Then the note goes, or the thesis changes.",
+     "next": "Decide which of the two is more interesting."
+    },
+    {
+     "see": "If your answer differs from the one given:",
+     "means": "Several answers fit.",
+     "next": "Test each word once more."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "tell.t1": "It names the role, but says nothing about it.",
+  "tell.t2": "It names wolves, but says nothing that the essay will show.",
+  "tell.t3": "It names a plan, but says nothing about the bicycle.",
+  "tell.t4": "It names a process, but says nothing about it.",
+  "tell.t5": "It names zoos and two times, but says nothing about them.",
+  "tell.t6": "It names three kinds of clouds, but says nothing about them.",
+  "tell.t7": "It names reasons, but says nothing about which side is right.",
+  "tell.t8": "It names two things, but says nothing about their link.",
+  "tell.t9": "It names a question, but says nothing that answers it.",
+  "tell.t10": "It names a life and its years, but says nothing about them.",
+  "tell.t11": "It names rain, but says none of the thoughts.",
+  "tell.t12": "It names bees, but says nothing yet of what one should know.",
+  "tell.f1": "A book on the play settles it.",
+  "tell.f2": "Watching and counting settles it.",
+  "tell.f3": "Counting the wheels settles it.",
+  "tell.f4": "A date in a record settles it.",
+  "tell.f5": "One example settles it.",
+  "tell.f6": "A science book settles it.",
+  "tell.f7": "A walk through the garden settles it.",
+  "tell.f8": "A look inside settles it.",
+  "tell.f9": "A few collectors settle it.",
+  "tell.f10": "A library list settles it.",
+  "tell.f11": "Rain measured every year settles it.",
+  "tell.f12": "Watching bees settles it.",
+  "tell.c1": "A fair person could say that the father does more harm.",
+  "tell.c2": "A fair person could say that the fear comes from real attacks.",
+  "tell.c3": "A fair person could say that the car changed more.",
+  "tell.c4": "A fair person could say that the money is needed elsewhere.",
+  "tell.c5": "A fair person could say that breeding rare animals is good treatment.",
+  "tell.c6": "A fair person could say that names spoil the view.",
+  "tell.c7": "A fair person could say that other lessons teach patience as well.",
+  "tell.c8": "A fair person could say that listening is enough.",
+  "tell.c9": "A fair person could say that people collect for money or for fun.",
+  "tell.c10": "A fair person could say that his courage was stronger.",
+  "tell.c11": "A fair person could say that the pipes keep the streets dry.",
+  "tell.c12": "A fair person could say that honeybees need help just as much.",
+  "tell": "What is it?",
+  "tell.t": "Nobody could answer: “That is not true.”",
+  "tell.f": "One look, one count or one book settles it.",
+  "tell.c": "A fair person could say no, and you could answer with “because.”",
+  "against.i1": "Which finding would speak against this thesis?",
+  "against.i1.why": "More mistakes make better work less likely.",
+  "against.i2": "Which finding would speak against this thesis?",
+  "against.i2.why": "Without sun, shade cannot be the reason.",
+  "against.i3": "Which finding would speak against this thesis?",
+  "against.i3.why": "The comparison turns the other way.",
+  "against.i4": "Which finding would speak against this thesis?",
+  "against.i4.why": "“Mostly” means more than half; the count says otherwise.",
+  "against.i5": "Which finding would speak against this thesis?",
+  "against.i5.why": "One test does not end the matter, but it speaks against the thesis.",
+  "against.i6": "Which finding would speak against this thesis?",
+  "against.i6.why": "A free and risky act does not fit fear.",
+  "against.i7": "Which finding would speak against this thesis?",
+  "against.i7.why": "More falls mean less safe.",
+  "against.i8": "Which finding would speak against this thesis?",
+  "against.i8.why": "A cat that chooses somebody else is a counterexample.",
+  "against.i9": "Which finding would speak against this thesis?",
+  "against.i9.why": "What comes later cannot be the cause of what came before.",
+  "against.i10": "Which finding would speak against this thesis?",
+  "against.i10.why": "“Everybody” falls with a single exception.",
+  "against.i11": "Which finding would speak against this thesis?",
+  "against.i11.why": "It lives where it should have died.",
+  "against.i12": "Which finding would speak against this thesis?",
+  "against.i12.why": "The empty chairs show what war takes; that does not sound like praise.",
+  "against.i13": "Which finding would speak against this thesis?",
+  "against.i13.why": "A town that tried it saw the reverse.",
+  "against.i14": "Which finding would speak against this thesis?",
+  "against.i14.why": "Fewer fish do not prove dirt, but they speak against cleaner water.",
+  "against.i15": "Which finding would speak against this thesis?",
+  "against.i15.why": "Laughing at somebody works against pity.",
+  "against.i16": "Which finding would speak against this thesis?",
+  "against.i16.why": "Here the paper map led people wrong.",
+  "against.i17": "Which finding would speak against this thesis?",
+  "against.i17.why": "Practice made a difference, and the thesis denies that.",
+  "against.i18": "Which finding would speak against this thesis?",
+  "against.i18.why": "One older clock is enough.",
+  "against.i19": "Which finding would speak against this thesis?",
+  "against.i19.why": "The cause cannot come after the effect.",
+  "against.i20": "Which finding would speak against this thesis?",
+  "against.i20.why": "More talk at the screen turns the comparison round.",
+  "against.i21": "Which finding would speak against this thesis?",
+  "against.i21.why": "One honest sentence breaks “nobody.”",
+  "against.i22": "Which finding would speak against this thesis?",
+  "against.i22.why": "The signs show that some were against it; popular becomes less sure.",
+  "against.i23": "Which finding would speak against this thesis?",
+  "against.i23.why": "A hero without courage would break the “must.”",
+  "against.i24": "Which finding would speak against this thesis?",
+  "against.i24.why": "The best ones do not fit the claim."
+ }
+}

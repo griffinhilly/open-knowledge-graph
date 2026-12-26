@@ -1,0 +1,164 @@
+{
+ "title": "Fables and their morals",
+ "intro": "You are learning how a very short story makes a point. You will test whether the plot carries the moral.",
+ "errors": {
+  "takes-it-as-shown": {
+   "means": "The sentence may be wise and still not come from this story.",
+   "next": "Name the event in the plot that proves it."
+  },
+  "takes-it-as-denied": {
+   "means": "The moral may only be about something else.",
+   "next": "Ask whether an event speaks against it."
+  },
+  "takes-it-as-off-topic": {
+   "means": "The moral may use other words than the story.",
+   "next": "Say the moral in the words of the story."
+  },
+  "mixes-up-near-ones": {
+   "means": "You may have read only half of the clue.",
+   "next": "Say in one line what sets the two apart."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may be guessing.",
+   "next": "Read that part of the lesson again and say it in your own words."
+  }
+ },
+ "tasks": {
+  "which-moral": {
+   "title": "Which moral?",
+   "about": "This checks that you can match a plot with the moral printed under it."
+  },
+  "does-the-plot-carry-it": {
+   "title": "Does the plot carry it?",
+   "about": "This checks that you can test a moral against what happens."
+  },
+  "write-one": {
+   "title": "Write a fable",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The moral, for you only:\n“{m}”\nThe animals:\n{a}\nThe place:\n{p}",
+   "say": "Write a fable of 80 to 130 words, and leave the moral out. Give it one wish, one choice and one consequence, which is what follows from the choice. Let the end come from the choice, not from chance. Show it to somebody, or read it again tomorrow. Which moral would a reader write under it? If it is another moral, change the plot, not the sentence.",
+   "watch": [
+    {
+     "see": "If an animal says the moral aloud:",
+     "means": "The plot does not carry it yet.",
+     "next": "Cross the sentence out and let something happen."
+    },
+    {
+     "see": "If the bad one is struck by lightning:",
+     "means": "Chance does the work.",
+     "next": "Let its own act bring the end."
+    },
+    {
+     "see": "When a reader finds another moral that fits:",
+     "means": "Your fable is richer than you planned.",
+     "next": "Decide which one you want and sharpen one event."
+    }
+   ],
+   "values": {
+    "a goose and a mole": "A goose and a mole.",
+    "under the city": "Under the city.",
+    "a squirrel and a snail": "A squirrel and a snail.",
+    "in an empty swimming pool": "In an empty swimming pool.",
+    "a parrot and a toad": "A parrot and a toad.",
+    "at a contest for singers": "At a contest for singers.",
+    "an owl and a hedgehog": "An owl and a hedgehog.",
+    "beside a road at night": "Beside a road at night.",
+    "a spider and a moth": "A spider and a moth.",
+    "in a theater": "In a theater."
+   }
+  },
+  "one-plot-two-morals": {
+   "title": "One plot, two morals",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The plot:\n{f}",
+   "say": "Write a moral that looks at one figure. Write a second one that looks at another figure or at another moment. Which event carries each of them? Somebody writes this:\n“{x}”\nSay what is wrong with that. Then compare:\n{k}\nSay which moral you would print, and for which readers.",
+   "watch": [
+    {
+     "see": "If both morals say the same in other words:",
+     "means": "You looked at one figure twice.",
+     "next": "Ask who else makes a choice."
+    },
+    {
+     "see": "If your moral is good advice but no event carries it:",
+     "means": "It was brought in from outside.",
+     "next": "Put your finger on the event."
+    },
+    {
+     "see": "When you agree with the grasshopper, or with the wolf’s critic:",
+     "means": "A fable can be argued with.",
+     "next": "Write one sentence to the collector."
+    }
+   ],
+   "values": {
+    "one collection says “Any excuse will serve a tyrant”, another prints no moral at all; the plot does not blame the lamb for arguing": "One collection says “Any excuse will serve a tyrant”, and another prints no moral at all. The plot does not blame the lamb for arguing.",
+    "nobody knows what Aesop said; the usual moral praises foresight, but you can also ask why the ants do not share": "Nobody knows what Aesop said. The usual moral praises foresight, which means planning ahead. You can also ask why the ants do not share.",
+    "one collection prints “Little by little does the trick”, two others “Necessity is the mother of invention”: one looks at patience, the other at the idea": "One collection prints “Little by little does the trick”, and two others print “Necessity is the mother of invention”. One looks at patience, the other at the idea.",
+    "it shows one race with a nap in it; one moral praises going on, another could warn against being too sure": "It shows one race with a nap in it. One moral praises going on, and another could warn against being too sure."
+   }
+  }
+ },
+ "lines": {
+  "moral": "Joseph Jacobs printed a moral under each fable. Which one belongs to this plot?",
+  "moral.why": "The moral says in general what happens here to one animal or person.",
+  "moral.w1": "The small one saves the big one.",
+  "moral.w2": "It loses the real thing for a picture.",
+  "moral.w3": "Plain food without danger is worth more to it.",
+  "moral.w4": "The praise was only a means.",
+  "moral.w5": "Each pebble helps a bit.",
+  "moral.w6": "He runs down what he would have liked.",
+  "moral.w7": "The old lies spoil the true call.",
+  "moral.w8": "The plan is fine, but nobody can carry it out.",
+  "moral.w9": "The gentle way works, the hard one does not.",
+  "moral.w10": "He wants more and has nothing left.",
+  "moral.w11": "Showing would teach more than telling.",
+  "moral.w12": "She has spent what she does not have yet.",
+  "moral.w13": "Together the sticks hold.",
+  "moral.w14": "The slow one does not stop.",
+  "moral.w15": "The voice gives it away.",
+  "moral.w16": "The guest pays back in kind.",
+  "moral.w17": "He wants company in his bad luck.",
+  "moral.w18": "The ants thought of winter in time.",
+  "moral.w19": "The greedy one does not think of thanks.",
+  "moral.w20": "They follow everybody and lose what they had.",
+  "moral.w21": "He looks like something he is not.",
+  "moral.w22": "The hole does him as much good as the gold did.",
+  "moral.w23": "The food would cost the wolf its freedom.",
+  "moral.w24": "First he must do his own part.",
+  "moral.w25": "One sure thing is enough.",
+  "moral.w26": "He keeps what he has.",
+  "test": "Under the plot stands a moral in quotation marks. Does the plot carry it?",
+  "test.y": "An event in the plot is a case of the moral.",
+  "test.n": "An event in the plot speaks against the moral.",
+  "test.o": "The sentence may be true, but nothing in this plot speaks for or against it.",
+  "test.w1": "The danger shows what the one is like.",
+  "test.w2": "The reeds live because they bend.",
+  "test.w3": "The frog is ruined by it.",
+  "test.w4": "The quarrel opens the way for the lion.",
+  "test.w5": "The antlers hold him fast.",
+  "test.w6": "The frogs fear even the hares.",
+  "test.w7": "The scolding does not get him out of the water.",
+  "test.w8": "His mercy saves him.",
+  "test.w9": "Each false reason is an excuse.",
+  "test.w10": "The wish leads to the fall.",
+  "test.w11": "She goes on and gets her drink.",
+  "test.w12": "The fastest loses here.",
+  "test.w13": "The true call comes too late because of the lies.",
+  "test.w14": "The lion needs the mouse.",
+  "test.w15": "Alone the sticks break.",
+  "test.w16": "Force fails here.",
+  "test.w17": "He ends up with nothing.",
+  "test.w18": "The rich table brings fear.",
+  "test.w19": "He wanted the cheese.",
+  "test.w20": "The plan stays undone.",
+  "test.w21": "Nobody asks him to share.",
+  "test.w22": "The dog is alone; no work is shared.",
+  "test.w23": "There is no friend in the story.",
+  "test.w24": "Sleep plays no part.",
+  "test.w25": "There is no talk of money.",
+  "test.w26": "No stranger asks for kindness.",
+  "test.w27": "Nobody practices anything.",
+  "test.w28": "Nobody lies.",
+  "test.w29": "He is not in a hurry.",
+  "test.w30": "Looks are not the subject."
+ }
+}

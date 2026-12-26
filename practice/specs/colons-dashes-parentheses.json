@@ -1,0 +1,986 @@
+{
+ "topic": "colons-dashes-parentheses",
+ "learner": "self",
+ "understand": {
+  "colon": "a colon announces: what follows delivers what was promised; in running text the part before it can stand alone",
+  "dashes": "a pair of dashes puts something in and raises the voice; at the end of a sentence one dash is enough",
+  "parens": "parentheses put something in and lower the voice; they always come in pairs",
+  "lift": "the test for a pair: lift out the inserted part; what is left must still be a whole sentence",
+  "near": "the sentence keeps its own marks: a comma or a period it needs stands after the closing parenthesis; a whole sentence that stands alone in parentheses keeps its period inside",
+  "choice": "often two or three marks are right; the choice tells the reader how loud the words are; people hear this a little differently",
+  "guides": "long dashes with no spaces are usual in American books, shorter ones with spaces in many British ones; a small letter or a capital after a colon: books of rules differ"
+ },
+ "can": {
+  "close": {
+   "claim": "produce",
+   "does": "puts the right marks where an inserted part ends"
+  },
+  "lift": {
+   "claim": "explain",
+   "does": "checks an insertion by lifting it out"
+  },
+  "loud": {
+   "claim": "explain",
+   "does": "says what three marks do to the same words"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses each mark once, for a reason, in a text for visitors"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "forgets-the-sentence-mark": {
+   "looks": "closes the parenthesis and stops there",
+   "suggests": "may think that the parenthesis does the work of the comma or the period",
+   "next": "lift out the inserted part: which mark does the rest need here?"
+  },
+  "adds-a-mark-for-nothing": {
+   "looks": "adds a comma or a period that the sentence does not need",
+   "suggests": "may think that an inserted part always brings a comma",
+   "next": "lift out the inserted part and read on: would a mark stand here?"
+  },
+  "period-on-the-wrong-side": {
+   "looks": "puts the period on the other side",
+   "suggests": "may go by the look of it",
+   "next": "ask: does the parenthesis hold a sentence of its own, with its own capital?"
+  },
+  "does-not-lift-it-out": {
+   "looks": "calls a broken sentence whole",
+   "suggests": "may read for the sense and fill in the gap",
+   "next": "cover the inserted part with a finger and read what is left aloud"
+  },
+  "misses-the-missing-mark": {
+   "looks": "overlooks that the pair is not closed",
+   "suggests": "may be used to a single dash at the end",
+   "next": "ask: where does the inserted part stop, and what shows it?"
+  },
+  "finds-fault-with-a-right-one": {
+   "looks": "calls a right sentence broken",
+   "suggests": "may think that any insertion disturbs",
+   "next": "cover the inserted part and read the rest"
+  }
+ },
+ "tasks": [
+  {
+   "id": "close-the-door",
+   "can": "close",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "close",
+    "groups": {
+     "o": "only )",
+     "c": "), with a comma",
+     "p": ") and then a period",
+     "i": "a period and then )"
+    },
+    "items": [
+     {
+      "t": "The bridge (built in 1902___ still carries trains.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "My aunt (a retired pilot___ keeps bees.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "Bring a coat (the warm one___ and two pairs of socks.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "The soup (Grandma’s recipe___ was gone in five minutes.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "The smallest of the dogs (Biscuit___ ran the fastest.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "Our street (all eleven houses of it___ has no name.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "She plays the oboe (a woodwind___ in two bands.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "The tickets (three dollars each___ are sold at the gate.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "His third novel (never finished___ lies in a museum.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "The lake (once a quarry___ is deeper than it looks.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "We asked the oldest neighbor (Mr. Adeyemi___ about the fire.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "The new rules (all nine of them___ fit on one page.",
+      "g": "o",
+      "e": {
+       "c": "adds-a-mark-for-nothing",
+       "p": "adds-a-mark-for-nothing",
+       "i": "adds-a-mark-for-nothing"
+      }
+     },
+     {
+      "t": "When the rain stopped (about noon___ we went out.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "If you see my brother (the tall one___ tell him to call.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "Although the film was long (three hours___ nobody left.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "Because the road was closed (again___ we took the ferry.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "After the last bell has rung (at four___ the halls are empty.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "As soon as the dough has risen (an hour or so___ heat the oven.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "While the judges talked (and talked___ the bands packed up.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "If it freezes (and it will___ bring the plants in.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "Before you sign anything (even a postcard___ read it twice.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "When Mei finally called (from Peru___ we all cheered.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "Unless the wind turns (not likely___ the smoke will reach us.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "Once the paint is dry (two days___ hang the picture up.",
+      "g": "c",
+      "e": {
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "We left early (about noon___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "She speaks four languages (one of them badly___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "The key hangs behind the door (the green one___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "They walked to the coast (forty miles___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "Nobody liked the ending (not even the author___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "He sold the boat for a dollar (no joke___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "Our train leaves from the far platform (number nine___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "The recipe needs only three things (plus salt___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "I have read all her books (some of them twice___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "The town has one traffic light (usually broken___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "We buried the time capsule under the oak (a tin box___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "Kofi won the chess prize (his fifth___",
+      "g": "p",
+      "e": {
+       "o": "forgets-the-sentence-mark",
+       "i": "period-on-the-wrong-side"
+      }
+     },
+     {
+      "t": "We left early. (It was barely noon___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "She speaks four languages. (I speak one___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "The key hangs behind the door. (Do not tell the twins___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "They walked to the coast. (The bus had broken down___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "Nobody liked the ending. (The author agreed with them later___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "He sold the boat for a dollar. (He had never liked water___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "Our train leaves from platform nine. (The sign is wrong___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "The recipe needs only three things. (Salt does not count___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "I have read all her books. (Some of them made me cry___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "The town has one traffic light. (It blinks all night___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "We buried the time capsule under the oak. (Nobody wrote down where___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     },
+     {
+      "t": "Kofi won the chess prize. (His sister had won it before him___",
+      "g": "i",
+      "e": {
+       "p": "period-on-the-wrong-side",
+       "o": "forgets-the-sentence-mark"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lift-it-out",
+   "can": "lift",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lift",
+    "groups": {
+     "k": "a whole sentence is left",
+     "b": "a broken sentence is left",
+     "m": "nobody can tell: the second mark is missing"
+    },
+    "items": [
+     {
+      "t": "My uncle — he hates boats — moved to an island.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "The winner (a girl of twelve) thanked her goat.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "We had one hour — no more — to clear the hall.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "The old clock — nobody winds it — still ticks.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "Her answer (a shrug) told us enough.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "The three cousins — Ana, Leo and Kofi — share one bike.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "The cake — all of it — was gone.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "This road (closed in winter) crosses the pass.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "He opened the box — slowly, with both hands — and laughed.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "The map — torn, stained, almost useless — saved us.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "Some birds (the swift, for example) sleep in the air.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "Our neighbor — I have told you about him — bought a drum.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "The first prize (a trip to the moon museum) went to Noor.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "Dinner — if you can call it that — was cold rice.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "The letter — or what was left of it — lay in the ashes.",
+      "g": "k",
+      "e": {
+       "b": "finds-fault-with-a-right-one",
+       "m": "finds-fault-with-a-right-one"
+      }
+     },
+     {
+      "t": "My uncle — moved to an island — with his two boats.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The winner (thanked her goat) in front of everybody.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "We — had one hour — to clear the hall.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The old clock — still ticks — in the hall.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Her answer (told us) enough.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The three cousins — share — one bike.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "This road (crosses) the pass in summer.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "He — opened — the box with both hands.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The map — saved — us from the swamp.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Our neighbor (bought) a drum last week.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Dinner — was cold — rice again.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The first prize (went) to a girl from our street.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "She — wrote — the whole song in one night.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The letter (lay in) the ashes until spring.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "If it rains, we — stay in and play — cards.",
+      "g": "b",
+      "e": {
+       "k": "does-not-lift-it-out"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "My uncle — he hates boats moved to an island.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "The winner (a girl of twelve thanked her goat.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "The old clock — nobody winds it still ticks.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "The three cousins — Ana, Leo and Kofi share one bike.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "This road (closed in winter crosses the pass.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "The map — torn, stained, almost useless saved us.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "Our neighbor — I have told you about him bought a drum.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "Her answer (a shrug told us enough.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "The letter — or what was left of it lay in the ashes.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "Dinner — if you can call it that was cold rice.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "Some birds (the swift, for example sleep in the air.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "The cake — every crumb of it was gone.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "My sister (the one with the drum lives upstairs.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "The last bus — always late never came at all.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     },
+     {
+      "t": "That song — the slow one made everybody cry.",
+      "g": "m",
+      "e": {
+       "k": "misses-the-missing-mark"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-volumes",
+   "can": "loud",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "The plan had one flaw: nobody had asked the owner.",
+      "b": "The plan had one flaw — nobody had asked the owner.",
+      "c": "The plan had one flaw (nobody had asked the owner).",
+      "n": "what comes in is the main news here, so many readers find the parentheses odd or funny"
+     },
+     {
+      "a": "My cousin, a trained nurse, took over.",
+      "b": "My cousin — a trained nurse — took over.",
+      "c": "My cousin (a trained nurse) took over.",
+      "n": "no colon fits in the middle; commas are the quiet middle way"
+     },
+     {
+      "a": "She won the race on a borrowed bike.",
+      "b": "She won the race — on a borrowed bike.",
+      "c": "She won the race (on a borrowed bike).",
+      "n": "the plain one tells it, the dash waits for a gasp, the parentheses mention it by the way"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write the three lines under one another: 1 {a} | 2 {b} | 3 {c}",
+   "ask": "read each aloud as the marks ask, and have a partner say which one is loud and which one quiet | alone: record yourself, or listen to a reading program | a thought: {n} | who might write the first, the second, the third: a reporter, a joker, somebody who wants to hide a mistake? | choose one for a school report and give your reason in one sentence",
+   "watch": [
+    {
+     "see": "both of you hear it differently",
+     "means": "that happens; the marks are hints, not notes of music",
+     "next": "agree on what most readers would hear"
+    },
+    {
+     "see": "says that all three are the same",
+     "means": "the facts are",
+     "next": "ask which one you would choose to hide the fact, and which one to shout it"
+    },
+    {
+     "see": "wants a dash each time",
+     "means": "dashes are quick to write",
+     "next": "put five of them in one paragraph and read it aloud"
+    },
+    {
+     "see": "puts a colon in the middle of the cousin line",
+     "means": "a colon announces the end part",
+     "next": "ask: does the rest deliver what came before?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "sign-for-visitors",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "an old bridge that everybody walks past",
+      "x": "The bridge has carried three things: grain, soldiers and rush hour. It was built in one year (1902) by forty people — and one very stubborn mule."
+     },
+     {
+      "t": "a tool that nobody uses any more",
+      "x": "This iron had one enemy: rust. It was filled with hot coals (see the little door) and burned many shirts — and a few thumbs."
+     },
+     {
+      "t": "a tree in a park",
+      "x": "The tree has two kinds of guests: owls and children. It is about ninety years old (nobody counted the rings) and has lost its top — twice."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write a sign for visitors about: {t} | at most 60 words; you may make up the facts, and then say so",
+   "ask": "use a colon once, parentheses once and a dash or a pair of dashes once | one that does: {x} | for each mark write its reason in the margin: announces, whispers or raises the voice | test the colon: can the part before it stand alone? | test the others: lift the inserted part out | swap with a partner, or come back an hour later: take out one mark that does no work",
+   "watch": [
+    {
+     "see": "a colon stands after includes or such as",
+     "means": "the promise is not finished yet",
+     "next": "add the thing that is announced: includes three rooms: ..."
+    },
+    {
+     "see": "the whisper holds the best fact",
+     "means": "the reader may skip it",
+     "next": "ask: do you want them to miss this?"
+    },
+    {
+     "see": "each mark has a comma beside it",
+     "means": "may treat the insertion as if it needed both",
+     "next": "lift it out: is a comma left over?"
+    },
+    {
+     "see": "uses a short dash with spaces",
+     "means": "usual in many British books",
+     "next": "fine; keep one kind in the whole text"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "colon, semicolon or nothing at a gap": "semicolons-and-colons has the game",
+  "which mark is best": "readers differ, so it is a card and not scored",
+  "length of the dash and spaces": "books of rules differ"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/semi-colons-colons-and-dashes/"
+ ],
+ "lines": {
+  "close": "what belongs at the line?",
+  "close.o": "the sentence runs on; lift out the inserted part, and no mark is needed here",
+  "close.c": "lift out the inserted part: the sentence needs a comma here, and it stands after the closing parenthesis",
+  "close.p": "the inserted part is only a piece; the period belongs to the whole sentence, so it stands last",
+  "close.i": "a whole sentence with its own capital stands alone in the parentheses, so it keeps its period inside",
+  "lift": "lift out what the dashes or parentheses hold: what is left?",
+  "lift.k": "without the inserted part the sentence still stands",
+  "lift.b": "a word that the sentence needs is locked inside",
+  "lift.m": "an inserted part in the middle needs a mark on both sides",
+  "lift.w1": "left: My uncle with his two boats; the verb is locked inside",
+  "lift.w2": "left: The winner in front of everybody; the verb is locked inside",
+  "lift.w3": "left: We to clear the hall; the verb is locked inside",
+  "lift.w4": "left: The old clock in the hall; the verb is locked inside",
+  "lift.w5": "left: Her answer enough; the verb is locked inside",
+  "lift.w6": "left: The three cousins one bike; the verb is locked inside",
+  "lift.w7": "left: This road the pass in summer; the verb is locked inside",
+  "lift.w8": "left: He the box with both hands; the verb is locked inside",
+  "lift.w9": "left: The map us from the swamp; the verb is locked inside",
+  "lift.w10": "left: Our neighbor a drum last week; the verb is locked inside",
+  "lift.w11": "left: Dinner rice again; the verb is locked inside",
+  "lift.w12": "left: The first prize to a girl; the verb is locked inside",
+  "lift.w13": "left: She the whole song; the verb is locked inside",
+  "lift.w14": "left: The letter the ashes until spring; the verb is locked inside",
+  "lift.w15": "left: If it rains, we cards; both verbs are locked inside"
+ }
+}

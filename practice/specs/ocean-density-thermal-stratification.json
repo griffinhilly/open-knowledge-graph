@@ -1,0 +1,852 @@
+{
+ "topic": "ocean-density-thermal-stratification",
+ "learner": "self",
+ "understand": {
+  "two": "sea water is denser when it is colder and when it is saltier",
+  "layers": "light water lies on dense water: the sea is layered, which is called stratification",
+  "small": "the differences are small, about 1,020 to 1,029 kg in a cubic meter at the surface, and yet they decide",
+  "strong": "warming, rain, rivers and melting ice on top make the layering stronger; cooling, evaporation, ice forming and wind make it weaker",
+  "mix": "strong layering hinders mixing, but never stops it all",
+  "life": "less mixing: fewer nutrients come up, less oxygen goes down"
+ },
+ "can": {
+  "sink": {
+   "claim": "produce",
+   "does": "compares waters by warmth, salt and density"
+  },
+  "layer": {
+   "claim": "explain",
+   "does": "says how an event changes the layering of the sea"
+  },
+  "cup": {
+   "claim": "explain",
+   "does": "layers two waters and explains what lies on top"
+  },
+  "chain": {
+   "claim": "transfer",
+   "does": "follows a change through density, mixing and life, and finds a false link"
+  }
+ },
+ "errors": {
+  "thinks-warm-sinks": {
+   "looks": "lets the warm water sink",
+   "suggests": "may have mixed up the two",
+   "next": "warm water spreads out and is lighter"
+  },
+  "thinks-only-salt-counts": {
+   "looks": "says neither, as the salt is equal",
+   "suggests": "temperature counts as well",
+   "next": "which is colder?"
+  },
+  "thinks-salt-makes-it-lighter": {
+   "looks": "takes the saltier one for the lighter",
+   "suggests": "may think of floating in salt water",
+   "next": "salt adds mass to the same volume"
+  },
+  "thinks-only-warmth-counts": {
+   "looks": "says neither, as the warmth is equal",
+   "suggests": "salt counts as well",
+   "next": "which has more salt?"
+  },
+  "puts-the-dense-on-top": {
+   "looks": "orders from dense to light",
+   "suggests": "may have begun at the bottom",
+   "next": "what floats?"
+  },
+  "mixes-up-two-layers": {
+   "looks": "swaps two layers",
+   "suggests": "a slip in comparing",
+   "next": "write the numbers in a row"
+  },
+  "misreads-the-density": {
+   "looks": "takes the smaller number for the denser",
+   "suggests": "may have followed warmth or salt alone",
+   "next": "the larger number sinks"
+  },
+  "names-the-wrong-cause": {
+   "looks": "names the wrong cause",
+   "suggests": "the right water, but the other reason",
+   "next": "is it the colder or the saltier one?"
+  },
+  "adds-instead-of-mixing": {
+   "looks": "adds",
+   "suggests": "mixing lies between the two",
+   "next": "halfway"
+  },
+  "thinks-the-saltier-wins": {
+   "looks": "gives the saltier value",
+   "suggests": "fresh water thins it",
+   "next": "halfway"
+  },
+  "thinks-the-top-wins": {
+   "looks": "gives the fresher value",
+   "suggests": "the salt from below comes in",
+   "next": "halfway"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts",
+   "suggests": "may be looking for any sum",
+   "next": "halfway"
+  },
+  "thinks-salt-leaves-too": {
+   "looks": "lets the salt go with the vapor",
+   "suggests": "only water dries up",
+   "next": "the same salt in less water"
+  },
+  "overshoots": {
+   "looks": "multiplies too much",
+   "suggests": "how much water is left?",
+   "next": "share the salt over it"
+  },
+  "turns-the-effect-round": {
+   "looks": "takes the opposite",
+   "suggests": "may miss which layer gets lighter",
+   "next": "does the top become lighter or denser?"
+  },
+  "sees-no-effect": {
+   "looks": "sees no change",
+   "suggests": "may think that only heat counts",
+   "next": "what happens to salt or warmth on top?"
+  },
+  "sees-an-effect-where-none-is": {
+   "looks": "sees a change where there is none",
+   "suggests": "the event is real, but does not touch the density",
+   "next": "does it change warmth, salt or mixing?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-water-sinks",
+   "can": "sink",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sink",
+    "items": [
+     {
+      "id": "i1",
+      "a": "A",
+      "no": {
+       "neither": "thinks-only-salt-counts",
+       "B": "thinks-warm-sinks"
+      },
+      "show": "A: 19 °C. B: 23 °C. Salt in both: 33 g per kg."
+     },
+     {
+      "id": "i2",
+      "a": "A",
+      "no": {
+       "B": "thinks-warm-sinks",
+       "neither": "thinks-only-salt-counts"
+      },
+      "show": "A: 5 °C. B: 18 °C. Salt in both: 36 g per kg."
+     },
+     {
+      "id": "i3",
+      "a": "B",
+      "no": {
+       "A": "thinks-warm-sinks",
+       "neither": "thinks-only-salt-counts"
+      },
+      "show": "A: 15 °C. B: 5 °C. Salt in both: 36 g per kg."
+     },
+     {
+      "id": "i4",
+      "a": "A",
+      "no": {
+       "neither": "thinks-only-salt-counts",
+       "B": "thinks-warm-sinks"
+      },
+      "show": "A: 11 °C. B: 24 °C. Salt in both: 36 g per kg."
+     },
+     {
+      "id": "i5",
+      "a": "A",
+      "no": {
+       "neither": "thinks-only-warmth-counts",
+       "B": "thinks-salt-makes-it-lighter"
+      },
+      "show": "A: 27 g of salt per kg. B: 37 g. Both: 16 °C."
+     },
+     {
+      "id": "i6",
+      "a": "A",
+      "no": {
+       "B": "thinks-salt-makes-it-lighter",
+       "neither": "thinks-only-warmth-counts"
+      },
+      "show": "A: 6 g of salt per kg. B: 14 g. Both: 17 °C."
+     },
+     {
+      "id": "i7",
+      "a": "B",
+      "no": {
+       "neither": "thinks-only-warmth-counts",
+       "A": "thinks-salt-makes-it-lighter"
+      },
+      "show": "A: 32 g of salt per kg. B: 20 g. Both: 2 °C."
+     },
+     {
+      "id": "i8",
+      "a": "A",
+      "no": {
+       "neither": "thinks-only-warmth-counts",
+       "B": "thinks-salt-makes-it-lighter"
+      },
+      "show": "A: 31 g of salt per kg. B: 36 g. Both: 24 °C."
+     },
+     {
+      "id": "i9",
+      "a": "R, P, Q",
+      "no": {
+       "P, R, Q": "mixes-up-two-layers",
+       "Q, P, R": "puts-the-dense-on-top"
+      },
+      "show": "P: 1,025 kg in a cubic meter. Q: 1,026 kg in a cubic meter. R: 1,021 kg in a cubic meter."
+     },
+     {
+      "id": "i10",
+      "a": "R, Q, P",
+      "no": {
+       "Q, R, P": "mixes-up-two-layers",
+       "P, Q, R": "puts-the-dense-on-top"
+      },
+      "show": "P: 1,028 kg in a cubic meter. Q: 1,022 kg in a cubic meter. R: 1,020 kg in a cubic meter."
+     },
+     {
+      "id": "i11",
+      "a": "Q, P, R",
+      "no": {
+       "R, P, Q": "puts-the-dense-on-top",
+       "P, Q, R": "mixes-up-two-layers"
+      },
+      "show": "P: 1,023 kg in a cubic meter. Q: 1,021 kg in a cubic meter. R: 1,027 kg in a cubic meter."
+     },
+     {
+      "id": "i12",
+      "a": "Q, R, P",
+      "no": {
+       "P, R, Q": "puts-the-dense-on-top",
+       "R, Q, P": "mixes-up-two-layers"
+      },
+      "show": "P: 1,026 kg in a cubic meter. Q: 1,020 kg in a cubic meter. R: 1,022 kg in a cubic meter."
+     },
+     {
+      "id": "i13",
+      "a": "B; the cold",
+      "no": {
+       "A; the salt": "misreads-the-density",
+       "B; the salt": "names-the-wrong-cause"
+      },
+      "show": "A: 25 °C, 26 g of salt: 1,017. B: 5 °C, 25 g of salt: 1,020."
+     },
+     {
+      "id": "i14",
+      "a": "B; the cold",
+      "no": {
+       "B; the salt": "names-the-wrong-cause",
+       "A; the salt": "misreads-the-density"
+      },
+      "show": "A: 25 °C, 27 g of salt: 1,017. B: 17 °C, 26 g of salt: 1,019."
+     },
+     {
+      "id": "i15",
+      "a": "A; the salt",
+      "no": {
+       "A; the cold": "names-the-wrong-cause",
+       "B; the cold": "misreads-the-density"
+      },
+      "show": "A: 27 °C, 32 g of salt: 1,020. B: 26 °C, 28 g of salt: 1,018."
+     },
+     {
+      "id": "i16",
+      "a": "A; the salt",
+      "no": {
+       "A; the cold": "names-the-wrong-cause",
+       "B; the cold": "misreads-the-density"
+      },
+      "show": "A: 22 °C, 32 g of salt: 1,022. B: 2 °C, 23 g of salt: 1,018."
+     },
+     {
+      "id": "i17",
+      "a": "24 g per kg",
+      "no": {
+       "28 g per kg": "thinks-the-saltier-wins",
+       "48 g per kg": "adds-instead-of-mixing"
+      },
+      "show": "Top layer: 20 g of salt per kg. Lower layer: 28 g per kg."
+     },
+     {
+      "id": "i18",
+      "a": "24 g per kg",
+      "no": {
+       "48 g per kg": "adds-instead-of-mixing",
+       "4 g per kg": "subtracts-instead"
+      },
+      "show": "Top layer: 22 g of salt per kg. Lower layer: 26 g per kg."
+     },
+     {
+      "id": "i19",
+      "a": "17 g per kg",
+      "no": {
+       "12 g per kg": "thinks-the-top-wins",
+       "34 g per kg": "adds-instead-of-mixing"
+      },
+      "show": "Top layer: 12 g of salt per kg. Lower layer: 22 g per kg."
+     },
+     {
+      "id": "i20",
+      "a": "21 g per kg",
+      "no": {
+       "22 g per kg": "subtracts-instead",
+       "42 g per kg": "adds-instead-of-mixing"
+      },
+      "show": "Top layer: 10 g of salt per kg. Lower layer: 32 g per kg."
+     },
+     {
+      "id": "i21",
+      "a": "32 g per kg",
+      "no": {
+       "96 g per kg": "overshoots",
+       "28 g per kg": "adds-instead-of-mixing"
+      },
+      "show": "Before: 24 g of salt in 1 kg. A quarter of the mass has gone as vapor."
+     },
+     {
+      "id": "i22",
+      "a": "25 g per kg",
+      "no": {
+       "16 g per kg": "thinks-salt-leaves-too",
+       "20 g per kg": "thinks-salt-leaves-too"
+      },
+      "show": "Before: 20 g of salt in 1 kg. A fifth of the mass has gone as vapor."
+     },
+     {
+      "id": "i23",
+      "a": "56 g per kg",
+      "no": {
+       "14 g per kg": "thinks-salt-leaves-too",
+       "28 g per kg": "thinks-salt-leaves-too"
+      },
+      "show": "Before: 28 g of salt in 1 kg. Half of the mass has gone as vapor."
+     },
+     {
+      "id": "i24",
+      "a": "40 g per kg",
+      "no": {
+       "22 g per kg": "adds-instead-of-mixing",
+       "10 g per kg": "thinks-salt-leaves-too"
+      },
+      "show": "Before: 20 g of salt in 1 kg. Half of the mass has gone as vapor."
+     }
+    ]
+   }
+  },
+  {
+   "id": "stronger-or-weaker",
+   "can": "layer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "layer",
+    "groups": {
+     "s": "it gets stronger",
+     "w": "it gets weaker",
+     "n": "it stays as it is"
+    },
+    "items": [
+     {
+      "t": "Weeks of calm sunny weather in July.",
+      "g": "s",
+      "e": {
+       "w": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A great river in flood spreads its water over the bay.",
+      "g": "s",
+      "e": {
+       "w": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Sea ice melts in the Arctic summer.",
+      "g": "s",
+      "e": {
+       "w": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A month of heavy rain falls on a calm tropical sea.",
+      "g": "s",
+      "e": {
+       "w": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Over the decades the upper ocean warms faster than the deep.",
+      "g": "s",
+      "e": {
+       "w": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Icebergs melt in a quiet fjord.",
+      "g": "s",
+      "e": {
+       "w": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Cold dense water creeps in along the bottom, under the warmer water of a basin.",
+      "g": "s",
+      "e": {
+       "w": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The wind drops, and the spring sun begins to warm a mixed sea.",
+      "g": "s",
+      "e": {
+       "w": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Fall storms rage over the North Sea for a week.",
+      "g": "w",
+      "e": {
+       "s": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Icy air from land cools the surface day and night.",
+      "g": "w",
+      "e": {
+       "s": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Sea water freezes, and most of its salt is left in the water below the ice.",
+      "g": "w",
+      "e": {
+       "s": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Dry wind makes much water evaporate from a sea that is already cool.",
+      "g": "w",
+      "e": {
+       "s": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Strong tides stir a shallow channel from top to bottom.",
+      "g": "w",
+      "e": {
+       "s": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A hurricane crosses warm water and leaves a cold trail.",
+      "g": "w",
+      "e": {
+       "s": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A long clear winter night on a calm sea: the surface loses heat, hour after hour.",
+      "g": "w",
+      "e": {
+       "s": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Internal waves break on an underwater slope.",
+      "g": "w",
+      "e": {
+       "s": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Full moon shines on a calm sea.",
+      "g": "n",
+      "e": {
+       "s": "sees-an-effect-where-none-is",
+       "w": "sees-an-effect-where-none-is"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A school of tuna changes from one bay to the next.",
+      "g": "n",
+      "e": {
+       "s": "sees-an-effect-where-none-is",
+       "w": "sees-an-effect-where-none-is"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A ship measures temperature with a probe on a cable.",
+      "g": "n",
+      "e": {
+       "s": "sees-an-effect-where-none-is",
+       "w": "sees-an-effect-where-none-is"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A volcano far inland is given a new name on the map.",
+      "g": "n",
+      "e": {
+       "s": "sees-an-effect-where-none-is",
+       "w": "sees-an-effect-where-none-is"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Two waters of the same warmth and the same salt meet.",
+      "g": "n",
+      "e": {
+       "s": "sees-an-effect-where-none-is",
+       "w": "sees-an-effect-where-none-is"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The shadow of a single cloud passes over the sea in a minute.",
+      "g": "n",
+      "e": {
+       "s": "sees-an-effect-where-none-is",
+       "w": "sees-an-effect-where-none-is"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A plastic bottle drifts over the bay.",
+      "g": "n",
+      "e": {
+       "s": "sees-an-effect-where-none-is",
+       "w": "sees-an-effect-where-none-is"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "An earthquake far away is recorded, but no wave or slide follows.",
+      "g": "n",
+      "e": {
+       "s": "sees-an-effect-where-none-is",
+       "w": "sees-an-effect-where-none-is"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Snow melts in the mountains, and streams pour fresh water onto a still fjord.",
+      "g": "s",
+      "e": {
+       "w": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A heat wave without wind lies over the sea for two weeks.",
+      "g": "s",
+      "e": {
+       "w": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A winter gale blows over a cooling sea for days.",
+      "g": "w",
+      "e": {
+       "s": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Wind drives surface water off a coast, and cold water from below takes its place.",
+      "g": "w",
+      "e": {
+       "s": "turns-the-effect-round",
+       "n": "sees-no-effect"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A lighthouse sweeps its beam over the bay all night.",
+      "g": "n",
+      "e": {
+       "s": "sees-an-effect-where-none-is",
+       "w": "sees-an-effect-where-none-is"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The sea is given a deeper blue on a new map.",
+      "g": "n",
+      "e": {
+       "s": "sees-an-effect-where-none-is",
+       "w": "sees-an-effect-where-none-is"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-waters-in-a-cup",
+   "can": "cup",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "cold tap water with two teaspoons of salt stirred in, colored",
+      "b": "plain cold tap water",
+      "r": "the plain water stays on top, the colored salty water below; the border holds for a long time",
+      "w": "salt"
+     },
+     {
+      "a": "water from the refrigerator, colored",
+      "b": "water that has stood in the room for some hours",
+      "r": "the room-warm water stays on top; the border blurs sooner, since the difference is small",
+      "w": "temperature"
+     }
+    ]
+   },
+   "materials": "two clear plastic cups, a spoon, food coloring; {a}; {b}",
+   "setup": "fill one cup to a third with: {a}",
+   "ask": "which one will lie on top? say why | hold the spoon just above the surface and let the other water run over it, very slowly: {b} | look from the side; usual result: {r} | what decides here: {w}, or something else? | blow gently over the surface, then stir gently on top: how deep does it mix? | now start again the other way round, heavy on light: what happens? | where in the sea do you find each of the two cases?",
+   "watch": [
+    {
+     "see": "everything mixes at once",
+     "means": "poured too fast, or from too high",
+     "next": "let it run over the spoon, drop by drop at first"
+    },
+    {
+     "see": "you say the colored water is heavier because of its color",
+     "means": "test it: color the other one instead",
+     "next": "what stays the same?"
+    },
+    {
+     "see": "the border gets blurred after a while",
+     "means": "layers hinder mixing, they do not stop it",
+     "next": "what would speed it up?"
+    },
+    {
+     "see": "you find that light water never goes down by itself",
+     "means": "then what has to happen in the sea before surface water sinks?",
+     "next": "colder, saltier, or both"
+    }
+   ],
+   "safety": "cold or room-warm water only, no hot water | nobody drinks it: salt water does no good | food coloring stains; wipe up spills"
+  },
+  {
+   "id": "follow-the-chain",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "The surface warms. It gets denser. It sinks. More nutrients come up.",
+      "e": "false from the second link: warmed water gets lighter and stays on top; mixing weakens; fewer nutrients come up"
+     },
+     {
+      "s": "Rain and melted ice make the top less salty. It gets lighter. Mixing weakens. Less oxygen gets down.",
+      "e": "all links hold"
+     },
+     {
+      "s": "Winter cools the surface. It gets denser. Water sinks and mixes. So there are fewer nutrients on top.",
+      "e": "only the last link is false: mixing brings nutrients up"
+     },
+     {
+      "s": "Water evaporates in a warm, dry sea. It gets saltier. So it must float.",
+      "e": "the last link is false: saltier water is denser, and once it cools it can sink"
+     }
+    ]
+   },
+   "materials": "paper, four slips for the links",
+   "setup": "write each link on a slip and lay them in a row: {s}",
+   "ask": "test one arrow after the other: does the second follow from the first? | turn over the first slip that is false | mend it and go on from there | compare: {e} | write a chain of your own with one false link for a partner | which measurement in the sea would test one of your arrows?",
+   "watch": [
+    {
+     "see": "you judge the end and not the links",
+     "means": "a false chain can end in something true",
+     "next": "go arrow by arrow"
+    },
+    {
+     "see": "you find a false link where all hold",
+     "means": "name what should follow instead, and why",
+     "next": "read it again with light on top, dense below"
+    },
+    {
+     "see": "you say warm water is thinner, so it lets things through",
+     "means": "lighter is what counts",
+     "next": "who lies on whom?"
+    },
+    {
+     "see": "you ask about real seas where algae do not decrease",
+     "means": "light and currents matter as well",
+     "next": "one chain is never the whole sea"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number": "which-water-sinks",
+  "cause and direction": "stronger-or-weaker",
+  "new place": "two-waters-in-a-cup",
+  "find the error": "follow-the-chain"
+ },
+ "left_out": {
+  "temperature profile and its names": "ocean-temperature-structure-thermocline",
+  "pressure": "left out; all numbers hold for the surface",
+  "warm water on cold with real warm water": "only room-warm: hot water is not needed",
+  "the great overturning": "thermohaline topics"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Seawater",
+  "https://en.wikipedia.org/wiki/Ocean_stratification",
+  "https://www.noaa.gov/jetstream/ocean/layers-of-ocean",
+  "densities in the game: EOS-80 at the surface, coefficients as in https://raw.githubusercontent.com/ocefpaf/python-seawater/master/seawater/library.py and eos80.py (opened); all numbers worked out again"
+ ],
+ "lines": {
+  "sink.i1": "both waters are equally salty; which one ends up below?",
+  "sink.i1.why": "equal salt, so the colder one is denser: 1,023 against 1,022 kg in a cubic meter",
+  "sink.i2": "both waters are equally salty; which one ends up below?",
+  "sink.i2.why": "equal salt, so the colder one is denser: 1,028 against 1,026 kg in a cubic meter",
+  "sink.i3": "both waters are equally salty; which one ends up below?",
+  "sink.i3.why": "equal salt, so the colder one is denser: 1,027 against 1,028 kg in a cubic meter",
+  "sink.i4": "both waters are equally salty; which one ends up below?",
+  "sink.i4.why": "equal salt, so the colder one is denser: 1,028 against 1,024 kg in a cubic meter",
+  "sink.i5": "both waters are equally warm; which one floats on top?",
+  "sink.i5.why": "equal warmth, so the less salty one is lighter: 1,020 against 1,027 kg in a cubic meter",
+  "sink.i6": "both waters are equally warm; which one floats on top?",
+  "sink.i6.why": "equal warmth, so the less salty one is lighter: 1,003 against 1,009 kg in a cubic meter",
+  "sink.i7": "both waters are equally warm; which one floats on top?",
+  "sink.i7.why": "equal warmth, so the less salty one is lighter: 1,016 against 1,026 kg in a cubic meter",
+  "sink.i8": "both waters are equally warm; which one floats on top?",
+  "sink.i8.why": "equal warmth, so the less salty one is lighter: 1,021 against 1,024 kg in a cubic meter",
+  "sink.i9": "three waters settle in layers; what is the order from top to bottom?",
+  "sink.i9.why": "lightest on top: 1,021, then 1,025, then 1,026",
+  "sink.i10": "three waters settle in layers; what is the order from top to bottom?",
+  "sink.i10.why": "lightest on top: 1,020, then 1,022, then 1,028",
+  "sink.i11": "three waters settle in layers; what is the order from top to bottom?",
+  "sink.i11.why": "lightest on top: 1,021, then 1,023, then 1,027",
+  "sink.i12": "three waters settle in layers; what is the order from top to bottom?",
+  "sink.i12.why": "lightest on top: 1,020, then 1,022, then 1,026",
+  "sink.i13": "one is warmer, but also saltier; a computer gives kg in a cubic meter. which one sinks under the other, and what decided it?",
+  "sink.i13.why": "1,020 is more than 1,017; its cold outweighs the smaller amount of salt",
+  "sink.i14": "one is warmer, but also saltier; a computer gives kg in a cubic meter. which one sinks under the other, and what decided it?",
+  "sink.i14.why": "1,019 is more than 1,017; its cold outweighs the smaller amount of salt",
+  "sink.i15": "one is warmer, but also saltier; a computer gives kg in a cubic meter. which one sinks under the other, and what decided it?",
+  "sink.i15.why": "1,020 is more than 1,018; its salt outweighs its warmth",
+  "sink.i16": "one is warmer, but also saltier; a computer gives kg in a cubic meter. which one sinks under the other, and what decided it?",
+  "sink.i16.why": "1,022 is more than 1,018; its salt outweighs its warmth",
+  "sink.i17": "a storm mixes equal amounts of two waters; how salty is the mixture?",
+  "sink.i17.why": "halfway: (20 + 28) ÷ 2 = 24",
+  "sink.i18": "a storm mixes equal amounts of two waters; how salty is the mixture?",
+  "sink.i18.why": "halfway: (22 + 26) ÷ 2 = 24",
+  "sink.i19": "a storm mixes equal amounts of two waters; how salty is the mixture?",
+  "sink.i19.why": "halfway: (12 + 22) ÷ 2 = 17",
+  "sink.i20": "a storm mixes equal amounts of two waters; how salty is the mixture?",
+  "sink.i20.why": "halfway: (10 + 32) ÷ 2 = 21",
+  "sink.i21": "in a hot lagoon part of the water dries up and the salt stays; how salty is the rest?",
+  "sink.i21.why": "the same 24 g are in 3/4 kg now: 24 ÷ 3 × 4 = 32; the rest is denser and may sink",
+  "sink.i22": "in a hot lagoon part of the water dries up and the salt stays; how salty is the rest?",
+  "sink.i22.why": "the same 20 g are in 4/5 kg now: 20 ÷ 4 × 5 = 25; the rest is denser and may sink",
+  "sink.i23": "in a hot lagoon part of the water dries up and the salt stays; how salty is the rest?",
+  "sink.i23.why": "the same 28 g are in 1/2 kg now: 28 ÷ 1 × 2 = 56; the rest is denser and may sink",
+  "sink.i24": "in a hot lagoon part of the water dries up and the salt stays; how salty is the rest?",
+  "sink.i24.why": "the same 20 g are in 1/2 kg now: 20 ÷ 1 × 2 = 40; the rest is denser and may sink",
+  "layer": "what does this do to the layering of the upper sea?",
+  "layer.s": "the top becomes lighter than before, or the water below denser",
+  "layer.w": "the top becomes denser, or the layers are stirred",
+  "layer.n": "neither warmth, nor salt, nor mixing changes",
+  "layer.r1": "the top warms and nobody stirs it",
+  "layer.r2": "fresh water is light and lies on top",
+  "layer.r3": "melt water has little salt",
+  "layer.r4": "rain thins the salt on top",
+  "layer.r5": "the gap between top and bottom grows",
+  "layer.r6": "a fresh, light lid",
+  "layer.r7": "the lower layer becomes denser",
+  "layer.r8": "a light layer can form at last",
+  "layer.r9": "wind stirs warm and cold together",
+  "layer.r10": "the top grows denser and sinks",
+  "layer.r11": "the upper water becomes saltier and denser",
+  "layer.r12": "the salt stays behind, and evaporating cools",
+  "layer.r13": "mixing evens out warmth and salt",
+  "layer.r14": "it has stirred cold water up",
+  "layer.r15": "cooled water sinks and mixes",
+  "layer.r16": "breaking stirs the layers there",
+  "layer.r17": "moonlight brings no heat worth naming",
+  "layer.r18": "neither warmth nor salt changes",
+  "layer.r19": "measuring does not stir a sea",
+  "layer.r20": "nothing reaches the sea",
+  "layer.r21": "no difference, nothing to layer",
+  "layer.r22": "A minute of shade changes the warmth of the water by next to nothing.",
+  "layer.r23": "the water stays as it is",
+  "layer.r24": "nothing was mixed, warmed or salted",
+  "layer.r25": "fresh water is lighter and stays on top",
+  "layer.r26": "the top gets warmer and lighter, and nothing stirs it",
+  "layer.r27": "the wind stirs, and the cooled water sinks",
+  "layer.r28": "the light top layer is gone and denser water is on top",
+  "layer.r29": "the beam brings no heat worth naming and moves no water",
+  "layer.r30": "nothing happens to the water"
+ }
+}

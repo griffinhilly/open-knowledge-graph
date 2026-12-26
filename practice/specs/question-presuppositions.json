@@ -1,0 +1,861 @@
+{
+ "topic": "question-presuppositions",
+ "learner": "self",
+ "understand": {
+  "what": "a question can take something for granted; that is its presupposition: it must be true for the question to have a true answer",
+  "test": "test: say the question, then the opposite answer: Yes, I stopped. No, I did not stop. What stays true in both? That I once did it",
+  "marks": "typical places: stop, again, still, too; when, why, how; the, my, your; know and find out",
+  "fine": "taking things for granted is normal and useful; it is a trouble only when the thing is not settled between the two",
+  "answer": "you can answer the question, or answer what is behind it: I never did",
+  "ask": "a fair question asks the hidden point first: Did you ...? If so, when ...?"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds what a question takes for granted"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "judges by the scene whether the hidden point is settled"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "rewrites a loaded question so that nothing slips in"
+  },
+  "answer": {
+   "claim": "transfer",
+   "does": "answers what stands behind a question, calmly and in one sentence"
+  }
+ },
+ "errors": {
+  "names-what-is-asked": {
+   "looks": "chooses what the question asks",
+   "suggests": "that is open; the hidden part is what is not open",
+   "next": "answer yes, then no: what stays true both times?"
+  },
+  "goes-too-far": {
+   "looks": "chooses something that the question does not need",
+   "suggests": "it may be likely, but the question works without it",
+   "next": "imagine that it were false: could one still answer?"
+  },
+  "calls-a-fair-question-loaded": {
+   "looks": "objects to a hidden point that is settled",
+   "suggests": "every question takes something for granted",
+   "next": "look into the scene: do both know it already?"
+  },
+  "lets-it-slip-in": {
+   "looks": "takes a hidden point for settled",
+   "suggests": "the question sounds as if all knew it",
+   "next": "look into the scene: who has said so, and has it been shown?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-stays-true",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pre",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“When did you move to this town?”",
+      "a": "You did not always live in this town.",
+      "no": {
+       "You moved here in the summer.": "goes-too-far",
+       "You like living in this town.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Has the rain stopped?”",
+      "a": "It was raining until now or not long ago.",
+      "no": {
+       "It is dry outside now.": "names-what-is-asked",
+       "It will rain again later.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Why is the bakery closed?”",
+      "a": "The bakery is closed at the moment.",
+      "no": {
+       "The baker is ill.": "goes-too-far",
+       "The bakery will open tomorrow.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Did Nora call again?”",
+      "a": "Nora has called at least once before.",
+      "no": {
+       "Nora has just called.": "names-what-is-asked",
+       "Nora is in some kind of trouble.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Is your brother still in Spain?”",
+      "a": "Your brother has been in Spain.",
+      "no": {
+       "Your brother is in Spain now.": "names-what-is-asked",
+       "Your brother lives in Spain for good.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Which of the two dogs bit the ball?”",
+      "a": "One of the two dogs bit it.",
+      "no": {
+       "The brown dog bit the ball.": "goes-too-far",
+       "Both dogs like to play ball.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Do you know that the bridge is closed?”",
+      "a": "The bridge is closed.",
+      "no": {
+       "You have heard about the bridge.": "names-what-is-asked",
+       "You wanted to cross.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“When will the noise finally end?”",
+      "a": "There is noise now, and it has gone on.",
+      "no": {
+       "The noise will end tonight.": "goes-too-far",
+       "The noise comes from the street.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Did the king's daughter win the race?”",
+      "a": "The king has a daughter.",
+      "no": {
+       "The king's daughter won.": "names-what-is-asked",
+       "The king was there.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Who else was late?”",
+      "a": "Somebody was late already.",
+      "no": {
+       "Nobody else was late.": "names-what-is-asked",
+       "The bus broke down that day.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Why did you change your mind?”",
+      "a": "You used to think differently.",
+      "no": {
+       "Somebody talked you into it.": "goes-too-far",
+       "Your new view is the better one.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Has Ravi finished his second book yet?”",
+      "a": "Ravi has begun a second book.",
+      "no": {
+       "Ravi has finished his second book.": "names-what-is-asked",
+       "Ravi is a slow reader of books.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Where did you hide the letter?”",
+      "a": "You put the letter where it is hard to find.",
+      "no": {
+       "The letter is in the desk.": "goes-too-far",
+       "The letter was meant for me.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Will you be late again?”",
+      "a": "You have been late before.",
+      "no": {
+       "You will be late the next time.": "names-what-is-asked",
+       "You are late more often than others.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“How did they get into the locked room?”",
+      "a": "They got into the room.",
+      "no": {
+       "They had a second key.": "goes-too-far",
+       "They stole something there.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Did Mei notice that the clock was wrong?”",
+      "a": "The clock was wrong.",
+      "no": {
+       "Mei looked at it.": "goes-too-far",
+       "Mei saw that the clock was wrong.": "names-what-is-asked"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Is the new library as large as the old one?”",
+      "a": "There was a library before.",
+      "no": {
+       "The new library is just as large.": "names-what-is-asked",
+       "The old library was too small.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Did it stop hurting after you rested?”",
+      "a": "It hurt, and you rested.",
+      "no": {
+       "It does not hurt any more.": "names-what-is-asked",
+       "You rested for more than an hour.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“What is the largest prime number?”",
+      "a": "There is a largest prime number.",
+      "no": {
+       "The largest prime number is known.": "goes-too-far",
+       "Large prime numbers are odd.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Why do people use only a tenth of their brain?”",
+      "a": "People use only a tenth of it.",
+      "no": {
+       "The rest could be trained.": "goes-too-far",
+       "Clever people use more than others.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Do you regret selling the boat?”",
+      "a": "You sold the boat.",
+      "no": {
+       "You wish that you still had it.": "names-what-is-asked",
+       "You got too little money for it.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“How much more does the red one cost?”",
+      "a": "The red one costs more.",
+      "no": {
+       "The red one is the better one.": "goes-too-far",
+       "The red one costs twice as much.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Have you told your sister about the prize?”",
+      "a": "You have a sister, and there is a prize.",
+      "no": {
+       "Your sister has heard of the prize from you.": "names-what-is-asked",
+       "You won the prize together with your sister.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“How long have you been able to swim?”",
+      "a": "You have learned to swim and can do it.",
+      "no": {
+       "You learned it as a small child.": "goes-too-far",
+       "You swim better than you did last year.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Did anybody besides Lena see the sign?”",
+      "a": "Lena is one of those who saw the sign.",
+      "no": {
+       "Somebody else saw it too.": "names-what-is-asked",
+       "Lena told others about it.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Which train did you miss?”",
+      "a": "You missed a train.",
+      "no": {
+       "You came to the station too late.": "goes-too-far",
+       "You took the next train after that.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Could the owner of the red car please come to the desk?”",
+      "a": "There is a red car with one owner.",
+      "no": {
+       "The red car blocks the exit.": "goes-too-far",
+       "The owner of the car will come to the desk.": "names-what-is-asked"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Are the other two keys lost as well?”",
+      "a": "At least one key is lost.",
+      "no": {
+       "All the keys are lost by now.": "names-what-is-asked",
+       "Somebody has stolen the keys.": "goes-too-far"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "settled-or-slipped-in",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 12,
+   "params": {
+    "silent": true,
+    "ask": "slip",
+    "groups": {
+     "ok": "settled: a fair question",
+     "slip": "not settled: a loaded question"
+    },
+    "items": [
+     {
+      "t": "Mia told you yesterday that she has moved. You ask: “When did you move?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "You see boxes at Mia's door and nothing else. You ask: “When are you moving out?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Both of you saw the glass fall. “How did the glass fall?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A glass is missing. You ask the new boy: “Where did you hide it?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A survey in the hall: “How much do you like our wonderful new menu?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A survey in the hall: “Did you like the new menu, dislike it, or neither?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The minutes say that the money is missing, and all have read them. A reporter asks: “When was it noticed?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Nobody has found anything wrong. A reporter asks: “How long have you known about the missing money?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Omar says: “I used to bite my nails.” You ask: “When did you stop?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "You have just met Omar. You ask: “Have you stopped being late?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The team lost 4 to 0, and everyone was there. “What went wrong in the second half?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Before the match somebody asks the coach: “Why will your team lose tonight?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Two witnesses said there was a car. The officer asks a third: “What color was the car that you saw speeding off?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The third witness said: “I saw a car drive off.” The officer asks: “What color was it?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "An ad asks: “Tired of your slow old phone?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The phone needed ten minutes to start, and you both watched it. “Are you tired of this slow phone?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The teacher has the list: Kai was absent on Monday. “Kai, why were you absent on Monday?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Your friend is quiet today. “Why are you angry with me?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Your friend says: “I am angry with you.” You ask: “Why?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Both read in the paper that the pool will close. “When will the pool close?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Nothing has been decided. A leaflet asks: “Who will pay for the closing of the pool?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "You found your own bike with a flat tire and nobody around. “Who did this to my bike?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The camera shows somebody letting the air out. “Who did this to my bike?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The class has only heard that the bridge is old. A quiz asks: “Which king built the bridge?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The class has just learned that four planets have rings. “Which of them has the brightest rings?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "In a debate: “Why do you want to make our streets less safe?” The other side only wants wider bike lanes.",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "In a debate: “Why do you want wider bike lanes?” The other side has just proposed them.",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The box says: made in Ghana. “Which town in Ghana was it made in?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Somebody speaks with an accent. You ask: “When did you come to this country?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Lin says that her grandmother came from Peru. “When did she come?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The vase was whole at noon and is broken at one, and only the cat was in. “When did the cat break it?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The vase is broken, and the window was open in a storm. “Which of you broke the vase?”",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A form asks everybody: “How many children do you have?” One can write 0.",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "A form asks everybody: “What is the name of your oldest child?” There is no other choice.",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "A doctor has seen the X-ray: the arm is broken. “How did you break it?”",
+      "g": "ok",
+      "e": {
+       "slip": "calls-a-fair-question-loaded"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "A test asks: “Explain why the poem is sad.” In class the poem has not been read before.",
+      "g": "slip",
+      "e": {
+       "ok": "lets-it-slip-in"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-the-load-off",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "How much did you enjoy the exciting trip?",
+      "h": "you were on the trip, enjoyed it, and it was exciting",
+      "n": "Were you on the trip? If so, how was it for you?",
+      "o": "a school survey about the trip"
+     },
+     {
+      "q": "Why do young people not read any more?",
+      "h": "they used to read, and now they do not",
+      "n": "How much do young people read today, and how much did they read twenty years ago?",
+      "o": "an interview for the school paper"
+     },
+     {
+      "q": "When will the town finally repair the dangerous crossing?",
+      "h": "the crossing is dangerous, and the town has put it off",
+      "n": "How many accidents were there at the crossing? Is a repair planned?",
+      "o": "a letter to the town hall"
+     },
+     {
+      "q": "Which of these great ideas do you like best?",
+      "h": "the ideas are great, and you like at least one",
+      "n": "What do you think of each idea: good, bad, or not sure?",
+      "o": "a vote in a club"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "{o} contains the question: “{q}”",
+   "ask": "answer it once with something, once with nothing: what do you admit each time? | write down everything it takes for granted; compare: {h} | cross out what is surely settled | rewrite it so that the rest is asked and not slipped in; one way: {n} | write three questions of your own for {o}; then test each one: could somebody of any opinion answer it honestly?",
+   "watch": [
+    {
+     "see": "the new question is dull",
+     "means": "it may be; you will learn more from it",
+     "next": "keep the lively words for the headline"
+    },
+    {
+     "see": "strikes out everything that is taken for granted",
+     "means": "then no question is left",
+     "next": "keep what both sides know"
+    },
+    {
+     "see": "the new question leans the other way",
+     "means": "also loaded, only on the other side",
+     "next": "read it to somebody who disagrees with you"
+    },
+    {
+     "see": "leaves no place for I do not know",
+     "means": "then people have to invent an answer",
+     "next": "add it as a choice"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "answer-what-is-behind-it",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Have you stopped copying your homework?",
+      "b": "you copied it",
+      "a": "I have never copied it. What makes you think so?"
+     },
+     {
+      "q": "Why are you always against everything?",
+      "b": "you are against everything, always",
+      "a": "I was for the trip and the new rules. I am against this one plan, because it costs too much."
+     },
+     {
+      "q": "Are you still afraid of the big slide?",
+      "b": "you were afraid of it",
+      "a": "I was never afraid of it. I just like the swings better."
+     },
+     {
+      "q": "Who told you to say that?",
+      "b": "somebody told you to",
+      "a": "Nobody. I thought about it myself; shall I tell you my reasons?"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a partner or a mirror",
+   "setup": "somebody asks: “{q}”. Nothing of the kind is true.",
+   "ask": "try yes and try no: what do you admit each time? | say what is hidden: {b} | answer in two short sentences: first the hidden point, then what is true; for example: {a} | say it again, calmly, as if it were an honest mistake; it often is | now the other way round: the hidden point is true; what is an honest answer then? | find such a question in an interview; did the person answer the question, or what was behind it?",
+   "watch": [
+    {
+     "see": "says only no",
+     "means": "that admits the hidden point",
+     "next": "say first what is not true"
+    },
+    {
+     "see": "answers with an attack",
+     "means": "then nobody hears the answer",
+     "next": "one sentence about the matter, none about the person"
+    },
+    {
+     "see": "uses it to dodge a fair question",
+     "means": "this one was settled; then it is only a trick",
+     "next": "if it is true, say so"
+    },
+    {
+     "see": "has nothing to say on the spot",
+     "means": "most people need a moment",
+     "next": "learn one sentence by heart: Your question assumes something. Let us look at that first"
+    }
+   ],
+   "safety": "you do not have to answer a question just because somebody asks it. If somebody presses you with questions about your body, your home or secrets, or a question frightens you, you may leave, and you tell an adult you trust"
+  }
+ ],
+ "left_out": {
+  "every hidden point of a question": "many questions take several things for granted; the choices name only one of them, and the wrong ones are never hidden points",
+  "who-questions": "whether Who came? takes for granted that somebody came is argued about; nobody can be an answer; not scored",
+  "What the word presupposition covers for sentences that are not questions": "one line in the Explainer",
+  "the fallacy of many questions by name": "the next page of the course"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/presupposition/",
+  "https://plato.stanford.edu/entries/questions/"
+ ],
+ "lines": {
+  "pre.i1": "what does the question presuppose, that is, take for granted?",
+  "pre.i1.why": "any date as an answer means that you moved here",
+  "pre.i2": "what does the question presuppose, that is, take for granted?",
+  "pre.i2.why": "yes and no both mean that it was raining",
+  "pre.i3": "what does the question presuppose, that is, take for granted?",
+  "pre.i3.why": "every reason you give admits that it is closed",
+  "pre.i4": "what does the question presuppose, that is, take for granted?",
+  "pre.i4.why": "“again” stays true in both answers",
+  "pre.i5": "what does the question presuppose, that is, take for granted?",
+  "pre.i5.why": "“still” points back to an earlier time; it also takes for granted that you have a brother",
+  "pre.i6": "what does the question presuppose, that is, take for granted?",
+  "pre.i6.why": "“which” chooses among the two; it takes for granted that it was one of them",
+  "pre.i7": "what does the question presuppose, that is, take for granted?",
+  "pre.i7.why": "whether you know it is open; that it is closed is taken as settled",
+  "pre.i8": "what does the question presuppose, that is, take for granted?",
+  "pre.i8.why": "the end of something needs the something",
+  "pre.i9": "what does the question presuppose, that is, take for granted?",
+  "pre.i9.why": "won or not won, there has to be a daughter",
+  "pre.i10": "what does the question presuppose, that is, take for granted?",
+  "pre.i10.why": "“else” needs a first one; whether there was a second one is asked",
+  "pre.i11": "what does the question presuppose, that is, take for granted?",
+  "pre.i11.why": "a change needs a before",
+  "pre.i12": "what does the question presuppose, that is, take for granted?",
+  "pre.i12.why": "finished or not, he has begun",
+  "pre.i13": "what does the question presuppose, that is, take for granted?",
+  "pre.i13.why": "any place as an answer admits the hiding",
+  "pre.i14": "what does the question presuppose, that is, take for granted?",
+  "pre.i14.why": "“again” points back; how often is not said",
+  "pre.i15": "what does the question presuppose, that is, take for granted?",
+  "pre.i15.why": "every way in admits that they got in; that the room was locked is taken for granted too",
+  "pre.i16": "what does the question presuppose, that is, take for granted?",
+  "pre.i16.why": "noticed or not, the clock was wrong",
+  "pre.i17": "what does the question presuppose, that is, take for granted?",
+  "pre.i17.why": "the old one has to exist or to have existed",
+  "pre.i18": "what does the question presuppose, that is, take for granted?",
+  "pre.i18.why": "“stop” points to the pain, “after” to the rest",
+  "pre.i19": "what does the question presuppose, that is, take for granted?",
+  "pre.i19.why": "any number you name admits that there is a largest one; yet that is false, since the primes never end",
+  "pre.i20": "what does the question presuppose, that is, take for granted?",
+  "pre.i20.why": "any reason you give admits the tenth; yet that is false, since people use all of their brain",
+  "pre.i21": "what does the question presuppose, that is, take for granted?",
+  "pre.i21.why": "regret it or not, the boat was sold",
+  "pre.i22": "what does the question presuppose, that is, take for granted?",
+  "pre.i22.why": "“how much more” needs a “more”",
+  "pre.i23": "what does the question presuppose, that is, take for granted?",
+  "pre.i23.why": "told or not told, sister and prize have to exist",
+  "pre.i24": "what does the question presuppose, that is, take for granted?",
+  "pre.i24.why": "Any length of time you give admits that you can do it. So the question takes it for granted.",
+  "pre.i25": "what does the question presuppose, that is, take for granted?",
+  "pre.i25.why": "“besides” takes Lena for settled",
+  "pre.i26": "what does the question presuppose, that is, take for granted?",
+  "pre.i26.why": "any train you name admits the missing",
+  "pre.i27": "what does the question presuppose, that is, take for granted?",
+  "pre.i27.why": "without a red car and its owner nobody could be meant",
+  "pre.i28": "what does the question presuppose, that is, take for granted?",
+  "pre.i28.why": "“as well” needs a lost one before",
+  "slip": "is the hidden point settled between them?",
+  "slip.ok": "settled: a fair question",
+  "slip.slip": "not settled: a loaded question",
+  "slip.r1": "the move is settled: she said so herself",
+  "slip.r2": "boxes can mean many things; ask first: are you moving?",
+  "slip.r3": "both saw that it fell",
+  "slip.r4": "nobody has shown that he had it, or that it was hidden",
+  "slip.r5": "it takes for granted that you like it and that it is wonderful",
+  "slip.r6": "every view has a place; only the menu is taken for granted, and it is new",
+  "slip.r7": "the loss is on record",
+  "slip.r8": "it slips in that money is missing and that the person knew",
+  "slip.r9": "he told you that he did it before",
+  "slip.r10": "yes and no both admit something that nobody has said",
+  "slip.r11": "the loss is known; the question looks for reasons",
+  "slip.r12": "the match has not been played",
+  "slip.r13": "this witness has not said that they saw a car, nor that it was speeding",
+  "slip.r14": "the witness brought up the car",
+  "slip.r15": "it slips in that your phone is slow and old",
+  "slip.r16": "both saw how slow it is",
+  "slip.r17": "the absence stands on the list; Kai can still say that the list is wrong",
+  "slip.r18": "quiet is not angry; ask first how your friend is",
+  "slip.r19": "the friend said it",
+  "slip.r20": "both know of the plan",
+  "slip.r21": "it makes the closing sound decided",
+  "slip.r22": "tires also go flat without anybody; ask what happened",
+  "slip.r23": "the film shows that somebody did it",
+  "slip.r24": "nobody has said that a king built it",
+  "slip.r25": "the class knows about the four",
+  "slip.r26": "nobody said that they want less safe streets; that is what is being argued about",
+  "slip.r27": "the wish was said aloud",
+  "slip.r28": "the box names the country",
+  "slip.r29": "the person may have been born here; an accent does not settle it",
+  "slip.r30": "Lin told you that she came",
+  "slip.r31": "the scene leaves only the cat and the hour",
+  "slip.r32": "the wind could have done it; nothing shows that it was one of them",
+  "slip.r33": "with 0 allowed nothing slips in",
+  "slip.r34": "it takes for granted that each person has children",
+  "slip.r35": "the picture settles the break; how it came about is asked",
+  "slip.r36": "that it is sad is one reading; it is given out as settled"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "title": "Using the results page",
+ "intro": "You are learning what stands on a results page and how to choose from it. That helps you open the page that fits your question.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say aloud why each one belongs in its group."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two ideas that sit close together may still be one thing for you.",
+   "next": "Say in one sentence what the one does and the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this word yet.",
+   "next": "Read its meaning on the page once more. Then find the word in the clue that decides."
+  },
+  "opens-too-soon": {
+   "means": "You would open or believe something that does not fit. One word matched.",
+   "next": "Ask: does it answer my question, and what does it want?"
+  },
+  "skips-the-good-one": {
+   "means": "You passed over a result that fits. It looks plain, or it stands low.",
+   "next": "Read title, address and snippet once more, slowly."
+  }
+ },
+ "tasks": {
+  "part-of-the-results-page": {
+   "title": "Which part is it?",
+   "about": "This checks that you can name the parts of a results page and what they tell."
+  },
+  "open-it-or-not": {
+   "title": "Open it or not?",
+   "about": "This checks that you can decide from the list what to open."
+  },
+  "an-honest-results-page": {
+   "title": "You are the engine",
+   "materials": "Paper and a pencil.",
+   "setup": "You are the search engine. Somebody searches for “{q}”.\nYou have four pages: {s}.",
+   "say": "Put the pages in an order and write why.\nWrite a title and a snippet of 15 words for each. The snippet must not promise more than the page holds.\nWhere does the paid one stand, and how can everybody see that it is paid?\nNow think as the shop or the hotel. What would you wish? And as the reader?\nWhich order would be best for a child of eight, and which for an expert?\nSay in one sentence why there is no single right order.",
+   "watch": [
+    {
+     "see": "If the paid one stands on top without a sign.",
+     "means": "Readers would take it for the best.",
+     "next": "Ask: how large must the word “Sponsored” be?"
+    },
+    {
+     "see": "If you leave out the paid one.",
+     "means": "Then ask who pays for the machine.",
+     "next": "Find another way to pay, and name its drawback."
+    },
+    {
+     "see": "If you order by “truth”.",
+     "means": "That is a fine wish, but how would a program know?",
+     "next": "Write what the program would have to check."
+    }
+   ],
+   "safety": "Made-up pages."
+  },
+  "check-the-ready-answer": {
+   "title": "Check the ready answer",
+   "materials": "Paper and a pencil.",
+   "setup": "At the top stands an answer by AI:\n{a}\nThe page that it names says:\n{p}",
+   "say": "Underline in both what can be compared: a number, a name or a time. A word such as “only” or “not” counts too.\nDoes the answer hold, does half of it hold, or not?\nThen compare with this: {v}.\nWrite the answer anew, so that it fits the page.\nWhat would you need in order to know whether the page itself is right?\nFor which questions is a ready answer good enough for you, and for which not?",
+   "watch": [
+    {
+     "see": "If you believe the longer one.",
+     "means": "Length is no proof.",
+     "next": "Compare one fact at a time."
+    },
+    {
+     "see": "If you throw out all AI answers.",
+     "means": "Many of them are right.",
+     "next": "Ask: what does it cost me if this one is wrong?"
+    },
+    {
+     "see": "If you believe the page at once.",
+     "means": "The page can be wrong too.",
+     "next": "Look for a second one that did not copy."
+    }
+   ],
+   "safety": "A real pain, a pill or a poison is no search exercise. For pain or pills, ask a parent, a doctor or a pharmacist. Poison or too much medicine: call Poison Help, 1-800-222-1222, at once in the US. If there is danger now, call 911.",
+   "values": {
+    "it does not hold: 270 is three quarters of a turn": "it does not hold, because 270 is three quarters of a turn",
+    "half of it: in winter it is wrong": "only half of it holds, because in winter it is wrong",
+    "honeybees do not sleep through it; the page says something else": "honeybees do not sleep through it, and the page says something else"
+   }
+  }
+ },
+ "lines": {
+  "res": "Which part of a results page is meant? Tap one. Then tap the check mark.",
+  "res.why": "Each part tells you something else: who, where, what, and paid or not.",
+  "res.w1": "It is the link to the page.",
+  "res.w2": "A headline wants to be clicked.",
+  "res.w3": "The same headline stands on both.",
+  "res.w4": "It names the site.",
+  "res.w5": "The domain name tells the site.",
+  "res.w6": "Anybody can write “zoo” in a headline.",
+  "res.w7": "They are cut out of the page.",
+  "res.w8": "A cut can hide the “but”.",
+  "res.w9": "Open the page for the whole sentence.",
+  "res.w10": "A company paid to stand here.",
+  "res.w11": "Money bought the place.",
+  "res.w12": "The word is “Sponsored” or “Ad”.",
+  "res.w13": "A program put it together.",
+  "res.w14": "It can mix things up.",
+  "res.w15": "So open the pages it names.",
+  "res.w16": "They change the kind of results.",
+  "res.w17": "A tool for time belongs to them.",
+  "res.w18": "They sort by kind.",
+  "pick": "Here are made-up results. Do you open this one first? Tap one. Then tap the check mark.",
+  "pick.y": "Topic, reader and time fit your question, as far as the list shows.",
+  "pick.n": "It is about something else, too old, or it mainly wants to sell.",
+  "pick.w1": "The pool knows best, and it is winter.",
+  "pick.w2": "Topic and time of year are right.",
+  "pick.w3": "Just what you need for folding.",
+  "pick.w4": "A museum in the same town.",
+  "pick.w5": "Both sides are named.",
+  "pick.w6": "A dictionary is made for that.",
+  "pick.w7": "New enough, and from the source.",
+  "pick.w8": "It is written for you.",
+  "pick.w9": "Low in the list, but exact.",
+  "pick.w10": "Many voices instead of one.",
+  "pick.w11": "Old is right here.",
+  "pick.w12": "This year, from the library itself.",
+  "pick.w13": "That is the machine.",
+  "pick.w14": "The maker praises its own.",
+  "pick.w15": "Far too old.",
+  "pick.w16": "It has only one line.",
+  "pick.w17": "The same word, another meaning.",
+  "pick.w18": "Written for experts; try an easier one first.",
+  "pick.w19": "It wants to sell.",
+  "pick.w20": "Another town.",
+  "pick.w21": "A game is no advice.",
+  "pick.w22": "It promises a surprise and does not say what.",
+  "pick.w23": "False helpers buy such places; use the maker’s own page.",
+  "pick.w24": "The line itself tells you that it does not fit.",
+  "res.w19": "It is the link to the page.",
+  "res.w20": "A headline may promise too much.",
+  "res.w21": "The small letters tell whose page it is.",
+  "res.w22": "It shows the name of the site.",
+  "res.w23": "They are a piece of the page, shown as a preview.",
+  "res.w24": "The lines show a bit of what the page says.",
+  "res.w25": "That is how advertising in a search is often sold.",
+  "res.w26": "The word “Ad” shows that it was bought.",
+  "res.w27": "A program put the text together.",
+  "res.w28": "A program writes it for your search.",
+  "res.w29": "They change the kind of results.",
+  "res.w30": "They leave only one kind.",
+  "pick.w25": "The museum makes the rules.",
+  "pick.w26": "It has the words, and you can hear them.",
+  "pick.w27": "It shows just this job.",
+  "pick.w28": "It is about another year.",
+  "pick.w29": "That is a shop for clothes.",
+  "pick.w30": "The words are the same, and the topic is another."
+ }
+}

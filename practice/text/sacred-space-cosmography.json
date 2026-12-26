@@ -1,0 +1,189 @@
+{
+ "title": "Sacred places and pictures of the world",
+ "intro": "You are learning how people set some places apart as sacred, and how some places picture the whole world. Many of them are used today.",
+ "errors": {
+  "sees-a-center": {
+   "means": "The place may be important without being the middle.",
+   "next": "Ask whether the line speaks of a middle, a meeting point or a link."
+  },
+  "sees-a-border": {
+   "means": "A gate or water may be there, but look at what the line is about.",
+   "next": "Ask whether something is kept apart here."
+  },
+  "sees-a-direction": {
+   "means": "A word like “east” may not be the point.",
+   "next": "Ask whether it is about which way something faces."
+  },
+  "sees-a-path": {
+   "means": "People move in many of these places.",
+   "next": "Ask whether the walking itself is the point."
+  },
+  "takes-one-case-as-proof": {
+   "means": "The example may be about the same place without fitting the claim.",
+   "next": "Say the claim in your own words, then lay the example on it."
+  },
+  "sees-a-clash-that-is-not-there": {
+   "means": "Different is not the same as against.",
+   "next": "Ask whether both can be true together."
+  },
+  "overlooks-the-link": {
+   "means": "Both sentences may be about the same kind of place.",
+   "next": "Underline the thing that both sentences talk about."
+  }
+ },
+ "tasks": {
+  "center-border-direction-path": {
+   "title": "Center, border, direction or path?",
+   "about": "This checks that you can tell how a line marks a sacred place."
+  },
+  "what-the-example-does": {
+   "title": "What does the example do?",
+   "about": "This checks that you can test a claim with one example."
+  },
+  "draw-a-world": {
+   "title": "Draw a world",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The world:\n{w}\nWhat is told:\n{d}",
+   "say": "Draw it from the words alone; do not look up a picture first. Mark in your drawing: C for a center or link, B for a border, D for a direction, P for a path. Use only what is there. Write one question that the words do not answer. Compare with this note:\n{n}\nSay aloud, in two sentences, how somebody would move through this world.",
+   "watch": [
+    {
+     "see": "If one letter is missing in your drawing:",
+     "means": "The description does not have it, and that is fine.",
+     "next": "Leave it out and do not invent it."
+    },
+    {
+     "see": "If you drew more than was told:",
+     "means": "Your head filled a gap.",
+     "next": "Mark the parts that are yours."
+    },
+    {
+     "see": "If your drawing looks different from others:",
+     "means": "Words leave room.",
+     "next": "Check only the parts that the words fix."
+    }
+   ],
+   "values": {
+    "The world of the Eddas": "the world of the Eddas",
+    "a great ash tree; three roots; under one a holy well in heaven, under one a well of wisdom among the frost giants, under one the cold land of mist; an eagle at the top; a squirrel that runs up and down": "A great ash tree; three roots; under one a holy well in heaven, under one a well of wisdom among the frost giants, under one the cold land of mist; an eagle at the top; a squirrel that runs up and down.",
+    "the text says nine worlds but gives no full list; leave a gap instead of guessing": "The text says “nine worlds” but gives no full list. Leave a gap instead of guessing.",
+    "The world of Mount Meru, as Buddhist texts describe it": "the world of Mount Meru, as Buddhist texts describe it",
+    "a mountain in the middle; four faces of gold, crystal, blue stone and ruby; the sun and the moon circle round it; the land of human beings lies to the south": "A mountain in the middle; four faces of gold, crystal, blue stone and ruby; the sun and the moon circle round it; the land of human beings lies to the south.",
+    "it is a picture of how things hang together, not a road map": "It is a picture of how things hang together, not a road map.",
+    "The Temple of Heaven in Beijing": "the Temple of Heaven in Beijing",
+    "a wall that is round in the north and square in the south; round halls on square bases; an altar with one stone in the middle and nine rings round it": "A wall that is round in the north and square in the south; round halls on square bases; an altar with one stone in the middle and nine rings round it.",
+    "round stands for heaven and square for earth": "Round stands for heaven and square for earth.",
+    "one high tower with four round it; walls round the towers; wide water round the walls; the entrance in the west": "One high tower with four round it; walls round the towers; wide water round the walls; the entrance in the west.",
+    "towers for the peaks of Mount Meru, walls for mountains, water for the ocean": "The towers stand for the peaks of Mount Meru, the walls for mountains and the water for the ocean."
+   }
+  },
+  "read-a-plan": {
+   "title": "Read a plan",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Choose a place:\n{k}",
+   "say": "Draw a simple plan from memory or from a picture. Mark a center, a border, a direction and a path, if you find them. Write how people behave differently on the two sides of the border. Now read a sign that somebody wrote:\n“{s}”\nCorrect it in one sentence, then compare:\n{f}\nWrite a sign of your own with 40 words that says only what you know.",
+   "watch": [
+    {
+     "see": "If you find all four marks in a place that is not holy:",
+     "means": "The marks show that a place is set apart, not why.",
+     "next": "Write why it is set apart."
+    },
+    {
+     "see": "If you are not sure what something means:",
+     "means": "You need somebody who knows the place.",
+     "next": "Write it as a question."
+    },
+    {
+     "see": "If your sign says “They believe”:",
+     "means": "You may be speaking for others.",
+     "next": "Say who tells it: a visitor, the guide or a text."
+    }
+   ],
+   "safety": "Choose a photo, or a place where you go anyway. You do not have to say what you believe. If you visit a holy place, follow its rules and do not take photos of people who pray.",
+   "values": {
+    "some things have a meaning, some are there because the roof must hold; ask or read before you say it": "Some things have a meaning, and some are there because the roof must hold. Ask or read before you say it.",
+    "many people set apart places for the dead or for a great event; it depends on what you mean by sacred, so say it": "Many people set apart places for the dead or for a great event. It depends on what you mean by “sacred”, so say it.",
+    "many did, not all; some put the four directions first; all is too much": "Many did, not all. Some put the four directions first. “All” is too much."
+   }
+  }
+ },
+ "lines": {
+  "mark": "How is the sacred place marked in this line?",
+  "mark.c": "The line names a middle, or something that joins the worlds.",
+  "mark.b": "The line names what keeps the place apart, or who may cross.",
+  "mark.d": "The line says which way something faces.",
+  "mark.p": "The walking itself is part of what people do.",
+  "mark.w1": "Delphi is where they met: the middle of the earth in that story.",
+  "mark.w2": "The mountain is the middle.",
+  "mark.w3": "The tree joins the worlds.",
+  "mark.w4": "The tallest tower stands in the middle for the holy mountain.",
+  "mark.w5": "All rings lie round one center stone.",
+  "mark.w6": "The text says “middle.”",
+  "mark.w7": "The tree is the link.",
+  "mark.w8": "A navel sits in the middle; the stone marked it.",
+  "mark.w9": "The tree is the link.",
+  "mark.w10": "The torii marks the step from everyday to sacred ground.",
+  "mark.w11": "The moat keeps the temple apart.",
+  "mark.w12": "The line tells who is kept out.",
+  "mark.w13": "The line is about what happens at the threshold.",
+  "mark.w14": "The wall sets the ground apart.",
+  "mark.w15": "It tells who may cross.",
+  "mark.w16": "The rope sets the tree apart.",
+  "mark.w17": "Washing marks the change from outside to inside.",
+  "mark.w18": "The sign draws a line between visiting and trespassing.",
+  "mark.w19": "It tells which way the door faces.",
+  "mark.w20": "The prayer has a direction, called qibla.",
+  "mark.w21": "The line compares which way they face.",
+  "mark.w22": "The niche gives the direction of prayer.",
+  "mark.w23": "It tells how the building is turned.",
+  "mark.w24": "It tells which way they face.",
+  "mark.w25": "What changed is the direction.",
+  "mark.w26": "The building is turned toward one sunrise.",
+  "mark.w27": "It tells which way people look.",
+  "mark.w28": "Going round and up is the worship.",
+  "mark.w29": "The walk round it, called “tawaf”, is part of the pilgrimage.",
+  "mark.w30": "The line follows the walk.",
+  "mark.w31": "The journey was part of the ceremony.",
+  "mark.w32": "The building is made for walking past.",
+  "mark.w33": "The walk itself is the custom.",
+  "mark.w34": "The way is what matters here.",
+  "mark.w35": "You pray by walking it.",
+  "mark.w36": "The path carries the story.",
+  "test": "First comes a claim in quotation marks, then an example. What does the example do to the claim?",
+  "test.s": "The example is a case of what the claim says; one case does not prove an “all”.",
+  "test.x": "The example cannot be true together with the claim.",
+  "test.o": "Both can be true, and one tells you nothing about the other.",
+  "test.w1": "A building that shows a world mountain is such a model.",
+  "test.w2": "The stone is the mark; other centers would still have to be checked.",
+  "test.w3": "This place is in use; one case does not prove it for all.",
+  "test.w4": "Two religions, one mountain.",
+  "test.w5": "Here the shape does speak; the word “always” still needs more cases.",
+  "test.w6": "The temple moved from one religion to another.",
+  "test.w7": "The direction counts here, not the building.",
+  "test.w8": "The hogan is a home and is blessed.",
+  "test.w9": "This center has its story; others would have to be checked.",
+  "test.w10": "Here walking is worship.",
+  "test.w11": "The water sets the temple apart.",
+  "test.w12": "One temple that faces west is enough.",
+  "test.w13": "A tree is not a mountain.",
+  "test.w14": "A mountain is not a building.",
+  "test.w15": "The religion did change.",
+  "test.w16": "An old place, full of life.",
+  "test.w17": "The door shows that they did think of it.",
+  "test.w18": "Prayer goes toward Mecca, so to the west there.",
+  "test.w19": "The navel is a center.",
+  "test.w20": "Here visitors may enter.",
+  "test.w21": "Three religions share it.",
+  "test.w22": "The shapes mean the reverse.",
+  "test.w23": "A museum of today does not tell what they all knew.",
+  "test.w24": "Cool walls neither help nor harm the claim.",
+  "test.w25": "The date says nothing about the walk.",
+  "test.w26": "The number of visitors is another matter.",
+  "test.w27": "The cloth does not say which way people face.",
+  "test.w28": "The color does not decide what the gate marks.",
+  "test.w29": "Meru is not about height records.",
+  "test.w30": "The shape does not tell what he prayed for.",
+  "test.w31": "Real ash trees do not settle what the poem says.",
+  "test.w32": "Towers and direction are two things.",
+  "test.w33": "A hill says nothing about how long it has been holy."
+ }
+}

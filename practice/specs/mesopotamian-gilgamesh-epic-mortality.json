@@ -1,0 +1,652 @@
+{
+ "topic": "mesopotamian-gilgamesh-epic-mortality",
+ "learner": "self",
+ "jobs": {
+  "which-answer": "tell four answers to death apart, also in new scenes",
+  "what-comes-first": "the chain of events",
+  "the-last-page": "tell text from reading; find what goes too far",
+  "a-letter-from-the-walls": "produce"
+ },
+ "understand": {
+  "plot": "Gilgamesh, king of Uruk, wins a friend, Enkidu, and loses him; afraid of his own death, he looks for life without end, does not find it and comes home",
+  "question": "the poem lets several voices answer the question: what can you do, since all people die? it does not name one winner",
+  "versions": "there are older Sumerian poems, an Old Babylonian version and a later Standard version in Akkadian on twelve tablets; about two thirds of it survive",
+  "gap": "we read translations of broken clay tablets; what a line means can be uncertain",
+  "reading": "“he accepts death” is what many readers see at the end; the poem itself only shows him pointing at the walls of his city"
+ },
+ "can": {
+  "answer": {
+   "claim": "recognize",
+   "does": "tells four answers to the same question apart"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "puts the events in order by cause"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "tells what a text shows from what a reader concludes"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "gives one of the voices in the poem an answer of its own"
+  }
+ },
+ "errors": {
+  "hears-a-fight": {
+   "looks": "hears the wish not to die at all",
+   "suggests": "somebody may be afraid without looking for a way out",
+   "next": "ask: does the person try to get round death?"
+  },
+  "hears-the-day": {
+   "looks": "hears the advice to enjoy the day",
+   "suggests": "food or a feast may be named for another reason",
+   "next": "ask: is today itself the answer?"
+  },
+  "hears-a-work": {
+   "looks": "hears the wish to leave something behind",
+   "suggests": "a building or a song may be named for somebody else’s sake",
+   "next": "ask: is it to last longer than its maker?"
+  },
+  "hears-remembering": {
+   "looks": "hears that somebody is remembered",
+   "suggests": "a loved one may be named without being the point",
+   "next": "ask: is it about keeping hold of another person?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in the opposite order",
+   "suggests": "may read the question as from last to first",
+   "next": "say which step could not happen without the other two"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may know the parts but not the link between them",
+   "next": "ask of each pair: which one makes the other possible?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-answer",
+   "can": "answer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "answer",
+    "groups": {
+     "f": "look for a way round death",
+     "d": "enjoy the days that you have",
+     "w": "leave something that lasts",
+     "m": "keep hold of the one you lost"
+    },
+    "items": [
+     {
+      "t": "Gilgamesh crosses the waters to the one man who has been given life without end.",
+      "g": "f",
+      "e": {
+       "d": "hears-the-day",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "He dives to the bottom of the sea for a plant that makes the old young.",
+      "g": "f",
+      "e": {
+       "d": "hears-the-day",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "An emperor sends out ships to find the island where nobody dies.",
+      "g": "f",
+      "e": {
+       "d": "hears-the-day",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The king is to stay awake for six days and seven nights, for the prize is life without end.",
+      "g": "f",
+      "e": {
+       "d": "hears-the-day",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "In a novel a man sells his shadow, so that his birthdays may stop.",
+      "g": "f",
+      "e": {
+       "d": "hears-the-day",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The rich woman has herself frozen and hopes for the doctors of the year 3000.",
+      "g": "f",
+      "e": {
+       "d": "hears-the-day",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“There must be a door that death has forgotten,” said the prince, and saddled his horse.",
+      "g": "f",
+      "e": {
+       "d": "hears-the-day",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A queen bathes in a hundred springs, for one of them is said to stop the years.",
+      "g": "f",
+      "e": {
+       "d": "hears-the-day",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“Fill your belly, dance, and look at the child who holds your hand,” says the woman at the inn.",
+      "g": "d",
+      "e": {
+       "f": "hears-a-fight",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The old gardener eats the first strawberry with his eyes shut and says: “This one is mine.”",
+      "g": "d",
+      "e": {
+       "f": "hears-a-fight",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“I do not know how many summers I have. So: into the water with you!”",
+      "g": "d",
+      "e": {
+       "f": "hears-a-fight",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Wear clean clothes and wash your hair, the king is told; that is the share of human beings.",
+      "g": "d",
+      "e": {
+       "f": "hears-a-fight",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The two sisters no longer count the years. They count the evenings on the porch.",
+      "g": "d",
+      "e": {
+       "f": "hears-a-fight",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“Tomorrow is a rumor,” she laughs and turns the music up.",
+      "g": "d",
+      "e": {
+       "f": "hears-a-fight",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "He puts the clock into a drawer and spends the afternoon with his grandchildren.",
+      "g": "d",
+      "e": {
+       "f": "hears-a-fight",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“The soup is hot, and you are here,” says the old man. “What else do I need tonight?”",
+      "g": "d",
+      "e": {
+       "f": "hears-a-fight",
+       "w": "hears-a-work",
+       "m": "hears-remembering"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“Climb the wall of Uruk, walk along it, look at the bricks,” says Gilgamesh to the ferryman.",
+      "g": "w",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "m": "hears-remembering"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Before they set out for the Cedar Forest, he says: if I fall, I will have made a name for myself.",
+      "g": "w",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "m": "hears-remembering"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "She plants oaks that will be tall when nobody knows her any more.",
+      "g": "w",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "m": "hears-remembering"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A mason scratches his sign into a stone high up in the tower.",
+      "g": "w",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "m": "hears-remembering"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“I shall not see the bridge finished. But others will walk on it.”",
+      "g": "w",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "m": "hears-remembering"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The story of the king was set down in clay, so that people to come might read it.",
+      "g": "w",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "m": "hears-remembering"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "He writes down the recipes of his trade for apprentices who are not yet born.",
+      "g": "w",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "m": "hears-remembering"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "She paints the ceiling so that people will look up at it in three hundred years.",
+      "g": "w",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "m": "hears-remembering"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Gilgamesh calls on rivers, herdsmen and wild animals to weep for Enkidu with him.",
+      "g": "m",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "w": "hears-a-work"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "He has a statue made of his friend, with gold and blue stone.",
+      "g": "m",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "w": "hears-a-work"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Each year on her brother’s birthday she cooks his favorite soup.",
+      "g": "m",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "w": "hears-a-work"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The team leaves number nine free. It was Samir’s number.",
+      "g": "m",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "w": "hears-a-work"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“Tell it again, how Grandpa missed the boat!” And for a moment he is there.",
+      "g": "m",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "w": "hears-a-work"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "He still says good night to her photo.",
+      "g": "m",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "w": "hears-a-work"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "They read out the names, one after another, and nobody is in a hurry.",
+      "g": "m",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "w": "hears-a-work"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "His name is on the bench, and she tells the children who he was.",
+      "g": "m",
+      "e": {
+       "f": "hears-a-fight",
+       "d": "hears-the-day",
+       "w": "hears-a-work"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-comes-first",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "the king treats his people harshly",
+       "the people complain to the gods",
+       "the gods make Enkidu, who lives with the wild animals",
+       "Enkidu learns to live among people",
+       "the two wrestle in Uruk",
+       "they become friends"
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "the friends set out for the Cedar Forest",
+       "they kill Humbaba, the guardian of the forest",
+       "the goddess Ishtar sends the Bull of Heaven against Uruk",
+       "they kill the bull",
+       "the gods decide that one of the two must die",
+       "Enkidu falls ill and dies"
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "Gilgamesh weeps for his friend and fears his own death",
+       "he walks through the dark tunnel of the sun",
+       "he comes to Siduri, who keeps an inn by the sea",
+       "he meets the ferryman Urshanabi",
+       "they cross the waters of death",
+       "he stands before Utnapishtim"
+      ]
+     },
+     {
+      "id": "order4",
+      "steps": [
+       "Utnapishtim tells him about the great flood",
+       "he tells Gilgamesh to stay awake for six days and seven nights",
+       "Gilgamesh falls asleep at once",
+       "he hears of a plant that makes the old young",
+       "he brings it up from the bottom of the sea",
+       "a snake eats it while he bathes",
+       "he shows the ferryman the walls of Uruk"
+      ]
+     },
+     {
+      "id": "order5",
+      "steps": [
+       "Sumerian poems tell of King Gilgamesh",
+       "Babylonian poets make one long poem of it",
+       "a scribe named Sîn-lēqi-unninni gives it the form best known today",
+       "tablets are kept in the library of a king in Nineveh",
+       "the city falls, and the clay lies in the earth",
+       "diggers find the pieces in the 19th century",
+       "George Smith reads out the story of the flood in 1872"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-last-page",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Gilgamesh comes home without the plant. He says to the ferryman: climb the wall of Uruk, walk along it, look at the brickwork.",
+      "c": "At the end the poem says that Gilgamesh has accepted death.",
+      "k": "it shows him pointing at the wall; that he is at peace is a reading, and a good one; he could also be proud, or tired"
+     },
+     {
+      "p": "Siduri says in the older version: let your belly be full, dance, wear clean clothes, look at the child who holds your hand.",
+      "c": "The poem teaches that we should only have fun.",
+      "k": "one voice says so; the king hears it and goes on; clothes, child and family are more than fun"
+     },
+     {
+      "p": "A snake smells the plant, eats it, and sheds its skin.",
+      "c": "The snake is evil, as in the Bible.",
+      "k": "nothing in the line says evil; it explains why a snake can shed its skin and look young again"
+     },
+     {
+      "p": "Gilgamesh is to stay awake for six days and seven nights. As soon as he sits down, sleep is over him like a mist.",
+      "c": "He fails because he is lazy.",
+      "k": "he has crossed the whole world; whoever cannot beat sleep cannot beat death: that is how many read it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the passage, in short: {p} | a reader writes: “{c}”",
+   "ask": "underline what the passage really shows | what did the reader add? | find a second reading that fits the passage as well | compare: {k} | write a sentence that begins with “I read the ending as” or “I read this as”, and give your reason",
+   "watch": [
+    {
+     "see": "you wrote “the author wants to say”",
+     "means": "that means you speak for somebody whom nobody can ask",
+     "next": "next, write “the passage shows”"
+    },
+    {
+     "see": "your second reading is the opposite of the first",
+     "means": "that means the passage is open",
+     "next": "next, look for a word that speaks for one of them"
+    },
+    {
+     "see": "you say that anything goes",
+     "means": "that means the passage has dropped out",
+     "next": "next, name a reading that it does not allow"
+    }
+   ],
+   "safety": "this story is about losing somebody. You may choose another passage, stop, or talk with somebody you trust. You do not have to write about your own life."
+  },
+  {
+   "id": "a-letter-from-the-walls",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "Siduri, who keeps an inn by the sea",
+      "t": "the king who has just left without taking her advice",
+      "s": "why she still sets out bread for the next guest"
+     },
+     {
+      "v": "Urshanabi, the ferryman",
+      "t": "his old master on the far shore",
+      "s": "what he sees when he walks along the wall of Uruk"
+     },
+     {
+      "v": "a brickmaker in Uruk",
+      "t": "the king",
+      "s": "whose hands made the wall"
+     },
+     {
+      "v": "the scribe who presses the poem into clay",
+      "t": "a reader in four thousand years",
+      "s": "what he hopes will not break off"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "you write as {v} | to: {t}",
+   "ask": "write 120 to 150 words | bring in one thing that can be touched: bread, brick, oar, clay | let the letter say this: {s} | let it answer the question of what stays, without the word “death” | read it aloud and cross out one sentence that explains too much",
+   "watch": [
+    {
+     "see": "your letter gives advice in every line",
+     "means": "that means it preaches",
+     "next": "next, tell a small thing that happened"
+    },
+    {
+     "see": "all voices sound like you",
+     "means": "that means you do not yet know what this person does all day",
+     "next": "next, begin with the work"
+    },
+    {
+     "see": "you are surprised by your own answer",
+     "means": "that means the voice has begun to live",
+     "next": "next, keep that sentence"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Shamhat, Ishtar’s offer and Enkidu’s curse": "matters for older readers; left out",
+  "the flood story beside Noah": "worth a lesson of its own; no claim here on who took it from whom",
+  "tablet XII": "a separate piece in which Enkidu is alive; one line at most",
+  "whether Gilgamesh lived": "many scholars think that a king of this name ruled; not needed here"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+  "https://en.wikipedia.org/wiki/Siduri",
+  "https://en.wikipedia.org/wiki/Gilgamesh"
+ ],
+ "lines": {
+  "answer": "all people die. Which answer does this line give?",
+  "answer.f": "the person tries not to die, or not to grow old",
+  "answer.d": "today itself is the answer",
+  "answer.w": "a work or a name is to outlive its maker",
+  "answer.m": "The point is another person, who must not be forgotten.",
+  "answer.w1": "he wants to learn how to escape death",
+  "answer.w2": "the plant would undo his age",
+  "answer.w3": "the ships are to find a way out",
+  "answer.w4": "he takes a test to win life without end",
+  "answer.w5": "he pays in order not to age",
+  "answer.w6": "she hopes to come back",
+  "answer.w7": "he sets out to find a way round",
+  "answer.w8": "so Siduri speaks in the older version",
+  "answer.w9": "the strawberry of today is enough",
+  "answer.w10": "the summer that is here counts",
+  "answer.w11": "small good things of each day are the share",
+  "answer.w12": "the evening itself is what matters",
+  "answer.w13": "today is all that she needs",
+  "answer.w14": "the afternoon is the treasure",
+  "answer.w15": "the wall will still stand when the king is gone",
+  "answer.w16": "the name is to live on",
+  "answer.w17": "the trees will outlive her",
+  "answer.w18": "the sign will stay when he has gone",
+  "answer.w19": "the bridge is what remains of the work",
+  "answer.w20": "clay lasts longer than a voice",
+  "answer.w21": "the knowledge is to go on without him",
+  "answer.w22": "all shall know who Enkidu was",
+  "answer.w23": "the statue is for the friend, not for his own name",
+  "answer.w24": "the soup brings him to the table",
+  "answer.w25": "the empty number speaks of him",
+  "answer.w26": "the story keeps him close",
+  "answer.w27": "he holds on to her",
+  "answer.w28": "each name is one person who is not forgotten",
+  "order1": "How the king finds a friend: in which order does it happen?",
+  "order1.why": "the complaint of the people is the reason for Enkidu, and the fight comes before the friendship",
+  "order2": "From triumph to loss: in which order does it happen?",
+  "order2.why": "the two great deeds are the reason that the gods give for Enkidu’s death",
+  "order3": "The way to Utnapishtim: in which order does it happen?",
+  "order3.why": "grief drives him out, and only the ferryman can take him over the last water",
+  "order4": "At the end of the world: in which order does it happen?",
+  "order4.why": "he gets the plant only after he has failed the test, and loses it on the way home",
+  "order5": "How the poem came to us: in which order does it happen?",
+  "order5.why": "the tablets had to be made, buried and found before anybody could read them again",
+  "answer.w29": "she looks for a way not to grow old",
+  "answer.w30": "tonight is enough for him",
+  "answer.w31": "the picture is to outlive her",
+  "answer.w32": "the point is who he was"
+ }
+}

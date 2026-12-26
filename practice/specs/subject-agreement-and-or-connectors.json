@@ -1,0 +1,923 @@
+{
+ "topic": "subject-agreement-and-or-connectors",
+ "learner": "self",
+ "understand": {
+  "and": "and adds: two or more together take the plural: the owl and the mouse are awake",
+  "or": "or and nor offer a choice; school English lets the nearer one decide: Neither the owl nor the mice are awake; Neither the mice nor the owl is awake",
+  "near": "nearer to the verb, not simply the last one: in a question the first one stands next to it: Is the owl or the mice awake?",
+  "each": "each and every keep it singular: every cup and every plate is clean",
+  "one": "and does not always make two: My friend and coach is here (one person); My friend and my coach are here (two)",
+  "guides": "the rule of the nearer one is a school rule; good writers often dodge the clash by turning the sentence round; rice and beans is or are: both are said"
+ },
+ "can": {
+  "choose": {
+   "claim": "produce",
+   "does": "chooses the verb after and, or, nor"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "keeps the verb right when the joining word or the order changes"
+  },
+  "unit": {
+   "claim": "explain",
+   "does": "tells when two names mean one thing"
+  },
+  "dodge": {
+   "claim": "produce",
+   "does": "writes a clear line for a sign without a clash"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "adds-them-up": {
+   "looks": "takes the plural after or or nor",
+   "suggests": "may count all the people named",
+   "next": "ask: does the sentence speak of both together, or of one or the other?"
+  },
+  "takes-the-far-one": {
+   "looks": "goes by the one that stands farther from the verb",
+   "suggests": "may look at the first or the main one",
+   "next": "put a finger on the verb: who stands next to it?"
+  },
+  "goes-by-the-last-name": {
+   "looks": "takes the singular after and because the last one is one",
+   "suggests": "may use the rule for or",
+   "next": "and adds: how many are there together?"
+  },
+  "misses-each": {
+   "looks": "takes the plural although each or every stands there",
+   "suggests": "may see the and only",
+   "next": "each and every look at one at a time"
+  },
+  "keeps-the-old-verb": {
+   "looks": "changes the words but not the verb",
+   "suggests": "may treat the verb as finished",
+   "next": "put a finger on the verb: who stands next to it now?"
+  },
+  "wrong-pair-word": {
+   "looks": "mixes either with nor, or neither with or",
+   "suggests": "may not hear the pairs as pairs yet",
+   "next": "say them together: either, or; neither, nor"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-or-are-with-a-twist",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "choose",
+    "groups": {
+     "i": "is",
+     "a": "are"
+    },
+    "items": [
+     {
+      "t": "Neither the mice nor the owl ___ awake.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Either the twins or their mother ___ at the door.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Every cup and every plate ___ clean.",
+      "g": "i",
+      "e": {
+       "a": "misses-each"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Each knife and fork ___ made by hand.",
+      "g": "i",
+      "e": {
+       "a": "misses-each"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The rain or the wind ___ to blame.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Neither tea nor milk ___ left.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "___ the owl or the mice awake?",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Not the players but the coach ___ angry.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A map or a guide ___ enough.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Not only the walls but also the roof ___ new.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Every girl and boy in the choir ___ nervous.",
+      "g": "i",
+      "e": {
+       "a": "misses-each"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Either two small lamps or one big lamp ___ needed.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "___ the drum or the trumpets yours?",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Neither the captain nor the pilot ___ hurt.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Each door and window ___ locked.",
+      "g": "i",
+      "e": {
+       "a": "misses-each"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Neither the letters nor the parcel ___ here yet.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Either the dogs or the goat ___ in the garden again.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Each cup and saucer ___ chipped.",
+      "g": "i",
+      "e": {
+       "a": "misses-each"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Either Ana or Leo ___ lying.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Either a bus or a train ___ waiting there.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Not only my uncles but also my aunt ___ a pilot.",
+      "g": "i",
+      "e": {
+       "a": "adds-them-up"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Every spoon, bowl and pan ___ dirty.",
+      "g": "i",
+      "e": {
+       "a": "misses-each"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Neither the owl nor the mice ___ awake.",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Either their mother or the twins ___ at the door.",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The cup and the plate ___ clean.",
+      "g": "a",
+      "e": {
+       "i": "goes-by-the-last-name"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The knife and the fork ___ made by hand.",
+      "g": "a",
+      "e": {
+       "i": "goes-by-the-last-name"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "___ the mice or the owl awake?",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Not the coach but the players ___ angry.",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Not only the roof but also the walls ___ new.",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Both the rain and the wind ___ to blame.",
+      "g": "a",
+      "e": {
+       "i": "goes-by-the-last-name"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Either one big lamp or two small lamps ___ needed.",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "___ the trumpets or the drum yours?",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "My friend and my coach ___ here.",
+      "g": "a",
+      "e": {
+       "i": "goes-by-the-last-name"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Neither the captain nor the sailors ___ hurt.",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "A door and a window ___ open.",
+      "g": "a",
+      "e": {
+       "i": "goes-by-the-last-name"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Neither the parcel nor the letters ___ here yet.",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "Either the goat or the dogs ___ in the garden again.",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "The song and the dance ___ from Peru.",
+      "g": "a",
+      "e": {
+       "i": "goes-by-the-last-name"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "___ Ana and Leo lying?",
+      "g": "a",
+      "e": {
+       "i": "goes-by-the-last-name"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "A bus and a train ___ waiting there.",
+      "g": "a",
+      "e": {
+       "i": "goes-by-the-last-name"
+      },
+      "w": "w40"
+     },
+     {
+      "t": "Not only my aunt but also my uncles ___ pilots.",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w41"
+     },
+     {
+      "t": "A spoon, a bowl and a pan ___ missing.",
+      "g": "a",
+      "e": {
+       "i": "goes-by-the-last-name"
+      },
+      "w": "w42"
+     },
+     {
+      "t": "Neither my knees nor my elbows ___ clean.",
+      "g": "a",
+      "e": {
+       "i": "takes-the-far-one"
+      },
+      "w": "w43"
+     },
+     {
+      "t": "Swimming and skating ___ hard to learn at once.",
+      "g": "a",
+      "e": {
+       "i": "goes-by-the-last-name"
+      },
+      "w": "w44"
+     }
+    ]
+   }
+  },
+  {
+   "id": "change-one-thing",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "change",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Neither the owl nor the mice were awake.”\nTurn the two around.",
+      "a": "Neither the mice nor the owl was awake.",
+      "no": {
+       "Neither the mice nor the owl were awake.": "keeps-the-old-verb",
+       "Neither the mice or the owl was awake.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Either my cousins or my aunt has a key.”\nTurn the two around.",
+      "a": "Either my aunt or my cousins have a key.",
+      "no": {
+       "Either my aunt or my cousins has a key.": "keeps-the-old-verb",
+       "Either my aunt nor my cousins have a key.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Either the sailors or the captain sees the light.”\nTurn the two around.",
+      "a": "Either the captain or the sailors see the light.",
+      "no": {
+       "Either the captain or the sailors sees the light.": "keeps-the-old-verb",
+       "Either the captain nor the sailors see the light.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Either the nurses or the doctor is on duty.”\nTurn the two around.",
+      "a": "Either the doctor or the nurses are on duty.",
+      "no": {
+       "Either the doctor or the nurses is on duty.": "keeps-the-old-verb",
+       "Either the doctor nor the nurses are on duty.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“The coach and the players are ready.”\nUse “either … or,” with the coach last.",
+      "a": "Either the players or the coach is ready.",
+      "no": {
+       "Either the players or the coach are ready.": "keeps-the-old-verb",
+       "Either the players nor the coach is ready.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The singer and the dancers were late.”\nUse “either … or,” with the singer last.",
+      "a": "Either the dancers or the singer was late.",
+      "no": {
+       "Either the dancers or the singer were late.": "keeps-the-old-verb",
+       "Either the dancers nor the singer was late.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“The baker and the twins get up early.”\nUse “either … or,” with the baker last.",
+      "a": "Either the twins or the baker gets up early.",
+      "no": {
+       "Either the twins or the baker get up early.": "keeps-the-old-verb",
+       "Either the twins nor the baker gets up early.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The owner and the tenants pay for the lamp.”\nUse “either … or,” with the owner last.",
+      "a": "Either the tenants or the owner pays for the lamp.",
+      "no": {
+       "Either the tenants or the owner pay for the lamp.": "keeps-the-old-verb",
+       "Either the tenants nor the owner pays for the lamp.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“The teacher and the students know the code.”\nUse “neither … nor,” with the students last.",
+      "a": "Neither the teacher nor the students know the code.",
+      "no": {
+       "Neither the teacher nor the students knows the code.": "keeps-the-old-verb",
+       "Neither the teacher or the students know the code.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“The cook and the waiters eat at ten.”\nUse “neither … nor,” with the waiters last.",
+      "a": "Neither the cook nor the waiters eat at ten.",
+      "no": {
+       "Neither the cook nor the waiters eats at ten.": "keeps-the-old-verb",
+       "Neither the cook or the waiters eat at ten.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“The mayor and the voters want a bridge.”\nUse “neither … nor,” with the voters last.",
+      "a": "Neither the mayor nor the voters want a bridge.",
+      "no": {
+       "Neither the mayor nor the voters wants a bridge.": "keeps-the-old-verb",
+       "Neither the mayor or the voters want a bridge.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“The drummer and the trumpets are too loud.”\nUse “neither … nor,” with the trumpets last.",
+      "a": "Neither the drummer nor the trumpets are too loud.",
+      "no": {
+       "Neither the drummer nor the trumpets is too loud.": "keeps-the-old-verb",
+       "Neither the drummer or the trumpets are too loud.": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“The twins and their mother are at home.”\nMake it a question with “or,” the twins first.",
+      "a": "Are the twins or their mother at home?",
+      "no": {
+       "Is the twins or their mother at home?": "takes-the-far-one",
+       "Are the twins nor their mother at home?": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“The guide and the maps are ready.”\nMake it a question with “or,” the maps first.",
+      "a": "Are the maps or the guide ready?",
+      "no": {
+       "Is the maps or the guide ready?": "takes-the-far-one",
+       "Are the maps nor the guide ready?": "wrong-pair-word"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The cup and the plate are clean.”\nPut “every” in place of each “the.”",
+      "a": "Every cup and every plate is clean.",
+      "no": {
+       "Every cup and every plate are clean.": "misses-each",
+       "Every cups and every plates are clean.": "misses-each"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“The door and window were locked.”\nPut “each” in place of “the.”",
+      "a": "Each door and window was locked.",
+      "no": {
+       "Each door and window were locked.": "misses-each",
+       "Each doors and windows were locked.": "misses-each"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Boys and girls sing in the choir.”\nBegin with “every.”",
+      "a": "Every boy and girl sings in the choir.",
+      "no": {
+       "Every boy and girl sing in the choir.": "misses-each",
+       "Every boys and girls sing in the choir.": "misses-each"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“All spoons and bowls have a crack.”\nPut “each” in place of “all.”",
+      "a": "Each spoon and bowl has a crack.",
+      "no": {
+       "Each spoon and bowl have a crack.": "misses-each",
+       "Each spoons and bowls have a crack.": "misses-each"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“My friend and my coach are here.”\nMake them one person.",
+      "a": "My friend and coach is here.",
+      "no": {
+       "My friend and coach are here.": "keeps-the-old-verb",
+       "My friend and my coach is here.": "goes-by-the-last-name"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“The singer and the drummer were ill.”\nMake them one person.",
+      "a": "The singer and drummer was ill.",
+      "no": {
+       "The singer and drummer were ill.": "keeps-the-old-verb",
+       "The singer and the drummer was ill.": "goes-by-the-last-name"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Our cook and driver has left.”\nMake them two people.",
+      "a": "Our cook and our driver have left.",
+      "no": {
+       "Our cook and our driver has left.": "goes-by-the-last-name",
+       "Our cook and our driver is gone.": "goes-by-the-last-name"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Her teacher and neighbor lives upstairs.”\nMake them two people.",
+      "a": "Her teacher and her neighbor live upstairs.",
+      "no": {
+       "Her teacher and her neighbor lives upstairs.": "goes-by-the-last-name",
+       "Her teacher and her neighbor is upstairs.": "goes-by-the-last-name"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The owl or the mouse is awake.”\nChange “or” to “and.”",
+      "a": "The owl and the mouse are awake.",
+      "no": {
+       "The owl and the mouse is awake.": "goes-by-the-last-name",
+       "The owl or the mouse are awake.": "adds-them-up"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“A bus or a train leaves at noon.”\nChange “or” to “and.”",
+      "a": "A bus and a train leave at noon.",
+      "no": {
+       "A bus and a train leaves at noon.": "goes-by-the-last-name",
+       "A bus or a train leave at noon.": "adds-them-up"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“The rain and the wind were to blame.”\nChange “and” to “or.”",
+      "a": "The rain or the wind was to blame.",
+      "no": {
+       "The rain or the wind were to blame.": "adds-them-up",
+       "The rain and the wind was to blame.": "goes-by-the-last-name"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Ana and Leo know the way.”\nChange “and” to “or.”",
+      "a": "Ana or Leo knows the way.",
+      "no": {
+       "Ana or Leo know the way.": "adds-them-up",
+       "Ana and Leo knows the way.": "goes-by-the-last-name"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thing-or-two",
+   "can": "unit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Rice and beans is my favorite dinner.",
+      "b": "Rice and beans are cooked in two pots.",
+      "n": "one dish on one plate; two things in two pots"
+     },
+     {
+      "a": "My friend and coach is here.",
+      "b": "My friend and my coach are here.",
+      "n": "one person with two jobs; two people, because my stands twice"
+     },
+     {
+      "a": "Peanut butter and jelly sticks to everything.",
+      "b": "Peanut butter and jelly stand on the shelf.",
+      "n": "one filling; two jars"
+     },
+     {
+      "a": "Trial and error takes time.",
+      "b": "“Trial” and “error” are two words.",
+      "n": "one way of working; two words that are counted"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write both: 1 {a} | 2 {b}",
+   "ask": "the same two names with and, yet two verbs: what do you see in your head each time? draw both | answer: {n} | so finish the rule: and takes the plural, unless ... | find three more pairs that people treat as one thing | with a partner: say one, and let them show one finger or two | some people say are in both; that is no mistake, for they see two things",
+   "watch": [
+    {
+     "see": "hears no difference",
+     "means": "may always say are, as many do",
+     "next": "ask only for the picture: one plate or two pots?"
+    },
+    {
+     "see": "says that the first line is a mistake",
+     "means": "the plain rule says so; the meaning says otherwise",
+     "next": "ask how many dinners there are"
+    },
+    {
+     "see": "finds pairs such as cats and dogs",
+     "means": "two groups remain two",
+     "next": "ask: is there one name on the menu for it?"
+    },
+    {
+     "see": "turns the names round, jelly and peanut butter",
+     "means": "then the fixed name is gone, and are sounds better",
+     "next": "good find: the order is part of the name"
+    }
+   ],
+   "safety": "name foods only; nobody has to taste anything"
+  },
+  {
+   "id": "sign-without-a-stumble",
+   "can": "dodge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Neither the elevator nor the stairs is open today.",
+      "r": "Neither the elevator nor the stairs are open today.",
+      "d": "The elevator and the stairs are closed today."
+     },
+     {
+      "l": "Either a parent or two teachers has to sign.",
+      "r": "Either a parent or two teachers have to sign.",
+      "d": "One parent or two teachers must sign."
+     },
+     {
+      "l": "Neither dogs nor a bicycle are allowed here.",
+      "r": "Neither dogs nor a bicycle is allowed here.",
+      "d": "No dogs and no bicycles here, please."
+     },
+     {
+      "l": "Either the cooks or the owner have the spare key.",
+      "r": "Either the cooks or the owner has the spare key.",
+      "d": "Ask the cooks or the owner for the spare key."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "this stands on a sign: {l}",
+   "ask": "mend the verb by the school rule: {r} | read it aloud: does it still make you stumble? many people say yes | now write the sign so that no reader stumbles; you may change the words, not the message | for example: {d} | tricks: put the many last; use must or can, which never change; say it with and; make two short sentences | hold your sign up for three seconds: what did your partner understand?",
+   "watch": [
+    {
+     "see": "the new sign says something else",
+     "means": "a choice became both, or the other way round",
+     "next": "ask: who must do what now?"
+    },
+    {
+     "see": "says that the first sign was good enough",
+     "means": "everybody would understand it",
+     "next": "ask who might judge the writer by it, and whether that is fair"
+    },
+    {
+     "see": "finds only one trick",
+     "means": "one is enough for a sign",
+     "next": "try must or can as well"
+    },
+    {
+     "see": "the mended verb sounds wrong to the ear",
+     "means": "the rule and the ear do not always agree",
+     "next": "that is the reason to write it another way"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "words between subject and verb, there is": "subject-verb-agreement-complex",
+  "neither you nor I am": "sounds odd to nearly everybody; books say to write it another way",
+  "there is a pen and two books": "guides differ"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html"
+ ],
+ "lines": {
+  "choose": "which verb does school English ask for?",
+  "choose.i": "the one that decides is one",
+  "choose.a": "the one that decides, or both together, are more than one",
+  "choose.w1": "nor: the nearer one decides: the owl",
+  "choose.w2": "or: the nearer one decides: their mother",
+  "choose.w3": "every looks at one at a time, even with and",
+  "choose.w4": "each looks at one at a time",
+  "choose.w5": "or: a choice between two single things; one decides",
+  "choose.w6": "nor: the nearer one, milk, takes is",
+  "choose.w7": "in the question the owl stands next to the verb",
+  "choose.w8": "the sentence is about the coach; not the players takes them out",
+  "choose.w9": "or: one or the other; one decides",
+  "choose.w10": "the nearer one decides: the roof",
+  "choose.w11": "every looks at one at a time",
+  "choose.w12": "or: the nearer one decides: one big lamp",
+  "choose.w13": "in the question the drum stands next to the verb",
+  "choose.w14": "nor: two single people; the nearer one decides",
+  "choose.w15": "each looks at one at a time",
+  "choose.w16": "nor: the nearer one decides: the parcel",
+  "choose.w17": "or: the nearer one decides: the goat",
+  "choose.w19": "or: one of the two, so one",
+  "choose.w20": "or: one or the other; the nearer one is one",
+  "choose.w21": "the nearer one decides: my aunt",
+  "choose.w22": "every looks at one at a time, even with three things",
+  "choose.w23": "nor: the nearer one decides: the mice",
+  "choose.w24": "or: the nearer ones decide: the twins",
+  "choose.w25": "and adds: two things together",
+  "choose.w26": "and adds: two things together",
+  "choose.w27": "in the question the mice stand next to the verb",
+  "choose.w28": "the sentence is about the players; not the coach takes that one out",
+  "choose.w29": "the nearer ones decide: the walls",
+  "choose.w30": "both ... and adds: two together",
+  "choose.w31": "or: the nearer ones decide: two small lamps",
+  "choose.w32": "in the question the trumpets stand next to the verb",
+  "choose.w33": "my stands twice: two people",
+  "choose.w34": "nor: the nearer ones decide: the sailors",
+  "choose.w35": "and adds: two things together",
+  "choose.w36": "nor: the nearer ones decide: the letters",
+  "choose.w37": "or: the nearer ones decide: the dogs",
+  "choose.w38": "and adds: two things together",
+  "choose.w39": "and adds, also in a question",
+  "choose.w40": "and adds: two things together",
+  "choose.w41": "the nearer ones decide: my uncles",
+  "choose.w42": "and adds: three things",
+  "choose.w43": "nor: two groups; the nearer one is more than one",
+  "choose.w44": "and adds: two things to learn",
+  "change.i1": "change the sentence as it says: which one is right in school English?",
+  "change.i1.why": "Now “the owl” stands next to the verb, and it is one.",
+  "change.i2": "change the sentence as it says: which one is right in school English?",
+  "change.i2.why": "Now “my cousins” stand next to the verb, and they are many.",
+  "change.i3": "change the sentence as it says: which one is right in school English?",
+  "change.i3.why": "Now “the sailors” stand next to the verb, and they are many.",
+  "change.i4": "change the sentence as it says: which one is right in school English?",
+  "change.i4.why": "Now “the nurses” stand next to the verb, and they are many.",
+  "change.i5": "change the sentence as it says: which one is right in school English?",
+  "change.i5.why": "“The coach” stands next to the verb now, and it is one.",
+  "change.i6": "change the sentence as it says: which one is right in school English?",
+  "change.i6.why": "“The singer” stands next to the verb now, and it is one.",
+  "change.i7": "change the sentence as it says: which one is right in school English?",
+  "change.i7.why": "“The baker” stands next to the verb now, and it is one.",
+  "change.i8": "change the sentence as it says: which one is right in school English?",
+  "change.i8.why": "“The owner” stands next to the verb now, and it is one.",
+  "change.i9": "change the sentence as it says: which one is right in school English?",
+  "change.i9.why": "“The students” stand next to the verb, and they are many.",
+  "change.i10": "change the sentence as it says: which one is right in school English?",
+  "change.i10.why": "“The waiters” stand next to the verb, and they are many.",
+  "change.i11": "change the sentence as it says: which one is right in school English?",
+  "change.i11.why": "“The voters” stand next to the verb, and they are many.",
+  "change.i12": "change the sentence as it says: which one is right in school English?",
+  "change.i12.why": "“The trumpets” stand next to the verb, and they are many.",
+  "change.i13": "change the sentence as it says: which one is right in school English?",
+  "change.i13.why": "In the question “the cook” stands next to the verb, and that is one.",
+  "change.i14": "change the sentence as it says: which one is right in school English?",
+  "change.i14.why": "In the question “the twins” stand next to the verb, and they are two.",
+  "change.i15": "change the sentence as it says: which one is right in school English?",
+  "change.i15.why": "In the question “the lamp” stands next to the verb, and it is one.",
+  "change.i16": "change the sentence as it says: which one is right in school English?",
+  "change.i16.why": "In the question “the maps” stand next to the verb, and they are many.",
+  "change.i17": "change the sentence as it says: which one is right in school English?",
+  "change.i17.why": "“Every” looks at one at a time, even with “and.”",
+  "change.i18": "change the sentence as it says: which one is right in school English?",
+  "change.i18.why": "“Each” looks at one at a time, so the verb is for one.",
+  "change.i19": "change the sentence as it says: which one is right in school English?",
+  "change.i19.why": "After “every,” the names and the verb are for one.",
+  "change.i20": "change the sentence as it says: which one is right in school English?",
+  "change.i20.why": "After “each,” the names and the verb are for one.",
+  "change.i21": "change the sentence as it says: which one is right in school English?",
+  "change.i21.why": "“My” stands only once, so one person is both.",
+  "change.i22": "change the sentence as it says: which one is right in school English?",
+  "change.i22.why": "“The” stands only once, so one person does both.",
+  "change.i23": "change the sentence as it says: which one is right in school English?",
+  "change.i23.why": "“Our” stands twice now, so “and” adds two people.",
+  "change.i24": "change the sentence as it says: which one is right in school English?",
+  "change.i24.why": "“Her” stands twice now, so “and” adds two people.",
+  "change.i25": "change the sentence as it says: which one is right in school English?",
+  "change.i25.why": "“And” adds, so two animals are awake together.",
+  "change.i26": "change the sentence as it says: which one is right in school English?",
+  "change.i26.why": "“And” adds, so two of them leave.",
+  "change.i27": "change the sentence as it says: which one is right in school English?",
+  "change.i27.why": "“Or” offers a choice between two single things, so one decides.",
+  "change.i28": "change the sentence as it says: which one is right in school English?",
+  "change.i28.why": "“Or” speaks of one or the other, so the verb is for one."
+ }
+}

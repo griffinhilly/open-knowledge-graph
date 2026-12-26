@@ -1,0 +1,807 @@
+{
+ "topic": "spatial-scale-human-geography",
+ "learner": "self",
+ "understand": {
+  "scale": "geographic scale (scale of observation) = how large an area you take as one piece: a street, a town, a country, the world",
+  "hide": "one number for a large area is an average; it can hide places that are far above or below",
+  "lose": "zooming in shows detail and loses the wide pattern; zooming out does the opposite",
+  "down": "what is true of an area need not be true of each person or street in it (the ecological fallacy); and one street does not stand for the country",
+  "cut": "where the borders of areas are drawn changes the numbers",
+  "map": "careful: a large-scale map shows a small area in detail; “large-scale” in everyday talk means a large area",
+  "twin": "this page: what you see at each scale; the page Geographic Scale and Multi-Scalar Analysis: how events at one level reach another"
+ },
+ "can": {
+  "average": {
+   "claim": "produce",
+   "does": "works out the number for the whole from its parts, and sees how far a part may lie from it"
+  },
+  "follow": {
+   "claim": "explain",
+   "does": "says what follows from a number at one scale and what does not"
+  },
+  "zoom": {
+   "claim": "transfer",
+   "does": "looks at one subject at three scales"
+  },
+  "news": {
+   "claim": "produce",
+   "does": "writes two true headlines that tell different stories"
+  }
+ },
+ "errors": {
+  "takes-the-middle-district": {
+   "looks": "takes a district in the middle for the whole",
+   "suggests": "it looks typical",
+   "next": "add up all districts, then share"
+  },
+  "takes-the-loudest-district": {
+   "looks": "takes the highest number for the whole",
+   "suggests": "it stands out",
+   "next": "how many districts are there in all?"
+  },
+  "adds-percents": {
+   "looks": "adds the percents of the districts",
+   "suggests": "totals are added, shares are not",
+   "next": "can more than 100 of 100 be out of work?"
+  },
+  "small-counts-as-much-as-large": {
+   "looks": "gives a small place the same weight as a large one",
+   "suggests": "averages the two numbers",
+   "next": "count people, not places"
+  },
+  "whole-fits-every-part": {
+   "looks": "thinks each part has the number of the whole",
+   "suggests": "an average sounds like a typical case",
+   "next": "could one street have 0 and one 20?"
+  },
+  "part-stands-for-whole": {
+   "looks": "takes one place for the whole",
+   "suggests": "it is well known or close by",
+   "next": "how was the place chosen?"
+  },
+  "bigger-is-truer": {
+   "looks": "thinks the wider view is always the better one",
+   "suggests": "more data sounds better",
+   "next": "what can no longer be seen from there?"
+  },
+  "borders-do-not-matter": {
+   "looks": "thinks lines on the map change nothing",
+   "suggests": "the people stay the same",
+   "next": "draw the line elsewhere and count again"
+  },
+  "map-word-mix-up": {
+   "looks": "mixes up the two uses of large scale",
+   "suggests": "the word is used in opposite ways",
+   "next": "small area and much detail, or a wide area?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "claims more than the text says",
+   "suggests": "may add from memory",
+   "next": "point to the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-the-whole-number-hides",
+   "can": "average",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "average",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A town has four districts with 100 workers each. Out of work: 32, 3, 3 and 2.",
+      "a": "10 percent",
+      "no": {
+       "32 percent": "takes-the-loudest-district",
+       "3 percent": "takes-the-middle-district"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A valley has four districts with 100 workers each. Out of work: 28, 6, 2 and 4.",
+      "a": "10 percent",
+      "no": {
+       "28 percent": "takes-the-loudest-district",
+       "40 percent": "adds-percents"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A county has four districts with 100 workers each. Out of work: 14, 1, 12 and 21.",
+      "a": "12 percent",
+      "no": {
+       "1 percent": "takes-the-middle-district",
+       "14 percent": "takes-the-middle-district"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An island has four districts with 100 workers each. Out of work: 9, 5, 26 and 0.",
+      "a": "10 percent",
+      "no": {
+       "0 percent": "takes-the-middle-district",
+       "26 percent": "takes-the-loudest-district"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A city has 900 workers, 5 percent out of work. The village beside it has 100 workers, 25 percent out of work.",
+      "a": "7 percent",
+      "no": {
+       "15 percent": "small-counts-as-much-as-large",
+       "30 percent": "adds-percents"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A city has 800 workers, 20 percent out of work. The village beside it has 200 workers, 10 percent out of work.",
+      "a": "18 percent",
+      "no": {
+       "15 percent": "small-counts-as-much-as-large",
+       "20 percent": "takes-the-loudest-district"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A city has 300 workers, 4 percent out of work. The village beside it has 100 workers, 24 percent out of work.",
+      "a": "9 percent",
+      "no": {
+       "14 percent": "small-counts-as-much-as-large",
+       "28 percent": "adds-percents"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A city has 600 workers, 12 percent out of work. The village beside it has 200 workers, 4 percent out of work.",
+      "a": "10 percent",
+      "no": {
+       "8 percent": "small-counts-as-much-as-large",
+       "12 percent": "takes-the-loudest-district"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Four parts of a town have equally many homes. On average 10 percent of the homes are empty. In three parts it is 6, 7 and 9 percent.",
+      "a": "18 percent",
+      "no": {
+       "10 percent": "whole-fits-every-part",
+       "7 percent": "takes-the-middle-district"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Four parts of a town have equally many homes. On average 8 percent of the homes are empty. In three parts it is 9, 12 and 10 percent.",
+      "a": "1 percent",
+      "no": {
+       "8 percent": "whole-fits-every-part",
+       "10 percent": "takes-the-middle-district"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Four parts of a town have equally many homes. On average 15 percent of the homes are empty. In three parts it is 5, 8 and 11 percent.",
+      "a": "36 percent",
+      "no": {
+       "15 percent": "whole-fits-every-part",
+       "8 percent": "takes-the-middle-district"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Four parts of a town have equally many homes. On average 12 percent of the homes are empty. In three parts it is 13, 16 and 14 percent.",
+      "a": "5 percent",
+      "no": {
+       "12 percent": "whole-fits-every-part",
+       "14 percent": "takes-the-middle-district"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Five districts: 1, 2, 3, 30, 4 (tons of trash on the streets).",
+      "a": "1",
+      "no": {
+       "2": "whole-fits-every-part",
+       "3": "whole-fits-every-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Five districts: 20, 22, 1, 18, 19 (new trees).",
+      "a": "4",
+      "no": {
+       "2": "whole-fits-every-part",
+       "3": "whole-fits-every-part"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Five districts: 5, 6, 40, 7, 42 (minutes to the nearest doctor).",
+      "a": "2",
+      "no": {
+       "3": "whole-fits-every-part",
+       "1": "whole-fits-every-part"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Five districts: 9, 10, 11, 8, 12 (buses an hour).",
+      "a": "2",
+      "no": {
+       "3": "whole-fits-every-part",
+       "1": "whole-fits-every-part"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The north has three blocks of 100 homes. Homes in need of repair: 2, 4 and 30. The city moves a line on the map: the block with 30 now belongs to the south.",
+      "a": "3",
+      "no": {
+       "12": "borders-do-not-matter",
+       "30": "takes-the-loudest-district"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The north has three blocks of 100 homes. Homes in need of repair: 10, 12 and 2. The city moves a line on the map: the block with 2 now belongs to the south.",
+      "a": "11",
+      "no": {
+       "8": "borders-do-not-matter",
+       "22": "adds-percents"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The north has three blocks of 100 homes. Homes in need of repair: 6, 8 and 22. The city moves a line on the map: the block with 22 now belongs to the south.",
+      "a": "7",
+      "no": {
+       "12": "borders-do-not-matter",
+       "22": "takes-the-loudest-district"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The north has three blocks of 100 homes. Homes in need of repair: 20, 16 and 3. The city moves a line on the map: the block with 3 now belongs to the south.",
+      "a": "18",
+      "no": {
+       "13": "borders-do-not-matter",
+       "36": "adds-percents"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Three villages have 200, 300 and 1,500 people. All 4 doctors of the area work in the largest one.",
+      "a": "500",
+      "no": {
+       "375": "takes-the-loudest-district",
+       "666": "small-counts-as-much-as-large"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Three villages have 500, 700 and 1,800 people. All 5 music teachers of the area work in the largest one.",
+      "a": "600",
+      "no": {
+       "360": "takes-the-loudest-district",
+       "1,000": "small-counts-as-much-as-large"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Three villages have 150, 250 and 2,000 people. All 6 dentists of the area work in the largest one.",
+      "a": "400",
+      "no": {
+       "333": "takes-the-loudest-district",
+       "800": "small-counts-as-much-as-large"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Three villages have 400, 900 and 2,300 people. All 9 nurses of the area work in the largest one.",
+      "a": "400",
+      "no": {
+       "255": "takes-the-loudest-district",
+       "1,200": "small-counts-as-much-as-large"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-follow",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "follow",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In the country 4 percent of workers are out of work. In one part of a city it is 28 percent.",
+      "a": "Both numbers are true at their own scale.",
+      "no": {
+       "The 28 percent must be a mistake.": "whole-fits-every-part",
+       "The 4 percent must be a lie.": "part-stands-for-whole"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A town is on average richer than the next town. Ana lives there.",
+      "a": "nothing certain",
+      "no": {
+       "She is richer than people in the next town.": "whole-fits-every-part",
+       "She is as rich as the average.": "whole-fits-every-part"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "One street has ten empty shops.",
+      "a": "nothing yet",
+      "no": {
+       "Shops are closing all over.": "part-stands-for-whole",
+       "The country is doing well elsewhere.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You want to see where on one square people like to sit.",
+      "a": "a plan of the square",
+      "no": {
+       "a map of the city": "bigger-is-truer",
+       "a map of the country": "bigger-is-truer"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You want to see from which countries people move to which others.",
+      "a": "the world",
+      "no": {
+       "one airport": "part-stands-for-whole",
+       "one street": "part-stands-for-whole"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "On a map of the country a district looks rich. On a map by streets half of it is poor.",
+      "a": "neither of them",
+      "no": {
+       "the map of the country": "goes-beyond-the-text",
+       "the map by streets": "bigger-is-truer"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A mapmaker calls a street plan “large-scale”.",
+      "a": "a small area in much detail",
+      "no": {
+       "a very large area": "map-word-mix-up",
+       "a map on a large sheet": "map-word-mix-up"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A newspaper reports on a “large-scale study” of all cities.",
+      "a": "over a wide area",
+      "no": {
+       "small area, much detail": "map-word-mix-up",
+       "printed in large letters": "map-word-mix-up"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The air of a city is clean on average. One school stands beside a highway.",
+      "a": "a measurement at the school",
+      "no": {
+       "the average number for the city": "whole-fits-every-part",
+       "the average of the country": "bigger-is-truer"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Zoom out as far as you can, then you see everything.”",
+      "a": "the differences inside",
+      "no": {
+       "the average of the whole": "goes-beyond-the-text",
+       "the number of countries": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Only the local view is real.”",
+      "a": "patterns that repeat from town to town",
+      "no": {
+       "the smell of the bakery": "goes-beyond-the-text",
+       "the names of the streets": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two countries have the same yearly rain. In one it falls all year, in the other in two months.",
+      "a": "when the rain falls",
+      "no": {
+       "how much rain falls": "goes-beyond-the-text",
+       "which country it is about": "whole-fits-every-part"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Areas with more bookshops have higher incomes.",
+      "a": "nothing certain",
+      "no": {
+       "The person has a high income.": "whole-fits-every-part",
+       "The person will soon be rich.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A city grows by 1 percent. One district grows by 30 percent, others shrink.",
+      "a": "somebody who plans schools",
+      "no": {
+       "somebody who adds up all cities": "goes-beyond-the-text",
+       "somebody who lives abroad": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A region has 10 percent out of work. All its towns have between 9 and 11 percent.",
+      "a": "very little",
+      "no": {
+       "a town with 30 percent": "goes-beyond-the-text",
+       "a town with none": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The number for a county is steady for ten years. Meanwhile the north empties and the south fills up.",
+      "a": "The two changes cancel out.",
+      "no": {
+       "Nobody has moved in those ten years.": "whole-fits-every-part",
+       "The counters fell asleep.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A teacher wants a map of where pupils live. Exact houses would show who lives where.",
+      "a": "parts of town, not houses",
+      "no": {
+       "houses with names": "goes-beyond-the-text",
+       "the whole country": "bigger-is-truer"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Three schools send in their results. The report shows only the city's average, though one school needs help.",
+      "a": "the results of each school",
+      "no": {
+       "the average of two cities": "bigger-is-truer",
+       "a report on better paper": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“On average our workers earn well,” writes a company.",
+      "a": "How do the lowest-paid do?",
+      "no": {
+       "How many letters has the name?": "goes-beyond-the-text",
+       "Is the average a number?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In both halves of a city, those who take the bus are poorer on average than those who drive.",
+      "a": "No, a half is an average of many streets.",
+      "no": {
+       "Yes, what holds in the whole holds in parts.": "whole-fits-every-part",
+       "Yes, for buses are the same all over.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A city of a million has 200 bakeries, your village has 2.",
+      "a": "bakeries per 1,000 people",
+      "no": {
+       "the names of all bakeries": "goes-beyond-the-text",
+       "bakeries per street corner": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A map gives each country one color for one language.",
+      "a": "places where several are spoken",
+      "no": {
+       "the borders of the countries": "goes-beyond-the-text",
+       "the names of the languages": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "On a world map of an illness one land has a low number. In one of its valleys many are ill.",
+      "a": "the doctors who send help",
+      "no": {
+       "travelers to another land": "goes-beyond-the-text",
+       "the printers of the world map": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Researchers cut a city into many small areas, then into a few large ones. The link between two numbers changes. The people are the same.",
+      "a": "The way you cut can change the result.",
+      "no": {
+       "Fewer areas give the true result.": "bigger-is-truer",
+       "The city must have changed in between.": "borders-do-not-matter"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Kim has visited one farm and writes: “Farmers in this country keep goats.”",
+      "a": "The farm I visited keeps goats.",
+      "no": {
+       "All farms but a few keep goats.": "part-stands-for-whole",
+       "Farms there keep goats or cows.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A picture of the earth at night shows bright cities and dark land.",
+      "a": "who lives in the dark parts",
+      "no": {
+       "where the large cities are": "goes-beyond-the-text",
+       "which coast is brighter": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A mayor says: “Crime is down in the city.” A resident says: “Not in my street.”",
+      "a": "Yes, they speak of different scales.",
+      "no": {
+       "No, one of them must be lying.": "whole-fits-every-part",
+       "No, for streets have no numbers.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You have a map of the country and may choose one more. The question: “Why did this town grow?”",
+      "a": "a map of the region with its roads",
+      "no": {
+       "a second map of the country": "goes-beyond-the-text",
+       "a plan of one house in the town": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "zoom-in-zoom-out",
+   "can": "zoom",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "subject": "where the bread comes from",
+      "who": "a baker who wants to open a shop"
+     },
+     {
+      "subject": "how people get to work",
+      "who": "somebody who plans buses"
+     },
+     {
+      "subject": "empty houses",
+      "who": "a family that needs a home"
+     },
+     {
+      "subject": "trees and shade",
+      "who": "somebody who walks to school in summer"
+     }
+    ]
+   },
+   "materials": "paper with three frames, small, larger, largest",
+   "setup": "one subject at three scales: {subject}",
+   "ask": "frame 1, one street or building: what do you see, whom could you ask? | frame 2, the whole town: what becomes visible, what is gone? | frame 3, the country or the world: the same two questions | write under each a sentence that is true only at that scale | which frame would you show to {who}, and why?",
+   "watch": [
+    {
+     "see": "the three frames say the same",
+     "means": "the subject has not changed its look yet",
+     "next": "ask for one name in frame 1 and one number in frame 3"
+    },
+    {
+     "see": "frame 3 seems the most important",
+     "means": "it looks like the whole truth",
+     "next": "what can nobody see from there?"
+    },
+    {
+     "see": "you do not know the numbers",
+     "means": "nobody expects them",
+     "next": "write which number you would look up"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-headlines",
+   "can": "news",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "data": "new homes this year: north 2, middle 4, south 60",
+      "check": "22 on average for each part, and 60 of 66 are in the south"
+     },
+     {
+      "data": "shops closed: north 1, middle 0, south 14",
+      "check": "5 on average for each part, and 14 of 15 are in the south"
+     },
+     {
+      "data": "buses in an hour: north 12, middle 8, south 1",
+      "check": "7 on average for each part, and the south has 1"
+     },
+     {
+      "data": "families without a doctor nearby, in percent: north 3, middle 6, south 36",
+      "check": "15 percent in the town, and 36 percent in the south"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up town with three parts; {data}; each part has the same number of people",
+   "ask": "work out the number for the whole town | write headline A from the whole number, true and calm | write headline B from one part, true and loud | write one honest sentence that holds both | who would like A, who would like B? | answer to check: {check}",
+   "watch": [
+    {
+     "see": "a headline is false",
+     "means": "it has slipped from one scale to the other",
+     "next": "put the place into the headline: in the town, in the south"
+    },
+    {
+     "see": "the honest sentence is very long",
+     "means": "two scales need two halves",
+     "next": "on average ..., but in ..."
+    },
+    {
+     "see": "A looks like the lie",
+     "means": "it is true as well",
+     "next": "what is it silent about?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "what-the-whole-number-hides (numbers made by program: 6 kinds of question, 4 of each)",
+  "counterexample": "does-it-follow",
+  "find the error": "does-it-follow",
+  "new use": "zoom-in-zoom-out",
+  "makes something": "two-headlines"
+ },
+ "left_out": {
+  "how levels act on each other, who makes scales": "Geographic Scale and Multi-Scalar Analysis",
+  "map scale sums such as 1:50,000": "math pages on ratio",
+  "real unemployment by town": "all numbers here are made up"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Scale_(geography)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7151983 (summary only)"
+ ],
+ "lines": {
+  "average.i1": "What share of the workers in the town is out of work?",
+  "average.i1.why": "32 + 3 + 3 + 2 = 40 of 400 workers, that is 10 of 100; no district has exactly this number",
+  "average.i2": "What share of the workers in the valley is out of work?",
+  "average.i2.why": "28 + 6 + 2 + 4 = 40 of 400 workers, that is 10 of 100; no district has exactly this number",
+  "average.i3": "What share of the workers in the county is out of work?",
+  "average.i3.why": "14 + 1 + 12 + 21 = 48 of 400 workers, that is 12 of 100; only one district has exactly this number",
+  "average.i4": "What share of the workers on the island is out of work?",
+  "average.i4.why": "9 + 5 + 26 + 0 = 40 of 400 workers, that is 10 of 100; no district has exactly this number",
+  "average.i5": "And in both together?",
+  "average.i5.why": "45 and 25 are 70 of 1,000 workers, that is 7 of 100; the city counts more, for it has more people",
+  "average.i6": "And in both together?",
+  "average.i6.why": "160 and 20 are 180 of 1,000 workers, that is 18 of 100; the city counts more, for it has more people",
+  "average.i7": "And in both together?",
+  "average.i7.why": "12 and 24 are 36 of 400 workers, that is 9 of 100; the city counts more, for it has more people",
+  "average.i8": "And in both together?",
+  "average.i8.why": "72 and 8 are 80 of 800 workers, that is 10 of 100; the city counts more, for it has more people",
+  "average.i9": "What percent of the homes are empty in the fourth part?",
+  "average.i9.why": "four parts make 4 × 10 = 40; 40 − 22 = 18",
+  "average.i10": "What percent of the homes are empty in the fourth part?",
+  "average.i10.why": "four parts make 4 × 8 = 32; 32 − 31 = 1",
+  "average.i11": "What percent of the homes are empty in the fourth part?",
+  "average.i11.why": "four parts make 4 × 15 = 60; 60 − 24 = 36",
+  "average.i12": "What percent of the homes are empty in the fourth part?",
+  "average.i12.why": "four parts make 4 × 12 = 48; 48 − 43 = 5",
+  "average.i13": "How many of the five lie above their average?",
+  "average.i13.why": "the average is 8; only a count shows how many lie above it, and it need not be half",
+  "average.i14": "How many of the five lie above their average?",
+  "average.i14.why": "the average is 16; only a count shows how many lie above it, and it need not be half",
+  "average.i15": "How many of the five lie above their average?",
+  "average.i15.why": "the average is 20; only a count shows how many lie above it, and it need not be half",
+  "average.i16": "How many of the five lie above their average?",
+  "average.i16.why": "the average is 10; only a count shows how many lie above it, and it need not be half",
+  "average.i17": "What is the new average for a block in the north?",
+  "average.i17.why": "(2 + 4) / 2 = 3.\nBefore it was 12.\nNo home was repaired or broken",
+  "average.i18": "What is the new average for a block in the north?",
+  "average.i18.why": "(10 + 12) / 2 = 11.\nBefore it was 8.\nNo home was repaired or broken",
+  "average.i19": "What is the new average for a block in the north?",
+  "average.i19.why": "(6 + 8) / 2 = 7.\nBefore it was 12.\nNo home was repaired or broken",
+  "average.i20": "What is the new average for a block in the north?",
+  "average.i20.why": "(20 + 16) / 2 = 18.\nBefore it was 13.\nNo home was repaired or broken",
+  "average.i21": "How many people are there for each doctor in the whole area?",
+  "average.i21.why": "2,000 / 4 = 500; the number hides that two villages have none",
+  "average.i22": "How many people are there for each music teacher in the whole area?",
+  "average.i22.why": "3,000 / 5 = 600; the number hides that two villages have none",
+  "average.i23": "How many people are there for each dentist in the whole area?",
+  "average.i23.why": "2,400 / 6 = 400; the number hides that two villages have none",
+  "average.i24": "How many people are there for each nurse in the whole area?",
+  "average.i24.why": "3,600 / 9 = 400; the number hides that two villages have none",
+  "follow.i1": "what may a reporter write?",
+  "follow.i1.why": "the national number is an average; one place can lie far above it",
+  "follow.i2": "what follows for Ana?",
+  "follow.i2.why": "to conclude from an area to a person is called the ecological fallacy",
+  "follow.i3": "what follows for the whole country?",
+  "follow.i3.why": "one street is one street; you need many, chosen fairly",
+  "follow.i4": "which scale fits?",
+  "follow.i4.why": "on a city map the square is a dot",
+  "follow.i5": "which scale fits?",
+  "follow.i5.why": "a street would show a few families, not the wide pattern",
+  "follow.i6": "which map is wrong?",
+  "follow.i6.why": "the wide map shows the average, the close one shows the parts",
+  "follow.i7": "what does it mean?",
+  "follow.i7.why": "on such a map one inch stands for few steps; in everyday talk “large-scale” means wide",
+  "follow.i8": "what does “large-scale” mean here?",
+  "follow.i8.why": "the everyday sense is the opposite of the mapmaker's sense",
+  "follow.i9": "what do you need to know for this school?",
+  "follow.i9.why": "for one place, measure at that place",
+  "follow.i10": "what is lost?",
+  "follow.i10.why": "each step out swallows detail",
+  "follow.i11": "what does this view miss?",
+  "follow.i11.why": "one closed mill looks like bad luck; fifty show a pattern",
+  "follow.i12": "what does the yearly number hide?",
+  "follow.i12.why": "a number can hide differences in time as well as in space",
+  "follow.i13": "what follows for a person who buys books?",
+  "follow.i13.why": "what is true of areas need not be true of persons",
+  "follow.i14": "who needs more than the number for the city?",
+  "follow.i14.why": "schools are needed where the people are",
+  "follow.i15": "what does the regional number hide here?",
+  "follow.i15.why": "sometimes the average is a fair picture; check the parts",
+  "follow.i16": "how can that be?",
+  "follow.i16.why": "steady at one scale can be movement at another",
+  "follow.i17": "which scale is wise?",
+  "follow.i17.why": "a coarser scale can protect people",
+  "follow.i18": "what should a careful reader ask for?",
+  "follow.i18.why": "which scale is shown is a choice; the parts may tell another story",
+  "follow.i19": "which question belongs to it?",
+  "follow.i19.why": "one very high salary can pull the average up",
+  "follow.i20": "must it be so in every street?",
+  "follow.i20.why": "check at the scale you talk about",
+  "follow.i21": "what do you need for a fair comparison?",
+  "follow.i21.why": "a number without the number of people says little",
+  "follow.i22": "what will it hide?",
+  "follow.i22.why": "one color for one country is a coarse scale",
+  "follow.i23": "who needs the finer map most?",
+  "follow.i23.why": "help must know the valley",
+  "follow.i24": "what is the lesson?",
+  "follow.i24.why": "It happens with real census figures too. Always say how the areas were made",
+  "follow.i25": "what is the shortest honest sentence?",
+  "follow.i25.why": "say what you saw at the scale at which you saw it",
+  "follow.i26": "what can you not see on it?",
+  "follow.i26.why": "dark does not mean empty",
+  "follow.i27": "can both be right?",
+  "follow.i27.why": "an average can fall while one part rises",
+  "follow.i28": "which is the best choice?",
+  "follow.i28.why": "one step in or out often shows the link you need"
+ }
+}

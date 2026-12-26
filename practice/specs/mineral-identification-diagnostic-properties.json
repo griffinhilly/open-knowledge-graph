@@ -1,0 +1,750 @@
+{
+ "topic": "mineral-identification-diagnostic-properties",
+ "learner": "self",
+ "understand": {
+  "several": "one property seldom decides; each one crosses some minerals off the list",
+  "color": "color misleads often: traces of other elements change it",
+  "streak": "streak is the color of the powder on a rough white tile; it changes far less",
+  "hard": "hardness: the harder one scratches the softer; Mohs numbers give an order, not equal steps",
+  "split": "cleavage: splitting along flat planes where the bonds are weak; fracture: breaking in any other way",
+  "special": "density and magnetism settle some cases at once"
+ },
+ "can": {
+  "scratch": {
+   "claim": "explain",
+   "does": "says what follows from scratch tests, what stays open, and which test helps"
+  },
+  "notes": {
+   "claim": "recognize",
+   "does": "uses two properties together to name a mineral from a key"
+  },
+  "key": {
+   "claim": "produce",
+   "does": "makes a key that names minerals step by step"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "says what a finding proves and which test comes next"
+  }
+ },
+ "errors": {
+  "stops-after-one-note": {
+   "looks": "takes a mineral that fits one note only",
+   "suggests": "This mineral fits only one of the two notes.",
+   "next": "Check it against the other note too."
+  },
+  "turns-the-scale-round": {
+   "looks": "lets the softer one scratch",
+   "suggests": "may have turned the scale round",
+   "next": "the one with the higher number scratches"
+  },
+  "claims-too-much": {
+   "looks": "gives an exact answer though the tests leave it open",
+   "suggests": "may have taken the middle of the range",
+   "next": "could it be just above, and just below?"
+  },
+  "claims-too-little": {
+   "looks": "says it stays open though the tests decide",
+   "suggests": "may want an exact number",
+   "next": "compare with both ends of the range"
+  },
+  "takes-a-useless-test": {
+   "looks": "chooses a test that gives the same result for both",
+   "suggests": "may know the test but not ask what it separates",
+   "next": "what would you see with each of the two?"
+  },
+  "reads-equal-steps": {
+   "looks": "takes the numbers for equal steps",
+   "suggests": "the scale looks like a ruler",
+   "next": "it only says who scratches whom"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-the-scratches-tell",
+   "can": "scratch",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "scratch",
+    "items": [
+     {
+      "id": "i1",
+      "a": "fluorite (4)",
+      "no": {
+       "quartz (7)": "turns-the-scale-round",
+       "gypsum (2)": "turns-the-scale-round"
+      },
+      "show": "It scratches calcite (3), and apatite (5) scratches it."
+     },
+     {
+      "id": "i2",
+      "a": "quartz (7)",
+      "no": {
+       "fluorite (4)": "turns-the-scale-round",
+       "corundum (9)": "turns-the-scale-round"
+      },
+      "show": "It scratches glass (5.5), and topaz (8) scratches it."
+     },
+     {
+      "id": "i3",
+      "a": "calcite (3)",
+      "no": {
+       "talc (1)": "turns-the-scale-round",
+       "orthoclase (6)": "turns-the-scale-round"
+      },
+      "show": "A fingernail (2.5) does not scratch it; fluorite (4) does."
+     },
+     {
+      "id": "i4",
+      "a": "yes, surely",
+      "no": {
+       "no, surely not": "turns-the-scale-round",
+       "the tests leave it open": "claims-too-little"
+      },
+      "show": "It scratches calcite (3), and glass (5.5) scratches it."
+     },
+     {
+      "id": "i5",
+      "a": "the tests leave it open",
+      "no": {
+       "yes, surely": "claims-too-much",
+       "no, surely not": "claims-too-much"
+      },
+      "show": "It scratches fluorite (4), and quartz (7) scratches it."
+     },
+     {
+      "id": "i6",
+      "a": "no, surely not",
+      "no": {
+       "yes, surely": "turns-the-scale-round",
+       "the tests leave it open": "claims-too-little"
+      },
+      "show": "It scratches orthoclase (6), and quartz (7) scratches it."
+     },
+     {
+      "id": "i7",
+      "a": "a copper coin (3.5)",
+      "no": {
+       "a fingernail (2.5)": "takes-a-useless-test",
+       "a piece of glass (5.5)": "takes-a-useless-test"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "a fingernail (2.5)",
+      "no": {
+       "a copper coin (3.5)": "takes-a-useless-test",
+       "a piece of glass (5.5)": "takes-a-useless-test"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "rub one against the other",
+      "no": {
+       "try both on glass (5.5)": "takes-a-useless-test",
+       "try both with a coin (3.5)": "takes-a-useless-test"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "Q, P, R",
+      "no": {
+       "R, P, Q": "turns-the-scale-round",
+       "P, Q, R": "claims-too-much"
+      },
+      "show": "P scratches Q. R scratches P."
+     },
+     {
+      "id": "i11",
+      "a": "only that both are harder than Q",
+      "no": {
+       "that they are equally hard": "claims-too-much",
+       "that Q is harder than both": "turns-the-scale-round"
+      },
+      "show": "P scratches Q. R scratches Q too."
+     },
+     {
+      "id": "i12",
+      "a": "they are about equally hard",
+      "no": {
+       "both are very hard": "claims-too-much",
+       "both are very soft": "claims-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "diamond scratches corundum",
+      "no": {
+       "diamond is 10 percent harder": "reads-equal-steps",
+       "corundum scratches diamond": "turns-the-scale-round"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "quartz scratches talc",
+      "no": {
+       "quartz is 7 times as hard": "reads-equal-steps",
+       "talc scratches quartz": "turns-the-scale-round"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "between calcite (3) and fluorite (4)",
+      "no": {
+       "exactly halfway in strength": "reads-equal-steps",
+       "below gypsum (2)": "turns-the-scale-round"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "whether the mark wipes off",
+      "no": {
+       "whether the stone is cold": "takes-a-useless-test",
+       "whether the glass is clean and dry": "takes-a-useless-test"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "it scratches the plate instead",
+      "no": {
+       "it is too soft for powder": "turns-the-scale-round",
+       "its powder is always white": "claims-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "no, hard means hard to scratch",
+      "no": {
+       "yes, so it was no diamond": "claims-too-much",
+       "yes, so 10 is only a rough guess": "reads-equal-steps"
+      }
+     },
+     {
+      "id": "i19",
+      "a": "quartz (7) and topaz (8)",
+      "no": {
+       "gypsum (2) and calcite (3)": "turns-the-scale-round",
+       "nothing at all as yet": "claims-too-little"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "you test the crust, not the fresh mineral",
+      "no": {
+       "granite becomes soft all through": "claims-too-much",
+       "the scale does not hold outdoors": "claims-too-little"
+      }
+     },
+     {
+      "id": "i21",
+      "a": "quartz sand (7) is harder than the coating",
+      "no": {
+       "sand is heavier than calcite dust": "takes-a-useless-test",
+       "calcite is harder and slides off": "turns-the-scale-round"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "look for cube-shaped cleavage",
+      "no": {
+       "compare how white they are": "takes-a-useless-test",
+       "compare how large they are": "takes-a-useless-test"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "samples differ a little",
+      "no": {
+       "it has two layers": "claims-too-much",
+       "nobody has tested it well": "claims-too-little"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "harder than 7",
+      "no": {
+       "hardness 10, a diamond": "claims-too-much",
+       "hardness 7, like quartz": "claims-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-notes",
+   "can": "notes",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "notes",
+    "items": [
+     {
+      "id": "i1",
+      "a": "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water",
+      "no": {
+       "hematite: 5.5 to 6.5, red to black, dark red streak, 5 times as dense as water": "stops-after-one-note",
+       "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends": "stops-after-one-note"
+      },
+      "show": "Its density is about 5 times that of water. It looks yellow, like a coin of gold."
+     },
+     {
+      "id": "i2",
+      "a": "magnetite: 5.5 to 6.5, metallic black, black streak, 5 times as dense as water, a magnet pulls it",
+      "no": {
+       "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water": "stops-after-one-note",
+       "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage": "stops-after-one-note"
+      },
+      "show": "Rubbed on a white tile, it leaves black or nearly black powder. It does not look yellow at all."
+     },
+     {
+      "id": "i3",
+      "a": "hematite: 5.5 to 6.5, red to black, dark red streak, 5 times as dense as water",
+      "no": {
+       "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water": "stops-after-one-note",
+       "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends": "stops-after-one-note"
+      },
+      "show": "Its density is about 5 times that of water. On a white tile it leaves no black or nearly black powder."
+     },
+     {
+      "id": "i4",
+      "a": "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage",
+      "no": {
+       "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends": "stops-after-one-note",
+       "halite: 2 to 2.5, glassy, white streak, 2 times as dense as water, cubic cleavage": "stops-after-one-note"
+      },
+      "show": "The lump weighs at least 7 times as much as the same volume of water. It splits into little cubes."
+     },
+     {
+      "id": "i5",
+      "a": "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends",
+      "no": {
+       "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water": "stops-after-one-note",
+       "calcite: 3, glassy, white streak, cleavage into slanted boxes": "stops-after-one-note"
+      },
+      "show": "It looks yellow, like a coin of gold. A copper coin (3.5) scratches it."
+     },
+     {
+      "id": "i6",
+      "a": "quartz: 7, glassy, no streak on the plate, no cleavage, curved fracture",
+      "no": {
+       "fluorite: 4, glassy, white streak, cleavage in four directions": "stops-after-one-note",
+       "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water": "stops-after-one-note"
+      },
+      "show": "You would take it for colored glass. It scratches glass (5.5)."
+     },
+     {
+      "id": "i7",
+      "a": "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage",
+      "no": {
+       "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends": "stops-after-one-note",
+       "halite: 2 to 2.5, glassy, white streak, 2 times as dense as water, cubic cleavage": "stops-after-one-note"
+      },
+      "show": "It shines like metal. It splits into little cubes."
+     },
+     {
+      "id": "i8",
+      "a": "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends",
+      "no": {
+       "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage": "stops-after-one-note",
+       "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water": "stops-after-one-note"
+      },
+      "show": "The lump weighs at least 7 times as much as the same volume of water. It looks yellow, like a coin of gold."
+     },
+     {
+      "id": "i9",
+      "a": "hematite: 5.5 to 6.5, red to black, dark red streak, 5 times as dense as water",
+      "no": {
+       "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water": "stops-after-one-note",
+       "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends": "stops-after-one-note"
+      },
+      "show": "A copper coin (3.5) does not scratch it. Its powder is red or yellow."
+     },
+     {
+      "id": "i10",
+      "a": "fluorite: 4, glassy, white streak, cleavage in four directions",
+      "no": {
+       "quartz: 7, glassy, no streak on the plate, no cleavage, curved fracture": "stops-after-one-note",
+       "calcite: 3, glassy, white streak, cleavage into slanted boxes": "stops-after-one-note"
+      },
+      "show": "A copper coin (3.5) does not scratch it. It crumbles to white powder."
+     },
+     {
+      "id": "i11",
+      "a": "quartz: 7, glassy, no streak on the plate, no cleavage, curved fracture",
+      "no": {
+       "calcite: 3, glassy, white streak, cleavage into slanted boxes": "stops-after-one-note",
+       "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water": "stops-after-one-note"
+      },
+      "show": "You would take it for colored glass. On a white tile it leaves no white powder."
+     },
+     {
+      "id": "i12",
+      "a": "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends",
+      "no": {
+       "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage": "stops-after-one-note",
+       "quartz: 7, glassy, no streak on the plate, no cleavage, curved fracture": "stops-after-one-note"
+      },
+      "show": "The lump weighs at least 7 times as much as the same volume of water. Broken pieces show no flat cleavage faces."
+     },
+     {
+      "id": "i13",
+      "a": "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water",
+      "no": {
+       "magnetite: 5.5 to 6.5, metallic black, black streak, 5 times as dense as water, a magnet pulls it": "stops-after-one-note",
+       "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage": "stops-after-one-note"
+      },
+      "show": "Rubbed on a white tile, it leaves black or nearly black powder. A magnet does not pull it strongly."
+     },
+     {
+      "id": "i14",
+      "a": "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water",
+      "no": {
+       "magnetite: 5.5 to 6.5, metallic black, black streak, 5 times as dense as water, a magnet pulls it": "stops-after-one-note",
+       "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends": "stops-after-one-note"
+      },
+      "show": "Rubbed on a white tile, it leaves black or nearly black powder. It looks yellow, like a coin of gold."
+     },
+     {
+      "id": "i15",
+      "a": "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage",
+      "no": {
+       "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends": "stops-after-one-note",
+       "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water": "stops-after-one-note"
+      },
+      "show": "The lump weighs at least 7 times as much as the same volume of water. A thin piece breaks and does not bend."
+     },
+     {
+      "id": "i16",
+      "a": "halite: 2 to 2.5, glassy, white streak, 2 times as dense as water, cubic cleavage",
+      "no": {
+       "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage": "stops-after-one-note",
+       "fluorite: 4, glassy, white streak, cleavage in four directions": "stops-after-one-note"
+      },
+      "show": "It splits into little cubes. It crumbles to white powder."
+     },
+     {
+      "id": "i17",
+      "a": "calcite: 3, glassy, white streak, cleavage into slanted boxes",
+      "no": {
+       "fluorite: 4, glassy, white streak, cleavage in four directions": "stops-after-one-note",
+       "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends": "stops-after-one-note"
+      },
+      "show": "It splits along flat faces, but never into cubes. A copper coin (3.5) scratches it."
+     },
+     {
+      "id": "i18",
+      "a": "quartz: 7, glassy, no streak on the plate, no cleavage, curved fracture",
+      "no": {
+       "fluorite: 4, glassy, white streak, cleavage in four directions": "stops-after-one-note",
+       "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends": "stops-after-one-note"
+      },
+      "show": "You would take it for colored glass. Broken pieces show no flat cleavage faces."
+     },
+     {
+      "id": "i19",
+      "a": "halite: 2 to 2.5, glassy, white streak, 2 times as dense as water, cubic cleavage",
+      "no": {
+       "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage": "stops-after-one-note",
+       "quartz: 7, glassy, no streak on the plate, no cleavage, curved fracture": "stops-after-one-note"
+      },
+      "show": "It splits into little cubes. You would take it for colored glass."
+     },
+     {
+      "id": "i20",
+      "a": "fluorite: 4, glassy, white streak, cleavage in four directions",
+      "no": {
+       "quartz: 7, glassy, no streak on the plate, no cleavage, curved fracture": "stops-after-one-note",
+       "calcite: 3, glassy, white streak, cleavage into slanted boxes": "stops-after-one-note"
+      },
+      "show": "A copper coin (3.5) does not scratch it. It splits along flat faces, but never into cubes."
+     },
+     {
+      "id": "i21",
+      "a": "gold: 2.5, metallic yellow, yellow streak, 15 or more times as dense as water, no cleavage, bends",
+      "no": {
+       "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage": "stops-after-one-note",
+       "hematite: 5.5 to 6.5, red to black, dark red streak, 5 times as dense as water": "stops-after-one-note"
+      },
+      "show": "The lump weighs at least 7 times as much as the same volume of water. Its powder is red or yellow."
+     },
+     {
+      "id": "i22",
+      "a": "magnetite: 5.5 to 6.5, metallic black, black streak, 5 times as dense as water, a magnet pulls it",
+      "no": {
+       "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage": "stops-after-one-note",
+       "pyrite: 6 to 6.5, metallic yellow, greenish-black streak, 5 times as dense as water": "stops-after-one-note"
+      },
+      "show": "It looks gray to black and shines like metal. Rubbed on a white tile, it leaves black or nearly black powder."
+     },
+     {
+      "id": "i23",
+      "a": "galena: 2.5, metallic gray, gray streak, 7 times as dense as water, cubic cleavage",
+      "no": {
+       "magnetite: 5.5 to 6.5, metallic black, black streak, 5 times as dense as water, a magnet pulls it": "stops-after-one-note",
+       "halite: 2 to 2.5, glassy, white streak, 2 times as dense as water, cubic cleavage": "stops-after-one-note"
+      },
+      "show": "It looks gray to black and shines like metal. A copper coin (3.5) scratches it."
+     },
+     {
+      "id": "i24",
+      "a": "fluorite: 4, glassy, white streak, cleavage in four directions",
+      "no": {
+       "quartz: 7, glassy, no streak on the plate, no cleavage, curved fracture": "stops-after-one-note",
+       "halite: 2 to 2.5, glassy, white streak, 2 times as dense as water, cubic cleavage": "stops-after-one-note"
+      },
+      "show": "A copper coin (3.5) does not scratch it. Broken pieces show flat cleavage faces."
+     }
+    ]
+   }
+  },
+  {
+   "id": "your-own-key",
+   "can": "key",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "pyrite, gold, galena, halite and quartz",
+      "s": "metallic luster? yes: what is the streak? greenish-black pyrite, yellow gold, gray galena; no: does it scratch glass? yes quartz, no halite"
+     },
+     {
+      "m": "magnetite, hematite, pyrite and galena",
+      "s": "streak dark red? hematite; if not: does a magnet pull it strongly? magnetite; if not: does a copper coin scratch it? galena, otherwise pyrite"
+     },
+     {
+      "m": "halite, calcite, fluorite and quartz",
+      "s": "does it scratch glass? quartz; if not: does a copper coin scratch it? no: fluorite; yes: cubic cleavage is halite, slanted boxes calcite"
+     }
+    ]
+   },
+   "materials": "paper, pencil, and this table: pyrite 6 to 6.5, greenish-black streak, metallic; magnetite 5.5 to 6.5, black streak, metallic, magnet pulls; hematite 5.5 to 6.5, dark red streak; galena 2.5, gray streak, metallic, cubic cleavage; gold 2.5, yellow streak, metallic; halite 2 to 2.5, white streak, cubic cleavage; calcite 3, white streak, slanted boxes; fluorite 4, white streak, four directions; quartz 7, no streak on the tile",
+   "setup": "your minerals: {m}",
+   "ask": "make a tree of yes-or-no questions that ends with one name on each branch | begin with a question that cuts the list in half, as nearly as you can | no question about the color of the lump, except as a hint | test it: choose a mineral in secret and follow the branches | compare with one that works: {s} | which question would fail if the lump were dirty or weathered?",
+   "watch": [
+    {
+     "see": "your first question picks out one mineral only",
+     "means": "it works, but the tree gets long",
+     "next": "find one that parts two from two"
+    },
+    {
+     "see": "two minerals end on the same branch",
+     "means": "you need one more property",
+     "next": "which column of the table tells them apart?"
+    },
+    {
+     "see": "you ask: is it hard?",
+     "means": "hard compared with what?",
+     "next": "name a thing: a coin, glass"
+    },
+    {
+     "see": "your tree differs from the one given",
+     "means": "many trees are right",
+     "next": "test all minerals on yours"
+    }
+   ],
+   "safety": "paper work; if you have real stones, only look at them and hold a magnet near | no scratching with glass or knives, no acid, no licking | keep small magnets away from small children: swallowed ones are an emergency"
+  },
+  {
+   "id": "what-does-that-prove",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "It is yellow and shines like metal.",
+      "x": "So it is gold.",
+      "e": "pyrite is too; the streak decides: gold yellow, pyrite greenish-black; and gold bends, pyrite crumbles"
+     },
+     {
+      "f": "It is purple and glassy.",
+      "x": "So it is amethyst, that is, quartz.",
+      "e": "fluorite can be purple too; quartz scratches glass, fluorite does not"
+     },
+     {
+      "f": "It is nearly black and heavy, and its powder is dark red.",
+      "x": "So it cannot be hematite, as hematite is red.",
+      "e": "the streak decides, and dark red powder is just what hematite gives"
+     },
+     {
+      "f": "It splits into little boxes, all corners square.",
+      "x": "So it is halite.",
+      "e": "galena has cubic cleavage too; it shines like metal and is far denser"
+     },
+     {
+      "f": "It scratched a copper coin.",
+      "x": "So it has hardness 3.5.",
+      "e": "it is harder than 3.5; how much harder stays open"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "finding: “{f}” | somebody says: “{x}”",
+   "ask": "does it follow? | name another mineral that fits the finding as well, or say why none does | which one test would settle it? | what result do you expect for each of the two? | check with: {e} | write a rule for beginners in one sentence",
+   "watch": [
+    {
+     "see": "you agree because the name sounds right",
+     "means": "first look for a second candidate",
+     "next": "what else has this color, this shape?"
+    },
+    {
+     "see": "you want to do every test",
+     "means": "in the field one good test saves time",
+     "next": "which test gives different results for the two?"
+    },
+    {
+     "see": "you say color is useless",
+     "means": "it gives a first idea, more so with metallic luster",
+     "next": "what must follow it?"
+    },
+    {
+     "see": "you reject the finding instead of the conclusion",
+     "means": "what was seen is seen",
+     "next": "only the step to the name can fail"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "number and limits": "what-the-scratches-tell",
+  "use of a key": "two-notes",
+  "new place": "your-own-key",
+  "find the error": "what-does-that-prove"
+ },
+ "left_out": {
+  "fizz in acid": "left out of doing: no acid on rocks; named as a test in a lab",
+  "salty taste": "left out: nobody licks unknown minerals",
+  "which bonds hold mica": "only: strong within the sheets, weak between them"
+ },
+ "sources": [
+  "https://www.nps.gov/articles/mohs-hardness-scale.htm",
+  "https://en.wikipedia.org/wiki/Streak_(mineralogy)",
+  "https://en.wikipedia.org/wiki/Mineral",
+  "https://en.wikipedia.org/wiki/Mohs_scale",
+  "https://en.wikipedia.org/wiki/Pyrite",
+  "https://en.wikipedia.org/wiki/Magnetite",
+  "https://en.wikipedia.org/wiki/Hematite",
+  "https://en.wikipedia.org/wiki/Halite",
+  "https://en.wikipedia.org/wiki/Fluorite (often purple, opened)",
+  "https://www.gia.edu/articles/diamond-care-cleaning (a hard blow can cleave a diamond, opened)"
+ ],
+ "lines": {
+  "scratch.i1": "which mineral can it be?",
+  "scratch.i1.why": "its hardness lies between 3 and 5",
+  "scratch.i2": "which mineral can it be?",
+  "scratch.i2.why": "its hardness lies between 5.5 and 8",
+  "scratch.i3": "which mineral can it be?",
+  "scratch.i3.why": "its hardness lies between 2.5 and 4",
+  "scratch.i4": "will it scratch gypsum (2)?",
+  "scratch.i4.why": "all of its range lies above 2",
+  "scratch.i5": "will it scratch apatite (5)?",
+  "scratch.i5.why": "5 lies inside its range of 4 to 7",
+  "scratch.i6": "will it scratch topaz (8)?",
+  "scratch.i6.why": "all of its range lies below 8",
+  "scratch.i7": "which tool tells calcite (3) from fluorite (4)?",
+  "scratch.i7.why": "the coin scratches calcite and not fluorite; the others treat both alike",
+  "scratch.i8": "which tool tells gypsum (2) from calcite (3)?",
+  "scratch.i8.why": "the nail scratches gypsum and not calcite",
+  "scratch.i9": "in a lab lie quartz (7) and orthoclase (6); which test tells them apart?",
+  "scratch.i9.why": "the harder one leaves a scratch on the other; both scratch glass, and no coin scratches either",
+  "scratch.i10": "put them in order, softest first.",
+  "scratch.i10.why": "whoever scratches is harder: P above Q, R above P",
+  "scratch.i11": "what is sure about P and R?",
+  "scratch.i11.why": "nobody has tried P against R",
+  "scratch.i12": "two pieces scratch each other equally. what does it tell?",
+  "scratch.i12.why": "two pieces of talc do that too",
+  "scratch.i13": "diamond has 10, corundum 9. what does it tell?",
+  "scratch.i13.why": "the numbers give the order; measured another way, diamond is several times as hard",
+  "scratch.i14": "talc has 1 and quartz 7. what follows?",
+  "scratch.i14.why": "an order is no measure",
+  "scratch.i15": "a mineral has hardness 3.5 in a table. where does it belong?",
+  "scratch.i15.why": "it scratches calcite, and fluorite scratches it",
+  "scratch.i16": "in a lab film a stone leaves a mark on glass; what must be checked?",
+  "scratch.i16.why": "a soft mineral leaves powder on the glass; a scratch stays",
+  "scratch.i17": "the streak plate has hardness 7. why does topaz (8) leave no powder?",
+  "scratch.i17.why": "the plate gives way, not the stone",
+  "scratch.i18": "a diamond ring breaks when a hammer hits it. does that go against hardness 10?",
+  "scratch.i18.why": "a crystal can be hard to scratch and still split",
+  "scratch.i19": "an unknown stone does not scratch glass (5.5). what can you cross off?",
+  "scratch.i19.why": "anything harder than 5.5 would have scratched it",
+  "scratch.i20": "weathered crust on a granite scratches easily. what goes wrong?",
+  "scratch.i20.why": "look for a fresh face",
+  "scratch.i21": "sand scratches a plastic lens but calcite dust hardly does. which reason fits?",
+  "scratch.i21.why": "much sand is quartz",
+  "scratch.i22": "two white crystals: one is halite (2 to 2.5), one is quartz (7). which quick test needs no scratch at all?",
+  "scratch.i22.why": "halite splits into cubes, quartz has no cleavage",
+  "scratch.i23": "a table gives pyrite 6 to 6.5. why two numbers?",
+  "scratch.i23.why": "direction and tiny impurities make a difference",
+  "scratch.i24": "in a lab a stone scratches everything on the table: coin (3.5), glass (5.5), quartz (7); what does the lab write down?",
+  "scratch.i24.why": "topaz (8), corundum (9) and diamond (10) are all still possible",
+  "notes.i1": "which mineral fits both notes?",
+  "notes.i1.why": "About 5 times as dense as water: pyrite or hematite. Yellow and metallic: pyrite or gold. Together: pyrite.",
+  "notes.i2": "a key and two findings: what is it?",
+  "notes.i2.why": "Black or nearly black streak: pyrite or magnetite. Not yellow: magnetite or galena. Together: magnetite.",
+  "notes.i3": "a museum label has faded; which name belongs on it?",
+  "notes.i3.why": "About 5 times as dense as water: pyrite or hematite. No black streak: hematite or gold. Together: hematite.",
+  "notes.i4": "read both findings before you choose; what is the stone?",
+  "notes.i4.why": "Very dense: galena or gold. Cubic cleavage: galena or halite. Together: galena.",
+  "notes.i5": "which name survives both tests?",
+  "notes.i5.why": "Yellow and metallic: pyrite or gold. Softer than 3.5: gold or calcite. Together: gold.",
+  "notes.i6": "a finder sends these notes; what did they find?",
+  "notes.i6.why": "Glassy luster: fluorite or quartz. Harder than 5.5: pyrite or quartz. Together: quartz.",
+  "notes.i7": "which mineral fits both notes?",
+  "notes.i7.why": "Metallic luster: galena or gold. Cubic cleavage: galena or halite. Together: galena.",
+  "notes.i8": "a key and two findings: what is it?",
+  "notes.i8.why": "Very dense: galena or gold. Yellow and metallic: pyrite or gold. Together: gold.",
+  "notes.i9": "a museum label has faded; which name belongs on it?",
+  "notes.i9.why": "Harder than 3.5: pyrite or hematite. Red or yellow streak: hematite or gold. Together: hematite.",
+  "notes.i10": "read both findings before you choose; what is the stone?",
+  "notes.i10.why": "Harder than 3.5: fluorite or quartz. White powder: calcite or fluorite. Together: fluorite.",
+  "notes.i11": "which name survives both tests?",
+  "notes.i11.why": "Glassy luster: calcite or quartz. No white streak: pyrite or quartz. Together: quartz.",
+  "notes.i12": "a finder sends these notes; what did they find?",
+  "notes.i12.why": "Very dense: galena or gold. No cleavage: gold or quartz. Together: gold.",
+  "notes.i13": "which mineral fits both notes?",
+  "notes.i13.why": "Black or nearly black streak: pyrite or magnetite. No strong pull by a magnet: pyrite or galena. Together: pyrite.",
+  "notes.i14": "a key and two findings: what is it?",
+  "notes.i14.why": "Black or nearly black streak: pyrite or magnetite. Yellow and metallic: pyrite or gold. Together: pyrite.",
+  "notes.i15": "a museum label has faded; which name belongs on it?",
+  "notes.i15.why": "Very dense: galena or gold. Breaks and does not bend: pyrite or galena. Together: galena.",
+  "notes.i16": "read both findings before you choose; what is the stone?",
+  "notes.i16.why": "Cubic cleavage: galena or halite. White powder: halite or fluorite. Together: halite.",
+  "notes.i17": "which name survives both tests?",
+  "notes.i17.why": "Cleavage other than cubic: calcite or fluorite. Softer than 3.5: gold or calcite. Together: calcite.",
+  "notes.i18": "a finder sends these notes; what did they find?",
+  "notes.i18.why": "Glassy luster: fluorite or quartz. No cleavage: gold or quartz. Together: quartz.",
+  "notes.i19": "which mineral fits both notes?",
+  "notes.i19.why": "Cubic cleavage: galena or halite. Glassy luster: halite or quartz. Together: halite.",
+  "notes.i20": "a key and two findings: what is it?",
+  "notes.i20.why": "Harder than 3.5: fluorite or quartz. Cleavage other than cubic: calcite or fluorite. Together: fluorite.",
+  "notes.i21": "a museum label has faded; which name belongs on it?",
+  "notes.i21.why": "Very dense: galena or gold. Red or yellow streak: hematite or gold. Together: gold.",
+  "notes.i22": "read both findings before you choose; what is the stone?",
+  "notes.i22.why": "Metallic, gray to black: magnetite or galena. Black or nearly black streak: pyrite or magnetite. Together: magnetite.",
+  "notes.i23": "which name survives both tests?",
+  "notes.i23.why": "Metallic, gray to black: magnetite or galena. Softer than 3.5: galena or halite. Together: galena.",
+  "notes.i24": "a finder sends these notes; what did they find?",
+  "notes.i24.why": "Harder than 3.5: fluorite or quartz. Flat cleavage faces: halite or fluorite. Together: fluorite."
+ }
+}

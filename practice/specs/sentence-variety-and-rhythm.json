@@ -1,0 +1,1030 @@
+{
+ "topic": "sentence-variety-and-rhythm",
+ "learner": "self",
+ "understand": {
+  "row": "many sentences with the same beginning and the same length sound flat; nothing stands out",
+  "open": "you can open a sentence with its subject, with a time or a place, with a dependent clause, or with what the subject is doing or feeling",
+  "same": "a new opening must keep the facts",
+  "length": "after long sentences a short one stands out; after short ones a long one gives room; it is the difference that works",
+  "purpose": "change for a reason, not for its own sake: a list of steps, a chant or a tense scene may want the same beat",
+  "taste": "which rhythm is best is a matter of ear, text and reader; no number is right"
+ },
+ "can": {
+  "open": {
+   "claim": "recognize",
+   "does": "tells how a sentence opens"
+  },
+  "turn": {
+   "claim": "explain",
+   "does": "checks a new opening against the facts"
+  },
+  "chart": {
+   "claim": "explain",
+   "does": "draws the beat of a text and says what it does"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "writes one scene in two rhythms"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "takes-each-first-word-for-the-subject": {
+   "looks": "takes the first word as the subject",
+   "suggests": "may not look for the verb yet",
+   "next": "who or what does it? is that what stands first?"
+  },
+  "mixes-leaning-part-and-place": {
+   "looks": "mixes a dependent clause with a time or a place",
+   "suggests": "both can tell when",
+   "next": "does the opening have its own subject and verb?"
+  },
+  "mixes-doing-and-leaning": {
+   "looks": "mixes an opening without a subject with one that has one",
+   "suggests": "both stand before a comma",
+   "next": "is somebody named inside the opening?"
+  },
+  "overlooks-a-fact": {
+   "looks": "does not see that a fact has changed",
+   "suggests": "may listen to the sound only",
+   "next": "tick off who, what, when and why"
+  },
+  "sees-a-new-opening": {
+   "looks": "sees a new opening where the first words are the same",
+   "suggests": "something else has changed",
+   "next": "compare only the first two words"
+  },
+  "sees-a-changed-fact": {
+   "looks": "thinks a fact has changed though all are there",
+   "suggests": "the order has changed, and that feels new",
+   "next": "tick off who, what, when and why"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-does-it-open",
+   "can": "open",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "open",
+    "groups": {
+     "s": "with its subject",
+     "p": "with a time or a place",
+     "l": "with a dependent clause",
+     "d": "with what the subject does, feels or is like"
+    },
+    "items": [
+     {
+      "t": "The old bridge shook in the wind.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      }
+     },
+     {
+      "t": "Nobody in our street owns a car.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      }
+     },
+     {
+      "t": "My aunt’s parrot can count to nine.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      }
+     },
+     {
+      "t": "Swimming makes me hungry.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "What she said surprised us.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The girl in the red coat waved.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      }
+     },
+     {
+      "t": "Two of the windows were open.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      }
+     },
+     {
+      "t": "This morning was the coldest of the year.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Under the bed is a good place for a cat.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Leo and his cousin share a drum.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      }
+     },
+     {
+      "t": "Running a shop takes patience.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The day after the storm was quiet.",
+      "g": "s",
+      "e": {
+       "p": "wrong-group",
+       "l": "wrong-group",
+       "d": "takes-each-first-word-for-the-subject"
+      }
+     },
+     {
+      "t": "This morning we saw a fox.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      }
+     },
+     {
+      "t": "Under the bed the cat waited.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      }
+     },
+     {
+      "t": "At midnight the lamps went out.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      }
+     },
+     {
+      "t": "Behind the mill stands an old oak.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "After the storm the sea was calm.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "In 1902 forty people built the bridge.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      }
+     },
+     {
+      "t": "On the roof two owls sat side by side.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      }
+     },
+     {
+      "t": "During the speech somebody snored.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      }
+     },
+     {
+      "t": "Every Friday my uncle bakes bread.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      }
+     },
+     {
+      "t": "Beyond the last house the road ends.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      }
+     },
+     {
+      "t": "Before dinner we played chess.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Three days later the letter came.",
+      "g": "p",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-leaning-part-and-place"
+      }
+     },
+     {
+      "t": "After the storm had passed, the sea was calm.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "When midnight came, the lamps went out.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Because the road was closed, we took the ferry.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Before we ate, we played chess.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Although nobody asked him, Leo sang.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "If you hear the bell, run.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "While the mayor was speaking, somebody snored.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "As soon as it rains, the roof leaks.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Since you know the way, you go first.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Until the paint dries, touch nothing.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Unless the wind turns, we will be late.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Even though she was tired, Rosa danced.",
+      "g": "l",
+      "e": {
+       "p": "mixes-leaning-part-and-place",
+       "s": "takes-each-first-word-for-the-subject",
+       "d": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Running for the bus, Mei lost a shoe.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Tired and wet, the hikers reached the hut.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Hidden in the grass, the fox watched us.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Afraid of the dark, my brother kept the lamp on.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Waving both arms, the guard stopped the train.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Proud of his soup, Grandpa filled our plates.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Covered with snow, the car looked like a whale.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Laughing out loud, Ana closed the book.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Sure of her answer, Noor stood up.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Holding his breath, Kofi opened the box.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Too excited to sleep, the twins counted stars.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     },
+     {
+      "t": "Built in a hurry, the wall soon fell down.",
+      "g": "d",
+      "e": {
+       "s": "takes-each-first-word-for-the-subject",
+       "l": "mixes-doing-and-leaning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "new-opening-same-facts",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "turn",
+    "groups": {
+     "y": "yes: a new opening, the same facts",
+     "n": "no: it opens as before",
+     "f": "no: a fact has changed"
+    },
+    "items": [
+     {
+      "t": "“We saw a fox this morning.”\nbecomes\n“This morning we saw a fox.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Mei lost a shoe as she ran for the bus.”\nbecomes\n“Running for the bus, Mei lost a shoe.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“The road was closed, so we took the ferry.”\nbecomes\n“Because the road was closed, we took the ferry.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Two owls sat on the roof.”\nbecomes\n“On the roof sat two owls.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Rosa was tired, but she danced.”\nbecomes\n“Although she was tired, Rosa danced.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“The guard waved both arms and stopped the train.”\nbecomes\n“Waving both arms, the guard stopped the train.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“The lamps went out at midnight.”\nbecomes\n“At midnight the lamps went out.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Grandpa was proud of his soup and filled our plates.”\nbecomes\n“Proud of his soup, Grandpa filled our plates.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“We played chess before we ate.”\nbecomes\n“Before we ate, we played chess.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“The cat waited under the bed.”\nbecomes\n“Under the bed the cat waited.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“You must run if you hear the bell.”\nbecomes\n“If you hear the bell, you must run.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Kofi held his breath and opened the box.”\nbecomes\n“Holding his breath, Kofi opened the box.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“The letter came three days later.”\nbecomes\n“Three days later the letter came.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Somebody snored during the speech.”\nbecomes\n“During the speech somebody snored.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“An old oak stands behind the mill.”\nbecomes\n“Behind the mill stands an old oak.”",
+      "g": "y",
+      "e": {
+       "n": "wrong-group",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“We saw a fox this morning.”\nbecomes\n“We saw, this morning, a fox.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Mei lost a shoe as she ran for the bus.”\nbecomes\n“Mei lost a shoe when she was running for the bus.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“The road was closed, so we took the ferry.”\nbecomes\n“The road was closed; therefore, we took the ferry.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Two owls sat on the roof.”\nbecomes\n“Two owls were sitting up on the roof.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Rosa was tired, but she danced.”\nbecomes\n“Rosa was tired; she danced anyway.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“The guard waved both arms and stopped the train.”\nbecomes\n“The guard, waving both arms, stopped the train.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“The lamps went out at midnight.”\nbecomes\n“The lamps, at midnight, went out.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“We played chess before we ate.”\nbecomes\n“We played chess, and then we ate.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“The cat waited under the bed.”\nbecomes\n“The cat was waiting under the bed.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“You must run if you hear the bell.”\nbecomes\n“You must run as soon as you hear the bell.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Kofi held his breath and opened the box.”\nbecomes\n“Kofi held his breath as he opened the box.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“The letter came three days later.”\nbecomes\n“The letter came after three days.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Somebody snored during the speech.”\nbecomes\n“Somebody snored while the speech went on.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“An old oak stands behind the mill.”\nbecomes\n“An old oak can be seen behind the mill.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“Nobody spoke after the bell.”\nbecomes\n“Nobody said a word after the bell.”",
+      "g": "n",
+      "e": {
+       "y": "sees-a-new-opening",
+       "f": "sees-a-changed-fact"
+      }
+     },
+     {
+      "t": "“We saw a fox this morning.”\nbecomes\n“This morning a fox saw us.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“Mei lost a shoe as she ran for the bus.”\nbecomes\n“Having lost a shoe, Mei ran for the bus.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“The road was closed, so we took the ferry.”\nbecomes\n“Because we took the ferry, the road was closed.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“Two owls sat on the roof.”\nbecomes\n“On the roof sat one of the two owls.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“Rosa was tired, but she danced.”\nbecomes\n“Because she was tired, Rosa danced.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“The guard waved both arms and stopped the train.”\nbecomes\n“Waving both arms, the guard missed the train.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“The lamps went out at midnight.”\nbecomes\n“Before midnight the lamps went out.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“Grandpa was proud of his soup and filled our plates.”\nbecomes\n“Tired of his soup, Grandpa filled our plates.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“We played chess before we ate.”\nbecomes\n“After we ate, we played chess.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“The cat waited under the bed.”\nbecomes\n“Under the bed waited two cats.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“You must run if you hear the bell.”\nbecomes\n“Unless you hear the bell, you must run.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“The letter came three days later.”\nbecomes\n“Three days later he wrote the letter.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“Somebody snored during the speech.”\nbecomes\n“After the speech somebody snored.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“An old oak stands behind the mill.”\nbecomes\n“Behind the old oak stands a mill.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     },
+     {
+      "t": "“Nobody spoke after the bell.”\nbecomes\n“After the bell somebody spoke.”",
+      "g": "f",
+      "e": {
+       "y": "overlooks-a-fact",
+       "n": "overlooks-a-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-beat",
+   "can": "chart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "We walked to the lake. The sun was hot. Leo had a drum. He played it. We sang a song. A goat came by.",
+      "c": "5, 4, 4, 3, 4, 4",
+      "w": "join two or three of the middle ones, and leave A goat came by short"
+     },
+     {
+      "t": "We walked to the lake because the sun was hot and Leo, who had brought his drum although nobody had asked him to, played it until a goat came by and ate the map that we needed for the way home.",
+      "c": "one sentence of 41 words",
+      "w": "cut it before the goat, and let the goat have a short sentence"
+     },
+     {
+      "t": "On the longest day of the year we walked to the lake, with a drum, two bags of plums and a map that my aunt had drawn. Leo played until his hands hurt. Then the goat came.",
+      "c": "27, 6, 4",
+      "w": "it already moves from long to short; try the other way round and listen"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "write or paste: {t}",
+   "ask": "count the words of each sentence and draw one bar for each: {c} | read it aloud, or let a device read it to you: where does it hop, where does it run, where do you stop? | change it so that one sentence stands out; one idea: {w} | draw the new bars beside the old ones | do the same with a page of your own and with half a page by a writer you like | do not chase a number: which bar is short or long for a reason?",
+   "watch": [
+    {
+     "see": "makes all bars different by force",
+     "means": "variety without a reason",
+     "next": "ask: which thought deserves the short one?"
+    },
+    {
+     "see": "the longest sentence is hard to follow",
+     "means": "long is fine as long as the reader keeps the thread",
+     "next": "read it to somebody once and ask what happened"
+    },
+    {
+     "see": "likes the even version better",
+     "means": "for a list, a chant or a tense moment it can be better",
+     "next": "ask what it does to the listener"
+    },
+    {
+     "see": "counts differ by one",
+     "means": "names and numbers can be counted in two ways",
+     "next": "it does not matter for the picture"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-scene-two-speeds",
+   "can": "two",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "somebody waits for a phone to ring",
+      "a": "It lay on the table. It did not ring. She looked away. She looked back.",
+      "b": "All afternoon it lay on the table between the cups and the cold tea, as quiet as a stone, while the light moved slowly across the floor."
+     },
+     {
+      "s": "a boat leaves the harbor",
+      "a": "The rope fell. The engine coughed. We moved.",
+      "b": "With the last light behind it, the boat slid past the wall and the lamps and the waving hands, out to where the water turned dark."
+     },
+     {
+      "s": "somebody hears steps on the stairs",
+      "a": "One step. A stop. Then another. He held his breath.",
+      "b": "He knew the sound of these stairs, had known it since he was small, and he smiled before the door was even open."
+     },
+     {
+      "s": "the last minute of a game",
+      "a": "Forty seconds. Sam has the ball. He turns. He shoots.",
+      "b": "In that last minute, which seemed to last as long as all the others together, nobody in the hall sat down or thought of going home."
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the scene: {s}",
+   "ask": "write it twice, about 40 to 60 words each: once mostly with short sentences, once with one or two long ones | a beginning for each: {a} | {b} | keep the facts, change the speed | read both aloud to a partner, or record them; what does the listener feel in each? | then write a third version that moves from the one rhythm to the other at the moment that matters | which one would you keep, and for which reader?",
+   "watch": [
+    {
+     "see": "the short version has only fragments",
+     "means": "they work here; mix in a whole sentence",
+     "next": "see which one carries the scene"
+    },
+    {
+     "see": "the long one loses its thread",
+     "means": "too much hangs on one verb",
+     "next": "read it in one breath, then cut it once"
+    },
+    {
+     "see": "both versions feel the same",
+     "means": "the words may do more than the length",
+     "next": "keep the words and change only the periods"
+    },
+    {
+     "see": "listeners feel different things",
+     "means": "they will; rhythm is a hint, not a command",
+     "next": "collect the answers without a winner"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which version sounds better": "taste; never scored",
+  "joining short sentences without losing a fact": "sentence-combining has the game",
+  "openings that dangle": "dangling-modifier-repair"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/sentence_variety/index.html"
+ ],
+ "lines": {
+  "open": "how does the sentence open?",
+  "open.s": "the first words name who or what the sentence is about, and its verb follows",
+  "open.p": "the first words tell when or where, and have no verb of their own",
+  "open.l": "the first part has its own subject and verb, and a word such as when or because makes it wait",
+  "open.d": "the first part names nobody; it tells what the subject after the comma does, feels or is like",
+  "open.w1": "swimming is the subject: what makes me hungry?",
+  "open.w2": "what she said is the subject: put it there",
+  "open.w3": "this morning is the subject here: it was the coldest",
+  "open.w4": "a place can be the subject: it is a good place",
+  "open.w5": "running a shop is the subject: what takes patience?",
+  "open.w6": "first the place; the subject, an old oak, comes after the verb",
+  "open.w7": "after the storm has no verb, so it is no dependent clause",
+  "open.w8": "before dinner has no verb, so it is no dependent clause",
+  "turn": "somebody wanted a new opening that keeps the facts: did it work?",
+  "turn.y": "other words stand first, and who, what, when and why are all kept",
+  "turn.n": "the first words are the same; something else was changed",
+  "turn.f": "the opening is new, but who, what, when, where or why is not the same any more"
+ }
+}

@@ -1,0 +1,1028 @@
+{
+ "topic": "bacterial-cell-structure",
+ "learner": "self",
+ "understand": {
+  "plan": "a bacterium is one cell without a nucleus: its DNA, mostly one ring, lies in the cell; there are no mitochondria",
+  "layers": "from outside in: often a slimy capsule, a wall in most kinds, the membrane, the watery inside with ribosomes and DNA",
+  "jobs": "each part has a job: wall holds shape and keeps it from bursting; membrane lets things in and out; ribosomes build proteins; flagella turn and move the cell; pili hold on",
+  "plasmids": "small extra rings of DNA (plasmids) can be passed to a neighbor, among them plans against an antibiotic",
+  "not-all": "not every bacterium has every part; many have no flagella or capsule, a few have no wall",
+  "use": "antibiotics hit parts that bacteria have and our cells lack, such as the wall; that is why they do nothing to viruses",
+  "gram": "a dye test sorts many bacteria by their wall: thick wall purple, thin wall with an outer skin pink"
+ },
+ "can": {
+  "whose": {
+   "claim": "recognize",
+   "does": "tells what only bacteria have, what only our cells have, and what both have"
+  },
+  "job": {
+   "claim": "recognize",
+   "does": "names the part from its job"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons from part to effect, with sizes, medicines and resistance"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what is wrong in a description of a bacterium and draws it right"
+  }
+ },
+ "errors": {
+  "gives-it-a-nucleus": {
+   "looks": "gives the bacterium parts that only larger cells have",
+   "suggests": "the usual picture of a cell has a nucleus",
+   "next": "ask: is there a membrane around the DNA?"
+  },
+  "mixes-up-wall-and-membrane": {
+   "looks": "mixes up wall and membrane",
+   "suggests": "both lie around the cell",
+   "next": "wall holds, membrane chooses"
+  },
+  "thinks-all-have-all-parts": {
+   "looks": "thinks that every bacterium has every part",
+   "suggests": "the drawing in books shows all at once",
+   "next": "ask: could it live without it?"
+  },
+  "thinks-bacteria-want-to-harm": {
+   "looks": "explains a part by a wish to make us ill",
+   "suggests": "hears of bacteria in illness mostly",
+   "next": "ask: what does it do for the cell itself?"
+  },
+  "thinks-antibiotics-hit-everything": {
+   "looks": "expects an antibiotic to work on viruses or on our own cells",
+   "suggests": "it is called a medicine against germs",
+   "next": "ask: does this one have the part that is hit?"
+  },
+  "thinks-the-drug-teaches-them": {
+   "looks": "says that single bacteria learn to resist",
+   "suggests": "it looks like learning",
+   "next": "ask: which ones were still alive after it?"
+  },
+  "slips-in-the-numbers": {
+   "looks": "gets size or number wrong",
+   "suggests": "large and small numbers are hard to picture",
+   "next": "write each step, with the units"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in meaning",
+   "suggests": "may mix up two neighbors",
+   "next": "say in one sentence what each of the two does"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "find it on the page and say its job aloud"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or a word is new",
+   "next": "say in one sentence what makes something belong to each group"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-part-is-it",
+   "can": "whose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "whose",
+    "groups": {
+     "b": "bacteria, not our cells",
+     "h": "our cells, not bacteria",
+     "x": "both"
+    },
+    "items": [
+     {
+      "t": "Most of these cells have a stiff wall outside the membrane.",
+      "g": "b",
+      "e": {
+       "h": "gives-it-a-nucleus",
+       "x": "wrong-group"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The DNA is mostly one ring that lies free in the cell.",
+      "g": "b",
+      "e": {
+       "h": "gives-it-a-nucleus",
+       "x": "wrong-group"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Penicillin stops these cells from building their wall.",
+      "g": "b",
+      "e": {
+       "h": "gives-it-a-nucleus",
+       "x": "wrong-group"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Some of these cells swim with a thread that turns like a propeller.",
+      "g": "b",
+      "e": {
+       "h": "gives-it-a-nucleus",
+       "x": "wrong-group"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Small extra rings of DNA can be passed to a neighbor.",
+      "g": "b",
+      "e": {
+       "h": "gives-it-a-nucleus",
+       "x": "wrong-group"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Some of these cells wear a coat of slime against white blood cells.",
+      "g": "b",
+      "e": {
+       "h": "gives-it-a-nucleus",
+       "x": "wrong-group"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Short stiff hairs hold these cells to a tooth or a stone.",
+      "g": "b",
+      "e": {
+       "h": "gives-it-a-nucleus",
+       "x": "wrong-group"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "These cells may split again after half an hour.",
+      "g": "b",
+      "e": {
+       "h": "gives-it-a-nucleus",
+       "x": "wrong-group"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A dye turns some of these cells purple and others pink, by their wall.",
+      "g": "b",
+      "e": {
+       "h": "gives-it-a-nucleus",
+       "x": "wrong-group"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Some kinds dry into hard spores and wait for years.",
+      "g": "b",
+      "e": {
+       "h": "gives-it-a-nucleus",
+       "x": "wrong-group"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Each of these cells is a whole living thing by itself.",
+      "g": "b",
+      "e": {
+       "h": "gives-it-a-nucleus",
+       "x": "wrong-group"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The DNA lies in a nucleus with a skin of its own.",
+      "g": "h",
+      "e": {
+       "b": "gives-it-a-nucleus",
+       "x": "gives-it-a-nucleus"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Mitochondria set free the energy of food.",
+      "g": "h",
+      "e": {
+       "b": "gives-it-a-nucleus",
+       "x": "gives-it-a-nucleus"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "These cells are often ten times as long as an E. coli.",
+      "g": "h",
+      "e": {
+       "b": "gives-it-a-nucleus",
+       "x": "gives-it-a-nucleus"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Long chains of DNA are packed into 46 threads.",
+      "g": "h",
+      "e": {
+       "b": "gives-it-a-nucleus",
+       "x": "gives-it-a-nucleus"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Some of these cells carry oxygen through a body.",
+      "g": "h",
+      "e": {
+       "b": "gives-it-a-nucleus",
+       "x": "gives-it-a-nucleus"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Many inner rooms, each with a skin around it.",
+      "g": "h",
+      "e": {
+       "b": "gives-it-a-nucleus",
+       "x": "gives-it-a-nucleus"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "These cells join into skin, muscle and nerve.",
+      "g": "h",
+      "e": {
+       "b": "gives-it-a-nucleus",
+       "x": "gives-it-a-nucleus"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A cell of this kind can swallow the other kind whole.",
+      "g": "h",
+      "e": {
+       "b": "gives-it-a-nucleus",
+       "x": "gives-it-a-nucleus"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "These cells pull together and lift an arm.",
+      "g": "h",
+      "e": {
+       "b": "gives-it-a-nucleus",
+       "x": "gives-it-a-nucleus"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A long arm of one such cell reaches from the back to the toe.",
+      "g": "h",
+      "e": {
+       "b": "gives-it-a-nucleus",
+       "x": "gives-it-a-nucleus"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Sperm and egg join to make a new one.",
+      "g": "h",
+      "e": {
+       "b": "gives-it-a-nucleus",
+       "x": "gives-it-a-nucleus"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A thin membrane chooses what comes in.",
+      "g": "x",
+      "e": {
+       "b": "wrong-group",
+       "h": "wrong-group"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "DNA holds the plan of the cell.",
+      "g": "x",
+      "e": {
+       "b": "wrong-group",
+       "h": "wrong-group"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Ribosomes build proteins.",
+      "g": "x",
+      "e": {
+       "b": "wrong-group",
+       "h": "wrong-group"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Watery jelly fills the inside.",
+      "g": "x",
+      "e": {
+       "b": "wrong-group",
+       "h": "wrong-group"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The cell takes in food and gives off waste.",
+      "g": "x",
+      "e": {
+       "b": "wrong-group",
+       "h": "wrong-group"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "New cells come from cells that divide.",
+      "g": "x",
+      "e": {
+       "b": "wrong-group",
+       "h": "wrong-group"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Proteins do most of the work.",
+      "g": "x",
+      "e": {
+       "b": "wrong-group",
+       "h": "wrong-group"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The inside is mostly water.",
+      "g": "x",
+      "e": {
+       "b": "wrong-group",
+       "h": "wrong-group"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Energy is carried by the small molecule ATP.",
+      "g": "x",
+      "e": {
+       "b": "wrong-group",
+       "h": "wrong-group"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The plan is copied before the cell divides.",
+      "g": "x",
+      "e": {
+       "b": "wrong-group",
+       "h": "wrong-group"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Too much salt outside draws water out of the cell.",
+      "g": "x",
+      "e": {
+       "b": "wrong-group",
+       "h": "wrong-group"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "part-and-its-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "matchUp",
+   "params": {
+    "silent": true,
+    "ask": "bacpart",
+    "pairs": [
+     {
+      "q": "keeps the cell from bursting when water streams in",
+      "a": "cell wall",
+      "near": [
+       "membrane",
+       "capsule"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "is built wrongly when penicillin is there",
+      "a": "cell wall",
+      "near": [
+       "ribosomes",
+       "membrane"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "decides what gets in and what gets out",
+      "a": "membrane",
+      "near": [
+       "cell wall",
+       "capsule"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "frees energy, since there are no mitochondria",
+      "a": "membrane",
+      "near": [
+       "ribosomes",
+       "cell wall"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "turns like a propeller and drives the cell",
+      "a": "flagellum",
+      "near": [
+       "pili",
+       "plasmid"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "lets the cell swim toward food",
+      "a": "flagellum",
+      "near": [
+       "capsule",
+       "pili"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "holds on to a tooth, a gut or a stone",
+      "a": "pili",
+      "near": [
+       "flagellum",
+       "capsule"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "makes a bridge over which DNA can pass",
+      "a": "pili",
+      "near": [
+       "flagellum",
+       "membrane"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "is slippery, so white blood cells lose their grip",
+      "a": "capsule",
+      "near": [
+       "cell wall",
+       "pili"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "keeps the cell from drying out",
+      "a": "capsule",
+      "near": [
+       "membrane",
+       "pili"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "builds proteins after the plan",
+      "a": "ribosomes",
+      "near": [
+       "plasmid",
+       "DNA ring"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "gives the inside a grainy look",
+      "a": "ribosomes",
+      "near": [
+       "DNA ring",
+       "capsule"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "holds the whole main plan",
+      "a": "DNA ring",
+      "near": [
+       "plasmid",
+       "ribosomes"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "is about a thousand times as long as the cell, tightly folded",
+      "a": "DNA ring",
+      "near": [
+       "flagellum",
+       "plasmid"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "is a small extra ring with a few useful plans",
+      "a": "plasmid",
+      "near": [
+       "DNA ring",
+       "ribosomes"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "can hand a neighbor a plan against an antibiotic",
+      "a": "plasmid",
+      "near": [
+       "capsule",
+       "DNA ring"
+      ],
+      "w": "w16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-happen-then",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "bac",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A cell without a wall lies in pure water. Water streams in.",
+      "a": "It may burst.",
+      "no": {
+       "It shrinks to a dot.": "mixes-up-wall-and-membrane",
+       "It divides at once.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Penicillin is given against a virus.",
+      "a": "nothing",
+      "no": {
+       "it bursts the wall of the virus": "thinks-antibiotics-hit-everything",
+       "it slows it by half": "thinks-antibiotics-hit-everything"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Penicillin stops bacteria from building walls.",
+      "a": "They have no wall.",
+      "no": {
+       "They have a nucleus.": "picks-an-odd-reason",
+       "They are larger than bacteria.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Mycoplasma is a bacterium with no wall.",
+      "a": "No, the target is missing.",
+      "no": {
+       "Yes, it is a bacterium.": "thinks-all-have-all-parts",
+       "Yes, twice as well.": "thinks-antibiotics-hit-everything"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Among a billion bacteria ten carry a plan against a medicine. The medicine is used.",
+      "a": "mostly those ten",
+      "no": {
+       "all but those ten": "slips-in-the-numbers",
+       "those that learned fast": "thinks-the-drug-teaches-them"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The bacteria got used to the medicine.”",
+      "a": "Those with the plan were left.",
+      "no": {
+       "Each single one grew stronger.": "thinks-the-drug-teaches-them",
+       "They wanted to survive.": "thinks-bacteria-want-to-harm"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A plan against a medicine lies on a plasmid.",
+      "a": "It can pass to other kinds.",
+      "no": {
+       "It makes the cells live much longer.": "picks-an-odd-reason",
+       "It is always deadly.": "thinks-bacteria-want-to-harm"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An E. coli is 2 micrometers long. A millimeter has 1,000 micrometers.",
+      "a": "500",
+      "no": {
+       "2,000": "slips-in-the-numbers",
+       "50": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "One cell divides every 20 minutes, with food and room enough.",
+      "a": "64",
+      "no": {
+       "12": "slips-in-the-numbers",
+       "6": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The same cell could make a heap as heavy as the Earth in two days, by the numbers.",
+      "a": "Food and room run out.",
+      "no": {
+       "They agree to stop.": "thinks-bacteria-want-to-harm",
+       "Most are too old to divide.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A drawing shows a bacterium with a nucleus and mitochondria.",
+      "a": "both of them",
+      "no": {
+       "only the nucleus": "gives-it-a-nucleus",
+       "only the mitochondria": "gives-it-a-nucleus"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Lena: “No nucleus, so no DNA.”",
+      "a": "The DNA lies free.",
+      "no": {
+       "It has two hidden nuclei.": "gives-it-a-nucleus",
+       "It has DNA in the wall only.": "mixes-up-wall-and-membrane"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Omar: 1 This kind has no flagella. 2 Bacteria have flagella. 3 So it is no bacterium.",
+      "a": "step 2",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 3": "thinks-all-have-all-parts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A bacterium has no legs, no eyes and no nerves, and yet it swims toward sugar.",
+      "a": "Its membrane notices.",
+      "no": {
+       "It has a very small brain.": "thinks-bacteria-want-to-harm",
+       "It is pulled by the sugar.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Gram test: one sample turns purple, another pink.",
+      "a": "how the wall is built",
+      "no": {
+       "how ill a person is": "thinks-bacteria-want-to-harm",
+       "how old the cells are": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Pink ones have no wall.”",
+      "a": "Their wall is thin.",
+      "no": {
+       "They have two nuclei.": "gives-it-a-nucleus",
+       "They are all harmless.": "thinks-bacteria-want-to-harm"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Some bacteria dry into hard spores when food runs out.",
+      "a": "to outlast bad times",
+      "no": {
+       "to make many young": "picks-an-odd-reason",
+       "to attack us": "thinks-bacteria-want-to-harm"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A slimy film covers a stone in a brook.",
+      "a": "pili and slime",
+      "no": {
+       "flagella and DNA": "picks-an-odd-reason",
+       "nucleus and wall": "gives-it-a-nucleus"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Our cells and bacteria both have ribosomes, but the bacterial ones are a little different.",
+      "a": "Some medicines fit theirs.",
+      "no": {
+       "Theirs are easier to see in a lens.": "picks-an-odd-reason",
+       "Theirs build no proteins.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A capsule helps some bacteria to get away from white blood cells.",
+      "a": "Those with it were eaten less.",
+      "no": {
+       "They put it on in defense.": "thinks-bacteria-want-to-harm",
+       "White cells gave it to them.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Bacteria in yogurt turn milk sugar into acid.",
+      "a": "It gives them energy.",
+      "no": {
+       "It pleases people.": "thinks-bacteria-want-to-harm",
+       "It makes their walls thicker.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A bacterium is 2 micrometers long, a white blood cell 12.",
+      "a": "6 times",
+      "no": {
+       "24 times": "slips-in-the-numbers",
+       "10 times": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Someone throws away old antibiotics in the sink.",
+      "a": "take them to a pharmacy",
+      "no": {
+       "keep them for a friend": "thinks-antibiotics-hit-everything",
+       "swallow the rest": "thinks-antibiotics-hit-everything"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A bacterium lives in hot springs at 160 degrees Fahrenheit.",
+      "a": "its proteins",
+      "no": {
+       "its warm-hearted nature": "thinks-bacteria-want-to-harm",
+       "its second nucleus": "gives-it-a-nucleus"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Mitochondria have a ring of DNA and ribosomes like those of bacteria.",
+      "a": "They stem from bacteria.",
+      "no": {
+       "They are an illness.": "thinks-bacteria-want-to-harm",
+       "Bacteria stem from us.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Without membrane, or without flagella:",
+      "a": "the loss of the membrane",
+      "no": {
+       "the loss of the flagella": "thinks-all-have-all-parts",
+       "neither of the two": "mixes-up-wall-and-membrane"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A model uses a sausage: skin, filling.",
+      "a": "a wall outside the skin",
+      "no": {
+       "a nucleus in the middle": "gives-it-a-nucleus",
+       "a second filling": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Soap and water get bacteria off the hands.",
+      "a": "Rubbing and rinsing them off.",
+      "no": {
+       "Soap kills each single one of them.": "picks-an-odd-reason",
+       "Cold water freezes them.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two cells of one kind lie in the same dish; one gets a plasmid from the other.",
+      "a": "a small ring of DNA",
+      "no": {
+       "the nucleus": "gives-it-a-nucleus",
+       "half of the wall": "mixes-up-wall-and-membrane"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-drawing",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a rod with a nucleus in the middle, four mitochondria, a membrane outside and a wall inside it, and one long thread at the end",
+      "e": "no nucleus, no mitochondria; the wall lies outside the membrane; the thread is fine: a flagellum"
+     },
+     {
+      "d": "a round cell with a wall and no membrane; its DNA is in the wall; ribosomes only in the nucleus",
+      "e": "a membrane is missing; the DNA lies free inside; there is no nucleus, and ribosomes are all over the inside"
+     },
+     {
+      "d": "a spiral cell with flagella, capsule, pili and wall, and the note: every bacterium looks like this",
+      "e": "each part can occur, the note is wrong: many lack some of them"
+     }
+    ]
+   },
+   "materials": "paper and colored pencils",
+   "setup": "somebody describes a drawing: “{d}”",
+   "ask": "draw it as described | mark each mistake with a circle and a number | write for each: what is wrong, and what the cell would lack or could not do | compare: {e} | draw it right: DNA ring, ribosomes as dots, membrane, wall; add extra parts only if you can say what they do | write the length beside it: 2 micrometers; how many would fit into the width of your pencil line, about half a millimeter? (250)",
+   "watch": [
+    {
+     "see": "you forgot the ribosomes",
+     "means": "that means they look like mere dots",
+     "next": "next, ask: who builds the proteins?"
+    },
+    {
+     "see": "your wall and your membrane are one line",
+     "means": "that means their jobs may have melted together",
+     "next": "next, write hold and choose beside them"
+    },
+    {
+     "see": "you left out the flagella and can say why",
+     "means": "that means you know that not all have them",
+     "next": "next, draw a second kind that has them"
+    },
+    {
+     "see": "your sum is not 250",
+     "means": "that means check the units",
+     "next": "next, half a millimeter is 500 micrometers; divide by 2"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which germ makes which illness": "a matter for other pages",
+  "growing bacteria at home": "never: no dish, no swab, no old food",
+  "names of the wall sugar": "said once in the lesson"
+ },
+ "jobs": {
+  "where does it fail": "ask game: not all have all parts",
+  "find the error": "ask game: worked arguments, and card mend-the-drawing",
+  "new use": "ask game: which part does the medicine hit"
+ },
+ "sources": [
+  "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells (opened: nucleoid, plasmids, 70S ribosomes, wall, capsule, fimbriae, pili, flagella like propellers, endospores, small compartments)",
+  "https://www.cdc.gov/antibiotic-use/about/index.html (opened: antibiotics only for some bacterial infections)",
+  "https://openstax.org/books/biology-2e/pages/4-1-studying-cells (opened: red blood cell about 8 micrometers)",
+  "from memory: length usually 0.5 to 5 micrometers, E. coli about 2; E. coli divides in about 20 to 30 minutes at best; Mycoplasma has no wall; stomach bacterium Helicobacter with flagella; Gram stain colors"
+ ],
+ "lines": {
+  "whose": "whose cells does this describe?",
+  "whose.b": "our cells have nothing like it",
+  "whose.h": "bacteria do without it",
+  "whose.x": "every one of these cells needs it",
+  "whose.w1": "our cells have a membrane and no wall",
+  "whose.w2": "ours lies in a nucleus, in many long threads",
+  "whose.w3": "no wall in us, so nothing to stop",
+  "whose.w4": "our sperm cells swim by lashing, not turning",
+  "whose.w5": "plasmids",
+  "whose.w6": "the capsule",
+  "whose.w7": "pili and their like",
+  "whose.w8": "Even our fastest cells need many hours to split.",
+  "whose.w9": "the Gram test",
+  "whose.w10": "endospores: a way to last, not to multiply",
+  "whose.w11": "our cells are parts of a body",
+  "whose.w12": "that is the main difference",
+  "whose.w13": "bacteria do this at their membrane",
+  "whose.w14": "about 10 to 30 micrometers against 2",
+  "whose.w15": "chromosomes, in most cells of a person",
+  "whose.w16": "red blood cells",
+  "whose.w17": "bacteria have almost no such rooms",
+  "whose.w18": "tissue",
+  "whose.w19": "a white blood cell",
+  "whose.w20": "muscle cells",
+  "whose.w21": "a nerve cell",
+  "whose.w22": "bacteria just split in two",
+  "whose.w23": "no cell can do without it",
+  "whose.w24": "in a ring or in threads, the same code",
+  "whose.w25": "a little different in size, the same job",
+  "whose.w26": "cytoplasm",
+  "whose.w27": "all living cells do",
+  "whose.w28": "in both, by different ways of dividing",
+  "whose.w29": "from pumps to tools",
+  "whose.w30": "about 70 percent",
+  "whose.w31": "the same carrier in all known cells",
+  "whose.w32": "each new cell needs one",
+  "whose.w33": "water goes to where more is dissolved",
+  "bacpart": "which part does this?",
+  "bacpart.why": "say the name and what it does together",
+  "bacpart.w1": "the wall is a stiff net; it holds against the pressure",
+  "bacpart.w2": "without a sound wall the cell bursts",
+  "bacpart.w3": "a thin skin with gates in it",
+  "bacpart.w4": "the machines for it sit in the membrane",
+  "bacpart.w5": "plural flagella; some kinds have one, some many, many have none",
+  "bacpart.w6": "swim a little, test, swim on",
+  "bacpart.w7": "short stiff hairs; books also call the short ones fimbriae",
+  "bacpart.w8": "a special long one",
+  "bacpart.w9": "a coat of sugary slime; not all kinds have one",
+  "bacpart.w10": "slime holds water",
+  "bacpart.w11": "thousands of them in one cell",
+  "bacpart.w12": "each grain is a small machine",
+  "bacpart.w13": "it lies in a region without a skin around it",
+  "bacpart.w14": "a millimeter or more in a cell of two thousandths of a millimeter",
+  "bacpart.w15": "the cell can often live without it",
+  "bacpart.w16": "that is one way in which resistance spreads",
+  "bac.i1": "What happens to it?",
+  "bac.i1.why": "the wall would have held against the pressure",
+  "bac.i2": "What does it do to the virus?",
+  "bac.i2.why": "a virus has no wall to build",
+  "bac.i3": "Why does it not burst our cells?",
+  "bac.i3.why": "a good medicine hits what the germ has and we have not",
+  "bac.i4": "Will penicillin work on it?",
+  "bac.i4.why": "a doctor picks another medicine, one that hits the ribosomes for example",
+  "bac.i5": "Which ones are left to multiply?",
+  "bac.i5.why": "the medicine did not teach them; it left them over",
+  "bac.i6": "What is a better sentence?",
+  "bac.i6.why": "single cells mostly do not change; the mix of the group does",
+  "bac.i7": "Why does that worry doctors?",
+  "bac.i7.why": "a neighbor can get the plan without being a child of that cell",
+  "bac.i8": "How many in a row make a millimeter?",
+  "bac.i8.why": "1,000 divided by 2",
+  "bac.i9": "How many are there after 2 hours?",
+  "bac.i9.why": "2 hours are six times 20 minutes: 2, 4, 8, 16, 32, 64",
+  "bac.i10": "Why does it not happen?",
+  "bac.i10.why": "doubling lasts only as long as there is enough of all",
+  "bac.i11": "What must go?",
+  "bac.i11.why": "it has neither",
+  "bac.i12": "What is wrong?",
+  "bac.i12.why": "a nucleus is a room around the DNA, not the DNA itself",
+  "bac.i13": "Which step is wrong?",
+  "bac.i13.why": "step 2 should say: some have; then step 3 no longer follows",
+  "bac.i14": "How is that possible?",
+  "bac.i14.why": "proteins in the membrane catch it and pass on a signal to the flagella",
+  "bac.i15": "What does the color tell?",
+  "bac.i15.why": "thick wall purple; thin wall with an outer skin pink; it helps in choosing a medicine",
+  "bac.i16": "What is right?",
+  "bac.i16.why": "it lies between two membranes and does not hold the purple dye",
+  "bac.i17": "What are the spores for?",
+  "bac.i17.why": "one cell makes one spore, and one cell comes out again",
+  "bac.i18": "Which parts help the cells to stay there?",
+  "bac.i18.why": "such films also grow on teeth; brushing breaks them up",
+  "bac.i19": "Why is this useful?",
+  "bac.i19.why": "the difference is the target",
+  "bac.i20": "How did it become common in them?",
+  "bac.i20.why": "cells with a coat were left to divide more often",
+  "bac.i21": "What does this do for the bacteria?",
+  "bac.i21.why": "the acid is waste to them; we like the taste",
+  "bac.i22": "How many times as long is the white cell?",
+  "bac.i22.why": "12 divided by 2; so it can wrap itself around the small one",
+  "bac.i23": "What would be better?",
+  "bac.i23.why": "a grown-up asks the pharmacy; nobody takes or shares leftovers",
+  "bac.i24": "What must be special about it?",
+  "bac.i24.why": "in most cells these would fall apart in such heat",
+  "bac.i25": "What does this hint at?",
+  "bac.i25.why": "long ago one cell took another in, and it stayed; many findings support this",
+  "bac.i26": "Which loss is deadly for any cell?",
+  "bac.i26.why": "without a membrane there is no inside",
+  "bac.i27": "What is missing in this model?",
+  "bac.i27.why": "the skin can stand for the membrane; the stiff wall must be added",
+  "bac.i28": "What does most of the work?",
+  "bac.i28.why": "soap loosens the grease in which they stick",
+  "bac.i29": "What has passed over?",
+  "bac.i29.why": "the giver keeps a copy"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "title": "What a pronoun points to",
+ "intro": "You are learning to find the antecedent: the word or idea that “it,” “she,” “they” or “this” stands for.",
+ "errors": {
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two sentences together and say aloud why each one belongs in its group."
+  },
+  "takes-the-nearest": {
+   "means": "You took the nearest noun. That is a good first guess, but it often fails.",
+   "next": "Put the noun in the place of the pronoun and read it again."
+  },
+  "takes-the-first": {
+   "means": "You took the one named first. You may be following the main person of the story.",
+   "next": "Put that noun in its place and read it again."
+  },
+  "overlooks-the-number": {
+   "means": "You took a word that does not fit in number.",
+   "next": "Is it one or many? Remember that “they” can also be one person."
+  },
+  "looks-for-a-noun-only": {
+   "means": "You chose a noun, but a whole event is meant.",
+   "next": "Put the noun in. Does it make sense?"
+  },
+  "misses-the-one-ahead": {
+   "means": "You did not look ahead. You may think the word always comes before.",
+   "next": "Read on to the end of the sentence."
+  },
+  "fills-the-empty-it": {
+   "means": "This “it” points to nothing. You may think each “it” must stand for something.",
+   "next": "Ask: what rains? There is no answer."
+  },
+  "sees-an-idea-everywhere": {
+   "means": "One thing is meant here, not a whole event.",
+   "next": "Put the thing in the place of the pronoun. Does it fit?"
+  }
+ },
+ "tasks": {
+  "what-does-it-point-to": {
+   "title": "What does it point to?",
+   "about": "This checks that you can tell what kind of thing a pronoun points to."
+  },
+  "follow-the-thread": {
+   "title": "Follow the thread",
+   "about": "This checks that you can follow a pronoun through a short text."
+  },
+  "this-what": {
+   "title": "“This” what?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Read this:\n“{l}”",
+   "say": "Ask: “this” what, “that” what, “it” what? What could be meant:\n{q}\nChoose one meaning and put in a noun that says it:\n{a}\nThen choose another one. Try three nouns for one event, such as “change,” “step” and “mistake.” What does each make a reader think? Then circle each lonely “this” in a text of yours. Give half of them a noun.",
+   "watch": [
+    {
+     "see": "If you think everybody knows what is meant.",
+     "means": "That is often true with one event, but here there are two or three.",
+     "next": "Ask two people, or read it again later, and compare."
+    },
+    {
+     "see": "If your noun judges, as in “this stupid step.”",
+     "means": "A noun can slip in an opinion.",
+     "next": "Ask if you want that here."
+    },
+    {
+     "see": "If you put a noun after each “this.”",
+     "means": "You did more than is needed.",
+     "next": "Leave those where only one event was told."
+    },
+    {
+     "see": "If you wrote the whole event again.",
+     "means": "Your sentence is clear but heavy.",
+     "next": "Look for one noun that holds it."
+    }
+   ],
+   "values": {
+    "the higher fare, the closed stops, or both?": "The higher fare, the closed stops, or both?",
+    "the missing, or the drawing?": "The missing, or the drawing?",
+    "the flood, the closing, or the loss?": "The flood, the closing, or the loss?",
+    "the selling, or all of it?": "The selling, or all of it?",
+    "This double blow made people angry. / These closed stops made people angry.": "“This double blow made people angry.”\n“These closed stops made people angry.”",
+    "Such a drawing was typical. / Her absence was typical.": "“Such a drawing was typical.”\n“Her absence was typical.”",
+    "The closing lasted until May. / The flood lasted until May.": "“The closing lasted until May.”\n“The flood lasted until May.”",
+    "This sale took a month. / The whole plan took a month.": "“This sale took a month.”\n“The whole plan took a month.”"
+   }
+  },
+  "keep-them-waiting": {
+   "title": "Keep them waiting",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Think of {w}, and keep it secret.",
+   "say": "Write three to five sentences that name it only as “it,” “he,” “she” or “they.” Name it in the last sentence. For example:\n“{x}”\nEach clue must fit your secret and at least one other thing. Read it aloud and stop before the last sentence. What does your listener expect? Alone, write two different last sentences. Why is this fine in a story and a nuisance in a report?",
+   "watch": [
+    {
+     "see": "If your listener knows it after one sentence.",
+     "means": "A clue was too clear.",
+     "next": "Swap it for one that fits two things."
+    },
+    {
+     "see": "If nobody gets it even at the end.",
+     "means": "Too little fits.",
+     "next": "Add a clue that fits only once you know the answer."
+    },
+    {
+     "see": "If you used two different pronouns for one thing.",
+     "means": "Your reader may see two things.",
+     "next": "Stay with one."
+    },
+    {
+     "see": "If you used “they” for one person.",
+     "means": "You are right, and it hides even more.",
+     "next": "Keep it, since it is a good trick."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What does the word in capitals point to? Tap one. Then tap the check mark.",
+  "kind.b": "Put the word from before in its place. The sentence still works.",
+  "kind.a": "The word it points to comes later in the sentence.",
+  "kind.i": "No single word fits in its place. It stands for all that was just told.",
+  "kind.n": "Nobody can say what it is. The sentence just needs a word there.",
+  "kind.w1": "“They” points to somebody, one person whom we do not know.",
+  "kind.w2": "“They” points to Kim, one person.",
+  "chain.i1": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i1.why": "The thing that is too heavy breaks the wheel of the truck.",
+  "chain.i2": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i2.why": "Something that must hold the piano can be too small for it.",
+  "chain.i3": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i3.why": "Only people were children there and know the paths.",
+  "chain.i4": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i4.why": "Ana was told this about the bears.",
+  "chain.i5": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i5.why": "The cup was fine, so it is the table that cracked.",
+  "chain.i6": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i6.why": "A floor has no handle.",
+  "chain.i7": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i7.why": "“It” is not used for her brother, and the parrot is the one who learns.",
+  "chain.i8": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i8.why": "People who retire sell what they no longer need.",
+  "chain.i9": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i9.why": "People who need something buy it.",
+  "chain.i10": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i10.why": "Tracks can be followed. The snow is what hides them.",
+  "chain.i11": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i11.why": "The ink came from what was signed.",
+  "chain.i12": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i12.why": "The lamp was saved, so the curtain is what burned.",
+  "chain.i13": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i13.why": "The bags stayed in the car, so the tents are what dried.",
+  "chain.i14": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i14.why": "A barn does not jump, and “it” is not used for the farmer.",
+  "chain.i15": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i15.why": "Whoever gets something says thank you.",
+  "chain.i16": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i16.why": "Whoever has grown too tall gives the bikes away.",
+  "chain.i17": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i17.why": "A hat can float away.",
+  "chain.i18": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i18.why": "The museum has no room, and the ship is the large thing.",
+  "chain.i19": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i19.why": "Holes matter in a ship that is being bought.",
+  "chain.i20": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i20.why": "Judges are the ones who give the cup away.",
+  "chain.i21": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i21.why": "“They” points to somebody, one person we do not know.",
+  "chain.i22": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i22.why": "For a person who uses “they,” the word means that one person.",
+  "chain.i23": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i23.why": "A door can be pushed. Stairs would be “them.”",
+  "chain.i24": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i24.why": "Trees are many and tall.",
+  "chain.i25": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i25.why": "The box is one thing. The photos would be “them.”",
+  "chain.i26": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i26.why": "The photos are many. The box would be “it.”",
+  "chain.i27": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i27.why": "The cats run off, so the neighbors are the ones who play.",
+  "chain.i28": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i28.why": "A lighthouse stays where it is, so it cannot turn.",
+  "chain.i29": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i29.why": "What blocks the whole road cannot be passed.",
+  "chain.i30": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i30.why": "Whoever is too slow cannot pass.",
+  "chain.i31": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i31.why": "Bread turns brown.",
+  "chain.i32": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i32.why": "Islands do not land.",
+  "chain.i33": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i33.why": "“It” points ahead to the bus.",
+  "chain.i34": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i34.why": "“They” points ahead to the kittens.",
+  "chain.i35": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i35.why": "Songs cannot blush.",
+  "chain.i36": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i36.why": "Soup is eaten with spoons.",
+  "chain.i37": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i37.why": "The leaking part is what gets the sheet.",
+  "chain.i38": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i38.why": "The visitors had the bread.",
+  "chain.i39": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i39.why": "The ducks are fed, and they have had enough.",
+  "chain.i40": "Who or what is meant by the word in capitals? Tap one. Then tap the check mark.",
+  "chain.i40.why": "A mast stands, and the sail was torn off."
+ }
+}

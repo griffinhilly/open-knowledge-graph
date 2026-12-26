@@ -1,0 +1,843 @@
+{
+ "topic": "production-possibilities-frontier",
+ "learner": "self",
+ "understand": {
+  "what": "production possibilities frontier (PPF): the line of the most you can make of two goods with all you have",
+  "zones": "on the line: nothing wasted (productively efficient); inside: something is idle or badly used; outside: not possible now",
+  "cost": "moving along the line: more of one good costs some of the other; this is the opportunity cost, and the slope shows it",
+  "unit": "opportunity cost of one unit = what you give up / what you gain",
+  "bow": "straight line: each unit costs the same; bowed out: each further unit costs more, for people and tools suit some work better than other work",
+  "shift": "the line itself moves when resources or know-how change; using idle hands only moves the point to the line",
+  "choice": "the line does not say which point on it is best; that depends on what people want"
+ },
+ "can": {
+  "move": {
+   "claim": "explain",
+   "does": "tells movement along, from inside to the line, and shifts of the line apart"
+  },
+  "table": {
+   "claim": "produce",
+   "does": "reads a table of possibilities: possible or not, opportunity cost per unit, straight or bowed"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "makes a table for one hour of one's own time"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a frontier and tells what changes it"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "names another kind of change, with no clear pattern",
+   "suggests": "may be guessing",
+   "next": "does the line move, or the point?"
+  },
+  "idle-is-growth": {
+   "looks": "takes the use of idle hands for a shift of the line",
+   "suggests": "more is made in both cases",
+   "next": "could they have made this much before?"
+  },
+  "trade-off-is-growth": {
+   "looks": "takes a move along the line for growth",
+   "suggests": "more of one good is made",
+   "next": "what did they give up?"
+  },
+  "growth-is-choice": {
+   "looks": "takes a shift for a mere choice",
+   "suggests": "the amounts change in both",
+   "next": "do they now have more hands, tools or know-how?"
+  },
+  "cost-upside-down": {
+   "looks": "gives the cost the wrong way round",
+   "suggests": "the same two numbers are used",
+   "next": "what is given up goes on top"
+  },
+  "total-for-each": {
+   "looks": "gives the whole loss instead of the cost of one",
+   "suggests": "it stands in the table",
+   "next": "divide by the number you gained"
+  },
+  "adds-the-maximums": {
+   "looks": "thinks both maximums are possible at once",
+   "suggests": "each is possible alone",
+   "next": "where do the hours come from?"
+  },
+  "inside-is-impossible": {
+   "looks": "thinks a point inside cannot be reached",
+   "suggests": "it is not on the line",
+   "next": "can one make less than the most?"
+  },
+  "straight-is-free": {
+   "looks": "thinks a straight line means no cost",
+   "suggests": "nothing seems to change",
+   "next": "is something given up at each step?"
+  },
+  "best-is-on-paper": {
+   "looks": "thinks the line shows the best mix",
+   "suggests": "all points on it are efficient",
+   "next": "who decides what is wanted?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "point-or-line",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "move",
+    "groups": {
+     "a": "a move along the line",
+     "i": "from inside toward the line",
+     "o": "the line shifts outward",
+     "s": "the line shifts inward"
+    },
+    "items": [
+     {
+      "t": "All bakers are busy; two of them switch from bread to cake.",
+      "g": "a",
+      "e": {
+       "i": "wrong-group",
+       "o": "trade-off-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "a1"
+     },
+     {
+      "t": "A country at full work builds fewer cars and more buses.",
+      "g": "a",
+      "e": {
+       "i": "wrong-group",
+       "o": "trade-off-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "a2"
+     },
+     {
+      "t": "A farm with no free field turns a wheat field into a potato field.",
+      "g": "a",
+      "e": {
+       "i": "wrong-group",
+       "o": "trade-off-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "a3"
+     },
+     {
+      "t": "A student uses every minute and moves one hour from math to music.",
+      "g": "a",
+      "e": {
+       "i": "wrong-group",
+       "o": "trade-off-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "a4"
+     },
+     {
+      "t": "A fully busy workshop makes 10 fewer chairs so that it can make 4 more tables.",
+      "g": "a",
+      "e": {
+       "i": "wrong-group",
+       "o": "trade-off-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "a5"
+     },
+     {
+      "t": "In a busy clinic three nurses move from the ward to vaccinations.",
+      "g": "a",
+      "e": {
+       "i": "wrong-group",
+       "o": "trade-off-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "a6"
+     },
+     {
+      "t": "A film studio with no free week drops a comedy to make a drama.",
+      "g": "a",
+      "e": {
+       "i": "wrong-group",
+       "o": "trade-off-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "a7"
+     },
+     {
+      "t": "A print shop that runs day and night prints fewer posters and more books.",
+      "g": "a",
+      "e": {
+       "i": "wrong-group",
+       "o": "trade-off-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "a8"
+     },
+     {
+      "t": "A mill that stood still for want of orders runs again.",
+      "g": "i",
+      "e": {
+       "a": "wrong-group",
+       "o": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "i1"
+     },
+     {
+      "t": "People who had no work find jobs in the factories.",
+      "g": "i",
+      "e": {
+       "a": "wrong-group",
+       "o": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "i2"
+     },
+     {
+      "t": "A tailor and a cook had each other's job; now they swap.",
+      "g": "i",
+      "e": {
+       "a": "wrong-group",
+       "o": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "i3"
+     },
+     {
+      "t": "A strike ends, and the plants work as before.",
+      "g": "i",
+      "e": {
+       "a": "wrong-group",
+       "o": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "i4"
+     },
+     {
+      "t": "Half of the tractors had stood in the barn; now all are in the field.",
+      "g": "i",
+      "e": {
+       "a": "wrong-group",
+       "o": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "i5"
+     },
+     {
+      "t": "A team stops doing the same work twice.",
+      "g": "i",
+      "e": {
+       "a": "wrong-group",
+       "o": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "i6"
+     },
+     {
+      "t": "A shop finds that two clerks were always waiting, and gives them work.",
+      "g": "i",
+      "e": {
+       "a": "wrong-group",
+       "o": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "i7"
+     },
+     {
+      "t": "A bus company puts its parked buses back on the road.",
+      "g": "i",
+      "e": {
+       "a": "wrong-group",
+       "o": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "i8"
+     },
+     {
+      "t": "A better oven bakes twice as many loaves in an hour.",
+      "g": "o",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "o1"
+     },
+     {
+      "t": "A thousand skilled people move to the island.",
+      "g": "o",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "o2"
+     },
+     {
+      "t": "Farmers learn a method that gives more grain from each field.",
+      "g": "o",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "o3"
+     },
+     {
+      "t": "A country builds new machines for years; now it has more of them.",
+      "g": "o",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "o4"
+     },
+     {
+      "t": "Engineers find a way to use half the steel for each car.",
+      "g": "o",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "o5"
+     },
+     {
+      "t": "More people learn a trade, and work better and faster.",
+      "g": "o",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "o6"
+     },
+     {
+      "t": "A new water pipe turns dry land into fields.",
+      "g": "o",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "idle-is-growth",
+       "s": "wrong-group"
+      },
+      "w": "o7"
+     },
+     {
+      "t": "A flood destroys a third of the fields for years.",
+      "g": "s",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "wrong-group",
+       "o": "wrong-group"
+      },
+      "w": "s1"
+     },
+     {
+      "t": "An earthquake ruins many factories.",
+      "g": "s",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "wrong-group",
+       "o": "wrong-group"
+      },
+      "w": "s2"
+     },
+     {
+      "t": "Many young workers leave the country for good.",
+      "g": "s",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "wrong-group",
+       "o": "wrong-group"
+      },
+      "w": "s3"
+     },
+     {
+      "t": "A plant disease makes the best soil useless.",
+      "g": "s",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "wrong-group",
+       "o": "wrong-group"
+      },
+      "w": "s4"
+     },
+     {
+      "t": "The only mine runs empty.",
+      "g": "s",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "wrong-group",
+       "o": "wrong-group"
+      },
+      "w": "s5"
+     },
+     {
+      "t": "A fire burns the workshop with its machines.",
+      "g": "s",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "wrong-group",
+       "o": "wrong-group"
+      },
+      "w": "s6"
+     },
+     {
+      "t": "A long war leaves roads and power plants in ruins.",
+      "g": "s",
+      "e": {
+       "a": "growth-is-choice",
+       "i": "wrong-group",
+       "o": "wrong-group"
+      },
+      "w": "s7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-table",
+   "can": "table",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "table",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A workshop can make 60 loaves a day, or 20 cakes, or a mix. Each of the cakes takes as long as 3 loaves.",
+      "a": "45",
+      "no": {
+       "55": "total-for-each",
+       "60": "adds-the-maximums"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A workshop can make 80 shirts a day, or 20 coats, or a mix. Each of the coats takes as long as 4 shirts.",
+      "a": "48",
+      "no": {
+       "72": "total-for-each",
+       "32": "total-for-each"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A workshop can make 40 chairs a day, or 20 tables, or a mix. Each of the tables takes as long as 2 chairs.",
+      "a": "28",
+      "no": {
+       "34": "total-for-each",
+       "40": "adds-the-maximums"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A workshop can make 100 kites a day, or 20 boats, or a mix. Each of the boats takes as long as 5 kites.",
+      "a": "40",
+      "no": {
+       "88": "total-for-each",
+       "60": "total-for-each"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two points on a frontier: 90 units of wheat with 10 units of steel, and 60 of wheat with 20 of steel.",
+      "a": "3 units of wheat",
+      "no": {
+       "30 units of wheat": "total-for-each",
+       "0.33 units of wheat": "cost-upside-down"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two points on a frontier: 50 units of fish with 4 units of baskets, and 30 of fish with 14 of baskets.",
+      "a": "2 units of fish",
+      "no": {
+       "20 units of fish": "total-for-each",
+       "4 units of fish": "total-for-each"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two points on a frontier: 120 units of toys with 6 units of lamps, and 72 of toys with 18 of lamps.",
+      "a": "4 units of toys",
+      "no": {
+       "48 units of toys": "total-for-each",
+       "0.25 units of toys": "cost-upside-down"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two points on a frontier: 70 units of apples with 10 units of nets, and 42 of apples with 17 of nets.",
+      "a": "4 units of apples",
+      "no": {
+       "28 units of apples": "total-for-each",
+       "8 units of apples": "total-for-each"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The most a country can make, rice and cloth: 100 and 0, 90 and 10, 70 and 20, 40 and 30, 0 and 40.",
+      "a": "possible, but something is idle",
+      "no": {
+       "possible, with nothing idle": "idle-is-growth",
+       "not possible now": "inside-is-impossible"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The most a country can make, beans and bricks: 60 and 0, 45 and 5, 30 and 10, 15 and 15, 0 and 20.",
+      "a": "possible, with nothing idle",
+      "no": {
+       "possible, but something is idle": "idle-is-growth",
+       "not possible now": "inside-is-impossible"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The most a country can make, maize and radios: 50 and 0, 48 and 5, 42 and 10, 30 and 15, 0 and 20.",
+      "a": "not possible now",
+      "no": {
+       "possible, but something is idle": "adds-the-maximums",
+       "possible, with nothing idle": "adds-the-maximums"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The most a country can make, milk and pots: 80 and 0, 60 and 4, 40 and 8, 20 and 12, 0 and 16.",
+      "a": "possible, but something is idle",
+      "no": {
+       "possible, with nothing idle": "idle-is-growth",
+       "not possible now": "inside-is-impossible"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Points on a frontier, rice / cloth: 100 / 0, 90 / 10, 70 / 20, 40 / 30, 0 / 40.",
+      "a": "a line bowed outward",
+      "no": {
+       "a straight line": "straight-is-free",
+       "a line bowed inward": "wrong-group"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Points on a frontier, beans / bricks: 60 / 0, 45 / 5, 30 / 10, 15 / 15, 0 / 20.",
+      "a": "a straight line",
+      "no": {
+       "a line bowed outward": "straight-is-free",
+       "a line bowed inward": "wrong-group"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Points on a frontier, maize / radios: 50 / 0, 48 / 5, 42 / 10, 30 / 15, 0 / 20.",
+      "a": "a line bowed outward",
+      "no": {
+       "a straight line": "straight-is-free",
+       "a line bowed inward": "wrong-group"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Points on a frontier, milk / pots: 80 / 0, 60 / 4, 40 / 8, 20 / 12, 0 / 16.",
+      "a": "a straight line",
+      "no": {
+       "a line bowed outward": "straight-is-free",
+       "a line bowed inward": "wrong-group"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“We can make 60 loaves or 20 cakes a day. So tomorrow we make 60 loaves and 20 cakes.”",
+      "a": "The same hours are used twice.",
+      "no": {
+       "60 loaves are not possible.": "inside-is-impossible",
+       "Cakes cost nothing here.": "straight-is-free"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“The frontier is a straight line, so one more cake costs nothing.”",
+      "a": "Each cake costs the same.",
+      "no": {
+       "Each cake costs more than the last.": "straight-is-free",
+       "Each cake is indeed free.": "straight-is-free"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“All points on the line are efficient, so all are equally good for the people.”",
+      "a": "what the people want",
+      "no": {
+       "what the line costs": "best-is-on-paper",
+       "which points lie inside": "inside-is-impossible"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Jobless people find work. A paper writes: “Our frontier has shifted.”",
+      "a": "The point moved toward the line.",
+      "no": {
+       "The line moved outward.": "idle-is-growth",
+       "Nothing in the diagram moved.": "growth-is-choice"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A new machine helps with cars only. Nothing changes for wheat.",
+      "a": "farther out at the car end only",
+      "no": {
+       "outward by the same amount everywhere": "wrong-group",
+       "inward at the wheat end": "wrong-group"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The first farmers who move to the car plant are poor farmers and good mechanics. Later the best farmers have to go.",
+      "a": "why each further car costs more wheat",
+      "no": {
+       "why cars cost no wheat at first": "straight-is-free",
+       "why the line moves outward": "trade-off-is-growth"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two countries have the same frontier. One makes many machines today, the other many sweets.",
+      "a": "The first can make more of both.",
+      "no": {
+       "Both have the same frontier.": "growth-is-choice",
+       "The second has more machines.": "wrong-group"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A diagram has only two goods. A real country makes millions.",
+      "a": "Two are enough to show the trade-off.",
+      "no": {
+       "The diagram is false for real life.": "best-is-on-paper",
+       "The other goods cost nothing.": "straight-is-free"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "your-own-frontier",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "drawn stars and written words",
+      "ask": "count it in words"
+     },
+     {
+      "pair": "folded paper boats and drawn circles",
+      "ask": "count it in circles"
+     },
+     {
+      "pair": "solved sums and lines read aloud",
+      "ask": "count it in lines"
+     },
+     {
+      "pair": "ideas for a story, one line each, and copied lines",
+      "ask": "count it in copied lines"
+     }
+    ]
+   },
+   "materials": "paper with squares, pencil, a clock",
+   "setup": "two things you can count and do: {pair}; you have ten minutes in all",
+   "ask": "guess first: how many of the one alone, how many of the other alone? | try each for two minutes and multiply by five | make a table with five rows, from all of the one to all of the other | put the points on squared paper and join them | what does one more of the second cost? {ask} | mark a point inside and say what you did in that time | what would move your whole line outward?",
+   "watch": [
+    {
+     "see": "the line is straight",
+     "means": "you took the same speed all the time",
+     "next": "get tired, or get better? try once more"
+    },
+    {
+     "see": "you add both maximums",
+     "means": "each one alone looked possible",
+     "next": "whose ten minutes are they?"
+    },
+    {
+     "see": "the point inside looks like a mistake",
+     "means": "it is a day like many",
+     "next": "what stood idle?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "draw-a-frontier-with-a-story",
+   "can": "draw",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a space station",
+      "goods": "oxygen and vegetables",
+      "event": "a new lamp makes plants grow faster"
+     },
+     {
+      "place": "a pirate island",
+      "goods": "ropes and pancakes",
+      "event": "a storm takes half of the flour"
+     },
+     {
+      "place": "a mountain village",
+      "goods": "cheese and wool",
+      "event": "ten families move in"
+     },
+     {
+      "place": "a school fair",
+      "goods": "posters and waffles",
+      "event": "the second waffle iron breaks"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil, a second color",
+   "setup": "{place} makes only two goods: {goods}",
+   "ask": "choose the most of each if all work on it | draw a bowed line between the two ends and mark five points with numbers | write the cost of one more unit at the top end and at the bottom end | mark a point inside and tell in two sentences what is idle | in the second color draw the line after this: {event} | write what the people chose, who wanted another point, and why",
+   "watch": [
+    {
+     "see": "the line is bowed inward",
+     "means": "the ends were joined freehand",
+     "next": "check: each step must cost more than the one before"
+    },
+    {
+     "see": "the event moves the point only",
+     "means": "point and line look alike",
+     "next": "do they have more or fewer means now?"
+    },
+    {
+     "see": "the story ends with the right point",
+     "means": "the line does not know it",
+     "next": "let two people argue for two points"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "jobs": {
+  "definition or rule": "point-or-line",
+  "counterexample": "read-the-table",
+  "find the error": "read-the-table",
+  "new use": "your-own-frontier",
+  "makes something": "draw-a-frontier-with-a-story"
+ },
+ "left_out": {
+  "comparative advantage and trade": "next page",
+  "slope as a derivative": "not at this age",
+  "which mix a country should choose": "values"
+ },
+ "sources": [
+  "https://openstax.org/books/principles-economics-3e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+ ],
+ "lines": {
+  "move": "what happens in the diagram?",
+  "move.a": "a move along the line",
+  "move.i": "from inside toward the line",
+  "move.o": "the line shifts outward",
+  "move.s": "the line shifts inward",
+  "move.a1": "more cake, less bread, same hands",
+  "move.a2": "one good is given up for the other",
+  "move.a3": "same land, other mix",
+  "move.a4": "the time is the same",
+  "move.a5": "10 chairs are the price",
+  "move.a6": "more of one care, less of the other",
+  "move.a7": "one is given up for the other",
+  "move.i1": "the mill was there before; now it is used",
+  "move.i2": "idle hands are now used",
+  "move.i3": "nobody new, but each at the right place",
+  "move.i4": "the old possibilities are used again",
+  "move.i5": "tools that were there are used",
+  "move.i6": "waste ends, the means stay the same",
+  "move.i7": "unused time is used",
+  "move.o1": "the same hands can now make more",
+  "move.o2": "more hands than before",
+  "move.o3": "know-how grows",
+  "move.o4": "more tools, more possibilities",
+  "move.o5": "the same steel goes further",
+  "move.o6": "skill makes more possible",
+  "move.o7": "more usable land",
+  "move.s1": "less land, fewer possibilities",
+  "move.s2": "tools and buildings are lost",
+  "move.s3": "fewer hands",
+  "move.s4": "a resource is lost",
+  "move.s5": "less raw material",
+  "move.s6": "the means to produce are gone",
+  "move.s7": "fewer means than before",
+  "table.i1": "It makes 5 cakes. How many loaves are still possible?",
+  "table.i1.why": "5 cakes use the time of 3 × 5 = 15 loaves; 60 − 15 = 45",
+  "table.i2": "It makes 8 coats. How many shirts are still possible?",
+  "table.i2.why": "8 coats use the time of 4 × 8 = 32 shirts; 80 − 32 = 48",
+  "table.i3": "It makes 6 tables. How many chairs are still possible?",
+  "table.i3.why": "6 tables use the time of 2 × 6 = 12 chairs; 40 − 12 = 28",
+  "table.i4": "It makes 12 boats. How many kites are still possible?",
+  "table.i4.why": "12 boats use the time of 5 × 12 = 60 kites; 100 − 60 = 40",
+  "table.i5": "Going from the first to the second, what does one more unit of steel cost?",
+  "table.i5.why": "given up 90 − 60 = 30, gained 20 − 10 = 10; 30 / 10 = 3",
+  "table.i6": "Going from the first to the second, what does one more unit of baskets cost?",
+  "table.i6.why": "given up 50 − 30 = 20, gained 14 − 4 = 10; 20 / 10 = 2",
+  "table.i7": "Going from the first to the second, what does one more unit of lamps cost?",
+  "table.i7.why": "given up 120 − 72 = 48, gained 18 − 6 = 12; 48 / 12 = 4",
+  "table.i8": "Going from the first to the second, what does one more unit of nets cost?",
+  "table.i8.why": "given up 70 − 42 = 28, gained 17 − 10 = 7; 28 / 7 = 4",
+  "table.i9": "What about 60 rice and 20 cloth?",
+  "table.i9.why": "with 20 cloth the most is 70 rice; 60 is less, so the point lies inside",
+  "table.i10": "What about 30 beans and 10 bricks?",
+  "table.i10.why": "with 10 bricks the most is 30 beans; 30 is just that, so the point lies on the line",
+  "table.i11": "What about 48 maize and 10 radios?",
+  "table.i11.why": "with 10 radios the most is 42 maize; 48 is more, so the point lies outside",
+  "table.i12": "What about 40 milk and 4 pots?",
+  "table.i12.why": "with 4 pots the most is 60 milk; 40 is less, so the point lies inside",
+  "table.i13": "What shape has the frontier?",
+  "table.i13.why": "each step gives 10 more cloth and costs 10, 20, 30, 40 rice: more each time",
+  "table.i14": "What shape has the frontier?",
+  "table.i14.why": "each step gives 5 more bricks and costs 15, 15, 15, 15 beans: always the same",
+  "table.i15": "What shape has the frontier?",
+  "table.i15.why": "each step gives 5 more radios and costs 2, 6, 12, 30 maize: more each time",
+  "table.i16": "What shape has the frontier?",
+  "table.i16.why": "each step gives 4 more pots and costs 20, 20, 20, 20 milk: always the same",
+  "table.i17": "What is the slip?",
+  "table.i17.why": "each maximum needs all the time there is",
+  "table.i18": "What is right?",
+  "table.i18.why": "a straight line falls at a steady rate; no cost would be a flat line",
+  "table.i19": "What was forgotten?",
+  "table.i19.why": "a land full of bread without any shoes may waste nothing and still please nobody",
+  "table.i20": "What is right?",
+  "table.i20.why": "these people were part of the possibilities before",
+  "table.i21": "How does the line move?",
+  "table.i21.why": "with wheat alone the most is as before",
+  "table.i22": "What does this explain?",
+  "table.i22.why": "people and tools suit some work better than other work; so the line is bowed",
+  "table.i23": "What is likely in ten years?",
+  "table.i23.why": "machines are means to produce; the price was fewer sweets today",
+  "table.i24": "What is the best reply?",
+  "table.i24.why": "a model leaves things out; you can take one good and everything else",
+  "move.a8": "Same presses, other mix",
+  "move.i8": "The buses were there before. Now they are used"
+ }
+}

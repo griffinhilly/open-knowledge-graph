@@ -1,0 +1,241 @@
+{
+ "title": "What is an argument?",
+ "intro": "You are learning what an argument is in logic: at least one reason given for a claim. The reason is called a premise, and the claim is called the conclusion.",
+ "errors": {
+  "topic-is-enough": {
+   "means": "Claims on one topic belong together. That alone does not make one a reason for another.",
+   "next": "Put “therefore” between them. Does it make sense?"
+  },
+  "trusts-the-signal-word": {
+   "means": "Words such as “so”, “since” and “because” have other jobs too.",
+   "next": "Ask what the word does here: time, amount or reason?"
+  },
+  "misses-the-quiet-argument": {
+   "means": "An argument can do without a signal word. You may be waiting for “because” or “therefore”.",
+   "next": "Try “therefore” between the parts, both ways round."
+  },
+  "takes-if-then-for-an-argument": {
+   "means": "A lone if-then sentence links two things and claims neither.",
+   "next": "Ask: does the speaker say that the if-part is true?"
+  },
+  "overlooks-the-second-step": {
+   "means": "Another sentence says that the if-part is true, or that the then-part is false.",
+   "next": "Read on to the end."
+  },
+  "takes-a-reason-for-the-conclusion": {
+   "means": "You chose a reason. You may have gone by its place or by the strongest words.",
+   "next": "Ask of each sentence: is it backed up, or does it back up?"
+  },
+  "takes-the-last-sentence": {
+   "means": "The conclusion often stands last, but not always.",
+   "next": "Put “therefore” in front of it and read the rest first."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "argument-claims-or-only-if": {
+   "title": "Argument or not?",
+   "about": "This checks that you can tell an argument from bare claims and from a lone if-then sentence."
+  },
+  "find-the-conclusion": {
+   "title": "Find the conclusion",
+   "about": "This checks that you can find the conclusion wherever it stands."
+  },
+  "take-a-talk-apart": {
+   "title": "Take a talk apart",
+   "materials": "paper and pencil",
+   "setup": "Read this aloud:\n“{s}”",
+   "say": "Underline what the speaker wants you to believe or do. Then write it in premise-conclusion form: Premise 1, Premise 2 and so on, then Conclusion. A premise is a reason, and the conclusion is the claim it backs. Make each line a full sentence that can stand alone.\nNow compare. Premises:\n{p}\nConclusion:\n“{c}”\nCover one premise after the other. Does the conclusion still have support? Compare:\n{n}\nLast, do it with three sentences that you heard or wrote today.",
+   "watch": [
+    {
+     "see": "If you copied words such as “of course” and “besides”:",
+     "means": "These words color the talk but claim nothing.",
+     "next": "Strike them out and see whether anything is lost."
+    },
+    {
+     "see": "If the conclusion on your sheet is one of the reasons:",
+     "means": "The conclusion is the sentence that the others serve.",
+     "next": "Read “therefore” before it, and try both ways round."
+    },
+    {
+     "see": "If your premises have other words than the ones shown:",
+     "means": "Other words are fine if they say the same.",
+     "next": "Check that you added nothing."
+    },
+    {
+     "see": "If you found a gap that nobody had said out loud:",
+     "means": "Good eye. Most everyday arguments leave something unsaid.",
+     "next": "Write it down in brackets."
+    }
+   ],
+   "values": {
+    "Of course we should paint the shed green. You can hardly see green between the trees, and Dad wanted it not to stand out. And green paint is what we have.": "Of course we should paint the shed green. You can hardly see green between the trees, and Dad wanted it not to stand out. And green paint is what we have.",
+    "1 Green is hard to see between the trees. 2 The shed should not stand out. 3 We have green paint.": "1. “Green is hard to see between the trees.”\n2. “The shed should not stand out.”\n3. “We have green paint.”",
+    "sentence 1 without 2 says little: why should it be hard to see?": "Without premise 2, premise 1 says little. Why should the shed be hard to see?",
+    "1 The number is odd. 2 It is under 30.": "1. “The number is odd.”\n2. “It is under 30.”",
+    "each of the two is enough by itself: 36 is even, and it is over 30": "Each of the two is enough by itself: 36 is even, and it is over 30.",
+    "1 Monday is a holiday. 2 Ravi is away on Wednesday. 3 Later in the week is too late.": "1. “Monday is a holiday.”\n2. “Ravi is away on Wednesday.”\n3. “Later in the week is too late.”",
+    "take one away and another day is open": "Take one premise away, and another day is open.",
+    "1 The can was full this morning. 2 It is half empty now. 3 The fish are not begging.": "1. “The can was full this morning.”\n2. “It is half empty now.”\n3. “The fish are not begging.”",
+    "1 and 2 work only together; 3 is a small extra": "Premises 1 and 2 work only together. Premise 3 is a small extra."
+   }
+  },
+  "build-one-that-holds": {
+   "title": "Build one that holds",
+   "materials": "paper and pencil",
+   "setup": "Claim:\n“{c}”",
+   "say": "Try three cases first. Does the claim hold? Three cases are no proof, so look for premises, or reasons, that cover all cases.\nHint:\n{h}\nWrite your premises and your conclusion, one line each. Here is one way:\n{a}\nNow attack it. Which premise can it not do without?\n{k}\nThen tell the argument to somebody, or say it aloud, without looking at the paper.",
+   "watch": [
+    {
+     "see": "If you gave ten examples:",
+     "means": "Examples make a claim likely. They prove nothing for all numbers.",
+     "next": "Ask what the ten have in common."
+    },
+    {
+     "see": "If your conclusion stands among the premises in other words:",
+     "means": "An argument like that goes in a circle.",
+     "next": "Cross out each premise that a doubter of the claim would doubt too."
+    },
+    {
+     "see": "If you found another argument:",
+     "means": "There are often several.",
+     "next": "Check: is each premise surely true, and does the claim have to follow?"
+    },
+    {
+     "see": "If you cannot find a premise that breaks it:",
+     "means": "Changing the claim a little can help.",
+     "next": "Ask what would still hold and what would not."
+    }
+   ],
+   "values": {
+    "the sum of two odd numbers is even": "The sum of two odd numbers is even.",
+    "an odd number is pairs and one left over": "An odd number is pairs and one left over.",
+    "1 Every odd number is a number of pairs and one more. 2 Two single ones make a pair. So the sum is pairs only: it is even.": "1. “Every odd number is a number of pairs and one more.”\n2. “Two single ones make a pair.”\nConclusion: “So the sum is pairs only: it is even.”",
+    "without premise 2 two ones would be left over": "Without premise 2, two ones would be left over.",
+    "among 13 people at least two have their birthday in the same month": "Among 13 people, at least two have their birthday in the same month.",
+    "how many months are there?": "How many months are there?",
+    "1 There are 12 months. 2 There are 13 people, and each has one birth month. If all were different, 13 months would be needed. So two share a month.": "1. “There are 12 months.”\n2. “There are 13 people, and each has one birth month.”\nThen: “If all were different, 13 months would be needed.”\nConclusion: “So two share a month.”",
+    "with 12 people the argument falls": "With 12 people the argument falls.",
+    "a triangle cannot have two right angles": "A triangle cannot have two right angles.",
+    "what do its angles add up to?": "What do its angles add up to?",
+    "1 The angles add up to 180 degrees. 2 Two right angles are 180 degrees already. Then nothing is left for the third. So it cannot have two.": "1. “The angles add up to 180 degrees.”\n2. “Two right angles are 180 degrees already.”\nThen: “Nothing is left for the third.”\nConclusion: “So it cannot have two.”",
+    "on a ball, premise 1 is false, and there a triangle can have two right angles": "On a ball, premise 1 is false, and there a triangle can have two right angles.",
+    "the last digit of a square number is never 7": "The last digit of a square number is never 7.",
+    "only the last digit of the number matters": "Only the last digit of the number matters.",
+    "1 The last digit of n × n depends only on the last digit of n. 2 The squares of 0 to 9 end in 0, 1, 4, 9, 6, 5, 6, 9, 4, 1. No 7 among them. So it never ends in 7.": "1. “The last digit of n × n depends only on the last digit of n.”\n2. “The squares of 0 to 9 end in 0, 1, 4, 9, 6, 5, 6, 9, 4, 1.”\nThen: “No 7 is among them.”\nConclusion: “So a square never ends in 7.”",
+    "without premise 1 the ten squares would say nothing about 14 or 127": "Without premise 1, the ten squares would say nothing about 14 or 127."
+   }
+  }
+ },
+ "lines": {
+  "kind": "What have you got here? Tap one. Then tap the check mark.",
+  "kind.arg": "A premise backs up a conclusion, so this is an argument.",
+  "kind.cl": "No claim backs up another, so these are only claims.",
+  "kind.if": "Only a link is claimed, so this is only a conditional.",
+  "kind.r1": "The last sentence rests on the first two, so this is an argument.",
+  "kind.r2": "The remainder of 1 is a reason without a signal word, so this is an argument.",
+  "kind.r3": "The ending backs up the second sentence, so this is an argument.",
+  "kind.r4": "Two premises shut out every other place, so this is an argument.",
+  "kind.r5": "The first two sentences carry the third, so this is an argument.",
+  "kind.r6": "One premise gives the rule and one says its first half is true, so this is an argument.",
+  "kind.r7": "The second sentence denies the then-part and a conclusion follows, so this is an argument.",
+  "kind.r8": "The test is a reason for trusting the scale, so this is an argument.",
+  "kind.r9": "“Since” gives reasons here, so this is an argument.",
+  "kind.r10": "The first sentence is what the rest backs up, so this is an argument.",
+  "kind.r11": "The last sentence follows from the numbers before it, so this is an argument.",
+  "kind.r12": "The last sentence is what the first two leave open, so this is an argument.",
+  "kind.r13": "None of the three claims is a reason for another, so these are only claims.",
+  "kind.r14": "“Since” tells time here and gives no reason, so these are only claims.",
+  "kind.r15": "No fact in the row backs up another, so these are only claims.",
+  "kind.r16": "“So cold” tells how cold, and two facts are reported, so these are only claims.",
+  "kind.r17": "“And” only joins two reports, so these are only claims.",
+  "kind.r18": "The speaker says the same view twice without a reason, so these are only claims.",
+  "kind.r19": "One thing comes after the other and neither is a reason, so these are only claims.",
+  "kind.r20": "The words are loud and hold no reason, so these are only claims.",
+  "kind.r21": "“So is” means “also” here, so these are only claims.",
+  "kind.r22": "Two facts about one place do not support each other, so these are only claims.",
+  "kind.r23": "“So that” tells how to beat the eggs, so these are only claims.",
+  "kind.r24": "Two views are reported without a reason for either, so these are only claims.",
+  "kind.r25": "“Since May” tells time while two people are compared, so these are only claims.",
+  "kind.r26": "Neither rain nor a moved match is claimed, so this is only a conditional.",
+  "kind.r27": "A link is stated but no number is named, so this is only a conditional.",
+  "kind.r28": "Whether Lena is inside is left open, so this is only a conditional.",
+  "kind.r29": "Nobody says that we win, so this is only a conditional.",
+  "kind.r30": "Whether the shop is open is left open, so this is only a conditional.",
+  "kind.r31": "“Suppose” claims nothing about the battery, so this is only a conditional.",
+  "kind.r32": "A condition is named and nothing is said about your ticket, so this is only a conditional.",
+  "kind.r33": "The link is true every day and says nothing about today, so this is only a conditional.",
+  "kind.r34": "Nobody says that the lights went green, so this is only a conditional.",
+  "concl.i1": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i1.why": "Wet everywhere and no street cleaner: both back up the rain. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i2": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i2.why": "Both facts are reasons for the advice. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i3": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i3.why": "The general rule and the case give the result. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i4": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i4.why": "The angle and the rule back up the first sentence. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i5": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i5.why": "The third sentence is what the first two leave. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i6": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i6.why": "Both times are reasons why it cannot have been Rosa. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i7": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i7.why": "The milk and the rule lead to mammal. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i8": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i8.why": "Base and height settle the area. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i9": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i9.why": "Both reports lead to the neighbor. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i10": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i10.why": "Twelve and five are the reasons. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i11": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i11.why": "A divisor between 1 and the number shows that it is not prime. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i12": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i12.why": "The two tries lead to the outlet. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i13": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i13.why": "A conclusion can say what we should do; the rest says why. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i14": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i14.why": "The rule and the ending settle it. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i15": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i15.why": "Both facts speak for a missing page. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i16": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i16.why": "The year sets a limit. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i17": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i17.why": "The rule and his age give it. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i18": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i18.why": "The two weights are the reasons. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i19": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i19.why": "The comparison leads to the light. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i20": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i20.why": "The vote and the count give the majority. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i21": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i21.why": "Both fit, and only one shape fits: so the shapes agree. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i22": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i22.why": "The curtain and the shut windows are the reasons. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i23": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i23.why": "180 minus 120 is 60. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i24": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i24.why": "The two halves are the reason for waiting. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i25": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i25.why": "The railroad and the new maps back up the first sentence. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i26": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i26.why": "5 times 12 is 60, and nothing was taken out. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i27": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i27.why": "Only the letter could have told her. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i28": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i28.why": "The need and the shop lead to the post office. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i29": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i29.why": "The equation and the rule give x. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i30": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i30.why": "The two lengths are the reasons. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i31": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i31.why": "The dates shut it out. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i32": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i32.why": "The missing stamp points to a new page. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i33": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i33.why": "The two times are the reasons. Put “therefore” before the conclusion and read the other two sentences first.",
+  "concl.i34": "Which sentence is the conclusion, the one that the others back up? Tap one. Then tap the check mark.",
+  "concl.i34.why": "The full bus and the bags speak for the earlier one. Put “therefore” before the conclusion and read the other two sentences first."
+ }
+}

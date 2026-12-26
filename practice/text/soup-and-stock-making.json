@@ -1,0 +1,144 @@
+{
+ "title": "Soup and stock",
+ "intro": "You are learning how water, time and order make a good soup, and how to cool it safely.",
+ "errors": {
+  "fears-the-cloud": {
+   "means": "You may link looks with danger.",
+   "next": "Ask yourself: how long was it warm, and how many days was it cold?"
+  },
+  "trusts-the-reboil": {
+   "means": "You may know that heat kills germs.",
+   "next": "Tell yourself: the poison some germs leave stays."
+  },
+  "same-time-for-all": {
+   "means": "You may think soup is one long cooking.",
+   "next": "Ask yourself: which piece is soft after five minutes, which after thirty?"
+  },
+  "goes-by-taste": {
+   "means": "You may not think of thickness.",
+   "next": "Picture the piece: how far must the heat go?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear yet.",
+   "next": "Take two items together and say the reason aloud for each."
+  }
+ },
+ "tasks": {
+  "good-soup-bad-soup": {
+   "title": "Good soup, bad soup",
+   "about": "This checks that you can tell a matter of looks from a matter of safety."
+  },
+  "when-does-it-go-in": {
+   "title": "When does it go in?",
+   "about": "This checks that you can put each thing into the pot at the right time."
+  },
+  "salt-does-not-steam-away": {
+   "title": "Salt does not steam away",
+   "materials": "Paper and a pencil",
+   "setup": "Do a sum about this pot:\n{pot}",
+   "say": "How much salt is in one cup at the start? And in the end? Where did the water go, and where did the salt go? What rule for the cook follows from it? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you divided salt by cups both times:",
+     "means": "The salt stays the same, only the cups change.",
+     "next": "Say the rule in one sentence."
+    },
+    {
+     "see": "If you made the salt less too:",
+     "means": "Steam is water. The salt stays in the pot.",
+     "next": "Think of the crust in a pot that boiled dry."
+    },
+    {
+     "see": "If you would throw in a potato to take out salt:",
+     "means": "It drinks salty water, but it does not pick out the salt.",
+     "next": "More water, or more unsalted food, does it."
+    },
+    {
+     "see": "If your rule says never salt early:",
+     "means": "A little early is fine.",
+     "next": "Say when the last salt goes in."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "8 cups of soup with 4 teaspoons of salt; it cooks down to 4 cups": "8 cups of soup with 4 teaspoons of salt.\nIt cooks down to 4 cups.",
+    "first 1/2 teaspoon in a cup, in the end 1 teaspoon in a cup: twice as salty": "First 1/2 teaspoon in a cup, in the end 1 teaspoon in a cup: twice as salty.",
+    "6 cups of soup with 3 teaspoons of salt; it cooks down to 5 cups": "6 cups of soup with 3 teaspoons of salt.\nIt cooks down to 5 cups.",
+    "first 1/2 teaspoon in a cup, in the end 3/5 teaspoon: a fifth more": "First 1/2 teaspoon in a cup, in the end 3/5 teaspoon: a fifth more.",
+    "10 cups of stock with no salt; it cooks down to 5 cups, then 2 teaspoons go in": "10 cups of stock with no salt.\nIt cooks down to 5 cups, then 2 teaspoons go in.",
+    "first none, in the end 2/5 teaspoon in a cup; that is why stock is often left unsalted": "First none, in the end 2/5 teaspoon in a cup.\nThat is why stock is often left unsalted.",
+    "4 cups of soup with 2 teaspoons of salt; it cooks down to 3 cups, then 1 cup of water goes in": "4 cups of soup with 2 teaspoons of salt.\nIt cooks down to 3 cups, then 1 cup of water goes in.",
+    "1/2, then 2/3, then 1/2 again: water brings it back": "1/2, then 2/3, then 1/2 again: water brings it back."
+   }
+  },
+  "the-pot-at-nine-oclock": {
+   "title": "Cooling the big pot",
+   "materials": "Paper and a pencil",
+   "setup": "The pot:\n{pot}\nThe kitchen has:\n{tools}",
+   "say": "Draw what a grown-up does with the hot soup, step by step, with clock times. Why is one full pot in the refrigerator not enough? What do you write on the boxes? Compare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you made it flat:",
+     "means": "A thin layer loses its heat fast.",
+     "next": "Say how deep: about 2 inches (5 cm)."
+    },
+    {
+     "see": "If you put the whole pot outside:",
+     "means": "A cool night is rarely below 40°F (4°C), and animals come.",
+     "next": "Use the refrigerator."
+    },
+    {
+     "see": "If you waited until it was cool:",
+     "means": "Those hours count.",
+     "next": "Start when the heat goes off."
+    },
+    {
+     "see": "If your drawing shows you with the pot:",
+     "means": "Hot soup is heavy and burns.",
+     "next": "Give that job to a grown-up. Yours are the labels and the clock."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "6 quarts of chicken stock, done at 9:00 in the evening": "6 quarts of chicken stock, done at 9:00 in the evening.",
+    "five flat boxes, a sink, ice": "Five flat boxes, a sink, ice.",
+    "a grown-up strains and divides it into the flat boxes, about 2 inches deep; into the refrigerator by 9:45": "A grown-up strains it and divides it into the flat boxes, about 2 inches (5 cm) deep.\nThe boxes are in the refrigerator by 9:45.",
+    "3 quarts of bean soup, done at 6:30, eaten until 7:15": "3 quarts of bean soup, done at 6:30, eaten until 7:15.",
+    "two flat dishes, a small refrigerator": "Two flat dishes, a small refrigerator.",
+    "two flat dishes, side by side, not stacked; cold place by 7:30": "Two flat dishes, side by side, not stacked.\nCold place by 7:30.",
+    "4 quarts of vegetable soup, done at noon, room at 92°F": "4 quarts of vegetable soup, done at noon, room at 92°F.",
+    "three bowls, ice, a cooler": "Three bowls, ice, a cooler.",
+    "above 90°F there is only one hour: divide at once, bowls on ice, then into the cold": "Above 90°F (32°C) there is only one hour. Divide at once, set the bowls on ice, then put them into the cold.",
+    "8 quarts of beef soup for a party the next day, done at 5:00": "8 quarts of beef soup for a party the next day, done at 5:00.",
+    "one freezer shelf, eight one-quart boxes": "One freezer shelf, eight one-quart boxes.",
+    "eight boxes, not filled to the rim, side by side with gaps: some in the refrigerator, some in the freezer, all by 6:00; tomorrow back to a full boil": "Eight boxes, not filled to the rim, side by side with gaps: some in the refrigerator, some in the freezer, all by 6:00.\nTomorrow back to a full boil."
+   }
+  }
+ },
+ "lines": {
+  "keep": "What do you say to this soup or stock? If no times are given, it was cold within an hour and is a day old. Tap one. Then tap the check mark.",
+  "order": "A soup simmers for 40 minutes. When does this go in? Tap one. Then tap the check mark.",
+  "keep.g": "It was cooked gently and was cold in time.",
+  "keep.f": "Cloud, jelly, fat or salt are matters of looks and taste. It was cold in time.",
+  "keep.o": "It was between 40°F and 140°F (4 and 60°C) too long, or it is too old. A new boil does not mend that.",
+  "keep.w1": "Cooks do this for big pots. The ice water stays outside the pot.",
+  "keep.w2": "That is gelatin from the bones. It melts when it is warm.",
+  "keep.w3": "Fat floats up and gets stiff in the cold. It can be lifted off.",
+  "keep.w4": "That is protein from the bones. Cooks skim it off for a clear stock.",
+  "keep.w5": "Clean onion skins color a stock.",
+  "keep.w6": "Starch goes on taking up water. Add some.",
+  "keep.w7": "A full pot cools too slowly. It should have been divided into flat boxes.",
+  "keep.w8": "55°F (13°C) is above 40°F (4°C): a cool porch is no refrigerator.",
+  "order.a": "Thick, hard or tough things need the whole time to turn soft or give off their taste.",
+  "order.m": "Small or half-soft things are done by then and would fall apart if they cooked from the start.",
+  "order.e": "Tender leaves, cooked food and sour or fresh things lose color or taste, or fall apart, if they cook long.",
+  "order.w1": "Barley takes about 40 minutes.",
+  "order.w2": "Rice takes about 15 to 18 minutes.",
+  "order.w3": "Small cubes are soft in about 10 to 12 minutes. Big chunks need the start.",
+  "order.w4": "Split lentils are soft in about 15 minutes, whole brown ones are not.",
+  "order.w5": "They were heated briefly before they were frozen and only need warming.",
+  "order.w6": "It is already cooked and gets dry. It must only get hot: 165°F (74°C).",
+  "order.w7": "They are already cooked and only need to get hot.",
+  "order.w8": "Water has steamed off by then, so only now does the taste show how much is missing."
+ }
+}

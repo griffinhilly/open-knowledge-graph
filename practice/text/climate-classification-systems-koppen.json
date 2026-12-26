@@ -1,0 +1,231 @@
+{
+ "title": "Köppen climate groups",
+ "intro": "You are learning how the Köppen system sorts climates into letters, using the temperature and the rain of each month.",
+ "errors": {
+  "forgets-the-coldest-month": {
+   "means": "You may have gone by the warm month only.",
+   "next": "Ask what the coldest month is like."
+  },
+  "forgets-the-warmest-month": {
+   "means": "You may think that a very cold winter means a polar climate.",
+   "next": "Check whether any month gets above 10 °C."
+  },
+  "reads-the-wrong-line": {
+   "means": "You may have mixed up the lines at 0, 10 and 18 °C.",
+   "next": "Write the three lines beside a thermometer."
+  },
+  "leaves-out-the-140": {
+   "means": "You may have stopped after multiplying.",
+   "next": "Add the 140, since even at 0 °C some water dries up."
+  },
+  "adds-before-multiplying": {
+   "means": "You may have worked from left to right.",
+   "next": "Multiply 20 by the mean temperature first."
+  },
+  "adds-it-twice": {
+   "means": "You used 280, the rule for rain that falls mostly in the warm half of the year.",
+   "next": "For evenly spread rain, add 140 once."
+  },
+  "takes-half-the-limit": {
+   "means": "You may have mixed up the line for steppe with the line for desert.",
+   "next": "Above the limit is not dry, and below half of it is desert."
+  },
+  "thinks-any-little-rain-is-desert": {
+   "means": "The number may look small to you.",
+   "next": "Compare the rain with half the limit."
+  },
+  "misses-the-dryness": {
+   "means": "The number may look large to you.",
+   "next": "Compare the rain with the limit for this place."
+  },
+  "gives-the-line-itself": {
+   "means": "You gave the line, but the question asks how far it is to the line.",
+   "next": "Count from the temperature now up to the line."
+  },
+  "one-off": {
+   "means": "This looks like a slip of one.",
+   "next": "Count up again."
+  },
+  "mixes-up-the-letters": {
+   "means": "There are many letters, and two may have changed places.",
+   "next": "Make a list of the letters you need."
+  },
+  "takes-it-for-heat": {
+   "means": "You may think of climate only as warm or cold.",
+   "next": "Ask whether a number for rain is needed too."
+  },
+  "takes-it-for-rain": {
+   "means": "You may think of climate only as wet or dry.",
+   "next": "Ask whether the letter would change with more rain."
+  },
+  "thinks-it-is-used": {
+   "means": "This matters for how weather feels, but Köppen does not ask for it.",
+   "next": "Remember that the system uses monthly temperature and rain only."
+  }
+ },
+ "tasks": {
+  "classify-a-place": {
+   "title": "Classify a place",
+   "materials": "paper, a pencil and these lines.\nA: coldest month 18 °C or more.\nC: coldest month 0 to 18. This card puts the line between C and D at 0 °C, but some maps use −3 °C.\nD: coldest below 0, warmest above 10.\nE: warmest below 10.\nB (dry): yearly rain below 20 × mean temperature + 140, for evenly spread rain. Below half of that is desert.\nThird letter a: warmest above 22. b: below 22, with at least four months above 10.\nDry places, h: yearly mean 18 or more. k: less.",
+   "setup": "A made-up place:\n{p}",
+   "say": "First check: is every month below 10 °C? Then the group is E.\nIf not, test for B. Work out the limit and check: {l}.\nThen find the first letter from the coldest and the warmest month.\nThen find the other letters. Check: {s}.\nWhich single number would you change a little to get another code?\nLook up the monthly numbers for where you live and do the same.",
+   "watch": [
+    {
+     "see": "If you gave A or C to a dry place before testing for B:",
+     "means": "The test for B comes before A, C and D.",
+     "next": "Work out the limit first."
+    },
+    {
+     "see": "If you chose h because the summers are hot, although the winters are cold:",
+     "means": "The letters h and k go by the mean for the whole year.",
+     "next": "Compare the yearly mean with 18 °C."
+    },
+    {
+     "see": "If the rain in your place falls mostly in one season:",
+     "means": "The rule changes to + 280 for mostly summer rain and + 0 for mostly winter rain.",
+     "next": "Say which rule you used."
+    },
+    {
+     "see": "When the code surprises you:",
+     "means": "Climate is an average of many years, so one snowy week does not make a D.",
+     "next": "Name the months that decide the letter."
+    }
+   ],
+   "values": {
+    "mean 13 °C, coldest month 2, warmest 24; 1,000 mm of rain, evenly spread": "Mean 13 °C, coldest month 2 °C, warmest month 24 °C\n1,000 mm of rain a year, evenly spread",
+    "mean 22 °C, coldest month 13, warmest 30; 120 mm of rain, evenly spread": "Mean 22 °C, coldest month 13, warmest 30; 120 mm of rain, evenly spread",
+    "mean 1 °C, coldest month −18, warmest 18, four months above 10; 600 mm, evenly spread": "Mean 1 °C, coldest month −18, warmest 18, four months above 10; 600 mm, evenly spread",
+    "mean 9 °C, coldest month −4, warmest 22; 200 mm, evenly spread": "Mean 9 °C, coldest month −4, warmest 22; 200 mm, evenly spread",
+    "mean −9 °C, coldest month −26, warmest 6; 250 mm, evenly spread": "Mean −9 °C, coldest month −26, warmest 6; 250 mm, evenly spread"
+   }
+  },
+  "the-border-case": {
+   "title": "A case on the border",
+   "materials": "paper and pencil",
+   "setup": "{c}",
+   "say": "Write the best reason for each side.\nSide 1: {p}.\nSide 2: {q}.\nWhich reason uses the rule, and which one criticizes it?\nCompare: {e}.\nSay in two sentences what the system is good for. For which question would you want another one?",
+   "watch": [
+    {
+     "see": "If you are looking for the one true answer:",
+     "means": "People drew these lines, so a border case has no hidden truth.",
+     "next": "Ask what the line is for."
+    },
+    {
+     "see": "If you wrote that the whole system is useless:",
+     "means": "Most places do not lie near a line.",
+     "next": "Say what the map shows at one glance."
+    },
+    {
+     "see": "If you argued with one hot week that you remember:",
+     "means": "A climate system uses averages of many years.",
+     "next": "Name the number you would need."
+    },
+    {
+     "see": "When you find a third reason:",
+     "means": "It may be a good one.",
+     "next": "Check whether it uses temperature, rain or something the system leaves out."
+    }
+   ]
+  },
+  "read-the-station": {
+   "title": "Read the station",
+   "about": "This checks that you can turn the numbers of a place into letters."
+  },
+  "which-numbers-decide": {
+   "title": "Which numbers decide?",
+   "about": "This checks that you know whether a question needs temperature, rain or neither."
+  }
+ },
+ "lines": {
+  "station.i1": "There is plenty of rain, so it is not group B. The line between C and D is at 0 °C here. Which group is it? Tap one. Then tap the check mark.",
+  "station.i1.why": "No month reaches 10 °C.",
+  "station.i2": "There is plenty of rain, so it is not group B. The line between C and D is at 0 °C here. Which group is it? Tap one. Then tap the check mark.",
+  "station.i2.why": "The coldest month is below 0 °C, the warmest above 10.",
+  "station.i3": "There is plenty of rain, so it is not group B. The line between C and D is at 0 °C here. Which group is it? Tap one. Then tap the check mark.",
+  "station.i3.why": "The coldest month lies between 0 and 18 °C, the warmest above 10.",
+  "station.i4": "There is plenty of rain, so it is not group B. The line between C and D is at 0 °C here. Which group is it? Tap one. Then tap the check mark.",
+  "station.i4.why": "Every month is at 18 °C or more.",
+  "station.i5": "Rain falls evenly through the year. Below how much rain does group B begin here? Tap one. Then tap the check mark.",
+  "station.i5.why": "20 × 16 = 320. + 140 = 460 mm.",
+  "station.i6": "Rain falls evenly through the year. Below how much rain does group B begin here? Tap one. Then tap the check mark.",
+  "station.i6.why": "20 × 12 = 240. + 140 = 380 mm.",
+  "station.i7": "Rain falls evenly through the year. Below how much rain does group B begin here? Tap one. Then tap the check mark.",
+  "station.i7.why": "20 × 17 = 340. + 140 = 480 mm.",
+  "station.i8": "Rain falls evenly through the year. Below how much rain does group B begin here? Tap one. Then tap the check mark.",
+  "station.i8.why": "20 × 19 = 380. + 140 = 520 mm.",
+  "station.i9": "Compare the rain with the limit: what do you get? Tap one. Then tap the check mark.",
+  "station.i9.why": "Half the limit is 190 mm. 670 is above the limit.",
+  "station.i10": "Compare the rain with the limit: what do you get? Tap one. Then tap the check mark.",
+  "station.i10.why": "Half the limit is 140 mm. 70 is below half.",
+  "station.i11": "Compare the rain with the limit: what do you get? Tap one. Then tap the check mark.",
+  "station.i11.why": "Half the limit is 140 mm. 220 is between half and the limit.",
+  "station.i12": "Compare the rain with the limit: what do you get? Tap one. Then tap the check mark.",
+  "station.i12.why": "Half the limit is 290 mm. 810 is above the limit.",
+  "station.i13": "By how many degrees must its warmest month warm up to reach the line between E and D? Tap one. Then tap the check mark.",
+  "station.i13.why": "The line lies at 10 °C for the warmest month: 10 − 1 = 9.",
+  "station.i14": "By how many degrees must its warmest month warm up to reach the line between E and D? Tap one. Then tap the check mark.",
+  "station.i14.why": "The line lies at 10 °C for the warmest month: 10 − 4 = 6.",
+  "station.i15": "By how many degrees must its warmest month warm up to reach the line between E and D? Tap one. Then tap the check mark.",
+  "station.i15.why": "The line lies at 10 °C for the warmest month: 10 − 7 = 3.",
+  "station.i16": "By how many degrees must its warmest month warm up to reach the line between E and D? Tap one. Then tap the check mark.",
+  "station.i16.why": "The line lies at 10 °C for the warmest month: 10 − 2 = 8.",
+  "station.i17": "All of these have rain all year. Which code fits? Tap one. Then tap the check mark.",
+  "station.i17.why": "C from the coldest month, f for rain all year, a since the warmest month is above 22 °C.",
+  "station.i18": "All of these have rain all year. Which code fits? Tap one. Then tap the check mark.",
+  "station.i18.why": "Warmest month below 22 °C, but at least four months above 10: b.",
+  "station.i19": "All of these have rain all year. Which code fits? Tap one. Then tap the check mark.",
+  "station.i19.why": "D from the coldest month. Only one to three months above 10 °C: c.",
+  "station.i20": "All of these have rain all year. Which code fits? Tap one. Then tap the check mark.",
+  "station.i20.why": "D from the coldest month, a since the warmest is above 22 °C.",
+  "station.i21": "What does the code tell about the year? Tap one. Then tap the check mark.",
+  "station.i21.why": "s: dry summer. a: hot summer. C: mild winter.",
+  "station.i22": "What does the code tell about the year? Tap one. Then tap the check mark.",
+  "station.i22.why": "D: cold winter. w: dry winter. b: warm summer.",
+  "station.i23": "What does the code tell about the year? Tap one. Then tap the check mark.",
+  "station.i23.why": "BW: desert. k: mean for the year below 18 °C.",
+  "station.i24": "What does the code tell about the year? Tap one. Then tap the check mark.",
+  "station.i24.why": "A: every month 18 °C or more. f: each month at least 60 mm.",
+  "station.i25": "Two places get the same 400 mm of rain, spread evenly. What follows? Tap one. Then tap the check mark.",
+  "station.i25.why": "400 lies below 580 and above 260.",
+  "station.i26": "Why does the limit for dry climates rise with the mean temperature? Tap one. Then tap the check mark.",
+  "station.i26.why": "The same rain leaves less for plants.",
+  "station.i27": "A cold place at 0 °C mean gets 200 mm, evenly. Is it dry, by the rule 20 × mean + 140? Tap one. Then tap the check mark.",
+  "station.i27.why": "Little water evaporates there, so little rain is enough.",
+  "station.i28": "One map puts a city in C, another in D. How can both be right? Tap one. Then tap the check mark.",
+  "station.i28.why": "Both lines are in use. A good map says which.",
+  "uses": "Which numbers do you need for that, in the Köppen system? Tap one. Then tap the check mark.",
+  "uses.t": "The letter follows from the months’ temperatures.",
+  "uses.r": "You must know how much falls, or when.",
+  "uses.n": "Only monthly temperature and rain are used.",
+  "uses.r1": "Look at the coldest month: 18 °C or more, or less.",
+  "uses.r2": "Only the warmest month decides: above 10 °C is D, below is E.",
+  "uses.r3": "Warmest month above 22 °C.",
+  "uses.r4": "Mean for the year: 18 °C or more, or less.",
+  "uses.r5": "Only the warmest month decides: above 0 °C is ET, below is EF.",
+  "uses.r6": "Then the last letter is c, or d with extreme cold.",
+  "uses.r7": "Only the coldest month decides: above the line at 0 °C (some maps: −3 °C) is C, below is D.",
+  "uses.r8": "Monthly means tell it.",
+  "uses.r9": "Both are hot, and the rain tells them apart.",
+  "uses.r10": "Below half the limit, or above.",
+  "uses.r11": "It depends on how dry the summer is.",
+  "uses.r12": "The rain of the driest month decides.",
+  "uses.r13": "Compare driest winter month and wettest summer month.",
+  "uses.r14": "Compare the year with the limit.",
+  "uses.r15": "The test for B.",
+  "uses.r16": "Driest month and total for the year.",
+  "uses.r17": "Wind is not asked for.",
+  "uses.r18": "Nothing to do with climate letters.",
+  "uses.r19": "Air humidity is not asked for.",
+  "uses.r20": "Monthly means are used, no records.",
+  "uses.r21": "Sunshine is not asked for.",
+  "uses.r22": "Height acts only through temperature and rain.",
+  "uses.r23": "Storms are not counted.",
+  "uses.r24": "The lines were chosen with plants in mind, but you do not count plants.",
+  "uses.r25": "Every month must be at 18 °C or more.",
+  "uses.r26": "At least four months above 10 °C, or only one to three.",
+  "uses.r27": "Compare the rain of the year with the limit.",
+  "uses.r28": "It depends on the season in which most of the rain falls.",
+  "uses.r29": "Distance is not asked for. It acts only through temperature and rain.",
+  "uses.r30": "Wind is not asked for."
+ }
+}

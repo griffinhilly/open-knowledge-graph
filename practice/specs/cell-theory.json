@@ -1,0 +1,903 @@
+{
+ "topic": "cell-theory",
+ "learner": "self",
+ "understand": {
+  "three": "three statements: every living thing is one cell or many; the cell is the smallest unit that lives; every cell comes from a cell before it",
+  "theory": "a theory in science is a well-tested explanation that ties many findings together, not a guess",
+  "history": "lens makers and observers built it over nearly 200 years: Hooke 1665, Leeuwenhoek 1670s, Schleiden and Schwann 1838 and 1839, Remak 1852, Virchow 1855; parts of the first version were wrong and were mended",
+  "test": "a finding can support a statement, speak against it, or say nothing about it",
+  "edges": "viruses are not cells and cannot multiply without one; where the first cell came from, the third statement does not say",
+  "use": "it says where to look: growth, healing, heredity and illness are matters of cells"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "links a finding to the statement it bears on"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "judges what a finding shows, puts the history right and finds the wrong step"
+  },
+  "edge": {
+   "claim": "explain",
+   "does": "argues both sides of a border case and says what the answer hangs on"
+  },
+  "letter": {
+   "claim": "produce",
+   "does": "answers a doubter from the past with a fair test"
+  }
+ },
+ "errors": {
+  "mixes-up-the-statements": {
+   "looks": "takes one of the three statements for another",
+   "suggests": "all three are about cells",
+   "next": "ask: made of, smallest that lives, or comes from?"
+  },
+  "takes-theory-for-a-guess": {
+   "looks": "takes a theory for an opinion",
+   "suggests": "daily talk uses it so",
+   "next": "ask: how many findings does it explain?"
+  },
+  "thinks-it-can-start-from-nothing": {
+   "looks": "lets living things arise from dirt or water",
+   "suggests": "mold and flies seem to come from nowhere",
+   "next": "ask: could a spore or an egg have got in?"
+  },
+  "thinks-viruses-are-cells": {
+   "looks": "counts viruses among cells",
+   "suggests": "both make people ill",
+   "next": "ask: can it take in food, and divide by itself?"
+  },
+  "thinks-tiny-is-not-alive": {
+   "looks": "does not count one cell as a living thing",
+   "suggests": "living things are thought of as large",
+   "next": "ask: what does this one cell do by itself?"
+  },
+  "mixes-up-the-history": {
+   "looks": "gives a finding to the wrong time or person",
+   "suggests": "the names come all at once",
+   "next": "ask: which tool did they have, and what had others seen before?"
+  },
+  "takes-one-case-for-all": {
+   "looks": "takes a few cases for a proof of every",
+   "suggests": "examples persuade",
+   "next": "ask: what would one counterexample do?"
+  },
+  "picks-an-odd-reason": {
+   "looks": "chooses an answer that does not follow from the text",
+   "suggests": "may have read too fast",
+   "next": "read the text again and point to the words that decide"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-statement-does-it-support",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "silent": true,
+    "ask": "support",
+    "groups": {
+     "m": "living things are made of cells",
+     "u": "the cell is the smallest unit that lives",
+     "f": "cells come from cells"
+    },
+    "items": [
+     {
+      "t": "A thin slice of onion shows a wall of small rooms.",
+      "g": "m",
+      "e": {
+       "u": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Under the lens, frog skin looks like a tiled floor.",
+      "g": "m",
+      "e": {
+       "u": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Schwann finds cells in animals as Schleiden did in plants.",
+      "g": "m",
+      "e": {
+       "u": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Fern, mushroom and mouse: each shows cells.",
+      "g": "m",
+      "e": {
+       "u": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A drop of blood is full of small round disks.",
+      "g": "m",
+      "e": {
+       "u": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A leaf seen from below has pairs of cells round each pore.",
+      "g": "m",
+      "e": {
+       "u": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A new deep-sea animal is found. Its body turns out to be many cells.",
+      "g": "m",
+      "e": {
+       "u": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Bone has living cells in tiny holes.",
+      "g": "m",
+      "e": {
+       "u": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Seaweed slices show box beside box.",
+      "g": "m",
+      "e": {
+       "u": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A jellyfish is mostly water, and its two thin layers are cells.",
+      "g": "m",
+      "e": {
+       "u": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The tip of a root is packed with small cells.",
+      "g": "m",
+      "e": {
+       "u": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "An amoeba feeds, moves and divides, all as one cell.",
+      "g": "u",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The contents of a burst cell soon stop working.",
+      "g": "u",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A single yeast cell takes in sugar and grows.",
+      "g": "u",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Skin cells live on in a dish of warm food liquid.",
+      "g": "u",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A nucleus taken out of its cell dies.",
+      "g": "u",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A bacterium keeps itself alive in a drop of water.",
+      "g": "u",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A paramecium swims away from salt.",
+      "g": "u",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A mitochondrion set free in water cannot live on.",
+      "g": "u",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A euglena makes its own sugar and hunts for light.",
+      "g": "u",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "An egg cell of a frog lives for a while on its own store.",
+      "g": "u",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Each heart cell in a dish twitches by itself.",
+      "g": "u",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "f": "mixes-up-the-statements"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "One amoeba becomes two.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "u": "mixes-up-the-statements"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A bacterium splits every half hour.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "u": "mixes-up-the-statements"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Remak watches cells in a chick egg divide.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "u": "mixes-up-the-statements"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A cut heals when cells at its edge divide.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "u": "mixes-up-the-statements"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Broth that was boiled and kept from dust stays clear.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "u": "mixes-up-the-statements"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "You began as one cell that divided again and again.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "u": "mixes-up-the-statements"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A yeast bud swells and comes off its mother cell.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "u": "mixes-up-the-statements"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Two new cells lie where one had been before.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "u": "mixes-up-the-statements"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Cloth over meat keeps flies off, and no maggots appear.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "u": "mixes-up-the-statements"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A tumor starts from a cell that keeps on dividing.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "u": "mixes-up-the-statements"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Every nerve cell goes back to a cell of the early embryo.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-statements",
+       "u": "mixes-up-the-statements"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-follow",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "silent": true,
+    "ask": "theory",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“It is only a theory.”",
+      "a": "a well-tested explanation",
+      "no": {
+       "a first guess": "takes-theory-for-a-guess",
+       "a rule nobody may doubt": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Hooke saw small empty rooms in cork in 1665 and called them cells.",
+      "a": "walls of dead cells",
+      "no": {
+       "living cells at work": "mixes-up-the-history",
+       "very small animals": "mixes-up-the-history"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Leeuwenhoek saw tiny things swim in pond water.",
+      "a": "One cell can be a whole being.",
+      "no": {
+       "Water turns into animals by itself.": "thinks-it-can-start-from-nothing",
+       "Animals have no cells.": "thinks-tiny-is-not-alive"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Schleiden studied plants, Schwann animals. They compared notes over dinner.",
+      "a": "It held for plants and animals.",
+      "no": {
+       "It was about plants and nothing else.": "mixes-up-the-history",
+       "It was about viruses.": "thinks-viruses-are-cells"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Schleiden thought that new cells form out of a liquid, like crystals.",
+      "a": "where cells come from",
+      "no": {
+       "what plants are made of": "mixes-up-the-statements",
+       "that plant cells have walls": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In 1852 Remak wrote that cells come from the division of cells. In 1855 Virchow wrote the same and became famous for it.",
+      "a": "Credit is not always fair.",
+      "no": {
+       "Virchow lived before Remak.": "mixes-up-the-history",
+       "Both of them were wrong.": "takes-theory-for-a-guess"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Meat in an open jar gets maggots, meat in a jar with a cloth does not.",
+      "a": "flies that lay eggs",
+      "no": {
+       "fresh air": "picks-an-odd-reason",
+       "the warmth of the day": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Pasteur boiled broth in flasks with a long bent neck. Air could get in, dust could not. It stayed clear.",
+      "a": "that broth makes life",
+      "no": {
+       "that dust can carry germs": "thinks-it-can-start-from-nothing",
+       "that boiling kills germs": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Someone says: “In the bent flask the air was spoiled by boiling.”",
+      "a": "Fresh air could get in.",
+      "no": {
+       "Dust could still get in.": "picks-an-odd-reason",
+       "The broth had not been boiled.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Omar: 1 I looked at ten plants. 2 All had cells. 3 So it is proved for every living thing.",
+      "a": "step 3",
+      "no": {
+       "step 1": "picks-an-odd-reason",
+       "step 2": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "What would shake the first statement?",
+      "a": "a living thing without cells",
+      "no": {
+       "a cell with two nuclei": "picks-an-odd-reason",
+       "a cell as long as a hand": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A virus has a coat and genes. It does nothing until it is in a cell.",
+      "a": "It cannot live alone.",
+      "no": {
+       "It is far too large for one.": "thinks-viruses-are-cells",
+       "It has no genes.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Viruses multiply, so they are cells.”",
+      "a": "They need a cell for it.",
+      "no": {
+       "They do not really multiply.": "picks-an-odd-reason",
+       "All cells are viruses.": "thinks-viruses-are-cells"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Lena: 1 Every cell comes from a cell. 2 So there was never a first cell.",
+      "a": "It tells how it goes today.",
+      "no": {
+       "True: cells are eternal.": "takes-one-case-for-all",
+       "True: life came from meat.": "thinks-it-can-start-from-nothing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Cells divide.",
+      "a": "No, only where they come from.",
+      "no": {
+       "Yes, each one of them lives forever.": "mixes-up-the-statements",
+       "Yes, except in old bodies.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A tooth has an outer layer with no cells in it.",
+      "a": "No, cells made that layer.",
+      "no": {
+       "Yes, teeth are not alive.": "takes-one-case-for-all",
+       "Yes, it was a wrong theory.": "takes-theory-for-a-guess"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An alga in warm seas is as long as a hand, has parts like leaves and stalks, and is one single cell.",
+      "a": "A cell can be very large.",
+      "no": {
+       "It is no living thing.": "thinks-tiny-is-not-alive",
+       "It has no nucleus at all.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A cut on a knee closes in a week.",
+      "a": "skin cells",
+      "no": {
+       "the bandage": "thinks-it-can-start-from-nothing",
+       "dried blood": "thinks-it-can-start-from-nothing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A doctor finds many cells of the same odd kind in a lump.",
+      "a": "They stem from one cell.",
+      "no": {
+       "They came in with some dust.": "thinks-it-can-start-from-nothing",
+       "They were always there.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Mold appears on a jar of jam.",
+      "a": "from spores in the air",
+      "no": {
+       "from the sugar itself": "thinks-it-can-start-from-nothing",
+       "from the glass": "thinks-it-can-start-from-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A mushroom is cut, and the slice shows threads of cells.",
+      "a": "made of cells",
+      "no": {
+       "the smallest that lives": "mixes-up-the-statements",
+       "a cell from a cell": "mixes-up-the-statements"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A film shows one yeast cell turning into two.",
+      "a": "cells come from cells",
+      "no": {
+       "plants are made of cells": "mixes-up-the-statements",
+       "cells were found in cork": "mixes-up-the-history"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Better lenses, dyes for cells, thin slices.",
+      "a": "The tools were too poor.",
+      "no": {
+       "Cells were smaller then.": "picks-an-odd-reason",
+       "There were no cells before.": "thinks-it-can-start-from-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Order these: Hooke names cells; Pasteur's flasks; Schwann writes about animals.",
+      "a": "Pasteur's flasks",
+      "no": {
+       "Hooke names cells": "mixes-up-the-history",
+       "Schwann writes about animals": "mixes-up-the-history"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A robot repairs itself and builds copies. It has no cells.",
+      "a": "not living, by this rule",
+      "no": {
+       "living, since it builds copies": "picks-an-odd-reason",
+       "living, since it can move": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Human cells and yeast cells use many of the same steps to divide.",
+      "a": "Yeast can show how it works.",
+      "no": {
+       "People are a large kind of yeast.": "takes-one-case-for-all",
+       "Yeast cells turn into ours.": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Tariq: “An elephant has bigger cells than a mouse, that is why it is bigger.”",
+      "a": "It has more cells.",
+      "no": {
+       "It has older cells.": "picks-an-odd-reason",
+       "It has no cells in its bones.": "takes-one-case-for-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A sponge is pressed through a cloth into single cells. They creep together again.",
+      "a": "Each lives by itself for a while.",
+      "no": {
+       "Each has turned into a sponge.": "takes-one-case-for-all",
+       "They were dead from the start.": "thinks-tiny-is-not-alive"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A teacher says: “Nobody has ever seen all cells of the world.”",
+      "a": "It has passed all tests so far.",
+      "no": {
+       "Teachers are always right.": "takes-theory-for-a-guess",
+       "Books cannot be changed.": "takes-theory-for-a-guess"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Some muscle fibers have hundreds of nuclei in one long cell.",
+      "a": "Many cells joined together.",
+      "no": {
+       "They fell from the sky.": "thinks-it-can-start-from-nothing",
+       "One nucleus got lost.": "picks-an-odd-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "at-the-edge",
+   "can": "edge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a virus",
+      "f": "it has genes and a coat; it changes over time; it does not feed and does not divide; copies are built only in a living cell"
+     },
+     {
+      "c": "a dry seed in a jar",
+      "f": "its cells do almost nothing for years; with water they start again; some seeds have sprouted after hundreds of years"
+     },
+     {
+      "c": "a mule",
+      "f": "its parents are a horse and a donkey; it eats, grows and heals; it can hardly ever have young of its own"
+     },
+     {
+      "c": "a flame",
+      "f": "it takes in oxygen, grows, moves and makes new flames; it has no cells and passes on no plan"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the case: {c}; is it alive? | what is known: {f}",
+   "ask": "write a list of four or five things that you think every living thing does or has | test the case against each | write the best reason for yes and the best reason for no, each so that somebody who thinks so would nod | now say what your answer hangs on: which point of the list? | does cell theory decide it? say yes or no and why | change one point of your list: which other things fall out or come in?",
+   "watch": [
+    {
+     "see": "your list would let a flame in",
+     "means": "that means it is too wide",
+     "next": "next, add something that only living things have"
+    },
+    {
+     "see": "your list would shut out a mule, which can hardly ever have young",
+     "means": "that means having young should not be asked of each single one",
+     "next": "next, ask it of its cells, or of the kind"
+    },
+    {
+     "see": "one side is much weaker",
+     "means": "that means you have made up your mind",
+     "next": "next, write the weak side again, as its lawyer"
+    },
+    {
+     "see": "you say: it hangs on the definition",
+     "means": "that means you have found the heart of it",
+     "next": "next, say why a good definition is still worth having"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "letter-to-the-doubter",
+   "can": "letter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "y": "the year 1668",
+      "d": "maggots come from rotting meat; everybody has seen it",
+      "t": "two jars of meat, one open, one under fine cloth: flies come to both, maggots only in the open one"
+     },
+     {
+      "y": "the year 1750",
+      "d": "broth goes cloudy with tiny life, though I boiled it",
+      "t": "boil longer, and seal one flask while it boils; leave the other one open"
+     },
+     {
+      "y": "the year 1860",
+      "d": "you spoil the air when you seal the flask",
+      "t": "a flask with a long bent neck: air comes in, dust stays in the bend"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "it is {y}; somebody writes to you: “{d}”",
+   "ask": "write back; begin with what the person has rightly seen | draw a test with two jars or flasks that differ in one thing only | write what each side should expect to see: if you are right ... , if I am right ... | compare with the test that was really made: {t} | what doubt is still left after it? | sign with your name and the year",
+   "watch": [
+    {
+     "see": "your two jars differ in two things",
+     "means": "that means nobody can tell which one mattered",
+     "next": "next, make one of them the same"
+    },
+    {
+     "see": "you write only what you expect",
+     "means": "that means the other side cannot lose",
+     "next": "next, write what would prove you wrong"
+    },
+    {
+     "see": "you would like to try it at home",
+     "means": "that means a good sign, but rotting meat and old broth grow germs",
+     "next": "next, keep it on paper"
+    },
+    {
+     "see": "you find a doubt that is left",
+     "means": "that means you think like the people of that time",
+     "next": "next, invent the test that would remove it"
+    }
+   ],
+   "safety": "a test on paper only: do not grow anything from meat, broth or old food"
+  }
+ ],
+ "left_out": {
+  "what is made of cells": "what-is-a-cell has the sorting game",
+  "parts of a cell": "cell-parts-and-jobs",
+  "are viruses alive?": "not scored: experts use different definitions; card"
+ },
+ "jobs": {
+  "where does it fail": "ask game and card at-the-edge",
+  "find the error": "ask game: arguments on spontaneous life",
+  "new use": "ask game: healing, tumors, transplants of cells"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cell_theory (opened: Hooke 1665, Leeuwenhoek 1676, Schleiden and Schwann 1839, Remak 1852, Virchow 1855, wrong idea of cells that form like crystals)",
+  "https://openstax.org/books/biology-2e/pages/4-1-studying-cells (opened: Hooke, Leeuwenhoek, red blood cell about 8 micrometers)",
+  "from memory: Redi 1668, Spallanzani 1760s, Pasteur about 1860, Brown and the nucleus 1831, giant alga Caulerpa, muscle fibers with many nuclei, mules, tooth enamel"
+ ],
+ "lines": {
+  "support": "which of the three statements does this finding bear on?",
+  "support.m": "it tells what a living thing is built from",
+  "support.u": "it tells what one cell can do by itself, or that less than a cell does not live",
+  "support.f": "it tells where a cell comes from",
+  "support.w1": "built from cells",
+  "support.w2": "the tiles are cells",
+  "support.w3": "the same building blocks in both",
+  "support.w4": "three very different living things, one kind of building block",
+  "support.w5": "red blood cells",
+  "support.w6": "even the pores are made by cells",
+  "support.w7": "one more case of the same",
+  "support.w8": "hard stuff, and cells within it",
+  "support.w9": "boxes: cells with walls",
+  "support.w10": "the living part is cells",
+  "support.w11": "built from cells",
+  "support.w12": "one cell is enough to live",
+  "support.w13": "less than a cell does not go on living",
+  "support.w14": "it needs no body around it",
+  "support.w15": "one cell can live outside the body, if it is fed",
+  "support.w16": "a part alone cannot live",
+  "support.w17": "one cell does it all",
+  "support.w18": "one cell notices and acts",
+  "support.w19": "a part, not a living thing by itself",
+  "support.w20": "all in one cell",
+  "support.w21": "one cell keeps itself going",
+  "support.w22": "the single cell is already active",
+  "support.w23": "a cell from a cell",
+  "support.w24": "cells from cells, quickly",
+  "support.w25": "new ones come from old ones",
+  "support.w26": "the new skin comes from skin cells",
+  "support.w27": "no cell got in, so none is there",
+  "support.w28": "trillions from one",
+  "support.w29": "a cell from a cell",
+  "support.w30": "the old one has become the two",
+  "support.w31": "maggots come from eggs, eggs from flies",
+  "support.w32": "even sick cells come from cells",
+  "support.w33": "an unbroken line",
+  "theory.i1": "What does theory mean in cell theory?",
+  "theory.i1.why": "it ties together findings from countless living things",
+  "theory.i2": "What was he looking at?",
+  "theory.i2.why": "cork is dead bark; only the walls were left",
+  "theory.i3": "Which idea did that help to prepare?",
+  "theory.i3.why": "it took more than 150 years until this was said clearly",
+  "theory.i4": "What was new about their claim?",
+  "theory.i4.why": "one building block for both: that surprised many",
+  "theory.i5": "Which statement had to be mended?",
+  "theory.i5.why": "Remak saw cells divide; Virchow made it a short sentence in 1855",
+  "theory.i6": "What does that show?",
+  "theory.i6.why": "many books name only Virchow",
+  "theory.i7": "What did the cloth keep out?",
+  "theory.i7.why": "air went through the cloth; so air alone makes no maggots",
+  "theory.i8": "What does that speak against?",
+  "theory.i8.why": "when the neck was broken off, germs got in and the broth went cloudy",
+  "theory.i9": "Why does this not work here?",
+  "theory.i9.why": "that is why the neck was bent and not closed",
+  "theory.i10": "Which step goes too far?",
+  "theory.i10.why": "ten cases support it; what makes it strong is that nobody has found a counterexample in millions",
+  "theory.i11": "Choose the finding.",
+  "theory.i11.why": "one clear case would be enough to change the statement",
+  "theory.i12": "Why is it not called a cell?",
+  "theory.i12.why": "no membrane with working parts, no feeding, no dividing",
+  "theory.i13": "Where is the gap?",
+  "theory.i13.why": "the cell builds the copies",
+  "theory.i14": "What is the best reply?",
+  "theory.i14.why": "how the first cells arose about four billion years ago is studied; the statement does not answer it",
+  "theory.i15": "Does the third statement say that cells live forever?",
+  "theory.i15.why": "many cells die every second; others take their place",
+  "theory.i16": "Does that break the first statement?",
+  "theory.i16.why": "living things also contain stuff that cells have made",
+  "theory.i17": "What does it show?",
+  "theory.i17.why": "it has very many nuclei in one room; the borders of the word cell are stretched here",
+  "theory.i18": "Where did the new skin cells come from?",
+  "theory.i18.why": "cells at the edge and below divide",
+  "theory.i19": "What does the third statement suggest?",
+  "theory.i19.why": "this thought, taken up by Virchow, still guides the search for causes of cancer",
+  "theory.i20": "Where did it come from?",
+  "theory.i20.why": "spores are cells of a mold that was there before",
+  "theory.i21": "Which statement gets support?",
+  "theory.i21.why": "the slice tells what it is built of",
+  "theory.i22": "Which statement gets support?",
+  "theory.i22.why": "the film tells where the new one came from",
+  "theory.i23": "Why did cell theory come so late?",
+  "theory.i23.why": "with a poor lens a cell is a gray spot",
+  "theory.i24": "Which came last?",
+  "theory.i24.why": "1665, 1839, about 1860",
+  "theory.i25": "What does the first statement make of it?",
+  "theory.i25.why": "some people would want another rule; that is a question of how to define life",
+  "theory.i26": "Why does that help medicine?",
+  "theory.i26.why": "this is what it means that cells share a common plan",
+  "theory.i27": "What is right?",
+  "theory.i27.why": "cells of one kind are nearly the same size in both",
+  "theory.i28": "What do single cells show here?",
+  "theory.i28.why": "the unit that lives is the cell, even in a body",
+  "theory.i29": "Why trust the theory anyway?",
+  "theory.i29.why": "in science trust comes from tests that could have failed",
+  "theory.i30": "How did they come about?",
+  "theory.i30.why": "even this odd case begins with cells from cells"
+ }
+}

@@ -23,59 +23,95 @@ status: validated
 # Normative vs. Metaethical Questions
 
 ## Core Idea
-Normative ethics addresses what we should do and why, asking about right actions, good character, and valuable outcomes. Metaethics asks what makes ethical claims true or false, whether moral facts exist objectively, and what morality fundamentally is. Understanding this distinction is essential for any ethical inquiry, as two people can agree on a moral conclusion while disagreeing about what grounds that conclusion.
+Some questions ask what you should do, such as whether it is wrong to read a friend’s diary. These are normative questions. Others step back: what does wrong mean? Is it a fact, a feeling or something people made? These are metaethical questions, and two people can agree on one kind and disagree on the other.
 
 ## How It's Best Learned
-Reflect on a moral disagreement: you judge an action wrong, a friend judges it right. Ask whether you're disagreeing about the action itself (normative) or about what makes morality real (metaethical).
+You can do this alone or with any partner.
+
+1. Write a question about what to do.
+2. Write the same thing as a question of fact: how many people do it?
+3. Step up and ask: when I say that this is wrong, what am I saying?
+4. Let two made-up people answer both levels. Make them agree on one only.
+5. Test an argument. Does it jump from one level to the other?
+
+If you get stuck, ask whether the answer would tell you how to act today. “Yes” means that the question is normative.
 
 ## Common Misconceptions
-Metaethics is not less practical than normative ethics; disagreements about objectivity often track deep disagreements about what to do. Also, answering metaethical questions doesn't require first answering normative questions—the inquiries are related but independent.
+- “Both questions use the word ‘wrong,’ so they are the same.” One asks what to do, the other what wrong is.
+- “We agree on what to do, so we agree on why.” You may not.
+- “If people made morality, anything goes.” Money is made by people too, and it counts.
+- “A survey can tell us what is right.” It tells what people think.
 
 ## Questions
 
 ```yaml
-- question: "A moral realist and a moral expressivist both agree that torturing innocent people for entertainment is wrong. What does their agreement show?"
+- question: "Ada says: lying is wrong, and that is a truth like any other. Ben says: lying is wrong, and with that I voice my feeling. On what do they agree?"
   type: multiple-choice
   options:
-    - "Their metaethical views must be compatible, since they reach the same normative conclusion"
-    - "Their normative views are identical but their metaethical views may differ sharply — the two levels are logically independent"
-    - "Normative conclusions always settle the underlying metaethical question"
-    - "Their agreement is superficial — metaethical differences inevitably produce different normative verdicts"
-  answer: 1
-  explanation: "This is the key insight of the topic: normative and metaethical levels are logically independent. The realist believes their condemnation tracks an objective moral fact; the expressivist believes it expresses a deeply held attitude. Both condemn the same act. Agreement on what to do does not require agreement on what *grounds* that conclusion."
+    - "on what the word wrong means"
+    - "on both of the questions"
+    - "on what to do about lying"
+    - "on nothing at all"
+  answer: 2
+  explanation: "Both reject lying. They differ on what the word “wrong” does."
 
-- question: "A philosopher argues: 'Before we can know whether lying is wrong, we must first settle whether moral facts are objective.' This argument assumes:"
+- question: "Which question is about what right and wrong are, not about what to do?"
   type: multiple-choice
   options:
-    - "That normative inquiry is more fundamental than metaethical inquiry"
-    - "That answering metaethical questions is a prerequisite for answering normative ones — a dependence the two levels don't actually have"
-    - "That moral realism is probably true"
-    - "That normative and metaethical questions are the same kind of inquiry"
-  answer: 1
-  explanation: "The two levels are related but logically independent. You don't need to resolve whether moral facts are objective before working out that cruelty is wrong. People have always engaged in normative reasoning without settling metaethics first. The misconception is assuming metaethics must come before normative inquiry."
+    - "Can it be a fact that theft is wrong?"
+    - "Must I give the wallet back to its owner?"
+    - "How many people return a wallet?"
+    - "Is it kinder to phone the owner?"
+  answer: 0
+  explanation: "“Can it be a fact” asks whether such a sentence can be a fact at all. The wallet and the phone call are about what to do. “How many” is for a survey."
 
-- question: "A consequentialist and a deontologist arguing about whether lying is ever permissible are engaged in metaethics."
-  type: true-false
-  answer: false
-  explanation: "This is a normative dispute — a first-order question about what is right or wrong and why. Metaethics steps back to ask what kind of thing moral claims are: Are they true or false? What makes them true? Are there objective moral facts? The consequentialist and deontologist are both doing normative ethics; they disagree about *what to do*, not about what morality fundamentally is."
-
-- question: "Two philosophers can share the same metaethical view — both being moral realists — while disagreeing sharply about which actions are morally required."
+- question: "Two people argue about whether a white lie is all right. That is a question about what to do."
   type: true-false
   answer: true
-  explanation: "Metaethical agreement does not entail normative agreement. Two realists who both believe moral facts are objective can still disagree about what those facts are — one might conclude that they demand strict consequentialism, another that they demand Kantian deontology. The metaethical level fixes the nature of moral inquiry; it doesn't determine the first-order answers."
+  explanation: "They may never touch the other question, what makes something wrong at all."
 
-- question: "Why is it possible for a moral realist and a moral expressivist to both sincerely assert 'cruelty is wrong' while holding fundamentally different ethical views?"
+- question: "If you think that right and wrong are truths that people find, you must agree with everybody else who thinks so about what is right."
+  type: true-false
+  answer: false
+  explanation: "Two people can both think that a hill has a true height and still name different numbers."
+
+- question: "Somebody says: people made the rules of right and wrong, so anything goes. Where is the leap?"
   type: short-answer
-  answer: "Normative and metaethical questions are logically independent. Both speakers agree on the normative verdict — cruelty is wrong. But the realist believes this statement tracks an objective moral fact existing independently of human attitudes, while the expressivist believes it expresses a strong emotional or social attitude rather than describing a fact. They give the same answer to the first-order question (what's wrong?) while disagreeing about the second-order question (what makes something wrong, and what kind of claim is that?)."
-  explanation: "The independence of the two levels is the organizing insight of this topic. Understanding it prevents two common errors: thinking metaethics is irrelevant to practice (it isn't — deep metaethical disagreements can eventually surface in normative divergence), and thinking that normative agreement proves metaethical agreement (it doesn't)."
+  answer: "Made by people does not mean without weight. Money, languages and traffic rules are made by people, and they still bind us in daily life."
+  explanation: "The first half is about what morality is. The second is about what to do. To get from one to the other you need a further reason."
 ```
 
 ## Explainer
 
-Imagine two people discussing whether it was wrong to drop atomic bombs on Hiroshima. They might both agree on the answer — yet be operating at completely different levels of inquiry. One person is asking a **normative question**: given the facts, was this action right or wrong? The other might simultaneously be wrestling with a **metaethical question**: what would it even mean for the action to be "really" wrong — is there an objective moral fact here, or just a strong collective sentiment? Ethics as a discipline contains both levels, and conflating them causes substantial confusion.
+Ada and Ben talk about a diary.
 
-**Normative ethics** is the branch that directly addresses what we ought to do and why. It includes the major ethical frameworks: consequentialism (judge actions by outcomes), deontology (judge actions by adherence to duties or rules), and virtue ethics (judge character rather than individual acts). When you argue that lying is generally wrong because it undermines trust, or that we should maximize well-being across all people affected, you are doing normative ethics. These are first-order questions about moral content.
+Ada says, “It is wrong to read it.”
+Ben says, “Yes, it is wrong.”
 
-**Metaethics** steps back and asks about the nature of those first-order claims themselves. Are moral statements — "torture is wrong," "generosity is a virtue" — the kinds of things that can be true or false? If so, what makes them true? Are moral facts objective features of the world (moral realism), or are they projections of human attitudes and feelings (expressivism, error theory)? Metaethics is philosophy of ethics rather than ethics itself. When you ask "but what grounds morality?" you have moved from normative to metaethical terrain.
+They seem to agree on everything. Then somebody asks, “What do you mean by wrong?”
 
-The key insight is that the two levels are logically independent in an important way. Two people can hold identical normative views — agreeing that honesty, fairness, and kindness are obligatory — while disagreeing sharply about metaethics. A moral realist and an expressivist can both condemn cruelty; they differ only about whether their condemnation tracks an objective moral fact or expresses a deeply held attitude. Conversely, someone could endorse a metaethical view (say, that moral facts are constructed by social agreement) while working out very different normative conclusions from that foundation. This independence is why ethics has two distinct subfields rather than one: you need both levels to fully understand what morality is and what it demands.
+Ada says that it is a truth, and it would be one even if nobody saw it. Ben says that with this word he voices an attitude. He does not state a fact.
+
+So there are two levels.
+
+Level one asks what one should do. Such questions are called **normative**.
+
+Level two asks what right and wrong are at all. Can such sentences be true? How could one know? Such questions are called **metaethical**. “Meta” is Greek, and here it means stepping back.
+
+Here are some answers on level two, each in the words of its holders.
+
+- “There are moral truths, and we find them.” This is **moral realism**.
+- “A moral sentence voices an attitude.” This is **expressivism**.
+- “People made these rules together, as they made money.”
+- “What is right is what God wills.”
+- “Moral talk tries to state facts, but there are none to state.”
+
+Some people join two of these. A believer may say that God’s will is a moral truth that we find.
+
+Try it from start to end. Cleo says that reading a diary is fine if you are worried, and that this is a truth. Compare her with Ada. On level one, one says wrong and one says fine, so they differ. On level two, both say truth, so they agree. Now compare Cleo and Ben. They differ on both.
+
+A third kind of question stands beside these two. How many people read diaries? A survey settles that, and it does not tell what is right.
+
+Do you need level two before level one? People judge and give reasons every day without it. Still, some thinkers hold that an answer above can change what we say below. That is debated.
+
+Watch for one leap: “People made it, so anything goes.” Money is made by people too, and it counts.
